@@ -6,8 +6,8 @@ import GuildIconDefault from "../../../../../guild/native/GuildIcon.tsx";
 import CheckpointScreen from "../../CheckpointScreen.tsx";
 import CheckpointTextDefault from "../../CheckpointText.tsx";
 import CheckpointApngPlayerDefault from "../../CheckpointApngPlayer.tsx";
-import _modDef12720 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe.png.js";
-import _modDef12721 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe-static.png.js";
+import _modDef12764 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe.png.js";
+import _modDef12765 from "../../../../../../../discord_assets/assets/checkpoint/voice-globe-static.png.js";
 import useIsCheckpointWideDefault from "../../../useIsCheckpointWide.tsx";
 import CheckpointDisplayTextDefault from "../../CheckpointDisplayText.tsx";
 import CheckpointGuildStatsDefault from "../../CheckpointGuildStats.tsx";
@@ -123,7 +123,7 @@ function GuildCard(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const CheckpointConstants = fn(6118);
+const CheckpointConstants = fn(6119);
 const CHECKPOINT_PRIMARY = CheckpointConstants.CHECKPOINT_PRIMARY;
 ({ CHECKPOINT_CONTROL_SIZE, CHECKPOINT_GUILD_CARD_BACKGROUND, CHECKPOINT_NAV_HEIGHT, CHECKPOINT_WHITE } =
   CheckpointConstants);
@@ -227,14 +227,14 @@ obj2.wideContainer = {
   alignItems: "center",
   alignSelf: "center",
   width: "100%",
-  maxWidth: fn(12725).CHECKPOINT_WIDE_MAX_WIDTH,
+  maxWidth: fn(12769).CHECKPOINT_WIDE_MAX_WIDTH,
 };
 let obj14 = {
   flexDirection: "row",
   alignItems: "center",
   alignSelf: "center",
   width: "100%",
-  maxWidth: fn(12725).CHECKPOINT_WIDE_MAX_WIDTH,
+  maxWidth: fn(12769).CHECKPOINT_WIDE_MAX_WIDTH,
 };
 obj2.wideHeader = { width: "50%", paddingRight: nativeDefault.space.PX_32 };
 obj2.wideGuildsScroll = { flexGrow: 0, width: "50%", alignSelf: "stretch" };
@@ -246,7 +246,7 @@ const obj16 = {
   paddingLeft: nativeDefault.space.PX_32,
   paddingRight: null,
 };
-const result = 2 * fn(12510).CHECKPOINT_HEADER_BUTTON_SIZE;
+const result = 2 * fn(12554).CHECKPOINT_HEADER_BUTTON_SIZE;
 let sum = result + nativeDefault.space.PX_12;
 obj16.paddingRight = sum + nativeDefault.space.PX_8;
 obj2.wideGuildsContent = obj16;
@@ -289,7 +289,7 @@ export default function CheckpointServersStatsScreen() {
       const obj4 = { style: tmp.heading, children: null };
       const obj5 = { style: tmp.title, children: null };
       const obj6 = { size: "refresh_sm", color: CHECKPOINT_PRIMARY };
-      const items1 = [closure_9(tmp2(10687).ServerIcon, obj6)];
+      const items1 = [closure_9(tmp2(10723).ServerIcon, obj6)];
       const obj7 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
       const intl3 = tmp2(1113).intl;
       const tmp18 = CheckpointTextDefault;
@@ -349,8 +349,8 @@ export default function CheckpointServersStatsScreen() {
   const obj12 = { style: tmp.globalHeading, children: null };
   const obj13 = { animatedUri: null, staticUri: null, style: null };
   let obj = require("initialize");
-  obj13.animatedUri = _modDef12720;
-  obj13.staticUri = _modDef12721;
+  obj13.animatedUri = _modDef12764;
+  obj13.staticUri = _modDef12765;
   obj13.style = tmp.globe;
   const items5 = [closure_9(CheckpointApngPlayerDefault, obj13)];
   const obj14 = { isStepHeading: true, children: null };

@@ -1,17 +1,18 @@
 // discord_app/modules/avatar/native/components/PresetAvatarSelect.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
+import NativeFileModuleDefault from "../../../../../discord_common/js/packages/rtn-codegen/js/NativeFileModule.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
-import defaultAvatar1Default from "../../images/defaultAvatar1.tsx";
-import defaultAvatar2Default from "../../images/defaultAvatar2.tsx";
-import defaultAvatar3Default from "../../images/defaultAvatar3.tsx";
-import defaultAvatar4Default from "../../images/defaultAvatar4.tsx";
-import defaultAvatar5Default from "../../images/defaultAvatar5.tsx";
-import defaultAvatar6Default from "../../images/defaultAvatar6.tsx";
-import defaultAvatar7Default from "../../images/defaultAvatar7.tsx";
-import defaultAvatar8Default from "../../images/defaultAvatar8.tsx";
+import _modDef20257 from "../../../../../_runtime/metro/20257__.js";
+import _modDef20258 from "../../../../../_runtime/metro/20258__.js";
+import _modDef20259 from "../../../../../_runtime/metro/20259__.js";
+import _modDef20260 from "../../../../../_runtime/metro/20260__.js";
+import _modDef20261 from "../../../../../_runtime/metro/20261__.js";
+import _modDef20262 from "../../../../../_runtime/metro/20262__.js";
+import _modDef20263 from "../../../../../_runtime/metro/20263__.js";
+import _modDef20264 from "../../../../../_runtime/metro/20264__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -20,7 +21,7 @@ require = fn;
 function DefaultAvatarButton(selected) {
   selected = selected.selected;
   ({ source, onSelect, accessibilityLabel } = selected);
-  const tmp = closure_7();
+  const tmp = closure_10();
   items = [tmp.defaultAvatarContainer];
   let prop;
   if (selected) {
@@ -39,25 +40,27 @@ function DefaultAvatarButton(selected) {
   const intl = util.intl;
   obj.accessibilityHint = intl.string(util.t.vw2RsD);
   obj.onPress = onSelect;
-  obj.children = React4(FastImageDefault, { style: tmp.defaultAvatarButton, source: { uri: source } });
-  return React4(Pressables.PressableOpacity, obj);
+  obj.children = hasOwnProperty(FastImageDefault, { style: tmp.defaultAvatarButton, source });
+  return hasOwnProperty(Pressables.PressableOpacity, obj);
 }
-const View = fn(17).View;
+get_ActivityIndicator = fn(17);
+({ Image: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
-({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
+({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let items = [
-  defaultAvatar1Default,
-  defaultAvatar2Default,
-  defaultAvatar3Default,
-  defaultAvatar4Default,
-  defaultAvatar5Default,
-  defaultAvatar6Default,
-  defaultAvatar7Default,
-  defaultAvatar8Default,
+  _modDef20257,
+  _modDef20258,
+  _modDef20259,
+  _modDef20260,
+  _modDef20261,
+  _modDef20262,
+  _modDef20263,
+  _modDef20264,
 ];
+const dependencyMap = {};
 let items1 = [
   {
-    avatar: defaultAvatar1Default,
+    avatar: _modDef20257,
     label() {
       const intl = util.intl;
       return intl.string(util.t["u/VENK"]);
@@ -71,98 +74,98 @@ let items1 = [
   ,
 ];
 let obj = {
-  avatar: defaultAvatar1Default,
+  avatar: _modDef20257,
   label() {
     const intl = util.intl;
     return intl.string(util.t["u/VENK"]);
   },
 };
 items1[1] = {
-  avatar: defaultAvatar2Default,
+  avatar: _modDef20258,
   label() {
     const intl = util.intl;
     return intl.string(util.t["pBx+d8"]);
   },
 };
 let obj2 = {
-  avatar: defaultAvatar2Default,
+  avatar: _modDef20258,
   label() {
     const intl = util.intl;
     return intl.string(util.t["pBx+d8"]);
   },
 };
 items1[2] = {
-  avatar: defaultAvatar3Default,
+  avatar: _modDef20259,
   label() {
     const intl = util.intl;
     return intl.string(util.t.vbERmz);
   },
 };
 let obj3 = {
-  avatar: defaultAvatar3Default,
+  avatar: _modDef20259,
   label() {
     const intl = util.intl;
     return intl.string(util.t.vbERmz);
   },
 };
 items1[3] = {
-  avatar: defaultAvatar4Default,
+  avatar: _modDef20260,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Ecxz3Z);
   },
 };
 let obj4 = {
-  avatar: defaultAvatar4Default,
+  avatar: _modDef20260,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Ecxz3Z);
   },
 };
 items1[4] = {
-  avatar: defaultAvatar5Default,
+  avatar: _modDef20261,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Jb8PYM);
   },
 };
 const obj5 = {
-  avatar: defaultAvatar5Default,
+  avatar: _modDef20261,
   label() {
     const intl = util.intl;
     return intl.string(util.t.Jb8PYM);
   },
 };
 items1[5] = {
-  avatar: defaultAvatar6Default,
+  avatar: _modDef20262,
   label() {
     const intl = util.intl;
     return intl.string(util.t["3h0yoI"]);
   },
 };
 const obj6 = {
-  avatar: defaultAvatar6Default,
+  avatar: _modDef20262,
   label() {
     const intl = util.intl;
     return intl.string(util.t["3h0yoI"]);
   },
 };
 items1[6] = {
-  avatar: defaultAvatar7Default,
+  avatar: _modDef20263,
   label() {
     const intl = util.intl;
     return intl.string(util.t.frIpZ5);
   },
 };
 const obj7 = {
-  avatar: defaultAvatar7Default,
+  avatar: _modDef20263,
   label() {
     const intl = util.intl;
     return intl.string(util.t.frIpZ5);
   },
 };
 items1[7] = {
-  avatar: defaultAvatar8Default,
+  avatar: _modDef20264,
   label() {
     const intl = util.intl;
     return intl.string(util.t.zpfUeg);
@@ -191,25 +194,25 @@ obj10.defaultAvatarContainer = {
   justifyContent: "center",
 };
 const obj8 = {
-  avatar: defaultAvatar8Default,
+  avatar: _modDef20264,
   label() {
     const intl = util.intl;
     return intl.string(util.t.zpfUeg);
   },
 };
 obj10.defaultAvatarSelected = { borderColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE };
-let closure_7 = createStyles.createStyles(obj10);
+let closure_10 = createStyles.createStyles(obj10);
 size = fn(2);
 const result = size.fileFinishedImporting("modules/avatar/native/components/PresetAvatarSelect.tsx");
 
 export default function PresetAvatarSelect(arg0) {
   ({ onAvatarSelect: require, selectedAvatar: importDefault } = arg0);
-  const tmp = closure_7();
+  const tmp = closure_10();
   const obj = { style: tmp.container, accessibilityRole: "list", children: null };
   let obj2 = { variant: "body-sm/medium", color: "text-default", children: null };
   let intl = util.intl;
   obj2.children = intl.string(util.t.yP28YL);
-  items = [closure_4(Text_Text.Text, obj2), ,];
+  items = [closure_5(Text_Text.Text, obj2), ,];
   const obj3 = { style: tmp.buttonsContainer, children: null };
   items1 = [0, 1, 2, 3];
   obj3.children = items1.map((item) => {
@@ -227,9 +230,9 @@ export default function PresetAvatarSelect(arg0) {
       index: item + 1,
       description: dependencyMap2[item].label(),
     });
-    return closure_1_4(DefaultAvatarButton, obj2, item);
+    return closure_1_5(DefaultAvatarButton, obj2, item);
   });
-  items[1] = closure_4(View, obj3);
+  items[1] = closure_5(closure_4, obj3);
   const obj4 = { style: tmp.buttonsContainer, children: null };
   const items2 = [4, 5, 6, 7];
   obj4.children = items2.map((item) => {
@@ -247,11 +250,27 @@ export default function PresetAvatarSelect(arg0) {
       index: item + 1,
       description: dependencyMap2[item].label(),
     });
-    return closure_1_4(DefaultAvatarButton, obj2, item);
+    return closure_1_5(DefaultAvatarButton, obj2, item);
   });
-  items[2] = closure_4(View, obj4);
+  items[2] = closure_5(closure_4, obj4);
   obj.children = items;
-  return closure_5(View, obj);
+  return closure_6(closure_4, obj);
 }
 export const DEFAULT_AVATARS = items;
+export function getDefaultAvatar(selectedAvatar) {
+  if (null != selectedAvatar) {
+    if (null == dependencyMap[selectedAvatar]) {
+      const assetSync = NativeFileModuleDefault.readAssetSync(
+        React3.resolveAssetSource(items[selectedAvatar]).uri,
+        "base64",
+      );
+      if (null != assetSync) {
+        const _HermesInternal = HermesInternal;
+        dependencyMap[selectedAvatar] = "data:image/png;base64," + assetSync;
+      }
+    }
+    const obj2 = { source: items[selectedAvatar], dataUri: dependencyMap[selectedAvatar] };
+    return obj2;
+  }
+}
 export const DEFAULT_AVATARS_WITH_LABELS = items1;

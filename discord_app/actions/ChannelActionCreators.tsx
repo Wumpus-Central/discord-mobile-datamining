@@ -333,8 +333,8 @@ export default {
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(7960).fireSurveyAction(tmp2(7967).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(7960);
+        tmp5(7961).fireSurveyAction(tmp2(7968).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(7961);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });
@@ -468,7 +468,7 @@ export default {
     }
     DispatcherDefault.dispatch({
       type: "CHANNEL_DELETE",
-      channel: { id, guild_id: "t", parent_id: "string" },
+      channel: { id, guild_id: "t", parent_id: "JSON" },
       silent: flag2,
     });
     if (flag) {
@@ -482,7 +482,7 @@ export default {
       oldFormErrors: true,
       rejectWithError: null,
     };
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "string" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     request.rejectWithError = flag3(1287).rejectWithMigratedError();
     const obj8 = flag3(1287);
@@ -630,8 +630,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(7970).checkGuildTemplateDirty(closure_128_2);
-        name(7970);
+        const result = name(7971).checkGuildTemplateDirty(closure_128_2);
+        name(7971);
       }
       return closure_128_1;
     })();

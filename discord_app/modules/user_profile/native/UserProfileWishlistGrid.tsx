@@ -53,9 +53,9 @@ class WishlistEmptyState {
   }
 }
 const View = fn(17).View;
-let closure_10 = fn(8723).isCollectiblesWishlistItemRecord;
-const getWishlistProductLines = fn(8721).getWishlistProductLines;
-let Constants = fn(8713);
+let closure_10 = fn(8724).isCollectiblesWishlistItemRecord;
+const getWishlistProductLines = fn(8722).getWishlistProductLines;
+let Constants = fn(8714);
 ({ TrackUserProfileWishlistActions: closure_15, UserProfileSections: closure_16 } = Constants);
 Constants = fn(1071);
 ({ Routes: closure_17, SKUProductLines: closure_18 } = Constants);
@@ -421,7 +421,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
                                 obj7.analyticsSource = c1(context[47]).USER_PROFILE_WISHLIST;
                                 obj7.screen = constants3.FEATURED_PAGE;
                                 obj7.onNavigateAway = function onNavigateAway() {
-                                  closure_1(5758)({ userId: user.id, initialSection: constants.WISHLIST });
+                                  closure_1(5759)({ userId: user.id, initialSection: constants.WISHLIST });
                                 };
                                 const result = wishlistId(context[54]).openCollectiblesShopMobile(obj7);
                                 const obj28 = wishlistId(context[54]);
@@ -547,7 +547,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
                             obj29.lockedRecipientUser = lockedRecipientUser;
                             obj29.giftingOrigin = constants2.USER_PROFILE_WISHLIST;
                             obj29.onGiftModalDismiss = function onGiftModalDismiss() {
-                              closure_1(5758)({ userId: user.id, initialSection: constants.WISHLIST });
+                              closure_1(5759)({ userId: user.id, initialSection: constants.WISHLIST });
                             };
                             const result4 = wishlistId(context[51]).openSocialLayerStorefrontGiftModal(obj29);
                             const obj55 = wishlistId(context[51]);
@@ -714,7 +714,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
     obj.productLines = tmp4;
     trackUserProfileWishlistAction(obj);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(15782, dependencyMap.paths),
+      asyncRequireImpl(15838, dependencyMap.paths),
       "EditWishlistActionSheet",
       { wishlistId, analyticsContext: context, analyticsLocations },
       "stack",

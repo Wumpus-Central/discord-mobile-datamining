@@ -24,87 +24,81 @@ function TypingIndicatorInner(channel) {
   const cleanUp = channel.cleanUp;
   dependencyMap = cleanUp;
   let stateFromStoresObject;
-  closure_7 = undefined;
+  closure_6 = undefined;
   let analyticsLocations;
   let sharedValue;
   let sharedValue1;
-  let customTypingIndicatorConfig = require("CustomTypingIndicatorExperiment").useCustomTypingIndicatorConfig(
-    "TypingIndicatorInner",
-  );
-  const canView = customTypingIndicatorConfig.canView;
-  noop = canView;
-  let obj = require("CustomTypingIndicatorExperiment");
-  items = [stateFromStoresObject];
+  items = [closure_6];
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
-    stateFromStoresObject.get("preview_own_typing_indicator"),
+    closure_6.get("preview_own_typing_indicator"),
   );
-  let obj3 = { channelId: channel.id, guildId: null, typingUserIds: null };
-  let obj2 = require("initialize");
-  obj3.guildId = channel.getGuildId();
-  obj3.typingUserIds = typingUserIds;
-  const tmp6Result = useTypingTextDefault(obj3);
+  noop = stateFromStores;
+  let obj2 = { channelId: channel.id, guildId: null, typingUserIds: null };
+  let obj = require("initialize");
+  obj2.guildId = channel.getGuildId();
+  obj2.typingUserIds = typingUserIds;
+  const tmp5Result = useTypingTextDefault(obj2);
   let style_owner_user_id = null;
   if (1 === typingUserIds.length) {
     style_owner_user_id = typingUserIds[0];
   }
-  const items1 = [sharedValue, sharedValue1, closure_7];
-  const items2 = [style_owner_user_id, canView, stateFromStores, channel];
+  const items1 = [sharedValue1, UserStore, analyticsLocations];
+  const items2 = [style_owner_user_id, stateFromStores, channel];
   stateFromStoresObject = require("initialize").useStateFromStoresObject(
     items1,
     () => {
-      if (null != first) {
+      if (null == first) {
+        return { config: null, name: null };
+      } else {
+        const user = UserStore.getUser(first);
         if (c3) {
-          const user = UserStore.getUser(first);
-          if (stateFromStores) {
-            let typingIndicatorStyle;
-            if (user != null) {
-              typingIndicatorStyle = user.typingIndicatorStyle;
-            }
-            if (typingIndicatorStyle == null) {
-              typingIndicatorStyle = null;
-            }
-            let customTypingIndicatorConfig = typingIndicatorStyle;
-          } else {
-            customTypingIndicatorConfig = TypingStore.getCustomTypingIndicatorConfig(first);
+          let typingIndicatorStyle;
+          if (user != null) {
+            typingIndicatorStyle = user.typingIndicatorStyle;
           }
-          if (null != customTypingIndicatorConfig) {
-            if (null != user) {
-              const guildId = _undefined.getGuildId();
-              let guildEmojis = null;
-              if (null != guildId) {
-                guildEmojis = RawGuildEmojiStore.getGuildEmojis(guildId);
-              }
-              const obj = { config: null, name: null };
-              const obj2 = CustomTypingIndicatorUtils;
-              obj.config = obj2.getViewableCustomTypingIndicatorConfig(
-                customTypingIndicatorConfig,
-                _undefined,
-                first,
-                guildEmojis,
-              );
-              obj.name = NicknameUtilsDefault.getName(guildId, _undefined.id, user);
-              return obj;
-            }
+          if (typingIndicatorStyle == null) {
+            typingIndicatorStyle = null;
           }
-          return { config: null, name: null };
+          let customTypingIndicatorConfig = typingIndicatorStyle;
+        } else {
+          customTypingIndicatorConfig = TypingStore.getCustomTypingIndicatorConfig(first);
         }
+        if (null != customTypingIndicatorConfig) {
+          if (null != user) {
+            const guildId = _undefined.getGuildId();
+            let guildEmojis = null;
+            if (null != guildId) {
+              guildEmojis = RawGuildEmojiStore.getGuildEmojis(guildId);
+            }
+            const obj = { config: null, name: null };
+            const obj2 = CustomTypingIndicatorUtils;
+            obj.config = obj2.getViewableCustomTypingIndicatorConfig(
+              customTypingIndicatorConfig,
+              _undefined,
+              first,
+              guildEmojis,
+            );
+            obj.name = NicknameUtilsDefault.getName(guildId, _undefined.id, user);
+            return obj;
+          }
+        }
+        return { config: null, name: null };
       }
-      return { config: null, name: null };
     },
     items2,
   );
-  closure_7 = tmp10;
+  closure_6 = tmp9;
   const items3 = [null != stateFromStoresObject.config, ,];
   ({ id: arr4[1], type: arr4[2] } = channel);
   const effect = noop.useEffect(() => {
-    if (closure_7) {
+    if (closure_6) {
       ({ id: obj2.channel_id, type: obj2.channel_type } = c0);
       AnalyticsUtilsDefault.track(AnalyticEvents.TYPING_INDICATOR_STYLE_SEEN, { channel_id: null, channel_type: null });
       const obj3 = { channel_id: null, channel_type: null };
     }
   }, items3);
   const tmpResult = require("initialize");
-  analyticsLocations = useAnalyticsLocationsDefault(tmp5(7636).CHAT_TYPING_INDICATOR).analyticsLocations;
+  analyticsLocations = useAnalyticsLocationsDefault(tmp4(7637).CHAT_TYPING_INDICATOR).analyticsLocations;
   const items4 = [stateFromStoresObject, style_owner_user_id, , ,];
   ({ id: arr5[2], type: arr5[3] } = channel);
   items4[4] = analyticsLocations;
@@ -125,14 +119,14 @@ function TypingIndicatorInner(channel) {
     const result =
       openCustomTypingIndicatorAnnounceActionSheet.openCustomTypingIndicatorAnnounceActionSheet(analyticsLocations);
   }, items4);
-  const tmp5Result = useAnalyticsLocationsDefault;
+  const tmp4Result = useAnalyticsLocationsDefault;
   sharedValue = require("../../../../_runtime/metro/01658__.js").useSharedValue(undefined);
   const items5 = [sharedValue];
   const callback1 = noop.useCallback((nativeEvent) => {
     const result = sharedValue.set(nativeEvent.nativeEvent.layout);
   }, items5);
   const tmpResult6 = require("../../../../_runtime/metro/01658__.js");
-  const tmp16 = closure_15(
+  const tmp15 = closure_15(
     require("useToken").useToken(nativeDefault.modules.mobile.CHAT_INPUT_CONTAINER_HORIZONTAL_PADDING),
   );
   const tmpResult7 = require("useToken");
@@ -147,16 +141,16 @@ function TypingIndicatorInner(channel) {
   const tmpResult8 = require("../../../../_runtime/metro/01658__.js");
   const items7 = [closure_16, sharedValue];
   _require = undefined;
-  [tmp19, tmp20] = items7;
+  [tmp18, tmp19] = items7;
   class TypingIndicatorTsx1 {
     constructor() {
       return closure_0.get();
     }
   }
-  const items8 = [tmp20];
+  const items8 = [tmp19];
   TypingIndicatorTsx1.__closure = items8;
   TypingIndicatorTsx1.__workletHash = 14813085565405;
-  TypingIndicatorTsx1.__initData = tmp19;
+  TypingIndicatorTsx1.__initData = tmp18;
   const items9 = [
     closure_17,
     sharedValue1,
@@ -166,7 +160,7 @@ function TypingIndicatorInner(channel) {
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp21, tmp22, tmp23, tmp24] = items9;
+  [tmp20, tmp21, tmp22, tmp23] = items9;
   class TypingIndicatorTsx2 {
     constructor(arg0, arg1) {
       tmp = channel !== arg1;
@@ -191,10 +185,10 @@ function TypingIndicatorInner(channel) {
       return;
     }
   }
-  const items10 = [tmp22, tmp23, tmp24];
+  const items10 = [tmp21, tmp22, tmp23];
   TypingIndicatorTsx2.__closure = items10;
   TypingIndicatorTsx2.__workletHash = 3866076667250;
-  TypingIndicatorTsx2.__initData = tmp21;
+  TypingIndicatorTsx2.__initData = tmp20;
   const animatedReaction = require("../../../../_runtime/metro/01658__.js").useAnimatedReaction(
     TypingIndicatorTsx1,
     TypingIndicatorTsx2,
@@ -205,7 +199,7 @@ function TypingIndicatorInner(channel) {
   importDefault = undefined;
   dependencyMap = undefined;
   noop = undefined;
-  [tmp26, tmp27, tmp28, tmp29, tmp30] = items11;
+  [tmp25, tmp26, tmp27, tmp28, tmp29] = items11;
   class TypingIndicatorTsx3 {
     constructor() {
       value = closure_0.get();
@@ -230,58 +224,53 @@ function TypingIndicatorInner(channel) {
       return obj1;
     }
   }
-  const items12 = [tmp27, tmp28, tmp29, tmp30];
+  const items12 = [tmp26, tmp27, tmp28, tmp29];
   TypingIndicatorTsx3.__closure = items12;
   TypingIndicatorTsx3.__workletHash = 15288723177178;
-  TypingIndicatorTsx3.__initData = tmp26;
+  TypingIndicatorTsx3.__initData = tmp25;
   const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(TypingIndicatorTsx3);
-  let obj4 = { style: null, onLayout: callback1, children: null };
-  const items13 = [tmp16.typingWrapper, animatedStyle];
-  obj4.style = items13;
-  let obj5 = { style: tmp16.wrapperHoriz, children: null };
-  const obj6 = { style: tmp16.horiz, children: null };
+  let obj3 = { style: null, onLayout: callback1, children: null };
+  const items13 = [tmp15.typingWrapper, animatedStyle];
+  obj3.style = items13;
+  let obj4 = { style: tmp15.wrapperHoriz, children: null };
+  let obj5 = { style: tmp15.horiz, children: null };
   if (null != stateFromStoresObject.config) {
-    const obj7 = { config: null, username: null, onPress: null };
-    ({ config: obj15.config, name: obj15.username } = stateFromStoresObject);
-    let tmp39;
-    if (customTypingIndicatorConfig.canSet) {
-      tmp39 = callback;
-    }
-    obj7.onPress = tmp39;
-    let tmp33Result = closure_12(tmp5(12846), obj7);
-    const tmp5Result2 = tmp5(12846);
+    const obj6 = { config: null, username: null, onPress: null };
+    ({ config: obj14.config, name: obj14.username } = stateFromStoresObject);
+    obj6.onPress = callback;
+    let tmp32Result = closure_12(tmp4(12889), obj6);
   } else {
-    let tmp32Result3 = null;
-    if (null != tmp6Result) {
-      tmp32Result3 = closure_12(tmp(1188).Ellipsis, {});
+    let tmp31Result3 = null;
+    if (null != tmp5Result) {
+      tmp31Result3 = closure_12(tmp(1188).Ellipsis, {});
     }
-    const obj8 = { children: null };
-    const items14 = [tmp32Result3];
-    const obj9 = {
-      style: tmp16.text,
+    const obj7 = { children: null };
+    const items14 = [tmp31Result3];
+    const obj8 = {
+      style: tmp15.text,
       lineClamp: 1,
       maxFontSizeMultiplier: 2,
       variant: "body-xs/medium",
       color: "interactive-text-default",
       includeFontPadding: true,
       ellipsizeMode: "tail",
-      children: tmp6Result,
+      children: tmp5Result,
     };
-    items14[1] = closure_12(tmp(5707).Text, obj9);
-    obj8.children = items14;
-    tmp33Result = closure_14(closure_13, obj8);
+    items14[1] = closure_12(tmp(5708).Text, obj8);
+    obj7.children = items14;
+    tmp32Result = closure_14(closure_13, obj7);
   }
-  obj6.children = tmp33Result;
-  const items15 = [closure_12(stateFromStores, obj6)];
-  let tmp32Result4 = null;
+  obj5.children = tmp32Result;
+  const items15 = [closure_12(style_owner_user_id, obj5)];
+  let tmp31Result4 = null;
   if (channel.rateLimitPerUser > 0) {
-    const obj10 = { channel, hasTypingText: null != tmp6Result, slowmodeType: analyticsLocations.SendMessage };
-    tmp32Result4 = closure_12(tmp5(12850), obj10);
+    const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: sharedValue.SendMessage };
+    tmp31Result4 = closure_12(tmp4(12893), obj9);
   }
-  items15[1] = tmp32Result4;
-  obj5.children = items15;
-  obj4.children = closure_14(stateFromStores, obj5);
-  return closure_12(_modDef1658.View, obj4);
+  items15[1] = tmp31Result4;
+  obj4.children = items15;
+  obj3.children = closure_14(style_owner_user_id, obj4);
+  return closure_12(_modDef1658.View, obj3);
 }
 function renderTypingIndicator(arg0, arg1, transitionState, cleanUp) {
   const obj = {};
@@ -291,8 +280,8 @@ function renderTypingIndicator(arg0, arg1, transitionState, cleanUp) {
   return application_id(TypingIndicatorInner, obj, arg0);
 }
 const View = fn(17).View;
-let closure_5 = fn(9868).useChatShowingAutoComplete;
-const SlowmodeType = fn(9910).SlowmodeType;
+let closure_5 = fn(9869).useChatShowingAutoComplete;
+const SlowmodeType = fn(9911).SlowmodeType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
@@ -385,7 +374,7 @@ export default noop.memo(function TypingIndicator(channel) {
     }
     return tmp4;
   }, items3);
-  return closure_12(typingUserIds(memo[25]).TransitionItem, { item: memo1, renderItem: renderTypingIndicator });
+  return closure_12(typingUserIds(memo[24]).TransitionItem, { item: memo1, renderItem: renderTypingIndicator });
 });
 export function hasTypingIndicatorContent(channel, typingUserIdsForDisplay, arg2) {
   let tmp = channel.rateLimitPerUser > 0;

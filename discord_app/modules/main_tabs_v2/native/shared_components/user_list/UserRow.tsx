@@ -74,7 +74,7 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(8951).UserRowModes;
+const UserRowModes = fn(8952).UserRowModes;
 const Constants = fn(1071);
 ({ RelationshipTypes: closure_12, StatusTypes: map1 } = Constants);
 const jsxProd = fn(21);
@@ -245,7 +245,7 @@ export default noop.memo(function UserRow(type) {
   const memo = flag2.useMemo(() => {
     items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "isArray" };
+      let obj2 = { accessibilityActions: items, actions: "t" };
       return obj2;
     } else {
       if (constants.PENDING_INCOMING === type) {
@@ -306,11 +306,11 @@ export default noop.memo(function UserRow(type) {
             location: isMobileOnline,
             onSuccess() {
               if (null != closure_0) {
-                const result = type(5897).presentGameFriendRequestAcceptedToast();
-                const obj2 = type(5897);
+                const result = type(5898).presentGameFriendRequestAcceptedToast();
+                const obj2 = type(5898);
               } else {
-                const result1 = type(5897).presentFriendRequestAcceptedToast();
-                obj = type(5897);
+                const result1 = type(5898).presentFriendRequestAcceptedToast();
+                obj = type(5898);
               }
             },
           });
@@ -419,14 +419,14 @@ export default noop.memo(function UserRow(type) {
               channel = channel.getChannel(result);
               if (null != channel) {
                 user(38)(channel.isPrivate(), "must be a DM");
-                const obj2 = user(10513)(channel, false);
+                const obj2 = user(10549)(channel, false);
                 if (!obj2.inCall) {
                   obj2.onPress();
                 }
                 const tmp3 = user(38);
                 obj = { recipientIds: current.id };
-                user(7952).openPrivateChannel(obj);
-                const tmpResult = user(7952);
+                user(7953).openPrivateChannel(obj);
+                const tmpResult = user(7953);
               }
             });
         };
@@ -475,14 +475,14 @@ export default noop.memo(function UserRow(type) {
         channel = channel.getChannel(result);
         if (null != channel) {
           user(38)(channel.isPrivate(), "must be a DM");
-          const obj2 = user(10513)(channel, false);
+          const obj2 = user(10549)(channel, false);
           if (!obj2.inCall) {
             obj2.onPress();
           }
           const tmp3 = user(38);
           obj = { recipientIds: current.id };
-          user(7952).openPrivateChannel(obj);
-          const tmpResult = user(7952);
+          user(7953).openPrivateChannel(obj);
+          const tmpResult = user(7953);
         }
       });
       const ensurePrivateChannelResult = ChannelActionCreatorsDefault.ensurePrivateChannel(user.id);
@@ -500,11 +500,11 @@ export default noop.memo(function UserRow(type) {
         location: Friends_v2,
         onSuccess() {
           if (null != closure_0) {
-            const result = type(5897).presentGameFriendRequestAcceptedToast();
-            const obj2 = type(5897);
+            const result = type(5898).presentGameFriendRequestAcceptedToast();
+            const obj2 = type(5898);
           } else {
-            const result1 = type(5897).presentFriendRequestAcceptedToast();
-            obj = type(5897);
+            const result1 = type(5898).presentFriendRequestAcceptedToast();
+            obj = type(5898);
           }
         },
       };
@@ -536,10 +536,10 @@ export default noop.memo(function UserRow(type) {
   }, items7);
   const callback2 = flag2.useCallback(() => {
     if (null == onLongPress) {
-      asyncRequireImpl(5758, dependencyMap.paths).then((result) =>
+      asyncRequireImpl(5759, dependencyMap.paths).then((result) =>
         result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }),
       );
-      const promise = asyncRequireImpl(5758, dependencyMap.paths);
+      const promise = asyncRequireImpl(5759, dependencyMap.paths);
     } else {
       tmp(user);
     }

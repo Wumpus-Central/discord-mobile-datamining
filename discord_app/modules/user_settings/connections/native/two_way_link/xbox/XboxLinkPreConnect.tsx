@@ -1,9 +1,9 @@
 // discord_app/modules/user_settings/connections/native/two_way_link/xbox/XboxLinkPreConnect.tsx
-import _modDef7866 from "../../../../../../../discord_assets/assets/connections/xbox_discord_link.png.js";
+import _modDef7867 from "../../../../../../../discord_assets/assets/connections/xbox_discord_link.png.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const XboxLinkModalScenes = fn(7853).XboxLinkModalScenes;
+const XboxLinkModalScenes = fn(7854).XboxLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
@@ -25,7 +25,7 @@ export default function XboxLinkPreConnect(autoStart) {
   const callback1 = noop.useCallback(() => {
     navigation.push(XboxLinkModalScenes.ERROR);
   }, items1);
-  const memo = noop.useMemo(() => ({ uri: _modDef7866 }), []);
+  const memo = noop.useMemo(() => ({ uri: _modDef7867 }), []);
   const obj2 = {
     platformType: PlatformTypes.XBOX,
     onError: callback1,
@@ -41,7 +41,7 @@ export default function XboxLinkPreConnect(autoStart) {
   const intl2 = navigation(1113).intl;
   obj2.body = intl2.string(navigation(1113).t["7tXu0i"]);
   obj2.autoStart = autoStart.autoStart;
-  return jsx(navigation(7867).TwoWayLinkPreConnect, {
+  return jsx(navigation(7868).TwoWayLinkPreConnect, {
     platformType: PlatformTypes.XBOX,
     onError: callback1,
     onNext: callback,

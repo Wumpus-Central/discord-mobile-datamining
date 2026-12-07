@@ -59,8 +59,8 @@ export default function useUserProfileActivity(arg0) {
               tmp6 = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(8736).isMatchingListeningActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(8736);
+                  result = userProfileLiveActivities(8737).isMatchingListeningActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(8737);
                 }
                 return result;
               });
@@ -71,8 +71,8 @@ export default function useUserProfileActivity(arg0) {
               result = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(8736).isMatchingWatchActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(8736);
+                  result = userProfileLiveActivities(8737).isMatchingWatchActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(8737);
                 }
                 return result;
               });

@@ -26,20 +26,20 @@ export default function SafetyTipsContainer(children) {
   let showHeader = children.showHeader;
   const tmp = closure_6();
   items = [
-    closure_4(View, { style: tmp.image, children: closure_4(safetyTips(11607).SafetyBookletSpotIllustration, {}) }),
+    closure_4(View, { style: tmp.image, children: closure_4(safetyTips(11644).SafetyBookletSpotIllustration, {}) }),
     ,
   ];
   if (showHeader) {
     const obj2 = { style: tmp.text, variant: "heading-xl/semibold", children: null };
     const intl = tmp3(1113).intl;
     obj2.children = intl.string(tmp3(1113).t.eAbVfS);
-    showHeader = closure_4(tmp3(5707).Text, obj2);
+    showHeader = closure_4(tmp3(5708).Text, obj2);
   }
   const obj3 = { spacing: 16, children: null };
   const obj4 = { spacing: 8, align: "center", justify: "center", children: null };
   const items1 = [
     showHeader,
-    closure_4(safetyTips(5707).Text, {
+    closure_4(safetyTips(5708).Text, {
       style: tmp.text,
       accessibilityRole: "header",
       variant: "body-md/medium",
@@ -48,8 +48,8 @@ export default function SafetyTipsContainer(children) {
     }),
   ];
   obj4.children = items1;
-  items[1] = closure_5(safetyTips(5706).Stack, obj4);
-  const obj = { style: tmp.image, children: closure_4(safetyTips(11607).SafetyBookletSpotIllustration, {}) };
+  items[1] = closure_5(safetyTips(5707).Stack, obj4);
+  const obj = { style: tmp.image, children: closure_4(safetyTips(11644).SafetyBookletSpotIllustration, {}) };
   const obj5 = {
     style: tmp.text,
     accessibilityRole: "header",
@@ -64,5 +64,5 @@ export default function SafetyTipsContainer(children) {
     ),
   });
   obj3.children = items;
-  return closure_5(safetyTips(5706).Stack, obj3);
+  return closure_5(safetyTips(5707).Stack, obj3);
 }

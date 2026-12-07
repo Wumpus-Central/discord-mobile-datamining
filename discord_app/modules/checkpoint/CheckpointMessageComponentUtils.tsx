@@ -167,7 +167,7 @@ function transformCheckpoint2026StatsToRowGeneratedComponent(stats) {
   }
 }
 let closure_3 = ["powerLevel", "powerLevelUnits"];
-const CheckpointConstants = fn(6118);
+const CheckpointConstants = fn(6119);
 ({
   CHECKPOINT_2026_POWER_BAR_MAX_FILLED_UNITS: hasOwnProperty,
   CHECKPOINT_2026_POWER_BAR_MIN_FILLED_UNITS: closure_6,
@@ -176,9 +176,9 @@ const CheckpointConstants = fn(6118);
   CheckpointVersions: closure_9,
 } = CheckpointConstants);
 let items = [fn(5402).TimeUnits.HOURS, fn(5402).TimeUnits.MINUTES];
-const items1 = [fn(6142).CheckpointCardTypes.DEFAULT, fn(6142).CheckpointCardTypes.CHARACTER_ONLY];
+const items1 = [fn(6143).CheckpointCardTypes.DEFAULT, fn(6143).CheckpointCardTypes.CHARACTER_ONLY];
 const set = new Set(items1);
-const items2 = [fn(6142).CheckpointCardTypes.DEFAULT, fn(6142).CheckpointCardTypes.STATS_ONLY];
+const items2 = [fn(6143).CheckpointCardTypes.DEFAULT, fn(6143).CheckpointCardTypes.STATS_ONLY];
 const set1 = new Set(items2);
 const items3 = [128, 256, 512, 768, 1024];
 const items4 = [...items3];

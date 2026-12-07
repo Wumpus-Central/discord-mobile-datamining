@@ -9,6 +9,7 @@ export const GameServerStatus = {
   MISSING_STOCK: "missing_stock",
   SLEEPING: "sleeping",
   OFFLINE: "offline",
+  SUSPENDED: "suspended",
   ONLINE: "online",
   DELETED: "deleted",
   PROVIDER_ERRORED: "provider_errored",

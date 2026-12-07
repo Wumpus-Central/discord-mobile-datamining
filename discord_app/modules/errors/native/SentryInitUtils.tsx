@@ -575,8 +575,8 @@ function trackCrash(event, hint, arg2) {
   }
   items[1] = "level:" + level;
   obj6.tags = items;
-  tmp26(5943).increment(obj6, true);
-  const tmp26Result = tmp26(5943);
+  tmp26(5944).increment(obj6, true);
+  const tmp26Result = tmp26(5944);
 }
 const NativeModules = fn(17).NativeModules;
 const Constants = fn(1071);
@@ -669,13 +669,13 @@ export function initSentry() {
               tunnel: `/error-reporting-proxy/${str2}`,
               autoInitializeNativeSdk: false,
               beforeSend,
-              dist: "35820700000000",
+              dist: "35920100000000",
               dsn: SentryStaffDsn,
               environment: ReleaseChannel,
               tracesSampleRate: 0,
               sampleRate: 1,
               ignoreErrors,
-              release: "discord_android@358.7.0-2+358207",
+              release: "discord_android@359.1.0-2+359201",
               tracePropagationTargets: null,
               integrations: null,
               beforeBreadcrumb: null,
@@ -710,7 +710,7 @@ export function initSentry() {
             };
             tmp15Result13.init(obj3);
             const tmp15Result16 = _mod674;
-            _mod674.setTag("buildNumber", "35820700000000");
+            _mod674.setTag("buildNumber", "35920100000000");
             const tmp15Result17 = _mod674;
             _mod674.setTag("appVersion", constants.Version);
             const tmp15Result18 = _mod674;

@@ -44,7 +44,7 @@ function ForumPostUsername(arg0) {
         const obj4 = { style: null, children: null };
         const items2 = [tmp.roleDotContainer, roleDotStyle];
         obj4.style = items2;
-        const obj5 = { size: "small", color: authorColor, colors: authorColors };
+        const obj5 = { size: "small", guildId: thread.guild_id, color: authorColor, colors: authorColors };
         obj4.children = timestampProducer(native.RoleDot, obj5);
         tmp23 = timestampProducer(View, obj4);
       }
@@ -74,7 +74,7 @@ function ForumPostUsername(arg0) {
   const tmp2Result = initialize;
 }
 const View = fn(17).View;
-const useForumChannelStore = fn(12306).useForumChannelStore;
+const useForumChannelStore = fn(12342).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);

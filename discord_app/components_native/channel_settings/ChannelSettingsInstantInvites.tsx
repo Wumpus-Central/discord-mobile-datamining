@@ -10,10 +10,10 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 const require = globalThis.__r;
 const InstantInviteDefault = InstantInvite;
 
-const FastestListDefault = tmp2(7368);
-const _modDef10685 = tmp2(10685);
-const _modDef10686 = tmp2(10686);
-const InstantInviteSelfMeasurerDefault = tmp2(19567);
+const FastestListDefault = tmp2(7369);
+const _modDef10721 = tmp2(10721);
+const _modDef10722 = tmp2(10722);
+const InstantInviteSelfMeasurerDefault = tmp2(19612);
 require = fn;
 const View = fn(17).View;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
@@ -117,7 +117,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }, items7);
   if (!loading) {
     if (0 === memo1.length) {
-      const obj5 = { lightSource: _modDef10685, darkSource: _modDef10686, title: null, body: null };
+      const obj5 = { lightSource: _modDef10721, darkSource: _modDef10722, title: null, body: null };
       const intl = tmpResult(1113).intl;
       obj5.title = intl.string(tmpResult(1113).t["+nLJkZ"]);
       const intl2 = tmpResult(1113).intl;
@@ -142,7 +142,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   }
   const obj8 = { style: tmp.content, children: null };
   tmp = closure_9;
-  const items8 = [closure_9(tmpResult(7351).SceneLoadingIndicator, {})];
+  const items8 = [closure_9(tmpResult(7352).SceneLoadingIndicator, {})];
   tmpResult = null;
   if (memo1.length > 0) {
     tmp2 = InstantInviteSelfMeasurerDefault;

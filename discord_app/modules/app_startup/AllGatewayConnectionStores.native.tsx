@@ -73,6 +73,7 @@ import ChannelListStore from "../guild_sidebar/ChannelListStore.tsx";
 import GuildThemeRuntimeStore from "../guild_themes/GuildThemeRuntimeStore.tsx";
 import GuildMediaStateStore from "../guilds_bar/GuildMediaStateStore.tsx";
 import DataHarvestStore from "../harvester/DataHarvestStore.tsx";
+import HomeRecentMessagesStore from "../home/HomeRecentMessagesStore.tsx";
 import ICYMIStore from "../icymi/ICYMIStore.tsx";
 import RecentMentionsStore from "../inbox/RecentMentionsStore.tsx";
 import SuggestedSearchStore from "../intelligence_layer/search/SuggestedSearchStore.tsx";

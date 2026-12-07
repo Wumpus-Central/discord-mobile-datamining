@@ -226,10 +226,10 @@ export default function ConjureNativeControlOverlay(arg0) {
           return sharedValue.set(nativeEvent.nativeEvent.layout.height);
         };
         if (tmp8) {
-          let tmp46Result = closure_6(tmp2(15322).AILoader, { size: 12, color: "text-overlay-light" });
+          let tmp46Result = closure_6(tmp2(15366).AILoader, { size: 12, color: "text-overlay-light" });
         } else {
           const obj8 = { size: "sm", color: tmp25(575).colors.TEXT_OVERLAY_LIGHT };
-          tmp46Result = closure_6(tmp2(17835).SparklesIcon, obj8);
+          tmp46Result = closure_6(tmp2(17884).SparklesIcon, obj8);
         }
         const items11 = [tmp46Result, ,];
         const obj9 = {
@@ -248,7 +248,7 @@ export default function ConjureNativeControlOverlay(arg0) {
         }
         obj9.accessibilityLabel = combined;
         obj9.children = stringResult;
-        items11[1] = closure_6(tmp2(5707).Text, obj9);
+        items11[1] = closure_6(tmp2(5708).Text, obj9);
         let tmp46Result3 = null;
         if (tmp8) {
           tmp46Result3 = null;
@@ -259,7 +259,7 @@ export default function ConjureNativeControlOverlay(arg0) {
             obj11.text = intl3.string(tmp25(4338).oU59sU);
             obj11.loading = stopping;
             obj11.onPress = stop;
-            obj10.children = closure_6(tmp2(5721).Button, obj11);
+            obj10.children = closure_6(tmp2(5722).Button, obj11);
             tmp46Result3 = closure_6(tmp34, obj10);
           }
         }

@@ -90,17 +90,17 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     return () => {
       closure_1_9.current = false;
       if (ref.current) {
-        size(5616).hideActionSheet(projectId(19017).CONJURE_DESIGN_REMARK_SHEET_KEY);
-        const obj = size(5616);
+        size(5617).hideActionSheet(projectId(19062).CONJURE_DESIGN_REMARK_SHEET_KEY);
+        const obj = size(5617);
       }
     };
   }, []);
   const items1 = [projectId];
   const effect2 = noop.useEffect(
     () => () => {
-      const result = projectId(7829).inspectConjurePreviewPoint(
+      const result = projectId(7830).inspectConjurePreviewPoint(
         closure_1_0,
-        projectId(15024).CONJURE_INSPECT_CLEAR_POINT,
+        projectId(15068).CONJURE_INSPECT_CLEAR_POINT,
       );
     },
     items1,
@@ -145,7 +145,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
         point.y = Math.round(nativeEvent.nativeEvent.locationY);
         closure_4(point);
         closure_8(false);
-        const result = projectId(7829).inspectConjurePreviewPoint(point, point);
+        const result = projectId(7830).inspectConjurePreviewPoint(point, point);
         result.then((status) => {
           if (ref.current) {
             closure_4(null);
@@ -174,7 +174,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
             closure_8(true);
           }
         });
-        const obj2 = projectId(7829);
+        const obj2 = projectId(7830);
       }
     }
   }, items4);
@@ -229,7 +229,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     items6[1] = null;
     const obj5 = { style: tmp.hint, accessibilityLiveRegion: "polite", children: null };
     const obj6 = { variant: "body-sm/medium", color: "text-default", style: tmp.hintText, children: stringResult };
-    obj5.children = tmp24(tmp16(5707).Text, obj6);
+    obj5.children = tmp24(tmp16(5708).Text, obj6);
     items6[2] = tmp24(tmp27, obj5);
     obj2.children = items6;
     obj.children = closure_9(tmp27, obj2);

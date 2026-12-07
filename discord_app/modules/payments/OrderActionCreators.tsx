@@ -621,14 +621,14 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
     }
   }
 };
-const OrderConstants = fn(5978);
+const OrderConstants = fn(5979);
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 let closure_5 = OrderConstants.ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
 const Endpoints = fn(1071).Endpoints;
 let closure_7 = new LoggerDefault("OrderActionCreators");
 let obj = {
-  [SPENDING_LIMIT_REACHED]: fn(5862).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
-  [SPENDING_LIMIT_WILL_EXCEED]: fn(5862).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
+  [SPENDING_LIMIT_REACHED]: fn(5863).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
+  [SPENDING_LIMIT_WILL_EXCEED]: fn(5863).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
 };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;

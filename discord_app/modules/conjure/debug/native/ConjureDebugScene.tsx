@@ -16,7 +16,7 @@ import ConjureDebugStore from "../ConjureDebugStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ConjureConnectionStore = fn(7799);
+const ConjureConnectionStore = fn(7800);
 ({ openConjureBuilder: metroImportDefault, subscribeDebugBacklog: closure_8 } = ConjureConnectionStore);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);

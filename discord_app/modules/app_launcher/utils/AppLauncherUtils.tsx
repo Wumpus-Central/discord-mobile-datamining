@@ -65,7 +65,7 @@ function getShelfBadgeTypeIfActive(application) {
 }
 let closure_3 = ["fakeAppIconURL"];
 const ApplicationFlags = fn(1071).ApplicationFlags;
-const BuiltInSectionId = fn(6672).BuiltInSectionId;
+const BuiltInSectionId = fn(6673).BuiltInSectionId;
 const MessageSendLocation = fn(5191).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherUtils.tsx");

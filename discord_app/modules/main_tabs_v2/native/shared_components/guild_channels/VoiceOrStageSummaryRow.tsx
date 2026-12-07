@@ -131,7 +131,7 @@ export default noop.memo(function VoiceOrStageSummaryRow(layout) {
     let obj6 = {
       size: tmp(tmp2[7]).Icon.Sizes.CUSTOM,
       style: { height: 14, width: 14 },
-      source: require("../../../../../../_runtime/metro/19374__.js"),
+      source: require("../../../../../../_runtime/metro/19419__.js"),
     };
     const items4 = [closure_4(tmp(tmp2[7]).Icon, obj6)];
     let obj7 = { variant: "body-sm/semibold", style: { marginLeft: 4 }, children: audienceCount };

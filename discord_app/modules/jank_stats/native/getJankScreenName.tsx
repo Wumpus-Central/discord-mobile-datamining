@@ -216,12 +216,7 @@ export default function getJankScreenName() {
         obj7.chatScreens = mapped.join(",");
         ({ focused, rendered } = obj7);
         if (0 === focused.length) {
-          let obj9 = {
-            screen,
-            expectedScreenIds: "",
-            focusedRoute: "t",
-            chatScreens: "SOUNDBOARD_MOBILE_FLOATING_CTA",
-          };
+          let obj9 = { screen, expectedScreenIds: "", focusedRoute: "t", chatScreens: "Captcha Test Tool" };
           let obj10 = obj9;
         } else {
           obj10 = {

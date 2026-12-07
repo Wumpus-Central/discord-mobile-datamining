@@ -281,8 +281,8 @@ function CurrentUserVoiceSettings(channel) {
   ({ user, style } = channel);
   const tmp = closure_15();
   let tmp9Result = dependencyMap;
-  const trackUserProfileAction = channel(8827).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const obj = channel(8827);
+  const trackUserProfileAction = channel(8828).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const obj = channel(8828);
   items = [MediaEngineStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => selfMute.isSelfMute());
   const obj2 = channel(504);
@@ -315,9 +315,9 @@ function CurrentUserVoiceSettings(channel) {
     }
     const obj5 = { label: stringResult, icon: null, onPress: null };
     if (stateFromStores) {
-      let MicrophoneIcon = tmp2(9249).MicrophoneSlashIcon;
+      let MicrophoneIcon = tmp2(9250).MicrophoneSlashIcon;
     } else {
-      MicrophoneIcon = tmp2(12507).MicrophoneIcon;
+      MicrophoneIcon = tmp2(12551).MicrophoneIcon;
     }
     const obj6 = { children: null };
     obj5.icon = MicrophoneIcon;
@@ -325,11 +325,11 @@ function CurrentUserVoiceSettings(channel) {
       trackUserProfileAction({ action: "MUTE" });
       AudioActionCreatorsDefault.toggleSelfMute();
     };
-    obj6.children = closure_13(tmp2(7659).UserProfileFormRow, obj5, "mute");
-    tmp9Result = closure_13(tmp2(7659).UserProfileCardRows, obj6);
+    obj6.children = closure_13(tmp2(7660).UserProfileFormRow, obj5, "mute");
+    tmp9Result = closure_13(tmp2(7660).UserProfileCardRows, obj6);
     obj4.children = tmp9Result;
-    closure_13(trackUserProfileAction(7659), obj4);
-    const tmp6Result = trackUserProfileAction(7659);
+    closure_13(trackUserProfileAction(7660), obj4);
+    const tmp6Result = trackUserProfileAction(7660);
   }
   return tmp8;
 }

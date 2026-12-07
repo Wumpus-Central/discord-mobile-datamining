@@ -1,5 +1,4 @@
 // discord_app/modules/build_overrides/BuildOverrideUtils.tsx
-import Constants from "../../Constants.tsx";
 import GlobalUtils from "../../utils/GlobalUtils.tsx";
 import HTTPUtils from "../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import BuildOverrideConstants from "BuildOverrideConstants.tsx";
@@ -12,7 +11,6 @@ import PlatformUtils from "../../utils/PlatformUtils.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
 let closure_4 = BuildOverrideConstants.BUILD_OVERRIDE_COOKIE_NAME;
-const PRIMARY_DOMAIN = Constants.PRIMARY_DOMAIN;
 let ClientInfoUtils = ClientInfoUtils_mod;
 ClientInfoUtils = ClientInfoUtils.getConstants();
 if (PlatformUtils.isAndroid()) {

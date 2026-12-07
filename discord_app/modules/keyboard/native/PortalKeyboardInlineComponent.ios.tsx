@@ -12,13 +12,13 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
   messagesRef = messagesRef.messagesRef;
   noop = undefined;
   const id = noop.useId();
-  const tmp2 = id(5774)();
+  const tmp2 = id(5775)();
   dependencyMap = tmp2;
-  let tmp4 = id(6936)({ includeCustomKeyboard: false });
+  let tmp4 = id(6937)({ includeCustomKeyboard: false });
   noop = tmp4;
   let tmp3 = id(2026)();
-  const keyboardContextForType = messagesRef(5774).useKeyboardContextForType(messagesRef(1631).KeyboardTypes.SYSTEM);
-  id(5716)(() => () => {
+  const keyboardContextForType = messagesRef(5775).useKeyboardContextForType(messagesRef(1631).KeyboardTypes.SYSTEM);
+  id(5717)(() => () => {
     const PortalKeyboardUIStore = messagesRef(dependencyMap[8]).PortalKeyboardUIStore;
     field = PortalKeyboardUIStore.getField("keyboard");
     let tmp4 = null != field;
@@ -32,9 +32,9 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
       const tmpResult2 = messagesRef(dependencyMap[8]);
     }
   });
-  let PortalKeyboardUIStore = messagesRef(5775).PortalKeyboardUIStore;
+  let PortalKeyboardUIStore = messagesRef(5776).PortalKeyboardUIStore;
   let field = PortalKeyboardUIStore.useField("keyboard");
-  const PortalKeyboardUIStore2 = messagesRef(5775).PortalKeyboardUIStore;
+  const PortalKeyboardUIStore2 = messagesRef(5776).PortalKeyboardUIStore;
   const field1 = PortalKeyboardUIStore2.useField("state");
   noop.useRef(false);
   items = [messagesRef.channelId, id, field, field1, tmp2, messagesRef, keyboardContextForType, tmp3, tmp4];
@@ -43,7 +43,7 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
     if (null != field) {
       if (null == field.handlerId) {
         if (null != field) {
-          if (field1 === messagesRef(5778).PortalKeyboardState.REQUEST_OPEN) {
+          if (field1 === messagesRef(5779).PortalKeyboardState.REQUEST_OPEN) {
             const current4 = messagesRef.current;
             let chatRef;
             if (current4 != null) {
@@ -52,30 +52,30 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
             if (null != chatRef) {
               const tmp38 = field(chatRef.current);
               if (null != tmp38) {
-                const result = messagesRef(5775).handlePortalKeyboardOpen(id);
+                const result = messagesRef(5776).handlePortalKeyboardOpen(id);
                 ref.current = true;
-                const obj2 = messagesRef(5775);
+                const obj2 = messagesRef(5776);
                 const DCDChatManager3 = keyboardContextForType.DCDChatManager;
                 const result1 = DCDChatManager3.customKeyboardWillShow(
                   tmp38,
-                  messagesRef(11578).getKeyboardActionSheetHeight().minimum,
+                  messagesRef(11615).getKeyboardActionSheetHeight().minimum,
                   0.25,
                   7,
                 );
-                const obj3 = messagesRef(11578);
+                const obj3 = messagesRef(11615);
               }
             }
           }
         }
         if (dependencyMap === messagesRef(1631).KeyboardTypes.SYSTEM) {
           if (keyboardContextForType.keyboardWillOpen) {
-            if (field1 !== messagesRef(5778).PortalKeyboardState.REQUEST_CLOSE) {
+            if (field1 !== messagesRef(5779).PortalKeyboardState.REQUEST_CLOSE) {
               const _setTimeout = setTimeout;
-              messagesRef = setTimeout(messagesRef(5775).closePortalKeyboardRequest, 250);
+              messagesRef = setTimeout(messagesRef(5776).closePortalKeyboardRequest, 250);
               return () => clearTimeout(closure_0);
             }
           }
-          messagesRef(5775).closePortalKeyboard();
+          messagesRef(5776).closePortalKeyboard();
           const current3 = messagesRef.current;
           let chatRef1;
           if (current3 != null) {
@@ -89,7 +89,7 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
               const result2 = DCDChatManager.customKeyboardWillHide(tmp21, 0.25, 7);
             }
           }
-          const obj = messagesRef(5775);
+          const obj = messagesRef(5776);
         }
       }
     } else {

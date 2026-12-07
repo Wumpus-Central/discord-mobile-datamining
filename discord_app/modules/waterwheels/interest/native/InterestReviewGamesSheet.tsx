@@ -49,11 +49,11 @@ export default function InterestReviewGamesSheet(onRemove) {
   let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: null };
   const intl2 = onRemove(1113).intl;
   obj4.children = intl2.string(_modDef2682.FMkmoG);
-  items = [closure_6(onRemove(5707).Heading, obj4)];
+  items = [closure_6(onRemove(5708).Heading, obj4)];
   let obj5 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl3 = onRemove(1113).intl;
   obj5.children = intl3.format(onRemove(1113).t.DbUmqv, { num: arr.length });
-  items[1] = closure_6(onRemove(5707).Text, obj5);
+  items[1] = closure_6(onRemove(5708).Text, obj5);
   obj3.children = items;
   const items1 = [closure_7(View, obj3)];
   const obj7 = {
@@ -94,5 +94,5 @@ export default function InterestReviewGamesSheet(onRemove) {
   items1[1] = closure_6(GameProfileHorizontalScrollViewDefault, obj7);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
-  return closure_6(onRemove(7650).ActionSheet, obj);
+  return closure_6(onRemove(7651).ActionSheet, obj);
 }

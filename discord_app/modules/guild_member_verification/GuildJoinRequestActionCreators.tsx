@@ -369,8 +369,8 @@ let closure_13 = async function _updateGuildJoinRequest() {
       obj2.title = intl.string(closure_1_0(1113).t.DxJj4e);
       const intl2 = closure_1_0(1113).intl;
       obj2.body = intl2.string(closure_1_0(1113).t.rSAOk9);
-      closure_1_1(5614).show(obj2);
-      const obj = closure_1_1(5614);
+      closure_1_1(5615).show(obj2);
+      const obj = closure_1_1(5615);
     }
     return Promise.reject(error);
   });

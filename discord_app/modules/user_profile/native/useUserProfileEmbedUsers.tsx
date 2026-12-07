@@ -1,6 +1,7 @@
 // discord_app/modules/user_profile/native/useUserProfileEmbedUsers.tsx
 import UserProfileEmbedUsers from "UserProfileEmbedUsers.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
+import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildMemberStore from "../../../stores/GuildMemberStore.tsx";
@@ -27,6 +28,7 @@ export default function useUserProfileEmbedUsers(arg0, arg1, arg2) {
     GuildMemberStore,
     ChannelStore,
     RelationshipStore,
+    UserSettingsProtoStore,
     memo,
   ];
   const items2 = [memo, arg1, arg2];

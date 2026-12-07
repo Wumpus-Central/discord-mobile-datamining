@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/ImageLockIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod6732 from "../../../../../../../_runtime/metro/06732__.js";
+import _mod6733 from "../../../../../../../_runtime/metro/06733__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -16,5 +16,5 @@ export function ImageLockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6732, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6733, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

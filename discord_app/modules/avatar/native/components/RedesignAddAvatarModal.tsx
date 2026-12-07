@@ -74,7 +74,7 @@ export default function RedesignAddAvatarModal(route) {
             const obj7 = { size };
             dependencyMap = 1;
             c3 = 1;
-            const obj9 = { value: tmp2(6525).openImagePicker(obj7), done: false };
+            const obj9 = { value: tmp2(6526).openImagePicker(obj7), done: false };
             return obj9;
           }
         } else if (arg0 === 1) {
@@ -90,23 +90,23 @@ export default function RedesignAddAvatarModal(route) {
             pendingImage = undefined;
             if (null != base64) {
               const obj11 = { imageUri: base64, description: null };
-              const obj = tmp2(16384);
-              obj11.description = tmp2(8648).generateAvatarDescription();
+              const obj = tmp2(16441);
+              obj11.description = tmp2(8649).generateAvatarDescription();
               pendingImage = obj.createPendingImage(obj11);
-              const obj3 = tmp2(8648);
+              const obj3 = tmp2(8649);
             }
             closure_128_1 = pendingImage;
             const obj12 = { avatar: closure_128_1 };
-            tmp2(8643).setPendingChanges(obj12);
-            const obj4 = tmp2(8643);
+            tmp2(8644).setPendingChanges(obj12);
+            const obj4 = tmp2(8644);
             let str = "set";
             if (null == closure_128_1) {
               str = "remove";
             }
-            const result = tmp2(8645).announcePendingAvatarChange(str);
+            const result = tmp2(8646).announcePendingAvatarChange(str);
             closure_129_3(undefined);
             c3 = 3;
-            const obj6 = tmp2(8645);
+            const obj6 = tmp2(8646);
           }
           closure_129_1(true);
         }
@@ -123,37 +123,46 @@ export default function RedesignAddAvatarModal(route) {
   closure_3 = tmp6;
   const tmp2 = pendingImage(noop.useState(false), 2);
   items = [UserProfileSettingsStore];
-  pendingImage = undefined;
   const stateFromStores = onComplete(selectedAvatar[10]).useStateFromStores(
     items,
     () => pendingChanges.getPendingChanges().pendingAvatar,
   );
-  if (null != selectedAvatar) {
-    let obj2 = { imageUri: tmp9(tmp8[12]).DEFAULT_AVATARS[selectedAvatar], description: null };
-    const tmp9Result = tmp9(tmp8[11]);
-    obj2.description = tmp9(tmp8[13]).generateAvatarDescription();
-    pendingImage = tmp9Result.createPendingImage(obj2);
+  let obj = onComplete(selectedAvatar[10]);
+  const defaultAvatar = onComplete(selectedAvatar[11]).getDefaultAvatar(selectedAvatar);
+  pendingImage = undefined;
+  if (null != defaultAvatar) {
+    let obj3 = { imageUri: defaultAvatar.dataUri, description: null };
+    const tmp9Result = tmp9(tmp8[12]);
+    obj3.description = tmp9(tmp8[13]).generateAvatarDescription();
+    pendingImage = tmp9Result.createPendingImage(obj3);
     const tmp9Result3 = tmp9(tmp8[13]);
   }
   if (pendingImage == null) {
     pendingImage = stateFromStores;
   }
-  let obj = onComplete(selectedAvatar[10]);
-  let imageUri;
-  if (pendingImage != null) {
-    imageUri = pendingImage.imageUri;
+  let source;
+  if (defaultAvatar != null) {
+    source = defaultAvatar.source;
   }
-  let obj3 = { style: tmp.container, alwaysBounceVertical: false, contentContainerStyle: null, children: null };
+  if (source == null) {
+    let imageUri;
+    if (pendingImage != null) {
+      imageUri = pendingImage.imageUri;
+    }
+    source = tmp9(tmp8[14]).memoizedImageSource(imageUri);
+    const tmp9Result4 = tmp9(tmp8[14]);
+  }
+  let obj4 = { style: tmp.container, alwaysBounceVertical: false, contentContainerStyle: null, children: null };
   const items1 = [tmp.contentContainer];
-  let obj4 = { paddingBottom: null, paddingHorizontal: null };
-  const tmp9Result4 = onComplete(selectedAvatar[14]);
-  obj4.paddingBottom = require("useSafeAreaInsets")().bottom + require("native").space.PX_16;
-  obj4.paddingHorizontal = require("native").space.PX_16;
-  items1[1] = obj4;
-  obj3.contentContainerStyle = items1;
-  let obj5 = { style: tmp.headerContainer, children: null };
-  let obj6 = { children: null };
-  let obj7 = {
+  let obj2 = onComplete(selectedAvatar[11]);
+  items1[1] = {
+    paddingBottom: require("useSafeAreaInsets")().bottom + require("native").space.PX_16,
+    paddingHorizontal: require("native").space.PX_16,
+  };
+  obj4.contentContainerStyle = items1;
+  let obj6 = { style: tmp.headerContainer, children: null };
+  let obj7 = { children: null };
+  const obj8 = {
     style: tmp.title,
     accessibilityRole: "header",
     variant: "heading-xl/semibold",
@@ -161,58 +170,59 @@ export default function RedesignAddAvatarModal(route) {
     children: null,
   };
   const intl = tmp9(tmp8[19]).intl;
-  obj7.children = intl.string(onComplete(selectedAvatar[19]).t.XQRWvR);
-  const items2 = [closure_10(onComplete(selectedAvatar[18]).Text, obj7)];
-  const obj8 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: null };
+  obj8.children = intl.string(onComplete(selectedAvatar[19]).t.XQRWvR);
+  const items2 = [closure_10(onComplete(selectedAvatar[18]).Text, obj8)];
+  let obj9 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: null };
   const intl2 = tmp9(tmp8[19]).intl;
-  obj8.children = intl2.string(onComplete(selectedAvatar[19]).t.fH9TLT);
-  items2[1] = closure_10(onComplete(selectedAvatar[18]).Text, obj8);
-  obj6.children = items2;
-  const items3 = [closure_11(closure_6, obj6), ,];
-  const memoizedImageSourceResult = onComplete(selectedAvatar[14]).memoizedImageSource(imageUri);
-  items3[1] = closure_10(require("TouchableUploadAvatar"), {
-    avatarSource: onComplete(selectedAvatar[14]).memoizedImageSource(imageUri),
-    showPendingAvatar: null != pendingImage,
-    onSelectAvatar: function handleSelectAvatar() {
-      const self = this;
-      const apply = closure_5.apply;
-      if (typeof apply === "unknown") {
-        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-      } else {
-        applyArgumentsResult = apply(self, arguments);
-      }
-      return applyArgumentsResult;
-    },
-  });
-  let obj10 = { style: tmp.errorContainer, children: null };
-  if (tmp17Result) {
-    let obj11 = { variant: "body-sm/medium", color: "text-feedback-critical", children: null };
+  obj9.children = intl2.string(onComplete(selectedAvatar[19]).t.fH9TLT);
+  items2[1] = closure_10(onComplete(selectedAvatar[18]).Text, obj9);
+  obj7.children = items2;
+  const items3 = [
+    closure_11(closure_6, obj7),
+    closure_10(require("TouchableUploadAvatar"), {
+      avatarSource: source,
+      showPendingAvatar: null != pendingImage,
+      onSelectAvatar: function handleSelectAvatar() {
+        const self = this;
+        const apply = closure_5.apply;
+        if (typeof apply === "unknown") {
+          let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+        } else {
+          applyArgumentsResult = apply(self, arguments);
+        }
+        return applyArgumentsResult;
+      },
+    }),
+  ];
+  let obj11 = { style: tmp.errorContainer, children: null };
+  if (tmp18Result) {
+    let obj12 = { variant: "body-sm/medium", color: "text-feedback-critical", children: null };
     const intl3 = tmp9(tmp8[19]).intl;
-    obj11.children = intl3.string(tmp9(tmp8[19]).t.XyLlVm);
-    tmp17Result = closure_10(tmp9(tmp8[18]).Text, obj11);
+    obj12.children = intl3.string(tmp9(tmp8[19]).t.XyLlVm);
+    tmp18Result = closure_10(tmp9(tmp8[18]).Text, obj12);
   }
-  obj10.children = tmp17Result;
-  items3[2] = closure_10(closure_6, obj10);
-  obj5.children = items3;
+  obj11.children = tmp18Result;
+  items3[2] = closure_10(closure_6, obj11);
+  obj6.children = items3;
   const items4 = [
-    closure_11(closure_6, obj5),
+    closure_11(closure_6, obj6),
     closure_10(require("PresetAvatarSelect"), { onAvatarSelect: tmp4[1], selectedAvatar }),
     closure_10(closure_6, { style: tmp.growContainer }),
   ];
-  const obj13 = { style: tmp.buttonContainer, children: null };
-  const obj14 = { variant: "primary", size: "lg", text: null, onPress: null, disabled: null };
+  const obj14 = { style: tmp.buttonContainer, children: null };
+  const obj15 = { variant: "primary", size: "lg", text: null, onPress: null, disabled: null };
   const intl4 = tmp9(tmp8[19]).intl;
-  obj14.text = intl4.string(onComplete(selectedAvatar[19]).t.PDTjLN);
-  obj14.onPress = function onPress() {
+  obj15.text = intl4.string(onComplete(selectedAvatar[19]).t.PDTjLN);
+  obj15.onPress = function onPress() {
     let fn = onComplete;
     if (null == onComplete) {
       fn = () => {};
     }
     return AddAvatarModalActionCreators.handlePressNext(pendingImage, first, fn);
   };
-  obj14.disabled = null == pendingImage;
-  obj13.children = closure_10(onComplete(selectedAvatar[21]).Button, obj14);
-  items4[3] = closure_10(closure_6, obj13);
-  obj3.children = items4;
-  return closure_11(closure_7, obj3);
+  obj15.disabled = null == pendingImage;
+  obj14.children = closure_10(onComplete(selectedAvatar[21]).Button, obj15);
+  items4[3] = closure_10(closure_6, obj14);
+  obj4.children = items4;
+  return closure_11(closure_7, obj4);
 }

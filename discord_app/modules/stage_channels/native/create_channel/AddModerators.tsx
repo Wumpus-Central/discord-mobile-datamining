@@ -7,7 +7,7 @@ import GuildStore from "../../../../stores/GuildStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const RowType = fn(7947).RowType;
+const RowType = fn(7948).RowType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const createStyles = fn(5186);
@@ -43,17 +43,17 @@ export default function AddModerators(guildId) {
     const mapped = found.map((row) => {
       row = row.row;
       if (row.rowType === constants.ROLE) {
-        let moderatorOverwrite = guildId(6023).createModeratorOverwrite(
+        let moderatorOverwrite = guildId(6024).createModeratorOverwrite(
           row.id,
           guildId(2122).PermissionOverwriteType.ROLE,
         );
-        const obj2 = guildId(6023);
+        const obj2 = guildId(6024);
       } else {
-        moderatorOverwrite = guildId(6023).createModeratorOverwrite(
+        moderatorOverwrite = guildId(6024).createModeratorOverwrite(
           row.id,
           guildId(2122).PermissionOverwriteType.MEMBER,
         );
-        const obj = guildId(6023);
+        const obj = guildId(6024);
       }
       return moderatorOverwrite;
     });

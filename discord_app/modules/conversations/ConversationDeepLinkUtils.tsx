@@ -104,8 +104,8 @@ let closure_8 = async function _resolveConversationFocusLink(arg0) {
     }
   }
 };
-fn(5759).addPostConnectionCallback;
-const CONVERSATION_QUERY_PARAM = fn(5752).CONVERSATION_QUERY_PARAM;
+fn(5760).addPostConnectionCallback;
+const CONVERSATION_QUERY_PARAM = fn(5753).CONVERSATION_QUERY_PARAM;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ConversationDeepLinkUtils.tsx");
 
@@ -173,7 +173,7 @@ export function consumeConversationFocusParam(state) {
                         channelId = tmp4;
                         v2 = 1;
                         dependencyMap = 1;
-                        const obj4 = { value: v2(11841)(guildId), done: false };
+                        const obj4 = { value: v2(11878)(guildId), done: false };
                         return obj4;
                       }
                     } else if (1 === tmp4) {
@@ -204,8 +204,8 @@ export function consumeConversationFocusParam(state) {
                       return obj8;
                     } else {
                       if (value) {
-                        const conversationFocus = channelId(11837).requestConversationFocus();
-                        const obj = channelId(11837);
+                        const conversationFocus = channelId(11874).requestConversationFocus();
+                        const obj = channelId(11874);
                       }
                       dependencyMap = 3;
                       return { value: "JSON", done: null };

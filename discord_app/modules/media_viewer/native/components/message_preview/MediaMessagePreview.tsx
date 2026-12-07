@@ -4,7 +4,7 @@ import nativeDefault from "../../../../../../discord_common/js/packages/tokens/n
 import util from "../../../../../intl/index.native.tsx";
 import _mod1658 from "../../../../../../_runtime/metro/01658__.js";
 import _mod1711 from "../../../../../../_runtime/metro/01711__.js";
-import LegacyBaseButton from "../../../../../../_runtime/06966_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../../_runtime/06967_LegacyBaseButton.js";
 import RowGeneratorDefault from "../../../../messages/native/renderer/RowGenerator.tsx";
 import ReactionActionCreators from "../../../../reactions/ReactionActionCreators.tsx";
 import RowGeneratorTypes from "../../../../messages/native/renderer/RowGeneratorTypes.tsx";

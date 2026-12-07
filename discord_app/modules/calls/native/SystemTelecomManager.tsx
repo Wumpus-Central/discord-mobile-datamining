@@ -250,7 +250,7 @@ class SystemTelecomManager {
                     if (null != recipientId) {
                       dependencyMap = 2;
                       c4 = 1;
-                      const obj7 = { value: v0(7952).ensurePrivateChannel(recipientId), done: false };
+                      const obj7 = { value: v0(7953).ensurePrivateChannel(recipientId), done: false };
                       return obj7;
                     }
                   }
@@ -259,7 +259,7 @@ class SystemTelecomManager {
                     hasChannelResult = ChannelStore.hasChannel(channelId);
                   }
                   if (hasChannelResult) {
-                    const tmp55 = v0(7954);
+                    const tmp55 = v0(7955);
                     const call2 = tmp55.call;
                     if (typeof call2 === "unknown") {
                       tmp55(tmp57, true);
@@ -280,7 +280,7 @@ class SystemTelecomManager {
               c4 = 3;
               throw value;
             } else if (arg0 !== 2) {
-              const tmp9 = v0(7954);
+              const tmp9 = v0(7955);
               const call = tmp9.call;
               if (typeof call === "unknown") {
                 tmp9(tmp11, true);
@@ -321,7 +321,7 @@ class SystemTelecomManager {
       }
     };
     obj.handleSessionStart = function handleSessionStart() {
-      obj = obj(16195);
+      obj = obj(16251);
       obj.flushCallPushToken();
     };
     obj.handleConnectionOpen = function handleConnectionOpen(user) {
@@ -429,7 +429,7 @@ class SystemTelecomManager {
       const item = voiceStates.forEach((channelId) => {
         channelId = channelId.channelId;
         ({ guildId, userId, sessionId, selfVideo } = channelId);
-        obj = obj(16196);
+        obj = obj(16252);
         if (obj.isSystemTelecomEnabledForChannel(guildId, channelId)) {
           if (null != channelId) {
             if (userId === currentUserId.currentUserId) {
@@ -607,26 +607,26 @@ prototype["startCall"] = function startCall(arg0) {
                 const result = self.updateActiveCallStatus();
                 const obj9 = tmp5(1271);
                 const _HermesInternal = HermesInternal;
-                tmp29(10945).setRequestedBy("call:" + obj6.uuid);
-                const obj10 = tmp29(10945);
+                tmp29(10982).setRequestedBy("call:" + obj6.uuid);
+                const obj10 = tmp29(10982);
                 if (obj11.isSystemTelecomEnabled()) {
-                  const obj2 = tmp3(16194);
+                  const obj2 = tmp3(16250);
                   ({ uuid, handle } = obj6);
-                  const tmp42Result = tmp5(5803);
+                  const tmp42Result = tmp5(5804);
                   const startOutgoingCallResult = obj2.startOutgoingCall(
                     uuid,
                     handle,
-                    tmp5(5803).computeChannelName(obj6.channel, UserStore, RelationshipStore),
+                    tmp5(5804).computeChannelName(obj6.channel, UserStore, RelationshipStore),
                     obj6.video,
                   );
-                  tmp3(16194).setCallMuted(obj6.uuid, obj6.muted);
+                  tmp3(16250).setCallMuted(obj6.uuid, obj6.muted);
                   dependencyMap = 1;
                   c4 = 2;
                   c5 = 1;
                   const obj7 = { value: startOutgoingCallResult, done: false };
                   return obj7;
                 }
-                obj11 = tmp5(16196);
+                obj11 = tmp5(16252);
               }
             }
           }

@@ -45,7 +45,7 @@ export default function useHasNewAdContent() {
     prop = tmp(5019).DismissibleContent.QUEST_HOME_NEW_QUEST_BADGE;
   }
   const tmp6 = _slicedToArray(
-    stateFromStoresArray(9643).useSelectedTimeRecurringDismissibleContent(
+    stateFromStoresArray(9644).useSelectedTimeRecurringDismissibleContent(
       prop,
       { cooldownDurationMs: DAY },
       undefined,

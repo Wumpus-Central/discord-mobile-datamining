@@ -128,7 +128,7 @@ export default function showLongPressURLActionSheet(urlString) {
     items1.unshift(obj8);
   }
   const arraySpreadResult = HermesBuiltin.arraySpread(items, 2);
-  const obj9 = { key: "LongPressUrl", header: null, options: null, hasIcons: false };
+  const obj9 = { key: "LongPressUrl", stackingBehavior: "stack", header: null, options: null, hasIcons: false };
   const obj10 = { title: null, subtitle: null };
   const intl6 = tmp8(tmp9[1]).intl;
   obj10.title = intl6.string(str(channelId[1]).t["5oIOLX"]);

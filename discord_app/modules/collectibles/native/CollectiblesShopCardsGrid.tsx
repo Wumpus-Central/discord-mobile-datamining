@@ -29,7 +29,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const createStyles = fn(5186);
-let obj2 = { rowContainer: { flexDirection: "row", gap: fn(9458).COLLECTIBLES_SHOP_CARD_GAP } };
+let obj2 = { rowContainer: { flexDirection: "row", gap: fn(9459).COLLECTIBLES_SHOP_CARD_GAP } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopCardsGrid.tsx");
@@ -43,7 +43,7 @@ export default function CollectiblesShopCardsGrid(accessibilityLabel) {
   ({ disableBundleStaticBackground: noop, muteBundleStaticBackground: closure_4 } = accessibilityLabel);
   ({ onScroll, paddingTop, paddingBottom, header } = accessibilityLabel);
   const rowContainer = closure_9();
-  const cardLayout = products(17910).useCardLayout();
+  const cardLayout = products(17950).useCardLayout();
   const columns = cardLayout.columns;
   const cardWidth = cardLayout.cardWidth;
   items = [products, columns];
@@ -60,9 +60,9 @@ export default function CollectiblesShopCardsGrid(accessibilityLabel) {
     contentContainerStyle: null,
     children: null,
   };
-  let obj = products(17910);
+  let obj = products(17950);
   obj2.contentContainerStyle = {
-    gap: products(9458).COLLECTIBLES_SHOP_CARD_GAP,
+    gap: products(9459).COLLECTIBLES_SHOP_CARD_GAP,
     paddingTop,
     paddingBottom,
     width: rowWidth,

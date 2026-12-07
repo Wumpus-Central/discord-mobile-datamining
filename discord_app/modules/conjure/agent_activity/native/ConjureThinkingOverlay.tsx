@@ -106,17 +106,17 @@ export default function ConjureThinkingOverlay(projectId) {
   if (tmp5) {
     tmp5 = "end" !== stateFromStores.phase;
   }
-  const text = projectId(18983).useConjureRevealedText(str, { streaming: tmp5 }).text;
+  const text = projectId(19028).useConjureRevealedText(str, { streaming: tmp5 }).text;
   const obj3 = { style: tmp.root, children: null };
   const obj4 = { style: tmp.opaque, children: null };
   const obj5 = { style: tmp.body, children: null };
   const obj6 = { style: tmp.header, children: null };
-  const obj2 = projectId(18983);
-  const items2 = [closure_7(projectId(11047).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND })];
+  const obj2 = projectId(19028);
+  const items2 = [closure_7(projectId(11084).LightbulbIcon, { size: "xs", color: nativeDefault.colors.TEXT_BRAND })];
   const obj8 = { variant: "body-sm/semibold", color: "text-strong", children: null };
   const intl = tmp2(1113).intl;
   obj8.children = intl.string(_modDef4338.XXYIeI);
-  items2[1] = closure_7(projectId(5707).Text, obj8);
+  items2[1] = closure_7(projectId(5708).Text, obj8);
   obj6.children = items2;
   const items3 = [closure_8(closure_5, obj6)];
   if ("" !== text) {
@@ -126,12 +126,12 @@ export default function ConjureThinkingOverlay(projectId) {
     const obj10 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl2 = tmp2(1113).intl;
     obj10.children = intl2.string(_modDef4338.LfoD6c);
-    tmp6Result = closure_7(tmp2(5707).Text, obj10);
+    tmp6Result = closure_7(tmp2(5708).Text, obj10);
   }
   const obj7 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
   items3[1] = tmp6Result;
   obj5.children = items3;
-  obj4.children = closure_7(projectId(6801).Card, {
+  obj4.children = closure_7(projectId(6802).Card, {
     variant: "primary",
     shadow: "high",
     children: closure_8(closure_5, obj5),

@@ -58,7 +58,7 @@ function SuggestionRow(suggestion) {
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SuggestedFriendSource = fn(13582).SuggestedFriendSource;
+const SuggestedFriendSource = fn(13626).SuggestedFriendSource;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5186);
@@ -66,7 +66,7 @@ let obj2 = {
   container: {
     flex: 1,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER,
-    paddingTop: fn(6885).NAV_BAR_HEIGHT + 32,
+    paddingTop: fn(6886).NAV_BAR_HEIGHT + 32,
     justifyContent: "center",
   },
   header: null,
@@ -81,7 +81,7 @@ let obj2 = {
 let obj3 = {
   flex: 1,
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER,
-  paddingTop: fn(6885).NAV_BAR_HEIGHT + 32,
+  paddingTop: fn(6886).NAV_BAR_HEIGHT + 32,
   justifyContent: "center",
 };
 obj2.header = { alignItems: "center", paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_24 };
@@ -128,8 +128,8 @@ export default function ContactSyncSuggestions(friendSuggestions) {
     acc[suggested_user.suggested_user.id] = true;
     return acc;
   }, {});
-  const token = friendSuggestions(5698).useToken(onSubmit(575).colors.BACKGROUND_BASE_LOW);
-  let obj = friendSuggestions(5698);
+  const token = friendSuggestions(5699).useToken(onSubmit(575).colors.BACKGROUND_BASE_LOW);
+  let obj = friendSuggestions(5699);
   items = [friendSuggestions(5183).hexOpacityToRgba(token, 0)];
   let obj2 = friendSuggestions(5183);
   items[1] = friendSuggestions(5183).hexOpacityToRgba(token, 100);
@@ -137,7 +137,7 @@ export default function ContactSyncSuggestions(friendSuggestions) {
   first = tmp4[0];
   noop = tmp4[1];
   let obj3 = friendSuggestions(5183);
-  const fontScale = friendSuggestions(5728).useFontScale();
+  const fontScale = friendSuggestions(5729).useFontScale();
   const sum = onSubmit(575).space.PX_16 + onSubmit(575).space.PX_32 + 40;
   let items1 = [first];
   const sum1 = sum + Math.max(18 * Math.min(fontScale, 2) - 18, 0);
@@ -147,7 +147,7 @@ export default function ContactSyncSuggestions(friendSuggestions) {
     obj[arg0] = !first[arg0];
     closure_4(obj);
   }, items1);
-  let obj4 = friendSuggestions(5728);
+  let obj4 = friendSuggestions(5729);
   let keys = onSubmit(11).keys(first);
   let items2 = [friendSuggestions, first];
   let obj5 = onSubmit(11);
@@ -223,13 +223,13 @@ export default function ContactSyncSuggestions(friendSuggestions) {
   obj7.contentContainerStyle = { paddingHorizontal: onSubmit(575).space.PX_16, paddingBottom: sum1 };
   obj7.data = memo;
   obj7.renderItem = callback1;
-  const items5 = [closure_8(friendSuggestions(7569).FlashList, obj7), ,];
+  const items5 = [closure_8(friendSuggestions(7570).FlashList, obj7), ,];
   const obj9 = { style: tmp.linearGradient, start: null, end: null, pointerEvents: "none", colors: null };
   let obj8 = { paddingHorizontal: onSubmit(575).space.PX_16, paddingBottom: sum1 };
   obj9.start = friendSuggestions(1091).VerticalGradient.START;
   obj9.end = friendSuggestions(1091).VerticalGradient.END;
   obj9.colors = items;
-  items5[1] = closure_8(onSubmit(5734), obj9);
+  items5[1] = closure_8(onSubmit(5735), obj9);
   const obj10 = { style: tmp.redesignButton, children: null };
   const obj11 = { variant: "primary", size: "lg", text: null, onPress: null, disabled: null };
   let intl = friendSuggestions(1113).intl;
@@ -247,7 +247,7 @@ export default function ContactSyncSuggestions(friendSuggestions) {
     });
   };
   obj11.disabled = !someResult;
-  obj10.children = closure_8(friendSuggestions(5721).Button, obj11);
+  obj10.children = closure_8(friendSuggestions(5722).Button, obj11);
   items5[2] = closure_8(onSelect, obj10);
   obj6.children = items5;
   return closure_10(onSelect, obj6);

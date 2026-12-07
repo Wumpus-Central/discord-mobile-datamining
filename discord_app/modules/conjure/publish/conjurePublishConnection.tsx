@@ -39,7 +39,7 @@ function rejectPendingPublishOptions(arg0, arg1) {
 const map = new Map();
 const map1 = new Map();
 const map2 = new Map();
-let set = new Set(fn(10747).CONJURE_PUBLISH_PROGRESS_STAGES);
+let set = new Set(fn(10783).CONJURE_PUBLISH_PROGRESS_STAGES);
 const set1 = new Set(["activity", "automod", "widget", "bot"]);
 const map3 = new Map();
 const size = fn(2);
@@ -154,7 +154,7 @@ export function failPendingSafetyRecheck(projectId) {
                             closure_2_7.delete(closure_1_0);
                             if ("pending" === obj2.status) {
                               let _setTimeout = setTimeout;
-                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F99258 */ function() { ... }, 180000));
+                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F99350 */ function() { ... }, 180000));
                             }
                             let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId: closure_1_0, recheck: obj2 };
                             closure_2_1(closure_2_2[4]).dispatch(obj3);
@@ -269,7 +269,7 @@ export function requestConjureSafetyRecheck(projectId) {
                             closure_2_7.delete(closure_1_0);
                             if ("pending" === obj2.status) {
                               let _setTimeout = setTimeout;
-                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F99258 */ function() { ... }, 180000));
+                              let result = closure_2_7.set(closure_1_0, setTimeout(/* F99350 */ function() { ... }, 180000));
                             }
                             let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId: closure_1_0, recheck: obj2 };
                             closure_2_1(closure_2_2[4]).dispatch(obj3);
@@ -398,7 +398,7 @@ export const publishStepHandlers = {
                                 closure_2_7.delete(closure_1_0);
                                 if ("pending" === obj2.status) {
                                   let _setTimeout = setTimeout;
-                                  let result = closure_2_7.set(closure_1_0, setTimeout(/* F99258 */ function() { ... }, 180000));
+                                  let result = closure_2_7.set(closure_1_0, setTimeout(/* F99350 */ function() { ... }, 180000));
                                 }
                                 let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId: closure_1_0, recheck: obj2 };
                                 closure_2_1(closure_2_2[4]).dispatch(obj3);
@@ -600,100 +600,78 @@ export const publishStepHandlers = {
       DispatcherDefault.dispatch(obj2);
     }
   },
-  publish_status(publish_state, projectId) {
-    DispatcherDefault;
-    let obj = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: projectId.projectId, publishState: null, surface: null, previewAppChannels: null, newAppChannels: null, previewDevicePermissions: null, publishedRevision: null, publishedAt: null, publishing: null, patchNotesSent: null, newUiUnpublished: null, safetyHold: null, voiceChannelPin: null, views: null };
-    if (typeof publish_state.publish_state === "string") {
-      if ("" !== publish_state.publish_state) {
-        let str = publish_state.publish_state;
+  publish_status(publishState, projectId) {
+    const obj2 = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: projectId.projectId, publishState: publishState.publish_state, surface: null, previewAppChannels: null, newAppChannels: null, previewDevicePermissions: null, publishedRevision: null, publishedAt: null, publishing: null, patchNotesSent: null, newUiUnpublished: null, safetyHold: null, voiceChannelPin: null, views: null };
+    const surface = publishState.surface;
+    let tmp2 = null;
+    if (null != surface) {
+      tmp2 = null;
+      if (set1.has(surface)) {
+        tmp2 = surface;
       }
-      obj.publishState = str;
-      const surface = publish_state.surface;
-      let tmp5 = null;
-      if (null != surface) {
-        tmp5 = null;
-        if (set1.has(surface)) {
-          tmp5 = surface;
+    }
+    obj2.surface = tmp2;
+    if (Array.isArray(publishState.preview_app_channels)) {
+      const preview_app_channels = publishState.preview_app_channels;
+      let found = preview_app_channels.filter((item) => typeof item === "string");
+    } else {
+      found = [];
+    }
+    obj2.previewAppChannels = found;
+    if (Array.isArray(publishState.new_app_channels)) {
+      const new_app_channels = publishState.new_app_channels;
+      let found1 = new_app_channels.filter((item) => typeof item === "string");
+    } else {
+      found1 = [];
+    }
+    obj2.newAppChannels = found1;
+    if (Array.isArray(publishState.preview_device_permissions)) {
+      const prop = publishState.preview_device_permissions;
+      let found2 = prop.filter(conjureDevicePermissions.isConjureDevicePermissionName);
+    } else {
+      found2 = [];
+    }
+    obj2.previewDevicePermissions = found2;
+    let published_revision = null;
+    if (typeof publishState.published_revision === "number") {
+      published_revision = publishState.published_revision;
+    }
+    obj2.publishedRevision = published_revision;
+    let published_at = null;
+    if (typeof publishState.published_at === "string") {
+      published_at = publishState.published_at;
+    }
+    obj2.publishedAt = published_at;
+    obj2.publishing = true === publishState.publishing;
+    let flatMapResult;
+    if (Array.isArray(publishState.patch_notes_sent)) {
+      const patch_notes_sent = publishState.patch_notes_sent;
+      flatMapResult = patch_notes_sent.flatMap((published_revision) => {
+        published_revision = undefined;
+        if (published_revision != null) {
+          published_revision = published_revision.published_revision;
         }
-      }
-      obj.surface = tmp5;
-      const _Array = Array;
-      if (Array.isArray(publish_state.preview_app_channels)) {
-        const preview_app_channels = publish_state.preview_app_channels;
-        let found = preview_app_channels.filter((item) => typeof item === "string");
-      } else {
-        found = [];
-      }
-      obj.previewAppChannels = found;
-      const _Array2 = Array;
-      if (Array.isArray(publish_state.new_app_channels)) {
-        const new_app_channels = publish_state.new_app_channels;
-        let found1 = new_app_channels.filter((item) => typeof item === "string");
-      } else {
-        found1 = [];
-      }
-      obj.newAppChannels = found1;
-      const _Array3 = Array;
-      if (Array.isArray(publish_state.preview_device_permissions)) {
-        const prop = publish_state.preview_device_permissions;
-        let found2 = prop.filter(conjureDevicePermissions.isConjureDevicePermissionName);
-      } else {
-        found2 = [];
-      }
-      obj.previewDevicePermissions = found2;
-      let published_revision = null;
-      if (typeof publish_state.published_revision === "number") {
-        published_revision = publish_state.published_revision;
-      }
-      obj.publishedRevision = published_revision;
-      let published_at = null;
-      if (typeof publish_state.published_at === "string") {
-        published_at = publish_state.published_at;
-      }
-      obj.publishedAt = published_at;
-      obj.publishing = true === publish_state.publishing;
-      const _Array4 = Array;
-      let flatMapResult;
-      if (Array.isArray(publish_state.patch_notes_sent)) {
-        const patch_notes_sent = publish_state.patch_notes_sent;
-        flatMapResult = patch_notes_sent.flatMap((published_revision) => {
-          published_revision = undefined;
-          if (published_revision != null) {
-            published_revision = published_revision.published_revision;
-          }
-          if (typeof published_revision === "number") {
-            if (typeof published_revision.guild_id === "string") {
-              if (typeof published_revision.channel_id === "string") {
-                if (typeof published_revision.message_id === "string") {
-                  const obj = { publishedRevision: null, guildId: null, channelId: null, messageId: null };
-                  ({ published_revision: obj.publishedRevision, guild_id: obj.guildId, channel_id: obj.channelId, message_id: obj.messageId } = published_revision);
-                  items = [obj];
-                }
-                return [];
+        if (typeof published_revision === "number") {
+          if (typeof published_revision.guild_id === "string") {
+            if (typeof published_revision.channel_id === "string") {
+              if (typeof published_revision.message_id === "string") {
+                const obj = { publishedRevision: null, guildId: null, channelId: null, messageId: null };
+                ({ published_revision: obj.publishedRevision, guild_id: obj.guildId, channel_id: obj.channelId, message_id: obj.messageId } = published_revision);
+                items = [obj];
               }
+              return [];
             }
           }
-        });
-      }
-      obj.patchNotesSent = flatMapResult;
-      obj.newUiUnpublished = true === publish_state.new_ui_unpublished;
-      obj.safetyHold = true === publish_state.safety_hold;
-      obj.voiceChannelPin = conjureVoiceChannelPin.parseVoiceChannelPinOutcome(publish_state.voice_channel_pin);
-      obj.views = conjureViewsStatus.parseConjureViewsStatus(publish_state);
-      tmp3(obj);
+        }
+      });
     }
-    if (true !== publish_state.published) {
-      let str2 = "nothing_built";
-      if (true === publish_state.has_unpublished_changes) {
-        str2 = "not_live";
-      }
-      str = str2;
-    } else {
-      str = "live_current";
-      if (true === publish_state.has_unpublished_changes) {
-        str = "live_outdated";
-      }
-    }
+    obj2.patchNotesSent = flatMapResult;
+    obj2.newUiUnpublished = true === publishState.new_ui_unpublished;
+    obj2.safetyHold = true === publishState.safety_hold;
+    let obj = DispatcherDefault;
+    obj2.voiceChannelPin = conjureVoiceChannelPin.parseVoiceChannelPinOutcome(publishState.voice_channel_pin);
+    obj2.views = conjureViewsStatus.parseConjureViewsStatus(publishState);
+    obj.dispatch(obj2);
   },
   publish_result(ok, projectId) {
     projectId = projectId.projectId;
@@ -984,26 +962,6 @@ export function rejectPendingPublish(projectId, arg1) {
   const obj2 = { type: "CONJURE_PROJECT_PUBLISH_APPROVAL", projectId, approvalUrl: null };
 }
 export { rejectPendingPatchNotesDraft };
-export function publishStateFromFrame(publish_state) {
-  if (typeof publish_state.publish_state === "string") {
-    if ("" !== publish_state.publish_state) {
-      let str = publish_state.publish_state;
-    }
-    return str;
-  }
-  if (true !== publish_state.published) {
-    let str2 = "nothing_built";
-    if (true === publish_state.has_unpublished_changes) {
-      str2 = "not_live";
-    }
-    str = str2;
-  } else {
-    str = "live_current";
-    if (true === publish_state.has_unpublished_changes) {
-      str = "live_outdated";
-    }
-  }
-}
 export function requestPublishOptions(id) {
   closure_0 = id;
   return new Promise((resolve, reject) => {

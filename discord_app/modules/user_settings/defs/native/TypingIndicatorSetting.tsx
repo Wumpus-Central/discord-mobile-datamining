@@ -3,45 +3,43 @@ import util from "../../../../intl/index.native.tsx";
 import _modDef4340 from "../../../custom_typing_indicator/intl/CustomTypingIndicator.messages.js";
 import UserSettingsProtoActionCreators from "../../UserSettingsProtoActionCreators.tsx";
 import dismissible_content from "../../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
-import CustomTypingIndicatorExperiment from "../../../custom_typing_indicator/CustomTypingIndicatorExperiment.tsx";
 import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge.tsx";
 import CustomTypingIndicatorNewPresetsExperiment from "../../../custom_typing_indicator/CustomTypingIndicatorNewPresetsExperiment.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-const TypingIndicatorSetting = "TypingIndicatorSetting";
-let DismissibleBadgeUtils = fn(16595);
-let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
+let DismissibleBadgeUtils = fn(16644);
+let closure_5 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
   fn(5019).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE,
   function useCanShowLaunchBadge() {
-    return !CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting)
+    return !CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting")
       .enabled;
   },
 );
-DismissibleBadgeUtils = fn(16595);
-let closure_7 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
+DismissibleBadgeUtils = fn(16644);
+let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
   fn(5019).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE,
   function useCanShowNewPresetsBadge() {
-    return CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting)
+    return CustomTypingIndicatorNewPresetsExperiment.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting")
       .enabled;
   },
 );
-const SettingBuilders = fn(11739);
+const SettingBuilders = fn(11776);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(_modDef4340["pT+BVM"]);
   },
   parent: null,
-  IconComponent: fn(17353).ChatDotsIcon,
+  IconComponent: fn(17402).ChatDotsIcon,
   useTrailing() {
     const obj = CustomTypingIndicatorNewPresetsExperiment;
     const DismissibleContent = dismissible_content.DismissibleContent;
     return (
       <tmp2
         dismissibleContent={
-          obj.useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting).enabled
+          obj.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled
             ? DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_SETTINGS_BADGE
             : DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE
         }
@@ -50,10 +48,10 @@ const route = SettingBuilders.createRoute({
     );
   },
   usePreNavigationAction() {
-    enabled = enabled(17352).useCustomTypingIndicatorNewPresetsConfig(TypingIndicatorSetting).enabled;
-    const tmp = closure_6();
+    enabled = enabled(17401).useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
+    const tmp = closure_5();
     closure_1 = tmp;
-    const tmp2 = closure_7();
+    const tmp2 = closure_6();
     dependencyMap = tmp2;
     items = [enabled, tmp, tmp2];
     return noop.useCallback(() => {
@@ -66,11 +64,6 @@ const route = SettingBuilders.createRoute({
       }
       return true;
     }, items);
-  },
-  usePredicate() {
-    return (
-      "settings" === CustomTypingIndicatorExperiment.useCustomTypingIndicatorConfig(TypingIndicatorSetting).entryPoint
-    );
   },
   screen: {
     route: fn(1071).UserSettingsSections.TYPING_INDICATOR,

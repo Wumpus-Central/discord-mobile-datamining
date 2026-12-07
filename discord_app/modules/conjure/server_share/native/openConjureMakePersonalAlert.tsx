@@ -54,10 +54,10 @@ function ConjureMakePersonalAlert(project) {
             const error = new Error("make personal failed");
             throw error;
           } else {
-            tmp5(5616).hideAllActionSheets();
-            const obj = tmp5(5616);
+            tmp5(5617).hideAllActionSheets();
+            const obj = tmp5(5617);
             const obj7 = { text: closure_128_0, variant: "success" };
-            tmp5(5898).open("CONJURE_MADE_PERSONAL", obj7);
+            tmp5(5899).open("CONJURE_MADE_PERSONAL", obj7);
             c3 = 3;
             return { value: "JSON", done: null };
           }
@@ -79,7 +79,7 @@ function ConjureMakePersonalAlert(project) {
   let tmp4Result = null;
   if (null != keptChannels) {
     const obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = closure_4(tmp5(5707).Text, obj2);
+    tmp4Result = closure_4(tmp5(5708).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
@@ -90,7 +90,7 @@ function ConjureMakePersonalAlert(project) {
       accessibilityRole: "alert",
       children: error,
     };
-    tmp4Result2 = closure_4(tmp5(5707).Text, obj3);
+    tmp4Result2 = closure_4(tmp5(5708).Text, obj3);
   }
   items[2] = tmp4Result2;
   obj.extraContent = closure_5(require("Stack/Stack").Stack, { spacing: 12, children: items });

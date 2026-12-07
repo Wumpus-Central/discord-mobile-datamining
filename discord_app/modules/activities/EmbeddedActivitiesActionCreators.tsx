@@ -302,7 +302,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 application = application.getApplication(arg0);
                 const result = closure_1_0(2156).supportsEmbeddedSurface(application, closure_1_0(5383).EmbeddedSurfaceType.MAIN);
                 const obj = closure_1_0(2156);
-                const result1 = closure_1_0(12139).isActivityInTextSupportedForChannel(type);
+                const result1 = closure_1_0(12176).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -602,26 +602,26 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                               const obj3 = { status: error_status, body: null };
                               const obj4 = { message: error_message, code: error_code };
                               obj3.body = obj4;
-                              const tmp21 = new nonce(5861)(obj3);
+                              const tmp21 = new nonce(5862)(obj3);
                               closure_1_1(tmp21);
                             }
                           }
                         }
                         if (null != error_reason_code) {
-                          if (error_reason_code in nonce(6121).ReasonCodes) {
-                            const tmp14 = new nonce(6121)(error_reason_code);
+                          if (error_reason_code in nonce(6122).ReasonCodes) {
+                            const tmp14 = new nonce(6122)(error_reason_code);
                             closure_1_1(tmp14);
                           }
                         }
                         const obj = nonce(1258);
-                        const tmp3Result = nonce(6121);
-                        closure_1_1(new nonce(6121)(nonce(6121).ReasonCodes.UNKNOWN));
-                        const tmp3Result1 = new nonce(6121)(nonce(6121).ReasonCodes.UNKNOWN);
+                        const tmp3Result = nonce(6122);
+                        closure_1_1(new nonce(6122)(nonce(6122).ReasonCodes.UNKNOWN));
+                        const tmp3Result1 = new nonce(6122)(nonce(6122).ReasonCodes.UNKNOWN);
                       }
                     };
                   }
                 };
-                nonce(11131)(obj);
+                nonce(11168)(obj);
               });
               c5 = 7;
               c6 = 1;
@@ -1318,7 +1318,7 @@ let closure_34 = async function _refreshProxyTicket() {
     }
   })();
 };
-let closure_5 = fn(9895).getOrFetchApplicationCommandIndexForTarget;
+let closure_5 = fn(9896).getOrFetchApplicationCommandIndexForTarget;
 let closure_16 = fn(2149).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, AnalyticsGameOpenTypes: closure_18, ChannelTypes: closure_19, Endpoints: closure_20, PopoutWindowKeys: closure_21 } = Constants);

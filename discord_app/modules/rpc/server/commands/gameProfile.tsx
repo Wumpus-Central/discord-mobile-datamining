@@ -7,34 +7,34 @@ const Constants = fn(1071);
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let closure_5 = createSocketGateDefault({ cooldownMs: 1000 });
 let obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16223);
+const CONTEXT_MENU_ICON_NAMES = fn(16279);
 obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.OPEN_GAME_PROFILE, {
-  scope: fn(5865).RPC_EMBEDDED_APP_SCOPE,
+  scope: fn(5866).RPC_EMBEDDED_APP_SCOPE,
   handler(arg0) {
     ({ socket: require, args } = arg0);
     ({ game_id: importDefault, application_id: dependencyMap } = args);
     return (async () => {
-      if (c0 === 2) {
-        c0 = 3;
+      if (v3 === 2) {
+        v3 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
+          let obj2 = { value, done: true };
           return obj2;
         } else {
           return { value: "JSON", done: null };
         }
       } else {
         try {
-          c0 = 2;
+          v3 = 2;
           if (0 === v1) {
             if (arg0 === 1) {
-              c0 = 3;
+              v3 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c0 = 3;
+              v3 = 3;
               const obj3 = { value, done: true };
               return obj3;
             } else {
@@ -44,66 +44,79 @@ obj[RPCCommands.OPEN_GAME_PROFILE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RP
                 const tmp11 = new tmp18(dependencyMap[6])(obj4, "Pass exactly one of game_id or application_id");
                 throw tmp11;
               } else {
-                v1 = 1;
-                c0 = 1;
-                const obj5 = {
-                  value: closure_1_5.runExclusive(
-                    require,
-                    asyncGeneratorStep(async () => {
-                      const gameId = tmp2;
-                      closure_0 = tmp5;
-                      await v1(16244)({ gameId, applicationId });
-                      closure_128_0 = value;
-                      if (null != closure_128_0) {
-                        if (!obj10.isGameDisabled(closure_128_0)) {
-                          let appContextForIframeId = null;
-                          if (null != obj.tryValidateEmbeddedAppFrame(closure_0)) {
-                            appContextForIframeId = iframeId(16245).getAppContextForIframeId(closure_129_0);
-                            iframeId(16245);
+                if (obj8.isEmbeddedAppFrameVisible(tmp22)) {
+                  v1 = 1;
+                  v3 = 1;
+                  const obj5 = {
+                    value: closure_1_5.runExclusive(
+                      require,
+                      asyncGeneratorStep(async () => {
+                        const gameId = tmp2;
+                        closure_0 = tmp5;
+                        await v1(16301)({ gameId, applicationId });
+                        closure_128_0 = value;
+                        if (null != closure_128_0) {
+                          if (!obj11.isGameDisabled(closure_128_0)) {
+                            closure_128_1 = iframeId(16272).tryValidateEmbeddedAppFrame(closure_0);
+                            let appContextForIframeId = null;
+                            if (null != closure_128_1) {
+                              appContextForIframeId = null;
+                              if (obj2.isEmbeddedAppFrameVisible(closure_128_1.frame)) {
+                                appContextForIframeId = iframeId(16302).getAppContextForIframeId(closure_129_0);
+                                iframeId(16302);
+                              }
+                              obj2 = iframeId(16297);
+                            }
+                            closure_128_2 = appContextForIframeId;
+                            if (null != closure_128_2) {
+                              const obj10 = {
+                                gameId: closure_128_0.id,
+                                gameProfileModalChecks: null,
+                                source: null,
+                                appContext: null,
+                              };
+                              obj10.gameProfileModalChecks = { shouldOpenGameProfile: true, gameId: closure_128_0.id };
+                              obj10.source = iframeId(9337).GameProfileSources.Frame;
+                              obj10.appContext = closure_128_2;
+                              v1(9332).openGameProfileModal(obj10);
+                              v1(9332);
+                            }
+                            c3 = 3;
+                            iframeId(16272);
                           }
-                          closure_128_1 = appContextForIframeId;
-                          if (null != closure_128_1) {
-                            const obj9 = {
-                              gameId: closure_128_0.id,
-                              gameProfileModalChecks: null,
-                              source: null,
-                              appContext: null,
-                            };
-                            obj9.gameProfileModalChecks = { shouldOpenGameProfile: true, gameId: closure_128_0.id };
-                            obj9.source = iframeId(9336).GameProfileSources.Frame;
-                            obj9.appContext = closure_128_1;
-                            v1(9331).openGameProfileModal(obj9);
-                            v1(9331);
-                          }
-                          c3 = 3;
-                          obj = iframeId(16216);
+                          obj11 = iframeId(9329);
                         }
-                        obj10 = iframeId(9328);
-                      }
-                      return { opened: false };
-                    }),
-                    { opened: false },
-                  ),
-                  done: false,
-                };
-                return obj5;
+                        return { opened: false };
+                      }),
+                      { opened: false },
+                    ),
+                    done: false,
+                  };
+                  return obj5;
+                } else {
+                  let obj = { opened: false };
+                }
+                obj8 = v3(dependencyMap[7]);
               }
               tmp18 = v1;
+              const tmp21 = v1(dependencyMap[5])(require);
             }
           } else if (arg0 === 1) {
-            c0 = 3;
+            v3 = 3;
             throw value;
-          } else if (arg0 === 2) {
-            c0 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
           } else {
-            c0 = 3;
-            let obj = { value, done: true };
-            return obj;
+            obj = value;
+            if (arg0 === 2) {
+              v3 = 3;
+              const obj6 = { value, done: true };
+              return obj6;
+            }
           }
+          v3 = 3;
+          const obj7 = { value: obj, done: true };
+          return obj7;
         } catch (tmp13) {
-          c0 = tmp;
+          v3 = tmp;
           throw tmp13;
         }
       }

@@ -42,11 +42,11 @@ let muted = false;
 const Store = initializeDefault.Store;
 class FramesStoreClass extends Store {}
 const prototype = FramesStoreClass.prototype;
-prototype["isPageLoaded"] = function isPageLoaded(arg0, arg1) {
-  value = map.get(arg0);
+prototype["isPageLoaded"] = function isPageLoaded(frameId, iframeId) {
+  value = map.get(frameId);
   let pageLoaded = metroImportDefault(value);
   if (pageLoaded) {
-    pageLoaded = value.data.iframeId === arg1;
+    pageLoaded = value.data.iframeId === iframeId;
   }
   if (pageLoaded) {
     pageLoaded = value.data.pageLoaded;
@@ -66,8 +66,8 @@ prototype["isFramePooled"] = function isFramePooled(frameId) {
   }
   return tmp2;
 };
-prototype["isFrameVisible"] = function isFrameVisible(frameId) {
-  value = map.get(frameId);
+prototype["isFrameVisible"] = function isFrameVisible(id) {
+  value = map.get(id);
   const tmp2 = metroImportDefault(value);
   let tmp3 = !tmp2;
   if (tmp2) {

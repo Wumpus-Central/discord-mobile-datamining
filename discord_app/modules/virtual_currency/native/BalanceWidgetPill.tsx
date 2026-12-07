@@ -14,7 +14,7 @@ const jsxProd = fn(21);
 const createStyles = fn(5186);
 let obj2 = {
   container: {
-    minHeight: fn(5726).SMALL_BUTTON_HEIGHT,
+    minHeight: fn(5727).SMALL_BUTTON_HEIGHT,
     borderRadius: nativeDefault.radii.round,
     justifyContent: "center",
     alignItems: "center",

@@ -15,7 +15,7 @@ export default {
   startTimeMs: 1797267600000,
   endTimeMs: 1799082000000,
   isDesktopOnly: true,
-  soundpack: fn(10820).Soundpacks.WINTER_HOLIDAY,
+  soundpack: fn(10856).Soundpacks.WINTER_HOLIDAY,
   soundpackLabel: fn(1113).t.Z5OQNp,
   coachmarkDismissibleContent: fn(5019).DismissibleContent.HOLIDAY_COACHMARK_WINTER_2026,
 };

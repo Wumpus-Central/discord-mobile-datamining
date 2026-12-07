@@ -459,7 +459,7 @@ function UnreadDotCutoutLayer(showDot) {
   const items1 = [tmp.cutoutLayerFill, showDot.style];
   obj2.style = items1;
   obj.children = closure_14(closure_6, obj2);
-  return closure_14(first(8765), obj);
+  return closure_14(first(8766), obj);
 }
 class ProfileBadgeRows {
   constructor(arg0) {
@@ -876,12 +876,12 @@ function GuildTag(primaryGuildOverride) {
 }
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
-const getBadgeName = fn(8713).getBadgeName;
-const Constants = fn(7660);
+const getBadgeName = fn(8714).getBadgeName;
+const Constants = fn(7661);
 ({ DIVIDER_DOT: closure_10, UserProfileThemeTypes } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const GuildTagBadgeSize = fn(8374).GuildTagBadgeSize;
-const DEFAULT_PREMIUM_BADGE_ID = fn(8831).DEFAULT_PREMIUM_BADGE_ID;
+const GuildTagBadgeSize = fn(8375).GuildTagBadgeSize;
+const DEFAULT_PREMIUM_BADGE_ID = fn(8832).DEFAULT_PREMIUM_BADGE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;

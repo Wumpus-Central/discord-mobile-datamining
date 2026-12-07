@@ -5,9 +5,9 @@ import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import SKURecord from "../skus/SKURecord.tsx";
 
 require = fn;
-let closure_4 = fn(8723).isCollectiblesWishlistItemRecord;
-let closure_5 = fn(8724).isPremiumWishlistItemRecord;
-const isSKUWishlistItemRecord = fn(8725).isSKUWishlistItemRecord;
+let closure_4 = fn(8724).isCollectiblesWishlistItemRecord;
+let closure_5 = fn(8725).isPremiumWishlistItemRecord;
+const isSKUWishlistItemRecord = fn(8726).isSKUWishlistItemRecord;
 const SKUProductLines = fn(1071).SKUProductLines;
 const PremiumSubscriptionSKUs = fn(1391).PremiumSubscriptionSKUs;
 const size = fn(2);

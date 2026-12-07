@@ -28,7 +28,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
   let obj = modalSessionId(1505);
   [tmp5, c2] = callback1(noop.useState({ type: "loading" }), 2);
   const tmp4 = callback1(noop.useState({ type: "loading" }), 2);
-  const watchAgeVerificationStatusChange = modalSessionId(5833).useWatchAgeVerificationStatusChange(
+  const watchAgeVerificationStatusChange = modalSessionId(5834).useWatchAgeVerificationStatusChange(
     modalSessionId.onClose,
   );
   items = [navigation];
@@ -163,7 +163,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
     let obj4 = { variant: "body-md/medium", color: "text-strong", children: null };
     const intl = tmp(1113).intl;
     obj4.children = intl.string(navigation(3562).MN6I4Y);
-    items3[1] = closure_7(tmp(5707).Text, obj4);
+    items3[1] = closure_7(tmp(5708).Text, obj4);
     obj3.children = items3;
     let tmp15 = closure_9(closure_8, obj3);
   } else {
@@ -171,7 +171,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
     let obj6 = { variant: "body-md/medium", color: "text-strong", accessibilityRole: "alert", children: null };
     const intl2 = tmp(1113).intl;
     obj6.children = intl2.string(navigation(3562).tBwanH);
-    const items4 = [closure_7(tmp(5707).Text, obj6)];
+    const items4 = [closure_7(tmp(5708).Text, obj6)];
     const obj7 = { children: null };
     const obj8 = { variant: "primary", size: "lg", text: null, onPress: null };
     const intl3 = tmp(1113).intl;
@@ -184,20 +184,20 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
       );
       callback();
     };
-    obj7.children = closure_7(tmp(5721).Button, obj8);
-    items4[1] = closure_7(tmp(6037).ButtonGroup, obj7);
+    obj7.children = closure_7(tmp(5722).Button, obj8);
+    items4[1] = closure_7(tmp(6038).ButtonGroup, obj7);
     obj5.children = items4;
     tmp15 = closure_9(closure_8, obj5);
   }
   const obj9 = { children: null };
-  let obj2 = modalSessionId(5833);
-  obj9.children = closure_7(modalSessionId(7984).ModalContent, {
-    children: closure_7(modalSessionId(5706).Stack, {
+  let obj2 = modalSessionId(5834);
+  obj9.children = closure_7(modalSessionId(7985).ModalContent, {
+    children: closure_7(modalSessionId(5707).Stack, {
       align: "center",
       justify: "center",
       spacing: 16,
       children: tmp15,
     }),
   });
-  return closure_7(modalSessionId(7982).ModalScreen, obj9);
+  return closure_7(modalSessionId(7983).ModalScreen, obj9);
 }

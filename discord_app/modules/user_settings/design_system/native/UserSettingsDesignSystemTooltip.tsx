@@ -46,11 +46,11 @@ function Content() {
     items1,
   );
   const tmp8 = first2(items, 2);
-  const tooltip = visible(8679).useTooltip(ref, memo);
+  const tooltip = visible(8680).useTooltip(ref, memo);
   const obj3 = { children: null };
   const obj4 = {
     style: tmp.container,
-    children: closure_5(visible(5721).Button, {
+    children: closure_5(visible(5722).Button, {
       ref,
       onPress() {
         dependencyMap(!first);
@@ -62,10 +62,10 @@ function Content() {
   };
   const items2 = [
     closure_5(View, obj4),
-    closure_5(visible(7653).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }),
+    closure_5(visible(7654).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }),
     ,
   ];
-  const obj2 = visible(8679);
+  const obj2 = visible(8680);
   const obj5 = {
     ref,
     onPress() {
@@ -75,12 +75,12 @@ function Content() {
     text: str,
     size: "md",
   };
-  items2[2] = closure_5(visible(6888).TableRadioGroup, {
+  items2[2] = closure_5(visible(6889).TableRadioGroup, {
     title: "Position",
     value: first2,
     onChange: tmp11[1],
     hasIcons: false,
-    children: closure_9.map((label) => closure_1_5(first(6891).TableRadioRow, { label, value: label }, label)),
+    children: closure_9.map((label) => closure_1_5(first(6892).TableRadioRow, { label, value: label }, label)),
   });
   items2[3] = closure_5(TooltipNote, {});
   obj3.children = items2;

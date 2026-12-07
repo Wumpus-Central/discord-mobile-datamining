@@ -109,7 +109,7 @@ export default function useScreenshareUtils(arg0) {
         if (tmp11) {
           if (flag) {
             let fn = function l() {
-              return closure_0(12157).showMobileGoLiveActionSheet(closure_1);
+              return closure_0(12194).showMobileGoLiveActionSheet(closure_1);
             };
           } else {
             fn = tmp14;
@@ -122,20 +122,20 @@ export default function useScreenshareUtils(arg0) {
         }
       } else {
         fn = function l() {
-          const obj = closure_0(5593);
-          obj.reportAVError({ type: closure_0(5593).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
-          const obj2 = { type: closure_0(5593).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
-          const result = closure_0(9228).showMinOSScreenshareRequirementAlert();
+          const obj = closure_0(5594);
+          obj.reportAVError({ type: closure_0(5594).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
+          const obj2 = { type: closure_0(5594).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
+          const result = closure_0(9229).showMinOSScreenshareRequirementAlert();
         };
       }
       obj.onPress = fn;
       if (obj2.isMetaQuest()) {
-        importDefault(tmp ? 12167 : 12168);
+        importDefault(tmp ? 12204 : 12205);
       } else {
         if (showMobileGoLiveUpsell) {
-          let tmp20 = 12169;
+          let tmp20 = 12206;
         } else {
-          tmp20 = tmp ? 12170 : 12169;
+          tmp20 = tmp ? 12207 : 12206;
         }
         obj.imgSource = importDefault(tmp20);
         return obj;
@@ -171,7 +171,7 @@ export function getStreamPressHandler(analyticsLocations) {
     if (hasPermission) {
       if (showMobileGoLiveUpsell) {
         let fn = function l() {
-          return closure_0(12157).showMobileGoLiveActionSheet(closure_1);
+          return closure_0(12194).showMobileGoLiveActionSheet(closure_1);
         };
       } else {
         fn = tmp;
@@ -184,10 +184,10 @@ export function getStreamPressHandler(analyticsLocations) {
     }
   } else {
     fn = function l() {
-      const obj = closure_0(5593);
-      obj.reportAVError({ type: closure_0(5593).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
-      const obj2 = { type: closure_0(5593).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
-      const result = closure_0(9228).showMinOSScreenshareRequirementAlert();
+      const obj = closure_0(5594);
+      obj.reportAVError({ type: closure_0(5594).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id });
+      const obj2 = { type: closure_0(5594).AVError.SCREENSHARE_OS_NOT_SUPPORTED, channelId: closure_0.id };
+      const result = closure_0(9229).showMinOSScreenshareRequirementAlert();
     };
   }
   return fn;

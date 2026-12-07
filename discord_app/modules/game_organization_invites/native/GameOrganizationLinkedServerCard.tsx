@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const XLARGE = fn(6650).GuildIconSizes.XLARGE;
+const XLARGE = fn(6651).GuildIconSizes.XLARGE;
 const createStyles = fn(5186);
 const obj2 = {
   card: { padding: nativeDefault.space.PX_16 },

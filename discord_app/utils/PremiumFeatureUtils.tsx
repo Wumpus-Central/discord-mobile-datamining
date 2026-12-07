@@ -18,13 +18,13 @@ function getUserMaxFileSize(currentUser) {
       PremiumTypeUtils;
     }
     if (currentUser.premiumType === TIER_2.TIER_2) {
-      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6517);
+      const nitroFileUploadLimitBytes = getNitroFileUploadLimitBytes(6518);
       getNitroFileUploadLimitBytes = nitroFileUploadLimitBytes.getNitroFileUploadLimitBytes;
       obj = { location: "getUserMaxFileSize" };
       let fileSize = getNitroFileUploadLimitBytes(obj);
     } else {
       if (currentUser.premiumType === tmp4.TIER_0) {
-        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(10052);
+        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(9922);
         if (nitroFileUploadLimitBytes1.getIsEclairEnabled("getUserMaxFileSize")) {
           fileSize = hasOwnProperty;
         }

@@ -50,9 +50,9 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const point = {
-  shape: fn(8765).CutoutShape.Circle,
-  x: fn(14475).ICON_SIZE.sm - 7,
-  y: fn(14475).ICON_SIZE.sm - 8,
+  shape: fn(8766).CutoutShape.Circle,
+  x: fn(14519).ICON_SIZE.sm - 7,
+  y: fn(14519).ICON_SIZE.sm - 8,
   size: 10,
 };
 const createStyles = fn(5186);
@@ -61,7 +61,7 @@ let obj = {
   iconAnchor: null,
   dot: null,
 };
-let size = { width: fn(14475).ICON_SIZE.sm, height: fn(14475).ICON_SIZE.sm, position: "relative" };
+let size = { width: fn(14519).ICON_SIZE.sm, height: fn(14519).ICON_SIZE.sm, position: "relative" };
 obj.iconAnchor = size;
 const size1 = {
   position: "absolute",
@@ -80,7 +80,7 @@ const result = size.fileFinishedImporting("modules/saved_messages/native/ForLate
 export default function ForLaterActionButton(ref) {
   const type = ref.type;
   const onOpen = ref.onOpen;
-  const tmp3 = type === type(11471).SavedMessageSortTypes.REMINDER;
+  const tmp3 = type === type(11508).SavedMessageSortTypes.REMINDER;
   dependencyMap = tmp3;
   items = [SavedMessagesStore];
   const items1 = [tmp3];
@@ -112,7 +112,7 @@ export default function ForLaterActionButton(ref) {
   }
   const obj3 = { ref: ref.ref, children: null };
   const obj = type(504);
-  obj3.children = closure_6(type(8038).IconButton, {
+  obj3.children = closure_6(type(8039).IconButton, {
     variant: "tertiary",
     size: "sm",
     icon: closure_6(BadgedIcon, { type, showRedDot: stateFromStores > 0 }),

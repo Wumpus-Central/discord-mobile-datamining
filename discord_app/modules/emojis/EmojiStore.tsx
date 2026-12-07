@@ -95,7 +95,7 @@ let closure_39 = async function _loadSavedEmojis() {
               const obj6 = {
                 value: React(5084).tryLoadOrResetCacheGatewayAsync("EmojiStore.loadSavedEmojis", async () =>
                   closure_1(10).timeAsync("\u{1F4BE}", "loadSavedEmojis", async () =>
-                    closure_2_1(6067).getAsync(closure_1_0),
+                    closure_2_1(6068).getAsync(closure_1_0),
                   ),
                 ),
                 done: false,
@@ -162,7 +162,7 @@ function updateGuildEmoji(guildId) {
   if (null != guildEmojis) {
     const currentUser = UserStore.getCurrentUser();
     if (null != currentUser) {
-      let flag = closure_0(6101).canUseRoleSubscriptionIAP(guildId);
+      let flag = closure_0(6102).canUseRoleSubscriptionIAP(guildId);
       if (typeof GuildEmojis === "function") {
         if (flag === undefined) {
           flag = false;
@@ -182,7 +182,7 @@ function updateGuildEmoji(guildId) {
       } else {
         throw new TypeError("Trying to call a non-function");
       }
-      obj = closure_0(6101);
+      obj = closure_0(6102);
     }
   }
 }
@@ -348,7 +348,7 @@ function handleRoleUpdate(guildId) {
 const EmojiConstants = fn(1392);
 ({ EmojiDisabledReasons: closure_18, EmojiIntention: closure_19 } = EmojiConstants);
 const NULL_STRING_GUILD_ID = fn(1071).NULL_STRING_GUILD_ID;
-const EmojiCategories = fn(6066).EmojiCategories;
+const EmojiCategories = fn(6067).EmojiCategories;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 let items = [
   EmojiCategories.TOP_GUILD_EMOJI.toString(),
@@ -1232,7 +1232,7 @@ prototype3["getDisambiguatedEmojiContext"] = function getDisambiguatedEmojiConte
 prototype3["getSearchResultsOrder"] = function getSearchResultsOrder(locked, query, count, intention) {
   closure_0 = intention;
   let formatted = query.toLowerCase();
-  const escapeResult = formatted(5753).escape(formatted);
+  const escapeResult = formatted(5754).escape(formatted);
   let orderByResult = locked;
   if (locked.length > 0) {
     const _RegExp = RegExp;

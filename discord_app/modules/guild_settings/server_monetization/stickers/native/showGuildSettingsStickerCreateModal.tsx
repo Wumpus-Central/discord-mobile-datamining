@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting(
 export default function showGuildSettingsStickerCreateModal(merged) {
   ActionSheetActionCreatorsDefault.hideActionSheet();
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(20429, dependencyMap.paths),
+    asyncRequireImpl(20479, dependencyMap.paths),
     merged,
     "guild-settings-sticker-create",
     { presentation: "modal" },

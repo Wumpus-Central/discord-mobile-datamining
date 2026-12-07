@@ -10,23 +10,23 @@ import UserStore from "../../../../stores/UserStore.tsx";
 require = fn;
 function UsernameStatusMessage(showHint) {
   showHint = showHint.showHint;
-  const match = showHint(5960).match(showHint.usernameStatus);
-  let obj = { type: showHint(16576).NameValidationState.ERROR, message: null };
-  const P = showHint(5960).P;
+  const match = showHint(5961).match(showHint.usernameStatus);
+  let obj = { type: showHint(16625).NameValidationState.ERROR, message: null };
+  const P = showHint(5961).P;
   obj.message = P.select();
-  const str = showHint(5960);
-  const obj2 = { type: showHint(16576).NameValidationState.AVAILABLE, message: null };
-  const P2 = showHint(5960).P;
+  const str = showHint(5961);
+  const obj2 = { type: showHint(16625).NameValidationState.AVAILABLE, message: null };
+  const P2 = showHint(5961).P;
   obj2.message = P2.select();
   const withResult = match.with(obj, (children) =>
-    closure_1_11(showHint(5707).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children }),
+    closure_1_11(showHint(5708).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children }),
   );
   return match
     .with(obj, (children) =>
-      closure_1_11(showHint(5707).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children }),
+      closure_1_11(showHint(5708).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children }),
     )
     .with(obj2, (children) =>
-      closure_1_11(showHint(5707).Text, { variant: "body-xs/medium", color: "text-feedback-positive", children }),
+      closure_1_11(showHint(5708).Text, { variant: "body-xs/medium", color: "text-feedback-positive", children }),
     )
     .otherwise(() => {
       let tmp = null;
@@ -157,7 +157,7 @@ export default function UserSettingsChangeUsername() {
           const tmp34 = first1;
         }
         user.discriminator = tmp34;
-        yield closure_2_2(7298).saveAccountChanges(user, { close: false });
+        yield closure_2_2(7299).saveAccountChanges(user, { close: false });
         closure_129_0 = value;
         if (!closure_129_0.ok) {
           const v6OrEarlierAPIError = new closure_0(1287).V6OrEarlierAPIError(closure_129_0);

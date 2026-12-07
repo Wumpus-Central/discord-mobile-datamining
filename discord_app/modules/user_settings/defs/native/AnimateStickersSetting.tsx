@@ -5,13 +5,13 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const StickerAnimationSettings = fn(5014).StickerAnimationSettings;
-const SettingBuilders = fn(11739);
+const SettingBuilders = fn(11776);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.R5nQkS);
   },
-  parent: fn(8416).MobileUserSettings.ACCESSIBILITY,
+  parent: fn(8417).MobileUserSettings.ACCESSIBILITY,
   useValue: fn(5011).AnimateStickers.useSetting,
   onValueChange: function onAnimateStickerSettingValueChange(arg0) {
     const AnimateStickers = UserSettings.AnimateStickers;

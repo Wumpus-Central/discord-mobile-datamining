@@ -39,7 +39,7 @@ function DCDChatItem(message) {
 }
 const View = fn(17).View;
 const MessageTypes = fn(1071).MessageTypes;
-const RowGeneratorConstants = fn(8346);
+const RowGeneratorConstants = fn(8347);
 ({ RowType: closure_8, Changeset: closure_9 } = RowGeneratorConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
@@ -206,6 +206,6 @@ export default function _default(rowGenerator) {
   }
   const tmp3 = onLayout(messageSizeCacheRef.useState(0), 2);
 }
-export const DCDMessageView = fn(9979).default;
-export const DCDSystemMessageView = fn(9980).default;
-export const DCDAutoModerationSystemMessageView = fn(9978).default;
+export const DCDMessageView = fn(9982).default;
+export const DCDSystemMessageView = fn(9983).default;
+export const DCDAutoModerationSystemMessageView = fn(9981).default;

@@ -8,7 +8,7 @@ import SafetyHubStore from "../SafetyHubStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ViolationType = fn(7980).ViolationType;
+const ViolationType = fn(7981).ViolationType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useSafetyHubClassifications.tsx");
 
@@ -20,18 +20,26 @@ export function useSafetyHubClassifications() {
     return extractTimestampResult - SnowflakeUtilsDefault.extractTimestamp(id.id);
   });
 }
-export function useSafetyHubClassification(classificationId) {
-  _require = classificationId;
+export function useSafetyHubClassification(stateFromStores) {
+  _require = stateFromStores;
   items = [SafetyHubStore];
-  const stateFromStores = require("initialize").useStateFromStores(items, () =>
-    SafetyHubStore.getClassification(closure_0),
-  );
+  stateFromStores = require("initialize").useStateFromStores(items, () => {
+    let classification = null;
+    if (null != closure_0) {
+      classification = SafetyHubStore.getClassification(tmp);
+    }
+    return classification;
+  });
   let obj = require("initialize");
-  let tmp = _require;
+  const tmp = _require;
   const items1 = [SafetyHubStore];
-  const stateFromStores1 = require("initialize").useStateFromStores(items1, () =>
-    SafetyHubStore.getClassificationRequestState(closure_0),
-  );
+  const stateFromStores1 = require("initialize").useStateFromStores(items1, () => {
+    let classificationRequestState;
+    if (null != closure_0) {
+      classificationRequestState = SafetyHubStore.getClassificationRequestState(tmp);
+    }
+    return classificationRequestState;
+  });
   const obj2 = require("initialize");
   const items2 = [SafetyHubStore];
   const stateFromStores2 = require("initialize").useStateFromStores(items2, () => SafetyHubStore.getIsDsaEligible());
@@ -40,24 +48,29 @@ export function useSafetyHubClassification(classificationId) {
   let stateFromStores3 = require("initialize").useStateFromStores(items3, () => SafetyHubStore.getIsAppealEligible());
   const obj4 = require("initialize");
   if (obj5.isGuildClassification(stateFromStores)) {
-    const guild_metadata = stateFromStores.guild_metadata;
     let member_type;
-    if (guild_metadata != null) {
-      member_type = guild_metadata.member_type;
+    if (stateFromStores != null) {
+      const guild_metadata = stateFromStores.guild_metadata;
+      if (guild_metadata != null) {
+        member_type = guild_metadata.member_type;
+      }
     }
-    if (member_type === tmp(7981).MemberType.OWNER) {
+    if (member_type === tmp(7982).MemberType.OWNER) {
       let GUILD_MEMBER = ViolationType.GUILD_OWNER;
     } else {
       GUILD_MEMBER = ViolationType.GUILD_MEMBER;
     }
   } else {
-    const items4 = [classificationId, stateFromStores, stateFromStores1];
+    const items4 = [stateFromStores, stateFromStores, stateFromStores1];
     const effect = noop.useEffect(() => {
-      let tmp = undefined === stateFromStores;
-      if (tmp) {
-        tmp = null == stateFromStores1;
+      let tmp2 = null != closure_0;
+      if (tmp2) {
+        tmp2 = undefined === stateFromStores;
       }
-      if (tmp) {
+      if (tmp2) {
+        tmp2 = null == stateFromStores1;
+      }
+      if (tmp2) {
         const safetyHubDataForClassification = SafetyHubActionCreatorsAll.getSafetyHubDataForClassification(closure_0);
       }
     }, items4);

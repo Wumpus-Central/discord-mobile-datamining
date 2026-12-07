@@ -4,7 +4,7 @@ import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import Link from "../../../../_runtime/01506_Link.js";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import _mod6834 from "../../../../_runtime/metro/06834__.js";
+import _mod6835 from "../../../../_runtime/metro/06835__.js";
 import HeaderShared from "../../main_tabs_v2/native/shared_components/HeaderShared.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -78,7 +78,7 @@ export default function SearchableDestinationListHeader(arg0) {
     headerStatusBarHeight = num + nativeDefault.space.PX_8;
   }
   obj3.headerStatusBarHeight = headerStatusBarHeight;
-  return jsx(_mod6834.Header, {
+  return jsx(_mod6835.Header, {
     headerStyle: tmp.header,
     title,
     headerTitle(children) {

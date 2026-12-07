@@ -9,7 +9,7 @@ import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import haptics_HapticFeedbackTypesDefault from "../../../haptics/HapticFeedbackTypes.tsx";
 import useMountEffectDefault from "../../../../hooks/useMountEffect.tsx";
 import ChatInputUtils from "../../../../utils/native/ChatInputUtils.tsx";
-import BottomSheetModalDefault from "../../../../../_runtime/06938_BottomSheetModal.js";
+import BottomSheetModalDefault from "../../../../../_runtime/06939_BottomSheetModal.js";
 import useCustomKeyboardBottomSheetConfigDefault from "../../../action_sheet/native/useCustomKeyboardBottomSheetConfig.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";

@@ -44,7 +44,7 @@ export default function ConjurePublishRemixRow(remix) {
         const obj = { label: label.label, trailingIndicator: null, action: null };
         let CheckmarkLargeIcon;
         if (label.value === closure_1) {
-          CheckmarkLargeIcon = options(6822).CheckmarkLargeIcon;
+          CheckmarkLargeIcon = options(6823).CheckmarkLargeIcon;
         }
         obj.trailingIndicator = CheckmarkLargeIcon;
         obj.action = function action() {

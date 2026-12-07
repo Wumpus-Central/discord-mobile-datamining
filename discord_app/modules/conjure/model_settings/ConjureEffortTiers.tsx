@@ -8,7 +8,7 @@ require = fn;
 let closure_3 = ["thinking"];
 let closure_4 = ["fast"];
 let obj = { simple: _modDef4338.Mqb8mc, balanced: _modDef4338.zCZfA6, complex: _modDef4338["8l2atm"] };
-const CONJURE_MODEL_TIERS = fn(18956).CONJURE_MODEL_TIERS;
+const CONJURE_MODEL_TIERS = fn(19001).CONJURE_MODEL_TIERS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureEffortTiers.tsx");
 
@@ -27,23 +27,17 @@ export function conjureTierDescription(tier) {
 }
 export function conjureTierModel(settings, tiers, tier) {
   const models = settings.models;
-  let tmp;
+  let model;
   if (models != null) {
-    tmp = models[tier];
+    model = models[tier];
   }
-  if (tmp == null) {
-    let model;
-    if (tiers != null) {
-      if (tiers[tier] != null) {
-        model = tmp4.model;
-      }
-    }
-    tmp = model;
+  if (model == null) {
+    model = tiers[tier].model;
   }
-  if (tmp == null) {
-    tmp = null;
+  if (model == null) {
+    model = null;
   }
-  return tmp;
+  return model;
 }
 export function conjureWithTier(settings, tier2) {
   let tmp = settings;
@@ -67,33 +61,26 @@ export function conjurePickTierModel(settings, tier, arg2) {
 }
 export function conjureCeilingSupportsFast(settings, tiers, main) {
   ({ tier, models } = settings);
-  let tmp;
+  let model;
   if (models != null) {
-    tmp = models[tier];
+    model = models[tier];
   }
-  if (tmp == null) {
-    let model;
-    if (tiers != null) {
-      if (tiers[tier] != null) {
-        model = tmp4.model;
-      }
-    }
-    tmp = model;
+  if (model == null) {
+    model = tiers[tier].model;
   }
-  if (tmp == null) {
-    tmp = null;
+  if (model == null) {
+    model = null;
   }
-  c0 = tmp;
-  let tmp5 = null != tmp;
-  if (tmp5) {
-    const found = main.find((id) => id.id === c0);
+  let tmp3 = null != model;
+  if (tmp3) {
+    const found = main.find((id) => id.id === model);
     let supports_fast;
     if (found != null) {
       supports_fast = found.supports_fast;
     }
-    tmp5 = true === supports_fast;
+    tmp3 = true === supports_fast;
   }
-  return tmp5;
+  return tmp3;
 }
 export function conjureNormalizeFast(conjurePickTierModelResult) {
   const tmp = _objectWithoutProperties(conjurePickTierModelResult, closure_4);

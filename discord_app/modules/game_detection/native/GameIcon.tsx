@@ -1,10 +1,10 @@
 // discord_app/modules/game_detection/native/GameIcon.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef7620 from "../../../../_runtime/metro/07620__.js";
 import _modDef7621 from "../../../../_runtime/metro/07621__.js";
 import _modDef7622 from "../../../../_runtime/metro/07622__.js";
 import _modDef7623 from "../../../../_runtime/metro/07623__.js";
+import _modDef7624 from "../../../../_runtime/metro/07624__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 class GameIcon {

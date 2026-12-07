@@ -6,27 +6,14 @@ import size from "../../../../_runtime/metro/00002__.js";
 const result = size.fileFinishedImporting("modules/conjure/model_settings/conjureModelSettingsConnection.tsx");
 
 export const modelSettingsFrameHandlers = {
-  model_settings(settings, projectId) {
-    const obj2 = {
+  model_settings(tierSettings, projectId) {
+    DispatcherDefault.dispatch({
       type: "CONJURE_MODEL_SETTINGS_SET",
       projectId: projectId.projectId,
-      settings: settings.settings,
-      tierSettings: null,
-      tiers: null,
-      choices: null,
-    };
-    let tier_settings = settings.tier_settings;
-    if (tier_settings == null) {
-      tier_settings = null;
-    }
-    obj2.tierSettings = tier_settings;
-    let tiers = settings.tiers;
-    if (tiers == null) {
-      tiers = null;
-    }
-    obj2.tiers = tiers;
-    obj2.choices = settings.choices;
-    DispatcherDefault.dispatch(obj2);
+      tierSettings: tierSettings.tier_settings,
+      tiers: tierSettings.tiers,
+      choices: tierSettings.choices,
+    });
   },
 };
 export function sendModelSettings(projectId, arg1) {

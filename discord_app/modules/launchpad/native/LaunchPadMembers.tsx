@@ -45,7 +45,7 @@ export default noop.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "color", type: "marginTop" };
+    return { channelId: "color", type: "USER_ACCOUNT_EMAIL_CHANGE_WARNING_CONTINUE" };
   });
   if ("private" === stateFromStoresObject.type) {
     let obj2 = { style: tmp.wrapper, children: null };

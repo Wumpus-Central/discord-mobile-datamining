@@ -49,7 +49,7 @@ function NoCover(arg0) {
       }
     }
   }, items);
-  const tmp13 = tmp4(18418)(gameId, iconURL1);
+  const tmp13 = tmp4(18460)(gameId, iconURL1);
   let tmp14 = !compact;
   if (!compact) {
     tmp14 = tmp11;
@@ -79,7 +79,7 @@ function NoCover(arg0) {
     const obj4 = { uri: iconURL };
     obj3.source = obj4;
     obj3.style = tmp6.texture;
-    tmp20 = React5(tmp4(5903), obj3);
+    tmp20 = React5(tmp4(5904), obj3);
   }
   const items2 = [tmp20, , ,];
   let tmp22 = tmp14;
@@ -95,7 +95,7 @@ function NoCover(arg0) {
     obj6.onError = function onError() {
       return closure_2(iconURL);
     };
-    obj5.children = React5(tmp4(5903), obj6);
+    obj5.children = React5(tmp4(5904), obj6);
     tmp22 = React5(timestampProducer, obj5);
   }
   items2[1] = tmp22;
@@ -112,7 +112,7 @@ function NoCover(arg0) {
     obj8.onError = function onError() {
       return closure_2(iconURL);
     };
-    tmp11 = React5(tmp4(5903), obj8);
+    tmp11 = React5(tmp4(5904), obj8);
   }
   items2[2] = tmp11;
   let tmp26Result = !compact;
@@ -135,9 +135,9 @@ function NoCover(arg0) {
       num3 = 2;
     }
     obj11.maxLines = num3;
-    obj10.children = React5(tmp4(18442), obj11);
+    obj10.children = React5(tmp4(18484), obj11);
     tmp26Result = React5(timestampProducer, obj10);
-    const tmp4Result = tmp4(18442);
+    const tmp4Result = tmp4(18484);
   }
   items2[3] = tmp26Result;
   obj2.children = items2;
@@ -284,12 +284,12 @@ function GameCoverImage(gameId) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
-const TILE_ASPECT_RATIO = fn(18420).TILE_ASPECT_RATIO;
+const TILE_ASPECT_RATIO = fn(18462).TILE_ASPECT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;
 const PX_8 = nativeDefault.space.PX_8;
-const TextVariantsFlat = fn(5708).TextVariantsFlat;
+const TextVariantsFlat = fn(5709).TextVariantsFlat;
 const found = TextVariantsFlat.find((name) => "body-xs/semibold" === name.name);
 let num;
 if (found != null) {
@@ -338,7 +338,7 @@ let obj4 = {
 obj2.icon = { borderRadius: nativeDefault.radii.xs };
 let obj6 = {};
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
-obj6.opacity = fn(18418).COVER_TEXTURE_OPACITY;
+obj6.opacity = fn(18460).COVER_TEXTURE_OPACITY;
 obj2.texture = obj6;
 const rect = {
   position: "absolute",

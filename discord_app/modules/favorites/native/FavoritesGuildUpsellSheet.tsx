@@ -18,11 +18,11 @@ let result = size.fileFinishedImporting("modules/favorites/native/FavoritesGuild
 export default function FavoritesGuildUpsellSheet(limit) {
   let FREE_FAVORITE_LIMIT = limit.limit;
   if (FREE_FAVORITE_LIMIT === undefined) {
-    FREE_FAVORITE_LIMIT = analyticsLocations(10692).FREE_FAVORITE_LIMIT;
+    FREE_FAVORITE_LIMIT = analyticsLocations(10728).FREE_FAVORITE_LIMIT;
   }
   analyticsLocations = useTrackFavoritesGuildUpsellModalOpenedDefault().analyticsLocations;
   importDefault = noop.useCallback(() => {
-    closure_1(5616).hideActionSheet(analyticsLocations(10693).FAVORITES_UPSELL_SHEET_KEY);
+    closure_1(5617).hideActionSheet(analyticsLocations(10729).FAVORITES_UPSELL_SHEET_KEY);
   }, []);
   let obj = { title: null, description: null, illustration: null, actions: null };
   const intl = analyticsLocations(1113).intl;
@@ -32,7 +32,7 @@ export default function FavoritesGuildUpsellSheet(limit) {
     count: FREE_FAVORITE_LIMIT,
     maxCount: MAX_FAVORITE_CHANNELS,
   });
-  obj.illustration = closure_6(analyticsLocations(10698).FavoritesSpotIllustration, {});
+  obj.illustration = closure_6(analyticsLocations(10734).FavoritesSpotIllustration, {});
   const obj3 = { children: null };
   const obj4 = { size: "lg", variant: "primary", text: null, onPress: null };
   const intl3 = analyticsLocations(1113).intl;
@@ -45,7 +45,7 @@ export default function FavoritesGuildUpsellSheet(limit) {
     };
     openPremiumModalDefault(obj);
   };
-  items = [closure_6(analyticsLocations(5721).Button, obj4)];
+  items = [closure_6(analyticsLocations(5722).Button, obj4)];
   const obj5 = { size: "lg", variant: "secondary", text: null, onPress: null };
   const intl4 = analyticsLocations(1113).intl;
   obj5.text = intl4.string(_modDef3920.PprSsy);
@@ -54,8 +54,8 @@ export default function FavoritesGuildUpsellSheet(limit) {
     const result = FavoritesGuildAnalytics.setNextFavoritesGuildViewSource("upsell_modal");
     router_utils.transitionToGuild(FAVORITES);
   };
-  items[1] = closure_6(analyticsLocations(5721).Button, obj5);
+  items[1] = closure_6(analyticsLocations(5722).Button, obj5);
   obj3.children = items;
-  obj.actions = closure_7(analyticsLocations(6037).ButtonGroup, obj3);
-  return closure_6(analyticsLocations(10696).PromoSheet, obj);
+  obj.actions = closure_7(analyticsLocations(6038).ButtonGroup, obj3);
+  return closure_6(analyticsLocations(10732).PromoSheet, obj);
 }

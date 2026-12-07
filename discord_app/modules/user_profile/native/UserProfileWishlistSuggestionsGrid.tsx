@@ -63,9 +63,9 @@ function WishlistSuggestionsGridContents(arg0) {
   let trackUserProfileWishlistAction;
   ({ wishlistId, containerWidth, maxWidth, markAsDismissed } = arg0);
   trackUserProfileWishlistAction =
-    trackUserProfileWishlistAction(8827).useUserProfileAnalyticsContext().trackUserProfileWishlistAction;
+    trackUserProfileWishlistAction(8828).useUserProfileAnalyticsContext().trackUserProfileWishlistAction;
   const tmp3 = closure_15();
-  let obj = trackUserProfileWishlistAction(8827);
+  let obj = trackUserProfileWishlistAction(8828);
   items = [AccessibilityStore];
   const stateFromStores = trackUserProfileWishlistAction(504).useStateFromStores(
     items,
@@ -92,13 +92,13 @@ function WishlistSuggestionsGridContents(arg0) {
   let obj2 = trackUserProfileWishlistAction(504);
   const obj3 = { minCardSize: 80, maxCardSize: 120, containerWidth, maxWidth, sidePadding: closure_8 + PX_16 + 1, gap };
   const tmp7 = useInitialValueDefault(() => trackUserProfileWishlistAction(dependencyMap[17]).v4());
-  let obj4 = trackUserProfileWishlistAction(15785);
+  let obj4 = trackUserProfileWishlistAction(15841);
   const items2 = obj4.useAddToWishlistGridItems({
     userId,
     wishlist,
     numWishlistItemsToRecommend: 15,
     maxWishlistItemsToShow: 9,
-    source: trackUserProfileWishlistAction(8726).WishlistFetchSource.USER_PROFILE,
+    source: trackUserProfileWishlistAction(8727).WishlistFetchSource.USER_PROFILE,
   }).items;
   const items3 = [trackUserProfileWishlistAction];
   const callback = noop.useCallback(() => {
@@ -123,14 +123,14 @@ function WishlistSuggestionsGridContents(arg0) {
     const obj7 = {
       size: "md",
       variant: "secondary",
-      icon: closure_12(tmp(12983).ShopIcon, { size: "sm" }),
+      icon: closure_12(tmp(13026).ShopIcon, { size: "sm" }),
       text: null,
       onPress: null,
     };
     const intl3 = tmp(1113).intl;
     obj7.text = intl3.string(tmp(1113).t.RSyoZu);
     obj7.onPress = callback;
-    obj6.children = closure_12(tmp(5721).Button, obj7);
+    obj6.children = closure_12(tmp(5722).Button, obj7);
     let tmp12Result = closure_12(View, obj6);
   } else {
     const obj8 = { newValue: null, children: null };
@@ -154,7 +154,7 @@ function WishlistSuggestionsGridContents(arg0) {
     };
     const intl4 = tmp(1113).intl;
     obj12.children = intl4.string(tmp(1113).t["+GB8Kt"]);
-    const items4 = [closure_12(tmp(5707).Text, obj12)];
+    const items4 = [closure_12(tmp(5708).Text, obj12)];
     const items5 = [tmp3.dismissButton];
     let hiddenDismissButton = !isDismissible;
     if (!isDismissible) {
@@ -182,11 +182,11 @@ function WishlistSuggestionsGridContents(arg0) {
     obj13.importantForAccessibility = str2;
     const obj14 = { size: "sm", variant: "icon-only", icon: null, onPress: null, accessibilityLabel: null };
     const obj15 = { size: "sm", color: nativeDefault.colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
-    obj14.icon = closure_12(tmp(6883).XSmallIcon, obj15);
+    obj14.icon = closure_12(tmp(6884).XSmallIcon, obj15);
     obj14.onPress = markAsDismissed;
     const intl = tmp(1113).intl;
     obj14.accessibilityLabel = intl.string(tmp(1113).t.WAI6xu);
-    obj13.children = closure_12(tmp(8038).IconButton, obj14);
+    obj13.children = closure_12(tmp(8039).IconButton, obj14);
     items4[1] = closure_12(View, obj13);
     obj11.children = items4;
     const items6 = [closure_13(View, obj11), ,];
@@ -196,24 +196,24 @@ function WishlistSuggestionsGridContents(arg0) {
     const obj33 = {
       size: "md",
       variant: "secondary",
-      icon: closure_12(tmp(12983).ShopIcon, { size: "sm" }),
+      icon: closure_12(tmp(13026).ShopIcon, { size: "sm" }),
       text: null,
       onPress: null,
     };
     const intl2 = tmp(1113).intl;
     obj33.text = intl2.string(tmp(1113).t.RSyoZu);
     obj33.onPress = callback;
-    obj18.children = closure_12(tmp(5721).Button, obj33);
+    obj18.children = closure_12(tmp(5722).Button, obj33);
     items6[2] = closure_12(View, obj18);
     obj10.children = items6;
     obj8.children = closure_13(_modDef1658.View, obj10);
-    tmp12Result = closure_12(tmp(15786).WishlistAnalyticsProvider, obj8);
+    tmp12Result = closure_12(tmp(15842).WishlistAnalyticsProvider, obj8);
   }
   return tmp12Result;
 }
 const View = fn(17).View;
-let closure_7 = fn(8713).TrackUserProfileWishlistActions;
-const Constants = fn(7660);
+let closure_7 = fn(8714).TrackUserProfileWishlistActions;
+const Constants = fn(7661);
 ({ PROFILE_SIDE_PADDING: closure_8, WISHLIST_SUGGESTION_CARD_GAP: closure_9 } = Constants);
 const SKUProductLines = fn(1071).SKUProductLines;
 let closure_11 = fn(1073).CollectiblesMobileShopScreen;

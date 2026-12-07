@@ -1,7 +1,7 @@
 // discord_app/modules/user_profile/native/UserProfileWidgetGameCoverGridReorderActionSheet.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import DragHandle from "../../../design/components/DragHandle/native/DragHandle.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/06966_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06967_LegacyBaseButton.js";
 import useUserProfileWidgetsDefault from "../hooks/useUserProfileWidgets.tsx";
 import WidgetUtils from "../WidgetUtils.tsx";
 import useGameCoverLayoutDefault from "useGameCoverLayout.tsx";
@@ -11,7 +11,7 @@ import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDra
 import noop from "../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
-const UserProfileWidgetGameReorderGridDefault = tmp4(14876);
+const UserProfileWidgetGameReorderGridDefault = tmp4(14920);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -91,8 +91,8 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
       gameIds: memo,
       columns,
       itemWidth: coverWidth,
-      itemHeight: coverWidth / tmp(14825).GAME_COVER_ASPECT_RATIO,
-      gap: tmp(14825).GAME_COVER_GRID_GAP,
+      itemHeight: coverWidth / tmp(14869).GAME_COVER_ASPECT_RATIO,
+      gap: tmp(14869).GAME_COVER_GRID_GAP,
       scrollRef: animatedRef,
       onCommitOrder: callback,
       renderGame: callback1,

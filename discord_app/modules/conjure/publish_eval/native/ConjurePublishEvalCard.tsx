@@ -43,11 +43,11 @@ function ScoreRow(dimension) {
   dimension = dimension.dimension;
   ({ value: importDefault, disabled: dependencyMap, onChange: noop } = dimension);
   const tmp = closure_8();
-  const result = dimension(10749).conjurePublishEvalDimensionLabel(dimension);
+  const result = dimension(10785).conjurePublishEvalDimensionLabel(dimension);
   const obj2 = { style: tmp.scoreRow, children: null };
-  items = [closure_6(dimension(5707).Text, { variant: "body-sm/medium", color: "text-default", children: result })];
+  items = [closure_6(dimension(5708).Text, { variant: "body-sm/medium", color: "text-default", children: result })];
   const obj3 = { style: tmp.stars, accessibilityRole: "radiogroup", accessibilityLabel: result, children: null };
-  const prop = dimension(19238).CONJURE_PUBLISH_RATINGS;
+  const prop = dimension(19283).CONJURE_PUBLISH_RATINGS;
   obj3.children = prop.map((score) =>
     timestampProducer(ScoreStar, { dimension, score, value, disabled, onChange }, score),
   );
@@ -203,7 +203,7 @@ export default function ConjurePublishEvalCard(pending) {
       accessibilityRole: "alert",
       children: conjurePublishEvalForm.error,
     };
-    tmp14Result = closure_6(tmp2(5707).Text, obj13);
+    tmp14Result = closure_6(tmp2(5708).Text, obj13);
   }
   items5[3] = tmp14Result;
   const obj25 = { variant: "primary", text: null, disabled: null, loading: null, onPress: null };

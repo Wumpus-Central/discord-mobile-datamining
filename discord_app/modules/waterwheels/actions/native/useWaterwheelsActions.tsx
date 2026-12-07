@@ -2121,7 +2121,7 @@ let closure_28 = async function _runGuarded(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes, Endpoints: closure_10, JoinGuildSources: closure_11, PlatformTypes } = Constants);
-let closure_12 = fn(6526).NotificationAuthorizationStatus;
+let closure_12 = fn(6527).NotificationAuthorizationStatus;
 let items = [, ,];
 ({
   USER_GUILD_JOIN_LARGE_GUILD_UNDERAGE_DISALLOWED: arr[0],
@@ -2175,7 +2175,7 @@ export function useWaterwheelsActions() {
       );
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_URI === type) {
       return runGuarded(
-        () => type(7915).handleClick({ href: type.value.url }),
+        () => type(7916).handleClick({ href: type.value.url }),
         () => {
           const intl = type(1113).intl;
           return intl.string(closure_1_1(2682)["4a9Wgk"]);

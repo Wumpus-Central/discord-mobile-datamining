@@ -157,7 +157,7 @@ function transformComponent(type) {
             ({ type: obj13.type, id: obj13.id, content: obj13.content } = type);
             return { type: null, id: null, content: null };
           } else if (Server.ComponentType.THUMBNAIL === type) {
-            const obj52 = { type: null, id: null, media: null, description: null, spoiler: null };
+            const obj52 = { type: null, id: null, media: null, description: null, spoiler: null, size: null };
             ({ type: obj11.type, id: obj11.id, media } = type);
             const size = {
               url: null,
@@ -189,6 +189,7 @@ function transformComponent(type) {
               spoiler2 = false;
             }
             obj52.spoiler = spoiler2;
+            obj52.size = type.size;
             return obj52;
           } else if (Server.ComponentType.MEDIA_GALLERY === type) {
             const obj53 = { type: null, id: null, items: null };

@@ -9,7 +9,9 @@ import NativeShareManagerModuleDefault from "../../../../discord_common/js/packa
 import TTIAnalyticsUtils from "../../tti_analytics/native/TTIAnalyticsUtils.tsx";
 import ShareScreenDefault from "ShareScreen.tsx";
 import AccessibilityManagerDefault from "../../a11y/native/AccessibilityManager.tsx";
+import AppContainerDefault from "../../../components_native/AppContainer.tsx";
 import AppToastContainerDefault from "../../toast/native/AppToastContainer.tsx";
+import ShareUnavailableScreenDefault from "ShareUnavailableScreen.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
@@ -18,10 +20,10 @@ const require = globalThis.__r;
 
 require = fn;
 fn(17).BackHandler;
-const AnalyticsTrackingStore = fn(6016);
-const ShareStore = fn(16181);
+const AnalyticsTrackingStore = fn(6017);
+const ShareStore = fn(16237);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-let closure_8 = fn(13269).MultiAccountSwitchLocation;
+let closure_8 = fn(13313).MultiAccountSwitchLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const share = "share";
@@ -58,8 +60,8 @@ export default function AppShare(targetUserId) {
     if (tmp2) {
       const _setTimeout = setTimeout;
       const timerId = setTimeout(() => {
-        const obj = closure_0(13272);
-        closure_0(13272)
+        const obj = closure_0(13316);
+        closure_0(13316)
           .switchAccount(targetUserId, false, constants.SHARE_EXTENSION)
           .then(() => {
             closure_1_3(true);
@@ -84,6 +86,29 @@ export default function AppShare(targetUserId) {
       obj2 = PlatformUtils;
     }
   }, items3);
+  ({ text, attachments } = targetUserId);
+  let obj2 = require("initialize");
+  let tmp13 = null;
+  if (obj3.isAndroid()) {
+    tmp13 = null;
+    if (first) {
+      let str = "signed-out";
+      if (stateFromStores) {
+        if (null == text) {
+          let tmp14 = "unreadable";
+          str = tmp14;
+        }
+        tmp14 = null;
+      }
+      tmp13 = str;
+    }
+  }
+  obj3 = require("PlatformUtils");
+  if (tmp9Result.isMetaQuest()) {
+    let exitApp = NativeShareManagerModuleDefault.close;
+  } else {
+    exitApp = BackHandler.exitApp;
+  }
   const items4 = [targetUserId.attachments.length, targetUserId.text];
   const effect3 = noop.useEffect(() => {
     let tmp2 = null != targetUserId.text;
@@ -111,26 +136,26 @@ export default function AppShare(targetUserId) {
       share_attachment_mimetypes: mapped,
     });
   });
-  const obj3 = { appEntryKey: share, children: null };
-  if (first) {
-    const obj4 = { appEntryKey: share, sharedContent: targetUserId, onClose: null };
-    const tmp14Result = ShareScreenDefault;
-    if (tmp9Result.isMetaQuest()) {
-      let exitApp = NativeShareManagerModuleDefault.close;
-    } else {
-      exitApp = BackHandler.exitApp;
-    }
-    obj4.onClose = exitApp;
-    closure_9(tmp14Result, obj4);
-    tmp9Result = tmp9(1630);
+  const obj4 = { appEntryKey: share, children: null };
+  tmp9Result = require("MetaQuestUtils");
+  if (null != tmp13) {
+    const obj5 = { reason: tmp13, onClose: exitApp };
+    let tmp23Result = closure_9(ShareUnavailableScreenDefault, obj5);
+    let tmp25 = closure_9;
+  } else if (first) {
+    const obj6 = { appEntryKey: share, sharedContent: targetUserId, onClose: exitApp };
+    tmp23Result = closure_9(ShareScreenDefault, obj6);
+    tmp25 = closure_9;
   } else {
-    const items5 = [closure_9(tmp9(7351).SceneLoadingIndicator, {}), , ,];
-    const obj5 = { appEntryKey: share };
-    items5[1] = closure_9(tmp9(19670).ActionSheetContainer, obj5);
-    items5[2] = closure_9(AppToastContainerDefault, { appChrome: false });
-    items5[3] = closure_9(tmp9(5633).AlertModalContainer, {});
-    obj3.children = items5;
-    return closure_10(tmp17, obj3);
+    tmp23Result = closure_9(tmp9(7352).SceneLoadingIndicator, {});
+    tmp25 = closure_9;
   }
-  let obj2 = require("initialize");
+  const items5 = [
+    tmp23Result,
+    tmp25(require("MainShared").ActionSheetContainer, { appEntryKey: share }),
+    tmp25(AppToastContainerDefault, { appChrome: false }),
+    tmp25(require("AlertModal").AlertModalContainer, {}),
+  ];
+  obj4.children = items5;
+  return closure_10(AppContainerDefault, obj4);
 }

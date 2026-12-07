@@ -129,8 +129,8 @@ export function getRandomCustomTypingIndicatorAnimation() {
 export function getCustomTypingIndicatorSuggestionPresets(enabled) {
   return enabled ? items2 : items;
 }
-export function getCustomTypingIndicatorSuggestionMessage(typingSuggestion) {
-  let tmp2 = obj[typingSuggestion];
+export function getCustomTypingIndicatorSuggestionMessage(KEYSMASHING) {
+  let tmp2 = obj[KEYSMASHING];
   if (tmp2 == null) {
     tmp2 = tmp[user2.TypingSuggestion.UNSPECIFIED];
   }
@@ -193,10 +193,10 @@ export function getViewableCustomTypingIndicatorConfig(customTypingIndicatorConf
   }
   return customTypingIndicatorConfig;
 }
-export function useCurrentCustomTypingIndicatorConfig(isTryItOut) {
-  _require = isTryItOut;
+export function useCurrentCustomTypingIndicatorConfig(arg0) {
+  _require = arg0;
   items = [UserProfileSettingsStore, UserStore];
-  const items1 = [isTryItOut];
+  const items1 = [arg0];
   return require("initialize").useStateFromStores(
     items,
     () => {

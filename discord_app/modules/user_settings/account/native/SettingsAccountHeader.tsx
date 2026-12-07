@@ -25,7 +25,7 @@ function RestrictedAccountRedirect() {
 }
 const View = fn(17).View;
 const AnalyticsSections = fn(1071).AnalyticsSections;
-const SafetySettingsNoticeType = fn(7945).SafetySettingsNoticeType;
+const SafetySettingsNoticeType = fn(7946).SafetySettingsNoticeType;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5186);

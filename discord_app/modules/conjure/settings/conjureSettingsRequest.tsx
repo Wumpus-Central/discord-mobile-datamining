@@ -5,8 +5,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 function conjureSettingsEntryRequired(kind) {
   let tmp = "secret" === kind.kind;
   if (!tmp) {
-    tmp = true === kind.def.required && true !== kind.def.per_server;
-    const tmp2 = true === kind.def.required && true !== kind.def.per_server;
+    tmp = true === kind.def.required;
   }
   return tmp;
 }
@@ -28,7 +27,7 @@ export function conjureSettingsRequestEntry(key, schema) {
       if (null != found) {
         const obj = {
           kind: "value",
-          filled: null != conjureSettingValues.conjureSettingAnyStoredValue(schema, found),
+          filled: null != conjureSettingValues.conjureSettingFilledValue(schema, found),
           def: found,
         };
         tmp4 = obj;
@@ -60,7 +59,7 @@ export function conjureSettingsRequestSections(found1, stateFromStores) {
         if (null != found) {
           const obj = {
             kind: "value",
-            filled: null != conjureSettingValues.conjureSettingAnyStoredValue(tmp, found),
+            filled: null != conjureSettingValues.conjureSettingFilledValue(tmp, found),
             def: found,
           };
           tmp5 = obj;
@@ -96,7 +95,7 @@ export function conjureSettingsRequestSections(found1, stateFromStores) {
         if (null != found) {
           const obj = {
             kind: "value",
-            filled: null != conjureSettingValues.conjureSettingAnyStoredValue(tmp, found),
+            filled: null != conjureSettingValues.conjureSettingFilledValue(tmp, found),
             def: found,
           };
           tmp5 = obj;
@@ -153,7 +152,7 @@ export function conjureSettingsRequestPresentation(request2, settings) {
           if (null != found) {
             const obj = {
               kind: "value",
-              filled: null != conjureSettingValues.conjureSettingAnyStoredValue(tmp, found),
+              filled: null != conjureSettingValues.conjureSettingFilledValue(tmp, found),
               def: found,
             };
             items = obj;
@@ -209,7 +208,7 @@ export function conjureSettingsRequestMissingKeys(items, arg1) {
           if (null != found) {
             const obj = {
               kind: "value",
-              filled: null != conjureSettingValues.conjureSettingAnyStoredValue(tmp, found),
+              filled: null != conjureSettingValues.conjureSettingFilledValue(tmp, found),
               def: found,
             };
             tmp5 = obj;
@@ -260,7 +259,7 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
           if (null != found) {
             const obj = {
               kind: "value",
-              filled: null != conjureSettingValues.conjureSettingAnyStoredValue(tmp, found),
+              filled: null != conjureSettingValues.conjureSettingFilledValue(tmp, found),
               def: found,
             };
             items = obj;
@@ -312,7 +311,7 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
                 if (null != found) {
                   const obj = {
                     kind: "value",
-                    filled: null != conjureSettingValues.conjureSettingAnyStoredValue(tmp, found),
+                    filled: null != conjureSettingValues.conjureSettingFilledValue(tmp, found),
                     def: found,
                   };
                   tmp5 = obj;

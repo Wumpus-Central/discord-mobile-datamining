@@ -10,7 +10,7 @@ import openAgeNoticePromoSheet from "openAgeNoticePromoSheet.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const AGE_NOTICE_BLOG_URL = fn(5852).AGE_NOTICE_BLOG_URL;
+const AGE_NOTICE_BLOG_URL = fn(5853).AGE_NOTICE_BLOG_URL;
 const Constants = fn(1071);
 ({ HelpdeskArticles: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
 const ContentDismissActionType = fn(5032).ContentDismissActionType;
@@ -28,9 +28,9 @@ let result = size.fileFinishedImporting("modules/age_assurance/age_notice/native
 export default function AgeNoticePromoSheet(markAsDismissed) {
   let dismissOnce;
   const tmp = closure_10();
-  const isVerifiedTeen = dismissOnce(5833).useIsVerifiedTeen();
-  let obj = dismissOnce(5833);
-  dismissOnce = dismissOnce(16592).useDismissOnce(markAsDismissed.markAsDismissed);
+  const isVerifiedTeen = dismissOnce(5834).useIsVerifiedTeen();
+  let obj = dismissOnce(5834);
+  dismissOnce = dismissOnce(16641).useDismissOnce(markAsDismissed.markAsDismissed);
   items = [dismissOnce];
   const items1 = [dismissOnce];
   const callback = noop.useCallback(() => {
@@ -82,10 +82,10 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }
   const obj4 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj5 = { source: null, style: null, resizeMode: "contain" };
-  let obj2 = dismissOnce(16592);
-  obj5.source = tmp14(16593);
+  let obj2 = dismissOnce(16641);
+  obj5.source = tmp14(16642);
   obj5.style = tmp.illustration;
-  obj4.illustration = closure_8(tmp14(5903), obj5);
+  obj4.illustration = closure_8(tmp14(5904), obj5);
   const intl2 = tmp2(1113).intl;
   obj4.title = intl2.string(tmp14(3594).GdTVPF);
   const intl3 = tmp2(1113).intl;
@@ -101,13 +101,13 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   obj4.description = formatResult;
   obj4.onDismiss = callback;
   const obj8 = { size: "lg", style: tmp.actions, children: null };
-  const items5 = [closure_8(dismissOnce(5721).Button, { size: "lg", text: tmp15.text, onPress: tmp15.onPress })];
+  const items5 = [closure_8(dismissOnce(5722).Button, { size: "lg", text: tmp15.text, onPress: tmp15.onPress })];
   const obj10 = { size: "lg", variant: "secondary", text: null, onPress: null };
   const intl4 = tmp2(1113).intl;
   obj10.text = intl4.string(dismissOnce(1113).t["NX+WJN"]);
   obj10.onPress = callback1;
-  items5[1] = closure_8(dismissOnce(5721).Button, obj10);
+  items5[1] = closure_8(dismissOnce(5722).Button, obj10);
   obj8.children = items5;
-  obj4.actions = closure_9(dismissOnce(6037).ButtonGroup, obj8);
-  return closure_8(dismissOnce(10696).PromoSheet, obj4);
+  obj4.actions = closure_9(dismissOnce(6038).ButtonGroup, obj8);
+  return closure_8(dismissOnce(10732).PromoSheet, obj4);
 }

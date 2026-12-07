@@ -111,7 +111,7 @@ function PressableBase(androidRippleConfig) {
   );
 }
 const Pressable = fn(17).Pressable;
-const IOS_POINTER_STYLE = fn(5730).IOS_POINTER_STYLE;
+const IOS_POINTER_STYLE = fn(5731).IOS_POINTER_STYLE;
 const getThemedRippleConfig = fn(1192).getThemedRippleConfig;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);

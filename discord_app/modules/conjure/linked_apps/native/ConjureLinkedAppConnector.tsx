@@ -138,7 +138,7 @@ export default function ConjureLinkedAppConnector(flow) {
   if ("gets" === flow) {
     let obj6 = { style: tmp.headStart, children: null };
     let obj7 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    obj6.children = closure_6(tmp2(18948).ChevronSmallLeftIcon, obj7);
+    obj6.children = closure_6(tmp2(18993).ChevronSmallLeftIcon, obj7);
     let tmp15Result = closure_6(closure_4, obj6);
   } else {
     tmp15Result = null;
@@ -147,7 +147,7 @@ export default function ConjureLinkedAppConnector(flow) {
   if ("sends" === flow) {
     const obj8 = { style: tmp.headEnd, children: null };
     const obj9 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    obj8.children = closure_6(tmp2(7661).ChevronSmallRightIcon, obj9);
+    obj8.children = closure_6(tmp2(7662).ChevronSmallRightIcon, obj9);
     let tmp15Result3 = closure_6(closure_4, obj8);
   } else {
     tmp15Result3 = null;

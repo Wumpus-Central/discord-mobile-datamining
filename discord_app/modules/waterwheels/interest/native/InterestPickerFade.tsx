@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
-import inlineStyles from "../../../../../_runtime/08040_inlineStyles.js";
+import inlineStyles from "../../../../../_runtime/08041_inlineStyles.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -184,8 +184,8 @@ export default function InterestPickerFade() {
     size5.fill = "url(#" + combined1 + ")";
     items3[2] = closure_6(inlineStyles.Rect, size5);
     size3.children = items3;
-    tmp14Result = closure_7(tmp7(8040), size3);
-    const tmp7Result2 = tmp7(8040);
+    tmp14Result = closure_7(tmp7(8041), size3);
+    const tmp7Result2 = tmp7(8041);
   }
   obj6.children = tmp14Result;
   items1[1] = closure_6(View, obj6);

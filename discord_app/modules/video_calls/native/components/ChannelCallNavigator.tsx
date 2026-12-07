@@ -165,7 +165,7 @@ function MainCallScreen(channel) {
   channel = channel.channel;
   let isConnectedToVoiceChannel;
   const tmp = closure_14();
-  isConnectedToVoiceChannel = isConnectedToVoiceChannel(9853).useIsConnectedToVoiceChannel(channel);
+  isConnectedToVoiceChannel = isConnectedToVoiceChannel(9854).useIsConnectedToVoiceChannel(channel);
   const id = noop.useId();
   items = [isConnectedToVoiceChannel, id];
   const effect = noop.useEffect(() => {
@@ -176,14 +176,14 @@ function MainCallScreen(channel) {
       const safeAreaDisableLock = state.requestSafeAreaDisableLock({ key, lockEnabled: false });
     };
   }, items);
-  let obj = isConnectedToVoiceChannel(9853);
-  const isChannelContentGated = isConnectedToVoiceChannel(5849).useIsChannelContentGated(channel);
+  let obj = isConnectedToVoiceChannel(9854);
+  const isChannelContentGated = isConnectedToVoiceChannel(5850).useIsChannelContentGated(channel);
   const effect1 = noop.useEffect(() => {
     function dismissOAuthModal() {
       if (c0) {
-        id(5754).popWithKey(closure_2_11);
+        id(5755).popWithKey(closure_2_11);
         c0 = false;
-        const obj = id(5754);
+        const obj = id(5755);
       }
     }
     function showOAuth2Modal() {
@@ -260,19 +260,19 @@ function MainCallScreen(channel) {
       const ComponentDispatch = isConnectedToVoiceChannel(1108).ComponentDispatch;
       ComponentDispatch.unsubscribe(ComponentActions.SHOW_OAUTH2_MODAL, showOAuth2Modal);
       if (c0) {
-        id(5754).popWithKey(closure_2_11);
+        id(5755).popWithKey(closure_2_11);
         c0 = false;
-        const obj = id(5754);
+        const obj = id(5755);
       }
     };
   }, []);
-  isConnectedToVoiceChannel(14297);
+  isConnectedToVoiceChannel(14341);
   if (isChannelContentGated) {
-    let obj3 = { onReturnToSafety: id(5754).pop, guildId: null, channelId: null };
+    let obj3 = { onReturnToSafety: id(5755).pop, guildId: null, channelId: null };
     ({ guild_id: obj6.guildId, id: obj6.channelId } = channel);
-    let tmp14Result2 = closure_12(id(11543), obj3);
+    let tmp14Result2 = closure_12(id(11580), obj3);
     let tmp11 = closure_12;
-    const tmp20 = id(11543);
+    const tmp20 = id(11580);
   } else {
     if (!tmp10) {
       if (!channel.isVocalThread()) {
@@ -285,15 +285,15 @@ function MainCallScreen(channel) {
     let tmp14Result = null;
     if (channel.isGuildStageVoice()) {
       let obj7 = { channel };
-      tmp14Result = closure_12(id(14236), obj7);
+      tmp14Result = closure_12(id(14280), obj7);
     }
     obj5.children = tmp14Result;
     tmp14Result2 = closure_12(closure_6, obj5);
     tmp11 = closure_12;
   }
-  let obj2 = isConnectedToVoiceChannel(5849);
+  let obj2 = isConnectedToVoiceChannel(5850);
   const tmp21 = id(5358)();
-  const tmp22 = id(14248);
+  const tmp22 = id(14292);
   const tmp2Result = isConnectedToVoiceChannel(1381);
   const tmp23 = isConnectedToVoiceChannel(1381).isAndroid() || !isConnectedToVoiceChannel;
   return tmp11(tmp22, {
@@ -304,9 +304,9 @@ function MainCallScreen(channel) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
-const ChannelCallScreens = fn(9850).ChannelCallScreens;
+const ChannelCallScreens = fn(9851).ChannelCallScreens;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_11 = fn(12255).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_11 = fn(12291).OAUTH2_AUTHORIZE_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5186);
@@ -365,6 +365,6 @@ export default function ChannelCallNavigator(channel) {
     },
     initialRouteName: ChannelCallScreens.MAIN_CALL_SCREEN,
   };
-  obj.children = closure_12(channel(7311).Navigator, obj2);
+  obj.children = closure_12(channel(7312).Navigator, obj2);
   return closure_12(GuildThemeGuildIdOverrideContextDefault.Provider, obj);
 }

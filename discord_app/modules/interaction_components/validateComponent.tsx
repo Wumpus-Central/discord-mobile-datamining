@@ -25,9 +25,9 @@ export default function validateComponent(type, arg1, modal) {
                   if (null != values) {
                     if (0 !== values.value.length) {
                       if (values.value.length < minLength) {
-                        const intl8 = util.intl;
+                        const intl9 = util.intl;
                         const range = { min: minLength, max: maxLength };
-                        let formatToPlainStringResult = intl8.formatToPlainString(util.t.ONSqYd, range);
+                        let formatToPlainStringResult = intl9.formatToPlainString(util.t.ONSqYd, range);
                       } else {
                         formatToPlainStringResult = null;
                       }
@@ -36,8 +36,8 @@ export default function validateComponent(type, arg1, modal) {
                   }
                   let stringResult = null;
                   if (required) {
-                    const intl9 = util.intl;
-                    stringResult = intl9.string(util.t.eJEUvD);
+                    const intl10 = util.intl;
+                    stringResult = intl10.string(util.t.eJEUvD);
                   }
                   formatToPlainStringResult = stringResult;
                 } else if (Server.ComponentType.FILE_UPLOAD === type) {
@@ -52,29 +52,29 @@ export default function validateComponent(type, arg1, modal) {
                   if (0 === num3) {
                     let stringResult1 = null;
                     if (type.required) {
-                      const intl7 = util.intl;
-                      stringResult1 = intl7.string(util.t.eJEUvD);
+                      const intl8 = util.intl;
+                      stringResult1 = intl8.string(util.t.eJEUvD);
                     }
                     let formatToPlainStringResult1 = stringResult1;
                   } else if (num3 < minValues2) {
-                    const intl6 = util.intl;
+                    const intl7 = util.intl;
                     const obj2 = { minValues: minValues2 };
-                    formatToPlainStringResult1 = intl6.formatToPlainString(util.t.pmAt62, obj2);
+                    formatToPlainStringResult1 = intl7.formatToPlainString(util.t.pmAt62, obj2);
                   } else {
                     formatToPlainStringResult1 = null;
                     if (num3 > maxValues2) {
-                      const intl5 = util.intl;
+                      const intl6 = util.intl;
                       const obj3 = { maxValues: maxValues2 };
-                      formatToPlainStringResult1 = intl5.formatToPlainString(util.t.dy6viJ, obj3);
+                      formatToPlainStringResult1 = intl6.formatToPlainString(util.t.dy6viJ, obj3);
                     }
                   }
                   return formatToPlainStringResult1;
                 } else if (Server.ComponentType.RADIO_GROUP === type) {
                   if (null == values) {
                     let stringResult2 = null;
-                    if (tmp10) {
-                      const intl4 = util.intl;
-                      stringResult2 = intl4.string(util.t.eJEUvD);
+                    if (tmp12) {
+                      const intl5 = util.intl;
+                      stringResult2 = intl5.string(util.t.eJEUvD);
                     }
                   } else {
                     stringResult2 = null;
@@ -92,25 +92,39 @@ export default function validateComponent(type, arg1, modal) {
                   if (0 === num) {
                     let stringResult3 = null;
                     if (type.required) {
-                      const intl3 = util.intl;
-                      stringResult3 = intl3.string(util.t.eJEUvD);
+                      const intl4 = util.intl;
+                      stringResult3 = intl4.string(util.t.eJEUvD);
                     }
                     let formatToPlainStringResult2 = stringResult3;
                   } else if (num < minValues) {
-                    const intl2 = util.intl;
+                    const intl3 = util.intl;
                     const obj4 = { count: minValues };
-                    formatToPlainStringResult2 = intl2.formatToPlainString(util.t.Jmwzdx, obj4);
+                    formatToPlainStringResult2 = intl3.formatToPlainString(util.t.Jmwzdx, obj4);
                   } else {
                     formatToPlainStringResult2 = null;
                     if (num > maxValues) {
-                      const intl = util.intl;
+                      const intl2 = util.intl;
                       const obj = { count: maxValues };
-                      formatToPlainStringResult2 = intl.formatToPlainString(util.t.LDvfRP, obj);
+                      formatToPlainStringResult2 = intl2.formatToPlainString(util.t.LDvfRP, obj);
                     }
                   }
                   return formatToPlainStringResult2;
                 } else if (Server.ComponentType.CHECKBOX === type) {
                   return null;
+                } else if (Server.ComponentType.COLOR_PICKER === type) {
+                  let stringResult4 = null;
+                  if (type.required) {
+                    value = undefined;
+                    if (values != null) {
+                      value = values.value;
+                    }
+                    stringResult4 = null;
+                    if (null == value) {
+                      const intl = util.intl;
+                      stringResult4 = intl.string(util.t.eJEUvD);
+                    }
+                  }
+                  return stringResult4;
                 } else {
                   _modDef38(false, "missing validator for this component");
                 }
@@ -122,16 +136,16 @@ export default function validateComponent(type, arg1, modal) {
       ({ minValues: minValues3, maxValues: maxValues3 } = type);
       if (null == values) {
         {
-          const obj5 = { minValues: minValues3, required: tmp16 };
-          let stringResult4 = null;
+          const obj5 = { minValues: minValues3, required: tmp18 };
+          let stringResult5 = null;
           if (!tmp4Result.canSelectBeEmpty(obj5, modal)) {
-            const intl10 = util.intl;
-            stringResult4 = intl10.string(util.t.eJEUvD);
+            const intl11 = util.intl;
+            stringResult5 = intl11.string(util.t.eJEUvD);
           }
-          const tmp18 = stringResult4;
+          const tmp20 = stringResult5;
           tmp4Result = InteractionComponentUtils;
         }
-        return tmp18;
+        return tmp20;
       } else if (values.type === Server.ComponentType.STRING_SELECT) {
         ({ values, length } = values);
       } else {

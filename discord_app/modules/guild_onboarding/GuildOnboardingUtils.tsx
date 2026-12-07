@@ -79,7 +79,7 @@ function areStatesEqual(arg0, arg1) {
   return tmp;
 }
 let closure_7 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
-const OnboardingConnectionType = fn(7412).OnboardingConnectionType;
+const OnboardingConnectionType = fn(7413).OnboardingConnectionType;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_11, Permissions: closure_12 } = Constants);
 const GuildMemberFlags = fn(5104).GuildMemberFlags;

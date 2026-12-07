@@ -5303,7 +5303,7 @@ class PrivacySettings$Type extends MessageType20 {
         return require("wrappers").BoolValue;
       },
     };
-    items = [, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,];
+    items = [, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,];
     items[0] = obj;
     items[1] = {
       no: 2,
@@ -5519,17 +5519,25 @@ class PrivacySettings$Type extends MessageType20 {
         return items;
       },
     };
-    obj1 = { no: 35, name: "swp_message_promotion_opted_out", kind: "message", T: null };
+    items[32] = {
+      no: 35,
+      name: "swp_message_promotion_opted_out",
+      kind: "message",
+      T() {
+        return require("wrappers").BoolValue;
+      },
+    };
+    obj1 = { no: 36, name: "personal_access_opted_out", kind: "message", T: null };
     class T {
       constructor() {
         return closure_1_0(closure_1_1[4]).BoolValue;
       }
     }
     obj1.T = T;
-    items[32] = obj1;
-    items[33] = {
-      no: 36,
-      name: "personal_access_opted_out",
+    items[33] = obj1;
+    items[34] = {
+      no: 37,
+      name: "dm_friends_only",
       kind: "message",
       T() {
         return require("wrappers").BoolValue;
@@ -5982,6 +5990,20 @@ prototype20["internalBinaryWrite"] = function internalBinaryWrite(
     const internalBinaryWriteResult21 = BoolValue20.internalBinaryWrite(
       allowActivityPartyPrivacyFriends.personalAccessOptedOut,
       tag.tag(36, _mod1198.WireType.LengthDelimited).fork(),
+      writeUnknownFields,
+    );
+  }
+  if (allowActivityPartyPrivacyFriends.dmFriendsOnly) {
+    const BoolValue21 = wrappers.BoolValue;
+    const tagResult34 = tag.tag(37, _mod1198.WireType.LengthDelimited);
+    const joined27 = BoolValue21.internalBinaryWrite(
+      allowActivityPartyPrivacyFriends.dmFriendsOnly,
+      tag.tag(37, _mod1198.WireType.LengthDelimited).fork(),
+      writeUnknownFields,
+    ).join();
+    const internalBinaryWriteResult22 = BoolValue21.internalBinaryWrite(
+      allowActivityPartyPrivacyFriends.dmFriendsOnly,
+      tag.tag(37, _mod1198.WireType.LengthDelimited).fork(),
       writeUnknownFields,
     );
   }

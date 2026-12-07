@@ -453,7 +453,7 @@ export function visiblePerfTraceRows(key, arg1) {
 }
 export function overviewView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f93301 = (depth) => {
+  const f93391 = (depth) => {
     let tmp = depth.depth > 0;
     if (tmp) {
       const children = depth.children;
@@ -465,7 +465,7 @@ export function overviewView(children) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f93317(children);
+      tmp = f93407(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -494,7 +494,7 @@ export function extendView(collapsed, memo, current) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f93317(children);
+      tmp = f93407(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -529,12 +529,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   const obj = { collapsed: new Set(), revealed: null };
-  const f93316 = () => true;
+  const f93406 = () => true;
   const set1 = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f93317(children);
+      tmp = f93407(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -550,12 +550,12 @@ export function expandedView(children) {
 }
 export function collapsedView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f93317 = (depth) => depth.depth > 0;
+  const f93407 = (depth) => depth.depth > 0;
   set = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f93317(children);
+      tmp = f93407(children);
     }
     if (tmp) {
       set.add(children.key);

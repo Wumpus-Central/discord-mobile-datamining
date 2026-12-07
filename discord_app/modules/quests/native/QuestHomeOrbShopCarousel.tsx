@@ -84,13 +84,13 @@ function QuestHomeOrbShopCarouselPlaceholder(cardWidth) {
   return closure_9(cardWidth(listEdgeSpacing[13]).FlashList, obj);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6051).BOUNTY_ORB_AMOUNT;
+const BOUNTY_ORB_AMOUNT = fn(6052).BOUNTY_ORB_AMOUNT;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_20 = nativeDefault.space.PX_20;
 const PX_12 = nativeDefault.space.PX_12;
 const contentContainerStyle = { backgroundColor: "transparent" };
-const data = Array.from({ length: fn(16971).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
+const data = Array.from({ length: fn(17020).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestHomeOrbShopCarousel.tsx");
 
@@ -102,8 +102,8 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
   }
   closure_10 = undefined;
   dependencyMap = PX_20;
-  const COLLECTIBLES_SHOP_CARD_WIDTH = obtainableOrbRewards(9458).COLLECTIBLES_SHOP_CARD_WIDTH;
-  const COLLECTIBLES_SHOP_CARD_HEIGHT = obtainableOrbRewards(9458).COLLECTIBLES_SHOP_CARD_HEIGHT;
+  const COLLECTIBLES_SHOP_CARD_WIDTH = obtainableOrbRewards(9459).COLLECTIBLES_SHOP_CARD_WIDTH;
+  const COLLECTIBLES_SHOP_CARD_HEIGHT = obtainableOrbRewards(9459).COLLECTIBLES_SHOP_CARD_HEIGHT;
   const sum = COLLECTIBLES_SHOP_CARD_WIDTH + PX_12;
   c5 = sum;
   items = [COLLECTIBLES_SHOP_CARD_HEIGHT];
@@ -172,7 +172,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
   if (!tmp10) {
     return null;
   } else {
-    let obj2 = { theme: obtainableOrbRewards(16501).ThemeTypes.ONYX, children: null };
+    let obj2 = { theme: obtainableOrbRewards(16551).ThemeTypes.ONYX, children: null };
     const obj3 = { orbRewardAmount: obtainableOrbRewards };
     const items6 = [ref(QuestHomeOrbShopCarouselHeading, obj3)];
     let obj4 = { style: memo, children: null };
@@ -216,7 +216,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
       obj6.ListFooterComponent = callback1;
       obj6.ItemSeparatorComponent = ItemSeparator;
       obj6.onMomentumScrollEnd = callback2;
-      tmp16Result = tmp16(obtainableOrbRewards(7569).FlashList, obj6);
+      tmp16Result = tmp16(obtainableOrbRewards(7570).FlashList, obj6);
     }
     const obj7 = { children: null };
     obj4.children = tmp16Result;

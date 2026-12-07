@@ -626,8 +626,8 @@ export function useCanJoinThreadVoice(channel) {
   const tmp3Result = require("GameInvitesChannelUtils");
   let shouldAgeVerifyForAgeGate = require("shouldAgeVerifyForAgeGate").useShouldAgeVerifyForAgeGate();
   if (shouldAgeVerifyForAgeGate) {
-    shouldAgeVerifyForAgeGate = tmp3(5849).shouldShowAgeGateForChannelId(channel.id);
-    const tmp3Result4 = tmp3(5849);
+    shouldAgeVerifyForAgeGate = tmp3(5850).shouldShowAgeGateForChannelId(channel.id);
+    const tmp3Result4 = tmp3(5850);
   }
   let isVocalThreadResult = !tmp2;
   if (!tmp2) {

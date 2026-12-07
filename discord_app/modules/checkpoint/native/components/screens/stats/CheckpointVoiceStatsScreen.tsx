@@ -7,8 +7,8 @@ import CheckpointScreenDefault from "../../CheckpointScreen.tsx";
 import CheckpointTextDefault from "../../CheckpointText.tsx";
 import CheckpointApngPlayerDefault from "../../CheckpointApngPlayer.tsx";
 import useIsCheckpointWideDefault from "../../../useIsCheckpointWide.tsx";
-import _modDef12743 from "../../../../../../../discord_assets/assets/checkpoint/2026/voice_bg_400w.png.js";
-import _modDef12744 from "../../../../../../../discord_assets/assets/checkpoint/2026/voice_bg_halfres_static.png.js";
+import _modDef12787 from "../../../../../../../discord_assets/assets/checkpoint/2026/voice_bg_400w.png.js";
+import _modDef12788 from "../../../../../../../discord_assets/assets/checkpoint/2026/voice_bg_halfres_static.png.js";
 import CheckpointGlobalStatNumberDefault from "../../CheckpointGlobalStatNumber.tsx";
 import CheckpointCountUpStatNumberDefault from "../../CheckpointCountUpStatNumber.tsx";
 import CheckpointEmphasisDefault from "../../CheckpointEmphasis.tsx";
@@ -18,7 +18,7 @@ import CheckpointStore from "../../../../CheckpointStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-const CHECKPOINT_PRIMARY = fn(6118).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6119).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const createStyles = fn(5186);
@@ -106,7 +106,7 @@ export default function CheckpointVoiceStatsScreen() {
   if (stateFromStores != null) {
     prop = stateFromStores.totalVoiceMinutesPercentile;
   }
-  const checkpointTopPercent = stateFromStores1(6489).getCheckpointTopPercent(prop);
+  const checkpointTopPercent = stateFromStores1(6490).getCheckpointTopPercent(prop);
   const intl = tmp4(1113).intl;
   const string = intl.string;
   const tmp2Result = _modDef3558;
@@ -124,9 +124,9 @@ export default function CheckpointVoiceStatsScreen() {
     }
   }
   const obj4 = { animatedUri: null, staticUri: null, style: null };
-  const tmp4Result = stateFromStores1(6489);
-  obj4.animatedUri = _modDef12743;
-  obj4.staticUri = _modDef12744;
+  const tmp4Result = stateFromStores1(6490);
+  obj4.animatedUri = _modDef12787;
+  obj4.staticUri = _modDef12788;
   const items3 = [tmp.image];
   let tmp16 = wideText;
   if (wideText) {
@@ -161,7 +161,7 @@ export default function CheckpointVoiceStatsScreen() {
   }
   const obj11 = { style: items7, children: null };
   items7[1] = wideTitle;
-  const items8 = [closure_7(stateFromStores1(12507).MicrophoneIcon, { size: "xs", color: CHECKPOINT_PRIMARY })];
+  const items8 = [closure_7(stateFromStores1(12551).MicrophoneIcon, { size: "xs", color: CHECKPOINT_PRIMARY })];
   const obj13 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
   const obj12 = { size: "xs", color: CHECKPOINT_PRIMARY };
   const tmp2Result6 = CheckpointScreenDefault;

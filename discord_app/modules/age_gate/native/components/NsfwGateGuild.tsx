@@ -8,7 +8,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const NsfwGateSource = fn(7671).NsfwGateSource;
+const NsfwGateSource = fn(7672).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, HelpdeskArticles: closure_9 } = Constants);
 const jsxProd = fn(21);
@@ -74,25 +74,25 @@ export default function NsfwGateGuild(guildId) {
     AnalyticsUtilsDefault.track(constants.GUILD_NSFW_GATE_VIEWED, obj2);
   }, items);
   let obj3 = { style: tmp.container, children: null };
-  const items1 = [closure_10(currentUser(6639), {}), , , , ,];
+  const items1 = [closure_10(currentUser(6640), {}), , , , ,];
   const obj4 = { source: null, style: null };
   const formatResult = intl3.format(guildId(1113).t.Z12LNW, obj);
-  obj4.source = currentUser(7674);
+  obj4.source = currentUser(7675);
   obj4.style = tmp.image;
-  items1[1] = closure_10(currentUser(5903), obj4);
-  items1[2] = closure_10(guildId(5707).Heading, {
+  items1[1] = closure_10(currentUser(5904), obj4);
+  items1[2] = closure_10(guildId(5708).Heading, {
     style: tmp.header,
     variant: "heading-xl/semibold",
     color: "mobile-text-heading-primary",
     children: stringResult,
   });
-  items1[3] = closure_10(guildId(5707).Text, {
+  items1[3] = closure_10(guildId(5708).Text, {
     style: tmp.description,
     variant: "body-md/normal",
     color: "text-default",
     children: stringResult1,
   });
-  items1[4] = closure_10(guildId(5707).Text, {
+  items1[4] = closure_10(guildId(5708).Text, {
     style: tmp.description,
     variant: "body-md/normal",
     color: "text-default",
@@ -101,7 +101,7 @@ export default function NsfwGateGuild(guildId) {
   const obj8 = { onPress: guildId.onClose, size: "md", text: null };
   const intl4 = guildId(1113).intl;
   obj8.text = intl4.string(guildId(1113).t.gRqiWV);
-  items1[5] = closure_10(guildId(5721).Button, obj8);
+  items1[5] = closure_10(guildId(5722).Button, obj8);
   obj3.children = items1;
   return closure_11(View, obj3);
 }

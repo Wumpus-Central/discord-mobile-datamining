@@ -31,7 +31,7 @@ function TeenNotice(noticeType) {
   const obj2 = { type: "info", message: null, role: "status" };
   const intl = noticeType(1113).intl;
   obj2.message = intl.format(noticeType.message, { handleOnAgeGatedContentHook: callback });
-  obj.children = jsx(noticeType(8035).InlineNotice, { type: "info", message: null, role: "status" });
+  obj.children = jsx(noticeType(8036).InlineNotice, { type: "info", message: null, role: "status" });
   return <View style={closure_10().container}>{null}</View>;
 }
 class MessageRequestsTeenNotice {
@@ -50,7 +50,7 @@ function UnconfirmedNotice(noticeType) {
   }
   let CONTENT_AND_SOCIAL_NOTICE = noticeType.entryPoint;
   if (CONTENT_AND_SOCIAL_NOTICE === undefined) {
-    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(5843).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
+    CONTENT_AND_SOCIAL_NOTICE = AGE_CONFIRMATION_NOTICE(5844).AgeVerificationModalEntryPoint.CONTENT_AND_SOCIAL_NOTICE;
   }
   items = [AGE_CONFIRMATION_NOTICE];
   const effect = noop.useEffect(() => {
@@ -84,7 +84,7 @@ function UnconfirmedNotice(noticeType) {
   obj3.text = intl2.string(AGE_CONFIRMATION_NOTICE(1113).t.FDSSia);
   obj3.onPress = callback1;
   obj2.action = obj3;
-  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8035).InlineNotice, {
+  obj.children = jsx(AGE_CONFIRMATION_NOTICE(8036).InlineNotice, {
     type: "info",
     message: null,
     role: "status",
@@ -99,8 +99,8 @@ class MessageRequestsUnconfirmedNotice {
   }
 }
 const View = fn(17).View;
-let closure_6 = fn(5852).AGE_NOTICE_SETTINGS_LOCATION;
-const Constants = fn(7945);
+let closure_6 = fn(5853).AGE_NOTICE_SETTINGS_LOCATION;
+const Constants = fn(7946);
 ({ SafetySettingsNoticeAction: metroImportDefault, SafetySettingsNoticeType: closure_8 } = Constants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);

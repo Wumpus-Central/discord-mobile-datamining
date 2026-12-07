@@ -10,7 +10,7 @@ import timing_timing from "../../../../../design/animation/reanimated/timing/tim
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import RoleIconUtils from "../../../../guild_boosting/RoleIconUtils.tsx";
 import RoleIconDefault from "../../../../roles/native/RoleIcon.tsx";
-import _modDef8619 from "../../../../../../_runtime/metro/08619__.js";
+import _modDef8620 from "../../../../../../_runtime/metro/08620__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../../a11y/AccessibilityStore.tsx";
 import GuildRoleStore from "../../../../../stores/GuildRoleStore.tsx";
@@ -176,17 +176,17 @@ export default {
     channel(504);
     [][0] = channel;
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8619;
+      let channelIconWithGuild = _modDef8620;
     } else {
-      channelIconWithGuild = tmp2(6697).getChannelIconWithGuild(channel, tmp5);
-      const tmp2Result = tmp2(6697);
+      channelIconWithGuild = tmp2(6698).getChannelIconWithGuild(channel, tmp5);
+      const tmp2Result = tmp2(6698);
     }
     const tmp = closure_13();
     const tmp8 = closure_11(channel(1188).Icon, { source: channelIconWithGuild });
     const obj = { onPress: channel.onPress, children: null };
     items = [tmp8];
-    const channelName = channel(5803).computeChannelName(channel, UserStore, RelationshipStore);
-    items[1] = closure_11(channel(5707).Text, {
+    const channelName = channel(5804).computeChannelName(channel, UserStore, RelationshipStore);
+    items[1] = closure_11(channel(5708).Text, {
       style: tmp.channelName,
       variant: "body-sm/semibold",
       children: channelName,

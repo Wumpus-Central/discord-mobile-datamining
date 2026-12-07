@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05735_LinearGradient.js";
 import native2 from "../../../../design/components/experimental/native.tsx";
 import useUserProfileFloatingNavBarColorsDefault from "../../../user_profile/hooks/native/useUserProfileFloatingNavBarColors.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";

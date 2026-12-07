@@ -1,7 +1,7 @@
 // discord_app/design/components/TableRow/native/TableRowArrow.native.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import Icon from "../../../void/Icon/native/Icon.tsx";
-import _modDef6813 from "../../../../../_runtime/metro/06813__.js";
+import _modDef6814 from "../../../../../_runtime/metro/06814__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const IconDefault = Icon;
@@ -24,11 +24,11 @@ const result = size.fileFinishedImporting("design/components/TableRow/native/Tab
 
 export function TableRowArrow() {
   const tmp = closure_4();
-  const obj = { style: tmp.icon, color: tmp.iconColor.color, source: _modDef6813, size: Icon.IconSizes.CUSTOM };
+  const obj = { style: tmp.icon, color: tmp.iconColor.color, source: _modDef6814, size: Icon.IconSizes.CUSTOM };
   return jsx(IconDefault, {
     style: tmp.icon,
     color: tmp.iconColor.color,
-    source: _modDef6813,
+    source: _modDef6814,
     size: Icon.IconSizes.CUSTOM,
   });
 }

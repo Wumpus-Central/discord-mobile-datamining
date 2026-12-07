@@ -7,7 +7,7 @@ import ProfileCustomizationNavigationStore from "../../../../profile_customizati
 
 require = fn;
 let closure_5 = fn(1081).ProfileCustomizationSubsection;
-let UserProfileSections = fn(8713).UserProfileSections;
+let UserProfileSections = fn(8714).UserProfileSections;
 const jsx = fn(21).jsx;
 [closure_8, tmp4] = ContextUtilsDefault();
 const size = fn(2);
@@ -23,11 +23,11 @@ export function UserProfileEditorV2RouteProvider(children) {
   UserProfileSections = undefined;
   const tmp = memo.useField("subsection") === route.GUILD;
   dependencyMap = tmp;
-  const isMobileWidgetEditingEnabled = defaultSection(14874).useIsMobileWidgetEditingEnabled(
+  const isMobileWidgetEditingEnabled = defaultSection(14918).useIsMobileWidgetEditingEnabled(
     "ProfileCustomizationSettingScreenV2",
   );
-  let obj = defaultSection(14874);
-  const params = defaultSection(7306).useSettingNavigationRoute().params;
+  let obj = defaultSection(14918);
+  const params = defaultSection(7307).useSettingNavigationRoute().params;
   let initialTab;
   if (params != null) {
     initialTab = params.initialTab;
@@ -57,7 +57,7 @@ export function UserProfileEditorV2RouteProvider(children) {
   );
   route = tmp4[0];
   UserProfileSections = tmp6;
-  let obj2 = defaultSection(7306);
+  let obj2 = defaultSection(7307);
   const obj3 = initialTab;
   if (!tmp7) {
     const obj4 = { section: "content", tab: UserProfileSections.MAIN };

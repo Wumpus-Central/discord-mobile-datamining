@@ -89,7 +89,7 @@ function handleAssignmentChange() {
   }
   set = new Set(mapped.filter((item) => null != item));
 }
-const NOTIF_SETTINGS = fn(16199).NOTIF_SETTINGS;
+const NOTIF_SETTINGS = fn(16255).NOTIF_SETTINGS;
 class NotifSettingsProtoManager extends tmp2 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -155,6 +155,8 @@ class NotifSettingsProtoManager extends tmp2 {
           }
         }
       },
+      DECLARATIVE_NOTIFICATION_SETTINGS_EDIT_APPLY_FAILED: handleRemoteSettingsUpdate,
+      DECLARATIVE_NOTIFICATION_SETTINGS_EDIT_SKIPPED: handleRemoteSettingsUpdate,
       LOGOUT: cancelRefresh,
     };
     applyArgumentsResult.actions = obj;

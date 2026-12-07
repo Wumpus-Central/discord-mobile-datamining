@@ -691,8 +691,6 @@ export default {
   XBOX_PERKS_CONNECTION_FOOTER: "xbox perks connection footer",
   XBOX_PERKS_MODAL: "xbox perks modal",
   CUSTOM_TYPING_INDICATOR_EDITOR: "custom typing indicator editor",
-  CUSTOM_TYPING_INDICATOR_PROFILE_ROW: "custom typing indicator profile row",
-  CUSTOM_TYPING_INDICATOR_PROFILE_ROW_TRY_IT_OUT: "custom typing indicator profile row try it out",
   CUSTOM_TYPING_INDICATOR_PROFILE_COACHMARK: "custom typing indicator profile coachmark",
   CUSTOM_TYPING_INDICATOR_ANNOUNCEMENT_SHEET: "custom typing indicator announcement sheet",
   CHAT_TYPING_INDICATOR: "chat typing indicator",

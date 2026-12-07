@@ -13,7 +13,7 @@ import AppStateStore from "../../stores/native/AppStateStore.tsx";
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
-const NativePermissionTypes = fn(6526).NativePermissionTypes;
+const NativePermissionTypes = fn(6527).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const createStyles = fn(5186);
@@ -134,7 +134,7 @@ export default function VoiceSensitivity(auto) {
               c1 = 1;
               c2 = 1;
               const obj4 = {
-                value: onThresholdChange(6533).hasPermission(constants.AUDIO, { showAuthorizationError: false }),
+                value: onThresholdChange(6534).hasPermission(constants.AUDIO, { showAuthorizationError: false }),
                 done: false,
               };
               return obj4;

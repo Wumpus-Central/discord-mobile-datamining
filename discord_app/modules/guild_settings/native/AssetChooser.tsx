@@ -5,7 +5,7 @@ import native from "../../../design/void/native.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import Pressables from "../../../design/void/Pressables/native/Pressables.tsx";
 import AssetChooserGradientImage from "AssetChooserGradientImage.tsx";
-import _modDef20338 from "../../../../_runtime/metro/20338__.js";
+import _modDef20388 from "../../../../_runtime/metro/20388__.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -172,7 +172,7 @@ prototype["render"] = function render() {
   let tmp5Result3 = null;
   if (!disabled) {
     const obj5 = { style: tmp.uploadIconWrapper, children: null };
-    const obj6 = { style: tmp.uploadIcon, source: _modDef20338 };
+    const obj6 = { style: tmp.uploadIcon, source: _modDef20388 };
     obj5.children = metroImportDefault(FastImageDefault, obj6);
     tmp5Result3 = metroImportDefault(React4, obj5);
   }

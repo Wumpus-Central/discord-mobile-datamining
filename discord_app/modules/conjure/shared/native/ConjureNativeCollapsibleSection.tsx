@@ -59,7 +59,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   if (flag) {
     const obj2 = { style: tmp.header, children: null };
     const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: title };
-    items = [React4(tmp4(5707).Text, obj3)];
+    items = [React4(tmp4(5708).Text, obj3)];
     const obj4 = { style: tmp.headerTrailing, children: null };
     const items1 = [meta];
     let tmp9Result = null;
@@ -83,7 +83,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
         obj5.onPress = onToggleExpanded;
         const obj7 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
         obj5.children = React4(ChevronSmallRightIcon, obj7);
-        tmp9Result = React4(tmp4(9091).PressableScale, obj5);
+        tmp9Result = React4(tmp4(9092).PressableScale, obj5);
       }
     }
     items1[1] = tmp9Result;

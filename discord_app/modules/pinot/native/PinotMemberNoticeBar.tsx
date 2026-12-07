@@ -26,7 +26,7 @@ obj2.bar = {
   gap: nativeDefault.space.PX_12,
   paddingVertical: nativeDefault.space.PX_12,
   paddingHorizontal: nativeDefault.space.PX_16,
-  borderBottomWidth: fn(11679).PINOT_MEMBER_NOTICE_BORDER_WIDTH,
+  borderBottomWidth: fn(11716).PINOT_MEMBER_NOTICE_BORDER_WIDTH,
   borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO,
   backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO,
 };
@@ -71,7 +71,7 @@ export function PinotMemberNoticeBar(channel) {
       );
     },
   });
-  const items1 = [closure_6(channel(5707).Text, obj3)];
+  const items1 = [closure_6(channel(5708).Text, obj3)];
   const obj5 = { accessibilityRole: "button", accessibilityLabel: null, hitSlop: null, onPress: null, children: null };
   const intl2 = channel(1113).intl;
   obj5.accessibilityLabel = intl2.string(channel(1113).t.WAI6xu);
@@ -80,8 +80,8 @@ export function PinotMemberNoticeBar(channel) {
     const result = PinotAnalytics.trackPinotNoticeAction({ noticeType: "member_channel", channel }, "dismiss");
     onDismiss();
   };
-  obj5.children = closure_6(channel(6883).XSmallIcon, { size: "sm", color: "icon-muted" });
-  items1[1] = closure_6(channel(6808).PressableOpacity, obj5);
+  obj5.children = closure_6(channel(6884).XSmallIcon, { size: "sm", color: "icon-muted" });
+  items1[1] = closure_6(channel(6809).PressableOpacity, obj5);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
   return closure_6(View, obj);

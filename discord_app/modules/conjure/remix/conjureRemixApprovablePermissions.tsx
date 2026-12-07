@@ -1,4 +1,5 @@
 // discord_app/modules/conjure/remix/conjureRemixApprovablePermissions.tsx
+import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import ApplicationIntegrationType from "../../../../discord_common/js/shared/shared-constants/ApplicationIntegrationType.tsx";
 import ApplicationStore from "../../applications/ApplicationStore.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
@@ -12,12 +13,13 @@ export default function conjureRemixApprovablePermissions(arg0) {
   application_id = null;
   if (null != project) {
     application_id = null;
-    if (null == project.guild_ids) {
+    if (!obj2.isFullConjureProjectRecord(project)) {
       application_id = null;
       if (null != project.guild_id) {
         application_id = project.application_id;
       }
     }
+    obj2 = ConjureProjectTypes;
   }
   if (null == application_id) {
     const integrationStatus = ConjureProjectStore.getIntegrationStatus(arg0);
@@ -40,9 +42,9 @@ export default function conjureRemixApprovablePermissions(arg0) {
       const integrationTypesConfig = application.integrationTypesConfig;
       let oauth2InstallParams;
       if (integrationTypesConfig != null) {
-        const tmp6 = integrationTypesConfig[ApplicationIntegrationType.ApplicationIntegrationType.GUILD_INSTALL];
-        if (tmp6 != null) {
-          oauth2InstallParams = tmp6.oauth2InstallParams;
+        const tmp8 = integrationTypesConfig[ApplicationIntegrationType.ApplicationIntegrationType.GUILD_INSTALL];
+        if (tmp8 != null) {
+          oauth2InstallParams = tmp8.oauth2InstallParams;
         }
       }
       if (oauth2InstallParams == null) {
@@ -55,10 +57,10 @@ export default function conjureRemixApprovablePermissions(arg0) {
       let str2 = "0";
       if (null != permissions) {
         str2 = "0";
-        if (obj2.test(permissions)) {
+        if (obj3.test(permissions)) {
           str2 = permissions;
         }
-        obj2 = /^\d+$/;
+        obj3 = /^\d+$/;
       }
       return str2;
     }
@@ -69,12 +71,13 @@ export function conjureRemixPublicApplicationId(arg0) {
   application_id = null;
   if (null != project) {
     application_id = null;
-    if (null == project.guild_ids) {
+    if (!obj.isFullConjureProjectRecord(project)) {
       application_id = null;
       if (null != project.guild_id) {
         application_id = project.application_id;
       }
     }
+    obj = ConjureProjectTypes;
   }
   return application_id;
 }

@@ -6,7 +6,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const InstantInviteConstants = fn(10641);
+const InstantInviteConstants = fn(10677);
 ({ SHARE_ITEMS: metroImportDefault, SHARE_ITEMS_DEFAULT: closure_8 } = InstantInviteConstants);
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
@@ -22,11 +22,11 @@ export default noop.memo(function InstantInviteShareApps(onItemPressed) {
   onItemPressed = onItemPressed.onItemPressed;
   dependencyMap = undefined;
   const tmp = closure_10();
-  closure_1 = onItemPressed(5728).useFontScale();
-  let obj = onItemPressed(5728);
+  closure_1 = onItemPressed(5729).useFontScale();
+  let obj = onItemPressed(5729);
   [arr, c2] = noop.useState(closure_8);
   const tmp2 = _slicedToArray(noop.useState(closure_8), 2);
-  gesture = onItemPressed(6966).useNativeGesture({ disallowInterruption: true });
+  gesture = onItemPressed(6967).useNativeGesture({ disallowInterruption: true });
   const effect = noop.useEffect(() => {
     Promise.all(metroImportDefault.map((isAvailable) => isAvailable.isAvailable)).then((arr) => {
       items = [];
@@ -155,5 +155,5 @@ export default noop.memo(function InstantInviteShareApps(onItemPressed) {
       })}
     </closure_6>
   );
-  return jsx(onItemPressed(6966).GestureDetector, { gesture, children });
+  return jsx(onItemPressed(6967).GestureDetector, { gesture, children });
 });

@@ -68,14 +68,7 @@ class ConjureSettingsSheet {
     items3[0] = projectId;
     stateFromStores1 = obj3.useStateFromStores(
       items2,
-      () => {
-        const modelSettings = ConjureModelSettingsStore.getModelSettings(projectId);
-        let tierSettings;
-        if (modelSettings != null) {
-          tierSettings = modelSettings.tierSettings;
-        }
-        return null != tierSettings;
-      },
+      () => null != ConjureModelSettingsStore.getModelSettings(projectId),
       items3,
     );
     closure_2 = stateFromStores1;

@@ -21,8 +21,8 @@ export default function EmptyState(showsGenericMessage) {
     flag = false;
   }
   const tmp = closure_5();
-  const logAppLauncherEmptyStateView = flag(12883).useLogAppLauncherEmptyStateView(
-    flag(12082).AppLauncherEmptyStateType.SEARCH_EMPTY,
+  const logAppLauncherEmptyStateView = flag(12926).useLogAppLauncherEmptyStateView(
+    flag(12119).AppLauncherEmptyStateType.SEARCH_EMPTY,
     showsGenericMessage.query,
   );
   items = [flag];
@@ -50,7 +50,7 @@ export default function EmptyState(showsGenericMessage) {
     stringResult = string(t.LSNOYf);
   }
   obj4.children = stringResult;
-  obj3.children = jsx(flag(5707).Text, {
+  obj3.children = jsx(flag(5708).Text, {
     style: tmp.text,
     variant: "body-sm/medium",
     color: "text-default",

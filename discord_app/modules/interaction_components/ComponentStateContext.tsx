@@ -33,7 +33,9 @@ function isInteractionComponent(type) {
                 if (Server.ComponentType.FILE_UPLOAD !== type) {
                   if (Server.ComponentType.RADIO_GROUP !== type) {
                     if (Server.ComponentType.CHECKBOX_GROUP !== type) {
-                      const CHECKBOX = Server.ComponentType.CHECKBOX;
+                      if (Server.ComponentType.CHECKBOX !== type) {
+                        const COLOR_PICKER = Server.ComponentType.COLOR_PICKER;
+                      }
                     }
                   }
                 }
@@ -138,11 +140,11 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8418);
-  const isThreadModerator = channel(7716).useIsThreadModerator(channel);
-  const tmpResult = channel(7716);
+  const obj5 = channel(8419);
+  const isThreadModerator = channel(7717).useIsThreadModerator(channel);
+  const tmpResult = channel(7717);
   let tmp9 = !stateFromStores;
-  const canUnarchiveThread = channel(7716).useCanUnarchiveThread(channel);
+  const canUnarchiveThread = channel(7717).useCanUnarchiveThread(channel);
   if (stateFromStores) {
     tmp9 = stateFromStores1;
   }
@@ -477,9 +479,9 @@ export function ComponentStateContextProvider(children) {
     }
   }, items)}>{children.children}</redux.Provider>;
 }
-export function useComponentState(style, arg1) {
+export function useComponentState(type, arg1) {
   const context = noop.useContext(closure_20);
-  return context.useComponentState(style, arg1);
+  return context.useComponentState(type, arg1);
 }
 export function useGetActionComponentState() {
   const context = noop.useContext(closure_20);

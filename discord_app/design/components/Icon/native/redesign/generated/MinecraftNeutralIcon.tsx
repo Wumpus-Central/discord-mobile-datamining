@@ -1,9 +1,9 @@
 // discord_app/design/components/Icon/native/redesign/generated/MinecraftNeutralIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod9355 from "../../../../../../../_runtime/metro/09355__.js";
 import _mod9356 from "../../../../../../../_runtime/metro/09356__.js";
 import _mod9357 from "../../../../../../../_runtime/metro/09357__.js";
+import _mod9358 from "../../../../../../../_runtime/metro/09358__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -32,15 +32,15 @@ export function MinecraftNeutralIcon(secondaryColor) {
   );
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod9355, color, style }), ,];
-  const obj3 = { source: _mod9356, color: str, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod9356, color, style }), ,];
+  const obj3 = { source: _mod9357, color: str, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };
   obj3.style = items2;
   const merged2 = Object.assign(merged);
   items[1] = React4(BaseIconImage.BaseIconImage, obj3);
-  const obj4 = { source: _mod9357, color: str2, style: null };
+  const obj4 = { source: _mod9358, color: str2, style: null };
   const items3 = [style];
   const items4 = [];
   items4[HermesBuiltin.arraySpread(items3.flat(), 0)] = { position: "absolute", top: 0 };

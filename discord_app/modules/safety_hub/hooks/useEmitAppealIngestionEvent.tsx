@@ -4,9 +4,8 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import SafetyHubStore from "../SafetyHubStore.tsx";
 
 const require = fn;
-let closure_5 = fn(7980).SafetyHubAnalyticsActionSource;
-const Constants = fn(1071);
-({ EMPTY_STRING_SNOWFLAKE_ID: closure_6, AnalyticEvents: metroImportDefault } = Constants);
+let closure_5 = fn(7981).SafetyHubAnalyticsActionSource;
+const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useEmitAppealIngestionEvent.tsx");
 
@@ -16,14 +15,12 @@ export function useEmitAppealIngestionEvent() {
     SafetyHubStore.getAppealClassificationId(),
   );
   const obj = stateFromStores(safetyHubAccountStanding[4]);
-  let tmp5 = stateFromStores;
-  if (stateFromStores == null) {
-    tmp5 = closure_6;
-  }
-  const safetyHubClassification = stateFromStores(safetyHubAccountStanding[5]).useSafetyHubClassification(tmp5);
+  const safetyHubClassification = stateFromStores(safetyHubAccountStanding[5]).useSafetyHubClassification(
+    stateFromStores,
+  );
   let obj2 = stateFromStores(safetyHubAccountStanding[5]);
   safetyHubAccountStanding = stateFromStores(safetyHubAccountStanding[6]).useSafetyHubAccountStanding();
-  const tmpResult = stateFromStores(safetyHubAccountStanding[6]);
+  const obj3 = stateFromStores(safetyHubAccountStanding[6]);
   const items1 = [SafetyHubStore];
   const stateFromStores1 = stateFromStores(safetyHubAccountStanding[4]).useStateFromStores(items1, () =>
     SafetyHubStore.getIsDsaEligible(),
@@ -48,6 +45,6 @@ export function useEmitAppealIngestionEvent() {
     obj2.source = AppealIngestion.AppealIngestion;
     obj2.is_dsa_eligible = stateFromStores1;
     obj2.violation_type = safetyHubClassification.violationType;
-    AnalyticsUtilsDefault.track(constants.SAFETY_HUB_ACTION, obj2);
+    AnalyticsUtilsDefault.track(AnalyticEvents.SAFETY_HUB_ACTION, obj2);
   }, items2);
 }

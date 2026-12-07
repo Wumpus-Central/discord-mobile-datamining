@@ -102,8 +102,8 @@ export default noop.memo(function CardProductVariants(product) {
   product = product.product;
   let defaultVariantIndex;
   const tmp = closure_6();
-  defaultVariantIndex = defaultVariantIndex(9459).useDefaultVariantIndex(product);
-  const obj = defaultVariantIndex(9459);
+  defaultVariantIndex = defaultVariantIndex(9460).useDefaultVariantIndex(product);
+  const obj = defaultVariantIndex(9460);
   if (obj2.getIsVariantProduct(product)) {
     let num3 = 3;
     if (product.variants.length <= 4) {
@@ -137,5 +137,5 @@ export default noop.memo(function CardProductVariants(product) {
   } else {
     return null;
   }
-  obj2 = defaultVariantIndex(8292);
+  obj2 = defaultVariantIndex(8293);
 });

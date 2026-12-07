@@ -1,7 +1,7 @@
 // discord_app/modules/application_widget/native/UserProfileApplicationWidgetHeroImage.tsx
-import LinearGradientDefault from "../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05735_LinearGradient.js";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef6867 from "../../../../_runtime/metro/06867__.js";
+import _modDef6868 from "../../../../_runtime/metro/06868__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const View = fn(17).View;
@@ -98,7 +98,7 @@ export default function UserProfileApplicationWidgetHeroImage(arg0) {
   const items1 = [tmp.image];
   const obj3 = { start: HorizontalGradient.START, end: HorizontalGradient.END, colors, style: tmp.gradient };
   const obj4 = { style: tmp.remainder };
-  const tmp12 = _modDef6867;
+  const tmp12 = _modDef6868;
   if (str == null) {
     str = "100%";
   }

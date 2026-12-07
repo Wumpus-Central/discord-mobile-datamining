@@ -48,7 +48,7 @@ function ForLaterModalContent(type) {
     headerRightContainer: obj2.headerRightContainerStyle,
     header: obj2.headerStyle,
   } = tmp);
-  items = [closure_4(require("../../../../_runtime/metro/06834__.js").Header, obj3)];
+  items = [closure_4(require("../../../../_runtime/metro/06835__.js").Header, obj3)];
   const obj4 = { type, onClose: null };
   const tmp4Result2 = require("NavigatorHeader");
   obj4.onClose = ModalActionCreatorsDefault.pop;

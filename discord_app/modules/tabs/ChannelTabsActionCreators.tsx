@@ -19,40 +19,66 @@ import ChannelTabsStore from "ChannelTabsStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-function navigateToTabLocation(activeTab) {
-  const obj = {};
+function navigateTabToChannel(channelId, guildId, arg2) {
+  let obj = arg2;
+  if (arg2 === undefined) {
+    obj = {};
+  }
+  let flag = obj.openVoiceChat;
+  if (flag === undefined) {
+    flag = true;
+  }
+  let flag2 = obj.isTabSwitch;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
+  const transitionExtras = obj.transitionExtras;
+  const channel = ChannelStore.getChannel(channelId);
+  if (flag) {
+    flag = !flag2;
+  }
+  if (flag) {
+    flag = null != channel;
+  }
+  if (flag) {
+    flag = channel.isGuildVocal();
+  }
+  if (flag) {
+    ChannelRTCActionCreatorsDefault.updateChatOpen(channelId, true);
+  }
+  let tmp5 = transitionExtras;
+  if (flag2) {
+    const obj2 = {};
+    const merged = Object.assign(transitionExtras);
+    state = undefined;
+    if (transitionExtras != null) {
+      state = transitionExtras.state;
+    }
+    const obj4 = {};
+    const merged1 = Object.assign(state);
+    obj4.restoreSavedScroll = true;
+    obj2.state = obj4;
+    tmp5 = obj2;
+  }
+  if (null != guildId) {
+    const obj5 = { openChannel: true };
+    const obj7 = router_utils;
+    const merged2 = Object.assign(tmp5);
+    obj7.transitionTo(application_id.CHANNEL(guildId, channelId), obj5);
+    const CHANNELResult = application_id.CHANNEL(guildId, channelId);
+  } else {
+    transitionToChannel.transitionToChannel(channelId, tmp5);
+  }
+}
+function navigateToTabLocation(activeTab, arg1) {
+  let obj = arg1;
+  if (arg1 === undefined) {
+    obj = {};
+  }
   if ("route" === activeTab.kind) {
     router_utils.transitionTo(activeTab.routePath, obj.transitionExtras);
   } else {
-    ({ channelId, guildId } = activeTab);
-    let obj2 = obj;
-    if (obj === undefined) {
-      obj2 = {};
-    }
-    let flag = obj2.openVoiceChat;
-    if (flag === undefined) {
-      flag = true;
-    }
-    const transitionExtras = obj2.transitionExtras;
-    const channel = ChannelStore.getChannel(channelId);
-    if (flag) {
-      flag = null != channel;
-    }
-    if (flag) {
-      flag = channel.isGuildVocal();
-    }
-    if (flag) {
-      ChannelRTCActionCreatorsDefault.updateChatOpen(channelId, true);
-    }
-    if (null != guildId) {
-      const obj3 = { openChannel: true };
-      const obj6 = router_utils;
-      const merged = Object.assign(transitionExtras);
-      obj6.transitionTo(application_id.CHANNEL(guildId, channelId), obj3);
-      const CHANNELResult = application_id.CHANNEL(guildId, channelId);
-    } else {
-      transitionToChannel.transitionToChannel(channelId, transitionExtras);
-    }
+    navigateTabToChannel(activeTab.channelId, activeTab.guildId, obj);
   }
 }
 function getTabProperties(nextResult) {
@@ -208,31 +234,7 @@ function dispatchOpenTab(location, method) {
     if ("route" === _location.kind) {
       router_utils.transitionTo(_location.routePath, obj2.transitionExtras);
     } else {
-      ({ channelId, guildId } = _location);
-      let flag = obj2.openVoiceChat;
-      if (flag === undefined) {
-        flag = true;
-      }
-      const transitionExtras = obj2.transitionExtras;
-      const channel = ChannelStore.getChannel(channelId);
-      if (flag) {
-        flag = null != channel;
-      }
-      if (flag) {
-        flag = channel.isGuildVocal();
-      }
-      if (flag) {
-        ChannelRTCActionCreatorsDefault.updateChatOpen(channelId, true);
-      }
-      if (null != guildId) {
-        const obj3 = { openChannel: true };
-        const obj7 = router_utils;
-        const merged = Object.assign(transitionExtras);
-        obj7.transitionTo(application_id.CHANNEL(guildId, channelId), obj3);
-        const CHANNELResult = application_id.CHANNEL(guildId, channelId);
-      } else {
-        transitionToChannel.transitionToChannel(channelId, transitionExtras);
-      }
+      navigateTabToChannel(_location.channelId, _location.guildId, obj2);
     }
     return null;
   } else {
@@ -241,13 +243,13 @@ function dispatchOpenTab(location, method) {
     if (tabs.length <= ChannelTabsStore.getTabs().length) {
       return null;
     } else {
-      const obj4 = {
+      const obj3 = {
         method,
         isNewTab: true,
         focused: ChannelTabsStore.getActiveTabId() === tabs[tabs.length - 1].id,
         newTabPickerSelection: tmp,
       };
-      trackChannelTabOpened(tabs[tabs.length - 1], obj4);
+      trackChannelTabOpened(tabs[tabs.length - 1], obj3);
       return tabs[tabs.length - 1];
     }
   }
@@ -256,7 +258,7 @@ function selectChannelTab(id, keyboard_cycle, arg2) {
   closure_0 = id;
   let obj = arg2;
   if (arg2 === undefined) {
-    obj = {};
+    obj = closure_13;
   }
   const tabs = ChannelTabsStore.getTabs();
   const found = tabs.find((id) => id.id === closure_0);
@@ -271,36 +273,7 @@ function selectChannelTab(id, keyboard_cycle, arg2) {
     if ("route" === found.kind) {
       router_utils.transitionTo(found.routePath, obj.transitionExtras);
     } else {
-      ({ channelId, guildId } = found);
-      let obj6 = obj;
-      if (obj === undefined) {
-        obj6 = {};
-      }
-      let flag = obj6.openVoiceChat;
-      if (flag === undefined) {
-        flag = true;
-      }
-      const transitionExtras = obj6.transitionExtras;
-      const channel = ChannelStore.getChannel(channelId);
-      if (flag) {
-        flag = null != channel;
-      }
-      if (flag) {
-        flag = channel.isGuildVocal();
-      }
-      if (flag) {
-        ChannelRTCActionCreatorsDefault.updateChatOpen(channelId, true);
-        const tmp4Result = ChannelRTCActionCreatorsDefault;
-      }
-      if (null != guildId) {
-        const obj7 = { openChannel: true };
-        const obj10 = router_utils;
-        const merged = Object.assign(transitionExtras);
-        obj10.transitionTo(application_id.CHANNEL(guildId, channelId), obj7);
-        const CHANNELResult = application_id.CHANNEL(guildId, channelId);
-      } else {
-        transitionToChannel.transitionToChannel(channelId, transitionExtras);
-      }
+      navigateTabToChannel(found.channelId, found.guildId, obj);
     }
   }
   tmp2 = null != found && ChannelTabsStore.getActiveTabId() !== id;
@@ -344,6 +317,7 @@ function trackChannelTabPinToggled(found1, source) {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Routes: closure_12 } = Constants);
+let closure_13 = { isTabSwitch: true };
 const TabHistoryNavResult = { Passthrough: "passthrough", Noop: "noop", Navigated: "navigated" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/tabs/ChannelTabsActionCreators.tsx");
@@ -408,31 +382,7 @@ export function openChannelTabActive(id, guildId, method, arg3) {
     tmp3 = SelectedChannelStore.getCurrentlySelectedChannelId() !== id;
   }
   if (tmp3) {
-    const obj3 = {};
-    let flag = obj3.openVoiceChat;
-    if (flag === undefined) {
-      flag = true;
-    }
-    const transitionExtras = obj3.transitionExtras;
-    const channel = ChannelStore.getChannel(id);
-    if (flag) {
-      flag = null != channel;
-    }
-    if (flag) {
-      flag = channel.isGuildVocal();
-    }
-    if (flag) {
-      ChannelRTCActionCreatorsDefault.updateChatOpen(id, true);
-    }
-    if (null != guildId) {
-      const obj4 = { openChannel: true };
-      const obj7 = router_utils;
-      const merged = Object.assign(transitionExtras);
-      obj7.transitionTo(application_id.CHANNEL(guildId, id), obj4);
-      const CHANNELResult = application_id.CHANNEL(guildId, id);
-    } else {
-      transitionToChannel.transitionToChannel(id, transitionExtras);
-    }
+    navigateTabToChannel(id, guildId);
   }
   const obj2 = { type: "CHANNEL_TABS_OPEN", location: { kind: "channel", channelId: id, guildId }, sourceTabId };
 }
@@ -470,7 +420,7 @@ export function navigateToRoute(routePath, routeLabel, replace) {
 }
 export { TabHistoryNavResult };
 export function navigateActiveTabHistory(arg0) {
-  let obj = require("TabsExperiment");
+  const obj = require("TabsExperiment");
   if (obj.getTabsExperimentEnabled("navigateActiveTabHistory")) {
     const activeTab = ChannelTabsStore.getActiveTab();
     if (null == activeTab) {
@@ -482,36 +432,11 @@ export function navigateActiveTabHistory(arg0) {
           _require = tmp16;
           if ("route" === activeTab.entries[sum].kind) {
             let fn = function c() {
-              return router_utils.transitionTo(routePath.routePath);
+              return router_utils.transitionTo(closure_0.routePath);
             };
           } else if (null != ChannelStore.getChannel(tmp16.channelId)) {
             fn = function c() {
-              ({ channelId, guildId } = closure_0);
-              const obj = {};
-              let flag = obj.openVoiceChat;
-              if (flag === undefined) {
-                flag = true;
-              }
-              const transitionExtras = obj.transitionExtras;
-              const channel = ChannelStore.getChannel(channelId);
-              if (flag) {
-                flag = null != channel;
-              }
-              if (flag) {
-                flag = channel.isGuildVocal();
-              }
-              if (flag) {
-                ChannelRTCActionCreatorsDefault.updateChatOpen(channelId, true);
-              }
-              if (null != guildId) {
-                const obj2 = { openChannel: true };
-                const obj5 = router_utils;
-                const merged = Object.assign(transitionExtras);
-                obj5.transitionTo(application_id.CHANNEL(guildId, channelId), obj2);
-                const CHANNELResult = application_id.CHANNEL(guildId, channelId);
-              } else {
-                transitionToChannel.transitionToChannel(channelId, transitionExtras);
-              }
+              navigateTabToChannel(closure_0.channelId, closure_0.guildId, closure_13);
             };
           } else if (null == tmp16.guildId) {
             return obj.Noop;
@@ -525,7 +450,7 @@ export function navigateActiveTabHistory(arg0) {
           if (-1 === arg0) {
             str = "CHANNEL_TABS_BACK";
           }
-          let obj3 = { type: str };
+          const obj3 = { type: str };
           DispatcherDefault.dispatch(obj3);
           fn();
           return obj.Navigated;
@@ -652,7 +577,7 @@ export function closeChannelTab(tabId, source) {
   const tabs = ChannelTabsStore.getTabs();
   const found = tabs.find((id) => id.id === closure_0);
   if (null != found) {
-    const tmp29 = ChannelTabsStore.getActiveTabId() === tabId;
+    const tmp20 = ChannelTabsStore.getActiveTabId() === tabId;
     const obj2 = { type: "CHANNEL_TABS_CLOSE", tabId };
     DispatcherDefault.dispatch(obj2);
     const tabs1 = ChannelTabsStore.getTabs();
@@ -672,67 +597,45 @@ export function closeChannelTab(tabId, source) {
         channelTabPageName = ChannelTabRoutes.getChannelTabPageName(found.routePath);
       }
       obj3.tab_route = channelTabPageName;
-      let channelId1 = null;
+      let channelId = null;
       if ("channel" === found.kind) {
-        channelId1 = found.channelId;
+        channelId = found.channelId;
       }
-      obj3.channel_id = channelId1;
-      let guildId1 = null;
+      obj3.channel_id = channelId;
+      let guildId = null;
       if ("channel" === found.kind) {
-        guildId1 = null;
+        guildId = null;
         if (!obj5.isFavoritesGuildId(found.guildId)) {
-          guildId1 = found.guildId;
+          guildId = found.guildId;
         }
         obj5 = FavoritesUtils;
       }
       const obj6 = {};
-      obj3.guild_id = guildId1;
+      obj3.guild_id = guildId;
       obj3.tab_count = tabs2.length;
       obj3.pinned_tab_count = tabs2.filter((pinned) => pinned.pinned).length;
       const merged = Object.assign(obj3);
       obj6.source = source;
-      obj6.was_active = tmp29;
+      obj6.was_active = tmp20;
       obj6.was_pinned = found.pinned;
       obj6.closed_count = 1;
       AppAnalyticsUtilsDefault.trackWithMetadata(constants.CHANNEL_TAB_CLOSED, obj6);
-      const tmp30Result = AppAnalyticsUtilsDefault;
+      const tmp21Result = AppAnalyticsUtilsDefault;
     }
-    if (tmp29) {
+    if (tmp20) {
       const activeTab = ChannelTabsStore.getActiveTab();
       if (null != activeTab) {
         if (!someResult) {
           trackChannelTabOpened(activeTab, { method: "close", isNewTab: false, focused: true });
         }
-        const obj7 = {};
+        let obj7 = closure_13;
+        if (closure_13 === undefined) {
+          obj7 = {};
+        }
         if ("route" === activeTab.kind) {
           router_utils.transitionTo(activeTab.routePath, obj7.transitionExtras);
         } else {
-          ({ channelId, guildId } = activeTab);
-          let flag = obj7.openVoiceChat;
-          if (flag === undefined) {
-            flag = true;
-          }
-          const transitionExtras = obj7.transitionExtras;
-          const channel = ChannelStore.getChannel(channelId);
-          if (flag) {
-            flag = null != channel;
-          }
-          if (flag) {
-            flag = channel.isGuildVocal();
-          }
-          if (flag) {
-            ChannelRTCActionCreatorsDefault.updateChatOpen(channelId, true);
-            const tmp30Result2 = ChannelRTCActionCreatorsDefault;
-          }
-          if (null != guildId) {
-            const obj8 = { openChannel: true };
-            const obj11 = router_utils;
-            const merged1 = Object.assign(transitionExtras);
-            obj11.transitionTo(application_id.CHANNEL(guildId, channelId), obj8);
-            const CHANNELResult = application_id.CHANNEL(guildId, channelId);
-          } else {
-            transitionToChannel.transitionToChannel(channelId, transitionExtras);
-          }
+          navigateTabToChannel(activeTab.channelId, activeTab.guildId, obj7);
         }
       }
     }
@@ -765,7 +668,7 @@ export function closeOtherChannelTabs(tabId, mode) {
     const activeTab = ChannelTabsStore.getActiveTab();
     if (tmp16) {
       trackChannelTabOpened(activeTab, { method: "close", isNewTab: false, focused: true });
-      navigateToTabLocation(activeTab);
+      navigateToTabLocation(activeTab, closure_13);
     }
     tmp16 = null != activeTab && activeTab.id !== activeTabId;
   }

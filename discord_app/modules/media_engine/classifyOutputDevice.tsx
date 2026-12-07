@@ -1,5 +1,6 @@
 // discord_app/modules/media_engine/classifyOutputDevice.tsx
 import Constants from "../../../discord_common/js/packages/media-engine/Constants.tsx";
+import isBluetoothHardwareIdDefault from "isBluetoothHardwareId.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
 const DEFAULT_DEVICE_ID = Constants.DEFAULT_DEVICE_ID;
@@ -22,12 +23,7 @@ export default function classifyOutputDevice(disabled) {
             if ("Speakers" !== windowsEndpointFormFactor) {
               if ("DigitalAudioDisplayDevice" !== windowsEndpointFormFactor) {
                 if ("SPDIF" !== windowsEndpointFormFactor) {
-                  const hardwareId = disabled.hardwareId;
-                  let startsWithResult;
-                  if (hardwareId != null) {
-                    startsWithResult = hardwareId.startsWith("BTHENUM");
-                  }
-                  if (true === startsWithResult) {
+                  if (isBluetoothHardwareIdDefault(disabled.hardwareId)) {
                     return obj.BLUETOOTH_UNKNOWN;
                   } else {
                     const macosTransportType = disabled.macosTransportType;

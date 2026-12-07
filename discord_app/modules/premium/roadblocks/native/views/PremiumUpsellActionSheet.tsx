@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../../discord_common/js/packages/tokens/n
 import AnalyticsUtilsDefault from "../../../../../utils/AnalyticsUtils.tsx";
 import PremiumUtils from "../../../../../utils/PremiumUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import LinearGradientDefault from "../../../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../../../_runtime/05735_LinearGradient.js";
 import ChatInputUtils from "../../../../../utils/native/ChatInputUtils.tsx";
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import openPremiumUpsellActionSheet from "../utils/openPremiumUpsellActionSheet.tsx";
@@ -71,7 +71,7 @@ const PremiumConstants = fn(1391);
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AnalyticsPages: closure_14, ThemeTypes: closure_15 } = Constants);
 const ApplicationStreamFPS = fn(5493).ApplicationStreamFPS;
-const premiumMax = fn(9955).MAX_SCHEDULED_MESSAGES_PER_USER;
+const premiumMax = fn(9958).MAX_SCHEDULED_MESSAGES_PER_USER;
 const jsxProd = fn(21);
 ({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = jsxProd);
 const createStyles = fn(5186);

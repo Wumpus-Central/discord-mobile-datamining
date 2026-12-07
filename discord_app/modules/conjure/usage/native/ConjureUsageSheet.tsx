@@ -52,15 +52,15 @@ export default function ConjureUsageSheet(projectId) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const tmp2Result = tmp2(7802);
-    const tmp2Result8 = tmp2(7802);
-    const sumTokenUsageResult = tmp2(7802).sumTokenUsage(stateFromStores.orchestrator, stateFromStores.codegen);
-    const tmp2Result9 = tmp2(7802);
+    const tmp2Result = tmp2(7803);
+    const tmp2Result8 = tmp2(7803);
+    const sumTokenUsageResult = tmp2(7803).sumTokenUsage(stateFromStores.orchestrator, stateFromStores.codegen);
+    const tmp2Result9 = tmp2(7803);
     const obj2 = { header: null, children: null };
     const obj3 = { title: null };
     const intl = tmp2(1113).intl;
     obj3.title = intl.string(_modDef4338.p5EGzq);
-    obj2.header = closure_5(tmp2(7594).BottomSheetTitleHeader, obj3);
+    obj2.header = closure_5(tmp2(7595).BottomSheetTitleHeader, obj3);
     const obj4 = { children: null };
     const obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_12, children: null };
     const obj6 = { variant: "body-md/semibold", color: "text-default", children: null };
@@ -68,12 +68,12 @@ export default function ConjureUsageSheet(projectId) {
     const obj7 = { runes: null };
     const sumTokenUsageResult1 = tmp2Result.sumTokenUsage(
       sumTokenUsageResult,
-      tmp2(7802).usageOrEmpty(stateFromStores.compaction),
+      tmp2(7803).usageOrEmpty(stateFromStores.compaction),
     );
-    const tmp2Result10 = tmp2(7802);
-    obj7.runes = tmp2(7802).runesFromUsd(stateFromStores.cost_usd).toLocaleString();
+    const tmp2Result10 = tmp2(7803);
+    obj7.runes = tmp2(7803).runesFromUsd(stateFromStores.cost_usd).toLocaleString();
     obj6.children = intl2.formatToPlainString(_modDef4338.gMuw5d, obj7);
-    const items2 = [closure_5(tmp2(5707).Text, obj6), ,];
+    const items2 = [closure_5(tmp2(5708).Text, obj6), ,];
     const obj8 = { direction: "vertical", spacing: nativeDefault.space.PX_4, children: null };
     const obj9 = { label: null, usage: null };
     const intl3 = tmp2(1113).intl;
@@ -88,42 +88,42 @@ export default function ConjureUsageSheet(projectId) {
     const obj11 = { label: null, usage: null };
     const intl5 = tmp2(1113).intl;
     obj11.label = intl5.string(_modDef4338.ANCEo3);
-    const runesFromUsdResult = tmp2(7802).runesFromUsd(stateFromStores.cost_usd);
-    obj11.usage = tmp2(7802).usageOrEmpty(stateFromStores.compaction);
+    const runesFromUsdResult = tmp2(7803).runesFromUsd(stateFromStores.cost_usd);
+    obj11.usage = tmp2(7803).usageOrEmpty(stateFromStores.compaction);
     items3[2] = closure_5(RoleRow, obj11);
     const obj12 = { label: null, usage: null };
     const intl6 = tmp2(1113).intl;
     obj12.label = intl6.string(_modDef4338.ugL6D4);
-    const tmp2Result11 = tmp2(7802);
-    obj12.usage = tmp2(7802).usageOrEmpty(stateFromStores.classifier);
+    const tmp2Result11 = tmp2(7803);
+    obj12.usage = tmp2(7803).usageOrEmpty(stateFromStores.classifier);
     items3[3] = closure_5(RoleRow, obj12);
     const obj13 = { label: null, usage: null };
     const intl7 = tmp2(1113).intl;
     obj13.label = intl7.string(_modDef4338.DHr5On);
-    const tmp2Result12 = tmp2(7802);
-    obj13.usage = tmp2(7802).usageOrEmpty(stateFromStores.image);
+    const tmp2Result12 = tmp2(7803);
+    obj13.usage = tmp2(7803).usageOrEmpty(stateFromStores.image);
     items3[4] = closure_5(RoleRow, obj13);
     obj8.children = items3;
-    items2[1] = closure_6(tmp2(5706).Stack, obj8);
+    items2[1] = closure_6(tmp2(5707).Stack, obj8);
     const obj14 = { style: tmp.row, children: null };
     const obj15 = { style: tmp.label, children: null };
     const obj16 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl8 = tmp2(1113).intl;
     obj16.children = intl8.string(_modDef4338["8OUg09"]);
-    obj15.children = closure_5(tmp2(5707).Text, obj16);
+    obj15.children = closure_5(tmp2(5708).Text, obj16);
     const items4 = [closure_5(View, obj15)];
     const obj17 = { variant: "body-sm/medium", color: "text-default", children: null };
     const _Math = Math;
-    const tmp2Result13 = tmp2(7802);
+    const tmp2Result13 = tmp2(7803);
     const _HermesInternal = HermesInternal;
-    obj17.children = "" + Math.round(100 * tmp2(7802).cacheHitRate(sumTokenUsageResult1)) + "%";
-    items4[1] = closure_5(tmp2(5707).Text, obj17);
+    obj17.children = "" + Math.round(100 * tmp2(7803).cacheHitRate(sumTokenUsageResult1)) + "%";
+    items4[1] = closure_5(tmp2(5708).Text, obj17);
     obj14.children = items4;
     items2[2] = closure_6(View, obj14);
     obj5.children = items2;
-    obj4.children = closure_6(tmp2(5706).Stack, obj5);
+    obj4.children = closure_6(tmp2(5707).Stack, obj5);
     obj2.children = closure_5(View, obj4);
-    return closure_5(tmp2(7650).ActionSheet, obj2);
+    return closure_5(tmp2(7651).ActionSheet, obj2);
   }
   const obj = projectId(504);
 }

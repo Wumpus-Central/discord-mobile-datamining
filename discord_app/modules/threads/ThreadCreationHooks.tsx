@@ -412,8 +412,8 @@ let closure_26 = async function _createThread_(arg0, arg1, arg2, arg3) {
     return value;
   })();
 };
-const DraftType = fn(8211).DraftType;
-const SlowmodeType = fn(9910).SlowmodeType;
+const DraftType = fn(8212).DraftType;
+const SlowmodeType = fn(9911).SlowmodeType;
 const ThreadConstants = fn(1112);
 ({ FORUM_POST_CREATION_AUTOMOD_ERRORS: closure_12, FORUM_POST_CREATION_UPLOAD_ERRORS: map1 } = ThreadConstants);
 const Constants = fn(1071);
@@ -559,17 +559,17 @@ export function useCreateThreadCommon(parentChannel) {
                 }
                 if (null != items1) {
                   if (items1.length > 0) {
-                    const obj4 = closure_1_1(6008);
+                    const obj4 = closure_1_1(6009);
                     id = id.id;
                     const obj3 = { location: constants.THREAD_CREATION };
-                    let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8573).parse(id, arg1), obj3);
-                    const obj5 = closure_1_1(8573);
+                    let sendStickersResult = obj4.sendStickers(id, items1, closure_1_1(8574).parse(id, arg1), obj3);
+                    const obj5 = closure_1_1(8574);
                   }
                   return sendStickersResult;
                 }
-                obj = closure_1_1(6008);
-                sendStickersResult = obj.sendMessage(id.id, closure_1_1(8573).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
-                const obj2 = closure_1_1(8573);
+                obj = closure_1_1(6009);
+                sendStickersResult = obj.sendMessage(id.id, closure_1_1(8574).parse(id, arg1), undefined, { location: constants.THREAD_CREATION });
+                const obj2 = closure_1_1(8574);
                 const obj6 = { location: constants.THREAD_CREATION };
               })(closure_132_7, closure_132_0, closure_132_1, closure_132_2, c7);
               const obj9 = parentMessageId(threadSettings[19]);

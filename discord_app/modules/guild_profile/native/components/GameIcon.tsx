@@ -4,8 +4,8 @@ import AvatarUtilsDefault from "../../../../utils/AvatarUtils.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const Pressables = FireIcon(6808);
-const FireIcon2 = FireIcon(14502);
+const Pressables = FireIcon(6809);
+const FireIcon2 = FireIcon(14546);
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);

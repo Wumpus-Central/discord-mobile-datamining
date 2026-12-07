@@ -223,14 +223,14 @@ export function FormSwitch(onValueChange) {
   } else {
     const obj7 = { source: null, size: null, style: null };
     if (tmp6) {
-      obj7.source = tmp10(6819);
-      obj7.size = tmp10(5723).Sizes.SMALL_20;
+      obj7.source = tmp10(6820);
+      obj7.size = tmp10(5724).Sizes.SMALL_20;
       const items7 = [tmp9.selectedIcon, iconAnimation];
       obj7.style = items7;
       let tmp38 = obj7;
     } else {
-      obj7.source = tmp10(7655);
-      obj7.size = tmp10(5723).Sizes.SMALL;
+      obj7.source = tmp10(7656);
+      obj7.size = tmp10(5724).Sizes.SMALL;
       const items8 = [tmp9.unselectedIcon, tmp35];
       obj7.style = items8;
       tmp38 = obj7;

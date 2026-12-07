@@ -37,11 +37,11 @@ export default noop.memo(function UserSummaryItem(guildId) {
     transparentBorder = tmp.transparentBorder;
   }
   const obj2 = { style: null, children: null };
-  items = [noPadding ? tmp.containerNoPadding : tmp.container, guildId(9028).useClientThemesOverride()];
+  items = [noPadding ? tmp.containerNoPadding : tmp.container, guildId(9029).useClientThemesOverride()];
   obj2.style = items;
   if (renderIcon) {
     if (stageIcon) {
-      let VoiceNormalIcon = tmp4(6764).StageIcon;
+      let VoiceNormalIcon = tmp4(6765).StageIcon;
     }
     const obj3 = { size: "sm", color: "channel-icon", style: tmp.redesignChannelIcon };
     const items1 = [closure_4(VoiceNormalIcon, obj3)];
@@ -72,7 +72,7 @@ export default noop.memo(function UserSummaryItem(guildId) {
     obj2.children = items1;
     return tmp5(tmp6, obj2);
   }
-  VoiceNormalIcon = tmp4(6768).VoiceNormalIcon;
-  let obj = guildId(9028);
+  VoiceNormalIcon = tmp4(6769).VoiceNormalIcon;
+  let obj = guildId(9029);
 });
 export const VOICE_USER_SUMMARY_HEIGHT = 40;

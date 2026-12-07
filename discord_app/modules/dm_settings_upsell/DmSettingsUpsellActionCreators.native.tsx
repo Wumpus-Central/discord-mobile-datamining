@@ -22,7 +22,7 @@ export default {
       }
     }
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(20113, dependencyMap.paths),
+      asyncRequireImpl(20163, dependencyMap.paths),
       "dm_settings_upsell_modal",
       { guildId },
     );

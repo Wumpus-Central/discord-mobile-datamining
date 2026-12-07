@@ -12,9 +12,9 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const ExpressionPickerStore = fn(18634);
+const ExpressionPickerStore = fn(18679);
 ({ setSearchQuery: closure_6, useExpressionPickerStore: metroImportDefault } = ExpressionPickerStore);
-let SoundboardPickerType = fn(6687).SoundboardPickerType;
+let SoundboardPickerType = fn(6688).SoundboardPickerType;
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
@@ -23,7 +23,7 @@ let obj = {
   title: { marginBottom: 8 },
   container: { flex: 1, alignItems: "center" },
   header: {
-    paddingHorizontal: fn(18635).SOUND_ROW_HORIZONTAL_PADDING,
+    paddingHorizontal: fn(18680).SOUND_ROW_HORIZONTAL_PADDING,
     padding: nativeDefault.space.PX_8,
     width: "100%",
   },
@@ -31,7 +31,7 @@ let obj = {
 };
 let closure_14 = createStyles.createStyles(obj);
 let obj3 = {
-  paddingHorizontal: fn(18635).SOUND_ROW_HORIZONTAL_PADDING,
+  paddingHorizontal: fn(18680).SOUND_ROW_HORIZONTAL_PADDING,
   padding: nativeDefault.space.PX_8,
   width: "100%",
 };
@@ -53,7 +53,7 @@ export default noop.memo(function SoundboardSoundPicker(channel) {
   SoundboardPickerType = undefined;
   let ref2;
   let callback1;
-  let tmp = closure_14();
+  const tmp = closure_14();
   [tmp4, tmp5] = categories(availableSounds.useState(0), 2);
   const ref = availableSounds.useRef(null);
   const tmp2 = categories;
@@ -65,32 +65,36 @@ export default noop.memo(function SoundboardSoundPicker(channel) {
   const obj3 = channel(stateFromStores[13]);
   const items1 = [sum1];
   const stateFromStores1 = channel(stateFromStores[13]).useStateFromStores(items1, () => sum1.getMediaSessionId());
-  const tmp13 = ref(stateFromStores[14])(channel, { filterOutEmptyCurrentGuild: true });
+  let tmp13 = ref(stateFromStores[14])(channel, { filterOutEmptyCurrentGuild: true });
   categories = tmp13.categories;
   availableSounds = tmp13.availableSounds;
-  const tmp14 = ref(stateFromStores[15])();
+  let tmp14 = ref(stateFromStores[15])();
   const isNewSound = tmp14.isNewSound;
   const items2 = [categories, isNewSound];
   const memo = availableSounds.useMemo(() => {
-    set = new Set();
-    for (const item10013 of categories) {
-      ({ categoryInfo, items } = item10013);
-      let someResult = categoryInfo.type === SoundboardTypes.SoundboardSoundGridSectionType.GUILD;
-      if (someResult) {
-        someResult = items.some((type) => {
-          let tmp = type.type === channel(stateFromStores[16]).SoundboardSoundItemType.SOUND;
-          if (tmp) {
-            tmp = isNewSound(type.sound);
+    const map = new Map();
+    const iter = categories[Symbol.iterator]();
+    while (iter !== undefined) {
+      ({ categoryInfo, items } = nextResult);
+      if (categoryInfo.type === SoundboardTypes.SoundboardSoundGridSectionType.GUILD) {
+        let num = 0;
+        for (const item10029 of items) {
+          let tmp10 = item10029.type === SoundboardTypes.SoundboardSoundItemType.SOUND;
+          if (tmp10) {
+            tmp10 = isNewSound(item10029.sound);
           }
-          return tmp;
-        });
-      }
-      if (someResult) {
-        let addResult = set.add(categoryInfo.guild.id);
+          if (tmp10) {
+            num = num + 1;
+          }
+          continue;
+        }
+        if (num > 0) {
+          let result = map.set(categoryInfo.guild.id, num);
+        }
       }
       continue;
     }
-    return set;
+    return map;
   }, items2);
   const SoundboardNewSoundsBadgeMobileExperiment = channel(
     stateFromStores[17],
@@ -253,7 +257,7 @@ export default noop.memo(function SoundboardSoundPicker(channel) {
       setCategoryIndex: tmp5,
       categories: searchCategories,
       shouldShowPremiumUpsell: sharedValue2,
-      guildIdsWithNewSounds: memo,
+      newSoundCountsByGuildId: memo,
       showNewSoundBadges: tmp17,
       isNewSound,
       onGuildSoundsSeen: tmp14.markGuildSeen,
@@ -266,7 +270,7 @@ export default noop.memo(function SoundboardSoundPicker(channel) {
     guildId: channel.guild_id,
     categories,
     categoryIndex: tmp4,
-    guildIdsWithNewSounds: null,
+    newSoundCountsByGuildId: null,
     onPressCategory: null,
   };
   let tmp41;
@@ -280,7 +284,7 @@ export default noop.memo(function SoundboardSoundPicker(channel) {
       setCategoryIndex: tmp5,
       categories: searchCategories,
       shouldShowPremiumUpsell: sharedValue2,
-      guildIdsWithNewSounds: memo,
+      newSoundCountsByGuildId: memo,
       showNewSoundBadges: tmp17,
       isNewSound,
       onGuildSoundsSeen: tmp14.markGuildSeen,
@@ -289,7 +293,7 @@ export default noop.memo(function SoundboardSoundPicker(channel) {
   if (tmp17) {
     tmp41 = memo;
   }
-  obj15.guildIdsWithNewSounds = tmp41;
+  obj15.newSoundCountsByGuildId = tmp41;
   obj15.onPressCategory = callback2;
   items11[1] = tmp39(ref(stateFromStores[35]), obj15);
   obj9.children = items11;

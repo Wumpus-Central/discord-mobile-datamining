@@ -583,8 +583,8 @@ export function useButtonPressAnimationProps(sharedValue) {
   }, items2);
   return obj2;
 }
-export (sm, arg1) => {
-  _require = sm;
+export (DEFAULT_BUTTON_SIZE, arg1) => {
+  _require = DEFAULT_BUTTON_SIZE;
   let flag = arg1;
   if (arg1 === undefined) {
     flag = false;
@@ -594,7 +594,7 @@ export (sm, arg1) => {
     BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER = require("ButtonConstants").BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER;
   }
   const fontScale = require("useFontScale").useFontScale();
-  items = [sm, flag, BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER, fontScale];
+  items = [DEFAULT_BUTTON_SIZE, flag, BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER, fontScale];
   return fontScale.useMemo(() => {
     Icon;
     if ("sm" === closure_0) {

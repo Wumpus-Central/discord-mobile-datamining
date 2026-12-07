@@ -100,21 +100,23 @@ function mapMessageComponentLocalStateForAPI(type) {
         if (Server.ComponentType.RADIO_GROUP !== type) {
           if (Server.ComponentType.CHECKBOX_GROUP !== type) {
             if (Server.ComponentType.CHECKBOX !== type) {
-              if (Server.ComponentType.STRING_SELECT === type) {
-                return type;
-              } else {
-                if (Server.ComponentType.USER_SELECT !== type) {
-                  if (Server.ComponentType.ROLE_SELECT !== type) {
-                    if (Server.ComponentType.MENTIONABLE_SELECT !== type) {
-                      if (Server.ComponentType.CHANNEL_SELECT !== type) {
-                        return null;
+              if (Server.ComponentType.COLOR_PICKER !== type) {
+                if (Server.ComponentType.STRING_SELECT === type) {
+                  return type;
+                } else {
+                  if (Server.ComponentType.USER_SELECT !== type) {
+                    if (Server.ComponentType.ROLE_SELECT !== type) {
+                      if (Server.ComponentType.MENTIONABLE_SELECT !== type) {
+                        if (Server.ComponentType.CHANNEL_SELECT !== type) {
+                          return null;
+                        }
                       }
                     }
                   }
+                  const selectedOptions = type.selectedOptions;
+                  const obj = { type: type.type, values: selectedOptions.map((value) => value.value) };
+                  return obj;
                 }
-                const selectedOptions = type.selectedOptions;
-                const obj = { type: type.type, values: selectedOptions.map((value) => value.value) };
-                return obj;
               }
             }
           }
@@ -348,4 +350,4 @@ export function canRetryInteractionData(interactionData) {
   }
   return true;
 }
-export const interactionCallbackErrorReason = fn(6120).interactionCallbackErrorReason;
+export const interactionCallbackErrorReason = fn(6121).interactionCallbackErrorReason;

@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
 import AvatarUtilsDefault from "../../../../utils/AvatarUtils.tsx";
 import _modDef2682 from "../../Waterwheels.messages.js";
-import LinearGradientDefault from "../../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05735_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import WaterwheelsCardTypes from "../../cards/WaterwheelsCardTypes.tsx";
 import GameProfileRankPillDefault from "../../../game_profile/native/components/GameProfileRankPill.tsx";
@@ -41,8 +41,8 @@ function GameMeta(arg0) {
   dependencyMap = undefined;
   const tmp = closure_11();
   _require = tmp;
-  ({ data, isLoading } = gameId(9545)(gameId));
-  const filteredGuilds = gameId(9548)(gameId, data).filteredGuilds;
+  ({ data, isLoading } = gameId(9546)(gameId));
+  const filteredGuilds = gameId(9549)(gameId, data).filteredGuilds;
   let num;
   if (profile != null) {
     const communityGuildIds = profile.communityGuildIds;
@@ -58,7 +58,7 @@ function GameMeta(arg0) {
     tmp5 = gameId;
   }
   gameId = tmp5;
-  const tmp4 = gameId(9545)(gameId);
+  const tmp4 = gameId(9546)(gameId);
   dependencyMap = _slicedToArray(noop.useState(null), 2)[1];
   items = [tmp5];
   const effect = noop.useEffect(() => {
@@ -125,7 +125,7 @@ function GameMeta(arg0) {
       style: tmp.name,
       children: formatToPlainStringResult,
     };
-    items1[1] = closure_8(tmp10(5707).Text, obj7);
+    items1[1] = closure_8(tmp10(5708).Text, obj7);
     obj5.children = items1;
     return closure_9(closure_6, obj5);
   }
@@ -136,12 +136,12 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
-obj[fn(8738).PlatformType.DESKTOP] = fn(9514).ScreenIcon;
-obj.mobile = fn(7283).MobilePhoneIcon;
-obj[fn(8738).PlatformType.XBOX] = fn(9358).XboxNeutralIcon;
-obj[fn(8738).PlatformType.PLAYSTATION] = fn(9516).PlaystationNeutralIcon;
-obj[fn(8738).PlatformType.NINTENDO] = fn(9518).NintendoSwitchNeutralIcon;
-obj[fn(8738).PlatformType.ROBLOX] = fn(9348).RobloxNeutralIcon;
+obj[fn(8739).PlatformType.DESKTOP] = fn(9515).ScreenIcon;
+obj.mobile = fn(7284).MobilePhoneIcon;
+obj[fn(8739).PlatformType.XBOX] = fn(9359).XboxNeutralIcon;
+obj[fn(8739).PlatformType.PLAYSTATION] = fn(9517).PlaystationNeutralIcon;
+obj[fn(8739).PlatformType.NINTENDO] = fn(9519).NintendoSwitchNeutralIcon;
+obj[fn(8739).PlatformType.ROBLOX] = fn(9349).RobloxNeutralIcon;
 const createStyles = fn(5186);
 let obj3 = {
   row: {
@@ -360,10 +360,10 @@ export default function WaterwheelsDiscoverGameCard(game) {
     tmp19 = sizedImageAssetURL;
   }
   let tmp18Result = useCoverColorDefault(game.gameId, tmp19);
-  const token = game(5698).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
-  const tmp6Result6 = game(5698);
+  const token = game(5699).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  const tmp6Result6 = game(5699);
   let sizedImageAssetURL1 = null;
-  const token1 = game(5698).useToken(nativeDefault.colors.BACKGROUND_MOD_SUBTLE);
+  const token1 = game(5699).useToken(nativeDefault.colors.BACKGROUND_MOD_SUBTLE);
   if (null != heroUrl) {
     sizedImageAssetURL1 = null;
     if (tmp3 > 0) {
@@ -391,7 +391,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   let joined;
   if (stateFromStores != null) {
     const genres = stateFromStores.genres;
-    const mapped = genres.map(tmp6(9369).getGenreText);
+    const mapped = genres.map(tmp6(9370).getGenreText);
     joined = mapped.join(", ");
   }
   let id;
@@ -457,7 +457,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   const items6 = [tmp37];
   const obj11 = { style: tmp.identityCopy, children: null };
   const items7 = [
-    tmp36(game(5707).Text, {
+    tmp36(game(5708).Text, {
       variant: "body-md/medium",
       color: "text-default",
       lineClamp: 1,
@@ -473,15 +473,15 @@ export default function WaterwheelsDiscoverGameCard(game) {
     style: tmp.name,
     children: game.name,
   };
-  const tmp6Result7 = game(5698);
+  const tmp6Result7 = game(5699);
   const items8 = [
-    tmp36(game(7859).GameControllerIcon, {
+    tmp36(game(7860).GameControllerIcon, {
       size: "custom",
       style: tmp.subtitleIcon,
       color: nativeDefault.colors.ICON_MUTED,
       accessible: false,
     }),
-    tmp36(game(5707).Text, {
+    tmp36(game(5708).Text, {
       variant: "body-xs/medium",
       color: "text-subtle",
       lineClamp: 1,
@@ -600,7 +600,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
     let tmp36Result6 = tmp36(FastImageDefault, obj28);
   } else {
     const obj31 = { size: "md", color: nativeDefault.colors.ICON_MUTED, accessible: false };
-    tmp36Result6 = tmp36(tmp6(7859).GameControllerIcon, obj31);
+    tmp36Result6 = tmp36(tmp6(7860).GameControllerIcon, obj31);
   }
   const items17 = [tmp36Result6, tmp36(closure_6, { pointerEvents: "none", style: tmp.coverBorder })];
   obj27.children = items17;
@@ -617,7 +617,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
   let tmp36Result7 = null;
   if (null != description) {
     const obj36 = { variant: "body-sm/normal", color: "text-default", lineClamp: 2, children: description };
-    tmp36Result7 = tmp36(tmp6(5707).Text, obj36);
+    tmp36Result7 = tmp36(tmp6(5708).Text, obj36);
   }
   const items19 = [tmp36Result7];
   let tmp36Result8 = null;
@@ -625,7 +625,7 @@ export default function WaterwheelsDiscoverGameCard(game) {
     tmp36Result8 = null;
     if ("" !== joined) {
       const obj37 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: joined };
-      tmp36Result8 = tmp36(tmp6(5707).Text, obj37);
+      tmp36Result8 = tmp36(tmp6(5708).Text, obj37);
     }
   }
   items19[1] = tmp36Result8;

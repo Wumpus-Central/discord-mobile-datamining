@@ -9,11 +9,11 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let obj = {
-  app: fn(6773).AppsIcon,
-  overlay: fn(13759).WindowTopIcon,
-  profile_widget: fn(10574).UserCircleIcon,
-  bot: fn(11989).RobotIcon,
-  automod: fn(10761).ShieldIcon,
+  app: fn(6774).AppsIcon,
+  overlay: fn(13803).WindowTopIcon,
+  profile_widget: fn(10610).UserCircleIcon,
+  bot: fn(12026).RobotIcon,
+  automod: fn(10797).ShieldIcon,
 };
 const createStyles = fn(5186);
 let obj3 = { tags: { flexDirection: "row", flexShrink: 0, gap: nativeDefault.space.PX_4 }, tag: null };

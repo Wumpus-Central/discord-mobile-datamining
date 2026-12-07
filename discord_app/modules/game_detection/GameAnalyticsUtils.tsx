@@ -21,11 +21,11 @@ export function getRunningGameAnalytics(streamApplication) {
   if (null == streamApplication) {
     return {
       gameName: "t",
-      gameId: "color",
-      exe: "enabled",
-      distributor: "warn",
-      sku: "fill",
-      gameMetadata: "HTTP",
+      gameId: "AnalyticEvents",
+      exe: "AnalyticEvents",
+      distributor: "fill",
+      sku: "done",
+      gameMetadata: "t",
       rawExePath: "AnalyticEvents",
     };
   } else {

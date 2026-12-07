@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/billing/native/openBlockedPay
 export default function openBlockedPaymentsCountryActionSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet();
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(10210, dependencyMap.paths),
+    asyncRequireImpl(10213, dependencyMap.paths),
     "BlockedPaymentsCountryActionSheet",
   );
 }

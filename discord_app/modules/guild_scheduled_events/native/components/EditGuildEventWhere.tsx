@@ -11,7 +11,7 @@ import PermissionStore from "../../../../stores/PermissionStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_8 = fn(5817).isGuildScheduledEventActive;
+let closure_8 = fn(5818).isGuildScheduledEventActive;
 const GuildScheduledEventsConstants = fn(5041);
 ({ AGE_VERIFICATION_STAGE_CHANNEL_TYPES: closure_9, GuildScheduledEventEntityTypes: closure_10 } =
   GuildScheduledEventsConstants);
@@ -124,7 +124,7 @@ export default function EditGuildEventWhere(guild) {
               const error1 = new Error(intl2.string(guild(1113).t.q91szp));
               throw error1;
             }
-            obj = guild(9083);
+            obj = guild(9084);
           }
           if (null == tmp) {
             if (entityType !== constants.EXTERNAL) {
@@ -162,7 +162,7 @@ export default function EditGuildEventWhere(guild) {
       entityType: guildEvent.entityType,
       onChange: function handleChangeEventEntityType(entityType) {
         _undefined(null);
-        const obj = { entityType, scheduledEndTime: "isArray" };
+        const obj = { entityType, scheduledEndTime: "t" };
         if (entityType === constants.EXTERNAL) {
           let obj2 = _modDef2174(guildEvent.scheduledStartTime);
           if (obj2 == null) {
@@ -183,7 +183,7 @@ export default function EditGuildEventWhere(guild) {
     entityType: guildEvent.entityType,
     onChange: function handleChangeEventEntityType(entityType) {
       _undefined(null);
-      const obj = { entityType, scheduledEndTime: "isArray" };
+      const obj = { entityType, scheduledEndTime: "t" };
       if (entityType === constants.EXTERNAL) {
         let obj2 = _modDef2174(guildEvent.scheduledStartTime);
         if (obj2 == null) {

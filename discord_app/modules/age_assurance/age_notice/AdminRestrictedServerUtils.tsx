@@ -13,7 +13,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 const require = globalThis.__r;
 
 const util = format(1113);
-const AgeNoticeExperiment = format(5853);
+const AgeNoticeExperiment = format(5854);
 function handleOpenRestrictedServerTicket() {
   AgeVerificationActionCreatorsDefault.openUrl(timestampProducer);
 }
@@ -42,7 +42,7 @@ export function useAdminRestrictedServerGate(stateFromStores, arg1) {
   [][0] = PermissionStore;
   if (flag) {
     const obj2 = { guild: stateFromStores, ageGroup, isAdmin: tmp5 };
-    const adminRestrictedServerGateAgeGroup = tmp(5875).getAdminRestrictedServerGateAgeGroup(obj2);
+    const adminRestrictedServerGateAgeGroup = tmp(5876).getAdminRestrictedServerGateAgeGroup(obj2);
     if (null == adminRestrictedServerGateAgeGroup) {
       return null;
     } else {
@@ -59,7 +59,7 @@ export function useAdminRestrictedServerGate(stateFromStores, arg1) {
       obj3.title = intl.string(_modDef3594["Zu/c2d"]);
       let intl2 = tmp(1113).intl;
       let string = intl2.string;
-      if (adminRestrictedServerGateAgeGroup === tmp(5876).AgeGroup.TEEN) {
+      if (adminRestrictedServerGateAgeGroup === tmp(5877).AgeGroup.TEEN) {
         let F1bZkG = _modDef3594.JtvMPB;
       } else {
         F1bZkG = _modDef3594.F1bZkG;
@@ -70,11 +70,11 @@ export function useAdminRestrictedServerGate(stateFromStores, arg1) {
       intl2 = tmp(1113).intl;
       string = intl2.string;
       obj3.disagreement = string(_modDef3594.UThTzx);
-      obj3.modalType = tmp(5843).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED;
+      obj3.modalType = tmp(5844).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED;
       obj3.onAgree = handleConfirmAgeForRestrictedServer;
       obj3.onDisagree = handleOpenRestrictedServerTicket;
     }
-    const tmpResult = tmp(5875);
+    const tmpResult = tmp(5876);
   } else {
     return null;
   }

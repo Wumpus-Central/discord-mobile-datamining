@@ -36,6 +36,7 @@ let obj = {
     overflow: "hidden",
   },
   cardContent: null,
+  disabledCard: null,
   selectedCardContent: null,
   selectedCardTint: null,
   cardBorder: null,
@@ -62,22 +63,24 @@ let obj4 = {
   paddingHorizontal: nativeDefault.space.PX_12,
   borderRadius: nativeDefault.radii.lg,
 };
+obj.disabledCard = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
+let obj5 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj.selectedCardContent = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-let obj6 = {};
-const merged = Object.assign(StyleSheet.absoluteFillObject);
-obj6.borderRadius = nativeDefault.radii.lg;
-obj6.backgroundColor = nativeDefault.colors.TOGGLEBUTTON_BACKGROUND_SELECTED;
-obj.selectedCardTint = obj6;
 let obj7 = {};
-const merged1 = Object.assign(StyleSheet.absoluteFillObject);
+const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj7.borderRadius = nativeDefault.radii.lg;
-obj7.borderWidth = 1;
-obj7.borderColor = nativeDefault.colors.BORDER_SUBTLE;
-obj.cardBorder = obj7;
-let obj5 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+obj7.backgroundColor = nativeDefault.colors.TOGGLEBUTTON_BACKGROUND_SELECTED;
+obj.selectedCardTint = obj7;
+let obj8 = {};
+const merged1 = Object.assign(StyleSheet.absoluteFillObject);
+obj8.borderRadius = nativeDefault.radii.lg;
+obj8.borderWidth = 1;
+obj8.borderColor = nativeDefault.colors.BORDER_SUBTLE;
+obj.cardBorder = obj8;
+let obj6 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj.selectedCard = { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj.labels = { flex: 1 };
-let obj8 = { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND };
+let obj9 = { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj.cards = { gap: nativeDefault.space.PX_12 };
 obj.title = { alignSelf: "center" };
 let closure_7 = createStyles.createStyles(obj);
@@ -98,18 +101,30 @@ let closure_9 = noop.memo(function CharacterCard(character) {
     const obj3 = { displayNoun };
     formatToPlainStringResult = intl.formatToPlainString(_modDef2678.VNY3C1, obj3);
   }
+  let fn;
+  if (eligible) {
+    fn = () => importDefault(character.id);
+  }
   const obj4 = {
-    onPress() {
-      return importDefault(character.id);
-    },
+    onPress: fn,
     disabled: !eligible,
     border: "none",
-    style: tmp.card,
-    accessibilityRole,
-    accessibilityState,
+    style: null,
+    accessible: true,
+    accessibilityRole: null,
+    accessibilityState: null,
     accessibilityLabel: null,
     children: null,
   };
+  items = [tmp.card];
+  let disabledCard = tmp6;
+  if (!eligible) {
+    disabledCard = tmp.disabledCard;
+  }
+  items[1] = disabledCard;
+  obj4.style = items;
+  obj4.accessibilityRole = accessibilityRole;
+  obj4.accessibilityState = accessibilityState;
   if (null != formatToPlainStringResult) {
     const _HermesInternal = HermesInternal;
     let name = "" + character.name + ", " + formatToPlainStringResult;
@@ -124,22 +139,23 @@ let closure_9 = noop.memo(function CharacterCard(character) {
     style: null,
     children: null,
   };
-  items = [tmp.cardContent];
+  const items1 = [tmp.cardContent];
   let selectedCardContent = selected;
   if (selected) {
     selectedCardContent = tmp.selectedCardContent;
   }
-  items[1] = selectedCardContent;
-  obj5.style = items;
+  items1[1] = selectedCardContent;
+  obj5.style = items1;
   let tmp9Result = selected;
   if (selected) {
     const obj6 = { pointerEvents: "none", style: tmp.selectedCardTint };
     tmp9Result = hasOwnProperty(React4, obj6);
   }
-  const items1 = [tmp9Result, , ,];
-  const obj7 = { iconUrl: character.iconUrl, size: 48, borderRadius: null, fallback: "character" };
+  const items2 = [tmp9Result, , ,];
+  const obj7 = { iconUrl: character.iconUrl, size: 48, borderRadius: null, fallback: "character", dimmed: null };
   obj7.borderRadius = nativeDefault.radii.md;
-  items1[1] = hasOwnProperty(GameOrganizationIconDefault, obj7);
+  obj7.dimmed = !eligible;
+  items2[1] = hasOwnProperty(GameOrganizationIconDefault, obj7);
   const obj8 = { spacing: nativeDefault.space.PX_4, style: tmp.labels, children: null };
   const obj9 = { variant: token, color: null, children: null };
   let str3 = "text-default";
@@ -148,22 +164,28 @@ let closure_9 = noop.memo(function CharacterCard(character) {
   }
   obj9.color = str3;
   obj9.children = character.name;
-  const items2 = [hasOwnProperty(Text_Text.Text, obj9)];
-  let tmp9Result2 = null != formatToPlainStringResult;
-  if (tmp9Result2) {
+  const items3 = [hasOwnProperty(Text_Text.Text, obj9)];
+  let tmp9Result3 = null != formatToPlainStringResult;
+  if (tmp9Result3) {
     const obj10 = { text: formatToPlainStringResult };
-    tmp9Result2 = hasOwnProperty(CharacterSubLabel, obj10);
+    tmp9Result3 = hasOwnProperty(CharacterSubLabel, obj10);
   }
-  items2[1] = tmp9Result2;
-  obj8.children = items2;
-  items1[2] = timestampProducer(Stack_Stack.Stack, obj8);
-  const items3 = [tmp.cardBorder];
-  if (selected) {
-    selected = tmp.selectedCard;
+  items3[1] = tmp9Result3;
+  obj8.children = items3;
+  items2[2] = timestampProducer(Stack_Stack.Stack, obj8);
+  let tmp9Result4 = !tmp6;
+  if (eligible) {
+    const items4 = [tmp.cardBorder];
+    if (selected) {
+      selected = tmp.selectedCard;
+    }
+    const obj11 = { pointerEvents: "none", style: null };
+    items4[1] = selected;
+    obj11.style = items4;
+    tmp9Result4 = hasOwnProperty(React4, obj11);
   }
-  items3[1] = selected;
-  items1[3] = hasOwnProperty(React4, { pointerEvents: "none", style: items3 });
-  obj5.children = items1;
+  items2[3] = tmp9Result4;
+  obj5.children = items2;
   obj4.children = timestampProducer(Stack_Stack.Stack, obj5);
   return hasOwnProperty(Card.Card, obj4);
 });
@@ -191,7 +213,7 @@ export default function GameOrganizationCharacterList(characters) {
   }
   obj2.title = intl.formatToPlainString(_modDef2678["Xm+emB"], { displayNoun: str });
   const items1 = [
-    closure_5(characters(6890).TableRowGroupTitle, obj2),
+    closure_5(characters(6891).TableRowGroupTitle, obj2),
     closure_5(closure_4, {
       accessibilityRole: "radiogroup",
       style: tmp.cards,
@@ -212,9 +234,9 @@ export default function GameOrganizationCharacterList(characters) {
     const obj4 = { variant: "body-md/normal", color: "text-muted", children: null };
     const obj5 = { displayNoun };
     obj4.children = intl2.formatToPlainString(_modDef2678.ybJIQJ, obj5);
-    someResult = closure_5(tmp4(5707).Text, obj4);
+    someResult = closure_5(tmp4(5708).Text, obj4);
   }
   items1[2] = someResult;
   obj.children = items1;
-  return closure_6(characters(5706).Stack, obj);
+  return closure_6(characters(5707).Stack, obj);
 }

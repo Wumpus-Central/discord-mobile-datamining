@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const Pressable = fn(17).Pressable;
-const CHECKPOINT_PRIMARY = fn(6118).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6119).CHECKPOINT_PRIMARY;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
 let closure_6 = createStyles.createStyles({

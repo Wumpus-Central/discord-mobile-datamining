@@ -196,7 +196,7 @@ function AnimationPlayground(arg0) {
         _undefined2(false);
         closure_1_0(arg0);
       };
-      obj.openLazy(asyncRequireImpl(17860, dependencyMap.paths), sheetKey, obj2);
+      obj.openLazy(asyncRequireImpl(17909, dependencyMap.paths), sheetKey, obj2);
     };
     obj12.children = closure_7(require("TableRow").TableRow, obj13);
     items4[3] = closure_7(require("TableRowGroup").TableRowGroup, obj12);
@@ -315,10 +315,10 @@ let closure_13 = {
 };
 let closure_14 = {
   "Asset's own": "colors",
-  "1/1": -230553037,
-  "16/9": -1627389152,
-  "4/3": 1358955143,
-  "9/16": 1359040162,
+  "1/1": "16/9",
+  "16/9": "VOICE_STATE_CREATE",
+  "4/3": "SUBSCRIPTIONS",
+  "9/16": "useQuestDockQuest",
 };
 let items = [
   "Asset default",
@@ -334,10 +334,10 @@ let items = [
 ];
 let obj = {
   "Asset default": "colors",
-  Transparent: "#5865f2",
-  "Opaque #5865f2": "hasMentions",
-  "Translucent #5865f280": "ZodPromise",
-  "Translucent red #ff000080": "Warning",
+  Transparent: null,
+  "Opaque #5865f2": null,
+  "Translucent #5865f280": null,
+  "Translucent red #ff000080": null,
   "Token: background base low": nativeDefault.colors.BACKGROUND_BASE_LOW,
 };
 const createStyles = fn(5186);

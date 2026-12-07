@@ -4,7 +4,7 @@ import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
 
 const require = fn;
 const View = fn(17).View;
-const CHECKPOINT_PRIMARY = fn(6118).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6119).CHECKPOINT_PRIMARY;
 const jsx = fn(21).jsx;
 const createStyles = fn(5186);
 let closure_7 = createStyles.createStyles({ rive: { width: 143, height: 32 } });

@@ -7,8 +7,8 @@ import components_Button_Button from "../../../../design/components/Button/nativ
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import common_SafeAreaView from "../../../../components_native/common/SafeAreaView.tsx";
-import _modDef11731 from "../../../../../_runtime/metro/11731__.js";
-import _modDef11732 from "../../../../../_runtime/metro/11732__.js";
+import _modDef11768 from "../../../../../_runtime/metro/11768__.js";
+import _modDef11769 from "../../../../../_runtime/metro/11769__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -41,9 +41,9 @@ export default function GiftCodeRedeemError(children) {
   const obj2 = { bottom: true, style: tmp.container, children: null };
   const obj3 = { contentContainerStyle: tmp.body, alwaysBounceVertical: false, children: null };
   if (theme.dark) {
-    let tmp8Result = _modDef11731;
+    let tmp8Result = _modDef11768;
   } else {
-    tmp8Result = _modDef11732;
+    tmp8Result = _modDef11769;
   }
   items = [hasOwnProperty(FastImageDefault, { source: tmp8Result }), ,];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: null };

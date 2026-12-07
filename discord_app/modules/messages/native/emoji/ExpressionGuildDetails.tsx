@@ -6,10 +6,10 @@ import GuildIconDefault from "../../../guild/native/GuildIcon.tsx";
 import guild_GuildUtils from "../../../guild/GuildUtils.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const GuildBadgeDefault = tmp10(6654);
+const GuildBadgeDefault = tmp10(6655);
 require = fn;
 const View = fn(17).View;
-const React4 = fn(6651).ExpressionSourceGuildRecord;
+const React4 = fn(6652).ExpressionSourceGuildRecord;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);

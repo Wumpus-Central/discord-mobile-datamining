@@ -7,7 +7,7 @@ import SavedMessagesStore from "../../../saved_messages/SavedMessagesStore.tsx";
 const _modDef1658 = tmp2(1658);
 const require = fn;
 const View = fn(17).View;
-const YouBarConstants = fn(17067);
+const YouBarConstants = fn(17116);
 ({
   YOU_BAR_SPRING_CONFIG: closure_6,
   YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault,
@@ -34,7 +34,7 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   let onLongPress;
   const tmp = closure_10();
   value = useNotificationsTabBadgeDefault().value;
-  items = [closure_11, onLongPress(5718).withSpring, value, closure_6, nativeDefault];
+  items = [closure_11, onLongPress(5719).withSpring, value, closure_6, nativeDefault];
   onLongPress = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -134,16 +134,16 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   const obj5 = { children: null };
   obj4.variant = str4;
   const obj6 = { style: tmp.iconContainer, children: null };
-  const tmp16Result = closure_8(onLongPress(9192).BellIcon, obj2);
+  const tmp16Result = closure_8(onLongPress(9193).BellIcon, obj2);
   const items4 = [
-    closure_8(onLongPress(18584).YouBarButtonIcon, {
-      icon: closure_8(onLongPress(9192).BellIcon, obj2),
+    closure_8(onLongPress(18626).YouBarButtonIcon, {
+      icon: closure_8(onLongPress(9193).BellIcon, obj2),
       hasBadge: stateFromStores > 0 && 0 === value,
       badgeStyle: tmp.overdueReminderDot,
     }),
   ];
   const obj7 = {
-    icon: closure_8(onLongPress(9192).BellIcon, obj2),
+    icon: closure_8(onLongPress(9193).BellIcon, obj2),
     hasBadge: stateFromStores > 0 && 0 === value,
     badgeStyle: tmp.overdueReminderDot,
   };
@@ -161,6 +161,6 @@ export default noop.memo(function YouBarNotificationsButton(hasNameplate) {
   };
   obj4.onLongPress = onLongPress;
   obj4.hitSlop = hitSlop;
-  obj5.children = closure_8(onLongPress(8038).IconButton, obj4);
-  return closure_8(onLongPress(18584).YouBarButtonContainer, obj5);
+  obj5.children = closure_8(onLongPress(8039).IconButton, obj4);
+  return closure_8(onLongPress(18626).YouBarButtonContainer, obj5);
 });

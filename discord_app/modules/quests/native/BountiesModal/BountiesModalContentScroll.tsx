@@ -1110,7 +1110,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     let tmp178 = null;
     if (tmp41) {
       const obj13 = { orbAmount: stateFromStores };
-      tmp178 = callback2(tmp5(16951).BountiesScrollRecapFooter, obj13);
+      tmp178 = callback2(tmp5(17000).BountiesScrollRecapFooter, obj13);
     }
     const obj14 = { value: memo3, children: null };
     const obj15 = { style: tmp.root, children: null };
@@ -1126,8 +1126,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
       obj16.pointerEvents = str;
       const obj17 = {
         adContentId,
-        adCreativeType: tmp5(6058).AdCreativeType.BOUNTY,
-        questContent: tmp5(6056).QuestContent.BOUNTIES_END_INTERSTITIAL,
+        adCreativeType: tmp5(6059).AdCreativeType.BOUNTY,
+        questContent: tmp5(6057).QuestContent.BOUNTIES_END_INTERSTITIAL,
         overrideVisibility: first2,
         sourceQuestContent,
         children() {
@@ -1138,7 +1138,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
           });
         },
       };
-      obj16.children = tmp179(tmp5(14454).QuestContentImpressionTrackerNative, obj17);
+      obj16.children = tmp179(tmp5(14498).QuestContentImpressionTrackerNative, obj17);
       tmp179Result = tmp179(tmp2(1658).View, obj16);
     }
     const items70 = [tmp179Result, , , , ,];
@@ -1164,7 +1164,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
       scrollEnabled: !tmp17,
       contentContainerStyle: memo9,
     };
-    obj18.children = callback2(tmp5(7569).AnimatedFlashList, obj19);
+    obj18.children = callback2(tmp5(7570).AnimatedFlashList, obj19);
     items70[1] = callback2(tmp2(1658).View, obj18);
     let tmp179Result4 = null;
     if (null != tmp16) {
@@ -1182,7 +1182,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
         onOverlaySurfaceClick: obj32.onOverlaySurfaceClick,
         onCarouselScroll: obj32.onCarouselScroll,
       } = tmp16);
-      tmp179Result4 = tmp179(tmp2(16956), obj20);
+      tmp179Result4 = tmp179(tmp2(17005), obj20);
     }
     items70[2] = tmp179Result4;
     let tmp179Result5 = null;
@@ -1193,7 +1193,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
         const items71 = [memo13, animatedStyle4];
         obj21.style = items71;
         const obj22 = { colors: first1, style: absoluteFill.absoluteFill };
-        obj21.children = tmp179(tmp2(5734), obj22);
+        obj21.children = tmp179(tmp2(5735), obj22);
         tmp179Result5 = tmp179(tmp2(1658).View, obj21);
       }
     }
@@ -1209,7 +1209,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     let tmp179Result6 = null;
     if (tmp38) {
       const obj24 = { onPress: callback5 };
-      tmp179Result6 = tmp179(tmp2(16957), obj24);
+      tmp179Result6 = tmp179(tmp2(17006), obj24);
     }
     obj23.children = tmp179Result6;
     items70[4] = callback2(tmp2(1658).View, obj23);
@@ -1220,18 +1220,18 @@ function BountiesModalContentScrollInner(initialBountyId) {
       opacityStyle: animatedStyle3,
       children: tmp178,
     };
-    items70[5] = callback2(tmp2(16906), obj25);
+    items70[5] = callback2(tmp2(16955), obj25);
     obj15.children = items70;
     obj14.children = hasRecurringSwipeUpNux(questHomeBounties, obj15);
-    return callback2(tmp5(16915).BountyVideoEndAppStoreProvider, obj14);
+    return callback2(tmp5(16964).BountyVideoEndAppStoreProvider, obj14);
   }
   const tmp5Result22 = require("../../../../../_runtime/metro/01658__.js");
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const QuestConstants = fn(6051);
+const QuestConstants = fn(6052);
 ({ BOUNTY_ORB_AMOUNT: closure_8, DEFAULT_PLACEHOLDER_ENTRYPOINT_BOUNTY_ID: closure_9 } = QuestConstants);
-const BountiesModalConstants = fn(16905);
+const BountiesModalConstants = fn(16954);
 ({
   getBountyVideoEndAppStoreSheetHeight: closure_10,
   getBountyVideoEndPeekClipHeight: closure_11,

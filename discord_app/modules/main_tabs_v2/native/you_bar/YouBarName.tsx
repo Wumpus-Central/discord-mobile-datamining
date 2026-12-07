@@ -62,14 +62,14 @@ export default noop.memo(function YouName(username) {
   items = [SelfPresenceStore];
   const stateFromStores = userId(504).useStateFromStores(items, () => status.getStatus());
   let obj = userId(504);
-  const customStatusActivity = userId(8809).useCustomStatusActivity();
-  let obj2 = userId(8809);
+  const customStatusActivity = userId(8810).useCustomStatusActivity();
+  let obj2 = userId(8810);
   state = undefined;
   if (customStatusActivity != null) {
     state = customStatusActivity.state;
   }
-  const gameMentionsAsPlainText = userId(10523).useGameMentionsAsPlainText(state);
-  let obj3 = userId(10523);
+  const gameMentionsAsPlainText = userId(10559).useGameMentionsAsPlainText(state);
+  let obj3 = userId(10559);
   const items1 = [
     PresenceStore,
     ApplicationStreamingStore,
@@ -103,7 +103,7 @@ export default noop.memo(function YouName(username) {
   const obj5 = { style: tmp.statusRow, children: null };
   if (stateFromStores1) {
     const obj6 = { userId, emojiSize: 16, maxFontSizeMultiplier: 1.75 };
-    let tmp9Result = closure_11(stateFromStores(10519), obj6);
+    let tmp9Result = closure_11(stateFromStores(10555), obj6);
   } else {
     let emoji;
     if (customStatusActivity != null) {
@@ -112,7 +112,7 @@ export default noop.memo(function YouName(username) {
     let tmp11Result2 = null;
     if (null != emoji) {
       const obj7 = { size: 16, style: tmp.statusEmoji, emoji: customStatusActivity.emoji };
-      tmp11Result2 = closure_11(stateFromStores(10539), obj7);
+      tmp11Result2 = closure_11(stateFromStores(10575), obj7);
     }
     const items3 = [tmp11Result2];
     const obj8 = {
@@ -131,7 +131,7 @@ export default noop.memo(function YouName(username) {
     }
     const obj9 = { children: null };
     obj8.children = humanizeStatusResult;
-    items3[1] = closure_11(tmp2(5707).Text, obj8);
+    items3[1] = closure_11(tmp2(5708).Text, obj8);
     obj9.children = items3;
     tmp9Result = closure_12(closure_13, obj9);
   }

@@ -16,7 +16,7 @@ import AuthorizedAppsStore from "../../../oauth2/AuthorizedAppsStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
-const FetchState = fn(7551).FetchState;
+const FetchState = fn(7552).FetchState;
 const Constants = fn(1071);
 ({ AnalyticsPages: closure_8, UserSettingsSections: closure_9 } = Constants);
 const jsxProd = fn(21);
@@ -126,5 +126,5 @@ export function AuthorizedAppRow(app) {
     start,
     end,
   };
-  return closure_10(app(6799).TableRow, obj2);
+  return closure_10(app(6800).TableRow, obj2);
 }

@@ -9,10 +9,10 @@ import _modDef2682 from "../../Waterwheels.messages.js";
 import GuildRecordUtils from "../../../../utils/GuildRecordUtils.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05735_LinearGradient.js";
 import useScaledTextLineHeight from "../../../screen/native/useScaledTextLineHeight.android.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import _mod7569 from "../../../../../discord_common/js/packages/flash-list/index.js";
+import _mod7570 from "../../../../../discord_common/js/packages/flash-list/index.js";
 import WaterwheelsCardTypes from "../../cards/WaterwheelsCardTypes.tsx";
 import GuildBadgeV2Default from "../../../guild/native/GuildBadgeV2.tsx";
 import ServerIcon from "../../../../design/components/Icon/native/redesign/generated/ServerIcon.tsx";
@@ -134,7 +134,7 @@ function ServerRowCard(onAction) {
   [tmp10, c2] = noop.useState(0);
   const tmp9 = _slicedToArray(noop.useState(0), 2);
   items = [server.guildId];
-  const tmp13 = _slicedToArray(_mod7569.useRecyclingState(3, items), 2);
+  const tmp13 = _slicedToArray(_mod7570.useRecyclingState(3, items), 2);
   closure_3 = tmp14;
   const scaledTextLineHeight = useScaledTextLineHeight.useScaledTextLineHeight("body-sm/normal");
   const scaledTextLineHeight1 = useScaledTextLineHeight.useScaledTextLineHeight("body-xs/medium");
@@ -412,14 +412,14 @@ function WaterwheelsDiscoverCardContent(entry) {
         return dependencyMap(entry, arg0);
       },
     };
-    return closure_11(onAction(18417), obj2);
+    return closure_11(onAction(18459), obj2);
   } else if ("server_row" === type) {
     const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_11(ServerRowCard, obj3);
   } else if ("post" === type) {
     if ("connection" === card.type) {
       const actions = card.actions;
-      value = actions.find((type) => type.type === entry(8924).WaterwheelsActionType.OPEN_CONNECTION);
+      value = actions.find((type) => type.type === entry(8925).WaterwheelsActionType.OPEN_CONNECTION);
       const obj4 = { style: null, children: null };
       const items2 = [,];
       ({ row: arr4[0], connectionRow: arr4[1] } = tmp);
@@ -433,7 +433,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return onConnectionOpen(entry, provider);
         },
       };
-      obj4.children = closure_11(onAction(18423), obj5);
+      obj4.children = closure_11(onAction(18465), obj5);
       return closure_11(closure_7, obj4);
     } else {
       const obj = { style: tmp.row, children: null };
@@ -445,7 +445,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return callback(arg0, "button");
         },
       };
-      obj.children = closure_11(onAction(18402), obj6);
+      obj.children = closure_11(onAction(18444), obj6);
       return closure_11(closure_7, obj);
     }
   } else if ("carousel" === type) {
@@ -580,6 +580,6 @@ export default function WaterwheelsDiscoverCard(entry) {
   obj.resetKeys = items;
   const merged = Object.assign(entry);
   obj.children = closure_11(WaterwheelsDiscoverCardContent, {});
-  return closure_11(require("../../../../../_runtime/metro/18425__.js").ErrorBoundary, obj);
+  return closure_11(require("../../../../../_runtime/metro/18467__.js").ErrorBoundary, obj);
 }
 export { ServerActionButton };

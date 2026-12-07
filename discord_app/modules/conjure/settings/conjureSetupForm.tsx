@@ -39,23 +39,21 @@ export function conjureSetupItems(found1, stateFromStores, arg2) {
       return items;
     } else {
       const def2 = result.def;
-      const tmpResult = conjureSettingValues;
-      const tmp11 = closure_1.values[tmpResult.conjureSettingDraftKey(tmpResult, def2, closure_1.serverId)];
       let result1;
-      if (undefined !== tmp11) {
+      if (undefined !== closure_1.values[key]) {
         result1 = conjureSettingValues.conjureSettingSubmitValue(def2, tmp11);
-        const tmpResult4 = conjureSettingValues;
+        const tmpResult = conjureSettingValues;
       }
       if (undefined === result1) {
-        result1 = conjureSettingValues.conjureSettingAnyStoredValue(closure_0, def2);
-        const tmpResult5 = conjureSettingValues;
+        result1 = conjureSettingValues.conjureSettingFilledValue(closure_0, def2);
+        const tmpResult3 = conjureSettingValues;
       }
       let tmp6 = null != result1;
       if (tmp6) {
         tmp6 = "" !== result1;
       }
       const obj3 = { key, label: def2.label, filled: tmp6, needed: null };
-      const tmpResult6 = conjureSettingsRequest;
+      const tmpResult4 = conjureSettingsRequest;
       obj3.needed = conjureSettingsRequest.conjureSettingsEntryRequired(result) && !tmp6;
       const items1 = [obj3];
       return items1;

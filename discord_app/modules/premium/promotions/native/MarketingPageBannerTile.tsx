@@ -102,19 +102,19 @@ export default function MarketingPageBannerTile(bannerFields) {
   obj2.analyticsPage = analyticsPage;
   obj2.onPaymentSuccess = onPaymentSuccess;
   obj2.onPaymentDismiss = onPaymentDismiss;
-  const obj = helpArticleLinkProps(10314);
+  const obj = helpArticleLinkProps(10350);
   const obj3 = { type: null, name: null, properties: null };
-  const buttonActionHandler = helpArticleLinkProps(10314).getButtonActionHandler(obj2);
+  const buttonActionHandler = helpArticleLinkProps(10350).getButtonActionHandler(obj2);
   obj3.type = helpArticleLinkProps(1266).ImpressionTypes.VIEW;
   obj3.name = helpArticleLinkProps(1266).ImpressionNames.PREMIUM_MARKETING_COMPONENT;
   obj3.properties = { component_type: componentType, component_id: componentId, promotion_id: promotionId };
   useTrackImpressionDefault(obj3);
   const tmp2Result = useTrackImpressionDefault;
-  const formatStringWithCommonPremiumParams = helpArticleLinkProps(13854).useFormatStringWithCommonPremiumParams(
+  const formatStringWithCommonPremiumParams = helpArticleLinkProps(13898).useFormatStringWithCommonPremiumParams(
     bannerFields.body,
   );
-  const tmp4Result = helpArticleLinkProps(13854);
-  helpArticleLinkProps = helpArticleLinkProps(13854).getHelpArticleLinkProps(
+  const tmp4Result = helpArticleLinkProps(13898);
+  helpArticleLinkProps = helpArticleLinkProps(13898).getHelpArticleLinkProps(
     bannerFields.helpArticle,
     bannerFields.helpArticleId,
   );
@@ -134,7 +134,7 @@ export default function MarketingPageBannerTile(bannerFields) {
   }
   const items2 = [
     tmp14Result,
-    closure_4(helpArticleLinkProps(5707).Text, {
+    closure_4(helpArticleLinkProps(5708).Text, {
       color: "mobile-text-heading-primary",
       variant: "body-lg/semibold",
       children: bannerFields.header,
@@ -154,11 +154,11 @@ export default function MarketingPageBannerTile(bannerFields) {
       },
       children: helpArticleLinkProps.linkText,
     };
-    tmp14Result3 = closure_4(tmp4(5707).Text, obj10);
+    tmp14Result3 = closure_4(tmp4(5708).Text, obj10);
   }
   items3[2] = tmp14Result3;
   obj9.children = items3;
-  items2[2] = closure_5(helpArticleLinkProps(5707).Text, obj9);
+  items2[2] = closure_5(helpArticleLinkProps(5708).Text, obj9);
   let tmp14Result4 = null != bannerFields.button;
   if (tmp14Result4) {
     const obj11 = { style: tmp.ctaButton, children: null };

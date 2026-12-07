@@ -11,6 +11,7 @@ import RadioGroupActionComponentDefault from "actions/RadioGroupActionComponent.
 import CheckboxGroupActionComponentDefault from "actions/CheckboxGroupActionComponent.tsx";
 import CheckboxActionComponentDefault from "actions/CheckboxActionComponent.tsx";
 import MenuActionItemComponentDefault from "actions/MenuActionItemComponent.tsx";
+import ColorPickerActionComponentDefault from "actions/ColorPickerActionComponent.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -65,16 +66,20 @@ function renderComponent(component, key) {
             } else if (Server.ComponentType.COLLAPSIBLE === type) {
               return null;
             } else if (Server.ComponentType.MENU_ACTION_ITEM === type) {
-              const obj = {};
+              const obj11 = {};
               const merged9 = Object.assign(component);
               return jsx(MenuActionItemComponentDefault, {}, key);
+            } else if (Server.ComponentType.COLOR_PICKER === type) {
+              const obj = {};
+              const merged10 = Object.assign(component);
+              return jsx(ColorPickerActionComponentDefault, {}, key);
             }
           }
         }
       }
     }
-    const obj11 = {};
-    const merged10 = Object.assign(component);
+    const obj12 = {};
+    const merged11 = Object.assign(component);
     return jsx(SearchableSelectActionComponentDefault, {}, key);
   }
 }

@@ -31,7 +31,7 @@ export default function ConjureBotPermissionsTab(permissions) {
     tmp9 = importDefault;
   }
   items = [
-    closure_4(canChange(5707).Text, {
+    closure_4(canChange(5708).Text, {
       variant: "body-sm/normal",
       color: "text-subtle",
       children: intl.formatToPlainString(SbFbob, { server: serverName }),
@@ -42,7 +42,7 @@ export default function ConjureBotPermissionsTab(permissions) {
     const obj3 = { variant: "body-sm/normal", color: "text-muted", children: null };
     let intl2 = canChange(1113).intl;
     obj3.children = intl2.string(tmp9(4338)["5z/H7v"]);
-    let tmp3Result = closure_4(canChange(5707).Text, obj3);
+    let tmp3Result = closure_4(canChange(5708).Text, obj3);
   } else {
     const obj4 = {
       hasIcons: false,
@@ -84,7 +84,7 @@ export default function ConjureBotPermissionsTab(permissions) {
         stringResult = stringResult1;
       }),
     };
-    tmp3Result = closure_4(canChange(6890).TableRowGroup, obj4);
+    tmp3Result = closure_4(canChange(6891).TableRowGroup, obj4);
   }
   items[1] = tmp3Result;
   let tmp3Result2 = null;
@@ -93,7 +93,7 @@ export default function ConjureBotPermissionsTab(permissions) {
     const obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };
     let intl3 = canChange(1113).intl;
     obj6.children = intl3.string(tmp9(4338)["e/Ront"]);
-    obj5.children = closure_4(canChange(5707).Text, obj6);
+    obj5.children = closure_4(canChange(5708).Text, obj6);
     tmp3Result2 = closure_4(View, obj5);
   }
   items[2] = tmp3Result2;

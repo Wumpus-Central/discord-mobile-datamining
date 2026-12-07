@@ -13,7 +13,7 @@ import UserStore from "../../../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const DraftType = fn(8211).DraftType;
+const DraftType = fn(8212).DraftType;
 const EmojiIntention = fn(1392).EmojiIntention;
 const MessageSendLocation = fn(5191).MessageSendLocation;
 const size = fn(2);
@@ -275,7 +275,7 @@ export function useReplyActions(content) {
         ICYMIActionCreatorsDefault.feedItemActioned(obj3);
         const obj5 = { content: user, author: tmp, sendMessage, onPressEmoji: callback1 };
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(18761, dependencyMap.paths),
+          asyncRequireImpl(18806, dependencyMap.paths),
           "ReactActionSheet",
           obj5,
         );

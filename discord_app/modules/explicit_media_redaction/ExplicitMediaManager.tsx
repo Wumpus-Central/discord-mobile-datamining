@@ -7,7 +7,8 @@ import HarmTypeConfiguration from "HarmTypeConfiguration.tsx";
 import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels.tsx";
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils.tsx";
 import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators.tsx";
-import uniqWithDefault from "../../../_runtime/20127_uniqWith.js";
+import ExplicitMediaManagerUtils from "ExplicitMediaManagerUtils.tsx";
+import uniqWithDefault from "../../../_runtime/20177_uniqWith.js";
 import ReferencedMessageStore from "../replies/ReferencedMessageStore.tsx";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 import ChannelSectionStore from "../../stores/ChannelSectionStore.tsx";
@@ -102,40 +103,40 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
   const filter = found2.filter;
   if (isMessageUpdate) {
     let found = filter((message) => {
-      let result = found1(8590).isEligibleForScanning(message);
+      let result = found1(8591).isEligibleForScanning(message);
       if (result) {
-        result = found1(8590).hasUnscannedMedia(message);
-        const tmpResult = found1(8590);
+        result = found1(8591).hasUnscannedMedia(message);
+        const tmpResult = found1(8591);
       }
       return result;
     });
     let found1 = found.filter(withoutScheduledTimeout);
   } else {
-    found2 = filter((components) => found1(8590).isEligibleForScanning(components));
+    found2 = filter((components) => found1(8591).isEligibleForScanning(components));
     found1 = found2.filter(withoutScheduledTimeout);
   }
   const item = found1.forEach((channel_id) => {
     const combined = "" + channel_id.channel_id + ":" + channel_id.id;
     if (null == closure_15[combined]) {
-      let obj2 = { name: channel_id(5948).MetricEvents.EXPLICIT_MEDIA_SCAN_CLIENT_TIMEOUT_CREATE };
-      closure_1(5943).increment(obj2);
+      let obj2 = { name: channel_id(5949).MetricEvents.EXPLICIT_MEDIA_SCAN_CLIENT_TIMEOUT_CREATE };
+      closure_1(5944).increment(obj2);
       const obj3 = { setAt: null, timeout: null };
       const _Date = Date;
       obj3.setAt = Date.now();
       const _setTimeout = setTimeout;
       obj3.timeout = setTimeout(() => {
-        if (maybeCancelTimeout(channel_id, found1(8596).TimeoutCancelSource.TIMEOUT)) {
+        if (maybeCancelTimeout(channel_id, found1(8597).TimeoutCancelSource.TIMEOUT)) {
           message = message.getMessage(channel_id.channel_id, channel_id.id);
           if (null != message) {
-            const unscannedMediaIds = found1(8590).getUnscannedMediaIds(message);
+            const unscannedMediaIds = found1(8591).getUnscannedMediaIds(message);
             ({ attachmentIds, embedIds } = unscannedMediaIds);
-            const tmp2Result = found1(8590);
+            const tmp2Result = found1(8591);
             const obj = { channelId: null, messageId: null, attachmentIds: null, embedIds: null };
             ({ channel_id: obj3.channelId, id: obj3.messageId } = channel_id);
             obj.attachmentIds = attachmentIds;
             obj.embedIds = embedIds;
-            const result = found1(8596).trackScanningTimedOut(obj);
-            const tmp2Result2 = found1(8596);
+            const result = found1(8597).trackScanningTimedOut(obj);
+            const tmp2Result2 = found1(8597);
           }
           ({ id: obj5.messageId, channel_id: obj5.channelId } = channel_id);
           closure_1(572).dispatch({ type: "MESSAGE_EXPLICIT_CONTENT_SCAN_TIMEOUT", messageId: null, channelId: null });
@@ -144,7 +145,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
         }
       }, closure_12);
       closure_15[combined] = obj3;
-      let obj = closure_1(5943);
+      let obj = closure_1(5944);
     }
   });
   if (!tmp) {
@@ -171,7 +172,7 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
       }
     }, 800 * Math.random());
   } else if (0 !== found1.length) {
-    let obj2 = found1(11957);
+    let obj2 = found1(11994);
     if (tmp) {
       let result = obj2.sendMultiChannelMessagesForScanning(found1);
     } else {
@@ -183,26 +184,26 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
   }
   tmp2 = undefined !== jitter && jitter;
 }
-function processMessagesFromAction(firstMessages, isMessageUpdate) {
-  const found = firstMessages.filter((item) => {
-    obj = obj(20126);
+function processMessagesFromAction(items, isMessageUpdate) {
+  const found = items.filter((item) => {
+    obj = obj(20176);
     let result = obj.hasAttachmentsEmbedsComponentsOrSnapshots(item);
-    obj(8590);
+    obj(8591);
     if (result) {
       result = 0 !== tmp3;
     }
     return result;
   });
-  const mapped = firstMessages.map((referenced_message) => {
+  const mapped = items.map((referenced_message) => {
     if (null != referenced_message) {
       if ("referenced_message" in referenced_message) {
         if (null != referenced_message.referenced_message) {
-          obj = obj(20126);
+          obj = obj(20176);
           if (obj.hasAttachmentsEmbedsComponentsOrSnapshots(referenced_message.referenced_message)) {
             if (0 !== tmpResult.getEnabledHarmTypesForMessage(referenced_message.referenced_message)) {
               return referenced_message.referenced_message;
             }
-            tmpResult = tmp(8590);
+            tmpResult = tmp(8591);
           }
           tmp = obj;
         }
@@ -218,9 +219,9 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     HermesBuiltin.arraySpread(found1, HermesBuiltin.arraySpread(found, 0));
     tmp2 = items;
   }
-  const arr4 = obj2(20127)(tmp2, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+  const arr4 = obj2(20177)(tmp2, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
   const found2 = arr4.filter((item) => {
-    obj = obj(8590);
+    obj = obj(8591);
     return obj.hasUnscannedMedia(item);
   });
   obj2 = {};
@@ -277,9 +278,9 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     let num3;
     if (attachments1 != null) {
       num3 = attachments1.filter((media) => {
-        obj = closure_1_0(8590);
-        return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.EXPLICIT, {
-          type: closure_1_0(8595).ObscuredMediaTypes.Attachment,
+        obj = closure_1_0(8591);
+        return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.EXPLICIT, {
+          type: closure_1_0(8596).ObscuredMediaTypes.Attachment,
           media,
         });
       }).length;
@@ -292,9 +293,9 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     let num4;
     if (embeds1 != null) {
       num4 = embeds1.filter((media) => {
-        obj = closure_1_0(8590);
-        return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.EXPLICIT, {
-          type: closure_1_0(8595).ObscuredMediaTypes.Embed,
+        obj = closure_1_0(8591);
+        return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.EXPLICIT, {
+          type: closure_1_0(8596).ObscuredMediaTypes.Embed,
           media,
         });
       }).length;
@@ -307,9 +308,9 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     let num5;
     if (attachments2 != null) {
       num5 = attachments2.filter((media) => {
-        obj = closure_1_0(8590);
-        return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.GORE, {
-          type: closure_1_0(8595).ObscuredMediaTypes.Attachment,
+        obj = closure_1_0(8591);
+        return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.GORE, {
+          type: closure_1_0(8596).ObscuredMediaTypes.Attachment,
           media,
         });
       }).length;
@@ -322,9 +323,9 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     let num6;
     if (embeds2 != null) {
       num6 = embeds2.filter((media) => {
-        obj = closure_1_0(8590);
-        return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.GORE, {
-          type: closure_1_0(8595).ObscuredMediaTypes.Embed,
+        obj = closure_1_0(8591);
+        return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.GORE, {
+          type: closure_1_0(8596).ObscuredMediaTypes.Embed,
           media,
         });
       }).length;
@@ -337,9 +338,9 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     let num7;
     if (attachments3 != null) {
       num7 = attachments3.filter((media) => {
-        obj = closure_1_0(8590);
-        return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.SELF_HARM, {
-          type: closure_1_0(8595).ObscuredMediaTypes.Attachment,
+        obj = closure_1_0(8591);
+        return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.SELF_HARM, {
+          type: closure_1_0(8596).ObscuredMediaTypes.Attachment,
           media,
         });
       }).length;
@@ -352,9 +353,9 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
     let num8;
     if (embeds3 != null) {
       num8 = embeds3.filter((media) => {
-        obj = closure_1_0(8590);
-        return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.SELF_HARM, {
-          type: closure_1_0(8595).ObscuredMediaTypes.Embed,
+        obj = closure_1_0(8591);
+        return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.SELF_HARM, {
+          type: closure_1_0(8596).ObscuredMediaTypes.Embed,
           media,
         });
       }).length;
@@ -367,7 +368,7 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
   const entries = obj2(11).entries({});
   const item1 = entries.forEach((item) => {
     [tmp, tmp2] = item;
-    obj = obj(8596);
+    obj = obj(8597);
     const result = obj.trackExplicitMediaRedactableMessagedLoaded({
       channelId: tmp,
       numOfAttachments: tmp2.numOfAttachments,
@@ -381,7 +382,7 @@ function processMessagesFromAction(firstMessages, isMessageUpdate) {
   const entries1 = obj2(11).entries(obj2);
   const item2 = entries1.forEach((item) => {
     [tmp, tmp2] = item;
-    obj = obj(8596);
+    obj = obj(8597);
     const result = obj.trackRedactableMessageLoaded({
       messageId: tmp,
       channelId: tmp2.channelId,
@@ -482,41 +483,23 @@ function handleMessageCreate(optimistic) {
   if (!optimistic.optimistic) {
     if (!optimistic.isPushNotification) {
       if (null != channelId) {
-        if (obj2.getChannelIdAndAuthorIdFromMessage(message).authorId !== AuthenticationStore.getId()) {
+        if (obj3.getChannelIdAndAuthorIdFromMessage(message).authorId !== AuthenticationStore.getId()) {
           const channelId1 = SelectedChannelStore.getChannelId();
           const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(channelId1);
+          let tmp8 = channelId === channelId1;
           const channel = ChannelStore.getChannel(channelId);
-          let tmp3Result = channelId === channelId1 || channelId === currentSidebarChannelId;
-          if (tmp3Result) {
-            items = [message];
-            let flag;
-            if (channel != null) {
-              flag = channel.isPrivate();
-            }
-            if (flag == null) {
-              flag = true;
-            }
-            if (flag) {
-              let memberCount;
-              if (channel != null) {
-                memberCount = channel.memberCount;
-              }
-              let tmp5 = null == memberCount;
-              if (!tmp5) {
-                let memberCount1;
-                if (channel != null) {
-                  memberCount1 = channel.memberCount;
-                }
-                tmp5 = memberCount1 > 100;
-              }
-              flag = tmp5;
-            }
-            const obj = { jitter: flag };
-            tmp3Result = processMessagesFromAction(items, obj);
+          if (!tmp8) {
+            tmp8 = channelId === currentSidebarChannelId;
           }
-          return tmp3Result;
+          if (tmp8) {
+            items = [message];
+            const obj = { jitter: ExplicitMediaManagerUtils.shouldJitterMessageScan(channel) };
+            tmp8 = processMessagesFromAction(items, obj);
+            const tmp10Result = ExplicitMediaManagerUtils;
+          }
+          return tmp8;
         }
-        obj2 = ObscuredMediaUtils;
+        obj3 = ObscuredMediaUtils;
       }
     }
   }
@@ -625,11 +608,11 @@ function maybeScanMessagesForChannelId(channelId) {
   let tmp = 0 !== messages.length;
   if (tmp) {
     const found = messages.filter((item) => {
-      obj = obj(20126);
+      obj = obj(20176);
       let result = obj.hasAttachmentsEmbedsComponentsOrSnapshots(item);
       if (result) {
-        result = 0 !== obj(8590).getEnabledHarmTypesForMessage(item);
-        const tmpResult = obj(8590);
+        result = 0 !== obj(8591).getEnabledHarmTypesForMessage(item);
+        const tmpResult = obj(8591);
       }
       return result;
     });
@@ -639,12 +622,12 @@ function maybeScanMessagesForChannelId(channelId) {
           messageByReference = messageByReference.getMessageByReference(type.messageReference);
           if (messageByReference.state === constants.LOADED) {
             if (null != messageByReference.message) {
-              obj = obj(20126);
+              obj = obj(20176);
               if (obj.hasAttachmentsEmbedsComponentsOrSnapshots(messageByReference.message)) {
                 if (0 !== tmp5Result.getEnabledHarmTypesForMessage(messageByReference.message)) {
                   return messageByReference.message;
                 }
-                tmp5Result = tmp5(8590);
+                tmp5Result = tmp5(8591);
               }
               tmp5 = obj;
             }
@@ -661,9 +644,9 @@ function maybeScanMessagesForChannelId(channelId) {
       HermesBuiltin.arraySpread(found1, HermesBuiltin.arraySpread(found, 0));
       tmp3 = items;
     }
-    const arr5 = obj2(20127)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+    const arr5 = obj2(20177)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
     const found2 = arr5.filter((item) => {
-      obj = obj(8590);
+      obj = obj(8591);
       return obj.hasUnscannedMedia(item);
     });
     obj2 = {};
@@ -720,9 +703,9 @@ function maybeScanMessagesForChannelId(channelId) {
       let num3;
       if (attachments1 != null) {
         num3 = attachments1.filter((media) => {
-          obj = closure_1_0(8590);
-          return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.EXPLICIT, {
-            type: closure_1_0(8595).ObscuredMediaTypes.Attachment,
+          obj = closure_1_0(8591);
+          return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.EXPLICIT, {
+            type: closure_1_0(8596).ObscuredMediaTypes.Attachment,
             media,
           });
         }).length;
@@ -735,9 +718,9 @@ function maybeScanMessagesForChannelId(channelId) {
       let num4;
       if (embeds1 != null) {
         num4 = embeds1.filter((media) => {
-          obj = closure_1_0(8590);
-          return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.EXPLICIT, {
-            type: closure_1_0(8595).ObscuredMediaTypes.Embed,
+          obj = closure_1_0(8591);
+          return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.EXPLICIT, {
+            type: closure_1_0(8596).ObscuredMediaTypes.Embed,
             media,
           });
         }).length;
@@ -750,9 +733,9 @@ function maybeScanMessagesForChannelId(channelId) {
       let num5;
       if (attachments2 != null) {
         num5 = attachments2.filter((media) => {
-          obj = closure_1_0(8590);
-          return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.GORE, {
-            type: closure_1_0(8595).ObscuredMediaTypes.Attachment,
+          obj = closure_1_0(8591);
+          return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.GORE, {
+            type: closure_1_0(8596).ObscuredMediaTypes.Attachment,
             media,
           });
         }).length;
@@ -765,9 +748,9 @@ function maybeScanMessagesForChannelId(channelId) {
       let num6;
       if (embeds2 != null) {
         num6 = embeds2.filter((media) => {
-          obj = closure_1_0(8590);
-          return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.GORE, {
-            type: closure_1_0(8595).ObscuredMediaTypes.Embed,
+          obj = closure_1_0(8591);
+          return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.GORE, {
+            type: closure_1_0(8596).ObscuredMediaTypes.Embed,
             media,
           });
         }).length;
@@ -780,9 +763,9 @@ function maybeScanMessagesForChannelId(channelId) {
       let num7;
       if (attachments3 != null) {
         num7 = attachments3.filter((media) => {
-          obj = closure_1_0(8590);
-          return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.SELF_HARM, {
-            type: closure_1_0(8595).ObscuredMediaTypes.Attachment,
+          obj = closure_1_0(8591);
+          return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.SELF_HARM, {
+            type: closure_1_0(8596).ObscuredMediaTypes.Attachment,
             media,
           });
         }).length;
@@ -795,9 +778,9 @@ function maybeScanMessagesForChannelId(channelId) {
       let num8;
       if (embeds3 != null) {
         num8 = embeds3.filter((media) => {
-          obj = closure_1_0(8590);
-          return obj.isMediaFlaggedForHarmType(closure_1_0(8593).ContentHarmType.SELF_HARM, {
-            type: closure_1_0(8595).ObscuredMediaTypes.Embed,
+          obj = closure_1_0(8591);
+          return obj.isMediaFlaggedForHarmType(closure_1_0(8594).ContentHarmType.SELF_HARM, {
+            type: closure_1_0(8596).ObscuredMediaTypes.Embed,
             media,
           });
         }).length;
@@ -810,7 +793,7 @@ function maybeScanMessagesForChannelId(channelId) {
     const entries = obj2(11).entries({});
     const item1 = entries.forEach((item) => {
       [tmp, tmp2] = item;
-      obj = obj(8596);
+      obj = obj(8597);
       const result = obj.trackExplicitMediaRedactableMessagedLoaded({
         channelId: tmp,
         numOfAttachments: tmp2.numOfAttachments,
@@ -824,7 +807,7 @@ function maybeScanMessagesForChannelId(channelId) {
     const entries1 = obj2(11).entries(obj2);
     const item2 = entries1.forEach((item) => {
       [tmp, tmp2] = item;
-      obj = obj(8596);
+      obj = obj(8597);
       const result = obj.trackRedactableMessageLoaded({
         messageId: tmp,
         channelId: tmp2.channelId,
@@ -848,8 +831,8 @@ function maybeScanMessagesForChannelId(channelId) {
   }
   return tmp;
 }
-const ReferencedMessageState = fn(8368).ReferencedMessageState;
-const MESSAGE_SCAN_TIMEOUT = fn(6508).MESSAGE_SCAN_TIMEOUT;
+const ReferencedMessageState = fn(8369).ReferencedMessageState;
+const MESSAGE_SCAN_TIMEOUT = fn(6509).MESSAGE_SCAN_TIMEOUT;
 let closure_13 = fn(1071).MessageTypesWithLazyLoadedReferences;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
 const dependencyMap = {};

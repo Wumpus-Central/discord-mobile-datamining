@@ -1,4 +1,5 @@
 // discord_app/modules/media_viewer/native/components/MediaViewerThumbnails.tsx
+import util from "../../../../intl/index.native.tsx";
 import PlatformUtils from "../../../../utils/PlatformUtils.tsx";
 import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
 import VisualEffectViewDefault from "../../../visual_effect_view/native/VisualEffectView.tsx";
@@ -38,7 +39,7 @@ function ObscuredView(source) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const Constants = fn(8869);
+const Constants = fn(8870);
 ({ THUMBNAIL_WIDTH_MARGIN: metroImportDefault, THUMBNAIL_MARGIN, THUMBNAIL_HEIGHT } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -75,12 +76,18 @@ let closure_12 = noop.memo(function MediaThumbnail(source) {
     needsOffscreenAlphaCompositing: true,
     renderToHardwareTextureAndroid: true,
     accessibilityRole: "imagebutton",
-    accessibilityLabel: "Thumbnail preview, " + index + 1 + " of " + numSources,
-    accessibilityHint: "Double tap to focus",
-    accessibilityState: { selected: selectedIndex === index },
-    onPress: callback,
+    accessibilityLabel: null,
+    accessibilityHint: null,
+    accessibilityState: null,
+    onPress: null,
     children: null,
   };
+  const intl = util.intl;
+  obj2.accessibilityLabel = intl.string(util.t.lS0xTe);
+  const intl2 = util.intl;
+  obj2.accessibilityHint = intl2.formatToPlainString(util.t["9FoDB/"], { index: index + 1, total: numSources });
+  obj2.accessibilityState = { selected: selectedIndex === index };
+  obj2.onPress = callback;
   const items3 = [
     React5(FastImageDefault, { style: tmp.thumbnailImagePortrait, source: memo, enableAnimation: false }),
     React5(ObscuredView, { source, index }),
@@ -166,7 +173,7 @@ export default function MediaViewerThumbnails(syncer) {
   const items7 = [index];
   const callback2 = obj.useCallback(() => React5(_modDef1658.View, { style: footerBufferStyle }), items6);
   const memo2 = obj.useMemo(() => index.get(), items7);
-  return selectedIndex(tmp4(tmp5[14]).AnimatedFastList, {
+  return selectedIndex(tmp4(tmp5[15]).AnimatedFastList, {
     ref,
     style: tmp.containerPortrait,
     sections: memo1,

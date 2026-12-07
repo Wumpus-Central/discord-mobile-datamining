@@ -157,7 +157,7 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
     if (flag) {
       let obj3 = { style: tmp2.lockedOverlay, children: null };
       const obj4 = { size: "xs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-      obj3.children = closure_7(tmp9(6762).LockIcon, obj4);
+      obj3.children = closure_7(tmp9(6763).LockIcon, obj4);
       flag = closure_7(closure_5, obj3);
     }
     items1[1] = flag;

@@ -40,7 +40,7 @@ const NativeChatUtilsDefault = NativeChatUtils;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const RowGeneratorConstants = fn(8346);
+const RowGeneratorConstants = fn(8347);
 ({ Changeset: closure_10, RowType: closure_11, SeparatorType: closure_12 } = RowGeneratorConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
@@ -322,12 +322,12 @@ class ChatPreviewBase extends PureComponent {
       if (null != jumpTargetId) {
         const resolved = Promise.resolve();
         resolved.then(() => {
-          const result = applyArgumentsResult(11837).setSelectedConversation(closure_1_0, roleStyle, {
+          const result = applyArgumentsResult(11874).setSelectedConversation(closure_1_0, roleStyle, {
             cacheType: "preview",
             shouldJump: false,
           });
-          const obj = applyArgumentsResult(11837);
-          applyArgumentsResult(5747).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
+          const obj = applyArgumentsResult(11874);
+          applyArgumentsResult(5748).transitionToMessage(closure_1_0, jumpTargetId, { navigationReplace: true });
         });
       }
     };
@@ -360,13 +360,13 @@ class ChatPreviewBase extends PureComponent {
           channel = channel.getChannel(arg1);
           if (null != channel) {
             const obj2 = { source, navigationReplace: true };
-            applyArgumentsResult(5747).transitionToThread(channel, obj2);
-            const obj = applyArgumentsResult(5747);
+            applyArgumentsResult(5748).transitionToThread(channel, obj2);
+            const obj = applyArgumentsResult(5748);
           }
         },
         message: applyArgumentsResult.getMessage(data.messageId),
         messageChannel: "&Auml;",
-        selectedChannelId: "absolute",
+        selectedChannelId: "zombie",
         tapLinkData: null,
       };
       channel = applyArgumentsResult.props.channel;
@@ -664,10 +664,10 @@ export function ChatPreview(channelId) {
   const items1 = [ChannelStore];
   const stateFromStores1 = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(504);
-  const isChannelSpoilerGated = channelId(5878).useIsChannelSpoilerGated(stateFromStores1);
-  const obj3 = channelId(5878);
-  const isChannelContentGated = channelId(5849).useIsChannelContentGated(stateFromStores1);
-  const obj4 = channelId(5849);
+  const isChannelSpoilerGated = channelId(5879).useIsChannelSpoilerGated(stateFromStores1);
+  const obj3 = channelId(5879);
+  const isChannelContentGated = channelId(5850).useIsChannelContentGated(stateFromStores1);
+  const obj4 = channelId(5850);
   const items2 = [ActionSheetStore];
   const obj6 = {};
   const stateFromStores2 = channelId(504).useStateFromStores(items2, () => null != content.getContent());

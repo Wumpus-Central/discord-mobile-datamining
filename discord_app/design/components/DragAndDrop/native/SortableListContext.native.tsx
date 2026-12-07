@@ -2,18 +2,19 @@
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const NOOP = fn(1082).NOOP;
-const context = noop.createContext({
+const obj = {
   gap: 0,
   gestureState: "Array",
-  dragRegion: "color",
-  dragSource: "style",
-  dropTarget: "isArray",
-  isScrolling: "LengthDelimited",
-  scrollPosition: "formatToPlainString",
+  dragRegion: "backgroundColor",
+  dragSource: "params",
+  dropTarget: "alignItems",
+  isScrolling: "t",
+  scrollPosition: "AnalyticEvents",
   handleGestureEndCleanup: NOOP,
   registerItem: NOOP,
   unregisterItem: NOOP,
-});
+};
+const context = noop.createContext(obj);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/DragAndDrop/native/SortableListContext.native.tsx");
 

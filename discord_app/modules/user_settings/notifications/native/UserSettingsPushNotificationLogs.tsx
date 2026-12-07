@@ -26,8 +26,8 @@ let size = {
   backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT,
   marginLeft: nativeDefault.space.PX_8,
   borderRadius: nativeDefault.radii.md,
-  height: fn(6933).InputHeights.MD,
-  width: fn(6933).InputHeights.MD,
+  height: fn(6934).InputHeights.MD,
+  width: fn(6934).InputHeights.MD,
   justifyContent: "center",
   alignItems: "center",
 };
@@ -160,7 +160,7 @@ export default function UserSettingsPushNotificationLogs() {
   let obj = { style: tmp9.wrap, children: null };
   let obj2 = { style: tmp9.searchWrap, children: null };
   let items1 = [
-    closure_7(defaultValue(7363).SearchBar, {
+    closure_7(defaultValue(7364).SearchBar, {
       size: "md",
       placeholder: "Filter (regex)",
       onChange: tmp[1],
@@ -198,7 +198,7 @@ export default function UserSettingsPushNotificationLogs() {
             closure_128_0 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj4 = { value: tmp5(10884)(), done: false };
+            const obj4 = { value: tmp5(10920)(), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -210,8 +210,8 @@ export default function UserSettingsPushNotificationLogs() {
           return obj5;
         } else {
           closure_128_0 = value;
-          const obj6 = { message: tmp5(10886)(closure_128_0, false) };
-          tmp2(8937).showShareActionSheet(obj6, "push-notification-logs");
+          const obj6 = { message: tmp5(10922)(closure_128_0, false) };
+          tmp2(8938).showShareActionSheet(obj6, "push-notification-logs");
           c3 = 3;
           return { value: "JSON", done: null };
         }
@@ -221,8 +221,8 @@ export default function UserSettingsPushNotificationLogs() {
       }
     }
   });
-  obj3.children = closure_7(defaultValue(12736).ShareIcon, {});
-  items1[1] = closure_7(defaultValue(6808).PressableOpacity, obj3);
+  obj3.children = closure_7(defaultValue(12780).ShareIcon, {});
+  items1[1] = closure_7(defaultValue(6809).PressableOpacity, obj3);
   obj2.children = items1;
   let items2 = [closure_8(View, obj2)];
   let obj4 = { contentContainerStyle: null, data: null, renderItem: null };
@@ -254,7 +254,7 @@ export default function UserSettingsPushNotificationLogs() {
     obj.children = items;
     return React5(View, obj, item.index);
   };
-  items2[1] = closure_7(defaultValue(7569).FlashList, obj4);
+  items2[1] = closure_7(defaultValue(7570).FlashList, obj4);
   obj.children = items2;
   return closure_8(View, obj);
 }

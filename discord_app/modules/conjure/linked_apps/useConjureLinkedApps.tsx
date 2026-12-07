@@ -111,7 +111,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         closure_128_0 = value;
         if (closure_129_0) {
           v2(closure_128_0.callers);
-          closure_1_6({ live: true === closure_128_0.live, hasPreview: false !== closure_128_0.has_preview });
+          closure_1_6({ live: true === closure_128_0.live, hasPreview: closure_128_0.has_preview });
           c2 = 0;
         } else {
           c2 = 0;

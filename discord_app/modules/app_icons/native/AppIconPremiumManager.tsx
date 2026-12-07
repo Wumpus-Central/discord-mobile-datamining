@@ -7,7 +7,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 import AutomaticLifecycleManager from "../../../lib/AutomaticLifecycleManager.tsx";
 
 let require = fn;
-const getIconById = fn(10024).getIconById;
+const getIconById = fn(10027).getIconById;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const HexagonCampaignPerk = fn(5211).HexagonCampaignPerk;
 let closure_9 = new LoggerDefault("AppIconPremiumManager");

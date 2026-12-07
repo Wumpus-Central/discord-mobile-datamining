@@ -126,10 +126,10 @@ let closure_5 = async function _initializeAndroidNotificationSettingsStore() {
 };
 const identity = fn(1260);
 let closure_4 = identity.createWithEqualityFn(() => ({
-  isLightsEnabled: "label",
-  isVibrationsEnabled: "fileFinishedImporting",
-  isSoundsEnabled: "replace",
-  isNotifyEveryTime: "AnalyticEvents",
+  isLightsEnabled: "t",
+  isVibrationsEnabled: "Symbol",
+  isSoundsEnabled: "color",
+  isNotifyEveryTime: "then",
 }));
 const size = fn(2);
 let result = size.fileFinishedImporting(

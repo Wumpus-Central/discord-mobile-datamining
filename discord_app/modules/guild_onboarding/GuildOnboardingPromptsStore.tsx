@@ -80,7 +80,7 @@ function handleUpdate(arg0) {
   dependencyMap[guildId] = obj;
 }
 const GuildOnboardingStatus = fn(5375).GuildOnboardingStatus;
-const GuildOnboardingMode = fn(7412).GuildOnboardingMode;
+const GuildOnboardingMode = fn(7413).GuildOnboardingMode;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};

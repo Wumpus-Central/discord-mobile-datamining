@@ -10,8 +10,8 @@ let obj = {
   untranslatedName: "leave",
   displayName: "leave",
   type: fn(2122).ApplicationCommandType.CHAT,
-  inputType: fn(8245).ApplicationCommandInputType.BUILT_IN,
-  applicationId: fn(6672).BuiltInSectionId.BUILT_IN,
+  inputType: fn(8246).ApplicationCommandInputType.BUILT_IN,
+  applicationId: fn(6673).BuiltInSectionId.BUILT_IN,
 };
 Object.defineProperty(obj, "untranslatedDescription", {
   get: () => {
@@ -34,10 +34,10 @@ obj.predicate = function predicate(channel) {
 obj.execute = function execute(arg0, channel) {
   channel = channel.channel;
   if (null != channel) {
-    const channelName = channel(5803).computeChannelName(channel, UserStore, RelationshipStore);
+    const channelName = channel(5804).computeChannelName(channel, UserStore, RelationshipStore);
     const intl5 = channel(1113).intl;
     let obj2 = { name: channelName };
-    const obj5 = channel(5803);
+    const obj5 = channel(5804);
     const intl6 = channel(1113).intl;
     const obj3 = { name: channelName };
     const formatToPlainStringResult = intl5.formatToPlainString(channel(1113).t.hJ5Ap4, obj2);
@@ -71,8 +71,8 @@ obj.execute = function execute(arg0, channel) {
         MessageActionCreatorsDefault.sendBotMessage(channel.id, intl.string(require("util").t["YOsuT/"]));
       }
     };
-    const result = channel(9906).openLeaveGroupDMConfirmationAlert(obj6);
-    const tmp4Result = channel(9906);
+    const result = channel(9907).openLeaveGroupDMConfirmationAlert(obj6);
+    const tmp4Result = channel(9907);
   }
 };
 const items = [obj];

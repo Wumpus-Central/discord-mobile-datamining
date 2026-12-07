@@ -122,7 +122,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj4 = tmp4(12364);
+            const obj4 = tmp4(12408);
             dependencyMap = 1;
             c3 = 1;
             const obj5 = {
@@ -145,8 +145,8 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           return obj6;
         } else {
           const intl = user(1113).intl;
-          const obj8 = tmp4(5898);
-          const name = tmp4(5802).getName(closure_129_1, null, closure_129_0);
+          const obj8 = tmp4(5899);
+          const name = tmp4(5803).getName(closure_129_1, null, closure_129_0);
           user = name;
           if (name == null) {
             user = "";

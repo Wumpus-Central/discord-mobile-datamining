@@ -5,7 +5,7 @@ import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import useChatLayoutDefault from "../../chat/native/useChatLayout.tsx";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05735_LinearGradient.js";
 import common_SafeAreaView from "../../../components_native/common/SafeAreaView.tsx";
 import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";

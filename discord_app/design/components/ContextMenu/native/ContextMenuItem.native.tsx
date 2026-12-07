@@ -273,14 +273,14 @@ export function ContextMenuItem(children) {
   const items11 = [c5(require("Text/Text").Text, { animated: true, variant: "body-md/medium", color: str2, children: children.label }), ];
   let tmp39Result = null != subLabel;
   if (tmp39Result) {
-    const obj9 = { variant: tmp(9989).CONTEXT_MENU_ITEM_SUB_LABEL_VARIANT, color: null, children: null };
+    const obj9 = { variant: tmp(9992).CONTEXT_MENU_ITEM_SUB_LABEL_VARIANT, color: null, children: null };
     let str3 = "text-subtle";
     if (tmp41) {
       str3 = "text-feedback-critical";
     }
     obj9.color = str3;
     obj9.children = subLabel;
-    tmp39Result = tmp39(tmp(5707).Text, obj9);
+    tmp39Result = tmp39(tmp(5708).Text, obj9);
   }
   items11[1] = tmp39Result;
   obj8.children = items11;

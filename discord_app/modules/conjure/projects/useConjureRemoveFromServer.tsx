@@ -1,7 +1,6 @@
 // discord_app/modules/conjure/projects/useConjureRemoveFromServer.tsx
 import util from "../../../intl/index.native.tsx";
 import _modDef4338 from "../intl/ConjureUntranslated.messages.js";
-import ConjureProjectTypes from "ConjureProjectTypes.tsx";
 import conjureRemoveApp from "conjureRemoveApp.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -30,8 +29,6 @@ export default function useConjureRemoveFromServer(arg0) {
   const keptChannelNames = tmp9.keptChannelNames;
   const previewApp = tmp9.previewApp;
   const botStays = tmp9.botStays;
-  const inOtherServers = tmp9.inOtherServers;
-  const endsCollaboration = tmp9.endsCollaboration;
   if (tmp4) {
     let canRemove;
     if (previewApp != null) {
@@ -65,7 +62,7 @@ export default function useConjureRemoveFromServer(arg0) {
     return items;
   }, items);
   let items1 = [tmp4, appName, channelNames.length, checked, guildId, guildName, projectId, arg0];
-  let items2 = [botStays, endsCollaboration, guildName, inOtherServers, keptChannelNames];
+  let items2 = [botStays, guildName, keptChannelNames];
   const callback = noop.useCallback(
     asyncGeneratorStep(async () => {
       if (c4 === 2) {
@@ -108,7 +105,7 @@ export default function useConjureRemoveFromServer(arg0) {
               obj4.alsoRemovePreviewBot = alsoRemovePreviewBot;
               c3 = 2;
               c4 = 1;
-              const obj5 = { value: closure_0(10743).unpublishProject(projectId, obj4), done: false };
+              const obj5 = { value: closure_0(10779).unpublishProject(projectId, obj4), done: false };
               return obj5;
             }
           } else {
@@ -154,37 +151,23 @@ export default function useConjureRemoveFromServer(arg0) {
   let obj2 = { optionalItems: memo, body: null, notes: null, pending: null, error: null, submit: null };
   const memo1 = noop.useMemo(() => {
     const result = conjureRemoveApp.conjureRemoveAppKeptChannels({ keptChannelNames });
-    if (endsCollaboration) {
+    if (botStays) {
       const intl = util.intl;
       const obj3 = { server: guildName };
-      items = [intl.formatToPlainString(_modDef4338["9b3KdT"], obj3)];
+      items = [intl.formatToPlainString(_modDef4338["0a7JdI"], obj3)];
       let items1 = items;
     } else {
       items1 = [];
     }
     const items2 = [...items1];
-    if (botStays) {
-      const intl2 = util.intl;
-      const obj4 = { server: guildName };
-      const items3 = [];
-      items3[0] = intl2.formatToPlainString(inOtherServers ? items3.oQ3WRg : items3["0a7JdI"], obj4);
-      const formatToPlainStringResult = intl2.formatToPlainString(
-        inOtherServers ? items3.oQ3WRg : items3["0a7JdI"],
-        obj4,
-      );
+    if (null != result) {
+      const items3 = [result];
+      let items4 = items3;
     } else {
-      const items4 = [];
-      const arraySpreadResult = HermesBuiltin.arraySpread(items4, tmp6);
-      if (null != result) {
-        const items5 = [result];
-        let items6 = items5;
-      } else {
-        items6 = [];
-      }
-      HermesBuiltin.arraySpread(items6, arraySpreadResult);
-      return items2;
+      items4 = [];
     }
-    const obj2 = { keptChannelNames };
+    HermesBuiltin.arraySpread(items4, tmp6);
+    return items2;
   }, items2);
   let intl = require("util").intl;
   obj2.body = intl.formatToPlainString(checked(4338)["8OKM1N"], { server: guildName });
@@ -194,9 +177,7 @@ export default function useConjureRemoveFromServer(arg0) {
   return obj2;
 }
 export function conjureRemoveTargetFromProject(project, target) {
-  const result = ConjureProjectTypes.conjureProjectServerIds(project);
-  const someResult = result.some((item) => item !== target.guildId);
-  const obj2 = {
+  const obj = {
     projectId: project.id,
     guildId: target.guildId,
     appName: target.appName,
@@ -205,25 +186,16 @@ export function conjureRemoveTargetFromProject(project, target) {
     keptChannelNames: target.keptChannelNames,
     previewApp: null,
     botStays: null,
-    inOtherServers: null,
-    endsCollaboration: null,
   };
-  let tmp4 = null;
+  let tmp = null;
   if (null != target.previewAppName) {
-    ({ previewAppName: obj4.name, canRemovePreviewBot: obj4.canRemove } = target);
-    tmp4 = { name: null, canRemove: null };
+    ({ previewAppName: obj2.name, canRemovePreviewBot: obj2.canRemove } = target);
+    tmp = { name: null, canRemove: null };
     const obj3 = { name: null, canRemove: null };
   }
-  obj2.previewApp = tmp4;
-  obj2.botStays = !target.canRemoveBot;
-  obj2.inOtherServers = someResult;
-  let result1 = target.guildId === project.guild_id && someResult;
-  if (result1) {
-    result1 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project);
-    const tmpResult = ConjureProjectTypes;
-  }
-  obj2.endsCollaboration = result1;
-  return obj2;
+  obj.previewApp = tmp;
+  obj.botStays = !target.canRemoveBot;
+  return obj;
 }
 export function conjureRemoveTargetFromServerApp(conjureServerApp) {
   return {
@@ -235,7 +207,5 @@ export function conjureRemoveTargetFromServerApp(conjureServerApp) {
     keptChannelNames: conjureServerApp.keptChannelNames,
     previewApp: conjureServerApp.previewApp,
     botStays: false,
-    inOtherServers: false,
-    endsCollaboration: false,
   };
 }

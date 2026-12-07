@@ -8,7 +8,7 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import EmojiDefault from "../../emojis/native/Emoji.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
-import inlineStyles from "../../../../_runtime/08040_inlineStyles.js";
+import inlineStyles from "../../../../_runtime/08041_inlineStyles.js";
 import CustomStatusUtils from "../../custom_status/native/CustomStatusUtils.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -214,7 +214,7 @@ let closure_15 = {
   statusBubblePaddingVertical: 7,
 };
 let closure_16 = {
-  [fn(7660).UserProfileThemeTypes.PREVIEW]: {
+  [fn(7661).UserProfileThemeTypes.PREVIEW]: {
     textVariant: "body-sm/normal",
     emojiOnlyEmojiSize: 26,
     textMinWidth: 53,

@@ -324,14 +324,36 @@ export function trackSelectGIF(arg0) {
     HTTP.post(request);
   }
 }
-export function initializeSearch() {
-  const replaced = v1.v4().replace(re12, "");
-  const str = v1.v4();
+export function trackSearchOpened() {
+  let analyticsID = arg0;
+  if (arg0 === undefined) {
+    analyticsID = GIFPickerViewStore.getAnalyticsID();
+  }
   AppAnalyticsUtilsDefault.trackWithMetadata(constants.SEARCH_OPENED, {
     search_type: constants3.GIF,
-    load_id: replaced,
+    load_id: analyticsID,
   });
-  const obj3 = { search_type: constants3.GIF, load_id: replaced };
+  const obj2 = { search_type: constants3.GIF, load_id: analyticsID };
+}
+export function initializeSearch() {
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let flag = obj.trackOpened;
+  if (flag === undefined) {
+    flag = true;
+  }
+  const replaced = v1.v4().replace(re12, "");
+  if (flag) {
+    let analyticsID = replaced;
+    if (replaced === undefined) {
+      analyticsID = GIFPickerViewStore.getAnalyticsID();
+    }
+    const obj4 = { search_type: constants3.GIF, load_id: analyticsID };
+    AppAnalyticsUtilsDefault.trackWithMetadata(constants.SEARCH_OPENED, obj4);
+  }
+  const str = v1.v4();
   DispatcherDefault.dispatch({ type: "GIF_PICKER_INITIALIZE", analyticsID: replaced });
 }
 export function fetchTrending() {

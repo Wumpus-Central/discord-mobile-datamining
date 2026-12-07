@@ -6,9 +6,9 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 const native = TextArea(1188);
 const shared = TextArea(5193);
-const RedesignCompat = TextArea(6889);
-const TextInput = TextArea(6912);
-const TextArea2 = TextArea(7397);
+const RedesignCompat = TextArea(6890);
+const TextInput = TextArea(6913);
+const TextArea2 = TextArea(7398);
 require = fn;
 const KeyboardThemes = fn(1071).KeyboardThemes;
 const jsx = fn(21).jsx;

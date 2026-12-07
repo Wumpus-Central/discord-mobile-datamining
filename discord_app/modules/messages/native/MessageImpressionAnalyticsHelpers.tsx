@@ -52,9 +52,9 @@ const Constants = fn(1071);
   InviteStates: closure_11,
   MessageFlags: closure_12,
 } = Constants);
-const LinkType = fn(11454).LinkType;
-let closure_14 = fn(11451).GameOrganizationInviteStates;
-const InviteTypes = fn(5818).InviteTypes;
+const LinkType = fn(11491).LinkType;
+let closure_14 = fn(11488).GameOrganizationInviteStates;
+const InviteTypes = fn(5819).InviteTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/MessageImpressionAnalyticsHelpers.tsx");
 
@@ -444,7 +444,7 @@ export function handleGameOrganizationInviteEmbedViewTracking(visibleMessages, g
     });
     const result = MessageViewTrackingManagerDefault.handleMessageListVisibilityChange(
       items,
-      tmp(11455).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED,
+      tmp(11492).MessageViewTrackingType.GAME_ORGANIZATION_INVITE_EMBED,
     );
   }
   tmp = _require;

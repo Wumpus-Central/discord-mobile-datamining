@@ -43,7 +43,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
     RelationshipTypes.FRIEND,
   );
   const effect = stateFromStoresArray1.useEffect(() => {
-    const userAffinitiesV2 = closure_0(10501).fetchUserAffinitiesV2();
+    const userAffinitiesV2 = closure_0(10537).fetchUserAffinitiesV2();
   }, []);
   const items2 = [stateFromStoresArray, stateFromStoresArray1, gameRelationshipsByType];
   const effect1 = stateFromStoresArray1.useEffect(() => {
@@ -87,12 +87,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
             items = [{ translateX: 4 * (first.length - 1 - index) }];
             obj2.transform = items;
             obj.style = obj2;
-            const obj4 = {
-              user,
-              guildId: "isArray",
-              size: closure_0(1188).AvatarSizes.XSMALL,
-              cutout: "HermesInternal",
-            };
+            const obj4 = { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: null };
             let tmp3;
             if (index < first.length - 1) {
               tmp3 = closure_2_11;
@@ -102,7 +97,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
               user,
               guildId: "isArray",
               size: closure_0(1188).AvatarSizes.XSMALL,
-              cutout: "HermesInternal",
+              cutout: null,
             });
             return (
               <gameRelationshipsByType key={user.id} style={null}>
@@ -122,12 +117,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
             items = [{ translateX: 4 * (first.length - 1 - index) }];
             obj2.transform = items;
             obj.style = obj2;
-            const obj4 = {
-              user,
-              guildId: "isArray",
-              size: closure_0(1188).AvatarSizes.XSMALL,
-              cutout: "HermesInternal",
-            };
+            const obj4 = { user, guildId: "isArray", size: closure_0(1188).AvatarSizes.XSMALL, cutout: null };
             let tmp3;
             if (index < first.length - 1) {
               tmp3 = closure_2_11;
@@ -137,7 +127,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
               user,
               guildId: "isArray",
               size: closure_0(1188).AvatarSizes.XSMALL,
-              cutout: "HermesInternal",
+              cutout: null,
             });
             return (
               <gameRelationshipsByType key={user.id} style={null}>

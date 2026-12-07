@@ -47,9 +47,9 @@ if (PlatformUtils) {
     return application_id(ChannelTopicMention, obj, key.key);
   };
   obj.channelMention = obj3;
-  let obj4 = { react: fn(6792).smartOutput };
+  let obj4 = { react: fn(6793).smartOutput };
   obj.guild = obj4;
-  let obj5 = { react: fn(10845).inlineChannelReact };
+  let obj5 = { react: fn(10881).inlineChannelReact };
   obj.channel = obj5;
   let parseTopic = MarkupUtils.reactParserFor(obj);
 } else {
@@ -140,7 +140,7 @@ let closure_20 = noop.memo(function CategoryRow(channel) {
   channel = channel.channel;
   const onChannelClick = channel.onChannelClick;
   const tmp = closure_17();
-  const tmp3 = onChannelClick(5803)(channel);
+  const tmp3 = onChannelClick(5804)(channel);
   items = [UserGuildSettingsStore];
   const stateFromStores = channel(504).useStateFromStores(items, () =>
     UserGuildSettingsStore.isChannelOptedIn(channel.guild_id, channel.id),
@@ -167,25 +167,25 @@ let closure_20 = noop.memo(function CategoryRow(channel) {
   }
   obj3.accessibilityState = accessibilityState;
   const items1 = [
-    closure_12(channel(6890).TableRowGroupTitle, { style: tmp.categoryTitle, title: tmp3, lineClamp: 1 }),
+    closure_12(channel(6891).TableRowGroupTitle, { style: tmp.categoryTitle, title: tmp3, lineClamp: 1 }),
   ];
   let tmp10Result = null;
   if ("null" !== channel.id) {
     const obj5 = { style: tmp.selectAllContainer, children: null };
     const obj6 = { style: tmp.selectAllCheckbox, children: null };
     const obj7 = { checked: stateFromStores };
-    obj6.children = closure_12(tmp4(6818).FormCheckbox, obj7);
+    obj6.children = closure_12(tmp4(6819).FormCheckbox, obj7);
     const items2 = [closure_12(View, obj6)];
     const obj8 = { variant: "body-xs/semibold", color: "interactive-text-default", children: null };
     const intl = tmp4(1113).intl;
     obj8.children = intl.string(tmp4(1113).t.mSQwnW);
-    items2[1] = closure_12(tmp4(5707).Text, obj8);
+    items2[1] = closure_12(tmp4(5708).Text, obj8);
     obj5.children = items2;
     tmp10Result = closure_13(View, obj5);
   }
   items1[1] = tmp10Result;
   obj3.children = closure_13(closure_14, { children: items1 });
-  return closure_12(channel(6808).PressableOpacity, obj3);
+  return closure_12(channel(6809).PressableOpacity, obj3);
 });
 let closure_21 = noop.memo(function ChannelRow(channel) {
   channel = channel.channel;

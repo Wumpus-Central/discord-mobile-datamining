@@ -199,15 +199,15 @@ const result = size.fileFinishedImporting(
 export default function GuildSettingsModalIntegrationPlatform(platformType) {
   platformType = platformType.platformType;
   const closeGuildSettings = platformType.closeGuildSettings;
-  const token = platformType(5698).useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
+  const token = platformType(5699).useToken(closeGuildSettings(575).modules.mobile.TABLE_ROW_PADDING);
   const tmp5 = closure_14();
   dependencyMap = tmp5;
-  let obj = platformType(5698);
+  let obj = platformType(5699);
   const navigation = platformType(1505).useNavigation();
   const obj2 = platformType(1505);
   items = [GuildSettingsStore];
   const stateFromStores = platformType(504).useStateFromStores(items, () => GuildSettingsStore.getGuild(), []);
-  const theme = closeGuildSettings(5995)();
+  const theme = closeGuildSettings(5996)();
   const obj3 = platformType(504);
   const items1 = [GuildSettingsStore];
   const stateFromStores1 = platformType(504).useStateFromStores(
@@ -276,10 +276,10 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     const obj10 = { children: null };
     const items3 = [mapped];
     const obj11 = { variant: "body-sm/medium", color: "text-muted", children: formatResult };
-    items3[1] = closure_11(tmp(5707).Text, obj11);
+    items3[1] = closure_11(tmp(5708).Text, obj11);
     obj8.children = items3;
-    obj7.children = closure_12(tmp(5706).Stack, obj8);
-    const items4 = [closure_11(tmp(8182).Form, obj7), closure_11(tmp(7352).NavScrim, {})];
+    obj7.children = closure_12(tmp(5707).Stack, obj8);
+    const items4 = [closure_11(tmp(8183).Form, obj7), closure_11(tmp(7353).NavScrim, {})];
     obj10.children = items4;
     return closure_12(closure_13, obj10);
   }

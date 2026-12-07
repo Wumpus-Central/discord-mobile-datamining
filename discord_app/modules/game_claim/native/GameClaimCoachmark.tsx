@@ -136,9 +136,9 @@ export default noop.memo(function GameClaimCoachmark(arg0) {
               v1 = 1;
               v3 = 1;
               const obj5 = {
-                value: v1(9536).redirectDeveloperPortalWithHandoffToken(
+                value: v1(9537).redirectDeveloperPortalWithHandoffToken(
                   constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY,
-                  v3(9540).LoginHandoffSource.GAME_CLAIM,
+                  v3(9541).LoginHandoffSource.GAME_CLAIM,
                 ),
                 done: false,
               };

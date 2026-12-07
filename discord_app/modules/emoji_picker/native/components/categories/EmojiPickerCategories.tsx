@@ -12,7 +12,7 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const EmojiCategoryTypes = fn(6066).EmojiCategoryTypes;
+const EmojiCategoryTypes = fn(6067).EmojiCategoryTypes;
 const Constants = fn(1071);
 ({
   AnalyticEvents: hasOwnProperty,
@@ -404,7 +404,7 @@ export default noop.memo(function EmojiPickerCategories(bottomSheetRef) {
       onPress: callback4,
       style: tmp.item,
     };
-    tmp37Result = tmp37(tmp34(11061), obj7);
+    tmp37Result = tmp37(tmp34(11098), obj7);
   }
   items18[1] = tmp37Result;
   let tmp37Result2 = null;
@@ -412,7 +412,7 @@ export default noop.memo(function EmojiPickerCategories(bottomSheetRef) {
     const obj8 = { style: null, iconStyle: null, onBackspace: null };
     ({ item: obj10.style, keyboardItem: obj10.iconStyle } = tmp);
     obj8.onBackspace = onBackspace;
-    tmp37Result2 = tmp37(tmp34(11062), obj8);
+    tmp37Result2 = tmp37(tmp34(11099), obj8);
   }
   items18[2] = tmp37Result2;
   obj4.children = ref(ref, { children: items18 });

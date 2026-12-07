@@ -188,13 +188,13 @@ export default noop.memo(function EditCollectiblesCTAButton(user) {
   const tmp2Result = PremiumUtilsDefault;
   let result = require("CollectiblesUtils").isPremiumCollectiblesProduct(product);
   if (!result) {
-    result = tmp4(8293).isPremiumCollectiblesPurchase(purchase);
-    const tmp4Result8 = tmp4(8293);
+    result = tmp4(8294).isPremiumCollectiblesPurchase(purchase);
+    const tmp4Result8 = tmp4(8294);
   }
   let result1 = !canUseCollectiblesResult;
   if (!canUseCollectiblesResult) {
-    result1 = tmp4(8293).isPremiumCollectiblesPurchase(purchase);
-    const tmp4Result9 = tmp4(8293);
+    result1 = tmp4(8294).isPremiumCollectiblesPurchase(purchase);
+    const tmp4Result9 = tmp4(8294);
   }
   let tmp30 = null == selectedSkuId;
   if (!tmp30) {

@@ -12,13 +12,13 @@ const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const USERS_LIST_PADDING_BETWEEN_SECTIONS = fn(10507).USERS_LIST_PADDING_BETWEEN_SECTIONS;
+const USERS_LIST_PADDING_BETWEEN_SECTIONS = fn(10543).USERS_LIST_PADDING_BETWEEN_SECTIONS;
 const Constants = fn(1071);
 ({ Permissions: closure_11, AnalyticsSections: closure_12, InstantInviteSources: map1 } = Constants);
-let closure_14 = fn(11451).GameOrganizationInviteSources;
+let closure_14 = fn(11488).GameOrganizationInviteSources;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-let closure_17 = { listActionRenderer: "find", listActionHeight: "AnalyticEvents" };
+let closure_17 = { listActionRenderer: "text", listActionHeight: "pos" };
 let closure_18 = [];
 const createStyles = fn(5186);
 let closure_19 = createStyles.createStyles({ wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } });

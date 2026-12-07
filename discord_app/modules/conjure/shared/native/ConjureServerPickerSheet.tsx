@@ -134,7 +134,7 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
     ...memo.map((guild) => {
       const obj = { value: guild.id, label: guild.name, labelLineClamp: 1, icon: null };
       const obj2 = { guild, size: GuildIcon.GuildIconSizes.SMALL_32 };
-      obj.icon = closure_1_6(guilds(6650), obj2);
+      obj.icon = closure_1_6(guilds(6651), obj2);
       return closure_1_6(TableRadioRow.TableRadioRow, obj, guild.id);
     }),
   ];

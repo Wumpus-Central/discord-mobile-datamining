@@ -80,7 +80,7 @@ function PublishSheetBody(project) {
           const obj7 = { text: null, variant: "critical" };
           const intl = project(1113).intl;
           obj7.text = intl.string(tmp4(4338).Fi7boI);
-          tmp4(5898).open("CONJURE_PUBLISH_SHEET_ERROR", obj7);
+          tmp4(5899).open("CONJURE_PUBLISH_SHEET_ERROR", obj7);
           c4 = 0;
           closure_129_4.current = false;
           c5 = 3;
@@ -367,8 +367,8 @@ function PublishDestination(destination) {
   const intl2 = tmp8(1113).intl;
   obj5.children = intl2.string(_modDef4338.XHjO6t);
   const items1 = [
-    tmp10(tmp8(5707).Text, obj5),
-    tmp10(tmp8(5707).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
+    tmp10(tmp8(5708).Text, obj5),
+    tmp10(tmp8(5708).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
   ];
   obj4.children = items1;
   items[1] = React5(View, obj4);

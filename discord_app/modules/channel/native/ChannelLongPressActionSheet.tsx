@@ -461,7 +461,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       obj14.label = intl5.string(tmp5(tmp2[23]).t.OQ9MKu);
       obj14.IconComponent = tmp5(tmp2[32]).LinkIcon;
       obj14.onPress = function onPress() {
-        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10598, dependencyMap.paths), { channelId: channel.id });
+        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10634, dependencyMap.paths), { channelId: channel.id });
       };
       buttons4.push(obj14);
     }
@@ -844,7 +844,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj43.IconComponent = tmp5(tmp2[74]).ChatIcon;
             obj43.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideActionSheet();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10786, dependencyMap.paths), { channel });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10822, dependencyMap.paths), { channel });
               hideLaunchPadDefault();
             };
             buttons20.push(obj43);
@@ -1098,11 +1098,11 @@ function ChannelLongPressActionSheetConnected(channel) {
               str = "danger";
             }
             return closure_1_33(
-              channel(7652).ActionSheetRow,
+              channel(7653).ActionSheetRow,
               {
                 variant: str,
                 label,
-                icon: closure_1_33(channel(7652).ActionSheetRow.Icon, {
+                icon: closure_1_33(channel(7653).ActionSheetRow.Icon, {
                   IconComponent,
                   style: iconStyle,
                   disableColor,
@@ -1240,7 +1240,7 @@ function ChannelLongPressActionSheetConnected(channel) {
   tmp71 = null != remixProject && null != guildId1;
   tmp73 = null != tmp53 && null != guildId1;
 }
-const SafetyWarningTypes = fn(10572).SafetyWarningTypes;
+const SafetyWarningTypes = fn(10608).SafetyWarningTypes;
 const ChannelRecord = fn(5039);
 ({
   isGuildTextChannelType: closure_9,
@@ -1260,7 +1260,7 @@ const Constants = fn(1071);
   Permissions: closure_30,
   ZERO_STRING_GUILD_ID: closure_31,
 } = Constants);
-let closure_32 = fn(10573).ChannelDetailsNavigatorScreens;
+let closure_32 = fn(10609).ChannelDetailsNavigatorScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel/native/ChannelLongPressActionSheet.tsx");

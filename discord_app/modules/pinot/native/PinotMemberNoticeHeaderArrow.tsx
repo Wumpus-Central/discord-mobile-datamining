@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let closure_10 = 10 + fn(11679).PINOT_MEMBER_NOTICE_BORDER_WIDTH / 2;
+let closure_10 = 10 + fn(11716).PINOT_MEMBER_NOTICE_BORDER_WIDTH / 2;
 const createStyles = fn(5186);
 let closure_11 = createStyles.createStyles((height) => {
   const obj = {

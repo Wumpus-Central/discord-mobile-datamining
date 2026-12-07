@@ -66,7 +66,7 @@ function ConjureRemoveFromServerAlert(target) {
             throw error;
           } else {
             const obj6 = { text: closure_128_0, variant: "success" };
-            tmp5(5898).open("CONJURE_APP_REMOVED", obj6);
+            tmp5(5899).open("CONJURE_APP_REMOVED", obj6);
             c3 = 3;
             return { value: "JSON", done: null };
           }
@@ -95,7 +95,7 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result = null;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = closure_6(tmp(12374), obj5);
+    tmp5Result = closure_6(tmp(12418), obj5);
   }
   items = [
     tmp5Result,
@@ -110,7 +110,7 @@ function ConjureRemoveFromServerAlert(target) {
   let tmp5Result2 = null;
   if (null != error) {
     let obj6 = { variant: "body-sm/medium", color: "text-feedback-critical", children: error };
-    tmp5Result2 = closure_6(tmp6(5707).Text, obj6);
+    tmp5Result2 = closure_6(tmp6(5708).Text, obj6);
   }
   items[2] = tmp5Result2;
   obj.extraContent = closure_7(require("Stack/Stack").Stack, { spacing: 12, children: items });
@@ -250,7 +250,7 @@ function ConjureRemoveTestBotAlert(arg0) {
   return closure_6(AlertModal.AlertModal, obj);
 }
 function ConjureDeleteProjectInServerAlert(arg0) {
-  ({ project: require, target, otherTargets } = arg0);
+  ({ project: require, target } = arg0);
   importDefault = undefined;
   dependencyMap = async function _submit() {
     if (c3 === 2) {
@@ -280,11 +280,11 @@ function ConjureDeleteProjectInServerAlert(arg0) {
             closure_128_0 = undefined;
             closure_128_1 = undefined;
             importDefault(null);
-            const obj5 = tmp3(7755);
+            const obj5 = tmp3(7756);
             dependencyMap = 1;
             c3 = 1;
             const obj4 = {
-              value: tmp3(7755)
+              value: tmp3(7756)
                 .deleteProject(id.id)
                 .catch(() => null),
               done: false,
@@ -325,7 +325,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
   const tmp = closure_9();
   [tmp3, c1] = noop.useState(null);
   const tmp2 = _slicedToArray(noop.useState(null), 2);
-  const result = conjureRemoveApp.conjureDeleteProjectItems(target, otherTargets);
+  const result = conjureRemoveApp.conjureDeleteProjectItems(target);
   const result1 = conjureRemoveApp.conjureRemoveAppKeptChannels(target);
   let obj3 = { title: null, content: null, extraContent: null, actions: null };
   let intl = util.intl;
@@ -340,7 +340,7 @@ function ConjureDeleteProjectInServerAlert(arg0) {
     }),
   );
   const obj6 = { variant: "heading-lg/semibold", color: "none", style: tmp.title, children: formatToPlainStringResult };
-  obj3.content = conjureRemoveApp.conjureDeleteProjectBody(target, otherTargets);
+  obj3.content = conjureRemoveApp.conjureDeleteProjectBody(target);
   items = [closure_6(ConjureRemovedItemsDefault, { items: result }), ,];
   let tmp8Result = null;
   if (null != result1) {
@@ -389,21 +389,19 @@ export default function openConjureRemoveAppAlert(action) {
   ({ project, target } = action);
   if ("delete" !== action.action) {
     const obj2 = { target: null };
-    const obj4 = useAlertStore;
+    const obj3 = useAlertStore;
     obj2.target = useConjureRemoveFromServer.conjureRemoveTargetFromProject(project, target);
-    obj4.openAlert("ConjureRemoveApp", timestampProducer(ConjureRemoveFromServerAlert, obj2));
+    obj3.openAlert("ConjureRemoveApp", timestampProducer(ConjureRemoveFromServerAlert, obj2));
   } else {
-    const obj5 = { project, target, otherTargets: null };
-    const obj = useAlertStore;
-    obj5.otherTargets = conjureRemoveApp.readConjureOtherRemoveTargets(project);
-    obj.openAlert("ConjureRemoveApp", timestampProducer(ConjureDeleteProjectInServerAlert, obj5));
+    const obj4 = { project, target };
+    useAlertStore.openAlert("ConjureRemoveApp", timestampProducer(ConjureDeleteProjectInServerAlert, obj4));
   }
 }
 export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  conjureServerApp = conjureServerApp(12372).useConjureServerApp(app.guildId, applicationId);
+  conjureServerApp = conjureServerApp(12416).useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;
   }

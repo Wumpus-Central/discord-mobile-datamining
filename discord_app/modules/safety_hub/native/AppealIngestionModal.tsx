@@ -13,11 +13,10 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(7980);
+const SafetyHubConstants = fn(7981);
 ({ APPEAL_INGESTION_IMPRESSION_PROPERTIES: closure_9, AppealIngestionSections: closure_10 } = SafetyHubConstants);
-const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 const jsxProd = fn(21);
-({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
+({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const createStyles = fn(5186);
 let obj2 = {
   container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
@@ -34,7 +33,7 @@ obj2.separator = { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTL
 obj2.footerContainer = { marginBottom: 16 };
 obj2.footerText = { marginBottom: 16, textAlign: "center" };
 obj2.footerButton = { paddingHorizontal: 16 };
-let closure_15 = createStyles.createStyles(obj2);
+let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionModal.tsx");
 
@@ -63,7 +62,7 @@ export default function AppealIngestionModal(classificationId) {
   let obj = require("useSafetyHubClassifications");
   let obj2 = {
     initialRouteName: constants.SPEED_BUMP,
-    screens: flag(6661)(() => {
+    screens: flag(6662)(() => {
       const isDsaEligible = c0;
       const isCoppa = flag;
       const isDeveloperClassification = flag2;
@@ -71,10 +70,10 @@ export default function AppealIngestionModal(classificationId) {
       const obj2 = {
         headerLeft: NavigatorHeader.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
         headerTitle() {
-          return closure_1_12(isDsaEligible(5707).Text, { variant: "body-md/normal", children: "backgroundColor" });
+          return closure_1_11(isDsaEligible(5708).Text, { variant: "body-md/normal", children: "backgroundColor" });
         },
         render() {
-          return closure_2_12(flag(12425), { isDsaEligible, isCoppa, isDeveloperClassification });
+          return closure_2_11(flag(12469), { isDsaEligible, isCoppa, isDeveloperClassification });
         },
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_SPEED_BUMP,
         impressionProperties,
@@ -89,10 +88,10 @@ export default function AppealIngestionModal(classificationId) {
       };
       obj4.headerLeft = NavigatorHeader.getHeaderBackButton();
       obj4.headerTitle = function headerTitle() {
-        return closure_1_12(isDsaEligible(5707).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(isDsaEligible(5708).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj4.render = function render() {
-        return closure_2_12(flag(12434), { isDsaEligible });
+        return closure_2_11(flag(12478), { isDsaEligible });
       };
       obj4.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_COLLECT_SIGNAL;
       obj4.impressionProperties = impressionProperties;
@@ -106,10 +105,10 @@ export default function AppealIngestionModal(classificationId) {
       };
       obj6.headerLeft = NavigatorHeader.getHeaderBackButton();
       obj6.headerTitle = function headerTitle() {
-        return closure_1_12(isDsaEligible(5707).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(isDsaEligible(5708).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj6.render = function render() {
-        return closure_2_12(flag(12436), { isDsaEligible });
+        return closure_2_11(flag(12480), { isDsaEligible });
       };
       obj6.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_CONFIRM_SUBMISSION;
       obj6.impressionProperties = impressionProperties;
@@ -123,10 +122,10 @@ export default function AppealIngestionModal(classificationId) {
       };
       obj8.headerLeft = NavigatorHeader.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close);
       obj8.headerTitle = function headerTitle() {
-        return closure_1_12(isDsaEligible(5707).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(isDsaEligible(5708).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj8.render = function render() {
-        return closure_1_12(isCoppa(12438), {});
+        return closure_1_11(isCoppa(12482), {});
       };
       obj8.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_REQUEST_SENT;
       obj8.impressionProperties = impressionProperties;
@@ -140,10 +139,10 @@ export default function AppealIngestionModal(classificationId) {
       };
       obj10.headerLeft = NavigatorHeader.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close);
       obj10.headerTitle = function headerTitle() {
-        return closure_1_12(isDsaEligible(5707).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(isDsaEligible(5708).Text, { variant: "body-md/normal", children: "backgroundColor" });
       };
       obj10.render = function render() {
-        return closure_1_12(isCoppa(12440), {});
+        return closure_1_11(isCoppa(12484), {});
       };
       obj10.impressionName = discord_common_AnalyticsUtils.ImpressionNames.APPEAL_INGESTION_THANKS;
       obj10.impressionProperties = impressionProperties;
@@ -155,11 +154,11 @@ export default function AppealIngestionModal(classificationId) {
   };
   const intl = tmp(1113).intl;
   obj2.headerBackTitle = intl.string(require("util").t["13/7kX"]);
-  return closure_12(require("Navigator").Navigator, obj2);
+  return closure_11(require("Navigator").Navigator, obj2);
 }
 export function AppealIngestionModalHeader(arg0) {
   ({ headerText, subHeaderText } = arg0);
-  const tmp = closure_15();
+  const tmp = closure_14();
   const obj = { style: tmp.headerContainer, children: null };
   let tmp4 = null != headerText;
   if (tmp4) {
@@ -173,7 +172,7 @@ export function AppealIngestionModalHeader(arg0) {
       accessibilityRole: "header",
       children: headerText,
     };
-    tmp4 = application_id(Text_Text.Text, obj2);
+    tmp4 = closure_1_11(Text_Text.Text, obj2);
   }
   items = [tmp4];
   let tmp8 = null;
@@ -181,12 +180,12 @@ export function AppealIngestionModalHeader(arg0) {
     tmp8 = null;
     if (subHeaderText.length > 0) {
       const obj3 = { style: tmp.subheader, variant: "body-md/medium", color: "text-default", children: subHeaderText };
-      tmp8 = application_id(Text_Text.Text, obj3);
+      tmp8 = closure_1_11(Text_Text.Text, obj3);
     }
   }
   items[1] = tmp8;
   obj.children = items;
-  return state(View, obj);
+  return application_id(View, obj);
 }
 export function AppealIngestionModalScreen(children) {
   let safetyHubAppealSignal;
@@ -195,30 +194,26 @@ export function AppealIngestionModalScreen(children) {
   let first;
   noop = undefined;
   let onPress;
-  let footerText = closure_15();
+  let footerText = closure_14();
   let stringResult = navigation;
   items = [SafetyHubStore];
-  const stateFromStores = safetyHubAppealSignal(navigation[11]).useStateFromStores(items, () =>
+  const stateFromStores = safetyHubAppealSignal(navigation[10]).useStateFromStores(items, () =>
     SafetyHubStore.getIsSubmitting(),
   );
-  let obj = safetyHubAppealSignal(navigation[11]);
-  safetyHubAppealSignal = safetyHubAppealSignal(navigation[12]).useSafetyHubAppealSignal();
-  let obj2 = safetyHubAppealSignal(navigation[12]);
+  let obj = safetyHubAppealSignal(navigation[10]);
+  safetyHubAppealSignal = safetyHubAppealSignal(navigation[11]).useSafetyHubAppealSignal();
+  let obj2 = safetyHubAppealSignal(navigation[11]);
   const items1 = [SafetyHubStore];
-  const stateFromStores1 = safetyHubAppealSignal(navigation[11]).useStateFromStores(items1, () =>
+  const stateFromStores1 = safetyHubAppealSignal(navigation[10]).useStateFromStores(items1, () =>
     SafetyHubStore.getFreeTextAppealReason(),
   );
-  const obj3 = safetyHubAppealSignal(navigation[11]);
+  const obj3 = safetyHubAppealSignal(navigation[10]);
   const items2 = [SafetyHubStore];
-  const stateFromStores2 = safetyHubAppealSignal(navigation[11]).useStateFromStores(items2, () =>
+  const stateFromStores2 = safetyHubAppealSignal(navigation[10]).useStateFromStores(items2, () =>
     SafetyHubStore.getAppealClassificationId(),
   );
-  let obj4 = safetyHubAppealSignal(navigation[11]);
-  let tmp7 = stateFromStores2;
-  if (stateFromStores2 == null) {
-    tmp7 = EMPTY_STRING_SNOWFLAKE_ID;
-  }
-  const safetyHubClassification = safetyHubAppealSignal(navigation[12]).useSafetyHubClassification(tmp7);
+  let obj4 = safetyHubAppealSignal(navigation[10]);
+  const safetyHubClassification = safetyHubAppealSignal(navigation[11]).useSafetyHubClassification(stateFromStores2);
   const classification = safetyHubClassification.classification;
   let flag;
   if (classification != null) {
@@ -232,15 +227,15 @@ export function AppealIngestionModalScreen(children) {
   if (classification2 != null) {
     prop = classification2.appeal_ingestion_type;
   }
-  let obj5 = safetyHubAppealSignal(navigation[12]);
-  navigation = safetyHubAppealSignal(stringResult[13]).useNavigation();
-  const tmp11 = (null == prop || prop === safetyHubAppealSignal(stringResult[14]).AppealIngestionType.IN_APP) && !flag;
+  let obj5 = safetyHubAppealSignal(navigation[11]);
+  navigation = safetyHubAppealSignal(stringResult[12]).useNavigation();
+  const tmp10 = (null == prop || prop === safetyHubAppealSignal(stringResult[13]).AppealIngestionType.IN_APP) && !flag;
   let obj12 = "";
-  const tmpResult = safetyHubAppealSignal(stringResult[13]);
+  const tmpResult = safetyHubAppealSignal(stringResult[12]);
   [intl, c4] = first(noop.useState(""), 2);
-  const tmp13 = first(noop.useState(""), 2);
-  first = tmp13[0];
-  noop = tmp13[1];
+  const tmp12 = first(noop.useState(""), 2);
+  first = tmp12[0];
+  noop = tmp12[1];
   const items3 = [navigation];
   const effect = noop.useEffect(() => {
     closure_0 = navigation.addListener("state", () => {
@@ -297,7 +292,7 @@ export function AppealIngestionModalScreen(children) {
                 v2 = 2;
                 c5 = 1;
                 const obj6 = {
-                  value: tmp27(12410).requestReview(tmp35, safetyHubAppealSignal, stateFromStores1),
+                  value: tmp27(12454).requestReview(tmp35, safetyHubAppealSignal, stateFromStores1),
                   done: false,
                 };
                 return obj6;
@@ -312,8 +307,8 @@ export function AppealIngestionModalScreen(children) {
               if (body != null) {
                 code = body.code;
               }
-              closure_129_4(safetyHubAppealSignal(7979).getRequestReviewErrorFromCode(code));
-              const obj2 = safetyHubAppealSignal(7979);
+              closure_129_4(safetyHubAppealSignal(7980).getRequestReviewErrorFromCode(code));
+              const obj2 = safetyHubAppealSignal(7980);
             } else if (arg0 === 1) {
               c5 = 3;
               throw value;
@@ -342,56 +337,56 @@ export function AppealIngestionModalScreen(children) {
   let obj6 = { style: footerText.container, children: null };
   const items6 = [children.children];
   const obj7 = { style: footerText.footerContainer, children: null };
-  const items7 = [closure_12(onPress, { style: footerText.separator })];
-  if (!tmp11) {
-    items7[1] = tmp11;
+  const items7 = [closure_11(onPress, { style: footerText.separator })];
+  if (!tmp10) {
+    items7[1] = tmp10;
     obj7.children = items7;
-    items6[1] = closure_13(tmp18, obj7);
+    items6[1] = closure_12(tmp17, obj7);
     obj6.children = items6;
-    return closure_13(tmp18, obj6);
+    return closure_12(tmp17, obj6);
   } else {
     const obj9 = { bottom: true, style: footerText.footerButton, children: null };
     if (first === constants.CONFIRM_SUBMISSION) {
       const obj10 = { variant: "body-xs/medium", color: "text-default", style: footerText.footerText, children: null };
-      const intl4 = tmp(stringResult[19]).intl;
-      obj10.children = intl4.string(tmp(stringResult[19]).t["d6qgY/"]);
-      const items8 = [closure_12(tmp(stringResult[10]).Text, obj10), ,];
-      let tmp19Result = `` !== intl;
-      if (tmp19Result) {
+      const intl4 = tmp(stringResult[18]).intl;
+      obj10.children = intl4.string(tmp(stringResult[18]).t["d6qgY/"]);
+      const items8 = [closure_11(tmp(stringResult[9]).Text, obj10), ,];
+      let tmp18Result = `` !== intl;
+      if (tmp18Result) {
         const obj11 = { variant: "body-xs/medium", color: "text-feedback-critical", style: null, children: null };
         footerText = footerText.footerText;
         obj11.style = footerText;
         obj11.children = intl;
-        tmp19Result = closure_12(tmp(stringResult[10]).Text, obj11);
+        tmp18Result = closure_11(tmp(stringResult[9]).Text, obj11);
       }
       obj12 = { children: null };
-      items8[1] = tmp19Result;
+      items8[1] = tmp18Result;
       const obj13 = { onPress: string, text: null, variant: "destructive", loading: null, disabled: null };
-      intl = tmp(stringResult[19]).intl;
+      intl = tmp(stringResult[18]).intl;
       string = intl.string;
-      stringResult = string(tmp(stringResult[19]).t.geKm7t);
+      stringResult = string(tmp(stringResult[18]).t.geKm7t);
       obj13.text = stringResult;
       obj13.loading = stateFromStores;
       obj13.disabled = stateFromStores;
-      items8[2] = closure_12(tmp(stringResult[20]).Button, obj13);
+      items8[2] = closure_11(tmp(stringResult[19]).Button, obj13);
       obj12.children = items8;
-      let tmp19Result2 = closure_13(closure_14, obj12);
+      let tmp18Result2 = closure_12(closure_13, obj12);
     } else {
       const obj14 = { onPress, text: null };
       if (first !== constants.REQUEST_SENT) {
         if (first !== constants.THANKS) {
-          const intl2 = tmp(stringResult[19]).intl;
-          let stringResult1 = intl2.string(tmp(stringResult[19]).t.XiOHRX);
+          const intl2 = tmp(stringResult[18]).intl;
+          let stringResult1 = intl2.string(tmp(stringResult[18]).t.XiOHRX);
         }
         obj14.text = stringResult1;
-        tmp19Result2 = closure_12(tmp26, obj14);
+        tmp18Result2 = closure_11(tmp25, obj14);
       }
-      const intl3 = tmp(stringResult[19]).intl;
-      stringResult1 = intl3.string(tmp(stringResult[19]).t.i4jeWR);
+      const intl3 = tmp(stringResult[18]).intl;
+      stringResult1 = intl3.string(tmp(stringResult[18]).t.i4jeWR);
     }
-    obj9.children = tmp19Result2;
-    closure_12(tmp(stringResult[18]).SafeAreaPaddingView, obj9);
+    obj9.children = tmp18Result2;
+    closure_11(tmp(stringResult[17]).SafeAreaPaddingView, obj9);
   }
   const obj8 = { style: footerText.separator };
-  const tmp12 = first(noop.useState(""), 2);
+  const tmp11 = first(noop.useState(""), 2);
 }

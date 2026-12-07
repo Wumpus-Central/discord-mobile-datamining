@@ -10,7 +10,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import AgeVerificationStore from "../AgeVerificationStore.tsx";
 
 require = fn;
-const AgeVerificationConstants = fn(5842);
+const AgeVerificationConstants = fn(5843);
 ({ VERIFICATION_METHOD_TITLE_MAP: metroImportDefault, VerificationMethod: closure_8 } = AgeVerificationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_assurance/hooks/useAgeVerificationMethods.tsx");
@@ -110,11 +110,11 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      const obj5 = id(5843);
+                      const obj5 = id(5844);
                       const result = obj5.trackAgeVerificationModalClicked(
                         id,
-                        id(5843).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY,
-                        id(5843).AgeVerificationModalCta.METHOD_SELECT,
+                        id(5844).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY,
+                        id(5844).AgeVerificationModalCta.METHOD_SELECT,
                         id,
                       );
                       v1 = 1;

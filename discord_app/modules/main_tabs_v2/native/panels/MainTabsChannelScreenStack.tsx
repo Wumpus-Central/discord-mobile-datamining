@@ -5,7 +5,7 @@ import _mod1711 from "../../../../../_runtime/metro/01711__.js";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import useChatLayout from "../../../chat/native/useChatLayout.tsx";
 import useBaseAppContainerDimensionsDefault from "../../../screen/native/useBaseAppContainerDimensions.tsx";
-import Suspender from "../../../../../_runtime/05658_Suspender.js";
+import Suspender from "../../../../../_runtime/05659_Suspender.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext.tsx";
 import ChatViewWidthContextDefault from "../../../chat/native/ChatViewWidthContext.tsx";
@@ -232,8 +232,8 @@ function getKey(index) {
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(18785).setVisibleChannelScreen;
-const ONYX_BORDER_WIDTH = fn(9013).ONYX_BORDER_WIDTH;
+const setVisibleChannelScreen = fn(18830).setVisibleChannelScreen;
+const ONYX_BORDER_WIDTH = fn(9014).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);
 const ThemeTypes = fn(1082).ThemeTypes;

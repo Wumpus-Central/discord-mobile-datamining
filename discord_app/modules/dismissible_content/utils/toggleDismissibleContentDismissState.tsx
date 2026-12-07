@@ -10,7 +10,7 @@ const UserSettingsProtoActionCreators = obj(5016);
 const DismissibleContentUtils = obj(5020);
 const DismissibleContentTypes = obj(5026);
 const VersionedDismissibleContentUtils = obj(5033);
-const DismissibleContentFrameworkActionCreators = obj(10706);
+const DismissibleContentFrameworkActionCreators = obj(10742);
 _mod19.useCallback;
 let result = size.fileFinishedImporting("modules/dismissible_content/utils/toggleDismissibleContentDismissState.tsx");
 

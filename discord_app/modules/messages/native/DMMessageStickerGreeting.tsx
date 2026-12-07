@@ -12,8 +12,8 @@ import UserStore from "../../../stores/UserStore.tsx";
 const require = globalThis.__r;
 
 const _modDef1658 = tmp5(1658);
-const LinearGradientDefault = tmp5(5734);
-const StickerDefault = tmp5(10872);
+const LinearGradientDefault = tmp5(5735);
+const StickerDefault = tmp5(10908);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
@@ -86,8 +86,8 @@ export default function DMMessageStickerGreeting(channel) {
   }
   const intl2 = Text(1113).intl;
   const formatToPlainStringResult = intl2.formatToPlainString(Text(1113).t.m0zYbV, { username: name });
-  const showConvoStarterInDM = Text(13105).useShowConvoStarterInDM(channel);
-  const TextResult = Text(13105);
+  const showConvoStarterInDM = Text(13148).useShowConvoStarterInDM(channel);
+  const TextResult = Text(13148);
   const items2 = [c7];
   const items3 = [showConvoStarterInDM];
   const stateFromStores2 = Text(504).useStateFromStores(
@@ -151,8 +151,8 @@ export default function DMMessageStickerGreeting(channel) {
                 if (closure_1_1 !== text) {
                   dependencyMap(text);
                 }
-                closure_1(5898).open("HANDLE_WAVE_PRESS_TOAST", { text, variant: "critical" });
-                const obj = closure_1(5898);
+                closure_1(5899).open("HANDLE_WAVE_PRESS_TOAST", { text, variant: "critical" });
+                const obj = closure_1(5899);
                 const obj2 = { text, variant: "critical" };
               }
               closure_128_0 = showErrorToast;
@@ -229,7 +229,7 @@ export default function DMMessageStickerGreeting(channel) {
     72,
     180,
     Text(1658).withDelay,
-    Text(5733).withTiming,
+    Text(5734).withTiming,
     Text(1188).STANDARD_EASING,
   ];
   _require = undefined;
@@ -286,11 +286,11 @@ export default function DMMessageStickerGreeting(channel) {
   if (BACKGROUND_BASE_LOWER == null) {
     BACKGROUND_BASE_LOWER = nativeDefault.colors.BACKGROUND_BASE_LOWER;
   }
-  const token = Text(5698).useToken(BACKGROUND_BASE_LOWER);
-  const TextResult4 = Text(5698);
+  const token = Text(5699).useToken(BACKGROUND_BASE_LOWER);
+  const TextResult4 = Text(5699);
   const items10 = [Text(5183).hexWithOpacity(token, 0), token];
   const TextResult5 = Text(5183);
-  const shouldAnimateSticker = Text(11090).useShouldAnimateSticker(false);
+  const shouldAnimateSticker = Text(11127).useShouldAnimateSticker(false);
   if (!showConvoStarterInDM) {
     return null;
   } else {
@@ -316,7 +316,7 @@ export default function DMMessageStickerGreeting(channel) {
         tmp33Result = closure_10(tmp5, obj9);
       }
       callback = [tmp33Result];
-      Text = Text(5707).Text;
+      Text = Text(5708).Text;
       const obj10 = { style: null, variant: "body-md/semibold", children: null };
       toastContent = toastContent.toastContent;
       obj10.style = toastContent;
@@ -324,7 +324,7 @@ export default function DMMessageStickerGreeting(channel) {
       tmp = closure_10(Text, obj10);
       callback[1] = tmp;
       obj8.children = callback;
-      let tmp32Result = closure_11(Text(6808).PressableOpacity, obj8);
+      let tmp32Result = closure_11(Text(6809).PressableOpacity, obj8);
     } else {
       let tmp33Result2 = null;
       if (null != stateFromStores2) {
@@ -336,7 +336,7 @@ export default function DMMessageStickerGreeting(channel) {
       const obj13 = { children: null };
       const items12 = [tmp33Result2];
       const obj14 = { text: formatToPlainStringResult, onPress: callback, shrink: true };
-      items12[1] = closure_10(Text(5721).Button, obj14);
+      items12[1] = closure_10(Text(5722).Button, obj14);
       obj13.children = items12;
       tmp32Result = closure_11(closure_12, obj13);
     }
@@ -346,5 +346,5 @@ export default function DMMessageStickerGreeting(channel) {
     obj5.children = items11;
     closure_11(_modDef1658.View, obj5);
   }
-  const TextResult6 = Text(11090);
+  const TextResult6 = Text(11127);
 }

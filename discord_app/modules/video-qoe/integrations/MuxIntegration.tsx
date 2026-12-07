@@ -60,7 +60,7 @@ prototype["mapDiscordToMuxMetadata"] = function mapDiscordToMuxMetadata(config, 
   return obj;
 };
 prototype["getAppVersion"] = function getAppVersion() {
-  return "35820700000000";
+  return "35920100000000";
 };
 prototype["getBuildChannel"] = function getBuildChannel() {
   try {

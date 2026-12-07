@@ -75,7 +75,7 @@ export default function CheckpointTestingActionSheet(mode) {
         ActionSheetActionCreatorsDefault.hideActionSheet();
         label.action();
       };
-      return closure_4(label(6799).TableRow, obj, label.id);
+      return closure_4(label(6800).TableRow, obj, label.id);
     }),
   });
   obj2.children = items;

@@ -49,7 +49,7 @@ export default function AppInteractionInfoActionSheet(message) {
   if (interactionMetadata != null) {
     tmp3 =
       interactionMetadata.authorizing_integration_owners[
-        message(undefined, 7831).ApplicationIntegrationType.USER_INSTALL
+        message(undefined, 7832).ApplicationIntegrationType.USER_INSTALL
       ];
   }
   dependencyMap = tmp3;
@@ -58,7 +58,7 @@ export default function AppInteractionInfoActionSheet(message) {
   if (interactionMetadata2 != null) {
     tmp6 =
       interactionMetadata2.authorizing_integration_owners[
-        message(undefined, 7831).ApplicationIntegrationType.GUILD_INSTALL
+        message(undefined, 7832).ApplicationIntegrationType.GUILD_INSTALL
       ];
   }
   noop = tmp6;
@@ -101,14 +101,14 @@ export default function AppInteractionInfoActionSheet(message) {
   }
   if (null != stateFromStores1) {
     const obj5 = { icon: null, label: null, subLabel: null };
-    const obj6 = { guild: stateFromStores1, size: tmp10(6650).GuildIconSizes.SMALL_32 };
-    obj5.icon = closure_7(onBack(6650), obj6);
+    const obj6 = { guild: stateFromStores1, size: tmp10(6651).GuildIconSizes.SMALL_32 };
+    obj5.icon = closure_7(onBack(6651), obj6);
     obj5.label = stateFromStores1.name;
     let intl2 = tmp10(1113).intl;
     const obj7 = { application: message.author.username };
     obj5.subLabel = intl2.formatToPlainString(tmp10(1113).t.ShLXXB, obj7);
-    let tmp25 = closure_7(tmp10(6799).TableRow, obj5);
-    const tmp28 = onBack(6650);
+    let tmp25 = closure_7(tmp10(6800).TableRow, obj5);
+    const tmp28 = onBack(6651);
   } else {
     tmp25 = null;
     if (null != stateFromStores) {
@@ -122,7 +122,7 @@ export default function AppInteractionInfoActionSheet(message) {
       obj8.onPress = function onPress() {
         return showUserProfileActionSheetDefault({ userId: stateFromStores.id, channelId: message.channel_id });
       };
-      tmp25 = closure_7(tmp10(6799).TableRow, obj8);
+      tmp25 = closure_7(tmp10(6800).TableRow, obj8);
     }
   }
   const obj11 = { header: memo, bodyStyles: tmp.body, children: null };
@@ -138,9 +138,9 @@ export default function AppInteractionInfoActionSheet(message) {
     obj12.onPress = function onPress() {
       return showUserProfileActionSheetDefault({ userId: id.id, channelId: message.channel_id });
     };
-    tmp29Result = closure_7(tmp10(6799).TableRow, obj12);
+    tmp29Result = closure_7(tmp10(6800).TableRow, obj12);
   }
   items5[1] = tmp29Result;
-  obj11.children = closure_8(message(6890).TableRowGroup, { hasIcons: true, children: items5 });
-  return closure_7(message(7595).BottomSheet, obj11);
+  obj11.children = closure_8(message(6891).TableRowGroup, { hasIcons: true, children: items5 });
+  return closure_7(message(7596).BottomSheet, obj11);
 }

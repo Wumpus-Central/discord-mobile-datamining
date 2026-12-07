@@ -4,16 +4,16 @@ import util from "../../../../intl/index.native.tsx";
 import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
 import AccessibilityAnnouncer2 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import Text_Text from "../../Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05735_LinearGradient.js";
 import useInitialValueDefault from "../../../../hooks/useInitialValue.tsx";
-import _modDef6867 from "../../../../../_runtime/metro/06867__.js";
+import _modDef6868 from "../../../../../_runtime/metro/06868__.js";
 import useBottomSheetKeyboardHandlingDefault from "../../Sheet/native/useBottomSheetKeyboardHandling.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
 
-const TextInput_TextInputDefault = tmp18(9163);
+const TextInput_TextInputDefault = tmp18(9164);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, StyleSheet: metroImportDefault } = get_ActivityIndicator);
@@ -313,12 +313,12 @@ export default noop.memo(function TagListInput(accessibilityHint) {
     }
   }, items3);
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp2(6938).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp2(6939).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = onChangeText;
   }
   if (inActionSheet) {
-    let BottomSheetTextInput = tmp2(9162).BottomSheetTextInput;
+    let BottomSheetTextInput = tmp2(9163).BottomSheetTextInput;
   } else {
     BottomSheetTextInput = TextInput_TextInputDefault;
   }
@@ -400,7 +400,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
       obj2.children = items2;
       obj.maskElement = React6(hasOwnProperty, obj2);
       obj.children = children;
-      tmp = React5(_modDef6867, obj);
+      tmp = React5(_modDef6868, obj);
     }
     return tmp;
   }, items7);
@@ -638,7 +638,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
   const obj13 = { size: "sm", disabled, isFocused, children: null };
   if (null == icon) {
     const obj14 = { style: tmp.iconLeft, size: "xs", color: "interactive-text-default" };
-    icon = tmp46(tmp2(7364).MagnifyingGlassIcon, obj14);
+    icon = tmp46(tmp2(7365).MagnifyingGlassIcon, obj14);
   }
   const items14 = [icon, obj6.wrap(c8(BottomSheetScrollView, obj7))];
   if (null == footer) {

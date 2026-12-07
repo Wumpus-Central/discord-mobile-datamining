@@ -60,8 +60,8 @@ export default function ConjureProjectServer(projectId) {
         obj6.onPress = function onPress() {
           return openConjureUnpublishUserAppAlertDefault(stateFromStores);
         };
-        obj4.children = jsx(tmp(6799).TableRow, { label: null, variant: "danger", onPress: null });
-        tmp9Result = jsx(tmp(6890).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
+        obj4.children = jsx(tmp(6800).TableRow, { label: null, variant: "danger", onPress: null });
+        tmp9Result = jsx(tmp(6891).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
       }
     }
   }

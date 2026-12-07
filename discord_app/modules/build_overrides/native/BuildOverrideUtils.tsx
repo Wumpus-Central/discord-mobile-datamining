@@ -1,7 +1,7 @@
 // discord_app/modules/build_overrides/native/BuildOverrideUtils.tsx
 import BuildOverrideUtils from "../BuildOverrideUtils.tsx";
-import ApplyBuildOverrideUtils from "../ApplyBuildOverrideUtils.tsx";
 import BundleUpdaterDefault from "../../../lib/native/BundleUpdater.tsx";
+import ApplyBuildOverrideUtils from "../ApplyBuildOverrideUtils.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import BuildOverrideStore from "../BuildOverrideStore.tsx";
 

@@ -13,12 +13,11 @@ ConjureModelSettingsStore.prototype["getModelSettings"] = function getModelSetti
   return value;
 };
 const conjureModelSettingsStore = new ConjureModelSettingsStore(DispatcherDefault, {
-  CONJURE_MODEL_SETTINGS_SET: function handleModelSettingsSet(settings) {
-    const result = map.set(settings.projectId, {
-      settings: settings.settings,
-      tierSettings: settings.tierSettings,
-      tiers: settings.tiers,
-      choices: settings.choices,
+  CONJURE_MODEL_SETTINGS_SET: function handleModelSettingsSet(tierSettings) {
+    const result = map.set(tierSettings.projectId, {
+      tierSettings: tierSettings.tierSettings,
+      tiers: tierSettings.tiers,
+      choices: tierSettings.choices,
     });
   },
 });

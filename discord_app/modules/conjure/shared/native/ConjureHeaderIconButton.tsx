@@ -104,6 +104,6 @@ export default function ConjureHeaderIconButton(ref) {
     tmp3Result = closure_5(View, obj5);
   }
   obj.children = tmp3Result;
-  return closure_5(badgeSize(6808).PressableOpacity, obj);
+  return closure_5(badgeSize(6809).PressableOpacity, obj);
 }
 export const CONJURE_HEADER_BADGE_SIZE = 8;

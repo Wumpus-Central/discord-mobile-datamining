@@ -96,10 +96,10 @@ function stopGuest(streamKey) {
   }
   return flag;
 }
-let closure_7 = fn(15399).isPassTheControllerBlocked;
+let closure_7 = fn(15443).isPassTheControllerBlocked;
 const Constants = fn(1071);
 ({ ApplicationStreamDeleteReasons: closure_8, RTCConnectionStates: closure_9, VoiceFlags: closure_10 } = Constants);
-const StreamTypes = fn(5764).StreamTypes;
+const StreamTypes = fn(5765).StreamTypes;
 const constants4 = fn(5398).VideoEncoderLatencyProfile;
 let c13 = null;
 let c14 = null;
@@ -203,7 +203,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                 const rTCConnection = RTCConnectionStore.getRTCConnection();
                 tmp50 = null;
                 if (null != rTCConnection) {
-                  const inputConnection = new inputConnection1(15400).InputConnection(
+                  const inputConnection = new inputConnection1(15444).InputConnection(
                     rTCConnection,
                     AuthenticationStore.getId(),
                   );
@@ -211,6 +211,8 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                   function h() {
                     if (c13 === inputConnection1) {
                       if (null != c15) {
+                        const inputHost = c15.inputHost;
+                        inputHost.markConnectionLost();
                         obj2 = {
                           type: "PASS_THE_CONTROLLER_UPDATE",
                           streamKey: c15.streamKey,
@@ -221,6 +223,8 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                         DispatcherDefault.dispatch(obj2);
                       }
                       if (null != obj2) {
+                        const inputGuest = obj2.inputGuest;
+                        inputGuest.markConnectionLost();
                         const obj4 = {
                           type: "PASS_THE_CONTROLLER_UPDATE",
                           streamKey: obj2.streamKey,
@@ -232,7 +236,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                       }
                     }
                   }
-                  inputConnection.on(inputConnection1(15407).InputEvent.Disconnect, h);
+                  inputConnection.on(inputConnection1(15451).InputEvent.Disconnect, h);
                   inputConnection.connect();
                   inputConnection1 = inputConnection;
                   tmp50 = inputConnection;
@@ -241,8 +245,8 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
               let flag6 = null != tmp50;
               if (flag6) {
                 if (obj != null) {
-                  const inputHost = obj.inputHost;
-                  inputHost.shutdown();
+                  let inputHost = obj.inputHost;
+                  inputHost.shutdown("replaced_host_stream");
                 }
                 c17 = null;
                 const rTCConnection1 = StreamRTCConnectionStore.getRTCConnection(streamKey);
@@ -250,15 +254,15 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                   const result = rTCConnection1.setVideoEncoderLatencyProfile(constants4.ULTRA_LOW);
                 }
                 obj = { streamKey, inputHost: null };
-                const tmp56 = InputHostDefault;
-                let guildId = inputConnection1(5768).decodeStreamKey(streamKey).guildId;
-                if (guildId == null) {
-                  guildId = null;
-                }
-                const tmp562 = new tmp56(tmp50, streamPid, guildId, handleControllerGrab, handleControllerDrop);
-                obj.inputHost = tmp562;
+                const tmp63 = new InputHostDefault(
+                  tmp50,
+                  streamPid,
+                  streamKey,
+                  handleControllerGrab,
+                  handleControllerDrop,
+                );
+                obj.inputHost = tmp63;
                 flag6 = true;
-                const obj8 = inputConnection1(5768);
               }
               flag5 = flag6;
             }
@@ -281,13 +285,15 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
             const rTCConnection2 = RTCConnectionStore.getRTCConnection();
             tmp15 = null;
             if (null != rTCConnection2) {
-              inputConnection1 = new inputConnection1(15400).InputConnection(
+              inputConnection1 = new inputConnection1(15444).InputConnection(
                 rTCConnection2,
                 AuthenticationStore.getId(),
               );
               h = function h() {
                 if (c13 === inputConnection1) {
                   if (null != c15) {
+                    const inputHost = c15.inputHost;
+                    inputHost.markConnectionLost();
                     obj2 = {
                       type: "PASS_THE_CONTROLLER_UPDATE",
                       streamKey: c15.streamKey,
@@ -298,6 +304,8 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                     DispatcherDefault.dispatch(obj2);
                   }
                   if (null != obj2) {
+                    const inputGuest = obj2.inputGuest;
+                    inputGuest.markConnectionLost();
                     const obj4 = {
                       type: "PASS_THE_CONTROLLER_UPDATE",
                       streamKey: obj2.streamKey,
@@ -309,7 +317,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
                   }
                 }
               };
-              inputConnection1.on(inputConnection1(15407).InputEvent.Disconnect, h);
+              inputConnection1.on(inputConnection1(15451).InputEvent.Disconnect, h);
               inputConnection1.connect();
               tmp15 = inputConnection1;
             }
@@ -321,7 +329,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
               if (rTCConnection3 != null) {
                 rTCConnection3.setAvSyncEnabled(obj2.inputGuest.host, true);
               }
-              const inputGuest = obj2.inputGuest;
+              let inputGuest = obj2.inputGuest;
               inputGuest.shutdown();
               obj2 = null;
             }
@@ -442,7 +450,7 @@ const passTheControllerStore = new PassTheControllerStore(DispatcherDefault, {
       }
       if (tmp6) {
         const inputHost = _null2.inputHost;
-        inputHost.takeBackController();
+        inputHost.takeBackController("guest_disconnected");
       }
       if (null != guildId) {
         let CALL = StreamTypes.GUILD;

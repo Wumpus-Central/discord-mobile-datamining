@@ -20,8 +20,8 @@ let closure_9 = createStyles.createStyles({
 });
 let closure_10 = noop.memo(function RecommendationBannerEmbedded(applicationId) {
   let heroMediaDimensions;
-  let obj = heroMediaDimensions(12081);
-  heroMediaDimensions = heroMediaDimensions(12926).useHeroMediaDimensions({
+  let obj = heroMediaDimensions(12118);
+  heroMediaDimensions = heroMediaDimensions(12969).useHeroMediaDimensions({
     width: obj.useRequiredAppLauncherContext().width,
   });
   const tmp4 = useEmbeddedActivityBackgroundDefault({

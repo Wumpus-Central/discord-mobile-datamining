@@ -1,6 +1,7 @@
 // discord_app/modules/explicit_media_redaction/ExplicitMediaManagerUtils.tsx
-import size from "../../../_runtime/metro/00002__.js";
+import ThreadMembersStore from "../threads/ThreadMembersStore.tsx";
 
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaManagerUtils.tsx");
 
 export function hasAttachmentsEmbedsComponentsOrSnapshots(message) {
@@ -59,5 +60,24 @@ export function hasAttachmentsEmbedsComponentsOrSnapshots(message) {
       tmp = tmp4;
     }
     return tmp;
+  }
+}
+export function shouldJitterMessageScan(channel) {
+  if (null == channel) {
+    return true;
+  } else if (null == channel.getGuildId()) {
+    return false;
+  } else if (channel.isThread()) {
+    let memberCount = ThreadMembersStore.getMemberCount(channel.id);
+    if (memberCount == null) {
+      memberCount = channel.memberCount;
+    }
+    let tmp2 = null == memberCount;
+    if (!tmp2) {
+      tmp2 = memberCount >= 50;
+    }
+    return tmp2;
+  } else {
+    return true;
   }
 }

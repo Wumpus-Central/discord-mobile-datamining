@@ -25,13 +25,13 @@ export default function OrbCheckoutMenu() {
           closure_1_1(closure_1_2[7]).open("ORB_CHECKOUT_SUCCESS", { text: "Successfully redeemed item with Orbs" });
         },
       };
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14707, dependencyMap.paths), obj2);
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14751, dependencyMap.paths), obj2);
     }
   }, items);
   let obj = { children: null };
   const items1 = [
-    closure_5(value(5707).Text, { style: tmp.title, variant: "body-md/semibold", children: "Redeem SKU for Orbs" }),
-    closure_5(value(6912).TextInput, {
+    closure_5(value(5708).Text, { style: tmp.title, variant: "body-md/semibold", children: "Redeem SKU for Orbs" }),
+    closure_5(value(6913).TextInput, {
       containerStyle: tmp.textInput,
       label: "SKU ID",
       value,
@@ -40,12 +40,12 @@ export default function OrbCheckoutMenu() {
       },
       clearable: true,
     }),
-    closure_5(value(5707).Text, {
+    closure_5(value(5708).Text, {
       style: tmp.title,
       variant: "body-md/semibold",
       children: "Checkout will open with the orb price of the product, if it exists",
     }),
-    closure_5(value(5721).Button, {
+    closure_5(value(5722).Button, {
       text: "Open Orbs Checkout",
       variant: "primary",
       onPress: callback,
@@ -53,5 +53,5 @@ export default function OrbCheckoutMenu() {
     }),
   ];
   obj.children = items1;
-  return closure_6(value(6801).Card, obj);
+  return closure_6(value(6802).Card, obj);
 }

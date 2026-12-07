@@ -55,21 +55,21 @@ export default noop.memo(function StickerPicker(channel) {
   noop = undefined;
   ({ bottomSheetRef, bottomSheetIndex, paddingTop, stickerFormats, inPortalKeyboard } = channel);
   let tmp = closure_17();
-  const fetchStickerPacks = channel(11090).useFetchStickerPacks();
-  let obj = channel(11090);
-  const stickerCategories = channel(11093).useStickerCategories(channel);
-  let obj2 = channel(11093);
+  const fetchStickerPacks = channel(11127).useFetchStickerPacks();
+  let obj = channel(11127);
+  const stickerCategories = channel(11130).useStickerCategories(channel);
+  let obj2 = channel(11130);
   items = [StickersStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => StickersStore.hasLoadedStickerPacks);
   const tmp6 = analyticsLocations(noop.useState(0), 2);
   dependencyMap = tmp7;
   let obj3 = channel(504);
-  analyticsLocations = onPressSticker(7609)(onPressSticker(7636).STICKER_PICKER).analyticsLocations;
-  const tmp9 = onPressSticker(7609);
+  analyticsLocations = onPressSticker(7610)(onPressSticker(7637).STICKER_PICKER).analyticsLocations;
+  const tmp9 = onPressSticker(7610);
   [tmp11, c4] = analyticsLocations(noop.useState(null), 2);
   const tmp10 = analyticsLocations(noop.useState(null), 2);
   let items1 = [channel];
-  ({ safeAreaStyle, safeAreaBottomKeyboardAware } = onPressSticker(10979)({ hasCategories: true }));
+  ({ safeAreaStyle, safeAreaBottomKeyboardAware } = onPressSticker(11016)({ hasCategories: true }));
   const items2 = [,];
   ({ id: arr4[0], guild_id: arr4[1] } = channel);
   const callback = noop.useCallback((arg0) => {
@@ -185,14 +185,14 @@ export default noop.memo(function StickerPicker(channel) {
     obj7.placeholder = intl.string(tmp2(1113).t.dt5h1C);
     obj7.onChange = callback;
     obj7.onFocus = callback2;
-    obj6.children = closure_15(tmp2(7363).SearchBar, obj7);
+    obj6.children = closure_15(tmp2(7364).SearchBar, obj7);
     tmp18Result = closure_15(closure_5, obj6);
   }
   const items6 = [tmp18Result, ,];
   if (stateFromStores) {
     if (0 === stickerCategories.length) {
       let obj8 = { style: tmp.emptyState, children: null };
-      tmp = closure_15(tmp8(11118), {});
+      tmp = closure_15(tmp8(11155), {});
       obj8.children = tmp;
       let tmp18Result2 = closure_15(closure_5, obj8);
     } else {
@@ -209,16 +209,16 @@ export default noop.memo(function StickerPicker(channel) {
         searchResults: tmp11,
         inPortalKeyboard,
       };
-      tmp18Result2 = closure_15(tmp8(11119), obj9);
+      tmp18Result2 = closure_15(tmp8(11156), obj9);
     }
   } else {
     const obj10 = { animating: true, size: "large", style: tmp.loadingIndicator };
     items6[1] = closure_15(closure_6, obj10);
     const obj11 = { categories: stickerCategories, categoryIndex: tmp6[0], style: safeAreaStyle };
-    items6[2] = closure_15(tmp8(11125), obj11);
+    items6[2] = closure_15(tmp8(11162), obj11);
     obj5.children = items6;
     obj4.children = closure_16(closure_5, obj5);
-    return closure_15(channel(7609).AnalyticsLocationProvider, obj4);
+    return closure_15(channel(7610).AnalyticsLocationProvider, obj4);
   }
-  const tmp12 = onPressSticker(10979)({ hasCategories: true });
+  const tmp12 = onPressSticker(11016)({ hasCategories: true });
 });

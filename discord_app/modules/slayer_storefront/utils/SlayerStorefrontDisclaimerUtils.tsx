@@ -7,15 +7,15 @@ import SocialLayerStorefrontStore from "../SocialLayerStorefrontStore.tsx";
 require = fn;
 const MarketingURLs = fn(1071).MarketingURLs;
 let closure_6 = {
-  [fn(10460).StorefrontPlatform.DESKTOP]: "PC",
-  [fn(10460).StorefrontPlatform.XBOX]: "Xbox",
-  [fn(10460).StorefrontPlatform.PLAYSTATION]: "PlayStation",
-  [fn(10460).StorefrontPlatform.SWITCH]: "Switch",
-  [fn(10460).StorefrontPlatform.APPLE_ARCADE]: "Apple Arcade",
-  [fn(10460).StorefrontPlatform.NETFLIX]: "Netflix",
-  [fn(10460).StorefrontPlatform.AMAZON_KIDS_PLUS]: "Amazon Kids+",
+  [fn(10496).StorefrontPlatform.DESKTOP]: "PC",
+  [fn(10496).StorefrontPlatform.XBOX]: "Xbox",
+  [fn(10496).StorefrontPlatform.PLAYSTATION]: "PlayStation",
+  [fn(10496).StorefrontPlatform.SWITCH]: "Switch",
+  [fn(10496).StorefrontPlatform.APPLE_ARCADE]: "Apple Arcade",
+  [fn(10496).StorefrontPlatform.NETFLIX]: "Netflix",
+  [fn(10496).StorefrontPlatform.AMAZON_KIDS_PLUS]: "Amazon Kids+",
 };
-let items = [fn(10460).StorefrontPlatform.PLAYSTATION];
+let items = [fn(10496).StorefrontPlatform.PLAYSTATION];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/slayer_storefront/utils/SlayerStorefrontDisclaimerUtils.tsx");
 

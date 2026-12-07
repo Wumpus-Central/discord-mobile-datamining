@@ -7,6 +7,7 @@ import showUserProfileActionSheetDefault from "../../../user_profile/native/show
 import NativeViewDefault from "../../../core/native/NativeView.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import CallActionCreatorsDefault from "../../../../actions/CallActionCreators.tsx";
+import VoiceStateIconUtils from "../utils/VoiceStateIconUtils.tsx";
 import VoiceStateIcons from "VoiceStateIcons.tsx";
 import StreamerApplicationSelectors from "../../../go_live/utils/StreamerApplicationSelectors.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -19,20 +20,22 @@ function VoiceBadges(arg0) {
   const obj = { style: tmp.voiceBadgesContainer, children: null };
   let tmp6 = null;
   if (null != muteDeafenIconState) {
-    const obj2 = { style: tmp.iconWrapper, children: null };
-    const obj3 = { state: muteDeafenIconState, size: native.IconSizes.SMALL, style: tmp.icon };
-    obj2.children = hasOwnProperty(VoiceStateIcons.MuteDeafenIcon, obj3);
-    tmp6 = hasOwnProperty(NativeViewDefault, obj2);
+    const obj2 = { style: tmp.iconWrapper, accessibilityLabel: null, children: null };
     const tmp3Result = NativeViewDefault;
+    obj2.accessibilityLabel = VoiceStateIconUtils.getMuteDeafenIconAccessibilityLabel(muteDeafenIconState);
+    const obj4 = { state: muteDeafenIconState, size: native.IconSizes.SMALL, style: tmp.icon };
+    obj2.children = hasOwnProperty(VoiceStateIcons.MuteDeafenIcon, obj4);
+    tmp6 = hasOwnProperty(tmp3Result, obj2);
   }
   items = [tmp6];
   let tmp10 = null;
   if (null != videoIconState) {
-    const obj4 = { style: tmp.iconWrapper, children: null };
-    const obj5 = { state: videoIconState, size: native.IconSizes.SMALL, style: tmp.icon };
-    obj4.children = hasOwnProperty(VoiceStateIcons.VideoIcon, obj5);
-    tmp10 = hasOwnProperty(NativeViewDefault, obj4);
+    const obj5 = { style: tmp.iconWrapper, accessibilityLabel: null, children: null };
     const tmp3Result2 = NativeViewDefault;
+    obj5.accessibilityLabel = VoiceStateIconUtils.getVideoIconAccessibilityLabel(videoIconState);
+    const obj7 = { state: videoIconState, size: native.IconSizes.SMALL, style: tmp.icon };
+    obj5.children = hasOwnProperty(VoiceStateIcons.VideoIcon, obj7);
+    tmp10 = hasOwnProperty(tmp3Result2, obj5);
   }
   items[1] = tmp10;
   obj.children = items;
@@ -94,12 +97,12 @@ export function MemberRowItem(user) {
     flag2 = false;
   }
   const tmp = closure_7();
-  const analyticsLocations = channelId(flag[9])().analyticsLocations;
-  const muteDeafenIconState = user(flag[10]).useMuteDeafenIconState(user.id, guildId);
-  let obj = user(flag[10]);
-  const videoIconState = user(flag[10]).useVideoIconState(user.id, guildId);
+  const analyticsLocations = channelId(flag[10])().analyticsLocations;
+  const muteDeafenIconState = user(flag[7]).useMuteDeafenIconState(user.id, guildId);
+  let obj = user(flag[7]);
+  const videoIconState = user(flag[7]).useVideoIconState(user.id, guildId);
   const id = user.id;
-  let obj2 = user(flag[10]);
+  let obj2 = user(flag[7]);
   const isUserSecureFramesVerified = user(flag[11]).useIsUserSecureFramesVerified({ userId: id, channelId });
   const obj3 = user(flag[11]);
   const canRing = user(flag[12]).useCanRing(user);
@@ -153,13 +156,13 @@ export function MemberRowItem(user) {
     tmp16 = canRing;
   }
   const obj9 = { onPress: callback, icon: null, subLabel: null, trailing: null, label: null };
-  const obj10 = { user, guildId, size: user(flag[8]).AvatarSizes.REFRESH_MEDIUM_32, style: null };
+  const obj10 = { user, guildId, size: user(flag[9]).AvatarSizes.REFRESH_MEDIUM_32, style: null };
   let notConnectedAvatar;
   if (notConnected) {
     notConnectedAvatar = tmp.notConnectedAvatar;
   }
   obj10.style = notConnectedAvatar;
-  obj9.icon = stateFromStores(user(flag[8]).Avatar, obj10);
+  obj9.icon = stateFromStores(user(flag[9]).Avatar, obj10);
   obj9.subLabel = memo;
   if (!tmp16) {
     obj9.trailing = tmp21Result;

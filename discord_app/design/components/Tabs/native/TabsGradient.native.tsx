@@ -1,7 +1,7 @@
 // discord_app/design/components/Tabs/native/TabsGradient.native.tsx
 import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05735_LinearGradient.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const module_1658 = _mod1658;

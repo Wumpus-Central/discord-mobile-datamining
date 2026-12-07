@@ -11,6 +11,6 @@ const apexExperiment = ApexExperiment.createApexExperiment({
 const result = size.fileFinishedImporting("modules/premium/experiments/EclairExperiment.tsx");
 
 export const EclairExperiment = apexExperiment;
-export function getIsEclairEnabled(getUserMaxFileSize) {
-  return apexExperiment.getConfig({ location: getUserMaxFileSize }).enabled;
+export function getIsEclairEnabled(PremiumUpsellUploadDescription) {
+  return apexExperiment.getConfig({ location: PremiumUpsellUploadDescription }).enabled;
 }

@@ -34,7 +34,7 @@ obj2.container = {
   paddingHorizontal: nativeDefault.space.PX_16,
   paddingBottom: nativeDefault.space.PX_16,
 };
-obj2.contentContainer = { alignSelf: "center", width: "100%", maxWidth: fn(17339).SHEET_CONTENT_MAX_WIDTH };
+obj2.contentContainer = { alignSelf: "center", width: "100%", maxWidth: fn(17388).SHEET_CONTENT_MAX_WIDTH };
 let obj4 = {
   flex: 1,
   paddingTop: nativeDefault.space.PX_4,
@@ -79,7 +79,7 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   const tmp8 = color !== tmp5[0] && !arr.some((item) => item.colors[0] === first);
   let obj3 = { colors: tmp5, a11yLabel: null };
   const intl = onSelectColor(1113).intl;
-  let obj = onSelectColor(8649);
+  let obj = onSelectColor(8650);
   const stringResult = intl.string(onSelectColor(1113).t.bBvAEH);
   obj3.a11yLabel = "" + stringResult + ", " + onSelectColor(1089).int2hex(tmp5[0]);
   items = [obj3, ...arr.filter((item) => item.colors[0] !== 32)];
@@ -100,8 +100,8 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
       {
         color,
         onSelect(arg0) {
-          const result = onSelectColor(5618).triggerHapticFeedback(
-            onSelectColor(5618).HapticFeedbackTypes.IMPACT_MEDIUM,
+          const result = onSelectColor(5619).triggerHapticFeedback(
+            onSelectColor(5619).HapticFeedbackTypes.IMPACT_MEDIUM,
           );
           closure_1_4(arg0);
         },
@@ -135,7 +135,7 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   const intl3 = onSelectColor(1113).intl;
   obj6.text = intl3.string(onSelectColor(1113).t.XqMe3N);
   obj6.onPress = callback2;
-  obj5.trailing = closure_8(onSelectColor(5721).Button, obj6);
+  obj5.trailing = closure_8(onSelectColor(5722).Button, obj6);
   obj4.header = closure_8(DisplayNameStylesSheetHeaderDefault, obj5);
   const obj7 = { style: tmp.container, children: null };
   const obj8 = { style: tmp.contentContainer, children: null };
@@ -177,9 +177,9 @@ export default function DisplayNameStylesColorPickerSheet(arg0) {
   const intl4 = onSelectColor(1113).intl;
   obj10.text = intl4.string(onSelectColor(1113).t.yBZMsQ);
   obj10.onPress = onPress;
-  items6[1] = closure_8(onSelectColor(5721).Button, obj10);
+  items6[1] = closure_8(onSelectColor(5722).Button, obj10);
   obj8.children = items6;
   obj7.children = closure_9(closure_5, obj8);
   obj4.children = closure_8(closure_5, obj7);
-  return closure_8(onSelectColor(7595).BottomSheet, obj4);
+  return closure_8(onSelectColor(7596).BottomSheet, obj4);
 }

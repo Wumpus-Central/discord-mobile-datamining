@@ -134,14 +134,7 @@ class ConjureEffortPicker {
         items1[0] = tmp13Result1;
         str = settings.thinking;
         if (str == null) {
-          thinking = undefined;
-          if (tiers != null) {
-            tmp20 = tiers[settings.tier];
-            if (tmp20 != null) {
-              thinking = tmp20.thinking;
-            }
-          }
-          str = thinking;
+          str = tiers[settings.tier].thinking;
         }
         if (str == null) {
           str = "";
@@ -156,8 +149,8 @@ class ConjureEffortPicker {
         };
         obj19.title = stringResult2;
         obj19.accessibilityLabel = stringResult2;
-        thinking1 = choices.thinking;
-        obj19.children = thinking1.map((value) => {
+        thinking = choices.thinking;
+        obj19.children = thinking.map((value) => {
           let tmp2 = ConjureModelLabels.THINKING_LABELS[value];
           if (tmp2 == null) {
             tmp2 = value;

@@ -52,10 +52,10 @@ export function queryMentionables(type, query, channelId, arg3) {
       request: flag,
       limit: 15,
     };
-    let obj2 = channel(6049);
-    ({ users, roles } = channel(6049).queryMentionResults(obj3));
+    let obj2 = channel(6050);
+    ({ users, roles } = channel(6050).queryMentionResults(obj3));
     items = [];
-    const queryMentionResultsResult = channel(6049).queryMentionResults(obj3);
+    const queryMentionResultsResult = channel(6050).queryMentionResults(obj3);
     HermesBuiltin.arraySpread(
       roles.map((id) => ({ type: channelId(dependencyMap[10]).SelectOptionType.ROLE, value: id.id, label: id.name })),
       HermesBuiltin.arraySpread(

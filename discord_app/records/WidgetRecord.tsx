@@ -69,11 +69,12 @@ const prototype = function WidgetRecord(id) {
   const size1 = { width: 0, height: 0 };
   const merged = Object.assign(id.size);
   tmp7.size = size1;
-  const size2 = { width: "find", height: "AnalyticEvents" };
+  const size2 = { width: "text", height: "pos" };
   const merged1 = Object.assign(id.minSize);
   tmp7.minSize = size2;
   tmp7.pinned = id.pinned;
   tmp7.hidden = id.hidden;
+  tmp7.interactiveWhenLocked = id.interactiveWhenLocked;
   tmp7.zIndex = id.zIndex || 0;
   let num3 = id.opacity;
   if (num3 == null) {

@@ -4,7 +4,7 @@ import _modDef671 from "../../../../../_runtime/metro/00671__.js";
 import util from "../../../../intl/index.native.tsx";
 import _modDef4338 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05735_LinearGradient.js";
 import CircleCheckIcon from "../../../../design/components/Icon/native/redesign/generated/CircleCheckIcon.tsx";
 import ShieldIcon from "../../../../design/components/Icon/native/redesign/generated/ShieldIcon.tsx";
 import RobotIcon from "../../../../design/components/Icon/native/redesign/generated/RobotIcon.tsx";
@@ -539,8 +539,8 @@ let closure_14 = {
     obj5.style = items3;
     const obj6 = { left: nativeDefault.space.PX_6 };
     const items4 = [
-      closure_5(styles(9374).TrophyIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }),
-      closure_5(styles(5707).Text, { variant: "footnote/semibold", color: "text-overlay-light", children: 128 }),
+      closure_5(styles(9375).TrophyIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING }),
+      closure_5(styles(5708).Text, { variant: "footnote/semibold", color: "text-overlay-light", children: 128 }),
     ];
     obj5.children = items4;
     items1[4] = closure_6(closure_4, obj5);
@@ -551,13 +551,13 @@ let closure_14 = {
     obj8.style = items5;
     const obj9 = { right: nativeDefault.space.PX_6 };
     const items6 = [
-      closure_5(styles(8709).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL }),
+      closure_5(styles(8710).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL }),
       ,
     ];
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    items6[1] = closure_5(styles(8709).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL });
+    items6[1] = closure_5(styles(8710).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL });
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-    items6[2] = closure_5(styles(8709).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT });
+    items6[2] = closure_5(styles(8710).HeartIcon, { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT });
     obj8.children = items6;
     items1[5] = closure_6(closure_4, obj8);
     obj.children = items1;
@@ -604,7 +604,7 @@ let closure_14 = {
   "profile-widgets": function ProfileWidgetsVisual(styles) {
     styles = styles.styles;
     let token;
-    token = styles(5698).useToken(token(575).colors.BACKGROUND_BRAND);
+    token = styles(5699).useToken(token(575).colors.BACKGROUND_BRAND);
     items = [token];
     const obj2 = { style: null, children: null };
     items1 = [,];
@@ -615,7 +615,7 @@ let closure_14 = {
       return items;
     }, items);
     items2 = [
-      closure_5(token(5734), {
+      closure_5(token(5735), {
         style: styles.profileBanner,
         colors: memo,
         start: { x: 0, y: 0.5 },
@@ -638,7 +638,7 @@ let closure_14 = {
       return timestampProducer(React4, obj, item);
     });
     const items6 = [closure_5(closure_4, obj8)];
-    let obj = styles(5698);
+    let obj = styles(5699);
     const obj3 = { style: styles.profileBanner, colors: memo, start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 } };
     const obj6 = { style: styles.lineName };
     items6[1] = closure_5(closure_4, {
@@ -693,7 +693,7 @@ let closure_14 = {
     const obj4 = { style: styles.crosshair };
     const tmp = LinearGradientDefault;
     items3 = [
-      closure_5(styles(5925).ClockIcon, { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT }),
+      closure_5(styles(5926).ClockIcon, { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT }),
       closure_5(Line, { style: styles.overlayTimerValue }),
     ];
     obj6.children = items3;

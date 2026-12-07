@@ -10,7 +10,7 @@ import PermissionUtilsAll from "PermissionUtils.tsx";
 import UserUtilsDefault from "UserUtils.tsx";
 import RegexUtilsDefault from "RegexUtils.tsx";
 import StickersTypes from "../modules/stickers/StickersTypes.tsx";
-import fuzzysearchDefault from "../../_runtime/06576_fuzzysearch.js";
+import fuzzysearchDefault from "../../_runtime/06577_fuzzysearch.js";
 import autocompleter_sortByMatchScoreDefault from "../modules/autocompleter/sortByMatchScore.tsx";
 import GuildUtilsDefault from "GuildUtils.tsx";
 import isSoundValidDefault from "../modules/premium/sounds/soundmoji/utils/isSoundValid.tsx";
@@ -435,7 +435,7 @@ function getCategoryName(parent_id, arg1) {
     return tmp2;
   }
 }
-const InAppNavigationRecord = fn(6050);
+const InAppNavigationRecord = fn(6051);
 ({ InAppNavigationRecord: hasOwnProperty, InAppNavigationType: closure_6 } = InAppNavigationRecord);
 const ChannelRecord = fn(5039);
 ({
@@ -455,18 +455,18 @@ let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
 ({ Permissions: closure_38, GuildFeatures: closure_39, ChannelTypes } = Constants);
 ({ SKUTypes: closure_41, MAX_AUTOCOMPLETE_RESULTS: closure_42 } = Constants);
-fn(6574).AutocompleterResultTypes;
+fn(6575).AutocompleterResultTypes;
 const StaticChannelId = fn(5042).StaticChannelId;
 const logger = new LoggerDefault("AutocompleteUtils");
 let c46 = 10;
 let tmp7 = /(\t|\s)/;
 const re48 = tmp7;
 let closure_49 = [];
-const MENTION_EVERYONE = fn(6575).default.MENTION_EVERYONE;
-const MENTION_HERE = fn(6575).default.MENTION_HERE;
-const MENTION_GAME = fn(6575).default.MENTION_GAME;
-const MENTION_TIMESTAMP = fn(6575).default.MENTION_TIMESTAMP;
-const LAUNCHABLE_APPLICATIONS = fn(6575).default.LAUNCHABLE_APPLICATIONS;
+const MENTION_EVERYONE = fn(6576).default.MENTION_EVERYONE;
+const MENTION_HERE = fn(6576).default.MENTION_HERE;
+const MENTION_GAME = fn(6576).default.MENTION_GAME;
+const MENTION_TIMESTAMP = fn(6576).default.MENTION_TIMESTAMP;
+const LAUNCHABLE_APPLICATIONS = fn(6576).default.LAUNCHABLE_APPLICATIONS;
 class AutocompleteBoostersCache {
   constructor() {
     merged = Object.assign({
@@ -907,10 +907,10 @@ export default {
       const mapped = found.map((toLocaleLowerCase) => {
         const toLocaleLowerCaseResult = toLocaleLowerCase.toLocaleLowerCase();
         const obj = { queryLower: toLocaleLowerCaseResult, exactQuery: null, containQuery: null, isFullMatch: false };
-        const regExp = new RegExp("^" + closure_1_1(5753).escape(toLocaleLowerCaseResult), "i");
+        const regExp = new RegExp("^" + closure_1_1(5754).escape(toLocaleLowerCaseResult), "i");
         obj.exactQuery = regExp;
-        const obj2 = closure_1_1(5753);
-        const regExp1 = new RegExp(closure_1_1(5753).escape(toLocaleLowerCaseResult), "i");
+        const obj2 = closure_1_1(5754);
+        const regExp1 = new RegExp(closure_1_1(5754).escape(toLocaleLowerCaseResult), "i");
         obj.containQuery = regExp1;
         return obj;
       });
@@ -918,17 +918,17 @@ export default {
         let toLocaleLowerCaseResult = query.toLocaleLowerCase();
         let obj = { queryLower: toLocaleLowerCaseResult, exactQuery: null, containQuery: null, isFullMatch: true };
         const _RegExp = RegExp;
-        let obj2 = closure_1(5753);
+        let obj2 = closure_1(5754);
         const _HermesInternal = HermesInternal;
-        let regExp = new RegExp("^" + closure_1(5753).escape(toLocaleLowerCaseResult).replace(" ", "( |-)"), "i");
+        let regExp = new RegExp("^" + closure_1(5754).escape(toLocaleLowerCaseResult).replace(" ", "( |-)"), "i");
         obj.exactQuery = regExp;
         const _RegExp2 = RegExp;
-        const str = closure_1(5753).escape(toLocaleLowerCaseResult);
-        const obj3 = closure_1(5753);
-        let regExp1 = new RegExp(closure_1(5753).escape(toLocaleLowerCaseResult).replace(" ", "( |-)"), "i");
+        const str = closure_1(5754).escape(toLocaleLowerCaseResult);
+        const obj3 = closure_1(5754);
+        let regExp1 = new RegExp(closure_1(5754).escape(toLocaleLowerCaseResult).replace(" ", "( |-)"), "i");
         obj.containQuery = regExp1;
         mapped.unshift(obj);
-        const str6 = closure_1(5753).escape(toLocaleLowerCaseResult);
+        const str6 = closure_1(5754).escape(toLocaleLowerCaseResult);
       }
       return mapped;
     })(guildId.query, flag2);
@@ -1895,7 +1895,21 @@ export default {
       type,
       allowEmptyQueries: null,
     };
-    obj.channels = this.queryChannels(obj2).map((record) => record.record);
+    obj.channels = this.queryChannels({
+      query: channelTypes.query,
+      guildId: channel.getGuildId(),
+      limit: "isArray",
+      fuzzy: "JSON",
+      filter(type) {
+        let hasItem = null == channelTypes;
+        if (!hasItem) {
+          hasItem = channelTypes.includes(type.type);
+        }
+        return hasItem;
+      },
+      type,
+      allowEmptyQueries: null,
+    }).map((record) => record.record);
     return obj;
   },
   queryApplicationCommandChannelResults(limit) {
@@ -2001,11 +2015,11 @@ export default {
         const _RegExp = RegExp;
         let obj2 = toLocaleLowerCaseResult(2158);
         const _HermesInternal = HermesInternal;
-        const regExp = new RegExp("^" + nextResult(5753).escape(stripDiacriticsResult), "i");
+        const regExp = new RegExp("^" + nextResult(5754).escape(stripDiacriticsResult), "i");
         const _RegExp2 = RegExp;
-        const obj3 = nextResult(5753);
+        const obj3 = nextResult(5754);
         const _HermesInternal2 = HermesInternal;
-        const regExp1 = new RegExp("" + nextResult(5753).escape(stripDiacriticsResult), "i");
+        const regExp1 = new RegExp("" + nextResult(5754).escape(stripDiacriticsResult), "i");
         const stickerMetadataArrays = StickersStore.getStickerMetadataArrays();
         let item = stickerMetadataArrays.forEach((arr) => {
           const item = arr.forEach((item, index) => {
@@ -2028,12 +2042,12 @@ export default {
                     } else if (regex.test(value)) {
                       num4 = 7 * tmp9;
                     } else {
-                      let tmp18 = tmp7 !== flag(6106).StickerMetadataTypes.GUILD_NAME;
+                      let tmp18 = tmp7 !== flag(6107).StickerMetadataTypes.GUILD_NAME;
                       if (tmp18) {
-                        tmp18 = tmp7 !== flag(6106).StickerMetadataTypes.PACK_NAME;
+                        tmp18 = tmp7 !== flag(6107).StickerMetadataTypes.PACK_NAME;
                       }
                       if (tmp18) {
-                        tmp18 = tmp7 !== flag(6106).StickerMetadataTypes.STICKER_NAME;
+                        tmp18 = tmp7 !== flag(6107).StickerMetadataTypes.STICKER_NAME;
                       }
                       if (!tmp18) {
                         tmp18 = !regex2.test(value);
@@ -2071,11 +2085,11 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11092);
+              obj2 = flag(11129);
             }
           });
         });
-        const obj4 = nextResult(5753);
+        const obj4 = nextResult(5754);
       }
     }
     let iter2 = items[Symbol.iterator]();

@@ -14,7 +14,7 @@ function StoreGuildIcon(guildId) {
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
   const obj2 = { guild: stateFromStores, size: null };
   const obj = guildId(504);
-  obj2.size = guildId(6650).GuildIconSizes.XSMALL;
+  obj2.size = guildId(6651).GuildIconSizes.XSMALL;
   return closure_7(GuildIconDefault, obj2);
 }
 function GuildCard(guildIds) {
@@ -184,14 +184,14 @@ export default function BaseUpsellActionSheet(toastContent) {
   let obj = { startExpanded: true, children: null };
   const obj2 = { style: tmp.container, children: null };
   const items1 = [
-    closure_7(toastContent(5707).Text, {
+    closure_7(toastContent(5708).Text, {
       style: tmp.title,
       accessibilityRole: "header",
       variant: "heading-xl/semibold",
       color: "text-strong",
       children: title,
     }),
-    closure_7(toastContent(5707).Text, {
+    closure_7(toastContent(5708).Text, {
       style: tmp.description,
       variant: "body-md/medium",
       color: "text-default",
@@ -201,16 +201,16 @@ export default function BaseUpsellActionSheet(toastContent) {
   ];
   const obj5 = { style: tmp.buttonsContainer, children: null };
   const items2 = [
-    closure_7(toastContent(5721).Button, { variant: "primary", size: "md", text: confirmText, onPress: callback }),
+    closure_7(toastContent(5722).Button, { variant: "primary", size: "md", text: confirmText, onPress: callback }),
   ];
   const obj6 = { variant: "secondary", size: "md", text: null, onPress: null };
   const intl = toastContent(1113).intl;
   obj6.text = intl.string(toastContent(1113).t.X1rGEm);
   obj6.onPress = callback1;
-  items2[1] = closure_7(toastContent(5721).Button, obj6);
+  items2[1] = closure_7(toastContent(5722).Button, obj6);
   obj5.children = items2;
   items1[3] = closure_8(closure_5, obj5);
   obj2.children = items1;
   obj.children = closure_8(closure_5, obj2);
-  return closure_7(toastContent(7595).BottomSheet, obj);
+  return closure_7(toastContent(7596).BottomSheet, obj);
 }

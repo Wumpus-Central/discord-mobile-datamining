@@ -271,8 +271,8 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     hideServer = false;
   }
   let tmp = closure_11();
-  const conjureHomeProjectState = project(14470).useConjureHomeProjectState(project.id);
-  let obj = project(14470);
+  const conjureHomeProjectState = project(14514).useConjureHomeProjectState(project.id);
+  let obj = project(14514);
   items = [ConjurePublishStatusStore];
   const items1 = [project.id];
   const stateFromStores = project(504).useStateFromStores(
@@ -291,11 +291,11 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     items1,
   );
   let obj2 = project(504);
-  let result = project(14470).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
-  let obj3 = project(14470);
-  let result1 = project(14470).conjureProjectLastActivityTime(project);
-  let obj4 = project(14470);
-  const conjureProjectShareTargetDetails = project(14488).useConjureProjectShareTargetDetails(project);
+  let result = project(14514).conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromStores);
+  let obj3 = project(14514);
+  let result1 = project(14514).conjureProjectLastActivityTime(project);
+  let obj4 = project(14514);
+  const conjureProjectShareTargetDetails = project(14532).useConjureProjectShareTargetDetails(project);
   if (!hideServer) {
     let tmp11 = conjureProjectShareTargetDetails;
   } else {
@@ -307,7 +307,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
   }
   let tmp14Result = null;
   if (null != result1) {
-    const obj6 = { since: result1, getFormatter: tmp2(6129).getAbbreviatedFormatter, includeWeeks: true };
+    const obj6 = { since: result1, getFormatter: tmp2(6130).getAbbreviatedFormatter, includeWeeks: true };
     tmp14Result = getTimestampStringDefault(obj6);
   }
   let stringResult = null;
@@ -334,7 +334,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         stringResult2 = intl2.string(_modDef4338.poYQxw);
       }
       label = stringResult2;
-      tmp2Result = tmp2(14488);
+      tmp2Result = tmp2(14532);
     }
     items2[1] = label;
     items2[2] = stringResult;
@@ -380,7 +380,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         if ("guild" === tmp11.kind) {
           const obj10 = {
             guild: tmp11.guild,
-            size: tmp2(6650).GuildIconSizes.XXSMALL,
+            size: tmp2(6651).GuildIconSizes.XXSMALL,
             selected: false,
             style: tmp.shareTargetIcon,
           };
@@ -388,7 +388,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
         } else {
           const obj11 = { style: tmp.userIconWrapper, children: null };
           const obj12 = { size: "xxs", color: nativeDefault.colors.TEXT_SUBTLE };
-          obj11.children = closure_8(tmp2(12276).UserIcon, obj12);
+          obj11.children = closure_8(tmp2(12312).UserIcon, obj12);
           tmp28Result4 = closure_8(View, obj11);
         }
         items4[1] = tmp28Result4;
@@ -441,7 +441,7 @@ let closure_15 = noop.memo(function ProjectRow(project) {
     tmp41 = stringResult1;
   }
   tmp45Result = tmp41;
-  const obj5 = project(14488);
+  const obj5 = project(14532);
 });
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/native/ConjureProjectGroupList.tsx");
@@ -465,33 +465,33 @@ export default function ConjureProjectGroupList(query) {
           const obj3 = { variant: "body-sm/normal", color: "text-subtle", children: null };
           const intl4 = tmp5(1113).intl;
           obj3.children = intl4.string(_modDef4338.X37fkR);
-          obj2.children = closure_8(tmp5(5707).Text, obj3);
+          obj2.children = closure_8(tmp5(5708).Text, obj3);
           let tmp14Result1 = closure_8(View, obj2);
         } else if ("error" === stateFromStores) {
           const obj4 = { style: tmp.state, children: null };
           const obj5 = { variant: "body-sm/normal", color: "text-muted", children: null };
           const intl2 = tmp5(1113).intl;
           obj5.children = intl2.string(_modDef4338.DJAPMO);
-          const items1 = [closure_8(tmp5(5707).Text, obj5)];
+          const items1 = [closure_8(tmp5(5708).Text, obj5)];
           const obj6 = { variant: "secondary", size: "sm", text: null, onPress: null };
           const intl3 = tmp5(1113).intl;
           obj6.text = intl3.string(_modDef4338["WFJ/vb"]);
           obj6.onPress = function onPress() {
             return forceExpanded(dependencyMap[33]).listMyProjects();
           };
-          items1[1] = closure_8(tmp5(5721).Button, obj6);
+          items1[1] = closure_8(tmp5(5722).Button, obj6);
           obj4.children = items1;
           tmp14Result1 = closure_9(View, obj4);
         } else {
           if ("success" !== stateFromStores) {
-            const obj7 = { style: tmp.state, children: closure_8(tmp5(6644).ActivityIndicator, {}) };
+            const obj7 = { style: tmp.state, children: closure_8(tmp5(6645).ActivityIndicator, {}) };
             let obj8 = obj7;
           } else {
             obj8 = { style: tmp.state, children: null };
             const obj9 = { variant: "body-sm/normal", color: "text-subtle", children: null };
             const intl = tmp5(1113).intl;
             obj9.children = intl.string(_modDef4338["9/5sLV"]);
-            obj8.children = closure_8(tmp5(5707).Text, obj9);
+            obj8.children = closure_8(tmp5(5708).Text, obj9);
           }
           tmp14Result1 = closure_8(View, obj8);
         }
@@ -505,11 +505,11 @@ export default function ConjureProjectGroupList(query) {
     const intl5 = tmp5(1113).intl;
     obj11.title = intl5.string(_modDef4338.w9wAEy);
     obj11.children = personal.map((project) => closure_1_8(closure_1_15, { project }, project.id));
-    const items2 = [closure_8(tmp5(6890).TableRowGroup, obj11)];
+    const items2 = [closure_8(tmp5(6891).TableRowGroup, obj11)];
     let tmp18Result = null;
     if (collaborating.length > 0) {
       const obj12 = {
-        groupKey: tmp5(14491).CONJURE_COLLABORATING_GROUP_KEY,
+        groupKey: tmp5(14535).CONJURE_COLLABORATING_GROUP_KEY,
         title: null,
         projects: null,
         forceExpanded: null,

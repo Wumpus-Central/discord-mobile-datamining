@@ -19,14 +19,14 @@ function handleBuildOverrideActivePress() {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const SettingBuilders = fn(11739);
+const SettingBuilders = fn(11776);
 const obj2 = {
   useTitle() {
     const intl = util.intl;
     return intl.string(_modDef2383.jBvMiO);
   },
   parent: null,
-  IconComponent: fn(13775).RefreshIcon,
+  IconComponent: fn(13819).RefreshIcon,
   useDescription: function useBuildOverrideActiveDescription() {
     items = [BuildOverrideStore];
     const stateFromStores = initialize.useStateFromStores(items, () => {
@@ -96,7 +96,7 @@ export default SettingBuilders.createStatic({
     return intl.string(_modDef2383.jBvMiO);
   },
   parent: null,
-  IconComponent: fn(13775).RefreshIcon,
+  IconComponent: fn(13819).RefreshIcon,
   useDescription: function useBuildOverrideActiveDescription() {
     items = [BuildOverrideStore];
     const stateFromStores = initialize.useStateFromStores(items, () => {

@@ -2,7 +2,9 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import useNavigation from "../../../../design/components/Navigator/native/useNavigation.native.tsx";
+import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
 import AccessibilityPreferencesContext from "../../../../../discord_common/js/packages/design/components/AccessibilityPreferencesContext/AccessibilityPreferencesContext.tsx";
+import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import TextInput from "../../../../design/components/TextInput/native/TextInput.native.tsx";
@@ -18,7 +20,7 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const HubConstants = fn(13642);
+const HubConstants = fn(13686);
 ({ HubEmailConnectionSteps: closure_9, INVITE_ROUTING_HUB_GUILD_ID: closure_10 } = HubConstants);
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
@@ -58,12 +60,17 @@ export default function HubEmailConnectionContent(arg0) {
   c6 = undefined;
   let obj4;
   function handleLearnMore() {
-    invite(closure_2[13]).openLazy(
-      require("asyncRequireImpl")(closure_2[14], closure_2.paths),
+    ActionSheetActionCreatorsDefault.openLazy(
+      asyncRequireImpl(13701, dependencyMap.paths),
       "HubEmailConnectionDescriptionActionsheet",
+      {
+        onClose() {
+          return require("setAccessibilityFocus").setAccessibilityFocus({ ref, delay: 100 });
+        },
+      },
     );
   }
-  closure_9 = async function _signup() {
+  closure_10 = async function _signup() {
     if (c7 === 2) {
       c7 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -122,13 +129,13 @@ export default function HubEmailConnectionContent(arg0) {
               _undefined = undefined;
             }
             closure_130_0 = _undefined;
-            if (_undefined === obj4) {
+            if (_undefined === closure_1_10) {
               closure_130_0 = undefined;
             }
             c6 = 3;
             c7 = 1;
             const obj5 = {
-              value: guildId(tmp6[16]).sendVerificationEmail(_slicedToArray, true, _undefined),
+              value: guildId(tmp6[17]).sendVerificationEmail(_slicedToArray, true, _undefined),
               done: false,
             };
             return obj5;
@@ -141,7 +148,7 @@ export default function HubEmailConnectionContent(arg0) {
           if (2 === tmp9) {
             c5 = 1;
             closure_130_3 = closure_4;
-            const aPIError = new _undefined(tmp6[17]).APIError(closure_130_3);
+            const aPIError = new _undefined(tmp6[18]).APIError(closure_130_3);
             closure_131_6(aPIError);
             c5 = 0;
             closure_131_5(false);
@@ -167,7 +174,7 @@ export default function HubEmailConnectionContent(arg0) {
                   c6 = 4;
                   c7 = 1;
                   const obj8 = {
-                    value: guildId(tmp6[16]).sendVerificationEmail(closure_131_4, true, guilds_info[0].id),
+                    value: guildId(tmp6[17]).sendVerificationEmail(closure_131_4, true, guilds_info[0].id),
                     done: false,
                   };
                   return obj8;
@@ -220,6 +227,7 @@ export default function HubEmailConnectionContent(arg0) {
   const tmp6 = value(noop.useState(false), 2);
   noop = tmp6[1];
   [obj2, c6] = value(noop.useState(null), 2);
+  noop.useRef(null);
   const ref = noop.useRef(null);
   let intl = util.intl;
   const stringResult = intl.string(util.t.H1jCHH);
@@ -230,7 +238,7 @@ export default function HubEmailConnectionContent(arg0) {
   let formatToPlainStringResult = stringResult;
   if (null != guild) {
     formatToPlainStringResult = stringResult;
-    if (invite.guild.id !== obj4) {
+    if (invite.guild.id !== closure_10) {
       let prop;
       if (invite != null) {
         prop = invite.approximate_member_count;
@@ -249,6 +257,7 @@ export default function HubEmailConnectionContent(arg0) {
     learnMoreHook(children, arg1) {
       obj4.usesLearnMoreHook = true;
       const obj = {
+        ref,
         variant: "body-sm/medium",
         color: "text-link",
         style: closure_2.learnMore,
@@ -290,6 +299,7 @@ export default function HubEmailConnectionContent(arg0) {
     learnMoreHook(children, arg1) {
       obj4.usesLearnMoreHook = true;
       const obj = {
+        ref,
         variant: "body-sm/medium",
         color: "text-link",
         style: closure_2.learnMore,
@@ -308,10 +318,10 @@ export default function HubEmailConnectionContent(arg0) {
     onClick: handleLearnMore,
   };
   const tmp7 = value(noop.useState(null), 2);
-  items1[1] = { paddingBottom: invite(7295)().insets.bottom + invite(575).space.PX_16 };
+  items1[1] = { paddingBottom: invite(7296)().insets.bottom + invite(575).space.PX_16 };
   obj6.contentContainerStyle = items1;
   let obj8 = { style: tmp3.container, children: null };
-  let obj7 = { paddingBottom: invite(7295)().insets.bottom + invite(575).space.PX_16 };
+  let obj7 = { paddingBottom: invite(7296)().insets.bottom + invite(575).space.PX_16 };
   const tmp19 = ref;
   const items2 = [
     closure_12(c6, {
@@ -376,7 +386,7 @@ export default function HubEmailConnectionContent(arg0) {
   obj14.placeholder = intl6.string(util.t.ImAOh5);
   obj14.value = value;
   const intl7 = util.intl;
-  obj14.description = intl7.format(util.t.RPT0vj, { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY });
+  obj14.description = intl7.format(util.t.RPT0vj, { termsURL: obj4.TERMS, privacyURL: obj4.PRIVACY });
   obj14.onChange = tmp4[1];
   obj14.containerStyle = tmp3.input;
   obj14.errorMessage = stringResult1;
@@ -405,7 +415,7 @@ export default function HubEmailConnectionContent(arg0) {
   obj18.text = intl8.string(util.t["8vmKO0"]);
   obj18.onPress = function signup() {
     const self = this;
-    const apply = closure_9.apply;
+    const apply = closure_10.apply;
     if (typeof apply === "unknown") {
       let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {

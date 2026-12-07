@@ -466,14 +466,17 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
   }
 });
 let obj6 = { sm: null, md: null, lg: null };
-const LARGE_BUTTON_HEIGHT = fn(5726).LARGE_BUTTON_HEIGHT;
-const bound = Math.max((fn(5726).MINIMUM_HIT_AREA - fn(5726).SMALL_BUTTON_HEIGHT) / 2, 0);
-obj6.sm = { top: bound, left: "t", right: "string", bottom: bound };
-const LARGE_BUTTON_HEIGHT2 = fn(5726).LARGE_BUTTON_HEIGHT;
-const bound1 = Math.max((fn(5726).MINIMUM_HIT_AREA - fn(5726).MEDIUM_BUTTON_HEIGHT) / 2, 0);
-obj6.md = { top: bound1, left: "t", right: "string", bottom: bound1 };
-const bound2 = Math.max((fn(5726).MINIMUM_HIT_AREA - fn(5726).LARGE_BUTTON_HEIGHT) / 2, 0);
-obj6.lg = { top: bound2, left: "t", right: "string", bottom: bound2 };
+const LARGE_BUTTON_HEIGHT = fn(5727).LARGE_BUTTON_HEIGHT;
+const bound = Math.max((fn(5727).MINIMUM_HIT_AREA - fn(5727).SMALL_BUTTON_HEIGHT) / 2, 0);
+const rect = { top: bound, left: "t", right: "JSON", bottom: bound };
+obj6.sm = rect;
+const LARGE_BUTTON_HEIGHT2 = fn(5727).LARGE_BUTTON_HEIGHT;
+const bound1 = Math.max((fn(5727).MINIMUM_HIT_AREA - fn(5727).MEDIUM_BUTTON_HEIGHT) / 2, 0);
+const rect1 = { top: bound1, left: "t", right: "JSON", bottom: bound1 };
+obj6.md = rect1;
+const bound2 = Math.max((fn(5727).MINIMUM_HIT_AREA - fn(5727).LARGE_BUTTON_HEIGHT) / 2, 0);
+const rect2 = { top: bound2, left: "t", right: "JSON", bottom: bound2 };
+obj6.lg = rect2;
 function getTextPlatformLineHeight(arg0, arg1) {}
 BaseTextButton.Icon = function TextButtonIcon(source) {
   let str = source.variant;

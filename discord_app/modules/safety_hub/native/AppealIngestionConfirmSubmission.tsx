@@ -15,11 +15,10 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
+({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const createStyles = fn(5186);
-let closure_8 = createStyles.createStyles({
+let closure_7 = createStyles.createStyles({
   container: { flex: 1, paddingHorizontal: 16 },
   detailsAction: { marginBottom: 16 },
 });
@@ -28,16 +27,12 @@ const result = size.fileFinishedImporting("modules/safety_hub/native/AppealInges
 
 export default function AppealIngestionConfirmSubmission(isDsaEligible) {
   isDsaEligible = isDsaEligible.isDsaEligible;
-  const tmp = closure_8();
+  const tmp = closure_7();
   items = [SafetyHubStore];
-  let stateFromStores = initialize.useStateFromStores(items, () => SafetyHubStore.getAppealClassificationId());
-  if (stateFromStores == null) {
-    stateFromStores = EMPTY_STRING_SNOWFLAKE_ID;
-  }
+  const stateFromStores = initialize.useStateFromStores(items, () => SafetyHubStore.getAppealClassificationId());
   const safetyHubClassification = useSafetyHubClassifications.useSafetyHubClassification(stateFromStores);
   const items1 = [SafetyHubStore];
   const stateFromStores1 = initialize.useStateFromStores(items1, () => SafetyHubStore.getAppealSignal());
-  const tmp2Result = initialize;
   const items2 = [SafetyHubStore];
   const stateFromStores2 = initialize.useStateFromStores(items2, () => SafetyHubStore.getFreeTextAppealReason());
   const classification = safetyHubClassification.classification;
@@ -49,55 +44,54 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
     flagged_content = [];
   }
   const intl = util.intl;
-  const tmp2Result3 = initialize;
   const intl2 = util.intl;
   const stringResult = intl.string(util.t["C5q+pW"]);
   const items3 = [
-    timestampProducer(AppealIngestionModal.AppealIngestionModalHeader, {
+    hasOwnProperty(AppealIngestionModal.AppealIngestionModalHeader, {
       headerText: stringResult,
       subHeaderText: intl2.string(util.t["G2g/g5"]),
     }),
   ];
-  const obj3 = { style: tmp.container, children: null };
-  const obj4 = { reasons: null };
+  const obj5 = { style: tmp.container, children: null };
+  const obj6 = { reasons: null };
   const stringResult1 = intl2.string(util.t["G2g/g5"]);
-  const tmp14 = AppealIngestionBreadcrumbsDefault;
+  const tmp13 = AppealIngestionBreadcrumbsDefault;
   const items4 = [SafetyHubUtils.getAppealSignalDisplayText(stateFromStores1), stateFromStores2];
-  obj4.reasons = items4.filter((item) => item.length > 0);
-  const items5 = [timestampProducer(tmp14, obj4), , ,];
+  obj6.reasons = items4.filter((item) => item.length > 0);
+  const items5 = [hasOwnProperty(tmp13, obj6), , ,];
   if (!isDsaEligible) {
     items5[1] = isDsaEligible;
-    let tmp11Result = flagged_content.length > 0;
-    if (tmp11Result) {
-      const obj5 = { flaggedContent: flagged_content };
-      tmp11Result = timestampProducer(AppealIngestionActivitySummaryDefault, obj5);
+    let tmp10Result = flagged_content.length > 0;
+    if (tmp10Result) {
+      const obj7 = { flaggedContent: flagged_content };
+      tmp10Result = hasOwnProperty(AppealIngestionActivitySummaryDefault, obj7);
     }
-    const obj6 = { children: null };
-    items5[2] = tmp11Result;
-    const obj7 = { classification: safetyHubClassification.classification };
-    items5[3] = timestampProducer(AppealIngestionPolicySummaryDefault, obj7);
-    obj3.children = items5;
-    items3[1] = metroImportDefault(View, obj3);
-    obj6.children = items3;
-    return metroImportDefault(AppealIngestionModal.AppealIngestionModalScreen, obj6);
+    const obj8 = { children: null };
+    items5[2] = tmp10Result;
+    const obj9 = { classification: safetyHubClassification.classification };
+    items5[3] = hasOwnProperty(AppealIngestionPolicySummaryDefault, obj9);
+    obj5.children = items5;
+    items3[1] = timestampProducer(View, obj5);
+    obj8.children = items3;
+    return timestampProducer(AppealIngestionModal.AppealIngestionModalScreen, obj8);
   } else {
-    const obj8 = {
+    const obj10 = {
       variant: "heading-sm/medium",
       color: "text-link",
       style: tmp.detailsAction,
       onPress() {
         return require("ActionSheetActionCreators").openLazy(
-          require("asyncRequireImpl")(paths[14], paths.paths),
+          require("asyncRequireImpl")(paths[13], paths.paths),
           "AppealIngestionFreeTextAppealReasonActionSheet",
           {
             onSave(userInput) {
               closure_1_1(572).dispatch({ type: "SAFETY_HUB_APPEAL_SIGNAL_CUSTOM_INPUT_CHANGE", userInput });
               const obj = closure_1_1(572);
               const obj2 = { type: "SAFETY_HUB_APPEAL_SIGNAL_CUSTOM_INPUT_CHANGE", userInput };
-              closure_1_1(5616).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
+              closure_1_1(5617).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
             },
             onClose() {
-              return closure_1_1(5616).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
+              return closure_1_1(5617).hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
             },
           },
         );
@@ -111,8 +105,8 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
       const intl3 = util.intl;
       stringResult2 = intl3.string(util.t.uoQFIp);
     }
-    obj8.children = stringResult2;
-    timestampProducer(Text_Text.Text, obj8);
+    obj10.children = stringResult2;
+    hasOwnProperty(Text_Text.Text, obj10);
   }
-  const tmp2Result4 = SafetyHubUtils;
+  const tmp2Result = SafetyHubUtils;
 }

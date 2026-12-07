@@ -5,24 +5,24 @@ import util from "../../../../intl/index.native.tsx";
 import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
 import actions_AlertActionCreatorsDefault from "../../../../actions/native/AlertActionCreators.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
-import _modDef5913 from "../../../../../_runtime/metro/05913__.js";
+import _modDef5914 from "../../../../../_runtime/metro/05914__.js";
 import MessageActionCreatorsDefault from "../../../../actions/MessageActionCreators.tsx";
-import _modDef9191 from "../../../../../_runtime/metro/09191__.js";
-import _modDef10608 from "../../../../../_runtime/metro/10608__.js";
+import _modDef9192 from "../../../../../_runtime/metro/09192__.js";
+import _modDef10644 from "../../../../../_runtime/metro/10644__.js";
 import getInviteURLDefault from "../../getInviteURL.tsx";
 import icons_ShareDefault from "../../../icons/native/Share.tsx";
-import _modDef10645 from "../../../../../_runtime/metro/10645__.js";
-import _modDef10646 from "../../../../../_runtime/metro/10646__.js";
-import _modDef10665 from "../../../../../_runtime/metro/10665__.js";
-import _modDef10666 from "../../../../../_runtime/metro/10666__.js";
-import _modDef10667 from "../../../../../_runtime/metro/10667__.js";
-import _modDef10668 from "../../../../../_runtime/metro/10668__.js";
-import _modDef10669 from "../../../../../_runtime/metro/10669__.js";
-import _modDef10670 from "../../../../../_runtime/metro/10670__.js";
-import _modDef10671 from "../../../../../_runtime/metro/10671__.js";
-import _modDef10672 from "../../../../../_runtime/metro/10672__.js";
-import _modDef10673 from "../../../../../_runtime/metro/10673__.js";
-import _modDef10674 from "../../../../../_runtime/metro/10674__.js";
+import _modDef10681 from "../../../../../_runtime/metro/10681__.js";
+import _modDef10682 from "../../../../../_runtime/metro/10682__.js";
+import _modDef10701 from "../../../../../_runtime/metro/10701__.js";
+import _modDef10702 from "../../../../../_runtime/metro/10702__.js";
+import _modDef10703 from "../../../../../_runtime/metro/10703__.js";
+import _modDef10704 from "../../../../../_runtime/metro/10704__.js";
+import _modDef10705 from "../../../../../_runtime/metro/10705__.js";
+import _modDef10706 from "../../../../../_runtime/metro/10706__.js";
+import _modDef10707 from "../../../../../_runtime/metro/10707__.js";
+import _modDef10708 from "../../../../../_runtime/metro/10708__.js";
+import _modDef10709 from "../../../../../_runtime/metro/10709__.js";
+import _modDef10710 from "../../../../../_runtime/metro/10710__.js";
 import InstantInviteConstants from "../InstantInviteConstants.tsx";
 import Constants from "../../../../Constants.tsx";
 import MetaQuestUtils from "../../../device/MetaQuestUtils.android.tsx";
@@ -64,7 +64,7 @@ const items = [
     type: obj.SHARE,
     icon: icons_ShareDefault,
     isAvailable: Promise.resolve(true),
-    IconComponent: _modDef9191,
+    IconComponent: _modDef9192,
     backgroundColor: nativeDefault.unsafe_rawColors.BRAND_500,
     getLabel() {
       const intl = util.intl;
@@ -89,7 +89,7 @@ let obj2 = {
   type: obj.SHARE,
   icon: icons_ShareDefault,
   isAvailable: Promise.resolve(true),
-  IconComponent: _modDef9191,
+  IconComponent: _modDef9192,
   backgroundColor: nativeDefault.unsafe_rawColors.BRAND_500,
   getLabel() {
     const intl = util.intl;
@@ -102,9 +102,9 @@ let obj2 = {
 };
 items[1] = {
   type: obj.COPY,
-  icon: _modDef10608,
+  icon: _modDef10644,
   isAvailable: Promise.resolve(true),
-  IconComponent: _modDef5913,
+  IconComponent: _modDef5914,
   getLabel() {
     const intl = util.intl;
     return intl.string(util.t.WqhZss);
@@ -116,14 +116,14 @@ items[1] = {
 };
 let obj4 = {
   type: obj.QR_CODE,
-  icon: _modDef10645,
+  icon: _modDef10681,
   isAvailable: null,
   IconComponent: null,
   getLabel: null,
   onPress: null,
 };
 obj4.isAvailable = Promise.resolve(!MetaQuestUtils.isMetaQuest());
-obj4.IconComponent = _modDef10646;
+obj4.IconComponent = _modDef10682;
 obj4.getLabel = function getLabel() {
   const intl = util.intl;
   return intl.string(util.t.rriLm1);
@@ -137,20 +137,20 @@ obj4.onPress = function onPress(code) {
   obj2.link = getInviteURLDefault(code);
   obj2.location = _location;
   obj2.channel = channel;
-  obj.openLazy(asyncRequireImpl(10647, dependencyMap.paths), combined, obj2, "stack");
+  obj.openLazy(asyncRequireImpl(10683, dependencyMap.paths), combined, obj2, "stack");
 };
 items[2] = obj4;
 let obj5 = { type: obj.MESSAGES, fullIcon: null, icon: null, isAvailable: null, getLabel: null, onPress: null };
 let PlatformUtils = PlatformUtils_mod;
 let importDefaultResult;
 if (PlatformUtils.isIOS()) {
-  importDefaultResult = _modDef10665;
+  importDefaultResult = _modDef10701;
 }
 obj5.fullIcon = importDefaultResult;
 let PlatformUtils = PlatformUtils_mod;
 let importDefaultResult1;
 if (PlatformUtils.isAndroid()) {
-  importDefaultResult1 = _modDef10666;
+  importDefaultResult1 = _modDef10702;
 }
 obj5.icon = importDefaultResult1;
 let DCDSendUtils = DCDSendUtils_mod;
@@ -163,15 +163,15 @@ obj5.onPress = function onPress(channel) {
   channel = channel.channel;
   const code = channel.code;
   ({ message, location: _location } = channel);
-  channel(10616).trackOptionClicked(code, channel, constants.SMS, _location);
-  let obj = channel(10616);
+  channel(10652).trackOptionClicked(code, channel, constants.SMS, _location);
+  let obj = channel(10652);
   const tmp = channel;
   if (obj2.isIOS()) {
-    code(5616).hideActionSheet();
-    let obj3 = code(5616);
+    code(5617).hideActionSheet();
+    let obj3 = code(5617);
   }
   obj2 = channel(1381);
-  tmp(5889).sendSMS({ body: message }, (arg0, arg1, arg2) => {
+  tmp(5890).sendSMS({ body: message }, (arg0, arg1, arg2) => {
     if (arg0) {
       const obj2 = {
         inviteKey: code,
@@ -199,20 +199,20 @@ obj5.onPress = function onPress(channel) {
       actions_AlertActionCreatorsDefault.show(obj5);
     }
   });
-  const tmpResult = tmp(5889);
+  const tmpResult = tmp(5890);
 };
 items[3] = obj5;
 const obj6 = { type: obj.MAIL, fullIcon: null, icon: null, isAvailable: null, getLabel: null, onPress: null };
 let PlatformUtils = PlatformUtils_mod;
 let importDefaultResult2;
 if (PlatformUtils.isIOS()) {
-  importDefaultResult2 = _modDef10667;
+  importDefaultResult2 = _modDef10703;
 }
 obj6.fullIcon = importDefaultResult2;
 let PlatformUtils = PlatformUtils_mod;
 let importDefaultResult3;
 if (PlatformUtils.isAndroid()) {
-  importDefaultResult3 = _modDef10668;
+  importDefaultResult3 = _modDef10704;
 }
 obj6.icon = importDefaultResult3;
 let DCDSendUtils = DCDSendUtils_mod;
@@ -225,15 +225,15 @@ obj6.onPress = function onPress(channel) {
   channel = channel.channel;
   const code = channel.code;
   ({ message, location: _location } = channel);
-  channel(10616).trackOptionClicked(code, channel, constants.EMAIL, _location);
-  let obj = channel(10616);
+  channel(10652).trackOptionClicked(code, channel, constants.EMAIL, _location);
+  let obj = channel(10652);
   const tmp = channel;
   if (obj2.isIOS()) {
-    code(5616).hideActionSheet();
-    let obj3 = code(5616);
+    code(5617).hideActionSheet();
+    let obj3 = code(5617);
   }
   obj2 = channel(1381);
-  tmp(5889).sendMail({ subject: "", body: message }, (arg0, arg1, arg2, arg3) => {
+  tmp(5890).sendMail({ subject: "", body: message }, (arg0, arg1, arg2, arg3) => {
     if (arg0) {
       const obj2 = {
         inviteKey: code,
@@ -261,10 +261,10 @@ obj6.onPress = function onPress(channel) {
       actions_AlertActionCreatorsDefault.show(obj5);
     }
   });
-  const tmpResult = tmp(5889);
+  const tmpResult = tmp(5890);
 };
 items[4] = obj6;
-const obj7 = { type: obj.FB_MESSENGER, fullIcon: _modDef10669, isAvailable: null, getLabel: null, onPress: null };
+const obj7 = { type: obj.FB_MESSENGER, fullIcon: _modDef10705, isAvailable: null, getLabel: null, onPress: null };
 let InstantInviteUtils = InstantInviteUtils_mod;
 obj7.isAvailable = InstantInviteUtils.isAppInstalled(SHARE_APPS_KEY.MESSENGER);
 obj7.getLabel = function getLabel() {
@@ -279,7 +279,7 @@ obj7.onPress = function onPress(code) {
   Linking.openURL(SHARE_URLS[SHARE_APPS_KEY.MESSENGER](tmp));
 };
 items[5] = obj7;
-const obj8 = { type: obj.GMAIL, fullIcon: _modDef10670, isAvailable: null, getLabel: null, onPress: null };
+const obj8 = { type: obj.GMAIL, fullIcon: _modDef10706, isAvailable: null, getLabel: null, onPress: null };
 let InstantInviteUtils = InstantInviteUtils_mod;
 obj8.isAvailable = InstantInviteUtils.isAppInstalled(SHARE_APPS_KEY.GMAIL);
 obj8.getLabel = function getLabel() {
@@ -292,7 +292,7 @@ obj8.onPress = function onPress(code) {
   Linking.openURL(SHARE_URLS[SHARE_APPS_KEY.GMAIL]("", message));
 };
 items[6] = obj8;
-const obj9 = { type: obj.TELEGRAM, fullIcon: _modDef10671, isAvailable: null, getLabel: null, onPress: null };
+const obj9 = { type: obj.TELEGRAM, fullIcon: _modDef10707, isAvailable: null, getLabel: null, onPress: null };
 let InstantInviteUtils = InstantInviteUtils_mod;
 obj9.isAvailable = InstantInviteUtils.isAppInstalled(SHARE_APPS_KEY.TELEGRAM);
 obj9.getLabel = function getLabel() {
@@ -307,7 +307,7 @@ obj9.onPress = function onPress(code) {
   Linking.openURL(SHARE_URLS[SHARE_APPS_KEY.TELEGRAM](message, tmp));
 };
 items[7] = obj9;
-const obj10 = { type: obj.TWITTER, fullIcon: _modDef10672, isAvailable: null, getLabel: null, onPress: null };
+const obj10 = { type: obj.TWITTER, fullIcon: _modDef10708, isAvailable: null, getLabel: null, onPress: null };
 let InstantInviteUtils = InstantInviteUtils_mod;
 obj10.isAvailable = InstantInviteUtils.isAppInstalled(SHARE_APPS_KEY.TWITTER);
 obj10.getLabel = function getLabel() {
@@ -320,7 +320,7 @@ obj10.onPress = function onPress(code) {
   Linking.openURL(SHARE_URLS[SHARE_APPS_KEY.TWITTER](message));
 };
 items[8] = obj10;
-const obj11 = { type: obj.WHATSAPP, fullIcon: _modDef10673, isAvailable: null, getLabel: null, onPress: null };
+const obj11 = { type: obj.WHATSAPP, fullIcon: _modDef10709, isAvailable: null, getLabel: null, onPress: null };
 let InstantInviteUtils = InstantInviteUtils_mod;
 obj11.isAvailable = InstantInviteUtils.isAppInstalled(SHARE_APPS_KEY.WHATSAPP);
 obj11.getLabel = function getLabel() {
@@ -333,7 +333,7 @@ obj11.onPress = function onPress(code) {
   Linking.openURL(SHARE_URLS[SHARE_APPS_KEY.WHATSAPP](message));
 };
 items[9] = obj11;
-const obj12 = { type: obj.LINE, fullIcon: _modDef10674, isAvailable: null, getLabel: null, onPress: null };
+const obj12 = { type: obj.LINE, fullIcon: _modDef10710, isAvailable: null, getLabel: null, onPress: null };
 let InstantInviteUtils = InstantInviteUtils_mod;
 obj12.isAvailable = InstantInviteUtils.isAppInstalled(SHARE_APPS_KEY.LINE);
 obj12.getLabel = function getLabel() {

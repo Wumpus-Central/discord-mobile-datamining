@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
-import _modDef8545 from "../../../../../discord_assets/assets/premium/referral_program/trialExchange.png.js";
+import _modDef8546 from "../../../../../discord_assets/assets/premium/referral_program/trialExchange.png.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -59,7 +59,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const callback = noop.useCallback(() => {
     markAsDismissed(ContentDismissActionType.PRIMARY);
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(13934, dependencyMap.paths),
+      asyncRequireImpl(13978, dependencyMap.paths),
       "referral-program-share-action-sheet",
     );
   }, items);
@@ -69,7 +69,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const obj = { onDismiss: callback1, children: null };
   const obj2 = { style: tmp.container, children: null };
   const obj3 = { source: null, style: null };
-  const obj4 = { uri: _modDef8545 };
+  const obj4 = { uri: _modDef8546 };
   obj3.source = obj4;
   obj3.style = tmp.image;
   const items2 = [closure_6(FastImageDefault, obj3), , ,];
@@ -81,19 +81,19 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   };
   const intl = markAsDismissed(1113).intl;
   obj5.children = intl.string(markAsDismissed(1113).t.u1CFbS);
-  items2[1] = closure_6(markAsDismissed(5707).Text, obj5);
+  items2[1] = closure_6(markAsDismissed(5708).Text, obj5);
   const obj6 = { style: tmp.body, color: "text-default", variant: "body-sm/normal", children: null };
   const intl2 = markAsDismissed(1113).intl;
   obj6.children = intl2.string(markAsDismissed(1113).t.k2ibMz);
-  items2[2] = closure_6(markAsDismissed(5707).Text, obj6);
+  items2[2] = closure_6(markAsDismissed(5708).Text, obj6);
   const obj7 = { style: tmp.buttonContainer, children: null };
   const obj8 = { text: null, size: "lg", onPress: null, variant: "primary" };
   const intl3 = markAsDismissed(1113).intl;
   obj8.text = intl3.string(markAsDismissed(1113).t.TI8qgg);
   obj8.onPress = callback;
-  obj7.children = closure_6(markAsDismissed(5721).Button, obj8);
+  obj7.children = closure_6(markAsDismissed(5722).Button, obj8);
   items2[3] = closure_6(View, obj7);
   obj2.children = items2;
   obj.children = closure_7(View, obj2);
-  return closure_6(markAsDismissed(7595).BottomSheet, obj);
+  return closure_6(markAsDismissed(7596).BottomSheet, obj);
 }

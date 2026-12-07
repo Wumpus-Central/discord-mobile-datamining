@@ -233,6 +233,6 @@ export default function DiscoverFeedSkeleton() {
   }
   obj9.children = tmp19Result;
   obj8.children = closure_7(sharedValue, obj9);
-  obj7.children = closure_7(require("../../../../../_runtime/metro/06867__.js"), obj8);
+  obj7.children = closure_7(require("../../../../../_runtime/metro/06868__.js"), obj8);
   return closure_7(sharedValue, obj7);
 }

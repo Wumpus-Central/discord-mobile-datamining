@@ -2,16 +2,15 @@
 import native from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
-import ButtonHooks from "../../../../design/components/Button/native/ButtonHooks.native.tsx";
 import SelectedChannelActionCreatorsDefault from "../../../../actions/SelectedChannelActionCreators.tsx";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
-import IndicatorDot from "../../../../design/components/IndicatorDot/native/IndicatorDot.native.tsx";
-import _modDef9041 from "../../../../../_runtime/metro/09041__.js";
+import _modDef9042 from "../../../../../_runtime/metro/09042__.js";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
 import VoiceActionUtils from "../../../video_calls/native/VoiceActionUtils.tsx";
-import _modDef13399 from "../../../../../_runtime/metro/13399__.js";
+import _modDef13443 from "../../../../../_runtime/metro/13443__.js";
 import useDockBoxShadowDefault from "useDockBoxShadow.tsx";
 import SoundboardNewSoundsBadgeMobileExperiment from "../../../soundboard/native/SoundboardNewSoundsBadgeMobileExperiment.tsx";
+import SoundboardNewIcon from "../../../../design/components/Icon/native/redesign/generated/SoundboardNewIcon.tsx";
 import useSoundboardConfig from "../hooks/useSoundboardConfig.tsx";
 import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton.tsx";
 import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim.tsx";
@@ -92,50 +91,49 @@ function DockHangUpButton(channelId) {
   const obj = { accessibilityLabel: null, variant: "critical-primary", size: "sm", icon: null, onPress: null };
   const intl = channelId(1113).intl;
   obj.accessibilityLabel = intl.string(channelId(1113).t["6vrfgt"]);
-  obj.icon = _modDef9041;
+  obj.icon = _modDef9042;
   obj.onPress = callback;
-  return closure_9(channelId(8038).IconButton, obj);
+  return closure_9(channelId(8039).IconButton, obj);
 }
 function DockSoundboardButton(disabled) {
   disabled = disabled.disabled;
   ({ channelId, onPress, disabledAccessibilityHint } = disabled);
   const tmp = closure_11();
-  const iconSizeStyles = ButtonHooks.useIconSizeStyles("sm", true);
-  let tmp8Result =
+  const tmp4 =
     SoundboardNewSoundsBadgeMobileExperiment.useShowSoundboardNewSoundsDotMobile(
       channelId,
       "VoicePanelDockSoundboardButton",
     ) && !disabled;
-  const obj3 = { style: tmp.soundboardButton, children: null };
+  const obj2 = { style: tmp.soundboardButton, children: null };
   const intl = util.intl;
   const string = intl.string;
   const t = util.t;
-  if (tmp8Result) {
+  if (tmp4) {
     let stringResult = string(t.D923q4);
   } else {
     stringResult = string(t.ABjMWI);
   }
-  items = [
-    React6(IconButton.IconButton, {
-      accessibilityLabel: stringResult,
-      variant: "secondary",
-      size: "sm",
-      icon: _modDef13399,
-      onPress,
-      disabled,
-      accessibilityHint: disabledAccessibilityHint,
-    }),
-  ];
-  if (tmp8Result) {
-    const obj5 = { style: null, pointerEvents: "none", children: null };
-    const items1 = [tmp.newSoundsDotBox, iconSizeStyles];
-    obj5.style = items1;
-    obj5.children = React6(IndicatorDot.IndicatorDot, { size: "sm" });
-    tmp8Result = React6(View, obj5);
+  const obj3 = {
+    accessibilityLabel: stringResult,
+    variant: "secondary",
+    size: "sm",
+    icon: null,
+    onPress: null,
+    disabled: null,
+    accessibilityHint: null,
+  };
+  if (tmp4) {
+    const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
+    let tmp5Result = React6(SoundboardNewIcon.SoundboardNewIcon, obj4);
+  } else {
+    tmp5Result = _modDef13443;
   }
-  items[1] = tmp8Result;
-  obj3.children = items;
-  return refs(View, obj3);
+  obj3.icon = tmp5Result;
+  obj3.onPress = onPress;
+  obj3.disabled = disabled;
+  obj3.accessibilityHint = disabledAccessibilityHint;
+  obj2.children = React6(IconButton.IconButton, obj3);
+  return React6(View, obj2);
 }
 const View = fn(17).View;
 const InputModes = fn(1071).InputModes;
@@ -143,10 +141,9 @@ const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5186);
 let obj = {
-  actions: { flexDirection: "row", alignItems: "center", gap: fn(11572).DOCK_GAP },
+  actions: { flexDirection: "row", alignItems: "center", gap: fn(11609).DOCK_GAP },
   buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS },
   soundboardButton: { justifyContent: "center", alignItems: "center" },
-  newSoundsDotBox: { position: "absolute", justifyContent: "flex-end", alignItems: "flex-end", direction: "ltr" },
 };
 let closure_11 = createStyles.createStyles(obj);
 let obj3 = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };

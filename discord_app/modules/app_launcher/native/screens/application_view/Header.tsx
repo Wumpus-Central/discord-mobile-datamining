@@ -105,8 +105,8 @@ export default function Header(application) {
   const tmp3 = closure_11();
   let appLauncherIconSource = null;
   if (null != application) {
-    appLauncherIconSource = tmp(12883).getAppLauncherIconSource(application);
-    const tmpResult = tmp(12883);
+    appLauncherIconSource = tmp(12926).getAppLauncherIconSource(application);
+    const tmpResult = tmp(12926);
   }
   let obj = require("initialize");
   let str = require("useToken").useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
@@ -125,7 +125,7 @@ export default function Header(application) {
   const tmp6Result = useAvatarColorDefault(tmp7, str);
   if (null != appLauncherIconSource) {
     let obj2 = { iconSource: appLauncherIconSource, iconBorderRadius: xl, iconSize: 72 };
-    let tmp12 = closure_7(tmp5(12888), obj2);
+    let tmp12 = closure_7(tmp5(12931), obj2);
     let tmp13 = closure_7;
   } else {
     let obj3 = { style: tmp3.loadingIcon };
@@ -235,8 +235,8 @@ export default function Header(application) {
   let str2 = "";
   const animatedStyle3 = require("../../../../../../_runtime/metro/01658__.js").useAnimatedStyle(HeaderTsx4);
   if (null != application) {
-    str2 = tmp(12111).getSectionName(application);
-    const tmpResult14 = tmp(12111);
+    str2 = tmp(12148).getSectionName(application);
+    const tmpResult14 = tmp(12148);
   }
   let result = null != application;
   if (result) {
@@ -285,7 +285,7 @@ export default function Header(application) {
       const obj11 = {
         size: "sm",
         variant: "secondary-overlay",
-        icon: tmp5(5913),
+        icon: tmp5(5914),
         onPress() {
           AnalyticsUtilsDefault.track(AnalyticEvents.APP_LAUNCHER_APPLICATION_LINK_COPIED, {
             application_id: _undefined.id,
@@ -316,13 +316,13 @@ export default function Header(application) {
       };
       const intl = tmp(1113).intl;
       obj11.accessibilityLabel = intl.string(tmp(1113).t.XWDihq);
-      const items15 = [tmp13(tmp(8038).IconButton, obj11)];
+      const items15 = [tmp13(tmp(8039).IconButton, obj11)];
       const obj12 = { application, onAddAppMenuClick };
-      items15[1] = tmp13(tmp5(12974), obj12);
+      items15[1] = tmp13(tmp5(13017), obj12);
       obj10.children = items15;
       tmp38Result = closure_8(tmp39, obj10);
     }
-    tmpResult16 = tmp(12111);
+    tmpResult16 = tmp(12148);
   }
   items11[2] = tmp38Result;
   obj4.children = items11;

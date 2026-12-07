@@ -83,10 +83,10 @@ export default function GetStartedScreen(modalSessionId) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const result = v3(5843).trackAgeVerificationModalClicked(
+              const result = v3(5844).trackAgeVerificationModalClicked(
                 c0,
-                v3(5843).AgeVerificationModalVersion.RETRY,
-                v3(5843).AgeVerificationModalCta.GET_STARTED,
+                v3(5844).AgeVerificationModalVersion.RETRY,
+                v3(5844).AgeVerificationModalCta.GET_STARTED,
               );
               v1 = 1;
               c0 = 1;

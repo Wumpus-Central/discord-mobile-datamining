@@ -26,21 +26,17 @@ class ConjureModelSettingsContent {
       () => ConjureModelSettingsStore.getModelSettings(projectId),
       items1,
     );
-    tierSettings = undefined;
-    if (stateFromStores != null) {
-      tierSettings = stateFromStores.tierSettings;
-    }
-    tmp3 = null;
-    if (null != tierSettings) {
-      tmp4 = jsx;
-      tmp5 = ModelSettingsPicker;
+    tmp2 = null;
+    if (null != stateFromStores) {
+      tmp3 = jsx;
+      tmp4 = ModelSettingsPicker;
       obj1 = { projectId: null, modelSettings: null, tierSettings: null };
       obj1.projectId = projectId;
       obj1.modelSettings = stateFromStores;
       obj1.tierSettings = stateFromStores.tierSettings;
-      tmp3 = jsx(ModelSettingsPicker, obj1);
+      tmp2 = jsx(ModelSettingsPicker, obj1);
     }
-    return tmp3;
+    return tmp2;
   }
 }
 function ModelSettingsPicker(projectId) {
@@ -75,13 +71,13 @@ function ModelSettingsPicker(projectId) {
   } else {
     stringResult = string(tmp8["/rJzr6"]);
   }
-  items3[1] = closure_8(projectId(5707).Text, {
+  items3[1] = closure_8(projectId(5708).Text, {
     variant: "body-xs/normal",
     color: "text-muted",
     children: stringResult,
   });
   obj2.children = items3;
-  return closure_9(projectId(5706).Stack, obj2);
+  return closure_9(projectId(5707).Stack, obj2);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);

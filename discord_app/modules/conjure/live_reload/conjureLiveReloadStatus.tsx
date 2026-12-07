@@ -108,14 +108,23 @@ export { liveReloadProgress };
 export function liveReloadDescription(stateFromStores) {
   const intl = util.intl;
   const stringResult = intl.string(_modDef4338.xjblZt);
-  if ("error" !== stateFromStores.phase) {
-    const tmp6 = liveReloadProgress(stateFromStores.phase, stateFromStores.step);
-    if (null != tmp6) {
-      if (null == tmp6.stepLabel) {
-        let title = tmp6.title;
+  if ("error" === stateFromStores.phase) {
+    const intl3 = util.intl;
+    const tmp3Result = _modDef4338;
+    let str6 = stateFromStores.error;
+    if (str6 == null) {
+      str6 = "";
+    }
+    obj = { error: str6 };
+    return intl3.formatToPlainString(stateFromStores.enabled ? tmp3Result["9YJAIN"] : tmp3Result.JUqlqE, obj);
+  } else {
+    const tmp13 = liveReloadProgress(stateFromStores.phase, stateFromStores.step);
+    if (null != tmp13) {
+      if (null == tmp13.stepLabel) {
+        let title = tmp13.title;
       } else {
         const _HermesInternal2 = HermesInternal;
-        title = "" + tmp6.title + " \u00B7 " + tmp6.stepLabel;
+        title = "" + tmp13.title + " \u00B7 " + tmp13.stepLabel;
       }
     } else {
       let combined = stringResult;
@@ -130,11 +139,4 @@ export function liveReloadDescription(stateFromStores) {
       return combined;
     }
   }
-  const intl3 = util.intl;
-  const tmp3Result = _modDef4338;
-  let error = stateFromStores.error;
-  if (error == null) {
-    error = "";
-  }
-  return intl3.formatToPlainString(stateFromStores.enabled ? tmp3Result["9YJAIN"] : tmp3Result.JUqlqE, { error });
 }

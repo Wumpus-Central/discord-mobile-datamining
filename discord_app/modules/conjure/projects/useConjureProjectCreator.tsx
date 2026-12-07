@@ -111,9 +111,9 @@ export default function useConjureProjectCreator(project) {
         let formatToPlainStringResult = intl.formatToPlainString(_modDef4338.t5RWBS, obj2);
       } else {
         const intl2 = intl(1113).intl;
-        const obj4 = { creator: name, collaborators: intl(13503).getListSummaryLabel(mapped) };
+        const obj4 = { creator: name, collaborators: intl(13547).getListSummaryLabel(mapped) };
         formatToPlainStringResult = intl2.formatToPlainString(_modDef4338["b5uCe/"], obj4);
-        const intlResult = intl(13503);
+        const intlResult = intl(13547);
       }
       obj.label = formatToPlainStringResult;
     }

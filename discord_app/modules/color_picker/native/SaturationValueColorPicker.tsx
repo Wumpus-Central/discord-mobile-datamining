@@ -2,12 +2,12 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import _mod1658 from "../../../../_runtime/metro/01658__.js";
 import _mod1711 from "../../../../_runtime/metro/01711__.js";
-import LinearGradientDefault from "../../../../_runtime/05734_LinearGradient.js";
-import LegacyBaseButton from "../../../../_runtime/06966_LegacyBaseButton.js";
+import LinearGradientDefault from "../../../../_runtime/05735_LinearGradient.js";
 import ColorPickerUtils from "ColorPickerUtils.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
+const require = globalThis.__r;
 const _modDef1658 = _mod1658;
 
 require = fn;
@@ -111,39 +111,55 @@ let closure_14 = {
 let closure_15 = {
   code: '(function SaturationValueColorPickerTsx6(){let[hsvToRgbWorklet,hue,saturation,value,colorBoxWidth,colorBoxHeight]=this.__closure;const rgb=hsvToRgbWorklet({h:hue.get(),s:saturation.get(),v:value.get()});const bgRgb=hsvToRgbWorklet({h:hue.get(),s:0,v:Math.round(1-value.get())});return{backgroundColor:"rgb("+rgb[0]+", "+rgb[1]+", "+rgb[2]+")",transform:[{translateX:colorBoxWidth*saturation.get()},{translateY:colorBoxHeight*(1-value.get())}],borderColor:"rgb("+bgRgb[0]+", "+bgRgb[1]+", "+bgRgb[2]+")"};})',
 };
+let closure_16 = {
+  code: "(function SaturationValueColorPickerTsx7(){let[actionName,saturation,normalizeValue,ACCESSIBILITY_STEP,value,onPanUpdate,scheduleOnRN,onPanFinalize]=this.__closure;switch(actionName){case'saturation-up':saturation.set(normalizeValue(saturation.get()+ACCESSIBILITY_STEP));break;case'saturation-down':saturation.set(normalizeValue(saturation.get()-ACCESSIBILITY_STEP));break;case'brightness-up':value.set(normalizeValue(value.get()+ACCESSIBILITY_STEP));break;case'brightness-down':value.set(normalizeValue(value.get()-ACCESSIBILITY_STEP));break;default:return;}onPanUpdate!=null&&scheduleOnRN(onPanUpdate);onPanFinalize!=null&&scheduleOnRN(onPanFinalize);})",
+};
 size = fn(2);
 let result = size.fileFinishedImporting("modules/color_picker/native/SaturationValueColorPicker.tsx");
 
-export default function SaturationValueColorPicker(arg0) {
-  ({ hue, saturation, value, onPanUpdate } = arg0);
-  ({ onPanFinalize, style, colorBoxStyle, colorBoxInnerStyle, selectorStyle } = arg0);
-  let tmp = closure_8();
-  [first, c1] = noop.useState(0);
-  [first1, c3] = noop.useState(0);
-  [first2, c5] = noop.useState(0);
+export default function SaturationValueColorPicker(value) {
+  ({ hue, saturation } = value);
+  _require = saturation;
+  value = value.value;
+  const onPanUpdate = value.onPanUpdate;
+  const onPanFinalize = value.onPanFinalize;
+  c3 = onPanFinalize;
+  noop = undefined;
+  let first2;
+  ({ style, colorBoxStyle, colorBoxInnerStyle, selectorStyle } = value);
+  let tmp = first2();
+  let tmp2 = c3(noop.useState(0), 2);
+  const first = tmp2[0];
+  noop = first;
+  const tmp4 = c3(noop.useState(0), 2);
+  const first1 = tmp4[0];
+  closure_7 = tmp4[1];
+  const tmp6 = c3(noop.useState(0), 2);
+  first2 = tmp6[0];
+  closure_9 = tmp6[1];
   items = [
     closure_12,
     saturation,
-    ColorPickerUtils.normalizeValue,
+    require("ColorPickerUtils").normalizeValue,
     first,
     value,
     first1,
     onPanUpdate,
-    _mod1711.scheduleOnRN,
+    require("../../../../_runtime/metro/01711__.js").scheduleOnRN,
   ];
-  c0 = undefined;
-  c1 = undefined;
-  c2 = undefined;
+  _require = undefined;
+  importDefault = undefined;
+  dependencyMap = undefined;
   c3 = undefined;
-  c4 = undefined;
+  noop = undefined;
   c5 = undefined;
   c6 = undefined;
   [tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17] = items;
   let obj3 = { onBegin: null, onUpdate: null, onFinalize: null };
   class SaturationValueColorPickerTsx3 {
     constructor(arg0) {
-      result = closure_0.set(closure_1(arg0.x / closure_2));
-      result1 = closure_3.set(1 - closure_1(arg0.y / closure_4));
+      result = closure_0.set(closure_1(value.x / closure_2));
+      result1 = closure_3.set(1 - closure_1(value.y / closure_4));
       if (null != closure_5) {
         tmp4 = closure_6;
         tmp5 = closure_6(tmp3);
@@ -151,7 +167,7 @@ export default function SaturationValueColorPicker(arg0) {
       return;
     }
   }
-  const items1 = [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17];
+  let items1 = [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17];
   SaturationValueColorPickerTsx3.__closure = items1;
   SaturationValueColorPickerTsx3.__workletHash = 12886468679050;
   SaturationValueColorPickerTsx3.__initData = tmp10;
@@ -159,25 +175,25 @@ export default function SaturationValueColorPicker(arg0) {
   const items2 = [
     closure_13,
     saturation,
-    ColorPickerUtils.normalizeValue,
+    require("ColorPickerUtils").normalizeValue,
     first,
     value,
     first1,
     onPanUpdate,
-    _mod1711.scheduleOnRN,
+    require("../../../../_runtime/metro/01711__.js").scheduleOnRN,
   ];
-  c0 = undefined;
-  c1 = undefined;
-  c2 = undefined;
+  _require = undefined;
+  importDefault = undefined;
+  dependencyMap = undefined;
   c3 = undefined;
-  c4 = undefined;
+  noop = undefined;
   c5 = undefined;
   c6 = undefined;
   [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25] = items2;
   class SaturationValueColorPickerTsx4 {
     constructor(arg0) {
-      result = closure_0.set(closure_1(arg0.x / closure_2));
-      result1 = closure_3.set(1 - closure_1(arg0.y / closure_4));
+      result = closure_0.set(closure_1(value.x / closure_2));
+      result1 = closure_3.set(1 - closure_1(value.y / closure_4));
       if (null != closure_5) {
         tmp4 = closure_6;
         tmp5 = closure_6(tmp3);
@@ -190,9 +206,9 @@ export default function SaturationValueColorPicker(arg0) {
   SaturationValueColorPickerTsx4.__workletHash = 11287600813869;
   SaturationValueColorPickerTsx4.__initData = tmp18;
   obj3.onUpdate = SaturationValueColorPickerTsx4;
-  const items4 = [closure_14, onPanFinalize, _mod1711.scheduleOnRN];
-  c0 = undefined;
-  c1 = undefined;
+  const items4 = [closure_14, onPanFinalize, require("../../../../_runtime/metro/01711__.js").scheduleOnRN];
+  _require = undefined;
+  importDefault = undefined;
   [tmp26, tmp27, tmp28] = items4;
   class SaturationValueColorPickerTsx5 {
     constructor() {
@@ -208,13 +224,14 @@ export default function SaturationValueColorPicker(arg0) {
   SaturationValueColorPickerTsx5.__workletHash = 13952547708884;
   SaturationValueColorPickerTsx5.__initData = tmp26;
   obj3.onFinalize = SaturationValueColorPickerTsx5;
-  const panGesture = LegacyBaseButton.usePanGesture(obj3);
-  const items6 = [closure_15, ColorPickerUtils.hsvToRgbWorklet, hue, saturation, value, first, first1];
-  c0 = undefined;
-  c1 = undefined;
-  c2 = undefined;
+  const panGesture = require("LegacyBaseButton").usePanGesture(obj3);
+  let obj2 = require("LegacyBaseButton");
+  const items6 = [closure_15, require("ColorPickerUtils").hsvToRgbWorklet, hue, saturation, value, first, first1];
+  _require = undefined;
+  importDefault = undefined;
+  dependencyMap = undefined;
   c3 = undefined;
-  c4 = undefined;
+  noop = undefined;
   c5 = undefined;
   [tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36] = items6;
   class SaturationValueColorPickerTsx6 {
@@ -242,39 +259,145 @@ export default function SaturationValueColorPicker(arg0) {
   SaturationValueColorPickerTsx6.__closure = items7;
   SaturationValueColorPickerTsx6.__workletHash = 2440308818282;
   SaturationValueColorPickerTsx6.__initData = tmp30;
-  const animatedStyle = _mod1658.useAnimatedStyle(SaturationValueColorPickerTsx6);
-  const callback = noop.useCallback((nativeEvent) => {
+  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+    SaturationValueColorPickerTsx6,
+  );
+  const callback = obj.useCallback((nativeEvent) => {
     const layout = nativeEvent.nativeEvent.layout;
-    _undefined2(layout.width);
-    _undefined4(layout.height);
+    _undefined6(layout.width);
+    closure_7(layout.height);
   }, []);
   const items8 = [first2, first, first1];
-  const callback1 = noop.useCallback((nativeEvent) => {
-    _undefined5(nativeEvent.nativeEvent.layout.width);
+  const callback1 = obj.useCallback((nativeEvent) => {
+    closure_9(nativeEvent.nativeEvent.layout.width);
+  }, []);
+  const memo = obj.useMemo(() => {
+    const size = { height: c6 + first2, width: c4 + first2 };
+    return size;
+  }, items8);
+  const items9 = [saturation, value, onPanUpdate, onPanFinalize];
+  const memo1 = obj.useMemo(() => {
+    const obj = { name: "saturation-up", label: null };
+    const intl = _undefined(_undefined3[11]).intl;
+    obj.label = intl.string(_undefined(_undefined3[11]).t.zCUVwC);
+    items = [obj, , ,];
+    const obj2 = { name: "saturation-down", label: null };
+    const intl2 = _undefined(_undefined3[11]).intl;
+    obj2.label = intl2.string(_undefined(_undefined3[11]).t["4tgZFj"]);
+    items[1] = obj2;
+    const obj3 = { name: "brightness-up", label: null };
+    const intl3 = _undefined(_undefined3[11]).intl;
+    obj3.label = intl3.string(_undefined(_undefined3[11]).t.lmPwG5);
+    items[2] = obj3;
+    const obj4 = { name: "brightness-down", label: null };
+    const intl4 = _undefined(_undefined3[11]).intl;
+    obj4.label = intl4.string(_undefined(_undefined3[11]).t.THciW3);
+    items[3] = obj4;
+    return items;
   }, []);
   let result = first2 / 2;
   let obj4 = { style: null, children: null };
-  const items9 = [
-    tmp.container,
-    style,
-    noop.useMemo(() => {
-      const size = { height: c2 + c4, width: c0 + c4 };
-      return size;
-    }, items8),
-  ];
-  obj4.style = items9;
+  const items10 = [tmp.container, style, memo];
+  obj4.style = items10;
+  const callback2 = obj.useCallback((nativeEvent) => {
+    items = [
+      closure_16,
+      nativeEvent.nativeEvent.actionName,
+      c0,
+      ColorPickerUtils.normalizeValue,
+      0.05,
+      c1,
+      c2,
+      _mod1711.scheduleOnRN,
+      c3,
+    ];
+    c0 = undefined;
+    c1 = undefined;
+    c2 = undefined;
+    c3 = undefined;
+    c4 = undefined;
+    c5 = undefined;
+    c6 = undefined;
+    c7 = undefined;
+    [tmp, tmp2, tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9] = items;
+    class SaturationValueColorPickerTsx7 {
+      constructor() {
+        tmp = closure_0;
+        if ("saturation-up" === closure_0) {
+          tmp14 = closure_1;
+          tmp15 = closure_2;
+          tmp16 = closure_3;
+          result = closure_1.set(closure_2(closure_1.get() + closure_3));
+        } else {
+          str3 = "saturation-down";
+          if ("saturation-down" === tmp) {
+            tmp10 = closure_1;
+            tmp11 = closure_2;
+            tmp12 = closure_3;
+            result1 = closure_1.set(closure_2(closure_1.get() - closure_3));
+          } else {
+            str = "brightness-up";
+            if ("brightness-up" === tmp) {
+              tmp6 = closure_4;
+              tmp7 = closure_2;
+              tmp8 = closure_3;
+              result2 = closure_4.set(closure_2(closure_4.get() + closure_3));
+            } else {
+              str2 = "brightness-down";
+              if ("brightness-down" === tmp) {
+                tmp2 = closure_4;
+                tmp3 = closure_2;
+                tmp4 = closure_3;
+                result3 = closure_4.set(closure_2(closure_4.get() - closure_3));
+              } else {
+                return;
+              }
+            }
+          }
+        }
+        if (null != closure_5) {
+          tmp19 = closure_6;
+          tmp20 = closure_6(tmp18);
+        }
+        if (null != closure_7) {
+          tmp22 = closure_6;
+          tmp23 = closure_6(tmp21);
+        }
+        return;
+      }
+    }
+    const items1 = [tmp2, tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9];
+    SaturationValueColorPickerTsx7.__closure = items1;
+    SaturationValueColorPickerTsx7.__workletHash = 5122729182483;
+    SaturationValueColorPickerTsx7.__initData = tmp;
+    _mod1711.scheduleOnUI(SaturationValueColorPickerTsx7);
+  }, items9);
   const obj5 = { gesture: panGesture, children: null };
-  const tmp8Result = _mod1658;
-  obj5.children = timestampProducer(View, {
-    onLayout: callback,
-    hitSlop: { top: result, bottom: result, left: result, right: result },
-    children: timestampProducer(ColorBox, { hue, colorBoxStyle, colorBoxInnerStyle }),
-  });
-  const items10 = [timestampProducer(LegacyBaseButton.GestureDetector, obj5)];
+  const obj6 = {
+    accessible: true,
+    accessibilityLabel: null,
+    accessibilityHint: null,
+    accessibilityActions: null,
+    onAccessibilityAction: null,
+    onLayout: null,
+    hitSlop: null,
+    children: null,
+  };
+  let intl = tmp8(1113).intl;
+  obj6.accessibilityLabel = intl.string(require("util").t.l0mChp);
+  let intl2 = tmp8(1113).intl;
+  obj6.accessibilityHint = intl2.string(require("util").t.X2x0MF);
+  obj6.accessibilityActions = memo1;
+  obj6.onAccessibilityAction = callback2;
+  obj6.onLayout = callback;
+  obj6.hitSlop = { top: result, bottom: result, left: result, right: result };
+  obj6.children = c6(ColorBox, { hue, colorBoxStyle, colorBoxInnerStyle });
+  obj5.children = c6(c5, obj6);
+  const items11 = [c6(require("LegacyBaseButton").GestureDetector, obj5)];
   const obj7 = { onLayout: callback1, pointerEvents: "box-none", style: null };
-  const items11 = [tmp.selector, animatedStyle, selectorStyle];
-  obj7.style = items11;
-  items10[1] = timestampProducer(_modDef1658.View, obj7);
-  obj4.children = items10;
-  return metroImportDefault(View, obj4);
+  const items12 = [tmp.selector, animatedStyle, selectorStyle];
+  obj7.style = items12;
+  items11[1] = c6(_modDef1658.View, obj7);
+  obj4.children = items11;
+  return closure_7(c5, obj4);
 }

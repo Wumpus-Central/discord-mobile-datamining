@@ -1,7 +1,7 @@
 // discord_app/modules/checkpoint/native/components/CheckpointBackground.tsx
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-let closure_3 = fn(6118).CHECKPOINT_BACKGROUND_GRADIENT;
+let closure_3 = fn(6119).CHECKPOINT_BACKGROUND_GRADIENT;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
@@ -23,7 +23,7 @@ export default function CheckpointBackground(gradientStartColor) {
     return items;
   }, items);
   const items1 = [
-    closure_5(gradientStartColor(5734), {
+    closure_5(gradientStartColor(5735), {
       colors: memo,
       start: VerticalGradient.START,
       end: VerticalGradient.END,
@@ -31,10 +31,10 @@ export default function CheckpointBackground(gradientStartColor) {
     }),
   ];
   const obj3 = { source: null, style: null, resizeMode: "cover" };
-  const obj4 = { uri: gradientStartColor(12489) };
+  const obj4 = { uri: gradientStartColor(12533) };
   obj3.source = obj4;
   obj3.style = tmp2.background;
-  items1[1] = closure_5(gradientStartColor(5903), obj3);
+  items1[1] = closure_5(gradientStartColor(5904), obj3);
   obj.children = items1;
   return closure_7(closure_6, obj);
 }

@@ -386,9 +386,9 @@ const React5 = createStyles.createStyles((arg0, arg1, arg2, arg3) => {
   obj2.trailingText = { flexShrink: 1, marginStart: num5 };
   return obj2;
 });
-TableRow.Icon = fn(6811).TableRowIcon;
-TableRow.Arrow = fn(6812).TableRowArrow;
-TableRow.TrailingText = fn(6814).TableRowTrailingText;
+TableRow.Icon = fn(6812).TableRowIcon;
+TableRow.Arrow = fn(6813).TableRowArrow;
+TableRow.TrailingText = fn(6815).TableRowTrailingText;
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableRow.native.tsx");
 

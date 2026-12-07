@@ -7,8 +7,8 @@ const Image = _mod17.Image;
 const MessageEmbedTypes = Constants.MessageEmbedTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/EmbedUtils.tsx");
 
-export function getAssetUriForEmbed(Image) {
-  return Image.resolveAssetSource(Image).uri;
+export function getAssetUriForEmbed(avatarSource) {
+  return Image.resolveAssetSource(avatarSource).uri;
 }
 export function isWebviewVideo(video) {
   video = video.video;

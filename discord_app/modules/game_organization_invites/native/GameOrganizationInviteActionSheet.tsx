@@ -71,8 +71,8 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   obj3.linked_guild_id = guildId;
   obj2.properties = obj3;
   useTrackImpressionDefault(obj2);
-  const data = guildId(15279).useLinkedGameOrganization(guildId).data;
-  const tmp6Result = guildId(15279);
+  const data = guildId(15323).useLinkedGameOrganization(guildId).data;
+  const tmp6Result = guildId(15323);
   const items1 = [GameOrganizationStore];
   const items2 = [guildId];
   const stateFromStores1 = guildId(504).useStateFromStores(
@@ -116,8 +116,8 @@ export default function GameOrganizationInviteActionSheet(guildId) {
   }
   obj9.children = intl4.formatToPlainString(_modDef2678.EnTIIr, { displayNoun: str3 });
   const items3 = [
-    closure_6(guildId(5707).Heading, obj9),
-    closure_6(guildId(5707).Text, {
+    closure_6(guildId(5708).Heading, obj9),
+    closure_6(guildId(5708).Text, {
       variant: "body-sm/medium",
       color: "text-muted",
       style: tmp.centeredText,
@@ -125,7 +125,7 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     }),
   ];
   obj8.children = items3;
-  const items4 = [closure_7(guildId(5706).Stack, obj8)];
+  const items4 = [closure_7(guildId(5707).Stack, obj8)];
   const obj11 = { size: "md", round: true, onChange: search, placeholder: null };
   const intl5 = tmp6(1113).intl;
   let str4 = stateFromStores1;
@@ -133,9 +133,9 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     str4 = "other";
   }
   obj11.placeholder = intl5.formatToPlainString(_modDef2678.cRK6SQ, { displayNoun: str4 });
-  items4[1] = closure_6(guildId(7363).SearchBar, obj11);
+  items4[1] = closure_6(guildId(7364).SearchBar, obj11);
   obj7.children = items4;
-  obj6.header = closure_7(guildId(5706).Stack, obj7);
+  obj6.header = closure_7(guildId(5707).Stack, obj7);
   if (isLoading) {
     let tmp14Result = closure_6(Loading, {});
   } else if (hasNoFriends) {
@@ -146,5 +146,5 @@ export default function GameOrganizationInviteActionSheet(guildId) {
     tmp14Result = closure_6(GameOrganizationInviteListDefault, obj13);
   }
   obj6.children = tmp14Result;
-  return closure_6(guildId(7650).ActionSheet, obj6);
+  return closure_6(guildId(7651).ActionSheet, obj6);
 }

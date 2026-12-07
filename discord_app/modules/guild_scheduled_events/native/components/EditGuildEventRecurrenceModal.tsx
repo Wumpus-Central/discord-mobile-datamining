@@ -106,13 +106,13 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   const tmp3 = useEventExceptionDefault(recurrenceId, guildEvent.id);
   dependencyMap = tmp3;
   const tmp2 = useSafeAreaInsetsDefault();
-  const baseScheduleForRecurrence = guildEvent(9069).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
-  let obj = guildEvent(9069);
-  const scheduleForRecurrenceWithException = guildEvent(9069).getScheduleForRecurrenceWithException(
+  const baseScheduleForRecurrence = guildEvent(9070).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
+  let obj = guildEvent(9070);
+  const scheduleForRecurrenceWithException = guildEvent(9070).getScheduleForRecurrenceWithException(
     baseScheduleForRecurrence,
     tmp3,
   );
-  let obj2 = guildEvent(9069);
+  let obj2 = guildEvent(9070);
   [c5, c6] = noop.useState(scheduleForRecurrenceWithException);
   [first, closure_8] = noop.useState(null);
   const tmp9 = _slicedToArray(
@@ -149,10 +149,10 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
     return applyArgumentsResult;
   };
   obj3.disabled = null != first;
-  const action = closure_8(guildEvent(5721).Button, obj3);
+  const action = closure_8(guildEvent(5722).Button, obj3);
   let obj5 = {
     style: null,
-    children: closure_8(guildEvent(7311).Navigator, {
+    children: closure_8(guildEvent(7312).Navigator, {
       screens: {
         [closure_11.TIME]: {
           title: "",

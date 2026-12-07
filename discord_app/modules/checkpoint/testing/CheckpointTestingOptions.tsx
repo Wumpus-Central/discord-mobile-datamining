@@ -2,7 +2,7 @@
 import _modDef3560 from "CheckpointTesting.messages.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 
-let closure_2 = fn(15770).getCheckpointMitigationMock;
+let closure_2 = fn(15826).getCheckpointMitigationMock;
 const items = [
   {
     id: "open",
@@ -11,7 +11,7 @@ const items = [
       const tmp = c2();
       const merged = Object.assign(tmp);
       const merged1 = Object.assign(UNAVAILABLE);
-      return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
+      return UNAVAILABLE(12531).openCheckpoint("qa_menu", {});
     },
   },
   ,
@@ -47,7 +47,7 @@ let closure_3 = asyncGeneratorStep(async () => {
           closure_0 = tmp4;
           c1 = 1;
           c2 = 1;
-          const obj5 = { value: UNAVAILABLE(12490).resetCheckpoint(), done: false };
+          const obj5 = { value: UNAVAILABLE(12534).resetCheckpoint(), done: false };
           return obj5;
         }
       } else if (arg0 === 1) {
@@ -88,7 +88,7 @@ obj2.action = function action() {
   return applyArgumentsResult;
 };
 items[1] = obj2;
-fn(15771).CheckpointMocks.FAKE_DATA;
+fn(15827).CheckpointMocks.FAKE_DATA;
 items[2] = {
   id: "open-fake-data",
   label: _modDef3560.kPBZ5M,
@@ -96,10 +96,10 @@ items[2] = {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12531).openCheckpoint("qa_menu", {});
   },
 };
-fn(15771).CheckpointMocks.GLOBAL_STATS;
+fn(15827).CheckpointMocks.GLOBAL_STATS;
 items[3] = {
   id: "open-global-stats",
   label: _modDef3560.UwiUbM,
@@ -107,10 +107,10 @@ items[3] = {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12531).openCheckpoint("qa_menu", {});
   },
 };
-fn(15771).CheckpointMocks.ZERO_STATS;
+fn(15827).CheckpointMocks.ZERO_STATS;
 items[4] = {
   id: "open-zero-stats",
   label: _modDef3560.BYW9oX,
@@ -118,11 +118,11 @@ items[4] = {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12531).openCheckpoint("qa_menu", {});
   },
 };
 const items1 = [...items];
-const UNAVAILABLE = fn(15771).CheckpointMocks.UNAVAILABLE;
+const UNAVAILABLE = fn(15827).CheckpointMocks.UNAVAILABLE;
 let obj = {
   id: "open",
   label: _modDef3560.yLZjcu,
@@ -130,7 +130,7 @@ let obj = {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12531).openCheckpoint("qa_menu", {});
   },
 };
 const items2 = [
@@ -141,7 +141,7 @@ const items2 = [
       const tmp = c2();
       const merged = Object.assign(tmp);
       const merged1 = Object.assign(UNAVAILABLE);
-      return UNAVAILABLE(12487).openCheckpoint("qa_menu", {});
+      return UNAVAILABLE(12531).openCheckpoint("qa_menu", {});
     },
   },
 ];

@@ -111,7 +111,7 @@ export function usePaginatedMemberApplications(guildId) {
                   const merged = Object.assign(tmp66);
                   limit = 3;
                   c7 = 1;
-                  const obj6 = { value: guildJoinRequests(6599).fetchGuildJoinRequests(obj5), done: false };
+                  const obj6 = { value: guildJoinRequests(6600).fetchGuildJoinRequests(obj5), done: false };
                   return obj6;
                 }
               }
@@ -121,7 +121,7 @@ export function usePaginatedMemberApplications(guildId) {
             if (2 === tmp8) {
               ref = 1;
               closure_130_4 = tmp74;
-              const aPIError = new guildId(5860).APIError(closure_130_4);
+              const aPIError = new guildId(5861).APIError(closure_130_4);
               closure_130_3 = aPIError;
               tmp74(closure_130_3.getAnyErrorMessage());
             } else if (arg0 === 1) {

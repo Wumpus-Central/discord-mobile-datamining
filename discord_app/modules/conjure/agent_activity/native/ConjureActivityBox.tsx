@@ -7,7 +7,7 @@ import ConjureSubagentMark from "ConjureSubagentMark.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const ConjureNativeStepImagesDefault = tmp5(19168);
+const ConjureNativeStepImagesDefault = tmp5(19213);
 require = fn;
 function TurnStatusLine(epoch) {
   ({ projectId: require, tree, turnActive } = epoch);
@@ -224,7 +224,7 @@ function TimelineRow(inGutter) {
     trailing: null,
   };
   let tmp7 = ConjureNativeStatusLineDefault;
-  obj.line = node(19038).describeNode(node);
+  obj.line = node(19083).describeNode(node);
   obj.live = flag2;
   let tmp9 = !flag2;
   if (!flag2) {
@@ -245,10 +245,10 @@ function TimelineRow(inGutter) {
     let obj3 = {
       variant: "body-xs/normal",
       color: "text-subtle",
-      children: node(10758).describeDuration(node.durationMs),
+      children: node(10794).describeDuration(node.durationMs),
     };
-    tmp4Result = closure_6(node(5707).Text, obj3);
-    const tmp8Result = node(10758);
+    tmp4Result = closure_6(node(5708).Text, obj3);
+    const tmp8Result = node(10794);
   }
   obj.trailing = tmp4Result;
   const children = [closure_6(tmp7, obj), ,];
@@ -304,15 +304,15 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);
 let obj2 = {
-  activityBox: { marginLeft: -fn(19083).RAIL_INDENT },
+  activityBox: { marginLeft: -fn(19128).RAIL_INDENT },
   activityDetail: null,
   stepDetail: null,
   stepLine: null,
   stepCommand: null,
 };
-let obj3 = { marginLeft: -fn(19083).RAIL_INDENT };
-obj2.activityDetail = { paddingLeft: fn(19083).RAIL_INDENT };
-let obj4 = { paddingLeft: fn(19083).RAIL_INDENT };
+let obj3 = { marginLeft: -fn(19128).RAIL_INDENT };
+obj2.activityDetail = { paddingLeft: fn(19128).RAIL_INDENT };
+let obj4 = { paddingLeft: fn(19128).RAIL_INDENT };
 obj2.stepDetail = {
   marginTop: nativeDefault.space.PX_4,
   paddingLeft: nativeDefault.space.PX_12,

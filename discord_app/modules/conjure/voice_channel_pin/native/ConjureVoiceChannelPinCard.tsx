@@ -16,7 +16,7 @@ function ConjureVoiceChannelPinForm(projectId) {
   channels = undefined;
   dependencyMap = undefined;
   const tmp = closure_10();
-  const conjureVoiceChannelPinForm = channels(19103).useConjureVoiceChannelPinForm(projectId.projectId);
+  const conjureVoiceChannelPinForm = channels(19148).useConjureVoiceChannelPinForm(projectId.projectId);
   ({ guildId, channels } = conjureVoiceChannelPinForm);
   const selected = conjureVoiceChannelPinForm.selected;
   ({ setPicked: c2, pinning } = conjureVoiceChannelPinForm);
@@ -27,27 +27,27 @@ function ConjureVoiceChannelPinForm(projectId) {
   }
   let channelIconWithGuild = null;
   if (null != selected) {
-    channelIconWithGuild = tmp2(6697).getChannelIconWithGuild(selected, guild);
-    const tmp2Result = tmp2(6697);
+    channelIconWithGuild = tmp2(6698).getChannelIconWithGuild(selected, guild);
+    const tmp2Result = tmp2(6698);
   }
   let obj2 = { variant: "body-sm/normal", color: "text-default", children: null };
   let intl = tmp2(1113).intl;
   obj2.children = intl.string(selected(4338)["1vVBAw"]);
-  items = [closure_7(channels(5707).Text, obj2), , ,];
+  items = [closure_7(channels(5708).Text, obj2), , ,];
   if (channels.length > 0) {
     let obj3 = { hasIcons: null != channelIconWithGuild, children: null };
     if (null == selected) {
       const intl3 = tmp2(1113).intl;
       let stringResult = intl3.string(tmp11(4338)["9+dfPT"]);
     } else {
-      stringResult = tmp2(5803).computeChannelName(selected, UserStore, RelationshipStore);
-      const tmp2Result2 = tmp2(5803);
+      stringResult = tmp2(5804).computeChannelName(selected, UserStore, RelationshipStore);
+      const tmp2Result2 = tmp2(5804);
     }
     let obj4 = { label: stringResult, icon: null, arrow: true, disabled: null, onPress: null };
     let tmp10Result;
     if (null != channelIconWithGuild) {
       const obj5 = { source: channelIconWithGuild };
-      tmp10Result = closure_7(tmp2(6811).TableRowIcon, obj5);
+      tmp10Result = closure_7(tmp2(6812).TableRowIcon, obj5);
     }
     obj4.icon = tmp10Result;
     obj4.disabled = pinning;
@@ -68,13 +68,13 @@ function ConjureVoiceChannelPinForm(projectId) {
       obj2.content = metroImportDefault(ChannelPickerActionSheetDefault, obj3);
       obj.showActionSheet(obj2);
     };
-    obj3.children = closure_7(tmp2(6799).TableRow, obj4);
-    let tmp10Result4 = closure_7(tmp2(6890).TableRowGroup, obj3);
+    obj3.children = closure_7(tmp2(6800).TableRow, obj4);
+    let tmp10Result4 = closure_7(tmp2(6891).TableRowGroup, obj3);
   } else {
     const obj6 = { variant: "body-sm/normal", color: "text-muted", children: null };
     const intl2 = tmp2(1113).intl;
     obj6.children = intl2.string(tmp11(4338).JVUsIY);
-    tmp10Result4 = closure_7(tmp2(5707).Text, obj6);
+    tmp10Result4 = closure_7(tmp2(5708).Text, obj6);
   }
   items[1] = tmp10Result4;
   let tmp10Result5 = null;
@@ -82,7 +82,7 @@ function ConjureVoiceChannelPinForm(projectId) {
     const obj7 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };
     const intl4 = tmp2(1113).intl;
     obj7.children = intl4.string(tmp11(4338).d7EeAm);
-    tmp10Result5 = closure_7(tmp2(5707).Text, obj7);
+    tmp10Result5 = closure_7(tmp2(5708).Text, obj7);
   }
   items[2] = tmp10Result5;
   const obj8 = { style: tmp.actions, children: null };
@@ -91,7 +91,7 @@ function ConjureVoiceChannelPinForm(projectId) {
   obj9.text = intl5.string(selected(4338).Iw0l8o);
   obj9.disabled = pinning;
   obj9.onPress = skip;
-  const items1 = [closure_7(channels(5721).Button, obj9)];
+  const items1 = [closure_7(channels(5722).Button, obj9)];
   let tmp10Result6 = null;
   if (channels.length > 0) {
     const obj10 = { variant: "primary", size: "sm", text: null, disabled: null, loading: null, onPress: null };
@@ -100,7 +100,7 @@ function ConjureVoiceChannelPinForm(projectId) {
     obj10.disabled = null == selected;
     obj10.loading = pinning;
     obj10.onPress = pin;
-    tmp10Result6 = closure_7(tmp2(5721).Button, obj10);
+    tmp10Result6 = closure_7(tmp2(5722).Button, obj10);
   }
   const obj11 = { children: null };
   items1[1] = tmp10Result6;

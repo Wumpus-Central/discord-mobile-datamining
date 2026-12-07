@@ -35,13 +35,13 @@ const set = new Set(items);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/shared/ConjureUtils.tsx");
 
-export function conjureSettingsGuildId(project, stateFromStores) {
+export function conjureSettingsGuildId(project, arg1) {
   let tmp = null;
   if (null != project) {
     tmp = null;
     if ("guild" === project.install_scope) {
       let preview_guild_id = null;
-      if (stateFromStores) {
+      if (arg1) {
         preview_guild_id = project.preview_guild_id;
       }
       if (preview_guild_id == null) {

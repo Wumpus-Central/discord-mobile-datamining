@@ -1,7 +1,7 @@
 // discord_app/modules/user_profile/native/useSheetDismissPointerEvents.tsx
 import _mod1658 from "../../../../_runtime/metro/01658__.js";
-import BottomSheetModal from "../../../../_runtime/06938_BottomSheetModal.js";
-import LegacyBaseButton from "../../../../_runtime/06966_LegacyBaseButton.js";
+import BottomSheetModal from "../../../../_runtime/06939_BottomSheetModal.js";
+import LegacyBaseButton from "../../../../_runtime/06967_LegacyBaseButton.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 let closure_2 = {

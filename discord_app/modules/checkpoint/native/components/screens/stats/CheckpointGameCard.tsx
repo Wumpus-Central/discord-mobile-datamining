@@ -9,7 +9,7 @@ import GameStore from "../../../../../games/GameStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const CheckpointConstants = fn(6118);
+const CheckpointConstants = fn(6119);
 ({ CHECKPOINT_DARK_CYAN, CHECKPOINT_PRIMARY, CHECKPOINT_WHITE } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
@@ -66,7 +66,7 @@ export function CheckpointGameCard(game) {
     const items2 = [,];
     ({ coverImage: arr3[0], unknownCover: arr3[1] } = tmp);
     obj6.style = items2;
-    obj6.children = closure_5(id(8152).UnknownGameIcon, { size: "lg" });
+    obj6.children = closure_5(id(8153).UnknownGameIcon, { size: "lg" });
     tmp9 = closure_5(View, obj6);
   }
   const items3 = [tmp9, children];

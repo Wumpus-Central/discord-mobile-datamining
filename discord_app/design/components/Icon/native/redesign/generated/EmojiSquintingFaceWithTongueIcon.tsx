@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/EmojiSquintingFaceWithTongueIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod17392 from "../../../../../../../_runtime/metro/17392__.js";
+import _mod17441 from "../../../../../../../_runtime/metro/17441__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiSquintingFaceWithTongueIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17392, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17441, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

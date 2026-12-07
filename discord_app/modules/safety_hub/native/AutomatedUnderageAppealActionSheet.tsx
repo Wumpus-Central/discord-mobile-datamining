@@ -12,7 +12,7 @@ import SafetyHubStore from "../SafetyHubStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(7980);
+const SafetyHubConstants = fn(7981);
 ({ AGE_APPEAL_ACTION_SHEET_NAME: closure_6, SafetyHubLinks: metroImportDefault } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -120,16 +120,16 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
   const obj8 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = onClose(1113).intl;
   obj8.children = intl.string(onClose(1113).t["9SDLnj"]);
-  const items5 = [closure_8(onClose(5707).Text, obj8)];
+  const items5 = [closure_8(onClose(5708).Text, obj8)];
   const obj9 = { variant: "heading-sm/medium", color: "text-default", children: null };
   const intl2 = onClose(1113).intl;
   obj9.children = intl2.string(onClose(1113).t["yvx//1"]);
-  items5[1] = closure_8(onClose(5707).Text, obj9);
+  items5[1] = closure_8(onClose(5708).Text, obj9);
   obj7.children = items5;
   const items6 = [closure_9(callback, obj7), , ,];
   const obj10 = { children: null };
   let obj2 = onClose(504);
-  obj10.children = closure_8(onClose(6890).TableRowGroup, {
+  obj10.children = closure_8(onClose(6891).TableRowGroup, {
     hasIcons: true,
     children: items.map((item, index) => {
       ({ title, description } = item);
@@ -155,8 +155,8 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
   obj14.onPress = function openForm() {
     return classificationId(number[19]).openURL(constants.AGE_VERIFICATION_LINK);
   };
-  obj13.children = closure_8(onClose(6799).TableRow, obj14);
-  obj12.children = closure_8(onClose(6890).TableRowGroup, obj13);
+  obj13.children = closure_8(onClose(6800).TableRow, obj14);
+  obj12.children = closure_8(onClose(6891).TableRowGroup, obj13);
   items6[2] = closure_8(callback, obj12);
   const obj15 = { style: tmp.footer, children: null };
   const obj16 = {
@@ -169,15 +169,15 @@ export default function AutomatedUnderageAppealActionSheet(onClose) {
   };
   const intl6 = onClose(1113).intl;
   obj16.text = intl6.string(onClose(1113).t["54b8V0"]);
-  const items7 = [closure_8(onClose(5721).Button, obj16)];
+  const items7 = [closure_8(onClose(5722).Button, obj16)];
   const obj17 = { variant: "heading-xs/medium", color: "text-subtle", style: tmp.learnMore, children: null };
   const intl7 = onClose(1113).intl;
   obj17.children = intl7.format(onClose(1113).t.ZbWsOF, { learnMoreLink: constants.LEARN_MORE_UU_APPEAL_LINK });
-  items7[1] = closure_8(onClose(5707).Text, obj17);
+  items7[1] = closure_8(onClose(5708).Text, obj17);
   obj15.children = items7;
   items6[3] = closure_9(callback, obj15);
   obj5.children = items6;
   obj4.children = closure_9(callback, obj5);
-  obj3.children = closure_8(onClose(6938).BottomSheetScrollView, obj4);
-  return closure_8(onClose(7595).BottomSheet, obj3);
+  obj3.children = closure_8(onClose(6939).BottomSheetScrollView, obj4);
+  return closure_8(onClose(7596).BottomSheet, obj3);
 }

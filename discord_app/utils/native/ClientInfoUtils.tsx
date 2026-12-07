@@ -9,10 +9,10 @@ export function getConstants() {
 }
 export function getBuildNumberLabel() {
   items = ["0", "123456", "1234567890"];
-  let str = "35820700000000";
-  if (items.includes("35820700000000")) {
+  let str = "35920100000000";
+  if (items.includes("35920100000000")) {
     const _HermesInternal = HermesInternal;
-    str = "dev (" + "35820700000000" + ")";
+    str = "dev (" + "35920100000000" + ")";
   }
   return str;
 }

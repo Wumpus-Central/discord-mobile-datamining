@@ -1,7 +1,7 @@
 // discord_app/components_native/channel_settings/ChannelSettingsPermissionsList.tsx
 import nativeDefault from "../../../discord_common/js/packages/tokens/native.tsx";
 import Server from "../../flow/Server.tsx";
-import fuzzysearchDefault from "../../../_runtime/06576_fuzzysearch.js";
+import fuzzysearchDefault from "../../../_runtime/06577_fuzzysearch.js";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import noop from "../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../stores/ChannelStore.tsx";
@@ -187,7 +187,7 @@ export default noop.memo(function ChannelSettingsPermissionsList(channelId) {
     }
   }, items6);
   const items7 = [guildId, rows, rows1, callback, type, rowContentHeight];
-  const obj5 = { style: tmp.container, children: null };
+  let obj5 = { style: tmp.container, children: null };
   const obj6 = { style: tmp.containerSearchBar, children: null };
   const callback1 = obj2.useCallback((arg0, arg1) => {
     if (null == guildId) {
@@ -195,8 +195,10 @@ export default noop.memo(function ChannelSettingsPermissionsList(channelId) {
     } else if (constants.ROLE === tmp) {
       let id = tmp13;
       const obj2 = { arrow: true, end: tmp19, label: null, onPress: null, start: null };
+      const obj5 = { name: null, color: null, colors: null, guildId: null };
       ({ name: obj3.name, colorString: obj3.color, colorStrings: obj3.colors } = rows1[arg1]);
-      obj2.label = closure_1_13(channelId(stateFromStores[19]).RoleLabel, { name: null, color: null, colors: null });
+      obj5.guildId = guildId;
+      obj2.label = closure_1_13(channelId(stateFromStores[19]).RoleLabel, obj5);
       obj2.onPress = function onPress() {
         callback(id.id, Server.PermissionOverwriteType.ROLE);
       };
@@ -208,7 +210,7 @@ export default noop.memo(function ChannelSettingsPermissionsList(channelId) {
         arrow: true,
         contentHeight: rowContentHeight,
         end: tmp19,
-        guildId: tmp6,
+        guildId,
         userId: id,
         onPress() {
           callback(id, Server.PermissionOverwriteType.MEMBER);

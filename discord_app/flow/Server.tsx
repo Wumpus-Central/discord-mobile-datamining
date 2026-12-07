@@ -147,6 +147,8 @@ export const ComponentType = {
   [25]: "OVERFLOW_MENU",
   MENU_ACTION_ITEM: 26,
   [26]: "MENU_ACTION_ITEM",
+  COLOR_PICKER: 28,
+  [28]: "COLOR_PICKER",
 };
 export const ButtonStyle = {
   PRIMARY: 1,
@@ -164,6 +166,18 @@ export const ButtonStyle = {
 };
 export const MenuActionItemStyle = { DEFAULT: 1, [1]: "DEFAULT", DANGER: 2, [2]: "DANGER", LINK: 3, [3]: "LINK" };
 export const TextInputComponentStyle = { SMALL: 1, [1]: "SMALL", PARAGRAPH: 2, [2]: "PARAGRAPH" };
+export const ThumbnailSize = {
+  LARGE_RESPONSIVE: 0,
+  [0]: "LARGE_RESPONSIVE",
+  LARGE: 1,
+  [1]: "LARGE",
+  MEDIUM_RESPONSIVE: 2,
+  [2]: "MEDIUM_RESPONSIVE",
+  MEDIUM: 3,
+  [3]: "MEDIUM",
+  SMALL: 4,
+  [4]: "SMALL",
+};
 export const SeparatorSpacingSize = { SMALL: 1, [1]: "SMALL", LARGE: 2, [2]: "LARGE" };
 export const InvoiceDiscountTypes = {
   SUBSCRIPTION_PLAN: 1,

@@ -6,7 +6,7 @@ import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.t
 import _modDef1658 from "../../../../_runtime/metro/01658__.js";
 import ColorUtils from "../../../utils/ColorUtils.tsx";
 import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
-import LinearGradientDefault from "../../../../_runtime/05734_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05735_LinearGradient.js";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import LottieAnimationViewDefault from "../../../components_native/common/LottieAnimationView.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
@@ -59,8 +59,8 @@ function BackgroundImageGradient(uri) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const OnboardingPromptType = fn(7412).OnboardingPromptType;
-let closure_15 = fn(7408).GuildOnboardingModalStates;
+const OnboardingPromptType = fn(7413).OnboardingPromptType;
+let closure_15 = fn(7409).GuildOnboardingModalStates;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_16, MarketingURLs: closure_17, Routes: closure_18 } = Constants);
 const jsxProd = fn(21);
@@ -72,7 +72,7 @@ let obj2 = {
     display: "flex",
     flex: 1,
     flexGrow: 1,
-    marginTop: fn(6885).NAV_BAR_HEIGHT,
+    marginTop: fn(6886).NAV_BAR_HEIGHT,
     marginBottom: nativeDefault.space.PX_16,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER,
   },
@@ -91,7 +91,7 @@ let obj3 = {
   display: "flex",
   flex: 1,
   flexGrow: 1,
-  marginTop: fn(6885).NAV_BAR_HEIGHT,
+  marginTop: fn(6886).NAV_BAR_HEIGHT,
   marginBottom: nativeDefault.space.PX_16,
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER,
 };
@@ -240,8 +240,8 @@ export default function GuildOnboardingPrompt(guildId) {
   required1 = tmp15;
   let tmp18 = currentPromptIdx + 1 >= prompts.length;
   if (tmp18) {
-    tmp18 = !tmp2(7417).showRulesInOnboarding(stateFromStores2, stateFromStores);
-    const tmp2Result16 = tmp2(7417);
+    tmp18 = !tmp2(7418).showRulesInOnboarding(stateFromStores2, stateFromStores);
+    const tmp2Result16 = tmp2(7418);
   }
   closure_16 = tmp18;
   const tmp19 = _slicedToArray(stateFromStores.useState(nativeDefault.unsafe_rawColors.PRIMARY_800), 2);
@@ -701,7 +701,7 @@ export default function GuildOnboardingPrompt(guildId) {
           selectOption,
           handleOnPress,
         };
-        tmp64Result = tmp64(tmp2(7568).MultipleChoicePrompt, obj8);
+        tmp64Result = tmp64(tmp2(7569).MultipleChoicePrompt, obj8);
       } else if (tmp66.DROPDOWN === type) {
         const obj9 = {
           guildId,
@@ -712,7 +712,7 @@ export default function GuildOnboardingPrompt(guildId) {
           selectOption,
           handleOnPress,
         };
-        tmp64Result = tmp64(tmp2(7568).DropdownPrompt, obj9);
+        tmp64Result = tmp64(tmp2(7569).DropdownPrompt, obj9);
       } else {
         tmp2(1257).assertNever(tmp11.type);
         const tmp2Result23 = tmp2(1257);

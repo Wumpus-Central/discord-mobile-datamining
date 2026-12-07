@@ -690,7 +690,7 @@ function handleAck(channelId) {
   }
   arr8 = getNewUnreadItems(_slicedToArray(items6, 2)[0], channelId);
 }
-let GuildScheduledEventStore = fn(5817);
+let GuildScheduledEventStore = fn(5818);
 ({
   eventScheduledToStartWithin: metroImportDefault,
   isGuildEventEnded: closure_8,
@@ -699,7 +699,7 @@ let GuildScheduledEventStore = fn(5817);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_23, GuildFeatures: closure_24, Permissions: closure_25 } = Constants);
-const ContentInventoryFeedKey = fn(8917).ContentInventoryFeedKey;
+const ContentInventoryFeedKey = fn(8918).ContentInventoryFeedKey;
 const DAY = DurationsDefault.Millis.DAY;
 const icymi_store = "icymi_store";
 let closure_29 = 3 * DurationsDefault.Millis.DAY;
@@ -732,7 +732,7 @@ let focused = false;
 let c57 = false;
 let timestamp = 0;
 let takenAt = 0;
-let closure_60 = fn(8918).EMPTY_DISCOVER_SNAPSHOT;
+let closure_60 = fn(8919).EMPTY_DISCOVER_SNAPSHOT;
 let identity = null;
 const PersistedStore = initializeDefault.PersistedStore;
 class ICYMIStore extends PersistedStore {}
@@ -1190,12 +1190,12 @@ obj = {
         return false;
       }
     }
-    set1 = new Set(set1(8914).SUPPORTED_ITEM_TYPES);
+    set1 = new Set(set1(8915).SUPPORTED_ITEM_TYPES);
     const map = new Map();
-    set = new Set(set1(8914).SUPPORTED_ITEM_TYPES);
+    set = new Set(set1(8915).SUPPORTED_ITEM_TYPES);
     if (obj.getWaterwheelsDiscoverEnabled(icymi_store)) {
-      let discoverSnapshot = tmp2(8931).selectDiscoverSnapshot(items, (arg0, arg1) => map.set(arg0, arg1));
-      let tmp2Result = tmp2(8931);
+      let discoverSnapshot = tmp2(8932).selectDiscoverSnapshot(items, (arg0, arg1) => map.set(arg0, arg1));
+      let tmp2Result = tmp2(8932);
     } else {
       discoverSnapshot = [];
     }
@@ -1269,7 +1269,7 @@ obj = {
           if (null != closure_60.loadedAt) {
             const _Date = Date;
             const diff = Date.now() - closure_60.loadedAt;
-            if (diff < tmp2(8918).DISCOVER_SNAPSHOT_MAX_AGE_MS) {
+            if (diff < tmp2(8919).DISCOVER_SNAPSHOT_MAX_AGE_MS) {
               const obj2 = {};
               const merged = Object.assign(closure_60);
               obj2.status = "success";
@@ -1282,8 +1282,8 @@ obj = {
     }
     if (null != discoverRequest) {
       const obj3 = { type: "success", items: discoverSnapshot, loadId };
-      closure_60 = tmp2(8918).reduceDiscoverSnapshot(closure_60, obj3);
-      const tmp2Result4 = tmp2(8918);
+      closure_60 = tmp2(8919).reduceDiscoverSnapshot(closure_60, obj3);
+      const tmp2Result4 = tmp2(8919);
     }
     finalizeNewDehydratedItemsContent();
     if (null != discoverRequest) {
@@ -1350,15 +1350,15 @@ obj = {
             if (c41 > 0) {
               c46 = null;
             }
-            const tmp26 = arr12.length > tmp2(8914).MIN_ITEMS_FOR_NEW_PILL;
+            const tmp26 = arr12.length > tmp2(8915).MIN_ITEMS_FOR_NEW_PILL;
             if (!isReloading) {
               hasNewContent = tmp26;
             }
             if (tmp26) {
-              const tmp2Result5 = tmp2(8920);
+              const tmp2Result5 = tmp2(8921);
               const items6 = [];
               HermesBuiltin.arraySpread(arr11, HermesBuiltin.arraySpread(arr10, 0));
-              tmp2Result5.hydrateItems(items6, 0, tmp2(8914).ICYMI_PAGE_SIZE, closure_37);
+              tmp2Result5.hydrateItems(items6, 0, tmp2(8915).ICYMI_PAGE_SIZE, closure_37);
               if (arr10.length + arr11.length === 0) {
                 c57 = true;
               }
@@ -1375,8 +1375,8 @@ obj = {
               str2 = "foreground_load";
             }
             obj5.homeSessionId = str2;
-            tmp2(8933).trackFeedLoaded(obj5);
-            const tmp2Result6 = tmp2(8933);
+            tmp2(8934).trackFeedLoaded(obj5);
+            const tmp2Result6 = tmp2(8934);
           }
         }
       }
@@ -1403,7 +1403,7 @@ obj = {
       arr12 = getNewUnreadItems(arr10);
     }
     tmp13 = loadId;
-    obj = set1(8919);
+    obj = set1(8920);
   },
   LOAD_ICYMI_HYDRATED: function handleLoadHydratedItems(arg0) {
     ({ messageItems, activityItems, requestMessageItems, requestActivityItems, startingIndex, endingIndex } = arg0);

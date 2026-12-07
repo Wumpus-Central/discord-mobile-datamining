@@ -1,5 +1,5 @@
 // discord_app/design/components/Navigator/native/NavigatorGradientContext.native.tsx
-import _mod6834 from "../../../../../_runtime/metro/06834__.js";
+import _mod6835 from "../../../../../_runtime/metro/06835__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting("design/components/Navigator/native/Na
 export const NavigatorGradientContext = context;
 export function NavigatorGradientProvider(children) {
   const color = children.color;
-  const headerHeight = _mod6834.useHeaderHeight();
+  const headerHeight = _mod6835.useHeaderHeight();
   items = [color, headerHeight];
   return (
     <context.Provider value={noop.useMemo(() => ({ color, headerHeight }), items)}>

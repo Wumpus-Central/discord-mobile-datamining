@@ -101,7 +101,7 @@ function ConnectionsSection(onAdd) {
       accounts.map((account) => closure_2_11(ConnectedAccountDefault, { theme, locale, account }, account.id)),
     ];
     obj12.children = items7;
-    let tmp12Result = closure_12(tmp4(5706).Stack, obj12);
+    let tmp12Result = closure_12(tmp4(5707).Stack, obj12);
   } else {
     if (!fetching) {
       if (!tmp7.isLoading) {
@@ -118,8 +118,8 @@ function ConnectionsSection(onAdd) {
               style: tile.tile,
               accessibilityLabel: accessibilityLabel.name,
               onPress() {
-                closure_1(7850)({ platformType: type, location: constants.CONNECTIONS_EMPTY_STATE });
-                const result = type(16832).trackEmptyStateCardClicked({ platformType: type });
+                closure_1(7851)({ platformType: type, location: constants.CONNECTIONS_EMPTY_STATE });
+                const result = type(16881).trackEmptyStateCardClicked({ platformType: type });
               },
               children: null,
             };
@@ -139,7 +139,7 @@ function ConnectionsSection(onAdd) {
         const intl5 = tmp4(1113).intl;
         obj15.text = intl5.string(tmp4(1113).t["UKOtz+"]);
         obj15.onPress = onAdd;
-        obj14.children = closure_11(tmp4(5721).Button, obj15);
+        obj14.children = closure_11(tmp4(5722).Button, obj15);
         items8[1] = closure_11(closure_5, obj14);
         obj13.children = items8;
         tmp12Result = closure_12(closure_5, obj13);
@@ -210,9 +210,9 @@ let result = size.fileFinishedImporting("modules/user_settings/connected_apps/na
 
 export default function ConnectedAppsScreen() {
   const tmp = closure_14();
-  const authorizedApps = apps(16833).useAuthorizedApps();
+  const authorizedApps = apps(16882).useAuthorizedApps();
   apps = authorizedApps.apps;
-  let obj = apps(16833);
+  let obj = apps(16882);
   const stackNavigation = apps(1505).useStackNavigation();
   items = [stackNavigation];
   const callback = noop.useCallback(() => {
@@ -239,11 +239,11 @@ export default function ConnectedAppsScreen() {
   const obj5 = { children: null };
   const items2 = [
     closure_11(ConnectionsSection, { onAdd: callback }),
-    closure_11(apps(16833).AuthorizedAppsHeader, {}),
+    closure_11(apps(16882).AuthorizedAppsHeader, {}),
   ];
   obj5.children = items2;
   obj3.ListHeaderComponent = closure_12(closure_13, obj5);
-  obj3.ListEmptyComponent = closure_11(apps(16833).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
+  obj3.ListEmptyComponent = closure_11(apps(16882).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
   obj3.data = apps;
   obj3.renderItem = function renderItem(app) {
     const index = app.index;
@@ -256,5 +256,5 @@ export default function ConnectedAppsScreen() {
   obj3.keyExtractor = function keyExtractor(id) {
     return id.id;
   };
-  return closure_11(apps(7569).FlashList, obj3);
+  return closure_11(apps(7570).FlashList, obj3);
 }

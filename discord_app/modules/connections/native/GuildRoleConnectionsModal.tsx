@@ -22,16 +22,16 @@ export default noop.memo(function GuildRoleConnectionsModal(guildId) {
       return null;
     };
     obj2.headerRight = function headerRight() {
-      const obj = { source: onClose(7855), onPress, accessibilityLabel: null };
+      const obj = { source: onClose(7856), onPress, accessibilityLabel: null };
       const intl = guildId(1113).intl;
       obj.accessibilityLabel = intl.string(guildId(1113).t.cpT0Cq);
-      return jsx(guildId(7854).HeaderActionButton, { source: onClose(7855), onPress, accessibilityLabel: null });
+      return jsx(guildId(7855).HeaderActionButton, { source: onClose(7856), onPress, accessibilityLabel: null });
     };
     obj2.render = function render() {
-      return jsx(onClose(11822), { guildId, onCloseModal });
+      return jsx(onClose(11859), { guildId, onCloseModal });
     };
     obj[GUILD_ROLE_CONNECTIONS_SCREEN] = obj2;
     return obj;
   }, items);
-  return jsx(guildId(7311).Navigator, { screens: memo, initialRouteName: GUILD_ROLE_CONNECTIONS_SCREEN });
+  return jsx(guildId(7312).Navigator, { screens: memo, initialRouteName: GUILD_ROLE_CONNECTIONS_SCREEN });
 });

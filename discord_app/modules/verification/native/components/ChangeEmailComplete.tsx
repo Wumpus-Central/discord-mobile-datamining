@@ -5,7 +5,7 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import EmailVerificationModalActionCreatorsDefault from "../../../../actions/native/EmailVerificationModalActionCreators.tsx";
-import _modDef6908 from "../../../../../_runtime/metro/06908__.js";
+import _modDef6909 from "../../../../../_runtime/metro/06909__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -15,7 +15,7 @@ function handlePress() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
-const resetChangeEmailStore = fn(6826).resetChangeEmailStore;
+const resetChangeEmailStore = fn(6827).resetChangeEmailStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const createStyles = fn(5186);
@@ -62,7 +62,7 @@ export default function ChangeEmailComplete(email) {
     contentContainerStyle: tmp.contentContainer,
     children: null,
   };
-  const obj2 = { style: tmp.image, source: _modDef6908 };
+  const obj2 = { style: tmp.image, source: _modDef6909 };
   items = [timestampProducer(FastImageDefault, obj2), , ,];
   const obj3 = { style: tmp.bodyInner, children: null };
   const obj4 = {

@@ -581,7 +581,7 @@ function getPlanDescription(arg0) {
     hasFractionalPremiumWithSub,
   } = arg0);
   let paymentSourceId = PaymentSourceStore.defaultPaymentSourceId;
-  ({ includePremiumGuilds, hasDiscountApplied, fractionalPremiumInfo } = arg0);
+  ({ includePremiumGuilds, showsActiveDiscount, fractionalPremiumInfo } = arg0);
   const premiumTypeSubscription = SubscriptionStore.getPremiumTypeSubscription();
   if (tmp3) {
     paymentSourceId = premiumTypeSubscription.paymentSourceId;
@@ -811,7 +811,7 @@ function getPlanDescription(arg0) {
                     },
                   };
                   return intl7.format(util.t["d+0vwo"], obj17);
-                } else if (!hasDiscountApplied) {
+                } else if (!showsActiveDiscount) {
                   return format3Result1;
                 } else if (planId === SubscriptionPlans.PREMIUM_YEAR_TIER_2) {
                   const intl6 = util.intl;
@@ -2316,7 +2316,7 @@ const frozen = Object.freeze({
     return skuId === regex.TIER_0 || skuId === regex.TIER_1 || skuId === regex.TIER_2;
   },
   getIntervalMonths,
-  getUserMaxFileSize: fn(10051).getUserMaxFileSize,
+  getUserMaxFileSize: fn(9921).getUserMaxFileSize,
   getSkuIdForPlan(planId) {
     if (null == dependencyMap2[planId]) {
       const _Error = Error;
@@ -2431,35 +2431,35 @@ const frozen = Object.freeze({
   calculateYearlyPlanMonthlyRateAmount,
   getDaysSincePremium,
   getDaysRemainingUntilSubscriptionCurrentPeriodEnds,
-  canUseAnimatedEmojis: fn(13859).canUseAnimatedEmojis,
-  canUseEmojisEverywhere: fn(13859).canUseEmojisEverywhere,
-  canUseSoundboardEverywhere: fn(13859).canUseSoundboardEverywhere,
-  canUseCustomCallSounds: fn(13859).canUseCustomCallSounds,
-  canUploadLargeFiles: fn(13859).canUploadLargeFiles,
-  canUseBadges: fn(13859).canUseBadges,
-  canUseHighVideoUploadQuality: fn(13859).canUseHighVideoUploadQuality,
-  canEditDiscriminator: fn(13859).canEditDiscriminator,
-  hasBoostDiscount: fn(13859).hasBoostDiscount,
-  canUseAnimatedAvatar: fn(13859).canUseAnimatedAvatar,
-  canInstallPremiumApplications: fn(13859).canInstallPremiumApplications,
-  canUseIncreasedMessageLength: fn(13859).canUseIncreasedMessageLength,
-  canUseIncreasedGuildCap: fn(13859).canUseIncreasedGuildCap,
-  canRedeemPremiumPerks: fn(13859).canRedeemPremiumPerks,
-  canUsePremiumProfileCustomization: fn(13859).canUsePremiumProfileCustomization,
-  canUsePremiumAppIcons: fn(13859).canUsePremiumAppIcons,
-  canUsePremiumGuildMemberProfile: fn(13859).canUsePremiumGuildMemberProfile,
-  canUseClientThemes: fn(13859).canUseClientThemes,
-  canStreamQuality: fn(13859).canStreamQuality,
-  canUseQuestOrbMultiplier: fn(13859).canUseQuestOrbMultiplier,
-  hasFreeBoosts: fn(13859).hasFreeBoosts,
-  canUseCustomStickersEverywhere: fn(13859).canUseCustomStickersEverywhere,
-  canUseCustomBackgrounds: fn(13859).canUseCustomBackgrounds,
-  canUseCollectibles: fn(13859).canUseCollectibles,
-  canUseMonthlyOrbs: fn(13859).canUseMonthlyOrbs,
-  canUseShopDiscounts: fn(13859).canUseShopDiscounts,
-  canUseMoreQuestOrbs: fn(13859).canUseMoreQuestOrbs,
+  canUseAnimatedEmojis: fn(13903).canUseAnimatedEmojis,
+  canUseEmojisEverywhere: fn(13903).canUseEmojisEverywhere,
+  canUseSoundboardEverywhere: fn(13903).canUseSoundboardEverywhere,
+  canUseCustomCallSounds: fn(13903).canUseCustomCallSounds,
+  canUploadLargeFiles: fn(13903).canUploadLargeFiles,
+  canUseBadges: fn(13903).canUseBadges,
+  canUseHighVideoUploadQuality: fn(13903).canUseHighVideoUploadQuality,
+  canEditDiscriminator: fn(13903).canEditDiscriminator,
+  hasBoostDiscount: fn(13903).hasBoostDiscount,
+  canUseAnimatedAvatar: fn(13903).canUseAnimatedAvatar,
+  canInstallPremiumApplications: fn(13903).canInstallPremiumApplications,
+  canUseIncreasedMessageLength: fn(13903).canUseIncreasedMessageLength,
+  canUseIncreasedGuildCap: fn(13903).canUseIncreasedGuildCap,
+  canRedeemPremiumPerks: fn(13903).canRedeemPremiumPerks,
+  canUsePremiumProfileCustomization: fn(13903).canUsePremiumProfileCustomization,
+  canUsePremiumAppIcons: fn(13903).canUsePremiumAppIcons,
+  canUsePremiumGuildMemberProfile: fn(13903).canUsePremiumGuildMemberProfile,
+  canUseClientThemes: fn(13903).canUseClientThemes,
+  canStreamQuality: fn(13903).canStreamQuality,
+  canUseQuestOrbMultiplier: fn(13903).canUseQuestOrbMultiplier,
+  hasFreeBoosts: fn(13903).hasFreeBoosts,
+  canUseCustomStickersEverywhere: fn(13903).canUseCustomStickersEverywhere,
+  canUseCustomBackgrounds: fn(13903).canUseCustomBackgrounds,
+  canUseCollectibles: fn(13903).canUseCollectibles,
+  canUseMonthlyOrbs: fn(13903).canUseMonthlyOrbs,
+  canUseShopDiscounts: fn(13903).canUseShopDiscounts,
+  canUseMoreQuestOrbs: fn(13903).canUseMoreQuestOrbs,
   formatPriceString,
-  StreamQuality: fn(13859).StreamQuality,
+  StreamQuality: fn(13903).StreamQuality,
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/PremiumUtils.tsx");
@@ -2720,17 +2720,17 @@ export function getPremiumTypeDisplayName(TIER_0, arg1) {
     return intl.string(util.t.lG6a5x);
   }
 }
-export function getPlanDescriptionFromInvoice(hasDiscountApplied) {
-  ({ renewalInvoicePreview, subscription, includePremiumGuilds } = hasDiscountApplied);
-  ({ renewalInvoiceWithEntitlementsPreview, planId } = hasDiscountApplied);
+export function getPlanDescriptionFromInvoice(showsActiveDiscount) {
+  ({ renewalInvoicePreview, subscription, includePremiumGuilds } = showsActiveDiscount);
+  ({ renewalInvoiceWithEntitlementsPreview, planId } = showsActiveDiscount);
   if (includePremiumGuilds === undefined) {
     includePremiumGuilds = false;
   }
-  let flag = hasDiscountApplied.hasDiscountApplied;
+  let flag = showsActiveDiscount.showsActiveDiscount;
   if (flag === undefined) {
     flag = false;
   }
-  ({ hasFractionalPremiumWithSub, activeDiscountInfo } = hasDiscountApplied);
+  ({ hasFractionalPremiumWithSub, activeDiscountInfo } = showsActiveDiscount);
   if (hasFractionalPremiumWithSub === undefined) {
     hasFractionalPremiumWithSub = false;
   }
@@ -2741,7 +2741,7 @@ export function getPlanDescriptionFromInvoice(hasDiscountApplied) {
     planId: value.id,
     price: null,
     includePremiumGuilds: null,
-    hasDiscountApplied: null,
+    showsActiveDiscount: null,
     activeDiscountInfo: null,
     renewalInvoiceWithoutEntitlementsPreview: null,
     renewalInvoiceWithEntitlementsPreview: null,
@@ -2763,12 +2763,12 @@ export function getPlanDescriptionFromInvoice(hasDiscountApplied) {
     value.intervalCount,
   );
   obj.includePremiumGuilds = includePremiumGuilds;
-  obj.hasDiscountApplied = flag;
+  obj.showsActiveDiscount = flag;
   obj.activeDiscountInfo = activeDiscountInfo;
   obj.renewalInvoiceWithoutEntitlementsPreview = renewalInvoicePreview;
   obj.renewalInvoiceWithEntitlementsPreview = renewalInvoiceWithEntitlementsPreview;
   obj.hasFractionalPremiumWithSub = hasFractionalPremiumWithSub;
-  obj.fractionalPremiumInfo = hasDiscountApplied.fractionalPremiumInfo;
+  obj.fractionalPremiumInfo = showsActiveDiscount.fractionalPremiumInfo;
   return getPlanDescription(obj);
 }
 export function getExternalPlanDisplayName(renewalMutations) {
@@ -3462,8 +3462,8 @@ export const isPremiumAtLeast = fn(2113).isPremiumAtLeast;
 export const isPremiumAtMost = fn(2113).isPremiumAtMost;
 export const isPremium = fn(2113).isPremium;
 export const isPremiumExactly = fn(2113).isPremiumExactly;
-export const getMaxFileSizeForPremiumType = fn(13859).getMaxFileSizeForPremiumType;
-export const StreamQuality = fn(13859).StreamQuality;
+export const getMaxFileSizeForPremiumType = fn(13903).getMaxFileSizeForPremiumType;
+export const StreamQuality = fn(13903).StreamQuality;
 export function useHasTier2Premium() {
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());

@@ -479,6 +479,7 @@ export const WebUserSettings = {
   PREMIUM_TYPE_OVERRIDE: "premium_type_override",
   SURVEY_OVERRIDE: "survey_override",
   ACTION_TRIGGERED_SURVEY_OVERRIDE: "action_triggered_survey_override",
+  FIRE_SURVEY_ACTION: "fire_survey_action",
   CHANGE_LOG_OVERRIDE: "change_log_override",
   CHANGE_LOG_CLEAR: "change_log_clear",
   FORCE_CANARY_API: "force_canary_api",

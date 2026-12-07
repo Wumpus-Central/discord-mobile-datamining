@@ -7,8 +7,8 @@ import useFontScale from "../../screen/native/useFontScale.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const UserProfileApplicationWidgetSkeletons = TextSkeleton(14933);
-const ApplicationWidgetMarkupUtils = TextSkeleton(14934);
+const UserProfileApplicationWidgetSkeletons = TextSkeleton(14977);
+const ApplicationWidgetMarkupUtils = TextSkeleton(14978);
 require = fn;
 function getPlainText(content) {
   if (Array.isArray(content)) {

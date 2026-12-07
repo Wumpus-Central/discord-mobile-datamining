@@ -178,7 +178,7 @@ function resolveMessageCodedLinks(content) {
                                                           return obj3;
                                                         } else {
                                                           const useGameOrganizationInviteFetch =
-                                                            tmp4(20190).useGameOrganizationInviteFetch;
+                                                            tmp4(20240).useGameOrganizationInviteFetch;
                                                           items = [code];
                                                           v1 = 1;
                                                           dependencyMap = 1;
@@ -196,7 +196,7 @@ function resolveMessageCodedLinks(content) {
                                                         const obj = { value, done: true };
                                                         return obj;
                                                       } else {
-                                                        v1(12238)(closure_128_0).catch(closure_1_6);
+                                                        v1(12274)(closure_128_0).catch(closure_1_6);
                                                         dependencyMap = 3;
                                                         return { value: "JSON", done: null };
                                                       }
@@ -421,7 +421,7 @@ function resolveMessageCodedLinks(content) {
                                                               return obj3;
                                                             } else {
                                                               const useGameOrganizationInviteFetch =
-                                                                tmp4(20190).useGameOrganizationInviteFetch;
+                                                                tmp4(20240).useGameOrganizationInviteFetch;
                                                               items = [code];
                                                               v1 = 1;
                                                               dependencyMap = 1;
@@ -439,7 +439,7 @@ function resolveMessageCodedLinks(content) {
                                                             const obj = { value, done: true };
                                                             return obj;
                                                           } else {
-                                                            v1(12238)(closure_128_0).catch(closure_1_6);
+                                                            v1(12274)(closure_128_0).catch(closure_1_6);
                                                             dependencyMap = 3;
                                                             return { value: "JSON", done: null };
                                                           }

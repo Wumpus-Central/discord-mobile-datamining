@@ -86,24 +86,24 @@ export default function HexagonCampaignAppIconSection(isPending) {
     "HexagonCampaignAppIconSection",
   );
   const obj = onSelect(5216);
-  const trackHexagonCampaignContentViewed = onSelect(16412).useTrackHexagonCampaignContentViewed(
-    onSelect(6054).QuestContent.APP_ICON_SETTINGS,
-    onSelect(16412).HexagonCampaignContentSurface.APP_ICON_PICKER,
+  const trackHexagonCampaignContentViewed = onSelect(16462).useTrackHexagonCampaignContentViewed(
+    onSelect(6055).QuestContent.APP_ICON_SETTINGS,
+    onSelect(16462).HexagonCampaignContentSurface.APP_ICON_PICKER,
     true,
   );
   const tmp7 = isPending.currentAppIcon === onSelect(5212).LimitedTimeAppIconIds.HEXAGON;
-  const obj2 = onSelect(16412);
+  const obj2 = onSelect(16462);
   const radioA11yNative = onSelect(5248).useRadioA11yNative({ selected: tmp7, busy: flag });
   const intl = onSelect(1113).intl;
   const stringResult = intl.string(_modDef4722.JC4Pii);
   const obj3 = onSelect(5248);
   const obj5 = { style: tmp.section, children: null };
   const obj6 = { style: tmp.header, children: null };
-  const token = onSelect(5698).useToken(nativeDefault.colors.WHITE);
+  const token = onSelect(5699).useToken(nativeDefault.colors.WHITE);
   const obj7 = { variant: "body-sm/semibold", color: "text-subtle", children: null };
   const intl2 = onSelect(1113).intl;
   obj7.children = intl2.string(_modDef4722["2UCcmW"]);
-  items = [closure_9(onSelect(5707).Text, obj7)];
+  items = [closure_9(onSelect(5708).Text, obj7)];
   let tmp14Result = hexagonCampaignPerkAvailability !== constants2.LOCKED;
   if (tmp14Result) {
     const obj8 = { perk: constants.APP_ICON };
@@ -112,7 +112,7 @@ export default function HexagonCampaignAppIconSection(isPending) {
   items[1] = tmp14Result;
   obj6.children = items;
   const items1 = [closure_10(closure_4, obj6)];
-  const obj9 = { theme: onSelect(16501).ThemeTypes.DARK, children: null };
+  const obj9 = { theme: onSelect(16551).ThemeTypes.DARK, children: null };
   const obj10 = {
     onPress() {
       return onSelect(AppIconTypes.LimitedTimeAppIconIds.HEXAGON);
@@ -123,11 +123,11 @@ export default function HexagonCampaignAppIconSection(isPending) {
   obj10.accessibilityLabel = stringResult;
   const items2 = [closure_9(HexagonCampaignPromoGradientDefault, { angle: 164 }), , ,];
   const obj11 = { id: null, size: 48, style: null };
-  const obj4 = onSelect(5698);
+  const obj4 = onSelect(5699);
   obj11.id = onSelect(5212).LimitedTimeAppIconIds.HEXAGON;
   obj11.style = tmp.icon;
   items2[1] = closure_9(AppIconDefault, obj11);
-  items2[2] = closure_9(onSelect(5707).Text, {
+  items2[2] = closure_9(onSelect(5708).Text, {
     variant: "body-md/semibold",
     color: "text-strong",
     style: tmp.label,
@@ -135,10 +135,10 @@ export default function HexagonCampaignAppIconSection(isPending) {
   });
   if (flag) {
     const obj13 = { size: "small", color: token };
-    let tmp14Result2 = closure_9(tmp2(6644).ActivityIndicator, obj13);
+    let tmp14Result2 = closure_9(tmp2(6645).ActivityIndicator, obj13);
   } else {
     const obj14 = { selected: tmp7 };
-    tmp14Result2 = closure_9(tmp2(6892).FormRadio, obj14);
+    tmp14Result2 = closure_9(tmp2(6893).FormRadio, obj14);
   }
   const obj15 = { children: null };
   items2[3] = tmp14Result2;
@@ -153,19 +153,19 @@ export default function HexagonCampaignAppIconSection(isPending) {
     premiumEndDate,
     learnMoreHook(children, arg1) {
       return closure_1_9(
-        onSelect(5707).Text,
+        onSelect(5708).Text,
         {
           variant: "body-xs/medium",
           color: "text-link",
           accessibilityRole: "link",
-          onPress: onSelect(16504).openHexagonCampaignLearnMore,
+          onPress: onSelect(16554).openHexagonCampaignLearnMore,
           children,
         },
         arg1,
       );
     },
   });
-  obj16.children = closure_9(onSelect(5707).Text, obj17);
+  obj16.children = closure_9(onSelect(5708).Text, obj17);
   items3[1] = closure_9(closure_4, obj16);
   obj15.children = items3;
   items1[1] = closure_10(closure_4, obj15);

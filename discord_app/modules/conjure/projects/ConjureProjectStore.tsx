@@ -20,7 +20,8 @@ function hasCollaboratorProjectAccess(guild_id) {
     result = null != guild_id.guild_id;
   }
   if (result) {
-    result = null != guild_id.guild_ids;
+    result = ConjureProjectTypes.isFullConjureProjectRecord(guild_id);
+    const tmpResult = ConjureProjectTypes;
   }
   return result;
 }
@@ -151,8 +152,12 @@ prototype["getSharedWithMeProjects"] = function getSharedWithMeProjects() {
     }
     let tmp4 = !tmp3;
     if (owner_user_id.owner_user_id !== id) {
-      tmp4 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id && null != owner_user_id.guild_ids;
-      const tmp7 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id && null != owner_user_id.guild_ids;
+      let result = ConjureProjectTypes.isProjectGuildCollaborationEnabled(owner_user_id) && null != owner_user_id.guild_id;
+      if (result) {
+        result = ConjureProjectTypes.isFullConjureProjectRecord(owner_user_id);
+        const tmp5Result = ConjureProjectTypes;
+      }
+      tmp4 = result;
     }
     return tmp4;
   });
@@ -276,8 +281,7 @@ obj = {
   },
   CONJURE_PROJECTS_FETCH_SUCCESS: function handleProjectsFetchSuccess(arg0) {
     ({ projects, guildId } = arg0);
-    const found = projects.filter((view_only) => true !== view_only.view_only);
-    set = new Set(found.map((id) => id.id));
+    set = new Set(projects.map((id) => id.id));
     while (tmp2 !== undefined) {
       [first, tmp8] = tmp3;
       let tmp7 = first;
@@ -301,13 +305,13 @@ obj = {
       }
       continue;
     }
-    for (const item10053 of found) {
-      let result = map.set(item10053.id, item10053);
-      let deleteResult2 = set1.delete(item10053.id);
+    for (const item10050 of projects) {
+      let result = map.set(item10050.id, item10050);
+      let deleteResult2 = set1.delete(item10050.id);
       continue;
     }
-    (function syncRunning(found) {
-      const iter = found[Symbol.iterator]();
+    (function syncRunning(projects) {
+      const iter = projects[Symbol.iterator]();
       const nextResult = iter.next();
       while (iter !== undefined) {
         let tmp2 = nextResult;
@@ -318,7 +322,7 @@ obj = {
         }
         continue;
       }
-    })(found);
+    })(projects);
     (function pruneProjectScopedState() {
       const keys = set2.keys();
       for (const item10009 of keys) {
@@ -547,8 +551,12 @@ export function canPublishProject(project) {
   }
   let tmp3 = project.owner_user_id === id;
   if (!tmp3) {
-    tmp3 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
-    const tmp6 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
+    let result = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+    if (result) {
+      result = ConjureProjectTypes.isFullConjureProjectRecord(project);
+      const tmp4Result = ConjureProjectTypes;
+    }
+    tmp3 = result;
   }
   return tmp3;
 }
@@ -560,8 +568,12 @@ export function canRemixProject(project) {
   }
   let isProjectPublicResult = project.owner_user_id === id;
   if (!isProjectPublicResult) {
-    isProjectPublicResult = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
-    const tmp6 = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id && null != project.guild_ids;
+    let result = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+    if (result) {
+      result = ConjureProjectTypes.isFullConjureProjectRecord(project);
+      const tmp4Result = ConjureProjectTypes;
+    }
+    isProjectPublicResult = result;
   }
   if (!isProjectPublicResult) {
     isProjectPublicResult = ConjureProjectTypes.isProjectPublic(project);

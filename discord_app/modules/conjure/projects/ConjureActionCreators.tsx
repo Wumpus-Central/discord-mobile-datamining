@@ -1205,9 +1205,6 @@ let closure_55 = async function _updateProjectSettings() {
     if (tmp21) {
       tmp21 = !("cover_image" in closure_130_0);
     }
-    if (tmp21) {
-      tmp21 = null == closure_130_0.uses_preview_app;
-    }
     tmp18 = tmp21;
   }
   if (!tmp18) {
@@ -1614,7 +1611,7 @@ function refreshConjureInstallState(id) {
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
 const Endpoints = fn(1071).Endpoints;
-const ReadStateTypes = fn(6046).ReadStateTypes;
+const ReadStateTypes = fn(6047).ReadStateTypes;
 const logger = new fn(4).Logger("ConjureActionCreators");
 let closure_24 = new BackoffDefault(30000, 300000);
 const set = new Set();

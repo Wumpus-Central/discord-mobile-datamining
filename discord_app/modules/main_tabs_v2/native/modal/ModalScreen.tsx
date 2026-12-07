@@ -37,8 +37,8 @@ export default function Modal(route) {
     isIpadOSResult = "modal" === params.presentation;
   }
   if (!isIpadOSResult) {
-    isIpadOSResult = modal(19618).shouldExcludeSafeAreaForModalKey(modal.key);
-    const obj2 = modal(19618);
+    isIpadOSResult = modal(19663).shouldExcludeSafeAreaForModalKey(modal.key);
+    const obj2 = modal(19663);
   }
   ({ insets, styles } = useAppFrameDefault({ enabled: !isIpadOSResult }));
   const tmp7 = closure_11(insets.left, insets.right);
@@ -50,7 +50,7 @@ export default function Modal(route) {
   const obj3 = { enabled: !isIpadOSResult };
   const tmp6 = useAppFrameDefault({ enabled: !isIpadOSResult });
   const callback = noop.useCallback(() => {
-    closure_1(5754).pop();
+    closure_1(5755).pop();
   }, []);
   const obj4 = { type: null, name: null, properties: null };
   const tmp9 = _objectWithoutProperties(props, closure_3);
@@ -83,7 +83,7 @@ export default function Modal(route) {
     },
     [],
   );
-  const layoutEffect = noop.useLayoutEffect(() => modal(9683).trackAppUIViewed("ModalScreen"), []);
+  const layoutEffect = noop.useLayoutEffect(() => modal(9684).trackAppUIViewed("ModalScreen"), []);
   items = [absoluteFillObject.absoluteFillObject, ,];
   let containerWithPadding;
   if (!isIpadOSResult) {
@@ -93,7 +93,7 @@ export default function Modal(route) {
   items[1] = containerWithPadding;
   items[2] = styles.container;
   if (modal.closable) {
-    let pop = tmp(5754).pop;
+    let pop = tmp(5755).pop;
   } else {
     pop = NOOP;
   }
@@ -121,7 +121,7 @@ export default function Modal(route) {
   const items4 = [closure_10(closure_6, obj7)];
   const tmpResult = useTrackImpressionDefault;
   const tmp12Result = modal(1381);
-  items4[1] = modal(1381).isIOS() && closure_9(modal(19019).PortalKeyboardRenderer, { portal: false });
-  obj6.children = closure_10(modal(16371).SafeAreaProvider, { children: items4 });
+  items4[1] = modal(1381).isIOS() && closure_9(modal(19064).PortalKeyboardRenderer, { portal: false });
+  obj6.children = closure_10(modal(16428).SafeAreaProvider, { children: items4 });
   return closure_9(closure_6, obj6);
 }

@@ -21,7 +21,7 @@ function keyExtractor(conversationId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const ConversationConstants = fn(5752);
+const ConversationConstants = fn(5753);
 ({
   MAX_CONVERSATIONS_PER_CHANNEL: closure_9,
   MOBILE_FETCH_LIMIT: closure_10,
@@ -280,7 +280,7 @@ export default function ConversationListScreen() {
   obj8.ListFooterComponent = memo1;
   obj8.onViewableItemsChanged = callback1;
   obj8.viewabilityConfig = viewabilityConfig;
-  obj7.children = jsx(tmp(7569).FlashList, {
+  obj7.children = jsx(tmp(7570).FlashList, {
     data: memo,
     renderItem,
     keyExtractor,

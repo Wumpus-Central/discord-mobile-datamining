@@ -11,7 +11,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(5817).isGuildScheduledEventActive;
+let closure_6 = fn(5818).isGuildScheduledEventActive;
 let constants = fn(5041).GuildScheduledEventEntityTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);

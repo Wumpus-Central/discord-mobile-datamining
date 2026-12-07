@@ -1,5 +1,6 @@
 // discord_app/modules/interaction_components/native/components/SelectComponentActionSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
+import util from "../../../../intl/index.native.tsx";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
@@ -72,10 +73,10 @@ function SelectionHeader(renderIcon) {
     };
     const intl3 = tmp6(1113).intl;
     obj3.text = intl3.string(tmp6(1113).t.XqMe3N);
-    tmp5Result = closure_8(tmp6(5721).Button, obj3);
+    tmp5Result = closure_8(tmp6(5722).Button, obj3);
   }
   obj.trailing = tmp5Result;
-  const children = [closure_8(renderIcon(7594).BottomSheetTitleHeader, obj)];
+  const children = [closure_8(renderIcon(7595).BottomSheetTitleHeader, obj)];
   let tmp5Result4 = null;
   if (null != onQueryChange) {
     tmp5Result4 = null;
@@ -116,8 +117,8 @@ function SelectionHeader(renderIcon) {
         }
         onQueryChange(arg0);
       };
-      tmp5Result4 = closure_8(selectedOptions(9161), obj4);
-      const tmp13 = selectedOptions(9161);
+      tmp5Result4 = closure_8(selectedOptions(9162), obj4);
+      const tmp13 = selectedOptions(9162);
     }
   }
   children[1] = tmp5Result4;
@@ -125,16 +126,9 @@ function SelectionHeader(renderIcon) {
 }
 function SelectionOptionItem(item) {
   item = item.item;
-  ({
-    onPressOptionItem: importDefault,
-    selected,
-    disabled,
-    index: dependencyMap,
-    itemAccessibilityLabel,
-    renderDescription,
-    renderOptionSuffix,
-  } = item);
-  ({ clearable, start, end, iconContainerStyle, skipIcon, multi, renderIcon } = item);
+  ({ onPressOptionItem: importDefault, selected, disabled, index } = item);
+  ({ itemAccessibilityLabel, renderDescription, renderOptionSuffix } = item);
+  ({ clearable, total, start, end, iconContainerStyle, skipIcon, multi, renderIcon } = item);
   const tmp = closure_11();
   let flag = selected;
   if (selected == null) {
@@ -152,6 +146,7 @@ function SelectionOptionItem(item) {
   const obj2 = {
     accessibilityRole: radioA11yNative.accessibilityRole,
     accessibilityLabel: null,
+    accessibilityHint: null,
     accessibilityState: null,
     start: null,
     end: null,
@@ -169,17 +164,19 @@ function SelectionOptionItem(item) {
     result = itemAccessibilityLabel(item);
   }
   obj2.accessibilityLabel = result;
+  const intl = util.intl;
+  obj2.accessibilityHint = intl.formatToPlainString(util.t["kEJnd+"], { index: index + 1, total });
   obj2.accessibilityState = radioA11yNative.accessibilityState;
   obj2.start = start;
   obj2.end = end;
   obj2.disabled = disabled;
   let tmp6Result = null;
   if (!skipIcon) {
-    const obj3 = { style: null, children: null };
+    const obj4 = { style: null, children: null };
     items = [tmp.selectionOptionItemIconWrapper, iconContainerStyle];
-    obj3.style = items;
-    obj3.children = renderIcon(item);
-    tmp6Result = React5(View, obj3);
+    obj4.style = items;
+    obj4.children = renderIcon(item);
+    tmp6Result = React5(View, obj4);
   }
   obj2.icon = tmp6Result;
   obj2.label = item.label;
@@ -189,9 +186,9 @@ function SelectionOptionItem(item) {
   }
   obj2.subLabel = renderDescriptionResult;
   obj2.onPress = function onPress() {
-    return importDefault(dependencyMap, item);
+    return importDefault(index, item);
   };
-  const obj4 = { style: { flexDirection: "row" }, children: null };
+  const obj5 = { style: { flexDirection: "row" }, children: null };
   let renderOptionSuffixResult;
   if (renderOptionSuffix != null) {
     renderOptionSuffixResult = renderOptionSuffix(item);
@@ -201,8 +198,8 @@ function SelectionOptionItem(item) {
     if (!selected) {
       selected = false;
     }
-    const obj5 = { checked: selected };
-    let tmp6Result2 = React5(FormCheckbox.FormCheckbox, obj5);
+    const obj6 = { checked: selected };
+    let tmp6Result2 = React5(FormCheckbox.FormCheckbox, obj6);
   } else {
     tmp6Result2 = null;
     if (true === selected) {
@@ -210,12 +207,12 @@ function SelectionOptionItem(item) {
     }
   }
   items1[1] = tmp6Result2;
-  obj4.children = items1;
-  obj2.trailing = refs(View, obj4);
+  obj5.children = items1;
+  obj2.trailing = refs(View, obj5);
   return React5(TableRow.TableRow, obj2);
 }
 const View = fn(17).View;
-let closure_7 = fn(7596).ACTION_SHEET_START_HEIGHT_RATIO;
+let closure_7 = fn(7597).ACTION_SHEET_START_HEIGHT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
 const createStyles = fn(5186);
@@ -321,6 +318,7 @@ export default function SelectComponentActionSheet(selectionActionComponent) {
       itemStyle,
       item,
       index,
+      total: options.length,
       start: 0 === index,
       end: index === options.length - 1,
       clearable: null,

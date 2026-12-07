@@ -39,14 +39,14 @@ let obj2 = { live: _modDef4338["PeX+1n"], preview: _modDef4338["Gtd/KL"] };
 let obj3 = { gets: _modDef4338.aiHmSc, sends: _modDef4338.i1D8eM, both: _modDef4338.QEIP5j };
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/conjureLinkedAppData.tsx");
 
-export function linkedAppCallerSides(project_id, has_preview) {
+export function linkedAppCallerSides(project_id, callerHasPreview) {
   return {
-    caller: project_id.names[has_preview.project_id],
+    caller: project_id.names[callerHasPreview.project_id],
     target: project_id.name,
     targetLive: project_id.live,
     targetHasPreview: project_id.hasPreview,
-    callerHasPreview: false !== has_preview.has_preview,
-    callerLiveOnVibeyard: true === has_preview.live_on_vibeyard,
+    callerHasPreview: callerHasPreview.has_preview,
+    callerLiveOnVibeyard: true === callerHasPreview.live_on_vibeyard,
   };
 }
 export function linkedAppTargetSides(project_id, live) {

@@ -14,23 +14,23 @@ import TableRowArrow from "../../../../design/components/TableRow/native/TableRo
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import TableSwitchRow from "../../../../design/components/TableRow/native/TableSwitchRow.native.tsx";
 import StageChannelActionCreatorExtras from "../../../stage_channels/StageChannelActionCreatorExtras.native.tsx";
-import _modDef8250 from "../../../../../_runtime/metro/08250__.js";
+import _modDef8251 from "../../../../../_runtime/metro/08251__.js";
 import CallsUtils from "../../../voice_calls/native/CallsUtils.tsx";
 import showAudioOutputSelector from "../../../voice_calls/native/audio_output_selector/showAudioOutputSelector.tsx";
 import HeadphonesSlashIcon from "../../../../design/components/Icon/native/redesign/generated/HeadphonesSlashIcon.tsx";
 import useCanSpeakInChannelDefault from "../../../stage_channels/useCanSpeakInChannel.tsx";
 import GroupPlusIcon from "../../../../design/components/Icon/native/redesign/generated/GroupPlusIcon.tsx";
 import speakOnStageDefault from "../../../stage_channels/native/speakOnStage.tsx";
-import _modDef11603 from "../../../../../_runtime/metro/11603__.js";
+import _modDef11640 from "../../../../../_runtime/metro/11640__.js";
 import SoundboardIcon from "../../../../design/components/Icon/native/redesign/generated/SoundboardIcon.tsx";
 import ChannelCallConnectingScreen from "../../../video_calls/native/components/ChannelCallConnectingScreen.tsx";
 import VolumeSliderDefault from "../../../../components_native/common/VolumeSlider.tsx";
-import _modDef14346 from "../../../../../_runtime/metro/14346__.js";
+import _modDef14390 from "../../../../../_runtime/metro/14390__.js";
 import useMuteAwareLocalVolumeDefault from "../../../media_engine/useMuteAwareLocalVolume.tsx";
 import useCanInviteMembers from "../hooks/useCanInviteMembers.tsx";
 import useInviteMembersCallback from "../hooks/useInviteMembersCallback.tsx";
-import _modDef18618 from "../../../../../_runtime/metro/18618__.js";
-import _modDef18619 from "../../../../../_runtime/metro/18619__.js";
+import _modDef18660 from "../../../../../_runtime/metro/18660__.js";
+import _modDef18661 from "../../../../../_runtime/metro/18661__.js";
 import useSoundboardConfigDefault from "../hooks/useSoundboardConfig.tsx";
 import useHideSelfVideoDefault from "../../../calls/useHideSelfVideo.tsx";
 import ChannelCallUtils from "../../../video_calls/native/ChannelCallUtils.tsx";
@@ -220,7 +220,7 @@ function toggleDeaf() {
 }
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, PlatformTypes: closure_15 } = Constants);
-let closure_16 = fn(20007).SelfStreamAndVideoAlertType;
+let closure_16 = fn(20057).SelfStreamAndVideoAlertType;
 const MediaEngineContextTypes = fn(5398).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
@@ -230,7 +230,7 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/controls/Voi
 export function GameConsoles(channel) {
   channel = channel.channel;
   const connected = channel.connected;
-  const arr = connected(14351)();
+  const arr = connected(14395)();
   let tmp2 = null;
   if (!channel.isGuildStageVoice()) {
     let tmp3 = null;
@@ -241,7 +241,7 @@ export function GameConsoles(channel) {
       obj.children = arr.map((account) =>
         collapsedCategories(GameConsoleAccountButton, { account, channel, connected }, account.type),
       );
-      tmp3 = closure_18(channel(6890).TableRowGroup, obj);
+      tmp3 = closure_18(channel(6891).TableRowGroup, obj);
     }
     tmp2 = tmp3;
   }
@@ -251,7 +251,7 @@ export { GameConsoleAccountButton };
 export function ActivitiesButton(openTab) {
   openTab = openTab.openTab;
   let dismissPanel;
-  dismissPanel = noop.useContext(dismissPanel(11547)).dismissPanel;
+  dismissPanel = noop.useContext(dismissPanel(11584)).dismissPanel;
   items = [dismissPanel, openTab];
   const callback = noop.useCallback(() => {
     dismissPanel();
@@ -264,12 +264,12 @@ export function ActivitiesButton(openTab) {
   }, items);
   const obj = {
     onPress: callback,
-    icon: closure_18(openTab(6811).TableRowIcon, { IconComponent: openTab(6773).AppsIcon }),
+    icon: closure_18(openTab(6812).TableRowIcon, { IconComponent: openTab(6774).AppsIcon }),
     label: null,
   };
   const intl = openTab(1113).intl;
   obj.label = intl.string(openTab(1113).t.aeuOoh);
-  return closure_18(openTab(6799).TableRow, obj);
+  return closure_18(openTab(6800).TableRow, obj);
 }
 export { ChatButton };
 export function SoundboardButton(channel) {
@@ -328,7 +328,7 @@ export function DeafenSwitch() {
   const obj2 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null, subLabel: null };
   obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, {
     IconComponent: HeadphonesSlashIcon.HeadphonesSlashIcon,
-    source: _modDef18619,
+    source: _modDef18661,
   });
   const intl = util.intl;
   obj2.accessibilityHint = intl.string(util.t.wjcRFX);
@@ -366,7 +366,7 @@ export function InviteButton(channel) {
       tmp8 = null;
       if (channel.connected) {
         const obj2 = { onPress: tmp7, icon: null, label: null, trailing: null };
-        const obj3 = { IconComponent: GroupPlusIcon.GroupPlusIcon, source: _modDef14346 };
+        const obj3 = { IconComponent: GroupPlusIcon.GroupPlusIcon, source: _modDef14390 };
         obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, obj3);
         const intl = util.intl;
         obj2.label = intl.string(util.t["f1+QIK"]);
@@ -389,9 +389,9 @@ export function HideNonVideoParticipants(channelId) {
   }, items1);
   const obj2 = { icon: null, accessibilityHint: null, value: null, onValueChange: null, label: null, subLabel: null };
   const obj = channelId(504);
-  obj2.icon = closure_18(channelId(6811).TableRowIcon, {
-    IconComponent: channelId(10831).VideoIcon,
-    source: stateFromStores(14304),
+  obj2.icon = closure_18(channelId(6812).TableRowIcon, {
+    IconComponent: channelId(10867).VideoIcon,
+    source: stateFromStores(14348),
   });
   const intl = channelId(1113).intl;
   obj2.accessibilityHint = intl.string(channelId(1113).t.ZMTRyc);
@@ -401,7 +401,7 @@ export function HideNonVideoParticipants(channelId) {
   obj2.label = intl2.string(channelId(1113).t.ZMTRyc);
   const intl3 = channelId(1113).intl;
   obj2.subLabel = intl3.string(channelId(1113).t.MlpCFS);
-  return closure_18(channelId(7653).TableSwitchRow, obj2);
+  return closure_18(channelId(7654).TableSwitchRow, obj2);
 }
 export function HideSelfVideo() {
   const tmp3 = _slicedToArray(useHideSelfVideoDefault(AuthenticationStore.getId()), 3);
@@ -415,14 +415,14 @@ export function HideSelfVideo() {
   let tmp6 = null;
   if (tmp3[0]) {
     let obj2 = { icon: null, value: null, onValueChange: null, label: null };
-    const obj3 = { IconComponent: tmp5(10069).UserSquareIcon };
-    obj2.icon = closure_18(tmp5(6811).TableRowIcon, obj3);
+    const obj3 = { IconComponent: tmp5(10072).UserSquareIcon };
+    obj2.icon = closure_18(tmp5(6812).TableRowIcon, obj3);
     obj2.value = !tmp4;
     obj2.onValueChange = function handleMaybeConfirmToggleSelfVideoHidden() {
       if (!paths) {
         if (!VIDEO) {
           VIDEO = constants.VIDEO;
-          const f137324 = () => f137324(!VIDEO);
+          const f137433 = () => f137433(!VIDEO);
           const obj2 = {
             importer() {
               return VIDEO(paths[17])(paths[16], paths.paths).then((result) => {
@@ -445,13 +445,13 @@ export function HideSelfVideo() {
     };
     const intl = tmp5(1113).intl;
     obj2.label = intl.string(tmp5(1113).t.MH8ESU);
-    tmp6 = closure_18(tmp5(7653).TableSwitchRow, obj2);
+    tmp6 = closure_18(tmp5(7654).TableSwitchRow, obj2);
   }
   return tmp6;
 }
 export function LeaveActivitiesButton() {
   const obj = {
-    icon: collapsedCategories(TableRowIcon.TableRowIcon, { source: _modDef11603 }),
+    icon: collapsedCategories(TableRowIcon.TableRowIcon, { source: _modDef11640 }),
     label: null,
     onPress: null,
   };
@@ -490,7 +490,7 @@ export function ToggleShowActivitiesDebugOverlay() {
     showActivitiesDebugOverlay.getShowActivitiesDebugOverlay(),
   );
   const obj2 = { icon: null, value: null, onValueChange: null, label: null };
-  obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, { source: _modDef8250 });
+  obj2.icon = collapsedCategories(TableRowIcon.TableRowIcon, { source: _modDef8251 });
   obj2.value = stateFromStores;
   obj2.onValueChange = function onPressShowDebugOverlayChange(visible) {
     DispatcherDefault.dispatch({ type: "EMBEDDED_ACTIVITY_SET_DEBUG_OVERLAY_VISIBILITY", visible });
@@ -507,7 +507,7 @@ export function VoiceSettingsButton(guildId) {
   }, items);
   const obj = {
     onPress: callback,
-    icon: closure_18(guildId(6811).TableRowIcon, { IconComponent: guildId(10638).SettingsIcon, source: _modDef18618 }),
+    icon: closure_18(guildId(6812).TableRowIcon, { IconComponent: guildId(10674).SettingsIcon, source: _modDef18660 }),
     label: null,
     subLabel: null,
     trailing: null,
@@ -516,8 +516,8 @@ export function VoiceSettingsButton(guildId) {
   obj.label = intl.string(guildId(1113).t.dsXapM);
   const intl2 = guildId(1113).intl;
   obj.subLabel = intl2.string(guildId(1113).t["16SG+O"]);
-  obj.trailing = closure_18(guildId(6812).TableRowArrow, {});
-  return closure_18(guildId(6799).TableRow, obj);
+  obj.trailing = closure_18(guildId(6813).TableRowArrow, {});
+  return closure_18(guildId(6800).TableRow, obj);
 }
 export function ReportStreamIssueButton(stream) {
   const reportStreamIssueResult = ChannelCallUtils.reportStreamIssue(stream.stream);
@@ -544,14 +544,14 @@ export function RTCDebugPanelButton() {
 export function StageButtons(channel) {
   channel = channel.channel;
   const tmp2 = useCanSpeakInChannelDefault(channel.id);
-  const obj = channel(14240);
+  const obj = channel(14284);
   items = [PermissionStore];
   const stateFromStores = channel(504).useStateFromStores(items, () =>
     PermissionStore.can(StageChannelPermissions.MODERATE_STAGE_CHANNEL_PERMISSIONS, channel),
   );
   const obj2 = channel(504);
-  const isStageSpeakingDisabledForCurrentUser = channel(6028).useIsStageSpeakingDisabledForCurrentUser();
-  const obj3 = channel(6028);
+  const isStageSpeakingDisabledForCurrentUser = channel(6029).useIsStageSpeakingDisabledForCurrentUser();
+  const obj3 = channel(6029);
   if (tmp2) {
     const obj4 = { channel };
     let tmp8 = closure_18(ScreenshareButton, obj4);
@@ -561,14 +561,14 @@ export function StageButtons(channel) {
       tmp8 = null;
       if (!isStageSpeakingDisabledForCurrentUser) {
         const obj5 = { icon: null, label: null, onPress: null };
-        const obj6 = { IconComponent: tmp3(14274).MicrophoneArrowRightIcon };
-        obj5.icon = closure_18(tmp3(6811).TableRowIcon, obj6);
+        const obj6 = { IconComponent: tmp3(14318).MicrophoneArrowRightIcon };
+        obj5.icon = closure_18(tmp3(6812).TableRowIcon, obj6);
         const intl = tmp3(1113).intl;
         obj5.label = intl.string(tmp3(1113).t["8Joh+p"]);
         obj5.onPress = function onPress() {
           return speakOnStageDefault(channel);
         };
-        tmp8 = closure_18(tmp3(6799).TableRow, obj5);
+        tmp8 = closure_18(tmp3(6800).TableRow, obj5);
       }
     }
   }
@@ -584,8 +584,8 @@ export function StageButtons(channel) {
     tmp15 = null;
     if (!isStageSpeakingDisabledForCurrentUser) {
       const obj8 = { icon: null, label: null, onPress: null };
-      const obj9 = { IconComponent: tmp3(6764).StageIcon };
-      obj8.icon = closure_18(tmp3(6811).TableRowIcon, obj9);
+      const obj9 = { IconComponent: tmp3(6765).StageIcon };
+      obj8.icon = closure_18(tmp3(6812).TableRowIcon, obj9);
       const intl2 = tmp3(1113).intl;
       const string = intl2.string;
       let t = tmp3(1113).t;
@@ -599,9 +599,9 @@ export function StageButtons(channel) {
       obj8.onPress = function onPress() {
         return StageChannelActionCreatorExtras.openStageChannelSettings(channel);
       };
-      closure_18(tmp3(6799).TableRow, obj8);
+      closure_18(tmp3(6800).TableRow, obj8);
     }
   }
   children[2] = tmp15;
-  return closure_19(channel(6890).TableRowGroup, { hasIcons: true, children });
+  return closure_19(channel(6891).TableRowGroup, { hasIcons: true, children });
 }

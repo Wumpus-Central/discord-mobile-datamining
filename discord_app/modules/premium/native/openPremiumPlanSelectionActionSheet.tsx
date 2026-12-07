@@ -33,6 +33,6 @@ export default function openPremiumPlanSelectionActionSheet(arg0, stack) {
       const result = premiumOrbsDeliveredModal.openOrbsModalIfDelivered();
     }
   };
-  obj2.openLazy(require("asyncRequireImpl")(5970, dependencyMap.paths), closure_3, obj3, stack);
-  const tmp4 = require("asyncRequireImpl")(5970, dependencyMap.paths);
+  obj2.openLazy(require("asyncRequireImpl")(5971, dependencyMap.paths), closure_3, obj3, stack);
+  const tmp4 = require("asyncRequireImpl")(5971, dependencyMap.paths);
 }

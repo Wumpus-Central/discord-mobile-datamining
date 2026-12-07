@@ -1,6 +1,7 @@
 // discord_common/js/packages/protos/discord_protos/premium_marketing/v1/gift_reminder_coachmark.tsx
 import _mod1198 from "../../../../../../../_runtime/metro/01198__.js";
 import localized_string from "../../common/v1/localized_string.tsx";
+import help_article from "help_article.tsx";
 import theme_aware_asset from "theme_aware_asset.tsx";
 import _slicedToArray from "../../../../../../../_runtime/metro/00032__.js";
 
@@ -8,7 +9,7 @@ require = fn;
 const MessageType = fn(1198).MessageType;
 class GiftReminderCoachmark$Type extends MessageType {
   constructor() {
-    items = [, , , , ,];
+    items = [, , , , , ,];
     items[0] = { no: 1, name: "header", kind: "scalar", T: 9 };
     items[1] = { no: 2, name: "body", kind: "scalar", T: 9 };
     items[2] = { no: 3, name: "asset_url", kind: "scalar", T: 9 };
@@ -20,20 +21,28 @@ class GiftReminderCoachmark$Type extends MessageType {
         return require("theme_aware_asset").ThemeAwareAsset;
       },
     };
-    obj = { no: 5, name: "header_localized", kind: "message", T: null };
+    items[4] = {
+      no: 5,
+      name: "header_localized",
+      kind: "message",
+      T() {
+        return require("localized_string").LocalizedString;
+      },
+    };
+    obj = { no: 6, name: "body_localized", kind: "message", T: null };
     class T {
       constructor() {
         return closure_1_0(closure_1_1[3]).LocalizedString;
       }
     }
     obj.T = T;
-    items[4] = obj;
-    items[5] = {
-      no: 6,
-      name: "body_localized",
+    items[5] = obj;
+    items[6] = {
+      no: 7,
+      name: "help_article",
       kind: "message",
       T() {
-        return require("localized_string").LocalizedString;
+        return require("help_article").HelpArticle;
       },
     };
     tmp1 = new tmp("discord_protos.premium_marketing.v1.GiftReminderCoachmark", items, T);
@@ -82,6 +91,9 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
       } else if (6 === tmp5) {
         let LocalizedString = localized_string.LocalizedString;
         obj.bodyLocalized = LocalizedString.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.bodyLocalized);
+      } else if (7 === tmp5) {
+        let HelpArticle = help_article.HelpArticle;
+        obj.helpArticle = HelpArticle.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.helpArticle);
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -164,6 +176,20 @@ prototype["internalBinaryWrite"] = function internalBinaryWrite(header, tag, wri
       writeUnknownFields,
     );
   }
+  if (header.helpArticle) {
+    const HelpArticle = help_article.HelpArticle;
+    const tagResult6 = tag.tag(7, _mod1198.WireType.LengthDelimited);
+    const joined3 = HelpArticle.internalBinaryWrite(
+      header.helpArticle,
+      tag.tag(7, _mod1198.WireType.LengthDelimited).fork(),
+      writeUnknownFields,
+    ).join();
+    const internalBinaryWriteResult3 = HelpArticle.internalBinaryWrite(
+      header.helpArticle,
+      tag.tag(7, _mod1198.WireType.LengthDelimited).fork(),
+      writeUnknownFields,
+    );
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -186,22 +212,30 @@ let items = [
       return require("theme_aware_asset").ThemeAwareAsset;
     },
   },
+  {
+    no: 5,
+    name: "header_localized",
+    kind: "message",
+    T() {
+      return require("localized_string").LocalizedString;
+    },
+  },
   ,
 ];
-let obj = { no: 5, name: "header_localized", kind: "message", T: null };
+let obj = { no: 6, name: "body_localized", kind: "message", T: null };
 class T {
   constructor() {
     return closure_1_0(closure_1_1[3]).LocalizedString;
   }
 }
 obj.T = T;
-items[4] = obj;
-items[5] = {
-  no: 6,
-  name: "body_localized",
+items[5] = obj;
+items[6] = {
+  no: 7,
+  name: "help_article",
   kind: "message",
   T() {
-    return require("localized_string").LocalizedString;
+    return require("help_article").HelpArticle;
   },
 };
 const prototype1 = new prototype(

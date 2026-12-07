@@ -15,8 +15,8 @@ import UserStore from "../../../stores/UserStore.tsx";
 import MultiAccountStore from "../MultiAccountStore.tsx";
 import MultiAccountSwitchStore from "../MultiAccountSwitchStore.tsx";
 
-const CircleInformationIcon = CheckmarkSmallIcon(5920);
-const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7578);
+const CircleInformationIcon = CheckmarkSmallIcon(5921);
+const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7579);
 require = fn;
 function RailButton(arg0) {
   closure_0 = closure_22();
@@ -267,8 +267,8 @@ function AccountSwitcherRailContent() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13268).MultiAccountTokenStatus;
-let Constants = fn(13269);
+const MultiAccountTokenStatus = fn(13312).MultiAccountTokenStatus;
+let Constants = fn(13313);
 ({ MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_15, AuthStates: closure_16 } = Constants);

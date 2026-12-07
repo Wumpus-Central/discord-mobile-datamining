@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/conjure/live_reload/conjureLi
 
 export const liveReloadFrameHandlers = {
   live_reload(enabled, projectId) {
-    const obj2 = {
+    const obj3 = {
       type: "CONJURE_LIVE_RELOAD_SET",
       projectId: projectId.projectId,
       enabled: enabled.enabled,
@@ -20,19 +20,14 @@ export const liveReloadFrameHandlers = {
     if (error == null) {
       error = null;
     }
-    obj2.error = error;
-    let phase = enabled.phase;
-    if (phase == null) {
-      phase = null;
-    }
-    obj2.phase = phase;
-    let step = enabled.step;
+    obj3.error = error;
+    ({ phase: obj2.phase, step } = enabled);
     if (step == null) {
       step = null;
     }
-    obj2.step = step;
-    obj2.background = true === enabled.background;
-    DispatcherDefault.dispatch(obj2);
+    obj3.step = step;
+    obj3.background = true === enabled.background;
+    DispatcherDefault.dispatch(obj3);
   },
 };
 export function sendLiveReload(projectId, flag) {

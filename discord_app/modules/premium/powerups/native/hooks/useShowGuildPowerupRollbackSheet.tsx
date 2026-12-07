@@ -17,7 +17,7 @@ export default function useShowGuildPowerupRollbackSheet(arg0, arg1) {
   let first;
   dependencyMap = undefined;
   _slicedToArray = undefined;
-  ({ shouldShow, modalConfig } = first(13380)(arg0, arg1));
+  ({ shouldShow, modalConfig } = first(13424)(arg0, arg1));
   if (shouldShow) {
     shouldShow = null != modalConfig;
   }
@@ -28,8 +28,8 @@ export default function useShowGuildPowerupRollbackSheet(arg0, arg1) {
   if (shouldShow) {
     items.push(modalConfig.dismissibleContent);
   }
-  const tmp2 = first(13380)(arg0, arg1);
-  const tmp5 = _slicedToArray(modalConfig(9643).useSelectedDismissibleContent(items), 2);
+  const tmp2 = first(13424)(arg0, arg1);
+  const tmp5 = _slicedToArray(modalConfig(9644).useSelectedDismissibleContent(items), 2);
   first = tmp5[0];
   dependencyMap = tmp7;
   _slicedToArray = noop.useRef(false);
@@ -52,7 +52,7 @@ export default function useShowGuildPowerupRollbackSheet(arg0, arg1) {
       if (null != modalConfig.primaryButtonText) {
         fn = () => {
           dependencyMap(constants.TAKE_ACTION);
-          first(5616).hideActionSheet(modalConfig(13382).GUILD_POWERUP_ROLLBACK_SHEET_KEY);
+          first(5617).hideActionSheet(modalConfig(13426).GUILD_POWERUP_ROLLBACK_SHEET_KEY);
         };
       }
       obj.onCtaPress = fn;

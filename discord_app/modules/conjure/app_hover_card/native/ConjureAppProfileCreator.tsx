@@ -60,9 +60,9 @@ export default function ConjureAppProfileCreator(creator) {
   const intl2 = tmp2(1113).intl;
   const obj = creator(5242);
   obj5.children = intl2.format(_modDef4338.ThorDA, {
-    name: closure_5(creator(5707).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name"),
+    name: closure_5(creator(5708).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name"),
   });
-  items[1] = closure_5(creator(5707).Text, obj5);
+  items[1] = closure_5(creator(5708).Text, obj5);
   obj3.children = items;
   obj2.children = closure_6(closure_3, obj3);
   return closure_5(closure_4, obj2);
