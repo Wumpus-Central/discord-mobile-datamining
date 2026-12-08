@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/app_launcher/native/images", scales: [1], hash: "d7c55a5fa6c1e491fbf331b852f23c44", name: "onboarding_glow", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/emoji", width: 24, height: 24, scales: [2, 3], hash: "79fe2790d902aba7709041b8b44a4ced", name: "ic_emoji_recent_color_24px", type: "png" });

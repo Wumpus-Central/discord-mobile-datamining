@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/qualtrics", scales: [1], hash: "e7bc4c51da074c2c6c91e9f2ab2d0e6c", name: "CUJSurveyCard.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/global_discovery/games", scales: [1], hash: "536e3eff472bfd62e04d8cb79d16886c", name: "GlobalDiscoveryGames.compiled.messages", type: "jsona" });

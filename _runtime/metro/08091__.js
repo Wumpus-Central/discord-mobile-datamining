@@ -2,7 +2,7 @@
 
 // Module 8091
 import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _modDef8080 from "module_8080" /* 8080 */;
+import _modDef8087 from "module_8087" /* 8087 */;
 import _modDef8092 from "module_8092" /* 8092 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
@@ -10,7 +10,7 @@ import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import noop from "module_19" /* 19 */;
 
-const FeGaussianBlur = fn;
+const FeComposite = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -32,12 +32,12 @@ function _isNativeReflectConstruct() {
 }
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class FeGaussianBlur {
+class FeComposite {
   constructor() {
     self = this;
-    tmp = closure_3(this, FeGaussianBlur);
+    tmp = closure_3(this, FeComposite);
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(FeGaussianBlur);
+    obj = hasOwnProperty(FeComposite);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp7 = globalThis;
@@ -52,7 +52,7 @@ class FeGaussianBlur {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeGaussianBlur, _modDef8080);
+_inherits(FeComposite, _modDef8087);
 const entry = {
   key: "render",
   value: function render() {
@@ -62,23 +62,23 @@ const entry = {
         return self.refMethod(arg0);
       }
     };
-    const merged = Object.assign(FeGaussianBlur(8079).extractFilter(this.props));
-    const obj2 = FeGaussianBlur(8079);
-    const merged1 = Object.assign(FeGaussianBlur(8079).extractIn(this.props));
-    const obj3 = FeGaussianBlur(8079);
-    const merged2 = Object.assign(FeGaussianBlur(8079).extractFeGaussianBlur(this.props));
+    const merged = Object.assign(FeComposite(8086).extractFilter(this.props));
+    const obj2 = FeComposite(8086);
+    const merged1 = Object.assign(FeComposite(8086).extractFeComposite(this.props));
     return <tmp ref={function ref(arg0) {
       return self.refMethod(arg0);
     }} />;
   }
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(FeGaussianBlur, items);
-importDefaultResultResult.displayName = "FeGaussianBlur";
+const importDefaultResultResult = _createClass(FeComposite, items);
+importDefaultResultResult.displayName = "FeComposite";
 let obj = {};
 let merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
-obj.stdDeviation = 0;
-obj.edgeMode = "none";
+obj.k1 = 0;
+obj.k2 = 0;
+obj.k3 = 0;
+obj.k4 = 0;
 importDefaultResultResult.defaultProps = obj;
 
 export default importDefaultResultResult;

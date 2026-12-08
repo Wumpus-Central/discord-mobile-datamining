@@ -3,6 +3,7 @@
 // Module 1284
 
 export default function sha1(str) {
+  let length;
   if (typeof str === "string") {
     const _unescape = unescape;
     const _encodeURIComponent = encodeURIComponent;

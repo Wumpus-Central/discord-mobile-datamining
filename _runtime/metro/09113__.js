@@ -1,37 +1,7 @@
 // === Module 9113: ? ===
 
 // Module 9113
-import _mod9114 from "module_9114" /* 9114 */;
-import get_ActivityIndicator from "module_17" /* 17 */;
+import registerAsset from "module_1119" /* 1119 */;
 
-({ NativeModules: c3, Platform, TurboModuleRegistry: closure_4, requireNativeComponent: hasOwnProperty } = get_ActivityIndicator);
 
-export () => {
-  try {
-    return hasOwnProperty("RNDatePicker");
-  } catch (err) {
-    if (global.ignoreDatePickerWarning) {
-      return null;
-    } else {
-      const _Error = Error;
-      throw Error(_mod9114.getInstallationErrorMessage());
-    }
-  }
-}
-export () => {
-  try {
-    if (React4) {
-      RNDatePicker = React4.get("RNDatePicker");
-    } else {
-      RNDatePicker = RNDatePicker.RNDatePicker;
-    }
-    return RNDatePicker;
-  } catch (err) {
-    if (global.ignoreDatePickerWarning) {
-      return null;
-    } else {
-      const _Error = Error;
-      throw Error(_mod9114.getInstallationErrorMessage());
-    }
-  }
-}
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 16, height: 16, scales: [2, 3], hash: "446a4ab02defc70651eca2ecc999b6b2", name: "ic_voice_channel_16px", type: "png" });

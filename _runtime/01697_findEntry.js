@@ -73,7 +73,7 @@ export function registerComponentPropsBuilder(RNSVGCircle, SVG_CIRCLE_PROPERTIES
   }
   const obj2 = { builder: propsBuilder.createNativePropsBuilder(SVG_CIRCLE_PROPERTIES_CONFIG), separatelyInterpolatedNestedProperties: null };
   const prop = obj.separatelyInterpolatedNestedProperties;
-  length = undefined;
+  let length;
   if (prop != null) {
     length = prop.length;
   }

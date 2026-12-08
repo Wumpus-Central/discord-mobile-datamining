@@ -3,7 +3,7 @@
 // Module 1339
 let length;
 function _createForOfIteratorHelper(iterable, arg1) {
-  length = iterable;
+  let length = iterable;
   let prop = typeof Symbol !== "undefined";
   if (typeof Symbol !== "undefined") {
     const _Symbol = Symbol;
@@ -204,7 +204,7 @@ if (0 < items.length) {
     let tmp = items[num2];
     let closure_129_0 = tmp;
     Agent.prototype[tmp] = function() {
-      length = arguments.length;
+      const length = arguments.length;
       const array = new Array(length);
       for (let num = 0; num < length; num = num + 1) {
         array[num] = arguments[num];

@@ -1,7 +1,8 @@
 // === Module 7255: ? ===
 
 // Module 7255
-import BottomSheetBackdrop from "BottomSheetBackdrop" /* 7256 */;
+import _mod17 from "module_17" /* 17 */;
 
+const StyleSheet = _mod17.StyleSheet;
 
-export const BottomSheetBackdrop = BottomSheetBackdrop.BottomSheetBackdrop;
+export const styles = StyleSheet.create({ container: {} });

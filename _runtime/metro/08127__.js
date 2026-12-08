@@ -1,7 +1,7 @@
 // === Module 8127: ? ===
 
 // Module 8127
-import _modDef8065 from "module_8065" /* 8065 */;
+import _modDef8072 from "module_8072" /* 8072 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import c3 from "_possibleConstructorReturn" /* 93 */;
@@ -9,7 +9,7 @@ import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 import noop from "module_19" /* 19 */;
 
-const Pattern = importDefault;
+const Marker = importDefault;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -30,12 +30,12 @@ function _isNativeReflectConstruct() {
   }
 }
 const jsx = fn(21).jsx;
-class Pattern {
+class Marker {
   constructor() {
     self = this;
-    tmp = c2(this, Pattern);
+    tmp = c2(this, Marker);
     tmp2 = closure_4;
-    obj = closure_4(Pattern);
+    obj = closure_4(Marker);
     tmp3 = closure_3;
     if (closure_6()) {
       tmp7 = globalThis;
@@ -50,45 +50,23 @@ class Pattern {
     return tmp3(self, constructResult);
   }
 }
-_inherits(Pattern, _modDef8065);
+_inherits(Marker, _modDef8072);
 const entry = {
   key: "render",
   value: function render() {
     const self = this;
     const props = this.props;
-    ({ patternTransform, patternUnits, patternContentUnits } = props);
-    ({ transform, id, x, y, width, height, children, viewBox, preserveAspectRatio } = props);
-    if (!patternTransform) {
-      patternTransform = transform;
-    }
-    if (!patternTransform) {
-      patternTransform = props;
-    }
-    const tmp3Result = Pattern(8049)(patternTransform);
-    const size = { x, y, width, height, name: id, matrix: tmp3Result, patternTransform: tmp3Result, patternUnits: null, patternContentUnits: null };
-    let num = patternUnits;
-    if (patternUnits) {
-      num = Pattern(8119)[patternUnits];
-    }
-    if (!num) {
-      num = 0;
-    }
-    size.patternUnits = num;
-    let num2 = 1;
-    if (patternContentUnits) {
-      num2 = Pattern(8119)[patternContentUnits];
-    }
-    size.patternContentUnits = num2;
-    const obj = {
+    ({ viewBox, preserveAspectRatio, markerWidth, markerHeight, children } = props);
+    const obj2 = {
       ref(arg0) {
         return self.refMethod(arg0);
       }
     };
-    const tmp3 = Pattern(8049);
-    const merged = Object.assign(size);
-    const merged1 = Object.assign(Pattern(8054)({ viewBox, preserveAspectRatio }));
-    obj.children = children;
-    return jsx(Pattern(8128), {
+    const obj = { name: props.id, refX: props.refX, refY: props.refY, markerUnits: props.markerUnits, orient: String(props.orient), markerWidth, markerHeight };
+    const merged = Object.assign(obj);
+    const merged1 = Object.assign(Marker(8061)({ viewBox, preserveAspectRatio }));
+    obj2.children = children;
+    return jsx(Marker(8128), {
       ref(arg0) {
         return self.refMethod(arg0);
       }
@@ -96,8 +74,8 @@ const entry = {
   }
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(Pattern, items);
-importDefaultResultResult.displayName = "Pattern";
-importDefaultResultResult.defaultProps = { x: "0%", y: "0%", width: "100%", height: "100%" };
+const importDefaultResultResult = _createClass(Marker, items);
+importDefaultResultResult.displayName = "Marker";
+importDefaultResultResult.defaultProps = { refX: 0, refY: 0, orient: "0", markerWidth: 3, markerHeight: 3, markerUnits: "strokeWidth" };
 
 export default importDefaultResultResult;

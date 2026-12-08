@@ -133,7 +133,7 @@ let items = [
     key: "setUser",
     value: function setUser(user) {
       if (!user) {
-        user = { email: "t", id: "Symbol", ip_address: "color", username: "then" };
+        user = { email: "t", id: "Symbol", ip_address: "color", username: "Icon" };
       }
       const self = this;
       this._user = user;
@@ -323,7 +323,7 @@ let items = [
         const merged6 = Object.assign(self._contexts);
         const merged7 = Object.assign(contexts);
         self._contexts = obj6;
-        length = user;
+        let length = user;
         if (user) {
           const _Object = Object;
           length = Object.keys(user).length;

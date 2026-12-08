@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2dpZnRpbmc=", scales: [1], hash: "974c8a7d76b9e4d70642a2a4c354ad87", name: "bg.messages.974c8a7d76b9e4d70642a2a4c354ad87.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/powerups", scales: [1], hash: "f127493b1bddfb34c8d1ec13605a4f53", name: "GuildPowerups.compiled.messages", type: "jsona" });

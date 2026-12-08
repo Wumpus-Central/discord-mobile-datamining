@@ -1,15 +1,16 @@
 // === Module 16169: ? ===
 
 // Module 16169
-import _mod16164 from "module_16164" /* 16164 */;
-import _mod16170 from "module_16170" /* 16170 */;
+import prop_mod from "module_16170" /* 16170 */;
 
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
+}
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
+}
 
-export default (arg0) => {
-  if (_mod16164(arg0)) {
-    return arg0;
-  } else {
-    const tmp6 = new TypeError(_mod16170(arg0) + " is not a function");
-    throw tmp6;
-  }
-};
+export default prop;

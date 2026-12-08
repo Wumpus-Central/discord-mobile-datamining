@@ -1,8 +1,25 @@
 // === Module 16143: ? ===
 
 // Module 16143
-import _mod16144 from "module_16144" /* 16144 */;
-import _mod16148 from "module_16148" /* 16148 */;
+const require = globalThis.__r;
 
+const require = arg1;
+const dependencyMap = arg6;
 
-export default (arg0) => _mod16144(_mod16148(arg0));
+export function getSupportedUnits(locale) {
+  _require = locale;
+  const units = require("module_16144").units;
+  return units.filter((item) => (function isSupported(unit, arg1) {
+    let str = arg1;
+    if (undefined === arg1) {
+      str = "en";
+    }
+    try {
+      const obj = { style: "unit", unit };
+      const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
+      return memoizedNumberFormat.resolvedOptions().unit === unit;
+    } catch (err) {
+      return false;
+    }
+  })(item, closure_0));
+}

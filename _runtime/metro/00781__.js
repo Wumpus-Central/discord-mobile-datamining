@@ -9,7 +9,7 @@ export function parseCookie(cookie) {
   if (0 < cookie.length) {
     let index = cookie.indexOf("=", num);
     while (-1 !== index) {
-      length = cookie.indexOf(";", num);
+      let length = cookie.indexOf(";", num);
       if (-1 === length) {
         length = cookie.length;
       } else if (length < index) {

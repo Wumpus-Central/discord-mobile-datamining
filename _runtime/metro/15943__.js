@@ -1,14 +1,10 @@
 // === Module 15943: ? ===
 
 // Module 15943
-import _mod15940 from "module_15940" /* 15940 */;
+import _mod15941 from "module_15941" /* 15941 */;
 
 
-export default (arg0, arg1) => {
-  const tmp = new _mod15940(arg0, arg1);
-  return new _mod15940(arg0, arg1).set.map((arr) => {
-    const mapped = arr.map((value) => value.value);
-    const str = mapped.join(" ");
-    return mapped.join(" ").trim().split(" ");
-  });
+export default (arr, arg1) => {
+  closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod15941(arg1, arg0, closure_0));
 };

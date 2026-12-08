@@ -3,7 +3,7 @@
 // Module 1289
 const exports = arg5;
 function _createForOfIteratorHelper(iterable, arg1) {
-  length = iterable;
+  let length = iterable;
   let prop = typeof Symbol !== "undefined";
   if (typeof Symbol !== "undefined") {
     const _Symbol = Symbol;

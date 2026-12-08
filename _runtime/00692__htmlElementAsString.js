@@ -26,7 +26,7 @@ function _htmlElementAsString(tagName, arr) {
       }
     }
     arr = items.push(tagName.tagName.toLowerCase());
-    length = undefined;
+    let length;
     if (arr != null) {
       length = arr.length;
     }

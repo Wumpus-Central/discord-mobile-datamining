@@ -22,7 +22,7 @@ function pathIsWildcardAndHasChildren(str, route) {
   flag = str.endsWith("*");
   if (flag) {
     const children = route.route.children;
-    length = undefined;
+    let length;
     if (children != null) {
       length = children.length;
     }

@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 90, height: 57, scales: [1], hash: "261541f40a8f8f89dd0df998e0672650", name: "img_guild_cap_upsell_dark_placeholder", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 83, height: 65, scales: [1], hash: "e8716845d3706e4a82de1e274191189c", name: "img_profile_upsell_placeholder", type: "png" });

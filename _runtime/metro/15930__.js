@@ -1,10 +1,14 @@
 // === Module 15930: ? ===
 
 // Module 15930
-import _mod15928 from "module_15928" /* 15928 */;
+import _mod15923 from "module_15923" /* 15923 */;
 
 
-export default (arr, arg1) => {
-  closure_0 = arg1;
-  return arr.sort((arg0, arg1) => _mod15928(arg1, arg0, closure_0));
+export default (arg0, arg1) => {
+  const tmp = _mod15923(arg0, arg1);
+  let version = null;
+  if (tmp) {
+    version = tmp.version;
+  }
+  return version;
 };

@@ -1,11 +1,14 @@
 // === Module 7998: ? ===
 
 // Module 7998
-import _modDef7999 from "module_7999" /* 7999 */;
+const re0 = /[|\\{}()[\]^$+*?.-]/g;
 
-importDefault = arg2;
-const dependencyMap = arg6;
-
-export default function getWebViewProxy(iframeId) {
-  return new _modDef7999(iframeId);
+export default (str) => {
+  if (typeof str !== "string") {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Expected a string");
+    throw typeError;
+  } else {
+    return str.replace(re0, "\\$&");
+  }
 };

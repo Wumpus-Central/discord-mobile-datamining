@@ -151,7 +151,7 @@ export function createSpanEnvelope(items, client) {
   }
   beforeSendSpan = options.beforeSendSpan;
   ignoreSpans = options.ignoreSpans;
-  length = undefined;
+  let length;
   if (ignoreSpans != null) {
     length = ignoreSpans.length;
   }

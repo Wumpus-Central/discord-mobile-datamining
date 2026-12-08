@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 39, height: 26, scales: [1], hash: "e64f423a4d75034a41d898109c00a8da", name: "img_nitro_file_upload_placeholder", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 39, height: 26, scales: [1], hash: "37e231ed6900e98419a11f2cbabb2d97", name: "img_nitro_animated_emoji_placeholder", type: "png" });

@@ -228,7 +228,7 @@ function pnpm_backgroundImageTs14(arg0, arg1) {
   while (iter !== undefined) {
     ({ color, positions } = nextResult);
     if (null == color) {
-      length = undefined;
+      let length;
       if (positions != null) {
         length = positions.length;
       }

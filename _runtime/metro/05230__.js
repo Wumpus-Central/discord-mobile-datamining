@@ -4,4 +4,4 @@
 import _mod5231 from "module_5231" /* 5231 */;
 
 
-export default _mod5231;
+export default _mod5231();

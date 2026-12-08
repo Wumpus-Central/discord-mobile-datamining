@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 85, height: 13, scales: [1], hash: "960699465bf26df06aac11b740b9d4d5", name: "img_nitro_tier_2_activated_dark", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 58, height: 6, scales: [1], hash: "3282b3d339376df54cc14d1a1bf8f414", name: "img_logo_nitro_classic_horizontal", type: "png" });

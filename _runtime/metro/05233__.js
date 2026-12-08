@@ -1,12 +1,7 @@
 // === Module 5233: ? ===
 
 // Module 5233
-let fn = Array.isArray;
-if (!fn) {
-  fn = (arg0) => {
-    const call = toString.call;
-    return "[object Array]" == (typeof call === "unknown" ? toString() : call(arg0));
-  };
-}
+import _mod5234 from "module_5234" /* 5234 */;
 
-export default fn;
+
+export default _mod5234;

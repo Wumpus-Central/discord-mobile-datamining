@@ -1,103 +1,113 @@
 // === Module 9421: ? ===
 
 // Module 9421
-import cloneNode from "cloneNode" /* 9410 */;
+import _mod9422 from "module_9422" /* 9422 */;
+import _mod9429 from "module_9429" /* 9429 */;
+import _mod9430 from "module_9430" /* 9430 */;
+import find from "find" /* 9431 */;
+import combineFuncs from "combineFuncs" /* 9432 */;
+import compareDocumentPosition from "compareDocumentPosition" /* 9433 */;
+import _mod9434 from "module_9434" /* 9434 */;
 
-require = arg1;
-const dependencyMap = arg6;
+const require = globalThis.__r;
 
-export function getChildren(children) {
-  return cloneNode.hasChildren(children) ? children.children : [];
+const self = this;
+let self2 = this;
+if (this) {
+  self2 = self.__createBinding;
 }
-export function getParent(parent) {
-  return parent.parent || null;
-}
-export function getSiblings(parent) {
-  if (null != (parent.parent || null)) {
-    return cloneNode.hasChildren(tmp) ? tmp.children : [];
-  } else {
-    items = [parent];
-    ({ prev, next } = parent);
-    if (null != prev) {
-      do {
-        let arr = items.unshift(prev);
-        prev = prev.prev;
-      } while (null != prev);
-    }
-    if (null != next) {
-      do {
-        let arr3 = items.push(next);
-        next = next.next;
-      } while (null != next);
-    }
-    return items;
+if (self2) {
+  let fn = self;
+  if (self) {
+    fn = self.__exportStar;
   }
-}
-export function getAttributeValue(attribs, arg1) {
-  attribs = attribs.attribs;
-  let tmp;
-  if (null !== attribs) {
-    if (undefined !== attribs) {
-      tmp = attribs[arg1];
-    }
-  }
-  return tmp;
-}
-export function hasAttrib(attribs, key10009) {
-  let tmp = null != attribs.attribs;
-  if (!tmp) {
-    if (tmp) {
-      tmp = null != attribs.attribs[key10009];
-    }
-    return tmp;
-  } else {
-    const _Object = Object;
-    hasOwnProperty = Object.prototype.hasOwnProperty;
-    const call = hasOwnProperty.call;
-    attribs = attribs.attribs;
-    typeof call === "unknown" ? hasOwnProperty(key10009) : call(attribs, key10009);
-  }
-}
-export function getName(name) {
-  return name.name;
-}
-export function nextElementSibling(next) {
-  next = next.next;
-  let tmp = next;
-  if (null !== next) {
-    let iter = next;
-    tmp = next;
-    if (!cloneNode.isTag(next)) {
-      const next2 = iter.next;
-      tmp = next2;
-      while (null !== next2) {
-        iter = next2;
-        tmp = next2;
-        if (cloneNode.isTag(next2)) {
-          break;
+  if (!fn) {
+    fn = (obj, exports) => {
+      for (const key10007 in arg0) {
+        let tmp6 = "default" === key10007;
+        if (tmp6) {
+          if (tmp6) {
+            continue;
+          } else {
+            let tmp4 = self2(arg1, arg0, key10007);
+            continue;
+          }
+          continue;
+        } else {
+          let _Object = Object;
+          hasOwnProperty = Object.prototype.hasOwnProperty;
+          let call = hasOwnProperty.call;
+          if (typeof call === "unknown") {
+            let hasOwnPropertyResult = hasOwnProperty(key10007);
+          } else {
+            hasOwnPropertyResult = call(arg1, key10007);
+          }
         }
       }
-    }
+    };
   }
-  return tmp;
-}
-export function prevElementSibling(prev) {
-  prev = prev.prev;
-  let tmp = prev;
-  if (null !== prev) {
-    let tmp4 = prev;
-    tmp = prev;
-    if (!cloneNode.isTag(prev)) {
-      const prev2 = tmp4.prev;
-      tmp = prev2;
-      while (null !== prev2) {
-        tmp4 = prev2;
-        tmp = prev2;
-        if (cloneNode.isTag(prev2)) {
-          break;
-        }
+  const _Object2 = Object;
+  exports.isTag = undefined;
+  exports.isCDATA = undefined;
+  exports.isText = undefined;
+  exports.isComment = undefined;
+  exports.isDocument = undefined;
+  exports.hasChildren = undefined;
+  fn(_mod9422, exports);
+  fn(_mod9429, exports);
+  fn(_mod9430, exports);
+  fn(find, exports);
+  fn(combineFuncs, exports);
+  fn(compareDocumentPosition, exports);
+  fn(_mod9434, exports);
+  const _Object3 = Object;
+  let obj = {
+    enumerable: true,
+    get() {
+        return require("cloneNode").isTag;
       }
-    }
-  }
-  return tmp;
+  };
+  Object.defineProperty(exports, "isTag", obj);
+  const _Object4 = Object;
+  const obj2 = {
+    enumerable: true,
+    get() {
+        return require("cloneNode").isCDATA;
+      }
+  };
+  Object.defineProperty(exports, "isCDATA", obj2);
+  const _Object5 = Object;
+  const obj3 = {
+    enumerable: true,
+    get() {
+        return require("cloneNode").isText;
+      }
+  };
+  Object.defineProperty(exports, "isText", obj3);
+  const _Object6 = Object;
+  const obj4 = {
+    enumerable: true,
+    get() {
+        return require("cloneNode").isComment;
+      }
+  };
+  Object.defineProperty(exports, "isComment", obj4);
+  const _Object7 = Object;
+  const obj5 = {
+    enumerable: true,
+    get() {
+        return require("cloneNode").isDocument;
+      }
+  };
+  Object.defineProperty(exports, "isDocument", obj5);
+  const _Object8 = Object;
+  const obj6 = {
+    enumerable: true,
+    get() {
+        return require("cloneNode").hasChildren;
+      }
+  };
+  Object.defineProperty(exports, "hasChildren", obj6);
+} else {
+  let _Object = Object;
 }

@@ -1,34 +1,21 @@
 // === Module 16157: ? ===
 
 // Module 16157
-import _mod16138 from "module_16138" /* 16138 */;
-import _mod16142 from "module_16142" /* 16142 */;
+import _mod16155 from "module_16155" /* 16155 */;
 import _mod16158 from "module_16158" /* 16158 */;
+import _mod16160 from "module_16160" /* 16160 */;
 
-let prop = Object.getOwnPropertySymbols;
-if (prop) {
-  prop = !_mod16142(() => {
-    const SymbolResult = Symbol("symbol detection");
-    const StringResult = _mod16138.String(SymbolResult);
-    let tmp5 = !StringResult;
-    if (StringResult) {
-      const _Object = Object;
-      const _Symbol = Symbol;
-      tmp5 = !(Object(SymbolResult) instanceof Symbol);
+let fn = Object;
+let closure_3 = _mod16158("".split);
+if (_mod16155(() => !Object("z").propertyIsEnumerable(0))) {
+  fn = (arg0) => {
+    if ("String" === _mod16160(arg0)) {
+      let tmp2 = closure_3(arg0, "");
+    } else {
+      tmp2 = Object(arg0);
     }
-    if (!tmp5) {
-      const _Symbol2 = Symbol;
-      let tmp2Result = !sham;
-      if (!sham) {
-        tmp2Result = _mod16158;
-      }
-      if (tmp2Result) {
-        tmp2Result = _mod16158 < 41;
-      }
-      tmp5 = tmp2Result;
-    }
-    return tmp5;
-  });
+    return tmp2;
+  };
 }
 
-export default prop;
+export default fn;
