@@ -1,36 +1,36 @@
-// === Module 6691: NitroPremiumSoundUtils ===
+// === Module 6694: NitroPremiumSoundUtils ===
 
-// Module 6691 (NitroPremiumSoundUtils)
+// Module 6694 (NitroPremiumSoundUtils)
 import util from "util" /* 1113 */;
-import _modDef3044 from "module_3044" /* 3044 */;
-import SoundboardConstants from "SoundboardConstants" /* 6688 */;
+import _modDef3046 from "module_3046" /* 3046 */;
+import SoundboardConstants from "SoundboardConstants" /* 6691 */;
 import size from "module_2" /* 2 */;
 
 const NITRO_PREMIUM_SOUND_PACK = SoundboardConstants.NITRO_PREMIUM_SOUND_PACK;
 const obj = { BONK: "1574540482418049106", MEOW: "1574540482418049107", HYPE: "1574540482418049108", DUN_DUN_DUN: "1574540482418049109", KNOCK: "1574540482418049110", DING_DONG: "1574540482418049111", OOF: "1574540482418049112", FLUSH: "1574540482418049113", WHAT_THE_BLEEP: "1574540482418049114", HEHEHE: "1574540482418049115", WOW: "1574540482439024690", LEVEL_UP: "1574540482439024691" };
-const items = [obj.BONK, _modDef3044.ZcGBYv];
+const items = [obj.BONK, _modDef3046.ZcGBYv];
 const items1 = [items, , , , , , , , , , , ];
-const items2 = [obj.MEOW, _modDef3044.ANfV46];
+const items2 = [obj.MEOW, _modDef3046.ANfV46];
 items1[1] = items2;
-const items3 = [obj.HYPE, _modDef3044.zo9GWH];
+const items3 = [obj.HYPE, _modDef3046.zo9GWH];
 items1[2] = items3;
-const items4 = [obj.DUN_DUN_DUN, _modDef3044.hVFFDL];
+const items4 = [obj.DUN_DUN_DUN, _modDef3046.hVFFDL];
 items1[3] = items4;
-const items5 = [obj.KNOCK, _modDef3044.w45wat];
+const items5 = [obj.KNOCK, _modDef3046.w45wat];
 items1[4] = items5;
-const items6 = [obj.DING_DONG, _modDef3044.CTvFso];
+const items6 = [obj.DING_DONG, _modDef3046.CTvFso];
 items1[5] = items6;
-const items7 = [obj.OOF, _modDef3044.rbbMa5];
+const items7 = [obj.OOF, _modDef3046.rbbMa5];
 items1[6] = items7;
-const items8 = [obj.FLUSH, _modDef3044.fj9udC];
+const items8 = [obj.FLUSH, _modDef3046.fj9udC];
 items1[7] = items8;
-const items9 = [obj.WHAT_THE_BLEEP, _modDef3044.McCIhN];
+const items9 = [obj.WHAT_THE_BLEEP, _modDef3046.McCIhN];
 items1[8] = items9;
-const items10 = [obj.HEHEHE, _modDef3044.ZdFqTs];
+const items10 = [obj.HEHEHE, _modDef3046.ZdFqTs];
 items1[9] = items10;
-const items11 = [obj.WOW, _modDef3044.e26TM3];
+const items11 = [obj.WOW, _modDef3046.e26TM3];
 items1[10] = items11;
-const items12 = [obj.LEVEL_UP, _modDef3044["08v3re"]];
+const items12 = [obj.LEVEL_UP, _modDef3046["08v3re"]];
 items1[11] = items12;
 const map = new Map(items1);
 const result = size.fileFinishedImporting("modules/soundboard/NitroPremiumSoundUtils.tsx");

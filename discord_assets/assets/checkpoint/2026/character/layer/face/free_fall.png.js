@@ -1,6 +1,6 @@
-// === Module 6393: ? ===
+// === Module 6396: ? ===
 
-// Module 6393
+// Module 6396
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/face/free_fall.png.js");

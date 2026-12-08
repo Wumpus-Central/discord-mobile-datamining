@@ -1,19 +1,19 @@
-// === Module 9240: FormComponents ===
+// === Module 9248: FormComponents ===
 
-// Module 9240 (FormComponents)
+// Module 9248 (FormComponents)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
-import NativeViewDefault from "NativeView" /* 6654 */;
-import TableRowGroup from "TableRowGroup" /* 6891 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7955 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9241 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 9243 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9297 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
+import NativeViewDefault from "NativeView" /* 6657 */;
+import TableRowGroup from "TableRowGroup" /* 6894 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7959 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9249 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 9251 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9305 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5569 */;
+import PresenceStore from "PresenceStore" /* 5572 */;
 
 require = fn;
 function VoiceBadges(arg0) {
@@ -45,7 +45,7 @@ function VoiceBadges(arg0) {
 }
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { marginHorizontal: 16 }, voiceBadgesContainer: { flexDirection: "row" }, iconWrapper: { marginLeft: 8, padding: 6, backgroundColor: nativeDefault.colors.MOBILE_VOICE_PANEL_BADGE_BACKGROUND, borderRadius: nativeDefault.radii.round }, icon: null, notConnectedAvatar: null, memberRow: null, trailingContainer: null };
 let size = { width: 16, height: 16, tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 obj2.icon = size;

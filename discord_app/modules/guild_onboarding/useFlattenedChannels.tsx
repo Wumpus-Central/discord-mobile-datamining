@@ -1,9 +1,9 @@
-// === Module 7554: useFlattenedChannels ===
+// === Module 7557: useFlattenedChannels ===
 
-// Module 7554 (useFlattenedChannels)
+// Module 7557 (useFlattenedChannels)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 const require = globalThis.__r;
 

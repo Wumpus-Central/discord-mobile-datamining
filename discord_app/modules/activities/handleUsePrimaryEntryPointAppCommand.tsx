@@ -1,9 +1,9 @@
-// === Module 12188: handleUsePrimaryEntryPointAppCommand ===
+// === Module 12198: handleUsePrimaryEntryPointAppCommand ===
 
-// Module 12188 (handleUsePrimaryEntryPointAppCommand)
-import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 12165 */;
+// Module 12198 (handleUsePrimaryEntryPointAppCommand)
+import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 12175 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;

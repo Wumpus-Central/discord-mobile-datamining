@@ -1,14 +1,14 @@
-// === Module 13560: MessageRequestEmptyChat ===
+// === Module 13570: MessageRequestEmptyChat ===
 
-// Module 13560 (MessageRequestEmptyChat)
+// Module 13570 (MessageRequestEmptyChat)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
+import Text_Text from "Text/Text" /* 5711 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const PlatformUtils = fn(1381);
 if (PlatformUtils.isAndroid()) {
   const obj3 = { fontFamily: fn(1082).Fonts.PRIMARY_NORMAL_ITALIC };

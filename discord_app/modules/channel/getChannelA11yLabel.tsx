@@ -1,12 +1,12 @@
-// === Module 9186: getChannelA11yLabel ===
+// === Module 9194: getChannelA11yLabel ===
 
-// Module 9186 (getChannelA11yLabel)
+// Module 9194 (getChannelA11yLabel)
 import util from "util" /* 1113 */;
-import UserUtils from "UserUtils" /* 5242 */;
-import useChannelName from "useChannelName" /* 5804 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6730 */;
-import utils from "utils" /* 8630 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserUtils from "UserUtils" /* 5245 */;
+import useChannelName from "useChannelName" /* 5807 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6733 */;
+import utils from "utils" /* 8638 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -15,37 +15,40 @@ const Constants = fn(1071);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel/getChannelA11yLabel.tsx");
 
-export default function getChannelA11yLabel(mentionCount) {
-  ({ channel, unread } = mentionCount);
-  if (unread === undefined) {
-    unread = false;
+export default function getChannelA11yLabel(unread) {
+  ({ channel, channelName } = unread);
+  if (channelName === undefined) {
+    channelName = useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
   }
-  let num = mentionCount.mentionCount;
-  if (num === undefined) {
-    num = 0;
-  }
-  ({ voiceStates, embeddedActivitiesCount, activityNames, isIncomingCall, isSubscriptionGated, needSubscriptionToAccess } = mentionCount);
-  if (isIncomingCall === undefined) {
-    isIncomingCall = false;
-  }
-  let flag = mentionCount.isOngoingCall;
+  let flag = unread.unread;
   if (flag === undefined) {
     flag = false;
   }
-  ({ voiceChannelStartTime, ignored } = mentionCount);
-  if (ignored === undefined) {
-    ignored = false;
+  let num = unread.mentionCount;
+  if (num === undefined) {
+    num = 0;
   }
-  let flag2 = mentionCount.blocked;
+  ({ voiceStates, embeddedActivitiesCount, activityNames, isIncomingCall, isSubscriptionGated, needSubscriptionToAccess } = unread);
+  if (isIncomingCall === undefined) {
+    isIncomingCall = false;
+  }
+  let flag2 = unread.isOngoingCall;
   if (flag2 === undefined) {
     flag2 = false;
   }
-  const channelName = useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
+  ({ voiceChannelStartTime, ignored } = unread);
+  if (ignored === undefined) {
+    ignored = false;
+  }
+  let flag3 = unread.blocked;
+  if (flag3 === undefined) {
+    flag3 = false;
+  }
   if (isRoleRequiredDefault(channel)) {
     const intl = util.intl;
     const stringResult = intl.string(util.t["4qvAtn"]);
   }
-  if (flag2) {
+  if (flag3) {
     const intl3 = util.intl;
     let stringResult1 = intl3.string(util.t.dByf4y);
   } else if (ignored) {
@@ -55,62 +58,111 @@ export default function getChannelA11yLabel(mentionCount) {
   const type = channel.type;
   if (constants.DM === type) {
     if (num > 0) {
-      let TO8LYt = util.t.TO8LYt;
+      let fYqXVY = util.t.TO8LYt;
     } else {
       const t8 = util.t;
-      TO8LYt = unread ? t8.F2MZsu : t8.fYqXVY;
+      if (flag) {
+        fYqXVY = t8.F2MZsu;
+      } else {
+        fYqXVY = t8.fYqXVY;
+      }
     }
   } else {
     if (constants.GROUP_DM === type) {
       if (num > 0) {
-        let Lo0dCa = util.t.Lo0dCa;
+        let lts3Ld = util.t.Lo0dCa;
+        let tmp47 = require;
+        let tmp48 = require;
       } else {
         const t7 = util.t;
-        Lo0dCa = unread ? t7["fxxUo/"] : t7.lts3Ld;
+        if (flag) {
+          lts3Ld = t7["fxxUo/"];
+          tmp47 = require;
+          tmp48 = require;
+        } else {
+          lts3Ld = t7.lts3Ld;
+          tmp47 = require;
+          tmp48 = require;
+        }
       }
-      const intl11 = util.intl;
+      const intl11 = tmp48(1113).intl;
       const obj2 = { channelName, mentionCount: num };
-      items = [intl11.formatToPlainString(Lo0dCa, obj2), ];
-      const intl12 = util.intl;
+      items = [intl11.formatToPlainString(lts3Ld, obj2), ];
+      const intl12 = tmp48(1113).intl;
       const obj3 = { members: channel.recipients.length + 1 };
-      items[1] = intl12.formatToPlainString(util.t.CxSA5N, obj3);
+      items[1] = intl12.formatToPlainString(tmp48(1113).t.CxSA5N, obj3);
       let joined = items.join(", ");
+      let tmp13 = tmp47;
     } else if (constants.GUILD_STORE === type) {
-      let g8ONM0 = util.t.Bo4msg;
+      let s0JADj = util.t.Bo4msg;
+      tmp13 = require;
     } else if (constants.GUILD_DIRECTORY === type) {
-      g8ONM0 = util.t["92EAF2"];
+      s0JADj = util.t["92EAF2"];
+      tmp13 = require;
     } else if (constants.GUILD_ANNOUNCEMENT === type) {
       if (num > 0) {
-        let sDKIpm = util.t.sDKIpm;
+        let WJ3MPt = util.t.sDKIpm;
+        let tmp42 = require;
       } else {
         const t6 = util.t;
-        sDKIpm = unread ? t6.VM7z8f : t6.WJ3MPt;
+        if (flag) {
+          WJ3MPt = t6.VM7z8f;
+          tmp42 = require;
+        } else {
+          WJ3MPt = t6.WJ3MPt;
+          tmp42 = require;
+        }
       }
-      g8ONM0 = sDKIpm;
+      tmp13 = tmp42;
+      s0JADj = WJ3MPt;
     } else if (constants.GUILD_APP === type) {
       if (num > 0) {
-        let BILI3J = util.t.BILI3J;
+        let F98YPC = util.t.BILI3J;
+        let tmp39 = require;
       } else {
         const t5 = util.t;
-        BILI3J = unread ? t5["xzhzM/"] : t5.F98YPC;
+        if (flag) {
+          F98YPC = t5["xzhzM/"];
+          tmp39 = require;
+        } else {
+          F98YPC = t5.F98YPC;
+          tmp39 = require;
+        }
       }
-      g8ONM0 = BILI3J;
+      tmp13 = tmp39;
+      s0JADj = F98YPC;
     } else if (constants.GUILD_FORUM === type) {
       if (num > 0) {
-        let rSsuUF = util.t.rSsuUF;
+        let Ajnhpa = util.t.rSsuUF;
+        let tmp36 = require;
       } else {
         const t4 = util.t;
-        rSsuUF = unread ? t4["dr/Oik"] : t4.Ajnhpa;
+        if (flag) {
+          Ajnhpa = t4["dr/Oik"];
+          tmp36 = require;
+        } else {
+          Ajnhpa = t4.Ajnhpa;
+          tmp36 = require;
+        }
       }
-      g8ONM0 = rSsuUF;
+      tmp13 = tmp36;
+      s0JADj = Ajnhpa;
     } else if (constants.GUILD_MEDIA === type) {
       if (num > 0) {
-        let KqEUsJ = util.t.KqEUsJ;
+        let KuUltE = util.t.KqEUsJ;
+        let tmp33 = require;
       } else {
         const t3 = util.t;
-        KqEUsJ = unread ? t3["37AyNG"] : t3.KuUltE;
+        if (flag) {
+          KuUltE = t3["37AyNG"];
+          tmp33 = require;
+        } else {
+          KuUltE = t3.KuUltE;
+          tmp33 = require;
+        }
       }
-      g8ONM0 = KqEUsJ;
+      tmp13 = tmp33;
+      s0JADj = KuUltE;
     } else if (constants.GUILD_VOICE === type) {
       const intl4 = util.intl;
       const obj4 = { channelName };
@@ -120,7 +172,7 @@ export default function getChannelA11yLabel(mentionCount) {
         const obj5 = { mentionCount: num };
         items1.push(intl5.formatToPlainString(util.t["3l1GOx"], obj5));
       }
-      if (unread) {
+      if (flag) {
         const intl6 = util.intl;
         items1.push(intl6.string(util.t.x5zAGZ));
       }
@@ -142,12 +194,12 @@ export default function getChannelA11yLabel(mentionCount) {
             const obj6 = { overflow: diff };
             items1.push(intl7.formatToPlainString(util.t.sfgpgr, obj6));
           }
-          if (tmp13) {
+          if (tmp26) {
             const intl8 = util.intl;
             const obj7 = { userCount: voiceStates.length, limit: userLimit };
             items1.push(intl8.formatToPlainString(util.t["6qgTOF"], obj7));
           }
-          tmp13 = null != userLimit && userLimit > 0;
+          tmp26 = null != userLimit && userLimit > 0;
         }
       }
       if (null != voiceChannelStartTime) {
@@ -157,17 +209,19 @@ export default function getChannelA11yLabel(mentionCount) {
         const _Date = Date;
         obj8.duration = utils.formatActiveA11yTimestamp(obj9, Date.now());
         items1.push(intl9.formatToPlainString(util.t.JQtsGh, obj8));
-        const tmpResult = utils;
+        const tmp21Result = utils;
       }
-      if (tmp17) {
+      if (tmp30) {
         const intl10 = util.intl;
         const obj10 = { activeActivities: activityNames.join(", ") };
         items1.push(intl10.formatToPlainString(util.t.LmYuHT, obj10));
       }
       joined = items1.join(", ");
-      tmp17 = null != activityNames && activityNames.length > 0;
+      tmp13 = require;
+      tmp30 = null != activityNames && activityNames.length > 0;
     } else if (constants.GUILD_STAGE_VOICE === type) {
-      g8ONM0 = util.t.TPPk2T;
+      s0JADj = util.t.TPPk2T;
+      tmp13 = require;
     } else {
       if (constants.ANNOUNCEMENT_THREAD !== type) {
         if (constants.PUBLIC_THREAD !== type) {
@@ -181,10 +235,17 @@ export default function getChannelA11yLabel(mentionCount) {
                 }
               }
               if (num > 0) {
-                g8ONM0 = util.t.g8ONM0;
+                s0JADj = util.t.g8ONM0;
+                tmp13 = require;
               } else {
                 const t = util.t;
-                g8ONM0 = unread ? t.smf1CZ : t.s0JADj;
+                if (flag) {
+                  s0JADj = t.smf1CZ;
+                  tmp13 = require;
+                } else {
+                  s0JADj = t.s0JADj;
+                  tmp13 = require;
+                }
               }
             }
           }
@@ -192,19 +253,27 @@ export default function getChannelA11yLabel(mentionCount) {
       }
       if (num > 0) {
         let prop = util.t["ZL7+I6"];
+        let tmp18 = require;
       } else {
         const t2 = util.t;
-        prop = unread ? t2.YlVvmc : t2["0nZpiF"];
+        if (flag) {
+          prop = t2.YlVvmc;
+          tmp18 = require;
+        } else {
+          prop = t2["0nZpiF"];
+          tmp18 = require;
+        }
       }
-      g8ONM0 = prop;
+      tmp13 = tmp18;
+      s0JADj = prop;
     }
     if (null != joined) {
       const items2 = [joined];
       let items4 = items2;
-    } else if (null != g8ONM0) {
-      const intl13 = util.intl;
+    } else if (null != s0JADj) {
+      const intl13 = tmp13(1113).intl;
       const obj11 = { channelName, mentionCount: num };
-      const items3 = [intl13.formatToPlainString(g8ONM0, obj11)];
+      const items3 = [intl13.formatToPlainString(s0JADj, obj11)];
       items4 = items3;
     } else {
       items4 = [];
@@ -213,28 +282,28 @@ export default function getChannelA11yLabel(mentionCount) {
       items4.unshift(stringResult1);
     }
     if (isIncomingCall) {
-      const intl15 = util.intl;
-      items4.push(intl15.string(util.t["fk1/bX"]));
-    } else if (flag) {
-      const intl14 = util.intl;
-      items4.push(intl14.string(util.t["NGg/fm"]));
+      const intl15 = tmp13(1113).intl;
+      items4.push(intl15.string(tmp13(1113).t["fk1/bX"]));
+    } else if (flag2) {
+      const intl14 = tmp13(1113).intl;
+      items4.push(intl14.string(tmp13(1113).t["NGg/fm"]));
     }
-    let tmp24 = null != embeddedActivitiesCount;
-    if (tmp24) {
-      tmp24 = embeddedActivitiesCount > 0;
+    let tmp59 = null != embeddedActivitiesCount;
+    if (tmp59) {
+      tmp59 = embeddedActivitiesCount > 0;
     }
-    if (tmp24) {
-      const intl16 = util.intl;
+    if (tmp59) {
+      const intl16 = tmp13(1113).intl;
       const obj12 = { activitiesCount: embeddedActivitiesCount };
-      items4.push(intl16.formatToPlainString(util.t.O6PLYd, obj12));
+      items4.push(intl16.formatToPlainString(tmp13(1113).t.O6PLYd, obj12));
     }
     if (channel.isNSFW()) {
-      const intl17 = util.intl;
-      items4.push(intl17.string(util.t.jVv7YM));
+      const intl17 = tmp13(1113).intl;
+      items4.push(intl17.string(tmp13(1113).t.jVv7YM));
     }
     if (channel.isSpoilerChannel()) {
-      const intl18 = util.intl;
-      items4.push(intl18.string(util.t["+Pu3G1"]));
+      const intl18 = tmp13(1113).intl;
+      items4.push(intl18.string(tmp13(1113).t["+Pu3G1"]));
     }
     if (!isSubscriptionGated) {
       if (null != undefined) {
@@ -245,9 +314,9 @@ export default function getChannelA11yLabel(mentionCount) {
       }
       return items4.join(", ");
     } else {
-      const intl19 = util.intl;
+      const intl19 = tmp13(1113).intl;
       const string = intl19.string;
-      let t1 = util.t;
+      let t1 = tmp13(1113).t;
       if (needSubscriptionToAccess) {
         t1 = t1["oj+HOs"];
         let stringResult2 = string(t1);

@@ -1,9 +1,9 @@
-// === Module 15176: PoggermodeSettingsStore ===
+// === Module 15189: PoggermodeSettingsStore ===
 
-// Module 15176 (PoggermodeSettingsStore)
+// Module 15189 (PoggermodeSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PoggermodeConstants from "PoggermodeConstants" /* 15177 */;
+import PoggermodeConstants from "PoggermodeConstants" /* 15190 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

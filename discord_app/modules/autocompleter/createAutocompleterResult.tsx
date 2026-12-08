@@ -1,7 +1,7 @@
-// === Module 8965: AutocompleterConstants ===
+// === Module 8973: AutocompleterConstants ===
 
-// Module 8965 (AutocompleterConstants)
-import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6575 */;
+// Module 8973 (AutocompleterConstants)
+import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6578 */;
 import size from "module_2" /* 2 */;
 
 ({ HeaderRecord: closure_0, AutocompleterResultTypes: closure_1 } = AutocompleterConstants);

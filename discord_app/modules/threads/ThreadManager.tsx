@@ -1,11 +1,11 @@
-// === Module 20346: ThreadManager ===
+// === Module 20359: ThreadManager ===
 
-// Module 20346 (ThreadManager)
+// Module 20359 (ThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9047 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9055 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 
 class ThreadManager extends tmp2 {
   constructor() {

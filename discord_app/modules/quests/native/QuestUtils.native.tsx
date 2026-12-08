@@ -1,41 +1,41 @@
-// === Module 9656: QuestUtils ===
+// === Module 9664: QuestUtils ===
 
-// Module 9656 (QuestUtils)
+// Module 9664 (QuestUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Link from "Link" /* 1506 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import useAlertStore from "useAlertStore" /* 5630 */;
-import AlertModal from "AlertModal" /* 5634 */;
-import LinkingDefault from "Linking" /* 5896 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import GameControllerIcon from "GameControllerIcon" /* 7860 */;
-import openUserSettings from "openUserSettings" /* 8204 */;
-import getQuestLogger from "getQuestLogger" /* 9634 */;
-import QuestActionCreators from "QuestActionCreators" /* 9662 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9672 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9781 */;
-import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 14500 */;
-import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 14508 */;
-import CloudIcon from "CloudIcon" /* 14509 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import useAlertStore from "useAlertStore" /* 5633 */;
+import AlertModal from "AlertModal" /* 5637 */;
+import LinkingDefault from "Linking" /* 5899 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import GameControllerIcon from "GameControllerIcon" /* 7864 */;
+import openUserSettings from "openUserSettings" /* 8211 */;
+import getQuestLogger from "getQuestLogger" /* 9642 */;
+import QuestActionCreators from "QuestActionCreators" /* 9670 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9679 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9787 */;
+import QuestOrbsRewardModal from "QuestOrbsRewardModal" /* 14509 */;
+import openQuestCollectibleRewardModal from "openQuestCollectibleRewardModal" /* 14517 */;
+import CloudIcon from "CloudIcon" /* 14518 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9657 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9665 */;
 
 require = fn;
 function openRewardClaimBottomSheet(arg0) {
   ({ questId, questContent, questContentPosition, sourceQuestContent } = arg0);
-  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14493, dependencyMap.paths), timestampProducer, { questId, questContent, questContentPosition, sourceQuestContent });
+  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14501, dependencyMap.paths), timestampProducer, { questId, questContent, questContentPosition, sourceQuestContent });
 }
 function viewReward(quest) {
   quest = quest.quest;
   ({ product, questContent, questContentPosition, onSuccess, sourceQuestContent } = quest);
   if (obj.hasQuestRewardCode(quest.config)) {
     const obj2 = { questId: quest.id, questContent, questContentPosition, sourceQuestContent };
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14493, dependencyMap.paths), timestampProducer, obj2);
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14501, dependencyMap.paths), timestampProducer, obj2);
   } else {
     if (tmpResult.hasVirtualCurrencyReward(quest.config)) {
       const obj3 = { quest };
@@ -239,7 +239,7 @@ let closure_16 = async function _handleRewardClaimThenView(arg0) {
     }
   }
 };
-const QuestConstants = fn(6052);
+const QuestConstants = fn(6055);
 ({ QuestsExperimentLocations: hasOwnProperty, QUEST_REWARD_CODE_CLAIM_BOTTOM_SHEET_KEY: closure_6, QUEST_REWARD_DETAILS_BOTTOM_SHEET_KEY: metroImportDefault, QuestVariants: closure_8 } = QuestConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
@@ -248,7 +248,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestUtils.native.tsx");
 
 export function openRewardDetailsBottomSheet(questId) {
-  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9658, dependencyMap.paths), metroImportDefault, { questId: questId.questId });
+  return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9666, dependencyMap.paths), metroImportDefault, { questId: questId.questId });
 }
 export { viewReward };
 export function handleRewardClaimThenView() {

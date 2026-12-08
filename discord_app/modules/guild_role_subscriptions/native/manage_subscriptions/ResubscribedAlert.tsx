@@ -1,20 +1,20 @@
-// === Module 17261: ResubscribedAlert ===
+// === Module 17275: ResubscribedAlert ===
 
-// Module 17261 (ResubscribedAlert)
+// Module 17275 (ResubscribedAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import common_AlertDefault from "common/Alert" /* 5740 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import _modDef17262 from "module_17262" /* 17262 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import common_AlertDefault from "common/Alert" /* 5743 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import _modDef17276 from "module_17276" /* 17276 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL }, body: { alignItems: "center", textAlign: "center" }, centerText: { textAlign: "center" }, headerImage: { width: 87, height: 87 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -30,7 +30,7 @@ export default function ResubscribedAlert(onClose) {
   const obj2 = { style: tmp.body, children: null };
   const obj3 = { source: null, style: null };
   const tmp2 = common_AlertDefault;
-  obj3.source = _modDef17262;
+  obj3.source = _modDef17276;
   obj3.style = tmp.headerImage;
   items = [React4(FastImageDefault, obj3), React4(native.Spacer, { size: 27 }), , , ];
   const obj4 = { variant: "body-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centerText, children: null };

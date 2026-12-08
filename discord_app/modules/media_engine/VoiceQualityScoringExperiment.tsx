@@ -1,6 +1,6 @@
-// === Module 5515: VoiceQualityScoringExperiment ===
+// === Module 5518: VoiceQualityScoringExperiment ===
 
-// Module 5515 (VoiceQualityScoringExperiment)
+// Module 5518 (VoiceQualityScoringExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

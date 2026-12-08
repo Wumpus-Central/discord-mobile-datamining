@@ -1,13 +1,13 @@
-// === Module 17008: BountiesModalEndCard ===
+// === Module 17022: BountiesModalEndCard ===
 
-// Module 17008 (BountiesModalEndCard)
+// Module 17022 (BountiesModalEndCard)
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import timingPresets from "timingPresets" /* 6639 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import timingPresets from "timingPresets" /* 6642 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1658 = _mod1658;

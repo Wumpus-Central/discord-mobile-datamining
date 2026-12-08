@@ -1,24 +1,24 @@
-// === Module 9856: ChannelCallModal ===
+// === Module 9862: ChannelCallModal ===
 
-// Module 9856 (ChannelCallModal)
+// Module 9862 (ChannelCallModal)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
-import VoiceChatHooks from "VoiceChatHooks" /* 9854 */;
-import RevealProvider from "RevealProvider" /* 9858 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 9859 */;
-import CameraPreviewDefault from "CameraPreview" /* 9868 */;
-import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14277 */;
-import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14278 */;
-import PanGestureAnimationsDefault from "PanGestureAnimations" /* 14473 */;
-import RouteManagerUtils from "RouteManagerUtils" /* 14474 */;
-import useModalPanGestureDefault from "useModalPanGesture" /* 14485 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7613 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
+import VoiceChatHooks from "VoiceChatHooks" /* 9860 */;
+import RevealProvider from "RevealProvider" /* 9864 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 9865 */;
+import CameraPreviewDefault from "CameraPreview" /* 9874 */;
+import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14285 */;
+import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14286 */;
+import PanGestureAnimationsDefault from "PanGestureAnimations" /* 14481 */;
+import RouteManagerUtils from "RouteManagerUtils" /* 14482 */;
+import useModalPanGestureDefault from "useModalPanGesture" /* 14493 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 require = fn;
 class ChannelCallCameraPreview {
@@ -56,10 +56,10 @@ class ChannelCallModal {
     return jsx(closure_30, obj);
   }
 }
-const ChannelCallStore = fn(9850);
+const ChannelCallStore = fn(9856);
 ({ useChannelCallOrientationHandlers: metroImportDefault, resetChannelCallStore: closure_8, useChannelCallStore: closure_9, setVoiceChatDrawerState: closure_10, useIsVoiceChatFocused: closure_11 } = ChannelCallStore);
-const VoiceChatDrawerState = fn(9851).VoiceChatDrawerState;
-const Constants = fn(9857);
+const VoiceChatDrawerState = fn(9857).VoiceChatDrawerState;
+const Constants = fn(9863);
 ({ PAN_GESTURE_FAIL_OFFSET_Y: map1, SWIPE_TO_CHAT_ACTIVE_OFFSET: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
@@ -71,14 +71,14 @@ let closure_18 = noop.memo(function NavigatorContainer(arg0) {
     if (null != first) {
       ChannelCallModalManagerDefault.initialize(tmp);
       return () => {
-        closure_1_1(14277).terminate();
-        const obj = closure_1_1(14277);
-        closure_1_1(9865).setHidden(false);
-        const obj2 = closure_1_1(9865);
+        closure_1_1(14285).terminate();
+        const obj = closure_1_1(14285);
+        closure_1_1(9871).setHidden(false);
+        const obj2 = closure_1_1(9871);
         if (!obj3.isModalOpen(closure_1_31)) {
           closure_1_8();
         }
-        obj3 = channel(5362);
+        obj3 = channel(5365);
       };
     }
   }, items);
@@ -395,9 +395,9 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
   const animatedStyle = require("module_1658").useAnimatedStyle(ChannelCallModalTsx9);
   let tmp63 = null;
   if (null != stateFromStores) {
-    const obj9 = { value: tmp12Result(tmp12(7637).CHANNEL_CALL).analyticsLocations, children: null };
+    const obj9 = { value: tmp12Result(tmp12(7640).CHANNEL_CALL).analyticsLocations, children: null };
     const obj10 = { gesture: null, children: null };
-    const Gesture = tmp(6967).Gesture;
+    const Gesture = tmp(6970).Gesture;
     obj10.gesture = Gesture.Exclusive(withRefResult, result1);
     const obj11 = { style: animatedStyle, children: null };
     const obj12 = { value: tmp62, children: null };
@@ -406,10 +406,10 @@ let closure_30 = noop.memo(function SwipeableCallModal(channelId) {
     const obj15 = { channel: stateFromStores };
     items23[1] = closure_15(ChannelCallCameraPreview, obj15);
     obj12.children = items23;
-    obj11.children = closure_16(tmp(10824).VoiceChatNavigationContext.Provider, obj12);
+    obj11.children = closure_16(tmp(10834).VoiceChatNavigationContext.Provider, obj12);
     obj10.children = closure_15(tmp12(1658).View, obj11);
-    obj9.children = closure_15(tmp(6967).GestureDetector, obj10);
-    tmp63 = closure_15(tmp(7610).AnalyticsLocationProvider, obj9);
+    obj9.children = closure_15(tmp(6970).GestureDetector, obj10);
+    tmp63 = closure_15(tmp(7613).AnalyticsLocationProvider, obj9);
   }
   return tmp63;
 });

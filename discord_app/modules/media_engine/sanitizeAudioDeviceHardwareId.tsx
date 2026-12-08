@@ -1,6 +1,6 @@
-// === Module 5555: sanitizeAudioDeviceHardwareId ===
+// === Module 5558: sanitizeAudioDeviceHardwareId ===
 
-// Module 5555 (sanitizeAudioDeviceHardwareId)
+// Module 5558 (sanitizeAudioDeviceHardwareId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_engine/sanitizeAudioDeviceHardwareId.tsx");

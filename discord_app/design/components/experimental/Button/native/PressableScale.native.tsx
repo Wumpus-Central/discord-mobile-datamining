@@ -1,8 +1,8 @@
-// === Module 9097: PressableScale ===
+// === Module 9105: PressableScale ===
 
-// Module 9097 (PressableScale)
+// Module 9105 (PressableScale)
 import _mod1658 from "module_1658" /* 1658 */;
-import ButtonHooks from "ButtonHooks" /* 5728 */;
+import ButtonHooks from "ButtonHooks" /* 5731 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

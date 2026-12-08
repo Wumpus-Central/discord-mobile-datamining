@@ -1,12 +1,12 @@
-// === Module 19144: ConjureProjectEventLine ===
+// === Module 19157: ConjureProjectEventLine ===
 
-// Module 19144 (ConjureProjectEventLine)
-import Text_Text from "Text/Text" /* 5708 */;
-import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19115 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19133 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19137 */;
-import ConjureVoiceChannelPinCardDefault from "ConjureVoiceChannelPinCard" /* 19147 */;
-import ConjureSetupAskCardDefault from "ConjureSetupAskCard" /* 19149 */;
+// Module 19157 (ConjureProjectEventLine)
+import Text_Text from "Text/Text" /* 5711 */;
+import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19128 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19146 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19150 */;
+import ConjureVoiceChannelPinCardDefault from "ConjureVoiceChannelPinCard" /* 19160 */;
+import ConjureSetupAskCardDefault from "ConjureSetupAskCard" /* 19162 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

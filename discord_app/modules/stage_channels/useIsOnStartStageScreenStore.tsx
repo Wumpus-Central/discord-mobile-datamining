@@ -1,11 +1,11 @@
-// === Module 7942: useIsOnStartStageScreenStore ===
+// === Module 7946: useIsOnStartStageScreenStore ===
 
-// Module 7942 (useIsOnStartStageScreenStore)
+// Module 7946 (useIsOnStartStageScreenStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5043 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5046 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 
 const require = globalThis.__r;
 
@@ -30,7 +30,7 @@ export function useUpdateIsOnStartStageScreenEffect(id) {
   const stateFromStores1 = require("initialize").useStateFromStores(items1, () => PermissionStore.can(StageChannelPermissions.MODERATE_STAGE_CHANNEL_PERMISSIONS, closure_0), items2);
   let tmp3 = stateFromStores1;
   if (stateFromStores1) {
-    tmp3 = !stateFromStores(7943)(id.id);
+    tmp3 = !stateFromStores(7947)(id.id);
   }
   dependencyMap = tmp3;
   const items3 = [stateFromStores, tmp3];

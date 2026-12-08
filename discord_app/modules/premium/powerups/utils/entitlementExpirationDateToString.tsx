@@ -1,6 +1,6 @@
-// === Module 13439: entitlementExpirationDateToString ===
+// === Module 13449: entitlementExpirationDateToString ===
 
-// Module 13439 (entitlementExpirationDateToString)
+// Module 13449 (entitlementExpirationDateToString)
 import LocaleStore from "LocaleStore" /* 2195 */;
 
 const size = fn(2);

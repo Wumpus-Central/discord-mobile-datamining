@@ -1,6 +1,6 @@
-// === Module 9576: gradient ===
+// === Module 9584: gradient ===
 
-// Module 9576 (gradient)
+// Module 9584 (gradient)
 import _mod1198 from "module_1198" /* 1198 */;
 import _slicedToArray from "module_32" /* 32 */;
 
@@ -70,6 +70,7 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUnk
   return obj;
 };
 prototype["internalBinaryWrite"] = function internalBinaryWrite(colors, tag, writeUnknownFields) {
+  let length;
   let num = 0;
   if (0 < colors.colors.length) {
     do {

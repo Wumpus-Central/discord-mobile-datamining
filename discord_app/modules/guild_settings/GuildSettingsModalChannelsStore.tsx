@@ -1,12 +1,12 @@
-// === Module 18295: GuildSettingsModalChannelsStore ===
+// === Module 18309: GuildSettingsModalChannelsStore ===
 
-// Module 18295 (GuildSettingsModalChannelsStore)
+// Module 18309 (GuildSettingsModalChannelsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7557 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7560 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5119 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 import apply from "apply" /* 12 */;
 
 const require = fn;
@@ -124,9 +124,9 @@ function buildSortedChannels() {
   const arr3 = getFlattedChannelListDefault(_null._categories, _null);
 }
 let closure_3 = ["lock_permissions", "id"];
-const ChannelRecord = fn(5039);
+const ChannelRecord = fn(5042);
 ({ castChannelRecord: hasOwnProperty, isGuildSelectableChannelType: closure_6, isGuildVocalChannelType: metroImportDefault } = ChannelRecord);
-let GuildChannelStore = fn(5116);
+let GuildChannelStore = fn(5119);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: closure_8, GUILD_VOCAL_CHANNELS_KEY: closure_9 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);

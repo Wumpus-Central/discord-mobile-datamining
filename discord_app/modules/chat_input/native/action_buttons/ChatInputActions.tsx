@@ -1,20 +1,20 @@
-// === Module 13113: ChatInputActions ===
+// === Module 13123: ChatInputActions ===
 
-// Module 13113 (ChatInputActions)
+// Module 13123 (ChatInputActions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import mergeProps from "mergeProps" /* 5353 */;
-import ImagePickerUtils from "ImagePickerUtils" /* 6529 */;
-import ImageIcon from "ImageIcon" /* 6755 */;
-import AppsIcon from "AppsIcon" /* 6774 */;
-import AttachmentIcon from "AttachmentIcon" /* 9984 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 9987 */;
-import PollsIcon from "PollsIcon" /* 11395 */;
-import CameraIcon from "CameraIcon" /* 11410 */;
-import ThreadPlusIcon from "ThreadPlusIcon" /* 13115 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13117 */;
-import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13118 */;
+import mergeProps from "mergeProps" /* 5356 */;
+import ImagePickerUtils from "ImagePickerUtils" /* 6532 */;
+import ImageIcon from "ImageIcon" /* 6758 */;
+import AppsIcon from "AppsIcon" /* 6777 */;
+import AttachmentIcon from "AttachmentIcon" /* 9990 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 9993 */;
+import PollsIcon from "PollsIcon" /* 11405 */;
+import CameraIcon from "CameraIcon" /* 11420 */;
+import ThreadPlusIcon from "ThreadPlusIcon" /* 13125 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13127 */;
+import MediaKeyboardButtonIcon from "MediaKeyboardButtonIcon" /* 13128 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -316,16 +316,16 @@ class ChatInputActions {
     return onAttachPress(photosButtonExternalRef, obj9);
   }
 }
-const ChatInputConstants = fn(12873);
+const ChatInputConstants = fn(12883);
 ({ ChatInputActionType: hasOwnProperty, ChatInputOmniButtonActionType: closure_6 } = ChatInputConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { actions: { flexDirection: "row", alignItems: "center" }, themedChatInput: { backgroundColor: nativeDefault.colors.CARD_SECONDARY_BG }, buttonWrapper: null, activeBrand: null };
 let obj3 = { backgroundColor: nativeDefault.colors.CARD_SECONDARY_BG };
-obj.buttonWrapper = { maxHeight: fn(5727).SMALL_BUTTON_HEIGHT + fn(5727).SMALL_BUTTON_PADDING };
-let obj4 = { maxHeight: fn(5727).SMALL_BUTTON_HEIGHT + fn(5727).SMALL_BUTTON_PADDING };
+obj.buttonWrapper = { maxHeight: fn(5730).SMALL_BUTTON_HEIGHT + fn(5730).SMALL_BUTTON_PADDING };
+let obj4 = { maxHeight: fn(5730).SMALL_BUTTON_HEIGHT + fn(5730).SMALL_BUTTON_PADDING };
 obj.activeBrand = { tintColor: nativeDefault.colors.CHAT_INPUT_ACTION_ICON_ACTIVE_TINT };
 let closure_10 = createStyles.createStyles(obj);
 let closure_11 = { code: "(function ChatInputActionsTsx1(){return{opacity:1};})" };

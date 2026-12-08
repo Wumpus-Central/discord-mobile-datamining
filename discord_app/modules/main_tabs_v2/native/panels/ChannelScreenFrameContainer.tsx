@@ -1,10 +1,10 @@
-// === Module 18835: ChannelScreenFrameContainer ===
+// === Module 18848: ChannelScreenFrameContainer ===
 
-// Module 18835 (ChannelScreenFrameContainer)
+// Module 18848 (ChannelScreenFrameContainer)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5699 */;
-import useAppFrameDefault from "useAppFrame" /* 11881 */;
+import useToken from "useToken" /* 5702 */;
+import useAppFrameDefault from "useAppFrame" /* 11890 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -89,7 +89,7 @@ const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { clip: { overflow: "hidden" }, border: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

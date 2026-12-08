@@ -1,11 +1,11 @@
-// === Module 15099: GuildMemberSubscriptions ===
+// === Module 15112: GuildMemberSubscriptions ===
 
-// Module 15099 (GuildMemberSubscriptions)
+// Module 15112 (GuildMemberSubscriptions)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import Timers from "Timers" /* 5030 */;
+import Timers from "Timers" /* 5032 */;
 
 require = fn;
 const MINUTE = DurationsDefault.Millis.MINUTE;

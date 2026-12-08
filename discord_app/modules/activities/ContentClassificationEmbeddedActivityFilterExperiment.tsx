@@ -1,6 +1,6 @@
-// === Module 9862: ContentClassificationEmbeddedActivityFilterExperiment ===
+// === Module 9868: ContentClassificationEmbeddedActivityFilterExperiment ===
 
-// Module 9862 (ContentClassificationEmbeddedActivityFilterExperiment)
+// Module 9868 (ContentClassificationEmbeddedActivityFilterExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

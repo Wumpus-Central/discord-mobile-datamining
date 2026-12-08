@@ -1,11 +1,11 @@
-// === Module 15610: PermissionSpeakStore ===
+// === Module 15623: PermissionSpeakStore ===
 
-// Module 15610 (PermissionSpeakStore)
+// Module 15623 (PermissionSpeakStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
 
 require = fn;
 const hideSuppressWarning = "hideSuppressWarning";

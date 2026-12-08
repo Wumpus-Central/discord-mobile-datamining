@@ -1,8 +1,8 @@
-// === Module 9390: GameProfileMobileStoreLinkUtils ===
+// === Module 9398: GameProfileMobileStoreLinkUtils ===
 
-// Module 9390 (GameProfileMobileStoreLinkUtils)
+// Module 9398 (GameProfileMobileStoreLinkUtils)
 import ApplicationDistributors from "ApplicationDistributors" /* 1090 */;
-import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9340 */;
+import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9348 */;
 import size from "module_2" /* 2 */;
 
 let obj = { appStore: null, googlePlay: null };

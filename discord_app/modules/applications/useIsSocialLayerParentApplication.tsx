@@ -1,7 +1,7 @@
-// === Module 7841: useIsSocialLayerParentApplication ===
+// === Module 7845: useIsSocialLayerParentApplication ===
 
-// Module 7841 (useIsSocialLayerParentApplication)
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7842 */;
+// Module 7845 (useIsSocialLayerParentApplication)
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7846 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

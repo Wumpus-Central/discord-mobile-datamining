@@ -1,6 +1,6 @@
-// === Module 5117: createFavoritesGuildChannelRecord ===
+// === Module 5120: createFavoritesGuildChannelRecord ===
 
-// Module 5117 (createFavoritesGuildChannelRecord)
+// Module 5120 (createFavoritesGuildChannelRecord)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,20 @@
-// === Module 8030: useInitiateAgeVerification ===
+// === Module 8034: useInitiateAgeVerification ===
 
-// Module 8030 (useInitiateAgeVerification)
+// Module 8034 (useInitiateAgeVerification)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7979 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7955 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7983 */;
+import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8035 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
+function showRateLimitedToast() {
+  const obj = SafetyToastsActionCreatorsDefault;
+  obj.showFailedToast(SafetyToastType.AGE_VERIFICATION_ERROR, AgeVerificationRateLimit.getRateLimitToastMessage());
+}
 function useAgeVerificationRunner(onComplete) {
   onComplete = onComplete.onComplete;
   _require = onComplete;
@@ -23,6 +29,8 @@ function useAgeVerificationRunner(onComplete) {
   let callback;
   const tmp = _slicedToArray(current.useState(false), 2);
   _slicedToArray = tmp[1];
+  const isAgeVerificationRateLimited = require("AgeVerificationRateLimit").useIsAgeVerificationRateLimited();
+  let obj2 = require("AgeVerificationRateLimit");
   items = [callback];
   const stateFromStores = require("initialize").useStateFromStores(items, () => callback.getCurrentUser());
   let prop;
@@ -60,52 +68,68 @@ function useAgeVerificationRunner(onComplete) {
               throw value;
             } else if (arg0 === 2) {
               c7 = 3;
-              const obj7 = { value, done: true };
-              return obj7;
+              const obj10 = { value, done: true };
+              return obj10;
             } else {
               shouldShowExpressiveModal = tmp6;
               closure_130_0 = entryPoint;
               closure_130_1 = undefined;
-              tmp72(true);
-              c5 = 2;
-              entryPoint(flag[7]).dispatch({ type: "INITIATE_AGE_VERIFICATION" });
-              v3 = 3;
-              c7 = 1;
-              const obj8 = { value: onComplete(), done: false };
-              return obj8;
+              let rateLimitRetryAfterSeconds;
+              if (obj14.isAgeVerificationRateLimited()) {
+                showRateLimitedToast();
+                c7 = 3;
+              } else {
+                tmp88(true);
+                c5 = 2;
+                entryPoint(flag[9]).dispatch({ type: "INITIATE_AGE_VERIFICATION" });
+                v3 = 3;
+                c7 = 1;
+                const obj11 = { value: onComplete(), done: false };
+                return obj11;
+              }
+              obj14 = onComplete(flag[7]);
             }
-          } else if (1 === tmp9) {
-            c5 = 0;
-            tmp72(false);
-            throw tmp72;
-          } else {
+          } else if (1 !== tmp9) {
             if (2 === tmp9) {
               c5 = 1;
-              closure_130_2 = tmp72;
+              closure_130_3 = tmp88;
               v3();
+              rateLimitRetryAfterSeconds = onComplete(flag[7]).getRateLimitRetryAfterSeconds(closure_130_3);
+              if (null != rateLimitRetryAfterSeconds) {
+                if (obj5.isAgeVerificationRateLimitUxEnabled("age_verification_rate_limit")) {
+                  const result = onComplete(flag[7]).setAgeVerificationRateLimited(rateLimitRetryAfterSeconds);
+                  showRateLimitedToast();
+                  const obj8 = onComplete(flag[7]);
+                }
+                obj5 = onComplete(flag[11]);
+              }
               if (null != tmp4) {
                 let code;
-                if (closure_130_2 != null) {
-                  const body = closure_130_2.body;
+                if (closure_130_3 != null) {
+                  const body = closure_130_3.body;
                   if (body != null) {
                     code = body.code;
                   }
                 }
                 if (code === constants.AGE_VERIFICATION_METHOD_UNAVAILABLE) {
-                  entryPoint(flag[9]).showFailedToast(constants2.AGE_VERIFICATION_METHOD_UNAVAILABLE);
+                  entryPoint(flag[6]).showFailedToast(constants2.AGE_VERIFICATION_METHOD_UNAVAILABLE);
                   tmp4();
-                  const obj5 = entryPoint(flag[9]);
+                  const obj7 = entryPoint(flag[6]);
                 }
-                c5 = 0;
-                tmp72(false);
-                c7 = 3;
               }
-              entryPoint(flag[9]).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
-              const obj4 = entryPoint(flag[9]);
+              const obj4 = onComplete(flag[7]);
+              entryPoint(flag[6]).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
+              const obj6 = entryPoint(flag[6]);
             } else if (arg0 === 1) {
               c7 = 3;
               throw value;
-            } else if (arg0 !== 2) {
+            } else if (arg0 === 2) {
+              c5 = 0;
+              tmp88(false);
+              c7 = 3;
+              const obj12 = { value, done: true };
+              return obj12;
+            } else {
               closure_130_1 = value;
               let method;
               if (closure_130_0 != null) {
@@ -126,25 +150,25 @@ function useAgeVerificationRunner(onComplete) {
               obj.onCancel = v3;
               obj.entryPoint = entryPoint;
               obj.shouldShowExpressiveModal = shouldShowExpressiveModal;
-              if (false === obj10.showAgeVerification(obj)) {
-                entryPoint(flag[9]).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
+              if (false === obj13.showAgeVerification(obj)) {
+                entryPoint(flag[6]).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
                 v3();
-                const obj2 = entryPoint(flag[9]);
+                const obj2 = entryPoint(flag[6]);
               }
               c5 = 1;
-              obj10 = entryPoint(flag[8]);
+              obj13 = entryPoint(flag[10]);
             }
             c5 = 0;
-            tmp72(false);
-            c7 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
+            tmp88(false);
           }
-        } catch (tmp72) {
+          c5 = 0;
+          tmp88(false);
+          throw tmp88;
+        } catch (tmp88) {
           if (tmp5 === c5) {
             c7 = tmp3;
-            throw tmp72;
-          } else if (tmp2 === tmp74) {
+            throw tmp88;
+          } else if (tmp2 === tmp90) {
             v3 = tmp2;
           } else {
             v3 = tmp;
@@ -154,9 +178,10 @@ function useAgeVerificationRunner(onComplete) {
     })();
   });
   const items2 = [onComplete, callback, flag, entryPoint, onMethodUnavailable];
-  let obj2 = require("initialize");
+  let obj3 = require("initialize");
   return {
     loading: tmp[0],
+    rateLimited: isAgeVerificationRateLimited,
     startVerification: current.useCallback(function() {
       const self = this;
       const apply = closure_0.apply;
@@ -170,9 +195,9 @@ function useAgeVerificationRunner(onComplete) {
   };
 }
 const AbortCodes = fn(1071).AbortCodes;
-const SafetyToastType = fn(7946).SafetyToastType;
+const SafetyToastType = fn(7950).SafetyToastType;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/age_assurance/hooks/useInitiateAgeVerification.tsx");
+let result = size.fileFinishedImporting("modules/age_assurance/hooks/useInitiateAgeVerification.tsx");
 
 export function useInitiateAgeVerification(shouldShowExpressiveModal) {
   let flag = shouldShowExpressiveModal.shouldShowExpressiveModal;
@@ -186,7 +211,7 @@ export function useInitiateAgeVerification(shouldShowExpressiveModal) {
   }
   const tmp2 = useAgeVerificationRunner({ onComplete, entryPoint, shouldShowExpressiveModal: flag });
   let startVerification = tmp2.startVerification;
-  const obj = { loading: tmp2.loading, initiateAgeVerification: null };
+  const obj = { loading: tmp2.loading, rateLimited: tmp2.rateLimited, initiateAgeVerification: null };
   items = [startVerification, classificationId];
   obj.initiateAgeVerification = noop.useCallback((method, vendor) => {
     startVerification = vendor;
@@ -200,11 +225,11 @@ export function useInitiateAgeVerification(shouldShowExpressiveModal) {
 export function useInitiateAgeVerificationV2(onComplete) {
   const tmp = useAgeVerificationRunner({ onComplete: onComplete.onComplete, entryPoint: onComplete.entryPoint, shouldShowExpressiveModal: true, onMethodUnavailable: onComplete.onMethodUnavailable });
   const startVerification = tmp.startVerification;
-  const obj2 = { loading: tmp.loading, initiateAgeVerificationV2: null };
+  const obj2 = { loading: tmp.loading, rateLimited: tmp.rateLimited, initiateAgeVerificationV2: null };
   items = [startVerification];
   obj2.initiateAgeVerificationV2 = noop.useCallback((arg0) => {
     closure_0 = arg0;
-    return startVerification(() => startVerification(dependencyMap[10]).requestAgeVerificationV2(closure_0.method, closure_0.vendor), arg0);
+    return startVerification(() => startVerification(dependencyMap[12]).requestAgeVerificationV2(closure_0.method, closure_0.vendor), arg0);
   }, items);
   return obj2;
 }

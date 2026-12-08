@@ -1,15 +1,15 @@
-// === Module 5569: PresenceStore ===
+// === Module 5572: PresenceStore ===
 
-// Module 5569 (PresenceStore)
+// Module 5572 (PresenceStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import ActivityTypes from "ActivityTypes" /* 5570 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5571 */;
-import hasRichActivityDefault from "hasRichActivity" /* 5572 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5573 */;
+import ActivityTypes from "ActivityTypes" /* 5573 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5574 */;
+import hasRichActivityDefault from "hasRichActivity" /* 5575 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5576 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 

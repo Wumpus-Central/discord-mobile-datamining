@@ -64,7 +64,7 @@ prototype["refresh"] = function refresh() {
     if (keys !== undefined) {
       num2 = num;
       while (keys[tmp] !== undefined) {
-        length = tmp2[tmp7].length;
+        let length = tmp2[tmp7].length;
         let sum = num + length;
         num = sum;
         if (length <= 10000) {

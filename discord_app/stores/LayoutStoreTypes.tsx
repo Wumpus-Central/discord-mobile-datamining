@@ -1,6 +1,6 @@
-// === Module 15525: LayoutStoreTypes ===
+// === Module 15538: LayoutStoreTypes ===
 
-// Module 15525 (LayoutStoreTypes)
+// Module 15538 (LayoutStoreTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("stores/LayoutStoreTypes.tsx");

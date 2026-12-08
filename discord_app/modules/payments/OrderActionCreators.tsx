@@ -1,13 +1,13 @@
-// === Module 5983: payments/OrderActionCreators ===
+// === Module 5986: payments/OrderActionCreators ===
 
-// Module 5983 (payments/OrderActionCreators)
+// Module 5986 (payments/OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef2478 from "module_2478" /* 2478 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 5984 */;
+import _modDef2480 from "module_2480" /* 2480 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 5987 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BillingError_mod from "BillingError" /* 5863 */;
+import BillingError_mod from "BillingError" /* 5866 */;
 
 require = fn;
 function getConflictingOrder(status) {
@@ -496,7 +496,7 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
             };
             closure_2 = closure_136_19;
             closure_2 = closure_136_19;
-            length = closure_136_19[Symbol.iterator]();
+            const length = closure_136_19[Symbol.iterator]();
             if (length !== undefined) {
               c9 = 1;
               closure_135_3 = tmp35;
@@ -600,12 +600,12 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
     }
   }
 };
-const OrderConstants = fn(5979);
+const OrderConstants = fn(5982);
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 let closure_5 = OrderConstants.ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
 const Endpoints = fn(1071).Endpoints;
 let closure_7 = new LoggerDefault("OrderActionCreators");
-let obj = { [SPENDING_LIMIT_REACHED]: fn(5863).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED, [SPENDING_LIMIT_WILL_EXCEED]: fn(5863).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED };
+let obj = { [SPENDING_LIMIT_REACHED]: fn(5866).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED, [SPENDING_LIMIT_WILL_EXCEED]: fn(5866).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;
 class OrderSigningFailedWithConstraintsError extends tmp4 {

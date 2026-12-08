@@ -1,20 +1,20 @@
-// === Module 6819: FormCheckbox ===
+// === Module 6822: FormCheckbox ===
 
-// Module 6819 (FormCheckbox)
+// Module 6822 (FormCheckbox)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5200 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import IconDefault from "Icon" /* 5724 */;
-import springPresets from "springPresets" /* 5725 */;
-import _modDef6820 from "module_6820" /* 6820 */;
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5203 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import IconDefault from "Icon" /* 5727 */;
+import springPresets from "springPresets" /* 5728 */;
+import _modDef6823 from "module_6823" /* 6823 */;
 import noop from "module_19" /* 19 */;
 
 const module_1658 = _mod1658;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { checkbox: null, unselected: null, selected: null, checkmark: null };
 let size = { width: nativeDefault.modules.mobile.CONTROL_CHECKBOX_SIZE_DEFAULT, height: nativeDefault.modules.mobile.CONTROL_CHECKBOX_SIZE_DEFAULT, flexGrow: 0, flexShrink: 0, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.modules.mobile.CONTROL_CHECKBOX_BORDER_RADIUS, borderWidth: nativeDefault.modules.mobile.CONTROL_CHECKBOX_BORDER_WIDTH, borderColor: nativeDefault.colors.CHECKBOX_BORDER_DEFAULT };
 obj2.checkbox = size;
@@ -110,9 +110,9 @@ export function FormCheckbox(checked) {
   const obj2 = { style: null, children: null };
   const items4 = [tmp.checkbox, animatedStyle];
   obj2.style = items4;
-  const obj3 = { source: _modDef6820, size: IconDefault.Sizes.SMALL_20, style: null };
+  const obj3 = { source: _modDef6823, size: IconDefault.Sizes.SMALL_20, style: null };
   const items5 = [tmp.checkmark, animatedStyle1];
   obj3.style = items5;
-  obj2.children = <Icon source={_modDef6820} size={IconDefault.Sizes.SMALL_20} style={null} />;
+  obj2.children = <Icon source={_modDef6823} size={IconDefault.Sizes.SMALL_20} style={null} />;
   return jsx(module_1658.View, { style: null, children: null });
 }

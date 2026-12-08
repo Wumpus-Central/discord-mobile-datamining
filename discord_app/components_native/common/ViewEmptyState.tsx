@@ -1,18 +1,18 @@
-// === Module 7367: ViewEmptyState ===
+// === Module 7370: ViewEmptyState ===
 
-// Module 7367 (ViewEmptyState)
+// Module 7370 (ViewEmptyState)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import FastImageDefault from "FastImage" /* 5904 */;
+import FastImageDefault from "FastImage" /* 5907 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5792 */;
+import TextStyles from "TextStyles" /* 5795 */;
 
 require = fn;
 const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { emptyContainer: { flex: 1, justifyContent: "center", alignItems: "center", marginHorizontal: 36 }, emptyImage: { width: 170, height: 130 }, fixOpticalIllusion: { marginTop: -50, alignItems: "center" }, emptyLabel: null, emptyText: null };
 const obj3 = {};
 const merged = Object.assign(TextStyles(Fonts.DISPLAY_SEMIBOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 18));

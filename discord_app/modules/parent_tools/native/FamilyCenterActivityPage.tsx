@@ -1,15 +1,15 @@
-// === Module 16799: FamilyCenterActivityPage ===
+// === Module 16812: FamilyCenterActivityPage ===
 
-// Module 16799 (FamilyCenterActivityPage)
+// Module 16812 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
-import useUserLinks from "useUserLinks" /* 8276 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12498 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16800 */;
-import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 16802 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16804 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16814 */;
-import FamilyCenterActivityCardDefault from "FamilyCenterActivityCard" /* 16818 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7571 */;
+import useUserLinks from "useUserLinks" /* 8283 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12508 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16813 */;
+import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 16815 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16817 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16827 */;
+import FamilyCenterActivityCardDefault from "FamilyCenterActivityCard" /* 16831 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { scrollView: { flex: 1 }, dataConfirmation: { marginTop: nativeDefault.space.PX_8 }, container: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8 };
 obj2.container = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };

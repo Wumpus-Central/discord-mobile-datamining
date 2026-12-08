@@ -1,12 +1,12 @@
-// === Module 12556: useFetchCheckpointGames ===
+// === Module 12566: useFetchCheckpointGames ===
 
-// Module 12556 (useFetchCheckpointGames)
-import GameActionCreators from "GameActionCreators" /* 9304 */;
+// Module 12566 (useFetchCheckpointGames)
+import GameActionCreators from "GameActionCreators" /* 9312 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12526 */;
+import CheckpointStore from "CheckpointStore" /* 12536 */;
 
 require = fn;
-let closure_4 = fn(6119).CHECKPOINT_GLOBAL_GAME_CATEGORIES;
+let closure_4 = fn(6122).CHECKPOINT_GLOBAL_GAME_CATEGORIES;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkpoint/useFetchCheckpointGames.tsx");
 

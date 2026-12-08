@@ -1,17 +1,17 @@
-// === Module 12982: SearchBarBottomBorder ===
+// === Module 12992: SearchBarBottomBorder ===
 
-// Module 12982 (SearchBarBottomBorder)
+// Module 12992 (SearchBarBottomBorder)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import springPresets from "springPresets" /* 5725 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import springPresets from "springPresets" /* 5728 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { border: { borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1 } };
 let closure_5 = createStyles.createStyles(obj2);
 let closure_6 = { code: "(function SearchBarBottomBorderTsx1(){let[withSpring,scrollPosition,triggerScrollHeight,springStandard]=this.__closure;return{opacity:withSpring(scrollPosition.get()>triggerScrollHeight?1:0,springStandard)};})" };

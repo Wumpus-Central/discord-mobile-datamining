@@ -1,8 +1,8 @@
-// === Module 15191: uploadMessageAttachments ===
+// === Module 15204: uploadMessageAttachments ===
 
-// Module 15191 (uploadMessageAttachments)
+// Module 15204 (uploadMessageAttachments)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UploadStore from "UploadStore" /* 8374 */;
+import UploadStore from "UploadStore" /* 8381 */;
 
 const require = fn;
 let closure_6 = async function _uploadMessageAttachments(arg0) {

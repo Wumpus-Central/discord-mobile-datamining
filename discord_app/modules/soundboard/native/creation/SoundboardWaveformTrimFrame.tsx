@@ -1,9 +1,9 @@
-// === Module 20497: SoundboardWaveformTrimFrame ===
+// === Module 20510: SoundboardWaveformTrimFrame ===
 
-// Module 20497 (SoundboardWaveformTrimFrame)
+// Module 20510 (SoundboardWaveformTrimFrame)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const lg = nativeDefault.radii.lg;
-let closure_8 = 1 / fn(20489).WAVEFORM_BAR_COUNT;
+let closure_8 = 1 / fn(20502).WAVEFORM_BAR_COUNT;
 let items = [{ name: "increment" }, { name: "decrement" }];
 let items1 = [{ code: "(function getTrimWindowLimits_SoundboardWaveformTrimFrameTsx1(durationMs,maxLengthMs){let[MIN_TRIM_WINDOW_MS]=this.__closure;const maxLength=durationMs>0?Math.min(1,maxLengthMs/durationMs):1;return{minLength:Math.min(MIN_TRIM_WINDOW_MS/durationMs,maxLength),maxLength:maxLength};})" }, 500];
 let closure_129_0;
@@ -99,7 +99,7 @@ function resizeTrimWindowEnd(start, arg1, minLength) {
 }
 resizeTrimWindowEnd.__workletHash = 16561760729733;
 resizeTrimWindowEnd.__initData = tmp7;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { position: "absolute", top: 0, left: 0 }, frame: { position: "absolute", top: -2, borderRadius: lg, overflow: "hidden" }, frameSide: null, frameStartSide: null, frameEndSide: null, frameEdge: null, frameTopEdge: null, frameBottomEdge: null, innerCorner: null, innerCornerRing: null, sideTouchTarget: null, grip: null, disabled: null };
 const rect = { position: "absolute", top: 0, bottom: 0, width: PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj2.frameSide = rect;

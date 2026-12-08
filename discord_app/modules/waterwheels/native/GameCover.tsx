@@ -1,9 +1,9 @@
-// === Module 18483: GameCover ===
+// === Module 18496: GameCover ===
 
-// Module 18483 (GameCover)
+// Module 18496 (GameCover)
 import nativeDefault from "native" /* 575 */;
-import useCoverColor from "useCoverColor" /* 18460 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 18476 */;
+import useCoverColor from "useCoverColor" /* 18474 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 18489 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -51,7 +51,7 @@ function NoCover(arg0) {
       }
     }
   }, items);
-  const tmp13 = tmp4(18460)(gameId, iconURL1);
+  const tmp13 = tmp4(18474)(gameId, iconURL1);
   let tmp14 = !compact;
   if (!compact) {
     tmp14 = tmp11;
@@ -81,7 +81,7 @@ function NoCover(arg0) {
     const obj4 = { uri: iconURL };
     obj3.source = obj4;
     obj3.style = tmp6.texture;
-    tmp20 = React5(tmp4(5904), obj3);
+    tmp20 = React5(tmp4(5907), obj3);
   }
   const items2 = [tmp20, , , ];
   let tmp22 = tmp14;
@@ -97,7 +97,7 @@ function NoCover(arg0) {
     obj6.onError = function onError() {
       return closure_2(iconURL);
     };
-    obj5.children = React5(tmp4(5904), obj6);
+    obj5.children = React5(tmp4(5907), obj6);
     tmp22 = React5(timestampProducer, obj5);
   }
   items2[1] = tmp22;
@@ -114,7 +114,7 @@ function NoCover(arg0) {
     obj8.onError = function onError() {
       return closure_2(iconURL);
     };
-    tmp11 = React5(tmp4(5904), obj8);
+    tmp11 = React5(tmp4(5907), obj8);
   }
   items2[2] = tmp11;
   let tmp26Result = !compact;
@@ -137,9 +137,9 @@ function NoCover(arg0) {
       num3 = 2;
     }
     obj11.maxLines = num3;
-    obj10.children = React5(tmp4(18484), obj11);
+    obj10.children = React5(tmp4(18497), obj11);
     tmp26Result = React5(timestampProducer, obj10);
-    const tmp4Result = tmp4(18484);
+    const tmp4Result = tmp4(18497);
   }
   items2[3] = tmp26Result;
   obj2.children = items2;
@@ -278,12 +278,12 @@ function GameCoverImage(gameId) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: hasOwnProperty, StyleSheet, View: closure_6 } = get_ActivityIndicator);
-const TILE_ASPECT_RATIO = fn(18462).TILE_ASPECT_RATIO;
+const TILE_ASPECT_RATIO = fn(18476).TILE_ASPECT_RATIO;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;
 const PX_8 = nativeDefault.space.PX_8;
-const TextVariantsFlat = fn(5709).TextVariantsFlat;
+const TextVariantsFlat = fn(5712).TextVariantsFlat;
 const found = TextVariantsFlat.find((name) => "body-xs/semibold" === name.name);
 let num;
 if (found != null) {
@@ -293,7 +293,7 @@ if (num == null) {
   num = 16;
 }
 const sum = 2 * num + PX_6 + PX_8;
-let createStyles = fn(5186);
+let createStyles = fn(5189);
 let obj2 = { cover: null, image: null, fallback: null, titleOnly: null, icon: null, texture: null, art: null, banner: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -307,14 +307,14 @@ let obj4 = { flex: 1, justifyContent: "center", alignItems: "center", gap: nativ
 obj2.icon = { borderRadius: nativeDefault.radii.xs };
 let obj6 = {};
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
-obj6.opacity = fn(18460).COVER_TEXTURE_OPACITY;
+obj6.opacity = fn(18474).COVER_TEXTURE_OPACITY;
 obj2.texture = obj6;
 const rect = { position: "absolute", top: 0, left: 0, right: 0, overflow: "hidden", alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.art = rect;
 const rect1 = { position: "absolute", left: 0, right: 0, bottom: 0, justifyContent: "center", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_8, paddingTop: PX_6, paddingBottom: PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_ACCENT };
 obj2.banner = rect1;
 let closure_11 = createStyles.createStyles(obj2);
-createStyles = fn(5186);
+createStyles = fn(5189);
 let closure_12 = createStyles.createStyles((height, width, minHeight, backgroundColor) => {
   if (null == backgroundColor) {
     let obj = {};

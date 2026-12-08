@@ -1,6 +1,6 @@
-// === Module 5410: Frecency ===
+// === Module 5413: Frecency ===
 
-// Module 5410 (Frecency)
+// Module 5413 (Frecency)
 import applyDefault from "apply" /* 12 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import size from "module_2" /* 2 */;
@@ -92,6 +92,7 @@ prototype["isDirty"] = function isDirty() {
   return this.dirty;
 };
 prototype["track"] = function track(arg0) {
+  let length;
   let maxSamples;
   let obj = arg1;
   if (arg1 === undefined) {

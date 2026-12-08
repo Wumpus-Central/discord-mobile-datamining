@@ -1,16 +1,16 @@
-// === Module 13056: AppLauncherChoicesActionSheet ===
+// === Module 13066: AppLauncherChoicesActionSheet ===
 
-// Module 13056 (AppLauncherChoicesActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
-import _mod7570 from "module_7570" /* 7570 */;
+// Module 13066 (AppLauncherChoicesActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6053 */;
+import _mod7573 from "module_7573" /* 7573 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function FlashListWrapper(scrollable) {
   const merged = Object.assign(scrollable, Object.assign({ scrollable: 0 }));
-  const tmp3 = _mod7570;
+  const tmp3 = _mod7573;
   if (scrollable.scrollable) {
     const obj2 = { preserveScrollMomentum: true };
     const merged1 = Object.assign(merged);
@@ -83,7 +83,7 @@ export default function AppLauncherChoicesActionSheet(option) {
   let tmp11 = null != option.choices;
   if (tmp11) {
     let choices = option.choices;
-    length = undefined;
+    let length;
     if (choices != null) {
       length = choices.length;
     }

@@ -1,6 +1,6 @@
-// === Module 9006: AttachmentUrlUtils ===
+// === Module 9014: AttachmentUrlUtils ===
 
-// Module 9006 (AttachmentUrlUtils)
+// Module 9014 (AttachmentUrlUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
@@ -302,7 +302,7 @@ let closure_14 = async function _maybeRefreshAttachmentUrl() {
     }
   })();
 };
-const ATTACHMENT_PATH_PREFIXES = fn(6684).ATTACHMENT_PATH_PREFIXES;
+const ATTACHMENT_PATH_PREFIXES = fn(6687).ATTACHMENT_PATH_PREFIXES;
 const Endpoints = fn(1071).Endpoints;
 const HOUR = DurationsDefault.Millis.HOUR;
 let items = [window.GLOBAL_ENV.CDN_HOST, ];

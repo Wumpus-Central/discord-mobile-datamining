@@ -1,10 +1,10 @@
-// === Module 9565: announcement_modal_variant_1_properties ===
+// === Module 9573: announcement_modal_variant_1_properties ===
 
-// Module 9565 (announcement_modal_variant_1_properties)
+// Module 9573 (announcement_modal_variant_1_properties)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9566 */;
-import help_article from "help_article" /* 9567 */;
-import cta_button from "cta_button" /* 9568 */;
+import localized_string from "localized_string" /* 9574 */;
+import help_article from "help_article" /* 9575 */;
+import cta_button from "cta_button" /* 9576 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -774,6 +774,7 @@ prototype5["internalBinaryRead"] = function internalBinaryRead(pos, arg1, arg2, 
   return obj;
 };
 prototype5["internalBinaryWrite"] = function internalBinaryWrite(header, tag, writeUnknownFields) {
+  let length;
   let length2;
   if ("" !== header.header) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).string(header.header);

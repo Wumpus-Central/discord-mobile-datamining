@@ -1,7 +1,7 @@
-// === Module 20756: FormEmojiPicker ===
+// === Module 20769: FormEmojiPicker ===
 
-// Module 20756 (FormEmojiPicker)
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11452 */;
+// Module 20769 (FormEmojiPicker)
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11462 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,30 +18,30 @@ export default function FormEmojiPicker(emoji) {
     if (emojiName == null) {
       emojiName = "";
     }
-    emojiId = onChange(5132).convertSurrogateToName(emojiName, false);
-    let obj = onChange(5132);
+    emojiId = onChange(5135).convertSurrogateToName(emojiName, false);
+    let obj = onChange(5135);
   }
-  const emojiByIdOrName = guildId(17283).useEmojiByIdOrName(guildId, emojiId);
+  const emojiByIdOrName = guildId(17297).useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
-    allEmojiNamesString = tmp3(5136).getAllEmojiNamesString(emojiByIdOrName);
-    const tmp3Result = tmp3(5136);
+    allEmojiNamesString = tmp3(5139).getAllEmojiNamesString(emojiByIdOrName);
+    const tmp3Result = tmp3(5139);
   }
   const intl = tmp3(1113).intl;
-  let obj2 = guildId(17283);
+  let obj2 = guildId(17297);
   if (null != emojiId) {
     const obj3 = { guildId, id: emojiId };
-    let tmp9 = jsx(onChange(17282), { guildId, id: emojiId });
+    let tmp9 = jsx(onChange(17296), { guildId, id: emojiId });
     let tmp8 = jsx;
   } else {
     tmp8 = jsx;
-    const obj4 = { IconComponent: tmp3(9452).ReactionIcon };
-    tmp9 = jsx(tmp3(6800).TableRow.Icon, { IconComponent: tmp3(9452).ReactionIcon });
+    const obj4 = { IconComponent: tmp3(9460).ReactionIcon };
+    tmp9 = jsx(tmp3(6803).TableRow.Icon, { IconComponent: tmp3(9460).ReactionIcon });
   }
   const obj5 = { icon: tmp9, label: null, arrow: true, onPress: null };
   if (allEmojiNamesString == null) {
     const obj6 = { variant: "body-md/medium", color: "text-muted", children: stringResult };
-    allEmojiNamesString = tmp8(tmp3(5708).Text, obj6);
+    allEmojiNamesString = tmp8(tmp3(5711).Text, obj6);
   }
   obj5.label = allEmojiNamesString;
   obj5.onPress = function handleSelectEmoji() {
@@ -63,5 +63,5 @@ export default function FormEmojiPicker(emoji) {
       pickerIntention: EmojiIntention.GUILD_ROLE_BENEFIT_EMOJI
     });
   };
-  return tmp8(guildId(6800).TableRow, obj5);
+  return tmp8(guildId(6803).TableRow, obj5);
 };

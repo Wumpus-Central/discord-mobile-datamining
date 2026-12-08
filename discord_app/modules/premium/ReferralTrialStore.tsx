@@ -1,10 +1,10 @@
-// === Module 6005: ReferralTrialStore ===
+// === Module 6008: ReferralTrialStore ===
 
-// Module 6005 (ReferralTrialStore)
+// Module 6008 (ReferralTrialStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6006 */;
+import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6009 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

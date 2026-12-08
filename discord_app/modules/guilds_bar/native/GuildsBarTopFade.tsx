@@ -1,11 +1,11 @@
-// === Module 18583: GuildsBarTopFade ===
+// === Module 18596: GuildsBarTopFade ===
 
-// Module 18583 (GuildsBarTopFade)
+// Module 18596 (GuildsBarTopFade)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import useAppFrameDefault from "useAppFrame" /* 11881 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import useAppFrameDefault from "useAppFrame" /* 11890 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -63,7 +63,7 @@ const jsx = fn(21).jsx;
 const PX_4 = nativeDefault.space.PX_4;
 const start = { x: 0, y: 0 };
 const end = { x: 0, y: 1 };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_8 = createStyles.createStyles({ container: { position: "absolute", top: 0, left: 0, right: 0, height: PX_4 }, gradient: { flex: 1 } });
 let closure_9 = { code: "(function GuildsBarTopFadeTsx1(){let[interpolate,scrollPosition,FADE_HEIGHT,Extrapolation]=this.__closure;return{opacity:interpolate(scrollPosition.get(),[0,FADE_HEIGHT],[0,1],Extrapolation.CLAMP)};})" };
 const size = fn(2);

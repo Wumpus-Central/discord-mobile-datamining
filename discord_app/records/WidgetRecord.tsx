@@ -1,6 +1,6 @@
-// === Module 15523: WidgetRecord ===
+// === Module 15536: WidgetRecord ===
 
-// Module 15523 (WidgetRecord)
+// Module 15536 (WidgetRecord)
 import Record from "Record" /* 1409 */;
 
 let size = fn(2);
@@ -71,7 +71,7 @@ const prototype = function WidgetRecord(id) {
   const size1 = { width: 0, height: 0 };
   const merged = Object.assign(id.size);
   tmp7.size = size1;
-  const size2 = { width: "text", height: "pos" };
+  const size2 = { width: "fill", height: "AnalyticEvents" };
   const merged1 = Object.assign(id.minSize);
   tmp7.minSize = size2;
   tmp7.pinned = id.pinned;

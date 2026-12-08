@@ -1,16 +1,16 @@
-// === Module 15768: useConjureServerWidgetOffers ===
+// === Module 15781: useConjureServerWidgetOffers ===
 
-// Module 15768 (useConjureServerWidgetOffers)
+// Module 15781 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7791 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 15769 */;
-import useAddableWidgets from "useAddableWidgets" /* 15771 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7795 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 15782 */;
+import useAddableWidgets from "useAddableWidgets" /* 15784 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10781 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10791 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15767 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15780 */;
 
 const require = globalThis.__r;
 
@@ -353,7 +353,7 @@ export default function useConjureServerWidgetOffers() {
   const stateFromStores5 = stateFromStores2(stateFromStores4[9]).useStateFromStores(items7, () => GuildStore.getGuilds());
   const items8 = [stateFromStores2, stateFromStores4, stateFromStores5, tmp10Result];
   return noop.useMemo(() => {
-    const found = closure_1.filter((item) => item instanceof stateFromStores2(7791).ApplicationWidget);
+    const found = closure_1.filter((item) => item instanceof stateFromStores2(7795).ApplicationWidget);
     const map = new Map();
     const iter = stateFromStores2[Symbol.iterator]();
     const nextResult = iter.next();
@@ -364,7 +364,7 @@ export default function useConjureServerWidgetOffers() {
       let arr2 = stateFromStores4[application_id];
       let found1;
       if (arr2 != null) {
-        found1 = arr2.find((status) => status.status === stateFromStores2(15770).ApplicationWidgetConfigStatus.PUBLISHED);
+        found1 = arr2.find((status) => status.status === stateFromStores2(15783).ApplicationWidgetConfigStatus.PUBLISHED);
       }
       let tmp6 = found1;
       let result = null != guild_id;

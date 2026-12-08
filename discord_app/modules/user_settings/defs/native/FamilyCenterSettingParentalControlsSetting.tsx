@@ -1,11 +1,11 @@
-// === Module 16861: FamilyCenterSettingParentalControlsSetting ===
+// === Module 16874: FamilyCenterSettingParentalControlsSetting ===
 
-// Module 16861 (FamilyCenterSettingParentalControlsSetting)
+// Module 16874 (FamilyCenterSettingParentalControlsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import _modDef2874 from "module_2874" /* 2874 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import _modDef2876 from "module_2876" /* 2876 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2874.ahKIJO);
+    return intl.string(_modDef2876.ahKIJO);
   },
   parent: SettingsConstants.MobileUserSettings.FAMILY_CENTER,
   unsearchable: true,

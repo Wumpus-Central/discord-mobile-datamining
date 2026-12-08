@@ -1,20 +1,20 @@
-// === Module 14100: GuildBoostingGuildList ===
+// === Module 14108: GuildBoostingGuildList ===
 
-// Module 14100 (GuildBoostingGuildList)
+// Module 14108 (GuildBoostingGuildList)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import useThemeDefault from "useTheme" /* 5996 */;
-import GuildIconDefault from "GuildIcon" /* 6651 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7304 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8452 */;
-import transitionToGuild from "transitionToGuild" /* 8936 */;
-import _modDef11152 from "module_11152" /* 11152 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12452 */;
-import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 14069 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import useThemeDefault from "useTheme" /* 5999 */;
+import GuildIconDefault from "GuildIcon" /* 6654 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7307 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8459 */;
+import transitionToGuild from "transitionToGuild" /* 8944 */;
+import _modDef11162 from "module_11162" /* 11162 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12462 */;
+import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 14077 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import SortedGuildStore from "SortedGuildStore" /* 6046 */;
 
 require = fn;
 function GuildBoostingGuildListItem(guildId) {
@@ -41,23 +41,23 @@ function GuildBoostingGuildListItem(guildId) {
     };
     const obj3 = { guild: stateFromStores, size: null, style: null, selected: false };
     const tmp2Result = TouchableHitBoxDefault;
-    obj3.size = tmp5(6651).GuildIconSizes.LARGE;
+    obj3.size = tmp5(6654).GuildIconSizes.LARGE;
     obj3.style = tmp.guildIcon;
     const items1 = [closure_7(GuildIconDefault, obj3), , ];
     const obj4 = { style: tmp.guildCardDescription, children: null };
     const obj5 = { variant: "body-md/semibold", children: stateFromStores.name };
-    const items2 = [closure_7(tmp5(5708).Text, obj5), ];
+    const items2 = [closure_7(tmp5(5711).Text, obj5), ];
     const obj6 = { style: tmp.subscriptionInfo, children: null };
     const obj7 = { source: null, style: null, resizeMode: "contain", resizeMethod: "resize" };
     const tmp2Result3 = GuildIconDefault;
-    obj7.source = _modDef11152;
+    obj7.source = _modDef11162;
     obj7.style = tmp.premiumGuildImage;
     const items3 = [closure_7(FastImageDefault, obj7), ];
     const obj8 = { variant: "body-xs/medium", children: null };
     const intl = tmp5(1113).intl;
     const obj9 = { subscriberCount: tmp8 };
     obj8.children = intl.format(tmp5(1113).t.If4iTS, obj9);
-    items3[1] = closure_7(tmp5(5708).Text, obj8);
+    items3[1] = closure_7(tmp5(5711).Text, obj8);
     obj6.children = items3;
     items2[1] = closure_8(View, obj6);
     obj4.children = items2;
@@ -74,7 +74,7 @@ const View = fn(17).View;
 let closure_6 = fn(1071).NUMBER_OF_GUILDS_TO_RECOMMEND_BOOSTING;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { guildCard: { padding: 12, paddingLeft: 16, borderRadius: nativeDefault.radii.xs, marginBottom: 8, minHeight: 96, flexDirection: "row", justifyContent: "center", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, guildIcon: { marginRight: 16 }, guildCardDescription: { flex: 1 }, subscriptionInfo: { flexDirection: "row", alignItems: "center" }, premiumGuildImage: { width: 18, height: 12, marginLeft: -5 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

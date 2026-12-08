@@ -1,6 +1,6 @@
-// === Module 5524: noise_cancellation/KrispUtils ===
+// === Module 5527: noise_cancellation/KrispUtils ===
 
-// Module 5524 (noise_cancellation/KrispUtils)
+// Module 5527 (noise_cancellation/KrispUtils)
 import inject from "inject" /* 2138 */;
 import size from "module_2" /* 2 */;
 

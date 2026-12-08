@@ -1,17 +1,17 @@
-// === Module 19806: SimpleGuild ===
+// === Module 19819: SimpleGuild ===
 
-// Module 19806 (SimpleGuild)
+// Module 19819 (SimpleGuild)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9016 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
+import GuildStore from "GuildStore" /* 5060 */;
 
 require = fn;
 const View = fn(17).View;
-const getGuildIconSource = fn(5053).getGuildIconSource;
+const getGuildIconSource = fn(5056).getGuildIconSource;
 const ME = fn(1071).ME;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_10 = createStyles.createStyles({ dmsWrapper: { flex: 1, justifyContent: "center", alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/launchpad/native/shared/SimpleGuild.tsx");

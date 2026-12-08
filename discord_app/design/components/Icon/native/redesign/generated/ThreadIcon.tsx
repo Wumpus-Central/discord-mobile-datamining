@@ -1,9 +1,9 @@
-// === Module 6741: ThreadIcon ===
+// === Module 6744: ThreadIcon ===
 
-// Module 6741 (ThreadIcon)
+// Module 6744 (ThreadIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod6700 from "module_6700" /* 6700 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod6703 from "module_6703" /* 6703 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ThreadIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6700, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6703, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

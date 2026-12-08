@@ -1,6 +1,6 @@
-// === Module 8919: DiscoverRequestState ===
+// === Module 8927: DiscoverRequestState ===
 
-// Module 8919 (DiscoverRequestState)
+// Module 8927 (DiscoverRequestState)
 import size from "module_2" /* 2 */;
 
 class DiscoverRequestGuard {

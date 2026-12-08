@@ -1,13 +1,13 @@
-// === Module 8238: ApplicationCommandStore ===
+// === Module 8245: ApplicationCommandStore ===
 
-// Module 8238 (ApplicationCommandStore)
+// Module 8245 (ApplicationCommandStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8251 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8239 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8246 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 
 require = fn;
 function handleInit() {
@@ -111,7 +111,7 @@ function handleUpdateOptionStates(channelId) {
           _location = arr2.location;
         }
         obj2.location = _location;
-        length = arr.length;
+        let length = arr.length;
         if (length == null) {
           length = arr2.length;
         }

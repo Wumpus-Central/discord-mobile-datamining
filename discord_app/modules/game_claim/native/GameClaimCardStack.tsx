@@ -1,9 +1,9 @@
-// === Module 18338: GameClaimCardStack ===
+// === Module 18352: GameClaimCardStack ===
 
-// Module 18338 (GameClaimCardStack)
+// Module 18352 (GameClaimCardStack)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9496 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9504 */;
 import noop from "module_19" /* 19 */;
 import n_mod from "module_671" /* 671 */;
 
@@ -24,7 +24,7 @@ let n = n_mod;
 const hexResult1 = n(nativeDefault.unsafe_rawColors.BRAND_500).alpha(0.25).hex();
 const importDefaultResult2Result = n(nativeDefault.unsafe_rawColors.BRAND_500);
 const alphaResult2 = n(nativeDefault.unsafe_rawColors.BRAND_500).alpha(0.35);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { container: null, gameCard: null, gameImage: null, addCard: null, addIconWrapper: null };
 const hexResult2 = n(nativeDefault.unsafe_rawColors.BRAND_500).alpha(0.35).hex();
 obj.container = { flexDirection: "row", alignItems: "flex-start", justifyContent: "center", width: "100%", paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_16 + 4 };

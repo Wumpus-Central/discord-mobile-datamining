@@ -1,7 +1,7 @@
-// === Module 20547: openGuildSettingsRemoveAppAlert ===
+// === Module 20560: openGuildSettingsRemoveAppAlert ===
 
-// Module 20547 (openGuildSettingsRemoveAppAlert)
-import useAlertStore from "useAlertStore" /* 5630 */;
+// Module 20560 (openGuildSettingsRemoveAppAlert)
+import useAlertStore from "useAlertStore" /* 5633 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

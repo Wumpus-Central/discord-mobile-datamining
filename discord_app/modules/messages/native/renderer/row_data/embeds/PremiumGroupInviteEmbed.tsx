@@ -1,13 +1,13 @@
-// === Module 8538: PremiumGroupInviteEmbed ===
+// === Module 8546: PremiumGroupInviteEmbed ===
 
-// Module 8538 (PremiumGroupInviteEmbed)
+// Module 8546 (PremiumGroupInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef3754 from "module_3754" /* 3754 */;
-import createStyles from "createStyles" /* 5186 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
-import _modDef8539 from "module_8539" /* 8539 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8540 */;
+import _modDef3756 from "module_3756" /* 3756 */;
+import createStyles from "createStyles" /* 5189 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8386 */;
+import _modDef8547 from "module_8547" /* 8547 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8548 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2193 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ export function createPremiumGroupInviteEmbed(message, theme, id, channel) {
     ({ backgroundColor, headerTextColor, bodyTextColor, linkTextColor, betaPillTextColor, betaPillBackgroundColor } = createStyles.createNativeStyleProperties(obj2)(theme));
     const tmp9 = createStyles.createNativeStyleProperties(obj2)(theme);
     const author = message.author;
-    const assetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8539);
+    const assetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8547);
     const obj3 = { sender: author, channel, isSender: id === author.id, inviteState: constants.UNKNOWN };
     const premiumGroupInviteEmbedText = PremiumGroupUtils.getPremiumGroupInviteEmbedText(obj3);
     if (null != premiumGroupInviteEmbedText) {
@@ -31,7 +31,7 @@ export function createPremiumGroupInviteEmbed(message, theme, id, channel) {
       obj.learnMoreLinkOnClick = obj5;
       const obj8 = { headerText: header, headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, headerImageUrl: assetUriForEmbed, betaPillText: null, betaPillTextColor: null, betaPillBackgroundColor: null, bodyText: null, bodyTextColor: null, learnMoreLink: null };
       const intl2 = util.intl;
-      const formatToPartsResult = intl.formatToParts(_modDef3754["9VTnfI"], obj);
+      const formatToPartsResult = intl.formatToParts(_modDef3756["9VTnfI"], obj);
       obj8.betaPillText = intl2.string(util.t.oW0eUd).toUpperCase();
       obj8.betaPillTextColor = betaPillTextColor;
       obj8.betaPillBackgroundColor = betaPillBackgroundColor;

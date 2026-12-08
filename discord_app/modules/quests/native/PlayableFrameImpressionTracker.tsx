@@ -1,8 +1,8 @@
-// === Module 19708: PlayableFrameImpressionTracker ===
+// === Module 19721: PlayableFrameImpressionTracker ===
 
-// Module 19708 (PlayableFrameImpressionTracker)
+// Module 19721 (PlayableFrameImpressionTracker)
 import noop from "module_19" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17108 */;
+import PlayableStore from "PlayableStore" /* 17122 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -22,19 +22,19 @@ export default function PlayableFrameImpressionTracker(frameId) {
   if (null != stateFromStores) {
     const obj2 = {
       adContentId: stateFromStores.id,
-      adCreativeType: tmp(6059).AdCreativeType.PLAYABLE,
-      questContent: tmp(6055).QuestContent.PLAYABLE_SHEET_MOBILE,
-      sourceQuestContent: tmp(6055).QuestContent.QUEST_BAR_MOBILE,
+      adCreativeType: tmp(6062).AdCreativeType.PLAYABLE,
+      questContent: tmp(6058).QuestContent.PLAYABLE_SHEET_MOBILE,
+      sourceQuestContent: tmp(6058).QuestContent.QUEST_BAR_MOBILE,
       overrideVisibility: visible,
       children() {
           return dependencyMap;
         }
     };
-    tmp4 = jsx(tmp(14498).QuestContentImpressionTrackerNative, {
+    tmp4 = jsx(tmp(14506).QuestContentImpressionTrackerNative, {
       adContentId: stateFromStores.id,
-      adCreativeType: tmp(6059).AdCreativeType.PLAYABLE,
-      questContent: tmp(6055).QuestContent.PLAYABLE_SHEET_MOBILE,
-      sourceQuestContent: tmp(6055).QuestContent.QUEST_BAR_MOBILE,
+      adCreativeType: tmp(6062).AdCreativeType.PLAYABLE,
+      questContent: tmp(6058).QuestContent.PLAYABLE_SHEET_MOBILE,
+      sourceQuestContent: tmp(6058).QuestContent.QUEST_BAR_MOBILE,
       overrideVisibility: visible,
       children() {
           return dependencyMap;

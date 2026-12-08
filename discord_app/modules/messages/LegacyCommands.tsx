@@ -1,15 +1,15 @@
-// === Module 12335: LegacyCommands ===
+// === Module 12345: LegacyCommands ===
 
-// Module 12335 (LegacyCommands)
-import UserSettings from "UserSettings" /* 5011 */;
-import ReactionUtils from "ReactionUtils" /* 5130 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8388 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 9908 */;
+// Module 12345 (LegacyCommands)
+import UserSettings from "UserSettings" /* 5013 */;
+import ReactionUtils from "ReactionUtils" /* 5133 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5570 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8395 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 9914 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6064 */;
-import MessageStore from "MessageStore" /* 6114 */;
+import EmojiStore from "EmojiStore" /* 6067 */;
+import MessageStore from "MessageStore" /* 6117 */;
 import t_mod from "module_2073" /* 2073 */;
 
 require = fn;

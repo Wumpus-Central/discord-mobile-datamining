@@ -1,6 +1,6 @@
-// === Module 15516: DeclarativeNotificationSettingsRedesignExperiment ===
+// === Module 15529: DeclarativeNotificationSettingsRedesignExperiment ===
 
-// Module 15516 (DeclarativeNotificationSettingsRedesignExperiment)
+// Module 15529 (DeclarativeNotificationSettingsRedesignExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

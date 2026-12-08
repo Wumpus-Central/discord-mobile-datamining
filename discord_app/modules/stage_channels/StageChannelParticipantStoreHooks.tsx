@@ -1,9 +1,9 @@
-// === Module 6036: StageChannelParticipantStoreHooks ===
+// === Module 6039: StageChannelParticipantStoreHooks ===
 
-// Module 6036 (StageChannelParticipantStoreHooks)
-import StageChannelParticipants from "StageChannelParticipants" /* 6030 */;
+// Module 6039 (StageChannelParticipantStoreHooks)
+import StageChannelParticipants from "StageChannelParticipants" /* 6033 */;
 import _slicedToArray from "module_32" /* 32 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6026 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6029 */;
 
 const require = globalThis.__r;
 

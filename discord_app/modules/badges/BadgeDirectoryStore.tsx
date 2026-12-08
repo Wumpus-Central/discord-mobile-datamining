@@ -1,13 +1,13 @@
-// === Module 8830: BadgeDirectoryStore ===
+// === Module 8838: BadgeDirectoryStore ===
 
-// Module 8830 (BadgeDirectoryStore)
+// Module 8838 (BadgeDirectoryStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import privDefault from "priv" /* 1458 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8831 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8835 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8839 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8843 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

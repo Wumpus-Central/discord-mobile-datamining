@@ -1,15 +1,15 @@
-// === Module 19550: FriendRequestsSettingsScreen ===
+// === Module 19563: FriendRequestsSettingsScreen ===
 
-// Module 19550 (FriendRequestsSettingsScreen)
+// Module 19563 (FriendRequestsSettingsScreen)
 import nativeDefault from "native" /* 575 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
-import UserSettingsFriendRequestsDefault from "UserSettingsFriendRequests" /* 19551 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10555 */;
+import UserSettingsFriendRequestsDefault from "UserSettingsFriendRequests" /* 19564 */;
 import noop from "module_19" /* 19 */;
 
 const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1, paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

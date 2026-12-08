@@ -1,10 +1,10 @@
-// === Module 18179: useMessagesSpecs ===
+// === Module 18193: useMessagesSpecs ===
 
-// Module 18179 (useMessagesSpecs)
+// Module 18193 (useMessagesSpecs)
 import nativeDefault from "native" /* 575 */;
-import MessagesHeader from "MessagesHeader" /* 18180 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 18183 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18194 */;
+import MessagesHeader from "MessagesHeader" /* 18194 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 18197 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18208 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/messages/useMessagesSpecs.tsx");
 
 export default function useMessagesSpecs() {
-  fontScale = fontScale(5729).useFontScale();
+  fontScale = fontScale(5732).useFontScale();
   top = top(1633)().top;
   items = [fontScale, top];
   return noop.useMemo(() => {

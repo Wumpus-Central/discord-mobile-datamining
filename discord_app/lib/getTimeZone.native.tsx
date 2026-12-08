@@ -1,7 +1,7 @@
-// === Module 20084: getTimeZone ===
+// === Module 20097: getTimeZone ===
 
-// Module 20084 (getTimeZone)
-import DeviceUtils from "DeviceUtils" /* 5143 */;
+// Module 20097 (getTimeZone)
+import DeviceUtils from "DeviceUtils" /* 5146 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/getTimeZone.native.tsx");

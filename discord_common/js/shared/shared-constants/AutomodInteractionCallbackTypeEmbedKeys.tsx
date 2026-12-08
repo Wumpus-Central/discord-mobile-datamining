@@ -1,6 +1,6 @@
-// === Module 8359: AutomodInteractionCallbackTypeEmbedKeys ===
+// === Module 8366: AutomodInteractionCallbackTypeEmbedKeys ===
 
-// Module 8359 (AutomodInteractionCallbackTypeEmbedKeys)
+// Module 8366 (AutomodInteractionCallbackTypeEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx");

@@ -1,21 +1,21 @@
-// === Module 15999: Status ===
+// === Module 16012: Status ===
 
-// Module 15999 (Status)
+// Module 16012 (Status)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import EllipsisDefault from "Ellipsis" /* 15985 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 15997 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15998 */;
-import _modDef16000 from "module_16000" /* 16000 */;
-import _modDef16001 from "module_16001" /* 16001 */;
-import _modDef16002 from "module_16002" /* 16002 */;
-import _modDef16003 from "module_16003" /* 16003 */;
-import _modDef16004 from "module_16004" /* 16004 */;
-import _modDef16005 from "module_16005" /* 16005 */;
-import _modDef16006 from "module_16006" /* 16006 */;
-import useFlashListAnimationDisabler from "useFlashListAnimationDisabler" /* 16007 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import EllipsisDefault from "Ellipsis" /* 15998 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 16010 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 16011 */;
+import _modDef16013 from "module_16013" /* 16013 */;
+import _modDef16014 from "module_16014" /* 16014 */;
+import _modDef16015 from "module_16015" /* 16015 */;
+import _modDef16016 from "module_16016" /* 16016 */;
+import _modDef16017 from "module_16017" /* 16017 */;
+import _modDef16018 from "module_16018" /* 16018 */;
+import _modDef16019 from "module_16019" /* 16019 */;
+import useFlashListAnimationDisabler from "useFlashListAnimationDisabler" /* 16020 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,13 +25,13 @@ require = fn;
 const View = fn(17).View;
 const STATUS_PADDING = fn(1189).STATUS_PADDING;
 const StatusTypes = fn(1071).StatusTypes;
-const ChannelAnimationConstants = fn(15433);
+const ChannelAnimationConstants = fn(15446);
 ({ TYPING_ENTERING: metroImportDefault, TYPING_EXITING: closure_8, CHANNEL_SPRING_CONFIG: closure_9 } = ChannelAnimationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-let createStyles = fn(5186);
+let createStyles = fn(5189);
 let closure_12 = createStyles.createStyles({ statusIcon: { width: "100%", height: "100%" } });
-createStyles = fn(5186);
+createStyles = fn(5189);
 let closure_13 = createStyles.createStyles((items, arg1) => {
   const statusTypingDimensions = Status_StatusUtils.getStatusTypingDimensions(items);
   ({ height, dotSize } = statusTypingDimensions);
@@ -85,23 +85,23 @@ export default function Status(isMobileOnline) {
   const obj2 = { style: closure_12().statusIcon, source: null, resizeMode: "stretch" };
   const tmp = closure_12();
   if (streaming) {
-    let tmp4Result = _modDef16000;
+    let tmp4Result = _modDef16013;
   } else if (flag2) {
-    tmp4Result = _modDef16001;
+    tmp4Result = _modDef16014;
   } else if (flag) {
-    tmp4Result = _modDef16002;
+    tmp4Result = _modDef16015;
   } else if (StatusTypes.IDLE === status) {
-    tmp4Result = _modDef16003;
+    tmp4Result = _modDef16016;
   } else if (StatusTypes.DND === status) {
-    tmp4Result = _modDef16004;
+    tmp4Result = _modDef16017;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp4Result = _modDef16006;
+        tmp4Result = _modDef16019;
       }
     }
-    tmp4Result = _modDef16005;
+    tmp4Result = _modDef16018;
   }
   obj2.source = tmp4Result;
   obj.children = refs(FastImageDefault, obj2);
@@ -212,23 +212,23 @@ export function StatusWithTyping(status) {
   const obj6 = { style: tmp.statusIcon, source: null, resizeMode: "stretch" };
   const tmp5Result4 = _mod1658;
   if (streaming) {
-    let tmp3Result2 = _modDef16000;
+    let tmp3Result2 = _modDef16013;
   } else if (flag2) {
-    tmp3Result2 = _modDef16001;
+    tmp3Result2 = _modDef16014;
   } else if (flag) {
-    tmp3Result2 = _modDef16002;
+    tmp3Result2 = _modDef16015;
   } else if (StatusTypes.IDLE === status) {
-    tmp3Result2 = _modDef16003;
+    tmp3Result2 = _modDef16016;
   } else if (StatusTypes.DND === status) {
-    tmp3Result2 = _modDef16004;
+    tmp3Result2 = _modDef16017;
   } else {
     if (StatusTypes.OFFLINE !== status) {
       if (StatusTypes.INVISIBLE !== status) {
         const ONLINE = StatusTypes.ONLINE;
-        tmp3Result2 = _modDef16006;
+        tmp3Result2 = _modDef16019;
       }
     }
-    tmp3Result2 = _modDef16005;
+    tmp3Result2 = _modDef16018;
   }
   obj6.source = tmp3Result2;
   obj5.children = refs(FastImageDefault, obj6);

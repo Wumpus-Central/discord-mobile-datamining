@@ -1,7 +1,7 @@
-// === Module 12005: buildPollResources ===
+// === Module 12014: buildPollResources ===
 
-// Module 12005 (buildPollResources)
-import buildPlatformPollResources from "buildPlatformPollResources" /* 12001 */;
+// Module 12014 (buildPollResources)
+import buildPlatformPollResources from "buildPlatformPollResources" /* 12010 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

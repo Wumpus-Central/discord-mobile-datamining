@@ -1,6 +1,6 @@
-// === Module 5207: StickerTypes ===
+// === Module 5210: StickerTypes ===
 
-// Module 5207 (StickerTypes)
+// Module 5210 (StickerTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Stickers/StickerTypes.tsx");

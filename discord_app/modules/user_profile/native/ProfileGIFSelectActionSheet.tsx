@@ -1,12 +1,12 @@
-// === Module 16446: ProfileGIFSelectActionSheet ===
+// === Module 16459: ProfileGIFSelectActionSheet ===
 
-// Module 16446 (ProfileGIFSelectActionSheet)
+// Module 16459 (ProfileGIFSelectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7595 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8688 */;
-import GIFPickerDefault from "GIFPicker" /* 11102 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7598 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7599 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8696 */;
+import GIFPickerDefault from "GIFPicker" /* 11112 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -15,7 +15,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { titleWrapper: { flex: 0 }, titleContainer: { justifyContent: "flex-start" }, gifPicker: { flex: 1, marginTop: nativeDefault.space.PX_4, marginLeft: nativeDefault.space.PX_8, marginRight: nativeDefault.space.PX_8 } };
 let closure_9 = createStyles.createStyles(obj2);
 let obj4 = { AVATAR: 0, [0]: "AVATAR", BANNER: 1, [1]: "BANNER" };

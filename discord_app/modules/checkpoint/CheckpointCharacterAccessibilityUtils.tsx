@@ -1,11 +1,11 @@
-// === Module 6486: CheckpointCharacterAccessibilityUtils ===
+// === Module 6489: CheckpointCharacterAccessibilityUtils ===
 
-// Module 6486 (CheckpointCharacterAccessibilityUtils)
+// Module 6489 (CheckpointCharacterAccessibilityUtils)
 import util from "util" /* 1113 */;
-import _modDef3558 from "module_3558" /* 3558 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6164 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6487 */;
-import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6488 */;
+import _modDef3560 from "module_3560" /* 3560 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6167 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6490 */;
+import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6491 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ export function getCheckpointCharacterAccessibilityLabel(character) {
         const obj = { category: CheckpointCustomizationUtils.getCustomizationOptionName(item), name: null };
         const intl2 = util.intl;
         obj.name = intl2.string(undefined);
-        items.push(intl.formatToPlainString(_modDef3558["Z+HdIo"], obj));
+        items.push(intl.formatToPlainString(_modDef3560["Z+HdIo"], obj));
         const tmpResult = CheckpointCustomizationUtils;
       }
     } else {
@@ -44,5 +44,5 @@ export function getCheckpointCharacterAccessibilityLabel(character) {
   let obj = { traits: null };
   const listFormat = new Intl.ListFormat(require("util").intl.currentLocale, { type: "conjunction" });
   obj.traits = listFormat.format(items);
-  return intl.formatToPlainString(items(3558).mQNR4x, obj);
+  return intl.formatToPlainString(items(3560).mQNR4x, obj);
 }

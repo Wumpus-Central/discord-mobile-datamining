@@ -1,12 +1,12 @@
-// === Module 12056: GameOrganizationInviteActionCreators ===
+// === Module 12066: GameOrganizationInviteActionCreators ===
 
-// Module 12056 (GameOrganizationInviteActionCreators)
+// Module 12066 (GameOrganizationInviteActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12057 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11487 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12067 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11497 */;
 
 const require = fn;
-const GameOrganizationInviteConstants = fn(11488);
+const GameOrganizationInviteConstants = fn(11498);
 ({ GameOrganizationCharacterMode: closure_6, GameOrganizationInviteAcceptFailureReason: metroImportDefault, GameOrganizationInviteAcceptStatus: closure_8, GameOrganizationInviteStates: closure_9, GameOrganizationLinkedGuildJoinStatus: closure_10 } = GameOrganizationInviteConstants);
 const Endpoints = fn(1071).Endpoints;
 let obj = {
@@ -295,7 +295,7 @@ let obj = {
                           }
                           obj2.character_mode = tmp9;
                           characters = characters.getCharacters(invite_code);
-                          length = undefined;
+                          let length;
                           if (characters != null) {
                             length = characters.filter((eligible) => eligible.eligible).length;
                           }

@@ -1,19 +1,19 @@
-// === Module 19832: FrameView ===
+// === Module 19845: FrameView ===
 
-// Module 19832 (FrameView)
+// Module 19845 (FrameView)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
-import leaveFrame from "leaveFrame" /* 7785 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16362 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 19834 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
+import leaveFrame from "leaveFrame" /* 7789 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16375 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 19847 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7776 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7780 */;
 
 require = fn;
-const FrameLayoutModes = fn(5382).FrameLayoutModes;
+const FrameLayoutModes = fn(5385).FrameLayoutModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");

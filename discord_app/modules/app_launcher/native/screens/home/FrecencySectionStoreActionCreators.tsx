@@ -1,6 +1,6 @@
-// === Module 12930: FrecencySectionStoreActionCreators ===
+// === Module 12940: FrecencySectionStoreActionCreators ===
 
-// Module 12930 (FrecencySectionStoreActionCreators)
+// Module 12940 (FrecencySectionStoreActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 17876: DesignSystemStackSetting ===
+// === Module 17890: DesignSystemStackSetting ===
 
-// Module 17876 (DesignSystemStackSetting)
+// Module 17890 (DesignSystemStackSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

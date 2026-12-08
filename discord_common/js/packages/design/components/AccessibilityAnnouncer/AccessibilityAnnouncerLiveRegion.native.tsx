@@ -1,13 +1,13 @@
-// === Module 5196: AccessibilityAnnouncerLiveRegion ===
+// === Module 5199: AccessibilityAnnouncerLiveRegion ===
 
-// Module 5196 (AccessibilityAnnouncerLiveRegion)
+// Module 5199 (AccessibilityAnnouncerLiveRegion)
 import noop from "module_19" /* 19 */;
 
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, Text: closure_0 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const module_5197 = fn(5197);
-const state = module_5197.create(() => ({ message: "fileFinishedImporting", version: false }));
+const module_5200 = fn(5200);
+const state = module_5200.create(() => ({ message: "fileBytes", version: false }));
 const liveRegion = StyleSheet.create({ liveRegion: { position: "absolute", top: 0, left: 0, width: 1, height: 1, opacity: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncerLiveRegion.native.tsx");

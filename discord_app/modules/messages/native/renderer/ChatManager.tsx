@@ -1,9 +1,9 @@
-// === Module 11821: ChatManager ===
+// === Module 11830: ChatManager ===
 
-// Module 11821 (ChatManager)
+// Module 11830 (ChatManager)
 import _modDef1346 from "module_1346" /* 1346 */;
-import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 11822 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8347 */;
+import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 11831 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8354 */;
 import size from "module_2" /* 2 */;
 
 ({ Changeset: c2, RowType: c3 } = RowGeneratorConstants);
@@ -85,7 +85,7 @@ prototype["setup"] = function setup(messages) {
   this.rows = [];
   this.rowIndex = 0;
   const _messages = this._messages;
-  length = undefined;
+  let length;
   if (_messages != null) {
     length = _messages.length;
   }
@@ -95,7 +95,7 @@ prototype["determineChangeTypeForUploadProgress"] = function determineChangeType
   let self = this;
   if (null != this.uploadProgressIds[compressionProgress.id]) {
     items = tmp.items;
-    length = undefined;
+    let length;
     if (items != null) {
       length = items.length;
     }

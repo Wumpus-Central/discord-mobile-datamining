@@ -1,28 +1,28 @@
-// === Module 12049: useMemberListAction ===
+// === Module 12059: useMemberListAction ===
 
-// Module 12049 (useMemberListAction)
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12050 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12059 */;
+// Module 12059 (useMemberListAction)
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12060 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12069 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const USERS_LIST_PADDING_BETWEEN_SECTIONS = fn(10543).USERS_LIST_PADDING_BETWEEN_SECTIONS;
+const USERS_LIST_PADDING_BETWEEN_SECTIONS = fn(10553).USERS_LIST_PADDING_BETWEEN_SECTIONS;
 const Constants = fn(1071);
 ({ Permissions: closure_11, AnalyticsSections: closure_12, InstantInviteSources: map1 } = Constants);
-let closure_14 = fn(11488).GameOrganizationInviteSources;
+let closure_14 = fn(11498).GameOrganizationInviteSources;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-let closure_17 = { listActionRenderer: "text", listActionHeight: "pos" };
+let closure_17 = { listActionRenderer: "fill", listActionHeight: "AnalyticEvents" };
 let closure_18 = [];
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_19 = createStyles.createStyles({ wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/useMemberListAction.tsx");

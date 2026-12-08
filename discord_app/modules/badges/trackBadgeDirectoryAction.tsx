@@ -1,9 +1,9 @@
-// === Module 13950: trackBadgeDirectoryAction ===
+// === Module 13958: trackBadgeDirectoryAction ===
 
-// Module 13950 (trackBadgeDirectoryAction)
+// Module 13958 (trackBadgeDirectoryAction)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8838 */;
 
 function trackBadgeDirectoryAction(arg0) {
   ({ badge, displayedUserId } = arg0);
@@ -24,7 +24,7 @@ function trackBadgeDirectoryAction(arg0) {
       remainingToNextTier = BadgeDirectoryStore.getRemainingToNextTier(badge.badge_id, id);
     }
   }
-  length = undefined;
+  let length;
   if (null != displayedUserId) {
     const badges = BadgeDirectoryStore.getBadges(displayedUserId);
     length = badges.filter((owned) => owned.owned).length;

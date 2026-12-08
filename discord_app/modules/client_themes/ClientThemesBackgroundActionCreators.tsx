@@ -1,6 +1,6 @@
-// === Module 17042: ClientThemesBackgroundActionCreators ===
+// === Module 17056: ClientThemesBackgroundActionCreators ===
 
-// Module 17042 (ClientThemesBackgroundActionCreators)
+// Module 17056 (ClientThemesBackgroundActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

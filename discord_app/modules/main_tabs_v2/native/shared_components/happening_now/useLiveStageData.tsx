@@ -1,11 +1,11 @@
-// === Module 18226: useLiveStageData ===
+// === Module 18240: useLiveStageData ===
 
-// Module 18226 (useLiveStageData)
+// Module 18240 (useLiveStageData)
 import applyDefault from "apply" /* 12 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6030 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6033 */;
 import noop from "module_19" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6026 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6029 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 const require = globalThis.__r;
 

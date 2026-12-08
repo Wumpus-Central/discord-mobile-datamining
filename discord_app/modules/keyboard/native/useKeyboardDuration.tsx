@@ -1,6 +1,6 @@
-// === Module 6649: useKeyboardDuration ===
+// === Module 6652: useKeyboardDuration ===
 
-// Module 6649 (useKeyboardDuration)
+// Module 6652 (useKeyboardDuration)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1502 */;
 import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1503 */;
 import size from "module_2" /* 2 */;

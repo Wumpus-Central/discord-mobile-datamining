@@ -1,6 +1,6 @@
-// === Module 11484: ChatChangesetUpdateTracker ===
+// === Module 11494: ChatChangesetUpdateTracker ===
 
-// Module 11484 (ChatChangesetUpdateTracker)
+// Module 11494 (ChatChangesetUpdateTracker)
 import size from "module_2" /* 2 */;
 
 const weakMap = new WeakMap();

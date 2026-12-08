@@ -1,21 +1,21 @@
-// === Module 8829: UserProfileAnalyticsUtils ===
+// === Module 8837: UserProfileAnalyticsUtils ===
 
-// Module 8829 (UserProfileAnalyticsUtils)
+// Module 8837 (UserProfileAnalyticsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import ActivityTypes from "ActivityTypes" /* 5570 */;
-import useDisplayProfile from "useDisplayProfile" /* 8733 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8836 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7552 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8562 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import PresenceStore from "PresenceStore" /* 5569 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
+import ActivityTypes from "ActivityTypes" /* 5573 */;
+import useDisplayProfile from "useDisplayProfile" /* 8741 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8844 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8838 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7555 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8570 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import PresenceStore from "PresenceStore" /* 5572 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7787 */;
+import UserProfileStore from "UserProfileStore" /* 7791 */;
 
 require = fn;
 function getProfileProperties(guildMemberProfile) {
@@ -225,7 +225,7 @@ function trackUserProfileAction(dependencyMap) {
     const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId);
     obj5 = { related_user_id: userId, relationship_type: RelationshipStore.getRelationshipType(userId), related_since: RelationshipStore.getSince(userId), num_mutual_friends: UserProfileStore.getMutualFriendsCount(userId), num_mutual_guilds: null, communication_probability: null, communication_rank: null };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }
@@ -261,8 +261,8 @@ function trackUserProfileAction(dependencyMap) {
   obj2.has_unread_indicator = hasUnreadIndicator;
   obj.track(AnalyticEvents.USER_PROFILE_ACTION, obj2);
 }
-const FetchState = fn(7552).FetchState;
-const constants = fn(8714).TrackUserProfileProperties;
+const FetchState = fn(7555).FetchState;
+const constants = fn(8722).TrackUserProfileProperties;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const StatusTypes = fn(1082).StatusTypes;
 const size = fn(2);
@@ -307,7 +307,7 @@ export function getTrackUserRelationshipProperties(userId) {
     const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId);
     const obj = { related_user_id: userId, relationship_type: RelationshipStore.getRelationshipType(userId), related_since: RelationshipStore.getSince(userId), num_mutual_friends: UserProfileStore.getMutualFriendsCount(userId), num_mutual_guilds: null, communication_probability: null, communication_rank: null };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }
@@ -363,7 +363,7 @@ export function maybeTrackUserProfileUiViewed(userId) {
         const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId);
         obj4 = { related_user_id: userId, relationship_type: RelationshipStore.getRelationshipType(userId), related_since: RelationshipStore.getSince(userId), num_mutual_friends: UserProfileStore.getMutualFriendsCount(userId), num_mutual_guilds: null, communication_probability: null, communication_rank: null };
         const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-        length = undefined;
+        let length;
         if (mutualGuilds != null) {
           length = mutualGuilds.length;
         }
@@ -408,7 +408,7 @@ export function trackUserProfileActivityJoined(userId) {
     const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId);
     obj5 = { related_user_id: userId, relationship_type: RelationshipStore.getRelationshipType(userId), related_since: RelationshipStore.getSince(userId), num_mutual_friends: UserProfileStore.getMutualFriendsCount(userId), num_mutual_guilds: null, communication_probability: null, communication_rank: null };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }
@@ -465,7 +465,7 @@ export function trackUserProfileActivityAction(userId) {
     const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId);
     obj5 = { related_user_id: userId, relationship_type: RelationshipStore.getRelationshipType(userId), related_since: RelationshipStore.getSince(userId), num_mutual_friends: UserProfileStore.getMutualFriendsCount(userId), num_mutual_guilds: null, communication_probability: null, communication_rank: null };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }
@@ -574,7 +574,7 @@ export function trackUserProfileBadgeAction(userId) {
     const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId2);
     obj5 = { related_user_id: userId2, relationship_type: RelationshipStore.getRelationshipType(userId2), related_since: RelationshipStore.getSince(userId2), num_mutual_friends: UserProfileStore.getMutualFriendsCount(userId2), num_mutual_guilds: null, communication_probability: null, communication_rank: null };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId2);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }

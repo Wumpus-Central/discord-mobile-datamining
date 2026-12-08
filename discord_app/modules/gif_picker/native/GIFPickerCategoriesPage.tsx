@@ -1,18 +1,18 @@
-// === Module 11122: GIFPickerCategoriesPage ===
+// === Module 11132: GIFPickerCategoriesPage ===
 
-// Module 11122 (GIFPickerCategoriesPage)
+// Module 11132 (GIFPickerCategoriesPage)
 import nativeDefault from "native" /* 575 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7376 */;
-import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11104 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11109 */;
-import GIFPickerCategoryViewDefault from "GIFPickerCategoryView" /* 11123 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7379 */;
+import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11114 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11119 */;
+import GIFPickerCategoryViewDefault from "GIFPickerCategoryView" /* 11133 */;
 import noop from "module_19" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11103 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11113 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_7 = createStyles.createStyles((height) => {
   const obj = { item: { height, flexDirection: "row", gap: gif_picker_GIFPickerUtils.GIF_PICKER_GUTTER_SPACING, paddingBottom: gif_picker_GIFPickerUtils.GIF_PICKER_GUTTER_SPACING }, placeholder: null };
   const obj2 = { height, flexDirection: "row", gap: gif_picker_GIFPickerUtils.GIF_PICKER_GUTTER_SPACING, paddingBottom: gif_picker_GIFPickerUtils.GIF_PICKER_GUTTER_SPACING };

@@ -1,6 +1,6 @@
-// === Module 19579: useProfileCoachmarkPosition ===
+// === Module 19592: useProfileCoachmarkPosition ===
 
-// Module 19579 (useProfileCoachmarkPosition)
+// Module 19592 (useProfileCoachmarkPosition)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;

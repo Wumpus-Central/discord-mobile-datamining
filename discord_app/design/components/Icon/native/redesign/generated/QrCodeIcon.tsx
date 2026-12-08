@@ -1,9 +1,9 @@
-// === Module 16811: QrCodeIcon ===
+// === Module 16824: QrCodeIcon ===
 
-// Module 16811 (QrCodeIcon)
+// Module 16824 (QrCodeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod10682 from "module_10682" /* 10682 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod10692 from "module_10692" /* 10692 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function QrCodeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10682, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10692, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

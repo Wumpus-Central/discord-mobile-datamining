@@ -1,8 +1,8 @@
-// === Module 18750: ICYMINavigator ===
+// === Module 18763: ICYMINavigator ===
 
-// Module 18750 (ICYMINavigator)
+// Module 18763 (ICYMINavigator)
 import jsxProd from "jsxProd" /* 21 */;
-import NativeStackNavigator from "NativeStackNavigator" /* 10618 */;
+import NativeStackNavigator from "NativeStackNavigator" /* 10628 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,13 +25,13 @@ export default function ICYMINavigator() {
     closure_2(closure_4.Screen, {
       name: "icymi-screen",
       getComponent() {
-        return closure_0(18751).ICYMITab;
+        return closure_0(18764).ICYMITab;
       }
     }),
     closure_2(closure_4.Screen, {
       name: "notifications-screen",
       getComponent() {
-        return closure_0(18702).ThemedNotificationsModal;
+        return closure_0(18715).ThemedNotificationsModal;
       }
     })
   ];

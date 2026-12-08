@@ -1,10 +1,10 @@
-// === Module 13545: Pile ===
+// === Module 13555: Pile ===
 
-// Module 13545 (Pile)
+// Module 13555 (Pile)
 import apply from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ClipView from "ClipView" /* 8766 */;
-import PileOverflow from "PileOverflow" /* 13546 */;
+import ClipView from "ClipView" /* 8774 */;
+import PileOverflow from "PileOverflow" /* 13556 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
@@ -12,7 +12,7 @@ const ClipViewDefault = ClipView;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_6 = createStyles.createStyles({ pile: { flexDirection: "row" } });
 let size = fn(2);
 let result = size.fileFinishedImporting("design/components/Pile/native/Pile.native.tsx");
@@ -22,7 +22,7 @@ export function Pile(arg0) {
   ({ gap: dependencyMap, depthX: noop, depthY: View, children } = arg0);
   const Children = noop.Children;
   const tmp2 = closure_6();
-  length = Children.toArray(children).filter(GlobalUtils.isNotNullish).length;
+  const length = Children.toArray(children).filter(GlobalUtils.isNotNullish).length;
   const toArrayResult = Children.toArray(children);
   if (obj.isArray(size)) {
     if (size.length !== length) {

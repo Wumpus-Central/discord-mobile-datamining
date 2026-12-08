@@ -1,17 +1,17 @@
-// === Module 16605: SafetySettingsNotice ===
+// === Module 16618: SafetySettingsNotice ===
 
-// Module 16605 (SafetySettingsNotice)
+// Module 16618 (SafetySettingsNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 16606 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 16619 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(7946).SafetySettingsNoticeAction;
+let closure_4 = fn(7950).SafetySettingsNoticeAction;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { blockedIgnoredRedirect: { display: "flex", flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.xs, borderColor: nativeDefault.colors.TEXT_LINK, borderWidth: 1, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

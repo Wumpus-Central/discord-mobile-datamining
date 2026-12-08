@@ -1,10 +1,10 @@
-// === Module 18679: ExpressionPickerStore ===
+// === Module 18692: ExpressionPickerStore ===
 
-// Module 18679 (ExpressionPickerStore)
+// Module 18692 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import uniqueIdDefault from "uniqueId" /* 5716 */;
+import uniqueIdDefault from "uniqueId" /* 5719 */;
 import identity_mod from "module_1260" /* 1260 */;
-import module_5778 from "module_5778" /* 5778 */;
+import module_5781 from "module_5781" /* 5781 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -13,7 +13,7 @@ const ExpressionPickerViewType = ExpressionPickerConstants.ExpressionPickerViewT
 let closure_3 = Object.freeze({ activeView: null, lastActiveView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, searchQuery: "", isSearchSuggestion: false, pickerId: uniqueIdDefault("uid_"), isNitroLockedSectionVisible: false, areOnlyNitroLockedSectionsVisible: false });
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-const withEqualityFnResult = identity(module_5778.persist(() => closure_3, {
+const withEqualityFnResult = identity(module_5781.persist(() => closure_3, {
   name: "expression-picker-last-active-view",
   partialize(lastActiveView) {
     return { lastActiveView: lastActiveView.lastActiveView };
@@ -174,7 +174,7 @@ export function setExpressionPickerView(activeView) {
 }
 export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;
-  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "t" }));
+  require("ReactBatchUpdates").batchUpdates(() => withEqualityFnResult.setState({ showEmojiPacks, showSelectedEmojiPackId: "isArray" }));
 }
 export function setSearchQuery(searchQuery) {
   _require = searchQuery;

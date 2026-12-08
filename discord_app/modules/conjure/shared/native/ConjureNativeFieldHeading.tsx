@@ -1,18 +1,18 @@
-// === Module 18978: ConjureNativeFieldHeading ===
+// === Module 18991: ConjureNativeFieldHeading ===
 
-// Module 18978 (ConjureNativeFieldHeading)
+// Module 18991 (ConjureNativeFieldHeading)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 18962 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 18975 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { heading: { gap: nativeDefault.space.PX_4 }, labelRow: null, label: null, status: null };
 const obj3 = { gap: nativeDefault.space.PX_4 };
 obj2.labelRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -36,7 +36,7 @@ export default function ConjureNativeFieldHeading(children) {
   if (optional) {
     const obj4 = { variant: "body-xs/normal", color: "text-muted", children: null };
     const intl = util.intl;
-    obj4.children = intl.string(_modDef4338["3q5CYS"]);
+    obj4.children = intl.string(_modDef4340["3q5CYS"]);
     tmp4Result = React4(Text_Text.Text, obj4);
   }
   items[1] = tmp4Result;
@@ -65,7 +65,7 @@ export function conjureFieldAccessibilityLabel(label, arg1) {
   if (arg1) {
     const intl = util.intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + label + ", " + intl.string(_modDef4338["3q5CYS"]);
+    combined = "" + label + ", " + intl.string(_modDef4340["3q5CYS"]);
   }
   return combined;
 }

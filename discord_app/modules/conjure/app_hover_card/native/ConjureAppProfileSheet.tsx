@@ -1,12 +1,12 @@
-// === Module 15042: ConjureAppProfileSheet ===
+// === Module 15055: ConjureAppProfileSheet ===
 
-// Module 15042 (ConjureAppProfileSheet)
+// Module 15055 (ConjureAppProfileSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11811 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 13824 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 15041 */;
-import useConjureProjectCreator from "useConjureProjectCreator" /* 15044 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11820 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 13834 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 15054 */;
+import useConjureProjectCreator from "useConjureProjectCreator" /* 15057 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,7 +26,7 @@ function Creator(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { state: { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 }, notice: { flexShrink: 1 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

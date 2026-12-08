@@ -1,18 +1,18 @@
-// === Module 18675: useSoundboardConfig ===
+// === Module 18688: useSoundboardConfig ===
 
-// Module 18675 (useSoundboardConfig)
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14374 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18677 */;
+// Module 18688 (useSoundboardConfig)
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5221 */;
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14382 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18690 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(5032).ContentDismissActionType;
+const ContentDismissActionType = fn(5035).ContentDismissActionType;
 const SoundboardButtonLocation = { VOICE_CONTROLS: "call control drawer", VOICE_PANEL_CONTROLS: "voice panel controls", VOICE_PANEL_DOCK: "voice panel dock" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useSoundboardConfig.tsx");

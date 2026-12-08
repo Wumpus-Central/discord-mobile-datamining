@@ -1,7 +1,7 @@
-// === Module 18658: useCanSetVoiceChannelStatus ===
+// === Module 18671: useCanSetVoiceChannelStatus ===
 
-// Module 18658 (useCanSetVoiceChannelStatus)
-import PermissionStore from "PermissionStore" /* 5118 */;
+// Module 18671 (useCanSetVoiceChannelStatus)
+import PermissionStore from "PermissionStore" /* 5121 */;
 
 const require = globalThis.__r;
 

@@ -1,11 +1,11 @@
-// === Module 5803: NicknameUtils ===
+// === Module 5806: NicknameUtils ===
 
-// Module 5803 (NicknameUtils)
+// Module 5806 (NicknameUtils)
 import util from "util" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5242 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserUtilsDefault from "UserUtils" /* 5245 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 
 require = fn;
 function getNickname(id, channelId, id) {

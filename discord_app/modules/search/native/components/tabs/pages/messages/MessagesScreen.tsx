@@ -1,13 +1,13 @@
-// === Module 19491: MessagesScreen ===
+// === Module 19504: MessagesScreen ===
 
-// Module 19491 (MessagesScreen)
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19454 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19477 */;
+// Module 19504 (MessagesScreen)
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19467 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19490 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13227 */;
+import SearchQueryStore from "SearchQueryStore" /* 13237 */;
 
 require = fn;
-const SearchConstants = fn(9035);
+const SearchConstants = fn(9043);
 ({ SEARCH_FILTERS_BY_TAB: hasOwnProperty, SearchFilter: closure_6, SEARCH_PINNED_MESSAGES_LINE_CLAMP: metroImportDefault, SEARCH_MESSAGES_DEFAULT_LINE_CLAMP: closure_8, MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_9, SearchListItemTypes: closure_10 } = SearchConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -44,7 +44,7 @@ export default noop.memo(function MessagesScreen(isFocused) {
   const searchMessagesLoadingState = searchContext(stateFromStores[9]).useSearchMessagesLoadingState({ searchContext, tab, placeholderHeight: item, numColumns: 1 });
   placeholderCount = searchMessagesLoadingState.placeholderCount;
   const isFirstPageLoading = searchMessagesLoadingState.isFirstPageLoading;
-  length = undefined;
+  let length;
   if (searchMessages != null) {
     length = searchMessages.length;
   }

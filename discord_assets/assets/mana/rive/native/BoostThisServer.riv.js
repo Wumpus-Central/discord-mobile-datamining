@@ -1,6 +1,6 @@
-// === Module 5312: ? ===
+// === Module 5315: ? ===
 
-// Module 5312
+// Module 5315
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/BoostThisServer.riv.js");

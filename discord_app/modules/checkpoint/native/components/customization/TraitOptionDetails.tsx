@@ -1,10 +1,10 @@
-// === Module 12832: TraitOptionDetails ===
+// === Module 12842: TraitOptionDetails ===
 
-// Module 12832 (TraitOptionDetails)
+// Module 12842 (TraitOptionDetails)
 import nativeDefault from "native" /* 575 */;
-import _modDef3558 from "module_3558" /* 3558 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import RarityBadgeDefault from "RarityBadge" /* 12833 */;
+import _modDef3560 from "module_3560" /* 3560 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import RarityBadgeDefault from "RarityBadge" /* 12843 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,26 +22,26 @@ function OptionDescription(option) {
             style: subscribeLink.subscribeLink,
             onPress() {
               const obj = { analyticsLocations: null };
-              items = [closure_1_1(7637).CHECKPOINT, closure_1_1(7637).CHECKPOINT_TRAIT];
+              items = [closure_1_1(7640).CHECKPOINT, closure_1_1(7640).CHECKPOINT_TRAIT];
               obj.analyticsLocations = items;
-              return closure_1_1(10177)(obj);
+              return closure_1_1(10187)(obj);
             },
             accessibilityRole: "link",
             children
           }, arg1);
         }
     };
-    let formatResult = intl.format(_modDef3558.E6AfCb, obj);
+    let formatResult = intl.format(_modDef3560.E6AfCb, obj);
   } else {
-    formatResult = tmp2(6487).getPlaintextAssetDescription(option);
-    const tmp2Result = tmp2(6487);
+    formatResult = tmp2(6490).getPlaintextAssetDescription(option);
+    const tmp2Result = tmp2(6490);
   }
   return closure_4(require("Text/Text").Text, { variant: "body-md/medium", color: "text-subtle", style: tmp.description, accessibilityElementsHidden: null == formatResult, children: formatResult });
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { titleRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 }, title: { textTransform: "capitalize" }, description: null, subscribeLink: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 obj2.description = { marginTop: nativeDefault.space.PX_4 };

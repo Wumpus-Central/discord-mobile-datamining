@@ -1,6 +1,6 @@
-// === Module 15640: GuildInviteSendStateStore ===
+// === Module 15653: GuildInviteSendStateStore ===
 
-// Module 15640 (GuildInviteSendStateStore)
+// Module 15653 (GuildInviteSendStateStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

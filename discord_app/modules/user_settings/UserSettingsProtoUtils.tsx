@@ -1,6 +1,6 @@
-// === Module 5017: UserSettingsProtoUtils ===
+// === Module 5019: UserSettingsProtoUtils ===
 
-// Module 5017 (UserSettingsProtoUtils)
+// Module 5019 (UserSettingsProtoUtils)
 import ProtoUtils from "ProtoUtils" /* 1236 */;
 import size from "module_2" /* 2 */;
 

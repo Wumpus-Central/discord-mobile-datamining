@@ -1,13 +1,13 @@
-// === Module 8935: GuildDiscoveryUtils ===
+// === Module 8943: GuildDiscoveryUtils ===
 
-// Module 8935 (GuildDiscoveryUtils)
+// Module 8943 (GuildDiscoveryUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef1492 from "module_1492" /* 1492 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5119 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import LurkingStore from "LurkingStore" /* 5122 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5571 */;
+import GuildStore from "GuildStore" /* 5060 */;
 
 require = fn;
 let closure_11 = async function _startLurking(arg0) {
@@ -382,7 +382,7 @@ export function trackGuildDiscoveryGetFeaturedGuildsFailed(category_id) {
 export function trackSearchResultsViewed(guildResults) {
   ({ loadId, searchId, query, analyticsContext, categoryId, isTagSearch } = guildResults.guildResults);
   const obj2 = { search_type: isTagSearch ? constants2.GUILD_DISCOVERY_TAG : constants2.GUILD_DISCOVERY, load_id: loadId, search_id: searchId, total_results: null, guild_ids: null, query: null, location: null, category_id: null };
-  length = null;
+  let length = null;
   if (undefined !== guildResults.guildResults) {
     length = guildResults.length;
   }

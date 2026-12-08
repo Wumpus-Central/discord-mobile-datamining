@@ -1,13 +1,13 @@
-// === Module 9589: admin_editor_test_component ===
+// === Module 9597: admin_editor_test_component ===
 
-// Module 9589 (admin_editor_test_component)
+// Module 9597 (admin_editor_test_component)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9566 */;
-import help_article from "help_article" /* 9567 */;
-import cta_button from "cta_button" /* 9568 */;
-import theme_aware_asset from "theme_aware_asset" /* 9570 */;
-import tab_gradient_colors from "tab_gradient_colors" /* 9571 */;
-import gradient from "gradient" /* 9576 */;
+import localized_string from "localized_string" /* 9574 */;
+import help_article from "help_article" /* 9575 */;
+import cta_button from "cta_button" /* 9576 */;
+import theme_aware_asset from "theme_aware_asset" /* 9578 */;
+import tab_gradient_colors from "tab_gradient_colors" /* 9579 */;
+import gradient from "gradient" /* 9584 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -141,6 +141,7 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, arg2, a
   return obj;
 };
 prototype["internalBinaryWrite"] = function internalBinaryWrite(deprecatedField, tag, writeUnknownFields) {
+  let length;
   let length2;
   if ("" !== deprecatedField.deprecatedField) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).string(deprecatedField.deprecatedField);

@@ -1,26 +1,26 @@
-// === Module 20800: clips/ClipsManager ===
+// === Module 20813: clips/ClipsManager ===
 
-// Module 20800 (clips/ClipsManager)
+// Module 20813 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
-import isClipsEnabled from "isClipsEnabled" /* 15441 */;
-import ClipsExperiment from "ClipsExperiment" /* 15442 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20802 */;
-import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 20803 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5422 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
+import isClipsEnabled from "isClipsEnabled" /* 15454 */;
+import ClipsExperiment from "ClipsExperiment" /* 15455 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 20815 */;
+import ClipsDefaultOnGeoExperimentDefault from "ClipsDefaultOnGeoExperiment" /* 20816 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5767 */;
 import UserStore from "UserStore" /* 1389 */;
 import ClipsStore from "ClipsStore" /* 2143 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 
 const StreamKeyUtilsAll = StreamKeyUtils;
 
@@ -144,13 +144,13 @@ let closure_26 = async function _probeHardware() {
   closure_131_6 = closure_2;
   return { classification: closure_132_0(closure_132_3[15]).classifyClipsHardware(closure_131_6, closure_131_4), gpuModels: closure_131_5, videoEncoders: closure_131_6 };
 };
-const getSystemAnalyticsInfo = fn(5413).getSystemAnalyticsInfo;
-const ClipsConstants = fn(6520);
+const getSystemAnalyticsInfo = fn(5416).getSystemAnalyticsInfo;
+const ClipsConstants = fn(6523);
 ({ CLIPS_HARDWARE_CLASSIFICATION_VERSION: closure_15, CLIPS_DEFAULT_SETTINGS_VERSION: closure_16, ClipsHardwareClassification: closure_17, ClipsLogger: closure_18, CLIP_RUNTIME: closure_19 } = ClipsConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, RTCConnectionStates: closure_21 } = Constants);
-const StreamTypes = fn(5765).StreamTypes;
-const Features = fn(5398).Features;
+const StreamTypes = fn(5768).StreamTypes;
+const Features = fn(5401).Features;
 class ClipsManager extends tmp4 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -381,7 +381,7 @@ prototype["applyClipsDefaultSettings"] = function applyClipsDefaultSettings(clas
         } else {
           const result = closure_129_2.applyNativeClipsSettings();
           if (null != closure_129_1) {
-            const ClipsAllowVoiceRecording = classification(5011).ClipsAllowVoiceRecording;
+            const ClipsAllowVoiceRecording = classification(5013).ClipsAllowVoiceRecording;
             setting = ClipsAllowVoiceRecording.getSetting();
             const clips = settings.settings.clips;
             let allowVoiceRecording;
@@ -443,7 +443,7 @@ prototype["updateAllowVoiceRecordingDefault"] = function updateAllowVoiceRecordi
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const ClipsAllowVoiceRecording = tmp4(5011).ClipsAllowVoiceRecording;
+            const ClipsAllowVoiceRecording = tmp4(5013).ClipsAllowVoiceRecording;
             v1 = 1;
             c2 = 1;
             const obj4 = { value: ClipsAllowVoiceRecording.updateSetting(tmp4), done: false };

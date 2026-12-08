@@ -1,9 +1,9 @@
-// === Module 7979: AgeVerificationURLActionCreators ===
+// === Module 7983: AgeVerificationURLActionCreators ===
 
-// Module 7979 (AgeVerificationURLActionCreators)
+// Module 7983 (AgeVerificationURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7980 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7984 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -151,7 +151,7 @@ let closure_11 = async function _initiateAgeVerification() {
   c2 = 0;
   return (async (arg0, value) => {
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: constants.VERIFY_AGE, body: { method, vendor }, rejectWithError: true };
+    const request = { url: constants.VERIFY_AGE, body: { method, vendor }, rejectWithError: true, failImmediatelyWhenRateLimited: true };
     await HTTP.post(request);
     return value.body;
   })();
@@ -171,7 +171,7 @@ let closure_13 = async function _initiateAgeVerificationV() {
   c2 = 0;
   return (async (arg0, value) => {
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: VERIFY_AGE_V2.VERIFY_AGE_V2, body: { method, vendor }, rejectWithError: true };
+    const request = { url: VERIFY_AGE_V2.VERIFY_AGE_V2, body: { method, vendor }, rejectWithError: true, failImmediatelyWhenRateLimited: true };
     await HTTP.post(request);
     return value.body;
   })();
@@ -192,7 +192,7 @@ let closure_15 = async function _initiateSuspendedUserAgeVerificationV() {
   return (async (arg0, value) => {
     suspendedUserToken = suspendedUserToken.getSuspendedUserToken();
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: Endpoints.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION_V2, body: { token: suspendedUserToken, method, vendor }, rejectWithError: true };
+    const request = { url: Endpoints.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION_V2, body: { token: suspendedUserToken, method, vendor }, rejectWithError: true, failImmediatelyWhenRateLimited: true };
     await HTTP.post(request);
     return value.body;
   })();
@@ -319,7 +319,7 @@ let closure_18 = async function _initiateSuspendedUserAgeVerification(arg0) {
         } else {
           suspendedUserToken = closure_130_4.getSuspendedUserToken();
           const HTTP = closure_130_0(closure_130_2[5]).HTTP;
-          const request = { url: closure_130_6.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION, body: null, rejectWithError: true };
+          const request = { url: closure_130_6.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION, body: null, rejectWithError: true, failImmediatelyWhenRateLimited: true };
           const obj5 = { token: suspendedUserToken, from_classification_id: closure_129_0, method: closure_129_1 };
           request.body = obj5;
           c3 = 2;
@@ -507,7 +507,7 @@ function fetchAgeVerificationMethodsSuspendedUser() {
   const request = { url: Endpoints.SAFETY_HUB_GET_SUSPENDED_AGE_VERIFICATION_METHODS, rejectWithError: true, body: { token: suspendedUserToken } };
   return HTTP.post(request);
 }
-const VerificationVendorName = fn(5843).VerificationVendorName;
+const VerificationVendorName = fn(5846).VerificationVendorName;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/AgeVerificationURLActionCreators.tsx");

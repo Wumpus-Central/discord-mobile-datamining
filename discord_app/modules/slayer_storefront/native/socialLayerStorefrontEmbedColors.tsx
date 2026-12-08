@@ -1,8 +1,8 @@
-// === Module 14831: socialLayerStorefrontEmbedColors ===
+// === Module 14843: socialLayerStorefrontEmbedColors ===
 
-// Module 14831 (socialLayerStorefrontEmbedColors)
+// Module 14843 (socialLayerStorefrontEmbedColors)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const nativeStyleProperties = createStyles.createNativeStyleProperties({ backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overlayTextColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_TEXT_DEFAULT });

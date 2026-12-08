@@ -1,8 +1,8 @@
-// === Module 15331: LeaveServerAlert ===
+// === Module 15344: LeaveServerAlert ===
 
-// Module 15331 (LeaveServerAlert)
+// Module 15344 (LeaveServerAlert)
 import Constants from "Constants" /* 1071 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
 import jsxProd from "jsxProd" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -35,12 +35,12 @@ export default function LeaveServerAlert(guild) {
   };
   const intl3 = tmp2(1113).intl;
   obj4.text = intl3.string(guild(1113).t.p89ACt);
-  items = [closure_4(guild(5634).AlertActionButton, obj4, "confirm"), ];
+  items = [closure_4(guild(5637).AlertActionButton, obj4, "confirm"), ];
   const obj5 = { variant: "secondary", text: null };
   const intl4 = tmp2(1113).intl;
   obj5.text = intl4.string(guild(1113).t.gm1Vej);
-  items[1] = closure_4(guild(5634).AlertActionButton, obj5, "cancel");
+  items[1] = closure_4(guild(5637).AlertActionButton, obj5, "cancel");
   obj3.children = items;
-  obj.actions = closure_5(guild(5634).AlertActions, obj3);
-  return closure_4(guild(5634).AlertModal, obj);
+  obj.actions = closure_5(guild(5637).AlertActions, obj3);
+  return closure_4(guild(5637).AlertModal, obj);
 };

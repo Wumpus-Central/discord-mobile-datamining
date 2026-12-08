@@ -1,19 +1,19 @@
-// === Module 8488: GuildAlertModeSystemMessage ===
+// === Module 8495: GuildAlertModeSystemMessage ===
 
-// Module 8488 (GuildAlertModeSystemMessage)
+// Module 8495 (GuildAlertModeSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8396 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
-import getTagPropertiesDefault from "getTagProperties" /* 8489 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8403 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8410 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8412 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8414 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8496 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 require = fn;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const nativeStyleProperties = createStyles.createNativeStyleProperties({ automodUsernameColor: nativeDefault.colors.TEXT_BRAND });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildAlertModeSystemMessage.tsx");

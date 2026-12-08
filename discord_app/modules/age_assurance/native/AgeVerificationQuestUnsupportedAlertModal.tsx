@@ -1,10 +1,10 @@
-// === Module 8002: AgeVerificationQuestUnsupportedAlertModal ===
+// === Module 8006: AgeVerificationQuestUnsupportedAlertModal ===
 
-// Module 8002 (AgeVerificationQuestUnsupportedAlertModal)
+// Module 8006 (AgeVerificationQuestUnsupportedAlertModal)
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef3562 from "module_3562" /* 3562 */;
-import AlertModal from "AlertModal" /* 5634 */;
+import _modDef3564 from "module_3564" /* 3564 */;
+import AlertModal from "AlertModal" /* 5637 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,9 +15,9 @@ const result = size.fileFinishedImporting("modules/age_assurance/native/AgeVerif
 export default function AgeVerificationQuestUnsupportedAlertModal() {
   const obj = { title: null, content: null, actions: null, trackingProps: null };
   const intl = util.intl;
-  obj.title = intl.string(_modDef3562.gUqXQN);
+  obj.title = intl.string(_modDef3564.gUqXQN);
   const intl2 = util.intl;
-  obj.content = intl2.string(_modDef3562.yBHwMy);
+  obj.content = intl2.string(_modDef3564.yBHwMy);
   const obj2 = { children: null };
   const obj3 = { text: null };
   const intl3 = util.intl;

@@ -1,13 +1,13 @@
-// === Module 19240: guild_automod/PermissionUtils ===
+// === Module 19253: guild_automod/PermissionUtils ===
 
-// Module 19240 (guild_automod/PermissionUtils)
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+// Module 19253 (guild_automod/PermissionUtils)
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const AutomodTriggerType = fn(12435).AutomodTriggerType;
+const AutomodTriggerType = fn(12445).AutomodTriggerType;
 const Constants = fn(1071);
 ({ GuildFeatures: hasOwnProperty, Permissions: closure_6 } = Constants);
 const size = fn(2);

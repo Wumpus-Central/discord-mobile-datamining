@@ -1,8 +1,8 @@
-// === Module 5002: core/CodeSplittingUtils ===
+// === Module 5004: core/CodeSplittingUtils ===
 
-// Module 5002 (core/CodeSplittingUtils)
+// Module 5004 (core/CodeSplittingUtils)
 import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
-import CodeSplittingUtils from "CodeSplittingUtils" /* 5003 */;
+import CodeSplittingUtils from "CodeSplittingUtils" /* 5005 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

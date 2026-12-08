@@ -1,18 +1,18 @@
-// === Module 8218: ThreadMessageStore ===
+// === Module 8225: ThreadMessageStore ===
 
-// Module 8218 (ThreadMessageStore)
+// Module 8225 (ThreadMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import MessageRecord from "MessageRecord" /* 5129 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
+import ChannelRecord from "ChannelRecord" /* 5042 */;
+import MessageRecord from "MessageRecord" /* 5132 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6114 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import MessageStore from "MessageStore" /* 6117 */;
 import size from "module_2" /* 2 */;
 
 function updateState(type, fn) {
@@ -560,7 +560,7 @@ const threadMessageStore = new ThreadMessageStore(DispatcherDefault, {
     if (null == dependencyMap[channelId]) {
       return false;
     } else {
-      length = ids.filter((item) => {
+      const length = ids.filter((item) => {
         let tmp = SnowflakeUtilsDefault.castChannelIdAsMessageId(channelId) !== item;
         if (tmp) {
           tmp = !set.has(item);

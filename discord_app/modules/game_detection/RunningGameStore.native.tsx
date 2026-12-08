@@ -3,8 +3,8 @@
 // Module 2144 (RunningGameStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SocialSdkGameResolver from "SocialSdkGameResolver" /* 15095 */;
-import OverlayTypes from "OverlayTypes" /* 15890 */;
+import SocialSdkGameResolver from "SocialSdkGameResolver" /* 15108 */;
+import OverlayTypes from "OverlayTypes" /* 15903 */;
 import GameStore from "GameStore" /* 2145 */;
 import DetectableGameStore from "DetectableGameStore" /* 2164 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2168 */;

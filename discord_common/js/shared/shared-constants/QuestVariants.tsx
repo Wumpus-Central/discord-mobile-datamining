@@ -1,6 +1,6 @@
-// === Module 6053: QuestVariants ===
+// === Module 6056: QuestVariants ===
 
-// Module 6053 (QuestVariants)
+// Module 6056 (QuestVariants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestVariants.tsx");

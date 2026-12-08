@@ -1,6 +1,6 @@
-// === Module 15994: LocalImageThumbnailNativeComponent ===
+// === Module 16007: LocalImageThumbnailNativeComponent ===
 
-// Module 15994 (LocalImageThumbnailNativeComponent)
+// Module 16007 (LocalImageThumbnailNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

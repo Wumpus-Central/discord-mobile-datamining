@@ -1,16 +1,16 @@
-// === Module 20356: DeprecatedModalManager ===
+// === Module 20369: DeprecatedModalManager ===
 
-// Module 20356 (DeprecatedModalManager)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5756 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20267 */;
-import constants from "constants" /* 20358 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9176 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10653 */;
-import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20357 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5029 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+// Module 20369 (DeprecatedModalManager)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import getDeprecatedModalDataDefault from "getDeprecatedModalData" /* 5759 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20280 */;
+import constants from "constants" /* 20371 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9184 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10663 */;
+import NotificationSettingsModalStore from "NotificationSettingsModalStore" /* 20370 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5031 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 
 require = fn;
 function handlePushedModal(modal) {

@@ -1,16 +1,16 @@
-// === Module 10713: InstantInviteFriendsList ===
+// === Module 10723: InstantInviteFriendsList ===
 
-// Module 10713 (InstantInviteFriendsList)
+// Module 10723 (InstantInviteFriendsList)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import Pressables from "Pressables" /* 6809 */;
-import InstantInviteRowDefault from "InstantInviteRow" /* 10714 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import Pressables from "Pressables" /* 6812 */;
+import InstantInviteRowDefault from "InstantInviteRow" /* 10724 */;
 import noop from "module_19" /* 19 */;
-import TextStyles_mod from "TextStyles" /* 5792 */;
+import TextStyles_mod from "TextStyles" /* 5795 */;
 
 require = fn;
 function keyExtractor(item) {
@@ -54,7 +54,7 @@ function FriendsEmptyComponent() {
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { emptyTitle: null, emptyBody: null, goToFriendsLink: null };
 let obj3 = {};
 let TextStyles = TextStyles_mod;

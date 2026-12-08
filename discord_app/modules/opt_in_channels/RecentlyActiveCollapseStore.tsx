@@ -1,6 +1,6 @@
-// === Module 9724: RecentlyActiveCollapseStore ===
+// === Module 9731: RecentlyActiveCollapseStore ===
 
-// Module 9724 (RecentlyActiveCollapseStore)
+// Module 9731 (RecentlyActiveCollapseStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

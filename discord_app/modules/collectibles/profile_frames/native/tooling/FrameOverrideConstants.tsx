@@ -1,6 +1,6 @@
-// === Module 8779: FrameOverrideConstants ===
+// === Module 8787: FrameOverrideConstants ===
 
-// Module 8779 (FrameOverrideConstants)
+// Module 8787 (FrameOverrideConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_frames/native/tooling/FrameOverrideConstants.tsx");

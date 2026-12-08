@@ -1,10 +1,10 @@
-// === Module 11712: conjureDefaultAppIcon ===
+// === Module 11721: conjureDefaultAppIcon ===
 
-// Module 11712 (conjureDefaultAppIcon)
+// Module 11721 (conjureDefaultAppIcon)
 import _modDef671 from "module_671" /* 671 */;
-import ColorUtils from "ColorUtils" /* 5183 */;
-import GuildProfileConstants from "GuildProfileConstants" /* 9309 */;
-import rawDefault from "raw" /* 10400 */;
+import ColorUtils from "ColorUtils" /* 5186 */;
+import GuildProfileConstants from "GuildProfileConstants" /* 9317 */;
+import rawDefault from "raw" /* 10410 */;
 import size from "module_2" /* 2 */;
 
 const BANNER_PALETTE_PRESETS = GuildProfileConstants.BANNER_PALETTE_PRESETS;
@@ -12,6 +12,7 @@ let c4 = 0.12156862745098039;
 const result = size.fileFinishedImporting("modules/conjure/projects/conjureDefaultAppIcon.tsx");
 
 export function getConjureDefaultAppIcon(id, name) {
+  let length;
   let num = 0;
   let num2 = 0;
   if (0 < id.length) {

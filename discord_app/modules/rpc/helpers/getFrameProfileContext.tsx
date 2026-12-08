@@ -1,9 +1,9 @@
-// === Module 16332: getFrameProfileContext ===
+// === Module 16345: getFrameProfileContext ===
 
-// Module 16332 (getFrameProfileContext)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5389 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
+// Module 16345 (getFrameProfileContext)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5392 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7772 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/getFrameProfileContext.tsx");

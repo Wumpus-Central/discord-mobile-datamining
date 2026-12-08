@@ -1,9 +1,9 @@
-// === Module 19248: allowConjurePlanPermissions ===
+// === Module 19261: allowConjurePlanPermissions ===
 
-// Module 19248 (allowConjurePlanPermissions)
+// Module 19261 (allowConjurePlanPermissions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
 
 const require = fn;
 let closure_8 = async function _allowConjurePlanPermissions(arg0) {
@@ -71,7 +71,7 @@ let closure_8 = async function _allowConjurePlanPermissions(arg0) {
                     }
                     closure_0 = obj2.add(deserializer.deserialize(str), deserializer2.deserialize(str2));
                     const str3 = bot_permissions.reduce((acc, item) => {
-                      const result = closure_2_0(19227).conjurePlanPermissionFlag(item);
+                      const result = closure_2_0(19240).conjurePlanPermissionFlag(item);
                       let addResult = acc;
                       if (null != result) {
                         addResult = acc;
@@ -90,12 +90,12 @@ let closure_8 = async function _allowConjurePlanPermissions(arg0) {
                     const deserializeResult = deserializer.deserialize(str);
                     let result = null;
                     if (!tmp6Result.equals(str3, closure_1(1083).EMPTY_FLAG)) {
-                      result = tmp9(7786).conjureChangeableBotPermissions(project, guild, str3.toString());
-                      const tmp9Result = tmp9(7786);
+                      result = tmp9(7790).conjureChangeableBotPermissions(project, guild, str3.toString());
+                      const tmp9Result = tmp9(7790);
                     }
                     return result;
                   }
-                  obj5 = closure_0(7798);
+                  obj5 = closure_0(7802);
                   tmp9 = closure_0;
                 }
               }

@@ -1,19 +1,19 @@
-// === Module 6118: InteractionComponentUtils ===
+// === Module 6121: InteractionComponentUtils ===
 
-// Module 6118 (InteractionComponentUtils)
+// Module 6121 (InteractionComponentUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import v1 from "v1" /* 1271 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Server from "Server" /* 2122 */;
-import CheckpointConstants from "CheckpointConstants" /* 6119 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6121 */;
-import InteractionTypes from "InteractionTypes" /* 6123 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6124 */;
-import getComponentChildren from "getComponentChildren" /* 6125 */;
-import MediaTypes from "MediaTypes" /* 6126 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6127 */;
+import CheckpointConstants from "CheckpointConstants" /* 6122 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6124 */;
+import InteractionTypes from "InteractionTypes" /* 6126 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6127 */;
+import getComponentChildren from "getComponentChildren" /* 6128 */;
+import MediaTypes from "MediaTypes" /* 6129 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6130 */;
 import size from "module_2" /* 2 */;
 
 function flattenComponents(components) {
@@ -265,7 +265,7 @@ function transformComponent(type) {
       ({ id: obj24.id, content: obj24.content } = type);
       return obj70;
     } else if (tmp(2122).ComponentType.THUMBNAIL === type2) {
-      const obj71 = { type: tmp(2122).ComponentType.THUMBNAIL, id: type.id, media: tmp(6126).toUnfurledMediaItem(type.media), description: null, spoiler: null, size: null };
+      const obj71 = { type: tmp(2122).ComponentType.THUMBNAIL, id: type.id, media: tmp(6129).toUnfurledMediaItem(type.media), description: null, spoiler: null, size: null };
       ({ description: obj22.description, spoiler: obj22.spoiler, size: obj22.size } = type);
       return obj71;
     } else if (tmp(2122).ComponentType.MEDIA_GALLERY === type2) {
@@ -278,7 +278,7 @@ function transformComponent(type) {
       });
       return obj72;
     } else if (tmp(2122).ComponentType.FILE === type2) {
-      const obj73 = { type: tmp(2122).ComponentType.FILE, id: type.id, file: tmp(6126).toUnfurledMediaItem(type.file), name: null, size: null, spoiler: null };
+      const obj73 = { type: tmp(2122).ComponentType.FILE, id: type.id, file: tmp(6129).toUnfurledMediaItem(type.file), name: null, size: null, spoiler: null };
       ({ name: obj19.name, size: obj19.size, spoiler: obj19.spoiler } = type);
       return obj73;
     } else if (tmp(2122).ComponentType.SEPARATOR === type2) {
@@ -340,13 +340,13 @@ function transformComponent(type) {
       if (CheckpointVersions.V2025 === version) {
         const obj79 = { type: null, id: null, checkpointData: null };
         ({ type: obj12.type, id: obj12.id } = type);
-        obj79.checkpointData = tmp(6128).transformCheckpoint2025CardComponent(checkpoint_data);
+        obj79.checkpointData = tmp(6131).transformCheckpoint2025CardComponent(checkpoint_data);
         let tmp19 = obj79;
-        const tmpResult5 = tmp(6128);
+        const tmpResult5 = tmp(6131);
       } else {
         tmp19 = null;
         if (tmp17.V2026 === version) {
-          const result = tmp(6141).transformCheckpoint2026CardComponent(checkpoint_data);
+          const result = tmp(6144).transformCheckpoint2026CardComponent(checkpoint_data);
           let tmp20 = null;
           if (null != result) {
             const obj80 = { type: null, id: null, checkpointData: null };
@@ -355,7 +355,7 @@ function transformComponent(type) {
             tmp20 = obj80;
           }
           tmp19 = tmp20;
-          const tmpResult6 = tmp(6141);
+          const tmpResult6 = tmp(6144);
         }
       }
       return tmp19;

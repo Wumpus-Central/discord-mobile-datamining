@@ -1,13 +1,13 @@
-// === Module 12059: openGroupDMAddMembers ===
+// === Module 12069: openGroupDMAddMembers ===
 
-// Module 12059 (openGroupDMAddMembers)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12060 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12061 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12063 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12064 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+// Module 12069 (openGroupDMAddMembers)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12070 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12071 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12073 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12074 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -24,7 +24,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
       if (num == null) {
         num = 0;
       }
-      const obj = { memberCount: num + 1, recipientLimit: getGroupDMRecipientLimitDefault({ useNitroCapExperiment: true }), audience: null, showUpsell: null };
+      const obj = { memberCount: num + 1, recipientLimit: getGroupDMRecipientLimitDefault(), audience: null, showUpsell: null };
       const obj3 = GroupDMNitroUpsellModel;
       let premiumType;
       if (currentUser != null) {

@@ -1,12 +1,12 @@
-// === Module 10684: components_native/QRCode ===
+// === Module 10694: components_native/QRCode ===
 
-// Module 10684 (components_native/QRCode)
+// Module 10694 (components_native/QRCode)
 import nativeDefault from "native" /* 575 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5694 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import QRCodeDefault from "QRCode" /* 10685 */;
-import _mod10699 from "module_10699" /* 10699 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10700 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5697 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import QRCodeDefault from "QRCode" /* 10695 */;
+import _mod10709 from "module_10709" /* 10709 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10710 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { qrCode: { display: "flex", alignSelf: "flex-start", padding: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.xs }, qrCodeContainer: { display: "flex", alignSelf: "flex-start", alignItems: "center", justifyContent: "center", position: "relative" }, qrCodeOverlay: { display: "flex", alignItems: "center", justifyContent: "center" }, "size-40": { width: 40, height: 40 }, "size-60": { width: 60, height: 60 } };
 let closure_9 = createStyles.createLegacyClassComponentStyles(obj2);
 let obj4 = { SIZE_40: "SIZE_40", SIZE_60: "SIZE_60" };
@@ -47,7 +47,7 @@ QRCode.prototype["render"] = function render() {
   obj.children = React5(hasOwnProperty, obj2);
   return metroImportDefault(hasOwnProperty, obj);
 };
-QRCode.contextType = fn(5247).ThemeContext;
+QRCode.contextType = fn(5250).ThemeContext;
 QRCode.defaultProps = { size: 128, bgColor: "#ffffff", fgColor: "#000000" };
 const PureComponent2 = noop.PureComponent;
 class QRCodeWithOverlay extends PureComponent2 {
@@ -67,7 +67,7 @@ QRCodeWithOverlay.prototype["render"] = function render() {
   const obj3 = { style: null, children: null };
   const items1 = [tmp.qrCodeOverlay, timestampProducer.absoluteFill];
   obj3.style = items1;
-  obj4 = { style: tmp[frozen[SIZE_40]], source: _mod10699 };
+  obj4 = { style: tmp[frozen[SIZE_40]], source: _mod10709 };
   obj3.children = metroImportDefault(FastImageDefault, obj4);
   items[1] = metroImportDefault(hasOwnProperty, obj3);
   let tmp6Result = null;
@@ -79,7 +79,7 @@ QRCodeWithOverlay.prototype["render"] = function render() {
   obj.children = items;
   return React5(hasOwnProperty, obj);
 };
-QRCodeWithOverlay.contextType = fn(5247).ThemeContext;
+QRCodeWithOverlay.contextType = fn(5250).ThemeContext;
 QRCodeWithOverlay.defaultProps = { size: 144, bgColor: "#ffffff", fgColor: "#000000" };
 const size = fn(2);
 const result = size.fileFinishedImporting("components_native/QRCode.tsx");

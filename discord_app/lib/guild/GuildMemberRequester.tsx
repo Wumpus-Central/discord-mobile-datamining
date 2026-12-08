@@ -1,8 +1,8 @@
-// === Module 6032: GuildMemberRequester ===
+// === Module 6035: GuildMemberRequester ===
 
-// Module 6032 (GuildMemberRequester)
+// Module 6035 (GuildMemberRequester)
 import applyDefault from "apply" /* 12 */;
-import Timers from "Timers" /* 5030 */;
+import Timers from "Timers" /* 5032 */;
 import size from "module_2" /* 2 */;
 
 class GuildMemberRequestState {

@@ -1,6 +1,6 @@
-// === Module 5058: LibdiscoreStore ===
+// === Module 5061: LibdiscoreStore ===
 
-// Module 5058 (LibdiscoreStore)
+// Module 5061 (LibdiscoreStore)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -479,7 +479,7 @@ prototype3["setPartition"] = function setPartition(id, filterRoleDeletesResult, 
     nextVersionResult = self.nextVersion();
   }
   self.removePartition(id, nextVersionResult);
-  length = Object.keys(filterRoleDeletesResult).length;
+  const length = Object.keys(filterRoleDeletesResult).length;
   if (0 === length) {
     return true;
   } else {

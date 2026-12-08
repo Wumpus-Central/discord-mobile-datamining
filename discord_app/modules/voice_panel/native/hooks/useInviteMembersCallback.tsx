@@ -1,10 +1,10 @@
-// === Module 18642: useInviteMembersCallback ===
+// === Module 18655: useInviteMembersCallback ===
 
-// Module 18642 (useInviteMembersCallback)
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10652 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12059 */;
+// Module 18655 (useInviteMembersCallback)
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10662 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12069 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 require = fn;
 const Constants = fn(1071);

@@ -1,12 +1,12 @@
-// === Module 19454: MessageSearchResultParser ===
+// === Module 19467: MessageSearchResultParser ===
 
-// Module 19454 (MessageSearchResultParser)
+// Module 19467 (MessageSearchResultParser)
 import apply from "apply" /* 12 */;
-import MessageRecord from "MessageRecord" /* 5129 */;
+import MessageRecord from "MessageRecord" /* 5132 */;
 
 require = fn;
-let closure_3 = fn(9035).EMBED_TYPES_WITHOUT_DESCRIPTION;
-fn(19455).CachedSearchResultParser;
+let closure_3 = fn(9043).EMBED_TYPES_WITHOUT_DESCRIPTION;
+fn(19468).CachedSearchResultParser;
 const prototype = function SearchResultMessageParser(queryString, lineClamp) {
   const tmp4 = new prototype(tmp3, tmp2, tmp, new.target, new.target);
   _require = tmp4;
@@ -21,9 +21,9 @@ const prototype = function SearchResultMessageParser(queryString, lineClamp) {
     } else {
       const str4 = content.replace(/(\r\n|\n|\r)/gm, " ");
       const _Set = Set;
-      set = new Set(set(19456).analyze(tokenizedQueryContent));
+      set = new Set(set(19469).analyze(tokenizedQueryContent));
       const parts = str4.split(/(\W+)/g);
-      const found = parts.find((item) => set(19456).shouldHighlight(item, set));
+      const found = parts.find((item) => set(19469).shouldHighlight(item, set));
       if (null == found) {
         return null;
       } else {
@@ -43,7 +43,7 @@ const prototype = function SearchResultMessageParser(queryString, lineClamp) {
           return "" + str2 + str4.substring(bound);
         }
       }
-      const obj = set(19456);
+      const obj = set(19469);
     }
   };
   tmp4.getSearchResults = function getSearchResults(content) {

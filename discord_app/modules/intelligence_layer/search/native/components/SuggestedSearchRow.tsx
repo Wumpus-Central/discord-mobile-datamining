@@ -1,20 +1,20 @@
-// === Module 19397: SuggestedSearchRow ===
+// === Module 19410: SuggestedSearchRow ===
 
-// Module 19397 (SuggestedSearchRow)
+// Module 19410 (SuggestedSearchRow)
 import nativeDefault from "native" /* 575 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13212 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13235 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13240 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13241 */;
-import SuggestedSearchActionCreators from "SuggestedSearchActionCreators" /* 13257 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13222 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13245 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13250 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13251 */;
+import SuggestedSearchActionCreators from "SuggestedSearchActionCreators" /* 13267 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const SmartSearchConstants = fn(13214);
+const SmartSearchConstants = fn(13224);
 ({ SUGGESTED_SEARCHES_WINDOW_SIZE: hasOwnProperty, SUGGESTED_SEARCH_COMPACT_LABEL_HEIGHT } = SmartSearchConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { iconCircle: null, text: null, compactLabel: null };
 let size = { width: 48, height: 48, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, alignItems: "center", justifyContent: "center" };
 obj.iconCircle = size;

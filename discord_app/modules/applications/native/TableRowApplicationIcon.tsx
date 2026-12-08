@@ -1,13 +1,13 @@
-// === Module 9140: TableRowApplicationIcon ===
+// === Module 9148: TableRowApplicationIcon ===
 
-// Module 9140 (TableRowApplicationIcon)
+// Module 9148 (TableRowApplicationIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5904 */;
+import FastImageDefault from "FastImage" /* 5907 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { icon: null };
 let size = { width: 32, height: 32, borderRadius: nativeDefault.radii.sm };
 obj2.icon = size;

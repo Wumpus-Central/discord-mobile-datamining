@@ -1,11 +1,11 @@
-// === Module 11565: ChannelFollowSuccessAlert ===
+// === Module 11574: ChannelFollowSuccessAlert ===
 
-// Module 11565 (ChannelFollowSuccessAlert)
+// Module 11574 (ChannelFollowSuccessAlert)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import common_AlertDefault from "common/Alert" /* 5740 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import useThemeDefault from "useTheme" /* 5996 */;
+import common_AlertDefault from "common/Alert" /* 5743 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import useThemeDefault from "useTheme" /* 5999 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -13,8 +13,8 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-let items = [fn(11566), fn(11567), fn(11568)];
-let items1 = [fn(11569), fn(11570), fn(11571)];
+let items = [fn(11575), fn(11576), fn(11577)];
+let items1 = [fn(11578), fn(11579), fn(11580)];
 const items2 = [
   () => {
     const intl = util.intl;
@@ -57,7 +57,7 @@ const items2 = [
     return intl.string(util.t.jgC65t);
   }
 ];
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_8 = createStyles.createStyles({ text: { marginTop: 16, lineHeight: 20, textAlign: "center" }, header: { textAlign: "center" }, image: { alignSelf: "center", marginTop: -72, marginBottom: 16, width: "100%", resizeMode: "contain" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_following/native/components/ChannelFollowSuccessAlert.tsx");

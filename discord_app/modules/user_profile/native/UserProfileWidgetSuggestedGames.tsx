@@ -1,25 +1,25 @@
-// === Module 14929: UserProfileWidgetSuggestedGames ===
+// === Module 14942: UserProfileWidgetSuggestedGames ===
 
-// Module 14929 (UserProfileWidgetSuggestedGames)
+// Module 14942 (UserProfileWidgetSuggestedGames)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5701 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14895 */;
-import GameCoverImageDefault from "GameCoverImage" /* 14897 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5704 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14908 */;
+import GameCoverImageDefault from "GameCoverImage" /* 14910 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
-const AccessibilityAnnouncer2 = trackUserProfileEditAction(5195);
-const UserProfileAnalyticsUtils = trackUserProfileEditAction(8829);
-const WidgetUtils = trackUserProfileEditAction(14881);
+const AccessibilityAnnouncer2 = trackUserProfileEditAction(5198);
+const UserProfileAnalyticsUtils = trackUserProfileEditAction(8837);
+const WidgetUtils = trackUserProfileEditAction(14894);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_7 = fn(8714).TrackUserProfileEditActions;
+let closure_7 = fn(8722).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { container: { marginTop: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_NORMAL, gap: nativeDefault.space.PX_16 }, header: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, row: { flexDirection: "row", gap: PX_12 } };
 let closure_11 = createStyles.createStyles(obj);
 let closure_12 = noop.memo(function SuggestedGameCover(gameId) {

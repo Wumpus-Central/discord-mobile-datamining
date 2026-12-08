@@ -1,14 +1,14 @@
-// === Module 18221: useActiveChannels ===
+// === Module 18235: useActiveChannels ===
 
-// Module 18221 (useActiveChannels)
+// Module 18235 (useActiveChannels)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import ChannelConstants from "ChannelConstants" /* 5042 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
-import ActiveChannelsStore from "ActiveChannelsStore" /* 15553 */;
+import ChannelRecord from "ChannelRecord" /* 5042 */;
+import ChannelConstants from "ChannelConstants" /* 5045 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import ActiveChannelsStore from "ActiveChannelsStore" /* 15566 */;
 import size from "module_2" /* 2 */;
 
 const isTextChannel = ChannelRecord.isTextChannel;

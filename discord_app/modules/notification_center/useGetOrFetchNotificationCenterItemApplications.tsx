@@ -1,10 +1,10 @@
-// === Module 18714: useGetOrFetchNotificationCenterItemApplications ===
+// === Module 18727: useGetOrFetchNotificationCenterItemApplications ===
 
-// Module 18714 (useGetOrFetchNotificationCenterItemApplications)
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7616 */;
+// Module 18727 (useGetOrFetchNotificationCenterItemApplications)
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7619 */;
 import noop from "module_19" /* 19 */;
 
-let items = [fn(9020).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS, fn(9020).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS_ACCEPTED, fn(9020).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS, fn(9020).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED];
+let items = [fn(9028).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS, fn(9028).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS_ACCEPTED, fn(9028).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS, fn(9028).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED];
 let set = new Set(items);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notification_center/useGetOrFetchNotificationCenterItemApplications.tsx");

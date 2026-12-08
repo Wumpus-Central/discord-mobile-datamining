@@ -1,13 +1,13 @@
-// === Module 14440: StageChannelCallView ===
+// === Module 14448: StageChannelCallView ===
 
-// Module 14440 (StageChannelCallView)
+// Module 14448 (StageChannelCallView)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import StatusBarDefault from "StatusBar" /* 9865 */;
-import FocusedControls from "FocusedControls" /* 14287 */;
-import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 14441 */;
-import StageChannelBackgroundDefault from "StageChannelBackground" /* 14442 */;
-import StageChannelCallListDefault from "StageChannelCallList" /* 14443 */;
+import StatusBarDefault from "StatusBar" /* 9871 */;
+import FocusedControls from "FocusedControls" /* 14295 */;
+import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 14449 */;
+import StageChannelBackgroundDefault from "StageChannelBackground" /* 14450 */;
+import StageChannelCallListDefault from "StageChannelCallList" /* 14451 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -24,7 +24,7 @@ function StageChannelCallBackground(arg0) {
 }
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_6 = createStyles.createStyles({ container: { flex: 1, paddingHorizontal: 12 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/native/components/StageChannelCallView.tsx");

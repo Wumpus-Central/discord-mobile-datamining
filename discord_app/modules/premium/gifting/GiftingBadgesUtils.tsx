@@ -1,16 +1,16 @@
-// === Module 10429: GiftingBadgesUtils ===
+// === Module 10439: GiftingBadgesUtils ===
 
-// Module 10429 (GiftingBadgesUtils)
+// Module 10439 (GiftingBadgesUtils)
 import util from "util" /* 1113 */;
-import _modDef2970 from "module_2970" /* 2970 */;
-import BadgeId from "BadgeId" /* 8715 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8835 */;
+import _modDef2972 from "module_2972" /* 2972 */;
+import BadgeId from "BadgeId" /* 8723 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8843 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8838 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-let closure_5 = fn(8830).getSingleRequirementThreshold;
+let closure_5 = fn(8838).getSingleRequirementThreshold;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgesUtils.tsx");
 
@@ -24,7 +24,7 @@ export function getGiftingBadgeAccessibilityLabel(name) {
     str = "";
   }
   const intl = util.intl;
-  return "" + str + ", " + intl.formatToPlainString(_modDef2970.qvx9E4, { count });
+  return "" + str + ", " + intl.formatToPlainString(_modDef2972.qvx9E4, { count });
 }
 export function getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier) {
   const tmp = closure_5(currentTier);
@@ -81,8 +81,8 @@ export function useIsEligibleToShowGiftingBadgeCoachmark() {
     return flag;
   });
   const obj2 = stateFromStores(504);
-  const result = stateFromStores(5218).useIsDismissibleContentDismissed_UNSAFE(stateFromStores(5019).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
-  const obj3 = stateFromStores(5218);
+  const result = stateFromStores(5221).useIsDismissibleContentDismissed_UNSAFE(stateFromStores(5021).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
+  const obj3 = stateFromStores(5221);
   const items1 = [BadgeDirectoryStore];
   let tmp4 = !result;
   const stateFromStores1 = stateFromStores(504).useStateFromStores(items1, () => badgeById.getBadgeById(stateFromStores(dependencyMap[8]).BadgeId.GIFTING));

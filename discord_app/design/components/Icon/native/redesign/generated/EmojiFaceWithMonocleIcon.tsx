@@ -1,9 +1,9 @@
-// === Module 17420: EmojiFaceWithMonocleIcon ===
+// === Module 17434: EmojiFaceWithMonocleIcon ===
 
-// Module 17420 (EmojiFaceWithMonocleIcon)
+// Module 17434 (EmojiFaceWithMonocleIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod17421 from "module_17421" /* 17421 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod17435 from "module_17435" /* 17435 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiFaceWithMonocleIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17421, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17435, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

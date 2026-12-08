@@ -1,6 +1,6 @@
-// === Module 5718: hooks/useMountEffect ===
+// === Module 5721: hooks/useMountEffect ===
 
-// Module 5718 (hooks/useMountEffect)
+// Module 5721 (hooks/useMountEffect)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

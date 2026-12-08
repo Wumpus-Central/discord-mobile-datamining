@@ -1,12 +1,12 @@
-// === Module 20047: VoicePanelStageAudienceButton ===
+// === Module 20060: VoicePanelStageAudienceButton ===
 
-// Module 20047 (VoicePanelStageAudienceButton)
-import _modDef4468 from "module_4468" /* 4468 */;
-import NativeViewDefault from "NativeView" /* 6654 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20023 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 20031 */;
-import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20048 */;
+// Module 20060 (VoicePanelStageAudienceButton)
+import _modDef4470 from "module_4470" /* 4470 */;
+import NativeViewDefault from "NativeView" /* 6657 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20036 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 20044 */;
+import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20061 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -16,7 +16,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const result = BADGE_SIZE / 2;
 const cutoutRadius = result + BADGE_PADDING;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_8 = createStyles.createStyles({ iconContainer: { position: "absolute", justifyContent: "center", alignItems: "center", width: "100%", height: "100%" }, badge: { position: "absolute", zIndex: 1, top: 0, right: 0 } });
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/VoicePanelStageAudienceButton.tsx");
@@ -25,13 +25,13 @@ export default function StageAudienceButton(props) {
   props = props.props;
   const channelId = noop.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const voicePanelButtonStyles = channelId(20022).useVoicePanelButtonStyles(props.wrapperSpecs);
-  const obj = channelId(20022);
-  const canModerateRequestToSpeak = channelId(6024).useCanModerateRequestToSpeak(channelId);
-  const obj2 = channelId(6024);
+  const voicePanelButtonStyles = channelId(20035).useVoicePanelButtonStyles(props.wrapperSpecs);
+  const obj = channelId(20035);
+  const canModerateRequestToSpeak = channelId(6027).useCanModerateRequestToSpeak(channelId);
+  const obj2 = channelId(6027);
   let num = 0;
   if (canModerateRequestToSpeak) {
-    num = obj3.useStageParticipantsCount(channelId, channelId(6030).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
+    num = obj3.useStageParticipantsCount(channelId, channelId(6033).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
   }
   const element = {
     onPress() {
@@ -41,20 +41,20 @@ export default function StageAudienceButton(props) {
     accessibilityLabel: null,
     children: null
   };
-  obj3 = channelId(6036);
+  obj3 = channelId(6039);
   const intl = tmp4(1113).intl;
   if (num > 0) {
     const obj4 = { count: num };
-    let formatToPlainStringResult = intl.formatToPlainString(_modDef4468.IQmRBE, obj4);
+    let formatToPlainStringResult = intl.formatToPlainString(_modDef4470.IQmRBE, obj4);
   } else {
-    formatToPlainStringResult = intl.string(_modDef4468.Ds8IST);
+    formatToPlainStringResult = intl.string(_modDef4470.Ds8IST);
   }
   element.accessibilityLabel = formatToPlainStringResult;
   items = [closure_4(CircleWithCutoutDefault, { fill: voicePanelButtonStyles.iconBg.backgroundColor, circleRadius: props.width / 2, cutoutRadius, enableCutout: num > 0, cutoutPositionInDegrees: 45, alignBadgeEdgeWithCircleEdge: true, badgeRadius, scaleToPixelDensity: true }), , ];
   const obj6 = { style: tmp3.iconContainer, children: null };
   const obj5 = { fill: voicePanelButtonStyles.iconBg.backgroundColor, circleRadius: props.width / 2, cutoutRadius, enableCutout: num > 0, cutoutPositionInDegrees: 45, alignBadgeEdgeWithCircleEdge: true, badgeRadius, scaleToPixelDensity: true };
   const tmpResult = VoicePanelAnimatedButtonWrapperDefault;
-  obj6.children = closure_4(channelId(6757).GroupIcon, { color: voicePanelButtonStyles.iconFill.color });
+  obj6.children = closure_4(channelId(6760).GroupIcon, { color: voicePanelButtonStyles.iconFill.color });
   items[1] = closure_4(NativeViewDefault, obj6);
   const obj8 = { style: tmp3.badge, pointerEvents: "none", children: null };
   const obj7 = { color: voicePanelButtonStyles.iconFill.color };

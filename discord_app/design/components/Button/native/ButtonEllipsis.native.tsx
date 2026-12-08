@@ -1,6 +1,6 @@
-// === Module 5739: ButtonEllipsis ===
+// === Module 5742: ButtonEllipsis ===
 
-// Module 5739 (ButtonEllipsis)
+// Module 5742 (ButtonEllipsis)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -67,7 +67,7 @@ const jsxProd = fn(21);
 let obj = { duration: 500, easing: null };
 const Easing = fn(1658).Easing;
 obj.easing = Easing.inOut(fn(1658).Easing.quad);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_6 = createStyles.createStyles((arg0, arg1, backgroundColor) => {
   if ("lg" === arg0) {
     let num = 4;
@@ -94,7 +94,7 @@ let closure_6 = createStyles.createStyles((arg0, arg1, backgroundColor) => {
   circle.backgroundColor = backgroundColor;
   return { circle };
 });
-let items = [{ code: "(function withEllipsisAnimation_ButtonEllipsisNativeTsx1(offset,value){let[ELLIPSIS_APPEAR_DURATION,withDelay,withRepeat,withTiming,ELLIPSIS_APPEAR_TIMING]=this.__closure;const animationTimeMs=ELLIPSIS_APPEAR_DURATION;const animationStaggerTimeMs=animationTimeMs/3;return withDelay(offset*animationStaggerTimeMs,withRepeat(withTiming(value,ELLIPSIS_APPEAR_TIMING,'animate-always'),-1,true));})" }, 500, fn(1658).withDelay, fn(1658).withRepeat, fn(5734).withTiming, obj];
+let items = [{ code: "(function withEllipsisAnimation_ButtonEllipsisNativeTsx1(offset,value){let[ELLIPSIS_APPEAR_DURATION,withDelay,withRepeat,withTiming,ELLIPSIS_APPEAR_TIMING]=this.__closure;const animationTimeMs=ELLIPSIS_APPEAR_DURATION;const animationStaggerTimeMs=animationTimeMs/3;return withDelay(offset*animationStaggerTimeMs,withRepeat(withTiming(value,ELLIPSIS_APPEAR_TIMING,'animate-always'),-1,true));})" }, 500, fn(1658).withDelay, fn(1658).withRepeat, fn(5737).withTiming, obj];
 let closure_129_0;
 let closure_129_1;
 let closure_129_2;

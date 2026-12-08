@@ -1,17 +1,17 @@
-// === Module 15345: GuildActionSheetGameProfileButton ===
+// === Module 15358: GuildActionSheetGameProfileButton ===
 
-// Module 15345 (GuildActionSheetGameProfileButton)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import _modDef7861 from "module_7861" /* 7861 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9328 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15343 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15344 */;
+// Module 15358 (GuildActionSheetGameProfileButton)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import _modDef7865 from "module_7865" /* 7865 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9336 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15356 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15357 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function GameProfileButton(applicationId) {
   const guildId = applicationId.guildId;
-  let obj = { applicationId: applicationId.applicationId, source: guildId(9337).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
+  let obj = { applicationId: applicationId.applicationId, source: guildId(9345).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
   const tmp3Result = useOpenGameProfileModalDefault(obj, {
     onOpened(gameId) {
       const obj = GuildActionSheetAnalyticsUtils;
@@ -24,12 +24,12 @@ function GameProfileButton(applicationId) {
     const obj3 = { variant: "secondary", label: null, icon: null, grow: true, onPress: null };
     const intl = tmp4(1113).intl;
     obj3.label = intl.string(tmp4(1113).t.f7aVGn);
-    obj3.icon = _modDef7861;
+    obj3.icon = _modDef7865;
     obj3.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet();
       closure_1();
     };
-    tmp6 = jsx(tmp4(8039).IconButton, { variant: "secondary", label: null, icon: null, grow: true, onPress: null });
+    tmp6 = jsx(tmp4(8045).IconButton, { variant: "secondary", label: null, icon: null, grow: true, onPress: null });
   }
   return tmp6;
 }
@@ -47,7 +47,7 @@ const result = size.fileFinishedImporting("modules/guild_action_sheet/native/com
 export default function GuildActionSheetGameProfileButton(guild) {
   guild = guild.guild;
   const gameApplicationIds = guild.gameApplicationIds;
-  length = undefined;
+  let length;
   if (gameApplicationIds != null) {
     length = gameApplicationIds.length;
   }

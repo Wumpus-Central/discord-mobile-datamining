@@ -1,7 +1,7 @@
-// === Module 19031: useConjureDebugAccess ===
+// === Module 19044: useConjureDebugAccess ===
 
-// Module 19031 (useConjureDebugAccess)
-import UserSettings from "UserSettings" /* 5011 */;
+// Module 19044 (useConjureDebugAccess)
+import UserSettings from "UserSettings" /* 5013 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/useConjureDebugAccess.tsx");

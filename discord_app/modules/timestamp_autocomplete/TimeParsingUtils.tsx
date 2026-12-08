@@ -1,13 +1,13 @@
-// === Module 11179: TimeParsingUtils ===
+// === Module 11189: TimeParsingUtils ===
 
-// Module 11179 (TimeParsingUtils)
+// Module 11189 (TimeParsingUtils)
 import _modDef2174 from "module_2174" /* 2174 */;
-import _mod11180 from "module_11180" /* 11180 */;
+import _mod11190 from "module_11190" /* 11190 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
 function getChronoForLocale(locale) {
-  const tmp = _mod11180;
+  const tmp = _mod11190;
   const formatted = locale.toLowerCase();
   if ("en" !== formatted) {
     if ("en-us" !== formatted) {

@@ -1,6 +1,6 @@
-// === Module 8333: EntitlementActionCreators ===
+// === Module 8340: EntitlementActionCreators ===
 
-// Module 8333 (EntitlementActionCreators)
+// Module 8340 (EntitlementActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

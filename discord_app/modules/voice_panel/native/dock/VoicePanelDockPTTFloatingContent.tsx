@@ -1,13 +1,13 @@
-// === Module 18700: VoicePanelDockPTTFloatingContent ===
+// === Module 18713: VoicePanelDockPTTFloatingContent ===
 
-// Module 18700 (VoicePanelDockPTTFloatingContent)
+// Module 18713 (VoicePanelDockPTTFloatingContent)
 import native from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import shared from "shared" /* 5193 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5694 */;
-import useThemeDefault from "useTheme" /* 5996 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12551 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18666 */;
+import shared from "shared" /* 5196 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5697 */;
+import useThemeDefault from "useTheme" /* 5999 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12561 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18679 */;
 import noop from "module_19" /* 19 */;
 
 const nativeDefault = native;
@@ -20,8 +20,8 @@ const View = get_ActivityIndicator.View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let closure_7 = 66 + nativeDefault.space.PX_16;
-let closure_8 = fn(11609).DOCK_TILE_SIZE / 56;
-const createStyles = fn(5186);
+let closure_8 = fn(11618).DOCK_TILE_SIZE / 56;
+const createStyles = fn(5189);
 let obj2 = { host: { position: "absolute", top: 0, left: 0, width: 0, height: 0, overflow: "visible" }, indicator: null, indicatorFill: null, tile: null };
 let size = { position: "absolute", width: 76, height: 76, borderRadius: nativeDefault.radii.round, overflow: "hidden" };
 obj2.indicator = size;

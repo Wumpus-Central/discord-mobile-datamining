@@ -1,6 +1,6 @@
-// === Module 13031: useDelayedSwapToActivityActionLeave ===
+// === Module 13041: useDelayedSwapToActivityActionLeave ===
 
-// Module 13031 (useDelayedSwapToActivityActionLeave)
+// Module 13041 (useDelayedSwapToActivityActionLeave)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,7 +13,7 @@ export function useDelayedSwapToActivityActionLeave(activityAction) {
   dependencyMap = tmp[1];
   items = [activityAction];
   const layoutEffect = noop.useLayoutEffect(() => {
-    if (activityAction === activityAction(12932).ActivityAction.LEAVE) {
+    if (activityAction === activityAction(12942).ActivityAction.LEAVE) {
       const _setTimeout = setTimeout;
       activityAction = setTimeout(() => dependencyMap(closure_0), 100);
       return () => clearTimeout(closure_0);

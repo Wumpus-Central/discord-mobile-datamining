@@ -1,16 +1,16 @@
-// === Module 19477: BaseMessagesScreen ===
+// === Module 19490: BaseMessagesScreen ===
 
-// Module 19477 (BaseMessagesScreen)
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13212 */;
-import SearchUtils from "SearchUtils" /* 13220 */;
-import TrackingDefault from "Tracking" /* 13234 */;
-import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 19479 */;
+// Module 19490 (BaseMessagesScreen)
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13222 */;
+import SearchUtils from "SearchUtils" /* 13230 */;
+import TrackingDefault from "Tracking" /* 13244 */;
+import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 19492 */;
 import noop from "module_19" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8240 */;
-import SearchQueryStore from "SearchQueryStore" /* 13227 */;
+import SearchMessageStore from "SearchMessageStore" /* 8247 */;
+import SearchQueryStore from "SearchQueryStore" /* 13237 */;
 
 require = fn;
-const constants = fn(9034).SearchResultContentEntityTypes;
+const constants = fn(9042).SearchResultContentEntityTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/messages/BaseMessagesScreen.tsx");

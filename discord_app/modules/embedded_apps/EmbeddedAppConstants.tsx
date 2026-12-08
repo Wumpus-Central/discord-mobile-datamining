@@ -1,6 +1,6 @@
-// === Module 14234: EmbeddedAppConstants ===
+// === Module 14242: EmbeddedAppConstants ===
 
-// Module 14234 (EmbeddedAppConstants)
+// Module 14242 (EmbeddedAppConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/EmbeddedAppConstants.tsx");

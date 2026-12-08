@@ -1,11 +1,11 @@
-// === Module 19928: useStableParticipant ===
+// === Module 19941: useStableParticipant ===
 
-// Module 19928 (useStableParticipant)
+// Module 19941 (useStableParticipant)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
-import NicknameUtils from "NicknameUtils" /* 5803 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 9864 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11590 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
+import NicknameUtils from "NicknameUtils" /* 5806 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9870 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11599 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -24,7 +24,7 @@ function areStableParticipantsEqual(arg0, arg1) {
   }
   return tmp;
 }
-const ParticipantTypes = fn(5394).ParticipantTypes;
+const ParticipantTypes = fn(5397).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/useStableParticipant.tsx");
 
@@ -40,7 +40,7 @@ export default function useStableParticipant(id, channelId, guildId) {
       if (null == participant) {
         const user = UserStore.getUser(id);
         if (null != user) {
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "APPLICATION_COMMANDS_FETCH", isSelf: null };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: null, userAvatarDecoration: null, streamId: "String", ringing: null, hasVideo: "APPLICATION_COMMANDS_FETCH_FOR_APPLICATION", isSelf: null };
           id = AuthenticationStore.getId();
           obj3.userNick = NicknameUtils.getName(closure_2, closure_1, user);
           obj3.userAvatarDecoration = useAvatarDecoration.getAvatarDecoration(user, closure_2);

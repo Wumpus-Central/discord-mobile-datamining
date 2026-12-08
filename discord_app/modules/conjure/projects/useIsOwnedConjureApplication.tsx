@@ -1,17 +1,17 @@
-// === Module 13515: useIsOwnedConjureApplication ===
+// === Module 13525: useIsOwnedConjureApplication ===
 
-// Module 13515 (useIsOwnedConjureApplication)
+// Module 13525 (useIsOwnedConjureApplication)
 import BackoffDefault from "Backoff" /* 559 */;
-import ConjureUtils from "ConjureUtils" /* 7679 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
+import ConjureUtils from "ConjureUtils" /* 7683 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isProjectOwner = fn(5370).isProjectOwner;
+const isProjectOwner = fn(5373).isProjectOwner;
 let closure_6 = new BackoffDefault(30000, 300000);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/useIsOwnedConjureApplication.tsx");

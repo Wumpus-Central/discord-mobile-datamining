@@ -1,19 +1,19 @@
-// === Module 14836: createConjureProjectLinkEmbed ===
+// === Module 14849: createConjureProjectLinkEmbed ===
 
-// Module 14836 (createConjureProjectLinkEmbed)
+// Module 14849 (createConjureProjectLinkEmbed)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5573 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11712 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11810 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11811 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11815 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12848 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12850 */;
-import createStyles from "createStyles" /* 5186 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5576 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8384 */;
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11721 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11819 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11820 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11824 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12858 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12860 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const processColor = _mod17.processColor;
@@ -43,9 +43,9 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
       if (tmp9) {
         const intl5 = util.intl;
         if ("expired" === conjureProjectLinkCard.type) {
-          let mQma36 = _modDef4338.wahvH2;
+          let mQma36 = _modDef4340.wahvH2;
         } else {
-          mQma36 = _modDef4338.mQma36;
+          mQma36 = _modDef4340.mQma36;
         }
         const stringResult = intl5.string(mQma36);
         const obj3 = {};
@@ -107,7 +107,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
           const obj5 = { name: tmp21.creatorName, nameOnClick: null };
           const obj6 = { action: "bindUserMenu", userId: tmp21.ownerId, linkColor: tmp12.titleColor, roleColor: null, roleColors: null, shouldShowRoleDot: false, messageChannelId: channelId.channelId, fontId: null };
           obj5.nameOnClick = obj6;
-          formatToPartsResult = intl.formatToParts(_modDef4338.dMdop9, obj5);
+          formatToPartsResult = intl.formatToParts(_modDef4340.dMdop9, obj5);
         }
         obj4.creatorContent = formatToPartsResult;
         let creatorAvatarUrl;
@@ -132,7 +132,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult1 = null;
         if (null == tmp21) {
           const intl2 = util.intl;
-          stringResult1 = intl2.string(_modDef4338["2DSRxV"]);
+          stringResult1 = intl2.string(_modDef4340["2DSRxV"]);
         }
         obj4.noticeText = stringResult1;
         obj4.iconUrl = iconURL;
@@ -170,7 +170,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult2 = null;
         if (true === canRemix) {
           const intl3 = util.intl;
-          stringResult2 = intl3.string(_modDef4338.XWgAfc);
+          stringResult2 = intl3.string(_modDef4340.XWgAfc);
         }
         obj4.installLabel = stringResult2;
         let canMakeYourOwn;
@@ -180,7 +180,7 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         let stringResult3 = null;
         if (true === canMakeYourOwn) {
           const intl4 = util.intl;
-          stringResult3 = intl4.string(_modDef4338.ORN9V2);
+          stringResult3 = intl4.string(_modDef4340.ORN9V2);
         }
         obj4.remixLabel = stringResult3;
         obj4.accessibilityLabel = application.name;

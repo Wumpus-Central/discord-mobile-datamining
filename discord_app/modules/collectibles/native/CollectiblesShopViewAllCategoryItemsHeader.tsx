@@ -1,19 +1,19 @@
-// === Module 17973: CollectiblesShopViewAllCategoryItemsHeader ===
+// === Module 17987: CollectiblesShopViewAllCategoryItemsHeader ===
 
-// Module 17973 (CollectiblesShopViewAllCategoryItemsHeader)
+// Module 17987 (CollectiblesShopViewAllCategoryItemsHeader)
 import util from "util" /* 1113 */;
 import useNavigation from "useNavigation" /* 1505 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import HeaderShared from "HeaderShared" /* 9013 */;
-import _modDef9024 from "module_9024" /* 9024 */;
-import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14007 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import HeaderShared from "HeaderShared" /* 9021 */;
+import _modDef9032 from "module_9032" /* 9032 */;
+import useYouBarSettingsSafeArea from "useYouBarSettingsSafeArea" /* 14015 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_6 = createStyles.createStyles({ headerContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", paddingBottom: 12, paddingLeft: 8 }, backButton: { flex: 1 }, logo: { flex: 2, height: 36 }, dummyRightButton: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopViewAllCategoryItemsHeader.tsx");
@@ -29,7 +29,7 @@ export default function CollectiblesShopViewAllCategoryItemsHeader(arg0) {
   obj4.paddingTop = youBarSettingsCustomHeaderPaddingTop;
   obj3.style = obj4;
   const obj5 = { style: tmp.backButton, children: null };
-  const obj6 = { source: _modDef9024, color: buttonColor, accessibilityLabel: null, onPress: null };
+  const obj6 = { source: _modDef9032, color: buttonColor, accessibilityLabel: null, onPress: null };
   const intl = util.intl;
   obj6.accessibilityLabel = intl.string(util.t["13/7kX"]);
   obj6.onPress = function onPress() {

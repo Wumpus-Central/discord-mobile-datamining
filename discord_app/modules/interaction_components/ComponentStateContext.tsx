@@ -1,22 +1,22 @@
-// === Module 8608: ComponentStateContext ===
+// === Module 8616: ComponentStateContext ===
 
-// Module 8608 (ComponentStateContext)
+// Module 8616 (ComponentStateContext)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2122 */;
-import useMountEffectDefault from "useMountEffect" /* 5717 */;
-import InteractionTypes from "InteractionTypes" /* 6123 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6124 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6127 */;
-import InteractionUtils from "InteractionUtils" /* 8611 */;
+import useMountEffectDefault from "useMountEffect" /* 5720 */;
+import InteractionTypes from "InteractionTypes" /* 6126 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6127 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6130 */;
+import InteractionUtils from "InteractionUtils" /* 8619 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8366 */;
-import LurkingStore from "LurkingStore" /* 5119 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6022 */;
+import InteractionStore from "InteractionStore" /* 8373 */;
+import LurkingStore from "LurkingStore" /* 5122 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6025 */;
 import UserStore from "UserStore" /* 1389 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8609 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8617 */;
 
 require = fn;
 function isInteractionComponent(type) {
@@ -142,11 +142,11 @@ function useShouldDisableInteractiveComponents(channel_id) {
   if (channel != null) {
     guild_id = channel.guild_id;
   }
-  const obj5 = channel(8419);
-  const isThreadModerator = channel(7717).useIsThreadModerator(channel);
-  const tmpResult = channel(7717);
+  const obj5 = channel(8426);
+  const isThreadModerator = channel(7721).useIsThreadModerator(channel);
+  const tmpResult = channel(7721);
   let tmp9 = !stateFromStores;
-  const canUnarchiveThread = channel(7717).useCanUnarchiveThread(channel);
+  const canUnarchiveThread = channel(7721).useCanUnarchiveThread(channel);
   if (stateFromStores) {
     tmp9 = stateFromStores1;
   }

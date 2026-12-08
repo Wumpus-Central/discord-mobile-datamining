@@ -1,6 +1,6 @@
-// === Module 19851: useScreenNameSharedValue ===
+// === Module 19864: useScreenNameSharedValue ===
 
-// Module 19851 (useScreenNameSharedValue)
+// Module 19864 (useScreenNameSharedValue)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -9,8 +9,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/panels/morphable/native/useScreenNameSharedValue.tsx");
 
 export default function useScreenNameSharedValue() {
-  let rootNavigationRef = sharedValue(5363).getRootNavigationRef();
-  let obj = sharedValue(5363);
+  let rootNavigationRef = sharedValue(5366).getRootNavigationRef();
+  let obj = sharedValue(5366);
   let isReadyResult;
   if (rootNavigationRef != null) {
     isReadyResult = rootNavigationRef.isReady();

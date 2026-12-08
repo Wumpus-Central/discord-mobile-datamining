@@ -1,13 +1,13 @@
-// === Module 17547: AndroidMessageNotificationsSetting ===
+// === Module 17561: AndroidMessageNotificationsSetting ===
 
-// Module 17547 (AndroidMessageNotificationsSetting)
+// Module 17561 (AndroidMessageNotificationsSetting)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef3270 from "module_3270" /* 3270 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17534 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17528 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11776 */;
+import _modDef3272 from "module_3272" /* 3272 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17548 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17542 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 function useAndroidMessageNotificationsSettingValue() {
@@ -44,11 +44,11 @@ const obj3 = {};
 const merged1 = Object.assign(obj);
 obj3.useTitle = function useTitle() {
   const intl = util.intl;
-  return intl.string(_modDef3270.odJXYJ);
+  return intl.string(_modDef3272.odJXYJ);
 };
 obj3.useDescription = function useDescription() {
   const intl = util.intl;
-  return intl.string(_modDef3270.Pe0mBc);
+  return intl.string(_modDef3272.Pe0mBc);
 };
 obj3.parent = MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN;
 obj3.usePredicate = function usePredicate() {

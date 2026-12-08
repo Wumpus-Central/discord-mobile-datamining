@@ -1,11 +1,11 @@
-// === Module 10770: requestConjureDevicePermissions ===
+// === Module 10780: requestConjureDevicePermissions ===
 
-// Module 10770 (requestConjureDevicePermissions)
+// Module 10780 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import FramesStore from "FramesStore" /* 5381 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10771 */;
+import FramesStore from "FramesStore" /* 5384 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10781 */;
 
 const require = fn;
 let closure_10 = async function _requestConjureDevicePermissions(arg0) {
@@ -238,7 +238,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
     }
   }
 };
-const FrameLayoutModes = fn(5382).FrameLayoutModes;
+const FrameLayoutModes = fn(5385).FrameLayoutModes;
 const set = new Set();
 const SECOND = DurationsDefault.Millis.SECOND;
 const size = fn(2);

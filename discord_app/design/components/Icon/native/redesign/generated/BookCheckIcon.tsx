@@ -1,9 +1,9 @@
-// === Module 6743: BookCheckIcon ===
+// === Module 6746: BookCheckIcon ===
 
-// Module 6743 (BookCheckIcon)
+// Module 6746 (BookCheckIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod6729 from "module_6729" /* 6729 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod6732 from "module_6732" /* 6732 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BookCheckIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6729, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6732, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

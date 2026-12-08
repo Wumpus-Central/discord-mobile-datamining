@@ -1,9 +1,9 @@
-// === Module 19496: SearchTabsTransitionGroup ===
+// === Module 19509: SearchTabsTransitionGroup ===
 
-// Module 19496 (SearchTabsTransitionGroup)
+// Module 19509 (SearchTabsTransitionGroup)
 import _modDef1658 from "module_1658" /* 1658 */;
-import native from "native" /* 5247 */;
-import Tabs_Tabs from "Tabs/Tabs" /* 13539 */;
+import native from "native" /* 5250 */;
+import Tabs_Tabs from "Tabs/Tabs" /* 13549 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -110,7 +110,7 @@ function AnimatedTabs(cleanUp) {
     }
     combined = "(" + Tabs_Tabs.defaultCountFormatter(toLocaleString) + ")";
   }, items3);
-  const context = noop.useContext(tmp(13334).SwipeForMemberListContext);
+  const context = noop.useContext(tmp(13344).SwipeForMemberListContext);
   const items4 = [closure_8, context];
   _require = undefined;
   [tmp19, tmp20] = items4;

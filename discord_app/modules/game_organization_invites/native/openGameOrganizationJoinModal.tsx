@@ -1,7 +1,7 @@
-// === Module 12229: openGameOrganizationJoinModal ===
+// === Module 12239: openGameOrganizationJoinModal ===
 
-// Module 12229 (openGameOrganizationJoinModal)
-import checkGameOrganizationJoinEligibilityDefault from "checkGameOrganizationJoinEligibility" /* 12230 */;
+// Module 12239 (openGameOrganizationJoinModal)
+import checkGameOrganizationJoinEligibilityDefault from "checkGameOrganizationJoinEligibility" /* 12240 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -63,7 +63,7 @@ let closure_5 = async function _openGameOrganizationJoinModal(arg0) {
     }
   }
 };
-let closure_4 = fn(11488).GAME_ORGANIZATION_JOIN_MODAL_KEY;
+let closure_4 = fn(11498).GAME_ORGANIZATION_JOIN_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/openGameOrganizationJoinModal.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 9304: GameActionCreators ===
+// === Module 9312: GameActionCreators ===
 
-// Module 9304 (GameActionCreators)
+// Module 9312 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GameStore from "GameStore" /* 2145 */;
@@ -124,7 +124,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
     }
   }
 });
-const batchInvocationManager = new fn(5030).BatchInvocationManager(function() {
+const batchInvocationManager = new fn(5032).BatchInvocationManager(function() {
   const self = this;
   const apply = closure_0.apply;
   if (typeof apply === "unknown") {

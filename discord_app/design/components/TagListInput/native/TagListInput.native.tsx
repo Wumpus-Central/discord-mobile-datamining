@@ -1,27 +1,27 @@
-// === Module 9162: TagListInput ===
+// === Module 9170: TagListInput ===
 
-// Module 9162 (TagListInput)
+// Module 9170 (TagListInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import useInitialValueDefault from "useInitialValue" /* 6662 */;
-import _modDef6868 from "module_6868" /* 6868 */;
-import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 6938 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import useInitialValueDefault from "useInitialValue" /* 6665 */;
+import _modDef6871 from "module_6871" /* 6871 */;
+import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 6941 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const TextInput_TextInputDefault = tmp18(9164);
+const TextInput_TextInputDefault = tmp18(9172);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6, StyleSheet: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5186);
+let createStyles = fn(5189);
 let closure_10 = createStyles.createStyles(() => {
   const obj = { placeholder: { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT }, iconContainer: null, iconLeft: null, scrollViewContent: null, horizontalScrollViewContent: null, inputInner: null, horizontalInputInner: null, searchInput: null, horizontalSearchInput: null };
   const obj2 = { color: nativeDefault.colors.INPUT_PLACEHOLDER_TEXT_DEFAULT };
@@ -45,7 +45,7 @@ let closure_10 = createStyles.createStyles(() => {
 let closure_11 = { x: 0, y: 0.5 };
 let closure_12 = { x: 1, y: 0.5 };
 let closure_13 = ["transparent", "black"];
-createStyles = fn(5186);
+createStyles = fn(5189);
 let closure_14 = createStyles.createStyles(() => {
   const obj = { fill: { flex: 1 }, mask: null, leadingFade: null, leadingCover: null, maskRemainder: null };
   const obj2 = {};
@@ -229,7 +229,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
   const tmp21 = ref2(ref.useState(null), 2);
   [tmp23, c14] = ref2(ref.useState(false), 2);
   const tmp24 = useInitialValueDefault(tags);
-  length = tmp24;
+  const length = tmp24;
   const ref4 = ref.useRef(tags);
   let items2 = [focusOnAdd, onChangeText, ref4, tags, ref, ref1, autoClearInputOnTagAdd];
   const layoutEffect = ref.useLayoutEffect(() => {
@@ -285,12 +285,12 @@ export default noop.memo(function TagListInput(accessibilityHint) {
     }
   }, items3);
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp2(6939).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp2(6942).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = onChangeText;
   }
   if (inActionSheet) {
-    let BottomSheetTextInput = tmp2(9163).BottomSheetTextInput;
+    let BottomSheetTextInput = tmp2(9171).BottomSheetTextInput;
   } else {
     BottomSheetTextInput = TextInput_TextInputDefault;
   }
@@ -372,7 +372,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
       obj2.children = items2;
       obj.maskElement = React6(hasOwnProperty, obj2);
       obj.children = children;
-      tmp = React5(_modDef6868, obj);
+      tmp = React5(_modDef6871, obj);
     }
     return tmp;
   }, items7);
@@ -571,7 +571,7 @@ export default noop.memo(function TagListInput(accessibilityHint) {
   const obj13 = { size: "sm", disabled, isFocused, children: null };
   if (null == icon) {
     const obj14 = { style: tmp.iconLeft, size: "xs", color: "interactive-text-default" };
-    icon = tmp46(tmp2(7365).MagnifyingGlassIcon, obj14);
+    icon = tmp46(tmp2(7368).MagnifyingGlassIcon, obj14);
   }
   const items14 = [icon, obj6.wrap(c8(BottomSheetScrollView, obj7)), ];
   if (null == footer) {

@@ -1,8 +1,8 @@
-// === Module 11141: StickerPackBanner ===
+// === Module 11151: StickerPackBanner ===
 
-// Module 11141 (StickerPackBanner)
-import FastImageDefault from "FastImage" /* 5904 */;
-import StickersUtils from "StickersUtils" /* 6501 */;
+// Module 11151 (StickerPackBanner)
+import FastImageDefault from "FastImage" /* 5907 */;
+import StickersUtils from "StickersUtils" /* 6504 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

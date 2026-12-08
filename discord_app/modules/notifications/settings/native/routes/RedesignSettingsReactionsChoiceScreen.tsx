@@ -1,8 +1,8 @@
-// === Module 18067: RedesignSettingsReactionsChoiceScreen ===
+// === Module 18081: RedesignSettingsReactionsChoiceScreen ===
 
-// Module 18067 (RedesignSettingsReactionsChoiceScreen)
-import _modDef3270 from "module_3270" /* 3270 */;
-import EffectiveNotifSettingsLayoutDefault from "EffectiveNotifSettingsLayout" /* 18060 */;
+// Module 18081 (RedesignSettingsReactionsChoiceScreen)
+import _modDef3272 from "module_3272" /* 3272 */;
+import EffectiveNotifSettingsLayoutDefault from "EffectiveNotifSettingsLayout" /* 18074 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/notifications/settings/native
 export default noop.memo(function RedesignSettingsReactionsChoiceScreen() {
   stackNavigation = stackNavigation(1505).useStackNavigation();
   const intl = stackNavigation(1113).intl;
-  const stringResult = intl.string(_modDef3270.XIPvOz);
+  const stringResult = intl.string(_modDef3272.XIPvOz);
   importDefault = stringResult;
   items = [stackNavigation, stringResult];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -21,8 +21,8 @@ export default noop.memo(function RedesignSettingsReactionsChoiceScreen() {
   }, items);
   const node = noop.useMemo(() => {
     const obj2 = { sections: null };
-    const obj = stackNavigation(11776);
-    items = [stackNavigation(18054).buildReactionsChoiceSettingsSection()];
+    const obj = stackNavigation(11785);
+    items = [stackNavigation(18068).buildReactionsChoiceSettingsSection()];
     obj2.sections = items;
     return obj.createList(obj2);
   }, []);

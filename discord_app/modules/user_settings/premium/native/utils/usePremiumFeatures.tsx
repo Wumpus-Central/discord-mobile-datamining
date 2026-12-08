@@ -1,18 +1,18 @@
-// === Module 10065: usePremiumFeatures ===
+// === Module 10073: usePremiumFeatures ===
 
-// Module 10065 (usePremiumFeatures)
+// Module 10073 (usePremiumFeatures)
 import util from "util" /* 1113 */;
 import user from "user" /* 1402 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import _modDef3754 from "module_3754" /* 3754 */;
-import FriendsIcon from "FriendsIcon" /* 5902 */;
-import ScreenStreamIcon from "ScreenStreamIcon" /* 7858 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8688 */;
-import ReactionIcon from "ReactionIcon" /* 9452 */;
-import UploadIcon from "UploadIcon" /* 10066 */;
-import SuperReactionIcon from "SuperReactionIcon" /* 10068 */;
-import BoostGemIcon from "BoostGemIcon" /* 10070 */;
-import UserSquareIcon from "UserSquareIcon" /* 10072 */;
+import _modDef3756 from "module_3756" /* 3756 */;
+import FriendsIcon from "FriendsIcon" /* 5905 */;
+import ScreenStreamIcon from "ScreenStreamIcon" /* 7862 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8696 */;
+import ReactionIcon from "ReactionIcon" /* 9460 */;
+import UploadIcon from "UploadIcon" /* 10075 */;
+import SuperReactionIcon from "SuperReactionIcon" /* 10077 */;
+import BoostGemIcon from "BoostGemIcon" /* 10079 */;
+import UserSquareIcon from "UserSquareIcon" /* 10081 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -34,11 +34,24 @@ export default function usePremiumFeatures(arg0) {
   if (arg2 === undefined) {
     UNSPECIFIED = require("user").PremiumSubscriptionGroupRole.UNSPECIFIED;
   }
-  items = [arg0, flag, UNSPECIFIED];
-  return noop.useMemo(() => {
+  let obj = arg3;
+  if (arg3 === undefined) {
+    obj = {};
+  }
+  let flag2 = obj.showEclairUploadLimit;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
+  let isEclairRaisedForViewer;
+  if (flag2) {
+    flag2 = arg0 === TIER_0.TIER_0;
+  }
+  isEclairRaisedForViewer = require("useIsEclairRaisedForViewer").useIsEclairRaisedForViewer("usePremiumFeatures", { showEclairUploadLimit: flag2 });
+  items = [arg0, flag, UNSPECIFIED, isEclairRaisedForViewer];
+  return isEclairRaisedForViewer.useMemo(() => {
     let obj = { IconComponent: FriendsIcon.FriendsIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: false };
     const intl = util.intl;
-    obj.label = intl.formatToPlainString(_modDef3754.gsE005, { totalSeats: TOTAL_PREMIUM_GROUP_USERS });
+    obj.label = intl.formatToPlainString(_modDef3756.gsE005, { totalSeats: TOTAL_PREMIUM_GROUP_USERS });
     items = [hasOwnProperty.TIER_2];
     obj.premiumTypes = new Set(items);
     const items1 = [user.PremiumSubscriptionGroupRole.PRIMARY];
@@ -46,7 +59,7 @@ export default function usePremiumFeatures(arg0) {
     const items2 = [obj, , , , , , , , , ];
     const obj3 = { IconComponent: FriendsIcon.FriendsIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: false };
     const intl2 = util.intl;
-    obj3.label = intl2.string(_modDef3754["G6K/+s"]);
+    obj3.label = intl2.string(_modDef3756["G6K/+s"]);
     const items3 = [hasOwnProperty.TIER_2];
     const obj2 = { totalSeats: TOTAL_PREMIUM_GROUP_USERS };
     set = new Set(items);
@@ -54,84 +67,86 @@ export default function usePremiumFeatures(arg0) {
     const items4 = [user.PremiumSubscriptionGroupRole.MEMBER];
     obj3.premiumGroupRoles = items4;
     items2[1] = obj3;
-    const obj4 = { IconComponent: UploadIcon.UploadIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
+    const obj4 = { IconComponent: UploadIcon.UploadIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true, showBetaBadge: null };
     const intl3 = util.intl;
     const obj5 = { uploadSize: null };
     const set1 = new Set(items3);
-    obj5.uploadSize = PremiumUtils.getMaxFileSizeForPremiumType(closure_0, { useSpace: false });
+    obj5.uploadSize = PremiumUtils.getMaxFileSizeForPremiumType(closure_0, { useSpace: false, isEclairUploadLimitRaised: isEclairRaisedForViewer });
     obj4.label = intl3.formatToPlainString(util.t.oEudy7, obj5);
     const items5 = [, ];
     ({ TIER_0: arr6[0], TIER_2: arr6[1] } = hasOwnProperty);
+    const obj7 = { useSpace: false, isEclairUploadLimitRaised: isEclairRaisedForViewer };
     obj4.premiumTypes = new Set(items5);
     const items6 = [user.PremiumSubscriptionGroupRole.UNSPECIFIED, user.PremiumSubscriptionGroupRole.PRIMARY];
     obj4.premiumGroupRoles = items6;
+    obj4.showBetaBadge = isEclairRaisedForViewer;
     items2[2] = obj4;
-    const obj7 = { IconComponent: ReactionIcon.ReactionIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
+    const obj8 = { IconComponent: ReactionIcon.ReactionIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
     const intl4 = util.intl;
-    obj7.label = intl4.string(util.t.E1NP2x);
+    obj8.label = intl4.string(util.t.E1NP2x);
     const items7 = [, ];
     ({ TIER_0: arr8[0], TIER_2: arr8[1] } = hasOwnProperty);
     const set2 = new Set(items5);
-    obj7.premiumTypes = new Set(items7);
+    obj8.premiumTypes = new Set(items7);
     const items8 = [user.PremiumSubscriptionGroupRole.UNSPECIFIED, user.PremiumSubscriptionGroupRole.PRIMARY, user.PremiumSubscriptionGroupRole.MEMBER];
-    obj7.premiumGroupRoles = items8;
-    items2[3] = obj7;
-    const obj8 = { IconComponent: SuperReactionIcon.SuperReactionIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
+    obj8.premiumGroupRoles = items8;
+    items2[3] = obj8;
+    const obj9 = { IconComponent: SuperReactionIcon.SuperReactionIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
     const intl5 = util.intl;
-    obj8.label = intl5.string(util.t["taMwg/"]);
+    obj9.label = intl5.string(util.t["taMwg/"]);
     const items9 = [hasOwnProperty.TIER_2];
     const set3 = new Set(items7);
-    obj8.premiumTypes = new Set(items9);
+    obj9.premiumTypes = new Set(items9);
     const items10 = [user.PremiumSubscriptionGroupRole.UNSPECIFIED, user.PremiumSubscriptionGroupRole.PRIMARY, user.PremiumSubscriptionGroupRole.MEMBER];
-    obj8.premiumGroupRoles = items10;
-    items2[4] = obj8;
-    const obj9 = { IconComponent: NitroWheelIcon.NitroWheelIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
+    obj9.premiumGroupRoles = items10;
+    items2[4] = obj9;
+    const obj10 = { IconComponent: NitroWheelIcon.NitroWheelIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
     const intl6 = util.intl;
-    obj9.label = intl6.string(util.t.oyfAMZ);
+    obj10.label = intl6.string(util.t.oyfAMZ);
     const items11 = [hasOwnProperty.TIER_0];
     const set4 = new Set(items9);
-    obj9.premiumTypes = new Set(items11);
+    obj10.premiumTypes = new Set(items11);
     const items12 = [user.PremiumSubscriptionGroupRole.UNSPECIFIED];
-    obj9.premiumGroupRoles = items12;
-    items2[5] = obj9;
-    const obj10 = { IconComponent: ScreenStreamIcon.ScreenStreamIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
+    obj10.premiumGroupRoles = items12;
+    items2[5] = obj10;
+    const obj11 = { IconComponent: ScreenStreamIcon.ScreenStreamIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
     const intl7 = util.intl;
-    obj10.label = intl7.string(util.t.myyAEr);
+    obj11.label = intl7.string(util.t.myyAEr);
     const items13 = [hasOwnProperty.TIER_2];
     const set5 = new Set(items11);
-    obj10.premiumTypes = new Set(items13);
+    obj11.premiumTypes = new Set(items13);
     const items14 = [user.PremiumSubscriptionGroupRole.UNSPECIFIED, user.PremiumSubscriptionGroupRole.PRIMARY, user.PremiumSubscriptionGroupRole.MEMBER];
-    obj10.premiumGroupRoles = items14;
-    items2[6] = obj10;
-    const obj11 = { IconComponent: BoostGemIcon.BoostGemIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: false };
+    obj11.premiumGroupRoles = items14;
+    items2[6] = obj11;
+    const obj12 = { IconComponent: BoostGemIcon.BoostGemIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: false };
     const intl8 = util.intl;
-    obj11.label = intl8.formatToPlainString(_modDef3754.HVCRVf, { numBoosts });
+    obj12.label = intl8.formatToPlainString(_modDef3756.HVCRVf, { numBoosts });
     const items15 = [hasOwnProperty.TIER_2];
-    const obj12 = { numBoosts };
+    const obj13 = { numBoosts };
     const set6 = new Set(items13);
-    obj11.premiumTypes = new Set(items15);
+    obj12.premiumTypes = new Set(items15);
     const items16 = [user.PremiumSubscriptionGroupRole.PRIMARY];
-    obj11.premiumGroupRoles = items16;
-    items2[7] = obj11;
-    const obj13 = { IconComponent: BoostGemIcon.BoostGemIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: false };
+    obj12.premiumGroupRoles = items16;
+    items2[7] = obj12;
+    const obj14 = { IconComponent: BoostGemIcon.BoostGemIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: false };
     const intl9 = util.intl;
-    obj13.label = intl9.formatToPlainString(util.t.DbkNFj, { numBoosts });
+    obj14.label = intl9.formatToPlainString(util.t.DbkNFj, { numBoosts });
     const items17 = [hasOwnProperty.TIER_2];
-    const obj14 = { numBoosts };
+    const obj15 = { numBoosts };
     const set7 = new Set(items15);
-    obj13.premiumTypes = new Set(items17);
+    obj14.premiumTypes = new Set(items17);
     const items18 = [user.PremiumSubscriptionGroupRole.UNSPECIFIED];
-    obj13.premiumGroupRoles = items18;
-    items2[8] = obj13;
-    const obj15 = { IconComponent: UserSquareIcon.UserSquareIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
+    obj14.premiumGroupRoles = items18;
+    items2[8] = obj14;
+    const obj16 = { IconComponent: UserSquareIcon.UserSquareIcon, label: null, premiumTypes: null, premiumGroupRoles: null, availableOnFractional: true };
     const intl10 = util.intl;
-    obj15.label = intl10.string(util.t.vlHicE);
+    obj16.label = intl10.string(util.t.vlHicE);
     const items19 = [hasOwnProperty.TIER_2];
     const set8 = new Set(items17);
-    obj15.premiumTypes = new Set(items19);
+    obj16.premiumTypes = new Set(items19);
     const items20 = [user.PremiumSubscriptionGroupRole.UNSPECIFIED, user.PremiumSubscriptionGroupRole.PRIMARY, user.PremiumSubscriptionGroupRole.MEMBER];
-    obj15.premiumGroupRoles = items20;
-    items2[9] = obj15;
+    obj16.premiumGroupRoles = items20;
+    items2[9] = obj16;
     const found = items2.filter((premiumTypes) => {
       premiumTypes = premiumTypes.premiumTypes;
       let hasItem = premiumTypes.has(closure_1_0);
@@ -151,7 +166,7 @@ export default function usePremiumFeatures(arg0) {
     return found1.map((item) => {
       const obj = {};
       const merged = Object.assign(item);
-      obj.color = flag(UNSPECIFIED[15]).unsafe_rawColors.WHITE;
+      obj.color = flag(UNSPECIFIED[16]).unsafe_rawColors.WHITE;
       return obj;
     });
   }, items);

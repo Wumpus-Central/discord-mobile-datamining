@@ -1,19 +1,19 @@
-// === Module 12248: HighFiveSpotIllustration ===
+// === Module 12258: HighFiveSpotIllustration ===
 
-// Module 12248 (HighFiveSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6900 */;
-import _modDef12249 from "module_12249" /* 12249 */;
-import _modDef12250 from "module_12250" /* 12250 */;
-import _modDef12251 from "module_12251" /* 12251 */;
+// Module 12258 (HighFiveSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6903 */;
+import _modDef12259 from "module_12259" /* 12259 */;
+import _modDef12260 from "module_12260" /* 12260 */;
+import _modDef12261 from "module_12261" /* 12261 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12249 }, 3: null };
-let obj2 = { uri: _modDef12249 };
-obj[2] = { uri: _modDef12250 };
-const obj3 = { uri: _modDef12250 };
-obj[3] = { uri: _modDef12251 };
+let obj = { 1: null, 2: { uri: _modDef12259 }, 3: null };
+let obj2 = { uri: _modDef12259 };
+obj[2] = { uri: _modDef12260 };
+const obj3 = { uri: _modDef12260 };
+obj[3] = { uri: _modDef12261 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/HighFiveSpotIllustration.native.tsx");
 

@@ -1,8 +1,8 @@
-// === Module 15314: GuildBadgeWiltedFlower ===
+// === Module 15327: GuildBadgeWiltedFlower ===
 
-// Module 15314 (GuildBadgeWiltedFlower)
-import inlineStyles from "inlineStyles" /* 8041 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15278 */;
+// Module 15327 (GuildBadgeWiltedFlower)
+import inlineStyles from "inlineStyles" /* 8048 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15291 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

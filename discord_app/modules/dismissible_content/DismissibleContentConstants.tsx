@@ -1,6 +1,6 @@
-// === Module 5032: DismissibleContentConstants ===
+// === Module 5035: DismissibleContentConstants ===
 
-// Module 5032 (DismissibleContentConstants)
+// Module 5035 (DismissibleContentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dismissible_content/DismissibleContentConstants.tsx");

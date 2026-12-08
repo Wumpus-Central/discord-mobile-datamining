@@ -1,6 +1,6 @@
-// === Module 16393: BaseSoundboardManager ===
+// === Module 16406: BaseSoundboardManager ===
 
-// Module 16393 (BaseSoundboardManager)
+// Module 16406 (BaseSoundboardManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;

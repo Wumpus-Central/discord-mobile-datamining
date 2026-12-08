@@ -1,6 +1,6 @@
-// === Module 11985: ChannelFollowerStatsStore ===
+// === Module 11994: ChannelFollowerStatsStore ===
 
-// Module 11985 (ChannelFollowerStatsStore)
+// Module 11994 (ChannelFollowerStatsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

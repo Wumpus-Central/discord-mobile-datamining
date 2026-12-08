@@ -1,35 +1,35 @@
-// === Module 11817: MessagesRenderer ===
+// === Module 11826: MessagesRenderer ===
 
-// Module 11817 (MessagesRenderer)
+// Module 11826 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import CodedLink from "CodedLink" /* 5809 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5817 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import Client from "Client" /* 6505 */;
-import QuestActionCreators from "QuestActionCreators" /* 9662 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11439 */;
-import computeScrollData from "computeScrollData" /* 11481 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11482 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11484 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11486 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11802 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11818 */;
-import MessagesHandlers from "MessagesHandlers" /* 11828 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11832 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12107 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12866 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 12867 */;
+import CodedLink from "CodedLink" /* 5812 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5820 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import Client from "Client" /* 6508 */;
+import QuestActionCreators from "QuestActionCreators" /* 9670 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11449 */;
+import computeScrollData from "computeScrollData" /* 11491 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11492 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11494 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11496 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11811 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11827 */;
+import MessagesHandlers from "MessagesHandlers" /* 11837 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11841 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12117 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12876 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 12877 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
 
 require = fn;
 function handleTapShowAltText(description) {
@@ -54,9 +54,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(9869).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(5098).getUserCommunicationDisabledVersion;
-const Changeset = fn(8347).Changeset;
+let closure_6 = fn(9875).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5101).getUserCommunicationDisabledVersion;
+const Changeset = fn(8354).Changeset;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_11, MAX_MESSAGES_PER_CHANNEL: closure_12, MessageFlags: map1, MessageTypes: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);

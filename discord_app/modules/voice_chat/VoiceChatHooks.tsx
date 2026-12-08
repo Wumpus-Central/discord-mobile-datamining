@@ -1,8 +1,8 @@
-// === Module 9854: VoiceChatHooks ===
+// === Module 9860: VoiceChatHooks ===
 
-// Module 9854 (VoiceChatHooks)
+// Module 9860 (VoiceChatHooks)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
 
 const require = globalThis.__r;
 

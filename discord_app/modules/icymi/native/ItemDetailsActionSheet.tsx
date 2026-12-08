@@ -1,22 +1,22 @@
-// === Module 18759: ItemDetailsActionSheet ===
+// === Module 18772: ItemDetailsActionSheet ===
 
-// Module 18759 (ItemDetailsActionSheet)
+// Module 18772 (ItemDetailsActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import useChannelNameDefault from "useChannelName" /* 5804 */;
-import GuildIcon from "GuildIcon" /* 6651 */;
-import TableRow from "TableRow" /* 6800 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6830 */;
-import TableRowGroup from "TableRowGroup" /* 6891 */;
-import ActionSheet from "ActionSheet" /* 7651 */;
-import ICYMIUtils from "ICYMIUtils" /* 8921 */;
-import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11501 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18760 */;
+import useChannelNameDefault from "useChannelName" /* 5807 */;
+import GuildIcon from "GuildIcon" /* 6654 */;
+import TableRow from "TableRow" /* 6803 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6833 */;
+import TableRowGroup from "TableRowGroup" /* 6894 */;
+import ActionSheet from "ActionSheet" /* 7655 */;
+import ICYMIUtils from "ICYMIUtils" /* 8929 */;
+import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11510 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18773 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import ICYMIStore from "ICYMIStore" /* 8910 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import ICYMIStore from "ICYMIStore" /* 8918 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -24,7 +24,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

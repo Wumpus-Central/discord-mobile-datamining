@@ -1,9 +1,9 @@
-// === Module 17369: useIsFavoritesGuildVisible ===
+// === Module 17383: useIsFavoritesGuildVisible ===
 
-// Module 17369 (useIsFavoritesGuildVisible)
-import FavoritesUtils from "FavoritesUtils" /* 5060 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import FavoriteStore from "FavoriteStore" /* 5038 */;
+// Module 17383 (useIsFavoritesGuildVisible)
+import FavoritesUtils from "FavoritesUtils" /* 5063 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import FavoriteStore from "FavoriteStore" /* 5041 */;
 
 require = fn;
 const size = fn(2);

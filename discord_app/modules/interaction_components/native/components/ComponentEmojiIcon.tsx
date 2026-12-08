@@ -1,12 +1,12 @@
-// === Module 12307: ComponentEmojiIcon ===
+// === Module 12317: ComponentEmojiIcon ===
 
-// Module 12307 (ComponentEmojiIcon)
+// Module 12317 (ComponentEmojiIcon)
 import nativeDefault from "native" /* 575 */;
-import EmojiDefault from "Emoji" /* 7576 */;
+import EmojiDefault from "Emoji" /* 7579 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { emojiWrapper: { flexShrink: 0, borderRadius: nativeDefault.radii.xs, overflow: "hidden" }, textEmoji: null, fastImageEmoji: null };
 const obj3 = { flexShrink: 0, borderRadius: nativeDefault.radii.xs, overflow: "hidden" };
 obj2.textEmoji = { fontSize: 16, color: nativeDefault.colors.TEXT_DEFAULT };

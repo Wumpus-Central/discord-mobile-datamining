@@ -1,14 +1,14 @@
-// === Module 5057: GuildStore ===
+// === Module 5060: GuildStore ===
 
-// Module 5057 (GuildStore)
+// Module 5060 (GuildStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import FavoritesConstants from "FavoritesConstants" /* 5048 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5049 */;
-import SetUtils from "SetUtils" /* 5052 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5058 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5061 */;
-import PlainRecord from "PlainRecord" /* 5050 */;
-import GuildRecord from "GuildRecord" /* 5053 */;
+import FavoritesConstants from "FavoritesConstants" /* 5051 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5052 */;
+import SetUtils from "SetUtils" /* 5055 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5061 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5064 */;
+import PlainRecord from "PlainRecord" /* 5053 */;
+import GuildRecord from "GuildRecord" /* 5056 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

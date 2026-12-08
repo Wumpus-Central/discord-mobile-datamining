@@ -1,8 +1,8 @@
-// === Module 6612: SpellcheckUtils ===
+// === Module 6615: SpellcheckUtils ===
 
-// Module 6612 (SpellcheckUtils)
+// Module 6615 (SpellcheckUtils)
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
-import DiscordNativeDefault from "DiscordNative" /* 4996 */;
+import DiscordNativeDefault from "DiscordNative" /* 4998 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -410,7 +410,7 @@ let closure_12 = async function _replaceWithCorrection(arg0) {
     }
   }
 };
-fn(5760).addPostConnectionCallback;
+fn(5763).addPostConnectionCallback;
 let PlatformUtils = fn(1381);
 PlatformUtils = PlatformUtils.isDesktop();
 if (PlatformUtils) {

@@ -1,8 +1,8 @@
-// === Module 13567: PortalKeyboardInlineComponent ===
+// === Module 13577: PortalKeyboardInlineComponent ===
 
-// Module 13567 (PortalKeyboardInlineComponent)
+// Module 13577 (PortalKeyboardInlineComponent)
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
@@ -14,13 +14,13 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
   messagesRef = messagesRef.messagesRef;
   noop = undefined;
   const id = noop.useId();
-  const tmp2 = id(5775)();
+  const tmp2 = id(5778)();
   dependencyMap = tmp2;
-  let tmp4 = id(6937)({ includeCustomKeyboard: false });
+  let tmp4 = id(6940)({ includeCustomKeyboard: false });
   noop = tmp4;
   let tmp3 = id(2026)();
-  const keyboardContextForType = messagesRef(5775).useKeyboardContextForType(messagesRef(1631).KeyboardTypes.SYSTEM);
-  id(5717)(() => () => {
+  const keyboardContextForType = messagesRef(5778).useKeyboardContextForType(messagesRef(1631).KeyboardTypes.SYSTEM);
+  id(5720)(() => () => {
     const PortalKeyboardUIStore = messagesRef(dependencyMap[8]).PortalKeyboardUIStore;
     field = PortalKeyboardUIStore.getField("keyboard");
     let tmp4 = null != field;
@@ -34,9 +34,9 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
       const tmpResult2 = messagesRef(dependencyMap[8]);
     }
   });
-  let PortalKeyboardUIStore = messagesRef(5776).PortalKeyboardUIStore;
+  let PortalKeyboardUIStore = messagesRef(5779).PortalKeyboardUIStore;
   let field = PortalKeyboardUIStore.useField("keyboard");
-  const PortalKeyboardUIStore2 = messagesRef(5776).PortalKeyboardUIStore;
+  const PortalKeyboardUIStore2 = messagesRef(5779).PortalKeyboardUIStore;
   const field1 = PortalKeyboardUIStore2.useField("state");
   noop.useRef(false);
   items = [messagesRef.channelId, id, field, field1, tmp2, messagesRef, keyboardContextForType, tmp3, tmp4];
@@ -45,7 +45,7 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
     if (null != field) {
       if (null == field.handlerId) {
         if (null != field) {
-          if (field1 === messagesRef(5779).PortalKeyboardState.REQUEST_OPEN) {
+          if (field1 === messagesRef(5782).PortalKeyboardState.REQUEST_OPEN) {
             const current4 = messagesRef.current;
             let chatRef;
             if (current4 != null) {
@@ -54,25 +54,25 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
             if (null != chatRef) {
               const tmp38 = field(chatRef.current);
               if (null != tmp38) {
-                const result = messagesRef(5776).handlePortalKeyboardOpen(id);
+                const result = messagesRef(5779).handlePortalKeyboardOpen(id);
                 ref.current = true;
-                const obj2 = messagesRef(5776);
+                const obj2 = messagesRef(5779);
                 const DCDChatManager3 = keyboardContextForType.DCDChatManager;
-                const result1 = DCDChatManager3.customKeyboardWillShow(tmp38, messagesRef(11615).getKeyboardActionSheetHeight().minimum, 0.25, 7);
-                const obj3 = messagesRef(11615);
+                const result1 = DCDChatManager3.customKeyboardWillShow(tmp38, messagesRef(11624).getKeyboardActionSheetHeight().minimum, 0.25, 7);
+                const obj3 = messagesRef(11624);
               }
             }
           }
         }
         if (dependencyMap === messagesRef(1631).KeyboardTypes.SYSTEM) {
           if (keyboardContextForType.keyboardWillOpen) {
-            if (field1 !== messagesRef(5779).PortalKeyboardState.REQUEST_CLOSE) {
+            if (field1 !== messagesRef(5782).PortalKeyboardState.REQUEST_CLOSE) {
               const _setTimeout = setTimeout;
-              messagesRef = setTimeout(messagesRef(5776).closePortalKeyboardRequest, 250);
+              messagesRef = setTimeout(messagesRef(5779).closePortalKeyboardRequest, 250);
               return () => clearTimeout(closure_0);
             }
           }
-          messagesRef(5776).closePortalKeyboard();
+          messagesRef(5779).closePortalKeyboard();
           const current3 = messagesRef.current;
           let chatRef1;
           if (current3 != null) {
@@ -86,7 +86,7 @@ export default noop.memo(function InlinePortalKeyboard(messagesRef) {
               const result2 = DCDChatManager.customKeyboardWillHide(tmp21, 0.25, 7);
             }
           }
-          const obj = messagesRef(5776);
+          const obj = messagesRef(5779);
         }
       }
     } else {

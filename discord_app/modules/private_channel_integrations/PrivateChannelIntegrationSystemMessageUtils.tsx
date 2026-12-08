@@ -1,6 +1,6 @@
-// === Module 8436: PrivateChannelIntegrationSystemMessageUtils ===
+// === Module 8443: PrivateChannelIntegrationSystemMessageUtils ===
 
-// Module 8436 (PrivateChannelIntegrationSystemMessageUtils)
+// Module 8443 (PrivateChannelIntegrationSystemMessageUtils)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import Constants from "Constants" /* 1071 */;

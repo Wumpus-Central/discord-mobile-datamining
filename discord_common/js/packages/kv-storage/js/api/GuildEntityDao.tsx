@@ -1,8 +1,8 @@
-// === Module 5077: GuildEntityDao ===
+// === Module 5080: GuildEntityDao ===
 
-// Module 5077 (GuildEntityDao)
-import Table from "Table" /* 5069 */;
-import TableId from "TableId" /* 5071 */;
+// Module 5080 (GuildEntityDao)
+import Table from "Table" /* 5072 */;
+import TableId from "TableId" /* 5074 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -206,7 +206,7 @@ prototype2["replaceAll"] = function replaceAll(arg0, arg1) {
   this.putAll(arg0, arg1);
 };
 prototype2["delete"] = function delete(arg0, arg1) {
-  length = arguments.length;
+  const length = arguments.length;
   const self = this;
   if (0 === length) {
     const transaction3 = self.transaction;

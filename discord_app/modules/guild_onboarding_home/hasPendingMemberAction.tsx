@@ -1,16 +1,16 @@
-// === Module 8228: hasPendingMemberAction ===
+// === Module 8235: hasPendingMemberAction ===
 
-// Module 8228 (hasPendingMemberAction)
+// Module 8235 (hasPendingMemberAction)
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7710 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7707 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8229 */;
+import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7714 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7711 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8236 */;
 
 const GuildFeatures = fn(1071).GuildFeatures;
-const GuildMemberFlags = fn(5104).GuildMemberFlags;
+const GuildMemberFlags = fn(5107).GuildMemberFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/hasPendingMemberAction.tsx");
 

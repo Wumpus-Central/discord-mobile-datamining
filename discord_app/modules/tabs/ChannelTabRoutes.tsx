@@ -1,17 +1,17 @@
-// === Module 13773: ChannelTabRoutes ===
+// === Module 13783: ChannelTabRoutes ===
 
-// Module 13773 (ChannelTabRoutes)
+// Module 13783 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import _mod1100 from "module_1100" /* 1100 */;
 import util from "util" /* 1113 */;
-import _modDef2874 from "module_2874" /* 2874 */;
-import _modDef2906 from "module_2906" /* 2906 */;
-import _modDef3430 from "module_3430" /* 3430 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import matchPathCompat from "matchPathCompat" /* 5224 */;
-import RouteUtils from "RouteUtils" /* 5237 */;
+import _modDef2876 from "module_2876" /* 2876 */;
+import _modDef2908 from "module_2908" /* 2908 */;
+import _modDef3432 from "module_3432" /* 3432 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import matchPathCompat from "matchPathCompat" /* 5227 */;
+import RouteUtils from "RouteUtils" /* 5240 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5042 */;
+import ChannelConstants from "ChannelConstants" /* 5045 */;
 import size from "module_2" /* 2 */;
 
 function getRouteTabForLocation(location) {
@@ -137,11 +137,11 @@ let obj3 = {
   },
   family_center() {
     const intl = util.intl;
-    return intl.string(_modDef2874.RZqaJn);
+    return intl.string(_modDef2876.RZqaJn);
   },
   my_projects() {
     const intl = util.intl;
-    return intl.string(_modDef4338.FVmAxT);
+    return intl.string(_modDef4340.FVmAxT);
   },
   notifications() {
     const intl = util.intl;
@@ -150,11 +150,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4338.uk6jhJ);
+  return intl.string(_modDef4340.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = util.intl;
-  return intl.string(_modDef4338.uk6jhJ);
+  return intl.string(_modDef4340.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = util.intl;
@@ -190,11 +190,11 @@ obj3[StaticChannelRoute.CUSTOMIZE_COMMUNITY] = () => {
 };
 obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef2906.yv3DJJ);
+  return intl.string(_modDef2908.yv3DJJ);
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = util.intl;
-  return intl.string(_modDef3430.vCzwM7);
+  return intl.string(_modDef3432.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = util.intl;

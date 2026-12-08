@@ -1,6 +1,6 @@
-// === Module 6557: MobileImageEncodingLadderExperiment ===
+// === Module 6560: MobileImageEncodingLadderExperiment ===
 
-// Module 6557 (MobileImageEncodingLadderExperiment)
+// Module 6560 (MobileImageEncodingLadderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

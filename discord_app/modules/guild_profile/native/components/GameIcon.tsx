@@ -1,18 +1,18 @@
-// === Module 14544: components/GameIcon ===
+// === Module 14553: components/GameIcon ===
 
-// Module 14544 (components/GameIcon)
+// Module 14553 (components/GameIcon)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5904 */;
+import FastImageDefault from "FastImage" /* 5907 */;
 import noop from "module_19" /* 19 */;
 
-const Pressables = FireIcon(6809);
-const FireIcon2 = FireIcon(14546);
+const Pressables = FireIcon(6812);
+const FireIcon2 = FireIcon(14555);
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { gameIcon: { width: 32, height: 32 }, gameIconImage: null, gameIconMask: null, fireIcon: null };
 let size = { width: 32, height: 32, borderRadius: nativeDefault.radii.xs, borderWidth: 1, borderStyle: "solid", borderColor: nativeDefault.colors.BORDER_STRONG };
 obj2.gameIconImage = size;

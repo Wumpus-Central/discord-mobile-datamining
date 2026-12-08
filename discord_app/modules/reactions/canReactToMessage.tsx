@@ -1,12 +1,12 @@
-// === Module 8413: canReactToMessage ===
+// === Module 8420: canReactToMessage ===
 
-// Module 8413 (canReactToMessage)
+// Module 8420 (canReactToMessage)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5105 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8414 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6022 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5108 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8421 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6025 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;

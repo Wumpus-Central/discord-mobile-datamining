@@ -1,6 +1,6 @@
-// === Module 17842: useDesignSystemSettingsState ===
+// === Module 17856: useDesignSystemSettingsState ===
 
-// Module 17842 (useDesignSystemSettingsState)
+// Module 17856 (useDesignSystemSettingsState)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

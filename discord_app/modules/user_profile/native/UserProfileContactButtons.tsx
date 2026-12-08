@@ -1,17 +1,17 @@
-// === Module 15854: UserProfileContactButtons ===
+// === Module 15867: UserProfileContactButtons ===
 
-// Module 15854 (UserProfileContactButtons)
+// Module 15867 (UserProfileContactButtons)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7956 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12121 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13548 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 14623 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import components_Button_Button from "components/Button/Button" /* 5725 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7960 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12131 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13558 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 14632 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 
 const require = globalThis.__r;
 
@@ -40,19 +40,19 @@ function FriendRequestButton(user) {
   let stateFromStores;
   let userDisplayName;
   ({ hasCustomProfileTheme, ButtonComponent } = user);
-  const trackUserProfileAction = user(8828).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const trackUserProfileAction = user(8836).useUserProfileAnalyticsContext().trackUserProfileAction;
   if (newestAnalyticsLocation == null) {
-    newestAnalyticsLocation = trackUserProfileAction(7610)().newestAnalyticsLocation;
+    newestAnalyticsLocation = trackUserProfileAction(7613)().newestAnalyticsLocation;
   }
   dependencyMap = { location: newestAnalyticsLocation };
-  let obj = user(8828);
+  let obj = user(8836);
   const tmp = trackUserProfileAction;
-  const gameFriendsForUser = user(15743).useGameFriendsForUser(user.id);
-  const tmp3Result = user(15743);
+  const gameFriendsForUser = user(15756).useGameFriendsForUser(user.id);
+  const tmp3Result = user(15756);
   items = [userDisplayName];
   stateFromStores = user(504).useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
   const tmp3Result2 = user(504);
-  userDisplayName = tmp(5242).useName(user);
+  userDisplayName = tmp(5245).useName(user);
   if (stateFromStores !== RelationshipTypes.FRIEND) {
     if (stateFromStores !== RelationshipTypes.BLOCKED) {
       if (gameFriendsForUser.length > 0) {
@@ -61,9 +61,9 @@ function FriendRequestButton(user) {
         return null;
       } else {
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          let UserPlusIcon = tmp3(15855).UserClockIcon;
+          let UserPlusIcon = tmp3(15868).UserClockIcon;
         } else {
-          UserPlusIcon = tmp3(5907).UserPlusIcon;
+          UserPlusIcon = tmp3(5910).UserPlusIcon;
         }
         const intl = tmp3(1113).intl;
         const string = intl.string;
@@ -114,7 +114,7 @@ const View = fn(17).View;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { threeButtonLayout: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, flexGrow: { flex: 1 }, iconButtonGroup: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj2.iconButtonGroup = { flexDirection: "row", gap: nativeDefault.space.PX_12 };

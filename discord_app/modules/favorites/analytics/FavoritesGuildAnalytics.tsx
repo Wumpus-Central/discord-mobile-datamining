@@ -1,8 +1,8 @@
-// === Module 10738: FavoritesGuildAnalytics ===
+// === Module 10748: FavoritesGuildAnalytics ===
 
-// Module 10738 (FavoritesGuildAnalytics)
+// Module 10748 (FavoritesGuildAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
 
 const require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

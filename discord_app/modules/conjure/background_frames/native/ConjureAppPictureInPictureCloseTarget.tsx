@@ -1,12 +1,12 @@
-// === Module 19856: ConjureAppPictureInPictureCloseTarget ===
+// === Module 19869: ConjureAppPictureInPictureCloseTarget ===
 
-// Module 19856 (ConjureAppPictureInPictureCloseTarget)
+// Module 19869 (ConjureAppPictureInPictureCloseTarget)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import DoorExitIcon from "DoorExitIcon" /* 13758 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19853 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import DoorExitIcon from "DoorExitIcon" /* 13768 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19866 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1658 = _mod1658;
@@ -16,12 +16,12 @@ const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 let closure_5 = { mass: 0.4, damping: 18, stiffness: 300 };
 let closure_6 = { duration: 150 };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { target: null, fill: null };
-let size = { position: "absolute", top: 0, left: 0, width: fn(19853).CLOSE_TARGET_SIZE, height: fn(19853).CLOSE_TARGET_SIZE, borderRadius: fn(19853).CLOSE_TARGET_SIZE / 2, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
+let size = { position: "absolute", top: 0, left: 0, width: fn(19866).CLOSE_TARGET_SIZE, height: fn(19866).CLOSE_TARGET_SIZE, borderRadius: fn(19866).CLOSE_TARGET_SIZE / 2, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
 obj2.target = size;
-const rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, borderRadius: fn(19853).CLOSE_TARGET_SIZE / 2, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.STATUS_DANGER };
+const rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, borderRadius: fn(19866).CLOSE_TARGET_SIZE / 2, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.STATUS_DANGER };
 obj2.fill = rect;
 let closure_7 = createStyles.createStyles(obj2);
 let closure_8 = { code: "(function ConjureAppPictureInPictureCloseTargetTsx1(){let[withTiming,shown,FADE,x,CLOSE_TARGET_SIZE,withSpring,y,SPRING,hovered,HOVERED_SCALE]=this.__closure;return{opacity:withTiming(shown.get()?1:0,FADE),transform:[{translateX:x-CLOSE_TARGET_SIZE/2},{translateY:withSpring(y-CLOSE_TARGET_SIZE/2+(shown.get()?0:CLOSE_TARGET_SIZE),SPRING)},{scale:withSpring(hovered.get()?HOVERED_SCALE:1,SPRING)}]};})" };

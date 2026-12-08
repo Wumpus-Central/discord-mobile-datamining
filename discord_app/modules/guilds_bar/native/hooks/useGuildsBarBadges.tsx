@@ -1,17 +1,17 @@
-// === Module 18557: useGuildsBarBadges ===
+// === Module 18570: useGuildsBarBadges ===
 
-// Module 18557 (useGuildsBarBadges)
+// Module 18570 (useGuildsBarBadges)
 import native from "native" /* 1188 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5221 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18529 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18559 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5224 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18542 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18572 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10828 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10838 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5223 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let closure_3 = ["guildActivityIndicatorSource"];
 const Constants = fn(1071);
 ({ GuildFeatures: closure_12, Permissions: map1 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_15 = createStyles.createStyles({ topRightBadge: { position: "absolute", right: 9, backgroundColor: "transparent", borderColor: "transparent" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guilds_bar/native/hooks/useGuildsBarBadges.tsx");

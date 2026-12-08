@@ -1,6 +1,6 @@
-// === Module 8336: CollectiblesMarketingReleaseType ===
+// === Module 8343: CollectiblesMarketingReleaseType ===
 
-// Module 8336 (CollectiblesMarketingReleaseType)
+// Module 8343 (CollectiblesMarketingReleaseType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesMarketingReleaseType.tsx");

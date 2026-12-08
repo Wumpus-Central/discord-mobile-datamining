@@ -1,12 +1,12 @@
-// === Module 8841: useVideoControls ===
+// === Module 8849: useVideoControls ===
 
-// Module 8841 (useVideoControls)
+// Module 8849 (useVideoControls)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8839 */;
-import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8842 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8847 */;
+import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8850 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 
 const require = globalThis.__r;
 
@@ -14,7 +14,7 @@ require = fn;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
 let obj4 = module_560.create(() => ({ controls: "formatToPlainString", paused: true }));
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_8 = createStyles.createStyles({ slider: { marginBottom: 8 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/media_viewer/native/useVideoControls.tsx");

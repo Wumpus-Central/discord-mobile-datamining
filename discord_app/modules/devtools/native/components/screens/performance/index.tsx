@@ -1,13 +1,13 @@
-// === Module 17800: FRAME_BUDGET_MS ===
+// === Module 17814: FRAME_BUDGET_MS ===
 
-// Module 17800 (FRAME_BUDGET_MS)
-import startFrameMonitor from "startFrameMonitor" /* 17802 */;
-import useMountTimerDefault from "useMountTimer" /* 17803 */;
-import useFrameMonitorDefault from "useFrameMonitor" /* 17804 */;
-import useBenchmarkResultsDefault from "useBenchmarkResults" /* 17805 */;
-import BenchmarkResultsListDefault from "BenchmarkResultsList" /* 17806 */;
-import ScrollBenchmarkDefault from "ScrollBenchmark" /* 17807 */;
-import MountMeasureDefault from "MountMeasure" /* 17808 */;
+// Module 17814 (FRAME_BUDGET_MS)
+import startFrameMonitor from "startFrameMonitor" /* 17816 */;
+import useMountTimerDefault from "useMountTimer" /* 17817 */;
+import useFrameMonitorDefault from "useFrameMonitor" /* 17818 */;
+import useBenchmarkResultsDefault from "useBenchmarkResults" /* 17819 */;
+import BenchmarkResultsListDefault from "BenchmarkResultsList" /* 17820 */;
+import ScrollBenchmarkDefault from "ScrollBenchmark" /* 17821 */;
+import MountMeasureDefault from "MountMeasure" /* 17822 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

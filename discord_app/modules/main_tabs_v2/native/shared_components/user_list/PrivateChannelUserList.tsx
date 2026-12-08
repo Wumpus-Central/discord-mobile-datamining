@@ -1,16 +1,16 @@
-// === Module 13077: PrivateChannelUserList ===
+// === Module 13087: PrivateChannelUserList ===
 
-// Module 13077 (PrivateChannelUserList)
+// Module 13087 (PrivateChannelUserList)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8688 */;
-import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13079 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8696 */;
+import openGroupDMNitroCapInfoActionSheetDefault from "openGroupDMNitroCapInfoActionSheet" /* 13089 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -85,7 +85,7 @@ export default noop.memo(function PrivateChannelUserList(channelId) {
   }
   ownerId = tmp6;
   if (flag2) {
-    let tmp8 = tmp(tmp2[13])({ useNitroCapExperiment: true });
+    let tmp8 = tmp(tmp2[13])();
   } else {
     tmp8 = flag2;
   }

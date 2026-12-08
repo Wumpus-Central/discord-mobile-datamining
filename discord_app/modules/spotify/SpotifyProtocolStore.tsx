@@ -1,6 +1,6 @@
-// === Module 7723: SpotifyProtocolStore ===
+// === Module 7727: SpotifyProtocolStore ===
 
-// Module 7723 (SpotifyProtocolStore)
+// Module 7727 (SpotifyProtocolStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

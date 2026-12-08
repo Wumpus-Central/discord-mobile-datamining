@@ -1,6 +1,6 @@
-// === Module 15870: OverlaySupported ===
+// === Module 15883: OverlaySupported ===
 
-// Module 15870 (OverlaySupported)
+// Module 15883 (OverlaySupported)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

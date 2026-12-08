@@ -1,14 +1,14 @@
-// === Module 12184: tryLaunchAsFrame ===
+// === Module 12194: tryLaunchAsFrame ===
 
-// Module 12184 (tryLaunchAsFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9838 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12147 */;
-import openFrameInAppChannelDefault from "openFrameInAppChannel" /* 12185 */;
+// Module 12194 (tryLaunchAsFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9844 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12157 */;
+import openFrameInAppChannelDefault from "openFrameInAppChannel" /* 12195 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 
 require = fn;
-const MAIN_SURFACE = fn(5382).MAIN_SURFACE;
+const MAIN_SURFACE = fn(5385).MAIN_SURFACE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/utils/tryLaunchAsFrame.tsx");
 

@@ -1,11 +1,11 @@
-// === Module 20558: GuildSettingsRoleConstants ===
+// === Module 20571: GuildSettingsRoleConstants ===
 
-// Module 20558 (GuildSettingsRoleConstants)
+// Module 20571 (GuildSettingsRoleConstants)
 import util from "util" /* 1113 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20559 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5126 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20572 */;
 import Constants from "Constants" /* 1071 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20561 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20574 */;
 import "BigFlagUtils";
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import shims_mod from "shims" /* 574 */;

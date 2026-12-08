@@ -1,6 +1,6 @@
-// === Module 17905: AnimatedAssetLayout ===
+// === Module 17919: AnimatedAssetLayout ===
 
-// Module 17905 (AnimatedAssetLayout)
+// Module 17919 (AnimatedAssetLayout)
 import size from "module_2" /* 2 */;
 
 function getAnimatedAssetBox(usePlainPoster) {

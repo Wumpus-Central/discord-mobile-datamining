@@ -1,6 +1,6 @@
-// === Module 18460: useCoverColor ===
+// === Module 18474: useCoverColor ===
 
-// Module 18460 (useCoverColor)
+// Module 18474 (useCoverColor)
 import _modDef671 from "module_671" /* 671 */;
 import privDefault from "priv" /* 1458 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -160,7 +160,7 @@ function fetchCoverColor(arg0, uri) {
     return obj2.pending;
   }
 }
-const sum = fn(5193).WCAGContrastRatios.Text + 0.3;
+const sum = fn(5196).WCAGContrastRatios.Text + 0.3;
 let closure_7 = new privDefault({ max: 256 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/native/useCoverColor.tsx");

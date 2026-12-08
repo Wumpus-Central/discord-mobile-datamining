@@ -1,8 +1,8 @@
-// === Module 8917: isItemUnreadInChannel ===
+// === Module 8925: isItemUnreadInChannel ===
 
-// Module 8917 (isItemUnreadInChannel)
+// Module 8925 (isItemUnreadInChannel)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/icymi/isItemUnreadInChannel.tsx");

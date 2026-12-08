@@ -1,11 +1,11 @@
-// === Module 5814: experiment ===
+// === Module 5817: experiment ===
 
-// Module 5814 (experiment)
+// Module 5817 (experiment)
 import _mod1198 from "module_1198" /* 1198 */;
 import timestamp from "timestamp" /* 1227 */;
 import wrappers from "wrappers" /* 1228 */;
-import rules from "rules" /* 5815 */;
-import duration from "duration" /* 5816 */;
+import rules from "rules" /* 5818 */;
+import duration from "duration" /* 5819 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -311,6 +311,7 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, arg2, a
   return obj;
 };
 prototype["internalBinaryWrite"] = function internalBinaryWrite(id, tag, writeUnknownFields) {
+  let length;
   let length2;
   let length3;
   let length4;
@@ -1135,6 +1136,7 @@ prototype5["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype5["internalBinaryWrite"] = function internalBinaryWrite(id, tag, writeUnknownFields) {
+  let length;
   if (0 !== id.id) {
     tag.tag(1, _mod1198.WireType.Varint).int32(id.id);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);
@@ -1773,6 +1775,7 @@ prototype11["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype11["internalBinaryWrite"] = function internalBinaryWrite(status, tag, writeUnknownFields) {
+  let length;
   if (0 !== status.status) {
     tag.tag(1, _mod1198.WireType.Varint).int32(status.status);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);
@@ -1911,6 +1914,7 @@ prototype12["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype12["internalBinaryWrite"] = function internalBinaryWrite(status, tag, writeUnknownFields) {
+  let length;
   if (0 !== status.status) {
     tag.tag(1, _mod1198.WireType.Varint).int32(status.status);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);
@@ -2092,6 +2096,7 @@ prototype13["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype13["internalBinaryWrite"] = function internalBinaryWrite(variationBuckets, tag, writeUnknownFields) {
+  let length;
   let num = 0;
   if (0 < variationBuckets.variationBuckets.length) {
     do {
@@ -2273,6 +2278,7 @@ prototype14["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype14["internalBinaryWrite"] = function internalBinaryWrite(variationId, tag, writeUnknownFields) {
+  let length;
   if (0 !== variationId.variationId) {
     tag.tag(1, _mod1198.WireType.Varint).int32(variationId.variationId);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);

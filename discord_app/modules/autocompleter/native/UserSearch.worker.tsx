@@ -1,6 +1,6 @@
-// === Module 8959: UserSearchWorkerManager ===
+// === Module 8967: UserSearchWorkerManager ===
 
-// Module 8959 (UserSearchWorkerManager)
+// Module 8967 (UserSearchWorkerManager)
 import get_ActivityIndicator from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

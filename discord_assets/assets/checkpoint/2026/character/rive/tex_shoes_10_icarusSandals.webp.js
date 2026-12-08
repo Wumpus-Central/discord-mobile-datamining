@@ -1,6 +1,6 @@
-// === Module 12725: ? ===
+// === Module 12735: ? ===
 
-// Module 12725
+// Module 12735
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_shoes_10_icarusSandals.webp.js");

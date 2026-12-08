@@ -1,9 +1,9 @@
-// === Module 11147: StickerOptionsActionSheet ===
+// === Module 11157: StickerOptionsActionSheet ===
 
-// Module 11147 (StickerOptionsActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+// Module 11157 (StickerOptionsActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import ClipboardUtils from "ClipboardUtils" /* 7647 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,11 +21,11 @@ export default function StickerOptionsActionSheet(stickerUrl) {
   }, items);
   let obj = { children: null };
   let obj2 = { hasIcons: true, children: null };
-  const obj3 = { icon: jsx(stickerUrl(5913).LinkIcon, {}), label: null, onPress: null };
+  const obj3 = { icon: jsx(stickerUrl(5916).LinkIcon, {}), label: null, onPress: null };
   const intl = stickerUrl(1113).intl;
   obj3.label = intl.string(stickerUrl(1113).t.B1ubHx);
   obj3.onPress = callback;
-  obj2.children = jsx(stickerUrl(6800).TableRow, { icon: jsx(stickerUrl(5913).LinkIcon, {}), label: null, onPress: null });
-  obj.children = jsx(stickerUrl(6891).TableRowGroup, { hasIcons: true, children: null });
-  return jsx(stickerUrl(7651).ActionSheet, { children: null });
+  obj2.children = jsx(stickerUrl(6803).TableRow, { icon: jsx(stickerUrl(5916).LinkIcon, {}), label: null, onPress: null });
+  obj.children = jsx(stickerUrl(6894).TableRowGroup, { hasIcons: true, children: null });
+  return jsx(stickerUrl(7655).ActionSheet, { children: null });
 };

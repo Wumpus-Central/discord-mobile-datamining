@@ -1,6 +1,6 @@
-// === Module 12304: GuildRoleConnectionEligibilityStore ===
+// === Module 12314: GuildRoleConnectionEligibilityStore ===
 
-// Module 12304 (GuildRoleConnectionEligibilityStore)
+// Module 12314 (GuildRoleConnectionEligibilityStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

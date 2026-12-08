@@ -1,11 +1,11 @@
-// === Module 19123: ConjureLiveBehindTip ===
+// === Module 19136: ConjureLiveBehindTip ===
 
-// Module 19123 (ConjureLiveBehindTip)
+// Module 19136 (ConjureLiveBehindTip)
 import util from "util" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import UploadIcon from "UploadIcon" /* 10066 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 18915 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 19119 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import UploadIcon from "UploadIcon" /* 10075 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 18928 */;
+import ConjureTipHintDefault from "ConjureTipHint" /* 19132 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ function LiveBehindHint(arg0) {
   closure_0 = useConjureStartPublishDefault(projectId, publish);
   const obj = { icon: UploadIcon.UploadIcon, onDismiss, children: null };
   const intl = util.intl;
-  obj.children = intl.format(_modDef4338.fWfeZ8, {
+  obj.children = intl.format(_modDef4340.fWfeZ8, {
     onPublish() {
       return closure_0("outdated_notice");
     }
@@ -23,7 +23,7 @@ function LiveBehindHint(arg0) {
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(19111).CONJURE_LIVE_BEHIND_TIP_BASE);
+const merged = Object.assign(fn(19124).CONJURE_LIVE_BEHIND_TIP_BASE);
 obj.render = function render(arg0, context) {
   const publish = context.context.publish;
   let tmp3 = null;

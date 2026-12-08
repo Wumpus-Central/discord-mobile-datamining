@@ -1,19 +1,19 @@
-// === Module 11780: ActivitiesActionCreators ===
+// === Module 11789: ActivitiesActionCreators ===
 
-// Module 11780 (ActivitiesActionCreators)
+// Module 11789 (ActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import ActivityTypes from "ActivityTypes" /* 5570 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5570 */;
+import ActivityTypes from "ActivityTypes" /* 5573 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Constants = fn(1071);
 ({ Endpoints: hasOwnProperty, AnalyticEvents: closure_6, LoggingInviteTypes: metroImportDefault } = Constants);
-const MessageSendLocation = fn(5191).MessageSendLocation;
+const MessageSendLocation = fn(5194).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/ActivitiesActionCreators.tsx");
 

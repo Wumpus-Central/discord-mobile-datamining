@@ -1,6 +1,6 @@
-// === Module 9867: HomeIndicator ===
+// === Module 9873: HomeIndicator ===
 
-// Module 9867 (HomeIndicator)
+// Module 9873 (HomeIndicator)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

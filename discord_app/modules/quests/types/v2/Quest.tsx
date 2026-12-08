@@ -1,9 +1,9 @@
-// === Module 9636: Quest ===
+// === Module 9644: Quest ===
 
-// Module 9636 (Quest)
-import Task from "Task" /* 9637 */;
-import Reward from "Reward" /* 9641 */;
-import CTA from "CTA" /* 9642 */;
+// Module 9644 (Quest)
+import Task from "Task" /* 9645 */;
+import Reward from "Reward" /* 9649 */;
+import CTA from "CTA" /* 9650 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/types/v2/Quest.tsx");

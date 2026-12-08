@@ -1,6 +1,6 @@
-// === Module 19138: ConjureChatRestore ===
+// === Module 19151: ConjureChatRestore ===
 
-// Module 19138 (ConjureChatRestore)
+// Module 19151 (ConjureChatRestore)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/history/ConjureChatRestore.tsx");

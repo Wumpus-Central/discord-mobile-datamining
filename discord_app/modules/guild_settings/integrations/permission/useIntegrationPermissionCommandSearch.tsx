@@ -1,10 +1,10 @@
-// === Module 20542: useIntegrationPermissionCommandSearch ===
+// === Module 20555: useIntegrationPermissionCommandSearch ===
 
-// Module 20542 (useIntegrationPermissionCommandSearch)
-import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20537 */;
+// Module 20555 (useIntegrationPermissionCommandSearch)
+import IntegrationPermissionSearchUtils from "IntegrationPermissionSearchUtils" /* 20550 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20521 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 20534 */;
 
 require = fn;
 function commandTerms(id) {
@@ -35,7 +35,7 @@ export function useIntegrationPermissionCommandSearch() {
     let hasItem = null == integration_types.integration_types;
     if (!hasItem) {
       integration_types = integration_types.integration_types;
-      hasItem = integration_types.includes(stateFromStoresObject(7832).ApplicationIntegrationType.GUILD_INSTALL);
+      hasItem = integration_types.includes(stateFromStoresObject(7836).ApplicationIntegrationType.GUILD_INSTALL);
     }
     if (hasItem) {
       let tmp4 = null == integration_types.contexts;

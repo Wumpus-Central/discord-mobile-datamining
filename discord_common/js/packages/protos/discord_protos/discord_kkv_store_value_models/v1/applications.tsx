@@ -1,6 +1,6 @@
-// === Module 7839: applications ===
+// === Module 7843: applications ===
 
-// Module 7839 (applications)
+// Module 7843 (applications)
 import _mod1198 from "module_1198" /* 1198 */;
 import timestamp from "timestamp" /* 1227 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -342,6 +342,7 @@ prototype3["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype3["internalBinaryWrite"] = function internalBinaryWrite(ackedDisclosures, tag, writeUnknownFields) {
+  let length;
   let num = 0;
   if (0 < ackedDisclosures.ackedDisclosures.length) {
     do {

@@ -1,7 +1,7 @@
-// === Module 19612: InstantInviteSelfMeasurer ===
+// === Module 19625: InstantInviteSelfMeasurer ===
 
-// Module 19612 (InstantInviteSelfMeasurer)
-import InstantInvite from "InstantInvite" /* 10635 */;
+// Module 19625 (InstantInviteSelfMeasurer)
+import InstantInvite from "InstantInvite" /* 10645 */;
 import noop from "module_19" /* 19 */;
 
 const InstantInviteDefault = InstantInvite;
@@ -9,7 +9,7 @@ const InstantInviteDefault = InstantInvite;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_6 = createStyles.createStyles({ container: { position: "absolute", opacity: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_instant_invites/native/InstantInviteSelfMeasurer.tsx");

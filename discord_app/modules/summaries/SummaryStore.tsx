@@ -1,22 +1,22 @@
-// === Module 11600: SummaryStore ===
+// === Module 11609: SummaryStore ===
 
-// Module 11600 (SummaryStore)
+// Module 11609 (SummaryStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import sortByMatchScore from "sortByMatchScore" /* 8955 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11602 */;
-import Summary from "Summary" /* 11603 */;
+import sortByMatchScore from "sortByMatchScore" /* 8963 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11611 */;
+import Summary from "Summary" /* 11612 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5606 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 8954 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import ExperimentStore from "ExperimentStore" /* 5609 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 8962 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -29,18 +29,20 @@ function handleQuickSwitcherUpdate() {
     }
     return tmp;
   });
-  closure_24 = found.map((record) => record.record.id);
+  closure_26 = found.map((record) => record.record.id);
 }
-const SUMMARY_POLL_INTERVAL = fn(11601).SUMMARY_POLL_INTERVAL;
+const SUMMARY_POLL_INTERVAL = fn(11610).SUMMARY_POLL_INTERVAL;
 let obj = { FETCHING: "fetching", OK: "ok", ERROR: "error" };
 const dependencyMap2 = {};
 const dependencyMap3 = {};
-let closure_20 = {};
+let c20 = null;
+let channelId = null;
+let closure_22 = {};
 let items = [];
 let reduced = {};
 let obj2 = { status: obj.OK, lastRequest: null, lastResponse: null };
-let closure_24 = [];
-let closure_25 = [];
+let closure_26 = [];
+let closure_27 = [];
 const PersistedStore = initializeDefault.PersistedStore;
 class SummaryStore extends PersistedStore {
 }
@@ -85,7 +87,7 @@ prototype["topSummaries"] = function topSummaries() {
 prototype["summaries"] = function summaries(channelId) {
   let tmp = dependencyMap2[channelId];
   if (tmp == null) {
-    tmp = closure_25;
+    tmp = closure_27;
   }
   return tmp;
 };
@@ -121,7 +123,7 @@ prototype["selectedSummary"] = function selectedSummary(channel_id) {
 prototype["summaryFeedback"] = function summaryFeedback(arg0) {
   let tmp = null;
   if (null != arg0) {
-    tmp = closure_20[arg0.id];
+    tmp = closure_22[arg0.id];
   }
   return tmp;
 };
@@ -221,7 +223,7 @@ prototype["defaultChannelIds"] = function defaultChannelIds(numChannels) {
   items = [];
   let combined = items;
   if (withQuickSwitcher) {
-    combined = items.concat(closure_24);
+    combined = items.concat(closure_26);
   }
   let combined1 = combined;
   if (withChannelAffinities) {
@@ -248,7 +250,10 @@ prototype["defaultChannelIds"] = function defaultChannelIds(numChannels) {
   return found1.slice(0, num);
 };
 prototype["visibleSummaryIndex"] = function visibleSummaryIndex() {
-  return findIndexResult;
+  return c5;
+};
+prototype["topVisibleMessage"] = function topVisibleMessage() {
+  return c20;
 };
 SummaryStore.persistKey = "SummaryStore";
 obj2 = {
@@ -256,9 +261,21 @@ obj2 = {
     return false;
   },
   CHANNEL_SELECT(channelId) {
-    channelId = undefined;
+    channelId = channelId.channelId;
+    let channelId1;
     if (obj != null) {
-      channelId = obj.channelId;
+      channelId1 = obj.channelId;
+    }
+    let tmp4 = channelId;
+    if (channelId == null) {
+      tmp4 = null;
+    }
+    if (channelId !== tmp4) {
+      if (channelId == null) {
+        channelId = null;
+      }
+      c5 = null;
+      c20 = null;
     }
   },
   TOGGLE_TOPICS_BAR() {
@@ -278,7 +295,7 @@ obj2 = {
         }
         const items1 = [];
         HermesBuiltin.arraySpread(items, 0);
-        findIndexResult = items1.findIndex((id) => {
+        let findIndexResult = items1.findIndex((id) => {
           id = undefined;
           if (summaryFromServer != null) {
             id = summaryFromServer.id;
@@ -406,8 +423,9 @@ obj2 = {
     if (null != tmp3) {
       if (obj.channelId === channelId.channelId) {
         if (null != obj.summaryId) {
+          let findIndexResult;
           if (dependencyMap2[obj.channelId] != null) {
-            obj2.findIndex((id) => {
+            findIndexResult = obj2.findIndex((id) => {
               summaryId = undefined;
               if (summaryId != null) {
                 summaryId = summaryId.summaryId;
@@ -415,18 +433,22 @@ obj2 = {
               return id.id === summaryId;
             });
           }
+          c5 = findIndexResult;
         }
       }
     }
   },
-  UPDATE_VISIBLE_MESSAGES(arg0) {
-    closure_0 = arg0;
-    const channelId = SelectedChannelStore.getChannelId();
-    if (null != channelId) {
+  UPDATE_VISIBLE_MESSAGES(channelId) {
+    closure_0 = channelId;
+    channelId = SelectedChannelStore.getChannelId();
+    if (channelId !== channelId.channelId) {
+      return false;
+    } else if (null != channelId) {
+      const topVisibleMessage = channelId.topVisibleMessage;
       if (null != obj) {
         if (obj.channelId === channelId) {
           if (null != obj.summaryId) {
-            findIndexResult = undefined;
+            let findIndexResult;
             if (dependencyMap2[obj.channelId] != null) {
               findIndexResult = obj2.findIndex((id) => {
                 summaryId = undefined;
@@ -488,7 +510,7 @@ obj2 = {
   SET_SUMMARY_FEEDBACK(arg0) {
     ({ summary, rating } = arg0);
     if (null != rating) {
-      closure_20[summary.id] = rating;
+      closure_22[summary.id] = rating;
     } else {
       const id = summary.id;
       delete tmp2[tmp];
@@ -559,10 +581,10 @@ obj2 = {
       const tmp = closure_7(item, 2);
       const first = tmp[0];
       obj = error(12);
-      const chainResult = error(12).chain(tmp[1].map((item) => lastReceivedAt(11603).createSummaryFromServer(item, first)));
-      const sortByResult = error(12).chain(tmp[1].map((item) => lastReceivedAt(11603).createSummaryFromServer(item, first))).sortBy((startId) => error(11).extractTimestamp(startId.startId));
-      const reversed = error(12).chain(tmp[1].map((item) => lastReceivedAt(11603).createSummaryFromServer(item, first))).sortBy((startId) => error(11).extractTimestamp(startId.startId)).takeRight(75).reverse();
-      const takeRightResult = error(12).chain(tmp[1].map((item) => lastReceivedAt(11603).createSummaryFromServer(item, first))).sortBy((startId) => error(11).extractTimestamp(startId.startId)).takeRight(75);
+      const chainResult = error(12).chain(tmp[1].map((item) => lastReceivedAt(11612).createSummaryFromServer(item, first)));
+      const sortByResult = error(12).chain(tmp[1].map((item) => lastReceivedAt(11612).createSummaryFromServer(item, first))).sortBy((startId) => error(11).extractTimestamp(startId.startId));
+      const reversed = error(12).chain(tmp[1].map((item) => lastReceivedAt(11612).createSummaryFromServer(item, first))).sortBy((startId) => error(11).extractTimestamp(startId.startId)).takeRight(75).reverse();
+      const takeRightResult = error(12).chain(tmp[1].map((item) => lastReceivedAt(11612).createSummaryFromServer(item, first))).sortBy((startId) => error(11).extractTimestamp(startId.startId)).takeRight(75);
       acc[first] = reversed.filter((item) => Object.keys(item).length > 0).value();
       return acc;
     }, {});
@@ -629,7 +651,7 @@ obj2 = {
     closure_19 = {};
   },
   DELETE_SUMMARY(summary) {
-    const channelId = summary.summary.channelId;
+    channelId = summary.summary.channelId;
     items = dependencyMap2[channelId];
     if (items == null) {
       items = [];

@@ -1,33 +1,33 @@
-// === Module 20814: QuestMobileEmbedVisibilityManager ===
+// === Module 20827: QuestMobileEmbedVisibilityManager ===
 
-// Module 20814 (QuestMobileEmbedVisibilityManager)
+// Module 20827 (QuestMobileEmbedVisibilityManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import privDefault from "priv" /* 1458 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import useAlertStore2 from "useAlertStore" /* 5630 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import AdCreativeType from "AdCreativeType" /* 6059 */;
-import getQuestLogger from "getQuestLogger" /* 9634 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 14499 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import useAlertStore2 from "useAlertStore" /* 5633 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import AdCreativeType from "AdCreativeType" /* 6062 */;
+import getQuestLogger from "getQuestLogger" /* 9642 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9684 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 14508 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ActionSheetStore from "ActionSheetStore" /* 5618 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import VoicePanelStore from "VoicePanelStore" /* 7941 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import AlertStore from "AlertStore" /* 11830 */;
+import ActionSheetStore from "ActionSheetStore" /* 5621 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import VoicePanelStore from "VoicePanelStore" /* 7945 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import AlertStore from "AlertStore" /* 11839 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import QuestStore from "QuestStore" /* 9626 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import QuestStore from "QuestStore" /* 9634 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 
 require = fn;
-const ChannelDetailsStore = fn(9033);
+const ChannelDetailsStore = fn(9041);
 ({ useChannelDetailsStore: metroImportDefault, getIsChannelDetailsSearchActive: closure_8 } = ChannelDetailsStore);
-const isTextChannel = fn(5039).isTextChannel;
-let closure_16 = fn(9664).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
+const isTextChannel = fn(5042).isTextChannel;
+let closure_16 = fn(14507).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
 const MessageStates = fn(1071).MessageStates;
 function log() {
   if (questLogger == null) {
@@ -82,7 +82,7 @@ class QuestMobileEmbedVisibilityManager extends tmp3 {
       set = new Set();
       codedLinks = codedLinks.codedLinks;
       const item = codedLinks.forEach((type, questContentPosition) => {
-        if (type.type === applyArgumentsResult(5809).CodedLinkType.QUESTS_EMBED) {
+        if (type.type === applyArgumentsResult(5812).CodedLinkType.QUESTS_EMBED) {
           const code = type.code;
           if (!set.has(code)) {
             const obj3 = { questId: code, questContentPosition, messageId: null, channelId: null };
@@ -206,8 +206,8 @@ class QuestMobileEmbedVisibilityManager extends tmp3 {
       return { channelId: tmp[0], messageId: tmp[1], questId: tmp[2] };
     };
     applyArgumentsResult.isOnChannelNavigationRoute = function isOnChannelNavigationRoute() {
-      let isChannelFocusedResult = applyArgumentsResult(10837).isChannelFocused();
-      applyArgumentsResult(5362);
+      let isChannelFocusedResult = applyArgumentsResult(10847).isChannelFocused();
+      applyArgumentsResult(5365);
       if (isChannelFocusedResult) {
         isChannelFocusedResult = "channel" === tmp3;
       }

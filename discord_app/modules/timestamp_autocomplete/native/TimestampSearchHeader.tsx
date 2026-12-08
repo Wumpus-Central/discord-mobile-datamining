@@ -1,12 +1,12 @@
-// === Module 13283: TimestampSearchHeader ===
+// === Module 13293: TimestampSearchHeader ===
 
-// Module 13283 (TimestampSearchHeader)
+// Module 13293 (TimestampSearchHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
-import ClockIcon from "ClockIcon" /* 5926 */;
-import Form from "Form" /* 8183 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5749 */;
+import ClockIcon from "ClockIcon" /* 5929 */;
+import Form from "Form" /* 8190 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let c6 = "body-sm/semibold";
 let c7 = "body-sm/medium";
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { container: { backgroundColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BACKGROUND }, headerRow: { flexDirection: "row", alignItems: "center", paddingHorizontal: 16, paddingVertical: 12 }, icon: { marginRight: 12 }, description: { paddingHorizontal: 16, paddingBottom: 12 }, divider: null };
 const obj3 = { backgroundColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BACKGROUND };
 obj.divider = { marginLeft: 0, backgroundColor: nativeDefault.colors.MOBILE_COMMAND_BAR_DIVIDER };

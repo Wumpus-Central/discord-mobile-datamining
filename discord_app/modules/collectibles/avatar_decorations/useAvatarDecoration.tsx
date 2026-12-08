@@ -1,8 +1,8 @@
-// === Module 9864: useAvatarDecoration ===
+// === Module 9870: useAvatarDecoration ===
 
-// Module 9864 (useAvatarDecoration)
+// Module 9870 (useAvatarDecoration)
 import _slicedToArray from "module_32" /* 32 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
 
 const require = globalThis.__r;
 

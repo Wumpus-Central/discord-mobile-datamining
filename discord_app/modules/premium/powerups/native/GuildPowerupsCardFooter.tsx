@@ -1,18 +1,18 @@
-// === Module 13438: GuildPowerupsCardFooter ===
+// === Module 13448: GuildPowerupsCardFooter ===
 
-// Module 13438 (GuildPowerupsCardFooter)
+// Module 13448 (GuildPowerupsCardFooter)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2906 from "module_2906" /* 2906 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6917 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7626 */;
-import BoostGemIcon from "BoostGemIcon" /* 10070 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13413 */;
-import entitlementExpirationDateToStringDefault from "entitlementExpirationDateToString" /* 13439 */;
+import _modDef2908 from "module_2908" /* 2908 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6920 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7629 */;
+import BoostGemIcon from "BoostGemIcon" /* 10079 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13423 */;
+import entitlementExpirationDateToStringDefault from "entitlementExpirationDateToString" /* 13449 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 class GuildPowerupCardFooterActive {

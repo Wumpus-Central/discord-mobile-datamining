@@ -1,6 +1,6 @@
-// === Module 10310: ? ===
+// === Module 10320: ? ===
 
-// Module 10310
+// Module 10320
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/early_access-2x.png.js");

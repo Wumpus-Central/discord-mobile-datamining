@@ -1,9 +1,9 @@
-// === Module 8520: RedundantLinkUtils ===
+// === Module 8527: RedundantLinkUtils ===
 
-// Module 8520 (RedundantLinkUtils)
-import findCodedLinks from "findCodedLinks" /* 5805 */;
-import EmbedUtils from "EmbedUtils" /* 6499 */;
-import EmbedConstants from "EmbedConstants" /* 6500 */;
+// Module 8527 (RedundantLinkUtils)
+import findCodedLinks from "findCodedLinks" /* 5808 */;
+import EmbedUtils from "EmbedUtils" /* 6502 */;
+import EmbedConstants from "EmbedConstants" /* 6503 */;
 import size from "module_2" /* 2 */;
 
 const SIMPLE_EMBED_TYPES = EmbedConstants.SIMPLE_EMBED_TYPES;
@@ -48,14 +48,24 @@ export function isRedundantLink(target, arg1) {
   ({ onlyLinkContent, stripGameServerShareLinks } = arg1);
   let tmp = !onlyLinkContent;
   if (onlyLinkContent) {
-    tmp = null == findCodedLinks.parseQuestsEmbedCode(target);
+    let getLinkedGameOrgInvitesEnabled = findCodedLinks;
+    tmp = null == getLinkedGameOrgInvitesEnabled.parseQuestsEmbedCode(target);
   }
-  let tmp5 = !tmp;
-  if (tmp) {
-    if (stripGameServerShareLinks) {
-      stripGameServerShareLinks = null != findCodedLinks.parseGameServerShareCode(target);
+  if (!tmp) {
+    return !tmp;
+  } else {
+    if (!onlyLinkContent) {
+      if (stripGameServerShareLinks) {
+        stripGameServerShareLinks = null != findCodedLinks.parseGameServerShareCode(target);
+      }
+    } else {
+      getLinkedGameOrgInvitesEnabled = require;
+      onlyLinkContent = dependencyMap;
+      findCodedLinks;
     }
-    tmp5 = stripGameServerShareLinks;
+    const linkedGameOrgInvitesEnabled = getLinkedGameOrgInvitesEnabled(8528);
+    getLinkedGameOrgInvitesEnabled = linkedGameOrgInvitesEnabled.getLinkedGameOrgInvitesEnabled;
+    onlyLinkContent = "redundant_link";
+    stripGameServerShareLinks = getLinkedGameOrgInvitesEnabled("redundant_link");
   }
-  return tmp5;
 }

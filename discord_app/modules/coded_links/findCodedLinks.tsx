@@ -1,21 +1,21 @@
-// === Module 5805: findCodedLinks ===
+// === Module 5808: findCodedLinks ===
 
-// Module 5805 (findCodedLinks)
+// Module 5808 (findCodedLinks)
 import BuildOverrideUtils from "BuildOverrideUtils" /* 1378 */;
 import Url from "Url" /* 1384 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5807 */;
-import CodedLink from "CodedLink" /* 5809 */;
-import findCodedLinkUrlsDefault from "findCodedLinkUrls" /* 5810 */;
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5811 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5817 */;
-import Authorize from "Authorize" /* 5822 */;
-import keysSorter from "keysSorter" /* 5825 */;
-import storefrontMessageEmbedCodedLink from "storefrontMessageEmbedCodedLink" /* 5828 */;
-import storefrontCodedLink2 from "storefrontCodedLink" /* 5829 */;
-import conjureProjectLink from "conjureProjectLink" /* 5830 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5831 */;
-import InviteStore from "InviteStore" /* 5806 */;
-import RegexUtils_mod from "RegexUtils" /* 5754 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5810 */;
+import CodedLink from "CodedLink" /* 5812 */;
+import findCodedLinkUrlsDefault from "findCodedLinkUrls" /* 5813 */;
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5814 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5820 */;
+import Authorize from "Authorize" /* 5825 */;
+import keysSorter from "keysSorter" /* 5828 */;
+import storefrontMessageEmbedCodedLink from "storefrontMessageEmbedCodedLink" /* 5831 */;
+import storefrontCodedLink2 from "storefrontCodedLink" /* 5832 */;
+import conjureProjectLink from "conjureProjectLink" /* 5833 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5834 */;
+import InviteStore from "InviteStore" /* 5809 */;
+import RegexUtils_mod from "RegexUtils" /* 5757 */;
 
 require = fn;
 function getPathsFromURL(target) {
@@ -1136,6 +1136,21 @@ export function parseGameServerShareCode(target) {
   let match;
   if (str != null) {
     match = str.match(re16);
+  }
+  let tmp3;
+  if (match != null) {
+    tmp3 = match[1];
+  }
+  if (tmp3 == null) {
+    tmp3 = null;
+  }
+  return tmp3;
+}
+export function parseGameOrganizationInviteCode(target) {
+  const str = getPathsFromURL(target).primaryHostRemainingPath;
+  let match;
+  if (str != null) {
+    match = str.match(re17);
   }
   let tmp3;
   if (match != null) {

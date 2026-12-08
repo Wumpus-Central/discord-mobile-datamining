@@ -1,22 +1,22 @@
-// === Module 17953: FeaturedCategorySubblock ===
+// === Module 17967: FeaturedCategorySubblock ===
 
-// Module 17953 (FeaturedCategorySubblock)
+// Module 17967 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 17948 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8288 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 17962 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8282 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8289 */;
 
-const FastImageDefault = tmp12(5904);
+const FastImageDefault = tmp12(5907);
 require = fn;
 let closure_4 = fn(1073).CollectiblesMobileShopScreen;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_9 = createStyles.createStyles({ container: { position: "relative" }, bannerImage: { width: "100%", aspectRatio: 2.237580993520518, resizeMode: "contain" }, limitedTimeBadge: { position: "absolute", bottom: "68%", left: "3%", zIndex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/native/FeaturedCategorySubblock.tsx");
@@ -26,11 +26,11 @@ export default function _default(subblock) {
   const tmp = closure_9();
   importDefault = subblock(1505).useNavigation();
   let obj = subblock(1505);
-  dependencyMap = subblock(8674).useCollectiblesAnalyticsContext();
+  dependencyMap = subblock(8682).useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
-  let obj2 = subblock(8674);
-  closure_3 = subblock(9493).useIsInImprovedMobileShopLoading();
-  const obj3 = subblock(9493);
+  let obj2 = subblock(8682);
+  closure_3 = subblock(9501).useIsInImprovedMobileShopLoading();
+  const obj3 = subblock(9501);
   items = [closure_3];
   const stateFromStores = subblock(504).useStateFromStores(items, () => CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId));
   let obj4 = subblock(504);
@@ -47,8 +47,8 @@ export default function _default(subblock) {
     const _Date = Date;
     date = new Date(unpublishedAt);
   }
-  let obj6 = { onChange: subblock(17944).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
-  let obj5 = subblock(17944);
+  let obj6 = { onChange: subblock(17958).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
+  let obj5 = subblock(17958);
   const obj7 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, activeOpacity: 0.8, androidRippleConfig: null, hitSlop: 8, onPress: null, style: null, children: null };
   const intl = tmp2(1113).intl;
   obj7.accessibilityLabel = intl.formatToPlainString(subblock(1113).t.FNtLb3, { category: subblock.name });
@@ -118,13 +118,13 @@ export default function _default(subblock) {
   }
   const items1 = [tmp11Result, ];
   const obj9 = { radius: nativeDefault.radii.lg };
-  let result = subblock(8294).shouldShowLimitedTimeBadge(date);
+  let result = subblock(8301).shouldShowLimitedTimeBadge(date);
   if (result) {
     const obj12 = { style: tmp.limitedTimeBadge };
-    result = closure_7(tmp2(8687).LimitedTimeBadge, obj12);
+    result = closure_7(tmp2(8695).LimitedTimeBadge, obj12);
   }
   items1[1] = result;
   obj7.children = items1;
-  obj6.children = closure_8(subblock(6809).PressableOpacity, obj7);
+  obj6.children = closure_8(subblock(6812).PressableOpacity, obj7);
   return closure_7(tmp13, obj6);
 };

@@ -1,13 +1,13 @@
-// === Module 18876: StandaloneMembersView ===
+// === Module 18889: StandaloneMembersView ===
 
-// Module 18876 (StandaloneMembersView)
+// Module 18889 (StandaloneMembersView)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
-import GuildSettingsModalMemberEdit from "GuildSettingsModalMemberEdit" /* 12401 */;
-import KickConfirmDefault from "KickConfirm" /* 12415 */;
-import BanConfirmDefault from "BanConfirm" /* 12422 */;
-import GuildSettingsModalMembersWithTabsDefault from "GuildSettingsModalMembersWithTabs" /* 18877 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10555 */;
+import GuildSettingsModalMemberEdit from "GuildSettingsModalMemberEdit" /* 12411 */;
+import KickConfirmDefault from "KickConfirm" /* 12425 */;
+import BanConfirmDefault from "BanConfirm" /* 12432 */;
+import GuildSettingsModalMembersWithTabsDefault from "GuildSettingsModalMembersWithTabs" /* 18890 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ const View = get_ActivityIndicator.View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 const constants = { MAIN: "MAIN", MEMBER_EDIT: "MEMBER_EDIT", MEMBER_KICK: "MEMBER_KICK", MEMBER_BAN: "MEMBER_BAN" };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { navigatorContainer: { overflow: "hidden" }, navigatorBackground: null, sceneBackground: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

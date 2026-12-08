@@ -1,9 +1,9 @@
-// === Module 10362: ? ===
+// === Module 10372: ? ===
 
-// Module 10362
+// Module 10372
 import initialize from "initialize" /* 504 */;
-import useMaybeFetchCollectiblesCategoriesShared from "useMaybeFetchCollectiblesCategoriesShared" /* 10363 */;
-import DevSettingsStore from "DevSettingsStore" /* 5711 */;
+import useMaybeFetchCollectiblesCategoriesShared from "useMaybeFetchCollectiblesCategoriesShared" /* 10373 */;
+import DevSettingsStore from "DevSettingsStore" /* 5714 */;
 
 require = fn;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 12150: getPlatform ===
+// === Module 12160: getPlatform ===
 
-// Module 12150 (getPlatform)
+// Module 12160 (getPlatform)
 import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2151 */;
 import size from "module_2" /* 2 */;
 

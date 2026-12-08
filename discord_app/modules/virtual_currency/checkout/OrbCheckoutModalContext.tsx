@@ -1,18 +1,18 @@
-// === Module 14752: OrbCheckoutModalContext ===
+// === Module 14761: OrbCheckoutModalContext ===
 
-// Module 14752 (OrbCheckoutModalContext)
+// Module 14761 (OrbCheckoutModalContext)
 import jsxProd from "jsxProd" /* 21 */;
-import OrderConstraintUtils from "OrderConstraintUtils" /* 5980 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7702 */;
-import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14753 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 5983 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7706 */;
+import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14762 */;
 import noop from "module_19" /* 19 */;
-import OrderRecord from "OrderRecord" /* 5973 */;
+import OrderRecord from "OrderRecord" /* 5976 */;
 import v1 from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 
 ({ useContext: c2, useMemo: c3 } = noop);
 const jsx = jsxProd.jsx;
-let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "String", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: false, blockingConstraintReasonCode: null, orbProductContext: "extend", orbChargeAmount: null, isOrdersCheckout: null, onRedeemVirtualCurrency: "2026-11-mobile-orb-redemption-thru-orders" };
+let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "String", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: false, blockingConstraintReasonCode: null, orbProductContext: "extend", orbChargeAmount: null, isOrdersCheckout: null, onRedeemVirtualCurrency: 1 };
 obj.loadId = v1.v4();
 obj.analyticsLocations = [];
 obj.onRedeemVirtualCurrency = function onRedeemVirtualCurrency() {

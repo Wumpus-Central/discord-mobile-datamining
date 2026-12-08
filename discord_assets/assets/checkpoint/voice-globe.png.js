@@ -1,6 +1,6 @@
-// === Module 12764: ? ===
+// === Module 12774: ? ===
 
-// Module 12764
+// Module 12774
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/voice-globe.png.js");

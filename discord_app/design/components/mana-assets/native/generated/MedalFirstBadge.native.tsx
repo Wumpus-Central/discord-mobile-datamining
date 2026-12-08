@@ -1,19 +1,19 @@
-// === Module 10590: MedalFirstBadge ===
+// === Module 10600: MedalFirstBadge ===
 
-// Module 10590 (MedalFirstBadge)
-import assetHelpers from "assetHelpers" /* 6900 */;
-import _modDef10591 from "module_10591" /* 10591 */;
-import _modDef10592 from "module_10592" /* 10592 */;
-import _modDef10593 from "module_10593" /* 10593 */;
+// Module 10600 (MedalFirstBadge)
+import assetHelpers from "assetHelpers" /* 6903 */;
+import _modDef10601 from "module_10601" /* 10601 */;
+import _modDef10602 from "module_10602" /* 10602 */;
+import _modDef10603 from "module_10603" /* 10603 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10591 }, 3: null };
-let obj2 = { uri: _modDef10591 };
-obj[2] = { uri: _modDef10592 };
-const obj3 = { uri: _modDef10592 };
-obj[3] = { uri: _modDef10593 };
+let obj = { 1: null, 2: { uri: _modDef10601 }, 3: null };
+let obj2 = { uri: _modDef10601 };
+obj[2] = { uri: _modDef10602 };
+const obj3 = { uri: _modDef10602 };
+obj[3] = { uri: _modDef10603 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MedalFirstBadge.native.tsx");
 

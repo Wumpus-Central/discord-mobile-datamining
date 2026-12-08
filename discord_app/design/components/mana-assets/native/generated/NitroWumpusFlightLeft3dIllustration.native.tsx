@@ -1,19 +1,19 @@
-// === Module 14021: NitroWumpusFlightLeft3dIllustration ===
+// === Module 14029: NitroWumpusFlightLeft3dIllustration ===
 
-// Module 14021 (NitroWumpusFlightLeft3dIllustration)
-import assetHelpers from "assetHelpers" /* 6900 */;
-import _modDef14022 from "module_14022" /* 14022 */;
-import _modDef14023 from "module_14023" /* 14023 */;
-import _modDef14024 from "module_14024" /* 14024 */;
+// Module 14029 (NitroWumpusFlightLeft3dIllustration)
+import assetHelpers from "assetHelpers" /* 6903 */;
+import _modDef14030 from "module_14030" /* 14030 */;
+import _modDef14031 from "module_14031" /* 14031 */;
+import _modDef14032 from "module_14032" /* 14032 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef14022 }, 3: null };
-let obj2 = { uri: _modDef14022 };
-obj[2] = { uri: _modDef14023 };
-const obj3 = { uri: _modDef14023 };
-obj[3] = { uri: _modDef14024 };
+let obj = { 1: null, 2: { uri: _modDef14030 }, 3: null };
+let obj2 = { uri: _modDef14030 };
+obj[2] = { uri: _modDef14031 };
+const obj3 = { uri: _modDef14031 };
+obj[3] = { uri: _modDef14032 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroWumpusFlightLeft3dIllustration.native.tsx");
 

@@ -1,10 +1,10 @@
-// === Module 18516: GuildsBarDnDStore ===
+// === Module 18529: GuildsBarDnDStore ===
 
-// Module 18516 (GuildsBarDnDStore)
+// Module 18529 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import _mod5101 from "module_5101" /* 5101 */;
-import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import _mod5104 from "module_5104" /* 5104 */;
+import SortedGuildStore from "SortedGuildStore" /* 6046 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileFinishedImporting", dropSpecs: "AnalyticEvents", dragRegion: require("module_1658").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "scream_cat", scrollPosition: "weary_cat", windowSize: "crying_cat_face", setStateShallow: "crying_cat", dropStart: "handshake", dropComplete: "shaking_hands" };
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1658").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 12, scrollPosition: 12, windowSize: null, setStateShallow: null, dropStart: 0, dropComplete: "No Output Devices" };
   let obj2 = require("module_1658");
   obj.gestureState = require("module_1658").makeMutable(obj);
   let obj3 = require("module_1658");
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
+      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "fileBytes" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -109,7 +109,7 @@ export function useItemDragState(guildId, flag) {
     ({ dragSpecs, overSpecs, dropSpecs, dragDropInProgress } = arg0);
     if (null == dragSpecs) {
       if (null == dropSpecs) {
-        const obj2 = { isDragTarget: false, dragState: "fileFinishedImporting", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
+        const obj2 = { isDragTarget: false, dragState: "fileBytes", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
         return obj2;
       }
     }
@@ -198,7 +198,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5101.shallow);
+  }, _mod5104.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

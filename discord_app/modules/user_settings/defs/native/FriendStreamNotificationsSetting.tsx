@@ -1,11 +1,11 @@
-// === Module 17561: FriendStreamNotificationsSetting ===
+// === Module 17575: FriendStreamNotificationsSetting ===
 
-// Module 17561 (FriendStreamNotificationsSetting)
+// Module 17575 (FriendStreamNotificationsSetting)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import GoLiveNotificationUtils from "GoLiveNotificationUtils" /* 17562 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import GoLiveNotificationUtils from "GoLiveNotificationUtils" /* 17576 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

@@ -1,6 +1,6 @@
-// === Module 5100: GuildDisableCommunicationConstants ===
+// === Module 5103: GuildDisableCommunicationConstants ===
 
-// Module 5100 (GuildDisableCommunicationConstants)
+// Module 5103 (GuildDisableCommunicationConstants)
 import util from "util" /* 1113 */;
 import HelpdeskUtils from "HelpdeskUtils" /* 2194 */;
 

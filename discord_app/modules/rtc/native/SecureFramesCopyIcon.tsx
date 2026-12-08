@@ -1,8 +1,8 @@
-// === Module 9289: SecureFramesCopyIcon ===
+// === Module 9297: SecureFramesCopyIcon ===
 
-// Module 9289 (SecureFramesCopyIcon)
-import ToastUtils from "ToastUtils" /* 5898 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+// Module 9297 (SecureFramesCopyIcon)
+import ToastUtils from "ToastUtils" /* 5901 */;
+import ClipboardUtils from "ClipboardUtils" /* 7647 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

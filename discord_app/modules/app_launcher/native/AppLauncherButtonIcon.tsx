@@ -1,9 +1,9 @@
-// === Module 13122: AppLauncherButtonIcon ===
+// === Module 13132: AppLauncherButtonIcon ===
 
-// Module 13122 (AppLauncherButtonIcon)
+// Module 13132 (AppLauncherButtonIcon)
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import AppsIcon from "AppsIcon" /* 6774 */;
-import PlusLargeIcon from "PlusLargeIcon" /* 10001 */;
+import AppsIcon from "AppsIcon" /* 6777 */;
+import PlusLargeIcon from "PlusLargeIcon" /* 10007 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

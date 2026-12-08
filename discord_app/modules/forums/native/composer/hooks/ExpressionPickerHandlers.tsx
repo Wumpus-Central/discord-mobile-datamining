@@ -1,6 +1,6 @@
-// === Module 10993: ExpressionPickerHandlers ===
+// === Module 11003: ExpressionPickerHandlers ===
 
-// Module 10993 (ExpressionPickerHandlers)
+// Module 11003 (ExpressionPickerHandlers)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);
@@ -29,7 +29,7 @@ export function usePressEmojiHandler(selection) {
     if (null == id.id) {
       if (null != id.surrogates) {
         handleTextChange(substr + id.surrogates + substr1);
-        length = substr + id.surrogates.length;
+        let length = substr + id.surrogates.length;
       }
       const obj = { start: length, end: length };
       setSelection(obj);
@@ -66,7 +66,7 @@ export function usePressGIFHandler(selection) {
     const substr1 = draftContent.substring(start);
     if (substr.endsWith(" ")) {
       handleTextChange(substr + url + substr1);
-      length = substr + url.length;
+      let length = substr + url.length;
     } else {
       const _HermesInternal = HermesInternal;
       handleTextChange(substr + " " + url + substr1);

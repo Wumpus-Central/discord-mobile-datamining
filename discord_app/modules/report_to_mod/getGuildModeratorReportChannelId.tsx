@@ -1,6 +1,6 @@
-// === Module 9728: getGuildModeratorReportChannelId ===
+// === Module 9735: getGuildModeratorReportChannelId ===
 
-// Module 9728 (getGuildModeratorReportChannelId)
+// Module 9735 (getGuildModeratorReportChannelId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/report_to_mod/getGuildModeratorReportChannelId.tsx");

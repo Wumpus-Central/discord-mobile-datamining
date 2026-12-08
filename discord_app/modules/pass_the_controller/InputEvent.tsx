@@ -1,6 +1,6 @@
-// === Module 15451: InputEvent ===
+// === Module 15464: InputEvent ===
 
-// Module 15451 (InputEvent)
+// Module 15464 (InputEvent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pass_the_controller/InputEvent.tsx");

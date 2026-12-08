@@ -1,19 +1,19 @@
-// === Module 13140: useVoiceMessageTooltip ===
+// === Module 13150: useVoiceMessageTooltip ===
 
-// Module 13140 (useVoiceMessageTooltip)
+// Module 13150 (useVoiceMessageTooltip)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const VoiceMessagesUIStore = fn(12871);
+const VoiceMessagesUIStore = fn(12881);
 ({ hideVoiceMessagesTooltip: closure_4, showVoiceMessagesTooltip: hasOwnProperty, useVoiceMessagesUIStore: closure_6 } = VoiceMessagesUIStore);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_messages/native/useVoiceMessageTooltip.tsx");
 
 export default function useVoiceMessageTooltip() {
   const ref = noop.useRef(null);
-  targetBottomInset = targetBottomInset(13141)().targetBottomInset;
-  let tmp3 = targetBottomInset(5848)(targetBottomInset);
+  targetBottomInset = targetBottomInset(13151)().targetBottomInset;
+  let tmp3 = targetBottomInset(5851)(targetBottomInset);
   if (tmp3 == null) {
     tmp3 = targetBottomInset;
   }
@@ -46,6 +46,6 @@ export default function useVoiceMessageTooltip() {
       };
     }
   }, items2);
-  const tooltip = targetBottomInset(8680).useTooltip(ref, memo);
+  const tooltip = targetBottomInset(8688).useTooltip(ref, memo);
   return { tooltipTargetRef: ref, showVoiceMessagesTooltip };
 };

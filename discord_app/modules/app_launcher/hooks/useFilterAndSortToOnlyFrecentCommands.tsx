@@ -1,8 +1,8 @@
-// === Module 13039: useFilterAndSortToOnlyFrecentCommands ===
+// === Module 13049: useFilterAndSortToOnlyFrecentCommands ===
 
-// Module 13039 (useFilterAndSortToOnlyFrecentCommands)
+// Module 13049 (useFilterAndSortToOnlyFrecentCommands)
 import noop from "module_19" /* 19 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9898 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9904 */;
 
 const require = fn;
 const size = fn(2);
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting("modules/app_launcher/hooks/useFilterA
 
 export default function useFilterAndSortToOnlyFrecentCommands(commands) {
   commands = commands.commands;
-  length = commands.limit;
+  let length = commands.limit;
   if (length === undefined) {
     length = commands.length;
   }

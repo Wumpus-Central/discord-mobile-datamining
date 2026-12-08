@@ -1,10 +1,10 @@
-// === Module 9401: findTextStart ===
+// === Module 9409: findTextStart ===
 
-// Module 9401 (findTextStart)
-import _mod9403 from "module_9403" /* 9403 */;
-import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9427 */;
-import HTMLParserLinkUtils from "HTMLParserLinkUtils" /* 9428 */;
-import HTMLParserConstants from "HTMLParserConstants" /* 9402 */;
+// Module 9409 (findTextStart)
+import _mod9411 from "module_9411" /* 9411 */;
+import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9435 */;
+import HTMLParserLinkUtils from "HTMLParserLinkUtils" /* 9436 */;
+import HTMLParserConstants from "HTMLParserConstants" /* 9410 */;
 import size from "module_2" /* 2 */;
 
 function findTextStart(arr) {
@@ -132,7 +132,7 @@ function trimTrailingLineIndentation(runs) {
   if (runs.length > 0) {
     while (true) {
       let tmp = runs[runs.length - 1];
-      length = tmp.text.length;
+      let length = tmp.text.length;
       let tmp2 = length;
       if (length > 0) {
         let text2 = tmp.text;
@@ -332,7 +332,7 @@ function parseMarkupRuns(markup, keepInvalidAnchors) {
   obj.links = [];
   obj.lists = [];
   obj.held = [];
-  const Parser = obj(9403).Parser;
+  const Parser = obj(9411).Parser;
   const fn = () => HermesBuiltin.applyArguments(new.target, new.target);
   class fn extends Parser {
     onclosetag(arg0, arg1) {
@@ -511,7 +511,7 @@ function parseMarkupRuns(markup, keepInvalidAnchors) {
                                       const str = markup.slice(startIndex, startIndex + arg0.length + 2);
                                     }
                     };
-                    const parser = new _mod9403.Parser(obj, { decodeEntities: true, recognizeSelfClosing: true });
+                    const parser = new _mod9411.Parser(obj, { decodeEntities: true, recognizeSelfClosing: true });
                     parser.end(markup);
                     let map1 = map;
                   } else {
@@ -613,7 +613,7 @@ function parseMarkupRuns(markup, keepInvalidAnchors) {
           appendText(obj, substr);
         }
     };
-    let parser = new obj(9403).Parser(obj3, { decodeEntities: true });
+    let parser = new obj(9411).Parser(obj3, { decodeEntities: true });
     parser.end(str.replace(/</g, "&lt;"));
   }
   const runs = obj.runs;

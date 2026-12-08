@@ -1,6 +1,6 @@
-// === Module 5422: TypedEventEmitter ===
+// === Module 5425: TypedEventEmitter ===
 
-// Module 5422 (TypedEventEmitter)
+// Module 5425 (TypedEventEmitter)
 import _mod568 from "module_568" /* 568 */;
 import size from "module_2" /* 2 */;
 

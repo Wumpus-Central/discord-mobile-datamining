@@ -1,19 +1,19 @@
-// === Module 16922: QuestHomeSetting ===
+// === Module 16935: QuestHomeSetting ===
 
-// Module 16922 (QuestHomeSetting)
+// Module 16935 (QuestHomeSetting)
 import nativeDefault from "native" /* 575 */;
-import _mod5101 from "module_5101" /* 5101 */;
-import useQuestHomeHeaderDefault from "useQuestHomeHeader" /* 16923 */;
-import QuestHomeDefault from "QuestHome" /* 16949 */;
+import _mod5104 from "module_5104" /* 5104 */;
+import useQuestHomeHeaderDefault from "useQuestHomeHeader" /* 16936 */;
+import QuestHomeDefault from "QuestHome" /* 16962 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9657 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9665 */;
 
 require = fn;
-const QuestConstants = fn(6052);
+const QuestConstants = fn(6055);
 ({ QuestHomeSortMethods: closure_6, getQuestHomeFilterOptionItem: metroImportDefault } = QuestConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST } };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_10 = [];
@@ -80,7 +80,7 @@ export default function QuestHomeSetting() {
       }
       closure_1_1(found);
     }
-  }, { equalityFn: _mod5101.shallow, fireImmediately: true }), []);
+  }, { equalityFn: _mod5104.shallow, fireImmediately: true }), []);
   let navigation;
   const tmp5 = _slicedToArray(noop.useState(() => {
     const str = QuestHomeNavigationStore.getField("filter");

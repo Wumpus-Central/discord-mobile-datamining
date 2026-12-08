@@ -1,8 +1,8 @@
-// === Module 19623: ChannelPermissionOverwriteEditUtils ===
+// === Module 19636: ChannelPermissionOverwriteEditUtils ===
 
-// Module 19623 (ChannelPermissionOverwriteEditUtils)
+// Module 19636 (ChannelPermissionOverwriteEditUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtils from "PermissionUtils" /* 5123 */;
+import PermissionUtils from "PermissionUtils" /* 5126 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel_permissions/ChannelPermissionOverwriteEditUtils.tsx");

@@ -1,9 +1,9 @@
-// === Module 9349: RobloxNeutralIcon ===
+// === Module 9357: RobloxNeutralIcon ===
 
-// Module 9349 (RobloxNeutralIcon)
+// Module 9357 (RobloxNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod9350 from "module_9350" /* 9350 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod9358 from "module_9358" /* 9358 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function RobloxNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9350, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9358, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

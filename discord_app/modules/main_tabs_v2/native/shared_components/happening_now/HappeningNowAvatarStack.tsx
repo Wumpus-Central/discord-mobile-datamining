@@ -1,12 +1,12 @@
-// === Module 18237: HappeningNowAvatarStack ===
+// === Module 18251: HappeningNowAvatarStack ===
 
-// Module 18237 (HappeningNowAvatarStack)
+// Module 18251 (HappeningNowAvatarStack)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import ClipView from "ClipView" /* 8766 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import ClipView from "ClipView" /* 8774 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
@@ -16,11 +16,11 @@ const ClipViewDefault = ClipView;
 
 require = fn;
 const View = fn(17).View;
-const CHANNEL_SPRING_CONFIG = fn(15433).CHANNEL_SPRING_CONFIG;
+const CHANNEL_SPRING_CONFIG = fn(15446).CHANNEL_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = { damping: 17, stiffness: 320, mass: 0.5 };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_11 = createStyles.createStyles((arg0, marginLeft) => {
   const obj = { avatarStack: { flexDirection: "row" }, stageAvatarStack: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: 24, paddingLeft: 4, paddingRight: 4, paddingVertical: 4 }, avatarBubbles: { display: "flex", flexDirection: "row" }, avatars: { display: "flex", flexDirection: "row" }, shiftedAvatar: { marginLeft: -marginLeft }, userCounter: null, ellipsisWrapper: null, ellipsisBorder: null };
   const obj2 = { flexDirection: "row", justifyContent: "space-between", alignItems: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: 24, paddingLeft: 4, paddingRight: 4, paddingVertical: 4 };
@@ -214,7 +214,7 @@ export function HappeningNowAvatarStack(userLimit) {
     obj4.children = mapped;
     const items8 = [sharedValue(_modDef1658.View, obj4), ];
     const obj5 = { color: "text-default", variant: "body-xs/semibold", children: tmp6(2030).humanizeValue(userCount, stateFromStores) };
-    items8[1] = sharedValue(tmp6(5708).Text, obj5);
+    items8[1] = sharedValue(tmp6(5711).Text, obj5);
     obj3.children = items8;
     let tmp33 = obj3;
     const tmp6Result7 = tmp6(2030);
@@ -232,7 +232,7 @@ export function HappeningNowAvatarStack(userLimit) {
       const obj9 = { color: "text-default", variant: "footnote/semibold", allowFontScaling: false, children: null };
       const items12 = ["+", tmp6(2030).humanizeValue(diff, stateFromStores)];
       obj9.children = items12;
-      obj8.children = tmp28(tmp6(5708).Text, obj9);
+      obj8.children = tmp28(tmp6(5711).Text, obj9);
       tmp31Result = tmp31(tmp29, obj8);
       const tmp6Result8 = tmp6(2030);
     }
@@ -247,7 +247,7 @@ export function HappeningNowAvatarStack(userLimit) {
       const items14 = [tmp3.ellipsisWrapper, animatedStyle];
       obj10.style = items14;
       const obj11 = { style: tmp3.ellipsisBorder };
-      obj10.children = tmp31(tmp6(18238).TypingIndicator, obj11);
+      obj10.children = tmp31(tmp6(18252).TypingIndicator, obj11);
       tmp31Result2 = tmp31(tmp30(1658).View, obj10);
     }
     items13[1] = tmp31Result2;

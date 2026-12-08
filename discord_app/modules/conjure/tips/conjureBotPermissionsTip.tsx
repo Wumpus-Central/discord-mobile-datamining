@@ -1,12 +1,12 @@
-// === Module 19109: conjureBotPermissionsTip ===
+// === Module 19122: conjureBotPermissionsTip ===
 
-// Module 19109 (conjureBotPermissionsTip)
+// Module 19122 (conjureBotPermissionsTip)
 import size from "module_2" /* 2 */;
 
 function resolveBotPermissionsTip(publish) {
   publish = publish.publish;
   let str = null;
-  if (null != publish.turn) {
+  if (null != publish.settledTurn) {
     state = undefined;
     if (publish != null) {
       state = publish.state;

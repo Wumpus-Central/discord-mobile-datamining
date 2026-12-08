@@ -1,14 +1,14 @@
-// === Module 20054: VoicePanelControlsDrawer ===
+// === Module 20067: VoicePanelControlsDrawer ===
 
-// Module 20054 (VoicePanelControlsDrawer)
+// Module 20067 (VoicePanelControlsDrawer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Suspender from "Suspender" /* 5659 */;
-import useRefValueDefault from "useRefValue" /* 6653 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
-import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13152 */;
-import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20055 */;
-import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20067 */;
+import Suspender from "Suspender" /* 5662 */;
+import useRefValueDefault from "useRefValue" /* 6656 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
+import VoicePanelChatViewDefault from "VoicePanelChatView" /* 13162 */;
+import VoicePanelVoiceControlsDefault from "VoicePanelVoiceControls" /* 20068 */;
+import VoicePanelControlsAppLauncherDefault from "VoicePanelControlsAppLauncher" /* 20080 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,11 +21,11 @@ function renderChat(shown) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11585);
+const VoicePanelConstants = fn(11594);
 ({ MODE_CHANGE_PHYSICS: metroImportDefault, VoicePanelModes: closure_8 } = VoicePanelConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { drawer: { flex: 1, zIndex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_11 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function LazyContentFreezer(shown) {
@@ -181,7 +181,7 @@ export default noop.memo(function VoicePanelControlsDrawer(openTab) {
   let tmp32 = null;
   if (tmp10Result2.isJankScreenReportingEnabled()) {
     const obj4 = { channelId, tab, wrapperSpecs, mode };
-    tmp32 = closure_9(tmp(20051), obj4);
+    tmp32 = closure_9(tmp(20064), obj4);
   }
   const items9 = [tmp32, , , ];
   let tmp36 = !tmp6;

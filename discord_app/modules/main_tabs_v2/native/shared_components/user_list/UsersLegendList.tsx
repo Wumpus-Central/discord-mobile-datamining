@@ -1,8 +1,8 @@
-// === Module 13830: UsersLegendList ===
+// === Module 13840: UsersLegendList ===
 
-// Module 13830 (UsersLegendList)
-import BottomSheetModal from "BottomSheetModal" /* 6939 */;
-import FastestListItemTypeDefault from "FastestListItemType" /* 7378 */;
+// Module 13840 (UsersLegendList)
+import BottomSheetModal from "BottomSheetModal" /* 6942 */;
+import FastestListItemTypeDefault from "FastestListItemType" /* 7381 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ function renderBottomSheetScrollComponent(children) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_7 = createStyles.createStyles({ row: { overflow: "hidden" } });
 let closure_9 = { code: "(function UsersLegendListTsx1(event){let[scrollPosValue,onScroll,scheduleOnRN]=this.__closure;scrollPosValue.set(event.contentOffset.y);if(onScroll!=null){scheduleOnRN(onScroll,{nativeEvent:{contentOffset:{x:event.contentOffset.x,y:event.contentOffset.y},contentSize:{width:event.contentSize.width,height:event.contentSize.height},layoutMeasurement:{width:event.layoutMeasurement.width,height:event.layoutMeasurement.height}}});}})" };
 let size = fn(2);
@@ -284,5 +284,5 @@ export default noop.memo(function UsersLegendList(insetStart) {
   obj4.sharedValues = memo;
   obj4.stickyHeaderIndices = memo1.stickyHeaderIndices;
   obj4.style = style;
-  return renderListHeader(tmp3(13831).AnimatedLegendList, obj4);
+  return renderListHeader(tmp3(13841).AnimatedLegendList, obj4);
 });

@@ -1,9 +1,9 @@
-// === Module 11395: PollsIcon ===
+// === Module 11405: PollsIcon ===
 
-// Module 11395 (PollsIcon)
+// Module 11405 (PollsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod11396 from "module_11396" /* 11396 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod11406 from "module_11406" /* 11406 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PollsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11396, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11406, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

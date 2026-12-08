@@ -1,6 +1,6 @@
-// === Module 5829: storefrontCodedLink ===
+// === Module 5832: storefrontCodedLink ===
 
-// Module 5829 (storefrontCodedLink)
+// Module 5832 (storefrontCodedLink)
 import _slicedToArray from "module_32" /* 32 */;
 
 function normalizeStorefrontSkuIds(items) {

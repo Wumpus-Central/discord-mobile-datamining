@@ -1,19 +1,19 @@
-// === Module 18681: useSoundGrid ===
+// === Module 18694: useSoundGrid ===
 
-// Module 18681 (useSoundGrid)
-import SoundboardTypes from "SoundboardTypes" /* 6690 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8446 */;
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9075 */;
-import useSoundOrganizer from "useSoundOrganizer" /* 18682 */;
-import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18684 */;
+// Module 18694 (useSoundGrid)
+import SoundboardTypes from "SoundboardTypes" /* 6693 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8453 */;
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9083 */;
+import useSoundOrganizer from "useSoundOrganizer" /* 18695 */;
+import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18697 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 import UserStore from "UserStore" /* 1389 */;
-import SoundboardStore from "SoundboardStore" /* 5395 */;
+import SoundboardStore from "SoundboardStore" /* 5398 */;
 
 const require = globalThis.__r;
 
@@ -25,7 +25,7 @@ function createSoundItems(arg0, fn) {
   }
   return arr.map((sound, index) => ({ type: categories(length[10]).SoundboardSoundItemType.SOUND, sound, index }));
 }
-const SoundboardConstants = fn(6688);
+const SoundboardConstants = fn(6691);
 ({ DEFAULT_SOUND_GUILD_ID: closure_11, EMPTY_SOUND_LIST: closure_12 } = SoundboardConstants);
 const PremiumTypes = fn(1391).PremiumTypes;
 const size = fn(2);
@@ -212,8 +212,8 @@ export default function useSoundGrid(guild_id) {
             continue;
           }
           if (0 !== items.length) {
-            const obj2 = { key: closure_0(6690).SoundboardSoundGridSectionType.TOP_SOUNDS, categoryInfo: null, items: null };
-            const obj3 = { type: closure_0(6690).SoundboardSoundGridSectionType.TOP_SOUNDS, guild: id };
+            const obj2 = { key: closure_0(6693).SoundboardSoundGridSectionType.TOP_SOUNDS, categoryInfo: null, items: null };
+            const obj3 = { type: closure_0(6693).SoundboardSoundGridSectionType.TOP_SOUNDS, guild: id };
             obj2.categoryInfo = obj3;
             obj2.items = stateFromStores2(items);
             items.push(obj2);
@@ -349,7 +349,7 @@ export default function useSoundGrid(guild_id) {
             let tmp9Result = stateFromStores2(items, sortSoundsFn);
             if (tmp9Result.length > 0) {
               let obj = { categoryInfo: null, key: null, items: null };
-              let obj2 = { type: closure_0(6690).SoundboardSoundGridSectionType.GUILD, guild: null, isNitroLocked: null };
+              let obj2 = { type: closure_0(6693).SoundboardSoundGridSectionType.GUILD, guild: null, isNitroLocked: null };
               obj2.guild = tmp2;
               obj2.isNitroLocked = !hasNitro;
               obj.categoryInfo = obj2;

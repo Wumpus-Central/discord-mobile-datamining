@@ -1,8 +1,8 @@
-// === Module 8731: preloadUserBannerImage ===
+// === Module 8739: preloadUserBannerImage ===
 
-// Module 8731 (preloadUserBannerImage)
+// Module 8739 (preloadUserBannerImage)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5011 */;
+import UserSettings from "UserSettings" /* 5013 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/preloadUserBannerImage.tsx");

@@ -1,11 +1,11 @@
-// === Module 12953: codedLinkQueue ===
+// === Module 12963: codedLinkQueue ===
 
-// Module 12953 (codedLinkQueue)
+// Module 12963 (codedLinkQueue)
 import LoggerDefault from "Logger" /* 3 */;
-import _modDef12954 from "module_12954" /* 12954 */;
+import _modDef12964 from "module_12964" /* 12964 */;
 
 const logger = new LoggerDefault("codedLinkQueue");
-const obj = new _modDef12954({ concurrency: 5, intervalCap: 10, interval: 2000 });
+const obj = new _modDef12964({ concurrency: 5, intervalCap: 10, interval: 2000 });
 obj.on("add", () => {
   if (obj.size > 0) {
     logger.warn("Message link fetch queue backlog:", tmp.size);

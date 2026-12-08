@@ -1,8 +1,8 @@
-// === Module 8819: VideoBackgroundManager ===
+// === Module 8827: VideoBackgroundManager ===
 
-// Module 8819 (VideoBackgroundManager)
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+// Module 8827 (VideoBackgroundManager)
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 
 const prototype = function VideoBackgroundManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

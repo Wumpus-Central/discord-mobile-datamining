@@ -1,12 +1,12 @@
-// === Module 6011: GuildJoinRequestStore ===
+// === Module 6014: GuildJoinRequestStore ===
 
-// Module 6011 (GuildJoinRequestStore)
+// Module 6014 (GuildJoinRequestStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5221 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5224 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5225 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -72,7 +72,7 @@ function handleGuildJoinRequestCreateOrUpdate(request) {
   }
   return false;
 }
-const joinRequestFromServer = fn(5220).joinRequestFromServer;
+const joinRequestFromServer = fn(5223).joinRequestFromServer;
 const map = new Map();
 const dependencyMap = {};
 let closure_8 = {};
@@ -85,9 +85,9 @@ let closure_10 = {
     return "guild-" + guildId + "-" + status;
   }
 };
-const secondaryIndexMap = new fn(5113).SecondaryIndexMap(guildJoinRequestsIndex, (joinRequestId) => "" + joinRequestId.joinRequestId);
-const secondaryIndexMap1 = new fn(5113).SecondaryIndexMap(guildJoinRequestsIndex, (joinRequestId) => "" + joinRequestId.joinRequestId);
-const secondaryIndexMap2 = new fn(5113).SecondaryIndexMap(guildJoinRequestsIndex, (actionedAt) => "" + actionedAt.actionedAt);
+const secondaryIndexMap = new fn(5116).SecondaryIndexMap(guildJoinRequestsIndex, (joinRequestId) => "" + joinRequestId.joinRequestId);
+const secondaryIndexMap1 = new fn(5116).SecondaryIndexMap(guildJoinRequestsIndex, (joinRequestId) => "" + joinRequestId.joinRequestId);
+const secondaryIndexMap2 = new fn(5116).SecondaryIndexMap(guildJoinRequestsIndex, (actionedAt) => "" + actionedAt.actionedAt);
 const dependencyMap2 = {};
 const dependencyMap3 = {};
 let closure_17 = {};

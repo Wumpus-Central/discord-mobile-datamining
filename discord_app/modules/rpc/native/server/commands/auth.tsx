@@ -1,10 +1,10 @@
-// === Module 16347: auth ===
+// === Module 16360: auth ===
 
-// Module 16347 (auth)
+// Module 16360 (auth)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2156 */;
-import RPCErrorDefault from "RPCError" /* 7733 */;
-import AuthCommandsFactoryDefault from "AuthCommandsFactory" /* 16348 */;
+import RPCErrorDefault from "RPCError" /* 7737 */;
+import AuthCommandsFactoryDefault from "AuthCommandsFactory" /* 16361 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 
 require = fn;

@@ -1,19 +1,19 @@
-// === Module 14578: GuildEventRsvpPickerActionSheet ===
+// === Module 14587: GuildEventRsvpPickerActionSheet ===
 
-// Module 14578 (GuildEventRsvpPickerActionSheet)
+// Module 14587 (GuildEventRsvpPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9077 */;
-import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9087 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9085 */;
+import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9095 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const constants = fn(5041).GuildScheduledEventUserResponses;
+const constants = fn(5044).GuildScheduledEventUserResponses;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16 }, buttonWrapper: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.buttonWrapper = { marginTop: nativeDefault.space.PX_24 };
@@ -27,9 +27,9 @@ export default function GuildEventRsvpPickerActionSheet(event) {
   let defaultValue;
   closure_5 = undefined;
   const tmp = closure_9();
-  const tmp4 = _slicedToArray(defaultValue.useState(event(9087).ResponseOptions.SERIES), 2);
+  const tmp4 = _slicedToArray(defaultValue.useState(event(9095).ResponseOptions.SERIES), 2);
   defaultValue = tmp4[0];
-  const existingRsvp = event(9087).getExistingRsvp(event.id, null);
+  const existingRsvp = event(9095).getExistingRsvp(event.id, null);
   let response;
   if (existingRsvp != null) {
     response = existingRsvp.response;
@@ -43,13 +43,13 @@ export default function GuildEventRsvpPickerActionSheet(event) {
     const intl = tmp2(1113).intl;
     stringResult = intl.string(tmp2(1113).t["8MPCVr"]);
   }
-  let obj2 = { header: closure_7(event(7595).BottomSheetTitleHeader, { title: stringResult }), children: null };
+  let obj2 = { header: closure_7(event(7598).BottomSheetTitleHeader, { title: stringResult }), children: null };
   const obj3 = { bottom: true, style: tmp.container, children: null };
   const obj4 = { defaultValue, onChange: tmp4[1], hasIcons: false, children: null };
-  const obj = event(9087);
-  const responseOptions = event(9087).getResponseOptions();
+  const obj = event(9095);
+  const responseOptions = event(9095).getResponseOptions();
   obj4.children = responseOptions.map((value) => closure_1_7(event(dependencyMap[13]).TableRadioRow, { value: value.value, label: value.name }, value.value));
-  items = [closure_7(event(6889).TableRadioGroup, obj4), ];
+  items = [closure_7(event(6892).TableRadioGroup, obj4), ];
   const obj5 = { style: tmp.buttonWrapper, children: null };
   const obj6 = {
     onPress: function handleConfirm() {
@@ -68,9 +68,9 @@ export default function GuildEventRsvpPickerActionSheet(event) {
   };
   const intl3 = tmp2(1113).intl;
   obj6.text = intl3.string(event(1113).t.TyCVIq);
-  obj5.children = closure_7(event(5722).Button, obj6);
+  obj5.children = closure_7(event(5725).Button, obj6);
   items[1] = closure_7(closure_5, obj5);
   obj3.children = items;
-  obj2.children = closure_8(event(7568).SafeAreaPaddingView, obj3);
-  return closure_7(event(7596).BottomSheet, obj2);
+  obj2.children = closure_8(event(7571).SafeAreaPaddingView, obj3);
+  return closure_7(event(7599).BottomSheet, obj2);
 };

@@ -1,6 +1,6 @@
-// === Module 15358: Menu ===
+// === Module 15371: Menu ===
 
-// Module 15358 (Menu)
+// Module 15371 (Menu)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -8,12 +8,12 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5701 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5702 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import PassthroughTouchViewDefault from "PassthroughTouchView" /* 15361 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5704 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5705 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import PassthroughTouchViewDefault from "PassthroughTouchView" /* 15374 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,8 +25,8 @@ get_ActivityIndicator = fn(17);
 const NOOP = fn(1071).NOOP;
 const jsx = fn(21).jsx;
 let closure_8 = { mass: 1, stiffness: 300, damping: 25 };
-let obj = { duration: 250, easing: fn(15359).STANDARD_EASING };
-const createStyles = fn(5186);
+let obj = { duration: 250, easing: fn(15372).STANDARD_EASING };
+const createStyles = fn(5189);
 let obj2 = { backdrop: null, menu: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -147,7 +147,7 @@ export function Menu(toggleButtonRef) {
   const items4 = [menuClose, callback1];
   const memo = obj.useMemo(() => ({ menuClose, menuDismiss: callback1 }), items4);
   const obj3 = require("module_1658");
-  const boxShadowStyle = require("Shadows").generateBoxShadowStyle(tmp2(15360).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
+  const boxShadowStyle = require("Shadows").generateBoxShadowStyle(tmp2(15373).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
   if ("left" === position) {
     let str2 = "column";
   } else {

@@ -1,8 +1,8 @@
-// === Module 13826: useCanReportCall ===
+// === Module 13836: useCanReportCall ===
 
-// Module 13826 (useCanReportCall)
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+// Module 13836 (useCanReportCall)
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 
 const require = globalThis.__r;
 

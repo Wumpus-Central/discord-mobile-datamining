@@ -1,7 +1,7 @@
-// === Module 13436: BoostGem ===
+// === Module 13446: BoostGem ===
 
-// Module 13436 (BoostGem)
-import inlineStyles from "inlineStyles" /* 8041 */;
+// Module 13446 (BoostGem)
+import inlineStyles from "inlineStyles" /* 8048 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

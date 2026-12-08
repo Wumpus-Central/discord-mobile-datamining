@@ -1,6 +1,6 @@
-// === Module 6143: CheckpointCardTypes ===
+// === Module 6146: CheckpointCardTypes ===
 
-// Module 6143 (CheckpointCardTypes)
+// Module 6146 (CheckpointCardTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCardTypes.tsx");

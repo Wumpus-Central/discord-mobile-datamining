@@ -1,6 +1,6 @@
-// === Module 5883: SoundshareStatsAggregator ===
+// === Module 5886: SoundshareStatsAggregator ===
 
-// Module 5883 (SoundshareStatsAggregator)
+// Module 5886 (SoundshareStatsAggregator)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/SoundshareStatsAggregator.tsx");

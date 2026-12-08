@@ -1,9 +1,9 @@
-// === Module 13153: VoicePanelControlsUtils ===
+// === Module 13163: VoicePanelControlsUtils ===
 
-// Module 13153 (VoicePanelControlsUtils)
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11583 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11588 */;
+// Module 13163 (VoicePanelControlsUtils)
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11592 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11597 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function getControlsDefaultWidth_VoicePanelControlsUtilsTsx1(windowWidth,safeAreaLeft,safeAreaRight){let[EDGE_GUTTER,CONTROLS_MAX_WIDTH]=this.__closure;safeAreaLeft=Math.max(safeAreaLeft,EDGE_GUTTER);safeAreaRight=Math.max(safeAreaRight,EDGE_GUTTER);return Math.min(windowWidth-safeAreaLeft-safeAreaRight,CONTROLS_MAX_WIDTH);})" }, VoicePanelCardConstants.EDGE_GUTTER, VoicePanelControlsConstants.CONTROLS_MAX_WIDTH];

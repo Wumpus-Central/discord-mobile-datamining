@@ -1,19 +1,19 @@
-// === Module 5116: GuildChannelStore ===
+// === Module 5119: GuildChannelStore ===
 
-// Module 5116 (GuildChannelStore)
+// Module 5119 (GuildChannelStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import useChannelName from "useChannelName" /* 5804 */;
-import GatedChannelStore from "GatedChannelStore" /* 5090 */;
-import FavoriteStore from "FavoriteStore" /* 5038 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5126 */;
+import useChannelName from "useChannelName" /* 5807 */;
+import GatedChannelStore from "GatedChannelStore" /* 5093 */;
+import FavoriteStore from "FavoriteStore" /* 5041 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -72,7 +72,7 @@ function rebuildGuildChannels(guildId) {
       }
     }
   }
-  obj2 = obj(5060);
+  obj2 = obj(5063);
   const item = id(12).forEach(tmp7, (channel) => {
     channel = channel.channel;
     obj.count = obj.count + 1;
@@ -189,8 +189,8 @@ function hasElevatedPermissions(user, context) {
 function handleFavoritesUpdate() {
   rebuildGuildChannels(closure_1_17);
 }
-let closure_6 = fn(5117).createFavoritesGuildChannelRecord;
-const ChannelRecord = fn(5039);
+let closure_6 = fn(5120).createFavoritesGuildChannelRecord;
+const ChannelRecord = fn(5042);
 ({ isGuildSelectableChannelType: metroImportDefault, GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_8, isGuildVocalChannelType: closure_9, createChannelRecord } = ChannelRecord);
 const Constants = fn(1071);
 ({ FAVORITES: closure_17, ChannelTypes } = Constants);

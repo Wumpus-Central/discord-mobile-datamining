@@ -1,12 +1,12 @@
-// === Module 9046: ForumPostUnreadCountStore ===
+// === Module 9054: ForumPostUnreadCountStore ===
 
-// Module 9046 (ForumPostUnreadCountStore)
+// Module 9054 (ForumPostUnreadCountStore)
 import _modDef38 from "module_38" /* 38 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6111 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6114 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
 
 const dependencyMap = {};
 let set = new Set();

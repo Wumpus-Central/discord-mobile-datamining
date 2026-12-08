@@ -1,50 +1,50 @@
-// === Module 14620: PrivateChannelButtons ===
+// === Module 14629: PrivateChannelButtons ===
 
-// Module 14620 (PrivateChannelButtons)
+// Module 14629 (PrivateChannelButtons)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import useAlertStore from "useAlertStore" /* 5630 */;
-import Pressables from "Pressables" /* 6809 */;
-import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7365 */;
-import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9038 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
-import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10549 */;
-import useSearchContext from "useSearchContext" /* 13172 */;
-import TrackingDefault from "Tracking" /* 13234 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 14623 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14624 */;
-import ChannelHeader from "ChannelHeader" /* 14625 */;
-import SafetyToolsButton from "SafetyToolsButton" /* 14640 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5570 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import useAlertStore from "useAlertStore" /* 5633 */;
+import Pressables from "Pressables" /* 6812 */;
+import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7368 */;
+import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9046 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
+import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10559 */;
+import useSearchContext from "useSearchContext" /* 13182 */;
+import TrackingDefault from "Tracking" /* 13244 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 14632 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14633 */;
+import ChannelHeader from "ChannelHeader" /* 14634 */;
+import SafetyToolsButton from "SafetyToolsButton" /* 14649 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
 
 const VoicePanelVideoGuardErrorAlertDefault = VoicePanelVideoGuardErrorAlert;
 
 require = fn;
 const View = fn(17).View;
-const NO_PARTICIPANTS = fn(5380).NO_PARTICIPANTS;
-let closure_12 = fn(9033).setIsChannelDetailsSearchActive;
+const NO_PARTICIPANTS = fn(5383).NO_PARTICIPANTS;
+let closure_12 = fn(9041).setIsChannelDetailsSearchActive;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, AnalyticsSections: closure_14, ChannelTypes: closure_15, ME: closure_16 } = Constants);
-const ParticipantTypes = fn(5394).ParticipantTypes;
-const CHANGELOG_URL = fn(5088).CHANGELOG_URL;
-let closure_19 = fn(9034).SearchEntrypointAnalyticsLocations;
-const Features = fn(5398).Features;
+const ParticipantTypes = fn(5397).ParticipantTypes;
+const CHANGELOG_URL = fn(5091).CHANGELOG_URL;
+let closure_19 = fn(9042).SearchEntrypointAnalyticsLocations;
+const Features = fn(5401).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22 } = jsxProd);
 const tmp4 = fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.XSMALL];
 let closure_23 = tmp4;
 let obj = { direction: fn(1188).CutoutDirection.RIGHT, radius: tmp4 / 2 + 3, inset: -6 };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_25 = createStyles.createStyles(() => {
   obj = { privateChannelButtonsWrapper: { flexDirection: "row", gap: 12, paddingEnd: 1 }, button: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS, minHeight: nativeDefault.space.PX_32, minWidth: nativeDefault.space.PX_32, padding: nativeDefault.space.PX_4, justifyContent: "center", flexDirection: "row", alignItems: "center" }, disabledButton: { opacity: 0.6 }, overflowBadge: null };
   const size = { backgroundColor: nativeDefault.colors.REDESIGN_BUTTON_TERTIARY_BACKGROUND, borderRadius: nativeDefault.radii.round, width: height, height, justifyContent: "center", alignItems: "center", marginLeft: -6 };
@@ -87,9 +87,9 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     return isInChannelResult;
   }, items2);
   const tmp2Result = channelId(504);
-  inappropriateConversationSafetyToolsWarningForChannel = channelId(11670).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
+  inappropriateConversationSafetyToolsWarningForChannel = channelId(11679).useInappropriateConversationSafetyToolsWarningForChannel(channelId);
   closure_6 = tmp7;
-  const tmp2Result8 = channelId(11670);
+  const tmp2Result8 = channelId(11679);
   const items3 = [visibleParticipants, totalParticipantCount];
   let stateFromStores2 = channelId(504).useStateFromStores(items3, () => {
     let type;
@@ -117,7 +117,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   const tmp2Result9 = channelId(504);
   const items4 = [callParticipants];
   const stateFromStores3 = channelId(504).useStateFromStores(items4, () => callParticipants.supports(constants2.VIDEO));
-  const VideoGuardExperiment = tmp2(14621).VideoGuardExperiment;
+  const VideoGuardExperiment = tmp2(14630).VideoGuardExperiment;
   const videoEnabled = VideoGuardExperiment.useConfig({ location: "PrivateChannelButtons" }).videoEnabled;
   closure_7 = tmp10;
   const tmp2Result10 = channelId(504);
@@ -125,8 +125,8 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
-  const isCallActiveNullable = channelId(8425).useIsCallActiveNullable(id);
-  const tmp2Result11 = channelId(8425);
+  const isCallActiveNullable = channelId(8432).useIsCallActiveNullable(id);
+  const tmp2Result11 = channelId(8432);
   const items5 = [inappropriateConversationSafetyToolsWarningForChannel];
   callParticipants = channelId(504).useStateFromStoresObject(items5, () => {
     let isMultiUserDMResult;
@@ -166,20 +166,20 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     tmp15 = callParticipants.length > 0;
   }
   closure_11 = tmp15;
-  const tmp17 = screenIndex(14622)({ context: { type: "channel", channel: stateFromStores } });
+  const tmp17 = screenIndex(14631)({ context: { type: "channel", channel: stateFromStores } });
   application = tmp17.application;
   let obj2 = { context: { type: "channel", channel: stateFromStores } };
   const tmp2Result12 = channelId(504);
-  let tmp18 = null != channelId(10841).useDMAppChannelApplicationId(stateFromStores);
+  let tmp18 = null != channelId(10851).useDMAppChannelApplicationId(stateFromStores);
   if (tmp18) {
     tmp18 = "channel-secondary-view-chat" !== screenIndex;
   }
-  const tmp2Result13 = channelId(10841);
+  const tmp2Result13 = channelId(10851);
   let tmp19 = null;
   if (tmp18) {
     tmp19 = channelId;
   }
-  const channelChatUnread = channelId(9037).useChannelChatUnread(tmp19);
+  const channelChatUnread = channelId(9045).useChannelChatUnread(tmp19);
   const items7 = [stateFromStores];
   ({ hasUnread, mentionCount } = channelChatUnread);
   callback = obj9.useCallback(() => {
@@ -242,7 +242,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
       const obj2 = { settings_type: "user", destination_pane: constants2.SETTINGS_APP_DMS_MENU, source_page: "app_dm_settings", application_id: application.id };
       AppAnalyticsUtilsDefault.trackWithMetadata(constants.SETTINGS_PANE_VIEWED, obj2);
       const obj4 = { userId: recipientId, channel: stateFromStores, application };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14639, dependencyMap.paths), "AppDMOptionsBottomSheet", obj4);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14648, dependencyMap.paths), "AppDMOptionsBottomSheet", obj4);
     }
   }, items11);
   if (inappropriateConversationSafetyToolsWarningForChannel != null) {
@@ -268,7 +268,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     }
     return tmpResult;
   }, items12);
-  if (screenIndex(7920)(channelId)) {
+  if (screenIndex(7924)(channelId)) {
     let obj3 = {
       style: tmp.button,
       onPress: function handleChangelog() {
@@ -281,8 +281,8 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
     };
     const intl6 = tmp2(1113).intl;
     obj3.accessibilityLabel = intl6.string(tmp2(1113).t["+KSnWX"]);
-    obj3.children = closure_21(tmp2(14641).WindowLaunchIcon, { size: "sm" });
-    let tmp28Result = closure_21(tmp2(6809).PressableOpacity, obj3);
+    obj3.children = closure_21(tmp2(14650).WindowLaunchIcon, { size: "sm" });
+    let tmp28Result = closure_21(tmp2(6812).PressableOpacity, obj3);
   } else if (tmp17.isAppDM) {
     let tmp47Result2 = null;
     if (null != application) {
@@ -300,27 +300,27 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
         };
         const intl3 = tmp2(1113).intl;
         obj5.accessibilityLabel = intl3.string(tmp2(1113).t.kkKapG);
-        const items13 = [closure_21(tmp2(6739).ChatIcon, { size: "sm" }), ];
+        const items13 = [closure_21(tmp2(6742).ChatIcon, { size: "sm" }), ];
         if (hasUnread) {
-          let tmp50Result = closure_21(tmp2(14607).ButtonBadge, { badgePosition: "right" });
+          let tmp50Result = closure_21(tmp2(14616).ButtonBadge, { badgePosition: "right" });
         } else {
           tmp50Result = null;
         }
         items13[1] = tmp50Result;
         obj5.children = items13;
-        tmp47Result = closure_22(tmp2(6809).PressableOpacity, obj5);
+        tmp47Result = closure_22(tmp2(6812).PressableOpacity, obj5);
       }
       const items14 = [tmp47Result, , ];
       const obj6 = { style: tmp.button, onPress: callback2, accessibilityLabel: null, accessibilityRole: "button", children: null };
       const intl4 = tmp2(1113).intl;
       obj6.accessibilityLabel = intl4.string(tmp2(1113).t["5h0QOP"]);
-      obj6.children = closure_21(tmp2(7365).MagnifyingGlassIcon, { size: "sm" });
-      items14[1] = closure_21(tmp2(6809).PressableOpacity, obj6);
+      obj6.children = closure_21(tmp2(7368).MagnifyingGlassIcon, { size: "sm" });
+      items14[1] = closure_21(tmp2(6812).PressableOpacity, obj6);
       const obj7 = { style: tmp.button, onPress: callback3, accessibilityLabel: null, accessibilityRole: "button", children: null };
       const intl5 = tmp2(1113).intl;
       obj7.accessibilityLabel = intl5.string(tmp2(1113).t["+1H47t"]);
-      obj7.children = closure_21(tmp2(10674).SettingsIcon, { size: "sm" });
-      items14[2] = closure_21(tmp2(6809).PressableOpacity, obj7);
+      obj7.children = closure_21(tmp2(10684).SettingsIcon, { size: "sm" });
+      items14[2] = closure_21(tmp2(6812).PressableOpacity, obj7);
       obj4.children = items14;
       tmp47Result2 = closure_22(recipientId, obj4);
     }
@@ -366,12 +366,12 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
         tmp16(575).unsafe_rawColors;
         const unsafe_rawColors1 = { size: "sm", color: null };
         unsafe_rawColors1.color = stateFromStores1 ? unsafe_rawColors1.GREEN_360 : unsafe_rawColors1.BRAND_400;
-        closure_21(tmp2(6769).VoiceNormalIcon, unsafe_rawColors1);
+        closure_21(tmp2(6772).VoiceNormalIcon, unsafe_rawColors1);
         const tmp37 = stateFromStores1 ? unsafe_rawColors1.GREEN_360 : unsafe_rawColors1.BRAND_400;
       } else {
         if (stateFromStores1) {
           const obj12 = { size: "sm", color: tmp16(575).unsafe_rawColors.RED_400 };
-          let tmp33Result2 = closure_21(tmp2(9041).PhoneHangUpIcon, obj12);
+          let tmp33Result2 = closure_21(tmp2(9049).PhoneHangUpIcon, obj12);
           let tmp36 = closure_21;
         } else {
           let GREEN_360;
@@ -379,7 +379,7 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
             GREEN_360 = tmp16(575).unsafe_rawColors.GREEN_360;
           }
           const obj13 = { size: "sm", color: GREEN_360 };
-          tmp33Result2 = closure_21(tmp2(9039).PhoneCallIcon, obj13);
+          tmp33Result2 = closure_21(tmp2(9047).PhoneCallIcon, obj13);
           tmp36 = closure_21;
         }
         const items16 = [
@@ -405,12 +405,12 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
           const obj15 = { variant: "footnote/semibold", color: "button-outline-primary-text", children: null };
           const items17 = ["+", totalParticipantCount - 5];
           obj15.children = items17;
-          obj14.children = closure_22(tmp2(5708).Text, obj15);
+          obj14.children = closure_22(tmp2(5711).Text, obj15);
           tmp36Result = tmp36(tmp29, obj14);
         }
         items16[2] = tmp36Result;
         obj10.children = items16;
-        const items18 = [closure_22(tmp2(6809).PressableOpacity, obj10), , ];
+        const items18 = [closure_22(tmp2(6812).PressableOpacity, obj10), , ];
         let tmp41 = null;
         if (!isMultiUserDMResult) {
           tmp41 = null;
@@ -439,12 +439,12 @@ export default noop.memo(function PrivateChannelButtons(channelId) {
             const intl2 = tmp2(1113).intl;
             obj16.accessibilityLabel = intl2.string(tmp2(1113).t.oCqlGG);
             if (videoEnabled) {
-              let VideoDenyIcon = tmp2(10867).VideoIcon;
+              let VideoDenyIcon = tmp2(10877).VideoIcon;
             } else {
-              VideoDenyIcon = tmp2(14643).VideoDenyIcon;
+              VideoDenyIcon = tmp2(14652).VideoDenyIcon;
             }
             obj16.children = tmp36(VideoDenyIcon, { size: "sm" });
-            tmp36(tmp2(6809).PressableOpacity, obj16);
+            tmp36(tmp2(6812).PressableOpacity, obj16);
           }
         }
         items18[1] = tmp41;

@@ -1,31 +1,35 @@
-// === Module 14833: QuestEmbed ===
+// === Module 14845: QuestEmbed ===
 
-// Module 14833 (QuestEmbed)
-import _mod17 from "module_17" /* 17 */;
-import Constants from "Constants" /* 1071 */;
+// Module 14845 (QuestEmbed)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import shared from "shared" /* 5193 */;
-import Constants2 from "Constants" /* 5819 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
-import AnalyticsActions from "AnalyticsActions" /* 9666 */;
-import QuestDataUtils from "QuestDataUtils" /* 9671 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9672 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9674 */;
-import AssetUtils from "AssetUtils" /* 9776 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14495 */;
-import _modDef14834 from "module_14834" /* 14834 */;
+import shared from "shared" /* 5196 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import assetHelpers from "assetHelpers" /* 6903 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8384 */;
+import AnalyticsActions from "AnalyticsActions" /* 9673 */;
+import QuestDataUtils from "QuestDataUtils" /* 9678 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9679 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9681 */;
+import AssetUtils from "AssetUtils" /* 9782 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14503 */;
+import _modDef14846 from "module_14846" /* 14846 */;
+import _modDef14847 from "module_14847" /* 14847 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import QuestStore from "QuestStore" /* 9626 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import size from "module_2" /* 2 */;
+import QuestStore from "QuestStore" /* 9634 */;
 
-const Image = _mod17.Image;
-({ QuestsExperimentLocations: closure_6, QuestEmbedFallbackReason: metroImportDefault } = QuestConstants);
-const ThemeTypes = Constants.ThemeTypes;
-const InviteTypes = Constants2.InviteTypes;
+require = fn;
+const QuestConstants = fn(6055);
+({ QuestsExperimentLocations: hasOwnProperty, QuestEmbedFallbackReason: closure_6 } = QuestConstants);
+const ThemeTypes = fn(1071).ThemeTypes;
+const InviteTypes = fn(5822).InviteTypes;
+let obj = { 1: null, 2: { uri: _modDef14846 }, 3: null };
+let obj2 = { uri: _modDef14846 };
+obj[2] = { uri: _modDef14846 };
+let obj3 = { uri: _modDef14846 };
+obj[3] = { uri: _modDef14847 };
+const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestEmbed.native.tsx");
 
 export function createQuestsEmbed(questId) {
@@ -33,35 +37,37 @@ export function createQuestsEmbed(questId) {
   let acceptBlurpleLabelBackgroundColor = dependencyMap;
   ({ theme, currentUser } = questId);
   let acceptLabelGreenColor = getEmbedThemeColorsDefault(theme);
+  obj = MetaQuestUtils;
   if (obj.isMetaQuest()) {
     const intl9 = util.intl;
     const intl10 = util.intl;
     let intl11 = intl10.string(util.t.CXEb9p);
+    const stringResult = intl9.string(util.t["6LxbQM"]);
     const colors5 = acceptLabelGreenColor.colors;
     const obj2 = {};
     const merged = Object.assign(acceptLabelGreenColor.baseColors);
     obj2.headerColor = colors5.headerColor;
-    obj2.titleText = intl9.string(util.t["6LxbQM"]);
-    ({ titleColor: obj25.titleColor, bodyTextColor: obj25.subtitleColor, bodyTextColor: obj25.bodyTextColor } = colors5);
-    obj2.thumbnailUrl = Image.resolveAssetSource(_modDef14834).uri;
+    obj2.titleText = stringResult;
+    ({ titleColor: obj28.titleColor, bodyTextColor: obj28.subtitleColor, bodyTextColor: obj28.bodyTextColor } = colors5);
+    obj2.thumbnailUrl = assetHelpers.getAssetSource(obj).uri;
     obj2.embedCanBeTapped = true;
     obj2.canBeAccepted = true;
     obj2.type = InviteTypes.GUILD;
-    const stringResult = intl9.string(util.t["6LxbQM"]);
+    const tmpResult = assetHelpers;
     let obj3 = {};
-    const tmp2Result = PlatformUtils;
+    const tmpResult20 = PlatformUtils;
     const merged1 = Object.assign(obj2);
     if (isAndroidResult) {
       obj3.headerText = null;
       obj3.subtitle = intl11;
-      let tmp86 = obj3;
+      let tmp85 = obj3;
     } else {
       obj3.headerText = undefined;
       obj3.subtitle = intl11;
-      tmp86 = obj3;
+      tmp85 = obj3;
     }
     obj3 = {};
-    const merged2 = Object.assign(tmp86);
+    const merged2 = Object.assign(tmp85);
     intl11 = util.intl;
     obj3.acceptLabelText = intl11.string(util.t.hvVgAZ);
     acceptBlurpleLabelBackgroundColor = acceptLabelGreenColor.colors.acceptBlurpleLabelBackgroundColor;
@@ -75,21 +81,21 @@ export function createQuestsEmbed(questId) {
     value = excludedQuests.get(questId);
     if (null == result) {
       if (QuestStore.isFetchingCurrentQuests) {
-        const obj5 = { themeColors: acceptLabelGreenColor };
-        ({ bodyText, themeColors } = obj5);
+        const obj4 = { themeColors: acceptLabelGreenColor };
+        ({ bodyText, themeColors } = obj4);
         const colors4 = themeColors.colors;
         const obj6 = {};
-        ({ titleText, thumbnailUrl } = obj5);
+        ({ titleText, thumbnailUrl } = obj4);
         const merged3 = Object.assign(themeColors.baseColors);
         obj6.headerColor = colors4.headerColor;
         obj6.titleText = titleText;
-        ({ titleColor: obj22.titleColor, bodyTextColor: obj22.subtitleColor, bodyTextColor: obj22.bodyTextColor } = colors4);
+        ({ titleColor: obj24.titleColor, bodyTextColor: obj24.subtitleColor, bodyTextColor: obj24.bodyTextColor } = colors4);
         obj6.thumbnailUrl = thumbnailUrl;
         obj6.embedCanBeTapped = true;
         obj6.canBeAccepted = true;
         obj6.type = InviteTypes.GUILD;
         const obj7 = {};
-        const tmp2Result17 = PlatformUtils;
+        const tmpResult22 = PlatformUtils;
         const merged4 = Object.assign(obj6);
         if (isAndroidResult1) {
           obj7.headerText = null;
@@ -105,22 +111,23 @@ export function createQuestsEmbed(questId) {
       if (null == value) {
         const result1 = AnalyticsActions.trackQuestEmbedFallbackViewed(questId, constants2.UNKNOWN_QUEST);
         const intl12 = util.intl;
-        const tmp2Result18 = AnalyticsActions;
+        const tmpResult23 = AnalyticsActions;
         const intl13 = util.intl;
         const stringResult2 = intl13.string(util.t.Ow5AQI);
+        const stringResult1 = intl12.string(util.t["rxf+nx"]);
         const colors6 = acceptLabelGreenColor.colors;
         const obj8 = {};
         const merged5 = Object.assign(acceptLabelGreenColor.baseColors);
         obj8.headerColor = colors6.headerColor;
-        obj8.titleText = intl12.string(util.t["rxf+nx"]);
-        ({ titleColor: obj34.titleColor, bodyTextColor: obj34.subtitleColor, bodyTextColor: obj34.bodyTextColor } = colors6);
-        obj8.thumbnailUrl = Image.resolveAssetSource(_modDef14834).uri;
+        obj8.titleText = stringResult1;
+        ({ titleColor: obj38.titleColor, bodyTextColor: obj38.subtitleColor, bodyTextColor: obj38.bodyTextColor } = colors6);
+        obj8.thumbnailUrl = assetHelpers.getAssetSource(obj).uri;
         obj8.embedCanBeTapped = true;
         obj8.canBeAccepted = true;
         obj8.type = InviteTypes.GUILD;
-        const stringResult1 = intl12.string(util.t["rxf+nx"]);
+        const tmpResult24 = assetHelpers;
         const obj9 = {};
-        const tmp2Result19 = PlatformUtils;
+        const tmpResult25 = PlatformUtils;
         const merged6 = Object.assign(obj8);
         if (isAndroidResult2) {
           obj9.headerText = null;
@@ -133,22 +140,23 @@ export function createQuestsEmbed(questId) {
       }
       const result2 = AnalyticsActions.trackQuestEmbedFallbackViewed(questId, constants2.EXCLUDED_QUEST);
       const intl7 = util.intl;
-      const tmp2Result20 = AnalyticsActions;
+      const tmpResult26 = AnalyticsActions;
       const intl8 = util.intl;
       const stringResult4 = intl8.string(util.t.ii4mJo);
+      const stringResult3 = intl7.string(util.t.Dd6Daw);
       const colors3 = acceptLabelGreenColor.colors;
       const obj10 = {};
       const merged7 = Object.assign(acceptLabelGreenColor.baseColors);
       obj10.headerColor = colors3.headerColor;
-      obj10.titleText = intl7.string(util.t.Dd6Daw);
-      ({ titleColor: obj18.titleColor, bodyTextColor: obj18.subtitleColor, bodyTextColor: obj18.bodyTextColor } = colors3);
-      obj10.thumbnailUrl = Image.resolveAssetSource(_modDef14834).uri;
+      obj10.titleText = stringResult3;
+      ({ titleColor: obj20.titleColor, bodyTextColor: obj20.subtitleColor, bodyTextColor: obj20.bodyTextColor } = colors3);
+      obj10.thumbnailUrl = assetHelpers.getAssetSource(obj).uri;
       obj10.embedCanBeTapped = true;
       obj10.canBeAccepted = true;
       obj10.type = InviteTypes.GUILD;
-      const stringResult3 = intl7.string(util.t.Dd6Daw);
+      const tmpResult27 = assetHelpers;
       const obj11 = {};
-      const tmp2Result21 = PlatformUtils;
+      const tmpResult28 = PlatformUtils;
       const merged8 = Object.assign(obj10);
       if (isAndroidResult3) {
         obj11.headerText = null;
@@ -159,7 +167,7 @@ export function createQuestsEmbed(questId) {
       }
       isAndroidResult3 = PlatformUtils.isAndroid();
     } else {
-      if (tmp2Result22.isShareableQuest(result.config)) {
+      if (tmpResult29.isShareableQuest(result.config)) {
         const userStatus = result.userStatus;
         let enrolledAt;
         if (userStatus != null) {
@@ -167,28 +175,28 @@ export function createQuestsEmbed(questId) {
         }
         const _Date = Date;
         const date = new Date();
-        const tmp26 = result.config.expiresAt < date.toISOString();
-        const tmp21 = null != enrolledAt;
-        const tmp2Result23 = shared;
+        const tmp25 = result.config.expiresAt < date.toISOString();
+        const tmp20 = null != enrolledAt;
+        const tmpResult30 = shared;
         const intl3 = util.intl;
         const obj12 = { questName: result.config.messages.questName };
         const gamePublisher = result.config.messages.gamePublisher;
         const _Date2 = Date;
-        const tmp29 = shared.isThemeDark(ThemeStore.getState().theme) ? ThemeTypes.DARK : ThemeTypes.LIGHT;
-        const tmp30 = null != QuestStore.questEnrollmentBlockedUntil;
+        const tmp28 = shared.isThemeDark(ThemeStore.getState().theme) ? ThemeTypes.DARK : ThemeTypes.LIGHT;
+        const tmp29 = null != QuestStore.questEnrollmentBlockedUntil;
         const date1 = new Date();
         if (result.config.expiresAt < date1.toISOString()) {
           const intl4 = util.intl;
-          const obj14 = { questName: result.config.messages.questName };
-          let formatToPlainStringResult1 = intl4.formatToPlainString(util.t["ge+AJp"], obj14);
+          const obj13 = { questName: result.config.messages.questName };
+          let formatToPlainStringResult1 = intl4.formatToPlainString(util.t["ge+AJp"], obj13);
         } else {
           const questTaskDetails = QuestTaskUtils.getQuestTaskDetails(result);
-          const tmp2Result24 = QuestTaskUtils;
+          const tmpResult31 = QuestTaskUtils;
           const thirdPartyTaskDetails = QuestTaskUtils.getThirdPartyTaskDetails(result);
-          const tmp2Result25 = QuestTaskUtils;
+          const tmpResult32 = QuestTaskUtils;
           const obj15 = { quest: result, taskDetails: questTaskDetails, location: constants.EMBED_MOBILE, sourceQuestContent: QuestTypes.QuestContent.QUEST_EMBED_MOBILE, thirdPartyTaskDetails, withoutMarkdown: true, currentUser };
           formatToPlainStringResult1 = QuestCopyHooks.getQuestsInstructionsToWinReward(obj15);
-          const tmp2Result26 = QuestCopyHooks;
+          const tmpResult33 = QuestCopyHooks;
         }
         const formatToPlainStringResult = intl3.formatToPlainString(util.t.EAYZAr, obj12);
         const colors2 = acceptLabelGreenColor.colors;
@@ -196,46 +204,46 @@ export function createQuestsEmbed(questId) {
         const merged9 = Object.assign(acceptLabelGreenColor.baseColors);
         obj16.headerColor = colors2.headerColor;
         obj16.titleText = formatToPlainStringResult;
-        ({ titleColor: obj13.titleColor, bodyTextColor: obj13.subtitleColor, bodyTextColor: obj13.bodyTextColor } = colors2);
-        obj16.thumbnailUrl = AssetUtils.getQuestAsset(result, AssetUtils.QuestAssetType.GAME_TILE, tmp29).url;
+        ({ titleColor: obj14.titleColor, bodyTextColor: obj14.subtitleColor, bodyTextColor: obj14.bodyTextColor } = colors2);
+        obj16.thumbnailUrl = AssetUtils.getQuestAsset(result, AssetUtils.QuestAssetType.GAME_TILE, tmp28).url;
         obj16.embedCanBeTapped = true;
         obj16.canBeAccepted = true;
         obj16.type = InviteTypes.GUILD;
-        const tmp2Result27 = AssetUtils;
+        const tmpResult34 = AssetUtils;
         const obj17 = {};
-        const tmp2Result28 = PlatformUtils;
+        const tmpResult35 = PlatformUtils;
         const merged10 = Object.assign(obj16);
         if (isAndroidResult4) {
           obj17.headerText = null;
           obj17.subtitle = formatToPlainStringResult1;
-          let tmp44 = obj17;
+          let tmp43 = obj17;
         } else {
           obj17.headerText = undefined;
           obj17.subtitle = formatToPlainStringResult1;
-          tmp44 = obj17;
+          tmp43 = obj17;
         }
-        const obj19 = {};
-        const merged11 = Object.assign(tmp44);
-        if (!tmp21) {
-          if (!tmp26) {
+        const obj18 = {};
+        const merged11 = Object.assign(tmp43);
+        if (!tmp20) {
+          if (!tmp25) {
             const intl5 = util.intl;
             const string = intl5.string;
             const t = util.t;
-            if (tmp30) {
+            if (tmp29) {
               let stringResult5 = string(t["th2+0j"]);
             } else {
               stringResult5 = string(t.kUQLMJ);
             }
-            obj19.acceptLabelText = stringResult5;
-            obj19.acceptLabelBackgroundColor = acceptLabelGreenColor.colors.acceptBlurpleLabelBackgroundColor;
-            obj19.acceptLabelColor = acceptLabelGreenColor.colors.acceptLabelGreenColor;
-            obj19.thumbnailCornerRadius = 8;
+            obj18.acceptLabelText = stringResult5;
+            obj18.acceptLabelBackgroundColor = acceptLabelGreenColor.colors.acceptBlurpleLabelBackgroundColor;
+            obj18.acceptLabelColor = acceptLabelGreenColor.colors.acceptLabelGreenColor;
+            obj18.thumbnailCornerRadius = 8;
           }
         }
         const intl6 = util.intl;
         const string2 = intl6.string;
         let hvVgAZ = util.t;
-        if (tmp26) {
+        if (tmp25) {
           hvVgAZ = hvVgAZ.hvVgAZ;
           let string2Result = string2(hvVgAZ);
         } else {
@@ -245,37 +253,37 @@ export function createQuestsEmbed(questId) {
       } else {
         const result3 = AnalyticsActions.trackQuestEmbedFallbackViewed(questId, constants2.NOT_SHAREABLE_QUEST);
         const intl = util.intl;
-        const tmp2Result29 = AnalyticsActions;
+        const tmpResult36 = AnalyticsActions;
         const intl2 = util.intl;
         const stringResult7 = intl2.string(util.t.NXrP3N);
-        colors = acceptLabelGreenColor.colors;
-        const obj20 = {};
-        const merged12 = Object.assign(acceptLabelGreenColor.baseColors);
-        obj20.headerColor = colors.headerColor;
-        obj20.titleText = intl.string(util.t.Dd6Daw);
-        ({ titleColor: obj4.titleColor, bodyTextColor: obj4.subtitleColor, bodyTextColor: obj4.bodyTextColor } = colors);
-        obj20.thumbnailUrl = Image.resolveAssetSource(_modDef14834).uri;
-        obj20.embedCanBeTapped = true;
-        obj20.canBeAccepted = true;
-        obj20.type = InviteTypes.GUILD;
         const stringResult6 = intl.string(util.t.Dd6Daw);
+        colors = acceptLabelGreenColor.colors;
+        const obj19 = {};
+        const merged12 = Object.assign(acceptLabelGreenColor.baseColors);
+        obj19.headerColor = colors.headerColor;
+        obj19.titleText = stringResult6;
+        ({ titleColor: obj5.titleColor, bodyTextColor: obj5.subtitleColor, bodyTextColor: obj5.bodyTextColor } = colors);
+        obj19.thumbnailUrl = assetHelpers.getAssetSource(obj).uri;
+        obj19.embedCanBeTapped = true;
+        obj19.canBeAccepted = true;
+        obj19.type = InviteTypes.GUILD;
+        const tmpResult37 = assetHelpers;
         const obj21 = {};
-        const tmp2Result30 = PlatformUtils;
-        const merged13 = Object.assign(obj20);
+        const tmpResult38 = PlatformUtils;
+        const merged13 = Object.assign(obj19);
         if (isAndroidResult5) {
           obj21.headerText = null;
           obj21.subtitle = stringResult7;
-          let tmp19 = obj21;
+          let tmp18 = obj21;
         } else {
           obj21.headerText = undefined;
           obj21.subtitle = stringResult7;
-          tmp19 = obj21;
+          tmp18 = obj21;
         }
-        return tmp19;
+        return tmp18;
       }
-      tmp2Result22 = utils_QuestUtils;
+      tmpResult29 = utils_QuestUtils;
     }
-    const tmp2Result16 = QuestDataUtils;
+    const tmpResult21 = QuestDataUtils;
   }
-  obj = MetaQuestUtils;
 }

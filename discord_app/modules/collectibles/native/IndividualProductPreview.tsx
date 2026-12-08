@@ -1,17 +1,17 @@
-// === Module 8804: IndividualProductPreview ===
+// === Module 8812: IndividualProductPreview ===
 
-// Module 8804 (IndividualProductPreview)
+// Module 8812 (IndividualProductPreview)
 import nativeDefault from "native" /* 575 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import useCurrentUser from "useCurrentUser" /* 8658 */;
-import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8805 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10392 */;
-import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 14734 */;
-import NameplateProductPreviewDefault from "NameplateProductPreview" /* 14735 */;
-import FractionalNitroPreview from "FractionalNitroPreview" /* 14736 */;
-import OrbBadgePreview from "OrbBadgePreview" /* 14739 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import useCurrentUser from "useCurrentUser" /* 8666 */;
+import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8813 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10402 */;
+import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 14743 */;
+import NameplateProductPreviewDefault from "NameplateProductPreview" /* 14744 */;
+import FractionalNitroPreview from "FractionalNitroPreview" /* 14745 */;
+import OrbBadgePreview from "OrbBadgePreview" /* 14748 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -81,7 +81,7 @@ const CollectiblesShopConstants = fn(1073);
 ({ EXTERNAL_PRODUCT_SKU_IDS: hasOwnProperty, ShopCtaEnum: closure_6 } = CollectiblesShopConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { collectiblePreview: { marginTop: nativeDefault.space.PX_12, position: "relative", height: 280 }, profilePreviewContainer: { position: "relative", flex: 1, alignItems: "center", overflow: "hidden" }, profilePreview: { width: "66%" }, profilePreviewGradient: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

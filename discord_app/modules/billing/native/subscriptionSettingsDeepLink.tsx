@@ -1,8 +1,8 @@
-// === Module 15355: subscriptionSettingsDeepLink ===
+// === Module 15368: subscriptionSettingsDeepLink ===
 
-// Module 15355 (subscriptionSettingsDeepLink)
+// Module 15368 (subscriptionSettingsDeepLink)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import openUserSettings from "openUserSettings" /* 8204 */;
+import openUserSettings from "openUserSettings" /* 8211 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 
@@ -81,7 +81,7 @@ let closure_12 = async function _openSubscriptionSettingsFromDeepLink() {
       }
       closure_129_0 = null != closure_130_4.getPremiumTypeSubscription();
       const activeGuildSubscriptions = closure_130_4.getActiveGuildSubscriptions();
-      length = activeGuildSubscriptions;
+      let length = activeGuildSubscriptions;
       if (activeGuildSubscriptions == null) {
         length = [];
       }
@@ -91,7 +91,7 @@ let closure_12 = async function _openSubscriptionSettingsFromDeepLink() {
       if (closure_129_0) {
         if (closure_129_1) {
           (function showSubscriptionPicker() {
-            closure_0 = closure_0(5617).default;
+            closure_0 = closure_0(5620).default;
             const obj = { key, hasIcons: false, header: null, options: null };
             const obj2 = { title: null, onClose: null };
             const intl = closure_0(1113).intl;
@@ -111,7 +111,7 @@ let closure_12 = async function _openSubscriptionSettingsFromDeepLink() {
             obj4.onPress = onPress2;
             items[1] = obj4;
             obj.options = items;
-            const result = closure_0(15356).showSimpleActionSheet(obj);
+            const result = closure_0(15369).showSimpleActionSheet(obj);
           })();
         }
         c5 = 3;

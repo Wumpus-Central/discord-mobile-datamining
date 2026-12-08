@@ -1,9 +1,9 @@
-// === Module 17658: InventoryIcon ===
+// === Module 17672: InventoryIcon ===
 
-// Module 17658 (InventoryIcon)
+// Module 17672 (InventoryIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod17659 from "module_17659" /* 17659 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod17673 from "module_17673" /* 17673 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function InventoryIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17659, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17673, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

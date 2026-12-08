@@ -1,15 +1,15 @@
-// === Module 17181: VideoQuestModalContentCompleted ===
+// === Module 17195: VideoQuestModalContentCompleted ===
 
-// Module 17181 (VideoQuestModalContentCompleted)
+// Module 17195 (VideoQuestModalContentCompleted)
 import nativeDefault from "native" /* 575 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8801 */;
-import showShareActionSheet from "showShareActionSheet" /* 8938 */;
-import AssetUtils from "AssetUtils" /* 9776 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9786 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10355 */;
-import VideoQuestModalCloseButtonDefault from "VideoQuestModalCloseButton" /* 17171 */;
-import VideoQuestModalRewardDefault from "VideoQuestModalReward" /* 17172 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8809 */;
+import showShareActionSheet from "showShareActionSheet" /* 8946 */;
+import AssetUtils from "AssetUtils" /* 9782 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9792 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10365 */;
+import VideoQuestModalCloseButtonDefault from "VideoQuestModalCloseButton" /* 17185 */;
+import VideoQuestModalRewardDefault from "VideoQuestModalReward" /* 17186 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -20,13 +20,13 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { mass: 1.9, damping: 18, stiffness: 80, overshootClamping: false };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { wrapper: { flexGrow: 1, flexShrink: 1 }, headerContentCopy: { flexGrow: 1, flexShrink: 1 }, closeButton: { opacity: 0.5 }, scroll: { flexGrow: 1, flexShrink: 1 }, scrollContent: { flexGrow: 1 }, content: { padding: nativeDefault.space.PX_16 }, contentRewardsAnimatedWrapper: { flexGrow: 1, flexShrink: 0 }, contentRewardsWrapper: null, contentRewards: null, contentRewardsCopy: null, contentEndCardHeader: null, contentEndCardHeaderCopy: null, contentEndCard: null, image: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
-obj.contentRewardsWrapper = { flexGrow: 1, flexShrink: 0, paddingTop: fn(17155).COMPLETION_GLOW_CLEARANCE };
+obj.contentRewardsWrapper = { flexGrow: 1, flexShrink: 0, paddingTop: fn(17169).COMPLETION_GLOW_CLEARANCE };
 obj.contentRewards = { alignItems: "center" };
 obj.contentRewardsCopy = { textAlign: "center" };
-let obj4 = { flexGrow: 1, flexShrink: 0, paddingTop: fn(17155).COMPLETION_GLOW_CLEARANCE };
+let obj4 = { flexGrow: 1, flexShrink: 0, paddingTop: fn(17169).COMPLETION_GLOW_CLEARANCE };
 obj.contentEndCardHeader = { marginBottom: nativeDefault.space.PX_16 };
 obj.contentEndCardHeaderCopy = { flexGrow: 1, flexShrink: 1 };
 let obj5 = { marginBottom: nativeDefault.space.PX_16 };
@@ -110,7 +110,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
   const layoutEffect = obj2.useLayoutEffect(() => {
     _undefined(_undefined3[17]).applyOrientationLock("PORTRAIT");
   }, []);
-  const height = tmp5(8846)(obj2.useContext(tmp2(17114).QuestDockGestureContext).windowDimensions).height;
+  const height = tmp5(8854)(obj2.useContext(tmp2(17128).QuestDockGestureContext).windowDimensions).height;
   let str = "md";
   if (height >= 760) {
     let str2 = "lg";
@@ -122,9 +122,9 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
   const tmp2Result7 = require("utils/QuestUtils");
   ({ height: height2, ref, onLayout } = useMeasuredLayoutDefault());
   if (height2 == null) {
-    height2 = tmp2(17155).QUEST_PROGRESS_DIAMETER_BY_SIZE[str];
+    height2 = tmp2(17169).QUEST_PROGRESS_DIAMETER_BY_SIZE[str];
   }
-  const sum = height2 + tmp2(17155).COMPLETION_GLOW_CLEARANCE;
+  const sum = height2 + tmp2(17169).COMPLETION_GLOW_CLEARANCE;
   const sum1 = sum + tmp5(575).space.PX_16;
   const obj7 = { align: "center", direction: "horizontal", justify: "space-between", style: tmp.content, children: null };
   const obj8 = { variant: "heading-xs/semibold", color: "text-subtle", style: tmp.headerContentCopy, children: null };
@@ -156,14 +156,14 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         obj14.text = intl3.string(tmp2(1113).t.cfY4PE);
         let tmp5Result;
         if (isQuestAccessSuspended) {
-          tmp5Result = tmp5(17141);
+          tmp5Result = tmp5(17155);
         }
         obj14.onPressDisabled = tmp5Result;
-        tmp28Result = closure_7(tmp2(5722).Button, obj14);
+        tmp28Result = closure_7(tmp2(5725).Button, obj14);
       }
       items9[1] = tmp28Result;
       obj13.children = items9;
-      obj12.children = closure_8(tmp2(5707).Stack, obj13);
+      obj12.children = closure_8(tmp2(5710).Stack, obj13);
       const items10 = [closure_7(tmp5(1658).View, obj12), ];
       const obj15 = { style: null, children: null };
       const items11 = [, ];
@@ -172,20 +172,20 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
       const obj16 = { direction: "horizontal", justify: "space-between", style: tmp.contentEndCardHeader, children: null };
       const obj17 = { spacing: tmp5(575).space.PX_4, style: tmp.contentEndCardHeaderCopy, children: null };
       const obj18 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: quest.config.messages.gameTitle };
-      const items12 = [closure_7(tmp2(5708).Heading, obj18), ];
+      const items12 = [closure_7(tmp2(5711).Heading, obj18), ];
       const obj19 = { variant: "body-sm/medium", color: "text-subtle", children: quest.config.messages.gamePublisher };
-      items12[1] = closure_7(tmp2(5708).Text, obj19);
+      items12[1] = closure_7(tmp2(5711).Text, obj19);
       obj17.children = items12;
-      const items13 = [closure_8(tmp2(5707).Stack, obj17), ];
+      const items13 = [closure_8(tmp2(5710).Stack, obj17), ];
       const obj20 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
       const intl4 = tmp2(1113).intl;
       obj20.accessibilityLabel = intl4.string(tmp2(1113).t.YsCuyF);
       obj20.onPress = onRestartVideo.onRestartVideo;
       const obj21 = { color: tmp5(575).colors.INTERACTIVE_TEXT_DEFAULT };
-      obj20.children = closure_7(tmp2(10910).RetryIcon, obj21);
-      items13[1] = closure_7(tmp2(6809).PressableOpacity, obj20);
+      obj20.children = closure_7(tmp2(10920).RetryIcon, obj21);
+      items13[1] = closure_7(tmp2(6812).PressableOpacity, obj20);
       obj16.children = items13;
-      const items14 = [closure_8(tmp2(5707).Stack, obj16), , ];
+      const items14 = [closure_8(tmp2(5710).Stack, obj16), , ];
       let tmp28Result2 = null != memo;
       if (tmp28Result2) {
         const obj22 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
@@ -198,8 +198,8 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         const obj24 = { style: tmp.image, source: null, resizeMode: "cover" };
         const obj25 = { uri: memo.url };
         obj24.source = obj25;
-        obj22.children = closure_7(tmp5(5904), obj24);
-        tmp28Result2 = closure_7(tmp2(6809).PressableOpacity, obj22);
+        obj22.children = closure_7(tmp5(5907), obj24);
+        tmp28Result2 = closure_7(tmp2(6812).PressableOpacity, obj22);
       }
       items14[1] = tmp28Result2;
       const obj26 = { direction: "horizontal", spacing: tmp5(575).space.PX_16, align: "center", children: null };
@@ -209,21 +209,21 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
         onPress() {
               return _undefined2(QuestTypes.QuestContent.VIDEO_MODAL_END_CARD);
             },
-        text: tmp2(9786).getExternalCtaLabel(quest)
+        text: tmp2(9792).getExternalCtaLabel(quest)
       };
-      const items15 = [closure_7(tmp2(5722).Button, obj27), ];
+      const items15 = [closure_7(tmp2(5725).Button, obj27), ];
       if (isShareableQuestResult) {
         const obj28 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
         const intl6 = tmp2(1113).intl;
         obj28.accessibilityLabel = intl6.string(tmp2(1113).t.Ej3B3Y);
         obj28.onPress = callback;
         const obj29 = { color: tmp5(575).colors.INTERACTIVE_TEXT_DEFAULT };
-        obj28.children = closure_7(tmp2(12780).ShareIcon, obj29);
-        isShareableQuestResult = closure_7(tmp2(6809).PressableOpacity, obj28);
+        obj28.children = closure_7(tmp2(12790).ShareIcon, obj29);
+        isShareableQuestResult = closure_7(tmp2(6812).PressableOpacity, obj28);
       }
       items15[1] = isShareableQuestResult;
       obj26.children = items15;
-      items14[2] = closure_8(tmp2(5707).Stack, obj26);
+      items14[2] = closure_8(tmp2(5710).Stack, obj26);
       obj15.children = items14;
       items10[1] = closure_8(c6, obj15);
       obj11.children = items10;
@@ -242,7 +242,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
           return obj;
         }
       }
-      return closure_8(tmp2(7568).SafeAreaPaddingView, obj6);
+      return closure_8(tmp2(7571).SafeAreaPaddingView, obj6);
     }
   }
   const obj30 = { style: tmp.contentRewards, ref, onLayout, children: null };
@@ -258,7 +258,7 @@ export default noop.memo(function VideoQuestModalContentCompleted(onRestartVideo
     stringResult = string(t.qyKLdg);
   }
   obj31.children = stringResult;
-  obj31 = closure_7(tmp2(5708).Heading, obj31);
+  obj31 = closure_7(tmp2(5711).Heading, obj31);
   items16[1] = obj31;
   obj30.children = items16;
   closure_8(c6, obj30);

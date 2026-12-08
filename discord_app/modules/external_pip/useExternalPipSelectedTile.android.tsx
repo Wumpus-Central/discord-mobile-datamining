@@ -1,13 +1,13 @@
-// === Module 19914: useExternalPipSelectedTile ===
+// === Module 19927: useExternalPipSelectedTile ===
 
-// Module 19914 (useExternalPipSelectedTile)
+// Module 19927 (useExternalPipSelectedTile)
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15599 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15612 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
 
 const require = fn;
-const VoicePanelPIPModes = fn(19848).VoicePanelPIPModes;
+const VoicePanelPIPModes = fn(19861).VoicePanelPIPModes;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/external_pip/useExternalPipSelectedTile.android.tsx");
 

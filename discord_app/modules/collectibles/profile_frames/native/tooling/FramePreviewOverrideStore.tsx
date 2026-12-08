@@ -1,9 +1,9 @@
-// === Module 8778: FramePreviewOverrideStore ===
+// === Module 8786: FramePreviewOverrideStore ===
 
-// Module 8778 (FramePreviewOverrideStore)
+// Module 8786 (FramePreviewOverrideStore)
 import LoggerDefault from "Logger" /* 3 */;
 import NativeFileModuleDefault from "NativeFileModule" /* 1149 */;
-import FileManagerUtils from "FileManagerUtils" /* 8780 */;
+import FileManagerUtils from "FileManagerUtils" /* 8788 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -222,7 +222,7 @@ let closure_11 = async function _buildOverride(arg0) {
   })();
 };
 const Image = fn(17).Image;
-const FrameOverrideConstants = fn(8779);
+const FrameOverrideConstants = fn(8787);
 ({ MANIFEST_NAME: hasOwnProperty, OVERRIDE_DIR: closure_6 } = FrameOverrideConstants);
 let closure_7 = new LoggerDefault("FramePreviewOverrideStore");
 let closure_8 = 0;

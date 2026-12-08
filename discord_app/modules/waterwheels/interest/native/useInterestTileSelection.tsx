@@ -1,15 +1,15 @@
-// === Module 18491: useInterestTileSelection ===
+// === Module 18504: useInterestTileSelection ===
 
-// Module 18491 (useInterestTileSelection)
+// Module 18504 (useInterestTileSelection)
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import timing_timing from "timing/timing" /* 5734 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import timing_timing from "timing/timing" /* 5737 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const InterestGamePickerConstants = fn(18462);
+const InterestGamePickerConstants = fn(18476);
 let closure_3 = { stiffness: 600, damping: 36, mass: 1, overshootClamping: true };
 let closure_4 = { stiffness: 480, damping: 32, mass: 0.7, overshootClamping: false };
 let items = [{ code: "(function interestTileFrame_useInterestTileSelectionTsx1(depth,selected,pixelRatio,reduceMotion){let[STROKE_LEAD,GRID_SELECTED_BORDER_WIDTH,PEAK_STROKE_RATIO,GRID_SELECTED_GAP_WIDTH,PRESS_SCALE,EDGE_FADE_DEPTH]=this.__closure;const d=reduceMotion?0:Math.min(1,Math.max(0,depth));const lead=Math.min(1,d+STROKE_LEAD*Math.sin(Math.PI*d));const reveal=selected?1:lead;const stroke=GRID_SELECTED_BORDER_WIDTH*(1+(PEAK_STROKE_RATIO-1)*lead)*reveal;const artInset=(GRID_SELECTED_BORDER_WIDTH+GRID_SELECTED_GAP_WIDTH)*reveal;return{scale:1-(1-PRESS_SCALE)*d,stroke:Math.round(stroke*pixelRatio)/pixelRatio,artInset:Math.round(artInset*pixelRatio)/pixelRatio,edgeOpacity:selected?0:1-Math.min(1,d/EDGE_FADE_DEPTH)};})" }, 0.06, InterestGamePickerConstants.GRID_SELECTED_BORDER_WIDTH, 1.1875, InterestGamePickerConstants.GRID_SELECTED_GAP_WIDTH, 0.98, 0.2];

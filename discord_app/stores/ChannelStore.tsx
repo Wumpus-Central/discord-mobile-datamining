@@ -1,21 +1,21 @@
-// === Module 5035: ChannelStore ===
+// === Module 5038: ChannelStore ===
 
-// Module 5035 (ChannelStore)
+// Module 5038 (ChannelStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
-import ChannelReaderDefault from "ChannelReader" /* 5085 */;
-import deserializeChannels from "deserializeChannels" /* 5086 */;
-import isChangelogUserDefault from "isChangelogUser" /* 5087 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5067 */;
+import ChannelReaderDefault from "ChannelReader" /* 5088 */;
+import deserializeChannels from "deserializeChannels" /* 5089 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5090 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5036 */;
-import FavoriteStore from "FavoriteStore" /* 5038 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5039 */;
+import FavoriteStore from "FavoriteStore" /* 5041 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const deserializeChannelsDefault = deserializeChannels;
@@ -41,7 +41,7 @@ function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
               closure_18.log("load returned null; early returning (guild: " + guild_id + ", database: " + databaseResult + ")");
             } else {
               [arr, tmp41] = result;
-              tmp4(5086)(arr);
+              tmp4(5089)(arr);
               if (Full !== tmp2.Basic) {
                 closure_35 = closure_35 + 1;
               }
@@ -490,17 +490,17 @@ function handleFavoritesUpdate() {
   }
 }
 function guildChannelCount(id) {
-  length = null;
+  let length = null;
   if (null != dependencyMap3[id]) {
     const _Object = Object;
     length = Object.keys(dependencyMap3[id]).length;
   }
   return length;
 }
-const ChannelRecord = fn(5039);
+const ChannelRecord = fn(5042);
 ({ createChannelRecordFromServer: metroImportDefault, isPrivate: closure_8, GUILD_CHANNEL_TYPES: closure_9, THREAD_CHANNEL_TYPES: closure_10, ALL_CHANNEL_TYPES: closure_11, castChannelRecord: closure_12 } = ChannelRecord);
 const ChannelTypes = fn(1071).ChannelTypes;
-const ChannelFlags = fn(5042).ChannelFlags;
+const ChannelFlags = fn(5045).ChannelFlags;
 let closure_18 = new LoggerDefault("ChannelStore");
 let closure_19 = {};
 let dependencyMap2 = {};
@@ -550,7 +550,7 @@ prototype["loadGuildIds"] = function loadGuildIds(items) {
       return null;
     } else if (found.some((item) => !set.has(item))) {
       dependencyMap = closure_32;
-      return tmp(5084).tryLoadOrResetCacheGatewayAsync("loadChannels", asyncGeneratorStep(async () => {
+      return tmp(5087).tryLoadOrResetCacheGatewayAsync("loadChannels", asyncGeneratorStep(async () => {
         if (c7 === 2) {
           c7 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
@@ -813,7 +813,7 @@ prototype2["getDebugInfo"] = function getDebugInfo() {
   const keys1 = Object.keys(dependencyMap);
   const sorted = keys1.sort(SnowflakeUtilsDefault.compare);
   obj.guildSizes = sorted.map((item) => {
-    length = null;
+    let length = null;
     if (null != dependencyMap[item]) {
       const _Object = Object;
       length = Object.keys(dependencyMap[item]).length;
@@ -835,7 +835,7 @@ const channelStore = new ChannelStore(DispatcherDefault, {
       dependencyMap = data_mode;
       if ("unavailable" === data_mode.data_mode) {
         const id2 = data_mode.id;
-        length = null;
+        let length = null;
         if (null != dependencyMap2[id2]) {
           const _Object2 = Object;
           length = Object.keys(dependencyMap2[id2]).length;

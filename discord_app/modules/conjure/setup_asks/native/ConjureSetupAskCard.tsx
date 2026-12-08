@@ -1,15 +1,15 @@
-// === Module 19149: ConjureSetupAskCard ===
+// === Module 19162: ConjureSetupAskCard ===
 
-// Module 19149 (ConjureSetupAskCard)
+// Module 19162 (ConjureSetupAskCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import springPresets from "springPresets" /* 5725 */;
-import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 18955 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19151 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import springPresets from "springPresets" /* 5728 */;
+import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 18968 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19164 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 
 const require = globalThis.__r;
 
@@ -74,7 +74,7 @@ function InlineSettingsForm(projectId) {
   items = [tmp.fields, ];
   let obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
   const intl = require("util").intl;
-  obj3.text = intl.string(_modDef4338.A7dQd9);
+  obj3.text = intl.string(_modDef4340.A7dQd9);
   obj3.loading = tmp.saving;
   obj3.disabled = !tmp.canSave;
   obj3.onPress = function handleSave() {
@@ -94,7 +94,7 @@ function InlineSettingsForm(projectId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, cardAwaiting: null, status: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.cardAwaiting = { borderColor: nativeDefault.colors.BACKGROUND_BRAND };

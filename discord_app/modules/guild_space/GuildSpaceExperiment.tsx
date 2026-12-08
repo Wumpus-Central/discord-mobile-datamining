@@ -1,6 +1,6 @@
-// === Module 10586: GuildSpaceExperiment ===
+// === Module 10596: GuildSpaceExperiment ===
 
-// Module 10586 (GuildSpaceExperiment)
+// Module 10596 (GuildSpaceExperiment)
 import Constants from "Constants" /* 1071 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;

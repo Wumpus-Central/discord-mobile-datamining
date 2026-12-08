@@ -13,7 +13,15 @@ import size from "module_2" /* 2 */;
 function sendRequest(method, signal, arg2, fn, fn2, cause) {
   importDefault = signal;
   dependencyMap = arg2;
-  closure_3 = fn;
+  logger = fn;
+  let flag = arg6;
+  if (arg6 === undefined) {
+    flag = false;
+  }
+  let promise;
+  let obj4;
+  let retry;
+  cleanupRequestEntry = undefined;
   signal = signal.signal;
   let aborted;
   if (signal != null) {
@@ -25,14 +33,33 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
     let obj = { cause };
     const error = new Error("Request aborted", obj);
     let merged = Object.assign(error, { code: "ABORTED" });
-    cleanupRequestEntry(signal);
+    if (flag) {
+      const url = signal.url;
+      value = retry.get(url);
+      if (null != value) {
+        const queue = value.queue;
+        const arr = queue.shift();
+        if (null == arr) {
+          logger.verbose("rateLimitExpirationHandler: removing key for", url);
+          obj2.delete(url);
+        } else {
+          logger.verbose("rateLimitExpirationHandler: moving to next record for ", url);
+          arr();
+        }
+      } else {
+        logger.verbose("rateLimitExpirationHandler: rate limit for", url, "expired, but record was already removed");
+      }
+      obj2 = retry;
+    } else {
+      cleanupRequestEntry(signal);
+    }
     fn(merged);
     if (null != fn2) {
-      const obj2 = { ok: false, hasErr: true, err: merged };
-      fn2(obj2);
+      const obj3 = { ok: false, hasErr: true, err: merged };
+      fn2(obj3);
     }
   } else {
-    const promise = _createForOfIteratorHelperDefault[method](signal.url);
+    promise = _createForOfIteratorHelperDefault[method](signal.url);
     if (null != signal.onRequestCreated) {
       signal.onRequestCreated(promise);
     }
@@ -40,16 +67,16 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
       const query = signal.query;
       let tmp6 = query;
       if (typeof query === "object") {
-        const obj3 = {};
+        obj4 = {};
         let merged1 = Object.assign(query);
         const _Object2 = Object;
-        const keys = Object.keys(obj3);
+        const keys = Object.keys(obj4);
         const mapped = keys.map((item) => {
-          if (null == obj3[item]) {
+          if (null == obj4[item]) {
             delete tmp[tmp2];
           }
         });
-        tmp6 = obj3;
+        tmp6 = obj4;
       }
       const query1 = promise.query(tmp6);
     }
@@ -110,9 +137,9 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
         }
       });
     }
-    function retry() {
+    retry = function retry() {
 
-    }
+    };
     let prepareRequestResult;
     if (global != null) {
       const prepareRequest = global.prepareRequest;
@@ -140,7 +167,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
               }
               signal.retried = num5 + 1;
               const backoff2 = signal.backoff;
-              backoff2.fail(() => global(url.url).then(() => obj3(closure_1_0, url, closure_1_2, closure_1_3, closure_1_4, closure_1_5)));
+              backoff2.fail(() => global(url.url).then(() => obj4(closure_1_0, url, closure_1_2, closure_1_3, closure_1_4, closure_1_5)));
             } else {
               throw new TypeError("Trying to call a non-function");
             }
@@ -165,7 +192,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
         let parsed = parseInt(prop, 10);
         const _Number = Number;
         response.retryAfter = parsed;
-        prepareRequestResult(signal, response);
+        _undefined(signal, response);
         method = false;
         function interceptRetry(arg0, interceptResponse) {
           const obj = {};
@@ -198,7 +225,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
           if (global != null) {
             const interceptResponse2 = global.interceptResponse;
             if (interceptResponse2 != null) {
-              interceptResponse2Result = interceptResponse2(ok, interceptRetry, interceptCancel, closure_9);
+              interceptResponse2Result = interceptResponse2(ok, interceptRetry, interceptCancel, _undefined);
             }
           }
           if (true !== interceptResponse2Result) {
@@ -271,7 +298,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
               }
               signal.retried = num2 + 1;
               const backoff2 = signal.backoff;
-              backoff2.fail(() => global(url.url).then(() => obj3(closure_1_0, url, closure_1_2, closure_1_3, closure_1_4, closure_1_5)));
+              backoff2.fail(() => global(url.url).then(() => obj4(closure_1_0, url, closure_1_2, closure_1_3, closure_1_4, closure_1_5)));
             } else {
               throw new TypeError("Trying to call a non-function");
             }
@@ -456,7 +483,7 @@ function makeRequest(str, arg1, arg2) {
     if (null != value) {
       logger.verbose("makeRequest: queueing request for ", obj2.url);
       const queue = value.queue;
-      queue.push(sendRequest.bind(null, closure_0, obj2, serializer, fn, closure_2, error));
+      queue.push(sendRequest.bind(null, closure_0, obj2, serializer, fn, closure_2, error, true));
     } else {
       sendRequest(closure_0, obj2, serializer, fn, closure_2, error);
     }
@@ -471,7 +498,7 @@ function encodeProperties(arg0) {
     return null;
   }
 }
-const logger = new logger_Logger.Logger("HTTPUtils");
+let logger = new logger_Logger.Logger("HTTPUtils");
 const set = new Set([502, 504, 507, 598, 599, 522, 523, 524]);
 const set1 = new Set([429, 503]);
 class HTTPResponseError extends Error {

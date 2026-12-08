@@ -1,6 +1,6 @@
-// === Module 15035: DynamicLinkTemplates ===
+// === Module 15048: DynamicLinkTemplates ===
 
-// Module 15035 (DynamicLinkTemplates)
+// Module 15048 (DynamicLinkTemplates)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/dynamic-links/DynamicLinkTemplates.tsx");

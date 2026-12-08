@@ -1,16 +1,16 @@
-// === Module 7786: conjureAppInServer ===
+// === Module 7790: conjureAppInServer ===
 
-// Module 7786 (conjureAppInServer)
+// Module 7790 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ConjureUtils from "ConjureUtils" /* 7679 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7798 */;
+import ConjureUtils from "ConjureUtils" /* 7683 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7802 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import UserProfileStore from "UserProfileStore" /* 7787 */;
-import GuildChannelStore from "GuildChannelStore" /* 5116 */;
-import GuildRoleStore from "GuildRoleStore" /* 5092 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import UserProfileStore from "UserProfileStore" /* 7791 */;
+import GuildChannelStore from "GuildChannelStore" /* 5119 */;
+import GuildRoleStore from "GuildRoleStore" /* 5095 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 
 require = fn;
 function conjureProductionBotUserId(project) {
@@ -213,7 +213,7 @@ function canEditConjureProjectRole(project, guild) {
   }
   return false;
 }
-let closure_7 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5119).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
@@ -350,7 +350,7 @@ export function readConjureAppServerPresence(install_scope) {
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5371);
+              obj2 = application_id(5374);
             }
             str2 = tmp7;
           }

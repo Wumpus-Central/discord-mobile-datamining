@@ -1,11 +1,11 @@
-// === Module 15805: useProfileNewContent ===
+// === Module 15818: useProfileNewContent ===
 
-// Module 15805 (useProfileNewContent)
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7795 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7796 */;
-import WishlistStore from "WishlistStore" /* 8721 */;
+// Module 15818 (useProfileNewContent)
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7799 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7800 */;
+import WishlistStore from "WishlistStore" /* 8729 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7787 */;
+import UserProfileStore from "UserProfileStore" /* 7791 */;
 
 const require = globalThis.__r;
 
@@ -87,7 +87,7 @@ export default function useProfileNewContent(id) {
           } else {
             items1 = [];
           }
-          length = items1.filter((addedAt) => {
+          const length = items1.filter((addedAt) => {
             let flag;
             if (isItemShown != null) {
               flag = isItemShown(addedAt);

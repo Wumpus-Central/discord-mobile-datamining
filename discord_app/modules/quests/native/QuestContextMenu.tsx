@@ -1,35 +1,35 @@
-// === Module 17174: QuestContextMenu ===
+// === Module 17188: QuestContextMenu ===
 
-// Module 17174 (QuestContextMenu)
+// Module 17188 (QuestContextMenu)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import CopyIcon from "CopyIcon" /* 5917 */;
-import parseURLDefault from "parseURL" /* 5932 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import AdCreativeType from "AdCreativeType" /* 6059 */;
-import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 6823 */;
-import _modDef7850 from "module_7850" /* 7850 */;
-import IconButton from "IconButton" /* 8039 */;
-import QuestUtils from "QuestUtils" /* 9656 */;
-import QuestActionCreators from "QuestActionCreators" /* 9662 */;
-import captureAdUserAction from "captureAdUserAction" /* 9665 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9766 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9786 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9803 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12381 */;
-import _modDef17103 from "module_17103" /* 17103 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17132 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+import CopyIcon from "CopyIcon" /* 5920 */;
+import parseURLDefault from "parseURL" /* 5935 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import AdCreativeType from "AdCreativeType" /* 6062 */;
+import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 6826 */;
+import _modDef7854 from "module_7854" /* 7854 */;
+import IconButton from "IconButton" /* 8045 */;
+import QuestUtils from "QuestUtils" /* 9664 */;
+import QuestActionCreators from "QuestActionCreators" /* 9670 */;
+import captureAdUserAction from "captureAdUserAction" /* 9672 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9684 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9773 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9792 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9809 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12391 */;
+import _modDef17117 from "module_17117" /* 17117 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17146 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 9626 */;
+import QuestStore from "QuestStore" /* 9634 */;
 
 require = fn;
 function renderDefaultButton(ref) {
   const obj = { ref: ref.ref };
   const merged = Object.assign(_objectWithoutProperties(ref, closure_3));
-  obj.icon = _modDef7850;
+  obj.icon = _modDef7854;
   obj.variant = "secondary";
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.CAgr1w);
@@ -83,7 +83,7 @@ export default noop.memo(function QuestContextMenu(children) {
   const stateFromStores = quest(sourceQuestContent[10]).useStateFromStores(items, () => handleResetDismissibilityClick.getQuestPreviewOverride(quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE), []);
   let obj3 = quest(sourceQuestContent[10]);
   const getQuestImpressionId = quest(sourceQuestContent[12]).useGetQuestImpressionId();
-  const obj4 = quest(sourceQuestContent[12]);
+  let obj4 = quest(sourceQuestContent[12]);
   const externalCtaLabel = quest(sourceQuestContent[13]).getExternalCtaLabel(quest);
   if (flag) {
     flag = tmp(tmp2[14]).isShareableQuest(quest.config);
@@ -136,7 +136,7 @@ export default noop.memo(function QuestContextMenu(children) {
     const intl = util.intl;
     obj2.label = intl.string(util.t.GcsZKJ);
     obj2.action = callback2;
-    obj2.iconSource = _modDef17103;
+    obj2.iconSource = _modDef17117;
     items[1] = obj2;
     if (flag) {
       const obj3 = { label: null, IconComponent: null, action: null };
@@ -155,9 +155,15 @@ export default noop.memo(function QuestContextMenu(children) {
   const items7 = [quest, callback3, callback4];
   memo1 = handleProgress.useMemo(() => {
     if (obj.isConsoleQuest(quest)) {
-      const obj2 = { label: "Start Console Heartbeat", action: callback3 };
+      const obj2 = { label: null, action: null };
+      const intl = util.intl;
+      obj2.label = intl.string(util.t["1VnJY9"]);
+      obj2.action = callback3;
       items = [obj2, ];
-      const obj3 = { label: "Stop Console Heartbeat", action: callback4 };
+      const obj3 = { label: null, action: null };
+      const intl2 = util.intl;
+      obj3.label = intl2.string(util.t.NFFOs1);
+      obj3.action = callback4;
       items[1] = obj3;
       let items1 = items;
     } else {
@@ -167,28 +173,43 @@ export default noop.memo(function QuestContextMenu(children) {
   }, items7);
   const items8 = [memo1, handleComplete, handleResetDismissibilityClick, handleProgress, handleResetStatusClick, handleResetHasBeenSeenClick, quest.id];
   memo2 = handleProgress.useMemo(() => {
-    items = [
-      {
-        label: "Set Random Quest Progress",
-        action() {
-          return handleProgress(0.9 * Math.random() + 0.03);
-        }
-      },
-      { label: "Complete Quest", action: handleComplete },
-      { label: "Reset Quest", action: handleResetStatusClick },
-      { label: "Reset Dismissibility", action: handleResetDismissibilityClick },
-      { label: "Reset Quest Seen", action: handleResetHasBeenSeenClick },
-
-    ];
-    items[HermesBuiltin.arraySpread(memo1, 5)] = {
-      label: "Copy Quest ID",
-      action() {
-        return quest(sourceQuestContent[28]).copy(id.id);
-      }
+    const obj = { label: null, action: null };
+    const intl = util.intl;
+    obj.label = intl.string(util.t.LT8Yck);
+    obj.action = function action() {
+      return handleProgress(0.9 * Math.random() + 0.03);
     };
+    items = [obj, , , , , ];
+    const obj2 = { label: null, action: null };
+    const intl2 = util.intl;
+    obj2.label = intl2.string(util.t.jQEfRT);
+    obj2.action = handleComplete;
+    items[1] = obj2;
+    const obj3 = { label: null, action: null };
+    const intl3 = util.intl;
+    obj3.label = intl3.string(util.t.taqkwK);
+    obj3.action = handleResetStatusClick;
+    items[2] = obj3;
+    const obj4 = { label: null, action: null };
+    const intl4 = util.intl;
+    obj4.label = intl4.string(util.t.JF6W66);
+    obj4.action = handleResetDismissibilityClick;
+    items[3] = obj4;
+    const obj5 = { label: null, action: null };
+    const intl5 = util.intl;
+    obj5.label = intl5.string(util.t["2noI/e"]);
+    obj5.action = handleResetHasBeenSeenClick;
+    items[4] = obj5;
+    const obj6 = { label: null, action: null };
+    const intl6 = util.intl;
+    obj6.label = intl6.string(util.t.oisrFi);
+    obj6.action = function action() {
+      return quest(sourceQuestContent[28]).copy(id.id);
+    };
+    items[HermesBuiltin.arraySpread(memo1, 5)] = obj6;
     return items;
   }, items8);
-  const obj5 = quest(sourceQuestContent[13]);
+  let obj5 = quest(sourceQuestContent[13]);
   shouldShowQuestPreviewOverrides = quest(sourceQuestContent[9]).useShouldShowQuestPreviewOverrides(quest);
   const items9 = [handleOverridePreviewClick, quest.id, ];
   let id;
@@ -197,12 +218,11 @@ export default noop.memo(function QuestContextMenu(children) {
   }
   items9[2] = id;
   memo3 = handleProgress.useMemo(() => {
-    const obj = {
-      label: "Show in Quest Bar",
-      action() {
-        return handleOverridePreviewClick(quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE);
-      },
-      IconComponent: null
+    const obj = { label: null, action: null, IconComponent: null };
+    const intl = util.intl;
+    obj.label = intl.string(util.t.UW1Eqt);
+    obj.action = function action() {
+      return handleOverridePreviewClick(quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE);
     };
     let id;
     if (stateFromStores != null) {

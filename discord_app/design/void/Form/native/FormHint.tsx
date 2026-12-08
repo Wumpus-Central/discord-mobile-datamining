@@ -1,16 +1,16 @@
-// === Module 8190: FormHint ===
+// === Module 8197: FormHint ===
 
-// Module 8190 (FormHint)
+// Module 8197 (FormHint)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import RedesignCompat from "RedesignCompat" /* 6890 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import RedesignCompat from "RedesignCompat" /* 6893 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Platform = fn(17).Platform;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { formHintText: { fontSize: 14, marginBottom: 0, color: nativeDefault.colors.TEXT_MUTED }, redesignHorizontalPadding: { paddingHorizontal: 12 }, horizonatalPadding: { paddingHorizontal: 16 } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);

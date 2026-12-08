@@ -1,16 +1,16 @@
-// === Module 13431: usePowerupActiveStatus ===
+// === Module 13441: usePowerupActiveStatus ===
 
-// Module 13431 (usePowerupActiveStatus)
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
+// Module 13441 (usePowerupActiveStatus)
+import GuildStore from "GuildStore" /* 5060 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8463 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const GuildPowerupsConstants = fn(8457);
+const GuildPowerupsConstants = fn(8464);
 ({ GUILD_POWERUP_TIER_3_OVERRIDDEN_SKUS: closure_4, PowerupActiveStatusType: hasOwnProperty, POWERUPS_INCLUDED_IN_LEVEL: closure_6, BOOSTING_TIER_TO_LEVEL_SKU_ID: metroImportDefault } = GuildPowerupsConstants);
 const GuildFeatures = fn(1071).GuildFeatures;
-let closure_9 = fn(8458).GAME_SERVER_POWERUP_SKU_ID;
+let closure_9 = fn(8465).GAME_SERVER_POWERUP_SKU_ID;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/usePowerupActiveStatus.tsx");
 
@@ -57,7 +57,7 @@ export default function usePowerupActiveStatus(arg0, arg1) {
         if (null != stateFromStores) {
           if (null != unlockedPowerups) {
             if (null == timestampProducer[skuId.skuId]) {
-              let obj = { isActiveFromLevel: false, levelEntitlement: "fileFinishedImporting", levelPowerup: "AnalyticEvents" };
+              let obj = { isActiveFromLevel: false, levelEntitlement: "fileBytes", levelPowerup: "AnalyticEvents" };
             } else {
               let tmp4;
               if (null != metroImportDefault[tmp22]) {
@@ -110,11 +110,11 @@ export default function usePowerupActiveStatus(arg0, arg1) {
           return obj3;
         }
       }
-      obj = { isActiveFromLevel: false, levelEntitlement: "fileFinishedImporting", levelPowerup: "AnalyticEvents" };
+      obj = { isActiveFromLevel: false, levelEntitlement: "fileBytes", levelPowerup: "AnalyticEvents" };
     }
   });
   if (mapped.length <= 0) {
-    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "JSON" };
+    let obj3 = { type: constants.INACTIVE, sourceEntitlement: "t", sourcePowerup: "fileBytes" };
     let first = obj3;
   } else {
     first = mapped[0];
@@ -162,7 +162,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
         if (null != stateFromStores) {
           if (null != unlockedPowerups) {
             if (null == timestampProducer[skuId.skuId]) {
-              let obj = { isActiveFromLevel: false, levelEntitlement: "fileFinishedImporting", levelPowerup: "AnalyticEvents" };
+              let obj = { isActiveFromLevel: false, levelEntitlement: "fileBytes", levelPowerup: "AnalyticEvents" };
             } else {
               let tmp4;
               if (null != metroImportDefault[tmp22]) {
@@ -215,7 +215,7 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
           return obj3;
         }
       }
-      obj = { isActiveFromLevel: false, levelEntitlement: "fileFinishedImporting", levelPowerup: "AnalyticEvents" };
+      obj = { isActiveFromLevel: false, levelEntitlement: "fileBytes", levelPowerup: "AnalyticEvents" };
     }
   });
 }

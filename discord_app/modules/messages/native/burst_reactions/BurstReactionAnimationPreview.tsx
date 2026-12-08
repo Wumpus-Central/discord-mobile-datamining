@@ -1,8 +1,8 @@
-// === Module 11472: BurstReactionAnimationPreview ===
+// === Module 11482: BurstReactionAnimationPreview ===
 
-// Module 11472 (BurstReactionAnimationPreview)
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8389 */;
-import BurstReactionAnimationDefault from "BurstReactionAnimation" /* 11473 */;
+// Module 11482 (BurstReactionAnimationPreview)
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8396 */;
+import BurstReactionAnimationDefault from "BurstReactionAnimation" /* 11483 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

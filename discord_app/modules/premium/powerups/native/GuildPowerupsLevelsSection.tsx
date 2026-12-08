@@ -1,10 +1,10 @@
-// === Module 13480: GuildPowerupsLevelsSection ===
+// === Module 13490: GuildPowerupsLevelsSection ===
 
-// Module 13480 (GuildPowerupsLevelsSection)
+// Module 13490 (GuildPowerupsLevelsSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import MarketingCardsScroller from "MarketingCardsScroller" /* 13481 */;
-import GuildPowerupsLevelCardDefault from "GuildPowerupsLevelCard" /* 13482 */;
+import MarketingCardsScroller from "MarketingCardsScroller" /* 13491 */;
+import GuildPowerupsLevelCardDefault from "GuildPowerupsLevelCard" /* 13492 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ let num = 325;
 if (PlatformUtils.isIOS()) {
   num = 300;
 }
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj3 = { cardContainer: { width: 250, marginEnd: PX_16, flex: 1 }, scroller: { height: num, paddingBottom: nativeDefault.space.PX_8 }, scrollerContent: null };
 const obj4 = { height: num, paddingBottom: nativeDefault.space.PX_8 };
 obj3.scrollerContent = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -42,11 +42,11 @@ export default function GuildPowerupsLevelsSection(arg0) {
   }, []);
   const obj2 = { title: null, description: null };
   const intl = util.intl;
-  obj2.title = intl.string(listings(2906)["TXY/b0"]);
+  obj2.title = intl.string(listings(2908)["TXY/b0"]);
   const intl2 = util.intl;
-  obj2.description = intl2.string(listings(2906).aJv4PB);
-  const items1 = [closure_5(listings(13469), obj2), ];
-  const tmp3 = listings(13469);
+  obj2.description = intl2.string(listings(2908).aJv4PB);
+  const items1 = [closure_5(listings(13479), obj2), ];
+  const tmp3 = listings(13479);
   items1[1] = closure_5(MarketingCardsScroller.MarketingCardsScroller, {
     cardMarginRight: PX_16,
     cardWidth: 250,

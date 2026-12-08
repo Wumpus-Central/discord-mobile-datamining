@@ -1,18 +1,18 @@
-// === Module 12860: createChannelStream ===
+// === Module 12870: createChannelStream ===
 
-// Module 12860 (createChannelStream)
+// Module 12870 (createChannelStream)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import UnlinkedGamePlayerPlaceholders from "UnlinkedGamePlayerPlaceholders" /* 8402 */;
-import isNewMessageGroupDefault from "isNewMessageGroup" /* 11898 */;
-import tryInjectMessage from "tryInjectMessage" /* 12861 */;
-import PushFeedbackStore from "PushFeedbackStore" /* 11739 */;
-import EditMessageStore from "EditMessageStore" /* 11741 */;
-import UploadStore from "UploadStore" /* 8374 */;
+import UnlinkedGamePlayerPlaceholders from "UnlinkedGamePlayerPlaceholders" /* 8409 */;
+import isNewMessageGroupDefault from "isNewMessageGroup" /* 11907 */;
+import tryInjectMessage from "tryInjectMessage" /* 12871 */;
+import PushFeedbackStore from "PushFeedbackStore" /* 11748 */;
+import EditMessageStore from "EditMessageStore" /* 11750 */;
+import UploadStore from "UploadStore" /* 8381 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const RowGeneratorConstants = fn(8347);
+const RowGeneratorConstants = fn(8354);
 ({ Changeset: closure_6, LoadingType: metroImportDefault, RowType: closure_8, SeparatorType: closure_9 } = RowGeneratorConstants);
 const MessageFlags = fn(1071).MessageFlags;
 const size = fn(2);
@@ -25,7 +25,7 @@ export default function createChannelStream(roleStyle) {
   const forceRender = roleStyle.forceRender;
   ({ updateMessageIds: closure_11, isResourceChannel: closure_12, unloadableContentEntryMessageIds: closure_13 } = roleStyle);
   let items1;
-  length = undefined;
+  let length;
   function unreadFilter(id) {
     if (require.isForumPost()) {
       let tmp4 = tmp2;

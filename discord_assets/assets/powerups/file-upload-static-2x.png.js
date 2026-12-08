@@ -1,6 +1,6 @@
-// === Module 18323: ? ===
+// === Module 18337: ? ===
 
-// Module 18323
+// Module 18337
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/powerups/file-upload-static-2x.png.js");

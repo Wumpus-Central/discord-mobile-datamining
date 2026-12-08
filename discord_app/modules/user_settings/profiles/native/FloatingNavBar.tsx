@@ -1,13 +1,13 @@
-// === Module 16533: FloatingNavBar ===
+// === Module 16546: FloatingNavBar ===
 
-// Module 16533 (FloatingNavBar)
+// Module 16546 (FloatingNavBar)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import native from "native" /* 5247 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import native2 from "native" /* 9092 */;
-import useUserProfileFloatingNavBarColorsDefault from "useUserProfileFloatingNavBarColors" /* 9623 */;
+import native from "native" /* 5250 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import native2 from "native" /* 9100 */;
+import useUserProfileFloatingNavBarColorsDefault from "useUserProfileFloatingNavBarColors" /* 9631 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const rect = { top: nativeDefault.space.PX_4, bottom: nativeDefault.space.PX_4 };
-let createStyles = fn(5186);
+let createStyles = fn(5189);
 let closure_9 = createStyles.createStyles((arg0, backgroundColor, borderColor) => {
   const obj = { wrap: null, scrim: null, bar: null };
   const obj2 = {};
@@ -48,9 +48,9 @@ let closure_9 = createStyles.createStyles((arg0, backgroundColor, borderColor) =
   obj.bar = { marginBottom: nativeDefault.space.PX_4 + arg0, maxWidth: "100%", padding: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.lg, backgroundColor, borderColor, borderWidth: 1, flexDirection: "row" };
   return obj;
 });
-createStyles = fn(5186);
+createStyles = fn(5189);
 let closure_10 = createStyles.createStyles({ tabList: { flexDirection: "row", flexShrink: 1 } });
-createStyles = fn(5186);
+createStyles = fn(5189);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = { width: 72, flexShrink: 1, minHeight: 48, borderRadius: nativeDefault.modules.button.BORDER_RADIUS, backgroundColor: null, alignItems: "center", justifyContent: "center" };
   let prop;

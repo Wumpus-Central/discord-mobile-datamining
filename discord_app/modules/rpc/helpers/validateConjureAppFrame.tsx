@@ -1,14 +1,14 @@
-// === Module 16271: validateConjureAppFrame ===
+// === Module 16284: validateConjureAppFrame ===
 
-// Module 16271 (validateConjureAppFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import RPCErrorDefault from "RPCError" /* 7733 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7832 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 12153 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16272 */;
+// Module 16284 (validateConjureAppFrame)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
+import RPCErrorDefault from "RPCError" /* 7737 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7836 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 12163 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16285 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 require = fn;
 const RPCErrors = fn(1071).RPCErrors;

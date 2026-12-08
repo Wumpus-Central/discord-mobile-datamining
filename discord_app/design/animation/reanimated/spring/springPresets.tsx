@@ -1,8 +1,8 @@
-// === Module 5725: springPresets ===
+// === Module 5728: springPresets ===
 
-// Module 5725 (springPresets)
+// Module 5728 (springPresets)
 import _mod1658 from "module_1658" /* 1658 */;
-import SUBTLE_SPRING from "SUBTLE_SPRING" /* 5726 */;
+import SUBTLE_SPRING from "SUBTLE_SPRING" /* 5729 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/animation/reanimated/spring/springPresets.tsx");

@@ -1,8 +1,8 @@
-// === Module 9397: OpenCriticRatingCircle ===
+// === Module 9405: OpenCriticRatingCircle ===
 
-// Module 9397 (OpenCriticRatingCircle)
+// Module 9405 (OpenCriticRatingCircle)
 import jsxProd from "jsxProd" /* 21 */;
-import inlineStyles from "inlineStyles" /* 8041 */;
+import inlineStyles from "inlineStyles" /* 8048 */;
 import size from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;

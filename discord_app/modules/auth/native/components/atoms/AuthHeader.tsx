@@ -1,14 +1,14 @@
-// === Module 7292: AuthHeader ===
+// === Module 7295: AuthHeader ===
 
-// Module 7292 (AuthHeader)
+// Module 7295 (AuthHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5792 */;
+import TextStyles from "TextStyles" /* 5795 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { header: null };
 const obj3 = {};
 const merged = Object.assign(TextStyles(fn(1071).Fonts.DISPLAY_EXTRABOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 24));

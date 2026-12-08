@@ -1,8 +1,8 @@
-// === Module 12791: CheckpointNumberUtils ===
+// === Module 12801: CheckpointNumberUtils ===
 
-// Module 12791 (CheckpointNumberUtils)
+// Module 12801 (CheckpointNumberUtils)
 import util from "util" /* 1113 */;
-import _modDef3558 from "module_3558" /* 3558 */;
+import _modDef3560 from "module_3560" /* 3560 */;
 import FunctionUtils from "FunctionUtils" /* 2166 */;
 import size from "module_2" /* 2 */;
 
@@ -21,27 +21,27 @@ export function formatCheckpointStatAccessibilityLabel(messages, rounded) {
     const obj2 = { duration: null };
     const intl7 = util.intl;
     const obj3 = { minutes: rounded };
-    obj2.duration = intl7.formatToPlainString(_modDef3558.x7PkHm, obj3);
-    return intl6.formatToPlainString(_modDef3558.lw35aH, obj2);
+    obj2.duration = intl7.formatToPlainString(_modDef3560.x7PkHm, obj3);
+    return intl6.formatToPlainString(_modDef3560.lw35aH, obj2);
   } else if ("messages" === messages) {
     const intl5 = util.intl;
     const obj4 = { count: rounded };
-    return intl5.formatToPlainString(_modDef3558.IdRUAC, obj4);
+    return intl5.formatToPlainString(_modDef3560.IdRUAC, obj4);
   } else if ("topServerDays" === messages) {
     const intl4 = util.intl;
     const obj5 = { days: rounded };
-    return intl4.formatToPlainString(_modDef3558.MpSH8v, obj5);
+    return intl4.formatToPlainString(_modDef3560.MpSH8v, obj5);
   } else if ("emoji" === messages) {
     const intl3 = util.intl;
     const obj6 = { count: rounded };
-    return intl3.formatToPlainString(_modDef3558["36qpUG"], obj6);
+    return intl3.formatToPlainString(_modDef3560["36qpUG"], obj6);
   } else if ("games" === messages) {
     const intl2 = util.intl;
     const obj7 = { count: rounded };
-    return intl2.formatToPlainString(_modDef3558.z72P4t, obj7);
+    return intl2.formatToPlainString(_modDef3560.z72P4t, obj7);
   } else if ("gameDays" === messages) {
     const intl = util.intl;
     const obj = { days: rounded };
-    return intl.formatToPlainString(_modDef3558.LYcKX7, obj);
+    return intl.formatToPlainString(_modDef3560.LYcKX7, obj);
   }
 }

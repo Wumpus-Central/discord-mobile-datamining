@@ -1,6 +1,6 @@
-// === Module 12610: ? ===
+// === Module 12620: ? ===
 
-// Module 12610
+// Module 12620
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_base_14_butter.webp.js");

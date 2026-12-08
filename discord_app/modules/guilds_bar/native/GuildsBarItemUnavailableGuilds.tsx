@@ -1,18 +1,18 @@
-// === Module 18578: GuildsBarItemUnavailableGuilds ===
+// === Module 18591: GuildsBarItemUnavailableGuilds ===
 
-// Module 18578 (GuildsBarItemUnavailableGuilds)
+// Module 18591 (GuildsBarItemUnavailableGuilds)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import _modDef18567 from "module_18567" /* 18567 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5618 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import _modDef18580 from "module_18580" /* 18580 */;
 import noop from "module_19" /* 19 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6045 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6048 */;
 
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj = { unavailableGuilds: { marginTop: nativeDefault.modules.mobile.GUILD_BAR_ITEM_PADDING, justifyContent: "center", alignItems: "center" }, unavailableGuildsIcon: null };
 let size = { width: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE, height: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE };
 obj.unavailableGuildsIcon = size;
@@ -40,8 +40,8 @@ export default noop.memo(function GuildsBarItemUnavailableGuilds() {
       AlertActionCreatorsDefault.show(obj2);
     };
     obj2.style = tmp.unavailableGuilds;
-    const obj4 = { style: tmp.unavailableGuildsIcon, source: _modDef18567 };
-    obj2.children = jsx(FastImageDefault, { style: tmp.unavailableGuildsIcon, source: _modDef18567 });
+    const obj4 = { style: tmp.unavailableGuildsIcon, source: _modDef18580 };
+    obj2.children = jsx(FastImageDefault, { style: tmp.unavailableGuildsIcon, source: _modDef18580 });
     tmp5 = <Pressable accessibilityRole="button" accessibilityLabel={null} onPress={null} style={null}>{null}</Pressable>;
   }
   return tmp5;

@@ -1,14 +1,14 @@
-// === Module 8775: ProfileFrameSamplePreview ===
+// === Module 8783: ProfileFrameSamplePreview ===
 
-// Module 8775 (ProfileFrameSamplePreview)
+// Module 8783 (ProfileFrameSamplePreview)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import _modDef6868 from "module_6868" /* 6868 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 8776 */;
-import ProfileFrameDefault from "ProfileFrame" /* 8777 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8782 */;
-import _modDef8790 from "module_8790" /* 8790 */;
+import useToken from "useToken" /* 5702 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import _modDef6871 from "module_6871" /* 6871 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8784 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8785 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8790 */;
+import _modDef8798 from "module_8798" /* 8798 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,11 +17,11 @@ function filterLayer(responsive) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const UserProfileThemeTypes = fn(7661).UserProfileThemeTypes;
+const UserProfileThemeTypes = fn(7665).UserProfileThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
-let obj2 = { profileFrameContainer: { flex: 1 }, profileContainer: { flex: 1, overflow: "hidden", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.xs }, sampleProfile: { width: "100%", aspectRatio: fn(8752).SAMPLE_PROFILE_ASPECT_RATIO } };
+const createStyles = fn(5189);
+let obj2 = { profileFrameContainer: { flex: 1 }, profileContainer: { flex: 1, overflow: "hidden", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.xs }, sampleProfile: { width: "100%", aspectRatio: fn(8760).SAMPLE_PROFILE_ASPECT_RATIO } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/profile_frames/native/previews/ProfileFrameSamplePreview.tsx");
@@ -72,8 +72,8 @@ export default function ProfileFrameSamplePreview(previewWidth) {
   const obj7 = { style: { position: "absolute", top: overflowTop, bottom: overflowBottom, left: 0, width: overflowHorizontal, backgroundColor: "black" } };
   const obj8 = { style: { position: "absolute", top: overflowTop, bottom: overflowBottom, right: 0, width: overflowHorizontal, backgroundColor: "black" } };
   const obj9 = { style: { position: "absolute", top: overflowTop - xs, left: overflowHorizontal - xs, width: 2 * xs, height: 2 * xs, borderRadius: xs, backgroundColor: "black" } };
-  tmp13 = _modDef6868;
-  obj18.uri = _modDef8790;
+  tmp13 = _modDef6871;
+  obj18.uri = _modDef8798;
   obj17.source = obj18;
   obj17.style = tmp.sampleProfile;
   obj16.children = timestampProducer(FastImageDefault, obj17);

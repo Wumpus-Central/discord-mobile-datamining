@@ -1,12 +1,12 @@
-// === Module 18992: ConjureLinkedAppConnector ===
+// === Module 19005: ConjureLinkedAppConnector ===
 
-// Module 18992 (ConjureLinkedAppConnector)
+// Module 19005 (ConjureLinkedAppConnector)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import timingPresets from "timingPresets" /* 6639 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import timingPresets from "timingPresets" /* 6642 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 
 const require = globalThis.__r;
 const _modDef1658 = _mod1658;
@@ -20,7 +20,7 @@ const PX_40 = nativeDefault.space.PX_40;
 const PX_12 = nativeDefault.space.PX_12;
 const PX_6 = nativeDefault.space.PX_6;
 let closure_8 = PX_40 - PX_6;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { connector: { width: PX_40, height: PX_12, flexShrink: 0 }, line: null, headStart: null, headEnd: null, packet: null };
 const rect = { position: "absolute", left: 0, right: 0, top: PX_12 / 2, height: 2 * StyleSheet.hairlineWidth, backgroundColor: nativeDefault.colors.ICON_MUTED };
 obj2.line = rect;
@@ -97,7 +97,7 @@ export default function ConjureLinkedAppConnector(flow) {
   if ("gets" === flow) {
     let obj6 = { style: tmp.headStart, children: null };
     let obj7 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    obj6.children = closure_6(tmp2(18993).ChevronSmallLeftIcon, obj7);
+    obj6.children = closure_6(tmp2(19006).ChevronSmallLeftIcon, obj7);
     let tmp15Result = closure_6(closure_4, obj6);
   } else {
     tmp15Result = null;
@@ -106,7 +106,7 @@ export default function ConjureLinkedAppConnector(flow) {
   if ("sends" === flow) {
     const obj8 = { style: tmp.headEnd, children: null };
     const obj9 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    obj8.children = closure_6(tmp2(7662).ChevronSmallRightIcon, obj9);
+    obj8.children = closure_6(tmp2(7666).ChevronSmallRightIcon, obj9);
     let tmp15Result3 = closure_6(closure_4, obj8);
   } else {
     tmp15Result3 = null;

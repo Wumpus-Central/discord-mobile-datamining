@@ -1,7 +1,7 @@
-// === Module 8928: ICYMIExperiment ===
+// === Module 8936: ICYMIExperiment ===
 
-// Module 8928 (ICYMIExperiment)
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8920 */;
+// Module 8936 (ICYMIExperiment)
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8928 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;

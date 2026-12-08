@@ -1,6 +1,6 @@
-// === Module 6622: IPCEvents ===
+// === Module 6625: IPCEvents ===
 
-// Module 6622 (IPCEvents)
+// Module 6625 (IPCEvents)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/discord-native-types/IPCEvents.tsx");

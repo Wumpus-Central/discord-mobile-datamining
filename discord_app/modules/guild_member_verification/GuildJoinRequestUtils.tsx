@@ -1,7 +1,7 @@
-// === Module 5221: GuildJoinRequestUtils ===
+// === Module 5224: GuildJoinRequestUtils ===
 
-// Module 5221 (GuildJoinRequestUtils)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
+// Module 5224 (GuildJoinRequestUtils)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5225 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_member_verification/GuildJoinRequestUtils.tsx");

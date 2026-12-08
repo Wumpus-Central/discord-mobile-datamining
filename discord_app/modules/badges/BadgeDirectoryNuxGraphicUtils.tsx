@@ -1,9 +1,9 @@
-// === Module 15746: BadgeDirectoryNuxGraphicUtils ===
+// === Module 15759: BadgeDirectoryNuxGraphicUtils ===
 
-// Module 15746 (BadgeDirectoryNuxGraphicUtils)
+// Module 15759 (BadgeDirectoryNuxGraphicUtils)
 import _slicedToArray from "module_32" /* 32 */;
 
-let items = [fn(8715).BadgeId.STREAMING, fn(8715).BadgeId.GAME_VARIETY, fn(8715).BadgeId.GAME_TIME, fn(8715).BadgeId.ACCOUNT_AGE];
+let items = [fn(8723).BadgeId.STREAMING, fn(8723).BadgeId.GAME_VARIETY, fn(8723).BadgeId.GAME_TIME, fn(8723).BadgeId.ACCOUNT_AGE];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/badges/BadgeDirectoryNuxGraphicUtils.tsx");
 

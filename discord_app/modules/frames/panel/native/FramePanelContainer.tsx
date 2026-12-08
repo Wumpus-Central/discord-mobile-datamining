@@ -1,14 +1,14 @@
-// === Module 19885: FramePanelContainer ===
+// === Module 19898: FramePanelContainer ===
 
-// Module 19885 (FramePanelContainer)
-import WakeLockDefault from "WakeLock" /* 13577 */;
-import FramePanelControllerDefault from "FramePanelController" /* 19886 */;
-import FramePanelUIDefault from "FramePanelUI" /* 19888 */;
+// Module 19898 (FramePanelContainer)
+import WakeLockDefault from "WakeLock" /* 13587 */;
+import FramePanelControllerDefault from "FramePanelController" /* 19899 */;
+import FramePanelUIDefault from "FramePanelUI" /* 19901 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5381 */;
+import FramesStore from "FramesStore" /* 5384 */;
 
 const require = fn;
-const isLaunched = fn(5382).isLaunched;
+const isLaunched = fn(5385).isLaunched;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);

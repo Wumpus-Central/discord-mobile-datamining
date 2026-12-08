@@ -1,7 +1,7 @@
-// === Module 20168: Safe ===
+// === Module 20181: Safe ===
 
-// Module 20168 (Safe)
-import passThrough_mod from "passThrough" /* 20169 */;
+// Module 20181 (Safe)
+import passThrough_mod from "passThrough" /* 20182 */;
 import size from "module_2" /* 2 */;
 
 const obj = { asIterable: passThrough.asIterable, captureMessageData: passThrough.captureMessageData, Array: null, Map: null, Set: null, WeakMap: null, WeakSet: null, Function: null, Event: null, KeyboardEvent: null, NavigateEvent: null, NavigationDestination: null, URL: null, EventTarget: null, MessageEvent: null, PageTransitionEvent: null, MessageChannel: null, MessagePort: null, Document: null, DocumentFragment: null, HTMLTemplateElement: null, DOMParser: null, Node: null, HTMLElement: null, Element: null, Attr: null, NodeList: null, Worker: null, Blob: null, String: null, HTMLMediaElement: null, MediaStream: null, AudioNode: null, BaseAudioContext: null, OfflineAudioContext: null, GainNode: null, AudioParam: null, AnalyserNode: null, Window: null, Object: null, ObjectURL: null, Math: null, Reflect: null, Symbol: null, Crypto: null, Constructor: null };
@@ -38,7 +38,7 @@ obj.MessageChannel = passThrough.protectPrototype("MessageChannel", ["port1", "p
 let passThrough = passThrough_mod;
 obj.MessagePort = passThrough.protectPrototype("MessagePort", ["close", "onmessage", "postMessage"]);
 let passThrough = passThrough_mod;
-obj.Document = passThrough.protectPrototype("Document", ["defaultView", "documentElement", "querySelectorAll"]);
+obj.Document = passThrough.protectPrototype("Document", ["defaultView", "documentElement", "hasFocus", "querySelectorAll"]);
 let passThrough = passThrough_mod;
 obj.DocumentFragment = passThrough.protectPrototype("DocumentFragment", ["querySelectorAll"]);
 let passThrough = passThrough_mod;
@@ -78,7 +78,7 @@ obj.AudioParam = passThrough.protectPrototype("AudioParam", ["value"]);
 let passThrough = passThrough_mod;
 obj.AnalyserNode = passThrough.protectPrototype("AnalyserNode", ["fftSize", "getFloatTimeDomainData"]);
 let passThrough = passThrough_mod;
-obj.Window = passThrough.protectWindow(["clearInterval", "closed", "length", "location", "opener", "origin", "parent", "postMessage", "setInterval", "speechSynthesis", "top"]);
+obj.Window = passThrough.protectWindow(["clearInterval", "closed", "document", "length", "location", "opener", "origin", "parent", "postMessage", "setInterval", "speechSynthesis", "top"]);
 let passThrough = passThrough_mod;
 obj.Object = passThrough.protectStatics("Object", ["defineProperty", "getOwnPropertyDescriptor", "getOwnPropertyNames", "getPrototypeOf", "hasOwn", "keys", "setPrototypeOf"]);
 let passThrough = passThrough_mod;

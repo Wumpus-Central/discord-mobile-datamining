@@ -1,11 +1,11 @@
-// === Module 19685: MessageRequestsPreviewScreen ===
+// === Module 19698: MessageRequestsPreviewScreen ===
 
-// Module 19685 (MessageRequestsPreviewScreen)
-import MessageManagerDefault from "MessageManager" /* 8975 */;
-import ChatViewDefault from "ChatView" /* 11574 */;
-import RestrictedMessageRequestPreviewDefault from "RestrictedMessageRequestPreview" /* 19686 */;
+// Module 19698 (MessageRequestsPreviewScreen)
+import MessageManagerDefault from "MessageManager" /* 8983 */;
+import ChatViewDefault from "ChatView" /* 11583 */;
+import RestrictedMessageRequestPreviewDefault from "RestrictedMessageRequestPreview" /* 19699 */;
 import noop from "module_19" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
 
 const require = fn;
 const ME = fn(1071).ME;
@@ -17,7 +17,7 @@ export default function MessageRequestsScreen(route) {
   const channelId = route.route.params.channelId;
   const ref = noop.useRef(null);
   items = [channelId];
-  const isMessageRequestRestrictedViewer = channelId(13353).useIsMessageRequestRestrictedViewer();
+  const isMessageRequestRestrictedViewer = channelId(13363).useIsMessageRequestRestrictedViewer();
   const effect = noop.useEffect(() => {
     const obj = MessageManagerDefault;
     const messages = obj.fetchMessages({ channelId, messageId: ReadStateStore.lastMessageId(channelId) });
@@ -31,5 +31,5 @@ export default function MessageRequestsScreen(route) {
     tmp5Result = jsx(ChatViewDefault, { guildId: tmp6, channelId, chatInputRef: ref, HACK_fixModalInteraction: true, screenIndex: "message-request" });
   }
   obj2.children = tmp5Result;
-  return jsx(channelId(10825).ChannelContainer, { guildId: ME, channelId, children: null });
+  return jsx(channelId(10835).ChannelContainer, { guildId: ME, channelId, children: null });
 };

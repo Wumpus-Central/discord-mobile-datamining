@@ -1,6 +1,6 @@
-// === Module 19032: ConjureMcpUiExperiment ===
+// === Module 19045: ConjureMcpUiExperiment ===
 
-// Module 19032 (ConjureMcpUiExperiment)
+// Module 19045 (ConjureMcpUiExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

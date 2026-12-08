@@ -1,16 +1,16 @@
-// === Module 20528: useCommandPermissionList ===
+// === Module 20541: useCommandPermissionList ===
 
-// Module 20528 (useCommandPermissionList)
+// Module 20541 (useCommandPermissionList)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8245 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8251 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8252 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8253 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildRoleStore from "GuildRoleStore" /* 5095 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -31,8 +31,8 @@ export default function useCommandPermissionList(arg0, arg1, arg2) {
   const items1 = [arg0, arg1, stateFromStores];
   const items2 = [arg2];
   const sortedOverwrites = first.useMemo(() => {
-    closure_0 = closure_0(8244).allChannelsSentinel(closure_0);
-    let obj = closure_0(8244);
+    closure_0 = closure_0(8251).allChannelsSentinel(closure_0);
+    let obj = closure_0(8251);
     dependencyMap = stateFromStores.toReversed().reduce((acc, id, index) => {
       acc[id.id] = index;
       return acc;
@@ -126,12 +126,12 @@ export default function useCommandPermissionList(arg0, arg1, arg2) {
     });
     const mapped = found.map((id) => id.id);
     if (0 !== mapped.length) {
-      const membersById = dependencyMap(6580).requestMembersById(mapped, mapped, false);
+      const membersById = dependencyMap(6583).requestMembersById(mapped, mapped, false);
       closure_5((arg0) => {
         items = [...mapped];
         return new Set(items);
       });
-      const obj = dependencyMap(6580);
+      const obj = dependencyMap(6583);
     }
   }, items4);
   return { sortedOverwrites, onRemove, onChange };

@@ -1,6 +1,6 @@
-// === Module 7820: ConjurePerfTraceLayout ===
+// === Module 7824: ConjurePerfTraceLayout ===
 
-// Module 7820 (ConjurePerfTraceLayout)
+// Module 7824 (ConjurePerfTraceLayout)
 import _slicedToArray from "module_32" /* 32 */;
 
 let require = fn;
@@ -432,7 +432,7 @@ export function visiblePerfTraceRows(key, arg1) {
 }
 export function overviewView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f93391 = (depth) => {
+  const f93502 = (depth) => {
     let tmp = depth.depth > 0;
     if (tmp) {
       const children = depth.children;
@@ -444,7 +444,7 @@ export function overviewView(children) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f93407(children);
+      tmp = f93518(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -473,7 +473,7 @@ export function extendView(collapsed, memo, current) {
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f93407(children);
+      tmp = f93518(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -508,12 +508,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   const obj = { collapsed: new Set(), revealed: null };
-  const f93406 = () => true;
+  const f93517 = () => true;
   const set1 = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f93407(children);
+      tmp = f93518(children);
     }
     if (tmp) {
       set.add(children.key);
@@ -529,12 +529,12 @@ export function expandedView(children) {
 }
 export function collapsedView(children) {
   const obj = { collapsed: null, revealed: null };
-  const f93407 = (depth) => depth.depth > 0;
+  const f93518 = (depth) => depth.depth > 0;
   set = new Set();
   function walk(children) {
     let tmp = children.children.length > 0;
     if (tmp) {
-      tmp = f93407(children);
+      tmp = f93518(children);
     }
     if (tmp) {
       set.add(children.key);

@@ -1,9 +1,9 @@
-// === Module 6510: findComponentMedia ===
+// === Module 6513: findComponentMedia ===
 
-// Module 6510 (findComponentMedia)
+// Module 6513 (findComponentMedia)
 import Server from "Server" /* 2122 */;
-import getComponentChildren from "getComponentChildren" /* 6125 */;
-import MediaTypes from "MediaTypes" /* 6126 */;
+import getComponentChildren from "getComponentChildren" /* 6128 */;
+import MediaTypes from "MediaTypes" /* 6129 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/findComponentMedia.tsx");

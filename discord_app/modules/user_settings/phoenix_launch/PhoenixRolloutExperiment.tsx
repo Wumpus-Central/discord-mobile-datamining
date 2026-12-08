@@ -1,6 +1,6 @@
-// === Module 20313: PhoenixRolloutExperiment ===
+// === Module 20326: PhoenixRolloutExperiment ===
 
-// Module 20313 (PhoenixRolloutExperiment)
+// Module 20326 (PhoenixRolloutExperiment)
 import ApexExperiment2 from "ApexExperiment" /* 1454 */;
 import _slicedToArray from "module_32" /* 32 */;
 
@@ -33,22 +33,23 @@ function parseRolloutVersion(config) {
     }
   }
 }
+let obj = { forcedClient: null };
+let obj2 = { 0: { forcedClient: null }, 1: { forcedClient: fn(17828).LaunchClient.PHOENIX }, 2: null };
+let obj3 = { forcedClient: fn(17828).LaunchClient.PHOENIX };
+obj2[2] = { forcedClient: fn(17828).LaunchClient.LEGACY };
 const ApexExperiment = fn(1454);
-let obj2 = { name: "2026-11-phoenix-rollout", kind: "user", defaultConfig: { forcedClient: null }, variations: null };
-let obj3 = { 0: { forcedClient: null }, 1: { forcedClient: fn(17814).LaunchClient.PHOENIX }, 2: null };
-const obj4 = { forcedClient: fn(17814).LaunchClient.PHOENIX };
-obj3[2] = { forcedClient: fn(17814).LaunchClient.LEGACY };
-obj2.variations = obj3;
-const apexExperiment = ApexExperiment.createApexExperiment(obj2);
+const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-phoenix-rollout", kind: "user", defaultConfig: obj, variations: obj2 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/PhoenixRolloutExperiment.tsx");
 
 export default apexExperiment;
+export const PHOENIX_ROLLOUT_DEFAULT_CONFIG = obj;
+export const PHOENIX_ROLLOUT_VARIATIONS = obj2;
 export { parseRolloutVersion };
-export function getPhoenixRolloutConfig(id, PhoenixRolloutManager) {
-  const forcedClient = apexExperiment.getConfig({ location: PhoenixRolloutManager }, { autoTrackExposure: false }).forcedClient;
+export function readRolloutConfig(getConfig, id, location) {
+  const forcedClient = getConfig.getConfig({ location }, { autoTrackExposure: false }).forcedClient;
   const ApexExperimentStore = ApexExperiment2.ApexExperimentStore;
-  const tmp = _slicedToArray(ApexExperimentStore.getConfigEvaluationAndAssignment("user", id, apexExperiment.definition.name), 2)[1];
+  const tmp = _slicedToArray(ApexExperimentStore.getConfigEvaluationAndAssignment("user", id, getConfig.definition.name), 2)[1];
   if (null != tmp) {
     if (true !== tmp.useAsEligibility) {
       const tmp3 = parseRolloutVersion(tmp.config);
@@ -62,4 +63,23 @@ export function getPhoenixRolloutConfig(id, PhoenixRolloutManager) {
     }
   }
   return { forcedClient };
+}
+export function getPhoenixRolloutConfig(id, PhoenixRolloutManager) {
+  const forcedClient = apexExperiment.getConfig({ location: PhoenixRolloutManager }, { autoTrackExposure: false }).forcedClient;
+  const ApexExperimentStore = ApexExperiment2.ApexExperimentStore;
+  const tmp = _slicedToArray(ApexExperimentStore.getConfigEvaluationAndAssignment("user", id, apexExperiment.definition.name), 2)[1];
+  if (null != tmp) {
+    if (true !== tmp.useAsEligibility) {
+      const tmp3 = parseRolloutVersion(tmp.config);
+      if (null == tmp3) {
+        const obj2 = { forcedClient };
+        let obj3 = obj2;
+      } else {
+        obj3 = { forcedClient, v: tmp3 };
+      }
+    }
+    return obj3;
+  }
+  obj3 = { forcedClient };
+  const obj = { location: PhoenixRolloutManager };
 }

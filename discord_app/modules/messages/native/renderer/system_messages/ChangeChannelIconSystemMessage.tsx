@@ -1,13 +1,13 @@
-// === Module 8427: ChangeChannelIconSystemMessage ===
+// === Module 8434: ChangeChannelIconSystemMessage ===
 
-// Module 8427 (ChangeChannelIconSystemMessage)
+// Module 8434 (ChangeChannelIconSystemMessage)
 import util from "util" /* 1113 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8396 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8410 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8403 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8410 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8412 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8414 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8417 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 require = fn;
 const size = fn(2);

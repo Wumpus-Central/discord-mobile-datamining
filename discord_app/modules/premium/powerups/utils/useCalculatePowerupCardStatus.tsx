@@ -1,12 +1,12 @@
-// === Module 13433: useCalculatePowerupCardStatus ===
+// === Module 13443: useCalculatePowerupCardStatus ===
 
-// Module 13433 (useCalculatePowerupCardStatus)
+// Module 13443 (useCalculatePowerupCardStatus)
 import util from "util" /* 1113 */;
-import _modDef2906 from "module_2906" /* 2906 */;
+import _modDef2908 from "module_2908" /* 2908 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const PowerupActiveStatusType = fn(8457).PowerupActiveStatusType;
+const PowerupActiveStatusType = fn(8464).PowerupActiveStatusType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/useCalculatePowerupCardStatus.tsx");
 
@@ -43,12 +43,12 @@ export function useCalculatePowerupCardStatus(powerup, arg1, arg2) {
         }
         const obj4 = { type: "active", statusText: null };
         const obj5 = { perkName: title };
-        obj4.statusText = intl2.formatToPlainString(_modDef2906.WRRYUT, obj5);
+        obj4.statusText = intl2.formatToPlainString(_modDef2908.WRRYUT, obj5);
         tmp5 = obj4;
       } else if (tmp.type !== tmp4.INACTIVE) {
         const obj = { type: "active", statusText: null };
         const intl = util.intl;
-        obj.statusText = intl.string(_modDef2906.FFLkmx);
+        obj.statusText = intl.string(_modDef2908.FFLkmx);
         tmp5 = obj;
       }
     }

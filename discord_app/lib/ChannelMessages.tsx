@@ -1,13 +1,13 @@
-// === Module 6503: ChannelMessages ===
+// === Module 6506: ChannelMessages ===
 
-// Module 6503 (ChannelMessages)
+// Module 6506 (ChannelMessages)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
-import EnsureReceivedMessagesAddedInOrderExperimentDefault from "EnsureReceivedMessagesAddedInOrderExperiment" /* 6504 */;
-import Client from "Client" /* 6505 */;
-import SortedArrayUtilsAll from "SortedArrayUtils" /* 6507 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
+import EnsureReceivedMessagesAddedInOrderExperimentDefault from "EnsureReceivedMessagesAddedInOrderExperiment" /* 6507 */;
+import Client from "Client" /* 6508 */;
+import SortedArrayUtilsAll from "SortedArrayUtils" /* 6510 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -1056,8 +1056,8 @@ prototype2["mergeDelta"] = function mergeDelta() {
     const item1 = items1.forEach((id) => set.add(id.id));
     const _array = _before._array;
     const found = _array.filter((id) => !set.has(id.id));
-    const mapped = items.map((item) => set(6116).createMessageRecord(item));
-    const combined = found.concat(mapped, items1.map((item) => set(6116).createMessageRecord(item)));
+    const mapped = items.map((item) => set(6119).createMessageRecord(item));
+    const combined = found.concat(mapped, items1.map((item) => set(6119).createMessageRecord(item)));
     _before._array = combined.sort((id, id2) => items1(11).compare(id.id, id2.id));
   });
 };
@@ -1403,7 +1403,7 @@ prototype2["loadComplete"] = function loadComplete(newMessages) {
               const _HermesInternal4 = HermesInternal;
               logger.info("loadComplete: dropping stale " + str6 + " page for channelId=" + self.channelId + ", anchor=" + tmp3 + ", edge=" + firstResult.id);
               if (flag ? self._before : self._after.length > 0) {
-                length = newMessages.limit;
+                let length = newMessages.limit;
                 if (length == null) {
                   length = items.length;
                 }
@@ -1435,7 +1435,7 @@ prototype2["loadComplete"] = function loadComplete(newMessages) {
         jumpType = jump.jumpType;
       }
       if (jumpType == null) {
-        jumpType = id(6505).JumpType.ANIMATED;
+        jumpType = id(6508).JumpType.ANIMATED;
       }
       let obj2 = { ready: true, loadingMore: false, jumpType, jumpFlash: null, jumped: null, jumpedToPresent: null, jumpTargetId: null, jumpTargetOffset: null, jumpSequenceId: null, jumpReturnTargetId: null, onJumpComplete: null, hasMoreBefore: null, hasMoreAfter: null, cached: null, hasFetched: null, error: false, initialScrollSequenceId: null, suppressRowAnimationSequenceId: null };
       let flag8;
@@ -1602,7 +1602,7 @@ prototype2["loadComplete"] = function loadComplete(newMessages) {
 };
 prototype2["addCachedMessages"] = function addCachedMessages(messages, stale) {
   const self = this;
-  const result = reversed(6506).requireSortedDescending(messages);
+  const result = reversed(6509).requireSortedDescending(messages);
   const mapped = messages.map((item) => mergeMessage(self, item));
   reversed = mapped.reverse();
   const _array = this._array;
@@ -1615,7 +1615,7 @@ prototype2["addCachedMessages"] = function addCachedMessages(messages, stale) {
   if (!stale) {
     cached = self.cached;
   }
-  const obj = reversed(6506);
+  const obj = reversed(6509);
   const obj2 = { ready: true, cached: stale, error: false, initialScrollSequenceId: null };
   const initialScrollSequenceId = self.initialScrollSequenceId;
   if (cached) {

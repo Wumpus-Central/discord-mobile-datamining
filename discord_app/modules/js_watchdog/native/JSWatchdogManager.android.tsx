@@ -1,12 +1,12 @@
-// === Module 20234: JSWatchdogManager ===
+// === Module 20247: JSWatchdogManager ===
 
-// Module 20234 (JSWatchdogManager)
+// Module 20247 (JSWatchdogManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9684 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9691 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -224,7 +224,7 @@ prototype["startWatchdog"] = function startWatchdog() {
             closure_128_0 = undefined;
             closure_128_1 = undefined;
             if (null == self._timeoutId) {
-              if (null != tmp2(20235)) {
+              if (null != tmp2(20248)) {
                 dependencyMap = 1;
                 c3 = 1;
                 const obj4 = { value: self.getCurrentSessionId(), done: false };
@@ -244,7 +244,7 @@ prototype["startWatchdog"] = function startWatchdog() {
               closure_129_0._enabled = true;
               if (closure_129_0._pingCompleted) {
                 let checkForStallReportResult;
-                const obj = tmp2(20235);
+                const obj = tmp2(20248);
                 if (obj != null) {
                   checkForStallReportResult = obj.checkForStallReport();
                 }
@@ -323,11 +323,11 @@ prototype["getCurrentSessionId"] = function getCurrentSessionId() {
                 const uuid = closure_129_0._cachedSession.uuid;
                 c3 = 3;
               }
-              obj2 = tmp2(9670);
+              obj2 = tmp2(9677);
             }
             dependencyMap = 1;
             c3 = 1;
-            const obj6 = { value: tmp2(6018).getSession(), done: false };
+            const obj6 = { value: tmp2(6021).getSession(), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {

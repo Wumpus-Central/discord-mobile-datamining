@@ -1,6 +1,6 @@
-// === Module 15324: GameOrganizationActionCreators ===
+// === Module 15337: GameOrganizationActionCreators ===
 
-// Module 15324 (GameOrganizationActionCreators)
+// Module 15337 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

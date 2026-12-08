@@ -1,13 +1,13 @@
-// === Module 7925: InstantInviteStore ===
+// === Module 7929: InstantInviteStore ===
 
-// Module 7925 (InstantInviteStore)
+// Module 7929 (InstantInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5820 */;
-import headDefault from "head" /* 7927 */;
-import reverseDefault from "reverse" /* 7929 */;
-import _modDef7930 from "module_7930" /* 7930 */;
-import InviteRecord from "InviteRecord" /* 7926 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5823 */;
+import headDefault from "head" /* 7931 */;
+import reverseDefault from "reverse" /* 7933 */;
+import _modDef7934 from "module_7934" /* 7934 */;
+import InviteRecord from "InviteRecord" /* 7930 */;
 
 require = fn;
 let closure_5 = {};
@@ -90,7 +90,7 @@ const instantInviteStore = new InstantInviteStore(DispatcherDefault, {
     closure_8[invite.invite.code] = InviteRecord.createFromServer(invite.invite);
     const tmp = headDefault;
     const tmp2 = reverseDefault;
-    let tmpResult = tmp(tmp2(_modDef7930(Object.values(closure_8), "createdAt")));
+    let tmpResult = tmp(tmp2(_modDef7934(Object.values(closure_8), "createdAt")));
     if (tmpResult == null) {
       tmpResult = null;
     }
@@ -112,7 +112,7 @@ const instantInviteStore = new InstantInviteStore(DispatcherDefault, {
     }
     const tmp2 = headDefault;
     const tmp3 = reverseDefault;
-    let tmp2Result = tmp2(tmp3(_modDef7930(Object.values(closure_8), "createdAt")));
+    let tmp2Result = tmp2(tmp3(_modDef7934(Object.values(closure_8), "createdAt")));
     if (tmp2Result == null) {
       tmp2Result = null;
     }
@@ -164,7 +164,7 @@ const instantInviteStore = new InstantInviteStore(DispatcherDefault, {
     });
     const tmp2 = headDefault;
     const tmp3 = reverseDefault;
-    let tmp2Result = tmp2(tmp3(_modDef7930(Object.values(closure_8), "createdAt")));
+    let tmp2Result = tmp2(tmp3(_modDef7934(Object.values(closure_8), "createdAt")));
     if (tmp2Result == null) {
       tmp2Result = null;
     }

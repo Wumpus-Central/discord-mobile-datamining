@@ -1,6 +1,6 @@
-// === Module 10599: ? ===
+// === Module 10609: ? ===
 
-// Module 10599
+// Module 10609
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/WinnerTrophyBadge-1x.png.js");

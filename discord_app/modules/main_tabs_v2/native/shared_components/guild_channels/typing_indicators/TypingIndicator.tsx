@@ -1,16 +1,16 @@
-// === Module 18238: typing_indicators/TypingIndicator ===
+// === Module 18252: typing_indicators/TypingIndicator ===
 
-// Module 18238 (typing_indicators/TypingIndicator)
+// Module 18252 (typing_indicators/TypingIndicator)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import shared from "shared" /* 5193 */;
-import useThemeDefault from "useTheme" /* 5996 */;
+import shared from "shared" /* 5196 */;
+import useThemeDefault from "useTheme" /* 5999 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_5 = createStyles.createStyles((arg0) => {
   const obj = { ellipsisWrapper: { zIndex: 10, borderRadius: 17, borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, ellipsis: null, ellipsisDot: null };
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;

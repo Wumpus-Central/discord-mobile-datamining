@@ -1,14 +1,14 @@
-// === Module 15184: ClipAnalyticsUtils ===
+// === Module 15197: ClipAnalyticsUtils ===
 
-// Module 15184 (ClipAnalyticsUtils)
+// Module 15197 (ClipAnalyticsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef1412 from "module_1412" /* 1412 */;
-import VideoQualityStats from "VideoQualityStats" /* 5597 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
+import VideoQualityStats from "VideoQualityStats" /* 5600 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5590 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5767 */;
 import ClipsStore from "ClipsStore" /* 2143 */;
 
 require = fn;
@@ -139,7 +139,7 @@ function getPostSaveClipAnalytics(arg0, framesEncodedByEncoder) {
   ({ audioTrackCount: obj2.audio_track_count, savedAt: obj2.saved_at } = framesEncodedByEncoder);
   return obj;
 }
-const ClipsConstants = fn(6520);
+const ClipsConstants = fn(6523);
 ({ ClipSignalTypes: closure_8, CLIP_RUNTIME: closure_9 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
@@ -286,7 +286,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
       tmp6 = name;
     }
   }
-  length = undefined;
+  let length;
   if (tmp6 != null) {
     length = tmp6.length;
   }

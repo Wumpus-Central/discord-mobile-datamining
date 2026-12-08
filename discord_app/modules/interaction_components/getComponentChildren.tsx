@@ -1,6 +1,6 @@
-// === Module 6125: getComponentChildren ===
+// === Module 6128: getComponentChildren ===
 
-// Module 6125 (getComponentChildren)
+// Module 6128 (getComponentChildren)
 import Server from "Server" /* 2122 */;
 import size from "module_2" /* 2 */;
 

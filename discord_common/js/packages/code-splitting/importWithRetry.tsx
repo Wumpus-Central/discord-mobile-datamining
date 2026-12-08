@@ -1,7 +1,7 @@
-// === Module 5004: importWithRetry ===
+// === Module 5006: importWithRetry ===
 
-// Module 5004 (importWithRetry)
-import retryAsyncDefault from "retryAsync" /* 5005 */;
+// Module 5006 (importWithRetry)
+import retryAsyncDefault from "retryAsync" /* 5007 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,6 +1,6 @@
-// === Module 7794: parseUserProfileCollectibles ===
+// === Module 7798: parseUserProfileCollectibles ===
 
-// Module 7794 (parseUserProfileCollectibles)
+// Module 7798 (parseUserProfileCollectibles)
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
 import size from "module_2" /* 2 */;
 
@@ -14,7 +14,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "t", profileEffect: "backgroundColor", profileFrame: "radii" };
+    return { collectibles: "t", profileEffect: "color", profileFrame: "map" };
   } else {
     items = [];
     collectibles = collectibles.collectibles;

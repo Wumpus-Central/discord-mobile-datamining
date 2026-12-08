@@ -1,11 +1,11 @@
-// === Module 13684: useEaseInEaseOutLayoutAnimations ===
+// === Module 13694: useEaseInEaseOutLayoutAnimations ===
 
-// Module 13684 (useEaseInEaseOutLayoutAnimations)
+// Module 13694 (useEaseInEaseOutLayoutAnimations)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 
 require = fn;
 const Easing = fn(1658).Easing;
@@ -19,7 +19,7 @@ export default function useEaseInEaseOutLayoutAnimations() {
   const items1 = [stateFromStores];
   return noop.useMemo(() => {
     if (obj.isAndroid()) {
-      return { entering: "t", exiting: "backgroundColor", layout: "radii" };
+      return { entering: "t", exiting: "color", layout: "map" };
     } else {
       const ReduceMotion = _mod1658.ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
@@ -52,7 +52,7 @@ export function useTriggeredLayoutTransition() {
   if (tmp3) {
     layout = noop.useMemo(() => {
       if (obj.isAndroid()) {
-        return { entering: "t", exiting: "backgroundColor", layout: "radii" };
+        return { entering: "t", exiting: "color", layout: "map" };
       } else {
         const ReduceMotion = _mod1658.ReduceMotion;
         const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;

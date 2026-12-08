@@ -1,6 +1,6 @@
-// === Module 13183: directory_channels/GuildDirectoryConstants ===
+// === Module 13193: directory_channels/GuildDirectoryConstants ===
 
-// Module 13183 (directory_channels/GuildDirectoryConstants)
+// Module 13193 (directory_channels/GuildDirectoryConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/directory_channels/native/GuildDirectoryConstants.tsx");

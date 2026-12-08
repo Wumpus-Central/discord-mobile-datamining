@@ -1,6 +1,6 @@
-// === Module 12664: ? ===
+// === Module 12674: ? ===
 
-// Module 12664
+// Module 12674
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_04_camper_plaid.webp.js");

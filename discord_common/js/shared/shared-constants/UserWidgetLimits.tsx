@@ -1,6 +1,6 @@
-// === Module 14883: UserWidgetLimits ===
+// === Module 14896: UserWidgetLimits ===
 
-// Module 14883 (UserWidgetLimits)
+// Module 14896 (UserWidgetLimits)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/UserWidgetLimits.tsx");

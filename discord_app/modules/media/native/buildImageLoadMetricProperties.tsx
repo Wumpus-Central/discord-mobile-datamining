@@ -1,6 +1,6 @@
-// === Module 20227: buildImageLoadMetricProperties ===
+// === Module 20240: buildImageLoadMetricProperties ===
 
-// Module 20227 (buildImageLoadMetricProperties)
+// Module 20240 (buildImageLoadMetricProperties)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

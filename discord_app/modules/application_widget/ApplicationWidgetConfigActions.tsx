@@ -1,10 +1,10 @@
-// === Module 10780: ApplicationWidgetConfigActions ===
+// === Module 10790: ApplicationWidgetConfigActions ===
 
-// Module 10780 (ApplicationWidgetConfigActions)
+// Module 10790 (ApplicationWidgetConfigActions)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10781 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10791 */;
 import Backoff from "Backoff" /* 559 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
@@ -271,13 +271,13 @@ let closure_15 = async function _fetchWidgetConfigsFromApi() {
     }
   })();
 };
-const FetchState = fn(10781).FetchState;
+const FetchState = fn(10791).FetchState;
 const Endpoints = fn(1071).Endpoints;
-const promiseDeduper = new fn(5306).PromiseDeduper();
+const promiseDeduper = new fn(5309).PromiseDeduper();
 const importDefaultResult2 = new Backoff(DurationsDefault.Millis.SECOND, DurationsDefault.Millis.MINUTE, true);
 const subscription = Dispatcher.subscribe("LOGOUT", () => importDefaultResult2.succeed());
-const promiseDeduper3 = new fn(5306).PromiseDeduper();
-const promiseDeduper4 = new fn(5306).PromiseDeduper();
+const promiseDeduper3 = new fn(5309).PromiseDeduper();
+const promiseDeduper4 = new fn(5309).PromiseDeduper();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_widget/ApplicationWidgetConfigActions.tsx");
 

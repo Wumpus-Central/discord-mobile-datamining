@@ -1,6 +1,6 @@
-// === Module 10996: ApplicationCommandsConstants ===
+// === Module 11006: ApplicationCommandsConstants ===
 
-// Module 10996 (ApplicationCommandsConstants)
+// Module 11006 (ApplicationCommandsConstants)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

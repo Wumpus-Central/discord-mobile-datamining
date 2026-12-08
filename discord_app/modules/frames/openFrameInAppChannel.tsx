@@ -1,6 +1,6 @@
-// === Module 12185: openFrameInAppChannel ===
+// === Module 12195: openFrameInAppChannel ===
 
-// Module 12185 (openFrameInAppChannel)
+// Module 12195 (openFrameInAppChannel)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

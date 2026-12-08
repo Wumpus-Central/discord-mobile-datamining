@@ -1,17 +1,17 @@
-// === Module 15132: GuildBoostingMarketingBoosterRecognitionCards ===
+// === Module 15145: GuildBoostingMarketingBoosterRecognitionCards ===
 
-// Module 15132 (GuildBoostingMarketingBoosterRecognitionCards)
+// Module 15145 (GuildBoostingMarketingBoosterRecognitionCards)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import HeartIcon from "HeartIcon" /* 8710 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9159 */;
-import BoostGemIcon from "BoostGemIcon" /* 10070 */;
-import BoostTier3Icon from "BoostTier3Icon" /* 14087 */;
-import _modDef15133 from "module_15133" /* 15133 */;
-import _modDef15134 from "module_15134" /* 15134 */;
-import _modDef15135 from "module_15135" /* 15135 */;
-import _modDef15136 from "module_15136" /* 15136 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import HeartIcon from "HeartIcon" /* 8718 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9167 */;
+import BoostGemIcon from "BoostGemIcon" /* 10079 */;
+import BoostTier3Icon from "BoostTier3Icon" /* 14095 */;
+import _modDef15146 from "module_15146" /* 15146 */;
+import _modDef15147 from "module_15147" /* 15147 */;
+import _modDef15148 from "module_15148" /* 15148 */;
+import _modDef15149 from "module_15149" /* 15149 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,10 +27,10 @@ function Card(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let createStyles = fn(5186);
+let createStyles = fn(5189);
 let obj2 = { card: { minHeight: 124, width: 172, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, display: "flex", flexDirection: "column", alignItems: "center", margin: 5, borderRadius: nativeDefault.radii.sm, paddingHorizontal: 13, paddingVertical: 16 }, description: { textAlign: "center" }, iconContainer: { height: 30, marginBottom: 10 } };
 let closure_6 = createStyles.createStyles(obj2);
-createStyles = fn(5186);
+createStyles = fn(5189);
 let closure_8 = createStyles.createStyles({ container: { marginTop: 50, display: "flex", flexDirection: "column", alignItems: "center" }, title: { textAlign: "center", marginHorizontal: 34 }, recognitionCardsContainer: { marginTop: 15, display: "flex", flexDirection: "row", justifyContent: "center", flexWrap: "wrap" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_boosting/native/marketing_redesign/GuildBoostingMarketingBoosterRecognitionCards.tsx");
@@ -43,19 +43,19 @@ export default function GuildBoostingMarketingBoosterRecognitionCards() {
   obj2.children = intl.string(util.t.IzKs3o);
   items = [React4(Text_Text.Heading, obj2), ];
   const obj3 = { style: tmp.recognitionCardsContainer, children: null };
-  const obj4 = { icon: _modDef15133, IconComponent: BoostGemIcon.BoostGemIcon, children: null };
+  const obj4 = { icon: _modDef15146, IconComponent: BoostGemIcon.BoostGemIcon, children: null };
   const intl2 = util.intl;
   obj4.children = intl2.string(util.t.TZigSO);
   const items1 = [React4(Card, obj4), , , ];
-  const obj5 = { icon: _modDef15134, IconComponent: BoostTier3Icon.BoostTier3Icon, children: null };
+  const obj5 = { icon: _modDef15147, IconComponent: BoostTier3Icon.BoostTier3Icon, children: null };
   const intl3 = util.intl;
   obj5.children = intl3.string(util.t.hjQuV2);
   items1[1] = React4(Card, obj5);
-  const obj6 = { icon: _modDef15135, IconComponent: ShieldUserIcon.ShieldUserIcon, children: null };
+  const obj6 = { icon: _modDef15148, IconComponent: ShieldUserIcon.ShieldUserIcon, children: null };
   const intl4 = util.intl;
   obj6.children = intl4.string(util.t["2RUcaM"]);
   items1[2] = React4(Card, obj6);
-  const obj7 = { icon: _modDef15136, IconComponent: HeartIcon.HeartIcon, children: null };
+  const obj7 = { icon: _modDef15149, IconComponent: HeartIcon.HeartIcon, children: null };
   const intl5 = util.intl;
   obj7.children = intl5.string(util.t.bJoZKV);
   items1[3] = React4(Card, obj7);

@@ -1,6 +1,6 @@
-// === Module 7720: SpotifyStore ===
+// === Module 7724: SpotifyStore ===
 
-// Module 7720 (SpotifyStore)
+// Module 7724 (SpotifyStore)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
@@ -8,19 +8,19 @@ import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Timers from "Timers" /* 5030 */;
-import SpotifyActionCreators from "SpotifyActionCreators" /* 7722 */;
-import stopSyncingUserActivityDefault from "stopSyncingUserActivity" /* 7739 */;
-import useIsSpeaking from "useIsSpeaking" /* 7740 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7741 */;
+import Timers from "Timers" /* 5032 */;
+import SpotifyActionCreators from "SpotifyActionCreators" /* 7726 */;
+import stopSyncingUserActivityDefault from "stopSyncingUserActivity" /* 7743 */;
+import useIsSpeaking from "useIsSpeaking" /* 7744 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7745 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
-import IdleStore from "IdleStore" /* 6019 */;
-import PresenceStore from "PresenceStore" /* 5569 */;
-import SpeakingStore from "SpeakingStore" /* 6027 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import Platforms from "Platforms" /* 7421 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7422 */;
+import IdleStore from "IdleStore" /* 6022 */;
+import PresenceStore from "PresenceStore" /* 5572 */;
+import SpeakingStore from "SpeakingStore" /* 6030 */;
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import Platforms from "Platforms" /* 7424 */;
 
 require = fn;
 function upsertAccount(accountId, accessToken) {
@@ -56,7 +56,7 @@ function upsertAccount(accountId, accessToken) {
     }, closure_29);
     obj.accountId = accountId;
     obj.accessToken = accessToken;
-    const interval = new obj(5030).Interval();
+    const interval = new obj(5032).Interval();
     obj.pingInterval = interval;
     const tmp14 = new BackoffDefault(undefined, MINUTE);
     obj.backoff = tmp14;
@@ -484,7 +484,7 @@ function updatePlayerState(accountId, arg1, device) {
     }
   }
 }
-const SpotifyConstants = fn(7721);
+const SpotifyConstants = fn(7725);
 ({ getSpotifyResourceType: map1, isSpotifyParty: closure_14, SPOTIFY_PARTY_PREFIX: closure_15, SpotifyEndpoints: closure_16, SpotifyResourceTypes: closure_17 } = SpotifyConstants);
 const Constants = fn(1071);
 const PlatformTypes = Constants.PlatformTypes;
@@ -503,11 +503,11 @@ const message = "message";
 const ping = "ping";
 const single = "single";
 const logger = new LoggerDefault("Spotify");
-const timeout = new fn(5030).Timeout();
-const timeout1 = new fn(5030).Timeout();
-const timeout2 = new fn(5030).Timeout();
-const timeout3 = new fn(5030).Timeout();
-const timeout4 = new fn(5030).Timeout();
+const timeout = new fn(5032).Timeout();
+const timeout1 = new fn(5032).Timeout();
+const timeout2 = new fn(5032).Timeout();
+const timeout3 = new fn(5032).Timeout();
+const timeout4 = new fn(5032).Timeout();
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};
@@ -574,7 +574,7 @@ prototype["connect"] = function connect() {
     ({ accountId, accessToken } = self);
     closure_129_0 = accountId;
     closure_129_1 = accessToken;
-    const SpotifyAPI = self(7722).SpotifyAPI;
+    const SpotifyAPI = self(7726).SpotifyAPI;
     const request = { url: constants.PLAYER, query: null, onlyRetryOnAuthorizationErrors: true };
     const obj = { additional_types: null };
     const _HermesInternal = HermesInternal;
@@ -1170,7 +1170,7 @@ const spotifyStore = new SpotifyStore(DispatcherDefault, {
           }
         }
         timeout1.start(100, () => closure_1_35.stop(), false);
-        obj9 = device(7740);
+        obj9 = device(7744);
       }
       if (null != tmp10) {
         if (!tmp22) {

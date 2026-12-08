@@ -1,20 +1,20 @@
-// === Module 18328: ChannelsUnreadBars ===
+// === Module 18342: ChannelsUnreadBars ===
 
-// Module 18328 (ChannelsUnreadBars)
+// Module 18342 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
-import useFontScale from "useFontScale" /* 5729 */;
-import FastList from "FastList" /* 7386 */;
-import ChannelListState from "ChannelListState" /* 9721 */;
+import HapticUtils from "HapticUtils" /* 5622 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5623 */;
+import useFontScale from "useFontScale" /* 5732 */;
+import FastList from "FastList" /* 7389 */;
+import ChannelListState from "ChannelListState" /* 9728 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9016 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 
 const require = globalThis.__r;
 
@@ -202,11 +202,11 @@ function findNearestUnreadItem(c0, c1, headerHeight, youBarTotalHeight) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const getScaledChannelRowHeight = fn(5745).getScaledChannelRowHeight;
-const UnreadSetting = fn(6047).UnreadSetting;
+const getScaledChannelRowHeight = fn(5748).getScaledChannelRowHeight;
+const UnreadSetting = fn(6050).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_16 = createStyles.createStyles({ wrapper: StyleSheet.absoluteFillObject });
 const constants = { MENTION: "mention", UNREAD: "unread" };
 let closure_18 = { beforeItem: null, afterItem: null };

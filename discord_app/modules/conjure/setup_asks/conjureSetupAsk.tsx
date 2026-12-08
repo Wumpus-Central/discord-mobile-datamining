@@ -1,13 +1,13 @@
-// === Module 19085: conjureSetupAsk ===
+// === Module 19098: conjureSetupAsk ===
 
-// Module 19085 (conjureSetupAsk)
-import conjureChatTurns from "conjureChatTurns" /* 7750 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 18958 */;
-import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19084 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19086 */;
+// Module 19098 (conjureSetupAsk)
+import conjureChatTurns from "conjureChatTurns" /* 7754 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 18971 */;
+import ConjureSecretRequestState from "ConjureSecretRequestState" /* 19097 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19099 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7813 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7817 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ function conjureSetupAskState(ask, settings) {
     }
     const found = secrets.filter((set) => set.set);
     const fields = request.fields;
-    length = fields.filter((name) => !set.has(name.name)).length;
+    let length = fields.filter((name) => !set.has(name.name)).length;
     let str3 = "saved";
     if ("received" !== status) {
       str3 = status;

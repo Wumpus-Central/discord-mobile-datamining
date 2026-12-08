@@ -1,24 +1,24 @@
-// === Module 11018: EmojiPickerUtils ===
+// === Module 11028: EmojiPickerUtils ===
 
-// Module 11018 (EmojiPickerUtils)
+// Module 11028 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5136 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11019 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5135 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5139 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5570 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11029 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6064 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import EmojiStore from "EmojiStore" /* 6067 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import SortedGuildStore from "SortedGuildStore" /* 6046 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const EmojiPickerConstants = fn(6067);
+const EmojiPickerConstants = fn(6070);
 ({ EmojiCategories: closure_8, EmojiCategoryTypes: closure_9, EmojiSubCategory: closure_10 } = EmojiPickerConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, AnalyticsPages: closure_12, AnalyticsSections: map1, AutoCompleteResultTypes: closure_14, SearchTypes: closure_15 } = Constants);
@@ -382,7 +382,7 @@ export function trackEmojiSearchSelect(tmp2Result2) {
       let obj4 = obj3;
     }
     const merged = Object.assign(obj4);
-    length = undefined;
+    let length;
     if (emojiSuggestions != null) {
       const results = emojiSuggestions.results;
       if (results != null) {

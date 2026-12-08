@@ -1,28 +1,28 @@
-// === Module 11054: EmojiPickerListComponent ===
+// === Module 11064: EmojiPickerListComponent ===
 
-// Module 11054 (EmojiPickerListComponent)
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import PortalToNativeViewDefault from "PortalToNativeView" /* 7384 */;
-import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11044 */;
-import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11055 */;
+// Module 11064 (EmojiPickerListComponent)
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5135 */;
+import PortalToNativeViewDefault from "PortalToNativeView" /* 7387 */;
+import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11054 */;
+import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11065 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6064 */;
+import EmojiStore from "EmojiStore" /* 6067 */;
 import module_1658 from "module_1658" /* 1658 */;
 
 const require = globalThis.__r;
 const EmojiPickerNativeComponentDefault = EmojiPickerNativeComponent2;
 
 require = fn;
-const EmojiCategoryTypes = fn(6067).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(11022).IMAGE_SIZE;
+const EmojiCategoryTypes = fn(6070).EmojiCategoryTypes;
+const IMAGE_SIZE = fn(11032).IMAGE_SIZE;
 const PADDING_VERTICAL = fn(1229).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_11 = createStyles.createStyles({ container: { flex: 1 } });
 const EmojiPickerNativeComponent = module_1658.createAnimatedComponent(EmojiPickerNativeComponentDefault);
-const BottomSheetModal = fn(6939);
-let closure_12 = BottomSheetModal.createBottomSheetScrollableComponent(fn(6939).SCROLLABLE_TYPE.SCROLLVIEW, EmojiPickerNativeComponent);
+const BottomSheetModal = fn(6942);
+let closure_12 = BottomSheetModal.createBottomSheetScrollableComponent(fn(6942).SCROLLABLE_TYPE.SCROLLVIEW, EmojiPickerNativeComponent);
 const MetaQuestUtils = fn(1630);
 let closure_13 = MetaQuestUtils.isMetaQuest();
 let closure_14 = { code: "(function EmojiPickerListComponentAndroidTsx1(){let[bottomSheetIndex]=this.__closure;return bottomSheetIndex.get();})" };

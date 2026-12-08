@@ -1,6 +1,6 @@
-// === Module 19340: ConjurePerfTraceList ===
+// === Module 19353: ConjurePerfTraceList ===
 
-// Module 19340 (ConjurePerfTraceList)
+// Module 19353 (ConjurePerfTraceList)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceList.tsx");

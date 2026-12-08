@@ -1,16 +1,16 @@
-// === Module 5500: RTCMediaSinkWantsManager ===
+// === Module 5503: RTCMediaSinkWantsManager ===
 
-// Module 5500 (RTCMediaSinkWantsManager)
+// Module 5503 (RTCMediaSinkWantsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
-import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5503 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5422 */;
+import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5506 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5422 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5425 */;
 
 require = fn;
 function getDefaultWants(wantsLevel) {
@@ -25,12 +25,12 @@ function getDefaultWants(wantsLevel) {
   return obj3;
 }
 const VideoToggleState = fn(1071).VideoToggleState;
-const SimulcastOverrideQuality = fn(5398).SimulcastOverrideQuality;
+const SimulcastOverrideQuality = fn(5401).SimulcastOverrideQuality;
 let c7 = 100;
 const DEFAULT_WANTS_DISABLED = { any: 0 };
 let closure_9 = 30 * DurationsDefault.Millis.SECOND;
 let closure_10 = 120 * DurationsDefault.Millis.SECOND;
-const BrowserUtils = fn(5501);
+const BrowserUtils = fn(5504);
 let closure_11 = -1 !== BrowserUtils.getFirefoxVersion();
 let obj3 = { UserSSRCUpdate: "user-ssrc-update", Update: "update" };
 class RTCMediaSinkWantsManager extends tmp2 {
@@ -594,7 +594,7 @@ prototype["setSelectedParticipant"] = function setSelectedParticipant(selectedPa
       self.selectedParticipantId = null;
     }
     return self.update(items.filter((item) => {
-      length = undefined;
+      let length;
       if (self.videoSsrcs[item] != null) {
         length = arr.length;
       }

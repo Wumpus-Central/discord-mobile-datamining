@@ -1,10 +1,10 @@
-// === Module 8470: GuildAntiRaidUtils ===
+// === Module 8477: GuildAntiRaidUtils ===
 
-// Module 8470 (GuildAntiRaidUtils)
+// Module 8477 (GuildAntiRaidUtils)
 import util from "util" /* 1113 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8472 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8471 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8479 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8478 */;
 import size from "module_2" /* 2 */;
 
 ({ NAGBAR_DISPLAY_MAX_HOURS: c3, DEFAULT_LOCKDOWN_DURATION: closure_4, getTimeframes: hasOwnProperty } = GuildAntiRaidConstants);

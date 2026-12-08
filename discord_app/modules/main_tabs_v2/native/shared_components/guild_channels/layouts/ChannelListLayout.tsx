@@ -1,11 +1,11 @@
-// === Module 10871: ChannelListLayout ===
+// === Module 10881: ChannelListLayout ===
 
-// Module 10871 (ChannelListLayout)
-import UserSettings from "UserSettings" /* 5011 */;
-import ChannelListLayoutTypes2 from "ChannelListLayoutTypes" /* 9036 */;
-import CozyDrawer from "CozyDrawer" /* 10872 */;
-import Compact from "Compact" /* 10874 */;
-import Cozy from "Cozy" /* 10875 */;
+// Module 10881 (ChannelListLayout)
+import UserSettings from "UserSettings" /* 5013 */;
+import ChannelListLayoutTypes2 from "ChannelListLayoutTypes" /* 9044 */;
+import CozyDrawer from "CozyDrawer" /* 10882 */;
+import Compact from "Compact" /* 10884 */;
+import Cozy from "Cozy" /* 10885 */;
 import size from "module_2" /* 2 */;
 
 function getLayoutStyles(layout) {

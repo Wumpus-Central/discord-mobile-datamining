@@ -1,19 +1,19 @@
-// === Module 14907: UserProfileWidgetDraggableCard ===
+// === Module 14920: UserProfileWidgetDraggableCard ===
 
-// Module 14907 (UserProfileWidgetDraggableCard)
+// Module 14920 (UserProfileWidgetDraggableCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Card from "Card" /* 6802 */;
-import DragHandle from "DragHandle" /* 6804 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
-import useSortable from "useSortable" /* 14908 */;
+import Card from "Card" /* 6805 */;
+import DragHandle from "DragHandle" /* 6807 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
+import useSortable from "useSortable" /* 14921 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { handleCard: { flexDirection: "row", alignItems: "stretch", overflow: "hidden" }, dragHandleWrapper: { flexDirection: "row", alignItems: "stretch", flexGrow: 0, flexShrink: 1 }, dragHandle: { minWidth: 40, height: "100%" }, handleCardContent: { flexGrow: 0, flexShrink: 1, flexBasis: "100%", padding: nativeDefault.space.PX_16, paddingStart: nativeDefault.space.PX_4 } };
 let closure_6 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function UserProfileWidgetDraggableCardBase(isPreview) {

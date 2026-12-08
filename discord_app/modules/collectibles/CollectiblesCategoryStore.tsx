@@ -1,14 +1,14 @@
-// === Module 8282: CollectiblesCategoryStore ===
+// === Module 8289: CollectiblesCategoryStore ===
 
-// Module 8282 (CollectiblesCategoryStore)
+// Module 8289 (CollectiblesCategoryStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8301 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8283 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8290 */;
 
 require = fn;
 function updateCategoriesAndProducts(map) {

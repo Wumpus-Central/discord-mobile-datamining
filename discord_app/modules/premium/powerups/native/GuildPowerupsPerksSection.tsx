@@ -1,16 +1,16 @@
-// === Module 13486: GuildPowerupsPerksSection ===
+// === Module 13496: GuildPowerupsPerksSection ===
 
-// Module 13486 (GuildPowerupsPerksSection)
+// Module 13496 (GuildPowerupsPerksSection)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2906 from "module_2906" /* 2906 */;
-import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13469 */;
-import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13487 */;
-import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13489 */;
-import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13491 */;
+import _modDef2908 from "module_2908" /* 2908 */;
+import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13479 */;
+import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13497 */;
+import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13499 */;
+import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13501 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;
@@ -25,9 +25,9 @@ export default function GuildPowerupPerksSection(arg0) {
   let obj2 = { title: null, description: null };
   const tmp = closure_7();
   const intl = util.intl;
-  obj2.title = intl.string(_modDef2906.TV3Vm8);
+  obj2.title = intl.string(_modDef2908.TV3Vm8);
   const intl2 = util.intl;
-  obj2.description = intl2.string(_modDef2906.STx9hp);
+  obj2.description = intl2.string(_modDef2908.STx9hp);
   items = [closure_4(GuildPowerupsSectionHeaderDefault, obj2), ];
   items[1] = closure_4(View, {
     style: tmp.container,

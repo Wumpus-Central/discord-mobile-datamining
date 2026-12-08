@@ -1,10 +1,10 @@
-// === Module 18822: AppFreezer ===
+// === Module 18835: AppFreezer ===
 
-// Module 18822 (AppFreezer)
-import Suspender from "Suspender" /* 5659 */;
-import NativeViewDefault from "NativeView" /* 6654 */;
+// Module 18835 (AppFreezer)
+import Suspender from "Suspender" /* 5662 */;
+import NativeViewDefault from "NativeView" /* 6657 */;
 import noop from "module_19" /* 19 */;
-import AppFreezeStore from "AppFreezeStore" /* 8868 */;
+import AppFreezeStore from "AppFreezeStore" /* 8876 */;
 
 require = fn;
 const jsx = fn(21).jsx;

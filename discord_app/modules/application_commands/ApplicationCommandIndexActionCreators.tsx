@@ -1,6 +1,6 @@
-// === Module 9900: ApplicationCommandIndexActionCreators ===
+// === Module 9906: ApplicationCommandIndexActionCreators ===
 
-// Module 9900 (ApplicationCommandIndexActionCreators)
+// Module 9906 (ApplicationCommandIndexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

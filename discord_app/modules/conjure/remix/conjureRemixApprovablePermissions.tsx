@@ -1,10 +1,10 @@
-// === Module 10753: conjureRemixApprovablePermissions ===
+// === Module 10763: conjureRemixApprovablePermissions ===
 
-// Module 10753 (conjureRemixApprovablePermissions)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7832 */;
+// Module 10763 (conjureRemixApprovablePermissions)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5374 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7836 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
 
 require = fn;
 const size = fn(2);

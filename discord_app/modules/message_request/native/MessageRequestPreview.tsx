@@ -1,18 +1,18 @@
-// === Module 19669: MessageRequestPreview ===
+// === Module 19682: MessageRequestPreview ===
 
-// Module 19669 (MessageRequestPreview)
+// Module 19682 (MessageRequestPreview)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
-import TextStyles_mod from "TextStyles" /* 5792 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
+import TextStyles_mod from "TextStyles" /* 5795 */;
 
 const require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ Fonts, AnalyticEvents: closure_6, MessageFlags: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { systemContent: null, messageContent: null };
 let obj3 = { fontStyle: "italic" };
 let TextStyles = TextStyles_mod;
@@ -31,10 +31,10 @@ const result = size.fileFinishedImporting("modules/message_request/native/Messag
 export default noop.memo(function MessageRequestPreview(channel) {
   channel = channel.channel;
   const tmp = closure_9();
-  const messageRequestPreview = channel(13516).useMessageRequestPreview(channel);
+  const messageRequestPreview = channel(13526).useMessageRequestPreview(channel);
   const message = messageRequestPreview.message;
   ({ loaded, error } = messageRequestPreview);
-  let obj = channel(13516);
+  let obj = channel(13526);
   items = [RelationshipStore];
   const items1 = [message];
   const stateFromStoresObject = channel(504).useStateFromStoresObject(items, () => {
@@ -88,7 +88,7 @@ export default noop.memo(function MessageRequestPreview(channel) {
       }
       if (null != content) {
         if ("" !== message.content) {
-          const content1 = message(8518)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
+          const content1 = message(8525)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
           const _Array = Array;
           if (!Array.isArray(content1)) {
             flag = true;
@@ -122,7 +122,7 @@ export default noop.memo(function MessageRequestPreview(channel) {
         }
         stringResult = stringResult1;
         flag = false;
-        tmp2Result = tmp2(6501);
+        tmp2Result = tmp2(6504);
       } else {
         const intl = tmp2(1113).intl;
         stringResult = intl.string(tmp2(1113).t["0KfDxM"]);

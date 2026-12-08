@@ -1,10 +1,10 @@
-// === Module 18492: InterestPickerFade ===
+// === Module 18505: InterestPickerFade ===
 
-// Module 18492 (InterestPickerFade)
+// Module 18505 (InterestPickerFade)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import useToken from "useToken" /* 5699 */;
-import inlineStyles from "inlineStyles" /* 8041 */;
+import useToken from "useToken" /* 5702 */;
+import inlineStyles from "inlineStyles" /* 8048 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ const jsxProd = fn(21);
 let items = [[0, 1], [0.93, 1], [0.9475, 0.84375], [0.965, 0.5], [0.9825, 0.15625], [1, 0]];
 let items1 = [[0, 0], [0.875, 0], [0.885, 0.012], [0.9, 0.065], [0.9125, 0.15], [0.92, 0.2], [0.935, 0.34], [0.95, 0.55], [0.965, 0.76], [0.98, 0.91], [0.99, 0.98], [1, 1]];
 let items2 = [[0, 0], [0.2, 0.04], [0.4, 0.2], [0.6, 0.5], [0.8, 0.86], [1, 1]];
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_11 = createStyles.createStyles({ band: { position: "absolute", bottom: 0, left: 0, right: 0, height: 180 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestPickerFade.tsx");
@@ -138,8 +138,8 @@ export default function InterestPickerFade() {
     size5.fill = "url(#" + combined1 + ")";
     items3[2] = closure_6(inlineStyles.Rect, size5);
     size3.children = items3;
-    tmp14Result = closure_7(tmp7(8041), size3);
-    const tmp7Result2 = tmp7(8041);
+    tmp14Result = closure_7(tmp7(8048), size3);
+    const tmp7Result2 = tmp7(8048);
   }
   obj6.children = tmp14Result;
   items1[1] = closure_6(View, obj6);

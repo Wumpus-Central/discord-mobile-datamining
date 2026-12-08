@@ -1,6 +1,6 @@
-// === Module 8913: GuildAffinitiesActionCreators ===
+// === Module 8921: GuildAffinitiesActionCreators ===
 
-// Module 8913 (GuildAffinitiesActionCreators)
+// Module 8921 (GuildAffinitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

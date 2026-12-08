@@ -1,7 +1,7 @@
-// === Module 18937: ConjureAttachmentTypes ===
+// === Module 18950: ConjureAttachmentTypes ===
 
-// Module 18937 (ConjureAttachmentTypes)
-import FileSizeUtils from "FileSizeUtils" /* 5867 */;
+// Module 18950 (ConjureAttachmentTypes)
+import FileSizeUtils from "FileSizeUtils" /* 5870 */;
 import size from "module_2" /* 2 */;
 
 const set = new Set(["image/png", "image/jpeg", "image/gif", "image/webp"]);

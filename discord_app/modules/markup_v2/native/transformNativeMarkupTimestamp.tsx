@@ -1,8 +1,8 @@
-// === Module 8528: transformNativeMarkupTimestamp ===
+// === Module 8536: transformNativeMarkupTimestamp ===
 
-// Module 8528 (transformNativeMarkupTimestamp)
-import MarkupTypes from "MarkupTypes" /* 5742 */;
-import TimestampUtils from "TimestampUtils" /* 6693 */;
+// Module 8536 (transformNativeMarkupTimestamp)
+import MarkupTypes from "MarkupTypes" /* 5745 */;
+import TimestampUtils from "TimestampUtils" /* 6696 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupTimestamp.tsx");

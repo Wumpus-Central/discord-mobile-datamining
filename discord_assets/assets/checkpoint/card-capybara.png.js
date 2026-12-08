@@ -1,6 +1,6 @@
-// === Module 6133: ? ===
+// === Module 6136: ? ===
 
-// Module 6133
+// Module 6136
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-capybara.png.js");

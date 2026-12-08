@@ -1,14 +1,14 @@
-// === Module 7412: GuildOnboardingPromptsStore ===
+// === Module 7415: GuildOnboardingPromptsStore ===
 
-// Module 7412 (GuildOnboardingPromptsStore)
+// Module 7415 (GuildOnboardingPromptsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import DefaultChannelUtils from "DefaultChannelUtils" /* 7414 */;
-import ImpersonateStore from "ImpersonateStore" /* 5091 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5375 */;
+import DefaultChannelUtils from "DefaultChannelUtils" /* 7417 */;
+import ImpersonateStore from "ImpersonateStore" /* 5094 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5378 */;
 
 require = fn;
 function handleUpdate(arg0) {
@@ -81,8 +81,8 @@ function handleUpdate(arg0) {
   obj.prompts = mapped;
   dependencyMap[guildId] = obj;
 }
-const GuildOnboardingStatus = fn(5375).GuildOnboardingStatus;
-const GuildOnboardingMode = fn(7413).GuildOnboardingMode;
+const GuildOnboardingStatus = fn(5378).GuildOnboardingStatus;
+const GuildOnboardingMode = fn(7416).GuildOnboardingMode;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};

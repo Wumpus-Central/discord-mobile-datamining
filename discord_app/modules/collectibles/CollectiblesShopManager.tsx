@@ -1,14 +1,15 @@
-// === Module 9507: CollectiblesShopManager ===
+// === Module 9515: CollectiblesShopManager ===
 
-// Module 9507 (CollectiblesShopManager)
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9508 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9510 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8703 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9504 */;
+// Module 9515 (CollectiblesShopManager)
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9516 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9518 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8711 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9512 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
 function chunk(arr) {
+  let length;
   let sum;
   items = [];
   let num = 0;

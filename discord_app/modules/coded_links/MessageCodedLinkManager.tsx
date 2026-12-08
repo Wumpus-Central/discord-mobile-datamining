@@ -1,15 +1,15 @@
-// === Module 20237: MessageCodedLinkManager ===
+// === Module 20250: MessageCodedLinkManager ===
 
-// Module 20237 (MessageCodedLinkManager)
-import findCodedLinksDefault from "findCodedLinks" /* 5805 */;
-import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 20238 */;
-import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 20241 */;
-import resolveAppDirectoryProfileCodedLinkDefault from "resolveAppDirectoryProfileCodedLink" /* 20242 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20243 */;
+// Module 20250 (MessageCodedLinkManager)
+import findCodedLinksDefault from "findCodedLinks" /* 5808 */;
+import resolveUserProfileCodedLinkDefault from "resolveUserProfileCodedLink" /* 20251 */;
+import resolveStorefrontCodedLinkDefault from "resolveStorefrontCodedLink" /* 20254 */;
+import resolveAppDirectoryProfileCodedLinkDefault from "resolveAppDirectoryProfileCodedLink" /* 20255 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20256 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6012 */;
-import InviteStore from "InviteStore" /* 5806 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6015 */;
+import InviteStore from "InviteStore" /* 5809 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 
 const require = fn;
 function resolveMessageCodedLinks(content) {
@@ -170,7 +170,7 @@ function resolveMessageCodedLinks(content) {
                                                         const obj3 = { value, done: true };
                                                         return obj3;
                                                       } else {
-                                                        const useGameOrganizationInviteFetch = tmp4(20240).useGameOrganizationInviteFetch;
+                                                        const useGameOrganizationInviteFetch = tmp4(20253).useGameOrganizationInviteFetch;
                                                         items = [code];
                                                         v1 = 1;
                                                         dependencyMap = 1;
@@ -185,7 +185,7 @@ function resolveMessageCodedLinks(content) {
                                                       const obj = { value, done: true };
                                                       return obj;
                                                     } else {
-                                                      v1(12274)(closure_128_0).catch(closure_1_6);
+                                                      v1(12284)(closure_128_0).catch(closure_1_6);
                                                       dependencyMap = 3;
                                                       return { value: "JSON", done: null };
                                                     }
@@ -387,7 +387,7 @@ function resolveMessageCodedLinks(content) {
                                                             const obj3 = { value, done: true };
                                                             return obj3;
                                                           } else {
-                                                            const useGameOrganizationInviteFetch = tmp4(20240).useGameOrganizationInviteFetch;
+                                                            const useGameOrganizationInviteFetch = tmp4(20253).useGameOrganizationInviteFetch;
                                                             items = [code];
                                                             v1 = 1;
                                                             dependencyMap = 1;
@@ -402,7 +402,7 @@ function resolveMessageCodedLinks(content) {
                                                           const obj = { value, done: true };
                                                           return obj;
                                                         } else {
-                                                          v1(12274)(closure_128_0).catch(closure_1_6);
+                                                          v1(12284)(closure_128_0).catch(closure_1_6);
                                                           dependencyMap = 3;
                                                           return { value: "JSON", done: null };
                                                         }

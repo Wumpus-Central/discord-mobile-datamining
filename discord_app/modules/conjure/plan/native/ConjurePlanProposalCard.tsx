@@ -1,31 +1,31 @@
-// === Module 19217: ConjurePlanProposalCard ===
+// === Module 19230: ConjurePlanProposalCard ===
 
-// Module 19217 (ConjurePlanProposalCard)
+// Module 19230 (ConjurePlanProposalCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18970 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 18971 */;
-import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19026 */;
-import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19218 */;
-import conjurePlanDesign from "conjurePlanDesign" /* 19220 */;
-import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19223 */;
-import _modDef19224 from "module_19224" /* 19224 */;
-import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19243 */;
-import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19244 */;
-import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19246 */;
-import allowConjurePlanPermissionsDefault from "allowConjurePlanPermissions" /* 19248 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6670 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18983 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 18984 */;
+import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19039 */;
+import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19231 */;
+import conjurePlanDesign from "conjurePlanDesign" /* 19233 */;
+import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19236 */;
+import _modDef19237 from "module_19237" /* 19237 */;
+import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19256 */;
+import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19257 */;
+import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19259 */;
+import allowConjurePlanPermissionsDefault from "allowConjurePlanPermissions" /* 19261 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
 
 require = fn;
 function PlanOverlayWidget(arg0) {
   ({ projectId, src, alt, size, onError } = arg0);
   const tmp = closure_13();
-  const tmp4Result = useConjureOverlayBackgroundDefault(projectId, _modDef19224);
+  const tmp4Result = useConjureOverlayBackgroundDefault(projectId, _modDef19237);
   const size2 = conjurePlanOverlayDesign.conjurePlanOverlayWidgetBox(size);
   const obj2 = { style: tmp.overlayDesign, children: null };
   let tmp9Result = null;
@@ -105,20 +105,20 @@ function PlanOverlayDesign(projectId) {
   c5 = undefined;
   const tmp = closure_13();
   dependencyMap = tmp;
-  const conjureAttachmentImage = projectId(18970).useConjureAttachmentImage(projectId, design.id);
+  const conjureAttachmentImage = projectId(18983).useConjureAttachmentImage(projectId, design.id);
   ({ src, handleError, gone } = conjureAttachmentImage);
-  let obj = projectId(18970);
-  const conjurePlanOverlaySlides = projectId(19225).useConjurePlanOverlaySlides({ ready: null != src });
+  let obj = projectId(18983);
+  const conjurePlanOverlaySlides = projectId(19238).useConjurePlanOverlaySlides({ ready: null != src });
   const slide = conjurePlanOverlaySlides.slide;
   ({ labels, pick: c4 } = conjurePlanOverlaySlides);
   if (gone) {
     return null;
   } else {
     const intl = tmp2(1113).intl;
-    const stringResult = intl.string(design(4338).mjryK4);
+    const stringResult = intl.string(design(4340).mjryK4);
     c5 = stringResult;
     const intl2 = tmp2(1113).intl;
-    const stringResult1 = intl2.string(design(4338)["rPpf5/"]);
+    const stringResult1 = intl2.string(design(4340)["rPpf5/"]);
     const obj4 = { style: tmp.stack, children: null };
     const obj5 = {
       onPressIn: tmp6,
@@ -137,7 +137,7 @@ function PlanOverlayDesign(projectId) {
     }
     obj5.accessibilityLabel = tmp15;
     const intl3 = tmp2(1113).intl;
-    obj5.accessibilityHint = intl3.string(design(4338).TvAPIm);
+    obj5.accessibilityHint = intl3.string(design(4340).TvAPIm);
     if (null == src) {
       const obj6 = { style: null, children: null };
       items = [, ];
@@ -155,7 +155,7 @@ function PlanOverlayDesign(projectId) {
       obj8.source = obj9;
       obj8.style = tmp.overlayFullWidget;
       obj8.onError = handleError;
-      obj7.children = closure_10(tmp7(5904), obj8);
+      obj7.children = closure_10(tmp7(5907), obj8);
       tmp12Result = closure_10(closure_8, obj7);
     } else {
       const obj10 = { projectId, src, alt: stringResult1, size: projectId.size, onError: handleError };
@@ -165,7 +165,7 @@ function PlanOverlayDesign(projectId) {
     const items2 = [closure_10(closure_6, obj5), ];
     const obj11 = { style: tmp.slidePicker, accessibilityRole: "tablist", accessibilityLabel: null, children: null };
     const intl4 = tmp2(1113).intl;
-    obj11.accessibilityLabel = intl4.string(design(4338).EH36X6);
+    obj11.accessibilityLabel = intl4.string(design(4340).EH36X6);
     obj11.children = labels.map((children, index) => {
       closure_0 = index;
       items = [closure_2.slideButton, ];
@@ -194,7 +194,7 @@ function PlanOverlayDesign(projectId) {
     obj4.children = items2;
     return closure_11(closure_8, obj4);
   }
-  const obj2 = projectId(19225);
+  const obj2 = projectId(19238);
   const obj3 = { ready: null != src };
 }
 function PlanReference(arg0) {
@@ -247,15 +247,15 @@ function PlanReference(arg0) {
 function PlanReferences(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_13();
-  const result = projectId(19220).conjurePlanReferenceImages(projectId.proposal);
+  const result = projectId(19233).conjurePlanReferenceImages(projectId.proposal);
   importDefault = result;
   let tmp4 = null;
   if (0 !== result.length) {
     const obj2 = { style: tmp.stack, children: null };
     const obj3 = { variant: "body-xs/medium", color: "text-muted", children: null };
     const intl = tmp2(1113).intl;
-    obj3.children = intl.string(_modDef4338.ubBJcy);
-    items = [closure_10(tmp2(5708).Text, obj3), ];
+    obj3.children = intl.string(_modDef4340.ubBJcy);
+    items = [closure_10(tmp2(5711).Text, obj3), ];
     const obj4 = {
       style: tmp.referenceList,
       children: result.map((alt, index) => {
@@ -281,7 +281,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, Pressable: closure_6, StyleSheet: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { surface: { padding: 0, overflow: "hidden" }, content: { padding: nativeDefault.space.PX_12 }, whatChanged: null, footer: null, replyHint: null, design: null, overlayDesign: null, blurredBackground: null, overlayWidget: null, stack: null, overlayWidgetSlide: null, overlayFullWidget: null, slidePicker: null, slideButton: null, slideButtonActive: null, referenceList: null, reference: null, referenceImage: null };
 let obj3 = { padding: nativeDefault.space.PX_12 };
 obj2.whatChanged = { gap: nativeDefault.space.PX_8 };
@@ -291,14 +291,14 @@ obj2.replyHint = { flexShrink: 1 };
 let obj5 = { flexDirection: "row", flexWrap: "wrap", alignItems: "center", rowGap: nativeDefault.space.PX_8, columnGap: nativeDefault.space.PX_12, padding: nativeDefault.space.PX_12, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj2.design = { width: "100%", aspectRatio: 1.5, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, alignItems: "center", justifyContent: "center" };
 let obj6 = { width: "100%", aspectRatio: 1.5, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, alignItems: "center", justifyContent: "center" };
-obj2.overlayDesign = { width: "100%", aspectRatio: fn(19218).CONJURE_PLAN_OVERLAY_SCENE_ASPECT_RATIO, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, overflow: "hidden" };
+obj2.overlayDesign = { width: "100%", aspectRatio: fn(19231).CONJURE_PLAN_OVERLAY_SCENE_ASPECT_RATIO, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, overflow: "hidden" };
 let obj8 = { transform: null };
 let items = [{ scale: 1.04 }];
 obj8.transform = items;
 obj2.blurredBackground = obj8;
-let obj7 = { width: "100%", aspectRatio: fn(19218).CONJURE_PLAN_OVERLAY_SCENE_ASPECT_RATIO, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, overflow: "hidden" };
-obj2.overlayWidget = { position: "absolute", top: fn(19218).CONJURE_PLAN_OVERLAY_WIDGET_TOP, end: fn(19218).CONJURE_PLAN_OVERLAY_WIDGET_END };
-let obj9 = { position: "absolute", top: fn(19218).CONJURE_PLAN_OVERLAY_WIDGET_TOP, end: fn(19218).CONJURE_PLAN_OVERLAY_WIDGET_END };
+let obj7 = { width: "100%", aspectRatio: fn(19231).CONJURE_PLAN_OVERLAY_SCENE_ASPECT_RATIO, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, overflow: "hidden" };
+obj2.overlayWidget = { position: "absolute", top: fn(19231).CONJURE_PLAN_OVERLAY_WIDGET_TOP, end: fn(19231).CONJURE_PLAN_OVERLAY_WIDGET_END };
+let obj9 = { position: "absolute", top: fn(19231).CONJURE_PLAN_OVERLAY_WIDGET_TOP, end: fn(19231).CONJURE_PLAN_OVERLAY_WIDGET_END };
 obj2.stack = { gap: nativeDefault.space.PX_8 };
 let obj10 = { gap: nativeDefault.space.PX_8 };
 obj2.overlayWidgetSlide = { padding: nativeDefault.space.PX_16, alignItems: "center", justifyContent: "center" };

@@ -1,19 +1,19 @@
-// === Module 17015: BountiesNuxPromoSheet ===
+// === Module 17029: BountiesNuxPromoSheet ===
 
-// Module 17015 (BountiesNuxPromoSheet)
+// Module 17029 (BountiesNuxPromoSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import PromoSheet from "PromoSheet" /* 10732 */;
-import openBountiesNuxPromoSheet from "openBountiesNuxPromoSheet" /* 17014 */;
-import BountiesPosterSpotIllustration from "BountiesPosterSpotIllustration" /* 17016 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import components_Button_Button from "components/Button/Button" /* 5725 */;
+import PromoSheet from "PromoSheet" /* 10742 */;
+import openBountiesNuxPromoSheet from "openBountiesNuxPromoSheet" /* 17028 */;
+import BountiesPosterSpotIllustration from "BountiesPosterSpotIllustration" /* 17030 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { illustrationContainer: { paddingTop: nativeDefault.space.PX_12 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

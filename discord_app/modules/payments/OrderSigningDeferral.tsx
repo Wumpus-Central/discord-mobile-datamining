@@ -1,8 +1,8 @@
-// === Module 9488: OrderSigningDeferral ===
+// === Module 9496: OrderSigningDeferral ===
 
-// Module 9488 (OrderSigningDeferral)
-import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9489 */;
-import StripeNextAction from "StripeNextAction" /* 9490 */;
+// Module 9496 (OrderSigningDeferral)
+import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9497 */;
+import StripeNextAction from "StripeNextAction" /* 9498 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -94,7 +94,7 @@ let closure_8 = async function _performSigningDeferralAction(arg0) {
     }
   }
 };
-const OrderStatus = fn(5934).OrderStatus;
+const OrderStatus = fn(5937).OrderStatus;
 const prototype = function PaymentRedirectUrlMissingError() {
   const tmp2 = new tmp("Payment redirect context has no redirect url", new.target);
   tmp2.name = "PaymentRedirectUrlMissing";

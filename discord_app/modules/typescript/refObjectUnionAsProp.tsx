@@ -1,6 +1,6 @@
-// === Module 7388: refObjectUnionAsProp ===
+// === Module 7391: refObjectUnionAsProp ===
 
-// Module 7388 (refObjectUnionAsProp)
+// Module 7391 (refObjectUnionAsProp)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/typescript/refObjectUnionAsProp.tsx");

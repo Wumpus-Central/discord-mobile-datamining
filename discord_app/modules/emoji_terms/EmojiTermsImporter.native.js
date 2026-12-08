@@ -1,10 +1,10 @@
-// === Module 6072: EmojiTermsImporter ===
+// === Module 6075: EmojiTermsImporter ===
 
-// Module 6072 (EmojiTermsImporter)
+// Module 6075 (EmojiTermsImporter)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const obj = { bg: null, cs: null, da: null, de: null, el: null, "en-US": null, "es-ES": null, "es-419": null, fi: null, fr: null, hr: null, hu: null, it: null, ja: null, ko: null, lt: null, nl: null, no: null, pl: null, "pt-BR": null, ro: null, ru: null, "sv-SE": null, th: null, tr: null, uk: null, vi: null, "zh-CN": null, hi: null };
-fn(6073);
+fn(6076);
 obj.bg = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -15,7 +15,7 @@ obj.bg = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6074);
+fn(6077);
 obj.cs = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -26,7 +26,7 @@ obj.cs = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6075);
+fn(6078);
 obj.da = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -37,7 +37,7 @@ obj.da = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6076);
+fn(6079);
 obj.de = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -48,7 +48,7 @@ obj.de = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6077);
+fn(6080);
 obj.el = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -59,7 +59,7 @@ obj.el = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6078);
+fn(6081);
 obj["en-US"] = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -70,7 +70,7 @@ obj["en-US"] = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6079);
+fn(6082);
 obj["es-ES"] = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -81,7 +81,7 @@ obj["es-ES"] = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6080);
+fn(6083);
 obj["es-419"] = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -92,7 +92,7 @@ obj["es-419"] = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6081);
+fn(6084);
 obj.fi = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -103,7 +103,7 @@ obj.fi = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6082);
+fn(6085);
 obj.fr = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -114,7 +114,7 @@ obj.fr = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6083);
+fn(6086);
 obj.hr = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -125,7 +125,7 @@ obj.hr = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6084);
+fn(6087);
 obj.hu = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -136,7 +136,7 @@ obj.hu = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6085);
+fn(6088);
 obj.it = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -147,7 +147,7 @@ obj.it = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6086);
+fn(6089);
 obj.ja = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -158,7 +158,7 @@ obj.ja = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6087);
+fn(6090);
 obj.ko = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -169,7 +169,7 @@ obj.ko = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6088);
+fn(6091);
 obj.lt = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -180,7 +180,7 @@ obj.lt = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6089);
+fn(6092);
 obj.nl = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -191,7 +191,7 @@ obj.nl = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6090);
+fn(6093);
 obj.no = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -202,7 +202,7 @@ obj.no = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6091);
+fn(6094);
 obj.pl = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -213,7 +213,7 @@ obj.pl = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6092);
+fn(6095);
 obj["pt-BR"] = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -224,7 +224,7 @@ obj["pt-BR"] = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6093);
+fn(6096);
 obj.ro = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -235,7 +235,7 @@ obj.ro = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6094);
+fn(6097);
 obj.ru = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -246,7 +246,7 @@ obj.ru = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6095);
+fn(6098);
 obj["sv-SE"] = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -257,7 +257,7 @@ obj["sv-SE"] = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6096);
+fn(6099);
 obj.th = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -268,7 +268,7 @@ obj.th = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6097);
+fn(6100);
 obj.tr = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -279,7 +279,7 @@ obj.tr = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6098);
+fn(6101);
 obj.uk = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -290,7 +290,7 @@ obj.uk = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6099);
+fn(6102);
 obj.vi = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -301,7 +301,7 @@ obj.vi = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-fn(6100);
+fn(6103);
 obj["zh-CN"] = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");
@@ -312,7 +312,7 @@ obj["zh-CN"] = asyncGeneratorStep(async () => {
   value.default = closure_0;
   return value;
 });
-const registerAsset = fn(6101);
+const registerAsset = fn(6104);
 obj.hi = asyncGeneratorStep(async () => {
   value = {};
   await closure_0(value[1]).loadDeliveredJsonAsset(registerAsset, "emoji_terms");

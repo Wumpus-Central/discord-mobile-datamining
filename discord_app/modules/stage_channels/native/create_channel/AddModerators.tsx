@@ -1,18 +1,18 @@
-// === Module 9171: AddModerators ===
+// === Module 9179: AddModerators ===
 
-// Module 9171 (AddModerators)
+// Module 9179 (AddModerators)
 import nativeDefault from "native" /* 575 */;
-import HeaderActionButton from "HeaderActionButton" /* 7855 */;
+import HeaderActionButton from "HeaderActionButton" /* 7859 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5060 */;
 
 require = fn;
 const View = fn(17).View;
-const RowType = fn(7948).RowType;
+const RowType = fn(7952).RowType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { addMembersContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, moderatorDescriptionContainer: { margin: 16 }, errorMessage: { margin: 16, marginBottom: 0 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -41,11 +41,11 @@ export default function AddModerators(guildId) {
     const mapped = found.map((row) => {
       row = row.row;
       if (row.rowType === constants.ROLE) {
-        let moderatorOverwrite = guildId(6024).createModeratorOverwrite(row.id, guildId(2122).PermissionOverwriteType.ROLE);
-        const obj2 = guildId(6024);
+        let moderatorOverwrite = guildId(6027).createModeratorOverwrite(row.id, guildId(2122).PermissionOverwriteType.ROLE);
+        const obj2 = guildId(6027);
       } else {
-        moderatorOverwrite = guildId(6024).createModeratorOverwrite(row.id, guildId(2122).PermissionOverwriteType.MEMBER);
-        const obj = guildId(6024);
+        moderatorOverwrite = guildId(6027).createModeratorOverwrite(row.id, guildId(2122).PermissionOverwriteType.MEMBER);
+        const obj = guildId(6027);
       }
       return moderatorOverwrite;
     });

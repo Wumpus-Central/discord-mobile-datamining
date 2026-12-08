@@ -1,7 +1,7 @@
-// === Module 10920: getPushNotificationLogs ===
+// === Module 10930: getPushNotificationLogs ===
 
-// Module 10920 (getPushNotificationLogs)
-import NativePushNotificationMonitorModuleDefault from "NativePushNotificationMonitorModule" /* 10921 */;
+// Module 10930 (getPushNotificationLogs)
+import NativePushNotificationMonitorModuleDefault from "NativePushNotificationMonitorModule" /* 10931 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const size = fn(2);

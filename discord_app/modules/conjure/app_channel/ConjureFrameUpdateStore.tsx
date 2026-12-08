@@ -1,9 +1,9 @@
-// === Module 19365: ConjureFrameUpdateStore ===
+// === Module 19378: ConjureFrameUpdateStore ===
 
-// Module 19365 (ConjureFrameUpdateStore)
+// Module 19378 (ConjureFrameUpdateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FramesStore from "FramesStore" /* 5381 */;
+import FramesStore from "FramesStore" /* 5384 */;
 
 const require = globalThis.__r;
 

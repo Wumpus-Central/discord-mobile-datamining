@@ -1,25 +1,25 @@
-// === Module 15495: LocalVoiceStateManager ===
+// === Module 15508: LocalVoiceStateManager ===
 
-// Module 15495 (LocalVoiceStateManager)
+// Module 15508 (LocalVoiceStateManager)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
-import isClipsEnabled from "isClipsEnabled" /* 15441 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15496 */;
-import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15498 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5763 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
+import isClipsEnabled from "isClipsEnabled" /* 15454 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15509 */;
+import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15511 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5766 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5590 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCRegionStore from "RTCRegionStore" /* 5492 */;
-import StateManager from "StateManager" /* 15493 */;
+import RTCRegionStore from "RTCRegionStore" /* 5495 */;
+import StateManager from "StateManager" /* 15506 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, VoiceFlags: closure_10 } = Constants);
-const StreamTypes = fn(5765).StreamTypes;
+const StreamTypes = fn(5768).StreamTypes;
 class LocalVoiceStateManager extends tmp3 {
   constructor(arg0) {
     tmp = new LocalVoiceStateManager(new.target);

@@ -1,30 +1,30 @@
-// === Module 13275: Autocomplete ===
+// === Module 13285: Autocomplete ===
 
-// Module 13275 (Autocomplete)
+// Module 13285 (Autocomplete)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2157 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import useChannelName from "useChannelName" /* 5804 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import TimestampUtils from "TimestampUtils" /* 6693 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
-import TableRow from "TableRow" /* 6800 */;
-import Pressables from "Pressables" /* 6809 */;
-import TableRowTrailingText from "TableRowTrailingText" /* 6815 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8153 */;
-import Form from "Form" /* 8183 */;
-import _modDef8620 from "module_8620" /* 8620 */;
-import StickerDefault from "Sticker" /* 10908 */;
-import StickersHooks from "StickersHooks" /* 11127 */;
-import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13276 */;
-import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13277 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13278 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import useChannelName from "useChannelName" /* 5807 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import TimestampUtils from "TimestampUtils" /* 6696 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6701 */;
+import TableRow from "TableRow" /* 6803 */;
+import Pressables from "Pressables" /* 6812 */;
+import TableRowTrailingText from "TableRowTrailingText" /* 6818 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8160 */;
+import Form from "Form" /* 8190 */;
+import _modDef8628 from "module_8628" /* 8628 */;
+import StickerDefault from "Sticker" /* 10918 */;
+import StickersHooks from "StickersHooks" /* 11137 */;
+import ChannelAutocompleteEmojiUpsellDefault from "ChannelAutocompleteEmojiUpsell" /* 13286 */;
+import GameSearchRowExperimentDefault from "GameSearchRowExperiment" /* 13287 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13288 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -37,9 +37,9 @@ const Constants = fn(1071);
 ({ ChannelTypes: closure_8, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5186);
-let obj2 = { row: { height: fn(10996).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, leading: null, trailing: null, username: null, emoji: null, emojiImage: null, emojiText: null, stickerContainer: null, commandChoiceLoadingContainer: null, commandChoiceLoadingItem: null, autocompleteIcon: null, gameIcon: null, gameIconBackground: null, labelRow: null };
-let obj3 = { height: fn(10996).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+const createStyles = fn(5189);
+let obj2 = { row: { height: fn(11006).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, leading: null, trailing: null, username: null, emoji: null, emojiImage: null, emojiText: null, stickerContainer: null, commandChoiceLoadingContainer: null, commandChoiceLoadingItem: null, autocompleteIcon: null, gameIcon: null, gameIconBackground: null, labelRow: null };
+let obj3 = { height: fn(11006).AUTOCOMPLETE_ROW_HEIGHT, paddingVertical: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.leading = { fontSize: 16, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, fontFamily: Fonts.PRIMARY_SEMIBOLD };
 let obj4 = { fontSize: 16, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, fontFamily: Fonts.PRIMARY_SEMIBOLD };
 obj2.trailing = { fontSize: 14, color: nativeDefault.colors.TEXT_MUTED };
@@ -84,8 +84,8 @@ export default {
       nick = stateFromStores;
     }
     if (nick == null) {
-      nick = guildId(5242).getName(user);
-      const obj3 = guildId(5242);
+      nick = guildId(5245).getName(user);
+      const obj3 = guildId(5245);
     }
     obj2.label = closure_9(AutocompleteLabel, { text: nick });
     const obj = user(504);
@@ -94,8 +94,8 @@ export default {
     const items1 = [, ];
     ({ trailing: arr2[0], username: arr2[1] } = tmp);
     obj5.usernameStyle = items1;
-    obj2.trailing = closure_9(guildId(9224), obj5);
-    return closure_9(user(8183).FormRow, obj2);
+    obj2.trailing = closure_9(guildId(9232), obj5);
+    return closure_9(user(8190).FormRow, obj2);
   },
   Global(arg0) {
     ({ text, badge } = arg0);
@@ -140,7 +140,7 @@ export default {
     ({ channel, category } = onPress);
     const tmp = closure_11();
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8620;
+      let channelIconWithGuild = _modDef8628;
     } else {
       channelIconWithGuild = utils_ChannelUtils.getChannelIconWithGuild(channel, tmp2);
     }

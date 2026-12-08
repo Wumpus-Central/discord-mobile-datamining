@@ -1,23 +1,23 @@
-// === Module 18805: useReplyActions ===
+// === Module 18818: useReplyActions ===
 
-// Module 18805 (useReplyActions)
+// Module 18818 (useReplyActions)
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8389 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8626 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8922 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11452 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8396 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8634 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8930 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11462 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const DraftType = fn(8212).DraftType;
+const DraftType = fn(8219).DraftType;
 const EmojiIntention = fn(1392).EmojiIntention;
-const MessageSendLocation = fn(5191).MessageSendLocation;
+const MessageSendLocation = fn(5194).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/icymi/native/content_inventory/useReplyActions.tsx");
 
@@ -229,7 +229,7 @@ export function useReplyActions(content) {
         const obj3 = { itemId: user.id, itemType: str, actionParameters: { actionGestureType: "press", actionTargetElement: "item_container", actionIntentType: "open", actionDestinationType: null } };
         ICYMIActionCreatorsDefault.feedItemActioned(obj3);
         const obj5 = { content: user, author: tmp, sendMessage, onPressEmoji: callback1 };
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18806, dependencyMap.paths), "ReactActionSheet", obj5);
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18819, dependencyMap.paths), "ReactActionSheet", obj5);
       }
     }, items6);
     obj2.openEmojiPicker = callback2;

@@ -1,8 +1,8 @@
-// === Module 19395: useSuggestedSearches ===
+// === Module 19408: useSuggestedSearches ===
 
-// Module 19395 (useSuggestedSearches)
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13235 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13240 */;
+// Module 19408 (useSuggestedSearches)
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13245 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13250 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

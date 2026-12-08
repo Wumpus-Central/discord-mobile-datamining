@@ -1,6 +1,6 @@
-// === Module 5005: retryAsync ===
+// === Module 5007: retryAsync ===
 
-// Module 5005 (retryAsync)
+// Module 5007 (retryAsync)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function throwIfAborted(aborted) {
@@ -235,7 +235,7 @@ let closure_7 = async function _retryAsync(arg0, arg1) {
                                   } else {
                                     function onAbort() { ... }
                                     const _setTimeout = setTimeout;
-                                    const timeout = setTimeout(/* F145758 */ function() { ... }, closure_0);
+                                    const timeout = setTimeout(/* F145892 */ function() { ... }, closure_0);
                                     const listener = obj.addEventListener("abort", onAbort, { once: true });
                                   }
                                 }));

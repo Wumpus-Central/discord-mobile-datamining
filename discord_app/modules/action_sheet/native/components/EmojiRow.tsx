@@ -1,27 +1,27 @@
-// === Module 12012: EmojiRow ===
+// === Module 12021: EmojiRow ===
 
-// Module 12012 (EmojiRow)
-import ReactionUtils from "ReactionUtils" /* 5130 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import useToken from "useToken" /* 5699 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8388 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11440 */;
-import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11454 */;
-import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12013 */;
-import EmojiReactionRowButton from "EmojiReactionRowButton" /* 12014 */;
-import DoubleTapEmojiEditNudge from "DoubleTapEmojiEditNudge" /* 12015 */;
+// Module 12021 (EmojiRow)
+import ReactionUtils from "ReactionUtils" /* 5133 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import HapticUtils from "HapticUtils" /* 5622 */;
+import useToken from "useToken" /* 5702 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8395 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11450 */;
+import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11464 */;
+import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12022 */;
+import EmojiReactionRowButton from "EmojiReactionRowButton" /* 12023 */;
+import DoubleTapEmojiEditNudge from "DoubleTapEmojiEditNudge" /* 12024 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const ACTION_SHEET_MAX_WIDTH = fn(7597).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7600).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_7 = createStyles.createStyles({ emojiRowContainer: { flexDirection: "column", justifyContent: "center", alignItems: "center" }, emojiRow: { height: 52, alignSelf: "stretch", flexDirection: "row", justifyContent: "space-between", alignItems: "center", marginTop: 0, marginBottom: 0 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/action_sheet/native/components/EmojiRow.tsx");
@@ -77,7 +77,7 @@ export default function EmojiRow(arg0) {
       return reactions_ReactionUtils.handleAddNewReactions(channel, id.id, ReactionActionCreators.ReactionLocations.MESSAGE);
     }
   };
-  items1[1] = token(DoubleTapEmojiEditNudge.DoubleTapEmojiEditNudge, { location: channel(7637).MESSAGE_LONG_PRESS_MENU });
+  items1[1] = token(DoubleTapEmojiEditNudge.DoubleTapEmojiEditNudge, { location: channel(7640).MESSAGE_LONG_PRESS_MENU });
   obj7.children = items1;
   return closure_6(emojiFontSize, obj7);
 };

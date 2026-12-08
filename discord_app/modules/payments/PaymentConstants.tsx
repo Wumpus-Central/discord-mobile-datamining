@@ -1,6 +1,6 @@
-// === Module 5934: PaymentConstants ===
+// === Module 5937: PaymentConstants ===
 
-// Module 5934 (PaymentConstants)
+// Module 5937 (PaymentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/payments/PaymentConstants.tsx");

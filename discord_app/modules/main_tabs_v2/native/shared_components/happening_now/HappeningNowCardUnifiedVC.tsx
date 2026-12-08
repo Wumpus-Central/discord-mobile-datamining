@@ -1,14 +1,14 @@
-// === Module 18227: HappeningNowCardUnifiedVC ===
+// === Module 18241: HappeningNowCardUnifiedVC ===
 
-// Module 18227 (HappeningNowCardUnifiedVC)
-import findActivityWithMostParticipantsDefault from "findActivityWithMostParticipants" /* 18218 */;
-import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18228 */;
-import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18240 */;
-import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18241 */;
+// Module 18241 (HappeningNowCardUnifiedVC)
+import findActivityWithMostParticipantsDefault from "findActivityWithMostParticipants" /* 18232 */;
+import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18242 */;
+import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18254 */;
+import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18255 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 
 const require = globalThis.__r;
 

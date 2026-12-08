@@ -1,18 +1,18 @@
-// === Module 8388: ReactionActionCreators ===
+// === Module 8395: ReactionActionCreators ===
 
-// Module 8388 (ReactionActionCreators)
+// Module 8395 (ReactionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import util from "util" /* 1113 */;
-import EmojiUtils from "EmojiUtils" /* 5136 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8209 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8389 */;
+import EmojiUtils from "EmojiUtils" /* 5139 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5618 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8216 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8396 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6114 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import MessageStore from "MessageStore" /* 6117 */;
 
 require = fn;
 function checkReactionResponse(arg0, fn, isRetry) {
@@ -786,7 +786,7 @@ let closure_23 = async function _removeReaction(arg0) {
                   if (burst != null) {
                     burst = burst.burst;
                   }
-                  const AccessibilityAnnouncer = channelId(5193).AccessibilityAnnouncer;
+                  const AccessibilityAnnouncer = channelId(5196).AccessibilityAnnouncer;
                   intl = channelId(1113).intl;
                   if (!burst) {
                     const obj6 = { name: tmp2.name };

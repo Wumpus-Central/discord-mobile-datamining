@@ -1,10 +1,10 @@
-// === Module 8814: useBadges ===
+// === Module 8822: useBadges ===
 
-// Module 8814 (useBadges)
+// Module 8822 (useBadges)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import StreamerModeStore from "StreamerModeStore" /* 5243 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import StreamerModeStore from "StreamerModeStore" /* 5246 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

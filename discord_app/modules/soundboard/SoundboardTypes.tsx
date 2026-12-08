@@ -1,7 +1,7 @@
-// === Module 6690: SoundboardTypes ===
+// === Module 6693: SoundboardTypes ===
 
-// Module 6690 (SoundboardTypes)
-import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6691 */;
+// Module 6693 (SoundboardTypes)
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6694 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/SoundboardTypes.tsx");

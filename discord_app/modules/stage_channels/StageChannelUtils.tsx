@@ -1,17 +1,17 @@
-// === Module 7947: StageChannelUtils ===
+// === Module 7951: StageChannelUtils ===
 
-// Module 7947 (StageChannelUtils)
+// Module 7951 (StageChannelUtils)
 import apply from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import StageInstanceStore from "StageInstanceStore" /* 5040 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5126 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import StageInstanceStore from "StageInstanceStore" /* 5043 */;
 
 require = fn;
-const constants = fn(6023).RequestToSpeakPermissionStates;
+const constants = fn(6026).RequestToSpeakPermissionStates;
 const Permissions = fn(1071).Permissions;
-const RowType = fn(7948).RowType;
+const RowType = fn(7952).RowType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/StageChannelUtils.tsx");
 
@@ -38,7 +38,7 @@ export function fillChunk(arg0, arg1, arg2) {
   }, []);
 }
 export function summarizeUsernamesParticipating(arg0, arg1, arg2, arg3) {
-  length = arg3;
+  let length = arg3;
   const first = arg1[0];
   let obj = dependencyMap;
   const name = NicknameUtilsDefault.getName(arg0, arg2, first);
@@ -61,7 +61,7 @@ export function summarizeUsernamesParticipating(arg0, arg1, arg2, arg3) {
   }
 }
 export function summarizeUsernamesParticipatingWithSpeakerNickname(arg0, name, arg2) {
-  length = arg2;
+  let length = arg2;
   if (arg2 == null) {
     length = arg0.length;
   }

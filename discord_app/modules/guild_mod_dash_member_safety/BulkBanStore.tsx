@@ -1,6 +1,6 @@
-// === Module 6581: BulkBanStore ===
+// === Module 6584: BulkBanStore ===
 
-// Module 6581 (BulkBanStore)
+// Module 6584 (BulkBanStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

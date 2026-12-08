@@ -1,8 +1,8 @@
-// === Module 12966: AppLauncherNavigator ===
+// === Module 12976: AppLauncherNavigator ===
 
-// Module 12966 (AppLauncherNavigator)
+// Module 12976 (AppLauncherNavigator)
 import nativeDefault from "native" /* 575 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,9 +12,9 @@ const AppLauncherRouteName = fn(1504).AppLauncherRouteName;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const NativeStackNavigator = fn(10618);
+const NativeStackNavigator = fn(10628);
 let closure_10 = NativeStackNavigator.createNativeStackNavigator();
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { navigator: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, paddingTop: 16, overflow: "visible", flex: 1 } };
 let closure_11 = createStyles.createStyles(obj);
 let obj4 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, paddingTop: 16, overflow: "visible", flex: 1 };

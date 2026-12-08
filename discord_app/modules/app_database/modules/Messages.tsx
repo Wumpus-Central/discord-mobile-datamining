@@ -1,17 +1,17 @@
-// === Module 9686: modules/Messages ===
+// === Module 9693: modules/Messages ===
 
-// Module 9686 (modules/Messages)
+// Module 9693 (modules/Messages)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
-import _mod5065 from "module_5065" /* 5065 */;
-import requireSortedDescending from "requireSortedDescending" /* 6506 */;
-import isReadableChannel from "isReadableChannel" /* 9693 */;
-import KvMessage2 from "KvMessage" /* 9696 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5067 */;
+import _mod5068 from "module_5068" /* 5068 */;
+import requireSortedDescending from "requireSortedDescending" /* 6509 */;
+import isReadableChannel from "isReadableChannel" /* 9700 */;
+import KvMessage2 from "KvMessage" /* 9703 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SaveableChannelsStore from "SaveableChannelsStore" /* 9687 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import SaveableChannelsStore from "SaveableChannelsStore" /* 9694 */;
 
 require = fn;
 let closure_8 = new LoggerDefault("Messages");
@@ -282,13 +282,13 @@ prototype2["insertStale"] = function insertStale(guildId, channel_id, item10009,
   const result = GatewayConnectionStore.lastTimeConnectedChanged();
   const KvMessage = KvMessage2.KvMessage;
   const messagesTransactionResult = DatabaseDaosDefault.messagesTransaction(database);
-  messagesTransactionResult.put(guildId, channel_id, KvMessage.fromMessage(guildId, channel_id, item10009, result), _mod5065.ConflictOptions.Skip);
+  messagesTransactionResult.put(guildId, channel_id, KvMessage.fromMessage(guildId, channel_id, item10009, result), _mod5068.ConflictOptions.Skip);
 };
 prototype2["upsertOne"] = function upsertOne(guildId, channelId, message, database) {
   const messagesTransactionResult = DatabaseDaosDefault.messagesTransaction(database);
   const result = GatewayConnectionStore.lastTimeConnectedChanged();
   const KvMessage = KvMessage2.KvMessage;
-  messagesTransactionResult.put(guildId, channelId, KvMessage.fromMessage(guildId, channelId, message, result), _mod5065.ConflictOptions.Replace);
+  messagesTransactionResult.put(guildId, channelId, KvMessage.fromMessage(guildId, channelId, message, result), _mod5068.ConflictOptions.Replace);
   messagesTransactionResult.trimChannel(guildId, channelId, SaveableChannelsStore.saveLimit(channelId));
 };
 prototype2["upsertMany"] = function upsertMany(guild_id, channelId, messages, database) {

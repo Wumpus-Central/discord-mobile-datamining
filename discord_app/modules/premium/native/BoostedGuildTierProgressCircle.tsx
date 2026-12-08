@@ -1,16 +1,16 @@
-// === Module 14069: BoostedGuildTierProgressCircle ===
+// === Module 14077: BoostedGuildTierProgressCircle ===
 
-// Module 14069 (BoostedGuildTierProgressCircle)
+// Module 14077 (BoostedGuildTierProgressCircle)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8446 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8452 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13511 */;
-import Tier048Px from "Tier048Px" /* 14070 */;
-import _modDef14074 from "module_14074" /* 14074 */;
-import _modDef14075 from "module_14075" /* 14075 */;
-import _modDef14076 from "module_14076" /* 14076 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8453 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8459 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13521 */;
+import Tier048Px from "Tier048Px" /* 14078 */;
+import _modDef14082 from "module_14082" /* 14082 */;
+import _modDef14083 from "module_14083" /* 14083 */;
+import _modDef14084 from "module_14084" /* 14084 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ const Constants = fn(1071);
 ({ AppliedGuildBoostsRequiredForBoostedGuildTier: closure_4, BoostedGuildTiers: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { guildTierProgressCircle: { position: "relative", width: 70, height: 70 }, guildTierBackground: null, guildTierNoneIcon: null, guildTierIcon: null, guildTierName: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, width: 64, height: 64, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.xxl };
 obj2.guildTierBackground = size;
@@ -64,11 +64,11 @@ export default function BoostedGuildTierProgressCircle(arg0) {
       if (guild.premiumTier !== constants.NONE) {
         const premiumTier = guild.premiumTier;
         if (constants.TIER_1 === premiumTier) {
-          let tmp2Result4 = _modDef14074;
+          let tmp2Result4 = _modDef14082;
         } else if (constants.TIER_2 === premiumTier) {
-          tmp2Result4 = _modDef14075;
+          tmp2Result4 = _modDef14083;
         } else if (constants.TIER_3 === premiumTier) {
-          tmp2Result4 = _modDef14076;
+          tmp2Result4 = _modDef14084;
         }
       }
       const obj5 = { source: tmp2Result4, style: tmp.guildTierIcon, accessibilityElementsHidden: true, importantForAccessibility: "no" };

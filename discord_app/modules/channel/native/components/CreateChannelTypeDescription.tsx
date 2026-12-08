@@ -1,15 +1,15 @@
-// === Module 9144: CreateChannelTypeDescription ===
+// === Module 9152: CreateChannelTypeDescription ===
 
-// Module 9144 (CreateChannelTypeDescription)
+// Module 9152 (CreateChannelTypeDescription)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import GuildProfileVisibility from "GuildProfileVisibility" /* 6609 */;
-import useGuildProfile from "useGuildProfile" /* 9146 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import GuildProfileVisibility from "GuildProfileVisibility" /* 6612 */;
+import useGuildProfile from "useGuildProfile" /* 9154 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const GuildProfileFetchStatus = fn(9145).GuildProfileFetchStatus;
+const GuildProfileFetchStatus = fn(9153).GuildProfileFetchStatus;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 5086: deserializeChannels ===
+// === Module 5089: deserializeChannels ===
 
-// Module 5086 (deserializeChannels)
+// Module 5089 (deserializeChannels)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import _slicedToArray from "module_32" /* 32 */;
 

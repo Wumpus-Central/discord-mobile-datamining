@@ -1,6 +1,6 @@
-// === Module 10873: deepmerge ===
+// === Module 10883: deepmerge ===
 
-// Module 10873 (deepmerge)
+// Module 10883 (deepmerge)
 import size from "module_2" /* 2 */;
 
 function merge() {

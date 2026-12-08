@@ -1,13 +1,13 @@
-// === Module 7633: ConnectedAccountsActionCreators ===
+// === Module 7636: ConnectedAccountsActionCreators ===
 
-// Module 7633 (ConnectedAccountsActionCreators)
+// Module 7636 (ConnectedAccountsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5863 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7422 */;
 
 const require = globalThis.__r;
 
@@ -20,7 +20,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("actions/ConnectedAccountsActionCreators.tsx");
 
 export default {
-  fetch: fn(7550).fetchConnectedAccounts,
+  fetch: fn(7553).fetchConnectedAccounts,
   authorize(arg0) {
     closure_0 = arg0;
     let obj = arg1;
@@ -69,7 +69,7 @@ export default {
       return closure_129_0;
     })();
   },
-  callback: fn(7551).postConnectionCallback,
+  callback: fn(7554).postConnectionCallback,
   connect(arg0, arg1, name, location, friend_sync) {
     const request = { url: timestampProducer.CONNECTION(arg0, arg1), body: null, context: null, oldFormErrors: true, trackedActionData: null, rejectWithError: null };
     const obj2 = { name, friend_sync: null };
@@ -237,8 +237,8 @@ export default {
     request.rejectWithError = HTTPUtils.rejectWithMigratedError();
     return HTTP.post(request);
   },
-  completeTwoWayLink(arg0, location, _location, arg3, arg4) {
-    closure_0 = arg0;
+  completeTwoWayLink(platform_type, location, _location, arg3, arg4) {
+    closure_0 = platform_type;
     closure_1 = location;
     closure_2 = _location;
     asyncGeneratorStep = arg3;

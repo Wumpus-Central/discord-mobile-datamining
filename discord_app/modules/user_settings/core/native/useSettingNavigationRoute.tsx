@@ -1,6 +1,6 @@
-// === Module 7307: useSettingNavigationRoute ===
+// === Module 7310: useSettingNavigationRoute ===
 
-// Module 7307 (useSettingNavigationRoute)
+// Module 7310 (useSettingNavigationRoute)
 import Link from "Link" /* 1506 */;
 import size from "module_2" /* 2 */;
 

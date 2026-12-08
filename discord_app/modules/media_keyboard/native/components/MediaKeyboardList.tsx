@@ -1,16 +1,16 @@
-// === Module 11400: MediaKeyboardList ===
+// === Module 11410: MediaKeyboardList ===
 
-// Module 11400 (MediaKeyboardList)
+// Module 11410 (MediaKeyboardList)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6541 */;
-import openPrivacySettingsDefault from "openPrivacySettings" /* 6542 */;
-import DeviceMediaDefault from "DeviceMedia" /* 11401 */;
-import MediaKeyboardItem from "MediaKeyboardItem" /* 11405 */;
-import MediaKeyboardFooterDefault from "MediaKeyboardFooter" /* 11412 */;
-import MediaKeyboardLimitedPickerNoticeDefault from "MediaKeyboardLimitedPickerNotice" /* 11414 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6544 */;
+import openPrivacySettingsDefault from "openPrivacySettings" /* 6545 */;
+import DeviceMediaDefault from "DeviceMedia" /* 11411 */;
+import MediaKeyboardItem from "MediaKeyboardItem" /* 11415 */;
+import MediaKeyboardFooterDefault from "MediaKeyboardFooter" /* 11422 */;
+import MediaKeyboardLimitedPickerNoticeDefault from "MediaKeyboardLimitedPickerNotice" /* 11424 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DimensionsStore from "DimensionsStore" /* 1500 */;
@@ -22,11 +22,11 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ NativeEventEmitter, NativeModules } = get_ActivityIndicator);
 let closure_6 = fn(1629).InAppCameraUsedCameraPreviewTypes;
-let closure_7 = fn(7597).ACTION_SHEET_START_HEIGHT_RATIO;
-const NativePermissionStatus = fn(6527).NativePermissionStatus;
+let closure_7 = fn(7600).ACTION_SHEET_START_HEIGHT_RATIO;
+const NativePermissionStatus = fn(6530).NativePermissionStatus;
 const jsx = fn(21).jsx;
 const nativeEventEmitter = new NativeEventEmitter(NativeModules.PhotoLibraryHelper);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { listContainer: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, marginTop: 8, paddingTop: 8 } };
 let closure_11 = createStyles.createStyles(obj);
 let closure_12 = { code: "(function MediaKeyboardListTsx1(){let[animatedIndex]=this.__closure;return animatedIndex.get();})" };
@@ -217,8 +217,8 @@ export default noop.memo(function MediaKeyboardList(channel) {
   const animatedReaction1 = require("module_1658").useAnimatedReaction(MediaKeyboardListTsx1, MediaKeyboardListTsx2);
   const tmp9Result5 = require("module_1658");
   if (flag) {
-    flag = tmp9(6529).isImageCaptureIntentSupported();
-    const tmp9Result6 = tmp9(6529);
+    flag = tmp9(6532).isImageCaptureIntentSupported();
+    const tmp9Result6 = tmp9(6532);
   }
   let num;
   if (assets != null) {
@@ -351,16 +351,16 @@ export default noop.memo(function MediaKeyboardList(channel) {
     obj8.onScroll = callback;
     const intl = tmp9(1113).intl;
     obj8.accessibilityLabel = intl.string(tmp9(1113).t.XONG6A);
-    obj8.footerSize = tmp9(11412).FOOTER_HEIGHT;
+    obj8.footerSize = tmp9(11422).FOOTER_HEIGHT;
     obj8.renderFooter = callback4;
     obj8.chunkBase = minimum;
     let prop;
     if (!tmp28) {
-      prop = tmp9(7386).MINIMUM_BATCHES_TO_RENDER;
+      prop = tmp9(7389).MINIMUM_BATCHES_TO_RENDER;
     }
     obj8.batchesToRender = prop;
-    mediaEmptyStateComponentOrNull = extensions(tmp6(7386), obj8);
-    let tmp6Result = tmp6(7386);
+    mediaEmptyStateComponentOrNull = extensions(tmp6(7389), obj8);
+    let tmp6Result = tmp6(7389);
   }
   return mediaEmptyStateComponentOrNull;
 });

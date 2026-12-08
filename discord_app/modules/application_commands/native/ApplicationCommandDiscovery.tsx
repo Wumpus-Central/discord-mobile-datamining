@@ -1,20 +1,20 @@
-// === Module 13289: ApplicationCommandDiscovery ===
+// === Module 13299: ApplicationCommandDiscovery ===
 
-// Module 13289 (ApplicationCommandDiscovery)
+// Module 13299 (ApplicationCommandDiscovery)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Server from "Server" /* 2122 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import useFontScale from "useFontScale" /* 5729 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9902 */;
-import _modDef11161 from "module_11161" /* 11161 */;
-import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13291 */;
-import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13292 */;
-import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13293 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
+import useFontScale from "useFontScale" /* 5732 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8253 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9908 */;
+import _modDef11171 from "module_11171" /* 11171 */;
+import ApplicationSectionHeader from "ApplicationSectionHeader" /* 13301 */;
+import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 13302 */;
+import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 13303 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -23,15 +23,15 @@ const ApplicationSectionHeaderDefault = ApplicationSectionHeader;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, SectionList: metroImportDefault } = get_ActivityIndicator);
-const ApplicationCommandConstants = fn(6673);
+const ApplicationCommandConstants = fn(6676);
 ({ BuiltInSectionId: closure_8, DISCOVERY_COMMANDS_QUERY_LIMIT: closure_9 } = ApplicationCommandConstants);
-const ITEM_HEIGHT = fn(13290).ITEM_HEIGHT;
-const AUTOCOMPLETE_ROW_HEIGHT = fn(10996).AUTOCOMPLETE_ROW_HEIGHT;
+const ITEM_HEIGHT = fn(13300).ITEM_HEIGHT;
+const AUTOCOMPLETE_ROW_HEIGHT = fn(11006).AUTOCOMPLETE_ROW_HEIGHT;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, SectionListElementType: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { discoveryWrapper: { flex: 1 }, noCommandsImage: { height: 50, width: 50, marginBottom: 16 }, noCommandsContainer: { padding: 0, height: 100 }, commandsList: { backgroundColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BACKGROUND } };
 let closure_17 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -67,7 +67,7 @@ export default function ApplicationCommandDiscovery(channel) {
   obj6.applicationCommands = !canOnlyUseTextCommands;
   obj5.filters = obj6;
   obj5.options = { placeholderCount: 3, limit: commandDiscoveryManager, includeFrecency: true };
-  const discovery = channel(11174).useDiscovery(obj5);
+  const discovery = channel(11184).useDiscovery(obj5);
   const sectionDescriptors = discovery.sectionDescriptors;
   ({ activeSections: c11, commandsByActiveSection } = discovery);
   ({ hasMoreAfter: c13, filteredSectionId } = discovery);
@@ -308,7 +308,7 @@ export default function ApplicationCommandDiscovery(channel) {
     const section = item.section;
     let found;
     if (item.inputType === ApplicationCommandTypes.ApplicationCommandInputType.PLACEHOLDER) {
-      return filteredSectionId(onHeightChange(13294), {});
+      return filteredSectionId(onHeightChange(13304), {});
     } else {
       found = sectionDescriptors.find((id) => id.id === item.applicationId);
       const obj = {
@@ -324,7 +324,7 @@ export default function ApplicationCommandDiscovery(channel) {
         showIcon: item.applicationId !== section.section.id,
         guildId: found.guild_id
       };
-      return filteredSectionId(onHeightChange(13295), obj);
+      return filteredSectionId(onHeightChange(13305), obj);
     }
   };
   obj9.renderSectionHeader = function renderSectionHeader(section) {
@@ -332,7 +332,7 @@ export default function ApplicationCommandDiscovery(channel) {
     const children = [gesture(ApplicationSectionHeaderDefault, { section: section.section, guildId: channel.guild_id }, section.section.id), ];
     let tmp3Result = 0 === section.data.length;
     if (tmp3Result) {
-      const obj3 = { lightSource: _modDef11161, darkSource: _modDef11161, body: null, containerStyle: null, imageStyle: null };
+      const obj3 = { lightSource: _modDef11171, darkSource: _modDef11171, body: null, containerStyle: null, imageStyle: null };
       const intl = util.intl;
       const obj5 = { applicationName: section.section.name };
       obj3.body = intl.format(util.t.WoQXT6, obj5);

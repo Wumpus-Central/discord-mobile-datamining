@@ -1,14 +1,14 @@
-// === Module 18110: RegisterPasswordInput ===
+// === Module 18124: RegisterPasswordInput ===
 
-// Module 18110 (RegisterPasswordInput)
+// Module 18124 (RegisterPasswordInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import usePasswordScore from "usePasswordScore" /* 18107 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import usePasswordScore from "usePasswordScore" /* 18121 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7267 */;
+import PhoneStore from "PhoneStore" /* 7270 */;
 
 require = fn;
 function PasswordStrength(passwordScore) {
@@ -53,11 +53,11 @@ function PasswordStrength(passwordScore) {
   return null;
 }
 let closure_3 = ["password"];
-const RegistrationUIStore = fn(18084);
+const RegistrationUIStore = fn(18098);
 ({ setRegistrationErrors: closure_8, useRegistrationUIStore: closure_9 } = RegistrationUIStore);
 const jsxProd = fn(21);
 ({ jsxs: closure_10, jsx: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { weak: { color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL }, medium: null, strong: null, passwordStrength: null, inputHint: null };
 let obj3 = { color: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
 obj2.medium = { color: nativeDefault.colors.TEXT_FEEDBACK_WARNING };
@@ -97,13 +97,13 @@ export function RegisterPasswordInput(ref) {
     autoFocus = false;
   }
   obj2.enabled = autoFocus;
-  isPasswordFocused(15429)(obj2);
+  isPasswordFocused(15442)(obj2);
   const tmp8 = _slicedToArray(noop.useState(false), 2);
   isPasswordFocused = tmp8[0];
   dependencyMap = tmp10;
   const tmp11 = closure_9((errors) => errors.errors);
   user = tmp11;
-  const tmp12 = tmp4(7281)("password", tmp11);
+  const tmp12 = tmp4(7284)("password", tmp11);
   items = [onPasswordChange, tmp11];
   const callback = noop.useCallback((arg0) => {
     if (null != user.password) {
@@ -113,10 +113,10 @@ export function RegisterPasswordInput(ref) {
     onPasswordChange(arg0);
   }, items);
   const tmp14 = onPasswordChange;
-  const tmp6 = isPasswordFocused(15429);
+  const tmp6 = isPasswordFocused(15442);
   const items1 = [PhoneStore];
   stateFromStores = onPasswordChange(504).useStateFromStores(items1, () => {
-    const FRANCE_AND_FRENCH_REGION = onPasswordChange(5838).CountryCodesSets.FRANCE_AND_FRENCH_REGION;
+    const FRANCE_AND_FRENCH_REGION = onPasswordChange(5841).CountryCodesSets.FRANCE_AND_FRENCH_REGION;
     let num = 8;
     if (FRANCE_AND_FRENCH_REGION.has(countryCode.getCountryCode().alpha2)) {
       num = 12;
@@ -141,7 +141,7 @@ export function RegisterPasswordInput(ref) {
   }, items4);
   const obj4 = { ref: null, textContentType: "newPassword", autoComplete: "new-password", onChange: null, value: null, label: null, accessibilityHint: null, secureTextEntry: true, revealable: true, returnKeyType: null, autoCapitalize: "none", onSubmitEditing: null, onFocus: null, onBlur: null, errorMessage: null, status: null };
   const obj3 = onPasswordChange(504);
-  obj4.ref = onPasswordChange(5353).mergeRefs(ref.ref, ref);
+  obj4.ref = onPasswordChange(5356).mergeRefs(ref.ref, ref);
   obj4.onChange = callback;
   obj4.value = password;
   let intl = onPasswordChange(1113).intl;
@@ -161,7 +161,7 @@ export function RegisterPasswordInput(ref) {
     str = "error";
   }
   obj4.status = str;
-  const children = [closure_11(onPasswordChange(6913).TextInput, obj4), closure_11(PasswordStrength, { password, isPasswordFocused, passwordError: tmp12, passwordScore }), ];
+  const children = [closure_11(onPasswordChange(6916).TextInput, obj4), closure_11(PasswordStrength, { password, isPasswordFocused, passwordError: tmp12, passwordScore }), ];
   let tmp21Result = null;
   if (null != memo) {
     tmp21Result = null;
@@ -174,7 +174,7 @@ export function RegisterPasswordInput(ref) {
       obj6.color = "text-muted";
       obj6.animated = true;
       obj6.children = memo;
-      tmp21Result = closure_11(tmp14(5708).Text, obj6);
+      tmp21Result = closure_11(tmp14(5711).Text, obj6);
     }
   }
   children[2] = tmp21Result;

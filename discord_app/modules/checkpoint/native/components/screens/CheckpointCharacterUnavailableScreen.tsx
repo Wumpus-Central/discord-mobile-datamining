@@ -1,11 +1,11 @@
-// === Module 12783: CheckpointCharacterUnavailableScreen ===
+// === Module 12793: CheckpointCharacterUnavailableScreen ===
 
-// Module 12783 (CheckpointCharacterUnavailableScreen)
+// Module 12793 (CheckpointCharacterUnavailableScreen)
 import util from "util" /* 1113 */;
-import _modDef3558 from "module_3558" /* 3558 */;
-import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12758 */;
-import CheckpointTextDefault from "CheckpointText" /* 12761 */;
-import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12784 */;
+import _modDef3560 from "module_3560" /* 3560 */;
+import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 12768 */;
+import CheckpointTextDefault from "CheckpointText" /* 12771 */;
+import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12794 */;
 import jsxProd from "jsxProd" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -16,14 +16,14 @@ export default function CheckpointCharacterUnavailableScreen() {
   const tmp3 = useCheckpointHasUserStatsDefault();
   const tmp5 = CheckpointUnavailableScreenDefault;
   const intl = util.intl;
-  const tmp9 = _modDef3558;
+  const tmp9 = _modDef3560;
   const tmp7 = CheckpointTextDefault;
   const children = [React3(tmp7, { isStepHeading: true, variant: "heading-lg/medium", children: intl.string(tmp3 ? tmp9.vcRnnQ : tmp9.crKDpM) }), ];
   let tmp6Result = !tmp3;
   if (!tmp3) {
     const obj2 = { variant: "heading-lg/medium", children: null };
     const intl2 = util.intl;
-    obj2.children = intl2.string(_modDef3558["2GRr6H"]);
+    obj2.children = intl2.string(_modDef3560["2GRr6H"]);
     tmp6Result = React3(CheckpointTextDefault, obj2);
     const tmpResult = CheckpointTextDefault;
   }

@@ -1,22 +1,22 @@
-// === Module 19716: PictureInPictureGlobal ===
+// === Module 19729: PictureInPictureGlobal ===
 
-// Module 19716 (PictureInPictureGlobal)
+// Module 19729 (PictureInPictureGlobal)
 import nativeDefault from "native" /* 575 */;
 import native2 from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import NavigatorConstants from "NavigatorConstants" /* 6886 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
-import transitionToActivityDefault from "transitionToActivity" /* 9849 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9860 */;
-import PictureInPictureDefault from "PictureInPicture" /* 9872 */;
-import isChannelFocused from "isChannelFocused" /* 10837 */;
-import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19717 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import NavigatorConstants from "NavigatorConstants" /* 6889 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
+import transitionToActivityDefault from "transitionToActivity" /* 9855 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9866 */;
+import PictureInPictureDefault from "PictureInPicture" /* 9878 */;
+import isChannelFocused from "isChannelFocused" /* 10847 */;
+import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19730 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 
@@ -25,12 +25,12 @@ const _modDef1658 = _mod1658;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, TouchableOpacity: metroImportDefault } = get_ActivityIndicator);
-let closure_10 = fn(9869).useBestActiveChatInputContainerHeight;
+let closure_10 = fn(9875).useBestActiveChatInputContainerHeight;
 const PictureInPicturePositions = fn(1071).PictureInPicturePositions;
-const ParticipantTypes = fn(5394).ParticipantTypes;
+const ParticipantTypes = fn(5397).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { container: { flex: 1, marginLeft: 12, marginRight: 12 }, elevationShadow: null, pip: null, background: null };
 const native = fn(1188);
 obj.elevationShadow = native.generateBoxShadowStyle(fn(1188).EIGHT_DP_ELEVATION_SHADOW_PARAMS);

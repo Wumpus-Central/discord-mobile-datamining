@@ -1,11 +1,11 @@
-// === Module 19801: LaunchPadPullTabCache ===
+// === Module 19814: LaunchPadPullTabCache ===
 
-// Module 19801 (LaunchPadPullTabCache)
+// Module 19814 (LaunchPadPullTabCache)
 import Storage2 from "Storage" /* 510 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensions from "useWindowDimensions" /* 1499 */;
-import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 6543 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11772 */;
+import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 6546 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11781 */;
 import size from "module_2" /* 2 */;
 
 function setLaunchPadPullTabExclusionRect(arg0) {

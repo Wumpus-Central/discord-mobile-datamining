@@ -1,7 +1,7 @@
-// === Module 19238: useGuildEligibleForStageChannels ===
+// === Module 19251: useGuildEligibleForStageChannels ===
 
-// Module 19238 (useGuildEligibleForStageChannels)
-import GuildStore from "GuildStore" /* 5057 */;
+// Module 19251 (useGuildEligibleForStageChannels)
+import GuildStore from "GuildStore" /* 5060 */;
 
 const require = globalThis.__r;
 

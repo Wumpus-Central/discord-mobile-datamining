@@ -1,6 +1,6 @@
-// === Module 12297: PremiumGiftingIntentUtils ===
+// === Module 12307: PremiumGiftingIntentUtils ===
 
-// Module 12297 (PremiumGiftingIntentUtils)
+// Module 12307 (PremiumGiftingIntentUtils)
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;

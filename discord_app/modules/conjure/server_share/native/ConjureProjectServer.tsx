@@ -1,13 +1,13 @@
-// === Module 18950: ConjureProjectServer ===
+// === Module 18963: ConjureProjectServer ===
 
-// Module 18950 (ConjureProjectServer)
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18951 */;
+// Module 18963 (ConjureProjectServer)
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18964 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
 
 const require = fn;
-const isProjectOwner = fn(5370).isProjectOwner;
+const isProjectOwner = fn(5373).isProjectOwner;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_share/native/ConjureProjectServer.tsx");
@@ -18,9 +18,9 @@ export default function ConjureProjectServer(projectId) {
   const items1 = [projectId];
   const stateFromStores = projectId(504).useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
   const obj = projectId(504);
-  const result = projectId(5372).conjureServerProjectGuildId(stateFromStores);
+  const result = projectId(5375).conjureServerProjectGuildId(stateFromStores);
   dependencyMap = result;
-  const obj2 = projectId(5372);
+  const obj2 = projectId(5375);
   const items2 = [GuildStore];
   const items3 = [result];
   const stateFromStores1 = projectId(504).useStateFromStores(items2, () => {
@@ -39,23 +39,23 @@ export default function ConjureProjectServer(projectId) {
       if ("guild" === stateFromStores.install_scope) {
         const obj4 = { title: null, description: null, hasIcons: false, children: null };
         const intl3 = tmp(1113).intl;
-        obj4.title = intl3.string(stateFromStores(4338).n431L5);
+        obj4.title = intl3.string(stateFromStores(4340).n431L5);
         const intl4 = tmp(1113).intl;
         let stringResult = stateFromStores1;
         if (stateFromStores1 == null) {
           const intl = tmp(1113).intl;
-          stringResult = intl.string(tmp10(4338)["6bhivN"]);
+          stringResult = intl.string(tmp10(4340)["6bhivN"]);
         }
         const obj5 = { server: stringResult };
-        obj4.description = intl4.formatToPlainString(stateFromStores(4338)["KWBh/Q"], obj5);
+        obj4.description = intl4.formatToPlainString(stateFromStores(4340)["KWBh/Q"], obj5);
         const obj6 = { label: null, variant: "danger", onPress: null };
         const intl2 = tmp(1113).intl;
-        obj6.label = intl2.string(stateFromStores(4338).mS61Dm);
+        obj6.label = intl2.string(stateFromStores(4340).mS61Dm);
         obj6.onPress = function onPress() {
           return openConjureUnpublishUserAppAlertDefault(stateFromStores);
         };
-        obj4.children = jsx(tmp(6800).TableRow, { label: null, variant: "danger", onPress: null });
-        tmp9Result = jsx(tmp(6891).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
+        obj4.children = jsx(tmp(6803).TableRow, { label: null, variant: "danger", onPress: null });
+        tmp9Result = jsx(tmp(6894).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
       }
     }
   }

@@ -1,6 +1,6 @@
-// === Module 11022: EmojiPickerListConstants ===
+// === Module 11032: EmojiPickerListConstants ===
 
-// Module 11022 (EmojiPickerListConstants)
+// Module 11032 (EmojiPickerListConstants)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import size from "module_2" /* 2 */;
 

@@ -1,21 +1,21 @@
-// === Module 8226: getChannelOpenedMetadata ===
+// === Module 8233: getChannelOpenedMetadata ===
 
-// Module 8226 (getChannelOpenedMetadata)
+// Module 8233 (getChannelOpenedMetadata)
 import DurationsDefault from "Durations" /* 1088 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8227 */;
-import hasPendingMemberAction from "hasPendingMemberAction" /* 8228 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
+import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8234 */;
+import hasPendingMemberAction from "hasPendingMemberAction" /* 8235 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, Permissions: closure_10 } = Constants);
-const isStaticChannelRoute = fn(5042).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5045).isStaticChannelRoute;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_analytics/track/channel_opened/getChannelOpenedMetadata.tsx");
 

@@ -1,11 +1,11 @@
-// === Module 5094: GuildRoleRecordUtils ===
+// === Module 5097: GuildRoleRecordUtils ===
 
-// Module 5094 (GuildRoleRecordUtils)
+// Module 5097 (GuildRoleRecordUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5095 */;
-import PlainRecord from "PlainRecord" /* 5050 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5096 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5098 */;
+import PlainRecord from "PlainRecord" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 function fromServerArray(id, roles) {

@@ -1,6 +1,6 @@
-// === Module 20418: IntegrationTypes ===
+// === Module 20431: IntegrationTypes ===
 
-// Module 20418 (IntegrationTypes)
+// Module 20431 (IntegrationTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { SYNCABLE: new Set(["twitch", "youtube"]) };

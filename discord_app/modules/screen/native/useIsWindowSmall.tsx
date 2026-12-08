@@ -1,7 +1,7 @@
-// === Module 9051: useIsWindowSmall ===
+// === Module 9059: useIsWindowSmall ===
 
-// Module 9051 (useIsWindowSmall)
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5366 */;
+// Module 9059 (useIsWindowSmall)
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5369 */;
 import size from "module_2" /* 2 */;
 
 const useWindowSizeClassifierDefault = useWindowSizeClassifier;

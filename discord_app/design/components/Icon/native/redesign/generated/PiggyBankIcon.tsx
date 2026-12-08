@@ -1,9 +1,9 @@
-// === Module 12504: PiggyBankIcon ===
+// === Module 12514: PiggyBankIcon ===
 
-// Module 12504 (PiggyBankIcon)
+// Module 12514 (PiggyBankIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod12505 from "module_12505" /* 12505 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod12515 from "module_12515" /* 12515 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PiggyBankIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12505, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12515, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

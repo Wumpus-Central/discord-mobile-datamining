@@ -1,12 +1,12 @@
-// === Module 13899: TieredTenureBadgePerkCard ===
+// === Module 13909: TieredTenureBadgePerkCard ===
 
-// Module 13899 (TieredTenureBadgePerkCard)
+// Module 13909 (TieredTenureBadgePerkCard)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import BadgeId from "BadgeId" /* 8715 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13932 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13967 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import BadgeId from "BadgeId" /* 8723 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13940 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13975 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_9 = createStyles.createStyles({ badgeNameContainer: { flexDirection: "row" }, tenureRequirements: { marginStart: 4 }, image: { width: "100%", height: "100%" }, imageContainer: { height: 238, paddingVertical: 32 }, upcomingBadge: { opacity: 0.4 }, title: { marginTop: 0 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/native/TieredTenureBadgePerkCard.tsx");

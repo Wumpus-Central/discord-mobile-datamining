@@ -1,7 +1,7 @@
-// === Module 5365: useChatLayout ===
+// === Module 5368: useChatLayout ===
 
-// Module 5365 (useChatLayout)
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5366 */;
+// Module 5368 (useChatLayout)
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5369 */;
 import noop from "module_19" /* 19 */;
 
 const useWindowSizeClassifierDefault = useWindowSizeClassifier;

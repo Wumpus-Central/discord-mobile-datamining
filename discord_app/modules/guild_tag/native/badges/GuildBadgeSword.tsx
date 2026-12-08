@@ -1,8 +1,8 @@
-// === Module 15277: GuildBadgeSword ===
+// === Module 15290: GuildBadgeSword ===
 
-// Module 15277 (GuildBadgeSword)
-import inlineStyles from "inlineStyles" /* 8041 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15278 */;
+// Module 15290 (GuildBadgeSword)
+import inlineStyles from "inlineStyles" /* 8048 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15291 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

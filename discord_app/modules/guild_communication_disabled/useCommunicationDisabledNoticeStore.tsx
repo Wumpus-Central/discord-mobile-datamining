@@ -1,12 +1,12 @@
-// === Module 5099: useCommunicationDisabledNoticeStore ===
+// === Module 5102: useCommunicationDisabledNoticeStore ===
 
-// Module 5099 (useCommunicationDisabledNoticeStore)
+// Module 5102 (useCommunicationDisabledNoticeStore)
 import _mod1260 from "module_1260" /* 1260 */;
-import _mod5101 from "module_5101" /* 5101 */;
+import _mod5104 from "module_5104" /* 5104 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const DISMISSED_COMMUNICATION_DISABLED_NOTIFICATION_GUILDS_KEY = fn(5100).DISMISSED_COMMUNICATION_DISABLED_NOTIFICATION_GUILDS_KEY;
+const DISMISSED_COMMUNICATION_DISABLED_NOTIFICATION_GUILDS_KEY = fn(5103).DISMISSED_COMMUNICATION_DISABLED_NOTIFICATION_GUILDS_KEY;
 const module_561 = fn(561);
 let state = module_561.createStore((arg0, arg1) => {
   _require = arg0;
@@ -54,7 +54,7 @@ export function useCommunicationDisabledNoticeStore(arg0) {
     items = [, ];
     ({ notificationDismissedInGuilds: arr[0], dismissNotification: arr[1] } = arg0);
     return items;
-  }, _mod5101.shallow), 2);
+  }, _mod5104.shallow), 2);
   const first = tmp[0];
   items = [!first.has(arg0), tmp[1]];
   return items;

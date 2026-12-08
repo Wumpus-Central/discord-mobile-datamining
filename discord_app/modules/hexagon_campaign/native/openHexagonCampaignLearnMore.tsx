@@ -1,8 +1,8 @@
-// === Module 16554: openHexagonCampaignLearnMore ===
+// === Module 16567: openHexagonCampaignLearnMore ===
 
-// Module 16554 (openHexagonCampaignLearnMore)
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5211 */;
-import LinkingDefault from "Linking" /* 5896 */;
+// Module 16567 (openHexagonCampaignLearnMore)
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5214 */;
+import LinkingDefault from "Linking" /* 5899 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = HexagonCampaignConstants.HEXAGON_CAMPAIGN_LEARN_MORE_URL;

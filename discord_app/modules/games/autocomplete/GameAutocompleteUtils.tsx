@@ -1,7 +1,7 @@
-// === Module 6777: GameAutocompleteUtils ===
+// === Module 6780: GameAutocompleteUtils ===
 
-// Module 6777 (GameAutocompleteUtils)
-import GameWidgetLimits from "GameWidgetLimits" /* 6778 */;
+// Module 6780 (GameAutocompleteUtils)
+import GameWidgetLimits from "GameWidgetLimits" /* 6781 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/autocomplete/GameAutocompleteUtils.tsx");

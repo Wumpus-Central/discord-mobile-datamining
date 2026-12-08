@@ -1,22 +1,22 @@
-// === Module 14796: ExecutedCommand ===
+// === Module 14805: ExecutedCommand ===
 
-// Module 14796 (ExecutedCommand)
+// Module 14805 (ExecutedCommand)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import InteractionTypes from "InteractionTypes" /* 6123 */;
-import useMessageAuthor from "useMessageAuthor" /* 6492 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8404 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8406 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11939 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12148 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12176 */;
+import InteractionTypes from "InteractionTypes" /* 6126 */;
+import useMessageAuthor from "useMessageAuthor" /* 6495 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8251 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8411 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8413 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11948 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12158 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12186 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

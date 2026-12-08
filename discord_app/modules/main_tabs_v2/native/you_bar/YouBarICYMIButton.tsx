@@ -1,18 +1,18 @@
-// === Module 18627: YouBarICYMIButton ===
+// === Module 18640: YouBarICYMIButton ===
 
-// Module 18627 (YouBarICYMIButton)
+// Module 18640 (YouBarICYMIButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import FlashIcon from "FlashIcon" /* 15691 */;
-import YouBarButtonDefault from "YouBarButton" /* 18626 */;
-import useICYMITabBadgeDefault from "useICYMITabBadge" /* 18628 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import FlashIcon from "FlashIcon" /* 15704 */;
+import YouBarButtonDefault from "YouBarButton" /* 18639 */;
+import useICYMITabBadgeDefault from "useICYMITabBadge" /* 18641 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const YOU_BAR_BUTTON_ICON_SIZE = fn(17116).YOU_BAR_BUTTON_ICON_SIZE;
+const YOU_BAR_BUTTON_ICON_SIZE = fn(17130).YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, badge: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND } };
 let closure_4 = createStyles.createStyles(obj);
 const obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };

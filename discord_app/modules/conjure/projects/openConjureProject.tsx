@@ -1,9 +1,9 @@
-// === Module 12280: openConjureProject ===
+// === Module 12290: openConjureProject ===
 
-// Module 12280 (openConjureProject)
+// Module 12290 (openConjureProject)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ChannelConstants from "ChannelConstants" /* 5042 */;
+import ChannelConstants from "ChannelConstants" /* 5045 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

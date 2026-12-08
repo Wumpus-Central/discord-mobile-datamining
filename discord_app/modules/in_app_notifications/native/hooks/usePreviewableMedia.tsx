@@ -1,14 +1,14 @@
-// === Module 10885: usePreviewableMedia ===
+// === Module 10895: usePreviewableMedia ===
 
-// Module 10885 (usePreviewableMedia)
+// Module 10895 (usePreviewableMedia)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5699 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5800 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6573 */;
-import inlineStyles from "inlineStyles" /* 8041 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9379 */;
-import WaveformIcon from "WaveformIcon" /* 10886 */;
-import FileIcon from "FileIcon" /* 10888 */;
+import useToken from "useToken" /* 5702 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5803 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6576 */;
+import inlineStyles from "inlineStyles" /* 8048 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9387 */;
+import WaveformIcon from "WaveformIcon" /* 10896 */;
+import FileIcon from "FileIcon" /* 10898 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -163,7 +163,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const PreviewableMediaTypes = { IMAGE: "image", VIDEO: "video", AUDIO: "audio", FILE: "file", STICKER: "sticker", GIF: "gif", VOICE_MESSAGE: "voice_message" };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj3 = { voiceMessageIconOverlay: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

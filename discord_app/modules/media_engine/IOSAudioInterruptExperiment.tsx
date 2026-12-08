@@ -1,6 +1,6 @@
-// === Module 15966: IOSAudioInterruptExperiment ===
+// === Module 15979: IOSAudioInterruptExperiment ===
 
-// Module 15966 (IOSAudioInterruptExperiment)
+// Module 15979 (IOSAudioInterruptExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

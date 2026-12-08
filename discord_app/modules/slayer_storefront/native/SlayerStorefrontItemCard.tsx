@@ -1,9 +1,9 @@
-// === Module 8792: SlayerStorefrontItemCard ===
+// === Module 8800: SlayerStorefrontItemCard ===
 
-// Module 8792 (SlayerStorefrontItemCard)
+// Module 8800 (SlayerStorefrontItemCard)
 import nativeDefault from "native" /* 575 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7693 */;
-import tinycolorDefault from "tinycolor" /* 8292 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7697 */;
+import tinycolorDefault from "tinycolor" /* 8299 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,7 +11,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { cardContainer: { borderRadius: nativeDefault.radii.md, overflow: "hidden", shadowColor: "#000", shadowOffset: { width: 0, height: 4 }, shadowOpacity: 0.3, shadowRadius: 8, elevation: 8 }, cardImageBackground: { width: "100%", height: "100%", alignItems: "center", justifyContent: "center" }, backgroundImage: null, cardImage: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

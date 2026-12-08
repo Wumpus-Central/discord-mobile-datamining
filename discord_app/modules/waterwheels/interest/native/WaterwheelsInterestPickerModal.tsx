@@ -1,20 +1,20 @@
-// === Module 18471: WaterwheelsInterestPickerModal ===
+// === Module 18484: WaterwheelsInterestPickerModal ===
 
-// Module 18471 (WaterwheelsInterestPickerModal)
+// Module 18484 (WaterwheelsInterestPickerModal)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import DiscoverRequestState from "DiscoverRequestState" /* 8919 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8922 */;
-import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18464 */;
-import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18473 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18474 */;
-import InterestPickerPerformance from "InterestPickerPerformance" /* 18476 */;
-import InterestPickerCompletion from "InterestPickerCompletion" /* 18477 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import DiscoverRequestState from "DiscoverRequestState" /* 8927 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8930 */;
+import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18478 */;
+import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18486 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18487 */;
+import InterestPickerPerformance from "InterestPickerPerformance" /* 18489 */;
+import InterestPickerCompletion from "InterestPickerCompletion" /* 18490 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 8910 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8923 */;
+import ICYMIStore from "ICYMIStore" /* 8918 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8931 */;
 
 require = fn;
 class WaterwheelsInterestPickerModal {
@@ -242,13 +242,15 @@ class WaterwheelsInterestPickerModal {
               AnalyticsUtilsDefault.track(constants.WATERWHEELS_INTEREST_PICKER_TILE_TOGGLE, obj2);
             }
           };
-          obj8.onSearch = function onSearch(query_length, result_count) {
+          obj8.onSearch = function onSearch(arg0) {
+            ({ query, resultCount } = arg0);
             if (!flag) {
               const obj2 = {};
               const merged = Object.assign(obj3);
-              obj2.query_length = query_length;
-              obj2.result_count = result_count;
-              obj2.no_results = 0 === result_count;
+              obj2.query = query;
+              obj2.query_length = query.length;
+              obj2.result_count = resultCount;
+              obj2.no_results = 0 === resultCount;
               AnalyticsUtilsDefault.track(constants.WATERWHEELS_INTEREST_PICKER_SEARCH, obj2);
             }
           };
@@ -271,13 +273,13 @@ class WaterwheelsInterestPickerModal {
   }
 }
 const View = fn(17).View;
-const GRID_COLUMNS = fn(18462).GRID_COLUMNS;
-let closure_10 = fn(18470).WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
+const GRID_COLUMNS = fn(18476).GRID_COLUMNS;
+let closure_10 = fn(18483).WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, WATERWHEELS: closure_12, ModalAnimation } = Constants);
 const jsx = fn(21).jsx;
 const WaterwheelsInterestPickerModal = "WaterwheelsInterestPickerModal";
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const colors = createStyles.createStyles({ screen: { flex: 1 } });
 WaterwheelsInterestPickerModal.modalConfig = { animation: ModalAnimation.SLIDE_IN_OUT };
 const size = fn(2);

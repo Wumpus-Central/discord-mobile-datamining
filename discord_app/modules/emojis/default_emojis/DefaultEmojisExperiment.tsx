@@ -1,6 +1,6 @@
-// === Module 5138: DefaultEmojisExperiment ===
+// === Module 5141: DefaultEmojisExperiment ===
 
-// Module 5138 (DefaultEmojisExperiment)
+// Module 5141 (DefaultEmojisExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

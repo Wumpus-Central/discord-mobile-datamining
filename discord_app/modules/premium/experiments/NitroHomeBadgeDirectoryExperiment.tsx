@@ -1,6 +1,6 @@
-// === Module 13900: NitroHomeBadgeDirectoryExperiment ===
+// === Module 13910: NitroHomeBadgeDirectoryExperiment ===
 
-// Module 13900 (NitroHomeBadgeDirectoryExperiment)
+// Module 13910 (NitroHomeBadgeDirectoryExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

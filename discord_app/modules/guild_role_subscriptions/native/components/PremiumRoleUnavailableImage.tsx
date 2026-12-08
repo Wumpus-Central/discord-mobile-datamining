@@ -1,23 +1,23 @@
-// === Module 18396: PremiumRoleUnavailableImage ===
+// === Module 18410: PremiumRoleUnavailableImage ===
 
-// Module 18396 (PremiumRoleUnavailableImage)
+// Module 18410 (PremiumRoleUnavailableImage)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import assetHelpers from "assetHelpers" /* 6900 */;
-import _modDef18397 from "module_18397" /* 18397 */;
-import _modDef18398 from "module_18398" /* 18398 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import assetHelpers from "assetHelpers" /* 6903 */;
+import _modDef18411 from "module_18411" /* 18411 */;
+import _modDef18412 from "module_18412" /* 18412 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef18397 }, 3: null };
-let obj2 = { uri: _modDef18397 };
-obj[2] = { uri: _modDef18397 };
-let obj3 = { uri: _modDef18397 };
-obj[3] = { uri: _modDef18398 };
-const createStyles = fn(5186);
+let obj = { 1: null, 2: { uri: _modDef18411 }, 3: null };
+let obj2 = { uri: _modDef18411 };
+obj[2] = { uri: _modDef18411 };
+let obj3 = { uri: _modDef18411 };
+obj[3] = { uri: _modDef18412 };
+const createStyles = fn(5189);
 const obj6 = { image: { width: 311, height: 205.5 }, box: null };
 const rect = { position: "absolute", top: 0, left: 0, right: 0, height: 180, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj6.box = rect;

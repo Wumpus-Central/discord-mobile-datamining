@@ -2,7 +2,7 @@
 
 // Module 2171 (EntitlementRecord)
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import EntitlementTenantFulfillmentStatus from "EntitlementTenantFulfillmentStatus" /* 15889 */;
+import EntitlementTenantFulfillmentStatus from "EntitlementTenantFulfillmentStatus" /* 15902 */;
 import Record from "Record" /* 1409 */;
 import SKURecord from "SKURecord" /* 2172 */;
 import UserRecord from "UserRecord" /* 1408 */;
@@ -112,7 +112,7 @@ Object.defineProperty(prototype, "isGiftable", {
   },
   set: undefined
 });
-prototype["isValid"] = function isValid(stateFromStores, get) {
+prototype["isValid"] = function isValid(currentUser, get) {
   let tmp = arg2;
   if (arg2 === undefined) {
     tmp = null;
@@ -127,7 +127,7 @@ prototype["isValid"] = function isValid(stateFromStores, get) {
             return false;
           }
         }
-        if (!obj.canInstallPremiumApplications(stateFromStores)) {
+        if (!obj.canInstallPremiumApplications(currentUser)) {
           return false;
         }
         obj = PremiumUtilsDefault;

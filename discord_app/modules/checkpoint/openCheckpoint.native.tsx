@@ -1,14 +1,14 @@
-// === Module 12531: openCheckpoint ===
+// === Module 12541: openCheckpoint ===
 
-// Module 12531 (openCheckpoint)
+// Module 12541 (openCheckpoint)
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2028 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import CheckpointModalConstants from "CheckpointModalConstants" /* 12532 */;
-import _modDef12533 from "module_12533" /* 12533 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12534 */;
-import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 12535 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import CheckpointModalConstants from "CheckpointModalConstants" /* 12542 */;
+import _modDef12543 from "module_12543" /* 12543 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12544 */;
+import useCheckpointGuildsBarEntrypoint from "useCheckpointGuildsBarEntrypoint" /* 12545 */;
 import size from "module_2" /* 2 */;
 
 const CHECKPOINT_MODAL_KEY = CheckpointModalConstants.CHECKPOINT_MODAL_KEY;
@@ -22,7 +22,7 @@ export function openCheckpoint(devtools) {
   if (obj2.isModalOpen(CHECKPOINT_MODAL_KEY)) {
     let resolved = Promise.resolve(false);
   } else {
-    const obj4 = { uri: _modDef12533 };
+    const obj4 = { uri: _modDef12543 };
     NativeImageManagerModuleDefault.preload(obj4);
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
     const checkpointData = CheckpointActionCreators.fetchCheckpointData(obj);
@@ -30,7 +30,7 @@ export function openCheckpoint(devtools) {
     const result = useCheckpointGuildsBarEntrypoint.dismissCheckpointIntro(devtools);
     const tmpResult2 = useCheckpointGuildsBarEntrypoint;
     const obj6 = { source: devtools };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12536, dependencyMap.paths), obj6, CHECKPOINT_MODAL_KEY);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12546, dependencyMap.paths), obj6, CHECKPOINT_MODAL_KEY);
     resolved = Promise.resolve(true);
   }
   return resolved;

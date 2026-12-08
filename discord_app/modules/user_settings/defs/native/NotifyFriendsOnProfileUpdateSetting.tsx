@@ -1,22 +1,22 @@
-// === Module 18045: NotifyFriendsOnProfileUpdateSetting ===
+// === Module 18059: NotifyFriendsOnProfileUpdateSetting ===
 
-// Module 18045 (NotifyFriendsOnProfileUpdateSetting)
+// Module 18059 (NotifyFriendsOnProfileUpdateSetting)
 import util from "util" /* 1113 */;
-import _modDef3142 from "module_3142" /* 3142 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 18046 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import _modDef3144 from "module_3144" /* 3144 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 18060 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3142.F3llsQ);
+    return intl.string(_modDef3144.F3llsQ);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3142["6goWcz"]);
+    return intl.string(_modDef3144["6goWcz"]);
   },
   parent: SettingsConstants.MobileUserSettings.DATA_AND_PRIVACY,
   useValue: UserSettings.NotifyFriendsOnProfileUpdate.useSetting,

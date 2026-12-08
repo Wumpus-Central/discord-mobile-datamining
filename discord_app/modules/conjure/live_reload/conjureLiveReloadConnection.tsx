@@ -1,8 +1,8 @@
-// === Module 7824: conjureLiveReloadConnection ===
+// === Module 7828: conjureLiveReloadConnection ===
 
-// Module 7824 (conjureLiveReloadConnection)
+// Module 7828 (conjureLiveReloadConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7765 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/live_reload/conjureLiveReloadConnection.tsx");

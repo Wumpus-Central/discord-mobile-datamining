@@ -1,11 +1,11 @@
-// === Module 13047: ApplicationCommandValidationUtils ===
+// === Module 13057: ApplicationCommandValidationUtils ===
 
-// Module 13047 (ApplicationCommandValidationUtils)
+// Module 13057 (ApplicationCommandValidationUtils)
 import util from "util" /* 1113 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6673 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
-import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11169 */;
-import ApplicationCommandValidatorsDefault from "ApplicationCommandValidators" /* 13048 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6676 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8253 */;
+import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11179 */;
+import ApplicationCommandValidatorsDefault from "ApplicationCommandValidators" /* 13058 */;
 import size from "module_2" /* 2 */;
 
 function validateOptionContent(allowEmptyValues) {

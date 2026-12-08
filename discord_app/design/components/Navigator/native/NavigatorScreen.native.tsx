@@ -1,9 +1,9 @@
-// === Module 7348: NavigatorScreen ===
+// === Module 7351: NavigatorScreen ===
 
-// Module 7348 (NavigatorScreen)
-import config from "config" /* 7349 */;
-import PostponeRender from "PostponeRender" /* 7350 */;
-import NavigatorGradientContext from "NavigatorGradientContext" /* 7354 */;
+// Module 7351 (NavigatorScreen)
+import config from "config" /* 7352 */;
+import PostponeRender from "PostponeRender" /* 7353 */;
+import NavigatorGradientContext from "NavigatorGradientContext" /* 7357 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

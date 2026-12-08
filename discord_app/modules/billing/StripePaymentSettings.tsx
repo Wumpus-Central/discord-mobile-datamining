@@ -1,6 +1,6 @@
-// === Module 5955: StripePaymentSettings ===
+// === Module 5958: StripePaymentSettings ===
 
-// Module 5955 (StripePaymentSettings)
+// Module 5958 (StripePaymentSettings)
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
 

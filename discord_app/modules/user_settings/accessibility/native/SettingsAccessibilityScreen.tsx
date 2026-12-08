@@ -1,17 +1,17 @@
-// === Module 17373: SettingsAccessibilityScreen ===
+// === Module 17387: SettingsAccessibilityScreen ===
 
-// Module 17373 (SettingsAccessibilityScreen)
+// Module 17387 (SettingsAccessibilityScreen)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import _modDef3366 from "module_3366" /* 3366 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
-import getSettingsOverrideReasonDefault from "getSettingsOverrideReason" /* 17374 */;
+import _modDef3368 from "module_3368" /* 3368 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
+import getSettingsOverrideReasonDefault from "getSettingsOverrideReason" /* 17388 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5012 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5014 */;
 
 require = fn;
-const MobileUserSettings = fn(8417).MobileUserSettings;
+const MobileUserSettings = fn(8424).MobileUserSettings;
 const Constants = fn(1071);
 ({ HelpdeskArticles: metroImportDefault, UserSettingsSections: closure_8 } = Constants);
 const jsx = fn(21).jsx;
@@ -51,7 +51,7 @@ export default function SettingsAccessibilityScreen() {
     const items3 = [MobileUserSettings.DISPLAY_NAME_STYLES_ACCESSIBILITY];
     obj6.settings = items3;
     const intl3 = util.intl;
-    obj6.subLabel = intl3.format(_modDef3366.L8U56h, {
+    obj6.subLabel = intl3.format(_modDef3368.L8U56h, {
       onClickOpenModal() {
         closure_0(animateEmojiOverrideReason[9]).openUserSettings({ screen: constants.PROFILE_CUSTOMIZATION }, () => {
           closure_1_0(closure_1_2[10]).runAfterInteractions(() => {

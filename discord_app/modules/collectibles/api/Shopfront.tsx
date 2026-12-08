@@ -1,6 +1,6 @@
-// === Module 17021: Shopfront ===
+// === Module 17035: Shopfront ===
 
-// Module 17021 (Shopfront)
+// Module 17035 (Shopfront)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

@@ -1,9 +1,9 @@
-// === Module 18928: conjureProjectNameError ===
+// === Module 18941: conjureProjectNameError ===
 
-// Module 18928 (conjureProjectNameError)
+// Module 18941 (conjureProjectNameError)
 import util from "util" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5374 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureProjectNameError.tsx");
@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting("modules/conjure/settings/conjureProje
 export function conjureProjectNameError(trimmed) {
   if ("" === trimmed) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef4338.l669D8);
+    let stringResult = intl2.string(_modDef4340.l669D8);
   } else {
     stringResult = null;
     if (trimmed.length < ConjureProjectTypes.MIN_PROJECT_NAME_LENGTH) {

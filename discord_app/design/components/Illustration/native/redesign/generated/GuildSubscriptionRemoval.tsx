@@ -1,9 +1,9 @@
-// === Module 15155: GuildSubscriptionRemoval ===
+// === Module 15168: GuildSubscriptionRemoval ===
 
-// Module 15155 (GuildSubscriptionRemoval)
-import shared from "shared" /* 5193 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import _mod9168 from "module_9168" /* 9168 */;
+// Module 15168 (GuildSubscriptionRemoval)
+import shared from "shared" /* 5196 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import _mod9176 from "module_9176" /* 9176 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,55 +14,55 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/GuildSubscriptionRemoval.tsx");
 
 export function getGuildSubscriptionRemovalSource(theme) {
-  return _mod9168.getIllustrationSource(theme, {
+  return _mod9176.getIllustrationSource(theme, {
     dark() {
-      return require("module_15156");
+      return require("module_15169");
     },
     darker() {
-      return require("module_15157");
+      return require("module_15170");
     },
     light() {
-      return require("module_15158");
+      return require("module_15171");
     }
   });
 }
 export function useGuildSubscriptionRemovalSource() {
   const obj = shared;
-  return _mod9168.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9176.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_15156");
+      return require("module_15169");
     },
     darker() {
-      return require("module_15157");
+      return require("module_15170");
     },
     light() {
-      return require("module_15158");
+      return require("module_15171");
     }
   });
 }
 export function GuildSubscriptionRemoval(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9168.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9176.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_15156");
+      return require("module_15169");
     },
     darker() {
-      return require("module_15157");
+      return require("module_15170");
     },
     light() {
-      return require("module_15158");
+      return require("module_15171");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_15156");
+      return require("module_15169");
     },
     darker() {
-      return require("module_15157");
+      return require("module_15170");
     },
     light() {
-      return require("module_15158");
+      return require("module_15171");
     }
   };
   const merged = Object.assign(arg0);

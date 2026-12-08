@@ -1,14 +1,14 @@
-// === Module 14925: UserProfileGameCoverGrid ===
+// === Module 14938: UserProfileGameCoverGrid ===
 
-// Module 14925 (UserProfileGameCoverGrid)
+// Module 14938 (UserProfileGameCoverGrid)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
-const obj2 = { grid: { flexDirection: "row", flexWrap: "wrap", gap: fn(14869).GAME_COVER_GRID_GAP }, cover: { flexGrow: 1 } };
+const createStyles = fn(5189);
+const obj2 = { grid: { flexDirection: "row", flexWrap: "wrap", gap: fn(14882).GAME_COVER_GRID_GAP }, cover: { flexGrow: 1 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileGameCoverGrid.tsx");
@@ -19,7 +19,7 @@ export default function UserProfileGameCoverGrid(coverWidth) {
   ({ games, columns } = coverWidth);
   const tmp = closure_7();
   noop = tmp;
-  const expandableItems = coverWidth(14924).useExpandableItems(games, 2 * columns);
+  const expandableItems = coverWidth(14937).useExpandableItems(games, 2 * columns);
   const visibleItems = expandableItems.visibleItems;
   items = [tmp.cover, coverWidth];
   ({ hiddenCount, expanded, toggleExpanded } = expandableItems);
@@ -27,13 +27,13 @@ export default function UserProfileGameCoverGrid(coverWidth) {
     items = [cover.cover, { flexBasis: coverWidth - 1, maxWidth: coverWidth }];
     return items;
   }, items);
-  const obj = coverWidth(14924);
+  const obj = coverWidth(14937);
   const tmp2 = coverWidth;
   const children = [closure_4(style, { style: tmp.grid, children: visibleItems.map((gameId) => React4(View, { style, children: dependencyMap(gameId) }, gameId.gameId)) }), ];
   let tmp7Result = !disableInteraction;
   if (!disableInteraction) {
     const obj3 = { expanded, hiddenCount, onPress: toggleExpanded };
-    tmp7Result = closure_4(tmp2(14924).WidgetViewMoreButton, obj3);
+    tmp7Result = closure_4(tmp2(14937).WidgetViewMoreButton, obj3);
   }
   children[1] = tmp7Result;
   return closure_6(closure_5, { children });

@@ -1,16 +1,16 @@
-// === Module 15348: GuildProgressOverview ===
+// === Module 15361: GuildProgressOverview ===
 
-// Module 15348 (GuildProgressOverview)
+// Module 15361 (GuildProgressOverview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import Pressables from "Pressables" /* 6809 */;
-import showSimpleActionSheet from "showSimpleActionSheet" /* 7648 */;
-import _modDef13384 from "module_13384" /* 13384 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13387 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13390 */;
-import GuildProgressBarDefault from "GuildProgressBar" /* 15349 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import Pressables from "Pressables" /* 6812 */;
+import showSimpleActionSheet from "showSimpleActionSheet" /* 7652 */;
+import _modDef13394 from "module_13394" /* 13394 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13397 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13400 */;
+import GuildProgressBarDefault from "GuildProgressBar" /* 15362 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -47,7 +47,7 @@ class GuildProgressOverviewView {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { padding: 16 }, horizontal: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" }, title: { fontSize: 16, lineHeight: 20, fontFamily: fn(1071).Fonts.PRIMARY_SEMIBOLD, color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, marginBottom: 2 }, step: { lineHeight: 16 }, progressBar: { marginTop: 8 } };
 const metroImportDefault = createStyles.createStyles(obj2);
 const size = fn(2);

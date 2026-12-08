@@ -1,8 +1,8 @@
-// === Module 20238: resolveUserProfileCodedLink ===
+// === Module 20251: resolveUserProfileCodedLink ===
 
-// Module 20238 (resolveUserProfileCodedLink)
+// Module 20251 (resolveUserProfileCodedLink)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 const require = fn;
 const MessageCodedLinkManager = "MessageCodedLinkManager";
@@ -17,13 +17,13 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
   }
   let guild_id;
   if (flag) {
-    let isUserProfileEmbedRenderingMobileEnabled = tmp(11788).getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager);
+    let isUserProfileEmbedRenderingMobileEnabled = tmp(11797).getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager);
     let tmp6 = tmp;
-    const tmpResult = tmp(11788);
+    const tmpResult = tmp(11797);
   } else {
-    isUserProfileEmbedRenderingMobileEnabled = tmp(20239).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
+    isUserProfileEmbedRenderingMobileEnabled = tmp(20252).getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
     tmp6 = tmp;
-    const tmpResult2 = tmp(20239);
+    const tmpResult2 = tmp(20252);
   }
   if (isUserProfileEmbedRenderingMobileEnabled) {
     let tmp10;
@@ -36,7 +36,7 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
       tmp10 = guild_id;
     }
     guild_id = tmp10;
-    const result = tmp6(12953).queueMessageLinkFetch(asyncGeneratorStep(async () => {
+    const result = tmp6(12963).queueMessageLinkFetch(asyncGeneratorStep(async () => {
       c2 = 1;
       await v2(c2[5])(closure_0, undefined, { guildId: guild_id, withMutualGuilds: true, withMutualFriends: true });
       if (1 === tmp6) {
@@ -51,6 +51,6 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
       c2 = 0;
       return value;
     }));
-    const tmp6Result = tmp6(12953);
+    const tmp6Result = tmp6(12963);
   }
 };

@@ -1,7 +1,7 @@
-// === Module 17903: AnimatedAsset ===
+// === Module 17917: AnimatedAsset ===
 
-// Module 17903 (AnimatedAsset)
-import AnimatedAssetSelection from "AnimatedAssetSelection" /* 17904 */;
+// Module 17917 (AnimatedAsset)
+import AnimatedAssetSelection from "AnimatedAssetSelection" /* 17918 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -26,7 +26,7 @@ let str = "android";
 if (PlatformUtils.isIOS()) {
   str = "ios";
 }
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_12 = createStyles.createStyles({ container: { overflow: "hidden" }, media: { position: "absolute" } });
 let closure_13 = { crop: "cover", pad: "contain" };
 let size = fn(2);

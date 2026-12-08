@@ -1,19 +1,19 @@
-// === Module 8956: Autocompleter ===
+// === Module 8964: Autocompleter ===
 
-// Module 8956 (Autocompleter)
+// Module 8964 (Autocompleter)
 import applyDefault from "apply" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import _modDef2073 from "module_2073" /* 2073 */;
 import StringUtils from "StringUtils" /* 2158 */;
-import findCodedLinks from "findCodedLinks" /* 5805 */;
-import CodedLink from "CodedLink" /* 5809 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6050 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6578 */;
-import GuildUtilsDefault from "GuildUtils" /* 6579 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8958 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7718 */;
-import LinkRecord from "LinkRecord" /* 8957 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import findCodedLinks from "findCodedLinks" /* 5808 */;
+import CodedLink from "CodedLink" /* 5812 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6053 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6581 */;
+import GuildUtilsDefault from "GuildUtils" /* 6582 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8966 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7722 */;
+import LinkRecord from "LinkRecord" /* 8965 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const AutocompleteUtilsDefault = AutocompleteUtils;
@@ -27,8 +27,8 @@ function getAutocompleterBoosterMap(USER, options) {
   }
   return boosterMap;
 }
-const GUILD_VOCAL_CHANNELS_KEY = fn(5116).GUILD_VOCAL_CHANNELS_KEY;
-fn(6575).AutocompleterResultTypes;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5119).GUILD_VOCAL_CHANNELS_KEY;
+fn(6578).AutocompleterResultTypes;
 const React6 = Object.freeze({});
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/autocompleter/Autocompleter.tsx");

@@ -1,9 +1,9 @@
-// === Module 17969: CollectiblesShopViewAllCategoryItemsSetting ===
+// === Module 17983: CollectiblesShopViewAllCategoryItemsSetting ===
 
-// Module 17969 (CollectiblesShopViewAllCategoryItemsSetting)
+// Module 17983 (CollectiblesShopViewAllCategoryItemsSetting)
 import Constants from "Constants" /* 1071 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16768 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16781 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

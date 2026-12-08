@@ -1,45 +1,26 @@
-// === Module 12061: getGroupDMRecipientLimit ===
+// === Module 12071: getGroupDMRecipientLimit ===
 
-// Module 12061 (getGroupDMRecipientLimit)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import GroupDMNitroCapExperiment from "GroupDMNitroCapExperiment" /* 12063 */;
+// Module 12071 (getGroupDMRecipientLimit)
+import PremiumPerkGates from "PremiumPerkGates" /* 10060 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-let closure_3 = fn(12062).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+let closure_3 = fn(12072).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const Constants = fn(1071);
 ({ MAX_GROUP_DM_PARTICIPANTS: closure_4, MAX_GROUP_DM_STAFF_PARTICIPANTS: hasOwnProperty } = Constants);
-const PremiumTypes = fn(1391).PremiumTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/group_dm/getGroupDMRecipientLimit.tsx");
 
 export default function getGroupDMRecipientLimit() {
-  let obj = arg0;
-  if (arg0 === undefined) {
-    obj = {};
-  }
-  let flag = obj.useNitroCapExperiment;
-  if (flag === undefined) {
-    flag = false;
-  }
   const currentUser = UserStore.getCurrentUser();
   let isStaffResult;
   if (currentUser != null) {
     isStaffResult = currentUser.isStaff();
   }
   if (isStaffResult) {
-    let tmp5 = hasOwnProperty;
+    let tmp4 = hasOwnProperty;
   } else {
-    if (flag) {
-      if (obj3.isPremium(currentUser, PremiumTypes.TIER_2)) {
-        if (tmp2Result.getGroupDMNitroCapConfig("getGroupDMRecipientLimit").enabled) {
-          tmp5 = closure_3;
-        }
-        tmp2Result = GroupDMNitroCapExperiment;
-      }
-      obj3 = PremiumTypeUtils;
-    }
-    tmp5 = React4;
+    tmp4 = PremiumPerkGates.canUseIncreasedGroupDMSizeLimit(currentUser) ? closure_3 : React4;
   }
-  return tmp5;
+  return tmp4;
 };

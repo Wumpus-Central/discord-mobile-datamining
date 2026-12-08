@@ -1,10 +1,10 @@
-// === Module 10226: openLinkedUsersChannel ===
+// === Module 10236: openLinkedUsersChannel ===
 
-// Module 10226 (openLinkedUsersChannel)
-import transitionToChannel from "transitionToChannel" /* 5748 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+// Module 10236 (openLinkedUsersChannel)
+import transitionToChannel from "transitionToChannel" /* 5751 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 require = fn;
 let closure_5 = async function _openLinkedUsersChannel(arg0) {

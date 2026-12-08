@@ -1,15 +1,15 @@
-// === Module 19288: useConjureMentionCandidates ===
+// === Module 19301: useConjureMentionCandidates ===
 
-// Module 19288 (useConjureMentionCandidates)
-import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import GuildUtilsDefault from "GuildUtils" /* 6579 */;
-import conjureMentions from "conjureMentions" /* 19130 */;
+// Module 19301 (useConjureMentionCandidates)
+import PermissionUtilsAll from "PermissionUtils" /* 5126 */;
+import GuildUtilsDefault from "GuildUtils" /* 6582 */;
+import conjureMentions from "conjureMentions" /* 19143 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
 
 const require = globalThis.__r;
 

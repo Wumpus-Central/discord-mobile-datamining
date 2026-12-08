@@ -1,7 +1,7 @@
-// === Module 14525: conjureProjectGroups ===
+// === Module 14534: conjureProjectGroups ===
 
-// Module 14525 (conjureProjectGroups)
-import conjureServerProject from "conjureServerProject" /* 5372 */;
+// Module 14534 (conjureProjectGroups)
+import conjureServerProject from "conjureServerProject" /* 5375 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/project_groups/conjureProjectGroups.tsx");
@@ -44,7 +44,7 @@ export function groupConjureProjects(arg0, stateFromStoresArray, stateFromStores
     return { guildId, projects };
   });
   const sorted = arr5.sort((guildId, guildId2) => {
-    length = map1.get(guildId.guildId);
+    let length = map1.get(guildId.guildId);
     if (length == null) {
       length = stateFromStoresArray.length;
     }

@@ -1,58 +1,58 @@
-// === Module 10607: ChannelLongPressActionSheet ===
+// === Module 10617: ChannelLongPressActionSheet ===
 
-// Module 10607 (ChannelLongPressActionSheet)
+// Module 10617 (ChannelLongPressActionSheet)
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5043 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
-import useChannelName from "useChannelName" /* 5804 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7555 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7558 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7564 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
-import ActionSheetRow from "ActionSheetRow" /* 7653 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8207 */;
-import ReportModals from "ReportModals" /* 8253 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9132 */;
-import LeaveGroupDMConfirmationAlert from "LeaveGroupDMConfirmationAlert" /* 9907 */;
-import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10612 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10652 */;
-import openFavoritesGuildMoveToCategoryActionSheetDefault from "openFavoritesGuildMoveToCategoryActionSheet" /* 10725 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10746 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10761 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10805 */;
-import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 10806 */;
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 10809 */;
-import markChannelUnreadDefault from "markChannelUnread" /* 10814 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 10820 */;
-import ChannelCollapseActionCreatorsDefault from "ChannelCollapseActionCreators" /* 10821 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 13755 */;
-import openAppChannelToChatDefault from "openAppChannelToChat" /* 13756 */;
-import closeFrameDefault from "closeFrame" /* 13760 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13790 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5046 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5620 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5754 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
+import useChannelName from "useChannelName" /* 5807 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6583 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7558 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7561 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7562 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7567 */;
+import ClipboardUtils from "ClipboardUtils" /* 7647 */;
+import ActionSheetRow from "ActionSheetRow" /* 7657 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8214 */;
+import ReportModals from "ReportModals" /* 8260 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9140 */;
+import LeaveGroupDMConfirmationAlert from "LeaveGroupDMConfirmationAlert" /* 9913 */;
+import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10622 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10662 */;
+import openFavoritesGuildMoveToCategoryActionSheetDefault from "openFavoritesGuildMoveToCategoryActionSheet" /* 10735 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10756 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10771 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10815 */;
+import InappropriateConversationsActionCreators from "InappropriateConversationsActionCreators" /* 10816 */;
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 10819 */;
+import markChannelUnreadDefault from "markChannelUnread" /* 10824 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 10830 */;
+import ChannelCollapseActionCreatorsDefault from "ChannelCollapseActionCreators" /* 10831 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 13765 */;
+import openAppChannelToChatDefault from "openAppChannelToChat" /* 13766 */;
+import closeFrameDefault from "closeFrame" /* 13770 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13800 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5880 */;
-import StageInstanceStore from "StageInstanceStore" /* 5040 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6111 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7562 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9720 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5883 */;
+import StageInstanceStore from "StageInstanceStore" /* 5043 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6114 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7565 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9727 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -425,7 +425,7 @@ function ChannelLongPressActionSheetConnected(channel) {
       obj14.label = intl5.string(tmp5(tmp2[23]).t.OQ9MKu);
       obj14.IconComponent = tmp5(tmp2[32]).LinkIcon;
       obj14.onPress = function onPress() {
-        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10634, dependencyMap.paths), { channelId: channel.id });
+        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10644, dependencyMap.paths), { channelId: channel.id });
       };
       buttons4.push(obj14);
     }
@@ -791,7 +791,7 @@ function ChannelLongPressActionSheetConnected(channel) {
             obj43.IconComponent = tmp5(tmp2[74]).ChatIcon;
             obj43.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideActionSheet();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10822, dependencyMap.paths), { channel });
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10832, dependencyMap.paths), { channel });
               hideLaunchPadDefault();
             };
             buttons20.push(obj43);
@@ -1043,10 +1043,10 @@ function ChannelLongPressActionSheetConnected(channel) {
             if (onPress.isDestructive) {
               str = "danger";
             }
-            return closure_1_33(channel(7653).ActionSheetRow, {
+            return closure_1_33(channel(7657).ActionSheetRow, {
               variant: str,
               label,
-              icon: closure_1_33(channel(7653).ActionSheetRow.Icon, { IconComponent, style: iconStyle, disableColor }),
+              icon: closure_1_33(channel(7657).ActionSheetRow.Icon, { IconComponent, style: iconStyle, disableColor }),
               trailing,
               onPress() {
                 if (onPress != null) {
@@ -1169,12 +1169,12 @@ function ChannelLongPressActionSheetConnected(channel) {
   tmp71 = null != remixProject && null != guildId1;
   tmp73 = null != tmp53 && null != guildId1;
 }
-const SafetyWarningTypes = fn(10608).SafetyWarningTypes;
-const ChannelRecord = fn(5039);
+const SafetyWarningTypes = fn(10618).SafetyWarningTypes;
+const ChannelRecord = fn(5042);
 ({ isGuildTextChannelType: closure_9, isGuildVocalChannelType: closure_10, isReadableType: closure_11, isTextChannel: closure_12 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_23, AnalyticsObjects: closure_24, AnalyticsSections: closure_25, ChannelSettingsSections: closure_26, ChannelTypes: closure_27, InstantInviteSources: closure_28, NULL_STRING_GUILD_ID: closure_29, Permissions: closure_30, ZERO_STRING_GUILD_ID: closure_31 } = Constants);
-let closure_32 = fn(10609).ChannelDetailsNavigatorScreens;
+let closure_32 = fn(10619).ChannelDetailsNavigatorScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/channel/native/ChannelLongPressActionSheet.tsx");

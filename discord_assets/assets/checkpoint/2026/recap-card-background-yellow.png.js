@@ -1,6 +1,6 @@
-// === Module 6160: ? ===
+// === Module 6163: ? ===
 
-// Module 6160
+// Module 6163
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/recap-card-background-yellow.png.js");

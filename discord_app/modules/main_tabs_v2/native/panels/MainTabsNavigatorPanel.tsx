@@ -1,15 +1,15 @@
-// === Module 18147: MainTabsNavigatorPanel ===
+// === Module 18161: MainTabsNavigatorPanel ===
 
-// Module 18147 (MainTabsNavigatorPanel)
+// Module 18161 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import transitionToChannel from "transitionToChannel" /* 5748 */;
-import ChatInputUtils from "ChatInputUtils" /* 5773 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18148 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18149 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18154 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import transitionToChannel from "transitionToChannel" /* 5751 */;
+import ChatInputUtils from "ChatInputUtils" /* 5776 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18162 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18163 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18168 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,11 +20,11 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ ComponentActions: closure_8, ME: closure_9 } = Constants);
-const isStaticChannelRoute = fn(5042).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5045).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let closure_13 = new LoggerDefault("MainTabsNavigatorPanel");
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { container: { flex: 1 }, containerBackground: null, tabsContainer: null };
 const tmp5 = new LoggerDefault("MainTabsNavigatorPanel");
 obj.containerBackground = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -86,11 +86,11 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       let obj = require;
       let result = dependencyMap;
       if (current) {
-        obj = obj(18149);
+        obj = obj(18163);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
-        obj(5773).dismissKeyboard();
-        const objResult = obj(5773);
+        obj(5776).dismissKeyboard();
+        const objResult = obj(5776);
         const result1 = PanelsNavigationUtils.convertLandscapeToPortraitScreens();
       }
       closure_4.current = true;

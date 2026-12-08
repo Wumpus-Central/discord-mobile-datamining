@@ -1,9 +1,9 @@
-// === Module 19095: useConjureManualAppBuildRequest ===
+// === Module 19108: useConjureManualAppBuildRequest ===
 
-// Module 19095 (useConjureManualAppBuildRequest)
+// Module 19108 (useConjureManualAppBuildRequest)
 import util from "util" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19096 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -32,7 +32,7 @@ export default function useConjureManualAppBuildRequest(projectId) {
     const obj = { projectId, request: null, clearComposer: null };
     const obj2 = { id: "manual:" + projectId + ":" + Date.now(), summary: null, prompt: null };
     const intl = util.intl;
-    obj2.summary = intl.string(_modDef4338["o2++BO"]);
+    obj2.summary = intl.string(_modDef4340["o2++BO"]);
     const trimmed = str.trim();
     obj2.prompt = trimmed.slice(0, ConjureAppBuildRequest.CONJURE_APP_BUILD_PROMPT_MAX_LENGTH);
     obj.request = obj2;

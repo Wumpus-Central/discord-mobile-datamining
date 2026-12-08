@@ -1,7 +1,7 @@
-// === Module 11714: prefetchConjureApplication ===
+// === Module 11723: prefetchConjureApplication ===
 
-// Module 11714 (prefetchConjureApplication)
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7611 */;
+// Module 11723 (prefetchConjureApplication)
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7614 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 
@@ -29,6 +29,7 @@ let closure_7 = async function _fetchBatch(arg0) {
   return value;
 };
 function flush() {
+  let length;
   let sum;
   closure_5 = null;
   items = [...set];

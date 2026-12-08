@@ -1,16 +1,16 @@
-// === Module 12785: CheckpointStatsIntroScreen ===
+// === Module 12795: CheckpointStatsIntroScreen ===
 
-// Module 12785 (CheckpointStatsIntroScreen)
+// Module 12795 (CheckpointStatsIntroScreen)
 import nativeDefault from "native" /* 575 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12759 */;
-import CheckpointTextDefault from "CheckpointText" /* 12761 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12769 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12769 */;
+import CheckpointTextDefault from "CheckpointText" /* 12771 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12779 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { flexGrow: 1, justifyContent: "center", gap: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_64 }, title: null, titleText: null, wideContainer: null, wideTitle: null, wideDescription: null };
 let obj3 = { flexGrow: 1, justifyContent: "center", gap: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_64 };
 obj2.title = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };

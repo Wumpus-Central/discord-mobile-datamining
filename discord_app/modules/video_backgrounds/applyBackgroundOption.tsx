@@ -1,16 +1,16 @@
-// === Module 5560: applyBackgroundOption ===
+// === Module 5563: applyBackgroundOption ===
 
-// Module 5560 (applyBackgroundOption)
+// Module 5563 (applyBackgroundOption)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5563 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5565 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5577 */;
-import getFilterImageDefault from "getFilterImage" /* 5582 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5583 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5422 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5566 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5568 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5580 */;
+import getFilterImageDefault from "getFilterImage" /* 5585 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5586 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5561 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5564 */;
 
 require = fn;
 let closure_9 = async function _getFilterBlob() {
@@ -252,7 +252,7 @@ let closure_15 = async function _applyBackgroundOptionPreview(arg0, arg1, arg2) 
   iter.next();
   return iter;
 };
-const VideoBackgroundConstants = fn(5562);
+const VideoBackgroundConstants = fn(5565);
 ({ BACKGROUND_REPLACEMENT_SIZE: closure_6, BLUR_BACKGROUND_OPTION: metroImportDefault } = VideoBackgroundConstants);
 const NOOP = fn(1071).NOOP;
 const size = fn(2);

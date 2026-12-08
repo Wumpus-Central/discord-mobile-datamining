@@ -1,20 +1,20 @@
-// === Module 11846: OptInChannelsUtils ===
+// === Module 11855: OptInChannelsUtils ===
 
-// Module 11846 (OptInChannelsUtils)
+// Module 11855 (OptInChannelsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import useChannelName from "useChannelName" /* 5804 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6577 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7555 */;
-import ChannelListState from "ChannelListState" /* 9721 */;
-import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 11847 */;
+import useChannelName from "useChannelName" /* 5807 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6580 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7558 */;
+import ChannelListState from "ChannelListState" /* 9728 */;
+import RecentChannelsActionCreators from "RecentChannelsActionCreators" /* 11856 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7556 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7559 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -25,10 +25,10 @@ function setIndex(arg0, index) {
 }
 const Constants = fn(1071);
 ({ Routes: closure_9, ChannelTypes: closure_10 } = Constants);
-const ChannelConstants = fn(5042);
+const ChannelConstants = fn(5045);
 ({ ChannelFlags: closure_11, StaticChannelRoute: closure_12 } = ChannelConstants);
-const ChannelListGuildActionRow = fn(9727).ChannelListGuildActionRow;
-const ReadStateTypes = fn(6047).ReadStateTypes;
+const ChannelListGuildActionRow = fn(9734).ChannelListGuildActionRow;
+const ReadStateTypes = fn(6050).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/opt_in_channels/OptInChannelsUtils.tsx");
 

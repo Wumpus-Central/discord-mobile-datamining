@@ -1,10 +1,10 @@
-// === Module 5730: Button/BaseButton ===
+// === Module 5733: Button/BaseButton ===
 
-// Module 5730 (Button/BaseButton)
+// Module 5733 (Button/BaseButton)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import native from "native" /* 5247 */;
-import ButtonHooks from "ButtonHooks" /* 5728 */;
+import native from "native" /* 5250 */;
+import ButtonHooks from "ButtonHooks" /* 5731 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 import module_1658_mod from "module_1658" /* 1658 */;
@@ -14,9 +14,9 @@ let closure_2 = ["style"];
 get_ActivityIndicator = fn(17);
 ({ Pressable, TouchableOpacity } = get_ActivityIndicator);
 const ThemeTypes = fn(1071).ThemeTypes;
-const IOS_POINTER_STYLE = fn(5731).IOS_POINTER_STYLE;
+const IOS_POINTER_STYLE = fn(5734).IOS_POINTER_STYLE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_8 = createStyles.createStyles({ disabled: { opacity: 0.5 } });
 let module_1658 = module_1658_mod;
 let closure_9 = module_1658.createAnimatedComponent(Pressable);
@@ -54,7 +54,7 @@ export function BaseButton(disabled) {
   const tmp = closure_8();
   const buttonPressAnimationProps = ButtonHooks.useButtonPressAnimationProps(pressed, scaleAmountInPx, onLayout, onPressIn, onPressOut);
   if (null == pressed) {
-    const obj2 = { animatedScaleStyles: "t", buttonAnimationProps: null };
+    const obj2 = { animatedScaleStyles: "t", buttonAnimationProps: 0 };
     const obj3 = { onLayout, onPressIn, onPressOut };
     obj2.buttonAnimationProps = obj3;
     let obj4 = obj2;

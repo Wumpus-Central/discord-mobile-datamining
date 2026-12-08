@@ -1,12 +1,12 @@
-// === Module 7870: XboxLinkDiscordConsent ===
+// === Module 7874: XboxLinkDiscordConsent ===
 
-// Module 7870 (XboxLinkDiscordConsent)
+// Module 7874 (XboxLinkDiscordConsent)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const XboxLinkModalScenes = fn(7854).XboxLinkModalScenes;
+const XboxLinkModalScenes = fn(7858).XboxLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
-const XBOX_CLIENT_SCOPES = fn(7871).XBOX_CLIENT_SCOPES;
+const XBOX_CLIENT_SCOPES = fn(7875).XBOX_CLIENT_SCOPES;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/xbox/XboxLinkDiscordConsent.tsx");
@@ -24,5 +24,5 @@ export default function XboxLinkDiscordConsent(arg0) {
     navigation.push(XboxLinkModalScenes.ERROR);
   }, items1);
   const obj = navigation(1505);
-  return jsx(navigation(7873).TwoWayLinkDiscordConsent, { platformType: PlatformTypes.XBOX, callbackCode, callbackState, clientId: navigation(7874).ConsoleOAuthApplications.XBOX_APPLICATION_ID, scopes: XBOX_CLIENT_SCOPES, onNext: callback, onError: callback1 });
+  return jsx(navigation(7877).TwoWayLinkDiscordConsent, { platformType: PlatformTypes.XBOX, callbackCode, callbackState, clientId: navigation(7878).ConsoleOAuthApplications.XBOX_APPLICATION_ID, scopes: XBOX_CLIENT_SCOPES, onNext: callback, onError: callback1 });
 };

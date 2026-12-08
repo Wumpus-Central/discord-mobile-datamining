@@ -1,10 +1,10 @@
-// === Module 17111: QuestDockStore ===
+// === Module 17125: QuestDockStore ===
 
-// Module 17111 (QuestDockStore)
+// Module 17125 (QuestDockStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import QuestDockUtils from "QuestDockUtils" /* 17112 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
+import QuestDockUtils from "QuestDockUtils" /* 17126 */;
 import size from "module_2" /* 2 */;
 
 const QuestDockMode = QuestConstants.QuestDockMode;

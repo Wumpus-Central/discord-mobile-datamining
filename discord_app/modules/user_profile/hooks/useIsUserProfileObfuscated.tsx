@@ -1,7 +1,7 @@
-// === Module 15671: useIsUserProfileObfuscated ===
+// === Module 15684: useIsUserProfileObfuscated ===
 
-// Module 15671 (useIsUserProfileObfuscated)
-import UserProfileStore from "UserProfileStore" /* 7787 */;
+// Module 15684 (useIsUserProfileObfuscated)
+import UserProfileStore from "UserProfileStore" /* 7791 */;
 
 const require = globalThis.__r;
 
@@ -49,7 +49,7 @@ export default function useIsUserProfileObfuscated(flags) {
     }
     let tmp8 = null == badges;
     if (!tmp8) {
-      length = undefined;
+      let length;
       if (stateFromStores != null) {
         const badges1 = stateFromStores.badges;
         if (badges1 != null) {

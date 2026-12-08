@@ -1,8 +1,8 @@
-// === Module 8582: ApplicationCommandUserAppUtils ===
+// === Module 8590: ApplicationCommandUserAppUtils ===
 
-// Module 8582 (ApplicationCommandUserAppUtils)
+// Module 8590 (ApplicationCommandUserAppUtils)
 import util from "util" /* 1113 */;
-import EphemeralMessageReason from "EphemeralMessageReason" /* 8583 */;
+import EphemeralMessageReason from "EphemeralMessageReason" /* 8591 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandUserAppUtils.tsx");

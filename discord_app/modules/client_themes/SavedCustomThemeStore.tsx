@@ -1,6 +1,6 @@
-// === Module 15877: SavedCustomThemeStore ===
+// === Module 15890: SavedCustomThemeStore ===
 
-// Module 15877 (SavedCustomThemeStore)
+// Module 15890 (SavedCustomThemeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
@@ -48,7 +48,7 @@ prototype["getState"] = function getState() {
   return { savedCustomThemes };
 };
 prototype["getSavedCustomTheme"] = function getSavedCustomTheme() {
-  length = undefined;
+  let length;
   if (closure_4 != null) {
     length = closure_4.length;
   }
@@ -65,7 +65,7 @@ prototype["getFetchState"] = function getFetchState() {
   return ERROR;
 };
 prototype["hasSavedCustomThemes"] = function hasSavedCustomThemes() {
-  length = undefined;
+  let length;
   if (closure_4 != null) {
     length = closure_4.length;
   }

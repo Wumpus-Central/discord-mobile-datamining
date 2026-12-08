@@ -1,6 +1,6 @@
-// === Module 17020: useRecentOrbShopProducts ===
+// === Module 17034: useRecentOrbShopProducts ===
 
-// Module 17020 (useRecentOrbShopProducts)
+// Module 17034 (useRecentOrbShopProducts)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -58,11 +58,11 @@ export function useRecentOrbShopProducts(enabled) {
                 closure_1 = tmp8;
                 closure_129_0 = undefined;
                 let v0 = 2;
-                const obj4 = { item_types: [], colors: [], themes: [], orbs_eligible: true, currency: _true(17022).CollectibleSearchCurrencyFilter.ORBS, offset: 0, limit: 10, sort_type: _true(1076).CollectibleSearchSortType.RECENCY, sort_direction: _true(1077).CollectibleSearchSortDirection.DESC };
+                const obj4 = { item_types: [], colors: [], themes: [], orbs_eligible: true, currency: _true(17036).CollectibleSearchCurrencyFilter.ORBS, offset: 0, limit: 10, sort_type: _true(1076).CollectibleSearchSortType.RECENCY, sort_direction: _true(1077).CollectibleSearchSortDirection.DESC };
                 const obj6 = { timeout };
                 c5 = 3;
                 c6 = 1;
-                const obj7 = { value: _true(17021).search(obj4, obj6), done: false };
+                const obj7 = { value: _true(17035).search(obj4, obj6), done: false };
                 return obj7;
               }
             } else if (1 === tmp8) {

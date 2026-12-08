@@ -1,11 +1,11 @@
-// === Module 18005: SafetyTermsOfServiceSetting ===
+// === Module 18019: SafetyTermsOfServiceSetting ===
 
-// Module 18005 (SafetyTermsOfServiceSetting)
+// Module 18019 (SafetyTermsOfServiceSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import LinkingDefault from "Linking" /* 5896 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import LinkingDefault from "Linking" /* 5899 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const MarketingURLs = Constants.MarketingURLs;

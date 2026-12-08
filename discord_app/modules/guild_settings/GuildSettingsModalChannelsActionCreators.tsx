@@ -1,6 +1,6 @@
-// === Module 18296: GuildSettingsModalChannelsActionCreators ===
+// === Module 18310: GuildSettingsModalChannelsActionCreators ===
 
-// Module 18296 (GuildSettingsModalChannelsActionCreators)
+// Module 18310 (GuildSettingsModalChannelsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// === Module 18053: RedesignSettingsNotificationScreen ===
+// === Module 18067: RedesignSettingsNotificationScreen ===
 
-// Module 18053 (RedesignSettingsNotificationScreen)
+// Module 18067 (RedesignSettingsNotificationScreen)
 import util from "util" /* 1113 */;
-import _modDef3270 from "module_3270" /* 3270 */;
-import useMountEffectDefault from "useMountEffect" /* 5717 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18054 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18055 */;
+import _modDef3272 from "module_3272" /* 3272 */;
+import useMountEffectDefault from "useMountEffect" /* 5720 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18068 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18069 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_4 = fn(17528).initializeAndroidNotificationSettingsStore;
-const MobileUserSettings = fn(8417).MobileUserSettings;
+let closure_4 = fn(17542).initializeAndroidNotificationSettingsStore;
+const MobileUserSettings = fn(8424).MobileUserSettings;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notifications/settings/native/routes/RedesignSettingsNotificationScreen.tsx");
@@ -23,7 +23,7 @@ export default noop.memo(function RedesignSettingsNotificationsScreen() {
     items = [MobileNotifSettingsRouteBuilders.buildOverviewCategoriesSection(), , ];
     const obj4 = { label: null, settings: null };
     const intl = util.intl;
-    obj4.label = intl.string(_modDef3270.nvBHcD);
+    obj4.label = intl.string(_modDef3272.nvBHcD);
     const items1 = [, , , , , , ];
     ({ REDESIGN_IN_APP_NOTIFICATIONS: arr2[0], REDESIGN_IN_APP_MESSAGE_SOUNDS: arr2[1], REDESIGN_ANDROID_MESSAGE_NOTIFICATIONS: arr2[2], REDESIGN_IOS_NATIVE_PHONE_INTEGRATION: arr2[3], REDESIGN_ANDROID_NOTIFICATION_LIGHTS: arr2[4], REDESIGN_ANDROID_NOTIFICATION_VIBRATIONS: arr2[5], REDESIGN_ANDROID_NOTIFICATION_SOUNDS: arr2[6] } = constants);
     obj4.settings = items1;

@@ -1,10 +1,10 @@
-// === Module 11936: transitionToStream ===
+// === Module 11945: transitionToStream ===
 
-// Module 11936 (transitionToStream)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+// Module 11945 (transitionToStream)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 require = fn;
 const size = fn(2);

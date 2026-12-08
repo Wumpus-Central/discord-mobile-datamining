@@ -1,7 +1,7 @@
-// === Module 11652: LikelyAtoMoreTipsModalActionItems ===
+// === Module 11661: LikelyAtoMoreTipsModalActionItems ===
 
-// Module 11652 (LikelyAtoMoreTipsModalActionItems)
-import UserUtilsDefault from "UserUtils" /* 5242 */;
+// Module 11661 (LikelyAtoMoreTipsModalActionItems)
+import UserUtilsDefault from "UserUtils" /* 5245 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -24,7 +24,7 @@ export default function LikelyAtoMoreTipsModalActionItems(senderId) {
   const intl2 = senderId(1113).intl;
   obj3.subLabel = intl2.string(senderId(1113).t.w2ve0t);
   obj3.onPress = senderId.handleMutePressed;
-  obj3.icon = jsx(senderId(10816).BellSlashIcon, {});
-  obj2.children = jsx(senderId(6800).TableRow, { label: null, subLabel: null, onPress: null, icon: null });
-  return jsx(senderId(6891).TableRowGroup, { hasIcons: true, children: null });
+  obj3.icon = jsx(senderId(10826).BellSlashIcon, {});
+  obj2.children = jsx(senderId(6803).TableRow, { label: null, subLabel: null, onPress: null, icon: null });
+  return jsx(senderId(6894).TableRowGroup, { hasIcons: true, children: null });
 };

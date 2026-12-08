@@ -1,28 +1,28 @@
-// === Module 16829: FamilyCenterActivityRow ===
+// === Module 16842: FamilyCenterActivityRow ===
 
-// Module 16829 (FamilyCenterActivityRow)
+// Module 16842 (FamilyCenterActivityRow)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2874 from "module_2874" /* 2874 */;
-import UserUtilsDefault from "UserUtils" /* 5242 */;
-import GuildIconDefault from "GuildIcon" /* 6651 */;
-import GuildBadgeDefault from "GuildBadge" /* 6655 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8341 */;
-import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 16830 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 16833 */;
-import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 16834 */;
+import _modDef2876 from "module_2876" /* 2876 */;
+import UserUtilsDefault from "UserUtils" /* 5245 */;
+import GuildIconDefault from "GuildIcon" /* 6654 */;
+import GuildBadgeDefault from "GuildBadge" /* 6658 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8348 */;
+import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 16843 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 16846 */;
+import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 16847 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8284 */;
 
 require = fn;
 const View = fn(17).View;
-const ACTION_TO_TEXT = fn(8278).ACTION_TO_TEXT;
+const ACTION_TO_TEXT = fn(8285).ACTION_TO_TEXT;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5186);
+let createStyles = fn(5189);
 let obj = { container: { display: "flex", flexDirection: "row", borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1, paddingVertical: 12 }, avatar: null, avatarContainer: null, textContainer: null, text: null };
 let obj3 = { display: "flex", flexDirection: "row", borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1, paddingVertical: 12 };
 obj.avatar = { borderRadius: fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.NORMAL] / 2, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
@@ -50,13 +50,13 @@ const memoResult = noop.memo((action) => {
     const obj6 = { style: tmp.text, variant: "body-md/semibold", color: "interactive-text-active", ellipsizeMode: "tail", lineClamp: 1, children: null };
     const tmp3Result = SnowflakeUtilsDefault;
     obj6.children = UserUtilsDefault.getName(stateFromStores);
-    const items2 = [closure_8(tmp6(5708).Text, obj6), ];
+    const items2 = [closure_8(tmp6(5711).Text, obj6), ];
     const obj7 = { variant: "body-xs/medium", color: "channels-default", children: null };
     const tmp3Result2 = UserUtilsDefault;
     const _Date = Date;
     const date = new Date(extractTimestampResult);
-    obj7.children = tmp6(8341).formatUserActivityTimestamp(date.getTime(), value.timestampFormatter);
-    items2[1] = closure_8(tmp6(5708).Text, obj7);
+    obj7.children = tmp6(8348).formatUserActivityTimestamp(date.getTime(), value.timestampFormatter);
+    items2[1] = closure_8(tmp6(5711).Text, obj7);
     obj5.children = items2;
     items1[1] = closure_9(View, obj5);
     obj2.children = items1;
@@ -65,7 +65,7 @@ const memoResult = noop.memo((action) => {
   const obj = action(563);
 });
 memoResult.displayName = "FamilyCenterActivityRowUser";
-createStyles = fn(5186);
+createStyles = fn(5189);
 let obj5 = { container: null, avatar: null, avatarText: null, text: null, headerContainer: null, badge: null, header: null, headerAndIconContainer: null };
 let obj4 = { borderRadius: fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.NORMAL] / 2, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj5.container = { display: "flex", alignItems: "center", flexDirection: "row", borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1, paddingVertical: 12 };
@@ -99,7 +99,7 @@ const memoResult1 = noop.memo((action) => {
     const obj4 = { style: null, textStyle: null, guild: null, size: null, animate: true };
     ({ avatar: obj3.style, avatarText: obj3.textStyle } = tmp);
     obj4.guild = stateFromStores;
-    obj4.size = tmp2(6651).GuildIconSizes.NORMAL;
+    obj4.size = tmp2(6654).GuildIconSizes.NORMAL;
     const items1 = [closure_8(GuildIconDefault, obj4), ];
     const obj5 = { style: tmp.text, children: null };
     const obj6 = { style: tmp.headerContainer, children: null };
@@ -112,7 +112,7 @@ const memoResult1 = noop.memo((action) => {
     }
     const items2 = [tmp11Result, ];
     const obj9 = { style: tmp.header, variant: "body-md/semibold", color: "interactive-text-active", ellipsizeMode: "tail", lineClamp: 1, children: stateFromStores.name };
-    items2[1] = closure_8(tmp2(5708).Text, obj9);
+    items2[1] = closure_8(tmp2(5711).Text, obj9);
     obj7.children = items2;
     obj6.children = closure_9(View, obj7);
     const items3 = [closure_8(View, obj6), ];
@@ -121,8 +121,8 @@ const memoResult1 = noop.memo((action) => {
       const obj10 = { variant: "body-xs/medium", color: "channels-default", children: null };
       const intl = tmp2(1113).intl;
       const obj19 = { members: stateFromStores.approximateMemberCount };
-      obj10.children = intl.format(_modDef2874["5JmNgg"], obj19);
-      tmp11Result2 = closure_8(tmp2(5708).Text, obj10);
+      obj10.children = intl.format(_modDef2876["5JmNgg"], obj19);
+      tmp11Result2 = closure_8(tmp2(5711).Text, obj10);
     }
     items3[1] = tmp11Result2;
     obj5.children = items3;

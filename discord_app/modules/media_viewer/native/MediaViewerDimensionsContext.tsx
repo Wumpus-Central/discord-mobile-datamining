@@ -1,6 +1,6 @@
-// === Module 8871: MediaViewerDimensionsContext ===
+// === Module 8879: MediaViewerDimensionsContext ===
 
-// Module 8871 (MediaViewerDimensionsContext)
+// Module 8879 (MediaViewerDimensionsContext)
 import _modDef38 from "module_38" /* 38 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import noop from "module_19" /* 19 */;

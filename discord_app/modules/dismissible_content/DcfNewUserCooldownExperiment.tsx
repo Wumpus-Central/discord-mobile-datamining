@@ -1,6 +1,6 @@
-// === Module 5241: DcfNewUserCooldownExperiment ===
+// === Module 5244: DcfNewUserCooldownExperiment ===
 
-// Module 5241 (DcfNewUserCooldownExperiment)
+// Module 5244 (DcfNewUserCooldownExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 6561: imageFilename ===
+// === Module 6564: imageFilename ===
 
-// Module 6561 (imageFilename)
+// Module 6564 (imageFilename)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["image/heic", "image/heif", "image/heic-sequence", "image/heif-sequence"]);

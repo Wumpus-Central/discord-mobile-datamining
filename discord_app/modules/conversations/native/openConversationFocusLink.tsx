@@ -1,6 +1,6 @@
-// === Module 11872: openConversationFocusLink ===
+// === Module 11881: openConversationFocusLink ===
 
-// Module 11872 (openConversationFocusLink)
+// Module 11881 (openConversationFocusLink)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;

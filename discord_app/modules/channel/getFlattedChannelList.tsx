@@ -1,6 +1,6 @@
-// === Module 7557: getFlattedChannelList ===
+// === Module 7560: getFlattedChannelList ===
 
-// Module 7557 (getFlattedChannelList)
+// Module 7560 (getFlattedChannelList)
 import applyDefault from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,17 @@
-// === Module 12031: PlaintextFilePreviewModal ===
+// === Module 12040: PlaintextFilePreviewModal ===
 
-// Module 12031 (PlaintextFilePreviewModal)
+// Module 12040 (PlaintextFilePreviewModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6645 */;
-import NavigatorHeader from "NavigatorHeader" /* 6828 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7579 */;
-import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12030 */;
-import useDownloadedFile from "useDownloadedFile" /* 12034 */;
-import PlaintextFileMarkdownPreviewDefault from "PlaintextFileMarkdownPreview" /* 12035 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6648 */;
+import NavigatorHeader from "NavigatorHeader" /* 6831 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7582 */;
+import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12039 */;
+import useDownloadedFile from "useDownloadedFile" /* 12043 */;
+import _mod12044 from "module_12044" /* 12044 */;
+import PlaintextFileMarkdownPreviewDefault from "PlaintextFileMarkdownPreview" /* 12045 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,8 +19,9 @@ require = fn;
 function closeModal() {
   ModalActionCreatorsDefault.popWithKey(openPlaintextFilePreview.PLAINTEXT_FILE_PREVIEW_MODAL_KEY);
 }
-function PlaintextFilePreviewContent(arg0) {
-  ({ url, wordWrap, renderMarkdown } = arg0);
+function PlaintextFilePreviewContent(url) {
+  url = url.url;
+  ({ wordWrap, renderMarkdown } = url);
   const tmp = closure_9();
   const downloadedFile = useDownloadedFile.useDownloadedFile(url, undefined);
   const fileContents = downloadedFile.fileContents;
@@ -35,40 +37,42 @@ function PlaintextFilePreviewContent(arg0) {
     return <timestampProducer style={tmp.loadingContainer}>{jsx(ActivityIndicator_ActivityIndicator.ActivityIndicator, {})}</timestampProducer>;
   } else {
     const bytesLeftNotice = useDownloadedFile.getBytesLeftNotice(tmp5);
-    if (renderMarkdown) {
-      const obj7 = { style: null, contentContainerStyle: null, children: null };
-      ({ scroller: obj6.style, scrollerContent: obj6.contentContainerStyle } = tmp);
-      const obj8 = { text: fileContents, notice: bytesLeftNotice };
-      obj7.children = jsx(PlaintextFileMarkdownPreviewDefault, { text: fileContents, notice: bytesLeftNotice });
-      return <hasOwnProperty style={null} contentContainerStyle={null}>{null}</hasOwnProperty>;
-    } else {
-      let combined = fileContents;
-      if ("" !== bytesLeftNotice) {
-        const _HermesInternal = HermesInternal;
-        combined = "" + fileContents + "\n" + bytesLeftNotice;
-      }
-      const obj9 = { variant: "body-sm/normal", color: "text-default", style: tmp.code, selectable: true, children: combined };
-      const tmp10 = jsx(Text_Text.Text, { variant: "body-sm/normal", color: "text-default", style: tmp.code, selectable: true, children: combined });
-      if (wordWrap) {
-        const obj10 = { style: null, contentContainerStyle: null, children: null };
-        ({ scroller: obj5.style, scrollerContent: obj5.contentContainerStyle } = tmp);
-        obj10.children = tmp10;
-        let obj11 = obj10;
-      } else {
-        obj11 = { style: tmp.scroller, children: null };
-        const obj20 = { horizontal: true, contentContainerStyle: tmp.scrollerContent, children: tmp10 };
-        obj11.children = <hasOwnProperty horizontal contentContainerStyle={tmp.scrollerContent}>{tmp10}</hasOwnProperty>;
-      }
-      return <hasOwnProperty {...obj11} />;
+    let combined = fileContents;
+    if ("" !== bytesLeftNotice) {
+      const _HermesInternal = HermesInternal;
+      combined = "" + fileContents + "\n" + bytesLeftNotice;
     }
-    const tmp2Result = useDownloadedFile;
+    const obj6 = { variant: "body-sm/normal", color: "text-default", style: tmp.code, selectable: true, children: combined };
+    const tmp10 = jsx(Text_Text.Text, { variant: "body-sm/normal", color: "text-default", style: tmp.code, selectable: true, children: combined });
+    if (wordWrap) {
+      const obj8 = { style: null, contentContainerStyle: null, children: null };
+      ({ scroller: obj5.style, scrollerContent: obj5.contentContainerStyle } = tmp);
+      obj8.children = tmp10;
+      let obj9 = obj8;
+    } else {
+      obj9 = { style: tmp.scroller, children: null };
+      const obj10 = { horizontal: true, contentContainerStyle: tmp.scrollerContent, children: tmp10 };
+      obj9.children = <hasOwnProperty horizontal contentContainerStyle={tmp.scrollerContent}>{tmp10}</hasOwnProperty>;
+    }
+    const tmp9Result = <hasOwnProperty {...obj9} />;
+    let tmp9Result2 = tmp9Result;
+    if (renderMarkdown) {
+      const obj11 = { fallback: tmp9Result, children: null };
+      const obj12 = { style: null, contentContainerStyle: null, children: null };
+      ({ scroller: obj7.style, scrollerContent: obj7.contentContainerStyle } = tmp);
+      const obj22 = { text: fileContents, notice: bytesLeftNotice };
+      obj12.children = jsx(PlaintextFileMarkdownPreviewDefault, { text: fileContents, notice: bytesLeftNotice });
+      obj11.children = <hasOwnProperty style={null} contentContainerStyle={null}>{null}</hasOwnProperty>;
+      tmp9Result2 = jsx(_mod12044.ErrorBoundary, { fallback: tmp9Result, children: null }, url);
+    }
+    return tmp9Result2;
   }
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
 let closure_8 = { PREVIEW: "PREVIEW" };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, loadingContainer: { flex: 1, alignItems: "center", justifyContent: "center" }, scroller: { flex: 1 }, scrollerContent: null, code: null, errorContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.scrollerContent = { padding: nativeDefault.space.PX_16 };
@@ -90,7 +94,7 @@ export default function PlaintextFilePreviewModal(url) {
   const tmp2 = first(noop.useState(true), 2);
   first = tmp2[0];
   noop = tmp2[1];
-  const MARKDOWN_LANGUAGES = url(12043).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(12053).MARKDOWN_LANGUAGES;
   const parts = str.split(".");
   const hasItem = MARKDOWN_LANGUAGES.has(parts.slice(-1)[0]);
   const tmp7 = first(noop.useState(true), 2);
@@ -158,16 +162,16 @@ export default function PlaintextFilePreviewModal(url) {
       title: str,
       headerLeft: NavigatorHeader.getHeaderCloseButton(closeModal),
       headerRight() {
-        return first1(url(container[20]).ContextMenu, {
+        return first1(url(container[21]).ContextMenu, {
           items,
           children(ref) {
             const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-            const obj = { IconComponent: url(7849).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
+            const obj = { IconComponent: url(7853).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
             const intl = url(1113).intl;
             obj.accessibilityLabel = intl.string(url(1113).t.PdRCRg);
             obj.ref = ref.ref;
             const merged1 = Object.assign(merged);
-            return renderMarkdown(url(7855).HeaderActionButton, obj);
+            return renderMarkdown(url(7859).HeaderActionButton, obj);
           }
         });
       },
@@ -179,5 +183,5 @@ export default function PlaintextFilePreviewModal(url) {
     obj[memo.PREVIEW] = obj2;
     return obj;
   }, items1);
-  return first1(url(12044).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
+  return first1(url(12054).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
 };

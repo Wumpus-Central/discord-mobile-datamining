@@ -1,16 +1,16 @@
-// === Module 18843: UnavailableNotice ===
+// === Module 18856: UnavailableNotice ===
 
-// Module 18843 (UnavailableNotice)
+// Module 18856 (UnavailableNotice)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18396 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18410 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, brightTitle: null, unavailableContainer: null, unavailableInfo: null, unavailableDescription: null, joinCtaTitle: null };
 const obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.brightTitle = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };

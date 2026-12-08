@@ -1,9 +1,9 @@
-// === Module 19622: ChannelPermissionOverwriteEditStore ===
+// === Module 19635: ChannelPermissionOverwriteEditStore ===
 
-// Module 19622 (ChannelPermissionOverwriteEditStore)
+// Module 19635 (ChannelPermissionOverwriteEditStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19623 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19636 */;
 
 require = fn;
 function getPendingEdits(arg0, arg1) {

@@ -1,28 +1,28 @@
-// === Module 19327: ConjureDebugScene ===
+// === Module 19340: ConjureDebugScene ===
 
-// Module 19327 (ConjureDebugScene)
+// Module 19340 (ConjureDebugScene)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import CopyIcon from "CopyIcon" /* 5917 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
-import conjureDebugConnection from "conjureDebugConnection" /* 7819 */;
-import conjureTraceRequests2 from "conjureTraceRequests" /* 18901 */;
-import ConjurePerfTraceTab from "ConjurePerfTraceTab" /* 19328 */;
-import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19341 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
+import CopyIcon from "CopyIcon" /* 5920 */;
+import ClipboardUtils from "ClipboardUtils" /* 7647 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 7823 */;
+import conjureTraceRequests2 from "conjureTraceRequests" /* 18914 */;
+import ConjurePerfTraceTab from "ConjurePerfTraceTab" /* 19341 */;
+import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19354 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7801 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7805 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ConjureConnectionStore = fn(7800);
+const ConjureConnectionStore = fn(7804);
 ({ openConjureBuilder: metroImportDefault, subscribeDebugBacklog: closure_8 } = ConjureConnectionStore);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { scene: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, tabs: null, content: null, report: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.tabs = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_12 };
@@ -143,7 +143,7 @@ export default function ConjureDebugScene(projectId) {
     obj.copy(ConjureDebugSnapshot.conjureDebugSnapshot(projectId));
     const obj4 = { text: null, icon: null };
     const intl = util.intl;
-    obj4.text = intl.string(_modDef4338.wI6fhl);
+    obj4.text = intl.string(_modDef4340.wI6fhl);
     obj4.icon = CopyIcon.CopyIcon;
     ToastActionCreatorsDefault.open("CONJURE_DEBUG_COPIED", obj4);
   }, items11);

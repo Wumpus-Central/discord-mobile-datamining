@@ -1,14 +1,14 @@
-// === Module 19968: ActivityShelfItemSummary ===
+// === Module 19981: ActivityShelfItemSummary ===
 
-// Module 19968 (ActivityShelfItemSummary)
+// Module 19981 (ActivityShelfItemSummary)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ButtonPill from "ButtonPill" /* 5732 */;
-import ButtonEllipsis from "ButtonEllipsis" /* 5739 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 11861 */;
-import useActivityUsersDefault from "useActivityUsers" /* 19969 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ButtonPill from "ButtonPill" /* 5735 */;
+import ButtonEllipsis from "ButtonEllipsis" /* 5742 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 11870 */;
+import useActivityUsersDefault from "useActivityUsers" /* 19982 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,10 +25,10 @@ function ParticipantsSummary(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { ongoingActivityContainer: { position: "absolute", width: "100%", height: "100%", backgroundColor: "rgba(0,0,0,0.4)", alignItems: "center", justifyContent: "center" }, overlayActivityName: null, overlayActivityNameText: null, loadingTextColor: null, ellipsis: null };
 let obj3 = { paddingHorizontal: 12, paddingVertical: 4, borderRadius: nativeDefault.radii.round, backgroundColor: null, marginBottom: 8 };
-const ColorUtils = fn(5183);
+const ColorUtils = fn(5186);
 obj3.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.64);
 obj2.overlayActivityName = obj3;
 obj2.overlayActivityNameText = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };

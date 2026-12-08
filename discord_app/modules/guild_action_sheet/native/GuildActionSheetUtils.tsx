@@ -1,7 +1,7 @@
-// === Module 15322: GuildActionSheetUtils ===
+// === Module 15335: GuildActionSheetUtils ===
 
-// Module 15322 (GuildActionSheetUtils)
-import PermissionStore from "PermissionStore" /* 5118 */;
+// Module 15335 (GuildActionSheetUtils)
+import PermissionStore from "PermissionStore" /* 5121 */;
 
 const require = globalThis.__r;
 

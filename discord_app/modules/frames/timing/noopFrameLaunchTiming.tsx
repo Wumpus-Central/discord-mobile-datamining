@@ -1,6 +1,6 @@
-// === Module 7780: noopFrameLaunchTiming ===
+// === Module 7784: noopFrameLaunchTiming ===
 
-// Module 7780 (noopFrameLaunchTiming)
+// Module 7784 (noopFrameLaunchTiming)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({

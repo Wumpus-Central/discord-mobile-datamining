@@ -1,12 +1,12 @@
-// === Module 9451: AnnouncementMarkup ===
+// === Module 9459: AnnouncementMarkup ===
 
-// Module 9451 (AnnouncementMarkup)
+// Module 9459 (AnnouncementMarkup)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import _modDef2073 from "module_2073" /* 2073 */;
-import CustomMarkup from "CustomMarkup" /* 5741 */;
-import Spoiler from "Spoiler" /* 5744 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8521 */;
+import CustomMarkup from "CustomMarkup" /* 5744 */;
+import Spoiler from "Spoiler" /* 5747 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6670 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8529 */;
 import noop from "module_19" /* 19 */;
 import apply_mod from "apply" /* 12 */;
 

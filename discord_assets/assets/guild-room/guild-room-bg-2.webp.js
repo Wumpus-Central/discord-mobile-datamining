@@ -1,6 +1,6 @@
-// === Module 11927: ? ===
+// === Module 11936: ? ===
 
-// Module 11927
+// Module 11936
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/guild-room-bg-2.webp.js");

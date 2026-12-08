@@ -1,11 +1,11 @@
-// === Module 12990: CommandRowButton ===
+// === Module 13000: CommandRowButton ===
 
-// Module 12990 (CommandRowButton)
+// Module 13000 (CommandRowButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import SendMessageIcon from "SendMessageIcon" /* 5915 */;
-import TableRowArrow from "TableRowArrow" /* 6813 */;
+import components_Button_Button from "components/Button/Button" /* 5725 */;
+import SendMessageIcon from "SendMessageIcon" /* 5918 */;
+import TableRowArrow from "TableRowArrow" /* 6816 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

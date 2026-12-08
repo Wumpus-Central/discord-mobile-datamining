@@ -1,8 +1,8 @@
-// === Module 11619: useCreateThreadViewProps ===
+// === Module 11628: useCreateThreadViewProps ===
 
-// Module 11619 (useCreateThreadViewProps)
-import useGetThreadDraftSettingsDefault from "useGetThreadDraftSettings" /* 10969 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+// Module 11628 (useCreateThreadViewProps)
+import useGetThreadDraftSettingsDefault from "useGetThreadDraftSettings" /* 10979 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 
 const require = globalThis.__r;
 

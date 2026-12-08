@@ -1,6 +1,6 @@
-// === Module 9737: isCacheEnabled ===
+// === Module 9744: isCacheEnabled ===
 
-// Module 9737 (isCacheEnabled)
+// Module 9744 (isCacheEnabled)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/cache/isCacheEnabled.native.tsx");

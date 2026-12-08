@@ -1,6 +1,6 @@
-// === Module 5729: useFontScale ===
+// === Module 5732: useFontScale ===
 
-// Module 5729 (useFontScale)
+// Module 5732 (useFontScale)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1502 */;
 import noop from "module_19" /* 19 */;
 import DimensionsStore from "DimensionsStore" /* 1500 */;

@@ -1,6 +1,6 @@
-// === Module 6482: ? ===
+// === Module 6485: ? ===
 
-// Module 6482
+// Module 6485
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/aura/shimmer.png.js");

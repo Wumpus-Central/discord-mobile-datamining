@@ -1,16 +1,16 @@
-// === Module 10654: InstantInviteUtils ===
+// === Module 10664: InstantInviteUtils ===
 
-// Module 10654 (InstantInviteUtils)
+// Module 10664 (InstantInviteUtils)
 import util from "util" /* 1113 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5820 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5823 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6053 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5376 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5379 */;
 
 const require = globalThis.__r;
 
@@ -98,8 +98,8 @@ const minutes = "minutes";
 const hours = "hours";
 const days = "days";
 const never = "never";
-const dependencyMap = { [fn(10655).INVITE_OPTIONS_30_MINUTES.value]: { value: 30, type: "minutes" }, [fn(10655).INVITE_OPTIONS_1_HOUR.value]: { value: 1, type: "hours" }, [fn(10655).INVITE_OPTIONS_6_HOURS.value]: { value: 6, type: "hours" }, [fn(10655).INVITE_OPTIONS_12_HOURS.value]: { value: 12, type: "hours" }, [fn(10655).INVITE_OPTIONS_1_DAY.value]: { value: 1, type: "days" }, [fn(10655).INVITE_OPTIONS_7_DAYS.value]: { value: 7, type: "days" }, [fn(10655).INVITE_OPTIONS_14_DAYS.value]: { value: 14, type: "days" }, [fn(10655).INVITE_OPTIONS_30_DAYS.value]: { value: 30, type: "days" }, [fn(10655).INVITE_OPTIONS_60_DAYS.value]: { value: 60, type: "days" }, [fn(10655).INVITE_OPTIONS_FOREVER.value]: { value: 0, type: "never" } };
-let items = [fn(10655).INVITE_OPTIONS_14_DAYS, fn(10655).INVITE_OPTIONS_30_DAYS, fn(10655).INVITE_OPTIONS_60_DAYS];
+const dependencyMap = { [fn(10665).INVITE_OPTIONS_30_MINUTES.value]: { value: 30, type: "minutes" }, [fn(10665).INVITE_OPTIONS_1_HOUR.value]: { value: 1, type: "hours" }, [fn(10665).INVITE_OPTIONS_6_HOURS.value]: { value: 6, type: "hours" }, [fn(10665).INVITE_OPTIONS_12_HOURS.value]: { value: 12, type: "hours" }, [fn(10665).INVITE_OPTIONS_1_DAY.value]: { value: 1, type: "days" }, [fn(10665).INVITE_OPTIONS_7_DAYS.value]: { value: 7, type: "days" }, [fn(10665).INVITE_OPTIONS_14_DAYS.value]: { value: 14, type: "days" }, [fn(10665).INVITE_OPTIONS_30_DAYS.value]: { value: 30, type: "days" }, [fn(10665).INVITE_OPTIONS_60_DAYS.value]: { value: 60, type: "days" }, [fn(10665).INVITE_OPTIONS_FOREVER.value]: { value: 0, type: "never" } };
+let items = [fn(10665).INVITE_OPTIONS_14_DAYS, fn(10665).INVITE_OPTIONS_30_DAYS, fn(10665).INVITE_OPTIONS_60_DAYS];
 const size = fn(2);
 const result = size.fileFinishedImporting("utils/InstantInviteUtils.tsx");
 
@@ -135,25 +135,25 @@ export default {
       return tmp2;
     });
   },
-  getMaxUsesOptions: fn(10655).MAX_USES_OPTIONS,
-  INVITE_OPTIONS_FOREVER: fn(10655).INVITE_OPTIONS_FOREVER,
-  INVITE_OPTIONS_1_DAY: fn(10655).INVITE_OPTIONS_1_DAY,
-  INVITE_OPTIONS_7_DAYS: fn(10655).INVITE_OPTIONS_7_DAYS,
-  INVITE_OPTIONS_14_DAYS: fn(10655).INVITE_OPTIONS_14_DAYS,
-  INVITE_OPTIONS_30_DAYS: fn(10655).INVITE_OPTIONS_30_DAYS,
-  INVITE_OPTIONS_60_DAYS: fn(10655).INVITE_OPTIONS_60_DAYS,
-  INVITE_OPTIONS_12_HOURS: fn(10655).INVITE_OPTIONS_12_HOURS,
-  INVITE_OPTIONS_6_HOURS: fn(10655).INVITE_OPTIONS_6_HOURS,
-  INVITE_OPTIONS_8_HOURS: fn(10655).INVITE_OPTIONS_8_HOURS,
-  INVITE_OPTIONS_1_HOUR: fn(10655).INVITE_OPTIONS_1_HOUR,
-  INVITE_OPTIONS_30_MINUTES: fn(10655).INVITE_OPTIONS_30_MINUTES,
-  INVITE_OPTIONS_UNLIMITED: fn(10655).INVITE_OPTIONS_UNLIMITED,
-  INVITE_OPTIONS_ONCE: fn(10655).INVITE_OPTIONS_ONCE,
-  INVITE_OPTIONS_5_TIMES: fn(10655).INVITE_OPTIONS_5_TIMES,
-  INVITE_OPTIONS_10_TIMES: fn(10655).INVITE_OPTIONS_10_TIMES,
-  INVITE_OPTIONS_25_TIMES: fn(10655).INVITE_OPTIONS_25_TIMES,
-  INVITE_OPTIONS_50_TIMES: fn(10655).INVITE_OPTIONS_50_TIMES,
-  INVITE_OPTIONS_100_TIMES: fn(10655).INVITE_OPTIONS_100_TIMES
+  getMaxUsesOptions: fn(10665).MAX_USES_OPTIONS,
+  INVITE_OPTIONS_FOREVER: fn(10665).INVITE_OPTIONS_FOREVER,
+  INVITE_OPTIONS_1_DAY: fn(10665).INVITE_OPTIONS_1_DAY,
+  INVITE_OPTIONS_7_DAYS: fn(10665).INVITE_OPTIONS_7_DAYS,
+  INVITE_OPTIONS_14_DAYS: fn(10665).INVITE_OPTIONS_14_DAYS,
+  INVITE_OPTIONS_30_DAYS: fn(10665).INVITE_OPTIONS_30_DAYS,
+  INVITE_OPTIONS_60_DAYS: fn(10665).INVITE_OPTIONS_60_DAYS,
+  INVITE_OPTIONS_12_HOURS: fn(10665).INVITE_OPTIONS_12_HOURS,
+  INVITE_OPTIONS_6_HOURS: fn(10665).INVITE_OPTIONS_6_HOURS,
+  INVITE_OPTIONS_8_HOURS: fn(10665).INVITE_OPTIONS_8_HOURS,
+  INVITE_OPTIONS_1_HOUR: fn(10665).INVITE_OPTIONS_1_HOUR,
+  INVITE_OPTIONS_30_MINUTES: fn(10665).INVITE_OPTIONS_30_MINUTES,
+  INVITE_OPTIONS_UNLIMITED: fn(10665).INVITE_OPTIONS_UNLIMITED,
+  INVITE_OPTIONS_ONCE: fn(10665).INVITE_OPTIONS_ONCE,
+  INVITE_OPTIONS_5_TIMES: fn(10665).INVITE_OPTIONS_5_TIMES,
+  INVITE_OPTIONS_10_TIMES: fn(10665).INVITE_OPTIONS_10_TIMES,
+  INVITE_OPTIONS_25_TIMES: fn(10665).INVITE_OPTIONS_25_TIMES,
+  INVITE_OPTIONS_50_TIMES: fn(10665).INVITE_OPTIONS_50_TIMES,
+  INVITE_OPTIONS_100_TIMES: fn(10665).INVITE_OPTIONS_100_TIMES
 };
 export { RowTypes };
 export function generateRowsForQuery(arg0) {
@@ -287,8 +287,8 @@ export function generateRowsForQuery(arg0) {
       _require = undefined;
       importDefault = undefined;
       ({ rows: c0, counts: c1, query: query4, inviteTargetType: inviteTargetType2 } = obj10);
-      if (inviteTargetType2 === tmp39(5820).InviteTargetTypes.EMBEDDED_APPLICATION) {
-        const obj12 = { query: query4, limit: 3, guildId: "colors" };
+      if (inviteTargetType2 === tmp39(5823).InviteTargetTypes.EMBEDDED_APPLICATION) {
+        const obj12 = { query: query4, limit: 3, guildId: "backgroundColor" };
         let item = AutocompleteUtilsDefault.queryChannels(obj12).forEach((record) => {
           obj = { type: obj.CHANNEL, item: record.record, isSuggested: false, score: record.score };
           _undefined.push(obj);

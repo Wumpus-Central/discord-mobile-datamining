@@ -1,11 +1,11 @@
-// === Module 9446: AnnouncementMessageUtils ===
+// === Module 9454: AnnouncementMessageUtils ===
 
-// Module 9446 (AnnouncementMessageUtils)
+// Module 9454 (AnnouncementMessageUtils)
 import util from "util" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import MessageRecord from "MessageRecord" /* 5129 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9448 */;
+import MessageRecord from "MessageRecord" /* 5132 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9456 */;
 import size from "module_2" /* 2 */;
 
 const isMessageComponentsV2 = MessageRecord.isMessageComponentsV2;

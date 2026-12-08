@@ -1,16 +1,16 @@
-// === Module 9307: GuildProfileActionSheet ===
+// === Module 9315: GuildProfileActionSheet ===
 
-// Module 9307 (GuildProfileActionSheet)
+// Module 9315 (GuildProfileActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import useThemeDefault from "useTheme" /* 5996 */;
-import BottomSheetModal from "BottomSheetModal" /* 6939 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7601 */;
-import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9308 */;
-import GuildProfileCreateTagUpsellDefault from "GuildProfileCreateTagUpsell" /* 14552 */;
-import GuildProfileCTADefault from "GuildProfileCTA" /* 14559 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import useThemeDefault from "useTheme" /* 5999 */;
+import BottomSheetModal from "BottomSheetModal" /* 6942 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7599 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7604 */;
+import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9316 */;
+import GuildProfileCreateTagUpsellDefault from "GuildProfileCreateTagUpsell" /* 14561 */;
+import GuildProfileCTADefault from "GuildProfileCTA" /* 14568 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ const View = fn(17).View;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { footerContainer: { paddingHorizontal: 16, paddingVertical: 40 }, footerStack: { gap: 8 }, scrollView: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -32,12 +32,12 @@ export default function GuildProfileActionSheet(guildId) {
   colors = undefined;
   noop = colors();
   const tmp = useThemeDefault();
-  const backgroundColor = guildId(5699).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
-  let obj = guildId(5699);
-  const bottomSheetRef = guildId(8650).useBottomSheetRef();
+  const backgroundColor = guildId(5702).useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
+  let obj = guildId(5702);
+  const bottomSheetRef = guildId(8658).useBottomSheetRef();
   ({ bottomSheetRef: c5, bottomSheetClose } = bottomSheetRef);
-  const obj2 = guildId(8650);
-  const token = guildId(5699).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
+  const obj2 = guildId(8658);
+  const token = guildId(5702).useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   items = [token];
   colors = noop.useMemo(() => {
     const obj = _modDef671(token);

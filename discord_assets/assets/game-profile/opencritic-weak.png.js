@@ -1,6 +1,6 @@
-// === Module 9396: ? ===
+// === Module 9404: ? ===
 
-// Module 9396
+// Module 9404
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/game-profile/opencritic-weak.png.js");

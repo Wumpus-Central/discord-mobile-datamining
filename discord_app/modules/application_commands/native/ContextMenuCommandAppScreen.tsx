@@ -1,11 +1,11 @@
-// === Module 19661: ContextMenuCommandAppScreen ===
+// === Module 19674: ContextMenuCommandAppScreen ===
 
-// Module 19661 (ContextMenuCommandAppScreen)
+// Module 19674 (ContextMenuCommandAppScreen)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { list: { marginHorizontal: nativeDefault.space.PX_16 } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);

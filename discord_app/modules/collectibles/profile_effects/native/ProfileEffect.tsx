@@ -1,16 +1,16 @@
-// === Module 8755: ProfileEffect ===
+// === Module 8763: ProfileEffect ===
 
-// Module 8755 (ProfileEffect)
+// Module 8763 (ProfileEffect)
 import initialize from "initialize" /* 504 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import utils from "utils" /* 8756 */;
-import constants from "constants" /* 8757 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 8758 */;
-import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8761 */;
-import useProfileEffectDefault from "useProfileEffect" /* 8762 */;
+import utils from "utils" /* 8764 */;
+import constants from "constants" /* 8765 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 8766 */;
+import ProfileEffectLayerDefault from "ProfileEffectLayer" /* 8769 */;
+import useProfileEffectDefault from "useProfileEffect" /* 8770 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 
 require = fn;
@@ -67,15 +67,15 @@ function StaticEffect(useThumbnail) {
     const size1 = { width: tmp3, height: tmp8, top: 0 - bannerAdjustment };
     items1[1] = size1;
     size.style = items1;
-    obj3.children = jsx(tmp4(5904), { resizeMode: "cover", resizeMethod: "resize", enableAnimation: true, source: null, accessibilityLabel: null, height: null, width: null, style: null });
-    const tmp4Result = tmp4(5904);
+    obj3.children = jsx(tmp4(5907), { resizeMode: "cover", resizeMethod: "resize", enableAnimation: true, source: null, accessibilityLabel: null, height: null, width: null, style: null });
+    const tmp4Result = tmp4(5907);
   }
   return <closure_5 {...obj3} />;
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Image: closure_6 } = get_ActivityIndicator);
 let jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_10 = createStyles.createStyles({ profileEffects: { position: "absolute", width: "100%", top: 0, bottom: 0, left: 0, right: 0, flex: 1, justifyContent: "flex-start" }, effect: { position: "absolute" } });
 function ProfileEffect(profileEffect) {
   profileEffect = profileEffect.profileEffect;
@@ -114,7 +114,7 @@ function ProfileEffect(profileEffect) {
       }
     }
   }, []);
-  jsx = noop.useRef(-memo(8757).PROFILE_EFFECT_INTRO_DELAY);
+  jsx = noop.useRef(-memo(8765).PROFILE_EFFECT_INTRO_DELAY);
   [c10, c11] = ref(noop.useState([]), 2);
   noop.useRef([]);
   noop.useRef(false);
@@ -130,7 +130,7 @@ function ProfileEffect(profileEffect) {
   }, items3);
   const items4 = [ref];
   const tmp7 = ref(noop.useState([]), 2);
-  const tmp9Result = memo1(8760)(noop.useCallback((arg0) => {
+  const tmp9Result = memo1(8768)(noop.useCallback((arg0) => {
     if (ref.current) {
       if (!ref3.current) {
         tmp.current = true;
@@ -156,7 +156,7 @@ function ProfileEffect(profileEffect) {
   }, items4));
   const stop = tmp9Result.stop;
   const reset = tmp9Result.reset;
-  const tmp9 = memo1(8760);
+  const tmp9 = memo1(8768);
   const items5 = [onLoad];
   const stateFromStores = memo(504).useStateFromStores(items5, () => onLoad.getState());
   noop.useRef(null);

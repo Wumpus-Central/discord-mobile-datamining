@@ -1,12 +1,12 @@
-// === Module 10962: ForumPostRecentMessageStore ===
+// === Module 10972: ForumPostRecentMessageStore ===
 
-// Module 10962 (ForumPostRecentMessageStore)
+// Module 10972 (ForumPostRecentMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

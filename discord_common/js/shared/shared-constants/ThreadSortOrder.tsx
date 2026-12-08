@@ -1,6 +1,6 @@
-// === Module 5044: ThreadSortOrder ===
+// === Module 5047: ThreadSortOrder ===
 
-// Module 5044 (ThreadSortOrder)
+// Module 5047 (ThreadSortOrder)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([0, 1]) };

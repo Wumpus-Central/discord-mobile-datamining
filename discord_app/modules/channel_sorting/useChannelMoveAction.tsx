@@ -1,16 +1,16 @@
-// === Module 13782: useChannelMoveAction ===
+// === Module 13792: useChannelMoveAction ===
 
-// Module 13782 (useChannelMoveAction)
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13784 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 13786 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7556 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+// Module 13792 (useChannelMoveAction)
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13794 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 13796 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7559 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import UserStore from "UserStore" /* 1389 */;
-import getChannelListRecord from "getChannelListRecord" /* 13783 */;
+import getChannelListRecord from "getChannelListRecord" /* 13793 */;
 
 const require = globalThis.__r;
 
@@ -62,8 +62,8 @@ export default function useChannelMoveAction(getGuildId) {
     let _categories = categories._categories;
     let found = _categories.filter((channel) => channel.channel.id !== NULL_STRING_CHANNEL_ID);
   } else {
-    found = tmp(13786).getSectionSiblings(listChannel, categories);
-    const tmpResult5 = tmp(13786);
+    found = tmp(13796).getSectionSiblings(listChannel, categories);
+    const tmpResult5 = tmp(13796);
   }
   let id1 = null;
   if (found.length > 1) {

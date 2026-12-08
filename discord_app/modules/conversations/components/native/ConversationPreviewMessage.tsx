@@ -1,13 +1,13 @@
-// === Module 11893: ConversationPreviewMessage ===
+// === Module 11902: ConversationPreviewMessage ===
 
-// Module 11893 (ConversationPreviewMessage)
+// Module 11902 (ConversationPreviewMessage)
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 5008 */;
-import RowGeneratorDefault from "RowGenerator" /* 8346 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8622 */;
+import DateUtils from "DateUtils" /* 5010 */;
+import RowGeneratorDefault from "RowGenerator" /* 8353 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8630 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
 
 require = fn;
 function modifyRow(arg0) {
@@ -19,7 +19,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let rowGenerator = new RowGeneratorDefault();
 rowGenerator.setOptions({ renderReplies: false, renderReactions: false });
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj3 = { container: { gap: nativeDefault.space.PX_4 }, header: null, authorRow: null, headerTimestamp: null };
 let obj4 = { gap: nativeDefault.space.PX_4 };
 obj3.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

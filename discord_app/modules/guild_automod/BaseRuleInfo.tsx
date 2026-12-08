@@ -1,10 +1,10 @@
-// === Module 20407: BaseRuleInfo ===
+// === Module 20420: BaseRuleInfo ===
 
-// Module 20407 (BaseRuleInfo)
+// Module 20420 (BaseRuleInfo)
 import util from "util" /* 1113 */;
-import Constants from "Constants" /* 12435 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20394 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20395 */;
+import Constants from "Constants" /* 12445 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20407 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20408 */;
 import size from "module_2" /* 2 */;
 
 const AutomodTriggerType = Constants.AutomodTriggerType;
@@ -23,7 +23,7 @@ export function getBaseRuleInfo(triggerType, rule) {
               }
               tmp = null;
               if (flag) {
-                length = rule;
+                let length = rule;
                 let str;
                 if (rule != null) {
                   str = length.name;

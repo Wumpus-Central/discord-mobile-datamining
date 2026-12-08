@@ -1,13 +1,13 @@
-// === Module 12183: openFrame ===
+// === Module 12193: openFrame ===
 
-// Module 12183 (openFrame)
+// Module 12193 (openFrame)
 import router_utils from "router_utils" /* 1099 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9838 */;
-import FramesStore from "FramesStore" /* 5381 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9844 */;
+import FramesStore from "FramesStore" /* 5384 */;
 
 require = fn;
-const FramesConstants = fn(5382);
+const FramesConstants = fn(5385);
 ({ MAIN_SURFACE: closure_4, makeFrameId: hasOwnProperty } = FramesConstants);
 const Routes = fn(1071).Routes;
 const size = fn(2);

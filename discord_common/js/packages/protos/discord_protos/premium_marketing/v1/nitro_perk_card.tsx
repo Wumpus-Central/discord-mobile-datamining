@@ -1,10 +1,10 @@
-// === Module 9600: nitro_perk_card ===
+// === Module 9608: nitro_perk_card ===
 
-// Module 9600 (nitro_perk_card)
+// Module 9608 (nitro_perk_card)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9566 */;
-import cta_button from "cta_button" /* 9568 */;
-import theme_aware_asset from "theme_aware_asset" /* 9570 */;
+import localized_string from "localized_string" /* 9574 */;
+import cta_button from "cta_button" /* 9576 */;
+import theme_aware_asset from "theme_aware_asset" /* 9578 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -103,6 +103,7 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, arg2, a
   return obj;
 };
 prototype["internalBinaryWrite"] = function internalBinaryWrite(headerLocalized, tag, writeUnknownFields) {
+  let length;
   if (headerLocalized.headerLocalized) {
     const LocalizedString = localized_string.LocalizedString;
     const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);

@@ -1,6 +1,6 @@
-// === Module 10651: getInviteURL ===
+// === Module 10661: getInviteURL ===
 
-// Module 10651 (getInviteURL)
+// Module 10661 (getInviteURL)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/instant_invite/getInviteURL.tsx");

@@ -1,7 +1,7 @@
-// === Module 11474: SwipeableFastList ===
+// === Module 11484: SwipeableFastList ===
 
-// Module 11474 (SwipeableFastList)
-import FastListDefault from "FastList" /* 7386 */;
+// Module 11484 (SwipeableFastList)
+import FastListDefault from "FastList" /* 7389 */;
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

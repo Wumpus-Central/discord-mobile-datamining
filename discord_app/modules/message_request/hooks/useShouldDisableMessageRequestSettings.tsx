@@ -1,8 +1,8 @@
-// === Module 18010: useShouldDisableMessageRequestSettings ===
+// === Module 18024: useShouldDisableMessageRequestSettings ===
 
-// Module 18010 (useShouldDisableMessageRequestSettings)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5834 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8271 */;
+// Module 18024 (useShouldDisableMessageRequestSettings)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5837 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8278 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/hooks/useShouldDisableMessageRequestSettings.tsx");

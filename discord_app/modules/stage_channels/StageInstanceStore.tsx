@@ -1,9 +1,9 @@
-// === Module 5040: StageInstanceStore ===
+// === Module 5043: StageInstanceStore ===
 
-// Module 5040 (StageInstanceStore)
+// Module 5043 (StageInstanceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 function handleStageInstanceCreateOrUpdate(instance) {

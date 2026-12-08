@@ -1,7 +1,7 @@
-// === Module 12500: useIsParentExperience ===
+// === Module 12510: useIsParentExperience ===
 
-// Module 12500 (useIsParentExperience)
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8339 */;
+// Module 12510 (useIsParentExperience)
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8346 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useIsParentExperience.tsx");

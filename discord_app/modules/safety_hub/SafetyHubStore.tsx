@@ -1,11 +1,11 @@
-// === Module 8007: SafetyHubStore ===
+// === Module 8011: SafetyHubStore ===
 
-// Module 8007 (SafetyHubStore)
+// Module 8011 (SafetyHubStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyHubModels from "SafetyHubModels" /* 7982 */;
-import _modDef8008 from "module_8008" /* 8008 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7981 */;
+import SafetyHubModels from "SafetyHubModels" /* 7986 */;
+import _modDef8012 from "module_8012" /* 8012 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7985 */;
 import size from "module_2" /* 2 */;
 
 function handleSafetyHubRequestAgeVerificationResetModalAction(arg0) {
@@ -147,7 +147,7 @@ const safetyHubStore = new SafetyHubStore(DispatcherDefault, {
   },
   SAFETY_HUB_FETCH_SUCCESS: function handleFetchSuccess(arg0) {
     ({ classifications, accountStanding, isDsaEligible, isAppealEligible, username, appealEligibility, expressiveModalV2Enabled, showExpressiveModalSubtitleAlt, manualReviewFallbackEnabled, manualReviewDecidedUnderage } = arg0);
-    closure_6 = _modDef8008(classifications, "id");
+    closure_6 = _modDef8012(classifications, "id");
     c9 = false;
     c10 = true;
     error = null;

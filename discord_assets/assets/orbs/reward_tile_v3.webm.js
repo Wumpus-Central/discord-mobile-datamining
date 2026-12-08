@@ -1,6 +1,6 @@
-// === Module 9789: ? ===
+// === Module 9795: ? ===
 
-// Module 9789
+// Module 9795
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/reward_tile_v3.webm.js");

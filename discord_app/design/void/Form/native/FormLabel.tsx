@@ -1,7 +1,7 @@
-// === Module 7585: FormLabel ===
+// === Module 7588: FormLabel ===
 
-// Module 7585 (FormLabel)
-import Text_Text from "Text/Text" /* 5708 */;
+// Module 7588 (FormLabel)
+import Text_Text from "Text/Text" /* 5711 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

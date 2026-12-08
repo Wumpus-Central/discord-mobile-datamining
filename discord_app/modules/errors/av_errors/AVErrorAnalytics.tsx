@@ -1,21 +1,21 @@
-// === Module 20849: AVErrorAnalytics ===
+// === Module 20862: AVErrorAnalytics ===
 
-// Module 20849 (AVErrorAnalytics)
+// Module 20862 (AVErrorAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5192 */;
-import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5503 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5555 */;
-import VideoQualityStats from "VideoQualityStats" /* 5597 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5195 */;
+import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5506 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5558 */;
+import VideoQualityStats from "VideoQualityStats" /* 5600 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5411 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5414 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5590 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import RTCRegionStore from "RTCRegionStore" /* 5492 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import RTCRegionStore from "RTCRegionStore" /* 5495 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5767 */;
 
 const require = globalThis.__r;
 
@@ -73,9 +73,9 @@ function getCurrentScreenshareCaptureMethod(mediaEngineConnectionId) {
   }
   return null;
 }
-const getSystemAnalyticsInfo = fn(5413).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5416).getSystemAnalyticsInfo;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Constants = fn(5398);
+const Constants = fn(5401);
 ({ MediaEngineContextTypes: closure_14, SIMULCAST_HQ_QUALITY: closure_15 } = Constants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/errors/av_errors/AVErrorAnalytics.tsx");

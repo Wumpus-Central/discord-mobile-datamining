@@ -1,15 +1,15 @@
-// === Module 15740: WishlistUtils ===
+// === Module 15753: WishlistUtils ===
 
-// Module 15740 (WishlistUtils)
+// Module 15753 (WishlistUtils)
 import util from "util" /* 1113 */;
-import StorefrontUtils from "StorefrontUtils" /* 7698 */;
+import StorefrontUtils from "StorefrontUtils" /* 7702 */;
 import _slicedToArray from "module_32" /* 32 */;
 import SKURecord from "SKURecord" /* 2172 */;
 
 require = fn;
-let closure_4 = fn(8724).isCollectiblesWishlistItemRecord;
-let closure_5 = fn(8725).isPremiumWishlistItemRecord;
-const isSKUWishlistItemRecord = fn(8726).isSKUWishlistItemRecord;
+let closure_4 = fn(8732).isCollectiblesWishlistItemRecord;
+let closure_5 = fn(8733).isPremiumWishlistItemRecord;
+const isSKUWishlistItemRecord = fn(8734).isSKUWishlistItemRecord;
 const SKUProductLines = fn(1071).SKUProductLines;
 const PremiumSubscriptionSKUs = fn(1391).PremiumSubscriptionSKUs;
 const size = fn(2);

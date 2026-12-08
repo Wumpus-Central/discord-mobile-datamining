@@ -1,14 +1,14 @@
-// === Module 11599: SummaryActionCreators ===
+// === Module 11608: SummaryActionCreators ===
 
-// Module 11599 (SummaryActionCreators)
+// Module 11608 (SummaryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SummaryStore from "SummaryStore" /* 11600 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import SummaryStore from "SummaryStore" /* 11609 */;
 
 require = fn;
 function fetchSummary() {
@@ -268,14 +268,15 @@ function setSelectedSummary(channelId, summaryId) {
   DispatcherDefault.dispatch(obj2);
   tmp2 = null != channelId && null != tmp;
 }
-function updateVisibleMessages(arg0, arg1) {
-  let tmp = arg0;
-  if (arg0 == null) {
+function updateVisibleMessages(channelId, arg1, arg2) {
+  let tmp = arg1;
+  const obj2 = { type: "UPDATE_VISIBLE_MESSAGES", channelId, topVisibleMessage: null, bottomVisibleMessage: null };
+  if (arg1 == null) {
     tmp = null;
   }
-  let tmp2 = arg1;
-  const obj2 = { type: "UPDATE_VISIBLE_MESSAGES", topVisibleMessage: tmp, bottomVisibleMessage: null };
-  if (arg1 == null) {
+  let tmp2 = arg2;
+  obj2.topVisibleMessage = tmp;
+  if (arg2 == null) {
     tmp2 = null;
   }
   obj2.bottomVisibleMessage = tmp2;

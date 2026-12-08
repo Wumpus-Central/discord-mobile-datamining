@@ -1,6 +1,6 @@
-// === Module 10860: ? ===
+// === Module 10870: ? ===
 
-// Module 10860
+// Module 10870
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/sounds/vibing_wumpus.mp3.js");

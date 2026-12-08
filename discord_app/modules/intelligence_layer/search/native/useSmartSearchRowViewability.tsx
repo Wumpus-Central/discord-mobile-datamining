@@ -1,9 +1,9 @@
-// === Module 19448: useSmartSearchRowViewability ===
+// === Module 19461: useSmartSearchRowViewability ===
 
-// Module 19448 (useSmartSearchRowViewability)
-import useChatLayoutDefault from "useChatLayout" /* 5365 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13235 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13240 */;
+// Module 19461 (useSmartSearchRowViewability)
+import useChatLayoutDefault from "useChatLayout" /* 5368 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13245 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13250 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 
@@ -12,18 +12,18 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/native/useSmartSearchRowViewability.tsx");
 
 export function useSmartSearchRowViewability() {
-  const currentNavigationRouteName = stateFromStores(5362).useCurrentNavigationRouteName();
-  const context = noop.useContext(stateFromStores(13334).SwipeForMemberListContext);
-  const obj = stateFromStores(5362);
+  const currentNavigationRouteName = stateFromStores(5365).useCurrentNavigationRouteName();
+  const context = noop.useContext(stateFromStores(13344).SwipeForMemberListContext);
+  const obj = stateFromStores(5365);
   const isFocused = stateFromStores(1506).useIsFocused();
   let isChatLockedOpen = useChatLayoutDefault().isChatLockedOpen;
   const obj3 = stateFromStores(1506);
-  let tmp6 = null != stateFromStores(5362).coerceChannelRoute({ name: currentNavigationRouteName });
+  let tmp6 = null != stateFromStores(5365).coerceChannelRoute({ name: currentNavigationRouteName });
   if (!tmp6) {
     if (isChatLockedOpen) {
       const obj5 = { name: currentNavigationRouteName };
-      isChatLockedOpen = null != tmp(5362).coerceGuildsRoute(obj5);
-      const tmpResult = tmp(5362);
+      isChatLockedOpen = null != tmp(5365).coerceGuildsRoute(obj5);
+      const tmpResult = tmp(5365);
     }
     tmp6 = isChatLockedOpen;
   }
@@ -37,7 +37,7 @@ export function useSmartSearchRowViewability() {
   const effect = noop.useEffect(() => {
     const result = SmartSearchAnalyticsManagerDefault.setIsNavigationFocused(stateFromStores, SearchSessionAnalyticsManagerDefault);
   }, items);
-  const obj4 = stateFromStores(5362);
+  const obj4 = stateFromStores(5365);
   const items1 = [AppStateStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items1, () => {
     state = state.getState();
@@ -48,7 +48,7 @@ export function useSmartSearchRowViewability() {
     SmartSearchAnalyticsManagerDefault.setIsAppActive(stateFromStores, SearchSessionAnalyticsManagerDefault);
   }, items2);
   const effect2 = noop.useEffect(() => () => {
-    closure_1_1(13240).setIsRowViewable(false, closure_1_1(13235));
+    closure_1_1(13250).setIsRowViewable(false, closure_1_1(13245));
   }, []);
   const tmpResult2 = stateFromStores(504);
 }

@@ -1,7 +1,7 @@
-// === Module 13225: SearchTokensUtils ===
+// === Module 13235: SearchTokensUtils ===
 
-// Module 13225 (SearchTokensUtils)
-import RegexUtilsDefault from "RegexUtils" /* 5754 */;
+// Module 13235 (SearchTokensUtils)
+import RegexUtilsDefault from "RegexUtils" /* 5757 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/tokens/SearchTokensUtils.tsx");

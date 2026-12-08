@@ -1,13 +1,13 @@
-// === Module 10550: PeopleUtils ===
+// === Module 10560: PeopleUtils ===
 
-// Module 10550 (PeopleUtils)
+// Module 10560 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserUtilsDefault from "UserUtils" /* 5242 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7956 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10551 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10552 */;
+import UserUtilsDefault from "UserUtils" /* 5245 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7960 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10561 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10562 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 
 require = fn;
 function acceptFriendRequest(location) {

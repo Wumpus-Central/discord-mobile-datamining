@@ -1,10 +1,10 @@
-// === Module 7665: GuildCapUpsellHooks ===
+// === Module 7669: GuildCapUpsellHooks ===
 
-// Module 7665 (GuildCapUpsellHooks)
+// Module 7669 (GuildCapUpsellHooks)
 import initialize from "initialize" /* 504 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import HotspotStore2 from "HotspotStore" /* 7666 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import HotspotStore2 from "HotspotStore" /* 7670 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

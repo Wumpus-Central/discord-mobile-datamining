@@ -1,6 +1,6 @@
-// === Module 20279: InterestGuildsAPI ===
+// === Module 20292: InterestGuildsAPI ===
 
-// Module 20279 (InterestGuildsAPI)
+// Module 20292 (InterestGuildsAPI)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -84,7 +84,7 @@ export function createInterestGuildsResource() {
               degraded = null;
             }
             obj8.degraded = degraded;
-            length = undefined;
+            let length;
             if (body != null) {
               const guilds = body.guilds;
               if (guilds != null) {

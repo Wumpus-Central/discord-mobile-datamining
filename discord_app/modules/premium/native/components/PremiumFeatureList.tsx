@@ -1,16 +1,17 @@
-// === Module 10176: PremiumFeatureList ===
+// === Module 10185: PremiumFeatureList ===
 
-// Module 10176 (PremiumFeatureList)
+// Module 10185 (PremiumFeatureList)
 import nativeDefault from "native" /* 575 */;
-import Form from "Form" /* 8183 */;
+import Form from "Form" /* 8190 */;
+import UploadLimitBetaBadge from "UploadLimitBetaBadge" /* 10186 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5792 */;
+import TextStyles from "TextStyles" /* 5795 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { item: { backgroundColor: "transparent", paddingHorizontal: 0, paddingVertical: 8, flexDirection: "row", alignItems: "center" }, label: null, iconMargin: null };
 const merged = Object.assign(TextStyles(fn(1071).Fonts.PRIMARY_NORMAL, nativeDefault.colors.TEXT_DEFAULT, 14));
 obj2.label = {};
@@ -35,10 +36,12 @@ export default function PremiumFeatureList(style) {
       obj3.style = items1;
       obj2.children = React4(color.IconComponent, obj3);
       const items2 = [React4(View, obj2), ];
-      const obj4 = { numberOfLines: 2, style: null, text: color.label };
+      const obj4 = { showBadge: true === color.showBetaBadge, children: null };
+      const obj5 = { numberOfLines: 2, style: null, text: color.label };
       const items3 = [closure_4.label, closure_1_2];
-      obj4.style = items3;
-      items2[1] = React4(Form.FormRow.Label, obj4);
+      obj5.style = items3;
+      obj4.children = React4(Form.FormRow.Label, obj5);
+      items2[1] = React4(UploadLimitBetaBadge.WithUploadLimitBetaBadge, obj4);
       obj.children = items2;
       const children = [hasOwnProperty(View, obj, index), ];
       let tmp3 = null;

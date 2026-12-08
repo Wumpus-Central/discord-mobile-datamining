@@ -1,9 +1,9 @@
-// === Module 16896: VrHeadsetIcon ===
+// === Module 16909: VrHeadsetIcon ===
 
-// Module 16896 (VrHeadsetIcon)
+// Module 16909 (VrHeadsetIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod14464 from "module_14464" /* 14464 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod14472 from "module_14472" /* 14472 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VrHeadsetIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14464, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14472, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

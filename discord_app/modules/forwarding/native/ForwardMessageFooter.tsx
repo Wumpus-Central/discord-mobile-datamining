@@ -1,13 +1,13 @@
-// === Module 14645: ForwardMessageFooter ===
+// === Module 14654: ForwardMessageFooter ===
 
-// Module 14645 (ForwardMessageFooter)
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8235 */;
+// Module 14654 (ForwardMessageFooter)
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8242 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DraftStore from "DraftStore" /* 8212 */;
+import DraftStore from "DraftStore" /* 8219 */;
 
 const require = fn;
-const DraftType = fn(8212).DraftType;
+const DraftType = fn(8219).DraftType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forwarding/native/ForwardMessageFooter.tsx");

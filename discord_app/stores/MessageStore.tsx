@@ -1,6 +1,6 @@
-// === Module 6114: MessageStore ===
+// === Module 6117: MessageStore ===
 
-// Module 6114 (MessageStore)
+// Module 6117 (MessageStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -8,29 +8,29 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import Server from "Server" /* 2122 */;
-import ReactionUtils from "ReactionUtils" /* 5130 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
-import InteractionTypes from "InteractionTypes" /* 6123 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6503 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6508 */;
-import MessageQueue from "MessageQueue" /* 6511 */;
-import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6570 */;
-import canEditMessageDefault from "canEditMessage" /* 6571 */;
+import ReactionUtils from "ReactionUtils" /* 5133 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
+import InteractionTypes from "InteractionTypes" /* 6126 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6506 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6511 */;
+import MessageQueue from "MessageQueue" /* 6514 */;
+import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 6573 */;
+import canEditMessageDefault from "canEditMessage" /* 6574 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ImpersonateStore from "ImpersonateStore" /* 5091 */;
-import EphemeralMessageStore from "EphemeralMessageStore" /* 6115 */;
+import ImpersonateStore from "ImpersonateStore" /* 5094 */;
+import EphemeralMessageStore from "EphemeralMessageStore" /* 6118 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import DimensionStore from "DimensionStore" /* 6502 */;
-import GuildChannelStore from "GuildChannelStore" /* 5116 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import DimensionStore from "DimensionStore" /* 6505 */;
+import GuildChannelStore from "GuildChannelStore" /* 5119 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -242,7 +242,7 @@ function handleMessageSendFailedAutomod(arg0) {
   if (orCreate.has(failedMessageId)) {
     const updateResult = orCreate.update(failedMessageId, (embeds) => {
       embeds = embeds.embeds;
-      length = undefined;
+      let length;
       if (embeds != null) {
         length = embeds.filter(GuildAutomodMessageStoreUtils.isNotAutomodEmbed).length;
       }
@@ -844,7 +844,7 @@ const messageStore = new MessageStore(DispatcherDefault, {
   MESSAGE_DELETE_BULK: function handleMessageDeleteBulk(ids) {
     ids = ids.ids;
     let mutation;
-    const orCreate = mutation(6503).getOrCreate(ids.channelId);
+    const orCreate = mutation(6506).getOrCreate(ids.channelId);
     if (null == orCreate) {
       return false;
     } else {
@@ -893,14 +893,14 @@ const messageStore = new MessageStore(DispatcherDefault, {
           }
           tmpResult = tmp(12);
         }
-        tmp(6503).commit(tmp3);
+        tmp(6506).commit(tmp3);
         const item1 = ids.forEach((item) => {
           set.delete(item);
         });
-        const tmpResult2 = tmp(6503);
+        const tmpResult2 = tmp(6506);
       }
     }
-    let obj = mutation(6503);
+    let obj = mutation(6506);
   },
   MESSAGE_REVEAL: function handleMessageReveal(arg0) {
     ({ channelId, messageId } = arg0);

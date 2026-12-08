@@ -1,6 +1,6 @@
-// === Module 8870: Constants ===
+// === Module 8878: Constants ===
 
-// Module 8870 (Constants)
+// Module 8878 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_viewer/native/Constants.tsx");

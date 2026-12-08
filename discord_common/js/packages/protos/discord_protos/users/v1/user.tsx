@@ -945,6 +945,7 @@ prototype6["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype6["internalBinaryWrite"] = function internalBinaryWrite(fontId, tag, writeUnknownFields) {
+  let length;
   if (0 !== fontId.fontId) {
     tag.tag(1, _mod1198.WireType.Varint).int32(fontId.fontId);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);
@@ -1107,6 +1108,7 @@ prototype7["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype7["internalBinaryWrite"] = function internalBinaryWrite(emojis, tag, writeUnknownFields) {
+  let length;
   let num = 0;
   if (0 < emojis.emojis.length) {
     do {
@@ -1638,6 +1640,7 @@ prototype11["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype11["internalBinaryWrite"] = function internalBinaryWrite(ruleId, tag, writeUnknownFields) {
+  let length;
   if ("" !== ruleId.ruleId) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).string(ruleId.ruleId);
     const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
@@ -1786,6 +1789,7 @@ prototype12["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype12["internalBinaryWrite"] = function internalBinaryWrite(rules, tag, writeUnknownFields) {
+  let length;
   let num = 0;
   if (0 < rules.rules.length) {
     do {
@@ -2302,6 +2306,7 @@ prototype17["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype17["internalBinaryWrite"] = function internalBinaryWrite(badges, tag, writeUnknownFields) {
+  let length;
   let num = 0;
   if (0 < badges.badges.length) {
     do {
@@ -2855,6 +2860,7 @@ prototype19["binaryReadMap24"] = function binaryReadMap24(arg0, pos, arg2) {
   arg0[str] = obj;
 };
 prototype19["internalBinaryWrite"] = function internalBinaryWrite(linkedUsers, tag, writeUnknownFields) {
+  let length;
   const keys = Object.keys(linkedUsers.linkedUsers);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
@@ -3970,6 +3976,7 @@ prototype26["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype26["internalBinaryWrite"] = function internalBinaryWrite(shards, tag, writeUnknownFields) {
+  let length;
   if (shards.shards.length) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
@@ -4494,6 +4501,7 @@ prototype30["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj2;
 };
 prototype30["internalBinaryWrite"] = function internalBinaryWrite(source, tag, writeUnknownFields) {
+  let length;
   if (source.source.length) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
@@ -4828,6 +4836,7 @@ prototype33["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype33["internalBinaryWrite"] = function internalBinaryWrite(isRestrictedToAllowedOptions, tag, writeUnknownFields) {
+  let length;
   if (false !== isRestrictedToAllowedOptions.isRestrictedToAllowedOptions) {
     tag.tag(1, _mod1198.WireType.Varint).bool(isRestrictedToAllowedOptions.isRestrictedToAllowedOptions);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);
@@ -4941,6 +4950,7 @@ prototype34["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype34["internalBinaryWrite"] = function internalBinaryWrite(isRestrictedToAllowedOptions, tag, writeUnknownFields) {
+  let length;
   if (false !== isRestrictedToAllowedOptions.isRestrictedToAllowedOptions) {
     tag.tag(1, _mod1198.WireType.Varint).bool(isRestrictedToAllowedOptions.isRestrictedToAllowedOptions);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);
@@ -5035,6 +5045,7 @@ prototype35["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype35["internalBinaryWrite"] = function internalBinaryWrite(isRestrictedToAllowedOptions, tag, writeUnknownFields) {
+  let length;
   if (false !== isRestrictedToAllowedOptions.isRestrictedToAllowedOptions) {
     tag.tag(1, _mod1198.WireType.Varint).bool(isRestrictedToAllowedOptions.isRestrictedToAllowedOptions);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);
@@ -5195,6 +5206,7 @@ prototype36["binaryReadMap2"] = function binaryReadMap2(arg0, pos, arg2) {
   arg0[num] = obj;
 };
 prototype36["internalBinaryWrite"] = function internalBinaryWrite(activePerksBitmask, tag, writeUnknownFields) {
+  let length;
   if (activePerksBitmask.activePerksBitmask.length) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
@@ -5545,6 +5557,7 @@ prototype38["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype38["internalBinaryWrite"] = function internalBinaryWrite(colors, tag, writeUnknownFields) {
+  let length;
   if (colors.colors.length) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
@@ -5779,6 +5792,7 @@ prototype40["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype40["internalBinaryWrite"] = function internalBinaryWrite(terms, tag, writeUnknownFields) {
+  let length;
   let length2;
   let num = 0;
   if (0 < terms.terms.length) {

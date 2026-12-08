@@ -1,17 +1,17 @@
-// === Module 10081: PremiumFeaturesWumpus ===
+// === Module 10090: PremiumFeaturesWumpus ===
 
-// Module 10081 (PremiumFeaturesWumpus)
-import FastImageDefault from "FastImage" /* 5904 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7269 */;
-import PremiumImages from "PremiumImages" /* 10082 */;
-import _modDef10175 from "module_10175" /* 10175 */;
+// Module 10090 (PremiumFeaturesWumpus)
+import FastImageDefault from "FastImage" /* 5907 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7272 */;
+import PremiumImages from "PremiumImages" /* 10091 */;
+import _modDef10184 from "module_10184" /* 10184 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const PremiumTypes = fn(1391).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { clouds: { position: "absolute", top: 0, right: 0 }, wumpus: { position: "absolute", top: 22, right: 22, height: 90 }, wumpusLeft: null };
 const obj3 = { transform: null };
 let items = [{ scaleX: -1 }];
@@ -29,14 +29,14 @@ export default function PremiumFeaturesWumpus(premiumType) {
   items = [premiumType, tmp2];
   const memo = noop.useMemo(() => {
     if (premiumType === PremiumTypes.TIER_0) {
-      const obj2 = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10171 : 10172) };
+      const obj2 = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10180 : 10181) };
     } else {
       if (closure_1) {
-        let tmp4 = 10173;
+        let tmp4 = 10182;
       } else {
-        tmp4 = 10174;
+        tmp4 = 10183;
       }
-      const obj = { wumpusImageSource: _modDef10175, cloudsImageSource: importDefault(tmp4) };
+      const obj = { wumpusImageSource: _modDef10184, cloudsImageSource: importDefault(tmp4) };
       return obj;
     }
   }, items);
@@ -49,7 +49,7 @@ export default function PremiumFeaturesWumpus(premiumType) {
   }
   let obj2 = { children: null };
   items2[1] = wumpusLeft;
-  items1[1] = closure_5(premiumType(10083).PremiumImage, { style: items2, resizeMode: "contain", image: wumpusImageSource });
+  items1[1] = closure_5(premiumType(10092).PremiumImage, { style: items2, resizeMode: "contain", image: wumpusImageSource });
   obj2.children = items1;
   return closure_7(closure_6, obj2);
 };

@@ -1,17 +1,17 @@
-// === Module 13802: ConjureSharedProjectTypeTags ===
+// === Module 13812: ConjureSharedProjectTypeTags ===
 
-// Module 13802 (ConjureSharedProjectTypeTags)
+// Module 13812 (ConjureSharedProjectTypeTags)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11811 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11820 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let obj = { app: fn(6774).AppsIcon, overlay: fn(13803).WindowTopIcon, profile_widget: fn(10610).UserCircleIcon, bot: fn(12026).RobotIcon, automod: fn(10797).ShieldIcon };
-const createStyles = fn(5186);
+let obj = { app: fn(6777).AppsIcon, overlay: fn(13813).WindowTopIcon, profile_widget: fn(10620).UserCircleIcon, bot: fn(12035).RobotIcon, automod: fn(10807).ShieldIcon };
+const createStyles = fn(5189);
 let obj3 = { tags: { flexDirection: "row", flexShrink: 0, gap: nativeDefault.space.PX_4 }, tag: null };
 const obj4 = { flexDirection: "row", flexShrink: 0, gap: nativeDefault.space.PX_4 };
 obj3.tag = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, paddingVertical: nativeDefault.space.PX_4 / 2, paddingHorizontal: nativeDefault.space.PX_6, borderRadius: nativeDefault.radii.sm - 2, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };

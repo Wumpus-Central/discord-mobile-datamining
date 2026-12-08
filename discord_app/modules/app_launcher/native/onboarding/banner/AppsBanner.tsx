@@ -1,8 +1,8 @@
-// === Module 12941: AppsBanner ===
+// === Module 12951: AppsBanner ===
 
-// Module 12941 (AppsBanner)
+// Module 12951 (AppsBanner)
 import util from "util" /* 1113 */;
-import BannerBaseDefault from "BannerBase" /* 12939 */;
+import BannerBaseDefault from "BannerBase" /* 12949 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

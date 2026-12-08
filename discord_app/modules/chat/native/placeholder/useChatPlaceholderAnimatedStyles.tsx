@@ -1,11 +1,11 @@
-// === Module 13569: useChatPlaceholderAnimatedStyles ===
+// === Module 13579: useChatPlaceholderAnimatedStyles ===
 
-// Module 13569 (useChatPlaceholderAnimatedStyles)
+// Module 13579 (useChatPlaceholderAnimatedStyles)
 import initialize from "initialize" /* 504 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import timingPresets from "timingPresets" /* 6639 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import timingPresets from "timingPresets" /* 6642 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 
 require = fn;
 let obj = { duration: 1300, easing: fn(1188).STANDARD_EASING };

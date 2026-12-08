@@ -1,9 +1,9 @@
-// === Module 17652: CarIcon ===
+// === Module 17666: CarIcon ===
 
-// Module 17652 (CarIcon)
+// Module 17666 (CarIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5903 */;
-import _mod17653 from "module_17653" /* 17653 */;
+import BaseIconImage from "BaseIconImage" /* 5906 */;
+import _mod17667 from "module_17667" /* 17667 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CarIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17653, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17667, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

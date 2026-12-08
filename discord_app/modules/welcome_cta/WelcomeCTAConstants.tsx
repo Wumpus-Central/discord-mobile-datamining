@@ -1,6 +1,6 @@
-// === Module 8442: WelcomeCTAConstants ===
+// === Module 8449: WelcomeCTAConstants ===
 
-// Module 8442 (WelcomeCTAConstants)
+// Module 8449 (WelcomeCTAConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/welcome_cta/WelcomeCTAConstants.tsx");

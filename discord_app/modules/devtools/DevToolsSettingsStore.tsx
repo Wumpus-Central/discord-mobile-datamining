@@ -1,9 +1,9 @@
-// === Module 9667: DevToolsSettingsStore ===
+// === Module 9674: DevToolsSettingsStore ===
 
-// Module 9667 (DevToolsSettingsStore)
+// Module 9674 (DevToolsSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9668 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9675 */;
 
 let obj = { sidebarWidth: 460, lastOpenTabId: null, lastOpenSubTabId: null, displayTools: false, showDevWidget: false, devWidgetPosition: { x: 0, y: 0 }, sortedScreenKeys: [] };
 const DeviceSettingsStore = initializeDefault.DeviceSettingsStore;

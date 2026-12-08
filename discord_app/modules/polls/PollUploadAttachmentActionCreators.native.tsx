@@ -1,9 +1,9 @@
-// === Module 13095: PollUploadAttachmentActionCreators ===
+// === Module 13105: PollUploadAttachmentActionCreators ===
 
-// Module 13095 (PollUploadAttachmentActionCreators)
-import FileManagerUtils from "FileManagerUtils" /* 8780 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9913 */;
-import PollAttachmentUtils from "PollAttachmentUtils" /* 13096 */;
+// Module 13105 (PollUploadAttachmentActionCreators)
+import FileManagerUtils from "FileManagerUtils" /* 8788 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9919 */;
+import PollAttachmentUtils from "PollAttachmentUtils" /* 13106 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -168,8 +168,8 @@ let closure_8 = async function _removeAllPollUploadAttachments(arg0) {
   }
   return value;
 };
-const DraftType = fn(8212).DraftType;
-const POLL_ATTACHMENT_FOLDER = fn(8390).POLL_ATTACHMENT_FOLDER;
+const DraftType = fn(8219).DraftType;
+const POLL_ATTACHMENT_FOLDER = fn(8397).POLL_ATTACHMENT_FOLDER;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/polls/PollUploadAttachmentActionCreators.native.tsx");
 

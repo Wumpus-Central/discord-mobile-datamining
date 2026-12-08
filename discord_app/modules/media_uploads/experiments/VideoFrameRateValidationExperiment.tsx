@@ -1,6 +1,6 @@
-// === Module 6552: VideoFrameRateValidationExperiment ===
+// === Module 6555: VideoFrameRateValidationExperiment ===
 
-// Module 6552 (VideoFrameRateValidationExperiment)
+// Module 6555 (VideoFrameRateValidationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

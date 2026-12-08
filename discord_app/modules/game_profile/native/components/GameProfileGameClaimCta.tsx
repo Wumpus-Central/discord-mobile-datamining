@@ -1,6 +1,6 @@
-// === Module 9536: GameProfileGameClaimCta ===
+// === Module 9544: GameProfileGameClaimCta ===
 
-// Module 9536 (GameProfileGameClaimCta)
+// Module 9544 (GameProfileGameClaimCta)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -41,10 +41,10 @@ export default function GameProfileGameClaimCta(trackAction) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            trackAction(v3(9337).GameProfileTrackActionActions.ClaimGame);
+            trackAction(v3(9345).GameProfileTrackActionActions.ClaimGame);
             v1 = 1;
             v3 = 1;
-            const obj4 = { value: v1(9537).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9541).LoginHandoffSource.GAME_CLAIM), done: false };
+            const obj4 = { value: v1(9545).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9549).LoginHandoffSource.GAME_CLAIM), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -78,7 +78,7 @@ export default function GameProfileGameClaimCta(trackAction) {
       const intl = trackAction(1113).intl;
       obj.text = intl.string(trackAction(1113).t["mqg+to"]);
       obj.onPress = callback;
-      tmp2 = jsx(trackAction(5722).Button, { variant: "secondary", size: "md", text: null, onPress: null });
+      tmp2 = jsx(trackAction(5725).Button, { variant: "secondary", size: "md", text: null, onPress: null });
     }
   }
   return tmp2;

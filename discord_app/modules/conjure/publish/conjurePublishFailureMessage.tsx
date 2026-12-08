@@ -1,8 +1,8 @@
-// === Module 10784: conjurePublishFailureMessage ===
+// === Module 10794: conjurePublishFailureMessage ===
 
-// Module 10784 (conjurePublishFailureMessage)
+// Module 10794 (conjurePublishFailureMessage)
 import util from "util" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
+import _modDef4340 from "module_4340" /* 4340 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishFailureMessage.tsx");
@@ -19,10 +19,10 @@ export default function conjurePublishFailureMessage(detail) {
   }
   if (20088 === detail.code) {
     const intl2 = util.intl;
-    intl2.string(_modDef4338.UXEDPw);
+    intl2.string(_modDef4340.UXEDPw);
   } else {
     const intl = util.intl;
-    intl.string(_modDef4338.gMWZeG);
+    intl.string(_modDef4340.gMWZeG);
   }
 };
 export const PREVIEW_BOT_NOT_INSTALLED_CODE = 20088;

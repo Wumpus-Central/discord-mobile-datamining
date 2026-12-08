@@ -1,20 +1,20 @@
-// === Module 19722: Alerts ===
+// === Module 19735: Alerts ===
 
-// Module 19722 (Alerts)
+// Module 19735 (Alerts)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import native from "native" /* 5247 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
-import OverlayViewDefault from "OverlayView" /* 5635 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5702 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6646 */;
-import ModalRegistryDefault from "ModalRegistry" /* 19723 */;
+import native from "native" /* 5250 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
+import OverlayViewDefault from "OverlayView" /* 5638 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5705 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6649 */;
+import ModalRegistryDefault from "ModalRegistry" /* 19736 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15610 */;
-import PermissionVADStore from "PermissionVADStore" /* 16238 */;
-import AlertStore from "AlertStore" /* 11830 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15623 */;
+import PermissionVADStore from "PermissionVADStore" /* 16251 */;
+import AlertStore from "AlertStore" /* 11839 */;
 
 const require = globalThis.__r;
 
@@ -245,7 +245,7 @@ let items2 = [PermissionVADStore];
 obj2.stores = items2;
 items1[1] = obj2;
 const stores = new ModalRegistryDefault(items1);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj3 = { alertWrapper: null, alertContentWrapper: null };
 let obj5 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -261,7 +261,7 @@ let closure_18 = { code: "(function AlertsTsx3(){let[useReducedMotion,visible,wi
 function renderAlertItem(arg0, item, transitionState, cleanUp) {
   return closure_1_11(AlertWrapper, { item, transitionState, cleanUp }, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "backgroundColor", props: "radii" });
+let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "color", props: "map" });
 const tmp6 = new ModalRegistryDefault(items1);
 const size = fn(2);
 let result = size.fileFinishedImporting("components_native/common/Alerts.tsx");
@@ -293,7 +293,7 @@ export default noop.memo(function Alerts() {
           return <openModal.component />;
         };
       } else {
-        return { renderAlert: "t", renderKey: "backgroundColor", props: "radii" };
+        return { renderAlert: "t", renderKey: "color", props: "map" };
       }
     }
   });

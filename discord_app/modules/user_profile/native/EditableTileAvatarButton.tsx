@@ -1,18 +1,18 @@
-// === Module 16531: EditableTileAvatarButton ===
+// === Module 16544: EditableTileAvatarButton ===
 
-// Module 16531 (EditableTileAvatarButton)
+// Module 16544 (EditableTileAvatarButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8649 */;
-import SpinAnimationDefault from "SpinAnimation" /* 16453 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16525 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16530 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8657 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16466 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16538 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16543 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8648 */;
 
 require = fn;
 class EditableTileAvatarButtonBase {

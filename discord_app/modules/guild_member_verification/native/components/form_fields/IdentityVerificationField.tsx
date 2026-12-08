@@ -1,14 +1,14 @@
-// === Module 6822: IdentityVerificationField ===
+// === Module 6825: IdentityVerificationField ===
 
-// Module 6822 (IdentityVerificationField)
+// Module 6825 (IdentityVerificationField)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6823 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7284 */;
-import EnvelopeIcon2 from "EnvelopeIcon" /* 7394 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5225 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import components_Button_Button from "components/Button/Button" /* 5725 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6826 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7287 */;
+import EnvelopeIcon2 from "EnvelopeIcon" /* 7397 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -46,7 +46,7 @@ function BaseIdentityVerificationField(icon) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { padding: 8, marginTop: 8, borderRadius: nativeDefault.radii.sm, height: 48, flexDirection: "row", alignItems: "center", justifyContent: "space-between", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, icon: { marginLeft: 4, marginRight: 8 }, label: { flex: 1, marginLeft: 4, lineHeight: 20 }, verifiedContainer: { paddingVertical: 7, paddingHorizontal: 4, flexDirection: "row", alignItems: "center" }, ctaButton: { flexGrow: 0, alignSelf: "center", paddingHorizontal: 16 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

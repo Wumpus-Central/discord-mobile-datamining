@@ -1,23 +1,23 @@
-// === Module 9017: RecentMentionsStore ===
+// === Module 9025: RecentMentionsStore ===
 
-// Module 9017 (RecentMentionsStore)
+// Module 9025 (RecentMentionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5402 */;
-import AgeGateUtils from "AgeGateUtils" /* 5850 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
-import isMessageMentioned from "isMessageMentioned" /* 6497 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6572 */;
-import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9018 */;
-import MessageRecord from "MessageRecord" /* 5129 */;
+import TimeUtils from "TimeUtils" /* 5405 */;
+import AgeGateUtils from "AgeGateUtils" /* 5853 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
+import isMessageMentioned from "isMessageMentioned" /* 6500 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6575 */;
+import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9026 */;
+import MessageRecord from "MessageRecord" /* 5132 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6114 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import MessageStore from "MessageStore" /* 6117 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const isMessageMentionedDefault = isMessageMentioned;
@@ -455,6 +455,7 @@ const recentMentionsStore = new RecentMentionsStore(DispatcherDefault, {
     closure_19 = {};
   },
   TRUNCATE_MENTIONS: function handleTruncateMentions(size) {
+    let length;
     size = size.size;
     ({ addedMessages, deletedMessages } = { deletedMessages: substr.slice(size) });
     if (null != addedMessages) {

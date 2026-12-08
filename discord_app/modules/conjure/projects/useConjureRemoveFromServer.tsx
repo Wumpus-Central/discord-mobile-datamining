@@ -1,9 +1,9 @@
-// === Module 12420: useConjureRemoveFromServer ===
+// === Module 12430: useConjureRemoveFromServer ===
 
-// Module 12420 (useConjureRemoveFromServer)
+// Module 12430 (useConjureRemoveFromServer)
 import util from "util" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12421 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12431 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -106,7 +106,7 @@ export default function useConjureRemoveFromServer(arg0) {
             obj4.alsoRemovePreviewBot = alsoRemovePreviewBot;
             c3 = 2;
             c4 = 1;
-            const obj5 = { value: closure_0(10779).unpublishProject(projectId, obj4), done: false };
+            const obj5 = { value: closure_0(10789).unpublishProject(projectId, obj4), done: false };
             return obj5;
           }
         } else {
@@ -129,10 +129,10 @@ export default function useConjureRemoveFromServer(arg0) {
           if (ok) {
             const intl2 = closure_0(1113).intl;
             const obj7 = { app: closure_129_9, server: closure_129_10 };
-            intl2.formatToPlainString(tmp3(4338).SNFGxP, obj7);
+            intl2.formatToPlainString(tmp3(4340).SNFGxP, obj7);
           } else {
             const intl = closure_0(1113).intl;
-            closure_129_5(intl.string(tmp3(4338).PJ2Fkn));
+            closure_129_5(intl.string(tmp3(4340).PJ2Fkn));
             closure_129_6(null);
           }
           c4 = 3;
@@ -153,7 +153,7 @@ export default function useConjureRemoveFromServer(arg0) {
     if (botStays) {
       const intl = util.intl;
       const obj3 = { server: guildName };
-      items = [intl.formatToPlainString(_modDef4338["0a7JdI"], obj3)];
+      items = [intl.formatToPlainString(_modDef4340["0a7JdI"], obj3)];
       let items1 = items;
     } else {
       items1 = [];
@@ -169,7 +169,7 @@ export default function useConjureRemoveFromServer(arg0) {
     return items2;
   }, items2);
   let intl = require("util").intl;
-  obj2.body = intl.formatToPlainString(checked(4338)["8OKM1N"], { server: guildName });
+  obj2.body = intl.formatToPlainString(checked(4340)["8OKM1N"], { server: guildName });
   obj2.notes = memo1;
   obj2.error = tmp7;
   obj2.submit = callback;

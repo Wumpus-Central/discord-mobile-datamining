@@ -1,6 +1,6 @@
-// === Module 6505: Client ===
+// === Module 6508: Client ===
 
-// Module 6505 (Client)
+// Module 6508 (Client)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import size from "module_2" /* 2 */;
 

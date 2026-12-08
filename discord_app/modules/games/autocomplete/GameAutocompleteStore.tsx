@@ -1,11 +1,11 @@
-// === Module 6776: GameAutocompleteStore ===
+// === Module 6779: GameAutocompleteStore ===
 
-// Module 6776 (GameAutocompleteStore)
+// Module 6779 (GameAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import privDefault from "priv" /* 1458 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6777 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6780 */;
 
 require = fn;
 function getCacheKey(arg0, arg1) {
@@ -34,7 +34,7 @@ prototype["getResults"] = function getResults(arr3, arg1) {
 prototype["getClosestResults"] = function getClosestResults(result, DEFAULT) {
   result = GameAutocompleteUtils.normalizeGameAutocompleteQuery(result);
   if (null != result) {
-    length = result.length;
+    let length = result.length;
     if (length >= 1) {
       const substr = result.slice(0, length);
       const _HermesInternal = HermesInternal;
@@ -61,8 +61,8 @@ prototype["shouldSuppressFetch"] = function shouldSuppressFetch(result, filter_g
       result1 = !set.has(combined);
     }
     if (result1) {
-      result1 = tmp(6777).shouldSuppressAutocompleteFetch(result, (arg0) => closure_3.peek("" + closure_0 + ":" + arg0));
-      const tmpResult = tmp(6777);
+      result1 = tmp(6780).shouldSuppressAutocompleteFetch(result, (arg0) => closure_3.peek("" + closure_0 + ":" + arg0));
+      const tmpResult = tmp(6780);
     }
     return result1;
   }

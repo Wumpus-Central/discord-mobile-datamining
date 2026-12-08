@@ -1,11 +1,11 @@
-// === Module 6604: useCanReapplyToRejectedMemberVerificationApplication ===
+// === Module 6607: useCanReapplyToRejectedMemberVerificationApplication ===
 
-// Module 6604 (useCanReapplyToRejectedMemberVerificationApplication)
+// Module 6607 (useCanReapplyToRejectedMemberVerificationApplication)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InviteStore from "InviteStore" /* 5806 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
+import InviteStore from "InviteStore" /* 5809 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5223 */;
 
 const require = globalThis.__r;
 

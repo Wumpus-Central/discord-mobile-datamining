@@ -1,13 +1,13 @@
-// === Module 13767: useFavoritesGuildChannelFilter ===
+// === Module 13777: useFavoritesGuildChannelFilter ===
 
-// Module 13767 (useFavoritesGuildChannelFilter)
+// Module 13777 (useFavoritesGuildChannelFilter)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import FavoritesUtils from "FavoritesUtils" /* 5060 */;
-import sortByMatchScore from "sortByMatchScore" /* 8955 */;
+import FavoritesUtils from "FavoritesUtils" /* 5063 */;
+import sortByMatchScore from "sortByMatchScore" /* 8963 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import FavoriteStore from "FavoriteStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import FavoriteStore from "FavoriteStore" /* 5041 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;

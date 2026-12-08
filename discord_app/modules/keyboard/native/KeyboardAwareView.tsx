@@ -1,7 +1,7 @@
-// === Module 6646: KeyboardAwareView ===
+// === Module 6649: KeyboardAwareView ===
 
-// Module 6646 (KeyboardAwareView)
-import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6648 */;
+// Module 6649 (KeyboardAwareView)
+import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6651 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
@@ -29,14 +29,14 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
   _require = num;
   let systemKeyboardHeight = require("useSystemKeyboardHeight").getSystemKeyboardHeight();
   if (0 === systemKeyboardHeight) {
-    let keyboardType = tmp(5775).getKeyboardType();
+    let keyboardType = tmp(5778).getKeyboardType();
     let num2 = 0;
     if (keyboardType !== tmp(1631).KeyboardTypes.SYSTEM) {
-      num2 = tmp(6647).getCustomKeyboardHeight();
-      const tmpResult3 = tmp(6647);
+      num2 = tmp(6650).getCustomKeyboardHeight();
+      const tmpResult3 = tmp(6650);
     }
     systemKeyboardHeight = num2;
-    const tmpResult = tmp(5775);
+    const tmpResult = tmp(5778);
   }
   const ref = noop.useRef(Math.max(0, systemKeyboardHeight + num));
   importDefault = ref;
@@ -46,14 +46,14 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
   const effect = noop.useEffect(() => subscribeToKeyboardUIStore(function keyboardHeightUpdater() {
     let systemKeyboardHeight = c0(2026).getSystemKeyboardHeight();
     if (0 === systemKeyboardHeight) {
-      const keyboardType = c0(5775).getKeyboardType();
+      const keyboardType = c0(5778).getKeyboardType();
       let num = 0;
       if (keyboardType !== c0(1631).KeyboardTypes.SYSTEM) {
-        num = c0(6647).getCustomKeyboardHeight();
-        const tmp2Result2 = c0(6647);
+        num = c0(6650).getCustomKeyboardHeight();
+        const tmp2Result2 = c0(6650);
       }
       systemKeyboardHeight = num;
-      const tmp2Result = c0(5775);
+      const tmp2Result = c0(5778);
     }
     const bound = Math.max(0, systemKeyboardHeight + closure_1_0);
     if (ref.current !== bound) {

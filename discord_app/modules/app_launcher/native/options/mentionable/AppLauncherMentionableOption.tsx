@@ -1,20 +1,20 @@
-// === Module 13069: AppLauncherMentionableOption ===
+// === Module 13079: AppLauncherMentionableOption ===
 
-// Module 13069 (AppLauncherMentionableOption)
+// Module 13079 (AppLauncherMentionableOption)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import UserCircleIcon from "UserCircleIcon" /* 10610 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13070 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13071 */;
-import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13072 */;
-import UsernameTextDefault from "UsernameText" /* 13073 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import UserCircleIcon from "UserCircleIcon" /* 10620 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13080 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13081 */;
+import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13082 */;
+import UsernameTextDefault from "UsernameText" /* 13083 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import GuildRoleStore from "GuildRoleStore" /* 5095 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -45,7 +45,7 @@ function MentionableIcon(mentionable) {
 }
 const StatusTypes = fn(1082).StatusTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { iconWrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -124,7 +124,7 @@ export default function AppLauncherMentionableOption(option) {
       tmp();
     }
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(13071, dependencyMap.paths), AppLauncherMentionableListActionSheet.APP_LAUNCHER_MENTIONABLE_LIST_ACTION_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(13081, dependencyMap.paths), AppLauncherMentionableListActionSheet.APP_LAUNCHER_MENTIONABLE_LIST_ACTION_SHEET_KEY, {
       option,
       channel,
       onMentionablePress(mentionable) {

@@ -1,8 +1,8 @@
-// === Module 13610: ContactSyncActionCreators ===
+// === Module 13620: ContactSyncActionCreators ===
 
-// Module 13610 (ContactSyncActionCreators)
+// Module 13620 (ContactSyncActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7422 */;
 
 const require = globalThis.__r;
 
@@ -41,7 +41,7 @@ let closure_8 = async function _updateDiscoverability(arg0) {
           closure_131_0 = phone;
           const email = closure_0.email;
           closure_131_1 = email;
-          const FriendDiscoverySettings2 = React(5011).FriendDiscoverySettings;
+          const FriendDiscoverySettings2 = React(5013).FriendDiscoverySettings;
           const setting = FriendDiscoverySettings2.getSetting();
           closure_131_2 = setting;
           localAccount = localAccount.getLocalAccount(constants2.CONTACTS);
@@ -60,7 +60,7 @@ let closure_8 = async function _updateDiscoverability(arg0) {
             setFlagResult1 = React(1407).setFlag(setFlagResult, constants.FIND_BY_EMAIL, email);
             const obj6 = React(1407);
           }
-          const FriendDiscoverySettings = React(5011).FriendDiscoverySettings;
+          const FriendDiscoverySettings = React(5013).FriendDiscoverySettings;
           c5 = 1;
           c6 = 1;
           const obj8 = { value: FriendDiscoverySettings.updateSetting(setFlagResult1), done: false };
@@ -264,7 +264,7 @@ let closure_0 = asyncGeneratorStep(async (arg0, arg1) => {
             constants = 3;
             throw value;
           } else if (arg0 !== 2) {
-            length = num7;
+            let length = num7;
             if (null != closure_130_1) {
               length = closure_130_1.split(" ").length;
             }

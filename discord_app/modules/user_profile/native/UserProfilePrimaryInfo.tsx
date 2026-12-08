@@ -1,28 +1,28 @@
-// === Module 14719: UserProfilePrimaryInfo ===
+// === Module 14728: UserProfilePrimaryInfo ===
 
-// Module 14719 (UserProfilePrimaryInfo)
+// Module 14728 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
-import UserUtilsDefault from "UserUtils" /* 5242 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import Pressables from "Pressables" /* 6809 */;
-import openUserSettings from "openUserSettings" /* 8204 */;
-import GuildTagUtils from "GuildTagUtils" /* 8645 */;
-import BadgeId from "BadgeId" /* 8715 */;
-import ClipView from "ClipView" /* 8766 */;
-import useBadges from "useBadges" /* 8814 */;
-import BotTagDefault from "BotTag" /* 9225 */;
-import GuildTagDefault from "GuildTag" /* 9306 */;
-import captureAdUserAction from "captureAdUserAction" /* 9665 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9766 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10394 */;
-import BadgeUtils from "BadgeUtils" /* 13935 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13950 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 13951 */;
+import UserUtilsDefault from "UserUtils" /* 5245 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import Pressables from "Pressables" /* 6812 */;
+import openUserSettings from "openUserSettings" /* 8211 */;
+import GuildTagUtils from "GuildTagUtils" /* 8653 */;
+import BadgeId from "BadgeId" /* 8723 */;
+import ClipView from "ClipView" /* 8774 */;
+import useBadges from "useBadges" /* 8822 */;
+import BotTagDefault from "BotTag" /* 9233 */;
+import GuildTagDefault from "GuildTag" /* 9314 */;
+import captureAdUserAction from "captureAdUserAction" /* 9672 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9773 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10404 */;
+import BadgeUtils from "BadgeUtils" /* 13943 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13958 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 13959 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8838 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -395,7 +395,7 @@ function UnreadDotCutoutLayer(showDot) {
   const items1 = [tmp.cutoutLayerFill, showDot.style];
   obj2.style = items1;
   obj.children = closure_14(closure_6, obj2);
-  return closure_14(first(8766), obj);
+  return closure_14(first(8774), obj);
 }
 class ProfileBadgeRows {
   constructor(arg0) {
@@ -771,17 +771,17 @@ function GuildTag(primaryGuildOverride) {
 }
 get_ActivityIndicator = fn(17);
 ({ Image: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
-const getBadgeName = fn(8714).getBadgeName;
-const Constants = fn(7661);
+const getBadgeName = fn(8722).getBadgeName;
+const Constants = fn(7665);
 ({ DIVIDER_DOT: closure_10, UserProfileThemeTypes } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const GuildTagBadgeSize = fn(8375).GuildTagBadgeSize;
-const DEFAULT_PREMIUM_BADGE_ID = fn(8832).DEFAULT_PREMIUM_BADGE_ID;
+const GuildTagBadgeSize = fn(8382).GuildTagBadgeSize;
+const DEFAULT_PREMIUM_BADGE_ID = fn(8840).DEFAULT_PREMIUM_BADGE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
 const PX_6 = nativeDefault.space.PX_6;
 let closure_18 = PX_6 + 4;
-let createStyles = fn(5186);
+let createStyles = fn(5189);
 let obj2 = { container: { flexDirection: "column" }, displayName: { flexDirection: "row", alignItems: "center", columnGap: 4 }, displayNameText: { flexShrink: 1, minWidth: 0 }, details: { flexDirection: "row", flexWrap: "wrap", gap: 8 }, detailsText: { flexDirection: "row", flexWrap: "wrap", alignContent: "center", paddingVertical: 2 }, botTag: { marginLeft: 4 }, guildTag: { alignSelf: "center", justifyContent: "center", borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, columnGap: 4 }, transparentBackground: { backgroundColor: "transparent" }, badge: { resizeMode: "contain" }, badges: { alignSelf: "center", flexDirection: "column", justifyContent: "flex-start", rowGap: 8 }, badgeRow: null, limitedBadgeRow: null, unreadDot: null, cutoutEntry: null, cutoutLayer: null, cutoutLayerFill: null, addBadgesChip: null };
 let obj3 = { alignSelf: "center", justifyContent: "center", borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, columnGap: 4 };
 obj2.badgeRow = { borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, paddingVertical: 2, justifyContent: "flex-start", flexDirection: "row", marginRight: "auto", columnGap: 4 };
@@ -800,7 +800,7 @@ obj2.addBadgesChip = { flexDirection: "row", alignItems: "center", alignSelf: "c
 let closure_19 = createStyles.createStyles(obj2);
 let closure_20 = { headingVariant: "heading-xl/semibold", textVariant: "body-md/normal", badgeSize: 20, badgeRowHorizontalPadding: 7, guildTagBadgeSize: GuildTagBadgeSize.SIZE_16, guildTagTextVariant: "body-sm/medium", guildTagHorizontalPadding: 8 };
 const nativeID2 = { [UserProfileThemeTypes.PREVIEW]: { headingVariant: "heading-lg/semibold", textVariant: "body-sm/normal", badgeSize: 16, badgeRowHorizontalPadding: 6, guildTagBadgeSize: GuildTagBadgeSize.SIZE_12, guildTagTextVariant: "body-xs/medium", guildTagHorizontalPadding: 6 } };
-createStyles = fn(5186);
+createStyles = fn(5189);
 const experimental_accessibilityOrder = createStyles.createStyles((arg0) => {
   let sum = arg0;
   if (obj.isIOS()) {
