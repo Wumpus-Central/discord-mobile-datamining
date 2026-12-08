@@ -1394,6 +1394,109 @@ let obj16 = {
   },
 };
 let obj18 = { embeddedAppSDK: true, request: "t", response: ActivityInstanceParticipants };
+let obj20 = {
+  request: "t",
+  response(boolean) {
+    return VoiceCapabilities(boolean);
+  },
+};
+let obj22 = {
+  request: "t",
+  response(string) {
+    const obj = { session_id: string.string().required(), channel_id: null, capabilities: null, participants: null };
+    const stringResult = string.string();
+    obj.channel_id = string.string().required();
+    const stringResult1 = string.string();
+    obj.capabilities = VoiceCapabilities(string).required();
+    const obj4 = VoiceCapabilities(string);
+    const obj2 = {
+      user_id: null,
+      username: null,
+      global_name: null,
+      avatar: null,
+      mute: null,
+      deaf: null,
+      self_mute: null,
+      self_deaf: null,
+    };
+    const arrayResult = string.array();
+    obj2.user_id = string.string().required();
+    const stringResult2 = string.string();
+    obj2.username = string.string().required();
+    const stringResult3 = string.string();
+    const stringResult4 = string.string();
+    obj2.global_name = string.string().allow(null).required();
+    const allowResult = string.string().allow(null);
+    const stringResult5 = string.string();
+    obj2.avatar = string.string().allow(null).required();
+    const allowResult1 = string.string().allow(null);
+    obj2.mute = string.boolean().required();
+    const booleanResult = string.boolean();
+    obj2.deaf = string.boolean().required();
+    const booleanResult1 = string.boolean();
+    obj2.self_mute = string.boolean().required();
+    const booleanResult2 = string.boolean();
+    obj2.self_deaf = string.boolean().required();
+    const booleanResult3 = string.boolean();
+    const objectResult = string.object(obj2);
+    obj.participants = arrayResult.items(string.object(obj2).required()).required();
+    return obj;
+  },
+};
+let obj25 = {
+  request: "t",
+  response(boolean) {
+    const obj = { available: boolean.boolean().required(), transport: null, requires_existing_watch: null };
+    const booleanResult = boolean.boolean();
+    const stringResult = boolean.string();
+    obj.transport = boolean.string().valid("iframe").required();
+    const validResult = boolean.string().valid("iframe");
+    obj.requires_existing_watch = boolean.boolean().required();
+    return obj;
+  },
+};
+let obj26 = {
+  request: "t",
+  response(boolean) {
+    const obj = { available: boolean.boolean().required(), transport: null };
+    const booleanResult = boolean.boolean();
+    const stringResult = boolean.string();
+    obj.transport = boolean.string().valid("iframe").required();
+    return obj;
+  },
+};
+const obj36 = {
+  request: "t",
+  response(boolean) {
+    const obj = { hidden: boolean.boolean().required() };
+    return obj;
+  },
+};
+const obj39 = {
+  request: "t",
+  response(array) {
+    const obj = { permissions: null };
+    const arrayResult = array.array();
+    const obj2 = { permission: null, state: null };
+    const requiredResult = array.array().required();
+    const stringResult = array.string();
+    obj2.permission = array.string().valid("screen_capture", "connect_user_to_voice").required();
+    const validResult = array.string().valid("screen_capture", "connect_user_to_voice");
+    const stringResult1 = array.string();
+    obj2.state = array.string().valid("granted", "denied", "prompt", "unsupported").required();
+    obj.permissions = requiredResult.items(array.object(obj2));
+    return obj;
+  },
+};
+const obj43 = {
+  request: "t",
+  response(string) {
+    const obj = { status: null };
+    const stringResult = string.string();
+    obj.status = string.string().valid("ok", "unsupported", "permission_required", "permission_denied").required();
+    return obj;
+  },
+};
 const obj45 = {
   embeddedAppSDK: true,
   request: "t",
@@ -1465,6 +1568,20 @@ const obj53 = {
     return obj;
   },
 };
+const obj56 = {
+  request: "t",
+  response(number) {
+    const obj = { layout_mode: joiEnum(number, "ActivityLayoutMode").required() };
+    return obj;
+  },
+};
+const obj57 = {
+  request: "t",
+  response(boolean) {
+    const obj = { opened: boolean.boolean().required() };
+    return obj;
+  },
+};
 const obj60 = {
   embeddedAppSDK: true,
   request: "t",
@@ -1521,6 +1638,30 @@ const obj68 = {
     const obj = { entitlements: null };
     const arrayResult = array.array();
     obj.entitlements = array.array().items(RPCEntitlement(array)).required();
+    return obj;
+  },
+};
+const obj72 = {
+  request: "t",
+  response(arg0) {
+    return Channel(arg0).allow(null);
+  },
+};
+const obj77 = {
+  request: "t",
+  response(array) {
+    const obj = { guilds: null };
+    const obj2 = { id: null, name: null, icon_url: null };
+    const arrayResult = array.array();
+    const stringResult = array.string();
+    obj2.id = array.string().required().meta({ className: "GuildId" });
+    const requiredResult = array.string().required();
+    obj2.name = array.string().required();
+    const stringResult1 = array.string();
+    const stringResult2 = array.string();
+    obj2.icon_url = array.string().allow(null).required();
+    const allowResult = array.string().allow(null);
+    obj.guilds = arrayResult.items(array.object(obj2)).required();
     return obj;
   },
 };
@@ -1689,12 +1830,7 @@ export const RPCCommandSchemas = {
       return obj;
     },
   },
-  [discord_common_helpers.RPCCommand.GET_VOICE_CAPABILITIES]: {
-    request: "t",
-    response(boolean) {
-      return VoiceCapabilities(boolean);
-    },
-  },
+  [discord_common_helpers.RPCCommand.GET_VOICE_CAPABILITIES]: obj20,
   [discord_common_helpers.RPCCommand.GET_VOICE_SESSION_PARTICIPANTS]: {
     request(string) {
       const obj = { session_id: string.string().required() };
@@ -1736,49 +1872,7 @@ export const RPCCommandSchemas = {
       return obj;
     },
   },
-  [discord_common_helpers.RPCCommand.START_VOICE_SESSION]: {
-    request: "t",
-    response(string) {
-      const obj = { session_id: string.string().required(), channel_id: null, capabilities: null, participants: null };
-      const stringResult = string.string();
-      obj.channel_id = string.string().required();
-      const stringResult1 = string.string();
-      obj.capabilities = VoiceCapabilities(string).required();
-      const obj4 = VoiceCapabilities(string);
-      const obj2 = {
-        user_id: null,
-        username: null,
-        global_name: null,
-        avatar: null,
-        mute: null,
-        deaf: null,
-        self_mute: null,
-        self_deaf: null,
-      };
-      const arrayResult = string.array();
-      obj2.user_id = string.string().required();
-      const stringResult2 = string.string();
-      obj2.username = string.string().required();
-      const stringResult3 = string.string();
-      const stringResult4 = string.string();
-      obj2.global_name = string.string().allow(null).required();
-      const allowResult = string.string().allow(null);
-      const stringResult5 = string.string();
-      obj2.avatar = string.string().allow(null).required();
-      const allowResult1 = string.string().allow(null);
-      obj2.mute = string.boolean().required();
-      const booleanResult = string.boolean();
-      obj2.deaf = string.boolean().required();
-      const booleanResult1 = string.boolean();
-      obj2.self_mute = string.boolean().required();
-      const booleanResult2 = string.boolean();
-      obj2.self_deaf = string.boolean().required();
-      const booleanResult3 = string.boolean();
-      const objectResult = string.object(obj2);
-      obj.participants = arrayResult.items(string.object(obj2).required()).required();
-      return obj;
-    },
-  },
+  [discord_common_helpers.RPCCommand.START_VOICE_SESSION]: obj22,
   [discord_common_helpers.RPCCommand.UPDATE_VOICE_SPATIAL]: {
     request(string) {
       const obj = { session_id: string.string().required(), listener: null, sources: null };
@@ -2052,34 +2146,14 @@ export const RPCCommandSchemas = {
   [discord_common_helpers.RPCCommand.ENABLE_VOICE_SPATIAL]: obj11,
   [discord_common_helpers.RPCCommand.DISABLE_VOICE_SPATIAL]: obj11,
   [discord_common_helpers.RPCCommand.STOP_VOICE_SESSION]: obj11,
-  [discord_common_helpers.RPCCommand.GET_APPLICATION_STREAMING_VIEW_CAPABILITIES]: {
-    request: "t",
-    response(boolean) {
-      const obj = { available: boolean.boolean().required(), transport: null, requires_existing_watch: null };
-      const booleanResult = boolean.boolean();
-      const stringResult = boolean.string();
-      obj.transport = boolean.string().valid("iframe").required();
-      const validResult = boolean.string().valid("iframe");
-      obj.requires_existing_watch = boolean.boolean().required();
-      return obj;
-    },
-  },
+  [discord_common_helpers.RPCCommand.GET_APPLICATION_STREAMING_VIEW_CAPABILITIES]: obj25,
   [discord_common_helpers.RPCCommand.START_APPLICATION_STREAMING_VIEW]: obj13,
   [discord_common_helpers.RPCCommand.SUSPEND_APPLICATION_STREAMING_VIEW]: obj11,
   [discord_common_helpers.RPCCommand.RESUME_APPLICATION_STREAMING_VIEW]: obj11,
   [discord_common_helpers.RPCCommand.SET_APPLICATION_STREAMING_VIEW_FIT]: obj12,
   [discord_common_helpers.RPCCommand.WATCH_APPLICATION_STREAMING_VIEW_ON_DISCORD]: obj11,
   [discord_common_helpers.RPCCommand.STOP_APPLICATION_STREAMING_VIEW]: obj11,
-  [discord_common_helpers.RPCCommand.GET_CAMERA_VIEW_CAPABILITIES]: {
-    request: "t",
-    response(boolean) {
-      const obj = { available: boolean.boolean().required(), transport: null };
-      const booleanResult = boolean.boolean();
-      const stringResult = boolean.string();
-      obj.transport = boolean.string().valid("iframe").required();
-      return obj;
-    },
-  },
+  [discord_common_helpers.RPCCommand.GET_CAMERA_VIEW_CAPABILITIES]: obj26,
   [discord_common_helpers.RPCCommand.START_CAMERA_VIEW]: obj13,
   [discord_common_helpers.RPCCommand.SUSPEND_CAMERA_VIEW]: obj11,
   [discord_common_helpers.RPCCommand.RESUME_CAMERA_VIEW]: obj11,
@@ -2359,13 +2433,7 @@ export const RPCCommandSchemas = {
       return obj;
     },
   },
-  [discord_common_helpers.RPCCommand.HIDE_TOOLTIP]: {
-    request: "t",
-    response(boolean) {
-      const obj = { hidden: boolean.boolean().required() };
-      return obj;
-    },
-  },
+  [discord_common_helpers.RPCCommand.HIDE_TOOLTIP]: obj36,
   [discord_common_helpers.RPCCommand.SHOW_TOAST]: {
     request(string) {
       const obj = { message: null, type: null };
@@ -2402,22 +2470,7 @@ export const RPCCommandSchemas = {
       return { confirmed: boolean.boolean(), acknowledged: boolean.boolean() };
     },
   },
-  [discord_common_helpers.RPCCommand.GET_DEVICE_PERMISSIONS]: {
-    request: "t",
-    response(array) {
-      const obj = { permissions: null };
-      const arrayResult = array.array();
-      const obj2 = { permission: null, state: null };
-      const requiredResult = array.array().required();
-      const stringResult = array.string();
-      obj2.permission = array.string().valid("screen_capture", "connect_user_to_voice").required();
-      const validResult = array.string().valid("screen_capture", "connect_user_to_voice");
-      const stringResult1 = array.string();
-      obj2.state = array.string().valid("granted", "denied", "prompt", "unsupported").required();
-      obj.permissions = requiredResult.items(array.object(obj2));
-      return obj;
-    },
-  },
+  [discord_common_helpers.RPCCommand.GET_DEVICE_PERMISSIONS]: obj39,
   [discord_common_helpers.RPCCommand.REQUEST_DEVICE_PERMISSIONS]: {
     request(array) {
       const obj = { permissions: null };
@@ -2633,15 +2686,7 @@ export const RPCCommandSchemas = {
       return obj;
     },
   },
-  [discord_common_helpers.RPCCommand.REQUEST_LOCAL_CLIPS_ACCESS]: {
-    request: "t",
-    response(string) {
-      const obj = { status: null };
-      const stringResult = string.string();
-      obj.status = string.string().valid("ok", "unsupported", "permission_required", "permission_denied").required();
-      return obj;
-    },
-  },
+  [discord_common_helpers.RPCCommand.REQUEST_LOCAL_CLIPS_ACCESS]: obj43,
   [discord_common_helpers.RPCCommand.READ_LOCAL_CLIP_VIDEO]: {
     request(string) {
       const obj = { clip_id: null, offset: null, length: null };
@@ -2757,20 +2802,8 @@ export const RPCCommandSchemas = {
       return obj;
     },
   },
-  [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: {
-    request: "t",
-    response(number) {
-      const obj = { layout_mode: joiEnum(number, "ActivityLayoutMode").required() };
-      return obj;
-    },
-  },
-  [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: {
-    request: "t",
-    response(boolean) {
-      const obj = { opened: boolean.boolean().required() };
-      return obj;
-    },
-  },
+  [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: obj56,
+  [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: obj57,
   [discord_common_helpers.RPCCommand.SET_AUDIO_SESSION_TYPE]: {
     request(string) {
       const obj = { type: null };
@@ -2903,12 +2936,7 @@ export const RPCCommandSchemas = {
       return obj;
     },
   },
-  [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: {
-    request: "t",
-    response(arg0) {
-      return Channel(arg0).allow(null);
-    },
-  },
+  [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: obj72,
   [discord_common_helpers.RPCCommand.SELECT_VOICE_CHANNEL]: {
     request(string) {
       const obj = { channel_id: null, expected_channel_id: null, timeout: null, force: null, navigate: null };
@@ -3060,24 +3088,7 @@ export const RPCCommandSchemas = {
       return obj;
     },
   },
-  [discord_common_helpers.RPCCommand.GET_GUILDS]: {
-    request: "t",
-    response(array) {
-      const obj = { guilds: null };
-      const obj2 = { id: null, name: null, icon_url: null };
-      const arrayResult = array.array();
-      const stringResult = array.string();
-      obj2.id = array.string().required().meta({ className: "GuildId" });
-      const requiredResult = array.string().required();
-      obj2.name = array.string().required();
-      const stringResult1 = array.string();
-      const stringResult2 = array.string();
-      obj2.icon_url = array.string().allow(null).required();
-      const allowResult = array.string().allow(null);
-      obj.guilds = arrayResult.items(array.object(obj2)).required();
-      return obj;
-    },
-  },
+  [discord_common_helpers.RPCCommand.GET_GUILDS]: obj77,
   [discord_common_helpers.RPCCommand.GET_ROLES]: {
     embeddedAppSDK: true,
     request(string) {

@@ -318,8 +318,8 @@ let closure_9 = async function _saveChannel(arg0) {
               tmp5 = isThreadResult;
             }
             if (!tmp5) {
-              const result = closure_1(7971).checkGuildTemplateDirty(guildId);
-              const tmpResult = closure_1(7971);
+              const result = closure_1(7975).checkGuildTemplateDirty(guildId);
+              const tmpResult = closure_1(7975);
             }
             return arg0;
           },

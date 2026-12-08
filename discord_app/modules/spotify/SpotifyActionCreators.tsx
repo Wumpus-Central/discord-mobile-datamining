@@ -1,10 +1,10 @@
 // discord_app/modules/spotify/SpotifyActionCreators.tsx
 import DispatcherDefault from "../../Dispatcher.tsx";
 import PlatformUtils from "../../utils/PlatformUtils.tsx";
+import retryAsyncDefault from "../../../discord_common/js/packages/backoff/retryAsync.tsx";
 import GameUtilsDefault from "../../utils/GameUtils.native.tsx";
+import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import SpotifyProtocolStore from "SpotifyProtocolStore.tsx";
-
-const require = globalThis.__r;
 
 require = fn;
 function apiRequest(fn, arg1, arg2, arg3) {
@@ -30,89 +30,13 @@ function apiRequest(fn, arg1, arg2, arg3) {
     if (401 === error.status) {
       if (closure_3 > 0) {
         if (202 === error.status) {
-          obj = closure_2_0(closure_2_2[3]);
+          obj = closure_2_0(closure_2_2[4]);
           let timeoutPromiseResult = obj.timeoutPromise(5000);
         } else {
           timeoutPromiseResult = Promise.resolve();
         }
-        let nextPromise = timeoutPromiseResult.then(() => {
-          closure_0 = closure_1_1;
-          const HTTP = closure_0(obj[4]).HTTP;
-          obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-          const value = HTTP.get(obj);
-          return value.catch((error) => {
-            let body = error.body;
-            let code;
-            if (body != null) {
-              code = body.code;
-            }
-            if (code === closure_2_6.CONNECTION_REVOKED) {
-              let obj3 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN_REVOKE", accountId };
-              closure_2_1(closure_2_2[5]).dispatch(obj3);
-              let obj2 = closure_2_1(closure_2_2[5]);
-            } else if (429 === error.status) {
-              let result = error.headers["retry-after"] * closure_2_1(closure_2_2[6]).Millis.SECOND;
-              let _isNaN = isNaN;
-              let num2 = 5000;
-              if (!isNaN(result)) {
-                num2 = 5000;
-                if (0 !== result) {
-                  num2 = result;
-                }
-              }
-              let obj = closure_2_0(closure_2_2[3]);
-              return closure_2_0(closure_2_2[3]).timeoutPromise(num2).then(() => {
-                let HTTP = closure_2_0(closure_2_2[4]).HTTP;
-                let value = HTTP.get({ url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false });
-                let obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false };
-                return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-              });
-            }
-            return Promise.reject(error);
-          }).then((accessToken) => {
-            closure_2_1(closure_2_2[5]).dispatch({ type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId, accessToken: accessToken.body.access_token });
-            return accessToken;
-          });
-        });
-        timeoutPromiseResult.then(() => {
-          closure_0 = closure_1_1;
-          const HTTP = closure_0(obj[4]).HTTP;
-          obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-          const value = HTTP.get(obj);
-          return value.catch((error) => {
-            let body = error.body;
-            let code;
-            if (body != null) {
-              code = body.code;
-            }
-            if (code === closure_2_6.CONNECTION_REVOKED) {
-              let obj3 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN_REVOKE", accountId };
-              closure_2_1(closure_2_2[5]).dispatch(obj3);
-              let obj2 = closure_2_1(closure_2_2[5]);
-            } else if (429 === error.status) {
-              let result = error.headers["retry-after"] * closure_2_1(closure_2_2[6]).Millis.SECOND;
-              let _isNaN = isNaN;
-              let num2 = 5000;
-              if (!isNaN(result)) {
-                num2 = 5000;
-                if (0 !== result) {
-                  num2 = result;
-                }
-              }
-              let obj = closure_2_0(closure_2_2[3]);
-              return closure_2_0(closure_2_2[3]).timeoutPromise(num2).then(() => {
-                let HTTP = closure_2_0(closure_2_2[4]).HTTP;
-                let value = HTTP.get({ url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false });
-                let obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false };
-                return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-              });
-            }
-            return Promise.reject(error);
-          }).then((accessToken) => {
-            closure_2_1(closure_2_2[5]).dispatch({ type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId, accessToken: accessToken.body.access_token });
-            return accessToken;
-          });
-        }).then((body) => {
+        let nextPromise = timeoutPromiseResult.then(() => closure_2_11(closure_1_1));
+        timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
           closure_0 = closure_1_0;
           closure_1 = closure_1_1;
           closure_3 = closure_1_3 - 1;
@@ -135,25 +59,13 @@ function apiRequest(fn, arg1, arg2, arg3) {
             if (401 === error.status) {
               if (closure_3 > 0) {
                 if (202 === error.status) {
-                  obj = closure_2_0(closure_2_2[3]);
+                  obj = closure_2_0(closure_2_2[4]);
                   let timeoutPromiseResult = obj.timeoutPromise(5000);
                 } else {
                   timeoutPromiseResult = Promise.resolve();
                 }
-                let nextPromise = timeoutPromiseResult.then(() => {
-                  closure_0 = closure_1_1;
-                  const HTTP = closure_0(obj[4]).HTTP;
-                  obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-                  const value = HTTP.get(obj);
-                  return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-                });
-                timeoutPromiseResult.then(() => {
-                  closure_0 = closure_1_1;
-                  const HTTP = closure_0(obj[4]).HTTP;
-                  obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-                  const value = HTTP.get(obj);
-                  return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-                }).then((body) => {
+                let nextPromise = timeoutPromiseResult.then(() => closure_2_11(closure_1_1));
+                timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
                   closure_0 = closure_1_0;
                   closure_1 = closure_1_1;
                   closure_3 = closure_1_3 - 1;
@@ -162,18 +74,12 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F93114 */ function() { ... }).catch(/* F93115 */ function() { ... });
+                  return closure_1_0(obj).then(/* F93225 */ function() { ... }).catch(/* F93226 */ function() { ... });
                 }).then((result) => {
                   closure_0 = result;
-                  return new Promise(/* F139877 */ function() { ... });
+                  return new Promise(/* F139992 */ function() { ... });
                 });
-                let nextPromise1 = timeoutPromiseResult.then(() => {
-                  closure_0 = closure_1_1;
-                  const HTTP = closure_0(obj[4]).HTTP;
-                  obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-                  const value = HTTP.get(obj);
-                  return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-                }).then((body) => {
+                let nextPromise1 = timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
                   closure_0 = closure_1_0;
                   closure_1 = closure_1_1;
                   closure_3 = closure_1_3 - 1;
@@ -182,7 +88,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F93114 */ function() { ... }).catch(/* F93115 */ function() { ... });
+                  return closure_1_0(obj).then(/* F93225 */ function() { ... }).catch(/* F93226 */ function() { ... });
                 });
               }
             }
@@ -195,45 +101,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
             return setImmediate(() => closure_0(closure_0));
           });
         });
-        let nextPromise1 = timeoutPromiseResult.then(() => {
-          closure_0 = closure_1_1;
-          const HTTP = closure_0(obj[4]).HTTP;
-          obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-          const value = HTTP.get(obj);
-          return value.catch((error) => {
-            let body = error.body;
-            let code;
-            if (body != null) {
-              code = body.code;
-            }
-            if (code === closure_2_6.CONNECTION_REVOKED) {
-              let obj3 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN_REVOKE", accountId };
-              closure_2_1(closure_2_2[5]).dispatch(obj3);
-              let obj2 = closure_2_1(closure_2_2[5]);
-            } else if (429 === error.status) {
-              let result = error.headers["retry-after"] * closure_2_1(closure_2_2[6]).Millis.SECOND;
-              let _isNaN = isNaN;
-              let num2 = 5000;
-              if (!isNaN(result)) {
-                num2 = 5000;
-                if (0 !== result) {
-                  num2 = result;
-                }
-              }
-              let obj = closure_2_0(closure_2_2[3]);
-              return closure_2_0(closure_2_2[3]).timeoutPromise(num2).then(() => {
-                let HTTP = closure_2_0(closure_2_2[4]).HTTP;
-                let value = HTTP.get({ url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false });
-                let obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false };
-                return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-              });
-            }
-            return Promise.reject(error);
-          }).then((accessToken) => {
-            closure_2_1(closure_2_2[5]).dispatch({ type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId, accessToken: accessToken.body.access_token });
-            return accessToken;
-          });
-        }).then((body) => {
+        let nextPromise1 = timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
           closure_0 = closure_1_0;
           closure_1 = closure_1_1;
           closure_3 = closure_1_3 - 1;
@@ -256,25 +124,13 @@ function apiRequest(fn, arg1, arg2, arg3) {
             if (401 === error.status) {
               if (closure_3 > 0) {
                 if (202 === error.status) {
-                  obj = closure_2_0(closure_2_2[3]);
+                  obj = closure_2_0(closure_2_2[4]);
                   let timeoutPromiseResult = obj.timeoutPromise(5000);
                 } else {
                   timeoutPromiseResult = Promise.resolve();
                 }
-                let nextPromise = timeoutPromiseResult.then(() => {
-                  closure_0 = closure_1_1;
-                  const HTTP = closure_0(obj[4]).HTTP;
-                  obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-                  const value = HTTP.get(obj);
-                  return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-                });
-                timeoutPromiseResult.then(() => {
-                  closure_0 = closure_1_1;
-                  const HTTP = closure_0(obj[4]).HTTP;
-                  obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-                  const value = HTTP.get(obj);
-                  return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-                }).then((body) => {
+                let nextPromise = timeoutPromiseResult.then(() => closure_2_11(closure_1_1));
+                timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
                   closure_0 = closure_1_0;
                   closure_1 = closure_1_1;
                   closure_3 = closure_1_3 - 1;
@@ -283,18 +139,12 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F93114 */ function() { ... }).catch(/* F93115 */ function() { ... });
+                  return closure_1_0(obj).then(/* F93225 */ function() { ... }).catch(/* F93226 */ function() { ... });
                 }).then((result) => {
                   closure_0 = result;
-                  return new Promise(/* F139877 */ function() { ... });
+                  return new Promise(/* F139992 */ function() { ... });
                 });
-                let nextPromise1 = timeoutPromiseResult.then(() => {
-                  closure_0 = closure_1_1;
-                  const HTTP = closure_0(obj[4]).HTTP;
-                  obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-                  const value = HTTP.get(obj);
-                  return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-                }).then((body) => {
+                let nextPromise1 = timeoutPromiseResult.then(() => closure_2_11(closure_1_1)).then((body) => {
                   closure_0 = closure_1_0;
                   closure_1 = closure_1_1;
                   closure_3 = closure_1_3 - 1;
@@ -303,7 +153,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
                   obj.headers = { authorization: "Bearer " + body.body.access_token };
                   let obj2 = { authorization: "Bearer " + body.body.access_token };
                   let promise = closure_1_0(obj);
-                  return closure_1_0(obj).then(/* F93114 */ function() { ... }).catch(/* F93115 */ function() { ... });
+                  return closure_1_0(obj).then(/* F93225 */ function() { ... }).catch(/* F93226 */ function() { ... });
                 });
               }
             }
@@ -315,127 +165,158 @@ function apiRequest(fn, arg1, arg2, arg3) {
     return Promise.reject(error);
   });
 }
-const SpotifyConstants = fn(7721);
-({ SPOTIFY_APP_PROTOCOL: closure_4, SpotifyEndpoints: hasOwnProperty } = SpotifyConstants);
-const Constants = fn(1071);
-({ AbortCodes: closure_6, Endpoints: metroImportDefault, PlatformTypes: closure_8 } = Constants);
-const SpotifyAPI = { get: apiRequest.bind(null, fn(1287).HTTP.get), put: apiRequest.bind(null, fn(1287).HTTP.put) };
-const size = fn(2);
-const result = size.fileFinishedImporting("modules/spotify/SpotifyActionCreators.tsx");
-
-export { SpotifyAPI };
-export function getAccessToken(id) {
-  _require = id;
-  const HTTP = require("HTTPUtils").HTTP;
-  value = HTTP.get({ url: closure_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, id), oldFormErrors: true, rejectWithError: false });
-  obj = { url: closure_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, id), oldFormErrors: true, rejectWithError: false };
-  return value.catch((error) => {
-    let body = error.body;
-    let code;
-    if (body != null) {
-      code = body.code;
-    }
-    if (code === closure_2_6.CONNECTION_REVOKED) {
-      let obj3 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN_REVOKE", accountId };
-      closure_2_1(closure_2_2[5]).dispatch(obj3);
-      let obj2 = closure_2_1(closure_2_2[5]);
-    } else if (429 === error.status) {
-      let result = error.headers["retry-after"] * closure_2_1(closure_2_2[6]).Millis.SECOND;
-      let _isNaN = isNaN;
-      let num2 = 5000;
-      if (!isNaN(result)) {
-        num2 = 5000;
-        if (0 !== result) {
-          num2 = result;
-        }
+function getAccessToken() {
+  const self = this;
+  const apply = closure_12.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_12 = async function _getAccessToken() {
+  closure_2 = tmp2;
+  closure_1 = tmp5;
+  closure_129_0 = closure_0;
+  await retryAsyncDefault(asyncGeneratorStep(async () => {
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp6 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
       }
-      let obj = closure_2_0(closure_2_2[3]);
-      return closure_2_0(closure_2_2[3]).timeoutPromise(num2).then(() => {
-        let HTTP = closure_2_0(closure_2_2[4]).HTTP;
-        let value = HTTP.get({ url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false });
-        let obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false };
-        return value.catch((error) => {
-          let body = error.body;
+    } else {
+      try {
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_0 = tmp7;
+            c3 = 1;
+            const HTTP = closure_0(tmp22[5]).HTTP;
+            const obj5 = { url: closure_1_8.CONNECTION_ACCESS_TOKEN(constants2.SPOTIFY, closure_2_0), oldFormErrors: true, rejectWithError: false };
+            c4 = 2;
+            c5 = 1;
+            const obj6 = { value: HTTP.get(obj5), done: false };
+            return obj6;
+          }
+        } else if (1 === tmp7) {
+          c3 = 0;
+          closure_128_0 = tmp22;
+          const body = closure_128_0.body;
           let code;
           if (body != null) {
             code = body.code;
           }
-          if (code === closure_2_6.CONNECTION_REVOKED) {
-            let obj3 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN_REVOKE", accountId };
-            closure_2_1(closure_2_2[5]).dispatch(obj3);
-            let obj2 = closure_2_1(closure_2_2[5]);
-          } else if (429 === error.status) {
-            let result = error.headers["retry-after"] * closure_2_1(closure_2_2[6]).Millis.SECOND;
-            let _isNaN = isNaN;
-            let num2 = 5000;
-            if (!isNaN(result)) {
-              num2 = 5000;
-              if (0 !== result) {
-                num2 = result;
-              }
-            }
-            let obj = closure_2_0(closure_2_2[3]);
-            return closure_2_0(closure_2_2[3]).timeoutPromise(num2).then(() => {
-              let HTTP = closure_2_0(closure_2_2[4]).HTTP;
-              let value = HTTP.get({ url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false });
-              let obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(closure_2_8.SPOTIFY, accountId), oldFormErrors: true, rejectWithError: false };
-              return value.catch(/* F93116 */ function() { ... }).then(/* F93117 */ function() { ... });
-            });
+          if (code === constants.CONNECTION_REVOKED) {
+            const obj7 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN_REVOKE", accountId: closure_129_0 };
+            tmp3(tmp22[8]).dispatch(obj7);
+            const obj3 = tmp3(tmp22[8]);
           }
-          return Promise.reject(error);
-        }).then((accessToken) => {
-          closure_2_1(closure_2_2[5]).dispatch({ type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId, accessToken: accessToken.body.access_token });
-          return accessToken;
-        });
-      });
+          throw closure_128_0;
+        } else if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c3 = 0;
+          c5 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
+        } else {
+          c3 = 0;
+          c5 = 3;
+          obj = { value, done: true };
+          return obj;
+        }
+      } catch (tmp22) {
+        if (tmp4 === c3) {
+          c5 = tmp2;
+          throw tmp22;
+        } else {
+          c4 = tmp;
+        }
+      }
     }
-    return Promise.reject(error);
-  }).then((accessToken) => {
-    closure_2_1(closure_2_2[5]).dispatch({ type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId, accessToken: accessToken.body.access_token });
-    return accessToken;
+  }), {
+    maxAttempts: Infinity,
+    isRetryable(body) {
+      body = body.body;
+      let code;
+      if (body != null) {
+        code = body.code;
+      }
+      let tmp2 = code !== constants.CONNECTION_REVOKED;
+      if (tmp2) {
+        tmp2 = 429 === body.status;
+      }
+      return tmp2;
+    },
+    delayMs() {
+      return 0;
+    },
+    retryAfterMs(headers) {
+      const result = Number(headers.headers["retry-after"]) * closure_1_1(closure_1_2[6]).Millis.SECOND;
+      let num = 5000;
+      if (!isNaN(result)) {
+        num = 5000;
+        if (0 !== result) {
+          num = result;
+        }
+      }
+      return num;
+    }
   });
-}
+  closure_129_1 = value;
+  const access_token = closure_129_1.body.access_token;
+  closure_130_1(closure_130_2[8]).dispatch({ type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId: closure_129_0, accessToken: access_token });
+  return closure_129_1;
+};
+const SpotifyConstants = fn(7725);
+({ SPOTIFY_APP_PROTOCOL: hasOwnProperty, SpotifyEndpoints: closure_6 } = SpotifyConstants);
+const Constants = fn(1071);
+({ AbortCodes: metroImportDefault, Endpoints: closure_8, PlatformTypes: closure_9 } = Constants);
+const SpotifyAPI = { get: apiRequest.bind(null, fn(1287).HTTP.get), put: apiRequest.bind(null, fn(1287).HTTP.put) };
+const size = fn(2);
+let result = size.fileFinishedImporting("modules/spotify/SpotifyActionCreators.tsx");
+
+export { SpotifyAPI };
+export { getAccessToken };
 export function subscribePlayerStateNotifications(accountId, accessToken, connectionId) {
   closure_0 = accountId;
-  closure_1 = accessToken;
-  closure_2 = connectionId;
-  const request = { url: closure_5.NOTIFICATIONS_PLAYER, query: { connection_id: connectionId } };
-  return obj.put(accountId, accessToken, request).catch((error) => {
-    if (closure_3 <= 0) {
-      let rejectResult = Promise.reject(error);
-    } else {
-      let obj = closure_2_0(closure_2_2[3]);
-      rejectResult = closure_2_0(closure_2_2[3]).timeoutPromise(5000).then(() => {
-        closure_0 = closure_1_0;
-        closure_1 = closure_1_1;
-        closure_2 = connection_id;
-        closure_3 = closure_1_3 - 1;
-        let request = { url: closure_2_5.NOTIFICATIONS_PLAYER, query: { connection_id } };
-        return closure_2_9.put(closure_1_0, closure_1_1, request).catch((error) => {
-          if (closure_3 <= 0) {
-            let rejectResult = Promise.reject(error);
-          } else {
-            let obj = closure_2_0(closure_2_2[3]);
-            rejectResult = closure_2_0(closure_2_2[3]).timeoutPromise(5000).then(() => {
-              closure_0 = closure_1_0;
-              closure_1 = closure_1_1;
-              closure_2 = connection_id;
-              closure_3 = closure_1_3 - 1;
-              let request = { url: closure_2_5.NOTIFICATIONS_PLAYER, query: { connection_id } };
-              return closure_2_9.put(closure_1_0, closure_1_1, request).catch(/* F93118 */ function() { ... });
-            });
-            let timeoutPromiseResult = closure_2_0(closure_2_2[3]).timeoutPromise(5000);
-          }
-          return rejectResult;
-        });
-      });
-      let timeoutPromiseResult = closure_2_0(closure_2_2[3]).timeoutPromise(5000);
+  importDefault = accessToken;
+  dependencyMap = connectionId;
+  let num = arg3;
+  if (arg3 === undefined) {
+    num = 2;
+  }
+  obj = {
+    maxAttempts: Math.max(num, 0) + 1,
+    delayMs() {
+      return 5000;
     }
-    return rejectResult;
-  });
+  };
+  return retryAsyncDefault(() => {
+    const request = { url: timestampProducer.NOTIFICATIONS_PLAYER, query: null };
+    const query = { connection_id };
+    request.query = query;
+    return query.put(closure_0, closure_1, request);
+  }, obj);
 }
 export function getProfile(accountId, accessToken) {
-  obj = { url: closure_5.PROFILE };
+  obj = { url: closure_6.PROFILE };
   value = obj.get(accountId, accessToken, obj);
   return value.then((body) => {
     DispatcherDefault.dispatch({ type: "SPOTIFY_PROFILE_UPDATE", accountId, isPremium: "premium" === body.body.product });
@@ -443,7 +324,7 @@ export function getProfile(accountId, accessToken) {
   });
 }
 export function getDevices(accountId, accessToken) {
-  obj = { url: closure_5.PLAYER_DEVICES };
+  obj = { url: closure_6.PLAYER_DEVICES };
   value = obj.get(accountId, accessToken, obj);
   return value.then((body) => {
     if (body.body) {
@@ -462,11 +343,11 @@ export function play(accountId, accessToken, sync_id, TRACK, arg4) {
     obj = {};
   }
   c5 = undefined;
-  const PLAYER_OPENResult = c5.PLAYER_OPEN(TRACK, sync_id, false);
+  const PLAYER_OPENResult = closure_6.PLAYER_OPEN(TRACK, sync_id, false);
   const deviceId = obj.deviceId;
   const position = obj.position;
   ({ contextUri, repeat: c5 } = obj);
-  let request = { url: c5.PLAYER_PLAY, query: { device_id: deviceId }, body: null };
+  let request = { url: closure_6.PLAYER_PLAY, query: { device_id: deviceId }, body: null };
   let tmp3;
   if (null != contextUri) {
     tmp3 = contextUri;
@@ -494,7 +375,7 @@ export function play(accountId, accessToken, sync_id, TRACK, arg4) {
   return obj.put(accountId, accessToken, request).then((result) => {
     let putResult = result;
     if (null != c5) {
-      const request = { url: hasOwnProperty.PLAYER_REPEAT, query: null };
+      const request = { url: timestampProducer.PLAYER_REPEAT, query: null };
       const query = { device_id: deviceId, state: null };
       let str = "off";
       if (tmp2) {
@@ -517,7 +398,7 @@ export function play(accountId, accessToken, sync_id, TRACK, arg4) {
   });
 }
 export function pause(accountId, accessToken) {
-  obj = { url: hasOwnProperty.PLAYER_PAUSE };
+  obj = { url: timestampProducer.PLAYER_PAUSE };
   return obj.put(accountId, accessToken, obj).then((result) => {
     DispatcherDefault.dispatch({ type: "SPOTIFY_PLAYER_PAUSE" });
     return result;
@@ -526,10 +407,10 @@ export function pause(accountId, accessToken) {
 export function fetchIsSpotifyProtocolRegistered() {
   if (!SpotifyProtocolStore.isProtocolRegistered()) {
     if (obj.isDesktop()) {
-      GameUtilsDefault.isProtocolRegistered(React4).then((isRegistered) => {
+      GameUtilsDefault.isProtocolRegistered(hasOwnProperty).then((isRegistered) => {
         DispatcherDefault.dispatch({ type: "SPOTIFY_SET_PROTOCOL_REGISTERED", isRegistered });
       });
-      const isProtocolRegisteredResult = GameUtilsDefault.isProtocolRegistered(React4);
+      const isProtocolRegisteredResult = GameUtilsDefault.isProtocolRegistered(hasOwnProperty);
     }
     obj = PlatformUtils;
   }

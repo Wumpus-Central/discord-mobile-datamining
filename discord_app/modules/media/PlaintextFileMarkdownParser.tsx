@@ -2,128 +2,145 @@
 import findCodedLinks from "../coded_links/findCodedLinks.tsx";
 import UnicodeSanitizationUtils from "../markup/UnicodeSanitizationUtils.tsx";
 import MarkupLinkRule from "../markup/MarkupLinkRule.tsx";
-import _modDef12037 from "../../../_runtime/metro/12037__.js";
+import _modDef12047 from "../../../_runtime/metro/12047__.js";
 
 require = fn;
-function createLinkNode(arr) {
+function unmaskedLink(arr) {
+  ({ attrs, children, markup } = arr);
+  if ("autolink" === markup) {
+    items = ["<"];
+    items[HermesBuiltin.arraySpread(children, 1)] = ">";
+    const element = { type: "element", tag: "span", attrs: {}, children: items };
+    return element;
+  } else {
+    let str = "";
+    if (null != attrs.title) {
+      str = "";
+      if ("" !== attrs.title) {
+        str = "";
+        if (attrs.title.length <= c3) {
+          const _HermesInternal = HermesInternal;
+          str = ' "' + attrs.title + '"';
+        }
+      }
+    }
+    let str4 = attrs.href;
+    if (str4 == null) {
+      str4 = "";
+    }
+    const _HermesInternal2 = HermesInternal;
+    let str7 = "[";
+    const combined = "](" + str4 + str + ")";
+    if ("image" === markup) {
+      str7 = "![";
+    }
+    const items1 = [str7];
+    items1[HermesBuiltin.arraySpread(children, 1)] = combined;
+    const element1 = { type: "element", tag: "span", attrs: {}, children: items1 };
+    return element1;
+  }
+}
+function createLinkNode(arr, destinationLength) {
   ({ attrs, children } = arr);
   let str = attrs.href;
   if (str == null) {
     str = "";
   }
-  const punycodeLinkResult = MarkupLinkRule.punycodeLink(str);
-  if ("autolink" === arr.markup) {
-    if (null == punycodeLinkResult) {
-      ({ attrs: attrs3, children: children3, markup: markup2 } = arr);
-      if ("autolink" === markup2) {
-        items = ["<"];
-        items[HermesBuiltin.arraySpread(children3, 1)] = ">";
-        children3 = { type: "element", tag: "span", attrs: {}, children: items };
-        let element = children3;
-      } else {
-        let str15 = "";
-        if (null != attrs3.title) {
-          str15 = "";
-          if ("" !== attrs3.title) {
-            const _HermesInternal3 = HermesInternal;
-            str15 = ' "' + attrs3.title + '"';
-          }
-        }
-        let str18 = attrs3.href;
-        if (str18 == null) {
-          str18 = "";
-        }
-        const _HermesInternal4 = HermesInternal;
-        let str21 = "[";
-        const combined = "](" + str18 + str15 + ")";
-        if ("image" === markup2) {
-          str21 = "![";
-        }
-        const items1 = [str21];
-        items1[HermesBuiltin.arraySpread(children3, 1)] = combined;
-        element = { type: "element", tag: "span", attrs: {}, children: items1 };
-      }
-    } else {
-      const element1 = { type: "link", href: null, title: null, children: null };
-      ({ target: obj10.href, displayTarget: obj10.title } = punycodeLinkResult);
-      const items2 = [punycodeLinkResult.displayTarget];
-      element1.children = items2;
-      return element1;
-    }
+  destinationLength.destinationLength = destinationLength.destinationLength - str.length;
+  if (destinationLength.destinationLength < 0) {
+    destinationLength.remaining = 0;
+    const element = { type: "element", tag: "span", attrs: {}, children };
+    return element;
   } else {
-    const tmpResult = UnicodeSanitizationUtils;
-    let displayTarget = UnicodeSanitizationUtils.sanitizeWhitespace(arr.text).trim();
-    const str24 = UnicodeSanitizationUtils.sanitizeWhitespace(arr.text);
-    let str2 = attrs.title;
-    if (str2 == null) {
-      str2 = "";
-    }
-    const tmpResult6 = UnicodeSanitizationUtils;
-    let trimmed = UnicodeSanitizationUtils.sanitizeWhitespace(str2).trim();
-    if (null != punycodeLinkResult) {
-      if (true !== arr.hasMath) {
-        if (children.length <= 0) {
-          if (!re4.test(tmpResult7.sanitizeUnicodeConfusables(displayTarget))) {
-            if (!re4.test(tmpResult8.sanitizeUnicodeConfusables(trimmed))) {
-              if (!tmpResult9.containsCodedLink(displayTarget)) {
-                if (!tmpResult10.containsCodedLink(trimmed)) {
-                  if ("" === trimmed) {
-                    if ("" === displayTarget) {
-                      displayTarget = punycodeLinkResult.displayTarget;
-                    }
-                    trimmed = displayTarget;
-                  }
-                  const element2 = { type: "link", href: punycodeLinkResult.target, title: trimmed, children: null };
-                  if (children.length <= 0) {
-                    const items3 = [punycodeLinkResult.displayTarget];
-                    children = items3;
-                  }
-                  element2.children = children;
-                  return element2;
-                }
-                tmpResult10 = findCodedLinks;
-              }
-              tmpResult9 = findCodedLinks;
-            }
-            tmpResult8 = UnicodeSanitizationUtils;
-          }
-          tmpResult7 = UnicodeSanitizationUtils;
-        }
+    const punycodeLinkResult = MarkupLinkRule.punycodeLink(str);
+    if ("autolink" === arr.markup) {
+      if (null == punycodeLinkResult) {
+        let element1 = unmaskedLink(arr);
+      } else {
+        element1 = { type: "link", href: null, title: null, children: null };
+        ({ target: obj6.href, displayTarget: obj6.title } = punycodeLinkResult);
+        items = [punycodeLinkResult.displayTarget];
+        element1.children = items;
       }
-    }
-    ({ attrs: attrs2, children: children2, markup } = arr);
-    if ("autolink" === markup) {
-      const items4 = ["<"];
-      items4[HermesBuiltin.arraySpread(children2, 1)] = ">";
-      const element3 = { type: "element", tag: "span", attrs: {}, children: items4 };
-      let element4 = element3;
+      return element1;
     } else {
-      let str6 = "";
-      if (null != attrs2.title) {
-        str6 = "";
-        if ("" !== attrs2.title) {
-          const _HermesInternal = HermesInternal;
-          str6 = ' "' + attrs2.title + '"';
+      if (arr.text.length <= c3) {
+        const title = attrs.title;
+        let num;
+        if (title != null) {
+          num = title.length;
+        }
+        if (num == null) {
+          num = 0;
+        }
+        if (num <= tmp17) {
+          const tmp14Result = UnicodeSanitizationUtils;
+          let displayTarget = UnicodeSanitizationUtils.sanitizeWhitespace(arr.text).trim();
+          const str7 = UnicodeSanitizationUtils.sanitizeWhitespace(arr.text);
+          let str2 = attrs.title;
+          if (str2 == null) {
+            str2 = "";
+          }
+          const tmp14Result6 = UnicodeSanitizationUtils;
+          let trimmed = UnicodeSanitizationUtils.sanitizeWhitespace(str2).trim();
+          if (null != punycodeLinkResult) {
+            if (true !== arr.hasMath) {
+              if (children.length <= 0) {
+                const linkTextChecks = destinationLength.linkTextChecks;
+                value = linkTextChecks.get(displayTarget);
+                if (null == value) {
+                  let isMatch = re5.test(UnicodeSanitizationUtils.sanitizeUnicodeConfusables(displayTarget));
+                  if (!isMatch) {
+                    isMatch = findCodedLinks.containsCodedLink(displayTarget);
+                    const tmp14Result8 = findCodedLinks;
+                  }
+                  const linkTextChecks2 = destinationLength.linkTextChecks;
+                  const result = linkTextChecks2.set(displayTarget, isMatch);
+                  value = isMatch;
+                  const tmp14Result7 = UnicodeSanitizationUtils;
+                }
+                if (!value) {
+                  const linkTextChecks3 = destinationLength.linkTextChecks;
+                  let value2 = linkTextChecks3.get(trimmed);
+                  if (null == value2) {
+                    let isMatch1 = re5.test(UnicodeSanitizationUtils.sanitizeUnicodeConfusables(trimmed));
+                    if (!isMatch1) {
+                      isMatch1 = findCodedLinks.containsCodedLink(trimmed);
+                      const tmp14Result10 = findCodedLinks;
+                    }
+                    const linkTextChecks4 = destinationLength.linkTextChecks;
+                    const result1 = linkTextChecks4.set(trimmed, isMatch1);
+                    value2 = isMatch1;
+                    const tmp14Result9 = UnicodeSanitizationUtils;
+                  }
+                  if (!value2) {
+                    if ("" === trimmed) {
+                      if ("" === displayTarget) {
+                        displayTarget = punycodeLinkResult.displayTarget;
+                      }
+                      trimmed = displayTarget;
+                    }
+                    const element2 = { type: "link", href: punycodeLinkResult.target, title: trimmed, children: null };
+                    let tmp10 = children;
+                    if (children.length <= 0) {
+                      const items1 = [punycodeLinkResult.displayTarget];
+                      tmp10 = items1;
+                    }
+                    element2.children = tmp10;
+                    return element2;
+                  }
+                }
+              }
+            }
+          }
+          return unmaskedLink(arr);
         }
       }
-      let str9 = attrs2.href;
-      if (str9 == null) {
-        str9 = "";
-      }
-      const _HermesInternal2 = HermesInternal;
-      let str12 = "[";
-      const combined1 = "](" + str9 + str6 + ")";
-      if ("image" === markup) {
-        str12 = "![";
-      }
-      const items5 = [str12];
-      items5[HermesBuiltin.arraySpread(children2, 1)] = combined1;
-      element4 = { type: "element", tag: "span", attrs: {}, children: items5 };
+      return unmaskedLink(arr);
     }
-    return element4;
   }
 }
-function closeMarkdownFrame(items) {
+function closeMarkdownFrame(items, remaining) {
   const arr = items.pop();
   items[items.length - 1].text = items[items.length - 1].text + arr.text;
   if (true === arr.hasMath) {
@@ -137,7 +154,7 @@ function closeMarkdownFrame(items) {
     HermesBuiltin.apply(items, children);
   } else {
     if ("a" === arr.tag) {
-      let element1 = createLinkNode(arr);
+      let element1 = createLinkNode(arr, remaining);
     } else if (set.has(arr.tag)) {
       const element = { type: "element", tag: null, attrs: null, children: null, loose: null, align: null };
       ({ tag: obj2.tag, attrs: obj2.attrs, children: obj2.children, loose: obj2.loose, align: obj2.align } = arr);
@@ -148,14 +165,19 @@ function closeMarkdownFrame(items) {
     push(element1);
   }
 }
-function parseMarkdownTokens(children1, remaining) {
+function parseMarkdownTokens(parsed, remaining, arg2) {
+  let length;
+  let num = arg2;
+  if (arg2 === undefined) {
+    num = 0;
+  }
   items = [{ tag: "", attrs: {}, children: [], text: "", markup: "" }];
-  if (0 < children1.length) {
-    let num2 = 0;
+  if (0 < parsed.length) {
+    let num3 = 0;
     if (remaining.remaining > 0) {
       while (true) {
         remaining.remaining = remaining.remaining - 1;
-        let element = children1[num2];
+        let element = parsed[num3];
         let tmp = items[items.length - 1];
         if (1 !== element.nesting) {
           if (-1 !== element.nesting) {
@@ -163,12 +185,15 @@ function parseMarkdownTokens(children1, remaining) {
               case "inline":
                 let children = tmp.children;
                 let push2 = children.push;
-                children1 = element.children;
+                let children1 = element.children;
                 if (children1 == null) {
                   children1 = [];
                 }
                 let items1 = [];
-                let arraySpreadResult = HermesBuiltin.arraySpread(parseMarkdownTokens(children1, remaining), 0);
+                let arraySpreadResult = HermesBuiltin.arraySpread(
+                  parseMarkdownTokens(children1, remaining, num + items.length - 1),
+                  0,
+                );
                 let applyResult = HermesBuiltin.apply(items1, children);
                 break;
               case "text":
@@ -284,7 +309,7 @@ function parseMarkdownTokens(children1, remaining) {
                   }
                   obj7.children = items3;
                   obj7.text = content;
-                  let arr10 = push(createLinkNode(obj7));
+                  let arr10 = push(createLinkNode(obj7, remaining));
                 }
                 break;
               default:
@@ -295,58 +320,65 @@ function parseMarkdownTokens(children1, remaining) {
                 }
             }
           } else if (items.length > 1) {
-            let tmp41 = closeMarkdownFrame(items);
+            let tmp41 = closeMarkdownFrame(items, remaining);
           }
-        } else {
-          let tmp3 = "p" === element.tag && !element.hidden && "li" === tmp.tag && items.length >= 2;
-          if (tmp3) {
-            items[items.length - 2].loose = true;
-          }
-          let obj = { tag: null, attrs: null, children: null, text: "", markup: null, align: null, hidden: null };
-          ({ tag: obj.tag, attrs } = element);
-          if (attrs == null) {
-            attrs = [];
-          }
-          obj.attrs = Object.fromEntries(
-            attrs.map((item) => {
-              [tmp, tmp2] = item;
-              items = [tmp, String(tmp2)];
-              return items;
-            }),
-          );
-          obj.children = [];
-          obj.markup = element.markup;
-          if ("th" === element.tag) {
-            let str = element.attrGet("style");
-            let match = null;
-            if (typeof str === "string") {
-              match = str.match(/text-align:\s*(left|center|right)/);
-            }
-            let tmp6;
-            if (null != match) {
-              tmp6 = match[1];
-            }
-            let tmp4 = tmp6;
-          }
-          obj.align = tmp4;
-          obj.hidden = element.hidden;
-          let arr12 = items.push(obj);
-        }
-        let sum2 = num2 + 1;
-        if (sum2 >= children1.length) {
-          break;
-        } else {
-          num2 = sum2;
-          if (remaining.remaining <= 0) {
+          let sum2 = num3 + 1;
+          if (sum2 >= parsed.length) {
             break;
+          } else {
+            num3 = sum2;
+            if (remaining.remaining <= 0) {
+              break;
+            }
           }
+        } else {
+          if (num + items.length >= 99) {
+            remaining.remaining = 0;
+            break;
+          } else {
+            let tmp3 = "p" === element.tag && !element.hidden && "li" === tmp.tag && items.length >= 2;
+            if (tmp3) {
+              items[items.length - 2].loose = true;
+            }
+            let obj = { tag: null, attrs: null, children: null, text: "", markup: null, align: null, hidden: null };
+            ({ tag: obj.tag, attrs } = element);
+            if (attrs == null) {
+              attrs = [];
+            }
+            obj.attrs = Object.fromEntries(
+              attrs.map((item) => {
+                [tmp, tmp2] = item;
+                items = [tmp, String(tmp2)];
+                return items;
+              }),
+            );
+            obj.children = [];
+            obj.markup = element.markup;
+            if ("th" === element.tag) {
+              let str = element.attrGet("style");
+              let match = null;
+              if (typeof str === "string") {
+                match = str.match(/text-align:\s*(left|center|right)/);
+              }
+              let tmp6;
+              if (null != match) {
+                tmp6 = match[1];
+              }
+              let tmp4 = tmp6;
+            }
+            obj.align = tmp4;
+            obj.hidden = element.hidden;
+            let arr12 = items.push(obj);
+          }
+          break;
         }
+        break;
       }
     }
   }
   if (items.length > 1) {
     do {
-      let tmp36 = closeMarkdownFrame(items);
+      let tmp36 = closeMarkdownFrame(items, remaining);
       length = items.length;
     } while (length > 1);
   }
@@ -356,11 +388,56 @@ function parseMarkdownTokens(children1, remaining) {
   }
   return items[0].children;
 }
-let closure_2 = new _modDef12037({ html: false, linkify: false, typographer: false }).use(fn(12042).dollarmathPlugin, {
+function limitMarkdownText(children, remaining) {
+  let num = 0;
+  if (0 < children.length) {
+    while (remaining.remaining > 0) {
+      let element = children[num];
+      if (typeof element !== "string") {
+        if ("link" === element.type) {
+          let sum = element.href.length + element.title.length;
+          if (sum >= remaining.remaining) {
+            children[num] = "\u2026";
+            children.length = num + 1;
+            remaining.remaining = 0;
+          } else {
+            remaining.remaining = remaining.remaining - sum;
+          }
+        }
+      }
+      if (typeof element === "string") {
+        let arr = element;
+        if (typeof element !== "string") {
+          let str = "";
+          if ("content" in element) {
+            str = element.content;
+          }
+          arr = str;
+        }
+        let text = arr;
+        if (arr.length > remaining.remaining) {
+          text = `${arr.slice(0, remaining.remaining - 1)}…`;
+        }
+        remaining.remaining = remaining.remaining - text.length;
+        if (typeof element === "string") {
+          children[num] = text;
+        } else if ("content" in element) {
+          element.content = text;
+        }
+      } else if ("element" === element.type) {
+        let tmp4 = limitMarkdownText(element.children, remaining);
+      }
+      num = num + 1;
+    }
+    children.length = num;
+  }
+}
+let closure_2 = new _modDef12047({ html: false, linkify: false, typographer: false }).use(fn(12052).dollarmathPlugin, {
   allow_space: false,
   allow_digits: false,
   allow_labels: false,
 });
+let c3 = 1024;
 const set = new Set([
   "h1",
   "h2",
@@ -383,10 +460,15 @@ const set = new Set([
   "th",
   "td",
 ]);
-const re4 = /(?:https?|steam):\/\/[^\s<]/i;
+const re5 = /(?:https?|steam):\/\/[^\s<]/i;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/media/PlaintextFileMarkdownParser.tsx");
+let result = size.fileFinishedImporting("modules/media/PlaintextFileMarkdownParser.tsx");
 
 export function parseMarkdownPreview(text) {
-  return parseMarkdownTokens(closure_2.parse(text, {}), { remaining: 5000 });
+  const obj = { remaining: 5000, linkTextChecks: null, destinationLength: 65536 };
+  const parsed = closure_2.parse(text, {});
+  obj.linkTextChecks = new Map();
+  const tmp3 = parseMarkdownTokens(parsed, obj);
+  limitMarkdownText(tmp3, { remaining: 65536 });
+  return tmp3;
 }

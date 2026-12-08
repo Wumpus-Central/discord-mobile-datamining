@@ -7,7 +7,7 @@ import NavigationRouteUtils from "../../main_tabs_v2/helpers/NavigationRouteUtil
 import useChatLayoutDefault from "../../chat/native/useChatLayout.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../_runtime/06967_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06970_LegacyBaseButton.js";
 import useLaunchPadTypeDefault from "../../launchpad/native/useLaunchPadType.tsx";
 import HomeDrawerAnimations from "HomeDrawerAnimations.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -18,9 +18,9 @@ import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let computeMaxX = fn(18169).computeMaxX;
+let computeMaxX = fn(18183).computeMaxX;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const GestureConstants = fn(11610);
+const GestureConstants = fn(11619);
 ({
   FLING_MIN_DISTANCE: closure_9,
   FLING_MIN_VELOCITY: closure_10,
@@ -28,7 +28,7 @@ const GestureConstants = fn(11610);
   PULL_GESTURE_RESISTANCE,
 } = GestureConstants);
 ({ PULL_GESTURE_SNAP_TIMING: map1, PULL_GESTURE_UNSNAP_TIMING: closure_14 } = GestureConstants);
-const LaunchPadTypes = fn(11772).LaunchPadTypes;
+const LaunchPadTypes = fn(11781).LaunchPadTypes;
 let c16 = 144;
 let result = 144 * (1 - 1 / PULL_GESTURE_RESISTANCE);
 let closure_18 = 48 + result;
@@ -102,17 +102,17 @@ let obj = {
   guildsBarDrawerStyle: null,
   guildsBarPullX: null,
 };
-let Gesture = fn(6967).Gesture;
+let Gesture = fn(6970).Gesture;
 obj.gesture = Gesture.Pan();
 obj.panelStyles = {};
-let ReanimatedHelperTypes = fn(7387);
+let ReanimatedHelperTypes = fn(7390);
 obj.gestureState = ReanimatedHelperTypes.createFakeSharedValue({ active: false, initialX: 0, initialY: 0, panelX: 0 });
-ReanimatedHelperTypes = fn(7387);
+ReanimatedHelperTypes = fn(7390);
 obj.panelX = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7387);
+ReanimatedHelperTypes = fn(7390);
 obj.panelTranslateX = ReanimatedHelperTypes.createFakeSharedValue(0);
 obj.guildsBarDrawerStyle = {};
-ReanimatedHelperTypes = fn(7387);
+ReanimatedHelperTypes = fn(7390);
 obj.guildsBarPullX = ReanimatedHelperTypes.createFakeSharedValue(0);
 const context = noop.createContext({ homeDrawerState: obj, enableHome: false, landOnHome: false });
 const size = fn(2);

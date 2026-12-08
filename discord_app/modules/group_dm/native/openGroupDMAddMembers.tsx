@@ -24,7 +24,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
       }
       const obj = {
         memberCount: num + 1,
-        recipientLimit: getGroupDMRecipientLimitDefault({ useNitroCapExperiment: true }),
+        recipientLimit: getGroupDMRecipientLimitDefault(),
         audience: null,
         showUpsell: null,
       };

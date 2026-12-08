@@ -25,7 +25,7 @@ let obj = {
   orbProductContext: "extend",
   orbChargeAmount: null,
   isOrdersCheckout: null,
-  onRedeemVirtualCurrency: "2026-11-mobile-orb-redemption-thru-orders",
+  onRedeemVirtualCurrency: 1,
 };
 obj.loadId = v1.v4();
 obj.analyticsLocations = [];

@@ -8,7 +8,7 @@ import ExternalPipDefault from "../../external_pip/ExternalPip.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import ReleaseChannelUtils from "../../../utils/ReleaseChannelUtils.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/06967_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06970_LegacyBaseButton.js";
 import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import cheapWorkletShallowEqual from "../../reanimated/native/cheapWorkletShallowEqual.tsx";
@@ -34,18 +34,18 @@ import VoicePanelStore from "../VoicePanelStore.tsx";
 const require = globalThis.__r;
 const module_1658 = _mod1658;
 
-const closeVoicePanelsDefault = tmp2(9839);
-const calculateVoicePanelHeaderSpecsDefault = tmp2(11591);
-const useControlsLockDefault = tmp2(19918);
-const useControlsHoverGestureDefault = tmp2(19924);
-const VoicePanelHeaderDefault = tmp2(19925);
-const VoicePanelCardViewDefault = tmp2(19947);
-const VoicePanelPreJoinContentDefault = tmp2(19979);
-const VoicePanelVoiceChannelAppDefault = tmp2(19983);
-const VoicePanelSystemUIManagerDefault = tmp2(19986);
-const VoicePanelAccessibilityViewDefault = tmp2(19987);
-const VoicePanelDismissableContentDefault = tmp2(19988);
-const VoicePanelControlsDefault = tmp2(20008);
+const closeVoicePanelsDefault = tmp2(9845);
+const calculateVoicePanelHeaderSpecsDefault = tmp2(11600);
+const useControlsLockDefault = tmp2(19931);
+const useControlsHoverGestureDefault = tmp2(19937);
+const VoicePanelHeaderDefault = tmp2(19938);
+const VoicePanelCardViewDefault = tmp2(19960);
+const VoicePanelPreJoinContentDefault = tmp2(19992);
+const VoicePanelVoiceChannelAppDefault = tmp2(19996);
+const VoicePanelSystemUIManagerDefault = tmp2(19999);
+const VoicePanelAccessibilityViewDefault = tmp2(20000);
+const VoicePanelDismissableContentDefault = tmp2(20001);
+const VoicePanelControlsDefault = tmp2(20021);
 require = fn;
 function NOOP() {}
 function log() {
@@ -853,7 +853,7 @@ function AnimatedWrapper(arg0) {
 get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 ({ Pressable: closure_6, ScrollView } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11585);
+const VoicePanelConstants = fn(11594);
 ({
   BORDER_RADIUS_PHYSICS: closure_10,
   DEFAULT_BORDER_RADIUS,
@@ -864,9 +864,9 @@ const VoicePanelConstants = fn(11585);
 } = VoicePanelConstants);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 ({ LAYOUT_PHYSICS, DRAWER_SPRING_PHYSICS_GESTURE_ACTIVE: closure_14, DEFAULT_BORDER_RADIUS_PIP } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11583).VoicePanelControlsModes;
-const isActivityParticipant = fn(5394).isActivityParticipant;
-const POP_RESISTANCE = fn(11586).POP_RESISTANCE;
+const VoicePanelControlsModes = fn(11592).VoicePanelControlsModes;
+const isActivityParticipant = fn(5397).isActivityParticipant;
+const POP_RESISTANCE = fn(11595).POP_RESISTANCE;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = jsxProd);
 log = new LoggerDefault("VoicePanelUI");
@@ -877,7 +877,7 @@ let items = [
   {
     code: "(function scrollViewLayoutTransition_VoicePanelUITsx1(values){let[withSpring,LAYOUT_PHYSICS,EMBEDDED_ACTIVITY_ORIENTATION_UPDATE_SAFE_LAYOUT_PHYSICS]=this.__closure;return{animations:{originX:withSpring(values.targetOriginX,LAYOUT_PHYSICS,'respect-motion-settings'),originY:withSpring(values.targetOriginY,LAYOUT_PHYSICS,'respect-motion-settings'),width:withSpring(values.targetWidth,EMBEDDED_ACTIVITY_ORIENTATION_UPDATE_SAFE_LAYOUT_PHYSICS,'respect-motion-settings'),height:withSpring(values.targetHeight,EMBEDDED_ACTIVITY_ORIENTATION_UPDATE_SAFE_LAYOUT_PHYSICS,'respect-motion-settings')},initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight}};})",
   },
-  fn(5719).withSpring,
+  fn(5722).withSpring,
   LAYOUT_PHYSICS,
   obj,
 ];
@@ -936,7 +936,7 @@ let items3 = [tmp14];
 computeViewableChunksFromScrollPosition.__closure = items3;
 computeViewableChunksFromScrollPosition.__workletHash = 804730160053;
 computeViewableChunksFromScrollPosition.__initData = tmp13;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj4 = {
   accessibilityView: null,
   wrapper: null,
@@ -2689,12 +2689,12 @@ export default noop.memo(function VoicePanelUI() {
     let tmp105Result = tmp107;
     if (isDockEnabled) {
       const obj23 = { children: tmp107 };
-      tmp105Result = closure_18(tmp13(19920).VoicePanelContentWithDock, obj23);
+      tmp105Result = closure_18(tmp13(19933).VoicePanelContentWithDock, obj23);
     }
     obj22.children = tmp105Result;
     items37[1] = closure_18(AnimatedWrapper, obj22);
     const obj24 = { children: null };
-    items37[2] = closure_18(tmp2(isDockEnabled ? 19990 : 20000), {});
+    items37[2] = closure_18(tmp2(isDockEnabled ? 20003 : 20013), {});
     tmp2 = VoicePanelControlsDefault;
     const obj25 = { gestureState: sharedValue4 };
     tmp105Result3 = closure_18(tmp2, obj25);
@@ -2702,11 +2702,11 @@ export default noop.memo(function VoicePanelUI() {
     obj21.children = items37;
     obj21 = closure_19(VoicePanelAccessibilityViewDefault, obj21);
     obj20.children = obj21;
-    obj20 = closure_18(tmp13(6967).GestureDetector, obj20);
+    obj20 = closure_18(tmp13(6970).GestureDetector, obj20);
     items36[2] = obj20;
     obj24.children = items36;
-    obj18.children = closure_19(tmp13(7604).LayerScope, obj24);
-    closure_18(tmp13(7610).AnalyticsLocationProvider, obj18);
+    obj18.children = closure_19(tmp13(7607).LayerScope, obj24);
+    closure_18(tmp13(7613).AnalyticsLocationProvider, obj18);
     const tmp2Result2 = VoicePanelAccessibilityViewDefault;
   }
   const tmp2Result = VoicePanelHeaderDefault;

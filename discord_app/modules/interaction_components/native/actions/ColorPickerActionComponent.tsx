@@ -1,9 +1,13 @@
 // discord_app/modules/interaction_components/native/actions/ColorPickerActionComponent.tsx
 import _modDef38 from "../../../../../_runtime/metro/00038__.js";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
+import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
 import KeyboardManagerUtils from "../../../../utils/native/KeyboardManagerUtils.tsx";
+import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import showCustomColorPickerActionSheetDefault from "../../../color_picker/native/showCustomColorPickerActionSheet.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
+
+const require = globalThis.__r;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -11,18 +15,23 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_24 = nativeDefault.space.PX_24;
-const createStyles = fn(5186);
-let obj = {
+let obj = { duration: 150, easing: null };
+const Easing = fn(1658).Easing;
+obj.easing = Easing.inOut(fn(1658).Easing.ease);
+let obj2 = { duration: 250, easing: null };
+const Easing2 = fn(1658).Easing;
+obj2.easing = Easing2.inOut(fn(1658).Easing.ease);
+const createStyles = fn(5189);
+let obj3 = {
   field: {
     flexDirection: "row",
     alignItems: "center",
-    gap: nativeDefault.space.PX_8,
-    minHeight: nativeDefault.space.PX_48,
-    paddingEnd: nativeDefault.space.PX_12,
-    borderRadius: nativeDefault.radii.md,
+    minHeight: nativeDefault.space.PX_40,
+    paddingEnd: nativeDefault.space.PX_8,
+    borderRadius: nativeDefault.radii.sm,
     borderWidth: 1,
-    borderColor: nativeDefault.colors.BORDER_NORMAL,
-    backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
+    borderColor: nativeDefault.colors.INPUT_BORDER_DEFAULT,
+    backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT,
   },
   fieldError: null,
   swatch: null,
@@ -31,21 +40,17 @@ let obj = {
   trigger: null,
   value: null,
 };
-let obj3 = {
+let obj5 = {
   flexDirection: "row",
   alignItems: "center",
-  gap: nativeDefault.space.PX_8,
-  minHeight: nativeDefault.space.PX_48,
-  paddingEnd: nativeDefault.space.PX_12,
-  borderRadius: nativeDefault.radii.md,
+  minHeight: nativeDefault.space.PX_40,
+  paddingEnd: nativeDefault.space.PX_8,
+  borderRadius: nativeDefault.radii.sm,
   borderWidth: 1,
-  borderColor: nativeDefault.colors.BORDER_NORMAL,
-  backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
+  borderColor: nativeDefault.colors.INPUT_BORDER_DEFAULT,
+  backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT,
 };
-obj.fieldError = {
-  borderColor: nativeDefault.colors.BORDER_FEEDBACK_CRITICAL,
-  backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL,
-};
+obj3.fieldError = { borderColor: nativeDefault.colors.INPUT_BORDER_ERROR_DEFAULT };
 let size = {
   width: PX_24,
   height: PX_24,
@@ -53,12 +58,9 @@ let size = {
   borderWidth: 1,
   borderColor: nativeDefault.colors.BORDER_SUBTLE,
 };
-obj.swatch = size;
-let obj4 = {
-  borderColor: nativeDefault.colors.BORDER_FEEDBACK_CRITICAL,
-  backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_CRITICAL,
-};
-obj.emptySwatch = {
+obj3.swatch = size;
+let obj6 = { borderColor: nativeDefault.colors.INPUT_BORDER_ERROR_DEFAULT };
+obj3.emptySwatch = {
   borderWidth: 1.5,
   borderColor: nativeDefault.colors.ICON_MUTED,
   alignItems: "center",
@@ -73,52 +75,56 @@ const size1 = {
 };
 let items = [{ rotate: "45deg" }];
 size1.transform = items;
-obj.emptySwatchSlash = size1;
-let obj5 = {
+obj3.emptySwatchSlash = size1;
+let obj7 = {
   borderWidth: 1.5,
   borderColor: nativeDefault.colors.ICON_MUTED,
   alignItems: "center",
   justifyContent: "center",
   overflow: "hidden",
 };
-obj.trigger = {
+obj3.trigger = {
   flex: 1,
   flexDirection: "row",
   alignItems: "center",
   gap: nativeDefault.space.PX_10,
   alignSelf: "stretch",
-  paddingStart: nativeDefault.space.PX_12,
+  paddingStart: nativeDefault.space.PX_8,
 };
-obj.value = { flex: 1 };
-let closure_7 = createStyles.createStyles(obj);
-let obj6 = {
+obj3.value = { flex: 1 };
+let closure_9 = createStyles.createStyles(obj3);
+let closure_10 = {
+  code: "(function ColorPickerActionComponentTsx1(){let[opacity]=this.__closure;return{opacity:opacity.get()};})",
+};
+let obj8 = {
   flex: 1,
   flexDirection: "row",
   alignItems: "center",
   gap: nativeDefault.space.PX_10,
   alignSelf: "stretch",
-  paddingStart: nativeDefault.space.PX_12,
+  paddingStart: nativeDefault.space.PX_8,
 };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/native/actions/ColorPickerActionComponent.tsx");
 
 export default noop.memo(function ColorPickerActionComponent(type) {
   type = type.type;
-  const iter = closure_7();
-  const componentStateContext = type(8608).useComponentStateContext();
+  _require = type;
+  const iter = closure_9();
+  const componentStateContext = require("ComponentStateContext").useComponentStateContext();
   _modDef38(
     null != componentStateContext,
     "ColorPickerActionComponent must be rendered inside a ComponentStateContext",
   );
   let tmp5;
   if (null != type.default) {
-    const obj2 = { type, value: _default };
+    obj2 = { type, value: _default };
     tmp5 = obj2;
   }
   const componentState = componentStateContext.useComponentState(type, tmp5);
   ({ state, executeStateUpdate: importDefault } = componentState);
-  let obj = type(8608);
-  const tmpResult = type(8608);
+  obj = require("ComponentStateContext");
+  const tmpResult = require("ComponentStateContext");
   const parents = componentStateContext.getParents(type);
   let first;
   if (parents != null) {
@@ -129,7 +135,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
     type1 = first.type;
   }
   let label;
-  if (type1 === type(2122).ComponentType.LABEL) {
+  if (type1 === require("Server").ComponentType.LABEL) {
     label = first;
   }
   let type2;
@@ -143,7 +149,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
   dependencyMap = value;
   let formatted = null;
   if (null != value) {
-    const tmpResult2 = tmp(1089);
+    const tmpResult4 = tmp(1089);
     formatted = tmp(1089).int2hex(value).toUpperCase();
     const str = tmp(1089).int2hex(value);
   }
@@ -152,18 +158,45 @@ export default noop.memo(function ColorPickerActionComponent(type) {
     const intl = tmp(1113).intl;
     stringResult = intl.string(tmp(1113).t["c+eVbX"]);
   }
-  items = [iter.field];
+  const tmp7 = null != require("ComponentStateContext").useComponentError(type);
+  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(1);
+  const tmpResult5 = require("../../../../../_runtime/metro/01658__.js");
+  items = [closure_10, sharedValue];
+  _require = undefined;
+  [tmp17, tmp18] = items;
+  class ColorPickerActionComponentTsx1 {
+    constructor() {
+      obj = { opacity: closure_0.get() };
+      return obj;
+    }
+  }
+  const items1 = [tmp18];
+  ColorPickerActionComponentTsx1.__closure = items1;
+  ColorPickerActionComponentTsx1.__workletHash = 12602369515886;
+  ColorPickerActionComponentTsx1.__initData = tmp17;
+  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+    ColorPickerActionComponentTsx1,
+  );
+  const items2 = [iter.field, ,];
   let fieldError = null;
   if (tmp7) {
     fieldError = iter.fieldError;
   }
-  const obj3 = { style: items, children: null };
-  items[1] = fieldError;
+  const obj3 = { style: items2, children: null };
+  items2[1] = fieldError;
+  items2[2] = animatedStyle;
   let formatToPlainStringResult;
   if (null != label) {
     const intl2 = tmp(1113).intl;
     const obj4 = { label: label.label, value: stringResult };
     formatToPlainStringResult = intl2.formatToPlainString(tmp(1113).t.IprHdI, obj4);
+  }
+  function handlePressIn() {
+    obj = timing_timing;
+    const result = sharedValue.set(obj.withTiming(0.2, obj));
+  }
+  function handlePressOut() {
+    const result = sharedValue.set(timing_timing.withTiming(1, obj2));
   }
   function handlePress() {
     const result = KeyboardManagerUtils.dismissGlobalKeyboard();
@@ -173,6 +206,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
     }
     showCustomColorPickerActionSheetDefault({
       color: num,
+      actionButtonVariant: "primary",
       onSelect(value) {
         return closure_1_1({ type, value });
       },
@@ -184,9 +218,11 @@ export default noop.memo(function ColorPickerActionComponent(type) {
     accessibilityLabel: formatToPlainStringResult,
     style: iter.trigger,
     onPress: handlePress,
+    onPressIn: handlePressIn,
+    onPressOut: handlePressOut,
     children: null,
   };
-  const items1 = [iter.swatch];
+  const items3 = [iter.swatch];
   if (null != formatted) {
     const obj6 = { backgroundColor: formatted };
     let emptySwatch = obj6;
@@ -196,37 +232,37 @@ export default noop.memo(function ColorPickerActionComponent(type) {
   const obj7 = {
     importantForAccessibility: "no-hide-descendants",
     accessibilityElementsHidden: true,
-    style: items1,
+    style: items3,
     children: null,
   };
-  items1[1] = emptySwatch;
-  let tmp21Result = null;
+  items3[1] = emptySwatch;
+  let tmp24Result = null;
   if (null == formatted) {
     const obj8 = { style: iter.emptySwatchSlash };
-    tmp21Result = closure_5(closure_4, obj8);
+    tmp24Result = closure_5(closure_4, obj8);
   }
-  obj7.children = tmp21Result;
-  const items2 = [closure_5(closure_4, obj7)];
-  let str2 = "text-muted";
+  obj7.children = tmp24Result;
+  const items4 = [closure_5(closure_4, obj7)];
+  let str2 = "text-subtle";
   if (null != formatted) {
     str2 = "text-default";
   }
-  items2[1] = closure_5(type(5708).Text, {
+  items4[1] = closure_5(require("Text/Text").Text, {
     variant: "body-md/normal",
     color: str2,
     style: iter.value,
     children: stringResult,
   });
-  obj5.children = items2;
-  const items3 = [closure_6(closure_3, obj5), ,];
-  let tmp23 = null;
+  obj5.children = items4;
+  const items5 = [closure_6(sharedValue, obj5), ,];
+  let tmp27 = null;
   if (!type.required) {
-    tmp23 = null;
+    tmp27 = null;
     if (null != formatted) {
       const obj10 = {
         size: "sm",
-        variant: "secondary",
-        icon: closure_5(tmp(6884).XSmallIcon, { size: "sm" }),
+        variant: "tertiary",
+        icon: closure_5(tmp(6887).XSmallIcon, { size: "sm" }),
         accessibilityLabel: null,
         onPress: null,
       };
@@ -244,21 +280,21 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       obj10.onPress = function onPress() {
         return importDefault({ type, value: null });
       };
-      closure_5(tmp(8039).IconButton, obj10);
+      closure_5(tmp(8045).IconButton, obj10);
     }
   }
-  items3[1] = tmp23;
-  const obj12 = {
+  items5[1] = tmp27;
+  const obj9 = { variant: "body-md/normal", color: str2, style: iter.value, children: stringResult };
+  const tmpResult6 = require("../../../../../_runtime/metro/01658__.js");
+  items5[2] = closure_5(sharedValue, {
     accessible: false,
     importantForAccessibility: "no-hide-descendants",
     accessibilityElementsHidden: true,
     onPress: handlePress,
-    children: null,
-  };
-  const obj9 = { variant: "body-md/normal", color: str2, style: iter.value, children: stringResult };
-  tmp7 = null != type(8608).useComponentError(type);
-  obj12.children = closure_5(type(7662).ChevronSmallRightIcon, { size: "sm", color: nativeDefault.colors.ICON_MUTED });
-  items3[2] = closure_5(closure_3, obj12);
-  obj3.children = items3;
-  return closure_6(closure_4, obj3);
+    onPressIn: handlePressIn,
+    onPressOut: handlePressOut,
+    children: closure_5(require("TableRowArrow").TableRowArrow, {}),
+  });
+  obj3.children = items5;
+  return closure_6(_modDef1658.View, obj3);
 });

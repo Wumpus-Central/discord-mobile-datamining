@@ -141,7 +141,7 @@ function handleUpdateOptionStates(channelId) {
           _location = arr2.location;
         }
         obj2.location = _location;
-        length = arr.length;
+        let length = arr.length;
         if (length == null) {
           length = arr2.length;
         }

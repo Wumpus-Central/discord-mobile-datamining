@@ -2,7 +2,7 @@
 import _mod17 from "../../../../_runtime/metro/00017__.js";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import Constants from "../../../Constants.tsx";
-import _modDef2874 from "../FamilyCenter.messages.js";
+import _modDef2876 from "../FamilyCenter.messages.js";
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
 import createStyles from "../../../design/components/Styles/native/createStyles.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -15,25 +15,25 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  const scheduleRuleDateRange = rule(10831).getScheduleRuleDateRange(rule);
-  let obj = rule(10831);
-  const obj2 = rule(10831);
+  const scheduleRuleDateRange = rule(10841).getScheduleRuleDateRange(rule);
+  let obj = rule(10841);
+  const obj2 = rule(10841);
   const obj3 = {
     label: scheduleRuleDateRange,
-    subLabel: rule(10831).formatDays(rule.days),
+    subLabel: rule(10841).formatDays(rule.days),
     trailing: null,
     arrow: null,
     onPress: null,
   };
   const intl = rule(1113).intl;
   const string = intl.string;
-  const tmp4 = _modDef2874;
+  const tmp4 = _modDef2876;
   if (rule.enabled) {
     let stringResult = string(tmp4["8vDHRq"]);
   } else {
     stringResult = string(tmp4["4z9fN+"]);
   }
-  obj3.trailing = closure_5(rule(5708).Text, {
+  obj3.trailing = closure_5(rule(5711).Text, {
     variant: "body-sm/medium",
     color: "text-subtle",
     children: stringResult,
@@ -49,7 +49,7 @@ function ScheduleRuleRow(rule) {
     };
   }
   obj3.onPress = fn;
-  return closure_5(rule(6800).TableRow, obj3);
+  return closure_5(rule(6803).TableRow, obj3);
 }
 const View = _mod17.View;
 const UserSettingsSections = Constants.UserSettingsSections;

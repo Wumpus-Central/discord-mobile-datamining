@@ -1,7 +1,7 @@
 // discord_app/modules/lurker_mode/native/ServerPreviewBannerControls.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef6833 from "../../../../_runtime/metro/06833__.js";
+import _modDef6836 from "../../../../_runtime/metro/06836__.js";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
 import transitionToGuild from "../../routing/transitionToGuild.native.tsx";
 import ServerPreviewPillDefault from "ServerPreviewPill.tsx";
@@ -12,7 +12,7 @@ const View = fn(17).View;
 const MOBILE_GUILD_UPSELL_LIST = fn(1071).MOBILE_GUILD_UPSELL_LIST;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { row: null };
 const rect = {
   position: "absolute",
@@ -35,7 +35,7 @@ export default function ServerPreviewBannerControls() {
   const obj2 = {
     size: "md",
     variant: "secondary-overlay",
-    icon: _modDef6833,
+    icon: _modDef6836,
     onPress: callback,
     accessibilityLabel: null,
     maxFontSizeMultiplier: 1.5,

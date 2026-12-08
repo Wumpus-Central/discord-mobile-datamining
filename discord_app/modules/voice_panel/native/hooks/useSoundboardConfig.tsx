@@ -10,7 +10,7 @@ import MediaEngineStore from "../../../../stores/MediaEngineStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(5032).ContentDismissActionType;
+const ContentDismissActionType = fn(5035).ContentDismissActionType;
 const SoundboardButtonLocation = {
   VOICE_CONTROLS: "call control drawer",
   VOICE_PANEL_CONTROLS: "voice panel controls",

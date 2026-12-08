@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/settings/native/ConjureBotPermissionsTab.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4338 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4340 from "../../intl/ConjureUntranslated.messages.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
@@ -9,7 +9,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { container: { gap: nativeDefault.space.PX_12 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -22,7 +22,7 @@ export default function ConjureBotPermissionsTab(permissions) {
   ({ serverName, failed } = permissions);
   let obj = { style: closure_6().container, children: null };
   let intl = canChange(1113).intl;
-  const tmp7 = _modDef4338;
+  const tmp7 = _modDef4340;
   if (canChange) {
     let SbFbob = tmp7.SbFbob;
     let tmp9 = importDefault;
@@ -31,7 +31,7 @@ export default function ConjureBotPermissionsTab(permissions) {
     tmp9 = importDefault;
   }
   items = [
-    closure_4(canChange(5708).Text, {
+    closure_4(canChange(5711).Text, {
       variant: "body-sm/normal",
       color: "text-subtle",
       children: intl.formatToPlainString(SbFbob, { server: serverName }),
@@ -41,8 +41,8 @@ export default function ConjureBotPermissionsTab(permissions) {
   if (0 === settings.length) {
     const obj3 = { variant: "body-sm/normal", color: "text-muted", children: null };
     let intl2 = canChange(1113).intl;
-    obj3.children = intl2.string(tmp9(4338)["5z/H7v"]);
-    let tmp3Result = closure_4(canChange(5708).Text, obj3);
+    obj3.children = intl2.string(tmp9(4340)["5z/H7v"]);
+    let tmp3Result = closure_4(canChange(5711).Text, obj3);
   } else {
     const obj4 = {
       hasIcons: false,
@@ -84,7 +84,7 @@ export default function ConjureBotPermissionsTab(permissions) {
         stringResult = stringResult1;
       }),
     };
-    tmp3Result = closure_4(canChange(6891).TableRowGroup, obj4);
+    tmp3Result = closure_4(canChange(6894).TableRowGroup, obj4);
   }
   items[1] = tmp3Result;
   let tmp3Result2 = null;
@@ -92,8 +92,8 @@ export default function ConjureBotPermissionsTab(permissions) {
     const obj5 = { accessibilityRole: "alert", children: null };
     const obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };
     let intl3 = canChange(1113).intl;
-    obj6.children = intl3.string(tmp9(4338)["e/Ront"]);
-    obj5.children = closure_4(canChange(5708).Text, obj6);
+    obj6.children = intl3.string(tmp9(4340)["e/Ront"]);
+    obj5.children = closure_4(canChange(5711).Text, obj6);
     tmp3Result2 = closure_4(View, obj5);
   }
   items[2] = tmp3Result2;

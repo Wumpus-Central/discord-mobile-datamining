@@ -151,7 +151,7 @@ function getPostSaveClipAnalytics(arg0, framesEncodedByEncoder) {
   ({ audioTrackCount: obj2.audio_track_count, savedAt: obj2.saved_at } = framesEncodedByEncoder);
   return obj;
 }
-const ClipsConstants = fn(6520);
+const ClipsConstants = fn(6523);
 ({ ClipSignalTypes: closure_8, CLIP_RUNTIME: closure_9 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
@@ -323,7 +323,7 @@ export function trackClipEdited(editMetadata, isFavorite) {
       tmp6 = name;
     }
   }
-  length = undefined;
+  let length;
   if (tmp6 != null) {
     length = tmp6.length;
   }

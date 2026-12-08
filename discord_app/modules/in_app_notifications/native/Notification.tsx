@@ -13,7 +13,7 @@ const require = globalThis.__r;
 const _modDef1658 = _mod1658;
 
 require = fn;
-const InAppNotificationConstants = fn(10847);
+const InAppNotificationConstants = fn(10857);
 ({
   MIN_SWIPE_VELOCITY: closure_4,
   STARTED_SWIPE_THRESHOLD: hasOwnProperty,
@@ -22,7 +22,7 @@ const InAppNotificationConstants = fn(10847);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { shadow: null, container: null };
 let obj3 = {};
 let merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);

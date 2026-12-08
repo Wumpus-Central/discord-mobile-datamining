@@ -1,5 +1,5 @@
 // discord_app/modules/game_organization_invites/native/GameOrganizationCantJoinActionSheet.tsx
-import _modDef2678 from "../GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2680 from "../GameOrganizationInvitesUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import transitionToGuild from "../../routing/transitionToGuild.native.tsx";
 import useResolvedGameOrganizationInviteDefault from "../useResolvedGameOrganizationInvite.tsx";
@@ -11,7 +11,7 @@ require = fn;
 function hideSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(hasOwnProperty);
 }
-const GameOrganizationInviteConstants = fn(11488);
+const GameOrganizationInviteConstants = fn(11498);
 ({
   GAME_ORGANIZATION_CANT_JOIN_ACTION_SHEET_KEY: hasOwnProperty,
   GameOrganizationCantJoinReasons: closure_6,
@@ -57,26 +57,26 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
       str = "other";
     }
     if (reason === constants.NO_CHARACTERS) {
-      let lXyJMS = _modDef2678.lXyJMS;
+      let lXyJMS = _modDef2680.lXyJMS;
     } else {
-      lXyJMS = _modDef2678["IIR/NZ"];
+      lXyJMS = _modDef2680["IIR/NZ"];
     }
     const obj3 = {
-      header: jsx(tmp9(7595).BottomSheetTitleHeader, { title: null }),
+      header: jsx(tmp9(7598).BottomSheetTitleHeader, { title: null }),
       title: null,
       description: null,
       actions: null,
     };
     const intl = tmp9(1113).intl;
     const obj4 = { displayNoun: str };
-    obj3.title = intl.formatToPlainString(_modDef2678.DinVUQ, obj4);
+    obj3.title = intl.formatToPlainString(_modDef2680.DinVUQ, obj4);
     const intl2 = tmp9(1113).intl;
     const obj5 = { displayNoun: str, guildName: tmp3.linkedGuild.name };
     obj3.description = intl2.formatToPlainString(lXyJMS, obj5);
     if (stateFromStores) {
       const obj6 = { text: null, size: "lg", onPress: null };
       const intl4 = tmp9(1113).intl;
-      obj6.text = intl4.string(_modDef2678.H1wMHV);
+      obj6.text = intl4.string(_modDef2680.H1wMHV);
       obj6.onPress = tmp12;
       let obj7 = obj6;
     } else {
@@ -85,9 +85,9 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
       obj7.text = intl3.string(tmp9(1113).t.cpT0Cq);
       obj7.onPress = hideSheet;
     }
-    obj3.actions = jsx(tmp9(5722).Button, obj7);
-    return jsx(tmp9(10732).PromoSheet, {
-      header: jsx(tmp9(7595).BottomSheetTitleHeader, { title: null }),
+    obj3.actions = jsx(tmp9(5725).Button, obj7);
+    return jsx(tmp9(10742).PromoSheet, {
+      header: jsx(tmp9(7598).BottomSheetTitleHeader, { title: null }),
       title: null,
       description: null,
       actions: null,

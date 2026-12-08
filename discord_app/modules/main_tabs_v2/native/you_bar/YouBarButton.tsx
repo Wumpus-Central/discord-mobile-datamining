@@ -94,10 +94,10 @@ class YouBarButtonIcon {
         position: "absolute",
         left: size2 - badgeSize + num3,
         top: size2 - badgeSize + num4,
-        right: "backgroundColor",
-        bottom: "Symbol",
-        padding: "Math",
-        minWidth: "isArray",
+        right: "JSON",
+        bottom: "color",
+        padding: "catch",
+        minWidth: "floor",
       };
       return rect;
     }, items1);
@@ -136,11 +136,11 @@ class YouBarButtonContainer {
   }
 }
 const View = fn(17).View;
-const YouBarConstants = fn(17116);
+const YouBarConstants = fn(17130);
 ({ YOU_BAR_BUTTON_HIT_SLOP: hasOwnProperty, YOU_BAR_BUTTON_ICON_SIZE: closure_6 } = YouBarConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = {
   buttonContainer: {
     position: "relative",

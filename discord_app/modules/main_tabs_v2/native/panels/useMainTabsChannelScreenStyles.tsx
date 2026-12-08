@@ -4,7 +4,7 @@ import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const obj2 = { elevation: null };
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
 const merged1 = Object.assign(nativeDefault.shadows.SHADOW_LOW);

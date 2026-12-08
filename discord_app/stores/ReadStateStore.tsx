@@ -454,7 +454,7 @@ function mergeForGuild(guild) {
     });
   }
   const prop = guild.guild_scheduled_events;
-  length = undefined;
+  let length;
   if (prop != null) {
     length = prop.length;
   }
@@ -818,18 +818,18 @@ function handleGuildFeatureAck(id) {
   }
   return tmp;
 }
-const isEventUpcoming = fn(5818).isEventUpcoming;
-const ChannelRecord = fn(5039);
+const isEventUpcoming = fn(5821).isEventUpcoming;
+const ChannelRecord = fn(5042);
 ({ isChannelChatInSidebar: closure_17, isReadableType: closure_18, isThread: closure_19, isPrivate: closure_20, ALL_CHANNEL_TYPES: closure_21, THREAD_CHANNEL_TYPES: closure_22 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_37, AnalyticsObjects: closure_38, AnalyticsSections: closure_39, Endpoints: closure_40, ChannelLayouts: closure_41, OverlayWidgets, CURRENT_APP_CONTEXT: closure_42, ChannelTypes: closure_43, BasicPermissions } = Constants);
 ({ Permissions: closure_45, MessageTypes: closure_46, RelationshipTypes: closure_47, ChannelTypesSets: closure_48, UserNotificationSettings: closure_49, MessageTypesSets: closure_50, AppStates: closure_51 } = Constants);
-const ActivityPanelConstants = fn(5384);
+const ActivityPanelConstants = fn(5387);
 ({ ActivityPanelModes: closure_52, FocusedActivityLayouts: closure_53 } = ActivityPanelConstants);
-const ChannelConstants = fn(5042);
+const ChannelConstants = fn(5045);
 ({ ChannelFlags: closure_54, isStaticChannelRoute: closure_55 } = ChannelConstants);
-const GuildScheduledEventStatus = fn(5041).GuildScheduledEventStatus;
-const ReadStateTypes = fn(6047).ReadStateTypes;
+const GuildScheduledEventStatus = fn(5044).GuildScheduledEventStatus;
+const ReadStateTypes = fn(6050).ReadStateTypes;
 const ThreadMemberFlags = fn(1112).ThreadMemberFlags;
 const logger = new LoggerDefault("ReadStateStore");
 let closure_60 = BasicPermissions.VIEW_CHANNEL | BasicPermissions.READ_MESSAGE_HISTORY;
@@ -1923,14 +1923,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(15873, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(15886, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(15873, dependencyMap.paths);
+          const promise = asyncRequireImpl(15886, dependencyMap.paths);
         }
       }
     });
@@ -3618,7 +3618,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "$0.00", trackAnalytics: "SUBSCRIPTION" });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "BLURPLE_29", trackAnalytics: 1 });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

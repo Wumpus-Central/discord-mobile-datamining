@@ -1,5 +1,5 @@
 // discord_app/lib/Histogram.tsx
-import TDigest from "../../_runtime/05527_TDigest.js";
+import TDigest from "../../_runtime/05530_TDigest.js";
 import size from "../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("lib/Histogram.tsx");

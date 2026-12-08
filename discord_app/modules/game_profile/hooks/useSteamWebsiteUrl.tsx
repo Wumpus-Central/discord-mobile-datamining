@@ -30,7 +30,7 @@ export function useSteamWebsiteUrl(id) {
         } else {
           const websites = game.websites;
           const found = websites.find(
-            (category) => category.category === id(9340).ThirdPartyGameApplicationWebsiteCategory.STEAM,
+            (category) => category.category === id(9348).ThirdPartyGameApplicationWebsiteCategory.STEAM,
           );
           if (found != null) {
             const url = found.url;

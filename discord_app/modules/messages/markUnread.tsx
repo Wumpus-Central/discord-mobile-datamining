@@ -1,6 +1,7 @@
 // discord_app/modules/messages/markUnread.tsx
 import LoggerDefault from "../debug/Logger.tsx";
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
+import HTTPUtils from "../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
 import ThreadActionCreatorsDefault from "../threads/ThreadActionCreators.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import JoinedThreadsStore from "../threads/JoinedThreadsStore.tsx";
@@ -8,7 +9,7 @@ import ChannelStore from "../../stores/ChannelStore.tsx";
 import MessageStore from "../../stores/MessageStore.tsx";
 import UserStore from "../../stores/UserStore.tsx";
 
-const require = fn;
+require = fn;
 let closure_11 = async function _markUnread(arg0) {
   if (c5 === 2) {
     c5 = 3;
@@ -82,16 +83,7 @@ let closure_11 = async function _markUnread(arg0) {
             }
             const obj7 = { channelId: closure_130_0, messageId: closure_130_1 };
             closure_131_10.log("Marking unread", obj7);
-            const HTTP = closure_131_0(closure_131_2[10]).HTTP;
-            const request = {
-              url: closure_131_9.MESSAGE_ACK(closure_130_0, closure_130_3),
-              body: null,
-              oldFormErrors: true,
-              rejectWithError: true,
-            };
-            const obj8 = { manual: true, mention_count: closure_130_4 };
-            request.body = obj8;
-            HTTP.post(request);
+            closure_131_12(closure_130_0, closure_130_3, closure_130_4);
             const toArrayResult = messages.toArray();
           }
           c5 = 3;
@@ -117,16 +109,26 @@ let closure_11 = async function _markUnread(arg0) {
       if (!closure_131_4.hasJoined(closure_130_0)) {
         c4 = 2;
         c5 = 1;
-        const obj11 = { value: closure_131_1(closure_131_2[9]).joinThread(closure_130_5, "Mark Unread"), done: false };
-        return obj11;
+        const obj10 = { value: closure_131_1(closure_131_2[9]).joinThread(closure_130_5, "Mark Unread"), done: false };
+        return obj10;
       }
-    } catch (tmp35) {
+    } catch (tmp33) {
       c5 = tmp;
-      throw tmp35;
+      throw tmp33;
     }
   }
 };
-const shouldBadgeMessage = fn(5379).shouldBadgeMessage;
+function manualAck(arg0, arg1, mention_count) {
+  const HTTP = HTTPUtils.HTTP;
+  const request = {
+    url: Endpoints.MESSAGE_ACK(arg0, arg1),
+    body: { manual: true, mention_count },
+    oldFormErrors: true,
+    rejectWithError: true,
+  };
+  return HTTP.post(request);
+}
+const shouldBadgeMessage = fn(5382).shouldBadgeMessage;
 const Endpoints = fn(1071).Endpoints;
 let closure_10 = new LoggerDefault("markUnread");
 const size = fn(2);
@@ -142,3 +144,4 @@ export default function markUnread() {
   }
   return applyArgumentsResult;
 }
+export { manualAck };

@@ -30,15 +30,15 @@ function getAttachmentsRestriction(type) {
   }
 }
 const View = fn(17).View;
-const ChannelRecord = fn(5039);
+const ChannelRecord = fn(5042);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(8951).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(8952).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(8959).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(8960).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_22 = createStyles.createStyles(obj2);
 const size = fn(2);

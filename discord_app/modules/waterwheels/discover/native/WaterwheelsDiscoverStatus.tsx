@@ -1,7 +1,7 @@
 // discord_app/modules/waterwheels/discover/native/WaterwheelsDiscoverStatus.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2682 from "../../Waterwheels.messages.js";
+import _modDef2684 from "../../Waterwheels.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import DiscoverFeedSkeletonDefault from "DiscoverFeedSkeleton.tsx";
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   container: {
     flex: 1,
@@ -74,13 +74,13 @@ export default function WaterwheelsDiscoverStatus(onRetry) {
     if ("error" === status) {
       const obj = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centered, children: null };
       const intl = util.intl;
-      obj.children = intl.string(_modDef2682.vtx6nV);
+      obj.children = intl.string(_modDef2684.vtx6nV);
       tmp8 = hasOwnProperty(Text_Text.Heading, obj);
     }
     const items1 = [tmp8];
     const obj4 = { variant: "body-sm/normal", color: "text-default", style: tmp.centered, children: null };
     const intl2 = util.intl;
-    obj4.children = intl2.string(_modDef2682["9KIqrW"]);
+    obj4.children = intl2.string(_modDef2684["9KIqrW"]);
     items1[1] = hasOwnProperty(Text_Text.Text, obj4);
     obj3.children = items1;
     const items2 = [timestampProducer(View, obj3)];
@@ -147,7 +147,7 @@ export function WaterwheelsDiscoverRefreshError(retryAfterAt) {
   );
   const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef2682["4O8kV0"]);
+  obj2.children = intl.string(_modDef2684["4O8kV0"]);
   const items2 = [hasOwnProperty(Text_Text.Text, obj2)];
   const obj3 = { size: "sm", variant: "secondary", text: null, onPress: null, disabled: null };
   const intl2 = util.intl;

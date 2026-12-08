@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import _mod1658 from "../../../../../_runtime/metro/01658__.js";
-import _modDef2682 from "../../Waterwheels.messages.js";
+import _modDef2684 from "../../Waterwheels.messages.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../../design/animation/reanimated/timing/timingPresets.tsx";
 import GameCoverDefault from "../../native/GameCover.tsx";
@@ -17,11 +17,11 @@ const useInterestTileSelectionDefault = useInterestTileSelection;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: closure_4, Pressable: hasOwnProperty, StyleSheet: closure_6 } = get_ActivityIndicator);
-const InterestGamePickerConstants = fn(18462);
+const InterestGamePickerConstants = fn(18476);
 ({ MAX_SELECTIONS: metroImportDefault, TILE_ASPECT_RATIO: closure_8 } = InterestGamePickerConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_11 = createStyles.createStyles((borderRadius) => {
   const obj = {
     wrapper: { borderRadius },
@@ -253,7 +253,7 @@ export default noop.memo(function InterestGameTile(game) {
   if (unavailable) {
     const intl = util.intl;
     const obj4 = { count: max, max };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef2682.v9v0uY, obj4);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef2684.v9v0uY, obj4);
   }
   obj3.accessibilityHint = formatToPlainStringResult;
   obj3.onPress = function onPress() {

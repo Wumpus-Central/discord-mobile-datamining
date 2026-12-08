@@ -112,6 +112,7 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, arg2, a
   return obj;
 };
 prototype["internalBinaryWrite"] = function internalBinaryWrite(headerLocalized, tag, writeUnknownFields) {
+  let length;
   if (headerLocalized.headerLocalized) {
     const LocalizedString = localized_string.LocalizedString;
     const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);

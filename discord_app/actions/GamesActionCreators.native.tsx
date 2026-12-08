@@ -39,8 +39,8 @@ let closure_9 = async function _joinViaDeeplink(arg0) {
         const join_url = body.body.join_url;
         const secret = body.body.secret;
         if (null != join_url) {
-          applicationId(5896).openURL(join_url, constants.EXTERNAL);
-          const obj3 = applicationId(5896);
+          applicationId(5899).openURL(join_url, constants.EXTERNAL);
+          const obj3 = applicationId(5899);
           const obj2 = {
             type: "ACTIVITY_JOIN",
             applicationId,
@@ -65,8 +65,8 @@ let closure_9 = async function _joinViaDeeplink(arg0) {
         } else {
           const _HermesInternal = HermesInternal;
           const combined = "" + closure_1_4.replace(/\/+$/, "") + constants.GAME_INVITE_FRAGMENT + secret;
-          applicationId(5896).openURL(combined, constants.EXTERNAL);
-          const obj6 = applicationId(5896);
+          applicationId(5899).openURL(combined, constants.EXTERNAL);
+          const obj6 = applicationId(5899);
           const obj8 = {
             type: "ACTIVITY_JOIN",
             applicationId,
@@ -129,7 +129,7 @@ const Constants = fn(1071);
   WebBrowserType: closure_6,
   ActivityFlags: metroImportDefault,
 } = Constants);
-const ActivityIntent = fn(12158).ActivityIntent;
+const ActivityIntent = fn(12168).ActivityIntent;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GamesActionCreators.native.tsx");
 

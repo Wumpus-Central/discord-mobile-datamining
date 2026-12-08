@@ -8,6 +8,7 @@ import useAnalyticsLocationsDefault from "../../../app_analytics/useAnalyticsLoc
 import PremiumFeaturesCards from "../../../user_settings/premium/native/PremiumFeaturesCards.tsx";
 import usePremiumPlanPriceDefault from "../../native/hooks/usePremiumPlanPrice.tsx";
 import usePremiumFeaturesDefault from "../../../user_settings/premium/native/utils/usePremiumFeatures.tsx";
+import UploadLimitBetaBadge from "../../file_upload/native/UploadLimitBetaBadge.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -50,21 +51,26 @@ function PlanSelectCardPrices(arg0) {
 }
 function PlanSelectCardPerks(premiumType) {
   _require = closure_11();
-  const arr = usePremiumFeaturesDefault(premiumType.premiumType);
+  const arr = usePremiumFeaturesDefault(premiumType.premiumType, undefined, undefined, { showEclairUploadLimit: true });
   return closure_6(require("Stack/Stack").Stack, {
     spacing: nativeDefault.space.PX_8,
-    children: usePremiumFeaturesDefault(premiumType.premiumType).map((label) => {
+    children: usePremiumFeaturesDefault(premiumType.premiumType, undefined, undefined, {
+      showEclairUploadLimit: true,
+    }).map((label) => {
       label = label.label;
+      ({ IconComponent, showBetaBadge } = label);
       const obj = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_12, children: null };
-      items = [
-        timestampProducer(label.IconComponent, { size: "sm", color: nativeDefault.colors.ICON_STRONG }),
-        timestampProducer(Text_Text.Text, {
+      items = [timestampProducer(IconComponent, { size: "sm", color: nativeDefault.colors.ICON_STRONG })];
+      const obj3 = {
+        showBadge: true === showBetaBadge,
+        children: timestampProducer(Text_Text.Text, {
           variant: "body-md/medium",
           color: "text-strong",
           style: perkLabel.perkLabel,
           children: label,
         }),
-      ];
+      };
+      items[1] = timestampProducer(UploadLimitBetaBadge.WithUploadLimitBetaBadge, obj3);
       obj.children = items;
       return metroImportDefault(Stack_Stack.Stack, obj, label);
     }),
@@ -75,8 +81,8 @@ function PlanSelectCard(onLayout) {
   ({ applicationId: importDefault, onPaymentSuccess: dependencyMap, onPaymentDismiss: View } = onLayout);
   const tmp = closure_11();
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  const theme = premiumType(5247).useThemeContext().theme;
-  premiumType(5208);
+  const theme = premiumType(5250).useThemeContext().theme;
+  premiumType(5211);
   if (premiumType === PremiumTypes.TIER_2) {
     const obj2 = { variant: "expressive", iconColor: nativeDefault.colors.CONTROL_EXPRESSIVE_TEXT_DEFAULT };
     let obj4 = obj2;
@@ -95,11 +101,11 @@ function PlanSelectCard(onLayout) {
       backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
       style: tmp.gradient,
     };
-    items = [closure_6(tmp4(7984).ExpressiveGradient, obj7)];
+    items = [closure_6(tmp4(7988).ExpressiveGradient, obj7)];
     const obj8 = {
       style: tmp.wumpus,
       pointerEvents: "none",
-      children: closure_6(tmp4(14021).NitroWumpusFlightLeft3dIllustration, { accessible: false, width: 320 }),
+      children: closure_6(tmp4(14029).NitroWumpusFlightLeft3dIllustration, { accessible: false, width: 320 }),
     };
     items[1] = closure_6(View, obj8);
     obj6.children = items;
@@ -109,9 +115,9 @@ function PlanSelectCard(onLayout) {
   const obj9 = { spacing: nativeDefault.space.PX_4, children: null };
   const intl = tmp4(1113).intl;
   const t = tmp4(1113).t;
-  const obj = premiumType(5247);
+  const obj = premiumType(5250);
   const items2 = [
-    closure_6(premiumType(5708).Heading, {
+    closure_6(premiumType(5711).Heading, {
       variant: "nitro-md",
       color: "text-strong",
       children: intl.string(premiumType === PremiumTypes.TIER_2 ? t.lG6a5x : t["t9uG/o"]),
@@ -119,7 +125,7 @@ function PlanSelectCard(onLayout) {
     closure_6(PlanSelectCardPrices, { premiumType }),
   ];
   obj9.children = items2;
-  items1[1] = closure_7(premiumType(5707).Stack, obj9);
+  items1[1] = closure_7(premiumType(5710).Stack, obj9);
   items1[2] = closure_6(View, { style: tmp.divider });
   items1[3] = closure_6(PlanSelectCardPerks, { premiumType });
   const obj12 = { style: tmp.cta, children: null };
@@ -127,7 +133,7 @@ function PlanSelectCard(onLayout) {
   const t2 = tmp4(1113).t;
   const obj13 = {
     text: intl2.string(premiumType === PremiumTypes.TIER_2 ? t2["8x0jKT"] : t2.cM8bbx),
-    icon: closure_6(premiumType(8688).NitroWheelIcon, { size: "md", color: obj4.iconColor }),
+    icon: closure_6(premiumType(8696).NitroWheelIcon, { size: "md", color: obj4.iconColor }),
     variant: obj4.variant,
     size: "lg",
     grow: true,
@@ -142,7 +148,7 @@ function PlanSelectCard(onLayout) {
       });
     },
   };
-  obj12.children = closure_6(premiumType(5722).Button, obj13);
+  obj12.children = closure_6(premiumType(5725).Button, obj13);
   items1[4] = closure_6(View, obj12);
   obj5.children = items1;
   return closure_7(View, obj5);
@@ -170,7 +176,7 @@ const dependencyMap = {
     yearly: SubscriptionPlans.PREMIUM_YEAR_TIER_2,
   },
 };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj4 = {
   container: { width: "100%", gap: nativeDefault.space.PX_12 },
   card: null,

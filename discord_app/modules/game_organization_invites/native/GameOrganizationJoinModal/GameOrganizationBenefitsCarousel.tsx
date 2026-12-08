@@ -44,8 +44,9 @@ function BenefitsCarousel(cardWidth) {
   [tmp6, c4] = noop.useState(0);
   const tmp7 = _slicedToArray(noop.useState(0), 2);
   closure_5 = tmp7[1];
-  let obj = { style: tmp2.carouselContainer, children: null };
-  const obj2 = {
+  let obj = { style: tmp2.container, children: null };
+  const obj2 = { style: tmp2.carouselContainer, children: null };
+  const obj3 = {
     style: tmp2.carousel,
     width: sum,
     pageIndictor: false,
@@ -81,8 +82,8 @@ function BenefitsCarousel(cardWidth) {
   };
   const tmp5 = _slicedToArray(noop.useState(0), 2);
   const tmp9 = closure_5;
-  const prop = cardWidth(12257).GAME_ORGANIZATION_BENEFITS;
-  obj2.children = prop.map((key, index) => {
+  const prop = cardWidth(12267).GAME_ORGANIZATION_BENEFITS;
+  obj3.children = prop.map((key, index) => {
     const obj = { cardWidth, text: null, Illustration: null, isLast: null };
     const intl = util.intl;
     let str = displayNoun;
@@ -94,41 +95,48 @@ function BenefitsCarousel(cardWidth) {
     obj.isLast = index === GameOrganizationBenefits.GAME_ORGANIZATION_BENEFITS.length - 1;
     return timestampProducer(BenefitCard, obj, key.key);
   });
-  obj.children = closure_6(displayNoun(10054), obj2);
-  const children = [closure_6(closure_5, obj)];
+  obj2.children = closure_6(displayNoun(10062), obj3);
+  items = [closure_6(closure_5, obj2)];
   let tmp10Result = null;
-  if (cardWidth(12257).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(12267).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp10Result = null;
     if (tmp6 > 0) {
       tmp10Result = null;
       if (tmp7[0] > tmp6) {
-        const obj3 = {
+        const obj4 = {
           containerStyle: tmp2.pagination,
-          numberOfItems: tmp13(12257).GAME_ORGANIZATION_BENEFITS.length,
+          numberOfItems: tmp13(12267).GAME_ORGANIZATION_BENEFITS.length,
           currentIndex: tmp4,
         };
-        tmp10Result = closure_6(tmp13(1188).CarouselPagination, obj3);
+        tmp10Result = closure_6(tmp13(1188).CarouselPagination, obj4);
       }
     }
   }
-  children[1] = tmp10Result;
-  return closure_7(tmp9, { children });
+  items[1] = tmp10Result;
+  obj.children = items;
+  return closure_7(tmp9, obj);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_10 = createStyles.createStyles((width) => {
   const obj = {
+    container: { paddingBottom: nativeDefault.space.PX_24 },
     carouselContainer: { marginHorizontal: -PX_16 },
     carousel: { alignItems: "stretch" },
     carouselContent: { paddingHorizontal: PX_16 },
-    card: { padding: nativeDefault.space.PX_16, width, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED },
-    cardSpacing: { marginRight: PX_12 },
-    pagination: { paddingBottom: 0 },
+    card: null,
+    cardSpacing: null,
+    pagination: null,
   };
+  const obj2 = { paddingBottom: nativeDefault.space.PX_24 };
+  const obj3 = { marginHorizontal: -PX_16 };
+  obj.card = { padding: nativeDefault.space.PX_16, width, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
+  obj.cardSpacing = { marginRight: PX_12 };
+  obj.pagination = { paddingBottom: 0 };
   return obj;
 });
 const size = fn(2);

@@ -72,7 +72,7 @@ let closure_14 = async function _handleBoostPress() {
   })();
 };
 let View = fn(17).View;
-let closure_7 = fn(6041).PremiumGuildSubscribeModalScenes;
+let closure_7 = fn(6044).PremiumGuildSubscribeModalScenes;
 const Constants = fn(1071);
 ({
   AnalyticsObjects: closure_8,

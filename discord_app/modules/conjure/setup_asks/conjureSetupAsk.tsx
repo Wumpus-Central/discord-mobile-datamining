@@ -22,7 +22,7 @@ function conjureSetupAskState(ask, settings) {
     }
     const found = secrets.filter((set) => set.set);
     const fields = request.fields;
-    length = fields.filter((name) => !set.has(name.name)).length;
+    let length = fields.filter((name) => !set.has(name.name)).length;
     let str3 = "saved";
     if ("received" !== status) {
       str3 = status;

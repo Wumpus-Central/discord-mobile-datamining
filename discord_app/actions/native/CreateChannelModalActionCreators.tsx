@@ -33,8 +33,8 @@ export default {
           }
         },
       };
-      obj2.pushLazy(self(2124)(9124, dependencyMap.paths), obj, CREATE_CHANNEL_MODAL_KEY);
-      const tmp9 = self(2124)(9124, dependencyMap.paths);
+      obj2.pushLazy(self(2124)(9132, dependencyMap.paths), obj, CREATE_CHANNEL_MODAL_KEY);
+      const tmp9 = self(2124)(9132, dependencyMap.paths);
     }
   },
   close() {

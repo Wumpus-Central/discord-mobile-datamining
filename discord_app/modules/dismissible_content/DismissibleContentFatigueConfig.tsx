@@ -125,6 +125,7 @@ const items = [
   dismissible_content.DismissibleContent.ORB_WALLET_NITRO_UPSELL_CTA_CARD_MOBILE,
   dismissible_content.DismissibleContent.ORB_WALLET_ORBS_ARCADE_CTA_CARD_MOBILE,
   dismissible_content.DismissibleContent.BUILD_A_BEAR_RELAUNCH_COACHMARK,
+  dismissible_content.DismissibleContent.DEFAULT_NITRO_SOUNDS_CAROUSEL_PREVIEW,
 ];
 const set = new Set(items);
 const result = size.fileFinishedImporting("modules/dismissible_content/DismissibleContentFatigueConfig.tsx");

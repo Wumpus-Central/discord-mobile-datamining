@@ -1,7 +1,7 @@
 // discord_app/modules/waterwheels/discover/native/DiscoverIntro.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2682 from "../../Waterwheels.messages.js";
+import _modDef2684 from "../../Waterwheels.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -9,7 +9,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   block: {
     paddingHorizontal: nativeDefault.space.PX_16,
@@ -38,7 +38,7 @@ export default function DiscoverIntro() {
   items = [React4(Text_Text.Text, obj3)];
   const obj4 = { variant: "body-md/normal", color: "text-default", children: null };
   const intl2 = util.intl;
-  obj4.children = intl2.string(_modDef2682.mba5qu);
+  obj4.children = intl2.string(_modDef2684.mba5qu);
   items[1] = React4(Text_Text.Text, obj4);
   obj2.children = items;
   obj.children = hasOwnProperty(View, obj2);

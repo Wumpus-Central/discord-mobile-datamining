@@ -17,8 +17,8 @@ export default function openGuildTagCreateFlow(guilds, analyticsLocation) {
     items = [analyticsLocation];
     obj4.location_stack = items;
     obj3.impressionProperties = obj4;
-    obj2.openLazy(asyncRequireImpl(14558, dependencyMap.paths), "GuildTagCreateGuildListBottomSheet", obj3);
-    const tmp9 = asyncRequireImpl(14558, dependencyMap.paths);
+    obj2.openLazy(asyncRequireImpl(14567, dependencyMap.paths), "GuildTagCreateGuildListBottomSheet", obj3);
+    const tmp9 = asyncRequireImpl(14567, dependencyMap.paths);
   } else {
     const obj = { guildId: guilds[0].id, autoOpenPerkId: Powerups.GUILD_POWERUP_TAG_SKU_ID, analyticsLocation };
     openGuildPowerupsModalDefault(obj);

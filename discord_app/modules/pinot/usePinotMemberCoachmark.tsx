@@ -10,24 +10,24 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/pinot/usePinotMemberCoachmark.tsx");
 
 export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
-  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(11696).useIsPinotMemberCoachmarkEligible(
+  const isPinotMemberCoachmarkEligible = pinotPromotableChannelId(11705).useIsPinotMemberCoachmarkEligible(
     channel,
     mobile_member_coachmark,
   );
-  let obj = pinotPromotableChannelId(11696);
-  pinotPromotableChannelId = pinotPromotableChannelId(11691).usePinotPromotableChannelId(
+  let obj = pinotPromotableChannelId(11705);
+  pinotPromotableChannelId = pinotPromotableChannelId(11700).usePinotPromotableChannelId(
     channel,
     mobile_member_coachmark,
   );
-  const obj2 = pinotPromotableChannelId(11691);
+  const obj2 = pinotPromotableChannelId(11700);
   if (isPinotMemberCoachmarkEligible) {
-    items = [tmp(5019).DismissibleContent.PINOT_MEMBER_COACHMARK];
+    items = [tmp(5021).DismissibleContent.PINOT_MEMBER_COACHMARK];
     let items1 = items;
   } else {
     items1 = [];
   }
   const tmp5 = _slicedToArray(
-    pinotPromotableChannelId(9644).useSelectedDismissibleContent(items1, { bypassAutoDismiss: true }),
+    pinotPromotableChannelId(9652).useSelectedDismissibleContent(items1, { bypassAutoDismiss: true }),
     2,
   );
   dependencyMap = tmp6;
@@ -39,7 +39,7 @@ export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
       PinotMemberNoticeActionCreators.ackPinotMemberNotice(tmp2);
     }
   }, items2);
-  obj4.visible = tmp5[0] === pinotPromotableChannelId(5019).DismissibleContent.PINOT_MEMBER_COACHMARK;
+  obj4.visible = tmp5[0] === pinotPromotableChannelId(5021).DismissibleContent.PINOT_MEMBER_COACHMARK;
   obj4.markAsDismissed = callback;
   return obj4;
 }

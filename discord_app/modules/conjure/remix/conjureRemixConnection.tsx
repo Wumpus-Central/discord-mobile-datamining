@@ -7,32 +7,32 @@ import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js
 
 require = fn;
 let closure_5 = async function _acceptRemix(arg0) {
-  if (c6 === 2) {
-    c6 = 3;
+  if (c7 === 2) {
+    c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
+  } else if (tmp5 === 3) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
+      let obj2 = { value, done: true };
       return obj2;
     } else {
       return { value: "JSON", done: null };
     }
   } else {
     try {
-      c6 = 2;
-      if (0 === c5) {
+      c7 = 2;
+      if (0 === c6) {
         if (arg0 === 1) {
-          c6 = 3;
+          c7 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c6 = 3;
-          const obj3 = { value, done: true };
+          c7 = 3;
+          let obj3 = { value, done: true };
           return obj3;
         } else {
-          closure_4 = tmp5;
-          closure_3 = tmp2;
+          closure_4 = tmp2;
+          closure_3 = tmp6;
           closure_131_2 = undefined;
           closure_131_0 = closure_0;
           closure_131_1 = closure_1;
@@ -48,117 +48,181 @@ let closure_5 = async function _acceptRemix(arg0) {
           closure_131_7 = undefined;
           closure_131_8 = undefined;
           closure_131_9 = undefined;
-          c5 = 1;
           c6 = 1;
+          c7 = 1;
           return { value: "formatToPlainString", done: true };
         }
-      } else if (1 === tmp5) {
+      } else if (1 === tmp6) {
         if (arg0 === 1) {
-          c6 = 3;
+          c7 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c6 = 3;
-          const obj4 = { value, done: true };
+          c7 = 3;
+          let obj4 = { value, done: true };
           return obj4;
         } else {
           items = [closure_131_0, closure_132_0(closure_132_2[3]).mintWorkerTicket(closure_131_1)];
-          c5 = 2;
-          c6 = 1;
-          const obj5 = { value: Promise.all(items), done: false };
-          return obj5;
+          c6 = 2;
+          c7 = 1;
+          let obj6 = { value: Promise.all(items), done: false };
+          return obj6;
         }
-      } else {
-        if (2 === tmp5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
-          } else {
-            closure_131_3 = value;
-            closure_131_4 = closure_132_3(closure_131_3, 2);
-            closure_131_5 = closure_131_4[0];
-            closure_131_6 = closure_131_4[1];
-            const _URLSearchParams = URLSearchParams;
-            const obj8 = { ticket: closure_131_5.ticket };
-            const uRLSearchParams = new URLSearchParams(obj8);
-            closure_131_7 = uRLSearchParams;
-            closure_131_8 = 1;
-          }
-        } else if (3 === tmp5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
-          } else {
-            closure_131_9 = value;
-            if (null != closure_131_9) {
-              if (closure_131_9 < 300) {
-                c6 = 3;
-                return { value: "accepted", done: true };
-              }
-            }
-            if (409 === closure_131_9) {
-              c6 = 3;
-              return { value: "unreachable", done: true };
-            } else {
-              if (null != closure_131_9) {
-                if (closure_131_9 < 500) {
-                  if (429 !== closure_131_9) {
-                    c6 = 3;
-                    return { value: "rejected", done: true };
-                  }
-                }
-              }
-              if (3 === closure_131_8) {
-                c6 = 3;
-                return { value: "unreachable", done: true };
-              } else {
-                const promise = new Promise((arg0) => setTimeout(arg0, 1000));
-                c5 = 4;
-                c6 = 1;
-                const obj10 = { value: promise, done: false };
-                return obj10;
-              }
-            }
-          }
-        } else if (arg0 === 1) {
-          c6 = 3;
+      } else if (2 === tmp6) {
+        if (arg0 === 1) {
+          c7 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c6 = 3;
-          const obj = { value, done: true };
-          return obj;
+          c7 = 3;
+          const obj7 = { value, done: true };
+          return obj7;
         } else {
-          closure_131_8 = closure_131_8 + 1;
+          closure_131_4 = value;
+          closure_131_5 = closure_132_3(closure_131_4, 2);
+          closure_131_6 = closure_131_5[0];
+          closure_131_7 = closure_131_5[1];
+          const _URLSearchParams = URLSearchParams;
+          const obj8 = { ticket: closure_131_6.ticket };
+          const uRLSearchParams = new URLSearchParams(obj8);
+          closure_131_8 = uRLSearchParams;
+          closure_131_9 = 0;
+          c5 = 1;
+          const obj9 = {
+            maxAttempts: 3,
+            delayMs() {
+              let num = 0;
+              if (obj.isOnline()) {
+                num = 1000;
+              }
+              return num;
+            },
+            onRetry() {
+              closure_9 = Date.now() + 1000;
+            },
+            onlineTimeoutMs() {
+              return Math.max(0, closure_9 - Date.now());
+            },
+            onUserChange: "ignore",
+          };
+          c6 = 4;
+          c7 = 1;
+          const obj10 = {
+            value: closure_132_1(closure_132_2[4])(
+              closure_132_4(async () => {
+                if (c2 === 2) {
+                  c2 = 3;
+                  throw new TypeError("Generator functions may not be called on executing generators");
+                } else if (tmp4 === 3) {
+                  if (arg0 === 1) {
+                    throw value;
+                  } else if (arg0 === 2) {
+                    const obj2 = { value, done: true };
+                    return obj2;
+                  } else {
+                    return { value: "JSON", done: null };
+                  }
+                } else {
+                  try {
+                    c2 = 2;
+                    if (0 === c1) {
+                      if (arg0 === 1) {
+                        c2 = 3;
+                        throw value;
+                      } else if (arg0 === 2) {
+                        c2 = 3;
+                        const obj3 = { value, done: true };
+                        return obj3;
+                      } else {
+                        closure_0 = tmp2;
+                        closure_128_0 = undefined;
+                        let _fetch = fetch;
+                        const _HermesInternal2 = HermesInternal;
+                        let then = "" + baseUrl.baseUrl + "/agent/fork?" + closure_2_8;
+                        let fn = { method: "POST", headers: { "content-type": "application/json" }, body: null };
+                        let obj4 = { dest_ticket: ticket.ticket };
+                        if (closure_2_2) {
+                          let obj5 = { copy: true };
+                        } else {
+                          obj5 = {};
+                        }
+                        const merged = Object.assign(obj5);
+                        obj4 = JSON.stringify(obj4);
+                        fn.body = obj4;
+                        _fetch = _fetch(then, fn);
+                        then = _fetch.then;
+                        fn = () => null;
+                        then((status) => status.status, fn);
+                        c1 = 1;
+                        c2 = 1;
+                      }
+                    } else if (arg0 === 1) {
+                      c2 = 3;
+                      throw value;
+                    } else if (arg0 === 2) {
+                      c2 = 3;
+                      const obj6 = { value, done: true };
+                      return obj6;
+                    } else {
+                      closure_128_0 = value;
+                      if (null != closure_128_0) {
+                        if (closure_128_0 < 500) {
+                          if (429 !== closure_128_0) {
+                            c2 = 3;
+                            const obj = { value: closure_128_0, done: true };
+                            return obj;
+                          }
+                        }
+                      }
+                      const _Error = Error;
+                      const _HermesInternal = HermesInternal;
+                      const error = new Error("Remix accept failed with status " + closure_128_0);
+                      throw error;
+                    }
+                  } catch (tmp21) {
+                    c2 = tmp;
+                    throw tmp21;
+                  }
+                }
+              }),
+              obj9,
+            ),
+            done: false,
+          };
+          return obj10;
         }
-        let _fetch = fetch;
-        const _HermesInternal = HermesInternal;
-        let then = "" + closure_131_5.baseUrl + "/agent/fork?" + closure_131_7;
-        let request = { method: "POST", headers: { "content-type": "application/json" }, body: null };
-        let fn = { dest_ticket: closure_131_6.ticket };
-        if (closure_131_2) {
-          let obj11 = { copy: true };
-        } else {
-          obj11 = {};
+      } else if (3 === tmp6) {
+        c5 = 0;
+        c7 = 3;
+        return { value: "unreachable", done: true };
+      } else if (arg0 === 1) {
+        c7 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 0;
+        c7 = 3;
+        const obj11 = { value, done: true };
+        return obj11;
+      } else {
+        closure_131_3 = value;
+        c5 = 0;
+        let str = "accepted";
+        if (closure_131_3 >= 300) {
+          let str2 = "rejected";
+          if (409 === closure_131_3) {
+            str2 = "unreachable";
+          }
+          str = str2;
         }
-        const merged = Object.assign(obj11);
-        request.body = JSON.stringify(fn);
-        _fetch = _fetch(then, request);
-        then = _fetch.then;
-        fn = (status) => status.status;
-        request = then(fn, () => null);
-        c5 = 3;
-        c6 = 1;
+        c7 = 3;
+        let obj = { value: str, done: true };
+        return obj;
       }
-    } catch (tmp41) {
-      c6 = tmp;
-      throw tmp41;
+    } catch (tmp19) {
+      if (tmp3 === c5) {
+        c7 = tmp;
+        throw tmp19;
+      } else {
+        c6 = tmp;
+      }
     }
   }
 };

@@ -6,12 +6,12 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const Routes = fn(1071).Routes;
-const StaticChannelRoute = fn(5042).StaticChannelRoute;
+const StaticChannelRoute = fn(5045).StaticChannelRoute;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   container: {
-    marginVertical: fn(5745).CHANNEL_MARGIN_VERTICAL,
+    marginVertical: fn(5748).CHANNEL_MARGIN_VERTICAL,
     marginHorizontal: 8,
     borderRadius: nativeDefault.radii.md,
   },
@@ -27,7 +27,7 @@ export default function GuildHomeChannelRow(selected) {
   const callback = noop.useCallback(() => {
     router_utils.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.GUILD_HOME));
   }, items);
-  const ChannelModes = id(13267).ChannelModes;
+  const ChannelModes = id(13277).ChannelModes;
   if (selected) {
     let DEFAULT = ChannelModes.SELECTED;
     let tmp5 = tmp3;
@@ -54,8 +54,8 @@ export default function GuildHomeChannelRow(selected) {
   const intl2 = tmp5(1113).intl;
   obj2.name = intl2.string(tmp5(1113).t.VbpLyU);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp5(13267).BaseChannelName, { name: null, mode: null });
-  obj.icon = jsx(tmp5(13267).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(15861).SignPostIcon });
+  obj.name = jsx(tmp5(13277).BaseChannelName, { name: null, mode: null });
+  obj.icon = jsx(tmp5(13277).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp5(15874).SignPostIcon });
   return (
     <tmp7
       onPress={callback}

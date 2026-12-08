@@ -470,7 +470,7 @@ export function trackSearchResultsViewed(guildResults) {
     location: null,
     category_id: null,
   };
-  length = null;
+  let length = null;
   if (undefined !== guildResults.guildResults) {
     length = guildResults.length;
   }

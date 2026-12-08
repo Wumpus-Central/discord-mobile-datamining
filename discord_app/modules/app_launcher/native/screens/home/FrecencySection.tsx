@@ -117,7 +117,7 @@ function FrecentApp(app) {
   if (null == app.section) {
     return null;
   } else {
-    const appLauncherIconSource = app(12926).getAppLauncherIconSource(app.section.application);
+    const appLauncherIconSource = app(12936).getAppLauncherIconSource(app.section.application);
     let obj = {
       style: disabled ? tmp.appContainerDisabled : tmp.appContainer,
       disabled,
@@ -149,22 +149,22 @@ function FrecentApp(app) {
     let tmp3 = null != appLauncherIconSource;
     if (tmp3) {
       const obj2 = { style: tmp.appIcon, source: appLauncherIconSource };
-      tmp3 = closure_11(onAppSelected(5904), obj2);
+      tmp3 = closure_11(onAppSelected(5907), obj2);
     }
     items = [tmp3];
     const obj3 = { submitting, style: tmp.submittingOverlay };
-    items[1] = closure_11(app(12938).SubmittingOverlay, obj3);
+    items[1] = closure_11(app(12948).SubmittingOverlay, obj3);
     obj.children = items;
-    return closure_12(app(6809).PressableOpacity, obj, app.applicationId);
+    return closure_12(app(6812).PressableOpacity, obj, app.applicationId);
   }
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-let FrecencySectionSelection = fn(12928).FrecencySectionSelection;
+let FrecencySectionSelection = fn(12938).FrecencySectionSelection;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   container: { marginBottom: nativeDefault.space.PX_16 },
   headerContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" },
@@ -313,7 +313,7 @@ export default function FrecencySection(loading) {
       if (!tmp) {
         let HOME = dependencyMap;
         if (first === obj11.APPS) {
-          length = apps.length;
+          let length = apps.length;
         } else {
           length = commands.length;
         }

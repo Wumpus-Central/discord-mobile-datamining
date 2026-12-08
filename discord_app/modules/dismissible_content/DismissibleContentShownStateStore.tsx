@@ -571,7 +571,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
     }
   }
 });
-const batchInvocationManager = new fn(5030).BatchInvocationManager(function() {
+const batchInvocationManager = new fn(5032).BatchInvocationManager(function() {
   const self = this;
   const apply = closure_0.apply;
   if (typeof apply === "unknown") {
@@ -652,9 +652,9 @@ export function isStateInCooldown(shownFatigableCandidate) {
 }
 export function addCandidateContent(content) {
   closure_0 = content;
-  closure_1 = closure_0(5023).bypassesFatigue(content.content);
+  closure_1 = closure_0(5025).bypassesFatigue(content.content);
   dependencyMap = null;
-  let obj = closure_0(5023);
+  let obj = closure_0(5025);
   closure_0(1265).batchUpdates(() => {
     state.setState((candidates) => {
       const obj = {};
@@ -699,62 +699,91 @@ export function removeCandidateContent(arg0, arg1) {
       obj.currentlyShown = new Set(candidates.currentlyShown);
       set = new Set(candidates.currentlyShown);
       obj.currentlyShownGroup = new Set(candidates.currentlyShownGroup);
-      const shownFatigableCandidate = obj.shownFatigableCandidate;
-      content = undefined;
-      if (shownFatigableCandidate != null) {
-        content = shownFatigableCandidate.content;
-      }
-      closure_3 = content === content.content;
       if (closure_1_1) {
-        const candidates2 = obj.candidates;
-        candidates2.delete(tmp6.content);
-        if (null != tmp6) {
-          if (null != tmp6.content) {
-            const currentlyShown2 = obj.currentlyShown;
-            currentlyShown2.delete(tmp6.content);
+        candidates = obj.candidates;
+        if (!candidates.has(closure_1_0.content)) {
+          if (obj2.getConfig({ location: "dismissible_content_unchanged_pool_removal" }).enabled) {
+            const candidates2 = obj.candidates;
+            candidates2.delete(closure_1_0.content);
+            if (null != closure_1_0) {
+              if (null != closure_1_0.content) {
+                const currentlyShown = obj.currentlyShown;
+                currentlyShown.delete(closure_1_0.content);
+              }
+              if (null != closure_1_0.groupName) {
+                const currentlyShownGroup = obj.currentlyShownGroup;
+                currentlyShownGroup.delete(closure_1_0.groupName);
+              }
+              const shownFatigableCandidate = obj.shownFatigableCandidate;
+              let content;
+              if (shownFatigableCandidate != null) {
+                content = shownFatigableCandidate.content;
+              }
+              if (content === closure_1_0.content) {
+                obj.shownFatigableCandidate = null;
+              }
+            }
+            return obj;
           }
-          if (null != tmp6.groupName) {
+          obj2 = closure_1(c2[11]);
+        }
+      }
+      const shownFatigableCandidate2 = obj.shownFatigableCandidate;
+      let content1;
+      if (shownFatigableCandidate2 != null) {
+        content1 = shownFatigableCandidate2.content;
+      }
+      closure_3 = content1 === closure_1_0.content;
+      if (closure_1_1) {
+        const candidates4 = obj.candidates;
+        candidates4.delete(closure_1_0.content);
+        if (null != closure_1_0) {
+          if (null != closure_1_0.content) {
+            const currentlyShown3 = obj.currentlyShown;
+            currentlyShown3.delete(closure_1_0.content);
+          }
+          if (null != closure_1_0.groupName) {
+            const currentlyShownGroup3 = obj.currentlyShownGroup;
+            currentlyShownGroup3.delete(closure_1_0.groupName);
+          }
+          const shownFatigableCandidate4 = obj.shownFatigableCandidate;
+          let content2;
+          if (shownFatigableCandidate4 != null) {
+            content2 = shownFatigableCandidate4.content;
+          }
+          if (content2 === closure_1_0.content) {
+            obj.shownFatigableCandidate = null;
+          }
+        }
+        const tmp21Result = withUpdateWinner(obj, null);
+        closure_2 = tmp21Result;
+        return tmp21Result.state;
+      } else {
+        const candidates3 = obj.candidates;
+        candidates3.delete(closure_1_0.content);
+        if (null != closure_1_0) {
+          if (null != closure_1_0.content) {
+            const currentlyShown2 = obj.currentlyShown;
+            currentlyShown2.delete(closure_1_0.content);
+          }
+          if (null != closure_1_0.groupName) {
             const currentlyShownGroup2 = obj.currentlyShownGroup;
-            currentlyShownGroup2.delete(tmp6.groupName);
+            currentlyShownGroup2.delete(closure_1_0.groupName);
           }
           const shownFatigableCandidate3 = obj.shownFatigableCandidate;
-          let content1;
+          let content3;
           if (shownFatigableCandidate3 != null) {
-            content1 = shownFatigableCandidate3.content;
+            content3 = shownFatigableCandidate3.content;
           }
-          if (content1 === tmp6.content) {
+          if (content3 === closure_1_0.content) {
             obj.shownFatigableCandidate = null;
           }
         }
-        const tmp12Result = withUpdateWinner(obj, null);
-        closure_2 = tmp12Result;
-        return tmp12Result.state;
-      } else {
-        candidates = obj.candidates;
-        candidates.delete(tmp6.content);
-        if (null != tmp6) {
-          if (null != tmp6.content) {
-            const currentlyShown = obj.currentlyShown;
-            currentlyShown.delete(tmp6.content);
-          }
-          if (null != tmp6.groupName) {
-            const currentlyShownGroup = obj.currentlyShownGroup;
-            currentlyShownGroup.delete(tmp6.groupName);
-          }
-          const shownFatigableCandidate2 = obj.shownFatigableCandidate;
-          let content2;
-          if (shownFatigableCandidate2 != null) {
-            content2 = shownFatigableCandidate2.content;
-          }
-          if (content2 === tmp6.content) {
-            obj.shownFatigableCandidate = null;
-          }
-        }
-        let tmp11 = closure_3;
+        let tmp20 = closure_3;
         if (!closure_3) {
-          tmp11 = 0 === obj.candidates.size;
+          tmp20 = 0 === obj.candidates.size;
         }
-        closure_4 = tmp11;
+        closure_4 = tmp20;
         return obj;
       }
       const set1 = new Set(candidates.currentlyShownGroup);

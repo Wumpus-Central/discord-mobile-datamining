@@ -22,7 +22,7 @@ function trackBadgeDirectoryAction(arg0) {
       remainingToNextTier = BadgeDirectoryStore.getRemainingToNextTier(badge.badge_id, id);
     }
   }
-  length = undefined;
+  let length;
   if (null != displayedUserId) {
     const badges = BadgeDirectoryStore.getBadges(displayedUserId);
     length = badges.filter((owned) => owned.owned).length;

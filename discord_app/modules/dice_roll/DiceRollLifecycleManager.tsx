@@ -8,8 +8,8 @@ import DiceRollStore from "DiceRollStore.tsx";
 import AutomaticLifecycleManager from "../../lib/AutomaticLifecycleManager.tsx";
 
 require = fn;
-const INITIAL_STATE = fn(12870).INITIAL_STATE;
-const DiceRollConstants = fn(9905);
+const INITIAL_STATE = fn(12880).INITIAL_STATE;
+const DiceRollConstants = fn(9911);
 ({
   AFTER_ROLL_DELAY_MS: metroImportDefault,
   ALLOWED_DICE_SIDES_SET: closure_8,
@@ -18,7 +18,7 @@ const DiceRollConstants = fn(9905);
   MAX_DICE_COUNT: closure_11,
   ROLL_DURATION_MS: closure_12,
 } = DiceRollConstants);
-const MessageSendLocation = fn(5191).MessageSendLocation;
+const MessageSendLocation = fn(5194).MessageSendLocation;
 class DiceRollLifecycleManager extends tmp3 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

@@ -10,7 +10,7 @@ import UploadStore from "../../../stores/UploadStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const RowGeneratorConstants = fn(8347);
+const RowGeneratorConstants = fn(8354);
 ({
   Changeset: closure_6,
   LoadingType: metroImportDefault,
@@ -41,7 +41,7 @@ export default function createChannelStream(roleStyle) {
     unloadableContentEntryMessageIds: closure_13,
   } = roleStyle);
   let items1;
-  length = undefined;
+  let length;
   function unreadFilter(id) {
     if (require.isForumPost()) {
       let tmp4 = tmp2;

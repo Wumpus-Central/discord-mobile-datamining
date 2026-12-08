@@ -23,16 +23,16 @@ function ContactSyncNameInputScreen() {
   }
   dependencyMap = async function _onNext(arg0) {
     _require(true);
-    await tmp3(13610).updateName(closure_0);
+    await tmp3(13620).updateName(closure_0);
     if (1 === tmp7) {
       c3 = 0;
       const obj7 = { text: null, variant: "critical" };
       const intl = closure_0(1113).intl;
       obj7.text = intl.string(closure_0(1113).t.R0RpRX);
-      tmp3(5899).open("ERROR_GENERIC_TITLE", obj7);
+      tmp3(5902).open("ERROR_GENERIC_TITLE", obj7);
       closure_129_0(false);
       c4 = 3;
-      tmp3(5899);
+      tmp3(5902);
     } else if (arg0 === 1) {
       c4 = 3;
       throw value;
@@ -65,7 +65,7 @@ function ContactSyncNameInputScreen() {
     str = "";
   }
   obj3.initialName = str;
-  obj2.children = jsx(onNext(13624), {
+  obj2.children = jsx(onNext(13634), {
     onNext,
     onRemoveName() {
       return onNext(null);
@@ -76,15 +76,15 @@ function ContactSyncNameInputScreen() {
   return <View style={tmp.container}>{null}</View>;
 }
 const View = fn(17).View;
-const ContactSyncScenes = fn(13604).ContactSyncScenes;
+const ContactSyncScenes = fn(13614).ContactSyncScenes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   container: {
     flex: 1,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,
     justifyContent: "center",
-    paddingTop: fn(6886).NAV_BAR_HEIGHT + 32,
+    paddingTop: fn(6889).NAV_BAR_HEIGHT + 32,
   },
 };
 let closure_10 = createStyles.createStyles(obj2);
@@ -98,7 +98,7 @@ const obj5 = {
   headerLeft: null,
   title: "",
 };
-const NavigatorHeader = fn(6828);
+const NavigatorHeader = fn(6831);
 obj5.headerLeft = NavigatorHeader.getHeaderCloseButton(onClose);
 obj4[ContactSyncScenes.NAME_INPUT] = obj5;
 const size = fn(2);

@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/app_channel/native/ConjureChannelRow.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import router_utils from "../../../routing/router_utils.tsx";
-import _modDef4338 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4340 from "../../intl/ConjureUntranslated.messages.js";
 import BaseChannelItemDefault from "../../../guild_sidebar/native/BaseChannelItem.tsx";
 import useConjureGuildUnreadSummaryDefault from "../../chat/useConjureGuildUnreadSummary.tsx";
 import ConjureNumberBadgeDefault from "../../shared/native/ConjureNumberBadge.tsx";
@@ -10,19 +10,19 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const View = fn(17).View;
 const Routes = fn(1071).Routes;
-const StaticChannelRoute = fn(5042).StaticChannelRoute;
+const StaticChannelRoute = fn(5045).StaticChannelRoute;
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   container: {
-    marginVertical: fn(5745).CHANNEL_MARGIN_VERTICAL,
+    marginVertical: fn(5748).CHANNEL_MARGIN_VERTICAL,
     marginHorizontal: nativeDefault.space.PX_8,
     borderRadius: nativeDefault.radii.md,
   },
   badge: null,
 };
 const obj3 = {
-  marginVertical: fn(5745).CHANNEL_MARGIN_VERTICAL,
+  marginVertical: fn(5748).CHANNEL_MARGIN_VERTICAL,
   marginHorizontal: nativeDefault.space.PX_8,
   borderRadius: nativeDefault.radii.md,
 };
@@ -41,10 +41,10 @@ export default function ConjureChannelRow(selected) {
   }, items);
   ({ hasUnread, badgeCount } = useConjureGuildUnreadSummaryDefault(id));
   if (true === selected) {
-    let DEFAULT = id(13267).ChannelModes.SELECTED;
+    let DEFAULT = id(13277).ChannelModes.SELECTED;
     let tmp7 = id;
   } else {
-    const ChannelModes = id(13267).ChannelModes;
+    const ChannelModes = id(13277).ChannelModes;
     if (hasUnread) {
       DEFAULT = ChannelModes.UNREAD_IMPORTANT;
       tmp7 = tmp6;
@@ -67,17 +67,17 @@ export default function ConjureChannelRow(selected) {
   };
   const tmp5 = useConjureGuildUnreadSummaryDefault(id);
   const intl = tmp7(1113).intl;
-  obj.accessibilityLabel = intl.string(_modDef4338.uk6jhJ);
+  obj.accessibilityLabel = intl.string(_modDef4340.uk6jhJ);
   obj.accessibilityState = { selected };
   obj.mode = DEFAULT;
   obj.unread = hasUnread;
   const obj2 = { name: null, mode: null };
   const intl2 = tmp7(1113).intl;
-  obj2.name = intl2.string(_modDef4338.uk6jhJ);
+  obj2.name = intl2.string(_modDef4340.uk6jhJ);
   obj2.mode = DEFAULT;
-  obj.name = jsx(tmp7(13267).BaseChannelName, { name: null, mode: null });
+  obj.name = jsx(tmp7(13277).BaseChannelName, { name: null, mode: null });
   const tmp3Result = BaseChannelItemDefault;
-  obj.icon = jsx(tmp7(13267).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(10799).MagicWandIcon });
+  obj.icon = jsx(tmp7(13277).BaseChannelIcon, { mode: DEFAULT, IconComponent: tmp7(10809).MagicWandIcon });
   let tmp9Result = null;
   if (badgeCount > 0) {
     const obj4 = { style: tmp.badge, children: null };

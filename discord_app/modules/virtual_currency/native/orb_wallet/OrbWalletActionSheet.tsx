@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
-import _modDef2414 from "../../messages/OrbWallet.messages.js";
+import _modDef2416 from "../../messages/OrbWallet.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import AnalyticsLocationDefault from "../../../app_analytics/AnalyticsLocation.tsx";
 import OrbChallengeActionCreators from "../../stores/OrbChallengeActionCreators.tsx";
@@ -43,7 +43,7 @@ function StatefulOrbChallengesCard(reopenWallet) {
     if (null != orbChallengesDisplayError) {
       if (orbChallengesDisplayError.errorType === orbChallengesDisplayError.CLAIM_CHALLENGE) {
         const intl3 = util.intl;
-        let stringResult = intl3.string(_modDef2414.FYb5rH);
+        let stringResult = intl3.string(_modDef2416.FYb5rH);
       } else {
         const intl2 = util.intl;
         const obj2 = {
@@ -60,7 +60,7 @@ function StatefulOrbChallengesCard(reopenWallet) {
             });
           },
         };
-        stringResult = intl2.format(_modDef2414.ggLzeg, obj2);
+        stringResult = intl2.format(_modDef2416.ggLzeg, obj2);
       }
       const obj3 = { type: "warning", message: stringResult, role: "status" };
     } else {
@@ -226,12 +226,12 @@ function OrbWalletContent(reopenWallet) {
   return closure_11(hasFetchedChallenges, obj4);
 }
 const View = fn(17).View;
-let closure_7 = fn(15596).OrbChallengesDisplayErrorType;
-let closure_8 = fn(16925).ORB_WALLET_ACTION_SHEET_KEY;
+let closure_7 = fn(15609).OrbChallengesDisplayErrorType;
+let closure_8 = fn(16938).ORB_WALLET_ACTION_SHEET_KEY;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   container: { width: "100%", paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 },
   section: null,

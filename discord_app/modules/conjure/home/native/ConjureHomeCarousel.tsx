@@ -16,7 +16,7 @@ import AppStateStore from "../../../../stores/native/AppStateStore.tsx";
 const require = globalThis.__r;
 const _modDef1658 = _mod1658;
 
-const _modDef4338 = tmp7(4338);
+const _modDef4340 = tmp7(4340);
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
@@ -27,14 +27,14 @@ const sum = 36 + 2 * nativeDefault.space.PX_6 + 2;
 const sum1 = sum + nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
 let obj = {
-  games: fn(7860).GameControllerIcon,
-  apps: fn(6774).AppsIcon,
-  profile_widget: fn(19292).WidgetsIcon,
-  overlay_widget: fn(9515).ScreenIcon,
-  automod: fn(10797).ShieldIcon,
-  chat_bot: fn(12026).RobotIcon,
+  games: fn(7864).GameControllerIcon,
+  apps: fn(6777).AppsIcon,
+  profile_widget: fn(19305).WidgetsIcon,
+  overlay_widget: fn(9523).ScreenIcon,
+  automod: fn(10807).ShieldIcon,
+  chat_bot: fn(12035).RobotIcon,
 };
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   carousel: { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" },
   item: null,
@@ -310,7 +310,7 @@ export default noop.memo(function ConjureHomeCarousel(onScreen) {
     children: null,
   };
   const intl = tmp2(1113).intl;
-  obj5.accessibilityLabel = intl.string(_modDef4338.Qc4S39);
+  obj5.accessibilityLabel = intl.string(_modDef4340.Qc4S39);
   obj5.ref = ref;
   obj5.onLayout = onLayout;
   let mapped = null;

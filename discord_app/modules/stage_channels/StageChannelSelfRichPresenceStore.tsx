@@ -52,7 +52,7 @@ function handleUpdateActivity() {
                 channel.id,
                 StageChannelParticipants.StageChannelParticipantNamedIndex.SPEAKER,
               );
-              length = mutableParticipants.filter(
+              const length = mutableParticipants.filter(
                 (type) => type.type === StageChannelParticipants.StageChannelParticipantTypes.STREAM,
               ).length;
               const diff = mutableParticipants.length - length;
@@ -128,7 +128,7 @@ function handleUpdateActivity() {
   }
   return flag;
 }
-const STAGE_APPLICATION_ID = fn(6023).STAGE_APPLICATION_ID;
+const STAGE_APPLICATION_ID = fn(6026).STAGE_APPLICATION_ID;
 const Constants = fn(1071);
 ({ GuildFeatures: map1, Permissions: closure_14, RTCConnectionStates: closure_15 } = Constants);
 let obj = null;

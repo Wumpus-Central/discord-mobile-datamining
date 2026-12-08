@@ -33,7 +33,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   loadingContainer: {
     flex: 1,
@@ -394,9 +394,9 @@ export default function GameProfileScreen(hideClaim) {
   const items20 = [gameId, source, sourceUserId, viewId];
   const effect4 = obj2.useEffect(
     () => () => {
-      const guildIdAndVerifiedFromInvite = c0(9337).getGuildIdAndVerifiedFromInvite(ref2.current);
+      const guildIdAndVerifiedFromInvite = c0(9345).getGuildIdAndVerifiedFromInvite(ref2.current);
       ({ guildId, isVerified } = guildIdAndVerifiedFromInvite);
-      const obj = c0(9337);
+      const obj = c0(9345);
       const obj3 = {
         viewId,
         gameId,
@@ -421,8 +421,8 @@ export default function GameProfileScreen(hideClaim) {
       obj3.similarGames = similarGames;
       obj3.guildId = guildId;
       obj3.isVerified = isVerified;
-      const result = c0(9337).trackGameProfileClose(obj3);
-      const obj2 = c0(9337);
+      const result = c0(9345).trackGameProfileClose(obj3);
+      const obj2 = c0(9345);
     },
     items20,
   );
@@ -465,7 +465,7 @@ export default function GameProfileScreen(hideClaim) {
         children: null,
       };
       const obj6 = { obscured: tmp12, children: null };
-      let tmp76Result = selectedTab === tmp2(9362).GameProfileNavTab.OVERVIEW;
+      let tmp76Result = selectedTab === tmp2(9370).GameProfileNavTab.OVERVIEW;
       if (tmp76Result) {
         const obj7 = {
           hideClaim: flag,
@@ -476,7 +476,7 @@ export default function GameProfileScreen(hideClaim) {
           source,
           trackAction: callback1,
           onGuildInviteResolved: tmp13[1],
-          closeModal: tmp5(5617).hideAllActionSheets,
+          closeModal: tmp5(5620).hideAllActionSheets,
           scrollY: sharedValue,
           websiteButtons: null,
           onStoreLinksMeasured: null,
@@ -488,27 +488,27 @@ export default function GameProfileScreen(hideClaim) {
         obj7.websiteButtons = memo;
         obj7.onStoreLinksMeasured = callback5;
         obj7.onHeaderHeightMeasured = callback4;
-        tmp76Result = tmp76(tmp5(9366), obj7);
-        const tmp5Result5 = tmp5(9366);
+        tmp76Result = tmp76(tmp5(9374), obj7);
+        const tmp5Result5 = tmp5(9374);
       }
       const items24 = [tmp76Result];
-      let tmp76Result4 = selectedTab === tmp2(9362).GameProfileNavTab.COMMUNITIES;
+      let tmp76Result4 = selectedTab === tmp2(9370).GameProfileNavTab.COMMUNITIES;
       if (tmp76Result4) {
         const obj8 = {
           game: data,
           viewId,
           scrollY: sharedValue,
           trackAction: callback1,
-          closeModal: tmp5(5617).hideAllActionSheets,
+          closeModal: tmp5(5620).hideAllActionSheets,
         };
-        tmp76Result4 = tmp76(tmp5(9545), obj8);
-        const tmp5Result6 = tmp5(9545);
+        tmp76Result4 = tmp76(tmp5(9553), obj8);
+        const tmp5Result6 = tmp5(9553);
       }
       items24[1] = tmp76Result4;
       obj6.children = items24;
-      obj5.children = tmp69(tmp5(9364), obj6);
-      let tmp76Result5 = tmp76(tmp2(6939).BottomSheetScrollView, obj5);
-      const tmp5Result4 = tmp5(9364);
+      obj5.children = tmp69(tmp5(9372), obj6);
+      let tmp76Result5 = tmp76(tmp2(6942).BottomSheetScrollView, obj5);
+      const tmp5Result4 = tmp5(9372);
     }
     const items25 = [tmp76Result5, , ,];
     const obj9 = {
@@ -532,7 +532,7 @@ export default function GameProfileScreen(hideClaim) {
     }
     obj9.importantForAccessibility = str2;
     const obj10 = { game: data, headerRight: memo2 };
-    obj9.children = tmp76(tmp5(9555), obj10);
+    obj9.children = tmp76(tmp5(9563), obj10);
     items25[1] = tmp76(tmp5(1658).View, obj9);
     let tmp76Result6 = !isLoading;
     if (!isLoading) {
@@ -540,11 +540,11 @@ export default function GameProfileScreen(hideClaim) {
     }
     if (tmp76Result6) {
       const obj11 = { game: data, navigation, onLayout: callback2 };
-      tmp76Result6 = tmp76(tmp5(9556), obj11);
+      tmp76Result6 = tmp76(tmp5(9564), obj11);
     }
     items25[2] = tmp76Result6;
     const obj12 = { variant: "overlay", onPress: bottomSheetClose };
-    items25[3] = tmp76(tmp2(7601).ActionSheetHeaderBar, obj12);
+    items25[3] = tmp76(tmp2(7604).ActionSheetHeaderBar, obj12);
     obj4.children = items25;
     return tmp69(tmp70, obj4);
   }

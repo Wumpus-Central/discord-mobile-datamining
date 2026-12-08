@@ -4166,6 +4166,7 @@ prototype18["internalBinaryRead"] = function internalBinaryRead(pos, arg1, arg2,
   return obj;
 };
 prototype18["internalBinaryWrite"] = function internalBinaryWrite(diversitySurrogate, tag, writeUnknownFields) {
+  let length;
   let length2;
   let length3;
   if (diversitySurrogate.diversitySurrogate) {
@@ -5588,6 +5589,7 @@ prototype20["internalBinaryWrite"] = function internalBinaryWrite(
   tag,
   writeUnknownFields,
 ) {
+  let length;
   let length2;
   let length3;
   let length4;
@@ -7421,6 +7423,7 @@ prototype28["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype28["internalBinaryWrite"] = function internalBinaryWrite(colors, tag, writeUnknownFields) {
+  let length;
   let length2;
   let num = 0;
   if (0 < colors.colors.length) {
@@ -7737,6 +7740,7 @@ prototype30["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype30["internalBinaryWrite"] = function internalBinaryWrite(folders, tag, writeUnknownFields) {
+  let length;
   let length2;
   let num = 0;
   if (0 < folders.folders.length) {
@@ -7912,6 +7916,7 @@ prototype31["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype31["internalBinaryWrite"] = function internalBinaryWrite(guildIds, tag, writeUnknownFields) {
+  let length;
   if (guildIds.guildIds.length) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
@@ -9282,6 +9287,7 @@ prototype39["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype39["internalBinaryWrite"] = function internalBinaryWrite(allowFriends, tag, writeUnknownFields) {
+  let length;
   let length2;
   if (allowFriends.allowFriends) {
     const BoolValue = wrappers.BoolValue;
@@ -10323,7 +10329,7 @@ class ApplicationSettings$Type extends MessageType47 {
         return closure_1_71;
       },
     };
-    items = [,];
+    items = [, ,];
     items[0] = obj;
     items[1] = {
       no: 2,
@@ -10333,13 +10339,14 @@ class ApplicationSettings$Type extends MessageType47 {
         return closure_1_72;
       },
     };
+    items[2] = { no: 3, name: "server_widget_upsell_dismissed", kind: "scalar", T: 8 };
     tmp1 = new tmp("discord_protos.discord_users.v1.ApplicationSettings", items, new.target);
     return tmp1;
   }
 }
 const prototype47 = ApplicationSettings$Type.prototype;
 prototype47["create"] = function create(partialSettings) {
-  const obj = {};
+  const obj = { serverWidgetUpsellDismissed: false };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -10368,6 +10375,8 @@ prototype47["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
           readUnknownField,
           obj.appSharingSettings,
         );
+      } else if (3 === tmp5) {
+        obj.serverWidgetUpsellDismissed = pos.bool();
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -10426,6 +10435,10 @@ prototype47["internalBinaryWrite"] = function internalBinaryWrite(appDmSettings,
       writeUnknownFields,
     );
   }
+  if (false !== appDmSettings.serverWidgetUpsellDismissed) {
+    tag.tag(3, _mod1198.WireType.Varint).bool(appDmSettings.serverWidgetUpsellDismissed);
+    const tagResult2 = tag.tag(3, _mod1198.WireType.Varint);
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -10453,6 +10466,7 @@ const items40 = [
       return closure_1_72;
     },
   },
+  { no: 3, name: "server_widget_upsell_dismissed", kind: "scalar", T: 8 },
 ];
 const tmp54 = new "binaryReadMap12"(
   "discord_protos.discord_users.v1.ApplicationSettings",

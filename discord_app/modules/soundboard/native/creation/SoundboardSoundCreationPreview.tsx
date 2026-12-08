@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _mod1658 from "../../../../../_runtime/metro/01658__.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import _modDef8883 from "../../../../../_runtime/metro/08883__.js";
+import _modDef8891 from "../../../../../_runtime/metro/08891__.js";
 import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
@@ -46,12 +46,12 @@ function PlayheadLine(arg0) {
   return refs(_modDef1658.View, obj3);
 }
 const View = fn(17).View;
-const MAX_SOUND_LENGTH_SECONDS = fn(6688).MAX_SOUND_LENGTH_SECONDS;
-const SoundOutputChannel = fn(5554).SoundOutputChannel;
+const MAX_SOUND_LENGTH_SECONDS = fn(6691).MAX_SOUND_LENGTH_SECONDS;
+const SoundOutputChannel = fn(5557).SoundOutputChannel;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const PX_48 = nativeDefault.space.PX_48;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   waveformRow: {
     flexDirection: "row",
@@ -69,9 +69,9 @@ let obj2 = {
   hiddenPlayer: null,
 };
 let size = {
-  width: fn(5727).SMALL_BUTTON_HEIGHT,
-  height: fn(5727).SMALL_BUTTON_HEIGHT,
-  borderRadius: fn(5727).SMALL_BUTTON_HEIGHT / 2,
+  width: fn(5730).SMALL_BUTTON_HEIGHT,
+  height: fn(5730).SMALL_BUTTON_HEIGHT,
+  borderRadius: fn(5730).SMALL_BUTTON_HEIGHT / 2,
   flexShrink: 0,
   alignItems: "center",
   justifyContent: "center",
@@ -87,15 +87,15 @@ let obj3 = {
 };
 obj2.waveformCard = {
   flex: 1,
-  borderRadius: fn(20497).OUTER_RADIUS,
-  paddingVertical: fn(20497).TOP_BORDER_WIDTH,
-  paddingHorizontal: fn(20497).SIDE_BORDER_WIDTH,
+  borderRadius: fn(20510).OUTER_RADIUS,
+  paddingVertical: fn(20510).TOP_BORDER_WIDTH,
+  paddingHorizontal: fn(20510).SIDE_BORDER_WIDTH,
 };
 let obj4 = {
   flex: 1,
-  borderRadius: fn(20497).OUTER_RADIUS,
-  paddingVertical: fn(20497).TOP_BORDER_WIDTH,
-  paddingHorizontal: fn(20497).SIDE_BORDER_WIDTH,
+  borderRadius: fn(20510).OUTER_RADIUS,
+  paddingVertical: fn(20510).TOP_BORDER_WIDTH,
+  paddingHorizontal: fn(20510).SIDE_BORDER_WIDTH,
 };
 obj2.waveformCardBackground = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj2.waveformContainer = { height: PX_48, justifyContent: "center" };
@@ -114,7 +114,7 @@ let closure_17 = PlatformUtils.isIOS()
       onLoad = onLoad.onLoad;
       ({ uri, volume, onEnd, onError } = onLoad);
       const tmp = closure_14();
-      return refs(_modDef8883, {
+      return refs(_modDef8891, {
         source: { uri },
         audioOnly: true,
         paused: false,
@@ -132,11 +132,11 @@ let closure_17 = PlatformUtils.isIOS()
       uri = uri.uri;
       let volume = uri.volume;
       ({ onLoad, onEnd, onError } = uri);
-      const tmp = volume(7288)(onLoad);
+      const tmp = volume(7291)(onLoad);
       dependencyMap = tmp;
-      const tmp2 = volume(7288)(onEnd);
+      const tmp2 = volume(7291)(onEnd);
       closure_3 = tmp2;
-      const tmp3 = volume(7288)(onError);
+      const tmp3 = volume(7291)(onError);
       closure_4 = tmp3;
       items = [uri, volume, tmp, tmp2, tmp3];
       const effect = noop.useEffect(() => {
@@ -231,7 +231,7 @@ export default function SoundboardSoundCreationPreview(source) {
   const effect = obj.useEffect(() => {
     closure_1 = async function _load() {
       closure_1 = tmp3;
-      await closure_2_0(20489).loadSoundboardAudioPreview(c4, closure_2_0(20489).WAVEFORM_BAR_COUNT);
+      await closure_2_0(20502).loadSoundboardAudioPreview(c4, closure_2_0(20502).WAVEFORM_BAR_COUNT);
       if (1 === tmp7) {
         c2 = 0;
         if (!closure_129_0) {

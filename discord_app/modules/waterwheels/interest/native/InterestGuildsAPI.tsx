@@ -89,7 +89,7 @@ export function createInterestGuildsResource() {
               degraded = null;
             }
             obj8.degraded = degraded;
-            length = undefined;
+            let length;
             if (body != null) {
               const guilds = body.guilds;
               if (guilds != null) {

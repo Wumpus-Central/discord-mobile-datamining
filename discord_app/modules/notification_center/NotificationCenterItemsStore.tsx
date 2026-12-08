@@ -201,7 +201,7 @@ function handleRelationshipAddOrUpdate(relationship) {
   }
   tmp14 = type === RelationshipTypes.BLOCKED || userIgnored;
 }
-const isGuildEventEnded = fn(5818).isGuildEventEnded;
+const isGuildEventEnded = fn(5821).isGuildEventEnded;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 let obj = {
   loading: false,
@@ -214,8 +214,8 @@ let obj = {
   notifCenterLocalItems: [],
   paginationHasMore: true,
   paginationCursor: "String",
-  notifCenterActive: 2095,
-  notifCenterTabFocused: 2096,
+  notifCenterActive: "pie",
+  notifCenterTabFocused: "cupcake",
 };
 const PersistedStore = initializeDefault.PersistedStore;
 class NotificationCenterItemsStore extends PersistedStore {}
@@ -398,8 +398,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: 2095,
-      notifCenterTabFocused: 2096,
+      notifCenterActive: "pie",
+      notifCenterTabFocused: "cupcake",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -540,8 +540,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: 2095,
-      notifCenterTabFocused: 2096,
+      notifCenterActive: "pie",
+      notifCenterTabFocused: "cupcake",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;
@@ -599,7 +599,7 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       const user = UserStore.getUser(id);
       if (tmp6) {
         items = [];
-        obj = id(9021);
+        obj = id(9029);
         items[HermesBuiltin.arraySpread(obj.notifCenterLocalItems, 0)] = obj.incomingGameFriendRequestLocalItem(
           user,
           since,
@@ -711,8 +711,8 @@ const notificationCenterItemsStore = new NotificationCenterItemsStore(Dispatcher
       notifCenterLocalItems: null,
       paginationHasMore: true,
       paginationCursor: "String",
-      notifCenterActive: 2095,
-      notifCenterTabFocused: 2096,
+      notifCenterActive: "pie",
+      notifCenterTabFocused: "cupcake",
     };
     if (flag) {
       let prop = obj.notifCenterLocalItems;

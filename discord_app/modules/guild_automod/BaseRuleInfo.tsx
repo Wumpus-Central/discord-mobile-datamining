@@ -21,7 +21,7 @@ export function getBaseRuleInfo(triggerType, rule) {
               }
               tmp = null;
               if (flag) {
-                length = rule;
+                let length = rule;
                 let str;
                 if (rule != null) {
                   str = length.name;

@@ -19,13 +19,13 @@ export function useIsEligibleForBogoOffer() {
     premiumTypeSubscription.getPremiumTypeSubscription(),
   );
   const obj2 = forceUpdate(504);
-  const premiumTrialOffer = forceUpdate(6000).usePremiumTrialOffer();
-  const obj4 = forceUpdate(6000);
-  const premiumDiscountOffer = forceUpdate(10236).usePremiumDiscountOffer();
-  const obj5 = forceUpdate(10236);
-  const isPaymentsBlocked = forceUpdate(10183).useIsPaymentsBlocked();
-  const obj6 = forceUpdate(10183);
-  forceUpdate = forceUpdate(10413).useForceUpdate();
+  const premiumTrialOffer = forceUpdate(6003).usePremiumTrialOffer();
+  const obj4 = forceUpdate(6003);
+  const premiumDiscountOffer = forceUpdate(10246).usePremiumDiscountOffer();
+  const obj5 = forceUpdate(10246);
+  const isPaymentsBlocked = forceUpdate(10193).useIsPaymentsBlocked();
+  const obj6 = forceUpdate(10193);
+  forceUpdate = forceUpdate(10423).useForceUpdate();
   let valueOfResult = null;
   if (null != stateFromStores) {
     const endDate = stateFromStores.endDate;

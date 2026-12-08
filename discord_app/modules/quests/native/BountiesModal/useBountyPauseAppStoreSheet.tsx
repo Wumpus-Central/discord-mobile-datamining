@@ -2,14 +2,14 @@
 import ComponentDispatchUtils from "../../../../utils/ComponentDispatchUtils.tsx";
 import AdCreativeType from "../../../../../discord_common/js/shared/shared-constants/AdCreativeType.tsx";
 import AnalyticsActions from "../../lib/analytics/AnalyticsActions.tsx";
-import BountiesMobileQuestBarExperiment2 from "../../experiments/BountiesMobileQuestBarExperiment.tsx";
 import trackAppStoreOverlaySurfaceClicked from "../../lib/analytics/trackAppStoreOverlaySurfaceClicked.tsx";
 import AdsVideoTypes from "../AdsVideoTypes.tsx";
 import QuestCustomAppStoreOverlayUtils from "../../utils/QuestCustomAppStoreOverlayUtils.native.tsx";
+import BountiesMobileQuestBarExperiment2 from "../../experiments/BountiesMobileQuestBarExperiment.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestsExperimentLocations = fn(6052).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6055).QuestsExperimentLocations;
 const ComponentActions = fn(1071).ComponentActions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/BountiesModal/useBountyPauseAppStoreSheet.tsx");

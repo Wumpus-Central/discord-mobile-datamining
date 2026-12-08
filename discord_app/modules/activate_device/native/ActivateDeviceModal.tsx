@@ -1,5 +1,5 @@
 // discord_app/modules/activate_device/native/ActivateDeviceModal.tsx
-import _modDef7856 from "../../../../_runtime/metro/07856__.js";
+import _modDef7860 from "../../../../_runtime/metro/07860__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
@@ -23,11 +23,11 @@ export default function ActivateDeviceModal(userCode) {
           return null;
         },
         headerLeft() {
-          const obj = { source: _modDef7856, onPress: onClose, accessibilityLabel: null };
+          const obj = { source: _modDef7860, onPress: onClose, accessibilityLabel: null };
           const intl = userCode(1113).intl;
           obj.accessibilityLabel = intl.string(userCode(1113).t.cpT0Cq);
-          return jsx(userCode(7855).HeaderActionButton, {
-            source: _modDef7856,
+          return jsx(userCode(7859).HeaderActionButton, {
+            source: _modDef7860,
             onPress: onClose,
             accessibilityLabel: null,
           });
@@ -36,7 +36,7 @@ export default function ActivateDeviceModal(userCode) {
           return null;
         },
         render() {
-          return jsx(userCode(15227).ActivateDevice, { onClose, prefilledUserCode });
+          return jsx(userCode(15240).ActivateDevice, { onClose, prefilledUserCode });
         },
       },
     };
@@ -44,7 +44,7 @@ export default function ActivateDeviceModal(userCode) {
   let obj = { screens: memo, initialRouteName: constants.ACTIVATE_DEVICE, headerBackTitle: null };
   let intl = userCode(1113).intl;
   obj.headerBackTitle = intl.string(userCode(1113).t["13/7kX"]);
-  return jsx(userCode(7312).Navigator, {
+  return jsx(userCode(7315).Navigator, {
     screens: memo,
     initialRouteName: constants.ACTIVATE_DEVICE,
     headerBackTitle: null,

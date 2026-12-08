@@ -6,7 +6,7 @@ const result = size.fileFinishedImporting("utils/SortedArrayUtils.tsx");
 export function insertionIndex(arg0, arg1, fn) {
   let sum;
   let tmp4;
-  length = arg0.length;
+  let length = arg0.length;
   let num = 0;
   let num2 = 0;
   if (0 < length) {
@@ -28,7 +28,7 @@ export function insertionIndex(arg0, arg1, fn) {
 export function insert(arr, item, fn) {
   let sum;
   let tmp4;
-  length = arr.length;
+  let length = arr.length;
   let num = 0;
   let num2 = 0;
   if (0 < length) {
@@ -50,7 +50,7 @@ export function insert(arr, item, fn) {
 export function remove(arr, arg1, fn) {
   let sum;
   let tmp4;
-  length = arr.length;
+  let length = arr.length;
   let num = 0;
   let num2 = 0;
   if (0 < length) {

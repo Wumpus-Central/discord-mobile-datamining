@@ -86,7 +86,7 @@ let closure_6 = async function _allowConjureBotPermissions(arg0) {
     }
   }
 };
-const sendUserMessage = fn(7800).sendUserMessage;
+const sendUserMessage = fn(7804).sendUserMessage;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/allowConjureBotPermissions.tsx");
 

@@ -94,13 +94,13 @@ function ImageInput(openImageInputActionSheet) {
 }
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const DraftType = fn(8212).DraftType;
-const PollsConstants = fn(8390);
+const DraftType = fn(8219).DraftType;
+const PollsConstants = fn(8397);
 ({ MAX_POLL_ANSWER_LENGTH: closure_10, POLL_CREATION_IMAGE_INPUT_ACTION_SHEET_KEY: closure_11 } = PollsConstants);
 const EmojiIntention = fn(1392).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   defaultContainer: { flexDirection: "row", alignItems: "center" },
   inputContainer: { flex: 1 },
@@ -180,7 +180,7 @@ export default function PollAnswerInput(answer) {
       image: answer.image,
       openExpressionPicker,
       openImageInputActionSheet() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13104, dependencyMap.paths), closure_2_11, {
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13114, dependencyMap.paths), closure_2_11, {
           channelId,
           index,
           answer,
@@ -208,14 +208,14 @@ export default function PollAnswerInput(answer) {
     blurOnSubmit: false,
     style: null,
     selectionColor: "color",
-    textContentType: "USER_ACCOUNT_EMAIL_CHANGE_WARNING_CONTINUE",
-    accessibilityLabel: "next",
-    accessibilityHint: "FINGERPRINT",
-    maxLength: "\u{1F55E}",
-    returnKeyType: "s",
-    required: "Strict",
-    autoCorrect: "\u{1FAF1}\u{1F3FD}\u200D\u{1FAF2}\u{1F3FF}",
-    "aria-invalid": "#4d0f00",
+    textContentType: 1716585341,
+    accessibilityLabel: true,
+    accessibilityHint: true,
+    maxLength: null,
+    returnKeyType: 6,
+    required: 8,
+    autoCorrect: null,
+    "aria-invalid": "\u{1F468}\u{1F3FD}\u200D\u{1F430}\u200D\u{1F468}\u{1F3FF}",
   };
   const intl = tmp8(tmp9[11]).intl;
   obj5.placeholder = intl.string(answer(channelId[11]).t.NNHVlv);

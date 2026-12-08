@@ -96,7 +96,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
   if (favoriteChannels == null) {
     favoriteChannels = FavoriteStore.getFavoriteChannels();
   }
-  new Set(favoriteChannels(10740).getAutoAddedThreadsCategoryIds(favoriteChannels));
+  new Set(favoriteChannels(10750).getAutoAddedThreadsCategoryIds(favoriteChannels));
   const isGuildCollapsedResult = UserGuildSettingsStore.isGuildCollapsed(id);
   dependencyMap = isGuildCollapsedResult;
   channel2 = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
@@ -275,8 +275,8 @@ function computeFavoritesState(favoriteChannels, arg1) {
     },
     set: undefined,
   });
-  let obj2 = favoriteChannels(10740);
-  const favoritesCategories = favoriteChannels(10727).getFavoritesCategories(favoriteChannels);
+  let obj2 = favoriteChannels(10750);
+  const favoritesCategories = favoriteChannels(10737).getFavoritesCategories(favoriteChannels);
   let found = favoritesCategories.filter((id) => null != id.id);
   let mapped = found.map((id) => {
     id = id.id;
@@ -505,6 +505,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
     recentsSectionNumber: 2,
     voiceChannelsSectionNumber: -999,
     getSections() {
+      let length;
       items = [];
       items[ChannelListState.SECTION_INDEX_CHANNEL_NOTICES] = items2.length;
       let num = 0;
@@ -650,12 +651,12 @@ function computeFavoritesState(favoriteChannels, arg1) {
     },
   };
 }
-const ChannelRecord = fn(5039);
+const ChannelRecord = fn(5042);
 ({ THREAD_CHANNEL_TYPES: closure_8, isGuildReadableType: closure_9, isVoiceChannel: closure_10 } = ChannelRecord);
-let closure_19 = fn(5117).createFavoritesGuildChannelRecord;
-const FavoritesConstants = fn(5048);
+let closure_19 = fn(5120).createFavoritesGuildChannelRecord;
+const FavoritesConstants = fn(5051);
 ({ FAVORITES_RAW_GUILD_ID: closure_20, MAX_FAVORITE_CHANNELS: closure_21 } = FavoritesConstants);
-const constants = fn(9727).ChannelListChannelNoticeRow;
+const constants = fn(9734).ChannelListChannelNoticeRow;
 const Permissions = fn(1082).Permissions;
 let items = [
   EmbeddedActivitiesStore,

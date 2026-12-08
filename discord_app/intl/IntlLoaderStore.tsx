@@ -245,6 +245,7 @@ let closure_7 = async function _loadFormatJsLocale(arg0) {
   }
 };
 let closure_8 = async function _setMomentLocale(arg0) {
+  let length;
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -320,14 +321,14 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   let obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "backgroundColor",
-    localeData: "message",
+    error: "flex",
+    localeData: "set",
     setLoadingStarted(inProgressLocale) {
       return closure_0({ isLoading: true, inProgressLocale });
     },
     setLoadingSucceeded(arg0) {
       if (closure_1().inProgressLocale === arg0) {
-        closure_0({ isLoading: false, inProgressLocale: "fileFinishedImporting", error: "AnalyticEvents" });
+        closure_0({ isLoading: false, inProgressLocale: "fileBytes", error: "AnalyticEvents" });
       }
     },
     setLoadingFailed(error, arg1) {

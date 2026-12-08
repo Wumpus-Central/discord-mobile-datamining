@@ -323,8 +323,8 @@ prototype5["_flush"] = function _flush() {
 export { Timeout };
 export { DelayedCall };
 export { Interval };
-export function timeoutPromise(result) {
-  closure_0 = result;
+export function timeoutPromise(arg0) {
+  closure_0 = arg0;
   return new Promise((arg0) => {
     closure_0 = arg0;
     const timerId = setTimeout(() => closure_0(), closure_0);

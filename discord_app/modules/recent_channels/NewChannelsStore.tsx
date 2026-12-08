@@ -127,7 +127,7 @@ function pruneNewChannels() {
     );
   });
 }
-let closure_7 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5119).GUILD_SELECTABLE_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_12, AnalyticsObjectTypes: map1, GuildFeatures: closure_14 } = Constants);
 let set = new Set();

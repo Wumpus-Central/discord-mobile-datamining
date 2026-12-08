@@ -4,6 +4,7 @@ import size from "../../_runtime/metro/00002__.js";
 const result = size.fileFinishedImporting("lib/zipWithNext.tsx");
 
 export default function zipWithNext(arg0, fn) {
+  let length;
   if (arg0.length < 2) {
     return [];
   } else {

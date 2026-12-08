@@ -2,7 +2,7 @@
 import noop from "../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const HexagonCampaignConstants = fn(5211);
+const HexagonCampaignConstants = fn(5214);
 ({
   HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: c3,
   HexagonCampaignPerk: closure_4,
@@ -22,9 +22,9 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
     flag = false;
   }
   let visibleFontOrder;
-  visibleFontOrder = visibleFontOrder(17380).useVisibleFontOrder({ includeCampaignFonts: true });
-  const obj2 = visibleFontOrder(17380);
-  const hexagonCampaignPerkAvailability = visibleFontOrder(5216).useHexagonCampaignPerkAvailability(
+  visibleFontOrder = visibleFontOrder(17394).useVisibleFontOrder({ includeCampaignFonts: true });
+  const obj2 = visibleFontOrder(17394);
+  const hexagonCampaignPerkAvailability = visibleFontOrder(5219).useHexagonCampaignPerkAvailability(
     constants.DISPLAY_NAME_STYLE,
     DisplayNameStylesFontPickerSheet,
   );
@@ -41,18 +41,18 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
   if (hasItem) {
     hasItem = visibleFontOrder.includes(closure_3);
   }
-  const obj4 = visibleFontOrder(5216);
+  const obj4 = visibleFontOrder(5219);
   let tmp7 = hasItem;
   if (hasItem) {
     tmp7 = !isTryItOut;
   }
-  const trackHexagonCampaignContentViewed = visibleFontOrder(16462).useTrackHexagonCampaignContentViewed(
-    tmp(6055).QuestContent.DISPLAY_NAME_STYLES_SETTINGS,
-    tmp(16462).HexagonCampaignContentSurface.FONT_PICKER,
+  const trackHexagonCampaignContentViewed = visibleFontOrder(16475).useTrackHexagonCampaignContentViewed(
+    tmp(6058).QuestContent.DISPLAY_NAME_STYLES_SETTINGS,
+    tmp(16475).HexagonCampaignContentSurface.FONT_PICKER,
     tmp7,
   );
   items = [visibleFontOrder];
-  const tmpResult = visibleFontOrder(16462);
+  const tmpResult = visibleFontOrder(16475);
   return {
     visibleFontOrder,
     gridFontOrder: noop.useMemo(() => visibleFontOrder.filter((item) => !closure_1_6.includes(item)), items),

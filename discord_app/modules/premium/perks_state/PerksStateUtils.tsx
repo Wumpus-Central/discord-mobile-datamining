@@ -106,19 +106,19 @@ export function parseServerPerks(perks) {
     return obj3;
   }
 }
-export function hasPerk(perks, MONTHLY_ORBS) {
+export function hasPerk(perks, INCREASED_GROUP_DM_SIZE_LIMIT) {
   if (null == perks) {
     return false;
   } else {
     const activePerksBitmask = perks.activePerksBitmask;
     const _Math = Math;
-    const rounded = Math.floor(MONTHLY_ORBS / 64);
+    const rounded = Math.floor(INCREASED_GROUP_DM_SIZE_LIMIT / 64);
     let hasItem = rounded < activePerksBitmask.length;
     if (hasItem) {
       const deserializer = BigFlagUtilsAll;
       const obj = BigFlagUtilsAll;
       const deserializeResult = deserializer.deserialize(activePerksBitmask[rounded]);
-      hasItem = obj.has(deserializeResult, BigFlagUtilsAll.getFlag(MONTHLY_ORBS % 64));
+      hasItem = obj.has(deserializeResult, BigFlagUtilsAll.getFlag(INCREASED_GROUP_DM_SIZE_LIMIT % 64));
     }
     return hasItem;
   }

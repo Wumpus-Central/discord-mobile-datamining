@@ -489,6 +489,7 @@ prototype2["binaryReadMap1"] = function binaryReadMap1(arg0, pos, arg2) {
   arg0[str] = obj;
 };
 prototype2["internalBinaryWrite"] = function internalBinaryWrite(gifs, tag, writeUnknownFields) {
+  let length;
   const keys = Object.keys(gifs.gifs);
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
@@ -752,6 +753,7 @@ prototype4["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype4["internalBinaryWrite"] = function internalBinaryWrite(format, tag, writeUnknownFields) {
+  let length;
   if (0 !== format.format) {
     tag.tag(1, _mod1198.WireType.Varint).int32(format.format);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);
@@ -890,6 +892,7 @@ prototype5["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype5["internalBinaryWrite"] = function internalBinaryWrite(stickerIds, tag, writeUnknownFields) {
+  let length;
   if (stickerIds.stickerIds.length) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
@@ -1145,6 +1148,7 @@ prototype7["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype7["internalBinaryWrite"] = function internalBinaryWrite(emojis, tag, writeUnknownFields) {
+  let length;
   let num = 0;
   if (0 < emojis.emojis.length) {
     do {
@@ -1248,6 +1252,7 @@ prototype8["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype8["internalBinaryWrite"] = function internalBinaryWrite(packIds, tag, writeUnknownFields) {
+  let length;
   if (packIds.packIds.length) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
@@ -1678,6 +1683,7 @@ prototype11["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype11["internalBinaryWrite"] = function internalBinaryWrite(totalUses, tag, writeUnknownFields) {
+  let length;
   if (0 !== totalUses.totalUses) {
     tag.tag(1, _mod1198.WireType.Varint).uint32(totalUses.totalUses);
     const tagResult = tag.tag(1, _mod1198.WireType.Varint);
@@ -1819,6 +1825,7 @@ prototype12["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
   return obj;
 };
 prototype12["internalBinaryWrite"] = function internalBinaryWrite(soundIds, tag, writeUnknownFields) {
+  let length;
   let length2;
   if (soundIds.soundIds.length) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).fork();

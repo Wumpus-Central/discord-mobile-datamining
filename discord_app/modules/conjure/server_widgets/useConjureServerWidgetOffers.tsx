@@ -369,7 +369,7 @@ export default function useConjureServerWidgetOffers() {
   );
   const items8 = [stateFromStores2, stateFromStores4, stateFromStores5, tmp10Result];
   return noop.useMemo(() => {
-    const found = closure_1.filter((item) => item instanceof stateFromStores2(7791).ApplicationWidget);
+    const found = closure_1.filter((item) => item instanceof stateFromStores2(7795).ApplicationWidget);
     const map = new Map();
     const iter = stateFromStores2[Symbol.iterator]();
     const nextResult = iter.next();
@@ -381,7 +381,7 @@ export default function useConjureServerWidgetOffers() {
       let found1;
       if (arr2 != null) {
         found1 = arr2.find(
-          (status) => status.status === stateFromStores2(15770).ApplicationWidgetConfigStatus.PUBLISHED,
+          (status) => status.status === stateFromStores2(15783).ApplicationWidgetConfigStatus.PUBLISHED,
         );
       }
       let tmp6 = found1;

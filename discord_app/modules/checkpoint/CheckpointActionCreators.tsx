@@ -52,19 +52,19 @@ let closure_8 = async function _fetchCheckpointData(arg0) {
             function checkpointResponseFromServer(body) {
               let statsFromServerResult = null;
               if (null != body.stats) {
-                statsFromServerResult = closure_1_0(6490).statsFromServer(body.stats);
-                const obj = closure_1_0(6490);
+                statsFromServerResult = closure_1_0(6493).statsFromServer(body.stats);
+                const obj = closure_1_0(6493);
               }
               const obj4 = {
                 stats: statsFromServerResult,
-                globalStats: closure_1_0(6490).globalStatsFromServer(body.global_stats),
+                globalStats: closure_1_0(6493).globalStatsFromServer(body.global_stats),
                 character: null,
                 compactAssets: null,
                 availability: null,
               };
               ({ character: obj2.character, compact_assets: obj2.compactAssets, availability } = body);
               if (availability == null) {
-                availability = closure_1_0(12527).CheckpointAvailability.FULL;
+                availability = closure_1_0(12537).CheckpointAvailability.FULL;
               }
               obj4.availability = availability;
               return obj4;
@@ -390,10 +390,10 @@ let closure_15 = async function _sendCheckpointCard(arg0) {
               closure_133_2.map((item) => {
                 channel = channel.getChannel(item);
                 if (null != channel) {
-                  const obj = checkpointCardType(6009);
+                  const obj = checkpointCardType(6012);
                   const id = channel.id;
                   const obj3 = { location: "checkpoint", checkpointCardType };
-                  return obj.sendMessage(id, checkpointCardType(8574).parse(channel, closure_1_0), false, obj3);
+                  return obj.sendMessage(id, checkpointCardType(8582).parse(channel, closure_1_0), false, obj3);
                 }
               }),
             ),
@@ -434,7 +434,7 @@ let closure_15 = async function _sendCheckpointCard(arg0) {
     }
   }
 };
-const CheckpointFetchStates = fn(12526).CheckpointFetchStates;
+const CheckpointFetchStates = fn(12536).CheckpointFetchStates;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/CheckpointActionCreators.tsx");

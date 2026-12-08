@@ -26,7 +26,7 @@ get_ActivityIndicator = fn(17);
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = {
   listWrapper: { marginTop: 8 },
   list: { marginBottom: 4, flexShrink: 0 },
@@ -59,7 +59,7 @@ let closure_13 = noop.memo(function GuildItemInner(guildId) {
   const callback1 = noop.useCallback(() => {
     transitionToGuild.transitionToGuild(guildId);
   }, items1);
-  obj.children = closure_10(onGuildSelect(19806), {
+  obj.children = closure_10(onGuildSelect(19819), {
     size: 48,
     borderRadius: 16,
     guildId,
@@ -229,7 +229,7 @@ export default noop.memo(function LaunchPadUnreadServers(selectedGuildId) {
       return null;
     }
   }, items2);
-  length = unreadGuilds.useCallback((arg0) => {
+  let length = unreadGuilds.useCallback((arg0) => {
     let num = 0;
     if (2 === arg0) {
       num = 0;

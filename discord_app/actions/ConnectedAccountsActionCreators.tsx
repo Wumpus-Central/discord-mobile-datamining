@@ -23,7 +23,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("actions/ConnectedAccountsActionCreators.tsx");
 
 export default {
-  fetch: fn(7550).fetchConnectedAccounts,
+  fetch: fn(7553).fetchConnectedAccounts,
   authorize(arg0) {
     closure_0 = arg0;
     let obj = arg1;
@@ -79,7 +79,7 @@ export default {
       return closure_129_0;
     })();
   },
-  callback: fn(7551).postConnectionCallback,
+  callback: fn(7554).postConnectionCallback,
   connect(arg0, arg1, name, location, friend_sync) {
     const request = {
       url: timestampProducer.CONNECTION(arg0, arg1),
@@ -287,8 +287,8 @@ export default {
     request.rejectWithError = HTTPUtils.rejectWithMigratedError();
     return HTTP.post(request);
   },
-  completeTwoWayLink(arg0, location, _location, arg3, arg4) {
-    closure_0 = arg0;
+  completeTwoWayLink(platform_type, location, _location, arg3, arg4) {
+    closure_0 = platform_type;
     closure_1 = location;
     closure_2 = _location;
     asyncGeneratorStep = arg3;

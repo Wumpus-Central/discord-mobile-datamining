@@ -4,7 +4,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 function resolveBotPermissionsTip(publish) {
   publish = publish.publish;
   let str = null;
-  if (null != publish.turn) {
+  if (null != publish.settledTurn) {
     state = undefined;
     if (publish != null) {
       state = publish.state;

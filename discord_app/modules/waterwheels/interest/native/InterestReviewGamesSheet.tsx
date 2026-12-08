@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/interest/native/InterestReviewGamesSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef2682 from "../../Waterwheels.messages.js";
+import _modDef2684 from "../../Waterwheels.messages.js";
 import GameProfileHorizontalScrollViewDefault from "../../../game_profile/native/components/GameProfileHorizontalScrollView.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -9,7 +9,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   header: { alignItems: "center", gap: nativeDefault.space.PX_4 },
   content: null,
@@ -43,17 +43,17 @@ export default function InterestReviewGamesSheet(onRemove) {
   [arr, c2] = noop.useState(initialGames);
   let obj = { startExpanded: true, onDismiss, dismissAccessibilityLabel: null, children: null };
   let intl = onRemove(1113).intl;
-  obj.dismissAccessibilityLabel = intl.string(_modDef2682.e2w2u2);
+  obj.dismissAccessibilityLabel = intl.string(_modDef2684.e2w2u2);
   let obj2 = { style: tmp.content, children: null };
   const obj3 = { style: tmp.header, children: null };
   let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: null };
   const intl2 = onRemove(1113).intl;
-  obj4.children = intl2.string(_modDef2682.FMkmoG);
-  items = [closure_6(onRemove(5708).Heading, obj4)];
+  obj4.children = intl2.string(_modDef2684.FMkmoG);
+  items = [closure_6(onRemove(5711).Heading, obj4)];
   let obj5 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl3 = onRemove(1113).intl;
   obj5.children = intl3.format(onRemove(1113).t.DbUmqv, { num: arr.length });
-  items[1] = closure_6(onRemove(5708).Text, obj5);
+  items[1] = closure_6(onRemove(5711).Text, obj5);
   obj3.children = items;
   const items1 = [closure_7(View, obj3)];
   const obj7 = {
@@ -94,5 +94,5 @@ export default function InterestReviewGamesSheet(onRemove) {
   items1[1] = closure_6(GameProfileHorizontalScrollViewDefault, obj7);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
-  return closure_6(onRemove(7651).ActionSheet, obj);
+  return closure_6(onRemove(7655).ActionSheet, obj);
 }

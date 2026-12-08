@@ -16,7 +16,7 @@ import RTCControlSocket from "RTCControlSocket.tsx";
 import DiscordNativeDefault from "DiscordNative.tsx";
 import CrossPlatformNativeUtilsDefault from "../utils/CrossPlatformNativeUtils.native.tsx";
 import TimeUtils from "../../discord_common/js/packages/time-utils/TimeUtils.tsx";
-import flatRestDefault from "../../_runtime/05466_flatRest.js";
+import flatRestDefault from "../../_runtime/05469_flatRest.js";
 import DaveJoinTimerDefault from "../modules/rtc/DaveJoinTimer.tsx";
 import DaveRecipientTrackerDefault from "../modules/rtc/DaveRecipientTracker.tsx";
 import RTCMediaSinkWantsManagerDefault from "RTCMediaSinkWantsManager.tsx";
@@ -115,7 +115,7 @@ function getEventHistoryString() {
   }
   return JSON.stringify(items);
 }
-const getSystemAnalyticsInfo = fn(5413).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5416).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({
   AnalyticEvents: closure_18,
@@ -124,10 +124,10 @@ let Constants = fn(1071);
   RTCConnectionQuality: closure_21,
   BoostedGuildTiers: closure_22,
 } = Constants);
-const StreamSettingsConstants = fn(5493);
+const StreamSettingsConstants = fn(5496);
 ({ ApplicationStreamFPS: closure_23, ApplicationStreamResolutions: closure_24 } = StreamSettingsConstants);
-let closure_25 = fn(5494).BROWSER_SUPPORTS_UNIFIED_PLAN;
-Constants = fn(5398);
+let closure_25 = fn(5497).BROWSER_SUPPORTS_UNIFIED_PLAN;
+Constants = fn(5401);
 ({
   ExperimentFlags: closure_26,
   Features: closure_27,
@@ -617,6 +617,7 @@ class RTCConnection extends tmp5 {
 }
 const prototype = RTCConnection.prototype;
 prototype["recordEvent"] = function recordEvent(arg0) {
+  let length;
   const obj = {};
   const merged = Object.assign(arg0);
   obj.t = TimeUtils.now();
@@ -1639,7 +1640,7 @@ prototype["_handleDisconnect"] = function _handleDisconnect(arg0, arg1, code, re
     self._secureFramesLastExecutedTransitionId = undefined;
     const _daveJoinTimer = self._daveJoinTimer;
     _daveJoinTimer.socketLost();
-    const tmp49 = new self(5497)();
+    const tmp49 = new self(5500)();
     self._daveRecipientTracker = tmp49;
     self._daveRecipientsActive = false;
     if (null != self._connection) {
@@ -3530,6 +3531,7 @@ prototype["_handleControlPing"] = function _handleControlPing(value) {
   }
 };
 prototype["_handlePing"] = function _handlePing(value) {
+  let length;
   if (undefined !== value) {
     const self = this;
     const _pings = this._pings;
@@ -4479,7 +4481,7 @@ prototype["_handleMLSPrepareCommitTransition"] = function _handleMLSPrepareCommi
   dependencyMap = arg1;
   let logger = this.logger;
   logger.info("Received MLS commit for transition ID " + arg0);
-  const commitReceivedTime = _connection(5402).now();
+  const commitReceivedTime = _connection(5405).now();
   _connection = this._connection;
   if (null != _connection) {
     let _daveRecipientTracker = this._daveRecipientTracker;
@@ -4532,7 +4534,7 @@ prototype["_handleMLSWelcome"] = function _handleMLSWelcome(arg0, arg1) {
   dependencyMap = arg1;
   const logger = this.logger;
   logger.info("Received MLS welcome for transition ID " + arg0);
-  const welcomeReceivedTime = _connection(5402).now();
+  const welcomeReceivedTime = _connection(5405).now();
   _connection = this._connection;
   if (null != _connection) {
     let _daveRecipientTracker = this._daveRecipientTracker;

@@ -4,7 +4,7 @@ import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces.tsx";
 import FramesStore from "../../frames/FramesStore.tsx";
 
 require = fn;
-const FramesConstants = fn(5382);
+const FramesConstants = fn(5385);
 ({
   getFrameHostWindowKey: c3,
   isLaunched: closure_4,
@@ -12,14 +12,14 @@ const FramesConstants = fn(5382);
   OVERLAY_SURFACE: closure_6,
 } = FramesConstants);
 let c7 = "0";
-const CONJURE_PREVIEW_SURFACE = { type: fn(5383).EmbeddedSurfaceType.APP_CHANNEL, channelId: "0" };
+const CONJURE_PREVIEW_SURFACE = { type: fn(5386).EmbeddedSurfaceType.APP_CHANNEL, channelId: "0" };
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewSurface.tsx");
 
 export const CONJURE_UNKNOWN_CHANNEL = "0";
 export { CONJURE_PREVIEW_SURFACE };
-export const CONJURE_PREVIEW_OVERLAY_SURFACE = { type: fn(5383).EmbeddedSurfaceType.OVERLAY, ticketChannelId: "0" };
+export const CONJURE_PREVIEW_OVERLAY_SURFACE = { type: fn(5386).EmbeddedSurfaceType.OVERLAY, ticketChannelId: "0" };
 export function isConjurePreviewSurface(surface) {
   let tmp3 = surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL;
   if (!tmp3) {

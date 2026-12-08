@@ -10,11 +10,11 @@ import GuildRoleStore from "../../../../stores/GuildRoleStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const isGuildOwner = fn(5053).isGuildOwner;
+const isGuildOwner = fn(5056).isGuildOwner;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let c11 = 100;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   section: {
     alignItems: "center",
@@ -62,7 +62,7 @@ export default function ChannelAccessInfo(guild) {
   }
   const memberIds = GuildMemberStore.getMemberIds(id);
   let obj = guild(504);
-  const existingMembers = guild(9129).getExistingMembers(memberIds, channel, guild, channel.accessPermissions);
+  const existingMembers = guild(9137).getExistingMembers(memberIds, channel, guild, channel.accessPermissions);
   let tmp8 = 0 === stateFromStoresArray.length;
   if (tmp8) {
     tmp8 = 1 === existingMembers.length;
@@ -74,7 +74,7 @@ export default function ChannelAccessInfo(guild) {
   if (tmp8) {
     first = existingMembers[0];
   }
-  const items2 = [closure_8(guild(5708).Text, { variant: "body-sm/medium", children: stringResult })];
+  const items2 = [closure_8(guild(5711).Text, { variant: "body-sm/medium", children: stringResult })];
   let obj2 = {
     accessibilityLabel: stringResult,
     accessibilityRole: "button",
@@ -93,18 +93,18 @@ export default function ChannelAccessInfo(guild) {
     let obj5 = { style: tmp.avatar, user: first, guildId: guild.id, size: tmp2(1188).AvatarSizes.XSMALL };
     const items3 = [closure_8(tmp2(1188).Avatar, obj5)];
     let obj6 = { children: null };
-    let obj7 = { variant: "body-sm/semibold", children: channel(5242).getUserTag(first) };
-    const items4 = [closure_8(tmp2(5708).Text, obj7)];
+    let obj7 = { variant: "body-sm/semibold", children: channel(5245).getUserTag(first) };
+    const items4 = [closure_8(tmp2(5711).Text, obj7)];
     let obj8 = { variant: "body-xs/medium", children: null };
     let intl2 = tmp2(1113).intl;
     obj8.children = intl2.string(tmp2(1113).t.rt0ERW);
-    items4[1] = closure_8(tmp2(5708).Text, obj8);
+    items4[1] = closure_8(tmp2(5711).Text, obj8);
     obj6.children = items4;
     items3[1] = closure_9(View, obj6);
     obj4.children = items3;
     let tmp16 = channel;
     let obj10 = obj4;
-    const obj9 = channel(5242);
+    const obj9 = channel(5245);
   } else {
     function renderCounts(MEMBERS, length, arg2, GroupIcon) {
       if (0 === length) {
@@ -142,28 +142,28 @@ export default function ChannelAccessInfo(guild) {
         const obj7 = { size: "sm", style: closure_2.sectionIcon };
         items = [React5(GroupIcon, obj7)];
         const obj8 = { style: closure_2.labelDetail, variant: "body-sm/medium", children: tmp5 };
-        items[1] = React5(tmp4(5708).Text, obj8);
+        items[1] = React5(tmp4(5711).Text, obj8);
         obj6.children = items;
         return React6(noop.Fragment, obj6);
       }
     }
     obj10 = { children: null };
     const MEMBERS = constants.MEMBERS;
-    channel(13382);
-    const items5 = [renderCounts(MEMBERS, existingMembers.length, 0, tmp2(6757).GroupIcon)];
+    channel(13392);
+    const items5 = [renderCounts(MEMBERS, existingMembers.length, 0, tmp2(6760).GroupIcon)];
     const ROLES = constants.ROLES;
-    channel(9161);
-    items5[1] = renderCounts(ROLES, stateFromStoresArray.length, 0, tmp2(9159).ShieldUserIcon);
+    channel(9169);
+    items5[1] = renderCounts(ROLES, stateFromStoresArray.length, 0, tmp2(9167).ShieldUserIcon);
     obj10.children = items5;
     tmp16 = channel;
   }
   const obj11 = { children: null };
   obj3.children = closure_9(closure_10, obj10);
   const items6 = [closure_8(View, obj3)];
-  const tmp2Result = guild(9129);
-  items6[1] = closure_8(guild(1188).Icon, { source: tmp16(13384), size: guild(1188).Icon.Sizes.SMALL });
+  const tmp2Result = guild(9137);
+  items6[1] = closure_8(guild(1188).Icon, { source: tmp16(13394), size: guild(1188).Icon.Sizes.SMALL });
   obj2.children = items6;
-  items2[1] = closure_9(guild(6809).PressableOpacity, obj2);
+  items2[1] = closure_9(guild(6812).PressableOpacity, obj2);
   obj11.children = items2;
   return closure_9(closure_10, obj11);
 }

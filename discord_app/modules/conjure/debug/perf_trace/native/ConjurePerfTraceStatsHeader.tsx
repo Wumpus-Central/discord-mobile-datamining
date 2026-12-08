@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let createStyles = fn(5186);
+let createStyles = fn(5189);
 let obj2 = {
   slot0: { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND },
   slot1: null,
@@ -43,7 +43,7 @@ obj2.slot8 = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 const obj11 = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 obj2.slot9 = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 let closure_6 = createStyles.createStyles(obj2);
-createStyles = fn(5186);
+createStyles = fn(5189);
 const obj14 = { header: null, bar: null, legend: null, legendItem: null, swatch: null };
 const obj12 = { backgroundColor: nativeDefault.colors.ICON_SUBTLE };
 obj14.header = { gap: nativeDefault.space.PX_4 };

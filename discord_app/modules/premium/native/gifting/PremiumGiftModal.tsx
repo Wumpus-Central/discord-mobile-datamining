@@ -17,14 +17,14 @@ const PremiumGiftScreens = {
   GIFTING_BADGE: "GiftingBadgePostPurchase",
 };
 let obj2 = {
-  [PLAN_SELECT]: fn(10217).PaymentFlowStep.SKU_SELECT,
-  [REWARD_SELECT]: fn(10217).PaymentFlowStep.REWARD_SKU_SELECT,
-  [CUSTOMIZATION]: fn(10217).PaymentFlowStep.PLAN_SELECT,
-  [SUCCESS]: fn(10217).PaymentFlowStep.CONFIRM,
-  [GIFTING_BADGE]: fn(10217).PaymentFlowStep.CONFIRM,
+  [PLAN_SELECT]: fn(10227).PaymentFlowStep.SKU_SELECT,
+  [REWARD_SELECT]: fn(10227).PaymentFlowStep.REWARD_SKU_SELECT,
+  [CUSTOMIZATION]: fn(10227).PaymentFlowStep.PLAN_SELECT,
+  [SUCCESS]: fn(10227).PaymentFlowStep.CONFIRM,
+  [GIFTING_BADGE]: fn(10227).PaymentFlowStep.CONFIRM,
 };
 ({ PLAN_SELECT, REWARD_SELECT, CUSTOMIZATION, SUCCESS, GIFTING_BADGE } = PremiumGiftScreens);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj4 = { header: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" } };
 let closure_9 = createStyles.createStyles(obj4);
 const size = fn(2);
@@ -179,9 +179,9 @@ export default function PremiumGiftModal(analyticsLocations) {
         currentProgress: currentProgress.currentProgress,
         onSendGift() {
           obj2 = { analyticsLocations: null };
-          items = [analyticsLocations(7637).GIFTING_BADGE_POST_PURCHASE];
+          items = [analyticsLocations(7640).GIFTING_BADGE_POST_PURCHASE];
           obj2.analyticsLocations = items;
-          analyticsLocation(10402).openGiftModal(obj2);
+          analyticsLocation(10412).openGiftModal(obj2);
         },
       });
     };

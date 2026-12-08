@@ -10,8 +10,8 @@ import PermissionStore from "../stores/PermissionStore.tsx";
 import UserStore from "../stores/UserStore.tsx";
 
 const PremiumTypeUtils = isPremiumResult(2113);
-const CreatorMonetizationRestrictionsUtils = isPremiumResult(5110);
-const RoleSubscriptionEmojiUtils = isPremiumResult(5140);
+const CreatorMonetizationRestrictionsUtils = isPremiumResult(5113);
+const RoleSubscriptionEmojiUtils = isPremiumResult(5143);
 require = fn;
 function getEmojiUnavailableReason(forceIncludeExternalGuilds) {
   ({ emoji, channel, guildId } = forceIncludeExternalGuilds);
@@ -178,7 +178,7 @@ let closure_21 = async function _getEmojiColors() {
   await EmojiUtilsPlatformedDefault.getEmojiColors(closure_0);
   return value;
 };
-const ChannelRecord = fn(5039);
+const ChannelRecord = fn(5042);
 ({ isGuildTextChannelType: hasOwnProperty, isGuildVocalChannelType: closure_6 } = ChannelRecord);
 const Permissions = fn(1071).Permissions;
 const EmojiConstants = fn(1392);
@@ -212,6 +212,7 @@ const result = size.fileFinishedImporting("utils/EmojiUtils.tsx");
 
 export default {
   sanitizeEmojiName(str) {
+    let length;
     const replaced = str.replace(application_id, "");
     const substr = replaced.slice(0, closure_1_11);
     let tmp = substr;

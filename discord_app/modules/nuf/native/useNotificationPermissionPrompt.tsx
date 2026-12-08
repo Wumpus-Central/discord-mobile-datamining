@@ -32,7 +32,7 @@ export default function useNotificationPermissionPrompt() {
     }
   }, items2);
   const obj2 = stateFromStores(504);
-  const guildOpenNudge = stateFromStores(18824).useGuildOpenNudge();
-  const obj3 = stateFromStores(18824);
-  const postCallDisconnectNudge = stateFromStores(18826).usePostCallDisconnectNudge();
+  const guildOpenNudge = stateFromStores(18837).useGuildOpenNudge();
+  const obj3 = stateFromStores(18837);
+  const postCallDisconnectNudge = stateFromStores(18839).usePostCallDisconnectNudge();
 }

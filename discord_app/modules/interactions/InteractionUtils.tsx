@@ -302,7 +302,7 @@ export function getInteractionStatusViewState(state, state2) {
 }
 export function canRetryInteractionData(interactionData) {
   const options = interactionData.options;
-  length = undefined;
+  let length;
   if (options != null) {
     length = options.length;
   }
@@ -350,4 +350,4 @@ export function canRetryInteractionData(interactionData) {
   }
   return true;
 }
-export const interactionCallbackErrorReason = fn(6121).interactionCallbackErrorReason;
+export const interactionCallbackErrorReason = fn(6124).interactionCallbackErrorReason;

@@ -11,7 +11,7 @@ import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const HexagonCampaignConstants = fn(5211);
+const HexagonCampaignConstants = fn(5214);
 ({
   HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT: hasOwnProperty,
   HexagonCampaignPerk: closure_6,

@@ -11,7 +11,7 @@ function getBundleDescription(bundledProducts) {
   if (flag) {
     const intl5 = util.intl;
     bundledProducts = bundledProducts.bundledProducts;
-    length = undefined;
+    let length;
     if (bundledProducts != null) {
       length = bundledProducts.length;
     }

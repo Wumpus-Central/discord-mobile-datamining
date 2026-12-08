@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish_eval/native/ConjurePublishEvalCard.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _mod1658 from "../../../../../_runtime/metro/01658__.js";
-import _modDef4338 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4340 from "../../intl/ConjureUntranslated.messages.js";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import StarOutlineIcon2 from "../../../../design/components/Icon/native/redesign/generated/StarOutlineIcon.tsx";
@@ -43,11 +43,11 @@ function ScoreRow(dimension) {
   dimension = dimension.dimension;
   ({ value: importDefault, disabled: dependencyMap, onChange: noop } = dimension);
   const tmp = closure_8();
-  const result = dimension(10785).conjurePublishEvalDimensionLabel(dimension);
+  const result = dimension(10795).conjurePublishEvalDimensionLabel(dimension);
   const obj2 = { style: tmp.scoreRow, children: null };
-  items = [closure_6(dimension(5708).Text, { variant: "body-sm/medium", color: "text-default", children: result })];
+  items = [closure_6(dimension(5711).Text, { variant: "body-sm/medium", color: "text-default", children: result })];
   const obj3 = { style: tmp.stars, accessibilityRole: "radiogroup", accessibilityLabel: result, children: null };
-  const prop = dimension(19283).CONJURE_PUBLISH_RATINGS;
+  const prop = dimension(19296).CONJURE_PUBLISH_RATINGS;
   obj3.children = prop.map((score) =>
     timestampProducer(ScoreStar, { dimension, score, value, disabled, onChange }, score),
   );
@@ -59,7 +59,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   card: {
     gap: nativeDefault.space.PX_12,
@@ -154,11 +154,11 @@ export default function ConjurePublishEvalCard(pending) {
   const obj5 = { style: tmp.header, children: null };
   const obj6 = { variant: "heading-md/semibold", children: null };
   const intl = tmp2(1113).intl;
-  obj6.children = intl.string(_modDef4338.GVLtfq);
+  obj6.children = intl.string(_modDef4340.GVLtfq);
   const items4 = [closure_6(require("Text/Text").Heading, obj6)];
   const obj7 = { variant: "body-sm/normal", color: "text-muted", children: null };
   const intl2 = tmp2(1113).intl;
-  obj7.children = intl2.string(_modDef4338["Zj4E+A"]);
+  obj7.children = intl2.string(_modDef4340["Zj4E+A"]);
   items4[1] = closure_6(require("Text/Text").Text, obj7);
   obj5.children = items4;
   const items5 = [closure_7(closure_5, obj5), , , , ,];
@@ -183,15 +183,15 @@ export default function ConjurePublishEvalCard(pending) {
   ];
   const obj9 = { variant: "body-xs/normal", color: "text-muted", children: null };
   const intl3 = tmp2(1113).intl;
-  obj9.children = intl3.string(_modDef4338.BvaFUc);
+  obj9.children = intl3.string(_modDef4340.BvaFUc);
   items6[1] = closure_6(require("Text/Text").Text, obj9);
   obj8.children = items6;
   items5[1] = closure_7(closure_5, obj8);
   const obj11 = { label: null, placeholder: null, maxLength: null, value: null, onChange: null, disabled: null };
   const intl4 = tmp2(1113).intl;
-  obj11.label = intl4.string(_modDef4338.d28g0o);
+  obj11.label = intl4.string(_modDef4340.d28g0o);
   const intl5 = tmp2(1113).intl;
-  obj11.placeholder = intl5.string(_modDef4338.EBB7lL);
+  obj11.placeholder = intl5.string(_modDef4340.EBB7lL);
   obj11.maxLength = require("ConjurePublishEvalTypes").CONJURE_PUBLISH_EVAL_FEEDBACK_MAX_LENGTH;
   ({ feedback: obj10.value, setFeedback: obj10.onChange, submitting: obj10.disabled } = conjurePublishEvalForm);
   items5[2] = closure_6(require("TextArea").TextArea, obj11);
@@ -203,12 +203,12 @@ export default function ConjurePublishEvalCard(pending) {
       accessibilityRole: "alert",
       children: conjurePublishEvalForm.error,
     };
-    tmp14Result = closure_6(tmp2(5708).Text, obj13);
+    tmp14Result = closure_6(tmp2(5711).Text, obj13);
   }
   items5[3] = tmp14Result;
   const obj25 = { variant: "primary", text: null, disabled: null, loading: null, onPress: null };
   const intl6 = tmp2(1113).intl;
-  obj25.text = intl6.string(_modDef4338.CYQood);
+  obj25.text = intl6.string(_modDef4340.CYQood);
   obj25.disabled = !conjurePublishEvalForm.canSubmit;
   ({ submitting: obj12.loading, submit: obj12.onPress } = conjurePublishEvalForm);
   items5[4] = closure_6(require("components/Button/Button").Button, obj25);

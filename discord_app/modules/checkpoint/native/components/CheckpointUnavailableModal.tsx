@@ -1,7 +1,7 @@
 // discord_app/modules/checkpoint/native/components/CheckpointUnavailableModal.tsx
 import jsxProd from "../../../../../_runtime/react/00021_jsxProd.js";
 import util from "../../../../intl/index.native.tsx";
-import _modDef3558 from "../../Checkpoint2026.messages.js";
+import _modDef3560 from "../../Checkpoint2026.messages.js";
 import useCheckpointStartedAnalyticsDefault from "../useCheckpointStartedAnalytics.tsx";
 import useCheckpointStepAnalytics from "../../hooks/useCheckpointStepAnalytics.tsx";
 import useCheckpointForegroundTrackingDefault from "../../hooks/useCheckpointForegroundTracking.native.tsx";
@@ -19,6 +19,6 @@ export default function CheckpointUnavailableModal(source) {
   useCheckpointForegroundTrackingDefault();
   const obj2 = { message: null };
   const intl = util.intl;
-  obj2.message = intl.string(_modDef3558.IaTl5H);
+  obj2.message = intl.string(_modDef3560.IaTl5H);
   return jsx(CheckpointMessageModalDefault, { message: null });
 }

@@ -1,6 +1,6 @@
 // discord_app/modules/premium/native/gift_code_modal/GiftBoxAnimation.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
-import _mod5961 from "module_5961" /* 5961 */;
+import _mod5964 from "module_5964" /* 5964 */;
 import LottieAnimationViewDefault from "../../../../components_native/common/LottieAnimationView.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -20,116 +20,116 @@ export default function GiftBoxAnimation(giftStyle) {
   if (null == giftStyle) {
     return null;
   } else {
-    const match = _mod5961.match(giftStyle);
+    const match = _mod5964.match(giftStyle);
     const withResult = match.with(PremiumGiftStyles.SNOWGLOBE, () =>
-      require("../../../../../_runtime/metro/11763__.js"),
+      require("../../../../../_runtime/metro/11772__.js"),
     );
     const withResult1 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"));
     const withResult2 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"));
     const withResult3 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"));
     const withResult4 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"))
-      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10518__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"))
+      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10528__.js"));
     const withResult5 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"))
-      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10518__.js"))
-      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10515__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"))
+      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10528__.js"))
+      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10525__.js"));
     const withResult6 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"))
-      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10518__.js"))
-      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10515__.js"))
-      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10512__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"))
+      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10528__.js"))
+      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10525__.js"))
+      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10522__.js"));
     const withResult7 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"))
-      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10518__.js"))
-      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10515__.js"))
-      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10512__.js"))
-      .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10521__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"))
+      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10528__.js"))
+      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10525__.js"))
+      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10522__.js"))
+      .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10531__.js"));
     const withResult8 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"))
-      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10518__.js"))
-      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10515__.js"))
-      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10512__.js"))
-      .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10521__.js"))
-      .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10524__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"))
+      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10528__.js"))
+      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10525__.js"))
+      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10522__.js"))
+      .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10531__.js"))
+      .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10534__.js"));
     const withResult9 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"))
-      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10518__.js"))
-      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10515__.js"))
-      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10512__.js"))
-      .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10521__.js"))
-      .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10524__.js"))
-      .with(PremiumGiftStyles.SEASONAL_CHEST, () => require("../../../../../_runtime/metro/10527__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"))
+      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10528__.js"))
+      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10525__.js"))
+      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10522__.js"))
+      .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10531__.js"))
+      .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10534__.js"))
+      .with(PremiumGiftStyles.SEASONAL_CHEST, () => require("../../../../../_runtime/metro/10537__.js"));
     const withResult10 = match
-      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"))
-      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10518__.js"))
-      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10515__.js"))
-      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10512__.js"))
-      .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10521__.js"))
-      .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10524__.js"))
-      .with(PremiumGiftStyles.SEASONAL_CHEST, () => require("../../../../../_runtime/metro/10527__.js"))
-      .with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("../../../../../_runtime/metro/10530__.js"));
+      .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+      .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+      .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+      .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"))
+      .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10528__.js"))
+      .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10525__.js"))
+      .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10522__.js"))
+      .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10531__.js"))
+      .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10534__.js"))
+      .with(PremiumGiftStyles.SEASONAL_CHEST, () => require("../../../../../_runtime/metro/10537__.js"))
+      .with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("../../../../../_runtime/metro/10540__.js"));
     const obj = {
       source: match
-        .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-        .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-        .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-        .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"))
-        .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10518__.js"))
-        .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10515__.js"))
-        .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10512__.js"))
-        .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10521__.js"))
-        .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10524__.js"))
-        .with(PremiumGiftStyles.SEASONAL_CHEST, () => require("../../../../../_runtime/metro/10527__.js"))
-        .with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("../../../../../_runtime/metro/10530__.js"))
-        .otherwise(() => require("../../../../../_runtime/metro/10509__.js")),
+        .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+        .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+        .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+        .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"))
+        .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10528__.js"))
+        .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10525__.js"))
+        .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10522__.js"))
+        .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10531__.js"))
+        .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10534__.js"))
+        .with(PremiumGiftStyles.SEASONAL_CHEST, () => require("../../../../../_runtime/metro/10537__.js"))
+        .with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("../../../../../_runtime/metro/10540__.js"))
+        .otherwise(() => require("../../../../../_runtime/metro/10519__.js")),
       autoPlay: !tmp4,
       style: { width: 320, height: 212 },
     };
     return jsx(LottieAnimationViewDefault, {
       source: match
-        .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11763__.js"))
-        .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11764__.js"))
-        .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11765__.js"))
-        .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10509__.js"))
-        .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10518__.js"))
-        .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10515__.js"))
-        .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10512__.js"))
-        .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10521__.js"))
-        .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10524__.js"))
-        .with(PremiumGiftStyles.SEASONAL_CHEST, () => require("../../../../../_runtime/metro/10527__.js"))
-        .with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("../../../../../_runtime/metro/10530__.js"))
-        .otherwise(() => require("../../../../../_runtime/metro/10509__.js")),
+        .with(PremiumGiftStyles.SNOWGLOBE, () => require("../../../../../_runtime/metro/11772__.js"))
+        .with(PremiumGiftStyles.BOX, () => require("../../../../../_runtime/metro/11773__.js"))
+        .with(PremiumGiftStyles.CUP, () => require("../../../../../_runtime/metro/11774__.js"))
+        .with(PremiumGiftStyles.STANDARD_BOX, () => require("../../../../../_runtime/metro/10519__.js"))
+        .with(PremiumGiftStyles.COFFEE, () => require("../../../../../_runtime/metro/10528__.js"))
+        .with(PremiumGiftStyles.CHEST, () => require("../../../../../_runtime/metro/10525__.js"))
+        .with(PremiumGiftStyles.CAKE, () => require("../../../../../_runtime/metro/10522__.js"))
+        .with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("../../../../../_runtime/metro/10531__.js"))
+        .with(PremiumGiftStyles.SEASONAL_CAKE, () => require("../../../../../_runtime/metro/10534__.js"))
+        .with(PremiumGiftStyles.SEASONAL_CHEST, () => require("../../../../../_runtime/metro/10537__.js"))
+        .with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("../../../../../_runtime/metro/10540__.js"))
+        .otherwise(() => require("../../../../../_runtime/metro/10519__.js")),
       autoPlay: !tmp4,
       style: { width: 320, height: 212 },
     });

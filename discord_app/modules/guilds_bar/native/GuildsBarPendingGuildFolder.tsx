@@ -14,9 +14,9 @@ let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPend
 export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(18525);
+  let obj = id(18538);
   importDefault = usePendingFolderGuildIdsDefault();
-  const guildsBarAnimatedWrapperStyles = id(18525).useGuildsBarAnimatedWrapperStyles({
+  const guildsBarAnimatedWrapperStyles = id(18538).useGuildsBarAnimatedWrapperStyles({
     disableSelectedColor: true,
     disableBGColor: false,
   });
@@ -52,9 +52,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   const memo1 = noop.useMemo(
     () => ({
       onPress() {
-        const result = id(5619).triggerHapticFeedback(id(5619).HapticFeedbackTypes.IMPACT_LIGHT);
-        const obj = id(5619);
-        const result1 = closure_1(6580).toggleGuildFolderExpand(closure_1_0);
+        const result = id(5622).triggerHapticFeedback(id(5622).HapticFeedbackTypes.IMPACT_LIGHT);
+        const obj = id(5622);
+        const result1 = closure_1(6583).toggleGuildFolderExpand(closure_1_0);
       },
     }),
     items2,
@@ -71,11 +71,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "JSON",
     overState: "Array",
-    preventClipping:
-      "M99.2224 67.095C103.136 67.095 106.31 63.8872 106.31 59.9303C106.31 55.9734 103.136 52.7656 99.2224 52.7656C95.3082 52.7656 92.1351 55.9734 92.1351 59.9303C92.1351 63.8872 95.3082 67.095 99.2224 67.095Z",
-    config: "white",
-    externalChildren: null,
-    children: null,
+    preventClipping: "Take Screenshot",
+    config: "",
+    externalChildren: "CIColorInvert",
+    children: "CIColorMonochrome",
   };
   const obj3 = id(1658);
   obj4.id = "" + id;
@@ -90,10 +89,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   let tmp8Result = null;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = jsx(tmp(18524).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
+    tmp8Result = jsx(tmp(18537).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
   }
   obj4.externalChildren = tmp8Result;
-  obj4.children = jsx(id(14996).HourglassIcon, {});
+  obj4.children = jsx(id(15009).HourglassIcon, {});
   return jsx(GuildsBarAnimatedItemWrapperDefault, {
     id: null,
     accessibilityActions: null,
@@ -106,10 +105,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     sharedId: null,
     cutouts: "JSON",
     overState: "Array",
-    preventClipping:
-      "M99.2224 67.095C103.136 67.095 106.31 63.8872 106.31 59.9303C106.31 55.9734 103.136 52.7656 99.2224 52.7656C95.3082 52.7656 92.1351 55.9734 92.1351 59.9303C92.1351 63.8872 95.3082 67.095 99.2224 67.095Z",
-    config: "white",
-    externalChildren: null,
-    children: null,
+    preventClipping: "Take Screenshot",
+    config: "",
+    externalChildren: "CIColorInvert",
+    children: "CIColorMonochrome",
   });
 });

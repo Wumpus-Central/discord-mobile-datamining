@@ -27,7 +27,7 @@ function useStateFromStores(items, getCurrentUser, items1) {
       areStatesEqual: tmp,
       getStateFromStores: getCurrentUser,
       prevDeps: "Boolean",
-      state: "fileFinishedImporting",
+      state: "LengthDelimited",
     };
     tmp2.current = obj;
   }

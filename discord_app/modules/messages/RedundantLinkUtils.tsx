@@ -46,14 +46,24 @@ export function isRedundantLink(target, arg1) {
   ({ onlyLinkContent, stripGameServerShareLinks } = arg1);
   let tmp = !onlyLinkContent;
   if (onlyLinkContent) {
-    tmp = null == findCodedLinks.parseQuestsEmbedCode(target);
+    let getLinkedGameOrgInvitesEnabled = findCodedLinks;
+    tmp = null == getLinkedGameOrgInvitesEnabled.parseQuestsEmbedCode(target);
   }
-  let tmp5 = !tmp;
-  if (tmp) {
-    if (stripGameServerShareLinks) {
-      stripGameServerShareLinks = null != findCodedLinks.parseGameServerShareCode(target);
+  if (!tmp) {
+    return !tmp;
+  } else {
+    if (!onlyLinkContent) {
+      if (stripGameServerShareLinks) {
+        stripGameServerShareLinks = null != findCodedLinks.parseGameServerShareCode(target);
+      }
+    } else {
+      getLinkedGameOrgInvitesEnabled = require;
+      onlyLinkContent = dependencyMap;
+      findCodedLinks;
     }
-    tmp5 = stripGameServerShareLinks;
+    const linkedGameOrgInvitesEnabled = getLinkedGameOrgInvitesEnabled(8528);
+    getLinkedGameOrgInvitesEnabled = linkedGameOrgInvitesEnabled.getLinkedGameOrgInvitesEnabled;
+    onlyLinkContent = "redundant_link";
+    stripGameServerShareLinks = getLinkedGameOrgInvitesEnabled("redundant_link");
   }
-  return tmp5;
 }

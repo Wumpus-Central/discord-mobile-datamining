@@ -247,7 +247,7 @@ function trackUserProfileAction(dependencyMap) {
       communication_rank: null,
     };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }
@@ -283,8 +283,8 @@ function trackUserProfileAction(dependencyMap) {
   obj2.has_unread_indicator = hasUnreadIndicator;
   obj.track(AnalyticEvents.USER_PROFILE_ACTION, obj2);
 }
-const FetchState = fn(7552).FetchState;
-const constants = fn(8714).TrackUserProfileProperties;
+const FetchState = fn(7555).FetchState;
+const constants = fn(8722).TrackUserProfileProperties;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const StatusTypes = fn(1082).StatusTypes;
 const size = fn(2);
@@ -337,7 +337,7 @@ export function getTrackUserRelationshipProperties(userId) {
       communication_rank: null,
     };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }
@@ -401,7 +401,7 @@ export function maybeTrackUserProfileUiViewed(userId) {
           communication_rank: null,
         };
         const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-        length = undefined;
+        let length;
         if (mutualGuilds != null) {
           length = mutualGuilds.length;
         }
@@ -455,7 +455,7 @@ export function trackUserProfileActivityJoined(userId) {
       communication_rank: null,
     };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }
@@ -520,7 +520,7 @@ export function trackUserProfileActivityAction(userId) {
       communication_rank: null,
     };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }
@@ -637,7 +637,7 @@ export function trackUserProfileBadgeAction(userId) {
       communication_rank: null,
     };
     const mutualGuilds = UserProfileStore.getMutualGuilds(userId2);
-    length = undefined;
+    let length;
     if (mutualGuilds != null) {
       length = mutualGuilds.length;
     }

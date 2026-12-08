@@ -160,7 +160,7 @@ function getClipSpeakingEvents(editMetadata) {
   }
   return items;
 }
-const ClipsConstants = fn(6520);
+const ClipsConstants = fn(6523);
 ({
   CLIPS_MAX_PARTICIPANTS: closure_4,
   CLIPS_MAX_TIMELINE_EVENTS: hasOwnProperty,
@@ -169,7 +169,7 @@ const ClipsConstants = fn(6520);
   CLIP_RUNTIME: closure_8,
 } = ClipsConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SpeakingFlags = fn(5398).SpeakingFlags;
+const SpeakingFlags = fn(5401).SpeakingFlags;
 const ServerClipGameEventType = {
   UNKNOWN: 0,
   [0]: "UNKNOWN",
@@ -218,7 +218,7 @@ export function getClipSyncTimestamp(clip) {
       end = editMetadata.end;
     }
     if (null != end) {
-      length = 1000 * clip.editMetadata.end;
+      let length = 1000 * clip.editMetadata.end;
     } else {
       length = clip.length;
     }

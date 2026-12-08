@@ -3,14 +3,14 @@ import RootNavigationRef from "../../../../main_tabs_v2/RootNavigationRef.native
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-let closure_3 = fn(18084).doesRegistrationHaveIdentityType;
-const RegistrationConstants = fn(18085);
+let closure_3 = fn(18098).doesRegistrationHaveIdentityType;
+const RegistrationConstants = fn(18099);
 ({ RegisterTransitionSteps: closure_4, RegistrationTransitionActionTypes: hasOwnProperty } = RegistrationConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/useIsHCaptchaModalOpenTracking.tsx");
 
 export function useIsHCaptchaModalOpenTracking() {
-  context = noop.useContext(context(18081).TrackRegistrationContext);
+  context = noop.useContext(context(18095).TrackRegistrationContext);
   items = [context];
   const layoutEffect = noop.useLayoutEffect(() => {
     const rootNavigationRef = RootNavigationRef.getRootNavigationRef();

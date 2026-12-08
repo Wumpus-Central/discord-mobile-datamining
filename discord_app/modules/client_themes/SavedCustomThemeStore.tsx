@@ -54,7 +54,7 @@ prototype["getState"] = function getState() {
   return { savedCustomThemes };
 };
 prototype["getSavedCustomTheme"] = function getSavedCustomTheme() {
-  length = undefined;
+  let length;
   if (closure_4 != null) {
     length = closure_4.length;
   }
@@ -71,7 +71,7 @@ prototype["getFetchState"] = function getFetchState() {
   return ERROR;
 };
 prototype["hasSavedCustomThemes"] = function hasSavedCustomThemes() {
-  length = undefined;
+  let length;
   if (closure_4 != null) {
     length = closure_4.length;
   }

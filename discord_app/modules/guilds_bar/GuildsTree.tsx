@@ -229,7 +229,7 @@ prototype["sortedGuildNodes"] = function sortedGuildNodes() {
                     items1 = [];
                   } else {
                     let children = type.children;
-                    let mapped = children.map(/* F126569 */ function() { ... });
+                    let mapped = children.map(/* F126682 */ function() { ... });
                     items1 = mapped.flat();
                   }
                   return items1;

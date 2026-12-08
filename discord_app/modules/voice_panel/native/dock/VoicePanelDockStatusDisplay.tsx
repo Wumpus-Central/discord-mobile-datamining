@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/dock/VoicePanelDockStatusDisplay.tsx
 import _mod1658 from "../../../../../_runtime/metro/01658__.js";
-import _modDef3494 from "VoicePanelDock.messages.js";
+import _modDef3496 from "VoicePanelDock.messages.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -25,13 +25,13 @@ function StatusText(status) {
     if ("speaker" !== kind) {
       if ("joined" === kind) {
         const intl3 = require("util").intl;
-        stringResult = intl3.string(_modDef3494.f9Cdb5);
+        stringResult = intl3.string(_modDef3496.f9Cdb5);
       } else if ("left" === kind) {
         const intl2 = require("util").intl;
-        stringResult = intl2.string(_modDef3494.aZoM2c);
+        stringResult = intl2.string(_modDef3496.aZoM2c);
       } else if ("streaming" === kind) {
         const intl = require("util").intl;
-        stringResult = intl.string(_modDef3494.syN59i);
+        stringResult = intl.string(_modDef3496.syN59i);
       }
     }
   }
@@ -54,13 +54,13 @@ function StatusText(status) {
     if ("speaker" !== kind2) {
       if ("joined" === kind2) {
         const intl6 = require("util").intl;
-        stringResult1 = intl6.string(_modDef3494.f9Cdb5);
+        stringResult1 = intl6.string(_modDef3496.f9Cdb5);
       } else if ("left" === kind2) {
         const intl5 = require("util").intl;
-        stringResult1 = intl5.string(_modDef3494.aZoM2c);
+        stringResult1 = intl5.string(_modDef3496.aZoM2c);
       } else if ("streaming" === kind2) {
         const intl4 = require("util").intl;
-        stringResult1 = intl4.string(_modDef3494.syN59i);
+        stringResult1 = intl4.string(_modDef3496.syN59i);
       }
     }
   }
@@ -173,9 +173,9 @@ function StatusText(status) {
       ringing = dm2.ringing;
     }
     obj5.ringing = ringing;
-    let tmp53Result = closure_11(tmp26(18665).DockUserTitle, obj5);
+    let tmp53Result = closure_11(tmp26(18678).DockUserTitle, obj5);
   } else {
-    tmp53Result = closure_11(tmp26(18665).DockChannelTitle, {});
+    tmp53Result = closure_11(tmp26(18678).DockChannelTitle, {});
   }
   obj4.children = tmp53Result;
   const items7 = [closure_11(c5, obj4)];
@@ -190,7 +190,7 @@ function StatusText(status) {
       str4 = "text-muted";
     }
     const obj7 = { variant: "body-xs/medium", color: str4, lineClamp: 1, children: stringResult1 };
-    obj6.children = closure_11(tmp26(5708).Text, obj7);
+    obj6.children = closure_11(tmp26(5711).Text, obj7);
     tmp53Result2 = closure_11(_modDef1658.View, obj6);
   }
   items7[1] = tmp53Result2;
@@ -530,10 +530,10 @@ function StatusLayer(exit) {
     }
     obj4.dimmed = tmp35;
     obj4.entered = tmp12[0];
-    let tmp32Result = tmp32(tmp2(18665).DockFace, obj4);
+    let tmp32Result = tmp32(tmp2(18678).DockFace, obj4);
   } else {
     let obj5 = { streaming: status.streaming };
-    tmp32Result = tmp32(tmp2(18665).DockChannelIcon, obj5);
+    tmp32Result = tmp32(tmp2(18678).DockChannelIcon, obj5);
   }
   obj3.children = tmp32Result;
   const items6 = [sharedValue5(_modDef1658.View, obj3)];
@@ -553,16 +553,16 @@ function getStatusItemKey(status) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelDockStatusStore = fn(18664);
+const VoicePanelDockStatusStore = fn(18677);
 ({ useDockHasStreamers: closure_9, useDockSubject: closure_10 } = VoicePanelDockStatusStore);
-const VoicePanelDockConstants = fn(11609);
+const VoicePanelDockConstants = fn(11618);
 ({ DOCK_TILE_SIZE, DOCK_GAP } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const spring = { mass: 0.6, stiffness: 560, damping: 24 };
-fn(5708).TextStyleSheet["body-md/medium"].lineHeight;
-const lineHeight = fn(5708).TextStyleSheet["body-xs/medium"].lineHeight;
-const createStyles = fn(5186);
+fn(5711).TextStyleSheet["body-md/medium"].lineHeight;
+const lineHeight = fn(5711).TextStyleSheet["body-xs/medium"].lineHeight;
+const createStyles = fn(5189);
 let obj = {
   display: { flexGrow: 1, flexShrink: 1, height: DOCK_TILE_SIZE },
   layer: null,

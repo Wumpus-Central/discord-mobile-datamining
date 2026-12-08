@@ -477,7 +477,7 @@ prototype3["setPartition"] = function setPartition(id, filterRoleDeletesResult, 
     nextVersionResult = self.nextVersion();
   }
   self.removePartition(id, nextVersionResult);
-  length = Object.keys(filterRoleDeletesResult).length;
+  const length = Object.keys(filterRoleDeletesResult).length;
   if (0 === length) {
     return true;
   } else {

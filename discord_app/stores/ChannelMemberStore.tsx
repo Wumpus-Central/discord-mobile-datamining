@@ -411,6 +411,7 @@ prototype["rebuildMember"] = function rebuildMember(id) {
   }
 };
 prototype["rebuildMembers"] = function rebuildMembers() {
+  let length;
   const self = this;
   const keys = Object.keys(this.members);
   let num = 0;

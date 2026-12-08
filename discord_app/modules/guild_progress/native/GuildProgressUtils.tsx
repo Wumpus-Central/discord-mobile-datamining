@@ -70,7 +70,7 @@ function useIOSCompletionStates(guild) {
   );
   if (stateFromStores) {
     const items7 = [guildPopulated, guildPersonalized, channelsMessaged, stateFromStores2];
-    length = items7.filter((item) => item).length;
+    let length = items7.filter((item) => item).length;
     let hasItem;
     if (stateFromStores3 != null) {
       hasItem = stateFromStores3.has(Steps.COMPLETED);
@@ -114,7 +114,7 @@ function useIOSCompletionStates(guild) {
   }
   const tmpResult4 = require("initialize");
 }
-const Steps = fn(13381).Steps;
+const Steps = fn(13391).Steps;
 const Constants = fn(1071);
 ({ WELCOME_OLD_GUILD_AGE_THRESHOLD: closure_8, Permissions: closure_9 } = Constants);
 const size = fn(2);
@@ -124,7 +124,7 @@ export const MIN_PROGRESS_PERCENT = 3;
 export const PROGRESS_BACKGROUND_COLOR = "rgba(78, 93, 148, 0.3)";
 export function openActionSheet(guild) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequireImpl(13389, dependencyMap.paths), "guild-progress-" + guild.id, { guild });
+  obj.openLazy(asyncRequireImpl(13399, dependencyMap.paths), "guild-progress-" + guild.id, { guild });
 }
 export function hideActionSheet(id) {
   ActionSheetActionCreatorsDefault.hideActionSheet("guild-progress-" + id);
@@ -163,7 +163,7 @@ export function useGuildProgressStep(guild) {
     stringResult3 = intl4.string(util.t["6Qbqxw"]);
   }
   items[3] = stringResult3;
-  length = items.filter((item) => null == item).length;
+  const length = items.filter((item) => null == item).length;
   let found = items.find((item) => null != item);
   if (found == null) {
     const intl5 = util.intl;

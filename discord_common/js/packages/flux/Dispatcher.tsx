@@ -267,7 +267,7 @@ class Dispatcher {
       _currentDispatchActionType: null,
       _actionHandlers: null,
       _sentryUtils: "t",
-      functionCache: "\u{1F9D1}\u{1F3FF}\u200D\u{1F9BD}",
+      functionCache: "\u{1F9D1}\u{1F3FE}\u200D\u{1F9BD}\u200D\u27A1\uFE0F",
     });
     merged[0] = [];
     merged[1] = {};
@@ -481,7 +481,7 @@ prototype2["_dispatch"] = function _dispatch(type, fn) {
     }
   }
   c3 = 0;
-  length = self._actionHandlers.getOrderedActionHandlers(type).length;
+  const length = self._actionHandlers.getOrderedActionHandlers(type).length;
   let num = 0;
   if (0 < length) {
     do {

@@ -21,12 +21,12 @@ export function getRunningGameAnalytics(streamApplication) {
   if (null == streamApplication) {
     return {
       gameName: "t",
-      gameId: "AnalyticEvents",
-      exe: "AnalyticEvents",
-      distributor: "fill",
-      sku: "done",
-      gameMetadata: "t",
-      rawExePath: "AnalyticEvents",
+      gameId: "color",
+      exe: "size",
+      distributor: "values",
+      sku: "_desired",
+      gameMetadata: "next",
+      rawExePath: "next",
     };
   } else {
     const str = "exePath" in streamApplication ? streamApplication.exePath : streamApplication.exe;

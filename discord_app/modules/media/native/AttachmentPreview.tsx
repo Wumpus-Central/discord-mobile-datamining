@@ -6,20 +6,20 @@ import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import FileUtils from "../../../utils/FileUtils.tsx";
 import common_Video from "../../../components_native/common/Video.tsx";
-import _modDef10941 from "../../../../_runtime/metro/10941__.js";
-import _modDef10942 from "../../../../_runtime/metro/10942__.js";
-import _modDef10943 from "../../../../_runtime/metro/10943__.js";
-import _modDef10944 from "../../../../_runtime/metro/10944__.js";
-import _modDef10945 from "../../../../_runtime/metro/10945__.js";
-import _modDef10946 from "../../../../_runtime/metro/10946__.js";
-import _modDef10947 from "../../../../_runtime/metro/10947__.js";
-import _modDef10948 from "../../../../_runtime/metro/10948__.js";
-import _modDef10949 from "../../../../_runtime/metro/10949__.js";
-import _modDef10950 from "../../../../_runtime/metro/10950__.js";
 import _modDef10951 from "../../../../_runtime/metro/10951__.js";
 import _modDef10952 from "../../../../_runtime/metro/10952__.js";
 import _modDef10953 from "../../../../_runtime/metro/10953__.js";
 import _modDef10954 from "../../../../_runtime/metro/10954__.js";
+import _modDef10955 from "../../../../_runtime/metro/10955__.js";
+import _modDef10956 from "../../../../_runtime/metro/10956__.js";
+import _modDef10957 from "../../../../_runtime/metro/10957__.js";
+import _modDef10958 from "../../../../_runtime/metro/10958__.js";
+import _modDef10959 from "../../../../_runtime/metro/10959__.js";
+import _modDef10960 from "../../../../_runtime/metro/10960__.js";
+import _modDef10961 from "../../../../_runtime/metro/10961__.js";
+import _modDef10962 from "../../../../_runtime/metro/10962__.js";
+import _modDef10963 from "../../../../_runtime/metro/10963__.js";
+import _modDef10964 from "../../../../_runtime/metro/10964__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -37,7 +37,7 @@ class AttachmentIcon {
       }
       let tmp2 = obj4[obj.classifyFileName(obj, str)];
       if (tmp2 == null) {
-        tmp2 = _modDef10952;
+        tmp2 = _modDef10962;
       }
       return tmp2;
     }, items);
@@ -102,7 +102,7 @@ function DefaultAttachmentPreview(fileName) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = {
   fileInfoAttachmentPreviewFile: {
     flexDirection: "row",
@@ -128,20 +128,20 @@ let obj = {
 };
 const metroImportDefault = createStyles.createStyles(obj);
 let obj4 = {
-  archive: _modDef10941,
-  acrobat: _modDef10942,
-  ae: _modDef10943,
-  ai: _modDef10944,
-  audio: _modDef10945,
-  code: _modDef10946,
-  document: _modDef10947,
-  image: _modDef10948,
-  photoshop: _modDef10949,
-  sketch: _modDef10950,
-  spreadsheet: _modDef10951,
-  unknown: _modDef10952,
-  video: _modDef10953,
-  webcode: _modDef10954,
+  archive: _modDef10951,
+  acrobat: _modDef10952,
+  ae: _modDef10953,
+  ai: _modDef10954,
+  audio: _modDef10955,
+  code: _modDef10956,
+  document: _modDef10957,
+  image: _modDef10958,
+  photoshop: _modDef10959,
+  sketch: _modDef10960,
+  spreadsheet: _modDef10961,
+  unknown: _modDef10962,
+  video: _modDef10963,
+  webcode: _modDef10964,
 };
 let closure_12 = noop.memo(function ImageThumbnail(borderRadius) {
   ({ uri, width, height, style, fileName } = borderRadius);
@@ -263,7 +263,7 @@ export default function AttachmentPreview(height) {
       const obj8 = { style: null, children: null };
       videoIcon = videoIcon.videoIcon;
       obj8.style = videoIcon;
-      CirclePlayIcon = CirclePlayIcon(9379).CirclePlayIcon;
+      CirclePlayIcon = CirclePlayIcon(9387).CirclePlayIcon;
       tmp6 = hasOwnProperty(CirclePlayIcon, { size: "md", color: "white", secondaryColor: "black" });
       obj8.children = tmp6;
       items[1] = hasOwnProperty(View, obj8);

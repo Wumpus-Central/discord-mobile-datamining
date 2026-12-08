@@ -1,15 +1,15 @@
 // discord_app/modules/game_server/hooks/useGameServerPerk.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef3430 from "../GameServer.messages.js";
-import _modDef13495 from "../../../../discord_assets/assets/premium/game_servers/game_server_tile.png.js";
+import _modDef3432 from "../GameServer.messages.js";
+import _modDef13505 from "../../../../discord_assets/assets/premium/game_servers/game_server_tile.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GameServerStore from "../GameServerStore.tsx";
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_5 = fn(8458).GAME_SERVER_POWERUP_SKU_ID;
-const GuildPowerupType = fn(8457).GuildPowerupType;
+let closure_5 = fn(8465).GAME_SERVER_POWERUP_SKU_ID;
+const GuildPowerupType = fn(8464).GuildPowerupType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_server/hooks/useGameServerPerk.tsx");
 
@@ -41,15 +41,15 @@ export default function useGameServerPerk(guildId) {
           staticImageUrl: null,
         };
         const intl = util.intl;
-        obj.title = intl.string(_modDef3430["B3OfL/"]);
+        obj.title = intl.string(_modDef3432["B3OfL/"]);
         const intl2 = util.intl;
         const obj2 = { gameName, gameName2 };
-        obj.description = intl2.format(_modDef3430["+UqyGU"], obj2);
+        obj.description = intl2.format(_modDef3432["+UqyGU"], obj2);
         obj.cost = tmp2;
         obj.dependencies = [];
         obj.type = GuildPowerupType.PERK;
-        obj.animatedImageUrl = _modDef13495;
-        obj.staticImageUrl = _modDef13495;
+        obj.animatedImageUrl = _modDef13505;
+        obj.staticImageUrl = _modDef13505;
         tmp = obj;
       }
     }

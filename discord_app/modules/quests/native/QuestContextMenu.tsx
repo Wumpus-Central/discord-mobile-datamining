@@ -7,7 +7,7 @@ import parseURLDefault from "../../../utils/native/parseURL.tsx";
 import QuestTypes from "../QuestTypes.tsx";
 import AdCreativeType from "../../../../discord_common/js/shared/shared-constants/AdCreativeType.tsx";
 import CheckmarkLargeIcon2 from "../../../design/components/Icon/native/redesign/generated/CheckmarkLargeIcon.tsx";
-import _modDef7850 from "../../../../_runtime/metro/07850__.js";
+import _modDef7854 from "../../../../_runtime/metro/07854__.js";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
 import QuestUtils from "QuestUtils.native.tsx";
 import QuestActionCreators from "../QuestActionCreators.tsx";
@@ -17,7 +17,7 @@ import captureAdUserActionTypes from "../../ads/analytics/captureAdUserActionTyp
 import QuestCopyUtils from "../utils/QuestCopyUtils.tsx";
 import QuestPlatformUtils from "../utils/QuestPlatformUtils.tsx";
 import LinkExternalSmallIcon from "../../../design/components/Icon/native/redesign/generated/LinkExternalSmallIcon.tsx";
-import _modDef17103 from "../../../../_runtime/metro/17103__.js";
+import _modDef17117 from "../../../../_runtime/metro/17117__.js";
 import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModal/QuestDisclosureModalActionCreators.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -27,7 +27,7 @@ require = fn;
 function renderDefaultButton(ref) {
   const obj = { ref: ref.ref };
   const merged = Object.assign(_objectWithoutProperties(ref, closure_3));
-  obj.icon = _modDef7850;
+  obj.icon = _modDef7854;
   obj.variant = "secondary";
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.CAgr1w);
@@ -88,7 +88,7 @@ export default noop.memo(function QuestContextMenu(children) {
   );
   let obj3 = quest(sourceQuestContent[10]);
   const getQuestImpressionId = quest(sourceQuestContent[12]).useGetQuestImpressionId();
-  const obj4 = quest(sourceQuestContent[12]);
+  let obj4 = quest(sourceQuestContent[12]);
   const externalCtaLabel = quest(sourceQuestContent[13]).getExternalCtaLabel(quest);
   if (flag) {
     flag = tmp(tmp2[14]).isShareableQuest(quest.config);
@@ -167,7 +167,7 @@ export default noop.memo(function QuestContextMenu(children) {
     const intl = util.intl;
     obj2.label = intl.string(util.t.GcsZKJ);
     obj2.action = callback2;
-    obj2.iconSource = _modDef17103;
+    obj2.iconSource = _modDef17117;
     items[1] = obj2;
     if (flag) {
       const obj3 = { label: null, IconComponent: null, action: null };
@@ -186,9 +186,15 @@ export default noop.memo(function QuestContextMenu(children) {
   const items7 = [quest, callback3, callback4];
   memo1 = handleProgress.useMemo(() => {
     if (obj.isConsoleQuest(quest)) {
-      const obj2 = { label: "Start Console Heartbeat", action: callback3 };
+      const obj2 = { label: null, action: null };
+      const intl = util.intl;
+      obj2.label = intl.string(util.t["1VnJY9"]);
+      obj2.action = callback3;
       items = [obj2];
-      const obj3 = { label: "Stop Console Heartbeat", action: callback4 };
+      const obj3 = { label: null, action: null };
+      const intl2 = util.intl;
+      obj3.label = intl2.string(util.t.NFFOs1);
+      obj3.action = callback4;
       items[1] = obj3;
       let items1 = items;
     } else {
@@ -206,27 +212,43 @@ export default noop.memo(function QuestContextMenu(children) {
     quest.id,
   ];
   memo2 = handleProgress.useMemo(() => {
-    items = [
-      {
-        label: "Set Random Quest Progress",
-        action() {
-          return handleProgress(0.9 * Math.random() + 0.03);
-        },
-      },
-      { label: "Complete Quest", action: handleComplete },
-      { label: "Reset Quest", action: handleResetStatusClick },
-      { label: "Reset Dismissibility", action: handleResetDismissibilityClick },
-      { label: "Reset Quest Seen", action: handleResetHasBeenSeenClick },
-    ];
-    items[HermesBuiltin.arraySpread(memo1, 5)] = {
-      label: "Copy Quest ID",
-      action() {
-        return quest(sourceQuestContent[28]).copy(id.id);
-      },
+    const obj = { label: null, action: null };
+    const intl = util.intl;
+    obj.label = intl.string(util.t.LT8Yck);
+    obj.action = function action() {
+      return handleProgress(0.9 * Math.random() + 0.03);
     };
+    items = [obj, , , , ,];
+    const obj2 = { label: null, action: null };
+    const intl2 = util.intl;
+    obj2.label = intl2.string(util.t.jQEfRT);
+    obj2.action = handleComplete;
+    items[1] = obj2;
+    const obj3 = { label: null, action: null };
+    const intl3 = util.intl;
+    obj3.label = intl3.string(util.t.taqkwK);
+    obj3.action = handleResetStatusClick;
+    items[2] = obj3;
+    const obj4 = { label: null, action: null };
+    const intl4 = util.intl;
+    obj4.label = intl4.string(util.t.JF6W66);
+    obj4.action = handleResetDismissibilityClick;
+    items[3] = obj4;
+    const obj5 = { label: null, action: null };
+    const intl5 = util.intl;
+    obj5.label = intl5.string(util.t["2noI/e"]);
+    obj5.action = handleResetHasBeenSeenClick;
+    items[4] = obj5;
+    const obj6 = { label: null, action: null };
+    const intl6 = util.intl;
+    obj6.label = intl6.string(util.t.oisrFi);
+    obj6.action = function action() {
+      return quest(sourceQuestContent[28]).copy(id.id);
+    };
+    items[HermesBuiltin.arraySpread(memo1, 5)] = obj6;
     return items;
   }, items8);
-  const obj5 = quest(sourceQuestContent[13]);
+  let obj5 = quest(sourceQuestContent[13]);
   shouldShowQuestPreviewOverrides = quest(sourceQuestContent[9]).useShouldShowQuestPreviewOverrides(quest);
   const items9 = [handleOverridePreviewClick, quest.id];
   let id;
@@ -235,12 +257,11 @@ export default noop.memo(function QuestContextMenu(children) {
   }
   items9[2] = id;
   memo3 = handleProgress.useMemo(() => {
-    const obj = {
-      label: "Show in Quest Bar",
-      action() {
-        return handleOverridePreviewClick(quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE);
-      },
-      IconComponent: null,
+    const obj = { label: null, action: null, IconComponent: null };
+    const intl = util.intl;
+    obj.label = intl.string(util.t.UW1Eqt);
+    obj.action = function action() {
+      return handleOverridePreviewClick(quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE);
     };
     let id;
     if (stateFromStores != null) {

@@ -16,33 +16,33 @@ function createNativePlaceholderConfig(listFooter) {
   const size = {
     borderRadius: "t",
     borderTopLeftRadius: "disabled",
-    borderTopRightRadius: "flex",
-    borderBottomLeftRadius: "toLowerCase",
+    borderTopRightRadius: "flags",
+    borderBottomLeftRadius: "JSON",
     borderBottomRightRadius: "Date",
     divider: "AnalyticEvents",
     dividerColor: "AnalyticEvents",
-    dividerPaddingLeft: "toString",
+    dividerPaddingLeft: "LengthDelimited",
     dividerPaddingRight: "Date",
     placeholderShape: "AnalyticEvents",
     placeholderShapeColor: "AnalyticEvents",
-    placeholderShapeCount: "top",
+    placeholderShapeCount: "d",
     placeholderShapeGap: "Date",
     placeholderShapePaddingHorizontal: "AnalyticEvents",
     placeholderShapePaddingVertical: "AnalyticEvents",
-    placeholderFeedBackgroundColor: "track",
+    placeholderFeedBackgroundColor: "Map",
     placeholderFeedColor: "Date",
     placeholderFeedLabelPadding: "AnalyticEvents",
     placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents",
-    placeholderFeedLabelSize: "transform",
+    placeholderFeedLabelSize: "Math",
     placeholderFeedLabelSecondarySize: "Date",
     placeholderFeedPadding: "AnalyticEvents",
     placeholderFeedShape: "AnalyticEvents",
     placeholderFeedShapeSize: "color",
     placeholderType: NONE,
-    width: true,
-    height: true,
-    verticalAlignment: true,
-    horizontalAlignment: true,
+    width: null,
+    height: null,
+    verticalAlignment: null,
+    horizontalAlignment: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004394653284112,
   };
   if (null == listFooter) {
     return size;
@@ -161,7 +161,7 @@ function createNativePlaceholderConfig(listFooter) {
   }
 }
 const processColor = fn(17).processColor;
-const obj = { sectionItem: { type: fn(7376).FastestListPropsPlaceholderType.NONE } };
+const obj = { sectionItem: { type: fn(7379).FastestListPropsPlaceholderType.NONE } };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/fastest_list/props/useFastestListPropsPlaceholder.android.tsx");
 

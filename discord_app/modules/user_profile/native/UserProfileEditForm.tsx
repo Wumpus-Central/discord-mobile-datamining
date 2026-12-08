@@ -20,7 +20,7 @@ import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton.tsx"
 import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles.tsx";
 import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField.tsx";
 import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton.tsx";
-import _modDef16542 from "../../../../_runtime/metro/16542__.js";
+import _modDef16555 from "../../../../_runtime/metro/16555__.js";
 import UserProfileDisplayNameStylesEditButtonDefault from "UserProfileDisplayNameStylesEditButton.tsx";
 import UserProfileHexagonCampaignDisplayNameStyleEditButtonDefault from "UserProfileHexagonCampaignDisplayNameStyleEditButton.tsx";
 import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton.tsx";
@@ -39,22 +39,22 @@ import 01658__ from "../../../../_runtime/metro/01658__.js";
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
 
-const useSafeAreaInsetsKeyboardAwareDefault = tmp(7296);
-const useDisplayProfileDefault = tmp(8733);
-const useMeasuredLayoutDefault = tmp(8801);
-const useProfileThemeDefault = tmp(8807);
-const useBadgesDefault = tmp(8814);
-const useFetchCollectiblesCategoriesAndPurchasesDefault = tmp(10422);
-const useSafeAreaAvoidingInputsDefault = tmp(11426);
-const UserProfileCustomStatusBubbleDefault = tmp(14706);
-const useUserProfileBannerHeightDefault = tmp(15628);
-const UserProfileFixedBackgroundDefault = tmp(15631);
-const EditUserProfileAvatarDefault = tmp(16450);
-const useUserProfileEditFormDefault = tmp(16460);
-const useStickyEditFormHeadersDefault = tmp(16467);
-const useScrollToUserProfileEditFormSectionDefault = tmp(16480);
-const useTryItOutUpsellScrollTrackingDefault = tmp(16543);
-const UserProfilePremiumTryItOutUpsellDefault = tmp(16588);
+const useSafeAreaInsetsKeyboardAwareDefault = tmp(7299);
+const useDisplayProfileDefault = tmp(8741);
+const useMeasuredLayoutDefault = tmp(8809);
+const useProfileThemeDefault = tmp(8815);
+const useBadgesDefault = tmp(8822);
+const useFetchCollectiblesCategoriesAndPurchasesDefault = tmp(10432);
+const useSafeAreaAvoidingInputsDefault = tmp(11436);
+const UserProfileCustomStatusBubbleDefault = tmp(14715);
+const useUserProfileBannerHeightDefault = tmp(15641);
+const UserProfileFixedBackgroundDefault = tmp(15644);
+const EditUserProfileAvatarDefault = tmp(16463);
+const useUserProfileEditFormDefault = tmp(16473);
+const useStickyEditFormHeadersDefault = tmp(16480);
+const useScrollToUserProfileEditFormSectionDefault = tmp(16493);
+const useTryItOutUpsellScrollTrackingDefault = tmp(16556);
+const UserProfilePremiumTryItOutUpsellDefault = tmp(16601);
 require = fn;
 function EditUserProfileBanner(arg0) {
   ({ user, displayProfile, pendingBanner, tryItOutBanner, isTryItOut, pendingAvatarSrc, pendingAccentColor, pendingThemeColors, disabled } = arg0);
@@ -523,7 +523,7 @@ function UserProfileEditFormContent(currentUser) {
         obj7.value = tmp16;
         obj7.onFocus = onFocus;
         obj7.onChange = function onChange(globalName) {
-          return _undefined(8644).setPendingChanges({ globalName });
+          return _undefined(8652).setPendingChanges({ globalName });
         };
         obj7.placeholder = _undefined.toString();
         obj7.maxLength = maxLength;
@@ -552,7 +552,7 @@ function UserProfileEditFormContent(currentUser) {
           obj9.value = tmp29;
           obj9.onFocus = onFocus;
           obj9.onChange = function onChange(pronouns) {
-            return _undefined(8644).setPendingChanges({ pronouns });
+            return _undefined(8652).setPendingChanges({ pronouns });
           };
           obj9.maxLength = maxLength2;
           obj9.disabled = isSubmitting;
@@ -575,7 +575,7 @@ function UserProfileEditFormContent(currentUser) {
           obj11.value = tmp40;
           obj11.onFocus = onFocus;
           obj11.onChange = function onChange(bio) {
-            return _undefined(8644).setPendingChanges({ bio });
+            return _undefined(8652).setPendingChanges({ bio });
           };
           obj11.autoFocus = c1 === constants.BIO;
           obj11.maxLength = maxLength;
@@ -586,7 +586,7 @@ function UserProfileEditFormContent(currentUser) {
           if (tmp24) {
             let fn = UserProfileActionCreators.setTryItOutThemeColors;
           } else {
-            fn = (themeColors) => _undefined(8644).setPendingChanges({ themeColors });
+            fn = (themeColors) => _undefined(8652).setPendingChanges({ themeColors });
           }
           obj12.onProfileThemeColorsChanged = fn;
           obj12.pendingAvatarSrc = pendingAvatarSrc;
@@ -621,7 +621,7 @@ function UserProfileEditFormContent(currentUser) {
               currentUser: _undefined,
               onLayout: closure_50.onTryItOutSectionLayout,
               onPreviewPremium() {
-                    return _undefined(16492).openPremiumTryItOutModal();
+                    return _undefined(16505).openPremiumTryItOutModal();
                   }
             };
             tmp12Result5 = colors(UserProfilePremiumTryItOutSectionDefault, obj20);
@@ -674,7 +674,7 @@ function UserProfileEditFormContent(currentUser) {
     items10[2] = tmp29;
     obj18.children = items10;
     obj17.children = tmp59(tmp60, obj18);
-    return tmp58(tmp4(5247).ThemeContextProvider, obj17);
+    return tmp58(tmp4(5250).ThemeContextProvider, obj17);
   } else if (enabled) {
     tmp = UserProfilePremiumTryItOutUpsellDefault;
     obj = {
@@ -686,27 +686,27 @@ function UserProfileEditFormContent(currentUser) {
     let tmp58Result2 = tmp58(tmp, obj);
   } else {
     let obj28 = { isTryItOut: flag, isVisible: derivedValue };
-    tmp58Result2 = tmp58(tmp4(16590).UserProfilePremiumUpsellCard, obj28);
+    tmp58Result2 = tmp58(tmp4(16603).UserProfilePremiumUpsellCard, obj28);
   }
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView } = get_ActivityIndicator);
-let UserProfileSections = fn(8714).UserProfileSections;
-const FLOATING_UPSELL_HEIGHT = fn(7661).FLOATING_UPSELL_HEIGHT;
+let UserProfileSections = fn(8722).UserProfileSections;
+const FLOATING_UPSELL_HEIGHT = fn(7665).FLOATING_UPSELL_HEIGHT;
 const Constants = fn(1071);
 ({ DISPLAY_NAME_MAX_LENGTH: closure_9, PRONOUNS_MAX_LENGTH: closure_10 } = Constants);
-const HexagonCampaignConstants = fn(5211);
+const HexagonCampaignConstants = fn(5214);
 ({ HexagonCampaignPerk: closure_11, HexagonCampaignPerkAvailability: closure_12 } = HexagonCampaignConstants);
 let closure_13 = fn(1081).ProfileCustomizationScrollPositions;
-let closure_14 = fn(16541).UserProfileEditAutoFocusElement;
+let closure_14 = fn(16554).UserProfileEditAutoFocusElement;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
 let closure_18 = [1];
 let closure_19 = module_1658.createAnimatedComponent(ScrollView);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj = { stickyHeader: { zIndex: 2 }, tabsAnchor: { marginTop: nativeDefault.space.PX_12 } };
 let closure_20 = createStyles.createStyles(obj);
-let obj4 = { assetOrigin: fn(7303).AssetOriginTypes.NEW_ASSET, imageUri: _modDef16542, staticImageUri: _modDef16542, description: "", originalAsset: "backgroundColor" };
+let obj4 = { assetOrigin: fn(7306).AssetOriginTypes.NEW_ASSET, imageUri: _modDef16555, staticImageUri: _modDef16555, description: "", originalAsset: "backgroundColor" };
 let closure_25 = { code: "(function UserProfileEditFormTsx1(){let[isBoardTabOnScreen,isTryItOutMobileRefreshEnabled,isScrolledAboveTryItOutSection]=this.__closure;if(isBoardTabOnScreen.get()){return false;}if(isTryItOutMobileRefreshEnabled){return isScrolledAboveTryItOutSection.get();}return true;})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEditForm.tsx");

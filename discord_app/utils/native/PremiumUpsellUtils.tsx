@@ -4,17 +4,17 @@ import AnalyticsUtilsDefault from "../AnalyticsUtils.tsx";
 import PremiumTypeUtils from "../PremiumTypeUtils.tsx";
 import asyncRequireImpl from "../../../_runtime/02124_asyncRequireImpl.js";
 import PremiumUtils from "../PremiumUtils.tsx";
-import _modDef3010 from "../../modules/premium/file_upload/Heron.messages.js";
+import _modDef3012 from "../../modules/premium/file_upload/Heron.messages.js";
 import ActionSheetActionCreatorsDefault from "../../modules/action_sheet/native/ActionSheetActionCreators.tsx";
 import ChatInputUtils from "ChatInputUtils.tsx";
 import FileSizeUtils from "../FileSizeUtils.tsx";
 import UploadLimits from "../../modules/media_uploads/UploadLimits.tsx";
 import PremiumFeatureUtils from "../PremiumFeatureUtils.tsx";
-import _modDef9923 from "../../../_runtime/metro/09923__.js";
+import _modDef9929 from "../../../_runtime/metro/09929__.js";
 import PremiumUpsellAlertImages from "../../modules/premium/roadblocks/native/views/PremiumUpsellAlertImages.tsx";
-import _modDef9952 from "../../../_runtime/metro/09952__.js";
-import _modDef9953 from "../../../_runtime/metro/09953__.js";
-import _modDef9954 from "../../../_runtime/metro/09954__.js";
+import _modDef9958 from "../../../_runtime/metro/09958__.js";
+import _modDef9959 from "../../../_runtime/metro/09959__.js";
+import _modDef9960 from "../../../_runtime/metro/09960__.js";
 import PremiumFeaturesCards from "../../modules/user_settings/premium/native/PremiumFeaturesCards.tsx";
 import openPremiumModalDefault from "../../modules/premium/native/openPremiumModal.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
@@ -33,7 +33,7 @@ function getUploadUpsellDescription(stateFromStores) {
   if (obj6.isPremiumExactly(stateFromStores, React6.TIER_0)) {
     if (tmpResult.getIsEclairEnabled("PremiumUpsellUploadDescription")) {
       const intl2 = util.intl;
-      let formatResult = intl2.format(_modDef3010.zrDnxE, obj3);
+      let formatResult = intl2.format(_modDef3012.zrDnxE, obj3);
     }
     return formatResult;
   }
@@ -231,7 +231,7 @@ export default {
       if (!analyticsLocation(analyticsLocations[18])(initialUpsellKey)) {
         let obj = {
           importer() {
-            return asyncRequireImpl(10026, dependencyMap.paths).then((result) => {
+            return asyncRequireImpl(10032, dependencyMap.paths).then((result) => {
               closure_0 = result.default;
               return (arg0) => {
                 const obj = {};
@@ -262,7 +262,7 @@ export { getUploadUpsellDescription };
 export function getUpsellItems(stateFromStores) {
   const obj = {
     key: constants3.GLOBAL_EMOJI,
-    image: _modDef9923,
+    image: _modDef9929,
     activeTitle: null,
     passiveTitle: null,
     description: null,
@@ -290,7 +290,7 @@ export function getUpsellItems(stateFromStores) {
   items[1] = obj2;
   const obj3 = {
     key: constants3.ANIMATED_AVATAR,
-    image: _modDef9952,
+    image: _modDef9958,
     activeTitle: null,
     passiveTitle: null,
     description: null,
@@ -315,7 +315,7 @@ export function getUpsellItems(stateFromStores) {
   obj4.passiveTitle = intl11.string(util.t.tB51W4);
   obj4.description = getUploadUpsellDescription(stateFromStores);
   items[3] = obj4;
-  const obj5 = { key: constants3.BADGE, image: _modDef9953, activeTitle: null, passiveTitle: null, description: null };
+  const obj5 = { key: constants3.BADGE, image: _modDef9959, activeTitle: null, passiveTitle: null, description: null };
   const intl12 = util.intl;
   obj5.activeTitle = intl12.string(util.t["602BK4"]);
   const intl13 = util.intl;
@@ -325,7 +325,7 @@ export function getUpsellItems(stateFromStores) {
   items[4] = obj5;
   const obj6 = {
     key: constants3.APP_ICONS,
-    image: _modDef9954,
+    image: _modDef9960,
     activeTitle: null,
     passiveTitle: null,
     description: null,

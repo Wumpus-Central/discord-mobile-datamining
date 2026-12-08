@@ -9,7 +9,11 @@ import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 require = fn;
 let closure_9 = async function _requestManualReview() {
   const HTTP = HTTPUtils.HTTP;
-  await HTTP.post({ url: constants.AGE_VERIFICATION_MANUAL_REVIEW, rejectWithError: true });
+  await HTTP.post({
+    url: constants.AGE_VERIFICATION_MANUAL_REVIEW,
+    rejectWithError: true,
+    failImmediatelyWhenRateLimited: true,
+  });
   return value.body;
 };
 let closure_10 = async function _requestManualReviewSuspendedUser() {
@@ -19,6 +23,7 @@ let closure_10 = async function _requestManualReviewSuspendedUser() {
     url: constants.AGE_VERIFICATION_SUSPENDED_MANUAL_REVIEW,
     body: { token: suspendedUserToken },
     rejectWithError: true,
+    failImmediatelyWhenRateLimited: true,
   };
   await HTTP.post(request);
   return value.body;
@@ -162,7 +167,7 @@ let closure_14 = async function _handleManualReviewCta() {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-const SafetyToastType = fn(7946).SafetyToastType;
+const SafetyToastType = fn(7950).SafetyToastType;
 const ManualReviewStatus = { IN_PROGRESS: "in_progress", SUBMITTED: "submitted", DECIDED_TEEN: "decided_teen" };
 const MINUTE = DurationsDefault.Millis.MINUTE;
 let c11 = false;

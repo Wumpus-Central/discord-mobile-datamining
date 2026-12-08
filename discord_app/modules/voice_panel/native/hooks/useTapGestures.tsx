@@ -3,7 +3,7 @@ import _mod1711 from "../../../../../_runtime/metro/01711__.js";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../../_runtime/06967_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/06970_LegacyBaseButton.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -30,7 +30,7 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useTap
 
 export default function useTapGestures(onSingleTap) {
   let current = onSingleTap;
-  isFocusedVideoZoomed = noop.useContext(isFocusedVideoZoomed(11584)).isFocusedVideoZoomed;
+  isFocusedVideoZoomed = noop.useContext(isFocusedVideoZoomed(11593)).isFocusedVideoZoomed;
   dependencyMap = noop.useRef(onSingleTap);
   noop = tmp;
   closure_4 = tmp2;

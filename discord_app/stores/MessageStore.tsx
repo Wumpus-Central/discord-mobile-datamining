@@ -249,7 +249,7 @@ function handleMessageSendFailedAutomod(arg0) {
   if (orCreate.has(failedMessageId)) {
     const updateResult = orCreate.update(failedMessageId, (embeds) => {
       embeds = embeds.embeds;
-      length = undefined;
+      let length;
       if (embeds != null) {
         length = embeds.filter(GuildAutomodMessageStoreUtils.isNotAutomodEmbed).length;
       }
@@ -953,7 +953,7 @@ const messageStore = new MessageStore(DispatcherDefault, {
   MESSAGE_DELETE_BULK: function handleMessageDeleteBulk(ids) {
     ids = ids.ids;
     let mutation;
-    const orCreate = mutation(6503).getOrCreate(ids.channelId);
+    const orCreate = mutation(6506).getOrCreate(ids.channelId);
     if (null == orCreate) {
       return false;
     } else {
@@ -1002,14 +1002,14 @@ const messageStore = new MessageStore(DispatcherDefault, {
           }
           tmpResult = tmp(12);
         }
-        tmp(6503).commit(tmp3);
+        tmp(6506).commit(tmp3);
         const item1 = ids.forEach((item) => {
           set.delete(item);
         });
-        const tmpResult2 = tmp(6503);
+        const tmpResult2 = tmp(6506);
       }
     }
-    let obj = mutation(6503);
+    let obj = mutation(6506);
   },
   MESSAGE_REVEAL: function handleMessageReveal(arg0) {
     ({ channelId, messageId } = arg0);

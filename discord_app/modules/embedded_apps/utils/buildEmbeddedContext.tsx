@@ -8,8 +8,8 @@ import InteractionStore from "../../interactions/InteractionStore.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 
 require = fn;
-const asLaunched = fn(5382).asLaunched;
-const MOBILE = fn(14244).ActivityPlatform.MOBILE;
+const asLaunched = fn(5385).asLaunched;
+const MOBILE = fn(14252).ActivityPlatform.MOBILE;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/embedded_apps/utils/buildEmbeddedContext.tsx");
 

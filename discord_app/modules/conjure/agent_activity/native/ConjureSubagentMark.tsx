@@ -11,7 +11,7 @@ function mark(key) {
   return obj;
 }
 let obj = {
-  snail: { Illocon: fn(19167).SnailIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 },
+  snail: { Illocon: fn(19180).SnailIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 },
   goat: null,
   frog: null,
   bunny: null,
@@ -23,26 +23,26 @@ let obj = {
   bee: null,
   bot: null,
 };
-let obj2 = { Illocon: fn(19167).SnailIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
-obj.goat = { Illocon: fn(19171).GoatIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_ORANGE_40 };
-const obj3 = { Illocon: fn(19171).GoatIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_ORANGE_40 };
-obj.frog = { Illocon: fn(19175).FrogIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_GREEN_40 };
-const obj4 = { Illocon: fn(19175).FrogIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_GREEN_40 };
-obj.bunny = { Illocon: fn(19179).BunnyIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PINK_40 };
-const obj5 = { Illocon: fn(19179).BunnyIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PINK_40 };
-obj.cat = { Illocon: fn(19183).CatIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PINK_40 };
-const obj6 = { Illocon: fn(19183).CatIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PINK_40 };
-obj.caterpillar = { Illocon: fn(19187).CaterpillarIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_GREEN_40 };
-const obj7 = { Illocon: fn(19187).CaterpillarIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_GREEN_40 };
-obj.butterfly = { Illocon: fn(19191).ButterflyIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PURPLE_40 };
-const obj8 = { Illocon: fn(19191).ButterflyIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PURPLE_40 };
-obj.dog = { Illocon: fn(19195).DogIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
-const obj9 = { Illocon: fn(19195).DogIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
-obj.spider = { Illocon: fn(19199).SpiderIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_ORANGE_40 };
-const obj10 = { Illocon: fn(19199).SpiderIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_ORANGE_40 };
-obj.bee = { Illocon: fn(19203).BeeIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
-const obj11 = { Illocon: fn(19203).BeeIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
-obj.bot = { Illocon: fn(19207).BotIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PURPLE_40 };
+let obj2 = { Illocon: fn(19180).SnailIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
+obj.goat = { Illocon: fn(19184).GoatIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_ORANGE_40 };
+const obj3 = { Illocon: fn(19184).GoatIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_ORANGE_40 };
+obj.frog = { Illocon: fn(19188).FrogIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_GREEN_40 };
+const obj4 = { Illocon: fn(19188).FrogIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_GREEN_40 };
+obj.bunny = { Illocon: fn(19192).BunnyIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PINK_40 };
+const obj5 = { Illocon: fn(19192).BunnyIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PINK_40 };
+obj.cat = { Illocon: fn(19196).CatIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PINK_40 };
+const obj6 = { Illocon: fn(19196).CatIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PINK_40 };
+obj.caterpillar = { Illocon: fn(19200).CaterpillarIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_GREEN_40 };
+const obj7 = { Illocon: fn(19200).CaterpillarIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_GREEN_40 };
+obj.butterfly = { Illocon: fn(19204).ButterflyIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PURPLE_40 };
+const obj8 = { Illocon: fn(19204).ButterflyIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PURPLE_40 };
+obj.dog = { Illocon: fn(19208).DogIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
+const obj9 = { Illocon: fn(19208).DogIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
+obj.spider = { Illocon: fn(19212).SpiderIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_ORANGE_40 };
+const obj10 = { Illocon: fn(19212).SpiderIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_ORANGE_40 };
+obj.bee = { Illocon: fn(19216).BeeIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
+const obj11 = { Illocon: fn(19216).BeeIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_YELLOW_40 };
+obj.bot = { Illocon: fn(19220).BotIllocon, tint: nativeDefault.unsafe_rawColors.ILLO_PURPLE_40 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/agent_activity/native/ConjureSubagentMark.tsx");
 

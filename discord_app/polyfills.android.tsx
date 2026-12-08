@@ -1,5 +1,5 @@
 // discord_app/polyfills.android.tsx
-import 16038__ from "../_runtime/metro/16038__.js";
+import 16051__ from "../_runtime/metro/16051__.js";
 import polyfillsNative from "polyfillsNative.tsx";
 import size from "../_runtime/metro/00002__.js";
 

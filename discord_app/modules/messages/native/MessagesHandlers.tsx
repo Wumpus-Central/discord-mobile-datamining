@@ -137,17 +137,17 @@ import SelfPresenceStore from "../../../stores/SelfPresenceStore.tsx";
 import UploadStore from "../../../stores/UploadStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
-const InviteCodeUtils = trackInviteEmbedActioned(5807);
-const CodedLink = trackInviteEmbedActioned(5809);
-const InviteTypeUtils = trackInviteEmbedActioned(5817);
-const InstantInviteActionCreators = trackInviteEmbedActioned(7924);
-const SocialLayerStorefrontNativeActionCreators = trackInviteEmbedActioned(10479);
-const build_overrides_BuildOverrideUtils = trackInviteEmbedActioned(12222);
+const InviteCodeUtils = trackInviteEmbedActioned(5810);
+const CodedLink = trackInviteEmbedActioned(5812);
+const InviteTypeUtils = trackInviteEmbedActioned(5820);
+const InstantInviteActionCreators = trackInviteEmbedActioned(7928);
+const SocialLayerStorefrontNativeActionCreators = trackInviteEmbedActioned(10489);
+const build_overrides_BuildOverrideUtils = trackInviteEmbedActioned(12232);
 require = fn;
 let closure_4 = ["messageId"];
 let closure_5 = ["messageId"];
-let closure_15 = fn(5818).isGuildScheduledEventActive;
-const SeparatorAction = fn(8347).SeparatorAction;
+let closure_15 = fn(5821).isGuildScheduledEventActive;
+const SeparatorAction = fn(8354).SeparatorAction;
 const Constants = fn(1071);
 ({
   ActivityActionTypes: closure_38,
@@ -170,13 +170,13 @@ const Constants = fn(1071);
   UserSettingsSections: closure_55,
   WebBrowserType: closure_56,
 } = Constants);
-const GameOrganizationInviteConstants = fn(11488);
+const GameOrganizationInviteConstants = fn(11498);
 ({ GAME_ORGANIZATION_JOIN_ACTION_SHEET_KEY: closure_57, GameOrganizationInviteStates: closure_58 } =
   GameOrganizationInviteConstants);
-const InviteTypes = fn(5819).InviteTypes;
+const InviteTypes = fn(5822).InviteTypes;
 const PremiumConstants = fn(1391);
 ({ PremiumTypes: closure_60, PremiumUpsellTypes: closure_61 } = PremiumConstants);
-let closure_62 = fn(7981).SafetySystemNotificationCtaType;
+let closure_62 = fn(7985).SafetySystemNotificationCtaType;
 let closure_63 = fn(1112).OpenThreadAnalyticsLocations;
 let items = [AnalyticsLocationDefault.PREMIUM_GIFT_INTENT_CARD];
 const size = fn(2);
@@ -248,10 +248,10 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         obj = MessageDataSnowflakeUtils;
         const data = obj.getNativeSyntheticEventData(nativeEvent).data;
-        asyncRequireImpl(12028, dependencyMap.paths).then((handleMessagesLongPressChannel) => {
+        asyncRequireImpl(12037, dependencyMap.paths).then((handleMessagesLongPressChannel) => {
           const result = handleMessagesLongPressChannel.handleMessagesLongPressChannel({ data });
         });
-        const promise = asyncRequireImpl(12028, dependencyMap.paths);
+        const promise = asyncRequireImpl(12037, dependencyMap.paths);
       }
     };
     obj.handleTapAttachmentLink = function handleTapAttachmentLink(arg0) {
@@ -379,10 +379,10 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         obj = MessageDataSnowflakeUtils;
         const gameId = obj.getNativeSyntheticEventData(nativeEvent);
-        asyncRequireImpl(12123, dependencyMap.paths).then((handleMessagesTapGameMention) => {
+        asyncRequireImpl(12133, dependencyMap.paths).then((handleMessagesTapGameMention) => {
           const result = handleMessagesTapGameMention.handleMessagesTapGameMention({ gameId: gameId.gameId });
         });
-        const promise = asyncRequireImpl(12123, dependencyMap.paths);
+        const promise = asyncRequireImpl(12133, dependencyMap.paths);
       }
     };
     obj.handleTapGuildEventLink = function handleTapGuildEventLink(node) {
@@ -595,7 +595,7 @@ class MessagesHandlers {
         if (null != messageId) {
           if (tmpResult.isPublicSystemMessage(message)) {
             ActionSheetActionCreatorsDefault.openLazy(
-              asyncRequireImpl(12124, dependencyMap.paths),
+              asyncRequireImpl(12134, dependencyMap.paths),
               "PublicGuildAnnouncementProfile",
             );
           } else {
@@ -610,11 +610,11 @@ class MessagesHandlers {
                 const tmp10Result = ActionSheetActionCreatorsDefault;
                 const obj2 = { guildId: guild_id };
                 tmp10Result.openLazy(
-                  asyncRequireImpl(9307, dependencyMap.paths),
+                  asyncRequireImpl(9315, dependencyMap.paths),
                   "GuildProfileActionSheet:" + guild_id,
                   obj2,
                 );
-                const tmp20 = asyncRequireImpl(9307, dependencyMap.paths);
+                const tmp20 = asyncRequireImpl(9315, dependencyMap.paths);
               }
             }
             tmp7 = user1;
@@ -637,11 +637,11 @@ class MessagesHandlers {
                           const tmp10Result2 = ActionSheetActionCreatorsDefault;
                           const obj3 = { guildId: guild_id2 };
                           tmp10Result2.openLazy(
-                            asyncRequireImpl(9307, dependencyMap.paths),
+                            asyncRequireImpl(9315, dependencyMap.paths),
                             "GuildProfileActionSheet:" + guild_id2,
                             obj3,
                           );
-                          const tmp17 = asyncRequireImpl(9307, dependencyMap.paths);
+                          const tmp17 = asyncRequireImpl(9315, dependencyMap.paths);
                         }
                       }
                     }
@@ -713,7 +713,7 @@ class MessagesHandlers {
         if (null != findSummaryResult) {
           const obj3 = { summary: findSummaryResult };
           ActionSheetActionCreatorsDefault.openLazy(
-            asyncRequireImpl(12127, dependencyMap.paths),
+            asyncRequireImpl(12137, dependencyMap.paths),
             "SummaryActionSheet",
             obj3,
           );
@@ -1672,9 +1672,9 @@ class MessagesHandlers {
                   const combined = "GuildProfileActionSheet:" + invite.guild.id;
                   obj12.context = useGuildProfileCTA.GuildProfileCTAContext.INVITE;
                   obj12.inviteKey = tmp8.code;
-                  obj16.openLazy(asyncRequireImpl(9307, dependencyMap.paths), combined, obj12);
+                  obj16.openLazy(asyncRequireImpl(9315, dependencyMap.paths), combined, obj12);
                   str7 = "show profile";
-                  const tmp51 = asyncRequireImpl(9307, dependencyMap.paths);
+                  const tmp51 = asyncRequireImpl(9315, dependencyMap.paths);
                 } else if (isMemberResult) {
                   const result7 = obj2.handleTransitionToInviteChannel(invite);
                   str7 = "transition";
@@ -1883,8 +1883,8 @@ class MessagesHandlers {
                 }
               }
               obj3.emojiName = name;
-              tmp12Result2.pushLazy(asyncRequireImpl(11746, dependencyMap.paths), obj3);
-              const tmp15 = asyncRequireImpl(11746, dependencyMap.paths);
+              tmp12Result2.pushLazy(asyncRequireImpl(11755, dependencyMap.paths), obj3);
+              const tmp15 = asyncRequireImpl(11755, dependencyMap.paths);
             }
           }
         } else {
@@ -1981,7 +1981,7 @@ class MessagesHandlers {
           channelId: giftIntentCtaContext.channel.id,
           giftIntentType: giftIntentCtaContext.giftIntentType,
         };
-        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12298, dependencyMap.paths), obj4);
+        ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12308, dependencyMap.paths), obj4);
       }
       tmp2 = null != giftIntentCtaContext && null != giftIntentCtaContext.channel;
     };
@@ -2080,7 +2080,7 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         obj = ActionSheetActionCreatorsDefault;
         const obj2 = { applicationId: gameApplicationId, messageTimestamp: timestamp };
-        obj.openLazy(asyncRequireImpl(12302, dependencyMap.paths), "MessageGameIconActionSheet", obj2);
+        obj.openLazy(asyncRequireImpl(12312, dependencyMap.paths), "MessageGameIconActionSheet", obj2);
       }
     };
     obj.handleTapSuppressNotificationsIcon = function handleTapSuppressNotificationsIcon() {
@@ -2239,8 +2239,8 @@ class MessagesHandlers {
             const obj3 = { selectionActionComponent: value };
             const combined = "StringSelectComponentActionSheet:" + messageId;
             const merged = Object.assign(obj2);
-            obj9.openLazy(asyncRequireImpl(12305, dependencyMap.paths), combined, obj3);
-            const tmp19 = asyncRequireImpl(12305, dependencyMap.paths);
+            obj9.openLazy(asyncRequireImpl(12315, dependencyMap.paths), combined, obj3);
+            const tmp19 = asyncRequireImpl(12315, dependencyMap.paths);
           } else {
             if (Server.ComponentType.USER_SELECT !== type) {
               if (Server.ComponentType.ROLE_SELECT !== type) {
@@ -2251,8 +2251,8 @@ class MessagesHandlers {
                     const obj4 = { selectionActionComponent: value };
                     const combined1 = "ChannelSelectComponentActionSheet:" + messageId;
                     const merged1 = Object.assign(obj2);
-                    obj12.openLazy(asyncRequireImpl(12314, dependencyMap.paths), combined1, obj4);
-                    const tmp28 = asyncRequireImpl(12314, dependencyMap.paths);
+                    obj12.openLazy(asyncRequireImpl(12324, dependencyMap.paths), combined1, obj4);
+                    const tmp28 = asyncRequireImpl(12324, dependencyMap.paths);
                   }
                 }
               }
@@ -2262,8 +2262,8 @@ class MessagesHandlers {
             const obj5 = { selectionActionComponent: value };
             const combined2 = "MentionableSelectComponentActionSheet:" + messageId;
             const merged2 = Object.assign(obj2);
-            obj7.openLazy(asyncRequireImpl(12308, dependencyMap.paths), combined2, obj5);
-            const tmp11 = asyncRequireImpl(12308, dependencyMap.paths);
+            obj7.openLazy(asyncRequireImpl(12318, dependencyMap.paths), combined2, obj5);
+            const tmp11 = asyncRequireImpl(12318, dependencyMap.paths);
           }
           const tmpResult6 = InteractionComponentUtils;
         }
@@ -2285,7 +2285,7 @@ class MessagesHandlers {
         if (null != value) {
           if (value.type === Server.ComponentType.OVERFLOW_MENU) {
             const obj2 = ActionSheetActionCreatorsDefault;
-            const tmp6 = asyncRequireImpl(12315, dependencyMap.paths);
+            const tmp6 = asyncRequireImpl(12325, dependencyMap.paths);
             const obj3 = { component: value, containerProps: null };
             const obj4 = { message };
             obj3.containerProps = obj4;
@@ -2360,7 +2360,7 @@ class MessagesHandlers {
                     const tmpResult6 = GuildAntiRaidUtils;
                     const obj4 = { guild, analyticsData: obj3 };
                     ActionSheetActionCreatorsDefault.openLazy(
-                      asyncRequireImpl(12392, dependencyMap.paths),
+                      asyncRequireImpl(12402, dependencyMap.paths),
                       "GuildIncidentActionsActionSheet",
                       obj4,
                     );
@@ -2402,7 +2402,7 @@ class MessagesHandlers {
                 if (tmpResult6.isAutomodNotification(message)) {
                   const obj2 = { guildId: channel.guild_id, messageId };
                   ActionSheetActionCreatorsDefault.openLazy(
-                    asyncRequireImpl(12433, dependencyMap.paths),
+                    asyncRequireImpl(12443, dependencyMap.paths),
                     "GuildRaidResolveActionSheet",
                     obj2,
                   );

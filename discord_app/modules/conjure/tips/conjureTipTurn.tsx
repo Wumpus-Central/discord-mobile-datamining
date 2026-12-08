@@ -83,38 +83,44 @@ export function hasRunningTurn(arr) {
   }
   return tmp4;
 }
+export function hasBlockingAsk(newestSettledTurnResult) {
+  const intake = newestSettledTurnResult.intake;
+  let num;
+  if (intake != null) {
+    num = intake.questions.length;
+  }
+  if (num == null) {
+    num = 0;
+  }
+  return (
+    num > 0 ||
+    null != newestSettledTurnResult.clarification ||
+    null != newestSettledTurnResult.appBuildRequest ||
+    null != newestSettledTurnResult.restoreProposal ||
+    null != newestSettledTurnResult.serverChange ||
+    null != newestSettledTurnResult.publishScheduleProposal
+  );
+}
 export function hasOpenAsk(newestSettledTurnResult) {
-  let tmp =
+  const intake = newestSettledTurnResult.intake;
+  let num;
+  if (intake != null) {
+    num = intake.questions.length;
+  }
+  if (num == null) {
+    num = 0;
+  }
+  return (
+    num > 0 ||
+    null != newestSettledTurnResult.clarification ||
+    null != newestSettledTurnResult.appBuildRequest ||
+    null != newestSettledTurnResult.restoreProposal ||
+    null != newestSettledTurnResult.serverChange ||
+    null != newestSettledTurnResult.publishScheduleProposal ||
     null != newestSettledTurnResult.awaitingUser ||
     null != newestSettledTurnResult.secretRequest ||
-    null != newestSettledTurnResult.settingsRequest;
-  if (!tmp) {
-    const intake = newestSettledTurnResult.intake;
-    let num;
-    if (intake != null) {
-      num = intake.questions.length;
-    }
-    if (num == null) {
-      num = 0;
-    }
-    tmp = num > 0;
-  }
-  if (!tmp) {
-    tmp = null != newestSettledTurnResult.clarification;
-  }
-  if (!tmp) {
-    tmp = null != newestSettledTurnResult.appBuildRequest;
-  }
-  if (!tmp) {
-    tmp = null != newestSettledTurnResult.restoreProposal;
-  }
-  if (!tmp) {
-    tmp = null != newestSettledTurnResult.serverChange;
-  }
-  if (!tmp) {
-    tmp = null != newestSettledTurnResult.publishScheduleProposal;
-  }
-  return tmp;
+    null != newestSettledTurnResult.settingsRequest
+  );
 }
 export function entryActivityAt(atResult) {
   let num = atResult.finished_at;

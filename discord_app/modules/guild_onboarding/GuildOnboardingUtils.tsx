@@ -78,11 +78,11 @@ function areStatesEqual(arg0, arg1) {
   }
   return tmp;
 }
-let closure_7 = fn(5116).GUILD_SELECTABLE_CHANNELS_KEY;
-const OnboardingConnectionType = fn(7413).OnboardingConnectionType;
+let closure_7 = fn(5119).GUILD_SELECTABLE_CHANNELS_KEY;
+const OnboardingConnectionType = fn(7416).OnboardingConnectionType;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_11, Permissions: closure_12 } = Constants);
-const GuildMemberFlags = fn(5104).GuildMemberFlags;
+const GuildMemberFlags = fn(5107).GuildMemberFlags;
 let date = new Date(1682488800000);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding/GuildOnboardingUtils.tsx");

@@ -76,7 +76,24 @@ function navigateToTabLocation(activeTab, arg1) {
     obj = {};
   }
   if ("route" === activeTab.kind) {
-    router_utils.transitionTo(activeTab.routePath, obj.transitionExtras);
+    const isTabSwitch = obj.isTabSwitch;
+    const transitionExtras = obj.transitionExtras;
+    let tmp6 = transitionExtras;
+    if (tmp3) {
+      const obj3 = {};
+      const merged = Object.assign(transitionExtras);
+      state = undefined;
+      if (transitionExtras != null) {
+        state = transitionExtras.state;
+      }
+      const obj4 = {};
+      const merged1 = Object.assign(state);
+      obj4.restoreSavedScroll = true;
+      obj3.state = obj4;
+      tmp6 = obj3;
+    }
+    router_utils.transitionTo(activeTab.routePath, tmp6);
+    tmp3 = undefined !== isTabSwitch && isTabSwitch;
   } else {
     navigateTabToChannel(activeTab.channelId, activeTab.guildId, obj);
   }
@@ -232,7 +249,24 @@ function dispatchOpenTab(location, method) {
     const _location = location.location;
     const obj2 = {};
     if ("route" === _location.kind) {
-      router_utils.transitionTo(_location.routePath, obj2.transitionExtras);
+      const isTabSwitch = obj2.isTabSwitch;
+      const transitionExtras = obj2.transitionExtras;
+      let tmp11 = transitionExtras;
+      if (tmp8) {
+        const obj3 = {};
+        const merged = Object.assign(transitionExtras);
+        state = undefined;
+        if (transitionExtras != null) {
+          state = transitionExtras.state;
+        }
+        const obj5 = {};
+        const merged1 = Object.assign(state);
+        obj5.restoreSavedScroll = true;
+        obj3.state = obj5;
+        tmp11 = obj3;
+      }
+      router_utils.transitionTo(_location.routePath, tmp11);
+      tmp8 = undefined !== isTabSwitch && isTabSwitch;
     } else {
       navigateTabToChannel(_location.channelId, _location.guildId, obj2);
     }
@@ -243,13 +277,13 @@ function dispatchOpenTab(location, method) {
     if (tabs.length <= ChannelTabsStore.getTabs().length) {
       return null;
     } else {
-      const obj3 = {
+      const obj6 = {
         method,
         isNewTab: true,
         focused: ChannelTabsStore.getActiveTabId() === tabs[tabs.length - 1].id,
         newTabPickerSelection: tmp,
       };
-      trackChannelTabOpened(tabs[tabs.length - 1], obj3);
+      trackChannelTabOpened(tabs[tabs.length - 1], obj6);
       return tabs[tabs.length - 1];
     }
   }
@@ -271,7 +305,24 @@ function selectChannelTab(id, keyboard_cycle, arg2) {
       obj = {};
     }
     if ("route" === found.kind) {
-      router_utils.transitionTo(found.routePath, obj.transitionExtras);
+      const isTabSwitch = obj.isTabSwitch;
+      const transitionExtras = obj.transitionExtras;
+      let tmp13 = transitionExtras;
+      if (tmp11) {
+        const obj7 = {};
+        const merged = Object.assign(transitionExtras);
+        state = undefined;
+        if (transitionExtras != null) {
+          state = transitionExtras.state;
+        }
+        const obj8 = {};
+        const merged1 = Object.assign(state);
+        obj8.restoreSavedScroll = true;
+        obj7.state = obj8;
+        tmp13 = obj7;
+      }
+      router_utils.transitionTo(found.routePath, tmp13);
+      tmp11 = undefined !== isTabSwitch && isTabSwitch;
     } else {
       navigateTabToChannel(found.channelId, found.guildId, obj);
     }
@@ -420,7 +471,7 @@ export function navigateToRoute(routePath, routeLabel, replace) {
 }
 export { TabHistoryNavResult };
 export function navigateActiveTabHistory(arg0) {
-  const obj = require("TabsExperiment");
+  let obj = require("TabsExperiment");
   if (obj.getTabsExperimentEnabled("navigateActiveTabHistory")) {
     const activeTab = ChannelTabsStore.getActiveTab();
     if (null == activeTab) {
@@ -429,31 +480,96 @@ export function navigateActiveTabHistory(arg0) {
       const sum = activeTab.index + arg0;
       if (sum >= 0) {
         if (sum < activeTab.entries.length) {
-          _require = tmp16;
+          _require = tmp30;
           if ("route" === activeTab.entries[sum].kind) {
             let fn = function c() {
-              return router_utils.transitionTo(closure_0.routePath);
+              let obj = closure_13;
+              if (closure_13 === undefined) {
+                obj = {};
+              }
+              if ("route" === closure_0.kind) {
+                const isTabSwitch = obj.isTabSwitch;
+                const transitionExtras = obj.transitionExtras;
+                let tmp7 = transitionExtras;
+                if (tmp4) {
+                  const obj3 = {};
+                  const merged = Object.assign(transitionExtras);
+                  state = undefined;
+                  if (transitionExtras != null) {
+                    state = transitionExtras.state;
+                  }
+                  const obj4 = {};
+                  const merged1 = Object.assign(state);
+                  obj4.restoreSavedScroll = true;
+                  obj3.state = obj4;
+                  tmp7 = obj3;
+                }
+                router_utils.transitionTo(closure_0.routePath, tmp7);
+                tmp4 = undefined !== isTabSwitch && isTabSwitch;
+              } else {
+                navigateTabToChannel(closure_0.channelId, closure_0.guildId, obj);
+              }
             };
-          } else if (null != ChannelStore.getChannel(tmp16.channelId)) {
+          } else if (null != ChannelStore.getChannel(tmp30.channelId)) {
             fn = function c() {
               navigateTabToChannel(closure_0.channelId, closure_0.guildId, closure_13);
             };
-          } else if (null == tmp16.guildId) {
+          } else if (null == tmp30.guildId) {
             return obj.Noop;
           } else {
-            ({ guildId: importDefault, channelId: dependencyMap } = tmp16);
+            ({ guildId: importDefault, channelId: dependencyMap } = tmp30);
             fn = function c() {
               return router_utils.transitionTo(application_id.CHANNEL(importDefault, dependencyMap));
             };
           }
-          let str = "CHANNEL_TABS_FORWARD";
-          if (-1 === arg0) {
-            str = "CHANNEL_TABS_BACK";
+          const _window = window;
+          let flag = false;
+          if ("navigation" in window) {
+            const _window2 = window;
+            const currentEntry = navigation.currentEntry;
+            let index;
+            if (currentEntry != null) {
+              index = currentEntry.index;
+            }
+            let tmp11 = null;
+            if (null != index) {
+              const tmp12 = navigation.entries()[index + arg0];
+              let url;
+              if (tmp12 != null) {
+                url = tmp12.url;
+              }
+              tmp11 = url;
+            }
+            flag = false;
+            if (null != tmp11) {
+              const _URL = URL;
+              const uRL = new URL(tmp11);
+              ({ pathname, search, hash } = uRL);
+              const _HermesInternal = HermesInternal;
+              const tabLocationForPath = tmp(13783).getTabLocationForPath("" + pathname + search + hash);
+              let isSameTabLocationResult = null != tabLocationForPath;
+              if (isSameTabLocationResult) {
+                isSameTabLocationResult = tmp(13783).isSameTabLocation(tabLocationForPath, tmp30);
+                const tmpResult2 = tmp(13783);
+              }
+              flag = isSameTabLocationResult;
+              const tmpResult = tmp(13783);
+            }
           }
-          const obj3 = { type: str };
-          DispatcherDefault.dispatch(obj3);
-          fn();
-          return obj.Navigated;
+          if (!flag) {
+            let str3 = "CHANNEL_TABS_FORWARD";
+            if (-1 === arg0) {
+              str3 = "CHANNEL_TABS_BACK";
+            }
+            let obj2 = { type: str3 };
+            DispatcherDefault.dispatch(obj2);
+            fn();
+            return obj.Navigated;
+          } else if (-1 === arg0) {
+            let forward = tmp(1099).back;
+          } else {
+            forward = tmp(1099).forward;
+          }
         }
       }
       return obj.Noop;
@@ -554,6 +670,9 @@ export function moveChannelTab(tabId, toIndex) {
   const obj2 = { type: "CHANNEL_TABS_MOVE", tabId, toIndex };
   tmp6 = -1 !== findIndexResult && -1 !== findIndexResult1 && findIndexResult1 !== findIndexResult;
 }
+export function saveTabScrollPosition(key, scrollTop) {
+  DispatcherDefault.dispatch({ type: "CHANNEL_TABS_SAVE_SCROLL_POSITION", key, scrollTop });
+}
 export function setChannelTabPinned(tabId, pinned, source) {
   closure_0 = tabId;
   const tabs = ChannelTabsStore.getTabs();
@@ -577,7 +696,7 @@ export function closeChannelTab(tabId, source) {
   const tabs = ChannelTabsStore.getTabs();
   const found = tabs.find((id) => id.id === closure_0);
   if (null != found) {
-    const tmp20 = ChannelTabsStore.getActiveTabId() === tabId;
+    const tmp29 = ChannelTabsStore.getActiveTabId() === tabId;
     const obj2 = { type: "CHANNEL_TABS_CLOSE", tabId };
     DispatcherDefault.dispatch(obj2);
     const tabs1 = ChannelTabsStore.getTabs();
@@ -616,13 +735,13 @@ export function closeChannelTab(tabId, source) {
       obj3.pinned_tab_count = tabs2.filter((pinned) => pinned.pinned).length;
       const merged = Object.assign(obj3);
       obj6.source = source;
-      obj6.was_active = tmp20;
+      obj6.was_active = tmp29;
       obj6.was_pinned = found.pinned;
       obj6.closed_count = 1;
       AppAnalyticsUtilsDefault.trackWithMetadata(constants.CHANNEL_TAB_CLOSED, obj6);
-      const tmp21Result = AppAnalyticsUtilsDefault;
+      const tmp30Result = AppAnalyticsUtilsDefault;
     }
-    if (tmp20) {
+    if (tmp29) {
       const activeTab = ChannelTabsStore.getActiveTab();
       if (null != activeTab) {
         if (!someResult) {
@@ -633,7 +752,24 @@ export function closeChannelTab(tabId, source) {
           obj7 = {};
         }
         if ("route" === activeTab.kind) {
-          router_utils.transitionTo(activeTab.routePath, obj7.transitionExtras);
+          const isTabSwitch = obj7.isTabSwitch;
+          const transitionExtras = obj7.transitionExtras;
+          let tmp20 = transitionExtras;
+          if (tmp18) {
+            const obj9 = {};
+            const merged1 = Object.assign(transitionExtras);
+            state = undefined;
+            if (transitionExtras != null) {
+              state = transitionExtras.state;
+            }
+            const obj10 = {};
+            const merged2 = Object.assign(state);
+            obj10.restoreSavedScroll = true;
+            obj9.state = obj10;
+            tmp20 = obj9;
+          }
+          router_utils.transitionTo(activeTab.routePath, tmp20);
+          tmp18 = undefined !== isTabSwitch && isTabSwitch;
         } else {
           navigateTabToChannel(activeTab.channelId, activeTab.guildId, obj7);
         }

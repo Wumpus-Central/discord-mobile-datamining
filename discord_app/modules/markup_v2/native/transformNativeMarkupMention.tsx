@@ -26,7 +26,7 @@ export function transformNativeMention(value, allowGameMentions) {
     return MarkupRules.hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     return MarkupRules.hydrateUserMention(
-      { fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "<string:3493920769>" },
+      { fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "t" },
       allowGameMentions,
     );
   } else if ("here" === type) {

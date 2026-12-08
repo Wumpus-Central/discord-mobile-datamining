@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/preview_add_bot_prompt/native/ConjurePreviewAddBotBanner.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4338 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4340 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import XSmallIcon from "../../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   banner: {
     flexDirection: "row",
@@ -49,7 +49,7 @@ export default function ConjurePreviewAddBotBanner(loading) {
   const obj = { style: tmp.banner, children: null };
   const obj2 = { style: tmp.label, children: null };
   const intl = util.intl;
-  const tmp10 = _modDef4338;
+  const tmp10 = _modDef4340;
   const tmp6 = ConjureNativeCardSurfaceDefault;
   items = [
     React4(Text_Text.Text, {
@@ -70,7 +70,7 @@ export default function ConjurePreviewAddBotBanner(loading) {
     obj2.children = items;
     const items1 = [hasOwnProperty(View, obj2), ,];
     const intl3 = util.intl;
-    const tmp4Result = _modDef4338;
+    const tmp4Result = _modDef4340;
     const obj5 = {
       variant: "primary",
       size: "sm",
@@ -88,7 +88,7 @@ export default function ConjurePreviewAddBotBanner(loading) {
       accessibilityLabel: null,
     };
     const intl4 = util.intl;
-    obj6.accessibilityLabel = intl4.string(_modDef4338.fTN8Xq);
+    obj6.accessibilityLabel = intl4.string(_modDef4340.fTN8Xq);
     items1[2] = React4(IconButton.IconButton, obj6);
     obj.children = items1;
     return hasOwnProperty(tmp6, obj);

@@ -273,13 +273,15 @@ class WaterwheelsInterestPickerModal {
               AnalyticsUtilsDefault.track(constants.WATERWHEELS_INTEREST_PICKER_TILE_TOGGLE, obj2);
             }
           };
-          obj8.onSearch = function onSearch(query_length, result_count) {
+          obj8.onSearch = function onSearch(arg0) {
+            ({ query, resultCount } = arg0);
             if (!flag) {
               const obj2 = {};
               const merged = Object.assign(obj3);
-              obj2.query_length = query_length;
-              obj2.result_count = result_count;
-              obj2.no_results = 0 === result_count;
+              obj2.query = query;
+              obj2.query_length = query.length;
+              obj2.result_count = resultCount;
+              obj2.no_results = 0 === resultCount;
               AnalyticsUtilsDefault.track(constants.WATERWHEELS_INTEREST_PICKER_SEARCH, obj2);
             }
           };
@@ -302,13 +304,13 @@ class WaterwheelsInterestPickerModal {
   }
 }
 const View = fn(17).View;
-const GRID_COLUMNS = fn(18462).GRID_COLUMNS;
-let closure_10 = fn(18470).WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
+const GRID_COLUMNS = fn(18476).GRID_COLUMNS;
+let closure_10 = fn(18483).WATERWHEELS_INTEREST_PICKER_MODAL_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, WATERWHEELS: closure_12, ModalAnimation } = Constants);
 const jsx = fn(21).jsx;
 const WaterwheelsInterestPickerModal = "WaterwheelsInterestPickerModal";
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 const colors = createStyles.createStyles({ screen: { flex: 1 } });
 WaterwheelsInterestPickerModal.modalConfig = { animation: ModalAnimation.SLIDE_IN_OUT };
 const size = fn(2);

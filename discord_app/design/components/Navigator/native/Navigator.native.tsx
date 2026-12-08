@@ -6,10 +6,10 @@ import Link from "../../../../../_runtime/01506_Link.js";
 import BackPressTracking from "../../../../modules/routing/native/BackPressTracking.android.tsx";
 import Text_Text from "../../Text/native/Text.tsx";
 import NavigatorHeader from "NavigatorHeader.native.tsx";
-import _mod6835 from "../../../../../_runtime/metro/06835__.js";
+import _mod6838 from "../../../../../_runtime/metro/06838__.js";
 import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade.native.tsx";
 import NavigatorBackgroundContext from "NavigatorBackgroundContext.native.tsx";
-import StackNavigator from "../../../../../_runtime/07315_StackNavigator.js";
+import StackNavigator from "../../../../../_runtime/07318_StackNavigator.js";
 import NavigatorScreen from "NavigatorScreen.native.tsx";
 import useNavigationTheme from "useNavigationTheme.native.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -303,7 +303,7 @@ function WrappedNavigationStack(arg0) {
     }),
     1,
   )[0];
-  const tmp5 = navigationContainerRef(5996)();
+  const tmp5 = navigationContainerRef(5999)();
   let navigationTheme1 = useNavigationTheme.useNavigationTheme(tmp5);
   const obj4 = {
     ref: navigationContainerRef,
@@ -325,7 +325,7 @@ function WrappedNavigationStack(arg0) {
     initialRouteState = tmp8;
   }
   const obj5 = { children: null };
-  const obj6 = { value: "t", children: null };
+  const obj6 = { value: "t", children: 0 };
   obj4.initialState = initialRouteState;
   obj4.onReady = function onReady() {
     const routingInstrumentation = SentryInitUtils.routingInstrumentation;
@@ -342,13 +342,13 @@ function WrappedNavigationStack(arg0) {
     onStateChange: null,
     children: null,
   });
-  obj5.children = jsx(_mod6835.HeaderBackContext.Provider, { value: "t", children: null });
+  obj5.children = jsx(_mod6838.HeaderBackContext.Provider, { value: "t", children: 0 });
   return jsx(Link.NavigationIndependentTree, { children: null });
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   container: null,
   navbar: null,

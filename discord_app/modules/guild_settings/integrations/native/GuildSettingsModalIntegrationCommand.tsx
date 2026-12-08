@@ -67,7 +67,7 @@ function CommandPermissions(guildId) {
     id2(function* () {
       _undefined(null);
       closure_10(true);
-      yield tmp26(20524).saveCommandPermissions({
+      yield tmp26(20537).saveCommandPermissions({
         applicationId: id,
         command,
         editedPermissions: editedTargetPermissions,
@@ -77,10 +77,10 @@ function CommandPermissions(guildId) {
       if (1 === tmp7) {
         dependencyMap = 0;
         closure_128_0 = tmp26;
-        closure_129_11(new tmp3(5862)(closure_128_0));
+        closure_129_11(new tmp3(5865)(closure_128_0));
         closure_129_10(false);
         c5 = 3;
-        new tmp3(5862)(closure_128_0);
+        new tmp3(5865)(closure_128_0);
       } else if (arg0 === 1) {
         c5 = 3;
         throw value;
@@ -180,7 +180,7 @@ function CommandPermissions(guildId) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   form: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER },
   formContent: null,

@@ -61,12 +61,16 @@ export default {
     const obj = ToastUtils;
     obj.showSafetySuccess(REPORT_TO_MOD_SUCCESS, SafetyToastsUtils.getSafetyToastTypeContent(REPORT_TO_MOD_SUCCESS));
   },
-  showFailedToast(AGE_VERIFICATION_ERROR) {
-    let GENERIC_ERROR = AGE_VERIFICATION_ERROR;
-    const obj = ToastUtils;
-    if (AGE_VERIFICATION_ERROR == null) {
-      GENERIC_ERROR = SafetyToastType.GENERIC_ERROR;
+  showFailedToast(AGE_VERIFICATION_ERROR, rateLimitToastMessage) {
+    let safetyToastTypeContent = rateLimitToastMessage;
+    if (rateLimitToastMessage == null) {
+      let GENERIC_ERROR = AGE_VERIFICATION_ERROR;
+      if (AGE_VERIFICATION_ERROR == null) {
+        GENERIC_ERROR = SafetyToastType.GENERIC_ERROR;
+      }
+      safetyToastTypeContent = SafetyToastsUtils.getSafetyToastTypeContent(GENERIC_ERROR);
+      const tmp2Result = SafetyToastsUtils;
     }
-    obj.presentFailedToast(SafetyToastsUtils.getSafetyToastTypeContent(GENERIC_ERROR));
+    ToastUtils.presentFailedToast(safetyToastTypeContent);
   },
 };

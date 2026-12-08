@@ -2,7 +2,7 @@
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2682 from "../../waterwheels/Waterwheels.messages.js";
+import _modDef2684 from "../../waterwheels/Waterwheels.messages.js";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import CompassIcon from "../../../design/components/Icon/native/redesign/generated/CompassIcon.tsx";
@@ -20,7 +20,7 @@ function GuildsBarWaterwheelsExpandedChildren() {
   const obj = { title: null, subtitle: null };
   const obj2 = { variant: "body-md/medium", color: "text-default", children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef2682.zFl2A4);
+  obj2.children = intl.string(_modDef2684.zFl2A4);
   obj.title = metroImportDefault(Text_Text.Text, obj2);
   return metroImportDefault(HomeDrawerShared.HomeDrawerSharedItem, obj);
 }
@@ -31,7 +31,7 @@ const View = fn(17).View;
 const WATERWHEELS = fn(1071).WATERWHEELS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_9 = createStyles.createStyles((marginBottom) => {
   const obj = { stretch: { alignSelf: "stretch", marginBottom: -marginBottom } };
   return obj;
@@ -59,7 +59,7 @@ export default noop.memo(function GuildsBarWaterwheelsButton() {
     children: null,
   };
   const intl = util.intl;
-  obj5.label = intl.string(_modDef2682.zFl2A4);
+  obj5.label = intl.string(_modDef2684.zFl2A4);
   obj5.expandedChildren = metroImportDefault(GuildsBarWaterwheelsExpandedChildren, {});
   colors = nativeDefault.colors;
   obj5.children = metroImportDefault(CompassIcon.CompassIcon, {

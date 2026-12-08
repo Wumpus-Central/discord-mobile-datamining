@@ -163,6 +163,7 @@ prototype["internalBinaryRead"] = function internalBinaryRead(pos, arg1, arg2, a
   return obj;
 };
 prototype["internalBinaryWrite"] = function internalBinaryWrite(deprecatedField, tag, writeUnknownFields) {
+  let length;
   let length2;
   if ("" !== deprecatedField.deprecatedField) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).string(deprecatedField.deprecatedField);

@@ -82,7 +82,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const TIERED_TENURE_BADGE_ACTION_SHEET = "TIERED_TENURE_BADGE_ACTION_SHEET";
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   headerContainer: { paddingHorizontal: 24, alignItems: "center" },
   title: { marginTop: 8, paddingHorizontal: 12, textAlign: "center" },
@@ -180,6 +180,7 @@ export default function TieredTenureBadgeActionSheet(userId) {
     "replaceTopSheet",
   ));
   const memo = noop.useMemo(() => {
+    let length;
     let sum;
     const values = Object.values(closure_1_7);
     items = [];

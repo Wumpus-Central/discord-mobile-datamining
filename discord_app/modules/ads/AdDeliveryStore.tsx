@@ -260,7 +260,7 @@ const adDeliveryStore = new AdDeliveryStore(DispatcherDefault, {
     ({ placement, responseTtlSeconds, fetchedAt, refetchOnFocus } = arg0);
     map = new Map(map1);
     if (refetchOnFocus) {
-      items = [];
+      items = closure_10;
     } else {
       const obj = { creative: null, fetchedAt, ttlMillis: AdDecisionUtils.resolveResponseTtl(responseTtlSeconds) };
       items = [obj];

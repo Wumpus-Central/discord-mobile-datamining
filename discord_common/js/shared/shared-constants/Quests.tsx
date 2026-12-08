@@ -9,3 +9,4 @@ export const Quests = {
   StatusLookbackPeriodDays: 30,
   [30]: "StatusLookbackPeriodDays",
 };
+export const MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN = 100;

@@ -1,6 +1,6 @@
 // discord_app/modules/quests/native/QuestModalContentCloudBackground.tsx
 import themes from "../../../design/utils/shared/themes.tsx";
-import LinearGradientDefault from "../../../../_runtime/05735_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05738_LinearGradient.js";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useTheme from "../../../hooks/useTheme.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -10,7 +10,7 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_7 = createStyles.createStyles((arg0) => {
   const obj = {};
   const merged = Object.assign(absoluteFillObject.absoluteFillObject);
@@ -78,7 +78,7 @@ export default function QuestModalContentCloudBackground(align) {
     const obj6 = { style: null, source: null, resizeMode: null };
     const items2 = [isThemeDarkResult ? tmp.cloudsImage : tmp.cloudsImageLight, imgStyle];
     obj6.style = items2;
-    obj6.source = importDefault(isThemeDarkResult ? 17152 : 17153);
+    obj6.source = importDefault(isThemeDarkResult ? 17166 : 17167);
     obj6.resizeMode = str2;
     items1[1] = hasOwnProperty(FastImageDefault, obj6);
     obj3.children = items1;

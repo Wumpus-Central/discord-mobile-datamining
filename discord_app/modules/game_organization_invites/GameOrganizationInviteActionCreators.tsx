@@ -4,7 +4,7 @@ import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacter
 import GameOrganizationInviteStore from "GameOrganizationInviteStore.tsx";
 
 const require = fn;
-const GameOrganizationInviteConstants = fn(11488);
+const GameOrganizationInviteConstants = fn(11498);
 ({
   GameOrganizationCharacterMode: closure_6,
   GameOrganizationInviteAcceptFailureReason: metroImportDefault,
@@ -323,7 +323,7 @@ let obj = {
                   }
                   obj2.character_mode = tmp9;
                   characters = characters.getCharacters(invite_code);
-                  length = undefined;
+                  let length;
                   if (characters != null) {
                     length = characters.filter((eligible) => eligible.eligible).length;
                   }

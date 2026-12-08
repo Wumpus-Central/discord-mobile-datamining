@@ -15,11 +15,11 @@ let closure_8 = {
   user: "Array",
   profile: "formatToPlainString",
   wishlistId: "defineProperty",
-  wishlist: "nl-SR",
-  updatedAt: "nl",
-  storedUpdatedAt: false,
-  fetching: null,
-  error: null,
+  wishlist: "bikini",
+  updatedAt: "one_piece_swimsuit",
+  storedUpdatedAt: "kimono",
+  fetching: true,
+  error: true,
 };
 const size = fn(2);
 const result = size.fileFinishedImporting(

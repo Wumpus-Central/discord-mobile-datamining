@@ -33,7 +33,7 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
     discoverSnapshot.getDiscoverSnapshot(),
   );
   if (!arg0) {
-    EMPTY_DISCOVER_SNAPSHOT = tmp(8919).EMPTY_DISCOVER_SNAPSHOT;
+    EMPTY_DISCOVER_SNAPSHOT = tmp(8927).EMPTY_DISCOVER_SNAPSHOT;
   }
   const tmp3 = useWaterwheelsCardEligibilityDefault();
   importDefault = tmp3;
@@ -92,8 +92,8 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
   }
   const obj3 = { snapshot: tmp12, entries: arr3, status: null, retry: null };
   if (tmp5) {
-    let str2 = tmp(18446).getWaterwheelsDiscoverFeedStatus(tmp12, arr3.length);
-    const tmpResult = tmp(18446);
+    let str2 = tmp(18460).getWaterwheelsDiscoverFeedStatus(tmp12, arr3.length);
+    const tmpResult = tmp(18460);
   } else {
     str2 = "loading";
     if (null != first) {
@@ -176,14 +176,14 @@ export function useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot)
                 hasRequestInFlight: null,
                 isPickerOpen: null,
               };
-              const obj = enabled(18446);
-              obj2.hasRequestInFlight = visible(8922).hasDiscoverRequestInFlight();
+              const obj = enabled(18460);
+              obj2.hasRequestInFlight = visible(8930).hasDiscoverRequestInFlight();
               obj2.isPickerOpen = InterestPickerSessionStore.isPickerOpen();
               if (obj.shouldRequestWaterwheelsDiscover(obj2)) {
-                const dehydrated = visible(8922).fetchDehydrated();
-                const tmp2Result = visible(8922);
+                const dehydrated = visible(8930).fetchDehydrated();
+                const tmp2Result = visible(8930);
               }
-              const obj3 = visible(8922);
+              const obj3 = visible(8930);
             }
             const result = ICYMIActionCreatorsDefault.subscribeDiscoverRequests(requestWhenReady);
             let obj3 = {

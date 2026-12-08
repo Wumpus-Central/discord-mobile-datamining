@@ -255,13 +255,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13632).NewUserTypes;
-const NotificationPermissionConstants = fn(13309);
+const NewUserTypes = fn(13642).NewUserTypes;
+const NotificationPermissionConstants = fn(13319);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13604).ContactPermissions;
-let closure_14 = fn(6527).NotificationAuthorizationStatus;
+const ContactPermissions = fn(13614).ContactPermissions;
+let closure_14 = fn(6530).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -528,7 +528,7 @@ let items = [
   },
   {
     key: "accept-invite",
-    shouldShowStep: fn(10652).hasDeferredInvite,
+    shouldShowStep: fn(10662).hasDeferredInvite,
     transitionStep() {
       DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
     },

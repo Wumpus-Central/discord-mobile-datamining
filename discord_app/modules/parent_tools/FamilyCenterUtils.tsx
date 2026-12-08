@@ -1,12 +1,12 @@
 // discord_app/modules/parent_tools/FamilyCenterUtils.tsx
 import util from "../../intl/index.native.tsx";
 import _modDef2174 from "../../../_runtime/metro/02174__.js";
-import _modDef2874 from "FamilyCenter.messages.js";
+import _modDef2876 from "FamilyCenter.messages.js";
 import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators.tsx";
 import FamilyCenterStore from "FamilyCenterStore.tsx";
 
 require = fn;
-const FamilyCenterConstants = fn(8278);
+const FamilyCenterConstants = fn(8285);
 ({
   ACTION_TO_TEXT: closure_4,
   FAMILY_CENTER_ERROR_CODE_TO_FAILURE: hasOwnProperty,
@@ -23,28 +23,28 @@ let result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterUtils.
 export function getEmptyActivityFormatter() {
   const obj = { today: null, yesterday: null, days: null };
   const intl = util.intl;
-  obj.today = intl.string(_modDef2874.VjIAQQ);
+  obj.today = intl.string(_modDef2876.VjIAQQ);
   const intl2 = util.intl;
-  obj.yesterday = intl2.string(_modDef2874["2a8xHY"]);
-  obj.days = _modDef2874.Xt6oND;
+  obj.yesterday = intl2.string(_modDef2876["2a8xHY"]);
+  obj.days = _modDef2876.Xt6oND;
   return obj;
 }
 export function getActivityWindowTimestampFormatter(arg0) {
   const obj = { today: null, yesterday: null, days: null };
   const intl = util.intl;
   const string = intl.string;
-  const tmp4 = _modDef2874;
+  const tmp4 = _modDef2876;
   if (arg0) {
     obj.today = string(tmp4["2AtcIs"]);
     const intl3 = util.intl;
-    obj.yesterday = intl3.string(_modDef2874.stOECr);
-    obj.days = _modDef2874.n8n5Ba;
+    obj.yesterday = intl3.string(_modDef2876.stOECr);
+    obj.days = _modDef2876.n8n5Ba;
     let tmp5 = obj;
   } else {
     obj.today = string(tmp4.g1ZX6m);
     const intl2 = util.intl;
-    obj.yesterday = intl2.string(_modDef2874.s3qSVt);
-    obj.days = _modDef2874.f1UJiC;
+    obj.yesterday = intl2.string(_modDef2876.s3qSVt);
+    obj.days = _modDef2876.f1UJiC;
     tmp5 = obj;
   }
   return tmp5;
@@ -185,7 +185,7 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === dms_sent) {
       const intl3 = util.intl;
       const obj2 = { callCount: call_count };
-      let formatToPlainStringResult = intl3.formatToPlainString(_modDef2874["L/Cj7S"], obj2);
+      let formatToPlainStringResult = intl3.formatToPlainString(_modDef2876["L/Cj7S"], obj2);
     }
     return formatToPlainStringResult;
   }
@@ -193,11 +193,11 @@ export function getTopUserOrGuildDescription(dms_sent, call_count) {
     if (0 === call_count) {
       const intl2 = util.intl;
       const obj3 = { messageCount: dms_sent };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef2874["6X1F0i"], obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef2876["6X1F0i"], obj3);
     }
   }
   const intl = util.intl;
-  formatToPlainStringResult = intl.formatToPlainString(_modDef2874.IYqGMG, {
+  formatToPlainStringResult = intl.formatToPlainString(_modDef2876.IYqGMG, {
     messageCount: dms_sent,
     callCount: call_count,
   });

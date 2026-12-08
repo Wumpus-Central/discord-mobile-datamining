@@ -143,8 +143,8 @@ export default noop.memo(function RadioGroupActionComponent(type) {
     }
     obj5.importantForAccessibility = str2;
     const obj6 = { icon: null, label: null, onPress: null, start: true, end: true };
-    const obj7 = { IconComponent: tmp3(6884).XSmallIcon };
-    obj6.icon = tmp16(tmp3(6800).TableRow.Icon, obj7);
+    const obj7 = { IconComponent: tmp3(6887).XSmallIcon };
+    obj6.icon = tmp16(tmp3(6803).TableRow.Icon, obj7);
     const intl = tmp3(1113).intl;
     obj6.label = intl.string(tmp3(1113).t["5uAtZN"]);
     obj6.onPress = function onPress() {
@@ -154,7 +154,7 @@ export default noop.memo(function RadioGroupActionComponent(type) {
         current.setValue("");
       }
     };
-    obj5.children = tmp16(tmp3(6800).TableRow, obj6);
+    obj5.children = tmp16(tmp3(6803).TableRow, obj6);
     tmp16Result = tmp16(_modDef1658.View, obj5);
   }
   children[1] = tmp16Result;

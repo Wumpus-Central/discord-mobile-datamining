@@ -467,6 +467,7 @@ prototype4["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype4["internalBinaryWrite"] = function internalBinaryWrite(bannedUntil, tag, writeUnknownFields) {
+  let length;
   if (bannedUntil.bannedUntil) {
     const Timestamp = timestamp.Timestamp;
     const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
@@ -670,6 +671,7 @@ prototype5["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj;
 };
 prototype5["internalBinaryWrite"] = function internalBinaryWrite(classificationTypes, tag, writeUnknownFields) {
+  let length;
   if (classificationTypes.classificationTypes.length) {
     tag.tag(1, _mod1198.WireType.LengthDelimited).fork();
     let num2 = 0;
@@ -937,6 +939,7 @@ prototype6["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readUn
   return obj2;
 };
 prototype6["internalBinaryWrite"] = function internalBinaryWrite(state, tag, writeUnknownFields) {
+  let length;
   if ("normal" === state.state.oneofKind) {
     const tagResult = tag.tag(101, _mod1198.WireType.LengthDelimited);
     const joined = object

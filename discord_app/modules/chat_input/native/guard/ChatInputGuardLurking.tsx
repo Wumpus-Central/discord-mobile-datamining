@@ -11,7 +11,7 @@ import LurkingStore from "../../../lurker_mode/LurkingStore.tsx";
 import ChannelStore from "../../../../stores/ChannelStore.tsx";
 
 require = fn;
-const TextAreaCta = fn(12873).TextAreaCta;
+const TextAreaCta = fn(12883).TextAreaCta;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, JoinGuildSources: closure_9 } = Constants);
 const jsx = fn(21).jsx;
@@ -94,7 +94,7 @@ export default noop.memo(function ChatInputGuardLurking(channel) {
     const intl11 = tmp2(1113).intl;
     obj2.buttonPrimaryText = intl11.string(tmp2(1113).t.RLch70);
     obj2.buttonPrimaryOnPress = callback2;
-    let tmp15Result = jsx(guildId(13360), {
+    let tmp15Result = jsx(guildId(13370), {
       type: "button-action",
       message: null,
       buttonSecondaryText: null,
@@ -102,7 +102,7 @@ export default noop.memo(function ChatInputGuardLurking(channel) {
       buttonPrimaryText: null,
       buttonPrimaryOnPress: null,
     });
-    const tmp14 = guildId(13360);
+    const tmp14 = guildId(13370);
   } else {
     if (null != pendingGameProfileReturn) {
       let obj3 = {
@@ -158,8 +158,8 @@ export default noop.memo(function ChatInputGuardLurking(channel) {
       obj9.buttonPrimaryText = intl2.string(tmp2(1113).t.RLch70);
       obj9.buttonPrimaryOnPress = callback2;
     }
-    tmp15Result = jsx(guildId(13360), obj9);
-    const tmp17 = guildId(13360);
+    tmp15Result = jsx(guildId(13370), obj9);
+    const tmp17 = guildId(13370);
   }
   return tmp15Result;
 });

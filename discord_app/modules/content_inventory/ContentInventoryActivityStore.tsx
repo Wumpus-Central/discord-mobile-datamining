@@ -6,7 +6,10 @@ import ActivityTypes from "../../../discord_common/js/shared/shared-constants/Ac
 import utils from "utils.tsx";
 import matchUtils from "matchUtils.tsx";
 import ContentInventoryTypes from "ContentInventoryTypes.tsx";
+import ContentInventoryAuthorType from "../../../discord_common/js/shared/shared-constants/ContentInventoryAuthorType.tsx";
+import ChannelStore from "../../stores/ChannelStore.tsx";
 import PresenceStore from "../../stores/PresenceStore.tsx";
+import VoiceStateStore from "../../stores/VoiceStateStore.tsx";
 import ContentInventoryStore from "ContentInventoryStore.tsx";
 
 require = fn;
@@ -19,7 +22,7 @@ function getMatchingActivity(author_type) {
   if (!obj.isEntryExpired(author_type)) {
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(8930).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(8938).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           if (type.type === ActivityTypes.ActivityTypes.PLAYING) {
@@ -43,9 +46,50 @@ function getMatchingActivity(author_type) {
       }
     }
     tmp3 = found;
-    tmpResult = tmp(8630);
+    tmpResult = tmp(8638);
   }
   return tmp3;
+}
+function hasAuthorLeftActivityVoiceChannel(content) {
+  if (obj.isLaunchedActivityEntry(content)) {
+    if (tmpResult.isEntryActive(content)) {
+      if (content.author_type === ContentInventoryAuthorType.ContentInventoryAuthorType.USER) {
+        const channel = ChannelStore.getChannel(content.channel_id);
+        const tmp5 = null == channel || !channel.isGuildVocal();
+        let tmp6 = !tmp5;
+        if (!tmp5) {
+          tmp6 = null == VoiceStateStore.getVoiceStateForChannel(channel.id, content.author_id);
+        }
+        return tmp6;
+      }
+    }
+    tmpResult = utils;
+  }
+  return false;
+}
+function detectAuthorLeftVoiceEntries() {
+  set = new Set();
+  const feeds = ContentInventoryStore.getFeeds();
+  const values = feeds.values();
+  const iter = values[Symbol.iterator]();
+  while (iter !== undefined) {
+    let entries = iter.next().entries;
+    for (const item10023 of entries) {
+      let content = item10023.content;
+      let tmp4 = content;
+      if (hasAuthorLeftActivityVoiceChannel(content)) {
+        let addResult = set.add(entryToKey(tmp4));
+      }
+      continue;
+    }
+    continue;
+  }
+  const isEqualResult = applyDefault.isEqual(set, set);
+  let flag = !isEqualResult;
+  if (!isEqualResult) {
+    flag = true;
+  }
+  return flag;
 }
 function detectMatchingActivityForEntries(entries) {
   const updatedKeys = new Set();
@@ -109,9 +153,10 @@ function handlePresenceUpdates() {
   }
   set = new Set();
 }
-let items = [fn(8626).ContentInventoryEntryType.LISTENED_SESSION];
-let set = new Set(items);
+let items = [fn(8634).ContentInventoryEntryType.LISTENED_SESSION];
+new Set(items);
 const map = new Map();
+let set = new Set();
 const Store = initializeDefault.Store;
 class ContentInventoryActivityStore extends Store {
   constructor() {
@@ -135,9 +180,14 @@ class ContentInventoryActivityStore extends Store {
 }
 const prototype = ContentInventoryActivityStore.prototype;
 prototype["initialize"] = function initialize() {
-  this.waitFor(ContentInventoryStore, PresenceStore);
+  this.waitFor(ChannelStore, ContentInventoryStore, PresenceStore, VoiceStateStore);
   items = [PresenceStore];
   this.syncWith(items, handlePresenceUpdates);
+  const items1 = [ChannelStore, VoiceStateStore];
+  this.syncWith(items1, detectAuthorLeftVoiceEntries);
+};
+prototype["isAuthorLeftVoice"] = function isAuthorLeftVoice(author_id) {
+  return set.has("" + author_id.author_id + ":" + author_id.id);
 };
 prototype["getMatchingActivity"] = function getMatchingActivity(author_id) {
   value = null;
@@ -151,9 +201,10 @@ ContentInventoryActivityStore.displayName = "ContentInventoryActivityStore";
 const contentInventoryActivityStore = new ContentInventoryActivityStore(DispatcherDefault, {
   CONNECTION_OPEN: function handleConnectionOpen() {
     map.clear();
+    set = new Set();
   },
   CONTENT_INVENTORY_SET_FEED: function handleSetContentInventoryFeed(feed) {
-    return detectMatchingActivityForEntries(feed.feed.entries).updatedKeys.size > 0;
+    return detectMatchingActivityForEntries(feed.feed.entries).updatedKeys.size > 0 || detectAuthorLeftVoiceEntries();
   },
 });
 const size = fn(2);

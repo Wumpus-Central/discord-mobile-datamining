@@ -13,7 +13,7 @@ const View = fn(17).View;
 const isNoneSubscription = fn(2176).isNoneSubscription;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let obj2 = {
   container: {
     padding: 10,
@@ -23,7 +23,7 @@ let obj2 = {
     display: "flex",
     flexDirection: "row",
     justifyContent: "center",
-    backgroundColor: fn(6049).DARK_PRIMARY_630_LIGHT_PRIMARY_230,
+    backgroundColor: fn(6052).DARK_PRIMARY_630_LIGHT_PRIMARY_230,
   },
   icon: null,
   content: null,
@@ -37,12 +37,12 @@ let obj3 = {
   display: "flex",
   flexDirection: "row",
   justifyContent: "center",
-  backgroundColor: fn(6049).DARK_PRIMARY_630_LIGHT_PRIMARY_230,
+  backgroundColor: fn(6052).DARK_PRIMARY_630_LIGHT_PRIMARY_230,
 };
-obj2.icon = { alignSelf: "center", marginLeft: 15, color: fn(6049).DARK_PRIMARY_300_LIGHT_PRIMARY_500 };
+obj2.icon = { alignSelf: "center", marginLeft: 15, color: fn(6052).DARK_PRIMARY_300_LIGHT_PRIMARY_500 };
 obj2.content = { flex: 1, paddingLeft: 10, marginRight: 15 };
-let obj4 = { alignSelf: "center", marginLeft: 15, color: fn(6049).DARK_PRIMARY_300_LIGHT_PRIMARY_500 };
-obj2.text = { color: fn(6049).DARK_PRIMARY_300_LIGHT_PRIMARY_500 };
+let obj4 = { alignSelf: "center", marginLeft: 15, color: fn(6052).DARK_PRIMARY_300_LIGHT_PRIMARY_500 };
+obj2.text = { color: fn(6052).DARK_PRIMARY_300_LIGHT_PRIMARY_500 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/SubscriptionRenewalMutationsNotice.tsx");

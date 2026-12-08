@@ -222,7 +222,7 @@ let items = [
           return sum;
         });
         const FavoriteGIFs4 = frecency_user_settings.FavoriteGIFs;
-        length = FavoriteGIFs4.toBinary(favoriteGifs.favoriteGifs).length;
+        let length = FavoriteGIFs4.toBinary(favoriteGifs.favoriteGifs).length;
         let num = 0;
         const iter = arr[Symbol.iterator]();
         const nextResult = iter.next();

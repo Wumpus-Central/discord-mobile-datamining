@@ -149,7 +149,12 @@ let closure_11 = async function _initiateAgeVerification() {
   c2 = 0;
   return (async (arg0, value) => {
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: constants.VERIFY_AGE, body: { method, vendor }, rejectWithError: true };
+    const request = {
+      url: constants.VERIFY_AGE,
+      body: { method, vendor },
+      rejectWithError: true,
+      failImmediatelyWhenRateLimited: true,
+    };
     await HTTP.post(request);
     return value.body;
   })();
@@ -169,7 +174,12 @@ let closure_13 = async function _initiateAgeVerificationV() {
   c2 = 0;
   return (async (arg0, value) => {
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: VERIFY_AGE_V2.VERIFY_AGE_V2, body: { method, vendor }, rejectWithError: true };
+    const request = {
+      url: VERIFY_AGE_V2.VERIFY_AGE_V2,
+      body: { method, vendor },
+      rejectWithError: true,
+      failImmediatelyWhenRateLimited: true,
+    };
     await HTTP.post(request);
     return value.body;
   })();
@@ -194,6 +204,7 @@ let closure_15 = async function _initiateSuspendedUserAgeVerificationV() {
       url: Endpoints.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION_V2,
       body: { token: suspendedUserToken, method, vendor },
       rejectWithError: true,
+      failImmediatelyWhenRateLimited: true,
     };
     await HTTP.post(request);
     return value.body;
@@ -325,6 +336,7 @@ let closure_18 = async function _initiateSuspendedUserAgeVerification(arg0) {
             url: closure_130_6.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION,
             body: null,
             rejectWithError: true,
+            failImmediatelyWhenRateLimited: true,
           };
           const obj5 = { token: suspendedUserToken, from_classification_id: closure_129_0, method: closure_129_1 };
           request.body = obj5;
@@ -519,7 +531,7 @@ function fetchAgeVerificationMethodsSuspendedUser() {
   };
   return HTTP.post(request);
 }
-const VerificationVendorName = fn(5843).VerificationVendorName;
+const VerificationVendorName = fn(5846).VerificationVendorName;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/AgeVerificationURLActionCreators.tsx");

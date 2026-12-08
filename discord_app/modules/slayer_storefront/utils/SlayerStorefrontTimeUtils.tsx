@@ -2,7 +2,7 @@
 import DurationsDefault from "../../../utils/Durations.tsx";
 import util from "../../../intl/index.native.tsx";
 import _modDef2174 from "../../../../_runtime/metro/02174__.js";
-import _modDef4208 from "../intl/SlayerStorefront.messages.js";
+import _modDef4210 from "../intl/SlayerStorefront.messages.js";
 import useIntervalDefault from "../../../hooks/useInterval.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -43,13 +43,13 @@ function formatLimitedOfferTimeLeft(stateFromStores) {
     } else if (hours > 0) {
       const intl2 = util.intl;
       const obj3 = { hours };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4208.PPaJSw, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4210.PPaJSw, obj3);
     } else {
       const intl = util.intl;
       const obj = { minutes: null };
       const _Math = Math;
       obj.minutes = Math.max(tmp12, 1);
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4208["7Z+aIf"], obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4210["7Z+aIf"], obj);
     }
     return formatToPlainStringResult;
   }

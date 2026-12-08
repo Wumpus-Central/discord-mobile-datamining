@@ -94,7 +94,12 @@ obj.MessageChannel = passThrough.protectPrototype("MessageChannel", ["port1", "p
 let passThrough = passThrough_mod;
 obj.MessagePort = passThrough.protectPrototype("MessagePort", ["close", "onmessage", "postMessage"]);
 let passThrough = passThrough_mod;
-obj.Document = passThrough.protectPrototype("Document", ["defaultView", "documentElement", "querySelectorAll"]);
+obj.Document = passThrough.protectPrototype("Document", [
+  "defaultView",
+  "documentElement",
+  "hasFocus",
+  "querySelectorAll",
+]);
 let passThrough = passThrough_mod;
 obj.DocumentFragment = passThrough.protectPrototype("DocumentFragment", ["querySelectorAll"]);
 let passThrough = passThrough_mod;
@@ -168,6 +173,7 @@ let passThrough = passThrough_mod;
 obj.Window = passThrough.protectWindow([
   "clearInterval",
   "closed",
+  "document",
   "length",
   "location",
   "opener",

@@ -5,7 +5,7 @@ import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/desi
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../_runtime/06967_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06970_LegacyBaseButton.js";
 import useStableCallbackDefault from "../../../hooks/useStableCallback.tsx";
 import useReorderAutoScroll from "useReorderAutoScroll.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -17,7 +17,7 @@ const useReorderAutoScrollDefault = useReorderAutoScroll;
 require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
-const createStyles = fn(5186);
+const createStyles = fn(5189);
 let closure_6 = createStyles.createStyles({
   list: { position: "relative", width: "100%" },
   item: { position: "absolute", top: 0, width: "100%" },

@@ -7,7 +7,7 @@ import findCodedLinkUrlsDefault from "findCodedLinkUrls.tsx";
 import ExperimentEmbedUtils from "../experiments/ExperimentEmbedUtils.tsx";
 import InviteTypeUtils from "../instant_invite/InviteTypeUtils.tsx";
 import Authorize from "../oauth2/Authorize.tsx";
-import keysSorter from "../../../_runtime/05825_keysSorter.js";
+import keysSorter from "../../../_runtime/05828_keysSorter.js";
 import storefrontMessageEmbedCodedLink from "../application_storefront/storefrontMessageEmbedCodedLink.tsx";
 import storefrontCodedLink2 from "../slayer_storefront/storefrontCodedLink.tsx";
 import conjureProjectLink from "../conjure/share/conjureProjectLink.tsx";
@@ -1173,6 +1173,21 @@ export function parseGameServerShareCode(target) {
   let match;
   if (str != null) {
     match = str.match(re16);
+  }
+  let tmp3;
+  if (match != null) {
+    tmp3 = match[1];
+  }
+  if (tmp3 == null) {
+    tmp3 = null;
+  }
+  return tmp3;
+}
+export function parseGameOrganizationInviteCode(target) {
+  const str = getPathsFromURL(target).primaryHostRemainingPath;
+  let match;
+  if (str != null) {
+    match = str.match(re17);
   }
   let tmp3;
   if (match != null) {

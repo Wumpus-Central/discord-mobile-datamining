@@ -45,7 +45,7 @@ export default function useUserProfileActivity(arg0) {
     if (stateFromStores2 != null) {
       const entries = stateFromStores2.entries;
       found = entries.filter((item) => {
-        length = item;
+        let length = item;
         userProfileLiveActivities = item;
         const isEntryLiveResult = userProfileLiveActivities(stateFromStores2[8]).isEntryLive(item);
         if (isEntryLiveResult) {
@@ -59,8 +59,8 @@ export default function useUserProfileActivity(arg0) {
               tmp6 = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(8737).isMatchingListeningActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(8737);
+                  result = userProfileLiveActivities(8745).isMatchingListeningActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(8745);
                 }
                 return result;
               });
@@ -71,8 +71,8 @@ export default function useUserProfileActivity(arg0) {
               result = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(8737).isMatchingWatchActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(8737);
+                  result = userProfileLiveActivities(8745).isMatchingWatchActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(8745);
                 }
                 return result;
               });

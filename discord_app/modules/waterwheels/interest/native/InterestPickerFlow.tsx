@@ -106,12 +106,14 @@ export default function InterestPickerFlow(onComplete) {
       obj2.selected = selected;
       return AnalyticsUtilsDefault.track(AnalyticEvents.WATERWHEELS_INTEREST_PICKER_TILE_TOGGLE, obj2);
     };
-    obj4.onSearch = function onSearch(query_length, result_count) {
+    obj4.onSearch = function onSearch(arg0) {
+      ({ query, resultCount } = arg0);
       const obj2 = {};
       const merged = Object.assign(memo);
-      obj2.query_length = query_length;
-      obj2.result_count = result_count;
-      obj2.no_results = 0 === result_count;
+      obj2.query = query;
+      obj2.query_length = query.length;
+      obj2.result_count = resultCount;
+      obj2.no_results = 0 === resultCount;
       return AnalyticsUtilsDefault.track(AnalyticEvents.WATERWHEELS_INTEREST_PICKER_SEARCH, obj2);
     };
     obj4.onContinue = function onContinue(pick_ids) {

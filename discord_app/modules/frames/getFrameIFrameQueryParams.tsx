@@ -1,6 +1,6 @@
 // discord_app/modules/frames/getFrameIFrameQueryParams.tsx
 import DiscordEnvironment from "../activities/DiscordEnvironment.tsx";
-import _mod19833 from "../../../_runtime/metro/19833__.js";
+import _mod19846 from "../../../_runtime/metro/19846__.js";
 import getFrameLaunchContextQueryParamsDefault from "utils/getFrameLaunchContextQueryParams.tsx";
 import getFrameSurfaceQueryParamsDefault from "utils/getFrameSurfaceQueryParams.tsx";
 import FrameTraceGrantStore from "timing/FrameTraceGrantStore.tsx";
@@ -25,9 +25,9 @@ export default function getFrameIFrameQueryParams(data, platform, arg2) {
 }
 export function useFrameIFrameQueryParams(data, platform) {
   items = [data.data.url];
-  const memoOne = _mod19833.useMemoOne(() => DiscordEnvironment.getDiscordEnvQueryParams(), items);
+  const memoOne = _mod19846.useMemoOne(() => DiscordEnvironment.getDiscordEnvQueryParams(), items);
   const items1 = [data.data.proxyTicket];
-  const memoOne1 = _mod19833.useMemoOne(() => grant.getGrant(), items1);
+  const memoOne1 = _mod19846.useMemoOne(() => grant.getGrant(), items1);
   let discordEnvQueryParams = memoOne;
   if (memoOne === undefined) {
     discordEnvQueryParams = DiscordEnvironment.getDiscordEnvQueryParams();

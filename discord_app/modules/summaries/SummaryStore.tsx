@@ -27,18 +27,20 @@ function handleQuickSwitcherUpdate() {
     }
     return tmp;
   });
-  closure_24 = found.map((record) => record.record.id);
+  closure_26 = found.map((record) => record.record.id);
 }
-const SUMMARY_POLL_INTERVAL = fn(11601).SUMMARY_POLL_INTERVAL;
+const SUMMARY_POLL_INTERVAL = fn(11610).SUMMARY_POLL_INTERVAL;
 let obj = { FETCHING: "fetching", OK: "ok", ERROR: "error" };
 const dependencyMap2 = {};
 const dependencyMap3 = {};
-let closure_20 = {};
+let c20 = null;
+let channelId = null;
+let closure_22 = {};
 let items = [];
 let reduced = {};
 let obj2 = { status: obj.OK, lastRequest: null, lastResponse: null };
-let closure_24 = [];
-let closure_25 = [];
+let closure_26 = [];
+let closure_27 = [];
 const PersistedStore = initializeDefault.PersistedStore;
 class SummaryStore extends PersistedStore {}
 const prototype = SummaryStore.prototype;
@@ -91,7 +93,7 @@ prototype["topSummaries"] = function topSummaries() {
 prototype["summaries"] = function summaries(channelId) {
   let tmp = dependencyMap2[channelId];
   if (tmp == null) {
-    tmp = closure_25;
+    tmp = closure_27;
   }
   return tmp;
 };
@@ -127,7 +129,7 @@ prototype["selectedSummary"] = function selectedSummary(channel_id) {
 prototype["summaryFeedback"] = function summaryFeedback(arg0) {
   let tmp = null;
   if (null != arg0) {
-    tmp = closure_20[arg0.id];
+    tmp = closure_22[arg0.id];
   }
   return tmp;
 };
@@ -227,7 +229,7 @@ prototype["defaultChannelIds"] = function defaultChannelIds(numChannels) {
   items = [];
   let combined = items;
   if (withQuickSwitcher) {
-    combined = items.concat(closure_24);
+    combined = items.concat(closure_26);
   }
   let combined1 = combined;
   if (withChannelAffinities) {
@@ -254,7 +256,10 @@ prototype["defaultChannelIds"] = function defaultChannelIds(numChannels) {
   return found1.slice(0, num);
 };
 prototype["visibleSummaryIndex"] = function visibleSummaryIndex() {
-  return findIndexResult;
+  return c5;
+};
+prototype["topVisibleMessage"] = function topVisibleMessage() {
+  return c20;
 };
 SummaryStore.persistKey = "SummaryStore";
 obj2 = {
@@ -262,9 +267,21 @@ obj2 = {
     return false;
   },
   CHANNEL_SELECT(channelId) {
-    channelId = undefined;
+    channelId = channelId.channelId;
+    let channelId1;
     if (obj != null) {
-      channelId = obj.channelId;
+      channelId1 = obj.channelId;
+    }
+    let tmp4 = channelId;
+    if (channelId == null) {
+      tmp4 = null;
+    }
+    if (channelId !== tmp4) {
+      if (channelId == null) {
+        channelId = null;
+      }
+      c5 = null;
+      c20 = null;
     }
   },
   TOGGLE_TOPICS_BAR() {
@@ -284,7 +301,7 @@ obj2 = {
         }
         const items1 = [];
         HermesBuiltin.arraySpread(items, 0);
-        findIndexResult = items1.findIndex((id) => {
+        let findIndexResult = items1.findIndex((id) => {
           id = undefined;
           if (summaryFromServer != null) {
             id = summaryFromServer.id;
@@ -416,8 +433,9 @@ obj2 = {
     if (null != tmp3) {
       if (obj.channelId === channelId.channelId) {
         if (null != obj.summaryId) {
+          let findIndexResult;
           if (dependencyMap2[obj.channelId] != null) {
-            obj2.findIndex((id) => {
+            findIndexResult = obj2.findIndex((id) => {
               summaryId = undefined;
               if (summaryId != null) {
                 summaryId = summaryId.summaryId;
@@ -425,18 +443,22 @@ obj2 = {
               return id.id === summaryId;
             });
           }
+          c5 = findIndexResult;
         }
       }
     }
   },
-  UPDATE_VISIBLE_MESSAGES(arg0) {
-    closure_0 = arg0;
-    const channelId = SelectedChannelStore.getChannelId();
-    if (null != channelId) {
+  UPDATE_VISIBLE_MESSAGES(channelId) {
+    closure_0 = channelId;
+    channelId = SelectedChannelStore.getChannelId();
+    if (channelId !== channelId.channelId) {
+      return false;
+    } else if (null != channelId) {
+      const topVisibleMessage = channelId.topVisibleMessage;
       if (null != obj) {
         if (obj.channelId === channelId) {
           if (null != obj.summaryId) {
-            findIndexResult = undefined;
+            let findIndexResult;
             if (dependencyMap2[obj.channelId] != null) {
               findIndexResult = obj2.findIndex((id) => {
                 summaryId = undefined;
@@ -498,7 +520,7 @@ obj2 = {
   SET_SUMMARY_FEEDBACK(arg0) {
     ({ summary, rating } = arg0);
     if (null != rating) {
-      closure_20[summary.id] = rating;
+      closure_22[summary.id] = rating;
     } else {
       const id = summary.id;
       delete tmp2[tmp];
@@ -570,18 +592,18 @@ obj2 = {
       const first = tmp[0];
       obj = error(12);
       const chainResult = error(12).chain(
-        tmp[1].map((item) => lastReceivedAt(11603).createSummaryFromServer(item, first)),
+        tmp[1].map((item) => lastReceivedAt(11612).createSummaryFromServer(item, first)),
       );
       const sortByResult = error(12)
-        .chain(tmp[1].map((item) => lastReceivedAt(11603).createSummaryFromServer(item, first)))
+        .chain(tmp[1].map((item) => lastReceivedAt(11612).createSummaryFromServer(item, first)))
         .sortBy((startId) => error(11).extractTimestamp(startId.startId));
       const reversed = error(12)
-        .chain(tmp[1].map((item) => lastReceivedAt(11603).createSummaryFromServer(item, first)))
+        .chain(tmp[1].map((item) => lastReceivedAt(11612).createSummaryFromServer(item, first)))
         .sortBy((startId) => error(11).extractTimestamp(startId.startId))
         .takeRight(75)
         .reverse();
       const takeRightResult = error(12)
-        .chain(tmp[1].map((item) => lastReceivedAt(11603).createSummaryFromServer(item, first)))
+        .chain(tmp[1].map((item) => lastReceivedAt(11612).createSummaryFromServer(item, first)))
         .sortBy((startId) => error(11).extractTimestamp(startId.startId))
         .takeRight(75);
       acc[first] = reversed.filter((item) => Object.keys(item).length > 0).value();
@@ -672,7 +694,7 @@ obj2 = {
     closure_19 = {};
   },
   DELETE_SUMMARY(summary) {
-    const channelId = summary.summary.channelId;
+    channelId = summary.summary.channelId;
     items = dependencyMap2[channelId];
     if (items == null) {
       items = [];

@@ -10,35 +10,39 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import AgeVerificationStore from "../AgeVerificationStore.tsx";
 
 require = fn;
-const AgeVerificationConstants = fn(5843);
+const AgeVerificationConstants = fn(5846);
 ({ VERIFICATION_METHOD_TITLE_MAP: metroImportDefault, VerificationMethod: closure_8 } = AgeVerificationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_assurance/hooks/useAgeVerificationMethods.tsx");
 
 export default function useAgeVerificationMethods(onGoogleWalletSelect) {
   onGoogleWalletSelect = onGoogleWalletSelect.onGoogleWalletSelect;
-  let initiateAgeVerification;
-  first = undefined;
-  _slicedToArray = undefined;
+  let rateLimited;
+  let first;
+  noop = undefined;
   ({ onClose, classificationId } = onGoogleWalletSelect);
   items = [AgeVerificationStore];
-  const stateFromStoresObject = onGoogleWalletSelect(initiateAgeVerification[5]).useStateFromStoresObject(
-    items,
-    () => ({ methods: AgeVerificationStore.methods, loading: AgeVerificationStore.loading }),
-  );
+  const stateFromStoresObject = onGoogleWalletSelect(rateLimited[5]).useStateFromStoresObject(items, () => ({
+    methods: AgeVerificationStore.methods,
+    loading: AgeVerificationStore.loading,
+  }));
   const methods = stateFromStoresObject.methods;
-  let obj = onGoogleWalletSelect(initiateAgeVerification[5]);
-  let obj2 = onGoogleWalletSelect(initiateAgeVerification[6]);
-  initiateAgeVerification = obj2.useInitiateAgeVerification({
+  let obj = onGoogleWalletSelect(rateLimited[5]);
+  let obj2 = onGoogleWalletSelect(rateLimited[6]);
+  const initiateAgeVerification1 = obj2.useInitiateAgeVerification({
     onComplete: onClose,
-    entryPoint: onGoogleWalletSelect(initiateAgeVerification[7]).AgeVerificationModalEntryPoint.EXPRESSIVE_GET_STARTED,
+    entryPoint: onGoogleWalletSelect(rateLimited[7]).AgeVerificationModalEntryPoint.EXPRESSIVE_GET_STARTED,
     shouldShowExpressiveModal: true,
     classificationId,
-  }).initiateAgeVerification;
-  [first, _slicedToArray] = noop.useState(false);
+  });
+  rateLimited = initiateAgeVerification1.rateLimited;
+  const initiateAgeVerification = initiateAgeVerification1.initiateAgeVerification;
+  const tmp3 = first(noop.useState(false), 2);
+  first = tmp3[0];
+  noop = tmp3[1];
   const effect = noop.useEffect(() => {
     c0 = false;
-    let result = onGoogleWalletSelect(initiateAgeVerification[8]).checkGoogleWalletAvailable();
+    let result = onGoogleWalletSelect(rateLimited[8]).checkGoogleWalletAvailable();
     result.then((result) => {
       if (!c0) {
         const obj2 = { name: MetricEvents.MetricEvents.GOOGLE_WALLET_AVAILABILITY_CHECK, tags: null };
@@ -50,7 +54,7 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
           result = GoogleWalletExperiment.isGoogleWalletEnabled("age_verification_methods");
           const tmp4Result = GoogleWalletExperiment;
         }
-        closure_4(result);
+        closure_5(result);
       }
     });
     return () => {
@@ -63,10 +67,10 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
       const ageVerificationMethods = AgeVerificationURLActionCreators.getAgeVerificationMethods();
     }
   }, items1);
-  const items2 = [methods, first, onGoogleWalletSelect, initiateAgeVerification];
+  const items2 = [methods, first, onGoogleWalletSelect, initiateAgeVerification, rateLimited];
   let obj3 = {
     onComplete: onClose,
-    entryPoint: onGoogleWalletSelect(initiateAgeVerification[7]).AgeVerificationModalEntryPoint.EXPRESSIVE_GET_STARTED,
+    entryPoint: onGoogleWalletSelect(rateLimited[7]).AgeVerificationModalEntryPoint.EXPRESSIVE_GET_STARTED,
     shouldShowExpressiveModal: true,
     classificationId,
   };
@@ -79,13 +83,13 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
           if (null == closure_1_7[id]) {
             return null;
           } else {
-            let obj = { id, title: null, description: null, onClick: null };
+            let obj = { id, title: null, description: null, onClick: null, disabled: null };
             ({ title, description } = tmp);
-            const intl = onGoogleWalletSelect(1113).intl;
+            const intl = onGoogleWalletSelect(disabled[13]).intl;
             obj.title = intl.string(title);
-            const intl2 = onGoogleWalletSelect(1113).intl;
+            const intl2 = onGoogleWalletSelect(disabled[13]).intl;
             obj.description = intl2.string(description);
-            closure_1 = first(function* (arg0) {
+            closure_1 = initiateAgeVerification(function* (arg0) {
               if (c1 === 2) {
                 c1 = 3;
                 throw new TypeError("Generator functions may not be called on executing generators");
@@ -101,7 +105,7 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
               } else {
                 try {
                   c1 = 2;
-                  if (0 === v1) {
+                  if (0 === c2) {
                     if (arg0 === 1) {
                       c1 = 3;
                       throw value;
@@ -110,16 +114,16 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      const obj5 = id(5844);
+                      const obj5 = id(5847);
                       const result = obj5.trackAgeVerificationModalClicked(
                         id,
-                        id(5844).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY,
-                        id(5844).AgeVerificationModalCta.METHOD_SELECT,
+                        id(5847).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY,
+                        id(5847).AgeVerificationModalCta.METHOD_SELECT,
                         id,
                       );
-                      v1 = 1;
+                      c2 = 1;
                       c1 = 1;
-                      const obj4 = { value: v1(id), done: false };
+                      const obj4 = { value: closure_1_3(id), done: false };
                       return obj4;
                     }
                   } else if (arg0 === 1) {
@@ -149,6 +153,7 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
               }
               return applyArgumentsResult;
             };
+            obj.disabled = disabled;
             return obj;
           }
         });
@@ -160,23 +165,19 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
       if (first) {
         if (null != onGoogleWalletSelect) {
           if (null != metroImportDefault[constants.GOOGLE_WALLET]) {
-            let obj = { id: tmp3.GOOGLE_WALLET, title: null, description: null, onClick: null };
+            let obj = { id: tmp3.GOOGLE_WALLET, title: null, description: null, disabled: false, onClick: null };
             let intl = util.intl;
             obj.title = intl.string(tmp4.title);
             let intl2 = util.intl;
             obj.description = intl2.string(tmp4.description);
             obj.onClick = function onClick(modalSessionId) {
-              const obj = methods(initiateAgeVerification[9]);
-              obj.increment({
-                name: onGoogleWalletSelect(initiateAgeVerification[10]).MetricEvents.GOOGLE_WALLET_METHOD_SELECTED,
-              });
-              const obj2 = {
-                name: onGoogleWalletSelect(initiateAgeVerification[10]).MetricEvents.GOOGLE_WALLET_METHOD_SELECTED,
-              };
-              const result = onGoogleWalletSelect(initiateAgeVerification[7]).trackAgeVerificationModalClicked(
+              const obj = methods(rateLimited[9]);
+              obj.increment({ name: onGoogleWalletSelect(rateLimited[10]).MetricEvents.GOOGLE_WALLET_METHOD_SELECTED });
+              const obj2 = { name: onGoogleWalletSelect(rateLimited[10]).MetricEvents.GOOGLE_WALLET_METHOD_SELECTED };
+              const result = onGoogleWalletSelect(rateLimited[7]).trackAgeVerificationModalClicked(
                 modalSessionId,
-                onGoogleWalletSelect(initiateAgeVerification[7]).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY,
-                onGoogleWalletSelect(initiateAgeVerification[7]).AgeVerificationModalCta.METHOD_SELECT,
+                onGoogleWalletSelect(rateLimited[7]).AgeVerificationModalVersion.EXPRESSIVE_PRIMARY,
+                onGoogleWalletSelect(rateLimited[7]).AgeVerificationModalCta.METHOD_SELECT,
                 constants.GOOGLE_WALLET,
               );
               closure_1_0();

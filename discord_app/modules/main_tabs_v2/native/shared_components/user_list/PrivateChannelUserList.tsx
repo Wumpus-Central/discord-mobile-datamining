@@ -89,7 +89,7 @@ export default noop.memo(function PrivateChannelUserList(channelId) {
   }
   ownerId = tmp6;
   if (flag2) {
-    let tmp8 = tmp(tmp2[13])({ useNitroCapExperiment: true });
+    let tmp8 = tmp(tmp2[13])();
   } else {
     tmp8 = flag2;
   }

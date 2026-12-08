@@ -50,7 +50,7 @@ export function getIgnoreMenuItem(arg0, isBlocked) {
       obj.label = string(t.ytCpKs);
       obj.action = function action() {
         const obj = ActionSheetActionCreatorsDefault;
-        const tmp = asyncRequireImpl(11658, dependencyMap.paths);
+        const tmp = asyncRequireImpl(11667, dependencyMap.paths);
         obj.openLazy(
           tmp,
           metroImportDefault,
@@ -100,7 +100,7 @@ export function getBlockMenuItem(arg0, isBlocked) {
     obj.label = intl.string(util.t.l4Emac);
     obj.action = function action() {
       const obj = ActionSheetActionCreatorsDefault;
-      const tmp = asyncRequireImpl(11655, dependencyMap.paths);
+      const tmp = asyncRequireImpl(11664, dependencyMap.paths);
       obj.openLazy(
         tmp,
         timestampProducer,
@@ -135,7 +135,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
       constants({ action: "REPORT", analyticsLocations });
       if (user.bot) {
         const obj4 = ActionSheetActionCreatorsDefault;
-        const tmp18 = asyncRequireImpl(15662, dependencyMap.paths);
+        const tmp18 = asyncRequireImpl(15675, dependencyMap.paths);
         const obj5 = { user, entrypoint, contextualGuildId, contextualChannelId };
         obj4.openLazy(tmp18, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj5, "replaceAll");
       } else {

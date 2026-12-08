@@ -101,10 +101,10 @@ prototype["getStripe"] = function getStripe(arg0) {
     if (null != value) {
       return value;
     }
-    await tmp2(5954).getStripe(tmp5);
+    await tmp2(5957).getStripe(tmp5);
     closure_128_1 = value;
     if (null == closure_128_1) {
-      throw tmp5(5940).failBillingConfirmation("payment_confirmation", "Stripe cannot be null on a redirect.");
+      throw tmp5(5943).failBillingConfirmation("payment_confirmation", "Stripe cannot be null on a redirect.");
     }
     const stripeByMerchantAccountId = closure_129_1.stripeByMerchantAccountId;
     const result = stripeByMerchantAccountId.set(closure_128_0, closure_128_1);
@@ -148,10 +148,10 @@ prototype["getStripeRedirect"] = function getStripeRedirect(arg0) {
     const paymentIntent = closure_129_4.paymentIntent;
     const error = closure_129_4.error;
     if (null != error) {
-      throw _var(5940).failBillingConfirmation("payment_confirmation", error);
+      throw _var(5943).failBillingConfirmation("payment_confirmation", error);
     }
     if (null == paymentIntent) {
-      throw _var(5940).failBillingConfirmation(
+      throw _var(5943).failBillingConfirmation(
         "payment_confirmation",
         "paymentIntent not available with successful api call",
       );
@@ -164,7 +164,7 @@ prototype["getStripeRedirect"] = function getStripeRedirect(arg0) {
       }
     }
     if (null == url) {
-      throw _var(5940).failBillingConfirmation("payment_confirmation", "confirm payment did not return a redirect url");
+      throw _var(5943).failBillingConfirmation("payment_confirmation", "confirm payment did not return a redirect url");
     }
     return paymentIntent.next_action.redirect_to_url.url;
   })();
@@ -266,10 +266,10 @@ prototype["confirmDirectPaymentSource"] = function confirmDirectPaymentSource(ar
     const paymentIntent = closure_128_5.paymentIntent;
     const error = closure_128_5.error;
     if (null != error) {
-      throw tmp2(5940).failBillingConfirmation("payment_confirmation", error);
+      throw tmp2(5943).failBillingConfirmation("payment_confirmation", error);
     }
     if (null == paymentIntent) {
-      throw tmp2(5940).failBillingConfirmation(
+      throw tmp2(5943).failBillingConfirmation(
         "payment_confirmation",
         "paymentIntent not available with successful stripe call",
       );
