@@ -1,15 +1,9 @@
 // _runtime/metro/05470__.js
-import identity from "../00549_identity.js";
-import _mod668 from "00668__.js";
-import constant from "../05471_constant.js";
+import shortOut from "../05471_shortOut.js";
+import overRest from "../05475_overRest.js";
+import flatten from "../05477_flatten.js";
 
-if (_mod668) {
-  let fn = (arg0, arg1) => {
-    const obj = { configurable: true, enumerable: false, value: constant(arg1), writable: true };
-    return _mod668(arg0, "toString", obj);
-  };
-} else {
-  fn = identity;
+export default function flatRest(arg0) {
+  const tmp = shortOut;
+  return tmp(overRest(arg0, undefined, flatten), "" + arg0);
 }
-
-export default fn;

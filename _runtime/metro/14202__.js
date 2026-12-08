@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/vc_effects/min/premium",
+  httpServerLocation: "/assets/images/vc_effects/min/basic",
   scales: [1],
-  hash: "d8addf2cf3b9de39530496e7ab672bd7",
-  name: "FrameEffect02_3",
+  hash: "281fe6dd23d2ea4f7accfc2e1b9a7a0b",
+  name: "FrameEffect10_1",
   type: "lottiejson",
 });

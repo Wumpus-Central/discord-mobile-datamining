@@ -1,23 +1,33 @@
 // _runtime/metro/07060__.js
-import reanimatedWrapper from "../07011_reanimatedWrapper.js";
+import _mod19 from "00019__.js";
 
-require = arg1;
-const dependencyMap = arg6;
+let useMemo = _mod19.useMemo;
 
-export function createLastUpdateEventMap() {
-  const Worklets = reanimatedWrapper.Worklets;
-  let createShareable;
-  if (Worklets != null) {
-    createShareable = Worklets.createShareable;
-  }
-  if (undefined !== createShareable) {
-    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
-      if (undefined !== reanimatedWrapper.Reanimated) {
-        const Worklets2 = reanimatedWrapper.Worklets;
-        const _Map = Map;
-        const map = new Map();
-        return Worklets2.createShareable(reanimatedWrapper.Worklets.UIRuntimeId, map);
-      }
-    }
-  }
+export function useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated) {
+  closure_0 = arg0;
+  closure_1 = memoizedGestureCallbacks;
+  useMemo = disableReanimated;
+  const tmp = useMemo(() => ({ lastUpdateEvent: "isArray" }), []);
+  closure_3 = tmp;
+  items = [arg0, memoizedGestureCallbacks, , , ,];
+  ({
+    changeEventCalculator: arr[2],
+    dispatchesAnimatedEvents: arr[3],
+    fillInDefaultValues: arr[4],
+  } = disableReanimated);
+  items[5] = tmp;
+  return useMemo(
+    () => (arg0) => {
+      closure_0(closure_1[1]).eventHandler(
+        closure_1_0,
+        arg0,
+        memoizedGestureCallbacks,
+        disableReanimated.changeEventCalculator,
+        closure_1_3,
+        disableReanimated.dispatchesAnimatedEvents,
+        disableReanimated.fillInDefaultValues,
+      );
+    },
+    items,
+  );
 }

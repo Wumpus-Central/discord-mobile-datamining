@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 18,
-  height: 18,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "e2f6bbe23164693b426cb75b31cf1fd8",
-  name: "ic_add_18px",
+  hash: "3cb1cd2fa7a6da13fc0880992d84830f",
+  name: "ChevronLargeDownIcon",
   type: "png",
 });

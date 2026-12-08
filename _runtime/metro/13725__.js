@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/hub/native/images",
-  width: 48,
-  height: 48,
+  width: 120,
+  height: 80,
   scales: [2, 3],
-  hash: "c0ad0e7adefed3e2ebad52c7f4beb394",
-  name: "progress-setup",
+  hash: "8a1b4cbcf69c94f39bb256787c4e1df8",
+  name: "search_empty_state",
   type: "png",
 });

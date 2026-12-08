@@ -370,7 +370,7 @@ if (null) {
             wrapFn: "Array",
             target: "formatToPlainString",
             type: "defineProperty",
-            listener: "nl-SR",
+            listener: "bikini",
           };
           obj.target = this;
           obj.type = global;
@@ -403,7 +403,7 @@ if (null) {
             wrapFn: "Array",
             target: "formatToPlainString",
             type: "defineProperty",
-            listener: "nl-SR",
+            listener: "bikini",
           };
           obj.target = this;
           obj.type = global;

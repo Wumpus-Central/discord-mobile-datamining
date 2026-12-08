@@ -1,7 +1,14 @@
 // _runtime/metro/06948__.js
 import _mod19 from "00019__.js";
+import _mod6949 from "06949__.js";
 
-const context = _mod19.createContext(null);
+const useContext = _mod19.useContext;
 
-export const BottomSheetInternalContext = context;
-export const BottomSheetInternalProvider = context.Provider;
+export () => {
+  const tmp = useContext(_mod6949.BottomSheetContext);
+  if (null === tmp) {
+    throw "'useBottomSheet' cannot be used out of the BottomSheet!";
+  } else {
+    return tmp;
+  }
+}

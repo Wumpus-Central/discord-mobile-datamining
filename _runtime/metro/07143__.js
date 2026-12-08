@@ -1,4 +1,9 @@
 // _runtime/metro/07143__.js
-import _modDef7144 from "07144__.js";
+import _mod17 from "00017__.js";
 
-export default _modDef7144;
+const StyleSheet = _mod17.StyleSheet;
+
+export const styles = StyleSheet.create({
+  container: StyleSheet.absoluteFillObject,
+  background: { backgroundColor: "white", borderRadius: 15 },
+});

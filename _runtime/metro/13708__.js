@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/hub/native/images",
-  width: 88,
-  height: 80,
+  width: 48,
+  height: 48,
   scales: [2, 3],
-  hash: "d719145f0510a722efd9724a4e3cf026",
-  name: "verify-email",
+  hash: "0db4da8dac0e26e0d009b14554942b38",
+  name: "study",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/voice_panel/native/images",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
-  scales: [2, 3, 4],
-  hash: "10d4fca455cecd708fd329431845cd33",
-  name: "deafen",
+  scales: [2, 3],
+  hash: "7130af78aa8ba064d8c79243ff2e60a2",
+  name: "MobilePhoneXIcon",
   type: "png",
 });

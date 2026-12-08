@@ -1,0 +1,13 @@
+// _runtime/metro/18686__.js
+import registerAsset from "01119__.js";
+
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "341401c9f234b8aff9bd7d65825d3b0f",
+  name: "SoundboardNewIcon-primary",
+  type: "png",
+});

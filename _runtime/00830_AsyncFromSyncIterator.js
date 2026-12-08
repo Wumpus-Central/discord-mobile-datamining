@@ -302,7 +302,7 @@ let closure_8 = async function _instrumentStream(arg0) {
                 responseTimestamp: 0,
                 promptTokens: "isArray",
                 completionTokens: "backgroundColor",
-                totalTokens: "create",
+                totalTokens: "split",
                 chatCompletionToolCalls: {},
                 responsesApiToolCalls: [],
               };
@@ -1056,7 +1056,7 @@ let closure_8 = async function _instrumentStream(arg0) {
                   );
                   closure_146_0.setAttributes(obj70);
                 }
-                length = closure_146_1;
+                let length = closure_146_1;
                 if (closure_146_1) {
                   length = closure_146_2.responseTexts.length;
                 }

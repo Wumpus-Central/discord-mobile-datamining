@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 138,
-  height: 45,
+  width: 27,
+  height: 31,
   scales: [1],
-  hash: "d5204607c3acbe261abaacdaba3fc686",
-  name: "img_nitro_subheader_mobile",
+  hash: "b43d05287a43a4a18c5b1731e54263d2",
+  name: "img_wumpus_lightro",
   type: "png",
 });

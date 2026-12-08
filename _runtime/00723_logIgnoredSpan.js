@@ -25,7 +25,7 @@ export function reparentChildSpans(spans, parent_span_id) {
   }
 }
 export function shouldIgnoreSpan(timestamp, ignoreSpans) {
-  length = undefined;
+  let length;
   if (ignoreSpans != null) {
     length = ignoreSpans.length;
   }

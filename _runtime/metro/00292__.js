@@ -305,7 +305,7 @@ const items = [
         },
       };
       if (obj3.shouldPressibilityUseW3CPointerEventsForHover()) {
-        const obj4 = { onPointerEnter: "text", onPointerLeave: "pos" };
+        const obj4 = { onPointerEnter: "fill", onPointerLeave: "AnalyticEvents" };
         const _config = this._config;
         const onHoverIn = _config.onHoverIn;
         const onHoverOut = _config.onHoverOut;

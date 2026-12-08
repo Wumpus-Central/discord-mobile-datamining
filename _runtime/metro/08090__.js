@@ -1,13 +1,12 @@
 // _runtime/metro/08090__.js
-import _modDef8080 from "08080__.js";
+import _modDef8087 from "08087__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
-import noop from "00019__.js";
 
-const FeDropShadow = importDefault;
+const FeComponentTransfer = arg1;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -26,16 +25,14 @@ function _isNativeReflectConstruct() {
     return _isNativeReflectConstruct();
   } catch (err) {}
 }
-const jsxProd = fn(21);
-({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-class FeDropShadow {
+class FeComponentTransfer {
   constructor() {
     self = this;
-    tmp = c2(this, FeDropShadow);
+    tmp = c2(this, FeComponentTransfer);
     tmp2 = closure_4;
-    obj = closure_4(FeDropShadow);
+    obj = closure_4(FeComponentTransfer);
     tmp3 = closure_3;
-    if (closure_8()) {
+    if (hasOwnProperty()) {
       tmp7 = globalThis;
       _Reflect = Reflect;
       tmp8 = arguments;
@@ -48,39 +45,17 @@ class FeDropShadow {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeDropShadow, _modDef8080);
+_inherits(FeComponentTransfer, _modDef8087);
 const entry = {
   key: "render",
   value: function render() {
-    const self = this;
-    const props = this.props;
-    const _in = props.in;
-    let str = "SourceGraphic";
-    if (undefined !== _in) {
-      str = _in;
-    }
-    const obj = { children: null };
-    ({ dx, dy, result } = props);
-    items = [
-      timestampProducer(FeDropShadow(8091), { in: str, stdDeviation: props.stdDeviation }),
-      timestampProducer(FeDropShadow(8093), { dx, dy, result: "offsetblur" }),
-      timestampProducer(FeDropShadow(8095), {
-        floodColor: self.props.floodColor,
-        floodOpacity: self.props.floodOpacity,
-      }),
-      timestampProducer(FeDropShadow(8084), { in2: "offsetblur", operator: "in" }),
-    ];
-    const obj3 = { result, children: null };
-    const items1 = [timestampProducer(FeDropShadow(8099), {}), timestampProducer(FeDropShadow(8099), { in: str })];
-    obj3.children = items1;
-    items[4] = metroImportDefault(FeDropShadow(8097), obj3);
-    obj.children = items;
-    return metroImportDefault(noop.Fragment, obj);
+    const result = FeComponentTransfer(8064).warnUnimplementedFilter();
+    return null;
   },
 };
-let items = [entry];
-const importDefaultResultResult = _createClass(FeDropShadow, items);
-importDefaultResultResult.displayName = "FeDropShadow";
+const items = [entry];
+const importDefaultResultResult = _createClass(FeComponentTransfer, items);
+importDefaultResultResult.displayName = "FeComponentTransfer";
 const merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
 importDefaultResultResult.defaultProps = {};
 

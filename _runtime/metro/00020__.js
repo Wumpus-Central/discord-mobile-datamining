@@ -389,17 +389,17 @@ export const Children = {
       items = [];
       c2 = 0;
       mapIntoArray(element, items, "", "", (arg0) => {
-        const call = f79257.call;
+        const call = f79337.call;
         closure_2 = tmp3 + 1;
-        return typeof call === "unknown" ? f79257(arg0, +closure_2) : call(closure_1_1, arg0, +closure_2);
+        return typeof call === "unknown" ? f79337(arg0, +closure_2) : call(closure_1_1, arg0, +closure_2);
       });
       return items;
     }
   },
   forEach(element, arg1, arg2) {
-    const f79255 = function() {
+    const f79335 = function() {
       const self = this;
-      const apply = f79255.apply;
+      const apply = f79335.apply;
       if (typeof apply === "unknown") {
         HermesBuiltin.applyArguments(self);
       } else {
@@ -410,9 +410,9 @@ export const Children = {
     if (null != element) {
       c2 = 0;
       mapIntoArray(element, [], "", "", (arg0) => {
-        const call = f79257.call;
+        const call = f79337.call;
         closure_2 = tmp3 + 1;
-        return typeof call === "unknown" ? f79257(arg0, +closure_2) : call(closure_1_1, arg0, +closure_2);
+        return typeof call === "unknown" ? f79337(arg0, +closure_2) : call(closure_1_1, arg0, +closure_2);
       });
     }
   },
@@ -423,23 +423,23 @@ export const Children = {
     if (null != element) {
       c2 = 0;
       mapIntoArray(element, [], "", "", (arg0) => {
-        const call = f79257.call;
+        const call = f79337.call;
         closure_2 = tmp3 + 1;
-        return typeof call === "unknown" ? f79257(arg0, +closure_2) : call(closure_1_1, arg0, +closure_2);
+        return typeof call === "unknown" ? f79337(arg0, +closure_2) : call(closure_1_1, arg0, +closure_2);
       });
     }
     return closure_0;
   },
   toArray(element) {
-    const f79257 = (arg0) => arg0;
+    const f79337 = (arg0) => arg0;
     let items1 = element;
     if (null != element) {
       items = [];
       closure_2 = 0;
       mapIntoArray(element, items, "", "", (arg0) => {
-        const call = f79257.call;
+        const call = f79337.call;
         closure_2 = tmp3 + 1;
-        return typeof call === "unknown" ? f79257(arg0, +closure_2) : call(closure_1_1, arg0, +closure_2);
+        return typeof call === "unknown" ? f79337(arg0, +closure_2) : call(closure_1_1, arg0, +closure_2);
       });
       items1 = items;
     }

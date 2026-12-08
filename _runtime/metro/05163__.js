@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/burst_reactions",
+  httpServerLocation: "/assets/images/burst_reactions/mobile/fullscreen",
   scales: [1],
-  hash: "4841a56e2c6bd8ce1e9a052520296d0b",
-  name: "BurstReaction_Whirlwind_v01_Lottie",
+  hash: "1acfc45f5899b12b089e6abb448583b2",
+  name: "SuperReactions_Mobile_Send_Spotlight_v1",
   type: "lottiejson",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 32,
-  height: 32,
+  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
+  width: 120,
+  height: 96,
   scales: [2, 3],
-  hash: "15492a52206e63f9d08f70b19c6b74cb",
-  name: "ic_nitro_basic_wheel_gradient",
+  hash: "f9c127df442a3e2592e404fc380b1a52",
+  name: "img_search_empty_darker",
   type: "png",
 });

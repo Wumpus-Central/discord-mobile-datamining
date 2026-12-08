@@ -5,7 +5,7 @@ export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ub3RpZmljYXRpb25z",
   scales: [1],
-  hash: "da010650fa4bc0a9b77d9e0c105bc195",
-  name: "uk.messages.da010650fa4bc0a9b77d9e0c105bc195.compiled.messages",
+  hash: "c302aaf20b0c52ca34ec5d100549f16b",
+  name: "th.messages.c302aaf20b0c52ca34ec5d100549f16b.compiled.messages",
   type: "jsona",
 });

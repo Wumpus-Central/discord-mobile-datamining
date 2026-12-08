@@ -469,7 +469,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "text", contentType: "pos" };
+              obj2 = { data: "fill", contentType: "AnalyticEvents" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

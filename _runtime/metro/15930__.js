@@ -1,7 +1,11 @@
 // _runtime/metro/15930__.js
-import _mod15928 from "15928__.js";
+import _mod15923 from "15923__.js";
 
-export default (arr, arg1) => {
-  closure_0 = arg1;
-  return arr.sort((arg0, arg1) => _mod15928(arg1, arg0, closure_0));
+export default (arg0, arg1) => {
+  const tmp = _mod15923(arg0, arg1);
+  let version = null;
+  if (tmp) {
+    version = tmp.version;
+  }
+  return version;
 };

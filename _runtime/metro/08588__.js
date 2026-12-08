@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "d1dac949a0f852ec9c729a240d5758b0",
-  name: "MusicIcon",
+  hash: "a333b4d54b908efbf29afe6221422e97",
+  name: "GifIcon",
   type: "png",
 });

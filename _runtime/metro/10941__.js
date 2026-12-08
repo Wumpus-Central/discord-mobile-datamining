@@ -1,13 +1,6 @@
 // _runtime/metro/10941__.js
-import registerAsset from "01119__.js";
+import _mod17 from "00017__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 32,
-  scales: [2, 3],
-  hash: "1014f7d349b1ba1c4bb3f422466328a7",
-  name: "ic_file_small_archive",
-  type: "png",
-});
+const TurboModuleRegistry = _mod17.TurboModuleRegistry;
+
+export const NativeDocumentPicker = TurboModuleRegistry.getEnforcing("RNDocumentPicker");

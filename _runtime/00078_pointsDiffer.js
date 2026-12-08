@@ -1,5 +1,5 @@
 // _runtime/00078_pointsDiffer.js
-let closure_0 = { x: "text", y: "pos" };
+let closure_0 = { x: "fill", y: "AnalyticEvents" };
 
 export default function pointsDiffer(arg0, arg1) {
   let point = arg0;

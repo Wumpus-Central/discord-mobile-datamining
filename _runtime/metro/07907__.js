@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/user_settings",
-  width: 152,
-  height: 123,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "0669c0bbd186eac68c76b3fb934f05f4",
-  name: "crunchyroll_connect",
+  hash: "1a98a09be102b24c083fe11e00ab3c2d",
+  name: "PlayIcon",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/application_streaming",
-  width: 310,
-  height: 124,
+  httpServerLocation: "/assets/modules/stage_channels/native/images",
+  width: 20,
+  height: 20,
   scales: [2, 3],
-  hash: "727e4438447317963db343e286b23476",
-  name: "img_preview_not_available_light",
+  hash: "6e334eadf0da1a4dc612244c2a7c90d4",
+  name: "ic_block",
   type: "png",
 });

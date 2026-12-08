@@ -726,6 +726,7 @@ function accumulateDirectDispatchesSingle$1(dispatchConfig) {
 }
 function accumulateTwoPhaseDispatchesSingleSkipTarget(dispatchConfig) {
   let _return1;
+  let length;
   let tmp10;
   if (dispatchConfig) {
     if (dispatchConfig.dispatchConfig.phasedRegistrationNames) {
@@ -782,6 +783,7 @@ function accumulateTwoPhaseDispatchesSingleSkipTarget(dispatchConfig) {
   }
 }
 function accumulateTwoPhaseDispatchesSingle$1(dispatchConfig) {
+  let length;
   let tmp8;
   let phasedRegistrationNames = dispatchConfig;
   if (dispatchConfig) {
@@ -901,6 +903,7 @@ function accumulateDirectionalDispatches(stateNode, bubbled, _dispatchListeners)
   }
 }
 function accumulateTwoPhaseDispatchesSingle(dispatchConfig) {
+  let length;
   let tmp8;
   let phasedRegistrationNames = dispatchConfig;
   if (dispatchConfig) {
@@ -2245,6 +2248,7 @@ function performWorkOnRootViaSchedulerTask(callbackNode, arg1) {
   return tmp8;
 }
 function pingEngtangledActionScope() {
+  let length;
   const diff = closure_123 - 1;
   closure_123 = diff;
   if (0 === diff) {
@@ -3471,10 +3475,12 @@ function runActionStateAction(state, next) {
   }
 }
 function handleActionReturnValue(pending, listeners, actionResult) {
+  let length;
   if (null !== actionResult) {
     if (typeof actionResult === "object") {
       if (typeof actionResult.then === "function") {
         actionResult.then((value) => {
+          let length;
           listeners.status = "fulfilled";
           listeners.value = value;
           listeners = listeners.listeners;
@@ -3798,6 +3804,7 @@ function startTransition(alternate, pending, action, action, fn) {
               }
             };
             promise.then(() => {
+              let length;
               obj.status = "fulfilled";
               obj.value = value;
               num = 0;
@@ -3809,6 +3816,7 @@ function startTransition(alternate, pending, action, action, fn) {
                 } while (num < length);
               }
             }, (reason) => {
+              let length;
               obj.status = "rejected";
               obj.reason = reason;
               num = 0;
@@ -3834,6 +3842,7 @@ function startTransition(alternate, pending, action, action, fn) {
               }
             };
             promise.then(() => {
+              let length;
               obj.status = "fulfilled";
               obj.value = value;
               num = 0;
@@ -3845,6 +3854,7 @@ function startTransition(alternate, pending, action, action, fn) {
                 } while (num < length);
               }
             }, (reason) => {
+              let length;
               obj.status = "rejected";
               obj.reason = reason;
               num = 0;
@@ -5891,7 +5901,7 @@ function updateSuspenseListComponent(child, pendingProps, current) {
           if ("together" === revealOrder) {
             memoizedState = pendingProps.memoizedState;
             if (null === memoizedState) {
-              pendingProps.memoizedState = { isBackwards: false, rendering: null, renderingStartTime: 0, last: null, tail: null, tailMode: "fileFinishedImporting", treeForkCount: false };
+              pendingProps.memoizedState = { isBackwards: false, rendering: null, renderingStartTime: 0, last: null, tail: null, tailMode: "fileBytes", treeForkCount: false };
             } else {
               memoizedState.isBackwards = false;
               memoizedState.rendering = null;
@@ -8609,6 +8619,7 @@ function recursivelyTraverseDisappearLayoutEffects(sibling) {
   }
 }
 function recursivelyTraverseReappearLayoutEffects(arg0, sibling, arg2) {
+  let length;
   let tmp3 = arg2;
   if (arg2) {
     tmp3 = 8772 & sibling.subtreeFlags;
@@ -9210,6 +9221,7 @@ function accumulateSuspenseyCommitOnFiber(sibling) {
   }
 }
 function commitPassiveUnmountOnFiber(current) {
+  let length;
   let length2;
   let length3;
   const tag = current.tag;
@@ -9342,6 +9354,7 @@ function commitPassiveUnmountOnFiber(current) {
   }
 }
 function recursivelyTraverseDisconnectPassiveEffects(sibling2) {
+  let length;
   const deletions = sibling2.deletions;
   if (16 & sibling2.flags) {
     if (null !== deletions) {
@@ -9880,6 +9893,7 @@ function commitRootWhenReady(current, subtreeFlags, arg2, arg3, arg4, arg5, arg6
             closure_277 = closure_277 | 4;
             try {
               (function commitBeforeMutationEffects(arg0, lanes) {
+                let length;
                 _return = lanes;
                 if (null !== lanes) {
                   const child = _return.child;
@@ -12622,6 +12636,7 @@ function flushLayoutEffects() {
   }
 }
 function flushSpawnedWork() {
+  let length;
   c300 = 0;
   const result = peek.unstable_requestPaint();
   let tmp5 = c301;
@@ -16524,10 +16539,10 @@ __CLIENT_INTERNALS_DO_NOT_USE_OR_WARN_USERS_THEY_CANNOT_UPGRADE.S = (arg0, obj) 
         tmp5 = tmp6;
       }
       c124 = tmp5;
-      { status: "pending", value: "t", then: "\u{1F574}\u{1F3FE}" }.then = function then(arg0) {
+      { status: "pending", value: "t", then: "\u{1F468}\u{1F3FD}\u200D\u{1F9BD}" }.then = function then(arg0) {
         items.push(arg0);
       };
-      obj2 = { status: "pending", value: "t", then: "\u{1F574}\u{1F3FE}" };
+      obj2 = { status: "pending", value: "t", then: "\u{1F468}\u{1F3FD}\u200D\u{1F9BD}" };
     }
     closure_123 = closure_123 + 1;
     obj.then(pingEngtangledActionScope, pingEngtangledActionScope);

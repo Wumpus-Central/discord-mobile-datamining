@@ -124,14 +124,14 @@ export function makeMultiplexedTransport(arg0, arg1) {
           envelope,
           getEvent(arg0) {
             items = arg0;
-            length = undefined;
+            let length;
             if (arg0 != null) {
               length = items.length;
             }
             if (!length) {
               items = ["event"];
             }
-            dependencyMap(728).forEachEnvelopeItem(dependencyMap, /* F81291 */ function() { ... });
+            dependencyMap(728).forEachEnvelopeItem(dependencyMap, /* F81371 */ function() { ... });
             return dependencyMap2;
           }
         }).map((dsn) => {

@@ -1,11 +1,19 @@
 // _runtime/metro/16186__.js
-import _mod16187 from "16187__.js";
+import _mod16155 from "16155__.js";
+import element from "../16187_element.js";
+import getOwnPropertyDescriptor from "16154__.js";
 
-export default (arg0) => {
-  const tmp = _mod16187(arg0);
-  let num = 0;
-  if (tmp > 0) {
-    num = min(tmp, 9007199254740991);
-  }
-  return num;
-};
+let tmp2 = !getOwnPropertyDescriptor;
+if (!getOwnPropertyDescriptor) {
+  tmp2 = !_mod16155(
+    () =>
+      7 !==
+      Object.defineProperty(element("div"), "a", {
+        get() {
+          return 7;
+        },
+      }).a,
+  );
+}
+
+export default tmp2;

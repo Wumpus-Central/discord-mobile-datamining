@@ -1,18 +1,46 @@
 // _runtime/metro/16171__.js
-import _mod16146 from "16146__.js";
+import _mod16151 from "16151__.js";
+import _mod16172 from "16172__.js";
 
-if (_mod16146) {
-  let fn = call.bind(call);
-} else {
-  fn = () => {
-    const apply = call.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(call);
-    } else {
-      applyArgumentsResult = apply(call, arguments);
-    }
-    return applyArgumentsResult;
-  };
+let tmp = _mod16151.process && _mod16151.process.versions;
+if (!tmp) {
+  tmp = _mod16151.Deno && _mod16151.Deno.version;
+  const tmp2 = _mod16151.Deno && _mod16151.Deno.version;
+}
+let str = tmp;
+if (tmp) {
+  str = tmp.v8;
+}
+let tmp3;
+if (str) {
+  const parts = str.split(".");
+  if (parts[0] <= 0) {
+    let num3 = +parts[0] + parts[1];
+  } else {
+    num3 = 1;
+  }
+  tmp3 = num3;
+  let tmp4 = parts;
+}
+let _module = !tmp3;
+if (!tmp3) {
+  _module = _mod16172;
+}
+if (_module) {
+  const match = _mod16172.match(/Edge\/(\d+)/);
+  let tmp8 = !match;
+  if (match) {
+    tmp8 = match[1] >= 74;
+  }
+  _module = tmp8;
+  tmp4 = match;
+}
+if (_module) {
+  _module = _mod16172.match(/Chrome\/(\d+)/);
+  tmp4 = _module;
+}
+if (_module) {
+  tmp3 = +tmp4[1];
 }
 
-export default fn;
+export default tmp3;

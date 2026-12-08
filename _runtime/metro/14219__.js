@@ -3,11 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/user_profile",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "af427c90f62cf9f5d8fe96c2adf6bb3f",
-  name: "ic_video_disabled_white",
-  type: "png",
+  httpServerLocation: "/assets/images/vc_effects/min/premium",
+  scales: [1],
+  hash: "f5fba56670fb9152d447b0a3c7e06c7e",
+  name: "FrameEffect09_1",
+  type: "lottiejson",
 });

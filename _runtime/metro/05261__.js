@@ -1,53 +1,55 @@
 // _runtime/metro/05261__.js
-import _mod17 from "00017__.js";
-import _mod5262 from "05262__.js";
-import _mod5263 from "05263__.js";
+import installWorkletsSupport_mod from "../05262_installWorkletsSupport.js";
 
-function getInstalledNitro() {
-  return global.NitroModulesProxy;
-}
-const TurboModuleRegistry = _mod17.TurboModuleRegistry;
-const installedNitro = getInstalledNitro();
-if (null != installedNitro) {
-  let installedNitro1 = installedNitro;
-  if (installedNitro.version !== _mod5262.version) {
-    const _Error2 = Error;
-    const version = installedNitro.version;
-    const _HermesInternal2 = HermesInternal;
-    const error = new Error(
-      "Nitro was installed twice: once with native version " +
-        version +
-        " and once with JS version " +
-        _mod5262.version +
-        ". This usually means react-native-nitro-modules exists multiple times in node_modules (e.g. in monorepos or double-linked setups).",
-    );
-    throw error;
-  }
-} else {
-  try {
-    const enforcing = TurboModuleRegistry.getEnforcing("NitroModules");
-    const installResult = enforcing.install();
-    if (null != installResult) {
-      const _Error = Error;
-      const _HermesInternal = HermesInternal;
-      const error1 = new Error("Failed to install Nitro: " + installResult);
-      throw error1;
-    } else {
-      installedNitro1 = getInstalledNitro();
-      if (null == installedNitro1) {
-        const _Error3 = Error;
-        const error2 = new Error("NitroModules was installed, but `global.NitroModulesProxy` was null!");
-        const moduleNotFoundError = new _mod5263.ModuleNotFoundError(error2);
-        throw moduleNotFoundError;
-      }
-    }
-  } catch (tmp13) {
-    const moduleNotFoundError1 = new tmp3(tmp[2]).ModuleNotFoundError(tmp13);
-    throw moduleNotFoundError1;
-  }
-}
+const require = globalThis.__r;
 
-export const NitroModules = installedNitro1;
-export function isRuntimeAlive() {
-  return null != globalThis.__nitroJsiCache && null != globalThis.__nitroDispatcher;
+let installWorkletsSupport = installWorkletsSupport_mod;
+installWorkletsSupport = installWorkletsSupport.installWorkletsSupport();
+for (const key10017 in require("05267__.js")) {
+  arg5[key10017] = require("05267__.js")[key10017];
+  continue;
+}
+for (const key10021 in require("05268__.js")) {
+  arg5[key10021] = require("05268__.js")[key10021];
+  continue;
+}
+for (const key10025 in require("05269__.js")) {
+  arg5[key10025] = require("05269__.js")[key10025];
+  continue;
+}
+for (const key10029 in require("05270__.js")) {
+  arg5[key10029] = require("05270__.js")[key10029];
+  continue;
+}
+for (const key10033 in require("05271__.js")) {
+  arg5[key10033] = require("05271__.js")[key10033];
+  continue;
+}
+for (const key10037 in require("05272__.js")) {
+  arg5[key10037] = require("05272__.js")[key10037];
+  continue;
+}
+for (const key10041 in require("05263__.js")) {
+  arg5[key10041] = require("05263__.js")[key10041];
+  continue;
+}
+for (const key10045 in require("05273__.js")) {
+  arg5[key10045] = require("05273__.js")[key10045];
+  continue;
+}
+for (const key10049 in require("05274__.js")) {
+  arg5[key10049] = require("05274__.js")[key10049];
+  continue;
+}
+for (const key10053 in require("05275__.js")) {
+  arg5[key10053] = require("05275__.js")[key10053];
+  continue;
+}
+for (const key10057 in require("05276__.js")) {
+  arg5[key10057] = require("05276__.js")[key10057];
+  continue;
+}
+for (const key10061 in require("05277__.js")) {
+  arg5[key10061] = require("05277__.js")[key10061];
+  continue;
 }

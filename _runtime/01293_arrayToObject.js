@@ -208,6 +208,7 @@ let obj = {
     return "[object RegExp]" === (typeof call === "unknown" ? toString() : call(arg0));
   },
   maybeMap(parts1, fn) {
+    let length;
     if (isArray(parts1)) {
       items = [];
       let num = 0;

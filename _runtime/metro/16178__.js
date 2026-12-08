@@ -1,21 +1,17 @@
 // _runtime/metro/16178__.js
-import _mod16161 from "16161__.js";
+import _mod16169 from "16169__.js";
+import _mod16177 from "16177__.js";
 import _mod16179 from "16179__.js";
+import _mod16180 from "16180__.js";
 
-export default (arg0, arg1, arg2) => {
-  const arr = _mod16179(arg1);
-  for (let num = 0; num < arr.length; num = num + 1) {
-    let tmp3 = arr[num];
-    let tmp6 = _mod16161(arg0, tmp3);
-    if (!tmp6) {
-      let tmp8 = arg2;
-      if (arg2) {
-        tmp8 = _mod16161(arg2, tmp3);
+export default _mod16169
+  ? (arg0) => typeof arg0 === "symbol"
+  : (arg0) => {
+      const tmp3 = _mod16179("Symbol");
+      let tmpResultResult = _mod16177(tmp3);
+      if (tmpResultResult) {
+        tmpResultResult = _mod16180(tmp3.prototype, Object(arg0));
+        const tmpResult = _mod16180;
       }
-      tmp6 = tmp8;
-    }
-    if (!tmp6) {
-      let tmpResult = tmp(arg0, tmp3, tmp2(arg1, tmp3));
-    }
-  }
-};
+      return tmpResultResult;
+    };

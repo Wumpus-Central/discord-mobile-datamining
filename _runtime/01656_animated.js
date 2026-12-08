@@ -210,7 +210,7 @@ export (enabled) => {
     }
   }, items13);
   const obj10 = { value: tmp11, children: null };
-  const obj11 = { ref: tmp3, enabled: first, navigationBarTranslucent: null, statusBarTranslucent: null, preserveEdgeToEdge: null, style: null, onKeyboardMoveReanimated: null, onKeyboardMoveStart: "Boolean", onKeyboardMove: "body-md/semibold", onKeyboardMoveInteractive: "text-default", onKeyboardMoveEnd: 1, onFocusedInputLayoutChangedReanimated: null, children: "Amazon Music" };
+  const obj11 = { ref: tmp3, enabled: first, navigationBarTranslucent: null, statusBarTranslucent: null, preserveEdgeToEdge: null, style: null, onKeyboardMoveReanimated: null, onKeyboardMoveStart: "Boolean", onKeyboardMove: true, onKeyboardMoveInteractive: true, onKeyboardMoveEnd: true, onFocusedInputLayoutChangedReanimated: "family_wwbb", children: 0 };
   let tmp34 = closure_12;
   let tmp35 = closure_12;
   if (!closure_12) {

@@ -1,14 +1,14 @@
 // _runtime/metro/08084__.js
 import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
-import _modDef8080 from "08080__.js";
 import _modDef8085 from "08085__.js";
+import _modDef8087 from "08087__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const FeComposite = fn;
+const FeBlend = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -29,12 +29,12 @@ function _isNativeReflectConstruct() {
 }
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class FeComposite {
+class FeBlend {
   constructor() {
     self = this;
-    tmp = closure_3(this, FeComposite);
+    tmp = closure_3(this, FeBlend);
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(FeComposite);
+    obj = hasOwnProperty(FeBlend);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp7 = globalThis;
@@ -49,7 +49,7 @@ class FeComposite {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeComposite, _modDef8080);
+_inherits(FeBlend, _modDef8087);
 const entry = {
   key: "render",
   value: function render() {
@@ -59,9 +59,11 @@ const entry = {
         return self.refMethod(arg0);
       },
     };
-    const merged = Object.assign(FeComposite(8079).extractFilter(this.props));
-    const obj2 = FeComposite(8079);
-    const merged1 = Object.assign(FeComposite(8079).extractFeComposite(this.props));
+    const merged = Object.assign(FeBlend(8086).extractFilter(this.props));
+    const obj2 = FeBlend(8086);
+    const merged1 = Object.assign(FeBlend(8086).extractIn(this.props));
+    const obj3 = FeBlend(8086);
+    const merged2 = Object.assign(FeBlend(8086).extractFeBlend(this.props));
     return (
       <tmp
         ref={function ref(arg0) {
@@ -72,14 +74,11 @@ const entry = {
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(FeComposite, items);
-importDefaultResultResult.displayName = "FeComposite";
+const importDefaultResultResult = _createClass(FeBlend, items);
+importDefaultResultResult.displayName = "FeBlend";
 let obj = {};
 let merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
-obj.k1 = 0;
-obj.k2 = 0;
-obj.k3 = 0;
-obj.k4 = 0;
+obj.mode = "normal";
 importDefaultResultResult.defaultProps = obj;
 
 export default importDefaultResultResult;

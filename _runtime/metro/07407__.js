@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/guild_member_verification/images",
+  width: 88,
+  height: 80,
   scales: [2, 3],
-  hash: "87455c29d9dd2f3e04ebd45e93b772ba",
-  name: "ListViewIcon",
+  hash: "09e26e901d7a526750ca45756111519a",
+  name: "updateAppIcon",
   type: "png",
 });

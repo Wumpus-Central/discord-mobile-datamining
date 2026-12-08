@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hY3Rpdml0eV9wcml2YWN5",
+  httpServerLocation: "/assets/modules/overlay/web/v3",
   scales: [1],
-  hash: "acd5a0e9a5195816f1c3980a87bf8917",
-  name: "bg.messages.acd5a0e9a5195816f1c3980a87bf8917.compiled.messages",
+  hash: "e3e72ff5eba39492195a78acfb4b729c",
+  name: "OverlayWidgets.compiled.messages",
   type: "jsona",
 });

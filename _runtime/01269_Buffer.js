@@ -2960,7 +2960,7 @@ function slowToString(arg0, arg1, arg2) {
   if (num > this.length) {
     return "";
   } else {
-    length = arg2;
+    let length = arg2;
     if (tmp2) {
       length = self.length;
     }

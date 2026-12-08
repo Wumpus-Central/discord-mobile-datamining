@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/box",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/cake",
   scales: [1],
-  hash: "d39cc96091eed83286d751e1626388c0",
-  name: "box-loop",
+  hash: "e7f9e70c28c400a96f0d558cf5e5f2c1",
+  name: "cake-idle",
   type: "lottiejson",
 });

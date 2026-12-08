@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "1e2c63f1ee26f8c3880e4c0e137e58ab",
-  name: "FandomNeutralIcon",
+  hash: "46bee89e41092010bef3088a4b8308ea",
+  name: "BlueskyNeutralIcon",
   type: "png",
 });

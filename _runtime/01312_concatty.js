@@ -2,6 +2,7 @@
 function concatty(arg0, arg1) {}
 
 export default function bind(self) {
+  let length;
   let sum;
   self = this;
   toString = self;
@@ -42,6 +43,7 @@ export default function bind(self) {
         "binder",
         "return function (" + str4 + "){ return binder.apply(this,arguments); }",
       )(function () {
+        let length;
         let length2;
         let length3;
         let length4;
