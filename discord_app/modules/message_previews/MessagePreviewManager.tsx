@@ -11,7 +11,7 @@ import MessagePreviewStore from "MessagePreviewStore.tsx";
 import AutomaticLifecycleManager from "../../lib/AutomaticLifecycleManager.tsx";
 
 require = fn;
-const isThread = fn(5042).isThread;
+const isThread = fn(5057).isThread;
 const Endpoints = fn(1071).Endpoints;
 let closure_11 = new LoggerDefault("MessagePreviewManager");
 class MessagePreviewManager extends tmp3 {
@@ -102,7 +102,7 @@ class MessagePreviewManager extends tmp3 {
                 closure_131_4 = undefined;
                 c7 = 1;
                 c8 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
             } else {
               if (1 === tmp4) {

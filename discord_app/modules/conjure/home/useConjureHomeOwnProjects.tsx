@@ -10,12 +10,12 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/home/useConjureHomeOwnProjects.tsx");
 
 export default function useConjureHomeOwnProjects() {
-  const f107542 = () => ownedProjects.getOwnedProjects();
+  const f107839 = () => ownedProjects.getOwnedProjects();
   items = [ConjureProjectStore, ConjureChatStore];
-  return f107542(504).useStateFromStoresArray(items, () => {
+  return f107839(504).useStateFromStoresArray(items, () => {
     const obj = conjureHomeProjectOrder;
     return obj.sortConjureProjectsByActivity(
-      f107542().map((id) => {
+      f107839().map((id) => {
         const findOpenTurnResult = closure_1_0(dependencyMap[4]).findOpenTurn(messages.getMessages(id.id));
         const obj3 = { project: id, turnStartedAt: null, finishedAt: null };
         let conjureTurnStartedAtResult = null;
@@ -41,7 +41,7 @@ export function useConjureProjectsByActivity(getListedConjureProjects) {
     () => {
       const obj = conjureHomeProjectOrder;
       return obj.sortConjureProjectsByActivity(
-        f107542().map((id) => {
+        f107839().map((id) => {
           const findOpenTurnResult = closure_1_0(dependencyMap[4]).findOpenTurn(messages.getMessages(id.id));
           const obj3 = { project: id, turnStartedAt: null, finishedAt: null };
           let conjureTurnStartedAtResult = null;

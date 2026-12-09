@@ -3,8 +3,8 @@ import Storage2 from "../../../../discord_common/js/packages/storage/Storage.tsx
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import ClientInfoUtils from "../../../utils/native/ClientInfoUtils.tsx";
 import AppStoreConsentReinstateEndpointExperiment from "../../safety_flows/experiments/AppStoreConsentReinstateEndpointExperiment.tsx";
-import _asyncLoop from "../../../../_runtime/08171__asyncLoop.js";
-import _mod8174 from "../../../../_runtime/metro/08174__.js";
+import _asyncLoop from "../../../../_runtime/08187__asyncLoop.js";
+import _mod8190 from "../../../../_runtime/metro/08190__.js";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
@@ -69,7 +69,7 @@ function hashAgeSignal(ageUpper) {
   items[7] = str6;
   const joined = items.join("|");
   const obj = _asyncLoop;
-  const obj2 = _mod8174;
+  const obj2 = _mod8190;
   return obj.bytesToHex(obj2.sha256(_asyncLoop.utf8ToBytes(joined)));
 }
 const set = new Set([

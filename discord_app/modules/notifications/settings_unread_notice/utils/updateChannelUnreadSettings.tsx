@@ -6,7 +6,7 @@ import UserGuildSettingsStore from "../../../../stores/UserGuildSettingsStore.ts
 
 require = fn;
 const AnalyticsObjects = fn(1071).AnalyticsObjects;
-const UnreadSetting = fn(6050).UnreadSetting;
+const UnreadSetting = fn(6064).UnreadSetting;
 const constants = fn(1081).ChannelNotificationSettingsFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting(

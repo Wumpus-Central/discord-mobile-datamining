@@ -50,7 +50,7 @@ let closure_5 = async function _acceptRemix(arg0) {
           closure_131_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {

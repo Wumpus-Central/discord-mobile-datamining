@@ -1,7 +1,7 @@
 // discord_app/modules/application_widget/native/UserProfileApplicationWidgetHeroImage.tsx
-import LinearGradientDefault from "../../../../_runtime/05738_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05752_LinearGradient.js";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef6871 from "../../../../_runtime/metro/06871__.js";
+import _modDef6885 from "../../../../_runtime/metro/06885__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const View = fn(17).View;
@@ -9,7 +9,7 @@ const HorizontalGradient = fn(1071).HorizontalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const colors = ["transparent", "black"];
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_7 = createStyles.createStyles({
   mask: { flex: 1, flexDirection: "row" },
   gradient: { width: 130 },
@@ -98,7 +98,7 @@ export default function UserProfileApplicationWidgetHeroImage(arg0) {
   const items1 = [tmp.image];
   const obj3 = { start: HorizontalGradient.START, end: HorizontalGradient.END, colors, style: tmp.gradient };
   const obj4 = { style: tmp.remainder };
-  const tmp12 = _modDef6871;
+  const tmp12 = _modDef6885;
   if (str == null) {
     str = "100%";
   }

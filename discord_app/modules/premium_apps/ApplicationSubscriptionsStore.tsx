@@ -24,7 +24,7 @@ function saveListing(id) {
   const result = secondaryIndexMap1.set(id.id, id);
 }
 const FetchState = { NOT_FETCHED: 0, [0]: "NOT_FETCHED", FETCHING: 1, [1]: "FETCHING", FETCHED: 2, [2]: "FETCHED" };
-const secondaryIndexMap = new fn(5116).SecondaryIndexMap(
+const secondaryIndexMap = new fn(5131).SecondaryIndexMap(
   (application_id) => {
     items = ["application:" + application_id.application_id, ...prop.map(makeGroupListingIndexSubscriptionListingTag)];
     prop = application_id.subscription_listings_ids;
@@ -32,14 +32,14 @@ const secondaryIndexMap = new fn(5116).SecondaryIndexMap(
   },
   (id) => id.id,
 );
-const secondaryIndexMap1 = new fn(5116).SecondaryIndexMap(
+const secondaryIndexMap1 = new fn(5131).SecondaryIndexMap(
   (application_id) => {
     items = ["application:" + application_id.application_id, "plan:" + application_id.subscription_plans[0].id];
     return items;
   },
   (id) => id.id,
 );
-const secondaryIndexMap2 = new fn(5116).SecondaryIndexMap(
+const secondaryIndexMap2 = new fn(5131).SecondaryIndexMap(
   (applicationId) => {
     items = [
       "entitlement:" +

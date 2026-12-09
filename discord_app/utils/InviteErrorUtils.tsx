@@ -15,6 +15,37 @@ const Constants = fn(1071);
 const size = fn(2);
 const result = size.fileFinishedImporting("utils/InviteErrorUtils.tsx");
 
+export function isTransientInviteError(status) {
+  let tmp = null == status;
+  if (!tmp) {
+    tmp = 0 === status;
+  }
+  if (!tmp) {
+    tmp = 429 === status;
+  }
+  if (!tmp) {
+    tmp = status >= 500;
+  }
+  return tmp;
+}
+export function getInviteModalError(arg0) {
+  const obj = { title: null, description: null };
+  const intl = util.intl;
+  const string = intl.string;
+  const t = util.t;
+  if (arg0) {
+    obj.title = string(t.mDFGFj);
+    const intl3 = util.intl;
+    obj.description = intl3.string(util.t.fEptJP);
+    let tmp3 = obj;
+  } else {
+    obj.title = string(t.u9zxnX);
+    const intl2 = util.intl;
+    obj.description = intl2.string(util.t.FWkU6P);
+    tmp3 = obj;
+  }
+  return tmp3;
+}
 export function getDescriptiveInviteError(code) {
   if (constants.TOO_MANY_USER_GUILDS === code) {
     const currentUser = UserStore.getCurrentUser();

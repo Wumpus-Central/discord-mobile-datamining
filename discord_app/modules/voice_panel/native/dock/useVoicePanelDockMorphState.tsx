@@ -7,8 +7,8 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11594).VoicePanelModes;
-const VoicePanelDockConstants = fn(11618);
+const VoicePanelModes = fn(11621).VoicePanelModes;
+const VoicePanelDockConstants = fn(11645);
 ({ DOCK_PRESS_PHYSICS: hasOwnProperty, getVoicePanelDockHeight: closure_6 } = VoicePanelDockConstants);
 let closure_7 = {
   code: "(function useVoicePanelDockMorphStateTsx1(){let[isDockEnabled,getVoicePanelDockHeight,safeArea]=this.__closure;return isDockEnabled?getVoicePanelDockHeight(safeArea.get().bottom):0;})",
@@ -22,13 +22,13 @@ let closure_11 = {
   code: "(function useVoicePanelDockMorphStateTsx5(current,previous){let[VoicePanelModes,dismissedFromDock]=this.__closure;if(current===VoicePanelModes.DISMISSED&&previous!=null){dismissedFromDock.set(previous===VoicePanelModes.PIP);}})",
 };
 let closure_12 = {
-  code: "(function useVoicePanelDockMorphStateTsx6(){let[connected,mode]=this.__closure;return{isConnected:connected.get(),currentMode:mode.get()};})",
+  code: "(function useVoicePanelDockMorphStateTsx6(){let[connected,isHeldElsewhere,mode]=this.__closure;return{isConnected:connected.get()||isHeldElsewhere.get(),currentMode:mode.get()};})",
 };
 let closure_13 = {
   code: "(function useVoicePanelDockMorphStateTsx7({isConnected:isConnected,currentMode:currentMode}){let[VoicePanelModes,wasDockConnected]=this.__closure;if(currentMode!==VoicePanelModes.DISMISSED){wasDockConnected.set(isConnected||currentMode===VoicePanelModes.PIP);}})",
 };
 let closure_14 = {
-  code: "(function useVoicePanelDockMorphStateTsx8(){let[isDockEnabled,mode,VoicePanelModes,wasDockConnected,connected]=this.__closure;if(!isDockEnabled)return false;return mode.get()===VoicePanelModes.DISMISSED?wasDockConnected.get():connected.get()||mode.get()===VoicePanelModes.PIP;})",
+  code: "(function useVoicePanelDockMorphStateTsx8(){let[isDockEnabled,mode,VoicePanelModes,wasDockConnected,connected,isHeldElsewhere]=this.__closure;if(!isDockEnabled)return false;return mode.get()===VoicePanelModes.DISMISSED?wasDockConnected.get():connected.get()||isHeldElsewhere.get()||mode.get()===VoicePanelModes.PIP;})",
 };
 let closure_15 = {
   code: "(function useVoicePanelDockMorphStateTsx9(){let[mode,VoicePanelModes,dismissedFromDock,committedMode]=this.__closure;var _committedMode$get;if(mode.get()===VoicePanelModes.DISMISSED){return dismissedFromDock.get()?1:0;}return((_committedMode$get=committedMode.get())!==null&&_committedMode$get!==void 0?_committedMode$get:mode.get())===VoicePanelModes.PIP?1:0;})",
@@ -49,7 +49,7 @@ let closure_20 = {
   code: "(function useVoicePanelDockMorphStateTsx14(){let[withSpring,isCoveredByActivity,dockShapeTarget,DOCK_SPACE_SPRING_CONFIG]=this.__closure;return withSpring(isCoveredByActivity&&dockShapeTarget.get()===1?1:0,DOCK_SPACE_SPRING_CONFIG);})",
 };
 let closure_21 = {
-  code: "(function useVoicePanelDockMorphStateTsx15(){let[isDockConnected,wrapperOffset,mode,VoicePanelModes,wrapperDimensions,dockHeight,clamp,dockShapeTarget,morphSkipsEntryAnimation,withSpring,SHEET_MORPH_PHYSICS]=this.__closure;if(!isDockConnected.get())return 0;const offset=wrapperOffset.get();if(offset.gestureActive&&mode.get()!==VoicePanelModes.DISMISSED){const travel=wrapperDimensions.get().drawerHeight-dockHeight.get();if(travel<=0)return 0;return clamp(offset.y/travel,0,1);}const target=dockShapeTarget.get();if(morphSkipsEntryAnimation.get()){return target;}return withSpring(target,SHEET_MORPH_PHYSICS);})",
+  code: "(function useVoicePanelDockMorphStateTsx15(){let[isDockConnected,wrapperOffset,mode,VoicePanelModes,wrapperDimensions,dockHeight,heldSheetTop,clamp,dockShapeTarget,morphSkipsEntryAnimation,withSpring,SHEET_MORPH_PHYSICS]=this.__closure;if(!isDockConnected.get())return 0;const offset=wrapperOffset.get();if(offset.gestureActive&&mode.get()!==VoicePanelModes.DISMISSED){const travel=wrapperDimensions.get().drawerHeight-dockHeight.get()-heldSheetTop.get();if(travel<=0)return 0;return clamp(offset.y/travel,0,1);}const target=dockShapeTarget.get();if(morphSkipsEntryAnimation.get()){return target;}return withSpring(target,SHEET_MORPH_PHYSICS);})",
 };
 let closure_22 = {
   code: "(function useVoicePanelDockMorphStateTsx16(){let[morphSkipsEntryAnimation,dockMinimizeProgress,dockShapeTarget]=this.__closure;return morphSkipsEntryAnimation.get()&&dockMinimizeProgress.get()===dockShapeTarget.get();})",
@@ -58,42 +58,46 @@ let closure_23 = {
   code: "(function useVoicePanelDockMorphStateTsx17(settled){let[morphSkipsEntryAnimation]=this.__closure;if(settled){morphSkipsEntryAnimation.set(false);}})",
 };
 let closure_24 = {
-  code: "(function useVoicePanelDockMorphStateTsx18(){let[dockJoinMorphOrigin,connected,dockMinimizeProgress,SHEET_MORPH_PHYSICS,wrapperOffset,mode,VoicePanelModes]=this.__closure;return dockJoinMorphOrigin.get()!=null&&connected.get()&&(dockMinimizeProgress.get()>=1-SHEET_MORPH_PHYSICS.restDisplacementThreshold||wrapperOffset.get().gestureActive||mode.get()===VoicePanelModes.DISMISSED);})",
+  code: "(function useVoicePanelDockMorphStateTsx18(){let[heldSheetTop,dockJoinMorphOrigin,wrapperDimensions]=this.__closure;const top=heldSheetTop.get();if(dockJoinMorphOrigin.get()!=null||top<=0)return dockJoinMorphOrigin.get();const{drawerX:drawerX,drawerY:drawerY,drawerWidth:drawerWidth,drawerHeight:drawerHeight}=wrapperDimensions.get();return{x:drawerX,y:drawerY+top,width:drawerWidth,height:drawerHeight-top};})",
 };
 let closure_25 = {
-  code: "(function useVoicePanelDockMorphStateTsx19(done){let[dockJoinMorphOrigin]=this.__closure;if(done){dockJoinMorphOrigin.set(null);}})",
+  code: "(function useVoicePanelDockMorphStateTsx19(){let[dockJoinMorphOrigin,connected,dockMinimizeProgress,SHEET_MORPH_PHYSICS,wrapperOffset,mode,VoicePanelModes]=this.__closure;return dockJoinMorphOrigin.get()!=null&&connected.get()&&(dockMinimizeProgress.get()>=1-SHEET_MORPH_PHYSICS.restDisplacementThreshold||wrapperOffset.get().gestureActive||mode.get()===VoicePanelModes.DISMISSED);})",
 };
 let closure_26 = {
-  code: "(function useVoicePanelDockMorphStateTsx20(){let[wrapperOffset,mode,VoicePanelModes,isDockExpanding,dockMinimizeProgress,SHEET_MORPH_PHYSICS]=this.__closure;const{gestureActive:gestureActive}=wrapperOffset.get();return mode.get()===VoicePanelModes.DISMISSED||gestureActive&&mode.get()===VoicePanelModes.PANEL||!gestureActive&&(!isDockExpanding.get()||dockMinimizeProgress.get()<=SHEET_MORPH_PHYSICS.restDisplacementThreshold);})",
+  code: "(function useVoicePanelDockMorphStateTsx20(done){let[dockJoinMorphOrigin]=this.__closure;if(done){dockJoinMorphOrigin.set(null);}})",
 };
 let closure_27 = {
-  code: "(function useVoicePanelDockMorphStateTsx21(released){let[dockContentSwap,withTiming,DOCK_CONTENT_SWAP_TIMING]=this.__closure;if(released&&dockContentSwap.get()!==0){dockContentSwap.set(withTiming(0,DOCK_CONTENT_SWAP_TIMING));}})",
+  code: "(function useVoicePanelDockMorphStateTsx21(){let[wrapperOffset,mode,VoicePanelModes,isDockExpanding,dockMinimizeProgress,SHEET_MORPH_PHYSICS]=this.__closure;const{gestureActive:gestureActive}=wrapperOffset.get();return mode.get()===VoicePanelModes.DISMISSED||gestureActive&&mode.get()===VoicePanelModes.PANEL||!gestureActive&&(!isDockExpanding.get()||dockMinimizeProgress.get()<=SHEET_MORPH_PHYSICS.restDisplacementThreshold);})",
 };
 let closure_28 = {
-  code: "(function useVoicePanelDockMorphStateTsx22(){let[isDockConnected,dockTouched,wrapperOffset,isDockSlotEmpty,dockShapeTarget,SHEET_MORPH_PHYSICS,dockMinimizeProgress,dockPressProgress,dockContentSwap,dockJoinMorphOrigin]=this.__closure;if(!isDockConnected.get()||dockTouched.get()||wrapperOffset.get().gestureActive)return false;if(isDockSlotEmpty.get())return false;if(dockShapeTarget.get()!==1)return false;const restThreshold=SHEET_MORPH_PHYSICS.restDisplacementThreshold;return dockMinimizeProgress.get()>=1-restThreshold&&dockPressProgress.get()<=restThreshold&&dockContentSwap.get()===0&&dockJoinMorphOrigin.get()==null;})",
+  code: "(function useVoicePanelDockMorphStateTsx22(released){let[dockContentSwap,withTiming,DOCK_CONTENT_SWAP_TIMING]=this.__closure;if(released&&dockContentSwap.get()!==0){dockContentSwap.set(withTiming(0,DOCK_CONTENT_SWAP_TIMING));}})",
 };
 let closure_29 = {
-  code: "(function useVoicePanelDockMorphStateTsx23(){let[safeArea]=this.__closure;return safeArea.get().left;})",
+  code: "(function useVoicePanelDockMorphStateTsx23(){let[isDockConnected,dockTouched,wrapperOffset,isDockSlotEmpty,dockShapeTarget,SHEET_MORPH_PHYSICS,dockMinimizeProgress,dockPressProgress,dockContentSwap,dockJoinMorphOrigin]=this.__closure;if(!isDockConnected.get()||dockTouched.get()||wrapperOffset.get().gestureActive)return false;if(isDockSlotEmpty.get())return false;if(dockShapeTarget.get()!==1)return false;const restThreshold=SHEET_MORPH_PHYSICS.restDisplacementThreshold;return dockMinimizeProgress.get()>=1-restThreshold&&dockPressProgress.get()<=restThreshold&&dockContentSwap.get()===0&&dockJoinMorphOrigin.get()==null;})",
 };
 let closure_30 = {
-  code: "(function useVoicePanelDockMorphStateTsx24(){let[dockSlotWidth,dockRestLeft,wrapperDimensions]=this.__closure;const slotWidth=dockSlotWidth.get();return slotWidth>0?Math.min(dockRestLeft.get()+slotWidth,wrapperDimensions.get().drawerWidth):0;})",
+  code: "(function useVoicePanelDockMorphStateTsx24(){let[safeArea]=this.__closure;return safeArea.get().left;})",
 };
 let closure_31 = {
-  code: "(function useVoicePanelDockMorphStateTsx25(){let[isDockEnabled,wrapperDimensions,dockRestWidth,dockJoinMorphOrigin,dockMinimizeProgress,dockShapeTarget,dockContentSwap]=this.__closure;if(!isDockEnabled)return null;const fullWidth=wrapperDimensions.get().drawerWidth;const restWidth=dockRestWidth.get();const isMeasured=restWidth>0;const isBesideChat=isMeasured&&restWidth<fullWidth;if(dockJoinMorphOrigin.get()!=null){const progress=dockMinimizeProgress.get();const width=isBesideChat?fullWidth+(restWidth-fullWidth)*progress:fullWidth;return{width:width,isWide:!isBesideChat,isMeasured:isMeasured,follows:true};}const isWide=!isBesideChat||dockShapeTarget.get()===0||dockContentSwap.get()>0;return{width:isWide?fullWidth:restWidth,isWide:isWide,isMeasured:isMeasured,follows:false};})",
+  code: "(function useVoicePanelDockMorphStateTsx25(){let[dockSlotWidth,dockRestLeft,wrapperDimensions]=this.__closure;const slotWidth=dockSlotWidth.get();return slotWidth>0?Math.min(dockRestLeft.get()+slotWidth,wrapperDimensions.get().drawerWidth):0;})",
 };
 let closure_32 = {
-  code: "(function useVoicePanelDockMorphStateTsx26(current,previous){let[dockSheetWidth,withSpring,SHEET_MORPH_PHYSICS]=this.__closure;if(current==null)return;if(previous!=null&&current.width===previous.width&&current.isWide===previous.isWide)return;const animates=!current.follows&&previous!=null&&previous.isMeasured&&current.isWide!==previous.isWide;dockSheetWidth.set(animates?withSpring(current.width,SHEET_MORPH_PHYSICS):current.width);})",
+  code: "(function useVoicePanelDockMorphStateTsx26(){let[isDockEnabled,wrapperDimensions,dockRestWidth,dockJoinMorphOrigin,dockMinimizeProgress,dockShapeTarget,dockContentSwap]=this.__closure;if(!isDockEnabled)return null;const fullWidth=wrapperDimensions.get().drawerWidth;const restWidth=dockRestWidth.get();const isMeasured=restWidth>0;const isBesideChat=isMeasured&&restWidth<fullWidth;if(dockJoinMorphOrigin.get()!=null){const progress=dockMinimizeProgress.get();const width=isBesideChat?fullWidth+(restWidth-fullWidth)*progress:fullWidth;return{width:width,isWide:!isBesideChat,isMeasured:isMeasured,follows:true};}const isWide=!isBesideChat||dockShapeTarget.get()===0||dockContentSwap.get()>0;return{width:isWide?fullWidth:restWidth,isWide:isWide,isMeasured:isMeasured,follows:false};})",
 };
 let closure_33 = {
-  code: "(function useVoicePanelDockMorphStateTsx27(){let[wrapperDimensions,dockRestLeft,dockRestWidth,clamp,dockSheetWidth]=this.__closure;const fullWidth=wrapperDimensions.get().drawerWidth;const restLeft=dockRestLeft.get();const restWidth=dockRestWidth.get();const narrowing=fullWidth-restWidth;if(restLeft<=0||restWidth<=0||narrowing<=0)return 0;return restLeft*clamp((fullWidth-dockSheetWidth.get())/narrowing,0,1);})",
+  code: "(function useVoicePanelDockMorphStateTsx27(current,previous){let[dockSheetWidth,withSpring,SHEET_MORPH_PHYSICS]=this.__closure;if(current==null)return;if(previous!=null&&current.width===previous.width&&current.isWide===previous.isWide)return;const animates=!current.follows&&previous!=null&&previous.isMeasured&&current.isWide!==previous.isWide;dockSheetWidth.set(animates?withSpring(current.width,SHEET_MORPH_PHYSICS):current.width);})",
 };
-const size = fn(2);
+let closure_34 = {
+  code: "(function useVoicePanelDockMorphStateTsx28(){let[wrapperDimensions,dockRestLeft,dockRestWidth,clamp,dockSheetWidth]=this.__closure;const fullWidth=wrapperDimensions.get().drawerWidth;const restLeft=dockRestLeft.get();const restWidth=dockRestWidth.get();const narrowing=fullWidth-restWidth;if(restLeft<=0||restWidth<=0||narrowing<=0)return 0;return restLeft*clamp((fullWidth-dockSheetWidth.get())/narrowing,0,1);})",
+};
+let size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockMorphState.tsx");
 
 export default function useVoicePanelDockMorphState(arg0) {
-  ({ isDockEnabled, mode, connected, safeArea, wrapperDimensions } = arg0);
+  ({ isDockEnabled, mode, connected, isHeldElsewhere, heldSheetTop, safeArea, wrapperDimensions } = arg0);
+  let tmp = _require;
   ({ mountsMinimized, wrapperOffset } = arg0);
-  let sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue({
+  let sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue({
     gestureActive: false,
     x: 0,
     y: 0,
@@ -101,9 +105,8 @@ export default function useVoicePanelDockMorphState(arg0) {
   if (isDockEnabled) {
     sharedValue = wrapperOffset;
   }
-  let obj = require("../../../../../_runtime/metro/01658__.js");
+  let obj = require("../../../../../_runtime/metro/01659__.js");
   items = [c7, isDockEnabled, c6, safeArea];
-  _require = undefined;
   [tmp4, tmp5, tmp6, tmp7] = items;
   function useVoicePanelDockMorphStateTsx1() {
     let num = 0;
@@ -116,12 +119,10 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx1.__closure = items1;
   useVoicePanelDockMorphStateTsx1.__workletHash = 16574063931371;
   useVoicePanelDockMorphStateTsx1.__initData = tmp4;
-  const derivedValue = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx1,
-  );
-  const tmpResult = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(null);
-  const tmpResult32 = require("../../../../../_runtime/metro/01658__.js");
+  const derivedValue = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx1);
+  const tmpResult = tmp(1659);
+  const sharedValue1 = tmp(1659).useSharedValue(null);
+  const tmpResult33 = tmp(1659);
   const items2 = [c8, mode];
   [tmp10, tmp11] = items2;
   function useVoicePanelDockMorphStateTsx2() {
@@ -132,7 +133,6 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx2.__workletHash = 1130154786589;
   useVoicePanelDockMorphStateTsx2.__initData = tmp10;
   const items4 = [c9, sharedValue1];
-  _require = undefined;
   [tmp12, tmp13] = items4;
   function useVoicePanelDockMorphStateTsx3(arg0, arg1) {
     let tmp = arg0 !== arg1;
@@ -147,13 +147,13 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx3.__closure = items5;
   useVoicePanelDockMorphStateTsx3.__workletHash = 11294143921957;
   useVoicePanelDockMorphStateTsx3.__initData = tmp12;
-  const animatedReaction = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction = tmp(1659).useAnimatedReaction(
     useVoicePanelDockMorphStateTsx2,
     useVoicePanelDockMorphStateTsx3,
   );
-  const tmpResult33 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const tmpResult34 = require("../../../../../_runtime/metro/01658__.js");
+  const tmpResult34 = tmp(1659);
+  const sharedValue2 = tmp(1659).useSharedValue(false);
+  const tmpResult35 = tmp(1659);
   const items6 = [c10, mode];
   [tmp16, tmp17] = items6;
   function useVoicePanelDockMorphStateTsx4() {
@@ -163,8 +163,7 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx4.__closure = items7;
   useVoicePanelDockMorphStateTsx4.__workletHash = 6511286054171;
   useVoicePanelDockMorphStateTsx4.__initData = tmp16;
-  const items8 = [closure_11, c4, sharedValue2];
-  _require = undefined;
+  const items8 = [c11, c4, sharedValue2];
   [tmp19, tmp20, tmp21] = items8;
   function useVoicePanelDockMorphStateTsx5(arg0, arg1) {
     let tmp2 = arg0 === _undefined.DISMISSED;
@@ -179,25 +178,28 @@ export default function useVoicePanelDockMorphState(arg0) {
   useVoicePanelDockMorphStateTsx5.__closure = items9;
   useVoicePanelDockMorphStateTsx5.__workletHash = 16449264979544;
   useVoicePanelDockMorphStateTsx5.__initData = tmp19;
-  const animatedReaction1 = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction1 = tmp(1659).useAnimatedReaction(
     useVoicePanelDockMorphStateTsx4,
     useVoicePanelDockMorphStateTsx5,
   );
-  const tmpResult35 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue3 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const tmpResult36 = require("../../../../../_runtime/metro/01658__.js");
-  const items10 = [closure_12, connected, mode];
-  [tmp24, tmp25, tmp26] = items10;
+  const tmpResult36 = tmp(1659);
+  const sharedValue3 = tmp(1659).useSharedValue(false);
+  const tmpResult37 = tmp(1659);
+  const items10 = [closure_12, connected, isHeldElsewhere, mode];
+  [tmp24, tmp25, tmp26, tmp27] = items10;
   function useVoicePanelDockMorphStateTsx6() {
-    return { isConnected: _undefined.get(), currentMode: _undefined2.get() };
+    value = _undefined.get();
+    if (!value) {
+      value = _undefined2.get();
+    }
+    return { isConnected: value, currentMode: _undefined3.get() };
   }
-  const items11 = [tmp25, tmp26];
+  const items11 = [tmp25, tmp26, tmp27];
   useVoicePanelDockMorphStateTsx6.__closure = items11;
-  useVoicePanelDockMorphStateTsx6.__workletHash = 9395341436969;
+  useVoicePanelDockMorphStateTsx6.__workletHash = 5399033822876;
   useVoicePanelDockMorphStateTsx6.__initData = tmp24;
   const items12 = [closure_13, c4, sharedValue3];
-  _require = undefined;
-  [tmp27, tmp28, tmp29] = items12;
+  [tmp28, tmp29, tmp30] = items12;
   function useVoicePanelDockMorphStateTsx7(arg0) {
     ({ isConnected, currentMode } = arg0);
     if (currentMode !== _undefined.DISMISSED) {
@@ -207,40 +209,43 @@ export default function useVoicePanelDockMorphState(arg0) {
       const result = _undefined2.set(isConnected);
     }
   }
-  const items13 = [tmp28, tmp29];
+  const items13 = [tmp29, tmp30];
   useVoicePanelDockMorphStateTsx7.__closure = items13;
   useVoicePanelDockMorphStateTsx7.__workletHash = 10331916200307;
-  useVoicePanelDockMorphStateTsx7.__initData = tmp27;
-  const animatedReaction2 = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  useVoicePanelDockMorphStateTsx7.__initData = tmp28;
+  const animatedReaction2 = tmp(1659).useAnimatedReaction(
     useVoicePanelDockMorphStateTsx6,
     useVoicePanelDockMorphStateTsx7,
   );
-  const tmpResult37 = require("../../../../../_runtime/metro/01658__.js");
-  const items14 = [closure_14, isDockEnabled, mode, c4, sharedValue3, connected];
-  _require = undefined;
+  const tmpResult38 = tmp(1659);
+  const items14 = [closure_14, isDockEnabled, mode, c4, sharedValue3, connected, isHeldElsewhere];
   c4 = undefined;
-  [tmp31, tmp32, tmp33, tmp34, tmp35, tmp36] = items14;
+  c5 = undefined;
+  [tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38] = items14;
   function useVoicePanelDockMorphStateTsx8() {
     if (!c0) {
       return c0;
     } else if (_undefined2.get() === _undefined3.DISMISSED) {
       value = _undefined4.get();
     } else {
-      value = _undefined5.get() || _undefined2.get() === tmp2.PIP;
+      value = _undefined5.get();
+      if (!value) {
+        value = _undefined6.get();
+      }
+      if (!value) {
+        value = _undefined2.get() === tmp2.PIP;
+      }
     }
   }
-  const items15 = [tmp32, tmp33, tmp34, tmp35, tmp36];
+  const items15 = [tmp33, tmp34, tmp35, tmp36, tmp37, tmp38];
   useVoicePanelDockMorphStateTsx8.__closure = items15;
-  useVoicePanelDockMorphStateTsx8.__workletHash = 484957089417;
-  useVoicePanelDockMorphStateTsx8.__initData = tmp31;
-  const derivedValue1 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx8,
-  );
-  const tmpResult38 = require("../../../../../_runtime/metro/01658__.js");
+  useVoicePanelDockMorphStateTsx8.__workletHash = 483905490972;
+  useVoicePanelDockMorphStateTsx8.__initData = tmp32;
+  const derivedValue1 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx8);
+  const tmpResult39 = tmp(1659);
   const items16 = [closure_15, mode, c4, sharedValue2, sharedValue1];
-  _require = undefined;
   noop = undefined;
-  [tmp38, tmp39, tmp40, tmp41, tmp42] = items16;
+  [tmp40, tmp41, tmp42, tmp43, tmp44] = items16;
   function useVoicePanelDockMorphStateTsx9() {
     if (_undefined.get() === _undefined2.DISMISSED) {
       let num2 = 0;
@@ -260,31 +265,24 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return num;
   }
-  const items17 = [tmp39, tmp40, tmp41, tmp42];
+  const items17 = [tmp41, tmp42, tmp43, tmp44];
   useVoicePanelDockMorphStateTsx9.__closure = items17;
   useVoicePanelDockMorphStateTsx9.__workletHash = 11998655504610;
-  useVoicePanelDockMorphStateTsx9.__initData = tmp38;
-  const derivedValue2 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx9,
-  );
-  const tmpResult39 = require("../../../../../_runtime/metro/01658__.js");
+  useVoicePanelDockMorphStateTsx9.__initData = tmp40;
+  const derivedValue2 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx9);
+  const tmpResult40 = tmp(1659);
   const items18 = [closure_16, derivedValue2];
-  _require = undefined;
-  [tmp44, tmp45] = items18;
+  [tmp46, tmp47] = items18;
   function useVoicePanelDockMorphStateTsx10() {
     return 0 === _undefined.get();
   }
-  const items19 = [tmp45];
+  const items19 = [tmp47];
   useVoicePanelDockMorphStateTsx10.__closure = items19;
   useVoicePanelDockMorphStateTsx10.__workletHash = 9313360300259;
-  useVoicePanelDockMorphStateTsx10.__initData = tmp44;
-  const derivedValue3 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx10,
-  );
-  _require = undefined;
-  const tmpResult40 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue4 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(1);
-  _require = sharedValue4;
+  useVoicePanelDockMorphStateTsx10.__initData = tmp46;
+  const derivedValue3 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx10);
+  const tmpResult41 = tmp(1659);
+  const sharedValue4 = tmp(1659).useSharedValue(1);
   noop.useRef(false);
   noop.useRef(false);
   const items20 = [sharedValue4];
@@ -304,12 +302,11 @@ export default function useVoicePanelDockMorphState(arg0) {
       const result = _undefined.set(spring_spring.withSpring(1, VoicePanelSheetMorph.DOCK_SPACE_SPRING_CONFIG));
     }
   }, items21);
-  const tmpResult41 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue5 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const tmpResult42 = require("../../../../../_runtime/metro/01658__.js");
+  const tmpResult42 = tmp(1659);
+  const sharedValue5 = tmp(1659).useSharedValue(false);
+  const tmpResult43 = tmp(1659);
   const items22 = [closure_17, sharedValue5, sharedValue, mode, c4];
-  _require = undefined;
-  [tmp51, tmp52, tmp53, tmp54, tmp55] = items22;
+  [tmp53, tmp54, tmp55, tmp56, tmp57] = items22;
   function useVoicePanelDockMorphStateTsx11() {
     value = _undefined.get();
     if (!value) {
@@ -321,17 +318,14 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return value;
   }
-  const items23 = [tmp52, tmp53, tmp54, tmp55];
+  const items23 = [tmp54, tmp55, tmp56, tmp57];
   useVoicePanelDockMorphStateTsx11.__closure = items23;
   useVoicePanelDockMorphStateTsx11.__workletHash = 2842369107004;
-  useVoicePanelDockMorphStateTsx11.__initData = tmp51;
-  const derivedValue4 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx11,
-  );
-  const tmpResult43 = require("../../../../../_runtime/metro/01658__.js");
-  const items24 = [closure_18, require("spring/spring").withSpring, derivedValue4, c5];
-  _require = undefined;
-  [tmp57, tmp58, tmp59, tmp60] = items24;
+  useVoicePanelDockMorphStateTsx11.__initData = tmp53;
+  const derivedValue4 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx11);
+  const tmpResult44 = tmp(1659);
+  const items24 = [closure_18, tmp(5736).withSpring, derivedValue4, c5];
+  [tmp59, tmp60, tmp61, tmp62] = items24;
   function useVoicePanelDockMorphStateTsx12() {
     let num = 0;
     if (_undefined2.get()) {
@@ -339,25 +333,15 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return _undefined(num, c2);
   }
-  const items25 = [tmp58, tmp59, tmp60];
+  const items25 = [tmp60, tmp61, tmp62];
   useVoicePanelDockMorphStateTsx12.__closure = items25;
   useVoicePanelDockMorphStateTsx12.__workletHash = 4055713938309;
-  useVoicePanelDockMorphStateTsx12.__initData = tmp57;
-  const derivedValue5 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx12,
-  );
-  const tmpResult44 = require("../../../../../_runtime/metro/01658__.js");
-  const items26 = [
-    closure_19,
-    require("spring/spring").withSpring,
-    mode,
-    c4,
-    derivedValue1,
-    require("VoicePanelSheetMorph").DOCK_SPACE_SPRING_CONFIG,
-  ];
-  _require = undefined;
+  useVoicePanelDockMorphStateTsx12.__initData = tmp59;
+  const derivedValue5 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx12);
+  const tmpResult45 = tmp(1659);
+  const items26 = [closure_19, tmp(5736).withSpring, mode, c4, derivedValue1, tmp(11657).DOCK_SPACE_SPRING_CONFIG];
   c4 = undefined;
-  [tmp62, tmp63, tmp64, tmp65, tmp66, tmp67] = items26;
+  [tmp64, tmp65, tmp66, tmp67, tmp68, tmp69] = items26;
   function useVoicePanelDockMorphStateTsx13() {
     let num = 0;
     if (_undefined2.get() === _undefined3.DISMISSED) {
@@ -368,24 +352,15 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return _undefined(num, c4);
   }
-  const items27 = [tmp63, tmp64, tmp65, tmp66, tmp67];
+  const items27 = [tmp65, tmp66, tmp67, tmp68, tmp69];
   useVoicePanelDockMorphStateTsx13.__closure = items27;
   useVoicePanelDockMorphStateTsx13.__workletHash = 11884228837973;
-  useVoicePanelDockMorphStateTsx13.__initData = tmp62;
-  const derivedValue6 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx13,
-  );
-  const tmpResult45 = require("../../../../../_runtime/metro/01658__.js");
-  const tmp69 = useIsDockCoveredByActivityDefault();
-  const items28 = [
-    closure_20,
-    require("spring/spring").withSpring,
-    tmp69,
-    derivedValue2,
-    require("VoicePanelSheetMorph").DOCK_SPACE_SPRING_CONFIG,
-  ];
-  _require = undefined;
-  [tmp70, tmp71, tmp72, tmp73, tmp74] = items28;
+  useVoicePanelDockMorphStateTsx13.__initData = tmp64;
+  const derivedValue6 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx13);
+  const tmpResult46 = tmp(1659);
+  const tmp71 = useIsDockCoveredByActivityDefault();
+  const items28 = [closure_20, tmp(5736).withSpring, tmp71, derivedValue2, tmp(11657).DOCK_SPACE_SPRING_CONFIG];
+  [tmp72, tmp73, tmp74, tmp75, tmp76] = items28;
   function useVoicePanelDockMorphStateTsx14() {
     let num = 0;
     if (c1) {
@@ -396,16 +371,14 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return _undefined(num, c3);
   }
-  const items29 = [tmp71, tmp72, tmp73, tmp74];
+  const items29 = [tmp73, tmp74, tmp75, tmp76];
   useVoicePanelDockMorphStateTsx14.__closure = items29;
   useVoicePanelDockMorphStateTsx14.__workletHash = 15444941422787;
-  useVoicePanelDockMorphStateTsx14.__initData = tmp70;
-  const derivedValue7 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx14,
-  );
-  const tmpResult46 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue6 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(mountsMinimized);
-  const tmpResult47 = require("../../../../../_runtime/metro/01658__.js");
+  useVoicePanelDockMorphStateTsx14.__initData = tmp72;
+  const derivedValue7 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx14);
+  const tmpResult47 = tmp(1659);
+  const sharedValue6 = tmp(1659).useSharedValue(mountsMinimized);
+  const tmpResult48 = tmp(1659);
   const items30 = [
     closure_21,
     derivedValue1,
@@ -414,49 +387,49 @@ export default function useVoicePanelDockMorphState(arg0) {
     c4,
     wrapperDimensions,
     derivedValue,
-    require("../../../../../_runtime/metro/01658__.js").clamp,
+    heldSheetTop,
+    tmp(1659).clamp,
     derivedValue2,
     sharedValue6,
-    require("spring/spring").withSpring,
-    require("VoicePanelSheetMorph").SHEET_MORPH_PHYSICS,
+    tmp(5736).withSpring,
+    tmp(11657).SHEET_MORPH_PHYSICS,
   ];
-  _require = undefined;
   c4 = undefined;
   c10 = undefined;
-  [tmp77, tmp78, tmp79, tmp80, tmp81, tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88] = items30;
+  c11 = undefined;
+  [tmp79, tmp80, tmp81, tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90, tmp91] = items30;
   function useVoicePanelDockMorphStateTsx15() {
     if (_undefined.get()) {
       value = _undefined2.get();
       if (value.gestureActive) {
         if (_undefined3.get() !== _undefined4.DISMISSED) {
           const diff = _undefined5.get().drawerHeight - _undefined6.get();
+          const diff1 = diff - _undefined7.get();
           let num3 = 0;
-          if (diff > 0) {
-            num3 = _undefined7(value.y / diff, 0, 1);
+          if (diff1 > 0) {
+            num3 = _undefined8(value.y / diff1, 0, 1);
           }
           return num3;
         }
       }
-      const value2 = _undefined8.get();
+      const value2 = _undefined9.get();
       let tmp8 = value2;
-      if (!_undefined9.get()) {
-        tmp8 = _undefined10(value2, c10);
+      if (!_undefined10.get()) {
+        tmp8 = _undefined11(value2, c11);
       }
       return tmp8;
     } else {
       return 0;
     }
   }
-  const items31 = [tmp78, tmp79, tmp80, tmp81, tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88];
+  const items31 = [tmp80, tmp81, tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90, tmp91];
   useVoicePanelDockMorphStateTsx15.__closure = items31;
-  useVoicePanelDockMorphStateTsx15.__workletHash = 16670830062611;
-  useVoicePanelDockMorphStateTsx15.__initData = tmp77;
-  const derivedValue8 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx15,
-  );
-  const tmpResult48 = require("../../../../../_runtime/metro/01658__.js");
+  useVoicePanelDockMorphStateTsx15.__workletHash = 1912206671275;
+  useVoicePanelDockMorphStateTsx15.__initData = tmp79;
+  const derivedValue8 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx15);
+  const tmpResult49 = tmp(1659);
   const items32 = [closure_22, sharedValue6, derivedValue8, derivedValue2];
-  [tmp90, tmp91, tmp92, tmp93] = items32;
+  [tmp93, tmp94, tmp95, tmp96] = items32;
   function useVoicePanelDockMorphStateTsx16() {
     value = _undefined.get();
     if (value) {
@@ -465,42 +438,65 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return value;
   }
-  const items33 = [tmp91, tmp92, tmp93];
+  const items33 = [tmp94, tmp95, tmp96];
   useVoicePanelDockMorphStateTsx16.__closure = items33;
   useVoicePanelDockMorphStateTsx16.__workletHash = 14318216426357;
-  useVoicePanelDockMorphStateTsx16.__initData = tmp90;
+  useVoicePanelDockMorphStateTsx16.__initData = tmp93;
   const items34 = [closure_23, sharedValue6];
-  _require = undefined;
-  [tmp94, tmp95] = items34;
+  [tmp97, tmp98] = items34;
   function useVoicePanelDockMorphStateTsx17(arg0) {
     if (arg0) {
       const result = _undefined.set(false);
     }
   }
-  const items35 = [tmp95];
+  const items35 = [tmp98];
   useVoicePanelDockMorphStateTsx17.__closure = items35;
   useVoicePanelDockMorphStateTsx17.__workletHash = 14577082908322;
-  useVoicePanelDockMorphStateTsx17.__initData = tmp94;
-  const animatedReaction3 = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  useVoicePanelDockMorphStateTsx17.__initData = tmp97;
+  const animatedReaction3 = tmp(1659).useAnimatedReaction(
     useVoicePanelDockMorphStateTsx16,
     useVoicePanelDockMorphStateTsx17,
   );
-  const tmpResult49 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue7 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(null);
-  const tmpResult50 = require("../../../../../_runtime/metro/01658__.js");
-  const items36 = [
-    closure_24,
+  const tmpResult50 = tmp(1659);
+  const sharedValue7 = tmp(1659).useSharedValue(null);
+  const tmpResult51 = tmp(1659);
+  const items36 = [closure_24, heldSheetTop, sharedValue7, wrapperDimensions];
+  [tmp101, tmp102, tmp103, tmp104] = items36;
+  function useVoicePanelDockMorphStateTsx18() {
+    value = _undefined.get();
+    if (null == _undefined2.get()) {
+      if (value > 0) {
+        const value2 = _undefined3.get();
+        const size = {
+          x: value2.drawerX,
+          y: value2.drawerY + value,
+          width: value2.drawerWidth,
+          height: value2.drawerHeight - value,
+        };
+        return size;
+      }
+    }
+    return _undefined2.get();
+  }
+  const items37 = [tmp102, tmp103, tmp104];
+  useVoicePanelDockMorphStateTsx18.__closure = items37;
+  useVoicePanelDockMorphStateTsx18.__workletHash = 7259243882893;
+  useVoicePanelDockMorphStateTsx18.__initData = tmp101;
+  const derivedValue9 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx18);
+  const tmpResult52 = tmp(1659);
+  const items38 = [
+    closure_25,
     sharedValue7,
     connected,
     derivedValue8,
-    require("VoicePanelSheetMorph").SHEET_MORPH_PHYSICS,
+    tmp(11657).SHEET_MORPH_PHYSICS,
     sharedValue,
     mode,
     c4,
   ];
   c4 = undefined;
-  [tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105] = items36;
-  function useVoicePanelDockMorphStateTsx18() {
+  [tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113] = items38;
+  function useVoicePanelDockMorphStateTsx19() {
     value = null != _undefined.get();
     if (value) {
       value = _undefined2.get();
@@ -517,41 +513,31 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return value;
   }
-  const items37 = [tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105];
-  useVoicePanelDockMorphStateTsx18.__closure = items37;
-  useVoicePanelDockMorphStateTsx18.__workletHash = 7049638413356;
-  useVoicePanelDockMorphStateTsx18.__initData = tmp98;
-  const items38 = [closure_25, sharedValue7];
-  _require = undefined;
-  [tmp106, tmp107] = items38;
-  function useVoicePanelDockMorphStateTsx19(arg0) {
+  const items39 = [tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113];
+  useVoicePanelDockMorphStateTsx19.__closure = items39;
+  useVoicePanelDockMorphStateTsx19.__workletHash = 3357926863821;
+  useVoicePanelDockMorphStateTsx19.__initData = tmp106;
+  const items40 = [closure_26, sharedValue7];
+  [tmp114, tmp115] = items40;
+  function useVoicePanelDockMorphStateTsx20(arg0) {
     if (arg0) {
       const result = _undefined.set(null);
     }
   }
-  const items39 = [tmp107];
-  useVoicePanelDockMorphStateTsx19.__closure = items39;
-  useVoicePanelDockMorphStateTsx19.__workletHash = 11308110243690;
-  useVoicePanelDockMorphStateTsx19.__initData = tmp106;
-  const animatedReaction4 = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
-    useVoicePanelDockMorphStateTsx18,
+  const items41 = [tmp115];
+  useVoicePanelDockMorphStateTsx20.__closure = items41;
+  useVoicePanelDockMorphStateTsx20.__workletHash = 2820041105024;
+  useVoicePanelDockMorphStateTsx20.__initData = tmp114;
+  const animatedReaction4 = tmp(1659).useAnimatedReaction(
     useVoicePanelDockMorphStateTsx19,
+    useVoicePanelDockMorphStateTsx20,
   );
-  const tmpResult51 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue8 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
-  const tmpResult52 = require("../../../../../_runtime/metro/01658__.js");
-  const items40 = [
-    closure_26,
-    sharedValue,
-    mode,
-    c4,
-    derivedValue3,
-    derivedValue8,
-    require("VoicePanelSheetMorph").SHEET_MORPH_PHYSICS,
-  ];
-  _require = undefined;
-  [tmp110, tmp111, tmp112, tmp113, tmp114, tmp115, tmp116] = items40;
-  function useVoicePanelDockMorphStateTsx20() {
+  const tmpResult53 = tmp(1659);
+  const sharedValue8 = tmp(1659).useSharedValue(0);
+  const tmpResult54 = tmp(1659);
+  const items42 = [closure_27, sharedValue, mode, c4, derivedValue3, derivedValue8, tmp(11657).SHEET_MORPH_PHYSICS];
+  [tmp118, tmp119, tmp120, tmp121, tmp122, tmp123, tmp124] = items42;
+  function useVoicePanelDockMorphStateTsx21() {
     const gestureActive = _undefined.get().gestureActive;
     let tmp2 = _undefined2.get() === _undefined3.DISMISSED;
     if (!tmp2) {
@@ -575,19 +561,13 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return tmp2;
   }
-  const items41 = [tmp111, tmp112, tmp113, tmp114, tmp115, tmp116];
-  useVoicePanelDockMorphStateTsx20.__closure = items41;
-  useVoicePanelDockMorphStateTsx20.__workletHash = 9267373332542;
-  useVoicePanelDockMorphStateTsx20.__initData = tmp110;
-  const items42 = [
-    closure_27,
-    sharedValue8,
-    require("timing/timing").withTiming,
-    require("VoicePanelSheetMorph").DOCK_CONTENT_SWAP_TIMING,
-  ];
-  _require = undefined;
-  [tmp117, tmp118, tmp119, tmp120] = items42;
-  function useVoicePanelDockMorphStateTsx21(arg0) {
+  const items43 = [tmp119, tmp120, tmp121, tmp122, tmp123, tmp124];
+  useVoicePanelDockMorphStateTsx21.__closure = items43;
+  useVoicePanelDockMorphStateTsx21.__workletHash = 2660722775839;
+  useVoicePanelDockMorphStateTsx21.__initData = tmp118;
+  const items44 = [closure_28, sharedValue8, tmp(5751).withTiming, tmp(11657).DOCK_CONTENT_SWAP_TIMING];
+  [tmp125, tmp126, tmp127, tmp128] = items44;
+  function useVoicePanelDockMorphStateTsx22(arg0) {
     let tmp = arg0;
     if (arg0) {
       tmp = 0 !== _undefined.get();
@@ -596,38 +576,37 @@ export default function useVoicePanelDockMorphState(arg0) {
       const result = _undefined.set(_undefined2(0, c2));
     }
   }
-  const items43 = [tmp118, tmp119, tmp120];
-  useVoicePanelDockMorphStateTsx21.__closure = items43;
-  useVoicePanelDockMorphStateTsx21.__workletHash = 9767573494832;
-  useVoicePanelDockMorphStateTsx21.__initData = tmp117;
-  const animatedReaction5 = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
-    useVoicePanelDockMorphStateTsx20,
+  const items45 = [tmp126, tmp127, tmp128];
+  useVoicePanelDockMorphStateTsx22.__closure = items45;
+  useVoicePanelDockMorphStateTsx22.__workletHash = 8727620680019;
+  useVoicePanelDockMorphStateTsx22.__initData = tmp125;
+  const animatedReaction5 = tmp(1659).useAnimatedReaction(
     useVoicePanelDockMorphStateTsx21,
+    useVoicePanelDockMorphStateTsx22,
   );
-  const tmpResult53 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue9 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const tmpResult54 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue10 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const tmpResult55 = require("../../../../../_runtime/metro/01658__.js");
-  const items44 = [
-    closure_28,
+  const tmpResult55 = tmp(1659);
+  const sharedValue9 = tmp(1659).useSharedValue(false);
+  const tmpResult56 = tmp(1659);
+  const sharedValue10 = tmp(1659).useSharedValue(false);
+  const tmpResult57 = tmp(1659);
+  const items46 = [
+    closure_29,
     derivedValue1,
     sharedValue9,
     sharedValue,
     sharedValue10,
     derivedValue2,
-    require("VoicePanelSheetMorph").SHEET_MORPH_PHYSICS,
+    tmp(11657).SHEET_MORPH_PHYSICS,
     derivedValue8,
     derivedValue5,
     sharedValue8,
     sharedValue7,
   ];
-  _require = undefined;
   c7 = undefined;
   c8 = undefined;
   c9 = undefined;
-  [tmp124, tmp125, tmp126, tmp127, tmp128, tmp129, tmp130, tmp131, tmp132, tmp133, tmp134] = items44;
-  function useVoicePanelDockMorphStateTsx22() {
+  [tmp132, tmp133, tmp134, tmp135, tmp136, tmp137, tmp138, tmp139, tmp140, tmp141, tmp142] = items46;
+  function useVoicePanelDockMorphStateTsx23() {
     if (_undefined.get()) {
       if (!_undefined2.get()) {
         if (!_undefined3.get().gestureActive) {
@@ -654,34 +633,28 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return false;
   }
-  const items45 = [tmp125, tmp126, tmp127, tmp128, tmp129, tmp130, tmp131, tmp132, tmp133, tmp134];
-  useVoicePanelDockMorphStateTsx22.__closure = items45;
-  useVoicePanelDockMorphStateTsx22.__workletHash = 14048220308711;
-  useVoicePanelDockMorphStateTsx22.__initData = tmp124;
-  const derivedValue9 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx22,
-  );
-  const tmpResult56 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue11 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
-  const tmpResult57 = require("../../../../../_runtime/metro/01658__.js");
-  const items46 = [closure_29, safeArea];
-  _require = undefined;
-  [tmp137, tmp138] = items46;
-  function useVoicePanelDockMorphStateTsx23() {
+  const items47 = [tmp133, tmp134, tmp135, tmp136, tmp137, tmp138, tmp139, tmp140, tmp141, tmp142];
+  useVoicePanelDockMorphStateTsx23.__closure = items47;
+  useVoicePanelDockMorphStateTsx23.__workletHash = 7034967605510;
+  useVoicePanelDockMorphStateTsx23.__initData = tmp132;
+  const derivedValue10 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx23);
+  const tmpResult58 = tmp(1659);
+  const sharedValue11 = tmp(1659).useSharedValue(0);
+  const tmpResult59 = tmp(1659);
+  const items48 = [closure_30, safeArea];
+  [tmp145, tmp146] = items48;
+  function useVoicePanelDockMorphStateTsx24() {
     return _undefined.get().left;
   }
-  const items47 = [tmp138];
-  useVoicePanelDockMorphStateTsx23.__closure = items47;
-  useVoicePanelDockMorphStateTsx23.__workletHash = 6282712608507;
-  useVoicePanelDockMorphStateTsx23.__initData = tmp137;
-  const derivedValue10 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx23,
-  );
-  const tmpResult58 = require("../../../../../_runtime/metro/01658__.js");
-  const items48 = [closure_30, sharedValue11, derivedValue10, wrapperDimensions];
-  _require = undefined;
-  [tmp140, tmp141, tmp142, tmp143] = items48;
-  function useVoicePanelDockMorphStateTsx24() {
+  const items49 = [tmp146];
+  useVoicePanelDockMorphStateTsx24.__closure = items49;
+  useVoicePanelDockMorphStateTsx24.__workletHash = 10879150321244;
+  useVoicePanelDockMorphStateTsx24.__initData = tmp145;
+  const derivedValue11 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx24);
+  const tmpResult60 = tmp(1659);
+  const items50 = [closure_31, sharedValue11, derivedValue11, wrapperDimensions];
+  [tmp148, tmp149, tmp150, tmp151] = items50;
+  function useVoicePanelDockMorphStateTsx25() {
     value = _undefined.get();
     let num = 0;
     if (value > 0) {
@@ -691,33 +664,28 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return num;
   }
-  const items49 = [tmp141, tmp142, tmp143];
-  useVoicePanelDockMorphStateTsx24.__closure = items49;
-  useVoicePanelDockMorphStateTsx24.__workletHash = 11175662872542;
-  useVoicePanelDockMorphStateTsx24.__initData = tmp140;
-  const derivedValue11 = require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-    useVoicePanelDockMorphStateTsx24,
-  );
-  const tmpResult59 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue12 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(
-    wrapperDimensions.get().drawerWidth,
-  );
-  const tmpResult60 = require("../../../../../_runtime/metro/01658__.js");
-  const items50 = [
-    closure_31,
+  const items51 = [tmp149, tmp150, tmp151];
+  useVoicePanelDockMorphStateTsx25.__closure = items51;
+  useVoicePanelDockMorphStateTsx25.__workletHash = 594785560511;
+  useVoicePanelDockMorphStateTsx25.__initData = tmp148;
+  const derivedValue12 = tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx25);
+  const tmpResult61 = tmp(1659);
+  const sharedValue12 = tmp(1659).useSharedValue(wrapperDimensions.get().drawerWidth);
+  const tmpResult62 = tmp(1659);
+  const items52 = [
+    closure_32,
     isDockEnabled,
     wrapperDimensions,
-    derivedValue11,
+    derivedValue12,
     sharedValue7,
     derivedValue8,
     derivedValue2,
     sharedValue8,
   ];
-  _require = undefined;
   c5 = undefined;
   c6 = undefined;
-  [tmp146, tmp147, tmp148, tmp149, tmp150, tmp151, tmp152, tmp153] = items50;
-  function useVoicePanelDockMorphStateTsx25() {
+  [tmp154, tmp155, tmp156, tmp157, tmp158, tmp159, tmp160, tmp161] = items52;
+  function useVoicePanelDockMorphStateTsx26() {
     if (c0) {
       const drawerWidth = _undefined2.get().drawerWidth;
       value = _undefined3.get();
@@ -751,19 +719,13 @@ export default function useVoicePanelDockMorphState(arg0) {
       return null;
     }
   }
-  const items51 = [tmp147, tmp148, tmp149, tmp150, tmp151, tmp152, tmp153];
-  useVoicePanelDockMorphStateTsx25.__closure = items51;
-  useVoicePanelDockMorphStateTsx25.__workletHash = 4754367317170;
-  useVoicePanelDockMorphStateTsx25.__initData = tmp146;
-  const items52 = [
-    closure_32,
-    sharedValue12,
-    require("spring/spring").withSpring,
-    require("VoicePanelSheetMorph").SHEET_MORPH_PHYSICS,
-  ];
-  _require = undefined;
-  [tmp154, tmp155, tmp156, tmp157] = items52;
-  function useVoicePanelDockMorphStateTsx26(arg0, width) {
+  const items53 = [tmp155, tmp156, tmp157, tmp158, tmp159, tmp160, tmp161];
+  useVoicePanelDockMorphStateTsx26.__closure = items53;
+  useVoicePanelDockMorphStateTsx26.__workletHash = 9471924355921;
+  useVoicePanelDockMorphStateTsx26.__initData = tmp154;
+  const items54 = [closure_33, sharedValue12, tmp(5736).withSpring, tmp(11657).SHEET_MORPH_PHYSICS];
+  [tmp162, tmp163, tmp164, tmp165] = items54;
+  function useVoicePanelDockMorphStateTsx27(arg0, width) {
     width = arg0;
     if (null != arg0) {
       const follows = width.follows;
@@ -786,30 +748,23 @@ export default function useVoicePanelDockMorphState(arg0) {
       const result = _undefined.set(width2);
     }
   }
-  const items53 = [tmp155, tmp156, tmp157];
-  useVoicePanelDockMorphStateTsx26.__closure = items53;
-  useVoicePanelDockMorphStateTsx26.__workletHash = 5086911464732;
-  useVoicePanelDockMorphStateTsx26.__initData = tmp154;
-  const animatedReaction6 = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
-    useVoicePanelDockMorphStateTsx25,
+  const items55 = [tmp163, tmp164, tmp165];
+  useVoicePanelDockMorphStateTsx27.__closure = items55;
+  useVoicePanelDockMorphStateTsx27.__workletHash = 13184549536765;
+  useVoicePanelDockMorphStateTsx27.__initData = tmp162;
+  const animatedReaction6 = tmp(1659).useAnimatedReaction(
     useVoicePanelDockMorphStateTsx26,
+    useVoicePanelDockMorphStateTsx27,
   );
-  const tmpResult61 = require("../../../../../_runtime/metro/01658__.js");
-  const items54 = [
-    closure_33,
-    wrapperDimensions,
-    derivedValue10,
-    derivedValue11,
-    require("../../../../../_runtime/metro/01658__.js").clamp,
-    sharedValue12,
-  ];
+  const tmpResult63 = tmp(1659);
+  const items56 = [closure_34, wrapperDimensions, derivedValue11, derivedValue12, tmp(1659).clamp, sharedValue12];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   noop = undefined;
   c4 = undefined;
-  [tmp159, tmp160, tmp161, tmp162, tmp163, tmp164] = items54;
-  function useVoicePanelDockMorphStateTsx27() {
+  [tmp167, tmp168, tmp169, tmp170, tmp171, tmp172] = items56;
+  function useVoicePanelDockMorphStateTsx28() {
     const drawerWidth = _undefined.get().drawerWidth;
     value = _undefined2.get();
     const value2 = _undefined3.get();
@@ -826,11 +781,11 @@ export default function useVoicePanelDockMorphState(arg0) {
     }
     return num;
   }
-  const items55 = [tmp160, tmp161, tmp162, tmp163, tmp164];
-  useVoicePanelDockMorphStateTsx27.__closure = items55;
-  useVoicePanelDockMorphStateTsx27.__workletHash = 1534026483273;
-  useVoicePanelDockMorphStateTsx27.__initData = tmp159;
-  const tmpResult62 = require("../../../../../_runtime/metro/01658__.js");
+  const items57 = [tmp168, tmp169, tmp170, tmp171, tmp172];
+  useVoicePanelDockMorphStateTsx28.__closure = items57;
+  useVoicePanelDockMorphStateTsx28.__workletHash = 10996603367718;
+  useVoicePanelDockMorphStateTsx28.__initData = tmp167;
+  const tmpResult64 = tmp(1659);
   return {
     beginDockEntry: callback,
     committedMode: sharedValue1,
@@ -841,20 +796,21 @@ export default function useVoicePanelDockMorphState(arg0) {
     dockMinimizeProgress: derivedValue8,
     dockPressProgress: derivedValue5,
     dockPressed: sharedValue5,
-    dockRestLeft: derivedValue10,
-    dockRestWidth: derivedValue11,
+    dockRestLeft: derivedValue11,
+    dockRestWidth: derivedValue12,
     dockSlotWidth: sharedValue11,
-    dockSheetLeft: require("../../../../../_runtime/metro/01658__.js").useDerivedValue(
-      useVoicePanelDockMorphStateTsx27,
-    ),
+    dockSheetLeft: tmp(1659).useDerivedValue(useVoicePanelDockMorphStateTsx28),
     dockSheetWidth: sharedValue12,
     dockTouched: sharedValue9,
-    isDockInLayout: derivedValue9,
+    isDockInLayout: derivedValue10,
     isDockSlotEmpty: sharedValue10,
     handleDockSheetLayout: callback1,
     dockActivityHideProgress: derivedValue7,
     isDockConnected: derivedValue1,
     isDockExpanding: derivedValue3,
+    isHeldElsewhere,
+    heldSheetTop,
     sheetExitProgress: derivedValue6,
+    sheetMorphOrigin: derivedValue9,
   };
 }

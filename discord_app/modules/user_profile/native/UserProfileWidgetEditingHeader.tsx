@@ -1,6 +1,6 @@
 // discord_app/modules/user_profile/native/UserProfileWidgetEditingHeader.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import UserProfileAnalyticsUtils from "../UserProfileAnalyticsUtils.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -8,10 +8,10 @@ import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(8722).TrackUserProfileEditActions;
+let closure_6 = fn(8738).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   header: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 },
   heading: { flex: 1 },
@@ -30,10 +30,10 @@ export default function UserProfileWidgetEditingHeader() {
   const obj4 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.heading, children: null };
   const intl = stateFromStores(1113).intl;
   obj4.children = intl.string(stateFromStores(1113).t.OYlggR);
-  const items1 = [closure_7(stateFromStores(5711).Heading, obj4), ,];
+  const items1 = [closure_7(stateFromStores(5725).Heading, obj4), ,];
   const obj5 = { size: "sm", variant: "secondary", icon: null, text: null, onPress: null };
-  let obj2 = stateFromStores(15012);
-  obj5.icon = closure_7(stateFromStores(9504).PlusSmallIcon, { size: "xs", color: ref(575).colors.ICON_DEFAULT });
+  let obj2 = stateFromStores(15037);
+  obj5.icon = closure_7(stateFromStores(9520).PlusSmallIcon, { size: "xs", color: ref(575).colors.ICON_DEFAULT });
   const intl2 = stateFromStores(1113).intl;
   obj5.text = intl2.string(stateFromStores(1113).t["lBG2s/"]);
   obj5.onPress = function onPress() {
@@ -43,11 +43,11 @@ export default function UserProfileWidgetEditingHeader() {
     });
     const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(15807, dependencyMap.paths),
+      asyncRequireImpl(15834, dependencyMap.paths),
       "UserProfileWidgetAddActionSheet",
     );
   };
-  items1[1] = closure_7(stateFromStores(5725).Button, obj5);
+  items1[1] = closure_7(stateFromStores(5739).Button, obj5);
   const obj7 = {
     ref,
     size: "sm",
@@ -58,18 +58,18 @@ export default function UserProfileWidgetEditingHeader() {
     onPress: null,
   };
   const obj6 = { size: "xs", color: ref(575).colors.ICON_DEFAULT };
-  obj7.icon = closure_7(stateFromStores(13052).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
+  obj7.icon = closure_7(stateFromStores(13077).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
   const intl3 = stateFromStores(1113).intl;
   obj7.accessibilityLabel = intl3.string(stateFromStores(1113).t.tm1WHd);
   obj7.disabled = obj2.useBoardWidgets(stateFromStores).length < 2;
   obj7.onPress = function onPress() {
     return ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(16599, dependencyMap.paths),
+      asyncRequireImpl(16550, dependencyMap.paths),
       "UserProfileWidgetReorderActionSheet",
       { returnFocusRef: ref },
     );
   };
-  items1[2] = closure_7(stateFromStores(8045).IconButton, obj7);
+  items1[2] = closure_7(stateFromStores(8059).IconButton, obj7);
   obj3.children = items1;
   return closure_8(View, obj3);
 }

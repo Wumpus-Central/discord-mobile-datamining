@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/app_launcher/hooks/useCommand
 
 export function getCommandContext(type) {
   if ("contextless" === type.type) {
-    let obj = { channel: "fill", guild: "AnalyticEvents" };
+    let obj = { channel: "find", guild: "AnalyticEvents" };
   } else {
     obj = { channel: type.channel, guild: GuildStore.getGuild(type.channel.guild_id) };
   }
@@ -18,7 +18,7 @@ export function useCommandContext(context) {
   items = [context];
   return noop.useMemo(() => {
     if ("contextless" === type.type) {
-      let obj = { channel: "fill", guild: "AnalyticEvents" };
+      let obj = { channel: "find", guild: "AnalyticEvents" };
     } else {
       obj = { channel: type.channel, guild: GuildStore.getGuild(type.channel.guild_id) };
     }

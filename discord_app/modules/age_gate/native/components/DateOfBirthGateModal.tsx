@@ -8,7 +8,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const AgeGateSource = fn(1096).AgeGateSource;
-const AgeGate = fn(20127).ExistingUserAgeGateScreens;
+const AgeGate = fn(20183).ExistingUserAgeGateScreens;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_gate/native/components/DateOfBirthGateModal.tsx");
@@ -42,27 +42,27 @@ export default function DateOfBirthGateModal(source) {
             const obj2 = { text: null, variant: "success" };
             const intl = closure_0(1113).intl;
             obj2.text = intl.string(closure_0(1113).t.gUiIGZ);
-            closure_2_1(5902).open("AGE_GATE_AGE_VERIFIED", obj2);
+            closure_2_1(5916).open("AGE_GATE_AGE_VERIFIED", obj2);
           };
         }
         let obj2 = { onSuccess: fn, onClose: null, source: null };
         obj = source(1381);
-        obj2.onClose = source(20128).onGateClose;
+        obj2.onClose = source(20184).onGateClose;
         obj2.source = tmp;
         return jsx(ExistingUserAgeGateDefault, { onSuccess: fn, onClose: null, source: null });
       }
       fn = () => {
-        const result = closure_0(5858).closeAgeGateModalAfterSubmit();
-        const obj = closure_0(5858);
+        const result = closure_0(5872).closeAgeGateModalAfterSubmit();
+        const obj = closure_0(5872);
         const obj3 = { text: null, variant: "success" };
         const intl = closure_0(1113).intl;
         obj3.text = intl.string(closure_0(1113).t.gUiIGZ);
-        closure_2_1(5902).open("AGE_GATE_AGE_VERIFIED", obj3);
+        closure_2_1(5916).open("AGE_GATE_AGE_VERIFIED", obj3);
         if (closure_0 === constants.FAMILY_CENTER) {
-          closure_2_1(8286).initialPageLoad();
-          const tmp3Result = closure_2_1(8286);
+          closure_2_1(8302).initialPageLoad();
+          const tmp3Result = closure_2_1(8302);
         }
-        const obj2 = closure_2_1(5902);
+        const obj2 = closure_2_1(5916);
       };
     };
     obj2[NSFWGateGuild.AgeGate] = obj3;
@@ -93,7 +93,7 @@ export default function DateOfBirthGateModal(source) {
       impressionProperties: { existing_user: true },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(18139), {});
+        return closure_1_6(closure_1_1(18163), {});
       },
     };
     const obj6 = { headerTitle: ageGateNavigationCallbacks.renderHeaderTitle, headerLeft: null, render: null };
@@ -103,18 +103,18 @@ export default function DateOfBirthGateModal(source) {
       impressionProperties: { existing_user: true },
       render(arg0) {
         const merged = Object.assign(arg0);
-        return closure_1_6(closure_1_1(18139), {});
+        return closure_1_6(closure_1_1(18163), {});
       },
     };
     obj6.headerLeft = NavigatorHeader.getHeaderBackButton(fn);
     obj6.render = function render() {
-      const obj = { onClose: source(20128).onGateClose };
-      return closure_1_6(closure_1_1(7675), obj);
+      const obj = { onClose: source(20184).onGateClose };
+      return closure_1_6(closure_1_1(7689), obj);
     };
     obj2[NSFWGateGuild.NSFWGateGuild] = obj6;
     return obj2;
   }, items);
   let intl = source(1113).intl;
   obj.headerBackTitle = intl.string(source(1113).t["13/7kX"]);
-  return jsx(source(7315).Navigator, { screens: null, initialRouteName: AgeGate.AgeGate, headerBackTitle: null });
+  return jsx(source(7329).Navigator, { screens: null, initialRouteName: AgeGate.AgeGate, headerBackTitle: null });
 }

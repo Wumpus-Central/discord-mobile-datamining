@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/settings/native/ConjureSettingsSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4340 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4345 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -599,22 +599,22 @@ function SettingsTabStrip(tabs) {
   return closure_12(View, obj3);
 }
 const View = fn(17).View;
-let ConjureProjectStore = fn(5373);
+let ConjureProjectStore = fn(5387);
 ({ canPublishProject: closure_9, isProjectOwner: closure_10 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const ConjureSettingsSheet = "ConjureSettingsSheet";
 let obj = {
-  project: _modDef4340.W0eQfN,
-  app: _modDef4340.lFaJYF,
-  secrets: _modDef4340.vDpCPU,
-  permissions: _modDef4340.mfJiDj,
-  model: _modDef4340.Rs3qc9,
-  linked: _modDef4340.fBEHdq,
-  experimental: _modDef4340["0Pe9uw"],
+  project: _modDef4345.W0eQfN,
+  app: _modDef4345.lFaJYF,
+  secrets: _modDef4345.vDpCPU,
+  permissions: _modDef4345.mfJiDj,
+  model: _modDef4345.Rs3qc9,
+  linked: _modDef4345.fBEHdq,
+  experimental: _modDef4345["0Pe9uw"],
 };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: null };
   const obj2 = { gap: nativeDefault.space.PX_16, paddingBottom };

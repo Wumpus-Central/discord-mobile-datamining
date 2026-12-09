@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/native/useCoverColor.tsx
 import _modDef671 from "../../../../_runtime/metro/00671__.js";
-import privDefault from "../../../../_runtime/01458_priv.js";
+import privDefault from "../../../../_runtime/01457_priv.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -160,7 +160,7 @@ function fetchCoverColor(arg0, uri) {
     return obj2.pending;
   }
 }
-const sum = fn(5196).WCAGContrastRatios.Text + 0.3;
+const sum = fn(5211).WCAGContrastRatios.Text + 0.3;
 let closure_7 = new privDefault({ max: 256 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/native/useCoverColor.tsx");

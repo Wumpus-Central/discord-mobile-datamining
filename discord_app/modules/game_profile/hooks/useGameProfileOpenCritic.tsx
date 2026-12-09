@@ -1,10 +1,10 @@
 // discord_app/modules/game_profile/hooks/useGameProfileOpenCritic.tsx
 import util from "../../../intl/index.native.tsx";
 import OpenCriticTier from "../../../../discord_common/js/shared/shared-constants/OpenCriticTier.tsx";
-import _modDef9401 from "../../../../discord_assets/assets/game-profile/opencritic-mighty.png.js";
-import _modDef9402 from "../../../../discord_assets/assets/game-profile/opencritic-strong.png.js";
-import _modDef9403 from "../../../../discord_assets/assets/game-profile/opencritic-fair.png.js";
-import _modDef9404 from "../../../../discord_assets/assets/game-profile/opencritic-weak.png.js";
+import _modDef9417 from "../../../../discord_assets/assets/game-profile/opencritic-mighty.png.js";
+import _modDef9418 from "../../../../discord_assets/assets/game-profile/opencritic-strong.png.js";
+import _modDef9419 from "../../../../discord_assets/assets/game-profile/opencritic-fair.png.js";
+import _modDef9420 from "../../../../discord_assets/assets/game-profile/opencritic-weak.png.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileOpenCritic.tsx");
@@ -26,13 +26,13 @@ export function getOpenCriticTierText(tier) {
 }
 export function getOpenCriticTierImage(tier) {
   if (OpenCriticTier.OpenCriticTier.MIGHTY === tier) {
-    return _modDef9401;
+    return _modDef9417;
   } else if (OpenCriticTier.OpenCriticTier.STRONG === tier) {
-    return _modDef9402;
+    return _modDef9418;
   } else if (OpenCriticTier.OpenCriticTier.FAIR === tier) {
-    return _modDef9403;
+    return _modDef9419;
   } else if (OpenCriticTier.OpenCriticTier.WEAK === tier) {
-    return _modDef9404;
+    return _modDef9420;
   }
 }
 export function getOpenCriticCircleRatingColor(tier) {

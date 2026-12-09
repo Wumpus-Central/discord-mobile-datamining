@@ -232,17 +232,17 @@ function shouldShowInRecents(guild, record, initializationData) {
     return false;
   }
 }
-const ChannelRecord = fn(5042);
+const ChannelRecord = fn(5057);
 ({
   ChannelRecordBase: closure_14,
   isGuildReadableType: closure_15,
   isThread: closure_16,
   THREADED_CHANNEL_TYPES: closure_17,
 } = ChannelRecord);
-const ChannelListGuildActionRow = fn(9734).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9750).ChannelListGuildActionRow;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_30, GuildFeatures: closure_31 } = Constants);
-const ChannelFlags = fn(5045).ChannelFlags;
+const ChannelFlags = fn(5060).ChannelFlags;
 const Permissions = fn(1082).Permissions;
 let c34 = "placeholder-channel-id";
 const keyExtractor = {
@@ -285,7 +285,7 @@ class ChannelListImpl {
       rows: null,
       firstVoiceChannel: "t",
       allChannelsById: 0,
-      version: "&Auml;",
+      version: "&Atilde;",
     });
     merged.id = global;
     obj = closure_25;

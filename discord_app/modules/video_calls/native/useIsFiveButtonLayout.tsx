@@ -34,8 +34,8 @@ export function useIsFiveButtonLayout(id) {
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
-  const tmp6 = guild_id(9891);
-  const tmp6Result = guild_id(9891)(guild_id1, id);
+  const tmp6 = guild_id(9907);
+  const tmp6Result = guild_id(9907)(guild_id1, id);
   const items1 = [GuildStore];
   const items2 = [guild_id];
   const stateFromStores1 = tmp(504).useStateFromStores(items1, () => GuildStore.getGuild(guild_id), items2);
@@ -54,8 +54,8 @@ export function useIsFiveButtonLayout(id) {
   if (stateFromStores != null) {
     id1 = stateFromStores.id;
   }
-  const tmp5Result = guild_id(9893);
-  const tmp5ResultResult = guild_id(9893)(id1);
+  const tmp5Result = guild_id(9909);
+  const tmp5ResultResult = guild_id(9909)(id1);
   if (isConnectedToVoiceChannel) {
     isConnectedToVoiceChannel = tmp6Result;
   }

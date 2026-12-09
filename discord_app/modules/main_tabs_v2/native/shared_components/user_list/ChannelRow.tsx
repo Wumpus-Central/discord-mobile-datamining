@@ -1,6 +1,6 @@
 // discord_app/modules/main_tabs_v2/native/shared_components/user_list/ChannelRow.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef2174 from "../../../../../../_runtime/metro/02174__.js";
+import _modDef2175 from "../../../../../../_runtime/metro/02175__.js";
 import DateUtils from "../../../../../utils/DateUtils.tsx";
 import shared_getNodeText from "../../../../../design/utils/shared/getNodeText.tsx";
 import Text_Text from "../../../../../design/components/Text/native/Text.tsx";
@@ -19,11 +19,11 @@ import UserStore from "../../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let UserRowModes = fn(8960).UserRowModes;
-const ReadStateTypes = fn(6050).ReadStateTypes;
+let UserRowModes = fn(8976).UserRowModes;
+const ReadStateTypes = fn(6064).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   guildIcon: { flexShrink: 0, flexGrow: 0 },
   subLabel: { display: "flex", flexDirection: "row", alignItems: "center" },
@@ -184,7 +184,7 @@ export default noop.memo(function ChannelRow(channel) {
         const obj6 = {
           variant: "body-xs/medium",
           color: "text-subtle",
-          children: DateUtils.calendarFormatCompact(_modDef2174(tmp14)),
+          children: DateUtils.calendarFormatCompact(_modDef2175(tmp14)),
         };
         items1[1] = application_id(Text_Text.Text, obj6);
         obj4.children = items1;

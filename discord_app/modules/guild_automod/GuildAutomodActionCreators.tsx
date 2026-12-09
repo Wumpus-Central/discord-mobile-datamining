@@ -2,9 +2,6 @@
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import DispatcherDefault from "../../Dispatcher.tsx";
 import GlobalUtils from "../../utils/GlobalUtils.tsx";
-import HTTPUtils from "../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import AppAnalyticsUtils from "../app_analytics/AppAnalyticsUtils.tsx";
-import AutomodFeedback from "AutomodFeedback.tsx";
 import DataUtils from "DataUtils.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import GuildRoleStore from "../../stores/GuildRoleStore.tsx";
@@ -347,25 +344,77 @@ export function executeAlertAction() {
   }
   return applyArgumentsResult;
 }
-export function removeMentionRaidRestrictionWithFeedback(arg0, decision_id, arg2) {
+export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
   _require = arg0;
+  closure_1 = arg1;
   dependencyMap = arg2;
+  closure_3 = async function _onConfirm() {
+    if (dependencyMap === 2) {
+      dependencyMap = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp4 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        dependencyMap = 2;
+        if (0 === c1) {
+          if (arg0 === 1) {
+            dependencyMap = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            dependencyMap = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            const obj4 = { feedback_type: tmp2(8387).Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
+            tmp2(5584).trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, obj4);
+            const HTTP = tmp2(1287).HTTP;
+            const obj6 = { url: closure_1_8.GUILD_AUTOMOD_CLEAR_MENTION_RAID(_require), rejectWithError: true };
+            c1 = 1;
+            dependencyMap = 1;
+            const obj7 = { value: HTTP.post(obj6), done: false };
+            return obj7;
+          }
+        } else if (arg0 === 1) {
+          dependencyMap = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          dependencyMap = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          closure_128_2();
+          dependencyMap = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp9) {
+        dependencyMap = tmp;
+        throw tmp9;
+      }
+    }
+  };
   const guild = GuildStore.getGuild(arg0);
   let canResult = null != guild;
   if (canResult) {
-    canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
+    canResult = PermissionStore.can(constants.MANAGE_GUILD, guild);
   }
   if (canResult) {
     const result = require("GuildAutomodActionActionCreators").openConfirmRemoveMentionRaid(function onConfirm() {
-      const obj = AppAnalyticsUtils;
-      obj.trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, {
-        feedback_type: AutomodFeedback.Feedback.MENTION_RAID_REMOVE_RESTRICTION,
-        decision_id,
-      });
-      const HTTP = HTTPUtils.HTTP;
-      const obj2 = { feedback_type: AutomodFeedback.Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
-      HTTP.post({ url: React5.GUILD_AUTOMOD_CLEAR_MENTION_RAID(closure_0), rejectWithError: true });
-      closure_2();
+      const self = this;
+      const apply = closure_3.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
+      }
+      return applyArgumentsResult;
     });
     let obj = require("GuildAutomodActionActionCreators");
   }

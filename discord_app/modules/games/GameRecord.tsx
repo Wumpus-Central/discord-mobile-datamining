@@ -7,7 +7,7 @@ import Record from "../../lib/Record.tsx";
 import ApplicationRecord from "../../records/ApplicationRecord.tsx";
 
 require = fn;
-const createExecutable = fn(2147).createExecutable;
+const createExecutable = fn(2148).createExecutable;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/games/GameRecord.tsx");
 class GameRecord extends tmp2 {
@@ -233,7 +233,7 @@ prototype["getArtworkURLs"] = function getArtworkURLs(size) {
   );
   return mapped.filter(str(self[5]).isNotNullish);
 };
-prototype["getScreenshotURL"] = function getScreenshotURL(index, size) {
+prototype["getScreenshotURL"] = function getScreenshotURL(index, bound) {
   const screenshotUrls = this.screenshotUrls;
   let tmp;
   if (screenshotUrls != null) {
@@ -242,7 +242,7 @@ prototype["getScreenshotURL"] = function getScreenshotURL(index, size) {
   let tmp7Result = null;
   if (null != tmp) {
     const obj = { type: "url", value: tmp };
-    const obj2 = { size, format: null, keepAspectRatio: true };
+    const obj2 = { size: bound, format: null, keepAspectRatio: true };
     let str = null;
     if (AvatarUtils.SUPPORTS_WEBP) {
       str = "webp";

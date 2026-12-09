@@ -61,7 +61,7 @@ export function isRedundantLink(target, arg1) {
       onlyLinkContent = dependencyMap;
       findCodedLinks;
     }
-    const linkedGameOrgInvitesEnabled = getLinkedGameOrgInvitesEnabled(8528);
+    const linkedGameOrgInvitesEnabled = getLinkedGameOrgInvitesEnabled(8543);
     getLinkedGameOrgInvitesEnabled = linkedGameOrgInvitesEnabled.getLinkedGameOrgInvitesEnabled;
     onlyLinkContent = "redundant_link";
     stripGameServerShareLinks = getLinkedGameOrgInvitesEnabled("redundant_link");

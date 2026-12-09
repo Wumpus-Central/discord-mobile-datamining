@@ -20,7 +20,7 @@ export default function UserProfileEditNoteModal(arg0) {
   }
   navigation = undefined;
   onSave = undefined;
-  navigation = navigation(1505).useNavigation();
+  navigation = navigation(1506).useNavigation();
   [_slicedToArray, onSave] = handleClose.useState(false);
   items = [navigation];
   const effect = handleClose.useEffect(
@@ -34,7 +34,7 @@ export default function UserProfileEditNoteModal(arg0) {
   );
   navigation(1361);
   const obj3 = { initialRouteName: "root", headerStatusBarHeight: 12, headerStyle: null, screens: null };
-  let obj = navigation(1505);
+  let obj = navigation(1506);
   let obj4;
   if (!tmpResult.isAndroid()) {
     obj4 = { height: 56 };
@@ -48,16 +48,16 @@ export default function UserProfileEditNoteModal(arg0) {
     const obj = { variant: "heading-md/semibold", accessibilityRole: "header", children: null };
     const intl = navigation(1113).intl;
     obj.children = intl.string(navigation(1113).t.sHHsOM);
-    return jsx(navigation(5711).Text, { variant: "heading-md/semibold", accessibilityRole: "header", children: null });
+    return jsx(navigation(5725).Text, { variant: "heading-md/semibold", accessibilityRole: "header", children: null });
   };
   tmpResult = navigation(1361);
-  obj6.headerLeft = navigation(6831).getHeaderCloseButton(handleClose);
+  obj6.headerLeft = navigation(6845).getHeaderCloseButton(handleClose);
   obj6.render = function render() {
     return jsx(UserProfileEditNote.default, { userId: navigation, onSave, onClose: handleClose, shouldFocusInput });
   };
   obj5.root = obj6;
   obj3.screens = obj5;
-  return jsx(navigation(7315).Navigator, {
+  return jsx(navigation(7329).Navigator, {
     initialRouteName: "root",
     headerStatusBarHeight: 12,
     headerStyle: null,

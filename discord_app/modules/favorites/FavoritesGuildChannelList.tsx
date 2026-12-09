@@ -96,7 +96,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
   if (favoriteChannels == null) {
     favoriteChannels = FavoriteStore.getFavoriteChannels();
   }
-  new Set(favoriteChannels(10750).getAutoAddedThreadsCategoryIds(favoriteChannels));
+  new Set(favoriteChannels(10763).getAutoAddedThreadsCategoryIds(favoriteChannels));
   const isGuildCollapsedResult = UserGuildSettingsStore.isGuildCollapsed(id);
   dependencyMap = isGuildCollapsedResult;
   channel2 = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
@@ -275,8 +275,8 @@ function computeFavoritesState(favoriteChannels, arg1) {
     },
     set: undefined,
   });
-  let obj2 = favoriteChannels(10750);
-  const favoritesCategories = favoriteChannels(10737).getFavoritesCategories(favoriteChannels);
+  let obj2 = favoriteChannels(10763);
+  const favoritesCategories = favoriteChannels(10750).getFavoritesCategories(favoriteChannels);
   let found = favoritesCategories.filter((id) => null != id.id);
   let mapped = found.map((id) => {
     id = id.id;
@@ -651,12 +651,12 @@ function computeFavoritesState(favoriteChannels, arg1) {
     },
   };
 }
-const ChannelRecord = fn(5042);
+const ChannelRecord = fn(5057);
 ({ THREAD_CHANNEL_TYPES: closure_8, isGuildReadableType: closure_9, isVoiceChannel: closure_10 } = ChannelRecord);
-let closure_19 = fn(5120).createFavoritesGuildChannelRecord;
-const FavoritesConstants = fn(5051);
+let closure_19 = fn(5135).createFavoritesGuildChannelRecord;
+const FavoritesConstants = fn(5066);
 ({ FAVORITES_RAW_GUILD_ID: closure_20, MAX_FAVORITE_CHANNELS: closure_21 } = FavoritesConstants);
-const constants = fn(9734).ChannelListChannelNoticeRow;
+const constants = fn(9750).ChannelListChannelNoticeRow;
 const Permissions = fn(1082).Permissions;
 let items = [
   EmbeddedActivitiesStore,

@@ -1,12 +1,11 @@
 // discord_app/modules/replies/ReferencedMessageStore.tsx
 import initializeDefault from "../../../discord_common/js/packages/flux/index.tsx";
 import DispatcherDefault from "../../Dispatcher.tsx";
-import privDefault from "../../../_runtime/01458_priv.js";
+import privDefault from "../../../_runtime/01457_priv.js";
 import MessageRecordUtils from "../messages/MessageRecordUtils.tsx";
 import handleExplicitMediaScanTimeoutForMessage from "../explicit_media_redaction/handleExplicitMediaScanTimeoutForMessage.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
-import ChannelConversationsStore from "../conversations/ChannelConversationsStore.tsx";
-import ConversationPreviewStore from "../conversations/ConversationPreviewStore.tsx";
+import ConversationStore from "../conversations/ConversationStore.tsx";
 import ChannelStore from "../../stores/ChannelStore.tsx";
 import MessageStore from "../../stores/MessageStore.tsx";
 
@@ -45,17 +44,14 @@ function processMessage(message) {
       } else {
         message = MessageStore.getMessage(message_reference.channel_id, message_id);
         if (message == null) {
-          message = ChannelConversationsStore.getMessage(message_reference.channel_id, message_id);
-        }
-        if (message == null) {
-          message = ConversationPreviewStore.getMessage(message_id);
+          message = ConversationStore.getMessage(message_id);
         }
         if (null != message) {
           const obj4 = { state: merged.LOADED, message };
           const result2 = merged.set(message_reference.channel_id, message_id, obj4);
           flag2 = true;
         } else {
-          const result3 = merged.set(message_reference.channel_id, message_id, closure_11);
+          const result3 = merged.set(message_reference.channel_id, message_id, closure_10);
           flag2 = true;
         }
       }
@@ -78,7 +74,7 @@ function handleLoadMessages(messages) {
 }
 function handleSearchMessagesSuccess(data) {
   return anyChanged(data.data, (messages) =>
-    anyChanged(messages.messages, (arg0) => closure_1_16(arg0, (arg0) => closure_1_15(arg0))),
+    anyChanged(messages.messages, (arg0) => closure_1_15(arg0, (arg0) => closure_1_14(arg0))),
   );
 }
 function handleChannelDelete(channel) {
@@ -96,7 +92,7 @@ function handleLoadThreadsSuccess(firstMessages) {
   return tmp;
 }
 const Constants = fn(1071);
-({ MessageTypes: closure_8, MessageTypesWithLazyLoadedReferences: closure_9 } = Constants);
+({ MessageTypes: metroImportDefault, MessageTypesWithLazyLoadedReferences: closure_8 } = Constants);
 const ReferencedMessageState = {
   LOADED: 0,
   [0]: "LOADED",
@@ -105,7 +101,7 @@ const ReferencedMessageState = {
   DELETED: 2,
   [2]: "DELETED",
 };
-let closure_11 = Object.freeze({ state: ReferencedMessageState.NOT_LOADED });
+let closure_10 = Object.freeze({ state: ReferencedMessageState.NOT_LOADED });
 let set = new Set();
 class ChannelReferencedMessageCache {
   constructor() {
@@ -117,7 +113,7 @@ class ChannelReferencedMessageCache {
         return obj.handleCacheDisposed(arg0, arg1);
       },
     };
-    tmp2 = new closure_1(closure_2[6])(obj);
+    tmp2 = new closure_1(closure_2[5])(obj);
     obj1._cachedMessages = tmp2;
     set = new Set();
     obj1._cachedMessageIds = set;
@@ -273,7 +269,7 @@ const Store = initializeDefault.Store;
 class ReferencedMessageStore extends Store {}
 const prototype3 = ReferencedMessageStore.prototype;
 prototype3["initialize"] = function initialize() {
-  this.waitFor(MessageStore, ChannelStore, ChannelConversationsStore, ConversationPreviewStore);
+  this.waitFor(MessageStore, ChannelStore, ConversationStore);
 };
 prototype3["getMessageByReference"] = function getMessageByReference(messageReference) {
   value = undefined;
@@ -281,14 +277,14 @@ prototype3["getMessageByReference"] = function getMessageByReference(messageRefe
     value = merged.get(messageReference.channel_id, messageReference.message_id);
   }
   if (value == null) {
-    value = closure_11;
+    value = closure_10;
   }
   return value;
 };
 prototype3["getMessage"] = function getMessage(arg0, arg1) {
   value = merged.get(arg0, arg1);
   if (value == null) {
-    value = closure_11;
+    value = closure_10;
   }
   return value;
 };
@@ -306,7 +302,7 @@ ReferencedMessageStore.displayName = "ReferencedMessageStore";
 const referencedMessageStore = new ReferencedMessageStore(DispatcherDefault, {
   CACHE_LOADED: function handleCacheLoaded(messages) {
     return anyChanged(Object.values(messages.messages), (arg0) =>
-      anyChanged(Object.values(arg0), (arg0) => closure_1_15(arg0)),
+      anyChanged(Object.values(arg0), (arg0) => closure_1_14(arg0)),
     );
   },
   LOCAL_MESSAGES_LOADED: handleLoadMessages,
@@ -327,7 +323,7 @@ const referencedMessageStore = new ReferencedMessageStore(DispatcherDefault, {
       if (messages == null) {
         messages = [];
       }
-      return anyChanged(messages, (arg0) => closure_1_15(arg0));
+      return anyChanged(messages, (arg0) => closure_1_14(arg0));
     });
   },
   LOAD_THREADS_SUCCESS: handleLoadThreadsSuccess,

@@ -1,6 +1,6 @@
 // discord_app/modules/quests/native/AdvertiserCtaBanner.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
 import ButtonHooks from "../../../design/components/Button/native/ButtonHooks.native.tsx";
@@ -10,7 +10,7 @@ import AssetUtils from "../lib/AssetUtils.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const module_1658 = _mod1658;
+const module_1659 = _mod1659;
 
 require = fn;
 let closure_3 = ["style"];
@@ -18,9 +18,9 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6, Pressable } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let closure_9 = module_1658.createAnimatedComponent(Pressable);
+let closure_9 = module_1659.createAnimatedComponent(Pressable);
 const result = 2 * nativeDefault.space.PX_12;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_10 = createStyles.createStyles(() => {
   const obj = {
     outerContainer: null,
@@ -80,7 +80,7 @@ export default function AdvertiserCtaBanner(ctaInfo) {
     const size = { assetUrl: ctaInfo.iconImageUri, width: 40, height: 40 };
     scaledImageUrl = AssetUtils.getScaledImageUrl(size);
   }
-  const sharedValue = _mod1658.useSharedValue(0);
+  const sharedValue = _mod1659.useSharedValue(0);
   const buttonPressAnimationProps = ButtonHooks.useButtonPressAnimationProps(sharedValue);
   const obj2 = { style: null, onLayout, children: null };
   items = [tmp.outerContainer, style];
@@ -126,6 +126,6 @@ export default function AdvertiserCtaBanner(ctaInfo) {
   obj6.children = items2;
   obj5.children = React5(BackgroundBlurView.BackgroundBlurView, obj6);
   obj2.children = metroImportDefault(closure_9, obj5);
-  return metroImportDefault(module_1658.View, obj2);
+  return metroImportDefault(module_1659.View, obj2);
 }
 export const ADVERTISER_CTA_BANNER_MIN_HEIGHT = 40 + result;

@@ -3,7 +3,7 @@ import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/settings/ConjureRoleIds.tsx");
 
-export function haveSameRoleIds(first1, roleIds) {
-  set = new Set(first1);
+export function haveSameRoleIds(items, roleIds) {
+  set = new Set(items);
   return set.size === roleIds.length && roleIds.every((item) => set.has(item));
 }

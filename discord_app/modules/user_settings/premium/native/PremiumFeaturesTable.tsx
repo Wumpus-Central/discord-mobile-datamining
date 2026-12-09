@@ -4,10 +4,10 @@ import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
 import shared from "../../../../design/shared.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05738_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05752_LinearGradient.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
-import _modDef14047 from "../../../../../_runtime/metro/14047__.js";
-import _modDef14048 from "../../../../../_runtime/metro/14048__.js";
+import _modDef14071 from "../../../../../_runtime/metro/14071__.js";
+import _modDef14072 from "../../../../../_runtime/metro/14072__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -18,14 +18,14 @@ function CheckIcon() {
   const isThemeDarkResult = shared.isThemeDark(tmp3);
   const tmp6 = shared.isThemeDark(tmp3) ? unsafe_rawColors.WHITE : unsafe_rawColors.PRIMARY_860;
   return closure_1_11(native.Icon, {
-    source: _modDef14047,
+    source: _modDef14071,
     color: shared.isThemeDark(tmp3) ? unsafe_rawColors.WHITE : unsafe_rawColors.PRIMARY_860,
     size: native.IconSizes.SMALL,
   });
 }
 function CloseIcon() {
   const tmp = closure_16();
-  return closure_1_11(native.Icon, { source: _modDef14048, style: closure_16().icon, size: native.IconSizes.SMALL });
+  return closure_1_11(native.Icon, { source: _modDef14072, style: closure_16().icon, size: native.IconSizes.SMALL });
 }
 function CellText(arg0) {
   ({ text, style } = arg0);
@@ -241,7 +241,7 @@ const PremiumConstants = fn(1391);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let c13 = "rgba(184, 69, 193, 0.5)";
-let createStyles = fn(5189);
+let createStyles = fn(5204);
 let obj2 = {
   container: { display: "flex", flex: 1, width: "100%" },
   headerText: { textAlign: "center" },
@@ -269,7 +269,7 @@ obj2.cell = { paddingVertical: 12 };
 obj2.labelCell = { flex: 1, justifyContent: "flex-start" };
 obj2.dataCell = { flexDirection: "row", justifyContent: "center", alignItems: "center", width: 82 };
 let obj4 = { borderBottomLeftRadius: nativeDefault.radii.sm, borderBottomRightRadius: nativeDefault.radii.sm };
-obj2.themedHighlightedCell = { backgroundColor: fn(6052).PREMIUM_FEATURES_TABLE_HIGHLIGHTED_CELL_BG };
+obj2.themedHighlightedCell = { backgroundColor: fn(6066).PREMIUM_FEATURES_TABLE_HIGHLIGHTED_CELL_BG };
 obj2.nitroHomeHightlightedBorderLeftRight = {
   borderLeftColor: "rgba(184, 69, 193, 0.5)",
   borderLeftWidth: 2,
@@ -280,9 +280,9 @@ obj2.premiumGroupCard = { marginTop: 16 };
 obj2.priceContainer = { alignItems: "center" };
 obj2.priceText = { textAlign: "center" };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5189);
+createStyles = fn(5204);
 let obj7 = { icon: null };
-let obj5 = { backgroundColor: fn(6052).PREMIUM_FEATURES_TABLE_HIGHLIGHTED_CELL_BG };
+let obj5 = { backgroundColor: fn(6066).PREMIUM_FEATURES_TABLE_HIGHLIGHTED_CELL_BG };
 obj7.icon = { tintColor: nativeDefault.colors.TEXT_MUTED };
 let closure_16 = createStyles.createStyles(obj7);
 let size = fn(2);
@@ -439,15 +439,25 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
   obj15.label = closure_11(CellText, obj16);
   const intl10 = tmp9(tmp3[15]).intl;
   obj15.rowName = intl10.string(tmp9(tmp3[15]).t["ufhQC+"]);
-  tmp9Result = tmp9(tmp3[10]);
-  obj15.column1 = closure_11(tmp9(tmp3[27]).WithUploadLimitBetaBadge, {
-    showBadge: isEclairRaisedForViewer,
-    children: closure_11(tmp9(tmp3[14]).Text, {
+  if (isEclairRaisedForViewer) {
+    const obj17 = { align: "center", spacing: tmp2(tmp3[7]).space.PX_4, children: null };
+    const obj18 = {
       variant: "body-md/medium",
       color: "mobile-text-heading-primary",
       children: maxFileSizeForPremiumType,
-    }),
-  });
+    };
+    const items1 = [closure_11(tmp9(tmp3[14]).Text, obj18), closure_11(tmp9(tmp3[28]).UploadLimitBetaBadge, {})];
+    obj17.children = items1;
+    let tmp13Result = closure_12(tmp9(tmp3[27]).Stack, obj17);
+  } else {
+    const obj19 = {
+      variant: "body-md/medium",
+      color: "mobile-text-heading-primary",
+      children: maxFileSizeForPremiumType,
+    };
+    tmp13Result = closure_11(tmp9(tmp3[14]).Text, obj19);
+  }
+  obj15.column1 = tmp13Result;
   let combined = maxFileSizeForPremiumType;
   if (isEclairRaisedForViewer) {
     const intl11 = tmp9(tmp3[15]).intl;
@@ -462,29 +472,6 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
   });
   obj15.column2AccessibilityLabel = maxFileSizeForPremiumType1;
   items[4] = obj15;
-  const obj18 = {
-    label: null,
-    rowName: null,
-    column1: null,
-    column1AccessibilityLabel: null,
-    column2: null,
-    column2AccessibilityLabel: null,
-    hidden: null,
-  };
-  const obj19 = { text: null };
-  const intl12 = tmp9(tmp3[15]).intl;
-  obj19.text = intl12.string(tmp9(tmp3[15]).t["svn/YX"]);
-  obj18.label = closure_11(CellText, obj19);
-  const intl13 = tmp9(tmp3[15]).intl;
-  obj18.rowName = intl13.string(tmp9(tmp3[15]).t["svn/YX"]);
-  obj18.column1 = closure_11(CheckIcon, {});
-  const intl14 = tmp9(tmp3[15]).intl;
-  obj18.column1AccessibilityLabel = intl14.string(tmp9(tmp3[15]).t["tq+6t/"]);
-  obj18.column2 = closure_11(CheckIcon, {});
-  const intl15 = tmp9(tmp3[15]).intl;
-  obj18.column2AccessibilityLabel = intl15.string(tmp9(tmp3[15]).t["tq+6t/"]);
-  obj18.hidden = isFractionalOnly;
-  items[5] = obj18;
   const obj20 = {
     label: null,
     rowName: null,
@@ -495,40 +482,42 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
     hidden: null,
   };
   const obj21 = { text: null };
-  const intl16 = tmp9(tmp3[15]).intl;
-  obj21.text = intl16.formatToPlainString(tmp9(tmp3[15]).t.DbkNFj, { numBoosts });
+  const intl12 = tmp9(tmp3[15]).intl;
+  obj21.text = intl12.string(tmp9(tmp3[15]).t["svn/YX"]);
   obj20.label = closure_11(CellText, obj21);
-  const intl17 = tmp9(tmp3[15]).intl;
-  obj20.rowName = intl17.formatToPlainString(tmp9(tmp3[15]).t.DbkNFj, { numBoosts });
-  obj20.column1 = closure_11(CloseIcon, {});
-  const intl18 = tmp9(tmp3[15]).intl;
-  obj20.column1AccessibilityLabel = intl18.string(tmp9(tmp3[15]).t.l4qZrp);
+  const intl13 = tmp9(tmp3[15]).intl;
+  obj20.rowName = intl13.string(tmp9(tmp3[15]).t["svn/YX"]);
+  obj20.column1 = closure_11(CheckIcon, {});
+  const intl14 = tmp9(tmp3[15]).intl;
+  obj20.column1AccessibilityLabel = intl14.string(tmp9(tmp3[15]).t["tq+6t/"]);
   obj20.column2 = closure_11(CheckIcon, {});
-  const intl19 = tmp9(tmp3[15]).intl;
-  obj20.column2AccessibilityLabel = intl19.string(tmp9(tmp3[15]).t["tq+6t/"]);
+  const intl15 = tmp9(tmp3[15]).intl;
+  obj20.column2AccessibilityLabel = intl15.string(tmp9(tmp3[15]).t["tq+6t/"]);
   obj20.hidden = isFractionalOnly;
-  items[6] = obj20;
-  const obj24 = {
+  items[5] = obj20;
+  const obj22 = {
     label: null,
     rowName: null,
     column1: null,
     column1AccessibilityLabel: null,
     column2: null,
     column2AccessibilityLabel: null,
+    hidden: null,
   };
-  const obj25 = { text: null };
-  const intl20 = tmp9(tmp3[15]).intl;
-  obj25.text = intl20.string(tmp9(tmp3[15]).t["Gv/rQ6"]);
-  obj24.label = closure_11(CellText, obj25);
-  const intl21 = tmp9(tmp3[15]).intl;
-  obj24.rowName = intl21.string(tmp9(tmp3[15]).t["Gv/rQ6"]);
-  obj24.column1 = closure_11(CloseIcon, {});
-  const intl22 = tmp9(tmp3[15]).intl;
-  obj24.column1AccessibilityLabel = intl22.string(tmp9(tmp3[15]).t.l4qZrp);
-  obj24.column2 = closure_11(CheckIcon, {});
-  const intl23 = tmp9(tmp3[15]).intl;
-  obj24.column2AccessibilityLabel = intl23.string(tmp9(tmp3[15]).t["tq+6t/"]);
-  items[7] = obj24;
+  const obj23 = { text: null };
+  const intl16 = tmp9(tmp3[15]).intl;
+  obj23.text = intl16.formatToPlainString(tmp9(tmp3[15]).t.DbkNFj, { numBoosts });
+  obj22.label = closure_11(CellText, obj23);
+  const intl17 = tmp9(tmp3[15]).intl;
+  obj22.rowName = intl17.formatToPlainString(tmp9(tmp3[15]).t.DbkNFj, { numBoosts });
+  obj22.column1 = closure_11(CloseIcon, {});
+  const intl18 = tmp9(tmp3[15]).intl;
+  obj22.column1AccessibilityLabel = intl18.string(tmp9(tmp3[15]).t.l4qZrp);
+  obj22.column2 = closure_11(CheckIcon, {});
+  const intl19 = tmp9(tmp3[15]).intl;
+  obj22.column2AccessibilityLabel = intl19.string(tmp9(tmp3[15]).t["tq+6t/"]);
+  obj22.hidden = isFractionalOnly;
+  items[6] = obj22;
   const obj26 = {
     label: null,
     rowName: null,
@@ -538,18 +527,18 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
     column2AccessibilityLabel: null,
   };
   const obj27 = { text: null };
-  const intl24 = tmp9(tmp3[15]).intl;
-  obj27.text = intl24.string(tmp9(tmp3[15]).t.myyAEr);
+  const intl20 = tmp9(tmp3[15]).intl;
+  obj27.text = intl20.string(tmp9(tmp3[15]).t["Gv/rQ6"]);
   obj26.label = closure_11(CellText, obj27);
-  const intl25 = tmp9(tmp3[15]).intl;
-  obj26.rowName = intl25.string(tmp9(tmp3[15]).t.myyAEr);
+  const intl21 = tmp9(tmp3[15]).intl;
+  obj26.rowName = intl21.string(tmp9(tmp3[15]).t["Gv/rQ6"]);
   obj26.column1 = closure_11(CloseIcon, {});
-  const intl26 = tmp9(tmp3[15]).intl;
-  obj26.column1AccessibilityLabel = intl26.string(tmp9(tmp3[15]).t.l4qZrp);
+  const intl22 = tmp9(tmp3[15]).intl;
+  obj26.column1AccessibilityLabel = intl22.string(tmp9(tmp3[15]).t.l4qZrp);
   obj26.column2 = closure_11(CheckIcon, {});
-  const intl27 = tmp9(tmp3[15]).intl;
-  obj26.column2AccessibilityLabel = intl27.string(tmp9(tmp3[15]).t["tq+6t/"]);
-  items[8] = obj26;
+  const intl23 = tmp9(tmp3[15]).intl;
+  obj26.column2AccessibilityLabel = intl23.string(tmp9(tmp3[15]).t["tq+6t/"]);
+  items[7] = obj26;
   const obj28 = {
     label: null,
     rowName: null,
@@ -559,24 +548,45 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
     column2AccessibilityLabel: null,
   };
   const obj29 = { text: null };
-  const intl28 = tmp9(tmp3[15]).intl;
-  obj29.text = intl28.string(tmp9(tmp3[15]).t.S6yQr8);
+  const intl24 = tmp9(tmp3[15]).intl;
+  obj29.text = intl24.string(tmp9(tmp3[15]).t.myyAEr);
   obj28.label = closure_11(CellText, obj29);
-  const intl29 = tmp9(tmp3[15]).intl;
-  obj28.rowName = intl29.string(tmp9(tmp3[15]).t.S6yQr8);
+  const intl25 = tmp9(tmp3[15]).intl;
+  obj28.rowName = intl25.string(tmp9(tmp3[15]).t.myyAEr);
   obj28.column1 = closure_11(CloseIcon, {});
-  const intl30 = tmp9(tmp3[15]).intl;
-  obj28.column1AccessibilityLabel = intl30.string(tmp9(tmp3[15]).t.l4qZrp);
+  const intl26 = tmp9(tmp3[15]).intl;
+  obj28.column1AccessibilityLabel = intl26.string(tmp9(tmp3[15]).t.l4qZrp);
   obj28.column2 = closure_11(CheckIcon, {});
+  const intl27 = tmp9(tmp3[15]).intl;
+  obj28.column2AccessibilityLabel = intl27.string(tmp9(tmp3[15]).t["tq+6t/"]);
+  items[8] = obj28;
+  const obj30 = {
+    label: null,
+    rowName: null,
+    column1: null,
+    column1AccessibilityLabel: null,
+    column2: null,
+    column2AccessibilityLabel: null,
+  };
+  const obj31 = { text: null };
+  const intl28 = tmp9(tmp3[15]).intl;
+  obj31.text = intl28.string(tmp9(tmp3[15]).t.S6yQr8);
+  obj30.label = closure_11(CellText, obj31);
+  const intl29 = tmp9(tmp3[15]).intl;
+  obj30.rowName = intl29.string(tmp9(tmp3[15]).t.S6yQr8);
+  obj30.column1 = closure_11(CloseIcon, {});
+  const intl30 = tmp9(tmp3[15]).intl;
+  obj30.column1AccessibilityLabel = intl30.string(tmp9(tmp3[15]).t.l4qZrp);
+  obj30.column2 = closure_11(CheckIcon, {});
   const intl31 = tmp9(tmp3[15]).intl;
-  obj28.column2AccessibilityLabel = intl31.string(tmp9(tmp3[15]).t["tq+6t/"]);
-  items[9] = obj28;
+  obj30.column2AccessibilityLabel = intl31.string(tmp9(tmp3[15]).t["tq+6t/"]);
+  items[9] = obj30;
   items[10] = { withBottomBorder: false, withBottomBorderRadius: true, disableAccessibility: true };
   const found = items.filter((hidden) => null != hidden && !hidden.hidden);
-  const obj30 = { style: null, children: null };
-  const items1 = [tmp.container, highlightNitroBasic.style];
-  obj30.style = items1;
-  const obj31 = {
+  const obj32 = { style: null, children: null };
+  const items2 = [tmp.container, highlightNitroBasic.style];
+  obj32.style = items2;
+  const obj33 = {
     style: tmp.headerText,
     variant: "heading-xl/semibold",
     color: "mobile-text-heading-primary",
@@ -587,27 +597,20 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
     const intl32 = tmp9(tmp3[15]).intl;
     titleOverride = intl32.string(tmp9(tmp3[15]).t.vLz3Zs);
   }
-  obj31.children = titleOverride;
-  const items2 = [closure_11(tmp9(tmp3[14]).Text, obj31), ,];
+  obj33.children = titleOverride;
+  const items3 = [closure_11(tmp9(tmp3[14]).Text, obj33), ,];
   if (isPremiumGroup) {
     isPremiumGroup = null != premiumGroupRole;
   }
   if (isPremiumGroup) {
-    const obj32 = { style: tmp.premiumGroupCard, premiumGroupRole };
-    isPremiumGroup = closure_11(tmp2(tmp3[28]), obj32);
+    const obj34 = { style: tmp.premiumGroupCard, premiumGroupRole };
+    isPremiumGroup = closure_11(tmp2(tmp3[29]), obj34);
   }
-  items2[1] = isPremiumGroup;
-  const obj17 = {
-    showBadge: isEclairRaisedForViewer,
-    children: closure_11(tmp9(tmp3[14]).Text, {
-      variant: "body-md/medium",
-      color: "mobile-text-heading-primary",
-      children: maxFileSizeForPremiumType,
-    }),
-  };
-  const obj22 = { numBoosts };
-  const obj23 = { numBoosts };
-  items2[2] = closure_11(View, {
+  items3[1] = isPremiumGroup;
+  const obj24 = { numBoosts };
+  const obj25 = { numBoosts };
+  tmp9Result = tmp9(tmp3[10]);
+  items3[2] = closure_11(View, {
     style: tmp.table,
     children: found.map((item, rowNumber) => {
       const obj = {};
@@ -619,6 +622,6 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
       return closure_2_11(Row, obj, rowNumber);
     }),
   });
-  obj30.children = items2;
-  return closure_12(View, obj30);
+  obj32.children = items3;
+  return closure_12(View, obj32);
 }

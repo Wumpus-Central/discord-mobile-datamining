@@ -34,17 +34,17 @@ function updateState() {
           } else if (tmp9.CONNECTING === UNKNOWN) {
             const obj4 = { state: tmp13.WAITING_FOR_NETWORK, delayMs: null };
             if (CacheStore.hasCache()) {
-              let num2 = state(15543).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
+              let num2 = state(15571).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num2 == null) {
                 num2 = 10000;
               }
-              let tmp23 = num2;
-              const obj16 = state(15543);
+              let tmp25 = num2;
+              const obj17 = state(15571);
             } else {
-              tmp23 = delayMs2;
+              tmp25 = delayMs2;
             }
             const obj5 = { delayed: null };
-            obj4.delayMs = tmp23;
+            obj4.delayMs = tmp25;
             obj5.delayed = obj4;
             obj = obj5;
           } else {
@@ -62,17 +62,17 @@ function updateState() {
           } else if (tmp9.CONNECTING === UNKNOWN) {
             const obj8 = { state: tmp13.WAITING_FOR_NETWORK, delayMs: null };
             if (CacheStore.hasCache()) {
-              let num = state(15543).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
+              let num = state(15571).getConfig({ location: "ConnectivityIndicatorStateStore" }).timeoutMs;
               if (num == null) {
                 num = 10000;
               }
-              let tmp18 = num;
-              const obj11 = state(15543);
+              let tmp20 = num;
+              const obj12 = state(15571);
             } else {
-              tmp18 = delayMs2;
+              tmp20 = delayMs2;
             }
             const obj9 = { delayed: null };
-            obj8.delayMs = tmp18;
+            obj8.delayMs = tmp20;
             obj9.delayed = obj8;
             obj = obj9;
           } else {
@@ -82,38 +82,44 @@ function updateState() {
               }
             }
             const obj10 = { delayed: null };
-            const obj12 = { state: tmp13.HIDDEN, delayMs };
-            obj10.delayed = obj12;
+            const obj11 = { state: tmp13.HIDDEN, delayMs };
+            obj10.delayed = obj11;
             obj = obj10;
           }
-        } else if (tmp13.WAITING_FOR_NETWORK === tmp) {
-          if (tmp9.OFFLINE === UNKNOWN) {
-            const obj13 = { immediate: tmp13.NO_CONNECTION };
-            obj = obj13;
-          } else if (tmp9.ONLINE === UNKNOWN) {
-            const obj14 = { immediate: tmp13.BACK_ONLINE, delayed: null };
-            const obj15 = { state: tmp13.HIDDEN, delayMs };
-            obj14.delayed = obj15;
-            obj = obj14;
-          } else {
-            if (tmp9.CONNECTING !== UNKNOWN) {
-              const UNKNOWN3 = tmp9.UNKNOWN;
+        } else {
+          if (tmp13.WAITING_FOR_NETWORK !== tmp) {
+            if (tmp13.WAITING_TO_RETRY !== tmp) {
+              if (tmp13.NO_CONNECTION === tmp) {
+                if (tmp9.CONNECTING === UNKNOWN) {
+                  const obj13 = { immediate: null != retryAt ? tmp13.WAITING_TO_RETRY : tmp13.WAITING_FOR_NETWORK };
+                  obj = obj13;
+                } else if (tmp9.ONLINE === UNKNOWN) {
+                  const obj14 = { immediate: tmp13.BACK_ONLINE, delayed: null };
+                  const obj15 = { state: tmp13.HIDDEN, delayMs };
+                  obj14.delayed = obj15;
+                  obj = obj14;
+                } else {
+                  if (tmp9.OFFLINE !== UNKNOWN) {
+                    const UNKNOWN2 = tmp9.UNKNOWN;
+                  }
+                  obj = {};
+                }
+              }
             }
-            obj = {};
           }
-        } else if (tmp13.NO_CONNECTION === tmp) {
-          if (tmp9.CONNECTING === UNKNOWN) {
-            const obj17 = { immediate: tmp13.WAITING_FOR_NETWORK };
-            obj = obj17;
+          if (tmp9.OFFLINE === UNKNOWN) {
+            const obj16 = { immediate: tmp13.NO_CONNECTION };
+            obj = obj16;
           } else if (tmp9.ONLINE === UNKNOWN) {
             const obj18 = { immediate: tmp13.BACK_ONLINE, delayed: null };
             const obj19 = { state: tmp13.HIDDEN, delayMs };
             obj18.delayed = obj19;
             obj = obj18;
+          } else if (tmp9.CONNECTING === UNKNOWN) {
+            const obj20 = { immediate: null != retryAt ? tmp13.WAITING_TO_RETRY : tmp13.WAITING_FOR_NETWORK };
+            obj = obj20;
           } else {
-            if (tmp9.OFFLINE !== UNKNOWN) {
-              const UNKNOWN2 = tmp9.UNKNOWN;
-            }
+            const UNKNOWN3 = tmp9.UNKNOWN;
             obj = {};
           }
         }
@@ -123,7 +129,7 @@ function updateState() {
     }
     if (null != obj.immediate) {
       const immediate = obj.immediate;
-      if (tmp28) {
+      if (tmp30) {
         if (null != timeout) {
           closure_8.verbose("clearing pending state update timer");
           const _clearTimeout = clearTimeout;
@@ -139,7 +145,7 @@ function updateState() {
           connectivityIndicatorStateStore.emitChange();
         }
       }
-      tmp28 = null !== c14 && c14 === immediate;
+      tmp30 = null !== c14 && c14 === immediate;
     }
     if (null != obj.delayed) {
       const delayed = obj.delayed;
@@ -152,14 +158,16 @@ function updateState() {
       c14 = state;
       const _setTimeout = setTimeout;
       timeout = setTimeout(() => {
-        c21 = null;
+        c22 = null;
         c14 = null;
-        closure_13 = state;
-        if (closure_13 !== state) {
-          const _HermesInternal = HermesInternal;
-          closure_8.verbose("state changed after a delay from " + tmp + " to " + closure_13);
-          if (connectivityIndicatorStateStore != null) {
-            connectivityIndicatorStateStore.emitChange();
+        if (state !== connectivityIndicatorStateStore.WAITING_FOR_NETWORK) {
+          closure_13 = state;
+          if (tmp !== state) {
+            const _HermesInternal = HermesInternal;
+            closure_8.verbose("state changed after a delay from " + tmp + " to " + closure_13);
+            if (connectivityIndicatorStateStore != null) {
+              connectivityIndicatorStateStore.emitChange();
+            }
           }
         }
       }, delayed.delayMs);
@@ -174,12 +182,18 @@ function updateState() {
     }
   }
   obj = { immediate: obj.HIDDEN };
-  const obj20 = { immediate: obj.HIDDEN };
+  const obj21 = { immediate: obj.HIDDEN };
 }
 function handleConnectionClosed() {
+  if (null != closure_24) {
+    const _clearTimeout = clearTimeout;
+    clearTimeout(closure_24);
+    closure_24 = null;
+  }
+  retryAt = null;
   c17 = false;
   updateState();
-  return false;
+  return null != retryAt;
 }
 function handleLoadingMessagesChanged() {
   const channelId = SelectedChannelStore.getChannelId();
@@ -214,7 +228,7 @@ function handleAppStateUpdate() {
       const _setTimeout = setTimeout;
       timeout = setTimeout(() => {
         c19 = false;
-        c22 = null;
+        c23 = null;
         updateState();
       }, 5000);
     }
@@ -235,6 +249,7 @@ let closure_8 = new LoggerDefault("ConnectivityIndicatorStateStore");
 const ConnectivityIndicatorState = {
   HIDDEN: "hidden",
   WAITING_FOR_NETWORK: "waiting_for_network",
+  WAITING_TO_RETRY: "waiting_to_retry",
   NO_CONNECTION: "no_connection",
   BACK_ONLINE: "back_online",
 };
@@ -249,8 +264,10 @@ let c17 = false;
 let c18 = false;
 let c19 = false;
 let state = null;
-let c21 = null;
+let retryAt = null;
 let c22 = null;
+let c23 = null;
+let closure_24 = null;
 let connectivityIndicatorStateStore = null;
 const Store = initializeDefault.Store;
 class ConnectivityIndicatorStateStore extends Store {}
@@ -278,20 +295,59 @@ prototype["initialize"] = function initialize() {
 prototype["getState"] = function getState() {
   return closure_13;
 };
+prototype["getNextRetryAt"] = function getNextRetryAt() {
+  return retryAt;
+};
 ConnectivityIndicatorStateStore.displayName = "ConnectivityIndicatorStateStore";
 connectivityIndicatorStateStore = new ConnectivityIndicatorStateStore(DispatcherDefault, {
   CONNECTION_OPEN: function handleConnectionOpen() {
+    if (null != closure_24) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(closure_24);
+      closure_24 = null;
+    }
+    retryAt = null;
     c17 = true;
     updateState();
     return false;
   },
   CONNECTION_RESUMED: function handleConnectionResumed() {
+    if (null != closure_24) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(closure_24);
+      closure_24 = null;
+    }
+    retryAt = null;
     c17 = true;
     updateState();
     return false;
   },
   CONNECTION_CLOSED: handleConnectionClosed,
   CONNECTION_INTERRUPTED: handleConnectionClosed,
+  CONNECTION_RECONNECT_SCHEDULED: function handleReconnectScheduled(retryAt) {
+    retryAt = retryAt.retryAt;
+    let tmp = null != retryAt;
+    if (null != timeout) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(timeout);
+      timeout = null;
+    }
+    retryAt = null;
+    const diff = retryAt - Date.now();
+    if (diff > 0) {
+      const _setTimeout = setTimeout;
+      timeout = setTimeout(() => {
+        c24 = null;
+        c21 = null;
+        updateState();
+      }, diff);
+    }
+    updateState();
+    if (!tmp) {
+      tmp = null != retryAt;
+    }
+    return tmp;
+  },
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connectivity/native/ConnectivityIndicatorStateStore.tsx");

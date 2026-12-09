@@ -30,7 +30,7 @@ export default function useProfileFrameSections() {
   dependencyMap = tmp4;
   const items2 = [first, tmp2[1], stateFromStores];
   obj2 = stateFromStores(563);
-  return first(14781)(
+  return first(14806)(
     useMemo(() => {
       let obj = CollectiblesUtils;
       const profileFrames = obj.getProfileFrames(stateFromStores, first);

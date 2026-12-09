@@ -1,7 +1,7 @@
 // discord_app/modules/chat/native/TypingIndicator.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import _modDef1658 from "../../../../_runtime/metro/01658__.js";
+import _modDef1659 from "../../../../_runtime/metro/01659__.js";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
 import NicknameUtilsDefault from "../../../utils/NicknameUtils.tsx";
 import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
@@ -98,7 +98,7 @@ function TypingIndicatorInner(channel) {
     }
   }, items3);
   const tmpResult = require("initialize");
-  analyticsLocations = useAnalyticsLocationsDefault(tmp4(7640).CHAT_TYPING_INDICATOR).analyticsLocations;
+  analyticsLocations = useAnalyticsLocationsDefault(tmp4(7654).CHAT_TYPING_INDICATOR).analyticsLocations;
   const items4 = [stateFromStoresObject, style_owner_user_id, , ,];
   ({ id: arr5[2], type: arr5[3] } = channel);
   items4[4] = analyticsLocations;
@@ -120,17 +120,17 @@ function TypingIndicatorInner(channel) {
       openCustomTypingIndicatorAnnounceActionSheet.openCustomTypingIndicatorAnnounceActionSheet(analyticsLocations);
   }, items4);
   const tmp4Result = useAnalyticsLocationsDefault;
-  sharedValue = require("../../../../_runtime/metro/01658__.js").useSharedValue(undefined);
+  sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(undefined);
   const items5 = [sharedValue];
   const callback1 = noop.useCallback((nativeEvent) => {
     const result = sharedValue.set(nativeEvent.nativeEvent.layout);
   }, items5);
-  const tmpResult6 = require("../../../../_runtime/metro/01658__.js");
+  const tmpResult6 = require("../../../../_runtime/metro/01659__.js");
   const tmp15 = closure_15(
     require("useToken").useToken(nativeDefault.modules.mobile.CHAT_INPUT_CONTAINER_HORIZONTAL_PADDING),
   );
   const tmpResult7 = require("useToken");
-  sharedValue1 = require("../../../../_runtime/metro/01658__.js").useSharedValue(0);
+  sharedValue1 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
   const items6 = [cleanUp, transitionState, sharedValue1];
   const effect1 = noop.useEffect(() => {
     if (c1 === native.TransitionStates.YEETED) {
@@ -138,7 +138,7 @@ function TypingIndicatorInner(channel) {
       _undefined3();
     }
   }, items6);
-  const tmpResult8 = require("../../../../_runtime/metro/01658__.js");
+  const tmpResult8 = require("../../../../_runtime/metro/01659__.js");
   const items7 = [closure_16, sharedValue];
   _require = undefined;
   [tmp18, tmp19] = items7;
@@ -189,11 +189,11 @@ function TypingIndicatorInner(channel) {
   TypingIndicatorTsx2.__closure = items10;
   TypingIndicatorTsx2.__workletHash = 3866076667250;
   TypingIndicatorTsx2.__initData = tmp20;
-  const animatedReaction = require("../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01659__.js").useAnimatedReaction(
     TypingIndicatorTsx1,
     TypingIndicatorTsx2,
   );
-  const tmpResult9 = require("../../../../_runtime/metro/01658__.js");
+  const tmpResult9 = require("../../../../_runtime/metro/01659__.js");
   const items11 = [closure_18, sharedValue, sharedValue1, transitionState, require("native").TransitionStates];
   _require = undefined;
   importDefault = undefined;
@@ -228,7 +228,7 @@ function TypingIndicatorInner(channel) {
   TypingIndicatorTsx3.__closure = items12;
   TypingIndicatorTsx3.__workletHash = 15288723177178;
   TypingIndicatorTsx3.__initData = tmp25;
-  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(TypingIndicatorTsx3);
+  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(TypingIndicatorTsx3);
   let obj3 = { style: null, onLayout: callback1, children: null };
   const items13 = [tmp15.typingWrapper, animatedStyle];
   obj3.style = items13;
@@ -238,7 +238,7 @@ function TypingIndicatorInner(channel) {
     const obj6 = { config: null, username: null, onPress: null };
     ({ config: obj14.config, name: obj14.username } = stateFromStoresObject);
     obj6.onPress = callback;
-    let tmp32Result = closure_12(tmp4(12899), obj6);
+    let tmp32Result = closure_12(tmp4(12924), obj6);
   } else {
     let tmp31Result3 = null;
     if (null != tmp5Result) {
@@ -256,7 +256,7 @@ function TypingIndicatorInner(channel) {
       ellipsizeMode: "tail",
       children: tmp5Result,
     };
-    items14[1] = closure_12(tmp(5711).Text, obj8);
+    items14[1] = closure_12(tmp(5725).Text, obj8);
     obj7.children = items14;
     tmp32Result = closure_14(closure_13, obj7);
   }
@@ -265,12 +265,12 @@ function TypingIndicatorInner(channel) {
   let tmp31Result4 = null;
   if (channel.rateLimitPerUser > 0) {
     const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: sharedValue.SendMessage };
-    tmp31Result4 = closure_12(tmp4(12903), obj9);
+    tmp31Result4 = closure_12(tmp4(12928), obj9);
   }
   items15[1] = tmp31Result4;
   obj4.children = items15;
   obj3.children = closure_14(style_owner_user_id, obj4);
-  return closure_12(_modDef1658.View, obj3);
+  return closure_12(_modDef1659.View, obj3);
 }
 function renderTypingIndicator(arg0, arg1, transitionState, cleanUp) {
   const obj = {};
@@ -280,12 +280,12 @@ function renderTypingIndicator(arg0, arg1, transitionState, cleanUp) {
   return application_id(TypingIndicatorInner, obj, arg0);
 }
 const View = fn(17).View;
-let closure_5 = fn(9875).useChatShowingAutoComplete;
-const SlowmodeType = fn(9917).SlowmodeType;
+let closure_5 = fn(9891).useChatShowingAutoComplete;
+const SlowmodeType = fn(9933).SlowmodeType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_15 = createStyles.createStyles((arg0) => {
   const obj = {
     typingWrapper: {

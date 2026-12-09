@@ -72,16 +72,27 @@ export function RootThemeContextProvider(children) {
   );
   return num(DARK(primaryColor[3]).ThemeContext.Provider, { value, children: children.children });
 }
-export function DisableCustomTheme(children) {
-  themeContext = themeContext(5250).useThemeContext();
-  items = [themeContext];
+export function DisableCustomTheme(enabled) {
+  let flag = enabled.enabled;
+  if (flag === undefined) {
+    flag = true;
+  }
+  let themeContext;
+  let merged = Object.assign(enabled, Object.assign({ enabled: 0 }));
+  themeContext = flag(themeContext[3]).useThemeContext();
+  items = [themeContext, flag];
   const memo = noop.useMemo(() => {
-    const obj2 = {};
-    const merged = Object.assign(themeContext);
-    obj2.primaryColor = null;
-    obj2.secondaryColor = null;
-    obj2.gradient = null;
-    return native.createThemedContext(obj2);
+    if (flag) {
+      const obj2 = {};
+      const merged = Object.assign(themeContext);
+      obj2.primaryColor = null;
+      obj2.secondaryColor = null;
+      obj2.gradient = null;
+      let themedContext = native.createThemedContext(obj2);
+    } else {
+      themedContext = themeContext;
+    }
+    return themedContext;
   }, items);
-  return jsx(themeContext(5250).ThemeContext.Provider, { value: memo, children: children.children });
+  return jsx(flag(themeContext[3]).ThemeContext.Provider, { value: memo, children: merged.children });
 }

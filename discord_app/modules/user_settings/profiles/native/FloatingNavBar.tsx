@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05738_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05752_LinearGradient.js";
 import native2 from "../../../../design/components/experimental/native.tsx";
 import useUserProfileFloatingNavBarColorsDefault from "../../../user_profile/hooks/native/useUserProfileFloatingNavBarColors.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -49,7 +49,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const rect = { top: nativeDefault.space.PX_4, bottom: nativeDefault.space.PX_4 };
-let createStyles = fn(5189);
+let createStyles = fn(5204);
 let closure_9 = createStyles.createStyles((arg0, backgroundColor, borderColor) => {
   const obj = { wrap: null, scrim: null, bar: null };
   const obj2 = {};
@@ -73,9 +73,9 @@ let closure_9 = createStyles.createStyles((arg0, backgroundColor, borderColor) =
   };
   return obj;
 });
-createStyles = fn(5189);
+createStyles = fn(5204);
 let closure_10 = createStyles.createStyles({ tabList: { flexDirection: "row", flexShrink: 1 } });
-createStyles = fn(5189);
+createStyles = fn(5204);
 let closure_11 = createStyles.createStyles((arg0) => {
   const obj = {
     width: 72,

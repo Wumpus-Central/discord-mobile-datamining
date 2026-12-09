@@ -1,15 +1,15 @@
 // discord_app/modules/main_tabs_v2/native/you_bar/YouBarBackground.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef671 from "../../../../../_runtime/metro/00671__.js";
-import _mod1658 from "../../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05738_LinearGradient.js";
-import _modDef6871 from "../../../../../_runtime/metro/06871__.js";
+import LinearGradientDefault from "../../../../../_runtime/05752_LinearGradient.js";
+import _modDef6885 from "../../../../../_runtime/metro/06885__.js";
 import useQuestDockAnimatedBorderRadiusDefault from "../../../quests/native/QuestDock/useQuestDockAnimatedBorderRadius.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 function YouBarMaskedBackground(barWidth) {
@@ -57,7 +57,7 @@ function YouBarMaskedBackground(barWidth) {
       backgroundColor: "black",
     },
   };
-  const tmp3 = _modDef6871;
+  const tmp3 = _modDef6885;
   const tmp4 = LinearGradientDefault;
   const obj9 = _modDef671("#000000");
   const items1 = [_modDef671("#000000").alpha(0).hex(), "#000000"];
@@ -120,7 +120,7 @@ function YouBarAnimatedBackground(arg0) {
   YouBarBackgroundTsx1.__closure = items1;
   YouBarBackgroundTsx1.__workletHash = 17537455487253;
   YouBarBackgroundTsx1.__initData = tmp8;
-  const animatedStyle = _mod1658.useAnimatedStyle(YouBarBackgroundTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(YouBarBackgroundTsx1);
   const obj3 = { style: null };
   const items2 = [
     { position: "absolute" },
@@ -130,15 +130,15 @@ function YouBarAnimatedBackground(arg0) {
     animatedStyle,
   ];
   obj3.style = items2;
-  return timestampProducer(_modDef1658.View, obj3);
+  return timestampProducer(_modDef1659.View, obj3);
 }
 const View = fn(17).View;
-const YouBarConstants = fn(17130);
+const YouBarConstants = fn(17141);
 const YOU_BAR_HEIGHT = YouBarConstants.YOU_BAR_HEIGHT;
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   youRowFloating: {
     borderWidth: 1,

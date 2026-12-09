@@ -1,14 +1,14 @@
 // discord_app/modules/contact_sync/native/components/ContactSyncError.tsx
-import _mod1658 from "../../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_4 = createStyles.createStyles({
   container: { justifyContent: "center" },
   error: { paddingHorizontal: 16, textAlign: "center" },
@@ -45,7 +45,7 @@ export default function ContactSyncError(error) {
   ContactSyncErrorTsx1.__closure = items1;
   ContactSyncErrorTsx1.__workletHash = 13817117600464;
   ContactSyncErrorTsx1.__initData = tmp5;
-  const animatedStyle = _mod1658.useAnimatedStyle(ContactSyncErrorTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(ContactSyncErrorTsx1);
   const obj2 = {
     style: null,
     children: jsx(Text_Text.Text, {
@@ -57,7 +57,7 @@ export default function ContactSyncError(error) {
   };
   const items2 = [tmp.container, error.style, animatedStyle];
   obj2.style = items2;
-  return jsx(_modDef1658.View, {
+  return jsx(_modDef1659.View, {
     style: null,
     children: jsx(Text_Text.Text, {
       variant: "body-sm/medium",

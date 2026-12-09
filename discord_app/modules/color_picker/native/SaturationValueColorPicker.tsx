@@ -1,14 +1,14 @@
 // discord_app/modules/color_picker/native/SaturationValueColorPicker.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../_runtime/metro/01711__.js";
-import LinearGradientDefault from "../../../../_runtime/05738_LinearGradient.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../_runtime/metro/01712__.js";
+import LinearGradientDefault from "../../../../_runtime/05752_LinearGradient.js";
 import ColorPickerUtils from "ColorPickerUtils.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 function ColorBox(arg0) {
@@ -30,7 +30,7 @@ function ColorBox(arg0) {
   SaturationValueColorPickerTsx1.__closure = items1;
   SaturationValueColorPickerTsx1.__workletHash = 16511625483345;
   SaturationValueColorPickerTsx1.__initData = tmp7;
-  const items2 = [closure_10, _mod1711.scheduleOnRN, tmp4];
+  const items2 = [closure_10, _mod1712.scheduleOnRN, tmp4];
   c0 = undefined;
   c1 = undefined;
   [tmp10, tmp11, tmp12] = items2;
@@ -55,7 +55,7 @@ function ColorBox(arg0) {
   SaturationValueColorPickerTsx2.__closure = items3;
   SaturationValueColorPickerTsx2.__workletHash = 3512294390005;
   SaturationValueColorPickerTsx2.__initData = tmp10;
-  const animatedReaction = _mod1658.useAnimatedReaction(SaturationValueColorPickerTsx1, SaturationValueColorPickerTsx2);
+  const animatedReaction = _mod1659.useAnimatedReaction(SaturationValueColorPickerTsx1, SaturationValueColorPickerTsx2);
   const obj2 = { style: null, colors: null, start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 }, children: null };
   const items4 = [tmp.colorBox, colorBoxStyle];
   obj2.style = items4;
@@ -73,7 +73,7 @@ function ColorBox(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   container: { justifyContent: "center", alignItems: "center", position: "relative" },
   selector: null,
@@ -145,7 +145,7 @@ export default function SaturationValueColorPicker(value) {
     value,
     first1,
     onPanUpdate,
-    require("../../../../_runtime/metro/01711__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01712__.js").scheduleOnRN,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -180,7 +180,7 @@ export default function SaturationValueColorPicker(value) {
     value,
     first1,
     onPanUpdate,
-    require("../../../../_runtime/metro/01711__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01712__.js").scheduleOnRN,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -206,7 +206,7 @@ export default function SaturationValueColorPicker(value) {
   SaturationValueColorPickerTsx4.__workletHash = 11287600813869;
   SaturationValueColorPickerTsx4.__initData = tmp18;
   obj3.onUpdate = SaturationValueColorPickerTsx4;
-  const items4 = [closure_14, onPanFinalize, require("../../../../_runtime/metro/01711__.js").scheduleOnRN];
+  const items4 = [closure_14, onPanFinalize, require("../../../../_runtime/metro/01712__.js").scheduleOnRN];
   _require = undefined;
   importDefault = undefined;
   [tmp26, tmp27, tmp28] = items4;
@@ -259,7 +259,7 @@ export default function SaturationValueColorPicker(value) {
   SaturationValueColorPickerTsx6.__closure = items7;
   SaturationValueColorPickerTsx6.__workletHash = 2440308818282;
   SaturationValueColorPickerTsx6.__initData = tmp30;
-  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     SaturationValueColorPickerTsx6,
   );
   const callback = obj.useCallback((nativeEvent) => {
@@ -308,7 +308,7 @@ export default function SaturationValueColorPicker(value) {
       0.05,
       c1,
       c2,
-      _mod1711.scheduleOnRN,
+      _mod1712.scheduleOnRN,
       c3,
     ];
     c0 = undefined;
@@ -370,7 +370,7 @@ export default function SaturationValueColorPicker(value) {
     SaturationValueColorPickerTsx7.__closure = items1;
     SaturationValueColorPickerTsx7.__workletHash = 5122729182483;
     SaturationValueColorPickerTsx7.__initData = tmp;
-    _mod1711.scheduleOnUI(SaturationValueColorPickerTsx7);
+    _mod1712.scheduleOnUI(SaturationValueColorPickerTsx7);
   }, items9);
   const obj5 = { gesture: panGesture, children: null };
   const obj6 = {
@@ -397,7 +397,7 @@ export default function SaturationValueColorPicker(value) {
   const obj7 = { onLayout: callback1, pointerEvents: "box-none", style: null };
   const items12 = [tmp.selector, animatedStyle, selectorStyle];
   obj7.style = items12;
-  items11[1] = c6(_modDef1658.View, obj7);
+  items11[1] = c6(_modDef1659.View, obj7);
   obj4.children = items11;
   return closure_7(c5, obj4);
 }

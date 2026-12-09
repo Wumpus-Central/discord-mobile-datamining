@@ -16,34 +16,34 @@ const obj = {
   lockScrolling: null,
   wrapperOffset: null,
 };
-let ReanimatedHelperTypes = fn(7390);
-obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(16404).MediaPlaybackPanelModes.PIP);
+let ReanimatedHelperTypes = fn(7404);
+obj.mode = ReanimatedHelperTypes.createFakeSharedValue(fn(16431).MediaPlaybackPanelModes.PIP);
 obj.setMode = function setMode() {
   const error = new Error("MediaPlaybackPanelModes.Provider.setMode: not called within a context provider");
   throw error;
 };
-ReanimatedHelperTypes = fn(7390);
-obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(11595).MorphablePanelModes.PIP);
-ReanimatedHelperTypes = fn(7390);
+ReanimatedHelperTypes = fn(7404);
+obj.morphablePanelMode = ReanimatedHelperTypes.createFakeSharedValue(fn(11622).MorphablePanelModes.PIP);
+ReanimatedHelperTypes = fn(7404);
 obj.wrapperDimensions = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0 });
-ReanimatedHelperTypes = fn(7390);
+ReanimatedHelperTypes = fn(7404);
 obj.useReducedMotion = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7390);
+ReanimatedHelperTypes = fn(7404);
 obj.pipState = ReanimatedHelperTypes.createFakeSharedValue({ x: -1, y: -1 });
-ReanimatedHelperTypes = fn(7390);
+ReanimatedHelperTypes = fn(7404);
 obj.pipAvoidanceSpecs = ReanimatedHelperTypes.createFakeSharedValue({ top: 0, bottom: 0 });
-obj.dismissToPipGestureRef = { current: "isArray" };
+obj.dismissToPipGestureRef = { current: "guild" };
 obj.dismissPanel = function dismissPanel() {
   const error = new Error("VoicePanelContextType.Provider.dismissDrawer: not called within a context provider");
   throw error;
 };
-ReanimatedHelperTypes = fn(7390);
+ReanimatedHelperTypes = fn(7404);
 obj.scrollPosition = ReanimatedHelperTypes.createFakeSharedValue(0);
-ReanimatedHelperTypes = fn(7390);
+ReanimatedHelperTypes = fn(7404);
 obj.canShowPIP = ReanimatedHelperTypes.createFakeSharedValue(true);
-ReanimatedHelperTypes = fn(7390);
+ReanimatedHelperTypes = fn(7404);
 obj.lockScrolling = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7390);
+ReanimatedHelperTypes = fn(7404);
 obj.wrapperOffset = ReanimatedHelperTypes.createFakeSharedValue({ x: 0, y: 0, gestureActive: false });
 const context = noop.createContext(obj);
 const size = fn(2);

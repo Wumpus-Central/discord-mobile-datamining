@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
+import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import QuestTypes from "../../QuestTypes.tsx";
@@ -256,7 +256,7 @@ function AnimatedFooter(arg0) {
   if (tmp) {
     num = 1;
   }
-  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(num);
+  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(num);
   dependencyMap = sharedValue;
   const items1 = [tmp, stateFromStores, sharedValue];
   const effect = noop.useEffect(() => {
@@ -270,7 +270,7 @@ function AnimatedFooter(arg0) {
     }
     const result = _undefined2.set(timing_timing.withTiming(num, { duration: num2 }));
   }, items1);
-  const obj2 = require("../../../../../_runtime/metro/01658__.js");
+  const obj2 = require("../../../../../_runtime/metro/01659__.js");
   const items2 = [closure_19, sharedValue, PX_16];
   _require = undefined;
   importDefault = undefined;
@@ -289,13 +289,13 @@ function AnimatedFooter(arg0) {
   QuestBottomSheetFooterTsx1.__closure = items3;
   QuestBottomSheetFooterTsx1.__workletHash = 4236879270525;
   QuestBottomSheetFooterTsx1.__initData = tmp9;
-  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     QuestBottomSheetFooterTsx1,
   );
-  const tmp5Result = require("../../../../../_runtime/metro/01658__.js");
+  const tmp5Result = require("../../../../../_runtime/metro/01659__.js");
   const items4 = [
     closure_20,
-    require("../../../../../_runtime/metro/01658__.js").interpolate,
+    require("../../../../../_runtime/metro/01659__.js").interpolate,
     sharedValue,
     require("ButtonConstants").LARGE_BUTTON_HEIGHT,
     nativeDefault,
@@ -318,7 +318,7 @@ function AnimatedFooter(arg0) {
   QuestBottomSheetFooterTsx2.__closure = items5;
   QuestBottomSheetFooterTsx2.__workletHash = 9247015988524;
   QuestBottomSheetFooterTsx2.__initData = tmp13;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     QuestBottomSheetFooterTsx2,
   );
   const items6 = [tmp4.container, ,];
@@ -330,18 +330,18 @@ function AnimatedFooter(arg0) {
   items6[1] = withSafeArea;
   items6[2] = style;
   const items7 = [
-    closure_10(_modDef1658.View, { style: animatedStyle, children: backButton }),
-    closure_10(_modDef1658.View, { style: animatedStyle1, children: ctaButton }),
+    closure_10(_modDef1659.View, { style: animatedStyle, children: backButton }),
+    closure_10(_modDef1659.View, { style: animatedStyle1, children: ctaButton }),
   ];
   obj4.children = items7;
   return closure_11(View, obj4);
 }
 const View = fn(17).View;
-let closure_9 = fn(7600).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_9 = fn(7614).ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { display: "flex", flexGrow: 1, flexShrink: 1, paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_13 = createStyles.createStyles(obj2);
 let closure_19 = {
@@ -362,12 +362,12 @@ export default function QuestBottomSheetFooter(quest) {
   ({ onBack, sourceQuestContent } = quest);
   ({ onConnectConsoleNext, onDefib, style, withSafeArea } = quest);
   const tmp = useQuestRewardClaimHandler({ quest, sourceQuestContent });
-  const questTaskDetails = quest(9667).useQuestTaskDetails(quest);
-  let obj = quest(9667);
-  const isQuestProgressing = quest(9667).useIsQuestProgressing(quest);
-  const obj2 = quest(9667);
-  const obj3 = quest(9667);
-  const xboxAndPlaystationAccounts = quest(9667).useConnectedAccounts().xboxAndPlaystationAccounts;
+  const questTaskDetails = quest(9683).useQuestTaskDetails(quest);
+  let obj = quest(9683);
+  const isQuestProgressing = quest(9683).useIsQuestProgressing(quest);
+  const obj2 = quest(9683);
+  const obj3 = quest(9683);
+  const xboxAndPlaystationAccounts = quest(9683).useConnectedAccounts().xboxAndPlaystationAccounts;
   items = [quest, xboxAndPlaystationAccounts];
   const memo = noop.useMemo(
     () =>
@@ -377,17 +377,17 @@ export default function QuestBottomSheetFooter(quest) {
       }),
     items,
   );
-  const obj4 = quest(9667);
-  const hasWatchVideoOnMobileTasks = quest(17121).useHasWatchVideoOnMobileTasks(quest.config);
-  const obj5 = quest(17121);
-  const mobileActivityQuest = quest(17121).useMobileActivityQuest(quest);
+  const obj4 = quest(9683);
+  const hasWatchVideoOnMobileTasks = quest(17132).useHasWatchVideoOnMobileTasks(quest.config);
+  const obj5 = quest(17132);
+  const mobileActivityQuest = quest(17132).useMobileActivityQuest(quest);
   ({ isMobileActivityQuest, launchMobileActivity, questApplication } = mobileActivityQuest);
-  const obj6 = quest(17121);
-  const primaryCtaCopy = quest(14503).usePrimaryCtaCopy({ quest, application: questApplication });
-  const obj7 = quest(14503);
+  const obj6 = quest(17132);
+  const primaryCtaCopy = quest(14528).usePrimaryCtaCopy({ quest, application: questApplication });
+  const obj7 = quest(14528);
   const userStatus = quest.userStatus;
   let completedAt;
-  const obj8 = quest(17161);
+  const obj8 = quest(17172);
   const obj9 = { questId: quest.id, sourceQuestContent, launchMobileActivity };
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
@@ -397,23 +397,23 @@ export default function QuestBottomSheetFooter(quest) {
   if (userStatus2 != null) {
     claimedAt = userStatus2.claimedAt;
   }
-  const mobileActivityPressHandler = quest(17161).useMobileActivityPressHandler({
+  const mobileActivityPressHandler = quest(17172).useMobileActivityPressHandler({
     questId: quest.id,
     sourceQuestContent,
     launchMobileActivity,
   });
   const tmp11 = null != completedAt;
-  const isQuestAccessSuspended = quest(9667).useIsQuestAccessSuspended();
-  const obj10 = { disabled: true, onPressDisabled: xboxAndPlaystationAccounts(17155) };
+  const isQuestAccessSuspended = quest(9683).useIsQuestAccessSuspended();
+  const obj10 = { disabled: true, onPressDisabled: xboxAndPlaystationAccounts(17166) };
   let tmp40Result6 = null;
-  if (step !== quest(17157).QuestBottomSheetStep.TASK_SELECT) {
+  if (step !== quest(17168).QuestBottomSheetStep.TASK_SELECT) {
     const obj11 = { onLayout: quest.onLayout, ctaButton: null, backButton: null, style: null, withSafeArea: null };
-    if (tmp2(17157).QuestBottomSheetStep.CONSOLE_CONNECT === step) {
+    if (tmp2(17168).QuestBottomSheetStep.CONSOLE_CONNECT === step) {
       const obj12 = { onPress: onConnectConsoleNext, disabled: 0 === memo.length };
       let tmp40Result = closure_10(NextButton, obj12);
     } else {
       tmp40Result = null;
-      if (tmp2(17157).QuestBottomSheetStep.TASK_STATUS === step) {
+      if (tmp2(17168).QuestBottomSheetStep.TASK_STATUS === step) {
         if (tmp11) {
           const obj13 = {
             questId: quest.id,
@@ -451,19 +451,19 @@ export default function QuestBottomSheetFooter(quest) {
             size: "lg",
             onPress: mobileActivityPressHandler,
             text: primaryCtaCopy,
-            icon: tmp2(9664).getPrimaryCtaIcon(quest),
+            icon: tmp2(9680).getPrimaryCtaIcon(quest),
           };
           let tmp23 = null;
           if (isQuestAccessSuspended) {
             tmp23 = obj10;
           }
           const merged2 = Object.assign(tmp23);
-          tmp40Result4 = closure_10(tmp2(5725).Button, obj15);
-          const tmp2Result2 = tmp2(9664);
+          tmp40Result4 = closure_10(tmp2(5739).Button, obj15);
+          const tmp2Result2 = tmp2(9680);
         } else {
           if (
             _slicedToArray(obj3.useTaskPlatformScreen(quest, questTaskDetails), 1)[0] ===
-            tmp2(6058).TaskPlatformScreen.CONSOLE
+            tmp2(6072).TaskPlatformScreen.CONSOLE
           ) {
             if (!isQuestProgressing) {
               const obj16 = {
@@ -493,9 +493,9 @@ export default function QuestBottomSheetFooter(quest) {
       const obj18 = { accessibilityLabel: null, variant: "secondary", icon: null, onPress: null, size: "lg" };
       const intl = tmp2(1113).intl;
       obj18.accessibilityLabel = intl.string(tmp2(1113).t["13/7kX"]);
-      obj18.icon = closure_10(tmp2(6835).ArrowLargeLeftIcon, {});
+      obj18.icon = closure_10(tmp2(6849).ArrowLargeLeftIcon, {});
       obj18.onPress = onBack;
-      tmp40Result5 = closure_10(tmp2(8045).IconButton, obj18);
+      tmp40Result5 = closure_10(tmp2(8059).IconButton, obj18);
     }
     obj11.backButton = tmp40Result5;
     obj11.style = style;

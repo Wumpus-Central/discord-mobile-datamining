@@ -32,7 +32,7 @@ export default function useConjureAppIdentity(arg0) {
   if (iconURL == null) {
     iconURL = null;
   }
-  const obj3 = { iconURL, description: null };
+  const obj3 = { iconURL, description: null, coverURL: null };
   let str;
   if (data != null) {
     str = data.description;
@@ -41,7 +41,16 @@ export default function useConjureAppIdentity(arg0) {
     str = "";
   }
   obj3.description = str;
+  let coverImageURL;
+  if (data != null) {
+    coverImageURL = data.getCoverImageURL(720);
+  }
+  if (coverImageURL == null) {
+    coverImageURL = null;
+  }
+  obj3.coverURL = coverImageURL;
   return obj3;
 }
 export const MAX_CONJURE_APP_ICON_BYTES = 2097152;
 export const CONJURE_APP_ICON_EXTENSIONS = ["png", "jpg", "jpeg", "gif", "webp"];
+export const CONJURE_APP_IMAGE_TYPES = new Set(["image/png", "image/jpeg", "image/gif", "image/webp"]);

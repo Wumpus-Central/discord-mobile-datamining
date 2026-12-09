@@ -1064,11 +1064,11 @@ function handleRecentMentionsSuccess(messages) {
     }
   });
 }
-const ChannelRecord = fn(5042);
+const ChannelRecord = fn(5057);
 ({ getBasicAccessPermissions: closure_8, isGuildVocalChannelType: closure_9, isThread: closure_10 } = ChannelRecord);
-const isGuildNSFW = fn(5056).isGuildNSFW;
-const ChannelFlags = fn(5045).ChannelFlags;
-const ReadStateConstants = fn(6050);
+const isGuildNSFW = fn(5071).isGuildNSFW;
+const ChannelFlags = fn(5060).ChannelFlags;
+const ReadStateConstants = fn(6064);
 ({ ReadStateTypes: closure_21, UnreadSetting: closure_22 } = ReadStateConstants);
 const NULL_STRING_GUILD_ID = fn(1071).NULL_STRING_GUILD_ID;
 let guilds = {};

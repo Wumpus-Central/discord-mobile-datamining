@@ -1,7 +1,7 @@
 // discord_app/modules/voice_panel/native/dock/VoicePanelDockPIPWatchPrompt.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
-import _mod1711 from "../../../../../_runtime/metro/01711__.js";
+import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import useAnalyticsLocationsDefault from "../../../app_analytics/useAnalyticsLocations.tsx";
@@ -21,7 +21,7 @@ function WatchPrompt(ownerId) {
   let sharedValue;
   ({ hideContent, transitionState } = ownerId);
   const tmp = closure_10();
-  const context = sharedValue.useContext(cleanUp(11593));
+  const context = sharedValue.useContext(cleanUp(11620));
   ({ channelId, guildId } = context);
   items = [UserStore];
   let items1 = [ownerId];
@@ -30,14 +30,14 @@ function WatchPrompt(ownerId) {
   closure_129_0 = ownerId;
   closure_129_1 = streamKey;
   closure_129_2 = isConnecting;
-  const name = cleanUp(5806).useName(guildId, channelId, stateFromStores);
-  const context1 = sharedValue.useContext(cleanUp(11593));
+  const name = cleanUp(5820).useName(guildId, channelId, stateFromStores);
+  const context1 = sharedValue.useContext(cleanUp(11620));
   const channelId2 = context1.channelId;
   closure_129_3 = channelId2;
   const guildId2 = context1.guildId;
   closure_129_4 = guildId2;
-  let obj2 = cleanUp(5806);
-  const analyticsLocations = cleanUp(7613)(cleanUp(7640).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
+  let obj2 = cleanUp(5820);
+  const analyticsLocations = cleanUp(7627)(cleanUp(7654).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
   closure_129_5 = analyticsLocations;
   const items2 = [ownerId, guildId2, isConnecting, analyticsLocations];
   const items3 = [guildId2, channelId2, isConnecting, streamKey, analyticsLocations];
@@ -70,15 +70,15 @@ function WatchPrompt(ownerId) {
   }, items3);
   const tmp12 = transitionState !== require("native").TransitionStates.YEETED;
   dependencyMap = tmp12;
-  const tmp9 = cleanUp(7613);
-  sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(1);
+  const tmp9 = cleanUp(7627);
+  sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(1);
   const items4 = [sharedValue, tmp12, cleanUp];
   const effect = sharedValue.useEffect(() => {
     if (closure_2) {
       const result = set(1);
     } else {
       const obj = timing_timing;
-      items = [closure_11, _mod1711.scheduleOnRN, cleanUp];
+      items = [closure_11, _mod1712.scheduleOnRN, cleanUp];
       c0 = undefined;
       c1 = undefined;
       [tmp8, tmp9, tmp10] = items;
@@ -99,7 +99,7 @@ function WatchPrompt(ownerId) {
       const result1 = set(obj.withTiming(0, closure_9, "respect-motion-settings", VoicePanelDockPIPWatchPromptTsx1));
     }
   }, items4);
-  let obj3 = require("../../../../../_runtime/metro/01658__.js");
+  let obj3 = require("../../../../../_runtime/metro/01659__.js");
   const items5 = [closure_12, sharedValue];
   _require = undefined;
   [tmp15, tmp16] = items5;
@@ -114,7 +114,7 @@ function WatchPrompt(ownerId) {
   VoicePanelDockPIPWatchPromptTsx2.__workletHash = 9976352241568;
   VoicePanelDockPIPWatchPromptTsx2.__initData = tmp15;
   let tmp18 = !tmp12;
-  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     VoicePanelDockPIPWatchPromptTsx2,
   );
   if (tmp12) {
@@ -134,10 +134,10 @@ function WatchPrompt(ownerId) {
     str = "none";
   }
   obj5.pointerEvents = str;
-  const items8 = [closure_7(cleanUp(6657), { style: tmp.border, pointerEvents: "none" }), ,];
+  const items8 = [closure_7(cleanUp(6671), { style: tmp.border, pointerEvents: "none" }), ,];
   const items9 = [tmp.content];
   let hidden = null;
-  let obj4 = require("../../../../../_runtime/metro/01658__.js");
+  let obj4 = require("../../../../../_runtime/metro/01659__.js");
   const obj6 = { style: tmp.border, pointerEvents: "none" };
   if (tmp18) {
     hidden = tmp.hidden;
@@ -155,8 +155,8 @@ function WatchPrompt(ownerId) {
     const obj10 = { variant: "body-sm/medium", color: "text-default", lineClamp: 1, style: tmp.label, children: null };
     const intl2 = tmp5(1113).intl;
     const obj11 = { username: name };
-    obj10.children = intl2.formatToPlainString(cleanUp(3496)["g9x8/M"], obj11);
-    tmp20Result = closure_7(tmp5(5711).Text, obj10);
+    obj10.children = intl2.formatToPlainString(cleanUp(3497)["g9x8/M"], obj11);
+    tmp20Result = closure_7(tmp5(5725).Text, obj10);
   }
   items10[1] = tmp20Result;
   const obj12 = { size: "sm", variant: "primary-overlay", text: null, onPress: null, loading: null };
@@ -166,10 +166,10 @@ function WatchPrompt(ownerId) {
   obj12.loading = isConnecting;
   items10[2] = closure_7(require("components/Button/Button").Button, obj12);
   obj7.children = items10;
-  items8[1] = closure_8(cleanUp(6657), obj7);
+  items8[1] = closure_8(cleanUp(6671), obj7);
   const items11 = [tmp.dismissButton];
   let hidden1 = null;
-  const tmp2Result = cleanUp(6657);
+  const tmp2Result = cleanUp(6671);
   if (tmp18) {
     hidden1 = tmp.hidden;
   }
@@ -185,9 +185,9 @@ function WatchPrompt(ownerId) {
   const intl4 = tmp5(1113).intl;
   obj14.accessibilityLabel = intl4.string(require("util").t.WAI6xu);
   obj13.children = closure_7(require("IconButton").IconButton, obj14);
-  items8[2] = closure_7(cleanUp(6657), obj13);
+  items8[2] = closure_7(cleanUp(6671), obj13);
   obj5.children = items8;
-  return closure_8(cleanUp(1658).View, obj5);
+  return closure_8(cleanUp(1659).View, obj5);
 }
 function renderWatchPrompt(id, arg1, transitionState, cleanUp) {
   const obj = {};
@@ -201,7 +201,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { duration: 200 };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { container: null, border: null, content: null, hidden: null, dismissButton: null, label: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

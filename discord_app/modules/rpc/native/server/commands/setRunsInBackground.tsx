@@ -3,13 +3,13 @@ import FramesActionCreatorsDefault from "../../../../frames/FramesActionCreators
 import validateConjureAppFrameDefault from "../../../helpers/validateConjureAppFrame.tsx";
 import FramesStore from "../../../../frames/FramesStore.tsx";
 
-const Constants = fn(5869);
+const Constants = fn(5883);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 const RPCCommands = fn(1071).RPCCommands;
-const ActivityPanelModes = fn(5387).ActivityPanelModes;
-const FrameIntent = fn(5385).FrameIntent;
+const ActivityPanelModes = fn(5401).ActivityPanelModes;
+const FrameIntent = fn(5399).FrameIntent;
 const obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16292);
+const CONTEXT_MENU_ICON_NAMES = fn(16319);
 const obj3 = {
   scope: null,
   handler(args) {

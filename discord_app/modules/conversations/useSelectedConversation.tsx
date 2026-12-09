@@ -1,4 +1,5 @@
 // discord_app/modules/conversations/useSelectedConversation.tsx
+import ConversationStore from "ConversationStore.tsx";
 import SelectedConversationStore from "SelectedConversationStore.tsx";
 
 const require = globalThis.__r;
@@ -9,14 +10,11 @@ const result = size.fileFinishedImporting("modules/conversations/useSelectedConv
 
 export default function useSelectedConversation(arg0) {
   _require = arg0;
-  items = [SelectedConversationStore];
+  items = [SelectedConversationStore, ConversationStore];
   const items1 = [arg0];
   return require("initialize").useStateFromStores(
     items,
-    () => {
-      const conversation = SelectedConversationStore.getConversation(closure_0);
-      return conversation;
-    },
+    () => ConversationStore.getConversation(SelectedConversationStore.getSelectedConversationId(closure_0)),
     items1,
   );
 }

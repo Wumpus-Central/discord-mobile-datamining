@@ -16,7 +16,7 @@ function channelTerms(id) {
   obj.names = items;
   return obj;
 }
-let GuildChannelStore = fn(5119);
+let GuildChannelStore = fn(5134);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: closure_4, GUILD_VOCAL_CHANNELS_KEY: hasOwnProperty } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Permissions = fn(1071).Permissions;

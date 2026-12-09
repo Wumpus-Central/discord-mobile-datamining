@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/controls/VoicePanelConsoleStatus.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
+import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import NativeViewDefault from "../../../core/native/NativeView.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
@@ -196,11 +196,11 @@ class VoicePanelConsoleStatus {
     return tmp29(tmp2(tmp3[9]).View, obj1);
   }
 }
-const EDGE_GUTTER = fn(11597).EDGE_GUTTER;
-const CONTROLS_HEIGHT = fn(11592).CONTROLS_HEIGHT;
+const EDGE_GUTTER = fn(11624).EDGE_GUTTER;
+const CONTROLS_HEIGHT = fn(11619).CONTROLS_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   consoleParentContainer: {
     zIndex: 1,
@@ -230,7 +230,7 @@ obj2.blockingControlCover = {
 };
 const React5 = createStyles.createStyles(obj2);
 let obj5 = {};
-let merged = Object.assign(fn(11594).MODE_CHANGE_PHYSICS);
+let merged = Object.assign(fn(11621).MODE_CHANGE_PHYSICS);
 obj5.overshootClamping = true;
 let closure_10 = {
   code: "(function VoicePanelConsoleStatusTsx1(finished){let[shouldShow,scheduleOnRN,cleanUp]=this.__closure;if(finished&&!shouldShow.get()){scheduleOnRN(cleanUp);}})",

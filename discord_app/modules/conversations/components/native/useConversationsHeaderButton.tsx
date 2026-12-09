@@ -9,7 +9,7 @@ import ChannelConversationsStore from "../../ChannelConversationsStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const ConversationConstants = fn(5756);
+const ConversationConstants = fn(5770);
 ({
   CONVERSATION_HAS_MORE_EXPIRATION_MS: hasOwnProperty,
   MOBILE_FETCH_LIMIT: closure_6,
@@ -167,10 +167,10 @@ export function useConversationsHeaderButton(channel) {
   const stateFromStores1 = require("initialize").useStateFromStores(
     items6,
     () => {
-      const channelConversations = ChannelConversationsStore.getChannelConversations(user.id);
+      const conversationIds = ChannelConversationsStore.getConversationIds(user.id);
       let num;
-      if (channelConversations != null) {
-        num = channelConversations.length;
+      if (conversationIds != null) {
+        num = conversationIds.length;
       }
       if (num == null) {
         num = 0;

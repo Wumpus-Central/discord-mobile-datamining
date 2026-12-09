@@ -20,7 +20,7 @@ import ReadStateStore from "../stores/ReadStateStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(5042).createChannelRecordFromServer;
+let closure_6 = fn(5057).createChannelRecordFromServer;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_9,
@@ -333,8 +333,8 @@ export default {
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(7965).fireSurveyAction(tmp2(7972).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(7965);
+        tmp5(7979).fireSurveyAction(tmp2(7986).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(7979);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });
@@ -468,7 +468,7 @@ export default {
     }
     DispatcherDefault.dispatch({
       type: "CHANNEL_DELETE",
-      channel: { id, guild_id: "t", parent_id: "fileBytes" },
+      channel: { id, guild_id: "t", parent_id: "JSON" },
       silent: flag2,
     });
     if (flag) {
@@ -482,7 +482,7 @@ export default {
       oldFormErrors: true,
       rejectWithError: null,
     };
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "fileBytes" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     request.rejectWithError = flag3(1287).rejectWithMigratedError();
     const obj8 = flag3(1287);
@@ -630,8 +630,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(7975).checkGuildTemplateDirty(closure_128_2);
-        name(7975);
+        const result = name(7989).checkGuildTemplateDirty(closure_128_2);
+        name(7989);
       }
       return closure_128_1;
     })();

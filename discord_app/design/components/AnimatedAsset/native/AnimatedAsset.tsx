@@ -1,43 +1,28 @@
 // discord_app/design/components/AnimatedAsset/native/AnimatedAsset.tsx
+import utils_PlatformUtils from "../../../../../discord_common/js/shared/utils/PlatformUtils.tsx";
+import AccessibilityPreferencesContext from "../../../../../discord_common/js/packages/design/components/AccessibilityPreferencesContext/AccessibilityPreferencesContext.tsx";
+import AnimatedAssetAndroidMaskedVideoExperiment from "../../../../modules/design/AnimatedAssetAndroidMaskedVideoExperiment.tsx";
 import AnimatedAssetSelection from "../AnimatedAssetSelection.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-function PadBands(rects) {
-  rects = rects.rects;
-  _require = closure_12();
-  const backgroundColor = require("useAnimatedAssetPadColor").useAnimatedAssetPadColor(rects.padColor);
-  return rects.map((left) => {
-    const obj = { style: null };
-    items = [media.media, left, { backgroundColor }];
-    obj.style = items;
-    return React5(metroImportDefault, obj, "" + left.left + "," + left.top);
-  });
+function AnimatedAssetInMaskedVideoExperiment(arg0) {
+  const obj2 = {};
+  const isAnimatedAssetAndroidMaskedVideoEnabled =
+    AnimatedAssetAndroidMaskedVideoExperiment.useIsAnimatedAssetAndroidMaskedVideoEnabled("AnimatedAsset");
+  const merged = Object.assign(arg0);
+  obj2.allowMaskedVideo = isAnimatedAssetAndroidMaskedVideoEnabled;
+  return React5(AnimatedAssetMedia, obj2);
 }
-get_ActivityIndicator = fn(17);
-({ PixelRatio: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const jsxProd = fn(21);
-({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const PlatformUtils = fn(1361);
-let str = "android";
-if (PlatformUtils.isIOS()) {
-  str = "ios";
-}
-const createStyles = fn(5189);
-let closure_12 = createStyles.createStyles({ container: { overflow: "hidden" }, media: { position: "absolute" } });
-let closure_13 = { crop: "cover", pad: "contain" };
-let size = fn(2);
-const result = size.fileFinishedImporting("design/components/AnimatedAsset/native/AnimatedAsset.tsx");
-
-export function AnimatedAsset(asset) {
-  asset = asset.asset;
-  str = asset.fit;
-  ({ width, height, aspectRatio } = asset);
+function AnimatedAssetMedia(fit) {
+  ({ allowMaskedVideo, asset } = fit);
+  str = fit.fit;
+  ({ width, height, aspectRatio } = fit);
   if (str === undefined) {
     str = "crop";
   }
-  let anchor = asset.anchor;
+  let anchor = fit.anchor;
   if (anchor === undefined) {
     let str2 = asset.anchor;
     if (str2 == null) {
@@ -45,7 +30,7 @@ export function AnimatedAsset(asset) {
     }
     anchor = str2;
   }
-  let padColor = asset.padColor;
+  let padColor = fit.padColor;
   if (padColor === undefined) {
     let str3 = asset.padColor;
     if (str3 == null) {
@@ -53,68 +38,81 @@ export function AnimatedAsset(asset) {
     }
     padColor = str3;
   }
-  let flag = asset.autoPlay;
+  let flag = fit.autoPlay;
   if (flag === undefined) {
     flag = true;
   }
-  let flag2 = asset.loop;
+  let flag2 = fit.loop;
   if (flag2 === undefined) {
     flag2 = true;
   }
-  let flag3 = asset.paused;
+  let flag3 = fit.paused;
   if (flag3 === undefined) {
     flag3 = false;
   }
-  let flag4 = asset.pauseWhenOffscreen;
+  let flag4 = fit.pauseWhenOffscreen;
   if (flag4 === undefined) {
     flag4 = true;
   }
-  const onLoad = asset.onLoad;
-  const onError = asset.onError;
-  const prop = asset["aria-hidden"];
+  ({ onEnded, onLoad } = fit);
+  const onError = fit.onError;
+  const prop = fit["aria-hidden"];
   _slicedToArray = undefined;
   noop = undefined;
-  c7 = undefined;
-  closure_8 = undefined;
+  allowMaskedVideo = undefined;
+  closure_7 = undefined;
+  c8 = undefined;
+  c9 = undefined;
+  c10 = undefined;
+  c11 = undefined;
+  closure_12 = undefined;
   let isProxy;
   let callback2;
-  ({ onEnded, aria-label: tmp3 } = asset);
-  const tmp5 = closure_12();
+  const tmp4 = closure_15();
   let enabled = noop.useContext(asset(onError[4]).AccessibilityPreferencesContext).reducedMotion.enabled;
   [tmp9, c3] = noop.useState(null);
   const tmp10 = _slicedToArray(noop.useState(null), 2);
   noop = tmp11;
-  items = [asset];
-  const memo = noop.useMemo(() => AnimatedAssetSelection.selectFormats(asset, str), items);
-  const tmp13 = _slicedToArray(noop.useState(undefined), 2);
-  closure_5 = tmp14;
-  let size = { asset, width, height, aspectRatio, fit: str, pixelRatio: closure_5.get(), measured: tmp13[0] };
-  const obj3 = closure_5;
+  const tmp12 = _slicedToArray(noop.useState(null), 2);
+  PixelRatio = tmp13;
+  if (allowMaskedVideo) {
+    allowMaskedVideo = tmp12[0] !== asset;
+  }
+  items = [asset, allowMaskedVideo];
+  const memo = obj.useMemo(
+    () => AnimatedAssetSelection.selectFormats(asset, str, { maskedVideo: allowMaskedVideo }),
+    items,
+  );
+  const tmp7Result = _slicedToArray(noop.useState(undefined), 2);
+  closure_7 = tmp16;
+  let size = { asset, width, height, aspectRatio, fit: str, pixelRatio: PixelRatio.get(), measured: tmp7Result[0] };
+  const obj3 = PixelRatio;
   const tmp8 = _slicedToArray(noop.useState(null), 2);
   const obj2 = {};
   const merged = Object.assign(size);
   obj2.anchor = anchor;
   obj2.padColor = padColor;
-  const animatedAssetLayout = asset(onError[6]).getAnimatedAssetLayout(obj2);
-  const obj4 = asset(onError[6]);
-  const obj5 = {};
+  const animatedAssetLayout = asset(onError[8]).getAnimatedAssetLayout(obj2);
+  const tmp5Result = asset(onError[8]);
+  const obj4 = {};
   const merged1 = Object.assign(size);
-  obj5.usePlainPoster = tmp10[0] === asset;
-  const animatedAssetPoster = asset(onError[7]).getAnimatedAssetPoster(obj5);
+  obj4.usePlainPoster = tmp10[0] === asset;
+  const animatedAssetPoster = asset(onError[9]).getAnimatedAssetPoster(obj4);
   const mediaRect = animatedAssetLayout.mediaRect;
-  const obj6 = asset(onError[7]);
-  [tmp20, tmp21] = noop.useState(null);
-  absoluteFill = tmp21;
+  ({ renderer, renderer: renderer2 } = memo);
+  const tmp5Result5 = asset(onError[9]);
+  [tmp22, tmp23] = noop.useState(null);
+  c8 = tmp23;
   let asset1;
-  if (tmp20 != null) {
-    asset1 = tmp20.asset;
+  if (tmp22 != null) {
+    asset1 = tmp22.asset;
   }
   let num = 0;
   if (asset1 === asset) {
-    num = tmp20.width;
+    num = tmp22.width;
   }
-  let tmp23 = "image" === memo.renderer;
-  if (tmp23) {
+  let tmp25 = "image" === renderer;
+  if (tmp25) {
     const mediaPixelWidth = animatedAssetLayout.mediaPixelWidth;
     let pickWebpSizeResult;
     if (null != mediaPixelWidth) {
@@ -123,63 +121,102 @@ export function AnimatedAsset(asset) {
         webpSizes = [];
       }
       const _Math = Math;
-      pickWebpSizeResult = tmp6(tmp7[5]).pickWebpSize(webpSizes, Math.max(mediaPixelWidth * obj3.get(), num));
-      const tmp6Result = tmp6(tmp7[5]);
+      pickWebpSizeResult = asset(tmp6[7]).pickWebpSize(webpSizes, Math.max(mediaPixelWidth * obj3.get(), num));
+      const tmp5Result6 = asset(tmp6[7]);
     }
   }
-  let tmp28 = null == mediaRect;
-  if (!tmp28) {
-    if (tmp23) {
-      tmp23 = null == tmp24;
+  const tmp7Result3 = _slicedToArray(noop.useState(null), 2);
+  [tmp30, tmp31] = noop.useState(null);
+  c9 = tmp31;
+  let asset2;
+  if (tmp30 != null) {
+    asset2 = tmp30.asset;
+  }
+  let num2 = 0;
+  if (asset2 === asset) {
+    num2 = tmp30.width;
+  }
+  let tmp33 = "masked-video" === renderer2;
+  if (tmp33) {
+    const mediaPixelWidth2 = animatedAssetLayout.mediaPixelWidth;
+    let pickMaskedVideoSizeResult;
+    if (null != mediaPixelWidth2) {
+      let maskedVideoSizes = asset.maskedVideoSizes;
+      if (maskedVideoSizes == null) {
+        maskedVideoSizes = [];
+      }
+      const _Math2 = Math;
+      pickMaskedVideoSizeResult = asset(tmp6[7]).pickMaskedVideoSize(
+        maskedVideoSizes,
+        Math.max(mediaPixelWidth2 * closure_17, num2),
+      );
+      const tmp5Result7 = asset(tmp6[7]);
     }
-    tmp28 = tmp23;
   }
-  if (tmp28) {
-    tmp28 = !enabled;
+  let tmp39 = null == mediaRect;
+  if (!tmp39) {
+    if (tmp25) {
+      tmp25 = null == tmp26;
+    }
+    tmp39 = tmp25;
   }
-  if (tmp28) {
-    tmp28 = tmp27;
+  if (!tmp39) {
+    if (tmp33) {
+      tmp33 = null == tmp34;
+    }
+    tmp39 = tmp33;
+  }
+  if (tmp39) {
+    tmp39 = !enabled;
+  }
+  if (tmp39) {
+    tmp39 = tmp38;
   }
   if (!enabled) {
-    enabled = !tmp27;
+    enabled = !tmp38;
   }
   if (!enabled) {
-    enabled = tmp28;
+    enabled = tmp39;
   }
-  let tmp29;
+  let tmp40;
   if (!enabled) {
-    tmp29 = tmp24;
+    tmp40 = tmp26;
   }
-  c7 = tmp29;
-  closure_8 = tmp30;
-  let tmp31 = !tmp30;
-  isProxy = tmp31;
-  if (null == tmp29) {
+  c10 = tmp40;
+  let tmp41;
+  if (!enabled) {
+    tmp41 = tmp34;
+  }
+  c11 = tmp41;
+  closure_12 = tmp42;
+  let tmp43 = !tmp42;
+  isProxy = tmp43;
+  if (null == tmp40) {
     isProxy = animatedAssetPoster.isProxy;
   }
-  if (null == tmp29) {
-    tmp31 = null == animatedAssetPoster.url;
+  if (null == tmp40) {
+    tmp43 = null == animatedAssetPoster.url;
   }
   if (!flag3) {
     flag3 = !flag;
   }
   if (null == mediaRect) {
-    absoluteFill = absoluteFill.absoluteFill;
+    let absoluteFill = allowMaskedVideo.absoluteFill;
   } else {
-    absoluteFill = [tmp5.media, mediaRect];
+    absoluteFill = [tmp4.media, mediaRect];
   }
   let str4 = "cover";
   if (null == mediaRect) {
-    str4 = closure_13[str];
+    str4 = closure_16[str];
   }
-  const items1 = [tmp13[1]];
-  const items2 = [asset, tmp29, onLoad, tmp21];
+  const items1 = [tmp7Result[1]];
+  const items2 = [asset, tmp40, onLoad, tmp23];
   const callback = obj.useCallback((nativeEvent) => {
     const layout = nativeEvent.nativeEvent.layout;
     let width = layout.width;
     const height = layout.height;
     if (!tmp) {
-      closure_5((arg0) => {
+      closure_7((arg0) => {
         let size = arg0;
         width = undefined;
         if (arg0 != null) {
@@ -196,7 +233,7 @@ export function AnimatedAsset(asset) {
   }, items1);
   const items3 = [asset, onError];
   const callback1 = obj.useCallback(() => {
-    if (null != c7) {
+    if (null != c10) {
       const obj = { asset, width: tmp.width };
       _undefined2(obj);
     }
@@ -210,91 +247,233 @@ export function AnimatedAsset(asset) {
       onError();
     }
   }, items3);
-  const items4 = [asset, null != tmp29, isProxy, callback2, onError, tmp10[1]];
+  const items4 = [asset, tmp41, onLoad, tmp31];
+  const items5 = [asset, onError, tmp12[1]];
   const callback3 = obj.useCallback(() => {
-    if (closure_8) {
+    if (null != c11) {
+      const obj = { asset, width: tmp.width };
+      _undefined3(obj);
+    }
+    if (onLoad != null) {
+      tmp5();
+    }
+  }, items4);
+  const items6 = [asset, null != tmp40, isProxy, callback2, onError, tmp10[1]];
+  const callback4 = obj.useCallback(() => {
+    closure_5(asset);
+    if ("poster" === obj.selectFormats(asset, str).renderer) {
+      if (onError != null) {
+        onError();
+      }
+    }
+  }, items5);
+  const callback5 = obj.useCallback(() => {
+    if (closure_12) {
       callback2();
     } else if (isProxy) {
       closure_4(asset);
     } else if (onError != null) {
       tmp2();
     }
-  }, items4);
+  }, items6);
   if (!enabled) {
     if ("video" === memo.renderer) {
-      const videoFormatUrl = tmp6(tmp7[5]).getVideoFormatUrl(asset, memo.formats[0]);
-      const obj7 = { style: absoluteFill, source: null, poster: null, posterResizeMode: null, resizeMode: null, muted: true, repeat: null, paused: null, pauseWhileAppInactive: null, disableFocus: true, mixWithOthers: "mix", preventsDisplaySleepDuringVideoPlayback: false, ariaHidden: true, importantForAccessibility: "no-hide-descendants", onLoad: null, onEnd: null, onError: null };
+      const videoFormatUrl = asset(tmp6[7]).getVideoFormatUrl(asset, memo.formats[0]);
+      const obj5 = {
+        style: absoluteFill,
+        source: null,
+        poster: null,
+        posterResizeMode: null,
+        resizeMode: null,
+        muted: true,
+        repeat: null,
+        paused: null,
+        pauseWhileAppInactive: null,
+        disableFocus: true,
+        mixWithOthers: "mix",
+        preventsDisplaySleepDuringVideoPlayback: false,
+        ariaHidden: true,
+        importantForAccessibility: "no-hide-descendants",
+        onLoad: null,
+        onEnd: null,
+        onError: null,
+      };
       let posterUrl = videoFormatUrl;
       if (videoFormatUrl == null) {
         posterUrl = asset.posterUrl;
       }
-      const obj8 = { uri: posterUrl };
-      obj7.source = obj8;
-      obj7.poster = animatedAssetPoster.url;
-      obj7.posterResizeMode = str4;
-      obj7.resizeMode = str4;
-      obj7.repeat = flag2;
-      obj7.paused = flag3;
-      obj7.pauseWhileAppInactive = flag4;
-      obj7.onLoad = onLoad;
-      obj7.onEnd = onEnded;
-      obj7.onError = callback2;
-      let tmp39Result = closure_8(tmp6(tmp7[8]).VideoComponent, obj7, videoFormatUrl);
-      const tmp6Result2 = tmp6(tmp7[5]);
+      const obj6 = { uri: posterUrl };
+      obj5.source = obj6;
+      obj5.poster = animatedAssetPoster.url;
+      obj5.posterResizeMode = str4;
+      obj5.resizeMode = str4;
+      obj5.repeat = flag2;
+      obj5.paused = flag3;
+      obj5.pauseWhileAppInactive = flag4;
+      obj5.onLoad = onLoad;
+      obj5.onEnd = onEnded;
+      obj5.onError = callback2;
+      let tmp62Result = c8(asset(tmp6[10]).VideoComponent, obj5, videoFormatUrl);
+      const tmp5Result8 = asset(tmp6[7]);
     }
-    const obj9 = { style: null, onLayout: null, accessible: null, role: null, "aria-label": null, "aria-hidden": null, importantForAccessibility: null, children: null };
-    const items5 = [tmp5.container, animatedAssetLayout.boxStyle];
-    obj9.style = items5;
-    obj9.onLayout = callback;
-    obj9.accessible = !prop;
-    obj9.role = "img";
-    obj9["aria-label"] = tmp3;
-    obj9["aria-hidden"] = prop;
+    const obj7 = {
+      style: null,
+      onLayout: null,
+      accessible: null,
+      role: null,
+      "aria-label": null,
+      "aria-hidden": null,
+      importantForAccessibility: null,
+      children: null,
+    };
+    const items7 = [tmp4.container, animatedAssetLayout.boxStyle];
+    obj7.style = items7;
+    obj7.onLayout = callback;
+    obj7.accessible = !prop;
+    obj7.role = "img";
+    obj7["aria-label"] = fit["aria-label"];
+    obj7["aria-hidden"] = prop;
     let str7;
     if (prop) {
       str7 = "no-hide-descendants";
     }
-    obj9.importantForAccessibility = str7;
-    const obj10 = { rects: animatedAssetLayout.padRects, padColor };
-    const items6 = [closure_8(callback2, obj10), tmp39Result];
-    obj9.children = items6;
-    return isProxy(c7, obj9);
+    obj7.importantForAccessibility = str7;
+    const obj8 = { rects: animatedAssetLayout.padRects, padColor };
+    const items8 = [c8(isProxy, obj8), tmp62Result];
+    obj7.children = items8;
+    return c10(closure_7, obj7);
   }
-  if (!tmp31) {
-    const obj11 = { style: absoluteFill, source: null, resizeMode: null, autoPlay: null, paused: null, enableAnimation: null, accessible: false, importantForAccessibility: "no-hide-descendants", onLoad: null, onError: null };
+  if (null != tmp41) {
+    let tmp64 = null;
+    if (tmp61) {
+      const obj9 = {
+        style: absoluteFill,
+        source: null,
+        resizeMode: null,
+        accessible: false,
+        importantForAccessibility: "no-hide-descendants",
+      };
+      const obj10 = { uri: animatedAssetPoster.url };
+      obj9.source = obj10;
+      obj9.resizeMode = str4;
+      tmp64 = c8(onLoad(tmp6[11]), obj9);
+    }
+    const obj11 = { children: null };
+    const items9 = [tmp64];
+    const obj12 = {
+      style: absoluteFill,
+      sourceUri: tmp41.url,
+      paused: flag3,
+      repeat: flag2,
+      accessible: false,
+      importantForAccessibility: "no-hide-descendants",
+      onReady: callback3,
+      onEnd: onEnded,
+      onError: callback4,
+    };
+    items9[1] = c8(onLoad(tmp6[12]), obj12, tmp41.url);
+    obj11.children = items9;
+    tmp62Result = c10(c9, obj11);
+    tmp61 = num2 !== tmp41.width && null != animatedAssetPoster.url;
+  } else if (!tmp43) {
+    const obj13 = {
+      style: absoluteFill,
+      source: null,
+      resizeMode: null,
+      autoPlay: null,
+      paused: null,
+      enableAnimation: null,
+      accessible: false,
+      importantForAccessibility: "no-hide-descendants",
+      onLoad: null,
+      onError: null,
+    };
     let url;
-    if (tmp29 != null) {
-      url = tmp29.url;
+    if (tmp40 != null) {
+      url = tmp40.url;
     }
     if (url == null) {
       url = animatedAssetPoster.url;
     }
-    const obj12 = { uri: url };
-    obj11.source = obj12;
-    obj11.resizeMode = str4;
-    let tmp43 = tmp30;
-    if (tmp30) {
-      tmp43 = flag;
+    const obj14 = { uri: url };
+    obj13.source = obj14;
+    obj13.resizeMode = str4;
+    let tmp57 = tmp42;
+    if (tmp42) {
+      tmp57 = flag;
     }
-    obj11.autoPlay = tmp43;
-    let tmp44;
-    if (tmp30) {
-      tmp44 = flag3;
+    obj13.autoPlay = tmp57;
+    let tmp58;
+    if (tmp42) {
+      tmp58 = flag3;
     }
-    obj11.paused = tmp44;
-    obj11.enableAnimation = tmp30;
-    let tmp45;
-    if (!tmp28) {
-      tmp45 = callback1;
+    obj13.paused = tmp58;
+    obj13.enableAnimation = tmp42;
+    let tmp59;
+    if (!tmp39) {
+      tmp59 = callback1;
     }
-    obj11.onLoad = tmp45;
-    let tmp46;
-    if (!tmp28) {
-      tmp46 = callback3;
+    obj13.onLoad = tmp59;
+    let tmp60;
+    if (!tmp39) {
+      tmp60 = callback5;
     }
-    obj11.onError = tmp46;
-    tmp39Result = closure_8(onLoad(tmp7[9]), obj11);
-    const tmp41 = onLoad(tmp7[9]);
+    obj13.onError = tmp60;
+    tmp62Result = c8(onLoad(tmp6[11]), obj13);
+    const tmp55 = onLoad(tmp6[11]);
   }
-  const tmp19 = _slicedToArray(noop.useState(null), 2);
+  const tmp7Result4 = _slicedToArray(noop.useState(null), 2);
+}
+function PadBands(rects) {
+  rects = rects.rects;
+  _require = closure_15();
+  const backgroundColor = require("useAnimatedAssetPadColor").useAnimatedAssetPadColor(rects.padColor);
+  return rects.map((left) => {
+    const obj = { style: null };
+    items = [media.media, left, { backgroundColor }];
+    obj.style = items;
+    return React5(metroImportDefault, obj, "" + left.left + "," + left.top);
+  });
+}
+get_ActivityIndicator = fn(17);
+let PixelRatio = get_ActivityIndicator.PixelRatio;
+({ StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
+const jsxProd = fn(21);
+({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
+const PlatformUtils = fn(1361);
+let str = "android";
+if (PlatformUtils.isIOS()) {
+  str = "ios";
+}
+const createStyles = fn(5204);
+let closure_15 = createStyles.createStyles({ container: { overflow: "hidden" }, media: { position: "absolute" } });
+let closure_16 = { crop: "cover", pad: "contain" };
+let closure_17 = Math.min(PixelRatio.get(), 2);
+let size = fn(2);
+const result = size.fileFinishedImporting("design/components/AnimatedAsset/native/AnimatedAsset.tsx");
+
+export function AnimatedAsset(asset) {
+  if (obj.isAndroid()) {
+    if (!noop.useContext(AccessibilityPreferencesContext.AccessibilityPreferencesContext).reducedMotion.enabled) {
+      const maskedVideoSizes = asset.asset.maskedVideoSizes;
+      let num;
+      if (maskedVideoSizes != null) {
+        num = maskedVideoSizes.length;
+      }
+      if (num == null) {
+        num = 0;
+      }
+      if (num > 0) {
+        const obj2 = {};
+        const merged = Object.assign(asset);
+        let tmp7 = React5(AnimatedAssetInMaskedVideoExperiment, obj2);
+      }
+      return tmp7;
+    }
+  }
+  const obj3 = {};
+  const merged1 = Object.assign(asset);
+  obj3.allowMaskedVideo = false;
+  tmp7 = React5(AnimatedAssetMedia, obj3);
+  obj = utils_PlatformUtils;
 }

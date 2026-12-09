@@ -1,6 +1,6 @@
 // discord_app/i18n/native/updateRules.tsx
 import native from "../../design/void/native.tsx";
-import _modDef2073 from "../../../_runtime/metro/02073__.js";
+import _modDef2074 from "../../../_runtime/metro/02074__.js";
 import LinkingDefault from "../../lib/native/Linking.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 
@@ -44,7 +44,7 @@ class I18nLink {
     if (null == obj.onClick) {
       obj.onClick = () => {
         const obj = LinkingDefault;
-        return obj.openURL(_modDef2073.sanitizeUrl(node.target));
+        return obj.openURL(_modDef2074.sanitizeUrl(node.target));
       };
     }
     obj1 = {

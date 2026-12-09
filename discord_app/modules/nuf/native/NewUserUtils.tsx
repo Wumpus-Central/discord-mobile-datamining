@@ -2,7 +2,7 @@
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import router_utils from "../../routing/router_utils.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
-import Link from "../../../../_runtime/01506_Link.js";
+import Link from "../../../../_runtime/01507_Link.js";
 import ModalActionCreatorsDefault from "../../../actions/ModalActionCreators.tsx";
 import NativePermissionManagerModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativePermissionManagerModule.tsx";
 import WaterwheelsDiscoverExperiment from "../../waterwheels/WaterwheelsDiscoverExperiment.tsx";
@@ -158,7 +158,7 @@ let closure_23 = async function _getNextOnboardingStep() {
           let transitionStep2;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -255,13 +255,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13642).NewUserTypes;
-const NotificationPermissionConstants = fn(13319);
+const NewUserTypes = fn(13666).NewUserTypes;
+const NotificationPermissionConstants = fn(13343);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13614).ContactPermissions;
-let closure_14 = fn(6530).NotificationAuthorizationStatus;
+const ContactPermissions = fn(13638).ContactPermissions;
+let closure_14 = fn(6544).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -528,7 +528,7 @@ let items = [
   },
   {
     key: "accept-invite",
-    shouldShowStep: fn(10662).hasDeferredInvite,
+    shouldShowStep: fn(10675).hasDeferredInvite,
     transitionStep() {
       DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
     },

@@ -1,6 +1,6 @@
 // discord_app/modules/quests/native/BountiesModal/useVisibilityTransition.tsx
-import _mod1658 from "../../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../../_runtime/metro/01711__.js";
+import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -42,7 +42,7 @@ export function useVisibilityTransition(visible) {
     entranceTiming,
     exitTiming,
     closure_4,
-    _mod1711.scheduleOnRN,
+    _mod1712.scheduleOnRN,
     callback,
   ];
   c0 = undefined;
@@ -72,7 +72,7 @@ export function useVisibilityTransition(visible) {
   useVisibilityTransitionTsx2.__closure = items1;
   useVisibilityTransitionTsx2.__workletHash = 9776140762994;
   useVisibilityTransitionTsx2.__initData = tmp7;
-  const obj3 = { opacityStyle: _mod1658.useAnimatedStyle(useVisibilityTransitionTsx2), shouldRender: null };
+  const obj3 = { opacityStyle: _mod1659.useAnimatedStyle(useVisibilityTransitionTsx2), shouldRender: null };
   if (!visible) {
     visible = tmp[0];
   }

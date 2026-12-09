@@ -1,11 +1,13 @@
 // discord_app/modules/game_organization_invites/useInvitableGameOrganizations.tsx
 import DurationsDefault from "../../utils/Durations.tsx";
 import useCanInviteGuildIdsDefault from "useCanInviteGuildIds.tsx";
+import useCanInviteToLinkedGameOrganizationDefault from "useCanInviteToLinkedGameOrganization.tsx";
 import isRetryableFetchErrorDefault from "isRetryableFetchError.tsx";
 import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import InvitableGameOrganizationStore from "InvitableGameOrganizationStore.tsx";
 
+let closure_4 = [];
 const initialize = fn(504);
 const obj2 = {
   getQueryId: fn(1071).QueryIds.INVITABLE_GAME_ORGANIZATIONS,
@@ -85,3 +87,16 @@ export default function useInvitableGameOrganizations(arg0) {
   return fetchStore(useCanInviteGuildIdsDefault(arg0));
 }
 export const useInvitableGameOrganizationsFetch = fetchStore;
+export function useIsLinkedGameOrganizationInvitable(guild, guild_action_sheet) {
+  let tmp = useCanInviteToLinkedGameOrganizationDefault(guild, guild_action_sheet);
+  let tmp2 = useCanInviteGuildIdsDefault(guild_action_sheet);
+  if (!tmp) {
+    tmp2 = closure_4;
+  }
+  const data = fetchStore(tmp2).data;
+  if (tmp) {
+    tmp = null == data || data.some((organization) => organization.organization.guildId === guild.id);
+    const tmp5 = null == data || data.some((organization) => organization.organization.guildId === guild.id);
+  }
+  return tmp;
+}

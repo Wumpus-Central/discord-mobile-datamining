@@ -2,7 +2,7 @@
 import findCodedLinks from "../coded_links/findCodedLinks.tsx";
 import UnicodeSanitizationUtils from "../markup/UnicodeSanitizationUtils.tsx";
 import MarkupLinkRule from "../markup/MarkupLinkRule.tsx";
-import _modDef12047 from "../../../_runtime/metro/12047__.js";
+import _modDef12082 from "../../../_runtime/metro/12082__.js";
 
 require = fn;
 function unmaskedLink(arr) {
@@ -432,7 +432,7 @@ function limitMarkdownText(children, remaining) {
     children.length = num;
   }
 }
-let closure_2 = new _modDef12047({ html: false, linkify: false, typographer: false }).use(fn(12052).dollarmathPlugin, {
+let closure_2 = new _modDef12082({ html: false, linkify: false, typographer: false }).use(fn(12087).dollarmathPlugin, {
   allow_space: false,
   allow_digits: false,
   allow_labels: false,

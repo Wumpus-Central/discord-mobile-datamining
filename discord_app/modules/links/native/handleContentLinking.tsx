@@ -52,7 +52,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
           closure_129_12 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -183,7 +183,7 @@ let closure_7 = async function _handleContentLinking(arg0) {
     }
   }
 };
-fn(5763).addPostConnectionCallback;
+fn(5777).addPostConnectionCallback;
 const Routes = fn(1071).Routes;
 let c6 = null;
 const size = fn(2);

@@ -4,7 +4,7 @@ import util from "../intl/index.native.tsx";
 import PremiumUtils from "PremiumUtils.tsx";
 import FileSizeUtils from "FileSizeUtils.tsx";
 import UploadUtils from "UploadUtils.tsx";
-import noConflictDefault from "../../_runtime/06526_noConflict.js";
+import noConflictDefault from "../../_runtime/06540_noConflict.js";
 import GuildStore from "../stores/GuildStore.tsx";
 import UserStore from "../stores/UserStore.tsx";
 
@@ -170,7 +170,10 @@ export function uploadSumTooLarge(arg0) {
   return tmp > UploadUtils.getMaxTotalAttachmentSize({ location: "uploadSumTooLarge" });
 }
 export function fileUploadLimitRoadblockDescription(arg0) {
-  ({ guildId, maxSize } = arg0);
+  ({ guildId, maxSize, message } = arg0);
+  if (message === undefined) {
+    message = util.t["+R2TzS"];
+  }
   if (maxSize == null) {
     const currentUser = UserStore.getCurrentUser();
     const userMaxFileSize = PremiumUtilsDefault.getUserMaxFileSize(currentUser);
@@ -201,5 +204,5 @@ export function fileUploadLimitRoadblockDescription(arg0) {
   const maxSize1 = FileSizeUtils.formatSize(maxSize / 1024, { useKibibytes: true });
   const premiumMaxSize = PremiumUtils.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2, { useSpace: false });
   const intl = util.intl;
-  return intl.format(util.t["+R2TzS"], { maxSize: maxSize1, premiumMaxSize });
+  return intl.format(message, { maxSize: maxSize1, premiumMaxSize });
 }

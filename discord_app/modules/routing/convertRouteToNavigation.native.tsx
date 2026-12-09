@@ -121,13 +121,7 @@ export function convertRouteToNavigation(pathname) {
                   const tmpResult26 = NavigationRouteUtils;
                 }
                 if (tmp18) {
-                  const obj11 = {
-                    channelId,
-                    guildId,
-                    messageId,
-                    subRouteId: tmp15,
-                    replaceChannelAndFixRoot: "getCurrentUser",
-                  };
+                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "t" };
                   NavigationRouteUtils.navigateToChannel(obj11);
                   const tmpResult27 = NavigationRouteUtils;
                 }

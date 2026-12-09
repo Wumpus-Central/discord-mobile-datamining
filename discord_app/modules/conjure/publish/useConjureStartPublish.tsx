@@ -1,19 +1,26 @@
 // discord_app/modules/conjure/publish/useConjureStartPublish.tsx
-import conjureAppInServer from "../projects/conjureAppInServer.tsx";
 import useConjurePublishAction from "useConjurePublishAction.tsx";
-import conjurePublishReview from "conjurePublishReview.tsx";
-import conjureViewPlacement from "../views/conjureViewPlacement.tsx";
-import openConjurePublishReview from "openConjurePublishReview.native.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
+import ConjurePendingViewPlacementStore from "../views/ConjurePendingViewPlacementStore.tsx";
 import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_7 = async function _publishNow(arg0) {
+function reviewBlocked(projectId, busy) {
+  let approvalPendingResult = true === busy.busy;
+  if (!approvalPendingResult) {
+    approvalPendingResult = useConjurePublishAction.approvalPending(projectId);
+  }
+  if (!approvalPendingResult) {
+    approvalPendingResult = ConjurePublishStatusStore.isProjectPublishing(projectId);
+  }
+  return approvalPendingResult;
+}
+let closure_9 = async function _publishNow(arg0) {
   await require("useConjurePublishAction").runConjurePublishAction(closure_0, closure_1, closure_2);
   if (1 === tmp6) {
     c6 = 0;
@@ -26,67 +33,159 @@ let closure_7 = async function _publishNow(arg0) {
   }
   return value;
 };
-function startConjurePublish(projectId, entryPoint, context) {
-  const project = ConjureProjectStore.getProject(projectId);
-  let flag = false;
-  if (null != project) {
-    flag = false;
-    if (true !== context.busy) {
-      flag = false;
-      if (!obj8.approvalPending(projectId)) {
-        flag = false;
-        if (!ConjurePublishStatusStore.isProjectPublishing(projectId)) {
-          const publishStatus = ConjurePublishStatusStore.getPublishStatus(projectId);
-          let guild = null;
-          if (null != project.guild_id) {
-            guild = GuildStore.getGuild(project.guild_id);
-          }
-          const result = conjureAppInServer.conjureAllowableBotPermissions(
-            project,
-            guild,
-            ConjureProjectStore.getIntegrationStatus(projectId),
-          );
-          const tmp14Result = conjureAppInServer;
-          let tmp6 = null != conjurePublishReview.conjurePublishReviewReason(project, publishStatus, result);
-          if (!tmp6) {
-            let safetyHold;
-            if (publishStatus != null) {
-              safetyHold = publishStatus.safetyHold;
-            }
-            let result1 = true !== safetyHold;
-            if (result1) {
-              let views;
-              if (publishStatus != null) {
-                views = publishStatus.views;
-              }
-              result1 = conjureViewPlacement.conjureViewPlacementNeeded(views);
-              const tmp14Result4 = conjureViewPlacement;
-            }
-            tmp6 = result1;
-          }
-          flag = tmp6;
-          const tmp14Result3 = conjurePublishReview;
-        }
-      }
-      obj8 = useConjurePublishAction;
-    }
-  }
-  if (flag) {
-    const obj3 = { projectId, publishOptions: context, entryPoint };
-    const result2 = openConjurePublishReview.openConjurePublishReview(obj3);
+function startConjurePublish() {
+  const self = this;
+  const apply = closure_11.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
-    (function publishNow() {
-      const self = this;
-      const apply = closure_1_7.apply;
-      if (typeof apply === "unknown") {
-        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-      } else {
-        applyArgumentsResult = apply(self, arguments);
-      }
-      return applyArgumentsResult;
-    })(projectId, entryPoint, context);
+    applyArgumentsResult = apply(self, arguments);
   }
+  return applyArgumentsResult;
 }
+let closure_11 = async function _startConjurePublish() {
+  c5 = 0;
+  c6 = 0;
+  return (async (arg0, value, arg2) => {
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp5 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        let obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            let guild = tmp2;
+            closure_3 = tmp3;
+            closure_131_0 = projectId;
+            closure_131_1 = entryPoint;
+            closure_131_2 = publishOptions;
+            closure_131_4 = undefined;
+            const obj6 = { projectId, publishOptions, entryPoint };
+            closure_131_3 = obj6;
+            let str = "not_listed";
+            if (!reviewBlocked(projectId, publishOptions)) {
+              c5 = 1;
+              c6 = 1;
+              const obj7 = { value: require("openConjurePublishReview").openConjurePublishChanges(obj6), done: false };
+              return obj7;
+            }
+          }
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else {
+          str = value;
+          if (arg0 === 2) {
+            c6 = 3;
+            const obj = { value, done: true };
+            return obj;
+          }
+        }
+        closure_131_4 = str;
+        let tmp11 = "shown" !== closure_131_4;
+        if (tmp11) {
+          tmp11 = "cancelled" !== closure_131_4;
+        }
+        if (!tmp11) {
+          c6 = 3;
+        } else if (
+          !(function needsReview(id, busy) {
+            project = project.getProject(id);
+            if (null != project) {
+              let approvalPendingResult = true === busy.busy;
+              if (!approvalPendingResult) {
+                approvalPendingResult = projectId(10791).approvalPending(id);
+                const obj2 = projectId(10791);
+              }
+              if (!approvalPendingResult) {
+                approvalPendingResult = closure_1_7.isProjectPublishing(id);
+              }
+              if (!approvalPendingResult) {
+                const publishStatus = closure_1_7.getPublishStatus(id);
+                guild = null;
+                if (null != project.guild_id) {
+                  guild = guild.getGuild(project.guild_id);
+                }
+                const result = projectId(7807).conjureAllowableBotPermissions(
+                  project,
+                  guild,
+                  project.getIntegrationStatus(id),
+                );
+                const obj3 = projectId(7807);
+                let tmp13 = null != projectId(18979).conjurePublishReviewReason(project, publishStatus, result);
+                if (!tmp13) {
+                  let safetyHold;
+                  if (publishStatus != null) {
+                    safetyHold = publishStatus.safetyHold;
+                  }
+                  let tmp15 = true !== safetyHold;
+                  if (tmp15) {
+                    let views;
+                    if (publishStatus != null) {
+                      views = publishStatus.views;
+                    }
+                    let result1 = projectId(18980).conjureViewPlacementNeeded(views);
+                    if (!result1) {
+                      let views1;
+                      if (publishStatus != null) {
+                        views1 = publishStatus.views;
+                      }
+                      const obj4 = { personal: "user" === project.install_scope };
+                      result1 = projectId(18978).conjurePendingViewPlacementDiffers(
+                        views1,
+                        pending.getPending(id),
+                        obj4,
+                      );
+                      const tmp8Result4 = projectId(18978);
+                    }
+                    tmp15 = result1;
+                    const tmp8Result3 = projectId(18980);
+                  }
+                  tmp13 = tmp15;
+                }
+                return tmp13;
+              }
+            }
+            return false;
+          })(closure_131_0, closure_131_2)
+        ) {
+          (function publishNow() {
+            const self = this;
+            const apply = closure_1_9.apply;
+            if (typeof apply === "unknown") {
+              let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+            } else {
+              applyArgumentsResult = apply(self, arguments);
+            }
+            return applyArgumentsResult;
+          })(closure_131_0, closure_131_1, closure_131_2);
+        }
+        let result = closure_132_0(closure_132_1[11]).openConjurePublishReview(closure_131_3);
+        let obj4 = closure_132_0(closure_132_1[11]);
+      } catch (tmp25) {
+        c6 = tmp;
+        throw tmp25;
+      }
+    }
+  })();
+};
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjureStartPublish.tsx");
 
@@ -98,7 +197,7 @@ export default function useConjureStartPublish(arg0, arg1, arg2) {
     context = noop.useContext(require("useConjurePublishAction").ConjurePublishActionContext);
   }
   items = [arg0, arg1, context];
-  return noop.useCallback((entryPoint) => {
+  return noop.useCallback((arg0) => {
     disabled = null == closure_0;
     if (!disabled) {
       disabled = null == disabled;
@@ -110,7 +209,7 @@ export default function useConjureStartPublish(arg0, arg1, arg2) {
       disabled = disabled.disabled;
     }
     if (!disabled) {
-      startConjurePublish(closure_0, entryPoint, context);
+      startConjurePublish(closure_0, arg0, context);
     }
   }, items);
 }

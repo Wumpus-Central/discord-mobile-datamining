@@ -1,5 +1,5 @@
 // discord_common/js/packages/secondary-index-map/SecondaryIndexMap.tsx
-import sortedIndexByDefault from "../../../../_runtime/05117_sortedIndexBy.js";
+import sortedIndexByDefault from "../../../../_runtime/05132_sortedIndexBy.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 
 let closure_3 = [];

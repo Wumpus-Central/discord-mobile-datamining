@@ -4,7 +4,7 @@ import ConstantsIOS from "../../../../../ConstantsIOS.tsx";
 import native from "../../../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../../../utils/AnalyticsUtils.tsx";
 import PremiumUtils from "../../../../../utils/PremiumUtils.tsx";
-import LinearGradientDefault from "../../../../../../_runtime/05738_LinearGradient.js";
+import LinearGradientDefault from "../../../../../../_runtime/05752_LinearGradient.js";
 import NitroWheelIcon from "../../../../../design/components/Icon/native/redesign/generated/NitroWheelIcon.tsx";
 import openPremiumUpsellActionSheetDefault from "../utils/openPremiumUpsellActionSheet.tsx";
 import EntitlementFeatureNames from "../../../../../../discord_common/js/shared/shared-constants/EntitlementFeatureNames.tsx";
@@ -54,34 +54,30 @@ function PremiumFeatureUpsellPill(featureName) {
   let tmpResult = featureName(useTier0UpsellContent[14]);
   const premiumTypeDisplayName = featureName(useTier0UpsellContent[8]).getPremiumTypeDisplayName(tmp9);
   if (featureName(useTier0UpsellContent[7]).EntitlementFeatureNames.SOUNDBOARD_EVERYWHERE === featureName) {
-    const intl5 = tmp(tmp2[9]).intl;
-    const obj4 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
-    let formatResult = intl5.format(tmp(tmp2[9]).t["tw/SSq"], obj4);
-  } else if (tmp(tmp2[7]).EntitlementFeatureNames.EMOJIS_EVERYWHERE === featureName) {
     const intl4 = tmp(tmp2[9]).intl;
-    const obj5 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
-    formatResult = intl4.format(tmp(tmp2[9]).t.gMVjeS, obj5);
-  } else if (tmp(tmp2[7]).EntitlementFeatureNames.STICKERS_EVERYWHERE === featureName) {
+    const obj4 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
+    let formatResult = intl4.format(tmp(tmp2[9]).t["tw/SSq"], obj4);
+  } else if (tmp(tmp2[7]).EntitlementFeatureNames.EMOJIS_EVERYWHERE === featureName) {
     const intl3 = tmp(tmp2[9]).intl;
-    const obj6 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
-    formatResult = intl3.format(tmp(tmp2[9]).t.eontIh, obj6);
-  } else if (tmp(tmp2[7]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE === featureName) {
+    const obj5 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
+    formatResult = intl3.format(tmp(tmp2[9]).t.gMVjeS, obj5);
+  } else if (tmp(tmp2[7]).EntitlementFeatureNames.STICKERS_EVERYWHERE === featureName) {
     const intl2 = tmp(tmp2[9]).intl;
+    const obj6 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
+    formatResult = intl2.format(tmp(tmp2[9]).t.eontIh, obj6);
+  } else if (tmp(tmp2[7]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE === featureName) {
+    const intl = tmp(tmp2[9]).intl;
     const obj7 = { maxFileSize: null, nitroTierName: null, onClick: null };
     const obj8 = { isEclairUploadLimitRaised: isEclairRaisedForViewer };
     obj7.maxFileSize = tmp(tmp2[8]).getMaxFileSizeForPremiumType(tmp9, obj8);
     obj7.nitroTierName = premiumTypeDisplayName;
     obj7.onClick = fn;
-    formatResult = intl2.format(tmp(tmp2[9]).t.zzyLEK, obj7);
+    formatResult = intl.format(tmp(tmp2[9]).t.zzyLEK, obj7);
     const tmpResult5 = tmp(tmp2[8]);
   } else if (tmp(tmp2[7]).EntitlementFeatureNames.STREAM_HIGH_QUALITY === featureName) {
-    const intl = tmp(tmp2[9]).intl;
+    const intl6 = tmp(tmp2[9]).intl;
     const obj9 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
-    formatResult = intl.format(tmp(tmp2[9]).t.lyxfbj, obj9);
-  } else if (tmp(tmp2[7]).EntitlementFeatureNames.APP_ICONS === featureName) {
-    const intl7 = tmp(tmp2[9]).intl;
-    const obj10 = { onClick: fn };
-    formatResult = intl7.format(tmp(tmp2[9]).t.x2dQxN, obj10);
+    formatResult = intl6.format(tmp(tmp2[9]).t.lyxfbj, obj9);
   }
   const tmpResult4 = featureName(useTier0UpsellContent[8]);
   const tmp13 = require("usePremiumFeatureUpsellGetNitro");
@@ -95,17 +91,17 @@ function PremiumFeatureUpsellPill(featureName) {
   if (showShadow) {
     showShadow = tmp4.containerShadow;
   }
-  const obj11 = { style: items, children: null };
+  const obj10 = { style: items, children: null };
   items[1] = showShadow;
   items[2] = featureName.style;
-  const obj12 = { style: tmp4.labelContainer, children: null };
+  const obj11 = { style: tmp4.labelContainer, children: null };
   if (result) {
     let items1 = [tmp17];
-    const obj13 = { style: tmp4.text, variant: "body-sm/medium", children: formatResult };
-    items1[1] = closure_12(tmp(tmp2[21]).Text, obj13);
-    obj12.children = items1;
-    const items2 = [closure_13(tmp16, obj12)];
-    const obj14 = {
+    const obj12 = { style: tmp4.text, variant: "body-sm/medium", children: formatResult };
+    items1[1] = closure_12(tmp(tmp2[21]).Text, obj12);
+    obj11.children = items1;
+    const items2 = [closure_13(tmp16, obj11)];
+    const obj13 = {
       disabled: loading,
       shrink: true,
       style: tmp4.button,
@@ -116,17 +112,17 @@ function PremiumFeatureUpsellPill(featureName) {
       renderIcon: null,
       renderLinearGradient: null,
     };
-    const intl6 = tmp(tmp2[9]).intl;
-    const string = intl6.string;
+    const intl5 = tmp(tmp2[9]).intl;
+    const string = intl5.string;
     const t = tmp(tmp2[9]).t;
     if (useTier0UpsellContent) {
       let stringResult = string(t.cM8bbx);
     } else {
       stringResult = string(t["8x0jKT"]);
     }
-    obj14.text = stringResult;
-    obj14.color = tmp(tmp2[18]).ButtonColors.GREEN;
-    obj14.renderIcon = function renderIcon() {
+    obj13.text = stringResult;
+    obj13.color = tmp(tmp2[18]).ButtonColors.GREEN;
+    obj13.renderIcon = function renderIcon() {
       if (c4) {
         const obj2 = { size: "xxs", color: nativeDefault.colors.WHITE, style: null };
         items = [closure_3.nitroWheelIcon];
@@ -150,7 +146,7 @@ function PremiumFeatureUpsellPill(featureName) {
       }
       return tmpResult;
     };
-    obj14.renderLinearGradient = function renderLinearGradient() {
+    obj13.renderLinearGradient = function renderLinearGradient() {
       const obj = {
         style: closure_3.gradient,
         start: ConstantsIOS.HorizontalGradient.START,
@@ -159,16 +155,16 @@ function PremiumFeatureUpsellPill(featureName) {
       };
       return application_id(LinearGradientDefault, obj);
     };
-    items2[1] = closure_12(tmp(tmp2[18]).ShinyButton, obj14);
-    obj11.children = items2;
-    return closure_13(tmp16, obj11);
+    items2[1] = closure_12(tmp(tmp2[18]).ShinyButton, obj13);
+    obj10.children = items2;
+    return closure_13(tmp16, obj10);
   } else {
-    const obj15 = {
+    const obj14 = {
       source: importDefault(useTier0UpsellContent ? tmp2[19] : tmp2[20]),
       style: tmp4.nitroWheel,
       disableColor: true,
     };
-    closure_12(tmp(tmp2[18]).Icon, obj15);
+    closure_12(tmp(tmp2[18]).Icon, obj14);
   }
   const tmpResult6 = featureName(useTier0UpsellContent[13]);
 }
@@ -181,10 +177,10 @@ const PremiumConstants = fn(1391);
   PremiumUpsellTypes: closure_9,
 } = PremiumConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const Gradients = fn(5992).Gradients;
+const Gradients = fn(6006).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = {
     container: {
@@ -241,8 +237,8 @@ let items = [
   {
     code: "(function animationEnterExit_PremiumFeatureUpsellTsx2(visible,cleanUp){let[withSpring,springStandard,_worklet_11223997992530_init_data]=this.__closure;return{opacity:withSpring(visible,springStandard,'respect-motion-settings',function animationEnterExit_PremiumFeatureUpsellTsx2([_worklet_11223997992530_init_data,cleanUp]){const PremiumFeatureUpsellTsx1=function(finished){cleanUp===null||cleanUp===void 0||cleanUp(finished);};PremiumFeatureUpsellTsx1.__closure=[cleanUp];PremiumFeatureUpsellTsx1.__workletHash=11223997992530;PremiumFeatureUpsellTsx1.__initData=_worklet_11223997992530_init_data;return PremiumFeatureUpsellTsx1;}([_worklet_11223997992530_init_data,cleanUp]))};})",
   },
-  fn(5722).withSpring,
-  fn(5728).springStandard,
+  fn(5736).withSpring,
+  fn(5742).springStandard,
   {
     code: "(function PremiumFeatureUpsellTsx1(finished){let[cleanUp]=this.__closure;var _cleanUp;(_cleanUp=cleanUp)===null||_cleanUp===void 0||_cleanUp(finished);})",
   },
@@ -310,8 +306,6 @@ export default function PremiumFeatureUpsell(shouldShow) {
         STREAM_QUALITY_UPSELL = constants.STICKERS_EVERYWHERE_INLINE_UPSELL;
       } else if (EntitlementFeatureNames.EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE === featureName) {
         STREAM_QUALITY_UPSELL = constants.LARGER_FILE_UPLOAD_INLINE_UPSELL;
-      } else if (EntitlementFeatureNames.EntitlementFeatureNames.APP_ICONS === featureName) {
-        STREAM_QUALITY_UPSELL = constants.APP_ICON_INLINE_UPSELL;
       } else if (EntitlementFeatureNames.EntitlementFeatureNames.STREAM_HIGH_QUALITY === featureName) {
         STREAM_QUALITY_UPSELL = constants.STREAM_QUALITY_UPSELL;
       }

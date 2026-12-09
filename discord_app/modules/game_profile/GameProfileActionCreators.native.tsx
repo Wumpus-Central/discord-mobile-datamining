@@ -1,7 +1,7 @@
 // discord_app/modules/game_profile/GameProfileActionCreators.native.tsx
 import _modDef38 from "../../../_runtime/metro/00038__.js";
 import DispatcherDefault from "../../Dispatcher.tsx";
-import asyncRequireImpl from "../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../_runtime/02125_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../action_sheet/native/ActionSheetActionCreators.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -32,13 +32,13 @@ export default {
       hideLinks = presentation.hideLinks;
     }
     obj2.hideLinks = hideLinks;
-    obj.openLazy(asyncRequireImpl(9341, dependencyMap.paths), combined, obj2, stackingBehavior);
+    obj.openLazy(asyncRequireImpl(9357, dependencyMap.paths), combined, obj2, stackingBehavior);
   },
   returnToGameProfile(gameId) {
     gameId = gameId.gameId;
     ({ source, initialScrollOffset, initialTab } = gameId);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(9341, dependencyMap.paths), "game-profile-" + gameId, {
+    obj.openLazy(asyncRequireImpl(9357, dependencyMap.paths), "game-profile-" + gameId, {
       gameId,
       source,
       initialScrollOffset,

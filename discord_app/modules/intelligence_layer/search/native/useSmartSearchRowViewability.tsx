@@ -10,18 +10,18 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/intelligence_layer/search/native/useSmartSearchRowViewability.tsx");
 
 export function useSmartSearchRowViewability() {
-  const currentNavigationRouteName = stateFromStores(5365).useCurrentNavigationRouteName();
-  const context = noop.useContext(stateFromStores(13344).SwipeForMemberListContext);
-  const obj = stateFromStores(5365);
-  const isFocused = stateFromStores(1506).useIsFocused();
+  const currentNavigationRouteName = stateFromStores(5379).useCurrentNavigationRouteName();
+  const context = noop.useContext(stateFromStores(13368).SwipeForMemberListContext);
+  const obj = stateFromStores(5379);
+  const isFocused = stateFromStores(1507).useIsFocused();
   let isChatLockedOpen = useChatLayoutDefault().isChatLockedOpen;
-  const obj3 = stateFromStores(1506);
-  let tmp6 = null != stateFromStores(5365).coerceChannelRoute({ name: currentNavigationRouteName });
+  const obj3 = stateFromStores(1507);
+  let tmp6 = null != stateFromStores(5379).coerceChannelRoute({ name: currentNavigationRouteName });
   if (!tmp6) {
     if (isChatLockedOpen) {
       const obj5 = { name: currentNavigationRouteName };
-      isChatLockedOpen = null != tmp(5365).coerceGuildsRoute(obj5);
-      const tmpResult = tmp(5365);
+      isChatLockedOpen = null != tmp(5379).coerceGuildsRoute(obj5);
+      const tmpResult = tmp(5379);
     }
     tmp6 = isChatLockedOpen;
   }
@@ -38,7 +38,7 @@ export function useSmartSearchRowViewability() {
       SearchSessionAnalyticsManagerDefault,
     );
   }, items);
-  const obj4 = stateFromStores(5365);
+  const obj4 = stateFromStores(5379);
   const items1 = [AppStateStore];
   stateFromStores = stateFromStores(504).useStateFromStores(items1, () => {
     state = state.getState();
@@ -50,7 +50,7 @@ export function useSmartSearchRowViewability() {
   }, items2);
   const effect2 = noop.useEffect(
     () => () => {
-      closure_1_1(13250).setIsRowViewable(false, closure_1_1(13245));
+      closure_1_1(13275).setIsRowViewable(false, closure_1_1(13270));
     },
     [],
   );

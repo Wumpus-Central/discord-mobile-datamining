@@ -13,13 +13,18 @@ function getConnectionPrereqTarget(teen_identity) {
   } else if ("invalid_link_code" in teen_identity) {
     const obj4 = { section: frozen.INVALID_CODE };
     tmp = obj4;
-  } else if ("verified_teen_blocked" in teen_identity) {
-    const obj5 = { section: frozen.MUST_BE_ADULT };
+  } else if ("already_connected" in teen_identity) {
+    const obj5 = { section: frozen.ERROR, params: null };
+    const obj6 = { failureCode: FamilyCenterFailureCode.ALREADY_CONNECTED };
+    obj5.params = obj6;
     tmp = obj5;
+  } else if ("verified_teen_blocked" in teen_identity) {
+    const obj7 = { section: frozen.MUST_BE_ADULT };
+    tmp = obj7;
   } else if ("requires_adult_verification" in teen_identity) {
     obj = { section: frozen.CONFIRM_AGE, params: null };
-    const obj6 = { teenIdentity: teen_identity.teen_identity };
-    obj.params = obj6;
+    const obj8 = { teenIdentity: teen_identity.teen_identity };
+    obj.params = obj8;
     tmp = obj;
   } else {
     tmp = obj;
@@ -27,7 +32,7 @@ function getConnectionPrereqTarget(teen_identity) {
   return tmp;
 }
 function getRequestErrorTarget(code) {
-  if (code.code === closure_4) {
+  if (code.code === React4) {
     const obj2 = { section: frozen.INVALID_CODE };
     obj = obj2;
   } else {
@@ -37,7 +42,7 @@ function getRequestErrorTarget(code) {
   }
   return obj;
 }
-let closure_9 = async function _resolveConnectionPrereqTarget(arg0) {
+let closure_10 = async function _resolveConnectionPrereqTarget(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -79,7 +84,7 @@ let closure_9 = async function _resolveConnectionPrereqTarget(arg0) {
         closure_131_0 = closure_6;
         const aPIError = new closure_132_0(closure_132_2[4]).APIError(closure_131_0);
         c8 = 3;
-        const obj6 = { value: closure_132_8(aPIError), done: true };
+        const obj6 = { value: closure_132_9(aPIError), done: true };
         return obj6;
       } else if (arg0 === 1) {
         c8 = 3;
@@ -106,8 +111,8 @@ let closure_9 = async function _resolveConnectionPrereqTarget(arg0) {
     }
   }
 };
-const FamilyCenterConstants = fn(8285);
-let closure_4 = FamilyCenterConstants.FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE;
+const FamilyCenterConstants = fn(8301);
+({ FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE: closure_4, FamilyCenterFailureCode } = FamilyCenterConstants);
 const frozen = Object.freeze({
   PREREQ_LOADING: "PREREQ_LOADING",
   CONFIRM_AGE: "CONFIRM_AGE",
@@ -118,10 +123,7 @@ const frozen = Object.freeze({
   INVALID_CODE: "INVALID_CODE",
   MUST_BE_ADULT: "MUST_BE_ADULT",
 });
-let obj = {
-  section: frozen.ERROR,
-  params: { failureCode: FamilyCenterConstants.FamilyCenterFailureCode.GENERIC_ERROR },
-};
+let obj = { section: frozen.ERROR, params: { failureCode: FamilyCenterFailureCode.GENERIC_ERROR } };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterModalRequestRouting.tsx");
 
@@ -130,7 +132,7 @@ export { getConnectionPrereqTarget };
 export { getRequestErrorTarget };
 export function resolveConnectionPrereqTarget() {
   const self = this;
-  const apply = closure_9.apply;
+  const apply = closure_10.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

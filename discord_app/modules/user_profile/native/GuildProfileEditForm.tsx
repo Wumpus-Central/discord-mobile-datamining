@@ -1,7 +1,7 @@
 // discord_app/modules/user_profile/native/GuildProfileEditForm.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
 import PremiumUtilsDefault from "../../../utils/PremiumUtils.tsx";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
@@ -15,8 +15,8 @@ import PremiumFeaturesCards from "../../user_settings/premium/native/PremiumFeat
 import openPremiumModalDefault from "../../premium/native/openPremiumModal.tsx";
 import UserProfilePremiumTryItOutMobileRefreshExperiment from "../experiments/UserProfilePremiumTryItOutMobileRefreshExperiment.tsx";
 import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton.tsx";
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell.tsx";
 import UserProfileUpsellCardDefault from "UserProfileUpsellCard.tsx";
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell.tsx";
 import _objectWithoutProperties from "../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import BadgeDirectoryStore from "../../badges/BadgeDirectoryStore.tsx";
@@ -59,7 +59,7 @@ function EditGuildProfileBanner(user) {
         onGifBannerSelect: null,
       };
       const tmpResult = ActionSheetActionCreatorsDefault;
-      const tmp13 = asyncRequireImpl(16452, dependencyMap.paths);
+      const tmp13 = asyncRequireImpl(16479, dependencyMap.paths);
       banner = undefined;
       if (banner != null) {
         banner = banner.banner;
@@ -102,7 +102,7 @@ function EditGuildProfileBanner(user) {
   obj3.editButtonAccessibilityLabel = intl.string(user(1113).t["95hPAe"]);
   obj3.editDisabled = disabled;
   obj2.children = closure_17(UserProfileEditBannerButtonDefault, obj3);
-  return closure_17(user(7613).AnalyticsLocationProvider, obj2);
+  return closure_17(user(7627).AnalyticsLocationProvider, obj2);
 }
 function GuildProfileTryItOutUpsellExperimentWrapper(onButtonPress) {
   onButtonPress = onButtonPress.onButtonPress;

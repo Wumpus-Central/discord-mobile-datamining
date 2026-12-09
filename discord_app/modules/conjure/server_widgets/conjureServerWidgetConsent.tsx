@@ -210,7 +210,7 @@ let closure_10 = async function _exchangeAndAdd(arg0) {
           closure_132_5 = undefined;
           c8 = 1;
           c9 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {

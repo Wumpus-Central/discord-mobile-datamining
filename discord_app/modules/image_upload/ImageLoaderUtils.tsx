@@ -2,8 +2,10 @@
 import URLUtilsDefault from "../../utils/URLUtils.tsx";
 import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment.tsx";
 import AttachmentImageLadder from "AttachmentImageLadder.tsx";
-import privDefault from "../../../_runtime/01458_priv.js";
-import _modDef1492 from "../../../_runtime/metro/01492__.js";
+import privDefault from "../../../_runtime/01457_priv.js";
+import networkAwareRetryDefault from "../network/networkAwareRetry.tsx";
+import NetworkUtilsDefault from "../../utils/NetworkUtils.tsx";
+import _modDef1493 from "../../../_runtime/metro/01493__.js";
 import MediaAnimationUtils from "../media/MediaAnimationUtils.tsx";
 import ImageUtils from "../../utils/ImageUtils.tsx";
 import getDevicePixelRatioDefault from "../../utils/getDevicePixelRatio.native.tsx";
@@ -11,15 +13,139 @@ import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
-function handleImageLoad(arg0, callbacks, arg2) {
-  c0 = true;
-  closure_1 = callbacks;
-  callbacks = callbacks.callbacks;
-  closure_8.del(callbacks.url);
-  if (null != callbacks) {
-    const item = callbacks.forEach((fn) => fn(c0, size));
+let closure_9 = async function _loadImageAsset(arg0) {
+  closure_129_0 = url;
+  const _AbortController = AbortController;
+  const abortController = new AbortController();
+  url.abortController = abortController;
+  const signal = abortController.signal;
+  closure_129_2 = signal;
+  await networkAwareRetryDefault(
+    () => {
+      url = url.url;
+      closure_1 = closure_1_2;
+      return new Promise((arg0, arg1) => {
+        src = arg0;
+        closure_1 = arg1;
+        function stop() {
+          image.onload = null;
+          image.onerror = null;
+          image.removeAttribute("src");
+        }
+        const image = new globalThis.Image();
+        image.onerror = () => {
+          const removed = closure_1.removeEventListener("abort", stop);
+          const error = new Error("Image failed to load");
+          closure_1(error);
+        };
+        image.onload = () => {
+          const removed = closure_1.removeEventListener("abort", stop);
+          closure_0(image);
+        };
+        const listener = closure_1.addEventListener("abort", stop, { once: true });
+        image.src = src;
+      });
+    },
+    { maxAttempts: 6, jitter: true, onUserChange: "ignore", signal },
+  );
+  if (1 === tmp6) {
+    c3 = 0;
+    if (closure_129_2.aborted) {
+      c4 = 3;
+      return { value: "JSON", done: null };
+    } else {
+      closure_129_1 = null;
+      (function handleImageLoad(arg0, arg1) {
+        let size = arg0;
+        closure_1 = arg1;
+        ({ callbacks, url } = arg0);
+        if (null == arg1) {
+          closure_1_8.del(url);
+        } else {
+          size = { url, loaded: true, width: null, height: null };
+          ({ width: obj.width, height: obj.height } = arg1);
+          const result = closure_1_8.set(url, size);
+        }
+        if (null != callbacks) {
+          const item = callbacks.forEach((fn) => fn(null == closure_1, size));
+        }
+      })(closure_129_0, closure_129_1);
+      c4 = 3;
+    }
+  } else if (arg0 === 1) {
+    c4 = 3;
+    throw value;
+  } else if (arg0 !== 2) {
+    closure_129_1 = value;
+    c3 = 0;
   }
-}
+  return value;
+};
+let closure_10 = async function _callbackWhenOnline(arg0) {
+  if (c6 === 2) {
+    c6 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp5 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj3 = { value, done: true };
+      return obj3;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c6 = 2;
+      if (0 === c4) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          closure_3 = tmp6;
+          closure_131_0 = closure_0;
+          closure_131_1 = closure_1;
+          closure_131_2 = closure_2;
+          c5 = 1;
+          c4 = 2;
+          c6 = 1;
+          const obj5 = { value: NetworkUtilsDefault.awaitOnline(closure_2), done: false };
+          return obj5;
+        }
+      } else if (1 === tmp6) {
+        c5 = 0;
+        c6 = 3;
+        return { value: "JSON", done: null };
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 0;
+        c6 = 3;
+        const obj = { value, done: true };
+        return obj;
+      } else {
+        c5 = 0;
+        if (!closure_131_2.aborted) {
+          closure_131_0(false, closure_131_1);
+        }
+        c6 = 3;
+        return { value: "JSON", done: null };
+      }
+    } catch (tmp18) {
+      if (tmp3 === c5) {
+        c6 = tmp2;
+        throw tmp18;
+      } else {
+        c4 = tmp;
+      }
+    }
+  }
+};
 function getSrcWithWidthAndHeight(quality) {
   ({ src, sourceWidth, sourceHeight, format } = quality);
   ({ targetWidth, targetHeight } = quality);
@@ -42,10 +168,10 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       [tmp8, tmp9] = src.split("?");
       const tmp7 = _slicedToArray(src.split("?"), 2);
-      const parsed = _modDef1492.parse(tmp9);
+      const parsed = _modDef1493.parse(tmp9);
       delete tmp2[tmp];
       items = [tmp8, parsed];
-      const tmp4Result = _modDef1492;
+      const tmp4Result = _modDef1493;
       [tmp12, tmp13] = items;
       if (null != format) {
         tmp13.format = format;
@@ -87,7 +213,14 @@ function getSrcWithWidthAndHeight(quality) {
         })("ImageLoaderUtils.getSrcWithWidthAndHeight");
         let size = { width, height };
         if (null != tmp20) {
-          const obj2 = { targetWidth: width, targetHeight: height, sourceWidth, sourceHeight, maxUpscale: null, ladder: null };
+          const obj2 = {
+            targetWidth: width,
+            targetHeight: height,
+            sourceWidth,
+            sourceHeight,
+            maxUpscale: null,
+            ladder: null,
+          };
           const tmp17Result3 = AttachmentImageLadder;
           obj2.maxUpscale = AttachmentImageLadder.getSnapDownMaxUpscale(tmp20, getDevicePixelRatioDefault());
           obj2.ladder = tmp20.ladder;
@@ -103,7 +236,7 @@ function getSrcWithWidthAndHeight(quality) {
       const fitResult = ImageUtils.fit(size1);
       let text = tmp12;
       if (!tmp4Result3.isEmpty(tmp13)) {
-        _modDef1492;
+        _modDef1493;
         text = `${tmp12}?${obj11.stringify(tmp13)}`;
       }
       return text;
@@ -114,232 +247,108 @@ function getSrcWithWidthAndHeight(quality) {
 }
 const Constants = fn(1071);
 ({ NOOP: hasOwnProperty, MEDIA_PROXY_MAX_TARGET_RESOLUTION: closure_6 } = Constants);
-let closure_7 = [16, 20, 22, 24, 28, 32, 40, 44, 48, 56, 60, 64, 80, 96, 100, 128, 160, 240, 256, 300, 320, 480, 512, 600, 640, 1024, 1280, 1536, 2048, 3072, 4096];
+let closure_7 = [
+  16, 20, 22, 24, 28, 32, 40, 44, 48, 56, 60, 64, 80, 96, 100, 128, 160, 240, 256, 300, 320, 480, 512, 600, 640, 1024,
+  1280, 1536, 2048, 3072, 4096,
+];
 let closure_8 = new privDefault({ max: 1000 });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/image_upload/ImageLoaderUtils.tsx");
 
 export const getDevicePixelRatio = getDevicePixelRatioDefault;
+export function invalidateLoadedImage(arg0) {
+  const peekResult = closure_8.peek(arg0);
+  let loaded;
+  if (peekResult != null) {
+    loaded = peekResult.loaded;
+  }
+  if (true === loaded) {
+    closure_8.del(arg0);
+  }
+}
 export function isImageLoaded(arg0) {
   value = closure_8.get(arg0);
   return null != value && value.loaded;
 }
 export function loadImage(url, bind) {
   value = closure_8.get(url);
-  let obj3 = value;
   if (null != value) {
     if (value.loaded) {
-      if (null != bind) {
-        const obj2 = image(obj3[6]);
-        image(obj3[6]).awaitOnline().then(() => {
-          if (tmp2) {
-            const callbacks = obj3.callbacks;
-            const item = callbacks.forEach((fn) => {
-              if (null != obj3) {
-                fn(false, tmp);
-              } else {
-                const obj = { url, loaded: true };
-                fn(true, obj);
-              }
-            });
-          }
-          tmp2 = null != obj3 && null != obj3.callbacks;
-        });
-        const awaitOnlineResult = image(obj3[6]).awaitOnline();
-      }
-      let fn = closure_5;
-    }
-    return fn;
-  }
-  if (null == value) {
-    obj3 = { url, loaded: false };
-    const result = closure_8.set(url, obj3);
-    image = new globalThis.Image();
-    closure_129_0 = obj3;
-    closure_129_1 = image;
-    let backoff;
-    if (null == obj3.backoff) {
-      const tmp6 = new image(obj3[5])();
-      obj3.backoff = tmp6;
-    }
-    backoff = obj3.backoff;
-    image.onerror = asyncGeneratorStep(async () => {
-      if (c3 === 2) {
-        c3 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp4 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          let obj3 = { value, done: true };
-          return obj3;
-        } else {
-          return { value: "JSON", done: null };
-        }
+      if (null == bind) {
+        return closure_5;
       } else {
-        try {
-          c3 = 2;
-          if (0 === backoff) {
-            if (arg0 === 1) {
-              c3 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 3;
-              let obj4 = { value, done: true };
-              return obj4;
-            } else {
-              backoff = tmp2;
-              backoff = 1;
-              c3 = 1;
-              let obj5 = { value: tmp2(backoff[6]).isOnline(), done: false };
-              return obj5;
-            }
-          } else if (arg0 === 1) {
-            c3 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 3;
-            let obj = { value, done: true };
-            return obj;
+        const _AbortController = AbortController;
+        let abortController = new AbortController();
+        (function callbackWhenOnline() {
+          const self = this;
+          const apply = closure_1_10.apply;
+          if (typeof apply === "unknown") {
+            let applyArgumentsResult = HermesBuiltin.applyArguments(self);
           } else {
-            if (closure_129_2.fails < 5) {
-              closure_129_2.fail(() => {
-                image = new globalThis.Image();
-                backoff = undefined;
-                if (null == backoff.backoff) {
-                  let tmp7 = new closure_1(c2[5])();
-                  tmp.backoff = tmp7;
-                }
-                backoff = tmp.backoff;
-                image.onerror = closure_2_4(async () => {
-                  if (c3 === 2) {
-                    c3 = 3;
-                    throw new TypeError("Generator functions may not be called on executing generators");
-                  } else if (tmp4 === 3) {
-                    if (arg0 === 1) {
-                      throw value;
-                    } else if (arg0 === 2) {
-                      let obj3 = { value, done: true };
-                      return obj3;
-                    } else {
-                      return { value: "JSON", done: null };
-                    }
-                  } else {
-                    try {
-                      c3 = 2;
-                      if (0 === backoff) {
-                        if (arg0 === 1) {
-                          c3 = 3;
-                          throw value;
-                        } else if (arg0 === 2) {
-                          c3 = 3;
-                          let obj4 = { value, done: true };
-                          return obj4;
-                        } else {
-                          backoff = tmp2;
-                          backoff = 1;
-                          c3 = 1;
-                          let obj5 = { value: tmp2(backoff[6]).isOnline(), done: false };
-                          return obj5;
-                        }
-                      } else if (arg0 === 1) {
-                        c3 = 3;
-                        throw value;
-                      } else if (arg0 === 2) {
-                        c3 = 3;
-                        let obj = { value, done: true };
-                        return obj;
-                      } else {
-                        if (closure_129_2.fails < 5) {
-                          closure_129_2.fail(() => {
-                            image = new globalThis.Image();
-                            backoff = undefined;
-                            if (null == backoff.backoff) {
-                              let tmp7 = new closure_1(c2[5])();
-                              tmp.backoff = tmp7;
-                            }
-                            backoff = tmp.backoff;
-                            image.onerror = closure_2_4(/* F124565 */ function() { ... });
-                            image.onload = function onload() { ... };
-                            image.src = backoff.url;
-                          });
-                        } else {
-                          closure_1_9(true, closure_129_0, closure_129_1);
-                        }
-                        c3 = 3;
-                      }
-                    } catch (tmp19) {
-                      c3 = tmp;
-                      throw tmp19;
-                    }
-                  }
-                });
-                image.onload = () => {
-                  backoff = backoff.backoff;
-                  if (null != backoff) {
-                    backoff.succeed();
-                  }
-                  c0 = false;
-                  ({ callbacks, url } = backoff);
-                  const size = { url, loaded: true, width: image.width, height: image.height };
-                  const result = closure_2_8.set(url, size);
-                  if (null != callbacks) {
-                    const item = callbacks.forEach((fn) => fn(c0, size));
-                  }
-                };
-                image.src = backoff.url;
-              });
-            } else {
-              closure_1_9(true, closure_129_0, closure_129_1);
-            }
-            c3 = 3;
+            applyArgumentsResult = apply(self, arguments);
           }
-        } catch (tmp19) {
-          c3 = tmp;
-          throw tmp19;
-        }
+          return applyArgumentsResult;
+        })(bind, value, abortController.signal);
+        return () => abortController.abort();
       }
-    });
-    image.onload = () => {
-      backoff = backoff.backoff;
-      if (null != backoff) {
-        backoff.succeed();
-      }
-      c0 = false;
-      ({ callbacks, url } = backoff);
-      const size = { url, loaded: true, width: image.width, height: image.height };
-      const result = closure_2_8.set(url, size);
-      if (null != callbacks) {
-        const item = callbacks.forEach((fn) => fn(c0, size));
-      }
-    };
-    image.src = obj3.url;
-    value = obj3;
+    }
   }
+  let tmp2 = value;
+  if (null == value) {
+    let obj2 = { url, loaded: false, listeners: 0 };
+    const result = closure_8.set(url, obj2);
+    (function loadImageAsset() {
+      const self = this;
+      const apply = closure_1_9.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
+      }
+      return applyArgumentsResult;
+    })(obj2);
+    tmp2 = obj2;
+  }
+  obj2 = tmp2;
+  let num = tmp2.listeners;
+  if (num == null) {
+    num = 0;
+  }
+  tmp2.listeners = num + 1;
   if (null != bind) {
     const bindResult = bind.bind(null);
-    image = bindResult;
-    if (null == value.callbacks) {
+    importDefault = bindResult;
+    if (null == tmp2.callbacks) {
       const _Set = Set;
       set = new Set();
-      value.callbacks = set;
+      tmp2.callbacks = set;
     }
-    let callbacks = value.callbacks;
+    let callbacks = tmp2.callbacks;
     callbacks.add(bindResult);
   }
-  fn = () => {
-    let tmp2 = null != image;
-    if (tmp2) {
-      tmp2 = null != obj3;
-    }
-    if (tmp2) {
-      if (null != obj3.callbacks) {
-        const callbacks = obj3.callbacks;
-        callbacks.delete(image);
+  c3 = false;
+  return () => {
+    if (!c3) {
+      c3 = true;
+      if (null != bindResult) {
+        const callbacks = obj2.callbacks;
+        if (callbacks != null) {
+          callbacks.delete(tmp);
+        }
       }
-      if (null != obj3.backoff) {
-        const backoff = obj3.backoff;
-        backoff.cancel();
+      let num = obj2.listeners;
+      if (num == null) {
+        num = 1;
+      }
+      obj2.listeners = num - 1;
+      if (obj2.listeners <= 0) {
+        abortController = obj2.abortController;
+        if (abortController != null) {
+          abortController.abort();
+        }
+        if (closure_8.peek(obj2.url) === obj2) {
+          closure_8.del(obj2.url);
+        }
       }
     }
   };
@@ -406,5 +415,15 @@ export function getImageSrc(format) {
     bound1 = Math.min(rounded1, maxHeight);
   }
   const tmp10 = getDevicePixelRatioDefault();
-  return getSrcWithWidthAndHeight({ src: format.src, sourceWidth: width, sourceHeight: height, targetWidth: bound * tmp10, targetHeight: bound1 * tmp10, format, quality, animated: flag, srcIsAnimated: flag2 });
+  return getSrcWithWidthAndHeight({
+    src: format.src,
+    sourceWidth: width,
+    sourceHeight: height,
+    targetWidth: bound * tmp10,
+    targetHeight: bound1 * tmp10,
+    format,
+    quality,
+    animated: flag,
+    srcIsAnimated: flag2,
+  });
 }

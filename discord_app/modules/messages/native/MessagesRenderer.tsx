@@ -2,6 +2,7 @@
 import SnowflakeUtilsDefault from "../../../utils/SnowflakeUtils.tsx";
 import applyDefault from "../../../../_runtime/00012_apply.js";
 import discord_common_shallowEqualDefault from "../../../../discord_common/js/packages/shallow-equal/shallowEqual.tsx";
+import DispatcherDefault from "../../../Dispatcher.tsx";
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import KeyboardTypes from "../../keyboard/native/KeyboardTypes.tsx";
@@ -52,9 +53,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(9875).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(5101).getUserCommunicationDisabledVersion;
-const Changeset = fn(8354).Changeset;
+let closure_6 = fn(9891).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5116).getUserCommunicationDisabledVersion;
+const Changeset = fn(8370).Changeset;
 const Constants = fn(1071);
 ({
   ActivityActionTypes: closure_11,
@@ -202,10 +203,10 @@ class MessagesRenderer {
                     obj5.limit = limit;
                     v1 = 1;
                     hasJumpedToOriginalPost = 1;
-                    const obj7 = { value: tmp11(tmp12[25]).fetchMessages(obj5), done: false };
+                    const obj7 = { value: tmp11(tmp12[27]).fetchMessages(obj5), done: false };
                     return obj7;
                   } else {
-                    const tmp26 = findMessageIndex(tmp11(tmp12[19]).castChannelIdAsMessageId(channel.id));
+                    const tmp26 = findMessageIndex(tmp11(tmp12[21]).castChannelIdAsMessageId(channel.id));
                     if (null == tmp26) {
                       hasJumpedToOriginalPost = 3;
                       return { value: "JSON", done: null };
@@ -216,9 +217,9 @@ class MessagesRenderer {
                       const timerId = setTimeout(() => closure_2_25(!closure_1_0), 10 * tmp26);
                       const tmp11Result4 = tmp11(tmp12[16]);
                     }
-                    const tmp11Result3 = tmp11(tmp12[19]);
+                    const tmp11Result3 = tmp11(tmp12[21]);
                   }
-                  obj2 = v1(hasJumpedToOriginalPost[19]);
+                  obj2 = v1(hasJumpedToOriginalPost[21]);
                 }
               }
               hasJumpedToOriginalPost = 3;
@@ -380,7 +381,7 @@ class MessagesRenderer {
     items = [,];
     ({ canChat: arr[0], channel: arr[1] } = merged);
     items1 = [];
-    items1[0] = merged.messages;
+    items1[0] = merged.channelId;
     callback1 = closure_5.useCallback(() => {
       let canChat = merged.canChat;
       if (canChat) {
@@ -392,15 +393,43 @@ class MessagesRenderer {
       }
       return canChat;
     }, items);
+    effect = closure_5.useEffect(() => {
+      function handleLoadMessagesFailure(jump) {
+        jump = jump.jump;
+        if (jump.channelId === handleLoadMessagesFailure.channelId) {
+          let messageId;
+          if (jump != null) {
+            messageId = jump.messageId;
+          }
+          if (null != messageId) {
+            if (jump.flash) {
+              const result = merged(5915).presentMessageJumpLoadFailed();
+              const obj2 = merged(5915);
+            }
+          }
+          const result1 = merged(5915).presentMessagesLoadFailed();
+          const obj = merged(5915);
+        }
+      }
+      const subscription = first(hasJumpedToOriginalPost[19]).subscribe(
+        "LOAD_MESSAGES_FAILURE",
+        handleLoadMessagesFailure,
+      );
+      return () => {
+        DispatcherDefault.unsubscribe("LOAD_MESSAGES_FAILURE", handleLoadMessagesFailure);
+      };
+    }, items1);
+    items2 = [];
+    items2[0] = merged.messages;
     callback2 = closure_5.useCallback((arg0) => {
       closure_0 = arg0;
       const messages = merged.messages;
       return applyDefault.find(messages.toArray(), (id) => id.id === closure_0 || id.nonce === closure_0);
-    }, items1);
+    }, items2);
     closure_13 = callback2;
-    items2 = [, ,];
-    ({ channel: arr3[0], channelId: arr3[1] } = merged);
-    items2[2] = merged.messages.jumpTargetId;
+    items3 = [, ,];
+    ({ channel: arr4[0], channelId: arr4[1] } = merged);
+    items3[2] = merged.messages.jumpTargetId;
     callback3 = closure_5.useCallback((arg0) => {
       const channel = merged.channel;
       let isForumPostResult = channel.isForumPost();
@@ -412,17 +441,17 @@ class MessagesRenderer {
         isForumPostResult = !arg0;
       }
       return isForumPostResult;
-    }, items2);
+    }, items3);
     closure_14 = callback3;
-    tmp20 = closure_1;
+    tmp21 = closure_1;
     obj1 = {
       channelId: merged.channelId,
       jumpTargetId: merged.messages.jumpTargetId,
       oldestUnreadMessageId: merged.oldestUnreadMessageId,
       shouldJumpToOriginalPost: callback3,
     };
-    tmp21 = closure_1(closure_2[20])(obj1);
-    ({ startOrCancelLatestMessagesLoad: closure_15, channelLatestMessageLoadingStatsManager } = tmp21);
+    tmp22 = closure_1(closure_2[22])(obj1);
+    ({ startOrCancelLatestMessagesLoad: closure_15, channelLatestMessageLoadingStatsManager } = tmp22);
     obj11 = {
       chatRef: ref5,
       chatManager: first,
@@ -476,7 +505,7 @@ class MessagesRenderer {
       isStaff: merged.isStaff,
       visibleMessagesWindowHandler: merged.visibleMessagesWindowHandler,
     };
-    tmp22 = closure_1(closure_2[24])(obj11);
+    tmp23 = closure_1(closure_2[26])(obj11);
     ({
       hasHandledScrollRef,
       isAtBottomRef,
@@ -487,11 +516,11 @@ class MessagesRenderer {
       firstIgnoredScrollEventTimestampRef: closure_24,
       scrollToTop,
       updateNativeRows,
-    } = tmp22);
-    ({ handleScrollCallbacks, loadMoreBefore, loadMoreAfter, scrollToTopMessage, handleScrollPosition } = tmp22);
-    obj5 = closure_0(closure_2[26]);
+    } = tmp23);
+    ({ handleScrollCallbacks, loadMoreBefore, loadMoreAfter, scrollToTopMessage, handleScrollPosition } = tmp23);
+    obj5 = closure_0(closure_2[28]);
     isMobileTimestampUpdatingEnabled = obj5.useIsMobileTimestampUpdatingEnabled("MessagesRenderer");
-    tmp24 = closure_1(closure_2[27]);
+    tmp25 = closure_1(closure_2[29]);
     if (isMobileTimestampUpdatingEnabled) {
       isMobileTimestampUpdatingEnabled = false !== merged.isActive;
     }
@@ -509,7 +538,7 @@ class MessagesRenderer {
         return flag;
       },
     };
-    closure_28 = tmp24(obj12);
+    closure_28 = tmp25(obj12);
     ref6 = obj.useRef(null);
     closure_29 = ref6;
     ref6.current = {
@@ -579,9 +608,9 @@ class MessagesRenderer {
       scrollToTopMessage,
       useReducedMotion: merged.useReducedMotion,
     };
-    tmp28 = tmp20(tmp15[29])(obj13);
-    ({ updateRows, scrollToMessageId } = tmp28);
-    effect = obj.useEffect(() => {
+    tmp29 = tmp21(tmp15[31])(obj13);
+    ({ updateRows, scrollToMessageId } = tmp29);
+    effect1 = obj.useEffect(() => {
       messages = messages.messages;
       const oldestUnreadMessageId = messages.oldestUnreadMessageId;
       if (messages.isMessagesReady) {
@@ -593,14 +622,14 @@ class MessagesRenderer {
           hasJumpedToOriginalPost: null,
         };
         ({ jumpTargetId: obj2.scrollToMessageId, jumpTargetId: obj2.jumpTargetId } = messages);
-        obj5.jumpType = merged(hasJumpedToOriginalPost[30]).JumpType.INSTANT;
+        obj5.jumpType = merged(hasJumpedToOriginalPost[32]).JumpType.INSTANT;
         obj5.focusTargetId = messages.focusTargetId;
         obj5.hasJumpedToOriginalPost = hasJumpedToOriginalPost;
         _undefined4(obj5);
         if (null != messages.jumpTargetId) {
           const obj7 = { scrollToMessageId: null, jumpTargetId: null, jumpType: null, hasJumpedToOriginalPost: null };
           ({ jumpTargetId: obj3.scrollToMessageId, jumpTargetId: obj3.jumpTargetId } = messages);
-          obj7.jumpType = merged(hasJumpedToOriginalPost[30]).JumpType.INSTANT;
+          obj7.jumpType = merged(hasJumpedToOriginalPost[32]).JumpType.INSTANT;
           obj7.hasJumpedToOriginalPost = hasJumpedToOriginalPost;
           _undefined5(obj7);
         } else if (null != oldestUnreadMessageId) {
@@ -641,13 +670,13 @@ class MessagesRenderer {
         clearRowsState("unmount");
       };
     }, []);
-    items3 = [,];
-    ({ channelId: arr4[0], screenIndex: arr4[1] } = merged);
-    effect1 = obj.useEffect(
+    items4 = [,];
+    ({ channelId: arr5[0], screenIndex: arr5[1] } = merged);
+    effect2 = obj.useEffect(
       () => () => {
         ref(merged.channelId, merged.screenIndex, false);
       },
-      items3,
+      items4,
     );
     closure_39 = obj.useRef({ props: merged, shouldForceRender: first1 });
     layoutEffect = obj.useLayoutEffect(() => {
@@ -696,7 +725,7 @@ class MessagesRenderer {
           isAtBottom: _undefined2.current,
           hasPreviousMessages: null != previousMessages.getPreviousMessages(),
         };
-        const tmp24Result = first(hasJumpedToOriginalPost[35])(tmp2, obj4, props);
+        const tmp24Result = first(hasJumpedToOriginalPost[37])(tmp2, obj4, props);
         ({ jumpTargetId, focusTargetId } = tmp24Result);
         let tmp28 = props.theme !== tmp2.theme;
         ({ scrollToMessageId, jumpType, minimizeScrolling, shouldInitialScroll } = tmp24Result);
@@ -736,7 +765,7 @@ class MessagesRenderer {
           tmp29 = props.displayNameStylesEnabled !== tmp2.displayNameStylesEnabled;
         }
         previousMessages = tmp31;
-        const tmp34 = first(hasJumpedToOriginalPost[36])(props.interactionStates, tmp2.interactionStates);
+        const tmp34 = first(hasJumpedToOriginalPost[38])(props.interactionStates, tmp2.interactionStates);
         closure_2 = !tmp34;
         _undefined = tmp35;
         shouldForceRender = tmp36;
@@ -764,14 +793,14 @@ class MessagesRenderer {
         tmp17 = closure_25;
         tmp18 = _undefined;
         const tmp21 = tmp2.isMessagesReady && !tmp2.isMessagesCached && props.isMessagesCached;
-        const tmp24 = first(hasJumpedToOriginalPost[35]);
-        const result2 = merged(hasJumpedToOriginalPost[36]).areArraysShallowEqual(
+        const tmp24 = first(hasJumpedToOriginalPost[37]);
+        const result2 = merged(hasJumpedToOriginalPost[38]).areArraysShallowEqual(
           props.activityInviteMessageIds,
           tmp2.activityInviteMessageIds,
         );
         closure_16 = !result2;
-        let obj5 = merged(hasJumpedToOriginalPost[36]);
-        const result3 = merged(hasJumpedToOriginalPost[36]).areArraysShallowEqual(
+        let obj5 = merged(hasJumpedToOriginalPost[38]);
+        const result3 = merged(hasJumpedToOriginalPost[38]).areArraysShallowEqual(
           props.resolvedReferralTrialOfferIds,
           tmp2.resolvedReferralTrialOfferIds,
         );
@@ -801,9 +830,9 @@ class MessagesRenderer {
         }
         firstIgnoredScrollEventTimestampRef = tmp62;
         closure_25 = tmp63;
-        let obj6 = merged(hasJumpedToOriginalPost[36]);
+        let obj6 = merged(hasJumpedToOriginalPost[38]);
         const tmp61 = props.voiceStatePrivateChannelId !== tmp2.voiceStatePrivateChannelId;
-        const result4 = merged(hasJumpedToOriginalPost[36]).areArraysShallowEqual(
+        const result4 = merged(hasJumpedToOriginalPost[38]).areArraysShallowEqual(
           props.fetchingSkuIds,
           tmp2.fetchingSkuIds,
         );
@@ -832,192 +861,198 @@ class MessagesRenderer {
                                     if (props.guildTemplates === tmp2.guildTemplates) {
                                       if (props.gameOrganizationInvites === tmp2.gameOrganizationInvites) {
                                         if (
-                                          props.joinedGameOrganizationGuildIds === tmp2.joinedGameOrganizationGuildIds
+                                          props.gameOrganizationApplicationConfigs ===
+                                          tmp2.gameOrganizationApplicationConfigs
                                         ) {
                                           if (
-                                            props.pendingGameOrganizationJoinFlowCodes ===
-                                            tmp2.pendingGameOrganizationJoinFlowCodes
+                                            props.joinedGameOrganizationGuildIds === tmp2.joinedGameOrganizationGuildIds
                                           ) {
-                                            if (props.userProfileEmbedUsers === tmp2.userProfileEmbedUsers) {
-                                              if (props.buildOverrides === tmp2.buildOverrides) {
-                                                if (props.experimentEmbeds === tmp2.experimentEmbeds) {
-                                                  if (
-                                                    props.conjureProjectLinkEmbeds === tmp2.conjureProjectLinkEmbeds
-                                                  ) {
-                                                    if (props.quests === tmp2.quests) {
-                                                      if (
-                                                        props.isFetchingCurrentQuests === tmp2.isFetchingCurrentQuests
-                                                      ) {
-                                                        if (props.participantsLength === tmp2.participantsLength) {
-                                                          if (props.isMessagesReady === tmp2.isMessagesReady) {
-                                                            if (
-                                                              props.channelThreadsVersion === tmp2.channelThreadsVersion
-                                                            ) {
-                                                              if (props.rsvpVersion === tmp2.rsvpVersion) {
-                                                                if (props.repliedIds === tmp2.repliedIds) {
-                                                                  if (
-                                                                    props.hasLoadedExperiments ===
-                                                                    tmp2.hasLoadedExperiments
-                                                                  ) {
+                                            if (
+                                              props.pendingGameOrganizationJoinFlowCodes ===
+                                              tmp2.pendingGameOrganizationJoinFlowCodes
+                                            ) {
+                                              if (props.userProfileEmbedUsers === tmp2.userProfileEmbedUsers) {
+                                                if (props.buildOverrides === tmp2.buildOverrides) {
+                                                  if (props.experimentEmbeds === tmp2.experimentEmbeds) {
+                                                    if (
+                                                      props.conjureProjectLinkEmbeds === tmp2.conjureProjectLinkEmbeds
+                                                    ) {
+                                                      if (props.quests === tmp2.quests) {
+                                                        if (
+                                                          props.isFetchingCurrentQuests === tmp2.isFetchingCurrentQuests
+                                                        ) {
+                                                          if (props.participantsLength === tmp2.participantsLength) {
+                                                            if (props.isMessagesReady === tmp2.isMessagesReady) {
+                                                              if (
+                                                                props.channelThreadsVersion ===
+                                                                tmp2.channelThreadsVersion
+                                                              ) {
+                                                                if (props.rsvpVersion === tmp2.rsvpVersion) {
+                                                                  if (props.repliedIds === tmp2.repliedIds) {
                                                                     if (
-                                                                      props.isMessageRequest === tmp2.isMessageRequest
+                                                                      props.hasLoadedExperiments ===
+                                                                      tmp2.hasLoadedExperiments
                                                                     ) {
                                                                       if (
-                                                                        props.isSpamMessageRequest ===
-                                                                        tmp2.isSpamMessageRequest
+                                                                        props.isMessageRequest === tmp2.isMessageRequest
                                                                       ) {
                                                                         if (
-                                                                          props.currentUserCommunicationDisabled ===
-                                                                          tmp2.currentUserCommunicationDisabled
+                                                                          props.isSpamMessageRequest ===
+                                                                          tmp2.isSpamMessageRequest
                                                                         ) {
                                                                           if (
-                                                                            props.userSettingsLocale ===
-                                                                            tmp2.userSettingsLocale
+                                                                            props.currentUserCommunicationDisabled ===
+                                                                            tmp2.currentUserCommunicationDisabled
                                                                           ) {
                                                                             if (
-                                                                              props.selectedSummary ===
-                                                                              tmp2.selectedSummary
+                                                                              props.userSettingsLocale ===
+                                                                              tmp2.userSettingsLocale
                                                                             ) {
                                                                               if (
-                                                                                props.selectedConversation ===
-                                                                                tmp2.selectedConversation
+                                                                                props.selectedSummary ===
+                                                                                tmp2.selectedSummary
                                                                               ) {
                                                                                 if (
-                                                                                  props.showPushFeedback ===
-                                                                                  tmp2.showPushFeedback
+                                                                                  props.selectedConversation ===
+                                                                                  tmp2.selectedConversation
                                                                                 ) {
                                                                                   if (
-                                                                                    props.cacheStoreLoaded ===
-                                                                                    tmp2.cacheStoreLoaded
+                                                                                    props.showPushFeedback ===
+                                                                                    tmp2.showPushFeedback
                                                                                   ) {
-                                                                                    if (!tmp55) {
-                                                                                      if (!tmp38) {
-                                                                                        if (!tmp39) {
-                                                                                          if (!tmp40) {
-                                                                                            if (
-                                                                                              props.forwardGuildsVersion ===
-                                                                                              tmp2.forwardGuildsVersion
-                                                                                            ) {
-                                                                                              if (!tmp41) {
-                                                                                                if (tmp34) {
-                                                                                                  if (!tmp37) {
-                                                                                                    if (!tmp42) {
-                                                                                                      if (
-                                                                                                        null ==
-                                                                                                        jumpTargetId
-                                                                                                      ) {
+                                                                                    if (
+                                                                                      props.cacheStoreLoaded ===
+                                                                                      tmp2.cacheStoreLoaded
+                                                                                    ) {
+                                                                                      if (!tmp55) {
+                                                                                        if (!tmp38) {
+                                                                                          if (!tmp39) {
+                                                                                            if (!tmp40) {
+                                                                                              if (
+                                                                                                props.forwardGuildsVersion ===
+                                                                                                tmp2.forwardGuildsVersion
+                                                                                              ) {
+                                                                                                if (!tmp41) {
+                                                                                                  if (tmp34) {
+                                                                                                    if (!tmp37) {
+                                                                                                      if (!tmp42) {
                                                                                                         if (
                                                                                                           null ==
-                                                                                                          focusTargetId
+                                                                                                          jumpTargetId
                                                                                                         ) {
                                                                                                           if (
-                                                                                                            props.androidKeyboardHeight ===
-                                                                                                            tmp2.androidKeyboardHeight
+                                                                                                            null ==
+                                                                                                            focusTargetId
                                                                                                           ) {
                                                                                                             if (
-                                                                                                              props.mediaPostPreviewEmbeds ===
-                                                                                                              tmp2.mediaPostPreviewEmbeds
+                                                                                                              props.androidKeyboardHeight ===
+                                                                                                              tmp2.androidKeyboardHeight
                                                                                                             ) {
                                                                                                               if (
-                                                                                                                props.shouldObscureSpoiler ===
-                                                                                                                tmp2.shouldObscureSpoiler
+                                                                                                                props.mediaPostPreviewEmbeds ===
+                                                                                                                tmp2.mediaPostPreviewEmbeds
                                                                                                               ) {
                                                                                                                 if (
-                                                                                                                  props.shouldDisableInteractiveComponents ===
-                                                                                                                  tmp2.shouldDisableInteractiveComponents
+                                                                                                                  props.shouldObscureSpoiler ===
+                                                                                                                  tmp2.shouldObscureSpoiler
                                                                                                                 ) {
                                                                                                                   if (
-                                                                                                                    !tmp35
+                                                                                                                    props.shouldDisableInteractiveComponents ===
+                                                                                                                    tmp2.shouldDisableInteractiveComponents
                                                                                                                   ) {
                                                                                                                     if (
-                                                                                                                      !tmp36
+                                                                                                                      !tmp35
                                                                                                                     ) {
                                                                                                                       if (
-                                                                                                                        !tmp43
+                                                                                                                        !tmp36
                                                                                                                       ) {
                                                                                                                         if (
-                                                                                                                          props.threadStartingReferenceMessage ===
-                                                                                                                          tmp2.threadStartingReferenceMessage
+                                                                                                                          !tmp43
                                                                                                                         ) {
                                                                                                                           if (
-                                                                                                                            !tmp44
+                                                                                                                            props.threadStartingReferenceMessage ===
+                                                                                                                            tmp2.threadStartingReferenceMessage
                                                                                                                           ) {
                                                                                                                             if (
-                                                                                                                              result2
+                                                                                                                              !tmp44
                                                                                                                             ) {
                                                                                                                               if (
-                                                                                                                                !tmp52
+                                                                                                                                result2
                                                                                                                               ) {
                                                                                                                                 if (
-                                                                                                                                  !tmp53
+                                                                                                                                  !tmp52
                                                                                                                                 ) {
                                                                                                                                   if (
-                                                                                                                                    props.guildEmojis ===
-                                                                                                                                    tmp2.guildEmojis
+                                                                                                                                    !tmp53
                                                                                                                                   ) {
                                                                                                                                     if (
-                                                                                                                                      !tmp54
+                                                                                                                                      props.guildEmojis ===
+                                                                                                                                      tmp2.guildEmojis
                                                                                                                                     ) {
                                                                                                                                       if (
-                                                                                                                                        !tmp57
+                                                                                                                                        !tmp54
                                                                                                                                       ) {
                                                                                                                                         if (
-                                                                                                                                          !tmp58
+                                                                                                                                          !tmp57
                                                                                                                                         ) {
                                                                                                                                           if (
-                                                                                                                                            props.displayNameStylesEnabled ===
-                                                                                                                                            tmp2.displayNameStylesEnabled
+                                                                                                                                            !tmp58
                                                                                                                                           ) {
                                                                                                                                             if (
-                                                                                                                                              !tmp62
+                                                                                                                                              props.displayNameStylesEnabled ===
+                                                                                                                                              tmp2.displayNameStylesEnabled
                                                                                                                                             ) {
                                                                                                                                               if (
-                                                                                                                                                !tmp56
+                                                                                                                                                !tmp62
                                                                                                                                               ) {
                                                                                                                                                 if (
-                                                                                                                                                  !tmp66
+                                                                                                                                                  !tmp56
                                                                                                                                                 ) {
                                                                                                                                                   if (
-                                                                                                                                                    !tmp63
+                                                                                                                                                    !tmp66
                                                                                                                                                   ) {
                                                                                                                                                     if (
-                                                                                                                                                      result4
+                                                                                                                                                      !tmp63
                                                                                                                                                     ) {
-                                                                                                                                                      ({
-                                                                                                                                                        channelId:
-                                                                                                                                                          channelId2,
-                                                                                                                                                        messages,
-                                                                                                                                                      } =
-                                                                                                                                                        tmp2);
-                                                                                                                                                      const obj8 =
-                                                                                                                                                        first(
-                                                                                                                                                          hasJumpedToOriginalPost[10],
-                                                                                                                                                        );
-                                                                                                                                                      const mapped =
-                                                                                                                                                        messages.map(
-                                                                                                                                                          (
-                                                                                                                                                            id,
-                                                                                                                                                          ) =>
-                                                                                                                                                            id.id,
-                                                                                                                                                        );
-                                                                                                                                                      let hasFetched =
-                                                                                                                                                        messages.hasFetched;
                                                                                                                                                       if (
-                                                                                                                                                        !hasFetched
+                                                                                                                                                        result4
                                                                                                                                                       ) {
-                                                                                                                                                        hasFetched =
-                                                                                                                                                          messages.ready &&
-                                                                                                                                                          !messages.cached;
-                                                                                                                                                        const tmp70 =
-                                                                                                                                                          messages.ready &&
-                                                                                                                                                          !messages.cached;
+                                                                                                                                                        ({
+                                                                                                                                                          channelId:
+                                                                                                                                                            channelId2,
+                                                                                                                                                          messages,
+                                                                                                                                                        } =
+                                                                                                                                                          tmp2);
+                                                                                                                                                        const obj8 =
+                                                                                                                                                          first(
+                                                                                                                                                            hasJumpedToOriginalPost[10],
+                                                                                                                                                          );
+                                                                                                                                                        const mapped =
+                                                                                                                                                          messages.map(
+                                                                                                                                                            (
+                                                                                                                                                              id,
+                                                                                                                                                            ) =>
+                                                                                                                                                              id.id,
+                                                                                                                                                          );
+                                                                                                                                                        let hasFetched =
+                                                                                                                                                          messages.hasFetched;
+                                                                                                                                                        if (
+                                                                                                                                                          !hasFetched
+                                                                                                                                                        ) {
+                                                                                                                                                          hasFetched =
+                                                                                                                                                            messages.ready &&
+                                                                                                                                                            !messages.cached;
+                                                                                                                                                          const tmp70 =
+                                                                                                                                                            messages.ready &&
+                                                                                                                                                            !messages.cached;
+                                                                                                                                                        }
+                                                                                                                                                        obj8.recordMessageRender(
+                                                                                                                                                          channelId2,
+                                                                                                                                                          mapped,
+                                                                                                                                                          hasFetched,
+                                                                                                                                                          messages.hasMoreAfter,
+                                                                                                                                                        );
                                                                                                                                                       }
-                                                                                                                                                      obj8.recordMessageRender(
-                                                                                                                                                        channelId2,
-                                                                                                                                                        mapped,
-                                                                                                                                                        hasFetched,
-                                                                                                                                                        messages.hasMoreAfter,
-                                                                                                                                                      );
                                                                                                                                                     }
                                                                                                                                                   }
                                                                                                                                                 }
@@ -1454,9 +1489,9 @@ class MessagesRenderer {
               messages5.suppressRowAnimationSequenceId === messages4.suppressRowAnimationSequenceId;
           }
         }
-        const tmp47Result = merged(hasJumpedToOriginalPost[36]);
+        const tmp47Result = merged(hasJumpedToOriginalPost[38]);
         const messages2 = tmp2.messages;
-        const arr = first(hasJumpedToOriginalPost[18]);
+        const arr = first(hasJumpedToOriginalPost[20]);
         const found = arr.find(messages2.toArray().reverse(), (type) => type.type === constants.CALL);
         if (null != found) {
           set.add(found.id);
@@ -1626,11 +1661,11 @@ class MessagesRenderer {
         });
       },
     };
-    items4 = [,];
-    items4[0] = handleVisibleMessagesChange(tmp20(tmp15[41]), obj15);
+    items5 = [,];
+    items5[0] = handleVisibleMessagesChange(tmp21(tmp15[43]), obj15);
     obj16 = { messages: merged.messages };
-    items4[1] = handleVisibleMessagesChange(tmp14(tmp15[46]).ChatTTITracker, obj16);
-    obj14.children = items4;
+    items5[1] = handleVisibleMessagesChange(tmp14(tmp15[48]).ChatTTITracker, obj16);
+    obj14.children = items5;
     return hasHandledScrollRef(findMessageIndex, obj14);
   }
 }

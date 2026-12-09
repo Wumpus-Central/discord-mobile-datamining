@@ -1,12 +1,13 @@
 // discord_app/modules/game_organization_invites/getInvitableGameOrganizationsFullState.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef2680 from "GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2681 from "GameOrganizationInvitesUntranslated.messages.js";
 import isGameOrganizationFullDefault from "../game_organizations/isGameOrganizationFull.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
 require = fn;
-let closure_4 = { kind: "available" };
-let closure_5 = { kind: "all_full" };
+const constants = fn(11517).GameOrganizationDisplayNouns;
+let closure_5 = { kind: "available" };
+let closure_6 = { kind: "all_full" };
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/game_organization_invites/getInvitableGameOrganizationsFullState.tsx",
@@ -17,50 +18,42 @@ export default function getInvitableGameOrganizationsFullState(arr) {
     if (0 !== arr.length) {
       if (arr.every((organization) => isGameOrganizationFullDefault(organization.organization))) {
         if (1 === arr.length) {
-          const obj = { kind: "single_full", organization: null, displayNoun: null };
-          ({ organization: obj.organization, displayNoun: obj.displayNoun } = _slicedToArray(arr, 1)[0]);
-          return obj;
-        } else {
-          return closure_5;
+          const obj = { kind: "single_full", organization: _slicedToArray(arr, 1)[0].organization };
         }
       } else {
-        return closure_4;
+        let tmp = closure_5;
       }
     }
+    return tmp;
   }
-  return closure_4;
+  tmp = closure_5;
 }
-export function getGameOrganizationFullSubLabel(data) {
-  let str = stateFromStores;
-  if (stateFromStores === undefined) {
-    str = null;
+export function getGameOrganizationFullSubLabel(data, arg1) {
+  let displayNoun = arg1;
+  if (arg1 === undefined) {
+    displayNoun = constants.GUILD;
   }
   const intl = util.intl;
-  const obj = { orgName: data.name, displayNoun: null };
-  if (str == null) {
-    str = "other";
-  }
-  obj.displayNoun = str;
-  return intl.formatToPlainString(_modDef2680.xuM052, obj);
+  return intl.formatToPlainString(_modDef2681.xuM052, { orgName: data.name, displayNoun });
 }
-export function getInvitableGameOrganizationsFullSubLabel(kind) {
+export function getInvitableGameOrganizationsFullSubLabel(kind, stateFromStores) {
   kind = kind.kind;
   if ("available" !== kind) {
     if ("single_full" === kind) {
-      let str2 = kind.displayNoun;
-      if (str2 === undefined) {
-        str2 = null;
+      value = stateFromStores.get(kind.organization.applicationId);
+      let displayNoun;
+      if (value != null) {
+        displayNoun = value.displayNoun;
+      }
+      if (displayNoun === undefined) {
+        displayNoun = constants.GUILD;
       }
       const intl2 = util.intl;
-      const obj = { orgName: kind.organization.name, displayNoun: null };
-      if (str2 == null) {
-        str2 = "other";
-      }
-      obj.displayNoun = str2;
-      return intl2.formatToPlainString(_modDef2680.xuM052, obj);
+      const obj = { orgName: kind.organization.name, displayNoun };
+      return intl2.formatToPlainString(_modDef2681.xuM052, obj);
     } else if ("all_full" === kind) {
       const intl = util.intl;
-      return intl.string(_modDef2680.bY80Jh);
+      return intl.string(_modDef2681.bY80Jh);
     }
   }
 }

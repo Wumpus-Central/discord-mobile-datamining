@@ -10,14 +10,8 @@ function fromServerInvitableGameOrganization(game_organization) {
   const obj = {
     organization: GameOrganizationModels.gameOrganizationFromServer(game_organization.game_organization),
     application: null,
-    displayNoun: null,
   };
   obj.application = fromServerGameOrganization.fromServerGameOrganizationApplication(game_organization.application);
-  let display_noun = game_organization.application_config.display_noun;
-  if (display_noun == null) {
-    display_noun = null;
-  }
-  obj.displayNoun = display_noun;
   return obj;
 }
 const QueryIds = Constants.QueryIds;

@@ -1,21 +1,21 @@
 // discord_app/modules/user_profile/native/UserProfileWidgetGameReorderGrid.tsx
 import util from "../../../intl/index.native.tsx";
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../_runtime/metro/01711__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../_runtime/metro/01712__.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../_runtime/06970_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06984_LegacyBaseButton.js";
 import useGameNameAndCoverImageDefault from "../../games/hooks/useGameNameAndCoverImage.tsx";
 import useReorderAutoScroll from "useReorderAutoScroll.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const _modDef1658 = tmp2(1658);
+const _modDef1659 = tmp2(1659);
 require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_6 = createStyles.createStyles({
   grid: { position: "relative", width: "100%" },
   tile: { position: "absolute" },
@@ -109,28 +109,28 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
   let tmp = c6();
   const tmp4 = useGameNameAndCoverImageDefault(gameId);
   let gameName = tmp4.gameName;
-  const sharedValue = require("../../../../_runtime/metro/01658__.js").useSharedValue(false);
+  const sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(false);
   c10 = sharedValue;
-  let obj = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01658__.js").useSharedValue(null);
+  let obj = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01659__.js").useSharedValue(null);
   c11 = sharedValue1;
   c12 = noop.useRef(undefined);
-  let obj2 = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01658__.js").useSharedValue(null);
-  let obj4 = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue3 = require("../../../../_runtime/metro/01658__.js").useSharedValue(index);
+  let obj2 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01659__.js").useSharedValue(null);
+  let obj4 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue3 = require("../../../../_runtime/metro/01659__.js").useSharedValue(index);
   if (typeof c7 === "function") {
     let point = { x: (index % columns) * (itemWidth + gap), y: null };
     const _Math = Math;
     point.y = Math.floor(index / columns) * (itemHeight + gap);
-    sharedValue4 = tmp5(1658).useSharedValue(point.x);
-    const tmp5Result = tmp5(1658);
-    sharedValue5 = tmp5(1658).useSharedValue(point.y);
-    const tmp5Result7 = tmp5(1658);
-    sharedValue6 = tmp5(1658).useSharedValue(point);
-    const tmp5Result8 = tmp5(1658);
-    sharedValue7 = tmp5(1658).useSharedValue(1);
-    const tmp5Result9 = tmp5(1658);
+    sharedValue4 = tmp5(1659).useSharedValue(point.x);
+    const tmp5Result = tmp5(1659);
+    sharedValue5 = tmp5(1659).useSharedValue(point.y);
+    const tmp5Result7 = tmp5(1659);
+    sharedValue6 = tmp5(1659).useSharedValue(point);
+    const tmp5Result8 = tmp5(1659);
+    sharedValue7 = tmp5(1659).useSharedValue(1);
+    const tmp5Result9 = tmp5(1659);
     items = [c8, orderShared, gameId, tmp10, columns, itemWidth, itemHeight, gap];
     _require = undefined;
     importDefault = undefined;
@@ -178,7 +178,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     UserProfileWidgetGameReorderGridTsx2.__closure = items1;
     UserProfileWidgetGameReorderGridTsx2.__workletHash = 9447519573608;
     UserProfileWidgetGameReorderGridTsx2.__initData = tmp18;
-    let items2 = [c9, sharedValue, sharedValue4, sharedValue5, tmp5(5737).withTiming, tmp5(6642).timingStandard];
+    let items2 = [c9, sharedValue, sharedValue4, sharedValue5, tmp5(5751).withTiming, tmp5(6656).timingStandard];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -221,25 +221,25 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     UserProfileWidgetGameReorderGridTsx3.__closure = items3;
     UserProfileWidgetGameReorderGridTsx3.__workletHash = 9299530621583;
     UserProfileWidgetGameReorderGridTsx3.__initData = tmp28;
-    const animatedReaction = tmp5(1658).useAnimatedReaction(
+    const animatedReaction = tmp5(1659).useAnimatedReaction(
       UserProfileWidgetGameReorderGridTsx2,
       UserProfileWidgetGameReorderGridTsx3,
     );
     let items4 = [
       c10,
       orderShared,
-      tmp5(1658).clamp,
+      tmp5(1659).clamp,
       sharedValue4,
       itemWidth,
       gap,
       columns,
       sharedValue5,
       itemHeight,
-      tmp5(14923).moveItem,
+      tmp5(14948).moveItem,
       gameId,
-      tmp5(1711).scheduleOnRN,
-      tmp5(5622).triggerHapticFeedback,
-      tmp5(5622).HapticFeedbackTypes,
+      tmp5(1712).scheduleOnRN,
+      tmp5(5636).triggerHapticFeedback,
+      tmp5(5636).HapticFeedbackTypes,
     ];
     _require = undefined;
     importDefault = undefined;
@@ -282,7 +282,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     UserProfileWidgetGameReorderGridTsx4.__initData = tmp37;
     let items6 = [gameId, orderShared, columns, itemWidth, itemHeight, gap, sharedValue4, sharedValue5];
     callback = obj3.useCallback(UserProfileWidgetGameReorderGridTsx4, items6);
-    const tmp5Result10 = tmp5(1658);
+    const tmp5Result10 = tmp5(1659);
     let items7 = [c11, scrollOffset];
     _require = undefined;
     [tmp54, tmp55] = items7;
@@ -321,7 +321,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     UserProfileWidgetGameReorderGridTsx6.__closure = items10;
     UserProfileWidgetGameReorderGridTsx6.__workletHash = 15095168592687;
     UserProfileWidgetGameReorderGridTsx6.__initData = tmp58;
-    const animatedReaction1 = tmp5(1658).useAnimatedReaction(
+    const animatedReaction1 = tmp5(1659).useAnimatedReaction(
       UserProfileWidgetGameReorderGridTsx5,
       UserProfileWidgetGameReorderGridTsx6,
     );
@@ -358,14 +358,14 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
         sharedValue6,
         sharedValue4,
         sharedValue5,
-        _mod1658.measure,
+        _mod1659.measure,
         c7,
         sharedValue2,
         sharedValue7,
         timing_timing.withTiming,
         1.03,
         timingPresets.timingStandard,
-        _mod1711.scheduleOnRN,
+        _mod1712.scheduleOnRN,
         HapticUtils.triggerHapticFeedback,
         HapticUtils.HapticFeedbackTypes,
       ];
@@ -489,7 +489,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
         sharedValue7,
         c10,
         c6,
-        _mod1711.scheduleOnRN,
+        _mod1712.scheduleOnRN,
         HapticUtils.triggerHapticFeedback,
         HapticUtils.HapticFeedbackTypes,
         sharedValue3,
@@ -726,7 +726,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
       };
     }, items11);
     ({ coverGesture, handleGesture } = memo);
-    const tmp5Result11 = tmp5(1658);
+    const tmp5Result11 = tmp5(1659);
     let items12 = [closure_23, sharedValue, sharedValue6, sharedValue4, sharedValue5, sharedValue7];
     _require = undefined;
     importDefault = undefined;
@@ -788,7 +788,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     UserProfileWidgetGameReorderGridTsx17.__workletHash = 4868178849326;
     UserProfileWidgetGameReorderGridTsx17.__initData = tmp66;
     let items14 = [];
-    const animatedStyle = tmp5(1658).useAnimatedStyle(UserProfileWidgetGameReorderGridTsx17);
+    const animatedStyle = tmp5(1659).useAnimatedStyle(UserProfileWidgetGameReorderGridTsx17);
     if (index > 0) {
       const obj6 = { name: "moveup", label: null };
       let intl = tmp5(1113).intl;
@@ -819,7 +819,7 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
           if (tmp) {
             num2 = -1;
           }
-          const clampResult = _mod1658.clamp(index + num2, 0, value.length - 1);
+          const clampResult = _mod1659.clamp(index + num2, 0, value.length - 1);
           if (index >= 0) {
             if (index !== clampResult) {
               const moveItemResult = useReorderAutoScroll.moveItem(value, index, clampResult);
@@ -851,12 +851,12 @@ let closure_24 = noop.memo(function ReorderableGameTile(gameId) {
     obj9.style = items15;
     const obj12 = { "aria-hidden": true, children: renderGame(gameId, handleGesture) };
     obj9.children = jsx(c4, obj12);
-    obj8.children = jsx(_modDef1658.View, obj9);
-    return jsx(tmp5(6970).GestureDetector, obj8);
+    obj8.children = jsx(_modDef1659.View, obj9);
+    return jsx(tmp5(6984).GestureDetector, obj8);
   } else {
     throw new TypeError("Trying to call a non-function");
   }
-  const obj5 = require("../../../../_runtime/metro/01658__.js");
+  const obj5 = require("../../../../_runtime/metro/01659__.js");
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetGameReorderGrid.tsx");
@@ -871,18 +871,18 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
   c10 = undefined;
   c11 = undefined;
   const tmp = renderGame();
-  const sharedValue = gameIds(1658).useSharedValue(gameIds);
-  const obj = gameIds(1658);
-  const sharedValue1 = gameIds(1658).useSharedValue(false);
-  const onCommitOrder = columns(7291)(gameIds.onCommitOrder);
+  const sharedValue = gameIds(1659).useSharedValue(gameIds);
+  const obj = gameIds(1659);
+  const sharedValue1 = gameIds(1659).useSharedValue(false);
+  const onCommitOrder = columns(7305)(gameIds.onCommitOrder);
   items = [gameIds, sharedValue1, sharedValue];
   const effect = itemHeight.useEffect(() => {
     if (!sharedValue1.get()) {
       const result = sharedValue.set(gameIds);
     }
   }, items);
-  const obj2 = gameIds(1658);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(14923)(scrollRef));
+  const obj2 = gameIds(1659);
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(14948)(scrollRef));
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

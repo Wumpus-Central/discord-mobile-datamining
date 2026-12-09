@@ -1,11 +1,11 @@
 // discord_app/modules/waterwheels/interest/native/InterestTileEdge.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
+import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
-const GRID_COVER_HAIRLINE_WIDTH = fn(18476).GRID_COVER_HAIRLINE_WIDTH;
+const GRID_COVER_HAIRLINE_WIDTH = fn(18501).GRID_COVER_HAIRLINE_WIDTH;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_4 = createStyles.createStyles((borderRadius) => {
   const obj = {
     edge: {
@@ -25,5 +25,5 @@ export default function InterestTileEdge(radius) {
   const obj = { accessible: false, pointerEvents: "none", style: null };
   items = [closure_4(radius.radius).edge, radius.style];
   obj.style = items;
-  return jsx(_modDef1658.View, { accessible: false, pointerEvents: "none", style: null });
+  return jsx(_modDef1659.View, { accessible: false, pointerEvents: "none", style: null });
 }

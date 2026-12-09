@@ -1,49 +1,51 @@
 // discord_app/modules/reactions/native/MessagePreviewReactions.tsx
+import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
+import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
-import ChannelConversationsStore from "../../conversations/ChannelConversationsStore.tsx";
-import ConversationPreviewStore from "../../conversations/ConversationPreviewStore.tsx";
+import ConversationStore from "../../conversations/ConversationStore.tsx";
 import MessagePreviewStore from "../../../stores/native/MessagePreviewStore.tsx";
 
 const require = fn;
 const jsx = fn(21).jsx;
-let closure_7 = [];
+let closure_6 = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/reactions/native/MessagePreviewReactions.tsx");
 
-export default function MessagePreviewReactions(emoji) {
-  ({ channelId, messageId } = emoji);
-  items = [MessagePreviewStore, ChannelConversationsStore, ConversationPreviewStore];
-  const items1 = [channelId, messageId];
-  const stateFromStores = channelId(504).useStateFromStores(
+export default function MessagePreviewReactions(messageId) {
+  messageId = messageId.messageId;
+  ({ channelId, emoji } = messageId);
+  items = [MessagePreviewStore, ConversationStore];
+  const items1 = [messageId];
+  const stateFromStores = messageId(504).useStateFromStores(
     items,
     () => {
       let message = MessagePreviewStore.getMessage(messageId);
       if (message == null) {
-        message = ChannelConversationsStore.getMessage(channelId, messageId);
+        message = ConversationStore.getMessage(messageId);
       }
-      if (message == null) {
-        message = ConversationPreviewStore.getMessage(messageId);
-      }
-      return null != message ? message.reactions : closure_7;
+      return null != message ? message.reactions : closure_6;
     },
     items1,
   );
-  const obj = channelId(504);
-  const obj2 = { value: messageId(7613)(messageId(7640).MESSAGE_PREVIEW_REACTIONS).analyticsLocations, children: null };
+  const obj = messageId(504);
+  const obj2 = {
+    value: useAnalyticsLocationsDefault(AnalyticsLocationDefault.MESSAGE_PREVIEW_REACTIONS).analyticsLocations,
+    children: null,
+  };
   if (stateFromStores.length > 0) {
-    const obj3 = { channelId, messageId, emoji: emoji.emoji, reactions: stateFromStores };
-    let tmp4Result = jsx(channelId(11472).MessageReactionsContent, {
+    const obj3 = { channelId, messageId, emoji, reactions: stateFromStores };
+    let tmp4Result = jsx(tmp(11491).MessageReactionsContent, {
       channelId,
       messageId,
-      emoji: emoji.emoji,
+      emoji,
       reactions: stateFromStores,
     });
   } else {
-    tmp4Result = jsx(channelId(11472).MessageReactionsEmpty, {});
+    tmp4Result = jsx(tmp(11491).MessageReactionsEmpty, {});
   }
   obj2.children = tmp4Result;
-  return jsx(channelId(7613).AnalyticsLocationProvider, {
-    value: messageId(7613)(messageId(7640).MESSAGE_PREVIEW_REACTIONS).analyticsLocations,
+  return jsx(messageId(7627).AnalyticsLocationProvider, {
+    value: useAnalyticsLocationsDefault(AnalyticsLocationDefault.MESSAGE_PREVIEW_REACTIONS).analyticsLocations,
     children: null,
   });
 }

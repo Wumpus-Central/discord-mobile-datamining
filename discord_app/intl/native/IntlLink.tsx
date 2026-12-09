@@ -1,12 +1,12 @@
 // discord_app/intl/native/IntlLink.tsx
 import nativeDefault from "../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef2073 from "../../../_runtime/metro/02073__.js";
+import _modDef2074 from "../../../_runtime/metro/02074__.js";
 import LinkingDefault from "../../lib/native/Linking.tsx";
 import noop from "../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_5 = createStyles.createStyles((arg0) => {
   const link = { color: nativeDefault.colors.TEXT_LINK, textDecorationLine: null };
   let str = "none";
@@ -24,7 +24,7 @@ export function IntlLink(children) {
   if (typeof target === "string") {
     let fn = function y() {
       const obj = LinkingDefault;
-      return obj.openURL(_modDef2073.sanitizeUrl(target));
+      return obj.openURL(_modDef2074.sanitizeUrl(target));
     };
     let str = "link";
   } else {
@@ -44,12 +44,12 @@ export function IntlLink(children) {
     }
   }
   const tmp = target;
-  const tmp3 = closure_5(noop.useContext(target(5203).AccessibilityPreferencesContext).alwaysShowLinkDecorations);
+  const tmp3 = closure_5(noop.useContext(target(5218).AccessibilityPreferencesContext).alwaysShowLinkDecorations);
   return jsx(tmp(1188).LegacyText, {
     accessible: true,
     accessibilityRole: str,
     onPress: fn,
-    style: closure_5(noop.useContext(target(5203).AccessibilityPreferencesContext).alwaysShowLinkDecorations).link,
+    style: closure_5(noop.useContext(target(5218).AccessibilityPreferencesContext).alwaysShowLinkDecorations).link,
     children: children.children,
   });
 }

@@ -1,7 +1,7 @@
 // discord_app/modules/interaction_components/native/actions/ColorPickerActionComponent.tsx
 import _modDef38 from "../../../../../_runtime/metro/00038__.js";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
+import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
 import KeyboardManagerUtils from "../../../../utils/native/KeyboardManagerUtils.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import showCustomColorPickerActionSheetDefault from "../../../color_picker/native/showCustomColorPickerActionSheet.tsx";
@@ -16,12 +16,12 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const PX_24 = nativeDefault.space.PX_24;
 let obj = { duration: 150, easing: null };
-const Easing = fn(1658).Easing;
-obj.easing = Easing.inOut(fn(1658).Easing.ease);
+const Easing = fn(1659).Easing;
+obj.easing = Easing.inOut(fn(1659).Easing.ease);
 let obj2 = { duration: 250, easing: null };
-const Easing2 = fn(1658).Easing;
-obj2.easing = Easing2.inOut(fn(1658).Easing.ease);
-const createStyles = fn(5189);
+const Easing2 = fn(1659).Easing;
+obj2.easing = Easing2.inOut(fn(1659).Easing.ease);
+const createStyles = fn(5204);
 let obj3 = {
   field: {
     flexDirection: "row",
@@ -159,8 +159,8 @@ export default noop.memo(function ColorPickerActionComponent(type) {
     stringResult = intl.string(tmp(1113).t["c+eVbX"]);
   }
   const tmp7 = null != require("ComponentStateContext").useComponentError(type);
-  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(1);
-  const tmpResult5 = require("../../../../../_runtime/metro/01658__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(1);
+  const tmpResult5 = require("../../../../../_runtime/metro/01659__.js");
   items = [closure_10, sharedValue];
   _require = undefined;
   [tmp17, tmp18] = items;
@@ -174,7 +174,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
   ColorPickerActionComponentTsx1.__closure = items1;
   ColorPickerActionComponentTsx1.__workletHash = 12602369515886;
   ColorPickerActionComponentTsx1.__initData = tmp17;
-  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     ColorPickerActionComponentTsx1,
   );
   const items2 = [iter.field, ,];
@@ -262,7 +262,7 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       const obj10 = {
         size: "sm",
         variant: "tertiary",
-        icon: closure_5(tmp(6887).XSmallIcon, { size: "sm" }),
+        icon: closure_5(tmp(6901).XSmallIcon, { size: "sm" }),
         accessibilityLabel: null,
         onPress: null,
       };
@@ -280,12 +280,12 @@ export default noop.memo(function ColorPickerActionComponent(type) {
       obj10.onPress = function onPress() {
         return importDefault({ type, value: null });
       };
-      closure_5(tmp(8045).IconButton, obj10);
+      closure_5(tmp(8059).IconButton, obj10);
     }
   }
   items5[1] = tmp27;
   const obj9 = { variant: "body-md/normal", color: str2, style: iter.value, children: stringResult };
-  const tmpResult6 = require("../../../../../_runtime/metro/01658__.js");
+  const tmpResult6 = require("../../../../../_runtime/metro/01659__.js");
   items5[2] = closure_5(sharedValue, {
     accessible: false,
     importantForAccessibility: "no-hide-descendants",
@@ -296,5 +296,5 @@ export default noop.memo(function ColorPickerActionComponent(type) {
     children: closure_5(require("TableRowArrow").TableRowArrow, {}),
   });
   obj3.children = items5;
-  return closure_6(_modDef1658.View, obj3);
+  return closure_6(_modDef1659.View, obj3);
 });

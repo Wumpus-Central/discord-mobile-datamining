@@ -3,7 +3,7 @@ import PremiumPerkGates from "../premium/perks_state/PremiumPerkGates.tsx";
 import UserStore from "../../stores/UserStore.tsx";
 
 require = fn;
-let closure_3 = fn(12072).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+let closure_3 = fn(12107).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const Constants = fn(1071);
 ({ MAX_GROUP_DM_PARTICIPANTS: closure_4, MAX_GROUP_DM_STAFF_PARTICIPANTS: hasOwnProperty } = Constants);
 const size = fn(2);

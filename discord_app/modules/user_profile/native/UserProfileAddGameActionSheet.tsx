@@ -10,7 +10,7 @@ import TableRow from "../../../design/components/TableRow/native/TableRow.native
 import UserProfileGameWidgetTypes from "../UserProfileGameWidgetTypes.tsx";
 import UnknownGameIcon from "../../../design/components/Icon/native/redesign/generated/UnknownGameIcon.tsx";
 import UserProfileAnalyticsUtils from "../UserProfileAnalyticsUtils.tsx";
-import _mod9618 from "../../../../_runtime/metro/09618__.js";
+import _mod9634 from "../../../../_runtime/metro/09634__.js";
 import GamePlatformBadgeRowDefault from "../../games/native/GamePlatformBadgeRow.tsx";
 import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet.tsx";
 import WidgetUtils from "../WidgetUtils.tsx";
@@ -21,10 +21,10 @@ import WidgetStore from "../WidgetStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(8722).TrackUserProfileEditActions;
+let closure_8 = fn(8738).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   searchBar: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12 },
   list: null,
@@ -48,61 +48,50 @@ obj.gameIconBackground = { backgroundColor: nativeDefault.unsafe_rawColors.NEUTR
 let closure_11 = createStyles.createStyles(obj);
 let closure_12 = noop.memo(function AddGameRow(option) {
   option = option.option;
-  ({ metadata, start, end, onSelect: importDefault } = option);
+  ({ metadata, onSelect: importDefault } = option);
+  ({ start, end } = option);
   const tmp = closure_11();
-  if (option.extraChromeEnabled) {
-    let icon;
-    if (metadata != null) {
-      icon = metadata.icon;
-    }
-    const tmp7Result = getGameMediaRefURLDefault(option.id, icon, { size: 32 });
-    const obj2 = {
-      label: option.label,
-      labelLineClamp: 1,
-      icon: null,
-      trailing: null,
-      disabled: null,
-      start: null,
-      end: null,
-      onPress: null,
-    };
-    if (obj3.isNullOrEmpty(tmp7Result)) {
-      const obj4 = { size: "sm", style: tmp.gameIcon };
-      let tmp11Result = React6(UnknownGameIcon.UnknownGameIcon, obj4);
-    } else {
-      const obj5 = { style: null, source: null };
-      items = [,];
-      ({ gameIcon: arr[0], gameIconBackground: arr[1] } = tmp);
-      obj5.style = items;
-      const obj6 = { uri: tmp7Result };
-      obj5.source = obj6;
-      tmp11Result = React6(FastImageDefault, obj5);
-    }
-    obj2.icon = tmp11Result;
-    let platformAvailability;
-    obj3 = StringUtils;
-    if (metadata != null) {
-      platformAvailability = metadata.platformAvailability;
-    }
-    const obj7 = { platforms: platformAvailability };
-    obj2.trailing = React6(GamePlatformBadgeRowDefault, obj7);
-    obj2.disabled = option.disabled;
-    obj2.start = start;
-    obj2.end = end;
-    obj2.onPress = function onPress() {
-      return importDefault(option.id);
-    };
-    return React6(TableRow.TableRow, obj2);
-  } else {
-    const obj = { label: null, labelLineClamp: 1, disabled: null, start: null, end: null, onPress: null };
-    ({ label: obj.label, disabled: obj.disabled } = option);
-    obj.start = start;
-    obj.end = end;
-    obj.onPress = function onPress() {
-      return importDefault(option.id);
-    };
-    return React6(TableRow.TableRow, obj);
+  let icon;
+  if (metadata != null) {
+    icon = metadata.icon;
   }
+  const tmp4Result = getGameMediaRefURLDefault(option.id, icon, { size: 32 });
+  const obj = {
+    label: option.label,
+    labelLineClamp: 1,
+    icon: null,
+    trailing: null,
+    disabled: null,
+    start: null,
+    end: null,
+    onPress: null,
+  };
+  if (obj2.isNullOrEmpty(tmp4Result)) {
+    const obj3 = { size: "sm", style: tmp.gameIcon };
+    let tmp7Result = React6(UnknownGameIcon.UnknownGameIcon, obj3);
+  } else {
+    const obj4 = { style: null, source: null };
+    items = [,];
+    ({ gameIcon: arr[0], gameIconBackground: arr[1] } = tmp);
+    obj4.style = items;
+    const obj5 = { uri: tmp4Result };
+    obj4.source = obj5;
+    tmp7Result = React6(FastImageDefault, obj4);
+  }
+  obj.icon = tmp7Result;
+  let platformAvailability;
+  obj2 = StringUtils;
+  if (metadata != null) {
+    platformAvailability = metadata.platformAvailability;
+  }
+  obj.trailing = React6(GamePlatformBadgeRowDefault, { platforms: platformAvailability });
+  obj.disabled = option.disabled;
+  obj.start = start;
+  obj.end = end;
+  obj.onPress = function onPress() {
+    return importDefault(option.id);
+  };
+  return React6(TableRow.TableRow, obj);
 });
 size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileAddGameActionSheet.tsx");
@@ -110,34 +99,28 @@ let result = size.fileFinishedImporting("modules/user_profile/native/UserProfile
 export default function UserProfileAddGameActionSheet(widgetType) {
   widgetType = widgetType.widgetType;
   const returnFocusRef = widgetType.returnFocusRef;
-  let extraChromeEnabled;
-  let str;
+  str = undefined;
+  _slicedToArray = undefined;
   noop = undefined;
-  let stateFromStores;
-  let isLoading;
+  closure_6 = undefined;
+  let onSelect;
   let trackEditAction;
   let callback1;
-  closure_21 = undefined;
+  closure_20 = undefined;
   let callback3;
-  let tmp = isLoading();
-  const tmp4 = returnFocusRef(extraChromeEnabled[16])();
-  extraChromeEnabled = returnFocusRef(extraChromeEnabled[17]).useConfig({
-    location: "add_game_action_sheet_native",
-  }).extraChromeEnabled;
-  const tmp6 = str(noop.useState(""), 2);
-  str = tmp6[0];
-  noop = tmp6[1];
+  let tmp = onSelect();
+  [str, _slicedToArray] = noop.useState("");
   const tmp7 = str.trim().length > 0;
-  closure_5 = tmp7;
-  let obj = returnFocusRef(extraChromeEnabled[17]);
-  let tmp5 = str;
-  items = [stateFromStores];
-  stateFromStores = widgetType(extraChromeEnabled[18]).useStateFromStores(items, () => stateFromStores.getId());
-  const tmp10 = returnFocusRef(extraChromeEnabled[19])(stateFromStores);
-  closure_7 = tmp10;
+  noop = tmp7;
+  const tmp4 = returnFocusRef(str[16])();
+  let tmp5 = _slicedToArray;
+  items = [closure_6];
+  const stateFromStores = widgetType(str[17]).useStateFromStores(items, () => closure_6.getId());
+  const tmp10 = returnFocusRef(str[18])(stateFromStores);
+  closure_6 = tmp10;
   const items1 = [tmp10, widgetType];
   const memo = noop.useMemo(() => {
-    const found = closure_7.filter(UserProfileGameWidgetTypes.isGameWidget);
+    const found = closure_6.filter(UserProfileGameWidgetTypes.isGameWidget);
     const found1 = found.find((type) => type.type === widgetType);
     let mapped;
     if (found1 != null) {
@@ -146,35 +129,35 @@ export default function UserProfileAddGameActionSheet(widgetType) {
     }
     return new Set(mapped);
   }, items1);
-  let obj3 = widgetType(extraChromeEnabled[18]);
-  let obj4 = widgetType(extraChromeEnabled[21]);
-  const profileSortedGames = obj4.useProfileSortedGames({
-    surface: widgetType(extraChromeEnabled[22]).GameSearchSurface.PROFILE_WIDGET,
+  let obj2 = widgetType(str[17]);
+  let obj3 = widgetType(str[20]);
+  const profileSortedGames = obj3.useProfileSortedGames({
+    surface: widgetType(str[21]).GameSearchSurface.PROFILE_WIDGET,
     query: str,
   });
   const options = profileSortedGames.options;
   const metadataByGameId = profileSortedGames.metadataByGameId;
-  isLoading = profileSortedGames.isLoading;
-  const onSelect = profileSortedGames.onSelect;
-  let obj5 = { surface: widgetType(extraChromeEnabled[22]).GameSearchSurface.PROFILE_WIDGET, query: str };
-  const suggestedGames = widgetType(extraChromeEnabled[23]).useSuggestedGames(widgetType);
+  const isLoading = profileSortedGames.isLoading;
+  onSelect = profileSortedGames.onSelect;
+  let obj4 = { surface: widgetType(str[21]).GameSearchSurface.PROFILE_WIDGET, query: str };
+  const suggestedGames = widgetType(str[22]).useSuggestedGames(widgetType);
   const gameIds = suggestedGames.gameIds;
   const onAddGame = suggestedGames.onAddGame;
-  const tmp14 = returnFocusRef(extraChromeEnabled[24])(gameIds);
-  closure_15 = tmp14;
+  const tmp14 = returnFocusRef(str[23])(gameIds);
+  closure_14 = tmp14;
   const items2 = [options, memo, tmp14, tmp7];
-  const obj6 = widgetType(extraChromeEnabled[23]);
+  let obj5 = widgetType(str[22]);
   const memo1 = noop.useMemo(() => {
     const mapped = options.map((id) => ({ id: id.value, label: id.label, disabled: set.has(id.value) }));
-    if (closure_5) {
+    if (closure_4) {
       return mapped;
     } else {
-      const found = closure_15.filter((id) => {
+      const found = closure_14.filter((id) => {
         const hasItem = set.has(id.id);
         let result = !hasItem;
         if (!hasItem) {
-          result = widgetType(extraChromeEnabled[26]).isGameAllowedInGameWidgets(id);
-          const obj = widgetType(extraChromeEnabled[26]);
+          result = widgetType(str[25]).isGameAllowedInGameWidgets(id);
+          const obj = widgetType(str[25]);
         }
         return result;
       });
@@ -192,7 +175,7 @@ export default function UserProfileAddGameActionSheet(widgetType) {
   const items3 = [metadataByGameId, tmp14];
   const memo2 = noop.useMemo(() => {
     const map = new Map(metadataByGameId);
-    const iter = closure_15[Symbol.iterator]();
+    const iter = closure_14[Symbol.iterator]();
     const nextResult = iter.next();
     while (iter !== undefined) {
       let media = nextResult.media;
@@ -215,8 +198,8 @@ export default function UserProfileAddGameActionSheet(widgetType) {
   if (tmp17) {
     tmp17 = 0 === memo1.length;
   }
-  const tmp15 = returnFocusRef(extraChromeEnabled[25])(gameIds);
-  const items4 = [closure_7];
+  const tmp15 = returnFocusRef(str[24])(gameIds);
+  const items4 = [memo];
   const items5 = [gameIds.length];
   let stateFromStores1 = isLoading;
   if (!isLoading) {
@@ -270,9 +253,9 @@ export default function UserProfileAddGameActionSheet(widgetType) {
   }
   noop.useRef(false);
   const items6 = [tmp7, isLoading, memo1.length];
-  const effect = obj2.useEffect(() => {
-    let current = !closure_5;
-    if (closure_5) {
+  const effect = obj.useEffect(() => {
+    let current = !closure_4;
+    if (closure_4) {
       current = isLoading;
     }
     if (!current) {
@@ -286,38 +269,35 @@ export default function UserProfileAddGameActionSheet(widgetType) {
     }
   }, items6);
   const items7 = [returnFocusRef];
-  const effect1 = obj2.useEffect(
-    () => () => widgetType(extraChromeEnabled[29]).setAccessibilityFocus({ ref, delay: 100 }),
-    items7,
-  );
+  const effect1 = obj.useEffect(() => () => widgetType(str[28]).setAccessibilityFocus({ ref, delay: 100 }), items7);
   const items8 = [stateFromStores, widgetType];
-  trackEditAction = obj2.useCallback((arg0) => {
+  trackEditAction = obj.useCallback((arg0) => {
     const merged = Object.assign(arg0);
     return UserProfileAnalyticsUtils.trackUserProfileEditAction({ userId: stateFromStores, widgetEdited: widgetType });
   }, items8);
   const items9 = [tmp7, memo1];
-  callback1 = obj2.useCallback((query) => {
-    if (!closure_5) {
+  callback1 = obj.useCallback((query) => {
+    if (!closure_4) {
       if ("" !== query.trim()) {
         const obj2 = { keys: ["label"] };
-        let length = _mod9618.matchSorter(memo1, query, obj2).length;
+        let length = _mod9634.matchSorter(memo1, query, obj2).length;
       }
       return length;
     }
     length = memo1.length;
   }, items9);
-  closure_21 = obj2.useRef({ query: "", getResultCount: callback1, trackEditAction });
+  closure_20 = obj.useRef({ query: "", getResultCount: callback1, trackEditAction });
   const items10 = [str, callback1, trackEditAction];
-  const effect2 = obj2.useEffect(() => {
-    closure_21.current = { query: str, getResultCount: callback1, trackEditAction };
+  const effect2 = obj.useEffect(() => {
+    closure_20.current = { query: str, getResultCount: callback1, trackEditAction };
   }, items10);
-  const effect3 = obj2.useEffect(() => {
-    callback({ action: memo.PRESS_ADD_GAME });
+  const effect3 = obj.useEffect(() => {
+    callback({ action: options.PRESS_ADD_GAME });
     return () => {
       const current = ref.current;
       ({ query, trackEditAction } = current);
       trackEditAction({
-        action: memo.GAME_SEARCH_SESSION_ENDED,
+        action: options.GAME_SEARCH_SESSION_ENDED,
         numCharacters: query.trim().length,
         numResults: current.getResultCount(current.query),
       });
@@ -325,22 +305,22 @@ export default function UserProfileAddGameActionSheet(widgetType) {
   }, []);
   const items11 = [tmp7, trackEditAction, callback1];
   const items12 = [widgetType, onSelect, gameIds, onAddGame, trackEditAction];
-  const callback2 = obj2.useCallback((str) => {
-    let tmp = closure_5;
-    if (!closure_5) {
+  const callback2 = obj.useCallback((str) => {
+    let tmp = closure_4;
+    if (!closure_4) {
       tmp = "" === str.trim();
     }
     if (!tmp) {
       const obj = {
-        action: memo.GAME_SEARCH_SESSION_STARTED,
+        action: options.GAME_SEARCH_SESSION_STARTED,
         numCharacters: str.trim().length,
         numResults: callback1(str),
       };
       callback(obj);
     }
-    closure_4(str);
+    closure_3(str);
   }, items11);
-  callback3 = obj2.useCallback((gameId) => {
+  callback3 = obj.useCallback((gameId) => {
     if (!ref.current) {
       tmp.current = true;
       onSelect(gameId);
@@ -354,50 +334,49 @@ export default function UserProfileAddGameActionSheet(widgetType) {
       const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
       const intl = util.intl;
       AccessibilityAnnouncer.announce(intl.string(util.t.q0U3DE));
-      const obj4 = { action: memo.GAME_ADDED, gameId };
+      const obj4 = { action: options.GAME_ADDED, gameId };
       callback(obj4);
       ActionSheetActionCreatorsDefault.hideActionSheet(
         openUserProfileAddGameActionSheet.USER_PROFILE_ADD_GAME_ACTION_SHEET_KEY,
       );
     }
   }, items12);
-  const items13 = [memo1, memo2, extraChromeEnabled, callback3];
-  const callback4 = obj2.useCallback(
+  const items13 = [memo1, memo2, callback3];
+  const callback4 = obj.useCallback(
     (arg0, arg1) =>
       React6(closure_12, {
         option: memo1[arg1],
         metadata: memo2.get(memo1[arg1].id),
-        extraChromeEnabled,
         start: 0 === arg1,
         end: arg1 === memo1.length - 1,
         onSelect: callback3,
       }),
     items13,
   );
-  const obj7 = { scrollable: true, header: null, children: null };
-  const obj8 = { title: null };
-  let intl = tmp8(tmp3[28]).intl;
-  obj8.title = intl.string(widgetType(extraChromeEnabled[28]).t.PYyENc);
-  obj7.header = options(widgetType(extraChromeEnabled[35]).BottomSheetTitleHeader, obj8);
-  const obj9 = { style: tmp.searchBar, children: null };
-  const obj10 = { size: "md", accessibilityLabel: null, onChange: null };
-  const intl2 = tmp8(tmp3[28]).intl;
-  obj10.accessibilityLabel = intl2.string(widgetType(extraChromeEnabled[28]).t.uqw8wK);
-  obj10.onChange = callback2;
-  obj9.children = options(widgetType(extraChromeEnabled[36]).SearchBar, obj10);
-  const items14 = [options(closure_5, obj9)];
+  const obj6 = { scrollable: true, header: null, children: null };
+  const obj7 = { title: null };
+  let intl = tmp8(tmp3[27]).intl;
+  obj7.title = intl.string(widgetType(str[27]).t.PYyENc);
+  obj6.header = metadataByGameId(widgetType(str[34]).BottomSheetTitleHeader, obj7);
+  const obj8 = { style: tmp.searchBar, children: null };
+  const obj9 = { size: "md", accessibilityLabel: null, onChange: null };
+  const intl2 = tmp8(tmp3[27]).intl;
+  obj9.accessibilityLabel = intl2.string(widgetType(str[27]).t.uqw8wK);
+  obj9.onChange = callback2;
+  obj8.children = metadataByGameId(widgetType(str[35]).SearchBar, obj9);
+  const items14 = [metadataByGameId(stateFromStores, obj8)];
   if (tmp23) {
-    const obj11 = { style: tmp.loading, children: tmp35(tmp8(tmp3[37]).ActivityIndicator, { size: "large" }) };
-    let tmp35Result = tmp35(tmp36, obj11);
+    const obj10 = { style: tmp.loading, children: tmp35(tmp8(tmp3[36]).ActivityIndicator, { size: "large" }) };
+    let tmp35Result = tmp35(tmp36, obj10);
   } else if (tmp17) {
-    const obj12 = { style: tmp.emptyState, children: null };
-    const obj13 = { variant: "body-md/medium", color: "text-subtle", style: tmp.emptyStateText, children: null };
-    const intl3 = tmp8(tmp3[28]).intl;
-    obj13.children = intl3.string(tmp8(tmp3[28]).t.jkk7t9);
-    obj12.children = tmp35(tmp8(tmp3[38]).Text, obj13);
-    tmp35Result = tmp35(tmp36, obj12);
+    const obj11 = { style: tmp.emptyState, children: null };
+    const obj12 = { variant: "body-md/medium", color: "text-subtle", style: tmp.emptyStateText, children: null };
+    const intl3 = tmp8(tmp3[27]).intl;
+    obj12.children = intl3.string(tmp8(tmp3[27]).t.jkk7t9);
+    obj11.children = tmp35(tmp8(tmp3[37]).Text, obj12);
+    tmp35Result = tmp35(tmp36, obj11);
   } else {
-    const obj14 = {
+    const obj13 = {
       style: tmp.list,
       inActionSheet: true,
       keyboardShouldPersistTaps: "handled",
@@ -408,14 +387,14 @@ export default function UserProfileAddGameActionSheet(widgetType) {
       insetEnd: null,
     };
     const items15 = [memo1.length];
-    obj14.sections = items15;
-    obj14.itemSize = tmp4;
-    obj14.renderItem = callback4;
-    obj14.insetEnd = tmp2(tmp3[8]).space.PX_16 + returnFocusRef(extraChromeEnabled[15])().insets.bottom;
-    tmp35Result = tmp35(tmp2(tmp3[39]), obj14);
-    const tmp2Result = tmp2(tmp3[39]);
+    obj13.sections = items15;
+    obj13.itemSize = tmp4;
+    obj13.renderItem = callback4;
+    obj13.insetEnd = tmp2(tmp3[8]).space.PX_16 + returnFocusRef(str[15])().insets.bottom;
+    tmp35Result = tmp35(tmp2(tmp3[38]), obj13);
+    const tmp2Result = tmp2(tmp3[38]);
   }
   items14[1] = tmp35Result;
-  obj7.children = items14;
-  return metadataByGameId(widgetType(extraChromeEnabled[34]).BottomSheet, obj7);
+  obj6.children = items14;
+  return isLoading(widgetType(str[33]).BottomSheet, obj6);
 }

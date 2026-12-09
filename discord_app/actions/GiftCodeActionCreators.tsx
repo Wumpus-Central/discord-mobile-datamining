@@ -56,7 +56,7 @@ let closure_11 = async function _resolveGiftCode(arg0) {
           let product;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp9) {
         if (arg0 === 1) {
@@ -221,11 +221,11 @@ let closure_12 = async function _deliverGiftCodes() {
     return value.body;
   })();
 };
-let closure_6 = fn(8297).isUnknownCollectiblesItemRecord;
+let closure_6 = fn(8313).isUnknownCollectiblesItemRecord;
 const Constants = fn(1071);
 ({ COLLECTIBLES_APPLICATION_ID: metroImportDefault, Endpoints: closure_8, RPCCommands: closure_9 } = Constants);
 let closure_10 = fn(1391).PREMIUM_SUBSCRIPTION_APPLICATION;
-const merged = Object.assign(fn(11754).default);
+const merged = Object.assign(fn(11786).default);
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GiftCodeActionCreators.tsx");
 

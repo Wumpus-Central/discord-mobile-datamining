@@ -6,6 +6,7 @@ import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.t
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildMemberStore from "../../../stores/GuildMemberStore.tsx";
 import RelationshipStore from "../../../stores/RelationshipStore.tsx";
+import StreamerModeStore from "../../../stores/StreamerModeStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 import UserProfileStore from "../UserProfileStore.tsx";
 
@@ -30,6 +31,7 @@ export default function useUserProfileEmbedUsers(arg0, arg1, arg2) {
     RelationshipStore,
     UserSettingsProtoStore,
     memo,
+    StreamerModeStore,
   ];
   const items2 = [memo, arg1, arg2];
   return require("initialize").useStateFromStores(

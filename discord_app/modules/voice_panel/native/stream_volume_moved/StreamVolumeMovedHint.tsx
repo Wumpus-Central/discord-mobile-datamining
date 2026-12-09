@@ -8,9 +8,9 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(15737).clearStreamVolumeMovedHint;
+let closure_6 = fn(15766).clearStreamVolumeMovedHint;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: null, pill: null };
 const rect = {
   position: "absolute",
@@ -42,7 +42,7 @@ export default function StreamVolumeMovedHint(streamKey) {
   const tmp = closure_8();
   items = [
     closure_9,
-    require("../../../../../_runtime/metro/01658__.js").interpolate,
+    require("../../../../../_runtime/metro/01659__.js").interpolate,
     streamKey.longPressProgress,
     0.9,
   ];
@@ -67,7 +67,7 @@ export default function StreamVolumeMovedHint(streamKey) {
   StreamVolumeMovedHintTsx1.__closure = items1;
   StreamVolumeMovedHintTsx1.__workletHash = 3187140271576;
   StreamVolumeMovedHintTsx1.__initData = tmp4;
-  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(StreamVolumeMovedHintTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(StreamVolumeMovedHintTsx1);
   state = StreamVolumeMovedStore.useState((hintStreamKey) => hintStreamKey.hintStreamKey === c0);
   const intl = tmp2(1113).intl;
   const stringResult = intl.string(require("util").t["6nKlgr"]);
@@ -88,12 +88,12 @@ export default function StreamVolumeMovedHint(streamKey) {
     const items4 = [tmp.pill, animatedStyle];
     obj3.style = items4;
     const obj4 = { variant: "body-md/semibold", color: "text-overlay-light", children: stringResult };
-    obj3.children = jsx(tmp2(5711).Text, {
+    obj3.children = jsx(tmp2(5725).Text, {
       variant: "body-md/semibold",
       color: "text-overlay-light",
       children: stringResult,
     });
-    obj2.children = jsx(state(1658).View, { style: null, children: null });
+    obj2.children = jsx(state(1659).View, { style: null, children: null });
     tmp13 = (
       <View style={tmp.container} pointerEvents="none">
         {null}

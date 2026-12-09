@@ -1,9 +1,9 @@
 // discord_app/modules/user_profile/native/UserProfileWidgetDraggableCard.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1658 from "../../../../_runtime/metro/01658__.js";
+import _modDef1659 from "../../../../_runtime/metro/01659__.js";
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import DragHandle from "../../../design/components/DragHandle/native/DragHandle.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/06970_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06984_LegacyBaseButton.js";
 import useSortable from "../../../design/components/DragAndDrop/native/useSortable.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   handleCard: { flexDirection: "row", alignItems: "stretch", overflow: "hidden" },
   dragHandleWrapper: { flexDirection: "row", alignItems: "stretch", flexGrow: 0, flexShrink: 1 },
@@ -95,7 +95,7 @@ export default noop.memo(function UserProfileWidgetDraggableCard(isPreview) {
   const merged1 = Object.assign(sortable.itemProps);
   obj3.children = children;
   obj2.children = React4(memoResult, obj3);
-  return React4(_modDef1658.View, obj2);
+  return React4(_modDef1659.View, obj2);
 });
 export const UserProfileWidgetDraggableCardBase = memoResult;
 export const UserProfileWidgetHandleDraggableCard = memoResult1;

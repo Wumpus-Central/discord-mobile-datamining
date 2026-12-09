@@ -30,7 +30,7 @@ export function useSteamWebsiteUrl(id) {
         } else {
           const websites = game.websites;
           const found = websites.find(
-            (category) => category.category === id(9348).ThirdPartyGameApplicationWebsiteCategory.STEAM,
+            (category) => category.category === id(9364).ThirdPartyGameApplicationWebsiteCategory.STEAM,
           );
           if (found != null) {
             const url = found.url;
@@ -39,8 +39,8 @@ export function useSteamWebsiteUrl(id) {
           const found1 = thirdPartySkus.filter((distributor) => {
             let tmp = distributor.distributor === constants.STEAM;
             if (tmp) {
-              tmp = !id(2158).isNullOrEmpty(distributor.id);
-              const obj = id(2158);
+              tmp = !id(2159).isNullOrEmpty(distributor.id);
+              const obj = id(2159);
             }
             return tmp;
           });

@@ -49,7 +49,7 @@ export function openUserProfile(arg0) {
             if (null == authStore.getUser(require)) {
               v2 = 3;
               c3 = 1;
-              const obj4 = { value: tmp3(7801).getUser(require), done: false };
+              const obj4 = { value: tmp3(7818).getUser(require), done: false };
               return obj4;
             }
           }
@@ -89,7 +89,7 @@ export function openUserProfile(arg0) {
             const obj7 = { userId: closure_128_0, channelId: closure_128_1, onClose: closure_128_4 };
             v2 = 2;
             c3 = 1;
-            const obj8 = { value: v2(5762)(obj7), done: false };
+            const obj8 = { value: v2(5776)(obj7), done: false };
             return obj8;
           }
         }

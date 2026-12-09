@@ -1,12 +1,12 @@
 // discord_app/modules/main_tabs_v2/native/friends/components/ActionStatusSubLabel.tsx
-import _mod1658 from "../../../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../../../_runtime/metro/01711__.js";
+import _mod1659 from "../../../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../../../_runtime/metro/01712__.js";
 import AccessibilityAnnouncer2 from "../../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import useFontScale from "../../../../screen/native/useFontScale.tsx";
 import timing_timing from "../../../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
-const module_1658 = _mod1658;
+const module_1659 = _mod1659;
 
 require = fn;
 function announceActioned(intl) {
@@ -15,12 +15,12 @@ function announceActioned(intl) {
 }
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_5 = createStyles.createStyles(() => ({
   container: { overflow: "hidden" },
   actionStatus: { position: "absolute" },
 }));
-let closure_7 = module_1658.createAnimatedComponent(fn(5711).Text);
+let closure_7 = module_1659.createAnimatedComponent(fn(5725).Text);
 let closure_8 = {
   code: "(function ActionStatusSubLabelTsx1(){let[hasSecondLine,actioned,lineHeight,fontScale,animate,withTiming,interpolate]=this.__closure;const currentlyHasSecondLine=hasSecondLine&&!actioned.get();const lineHeightValue=lineHeight*fontScale;const currentLineHeightValue=currentlyHasSecondLine?lineHeightValue*2:lineHeightValue;return{height:!animate||!actioned.get()?currentLineHeightValue:withTiming(interpolate(actioned.get()?1:0,[0,1],[currentlyHasSecondLine?lineHeightValue*2:lineHeightValue,lineHeightValue]))};})",
 };
@@ -52,7 +52,7 @@ export function ActionStatusSubLabel(lineHeight) {
   ({ label, actionStatus, actionStatusAccessibilityLabel } = lineHeight);
   const fontScale = useFontScale.useFontScale();
   const tmp5 = _undefined2();
-  items = [closure_8, tmp, actioned, num, fontScale, animate, timing_timing.withTiming, _mod1658.interpolate];
+  items = [closure_8, tmp, actioned, num, fontScale, animate, timing_timing.withTiming, _mod1659.interpolate];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -103,8 +103,8 @@ export function ActionStatusSubLabel(lineHeight) {
   ActionStatusSubLabelTsx1.__closure = items1;
   ActionStatusSubLabelTsx1.__workletHash = 12298524109370;
   ActionStatusSubLabelTsx1.__initData = tmp6;
-  const animatedStyle = _mod1658.useAnimatedStyle(ActionStatusSubLabelTsx1);
-  const items2 = [closure_9, actioned, num, fontScale, animate, timing_timing.withTiming, _mod1658.interpolate];
+  const animatedStyle = _mod1659.useAnimatedStyle(ActionStatusSubLabelTsx1);
+  const items2 = [closure_9, actioned, num, fontScale, animate, timing_timing.withTiming, _mod1659.interpolate];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -144,9 +144,9 @@ export function ActionStatusSubLabel(lineHeight) {
   ActionStatusSubLabelTsx2.__closure = items3;
   ActionStatusSubLabelTsx2.__workletHash = 15614830393132;
   ActionStatusSubLabelTsx2.__initData = tmp15;
-  const animatedStyle1 = _mod1658.useAnimatedStyle(ActionStatusSubLabelTsx2);
-  const tmp2Result = _mod1658;
-  const items4 = [closure_10, actioned, num, fontScale, animate, timing_timing.withTiming, _mod1658.interpolate];
+  const animatedStyle1 = _mod1659.useAnimatedStyle(ActionStatusSubLabelTsx2);
+  const tmp2Result = _mod1659;
+  const items4 = [closure_10, actioned, num, fontScale, animate, timing_timing.withTiming, _mod1659.interpolate];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -202,8 +202,8 @@ export function ActionStatusSubLabel(lineHeight) {
   ActionStatusSubLabelTsx3.__closure = items5;
   ActionStatusSubLabelTsx3.__workletHash = 16077800905475;
   ActionStatusSubLabelTsx3.__initData = tmp23;
-  const animatedStyle2 = _mod1658.useAnimatedStyle(ActionStatusSubLabelTsx3);
-  const tmp2Result3 = _mod1658;
+  const animatedStyle2 = _mod1659.useAnimatedStyle(ActionStatusSubLabelTsx3);
+  const tmp2Result3 = _mod1659;
   const items6 = [closure_11, actioned];
   c0 = undefined;
   [tmp31, tmp32] = items6;
@@ -216,7 +216,7 @@ export function ActionStatusSubLabel(lineHeight) {
   ActionStatusSubLabelTsx4.__closure = items7;
   ActionStatusSubLabelTsx4.__workletHash = 4722175005996;
   ActionStatusSubLabelTsx4.__initData = tmp31;
-  const items8 = [closure_12, actionStatusAccessibilityLabel, _mod1711.scheduleOnRN, announceActioned];
+  const items8 = [closure_12, actionStatusAccessibilityLabel, _mod1712.scheduleOnRN, announceActioned];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -247,7 +247,7 @@ export function ActionStatusSubLabel(lineHeight) {
   ActionStatusSubLabelTsx5.__closure = items9;
   ActionStatusSubLabelTsx5.__workletHash = 9075232784509;
   ActionStatusSubLabelTsx5.__initData = tmp33;
-  const animatedReaction = _mod1658.useAnimatedReaction(ActionStatusSubLabelTsx4, ActionStatusSubLabelTsx5);
+  const animatedReaction = _mod1659.useAnimatedReaction(ActionStatusSubLabelTsx4, ActionStatusSubLabelTsx5);
   const obj3 = { style: null, children: null };
   const items10 = [tmp5.container, animatedStyle];
   obj3.style = items10;
@@ -286,5 +286,5 @@ export function ActionStatusSubLabel(lineHeight) {
   obj5.style = items12;
   items11[2] = React3(closure_7, obj5);
   obj3.children = items11;
-  return React4(module_1658.View, obj3);
+  return React4(module_1659.View, obj3);
 }

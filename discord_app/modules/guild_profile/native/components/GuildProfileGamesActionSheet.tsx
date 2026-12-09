@@ -1,5 +1,5 @@
 // discord_app/modules/guild_profile/native/components/GuildProfileGamesActionSheet.tsx
-import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02125_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import TableRow from "../../../../design/components/TableRow/native/TableRow.native.tsx";
 import useOpenGameProfileModalDefault from "../../../game_profile/hooks/useOpenGameProfileModal.tsx";
@@ -37,7 +37,7 @@ function GuildProfileGameRow(activityLevel) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_7 = createStyles.createStyles({ container: { padding: 16, paddingBottom: 48 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_profile/native/components/GuildProfileGamesActionSheet.tsx");
@@ -47,15 +47,15 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  const allGuildProfileGames = id(14557).useAllGuildProfileGames(profile);
-  let obj = id(14557);
+  const allGuildProfileGames = id(14582).useAllGuildProfileGames(profile);
+  let obj = id(14582);
   const intl = id(1113).intl;
-  const obj2 = id(8658);
+  const obj2 = id(8674);
   items = [id];
   const str = intl.format(id(1113).t.vuAVo7, { serverName: profile.name });
   const callback = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(9315, dependencyMap.paths), "GuildProfileActionSheet:" + id, { guildId: id });
+    obj.openLazy(asyncRequireImpl(9331, dependencyMap.paths), "GuildProfileActionSheet:" + id, { guildId: id });
   }, items);
   const obj3 = {
     ref: obj2.useBottomSheetRef().bottomSheetRef,
@@ -67,7 +67,7 @@ export default function GuildProfileGamesActionSheet(profile) {
   const obj4 = { children: null };
   const obj5 = { style: tmp.container, children: null };
   const str1 = intl.format(id(1113).t.vuAVo7, { serverName: profile.name }).toString();
-  obj5.children = jsx(id(6894).TableRowGroup, {
+  obj5.children = jsx(id(6908).TableRowGroup, {
     title: intl.format(id(1113).t.vuAVo7, { serverName: profile.name }).toString(),
     hasIcons: true,
     children: allGuildProfileGames.map((game) => (
@@ -75,8 +75,8 @@ export default function GuildProfileGamesActionSheet(profile) {
     )),
   });
   obj4.children = <View style={tmp.container}>{null}</View>;
-  obj3.children = jsx(id(6942).BottomSheetScrollView, { children: null });
-  return jsx(id(7599).BottomSheet, {
+  obj3.children = jsx(id(6956).BottomSheetScrollView, { children: null });
+  return jsx(id(7613).BottomSheet, {
     ref: obj2.useBottomSheetRef().bottomSheetRef,
     scrollable: true,
     onDismiss: callback,

@@ -16,6 +16,7 @@ import ApplicationCommandStore from "../application_commands/ApplicationCommandS
 import ApplicationStore from "../applications/ApplicationStore.tsx";
 import LoginRequiredActionStore from "../auth/LoginRequiredActionStore.tsx";
 import CacheStore from "../cache/CacheStore.tsx";
+import CallTransferStore from "../call_transfer/CallTransferStore.tsx";
 import ChannelRTCStore from "../calls/ChannelRTCStore.tsx";
 import ChannelMemberCountStore from "../channel/ChannelMemberCountStore.tsx";
 import ChannelStatusStore from "../channel/ChannelStatusStore.tsx";
@@ -152,6 +153,7 @@ import AnalyticsTrackingStore from "../../stores/AnalyticsTrackingStore.tsx";
 import ApplicationStreamPreviewStore from "../../stores/ApplicationStreamPreviewStore.tsx";
 import ApplicationStreamingStore from "../../stores/ApplicationStreamingStore.tsx";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
+import AutoUpdateStore from "../../stores/AutoUpdateStore.tsx";
 import CallStore from "../../stores/CallStore.tsx";
 import CategoryCollapseStore from "../../stores/CategoryCollapseStore.tsx";
 import ChannelFollowerStatsStore from "../../stores/ChannelFollowerStatsStore.tsx";

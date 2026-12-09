@@ -61,7 +61,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "fill", paymentGatewayOverride: "AnalyticEvents" };
+            obj7 = { offerId: "find", paymentGatewayOverride: "AnalyticEvents" };
           }
           closure_136_2 = obj7;
           closure_136_3 = closure_3;
@@ -76,7 +76,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_12 = undefined;
           c12 = 1;
           c13 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

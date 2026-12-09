@@ -1,5 +1,5 @@
 // discord_app/modules/notifications/settings/native/routes/RedesignSettingsReactionsChoiceScreen.tsx
-import _modDef3272 from "../../../NotificationSettings.messages.js";
+import _modDef3273 from "../../../NotificationSettings.messages.js";
 import EffectiveNotifSettingsLayoutDefault from "../EffectiveNotifSettingsLayout.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
@@ -11,9 +11,9 @@ const result = size.fileFinishedImporting(
 );
 
 export default noop.memo(function RedesignSettingsReactionsChoiceScreen() {
-  stackNavigation = stackNavigation(1505).useStackNavigation();
+  stackNavigation = stackNavigation(1506).useStackNavigation();
   const intl = stackNavigation(1113).intl;
-  const stringResult = intl.string(_modDef3272.XIPvOz);
+  const stringResult = intl.string(_modDef3273.XIPvOz);
   importDefault = stringResult;
   items = [stackNavigation, stringResult];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -21,8 +21,8 @@ export default noop.memo(function RedesignSettingsReactionsChoiceScreen() {
   }, items);
   const node = noop.useMemo(() => {
     const obj2 = { sections: null };
-    const obj = stackNavigation(11785);
-    items = [stackNavigation(18068).buildReactionsChoiceSettingsSection()];
+    const obj = stackNavigation(11818);
+    items = [stackNavigation(18092).buildReactionsChoiceSettingsSection()];
     obj2.sections = items;
     return obj.createList(obj2);
   }, []);

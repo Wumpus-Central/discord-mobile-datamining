@@ -1,8 +1,8 @@
 // discord_app/modules/favorites/native/FavoritesGuildHeaderActions.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef3922 from "../intl/FavoritesGuild.messages.js";
+import _modDef3925 from "../intl/FavoritesGuild.messages.js";
 import IconButton from "../../../design/components/Button/native/IconButton.native.tsx";
-import _modDef13100 from "../../../../_runtime/metro/13100__.js";
+import _modDef13125 from "../../../../_runtime/metro/13125__.js";
 import FavoritesGuildAddActionSheet from "FavoritesGuildAddActionSheet.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -15,17 +15,17 @@ export function FavoritesGuildHeaderActionButton() {
   const obj = {
     variant: "secondary",
     size: "sm",
-    icon: _modDef13100,
+    icon: _modDef13125,
     onPress: FavoritesGuildAddActionSheet.openFavoritesGuildAddActionSheet,
     accessibilityLabel: null,
     maxFontSizeMultiplier: 1,
   };
   const intl = util.intl;
-  obj.accessibilityLabel = intl.string(_modDef3922.G9fGlP);
+  obj.accessibilityLabel = intl.string(_modDef3925.G9fGlP);
   return jsx(IconButton.IconButton, {
     variant: "secondary",
     size: "sm",
-    icon: _modDef13100,
+    icon: _modDef13125,
     onPress: FavoritesGuildAddActionSheet.openFavoritesGuildAddActionSheet,
     accessibilityLabel: null,
     maxFontSizeMultiplier: 1,

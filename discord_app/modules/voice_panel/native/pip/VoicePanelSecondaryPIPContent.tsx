@@ -8,22 +8,22 @@ import ChannelStore from "../../../../stores/ChannelStore.tsx";
 
 const require = globalThis.__r;
 
-const _modDef1658 = tmp(1658);
-const isVoiceEmbeddedActivityDefault = tmp(11740);
-const EmbeddedActivityViewDefault = tmp(14235);
-const FrameRenderTargetDefault = tmp(19072);
-const getActivityContainerPIPStylesSpecDefault = tmp(19881);
+const _modDef1659 = tmp(1659);
+const isVoiceEmbeddedActivityDefault = tmp(11772);
+const EmbeddedActivityViewDefault = tmp(14259);
+const FrameRenderTargetDefault = tmp(19122);
+const getActivityContainerPIPStylesSpecDefault = tmp(19943);
 const require = fn;
-const ActivityPanelModes = fn(5387).ActivityPanelModes;
-const FramesConstants = fn(5385);
+const ActivityPanelModes = fn(5401).ActivityPanelModes;
+const FramesConstants = fn(5399);
 ({
   asLaunched: closure_8,
   FrameLayoutModes: closure_9,
   getPipOrientationLockStateForFrame: closure_10,
 } = FramesConstants);
-const ActivityLayoutMode = fn(12168).ActivityLayoutMode;
+const ActivityLayoutMode = fn(12203).ActivityLayoutMode;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_13 = createStyles.createStyles({
   activityContainer: { flex: 1 },
   wrapper: { position: "absolute", left: "50%", top: "50%" },
@@ -119,7 +119,7 @@ export default function VoicePanelSecondaryPIPContent() {
   VoicePanelSecondaryPIPContentTsx1.__workletHash = 16590500926098;
   VoicePanelSecondaryPIPContentTsx1.__initData = tmp8;
   let tmp12 = null != connectedEmbeddedActivity;
-  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     VoicePanelSecondaryPIPContentTsx1,
   );
   if (tmp12) {
@@ -135,7 +135,7 @@ export default function VoicePanelSecondaryPIPContent() {
   if (tmp14) {
     pipOrientationLockState = framePipOrientationLockState;
   }
-  const obj6 = require("../../../../../_runtime/metro/01658__.js");
+  const obj6 = require("../../../../../_runtime/metro/01659__.js");
   const items5 = [
     closure_15,
     pIPState,
@@ -178,7 +178,7 @@ export default function VoicePanelSecondaryPIPContent() {
   VoicePanelSecondaryPIPContentTsx2.__closure = items6;
   VoicePanelSecondaryPIPContentTsx2.__workletHash = 3337225503971;
   VoicePanelSecondaryPIPContentTsx2.__initData = tmp16;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     VoicePanelSecondaryPIPContentTsx2,
   );
   if (!tmp12) {
@@ -201,7 +201,7 @@ export default function VoicePanelSecondaryPIPContent() {
     obj8.children = tmp23Result;
     obj8 = <tmp24 {...obj8} />;
     obj7.children = obj8;
-    jsx(_modDef1658.View, obj7);
+    jsx(_modDef1659.View, obj7);
   }
   const obj10 = {
     frameId: mainFrameId,
@@ -213,5 +213,5 @@ export default function VoicePanelSecondaryPIPContent() {
   tmp23Result = (
     <tmp frameId={mainFrameId} level={require("FrameStackLevel").FrameStackLevel.AboveAppContent} presentation={null} />
   );
-  const tmp2Result = require("../../../../../_runtime/metro/01658__.js");
+  const tmp2Result = require("../../../../../_runtime/metro/01659__.js");
 }

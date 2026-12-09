@@ -64,7 +64,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
-let createStyles = fn(5189);
+let createStyles = fn(5204);
 let closure_10 = createStyles.createStyles(() => {
   const obj = {
     container: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_12 },
@@ -76,7 +76,7 @@ let closure_10 = createStyles.createStyles(() => {
   obj.textContainer = { flex: 1, alignSelf: "center" };
   return obj;
 });
-createStyles = fn(5189);
+createStyles = fn(5204);
 let closure_13 = createStyles.createStyles((width) => {
   const obj = { preview: null, lockedOverlay: null };
   const size = {
@@ -147,7 +147,7 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
       let rounded = Math.floor(1.2 * previewSize);
     } else {
       rounded = previewSize;
-      if (memo.item.type === tmp9(2117).CollectiblesItemType.AVATAR_DECORATION) {
+      if (memo.item.type === tmp9(2118).CollectiblesItemType.AVATAR_DECORATION) {
         const _Math = Math;
         rounded = Math.floor(1.5 * previewSize);
       }
@@ -157,7 +157,7 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
     if (flag) {
       let obj3 = { style: tmp2.lockedOverlay, children: null };
       const obj4 = { size: "xs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-      obj3.children = closure_7(tmp9(6766).LockIcon, obj4);
+      obj3.children = closure_7(tmp9(6780).LockIcon, obj4);
       flag = closure_7(closure_5, obj3);
     }
     items1[1] = flag;

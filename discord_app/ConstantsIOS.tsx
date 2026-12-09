@@ -153,7 +153,6 @@ export const UpsellTypes = {
   ACTIVITIES: "activities",
   APP_ICONS: "app-icons",
   SOUNDBOARD: "soundboard",
-  CLIENT_THEMES: "client-themes",
   SCHEDULED_MESSAGES: "scheduled-messages",
   STREAM_HIGH_QUALITY: "stream-high-quality",
   SHOP_MEMBER_PRICING: "shop-member-pricing",

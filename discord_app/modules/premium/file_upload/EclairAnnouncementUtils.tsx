@@ -1,8 +1,7 @@
 // discord_app/modules/premium/file_upload/EclairAnnouncementUtils.tsx
 import util from "../../../intl/index.native.tsx";
 import PremiumConstants from "../PremiumConstants.tsx";
-import _modDef2980 from "NitroFileUpload.messages.js";
-import _modDef3012 from "Heron.messages.js";
+import _modDef3013 from "Heron.messages.js";
 import dismissible_content from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import DismissibleContentUnsafeUtils from "../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import FileSizeUtils from "../../../utils/FileSizeUtils.tsx";
@@ -23,18 +22,18 @@ export function getEclairAnnouncementCopy(SUBSCRIBER) {
     const obj2 = { title: null, body: null };
     const intl3 = util.intl;
     const obj3 = { maxSize: formatSizeResult };
-    obj2.title = intl3.formatToPlainString(_modDef3012.BZm6pe, obj3);
+    obj2.title = intl3.formatToPlainString(_modDef3013.BZm6pe, obj3);
     const intl4 = util.intl;
     const obj4 = { maxSize: formatSizeResult };
-    obj2.body = intl4.formatToPlainString(_modDef3012.IEqWmf, obj4);
+    obj2.body = intl4.formatToPlainString(_modDef3013.IEqWmf, obj4);
     let obj5 = obj2;
   } else {
     obj5 = { title: null, body: null };
     const intl = util.intl;
-    obj5.title = intl.string(_modDef2980["Uty2/X"]);
+    obj5.title = intl.string(_modDef3013.p7a7oc);
     const intl2 = util.intl;
     const obj6 = { maxSize: formatSizeResult };
-    obj5.body = intl2.formatToPlainString(_modDef3012.Z8GK4c, obj6);
+    obj5.body = intl2.formatToPlainString(_modDef3013.Z8GK4c, obj6);
   }
   return obj5;
 }

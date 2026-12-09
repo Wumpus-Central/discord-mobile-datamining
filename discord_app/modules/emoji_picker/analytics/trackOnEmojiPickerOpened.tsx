@@ -1,6 +1,7 @@
 // discord_app/modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx
 import EmojiUtilsDefault from "../../../utils/EmojiUtils.tsx";
 import AppAnalyticsUtilsDefault from "../../app_analytics/AppAnalyticsUtils.tsx";
+import ExpressionPickerSession from "../../expression_picker/ExpressionPickerSession.tsx";
 import useTopAndNewlyAddedEmojis from "../hooks/useTopAndNewlyAddedEmojis.tsx";
 import useEmojiHotrail from "../hooks/useEmojiHotrail.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -10,7 +11,7 @@ import SelectedChannelStore from "../../../stores/SelectedChannelStore.tsx";
 
 require = fn;
 function trackOnEmojiPickerOpened(current) {
-  ({ intention, analyticsObject } = current);
+  ({ intention, analyticsObject, extraProperties } = current);
   ({ containerWidth, rowSize, isBurstReaction } = current);
   const channel = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
   let guildId;
@@ -78,6 +79,7 @@ function trackOnEmojiPickerOpened(current) {
     tmp16 = obj5;
   }
   const merged1 = Object.assign(tmp16);
+  const merged2 = Object.assign(extraProperties);
   obj6.trackWithMetadata(EXPRESSION_PICKER_OPENED, {
     width: containerWidth,
     tab: ExpressionPickerViewType.EMOJI,
@@ -145,7 +147,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const EmojiIntention = fn(1392).EmojiIntention;
 const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx");
+let result = size.fileFinishedImporting("modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx");
 
 export default trackOnEmojiPickerOpened;
 export function useTrackOnEmojiPickerOpenedForReactions(arg0) {
@@ -153,6 +155,9 @@ export function useTrackOnEmojiPickerOpenedForReactions(arg0) {
   const effect = noop.useEffect(() => {
     if (ref.current.intention === EmojiIntention.REACTION) {
       trackOnEmojiPickerOpened(tmp.current);
+      const obj2 = { location: ExpressionPickerSession.REACTION_PICKER_SESSION_LOCATION, locationObject: tmp2 };
+      const result = ExpressionPickerSession.beginExpressionPickerSession(ExpressionPickerViewType.EMOJI, obj2);
+      return ExpressionPickerSession.endExpressionPickerSession;
     }
   }, []);
 }

@@ -1,7 +1,7 @@
 // discord_app/modules/quests/native/PlayableGameScreen.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import Link from "../../../../_runtime/01506_Link.js";
+import Link from "../../../../_runtime/01507_Link.js";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
 import useAlertStore from "../../../design/components/AlertModal/native/useAlertStore.native.tsx";
 import AlertModal from "../../../design/components/AlertModal/native/AlertModal.native.tsx";
@@ -241,12 +241,12 @@ function PlayableGameScreenBody(navigation) {
 }
 const View = fn(17).View;
 const ThemeTypes = fn(1071).ThemeTypes;
-const FramesConstants = fn(5385);
+const FramesConstants = fn(5399);
 ({ FrameLayoutModes: closure_9, isLaunched: closure_10 } = FramesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let c13 = "playable-leave-game-confirm";
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_14 = createStyles.createStyles((paddingTop) => {
   const obj = {
     container: { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST },

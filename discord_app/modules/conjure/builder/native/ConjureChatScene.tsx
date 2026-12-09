@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef4340 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4345 from "../../intl/ConjureUntranslated.messages.js";
 import NavigationRouteUtils from "../../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import RootNavigationRef from "../../../main_tabs_v2/RootNavigationRef.native.tsx";
 import getURLForApplicationDefault from "../../../activities/getURLForApplication.tsx";
@@ -98,14 +98,14 @@ function ExitOnBackPress(onExit) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, Keyboard: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-let ConjureConnectionStore = fn(7804);
+let ConjureConnectionStore = fn(7819);
 ({ closeConnection: closure_11, openConjureBuilder: closure_12 } = ConjureConnectionStore);
 let ConjureConnectionStore = ConjureConnectionStore_mod;
-const canRemixProject = fn(5373).canRemixProject;
-const isLaunched = fn(5385).isLaunched;
+const canRemixProject = fn(5387).canRemixProject;
+const isLaunched = fn(5399).isLaunched;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_22 = createStyles.createStyles((paddingBottom) => {
   const obj = {
     content: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingBottom },
@@ -113,7 +113,6 @@ let closure_22 = createStyles.createStyles((paddingBottom) => {
     centered: null,
     listError: null,
     segments: null,
-    addBotBanner: null,
     panes: null,
     pane: null,
     chatPane: null,
@@ -134,14 +133,6 @@ let closure_22 = createStyles.createStyles((paddingBottom) => {
     borderBottomWidth: 1,
     borderBottomColor: nativeDefault.colors.STANDALONE_CHANNEL_HEADER_BORDER,
   };
-  const obj6 = {
-    paddingHorizontal: nativeDefault.space.PX_16,
-    paddingTop: nativeDefault.space.PX_4,
-    paddingBottom: nativeDefault.space.PX_8,
-    borderBottomWidth: 1,
-    borderBottomColor: nativeDefault.colors.STANDALONE_CHANNEL_HEADER_BORDER,
-  };
-  obj.addBotBanner = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 };
   obj.panes = { flex: 1, overflow: "hidden" };
   obj.pane = { flex: 1 };
   obj.chatPane = { flex: 1, paddingBottom };
@@ -170,6 +161,7 @@ export default function ConjureChatScene(guildId) {
   let stateFromStores;
   previewAppId = undefined;
   let stateFromStores1;
+  let isLoading;
   let stateFromStores3;
   let stateFromStores4;
   let availability;
@@ -182,52 +174,50 @@ export default function ConjureChatScene(guildId) {
   let setAppChannel;
   let view;
   let setView;
-  c19 = undefined;
-  let callback;
-  c21 = undefined;
-  let conjurePreviewAddBotPrompt;
+  c20 = undefined;
+  let onAddBot;
+  c22 = undefined;
   closure_23 = undefined;
   closure_24 = undefined;
+  closure_25 = undefined;
   let canAnnotate;
-  c26 = undefined;
-  let flag;
-  let callback1;
+  c27 = undefined;
   let memo1;
   let memo2;
-  c31 = undefined;
-  closure_32 = undefined;
+  c30 = undefined;
+  closure_31 = undefined;
   let num2;
   let activeIndex;
   let setActiveIndex;
-  closure_36 = undefined;
+  closure_35 = undefined;
   let canShare;
-  let stateFromStores5;
   let stateFromStores6;
+  let stateFromStores7;
   projectGuildId = undefined;
-  let callback3;
+  let callback2;
   let memo5;
+  let callback3;
   let callback4;
   let callback5;
   let callback6;
+  closure_46 = undefined;
   let callback7;
-  closure_47 = undefined;
   let callback8;
-  let callback9;
   let conjureDebugPaneEnabled;
   let isConjureMcpUiEnabled;
-  let callback10;
+  let callback9;
   let customId;
-  closure_54 = undefined;
-  let callback11;
+  closure_53 = undefined;
+  let callback10;
   onExit = undefined;
+  let callback11;
   let callback12;
-  let callback13;
-  let stateFromStores7;
+  let stateFromStores8;
   let preview;
   let conjureRemoveTarget;
   let isFocused;
-  let stateFromStores8;
-  closure_65 = undefined;
+  let stateFromStores9;
+  closure_64 = undefined;
   let intl = _require;
   let stringResult1 = dependencyMap;
   ({ entryPoint, onExit } = guildId);
@@ -235,17 +225,17 @@ export default function ConjureChatScene(guildId) {
   const context = previewAppId.useContext(ConjureGlobalScreenContextDefault);
   asyncGeneratorStep = tmp5;
   const bottom = useSafeAreaInsetsDefault().bottom;
-  let tmp152Result16 = conjurePreviewAddBotPrompt(bottom);
+  let tmp150Result14 = c22(bottom);
   const tmp7 = useAnimatedKeyboardHeightDefault();
   let obj = require("useNavigation");
   [tmp10, tmp11] = stateFromStores(previewAppId.useState(0), 2);
   const tmp9 = stateFromStores(previewAppId.useState(0), 2);
-  items = [closure_24, require("../../../../../_runtime/metro/01711__.js").scheduleOnRN, tmp11, bottom];
+  items = [closure_24, require("../../../../../_runtime/metro/01712__.js").scheduleOnRN, tmp11, bottom];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   [tmp12, tmp13, tmp14, tmp15] = items;
-  const obj4 = { onEnd: null };
+  let obj4 = { onEnd: null };
   class ConjureChatSceneTsx1 {
     constructor(arg0) {
       tmp = closure_0(closure_1, Math.max(0, guildId.height - closure_2));
@@ -260,7 +250,7 @@ export default function ConjureChatScene(guildId) {
   let items2 = [bottom];
   require("KeyboardChatScrollView").useKeyboardHandler(obj4, items2);
   let obj3 = require("KeyboardChatScrollView");
-  const items3 = [appChannel];
+  const items3 = [setFrameSurface];
   const items4 = [projectId];
   stateFromStores = intl(504).useStateFromStores(
     items3,
@@ -274,9 +264,9 @@ export default function ConjureChatScene(guildId) {
     items4,
   );
   const intlResult = intl(504);
-  const trackConjureBuilderOpened = intl(18911).useTrackConjureBuilderOpened(projectId, entryPoint);
-  const intlResult1 = intl(18911);
-  const items5 = [appChannel];
+  const trackConjureBuilderOpened = intl(18961).useTrackConjureBuilderOpened(projectId, entryPoint);
+  const intlResult1 = intl(18961);
+  const items5 = [setFrameSurface];
   const items6 = [projectId];
   const stateFromStoresObject = intl(504).useStateFromStoresObject(
     items5,
@@ -324,7 +314,7 @@ export default function ConjureChatScene(guildId) {
   );
   ({ projectExists, projectName, projectGuildId, previewAppId } = stateFromStoresObject);
   const intlResult2 = intl(504);
-  const items7 = [appChannel];
+  const items7 = [setFrameSurface];
   const items8 = [projectId];
   stateFromStores1 = intl(504).useStateFromStores(
     items7,
@@ -338,7 +328,7 @@ export default function ConjureChatScene(guildId) {
     items8,
   );
   const intlResult3 = intl(504);
-  const items9 = [appChannel];
+  const items9 = [setFrameSurface];
   const items10 = [guildId, null != context];
   let tmp22 =
     intl(504).useStateFromStores(
@@ -368,7 +358,7 @@ export default function ConjureChatScene(guildId) {
     tmp22 = tmp23;
   }
   const intlResult4 = intl(504);
-  const items11 = [appChannel, setFrameSurface];
+  const items11 = [setFrameSurface, frameSurfaceOptions];
   const items12 = [projectId];
   const stateFromStores2 = intl(504).useStateFromStores(
     items11,
@@ -393,9 +383,9 @@ export default function ConjureChatScene(guildId) {
     install_scope = null;
   }
   const intlResult5 = intl(504);
-  const intlResult6 = intl(7614);
-  const tmp27 = previewAppId;
-  const items13 = [view];
+  isLoading = intl(7628).useApplication(previewAppId).isLoading;
+  const intlResult6 = intl(7628);
+  const items13 = [setAppChannel];
   const items14 = [projectId];
   stateFromStores3 = intl(504).useStateFromStores(
     items13,
@@ -417,8 +407,7 @@ export default function ConjureChatScene(guildId) {
     stateFromStores3 = preview_app_channels;
   }
   const intlResult7 = intl(504);
-  const tmp28 = view;
-  const items15 = [tmp28];
+  const items15 = [setAppChannel];
   const items16 = [projectId];
   stateFromStores4 = intl(504).useStateFromStores(
     items15,
@@ -436,6 +425,24 @@ export default function ConjureChatScene(guildId) {
     items16,
   );
   const intlResult8 = intl(504);
+  const items17 = [setAppChannel];
+  const items18 = [projectId];
+  const stateFromStores5 = intl(504).useStateFromStores(
+    items17,
+    () => {
+      const publishStatus = ConjurePublishStatusStore.getPublishStatus(c1);
+      let surface;
+      if (publishStatus != null) {
+        surface = publishStatus.surface;
+      }
+      if (surface == null) {
+        surface = null;
+      }
+      return surface;
+    },
+    items18,
+  );
+  const intlResult9 = intl(504);
   let obj5 = {
     applicationId: previewAppId,
     previewApplicationId: previewAppId,
@@ -471,7 +478,7 @@ export default function ConjureChatScene(guildId) {
   obj5.testAppAuthorizationMissing = true === prop2;
   obj5.previewAppChannels = stateFromStores3;
   obj5.previewViews = stateFromStores4;
-  const conjurePreviewMode = intl(18912).useConjurePreviewMode(obj5);
+  const conjurePreviewMode = intl(18962).useConjurePreviewMode(obj5);
   availability = conjurePreviewMode.availability;
   activeMode = conjurePreviewMode.activeMode;
   setMode = conjurePreviewMode.setMode;
@@ -483,20 +490,20 @@ export default function ConjureChatScene(guildId) {
   view = conjurePreviewMode.view;
   setView = conjurePreviewMode.setView;
   ({ frameLaunchParams, widgetApplicationId, isResolving } = conjurePreviewMode);
-  const intlResult9 = intl(18912);
-  const conjurePreviewModeRequests = intl(15092).useConjurePreviewModeRequests(projectId, (arg0) => {
+  const intlResult10 = intl(18962);
+  const conjurePreviewModeRequests = intl(15118).useConjurePreviewModeRequests(projectId, (arg0) => {
     const modes = availability.modes;
     if (modes.includes(arg0)) {
       setMode(arg0);
     }
   });
-  const intlResult10 = intl(15092);
-  const conjureTraceRequests = intl(18914).useConjureTraceRequests(projectId, () =>
+  const intlResult11 = intl(15118);
+  const conjureTraceRequests = intl(18964).useConjureTraceRequests(projectId, () =>
     _undefined.push(conjureStandaloneScenes.ConjureScreenScenes.DEBUG, { projectId }),
   );
-  const intlResult11 = intl(18914);
-  [tmp40, c19] = stateFromStores(previewAppId.useState(null), 2);
-  const items17 = [projectId, null != context, stateFromStores1];
+  const intlResult12 = intl(18964);
+  [tmp41, c20] = stateFromStores(previewAppId.useState(null), 2);
+  const items19 = [projectId, null != context, stateFromStores1];
   const effect = obj2.useEffect(() => {
     if (!stateFromStores1) {
       if (closure_3) {
@@ -506,14 +513,14 @@ export default function ConjureChatScene(guildId) {
       }
       const project = ConjureActionCreators.getProject(c1);
       project.then(
-        () => closure_1_19(projectId),
+        () => closure_1_20(projectId),
         () => {},
       );
     }
-  }, items17);
-  const tmp42 = null != previewAppId && null != getURLForApplicationDefault(previewAppId);
-  const items18 = [projectId, guildId];
-  callback = obj2.useCallback(
+  }, items19);
+  const tmp43 = null != previewAppId && null != getURLForApplicationDefault(previewAppId);
+  const items20 = [projectId, guildId];
+  onAddBot = obj2.useCallback(
     asyncGeneratorStep(async () => {
       if (dependencyMap === 2) {
         dependencyMap = 3;
@@ -541,7 +548,7 @@ export default function ConjureChatScene(guildId) {
             } else {
               v1 = 1;
               dependencyMap = 1;
-              const obj5 = { value: tmp4(18916).retryConjurePreviewBot(v1, tmp4), done: false };
+              const obj5 = { value: tmp4(18966).retryConjurePreviewBot(v1, tmp4), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -555,9 +562,9 @@ export default function ConjureChatScene(guildId) {
             if (!value) {
               const obj7 = { text: null, variant: "critical" };
               const intl = tmp4(1113).intl;
-              obj7.text = intl.string(v1(4340).ThLkCA);
-              v1(5902).open("CONJURE_PREVIEW_BOT_INSTALL_FAILED", obj7);
-              const obj = v1(5902);
+              obj7.text = intl.string(v1(4345).ThLkCA);
+              v1(5916).open("CONJURE_PREVIEW_BOT_INSTALL_FAILED", obj7);
+              const obj = v1(5916);
             }
             dependencyMap = 3;
             return { value: "JSON", done: null };
@@ -568,97 +575,108 @@ export default function ConjureChatScene(guildId) {
         }
       }
     }),
-    items18,
+    items20,
   );
+  const tmp45 = asyncGeneratorStep;
   const tmp8Result = stateFromStores(previewAppId.useState(null), 2);
-  [tmp47, tmp48] = stateFromStores(previewAppId.useState(true), 2);
-  c21 = tmp48;
-  const tmp8Result6 = stateFromStores(previewAppId.useState(true), 2);
-  [tmp50, tmp51] = stateFromStores(previewAppId.useState(false), 2);
-  let tmp52 = null;
+  [tmp48, tmp49] = stateFromStores(previewAppId.useState(true), 2);
+  c22 = tmp49;
+  const tmp8Result5 = stateFromStores(previewAppId.useState(true), 2);
+  [tmp51, tmp52] = stateFromStores(previewAppId.useState(false), 2);
+  let tmp53 = null;
   if (null != stateFromStores2) {
-    tmp52 = tmp43;
+    tmp53 = tmp44;
   }
-  const tmp8Result7 = stateFromStores(previewAppId.useState(false), 2);
-  [tmp54, tmp55] = stateFromStores(previewAppId.useState(tmp52), 2);
-  const tmp8Result8 = stateFromStores(previewAppId.useState(tmp52), 2);
-  [tmp57, tmp58] = stateFromStores(previewAppId.useState(null), 2);
-  const tmp8Result10 = stateFromStores(previewAppId.useState(projectId), 2);
-  if (tmp8Result10[0] !== projectId) {
-    tmp8Result10[1](projectId);
-    tmp48(true);
-    tmp51(false);
-    tmp55(null);
-    tmp58(null);
+  const tmp8Result6 = stateFromStores(previewAppId.useState(false), 2);
+  [tmp55, tmp56] = stateFromStores(previewAppId.useState(tmp53), 2);
+  const tmp8Result8 = stateFromStores(previewAppId.useState(projectId), 2);
+  if (tmp8Result8[0] !== projectId) {
+    tmp8Result8[1](projectId);
+    tmp49(true);
+    tmp52(false);
+    tmp56(null);
   }
-  let tmp65 = tmp43;
+  let tmp62 = 0 === availability.modes.length;
+  if (tmp62) {
+    let tmp63 = "automod" === stateFromStores5;
+    if (!tmp63) {
+      let tmp64 = null == stateFromStores5;
+      if (tmp64) {
+        let hasItem;
+        if (stateFromStores != null) {
+          const preview_supported_surfaces = stateFromStores.preview_supported_surfaces;
+          if (preview_supported_surfaces != null) {
+            hasItem = preview_supported_surfaces.includes(intl(5388).ConjureSupportedSurface.AUTOMOD);
+          }
+        }
+        tmp64 = true === hasItem;
+      }
+      tmp63 = tmp64;
+    }
+    tmp62 = tmp63;
+  }
+  closure_23 = tmp66;
+  let tmp67 = tmp44;
   if (true === preview_ready) {
-    tmp65 = null != previewAppId;
+    tmp67 = null != previewAppId;
   }
-  if (tmp65) {
-    tmp65 = !isResolving;
-  }
-  if (tmp65) {
-    tmp65 = availability.modes.length > 0;
-  }
-  const tmp8Result9 = stateFromStores(previewAppId.useState(null), 2);
-  conjurePreviewAddBotPrompt = intl(18917).useConjurePreviewAddBotPrompt(projectId, guildId);
   if (tmp67) {
-    tmp58(conjurePreviewAddBotPrompt.prompt.id);
-    tmp48(false);
+    tmp67 = !isResolving;
   }
-  let tmp70 = tmp65;
-  if (tmp65) {
-    tmp70 = !tmp47;
+  if (tmp67) {
+    tmp67 = tmp66;
   }
-  closure_23 = tmp70;
-  const intlResult12 = intl(18917);
-  tmp67 = null != conjurePreviewAddBotPrompt && tmp65 && conjurePreviewAddBotPrompt.prompt.id !== tmp57;
-  const conjureAgentNeedsPreview = intl(18919).useConjureAgentNeedsPreview(projectId);
-  const intlResult13 = intl(18919);
-  const conjureMoveSettlingState = intl(10769).useConjureMoveSettlingState(projectId);
-  const tmp73 = useConjurePreviewBotDefault(stateFromStores, stateFromStores2, activeMode);
-  closure_24 = tmp73;
-  let hasItem = tmp65;
-  if (tmp65) {
-    hasItem = tmp42;
+  let tmp68 = tmp67;
+  if (tmp67) {
+    tmp68 = !tmp48;
   }
-  if (hasItem) {
+  closure_24 = tmp68;
+  const tmp8Result7 = stateFromStores(previewAppId.useState(tmp53), 2);
+  const conjureAgentNeedsPreview = intl(18967).useConjureAgentNeedsPreview(projectId);
+  const intlResult13 = intl(18967);
+  const conjureMoveSettlingState = intl(10782).useConjureMoveSettlingState(projectId);
+  const tmp71 = useConjurePreviewBotDefault(stateFromStores, stateFromStores2, activeMode);
+  closure_25 = tmp71;
+  let hasItem1 = tmp67;
+  if (tmp67) {
+    hasItem1 = tmp43;
+  }
+  if (hasItem1) {
     let modes = availability.modes;
-    hasItem = modes.includes("frame");
+    hasItem1 = modes.includes("frame");
   }
-  if (hasItem) {
-    hasItem = "settling" !== conjureMoveSettlingState;
+  if (hasItem1) {
+    hasItem1 = "settling" !== conjureMoveSettlingState;
   }
-  if (hasItem) {
-    hasItem = !tmp73;
+  if (hasItem1) {
+    hasItem1 = !tmp71;
   }
-  let tmp75 = hasItem;
-  if (hasItem) {
-    tmp75 = tmp70;
+  let tmp73 = hasItem1;
+  if (hasItem1) {
+    tmp73 = tmp68;
+  }
+  if (tmp73) {
+    tmp73 = "frame" === activeMode;
+  }
+  canAnnotate = tmp73;
+  if (hasItem1) {
+    let tmp74 = tmp51;
+    if (!tmp51) {
+      tmp74 = tmp73;
+    }
+    if (!tmp74) {
+      tmp74 = conjureAgentNeedsPreview;
+    }
+    hasItem1 = tmp74;
+  }
+  let tmp75 = hasItem1;
+  if (hasItem1) {
+    tmp75 = !tmp51;
   }
   if (tmp75) {
-    tmp75 = "frame" === activeMode;
+    tmp52(true);
   }
-  canAnnotate = tmp75;
-  if (hasItem) {
-    let tmp76 = tmp50;
-    if (!tmp50) {
-      tmp76 = tmp75;
-    }
-    if (!tmp76) {
-      tmp76 = conjureAgentNeedsPreview;
-    }
-    hasItem = tmp76;
-  }
-  let tmp77 = hasItem;
-  if (hasItem) {
-    tmp77 = !tmp50;
-  }
-  if (tmp77) {
-    tmp51(true);
-  }
-  const intlResult14 = intl(10769);
+  const intlResult14 = intl(10782);
   let obj6 = { installScope: install_scope, previewReady: true === preview_ready, integrationInstalled: null };
   let prop3;
   if (stateFromStores2 != null) {
@@ -668,67 +686,32 @@ export default function ConjureChatScene(guildId) {
     prop3 = null;
   }
   obj6.integrationInstalled = prop3;
-  let result = intl(10775).previewBotInstallBlocksMode(activeMode, obj6);
-  c26 = result;
-  flag = undefined;
-  if (conjurePreviewAddBotPrompt != null) {
-    flag = conjurePreviewAddBotPrompt.adding;
-  }
-  if (flag == null) {
-    flag = false;
-  }
-  if (!flag) {
-    flag = intlResult6.useApplication(tmp27).isLoading;
-  }
-  const items19 = [conjurePreviewAddBotPrompt];
-  callback1 = obj2.useCallback(
-    tmp44(function* () {
-      if (conjurePreviewAddBotPrompt != null) {
-        const onAddBotResult = conjurePreviewAddBotPrompt.onAddBot();
-      }
-      yield onAddBotResult;
-      if (1 === tmp7) {
-        dependencyMap = 0;
-        const obj7 = { text: null, variant: "critical" };
-        const intl = tmp3(1113).intl;
-        obj7.text = intl.string(v2(4340)["Cf+Xxg"]);
-        v2(5902).open("CONJURE_BOT_PERMISSIONS_ALLOW_FAILED", obj7);
-        c3 = 3;
-        v2(5902);
-      } else if (arg0 === 1) {
-        c3 = 3;
-        throw value;
-      } else if (arg0 !== 2) {
-        dependencyMap = 0;
-      }
-      return value;
-    }),
-    items19,
-  );
-  const items20 = [flag, conjurePreviewAddBotPrompt, tmp73, result, callback, callback1];
+  let result = intl(10789).previewBotInstallBlocksMode(activeMode, obj6);
+  c27 = result;
+  const items21 = [tmp71, result, onAddBot, isLoading];
   const memo = obj2.useMemo(() => {
     let tmp = null;
-    if (c26) {
-      const obj = { onAddBot: null != conjurePreviewAddBotPrompt ? callback1 : callback, loading: null };
-      let tmp3 = flag;
-      if (!flag) {
-        tmp3 = closure_24;
+    if (c27) {
+      const obj = { onAddBot, loading: null };
+      let tmp3 = isLoading;
+      if (!isLoading) {
+        tmp3 = closure_25;
       }
       obj.loading = tmp3;
       tmp = obj;
     }
     return tmp;
-  }, items20);
-  const intlResult15 = intl(10775);
-  const items21 = [canAnnotate, tmp70, , ,];
-  let tmp83 = tmp70;
-  if (tmp70) {
-    tmp83 = "bot" === activeMode;
+  }, items21);
+  const intlResult15 = intl(10789);
+  const items22 = [closure_25, tmp68, , ,];
+  let tmp80 = tmp68;
+  if (tmp68) {
+    tmp80 = "bot" === activeMode;
   }
-  items21[2] = tmp83;
-  items21[3] = tmp7;
-  items21[4] = bottom;
-  [tmp84, tmp85, tmp86, tmp87, tmp88] = items21;
+  items22[2] = tmp80;
+  items22[3] = tmp7;
+  items22[4] = bottom;
+  [tmp81, tmp82, tmp83, tmp84, tmp85] = items22;
   class ConjureChatSceneTsx2 {
     constructor() {
       paddingBottom = 0;
@@ -746,17 +729,17 @@ export default function ConjureChatScene(guildId) {
       return { paddingBottom };
     }
   }
-  const items22 = [tmp85, tmp86, tmp87, tmp88];
-  ConjureChatSceneTsx2.__closure = items22;
+  const items23 = [tmp82, tmp83, tmp84, tmp85];
+  ConjureChatSceneTsx2.__closure = items23;
   ConjureChatSceneTsx2.__workletHash = 8818171941973;
-  ConjureChatSceneTsx2.__initData = tmp84;
-  const animatedStyle = intl(1658).useAnimatedStyle(ConjureChatSceneTsx2);
-  const intlResult16 = intl(1658);
-  const items23 = [c26, tmp70, tmp7, bottom];
+  ConjureChatSceneTsx2.__initData = tmp81;
+  const animatedStyle = intl(1659).useAnimatedStyle(ConjureChatSceneTsx2);
+  const intlResult16 = intl(1659);
+  const items24 = [canAnnotate, tmp68, tmp7, bottom];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
-  [tmp90, tmp91, tmp92, tmp93] = items23;
+  [tmp87, tmp88, tmp89, tmp90] = items24;
   class ConjureChatSceneTsx3 {
     constructor() {
       num = 0;
@@ -774,37 +757,37 @@ export default function ConjureChatScene(guildId) {
       return obj;
     }
   }
-  const items24 = [tmp91, tmp92, tmp93];
-  ConjureChatSceneTsx3.__closure = items24;
+  const items25 = [tmp88, tmp89, tmp90];
+  ConjureChatSceneTsx3.__closure = items25;
   ConjureChatSceneTsx3.__workletHash = 6849996535358;
-  ConjureChatSceneTsx3.__initData = tmp90;
-  const items25 = [availability.modes, frameSurfaceOptions, stateFromStores3, stateFromStores4];
-  const animatedStyle1 = intl(1658).useAnimatedStyle(ConjureChatSceneTsx3);
+  ConjureChatSceneTsx3.__initData = tmp87;
+  const items26 = [availability.modes, frameSurfaceOptions, stateFromStores3, stateFromStores4];
+  const animatedStyle1 = intl(1659).useAnimatedStyle(ConjureChatSceneTsx3);
   memo1 = obj2.useMemo(
     () =>
       conjurePreviewTargets.previewTargets(availability.modes, frameSurfaceOptions, stateFromStores3, stateFromStores4),
-    items25,
-  );
-  const items26 = [activeMode, frameSurface, appChannel, view];
-  memo2 = obj2.useMemo(
-    () => conjurePreviewTargets.activePreviewTarget(activeMode, frameSurface, appChannel, view),
     items26,
   );
+  const items27 = [activeMode, frameSurface, appChannel, view];
+  memo2 = obj2.useMemo(
+    () => conjurePreviewTargets.activePreviewTarget(activeMode, frameSurface, appChannel, view),
+    items27,
+  );
   let intl2 = intl(1113).intl;
-  const stringResult = intl2.string(_modDef4340["N+VA1J"]);
-  c31 = stringResult;
-  const items27 = [memo2, availability.modes.length, stringResult, tmp70];
+  const stringResult = intl2.string(_modDef4345["N+VA1J"]);
+  c30 = stringResult;
+  const items28 = [memo2, availability.modes.length > 0 || tmp62, stringResult, tmp68];
   const memo3 = obj2.useMemo(() => {
     const obj = { id: "chat", label: null, page: null };
     let obj2 = require;
     let obj3 = dependencyMap;
     const intl = util.intl;
     let string = intl.string;
-    obj.label = string(_modDef4340["1HH2p9"]);
+    obj.label = string(_modDef4345["1HH2p9"]);
     items = [obj];
-    if (availability.modes.length > 0) {
-      if (!closure_23) {
-        let previewTargetLabel = c31;
+    if (closure_23) {
+      if (!closure_24) {
+        let previewTargetLabel = c30;
         obj3 = { id: "preview", label: previewTargetLabel, page: null };
         const items1 = [obj3];
       } else {
@@ -817,51 +800,51 @@ export default function ConjureChatScene(guildId) {
       HermesBuiltin.arraySpread(items2, 1);
       return items;
     }
-  }, items27);
-  let tmp99 = null != memo2;
-  const callback2 = obj2.useCallback((arg0) => {
+  }, items28);
+  let tmp96 = null != memo2;
+  const callback1 = obj2.useCallback((arg0) => {
     metroImportDefault.dismiss();
     _undefined2(0 === arg0);
   }, []);
-  if (tmp99) {
-    tmp99 = memo1.length > 1;
+  if (tmp96) {
+    tmp96 = memo1.length > 1;
   }
-  closure_32 = tmp99;
-  const items28 = [memo2, tmp99, stringResult, tmp70, setAppChannel, setFrameSurface, setMode, setView, memo1];
+  closure_31 = tmp96;
+  const items29 = [memo2, tmp96, stringResult, tmp68, setAppChannel, setFrameSurface, setMode, setView, memo1];
   let first = availability.modes[0];
-  let tmp102 = null != stateFromStores2;
+  let tmp99 = null != stateFromStores2;
   const memo4 = obj2.useMemo(() => {
     let tmp;
     if (null != memo2) {
       let tmp3;
-      if (closure_23) {
-        tmp3 = c31;
+      if (closure_24) {
+        tmp3 = c30;
       }
       const obj = { prefix: tmp3, renderTrailingIcon: null, menuLabel: null, onShowMenu: null };
       let fn;
-      if (closure_23) {
-        if (closure_32) {
-          fn = (color) => closure_1_19(closure_1_0(12852).ChevronSmallDownIcon, { size: "xs", color });
+      if (closure_24) {
+        if (closure_31) {
+          fn = (color) => setView(closure_1_0(12878).ChevronSmallDownIcon, { size: "xs", color });
         }
       }
       obj.renderTrailingIcon = fn;
       const intl = util.intl;
-      obj.menuLabel = intl.string(_modDef4340.I2ucou);
+      obj.menuLabel = intl.string(_modDef4345.I2ucou);
       let fn2;
-      if (closure_32) {
+      if (closure_31) {
         fn2 = () =>
-          c1(18922)({
+          c1(18970)({
             targets,
             target,
             onChange(mode) {
-              const previewTarget = closure_2_0(18920).selectPreviewTarget(
+              const previewTarget = closure_2_0(18968).selectPreviewTarget(
                 mode,
-                closure_1_11,
-                closure_1_14,
-                closure_1_16,
-                closure_1_18,
+                closure_1_12,
+                closure_1_15,
+                closure_1_17,
+                closure_1_19,
               );
-              closure_1_21(false);
+              closure_1_22(false);
             },
           });
       }
@@ -871,63 +854,69 @@ export default function ConjureChatScene(guildId) {
       tmp = obj2;
     }
     return tmp;
-  }, items28);
-  if (tmp102) {
-    tmp102 = tmp43 !== tmp54;
+  }, items29);
+  if (tmp99) {
+    tmp99 = tmp44 !== tmp55;
   }
-  if (tmp102) {
-    if (tmp103) {
-      setMode(first);
-      tmp48(false);
+  if (tmp99) {
+    let tmp100 = false === tmp55 && tmp44;
+    if (tmp100) {
+      tmp100 = null != first || tmp62;
+      const tmp101 = null != first || tmp62;
     }
-    tmp55(tmp43);
-    tmp103 = false === tmp54 && tmp43 && null != first;
+    if (tmp100) {
+      if (null != first) {
+        setMode(first);
+      }
+      tmp49(false);
+    }
+    tmp56(tmp44);
   }
-  const intlResult17 = intl(1658);
-  const intlResult18 = intl(9218);
+  const intlResult17 = intl(1659);
+  const intlResult18 = intl(9234);
   const segmentedControlState = intlResult18.useSegmentedControlState({
     items: memo3,
     pageWidth: useWindowDimensionsDefault().width - 2 * closure_23,
-    onSetActiveIndex: callback2,
+    onSetActiveIndex: callback1,
   });
-  if (tmp47) {
+  if (tmp48) {
     num2 = 0;
   } else {
     num2 = 1;
   }
   activeIndex = segmentedControlState.activeIndex;
   setActiveIndex = segmentedControlState.setActiveIndex;
-  const items29 = [num2, activeIndex, setActiveIndex];
+  const items30 = [num2, activeIndex, setActiveIndex];
   const effect1 = obj2.useEffect(() => {
     if (activeIndex.get() !== num2) {
       setActiveIndex(tmp, false);
     }
-  }, items29);
-  const items30 = [previewAppId];
+  }, items30);
+  const items31 = [previewAppId];
   const layoutEffect = obj2.useLayoutEffect(() => {
     if (null != previewAppId) {
       const result = ConjurePreviewActionCreators.setBuilderPreviewApplicationId(tmp);
       return () => closure_1_0(_undefined[44]).setBuilderPreviewApplicationId(null);
     }
-  }, items30);
-  const items31 = [previewAppId];
-  const effect2 = obj2.useEffect(() => (null != previewAppId ? () => c1(c2[45])(previewAppId) : undefined), items31);
+  }, items31);
+  const items32 = [previewAppId];
+  const effect2 = obj2.useEffect(() => (null != previewAppId ? () => c1(c2[45])(previewAppId) : undefined), items32);
   let obj7 = {
     items: memo3,
     pageWidth: useWindowDimensionsDefault().width - 2 * closure_23,
-    onSetActiveIndex: callback2,
+    onSetActiveIndex: callback1,
   };
   ({ publishOptions, publish, indicator, hint, text, pendingChanges } = useConjureNativePublishButtonDefault(
     projectId,
     guildId,
   ));
-  closure_36 = tmp3(18928)(projectId, publish, publishOptions);
-  const tmp111 = useConjureNativePublishButtonDefault(projectId, guildId);
-  canShare = tmp3(18955)(projectId).canShare;
-  const tmp112 = useIsConjureProjectLiveDefault(stateFromStores);
-  const items32 = [availability];
-  stateFromStores5 = intl(504).useStateFromStores(items32, () => {
-    const currentUser = availability.getCurrentUser();
+  closure_35 = tmp3(18976)(projectId, publish, publishOptions);
+  const tmp109 = useConjureNativePublishButtonDefault(projectId, guildId);
+  canShare = tmp3(19005)(projectId).canShare;
+  const tmp110 = useIsConjureProjectLiveDefault(stateFromStores);
+  const items33 = [stateFromStores4];
+  stateFromStores6 = intl(504).useStateFromStores(items33, () => {
+    const currentUser = stateFromStores4.getCurrentUser();
     let id;
     if (currentUser != null) {
       id = currentUser.id;
@@ -935,25 +924,25 @@ export default function ConjureChatScene(guildId) {
     return id;
   });
   const intlResult19 = intl(504);
-  const items33 = [frameSurfaceOptions];
-  const items34 = [projectId, stateFromStores5];
-  stateFromStores6 = intl(504).useStateFromStores(
-    items33,
-    () => ConjureConnectionStore.isAccessRefused(c1, stateFromStores5),
+  const items34 = [frameSurface];
+  const items35 = [projectId, stateFromStores6];
+  stateFromStores7 = intl(504).useStateFromStores(
     items34,
+    () => ConjureConnectionStore.isAccessRefused(c1, stateFromStores6),
+    items35,
   );
   if (projectGuildId == null) {
     projectGuildId = guildId;
   }
-  const items35 = [projectId, projectGuildId];
-  callback3 = obj2.useCallback(() => {
+  const items36 = [projectId, projectGuildId];
+  callback2 = obj2.useCallback(() => {
     const obj2 = {
       content: closure_2_19(ConjureSettingsSheetDefault, { projectId, guildId: projectGuildId, isPreview: true }),
       key: ConjureSettingsSheet.CONJURE_SETTINGS_SHEET_KEY,
     };
     ActionSheetActionCreators.showActionSheet(obj2);
-  }, items35);
-  const items36 = [guildId, navigation, null != context];
+  }, items36);
+  const items37 = [guildId, navigation, null != context];
   memo5 = obj2.useMemo(() => {
     if (closure_3) {
       function openHere(projectId) {
@@ -965,115 +954,175 @@ export default function ConjureChatScene(guildId) {
       );
     }
     return openHere;
-  }, items36);
-  const items37 = [guildId, memo5, stateFromStores];
-  callback4 = obj2.useCallback(() => {
+  }, items37);
+  const items38 = [guildId, memo5, stateFromStores];
+  callback3 = obj2.useCallback(() => {
     if (null != stateFromStores) {
       const obj2 = { key: ConjureRemixSheet.CONJURE_REMIX_SHEET_KEY, content: null };
       const obj3 = { project: tmp, currentGuildId, onRemixed: memo5 };
       obj2.content = closure_2_19(ConjureRemixSheetDefault, obj3);
       ActionSheetActionCreators.showActionSheet(obj2);
     }
-  }, items37);
-  const items38 = [callback4, projectId];
-  callback5 = obj2.useCallback(() => showConjureMoveProjectSheetDefault({ projectId, onMakeCopy: callback4 }), items38);
-  const items39 = [projectId];
-  callback6 = obj2.useCallback(() => openConjureShareSheetDefault({ projectId }), items39);
+  }, items38);
+  const items39 = [callback3, projectId];
+  callback4 = obj2.useCallback(() => showConjureMoveProjectSheetDefault({ projectId, onMakeCopy: callback3 }), items39);
   const items40 = [projectId];
-  callback7 = obj2.useCallback(() => {
+  callback5 = obj2.useCallback(() => openConjureShareSheetDefault({ projectId }), items40);
+  const items41 = [projectId];
+  callback6 = obj2.useCallback(() => {
     const obj2 = {
       key: ConjureConnectToolSheet.CONJURE_CONNECT_TOOL_SHEET_KEY,
       content: closure_2_19(ConjureConnectToolSheetDefault, { projectId }),
     };
     ActionSheetActionCreators.showActionSheet(obj2);
-  }, items40);
-  closure_47 = obj2.useRef(false);
-  _require = tmp44(function* (arg0) {
-    if (1 === tmp8) {
-      if (arg0 === 1) {
-        c7 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c7 = 3;
-        return { value, done: true };
-      } else if (ref.current) {
-        c7 = 3;
-      } else {
-        ref.current = true;
-        const obj8 = { text: null, icon: null };
-        const intl2 = closure_0(1113).intl;
-        obj8.text = intl2.string(projectId(4340).qqlUiW);
-        obj8.icon = closure_0(17142).UndoIcon;
-        projectId(5902).open("CONJURE_VERSION_RESTORING", obj8);
-        c5 = 2;
-        projectId(5902);
-        c6 = 4;
-        c7 = 1;
-        return { value: closure_0(19025).restoreSourceHistoryEntry(closure_1, closure_130_0.sha), done: false };
-      }
-    } else if (2 === tmp8) {
-      c5 = 0;
-      ref.current = false;
-      throw closure_4;
-    } else if (3 === tmp8) {
-      const intl = closure_0(1113).intl;
-      closure_0(5901).presentError(intl.string(projectId(4340)["PSdo+w"]));
-      c5 = 0;
-      ref.current = false;
+  }, items41);
+  closure_46 = obj2.useRef(false);
+  _require = tmp45(function* (arg0) {
+    if (c7 === 2) {
       c7 = 3;
-      return { value: undefined, done: true };
-    } else {
-      if (4 === tmp8) {
-        if (arg0 === 1) {
-          c7 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 0;
-          ref.current = false;
-          c7 = 3;
-          return { value, done: true };
-        } else {
-          c5 = 1;
-          const obj13 = { text: null, icon: null };
-          const intl3 = closure_0(1113).intl;
-          const obj16 = { title: null };
-          obj16.title = closure_0(19027).versionTitle(closure_130_0.subject).short;
-          obj13.text = intl3.formatToPlainString(projectId(4340).Z4n6LX, obj16);
-          obj13.icon = closure_0(17142).UndoIcon;
-          projectId(5902).open("CONJURE_VERSION_RESTORED", obj13);
-          closure_0(19027);
-          projectId(5902);
-        }
-      } else if (arg0 === 1) {
-        c7 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp7 === 3) {
+      if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        c5 = 0;
-        ref.current = false;
-        c7 = 3;
-        return { value, done: true };
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
-        closure_130_2 = value;
-        if (null != closure_130_2) {
-          closure_0(5901).presentError(closure_130_2);
-          closure_0(5901);
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c7 = 2;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_3 = tmp4;
+            closure_2 = tmp8;
+            closure_130_1 = undefined;
+            closure_130_0 = closure_0;
+            let tmp57 = closure_1;
+            if (closure_1 === undefined) {
+              tmp57 = null;
+            }
+            closure_130_1 = tmp57;
+            closure_130_2 = undefined;
+            c6 = 1;
+            c7 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          if (1 === tmp8) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              const obj6 = { value, done: true };
+              return obj6;
+            } else if (ref.current) {
+              c7 = 3;
+            } else {
+              ref.current = true;
+              c5 = 1;
+              const obj8 = { text: null, icon: null };
+              const intl2 = closure_0(1113).intl;
+              obj8.text = intl2.string(projectId(4345).qqlUiW);
+              obj8.icon = closure_0(17153).UndoIcon;
+              projectId(5916).open("CONJURE_VERSION_RESTORING", obj8);
+              c5 = 2;
+              const obj7 = projectId(5916);
+              c6 = 4;
+              c7 = 1;
+              const obj10 = {
+                value: closure_0(19076).restoreSourceHistoryEntry(closure_1, closure_130_0.sha),
+                done: false,
+              };
+              return obj10;
+            }
+          } else if (2 === tmp8) {
+            c5 = 0;
+            ref.current = false;
+            throw closure_4;
+          } else if (3 === tmp8) {
+            c5 = 1;
+            const intl = closure_0(1113).intl;
+            closure_0(5915).presentError(intl.string(projectId(4345)["PSdo+w"]));
+            c5 = 0;
+            ref.current = false;
+            c7 = 3;
+            const obj11 = { value: undefined, done: true };
+            return obj11;
+          } else {
+            if (4 === tmp8) {
+              if (arg0 === 1) {
+                c7 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c5 = 0;
+                ref.current = false;
+                c7 = 3;
+                const obj12 = { value, done: true };
+                return obj12;
+              } else {
+                c5 = 1;
+                const obj13 = { text: null, icon: null };
+                const intl3 = closure_0(1113).intl;
+                const obj16 = { title: null };
+                const obj15 = projectId(5916);
+                obj16.title = closure_0(19078).versionTitle(closure_130_0.subject).short;
+                obj13.text = intl3.formatToPlainString(projectId(4345).Z4n6LX, obj16);
+                obj13.icon = closure_0(17153).UndoIcon;
+                obj15.open("CONJURE_VERSION_RESTORED", obj13);
+                const obj18 = closure_0(19078);
+              }
+            } else if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 0;
+              ref.current = false;
+              c7 = 3;
+              const obj = { value, done: true };
+              return obj;
+            } else {
+              closure_130_2 = value;
+              if (null != closure_130_2) {
+                closure_0(5915).presentError(closure_130_2);
+                const obj14 = closure_0(5915);
+              }
+            }
+            c5 = 0;
+            ref.current = false;
+          }
+          c6 = 5;
+          c7 = 1;
+          const obj17 = {
+            value: closure_0(19079).rewindDataAfterVersionRestore(closure_1, closure_130_1),
+            done: false,
+          };
+          return obj17;
+        }
+      } catch (tmp58) {
+        closure_4 = tmp58;
+        if (tmp5 === c5) {
+          c7 = tmp3;
+          throw tmp58;
+        } else if (tmp2 === tmp60) {
+          c6 = tmp;
+        } else {
+          c6 = tmp3;
         }
       }
-      c5 = 0;
-      ref.current = false;
     }
-    yield closure_0(19028).rewindDataAfterVersionRestore(closure_1, closure_130_1);
-    closure_3 = tmp4;
-    closure_130_0 = closure_0;
-    let tmp57 = closure_1;
-    if (closure_1 === undefined) {
-      tmp57 = null;
-    }
-    closure_130_1 = tmp57;
-    return "formatToPlainString";
   });
-  const items41 = [projectId];
-  callback8 = obj2.useCallback(function () {
+  const items42 = [projectId];
+  callback7 = obj2.useCallback(function () {
     const self = this;
     const apply = closure_0.apply;
     if (typeof apply === "unknown") {
@@ -1082,45 +1131,45 @@ export default function ConjureChatScene(guildId) {
       applyArgumentsResult = apply(self, arguments);
     }
     return applyArgumentsResult;
-  }, items41);
-  const items42 = [callback8, projectId];
-  callback9 = obj2.useCallback(() => {
+  }, items42);
+  const items43 = [callback7, projectId];
+  callback8 = obj2.useCallback(() => {
     const obj2 = {
       key: ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY,
-      content: closure_2_19(ConjureHistorySheetDefault, { projectId, onRestoreVersion: callback8 }),
+      content: closure_2_19(ConjureHistorySheetDefault, { projectId, onRestoreVersion: callback7 }),
     };
     ActionSheetActionCreators.showActionSheet(obj2);
-  }, items42);
+  }, items43);
   const intlResult20 = intl(504);
-  conjureDebugPaneEnabled = intl(19044).useConjureDebugPaneEnabled();
-  const intlResult21 = intl(19044);
-  isConjureMcpUiEnabled = intl(19045).useIsConjureMcpUiEnabled("ConjureChatScene");
-  const items43 = [navigation, projectId];
-  callback10 = obj2.useCallback(
+  conjureDebugPaneEnabled = intl(19095).useConjureDebugPaneEnabled();
+  const intlResult21 = intl(19095);
+  isConjureMcpUiEnabled = intl(19096).useIsConjureMcpUiEnabled("ConjureChatScene");
+  const items44 = [navigation, projectId];
+  callback9 = obj2.useCallback(
     () => _undefined.push(conjureStandaloneScenes.ConjureScreenScenes.DEBUG, { projectId }),
-    items43,
+    items44,
   );
   customId = undefined;
   if (frameLaunchParams != null) {
     customId = frameLaunchParams.customId;
   }
-  const items44 = [frameSurface, customId];
+  const items45 = [frameSurface, customId];
   const memo6 = obj2.useMemo(
     () => conjurePreviewSurface.getConjurePreviewSurface(undefined, frameSurface, customId),
-    items44,
+    items45,
   );
-  const tmp128 = setView(useFrameBySurfaceDefault(previewAppId, memo6));
-  closure_54 = tmp128;
-  const items45 = [previewAppId];
-  callback11 = obj2.useCallback(() => {
+  const tmp126 = view(useFrameBySurfaceDefault(previewAppId, memo6));
+  closure_53 = tmp126;
+  const items46 = [previewAppId];
+  callback10 = obj2.useCallback(() => {
     if (null != previewAppId) {
       restartFrames.restartAppFrames(tmp);
     }
-  }, items45);
-  const intlResult22 = intl(19045);
-  intl(1506).useRoute().key;
-  const intlResult23 = intl(1506);
-  let tmp130;
+  }, items46);
+  const intlResult22 = intl(19096);
+  intl(1507).useRoute().key;
+  const intlResult23 = intl(1507);
+  let tmp128;
   if (
     intlResult24.useNavigationState((arg0) => {
       const first = arg0.routes[0];
@@ -1131,30 +1180,30 @@ export default function ConjureChatScene(guildId) {
       return key === key;
     })
   ) {
-    tmp130 = onExit;
+    tmp128 = onExit;
   }
-  onExit = tmp130;
-  const items46 = [tmp130, navigation];
-  callback12 = obj2.useCallback(() => {
+  onExit = tmp128;
+  const items47 = [tmp128, navigation];
+  callback11 = obj2.useCallback(() => {
     if (null != onExit) {
       tmp();
     } else {
       _undefined.goBack();
     }
-  }, items46);
-  const items47 = [callback12, projectId];
-  callback13 = obj2.useCallback(() => {
-    closure_2_11(c1);
-    callback12();
   }, items47);
-  intlResult24 = intl(1506);
-  const items48 = [appChannel];
-  const items49 = [projectId];
-  stateFromStores7 = intl(504).useStateFromStores(items48, () => ConjureProjectStore.isProjectDeleting(c1), items49);
-  const items50 = [stateFromStores7, callback13, projectId, null != context, navigation];
+  const items48 = [callback11, projectId];
+  callback12 = obj2.useCallback(() => {
+    closure_2_11(c1);
+    callback11();
+  }, items48);
+  intlResult24 = intl(1507);
+  const items49 = [setFrameSurface];
+  const items50 = [projectId];
+  stateFromStores8 = intl(504).useStateFromStores(items49, () => ConjureProjectStore.isProjectDeleting(c1), items50);
+  const items51 = [stateFromStores8, callback12, projectId, null != context, navigation];
   const effect3 = obj2.useEffect(() => {
-    let tmp = stateFromStores7;
-    if (stateFromStores7) {
+    let tmp = stateFromStores8;
+    if (stateFromStores8) {
       let tmp5 = null;
       if (closure_3) {
         tmp5 = c2;
@@ -1162,16 +1211,16 @@ export default function ConjureChatScene(guildId) {
       tmp = isShowingProject(c1, tmp5);
     }
     if (tmp) {
-      callback13();
+      callback12();
     }
-  }, items50);
+  }, items51);
   let obj8 = { projectId, home: null, isShowing: null, onBack: null, onClose: null };
-  let tmp136 = null;
+  let tmp134 = null;
   const intlResult25 = intl(504);
   if (null == context) {
-    tmp136 = guildId;
+    tmp134 = guildId;
   }
-  obj8.home = tmp136;
+  obj8.home = tmp134;
   obj8.isShowing = function isShowing() {
     let tmp3 = null;
     if (closure_3) {
@@ -1179,98 +1228,98 @@ export default function ConjureChatScene(guildId) {
     }
     return isShowingProject(c1, tmp3);
   };
-  obj8.onBack = callback12;
-  obj8.onClose = callback13;
+  obj8.onBack = callback11;
+  obj8.onClose = callback12;
   useConjureProjectLeaveDefault(obj8);
   const obj9 = { projectId, refreshApplicationId: null };
   const modes2 = availability.modes;
   const tmp3Result = useConjureProjectLeaveDefault;
-  let tmp139 = null;
+  let tmp137 = null;
   if (modes2.includes("widget")) {
-    tmp139 = null;
+    tmp137 = null;
     if ("available" === availability.profileState) {
-      tmp139 = widgetApplicationId;
+      tmp137 = widgetApplicationId;
     }
   }
-  obj9.refreshApplicationId = tmp139;
+  obj9.refreshApplicationId = tmp137;
   const tmp3Result1Result = useConjurePreviewMenuDefault(obj9);
   preview = tmp3Result1Result;
   const tmp3Result7 = useConjurePreviewMenuDefault;
-  conjureRemoveTarget = intl(12431).useConjureRemoveTarget(projectId);
-  const intlResult26 = intl(12431);
-  const conjureAdminUnpublishLookup = intl(19050).useConjureAdminUnpublishLookup(projectId);
+  conjureRemoveTarget = intl(12467).useConjureRemoveTarget(projectId);
+  const intlResult26 = intl(12467);
+  const conjureAdminUnpublishLookup = intl(19101).useConjureAdminUnpublishLookup(projectId);
   const effect4 = obj2.useEffect(
-    () => () => projectId(5620).hideActionSheet(closure_1_0(19051).CONJURE_CHAT_MORE_SHEET_KEY),
+    () => () => projectId(5634).hideActionSheet(closure_1_0(19102).CONJURE_CHAT_MORE_SHEET_KEY),
     [],
   );
-  const items51 = [
-    stateFromStores6,
+  const items52 = [
+    stateFromStores7,
     canShare,
     conjureDebugPaneEnabled,
-    tmp75,
+    tmp73,
     guildId,
-    callback7,
-    callback10,
-    callback9,
-    callback5,
-    callback3,
     callback6,
-    callback11,
+    callback9,
+    callback8,
+    callback4,
+    callback2,
+    callback5,
+    callback10,
     isConjureMcpUiEnabled,
-    tmp128,
+    tmp126,
     tmp3Result1Result,
     stateFromStores,
     conjureRemoveTarget,
   ];
   if (projectName != null) {
-    let tmp149 = null;
-    if (null != tmp130) {
-      const obj10 = { onExit: tmp130 };
-      tmp149 = c19(callback1, obj10);
+    let tmp147 = null;
+    if (null != tmp128) {
+      let obj10 = { onExit: tmp128 };
+      tmp147 = setView(memo1, obj10);
     }
-    const items52 = [tmp149];
-    const obj11 = { onBack: callback12, showBorder: null, title: null, actions: null };
-    let tmp154 = !tmp65;
-    if (tmp65) {
-      tmp154 = !projectExists;
+    const items53 = [tmp147];
+    let obj11 = { onBack: callback11, showBorder: null, title: null, actions: null };
+    let tmp152 = !tmp67;
+    if (tmp67) {
+      tmp152 = !projectExists;
     }
-    if (!tmp154) {
-      tmp154 = stateFromStores6;
+    if (!tmp152) {
+      tmp152 = stateFromStores7;
     }
-    obj11.showBorder = tmp154;
-    let tmp156 = null;
-    const tmp3Result8 = tmp3(19060);
+    obj11.showBorder = tmp152;
+    let tmp154 = null;
+    const tmp3Result8 = tmp3(19111);
     if (projectExists) {
-      tmp156 = null;
-      if (!stateFromStores6) {
-        tmp156 = stateFromStores;
+      tmp154 = null;
+      if (!stateFromStores7) {
+        tmp154 = stateFromStores;
       }
     }
-    const obj12 = { project: tmp156, title: projectName, onPressIcon: callback3, draft: pendingChanges };
-    obj11.title = c19(tmp3(19061), obj12);
-    let tmp147Result = null;
+    let obj12 = { project: tmp154, title: projectName, onPressIcon: callback2, draft: pendingChanges };
+    obj11.title = setView(tmp3(19112), obj12);
+    let tmp145Result = null;
     if (projectExists) {
-      let tmp152Result = null;
+      let tmp150Result = null;
       if (null != stateFromStores) {
-        tmp152Result = null;
-        if (tmp112) {
-          tmp152Result = null;
-          if (setAppChannel(stateFromStores)) {
-            let obj13 = { IconComponent: intl(10754).PaperPlusIcon, onPress: callback4, accessibilityLabel: null };
+        tmp150Result = null;
+        if (tmp110) {
+          tmp150Result = null;
+          if (appChannel(stateFromStores)) {
+            let obj13 = { IconComponent: intl(10767).PaperPlusIcon, onPress: callback3, accessibilityLabel: null };
             let intl3 = intl(1113).intl;
-            obj13.accessibilityLabel = intl3.string(tmp3(4340).XWgAfc);
-            tmp152Result = tmp152(tmp3(19062), obj13);
-            const tmp3Result10 = tmp3(19062);
+            obj13.accessibilityLabel = intl3.string(tmp3(4345).XWgAfc);
+            tmp150Result = tmp150(tmp3(19113), obj13);
+            const tmp3Result10 = tmp3(19113);
           }
         }
       }
-      const items53 = [tmp152Result, ,];
-      let tmp152Result10 = null;
+      const items54 = [tmp150Result, ,];
+      let tmp150Result9 = null;
       if (null != publish) {
-        const obj14 = {
-          IconComponent: intl(10075).UploadIcon,
+        let obj14 = {
+          IconComponent: intl(10089).UploadIcon,
           onPress() {
-            return closure_36("header");
+            return closure_35("header");
           },
           disabled: "publishing" === indicator,
           dimmed: null == indicator,
@@ -1279,92 +1328,92 @@ export default function ConjureChatScene(guildId) {
           badge: null,
           badgeSize: null,
         };
-        let tmp152Result9;
+        let tmp150Result8;
         if (null != indicator) {
-          const obj15 = { indicator };
-          tmp152Result9 = tmp152(tmp3(19063), obj15);
+          let obj15 = { indicator };
+          tmp150Result8 = tmp150(tmp3(19114), obj15);
         }
-        obj14.badge = tmp152Result9;
+        obj14.badge = tmp150Result8;
         let result1;
         if (null != indicator) {
-          result1 = intl(19063).conjurePublishBadgeSize(indicator);
-          const intlResult28 = intl(19063);
+          result1 = intl(19114).conjurePublishBadgeSize(indicator);
+          const intlResult28 = intl(19114);
         }
         obj14.badgeSize = result1;
-        tmp152Result10 = tmp152(tmp3(19062), obj14);
-        const tmp3Result11 = tmp3(19062);
+        tmp150Result9 = tmp150(tmp3(19113), obj14);
+        const tmp3Result11 = tmp3(19113);
       }
       let obj16 = { children: null };
-      items53[1] = tmp152Result10;
-      const obj17 = { IconComponent: intl(7853).MoreHorizontalIcon, onPress: tmp144, accessibilityLabel: null };
+      items54[1] = tmp150Result9;
+      let obj17 = { IconComponent: intl(7867).MoreHorizontalIcon, onPress: tmp142, accessibilityLabel: null };
       const intl4 = intl(1113).intl;
       obj17.accessibilityLabel = intl4.string(intl(1113).t["UKOtz+"]);
-      items53[2] = tmp152(tmp3(19062), obj17);
-      obj16.children = items53;
-      tmp147Result = tmp147(tmp148, obj16);
-      const tmp3Result12 = tmp3(19062);
+      items54[2] = tmp150(tmp3(19113), obj17);
+      obj16.children = items54;
+      tmp145Result = tmp145(tmp146, obj16);
+      const tmp3Result12 = tmp3(19113);
     }
-    const obj18 = { children: null };
-    obj11.actions = tmp147Result;
-    items52[1] = c19(tmp3Result8, obj11);
-    obj18.children = items52;
-    let tmp147Result3 = tmp147(tmp148, obj18);
-    const tmp3Result9 = tmp3(19061);
-    isFocused = intl(1506).useIsFocused();
-    const intlResult29 = intl(1506);
-    const items54 = [activeMode];
-    stateFromStores8 = intl(504).useStateFromStores(items54, () => "active" === activeMode.getState(), []);
-    const items55 = [stateFromStores8, isFocused, projectId];
+    let obj18 = { children: null };
+    obj11.actions = tmp145Result;
+    items53[1] = setView(tmp3Result8, obj11);
+    obj18.children = items53;
+    let tmp145Result3 = tmp145(tmp146, obj18);
+    const tmp3Result9 = tmp3(19112);
+    isFocused = intl(1507).useIsFocused();
+    const intlResult29 = intl(1507);
+    const items55 = [availability];
+    stateFromStores9 = intl(504).useStateFromStores(items55, () => "active" === availability.getState(), []);
+    const items56 = [stateFromStores9, isFocused, projectId];
     const effect5 = obj2.useEffect(() => {
       if (isFocused) {
-        if (stateFromStores8) {
+        if (stateFromStores9) {
           return application_id(c1);
         }
       }
-    }, items55);
+    }, items56);
     let routeFocused;
     if (context != null) {
       routeFocused = context.routeFocused;
     }
-    closure_65 = tmp172;
-    const items56 = [true === routeFocused && isFocused, projectId];
+    closure_64 = tmp170;
+    const items57 = [true === routeFocused && isFocused, projectId];
     const effect6 = obj2.useEffect(() => {
-      if (closure_65) {
+      if (closure_64) {
         const globalChatProject = ConjureActionCreators.selectGlobalChatProject(c1);
         return () => closure_0(c2[22]).clearGlobalChatProject(projectId);
       }
-    }, items56);
-    const items57 = [guildId, projectId, tmp5];
+    }, items57);
+    const items58 = [guildId, projectId, tmp5];
     const effect7 = obj2.useEffect(() => {
       if (!closure_3) {
         const result = ConjureActionCreators.setSelectedProjectForGuild(closure_0, c1);
         return () => closure_0(c2[22]).setSelectedProjectForGuild(closure_1_0, null);
       }
-    }, items57);
+    }, items58);
     if (!projectExists) {
-      if (tmp40 !== projectId) {
-        if (!stateFromStores6) {
-          const obj19 = { style: tmp152Result16.contentBare, children: null };
-          const items58 = [tmp152(tmp3(10555), { absolute: true, mix: true }), tmp147Result3];
+      if (tmp41 !== projectId) {
+        if (!stateFromStores7) {
+          const obj19 = { style: tmp150Result14.contentBare, children: null };
+          const items59 = [tmp150(tmp3(10568), { absolute: true, mix: true }), tmp145Result3];
           const obj20 = { style: null, children: null };
-          const items59 = [,];
-          ({ content: arr61[0], centered: arr61[1] } = tmp152Result16);
-          obj20.style = items59;
+          const items60 = [,];
+          ({ content: arr62[0], centered: arr62[1] } = tmp150Result14);
+          obj20.style = items60;
           if (tmp22) {
-            let tmp152Result11 = tmp152(stateFromStores1, {});
+            let tmp150Result10 = tmp150(stateFromStores1, {});
           } else {
-            const obj21 = { style: tmp152Result16.listError, children: null };
+            const obj21 = { style: tmp150Result14.listError, children: null };
             const obj22 = { variant: "heading-lg/semibold", color: "text-default", children: null };
             const intl5 = intl(1113).intl;
-            obj22.children = intl5.string(tmp3(4340).G1WwgK);
-            const items60 = [tmp152(intl(5711).Text, obj22), ,];
+            obj22.children = intl5.string(tmp3(4345).G1WwgK);
+            const items61 = [tmp150(intl(5725).Text, obj22), ,];
             const obj23 = { variant: "body-md/normal", color: "text-muted", children: null };
             const intl6 = intl(1113).intl;
-            obj23.children = intl6.string(tmp3(4340).fINulo);
-            items60[1] = tmp152(intl(5711).Text, obj23);
+            obj23.children = intl6.string(tmp3(4345).fINulo);
+            items61[1] = tmp150(intl(5725).Text, obj23);
             const obj24 = { variant: "secondary", size: "sm", text: null, onPress: null };
             const intl7 = intl(1113).intl;
-            obj24.text = intl7.string(tmp3(4340)["WFJ/vb"]);
+            obj24.text = intl7.string(tmp3(4345)["WFJ/vb"]);
             obj24.onPress = function onPress() {
               const obj = ConjureActionCreators;
               if (closure_3) {
@@ -1374,92 +1423,75 @@ export default function ConjureChatScene(guildId) {
               }
               return missingConjureProjectNow;
             };
-            items60[2] = tmp152(intl(5725).Button, obj24);
-            obj21.children = items60;
-            tmp152Result11 = tmp147(tmp175, obj21);
+            items61[2] = tmp150(intl(5739).Button, obj24);
+            obj21.children = items61;
+            tmp150Result10 = tmp145(tmp173, obj21);
           }
-          obj20.children = tmp152Result11;
-          items58[2] = tmp152(stateFromStores4, obj20);
-          obj19.children = items58;
-          return tmp147(stateFromStores4, obj19);
+          obj20.children = tmp150Result10;
+          items59[2] = tmp150(stateFromStores3, obj20);
+          obj19.children = items59;
+          return tmp145(stateFromStores3, obj19);
         }
       }
     }
-    if (!stateFromStores6) {
+    if (!stateFromStores7) {
       if (projectExists) {
         const obj25 = { style: null, children: null };
-        const items61 = [tmp152Result16.contentBare, animatedStyle];
-        obj25.style = items61;
-        const items62 = [tmp152(tmp3(10555), { absolute: true, mix: true }), tmp147Result3, , ,];
-        let tmp152Result12 = null;
-        if (tmp65) {
-          const obj26 = { style: tmp152Result16.segments, children: null };
+        const items62 = [tmp150Result14.contentBare, animatedStyle];
+        obj25.style = items62;
+        const items63 = [tmp150(tmp3(10568), { absolute: true, mix: true }), tmp145Result3, ,];
+        let tmp150Result11 = null;
+        if (tmp67) {
+          const obj26 = { style: tmp150Result14.segments, children: null };
           const obj27 = { state: segmentedControlState, extras: memo4 };
-          obj26.children = tmp152(tmp3(19064), obj27);
-          tmp152Result12 = tmp152(stateFromStores4, obj26);
+          obj26.children = tmp150(tmp3(19115), obj27);
+          tmp150Result11 = tmp150(stateFromStores3, obj26);
         }
-        items62[2] = tmp152Result12;
-        let tmp152Result13 = null;
-        if (null != conjurePreviewAddBotPrompt) {
-          tmp152Result13 = null;
-          if (tmp70) {
-            const obj28 = { style: tmp152Result16.addBotBanner, children: null };
-            const obj29 = {
-              reason: conjurePreviewAddBotPrompt.prompt.reason,
-              permissions: conjurePreviewAddBotPrompt.permissions,
-              loading: flag,
-              onAddBot: callback1,
-              onDismiss: conjurePreviewAddBotPrompt.onDismiss,
-            };
-            obj28.children = tmp152(tmp3(19065), obj29);
-            tmp152Result13 = tmp152(stateFromStores4, obj28);
-          }
-        }
-        items62[3] = tmp152Result13;
-        const obj30 = { style: tmp152Result16.panes, children: null };
-        let tmp152Result14 = null;
-        if (hasItem) {
-          tmp152Result14 = null;
+        items63[2] = tmp150Result11;
+        const obj28 = { style: tmp150Result14.panes, children: null };
+        let tmp150Result12 = null;
+        if (hasItem1) {
+          tmp150Result12 = null;
           if (null != previewAppId) {
-            const obj31 = {
-              style: tmp75 ? tmp152Result16.pane : tmp152Result16.paneBackstage,
+            const obj29 = {
+              style: tmp73 ? tmp150Result14.pane : tmp150Result14.paneBackstage,
               pointerEvents: null,
               accessibilityElementsHidden: null,
               importantForAccessibility: null,
               children: null,
             };
-            let str7 = "none";
-            if (tmp75) {
-              str7 = "auto";
-            }
-            obj31.pointerEvents = str7;
-            obj31.accessibilityElementsHidden = !tmp75;
-            let str8 = "no-hide-descendants";
-            if (tmp75) {
+            let str8 = "none";
+            if (tmp73) {
               str8 = "auto";
             }
-            obj31.importantForAccessibility = str8;
-            const obj32 = {
+            obj29.pointerEvents = str8;
+            obj29.accessibilityElementsHidden = !tmp73;
+            let str9 = "no-hide-descendants";
+            if (tmp73) {
+              str9 = "auto";
+            }
+            obj29.importantForAccessibility = str9;
+            const obj30 = {
               applicationId: previewAppId,
               projectId,
               frameSurface,
               launch: frameLaunchParams,
-              visible: tmp75,
+              visible: tmp73,
               moved: "settled" === conjureMoveSettlingState,
             };
-            obj31.children = tmp152(intl(19066).PreviewFrame, obj32);
-            tmp152Result14 = tmp152(tmp182, obj31);
+            obj29.children = tmp150(intl(19116).PreviewFrame, obj30);
+            tmp150Result12 = tmp150(tmp178, obj29);
           }
         }
-        const items63 = [tmp152Result14, ,];
-        let tmp152Result15 = null;
-        if (tmp70) {
-          tmp152Result15 = null;
+        const items64 = [tmp150Result12, ,];
+        let tmp150Result13 = null;
+        if (tmp68) {
+          tmp150Result13 = null;
           if (null != previewAppId) {
-            tmp152Result15 = null;
-            if (!tmp75) {
-              const obj33 = { style: tmp152Result16.pane, children: null };
-              const obj34 = {
+            tmp150Result13 = null;
+            if (!tmp73) {
+              const obj31 = { style: tmp150Result14.pane, children: null };
+              const obj32 = {
                 projectId,
                 previewApplicationId: previewAppId,
                 mode: activeMode,
@@ -1467,67 +1499,67 @@ export default function ConjureChatScene(guildId) {
                 frameSurface,
                 frameLaunchParams,
                 widgetApplicationId,
-                frameHostAvailable: tmp42,
+                frameHostAvailable: tmp43,
                 botInstall: memo,
-                waitingForPreviewBot: tmp73,
+                waitingForPreviewBot: tmp71,
                 moveSettling: conjureMoveSettlingState,
               };
-              obj33.children = tmp152(tmp3(19066), obj34);
-              tmp152Result15 = tmp152(tmp182, obj33);
+              obj31.children = tmp150(tmp3(19116), obj32);
+              tmp150Result13 = tmp150(tmp178, obj31);
             }
           }
         }
-        items63[1] = tmp152Result15;
-        const items64 = [tmp152Result16.chatPane, ,];
-        let paneHidden = tmp70;
-        if (tmp70) {
-          paneHidden = tmp152Result16.paneHidden;
+        items64[1] = tmp150Result13;
+        const items65 = [tmp150Result14.chatPane, ,];
+        let paneHidden = tmp68;
+        if (tmp68) {
+          paneHidden = tmp150Result14.paneHidden;
         }
-        const obj35 = { style: null, children: null };
-        items64[1] = paneHidden;
-        items64[2] = animatedStyle1;
-        obj35.style = items64;
-        const obj36 = { value: publishOptions, children: null };
-        const obj37 = { value: projectId, children: null };
-        const obj38 = { projectId, transcriptTopInset: tmp10, onRestoreVersion: callback8, hidden: tmp70 };
-        obj37.children = tmp152(tmp3(19086), obj38);
-        obj36.children = tmp152(intl(18977).ConjureFileMentionProjectContext.Provider, obj37);
-        obj35.children = tmp152(intl(10777).ConjurePublishActionContext.Provider, obj36);
-        items63[2] = tmp152(tmp3(1658).View, obj35);
-        obj30.children = items63;
-        items62[4] = tmp147(stateFromStores4, obj30);
-        obj25.children = items62;
-        let tmp147Result4 = tmp147(tmp3(1658).View, obj25);
+        const obj33 = { style: null, children: null };
+        items65[1] = paneHidden;
+        items65[2] = animatedStyle1;
+        obj33.style = items65;
+        const obj34 = { value: publishOptions, children: null };
+        const obj35 = { value: projectId, children: null };
+        const obj36 = { projectId, transcriptTopInset: tmp10, onRestoreVersion: callback7, hidden: tmp68 };
+        obj35.children = tmp150(tmp3(19136), obj36);
+        obj34.children = tmp150(intl(19028).ConjureFileMentionProjectContext.Provider, obj35);
+        obj33.children = tmp150(intl(10791).ConjurePublishActionContext.Provider, obj34);
+        items64[2] = tmp150(tmp3(1659).View, obj33);
+        obj28.children = items64;
+        items63[3] = tmp145(stateFromStores3, obj28);
+        obj25.children = items63;
+        let tmp145Result4 = tmp145(tmp3(1659).View, obj25);
       }
     }
-    const obj39 = { style: tmp152Result16.contentBare, children: null };
-    const items65 = [c19(tmp3(10555), { absolute: true, mix: true }), tmp147Result3];
-    const obj40 = { style: null, children: null };
-    const items66 = [,];
-    ({ content: arr68[0], centered: arr68[1] } = tmp152Result16);
-    obj40.style = items66;
-    const obj41 = { style: tmp152Result16.listError, children: null };
-    const obj42 = { variant: "heading-lg/semibold", color: "text-default", children: null };
+    const obj37 = { style: tmp150Result14.contentBare, children: null };
+    const items66 = [setView(tmp3(10568), { absolute: true, mix: true }), tmp145Result3];
+    const obj38 = { style: null, children: null };
+    const items67 = [,];
+    ({ content: arr69[0], centered: arr69[1] } = tmp150Result14);
+    obj38.style = items67;
+    const obj39 = { style: tmp150Result14.listError, children: null };
+    const obj40 = { variant: "heading-lg/semibold", color: "text-default", children: null };
     intl = intl(1113).intl;
-    stringResult1 = intl.string(tmp3(4340).Y2sGrh);
-    obj42.children = stringResult1;
-    tmp152Result16 = tmp152(intl(5711).Text, obj42);
-    obj41.children = tmp152Result16;
-    obj40.children = c19(stateFromStores4, obj41);
-    tmp147Result3 = tmp152(stateFromStores4, obj40);
-    items65[2] = tmp147Result3;
-    obj39.children = items65;
-    tmp147Result4 = tmp147(stateFromStores4, obj39);
+    stringResult1 = intl.string(tmp3(4345).Y2sGrh);
+    obj40.children = stringResult1;
+    tmp150Result14 = tmp150(intl(5725).Text, obj40);
+    obj39.children = tmp150Result14;
+    obj38.children = setView(stateFromStores3, obj39);
+    tmp145Result3 = tmp150(stateFromStores3, obj38);
+    items66[2] = tmp145Result3;
+    obj37.children = items66;
+    tmp145Result4 = tmp145(stateFromStores3, obj37);
     const intlResult30 = intl(504);
   } else {
     if (!projectExists) {
       if (!tmp22) {
-        if (tmp40 !== projectId) {
-          let uk6jhJ = tmp3(4340).G1WwgK;
+        if (tmp41 !== projectId) {
+          let uk6jhJ = tmp3(4345).G1WwgK;
         }
-        tmp145(uk6jhJ);
+        tmp143(uk6jhJ);
       }
     }
-    uk6jhJ = tmp3(4340).uk6jhJ;
+    uk6jhJ = tmp3(4345).uk6jhJ;
   }
 }

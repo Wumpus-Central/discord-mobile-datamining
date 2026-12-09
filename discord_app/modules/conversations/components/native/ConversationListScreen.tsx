@@ -12,16 +12,15 @@ import ChannelConversationsStore from "../../ChannelConversationsStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-function renderItem(item) {
-  item = item.item;
-  return jsx(ConversationListItemDefault, { channelId: item.channelId, conversationId: item.conversationId });
+function renderItem(conversationId) {
+  return jsx(ConversationListItemDefault, { conversationId: conversationId.item.conversationId });
 }
 function keyExtractor(conversationId) {
   return conversationId.conversationId;
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const ConversationConstants = fn(5756);
+const ConversationConstants = fn(5770);
 ({
   MAX_CONVERSATIONS_PER_CHANNEL: closure_9,
   MOBILE_FETCH_LIMIT: closure_10,
@@ -29,7 +28,7 @@ const ConversationConstants = fn(5756);
 } = ConversationConstants);
 const jsx = fn(21).jsx;
 const viewabilityConfig = { waitForInteraction: false, itemVisiblePercentThreshold: 50, minimumViewTime: 1000 };
-let createStyles = fn(5189);
+let createStyles = fn(5204);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = {
     container: { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND },
@@ -49,7 +48,7 @@ let closure_14 = createStyles.createStyles((arg0) => {
   };
   return obj;
 });
-createStyles = fn(5189);
+createStyles = fn(5204);
 let obj = { empty: { paddingVertical: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_15 = createStyles.createStyles(obj);
 const ListEmptyComponent = noop.memo(function EmptyComponent() {
@@ -69,7 +68,7 @@ export default function ConversationListScreen() {
   _require = channelId;
   let guildId = params.guildId;
   let _handleEndReached = guildId;
-  const bottom = _handleEndReached(1633)().bottom;
+  const bottom = _handleEndReached(1634)().bottom;
   const tmp3 = closure_14(bottom);
   dependencyMap = tmp3;
   let obj = require("BaseNavigationContainer");
@@ -84,11 +83,11 @@ export default function ConversationListScreen() {
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(
     items,
     () => {
-      let channelConversations = ChannelConversationsStore.getChannelConversations(closure_0);
-      if (channelConversations == null) {
-        channelConversations = [];
+      let conversationIds = ChannelConversationsStore.getConversationIds(closure_0);
+      if (conversationIds == null) {
+        conversationIds = [];
       }
-      return channelConversations.map((id) => id.id);
+      return conversationIds;
     },
     items1,
   );
@@ -149,11 +148,11 @@ export default function ConversationListScreen() {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const channelConversations = stateFromStores1.getChannelConversations(tmp3);
-            if (null != channelConversations) {
-              if (channelConversations.length > 0) {
+            const conversationIds = stateFromStores1.getConversationIds(tmp3);
+            if (null != conversationIds) {
+              if (conversationIds.length > 0) {
                 if (length.length > 0) {
-                  if (length[0].conversationId === channelConversations[channelConversations.length - 1].id) {
+                  if (length[0].conversationId === conversationIds[conversationIds.length - 1]) {
                     c2 = 1;
                     const obj5 = {
                       channelId: tmp3,
@@ -280,7 +279,7 @@ export default function ConversationListScreen() {
   obj8.ListFooterComponent = memo1;
   obj8.onViewableItemsChanged = callback1;
   obj8.viewabilityConfig = viewabilityConfig;
-  obj7.children = jsx(tmp(7573).FlashList, {
+  obj7.children = jsx(tmp(7587).FlashList, {
     data: memo,
     renderItem,
     keyExtractor,

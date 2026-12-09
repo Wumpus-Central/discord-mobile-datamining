@@ -1092,6 +1092,7 @@ export const WebAnalyticsEvents = {
   ADS_MANAGER_PAGE_VIEWED: "ads_manager_page_viewed",
   ADS_MANAGER_CTA_CLICKED: "ads_manager_cta_clicked",
   ADS_MANAGER_NO_AD_ACCOUNTS_VIEWED: "ads_manager_no_ad_accounts_viewed",
+  ADS_MANAGER_NOTICE_VIEWED: "ads_manager_notice_viewed",
 };
 export const WebAnalyticsPageLoads = { MKTG_ACKNOWLEDGEMENTS_MODAL_OPEN: "mktg_ack_modal_open" };
 export const TelemetryEvents = { CLIENT_TELEMETRY: "client_telemetry" };

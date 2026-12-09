@@ -1,8 +1,8 @@
 // discord_app/modules/notification_center/native/ForYouItemActionButtons.tsx
 import util from "../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../_runtime/metro/01711__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../_runtime/metro/01712__.js";
 import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
@@ -391,7 +391,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 const colors = createStyles.createStyles({
   buttonsContainer: { flexDirection: "row", marginTop: 8 },
   actionButtonsContainer: { flexDirection: "row", position: "absolute", left: 0 },
@@ -485,7 +485,7 @@ export function useItemActionButtonPropsV2(
     onSoftAckItem(closure_0);
   }, items1);
   let obj2 = require("canReplyToMessage");
-  sharedValue = tmp2(1658).useSharedValue(false);
+  sharedValue = tmp2(1659).useSharedValue(false);
   const items2 = [forceHoistItem, sharedValue, other_user, id, arg6];
   const items3 = [, ,];
   ({ applicationId: arr4[0], type: arr4[1] } = other_user);
@@ -535,8 +535,8 @@ export function useItemActionButtonPropsV2(
   const callback4 = noop.useCallback(() => {
     const dMChannel = ChannelActionCreatorsDefault.getDMChannel(id);
     dMChannel.then((channelId) => {
-      closure_1(5971)({
-        payload: closure_1(5935)("https://discord.com/channels/@me/" + channelId).payload,
+      closure_1(5985)({
+        payload: closure_1(5949)("https://discord.com/channels/@me/" + channelId).payload,
         safe: true,
         navigationReplace: false,
       });
@@ -648,10 +648,10 @@ export function useItemActionButtonPropsV2(
     let obj3 = { actionButtons: [] };
     return obj3;
   } else {
-    if (other_user.type !== tmp2(9028).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
-      if (other_user.type !== tmp2(9028).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-        if (other_user.type !== tmp2(9028).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
-          if (other_user.type === tmp2(9028).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
+    if (other_user.type !== tmp2(9044).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS) {
+      if (other_user.type !== tmp2(9044).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+        if (other_user.type !== tmp2(9044).NotificationCenterLocalItems.INCOMING_GAME_FRIEND_REQUESTS) {
+          if (other_user.type === tmp2(9044).NotificationCenterLocalItems.FRIEND_REQUESTS_GROUPED) {
             let obj4 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
             let obj5 = { id: "view_friend_requests", text: null, variant: "secondary", size: "md", onPress: null };
             const intl15 = tmp2(1113).intl;
@@ -666,7 +666,7 @@ export function useItemActionButtonPropsV2(
             obj4.accessibilityActions = items10;
             obj4.onAccessibilityAction = callback3;
             return obj4;
-          } else if (other_user.type === tmp2(9028).NotificationCenterItems.GO_LIVE_PUSH) {
+          } else if (other_user.type === tmp2(9044).NotificationCenterItems.GO_LIVE_PUSH) {
             const obj7 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
             const obj8 = { id: "join_stream", text: null, variant: "secondary", size: "md", onPress: null };
             const intl13 = tmp2(1113).intl;
@@ -682,11 +682,11 @@ export function useItemActionButtonPropsV2(
             obj7.onAccessibilityAction = callback;
             return obj7;
           } else {
-            if (other_user.type !== tmp2(9028).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
-              if (other_user.type !== tmp2(9028).NotificationCenterItems.DM_FRIEND_NUDGE) {
-                if (other_user.type !== tmp2(9028).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
-                  if (other_user.type !== tmp2(9028).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
-                    if (other_user.type === tmp2(9028).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
+            if (other_user.type !== tmp2(9044).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS_ACCEPTED) {
+              if (other_user.type !== tmp2(9044).NotificationCenterItems.DM_FRIEND_NUDGE) {
+                if (other_user.type !== tmp2(9044).NotificationCenterItems.FRIEND_REQUEST_ACCEPTED) {
+                  if (other_user.type !== tmp2(9044).NotificationCenterItems.GAME_FRIEND_REQUEST_ACCEPTED) {
+                    if (other_user.type === tmp2(9044).NotificationCenterItems.FRIEND_SUGGESTION_CREATED) {
                       const obj10 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
                       const obj11 = { id: "add_friend", text: null, variant: "secondary", size: "md", onPress: null };
                       const intl9 = tmp2(1113).intl;
@@ -701,7 +701,7 @@ export function useItemActionButtonPropsV2(
                       obj10.accessibilityActions = items14;
                       obj10.onAccessibilityAction = callback5;
                       return obj10;
-                    } else if (other_user.type === tmp2(9028).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
+                    } else if (other_user.type === tmp2(9044).NotificationCenterItems.GUILD_SCHEDULED_EVENT_STARTED) {
                       const obj13 = { actionButtons: null, accessibilityActions: null, onAccessibilityAction: null };
                       const obj14 = { id: "join_event", text: null, variant: "secondary", size: "md", onPress: null };
                       const intl7 = tmp2(1113).intl;
@@ -716,24 +716,24 @@ export function useItemActionButtonPropsV2(
                       obj13.accessibilityActions = items16;
                       obj13.onAccessibilityAction = callback;
                       return obj13;
-                    } else if (other_user.type === tmp2(9028).NotificationCenterItems.LIFECYCLE_ITEM) {
+                    } else if (other_user.type === tmp2(9044).NotificationCenterItems.LIFECYCLE_ITEM) {
                       const item_enum = other_user.item_enum;
-                      if (tmp2(9028).ItemEnum.UPDATE_PROFILE === item_enum) {
+                      if (tmp2(9044).ItemEnum.UPDATE_PROFILE === item_enum) {
                         const intl6 = tmp2(1113).intl;
                         let stringResult = intl6.string(tmp2(1113).t.zMRcWL);
                         let str2 = "update_profile";
-                      } else if (tmp2(9028).ItemEnum.FIND_FRIENDS === item_enum) {
+                      } else if (tmp2(9044).ItemEnum.FIND_FRIENDS === item_enum) {
                         const intl5 = tmp2(1113).intl;
                         stringResult = intl5.string(tmp2(1113).t["vwL/4s"]);
                         str2 = "find_friends";
-                      } else if (tmp2(9028).ItemEnum.ADD_FRIEND === item_enum) {
+                      } else if (tmp2(9044).ItemEnum.ADD_FRIEND === item_enum) {
                         const intl4 = tmp2(1113).intl;
                         stringResult = intl4.string(tmp2(1113).t["boL/YX"]);
                         str2 = "add_friend";
                       } else {
                         str2 = null;
                         stringResult = null;
-                        if (tmp2(9028).ItemEnum.FIRST_MESSAGE === item_enum) {
+                        if (tmp2(9044).ItemEnum.FIRST_MESSAGE === item_enum) {
                           const intl19 = tmp2(1113).intl;
                           stringResult = intl19.string(tmp2(1113).t["GuUH7/"]);
                           str2 = "send_message";
@@ -761,10 +761,10 @@ export function useItemActionButtonPropsV2(
                       const obj19 = { actionButtons: [] };
                       obj16 = obj19;
                     } else {
-                      if (other_user.type !== tmp2(9028).NotificationCenterItems.RECENT_MENTION) {
-                        if (other_user.type !== tmp2(9028).NotificationCenterItems.REPLY_MENTION) {
+                      if (other_user.type !== tmp2(9044).NotificationCenterItems.RECENT_MENTION) {
+                        if (other_user.type !== tmp2(9044).NotificationCenterItems.REPLY_MENTION) {
                           if (
-                            other_user.type === tmp2(9028).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER
+                            other_user.type === tmp2(9044).NotificationCenterItems.REFERRAL_PROGRAM_ENTRYPOINT_REMINDER
                           ) {
                             const intl3 = tmp2(1113).intl;
                             const stringResult1 = intl3.string(tmp2(1113).t.TI8qgg);
@@ -794,7 +794,7 @@ export function useItemActionButtonPropsV2(
                             obj21.onAccessibilityAction = callback;
                             return obj21;
                           } else {
-                            if (other_user.type === tmp2(9028).NotificationCenterItems.TRENDING_CONTENT) {
+                            if (other_user.type === tmp2(9044).NotificationCenterItems.TRENDING_CONTENT) {
                               const obj23 = {
                                 actionButtons: null,
                                 accessibilityActions: null,
@@ -880,7 +880,7 @@ export function useItemActionButtonPropsV2(
     obj34.actionsNode = closure_13(IncomingFriendRequestActions, obj35);
     return obj34;
   }
-  const tmp2Result = tmp2(1658);
+  const tmp2Result = tmp2(1659);
 }
 export function ForYouItemActionButtons(arg0) {
   ({

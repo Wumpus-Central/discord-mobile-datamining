@@ -1,5 +1,5 @@
 // discord_app/modules/color_picker/native/HSVColorPicker.tsx
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
 import SaturationValueColorPickerDefault from "SaturationValueColorPicker.tsx";
 import HuePickerDefault from "HuePicker.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -8,7 +8,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_6 = createStyles.createStyles({ hsvColorPicker: { alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/color_picker/native/HSVColorPicker.tsx");
@@ -25,10 +25,10 @@ export default function HSVColorPicker(arg0) {
     hueSliderStyle,
   } = arg0);
   const tmp = closure_6();
-  const sharedValue = _mod1658.useSharedValue(0);
-  const sharedValue1 = _mod1658.useSharedValue(1);
+  const sharedValue = _mod1659.useSharedValue(0);
+  const sharedValue1 = _mod1659.useSharedValue(1);
   const obj4 = { style: tmp.hsvColorPicker, children: null };
-  const sharedValue2 = _mod1658.useSharedValue(1);
+  const sharedValue2 = _mod1659.useSharedValue(1);
   let tmp11 = hue;
   if (hue == null) {
     tmp11 = sharedValue;

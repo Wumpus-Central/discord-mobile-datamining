@@ -13,17 +13,18 @@ import UserStore from "../../../../stores/UserStore.tsx";
 import VoiceStateStore from "../../../../stores/VoiceStateStore.tsx";
 
 const require = fn;
-const VoicePanelDockStatusStore = fn(18677);
+const VoicePanelDockStatusStore = fn(18706);
 ({
   releaseDockStatus: closure_12,
   initDockStatus: map1,
   setDockActiveSpeakers: closure_14,
   setDockHasStreamers: closure_15,
   showVoiceMoment: closure_16,
+  showSelfJoinMoment: closure_17,
 } = VoicePanelDockStatusStore);
-const ParticipantTypes = fn(5397).ParticipantTypes;
-let result = fn(6691).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
-let closure_18 = result + 3 * DurationsDefault.Millis.SECOND;
+const ParticipantTypes = fn(5411).ParticipantTypes;
+let result = fn(6705).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
+let closure_19 = result + 3 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 let result1 = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockStatus.tsx");
 
@@ -111,6 +112,7 @@ export default function useVoicePanelDockStatus() {
       const batchedStoreListener = new channelId(504).BatchedStoreListener(items, update);
       batchedStoreListener.attach("useVoicePanelDockStatus.voiceState");
       update();
+      closure_1_17(tmp, batchedStoreListener);
       return () => batchedStoreListener.detach();
     }
   }, items2);
@@ -237,7 +239,7 @@ export default function useVoicePanelDockStatus() {
               } else {
                 throw new TypeError("Trying to call a non-function");
               }
-            }, closure_2_18),
+            }, closure_2_19),
           );
           update();
         }

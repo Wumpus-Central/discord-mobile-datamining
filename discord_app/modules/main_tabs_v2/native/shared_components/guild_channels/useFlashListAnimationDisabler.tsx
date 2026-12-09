@@ -1,5 +1,5 @@
 // discord_app/modules/main_tabs_v2/native/shared_components/guild_channels/useFlashListAnimationDisabler.tsx
-import _mod1658 from "../../../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../../../_runtime/metro/01659__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -18,8 +18,8 @@ let result = size.fileFinishedImporting(
 );
 
 export function useFlashListAnimationDisabler(userId) {
-  const sharedValue = _mod1658.useSharedValue(false);
-  const sharedValue1 = _mod1658.useSharedValue(userId);
+  const sharedValue = _mod1659.useSharedValue(false);
+  const sharedValue1 = _mod1659.useSharedValue(userId);
   items = [sharedValue1, userId];
   const effect = noop.useEffect(() => {
     const result = sharedValue1.set(c0);
@@ -44,7 +44,7 @@ export function useFlashListAnimationDisabler(userId) {
   useFlashListAnimationDisablerTsx2.__closure = items4;
   useFlashListAnimationDisablerTsx2.__workletHash = 6865280416933;
   useFlashListAnimationDisablerTsx2.__initData = tmp6;
-  const animatedReaction = _mod1658.useAnimatedReaction(
+  const animatedReaction = _mod1659.useAnimatedReaction(
     useFlashListAnimationDisablerTsx1,
     useFlashListAnimationDisablerTsx2,
   );

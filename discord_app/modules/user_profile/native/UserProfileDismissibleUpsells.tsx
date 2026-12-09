@@ -1,6 +1,6 @@
 // discord_app/modules/user_profile/native/UserProfileDismissibleUpsells.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import Link from "../../../../_runtime/01506_Link.js";
+import Link from "../../../../_runtime/01507_Link.js";
 import dismissible_content from "../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import UserProfilePrivacyNoticeDefault from "UserProfilePrivacyNotice.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -93,10 +93,10 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let onPress;
   closure_12 = undefined;
   colors = undefined;
-  const dismissOnNavigation = navigateToPremium(15830).useConfig({
+  const dismissOnNavigation = navigateToPremium(15857).useConfig({
     location: "UserProfileDismissibleUpsells",
   }).dismissOnNavigation;
-  let obj = navigateToPremium(15830);
+  let obj = navigateToPremium(15857);
   let tmp = navigateToPremium;
   items = [shouldAutoDismissRef, didDismissRef];
   const stateFromStores = navigateToShop(504).useStateFromStores(items, () =>
@@ -118,12 +118,12 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   didDismissRef = obj3.useRef(false);
   currentUser = closure_14();
   let obj2 = navigateToShop(504);
-  trackUserProfileAction = navigateToShop(8836).useUserProfileAnalyticsContext().trackUserProfileAction;
-  const tmp3Result = navigateToShop(8836);
+  trackUserProfileAction = navigateToShop(8852).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const tmp3Result = navigateToShop(8852);
   const items2 = [currentUser];
   const stateFromStores1 = navigateToShop(504).useStateFromStores(items2, () => currentUser.getCurrentUser());
   const tmp3Result3 = navigateToShop(504);
-  closure_10 = navigateToShop(2179).isPremium(stateFromStores1);
+  closure_10 = navigateToShop(2180).isPremium(stateFromStores1);
   const items3 = [navigateToShop, trackUserProfileAction];
   onPress = obj3.useCallback(() => {
     trackUserProfileAction({ action: TrackUserProfileActions.VISIT_SHOP });
@@ -142,7 +142,7 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let tmp8 = null;
   if (stateFromStores) {
     let obj4 = { contentTypes: null, children: null };
-    const items6 = [tmp3(5021).DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS];
+    const items6 = [tmp3(5036).DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS];
     obj4.contentTypes = items6;
     obj4.children = function children(markAsDismissed) {
       markAsDismissed = markAsDismissed.markAsDismissed;
@@ -235,19 +235,19 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
         const tmp17Result4 = onPress(dismissOnNavigation, obj9);
       }
     };
-    tmp8 = onPress(tmp(11392), obj4);
-    const tmpResult = tmp(11392);
+    tmp8 = onPress(tmp(11411), obj4);
+    const tmpResult = tmp(11411);
   }
   return tmp8;
 }
 const View = fn(17).View;
-const TrackUserProfileActions = fn(8722).TrackUserProfileActions;
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const TrackUserProfileActions = fn(8738).TrackUserProfileActions;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-let items = [...fn(5992).Gradients.PREMIUM_GUILD];
+let items = [...fn(6006).Gradients.PREMIUM_GUILD];
 let closure_13 = items.reverse();
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   upsellContainer: {
     paddingVertical: 16,

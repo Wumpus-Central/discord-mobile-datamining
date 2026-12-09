@@ -24,7 +24,7 @@ function conjureChannelAppId(channel) {
   }
   return tmp2;
 }
-let GuildChannelStore = fn(5119);
+let GuildChannelStore = fn(5134);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
@@ -71,10 +71,10 @@ export function conjureSettingChannels(channels, channel_filter) {
   const mapped = items1.map((channel) => channel.channel);
   return mapped.filter((type) => !set.has(type.type));
 }
-export function getConjureProjectAccessSettings(flags) {
+export function getConjureProjectAccessSettings(arg0) {
   return {
-    isPublic: flags & ConjureProjectTypes.ConjureProjectFlags.PUBLIC,
-    isGuildCollaboration: flags & ConjureProjectTypes.ConjureProjectFlags.GUILD_COLLABORATION,
+    isPublic: arg0 & ConjureProjectTypes.ConjureProjectFlags.PUBLIC,
+    isGuildCollaboration: arg0 & ConjureProjectTypes.ConjureProjectFlags.GUILD_COLLABORATION,
   };
 }
 export { conjureChannelAppId };

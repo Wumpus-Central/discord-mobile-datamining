@@ -149,6 +149,8 @@ export const ComponentType = {
   [26]: "MENU_ACTION_ITEM",
   COLOR_PICKER: 28,
   [28]: "COLOR_PICKER",
+  SECTION_V2: 29,
+  [29]: "SECTION_V2",
 };
 export const ButtonStyle = {
   PRIMARY: 1,

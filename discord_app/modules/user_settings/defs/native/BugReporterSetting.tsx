@@ -1,6 +1,6 @@
 // discord_app/modules/user_settings/defs/native/BugReporterSetting.tsx
 import util from "../../../../intl/index.native.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02125_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import BugReporterExperimentDefault from "../../../bug_reporter/BugReporterExperiment.tsx";
 import BugReportStore from "../../../bug_reporter/BugReportStore.tsx";
@@ -9,18 +9,18 @@ require = fn;
 function useBugReporterExperimentSettingPredicate() {
   return BugReporterExperimentDefault.useConfig({ location: "native-settings" }).hasBugReporterAccess;
 }
-const SettingBuilders = fn(11785);
+const SettingBuilders = fn(11818);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["/tZh0A"]);
   },
   parent: null,
-  IconComponent: fn(17837).BugIcon,
+  IconComponent: fn(17859).BugIcon,
   onPress: function handleBugReporterSettingPress() {
     if (!BugReportStore.getField("isReportOpen")) {
       BugReportStore.setState({ isReportOpen: true });
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10925, dependencyMap.paths));
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10943, dependencyMap.paths));
     }
   },
   withArrow: true,

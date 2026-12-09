@@ -1,5 +1,4 @@
 // discord_app/modules/toast/native/ToastUtils.tsx
-import Constants from "../../../Constants.tsx";
 import util from "../../../intl/index.native.tsx";
 import v1 from "../../../../_runtime/01271_v1.js";
 import AvatarUtilsDefault from "../../../utils/AvatarUtils.tsx";
@@ -14,9 +13,10 @@ import DownloadIcon from "../../../design/components/Icon/native/redesign/genera
 import CircleInformationIcon from "../../../design/components/Icon/native/redesign/generated/CircleInformationIcon.tsx";
 import TrashIcon from "../../../design/components/Icon/native/redesign/generated/TrashIcon.tsx";
 import ClockIcon from "../../../design/components/Icon/native/redesign/generated/ClockIcon.tsx";
+import Constants from "../../../Constants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
-const VerificationCriteria = Constants.VerificationCriteria;
+({ AbortCodes: c3, VerificationCriteria: closure_4 } = Constants);
 const result = size.fileFinishedImporting("modules/toast/native/ToastUtils.tsx");
 
 export function presentAddedFriendToast() {
@@ -40,10 +40,10 @@ export function presentFriendRequestAcceptedToast(dependencyMap) {
   const obj = ToastActionCreatorsDefault;
   obj.open("TOAST_FRIEND_REQUEST_ACCEPTED", {
     text: stringResult,
-    icon: tmp2(5910).UserPlusIcon,
+    icon: tmp2(5924).UserPlusIcon,
     iconColor: "status-positive",
   });
-  const obj3 = { text: stringResult, icon: tmp2(5910).UserPlusIcon, iconColor: "status-positive" };
+  const obj3 = { text: stringResult, icon: tmp2(5924).UserPlusIcon, iconColor: "status-positive" };
 }
 export function presentGameFriendRequestAcceptedToast() {
   const obj2 = { text: null, icon: null, iconColor: "status-positive" };
@@ -217,11 +217,11 @@ export function unverifiedVoiceGate(check) {
     stringResult = intl4.string(util.t.vdSOpz);
   } else if (tmp4) {
     const intl3 = util.intl;
-    const obj2 = { min: VerificationCriteria.MEMBER_AGE };
+    const obj2 = { min: constants2.MEMBER_AGE };
     stringResult = intl3.formatToPlainString(util.t.v1ktYb, obj2);
   } else if (tmp3) {
     const intl2 = util.intl;
-    const obj3 = { min: VerificationCriteria.ACCOUNT_AGE };
+    const obj3 = { min: constants2.ACCOUNT_AGE };
     stringResult = intl2.formatToPlainString(util.t.sncw41, obj3);
   } else {
     if (missingVerificationRole) {
@@ -293,6 +293,46 @@ export function roleCreateFailedToast() {
   const intl = util.intl;
   obj2.text = intl.string(util.t.hbr6Uj);
   ToastActionCreatorsDefault.open("ROLE_CREATION_FAILED", obj2);
+}
+export function presentCollectiblesPurchasesLoadFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t.XoiBXs);
+  ToastActionCreatorsDefault.open("COLLECTIBLES_PURCHASES_LOAD_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentPrivateChannelOpenFailed(body) {
+  let code;
+  if (body != null) {
+    body = body.body;
+    if (body != null) {
+      code = body.code;
+    }
+  }
+  if (code !== constants.QUARANTINED) {
+    const intl = util.intl;
+    const stringResult = intl.string(util.t["18TrKr"]);
+    const obj2 = { text: stringResult, variant: "critical" };
+    ToastActionCreatorsDefault.open("PRIVATE_CHANNEL_OPEN_FAILED", obj2);
+  }
+}
+export function presentUserNoteSaveFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t.iQTVdR);
+  ToastActionCreatorsDefault.open("USER_NOTE_SAVE_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentPinsLoadFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t.MmBKoa);
+  ToastActionCreatorsDefault.open("PINS_LOAD_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentMessagesLoadFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t["1zUvlw"]);
+  ToastActionCreatorsDefault.open("MESSAGES_LOAD_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentMessageJumpLoadFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t.cI9c1r);
+  ToastActionCreatorsDefault.open("MESSAGES_LOAD_FAILED", { text: stringResult, variant: "critical" });
 }
 export function presentFailedToast(intl) {
   ToastActionCreatorsDefault.open("FAILED", { text: intl, variant: "critical" });

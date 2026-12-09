@@ -9,14 +9,14 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
 let size = {
-  shape: fn(8774).CutoutShape.RoundedRect,
-  x: fn(6654).ImageSizes[fn(undefined, 6654).GuildIconSizes.NORMAL] - -6 - 24,
+  shape: fn(8790).CutoutShape.RoundedRect,
+  x: fn(6668).ImageSizes[fn(undefined, 6668).GuildIconSizes.NORMAL] - -6 - 24,
   y: -6,
   width: 24,
   height: 24,
   cornerRadius: nativeDefault.radii.sm,
 };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_9 = createStyles.createStyles({
   warningBadge: {
     position: "absolute",
@@ -37,7 +37,7 @@ export default function AlertNotification(notification) {
   const channel = notification.channel;
   const guild = notification.guild;
   const tmp = closure_9();
-  const incidentData = channel(10859).useGuildIncidentsState(notification.key).incidentData;
+  const incidentData = channel(10877).useGuildIncidentsState(notification.key).incidentData;
   let raidDetectedAt;
   if (incidentData != null) {
     raidDetectedAt = incidentData.raidDetectedAt;
@@ -70,12 +70,12 @@ export default function AlertNotification(notification) {
   const obj4 = { cutouts: null, children: null };
   const items2 = [size];
   obj4.cutouts = items2;
-  let obj = channel(10859);
-  obj4.children = closure_5(guild(6654), { guild, selected: false });
-  const items3 = [closure_5(guild(8774), obj4)];
+  let obj = channel(10877);
+  obj4.children = closure_5(guild(6668), { guild, selected: false });
+  const items3 = [closure_5(guild(8790), obj4)];
   const obj5 = { style: tmp.warningBadge, children: null };
-  const tmp8 = guild(8774);
-  obj5.children = closure_5(channel(8043).WarningIcon, {
+  const tmp8 = guild(8790);
+  obj5.children = closure_5(channel(8057).WarningIcon, {
     style: tmp.warningIcon,
     color: guild(575).colors.ICON_FEEDBACK_WARNING,
   });
@@ -83,8 +83,8 @@ export default function AlertNotification(notification) {
   obj3.children = items3;
   obj2.icon = closure_7(closure_6, obj3);
   obj2.header = memo;
-  obj2.children = closure_5(channel(10874).SystemMessageText, { text: stringResult });
+  obj2.children = closure_5(channel(10892).SystemMessageText, { text: stringResult });
   obj2.onPress = callback;
   obj2.notification = notification;
-  return closure_5(channel(10912).NotificationPressable, obj2);
+  return closure_5(channel(10930).NotificationPressable, obj2);
 }

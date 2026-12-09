@@ -46,15 +46,15 @@ function getGameOrganizationAccountLinkStatus(id) {
     return str;
   }
 }
-const FetchState = fn(7555).FetchState;
+const FetchState = fn(7569).FetchState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/gameOrganizationAccountLinkStatus.tsx");
 
 export { getGameOrganizationAccountLinkStatus };
-export function useGameOrganizationAccountLinkStatus(id) {
-  _require = id;
+export function useGameOrganizationAccountLinkStatus(id1) {
+  _require = id1;
   items = [ApplicationStore, AuthorizedAppsStore];
-  const items1 = [id];
+  const items1 = [id1];
   return require("initialize").useStateFromStores(
     items,
     () => {

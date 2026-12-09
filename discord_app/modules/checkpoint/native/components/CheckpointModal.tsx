@@ -2,7 +2,7 @@
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import Server from "../../../../flow/Server.tsx";
-import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02125_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
@@ -80,7 +80,7 @@ function CheckpointAvailableModal(source) {
     items = [obj3];
     obj2.components = items;
     const tmp2 = new MessageRecord(obj2);
-    let obj7 = { message: tmp2, source: "checkpoint", customSendHandler: null };
+    const obj7 = { message: tmp2, source: "checkpoint", customSendHandler: null };
     closure_1 = asyncGeneratorStep(async (arg0, arg1, arg2) => {
       closure_0 = arg0;
       const withMessage = arg1;
@@ -89,98 +89,24 @@ function CheckpointAvailableModal(source) {
       c8 = 0;
       c6 = 0;
       const iter = (async (arg0, value, arg2) => {
-        if (c8 === 2) {
-          c8 = 3;
-          throw new TypeError("Generator functions may not be called on executing generators");
-        } else if (tmp6 === 3) {
-          if (arg0 === 1) {
-            throw value;
-          } else if (arg0 === 2) {
-            obj3 = { value, done: true };
-            return obj3;
-          } else {
-            return { value: "JSON", done: null };
-          }
-        } else {
-          try {
-            c8 = 2;
-            if (0 === c7) {
-              if (arg0 === 1) {
-                c8 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c8 = 3;
-                const obj5 = { value, done: true };
-                return obj5;
-              } else {
-                closure_5 = tmp3;
-                closure_4 = tmp44;
-                let withMessage2;
-                closure_132_2 = undefined;
-                closure_132_0 = closure_0;
-                withMessage2 = withMessage.withMessage;
-                closure_132_2 = dependencyMap;
-                c7 = 1;
-                c8 = 1;
-                return { value: "formatToPlainString", done: true };
-              }
-            } else if (1 === tmp7) {
-              if (arg0 === 1) {
-                c8 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c8 = 3;
-                const obj7 = { value, done: true };
-                return obj7;
-              } else {
-                closure_132_2(true);
-                c6 = 1;
-                c3 = withMessage2;
-                if (withMessage2 == null) {
-                  c3 = "";
-                }
-                c7 = 3;
-                c8 = 1;
-                const obj8 = {
-                  value: closure_0(12544).sendCheckpointCard(closure_132_0, c3, closure_133_0),
-                  done: false,
-                };
-                return obj8;
-              }
-            } else if (2 === tmp7) {
-              c6 = 0;
-              closure_132_2(false);
-              const intl = closure_0(1113).intl;
-              closure_0(5901).presentError(intl.string(closure_0(1113).t.fEptJP));
-              c8 = 3;
-              const obj9 = { value: undefined, done: true };
-              return obj9;
-            } else if (arg0 === 1) {
-              c8 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 0;
-              c8 = 3;
-              const obj10 = { value, done: true };
-              return obj10;
-            } else {
-              const result = closure_0(12534).trackCheckpoint2026CardShared(closure_133_0);
-              c6 = 0;
-              const obj = closure_0(12534);
-              closure_0(8955).closeForwardModal();
-              c8 = 3;
-              return { value: "JSON", done: null };
-            }
-          } catch (tmp43) {
-            if (tmp4 === c6) {
-              c8 = tmp2;
-              throw tmp43;
-            } else {
-              c7 = tmp;
-            }
-            tmp44 = c6;
-          }
+        closure_5 = tmp3;
+        closure_4 = tmp44;
+        closure_132_0 = closure_0;
+        const withMessage2 = withMessage.withMessage;
+        closure_132_2 = dependencyMap;
+        await "formatToPlainString";
+        closure_132_2(true);
+        c3 = withMessage2;
+        if (withMessage2 == null) {
+          c3 = "";
         }
+        await closure_0(12570).sendCheckpointCard(closure_132_0, c3, closure_133_0);
+        const result = closure_0(12560).trackCheckpoint2026CardShared(closure_133_0);
+        closure_0(8971).closeForwardModal();
+        await "JSON";
+        closure_132_2(false);
+        const intl = closure_0(1113).intl;
+        closure_0(5915).presentError(intl.string(closure_0(1113).t.fEptJP));
       })();
       iter.next();
       return iter;
@@ -197,37 +123,37 @@ function CheckpointAvailableModal(source) {
     };
     ForwardModalUtils.openForwardModal(obj7);
   }
-  route(12565)(source.source);
-  const fetchCheckpointGames = stateFromStores(12566).useFetchCheckpointGames();
-  let obj = stateFromStores(12566);
-  const checkpointCloseAnalytics = stateFromStores(12567).useCheckpointCloseAnalytics();
-  route(12568)();
-  route(12569)();
-  route(12570)();
+  route(12591)(source.source);
+  const fetchCheckpointGames = stateFromStores(12592).useFetchCheckpointGames();
+  let obj = stateFromStores(12592);
+  const checkpointCloseAnalytics = stateFromStores(12593).useCheckpointCloseAnalytics();
+  route(12594)();
+  route(12595)();
+  route(12596)();
   const tmp10 = closure_23();
-  const rect = route(1633)();
-  let obj2 = stateFromStores(12567);
-  ({ width, height } = route(1499)());
+  const rect = route(1634)();
+  let obj2 = stateFromStores(12593);
+  ({ width, height } = route(1500)());
   let str = "MobilePortrait";
   if (width > height) {
     str = "MobileLandscape";
   }
-  const tmp11 = route(1499)();
+  const tmp11 = route(1500)();
   items = [c9];
   stateFromStores = stateFromStores(504).useStateFromStores(items, () => _undefined.stats);
   const tmp4Result = stateFromStores(504);
-  const checkpointFlow = stateFromStores(12538).getCheckpointFlow(stateFromStores);
-  const tmp4Result12 = stateFromStores(12538);
+  const checkpointFlow = stateFromStores(12564).getCheckpointFlow(stateFromStores);
+  const tmp4Result12 = stateFromStores(12564);
   const items1 = [c9];
   let stateFromStores1 = stateFromStores(504).useStateFromStores(items1, () => _undefined.isCharacterCreatorEnabled);
-  [route, dependencyMap] = route(12571)(checkpointFlow);
-  const tmp19 = route(12572)(route);
+  [route, dependencyMap] = route(12597)(checkpointFlow);
+  const tmp19 = route(12598)(route);
   const tmp4Result13 = stateFromStores(504);
-  const checkpointStepAnalytics = stateFromStores(12567).useCheckpointStepAnalytics(route);
-  const tmp4Result14 = stateFromStores(12567);
-  const checkpointRoutePresentation = stateFromStores(6492).getCheckpointRoutePresentation(route);
+  const checkpointStepAnalytics = stateFromStores(12593).useCheckpointStepAnalytics(route);
+  const tmp4Result14 = stateFromStores(12593);
+  const checkpointRoutePresentation = stateFromStores(6506).getCheckpointRoutePresentation(route);
   ({ characterStage, statsScreen } = checkpointRoutePresentation);
-  let tmp22 = route === tmp4(6492).CheckpointRoute.HOME;
+  let tmp22 = route === tmp4(6506).CheckpointRoute.HOME;
   if (!tmp22) {
     tmp22 = null != statsScreen;
   }
@@ -239,41 +165,41 @@ function CheckpointAvailableModal(source) {
       STATS = constants.CUSTOMIZATION_ROUTE_CHANGE;
     }
   }
-  const tmp4Result15 = stateFromStores(6492);
-  let result = stateFromStores(6492).isCheckpointCustomizationRoute(route);
-  const tmp28 = route === stateFromStores(6492).CheckpointRoute.SUMMARY;
-  const tmp4Result16 = stateFromStores(6492);
+  const tmp4Result15 = stateFromStores(6506);
+  let result = stateFromStores(6506).isCheckpointCustomizationRoute(route);
+  const tmp28 = route === stateFromStores(6506).CheckpointRoute.SUMMARY;
+  const tmp4Result16 = stateFromStores(6506);
   const items2 = [c9];
   stateFromStores2 = stateFromStores(504).useStateFromStores(items2, () => _undefined.character);
   const tmp4Result17 = stateFromStores(504);
-  const characterCardColorPalette = stateFromStores(6147).getCharacterCardColorPalette(stateFromStores2);
-  const tmp4Result18 = stateFromStores(6147);
-  const cardColors = stateFromStores(6147).getCardColors(characterCardColorPalette);
-  const tmp33 = route === stateFromStores(6492).CheckpointRoute.FINALIZE_CHARACTER;
-  _slicedToArray = tmp(12573)();
-  route(12581)();
+  const characterCardColorPalette = stateFromStores(6161).getCharacterCardColorPalette(stateFromStores2);
+  const tmp4Result18 = stateFromStores(6161);
+  const cardColors = stateFromStores(6161).getCardColors(characterCardColorPalette);
+  const tmp33 = route === stateFromStores(6506).CheckpointRoute.FINALIZE_CHARACTER;
+  _slicedToArray = tmp(12599)();
+  route(12607)();
   const tmp32 = tmp28 ? cardColors.primaryBackgroundColor : closure_11;
-  const tmp4Result19 = stateFromStores(6147);
-  [tmp36, tmp37] = noop.useState(stateFromStores(6490).CheckpointCustomizationOption.BASE);
+  const tmp4Result19 = stateFromStores(6161);
+  [tmp36, tmp37] = noop.useState(stateFromStores(6504).CheckpointCustomizationOption.BASE);
   if (!tmp33) {
-    let BASE = tmp4(6490).getCustomizationOptionForCharacterStage(characterStage);
+    let BASE = tmp4(6504).getCustomizationOptionForCharacterStage(characterStage);
     if (BASE == null) {
-      BASE = tmp4(6490).CheckpointCustomizationOption.BASE;
+      BASE = tmp4(6504).CheckpointCustomizationOption.BASE;
     }
-    const tmp4Result20 = tmp4(6490);
+    const tmp4Result20 = tmp4(6504);
   }
-  const tmp16Result = _slicedToArray(noop.useState(stateFromStores(6490).CheckpointCustomizationOption.BASE), 2);
-  const hasItem = route(12583)().includes(tmp4(6490).CUSTOMIZATION_OPTION_TO_TRAIT[tmp36]);
+  const tmp16Result = _slicedToArray(noop.useState(stateFromStores(6504).CheckpointCustomizationOption.BASE), 2);
+  const hasItem = route(12609)().includes(tmp4(6504).CUSTOMIZATION_OPTION_TO_TRAIT[tmp36]);
   let tmp42 = result;
-  const obj14 = route(12583)();
+  const obj14 = route(12609)();
   if (result) {
     tmp42 = !tmp39;
   }
-  let tmp57Result = route === tmp4(6492).CheckpointRoute.INTRODUCTION;
-  const tmpResultResult = route(8809)({ isMounted: tmp42 });
+  let tmp57Result = route === tmp4(6506).CheckpointRoute.INTRODUCTION;
+  const tmpResultResult = route(8825)({ isMounted: tmp42 });
   const height2 = tmpResultResult.height;
   ({ ref, onLayout } = tmpResultResult);
-  const tmpResult = route(8809);
+  const tmpResult = route(8825);
   if (result) {
     if (null != height2) {
       let sum = rect.bottom + sum1 + height2;
@@ -292,25 +218,25 @@ function CheckpointAvailableModal(source) {
     let merged = Object.assign(obj3);
     obj4.currentRoute = route;
     obj4.direction = 1;
-    const tmp4Result22 = tmp4(12538);
-    const tmp53 = null == tmp4(12538).getAdjacentCheckpointRoute(obj4);
-    const tmpResult10 = tmp(12584);
+    const tmp4Result22 = tmp4(12564);
+    const tmp53 = null == tmp4(12564).getAdjacentCheckpointRoute(obj4);
+    const tmpResult10 = tmp(12610);
     let obj5 = {
-      onExitPlaying: tmp(12584)(tmp(12585)),
+      onExitPlaying: tmp(12610)(tmp(12611)),
       onExitFinished() {
         transition(1, { skipThrottle: true, hapticType: null });
       },
     };
-    const tmp56 = tmp(12586)(obj5);
+    const tmp56 = tmp(12612)(obj5);
     ({ isCharacterExiting, startExit: c9 } = tmp56);
     let obj6 = { theme: ThemeTypes.DARK, children: null };
     let obj7 = { style: tmp10.container, children: null };
     if (stateFromStores1) {
       let EXIT = characterStage;
       if (isCharacterExiting) {
-        EXIT = tmp4(6492).CheckpointCharacterStage.EXIT;
+        EXIT = tmp4(6506).CheckpointCharacterStage.EXIT;
       }
-      let obj8 = {
+      const obj8 = {
         stage: EXIT,
         layout: str,
         characterBottomInset: sum,
@@ -328,23 +254,23 @@ function CheckpointAvailableModal(source) {
       obj8.onExitPlaying = tmp56.handleExitPlaying;
       obj8.style = tmp10.layer;
       if (tmp57Result) {
-        let obj9 = { layout: str, onCharacterBottomInsetChange: tmp46 };
-        tmp57Result = closure_20(tmp(12767), obj9);
+        const obj9 = { layout: str, onCharacterBottomInsetChange: tmp46 };
+        tmp57Result = closure_20(tmp(12793), obj9);
       }
       obj8.children = tmp57Result;
-      stateFromStores1 = closure_20(tmp(12587), obj8);
-      const tmpResult11 = tmp(12587);
+      stateFromStores1 = closure_20(tmp(12613), obj8);
+      const tmpResult11 = tmp(12613);
     }
     const items4 = [stateFromStores1, , , , , ,];
-    let obj10 = { visible: tmp22, enter: exit, exit, hiddenScale, style: tmp10.layer, children: null };
-    const tmpResult1Result = tmp(12584)(tmp(12585));
+    const obj10 = { visible: tmp22, enter: exit, exit, hiddenScale, style: tmp10.layer, children: null };
+    const tmpResult1Result = tmp(12610)(tmp(12611));
     let prop;
-    const tmpResult12 = tmp(12588);
+    const tmpResult12 = tmp(12614);
     if (tmp28) {
       prop = cardColors.backgroundGradientStartColor;
     }
     const obj11 = { gradientStartColor: prop };
-    obj10.children = closure_20(tmp(12776), obj11);
+    obj10.children = closure_20(tmp(12802), obj11);
     items4[1] = closure_20(tmpResult12, obj10);
     const obj13 = {
       visible: tmp22,
@@ -355,7 +281,7 @@ function CheckpointAvailableModal(source) {
       style: tmp10.layer,
       children: null,
     };
-    const tmpResult13 = tmp(12776);
+    const tmpResult13 = tmp(12802);
     const obj15 = {
       route,
       onNextStep: function handleNextStep() {
@@ -365,23 +291,23 @@ function CheckpointAvailableModal(source) {
         transition(-1, { skipThrottle: true, hapticType: null });
       },
     };
-    obj13.children = closure_20(tmp(12777), obj15);
-    items4[2] = closure_20(tmp(12588), obj13);
-    const tmpResult14 = tmp(12588);
+    obj13.children = closure_20(tmp(12803), obj15);
+    items4[2] = closure_20(tmp(12614), obj13);
+    const tmpResult14 = tmp(12614);
     if (tmp28) {
       let clydeLogoImage = cardColors.clydeLogoImage;
     } else {
-      clydeLogoImage = tmp(6152);
+      clydeLogoImage = tmp(6166);
     }
     const obj16 = { logoAnimatedUri: clydeLogoImage, logoStaticUri: null, color: null };
     if (tmp28) {
       let clydeLogoStaticImage = cardColors.clydeLogoStaticImage;
     } else {
-      clydeLogoStaticImage = tmp(6153);
+      clydeLogoStaticImage = tmp(6167);
     }
     obj16.logoStaticUri = clydeLogoStaticImage;
     obj16.color = tmp32;
-    items4[3] = closure_20(tmp(12833), obj16);
+    items4[3] = closure_20(tmp(12859), obj16);
     let tmp57Result3 = tmp39;
     if (tmp39) {
       tmp57Result3 = width / height >= 1.3333333333333333;
@@ -400,13 +326,13 @@ function CheckpointAvailableModal(source) {
       items5[1] = { marginTop: null, marginLeft: null };
       obj17.style = items5;
       const obj19 = { customizationOption: tmp36 };
-      obj17.children = closure_20(tmp(12836), obj19);
-      tmp57Result3 = closure_20(tmp(12588), obj17);
+      obj17.children = closure_20(tmp(12862), obj19);
+      tmp57Result3 = closure_20(tmp(12614), obj17);
       const obj18 = { marginTop: null, marginLeft: null };
-      const tmpResult16 = tmp(12588);
+      const tmpResult16 = tmp(12614);
     }
     items4[4] = tmp57Result3;
-    const tmpResult15 = tmp(12833);
+    const tmpResult15 = tmp(12859);
     if (result) {
       result = !tmp19;
     }
@@ -465,9 +391,9 @@ function CheckpointAvailableModal(source) {
       onSelectTraitOption: null,
     };
     const obj21 = { marginLeft: null, marginRight: null, marginBottom: null };
-    const tmpResult17 = tmp(12588);
-    obj24.onSelectTraitOption = tmp4(12544).selectCharacterTrait;
-    obj23.children = closure_20(tmp(12837), obj24);
+    const tmpResult17 = tmp(12614);
+    obj24.onSelectTraitOption = tmp4(12570).selectCharacterTrait;
+    obj23.children = closure_20(tmp(12863), obj24);
     obj20.children = closure_20(transition, obj23);
     items4[5] = closure_20(tmpResult17, obj20);
     const obj25 = {
@@ -495,7 +421,7 @@ function CheckpointAvailableModal(source) {
         const obj4 = { previousRoute, route: checkpointReplayRoute };
       },
       onShare: function handleShare() {
-        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12548, dependencyMap.paths), "CheckpointShare", {
+        ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12574, dependencyMap.paths), "CheckpointShare", {
           character: stateFromStores2,
           stats: stateFromStores,
           onForward: handleForward,
@@ -503,12 +429,12 @@ function CheckpointAvailableModal(source) {
       },
       isLastRoute: tmp53,
     };
-    items4[6] = closure_20(tmp(12780), obj25);
+    items4[6] = closure_20(tmp(12806), obj25);
     obj7.children = items4;
     obj6.children = closure_21(transition, obj7);
-    const tmpResult18 = tmp(12837);
-    const obj26 = { route, children: closure_20(tmp4(5250).ThemeContextProvider, obj6) };
-    return closure_20(tmp4(12589).CheckpointStepFocusProvider, obj26);
+    const tmpResult18 = tmp(12863);
+    const obj26 = { route, children: closure_20(tmp4(5264).ThemeContextProvider, obj6) };
+    return closure_20(tmp4(12615).CheckpointStepFocusProvider, obj26);
   }
   sum = null;
   if (tmp57Result) {
@@ -518,15 +444,15 @@ function CheckpointAvailableModal(source) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const CheckpointFetchStates = fn(12536).CheckpointFetchStates;
-const CheckpointConstants = fn(6122);
+const CheckpointFetchStates = fn(12562).CheckpointFetchStates;
+const CheckpointConstants = fn(6136);
 ({
   CHECKPOINT_CONTROL_SIZE,
   CHECKPOINT_NAV_HEIGHT,
   CHECKPOINT_PRIMARY: closure_11,
   CHECKPOINT_LOGO_SIZE,
 } = CheckpointConstants);
-const CheckpointTransitionConstants = fn(12547);
+const CheckpointTransitionConstants = fn(12573);
 ({
   CHECKPOINT_BACKGROUND_FADE: closure_12,
   CHECKPOINT_CHARACTER_PAGE_FADE_IN: map1,
@@ -541,7 +467,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_20, jsxs: closure_21 } = jsxProd);
 let sum = CHECKPOINT_CONTROL_SIZE + nativeDefault.space.PX_16;
 const sum1 = sum + nativeDefault.space.PX_24;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   container: { height: "100%", backgroundColor: nativeDefault.colors.BLACK },
   loader: null,
@@ -557,7 +483,7 @@ obj2.loader = { flex: 1, justifyContent: "center", alignItems: "center", backgro
 obj2.layer = { position: "absolute", width: "100%", height: "100%" };
 obj2.customizationSection = { position: "absolute", left: 0, right: 0, bottom: sum1 };
 let rect = {
-  top: (CHECKPOINT_NAV_HEIGHT + fn(12564).CHECKPOINT_HEADER_BUTTON_SIZE) / 2,
+  top: (CHECKPOINT_NAV_HEIGHT + fn(12590).CHECKPOINT_HEADER_BUTTON_SIZE) / 2,
   bottom: CHECKPOINT_CONTROL_SIZE + nativeDefault.space.PX_16,
   left: "59%",
   marginLeft: 0,

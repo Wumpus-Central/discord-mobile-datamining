@@ -2,7 +2,7 @@
 import initialize from "../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../intl/index.native.tsx";
 import Server from "../../flow/Server.tsx";
-import _modDef3564 from "AgeAssurance.messages.js";
+import _modDef3567 from "AgeAssurance.messages.js";
 import AgeGatedFeature from "../../../discord_common/js/shared/shared-constants/AgeGatedFeature.tsx";
 import RegionalFeatureConfigUtils from "../regional_feature_config/RegionalFeatureConfigUtils.tsx";
 import usePreviousDefault from "../../hooks/usePrevious.tsx";
@@ -24,18 +24,18 @@ function useShouldCallReactiveCheck() {
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
   }
-  let tmp5 = prop !== tmp(2122).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
+  let tmp5 = prop !== tmp(2123).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
   if (tmp5) {
     let prop1;
     if (stateFromStores != null) {
       prop1 = stateFromStores.ageVerificationStatus;
     }
-    tmp5 = prop1 !== tmp(2122).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+    tmp5 = prop1 !== tmp(2123).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
   }
   _require = tmp5;
   const obj = require("initialize");
   const isFeatureAgeGated = require("RegionalFeatureConfigUtils").useIsFeatureAgeGated(
-    tmp(5849).AgeGatedFeature.REACTIVE_CHECK,
+    tmp(5863).AgeGatedFeature.REACTIVE_CHECK,
   );
   const tmpResult = require("RegionalFeatureConfigUtils");
   const items1 = [AgeVerificationStore];
@@ -135,13 +135,13 @@ let closure_15 = async function _maybePerformReactiveCheck() {
     }
   }
 };
-fn(5846).FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS;
+fn(5860).FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS;
 const AgeGateConstants = fn(1096);
 ({ AgeGateSource, REACTIVE_CHECK_AGE_GATE_SOURCES: closure_10 } = AgeGateConstants);
 let items = [
-  fn(5847).AgeVerificationModalEntryPoint.STAGE_CHANNEL_AGE_VERIFICATION_PROMPT,
-  fn(5847).AgeVerificationModalEntryPoint.START_STAGE_PROMPT,
-  fn(5847).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND,
+  fn(5861).AgeVerificationModalEntryPoint.STAGE_CHANNEL_AGE_VERIFICATION_PROMPT,
+  fn(5861).AgeVerificationModalEntryPoint.START_STAGE_PROMPT,
+  fn(5861).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND,
 ];
 const set = new Set(items);
 let items1 = [, , , , ,];
@@ -367,13 +367,13 @@ export function useOnAgeGroupChange(current) {
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
   }
-  let tmp6 = prop !== tmp(2122).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
+  let tmp6 = prop !== tmp(2123).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
   if (tmp6) {
     let prop1;
     if (stateFromStores != null) {
       prop1 = stateFromStores.ageVerificationStatus;
     }
-    tmp6 = prop1 !== tmp(2122).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+    tmp6 = prop1 !== tmp(2123).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
   }
   const isAgeVerified = tmp6;
   let obj = require("initialize");
@@ -446,15 +446,15 @@ export function getAgeVerificationGetStartedTitle(entryPoint, arg1) {
   if (hasItem) {
     let stringResult = string(util.t.lSWVTM);
   } else if (flag) {
-    stringResult = string(_modDef3564["/kgWIg"]);
+    stringResult = string(_modDef3567["/kgWIg"]);
   } else {
     stringResult = string(util.t.xYXsr6);
   }
   return stringResult;
 }
-export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrlHook) {
-  let flag = isSuspendedUser;
-  if (isSuspendedUser === undefined) {
+export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrlHook, arg2) {
+  let flag = arg2;
+  if (arg2 === undefined) {
     flag = false;
   }
   let flag2 = arg4;
@@ -466,14 +466,14 @@ export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrl
     let stringResult = intl6.string(util.t["S/xS/w"]);
   } else if (flag) {
     const intl5 = util.intl;
-    stringResult = intl5.string(_modDef3564.h7qzoa);
+    stringResult = intl5.string(_modDef3567.h7qzoa);
   } else {
     if (flag2) {
       if (null != handleOnHelpUrlHook) {
         if (null != fn) {
           const intl4 = util.intl;
           const obj2 = { handleOnHelpUrlHook, handleOnTrustedProvidersHook: fn };
-          stringResult = intl4.format(_modDef3564["+Ft5ch"], obj2);
+          stringResult = intl4.format(_modDef3567["+Ft5ch"], obj2);
         }
       }
     }
@@ -481,13 +481,13 @@ export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrl
       if (null != handleOnHelpUrlHook) {
         const intl3 = util.intl;
         const obj3 = { handleOnHelpUrlHook };
-        stringResult = intl3.format(_modDef3564["22HSSI"], obj3);
+        stringResult = intl3.format(_modDef3567["22HSSI"], obj3);
       }
     }
     if (null != handleOnHelpUrlHook) {
       const intl2 = util.intl;
       const obj = { handleOnHelpUrlHook };
-      stringResult = intl2.format(_modDef3564.RpMIT0, obj);
+      stringResult = intl2.format(_modDef3567.RpMIT0, obj);
     } else {
       const intl = util.intl;
       stringResult = intl.string(util.t.HxS3oQ);

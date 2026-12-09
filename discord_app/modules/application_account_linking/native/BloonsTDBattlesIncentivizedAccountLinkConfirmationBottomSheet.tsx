@@ -1,5 +1,5 @@
 // discord_app/modules/application_account_linking/native/BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet.tsx
-import _modDef3822 from "../IncentivizedAccountLinking.messages.js";
+import _modDef3825 from "../IncentivizedAccountLinking.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import useAnalyticsLocationsDefault from "../../app_analytics/useAnalyticsLocations.tsx";
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
@@ -16,20 +16,20 @@ let result = size.fileFinishedImporting(
 );
 
 export default function BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet() {
-  const bloonsTDBattlesUpsellExperiment = analyticsLocations(19791).bloonsTDBattlesUpsellExperiment;
+  const bloonsTDBattlesUpsellExperiment = analyticsLocations(19846).bloonsTDBattlesUpsellExperiment;
   analyticsLocations = useAnalyticsLocationsDefault(AnalyticsLocationDefault.ACTION_SHEET).analyticsLocations;
   let obj = { title: null, description: null, actions: null };
   const intl = analyticsLocations(1113).intl;
-  obj.title = intl.formatToPlainString(_modDef3822["WdW7U/"], {
+  obj.title = intl.formatToPlainString(_modDef3825["WdW7U/"], {
     orbCount: bloonsTDBattlesUpsellExperiment.useConfig({
       location: "BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet",
     }).orbQuantity,
   });
   const intl2 = analyticsLocations(1113).intl;
-  obj.description = intl2.string(_modDef3822.DTk977);
+  obj.description = intl2.string(_modDef3825.DTk977);
   let obj2 = { text: null, variant: "primary", size: "lg", onPress: null };
   const intl3 = analyticsLocations(1113).intl;
-  obj2.text = intl3.string(_modDef3822.Iw0mSJ);
+  obj2.text = intl3.string(_modDef3825.Iw0mSJ);
   obj2.onPress = function handleStoreRedirect() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     const obj2 = CollectiblesActionCreators;
@@ -39,6 +39,6 @@ export default function BloonsTDBattlesIncentivizedAccountLinkConfirmationBottom
       screen: constants.FEATURED_PAGE,
     });
   };
-  obj.actions = jsx(analyticsLocations(5725).Button, { text: null, variant: "primary", size: "lg", onPress: null });
+  obj.actions = jsx(analyticsLocations(5739).Button, { text: null, variant: "primary", size: "lg", onPress: null });
   return jsx(IncentivizedAccountLinkConfirmationPromoSheetDefault, { title: null, description: null, actions: null });
 }

@@ -1,23 +1,23 @@
 // discord_app/modules/user_profile/native/UserProfileWidgetReorderList.tsx
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../_runtime/metro/01711__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../_runtime/metro/01712__.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../design/animation/reanimated/timing/timingPresets.tsx";
-import LegacyBaseButton from "../../../../_runtime/06970_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06984_LegacyBaseButton.js";
 import useStableCallbackDefault from "../../../hooks/useStableCallback.tsx";
 import useReorderAutoScroll from "useReorderAutoScroll.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 const useReorderAutoScrollDefault = useReorderAutoScroll;
 
 require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_6 = createStyles.createStyles({
   list: { position: "relative", width: "100%" },
   item: { position: "absolute", top: 0, width: "100%" },
@@ -136,21 +136,21 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   let callback;
   ({ count, scrollOffset, renderItem } = id);
   let tmp = c6();
-  const sharedValue = require("../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  let obj = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01658__.js").useSharedValue(null);
-  let obj2 = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue2 = require("../../../../_runtime/metro/01658__.js").useSharedValue(index);
-  let obj3 = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue3 = require("../../../../_runtime/metro/01658__.js").useSharedValue(0);
-  const obj4 = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue4 = require("../../../../_runtime/metro/01658__.js").useSharedValue(1);
-  const obj5 = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue5 = require("../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const obj6 = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue6 = require("../../../../_runtime/metro/01658__.js").useSharedValue(null);
+  const sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  let obj = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01659__.js").useSharedValue(null);
+  let obj2 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue2 = require("../../../../_runtime/metro/01659__.js").useSharedValue(index);
+  let obj3 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue3 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const obj4 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue4 = require("../../../../_runtime/metro/01659__.js").useSharedValue(1);
+  const obj5 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue5 = require("../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  const obj6 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue6 = require("../../../../_runtime/metro/01659__.js").useSharedValue(null);
   closure_16 = noop.useRef(undefined);
-  const obj7 = require("../../../../_runtime/metro/01658__.js");
+  const obj7 = require("../../../../_runtime/metro/01659__.js");
   items = [sharedValue, orderShared, id, c7, heights, gap];
   _require = undefined;
   importDefault = undefined;
@@ -226,7 +226,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx4.__closure = items3;
   UserProfileWidgetReorderListTsx4.__workletHash = 2605925893373;
   UserProfileWidgetReorderListTsx4.__initData = tmp17;
-  const animatedReaction = require("../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01659__.js").useAnimatedReaction(
     UserProfileWidgetReorderListTsx3,
     UserProfileWidgetReorderListTsx4,
   );
@@ -238,7 +238,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
     sharedValue3,
     gap,
     require("useReorderAutoScroll").moveItem,
-    require("../../../../_runtime/metro/01711__.js").scheduleOnRN,
+    require("../../../../_runtime/metro/01712__.js").scheduleOnRN,
     require("HapticUtils").triggerHapticFeedback,
     require("HapticUtils").HapticFeedbackTypes,
   ];
@@ -317,7 +317,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx5.__initData = tmp23;
   let items6 = [id, gap, orderShared, heights, sharedValue3];
   callback = obj8.useCallback(UserProfileWidgetReorderListTsx5, items6);
-  const obj9 = require("../../../../_runtime/metro/01658__.js");
+  const obj9 = require("../../../../_runtime/metro/01659__.js");
   let items7 = [sharedValue3, scrollOffset];
   _require = undefined;
   [tmp34, tmp35] = items7;
@@ -356,7 +356,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx7.__closure = items10;
   UserProfileWidgetReorderListTsx7.__workletHash = 5946381343386;
   UserProfileWidgetReorderListTsx7.__initData = tmp36;
-  const animatedReaction1 = require("../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction1 = require("../../../../_runtime/metro/01659__.js").useAnimatedReaction(
     UserProfileWidgetReorderListTsx6,
     UserProfileWidgetReorderListTsx7,
   );
@@ -387,14 +387,14 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
       sharedValue2,
       c2,
       c0,
-      _mod1658.measure,
+      _mod1659.measure,
       c5,
       sharedValue1,
       sharedValue4,
       timing_timing.withTiming,
       1.03,
       timingPresets.timingStandard,
-      _mod1711.scheduleOnRN,
+      _mod1712.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
     ];
@@ -503,7 +503,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
       sharedValue4,
       sharedValue,
       c4,
-      _mod1711.scheduleOnRN,
+      _mod1712.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
       sharedValue2,
@@ -748,7 +748,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
     };
   }, items11);
   ({ cardGesture, handleGesture } = memo);
-  const tmp2Result = require("../../../../_runtime/metro/01658__.js");
+  const tmp2Result = require("../../../../_runtime/metro/01659__.js");
   let items12 = [closure_25, sharedValue, sharedValue5, sharedValue3, sharedValue4];
   _require = undefined;
   importDefault = undefined;
@@ -778,7 +778,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx19.__workletHash = 3625049691739;
   UserProfileWidgetReorderListTsx19.__initData = tmp42;
   let items14 = [heights, id];
-  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     UserProfileWidgetReorderListTsx19,
   );
   let items15 = [];
@@ -832,7 +832,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
         if (tmp) {
           num2 = -1;
         }
-        const clampResult = _mod1658.clamp(index + num2, 0, value.length - 1);
+        const clampResult = _mod1659.clamp(index + num2, 0, value.length - 1);
         if (!tmp7) {
           const result = _undefined3.set(useReorderAutoScroll.moveItem(value, index, clampResult));
           _undefined7(index, clampResult);
@@ -848,9 +848,9 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   };
   let items16 = [tmp.item, animatedStyle];
   obj13.style = items16;
-  const tmp2Result2 = require("../../../../_runtime/metro/01658__.js");
+  const tmp2Result2 = require("../../../../_runtime/metro/01659__.js");
   obj13.children = <c4 onLayout={callback1}>{renderItem(id, handleGesture)}</c4>;
-  obj12.children = jsx(_modDef1658.View, {
+  obj12.children = jsx(_modDef1659.View, {
     accessible: true,
     accessibilityActions: items15,
     onAccessibilityAction: function handleAccessibilityAction(nativeEvent) {
@@ -862,7 +862,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
         if (tmp) {
           num2 = -1;
         }
-        const clampResult = _mod1658.clamp(index + num2, 0, value.length - 1);
+        const clampResult = _mod1659.clamp(index + num2, 0, value.length - 1);
         if (!tmp7) {
           const result = _undefined3.set(useReorderAutoScroll.moveItem(value, index, clampResult));
           _undefined7(index, clampResult);
@@ -898,14 +898,14 @@ export default function UserProfileWidgetReorderList(ids) {
   c10 = undefined;
   ({ onMove, getMovedAnnouncement } = ids);
   const tmp = sharedValue2();
-  const sharedValue = require("../../../../_runtime/metro/01658__.js").useSharedValue(ids);
-  let obj = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01658__.js").useSharedValue({});
-  const obj2 = require("../../../../_runtime/metro/01658__.js");
-  sharedValue2 = require("../../../../_runtime/metro/01658__.js").useSharedValue(false);
+  const sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(ids);
+  let obj = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01659__.js").useSharedValue({});
+  const obj2 = require("../../../../_runtime/metro/01659__.js");
+  sharedValue2 = require("../../../../_runtime/metro/01659__.js").useSharedValue(false);
   onMove = useStableCallbackDefault(onMove);
   getMovedAnnouncement = useStableCallbackDefault(getMovedAnnouncement);
-  const obj3 = require("../../../../_runtime/metro/01658__.js");
+  const obj3 = require("../../../../_runtime/metro/01659__.js");
   ({ scrollOffset: c9, autoScrollSpeed: c10 } = useReorderAutoScrollDefault(scrollRef));
   items = [ids, sharedValue2, sharedValue];
   const effect = noop.useEffect(() => {
@@ -940,7 +940,7 @@ export default function UserProfileWidgetReorderList(ids) {
   UserProfileWidgetReorderListTsx21.__closure = items2;
   UserProfileWidgetReorderListTsx21.__workletHash = 5427626264657;
   UserProfileWidgetReorderListTsx21.__initData = tmp9;
-  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     UserProfileWidgetReorderListTsx21,
   );
   const obj5 = {
@@ -967,5 +967,5 @@ export default function UserProfileWidgetReorderList(ids) {
   };
   const items3 = [tmp.list, animatedStyle];
   obj5.style = items3;
-  return sharedValue1(_modDef1658.View, obj5);
+  return sharedValue1(_modDef1659.View, obj5);
 }

@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/conjurePublishAction.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4340 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4345 from "../intl/ConjureUntranslated.messages.js";
 import conjureBotPermissions from "conjureBotPermissions.tsx";
 import conjurePreviewModes from "../preview/conjurePreviewModes.tsx";
 import ConjurePublishTypes from "ConjurePublishTypes.tsx";
@@ -56,7 +56,7 @@ function resolveConjurePublishAction(input) {
         str3 = "";
       }
       const obj5 = { server: str3 };
-      formatResult = intl.format(_modDef4340.N4NkyR, obj5);
+      formatResult = intl.format(_modDef4345.N4NkyR, obj5);
     }
   }
   const result = conjureBotPermissions.approvesConjureProjectPermissions(integrationStatus);
@@ -96,7 +96,7 @@ function resolveConjurePublishAction(input) {
     pendingBotPermissions: null,
   };
   const intl2 = util.intl;
-  obj8.label = intl2.string(_modDef4340["120EFN"]);
+  obj8.label = intl2.string(_modDef4345["120EFN"]);
   let str4 = "publish";
   if (result1) {
     str4 = "consent_then_publish";
@@ -134,7 +134,7 @@ function resolveConjurePublishAction(input) {
             str6 = "";
           }
           const obj9 = { server: str6 };
-          formatResult1 = intl3.format(_modDef4340.eHYXFg, obj9);
+          formatResult1 = intl3.format(_modDef4345.eHYXFg, obj9);
         }
       }
     }

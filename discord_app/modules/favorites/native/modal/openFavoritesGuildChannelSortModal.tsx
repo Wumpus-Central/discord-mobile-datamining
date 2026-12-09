@@ -1,5 +1,5 @@
 // discord_app/modules/favorites/native/modal/openFavoritesGuildChannelSortModal.tsx
-import asyncRequireImpl from "../../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../_runtime/02125_asyncRequireImpl.js";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import size from "../../../../../_runtime/metro/00002__.js";
 
@@ -8,7 +8,7 @@ const result = size.fileFinishedImporting("modules/favorites/native/modal/openFa
 
 export default function openFavoritesGuildChannelSortModal() {
   ModalActionCreatorsDefault.pushLazy(
-    asyncRequireImpl(18308, dependencyMap.paths),
+    asyncRequireImpl(18332, dependencyMap.paths),
     undefined,
     FavoritesGuildChannelSortModal,
   );

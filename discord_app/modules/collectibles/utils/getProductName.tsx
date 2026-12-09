@@ -35,23 +35,23 @@ export function getCardProductName(product) {
     name = product.name;
   }
 }
-export function getProductName(baseVariantName) {
-  if (null == baseVariantName) {
+export function getProductName(product) {
+  if (null == product) {
     return "";
   } else {
     const string = util.intl.string;
-    if ("baseVariantName" in baseVariantName) {
-      if (null != baseVariantName.baseVariantName) {
-        if (baseVariantName.variantLabel !== tmp3) {
+    if ("baseVariantName" in product) {
+      if (null != product.baseVariantName) {
+        if (product.variantLabel !== tmp3) {
           const intl = util.intl;
           const obj = { baseVariantName: null, variantLabel: null };
-          ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = baseVariantName);
+          ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = product);
           let name = intl.formatToPlainString(util.t.BZN5k2, obj);
         }
         return name;
       }
     }
-    name = baseVariantName.name;
+    name = product.name;
   }
 }
 export function getPurchasedProductName(baseVariantName) {

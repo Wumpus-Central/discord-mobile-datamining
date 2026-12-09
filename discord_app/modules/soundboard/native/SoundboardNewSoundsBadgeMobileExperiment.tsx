@@ -4,7 +4,7 @@ import ChannelStore from "../../../stores/ChannelStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1453);
 const obj2 = {
   kind: "user",
   name: "2026-12-soundboard-new-sounds-badge-mobile",

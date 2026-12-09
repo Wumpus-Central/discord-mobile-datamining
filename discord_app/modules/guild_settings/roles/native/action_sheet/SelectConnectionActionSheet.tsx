@@ -5,7 +5,7 @@ import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/Ac
 import useThemeDefault from "../../../../../hooks/useTheme.tsx";
 import TableRow from "../../../../../design/components/TableRow/native/TableRow.native.tsx";
 import TableRowGroup from "../../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import BottomSheetModal from "../../../../../../_runtime/06942_BottomSheetModal.js";
+import BottomSheetModal from "../../../../../../_runtime/06956_BottomSheetModal.js";
 import common_SafeAreaView from "../../../../../components_native/common/SafeAreaView.tsx";
 import BottomSheetTitleHeader from "../../../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import ActionSheet from "../../../../../design/components/Sheet/native/ActionSheet.native.tsx";

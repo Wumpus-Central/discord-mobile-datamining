@@ -1,7 +1,7 @@
 // discord_app/modules/guilds_bar/native/GuildsBarDnDStore.tsx
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import ReactBatchUpdates from "../../../../discord_common/js/shared/utils/ReactBatchUpdates.native.tsx";
-import _mod5104 from "../../../../_runtime/metro/05104__.js";
+import _mod5119 from "../../../../_runtime/metro/05119__.js";
 import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 import identity from "../../../../_runtime/metro/01260__.js";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -16,26 +16,26 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   closure_1 = arg1;
   let obj = {
     dragSpecs: "Boolean",
-    overSpecs: "fileBytes",
+    overSpecs: "fileFinishedImporting",
     dropSpecs: "AnalyticEvents",
-    dragRegion: require("../../../../_runtime/metro/01658__.js").makeMutable({ min: 0, max: 0 }),
+    dragRegion: require("../../../../_runtime/metro/01659__.js").makeMutable({ min: 0, max: 0 }),
     gestureState: null,
     dragDropInProgress: null,
-    listInsets: 12,
-    scrollPosition: 12,
+    listInsets: "LOAD_FORUM_POSTS",
+    scrollPosition: null,
     windowSize: null,
-    setStateShallow: null,
-    dropStart: 0,
-    dropComplete: "No Output Devices",
+    setStateShallow: true,
+    dropStart: null,
+    dropComplete: null,
   };
-  let obj2 = require("../../../../_runtime/metro/01658__.js");
-  obj.gestureState = require("../../../../_runtime/metro/01658__.js").makeMutable(obj);
-  let obj3 = require("../../../../_runtime/metro/01658__.js");
-  obj.dragDropInProgress = require("../../../../_runtime/metro/01658__.js").makeMutable(false);
-  let obj4 = require("../../../../_runtime/metro/01658__.js");
-  obj.listInsets = require("../../../../_runtime/metro/01658__.js").makeMutable({ start: 0, end: 0 });
-  let obj5 = require("../../../../_runtime/metro/01658__.js");
-  obj.scrollPosition = require("../../../../_runtime/metro/01658__.js").makeMutable(0);
+  let obj2 = require("../../../../_runtime/metro/01659__.js");
+  obj.gestureState = require("../../../../_runtime/metro/01659__.js").makeMutable(obj);
+  let obj3 = require("../../../../_runtime/metro/01659__.js");
+  obj.dragDropInProgress = require("../../../../_runtime/metro/01659__.js").makeMutable(false);
+  let obj4 = require("../../../../_runtime/metro/01659__.js");
+  obj.listInsets = require("../../../../_runtime/metro/01659__.js").makeMutable({ start: 0, end: 0 });
+  let obj5 = require("../../../../_runtime/metro/01659__.js");
+  obj.scrollPosition = require("../../../../_runtime/metro/01659__.js").makeMutable(0);
   obj.setStateShallow = function setStateShallow(obj) {
     closure_0 = obj;
     const tmp = closure_1();
@@ -68,7 +68,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       );
       throw error;
     } else {
-      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "fileBytes" }));
+      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -93,7 +93,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "isArray" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "guild" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {
@@ -124,7 +124,7 @@ export function useItemDragState(guildId, flag) {
       if (null == dropSpecs) {
         const obj2 = {
           isDragTarget: false,
-          dragState: "fileBytes",
+          dragState: "fileFinishedImporting",
           overState: "AnalyticEvents",
           itemSize: null,
           dragDropInProgress,
@@ -217,7 +217,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5104.shallow);
+  }, _mod5119.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

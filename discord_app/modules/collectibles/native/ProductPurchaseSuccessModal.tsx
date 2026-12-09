@@ -1,14 +1,14 @@
 // discord_app/modules/collectibles/native/ProductPurchaseSuccessModal.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
 import CollectiblesItemType from "../../../../discord_common/js/shared/shared-constants/CollectiblesItemType.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import spring_spring from "../../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import _mod6838 from "../../../../_runtime/metro/06838__.js";
+import _mod6852 from "../../../../_runtime/metro/06852__.js";
 import XSmallIcon from "../../../design/components/Icon/native/redesign/generated/XSmallIcon.tsx";
-import tinycolorDefault from "../../../../_runtime/08299_tinycolor.js";
+import tinycolorDefault from "../../../../_runtime/08315_tinycolor.js";
 import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators.tsx";
 import useCollectiblesShopStylesDefault from "../useCollectiblesShopStyles.native.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
@@ -42,7 +42,7 @@ function CancelButton(arg0) {
   };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t.cpT0Cq);
-  return closure_11(_mod6838.HeaderBackButton, obj);
+  return closure_11(_mod6852.HeaderBackButton, obj);
 }
 function ProductPurchaseGradientBackground(product) {
   product = product.product;
@@ -100,10 +100,10 @@ const Constants = fn(1071);
 ({ Orientation: closure_9, VerticalGradient: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-let createStyles = fn(5189);
+let createStyles = fn(5204);
 let obj2 = { closeButtonIcon: { tintColor: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY } };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5189);
+createStyles = fn(5204);
 let closure_15 = createStyles.createStyles((arg0) => {
   let flag = arg1;
   if (arg1 === undefined) {
@@ -284,22 +284,22 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
   const tmp2Result13 = require("useAvatarDecorationPreviewSizes");
   let items1 = [AccessibilityStore];
   const stateFromStores = require("initialize").useStateFromStores(items1, () => useReducedMotion.useReducedMotion);
-  let tmp12 = product.type === tmp2(2117).CollectiblesItemType.PROFILE_EFFECT;
+  let tmp12 = product.type === tmp2(2118).CollectiblesItemType.PROFILE_EFFECT;
   if (!tmp12) {
-    tmp12 = product.type === tmp2(2117).CollectiblesItemType.PROFILE_FRAME;
+    tmp12 = product.type === tmp2(2118).CollectiblesItemType.PROFILE_FRAME;
   }
   closure_129_0 = stateFromStores;
   const tmp2Result14 = require("initialize");
-  const sharedValue = require("../../../../_runtime/metro/01658__.js").useSharedValue(0);
+  const sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
   closure_129_1 = sharedValue;
-  const tmp2Result15 = require("../../../../_runtime/metro/01658__.js");
-  const sharedValue1 = require("../../../../_runtime/metro/01658__.js").useSharedValue(0);
+  const tmp2Result15 = require("../../../../_runtime/metro/01659__.js");
+  const sharedValue1 = require("../../../../_runtime/metro/01659__.js").useSharedValue(0);
   closure_129_2 = sharedValue1;
   const items2 = [sharedValue, stateFromStores, sharedValue1];
   const effect1 = noop.useEffect(() => {
     let num = 1;
     if (!c0) {
-      const obj = _mod1658;
+      const obj = _mod1659;
       const obj3 = { duration: null, dampingRatio: 0.7 };
       const _Math = Math;
       obj3.duration = Math.round(333.3333333333333);
@@ -308,13 +308,13 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
     const result = _undefined2.set(num);
     let num4 = 1;
     if (!c0) {
-      const obj4 = _mod1658;
+      const obj4 = _mod1659;
       num4 = obj4.withDelay(200, timing_timing.withTiming(1, { duration: 200 }));
     }
     const result1 = _undefined3.set(num4);
   }, items2);
-  const tmp2Result16 = require("../../../../_runtime/metro/01658__.js");
-  const items3 = [closure_17, require("../../../../_runtime/metro/01658__.js").interpolate, sharedValue, tmp12];
+  const tmp2Result16 = require("../../../../_runtime/metro/01659__.js");
+  const items3 = [closure_17, require("../../../../_runtime/metro/01659__.js").interpolate, sharedValue, tmp12];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -343,11 +343,11 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
   ProductPurchaseSuccessModalTsx1.__closure = items4;
   ProductPurchaseSuccessModalTsx1.__workletHash = 9824734884799;
   ProductPurchaseSuccessModalTsx1.__initData = tmp16;
-  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     ProductPurchaseSuccessModalTsx1,
   );
-  const tmp2Result17 = require("../../../../_runtime/metro/01658__.js");
-  const items5 = [closure_18, require("../../../../_runtime/metro/01658__.js").interpolate, sharedValue];
+  const tmp2Result17 = require("../../../../_runtime/metro/01659__.js");
+  const items5 = [closure_18, require("../../../../_runtime/metro/01659__.js").interpolate, sharedValue];
   _require = undefined;
   importDefault = undefined;
   [tmp21, tmp22, tmp23] = items5;
@@ -365,11 +365,11 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
   ProductPurchaseSuccessModalTsx2.__closure = items6;
   ProductPurchaseSuccessModalTsx2.__workletHash = 4962255800686;
   ProductPurchaseSuccessModalTsx2.__initData = tmp21;
-  const animatedStyle1 = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle1 = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     ProductPurchaseSuccessModalTsx2,
   );
-  const tmp2Result18 = require("../../../../_runtime/metro/01658__.js");
-  const items7 = [closure_19, require("../../../../_runtime/metro/01658__.js").interpolate, sharedValue1];
+  const tmp2Result18 = require("../../../../_runtime/metro/01659__.js");
+  const items7 = [closure_19, require("../../../../_runtime/metro/01659__.js").interpolate, sharedValue1];
   _require = undefined;
   importDefault = undefined;
   [tmp25, tmp26, tmp27] = items7;
@@ -383,10 +383,10 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
   ProductPurchaseSuccessModalTsx3.__closure = items8;
   ProductPurchaseSuccessModalTsx3.__workletHash = 11513940629753;
   ProductPurchaseSuccessModalTsx3.__initData = tmp25;
-  const animatedStyle2 = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(
+  const animatedStyle2 = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(
     ProductPurchaseSuccessModalTsx3,
   );
-  const tmp2Result19 = require("../../../../_runtime/metro/01658__.js");
+  const tmp2Result19 = require("../../../../_runtime/metro/01659__.js");
   const category = require("useFetchCollectiblesProductCategory").useFetchCollectiblesProductCategory(
     product.skuId,
   ).category;
@@ -419,7 +419,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       let obj5 = { uri: mobileBgUrl };
       obj3.source = obj5;
       obj3.style = tmp6.imageBackground;
-      let tmp38 = closure_11(tmp4(5907), obj3);
+      let tmp38 = closure_11(tmp4(5921), obj3);
       let tmp39 = closure_11;
       let tmp40 = closure_11;
     }
@@ -437,7 +437,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
     const obj8 = { style: tmp6.headerLeading, children: null };
     if (showOrbBalancePill) {
       const obj9 = { initialRenderedBalance: prop, balance: tmp2Result22.useFetchVirtualCurrencyBalance().balance };
-      showOrbBalancePill = tmp40(tmp2(10383).BalanceWidgetPill, obj9);
+      showOrbBalancePill = tmp40(tmp2(10396).BalanceWidgetPill, obj9);
     }
     obj8.children = showOrbBalancePill;
     const items11 = [tmp40(closure_7, obj8)];
@@ -458,7 +458,7 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
     const items13 = [tmp6.preview, animatedStyle];
     obj12.style = items13;
     const type = product.type;
-    if (tmp2(2117).CollectiblesItemType.BUNDLE === type) {
+    if (tmp2(2118).CollectiblesItemType.BUNDLE === type) {
       const obj13 = { style: tmp6.previewBundle, onLayout: tmp35, children: null };
       let tmp39Result = null != tmp34;
       if (tmp39Result) {
@@ -478,33 +478,33 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
         } = shopProductItems);
         obj14.previewAssets = product.previewAssets;
         obj14.targetSize = tmp34;
-        tmp39Result = tmp39(tmp4(8759), obj14);
+        tmp39Result = tmp39(tmp4(8775), obj14);
       }
       obj13.children = tmp39Result;
       let tmp39Result2 = tmp39(closure_7, obj13);
-    } else if (tmp2(2117).CollectiblesItemType.AVATAR_DECORATION === type) {
+    } else if (tmp2(2118).CollectiblesItemType.AVATAR_DECORATION === type) {
       const obj15 = {
         item: _slicedToArray(product.items, 1)[0],
         size: avatarDecorationSize,
         avatarSource,
         animate: !stateFromStores,
       };
-      tmp39Result2 = tmp39(tmp4(8771), obj15);
-    } else if (tmp2(2117).CollectiblesItemType.PROFILE_EFFECT === type) {
+      tmp39Result2 = tmp39(tmp4(8787), obj15);
+    } else if (tmp2(2118).CollectiblesItemType.PROFILE_EFFECT === type) {
       const obj16 = { user: currentUser, profileEffect: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(8813), obj16);
-    } else if (tmp2(2117).CollectiblesItemType.PROFILE_FRAME === type) {
+      tmp39Result2 = tmp39(tmp4(8829), obj16);
+    } else if (tmp2(2118).CollectiblesItemType.PROFILE_FRAME === type) {
       const obj17 = { user: currentUser, profileFrame: product.items[0] };
-      tmp39Result2 = tmp39(tmp4(10402), obj17);
+      tmp39Result2 = tmp39(tmp4(10415), obj17);
     } else {
       tmp39Result2 = null;
-      if (tmp2(2117).CollectiblesItemType.NAMEPLATE === type) {
+      if (tmp2(2118).CollectiblesItemType.NAMEPLATE === type) {
         const obj18 = { user: currentUser, nameplate: product.items[0], animate: true };
-        tmp39Result2 = tmp39(tmp2(10403).NameplatePreview, obj18);
+        tmp39Result2 = tmp39(tmp2(10416).NameplatePreview, obj18);
       }
     }
     obj12.children = tmp39Result2;
-    const items14 = [tmp40(tmp4(1658).View, obj12)];
+    const items14 = [tmp40(tmp4(1659).View, obj12)];
     const obj19 = { style: null, children: null };
     const items15 = [tmp6.messages, animatedStyle1];
     obj19.style = items15;
@@ -515,9 +515,9 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       const intl3 = tmp2(1113).intl;
       const obj21 = { itemName: product.name };
       obj20.children = intl3.format(tmp2(1113).t.YNaxMp, obj21);
-      const items16 = [tmp40(tmp2(5711).Heading, obj20)];
+      const items16 = [tmp40(tmp2(5725).Heading, obj20)];
       const obj22 = { variant: "body-md/medium", color: "text-overlay-light", style: tmp6.title, children: null };
-      let result = tmp2(8301).isPremiumCollectiblesProduct(product);
+      let result = tmp2(8317).isPremiumCollectiblesProduct(product);
       const intl4 = tmp2(1113).intl;
       const format = intl4.format;
       const t = tmp2(1113).t;
@@ -530,13 +530,13 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       }
       const obj25 = { children: null };
       obj22.children = formatResult;
-      items16[1] = tmp40(tmp2(5711).Text, obj22);
+      items16[1] = tmp40(tmp2(5725).Text, obj22);
       obj25.children = items16;
       renderMessagesResult = closure_12(closure_13, obj25);
-      const tmp2Result24 = tmp2(8301);
+      const tmp2Result24 = tmp2(8317);
     }
     obj19.children = renderMessagesResult;
-    items14[1] = tmp40(tmp4(1658).View, obj19);
+    items14[1] = tmp40(tmp4(1659).View, obj19);
     obj11.children = items14;
     items12[1] = closure_12(closure_6, obj11);
     const obj26 = { style: tmp6.footer, children: null };
@@ -558,15 +558,15 @@ export default function ProductPurchaseSuccessModal(stageCollectibleChangeForEdi
       const intl = tmp2(1113).intl;
       obj29.text = intl.string(tmp2(1113).t["2p2aYz"]);
     }
-    obj27.children = tmp40(tmp2(5725).Button, obj29);
+    obj27.children = tmp40(tmp2(5739).Button, obj29);
     obj26.children = tmp40(closure_7, obj27);
     items12[2] = tmp40(closure_7, obj26);
     rect.children = items12;
-    items9[1] = closure_12(tmp2(7571).SafeAreaPaddingView, rect);
+    items9[1] = closure_12(tmp2(7585).SafeAreaPaddingView, rect);
     const obj30 = { style: null, pointerEvents: "none" };
     const items17 = [tmp6.curtain, animatedStyle2];
     obj30.style = items17;
-    items9[2] = tmp40(tmp4(1658).View, obj30);
+    items9[2] = tmp40(tmp4(1659).View, obj30);
     obj2.children = items9;
     class ProductPurchaseSuccessModalTsx1 {
       constructor() {

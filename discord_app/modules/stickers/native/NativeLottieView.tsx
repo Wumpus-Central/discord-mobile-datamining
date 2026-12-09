@@ -1,22 +1,22 @@
 // discord_app/modules/stickers/native/NativeLottieView.tsx
-import _mod17 from "../../../../_runtime/metro/00017__.js";
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
-import codegenNativeCommandsDefault from "../../../../_runtime/00113_codegenNativeCommands.js";
 import LottieNodeNativeComponentDefault from "../../../../discord_common/js/packages/rtn-codegen/js/LottieNodeNativeComponent.tsx";
 import noop_mod from "../../../../_runtime/metro/00019__.js";
+import get_ActivityIndicator from "../../../../_runtime/metro/00017__.js";
 import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
 let noop = noop_mod;
 ({ useEffect: closure_0, useRef: closure_1 } = noop);
 let noop = noop_mod;
+({ codegenNativeCommands, requireNativeComponent } = get_ActivityIndicator);
 let jsx = jsxProd.jsx;
 if (PlatformUtils.isAndroid()) {
   let importDefaultResult = LottieNodeNativeComponentDefault;
 } else {
-  importDefaultResult = _mod17.requireNativeComponent("NativeLottieNode");
+  importDefaultResult = requireNativeComponent("NativeLottieNode");
 }
-let closure_5 = codegenNativeCommandsDefault({ supportedCommands: ["setup"] });
+let closure_5 = codegenNativeCommands({ supportedCommands: ["setup"] });
 const NativeLottieRenderMode = { LOOP: 0, [0]: "LOOP", STILL: 1, [1]: "STILL", ONCE: 2, [2]: "ONCE" };
 const result = size.fileFinishedImporting("modules/stickers/native/NativeLottieView.tsx");
 

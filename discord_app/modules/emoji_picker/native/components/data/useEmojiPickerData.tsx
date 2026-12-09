@@ -7,9 +7,9 @@ import noop from "../../../../../../_runtime/metro/00019__.js";
 import EmojiStore from "../../../../emojis/EmojiStore.tsx";
 
 require = fn;
-const LoadState = fn(6067).LoadState;
-const EmojiCategoryTypes = fn(6070).EmojiCategoryTypes;
-let closure_7 = fn(11032).EmojiPickerRenderingDataType;
+const LoadState = fn(6081).LoadState;
+const EmojiCategoryTypes = fn(6084).EmojiCategoryTypes;
+let closure_7 = fn(11051).EmojiPickerRenderingDataType;
 const EmojiPickerItemType = {
   PLACEHOLDER: 0,
   [0]: "PLACEHOLDER",

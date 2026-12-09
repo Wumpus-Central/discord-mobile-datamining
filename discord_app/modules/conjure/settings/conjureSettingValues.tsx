@@ -1,8 +1,8 @@
 // discord_app/modules/conjure/settings/conjureSettingValues.tsx
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 
-function conjureSettingSubmitValue(def2, num) {
-  if ("number" === def2.type) {
+function conjureSettingSubmitValue(found, num) {
+  if ("number" === found.type) {
     if (typeof num === "number") {
       return num;
     } else {
@@ -22,9 +22,9 @@ function conjureSettingSubmitValue(def2, num) {
       }
       const str6 = String(num);
     }
-  } else if (true === def2.multiple) {
+  } else if (true === found.multiple) {
     const _Array = Array;
-    let found = num;
+    found = num;
     if (!Array.isArray(num)) {
       const _String = String;
       const parts = String(num).split(/[\s,]+/);
@@ -33,7 +33,7 @@ function conjureSettingSubmitValue(def2, num) {
     }
     if (0 === found.length) {
       items = null;
-      if ("game" === def2.type) {
+      if ("game" === found.type) {
         const _Array2 = Array;
         items = null;
         if (Array.isArray(num)) {
@@ -76,6 +76,71 @@ export function conjureSettingFilledValue(schema, found) {
     }
   }
   return tmp2;
+}
+export function conjureSettingDraftMatchesStored(schema, arg1, str) {
+  closure_0 = arg1;
+  let found;
+  if (schema != null) {
+    schema = schema.schema;
+    found = schema.find((key) => key.key === closure_0);
+  }
+  if (null == found) {
+    return false;
+  } else {
+    let tmp2;
+    if (schema != null) {
+      tmp2 = schema.values[arg1];
+    }
+    if (tmp2 == null) {
+      tmp2 = "checkbox" !== found.type && "";
+      const tmp3 = "checkbox" !== found.type && "";
+    }
+    const _JSON = JSON;
+    const _JSON2 = JSON;
+    const json = JSON.stringify(str);
+    let tmp7 = json === JSON.stringify(tmp2);
+    if (!tmp7) {
+      let tmp8 = typeof str === "string";
+      if (typeof str === "string") {
+        tmp8 = typeof tmp2 === "number";
+      }
+      if (tmp8) {
+        const _String = String;
+        tmp8 = str === String(tmp2);
+      }
+      tmp7 = tmp8;
+    }
+    return tmp7;
+  }
+}
+export function conjureSettingDraftIsNoEdit(schema, arg1, arg2) {
+  closure_0 = arg1;
+  let found;
+  if (schema != null) {
+    schema = schema.schema;
+    found = schema.find((key) => key.key === closure_0);
+  }
+  if (null == found) {
+    return false;
+  } else {
+    const tmp4 = conjureSettingSubmitValue(found, arg2);
+    let tmp5 = undefined !== tmp4;
+    if (tmp5) {
+      let tmp6;
+      if (schema != null) {
+        tmp6 = schema.values[arg1];
+      }
+      if (tmp6 == null) {
+        tmp6 = "checkbox" !== found.type && null;
+        const tmp7 = "checkbox" !== found.type && null;
+      }
+      const _JSON = JSON;
+      const _JSON2 = JSON;
+      const json = JSON.stringify(tmp4);
+      tmp5 = json === JSON.stringify(tmp6);
+    }
+    return tmp5;
+  }
 }
 export function conjureSettingValuesSubmission(stateFromStores, arg1) {
   _slicedToArray = stateFromStores;

@@ -1,5 +1,5 @@
 // discord_app/modules/stage_channels/native/openStageAudienceSheet.tsx
-import asyncRequireImpl from "../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import StageChannelsConstants from "../StageChannelsConstants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -8,7 +8,7 @@ const STAGE_AUDIENCE_SHEET_KEY = StageChannelsConstants.STAGE_AUDIENCE_SHEET_KEY
 const result = size.fileFinishedImporting("modules/stage_channels/native/openStageAudienceSheet.tsx");
 
 export default function openStageAudienceSheet(channelId) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14329, dependencyMap.paths), STAGE_AUDIENCE_SHEET_KEY, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14353, dependencyMap.paths), STAGE_AUDIENCE_SHEET_KEY, {
     channelId,
   });
 }

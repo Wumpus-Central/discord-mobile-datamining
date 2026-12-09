@@ -704,10 +704,10 @@ function isMessageRenderable(message) {
   }
   return true;
 }
-const ImageSizes = fn(2149).ImageSizes;
-const promiseDeduper = new fn(5309).PromiseDeduper();
-const promiseDeduper3 = new fn(5309).PromiseDeduper();
-const promiseDeduper4 = new fn(5309).PromiseDeduper();
+const ImageSizes = fn(2150).ImageSizes;
+const promiseDeduper = new fn(5323).PromiseDeduper();
+const promiseDeduper3 = new fn(5323).PromiseDeduper();
+const promiseDeduper4 = new fn(5323).PromiseDeduper();
 const size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/interaction_components/content_inventory_entry/native/useLoadMessageContentEntries.tsx",

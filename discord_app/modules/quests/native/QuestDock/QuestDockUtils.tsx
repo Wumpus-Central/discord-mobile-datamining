@@ -19,8 +19,8 @@ const items = [
 items[1] = PixelRatio.get();
 let closure_129_0;
 [tmp3, tmp4] = items;
-function roundToNearestPixel(arg0) {
-  return Math.round(arg0 * QuestDockMode) / QuestDockMode;
+function roundToNearestPixel(height) {
+  return Math.round(height * QuestDockMode) / QuestDockMode;
 }
 const items1 = [tmp4];
 roundToNearestPixel.__closure = items1;

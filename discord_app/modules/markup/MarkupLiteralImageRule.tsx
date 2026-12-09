@@ -1,11 +1,11 @@
 // discord_app/modules/markup/MarkupLiteralImageRule.tsx
-import _modDef2073 from "../../../_runtime/metro/02073__.js";
+import _modDef2074 from "../../../_runtime/metro/02074__.js";
 import MarkupTypes from "MarkupTypes.tsx";
 
 require = fn;
 const obj = {};
-const merged = Object.assign(_modDef2073.defaultRules.image);
-obj.order = _modDef2073.defaultRules.link.order - 0.5;
+const merged = Object.assign(_modDef2074.defaultRules.image);
+obj.order = _modDef2074.defaultRules.link.order - 0.5;
 obj.requiredFirstCharacters = ["!"];
 obj.parse = function parse(content) {
   return { type: MarkupTypes.AST_KEY.TEXT, content: content[0] };

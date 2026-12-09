@@ -14,9 +14,9 @@ class VoiceActionSheetManager extends tmp2 {
       const channel = applyArgumentsResult.channel;
       if (null != channel) {
         DispatcherDefault.wait(() => {
-          const result = applyArgumentsResult(9061).dismissVoiceChannelScreens(channel);
-          const obj = applyArgumentsResult(9061);
-          applyArgumentsResult(9061).openChannelCallModal(channel);
+          const result = applyArgumentsResult(9077).dismissVoiceChannelScreens(channel);
+          const obj = applyArgumentsResult(9077);
+          applyArgumentsResult(9077).openChannelCallModal(channel);
         });
         applyArgumentsResult.terminate();
       }

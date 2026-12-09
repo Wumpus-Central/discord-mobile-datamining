@@ -126,8 +126,8 @@ const Constants = fn(1071);
 } = Constants);
 let obj2 = new LoggerDefault("VoiceEngineStreamingManager");
 obj2.enableNativeLogger(true);
-const timeout = new fn(5032).Timeout();
-const timeout1 = new fn(5032).Timeout();
+const timeout = new fn(5047).Timeout();
+const timeout1 = new fn(5047).Timeout();
 let closure_14 = [];
 const voiceChannelId = SelectedChannelStore.getVoiceChannelId();
 class VoiceEngineStreamingManager extends tmp6 {
@@ -168,13 +168,13 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(11916).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(11951).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
-        const tmp2Result = closure_1(5754);
+        const tmp2Result = closure_1(5768);
         const participant = tmp2Result.selectParticipant(
           channel.id,
-          tmp8(5772).encodeStreamKey(currentUserActiveStream),
+          tmp9(5786).encodeStreamKey(currentUserActiveStream),
         );
         if ("android" === closure_17.platform) {
           closure_13.start(15000, () => {
@@ -187,17 +187,18 @@ prototype["_initialize"] = function _initialize() {
               300,
               (arg0) => {
                 logger.log("Broadcast thumbnail of size:", arg0.length);
-                closure_2_15(currentUserActiveStream(dependencyMap[16]).encodeStreamKey(closure_1_0), arg0);
+                closure_2_15(currentUserActiveStream(dependencyMap[17]).encodeStreamKey(closure_1_0), arg0);
               },
             );
           });
         }
-        const tmp8Result = tmp8(5772);
+        const tmp9Result = tmp9(5786);
       }
-      obj2 = currentUserActiveStream(11916);
-      tmp8 = currentUserActiveStream;
+      obj2 = currentUserActiveStream(11951);
+      tmp9 = currentUserActiveStream;
     } else {
-      let result = closure_17.stopBroadcastWithError(-1, "Not currently in a voice channel");
+      const intl = currentUserActiveStream(1113).intl;
+      let result = closure_17.stopBroadcastWithError(-1, intl.string(currentUserActiveStream(1113).t["6eKUyf"]));
     }
   });
   const result1 = voiceEngine.setBroadcastFinishedCallback(() => {

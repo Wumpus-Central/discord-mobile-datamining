@@ -2,10 +2,9 @@
 import ConjureActionCreators from "../projects/ConjureActionCreators.tsx";
 import conjureBotPermissions from "conjureBotPermissions.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
-import ConjurePreviewAddBotPromptStore from "../preview_add_bot_prompt/ConjurePreviewAddBotPromptStore.tsx";
 
 require = fn;
-let closure_6 = async function _allowConjureBotPermissions(arg0) {
+let closure_5 = async function _allowConjureBotPermissions(arg0) {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -13,8 +12,8 @@ let closure_6 = async function _allowConjureBotPermissions(arg0) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
-      const obj4 = { value, done: true };
-      return obj4;
+      const obj3 = { value, done: true };
+      return obj3;
     } else {
       return { value: "JSON", done: null };
     }
@@ -27,72 +26,64 @@ let closure_6 = async function _allowConjureBotPermissions(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c7 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
+          const obj4 = { value, done: true };
+          return obj4;
         } else {
-          closure_4 = tmp2;
-          c5 = 0;
+          c4 = 0;
+          closure_5 = tmp2;
           closure_133_0 = closure_0;
           closure_133_1 = closure_1;
           closure_133_2 = undefined;
           closure_133_3 = undefined;
           closure_133_4 = undefined;
-          let _prompt;
-          const tmp66 = conjureBotPermissions;
-          set = tmp66;
-          dependencyMap = tmp66.conjurePendingBotPermissions;
+          const tmp47 = conjureBotPermissions;
+          set = tmp47;
+          dependencyMap = tmp47.conjurePendingBotPermissions;
           c6 = 1;
           c7 = 1;
-          const obj7 = { value: ConjureActionCreators.approveConjureBotPermissions(closure_0, closure_1), done: false };
-          return obj7;
+          const obj5 = { value: ConjureActionCreators.approveConjureBotPermissions(closure_0, closure_1), done: false };
+          return obj5;
         }
       } else if (arg0 === 1) {
         c7 = 3;
         throw value;
       } else if (arg0 === 2) {
         c7 = 3;
-        const obj8 = { value, done: true };
-        return obj8;
+        const obj6 = { value, done: true };
+        return obj6;
       } else {
         closure_133_2 = dependencyMap(value);
         if (null == closure_133_2) {
           items = [];
         } else {
-          items = closure_132_0(closure_132_2[3]).conjureBotPermissionNames(closure_133_2);
-          const obj = closure_132_0(closure_132_2[3]);
+          items = closure_132_0(closure_132_2[2]).conjureBotPermissionNames(closure_133_2);
+          const obj = closure_132_0(closure_132_2[2]);
         }
         set = new Set(items);
         closure_133_3 = set;
-        const result = closure_132_0(closure_132_2[3]).conjureBotPermissionNames(closure_133_1);
+        const result = closure_132_0(closure_132_2[2]).conjureBotPermissionNames(closure_133_1);
         closure_133_4 = result.filter((item) => !set.has(item));
         if (0 !== closure_133_4.length) {
-          _prompt = closure_132_5.getPrompt(closure_133_0);
-          if (null == _prompt) {
-            const intl = closure_132_0(closure_132_2[6]).intl;
-            const obj9 = { permissions: closure_133_4.join(", ") };
-            closure_132_4(closure_133_0, intl.formatToPlainString(closure_132_1(closure_132_2[7]).vdTDw0, obj9));
-          } else {
-            closure_132_0(closure_132_2[5]);
-          }
-          const obj5 = closure_132_0(closure_132_2[5]);
-          const result1 = obj5.answerConjurePreviewAddBotPrompt(closure_133_0, _prompt.id, "added", closure_133_4);
+          const intl = closure_132_0(closure_132_2[4]).intl;
+          const obj7 = { permissions: closure_133_4.join(", ") };
+          closure_132_4(closure_133_0, intl.formatToPlainString(closure_132_1(closure_132_2[5]).vdTDw0, obj7));
         }
         c7 = 3;
-        const obj2 = closure_132_0(closure_132_2[3]);
+        return { value: "JSON", done: null };
       }
-    } catch (tmp46) {
+    } catch (tmp32) {
       c7 = tmp;
-      throw tmp46;
+      throw tmp32;
     }
   }
 };
-const sendUserMessage = fn(7804).sendUserMessage;
+const sendUserMessage = fn(7819).sendUserMessage;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/allowConjureBotPermissions.tsx");
 
 export default function allowConjureBotPermissions() {
   const self = this;
-  const apply = closure_6.apply;
+  const apply = closure_5.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

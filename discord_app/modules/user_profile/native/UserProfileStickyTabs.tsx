@@ -1,6 +1,6 @@
 // discord_app/modules/user_profile/native/UserProfileStickyTabs.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1658 from "../../../../_runtime/metro/01658__.js";
+import _modDef1659 from "../../../../_runtime/metro/01659__.js";
 import ChatInputUtils from "../../../utils/native/ChatInputUtils.tsx";
 import useMeasuredLayoutDefault from "../../screen/native/useMeasuredLayout.tsx";
 import UserProfileTabPagesDefault from "UserProfileTabPages.tsx";
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { stickyTabs: { zIndex: 1, paddingTop: nativeDefault.space.PX_12 } };
 let closure_9 = createStyles.createStyles(obj);
 let closure_10 = {
@@ -82,8 +82,8 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   UserProfileStickyTabsTsx1.__closure = items3;
   UserProfileStickyTabsTsx1.__workletHash = 5339155392821;
   UserProfileStickyTabsTsx1.__initData = tmp9;
-  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(UserProfileStickyTabsTsx1);
-  const tmp2Result = require("../../../../_runtime/metro/01658__.js");
+  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(UserProfileStickyTabsTsx1);
+  const tmp2Result = require("../../../../_runtime/metro/01659__.js");
   const items4 = [closure_11, stickyTranslateY];
   _require = undefined;
   [tmp12, tmp13] = items4;
@@ -100,7 +100,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   UserProfileStickyTabsTsx2.__closure = items5;
   UserProfileStickyTabsTsx2.__workletHash = 9823756705292;
   UserProfileStickyTabsTsx2.__initData = tmp12;
-  const animatedStyle1 = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(UserProfileStickyTabsTsx2);
+  const animatedStyle1 = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(UserProfileStickyTabsTsx2);
   const tmp16 = useMeasuredLayoutDefault();
   const width = tmp16.width;
   let num = 0;
@@ -113,7 +113,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
     ChatInputUtils.dismissKeyboard();
     _undefined(arg0);
   }, items6);
-  const tmp2Result5 = require("../../../../_runtime/metro/01658__.js");
+  const tmp2Result5 = require("../../../../_runtime/metro/01659__.js");
   const measuredTabItems = require("UserProfileTabPages").useMeasuredTabItems(items);
   ({ items: items2, pageHeights } = measuredTabItems);
   const tmp2Result6 = require("UserProfileTabPages");
@@ -155,7 +155,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   UserProfileStickyTabsTsx4.__closure = items10;
   UserProfileStickyTabsTsx4.__workletHash = 14310930601229;
   UserProfileStickyTabsTsx4.__initData = tmp22;
-  const animatedReaction = require("../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01659__.js").useAnimatedReaction(
     UserProfileStickyTabsTsx3,
     UserProfileStickyTabsTsx4,
   );
@@ -166,7 +166,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   const obj5 = { pointerEvents: "none", style: null };
   const items12 = [absoluteFill.absoluteFill, { backgroundColor: tmp8 }, animatedStyle1];
   obj5.style = items12;
-  const items13 = [closure_7(_modDef1658.View, obj5)];
+  const items13 = [closure_7(_modDef1659.View, obj5)];
   const obj6 = { state: segmentedControlState, variant: null };
   let str;
   if (hasCustomProfileTheme) {
@@ -176,7 +176,7 @@ export default noop.memo(function UserProfileStickyTabs(onPageChange) {
   items13[1] = closure_7(require("Tabs/Tabs").Tabs, obj6);
   obj4.children = items13;
   const items14 = [
-    closure_8(_modDef1658.View, obj4),
+    closure_8(_modDef1659.View, obj4),
     closure_7(UserProfileTabPagesDefault, { state: segmentedControlState, pageHeights, scrollPosition, scrollViewRef }),
   ];
   obj3.children = items14;

@@ -3,8 +3,8 @@ import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../utils/AnalyticsUtils.tsx";
-import asyncRequireImpl from "../../../../_runtime/02124_asyncRequireImpl.js";
-import _modDef3660 from "../../age_assurance/ManualReview.messages.js";
+import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
+import _modDef3663 from "../../age_assurance/ManualReview.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import AuthenticationActionCreatorsDefault from "../../../actions/AuthenticationActionCreators.tsx";
@@ -44,17 +44,10 @@ function RetryBanner() {
   return state(InlineNotice.InlineNotice, obj);
 }
 function AgeCheckLoadingBanner() {
-  items = [SafetyHubStore];
-  const stateFromStores = initialize.useStateFromStores(items, () =>
-    isExpressiveModalV2Enabled.getIsExpressiveModalV2Enabled(),
-  );
+  const obj = { type: "info", message: null, role: "status" };
   const intl = util.intl;
-  const t = util.t;
-  return state(InlineNotice.InlineNotice, {
-    type: "info",
-    message: intl.string(stateFromStores ? t.PU8nMu : t["nhhy/R"]),
-    role: "status",
-  });
+  obj.message = intl.string(util.t.PU8nMu);
+  return state(InlineNotice.InlineNotice, obj);
 }
 function SessionExpiredBanner() {
   const obj = { type: "critical", message: null, role: "alert", action: null };
@@ -71,7 +64,7 @@ function ManualOrAutomatedReviewBanner() {
   _require = closure_24();
   const obj = { type: "critical", message: null, role: "alert", action: null };
   const intl = require("util").intl;
-  obj.message = intl.format(_modDef3660.vPoM8y, {
+  obj.message = intl.format(_modDef3663.vPoM8y, {
     manualReviewHook(children, arg1) {
       return state(
         Text_Text.Text,
@@ -183,12 +176,12 @@ function AutomatedUnderageAppealStatus() {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const AgeCheckStatus = fn(7985).AgeCheckStatus;
+const AgeCheckStatus = fn(7999).AgeCheckStatus;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Routes: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   container: { paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12 },
   loadingIndicator: { display: "flex", justifyContent: "center", alignItems: "center" },
@@ -218,7 +211,7 @@ export default function SafetyHubPage(visible) {
   safetyHubFetchError = visible(safetyHubFetchError[23]).useSafetyHubFetchError();
   let obj3 = visible(safetyHubFetchError[23]);
   items = [AuthenticationStore];
-  const stateFromStores = visible(safetyHubFetchError[12]).useStateFromStores(items, () =>
+  const stateFromStores = visible(safetyHubFetchError[16]).useStateFromStores(items, () =>
     suspendedUserTokenExpired.isSuspendedUserTokenExpired(),
   );
   require("useMountEffect")(() => {
@@ -235,7 +228,7 @@ export default function SafetyHubPage(visible) {
     if (visible) {
       if (null != safetyHubFetchError) {
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(16678, dependencyMap.paths),
+          asyncRequireImpl(16713, dependencyMap.paths),
           "SafetyHubErrorActionSheet",
           {},
         );

@@ -49,7 +49,7 @@ export default function useRequest(archiveSubscriptionListing) {
                   closure_129_0 = closure_0;
                   c5 = 1;
                   c6 = 1;
-                  return { value: "formatToPlainString", done: true };
+                  return { value: "formatToPlainString", done: null };
                 }
               } else if (1 === tmp9) {
                 if (arg0 === 1) {

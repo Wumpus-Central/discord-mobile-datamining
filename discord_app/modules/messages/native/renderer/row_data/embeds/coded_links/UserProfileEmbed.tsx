@@ -28,23 +28,23 @@ export function createUserProfileEmbed(code, guild_id, theme) {
     const userProfileEmbedCard = UserProfileEmbedCard.readUserProfileEmbedCard(code, guild_id, id);
     const type = userProfileEmbedCard.type;
     if ("loading" === type) {
-      const tmp27 = getEmbedThemeColorsDefault(theme);
+      const tmp30 = getEmbedThemeColorsDefault(theme);
       const obj2 = { headerText: null, resolvingGradientEnd: null, resolvingGradientStart: null, type: null };
       const intl9 = util.intl;
       obj2.headerText = intl9.string(util.t.ZTNur7).toUpperCase();
       ({ resolvingGradientEnd: obj11.resolvingGradientEnd, resolvingGradientStart: obj11.resolvingGradientStart } =
-        tmp27.colors);
+        tmp30.colors);
       obj2.type = InviteTypes.GUILD;
-      const merged = Object.assign(tmp27.baseColors);
+      const merged = Object.assign(tmp30.baseColors);
       return obj2;
     } else if ("hidden" === type) {
       return null;
     } else if ("restricted" === type) {
       ({ speedBumpType, displayName, avatarUri: avatarUri3 } = userProfileEmbedCard);
-      const tmp21 = getEmbedThemeColorsDefault(theme);
-      const colors2 = tmp21.colors;
+      const tmp24 = getEmbedThemeColorsDefault(theme);
+      const colors2 = tmp24.colors;
       const obj3 = {};
-      const merged1 = Object.assign(tmp21.baseColors);
+      const merged1 = Object.assign(tmp24.baseColors);
       obj3.thumbnailCornerRadius = 25;
       obj3.thumbnailUrl = avatarUri3;
       const intl5 = util.intl;
@@ -72,13 +72,13 @@ export function createUserProfileEmbed(code, guild_id, theme) {
       obj3.type = InviteTypes.GUILD;
       return obj3;
     } else if ("card" === type) {
-      ({ username, pronouns } = userProfileEmbedCard);
+      ({ username: username2, pronouns: pronouns2 } = userProfileEmbedCard);
       ({ title: title2, avatarUri: avatarUri2, isPrivate } = userProfileEmbedCard);
       ({ colors, baseColors } = getEmbedThemeColorsDefault(theme));
-      let formatToPlainStringResult = username;
-      if ("" !== pronouns) {
+      let formatToPlainStringResult = username2;
+      if ("" !== pronouns2) {
         const intl2 = util.intl;
-        const obj5 = { username, pronouns };
+        const obj5 = { username: username2, pronouns: pronouns2 };
         formatToPlainStringResult = intl2.formatToPlainString(util.t["lD2bO/"], obj5);
       }
       const obj6 = {};
@@ -87,7 +87,7 @@ export function createUserProfileEmbed(code, guild_id, theme) {
       obj6.thumbnailUrl = avatarUri2;
       const intl3 = util.intl;
       const t = util.t;
-      const tmp14 = getEmbedThemeColorsDefault(theme);
+      const tmp17 = getEmbedThemeColorsDefault(theme);
       obj6.headerText = intl3.string(isPrivate ? t.KPnd2O : t.JxM9jQ).toUpperCase();
       obj6.titleText = title2;
       obj6.titleColor = colors.titleColor;
@@ -104,7 +104,7 @@ export function createUserProfileEmbed(code, guild_id, theme) {
       obj6.type = InviteTypes.GUILD;
       return obj6;
     } else if ("native_card" === type) {
-      const title = userProfileEmbedCard.title;
+      ({ title, username, pronouns } = userProfileEmbedCard);
       const obj7 = {};
       ({ displayNameStyles, avatarUri, bannerUri, bannerColor } = userProfileEmbedCard);
       const merged3 = Object.assign(getEmbedThemeColorsDefault(theme).baseColors);
@@ -114,13 +114,26 @@ export function createUserProfileEmbed(code, guild_id, theme) {
       obj7.embedCanBeTapped = true;
       obj7.displayName = title;
       obj7.displayNameStyles = displayNameStyles;
+      obj7.username = username;
+      obj7.pronouns = pronouns;
       obj7.avatarUrl = avatarUri;
       obj7.bannerUrl = bannerUri;
       const tmpResult3 = RowGeneratorStyleSheet;
       obj7.bannerColor = tmpResult3.processColorOrThrow(utils_ColorUtils.int2hex(bannerColor));
       const intl = util.intl;
       const obj10 = { name: title };
-      obj7.accessibilityLabel = intl.formatToPlainString(util.t["8yRya1"], obj10);
+      items = [intl.formatToPlainString(util.t["8yRya1"], obj10)];
+      let tmp13 = null != username;
+      if (tmp13) {
+        tmp13 = "" !== username;
+      }
+      if (tmp13) {
+        items.push(username);
+      }
+      if ("" !== pronouns) {
+        items.push(pronouns);
+      }
+      obj7.accessibilityLabel = items.join(", ");
       return obj7;
     }
     const tmpResult = UserProfileEmbedCard;

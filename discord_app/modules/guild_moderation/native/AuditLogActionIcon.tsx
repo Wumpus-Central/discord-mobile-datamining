@@ -3,9 +3,9 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import native from "../../../design/void/native.tsx";
 import ChatIcon from "../../../design/components/Icon/native/redesign/generated/ChatIcon.tsx";
 import RobotIcon2 from "../../../design/components/Icon/native/redesign/generated/RobotIcon.tsx";
-import _modDef20453 from "../../../../_runtime/metro/20453__.js";
-import _modDef20454 from "../../../../_runtime/metro/20454__.js";
-import _modDef20455 from "../../../../_runtime/metro/20455__.js";
+import _modDef20512 from "../../../../_runtime/metro/20512__.js";
+import _modDef20513 from "../../../../_runtime/metro/20513__.js";
+import _modDef20514 from "../../../../_runtime/metro/20514__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -14,13 +14,13 @@ function AuditIcons(action) {
   const tmp = closure_10();
   const tmp2 = hasOwnProperty(action);
   if (constants.CREATE === tmp2) {
-    let tmp4 = _modDef20453;
+    let tmp4 = _modDef20512;
   } else if (constants.UPDATE === tmp2) {
-    tmp4 = _modDef20454;
+    tmp4 = _modDef20513;
   } else {
     tmp4 = null;
     if (constants.DELETE === tmp2) {
-      tmp4 = _modDef20455;
+      tmp4 = _modDef20514;
     }
   }
   if (action === constants2.MESSAGE_DELETE) {
@@ -49,13 +49,13 @@ function AuditIcons(action) {
   return React6(View, obj);
 }
 const View = fn(17).View;
-const AuditLogRecord = fn(20443);
+const AuditLogRecord = fn(20502);
 ({ getTargetType: closure_4, getActionType: hasOwnProperty } = AuditLogRecord);
 const Constants = fn(1071);
 ({ AuditLogTargetTypes, AuditLogActionTypes: closure_6, AuditLogActions: metroImportDefault } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 const obj2 = {
   actionImageContainer: { height: 24, width: 24 },
   actionImageOverlay: null,
@@ -75,32 +75,32 @@ obj2.iconComponent = { width: 22, height: 22 };
 obj2.actionImage = { position: "absolute" };
 let closure_10 = createStyles.createStyles(obj2);
 let obj3 = {
-  [ALL]: fn(20449).ListBulletsIcon,
-  [CHANNEL]: fn(20383).ChannelListIcon,
-  [CHANNEL_OVERWRITE]: fn(20383).ChannelListIcon,
-  [EMOJI]: fn(9460).ReactionIcon,
-  [GUILD]: fn(5924).CircleInformationIcon,
-  [GUILD_PROFILE]: fn(5924).CircleInformationIcon,
-  [INTEGRATION]: fn(19621).PuzzlePieceIcon,
-  [INVITE]: fn(5916).LinkIcon,
-  [ROLE]: fn(11104).FlagIcon,
-  [USER]: fn(6760).GroupIcon,
-  [WEBHOOK]: fn(19518).WebhookIcon,
-  [STAGE_INSTANCE]: fn(6768).StageIcon,
-  [GUILD_SCHEDULED_EVENT]: fn(9210).CalendarIcon,
-  [GUILD_SCHEDULED_EVENT_EXCEPTION]: fn(9210).CalendarIcon,
-  [THREAD]: fn(6744).ThreadIcon,
-  [STICKER]: fn(10879).StickerIcon,
-  [APPLICATION_COMMAND]: fn(12126).SlashBoxIcon,
-  [AUTO_MODERATION_RULE]: fn(19518).WebhookIcon,
-  [GUILD_SOUNDBOARD]: fn(13452).SoundboardIcon,
-  [ONBOARDING_PROMPT]: fn(6760).GroupIcon,
-  [GUILD_ONBOARDING]: fn(6760).GroupIcon,
-  [HOME_SETTINGS]: fn(6760).GroupIcon,
-  [GUILD_MEMBER_VERIFICATION]: fn(6760).GroupIcon,
-  [VOICE_CHANNEL_STATUS]: fn(20383).ChannelListIcon,
-  [GUILD_HOME]: fn(20451).HomeIcon,
-  [UNKNOWN]: fn(10399).CircleQuestionIcon,
+  [ALL]: fn(20508).ListBulletsIcon,
+  [CHANNEL]: fn(20442).ChannelListIcon,
+  [CHANNEL_OVERWRITE]: fn(20442).ChannelListIcon,
+  [EMOJI]: fn(9476).ReactionIcon,
+  [GUILD]: fn(5938).CircleInformationIcon,
+  [GUILD_PROFILE]: fn(5938).CircleInformationIcon,
+  [INTEGRATION]: fn(19673).PuzzlePieceIcon,
+  [INVITE]: fn(5930).LinkIcon,
+  [ROLE]: fn(11123).FlagIcon,
+  [USER]: fn(6774).GroupIcon,
+  [WEBHOOK]: fn(19570).WebhookIcon,
+  [STAGE_INSTANCE]: fn(6782).StageIcon,
+  [GUILD_SCHEDULED_EVENT]: fn(9226).CalendarIcon,
+  [GUILD_SCHEDULED_EVENT_EXCEPTION]: fn(9226).CalendarIcon,
+  [THREAD]: fn(6758).ThreadIcon,
+  [STICKER]: fn(10897).StickerIcon,
+  [APPLICATION_COMMAND]: fn(12161).SlashBoxIcon,
+  [AUTO_MODERATION_RULE]: fn(19570).WebhookIcon,
+  [GUILD_SOUNDBOARD]: fn(13476).SoundboardIcon,
+  [ONBOARDING_PROMPT]: fn(6774).GroupIcon,
+  [GUILD_ONBOARDING]: fn(6774).GroupIcon,
+  [HOME_SETTINGS]: fn(6774).GroupIcon,
+  [GUILD_MEMBER_VERIFICATION]: fn(6774).GroupIcon,
+  [VOICE_CHANNEL_STATUS]: fn(20442).ChannelListIcon,
+  [GUILD_HOME]: fn(20510).HomeIcon,
+  [UNKNOWN]: fn(10412).CircleQuestionIcon,
 };
 ({
   ALL,

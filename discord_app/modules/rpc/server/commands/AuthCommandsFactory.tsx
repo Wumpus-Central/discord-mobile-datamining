@@ -110,7 +110,7 @@ let closure_18 = async function _authorizeWithPrompt(arg0) {
           closure_135_32 = undefined;
           c11 = 1;
           c12 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp10) {
@@ -578,7 +578,7 @@ let closure_20 = async function _authenticate(arg0, arg1) {
     }
   })();
 };
-let Constants = fn(5869);
+let Constants = fn(5883);
 ({ TransportTypes: closure_9, RPC_AUTHENTICATED_SCOPE: closure_10, RPC_PRIVATE_SCOPE: closure_11 } = Constants);
 Constants = fn(1071);
 ({ Endpoints: closure_12, RPCCommands: map1, RPCErrors: closure_14 } = Constants);
@@ -605,10 +605,10 @@ export default function createAuthCommandHandlers(arg0, arg1) {
           id = socket.application.id;
           if (null == id) {
             let obj2 = { errorCode: closure_1_14.INVALID_COMMAND };
-            const tmp29 = new closure_1(7737)(obj2, "No application.");
+            const tmp29 = new closure_1(7751)(obj2, "No application.");
             throw tmp29;
           } else {
-            IDENTIFY = closure_0(5827).OAuth2Scopes.IDENTIFY;
+            IDENTIFY = closure_0(5841).OAuth2Scopes.IDENTIFY;
             _authorize = function _authorize() {};
             let Storage2 = closure_0(510).Storage;
             value = Storage2.get(CachedTokens);
@@ -647,11 +647,11 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                   return authorizeWithPrompt(obj2, closure_0, closure_1).then((result) => {
                     if (null == result) {
                       const obj = { errorCode: closure_3_14.UNKNOWN_ERROR };
-                      const tmp22 = new closure_1(7737)(obj, "Unknown error occurred");
+                      const tmp22 = new closure_1(7751)(obj, "Unknown error occurred");
                       throw tmp22;
                     } else {
                       const parts = result.split(/#|\?/);
-                      const parsed = closure_1(1492).parse(parts[parts.length - 1]);
+                      const parsed = closure_1(1493).parse(parts[parts.length - 1]);
                       if (null != parsed.error) {
                         const obj2 = { errorCode: closure_3_14.OAUTH2_ERROR };
                         let str = parsed.error_description;
@@ -659,7 +659,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                           str = "unknown error";
                         }
                         const _HermesInternal = HermesInternal;
-                        const tmp82 = new closure_1(7737)(obj2, "OAuth2 Error: " + parsed.error + ": " + str);
+                        const tmp82 = new closure_1(7751)(obj2, "OAuth2 Error: " + parsed.error + ": " + str);
                         throw tmp82;
                       } else {
                         ({ access_token, scope, expires_in } = parsed);
@@ -676,7 +676,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                         result = Storage.set(CachedTokens, obj3);
                         return authenticate(socket, parsed.access_token);
                       }
-                      const obj5 = closure_1(1492);
+                      const obj5 = closure_1(1493);
                     }
                   });
                 } else {
@@ -695,11 +695,11 @@ export default function createAuthCommandHandlers(arg0, arg1) {
               catchPromise = authorizeWithPrompt(obj3, socket, signal).then((result) => {
                 if (null == result) {
                   const obj = { errorCode: closure_3_14.UNKNOWN_ERROR };
-                  const tmp22 = new closure_1(7737)(obj, "Unknown error occurred");
+                  const tmp22 = new closure_1(7751)(obj, "Unknown error occurred");
                   throw tmp22;
                 } else {
                   const parts = result.split(/#|\?/);
-                  const parsed = closure_1(1492).parse(parts[parts.length - 1]);
+                  const parsed = closure_1(1493).parse(parts[parts.length - 1]);
                   if (null != parsed.error) {
                     const obj2 = { errorCode: closure_3_14.OAUTH2_ERROR };
                     let str = parsed.error_description;
@@ -707,7 +707,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                       str = "unknown error";
                     }
                     const _HermesInternal = HermesInternal;
-                    const tmp82 = new closure_1(7737)(obj2, "OAuth2 Error: " + parsed.error + ": " + str);
+                    const tmp82 = new closure_1(7751)(obj2, "OAuth2 Error: " + parsed.error + ": " + str);
                     throw tmp82;
                   } else {
                     ({ access_token, scope, expires_in } = parsed);
@@ -724,7 +724,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                     result = Storage.set(CachedTokens, obj3);
                     return authenticate(socket, parsed.access_token);
                   }
-                  const obj5 = closure_1(1492);
+                  const obj5 = closure_1(1493);
                 }
               });
               const promise = authorizeWithPrompt(obj3, socket, signal);
@@ -735,7 +735,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
       }
       if (null == access_token) {
         let obj = { errorCode: closure_1_14.INVALID_TOKEN };
-        const tmp11 = new closure_1(7737)(obj, "No access token provided");
+        const tmp11 = new closure_1(7751)(obj, "No access token provided");
         throw tmp11;
       } else {
         return authenticate(socket, access_token);
@@ -756,10 +756,10 @@ export default function createAuthCommandHandlers(arg0, arg1) {
           id = socket.application.id;
           if (null == id) {
             let obj2 = { errorCode: closure_1_14.INVALID_COMMAND };
-            const tmp29 = new closure_1(7737)(obj2, "No application.");
+            const tmp29 = new closure_1(7751)(obj2, "No application.");
             throw tmp29;
           } else {
-            IDENTIFY = closure_0(5827).OAuth2Scopes.IDENTIFY;
+            IDENTIFY = closure_0(5841).OAuth2Scopes.IDENTIFY;
             _authorize = function _authorize() {};
             let Storage2 = closure_0(510).Storage;
             value = Storage2.get(CachedTokens);
@@ -798,11 +798,11 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                   return authorizeWithPrompt(obj2, closure_0, closure_1).then((result) => {
                     if (null == result) {
                       const obj = { errorCode: closure_3_14.UNKNOWN_ERROR };
-                      const tmp22 = new closure_1(7737)(obj, "Unknown error occurred");
+                      const tmp22 = new closure_1(7751)(obj, "Unknown error occurred");
                       throw tmp22;
                     } else {
                       const parts = result.split(/#|\?/);
-                      const parsed = closure_1(1492).parse(parts[parts.length - 1]);
+                      const parsed = closure_1(1493).parse(parts[parts.length - 1]);
                       if (null != parsed.error) {
                         const obj2 = { errorCode: closure_3_14.OAUTH2_ERROR };
                         let str = parsed.error_description;
@@ -810,7 +810,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                           str = "unknown error";
                         }
                         const _HermesInternal = HermesInternal;
-                        const tmp82 = new closure_1(7737)(obj2, "OAuth2 Error: " + parsed.error + ": " + str);
+                        const tmp82 = new closure_1(7751)(obj2, "OAuth2 Error: " + parsed.error + ": " + str);
                         throw tmp82;
                       } else {
                         ({ access_token, scope, expires_in } = parsed);
@@ -827,7 +827,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                         result = Storage.set(CachedTokens, obj3);
                         return authenticate(socket, parsed.access_token);
                       }
-                      const obj5 = closure_1(1492);
+                      const obj5 = closure_1(1493);
                     }
                   });
                 } else {
@@ -846,11 +846,11 @@ export default function createAuthCommandHandlers(arg0, arg1) {
               catchPromise = authorizeWithPrompt(obj3, socket, signal).then((result) => {
                 if (null == result) {
                   const obj = { errorCode: closure_3_14.UNKNOWN_ERROR };
-                  const tmp22 = new closure_1(7737)(obj, "Unknown error occurred");
+                  const tmp22 = new closure_1(7751)(obj, "Unknown error occurred");
                   throw tmp22;
                 } else {
                   const parts = result.split(/#|\?/);
-                  const parsed = closure_1(1492).parse(parts[parts.length - 1]);
+                  const parsed = closure_1(1493).parse(parts[parts.length - 1]);
                   if (null != parsed.error) {
                     const obj2 = { errorCode: closure_3_14.OAUTH2_ERROR };
                     let str = parsed.error_description;
@@ -858,7 +858,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                       str = "unknown error";
                     }
                     const _HermesInternal = HermesInternal;
-                    const tmp82 = new closure_1(7737)(obj2, "OAuth2 Error: " + parsed.error + ": " + str);
+                    const tmp82 = new closure_1(7751)(obj2, "OAuth2 Error: " + parsed.error + ": " + str);
                     throw tmp82;
                   } else {
                     ({ access_token, scope, expires_in } = parsed);
@@ -875,7 +875,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                     result = Storage.set(CachedTokens, obj3);
                     return authenticate(socket, parsed.access_token);
                   }
-                  const obj5 = closure_1(1492);
+                  const obj5 = closure_1(1493);
                 }
               });
               const promise = authorizeWithPrompt(obj3, socket, signal);
@@ -886,7 +886,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
       }
       if (null == access_token) {
         let obj = { errorCode: closure_1_14.INVALID_TOKEN };
-        const tmp11 = new closure_1(7737)(obj, "No access token provided");
+        const tmp11 = new closure_1(7751)(obj, "No access token provided");
         throw tmp11;
       } else {
         return authenticate(socket, access_token);
@@ -903,19 +903,19 @@ export default function createAuthCommandHandlers(arg0, arg1) {
         if ("" !== client_id) {
           if (null != socket.authorization.accessToken) {
             let obj2 = { errorCode: closure_1_14.INVALID_COMMAND };
-            const tmp44 = new closure_1(7737)(obj2, "Already authenticated");
+            const tmp44 = new closure_1(7751)(obj2, "Already authenticated");
             throw tmp44;
           } else if (socket.authorization.authing) {
             let obj3 = { errorCode: closure_1_14.INVALID_COMMAND };
-            const tmp36 = new closure_1(7737)(obj3, "Already authing");
+            const tmp36 = new closure_1(7751)(obj3, "Already authing");
             throw tmp36;
           } else {
-            let result = socket(16310).validateSocketFrameVisible(socket);
+            let result = socket(16337).validateSocketFrameVisible(socket);
             socket.authorization.authing = true;
             if ("token" === args.response_type) {
               socket.authorization.authing = false;
               let obj4 = { errorCode: closure_1_14.INVALID_COMMAND };
-              const tmp28 = new closure_1(7737)(obj4, 'Authorization response_type "token" is not supported');
+              const tmp28 = new closure_1(7751)(obj4, 'Authorization response_type "token" is not supported');
               throw tmp28;
             } else {
               const scopes = socket.authorization.scopes;
@@ -924,7 +924,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                 if (socket.application.id !== client_id) {
                   socket.authorization.authing = false;
                   let obj5 = { errorCode: closure_1_14.INVALID_CLIENTID };
-                  const tmp13 = new closure_1(7737)(obj5, "Application does not match the connection's");
+                  const tmp13 = new closure_1(7751)(obj5, "Application does not match the connection's");
                   throw tmp13;
                 }
               }
@@ -1007,11 +1007,11 @@ export default function createAuthCommandHandlers(arg0, arg1) {
               }
               scope = args.scope;
             }
-            let obj = socket(16310);
+            let obj = socket(16337);
           }
         }
       }
-      throw new closure_1(7737)({ errorCode: closure_1_14.INVALID_CLIENTID }, "No client id provided");
+      throw new closure_1(7751)({ errorCode: closure_1_14.INVALID_CLIENTID }, "No client id provided");
     },
   });
   return obj;

@@ -1,6 +1,6 @@
 // discord_app/modules/search/native/components/layout/autocomplete/useSearchSuggestionsGesture.tsx
-import _mod1658 from "../../../../../../../_runtime/metro/01658__.js";
-import LegacyBaseButton from "../../../../../../../_runtime/06970_LegacyBaseButton.js";
+import _mod1659 from "../../../../../../../_runtime/metro/01659__.js";
+import LegacyBaseButton from "../../../../../../../_runtime/06984_LegacyBaseButton.js";
 import SearchPlatformUtilsDefault from "../../../SearchPlatformUtils.tsx";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
@@ -64,13 +64,13 @@ export function useSearchSuggestionsContext() {
 }
 export function useSearchSuggestionsGesture(channelDetailsSearchContext) {
   _require = channelDetailsSearchContext;
-  const sharedValue = require("../../../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const obj = require("../../../../../../../_runtime/metro/01658__.js");
-  sharedValue1 = require("../../../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const obj2 = require("../../../../../../../_runtime/metro/01658__.js");
-  const animatedRef = require("../../../../../../../_runtime/metro/01658__.js").useAnimatedRef();
-  const obj3 = require("../../../../../../../_runtime/metro/01658__.js");
-  const animatedRef1 = require("../../../../../../../_runtime/metro/01658__.js").useAnimatedRef();
+  const sharedValue = require("../../../../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  const obj = require("../../../../../../../_runtime/metro/01659__.js");
+  sharedValue1 = require("../../../../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  const obj2 = require("../../../../../../../_runtime/metro/01659__.js");
+  const animatedRef = require("../../../../../../../_runtime/metro/01659__.js").useAnimatedRef();
+  const obj3 = require("../../../../../../../_runtime/metro/01659__.js");
+  const animatedRef1 = require("../../../../../../../_runtime/metro/01659__.js").useAnimatedRef();
   items = [sharedValue];
   const callback = animatedRef.useCallback((arg0, arg1) => {
     if (arg0 !== arg1) {
@@ -89,7 +89,7 @@ export function useSearchSuggestionsGesture(channelDetailsSearchContext) {
     items = [
       closure_7,
       sharedValue1,
-      _mod1658.measure,
+      _mod1659.measure,
       animatedRef1,
       animatedRef,
       measureRelativeTo,

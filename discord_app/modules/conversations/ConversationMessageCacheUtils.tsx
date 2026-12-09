@@ -22,9 +22,7 @@ export function applyHydratedMessages(arg0) {
   items = [];
   for (const item10014 of messages) {
     let obj = MessageRecordUtils;
-    let messageRecord = obj.createMessageRecord(item10014);
-    let arr = items.push(messageRecord);
-    let upsertMessageResult = upsertMessage(messageRecord);
+    let arr = items.push(upsertMessage(obj.createMessageRecord(item10014)));
     continue;
   }
   meta.hydratedMessages = items;
@@ -36,54 +34,54 @@ export function applyHydratedMessages(arg0) {
   }
   return true;
 }
-export function replaceHydratedMessage(peekResult, messageId, addReactionBatchResult) {
+export function replaceHydratedMessage(hydratedMessages, messageId, arg2) {
   closure_0 = messageId;
   let hydratedMessages1;
-  if (peekResult != null) {
-    hydratedMessages1 = peekResult.hydratedMessages;
+  if (hydratedMessages != null) {
+    hydratedMessages1 = hydratedMessages.hydratedMessages;
   }
   if (null != hydratedMessages1) {
-    const hydratedMessages = peekResult.hydratedMessages;
+    hydratedMessages = hydratedMessages.hydratedMessages;
     const findIndexResult = hydratedMessages.findIndex((id) => id.id === closure_0);
     if (-1 !== findIndexResult) {
-      const hydratedMessages2 = peekResult.hydratedMessages;
+      const hydratedMessages2 = hydratedMessages.hydratedMessages;
       const substr = hydratedMessages2.slice();
-      substr[findIndexResult] = addReactionBatchResult;
-      peekResult.hydratedMessages = substr;
+      substr[findIndexResult] = arg2;
+      hydratedMessages.hydratedMessages = substr;
     }
   }
 }
-export function removeHydratedMessage(peekResult, id) {
+export function removeHydratedMessage(hydratedMessages, id) {
   closure_0 = id;
-  let hydratedMessages;
-  if (peekResult != null) {
-    hydratedMessages = peekResult.hydratedMessages;
+  hydratedMessages = undefined;
+  if (hydratedMessages != null) {
+    hydratedMessages = hydratedMessages.hydratedMessages;
   }
   if (null != hydratedMessages) {
-    const hydratedMessages1 = peekResult.hydratedMessages;
-    peekResult.hydratedMessages = hydratedMessages1.filter((id) => id.id !== closure_0);
+    const hydratedMessages1 = hydratedMessages.hydratedMessages;
+    hydratedMessages.hydratedMessages = hydratedMessages1.filter((id) => id.id !== closure_0);
   }
 }
-export function applyRelationshipFlags(message) {
-  const isBlockedForMessageResult = RelationshipStore.isBlockedForMessage(message);
-  const isIgnoredForMessageResult = RelationshipStore.isIgnoredForMessage(message);
-  if (message.blocked !== isBlockedForMessageResult) {
-    const result = message.set("blocked", isBlockedForMessageResult);
+export function applyRelationshipFlags(blocked) {
+  const isBlockedForMessageResult = RelationshipStore.isBlockedForMessage(blocked);
+  const isIgnoredForMessageResult = RelationshipStore.isIgnoredForMessage(blocked);
+  if (blocked.blocked !== isBlockedForMessageResult) {
+    const result = blocked.set("blocked", isBlockedForMessageResult);
     let result1 = result.set("ignored", isIgnoredForMessageResult);
   } else {
     result1 = null;
   }
   return result1;
 }
-export function applyReaction(userId, message) {
+export function applyReaction(userId, addReaction) {
   if (obj.shouldApplyReaction(userId)) {
     const tmp4 = AuthenticationStore.getId() === userId.userId;
     if ("MESSAGE_REACTION_ADD" === userId.type) {
       ({ colors: obj2.colors, reactionType: obj2.reactionType } = userId);
-      let addReactionResult = message.addReaction(userId.emoji, tmp4, { colors: null, reactionType: null });
+      let addReactionResult = addReaction.addReaction(userId.emoji, tmp4, { colors: null, reactionType: null });
       const obj3 = { colors: null, reactionType: null };
     } else {
-      addReactionResult = message.removeReaction(userId.emoji, tmp4, userId.reactionType);
+      addReactionResult = addReaction.removeReaction(userId.emoji, tmp4, userId.reactionType);
     }
     return addReactionResult;
   } else {

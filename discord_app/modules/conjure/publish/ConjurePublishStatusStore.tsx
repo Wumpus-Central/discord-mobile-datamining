@@ -27,8 +27,8 @@ prototype["getPublishStatus"] = function getPublishStatus(id) {
   }
   return value;
 };
-prototype["isProjectPublishing"] = function isProjectPublishing(projectId) {
-  return set.has(projectId);
+prototype["isProjectPublishing"] = function isProjectPublishing(id) {
+  return set.has(id);
 };
 prototype["getPublishApprovalUrl"] = function getPublishApprovalUrl(projectId) {
   value = map1.get(projectId);

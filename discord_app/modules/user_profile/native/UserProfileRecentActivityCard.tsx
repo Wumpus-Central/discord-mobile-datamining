@@ -12,6 +12,7 @@ import useAnalyticsLocations from "../../app_analytics/useAnalyticsLocations.tsx
 import AnalyticsLocationDefault from "../../app_analytics/AnalyticsLocation.tsx";
 import UnknownGameIcon from "../../../design/components/Icon/native/redesign/generated/UnknownGameIcon.tsx";
 import utils from "../../content_inventory/utils.tsx";
+import ContentInventoryListenedMediaType from "../../../../discord_common/js/shared/shared-constants/ContentInventoryListenedMediaType.tsx";
 import ContentInventoryTypes from "../../content_inventory/ContentInventoryTypes.tsx";
 import useOpenGameProfileModalDefault from "../../game_profile/hooks/useOpenGameProfileModal.tsx";
 import GameProfileAnalyticUtils from "../../game_profile/GameProfileAnalyticUtils.tsx";
@@ -66,8 +67,8 @@ let obj = {
     return true;
   },
 };
-items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8638).isEntryNew };
-let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8638).isEntryNew };
+items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8653).isEntryNew };
+let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8653).isEntryNew };
 items[2] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {
@@ -125,7 +126,7 @@ items[5] = {
     return tmp3;
   },
 };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj7 = {
   body: null,
   content: null,
@@ -327,16 +328,28 @@ export default function UserProfileRecentActivityCard(style) {
         if (first != null) {
           media = first.media;
         }
+        let media_type;
+        if (media != null) {
+          media_type = media.media_type;
+        }
         let title1;
         if (media != null) {
           title1 = media.title;
         }
         const obj6 = { title: title1, subtitle: null };
-        let name;
-        if (media != null) {
-          const first1 = media.artists[0];
-          if (first1 != null) {
-            name = first1.name;
+        if (media_type === ContentInventoryListenedMediaType.ContentInventoryListenedMediaType.PODCAST) {
+          let parent_title;
+          if (media != null) {
+            parent_title = media.parent_title;
+          }
+          let name = parent_title;
+        } else if (media != null) {
+          const artists = media.artists;
+          if (artists != null) {
+            const first1 = artists[0];
+            if (first1 != null) {
+              name = first1.name;
+            }
           }
         }
         obj6.subtitle = name;
@@ -346,7 +359,7 @@ export default function UserProfileRecentActivityCard(style) {
           const obj7 = { title: entry.extra.activity_name };
           obj8 = obj7;
         } else {
-          obj8 = { title: "isArray" };
+          obj8 = { title: "guild" };
         }
         tmpResult6 = ContentInventoryTypes;
       }
@@ -363,7 +376,7 @@ export default function UserProfileRecentActivityCard(style) {
   if (subtitle != null) {
     trimmed = subtitle.trim();
   }
-  const tmp20 = timestampProducer(closure_12, {
+  const tmp21 = timestampProducer(closure_12, {
     entry,
     largeImage,
     smallImage,
@@ -372,7 +385,7 @@ export default function UserProfileRecentActivityCard(style) {
     style: style.style,
   });
   const obj9 = { value: analyticsLocations, children: null };
-  let tmp19Result = tmp20;
+  let tmp20Result = tmp21;
   if (null != tmp4ResultResult) {
     const obj10 = { onPress: callback, accessibilityRole: "button", accessibilityLabel: null, children: null };
     const intl = util.intl;
@@ -381,9 +394,9 @@ export default function UserProfileRecentActivityCard(style) {
     }
     const obj11 = { gameName: str };
     obj10.accessibilityLabel = intl.formatToPlainString(util.t["9sZWVp"], obj11);
-    obj10.children = tmp20;
-    tmp19Result = timestampProducer(Pressables.PressableOpacity, obj10);
+    obj10.children = tmp21;
+    tmp20Result = timestampProducer(Pressables.PressableOpacity, obj10);
   }
-  obj9.children = tmp19Result;
+  obj9.children = tmp20Result;
   return timestampProducer(useAnalyticsLocations.AnalyticsLocationProvider, obj9);
 }

@@ -1,5 +1,5 @@
 // discord_app/modules/game_organization_invites/native/openGameOrganizationInvitePicker.tsx
-import asyncRequireImpl from "../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../_runtime/02125_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import GameOrganizationInviteConstants from "../GameOrganizationInviteConstants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -10,7 +10,7 @@ const result = size.fileFinishedImporting(
 );
 
 export default function openGameOrganizationInvitePicker(userId, source) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12096, dependencyMap.paths), closure_3, {
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12131, dependencyMap.paths), closure_3, {
     userId,
     source,
   });

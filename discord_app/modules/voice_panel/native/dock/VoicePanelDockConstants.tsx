@@ -25,7 +25,7 @@ const items2 = [
   {
     code: "(function getVoicePanelDockPaddingBottom_VoicePanelDockConstantsTsx2(safeAreaBottom){let[IS_IOS,DOCK_PADDING_BOTTOM_MIN]=this.__closure;return IS_IOS?DOCK_PADDING_BOTTOM_MIN:Math.max(DOCK_PADDING_BOTTOM_MIN,safeAreaBottom);})",
   },
-  fn(11594).IS_IOS,
+  fn(11621).IS_IOS,
   nativeDefault.space.PX_24,
 ];
 let closure_130_0;
@@ -56,15 +56,15 @@ let closure_131_0;
 let closure_131_1;
 let closure_131_2;
 [tmp10, tmp11, tmp12, tmp13] = items4;
-function getVoicePanelDockHeight(arg0) {
+function getVoicePanelDockHeight(bottom) {
   const sum = c0 + c1;
-  return sum + React2(arg0);
+  return sum + React2(bottom);
 }
 const items5 = [tmp11, tmp12, tmp13];
 getVoicePanelDockHeight.__closure = items5;
 getVoicePanelDockHeight.__workletHash = 8239861783104;
 getVoicePanelDockHeight.__initData = tmp10;
-const result = 1 / fn(11619).PULL_GESTURE_RESISTANCE;
+const result = 1 / fn(11646).PULL_GESTURE_RESISTANCE;
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockConstants.tsx");
 

@@ -12,7 +12,7 @@ import UserStore from "../../../../../../../stores/UserStore.tsx";
 require = fn;
 const Constants = fn(1071);
 ({ InviteStates: closure_4, AbortCodes: hasOwnProperty } = Constants);
-const InviteTypes = fn(5822).InviteTypes;
+const InviteTypes = fn(5836).InviteTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/messages/native/renderer/row_data/embeds/coded_links/InviteEmbed.tsx",
@@ -33,15 +33,19 @@ export function createInviteEmbed(author, code, theme) {
       if (invite.state !== constants.EXPIRED) {
         if (invite.state !== constants.BANNED) {
           if (invite.state === constants.ERROR) {
-            const inviteError = InviteStore.getInviteError(code);
-            if (null == inviteError) {
-              let erroredGuildInvite = invite_GuildInvite.createErroredGuildInvite(code, tmp26, theme);
-            } else if (inviteError.code === constants2.INVITES_DISABLED) {
-              erroredGuildInvite = invite_GuildInvite.createDisabledGuildInvite(invite, theme);
+            if (InviteStore.isTransientResolveFailure(code)) {
+              return null;
             } else {
-              erroredGuildInvite = invite_GuildInvite.createErroredGuildInvite(code, tmp26, theme);
+              const inviteError = InviteStore.getInviteError(code);
+              if (null == inviteError) {
+                let erroredGuildInvite = invite_GuildInvite.createErroredGuildInvite(code, tmp26, theme);
+              } else if (inviteError.code === constants2.INVITES_DISABLED) {
+                erroredGuildInvite = invite_GuildInvite.createDisabledGuildInvite(invite, theme);
+              } else {
+                erroredGuildInvite = invite_GuildInvite.createErroredGuildInvite(code, tmp26, theme);
+              }
+              return erroredGuildInvite;
             }
-            return erroredGuildInvite;
           } else {
             const inviteType = InviteTypeUtils.getInviteType(invite);
             if (InviteTypes.GROUP_DM === inviteType) {

@@ -6,14 +6,14 @@ import shared from "../../../design/shared.tsx";
 import common_AlertDefault from "../../../components_native/common/Alert.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useThemeDefault from "../../../hooks/useTheme.tsx";
-import _modDef8566 from "../../../../_runtime/metro/08566__.js";
+import _modDef8581 from "../../../../_runtime/metro/08581__.js";
 import PremiumImages4 from "PremiumImages.tsx";
 import PremiumImage from "PremiumImage.tsx";
-import _modDef10229 from "../../../../_runtime/metro/10229__.js";
-import _modDef10230 from "../../../../_runtime/metro/10230__.js";
-import _modDef10231 from "../../../../_runtime/metro/10231__.js";
-import _modDef10232 from "../../../../_runtime/metro/10232__.js";
-import _modDef10233 from "../../../../_runtime/metro/10233__.js";
+import _modDef10243 from "../../../../_runtime/metro/10243__.js";
+import _modDef10244 from "../../../../_runtime/metro/10244__.js";
+import _modDef10245 from "../../../../_runtime/metro/10245__.js";
+import _modDef10246 from "../../../../_runtime/metro/10246__.js";
+import _modDef10247 from "../../../../_runtime/metro/10247__.js";
 import ShineAnimationDefault from "ShineAnimation.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -23,7 +23,7 @@ get_ActivityIndicator = fn(17);
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let createStyles = fn(5189);
+let createStyles = fn(5204);
 let obj2 = {
   alert: { overflow: "hidden", paddingBottom: 24 },
   header: { alignSelf: "stretch", margin: -16, padding: 16, height: 100, position: "relative" },
@@ -46,10 +46,10 @@ obj2.description = {
   lineHeight: 16,
   textAlign: "center",
   marginTop: 20,
-  color: fn(6052).DARK_PRIMARY_300_LIGHT_PRIMARY_400,
+  color: fn(6066).DARK_PRIMARY_300_LIGHT_PRIMARY_400,
 };
 let closure_7 = createStyles.createStyles(obj2);
-createStyles = fn(5189);
+createStyles = fn(5204);
 let closure_8 = createStyles.createStyles((arg0) => {
   if (PremiumUtils.Branding.TIER_0 === arg0) {
     const obj2 = { headerImage: { marginLeft: -27, width: 88, top: 18 } };
@@ -68,7 +68,7 @@ let closure_8 = createStyles.createStyles((arg0) => {
     return obj;
   }
 });
-createStyles = fn(5189);
+createStyles = fn(5204);
 let closure_9 = createStyles.createStyles((arg0) => {
   if (PremiumUtils.Branding.BUNDLE === arg0) {
     const obj2 = { animation: { borderRadius: 6 } };
@@ -142,7 +142,7 @@ export default function PremiumActivatedAlert(onClose) {
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.tier2HeaderBackground;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    boostHeaderBackground = _modDef10229;
+    boostHeaderBackground = _modDef10243;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
     boostHeaderBackground = PremiumImages4.PremiumImages.boostHeaderBackground;
   }
@@ -159,16 +159,16 @@ export default function PremiumActivatedAlert(onClose) {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tier1Logo = _modDef10230;
+          tier1Logo = _modDef10244;
         }
       }
     }
-    tier1Logo = _modDef8566;
+    tier1Logo = _modDef8581;
   }
   items[1] = hasOwnProperty(PremiumImage.PremiumImage, { image: tier1Logo, style: tmp9.logo });
   let tmp15Result = null;
   if (premiumBranding === PremiumUtils.Branding.BUNDLE) {
-    const obj10 = { source: _modDef10233, style: tmp.logoPlusPremiumGuild };
+    const obj10 = { source: _modDef10247, style: tmp.logoPlusPremiumGuild };
     tmp15Result = hasOwnProperty(FastImageDefault, obj10);
     const tmp4Result4 = FastImageDefault;
   }
@@ -201,9 +201,9 @@ export default function PremiumActivatedAlert(onClose) {
   } else {
     if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
       if (tmp7Result5.isThemeDark(tmp6)) {
-        let tmp4Result6 = _modDef10231;
+        let tmp4Result6 = _modDef10245;
       } else {
-        tmp4Result6 = _modDef10232;
+        tmp4Result6 = _modDef10246;
       }
       let boostActivated = tmp4Result6;
       tmp7Result5 = shared;

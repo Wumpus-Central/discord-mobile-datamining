@@ -90,7 +90,7 @@ export function useTrialOffer(React3) {
                             num = time - Date.now();
                           }
                           if (closure_1_0 != null) {
-                            closure_1_0.start(num, /* F139729 */ function() { ... });
+                            closure_1_0.start(num, /* F140165 */ function() { ... });
                           }
                         }
                       });

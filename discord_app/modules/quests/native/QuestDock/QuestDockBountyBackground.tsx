@@ -15,8 +15,8 @@ function QuestDockBackgroundSmokeArt() {
   const stateFromStores = width(563).useStateFromStores(items, () => QuestDockStore.prevRestingQuestDockMode);
   const obj = width(563);
   const tmp5 = height;
-  const tmp7 = height(17243)(QuestDockMode.EXPANDED);
-  let size = width(17245).useSmokeArtSize();
+  const tmp7 = height(17257)(QuestDockMode.EXPANDED);
+  let size = width(17259).useSmokeArtSize();
   width = size.width;
   height = size.height;
   const items1 = [width, height];
@@ -26,23 +26,23 @@ function QuestDockBackgroundSmokeArt() {
     const items2 = [tmp.smokeArtWrapper, tmp8];
     obj3.style = items2;
     const obj4 = {
-      surface: tmp2(17245).QuestDockBountySmokeSurface.EXPANDED,
+      surface: tmp2(17259).QuestDockBountySmokeSurface.EXPANDED,
       paused: stateFromStores !== QuestDockMode.EXPANDED,
     };
-    obj3.children = jsx(tmp5(17245), {
-      surface: tmp2(17245).QuestDockBountySmokeSurface.EXPANDED,
+    obj3.children = jsx(tmp5(17259), {
+      surface: tmp2(17259).QuestDockBountySmokeSurface.EXPANDED,
       paused: stateFromStores !== QuestDockMode.EXPANDED,
     });
     tmp9 = <View style={null}>{null}</View>;
-    const tmp5Result = tmp5(17245);
+    const tmp5Result = tmp5(17259);
   }
   return tmp9;
 }
 const View = fn(17).View;
-const QuestDockMode = fn(6055).QuestDockMode;
-const expandedHeight = fn(17127).QUEST_DOCK_PORTRAIT_MEDIA_EXPANDED_HEIGHT;
+const QuestDockMode = fn(6069).QuestDockMode;
+const expandedHeight = fn(17138).QUEST_DOCK_PORTRAIT_MEDIA_EXPANDED_HEIGHT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_9 = createStyles.createStyles({ smokeArtWrapper: { position: "absolute", left: 0, bottom: 0 } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockBountyBackground.tsx");
@@ -82,7 +82,7 @@ export default noop.memo(function QuestDockBountyBackground(imageUrl) {
   obj4.backdropColor = memo1;
   obj4.expandedHeight = expandedHeight;
   obj4.foregroundContent = <QuestDockBackgroundSmokeArt />;
-  return jsx(token(17242), {
+  return jsx(token(17256), {
     imageUrl: imageUrl.previewImageUrl,
     videoUrl: pickBountyPreviewUrlResult,
     videoMimetype: memo,

@@ -192,7 +192,7 @@ prototype["_connect"] = function _connect() {
     if (obj.getIsPaused()) {
       logger.info("Skipping _connect because socket is paused");
     } else {
-      self.connectionState = identify(15482).CONNECTING;
+      self.connectionState = identify(15508).CONNECTING;
       self.nextReconnectIsImmediate = false;
       const algorithm = self.compressionHandler.getAlgorithm();
       name = name.getName();
@@ -412,7 +412,7 @@ prototype["_connect"] = function _connect() {
         }
       }
       if (null == tmp32) {
-        const tmp48 = tmp5(15474)(str1);
+        const tmp48 = tmp5(15500)(str1);
         tmp48.binaryType = "arraybuffer";
         tmp32 = tmp48;
       }
@@ -603,8 +603,10 @@ prototype["_handleHeartbeatTimeout"] = function _handleHeartbeatTimeout() {
   this._cleanup((close) => close.close(4000));
   this.connectionState = ConnectionStateDefault.WILL_RECONNECT;
   const gatewayBackoff = this.gatewayBackoff;
-  const result = gatewayBackoff.fail(() => self._connect()) / 1000;
+  const failResult = gatewayBackoff.fail(() => self._connect());
+  const result = failResult / 1000;
   closure_9.warn("[ACK TIMEOUT] reconnecting in " + result.toFixed(2) + " seconds.");
+  this.emit("reconnect_scheduled", { delayMs: failResult });
 };
 prototype["_handleClose"] = function _handleClose(wasClean, c13, reason) {
   const self = this;
@@ -630,8 +632,9 @@ prototype["_handleClose"] = function _handleClose(wasClean, c13, reason) {
       self._connect();
     } else {
       const gatewayBackoff = self.gatewayBackoff;
+      const failResult = gatewayBackoff.fail(() => self._connect());
       const str1 = flag.toString();
-      const result1 = gatewayBackoff.fail(() => self._connect()) / 1000;
+      const result1 = failResult / 1000;
       const _HermesInternal = HermesInternal;
       closure_9.info(
         "[WS CLOSED] (" + str1 + ", " + code + ", " + reason + ") retrying in " + result1.toFixed(2) + " seconds.",
@@ -639,7 +642,8 @@ prototype["_handleClose"] = function _handleClose(wasClean, c13, reason) {
       if (self.gatewayBackoff.fails > 4) {
         self._reset(flag, code, reason);
       }
-      const failResult = gatewayBackoff.fail(() => self._connect());
+      const obj2 = { delayMs: failResult };
+      self.emit("reconnect_scheduled", obj2);
     }
   }
   const obj = { code, reason };
@@ -853,31 +857,31 @@ prototype["_doIdentify"] = function _doIdentify() {
             const handleIdentifyResult = self.handleIdentify();
             closure_128_0 = handleIdentifyResult;
             if (null !== handleIdentifyResult) {
-              self.connectionState = tmp2(15482).IDENTIFYING;
+              self.connectionState = tmp2(15508).IDENTIFYING;
               const _Date = Date;
               const timestamp = Date.now();
               closure_128_1 = timestamp;
               self.identifyStartTime = timestamp;
               if (obj8.isCacheEnabled()) {
-                let committedVersions = tmp2(9748).getCommittedVersions();
-                const obj10 = tmp2(9748);
+                let committedVersions = tmp2(9764).getCommittedVersions();
+                const obj10 = tmp2(9764);
               } else {
                 committedVersions = {};
               }
               items = [committedVersions, ,];
-              obj8 = tmp3(9744);
+              obj8 = tmp3(9760);
               if (obj11.isCacheEnabled()) {
-                let committedVersions1 = tmp2(9751).getCommittedVersions();
-                const obj13 = tmp2(9751);
+                let committedVersions1 = tmp2(9767).getCommittedVersions();
+                const obj13 = tmp2(9767);
               } else {
                 committedVersions1 = {};
               }
               items[1] = committedVersions1;
-              obj11 = tmp3(9744);
-              let canUseGuildVersionsResult = tmp3(9744).isCacheEnabled();
+              obj11 = tmp3(9760);
+              let canUseGuildVersionsResult = tmp3(9760).isCacheEnabled();
               if (canUseGuildVersionsResult) {
-                canUseGuildVersionsResult = tmp2(9749).canUseGuildVersions();
-                const obj15 = tmp2(9749);
+                canUseGuildVersionsResult = tmp2(9765).canUseGuildVersions();
+                const obj15 = tmp2(9765);
               }
               items[2] = canUseGuildVersionsResult;
               v1 = 1;
@@ -921,7 +925,7 @@ prototype["_doIdentify"] = function _doIdentify() {
               obj = { guild_versions: {} };
             }
             closure_128_8 = obj;
-            if (closure_129_0.connectionState !== tmp2(15482).IDENTIFYING) {
+            if (closure_129_0.connectionState !== tmp2(15508).IDENTIFYING) {
               closure_1_9.warn("Skipping identify because connectionState or identifyStartTime has changed");
             }
             token = closure_128_0.token;
@@ -945,7 +949,7 @@ prototype["_doIdentify"] = function _doIdentify() {
               qos_token: null,
             };
             const obj19 = tmp3(500);
-            obj16.capabilities = tmp3(15504).getClientCapabilities();
+            obj16.capabilities = tmp3(15530).getClientCapabilities();
             obj16.properties = closure_128_11;
             obj16.presence = presence;
             obj16.compress = closure_129_0.compressionHandler.usesLegacyCompression();
@@ -956,14 +960,14 @@ prototype["_doIdentify"] = function _doIdentify() {
             closure_128_14 = JSON.stringify(closure_128_13);
             closure_129_0.identifyUncompressedByteSize = closure_128_14.length;
             const compressionHandler = closure_129_0.compressionHandler;
-            const obj5 = tmp3(15504);
-            closure_129_0.identifyCompressedByteSize = v1(15487).deflate(closure_128_14).length;
+            const obj5 = tmp3(15530);
+            closure_129_0.identifyCompressedByteSize = v1(15513).deflate(closure_128_14).length;
             closure_129_0.identifyCount = closure_129_0.identifyCount + num3;
             num3 = closure_129_0;
-            closure_129_0.send(tmp3(15475).Opcode.IDENTIFY, closure_128_13, false);
+            closure_129_0.send(tmp3(15501).Opcode.IDENTIFY, closure_128_13, false);
             tmp63 = tmp2(1258);
             tmp63.track(constants.SESSION_START_CLIENT, {});
-            const obj6 = v1(15487);
+            const obj6 = v1(15513);
           }
         }
         dependencyMap = 3;
@@ -1069,6 +1073,7 @@ prototype["connect"] = function connect() {
     closure_9.verbose(".connect() called, new state is WILL_RECONNECT");
     self.connectionState = ConnectionStateDefault.WILL_RECONNECT;
     self.firstConnectAttemptStartTime = 0;
+    self.emit("reconnect_scheduled", { delayMs: 0 });
     self._connect();
     let flag = true;
   } else {
@@ -1117,7 +1122,8 @@ prototype["resetSocketAndClearCacheOnError"] = function resetSocketAndClearCache
     const timerId = setTimeout(() => self._connect(), 0);
   } else {
     const dispatchExceptionBackoff2 = self.dispatchExceptionBackoff;
-    dispatchExceptionBackoff2.fail(() => self._connect());
+    const obj8 = { delayMs: dispatchExceptionBackoff2.fail(() => self._connect()) };
+    self.emit("reconnect_scheduled", obj8);
   }
   self.didForceClearGuildHashes = true;
   const obj7 = {
@@ -1129,7 +1135,7 @@ prototype["resetSocketAndClearCacheOnError"] = function resetSocketAndClearCache
   const tmp4Result4 = AnalyticsUtilsDefault;
   const tmp4Result5 = DispatcherDefault;
   tmp4Result5.dispatch({ type: "CLEAR_CACHES", reason: "Socket reset during " + action });
-  const obj8 = { type: "CLEAR_CACHES", reason: "Socket reset during " + action };
+  const obj9 = { type: "CLEAR_CACHES", reason: "Socket reset during " + action };
   DispatcherDefault.dispatch({ type: "LIBDISCORE_RESET" });
   clearTimeout(self.dispatchSuccessTimer);
   self.dispatchSuccessTimer = setTimeout(() => {
@@ -1264,6 +1270,7 @@ prototype["resetBackoff"] = function resetBackoff() {
   this.iosGoingAwayEventCount = 0;
   this.nextReconnectIsImmediate = true;
   if (this.willReconnect()) {
+    self.emit("reconnect_scheduled", { delayMs: 0 });
     self._connect();
   } else {
     if (flag) {

@@ -14,10 +14,10 @@ const prototype = function VoiceProcessingErrorManager() {
     },
   };
   applyArgumentsResult.handleNoiseCancellationError = function handleNoiseCancellationError() {
-    const result = applyArgumentsResult(5901).presentNoiseCancellationError();
+    const result = applyArgumentsResult(5915).presentNoiseCancellationError();
   };
   applyArgumentsResult.handleVoiceActivityDetectionError = function handleVoiceActivityDetectionError() {
-    const result = applyArgumentsResult(5901).presentVoiceActivityDetectionError();
+    const result = applyArgumentsResult(5915).presentVoiceActivityDetectionError();
   };
   return applyArgumentsResult;
 }.prototype;

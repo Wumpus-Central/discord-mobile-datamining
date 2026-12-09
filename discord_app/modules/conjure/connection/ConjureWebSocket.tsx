@@ -17,7 +17,7 @@ prototype["open"] = function open(ticket) {
   ({ onEvent: closure_1, onPong: closure_2, onClose: closure_3, onError: closure_4 } = ticket);
   let webSocket;
   self.close();
-  const obj = { ticket: ticket.ticket, debug: "on_demand", preview_add_bot_prompt: "1" };
+  const obj = { ticket: ticket.ticket, debug: "on_demand" };
   const replaced = url.replace(/^https:/i, "wss:").replace(/^http:/i, "ws:");
   if (null != templateId) {
     const obj2 = { template: templateId };
@@ -480,29 +480,6 @@ prototype["sendBuilderOpened"] = function sendBuilderOpened() {
       const socket = self.socket;
       const _JSON = JSON;
       socket.send(JSON.stringify({ type: "builder_opened" }));
-    }
-  }
-  const error = new Error("WebSocket not open");
-  throw error;
-};
-prototype["sendPreviewBotAnswer"] = function sendPreviewBotAnswer(id, answer) {
-  if (items === undefined) {
-    items = [];
-  }
-  const self = this;
-  if (null != this.socket) {
-    const _WebSocket = WebSocket;
-    if (self.socket.readyState === WebSocket.OPEN) {
-      const socket = self.socket;
-      const obj = { type: "preview_bot_answer", id, answer };
-      if (items.length > 0) {
-        const obj2 = { allowed: items };
-        let obj3 = obj2;
-      } else {
-        obj3 = {};
-      }
-      const merged = Object.assign(obj3);
-      socket.send(JSON.stringify(obj));
     }
   }
   const error = new Error("WebSocket not open");

@@ -3,8 +3,8 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import useWindowDimensionsDefault from "../../../../modules/screen/useWindowDimensions.native.tsx";
 import useSafeAreaInsetsDefault from "../../../../modules/safe_area/useSafeAreaInsets.native.tsx";
-import _mod1658 from "../../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../../_runtime/metro/01711__.js";
+import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import KeyboardManagerUtils from "../../../../utils/native/KeyboardManagerUtils.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import useAlertStore2 from "useAlertStore.native.tsx";
@@ -38,8 +38,8 @@ function dismissTopAlert() {
     if (first != null) {
       key = first.key;
     }
-    tmp(5633).dismissAlert(key);
-    const tmpResult = tmp(5633);
+    tmp(5647).dismissAlert(key);
+    const tmpResult = tmp(5647);
     tmp(1265).batchUpdates(() => {
       const useAlertStore = alerts(c2[11]).useAlertStore;
       return useAlertStore.setState({ alerts });
@@ -59,7 +59,7 @@ function AlertModalBackdrop() {
     }
     return false !== dismissable;
   });
-  items = [closure_22, withAlertModalSpring, tmp4, tmp3, native.TransitionStates, _mod1711.scheduleOnRN, context];
+  items = [closure_22, withAlertModalSpring, tmp4, tmp3, native.TransitionStates, _mod1712.scheduleOnRN, context];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -90,7 +90,7 @@ function AlertModalBackdrop() {
   AlertModalNativeTsx1.__closure = items1;
   AlertModalNativeTsx1.__workletHash = 8433984846056;
   AlertModalNativeTsx1.__initData = tmp8;
-  const animatedStyle = _mod1658.useAnimatedStyle(AlertModalNativeTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(AlertModalNativeTsx1);
   const obj3 = { blur: "strong", style: animatedStyle, onDismiss: null, accessibilityLabel: null };
   let tmp17 = null;
   if (alertStore) {
@@ -383,14 +383,14 @@ function useSharedAnimationState() {
   if (context === native.TransitionStates.MOUNTED) {
     num = 1;
   }
-  const sharedValue = _mod1658.useSharedValue(num);
-  const sharedValue1 = _mod1658.useSharedValue(context);
+  const sharedValue = _mod1659.useSharedValue(num);
+  const sharedValue1 = _mod1659.useSharedValue(context);
   c1 = sharedValue1;
   items = [sharedValue, context, sharedValue1];
   const layoutEffect = noop.useLayoutEffect(() => {
     const result = _undefined2.set(c0);
   }, items);
-  const tmp3Result = _mod1658;
+  const tmp3Result = _mod1659;
   const items1 = [closure_28, sharedValue1];
   c0 = undefined;
   [tmp8, tmp9] = items1;
@@ -403,7 +403,7 @@ function useSharedAnimationState() {
   AlertModalNativeTsx4.__closure = items2;
   AlertModalNativeTsx4.__workletHash = 2986600542944;
   AlertModalNativeTsx4.__initData = tmp8;
-  const items3 = [closure_29, native.TransitionStates, sharedValue, _mod1711.scheduleOnRN, context1];
+  const items3 = [closure_29, native.TransitionStates, sharedValue, _mod1712.scheduleOnRN, context1];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -434,7 +434,7 @@ function useSharedAnimationState() {
   AlertModalNativeTsx5.__closure = items4;
   AlertModalNativeTsx5.__workletHash = 3535842432212;
   AlertModalNativeTsx5.__initData = tmp10;
-  const animatedReaction = _mod1658.useAnimatedReaction(AlertModalNativeTsx4, AlertModalNativeTsx5);
+  const animatedReaction = _mod1659.useAnimatedReaction(AlertModalNativeTsx4, AlertModalNativeTsx5);
   const items5 = [sharedValue1, sharedValue];
   return items5;
 }
@@ -548,7 +548,7 @@ get_ActivityIndicator = fn(17);
 const ImpressionTypes = fn(1344).ImpressionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   root: { flex: 1, position: "relative", justifyContent: "center", alignItems: "center", paddingHorizontal: 16 },
   content: null,
@@ -572,7 +572,7 @@ obj.overflow = { width: "100%", height: "100%", overflow: "hidden", padding: 24,
 obj.body = { alignItems: "center" };
 obj.contentText = { textAlign: "center" };
 const gesture = createStyles.createStyles(obj);
-let context = noop.createContext(fn(5250).TransitionStates.YEETED);
+let context = noop.createContext(fn(5264).TransitionStates.YEETED);
 let context2 = noop.createContext(fn(1082).NOOP);
 const context3 = noop.createContext(0);
 const context4 = noop.createContext("");
@@ -587,7 +587,7 @@ let items = [
   {
     code: "(function withAlertModalSpring_AlertModalNativeTsx3(value,callback){let[withSpring,MODAL_SPRING]=this.__closure;return withSpring(value,MODAL_SPRING,'animate-always',callback);})",
   },
-  fn(5722).withSpring,
+  fn(5736).withSpring,
   { overshootClamping: true, damping: 35, stiffness: 450, mass: 0.5 },
 ];
 let closure_129_0;

@@ -5,10 +5,10 @@ import UserProfileGameWidgetTypes from "../UserProfileGameWidgetTypes.tsx";
 import UserProfileSharedStylesDefault from "UserProfileSharedStyles.tsx";
 import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard.tsx";
 import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState.tsx";
-import UserProfileStickyTabsDefault from "UserProfileStickyTabs.tsx";
-import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext.tsx";
 import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader.tsx";
 import UserProfileClipsWidgetNotice from "UserProfileClipsWidgetNotice.tsx";
+import UserProfileStickyTabsDefault from "UserProfileStickyTabs.tsx";
+import UserProfileEditFormMainPageContextDefault from "UserProfileEditFormMainPageContext.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 import ProfileCustomizationNavigationStore from "../../profile_customization/ProfileCustomizationNavigationStore.tsx";
@@ -25,11 +25,11 @@ function MainPage() {
   });
 }
 const View = fn(17).View;
-const UserProfileSections = fn(8722).UserProfileSections;
-const PROFILE_SIDE_PADDING = fn(7665).PROFILE_SIDE_PADDING;
+const UserProfileSections = fn(8738).UserProfileSections;
+const PROFILE_SIDE_PADDING = fn(7679).PROFILE_SIDE_PADDING;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   tabbedContainer: { marginHorizontal: -PROFILE_SIDE_PADDING },
   page: {
@@ -80,7 +80,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   }
   const tmp5 = _slicedToArray(first.useState(num), 2);
   first = tmp5[0];
-  arr = tmp2(14890)(userId);
+  arr = tmp2(14915)(userId);
   closure_6 = tmp7;
   items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);
@@ -97,8 +97,8 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   let obj = first;
   let obj2 = require("SuggestedGameHooks");
   let items2 = [num, num];
-  const sharedValue = require("../../../../_runtime/metro/01658__.js").useSharedValue(items2);
-  let obj3 = require("../../../../_runtime/metro/01658__.js");
+  const sharedValue = require("../../../../_runtime/metro/01659__.js").useSharedValue(items2);
+  let obj3 = require("../../../../_runtime/metro/01659__.js");
   const items3 = [closure_13, sharedValue, 1];
   _require = undefined;
   importDefault = undefined;
@@ -124,7 +124,7 @@ export default noop.memo(function UserProfileEditFormTabs(userId) {
   UserProfileEditFormTabsTsx2.__closure = items6;
   UserProfileEditFormTabsTsx2.__workletHash = 6535287831650;
   UserProfileEditFormTabsTsx2.__initData = tmp15;
-  const animatedReaction = require("../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../_runtime/metro/01659__.js").useAnimatedReaction(
     UserProfileEditFormTabsTsx1,
     UserProfileEditFormTabsTsx2,
   );

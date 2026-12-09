@@ -11,9 +11,7 @@ function throwIfAborted(aborted) {
       let reason = aborted.reason;
     } else {
       const _Error = Error;
-      const error = new Error("The operation was aborted");
-      reason = error;
-      error.name = "AbortError";
+      reason = new Error("The retry was aborted");
     }
     throw reason;
   }
@@ -37,9 +35,7 @@ function callUnlessAborted(aborted, fn) {
       let reason = aborted.reason;
     } else {
       const _Error = Error;
-      const error = new Error("The operation was aborted");
-      reason = error;
-      error.name = "AbortError";
+      reason = new Error("The retry was aborted");
     }
     throw reason;
   } else {
@@ -58,9 +54,7 @@ function abortable(arg0, arg1) {
           let reason = closure_1.reason;
         } else {
           const _Error = Error;
-          const error = new Error("The operation was aborted");
-          reason = error;
-          error.name = "AbortError";
+          reason = new Error("The retry was aborted");
         }
         return closure_1(reason);
       }
@@ -76,9 +70,7 @@ function abortable(arg0, arg1) {
           let reason = obj.reason;
         } else {
           let _Error = Error;
-          let error = new Error("The operation was aborted");
-          reason = error;
-          error.name = "AbortError";
+          reason = new Error("The retry was aborted");
         }
         fn(reason);
       } else {
@@ -225,15 +217,13 @@ let closure_7 = async function _retryAsync(arg0, arg1) {
                                       let reason = obj.reason;
                                     } else {
                                       let _Error = Error;
-                                      let error = new Error("The operation was aborted");
-                                      reason = error;
-                                      error.name = "AbortError";
+                                      reason = new Error("The retry was aborted");
                                     }
                                     fn(reason);
                                   } else {
                                     function onAbort() { ... }
                                     const _setTimeout = setTimeout;
-                                    const timeout = setTimeout(/* F145892 */ function() { ... }, closure_0);
+                                    const timeout = setTimeout(/* F146327 */ function() { ... }, closure_0);
                                     const listener = obj.addEventListener("abort", onAbort, { once: true });
                                   }
                                 }));
@@ -308,7 +298,7 @@ let closure_7 = async function _retryAsync(arg0, arg1) {
             } else {
               let _Error = Error;
               const _HermesInternal = HermesInternal;
-              let error = new Error("retryAsync maxAttempts must be at least 1, got " + maxAttempts);
+              const error = new Error("retryAsync maxAttempts must be at least 1, got " + maxAttempts);
               throw error;
             }
           }

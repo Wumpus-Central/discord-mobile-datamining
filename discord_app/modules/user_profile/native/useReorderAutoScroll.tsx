@@ -1,6 +1,6 @@
 // discord_app/modules/user_profile/native/useReorderAutoScroll.tsx
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../_runtime/metro/01711__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../_runtime/metro/01712__.js";
 import roundToNearestPixelDefault from "../../voice_panel/native/utils/roundToNearestPixel.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -34,7 +34,7 @@ let items1 = [
     code: "(function getAutoScrollSpeed_useReorderAutoScrollTsx2(absoluteY,viewport){let[AUTO_SCROLL_EDGE_SIZE,clamp]=this.__closure;if(viewport==null){return 0;}const fromTop=absoluteY-viewport.pageY;const fromBottom=viewport.pageY+viewport.height-absoluteY;if(fromTop<AUTO_SCROLL_EDGE_SIZE){return-1+clamp(fromTop,0,AUTO_SCROLL_EDGE_SIZE)/AUTO_SCROLL_EDGE_SIZE;}if(fromBottom<AUTO_SCROLL_EDGE_SIZE){return 1-clamp(fromBottom,0,AUTO_SCROLL_EDGE_SIZE)/AUTO_SCROLL_EDGE_SIZE;}return 0;})",
   },
   80,
-  fn(1658).clamp,
+  fn(1659).clamp,
 ];
 let closure_129_0;
 let closure_129_1;
@@ -73,16 +73,16 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/useReorderAutoScroll.tsx");
 
 export default function useReorderAutoScroll(animatedRef) {
-  const scrollOffset = _mod1658.useScrollOffset(animatedRef);
-  const autoScrollSpeed = _mod1658.useSharedValue(0);
-  const sharedValue1 = _mod1658.useSharedValue(0);
+  const scrollOffset = _mod1659.useScrollOffset(animatedRef);
+  const autoScrollSpeed = _mod1659.useSharedValue(0);
+  const sharedValue1 = _mod1659.useSharedValue(0);
   items = [
     closure_5,
     autoScrollSpeed,
     sharedValue1,
     16.666666666666668,
     700,
-    _mod1658.scrollTo,
+    _mod1659.scrollTo,
     animatedRef,
     roundToNearestPixelDefault,
     scrollOffset,
@@ -114,7 +114,7 @@ export default function useReorderAutoScroll(animatedRef) {
   useReorderAutoScrollTsx3.__closure = items1;
   useReorderAutoScrollTsx3.__workletHash = 4518768737638;
   useReorderAutoScrollTsx3.__initData = tmp6;
-  const frameCallback = _mod1658.useFrameCallback(useReorderAutoScrollTsx3, false);
+  const frameCallback = _mod1659.useFrameCallback(useReorderAutoScrollTsx3, false);
   const items2 = [frameCallback];
   const callback = noop.useCallback((arg0) => {
     _undefined.setActive(arg0);
@@ -128,7 +128,7 @@ export default function useReorderAutoScroll(animatedRef) {
   useReorderAutoScrollTsx4.__closure = items4;
   useReorderAutoScrollTsx4.__workletHash = 2569488261101;
   useReorderAutoScrollTsx4.__initData = tmp17;
-  const items5 = [_undefined5, sharedValue1, _mod1711.scheduleOnRN, callback];
+  const items5 = [_undefined5, sharedValue1, _mod1712.scheduleOnRN, callback];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -144,7 +144,7 @@ export default function useReorderAutoScroll(animatedRef) {
   useReorderAutoScrollTsx5.__closure = items6;
   useReorderAutoScrollTsx5.__workletHash = 9996610993833;
   useReorderAutoScrollTsx5.__initData = tmp19;
-  const animatedReaction = _mod1658.useAnimatedReaction(useReorderAutoScrollTsx4, useReorderAutoScrollTsx5);
+  const animatedReaction = _mod1659.useAnimatedReaction(useReorderAutoScrollTsx4, useReorderAutoScrollTsx5);
   return { scrollOffset, autoScrollSpeed };
 }
 export { moveItem };

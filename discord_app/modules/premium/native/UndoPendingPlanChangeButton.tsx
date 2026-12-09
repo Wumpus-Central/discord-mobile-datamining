@@ -67,7 +67,7 @@ let closure_10 = async function _undoPendingPlanChange(arg0) {
 const View = fn(17).View;
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { alignSelf: "flex-start", marginTop: nativeDefault.space.PX_8 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -154,7 +154,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
   const tmp = closure_9();
   [tmp3, c1] = noop.useState(false);
   const tmp2 = _slicedToArray(noop.useState(false), 2);
-  const appleSubscriptionOwnership = subscription(10280).useAppleSubscriptionOwnership(subscription);
+  const appleSubscriptionOwnership = subscription(10293).useAppleSubscriptionOwnership(subscription);
   if (subscription.isACOM) {
     if (null != subscription.renewalMutations) {
       if (subscription.isOnPlatformMatchingExternalPaymentGateway) {
@@ -182,7 +182,7 @@ export default function UndoPendingPlanChangeButton(subscription) {
             obj3.text = intl.string(tmp4(1113).t.KyUKhT);
             obj3.disabled = tmp3;
             obj3.loading = tmp3;
-            obj2.children = jsx(tmp4(5725).Button, {
+            obj2.children = jsx(tmp4(5739).Button, {
               onPress: function handleUndo() {
                 const self = this;
                 const apply = closure_2.apply;

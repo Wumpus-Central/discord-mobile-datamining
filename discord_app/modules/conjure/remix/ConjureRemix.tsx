@@ -37,17 +37,17 @@ function startRemix(id, guildId, arg2, onReserved) {
           return {
             value: (function acceptOnOlderServer(id) {
               if (closure_8 == null) {
-                const obj2 = c0(10759);
+                const obj2 = c0(10772);
                 let tmp;
                 if (null != closure_1_3) {
                   const obj = { share_ticket: tmp7 };
                   tmp = obj;
                 }
-                const obj3 = c0(7766);
+                const obj3 = c0(7783);
                 closure_8 = obj2
-                  .acceptRemix(c0(7766).mintRemixTicket(v0.id, tmp), id, closure_1_1)
+                  .acceptRemix(c0(7783).mintRemixTicket(v0.id, tmp), id, closure_1_1)
                   .catch(() => "rejected");
-                const acceptRemixResult = obj2.acceptRemix(c0(7766).mintRemixTicket(v0.id, tmp), id, closure_1_1);
+                const acceptRemixResult = obj2.acceptRemix(c0(7783).mintRemixTicket(v0.id, tmp), id, closure_1_1);
               }
               return closure_8;
             })(closure_128_0.id),
@@ -98,7 +98,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     return { ok: true, projectId: closure_128_0.id, guildId: closure_129_12 };
   };
   const intl = require("util").intl;
-  const stringResult = intl.string(copy(4340).Cn8H0Y);
+  const stringResult = intl.string(copy(4345).Cn8H0Y);
   c6 = stringResult;
   map = stringResult;
   c8 = null;
@@ -114,7 +114,7 @@ function startRemix(id, guildId, arg2, onReserved) {
       if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
         tmp7 = guildId;
       }
-      tmpResult = tmp(7683);
+      tmpResult = tmp(7697);
     }
     tmp4 = tmp7;
   }
@@ -228,7 +228,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     },
   };
 }
-const ConjureConnectionStore = fn(7804);
+const ConjureConnectionStore = fn(7819);
 ({ closeConnection: hasOwnProperty, ensureConnection: closure_6 } = ConjureConnectionStore);
 let map = new Map();
 const set = new Set();
@@ -294,7 +294,7 @@ export function createConjureRemix(c0, arg1, shareTicket) {
             closure_131_6 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {

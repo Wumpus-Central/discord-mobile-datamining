@@ -17,7 +17,7 @@ function BurstReactionAnimationContainerInner() {
       dependencyMap({ channelId: channelId.channelId, emoji: channelId.emoji, messageId: channelId.messageId });
       closure_1_4(true);
       _undefined4.current = true;
-      const result = handleEffectReceived(5622).triggerHapticFeedback(c1(5623).IMPACT_HEAVY);
+      const result = handleEffectReceived(5636).triggerHapticFeedback(c1(5637).IMPACT_HEAVY);
     }
     const subscription = _undefined2(_undefined3[10]).subscribe("BURST_REACTION_EFFECT_SEND", handleEffectReceived);
     return () => {
@@ -30,7 +30,7 @@ function BurstReactionAnimationContainerInner() {
     first1,
     require("timing/timing").withTiming,
     closure_12,
-    require("../../../../../_runtime/metro/01711__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
     function handleComponentFinish() {
       if (false === _undefined4.current) {
         _undefined3(null);
@@ -99,7 +99,7 @@ function BurstReactionAnimationContainerInner() {
   BurstReactionAnimationContainerTsx2.__closure = items1;
   BurstReactionAnimationContainerTsx2.__workletHash = 8115368107310;
   BurstReactionAnimationContainerTsx2.__initData = tmp8;
-  closure_6 = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(BurstReactionAnimationContainerTsx2);
+  closure_6 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(BurstReactionAnimationContainerTsx2);
   let tmp15 = null;
   if (null != first) {
     let obj2 = { contentTypes: null, children: null };
@@ -171,15 +171,15 @@ function BurstReactionAnimationContainerInner() {
 }
 get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: hasOwnProperty, View: closure_6, StyleSheet } = get_ActivityIndicator);
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { background: null, fill: null, dismissTextContainer: null, dismissTextBackground: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj3.backgroundColor = nativeDefault.colors.BLACK;
-obj3.opacity = fn(5147).BACKDROP_OPACITY;
+obj3.opacity = fn(5162).BACKDROP_OPACITY;
 obj2.background = obj3;
 const obj4 = {};
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);

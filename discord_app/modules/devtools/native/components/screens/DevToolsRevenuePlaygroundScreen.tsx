@@ -2,7 +2,7 @@
 import useStateFromStores from "../../../../../../discord_common/js/packages/flux/useStateFromStores.tsx";
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
 import native from "../../../../../design/void/native.tsx";
-import asyncRequireImpl from "../../../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../../_runtime/02125_asyncRequireImpl.js";
 import ActionSheetActionCreatorsDefault from "../../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import openPremiumPlanSelectionActionSheetDefault from "../../../../premium/native/openPremiumPlanSelectionActionSheet.tsx";
 import TableRow from "../../../../../design/components/TableRow/native/TableRow.native.tsx";
@@ -723,7 +723,7 @@ function FriendAnniversary() {
   return closure_18(closure_19, obj16);
 }
 function TrialOfferSheetExample() {
-  premiumTrialOffer = premiumTrialOffer(6003).usePremiumTrialOffer();
+  premiumTrialOffer = premiumTrialOffer(6017).usePremiumTrialOffer();
   let obj2 = {
     label: "Trial Offer Nitro Basic",
     subLabel: "No trial offer in store",
@@ -736,16 +736,16 @@ function TrialOfferSheetExample() {
           markAsDismissed() {},
         };
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(17765, dependencyMap.paths),
+          asyncRequireImpl(17787, dependencyMap.paths),
           "PremiumTrialOfferActionSheet",
           obj2,
         );
       }
     },
   };
-  items = [closure_17(premiumTrialOffer(6803).TableRow, obj2)];
+  items = [closure_17(premiumTrialOffer(6817).TableRow, obj2)];
   const obj3 = { title: "Trial Offers", hasIcons: false, children: null };
-  items[1] = closure_17(premiumTrialOffer(6803).TableRow, {
+  items[1] = closure_17(premiumTrialOffer(6817).TableRow, {
     label: "Trial Offer Nitro",
     subLabel: "No trial offer in store",
     disabled: null == premiumTrialOffer,
@@ -757,7 +757,7 @@ function TrialOfferSheetExample() {
           markAsDismissed() {},
         };
         ActionSheetActionCreatorsDefault.openLazy(
-          asyncRequireImpl(17765, dependencyMap.paths),
+          asyncRequireImpl(17787, dependencyMap.paths),
           "PremiumTrialOfferActionSheet",
           obj2,
         );
@@ -765,7 +765,7 @@ function TrialOfferSheetExample() {
     },
   });
   obj3.children = items;
-  return closure_18(premiumTrialOffer(6894).TableRowGroup, obj3);
+  return closure_18(premiumTrialOffer(6908).TableRowGroup, obj3);
 }
 function PremiumToggles() {
   items = [DevSettingsStore];
@@ -785,7 +785,7 @@ function PremiumToggles() {
     children: stateFromStores.map((item) => {
       [tmp, tmp2] = item;
       return closure_17(
-        closure_0(7658).TableSwitchRow,
+        closure_0(7672).TableSwitchRow,
         {
           label: tmp3,
           subLabel: tmp,
@@ -915,7 +915,7 @@ function GuildTagBadges() {
   return closure_1_17(TableRowGroup.TableRowGroup, obj);
 }
 const ScrollView = fn(17).ScrollView;
-const DevSettingsCategory = fn(5714).DevSettingsCategory;
+const DevSettingsCategory = fn(5728).DevSettingsCategory;
 const PremiumConstants = fn(1391);
 ({ GiftIntentType: closure_15, PremiumTypes: closure_16 } = PremiumConstants);
 const jsxProd = fn(21);
@@ -932,7 +932,7 @@ let items = [
 ];
 let c21 = "/users/@me/gift-intents/dismissals";
 const FRIEND_ANNIVERSARY = "FRIEND_ANNIVERSARY";
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, scrollContainer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.scrollContainer = { padding: nativeDefault.space.PX_16 };

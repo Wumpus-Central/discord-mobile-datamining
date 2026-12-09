@@ -12,6 +12,7 @@ const obj = {
   TAX_DOMESTIC: null,
   EU_COUNTRIES: null,
   EEA_COUNTRIES: null,
+  EEA_AND_UK_COUNTRIES: null,
   EUROZONE_COUNTRIES: null,
   EURO_CURRENCY_COUNTRIES: null,
   DSA_COUNTRIES: null,
@@ -857,6 +858,74 @@ const set9 = new Set([
   "SI",
   "SK",
 ]);
+obj.EEA_AND_UK_COUNTRIES = new Set([
+  "AT",
+  "BE",
+  "BG",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "EL",
+  "ES",
+  "FI",
+  "FR",
+  "GB",
+  "GR",
+  "HR",
+  "HU",
+  "IE",
+  "IS",
+  "IT",
+  "LI",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "SE",
+  "SI",
+  "SK",
+]);
+const set10 = new Set([
+  "AT",
+  "BE",
+  "BG",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "EL",
+  "ES",
+  "FI",
+  "FR",
+  "GB",
+  "GR",
+  "HR",
+  "HU",
+  "IE",
+  "IS",
+  "IT",
+  "LI",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "SE",
+  "SI",
+  "SK",
+]);
 obj.EUROZONE_COUNTRIES = new Set([
   "AT",
   "BE",
@@ -880,7 +949,7 @@ obj.EUROZONE_COUNTRIES = new Set([
   "SI",
   "SK",
 ]);
-const set10 = new Set([
+const set11 = new Set([
   "AT",
   "BE",
   "BG",
@@ -932,7 +1001,7 @@ obj.EURO_CURRENCY_COUNTRIES = new Set([
   "VA",
   "XK",
 ]);
-const set11 = new Set([
+const set12 = new Set([
   "AD",
   "AT",
   "BE",
@@ -991,7 +1060,7 @@ obj.DSA_COUNTRIES = new Set([
   "SI",
   "SK",
 ]);
-const set12 = new Set([
+const set13 = new Set([
   "AT",
   "BE",
   "BG",
@@ -1067,7 +1136,7 @@ obj.INACTIVE_ACCOUNT_DELETION_COUNTRIES = new Set([
   "WF",
   "YT",
 ]);
-const set13 = new Set([
+const set14 = new Set([
   "AT",
   "AW",
   "BE",
@@ -1171,7 +1240,7 @@ obj.GDPR_COUNTRIES = new Set([
   "WF",
   "YT",
 ]);
-const set14 = new Set([
+const set15 = new Set([
   "AD",
   "AT",
   "AW",
@@ -1289,7 +1358,7 @@ obj.INSTALLATION_BLOCKED_COUNTRIES = new Set([
   "WF",
   "YT",
 ]);
-const set15 = new Set([
+const set16 = new Set([
   "AD",
   "AT",
   "AW",
@@ -1350,7 +1419,7 @@ const set15 = new Set([
   "YT",
 ]);
 obj.FIVE_EYES_COUNTRIES = new Set(["AU", "CA", "GB", "NZ", "US"]);
-const set16 = new Set(["AU", "CA", "GB", "NZ", "US"]);
+const set17 = new Set(["AU", "CA", "GB", "NZ", "US"]);
 obj.WITHOUT_POSTAL_CODES = new Set([
   "AE",
   "AG",
@@ -1430,7 +1499,7 @@ obj.WITHOUT_POSTAL_CODES = new Set([
   "ZW",
 ]);
 const obj2 = { US: null };
-const set17 = new Set([
+const set18 = new Set([
   "AE",
   "AG",
   "AN",
@@ -1573,7 +1642,7 @@ obj2.US = new Set([
   "WY",
 ]);
 obj.COUNTRY_STATES = obj2;
-const set18 = new Set([
+const set19 = new Set([
   "AA",
   "AE",
   "AK",
@@ -1638,7 +1707,7 @@ const set18 = new Set([
   "WY",
 ]);
 obj.EMBARGOED_BILLING_ADDRESS_COUNTRIES = new Set(["KP", "SY"]);
-const set19 = new Set(["KP", "SY"]);
+const set20 = new Set(["KP", "SY"]);
 obj.ALLOWED_BILLING_ADDRESS_COUNTRIES = new Set([
   "AC",
   "AD",
@@ -1897,7 +1966,7 @@ obj.ALLOWED_BILLING_ADDRESS_COUNTRIES = new Set([
   "ZM",
   "ZW",
 ]);
-const set20 = new Set([
+const set21 = new Set([
   "AC",
   "AD",
   "AE",
@@ -2156,23 +2225,23 @@ const set20 = new Set([
   "ZW",
 ]);
 obj.OPTIONAL_CITY_BILLING_ADDRESS_COUNTRIES = new Set(["AE", "GI", "KY", "MO", "NR", "PR", "SG"]);
-const set21 = new Set(["AE", "GI", "KY", "MO", "NR", "PR", "SG"]);
+const set22 = new Set(["AE", "GI", "KY", "MO", "NR", "PR", "SG"]);
 obj.NON_AD_SERVING_COUNTRIES = new Set(["RU", "TR"]);
-const set22 = new Set(["RU", "TR"]);
+const set23 = new Set(["RU", "TR"]);
 obj.TAX_EXCLUSIVE = new Set(["CA", "KR", "US"]);
-const set23 = new Set(["CA", "KR", "US"]);
+const set24 = new Set(["CA", "KR", "US"]);
 obj.TAX_ADDRESS_REQUIRE_POSTAL_CODE = new Set(["CA", "US"]);
-const set24 = new Set(["CA", "US"]);
+const set25 = new Set(["CA", "US"]);
 obj.QUESTS_1P_DATA_OPT_OUT_U18_REGIONS = new Set(["AR", "NY"]);
-const set25 = new Set(["AR", "NY"]);
+const set26 = new Set(["AR", "NY"]);
 obj.QUESTS_1P_DATA_OPT_OUT_COUNTRIES_U18 = new Set(["BR"]);
-const set26 = new Set(["BR"]);
+const set27 = new Set(["BR"]);
 obj.QUESTS_3P_DATA_OPT_OUT_U16_REGIONS = new Set(["CA", "MN", "NH", "OR"]);
-const set27 = new Set(["CA", "MN", "NH", "OR"]);
+const set28 = new Set(["CA", "MN", "NH", "OR"]);
 obj.QUESTS_3P_DATA_OPT_OUT_U18_REGIONS = new Set(["CO", "CT", "DE", "MD", "MT", "NJ", "SC", "TX"]);
-const set28 = new Set(["CO", "CT", "DE", "MD", "MT", "NJ", "SC", "TX"]);
+const set29 = new Set(["CO", "CT", "DE", "MD", "MT", "NJ", "SC", "TX"]);
 obj.QUESTS_3P_DATA_OPT_OUT_COUNTRIES = new Set(["BR", "KR"]);
-const set29 = new Set(["BR", "KR"]);
+const set30 = new Set(["BR", "KR"]);
 obj.STRIPE_CONNECT_SUPPORTED_COUNTRIES = new Set([
   "AT",
   "BE",

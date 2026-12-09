@@ -4,8 +4,8 @@ import size from "../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conversations/ConversationsUtils.tsx");
 
-export function mapConversation(rawConversation) {
-  const summary_map = rawConversation.summary_map;
+export function mapConversation(summary_map) {
+  summary_map = summary_map.summary_map;
   let found;
   if (summary_map != null) {
     const entries = summary_map.entries;
@@ -68,7 +68,7 @@ export function mapConversation(rawConversation) {
     tmp4 = null;
     if ("" !== tmp2.title) {
       const obj3 = {
-        id: rawConversation.id,
+        id: summary_map.id,
         title: null,
         briefSummary: null,
         keyPoints: null,
@@ -102,15 +102,15 @@ export function mapConversation(rawConversation) {
         message_count: obj2.messageCount,
         user_count: obj2.userCount,
         keywords,
-      } = rawConversation);
+      } = summary_map);
       if (keywords == null) {
         keywords = [];
       }
       obj3.keywords = keywords;
       let tmp5 = null;
-      if (null != rawConversation.summary_map) {
+      if (null != summary_map.summary_map) {
         let obj = { entries: null };
-        const entries1 = rawConversation.summary_map.entries;
+        const entries1 = summary_map.summary_map.entries;
         obj.entries = entries1.map((summaryType) => ({
           summaryType: summaryType.summary_type,
           contentJson: summaryType.content_json,
@@ -118,7 +118,7 @@ export function mapConversation(rawConversation) {
         tmp5 = obj;
       }
       obj3.summaryMap = tmp5;
-      ({ engagement: obj2.engagement, substance: obj2.substance, dynamics: obj2.dynamics } = rawConversation);
+      ({ engagement: obj2.engagement, substance: obj2.substance, dynamics: obj2.dynamics } = summary_map);
       tmp4 = obj3;
     }
   }

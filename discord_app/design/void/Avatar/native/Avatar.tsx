@@ -8,23 +8,23 @@ import getStatusContainerStyleDefault from "../../Status/native/getStatusContain
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-function getStatusSize(arg0) {
-  if (CutoutableAvatarImage.AvatarSizes.XXSMALL !== arg0) {
-    if (CutoutableAvatarImage.AvatarSizes.XSMALL !== arg0) {
-      if (CutoutableAvatarImage.AvatarSizes.XSMALL_20 !== arg0) {
-        if (CutoutableAvatarImage.AvatarSizes.SMALL !== arg0) {
-          if (CutoutableAvatarImage.AvatarSizes.REFRESH_MEDIUM_32 === arg0) {
+function getStatusSize(NORMAL) {
+  if (CutoutableAvatarImage.AvatarSizes.XXSMALL !== NORMAL) {
+    if (CutoutableAvatarImage.AvatarSizes.XSMALL !== NORMAL) {
+      if (CutoutableAvatarImage.AvatarSizes.XSMALL_20 !== NORMAL) {
+        if (CutoutableAvatarImage.AvatarSizes.SMALL !== NORMAL) {
+          if (CutoutableAvatarImage.AvatarSizes.REFRESH_MEDIUM_32 === NORMAL) {
             return metroImportDefault.REFRESH_MEDIUM_10;
           } else {
-            if (CutoutableAvatarImage.AvatarSizes.NORMAL !== arg0) {
-              if (CutoutableAvatarImage.AvatarSizes.TABS_22 !== arg0) {
-                if (CutoutableAvatarImage.AvatarSizes.LARGE !== arg0) {
-                  if (CutoutableAvatarImage.AvatarSizes.LARGE_48 !== arg0) {
-                    if (CutoutableAvatarImage.AvatarSizes.XLARGE !== arg0) {
-                      if (CutoutableAvatarImage.AvatarSizes.XLARGE_72 !== arg0) {
-                        if (CutoutableAvatarImage.AvatarSizes.XXLARGE !== arg0) {
-                          if (CutoutableAvatarImage.AvatarSizes.PROFILE !== arg0) {
-                            if (CutoutableAvatarImage.AvatarSizes.YOUBAR_60 !== arg0) {
+            if (CutoutableAvatarImage.AvatarSizes.NORMAL !== NORMAL) {
+              if (CutoutableAvatarImage.AvatarSizes.TABS_22 !== NORMAL) {
+                if (CutoutableAvatarImage.AvatarSizes.LARGE !== NORMAL) {
+                  if (CutoutableAvatarImage.AvatarSizes.LARGE_48 !== NORMAL) {
+                    if (CutoutableAvatarImage.AvatarSizes.XLARGE !== NORMAL) {
+                      if (CutoutableAvatarImage.AvatarSizes.XLARGE_72 !== NORMAL) {
+                        if (CutoutableAvatarImage.AvatarSizes.XXLARGE !== NORMAL) {
+                          if (CutoutableAvatarImage.AvatarSizes.PROFILE !== NORMAL) {
+                            if (CutoutableAvatarImage.AvatarSizes.YOUBAR_60 !== NORMAL) {
                               return null;
                             }
                           }
@@ -50,7 +50,7 @@ const StatusConstants = fn(1189);
 ({ STATUS_PADDING: closure_6, StatusSizes: metroImportDefault } = StatusConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_10 = createStyles.createStyles((NORMAL) => {
   const obj = {
     status: { position: "absolute", right: -3, bottom: -3 },
@@ -381,5 +381,5 @@ export default noop.memo(function Avatar(isMobileOnline) {
     tmp10(cutout, obj14);
   }
 });
-export const AvatarSizes = fn(15445).AvatarSizes;
+export const AvatarSizes = fn(15471).AvatarSizes;
 export { getStatusSize };

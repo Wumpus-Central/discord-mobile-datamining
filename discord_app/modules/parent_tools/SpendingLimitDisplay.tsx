@@ -1,11 +1,10 @@
 // discord_app/modules/parent_tools/SpendingLimitDisplay.tsx
 import initialize from "../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../intl/index.native.tsx";
-import _modDef2876 from "FamilyCenter.messages.js";
+import _modDef2877 from "FamilyCenter.messages.js";
 import PriceUtils from "../../utils/PriceUtils.tsx";
 import utils_PriceUtils from "../../../discord_common/js/shared/utils/PriceUtils.tsx";
 import SpendingLimitUtils from "SpendingLimitUtils.tsx";
-import UserSettingsProtoStore from "../user_settings/UserSettingsProtoStore.tsx";
 import FamilyCenterStore from "FamilyCenterStore.tsx";
 
 require = fn;
@@ -35,7 +34,7 @@ function getSpendingLimitDisplayState(amount, arg1) {
         const obj3 = { kind: "close-to-limit", monthlyText: formatRateResult, remainingText: null };
         const intl = util.intl;
         const obj4 = { amount: PriceUtils.formatPrice(diff, currency) };
-        obj3.remainingText = intl.formatToPlainString(_modDef2876["+Q+bU1"], obj4);
+        obj3.remainingText = intl.formatToPlainString(_modDef2877["+Q+bU1"], obj4);
         let obj = obj3;
         const tmp5Result = PriceUtils;
       } else {
@@ -49,28 +48,23 @@ const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/SpendingLimitDisplay.tsx");
 
-export function useSpendingLimitFromUserSettings() {
-  items = [UserSettingsProtoStore];
+export function useTeenSpendingLimit() {
+  items = [FamilyCenterStore];
   return initialize.useStateFromStores(
     items,
     () => {
-      const safetySettings = settings.settings.safetySettings;
-      let oneTimePurchaseLimit;
-      if (safetySettings != null) {
-        const spendingLimitSettings = safetySettings.spendingLimitSettings;
-        if (spendingLimitSettings != null) {
-          oneTimePurchaseLimit = spendingLimitSettings.oneTimePurchaseLimit;
-        }
+      spendingLimit = spendingLimit.getSpendingLimit();
+      let amount;
+      if (spendingLimit != null) {
+        amount = spendingLimit.amount;
       }
-      let tmp2 = null;
-      if (null != oneTimePurchaseLimit) {
+      let tmp3 = null;
+      if (null != amount) {
         const obj = { amount: null, currency: null };
-        const _Number = Number;
-        obj.amount = Number(oneTimePurchaseLimit.amount);
-        obj.currency = oneTimePurchaseLimit.currency;
-        tmp2 = obj;
+        ({ amount: obj.amount, currency: obj.currency } = spendingLimit);
+        tmp3 = obj;
       }
-      return tmp2;
+      return tmp3;
     },
     undefined,
     SpendingLimitUtils.spendingLimitEqual,

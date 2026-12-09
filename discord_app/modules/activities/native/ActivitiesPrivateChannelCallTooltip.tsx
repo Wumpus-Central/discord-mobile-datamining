@@ -2,20 +2,20 @@
 import initialize from "../../../../discord_common/js/packages/flux/index.tsx";
 import util from "../../../intl/index.native.tsx";
 import native from "../../../design/void/native.tsx";
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
 import components_Button_Button from "../../../design/components/Button/native/Button.native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 const View = fn(17).View;
-const helpdeskUrl = fn(2149).EMBEDDED_ACTIVITIES_BLOG_POST_URL;
+const helpdeskUrl = fn(2150).EMBEDDED_ACTIVITIES_BLOG_POST_URL;
 const jsx = fn(21).jsx;
 let closure_7 = { duration: 500 };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   arrow: null,
   tooltip: { padding: 16 },
@@ -51,7 +51,7 @@ export default function ActivitiesPrivateChannelCallTooltip(onClosePress) {
     num = 0;
   }
   obj = initialize;
-  const items1 = [closure_9, _mod1658.withRepeat, _mod1658.withSequence, timing_timing.withTiming, 40, num, closure_7];
+  const items1 = [closure_9, _mod1659.withRepeat, _mod1659.withSequence, timing_timing.withTiming, 40, num, closure_7];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -76,7 +76,7 @@ export default function ActivitiesPrivateChannelCallTooltip(onClosePress) {
   ActivitiesPrivateChannelCallTooltipTsx1.__closure = items2;
   ActivitiesPrivateChannelCallTooltipTsx1.__workletHash = 7430937794191;
   ActivitiesPrivateChannelCallTooltipTsx1.__initData = tmp4;
-  const animatedStyle = _mod1658.useAnimatedStyle(ActivitiesPrivateChannelCallTooltipTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(ActivitiesPrivateChannelCallTooltipTsx1);
   let obj2 = { style: null, children: null };
   const items3 = [tmp.tooltipContainer, animatedStyle];
   obj2.style = items3;
@@ -113,5 +113,5 @@ export default function ActivitiesPrivateChannelCallTooltip(onClosePress) {
     title: null,
     children: null,
   });
-  return jsx(_modDef1658.View, { style: null, children: null });
+  return jsx(_modDef1659.View, { style: null, children: null });
 }

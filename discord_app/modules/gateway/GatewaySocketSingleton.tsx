@@ -73,6 +73,10 @@ socket.on("close", (arg0) => {
   ({ code, reason } = arg0);
   DispatcherDefault.dispatch({ type: "CONNECTION_INTERRUPTED", code, reason });
 });
+socket.on("reconnect_scheduled", (delayMs) => {
+  const obj = DispatcherDefault;
+  obj.dispatch({ type: "CONNECTION_RECONNECT_SCHEDULED", retryAt: Date.now() + delayMs.delayMs });
+});
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/gateway/GatewaySocketSingleton.tsx");
 

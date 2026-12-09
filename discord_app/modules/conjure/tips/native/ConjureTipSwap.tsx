@@ -1,25 +1,25 @@
 // discord_app/modules/conjure/tips/native/ConjureTipSwap.tsx
-import _mod1658 from "../../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = globalThis.__r;
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 function TipFade(children) {
   _require = undefined;
-  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
+  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
     const obj2 = { duration: 260, easing: null };
-    const Easing = _mod1658.Easing;
-    obj2.easing = Easing.out(_mod1658.Easing.ease);
+    const Easing = _mod1659.Easing;
+    obj2.easing = Easing.out(_mod1659.Easing.ease);
     const result = _undefined.set(timing_timing.withTiming(1, obj2));
     return () => c0(dependencyMap[2]).cancelAnimation(_undefined);
   }, items);
-  const obj = require("../../../../../_runtime/metro/01658__.js");
+  const obj = require("../../../../../_runtime/metro/01659__.js");
   const items1 = [closure_6, sharedValue];
   _require = undefined;
   [tmp4, tmp5] = items1;
@@ -33,8 +33,8 @@ function TipFade(children) {
   ConjureTipSwapTsx2.__closure = items2;
   ConjureTipSwapTsx2.__workletHash = 3658078359029;
   ConjureTipSwapTsx2.__initData = tmp4;
-  const style = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(ConjureTipSwapTsx2);
-  return jsx(_modDef1658.View, { style, children: children.children });
+  const style = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(ConjureTipSwapTsx2);
+  return jsx(_modDef1659.View, { style, children: children.children });
 }
 const jsx = fn(21).jsx;
 let closure_5 = {
@@ -47,17 +47,17 @@ let result = size.fileFinishedImporting("modules/conjure/tips/native/ConjureTipS
 export default function ConjureTipSwap(presentation) {
   presentation = presentation.presentation;
   _require = undefined;
-  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(10);
+  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(10);
   _require = sharedValue;
   items = [sharedValue];
   const effect = noop.useEffect(() => {
     const obj2 = { duration: 240, easing: null };
-    const Easing = _mod1658.Easing;
-    obj2.easing = Easing.out(_mod1658.Easing.ease);
+    const Easing = _mod1659.Easing;
+    obj2.easing = Easing.out(_mod1659.Easing.ease);
     const result = _undefined.set(timing_timing.withTiming(0, obj2));
     return () => c0(dependencyMap[2]).cancelAnimation(_undefined);
   }, items);
-  let obj = require("../../../../../_runtime/metro/01658__.js");
+  let obj = require("../../../../../_runtime/metro/01659__.js");
   const items1 = [closure_5, sharedValue];
   _require = undefined;
   [tmp4, tmp5] = items1;
@@ -75,9 +75,9 @@ export default function ConjureTipSwap(presentation) {
   ConjureTipSwapTsx1.__closure = items2;
   ConjureTipSwapTsx1.__workletHash = 9975598309254;
   ConjureTipSwapTsx1.__initData = tmp4;
-  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(ConjureTipSwapTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(ConjureTipSwapTsx1);
   const obj3 = { style: animatedStyle, children: null };
-  let obj2 = require("../../../../../_runtime/metro/01658__.js");
+  let obj2 = require("../../../../../_runtime/metro/01659__.js");
   obj3.children = <TipFade key={presentation}>{presentation.render(presentation)}</TipFade>;
-  return jsx(_modDef1658.View, { style: animatedStyle, children: null });
+  return jsx(_modDef1659.View, { style: animatedStyle, children: null });
 }

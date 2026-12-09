@@ -1,8 +1,8 @@
 // discord_app/modules/guilds_bar/native/GuildsBarTopFade.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import utils_ColorUtils from "../../../../discord_common/js/shared/utils/ColorUtils.tsx";
-import _modDef1658 from "../../../../_runtime/metro/01658__.js";
-import LinearGradientDefault from "../../../../_runtime/05738_LinearGradient.js";
+import _modDef1659 from "../../../../_runtime/metro/01659__.js";
+import LinearGradientDefault from "../../../../_runtime/05752_LinearGradient.js";
 import useAppFrameDefault from "../../main_tabs_v2/native/useAppFrame.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -36,10 +36,10 @@ function TopFade(scrollPosition) {
   const obj2 = require("client_themes/ClientThemesUtils");
   const items1 = [
     closure_9,
-    require("../../../../_runtime/metro/01658__.js").interpolate,
+    require("../../../../_runtime/metro/01659__.js").interpolate,
     scrollPosition.scrollPosition,
     PX_4,
-    require("../../../../_runtime/metro/01658__.js").Extrapolation,
+    require("../../../../_runtime/metro/01659__.js").Extrapolation,
   ];
   _require = undefined;
   importDefault = undefined;
@@ -59,7 +59,7 @@ function TopFade(scrollPosition) {
   GuildsBarTopFadeTsx1.__closure = items2;
   GuildsBarTopFadeTsx1.__workletHash = 7925936247861;
   GuildsBarTopFadeTsx1.__initData = tmp8;
-  const animatedStyle = require("../../../../_runtime/metro/01658__.js").useAnimatedStyle(GuildsBarTopFadeTsx1);
+  const animatedStyle = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(GuildsBarTopFadeTsx1);
   const obj3 = {
     pointerEvents: "none",
     style: null,
@@ -67,7 +67,7 @@ function TopFade(scrollPosition) {
   };
   const items3 = [tmp.container, animatedStyle];
   obj3.style = items3;
-  return jsx(_modDef1658.View, {
+  return jsx(_modDef1659.View, {
     pointerEvents: "none",
     style: null,
     children: jsx(LinearGradientDefault, { style: tmp.gradient, colors: memo, start, end }),
@@ -77,7 +77,7 @@ const jsx = fn(21).jsx;
 const PX_4 = nativeDefault.space.PX_4;
 const start = { x: 0, y: 0 };
 const end = { x: 0, y: 1 };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_8 = createStyles.createStyles({
   container: { position: "absolute", top: 0, left: 0, right: 0, height: PX_4 },
   gradient: { flex: 1 },

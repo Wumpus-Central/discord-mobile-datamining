@@ -2,11 +2,11 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
 import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef4340 from "../../conjure/intl/ConjureUntranslated.messages.js";
+import _modDef4345 from "../../conjure/intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../action_sheet/native/ActionSheetActionCreators.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
 import TableRowGroup from "../../../design/components/TableRow/native/TableRowGroup.native.tsx";
-import BottomSheetModal from "../../../../_runtime/06942_BottomSheetModal.js";
+import BottomSheetModal from "../../../../_runtime/06956_BottomSheetModal.js";
 import BottomSheetTitleHeader from "../../../design/components/Sheet/native/BottomSheetTitleHeader.native.tsx";
 import ActionSheet from "../../../design/components/Sheet/native/ActionSheet.native.tsx";
 import SegmentedControlState from "../../../design/components/SegmentedControl/native/SegmentedControlState.native.tsx";
@@ -101,7 +101,7 @@ function hideSheet() {
 }
 function ServerWidgetOptionRow(widget) {
   widget = widget.widget;
-  const getOrFetchApplication = widget(7619).useGetOrFetchApplication(widget.applicationId);
+  const getOrFetchApplication = widget(7633).useGetOrFetchApplication(widget.applicationId);
   let str;
   if (getOrFetchApplication != null) {
     str = getOrFetchApplication.name;
@@ -110,15 +110,15 @@ function ServerWidgetOptionRow(widget) {
     str = "";
   }
   const obj2 = { icon: null, label: null, subLabel: null, onPress: null };
-  const obj = widget(7619);
-  obj2.icon = closure_6(widget(6803).TableRow.Icon, { IconComponent: widget(13029).CirclePlusIcon });
+  const obj = widget(7633);
+  obj2.icon = closure_6(widget(6817).TableRow.Icon, { IconComponent: widget(13054).CirclePlusIcon });
   obj2.label = str;
   const intl = tmp(1113).intl;
-  obj2.subLabel = intl.formatToPlainString(_modDef4340.ZZywee, { applicationName: str });
+  obj2.subLabel = intl.formatToPlainString(_modDef4345.ZZywee, { applicationName: str });
   obj2.onPress = function onPress() {
     return turnOnConjureServerWidgetDefault(widget.applicationId, hideSheet);
   };
-  return closure_6(widget(6803).TableRow, obj2);
+  return closure_6(widget(6817).TableRow, obj2);
 }
 function ServerWidgetsOptionsPage(offers) {
   offers = offers.offers;
@@ -149,7 +149,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const UserProfileWidgetAddActionSheet = "UserProfileWidgetAddActionSheet";
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   container: { flex: 1, gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 },
   tabs: null,
@@ -192,7 +192,7 @@ export default function UserProfileWidgetAddActionSheet() {
   const intl2 = util.intl;
   const stringResult1 = intl2.string(util.t.EKR8Ps);
   const intl3 = util.intl;
-  const stringResult2 = intl3.string(_modDef4340.OUrOHL);
+  const stringResult2 = intl3.string(_modDef4345.OUrOHL);
   const tmp5 = _slicedToArray(noop.useState(0), 2);
   const obj3 = { pageWidth: tmp6, items: null };
   const obj2 = SegmentedControlState;

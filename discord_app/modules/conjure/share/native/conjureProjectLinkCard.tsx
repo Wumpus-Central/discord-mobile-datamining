@@ -82,7 +82,7 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
   return null;
 }
 let closure_2 = ["application"];
-const canRemixProject = fn(5373).canRemixProject;
+const canRemixProject = fn(5387).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/conjureProjectLinkCard.tsx");
 

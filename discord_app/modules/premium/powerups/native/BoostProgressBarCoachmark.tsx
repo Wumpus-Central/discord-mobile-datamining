@@ -1,14 +1,14 @@
 // discord_app/modules/premium/powerups/native/BoostProgressBarCoachmark.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef2908 from "../GuildPowerups.messages.js";
+import _modDef2909 from "../GuildPowerups.messages.js";
 import GuildSettingsActionCreatorsDefault from "../../../guild_settings/GuildSettingsActionCreators.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_7 = createStyles.createStyles({ riveContainer: { width: 120, height: 80, alignSelf: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/native/BoostProgressBarCoachmark.tsx");
@@ -43,9 +43,9 @@ export default function BoostProgressBarCoachmark(guild) {
       onButtonPress: null,
     };
     const intl = util.intl;
-    obj.title = intl.string(_modDef2908.uwV2dH);
+    obj.title = intl.string(_modDef2909.uwV2dH);
     const intl2 = util.intl;
-    obj.description = intl2.string(_modDef2908.MIwlcR);
+    obj.description = intl2.string(_modDef2909.MIwlcR);
     obj.onDismiss = onDismiss;
     obj.renderImgComponent = function renderImgComponent() {
       return (
@@ -59,6 +59,6 @@ export default function BoostProgressBarCoachmark(guild) {
     obj.onButtonPress = callback1;
     return obj;
   }, items2);
-  const coachmark = guild(11468).useCoachmark(guild.targetRef, memo);
+  const coachmark = guild(11487).useCoachmark(guild.targetRef, memo);
   return null;
 }

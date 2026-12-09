@@ -1,12 +1,12 @@
 // discord_app/modules/voice_panel/native/dock/VoicePanelDock.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _mod1658 from "../../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../../_runtime/metro/01711__.js";
+import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import ExternalPipDefault from "../../../external_pip/ExternalPip.android.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
-import LegacyBaseButton from "../../../../../_runtime/06970_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/06984_LegacyBaseButton.js";
 import ContextMenu from "../../../../design/components/ContextMenu/native/ContextMenu.native.tsx";
 import ContextMenuConstants from "../../../../design/components/ContextMenu/native/ContextMenuConstants.native.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
@@ -15,12 +15,11 @@ import VoicePanelSheetMorph from "VoicePanelSheetMorph.tsx";
 import useMeasureDockGlowOffsetDefault from "useMeasureDockGlowOffset.tsx";
 import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems.tsx";
 import VoicePanelDockStatusDisplayDefault from "VoicePanelDockStatusDisplay.tsx";
-import VoicePanelDockControlsDefault from "VoicePanelDockControls.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import ChannelStore from "../../../../stores/ChannelStore.tsx";
 
 const require = globalThis.__r;
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 function DockPressTarget(arg0) {
@@ -34,8 +33,8 @@ function DockPressTarget(arg0) {
   ({ channel, onExpand } = arg0);
   const contextMenuAnchor = closure_21();
   const tmp = useVoicePanelDockContextMenuItemsDefault(channel, onExpand);
-  const animatedRef = _mod1658.useAnimatedRef();
-  const animatedRef1 = _mod1658.useAnimatedRef();
+  const animatedRef = _mod1659.useAnimatedRef();
+  const animatedRef1 = _mod1659.useAnimatedRef();
   return closure_19(ContextMenu.ContextMenu, {
     items: tmp,
     triggerOnLongPress: true,
@@ -89,18 +88,36 @@ function DockPressTargetGuard(arg0) {
   items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  let tmp2 = null;
-  if (null != stateFromStores) {
-    const obj2 = { channel: stateFromStores };
+  channelId(11647);
+  if (null == stateFromStores) {
+    return null;
+  } else if (tmp5) {
+    const obj2 = {
+      style: null,
+      accessibilityRole: "button",
+      accessibilityLabel: null,
+      onPressIn: null,
+      onPressOut: null,
+      onPress: null,
+    };
+    ({ style: obj3.style, onPressIn, onPressOut, onPress } = arg0);
+    const intl = tmp2(1113).intl;
+    obj2.accessibilityLabel = intl.string(tmp2(1113).t.oN8bqe);
+    obj2.onPressIn = onPressIn;
+    obj2.onPressOut = onPressOut;
+    obj2.onPress = onPress;
+    return closure_19(closure_4, obj2);
+  } else {
+    const obj5 = { channel: stateFromStores };
     const merged = Object.assign(arg0);
-    tmp2 = closure_19(DockPressTarget, obj2);
+    return closure_19(DockPressTarget, obj5);
   }
-  return tmp2;
+  const obj = channelId(504);
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const VoicePanelModes = fn(11594).VoicePanelModes;
-const VoicePanelDockConstants = fn(11618);
+const VoicePanelModes = fn(11621).VoicePanelModes;
+const VoicePanelDockConstants = fn(11645);
 ({
   DOCK_EXPAND_GESTURE_CANCEL_DISTANCE: closure_8,
   DOCK_PULL_SNAP_DISTANCE: closure_9,
@@ -113,7 +130,7 @@ const VoicePanelDockConstants = fn(11618);
   DOCK_PADDING_TOP,
   DOCK_ROW_HEIGHT,
 } = VoicePanelDockConstants);
-const GestureConstants = fn(11619);
+const GestureConstants = fn(11646);
 ({
   FLING_MIN_DISTANCE: map1,
   FLING_MIN_VELOCITY: closure_14,
@@ -124,7 +141,7 @@ const GestureConstants = fn(11619);
 } = GestureConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   dock: { position: "absolute", top: 0, left: 0, paddingTop: DOCK_PADDING_TOP, zIndex: 10 },
   pressTarget: { position: "absolute", top: 0, left: 0, right: 0 },
@@ -159,7 +176,7 @@ let closure_27 = {
   code: "(function VoicePanelDockTsx4(){let[pullActive,pullDistance,pullSnapOffset]=this.__closure;return{active:pullActive.get(),distance:pullDistance.get(),snapOffset:pullSnapOffset.get()};})",
 };
 let closure_28 = {
-  code: "(function VoicePanelDockTsx5({active:active,distance:distance,snapOffset:snapOffset}){let[wrapperDimensions,dockHeight,pullSnapped,DOCK_PULL_SNAP_GIVE,PULL_GESTURE_RESISTANCE,updateSharedValueIfChanged,wrapperOffset]=this.__closure;if(!active){return;}const travel=wrapperDimensions.get().drawerHeight-dockHeight.get();const pulled=(pullSnapped.get()?distance-DOCK_PULL_SNAP_GIVE:distance/PULL_GESTURE_RESISTANCE)+snapOffset;updateSharedValueIfChanged(wrapperOffset,{x:0,y:Math.min(Math.max(travel-pulled,0),travel)});})",
+  code: "(function VoicePanelDockTsx5({active:active,distance:distance,snapOffset:snapOffset}){let[wrapperDimensions,dockHeight,heldSheetTop,pullSnapped,DOCK_PULL_SNAP_GIVE,PULL_GESTURE_RESISTANCE,updateSharedValueIfChanged,wrapperOffset]=this.__closure;if(!active){return;}const travel=wrapperDimensions.get().drawerHeight-dockHeight.get()-heldSheetTop.get();const pulled=(pullSnapped.get()?distance-DOCK_PULL_SNAP_GIVE:distance/PULL_GESTURE_RESISTANCE)+snapOffset;updateSharedValueIfChanged(wrapperOffset,{x:0,y:Math.min(Math.max(travel-pulled,0),travel)});})",
 };
 let closure_29 = {
   code: "(function VoicePanelDockTsx6(event){let[dockTouched,touchOrigin,touchMovement,contextMenuOpened]=this.__closure;dockTouched.set(true);touchOrigin.set({x:event.absoluteX,y:event.absoluteY});touchMovement.set(0);contextMenuOpened.set(false);})",
@@ -168,7 +185,7 @@ let closure_30 = {
   code: "(function VoicePanelDockTsx7(event,manager){let[contextMenuOpened,touchOrigin,touchMovement]=this.__closure;if(contextMenuOpened.get()){manager.fail();return;}const touch=event.changedTouches[0];if(touch==null){return;}const origin=touchOrigin.get();const moved=Math.max(Math.abs(touch.absoluteX-origin.x),Math.abs(touch.absoluteY-origin.y));if(moved>touchMovement.get()){touchMovement.set(moved);}})",
 };
 let closure_31 = {
-  code: "(function VoicePanelDockTsx8(event){let[scheduleOnRN,showControls,pullSnapped,pullSnapOffset,pullDistance,pullActive,updateSharedValueIfChanged,wrapperOffset,wrapperDimensions,dockHeight]=this.__closure;scheduleOnRN(showControls);pullSnapped.set(false);pullSnapOffset.set(0);pullDistance.set(Math.max(-event.translationY,0));pullActive.set(true);updateSharedValueIfChanged(wrapperOffset,{gestureActive:true,x:0,y:Math.max(wrapperDimensions.get().drawerHeight-dockHeight.get(),0)});})",
+  code: "(function VoicePanelDockTsx8(event){let[scheduleOnRN,showControls,pullSnapped,pullSnapOffset,pullDistance,pullActive,updateSharedValueIfChanged,wrapperOffset,wrapperDimensions,dockHeight,heldSheetTop]=this.__closure;scheduleOnRN(showControls);pullSnapped.set(false);pullSnapOffset.set(0);pullDistance.set(Math.max(-event.translationY,0));pullActive.set(true);updateSharedValueIfChanged(wrapperOffset,{gestureActive:true,x:0,y:Math.max(wrapperDimensions.get().drawerHeight-dockHeight.get()-heldSheetTop.get(),0)});})",
 };
 let closure_32 = {
   code: "(function VoicePanelDockTsx9(event){let[DOCK_PULL_SNAP_DISTANCE,pullSnapped,dockContentSwap,withTiming,DOCK_CONTENT_SWAP_TIMING,pullSnapOffset,DOCK_PULL_SNAP_GIVE,PULL_GESTURE_SNAP_TIMING,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,PULL_GESTURE_UNSNAP_TIMING,pullDistance]=this.__closure;const distance=Math.max(-event.translationY,0);const snapped=distance>=DOCK_PULL_SNAP_DISTANCE;if(snapped!==pullSnapped.get()){pullSnapped.set(snapped);dockContentSwap.set(withTiming(snapped?1:0,DOCK_CONTENT_SWAP_TIMING));if(snapped){pullSnapOffset.set(withTiming(DOCK_PULL_SNAP_GIVE,PULL_GESTURE_SNAP_TIMING));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}else{pullSnapOffset.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.SOFT);}}pullDistance.set(distance);})",
@@ -194,10 +211,10 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
     flag = false;
   }
   noop = undefined;
-  c10 = undefined;
   c11 = undefined;
   c12 = undefined;
   c13 = undefined;
+  let sharedValue2;
   let sharedValue3;
   let sharedValue4;
   let sharedValue5;
@@ -206,23 +223,25 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   const bottom = useSafeAreaInsetsDefault().bottom;
   _require = bottom;
   const context = noop.useContext(VoicePanelStateContextDefault);
-  const committedMode = context.committedMode;
+  ({ channelId, committedMode } = context);
+  const heldSheetTop = context.heldSheetTop;
+  dependencyMap = heldSheetTop;
   const dockContentSwap = context.dockContentSwap;
-  dependencyMap = dockContentSwap;
+  noop = dockContentSwap;
   const dockHeight = context.dockHeight;
-  noop = dockHeight;
+  c4 = dockHeight;
   ({ dockPressProgress, dockPressed } = context);
-  c4 = dockPressed;
+  c5 = dockPressed;
   const dockTouched = context.dockTouched;
-  c5 = dockTouched;
+  c6 = dockTouched;
   const setMode = context.setMode;
-  c6 = setMode;
+  c7 = setMode;
   const showControls = context.showControls;
-  c7 = showControls;
+  c8 = showControls;
   ({ dockMinimizeProgress, wrapperDimensions } = context);
-  c8 = wrapperDimensions;
+  c9 = wrapperDimensions;
   const wrapperOffset = context.wrapperOffset;
-  c9 = wrapperOffset;
+  c10 = wrapperOffset;
   ({ dockRestLeft, dockRestWidth, isDockConnected, isDockExpanding, safeArea, mode } = context);
   items = [closure_25, dockMinimizeProgress, require("VoicePanelSheetMorph").SHEET_MORPH_PHYSICS];
   _require = undefined;
@@ -248,7 +267,7 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
     closure_26,
     mode,
     c7,
-    require("../../../../../_runtime/metro/01711__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
     ExternalPipDefault.updateSourceTrackingView,
   ];
   _require = undefined;
@@ -280,41 +299,40 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   VoicePanelDockTsx3.__closure = items3;
   VoicePanelDockTsx3.__workletHash = 10995549690413;
   VoicePanelDockTsx3.__initData = tmp9;
-  const animatedReaction = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
     VoicePanelDockTsx2,
     VoicePanelDockTsx3,
   );
   let items4 = [setMode, showControls];
   const callback = obj.useCallback(() => {
-    _undefined8();
-    _undefined7(VoicePanelModes.PANEL);
+    _undefined9();
+    _undefined8(VoicePanelModes.PANEL);
   }, items4);
-  c10 = callback;
-  const obj2 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue({ x: 0, y: 0 });
-  c11 = sharedValue;
-  const tmp5Result = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue1 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
-  c12 = sharedValue1;
-  const tmp5Result14 = require("../../../../../_runtime/metro/01658__.js");
-  const sharedValue2 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  c13 = sharedValue2;
+  c11 = callback;
+  const obj2 = require("../../../../../_runtime/metro/01659__.js");
+  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue({ x: 0, y: 0 });
+  c12 = sharedValue;
+  const tmp5Result = require("../../../../../_runtime/metro/01659__.js");
+  const sharedValue1 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  c13 = sharedValue1;
+  const tmp5Result15 = require("../../../../../_runtime/metro/01659__.js");
+  sharedValue2 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(false);
   let items5 = [callback, sharedValue1];
   const callback1 = obj.useCallback(() => {
-    if (_undefined13.get() <= closure_2_11) {
+    if (_undefined14.get() <= closure_2_11) {
       const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
-      _undefined11();
+      _undefined12();
     }
   }, items5);
-  const tmp5Result15 = require("../../../../../_runtime/metro/01658__.js");
-  sharedValue3 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
-  const tmp5Result16 = require("../../../../../_runtime/metro/01658__.js");
-  sharedValue4 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
-  const tmp5Result17 = require("../../../../../_runtime/metro/01658__.js");
-  sharedValue5 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const tmp5Result18 = require("../../../../../_runtime/metro/01658__.js");
-  sharedValue6 = require("../../../../../_runtime/metro/01658__.js").useSharedValue(false);
-  const tmp5Result19 = require("../../../../../_runtime/metro/01658__.js");
+  const tmp5Result16 = require("../../../../../_runtime/metro/01659__.js");
+  sharedValue3 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const tmp5Result17 = require("../../../../../_runtime/metro/01659__.js");
+  sharedValue4 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const tmp5Result18 = require("../../../../../_runtime/metro/01659__.js");
+  sharedValue5 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  const tmp5Result19 = require("../../../../../_runtime/metro/01659__.js");
+  sharedValue6 = require("../../../../../_runtime/metro/01659__.js").useSharedValue(false);
+  const tmp5Result20 = require("../../../../../_runtime/metro/01659__.js");
   let items6 = [closure_27, sharedValue6, sharedValue3, sharedValue4];
   _require = undefined;
   importDefault = undefined;
@@ -334,9 +352,10 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
     closure_28,
     wrapperDimensions,
     dockHeight,
+    heldSheetTop,
     sharedValue5,
     c10,
-    sharedValue5,
+    sharedValue4,
     updateSharedValueIfChangedDefault,
     wrapperOffset,
   ];
@@ -347,7 +366,8 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   c4 = undefined;
   c5 = undefined;
   c6 = undefined;
-  [tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35] = items8;
+  c7 = undefined;
+  [tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36] = items8;
   class VoicePanelDockTsx5 {
     constructor(arg0) {
       ({ distance, snapOffset } = isInSlot);
@@ -356,35 +376,37 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
       } else {
         tmp = closure_0;
         tmp2 = closure_1;
-        diff = closure_0.get().drawerHeight - closure_1.get();
         tmp4 = closure_2;
-        if (closure_2.get()) {
-          tmp7 = closure_3;
-          diff1 = distance - closure_3;
+        diff = closure_0.get().drawerHeight - closure_1.get();
+        diff1 = diff - closure_2.get();
+        tmp6 = closure_3;
+        if (closure_3.get()) {
+          tmp9 = closure_4;
+          diff2 = distance - closure_4;
         } else {
-          tmp5 = closure_4;
-          diff1 = distance / closure_4;
+          tmp7 = closure_5;
+          diff2 = distance / closure_5;
         }
-        sum = diff1 + snapOffset;
-        snapOffset = closure_5;
-        tmp9 = closure_6;
+        sum = diff2 + snapOffset;
+        snapOffset = closure_6;
+        tmp11 = closure_7;
         point = { x: 0, y: null };
-        tmp10 = globalThis;
+        tmp12 = globalThis;
         _Math = Math;
         distance = Math.min;
         _Math2 = Math;
         num = 0;
-        point.y = distance(Math.max(diff - sum, 0), diff);
-        tmp11 = closure_5(closure_6, point);
+        point.y = distance(Math.max(diff1 - sum, 0), diff1);
+        tmp13 = closure_6(closure_7, point);
       }
       return;
     }
   }
-  let items9 = [tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35];
+  let items9 = [tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36];
   VoicePanelDockTsx5.__closure = items9;
-  VoicePanelDockTsx5.__workletHash = 14506418013998;
+  VoicePanelDockTsx5.__workletHash = 6501614641718;
   VoicePanelDockTsx5.__initData = tmp28;
-  const animatedReaction1 = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
     VoicePanelDockTsx4,
     VoicePanelDockTsx5,
   );
@@ -405,6 +427,7 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
     wrapperOffset,
     dockHeight,
     dockTouched,
+    heldSheetTop,
   ];
   let items11 = [dockPressed];
   const memo = obj.useMemo(() => {
@@ -415,7 +438,7 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
     const activeOffsetYResult = Gesture.Pan().hitSlop({ bottom: -c0 }).activeOffsetY(-colors);
     items = [-React5, React5];
     const failOffsetYResult = Gesture.Pan().hitSlop({ bottom: -c0 }).activeOffsetY(-colors).failOffsetY(colors);
-    const items1 = [closure_29, c5, c11, c12, c13];
+    const items1 = [closure_29, c6, c12, c13, sharedValue2];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -440,10 +463,9 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
       .activeOffsetY(-colors)
       .failOffsetY(colors)
       .failOffsetX(items);
-    const tmp3 = c5;
-    const tmp4 = c11;
-    let tmp5 = c12;
-    const items3 = [closure_30, c13, tmp4, tmp5];
+    const tmp3 = c6;
+    const tmp4 = c12;
+    const items3 = [closure_30, sharedValue2, tmp4, c13];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -487,16 +509,17 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
       .onBegin(VoicePanelDockTsx6);
     const items5 = [
       closure_31,
-      _mod1711.scheduleOnRN,
-      c7,
+      _mod1712.scheduleOnRN,
+      c8,
       sharedValue5,
       sharedValue4,
       sharedValue3,
       sharedValue6,
       updateSharedValueIfChangedDefault,
+      c10,
       c9,
-      c8,
-      c3,
+      c4,
+      c2,
     ];
     c0 = undefined;
     c1 = undefined;
@@ -508,7 +531,8 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
     c7 = undefined;
     c8 = undefined;
     c9 = undefined;
-    [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32] = items5;
+    c10 = undefined;
+    [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33] = items5;
     class VoicePanelDockTsx8 {
       constructor(arg0) {
         tmp = closure_0(closure_1);
@@ -516,14 +540,16 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
         result1 = closure_3.set(0);
         result2 = closure_4.set(Math.max(-arg0.translationY, 0));
         result3 = closure_5.set(true);
-        point = { gestureActive: true, x: 0, y: Math.max(closure_8.get().drawerHeight - closure_9.get(), 0) };
-        tmp6 = closure_6(closure_7, point);
+        point = { gestureActive: true, x: 0, y: null };
+        diff = closure_8.get().drawerHeight - closure_9.get();
+        point.y = Math.max(diff - closure_10.get(), 0);
+        tmp7 = closure_6(closure_7, point);
         return;
       }
     }
-    const items6 = [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32];
+    const items6 = [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33];
     VoicePanelDockTsx8.__closure = items6;
-    VoicePanelDockTsx8.__workletHash = 8994781233490;
+    VoicePanelDockTsx8.__workletHash = 14166241569098;
     VoicePanelDockTsx8.__initData = tmp22;
     const onTouchesMoveResult = Gesture.Pan()
       .hitSlop({ bottom: -c0 })
@@ -532,18 +558,18 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
       .failOffsetX(items)
       .onBegin(VoicePanelDockTsx6)
       .onTouchesMove(VoicePanelDockTsx7);
-    const tmp21 = c9;
+    const tmp21 = c10;
     const items7 = [
       closure_32,
       React6,
       sharedValue5,
-      c2,
+      c3,
       timing_timing.withTiming,
       VoicePanelSheetMorph.DOCK_CONTENT_SWAP_TIMING,
       sharedValue4,
       refs,
       closure_2_17,
-      _mod1711.scheduleOnRN,
+      _mod1712.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
       collapsedCategories,
@@ -562,7 +588,7 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
     c10 = undefined;
     c11 = undefined;
     c12 = undefined;
-    [tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46] = items7;
+    [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47] = items7;
     class VoicePanelDockTsx9 {
       constructor(arg0) {
         bound = Math.max(-arg0.translationY, 0);
@@ -601,10 +627,10 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
         return;
       }
     }
-    const items8 = [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46];
+    const items8 = [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47];
     VoicePanelDockTsx9.__closure = items8;
     VoicePanelDockTsx9.__workletHash = 9262954094286;
-    VoicePanelDockTsx9.__initData = tmp33;
+    VoicePanelDockTsx9.__initData = tmp34;
     const onStartResult = Gesture.Pan()
       .hitSlop({ bottom: -c0 })
       .activeOffsetY(-colors)
@@ -615,16 +641,16 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
       .onStart(VoicePanelDockTsx8);
     const items9 = [
       closure_33,
-      c13,
+      sharedValue2,
       gesture,
       state,
       sharedValue5,
-      _mod1711.scheduleOnRN,
+      _mod1712.scheduleOnRN,
       HapticUtils.triggerHapticFeedback,
       HapticUtils.HapticFeedbackTypes,
       c1,
       VoicePanelModes,
-      c10,
+      c11,
     ];
     c0 = undefined;
     c1 = undefined;
@@ -636,7 +662,7 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
     c7 = undefined;
     c8 = undefined;
     c9 = undefined;
-    [tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57] = items9;
+    [tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58] = items9;
     class VoicePanelDockTsx10 {
       constructor(arg0) {
         if (!closure_0.get()) {
@@ -680,10 +706,10 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
         return;
       }
     }
-    const items10 = [tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57];
+    const items10 = [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58];
     VoicePanelDockTsx10.__closure = items10;
     VoicePanelDockTsx10.__workletHash = 6770255881329;
-    VoicePanelDockTsx10.__initData = tmp47;
+    VoicePanelDockTsx10.__initData = tmp48;
     const onChangeResult = Gesture.Pan()
       .hitSlop({ bottom: -c0 })
       .activeOffsetY(-colors)
@@ -708,7 +734,7 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
     c3 = undefined;
     c4 = undefined;
     c5 = undefined;
-    [tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64] = items11;
+    [tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65] = items11;
     class VoicePanelDockTsx11 {
       constructor() {
         result = closure_0.set(false);
@@ -719,10 +745,10 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
         return;
       }
     }
-    const items12 = [tmp59, tmp60, tmp61, tmp62, tmp63, tmp64];
+    const items12 = [tmp60, tmp61, tmp62, tmp63, tmp64, tmp65];
     VoicePanelDockTsx11.__closure = items12;
     VoicePanelDockTsx11.__workletHash = 10943013957799;
-    VoicePanelDockTsx11.__initData = tmp58;
+    VoicePanelDockTsx11.__initData = tmp59;
     return Gesture.Pan()
       .hitSlop({ bottom: -c0 })
       .activeOffsetY(-colors)
@@ -737,32 +763,32 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   }, items10);
   let items12 = [dockPressed];
   const callback2 = obj.useCallback(() => {
-    const result = _undefined5.set(true);
+    const result = _undefined6.set(true);
   }, items11);
   const items13 = [sharedValue2, dockPressed];
   const callback3 = obj.useCallback(() => {
-    const result = _undefined5.set(false);
+    const result = _undefined6.set(false);
   }, items12);
   const callback4 = obj.useCallback(() => {
-    const result = _undefined14.set(true);
-    const result1 = _undefined5.set(false);
+    const result = sharedValue2.set(true);
+    const result1 = _undefined6.set(false);
   }, items13);
-  const tmp5Result20 = require("../../../../../_runtime/metro/01658__.js");
+  const tmp5Result21 = require("../../../../../_runtime/metro/01659__.js");
   const items14 = [closure_35, dockPressProgress];
   _require = undefined;
-  [tmp41, tmp42] = items14;
+  [tmp42, tmp43] = items14;
   class VoicePanelDockTsx12 {
     constructor() {
       obj = { opacity: closure_0.get() };
       return obj;
     }
   }
-  const items15 = [tmp42];
+  const items15 = [tmp43];
   VoicePanelDockTsx12.__closure = items15;
   VoicePanelDockTsx12.__workletHash = 16776422543157;
-  VoicePanelDockTsx12.__initData = tmp41;
-  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(VoicePanelDockTsx12);
-  const tmp5Result21 = require("../../../../../_runtime/metro/01658__.js");
+  VoicePanelDockTsx12.__initData = tmp42;
+  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoicePanelDockTsx12);
+  const tmp5Result22 = require("../../../../../_runtime/metro/01659__.js");
   const items16 = [
     closure_36,
     dockMinimizeProgress,
@@ -794,7 +820,7 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   c11 = undefined;
   c12 = undefined;
   c13 = undefined;
-  [tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58] = items16;
+  [tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59] = items16;
   class VoicePanelDockTsx13 {
     constructor() {
       diff = 1 - closure_0.get();
@@ -858,25 +884,25 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
       return { opacity: 0, pointerEvents: "none" };
     }
   }
-  const items17 = [tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58];
+  const items17 = [tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59];
   VoicePanelDockTsx13.__closure = items17;
   VoicePanelDockTsx13.__workletHash = 7399426325973;
-  VoicePanelDockTsx13.__initData = tmp44;
-  const animatedStyle1 = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(VoicePanelDockTsx13);
-  const tmp5Result22 = require("../../../../../_runtime/metro/01658__.js");
+  VoicePanelDockTsx13.__initData = tmp45;
+  const animatedStyle1 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoicePanelDockTsx13);
+  const tmp5Result23 = require("../../../../../_runtime/metro/01659__.js");
   ({ dockRef, handleDockLayout, measureGlowOffset } = useMeasureDockGlowOffsetDefault());
-  const tmp60 = useMeasureDockGlowOffsetDefault();
-  const animatedRef = require("../../../../../_runtime/metro/01658__.js").useAnimatedRef();
-  const tmp5Result23 = require("../../../../../_runtime/metro/01658__.js");
-  const tmp5Result24 = require("KeyboardChatScrollView");
-  const tmp5Result25 = require("PlatformUtils");
+  const tmp61 = useMeasureDockGlowOffsetDefault();
+  const animatedRef = require("../../../../../_runtime/metro/01659__.js").useAnimatedRef();
+  const tmp5Result24 = require("../../../../../_runtime/metro/01659__.js");
+  const tmp5Result25 = require("KeyboardChatScrollView");
+  const tmp5Result26 = require("PlatformUtils");
   const isIOSResult = require("PlatformUtils").isIOS();
   const items18 = [
     closure_24,
-    tmp5Result24.useReanimatedKeyboardAnimation().height,
+    tmp5Result25.useReanimatedKeyboardAnimation().height,
     isIOSResult,
     require("useWindowDimensionsSharedValue").getWindowDimensionsWorklet,
-    require("../../../../../_runtime/metro/01658__.js").measure,
+    require("../../../../../_runtime/metro/01659__.js").measure,
     animatedRef,
   ];
   _require = undefined;
@@ -884,7 +910,7 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   dependencyMap = undefined;
   noop = undefined;
   c4 = undefined;
-  [tmp63, tmp64, tmp65, tmp66, tmp67, tmp68] = items18;
+  [tmp64, tmp65, tmp66, tmp67, tmp68, tmp69] = items18;
   class VoicePanelDockTsx1 {
     constructor() {
       tmp = -closure_0.get();
@@ -922,11 +948,13 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
       return { opacity: 1, pointerEvents: "box-none" };
     }
   }
-  const items19 = [tmp64, tmp65, tmp66, tmp67, tmp68];
+  const items19 = [tmp65, tmp66, tmp67, tmp68, tmp69];
   VoicePanelDockTsx1.__closure = items19;
   VoicePanelDockTsx1.__workletHash = 17112345546547;
-  VoicePanelDockTsx1.__initData = tmp63;
-  const animatedStyle2 = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(VoicePanelDockTsx1);
+  VoicePanelDockTsx1.__initData = tmp64;
+  const animatedStyle2 = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(VoicePanelDockTsx1);
+  const tmp5Result27 = require("../../../../../_runtime/metro/01659__.js");
+  const dockedSessionId = require("CallTransferDockedCall").useDockedSessionId(channelId);
   const obj3 = { gesture: memo, children: null };
   const obj4 = { ref: dockRef, style: null, onLayout: handleDockLayout, children: null };
   const items20 = [tmp.dock, animatedStyle1];
@@ -945,22 +973,29 @@ export default noop.memo(function VoicePanelDock(isInSlot) {
   const obj6 = { style: null, pointerEvents: "none" };
   const items23 = [tmp.dragHandle, animatedStyle];
   obj6.style = items23;
-  items22[1] = closure_19(_modDef1658.View, obj6);
+  items22[1] = closure_19(_modDef1659.View, obj6);
   const obj7 = { ref: animatedRef, style: null, children: null };
   const items24 = [tmp.row, animatedStyle2];
   obj7.style = items24;
-  const tmp5Result26 = require("../../../../../_runtime/metro/01658__.js");
+  const tmp5Result28 = require("CallTransferDockedCall");
   const items25 = [
     closure_19(c5, {
       style: tmp.identity,
       pointerEvents: "none",
       children: closure_19(VoicePanelDockStatusDisplayDefault, {}),
     }),
-    closure_19(VoicePanelDockControlsDefault, { measureGlowOffset }),
   ];
+  if (null != dockedSessionId) {
+    const obj9 = { channelId, sessionId: dockedSessionId };
+    let tmp72Result = closure_19(tmp5(18711).CallTransferButton, obj9);
+  } else {
+    const obj10 = { measureGlowOffset };
+    tmp72Result = closure_19(tmp2(18730), obj10);
+  }
+  items25[1] = tmp72Result;
   obj7.children = items25;
-  items22[2] = closure_20(_modDef1658.View, obj7);
+  items22[2] = closure_20(_modDef1659.View, obj7);
   obj4.children = items22;
-  obj3.children = closure_20(_modDef1658.View, obj4);
+  obj3.children = closure_20(_modDef1659.View, obj4);
   return closure_19(require("LegacyBaseButton").GestureDetector, obj3);
 });

@@ -1,8 +1,8 @@
 // discord_app/modules/payments/utils/MobileWebRedirectCheckoutUtils.tsx
 import SentryUtilsDefault from "../../../utils/SentryUtils.native.tsx";
 import MetaQuestUtils from "../../device/MetaQuestUtils.android.tsx";
-import _mod5228 from "../../../../_runtime/metro/05228__.js";
-import keysSorter from "../../../../_runtime/05828_keysSorter.js";
+import _mod5242 from "../../../../_runtime/metro/05242__.js";
+import keysSorter from "../../../../_runtime/05842_keysSorter.js";
 import PaymentConstants from "../PaymentConstants.tsx";
 import Constants from "../../../Constants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -29,7 +29,7 @@ export function getCustomCheckoutFlowForAnalytics() {
     : CustomCheckoutFlow.MOBILE_WEB_REDIRECT_CHECKOUT;
 }
 export function useGetCustomCheckoutFlow() {
-  const _location = _mod5228.useLocation();
+  const _location = _mod5242.useLocation();
   ({ pathname, search } = _location);
   const parsed = keysSorter.parse(search);
   ({ deep_link_type, flow_type } = parsed);

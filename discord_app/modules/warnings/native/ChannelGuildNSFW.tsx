@@ -15,10 +15,10 @@ export default function ChannelGuildNSFW(guildId) {
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
   const obj = guildId(504);
-  const obj2 = guildId(11588);
+  const obj2 = guildId(11615);
   const adminRestrictedServerGate = obj2.useAdminRestrictedServerGate(
     stateFromStores,
-    guildId(5879).isAdminRestrictedServerGateChannel(channel),
+    guildId(5893).isAdminRestrictedServerGateChannel(channel),
   );
   if (null == adminRestrictedServerGate) {
     const obj4 = { guildId, channelId: channel.id };

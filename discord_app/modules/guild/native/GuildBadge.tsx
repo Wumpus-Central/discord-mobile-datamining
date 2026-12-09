@@ -1,10 +1,10 @@
 // discord_app/modules/guild/native/GuildBadge.tsx
 import native from "../../../design/void/native.tsx";
 import GuildRecordUtils from "../../../utils/GuildRecordUtils.tsx";
-import _modDef6659 from "../../../../_runtime/metro/06659__.js";
-import _modDef6660 from "../../../../_runtime/metro/06660__.js";
-import _modDef6661 from "../../../../_runtime/metro/06661__.js";
-import _modDef6662 from "../../../../_runtime/metro/06662__.js";
+import _modDef6673 from "../../../../_runtime/metro/06673__.js";
+import _modDef6674 from "../../../../_runtime/metro/06674__.js";
+import _modDef6675 from "../../../../_runtime/metro/06675__.js";
+import _modDef6676 from "../../../../_runtime/metro/06676__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -107,10 +107,10 @@ let obj = {
   [4]: "NONE",
 };
 let obj2 = {
-  [VERIFIED]: _modDef6659,
-  [PARTNERED]: _modDef6660,
-  [VERIFIED_BLACK]: _modDef6661,
-  [PARTNERED_BLACK]: _modDef6662,
+  [VERIFIED]: _modDef6673,
+  [PARTNERED]: _modDef6674,
+  [VERIFIED_BLACK]: _modDef6675,
+  [PARTNERED_BLACK]: _modDef6676,
   [obj.NONE]: null,
 };
 ({ VERIFIED, PARTNERED, VERIFIED_BLACK, PARTNERED_BLACK } = obj);

@@ -6,7 +6,7 @@ import ConversationNavigatorUtils from "ConversationNavigatorUtils.tsx";
 import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage.tsx";
 import ConversationPreviewMessageDefault from "ConversationPreviewMessage.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
-import ChannelConversationsStore from "../../ChannelConversationsStore.tsx";
+import ConversationStore from "../../ConversationStore.tsx";
 
 require = fn;
 function ConversationListItemBase(conversation) {
@@ -16,12 +16,11 @@ function ConversationListItemBase(conversation) {
   const navigation = conversation(stateFromStores[8]).useNavigation();
   let obj = conversation(stateFromStores[8]);
   const tmp2 = stateFromStores;
-  items = [ChannelConversationsStore];
-  const items1 = [,];
-  ({ channelId: arr2[0], id: arr2[1] } = conversation);
+  items = [ConversationStore];
+  const items1 = [conversation.id];
   stateFromStores = conversation(stateFromStores[9]).useStateFromStores(
     items,
-    () => ChannelConversationsStore.getHydratedMessages(conversation.channelId, conversation.id),
+    () => ConversationStore.getHydratedMessages(conversation.id),
     items1,
   );
   const items2 = [stateFromStores];
@@ -125,13 +124,13 @@ function ConversationListItemBase(conversation) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(5756).MOBILE_PREVIEW_MESSAGE_COUNT;
+let closure_6 = fn(5770).MOBILE_PREVIEW_MESSAGE_COUNT;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const colors = ["black", "black"];
 const colors2 = ["black", "transparent"];
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   card: {
     marginBottom: nativeDefault.space.PX_12,
@@ -186,14 +185,13 @@ let obj8 = { height: nativeDefault.space.PX_64 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/components/native/ConversationListItem.tsx");
 
-export default noop.memo(function ConversationListItem(channelId) {
-  channelId = channelId.channelId;
-  const conversationId = channelId.conversationId;
-  items = [ChannelConversationsStore];
-  const items1 = [channelId, conversationId];
-  const stateFromStores = channelId(504).useStateFromStores(
+export default noop.memo(function ConversationListItem(conversationId) {
+  conversationId = conversationId.conversationId;
+  items = [ConversationStore];
+  const items1 = [conversationId];
+  const stateFromStores = conversationId(504).useStateFromStores(
     items,
-    () => ChannelConversationsStore.getConversation(channelId, conversationId),
+    () => ConversationStore.getConversation(conversationId),
     items1,
   );
   let tmp2 = null;

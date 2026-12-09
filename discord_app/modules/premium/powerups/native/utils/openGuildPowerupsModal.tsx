@@ -1,5 +1,5 @@
 // discord_app/modules/premium/powerups/native/utils/openGuildPowerupsModal.tsx
-import asyncRequireImpl from "../../../../../../_runtime/02124_asyncRequireImpl.js";
+import asyncRequireImpl from "../../../../../../_runtime/02125_asyncRequireImpl.js";
 import NavigationRouteUtils from "../../../../main_tabs_v2/helpers/NavigationRouteUtils.native.tsx";
 import ModalActionCreatorsDefault from "../../../../../actions/ModalActionCreators.tsx";
 import size from "../../../../../../_runtime/metro/00002__.js";
@@ -25,6 +25,6 @@ export default function openGuildPowerupsModal(navigationParams) {
   const obj3 = {};
   const merged1 = Object.assign(merged);
   obj3.modalKey = tmp3;
-  obj2.pushLazy(asyncRequireImpl(13406, dependencyMap.paths), obj3, tmp3, navigationParams.navigationParams);
-  const tmp12 = asyncRequireImpl(13406, dependencyMap.paths);
+  obj2.pushLazy(asyncRequireImpl(13430, dependencyMap.paths), obj3, tmp3, navigationParams.navigationParams);
+  const tmp12 = asyncRequireImpl(13430, dependencyMap.paths);
 }

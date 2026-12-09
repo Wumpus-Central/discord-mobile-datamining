@@ -79,11 +79,11 @@ function applyPendingBadgeSettingsToProfileBadges(items, arg1) {
     const map = new Map();
     for (const item10027 of found) {
       let tmp12 = set;
-      let obj = set(8839);
+      let obj = set(8855);
       let profileBadgeId = obj.resolveProfileBadgeId(item10027.id);
       let tmp15 = profileBadgeId;
       if (null != profileBadgeId) {
-        let tmp12Result = tmp12(13943);
+        let tmp12Result = tmp12(13967);
         if (!tmp12Result.isPinnedBadge(tmp15)) {
           if (!map.has(tmp15)) {
             let result = map.set(tmp15, item10027);
@@ -222,7 +222,7 @@ export function resetPendingBadgeSettings() {
   DispatcherDefault.dispatch({
     type: "USER_PROFILE_SETTINGS_SET_PENDING_CHANGES",
     pendingBadgeDisplayOrder: "backgroundColor",
-    pendingBadgeHiddenBadges: "from",
+    pendingBadgeHiddenBadges: "concat",
   });
 }
 export function hasPendingBadgeSettings(pendingBadgeDisplayOrder) {
@@ -231,7 +231,7 @@ export function hasPendingBadgeSettings(pendingBadgeDisplayOrder) {
     undefined !== pendingBadgeDisplayOrder.pendingBadgeHiddenBadges
   );
 }
-export function applyPendingBadgeSettings(c4, arg1) {
+export function applyPendingBadgeSettings(stateFromStoresArray, arg1) {
   ({ pendingBadgeDisplayOrder, pendingBadgeHiddenBadges } = arg1);
   set = null;
   if (null != pendingBadgeHiddenBadges) {
@@ -240,10 +240,10 @@ export function applyPendingBadgeSettings(c4, arg1) {
   }
   if (null == set) {
     items = [];
-    HermesBuiltin.arraySpread(UserStore, 0);
+    HermesBuiltin.arraySpread(stateFromStoresArray, 0);
     let mapped = items;
   } else {
-    mapped = UserStore.map((badge_id) => {
+    mapped = stateFromStoresArray.map((badge_id) => {
       let tmp = badge_id;
       if (!obj.isPinnedBadge(badge_id.badge_id)) {
         const obj2 = {};
@@ -261,7 +261,7 @@ export function applyPendingBadgeSettings(c4, arg1) {
     const _Map = Map;
     const map = new Map();
     for (const item10026 of mapped) {
-      let obj = set(13943);
+      let obj = set(13967);
       if (obj.isPinnedBadge(item10026.badge_id)) {
         let arr = items1.push(item10026);
       } else {

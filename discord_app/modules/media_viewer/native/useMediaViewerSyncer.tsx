@@ -1,11 +1,11 @@
 // discord_app/modules/media_viewer/native/useMediaViewerSyncer.tsx
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
 import MediaSourceUtil from "MediaSourceUtil.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const Constants = fn(8878);
+const Constants = fn(8894);
 ({
   THUMBNAIL_MARGIN: hasOwnProperty,
   THUMBNAIL_HEIGHT: closure_6,
@@ -118,7 +118,7 @@ export function useMediaViewerSyncer(sources) {
   items = [initialIndex];
   memo = memo.useMemo(() => {
     const obj = {
-      selectedIndex: _mod1658.makeMutable(initialIndex),
+      selectedIndex: _mod1659.makeMutable(initialIndex),
       thumbnailsIndex: null,
       thumbnailsScrolling: null,
       thumbnailsAnimateTo: null,
@@ -127,13 +127,13 @@ export function useMediaViewerSyncer(sources) {
       zoomed: null,
       swipeSource: null,
     };
-    obj.thumbnailsIndex = _mod1658.makeMutable(initialIndex);
-    obj.thumbnailsScrolling = _mod1658.makeMutable(0);
-    obj.thumbnailsAnimateTo = _mod1658.makeMutable(-1);
-    obj.viewerPos = _mod1658.makeMutable(initialIndex);
-    obj.viewerScrolling = _mod1658.makeMutable(0);
-    obj.zoomed = _mod1658.makeMutable(false);
-    obj.swipeSource = _mod1658.makeMutable(undefined);
+    obj.thumbnailsIndex = _mod1659.makeMutable(initialIndex);
+    obj.thumbnailsScrolling = _mod1659.makeMutable(0);
+    obj.thumbnailsAnimateTo = _mod1659.makeMutable(-1);
+    obj.viewerPos = _mod1659.makeMutable(initialIndex);
+    obj.viewerScrolling = _mod1659.makeMutable(0);
+    obj.zoomed = _mod1659.makeMutable(false);
+    obj.swipeSource = _mod1659.makeMutable(undefined);
     return obj;
   }, items);
   let items1 = [sources, memo, onEndReached, onEndReachedThreshold];

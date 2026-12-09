@@ -3,7 +3,7 @@ import HapticUtils from "../../../../modules/haptics/HapticUtils.native.tsx";
 import debounce from "../../../../../_runtime/00551_debounce.js";
 
 require = fn;
-let closure_2 = debounce(fn(5622).triggerHapticFeedback, 16);
+let closure_2 = debounce(fn(5636).triggerHapticFeedback, 16);
 const size = fn(2);
 let result = size.fileFinishedImporting("design/components/DragAndDrop/native/SortableHaptics.native.tsx");
 

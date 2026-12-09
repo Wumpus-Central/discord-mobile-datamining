@@ -2,7 +2,7 @@
 import applyDefault from "../../../../../../../_runtime/00012_apply.js";
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../intl/index.native.tsx";
-import _modDef2978 from "../../../GiftingPostPurchase.messages.js";
+import _modDef2979 from "../../../GiftingPostPurchase.messages.js";
 import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../../../design/components/Button/native/Button.native.tsx";
 import CheckmarkSmallIcon from "../../../../../../design/components/Icon/native/redesign/generated/CheckmarkSmallIcon.tsx";
@@ -26,7 +26,7 @@ function UnlockedRewardAction(isPending) {
     items = [React4(CheckmarkSmallIcon.CheckmarkSmallIcon, obj4)];
     const obj5 = { variant: "body-md/medium", color: "text-feedback-positive", children: null };
     const intl2 = util.intl;
-    obj5.children = intl2.string(_modDef2978.tWnL3X);
+    obj5.children = intl2.string(_modDef2979.tWnL3X);
     items[1] = React4(Text_Text.Text, obj5);
     obj3.children = items;
     let tmp9Result = hasOwnProperty(View, obj3);
@@ -85,7 +85,7 @@ function GiftingPromoRewardRow(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   rewards: { gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12 },
   reward: null,
@@ -116,16 +116,16 @@ export default function GiftingPostPurchasePromoSection(onUnlock) {
   importDefault = undefined;
   ({ claimedRewardSkuIds, currentUserId, isExpanded, onToggle } = onUnlock);
   const tmp = closure_6();
-  const giftingPromotionState = onUnlock(13901).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
+  const giftingPromotionState = onUnlock(13925).useGiftingPromotionState({ claimedRewardSkuIds, currentUserId });
   ({ rewards, isPromotionActive: c1 } = giftingPromotionState);
   ({ earnedCount, totalCount, timeRemaining } = giftingPromotionState);
   const obj2 = { id: null, isExpanded: null, onToggle: null, title: null, timeRemaining: null, children: null };
-  let obj = onUnlock(13901);
-  obj2.id = onUnlock(13892).GiftingPostPurchaseSectionKey.PROMO;
+  let obj = onUnlock(13925);
+  obj2.id = onUnlock(13916).GiftingPostPurchaseSectionKey.PROMO;
   obj2.isExpanded = isExpanded;
   obj2.onToggle = onToggle;
   const intl = onUnlock(1113).intl;
-  obj2.title = intl.formatToPlainString(_modDef2978.J8HTtz, { earnedCount, totalCount });
+  obj2.title = intl.formatToPlainString(_modDef2979.J8HTtz, { earnedCount, totalCount });
   obj2.timeRemaining = timeRemaining;
   let tmp3 = GiftingPostPurchaseSectionDefault;
   obj2.children = closure_4(View, {

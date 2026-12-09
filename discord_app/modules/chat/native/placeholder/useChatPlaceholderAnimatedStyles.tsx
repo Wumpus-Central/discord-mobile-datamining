@@ -1,6 +1,6 @@
 // discord_app/modules/chat/native/placeholder/useChatPlaceholderAnimatedStyles.tsx
 import initialize from "../../../../../discord_common/js/packages/flux/index.tsx";
-import _mod1658 from "../../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../../design/animation/reanimated/timing/timingPresets.tsx";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -23,8 +23,8 @@ export default function useChatPlaceholderAnimatedStyles(arg0) {
     visible,
     animated,
     stateFromStores,
-    _mod1658.withRepeat,
-    _mod1658.withSequence,
+    _mod1659.withRepeat,
+    _mod1659.withSequence,
     timing_timing.withTiming,
     timingPresets.timingNone,
     obj,
@@ -57,5 +57,5 @@ export default function useChatPlaceholderAnimatedStyles(arg0) {
   useChatPlaceholderAnimatedStylesTsx1.__closure = items2;
   useChatPlaceholderAnimatedStylesTsx1.__workletHash = 17414638142691;
   useChatPlaceholderAnimatedStylesTsx1.__initData = tmp2;
-  return _mod1658.useAnimatedStyle(useChatPlaceholderAnimatedStylesTsx1);
+  return _mod1659.useAnimatedStyle(useChatPlaceholderAnimatedStylesTsx1);
 }

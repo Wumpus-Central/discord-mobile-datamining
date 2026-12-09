@@ -1,5 +1,5 @@
 // discord_app/modules/voice_panel/native/shared/VoicePanelIconButton.tsx
-import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
+import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
 import IconButton from "../../../../design/components/Button/native/IconButton.native.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -22,5 +22,5 @@ export default noop.memo(function VoicePanelIconButton(overrideVariant) {
   obj2.variant = str;
   obj2.maxFontSizeMultiplier = 2;
   obj.children = jsx(IconButton.IconButton, {});
-  return jsx(_modDef1658.View, { ref, style, layout, children: null });
+  return jsx(_modDef1659.View, { ref, style, layout, children: null });
 });

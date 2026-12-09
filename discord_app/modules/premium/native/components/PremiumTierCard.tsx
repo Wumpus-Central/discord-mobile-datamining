@@ -2,23 +2,23 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import ConstantsIOS from "../../../../ConstantsIOS.tsx";
 import PremiumUtils from "../../../../utils/PremiumUtils.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05738_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05752_LinearGradient.js";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
-import _modDef8566 from "../../../../../_runtime/metro/08566__.js";
+import _modDef8581 from "../../../../../_runtime/metro/08581__.js";
 import PremiumImages from "../PremiumImages.tsx";
 import PremiumImage from "../PremiumImage.tsx";
-import _modDef14158 from "../../../../../_runtime/metro/14158__.js";
-import _modDef14159 from "../../../../../_runtime/metro/14159__.js";
+import _modDef14182 from "../../../../../_runtime/metro/14182__.js";
+import _modDef14183 from "../../../../../_runtime/metro/14183__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
 const PremiumTypes = fn(1391).PremiumTypes;
-const getPremiumGradientColor = fn(5992).getPremiumGradientColor;
+const getPremiumGradientColor = fn(6006).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   header: { marginTop: 24, padding: 16 },
   textLogoTier0: { width: 158, height: 32 },
@@ -62,11 +62,11 @@ export default function _default(premiumType) {
   }
   obj2.style = textLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    let tmp5Result = _modDef14158;
+    let tmp5Result = _modDef14182;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = _modDef14159;
+    tmp5Result = _modDef14183;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = _modDef8566;
+    tmp5Result = _modDef8581;
   }
   obj2.source = tmp5Result;
   obj.children = timestampProducer(tmp9, obj2);

@@ -111,14 +111,14 @@ export function getBrandSafetyContext(surfaceId) {
             if (null !== tmp16) {
               obj3.selected_guild_banner_url = tmp16;
             }
-            if (obj3.guilds.length > tmp(6057).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
+            if (obj3.guilds.length > tmp(6071).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const guilds = obj3.guilds;
-              obj3.guilds = guilds.slice(0, tmp(6057).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
+              obj3.guilds = guilds.slice(0, tmp(6071).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
-            if (obj3.channels.length > tmp(6057).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
+            if (obj3.channels.length > tmp(6071).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const channels = obj3.channels;
-              obj3.channels = channels.slice(0, tmp(6057).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
+              obj3.channels = channels.slice(0, tmp(6071).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
             const obj9 = { brand_safety_context: null };

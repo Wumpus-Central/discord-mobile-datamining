@@ -24,3 +24,5 @@ export const EFFECT_BUTTON_HOVER_TIME_SHOW_MS = 200;
 export const NITRO_PREMIUM_SOUND_PACK = "nitro_sounds";
 export const NITRO_PREMIUM_COLLECTION_ICON_SIZE = 14;
 export const NITRO_PREMIUM_PICKER_LOCATION = "SoundboardSoundGrid";
+export const NITRO_SOUNDS_TAKEOVER_LOCATION = "NitroSoundsQuickAccessTakeover";
+export const NITRO_SOUNDS_TAKEOVER_SOUND_COUNT = 3;

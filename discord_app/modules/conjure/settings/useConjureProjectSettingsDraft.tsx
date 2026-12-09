@@ -1,4 +1,5 @@
 // discord_app/modules/conjure/settings/useConjureProjectSettingsDraft.tsx
+import ConjureProjectTypes from "../projects/ConjureProjectTypes.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -6,30 +7,78 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
 const require = globalThis.__r;
 
-const require = fn;
+require = fn;
+let closure_7 = { mask: 0, value: 0 };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureProjectSettingsDraft.tsx");
 
 export default function useConjureProjectSettingsDraft(arg0, arg1) {
   _require = arg0;
   importDefault = arg1;
-  items = [save2];
+  let str = arg2;
+  if (arg2 === undefined) {
+    str = "all";
+  }
+  let obj = arg3;
+  if (arg3 === undefined) {
+    obj = {};
+  }
+  const saveTimeoutMs = obj.saveTimeoutMs;
+  let changes;
+  c10 = undefined;
+  closure_11 = undefined;
+  c12 = undefined;
+  let iter;
+  closure_14 = undefined;
+  let selectedRoleIds;
+  closure_16 = undefined;
+  closure_17 = undefined;
+  let first1;
+  closure_19 = undefined;
+  let first2;
+  closure_21 = undefined;
+  c22 = undefined;
+  c23 = undefined;
+  closure_24 = undefined;
+  closure_25 = undefined;
+  c26 = undefined;
+  c27 = undefined;
+  closure_28 = undefined;
+  closure_29 = undefined;
+  let trimmed;
+  c31 = undefined;
+  let num2;
+  closure_33 = undefined;
+  closure_34 = undefined;
+  closure_35 = undefined;
+  let roleIds;
+  closure_37 = undefined;
+  closure_38 = undefined;
+  let changed;
+  let changed2;
+  let setIcon;
+  let setDescription;
+  let setChecked;
+  let setChecked2;
+  let shareLinksEnabled2;
+  let callback6;
+  items = [changes];
   let items1 = [arg0];
-  stateFromStores = require("initialize").useStateFromStores(
+  const stateFromStores = require("initialize").useStateFromStores(
     items,
     () => ConjureProjectStore.getProject(closure_0),
     items1,
   );
-  let obj = require("initialize");
+  let obj2 = require("initialize");
   const conjureLiveReloadSetting = require("useConjureLiveReloadSetting").useConjureLiveReloadSetting(arg0);
   const save = conjureLiveReloadSetting.save;
-  const tmp6 = require("useConjureAppIdentityDraft")(arg0);
-  const changes = tmp6.changes;
+  const tmp6 = require("useConjureAppIdentityDraft")(arg0, "collaboration" !== str);
+  changes = tmp6.changes;
   const commit = tmp6.commit;
-  let obj2 = require("useConjureLiveReloadSetting");
+  let obj3 = require("useConjureLiveReloadSetting");
   const tmp5 = importDefault;
   const conjureRequireHostApprovalSetting = require("ConjureHostApproval").useConjureRequireHostApprovalSetting(arg0);
-  save2 = conjureRequireHostApprovalSetting.save;
+  const save2 = conjureRequireHostApprovalSetting.save;
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.collaborator_role_ids;
@@ -37,232 +86,386 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
   if (prop == null) {
     prop = [];
   }
-  let str;
+  let str2;
   if (stateFromStores != null) {
-    str = stateFromStores.name;
+    str2 = stateFromStores.name;
   }
-  if (str == null) {
-    str = "";
+  if (str2 == null) {
+    str2 = "";
   }
-  let obj3 = require("ConjureHostApproval");
-  [tmp10, closure_8] = changes(commit.useState(str), 2);
-  const tmp9 = changes(commit.useState(str), 2);
-  [tmp12, tmp13] = changes(commit.useState(null), 2);
-  closure_9 = tmp13;
-  const tmp11 = changes(commit.useState(null), 2);
-  [str2, closure_10] = changes(commit.useState(tmp10), 2);
-  let num;
-  if (stateFromStores != null) {
-    num = stateFromStores.flags;
-  }
-  if (num == null) {
-    num = 0;
-  }
-  const tmp8Result = changes(commit.useState(num), 2);
-  let flags = tmp8Result[0];
-  closure_12 = tmp17;
-  const tmp8Result10 = changes(
-    commit.useState(() => {
+  let obj4 = require("ConjureHostApproval");
+  [tmp10, c10] = stateFromStores(save.useState(str2), 2);
+  const tmp11 = stateFromStores(save.useState(null), 2);
+  closure_11 = tmp12;
+  const tmp9 = stateFromStores(save.useState(str2), 2);
+  [str3, c12] = stateFromStores(save.useState(tmp10), 2);
+  const tmp15 = stateFromStores(save.useState(commit), 2);
+  iter = tmp15[0];
+  closure_14 = tmp16;
+  const tmp17 = stateFromStores(
+    save.useState(() => {
       items = [...prop];
       return items;
     }),
     2,
   );
-  const first1 = tmp8Result10[0];
-  closure_14 = tmp19;
-  const tmp20 = tmp5(stateFromStores[8])(arg0);
-  closure_15 = tmp20;
-  const memo = obj4.useMemo(() => closure_0(stateFromStores[9]).conjureSharingOptions(), []);
-  const tmp8Result11 = changes(commit.useState(null), 2);
-  const first2 = tmp8Result11[0];
-  closure_17 = tmp24;
+  selectedRoleIds = tmp17[0];
+  closure_16 = tmp18;
+  const tmp19 = tmp5(str[8])(arg0);
+  closure_17 = tmp19;
+  const memo = obj5.useMemo(() => closure_0(str[9]).conjureSharingOptions(), []);
+  const tmp21 = stateFromStores(save.useState(null), 2);
+  first1 = tmp21[0];
+  closure_19 = tmp23;
   let install_scope;
   if (stateFromStores != null) {
     install_scope = stateFromStores.install_scope;
   }
-  let tmp26 = null;
+  let tmp25 = null;
   if ("guild" === install_scope) {
     let guild_id = stateFromStores.guild_id;
     if (guild_id == null) {
       guild_id = null;
     }
-    tmp26 = guild_id;
+    tmp25 = guild_id;
   }
-  const tmp8Result12 = changes(commit.useState(tmp26), 2);
-  if (tmp26 !== tmp8Result12[0]) {
-    tmp8Result12[1](tmp26);
-    let num2;
-    if (stateFromStores != null) {
-      num2 = stateFromStores.flags;
+  const tmp8Result = stateFromStores(save.useState(tmp25), 2);
+  if (tmp25 !== tmp8Result[0]) {
+    tmp8Result[1](tmp25);
+    tmp16(tmp14);
+    const items2 = [];
+    HermesBuiltin.arraySpread(prop, 0);
+    tmp18(items2);
+    tmp23(null);
+    tmp12(null);
+  }
+  const tmp8Result7 = stateFromStores(save.useState(false), 2);
+  first2 = tmp8Result7[0];
+  closure_21 = tmp8Result7[1];
+  const tmp13 = stateFromStores(save.useState(tmp10), 2);
+  tmp14 = commit;
+  [tmp39, c22] = stateFromStores(save.useState(null), 2);
+  const tmp8Result8 = stateFromStores(save.useState(null), 2);
+  [tmp41, c23] = stateFromStores(save.useState(null), 2);
+  const tmp8Result10 = stateFromStores(save.useState(null), 2);
+  closure_24 = tmp8Result10[1];
+  closure_25 = obj5.useRef(0);
+  const tmp8Result9 = stateFromStores(save.useState(null), 2);
+  [tmp44, c26] = stateFromStores(save.useState(null), 2);
+  const tmp8Result11 = stateFromStores(save.useState(null), 2);
+  [tmp46, c27] = stateFromStores(save.useState(false), 2);
+  closure_28 = obj5.useRef(null);
+  closure_29 = obj5.useRef(false);
+  trimmed = str3.trim();
+  let tmp50 = tmp49;
+  if (null != stateFromStores && "guild" === stateFromStores.install_scope) {
+    tmp50 = null != arg1;
+  }
+  if ("all" === str) {
+    c31 = -1;
+    let first3 = null;
+    if (tmp51) {
+      first3 = tmp11[0];
+    }
+    num2 = undefined;
+    if (first3 != null) {
+      num2 = first3.flags;
+    }
+    if (num2 == null) {
+      let flags;
+      if (stateFromStores != null) {
+        flags = stateFromStores.flags;
+      }
+      num2 = flags;
     }
     if (num2 == null) {
       num2 = 0;
     }
-    tmp17(num2);
-    const items2 = [];
-    HermesBuiltin.arraySpread(prop, 0);
-    tmp19(items2);
-    tmp24(null);
-    tmp13(null);
-  }
-  const tmp8Result13 = changes(commit.useState(false), 2);
-  const first3 = tmp8Result13[0];
-  closure_19 = tmp8Result13[1];
-  const tmp14 = changes(commit.useState(tmp10), 2);
-  [tmp40, closure_20] = changes(commit.useState(null), 2);
-  const tmp8Result14 = changes(commit.useState(null), 2);
-  [tmp42, closure_21] = changes(commit.useState(null), 2);
-  const tmp8Result15 = changes(commit.useState(null), 2);
-  [tmp44, closure_22] = changes(commit.useState(null), 2);
-  const tmp8Result16 = changes(commit.useState(null), 2);
-  [tmp46, closure_23] = changes(commit.useState(null), 2);
-  const tmp8Result17 = changes(commit.useState(null), 2);
-  [tmp48, closure_24] = changes(commit.useState(false), 2);
-  closure_25 = obj4.useRef(null);
-  closure_26 = obj4.useRef(false);
-  const trimmed = str2.trim();
-  let tmp52 = tmp51;
-  if (null != stateFromStores && "guild" === stateFromStores.install_scope) {
-    tmp52 = null != arg1;
-  }
-  const tmp8Result18 = changes(commit.useState(false), 2);
-  const conjureProjectAccessSettings = require("ConjureUtils").getConjureProjectAccessSettings(flags);
-  let isGuildCollaboration = conjureProjectAccessSettings.isGuildCollaboration;
-  let shareLinksEnabled = first2;
-  if (first2 == null) {
-    shareLinksEnabled = tmp20.shareLinksEnabled;
-  }
-  let str3 = "public";
-  if (!conjureProjectAccessSettings.isPublic) {
-    let tmp54 = null;
-    if (null != shareLinksEnabled) {
-      let str4 = "collaborators";
-      if (shareLinksEnabled) {
-        str4 = "link";
+    closure_33 = tmp55;
+    const conjureProjectAccessSettings = tmp(tmp2[11]).getConjureProjectAccessSettings(tmp55);
+    let isGuildCollaboration = conjureProjectAccessSettings.isGuildCollaboration;
+    let shareLinksEnabled = first1;
+    if (first1 == null) {
+      shareLinksEnabled = tmp19.shareLinksEnabled;
+    }
+    let str4 = "public";
+    if (!conjureProjectAccessSettings.isPublic) {
+      let tmp57 = null;
+      if (null != shareLinksEnabled) {
+        let str5 = "collaborators";
+        if (shareLinksEnabled) {
+          str5 = "link";
+        }
+        tmp57 = str5;
       }
-      tmp54 = str4;
+      str4 = tmp57;
     }
-    str3 = tmp54;
-  }
-  let tmp55 = tmp50;
-  if (null != stateFromStores) {
-    tmp55 = null != first2;
-  }
-  if (tmp55) {
-    tmp55 = first2 !== tmp20.shareLinksEnabled;
-  }
-  closure_29 = tmp55;
-  closure_30 = tmp56;
-  let tmp57 = tmp50;
-  if (null != stateFromStores) {
-    let num4;
-    if (tmp12 != null) {
-      num4 = tmp12.flags;
+    let tmp58 = tmp48;
+    if (tmp48) {
+      tmp58 = null != first1;
     }
-    if (num4 == null) {
-      flags = undefined;
-      if (stateFromStores != null) {
-        flags = stateFromStores.flags;
-      }
-      num4 = flags;
+    if (tmp58) {
+      tmp58 = first1 !== tmp19.shareLinksEnabled;
     }
-    if (num4 == null) {
-      num4 = 0;
-    }
-    tmp57 = flags !== num4;
-  }
-  closure_31 = tmp57;
-  let tmp59 = tmp52;
-  if (tmp52) {
-    let roleIds;
-    if (tmp12 != null) {
-      roleIds = tmp12.roleIds;
+    closure_34 = tmp58;
+    closure_35 = tmp59;
+    roleIds = undefined;
+    if (first3 != null) {
+      roleIds = first3.roleIds;
     }
     if (roleIds == null) {
       roleIds = prop;
     }
-    tmp59 = !tmp(tmp2[11]).haveSameRoleIds(first1, roleIds);
-    const tmpResult2 = tmp(tmp2[11]);
-  }
-  closure_32 = tmp59;
-  let changed = tmp56;
-  if (!(null != stateFromStores && trimmed !== tmp10)) {
-    changed = tmp57;
-  }
-  if (!changed) {
-    changed = tmp55;
-  }
-  if (!changed) {
-    changed = tmp59;
-  }
-  if (!changed) {
-    changed = tmp6.changed;
-  }
-  let changed2 = changed;
-  if (!changed) {
-    changed2 = conjureLiveReloadSetting.changed;
-  }
-  if (!changed2) {
-    changed2 = conjureRequireHostApprovalSetting.changed;
-  }
-  const setIcon = tmp6.setIcon;
-  const setDescription = tmp6.setDescription;
-  const setChecked = conjureLiveReloadSetting.setChecked;
-  const setChecked2 = conjureRequireHostApprovalSetting.setChecked;
-  const items3 = [setIcon];
-  const items4 = [setDescription];
-  const callback = obj4.useCallback((channelId) => {
-    setIcon(channelId);
-    closure_1_22(null);
-  }, items3);
-  const callback1 = obj4.useCallback((description) => {
-    setDescription(description);
-    closure_1_22(null);
-  }, items4);
-  const callback2 = obj4.useCallback((arg0) => {
-    closure_1_10(arg0);
-    closure_1_20(null);
-    closure_1_22(null);
-  }, []);
-  const callback3 = obj4.useCallback((arg0, arg1) => {
-    closure_0 = arg0;
-    closure_1 = arg1;
-    closure_12((arg0) => {
-      if (closure_1) {
-        let tmp2 = arg0 | closure_0;
-      } else {
-        tmp2 = arg0 & ~closure_0;
-      }
-      return tmp2;
-    });
-    closure_1_21(null);
-    closure_1_22(null);
-  }, []);
-  const items5 = [setChecked];
-  const callback4 = obj4.useCallback((arg0) => {
-    closure_0 = arg0;
-    closure_12((arg0) => {
-      if ("public" === closure_0) {
-        let tmp3 = arg0 | closure_0(stateFromStores[12]).ConjureProjectFlags.PUBLIC;
-      } else {
-        tmp3 = arg0 & ~closure_0(stateFromStores[12]).ConjureProjectFlags.PUBLIC;
-      }
-      return tmp3;
-    });
-    let tmp3 = null;
-    if ("public" !== arg0) {
-      tmp3 = "link" === arg0;
+    let tmp61 = tmp48;
+    if (tmp48) {
+      tmp61 = (tmp55 ^ num2) & -1;
     }
-    closure_17(tmp3);
-    closure_1_22(null);
-  }, []);
-  const callback5 = obj4.useCallback((arg0) => {
-    setChecked(arg0);
-    closure_1_22(null);
-  }, items5);
-  const items6 = [arg1, stateFromStores];
-  const callback6 = obj4.useCallback(
-    save(function* () {
+    closure_37 = tmp61;
+    let tmp62 = "without_collaboration" !== str && tmp50;
+    if (tmp62) {
+      tmp62 = !tmp(tmp2[12]).haveSameRoleIds(selectedRoleIds, roleIds);
+      const tmpResult2 = tmp(tmp2[12]);
+    }
+    closure_38 = tmp62;
+    changed = tmp59;
+    if (!(null != stateFromStores && trimmed !== tmp10)) {
+      changed = tmp61;
+    }
+    if (!changed) {
+      changed = tmp58;
+    }
+    if (!changed) {
+      changed = tmp62;
+    }
+    if (!changed) {
+      changed = tmp6.changed;
+    }
+    changed2 = changed;
+    if (!changed) {
+      changed2 = conjureLiveReloadSetting.changed;
+    }
+    if (!changed2) {
+      changed2 = conjureRequireHostApprovalSetting.changed;
+    }
+    setIcon = tmp6.setIcon;
+    setDescription = tmp6.setDescription;
+    setChecked = conjureLiveReloadSetting.setChecked;
+    setChecked2 = conjureRequireHostApprovalSetting.setChecked;
+    const items3 = [setIcon];
+    const items4 = [setDescription];
+    const callback = obj5.useCallback((channelId) => {
+      setIcon(channelId);
+      closure_24(null);
+    }, items3);
+    const callback1 = obj5.useCallback((description) => {
+      setDescription(description);
+      closure_24(null);
+    }, items4);
+    const items5 = [num2];
+    const callback2 = obj5.useCallback((arg0) => {
+      _undefined(arg0);
+      _undefined2(null);
+      closure_24(null);
+    }, []);
+    shareLinksEnabled2 = tmp19.shareLinksEnabled;
+    const items6 = [num2, shareLinksEnabled2];
+    const callback3 = obj5.useCallback((arg0, arg1) => {
+      closure_0 = arg0;
+      closure_1 = arg1;
+      closure_14((value) => {
+        value = value.value;
+        if (closure_1) {
+          let tmp3 = value | closure_0;
+        } else {
+          tmp3 = value & ~closure_0;
+        }
+        return { mask: (value.mask & ~closure_0) | ((tmp3 ^ num2) & closure_0), value: tmp3 };
+      });
+      _undefined3(null);
+      closure_24(null);
+    }, items5);
+    const items7 = [setChecked];
+    const callback4 = obj5.useCallback((arg0) => {
+      closure_0 = arg0;
+      closure_14((value) => {
+        const PUBLIC = ConjureProjectTypes.ConjureProjectFlags.PUBLIC;
+        if ("public" === closure_0) {
+          let tmp2 = value.value | PUBLIC;
+        } else {
+          tmp2 = value.value & ~PUBLIC;
+        }
+        return { mask: (value.mask & ~PUBLIC) | ((tmp2 ^ num2) & PUBLIC), value: tmp2 };
+      });
+      let tmp3 = null;
+      if ("public" !== arg0) {
+        tmp3 = null;
+        if (("link" === arg0) !== shareLinksEnabled2) {
+          tmp3 = tmp4;
+        }
+      }
+      closure_19(tmp3);
+      closure_24(null);
+    }, items6);
+    const callback5 = obj5.useCallback((arg0) => {
+      setChecked(arg0);
+      closure_24(null);
+    }, items7);
+    const items8 = [arg1, stateFromStores];
+    callback6 = obj5.useCallback(
+      saveTimeoutMs(function* () {
+        if (c5 === 2) {
+          c5 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp6 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            const obj2 = { value, done: true };
+            return obj2;
+          } else {
+            return { value: "JSON", done: null };
+          }
+        } else {
+          try {
+            c5 = 2;
+            if (0 === c4) {
+              if (arg0 === 1) {
+                c5 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c5 = 3;
+                const obj4 = { value, done: true };
+                return obj4;
+              } else {
+                closure_1 = tmp3;
+                closure_0 = tmp7;
+                closure_128_0 = undefined;
+                closure_128_1 = undefined;
+                if (null != stateFromStores) {
+                  if (null != closure_1) {
+                    if (null != stateFromStores.preview_application_id) {
+                      if (ref.current !== closure_1) {
+                        if (
+                          !obj13.approvesConjureProjectPermissions(
+                            integrationStatus.getIntegrationStatus(stateFromStores.id),
+                          )
+                        ) {
+                          if (ref2.current) {
+                            c5 = 3;
+                            return { value: false, done: true };
+                          } else {
+                            ref2.current = true;
+                            _undefined(true);
+                            c3 = 1;
+                            c4 = 2;
+                            c5 = 1;
+                            const obj5 = {
+                              value: closure_0(tmp63[14]).fetchConjureAppInGuild(stateFromStores, closure_1),
+                              done: false,
+                            };
+                            return obj5;
+                          }
+                        }
+                        obj13 = closure_0(tmp63[13]);
+                      }
+                    }
+                  }
+                }
+                c5 = 3;
+                return { value: true, done: true };
+              }
+            } else if (1 === tmp7) {
+              c3 = 0;
+              closure_129_29.current = false;
+              closure_129_27(false);
+              throw tmp63;
+            } else if (2 === tmp7) {
+              if (arg0 === 1) {
+                c5 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c3 = 0;
+                closure_129_29.current = false;
+                closure_129_27(false);
+                c5 = 3;
+                const obj7 = { value, done: true };
+                return obj7;
+              } else {
+                closure_128_0 = value;
+                if (false !== closure_128_0) {
+                  if (true === closure_128_0) {
+                    closure_129_28.current = closure_129_1;
+                  }
+                  c3 = 0;
+                  closure_129_29.current = false;
+                  closure_129_27(false);
+                  c5 = 3;
+                  return { value: true, done: true };
+                } else {
+                  c4 = 3;
+                  c5 = 1;
+                  const obj8 = {
+                    value: closure_0(tmp63[15]).requestConjureInstallConsent(closure_129_4.id, closure_129_1),
+                    done: false,
+                  };
+                  return obj8;
+                }
+              }
+            } else if (3 === tmp7) {
+              if (arg0 === 1) {
+                c5 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c3 = 0;
+                closure_129_29.current = false;
+                closure_129_27(false);
+                c5 = 3;
+                const obj10 = { value, done: true };
+                return obj10;
+              } else {
+                c4 = 4;
+                c5 = 1;
+                const obj11 = {
+                  value: closure_0(tmp63[14]).fetchConjureAppInGuild(closure_129_4, closure_129_1),
+                  done: false,
+                };
+                return obj11;
+              }
+            } else if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              closure_129_29.current = false;
+              closure_129_27(false);
+              c5 = 3;
+              const obj12 = { value, done: true };
+              return obj12;
+            } else {
+              closure_128_1 = tmp71;
+              if (closure_128_1) {
+                closure_129_28.current = closure_129_1;
+              }
+              c3 = 0;
+              closure_129_29.current = false;
+              closure_129_27(false);
+              c5 = 3;
+              const obj = { value: closure_128_1, done: true };
+              return obj;
+            }
+          } catch (tmp63) {
+            if (tmp4 === c3) {
+              c5 = tmp2;
+              throw tmp63;
+            } else {
+              c4 = tmp;
+            }
+          }
+        }
+      }),
+      items8,
+    );
+    _require = saveTimeoutMs(function* (arg0) {
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -284,470 +487,450 @@ export default function useConjureProjectSettingsDraft(arg0, arg1) {
               throw value;
             } else if (arg0 === 2) {
               c5 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
+              const obj3 = { value, done: true };
+              return obj3;
             } else {
-              closure_1 = tmp3;
-              closure_0 = tmp7;
-              closure_128_0 = undefined;
-              closure_128_1 = undefined;
-              if (null != stateFromStores) {
-                if (null != closure_1) {
-                  if (null != stateFromStores.preview_application_id) {
-                    if (ref.current !== closure_1) {
-                      if (
-                        !obj13.approvesConjureProjectPermissions(
-                          integrationStatus.getIntegrationStatus(stateFromStores.id),
-                        )
-                      ) {
-                        if (ref2.current) {
-                          c5 = 3;
-                          return { value: false, done: true };
-                        } else {
-                          ref2.current = true;
-                          dependencyMap(true);
-                          c3 = 1;
-                          c4 = 2;
-                          c5 = 1;
-                          const obj5 = {
-                            value: closure_0(tmp63[14]).fetchConjureAppInGuild(stateFromStores, closure_1),
-                            done: false,
-                          };
-                          return obj5;
-                        }
-                      }
-                      obj13 = closure_0(tmp63[13]);
-                    }
-                  }
+              closure_2 = tmp3;
+              closure_1 = tmp7;
+              closure_129_0 = closure_0;
+              if (closure_0.length > closure_0(str[10]).MAX_PROJECT_COLLABORATOR_ROLES) {
+                const intl = closure_0(tmp29[16]).intl;
+                const obj4 = { max: closure_0(tmp29[10]).MAX_PROJECT_COLLABORATOR_ROLES };
+                _undefined3(intl.formatToPlainString(closure_1(tmp29[17])["dH7+/Z"], obj4));
+                c5 = 3;
+                return { value: false, done: true };
+              } else {
+                c3 = 1;
+                if (closure_0.some((item) => !closure_1_15.includes(item))) {
+                  c4 = 2;
+                  c5 = 1;
+                  const obj5 = { value: callback6(), done: false };
+                  return obj5;
                 }
               }
-              c5 = 3;
-              return { value: true, done: true };
             }
           } else if (1 === tmp7) {
             c3 = 0;
-            closure_129_26.current = false;
-            closure_129_24(false);
-            throw tmp63;
-          } else if (2 === tmp7) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 0;
-              closure_129_26.current = false;
-              closure_129_24(false);
-              c5 = 3;
-              const obj7 = { value, done: true };
-              return obj7;
-            } else {
-              closure_128_0 = value;
-              if (false !== closure_128_0) {
-                if (true === closure_128_0) {
-                  closure_129_25.current = closure_129_1;
-                }
-                c3 = 0;
-                closure_129_26.current = false;
-                closure_129_24(false);
-                c5 = 3;
-                return { value: true, done: true };
-              } else {
-                c4 = 3;
-                c5 = 1;
-                const obj8 = {
-                  value: closure_0(tmp63[15]).requestConjureInstallConsent(closure_129_2.id, closure_129_1),
-                  done: false,
-                };
-                return obj8;
-              }
-            }
-          } else if (3 === tmp7) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 0;
-              closure_129_26.current = false;
-              closure_129_24(false);
-              c5 = 3;
-              const obj10 = { value, done: true };
-              return obj10;
-            } else {
-              c4 = 4;
-              c5 = 1;
-              const obj11 = {
-                value: closure_0(tmp63[14]).fetchConjureAppInGuild(closure_129_2, closure_129_1),
-                done: false,
-              };
-              return obj11;
-            }
+            c5 = 3;
+            return { value: false, done: true };
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
-            closure_129_26.current = false;
-            closure_129_24(false);
             c5 = 3;
-            const obj12 = { value, done: true };
-            return obj12;
-          } else {
-            closure_128_1 = tmp71;
-            if (closure_128_1) {
-              closure_129_25.current = closure_129_1;
-            }
-            c3 = 0;
-            closure_129_26.current = false;
-            closure_129_24(false);
-            c5 = 3;
-            const obj = { value: closure_128_1, done: true };
+            const obj = { value, done: true };
             return obj;
+          } else if (!value) {
+            c3 = 0;
+            c5 = 3;
+            return { value: false, done: true };
           }
-        } catch (tmp63) {
+          c3 = 0;
+          closure_1_16(closure_129_0);
+          _undefined3(null);
+          closure_1_24(null);
+          c5 = 3;
+          return { value: true, done: true };
+        } catch (tmp21) {
           if (tmp4 === c3) {
             c5 = tmp2;
-            throw tmp63;
+            throw tmp21;
           } else {
             c4 = tmp;
           }
         }
       }
-    }),
-    items6,
-  );
-  _require = save(function* (arg0) {
-    if (c4 === 2) {
-      c4 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp5 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+    });
+    const items9 = [callback6, selectedRoleIds];
+    const items10 = [roleIds];
+    const callback7 = obj5.useCallback(function () {
+      const self = this;
+      const apply = closure_0.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
-        return { value: "JSON", done: null };
+        applyArgumentsResult = apply(self, arguments);
       }
-    } else {
-      try {
-        c4 = 2;
-        if (0 === c2) {
+      return applyArgumentsResult;
+    }, items9);
+    const items11 = [setChecked2];
+    const callback8 = obj5.useCallback(() => {
+      closure_14(closure_7);
+      items = [...roleIds];
+      closure_16(items);
+      _undefined3(null);
+    }, items10);
+    const callback9 = obj5.useCallback((arg0) => {
+      setChecked2(arg0);
+      _undefined4(null);
+    }, items11);
+    const items12 = [
+      commit,
+      iter,
+      (num2 & ~iter.mask) | (iter.value & iter.mask),
+      tmp61,
+      arg1,
+      changed2,
+      changes,
+      null != stateFromStores && trimmed !== tmp10,
+      -1,
+      stateFromStores,
+      arg0,
+      changed,
+      tmp62,
+      save2,
+      save,
+      saveTimeoutMs,
+      first2,
+      str,
+      selectedRoleIds,
+      tmp19,
+      tmp58,
+      first1,
+      trimmed,
+    ];
+    const obj6 = {
+      iconURL: null,
+      description: null,
+      liveReload: null,
+      hostApproval: null,
+      name: null,
+      nameError: null,
+      nameChanged: null,
+      sharingMode: null,
+      sharingOptions: null,
+      canChangeSharing: null,
+      isGuildCollaboration: null,
+      selectedRoleIds: null,
+      showsManageServerDefault: null,
+      supportsVisibility: null,
+      supportsCollaboration: null,
+      supportsCollaboratorRoles: null,
+      checkingAppInGuild: null,
+      saving: null,
+      selectionError: null,
+      saveError: null,
+      experimentalError: null,
+      canSave: null,
+      handleIconChange: null,
+      handleNameChange: null,
+      handleDescriptionChange: null,
+      handleFlagChange: null,
+      handleSharingModeChange: null,
+      handleLiveReloadChange: null,
+      handleRoleSelectionChange: null,
+      flagsChanged: null,
+      rolesChanged: null,
+      revertCollaboration: null,
+      ensureAppInGuild: null,
+      handleRequireHostApprovalChange: null,
+      submit: null,
+    };
+    ({ iconURL: obj8.iconURL, description: obj8.description } = tmp6);
+    obj6.liveReload = conjureLiveReloadSetting;
+    obj6.hostApproval = conjureRequireHostApprovalSetting;
+    obj6.name = str3;
+    obj6.nameError = tmp39;
+    obj6.nameChanged = null != stateFromStores && trimmed !== tmp10;
+    obj6.sharingMode = str4;
+    obj6.sharingOptions = memo;
+    let tmp75 = tmp48;
+    const callback10 = obj5.useCallback(
+      saveTimeoutMs(function* () {
+        if (c6 === 2) {
+          c6 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp8 === 3) {
           if (arg0 === 1) {
-            c4 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj2 = { value, done: true };
+            return obj2;
           } else {
-            closure_129_0 = closure_0;
-            closure_129_1 = undefined;
-            if (closure_0.length > closure_0(stateFromStores[12]).MAX_PROJECT_COLLABORATOR_ROLES) {
-              const intl = closure_0(stateFromStores[16]).intl;
-              const obj4 = { max: closure_0(stateFromStores[12]).MAX_PROJECT_COLLABORATOR_ROLES };
-              closure_1_21(intl.formatToPlainString(tmp16(stateFromStores[17])["dH7+/Z"], obj4));
-            } else {
-              function apply() {
-                closure_2_14(closure_1_0);
-                closure_2_21(null);
-                closure_2_22(null);
-              }
-              closure_129_1 = apply;
-              if (closure_0.some((item) => !closure_1_13.includes(item))) {
-                c3 = 1;
-                c2 = 2;
-                c4 = 1;
-                const obj5 = { value: callback6(), done: false };
-                return obj5;
+            return { value: "JSON", done: null };
+          }
+        } else {
+          try {
+            c6 = 2;
+            if (0 === c5) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c6 = 3;
+                const obj3 = { value, done: true };
+                return obj3;
               } else {
-                apply();
-              }
-            }
-          }
-        } else {
-          if (1 === tmp6) {
-            c3 = 0;
-          } else if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 !== 2) {
-            if (value) {
-              closure_129_1();
-            }
-            c3 = 0;
-          }
-          c3 = 0;
-          c4 = 3;
-          const obj = { value, done: true };
-          return obj;
-        }
-        c4 = 3;
-      } catch (tmp15) {
-        if (tmp3 === c3) {
-          c4 = tmp2;
-          throw tmp15;
-        } else {
-          c2 = tmp;
-        }
-      }
-    }
-  });
-  const items7 = [callback6, first1];
-  const items8 = [setChecked2];
-  const callback7 = obj4.useCallback(function () {
-    const self = this;
-    const apply = closure_0.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-    } else {
-      applyArgumentsResult = apply(self, arguments);
-    }
-    return applyArgumentsResult;
-  }, items7);
-  const callback8 = obj4.useCallback((arg0) => {
-    setChecked2(arg0);
-    closure_1_23(null);
-  }, items8);
-  const items9 = [
-    commit,
-    flags,
-    tmp57,
-    arg1,
-    changed2,
-    changes,
-    isGuildCollaboration,
-    null != stateFromStores && trimmed !== tmp10,
-    stateFromStores,
-    arg0,
-    changed,
-    tmp59,
-    save2,
-    save,
-    first3,
-    first1,
-    tmp20,
-    tmp55,
-    first2,
-    trimmed,
-  ];
-  let obj5 = {
-    iconURL: tmp6.iconURL,
-    description: tmp6.description,
-    liveReload: conjureLiveReloadSetting,
-    hostApproval: conjureRequireHostApprovalSetting,
-    name: str2,
-    nameError: tmp40,
-    nameChanged: null != stateFromStores && trimmed !== tmp10,
-    sharingMode: str3,
-    sharingOptions: memo,
-    canChangeSharing: null,
-    isGuildCollaboration: null,
-    selectedRoleIds: null,
-    showsManageServerDefault: null,
-    supportsVisibility: null,
-    supportsCollaboration: null,
-    supportsCollaboratorRoles: null,
-    checkingAppInGuild: null,
-    saving: null,
-    selectionError: null,
-    saveError: null,
-    experimentalError: null,
-    canSave: null,
-    handleIconChange: null,
-    handleNameChange: null,
-    handleDescriptionChange: null,
-    handleFlagChange: null,
-    handleSharingModeChange: null,
-    handleLiveReloadChange: null,
-    handleRoleSelectionChange: null,
-    ensureAppInGuild: null,
-    handleRequireHostApprovalChange: null,
-    submit: null,
-  };
-  let tmp71 = tmp50;
-  const callback9 = obj4.useCallback(
-    save(function* () {
-      if (c4 === 2) {
-        c4 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp7 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          const obj4 = { value, done: true };
-          return obj4;
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          c4 = 2;
-          if (0 === guild_id) {
-            if (arg0 === 1) {
-              c4 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 3;
-              const obj5 = { value, done: true };
-              return obj5;
-            } else {
-              if (null != stateFromStores) {
-                if (changed2) {
-                  if (!first3) {
-                    let result = null;
-                    if (closure_30) {
-                      result = tmp4(tmp87[18]).conjureProjectNameError(trimmed);
-                      const obj2 = tmp4(tmp87[18]);
+                closure_129_1 = undefined;
+                closure_129_2 = undefined;
+                closure_129_3 = undefined;
+                closure_129_4 = undefined;
+                value = undefined;
+                closure_129_0 = function _saveRecord() {
+                  const self = this;
+                  const tmp = saveTimeoutMs(function* () {
+                    closure_2 = tmp2;
+                    project = project.getProject(closure_0);
+                    closure_0 = project;
+                    if (project == null) {
+                      closure_0 = c4;
                     }
-                    if (null != result) {
-                      nativeID(result);
-                      c4 = 3;
-                      return { value: "project", done: true };
+                    if ("all" === closure_2) {
+                      let tmp14 = closure_1_33;
                     } else {
-                      const obj6 = {};
-                      const merged = Object.assign(changes);
-                      if (closure_30) {
-                        obj6.name = trimmed;
+                      let flags;
+                      if (tmp8 != null) {
+                        flags = tmp8.flags;
                       }
-                      let tmp43 = closure_31;
-                      if (closure_31) {
-                        obj6.flags = flags;
+                      let guild_id = flags;
+                      if (flags == null) {
+                        guild_id = 0;
                       }
-                      if (closure_29) {
-                        obj6.share_links_enabled = first2;
+                      tmp14 = (guild_id & ~closure_1_31) | (closure_1_33 & closure_1_31);
+                    }
+                    closure_130_0 = tmp14;
+                    const obj5 = {};
+                    const merged = Object.assign(closure_1_6);
+                    if (closure_1_35) {
+                      obj5.name = name;
+                    }
+                    let tmp20 = closure_1_37;
+                    if (closure_1_37) {
+                      obj5.flags = tmp14;
+                    }
+                    if (closure_1_34) {
+                      obj5.share_links_enabled = share_links_enabled;
+                    }
+                    let tmp23 = closure_1_38;
+                    if (closure_1_38) {
+                      items = [];
+                      HermesBuiltin.arraySpread(closure_1_15, 0);
+                      obj5.collaborator_role_ids = items.sort();
+                    }
+                    if (tmp20) {
+                      tmp20 = tmp14 & closure_1_31 & closure_2_0(5388).ConjureProjectFlags.GUILD_COLLABORATION;
+                    }
+                    if (closure_0 != null) {
+                      guild_id = tmp8.guild_id;
+                    }
+                    let tmp32 = null == guild_id;
+                    if (tmp32) {
+                      tmp32 = null != guild_id;
+                    }
+                    if (tmp32) {
+                      if (!tmp23) {
+                        tmp23 = tmp20;
                       }
-                      let tmp47 = closure_32;
-                      if (closure_32) {
-                        items = [];
-                        HermesBuiltin.arraySpread(first1, 0);
-                        obj6.collaborator_role_ids = items.sort();
+                      tmp32 = tmp23;
+                    }
+                    if (tmp32) {
+                      obj5.guild_id = guild_id;
+                    }
+                    yield closure_2_0(7774).updateProjectSettings(closure_0, obj5);
+                    return closure_130_0;
+                  });
+                  closure_0 = tmp;
+                  const apply = tmp.apply;
+                  if (typeof apply === "unknown") {
+                    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                  } else {
+                    applyArgumentsResult = apply(self, arguments);
+                  }
+                  return applyArgumentsResult;
+                };
+                if (null != stateFromStores) {
+                  if (changed2) {
+                    if (!first2) {
+                      let result = null;
+                      if (closure_35) {
+                        result = _null(tmp4[18]).conjureProjectNameError(trimmed);
+                        const obj4 = _null(tmp4[18]);
                       }
-                      let tmp51 = null == tmp106.guild_id;
-                      if (tmp51) {
-                        tmp51 = null != guild_id;
-                      }
-                      if (tmp51) {
-                        if (!tmp47) {
-                          if (tmp43) {
-                            tmp43 = isGuildCollaboration;
+                      if (null != result) {
+                        _undefined2(result);
+                        c6 = 3;
+                        return { value: "project", done: true };
+                      } else {
+                        closure_21(true);
+                        closure_24(null);
+                        _undefined4(null);
+                        const sum = ref.current + 1;
+                        ref.current = sum;
+                        closure_129_1 = sum;
+                        c4 = 2;
+                        if (changed) {
+                          const result1 = _null(tmp4[20]).queueConjureProjectSave(closure_0, function saveRecord() {
+                            const self = this;
+                            const apply = closure_0.apply;
+                            if (typeof apply === "unknown") {
+                              let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                            } else {
+                              applyArgumentsResult = apply(self, arguments);
+                            }
+                            return applyArgumentsResult;
+                          });
+                          closure_129_2 = result1;
+                          let obj5 = _null(tmp4[20]);
+                          _null = saveTimeoutMs;
+                          if (saveTimeoutMs == null) {
+                            _null = null;
                           }
-                          tmp47 = tmp43;
+                          c5 = 3;
+                          c6 = 1;
+                          const obj7 = { value: _null(tmp4[21]).awaitConjureSaveAnswer(result1, _null), done: false };
+                          return obj7;
                         }
-                        tmp51 = tmp47;
-                      }
-                      if (tmp51) {
-                        obj6.guild_id = guild_id;
-                      }
-                      closure_19(true);
-                      experimental_accessibilityOrder(null);
-                      set(null);
-                      c3 = 2;
-                      if (changed) {
-                        guild_id = 3;
-                        c4 = 1;
-                        const obj7 = { value: tmp4(tmp87[19]).updateProjectSettings(tmp4, obj6), done: false };
-                        return obj7;
                       }
                     }
                   }
                 }
+                c6 = 3;
+                return { value: null, done: true };
               }
-              c4 = 3;
-              return { value: null, done: true };
+            } else if (1 === tmp9) {
+              c4 = 0;
+              closure_130_21(false);
+              throw closure_3;
+            } else if (2 === tmp9) {
+              c4 = 1;
+              const intl2 = _null(tmp4[16]).intl;
+              closure_130_24(intl2.string(tmp6(tmp4[17])["9JPr8h"]));
+              c4 = 0;
+              closure_130_21(false);
+              c6 = 3;
+              return { value: "project", done: true };
+            } else if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 0;
+              closure_130_21(false);
+              c6 = 3;
+              const obj8 = { value, done: true };
+              return obj8;
+            } else {
+              closure_129_3 = value;
+              if (closure_129_3.answered) {
+                value = closure_129_3.value;
+                closure_130_10(closure_130_30);
+                const obj9 = { flags: value, roleIds: null };
+                items = [];
+                HermesBuiltin.arraySpread(closure_130_15, 0);
+                obj9.roleIds = items;
+                closure_130_11(obj9);
+                closure_130_14(commit);
+                if (null != closure_130_18) {
+                  closure_130_17.setShareLinksEnabled(closure_130_18);
+                }
+                closure_130_19(null);
+                closure_130_7();
+              } else {
+                const items1 = [];
+                HermesBuiltin.arraySpread(closure_130_15, 0);
+                closure_129_4 = items1;
+                const result2 = _null(tmp4[21]).handleLateConjureSave(closure_129_2, (flags) => {
+                  if (ref.current === closure_1_1) {
+                    closure_2_10(trimmed);
+                    const obj = { flags, roleIds };
+                    closure_2_11(obj);
+                    closure_2_14((arg0) => {
+                      let tmp = arg0;
+                      if (arg0 === closure_1_13) {
+                        tmp = closure_2_7;
+                      }
+                      return tmp;
+                    });
+                    if (null != first1) {
+                      shareLinksEnabled.setShareLinksEnabled(tmp19);
+                    }
+                    closure_2_19((arg0) => {
+                      let tmp = null;
+                      if (arg0 !== closure_1_18) {
+                        tmp = arg0;
+                      }
+                      return tmp;
+                    });
+                    commit(c6);
+                    closure_2_24(null);
+                  }
+                });
+                const intl = _null(tmp4[16]).intl;
+                closure_130_24(intl.string(tmp6(tmp4[17])["9JPr8h"]));
+                c4 = 0;
+                closure_130_21(false);
+                c6 = 3;
+                return { value: "project", done: true };
+              }
             }
-          } else if (1 === tmp8) {
-            c3 = 0;
-            closure_128_19(false);
-            throw tmp87;
-          } else if (2 === tmp8) {
-            c3 = 1;
-            const intl = tmp4(tmp87[16]).intl;
-            closure_128_22(intl.string(guild_id(tmp87[17])["9JPr8h"]));
-            c3 = 0;
-            closure_128_19(false);
-            c4 = 3;
-            return { value: "project", done: true };
-          } else if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 0;
-            closure_128_19(false);
-            c4 = 3;
-            const obj = { value, done: true };
-            return obj;
-          } else {
-            closure_128_8(closure_128_27);
-            const obj8 = { flags: closure_128_11, roleIds: null };
-            const items1 = [];
-            HermesBuiltin.arraySpread(closure_128_13, 0);
-            obj8.roleIds = items1;
-            closure_128_9(obj8);
-            if (null != closure_128_16) {
-              closure_128_15.setShareLinksEnabled(closure_128_16);
+            if (closure_130_5()) {
+              if (!closure_130_8()) {
+                const intl4 = _null(tmp4[16]).intl;
+                closure_130_26(intl4.string(tmp6(tmp4[17])["9JPr8h"]));
+                const str2 = "experimental";
+              }
+            } else {
+              const intl3 = _null(tmp4[16]).intl;
+              closure_130_24(intl3.string(tmp6(tmp4[17]).XzkNBw));
             }
-            closure_128_17(null);
-            closure_128_5();
-          }
-          if (closure_128_3()) {
-            if (!closure_128_6()) {
-              const intl3 = tmp4(tmp87[16]).intl;
-              closure_128_23(intl3.string(guild_id(tmp87[17])["9JPr8h"]));
-              const str2 = "experimental";
+            c4 = 0;
+            closure_130_21(false);
+            c6 = 3;
+          } catch (tmp104) {
+            closure_3 = tmp104;
+            if (tmp5 === c4) {
+              c6 = tmp3;
+              throw tmp104;
+            } else if (tmp2 === tmp106) {
+              c5 = tmp2;
+            } else {
+              c5 = tmp;
             }
-          } else {
-            const intl2 = tmp4(tmp87[16]).intl;
-            closure_128_22(intl2.string(guild_id(tmp87[17]).XzkNBw));
-          }
-          c3 = 0;
-          closure_128_19(false);
-          c4 = 3;
-        } catch (tmp87) {
-          if (tmp5 === c3) {
-            c4 = tmp3;
-            throw tmp87;
-          } else if (tmp2 === tmp89) {
-            guild_id = tmp2;
-          } else {
-            guild_id = tmp;
           }
         }
-      }
-    }),
-    items9,
-  );
-  if (null != stateFromStores) {
-    tmp71 = null != tmp20.shareLinksEnabled || tmp20.loadFailed;
-    const tmp72 = null != tmp20.shareLinksEnabled || tmp20.loadFailed;
+      }),
+      items12,
+    );
+    if (tmp48) {
+      tmp75 = null != tmp19.shareLinksEnabled || tmp19.loadFailed;
+      const tmp76 = null != tmp19.shareLinksEnabled || tmp19.loadFailed;
+    }
+    obj6.canChangeSharing = tmp75;
+    obj6.isGuildCollaboration = isGuildCollaboration;
+    obj6.selectedRoleIds = selectedRoleIds;
+    if (isGuildCollaboration) {
+      isGuildCollaboration = 0 === selectedRoleIds.length;
+    }
+    obj6.showsManageServerDefault = isGuildCollaboration;
+    obj6.supportsVisibility = tmp48;
+    obj6.supportsCollaboration = tmp49;
+    obj6.supportsCollaboratorRoles = tmp50;
+    obj6.checkingAppInGuild = tmp46;
+    obj6.saving = first2;
+    obj6.selectionError = tmp41;
+    obj6.saveError = tmp8Result10[0];
+    obj6.experimentalError = tmp44;
+    if (changed2) {
+      changed2 = "" !== trimmed;
+    }
+    obj6.canSave = changed2;
+    obj6.handleIconChange = callback;
+    obj6.handleNameChange = callback2;
+    obj6.handleDescriptionChange = callback1;
+    obj6.handleFlagChange = callback3;
+    obj6.handleSharingModeChange = callback4;
+    obj6.handleLiveReloadChange = callback5;
+    obj6.handleRoleSelectionChange = callback7;
+    obj6.flagsChanged = tmp61;
+    obj6.rolesChanged = tmp62;
+    obj6.revertCollaboration = callback8;
+    obj6.ensureAppInGuild = callback6;
+    obj6.handleRequireHostApprovalChange = callback9;
+    obj6.submit = callback10;
+    return obj6;
+  } else if ("collaboration" === str) {
+    let GUILD_COLLABORATION = tmp(tmp2[10]).ConjureProjectFlags.GUILD_COLLABORATION;
+  } else {
+    GUILD_COLLABORATION = ~tmp(tmp2[10]).ConjureProjectFlags.GUILD_COLLABORATION;
   }
-  obj5.canChangeSharing = tmp71;
-  obj5.isGuildCollaboration = isGuildCollaboration;
-  obj5.selectedRoleIds = first1;
-  if (isGuildCollaboration) {
-    isGuildCollaboration = 0 === first1.length;
-  }
-  obj5.showsManageServerDefault = isGuildCollaboration;
-  obj5.supportsVisibility = null != stateFromStores;
-  obj5.supportsCollaboration = null != stateFromStores && "guild" === stateFromStores.install_scope;
-  obj5.supportsCollaboratorRoles = tmp52;
-  obj5.checkingAppInGuild = tmp48;
-  obj5.saving = first3;
-  obj5.selectionError = tmp42;
-  obj5.saveError = tmp44;
-  obj5.experimentalError = tmp46;
-  if (changed2) {
-    changed2 = "" !== trimmed;
-  }
-  obj5.canSave = changed2;
-  obj5.handleIconChange = callback;
-  obj5.handleNameChange = callback2;
-  obj5.handleDescriptionChange = callback1;
-  obj5.handleFlagChange = callback3;
-  obj5.handleSharingModeChange = callback4;
-  obj5.handleLiveReloadChange = callback5;
-  obj5.handleRoleSelectionChange = callback7;
-  obj5.ensureAppInGuild = callback6;
-  obj5.handleRequireHostApprovalChange = callback8;
-  obj5.submit = callback9;
-  return obj5;
 }

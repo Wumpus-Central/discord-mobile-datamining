@@ -2,7 +2,9 @@
 import router_utils from "../../routing/router_utils.tsx";
 import ConjureActionCreators from "../projects/ConjureActionCreators.tsx";
 import transitionToGuild from "../../routing/transitionToGuild.native.tsx";
+import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup.tsx";
 import conjurePreviewModes from "../preview/conjurePreviewModes.tsx";
+import ConjureServerWidgetActionCreators from "../server_widgets/ConjureServerWidgetActionCreators.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 
@@ -373,10 +375,16 @@ export function publishConjureCopy() {
   }
   return applyArgumentsResult;
 }
-export function openConjureCopy(guildId, appChannelId) {
+export function openConjureCopy(projectId, guildId, appChannelId, openOwnProfileWidgets) {
   if (null != appChannelId) {
     router_utils.transitionTo(Routes.CHANNEL(guildId, appChannelId));
   } else {
     transitionToGuild.transitionToGuild(guildId);
+    if (obj2.hasProfileWidget(ConjureProjectStore.getProject(projectId))) {
+      const conjureServerProfileWidgets = ConjureServerWidgetActionCreators.fetchConjureServerProfileWidgets();
+      openOwnProfileWidgets(guildId);
+      const tmp2Result = ConjureServerWidgetActionCreators;
+    }
+    obj2 = useConjureCopyWidgetSetup;
   }
 }

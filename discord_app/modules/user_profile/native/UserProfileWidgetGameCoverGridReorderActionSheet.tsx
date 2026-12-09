@@ -1,7 +1,7 @@
 // discord_app/modules/user_profile/native/UserProfileWidgetGameCoverGridReorderActionSheet.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import DragHandle from "../../../design/components/DragHandle/native/DragHandle.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/06970_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/06984_LegacyBaseButton.js";
 import useUserProfileWidgetsDefault from "../hooks/useUserProfileWidgets.tsx";
 import WidgetUtils from "../WidgetUtils.tsx";
 import useGameCoverLayoutDefault from "useGameCoverLayout.tsx";
@@ -11,12 +11,12 @@ import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDra
 import noop from "../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
-const UserProfileWidgetGameReorderGridDefault = tmp4(14933);
+const UserProfileWidgetGameReorderGridDefault = tmp4(14958);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { dragHandle: { position: "absolute", top: nativeDefault.space.PX_8, start: 0 } };
 let closure_9 = createStyles.createStyles(obj);
 let closure_10 = noop.memo(function ReorderableGameCover(arg0) {
@@ -72,7 +72,7 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
   let obj = widgetType(504);
   ({ isMeasured, coverWidth, ref, onLayout, columns } = useGameCoverLayoutDefault());
   const tmp7 = useGameCoverLayoutDefault();
-  const animatedRef = widgetType(1658).useAnimatedRef();
+  const animatedRef = widgetType(1659).useAnimatedRef();
   const items2 = [widgetType];
   const callback = noop.useCallback((items) => WidgetUtils.setGameOrderInWidget(widgetType, items), items2);
   const callback1 = noop.useCallback(
@@ -80,7 +80,7 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
     [],
   );
   const obj3 = { dismissAccessibilityLabel: null, returnFocusRef: null, scrollRef: null, children: null };
-  const obj2 = widgetType(1658);
+  const obj2 = widgetType(1659);
   const intl = widgetType(1113).intl;
   obj3.dismissAccessibilityLabel = intl.string(widgetType(1113).t.rnh54p);
   obj3.returnFocusRef = widgetType.returnFocusRef;
@@ -91,8 +91,8 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
       gameIds: memo,
       columns,
       itemWidth: coverWidth,
-      itemHeight: coverWidth / tmp(14882).GAME_COVER_ASPECT_RATIO,
-      gap: tmp(14882).GAME_COVER_GRID_GAP,
+      itemHeight: coverWidth / tmp(14907).GAME_COVER_ASPECT_RATIO,
+      gap: tmp(14907).GAME_COVER_GRID_GAP,
       scrollRef: animatedRef,
       onCommitOrder: callback,
       renderGame: callback1,

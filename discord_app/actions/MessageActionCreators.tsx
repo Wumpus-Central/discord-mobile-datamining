@@ -8,7 +8,7 @@ import HelpdeskUtilsDefault from "../utils/HelpdeskUtils.tsx";
 import AppAnalyticsUtilsDefault from "../modules/app_analytics/AppAnalyticsUtils.tsx";
 import InviteCodeUtils from "../modules/instant_invite/InviteCodeUtils.tsx";
 import InviteTypeUtils from "../modules/instant_invite/InviteTypeUtils.tsx";
-import _mod5964 from "module_5964" /* 5964 */;
+import _mod5978 from "module_5978" /* 5978 */;
 import UploadUtils from "../utils/UploadUtils.tsx";
 import ExplicitMediaRedactionUtils from "../modules/explicit_media_redaction/ExplicitMediaRedactionUtils.tsx";
 import StreamerApplicationSelectors from "../modules/go_live/utils/StreamerApplicationSelectors.tsx";
@@ -180,15 +180,15 @@ function trackInvite(channelId) {
   }
   tmp8 = null != id1 && result1;
 }
-const claimClipMessageNotice = fn(6013).claimClipMessageNotice;
-const ReferencedMessageState = fn(8376).ReferencedMessageState;
-const SlowmodeType = fn(9917).SlowmodeType;
+const claimClipMessageNotice = fn(6027).claimClipMessageNotice;
+const ReferencedMessageState = fn(8392).ReferencedMessageState;
+const SlowmodeType = fn(9933).SlowmodeType;
 const Constants = fn(1071);
 const AbortCodes = Constants.AbortCodes;
 ({ AnalyticEvents: closure_28, Endpoints: closure_29, Permissions, ChannelTypes: closure_30, LoggingInviteTypes: closure_31, SendTypes: closure_32, InviteStates: items, MessageFlags: closure_34, MAX_MESSAGES_FOR_JUMP: closure_35, MessageTypes: closure_36, AllowedMentionTypes: closure_37, HelpdeskArticles: closure_38, MarketingURLs: closure_39, MessageReferenceTypes: closure_40, LOCAL_BOT_ID: closure_41, NON_USER_BOT_DISCRIMINATOR: closure_42, MessageStates: closure_43, ActivityActionTypes: closure_44 } = Constants);
-const LinkType = fn(11501).LinkType;
-const GuildTemplateStates = fn(6016).GuildTemplateStates;
-const MessageConstants = fn(5194);
+const LinkType = fn(11521).LinkType;
+const GuildTemplateStates = fn(6030).GuildTemplateStates;
+const MessageConstants = fn(5209);
 ({ FileUploadErrorTypes: closure_47, MessageSendLocation: closure_48 } = MessageConstants);
 const MediaPlayerManager = fn(17).NativeModules.MediaPlayerManager;
 const logger = new LoggerDefault("MessageActionCreators");
@@ -397,7 +397,7 @@ let obj17 = {
     const channel = ChannelStore.getChannel(channelId);
     if (null != channel) {
       let obj = { isDM: channel.isDM(), isGDM: channel.isGroupDM() };
-      const match = _mod5964.match(obj);
+      const match = _mod5978.match(obj);
       const withResult = match.with({ isDM: true }, () => {
         const obj = { message: null, messageName: "BOT_DM_EXPLICIT_CONTENT" };
         const intl = require("util").intl;
@@ -557,7 +557,7 @@ let obj17 = {
             closure_128_0 = value;
             if (closure_128_0.body.length > 0) {
               dependencyMap = 3;
-              const obj7 = { value: v0(6119).createMessageRecord(closure_128_0.body[0]), done: true };
+              const obj7 = { value: v0(6133).createMessageRecord(closure_128_0.body[0]), done: true };
               return obj7;
             } else {
               dependencyMap = 3;
@@ -616,7 +616,7 @@ let obj17 = {
         const tmp6Result = before(tmp5[57]);
         before(tmp5[57]).commit(start);
         const tmp6Result3 = before(tmp5[57]);
-        before(tmp5[47]).dispatch({ type: "LOAD_MESSAGES" });
+        before(tmp5[43]).dispatch({ type: "LOAD_MESSAGES" });
         let messageId;
         if (jump != null) {
           messageId = jump.messageId;
@@ -726,13 +726,13 @@ let obj17 = {
             return true;
           }, () => {
             logger.log("Failed to fetch messages for " + channelId);
-            DispatcherDefault.dispatch({ type: "LOAD_MESSAGES_FAILURE", channelId });
+            DispatcherDefault.dispatch({ type: "LOAD_MESSAGES_FAILURE", channelId, jump });
             return false;
           });
         } else {
           throw new TypeError("Trying to call a non-function");
         }
-        const tmp6Result4 = before(tmp5[47]);
+        const tmp6Result4 = before(tmp5[43]);
       }
     }
   },
@@ -774,9 +774,9 @@ let obj17 = {
               closure_128_3 = undefined;
               basicChannel = basicChannel.getBasicChannel(closure_0);
               closure_128_0 = basicChannel;
-              const orCreate = tmp2(6506).getOrCreate(closure_0);
-              const obj13 = tmp2(6506);
-              const databaseResult = tmp2(5067).database();
+              const orCreate = tmp2(6520).getOrCreate(closure_0);
+              const obj13 = tmp2(6520);
+              const databaseResult = tmp2(5082).database();
               closure_128_1 = databaseResult;
               if (null != databaseResult) {
                 if (null != basicChannel) {
@@ -790,14 +790,14 @@ let obj17 = {
                       }
                       c2 = 1;
                       dependencyMap = 1;
-                      const obj10 = { value: num2(5087).tryLoadAsync(async () => closure_1(closure_3[61]).load(closure_1_1, num2, limit)), done: false };
+                      const obj10 = { value: num2(5102).tryLoadAsync(async () => closure_1(closure_3[61]).load(closure_1_1, num2, limit)), done: false };
                       return obj10;
                     }
                     dependencyMap = 3;
                   }
                 }
               }
-              const obj14 = tmp2(5067);
+              const obj14 = tmp2(5082);
               tmp2(9).addLocalMessages(closure_0, -1);
               const obj7 = tmp2(9);
             }
@@ -825,7 +825,7 @@ let obj17 = {
                 tmp30 = closure_128_2.connectionId === GatewayConnectionStore.lastTimeConnectedChanged();
               }
               closure_128_3 = tmp30;
-              const obj3 = tmp2(9704);
+              const obj3 = tmp2(9720);
               const result = obj3.recordChannelFetchedLocal(closure_129_0, closure_129_1, closure_129_2, closure_129_3, closure_129_4, closure_128_2.messages);
               const obj12 = { type: "LOCAL_MESSAGES_LOADED", guildId: closure_128_0.guild_id, channelId: closure_129_0, users: closure_128_2.users, members: closure_128_2.members, messages: closure_128_2.messages, stale: !closure_128_3 };
               tmp2(572).dispatch(obj12);
@@ -877,22 +877,22 @@ let obj17 = {
               closure_128_5 = undefined;
               basicChannel = basicChannel.getBasicChannel(closure_0);
               closure_128_0 = basicChannel;
-              const databaseResult = tmp2(5067).database();
+              const databaseResult = tmp2(5082).database();
               closure_128_1 = databaseResult;
               if (null != databaseResult) {
                 if (null != basicChannel) {
-                  orCreate = tmp2(6506).getOrCreate(closure_0);
+                  orCreate = tmp2(6520).getOrCreate(closure_0);
                   if (!orCreate.hasMoreAfter) {
                     c2 = 1;
                     dependencyMap = 1;
-                    const obj6 = { value: v0(5087).tryLoadAsync(async () => closure_1(9693).load(closure_1_1, c0, closure_1)), done: false };
+                    const obj6 = { value: v0(5102).tryLoadAsync(async () => closure_1(9709).load(closure_1_1, c0, closure_1)), done: false };
                     return obj6;
                   }
-                  const obj2 = tmp2(6506);
+                  const obj2 = tmp2(6520);
                 }
               }
               dependencyMap = 3;
-              const obj10 = tmp2(5067);
+              const obj10 = tmp2(5082);
             }
           } else if (arg0 === 1) {
             dependencyMap = 3;
@@ -900,7 +900,7 @@ let obj17 = {
           } else if (arg0 !== 2) {
             closure_128_3 = value;
             if (null != closure_128_3) {
-              orCreate = tmp2(6506).getOrCreate(closure_129_0);
+              orCreate = tmp2(6520).getOrCreate(closure_129_0);
               const lastResult = orCreate.last();
               id = undefined;
               if (lastResult != null) {
@@ -921,7 +921,7 @@ let obj17 = {
                 tmp2(572).dispatch(obj9);
                 const obj8 = tmp2(572);
               }
-              const obj7 = tmp2(6506);
+              const obj7 = tmp2(6520);
             }
           }
           dependencyMap = 3;
@@ -1090,7 +1090,7 @@ let obj17 = {
               } else {
                 dependencyMap = 1;
                 c4 = 1;
-                const obj6 = { value: tmp2(15198)(closure_0), done: false };
+                const obj6 = { value: tmp2(15223)(closure_0), done: false };
                 return obj6;
               }
             }
@@ -1111,15 +1111,15 @@ let obj17 = {
               const nonce = closure_130_3.nonce;
               closure_0 = nonce;
               if (nonce == null) {
-                closure_0 = closure_0(10760).createNonce();
-                const obj = closure_0(10760);
+                closure_0 = closure_0(10773).createNonce();
+                const obj = closure_0(10773);
               }
               closure_129_1 = closure_0;
               const obj9 = {};
               const merged = Object.assign(closure_130_3);
               obj9.nonce = closure_129_1;
               closure_130_3 = obj9;
-              closure_129_2 = tmp2(10990).backgroundify(function _trySend() {
+              closure_129_2 = tmp2(11008).backgroundify(function _trySend() {
                 return closure_2_56._sendMessage(closure_1_0, closure_1_1, dependencyMap);
               }, undefined);
               if (null == closure_130_3.scheduledTimestamp) {
@@ -1129,7 +1129,7 @@ let obj17 = {
                 closure_129_2();
               } else {
                 if (closure_130_2) {
-                  if (closure_130_0 !== closure_0(8398).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+                  if (closure_130_0 !== closure_0(8413).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
                     const _HermesInternal = HermesInternal;
                     logger.info("Waiting for channel " + closure_130_0 + " to be ready before sending.");
                     new Promise((arg0, arg1) => {
@@ -1145,7 +1145,7 @@ let obj17 = {
                 closure_129_2();
               }
               c4 = 3;
-              const obj3 = tmp2(10990);
+              const obj3 = tmp2(11008);
             }
           }
         } catch (tmp61) {
@@ -1681,7 +1681,7 @@ let obj17 = {
                   return { value: "JSON", done: null };
                 }
                 if (null != attachments2) {
-                  closure_132_17.message.attachments = attachments2.map((item, index) => channelId(inviteAnalyticsMetadata[46]).getAttachmentPayload(item, index));
+                  closure_132_17.message.attachments = attachments2.map((item, index) => channelId(inviteAnalyticsMetadata[47]).getAttachmentPayload(item, index));
                 }
                 c7 = 0;
               }
@@ -1691,8 +1691,8 @@ let obj17 = {
             closure_132_26 = poll;
             if (null != uploader) {
               let obj30 = { type: "UPLOAD_FAIL", channelId: closure_133_0, file: uploader._file, messageId: closure_132_15, noSendFailed: true };
-              emojiUsed(publish[47]).dispatch(obj30);
-              let obj6 = emojiUsed(publish[47]);
+              emojiUsed(publish[43]).dispatch(obj30);
+              let obj6 = emojiUsed(publish[43]);
             }
             if (true !== closure_133_2.doNotNotifyOnError) {
               let result2 = channelId(publish[77]).handleScheduleMessageError(closure_132_26);
@@ -1711,8 +1711,8 @@ let obj17 = {
             closure_132_25 = value;
             if (null != uploader) {
               let obj32 = { type: "UPLOAD_COMPLETE", channelId: closure_133_0, file: uploader._file, aborted: false };
-              emojiUsed(publish[47]).dispatch(obj32);
-              let obj = emojiUsed(publish[47]);
+              emojiUsed(publish[43]).dispatch(obj32);
+              let obj = emojiUsed(publish[43]);
             }
             let result3 = channelId(publish[77]).showScheduleMessageSuccessToast(closure_132_10);
             c7 = 0;
@@ -1737,19 +1737,19 @@ let obj17 = {
               logger.info("Queueing message to be sent LogId:" + rounded);
               emojiUsed(inviteAnalyticsMetadata[72]).enqueue(closure_17, (ok) => {
                 if (ok.ok) {
-                  id(15199).donateSentMessage(content, channelId);
+                  id(15224).donateSentMessage(content, channelId);
                   let obj4 = { sendAnalytics: null, poll: null };
                   let obj5 = { duration: tmp, queueSize: length };
                   obj4.sendAnalytics = obj5;
                   obj4.poll = poll;
                   closure_4_56.receiveMessage(channelId, ok.body, true, obj4);
-                  const obj15 = id(15199);
+                  const obj15 = id(15224);
                   request = request.getRequest(id(11).cast(channelId));
                   if (null != request) {
                     ({ guildId, userId, applicationStatus } = request);
                     let obj7 = { guildId, channelId, messageId: ok.body.id, joinRequestStatus: applicationStatus, joinRequestUserId: userId };
-                    let result = closure_0(6604).trackMemberApplicationInterviewMessage(obj7);
-                    const obj19 = closure_0(6604);
+                    let result = closure_0(6618).trackMemberApplicationInterviewMessage(obj7);
+                    const obj19 = closure_0(6618);
                   }
                   let result1 = MessageRoundtripTrackerStore.recordMessageSendApiResponse(closure_2_14);
                   if (closure_2_13 === constants3.REPLY) {
@@ -1791,16 +1791,16 @@ let obj17 = {
                       }
                       obj11.guild_id = guild_id1;
                       obj11.original_message_id = message_id;
-                      const obj39 = id(1258);
+                      const obj41 = id(1258);
                       let guild_id2;
                       if (channel1 != null) {
                         guild_id2 = channel1.guild_id;
                       }
-                      let merged = Object.assign(closure_0(5570).collectGuildAnalyticsMetadata(guild_id2));
-                      const obj21 = closure_0(5570);
-                      let merged1 = Object.assign(closure_0(5570).collectChannelAnalyticsMetadata(channel1));
-                      obj39.track(constants2.MESSAGE_SHORTCUT_ACTION_SENT, obj11);
-                      let obj22 = closure_0(5570);
+                      let merged = Object.assign(closure_0(5584).collectGuildAnalyticsMetadata(guild_id2));
+                      const obj21 = closure_0(5584);
+                      let merged1 = Object.assign(closure_0(5584).collectChannelAnalyticsMetadata(channel1));
+                      obj41.track(constants2.MESSAGE_SHORTCUT_ACTION_SENT, obj11);
+                      let obj22 = closure_0(5584);
                     }
                   }
                   const obj18 = id(11);
@@ -1831,7 +1831,7 @@ let obj17 = {
                   }
                   const id3 = id.getId();
                   const obj31 = id(572);
-                  const item = id(5808)(content).forEach((url) => {
+                  const item = id(5822)(content).forEach((url) => {
                     ({ type, code } = url);
                     if (obj.isApplicationCodedLink(type)) {
                       const applicationCodedLinkData = channel_id(length[30]).getApplicationCodedLinkData(type, code, url.url);
@@ -1950,9 +1950,9 @@ let obj17 = {
                   id = ok.body.id;
                   attachments = str6;
                   channel3 = c2.isGiftLinkSentOnBehalfOfUser;
-                  const arr2 = id(5808)(content);
-                  const obj35 = closure_0(5939);
-                  const item1 = closure_0(5939).findGiftCodes(content).forEach((gift_code) => {
+                  const arr2 = id(5822)(content);
+                  const obj35 = closure_0(5953);
+                  const item1 = closure_0(5953).findGiftCodes(content).forEach((gift_code) => {
                     channel = channel.getChannel(closure_0);
                     if (null != channel) {
                       const obj = { location: attachments, gift_code, guild_id: channel.getGuildId(), channel_id: null, channel_type: null, message_id: null, automatic_send: null };
@@ -1970,13 +1970,13 @@ let obj17 = {
                     const channel2 = ChannelStore.getChannel(channelId);
                     if (null != channel2) {
                       const obj28 = { location: str4, message_id: ok.body.id, gif_provider: null, load_id: null, source_object: null, gif_url: null, gif_id: null };
-                      ({ gif_provider: obj42.gif_provider, load_id: obj42.load_id, source_object: obj42.source_object, gif_url: obj42.gif_url, gif_id: obj42.gif_id } = c2.gifMetadata);
-                      const obj41 = id(1258);
-                      const merged2 = Object.assign(closure_0(5570).collectGuildAnalyticsMetadata(channel2.getGuildId()));
-                      const obj43 = closure_0(5570);
-                      const merged3 = Object.assign(closure_0(5570).collectChannelAnalyticsMetadata(channel2));
-                      obj41.track(constants2.MESSAGE_SENT_WITH_GIF, obj28);
-                      const obj44 = closure_0(5570);
+                      ({ gif_provider: obj44.gif_provider, load_id: obj44.load_id, source_object: obj44.source_object, gif_url: obj44.gif_url, gif_id: obj44.gif_id } = c2.gifMetadata);
+                      const obj43 = id(1258);
+                      const merged2 = Object.assign(closure_0(5584).collectGuildAnalyticsMetadata(channel2.getGuildId()));
+                      const obj45 = closure_0(5584);
+                      const merged3 = Object.assign(closure_0(5584).collectChannelAnalyticsMetadata(channel2));
+                      obj43.track(constants2.MESSAGE_SENT_WITH_GIF, obj28);
+                      const obj46 = closure_0(5584);
                     }
                   }
                   id = ok.body.id;
@@ -1999,6 +1999,21 @@ let obj17 = {
                   })) {
                     claimClipMessageNotice("manual_sent", id);
                   }
+                  const flatMapResult = items.flatMap((clip) => {
+                    clip = clip.clip;
+                    if (null != clip) {
+                      items = [clip.id];
+                      let items1 = items;
+                    } else {
+                      items1 = [];
+                    }
+                    return items1;
+                  });
+                  if (flatMapResult.length > 0) {
+                    const obj30 = { type: "CLIPS_POSTED", clipIds: flatMapResult };
+                    id(572).dispatch(obj30);
+                    const obj37 = id(572);
+                  }
                   if (attachments.length === items.length) {
                     channel3 = ChannelStore.getChannel(channelId);
                     if (null != channel3) {
@@ -2009,13 +2024,13 @@ let obj17 = {
                           let someResult = overrideProperties.state === constants.LOADED;
                           if (someResult) {
                             attachments = overrideProperties.message.attachments;
-                            someResult = attachments.some(/* F145895 */ function() { ... });
+                            someResult = attachments.some(/* F146331 */ function() { ... });
                           }
                           const obj5 = {};
                           const obj = id(length[38]);
-                          const merged = Object.assign(attachments(length[43]).getClipBaseProperties(clip));
-                          const obj3 = attachments(length[43]);
-                          const merged1 = Object.assign(attachments(length[43]).getClipContextProperties());
+                          const merged = Object.assign(attachments(length[44]).getClipBaseProperties(clip));
+                          const obj3 = attachments(length[44]);
+                          const merged1 = Object.assign(attachments(length[44]).getClipContextProperties());
                           obj5.channel_id = channel_id;
                           obj5.guild_id = channel3.getGuildId();
                           obj5.channel_type = channel3.type;
@@ -2024,18 +2039,18 @@ let obj17 = {
                           obj5.attachment_id = attachments[index].id;
                           obj5.is_distributed_clip_reply = someResult;
                           obj.track(closure_2_28.CLIP_SHARED, obj5);
-                          const obj4 = attachments(length[43]);
+                          const obj4 = attachments(length[44]);
                         }
                       });
                     }
                   }
                   if (null != closure_2_16) {
-                    const obj30 = { type: "UPLOAD_COMPLETE", channelId, file: closure_2_16._file, aborted: false };
-                    id(572).dispatch(obj30);
-                    const obj37 = id(572);
+                    const obj32 = { type: "UPLOAD_COMPLETE", channelId, file: closure_2_16._file, aborted: false };
+                    id(572).dispatch(obj32);
+                    const obj39 = id(572);
                   }
                   closure_0(ok);
-                  const findGiftCodesResult = closure_0(5939).findGiftCodes(content);
+                  const findGiftCodesResult = closure_0(5953).findGiftCodes(content);
                   tmp159 = message_id;
                 } else {
                   let obj = { hasErr: ok.hasErr, status: null, code: null, error: null };
@@ -2080,18 +2095,18 @@ let obj17 = {
                             }
                             flag = false;
                             if (tmp26) {
-                              const obj32 = { type: "SLOWMODE_SET_COOLDOWN", channelId, slowmodeType: SlowmodeType.SendMessage, cooldownMs: retry_after * id(1088).Millis.SECOND };
-                              id(572).dispatch(obj32);
+                              const obj33 = { type: "SLOWMODE_SET_COOLDOWN", channelId, slowmodeType: SlowmodeType.SendMessage, cooldownMs: retry_after * id(1088).Millis.SECOND };
+                              id(572).dispatch(obj33);
                               flag = false;
                               let obj6 = id(572);
                             }
                           } else {
-                            const AUTOMOD_ERROR_CODES = closure_0(8360).AUTOMOD_ERROR_CODES;
+                            const AUTOMOD_ERROR_CODES = closure_0(8376).AUTOMOD_ERROR_CODES;
                             if (AUTOMOD_ERROR_CODES.has(ok.body.code)) {
-                              const obj33 = { type: "MESSAGE_SEND_FAILED_AUTOMOD", messageData, errorResponseBody: null };
-                              const obj34 = { code: ok.body.code, message: ok.body.message };
-                              obj33.errorResponseBody = obj34;
-                              id(572).dispatch(obj33);
+                              const obj34 = { type: "MESSAGE_SEND_FAILED_AUTOMOD", messageData, errorResponseBody: null };
+                              const obj36 = { code: ok.body.code, message: ok.body.message };
+                              obj34.errorResponseBody = obj36;
+                              id(572).dispatch(obj34);
                               flag = false;
                               let obj3 = id(572);
                             } else if (ok.body.code === constants.POGGERMODE_TEMPORARILY_DISABLED) {
@@ -2123,8 +2138,8 @@ let obj17 = {
                     }
                   } else {
                     if (null != closure_2_16) {
-                      const obj36 = { type: "UPLOAD_FAIL", channelId, file: closure_2_16._file, messageId, reason: EXPLICIT_CONTENT, noSendFailed: true };
-                      id(572).dispatch(obj36);
+                      const obj38 = { type: "UPLOAD_FAIL", channelId, file: closure_2_16._file, messageId, reason: EXPLICIT_CONTENT, noSendFailed: true };
+                      id(572).dispatch(obj38);
                       let obj8 = id(572);
                     }
                     let hasErr = ok.hasErr;
@@ -2137,29 +2152,29 @@ let obj17 = {
                       if (body2 != null) {
                         attachments1 = body2.attachments;
                       }
-                      let result2 = closure_4_56.sendExplicitMediaClydeError(channelId, attachments1, closure_0(8605).TrackMediaRedactionContext.EXPLICIT_MEDIA_MESSAGE_SEND_BLOCKED);
+                      let result2 = closure_4_56.sendExplicitMediaClydeError(channelId, attachments1, closure_0(8620).TrackMediaRedactionContext.EXPLICIT_MEDIA_MESSAGE_SEND_BLOCKED);
                     }
-                    const obj38 = { type: "MESSAGE_SEND_FAILED", messageId, channelId, shouldNotify: !c2.doNotNotifyOnError, reason: EXPLICIT_CONTENT };
-                    id(572).dispatch(obj38);
+                    const obj40 = { type: "MESSAGE_SEND_FAILED", messageId, channelId, shouldNotify: !c2.doNotNotifyOnError, reason: EXPLICIT_CONTENT };
+                    id(572).dispatch(obj40);
                     let obj10 = id(572);
                     let status1;
                     if (!ok.hasErr) {
                       status1 = ok.status;
                     }
-                    const obj40 = { failureCode: status1, errorMessage: null };
+                    const obj42 = { failureCode: status1, errorMessage: null };
                     let message1;
                     if (ok.hasErr) {
                       message1 = ok.err.message;
                     }
-                    obj40.errorMessage = message1;
-                    let result3 = closure_0(9923).logMessageSendFailure(obj40);
-                    let obj12 = closure_0(9923);
-                    let result4 = id(6514).cancelPendingSendRequests(channelId);
+                    obj42.errorMessage = message1;
+                    let result3 = closure_0(9939).logMessageSendFailure(obj42);
+                    let obj12 = closure_0(9939);
+                    let result4 = id(6528).cancelPendingSendRequests(channelId);
                     const item3 = result4.forEach((messageId) => {
                       logger.log("Cancelling pending message", messageId.nonce);
-                      id(channel3[47]).dispatch({ type: "MESSAGE_SEND_FAILED", messageId: messageId.nonce, channelId: messageId.channelId });
+                      id(channel3[43]).dispatch({ type: "MESSAGE_SEND_FAILED", messageId: messageId.nonce, channelId: messageId.channelId });
                     });
-                    const obj14 = id(6514);
+                    const obj14 = id(6528);
                   }
                   id(ok);
                 }
@@ -2254,7 +2269,7 @@ let obj17 = {
               })(tmp2, tmp3);
               c2 = 1;
               dependencyMap = 1;
-              const obj5 = { value: tmp2(8216).unarchiveThreadIfNecessary(tmp3), done: false };
+              const obj5 = { value: tmp2(8232).unarchiveThreadIfNecessary(tmp3), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -2292,23 +2307,23 @@ let obj17 = {
             })(closure_129_0, closure_129_1);
             let obj6 = { channelId: closure_129_0, messageId: closure_129_1, content: closure_129_2, isCrossposted: closure_128_1, allowed_mentions: closure_128_0, components: closure_129_3 };
             closure_128_2 = obj6;
-            const obj8 = { type: tmp3(6514).MessageDataType.EDIT, message: closure_128_2 };
-            tmp2(6514).enqueue(obj8, (hasErr) => {
+            const obj8 = { type: tmp3(6528).MessageDataType.EDIT, message: closure_128_2 };
+            tmp2(6528).enqueue(obj8, (hasErr) => {
               hasErr = hasErr.hasErr;
               let hasItem = !hasErr;
               if (!hasErr) {
-                const AUTOMOD_ERROR_CODES = channelId(8360).AUTOMOD_ERROR_CODES;
+                const AUTOMOD_ERROR_CODES = channelId(8376).AUTOMOD_ERROR_CODES;
                 hasItem = AUTOMOD_ERROR_CODES.has(hasErr.body.code);
               }
               if (hasItem) {
-                const obj = { type: channelId(6514).MessageDataType.EDIT, message };
+                const obj = { type: channelId(6528).MessageDataType.EDIT, message };
                 const obj3 = { type: "MESSAGE_EDIT_FAILED_AUTOMOD", messageData: obj, errorResponseBody: null };
                 const obj4 = { code: hasErr.body.code, message: hasErr.body.message };
                 obj3.errorResponseBody = obj4;
                 messageId(572).dispatch(obj3);
                 const obj2 = messageId(572);
               }
-              const AccessibilityAnnouncer = channelId(5196).AccessibilityAnnouncer;
+              const AccessibilityAnnouncer = channelId(5211).AccessibilityAnnouncer;
               const announce = AccessibilityAnnouncer.announce;
               const intl = channelId(1113).intl;
               const string = intl.string;
@@ -2369,7 +2384,7 @@ let obj17 = {
               let message2;
               c2 = 1;
               dependencyMap = 1;
-              const obj5 = { value: tmp5(8216).unarchiveThreadIfNecessary(tmp2), done: false };
+              const obj5 = { value: tmp5(8232).unarchiveThreadIfNecessary(tmp2), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -2433,7 +2448,7 @@ let obj17 = {
               let message2;
               c2 = 1;
               dependencyMap = 1;
-              const obj5 = { value: tmp5(8216).unarchiveThreadIfNecessary(tmp2), done: false };
+              const obj5 = { value: tmp5(8232).unarchiveThreadIfNecessary(tmp2), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -2470,7 +2485,7 @@ let obj17 = {
     closure_1 = id;
     closure_2 = found;
     return (async () => {
-      await v1(8216).unarchiveThreadIfNecessary(tmp4);
+      await v1(8232).unarchiveThreadIfNecessary(tmp4);
       const HTTP = tmp4(1287).HTTP;
       const request = { url: closure_1_29.MESSAGE(closure_128_0, closure_128_1), body: { attachments: closure_128_2 }, oldFormErrors: true, rejectWithError: tmp4(1287).rejectWithMigratedError() };
       return HTTP.patch(request);
@@ -2515,7 +2530,7 @@ let obj17 = {
                   const obj = id(572);
                   const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
                   id(572).dispatch({ type: "MESSAGE_DELETE", id, channelId, local }).then(() => {
-                    const AccessibilityAnnouncer = channelId(5196).AccessibilityAnnouncer;
+                    const AccessibilityAnnouncer = channelId(5211).AccessibilityAnnouncer;
                     const intl = channelId(1113).intl;
                     AccessibilityAnnouncer.announce(intl.string(channelId(1113).t.RYMs7s));
                   });
@@ -2524,7 +2539,7 @@ let obj17 = {
               } else {
                 c2 = 1;
                 dependencyMap = 1;
-                const obj5 = { value: id(8216).unarchiveThreadIfNecessary(channelId), done: false };
+                const obj5 = { value: id(8232).unarchiveThreadIfNecessary(channelId), done: false };
                 return obj5;
               }
             }
@@ -2539,7 +2554,7 @@ let obj17 = {
               const obj = id(572);
               const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
               id(572).dispatch({ type: "MESSAGE_DELETE", id, channelId, local }).then(() => {
-                const AccessibilityAnnouncer = channelId(5196).AccessibilityAnnouncer;
+                const AccessibilityAnnouncer = channelId(5211).AccessibilityAnnouncer;
                 const intl = channelId(1113).intl;
                 AccessibilityAnnouncer.announce(intl.string(channelId(1113).t.RYMs7s));
               });
@@ -2624,9 +2639,9 @@ let obj17 = {
             obj8.body = closure_128_0;
             const intl4 = channel(1113).intl;
             obj8.confirmText = intl4.string(channel(1113).t.BddRzS);
-            tmp3(5618).show(obj8);
+            tmp3(5632).show(obj8);
             c5 = 3;
-            const obj4 = tmp3(5618);
+            const obj4 = tmp3(5632);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;

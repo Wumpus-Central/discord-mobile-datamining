@@ -19,12 +19,12 @@ function ListPadding() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(9375).MOBILE_GAME_PROFILE_MAX_WIDTH;
+let closure_6 = fn(9391).MOBILE_GAME_PROFILE_MAX_WIDTH;
 const jsx = fn(21).jsx;
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
 const maintainVisibleContentPosition = { disabled: true };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   container: { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 },
   header: null,
@@ -183,7 +183,7 @@ let closure_17 = noop.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
       />
     )),
   });
-  return jsx(cardWidth(9443).GameProfileSectionSkeleton, {
+  return jsx(cardWidth(9459).GameProfileSectionSkeleton, {
     style: tmp.container,
     headerStyle: tmp.header,
     showViewAllSkeleton: false,
@@ -212,7 +212,7 @@ export default function GameProfileSimilarGames(trackAction) {
       obj3.title = intl.string(trackAction(1113).t["6rLyQB"]);
       const obj5 = {
         horizontal: true,
-        renderScrollComponent: tmp2(9391),
+        renderScrollComponent: tmp2(9407),
         data: similarGames,
         renderItem(game) {
           return <closure_15 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
@@ -225,9 +225,9 @@ export default function GameProfileSimilarGames(trackAction) {
         snapToInterval: result + tmp5,
         maintainVisibleContentPosition,
       };
-      obj3.children = jsx(trackAction(7573).FlashList, {
+      obj3.children = jsx(trackAction(7587).FlashList, {
         horizontal: true,
-        renderScrollComponent: tmp2(9391),
+        renderScrollComponent: tmp2(9407),
         data: similarGames,
         renderItem(game) {
           return <closure_15 game={game.item} trackAction={trackAction} cardWidth={cardWidth} />;
@@ -240,8 +240,8 @@ export default function GameProfileSimilarGames(trackAction) {
         snapToInterval: result + tmp5,
         maintainVisibleContentPosition,
       });
-      tmp7 = jsx(tmp2(9443), { style: null, headerStyle: null, title: null, children: null });
-      const tmp2Result = tmp2(9443);
+      tmp7 = jsx(tmp2(9459), { style: null, headerStyle: null, title: null, children: null });
+      const tmp2Result = tmp2(9459);
     }
   }
   return tmp7;

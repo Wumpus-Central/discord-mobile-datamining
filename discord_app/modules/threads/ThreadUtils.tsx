@@ -2,7 +2,7 @@
 import SnowflakeUtilsDefault from "../../utils/SnowflakeUtils.tsx";
 import util from "../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../utils/AnalyticsUtils.tsx";
-import _modDef2174 from "../../../_runtime/metro/02174__.js";
+import _modDef2175 from "../../../_runtime/metro/02175__.js";
 import AppAnalyticsUtils from "../app_analytics/AppAnalyticsUtils.tsx";
 import NotificationSettingsUtils from "../../utils/NotificationSettingsUtils.tsx";
 import ThreadAnalyticsUtils from "../app_analytics/ThreadAnalyticsUtils.tsx";
@@ -127,8 +127,8 @@ export function useLastMessageTimestamp(thread) {
   }
   let valueOfResult = null;
   if (null != createTimestamp) {
-    valueOfResult = _modDef2174(createTimestamp).valueOf();
-    const obj3 = _modDef2174(createTimestamp);
+    valueOfResult = _modDef2175(createTimestamp).valueOf();
+    const obj3 = _modDef2175(createTimestamp);
   }
   if (extractTimestampResult == null) {
     extractTimestampResult = valueOfResult;

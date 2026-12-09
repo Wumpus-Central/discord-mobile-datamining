@@ -1,9 +1,9 @@
 // discord_app/modules/messages/native/renderer/row_data/ForumPostActions.tsx
 import Constants from "../../../../../Constants.tsx";
 import ReactionUtils from "../../../../reactions/ReactionUtils.tsx";
-import _modDef6827 from "../../../../../../_runtime/metro/06827__.js";
+import _modDef6841 from "../../../../../../_runtime/metro/06841__.js";
 import renderer_EmbedUtils from "../EmbedUtils.tsx";
-import _modDef8389 from "../../../../../../_runtime/metro/08389__.js";
+import _modDef8404 from "../../../../../../_runtime/metro/08404__.js";
 import size from "../../../../../../_runtime/metro/00002__.js";
 
 const HelpdeskArticles = Constants.HelpdeskArticles;
@@ -29,7 +29,8 @@ export function createDefaultReaction(arg0) {
           name: "Array",
           animated: customGuildEmoji.animated,
           src: true,
-          displayName: "_clearOutcomes",
+          displayName:
+            "(function DevWidgetTsx1(x,y){let[windowDimensionsSharedValue,insetsSharedValue,clamp,dragBoundsPadding,contentWidth,contentHeight]=this.__closure;const{width:windowWidth,height:windowHeight}=windowDimensionsSharedValue.get();const insets=insetsSharedValue.get();return{x:clamp(x,insets.left+dragBoundsPadding,windowWidth-insets.right-contentWidth-dragBoundsPadding),y:clamp(y,insets.top+dragBoundsPadding,windowHeight-insets.bottom-contentHeight-dragBoundsPadding)};})",
         };
         const obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj4.src = emojiId(str2[10]).getEmojiURL(obj5);
@@ -59,7 +60,7 @@ export function createDefaultReaction(arg0) {
         name: emojiName,
         animated: null,
         src: emojiId(str2[13]).getURL(emojiName),
-        displayName: "t",
+        displayName: false,
       };
       let obj2 = emojiId(str2[13]);
       const obj9 = {
@@ -86,17 +87,17 @@ export function createForumPostActions(arg0) {
   ({ hasReactions, showMediaPostSharePrompt } = arg0);
   const getAssetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed;
   if (isFollowing) {
-    let assetUriForEmbed = getAssetUriForEmbed(_modDef6827);
+    let assetUriForEmbed = getAssetUriForEmbed(_modDef6841);
     let tmp6 = importDefault;
     let tmp8 = require;
   } else {
-    assetUriForEmbed = getAssetUriForEmbed(_modDef8389);
+    assetUriForEmbed = getAssetUriForEmbed(_modDef8404);
     tmp6 = importDefault;
     tmp8 = require;
   }
   if (null != assetUriForEmbed) {
     let stringResult;
-    const assetUriForEmbed1 = tmp8(8386).getAssetUriForEmbed(tmp6(5917));
+    const assetUriForEmbed1 = tmp8(8401).getAssetUriForEmbed(tmp6(5931));
     if (!hasReactions) {
       let emoji;
       if (defaultReaction != null) {
@@ -114,17 +115,17 @@ export function createForumPostActions(arg0) {
       obj.title = intl2.string(tmp8(1113).t["5uAO7d"]);
       const intl3 = tmp8(1113).intl;
       const obj2 = { helpArticleUrl: null };
-      const obj3 = { url: tmp6(2194).getCreatorSupportArticleURL(HelpdeskArticles.MEDIA_CHANNEL) };
+      const obj3 = { url: tmp6(2195).getCreatorSupportArticleURL(HelpdeskArticles.MEDIA_CHANNEL) };
       obj2.helpArticleUrl = obj3;
       obj.subtitle = intl3.formatToParts(tmp8(1113).t.YtCu5p, obj2);
       const intl4 = tmp8(1113).intl;
       obj.cta = intl4.string(tmp8(1113).t.C5UQC9);
-      const tmp6Result = tmp6(2194);
-      obj.icon = tmp8(8386).getAssetUriForEmbed(tmp6(8390));
-      const tmp8Result3 = tmp8(8386);
-      obj.closeIcon = tmp8(8386).getAssetUriForEmbed(tmp6(7405));
+      const tmp6Result = tmp6(2195);
+      obj.icon = tmp8(8401).getAssetUriForEmbed(tmp6(8405));
+      const tmp8Result3 = tmp8(8401);
+      obj.closeIcon = tmp8(8401).getAssetUriForEmbed(tmp6(7419));
       tmp14 = obj;
-      const tmp8Result4 = tmp8(8386);
+      const tmp8Result4 = tmp8(8401);
     }
     const obj4 = {
       numDisplayedReactions: 3,
@@ -156,7 +157,7 @@ export function createForumPostActions(arg0) {
   } else {
     const _HermesInternal = HermesInternal;
     tmp6(1244).captureMessage(
-      "Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 6827 : 8389),
+      "Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 6841 : 8404),
     );
     const tmp6Result2 = tmp6(1244);
   }

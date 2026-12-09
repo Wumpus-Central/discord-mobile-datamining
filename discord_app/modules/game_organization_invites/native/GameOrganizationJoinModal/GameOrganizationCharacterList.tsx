@@ -1,7 +1,7 @@
 // discord_app/modules/game_organization_invites/native/GameOrganizationJoinModal/GameOrganizationCharacterList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2680 from "../../GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2681 from "../../GameOrganizationInvitesUntranslated.messages.js";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
@@ -25,7 +25,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   card: {
     padding: 0,
@@ -86,7 +86,7 @@ obj.title = { alignSelf: "center" };
 let closure_7 = createStyles.createStyles(obj);
 let closure_9 = noop.memo(function CharacterCard(character) {
   character = character.character;
-  ({ selected, onSelect: importDefault, displayNoun } = character);
+  ({ selected, onSelect: importDefault } = character);
   const tmp = closure_7();
   const eligible = character.eligible;
   const token = useToken.useToken(nativeDefault.modules.mobile.TABLE_ROW_LABEL_TEXT_STYLE);
@@ -95,11 +95,8 @@ let closure_9 = noop.memo(function CharacterCard(character) {
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   if (!eligible) {
     const intl = util.intl;
-    if (displayNoun == null) {
-      displayNoun = "other";
-    }
-    const obj3 = { displayNoun };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef2680.VNY3C1, obj3);
+    const obj3 = { displayNoun: character.displayNoun };
+    formatToPlainStringResult = intl.formatToPlainString(_modDef2681.VNY3C1, obj3);
   }
   let fn;
   if (eligible) {
@@ -207,13 +204,9 @@ export default function GameOrganizationCharacterList(characters) {
   const obj = { spacing: nativeDefault.space.PX_12, children: null };
   const obj2 = { style: tmp.title, title: null };
   const intl = characters(1113).intl;
-  let str = displayNoun;
-  if (displayNoun == null) {
-    str = "other";
-  }
-  obj2.title = intl.formatToPlainString(_modDef2680["Xm+emB"], { displayNoun: str });
+  obj2.title = intl.formatToPlainString(_modDef2681["Xm+emB"], { displayNoun });
   const items1 = [
-    closure_5(characters(6894).TableRowGroupTitle, obj2),
+    closure_5(characters(6908).TableRowGroupTitle, obj2),
     closure_5(closure_4, {
       accessibilityRole: "radiogroup",
       style: tmp.cards,
@@ -227,16 +220,13 @@ export default function GameOrganizationCharacterList(characters) {
     }),
   ];
   if (someResult) {
-    const intl2 = tmp4(1113).intl;
-    if (displayNoun == null) {
-      displayNoun = "other";
-    }
     const obj4 = { variant: "body-md/normal", color: "text-muted", children: null };
+    const intl2 = tmp4(1113).intl;
     const obj5 = { displayNoun };
-    obj4.children = intl2.formatToPlainString(_modDef2680.ybJIQJ, obj5);
-    someResult = closure_5(tmp4(5711).Text, obj4);
+    obj4.children = intl2.formatToPlainString(_modDef2681.ybJIQJ, obj5);
+    someResult = closure_5(tmp4(5725).Text, obj4);
   }
   items1[2] = someResult;
   obj.children = items1;
-  return closure_6(characters(5710).Stack, obj);
+  return closure_6(characters(5724).Stack, obj);
 }

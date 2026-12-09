@@ -73,7 +73,7 @@ let closure_13 = async function _launchFrame(arg0) {
             closure_130_16 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -141,11 +141,11 @@ let closure_13 = async function _launchFrame(arg0) {
                   closure_0 = closure_1_4(function* (arg0) {
                     closure_2 = tmp5;
                     closure_129_0 = closure_0;
-                    const proxyTicketChannelId = closure_0(5392).getProxyTicketChannelId(tmp2);
-                    yield closure_0(7786).takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_6);
+                    const proxyTicketChannelId = closure_0(5406).getProxyTicketChannelId(tmp2);
+                    yield closure_0(7803).takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_6);
                     closure_129_1 = value;
                     if (closure_129_1.prefetched) {
-                      closure_129_0.setStatus(closure_0(7783).StepStatus.PREFETCHED);
+                      closure_129_0.setStatus(closure_0(7800).StepStatus.PREFETCHED);
                     }
                     return closure_129_1.ticket;
                   });
@@ -311,7 +311,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(7789);
+    obj2 = obj2(7806);
     obj2.leaveFrame(mainFrame1.id);
   }
 }
@@ -487,7 +487,7 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
     }
   }
 };
-const FramesConstants = fn(5385);
+const FramesConstants = fn(5399);
 ({
   FrameIntent: closure_6,
   FrameLayoutModes: metroImportDefault,
@@ -495,7 +495,7 @@ const FramesConstants = fn(5385);
   isLaunched: closure_9,
   makeFrameId: closure_10,
 } = FramesConstants);
-const ActivityPanelModes = fn(5387).ActivityPanelModes;
+const ActivityPanelModes = fn(5401).ActivityPanelModes;
 let c12 = 0;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/FramesActionCreators.shared.tsx");

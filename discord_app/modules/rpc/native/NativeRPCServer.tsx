@@ -1,5 +1,5 @@
 // discord_app/modules/rpc/native/NativeRPCServer.tsx
-import root from "../../../../_runtime/07733_root.js";
+import root from "../../../../_runtime/07747_root.js";
 import RPCServerDefault from "../RPCServer.tsx";
 
 require = fn;

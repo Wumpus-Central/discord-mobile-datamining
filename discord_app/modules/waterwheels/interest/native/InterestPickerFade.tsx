@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useWindowDimensionsDefault from "../../../screen/useWindowDimensions.native.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
-import inlineStyles from "../../../../../_runtime/08048_inlineStyles.js";
+import inlineStyles from "../../../../../_runtime/08062_inlineStyles.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -43,7 +43,7 @@ let items2 = [
   [0.8, 0.86],
   [1, 1],
 ];
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_11 = createStyles.createStyles({
   band: { position: "absolute", bottom: 0, left: 0, right: 0, height: 180 },
 });
@@ -184,8 +184,8 @@ export default function InterestPickerFade() {
     size5.fill = "url(#" + combined1 + ")";
     items3[2] = closure_6(inlineStyles.Rect, size5);
     size3.children = items3;
-    tmp14Result = closure_7(tmp7(8048), size3);
-    const tmp7Result2 = tmp7(8048);
+    tmp14Result = closure_7(tmp7(8062), size3);
+    const tmp7Result2 = tmp7(8062);
   }
   obj6.children = tmp14Result;
   items1[1] = closure_6(View, obj6);

@@ -1,7 +1,7 @@
 // discord_app/modules/routing/matchPathCompat.tsx
-import _mod5228 from "../../../_runtime/metro/05228__.js";
+import _mod5242 from "../../../_runtime/metro/05242__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/routing/matchPathCompat.tsx");
 
-export const matchPath = _mod5228.matchPath;
+export const matchPath = _mod5242.matchPath;

@@ -1,8 +1,8 @@
 // discord_app/design/animation/reanimated/ReanimatedConstants.tsx
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
-const obj = { duration: 1, reduceMotion: _mod1658.ReduceMotion.Always };
+const obj = { duration: 1, reduceMotion: _mod1659.ReduceMotion.Always };
 const obj2 = {};
 const merged = Object.assign(obj);
 obj2.reduceMotion = undefined;

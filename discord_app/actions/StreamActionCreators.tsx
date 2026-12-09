@@ -27,11 +27,11 @@ import VoiceStateStore from "../stores/VoiceStateStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-function watchStream(stream, forceMultiple) {
+function watchStream(streamForUser, forceMultiple) {
   if (null == GameConsoleStore.getRemoteSessionId()) {
-    ({ guildId, channelId } = stream);
+    ({ guildId, channelId } = streamForUser);
     if (null == guildId) {
-      const encodeStreamKeyResult = StreamKeyUtils.encodeStreamKey(stream);
+      const encodeStreamKeyResult = StreamKeyUtils.encodeStreamKey(streamForUser);
       forceMultiple = undefined;
       if (forceMultiple != null) {
         forceMultiple = forceMultiple.forceMultiple;
@@ -73,7 +73,10 @@ function watchStream(stream, forceMultiple) {
         tmp23 = forceMultiple;
       }
       if (!tmp23) {
-        const participant = ChannelRTCActionCreatorsDefault.selectParticipant(stream.channelId, encodeStreamKeyResult);
+        const participant = ChannelRTCActionCreatorsDefault.selectParticipant(
+          streamForUser.channelId,
+          encodeStreamKeyResult,
+        );
         const tmp18Result = ChannelRTCActionCreatorsDefault;
       }
     } else {
@@ -219,7 +222,7 @@ let closure_21 = async function _notifyStreamStart(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: closure_14, AppContext: closure_15, PopoutWindowKeys: closure_16 } = Constants);
-const StreamTypes = fn(5768).StreamTypes;
+const StreamTypes = fn(5782).StreamTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/StreamActionCreators.tsx");
 
@@ -392,15 +395,15 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(11945)(closure_1_1);
+          closure_1(11980)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);
         closure_1(38)(null != channel, "Cannot join a null voice channel");
         const isInChannelResult = inChannel.isInChannel(channelId);
         if (!isInChannelResult) {
-          closure_0(5798).isChannelFull(channel, inChannel, GuildStore);
-          const obj = closure_0(5798);
+          closure_0(5812).isChannelFull(channel, inChannel, GuildStore);
+          const obj = closure_0(5812);
         }
       }
     };

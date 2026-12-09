@@ -153,7 +153,7 @@ function acceptEffectiveSettings(effectiveSettings) {
   return tmp;
 }
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
-let DeclarativeSettings = fn(15516).DeclarativeSettings;
+let DeclarativeSettings = fn(15542).DeclarativeSettings;
 let closure_11 = DeclarativeSettings.create();
 let c12;
 let c13;

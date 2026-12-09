@@ -60,9 +60,10 @@ function reinjectEphemerals(channelId, truncateResult) {
       });
       let mutation = truncateResult;
       if (0 !== found.length) {
-        mutation = truncateResult.mutate((_merge) => {
-          _merge._merge(found);
-          const _array = _merge._array;
+        mutation = truncateResult.mutate((cacheLoadSequenceId) => {
+          cacheLoadSequenceId.cacheLoadSequenceId = cacheLoadSequenceId.cacheLoadSequenceId + 1;
+          cacheLoadSequenceId._merge(found);
+          const _array = cacheLoadSequenceId._array;
           const sorted = _array.sort((id, id2) => closure_1_1(found[17]).compare(id.id, id2.id));
         }, true);
       }
@@ -679,9 +680,10 @@ const messageStore = new MessageStore(DispatcherDefault, {
         });
         let mutation = truncateResult;
         if (0 !== found.length) {
-          mutation = truncateResult.mutate((_merge) => {
-            _merge._merge(found);
-            const _array = _merge._array;
+          mutation = truncateResult.mutate((cacheLoadSequenceId) => {
+            cacheLoadSequenceId.cacheLoadSequenceId = cacheLoadSequenceId.cacheLoadSequenceId + 1;
+            cacheLoadSequenceId._merge(found);
+            const _array = cacheLoadSequenceId._array;
             const sorted = _array.sort((id, id2) => closure_1_1(found[17]).compare(id.id, id2.id));
           }, true);
         }
@@ -953,7 +955,7 @@ const messageStore = new MessageStore(DispatcherDefault, {
   MESSAGE_DELETE_BULK: function handleMessageDeleteBulk(ids) {
     ids = ids.ids;
     let mutation;
-    const orCreate = mutation(6506).getOrCreate(ids.channelId);
+    const orCreate = mutation(6520).getOrCreate(ids.channelId);
     if (null == orCreate) {
       return false;
     } else {
@@ -1002,14 +1004,14 @@ const messageStore = new MessageStore(DispatcherDefault, {
           }
           tmpResult = tmp(12);
         }
-        tmp(6506).commit(tmp3);
+        tmp(6520).commit(tmp3);
         const item1 = ids.forEach((item) => {
           set.delete(item);
         });
-        const tmpResult2 = tmp(6506);
+        const tmpResult2 = tmp(6520);
       }
     }
-    let obj = mutation(6506);
+    let obj = mutation(6520);
   },
   MESSAGE_REVEAL: function handleMessageReveal(arg0) {
     ({ channelId, messageId } = arg0);

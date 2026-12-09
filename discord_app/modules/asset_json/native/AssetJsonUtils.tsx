@@ -1,6 +1,5 @@
 // discord_app/modules/asset_json/native/AssetJsonUtils.tsx
 import _mod1118 from "../../../../_runtime/metro/01118__.js";
-import _mod1119 from "../../../../_runtime/metro/01119__.js";
 import _mod1120 from "../../../../_runtime/metro/01120__.js";
 import _mod1121 from "../../../../_runtime/metro/01121__.js";
 import _mod1122 from "../../../../_runtime/metro/01122__.js";
@@ -32,8 +31,6 @@ import _mod1147 from "../../../../_runtime/metro/01147__.js";
 import _mod1148 from "../../../../_runtime/metro/01148__.js";
 import NativeFileModuleDefault from "../../../../discord_common/js/packages/rtn-codegen/js/NativeFileModule.tsx";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
-
-const require = globalThis.__r;
 
 require = fn;
 let closure_6 = async function _loadDeliveredJsonAsset(arg0) {
@@ -128,105 +125,40 @@ function loadJsonAsset(arg0) {
   }
   return applyArgumentsResult;
 }
-let closure_8 = async function _loadJsonAsset(arg0) {
-  if (c5 === 2) {
-    c5 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
-    if (arg0 === 1) {
-      throw value;
-    } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
-    } else {
-      return { value: "JSON", done: null };
-    }
-  } else {
-    try {
-      c5 = 2;
-      if (0 === c4) {
-        if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          c3 = 0;
-          closure_2 = tmp2;
-          closure_130_1 = undefined;
-          closure_130_0 = closure_0;
-          let flag = closure_1;
-          if (closure_1 === undefined) {
-            flag = true;
-          }
-          closure_130_1 = flag;
-          let uri;
-          closure_130_3 = undefined;
-          closure_130_4 = undefined;
-          c4 = 1;
-          c5 = 1;
-          return { value: "formatToPlainString", done: true };
-        }
-      } else if (1 === tmp5) {
-        if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj5 = { value, done: true };
-          return obj5;
-        } else {
-          if (null != closure_131_5[closure_130_0]) {
-            if (closure_130_1) {
-              c5 = 3;
-              const obj6 = { value: closure_131_5[closure_130_0], done: true };
-              return obj6;
-            }
-          }
-          uri = closure_131_4.resolveAssetSource(closure_130_0).uri;
-          c4 = 2;
-          c5 = 1;
-          const obj7 = { value: closure_131_1(closure_131_2[32]).readAsset(uri, "utf8"), done: false };
-          return obj7;
-        }
-      } else if (arg0 === 1) {
-        c5 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c5 = 3;
-        const obj8 = { value, done: true };
-        return obj8;
-      } else {
-        closure_130_3 = value;
-        if (null == closure_130_3) {
-          c5 = 3;
-          return { value: null, done: true };
-        } else {
-          if (null != closure_131_5[closure_130_0]) {
-            if (closure_130_1) {
-              c5 = 3;
-              const obj9 = { value: closure_131_5[closure_130_0], done: true };
-              return obj9;
-            }
-          }
-          const _JSON = JSON;
-          closure_130_4 = JSON.parse(closure_130_3);
-          closure_131_5[closure_130_0] = closure_130_4;
-          c5 = 3;
-          const obj = { value: closure_130_4, done: true };
-          return obj;
-        }
-      }
-    } catch (tmp31) {
-      c5 = tmp;
-      throw tmp31;
+let closure_8 = async function _loadJsonAsset() {
+  closure_2 = tmp2;
+  closure_130_0 = closure_0;
+  let flag = closure_1;
+  if (closure_1 === undefined) {
+    flag = true;
+  }
+  closure_130_1 = flag;
+  await "formatToPlainString";
+  if (null != closure_131_5[closure_130_0]) {
+    if (closure_130_1) {
+      c5 = 3;
+      return { value: closure_131_5[closure_130_0], done: true };
     }
   }
+  const uri = closure_131_4.resolveAssetSource(closure_130_0).uri;
+  await closure_131_1(closure_131_2[32]).readAsset(uri, "utf8");
+  closure_130_3 = value;
+  if (null == closure_130_3) {
+    return null;
+  }
+  if (null != closure_131_5[closure_130_0]) {
+    if (closure_130_1) {
+      c5 = 3;
+      return { value: closure_131_5[closure_130_0], done: true };
+    }
+  }
+  const _JSON = JSON;
+  closure_130_4 = JSON.parse(closure_130_3);
+  closure_131_5[closure_130_0] = closure_130_4;
+  return closure_130_4;
 };
 const Image = fn(17).Image;
-const dependencyMap2 = {};
+let dependencyMap = {};
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/asset_json/native/AssetJsonUtils.tsx");
 
@@ -323,8 +255,8 @@ export const jsonAssets = {
   },
 };
 export function loadJsonAssetSync(source) {
-  if (null != dependencyMap2[source]) {
-    return dependencyMap2[source];
+  if (null != dependencyMap[source]) {
+    return dependencyMap[source];
   } else {
     const assetSync = NativeFileModuleDefault.readAssetSync(Image.resolveAssetSource(source).uri, "utf8");
     if (null == assetSync) {
@@ -332,7 +264,7 @@ export function loadJsonAssetSync(source) {
     } else {
       const _JSON = JSON;
       const parsed = JSON.parse(assetSync);
-      dependencyMap2[source] = parsed;
+      dependencyMap[source] = parsed;
       return parsed;
     }
   }
@@ -340,33 +272,47 @@ export function loadJsonAssetSync(source) {
 export function loadLottieJson(source) {
   let tmp = typeof source === "number";
   if (typeof source === "number") {
-    const assetByID = _mod1119.getAssetByID(source);
+    const obj2 = (function getAssetRegistry() {
+      const AssetRegistry = closure_0(dependencyMap[1]).AssetRegistry;
+      if (null != AssetRegistry) {
+        return AssetRegistry;
+      } else {
+        try {
+          return closure_0(dependencyMap[33]);
+        } catch (err) {
+          return tmp;
+        }
+      }
+    })();
     let type;
-    if (assetByID != null) {
-      type = assetByID.type;
+    if (obj2 != null) {
+      const assetByID = obj2.getAssetByID(source);
+      if (assetByID != null) {
+        type = assetByID.type;
+      }
     }
     tmp = "lottiejson" === type;
   }
   if (!tmp) {
     return source;
-  } else if (null != dependencyMap2[source]) {
+  } else if (null != dependencyMap[source]) {
   } else {
     const assetSync = NativeFileModuleDefault.readAssetSync(Image.resolveAssetSource(source).uri, "utf8");
     if (null != assetSync) {
       const _JSON = JSON;
       const parsed = JSON.parse(assetSync);
-      dependencyMap2[source] = parsed;
+      dependencyMap[source] = parsed;
     }
   }
 }
 export function waitForLottieJson(source, arg1) {
-  _require = arg1;
+  closure_0 = arg1;
   dependencyMap = async function _wait() {
     closure_0 = tmp3;
-    c2 = 1;
+    dependencyMap = 1;
     await v2(c2[34]).fetchOnDemandResource("lottie");
     if (1 === tmp7) {
-      c2 = 0;
+      dependencyMap = 0;
       c3 = 3;
     } else if (arg0 === 1) {
       c3 = 3;
@@ -379,23 +325,36 @@ export function waitForLottieJson(source, arg1) {
       if (tmp8) {
         closure_128_0();
       }
-      c2 = 0;
+      dependencyMap = 0;
     }
-    c2 = 0;
+    dependencyMap = 0;
     return value;
   };
   let tmp = typeof source === "number";
   if (typeof source === "number") {
-    const assetByID = require("../../../../_runtime/metro/01119__.js").getAssetByID(source);
+    const obj = (function getAssetRegistry() {
+      const AssetRegistry = closure_0(dependencyMap[1]).AssetRegistry;
+      if (null != AssetRegistry) {
+        return AssetRegistry;
+      } else {
+        try {
+          return closure_0(dependencyMap[33]);
+        } catch (err) {
+          return tmp;
+        }
+      }
+    })();
     let type;
-    if (assetByID != null) {
-      type = assetByID.type;
+    if (obj != null) {
+      const assetByID = obj.getAssetByID(source);
+      if (assetByID != null) {
+        type = assetByID.type;
+      }
     }
     tmp = "lottiejson" === type;
-    const obj = require("../../../../_runtime/metro/01119__.js");
   }
   if (tmp) {
-    tmp = null == dependencyMap2[source];
+    tmp = null == dependencyMap[source];
   }
   c1 = tmp;
   if (tmp) {

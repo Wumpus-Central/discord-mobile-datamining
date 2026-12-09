@@ -7,7 +7,7 @@ import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
 import common_SafeAreaView from "../../../../components_native/common/SafeAreaView.tsx";
 import useAnalyticsLocations from "../../../app_analytics/useAnalyticsLocations.tsx";
-import Blocked from "../../../../design/components/Illustration/native/redesign/generated/Blocked.tsx";
+import BlockedIllustration from "BlockedIllustration.tsx";
 import BlockedUserRowV2Default from "BlockedUserRowV2.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import RelationshipStore from "../../../../stores/RelationshipStore.tsx";
@@ -20,7 +20,7 @@ function BlockedUsersList(userIds) {
   const tmp = closure_7();
   useAnalyticsLocationsDefault;
   if (0 === userIds.length) {
-    const obj = { Illustration: Blocked.Blocked, body: null };
+    const obj = { Illustration: BlockedIllustration.BlockedIllustration, body: null };
     const intl = util.intl;
     obj.body = intl.string(util.t.nnsFif);
     let tmp7 = hasOwnProperty(native.EmptyState, obj);
@@ -49,7 +49,7 @@ function BlockedUsersList(userIds) {
 const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   list: { flex: 1, paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 },
   sectionLabelStyle: null,

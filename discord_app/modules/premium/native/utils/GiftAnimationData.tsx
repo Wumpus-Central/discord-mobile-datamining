@@ -1,19 +1,6 @@
 // discord_app/modules/premium/native/utils/GiftAnimationData.tsx
 import PremiumConstants from "../../PremiumConstants.tsx";
 import PremiumGiftingUtils from "../../PremiumGiftingUtils.tsx";
-import _mod10517 from "../../../../../_runtime/metro/10517__.js";
-import _mod10518 from "../../../../../_runtime/metro/10518__.js";
-import _mod10519 from "../../../../../_runtime/metro/10519__.js";
-import _mod10520 from "../../../../../_runtime/metro/10520__.js";
-import _mod10521 from "../../../../../_runtime/metro/10521__.js";
-import _mod10522 from "../../../../../_runtime/metro/10522__.js";
-import _mod10523 from "../../../../../_runtime/metro/10523__.js";
-import _mod10524 from "../../../../../_runtime/metro/10524__.js";
-import _mod10525 from "../../../../../_runtime/metro/10525__.js";
-import _mod10526 from "../../../../../_runtime/metro/10526__.js";
-import _mod10527 from "../../../../../_runtime/metro/10527__.js";
-import _mod10528 from "../../../../../_runtime/metro/10528__.js";
-import _mod10529 from "../../../../../_runtime/metro/10529__.js";
 import _mod10530 from "../../../../../_runtime/metro/10530__.js";
 import _mod10531 from "../../../../../_runtime/metro/10531__.js";
 import _mod10532 from "../../../../../_runtime/metro/10532__.js";
@@ -25,6 +12,19 @@ import _mod10537 from "../../../../../_runtime/metro/10537__.js";
 import _mod10538 from "../../../../../_runtime/metro/10538__.js";
 import _mod10539 from "../../../../../_runtime/metro/10539__.js";
 import _mod10540 from "../../../../../_runtime/metro/10540__.js";
+import _mod10541 from "../../../../../_runtime/metro/10541__.js";
+import _mod10542 from "../../../../../_runtime/metro/10542__.js";
+import _mod10543 from "../../../../../_runtime/metro/10543__.js";
+import _mod10544 from "../../../../../_runtime/metro/10544__.js";
+import _mod10545 from "../../../../../_runtime/metro/10545__.js";
+import _mod10546 from "../../../../../_runtime/metro/10546__.js";
+import _mod10547 from "../../../../../_runtime/metro/10547__.js";
+import _mod10548 from "../../../../../_runtime/metro/10548__.js";
+import _mod10549 from "../../../../../_runtime/metro/10549__.js";
+import _mod10550 from "../../../../../_runtime/metro/10550__.js";
+import _mod10551 from "../../../../../_runtime/metro/10551__.js";
+import _mod10552 from "../../../../../_runtime/metro/10552__.js";
+import _mod10553 from "../../../../../_runtime/metro/10553__.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;
@@ -43,67 +43,67 @@ export function getLottieType(giftStyle) {
 export function getGiftAnimationData(giftStyle, ACTION) {
   if (PremiumGiftStyles.STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10517;
+      return _mod10530;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10518;
+      return _mod10531;
     } else {
-      return _mod10519;
+      return _mod10532;
     }
   } else if (PremiumGiftStyles.CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10520;
+      return _mod10533;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10521;
+      return _mod10534;
     } else {
-      return _mod10522;
+      return _mod10535;
     }
   } else if (PremiumGiftStyles.CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10523;
+      return _mod10536;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10524;
+      return _mod10537;
     } else {
-      return _mod10525;
+      return _mod10538;
     }
   } else if (PremiumGiftStyles.COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10526;
+      return _mod10539;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10527;
+      return _mod10540;
     } else {
-      return _mod10528;
+      return _mod10541;
     }
   } else if (PremiumGiftStyles.SEASONAL_STANDARD_BOX === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10529;
+      return _mod10542;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10530;
+      return _mod10543;
     } else {
-      return _mod10531;
+      return _mod10544;
     }
   } else if (PremiumGiftStyles.SEASONAL_CAKE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10532;
+      return _mod10545;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10533;
+      return _mod10546;
     } else {
-      return _mod10534;
+      return _mod10547;
     }
   } else if (PremiumGiftStyles.SEASONAL_CHEST === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10535;
+      return _mod10548;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10536;
+      return _mod10549;
     } else {
-      return _mod10537;
+      return _mod10550;
     }
   } else if (PremiumGiftStyles.SEASONAL_COFFEE === giftStyle) {
     if (PremiumGiftingUtils.AnimationState.IDLE === ACTION) {
-      return _mod10538;
+      return _mod10551;
     } else if (PremiumGiftingUtils.AnimationState.LOOP === ACTION) {
-      return _mod10539;
+      return _mod10552;
     } else {
-      return _mod10540;
+      return _mod10553;
     }
   } else {
     if (PremiumGiftStyles.SNOWGLOBE !== giftStyle) {

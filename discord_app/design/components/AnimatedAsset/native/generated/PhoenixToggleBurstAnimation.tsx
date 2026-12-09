@@ -24,7 +24,8 @@ let size = {
     "https://cdn.discordapp.com/assets/content/4f4a57d590b3c14bffcf1779c1967648f8b6a4c3ff00fa916f5f7cf729e7e31d.webm",
   webpSizes: null,
   hevcUrl:
-    "https://cdn.discordapp.com/assets/content/a001ecb0f314f7463daa5fbfcbc03f1d25710de4470817ca596f354be206a2f1.mp4",
+    "https://cdn.discordapp.com/assets/content/cf410807522024ddb1d0d5724ed37879d38da8949f2ecd9a227f9d968176afc4.mp4",
+  maskedVideoSizes: null,
 };
 const items = [
   {
@@ -54,6 +55,19 @@ const items = [
   },
 ];
 size.webpSizes = items;
+const items1 = [
+  {
+    url: "https://cdn.discordapp.com/assets/content/cf9bc99c2a5be91d0726dbea78714252e0ffbe147048cce238cd7472962a7fab.mp4",
+    width: 480,
+    height: 480,
+  },
+  {
+    url: "https://cdn.discordapp.com/assets/content/a6b515aa644d1c1dadd825e4946c13b5ee5e9203e907b0090b74e80692fe58b1.mp4",
+    width: 720,
+    height: 720,
+  },
+];
+size.maskedVideoSizes = items1;
 PhoenixToggleBurstAnimation.asset = size;
 size = fn(2);
 const result = size.fileFinishedImporting(

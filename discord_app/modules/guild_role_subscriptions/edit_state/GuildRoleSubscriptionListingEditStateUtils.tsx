@@ -90,7 +90,7 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
           closure_129_16 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -181,7 +181,7 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
                   items = [];
                   items[HermesBuiltin.arraySpread(customEmojiById.roles, 0)] = dependencyMap;
                   obj2.roles = items;
-                  return guildId(11081).updateEmoji(obj2);
+                  return guildId(11100).updateEmoji(obj2);
                 }
               });
               closure_129_16 = closure_129_14.map((item) => {
@@ -191,11 +191,11 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
                   const found = roles.filter((item) => item !== dependencyMap);
                   if (found.length > 0) {
                     const obj3 = { guildId, emojiId: customEmojiById.id, roles: found };
-                    let updateEmojiResult = guildId(11081).updateEmoji(obj3);
-                    const obj2 = guildId(11081);
+                    let updateEmojiResult = guildId(11100).updateEmoji(obj3);
+                    const obj2 = guildId(11100);
                   } else {
-                    updateEmojiResult = guildId(11081).deleteEmoji(guildId, customEmojiById.id);
-                    const obj = guildId(11081);
+                    updateEmojiResult = guildId(11100).deleteEmoji(guildId, customEmojiById.id);
+                    const obj = guildId(11100);
                   }
                   return updateEmojiResult;
                 }
@@ -245,178 +245,107 @@ let closure_20 = async function _updateListingPeripheralsFromEditState(arg0) {
   }
 };
 let closure_21 = async function _createListingFromEditState(arg0) {
-  if (c7 === 2) {
-    c7 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp3 === 3) {
+  ({
+    guildId: closure_132_0,
+    editStateId: closure_132_1,
+    groupListingId: closure_132_2,
+    onBeforeDispatchNewListing: closure_132_3,
+  } = closure_0);
+  await "formatToPlainString";
+  if (1 === tmp4) {
     if (arg0 === 1) {
+      c7 = 3;
       throw value;
     } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
+      c7 = 3;
+      return { value, done: true };
     } else {
-      return { value: "JSON", done: null };
-    }
-  } else {
-    try {
-      c7 = 2;
-      if (0 === c6) {
-        if (arg0 === 1) {
-          c7 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c7 = 3;
-          const obj5 = { value, done: true };
-          return obj5;
-        } else {
-          closure_5 = tmp4;
-          c4 = 0;
-          closure_132_0 = undefined;
-          closure_132_1 = undefined;
-          closure_132_2 = undefined;
-          closure_132_3 = undefined;
-          ({
-            guildId: closure_132_0,
-            editStateId: closure_132_1,
-            groupListingId: closure_132_2,
-            onBeforeDispatchNewListing: closure_132_3,
-          } = closure_0);
-          closure_132_4 = undefined;
-          let name;
-          let description;
-          let channelBenefits;
-          let intangibleBenefits;
-          let priceTier;
-          let image;
-          let channelAccessFormat;
-          closure_132_12 = undefined;
-          let id;
-          closure_132_14 = undefined;
-          let templateTierCreationAnalyticsContext;
-          c6 = 1;
-          c7 = 1;
-          return { value: "formatToPlainString", done: true };
-        }
+      closure_132_4 = closure_133_10.getState().listings[closure_132_1];
+      closure_133_1(closure_133_3[20])(null != closure_132_4, "edit state does not exist");
+      const name = closure_132_4.name;
+      const description = closure_132_4.description;
+      const channelBenefits = closure_132_4.channelBenefits;
+      const intangibleBenefits = closure_132_4.intangibleBenefits;
+      const priceTier = closure_132_4.priceTier;
+      const image = closure_132_4.image;
+      const channelAccessFormat = closure_132_4.channelAccessFormat;
+      closure_133_1(closure_133_3[20])(null != name, "no name provided");
+      closure_133_1(closure_133_3[20])(null != description, "no description provided");
+      closure_133_1(closure_133_3[20])(null != priceTier, "no priceTier provided");
+      closure_133_1(closure_133_3[20])(null != image, "no image provided");
+      closure_132_12 = channelAccessFormat === closure_133_9.ALL_CHANNELS_ACCESS;
+      let id = closure_132_2;
+      if (null == id) {
+        c6 = 2;
+        c7 = 1;
+        return {
+          value: closure_133_2(closure_133_3[22]).createSubscriptionGroupListing(closure_132_0, {}),
+          done: false,
+        };
       } else {
-        if (1 === tmp4) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
-          } else {
-            closure_132_4 = closure_133_10.getState().listings[closure_132_1];
-            closure_133_1(closure_133_3[20])(null != closure_132_4, "edit state does not exist");
-            name = closure_132_4.name;
-            description = closure_132_4.description;
-            channelBenefits = closure_132_4.channelBenefits;
-            intangibleBenefits = closure_132_4.intangibleBenefits;
-            priceTier = closure_132_4.priceTier;
-            image = closure_132_4.image;
-            channelAccessFormat = closure_132_4.channelAccessFormat;
-            closure_133_1(closure_133_3[20])(null != name, "no name provided");
-            closure_133_1(closure_133_3[20])(null != description, "no description provided");
-            closure_133_1(closure_133_3[20])(null != priceTier, "no priceTier provided");
-            closure_133_1(closure_133_3[20])(null != image, "no image provided");
-            closure_132_12 = channelAccessFormat === closure_133_9.ALL_CHANNELS_ACCESS;
-            id = closure_132_2;
-            if (null == id) {
-              c6 = 2;
-              c7 = 1;
-              const obj7 = {
-                value: closure_133_2(closure_133_3[22]).createSubscriptionGroupListing(closure_132_0, {}),
-                done: false,
-              };
-              return obj7;
-            } else {
-              let tmp9 = null != channelBenefits;
-              if (tmp9) {
-                tmp9 = channelBenefits.length > 0;
-              }
-              if (tmp9) {
-                c6 = 3;
-                c7 = 1;
-                const obj9 = {
-                  value: closure_133_0(closure_133_3[25]).createChannelsFromTemplateTierBenefits(
-                    closure_132_0,
-                    channelBenefits,
-                  ),
-                  done: false,
-                };
-                return obj9;
-              }
-            }
-          }
-        } else if (2 === tmp4) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 3;
-            const obj11 = { value, done: true };
-            return obj11;
-          } else {
-            id = value.id;
-          }
-        } else if (arg0 === 1) {
-          c7 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c7 = 3;
-          const obj = { value, done: true };
-          return obj;
+        let tmp9 = null != channelBenefits;
+        if (tmp9) {
+          tmp9 = channelBenefits.length > 0;
         }
-        closure_1 = 0;
-        closure_2 = channelBenefits;
-        if (channelBenefits == null) {
-          closure_2 = [];
+        if (tmp9) {
+          c6 = 3;
+          c7 = 1;
+          return {
+            value: closure_133_0(closure_133_3[25]).createChannelsFromTemplateTierBenefits(
+              closure_132_0,
+              channelBenefits,
+            ),
+            done: false,
+          };
         }
-        items = [];
-        closure_1 = HermesBuiltin.arraySpread(closure_2, closure_1);
-        closure_3 = intangibleBenefits;
-        if (intangibleBenefits == null) {
-          closure_3 = [];
-        }
-        closure_1 = HermesBuiltin.arraySpread(closure_3, closure_1);
-        closure_132_14 = items;
-        templateTierCreationAnalyticsContext = closure_133_0(closure_133_3[25]).getTemplateTierCreationAnalyticsContext(
-          closure_132_1,
-          closure_132_0,
-        );
-        const obj3 = closure_133_0(closure_133_3[25]);
-        const obj12 = {
-          guildId: closure_132_0,
-          groupListingId: id,
-          data: null,
-          analyticsContext: null,
-          onBeforeDispatchNewListing: null,
-        };
-        const obj13 = {
-          can_access_all_channels: closure_132_12,
-          image,
-          name,
-          description,
-          benefits: closure_132_14,
-          priceTier,
-        };
-        obj12.data = obj13;
-        obj12.analyticsContext = templateTierCreationAnalyticsContext;
-        obj12.onBeforeDispatchNewListing = closure_132_3;
-        c7 = 3;
-        const obj14 = { value: closure_133_2(closure_133_3[22]).createSubscriptionListing(obj12), done: true };
-        return obj14;
       }
-    } catch (tmp52) {
-      c7 = tmp;
-      throw tmp52;
     }
+  } else if (2 === tmp4) {
+    if (arg0 === 1) {
+      c7 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c7 = 3;
+      return { value, done: true };
+    } else {
+      id = value.id;
+    }
+  } else if (arg0 === 1) {
+    c7 = 3;
+    throw value;
+  } else if (arg0 === 2) {
+    c7 = 3;
+    return { value, done: true };
   }
+  closure_1 = 0;
+  closure_2 = channelBenefits;
+  if (channelBenefits == null) {
+    closure_2 = [];
+  }
+  items = [];
+  closure_1 = HermesBuiltin.arraySpread(closure_2, closure_1);
+  closure_3 = intangibleBenefits;
+  if (intangibleBenefits == null) {
+    closure_3 = [];
+  }
+  closure_1 = HermesBuiltin.arraySpread(closure_3, closure_1);
+  closure_132_14 = items;
+  const templateTierCreationAnalyticsContext = closure_133_0(closure_133_3[25]).getTemplateTierCreationAnalyticsContext(
+    closure_132_1,
+    closure_132_0,
+  );
+  closure_133_0(closure_133_3[25]);
+  return closure_133_2(closure_133_3[22]).createSubscriptionListing({
+    guildId: closure_132_0,
+    groupListingId: id,
+    data: { can_access_all_channels: closure_132_12, image, name, description, benefits: closure_132_14, priceTier },
+    analyticsContext: templateTierCreationAnalyticsContext,
+    onBeforeDispatchNewListing: closure_132_3,
+  });
 };
-const GuildRoleSubscriptionEditStore = fn(17283);
+const GuildRoleSubscriptionEditStore = fn(17298);
 ({ AllChannelAccessOptions: closure_9, useEditStateStore: closure_10 } = GuildRoleSubscriptionEditStore);
-let closure_11 = fn(17262).GuildRoleSubscriptionBenefitTypes;
+let closure_11 = fn(17276).GuildRoleSubscriptionBenefitTypes;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_12, DEFAULT_ROLE_COLOR: map1 } = Constants);
 const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;
@@ -504,7 +433,7 @@ export function useName(listingId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = name(6665)(() => first);
+  const tmp2 = name(6679)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = listingId;
@@ -560,7 +489,7 @@ export function usePriceTier(editStateId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = priceTier(6665)(() => first);
+  const tmp2 = priceTier(6679)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = editStateId;
@@ -616,7 +545,7 @@ export function useDescription(editStateId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = description(6665)(() => first);
+  const tmp2 = description(6679)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = editStateId;
@@ -673,7 +602,7 @@ export function useImage(editStateId, arg1) {
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
   closure_129_2 = stateFromStores;
-  const tmp2 = image(6665)(() => first);
+  const tmp2 = image(6679)(() => first);
   closure_129_3 = tmp2;
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
@@ -716,7 +645,7 @@ export function useImage(editStateId, arg1) {
 }
 export function useApplicationId(listingId) {
   _require = listingId;
-  const f113499 = (application_id) => {
+  const f113790 = (application_id) => {
     application_id = undefined;
     if (application_id != null) {
       application_id = application_id.application_id;
@@ -727,7 +656,7 @@ export function useApplicationId(listingId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = f113499(6665)(() => first);
+  const tmp2 = f113790(6679)(() => first);
   dependencyMap = tmp2;
   const items1 = [stateFromStores, tmp2];
   return noop.useMemo(() => closure_3(c2), items1);
@@ -833,7 +762,7 @@ export function useRole(listingId, guildId) {
   }, items);
 }
 export function useRoleColor(editStateId, guildId) {
-  const tmp = roleColor(17284)(guildId, editStateId);
+  const tmp = roleColor(17299)(guildId, editStateId);
   editStateId = tmp;
   items = [tmp];
   let memo = noop.useMemo(() => {
@@ -883,7 +812,7 @@ export function useRoleColor(editStateId, guildId) {
   return items2;
 }
 export function useChannelAccessFormat(editStateId, guildId) {
-  const tmp = channelAccessFormat(17284)(guildId, editStateId);
+  const tmp = channelAccessFormat(17299)(guildId, editStateId);
   items = [tmp];
   let memo = noop.useMemo(() => {
     if (null == closure_0) {
@@ -947,7 +876,7 @@ export function useChannelBenefits(listingId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = channelBenefits(6665)(() => first);
+  const tmp2 = channelBenefits(6679)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = listingId;
@@ -1002,7 +931,7 @@ export function useIntangibleBenefits(listingId) {
   const stateFromStores = require("initialize").useStateFromStores(items, () =>
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
-  const tmp2 = intangibleBenefits(6665)(() => first);
+  const tmp2 = intangibleBenefits(6679)(() => first);
   const items1 = [stateFromStores, tmp2];
   let memo = noop.useMemo(() => closure_3(c2), items1);
   _require = listingId;
@@ -1044,7 +973,7 @@ export function useIntangibleBenefits(listingId) {
 }
 export function useTierEmojiIds(listingId, guildId) {
   _require = guildId;
-  const tmp = tierEmojiIds(17284)(guildId, listingId);
+  const tmp = tierEmojiIds(17299)(guildId, listingId);
   items = [EmojiStore];
   const items1 = [guildId];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(
@@ -1231,7 +1160,7 @@ export function useSubscriptionPlan(listingId) {
     GuildRoleSubscriptionsStore.getSubscriptionListing(closure_0),
   );
   closure_129_2 = stateFromStores;
-  let tmp2 = first(6665)(() => first);
+  let tmp2 = first(6679)(() => first);
   closure_129_3 = tmp2;
   const items1 = [stateFromStores, tmp2];
   const memo = noop.useMemo(() => closure_3(c2), items1);
@@ -1374,7 +1303,7 @@ export function useCreateOrUpdateListingFromEditState() {
             closure_129_7 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -1429,8 +1358,8 @@ export function useCreateOrUpdateListingFromEditState() {
                   if (null != channelBenefits) {
                     const benefits = subscriptionListing.role_benefits.benefits;
                     const benefits1 = subscriptionListing.role_benefits.benefits;
-                    const found = benefits.filter(closure_1_0(17286).isChannelBenefit);
-                    const found1 = benefits1.filter(closure_1_0(17286).isIntangibleBenefit);
+                    const found = benefits.filter(closure_1_0(17301).isChannelBenefit);
+                    const found1 = benefits1.filter(closure_1_0(17301).isIntangibleBenefit);
                     if (channelBenefits == null) {
                       channelBenefits = found;
                     }
@@ -1444,8 +1373,8 @@ export function useCreateOrUpdateListingFromEditState() {
                   }
                   if (!obj2.isEmpty(obj)) {
                     const obj4 = { guildId, groupListingId, listingId: editStateId, data: obj };
-                    subscriptionListing = closure_1_2(7690).updateSubscriptionListing(obj4);
-                    const obj3 = closure_1_2(7690);
+                    subscriptionListing = closure_1_2(7704).updateSubscriptionListing(obj4);
+                    const obj3 = closure_1_2(7704);
                   }
                   return subscriptionListing;
                 })(obj5),

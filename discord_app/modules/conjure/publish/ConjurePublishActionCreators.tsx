@@ -56,7 +56,7 @@ let closure_10 = async function _unpublishProject(arg0) {
           ({ guildId: closure_130_1, alsoRemovePreviewBot: closure_130_2, deleteChannels: closure_130_3 } = closure_1);
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -268,7 +268,7 @@ let closure_12 = async function _refreshPublishedProject(arg0) {
           closure_130_15 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -309,7 +309,12 @@ let closure_12 = async function _refreshPublishedProject(arg0) {
             closure_130_8 = tmp73Result;
             c4 = 2;
             c5 = 1;
-            const obj5 = { value: closure_131_0(closure_131_2[8]).getProject(closure_130_0), done: false };
+            const obj5 = {
+              value: closure_131_0(closure_131_2[11]).queueConjureProjectSave(closure_130_0, () =>
+                closure_0(closure_2[8]).getProject(closure_1_0),
+              ),
+              done: false,
+            };
             return obj5;
           } else if (closure_130_1) {
             let application_id2 = tmp50.preview_application_id;

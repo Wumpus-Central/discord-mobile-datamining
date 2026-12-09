@@ -1,6 +1,7 @@
 // discord_app/modules/voice_panel/native/VoicePanelContainer.tsx
-import _mod5104 from "../../../../_runtime/metro/05104__.js";
+import _mod5119 from "../../../../_runtime/metro/05119__.js";
 import native from "../../../../discord_common/js/packages/design/native.tsx";
+import CallTransferDock from "../../call_transfer/native/CallTransferDock.tsx";
 import VoicePanelControllerDefault from "VoicePanelController.tsx";
 import VoicePanelUIDefault from "VoicePanelUI.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -44,9 +45,10 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/VoicePanelContainer.tsx");
 
 export default noop.memo(function VoicePanelContainer() {
-  const tmp = VoicePanelStore((channels) => Array.from(channels.channels), _mod5104.shallow);
+  const callTransferPanel = CallTransferDock.useCallTransferPanel();
+  const tmp2 = VoicePanelStore((channels) => Array.from(channels.channels), _mod5119.shallow);
   return jsx(native.TransitionGroup, {
-    items: VoicePanelStore((channels) => Array.from(channels.channels), _mod5104.shallow),
+    items: VoicePanelStore((channels) => Array.from(channels.channels), _mod5119.shallow),
     getItemKey: getChannelKey,
     renderItem: renderVoicePanel,
   });

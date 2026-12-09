@@ -1,6 +1,6 @@
 // discord_app/modules/game_profile/native/components/GameProfileSkeleton.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef1658 from "../../../../../_runtime/metro/01658__.js";
+import _modDef1659 from "../../../../../_runtime/metro/01659__.js";
 import GameProfileSkeletonPulse from "GameProfileSkeletonPulse.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -17,7 +17,7 @@ class GameProfileSkeletonPlaceholder {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   placeholder: { backgroundColor: nativeDefault.colors.ICON_MUTED },
   button: null,
@@ -53,7 +53,7 @@ export function GameProfileSkeletonContainer(animationDelayMs) {
   };
   items = [style, skeletonPulseStyle];
   obj2.style = items;
-  return jsx(_modDef1658.View, {
+  return jsx(_modDef1659.View, {
     style: null,
     accessible: false,
     accessibilityElementsHidden: true,

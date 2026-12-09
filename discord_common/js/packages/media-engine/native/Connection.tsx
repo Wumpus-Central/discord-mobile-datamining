@@ -4,17 +4,17 @@ import inject from "inject.tsx";
 import RosterUpdate from "RosterUpdate.tsx";
 import VideoQualityManager from "../VideoQualityManager.tsx";
 import discord_common_BaseConnectionEvent from "../BaseConnectionEvent.tsx";
-import _modDef5440 from "../../../../../_runtime/metro/05440__.js";
+import _modDef5454 from "../../../../../_runtime/metro/05454__.js";
 import VideoCodecUtils from "../utils/VideoCodecUtils.tsx";
 import discord_common_VoiceEngine from "VoiceEngine.tsx";
-import reduceDefault from "../../../../../_runtime/05488_reduce.js";
-import _modDef5491 from "../../../../../_runtime/metro/05491__.js";
+import reduceDefault from "../../../../../_runtime/05502_reduce.js";
+import _modDef5505 from "../../../../../_runtime/metro/05505__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import BaseConnection from "../BaseConnection.tsx";
 
 require = fn;
-let Constants = fn(5401);
+let Constants = fn(5415);
 ({
   StatsFilter: hasOwnProperty,
   ExperimentFlags: closure_6,
@@ -24,7 +24,7 @@ let Constants = fn(5401);
   MediaTypes: closure_10,
   SIMULCAST_HQ_QUALITY: closure_11,
 } = Constants);
-Constants = fn(5424);
+Constants = fn(5438);
 ({
   NATIVE_MODE_VALUES: closure_12,
   InputModes: map1,
@@ -252,7 +252,7 @@ class Connection extends tmp4 {
       closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.VideoCodecError, arg0);
     };
     tmp1.handleVideo = function handleVideo(arg0, ssrc, arg2, arr) {
-      const tmp2 = _modDef5440(closure_0.videoStreamParameters);
+      const tmp2 = _modDef5454(closure_0.videoStreamParameters);
       closure_0 = tmp2;
       if (arg0 === closure_0.userId) {
         if (null != arr) {
@@ -422,9 +422,9 @@ class Connection extends tmp4 {
               if (diff1 >= 0) {
                 closure_0.emit(
                   discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate,
-                  100 * _modDef5491(diff1 / (diff + diff1), 0, 1),
+                  100 * _modDef5505(diff1 / (diff + diff1), 0, 1),
                 );
-                const tmp6 = _modDef5491(diff1 / (diff + diff1), 0, 1);
+                const tmp6 = _modDef5505(diff1 / (diff + diff1), 0, 1);
               }
             }
             const outbound = rtp.rtp.outbound;
@@ -612,7 +612,7 @@ prototype["initialize"] = function initialize(address) {
   ];
   address.streamParameters = items;
   address.context = this.context;
-  const voiceEngine = createVoiceConnection(2138).getVoiceEngine();
+  const voiceEngine = createVoiceConnection(2139).getVoiceEngine();
   if (null != voiceEngine.createOwnStreamConnectionWithOptions) {
     if (self.context !== constants5.STREAM) {
       const createVoiceConnectionWithOptions = voiceEngine.createVoiceConnectionWithOptions;
@@ -889,7 +889,7 @@ prototype["initialize"] = function initialize(address) {
     });
     self.conn = fnResult;
     dependencyMap = fnResult;
-    self.passSecureFramesExecuteCallback = tmp4(2138).supportsFeature(constants8.SECURE_FRAMES_EXECUTE_CALLBACK);
+    self.passSecureFramesExecuteCallback = tmp4(2139).supportsFeature(constants8.SECURE_FRAMES_EXECUTE_CALLBACK);
     if (fnResult.setOnConnectionFailedCallback != null) {
       let result1 = setOnConnectionFailedCallback(self.handleConnectionFailed);
     }
@@ -980,7 +980,7 @@ prototype["initialize"] = function initialize(address) {
       });
     }
     self.on("newListener", self.handleNewListenerNative);
-    const tmp4Result = tmp4(2138);
+    const tmp4Result = tmp4(2139);
   }
   let obj = {
     type: constants2.AUDIO,
@@ -989,7 +989,7 @@ prototype["initialize"] = function initialize(address) {
     maxBitrate: 64000,
     soundshare: this.context === constants5.STREAM,
   };
-  let obj2 = createVoiceConnection(2138);
+  let obj2 = createVoiceConnection(2139);
   tmp4 = createVoiceConnection;
 };
 prototype["setCodecs"] = function setCodecs(OPUS, H264, context) {
@@ -2017,7 +2017,7 @@ prototype["setStreamParameters"] = function setStreamParameters(arg0) {
         const _Error = Error;
         const error = new Error("Invalid rid");
         iter(error);
-        return { v: "isArray" };
+        return { v: "guild" };
       } else {
         items = [];
         if (!_modDef1412(self.videoStreamParameters[findIndexResult], closure_1[findIndexResult])) {

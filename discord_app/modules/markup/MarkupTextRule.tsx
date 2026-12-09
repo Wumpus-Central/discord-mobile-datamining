@@ -1,10 +1,10 @@
 // discord_app/modules/markup/MarkupTextRule.tsx
-import _modDef2073 from "../../../_runtime/metro/02073__.js";
+import _modDef2074 from "../../../_runtime/metro/02074__.js";
 
 const tmp2 = /^[\s\S]+?(?=[^0-9A-Za-z\s\u00c0-\uffff]|\n\n| {2,}\n|\w+:\S|[0-9]+\.|$)/;
 const obj = {};
-const merged = Object.assign(_modDef2073.defaultRules.text);
-const t = fn(2073);
+const merged = Object.assign(_modDef2074.defaultRules.text);
+const t = fn(2074);
 obj.match = t.anyScopeRegex(tmp2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/markup/MarkupTextRule.tsx");

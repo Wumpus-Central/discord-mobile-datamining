@@ -99,7 +99,7 @@ function createTab(routeTabForLocation, arg1) {
     items[HermesBuiltin.arraySpread(mapped, 0)] = routeTabForLocation;
     let substr1 = items.slice(-11);
   } else {
-    handleChannelSelect(13783);
+    handleChannelSelect(13807);
     substr1 = mapped;
   }
   const obj2 = { id: null };
@@ -200,7 +200,7 @@ function navigateTo(routeTabForLocation2) {
             }
             if (found.pinned) {
               closure_129_0 = routeTabForLocation2;
-              const found2 = items.find((item) => handleChannelSelect(13783).isSameTabLocation(item, closure_0));
+              const found2 = items.find((item) => handleChannelSelect(13807).isSameTabLocation(item, closure_0));
               if (null != found2) {
                 ({ id: c18, id } = found2);
               } else {
@@ -287,7 +287,7 @@ function navigateTo(routeTabForLocation2) {
           }
           return tmp11;
         }
-        obj2 = handleChannelSelect(13783);
+        obj2 = handleChannelSelect(13807);
       }
       return false;
     }
@@ -304,7 +304,7 @@ function getHistoryStep(found, routeTabForLocation2) {
       while (iter !== undefined) {
         let tmp10 = found.entries[found.index + nextResult];
         if (null != tmp10) {
-          let obj2 = handleChannelSelect(13783);
+          let obj2 = handleChannelSelect(13807);
           if (obj2.isSameTabLocation(tmp11, routeTabForLocation2)) {
             iter.return();
             return nextResult;
@@ -314,7 +314,7 @@ function getHistoryStep(found, routeTabForLocation2) {
       }
       return null;
     }
-    tmp2Result = handleChannelSelect(13783);
+    tmp2Result = handleChannelSelect(13807);
   }
   return null;
 }
@@ -322,7 +322,7 @@ function initializeTabs() {
   if (c20) {
     if (0 === items.length) {
       const _window3 = window;
-      let routeTabForLocation = routeTabForLocation2(13783).getRouteTabForLocation(window.location);
+      let routeTabForLocation = routeTabForLocation2(13807).getRouteTabForLocation(window.location);
       if (null == routeTabForLocation) {
         const currentlySelectedChannelId = SelectedChannelStore.getCurrentlySelectedChannelId();
         let tmp53 = null;
@@ -348,7 +348,7 @@ function initializeTabs() {
         flag4 = true;
       }
       let tmp45 = flag4;
-      const obj9 = routeTabForLocation2(13783);
+      const obj9 = routeTabForLocation2(13807);
     } else {
       tmp45 = trimToMaxTabs();
     }
@@ -364,7 +364,7 @@ function initializeTabs() {
     if ("reload" === type) {
       if (items.some((id) => id.id === id)) {
         const _window2 = window;
-        let routeTabForLocation1 = routeTabForLocation2(13783).getRouteTabForLocation(window.location);
+        let routeTabForLocation1 = routeTabForLocation2(13807).getRouteTabForLocation(window.location);
         if (null == routeTabForLocation1) {
           const currentlySelectedChannelId1 = SelectedChannelStore.getCurrentlySelectedChannelId();
           let tmp39 = null;
@@ -383,7 +383,7 @@ function initializeTabs() {
           routeTabForLocation1 = tmp39;
         }
         let flag2 = false !== navigateTo(routeTabForLocation1);
-        const obj7 = routeTabForLocation2(13783);
+        const obj7 = routeTabForLocation2(13807);
       }
       if (!flag2) {
         flag2 = tmp2;
@@ -392,7 +392,7 @@ function initializeTabs() {
     }
     tmp2 = trimToMaxTabs();
     const _window = window;
-    routeTabForLocation2 = routeTabForLocation2(13783).getRouteTabForLocation(window.location);
+    routeTabForLocation2 = routeTabForLocation2(13807).getRouteTabForLocation(window.location);
     if (null == routeTabForLocation2) {
       const currentlySelectedChannelId2 = SelectedChannelStore.getCurrentlySelectedChannelId();
       let tmp13 = null;
@@ -412,8 +412,8 @@ function initializeTabs() {
     }
     if (routeTabForLocation2 == null) {
       const obj5 = { pathname: DefaultRouteStore.defaultRoute };
-      routeTabForLocation2 = tmp8(13783).getRouteTabForLocation(obj5);
-      const tmp8Result = tmp8(13783);
+      routeTabForLocation2 = tmp8(13807).getRouteTabForLocation(obj5);
+      const tmp8Result = tmp8(13807);
     }
     flag2 = false;
     if (null != routeTabForLocation2) {
@@ -480,10 +480,10 @@ function initializeTabs() {
           });
           flag2 = true;
         }
-        tmp8Result2 = tmp8(13783);
+        tmp8Result2 = tmp8(13807);
       }
     }
-    let obj = routeTabForLocation2(13783);
+    let obj = routeTabForLocation2(13807);
   }
 }
 function trimToMaxTabs() {
@@ -731,7 +731,7 @@ function loadTabsForUser(id) {
   c20 = false;
 }
 const Routes = fn(1071).Routes;
-const isStaticChannelRoute = fn(5045).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5060).isStaticChannelRoute;
 let items = [];
 let tabId = null;
 let c15 = null;
@@ -795,7 +795,7 @@ prototype["initialize"] = function initialize(arg0) {
   closure_37 = obj;
   c38 = null;
   loadTabsForUser(AuthenticationStore.getId());
-  tabsExperimentEnabled = handleChannelSelect(13784).getTabsExperimentEnabled("ChannelTabsStore.initialize");
+  tabsExperimentEnabled = handleChannelSelect(13808).getTabsExperimentEnabled("ChannelTabsStore.initialize");
   if (tabsExperimentEnabled !== tabsExperimentEnabled) {
     if (tabsExperimentEnabled) {
       tabsExperimentEnabled = c19;
@@ -804,7 +804,7 @@ prototype["initialize"] = function initialize(arg0) {
       initializeTabs();
     }
   }
-  const obj3 = handleChannelSelect(13784);
+  const obj3 = handleChannelSelect(13808);
 };
 prototype["getState"] = function getState() {
   if (null == c38) {
@@ -1438,7 +1438,7 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
     if (id !== c38) {
       loadTabsForUser(id);
     }
-    tabsExperimentEnabled = handleChannelSelect(13784).getTabsExperimentEnabled(
+    tabsExperimentEnabled = handleChannelSelect(13808).getTabsExperimentEnabled(
       "ChannelTabsStore.handleConnectionOpen",
     );
     let flag = tabsExperimentEnabled !== tabsExperimentEnabled;

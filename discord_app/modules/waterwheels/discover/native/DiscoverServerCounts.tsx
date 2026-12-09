@@ -1,7 +1,7 @@
 // discord_app/modules/waterwheels/discover/native/DiscoverServerCounts.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2684 from "../../Waterwheels.messages.js";
+import _modDef2685 from "../../Waterwheels.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -9,7 +9,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   counts: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 },
   count: null,
@@ -144,7 +144,7 @@ export default function DiscoverServerCounts(arg0) {
       if (null != tmp12) {
         const intl3 = util.intl;
         const obj7 = { formattedCount: tmp12 };
-        formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2684["1T9/af"], obj7);
+        formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2685["1T9/af"], obj7);
       }
       obj6.children = formatToPlainStringResult1;
       items2[1] = hasOwnProperty(Text_Text.Text, obj6);
@@ -170,7 +170,7 @@ export default function DiscoverServerCounts(arg0) {
       if (null != tmp7) {
         const intl4 = util.intl;
         const obj11 = { formattedCount: tmp7 };
-        formatToPlainStringResult = intl4.formatToPlainString(_modDef2684.zLb6Nu, obj11);
+        formatToPlainStringResult = intl4.formatToPlainString(_modDef2685.zLb6Nu, obj11);
       }
       obj10.children = formatToPlainStringResult;
       items5[1] = hasOwnProperty(Text_Text.Text, obj10);

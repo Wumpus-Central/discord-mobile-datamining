@@ -2,6 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
 import QuestTypes from "../../QuestTypes.tsx";
+import QuestDockUtils from "QuestDockUtils.tsx";
 import QuestBottomSheet from "../QuestBottomSheet/QuestBottomSheet.tsx";
 import QuestBottomSheetHeaderDefault from "../QuestBottomSheet/QuestBottomSheetHeader.tsx";
 import QuestBottomSheetFooterDefault from "../QuestBottomSheet/QuestBottomSheetFooter.tsx";
@@ -78,10 +79,10 @@ function EnrolledBodyWatchTask(quest) {
                 tmp12 = tmp16;
               }
               if (tmp12) {
-                const obj4 = { questId: tmp2.id, sourceQuestContent: quest(6058).QuestContent.QUEST_BAR_MOBILE };
+                const obj4 = { questId: tmp2.id, sourceQuestContent: quest(6072).QuestContent.QUEST_BAR_MOBILE };
                 v1 = 1;
                 c2 = 1;
-                const obj5 = { value: setRestingQuestDockMode(17162)(obj4), done: false };
+                const obj5 = { value: setRestingQuestDockMode(17173)(obj4), done: false };
                 return obj5;
               } else {
                 c2 = 3;
@@ -215,14 +216,14 @@ function EnrolledBodyPlayStreamTask(quest) {
   return gesture(state, obj3);
 }
 const View = fn(17).View;
-const QuestConstants = fn(6055);
+const QuestConstants = fn(6069);
 ({ QuestDockMode: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
-const QuestDockConstants = fn(17127);
+const QuestDockConstants = fn(17138);
 ({ QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT: closure_10, QUEST_DOCK_EXPANDED_PADDING_BOTTOM } = QuestDockConstants);
 ({ QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, QUEST_DOCK_EXPANDED_ENROLLED_PADDING_TOP } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   wrapper: {
     flexGrow: 0,
@@ -254,17 +255,17 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockEnrolledBody.tsx");
 
 export default noop.memo(function QuestDockEnrolledBody() {
-  const questDockQuest = minExpandedContentHeight(17159).useQuestDockQuest();
-  const obj = minExpandedContentHeight(17159);
+  const questDockQuest = minExpandedContentHeight(17170).useQuestDockQuest();
+  let obj = minExpandedContentHeight(17170);
   minExpandedContentHeight = noop.useContext(
-    minExpandedContentHeight(17128).QuestDockGestureContext,
+    minExpandedContentHeight(17139).QuestDockGestureContext,
   ).minExpandedContentHeight;
   items = [minExpandedContentHeight];
   const items1 = [minExpandedContentHeight];
   const callback = noop.useCallback((nativeEvent) => {
-    const height = nativeEvent.nativeEvent.layout.height;
-    if (minExpandedContentHeight.get() !== height) {
-      const result = minExpandedContentHeight.set(height);
+    const roundToNearestPixelResult = QuestDockUtils.roundToNearestPixel(nativeEvent.nativeEvent.layout.height);
+    if (minExpandedContentHeight.get() !== roundToNearestPixelResult) {
+      const result = minExpandedContentHeight.set(roundToNearestPixelResult);
     }
   }, items);
   const effect = noop.useEffect(

@@ -18,7 +18,6 @@ import BountiesModalActionCreatorsDefault from "BountiesModal/BountiesModalActio
 import BountiesModalTypes from "BountiesModal/BountiesModalTypes.tsx";
 import QuestHomeEmptyStateDefault from "QuestHomeEmptyState.tsx";
 import QuestHomeBountiesDefault from "QuestHomeBounties.tsx";
-import HexagonCampaignQuestHomeHeaderDefault from "../../hexagon_campaign/native/HexagonCampaignQuestHomeHeader.tsx";
 import OrbsArcadeQuestHomeSectionDefault from "../../orbs_arcade/native/OrbsArcadeQuestHomeSection.tsx";
 import QuestHomeOpenTriggerPoint2 from "../../experiments/trigger_points/QuestHomeOpenTriggerPoint.tsx";
 import QuestHomeRoundtripTrackerDefault from "../QuestHomeRoundtripTracker.tsx";
@@ -30,11 +29,11 @@ import QuestStore from "../QuestStore.tsx";
 import QuestUtmStore from "../QuestUtmStore.tsx";
 
 require = fn;
-function EmptyStateNoQuestsAvailable(hasContentAbove) {
+function EmptyStateNoQuestsAvailable() {
   const navigation = useNavigation.useNavigation();
   items = [navigation];
   const callback = noop.useCallback(() => navigation.goBack(), items);
-  const obj2 = { hasContentAbove: hasContentAbove.hasContentAbove, action: null };
+  const obj2 = { action: null };
   const obj3 = { variant: "secondary", text: null, onPress: null };
   const intl = util.intl;
   obj3.text = intl.string(util.t["/g10LC"]);
@@ -42,13 +41,12 @@ function EmptyStateNoQuestsAvailable(hasContentAbove) {
   obj2.action = colors(components_Button_Button.Button, obj3);
   return colors(QuestHomeEmptyStateDefault, obj2);
 }
-function EmptyStateFiltered(arg0) {
-  ({ onClearFilters, hasContentAbove } = arg0);
-  const obj = { hasContentAbove, action: null, title: null, subtitle: null };
+function EmptyStateFiltered(onClearFilters) {
+  const obj = { action: null, title: null, subtitle: null };
   const obj2 = { variant: "secondary", text: null, onPress: null };
   const intl = util.intl;
   obj2.text = intl.string(util.t.urZl31);
-  obj2.onPress = onClearFilters;
+  obj2.onPress = onClearFilters.onClearFilters;
   obj.action = colors(components_Button_Button.Button, obj2);
   const intl2 = util.intl;
   obj.title = intl2.string(util.t.PBfFnx);
@@ -90,13 +88,13 @@ function QuestsSectionHeader(onLayout) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6, StyleSheet } = get_ActivityIndicator);
-const QuestHomeSection = fn(9665).QuestHomeSection;
-const QuestsExperimentLocations = fn(6055).QuestsExperimentLocations;
+const QuestHomeSection = fn(9681).QuestHomeSection;
+const QuestsExperimentLocations = fn(6069).QuestsExperimentLocations;
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, UserSettingsSections: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   container: { flex: 1 },
   loadingContainer: null,
@@ -134,20 +132,20 @@ let closure_23 = noop.memo(function MeasuredHeader(onLayout) {
     obtainableOrbRewards,
     showOrbShopPlaceholderCarousel,
   } = onLayout);
-  items = [colors(HeaderPreviewButton, {}), colors(HexagonCampaignQuestHomeHeaderDefault, {}), , ,];
+  items = [colors(HeaderPreviewButton, {}), , ,];
   let tmp3Result = null;
   if (shouldShowBounties) {
     const obj2 = { orbShopProducts, obtainableOrbRewards, showOrbShopPlaceholderCarousel };
     tmp3Result = colors(HeaderWithBounties, obj2);
   }
-  items[2] = tmp3Result;
+  items[1] = tmp3Result;
   let tmp3Result2 = null;
   if (shouldShowOrbsArcade) {
     const obj3 = { location: QuestsExperimentLocations.QUEST_HOME_MOBILE, onLayout: onOrbsArcadeSectionLayout };
     tmp3Result2 = colors(OrbsArcadeQuestHomeSectionDefault, obj3);
   }
-  items[3] = tmp3Result2;
-  items[4] = colors(QuestsSectionHeader, { onLayout: onQuestsSectionHeaderLayout });
+  items[2] = tmp3Result2;
+  items[3] = colors(QuestsSectionHeader, { onLayout: onQuestsSectionHeaderLayout });
   obj.children = items;
   return closure_1_16(hasOwnProperty, obj);
 });
@@ -168,9 +166,10 @@ export default noop.memo(function QuestHome(filters) {
   let products;
   let obtainableOrbRewards;
   let showPlaceholderCarousel;
-  const isEligibleForQuests = scrollToQuestId(sortMethod[28]).getIsEligibleForQuests();
+  const isEligibleForQuests = scrollToQuestId(sortMethod[27]).getIsEligibleForQuests();
   let tmp4 = previewAdCreativeIds();
-  let obj = scrollToQuestId(sortMethod[28]);
+  let obj = scrollToQuestId(sortMethod[27]);
+  let tmp5 = filters;
   items = [filters, sortMethod];
   const filteredQuests = scrollToQuestId(sortMethod[23]).useFilteredQuests(
     scrollToQuestId(sortMethod[23]).QuestTabs.ALL,
@@ -184,7 +183,7 @@ export default noop.memo(function QuestHome(filters) {
   const items1 = [ref];
   const stateFromStoresArray = scrollToQuestId(sortMethod[12]).useStateFromStoresArray(items1, () => {
     quests = ref.quests;
-    const found = Array.from(quests.values()).filter((item) => !scrollToQuestId(sortMethod[30]).isQuestExpired(item));
+    const found = Array.from(quests.values()).filter((item) => !scrollToQuestId(sortMethod[29]).isQuestExpired(item));
     const mapped = found.map((id) => id.id);
     return mapped.sort();
   }, []);
@@ -375,9 +374,9 @@ export default noop.memo(function QuestHome(filters) {
   const tmp29 = callback4((getUtmCurrentContext) => getUtmCurrentContext.getUtmCurrentContext());
   const obj6 = { name: null, type: null, properties: null };
   let obj5 = scrollToQuestId(sortMethod[12]);
-  obj6.name = scrollToQuestId(sortMethod[37]).ImpressionNames.QUEST_HOME;
-  obj6.type = scrollToQuestId(sortMethod[37]).ImpressionTypes.VIEW;
-  const tmp30 = filters(sortMethod[36]);
+  obj6.name = scrollToQuestId(sortMethod[36]).ImpressionNames.QUEST_HOME;
+  obj6.type = scrollToQuestId(sortMethod[36]).ImpressionTypes.VIEW;
+  const tmp30 = filters(sortMethod[35]);
   obj6.properties = {
     utm_source_current: tmp29.utmSourceCurrent,
     utm_medium_current: tmp29.utmMediumCurrent,
@@ -418,22 +417,22 @@ export default noop.memo(function QuestHome(filters) {
   });
   const obj8 = scrollToQuestId(sortMethod[23]);
   const obj9 = { selectedSortMethod: sortMethod, selectedFilters: filters, numQuestsVisible: quests.length };
-  const enabled = scrollToQuestId(sortMethod[39]).useVirtualCurrencyMobileEnabled().enabled;
-  const QuestHomeBountiesFeatureGateExperiment = scrollToQuestId(sortMethod[40]).QuestHomeBountiesFeatureGateExperiment;
-  const OrbsHoldoutExperiment = scrollToQuestId(sortMethod[41]).OrbsHoldoutExperiment;
+  const enabled = scrollToQuestId(sortMethod[38]).useVirtualCurrencyMobileEnabled().enabled;
+  const QuestHomeBountiesFeatureGateExperiment = scrollToQuestId(sortMethod[39]).QuestHomeBountiesFeatureGateExperiment;
+  const OrbsHoldoutExperiment = scrollToQuestId(sortMethod[40]).OrbsHoldoutExperiment;
   const enabled2 = OrbsHoldoutExperiment.useConfig({ location: callback6.QUEST_HOME_MOBILE }).enabled;
-  const OrbsArcadeExperiment = scrollToQuestId(sortMethod[42]).OrbsArcadeExperiment;
+  const OrbsArcadeExperiment = scrollToQuestId(sortMethod[41]).OrbsArcadeExperiment;
   let enabled3 = OrbsArcadeExperiment.useConfig({ location: callback6.QUEST_HOME_MOBILE }).enabled;
-  const obj10 = scrollToQuestId(sortMethod[39]);
+  const obj10 = scrollToQuestId(sortMethod[38]);
   const obj11 = { location: callback6.QUEST_HOME_MOBILE };
   const obj12 = { location: callback6.QUEST_HOME_MOBILE };
   const obj13 = { location: callback6.QUEST_HOME_MOBILE };
-  const params = scrollToQuestId(sortMethod[43]).useRoute().params;
+  const params = scrollToQuestId(sortMethod[42]).useRoute().params;
   previewAdCreativeIds = undefined;
   if (params != null) {
     previewAdCreativeIds = params.previewAdCreativeIds;
   }
-  const obj14 = scrollToQuestId(sortMethod[43]);
+  const obj14 = scrollToQuestId(sortMethod[42]);
   const fetchQuestHomeBounties = scrollToQuestId(sortMethod[23]).useFetchQuestHomeBounties({ previewAdCreativeIds });
   isLoading = fetchQuestHomeBounties.isLoading;
   questHomeBounties = fetchQuestHomeBounties.questHomeBounties;
@@ -463,11 +462,11 @@ export default noop.memo(function QuestHome(filters) {
     enabled4 = !enabled2;
   }
   if (enabled4) {
-    enabled4 = tmp(tmp2[46]).shouldShowBountiesGivenFilters(filters);
-    const tmpResult6 = tmp(tmp2[46]);
+    enabled4 = tmp(tmp2[45]).shouldShowBountiesGivenFilters(filters);
+    const tmpResult5 = tmp(tmp2[45]);
   }
   const tmpResult = scrollToQuestId(sortMethod[23]);
-  const questHomeOrbShopCarouselData = scrollToQuestId(sortMethod[47]).useQuestHomeOrbShopCarouselData({
+  const questHomeOrbShopCarouselData = scrollToQuestId(sortMethod[46]).useQuestHomeOrbShopCarouselData({
     enabled: enabled4,
   });
   products = questHomeOrbShopCarouselData.products;
@@ -496,7 +495,7 @@ export default noop.memo(function QuestHome(filters) {
     tmp40 = questHomeBounties.length > 0;
   }
   closure_130_0 = tmp40;
-  const tmpResult7 = scrollToQuestId(sortMethod[47]);
+  const tmpResult6 = scrollToQuestId(sortMethod[46]);
   const navigation = scrollToQuestId(sortMethod[13]).useNavigation();
   closure_130_1 = navigation;
   closure_130_2 = obj3.useRef(false);
@@ -590,11 +589,11 @@ export default noop.memo(function QuestHome(filters) {
       skipRemountKey: true,
       sourceQuestContent: QuestTypes.QuestContent.QUEST_HOME_MOBILE,
       children() {
-        return callback9(scrollToQuestId(sortMethod[49]).QuestCard, {
+        return callback9(scrollToQuestId(sortMethod[48]).QuestCard, {
           quest: item,
           questContentPosition: index,
           containerPadding: 0,
-          sourceQuestContent: scrollToQuestId(sortMethod[44]).QuestContent.QUEST_HOME_MOBILE,
+          sourceQuestContent: scrollToQuestId(sortMethod[43]).QuestContent.QUEST_HOME_MOBILE,
         });
       },
     });
@@ -637,7 +636,7 @@ export default noop.memo(function QuestHome(filters) {
       const obj2 = { includesBounties: ref2.current };
       QuestHomeRoundtripTrackerDefault.startTracking(obj2);
       return () => {
-        filters(sortMethod[50]).clearTracking();
+        filters(sortMethod[49]).clearTracking();
       };
     }
   }, items23);
@@ -652,12 +651,7 @@ export default noop.memo(function QuestHome(filters) {
       QuestHomeRoundtripTrackerDefault.stopTracking(obj2);
     }
   }, items24);
-  const tmpResult8 = scrollToQuestId(sortMethod[13]);
-  const shouldShowPreviewToolTab = scrollToQuestId(sortMethod[23]).useShouldShowPreviewToolTab();
-  const tmpResult9 = scrollToQuestId(sortMethod[23]);
-  const isHexagonCampaignQuestHomeHeaderEnabled = scrollToQuestId(
-    sortMethod[51],
-  ).useIsHexagonCampaignQuestHomeHeaderEnabled("QuestHome");
+  scrollToQuestId(sortMethod[23]);
   if (!isEligibleForQuests) {
     return null;
   } else if (tmp49) {
@@ -666,27 +660,21 @@ export default noop.memo(function QuestHome(filters) {
     obj15.style = items25;
     tmp4 = isFetchingCurrentQuests;
     obj15.children = callback9(isFetchingCurrentQuests, { animating: true });
-    let tmp67Result = callback9(excludedQuests, obj15);
+    let tmp66Result = callback9(excludedQuests, obj15);
   } else if (0 === quests.length) {
     const obj16 = { style: null, children: null };
     const items26 = [tmp4.container, containerStyle];
     obj16.style = items26;
-    const items27 = [callback9(tmp5(tmp2[26]), {})];
     if (0 === filters.length) {
-      const obj17 = { hasContentAbove: isHexagonCampaignQuestHomeHeaderEnabled };
-      let tmp59Result = tmp59(isLoading, obj17);
+      let tmp57Result = tmp57(isLoading, {});
     } else {
-      const obj18 = {
-        onClearFilters: filters.onClearFilters,
-        hasContentAbove: isHexagonCampaignQuestHomeHeaderEnabled,
-      };
-      tmp59Result = tmp59(questHomeBounties, obj18);
+      const obj17 = { onClearFilters: filters.onClearFilters };
+      tmp57Result = tmp57(questHomeBounties, obj17);
     }
-    items27[1] = tmp59Result;
-    obj16.children = items27;
-    ref1(excludedQuests, obj16);
+    obj16.children = tmp57Result;
+    callback9(excludedQuests, obj16);
   } else {
-    const obj19 = {
+    const obj18 = {
       ref,
       contentContainerStyle: null,
       style: null,
@@ -701,24 +689,24 @@ export default noop.memo(function QuestHome(filters) {
       onLoad: null,
       scrollEventThrottle: 16,
     };
-    if (enabled4) {
-      let num = 0;
-      const obj20 = { paddingTop: num, paddingBottom: filters(sortMethod[29])().bottom };
-      obj19.contentContainerStyle = obj20;
-      const items28 = [tmp4.container, containerStyle];
-      obj19.style = items28;
-      let intl = tmp(tmp2[20]).intl;
-      obj19.accessibilityLabel = intl.string(tmp(tmp2[20]).t.JALI2K);
-      obj19.data = quests;
-      obj19.renderItem = callback11;
-      obj19.ListHeaderComponent = callback10;
-      obj19.CellRendererComponent = callback12;
-      obj19.onLayout = callback2;
-      obj19.onScroll = callback1;
-      obj19.onLoad = callback3;
-      tmp67Result = tmp67(tmp68, obj19);
+    if (!enabled4) {
+      let num = tmp5(tmp2[11]).space.PX_16;
+    } else {
+      num = 0;
     }
-    num = tmp5(tmp2[11]).space.PX_16;
-    tmp67 = callback9;
+    const obj19 = { paddingTop: num, paddingBottom: filters(sortMethod[28])().bottom };
+    obj18.contentContainerStyle = obj19;
+    const items27 = [tmp4.container, containerStyle];
+    obj18.style = items27;
+    let intl = tmp(tmp2[20]).intl;
+    obj18.accessibilityLabel = intl.string(tmp(tmp2[20]).t.JALI2K);
+    obj18.data = quests;
+    obj18.renderItem = callback11;
+    obj18.ListHeaderComponent = callback10;
+    obj18.CellRendererComponent = callback12;
+    obj18.onLayout = callback2;
+    obj18.onScroll = callback1;
+    obj18.onLoad = callback3;
+    tmp66Result = callback9(tmp(tmp2[50]).FlashList, obj18);
   }
 });

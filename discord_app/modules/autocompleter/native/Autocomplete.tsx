@@ -14,11 +14,10 @@ import Pressables from "../../../design/void/Pressables/native/Pressables.tsx";
 import TableRowTrailingText from "../../../design/components/TableRow/native/TableRowTrailingText.native.tsx";
 import UnknownGameIcon from "../../../design/components/Icon/native/redesign/generated/UnknownGameIcon.tsx";
 import Form from "../../../design/void/Form/native/index.tsx";
-import _modDef8628 from "../../../../_runtime/metro/08628__.js";
+import _modDef8643 from "../../../../_runtime/metro/08643__.js";
 import StickerDefault from "../../stickers/native/Sticker.tsx";
 import StickersHooks from "../../stickers/StickersHooks.tsx";
 import ChannelAutocompleteEmojiUpsellDefault from "../../channel_text_area/native/ChannelAutocompleteEmojiUpsell.tsx";
-import GameSearchRowExperimentDefault from "../../games/GameSearchRowExperiment.tsx";
 import GamePlatformBadgeRowDefault from "../../games/native/GamePlatformBadgeRow.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../stores/GuildStore.tsx";
@@ -35,10 +34,10 @@ const Constants = fn(1071);
 ({ ChannelTypes: closure_8, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   row: {
-    height: fn(11006).AUTOCOMPLETE_ROW_HEIGHT,
+    height: fn(11024).AUTOCOMPLETE_ROW_HEIGHT,
     paddingVertical: 0,
     backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
   },
@@ -57,7 +56,7 @@ let obj2 = {
   labelRow: null,
 };
 let obj3 = {
-  height: fn(11006).AUTOCOMPLETE_ROW_HEIGHT,
+  height: fn(11024).AUTOCOMPLETE_ROW_HEIGHT,
   paddingVertical: 0,
   backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH,
 };
@@ -72,7 +71,7 @@ let obj5 = { fontSize: 14, color: nativeDefault.colors.TEXT_MUTED };
 obj2.username = { color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
 obj2.emoji = { width: 32, height: 32 };
 obj2.emojiImage = { resizeMode: "contain" };
-let obj6 = { color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
+const obj6 = { color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
 obj2.emojiText = { lineHeight: 32, fontSize: 27, textAlign: "center", color: nativeDefault.colors.TEXT_DEFAULT };
 let size = {
   width: 56,
@@ -95,7 +94,7 @@ obj2.commandChoiceLoadingItem = {
 obj2.autocompleteIcon = { opacity: 0.6 };
 const size1 = { width: 32, height: 32, borderRadius: nativeDefault.radii.sm };
 obj2.gameIcon = size1;
-let obj8 = {
+const obj8 = {
   backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED,
   height: 16,
   borderRadius: nativeDefault.radii.lg,
@@ -134,8 +133,8 @@ export default {
       nick = stateFromStores;
     }
     if (nick == null) {
-      nick = guildId(5245).getName(user);
-      const obj3 = guildId(5245);
+      nick = guildId(5259).getName(user);
+      const obj3 = guildId(5259);
     }
     obj2.label = closure_9(AutocompleteLabel, { text: nick });
     const obj = user(504);
@@ -150,8 +149,8 @@ export default {
     const items1 = [,];
     ({ trailing: arr2[0], username: arr2[1] } = tmp);
     obj5.usernameStyle = items1;
-    obj2.trailing = closure_9(guildId(9232), obj5);
-    return closure_9(user(8190).FormRow, obj2);
+    obj2.trailing = closure_9(guildId(9248), obj5);
+    return closure_9(user(8206).FormRow, obj2);
   },
   Global(arg0) {
     ({ text, badge } = arg0);
@@ -196,7 +195,7 @@ export default {
     ({ channel, category } = onPress);
     const tmp = closure_11();
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8628;
+      let channelIconWithGuild = _modDef8643;
     } else {
       channelIconWithGuild = utils_ChannelUtils.getChannelIconWithGuild(channel, tmp2);
     }
@@ -297,43 +296,29 @@ export default {
   Game(game) {
     game = game.game;
     const tmp = closure_11();
-    const extraChromeEnabled = GameSearchRowExperimentDefault.useConfig({
-      location: "game_mention_autocomplete_native",
-    }).extraChromeEnabled;
     const tmp4 = getGameMediaRefURLDefault(game.id, game.icon, { size: 32 });
-    if (obj2.isNullOrEmpty(tmp4)) {
-      const obj3 = { size: "sm", style: tmp.gameIcon };
-      let tmp6Result = React6(UnknownGameIcon.UnknownGameIcon, obj3);
-      let tmp9 = React6;
+    if (obj.isNullOrEmpty(tmp4)) {
+      const obj2 = { size: "sm", style: tmp.gameIcon };
+      let tmp6Result = React6(UnknownGameIcon.UnknownGameIcon, obj2);
+      let tmp8 = React6;
     } else {
-      items = [tmp.gameIcon];
-      let gameIconBackground = extraChromeEnabled;
-      if (extraChromeEnabled) {
-        gameIconBackground = tmp.gameIconBackground;
-      }
-      const obj4 = { style: null, source: null };
-      items[1] = gameIconBackground;
-      obj4.style = items;
-      const obj5 = { uri: tmp4 };
-      obj4.source = obj5;
-      tmp6Result = React6(FastImageDefault, obj4);
-      tmp9 = React6;
-      const tmp2Result = FastImageDefault;
+      const obj3 = { style: null, source: null };
+      items = [,];
+      ({ gameIcon: arr[0], gameIconBackground: arr[1] } = tmp);
+      obj3.style = items;
+      const obj4 = { uri: tmp4 };
+      obj3.source = obj4;
+      tmp6Result = React6(FastImageDefault, obj3);
+      tmp8 = React6;
     }
-    const obj6 = {
+    const obj5 = {
       onPress: game.onPress,
       accessibilityRole: "menuitem",
       leading: tmp6Result,
-      label: tmp9(AutocompleteLabel, { text: game.name }),
-      trailing: null,
+      label: tmp8(AutocompleteLabel, { text: game.name }),
+      trailing: tmp8(GamePlatformBadgeRowDefault, { platforms: game.platformAvailability }),
     };
-    let tmp9Result;
-    if (extraChromeEnabled) {
-      const obj8 = { platforms: game.platformAvailability };
-      tmp9Result = tmp9(GamePlatformBadgeRowDefault, obj8);
-    }
-    obj6.trailing = tmp9Result;
-    return tmp9(Form.FormRow, obj6);
+    return tmp8(Form.FormRow, obj5);
   },
   Timestamp(description) {
     let str = description.description;

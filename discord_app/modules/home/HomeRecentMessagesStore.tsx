@@ -5,13 +5,13 @@ import BackoffDefault from "../../../discord_common/js/packages/backoff/Backoff.
 import DispatcherDefault from "../../Dispatcher.tsx";
 import DurationsDefault from "../../utils/Durations.tsx";
 import MessageRecordUtils from "../messages/MessageRecordUtils.tsx";
-import uniqByDefault from "../../../_runtime/15573_uniqBy.js";
+import uniqByDefault from "../../../_runtime/15601_uniqBy.js";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 import RelationshipStore from "../../stores/RelationshipStore.tsx";
 import UserStore from "../../stores/UserStore.tsx";
 
 require = fn;
-const HomeConstants = fn(15572);
+const HomeConstants = fn(15600);
 ({ RECENT_MESSAGES_FETCH_INTERVAL_MS: closure_6, RECENT_MESSAGES_PER_CHANNEL: metroImportDefault } = HomeConstants);
 let closure_8 = Object.freeze([]);
 let map = new Map();
@@ -137,7 +137,7 @@ const homeRecentMessagesStore = new HomeRecentMessagesStore(DispatcherDefault, {
         if (value.fetchedAt === startedAt.startedAt) {
           const backoff = value.backoff;
           backoff.succeed();
-          const mapped = messages.map((item) => id(6119).createMessageRecord(item));
+          const mapped = messages.map((item) => id(6133).createMessageRecord(item));
           const sorted = mapped.sort((id, id2) => SnowflakeUtilsDefault.compare(id2.id, id.id));
           const first = sorted[0];
           id = undefined;

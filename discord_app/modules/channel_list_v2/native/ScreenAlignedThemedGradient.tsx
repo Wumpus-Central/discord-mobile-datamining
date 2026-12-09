@@ -1,7 +1,7 @@
 // discord_app/modules/channel_list_v2/native/ScreenAlignedThemedGradient.tsx
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
 import useWindowDimensionsDefault from "../../screen/useWindowDimensions.native.tsx";
-import _mod1658 from "../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../_runtime/metro/01659__.js";
 import useActiveTheme from "../../client_themes/native/useActiveTheme.tsx";
 import ThemedGradientDefault from "../../client_themes/native/ThemedGradient.tsx";
 import roundToNearestPixelDefault from "../../voice_panel/native/utils/roundToNearestPixel.tsx";
@@ -10,7 +10,7 @@ import get_ActivityIndicator from "../../../../_runtime/metro/00017__.js";
 import createStyles from "../../../design/components/Styles/native/createStyles.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsx = jsxProd.jsx;
@@ -67,7 +67,7 @@ export function ScreenAlignedThemedGradientSliding(arg0) {
   ScreenAlignedThemedGradientTsx1.__closure = items1;
   ScreenAlignedThemedGradientTsx1.__workletHash = 8637379102627;
   ScreenAlignedThemedGradientTsx1.__initData = tmp4;
-  const animatedStyle = _mod1658.useAnimatedStyle(ScreenAlignedThemedGradientTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(ScreenAlignedThemedGradientTsx1);
   const obj4 = { pointerEvents: "none", style: null, children: null };
   const items2 = [React3.absoluteFill, animatedStyle];
   obj4.style = items2;
@@ -78,5 +78,5 @@ export function ScreenAlignedThemedGradientSliding(arg0) {
     mix: isClientThemeOrCustomThemeActive,
     componentStyles: { height: useWindowDimensionsDefault({ ignoreKeyboard: true }).height },
   });
-  return jsx(_modDef1658.View, { pointerEvents: "none", style: null, children: null });
+  return jsx(_modDef1659.View, { pointerEvents: "none", style: null, children: null });
 }

@@ -1,12 +1,13 @@
 // discord_app/modules/game_organization_invites/checkGameOrganizationJoinEligibility.tsx
 import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
+import GameOrganizationApplicationConfigStore from "../game_organizations/GameOrganizationApplicationConfigStore.tsx";
 import SelectedChannelStore from "../../stores/SelectedChannelStore.tsx";
 import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore.tsx";
 import GameOrganizationInviteStore from "GameOrganizationInviteStore.tsx";
 
 const require = fn;
-let closure_10 = async function _checkGameOrganizationJoinEligibility(arg0) {
+let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
   if (c4 === 2) {
     c4 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -43,7 +44,7 @@ let closure_10 = async function _checkGameOrganizationJoinEligibility(arg0) {
           }
           if (state === constants2.RESOLVED) {
             if (!invite.isJoinFlowPending(closure_0)) {
-              if (invite.characterMode !== constants.MULTI) {
+              if (config.getConfig(invite.application.id).characterMode !== constants.MULTI) {
                 c4 = 3;
                 return { value: "eligible", done: true };
               } else {
@@ -53,7 +54,7 @@ let closure_10 = async function _checkGameOrganizationJoinEligibility(arg0) {
                 const obj4 = {
                   value: withGameOrganizationJoinFlowPendingDefault(closure_0, () => {
                     const useGameOrganizationCharacterEligibilityFetch = closure_0(
-                      c2[6],
+                      c2[7],
                     ).useGameOrganizationCharacterEligibilityFetch;
                     items = [closure_1_0];
                     return useGameOrganizationCharacterEligibilityFetch.fetchMany(items);
@@ -74,36 +75,36 @@ let closure_10 = async function _checkGameOrganizationJoinEligibility(arg0) {
         c4 = 3;
         const obj = { value, done: true };
         return obj;
-      } else if (closure_130_4.getChannelId() !== channelId2) {
+      } else if (closure_130_5.getChannelId() !== channelId2) {
         c4 = 3;
         return { value: "noop", done: true };
       } else {
-        characters = closure_130_5.getCharacters(closure_129_0);
+        characters = closure_130_6.getCharacters(closure_129_0);
         if (null == characters) {
-          const ERROR = closure_130_8.ERROR;
+          const ERROR = closure_130_9.ERROR;
         } else if (0 === characters.length) {
-          const NO_CHARACTERS = closure_130_8.NO_CHARACTERS;
+          const NO_CHARACTERS = closure_130_9.NO_CHARACTERS;
         }
         c4 = 3;
       }
-    } catch (tmp24) {
+    } catch (tmp25) {
       c4 = tmp;
-      throw tmp24;
+      throw tmp25;
     }
   }
 };
-const GameOrganizationInviteConstants = fn(11498);
+const GameOrganizationInviteConstants = fn(11517);
 ({
-  GameOrganizationCharacterMode: metroImportDefault,
-  GameOrganizationCantJoinReasons: closure_8,
-  GameOrganizationInviteStates: closure_9,
+  GameOrganizationCharacterMode: closure_8,
+  GameOrganizationCantJoinReasons: closure_9,
+  GameOrganizationInviteStates: closure_10,
 } = GameOrganizationInviteConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/checkGameOrganizationJoinEligibility.tsx");
 
 export default function checkGameOrganizationJoinEligibility() {
   const self = this;
-  const apply = closure_10.apply;
+  const apply = closure_11.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

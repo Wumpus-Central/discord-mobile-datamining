@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/discover/native/DiscoverFeedSkeleton.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1658 from "../../../../../_runtime/metro/01658__.js";
+import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   container: {
     flex: 1,
@@ -98,7 +98,7 @@ export default function DiscoverFeedSkeleton() {
   first = tmp10[0];
   noop = tmp10[1];
   let obj3 = require("initialize");
-  const sharedValue = require("../../../../../_runtime/metro/01658__.js").useSharedValue(0);
+  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
   const effect = noop.useEffect(() => {
     const timeout = setTimeout(() => closure_1_4(true), 80);
     return () => clearTimeout(closure_0);
@@ -108,11 +108,11 @@ export default function DiscoverFeedSkeleton() {
     if (!stateFromStores) {
       if (first) {
         const result = sharedValue.set(0);
-        const obj = _mod1658;
-        const obj2 = _mod1658;
-        const obj4 = { duration: 1400, easing: _mod1658.Easing.linear };
+        const obj = _mod1659;
+        const obj2 = _mod1659;
+        const obj4 = { duration: 1400, easing: _mod1659.Easing.linear };
         const withTimingResult = timing_timing.withTiming(1, obj4);
-        const obj5 = _mod1658;
+        const obj5 = _mod1659;
         const result1 = sharedValue.set(
           obj.withRepeat(
             obj2.withSequence(withTimingResult, obj5.withDelay(350, timing_timing.withTiming(0, { duration: 0 }))),
@@ -124,7 +124,7 @@ export default function DiscoverFeedSkeleton() {
       }
     }
   }, items1);
-  let obj4 = require("../../../../../_runtime/metro/01658__.js");
+  let obj4 = require("../../../../../_runtime/metro/01659__.js");
   let items2 = [closure_10, tmp8, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -146,7 +146,7 @@ export default function DiscoverFeedSkeleton() {
   DiscoverFeedSkeletonTsx1.__workletHash = 13926202515563;
   DiscoverFeedSkeletonTsx1.__initData = tmp15;
   let obj6 = { children: null };
-  const animatedStyle = require("../../../../../_runtime/metro/01658__.js").useAnimatedStyle(DiscoverFeedSkeletonTsx1);
+  const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(DiscoverFeedSkeletonTsx1);
   obj6.children = Array.from({ length: 3 }, (arg0, arg1) => {
     const obj = { style: _undefined.group, children: null };
     const obj2 = { style: _undefined.identity, children: null };
@@ -189,7 +189,7 @@ export default function DiscoverFeedSkeleton() {
     accessibilityLiveRegion: "polite",
     children: null,
   };
-  let obj5 = require("../../../../../_runtime/metro/01658__.js");
+  let obj5 = require("../../../../../_runtime/metro/01659__.js");
   const intl = tmp2(tmp3[11]).intl;
   obj7.accessibilityLabel = intl.string(require("../../Waterwheels.messages.js")["71GnER"]);
   obj7.accessibilityState = { busy: true };
@@ -233,6 +233,6 @@ export default function DiscoverFeedSkeleton() {
   }
   obj9.children = tmp19Result;
   obj8.children = closure_7(sharedValue, obj9);
-  obj7.children = closure_7(require("../../../../../_runtime/metro/06871__.js"), obj8);
+  obj7.children = closure_7(require("../../../../../_runtime/metro/06885__.js"), obj8);
   return closure_7(sharedValue, obj7);
 }

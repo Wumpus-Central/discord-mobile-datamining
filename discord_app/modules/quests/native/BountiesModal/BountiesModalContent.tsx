@@ -562,8 +562,8 @@ function BountiesModalContentWithAppStore(arg0) {
   return closure_16(height(sharedValue[38]).BountyVideoEndAppStoreProvider, obj2);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6055).BOUNTY_ORB_AMOUNT;
-const BountiesModalConstants = fn(16967);
+const BOUNTY_ORB_AMOUNT = fn(6069).BOUNTY_ORB_AMOUNT;
+const BountiesModalConstants = fn(17005);
 ({ getBountyVideoEndAppStoreSheetHeight: closure_9, getBountyVideoEndPeekTargetScale: closure_10 } =
   BountiesModalConstants);
 const Constants = fn(1071);
@@ -573,7 +573,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);
 let c17 = 0.5625;
 const initialProgress = { timestampSec: 0, maxTimestampSec: 0, duration: 0 };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_19 = createStyles.createStyles(() => {
   const obj = {
     videoWrapper: { position: "absolute" },

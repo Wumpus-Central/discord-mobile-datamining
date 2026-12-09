@@ -8,11 +8,11 @@ import MessageStore from "../../stores/MessageStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let useChatBottomManagerUIStore = fn(9875);
+let useChatBottomManagerUIStore = fn(9891);
 ({ useChatInputContainerHeight: closure_4, useSmallSuggestionBarHeight: hasOwnProperty } = useChatBottomManagerUIStore);
 let useChatBottomManagerUIStore = useChatBottomManagerUIStore_mod;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = {
   container: {
     borderRadius: nativeDefault.radii.round,
@@ -62,10 +62,10 @@ export default function JumpToPresentButton(channelId) {
     return tmp;
   });
   const obj = channelId(504);
-  const isVoicePanelMounted = channelId(11558).useIsVoicePanelMounted(channelId);
-  const obj2 = channelId(11558);
-  const isVoicePanelOpen = channelId(11558).useIsVoicePanelOpen(channelId);
-  const obj3 = channelId(11558);
+  const isVoicePanelMounted = channelId(11578).useIsVoicePanelMounted(channelId);
+  const obj2 = channelId(11578);
+  const isVoicePanelOpen = channelId(11578).useIsVoicePanelOpen(channelId);
+  const obj3 = channelId(11578);
   const items1 = [MessageStore];
   const stateFromStores = channelId(504).useStateFromStores(
     items1,
@@ -92,15 +92,15 @@ export default function JumpToPresentButton(channelId) {
   const items3 = [tmp.container, tmp10];
   obj5.style = items3;
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13161), onPress: channelId.onJumpToPresent };
-    let tmp12Result = jsx(screenIndex(13160), {
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13186), onPress: channelId.onJumpToPresent };
+    let tmp12Result = jsx(screenIndex(13185), {
       accessibilityLabel: stringResult,
-      icon: screenIndex(13161),
+      icon: screenIndex(13186),
       onPress: channelId.onJumpToPresent,
     });
-    const tmp16 = screenIndex(13160);
+    const tmp16 = screenIndex(13185);
   } else {
-    tmp12Result = jsx(tmp3(13162).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = jsx(tmp3(13187).MemoedVoicePanelDismissChatButton, {});
   }
   obj5.children = tmp12Result;
   return <View style={null}>{null}</View>;

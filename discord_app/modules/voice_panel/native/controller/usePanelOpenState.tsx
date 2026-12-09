@@ -1,5 +1,6 @@
 // discord_app/modules/voice_panel/native/controller/usePanelOpenState.tsx
 import ComponentDispatchUtils from "../../../../utils/ComponentDispatchUtils.tsx";
+import CallTransferDockedCall from "../../../call_transfer/native/CallTransferDockedCall.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import VoicePanelStore from "../../VoicePanelStore.tsx";
@@ -7,7 +8,7 @@ import VoicePanelStore from "../../VoicePanelStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11594).VoicePanelModes;
+const VoicePanelModes = fn(11621).VoicePanelModes;
 const Constants = fn(1071);
 ({ ComponentActions: metroImportDefault, Routes: closure_8 } = Constants);
 let closure_9 = {
@@ -34,10 +35,15 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   usePanelOpenStateTsx1.__initData = tmp3;
   const items2 = [
     closure_10,
-    require("../../../../../_runtime/metro/01711__.js").scheduleOnRN,
+    require("../../../../../_runtime/metro/01712__.js").scheduleOnRN,
     function doCloseChannel() {
-      state = VoicePanelStore.getState();
-      return state.closeChannel(c0);
+      if (null == obj.getDockedCall(c0)) {
+        state = VoicePanelStore.getState();
+        return state.closeChannel(c0);
+      } else if (_undefined2.get() !== VoicePanelModes.PIP) {
+        dependencyMap(tmp3.PIP);
+      }
+      obj = CallTransferDockedCall;
     },
   ];
   _require = undefined;
@@ -57,7 +63,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   usePanelOpenStateTsx2.__closure = items3;
   usePanelOpenStateTsx2.__workletHash = 9904230510523;
   usePanelOpenStateTsx2.__initData = tmp5;
-  const animatedReaction = require("../../../../../_runtime/metro/01658__.js").useAnimatedReaction(
+  const animatedReaction = require("../../../../../_runtime/metro/01659__.js").useAnimatedReaction(
     usePanelOpenStateTsx1,
     usePanelOpenStateTsx2,
   );
@@ -73,13 +79,15 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       }
     }
     function componentActionClose() {
-      if (closure_1_3.get()) {
-        if (componentActionClose.get() !== constants.PIP) {
-          dependencyMap(tmp5.PIP);
+      if (!closure_1_3.get()) {
+        if (null == obj.getDockedCall(componentActionOpen)) {
+          state = state.getState();
+          state.closeChannel(componentActionOpen);
         }
-      } else {
-        state = state.getState();
-        state.closeChannel(componentActionOpen);
+        obj = componentActionOpen(11647);
+      }
+      if (componentActionClose.get() !== constants.PIP) {
+        dependencyMap(tmp7.PIP);
       }
     }
     let ComponentDispatch = _undefined(1108).ComponentDispatch;
@@ -93,16 +101,16 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       ComponentDispatch2.unsubscribe(constants.VOICE_PANEL_CLOSE, componentActionClose);
     };
   }, items4);
-  [first, closure_5] = first.useState(() => _undefined2(14489).getHistory().location.pathname);
+  [first, closure_5] = first.useState(() => _undefined2(14513).getHistory().location.pathname);
   const items5 = [arg0, first];
   const effect1 = first.useEffect(() => {
-    closure_0 = _undefined2(14489).addRouteChangeListener((pathname) => {
+    closure_0 = _undefined2(14513).addRouteChangeListener((pathname) => {
       if (first !== pathname.pathname) {
         closure_1_5(tmp);
         const obj2 = { path: null };
-        const RouteParam = c0(5240).RouteParam;
-        const obj = c0(5227);
-        const RouteParam2 = c0(5240).RouteParam;
+        const RouteParam = c0(5254).RouteParam;
+        const obj = c0(5241);
+        const RouteParam2 = c0(5254).RouteParam;
         obj2.path = closure_2_8.CHANNEL(RouteParam.guildId(), RouteParam2.channelId());
         const matchPathResult = obj.matchPath(pathname.pathname, obj2);
         const guildIdResult = RouteParam.guildId();
@@ -112,10 +120,10 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
             tmp2 = matchPathResult.params.channelId === closure_0;
           }
           if (!tmp2) {
-            c1(9845)();
+            c1(9861)();
           }
         }
-        obj3 = c0(14482);
+        obj3 = c0(14506);
       }
     });
     return () => {

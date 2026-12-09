@@ -1,7 +1,7 @@
 // discord_app/modules/emoji_picker/native/components/categories/EmojiPickerCategoriesItem.tsx
 import nativeDefault from "../../../../../../discord_common/js/packages/tokens/native.tsx";
-import _mod1658 from "../../../../../../_runtime/metro/01658__.js";
-import _mod1711 from "../../../../../../_runtime/metro/01711__.js";
+import _mod1659 from "../../../../../../_runtime/metro/01659__.js";
+import _mod1712 from "../../../../../../_runtime/metro/01712__.js";
 import timing_timing from "../../../../../design/animation/reanimated/timing/timing.tsx";
 import timingPresets from "../../../../../design/animation/reanimated/timing/timingPresets.tsx";
 import GuildIcon from "../../../../guild/native/GuildIcon.tsx";
@@ -11,17 +11,17 @@ import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon.tsx";
 import _slicedToArray from "../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 const GuildIconDefault = GuildIcon;
 
 require = fn;
 const View = fn(17).View;
-const EmojiCategoryTypes = fn(6070).EmojiCategoryTypes;
+const EmojiCategoryTypes = fn(6084).EmojiCategoryTypes;
 const Constants = fn(1071);
 ({ CATEGORY_ICON_RIPPLE_CONFIG: metroImportDefault, CATEGORY_ICON_SIZE, NODE_SIZE } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = {
   itemInner: null,
   fadedItem: { backgroundColor: nativeDefault.colors.ICON_TRANSPARENT },
@@ -112,7 +112,7 @@ export default noop.memo(function EmojiPickerCategoriesItem(category) {
   EmojiPickerCategoriesItemTsx1.__closure = items1;
   EmojiPickerCategoriesItemTsx1.__workletHash = 13103741049438;
   EmojiPickerCategoriesItemTsx1.__initData = tmp4;
-  const animatedStyle = _mod1658.useAnimatedStyle(EmojiPickerCategoriesItemTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(EmojiPickerCategoriesItemTsx1);
   [tmp13, tmp14] = noop.useState(() => _undefined2.get() === c3);
   const tmp12 = _slicedToArray(
     noop.useState(() => _undefined2.get() === c3),
@@ -131,7 +131,7 @@ export default noop.memo(function EmojiPickerCategoriesItem(category) {
   EmojiPickerCategoriesItemTsx2.__closure = items3;
   EmojiPickerCategoriesItemTsx2.__workletHash = 5439677363570;
   EmojiPickerCategoriesItemTsx2.__initData = tmp15;
-  const items4 = [closure_13, _mod1711.scheduleOnRN, tmp14];
+  const items4 = [closure_13, _mod1712.scheduleOnRN, tmp14];
   c0 = undefined;
   c1 = undefined;
   [tmp18, tmp19, tmp20] = items4;
@@ -149,7 +149,7 @@ export default noop.memo(function EmojiPickerCategoriesItem(category) {
   EmojiPickerCategoriesItemTsx3.__closure = items5;
   EmojiPickerCategoriesItemTsx3.__workletHash = 17327361424281;
   EmojiPickerCategoriesItemTsx3.__initData = tmp18;
-  const animatedReaction = _mod1658.useAnimatedReaction(EmojiPickerCategoriesItemTsx2, EmojiPickerCategoriesItemTsx3);
+  const animatedReaction = _mod1659.useAnimatedReaction(EmojiPickerCategoriesItemTsx2, EmojiPickerCategoriesItemTsx3);
   const items6 = [handlePressCategory, index, category];
   const callback = noop.useCallback(() => _undefined3(c3, c0), items6);
   const obj3 = {
@@ -188,6 +188,6 @@ export default noop.memo(function EmojiPickerCategoriesItem(category) {
   }
   items8[1] = locked;
   obj4.children = items8;
-  obj3.children = React6(_modDef1658.View, obj4);
+  obj3.children = React6(_modDef1659.View, obj4);
   return React5(Pressables.PressableOpacity, obj3);
 });
