@@ -1,19 +1,20 @@
 // === Module 16184: ? ===
 
 // Module 16184
-import _mod16159 from "module_16159" /* 16159 */;
+import _mod16182 from "module_16182" /* 16182 */;
+import _mod16185 from "module_16185" /* 16185 */;
+import _mod16187 from "module_16187" /* 16187 */;
 
-if (_mod16159) {
-  let fn = call.bind(call);
-} else {
-  fn = () => {
-    const apply = call.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(call);
+let fn = Object;
+let closure_3 = _mod16185("".split);
+if (_mod16182(() => !Object("z").propertyIsEnumerable(0))) {
+  fn = (arg0) => {
+    if ("String" === _mod16187(arg0)) {
+      let tmp2 = closure_3(arg0, "");
     } else {
-      applyArgumentsResult = apply(call, arguments);
+      tmp2 = Object(arg0);
     }
-    return applyArgumentsResult;
+    return tmp2;
   };
 }
 

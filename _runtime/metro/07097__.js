@@ -1,11 +1,13 @@
 // === Module 7097: ? ===
 
 // Module 7097
-import _mod17 from "module_17" /* 17 */;
-import module_65 from "module_65" /* 65 */;
+const require = globalThis.__r;
 
-const codegenNativeComponent = _mod17.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNGestureHandlerRootView", validAttributes: { pointerEvents: true, moduleId: true, unstable_forceActive: true } };
-
-export default module_65.get("RNGestureHandlerRootView", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+for (const key10013 in require("module_7098")) {
+  arg5[key10013] = require("module_7098")[key10013];
+  continue;
+}
+for (const key10017 in require("transformTapProps")) {
+  arg5[key10017] = require("transformTapProps")[key10017];
+  continue;
+}

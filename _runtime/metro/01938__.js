@@ -1,21 +1,33 @@
 // === Module 1938: ? ===
 
 // Module 1938
-const require = globalThis.__r;
+function worklet(arg0) {
+  let fn = arg0;
+  if (arg0 == null) {
+    fn = () => {
 
-for (const key10013 in require("module_1878")) {
-  arg5[key10013] = require("module_1878")[key10013];
-  continue;
+    };
+  }
+  fn.__workletHash = Math.random();
+  return fn;
 }
-for (const key10017 in require("module_1939")) {
-  arg5[key10017] = require("module_1939")[key10017];
-  continue;
-}
-for (const key10021 in require("module_1951")) {
-  arg5[key10021] = require("module_1951")[key10021];
-  continue;
-}
-for (const key10025 in require("SharedTransition")) {
-  arg5[key10025] = require("SharedTransition")[key10025];
-  continue;
+
+export { worklet };
+export (__workletHash) => {
+  if (typeof worklet === "function") {
+    const fn = () => {
+
+    };
+    const _Math = Math;
+    fn.__workletHash = Math.random();
+    fn.__workletHash = __workletHash.__workletHash;
+    if (undefined !== __workletHash.__closure) {
+      items = [];
+      HermesBuiltin.arraySpread(__workletHash.__closure, 0);
+      fn.__closure = items;
+    }
+    return fn;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
 }

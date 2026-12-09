@@ -1,12 +1,9 @@
 // === Module 5277: ? ===
 
 // Module 5277
+const require = globalThis.__r;
 
-export function callback(f) {
-  let tmp = f;
-  if (typeof f === "function") {
-    const obj = { f };
-    tmp = obj;
-  }
-  return tmp;
+for (const key10013 in require("module_5278")) {
+  arg5[key10013] = require("module_5278")[key10013];
+  continue;
 }

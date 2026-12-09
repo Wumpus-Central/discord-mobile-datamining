@@ -1,11 +1,18 @@
 // === Module 6859: ? ===
 
 // Module 6859
-import get_ActivityIndicator from "module_17" /* 17 */;
+import Link from "Link" /* 1507 */;
+import noop from "module_19" /* 19 */;
 
-({ PixelRatio, Platform } = get_ActivityIndicator);
+require = fn;
+const Animated = fn(17).Animated;
+const jsx = fn(21).jsx;
 
-export function getDefaultHeaderHeight(layout, modal, headerStatusBarHeight) {
-  ({ width, height } = layout);
-  return 64 + headerStatusBarHeight;
+export function Background(style) {
+  const merged = Object.assign(style, Object.assign({ style: 0 }));
+  const obj2 = {};
+  const merged1 = Object.assign(merged);
+  items = [{ flex: 1, backgroundColor: Link.useTheme().colors.background }, style.style];
+  obj2.style = items;
+  return <Animated.View />;
 }

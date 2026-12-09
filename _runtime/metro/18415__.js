@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_role_subscriptions/native/images", width: 375, height: 120, scales: [2, 3], hash: "5ac140c0ecf6d86d0e8c0b66480112aa", name: "IAP_feature_education", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "f1866c542e48fd1fe13979e0f76a481a", name: "WaveformSlashIcon", type: "png" });

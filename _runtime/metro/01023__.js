@@ -319,19 +319,19 @@ function nativeFramesIntegration() {
                       closure_0 = arg0;
                       closure_1 = arg1;
                       c2 = false;
-                      const timeout = setTimeout(/* F124318 */ function() { ... }, 2000);
+                      const timeout = setTimeout(/* F124706 */ function() { ... }, 2000);
                       const NATIVE = closure_0(866).NATIVE;
                       const nativeFrames = NATIVE.fetchNativeFrames();
-                      nativeFrames.then(/* F124319 */ function() { ... }).then(undefined, /* F124320 */ function() { ... });
+                      nativeFrames.then(/* F124707 */ function() { ... }).then(undefined, /* F124708 */ function() { ... });
                     });
                     new Promise((arg0, arg1) => {
                       closure_0 = arg0;
                       closure_1 = arg1;
                       c2 = false;
-                      const timeout = setTimeout(/* F124318 */ function() { ... }, 2000);
+                      const timeout = setTimeout(/* F124706 */ function() { ... }, 2000);
                       const NATIVE = closure_0(866).NATIVE;
                       const nativeFrames = NATIVE.fetchNativeFrames();
-                      nativeFrames.then(/* F124319 */ function() { ... }).then(undefined, /* F124320 */ function() { ... });
+                      nativeFrames.then(/* F124707 */ function() { ... }).then(undefined, /* F124708 */ function() { ... });
                     }).then((nativeFrames) => {
                       closure_0({ timestamp, nativeFrames });
                     }).then(undefined, (arg0) => {
@@ -811,19 +811,19 @@ export (enableNative2) => {
                         closure_0 = arg0;
                         closure_1 = arg1;
                         c2 = false;
-                        const timeout = setTimeout(/* F124318 */ function() { ... }, 2000);
+                        const timeout = setTimeout(/* F124706 */ function() { ... }, 2000);
                         const NATIVE = closure_0(866).NATIVE;
                         const nativeFrames = NATIVE.fetchNativeFrames();
-                        nativeFrames.then(/* F124319 */ function() { ... }).then(undefined, /* F124320 */ function() { ... });
+                        nativeFrames.then(/* F124707 */ function() { ... }).then(undefined, /* F124708 */ function() { ... });
                       });
                       new Promise((arg0, arg1) => {
                         closure_0 = arg0;
                         closure_1 = arg1;
                         c2 = false;
-                        const timeout = setTimeout(/* F124318 */ function() { ... }, 2000);
+                        const timeout = setTimeout(/* F124706 */ function() { ... }, 2000);
                         const NATIVE = closure_0(866).NATIVE;
                         const nativeFrames = NATIVE.fetchNativeFrames();
-                        nativeFrames.then(/* F124319 */ function() { ... }).then(undefined, /* F124320 */ function() { ... });
+                        nativeFrames.then(/* F124707 */ function() { ... }).then(undefined, /* F124708 */ function() { ... });
                       }).then((nativeFrames) => {
                         closure_0({ timestamp, nativeFrames });
                       }).then(undefined, (arg0) => {

@@ -234,7 +234,7 @@ class FeedbackWidget {
                 closure_129_12 = undefined;
                 closure_129_0 = undefined;
                 if (self._hasScreenshot()) {
-                  debug.setState({ filename: "t", attachment: "color", attachmentUri: "map" });
+                  debug.setState({ filename: "t", attachment: "color", attachmentUri: "getChannel" });
                 } else {
                   num2 = debug.props.imagePicker;
                   closure_129_6 = num2;
@@ -464,7 +464,7 @@ class FeedbackWidget {
       FeedbackWidget._savedState = Object.assign({}, state.state);
     };
     tmp4Result._clearFormState = () => {
-      closure_0._savedState = { name: "", email: "", description: "", filename: "fileBytes", attachment: "AnalyticEvents", attachmentUri: "AnalyticEvents" };
+      closure_0._savedState = { name: "", email: "", description: "", filename: "fill", attachment: "Boolean", attachmentUri: "AnalyticEvents" };
     };
     tmp4Result._hasScreenshot = () => undefined !== state.state.filename && undefined !== state.state.attachment && undefined !== state.state.attachmentUri;
     tmp4Result._getUser = () => {
@@ -807,12 +807,12 @@ let items = [
 const entry1 = {
   key: "reset",
   value: function reset() {
-    FeedbackWidget._savedState = { name: "", email: "", description: "", filename: "fileBytes", attachment: "AnalyticEvents", attachmentUri: "AnalyticEvents" };
+    FeedbackWidget._savedState = { name: "", email: "", description: "", filename: "fill", attachment: "Boolean", attachmentUri: "AnalyticEvents" };
   }
 };
 const items1 = [entry1];
 const importDefaultResultResult = _createClass(FeedbackWidget, items, items1);
 importDefaultResultResult.defaultProps = fn(1063).defaultConfiguration;
-importDefaultResultResult._savedState = { name: "", email: "", description: "", filename: "fileBytes", attachment: "AnalyticEvents", attachmentUri: "AnalyticEvents" };
+importDefaultResultResult._savedState = { name: "", email: "", description: "", filename: "fill", attachment: "Boolean", attachmentUri: "AnalyticEvents" };
 
 export const FeedbackWidget = importDefaultResultResult;

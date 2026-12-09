@@ -1,17 +1,8 @@
 // === Module 5689: ? ===
 
 // Module 5689
-import _modDef5664 from "module_5664" /* 5664 */;
-import noop from "module_19" /* 19 */;
+new Set();
 
-
-export default function useTransitionProgress() {
-  const context = noop.useContext(_modDef5664);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find values for transition progress. Are you inside a screen in Native Stack?");
-    throw error;
-  } else {
-    return context;
-  }
+export default function warnOnce(arg0) {
+  const substr = [...arguments].slice();
 };

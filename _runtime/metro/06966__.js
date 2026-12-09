@@ -1,7 +1,16 @@
 // === Module 6966: ? ===
 
 // Module 6966
-import _mod17 from "module_17" /* 17 */;
+import _mod19 from "module_19" /* 19 */;
+import BottomSheetContext from "BottomSheetContext" /* 6967 */;
 
+const useContext = _mod19.useContext;
 
-export const findNodeHandle = _mod17.findNodeHandle;
+export () => {
+  const tmp = useContext(BottomSheetContext.BottomSheetModalContext);
+  if (null === tmp) {
+    throw "'BottomSheetModalContext' cannot be null!";
+  } else {
+    return tmp;
+  }
+}

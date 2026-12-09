@@ -1,17 +1,17 @@
 // === Module 16186: ? ===
 
 // Module 16186
-import _mod16155 from "module_16155" /* 16155 */;
-import element from "element" /* 16187 */;
-import getOwnPropertyDescriptor from "module_16154" /* 16154 */;
+import _mod16182 from "module_16182" /* 16182 */;
 
-let tmp2 = !getOwnPropertyDescriptor;
-if (!getOwnPropertyDescriptor) {
-  tmp2 = !_mod16155(() => 7 !== Object.defineProperty(element("div"), "a", {
-    get() {
-      return 7;
-    }
-  }).a);
-}
 
-export default tmp2;
+export default !_mod16182(() => {
+  const fn = () => {
+
+  };
+  const bindResult = fn.bind();
+  let hasOwnPropertyResult = typeof bindResult !== "function";
+  if (typeof bindResult === "function") {
+    hasOwnPropertyResult = bindResult.hasOwnProperty("prototype");
+  }
+  return hasOwnPropertyResult;
+});

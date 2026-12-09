@@ -1,7 +1,7 @@
 // === Module 10718: ? ===
 
 // Module 10718
-import registerAsset from "module_1119" /* 1119 */;
+import _mod10719 from "module_10719" /* 10719 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/instant_invite/native/images", width: 60, height: 60, scales: [2, 3], hash: "a07985aa2246ccd4facb50f3c745ccda", name: "twitter", type: "png" });
+export default _mod10719();

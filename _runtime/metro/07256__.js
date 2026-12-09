@@ -1,7 +1,9 @@
 // === Module 7256: ? ===
 
 // Module 7256
-import _modDef7257 from "module_7257" /* 7257 */;
+import _mod17 from "module_17" /* 17 */;
+import FlashList from "FlashList" /* 7195 */;
 
+const Animated = _mod17.Animated;
 
-export default _modDef7257;
+export default Animated.createAnimatedComponent(FlashList.FlashList);

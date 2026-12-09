@@ -1,85 +1,123 @@
 // === Module 7129: ? ===
 
 // Module 7129
-import _mod19 from "module_19" /* 19 */;
-import _modDef38 from "module_38" /* 38 */;
+import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
+import _modDef7127 from "module_7127" /* 7127 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
+import noop from "module_19" /* 19 */;
 
-const useMemo = _mod19.useMemo;
-
-export (index) => {
-  index = index.index;
-  const snapPoints = index.snapPoints;
-  const enableDynamicSizing = index.enableDynamicSizing;
-  const topInset = index.topInset;
-  const bottomInset = index.bottomInset;
-  items = [index, snapPoints, topInset, bottomInset, enableDynamicSizing];
-  topInset(() => {
-    if (snapPoints) {
-      value = snapPoints;
-      if ("get" in snapPoints) {
-        value = snapPoints.get();
-      }
-      items = value;
+const TouchableOpacity = fn;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const call = valueOf.call;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    if (typeof call === "unknown") {
+      let callResult = valueOf();
     } else {
-      items = [];
+      callResult = call(constructResult);
     }
-    let tmp5 = items;
-    if (!items) {
-      tmp5 = enableDynamicSizing;
-    }
-    _modDef38(tmp5, "'snapPoints' was not provided! please provide at least one snap point.");
-    const mapped = items.map((item) => {
-      let parsed = item;
-      if (typeof item !== "number") {
-        const _Number = Number;
-        parsed = Number.parseInt(item.replace("%", ""), 10);
-      }
-      let tmp4 = parsed > 0;
-      if (!tmp4) {
-        tmp4 = parsed === index(enableDynamicSizing[2]).INITIAL_SNAP_POINT;
-      }
-      snapPoints(enableDynamicSizing[1])(tmp4, "Snap point '" + item + "' is invalid. if you want to allow user to close the sheet, Please use 'enablePanDownToClose' prop.");
-      const tmp3 = snapPoints(enableDynamicSizing[1]);
-    });
-    let tmp9 = "value" in items;
-    if (!tmp9) {
-      tmp9 = items.length > 0;
-    }
-    if (!tmp9) {
-      tmp9 = enableDynamicSizing;
-    }
-    _modDef38(tmp9, "'snapPoints' was provided with no points! please provide at least one snap point.");
-    let tmp13 = typeof index === "number";
-    const tmp2Result = _modDef38;
-    if (typeof index !== "number") {
-      tmp13 = undefined === index;
-    }
-    _modDef38(tmp13, "'index' was provided but with wrong type ! expected type is a number.");
-    let tmp16 = enableDynamicSizing;
-    const tmp2Result5 = _modDef38;
-    if (!enableDynamicSizing) {
-      tmp16 = typeof index !== "number";
-    }
-    if (!tmp16) {
-      let tmp17 = index >= -1;
-      if (tmp17) {
-        tmp17 = index <= items.length - 1;
-      }
-      tmp16 = tmp17;
-    }
-    _modDef38(tmp16, `'index' was provided but out of the provided snap points range! expected value to be between -1, ${arr.length - 1}`);
-    let tmp20 = typeof topInset === "number";
-    const tmp2Result6 = _modDef38;
-    if (typeof topInset !== "number") {
-      tmp20 = undefined === topInset;
-    }
-    _modDef38(tmp20, "'topInset' was provided but with wrong type ! expected type is a number.");
-    let tmp23 = typeof bottomInset === "number";
-    const tmp2Result7 = _modDef38;
-    if (typeof bottomInset !== "number") {
-      tmp23 = undefined === bottomInset;
-    }
-    _modDef38(tmp23, "'bottomInset' was provided but with wrong type ! expected type is a number.");
-    const tmp2Result8 = _modDef38;
-  }, items);
+    closure_0 = !callResult;
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
+  }
 }
+let closure_3 = ["style"];
+_possibleConstructorReturnDefault;
+get_ActivityIndicator = fn(17);
+({ Animated: closure_8, Easing: closure_9, StyleSheet: closure_10, View: closure_11 } = get_ActivityIndicator);
+const jsx = fn(21).jsx;
+class TouchableOpacity {
+  constructor() {
+    self = this;
+    items = [...arguments];
+    closure_0 = undefined;
+    tmp = hasOwnProperty(this, TouchableOpacity);
+    items1 = [...items];
+    tmp2 = metroImportDefault;
+    obj = metroImportDefault(TouchableOpacity);
+    tmp3 = closure_6;
+    if (closure_13()) {
+      tmp5 = globalThis;
+      _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items1);
+    }
+    tmp3Result = tmp3(self, constructResult);
+    closure_0 = tmp3Result;
+    tmp3Result.getChildStyleOpacityWithDefault = () => {
+      const tmp = refs.flatten(closure_0.props.style) || {};
+      let num = 1;
+      if (null != tmp.opacity) {
+        const opacity = tmp.opacity;
+        num = opacity.valueOf();
+      }
+      return num;
+    };
+    value = new closure_8.Value(tmp3Result.getChildStyleOpacityWithDefault());
+    tmp3Result.opacity = value;
+    tmp3Result.setOpacityTo = (toValue, duration) => {
+      const obj = { toValue, duration, easing: React6.inOut(React6.quad), useNativeDriver: null };
+      let flag = closure_0.props.useNativeAnimations;
+      if (flag == null) {
+        flag = true;
+      }
+      obj.useNativeDriver = flag;
+      React5.timing(closure_0.opacity, obj).start();
+      const timingResult = React5.timing(closure_0.opacity, obj);
+    };
+    tmp3Result.onStateChange = (arg0, arg1) => {
+      if (arg1 === TouchableOpacity(7127).TOUCHABLE_STATE.BEGAN) {
+        closure_0.setOpacityTo(closure_0.props.activeOpacity, 0);
+      } else {
+        if (!tmp3) {
+          closure_0.setOpacityTo(closure_0.getChildStyleOpacityWithDefault(), 150);
+        }
+        tmp3 = arg1 !== TouchableOpacity(7127).TOUCHABLE_STATE.UNDETERMINED && arg1 !== TouchableOpacity(7127).TOUCHABLE_STATE.MOVED_OUTSIDE;
+      }
+    };
+    return tmp3Result;
+  }
+}
+_inherits(TouchableOpacity, fn(19).Component);
+const entry = {
+  key: "render",
+  value: function render() {
+    const self = this;
+    const props = this.props;
+    let style = props.style;
+    if (undefined === style) {
+      style = {};
+    }
+    const obj = {};
+    const tmp = _objectWithoutProperties(props, closure_3);
+    const merged = Object.assign(tmp);
+    items = [style, { opacity: self.opacity }];
+    obj.style = items;
+    obj.onStateChange = self.onStateChange;
+    if (self.props.children) {
+      let children = self.props.children;
+    } else {
+      children = <closure_1_11 />;
+    }
+    obj.children = children;
+    return jsx(_modDef7127, {});
+  }
+};
+let items = [entry];
+const importDefaultResultResult = _createClass(TouchableOpacity, items);
+let obj = {};
+let merged = Object.assign(_modDef7127.defaultProps);
+obj.activeOpacity = 0.2;
+importDefaultResultResult.defaultProps = obj;
+
+export default importDefaultResultResult;

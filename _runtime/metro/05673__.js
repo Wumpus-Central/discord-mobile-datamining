@@ -1,11 +1,15 @@
 // === Module 5673: ? ===
 
 // Module 5673
-import _mod17 from "module_17" /* 17 */;
-import module_65 from "module_65" /* 65 */;
+import noop from "module_19" /* 19 */;
 
-const codegenNativeComponent = _mod17.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSScreenContainer", validAttributes: {} };
+({ useEffect: closure_0, useRef: closure_1 } = noop);
 
-export default module_65.get("RNSScreenContainer", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export function usePrevious(current) {
+  const tmp = duration(undefined);
+  closure_1 = tmp;
+  React(() => {
+    closure_1.current = current;
+  });
+  return tmp.current;
+}

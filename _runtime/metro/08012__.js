@@ -1,10 +1,14 @@
 // === Module 8012: ? ===
 
 // Module 8012
-import baseAssignValue from "baseAssignValue" /* 667 */;
-import _mod8013 from "module_8013" /* 8013 */;
+const re0 = /[|\\{}()[\]^$+*?.-]/g;
 
-
-export default _mod8013((arg0, arg1, arg2) => {
-  baseAssignValue(arg0, arg2, arg1);
-});
+export default (str) => {
+  if (typeof str !== "string") {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Expected a string");
+    throw typeError;
+  } else {
+    return str.replace(re0, "\\$&");
+  }
+};

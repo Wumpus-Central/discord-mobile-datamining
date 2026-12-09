@@ -1,18 +1,17 @@
 // === Module 7349: ? ===
 
 // Module 7349
-import CardAnimationContext from "CardAnimationContext" /* 7343 */;
-import noop from "module_19" /* 19 */;
+import _mod7350 from "module_7350" /* 7350 */;
 
 require = arg1;
+const dependencyMap = arg6;
 
-export function useCardAnimation() {
-  const context = noop.useContext(CardAnimationContext.CardAnimationContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find values for card animation. Are you inside a screen in Stack?");
-    throw error;
-  } else {
-    return context;
+export function getDistanceForDirection(layout, gestureDirection, arg2) {
+  const invertedMultiplier = _mod7350.getInvertedMultiplier(gestureDirection, arg2);
+  if ("vertical" !== gestureDirection) {
+    if ("vertical-inverted" !== gestureDirection) {
+      return layout.width * invertedMultiplier;
+    }
   }
+  return layout.height * invertedMultiplier;
 }

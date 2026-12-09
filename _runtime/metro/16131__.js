@@ -2,6 +2,6 @@
 
 // Module 16131
 
-export function shouldPolyfill() {
-  return !("supportedValuesOf" in Intl);
+export function CanonicalizeLocaleList(items) {
+  return Intl.getCanonicalLocales(items);
 }

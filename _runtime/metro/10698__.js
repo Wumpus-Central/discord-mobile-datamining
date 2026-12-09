@@ -1,5 +1,7 @@
 // === Module 10698: ? ===
 
 // Module 10698
+import registerAsset from "module_1119" /* 1119 */;
 
-export default { MODE_NUMBER: 1, MODE_ALPHA_NUM: 2, MODE_8BIT_BYTE: 4, MODE_KANJI: 8 };
+
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "37c0d54449905a6c09826b9fd26f5470", name: "SettingsIcon", type: "png" });

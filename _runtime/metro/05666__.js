@@ -1,60 +1,67 @@
 // === Module 5666: ? ===
 
 // Module 5666
-import get_synchronousScreenUpdatesEnabled from "get synchronousScreenUpdatesEnabled" /* 5646 */;
+import RNSLog2 from "RNSLog" /* 5658 */;
 import noop from "module_19" /* 19 */;
 
-require = arg1;
-let context = noop.createContext({ topAlreadyApplied: false, leftDisabled: false, rightDisabled: false, bottomDisabled: false });
+require = fn;
+const findNodeHandle = fn(17).findNodeHandle;
 
-export const EdgeInsetApplicationContext = context;
-export function useEdgeInsetApplication(arg0, flag, flag2, flag3, flag4) {
-  context = noop.useContext(context);
-  const topAlreadyApplied = context.topAlreadyApplied;
-  ({ leftDisabled, rightDisabled, bottomDisabled } = context);
-  const experiment = get_synchronousScreenUpdatesEnabled.featureFlags.experiment;
-  flag = undefined;
-  if (experiment != null) {
-    flag = experiment.androidLegacyTopInsetBehavior;
-  }
-  if (flag == null) {
-    flag = false;
-  }
-  let tmp2 = flag;
-  if (!flag) {
-    let tmp3 = !topAlreadyApplied;
-    if (!topAlreadyApplied) {
-      tmp3 = arg0;
-    }
-    tmp2 = tmp3;
-  }
-  closure_1 = tmp2;
-  let tmp4 = tmp2;
-  if (tmp2) {
-    tmp4 = !flag;
-  }
-  if (!leftDisabled) {
-    leftDisabled = flag2;
-  }
-  if (!rightDisabled) {
-    rightDisabled = flag3;
-  }
-  if (!bottomDisabled) {
-    bottomDisabled = flag4;
-  }
-  items = [topAlreadyApplied, tmp2, leftDisabled, rightDisabled, bottomDisabled];
-  return {
-    appliesTopInset: tmp4,
-    consumeLeftInset: !leftDisabled,
-    consumeRightInset: !rightDisabled,
-    consumeBottomInset: !bottomDisabled,
-    useLegacyBehavior: flag,
-    nextContextValue: noop.useMemo(() => {
-      let tmp = topAlreadyApplied;
-      if (!topAlreadyApplied) {
-        tmp = closure_1;
+export function useTabsScreen(componentNodeRef) {
+  componentNodeRef = componentNodeRef.componentNodeRef;
+  const onDidAppear = componentNodeRef.onDidAppear;
+  const onDidDisappear = componentNodeRef.onDidDisappear;
+  const onWillAppear = componentNodeRef.onWillAppear;
+  const onWillDisappear = componentNodeRef.onWillDisappear;
+  const ref = onDidDisappear.useRef(-1);
+  const effect = onDidDisappear.useEffect(() => {
+    if (null != componentNodeRef.current) {
+      let num2 = findNodeHandle(tmp.current);
+      if (num2 == null) {
+        num2 = -1;
       }
-      return { topAlreadyApplied: tmp, leftDisabled, rightDisabled, bottomDisabled };
-    }, items)
-  };
+      ref.current = num2;
+    } else {
+      ref.current = -1;
+    }
+  }, []);
+  items = [onWillAppear];
+  const items1 = [onDidAppear];
+  const callback = onDidDisappear.useCallback((arg0) => {
+    const RNSLog = RNSLog2.RNSLog;
+    RNSLog.log("TabsScreen [" + ref.current + "] onWillAppear received");
+    if (onWillAppear != null) {
+      tmp2(arg0);
+    }
+  }, items);
+  const items2 = [onWillDisappear];
+  const callback1 = onDidDisappear.useCallback((arg0) => {
+    const RNSLog = RNSLog2.RNSLog;
+    RNSLog.log("TabsScreen [" + ref.current + "] onDidAppear received");
+    if (onDidAppear != null) {
+      tmp2(arg0);
+    }
+  }, items1);
+  const items3 = [onDidDisappear];
+  const callback2 = onDidDisappear.useCallback((arg0) => {
+    const RNSLog = RNSLog2.RNSLog;
+    RNSLog.log("TabsScreen [" + ref.current + "] onWillDisappear received");
+    if (onWillDisappear != null) {
+      tmp2(arg0);
+    }
+  }, items2);
+  const callback3 = onDidDisappear.useCallback((arg0) => {
+    const RNSLog = RNSLog2.RNSLog;
+    RNSLog.log("TabsScreen [" + ref.current + "] onDidDisappear received");
+    if (onDidDisappear != null) {
+      tmp2(arg0);
+    }
+  }, items3);
+  let RNSLog = componentNodeRef(onDidAppear[2]).RNSLog;
+  let num = ref.current;
+  if (num == null) {
+    num = -1;
+  }
+  RNSLog.log("TabsScreen [" + num + "] render; screenKey: " + componentNodeRef.screenKey);
+  return { componentNodeRef, lifecycleCallbacks: { onWillAppear: callback, onDidAppear: callback1, onWillDisappear: callback2, onDidDisappear: callback3 } };
 }

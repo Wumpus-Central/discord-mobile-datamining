@@ -1,96 +1,43 @@
 // === Module 6981: ? ===
 
 // Module 6981
-import GestureDetectorType from "GestureDetectorType" /* 6982 */;
-import NativeDetector2 from "NativeDetector" /* 7028 */;
-import VirtualDetector from "VirtualDetector" /* 7053 */;
-import transformTapProps from "transformTapProps" /* 7056 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import _mod6973 from "module_6973" /* 6973 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-require = fn;
-let closure_2 = ["ref", "onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER"];
-const useEffect = fn(19).useEffect;
-const jsx = fn(21).jsx;
+({ useCallback: c2, useEffect: c3 } = noop);
 
-export default function createNativeWrapper(displayName, arg1) {
-  _require = displayName;
-  let obj = arg1;
-  if (arg1 === undefined) {
-    obj = {};
+export (scrollableRef, value, scrollableContentOffsetY, value2) => {
+  _require = scrollableRef;
+  dependencyMap = value;
+  let tmp = focusHook;
+  if (focusHook === undefined) {
+    tmp = value2;
   }
-  let Native = Intercepting;
-  if (Intercepting === undefined) {
-    Native = require("GestureDetectorType").GestureDetectorType.Native;
-  }
-  let str;
-  if (displayName != null) {
-    str = displayName.displayName;
-  }
-  if (!str) {
-    let name;
-    if (displayName != null) {
-      const render = displayName.render;
-      if (render != null) {
-        name = render.name;
-      }
+  const bottomSheetInternal = require("module_6964").useBottomSheetInternal();
+  const animatedScrollableType = bottomSheetInternal.animatedScrollableType;
+  const animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
+  const isContentHeightFixed = bottomSheetInternal.isContentHeightFixed;
+  const isScrollableRefreshable = bottomSheetInternal.isScrollableRefreshable;
+  const setScrollableRef = bottomSheetInternal.setScrollableRef;
+  const removeScrollableRef = bottomSheetInternal.removeScrollableRef;
+  items = [scrollableRef, value, value2, animatedScrollableType, animatedScrollableContentOffsetY, scrollableContentOffsetY, isScrollableRefreshable, isContentHeightFixed, setScrollableRef, removeScrollableRef];
+  tmp(scrollableContentOffsetY(() => {
+    animatedScrollableContentOffsetY.value = scrollableContentOffsetY.value;
+    animatedScrollableType.value = value;
+    isScrollableRefreshable.value = value2;
+    isContentHeightFixed.value = false;
+    const findNodeHandleResult = _mod6973.findNodeHandle(scrollableRef.current);
+    if (findNodeHandleResult) {
+      const obj2 = { id: findNodeHandleResult, node: scrollableRef };
+      setScrollableRef(obj2);
+    } else {
+      const _console = console;
+      console.warn("Couldn't find the scrollable node handle id!");
     }
-    str = name;
-  }
-  if (!str) {
-    let tmp4 = typeof displayName === "string";
-    if (typeof displayName === "string") {
-      tmp4 = displayName;
-    }
-    str = tmp4;
-  }
-  if (!str) {
-    str = "ComponentWrapper";
-  }
-  class ComponentWrapper {
-    constructor(arg0) {
-      closure_0 = displayName;
-      onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER = displayName.onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER;
-      closure_1 = onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER;
-      keys = Object.keys(closure_3(displayName, closure_2));
-      obj = { gestureHandlerProps: null, childProps: null };
-      obj1 = {};
-      merged = Object.assign(closure_1);
-      obj.gestureHandlerProps = obj1;
-      obj.childProps = { enabled: displayName.enabled, hitSlop: displayName.hitSlop, testID: displayName.testID };
-      reduced = keys.reduce(/* F127039 */ function() { ... }, obj);
-      ({ gestureHandlerProps, childProps } = reduced);
-      if (undefined === gestureHandlerProps.disableReanimated) {
-        flag = true;
-        gestureHandlerProps.disableReanimated = true;
-      }
-      tmp3 = closure_0;
-      tmp4 = closure_1;
-      obj3 = closure_0(closure_1[5]);
-      nativeGesture = obj3.useNativeGesture(gestureHandlerProps);
-      closure_2 = nativeGesture;
-      items = [, ];
-      items[0] = nativeGesture;
-      items[1] = onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER;
-      tmp6 = useEffect(/* F127040 */ function() { ... }, items);
-      tmp7 = Native;
-      if (Native === closure_0(closure_1[3]).GestureDetectorType.Intercepting) {
-        NativeDetector = tmp3(tmp4[3]).InterceptingGestureDetector;
-      } else if (tmp7 === tmp3(tmp4[3]).GestureDetectorType.Virtual) {
-        NativeDetector = tmp3(tmp4[6]).VirtualDetector;
-      } else {
-        NativeDetector = tmp3(tmp4[7]).NativeDetector;
-      }
-      obj6 = { gesture: nativeGesture, children: null };
-      obj7 = {};
-      merged1 = Object.assign(childProps);
-      obj7.ref = displayName.ref;
-      obj6.children = jsx(closure_0, obj7);
-      return jsx(NativeDetector, obj6);
-    }
-  }
-  ComponentWrapper.displayName = str;
-  return ComponentWrapper;
-};
+    return () => {
+      removeScrollableRef(scrollableRef);
+    };
+  }, items));
+}

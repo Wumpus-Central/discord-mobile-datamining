@@ -1,12 +1,9 @@
 // === Module 6965: ? ===
 
 // Module 6965
-const global = arg0;
+import _mod19 from "module_19" /* 19 */;
 
-export function isFabricInstalled() {
-  let prop;
-  if (global != null) {
-    prop = global.nativeFabricUIManager;
-  }
-  return null != prop;
-}
+const context = _mod19.createContext(null);
+
+export const BottomSheetInternalContext = context;
+export const BottomSheetInternalProvider = context.Provider;

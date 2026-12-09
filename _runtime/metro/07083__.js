@@ -1,13 +1,19 @@
 // === Module 7083: ? ===
 
 // Module 7083
-const require = globalThis.__r;
+import ComposedGestureName from "ComposedGestureName" /* 7046 */;
+import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7055 */;
+import _mod7072 from "module_7072" /* 7072 */;
 
-for (const key10013 in require("module_7084")) {
-  arg5[key10013] = require("module_7084")[key10013];
-  continue;
-}
-for (const key10017 in require("transformTapProps")) {
-  arg5[key10017] = require("transformTapProps")[key10017];
-  continue;
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
+
+export function useManualGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7072.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
 }

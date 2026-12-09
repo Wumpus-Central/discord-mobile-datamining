@@ -1,16 +1,7 @@
 // === Module 19632: ? ===
 
 // Module 19632
-import _mod8013 from "module_8013" /* 8013 */;
+import registerAsset from "module_1119" /* 1119 */;
 
 
-export default _mod8013((arg0, arg1, arg2) => {
-  let num = 1;
-  if (arg2) {
-    num = 0;
-  }
-  arg0[num].push(arg1);
-}, () => {
-  items = [[], []];
-  return items;
-});
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/referral_program/native/images", width: 200.5, height: 114, scales: [2, 3], hash: "fbbee3b1c0716eaa554a8f9a94badc67", name: "asset_nitro_ticket", type: "png" });

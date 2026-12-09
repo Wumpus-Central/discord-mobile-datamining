@@ -1,7 +1,9 @@
 // === Module 7006: ? ===
 
 // Module 7006
-import _mod17 from "module_17" /* 17 */;
+let closure_0 = 1;
 
-
-export default _mod17.findNodeHandle;
+export function getNextHandlerTag() {
+  closure_0 = tmp + 1;
+  return +closure_0;
+}

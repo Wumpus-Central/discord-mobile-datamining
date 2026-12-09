@@ -1,33 +1,17 @@
 // === Module 7179: ? ===
 
 // Module 7179
-import _mod17 from "module_17" /* 17 */;
+import createBottomSheetScrollableComponent from "createBottomSheetScrollableComponent" /* 7180 */;
+import BottomSheetSectionListDefault from "BottomSheetSectionList" /* 7187 */;
+import BottomSheetFlatListDefault from "BottomSheetFlatList" /* 7188 */;
+import BottomSheetScrollViewDefault from "BottomSheetScrollView" /* 7189 */;
+import BottomSheetVirtualizedListDefault from "BottomSheetVirtualizedList" /* 7190 */;
+import _modDef7191 from "module_7191" /* 7191 */;
 
-const Platform = _mod17.Platform;
 
-export function isNewArch() {
-  if (undefined !== c1) {
-    return c1;
-  } else {
-    try {
-      let prop;
-      if (global != null) {
-        prop = global.nativeFabricUIManager;
-      }
-      let flag = Boolean(prop);
-      if (global != null) {
-        const __turboModuleProxy = global.__turboModuleProxy;
-      }
-      if (!flag) {
-        flag = Boolean(__turboModuleProxy);
-      }
-      if (!flag) {
-        flag = false;
-      }
-      c1 = flag;
-      return c1;
-    } catch (err) {
-      c1 = true;
-    }
-  }
-}
+export const createBottomSheetScrollableComponent = createBottomSheetScrollableComponent.createBottomSheetScrollableComponent;
+export const BottomSheetSectionList = BottomSheetSectionListDefault;
+export const BottomSheetFlatList = BottomSheetFlatListDefault;
+export const BottomSheetScrollView = BottomSheetScrollViewDefault;
+export const BottomSheetVirtualizedList = BottomSheetVirtualizedListDefault;
+export const BottomSheetFlashList = _modDef7191;

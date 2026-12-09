@@ -1,7 +1,0 @@
-// === Module 7343: CardAnimationContext ===
-
-// Module 7343 (CardAnimationContext)
-import noop from "module_19" /* 19 */;
-
-
-export const CardAnimationContext = noop.createContext(undefined);

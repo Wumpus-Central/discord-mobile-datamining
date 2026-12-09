@@ -1,14 +1,17 @@
 // === Module 16213: ? ===
 
 // Module 16213
-import _mod16151 from "module_16151" /* 16151 */;
-import all from "module_16177" /* 16177 */;
+import _mod16182 from "module_16182" /* 16182 */;
+import element from "element" /* 16214 */;
+import getOwnPropertyDescriptor from "module_16181" /* 16181 */;
 
-let _moduleResult = all(_mod16151.WeakMap);
-if (_moduleResult) {
-  const _String = String;
-  _moduleResult = /native code/.test(String(_mod16151.WeakMap));
-  const obj = /native code/;
+let tmp2 = !getOwnPropertyDescriptor;
+if (!getOwnPropertyDescriptor) {
+  tmp2 = !_mod16182(() => 7 !== Object.defineProperty(element("div"), "a", {
+    get() {
+      return 7;
+    }
+  }).a);
 }
 
-export default _moduleResult;
+export default tmp2;
