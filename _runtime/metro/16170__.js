@@ -1,32 +1,25 @@
 // _runtime/metro/16170__.js
-import _mod16151 from "16151__.js";
-import _mod16155 from "16155__.js";
-import _mod16171 from "16171__.js";
+const require = globalThis.__r;
 
-let prop = Object.getOwnPropertySymbols;
-if (prop) {
-  prop = !_mod16155(() => {
-    const SymbolResult = Symbol("symbol detection");
-    const StringResult = _mod16151.String(SymbolResult);
-    let tmp5 = !StringResult;
-    if (StringResult) {
-      const _Object = Object;
-      const _Symbol = Symbol;
-      tmp5 = !(Object(SymbolResult) instanceof Symbol);
-    }
-    if (!tmp5) {
-      const _Symbol2 = Symbol;
-      let tmp2Result = !sham;
-      if (!sham) {
-        tmp2Result = _mod16171;
+const require = arg1;
+const dependencyMap = arg6;
+
+export function getSupportedUnits(locale) {
+  _require = locale;
+  const units = require("16171__.js").units;
+  return units.filter((item) =>
+    (function isSupported(unit, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
       }
-      if (tmp2Result) {
-        tmp2Result = _mod16171 < 41;
+      try {
+        const obj = { style: "unit", unit };
+        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
+        return memoizedNumberFormat.resolvedOptions().unit === unit;
+      } catch (err) {
+        return false;
       }
-      tmp5 = tmp2Result;
-    }
-    return tmp5;
-  });
+    })(item, closure_0),
+  );
 }
-
-export default prop;

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/modules/game_console/images",
+  width: 32,
+  height: 32,
   scales: [2, 3],
-  hash: "b023981e64ba2a2446d7df8875310a69",
-  name: "ic_members_24px",
+  hash: "238a115f1ad03e07bad0181bb5c110d4",
+  name: "ic_playstation_device_ps5_32px",
   type: "png",
 });

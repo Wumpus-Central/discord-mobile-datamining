@@ -1,10 +1,7 @@
 // _runtime/metro/05277__.js
+const require = globalThis.__r;
 
-export function callback(f) {
-  let tmp = f;
-  if (typeof f === "function") {
-    const obj = { f };
-    tmp = obj;
-  }
-  return tmp;
+for (const key10013 in require("05278__.js")) {
+  arg5[key10013] = require("05278__.js")[key10013];
+  continue;
 }

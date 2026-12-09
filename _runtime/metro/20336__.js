@@ -1,0 +1,13 @@
+// _runtime/metro/20336__.js
+import registerAsset from "01119__.js";
+
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/modules/avatar/images",
+  width: 1024,
+  height: 1024,
+  scales: [1],
+  hash: "fa0aaae3edbbde006938c94f1c8a8c4f",
+  name: "defaultAvatar8",
+  type: "png",
+});

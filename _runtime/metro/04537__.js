@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jb3JlL3dlYi9TeXN0ZW1UcmF5",
+  httpServerLocation: "/assets/modules/game_mode",
   scales: [1],
-  hash: "6567bf192f515b7479dd18d27b562c3f",
-  name: "de.messages.6567bf192f515b7479dd18d27b562c3f.compiled.messages",
+  hash: "b8c3a60d7df8c1a9ccb3d12fd5bdc629",
+  name: "GameMode.compiled.messages",
   type: "jsona",
 });

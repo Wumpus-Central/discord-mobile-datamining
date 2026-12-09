@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/burst_reactions/mobile",
+  httpServerLocation: "/assets/images/burst_reactions",
   scales: [1],
-  hash: "d3b1a93b6c403640de12e8cae649e581",
-  name: "SuperReactions_Mobile_BlackHoles_v1",
+  hash: "79e4d39524a0aa0e81efa1db11e94878",
+  name: "BurstReaction_Fusion_v03",
   type: "lottiejson",
 });

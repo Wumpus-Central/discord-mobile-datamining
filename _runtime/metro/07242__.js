@@ -1,7 +1,54 @@
 // _runtime/metro/07242__.js
-import _mod17 from "00017__.js";
-import FlashList from "../07181_FlashList.js";
+import _slicedToArray from "07197__.js";
 
-const Animated = _mod17.Animated;
+const noop = fn(19);
+({ useCallback: c2, useEffect: c3, useState: closure_4 } = noop);
 
-export default Animated.createAnimatedComponent(FlashList.FlashList);
+export function useUnmountAwareTimeout() {
+  const first = _slicedToArray(
+    closure_4(() => new Set()),
+    1,
+  )[0];
+  items = [first];
+  closure_3(
+    () => () => {
+      const item = set.forEach((item) => closure_1_0.clearTimeout(item));
+      set.clear();
+    },
+    items,
+  );
+  const obj = { setTimeout: null };
+  const items1 = [first];
+  obj.setTimeout = closure_2((arg0, arg1) => {
+    const timerId = first.setTimeout(() => {
+      first.delete(timerId);
+      closure_0();
+    }, arg1);
+    arg0.add(timerId);
+  }, items1);
+  return obj;
+}
+export function useUnmountAwareAnimationFrame() {
+  const first = _slicedToArray(
+    closure_4(() => new Set()),
+    1,
+  )[0];
+  items = [first];
+  closure_3(
+    () => () => {
+      const item = set.forEach((item) => cancelAnimationFrame(item));
+      set.clear();
+    },
+    items,
+  );
+  const obj = { requestAnimationFrame: null };
+  const items1 = [first];
+  obj.requestAnimationFrame = closure_2((arg0) => {
+    const animationFrame = first.requestAnimationFrame((arg0) => {
+      first.delete(animationFrame);
+      closure_0(arg0);
+    });
+    arg0.add(animationFrame);
+  }, items1);
+  return obj;
+}

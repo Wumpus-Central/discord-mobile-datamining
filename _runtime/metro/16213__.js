@@ -1,12 +1,19 @@
 // _runtime/metro/16213__.js
-import _mod16151 from "16151__.js";
-import all from "16177__.js";
+import _mod16182 from "16182__.js";
+import element from "../16214_element.js";
+import getOwnPropertyDescriptor from "16181__.js";
 
-let _moduleResult = all(_mod16151.WeakMap);
-if (_moduleResult) {
-  const _String = String;
-  _moduleResult = /native code/.test(String(_mod16151.WeakMap));
-  const obj = /native code/;
+let tmp2 = !getOwnPropertyDescriptor;
+if (!getOwnPropertyDescriptor) {
+  tmp2 = !_mod16182(
+    () =>
+      7 !==
+      Object.defineProperty(element("div"), "a", {
+        get() {
+          return 7;
+        },
+      }).a,
+  );
 }
 
-export default _moduleResult;
+export default tmp2;

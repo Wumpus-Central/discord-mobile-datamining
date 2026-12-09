@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/icymi/native/images",
-  width: 77,
-  height: 95.5,
+  httpServerLocation: "/assets/images/native/main_tabs",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "ebbb7db0461de915440e3bdd6a8249c9",
-  name: "flash",
+  hash: "afec4e7bfe67c8da93450ca26af6a62e",
+  name: "NotificationCenter",
   type: "png",
 });

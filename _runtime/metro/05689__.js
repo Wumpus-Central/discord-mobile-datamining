@@ -1,14 +1,6 @@
 // _runtime/metro/05689__.js
-import _modDef5664 from "05664__.js";
-import noop from "00019__.js";
+new Set();
 
-export default function useTransitionProgress() {
-  const context = noop.useContext(_modDef5664);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find values for transition progress. Are you inside a screen in Native Stack?");
-    throw error;
-  } else {
-    return context;
-  }
+export default function warnOnce(arg0) {
+  const substr = [...arguments].slice();
 }

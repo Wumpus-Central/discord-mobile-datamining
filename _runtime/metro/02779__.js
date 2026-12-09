@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_space",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zcGFjZQ==",
   scales: [1],
-  hash: "d723bb057a03c06064a74a2358854dc6",
-  name: "GuildSpace.compiled.messages",
+  hash: "7c85524d0307380a3718beca17129ce6",
+  name: "zh-TW.messages.7c85524d0307380a3718beca17129ce6.compiled.messages",
   type: "jsona",
 });

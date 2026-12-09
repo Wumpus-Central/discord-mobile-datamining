@@ -1,33 +1,33 @@
 // _runtime/metro/07074__.js
-import _mod17 from "00017__.js";
+import _mod19 from "00019__.js";
 
-const Platform = _mod17.Platform;
+let useMemo = _mod19.useMemo;
 
-export function getTVProps(focusable) {
-  if (Platform.isTV) {
-    let flag = focusable.focusable;
-    if (flag == null) {
-      flag = focusable.isTVSelectable;
-    }
-    if (flag == null) {
-      flag = true;
-    }
-    const obj2 = { isTVSelectable: flag };
-    let obj = obj2;
-  } else {
-    obj = {};
-  }
-  return obj;
-}
-export function applyRelationProp(arg0, arg1, arg2) {
-  if (arg2) {
-    const _Array = Array;
-    if (Array.isArray(arg2)) {
-      items = [];
-      HermesBuiltin.arraySpread(arg2, 0);
-      HermesBuiltin.apply(items, arg0);
-    } else {
-      tmp4(arg2);
-    }
-  }
+export function useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated) {
+  closure_0 = arg0;
+  closure_1 = memoizedGestureCallbacks;
+  useMemo = disableReanimated;
+  const tmp = useMemo(() => ({ lastUpdateEvent: "guild" }), []);
+  closure_3 = tmp;
+  items = [arg0, memoizedGestureCallbacks, , , ,];
+  ({
+    changeEventCalculator: arr[2],
+    dispatchesAnimatedEvents: arr[3],
+    fillInDefaultValues: arr[4],
+  } = disableReanimated);
+  items[5] = tmp;
+  return useMemo(
+    () => (arg0) => {
+      closure_0(closure_1[1]).eventHandler(
+        closure_1_0,
+        arg0,
+        memoizedGestureCallbacks,
+        disableReanimated.changeEventCalculator,
+        closure_1_3,
+        disableReanimated.dispatchesAnimatedEvents,
+        disableReanimated.fillInDefaultValues,
+      );
+    },
+    items,
+  );
 }

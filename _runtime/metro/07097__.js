@@ -1,9 +1,11 @@
 // _runtime/metro/07097__.js
-import _mod17 from "00017__.js";
-import 00065__ from "00065__.js";
+const require = globalThis.__r;
 
-const codegenNativeComponent = _mod17.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNGestureHandlerRootView", validAttributes: { pointerEvents: true, moduleId: true, unstable_forceActive: true } };
-
-export default module_65.get("RNGestureHandlerRootView", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+for (const key10013 in require("07098__.js")) {
+  arg5[key10013] = require("07098__.js")[key10013];
+  continue;
+}
+for (const key10017 in require("transformTapProps")) {
+  arg5[key10017] = require("transformTapProps")[key10017];
+  continue;
+}

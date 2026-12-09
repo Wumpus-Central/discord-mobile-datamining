@@ -394,12 +394,12 @@ let fn = (fn) => {
     }
     return Object.defineProperty(arg0, "name", { configurable: true, value });
   }
-  function f(onDismiss, arg1) {
+  function f(dependencyMap, arg1) {
     if (typeof Reflect === "object") {
       const _Reflect2 = Reflect;
       if (typeof Reflect.metadata === "function") {
         const _Reflect = Reflect;
-        return Reflect.metadata(onDismiss, arg1);
+        return Reflect.metadata(dependencyMap, arg1);
       }
     }
   }
@@ -1973,9 +1973,9 @@ if (typeof obj === "object") {
           }
         }
         closure_0 = global;
-        const f124454 = (arg0, arg1) => {
+        const f124842 = (arg0, arg1) => {
           let tmp2Result = arg1;
-          if (f124454) {
+          if (f124842) {
             tmp2Result = tmp2(arg0, arg1);
           }
           closure_0[arg0] = tmp2Result;
@@ -1984,7 +1984,7 @@ if (typeof obj === "object") {
         // // eliminated: always false
         fn((arg0, arg1) => {
           let tmp2Result = arg1;
-          if (f124454) {
+          if (f124842) {
             tmp2Result = tmp2(arg0, arg1);
           }
           closure_0[arg0] = tmp2Result;
@@ -2009,7 +2009,7 @@ if (typeof obj === "object") {
       let closure_131_0 = obj;
       let closure_131_1 = (arg0, arg1) => {
         let tmp2Result = arg1;
-        if (f124454) {
+        if (f124842) {
           tmp2Result = tmp2(arg0, arg1);
         }
         closure_0[arg0] = tmp2Result;
@@ -2025,7 +2025,7 @@ if (typeof obj === "object") {
       }
       fn((arg0, arg1) => {
         let tmp2Result = arg1;
-        if (f124454) {
+        if (f124842) {
           tmp2Result = tmp2(arg0, arg1);
         }
         closure_0[arg0] = tmp2Result;
@@ -2044,7 +2044,7 @@ if (typeof obj === "object") {
   }
   fn((arg0, arg1) => {
     let tmp2Result = arg1;
-    if (f124454) {
+    if (f124842) {
       tmp2Result = tmp2(arg0, arg1);
     }
     closure_0[arg0] = tmp2Result;

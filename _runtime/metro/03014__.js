@@ -1,0 +1,11 @@
+// _runtime/metro/03014__.js
+import registerAsset from "01119__.js";
+
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/modules/premium/file_upload",
+  scales: [1],
+  hash: "1ed9d419b7398a18c1b43a7e53937bad",
+  name: "Heron.compiled.messages",
+  type: "jsona",
+});

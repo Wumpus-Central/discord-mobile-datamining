@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
-  width: 138,
-  height: 45,
-  scales: [1],
-  hash: "90f58a944d79c8183034b1fb47a96ae9",
-  name: "img_boost_subheader_error_mobile",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "26d707b294c340a6d911d79614dfcf77",
+  name: "UserSquareIcon",
   type: "png",
 });

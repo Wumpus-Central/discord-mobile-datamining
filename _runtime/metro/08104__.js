@@ -1,6 +1,6 @@
 // _runtime/metro/08104__.js
 import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
-import _modDef8087 from "08087__.js";
+import _modDef8103 from "08103__.js";
 import _modDef8105 from "08105__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
@@ -8,7 +8,7 @@ import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const FeMerge = fn;
+const FeColorMatrix = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -29,12 +29,12 @@ function _isNativeReflectConstruct() {
 }
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class FeMerge {
+class FeColorMatrix {
   constructor() {
     self = this;
-    tmp = closure_3(this, FeMerge);
+    tmp = closure_3(this, FeColorMatrix);
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(FeMerge);
+    obj = hasOwnProperty(FeColorMatrix);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp7 = globalThis;
@@ -49,7 +49,7 @@ class FeMerge {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeMerge, _modDef8087);
+_inherits(FeColorMatrix, _modDef8103);
 const entry = {
   key: "render",
   value: function render() {
@@ -59,9 +59,11 @@ const entry = {
         return self.refMethod(arg0);
       },
     };
-    const merged = Object.assign(FeMerge(8086).extractFilter(this.props));
-    const obj2 = FeMerge(8086);
-    const merged1 = Object.assign(FeMerge(8086).extractFeMerge(this.props, this));
+    const merged = Object.assign(FeColorMatrix(8102).extractFilter(this.props));
+    const obj2 = FeColorMatrix(8102);
+    const merged1 = Object.assign(FeColorMatrix(8102).extractIn(this.props));
+    const obj3 = FeColorMatrix(8102);
+    const merged2 = Object.assign(FeColorMatrix(8102).extractFeColorMatrix(this.props));
     return (
       <tmp
         ref={function ref(arg0) {
@@ -72,9 +74,12 @@ const entry = {
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(FeMerge, items);
-importDefaultResultResult.displayName = "FeMerge";
+const importDefaultResultResult = _createClass(FeColorMatrix, items);
+importDefaultResultResult.displayName = "FeColorMatrix";
+let obj = {};
 let merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
-importDefaultResultResult.defaultProps = {};
+obj.type = "matrix";
+obj.values = "";
+importDefaultResultResult.defaultProps = obj;
 
 export default importDefaultResultResult;

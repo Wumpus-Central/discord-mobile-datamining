@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/video_calls/native/images",
-  width: 24,
-  height: 24,
-  scales: [2, 3],
-  hash: "db76c9ef21a10a502ae95ae16e345521",
-  name: "add",
+  httpServerLocation: "/assets/design/components/Slider/native/images",
+  width: 130,
+  height: 130,
+  scales: [1],
+  hash: "7921e5de0110b886c8f0f2c298ac5582",
+  name: "SliderThumbLight",
   type: "png",
 });

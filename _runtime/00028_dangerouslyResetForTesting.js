@@ -12,11 +12,11 @@ if (!tmp4) {
 let closure_5 = tmp4;
 
 export function createJavaScriptFlagGetter(animatedShouldDebounceQueueFlush, arg1) {
-  const f79340 = () => {
-    set.add(f79340);
+  const f79604 = () => {
+    set.add(f79604);
     let tmp5Result;
     if (global != null) {
-      if (global[f79340] != null) {
+      if (global[f79604] != null) {
         tmp5Result = tmp5();
       }
     }
@@ -25,7 +25,7 @@ export function createJavaScriptFlagGetter(animatedShouldDebounceQueueFlush, arg
   closure_1 = arg1;
   return () => {
     if (null == closure_2) {
-      let tmp2 = f79341();
+      let tmp2 = f79605();
       if (tmp2 == null) {
         tmp2 = closure_1;
       }
@@ -35,24 +35,24 @@ export function createJavaScriptFlagGetter(animatedShouldDebounceQueueFlush, arg
   };
 }
 export function createNativeFlagGetter(cdpInteractionMetricsEnabled, arg1) {
-  const f79341 = () => {
+  const f79605 = () => {
     let hasItem = NativeReactNativeFeatureFlagsCxxDefault;
     if (!hasItem) {
-      hasItem = set1.has(f79341);
+      hasItem = set1.has(f79605);
     }
     if (!hasItem) {
       hasItem = !closure_5;
     }
     if (!hasItem) {
-      set1.add(f79341);
+      set1.add(f79605);
       const _console = console;
       const _HermesInternal = HermesInternal;
-      console.error("Could not access feature flag '" + f79341 + "' because native module method was not available");
+      console.error("Could not access feature flag '" + f79605 + "' because native module method was not available");
     }
     const tmp2Result = NativeReactNativeFeatureFlagsCxxDefault;
     let tmp13Result;
     if (tmp2Result != null) {
-      if (tmp2Result[f79341] != null) {
+      if (tmp2Result[f79605] != null) {
         tmp13Result = tmp13();
       }
     }
@@ -61,7 +61,7 @@ export function createNativeFlagGetter(cdpInteractionMetricsEnabled, arg1) {
   closure_1 = arg1;
   return () => {
     if (null == closure_2) {
-      let tmp2 = f79341();
+      let tmp2 = f79605();
       if (tmp2 == null) {
         tmp2 = closure_1;
       }

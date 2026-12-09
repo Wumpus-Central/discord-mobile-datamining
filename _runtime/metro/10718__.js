@@ -1,13 +1,4 @@
 // _runtime/metro/10718__.js
-import registerAsset from "01119__.js";
+import _mod10719 from "10719__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/instant_invite/native/images",
-  width: 60,
-  height: 60,
-  scales: [2, 3],
-  hash: "a07985aa2246ccd4facb50f3c745ccda",
-  name: "twitter",
-  type: "png",
-});
+export default _mod10719();

@@ -1,9 +1,16 @@
 // _runtime/metro/06859__.js
-import get_ActivityIndicator from "00017__.js";
+import Link from "../01507_Link.js";
+import noop from "00019__.js";
 
-({ PixelRatio, Platform } = get_ActivityIndicator);
+require = fn;
+const Animated = fn(17).Animated;
+const jsx = fn(21).jsx;
 
-export function getDefaultHeaderHeight(layout, modal, headerStatusBarHeight) {
-  ({ width, height } = layout);
-  return 64 + headerStatusBarHeight;
+export function Background(style) {
+  const merged = Object.assign(style, Object.assign({ style: 0 }));
+  const obj2 = {};
+  const merged1 = Object.assign(merged);
+  items = [{ flex: 1, backgroundColor: Link.useTheme().colors.background }, style.style];
+  obj2.style = items;
+  return <Animated.View />;
 }

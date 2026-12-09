@@ -1,7 +1,12 @@
 // _runtime/metro/08012__.js
-import baseAssignValue from "../00667_baseAssignValue.js";
-import _mod8013 from "08013__.js";
+const re0 = /[|\\{}()[\]^$+*?.-]/g;
 
-export default _mod8013((arg0, arg1, arg2) => {
-  baseAssignValue(arg0, arg2, arg1);
-});
+export default (str) => {
+  if (typeof str !== "string") {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Expected a string");
+    throw typeError;
+  } else {
+    return str.replace(re0, "\\$&");
+  }
+};

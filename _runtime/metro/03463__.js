@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/game_server",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9nYW1lX3NlcnZlcg==",
   scales: [1],
-  hash: "6e4fd8be8dac7a0fe920f6c8ca8559dc",
-  name: "GameServer.compiled.messages",
+  hash: "797f14320b9c5d52e4c523c958d2e093",
+  name: "zh-TW.messages.797f14320b9c5d52e4c523c958d2e093.compiled.messages",
   type: "jsona",
 });

@@ -1,18 +1,23 @@
 // _runtime/metro/07077__.js
-import noop from "00019__.js";
+import reanimatedWrapper from "../07028_reanimatedWrapper.js";
 
-const jsx = fn(21).jsx;
+require = arg1;
+const dependencyMap = arg6;
 
-export default function _default(simultaneousWith) {
-  const merged = Object.assign(simultaneousWith);
-  return jsx(
-    importDefault(
-      null != simultaneousWith.simultaneousWith ||
-        null != simultaneousWith.requireToFail ||
-        null != simultaneousWith.block
-        ? 7078
-        : 7089,
-    ),
-    {},
-  );
+export function createLastUpdateEventMap() {
+  const Worklets = reanimatedWrapper.Worklets;
+  let createShareable;
+  if (Worklets != null) {
+    createShareable = Worklets.createShareable;
+  }
+  if (undefined !== createShareable) {
+    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
+      if (undefined !== reanimatedWrapper.Reanimated) {
+        const Worklets2 = reanimatedWrapper.Worklets;
+        const _Map = Map;
+        const map = new Map();
+        return Worklets2.createShareable(reanimatedWrapper.Worklets.UIRuntimeId, map);
+      }
+    }
+  }
 }

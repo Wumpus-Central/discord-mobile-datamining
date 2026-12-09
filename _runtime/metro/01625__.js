@@ -1,17 +1,21 @@
 // _runtime/metro/01625__.js
-import _mod1616 from "01616__.js";
+import BaseNavigationContainer from "../01509_BaseNavigationContainer.js";
+import _mod1605 from "01605__.js";
 import noop from "00019__.js";
 
 require = arg1;
 
-export function useLocale() {
-  const context = noop.useContext(_mod1616.LocaleDirContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't determine the text direction. Is your component inside NavigationContainer?");
-    throw error;
-  } else {
-    const obj = { direction: context };
-    return obj;
-  }
+export function useLinkTo() {
+  const context = noop.useContext(BaseNavigationContainer.NavigationContainerRefContext);
+  const buildAction = _mod1605.useBuildAction();
+  items = [buildAction, context];
+  return noop.useCallback((arg0) => {
+    if (undefined === context) {
+      const _Error = Error;
+      const error = new Error("Couldn't find a navigation object. Is your component inside NavigationContainer?");
+      throw error;
+    } else {
+      context.dispatch(buildAction(arg0));
+    }
+  }, items);
 }

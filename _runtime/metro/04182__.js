@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zbGF5ZXJfc3RvcmVmcm9udC9pbnRs",
+  httpServerLocation: "/assets/modules/video_player",
   scales: [1],
-  hash: "3156c979d75320b741ec0caf8f2867ad",
-  name: "de.messages.3156c979d75320b741ec0caf8f2867ad.compiled.messages",
+  hash: "464dcf0f450d33faf13d82b8f2efc31e",
+  name: "VideoPlayer.compiled.messages",
   type: "jsona",
 });

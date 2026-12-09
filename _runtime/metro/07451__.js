@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "6dfdeab813b7b4024164980d2fd4bf7a",
-  name: "img_account_sync_league_of_legends_light_and_dark",
+  hash: "a83a032a2aa2402080364f9a28b48f9e",
+  name: "img_account_sync_bluesky_light_and_dark",
   type: "png",
 });

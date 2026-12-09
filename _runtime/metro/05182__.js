@@ -5,7 +5,7 @@ export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/burst_reactions/mobile",
   scales: [1],
-  hash: "be5b35459aaed4d4b5cd57e5bf6bed70",
-  name: "SuperReactions_Mobile_Tube_v1",
+  hash: "ff173df7463e4bb57702e3a0d770e2d8",
+  name: "SuperReactions_Mobile_BlastOff_v1",
   type: "lottiejson",
 });

@@ -1,7 +1,4 @@
 // _runtime/metro/07184__.js
+import BottomSheetRefreshControlAndroidDefault from "../07185_BottomSheetRefreshControlAndroid.js";
 
-export default function _arrayWithHoles(arg0) {
-  if (Array.isArray(arg0)) {
-    return arg0;
-  }
-}
+export default BottomSheetRefreshControlAndroidDefault;

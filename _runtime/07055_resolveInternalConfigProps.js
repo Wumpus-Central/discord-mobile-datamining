@@ -1,0 +1,35 @@
+// _runtime/07055_resolveInternalConfigProps.js
+import reanimatedUtils from "07044_reanimatedUtils.js";
+import allowedNativeProps from "07045_allowedNativeProps.js";
+import _mod7054 from "metro/07054__.js";
+import _mod7056 from "metro/07056__.js";
+import eventUtils from "07057_eventUtils.js";
+import _mod7058 from "metro/07058__.js";
+
+export const isGestureEnabled = _mod7056.isGestureEnabled;
+export const prepareConfigForNativeSide = _mod7056.prepareConfigForNativeSide;
+export const useClonedAndRemappedConfig = _mod7056.useClonedAndRemappedConfig;
+export const runCallback = _mod7058.runCallback;
+export const touchEventTypeToCallbackType = _mod7058.touchEventTypeToCallbackType;
+export const useMemoizedGestureCallbacks = _mod7058.useMemoizedGestureCallbacks;
+export const checkMappingForChangeProperties = eventUtils.checkMappingForChangeProperties;
+export const flattenAndFilterEvent = eventUtils.flattenAndFilterEvent;
+export const getChangeEventCalculator = eventUtils.getChangeEventCalculator;
+export const isEventForHandlerWithTag = eventUtils.isEventForHandlerWithTag;
+export const isNativeAnimatedEvent = eventUtils.isNativeAnimatedEvent;
+export const maybeExtractNativeEvent = eventUtils.maybeExtractNativeEvent;
+export const shouldHandleTouchEvents = eventUtils.shouldHandleTouchEvents;
+export const allowedNativeProps = allowedNativeProps.allowedNativeProps;
+export const EMPTY_WHITE_LIST = allowedNativeProps.EMPTY_WHITE_LIST;
+export const HandlerCallbacks = allowedNativeProps.HandlerCallbacks;
+export const NativeWrapperProps = allowedNativeProps.NativeWrapperProps;
+export const PropsToFilter = allowedNativeProps.PropsToFilter;
+export const PropsWhiteLists = allowedNativeProps.PropsWhiteLists;
+export const bindSharedValues = reanimatedUtils.bindSharedValues;
+export const hasWorkletEventHandlers = reanimatedUtils.hasWorkletEventHandlers;
+export const maybeUnpackValue = reanimatedUtils.maybeUnpackValue;
+export const splitSingleOffset = reanimatedUtils.splitSingleOffset;
+export const unbindSharedValues = reanimatedUtils.unbindSharedValues;
+export const containsDuplicates = _mod7054.containsDuplicates;
+export const isComposedGesture = _mod7054.isComposedGesture;
+export const prepareRelations = _mod7054.prepareRelations;

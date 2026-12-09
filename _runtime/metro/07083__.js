@@ -1,11 +1,17 @@
 // _runtime/metro/07083__.js
-const require = globalThis.__r;
+import ComposedGestureName from "../07046_ComposedGestureName.js";
+import resolveInternalConfigProps from "../07055_resolveInternalConfigProps.js";
+import _mod7072 from "07072__.js";
 
-for (const key10013 in require("07084__.js")) {
-  arg5[key10013] = require("07084__.js")[key10013];
-  continue;
-}
-for (const key10017 in require("transformTapProps")) {
-  arg5[key10017] = require("transformTapProps")[key10017];
-  continue;
+require = arg1;
+const dependencyMap = arg6;
+let closure_2 = {};
+
+export function useManualGesture() {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
+  return _mod7072.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
 }

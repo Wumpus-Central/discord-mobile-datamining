@@ -1,10 +1,10 @@
 // _runtime/metro/04996__.js
-import _mod2174 from "02174__.js";
+import _mod2175 from "02175__.js";
 
 if (typeof exports === "object") {
   if (undefined !== module) {
     if (typeof require === "function") {
-      const _module = _mod2174;
+      const _module = _mod2175;
       const obj2 = {
         months: null,
         monthsShort: null,
@@ -12,518 +12,449 @@ if (typeof exports === "object") {
         weekdaysShort: null,
         weekdaysMin: null,
         longDateFormat: null,
-        meridiemParse: null,
-        meridiemHour: null,
-        meridiem: null,
         calendar: null,
-        dayOfMonthOrdinalParse: null,
-        ordinal: null,
         relativeTime: null,
+        dayOfMonthOrdinalParse: null,
+        ordinal: "%d\u00BA",
+        week: null,
       };
-      const split =
-        "\u4E00\u6708_\u4E8C\u6708_\u4E09\u6708_\u56DB\u6708_\u4E94\u6708_\u516D\u6708_\u4E03\u6708_\u516B\u6708_\u4E5D\u6708_\u5341\u6708_\u5341\u4E00\u6708_\u5341\u4E8C\u6708"
-          .split;
+      const split = "gennaio_febbraio_marzo_aprile_maggio_giugno_luglio_agosto_settembre_ottobre_novembre_dicembre"
+        .split;
       obj2.months =
-        "\u4E00\u6708_\u4E8C\u6708_\u4E09\u6708_\u56DB\u6708_\u4E94\u6708_\u516D\u6708_\u4E03\u6708_\u516B\u6708_\u4E5D\u6708_\u5341\u6708_\u5341\u4E00\u6708_\u5341\u4E8C\u6708".split(
-          "_",
-        );
-      const split2 =
-        "1\u6708_2\u6708_3\u6708_4\u6708_5\u6708_6\u6708_7\u6708_8\u6708_9\u6708_10\u6708_11\u6708_12\u6708".split;
-      obj2.monthsShort =
-        "1\u6708_2\u6708_3\u6708_4\u6708_5\u6708_6\u6708_7\u6708_8\u6708_9\u6708_10\u6708_11\u6708_12\u6708".split("_");
-      const split3 =
-        "\u661F\u671F\u65E5_\u661F\u671F\u4E00_\u661F\u671F\u4E8C_\u661F\u671F\u4E09_\u661F\u671F\u56DB_\u661F\u671F\u4E94_\u661F\u671F\u516D"
-          .split;
-      obj2.weekdays =
-        "\u661F\u671F\u65E5_\u661F\u671F\u4E00_\u661F\u671F\u4E8C_\u661F\u671F\u4E09_\u661F\u671F\u56DB_\u661F\u671F\u4E94_\u661F\u671F\u516D".split(
-          "_",
-        );
-      const split4 = "\u9031\u65E5_\u9031\u4E00_\u9031\u4E8C_\u9031\u4E09_\u9031\u56DB_\u9031\u4E94_\u9031\u516D".split;
-      obj2.weekdaysShort =
-        "\u9031\u65E5_\u9031\u4E00_\u9031\u4E8C_\u9031\u4E09_\u9031\u56DB_\u9031\u4E94_\u9031\u516D".split("_");
-      const split5 = "\u65E5_\u4E00_\u4E8C_\u4E09_\u56DB_\u4E94_\u516D".split;
-      obj2.weekdaysMin = "\u65E5_\u4E00_\u4E8C_\u4E09_\u56DB_\u4E94_\u516D".split("_");
+        "gennaio_febbraio_marzo_aprile_maggio_giugno_luglio_agosto_settembre_ottobre_novembre_dicembre".split("_");
+      const split2 = "gen_feb_mar_apr_mag_giu_lug_ago_set_ott_nov_dic".split;
+      obj2.monthsShort = "gen_feb_mar_apr_mag_giu_lug_ago_set_ott_nov_dic".split("_");
+      const split3 = "domenica_luned\u00EC_marted\u00EC_mercoled\u00EC_gioved\u00EC_venerd\u00EC_sabato".split;
+      obj2.weekdays = "domenica_luned\u00EC_marted\u00EC_mercoled\u00EC_gioved\u00EC_venerd\u00EC_sabato".split("_");
+      const split4 = "dom_lun_mar_mer_gio_ven_sab".split;
+      obj2.weekdaysShort = "dom_lun_mar_mer_gio_ven_sab".split("_");
+      const split5 = "do_lu_ma_me_gi_ve_sa".split;
+      obj2.weekdaysMin = "do_lu_ma_me_gi_ve_sa".split("_");
       obj2.longDateFormat = {
         LT: "HH:mm",
         LTS: "HH:mm:ss",
-        L: "YYYY/MM/DD",
-        LL: "YYYY\u5E74M\u6708D\u65E5",
-        LLL: "YYYY\u5E74M\u6708D\u65E5 HH:mm",
-        LLLL: "YYYY\u5E74M\u6708D\u65E5dddd HH:mm",
-        l: "YYYY/M/D",
-        ll: "YYYY\u5E74M\u6708D\u65E5",
-        lll: "YYYY\u5E74M\u6708D\u65E5 HH:mm",
-        llll: "YYYY\u5E74M\u6708D\u65E5dddd HH:mm",
+        L: "DD/MM/YYYY",
+        LL: "D MMMM YYYY",
+        LLL: "D MMMM YYYY HH:mm",
+        LLLL: "dddd D MMMM YYYY HH:mm",
       };
-      obj2.meridiemParse = /凌晨|早上|上午|中午|下午|晚上/;
-      obj2.meridiemHour = function meridiemHour(arg0, arg1) {
-        let num = arg0;
-        if (12 === arg0) {
-          num = 0;
-        }
-        let tmp = num;
-        if ("\u51CC\u6668" !== arg1) {
-          tmp = num;
-          if ("\u65E9\u4E0A" !== arg1) {
-            tmp = num;
-            if ("\u4E0A\u5348" !== arg1) {
-              if ("\u4E2D\u5348" === arg1) {
-                let sum = num;
-                if (num < 11) {
-                  sum = num + 12;
-                }
-                let sum1 = sum;
-              } else if ("\u4E0B\u5348" === arg1) {
-                sum1 = num + 12;
-              }
+      const obj3 = {
+        sameDay() {
+          const self = this;
+          let str = "lle ";
+          if (this.hours() <= 1) {
+            let str2 = "ll'";
+            if (0 === self.hours()) {
+              str2 = " ";
             }
+            str = str2;
           }
-        }
-        return tmp;
-      };
-      obj2.meridiem = function meridiem(arg0, arg1, arg2) {
-        const sum = 100 * arg0 + arg1;
-        let str = "\u51CC\u6668";
-        if (sum >= 600) {
-          let str2 = "\u65E9\u4E0A";
-          if (sum >= 900) {
-            let str3 = "\u4E0A\u5348";
-            if (sum >= 1130) {
-              let str4 = "\u4E2D\u5348";
-              if (sum >= 1230) {
-                let str5 = "\u665A\u4E0A";
-                if (sum < 1800) {
-                  str5 = "\u4E0B\u5348";
-                }
-                str4 = str5;
-              }
-              str3 = str4;
+          return "[Oggi a" + str + "]LT";
+        },
+        nextDay() {
+          const self = this;
+          let str = "lle ";
+          if (this.hours() <= 1) {
+            let str2 = "ll'";
+            if (0 === self.hours()) {
+              str2 = " ";
             }
-            str2 = str3;
+            str = str2;
           }
-          str = str2;
-        }
-        return str;
-      };
-      obj2.calendar = {
-        sameDay: "[\u4ECA\u5929] LT",
-        nextDay: "[\u660E\u5929] LT",
-        nextWeek: "[\u4E0B]dddd LT",
-        lastDay: "[\u6628\u5929] LT",
-        lastWeek: "[\u4E0A]dddd LT",
+          return "[Domani a" + str + "]LT";
+        },
+        nextWeek() {
+          const self = this;
+          let str = "lle ";
+          if (this.hours() <= 1) {
+            let str2 = "ll'";
+            if (0 === self.hours()) {
+              str2 = " ";
+            }
+            str = str2;
+          }
+          return "dddd [a" + str + "]LT";
+        },
+        lastDay() {
+          const self = this;
+          let str = "lle ";
+          if (this.hours() <= 1) {
+            let str2 = "ll'";
+            if (0 === self.hours()) {
+              str2 = " ";
+            }
+            str = str2;
+          }
+          return "[Ieri a" + str + "]LT";
+        },
+        lastWeek() {
+          const self = this;
+          if (0 === this.day()) {
+            let str5 = "lle ";
+            if (self.hours() <= 1) {
+              let str6 = "ll'";
+              if (0 === self.hours()) {
+                str6 = " ";
+              }
+              str5 = str6;
+            }
+            const _HermesInternal2 = HermesInternal;
+            let combined = "[La scorsa] dddd [a" + str5 + "]LT";
+          } else {
+            let str = "lle ";
+            if (self.hours() <= 1) {
+              let str2 = "ll'";
+              if (0 === self.hours()) {
+                str2 = " ";
+              }
+              str = str2;
+            }
+            const _HermesInternal = HermesInternal;
+            combined = "[Lo scorso] dddd [a" + str + "]LT";
+          }
+          return combined;
+        },
         sameElse: "L",
       };
-      obj2.dayOfMonthOrdinalParse = /\d{1,2}(日|月|週)/;
-      obj2.ordinal = function ordinal(arg0, arg1) {
-        if ("d" !== arg1) {
-          if ("D" !== arg1) {
-            if ("DDD" !== arg1) {
-              if ("M" === arg1) {
-                return arg0 + "\u6708";
-              } else {
-                if ("w" !== arg1) {
-                  if ("W" !== arg1) {
-                    return arg0;
-                  }
-                }
-                return arg0 + "\u9031";
-              }
-            }
-          }
-        }
-        return arg0 + "\u65E5";
-      };
+      obj2.calendar = obj3;
       obj2.relativeTime = {
-        future: "%s\u5F8C",
-        past: "%s\u524D",
-        s: "\u5E7E\u79D2",
-        ss: "%d \u79D2",
-        m: "1 \u5206\u9418",
-        mm: "%d \u5206\u9418",
-        h: "1 \u5C0F\u6642",
-        hh: "%d \u5C0F\u6642",
-        d: "1 \u5929",
-        dd: "%d \u5929",
-        M: "1 \u500B\u6708",
-        MM: "%d \u500B\u6708",
-        y: "1 \u5E74",
-        yy: "%d \u5E74",
+        future: "tra %s",
+        past: "%s fa",
+        s: "alcuni secondi",
+        ss: "%d secondi",
+        m: "un minuto",
+        mm: "%d minuti",
+        h: "un'ora",
+        hh: "%d ore",
+        d: "un giorno",
+        dd: "%d giorni",
+        w: "una settimana",
+        ww: "%d settimane",
+        M: "un mese",
+        MM: "%d mesi",
+        y: "un anno",
+        yy: "%d anni",
       };
-      _module.defineLocale("zh-tw", obj2);
+      obj2.dayOfMonthOrdinalParse = /\d{1,2}º/;
+      obj2.week = { dow: 1, doy: 4 };
+      _module.defineLocale("it", obj2);
     }
   }
 }
 if (typeof globalThis.define === "function") {
   if (globalThis.define.amd) {
     globalThis.define(["../moment"], function t(defineLocale) {
-      return defineLocale.defineLocale("zh-tw", {
-        months:
-          "\u4E00\u6708_\u4E8C\u6708_\u4E09\u6708_\u56DB\u6708_\u4E94\u6708_\u516D\u6708_\u4E03\u6708_\u516B\u6708_\u4E5D\u6708_\u5341\u6708_\u5341\u4E00\u6708_\u5341\u4E8C\u6708".split(
-            "_",
-          ),
-        monthsShort:
-          "1\u6708_2\u6708_3\u6708_4\u6708_5\u6708_6\u6708_7\u6708_8\u6708_9\u6708_10\u6708_11\u6708_12\u6708".split(
-            "_",
-          ),
-        weekdays:
-          "\u661F\u671F\u65E5_\u661F\u671F\u4E00_\u661F\u671F\u4E8C_\u661F\u671F\u4E09_\u661F\u671F\u56DB_\u661F\u671F\u4E94_\u661F\u671F\u516D".split(
-            "_",
-          ),
-        weekdaysShort:
-          "\u9031\u65E5_\u9031\u4E00_\u9031\u4E8C_\u9031\u4E09_\u9031\u56DB_\u9031\u4E94_\u9031\u516D".split("_"),
-        weekdaysMin: "\u65E5_\u4E00_\u4E8C_\u4E09_\u56DB_\u4E94_\u516D".split("_"),
+      const obj = {
+        months: "gennaio_febbraio_marzo_aprile_maggio_giugno_luglio_agosto_settembre_ottobre_novembre_dicembre".split(
+          "_",
+        ),
+        monthsShort: "gen_feb_mar_apr_mag_giu_lug_ago_set_ott_nov_dic".split("_"),
+        weekdays: "domenica_luned\u00EC_marted\u00EC_mercoled\u00EC_gioved\u00EC_venerd\u00EC_sabato".split("_"),
+        weekdaysShort: "dom_lun_mar_mer_gio_ven_sab".split("_"),
+        weekdaysMin: "do_lu_ma_me_gi_ve_sa".split("_"),
         longDateFormat: {
           LT: "HH:mm",
           LTS: "HH:mm:ss",
-          L: "YYYY/MM/DD",
-          LL: "YYYY\u5E74M\u6708D\u65E5",
-          LLL: "YYYY\u5E74M\u6708D\u65E5 HH:mm",
-          LLLL: "YYYY\u5E74M\u6708D\u65E5dddd HH:mm",
-          l: "YYYY/M/D",
-          ll: "YYYY\u5E74M\u6708D\u65E5",
-          lll: "YYYY\u5E74M\u6708D\u65E5 HH:mm",
-          llll: "YYYY\u5E74M\u6708D\u65E5dddd HH:mm",
-        },
-        meridiemParse: /凌晨|早上|上午|中午|下午|晚上/,
-        meridiemHour(arg0, arg1) {
-          let num = arg0;
-          if (12 === arg0) {
-            num = 0;
-          }
-          let tmp = num;
-          if ("\u51CC\u6668" !== arg1) {
-            tmp = num;
-            if ("\u65E9\u4E0A" !== arg1) {
-              tmp = num;
-              if ("\u4E0A\u5348" !== arg1) {
-                if ("\u4E2D\u5348" === arg1) {
-                  let sum = num;
-                  if (num < 11) {
-                    sum = num + 12;
-                  }
-                  let sum1 = sum;
-                } else if ("\u4E0B\u5348" === arg1) {
-                  sum1 = num + 12;
-                }
-              }
-            }
-          }
-          return tmp;
-        },
-        meridiem(arg0, arg1, arg2) {
-          const sum = 100 * arg0 + arg1;
-          let str = "\u51CC\u6668";
-          if (sum >= 600) {
-            let str2 = "\u65E9\u4E0A";
-            if (sum >= 900) {
-              let str3 = "\u4E0A\u5348";
-              if (sum >= 1130) {
-                let str4 = "\u4E2D\u5348";
-                if (sum >= 1230) {
-                  let str5 = "\u665A\u4E0A";
-                  if (sum < 1800) {
-                    str5 = "\u4E0B\u5348";
-                  }
-                  str4 = str5;
-                }
-                str3 = str4;
-              }
-              str2 = str3;
-            }
-            str = str2;
-          }
-          return str;
+          L: "DD/MM/YYYY",
+          LL: "D MMMM YYYY",
+          LLL: "D MMMM YYYY HH:mm",
+          LLLL: "dddd D MMMM YYYY HH:mm",
         },
         calendar: {
-          sameDay: "[\u4ECA\u5929] LT",
-          nextDay: "[\u660E\u5929] LT",
-          nextWeek: "[\u4E0B]dddd LT",
-          lastDay: "[\u6628\u5929] LT",
-          lastWeek: "[\u4E0A]dddd LT",
+          sameDay() {
+            const self = this;
+            let str = "lle ";
+            if (this.hours() <= 1) {
+              let str2 = "ll'";
+              if (0 === self.hours()) {
+                str2 = " ";
+              }
+              str = str2;
+            }
+            return "[Oggi a" + str + "]LT";
+          },
+          nextDay() {
+            const self = this;
+            let str = "lle ";
+            if (this.hours() <= 1) {
+              let str2 = "ll'";
+              if (0 === self.hours()) {
+                str2 = " ";
+              }
+              str = str2;
+            }
+            return "[Domani a" + str + "]LT";
+          },
+          nextWeek() {
+            const self = this;
+            let str = "lle ";
+            if (this.hours() <= 1) {
+              let str2 = "ll'";
+              if (0 === self.hours()) {
+                str2 = " ";
+              }
+              str = str2;
+            }
+            return "dddd [a" + str + "]LT";
+          },
+          lastDay() {
+            const self = this;
+            let str = "lle ";
+            if (this.hours() <= 1) {
+              let str2 = "ll'";
+              if (0 === self.hours()) {
+                str2 = " ";
+              }
+              str = str2;
+            }
+            return "[Ieri a" + str + "]LT";
+          },
+          lastWeek() {
+            const self = this;
+            if (0 === this.day()) {
+              let str5 = "lle ";
+              if (self.hours() <= 1) {
+                let str6 = "ll'";
+                if (0 === self.hours()) {
+                  str6 = " ";
+                }
+                str5 = str6;
+              }
+              const _HermesInternal2 = HermesInternal;
+              let combined = "[La scorsa] dddd [a" + str5 + "]LT";
+            } else {
+              let str = "lle ";
+              if (self.hours() <= 1) {
+                let str2 = "ll'";
+                if (0 === self.hours()) {
+                  str2 = " ";
+                }
+                str = str2;
+              }
+              const _HermesInternal = HermesInternal;
+              combined = "[Lo scorso] dddd [a" + str + "]LT";
+            }
+            return combined;
+          },
           sameElse: "L",
         },
-        dayOfMonthOrdinalParse: /\d{1,2}(日|月|週)/,
-        ordinal(arg0, arg1) {
-          if ("d" !== arg1) {
-            if ("D" !== arg1) {
-              if ("DDD" !== arg1) {
-                if ("M" === arg1) {
-                  return arg0 + "\u6708";
-                } else {
-                  if ("w" !== arg1) {
-                    if ("W" !== arg1) {
-                      return arg0;
-                    }
-                  }
-                  return arg0 + "\u9031";
-                }
-              }
-            }
-          }
-          return arg0 + "\u65E5";
-        },
         relativeTime: {
-          future: "%s\u5F8C",
-          past: "%s\u524D",
-          s: "\u5E7E\u79D2",
-          ss: "%d \u79D2",
-          m: "1 \u5206\u9418",
-          mm: "%d \u5206\u9418",
-          h: "1 \u5C0F\u6642",
-          hh: "%d \u5C0F\u6642",
-          d: "1 \u5929",
-          dd: "%d \u5929",
-          M: "1 \u500B\u6708",
-          MM: "%d \u500B\u6708",
-          y: "1 \u5E74",
-          yy: "%d \u5E74",
+          future: "tra %s",
+          past: "%s fa",
+          s: "alcuni secondi",
+          ss: "%d secondi",
+          m: "un minuto",
+          mm: "%d minuti",
+          h: "un'ora",
+          hh: "%d ore",
+          d: "un giorno",
+          dd: "%d giorni",
+          w: "una settimana",
+          ww: "%d settimane",
+          M: "un mese",
+          MM: "%d mesi",
+          y: "un anno",
+          yy: "%d anni",
         },
-      });
+        dayOfMonthOrdinalParse: /\d{1,2}º/,
+        ordinal: "%d\u00BA",
+        week: { dow: 1, doy: 4 },
+      };
+      return defineLocale.defineLocale("it", obj);
     });
   }
 }
 const moment = this.moment;
-moment.defineLocale("zh-tw", {
-  months:
-    "\u4E00\u6708_\u4E8C\u6708_\u4E09\u6708_\u56DB\u6708_\u4E94\u6708_\u516D\u6708_\u4E03\u6708_\u516B\u6708_\u4E5D\u6708_\u5341\u6708_\u5341\u4E00\u6708_\u5341\u4E8C\u6708".split(
-      "_",
-    ),
-  monthsShort:
-    "1\u6708_2\u6708_3\u6708_4\u6708_5\u6708_6\u6708_7\u6708_8\u6708_9\u6708_10\u6708_11\u6708_12\u6708".split("_"),
-  weekdays:
-    "\u661F\u671F\u65E5_\u661F\u671F\u4E00_\u661F\u671F\u4E8C_\u661F\u671F\u4E09_\u661F\u671F\u56DB_\u661F\u671F\u4E94_\u661F\u671F\u516D".split(
-      "_",
-    ),
-  weekdaysShort: "\u9031\u65E5_\u9031\u4E00_\u9031\u4E8C_\u9031\u4E09_\u9031\u56DB_\u9031\u4E94_\u9031\u516D".split(
-    "_",
-  ),
-  weekdaysMin: "\u65E5_\u4E00_\u4E8C_\u4E09_\u56DB_\u4E94_\u516D".split("_"),
+let obj = {
+  months: "gennaio_febbraio_marzo_aprile_maggio_giugno_luglio_agosto_settembre_ottobre_novembre_dicembre".split("_"),
+  monthsShort: "gen_feb_mar_apr_mag_giu_lug_ago_set_ott_nov_dic".split("_"),
+  weekdays: "domenica_luned\u00EC_marted\u00EC_mercoled\u00EC_gioved\u00EC_venerd\u00EC_sabato".split("_"),
+  weekdaysShort: "dom_lun_mar_mer_gio_ven_sab".split("_"),
+  weekdaysMin: "do_lu_ma_me_gi_ve_sa".split("_"),
   longDateFormat: {
     LT: "HH:mm",
     LTS: "HH:mm:ss",
-    L: "YYYY/MM/DD",
-    LL: "YYYY\u5E74M\u6708D\u65E5",
-    LLL: "YYYY\u5E74M\u6708D\u65E5 HH:mm",
-    LLLL: "YYYY\u5E74M\u6708D\u65E5dddd HH:mm",
-    l: "YYYY/M/D",
-    ll: "YYYY\u5E74M\u6708D\u65E5",
-    lll: "YYYY\u5E74M\u6708D\u65E5 HH:mm",
-    llll: "YYYY\u5E74M\u6708D\u65E5dddd HH:mm",
+    L: "DD/MM/YYYY",
+    LL: "D MMMM YYYY",
+    LLL: "D MMMM YYYY HH:mm",
+    LLLL: "dddd D MMMM YYYY HH:mm",
   },
-  meridiemParse: /凌晨|早上|上午|中午|下午|晚上/,
-  meridiemHour(arg0, arg1) {
-    let num = arg0;
-    if (12 === arg0) {
-      num = 0;
-    }
-    let tmp = num;
-    if ("\u51CC\u6668" !== arg1) {
-      tmp = num;
-      if ("\u65E9\u4E0A" !== arg1) {
-        tmp = num;
-        if ("\u4E0A\u5348" !== arg1) {
-          if ("\u4E2D\u5348" === arg1) {
-            let sum = num;
-            if (num < 11) {
-              sum = num + 12;
-            }
-            let sum1 = sum;
-          } else if ("\u4E0B\u5348" === arg1) {
-            sum1 = num + 12;
-          }
+  calendar: {
+    sameDay() {
+      const self = this;
+      let str = "lle ";
+      if (this.hours() <= 1) {
+        let str2 = "ll'";
+        if (0 === self.hours()) {
+          str2 = " ";
         }
+        str = str2;
       }
-    }
-    return tmp;
-  },
-  meridiem(arg0, arg1, arg2) {
-    const sum = 100 * arg0 + arg1;
-    let str = "\u51CC\u6668";
-    if (sum >= 600) {
-      let str2 = "\u65E9\u4E0A";
-      if (sum >= 900) {
-        let str3 = "\u4E0A\u5348";
-        if (sum >= 1130) {
-          let str4 = "\u4E2D\u5348";
-          if (sum >= 1230) {
-            let str5 = "\u665A\u4E0A";
-            if (sum < 1800) {
-              str5 = "\u4E0B\u5348";
-            }
-            str4 = str5;
-          }
-          str3 = str4;
+      return "[Oggi a" + str + "]LT";
+    },
+    nextDay() {
+      const self = this;
+      let str = "lle ";
+      if (this.hours() <= 1) {
+        let str2 = "ll'";
+        if (0 === self.hours()) {
+          str2 = " ";
         }
-        str2 = str3;
+        str = str2;
+      }
+      return "[Domani a" + str + "]LT";
+    },
+    nextWeek() {
+      const self = this;
+      let str = "lle ";
+      if (this.hours() <= 1) {
+        let str2 = "ll'";
+        if (0 === self.hours()) {
+          str2 = " ";
+        }
+        str = str2;
+      }
+      return "dddd [a" + str + "]LT";
+    },
+    lastDay() {
+      const self = this;
+      let str = "lle ";
+      if (this.hours() <= 1) {
+        let str2 = "ll'";
+        if (0 === self.hours()) {
+          str2 = " ";
+        }
+        str = str2;
+      }
+      return "[Ieri a" + str + "]LT";
+    },
+    lastWeek() {
+      const self = this;
+      if (0 === this.day()) {
+        let str5 = "lle ";
+        if (self.hours() <= 1) {
+          let str6 = "ll'";
+          if (0 === self.hours()) {
+            str6 = " ";
+          }
+          str5 = str6;
+        }
+        const _HermesInternal2 = HermesInternal;
+        let combined = "[La scorsa] dddd [a" + str5 + "]LT";
+      } else {
+        let str = "lle ";
+        if (self.hours() <= 1) {
+          let str2 = "ll'";
+          if (0 === self.hours()) {
+            str2 = " ";
+          }
+          str = str2;
+        }
+        const _HermesInternal = HermesInternal;
+        combined = "[Lo scorso] dddd [a" + str + "]LT";
+      }
+      return combined;
+    },
+    sameElse: "L",
+  },
+  relativeTime: {
+    future: "tra %s",
+    past: "%s fa",
+    s: "alcuni secondi",
+    ss: "%d secondi",
+    m: "un minuto",
+    mm: "%d minuti",
+    h: "un'ora",
+    hh: "%d ore",
+    d: "un giorno",
+    dd: "%d giorni",
+    w: "una settimana",
+    ww: "%d settimane",
+    M: "un mese",
+    MM: "%d mesi",
+    y: "un anno",
+    yy: "%d anni",
+  },
+  dayOfMonthOrdinalParse: /\d{1,2}º/,
+  ordinal: "%d\u00BA",
+  week: { dow: 1, doy: 4 },
+};
+moment.defineLocale("it", obj);
+const obj4 = {
+  sameDay() {
+    const self = this;
+    let str = "lle ";
+    if (this.hours() <= 1) {
+      let str2 = "ll'";
+      if (0 === self.hours()) {
+        str2 = " ";
       }
       str = str2;
     }
-    return str;
+    return "[Oggi a" + str + "]LT";
   },
-  calendar: {
-    sameDay: "[\u4ECA\u5929] LT",
-    nextDay: "[\u660E\u5929] LT",
-    nextWeek: "[\u4E0B]dddd LT",
-    lastDay: "[\u6628\u5929] LT",
-    lastWeek: "[\u4E0A]dddd LT",
-    sameElse: "L",
-  },
-  dayOfMonthOrdinalParse: /\d{1,2}(日|月|週)/,
-  ordinal(arg0, arg1) {
-    if ("d" !== arg1) {
-      if ("D" !== arg1) {
-        if ("DDD" !== arg1) {
-          if ("M" === arg1) {
-            return arg0 + "\u6708";
-          } else {
-            if ("w" !== arg1) {
-              if ("W" !== arg1) {
-                return arg0;
-              }
-            }
-            return arg0 + "\u9031";
-          }
-        }
-      }
-    }
-    return arg0 + "\u65E5";
-  },
-  relativeTime: {
-    future: "%s\u5F8C",
-    past: "%s\u524D",
-    s: "\u5E7E\u79D2",
-    ss: "%d \u79D2",
-    m: "1 \u5206\u9418",
-    mm: "%d \u5206\u9418",
-    h: "1 \u5C0F\u6642",
-    hh: "%d \u5C0F\u6642",
-    d: "1 \u5929",
-    dd: "%d \u5929",
-    M: "1 \u500B\u6708",
-    MM: "%d \u500B\u6708",
-    y: "1 \u5E74",
-    yy: "%d \u5E74",
-  },
-});
-const obj = {
-  months:
-    "\u4E00\u6708_\u4E8C\u6708_\u4E09\u6708_\u56DB\u6708_\u4E94\u6708_\u516D\u6708_\u4E03\u6708_\u516B\u6708_\u4E5D\u6708_\u5341\u6708_\u5341\u4E00\u6708_\u5341\u4E8C\u6708".split(
-      "_",
-    ),
-  monthsShort:
-    "1\u6708_2\u6708_3\u6708_4\u6708_5\u6708_6\u6708_7\u6708_8\u6708_9\u6708_10\u6708_11\u6708_12\u6708".split("_"),
-  weekdays:
-    "\u661F\u671F\u65E5_\u661F\u671F\u4E00_\u661F\u671F\u4E8C_\u661F\u671F\u4E09_\u661F\u671F\u56DB_\u661F\u671F\u4E94_\u661F\u671F\u516D".split(
-      "_",
-    ),
-  weekdaysShort: "\u9031\u65E5_\u9031\u4E00_\u9031\u4E8C_\u9031\u4E09_\u9031\u56DB_\u9031\u4E94_\u9031\u516D".split(
-    "_",
-  ),
-  weekdaysMin: "\u65E5_\u4E00_\u4E8C_\u4E09_\u56DB_\u4E94_\u516D".split("_"),
-  longDateFormat: {
-    LT: "HH:mm",
-    LTS: "HH:mm:ss",
-    L: "YYYY/MM/DD",
-    LL: "YYYY\u5E74M\u6708D\u65E5",
-    LLL: "YYYY\u5E74M\u6708D\u65E5 HH:mm",
-    LLLL: "YYYY\u5E74M\u6708D\u65E5dddd HH:mm",
-    l: "YYYY/M/D",
-    ll: "YYYY\u5E74M\u6708D\u65E5",
-    lll: "YYYY\u5E74M\u6708D\u65E5 HH:mm",
-    llll: "YYYY\u5E74M\u6708D\u65E5dddd HH:mm",
-  },
-  meridiemParse: /凌晨|早上|上午|中午|下午|晚上/,
-  meridiemHour(arg0, arg1) {
-    let num = arg0;
-    if (12 === arg0) {
-      num = 0;
-    }
-    let tmp = num;
-    if ("\u51CC\u6668" !== arg1) {
-      tmp = num;
-      if ("\u65E9\u4E0A" !== arg1) {
-        tmp = num;
-        if ("\u4E0A\u5348" !== arg1) {
-          if ("\u4E2D\u5348" === arg1) {
-            let sum = num;
-            if (num < 11) {
-              sum = num + 12;
-            }
-            let sum1 = sum;
-          } else if ("\u4E0B\u5348" === arg1) {
-            sum1 = num + 12;
-          }
-        }
-      }
-    }
-    return tmp;
-  },
-  meridiem(arg0, arg1, arg2) {
-    const sum = 100 * arg0 + arg1;
-    let str = "\u51CC\u6668";
-    if (sum >= 600) {
-      let str2 = "\u65E9\u4E0A";
-      if (sum >= 900) {
-        let str3 = "\u4E0A\u5348";
-        if (sum >= 1130) {
-          let str4 = "\u4E2D\u5348";
-          if (sum >= 1230) {
-            let str5 = "\u665A\u4E0A";
-            if (sum < 1800) {
-              str5 = "\u4E0B\u5348";
-            }
-            str4 = str5;
-          }
-          str3 = str4;
-        }
-        str2 = str3;
+  nextDay() {
+    const self = this;
+    let str = "lle ";
+    if (this.hours() <= 1) {
+      let str2 = "ll'";
+      if (0 === self.hours()) {
+        str2 = " ";
       }
       str = str2;
     }
-    return str;
+    return "[Domani a" + str + "]LT";
   },
-  calendar: {
-    sameDay: "[\u4ECA\u5929] LT",
-    nextDay: "[\u660E\u5929] LT",
-    nextWeek: "[\u4E0B]dddd LT",
-    lastDay: "[\u6628\u5929] LT",
-    lastWeek: "[\u4E0A]dddd LT",
-    sameElse: "L",
-  },
-  dayOfMonthOrdinalParse: /\d{1,2}(日|月|週)/,
-  ordinal(arg0, arg1) {
-    if ("d" !== arg1) {
-      if ("D" !== arg1) {
-        if ("DDD" !== arg1) {
-          if ("M" === arg1) {
-            return arg0 + "\u6708";
-          } else {
-            if ("w" !== arg1) {
-              if ("W" !== arg1) {
-                return arg0;
-              }
-            }
-            return arg0 + "\u9031";
-          }
-        }
+  nextWeek() {
+    const self = this;
+    let str = "lle ";
+    if (this.hours() <= 1) {
+      let str2 = "ll'";
+      if (0 === self.hours()) {
+        str2 = " ";
       }
+      str = str2;
     }
-    return arg0 + "\u65E5";
+    return "dddd [a" + str + "]LT";
   },
-  relativeTime: {
-    future: "%s\u5F8C",
-    past: "%s\u524D",
-    s: "\u5E7E\u79D2",
-    ss: "%d \u79D2",
-    m: "1 \u5206\u9418",
-    mm: "%d \u5206\u9418",
-    h: "1 \u5C0F\u6642",
-    hh: "%d \u5C0F\u6642",
-    d: "1 \u5929",
-    dd: "%d \u5929",
-    M: "1 \u500B\u6708",
-    MM: "%d \u500B\u6708",
-    y: "1 \u5E74",
-    yy: "%d \u5E74",
+  lastDay() {
+    const self = this;
+    let str = "lle ";
+    if (this.hours() <= 1) {
+      let str2 = "ll'";
+      if (0 === self.hours()) {
+        str2 = " ";
+      }
+      str = str2;
+    }
+    return "[Ieri a" + str + "]LT";
   },
+  lastWeek() {
+    const self = this;
+    if (0 === this.day()) {
+      let str5 = "lle ";
+      if (self.hours() <= 1) {
+        let str6 = "ll'";
+        if (0 === self.hours()) {
+          str6 = " ";
+        }
+        str5 = str6;
+      }
+      const _HermesInternal2 = HermesInternal;
+      let combined = "[La scorsa] dddd [a" + str5 + "]LT";
+    } else {
+      let str = "lle ";
+      if (self.hours() <= 1) {
+        let str2 = "ll'";
+        if (0 === self.hours()) {
+          str2 = " ";
+        }
+        str = str2;
+      }
+      const _HermesInternal = HermesInternal;
+      combined = "[Lo scorso] dddd [a" + str + "]LT";
+    }
+    return combined;
+  },
+  sameElse: "L",
 };

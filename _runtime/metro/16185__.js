@@ -1,36 +1,25 @@
 // _runtime/metro/16185__.js
-import _mod16176 from "16176__.js";
-import _mod16177 from "16177__.js";
-import _mod16184 from "16184__.js";
+import module_16186_mod from "16186__.js";
 
-export default (arg0, arg1) => {
-  if ("string" === arg1) {
-    const toString = arg0.toString;
-    if (_mod16177(toString)) {
-      const tmp4 = _mod16184(toString, arg0);
-      if (!tmpResult(tmp4)) {
-        return tmp4;
+const call = prototype.call;
+let module_16186 = module_16186_mod;
+if (module_16186) {
+  const bind = prototype.bind;
+  module_16186 = bind.bind(call, call);
+}
+if (!module_16186) {
+  module_16186 = (arg0) => {
+    closure_0 = arg0;
+    return () => {
+      const apply = call.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(closure_0);
+      } else {
+        applyArgumentsResult = apply(closure_0, arguments);
       }
-      tmpResult = _mod16176;
-    }
-  }
-  const valueOf = arg0.valueOf;
-  if (_mod16177(valueOf)) {
-    const tmp8 = _mod16184(valueOf, arg0);
-    if (!tmp5Result(tmp8)) {
-      return tmp8;
-    }
-    tmp5Result = _mod16176;
-  }
-  if ("string" !== arg1) {
-    const toString2 = arg0.toString;
-    if (_mod16177(toString2)) {
-      const tmp10 = _mod16184(toString2, arg0);
-      if (!tmp5Result2(tmp10)) {
-        return tmp10;
-      }
-      tmp5Result2 = _mod16176;
-    }
-  }
-  throw new TypeError("Can't convert object to primitive value");
-};
+      return applyArgumentsResult;
+    };
+  };
+}
+
+export default module_16186;

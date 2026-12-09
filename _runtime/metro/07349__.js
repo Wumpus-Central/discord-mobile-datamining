@@ -1,16 +1,15 @@
 // _runtime/metro/07349__.js
-import CardAnimationContext from "../07343_CardAnimationContext.js";
-import noop from "00019__.js";
+import _mod7350 from "07350__.js";
 
 require = arg1;
+const dependencyMap = arg6;
 
-export function useCardAnimation() {
-  const context = noop.useContext(CardAnimationContext.CardAnimationContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find values for card animation. Are you inside a screen in Stack?");
-    throw error;
-  } else {
-    return context;
+export function getDistanceForDirection(layout, gestureDirection, arg2) {
+  const invertedMultiplier = _mod7350.getInvertedMultiplier(gestureDirection, arg2);
+  if ("vertical" !== gestureDirection) {
+    if ("vertical-inverted" !== gestureDirection) {
+      return layout.width * invertedMultiplier;
+    }
   }
+  return layout.height * invertedMultiplier;
 }

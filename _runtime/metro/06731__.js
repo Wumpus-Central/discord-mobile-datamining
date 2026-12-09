@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "7dca654a69aa65c531edd1e710ff1525",
-  name: "ExperimentalLfgIcon",
+  hash: "4f055c482a5386d393f6b9bf8363f15e",
+  name: "TextWarningIcon",
   type: "png",
 });

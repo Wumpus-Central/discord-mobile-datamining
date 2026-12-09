@@ -1,17 +1,12 @@
 // _runtime/metro/07064__.js
-import ComposedGestureName from "../07032_ComposedGestureName.js";
-import resolveInternalConfigProps from "../07041_resolveInternalConfigProps.js";
-import _mod7058 from "07058__.js";
+import RNGestureHandlerModuleDefault from "../07013_RNGestureHandlerModule.js";
 
-require = arg1;
+importDefault = arg2;
 const dependencyMap = arg6;
-let closure_2 = {};
 
-export function useFlingGesture() {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+export function getModuleId() {
+  if (moduleId == null) {
+    moduleId = RNGestureHandlerModuleDefault.getModuleId();
   }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
-  return _mod7058.useGesture(ComposedGestureName.SingleGestureName.Fling, clonedAndRemappedConfig);
+  return moduleId;
 }

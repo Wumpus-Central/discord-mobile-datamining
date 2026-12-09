@@ -1,16 +1,13 @@
 // _runtime/metro/10634__.js
-import noop from "00019__.js";
+import registerAsset from "01119__.js";
 
-let context = noop.createContext(undefined);
-
-export const AnimatedHeaderHeightContext = context;
-export function useAnimatedHeaderHeight() {
-  context = noop.useContext(context);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find the header height. Are you inside a screen in a native stack navigator?");
-    throw error;
-  } else {
-    return context;
-  }
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "aeb97360fc8a478ac4fc8b1c1de862ea",
+  name: "UserCircleIcon",
+  type: "png",
+});

@@ -1,9 +1,13 @@
 // _runtime/metro/05673__.js
-import _mod17 from "00017__.js";
-import 00065__ from "00065__.js";
+import noop from "00019__.js";
 
-const codegenNativeComponent = _mod17.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSScreenContainer", validAttributes: {} };
+({ useEffect: closure_0, useRef: closure_1 } = noop);
 
-export default module_65.get("RNSScreenContainer", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export function usePrevious(current) {
+  const tmp = duration(undefined);
+  closure_1 = tmp;
+  React(() => {
+    closure_1.current = current;
+  });
+  return tmp.current;
+}

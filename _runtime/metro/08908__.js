@@ -1,34 +1,4 @@
 // _runtime/metro/08908__.js
+import _modDef8909 from "08909__.js";
 
-export default {
-  DeprecatedAccessibilityRoles: [
-    "none",
-    "button",
-    "togglebutton",
-    "link",
-    "search",
-    "image",
-    "keyboardkey",
-    "text",
-    "adjustable",
-    "imagebutton",
-    "header",
-    "summary",
-    "alert",
-    "checkbox",
-    "combobox",
-    "menu",
-    "menubar",
-    "menuitem",
-    "progressbar",
-    "radio",
-    "radiogroup",
-    "scrollbar",
-    "spinbutton",
-    "switch",
-    "tab",
-    "tablist",
-    "timer",
-    "toolbar",
-  ],
-};
+export default _modDef8909({ contain: null, cover: null, stretch: null });

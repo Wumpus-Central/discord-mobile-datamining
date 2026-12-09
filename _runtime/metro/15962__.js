@@ -1,4 +1,4 @@
 // _runtime/metro/15962__.js
-import _mod15961 from "15961__.js";
+import _mod15951 from "15951__.js";
 
-export default (arg0, arg1, arg2) => _mod15961(arg0, arg1, ">", arg2);
+export default (arg0, arg1) => new _mod15951(arg0, arg1).minor;

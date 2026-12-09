@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 23,
-  scales: [2, 3],
-  hash: "dad967f4b91a8b9097664b2a63d76758",
-  name: "ic_verified_guild_icon_black_24px",
-  type: "png",
+  httpServerLocation: "/assets/modules/auth/native/images",
+  width: 615,
+  height: 545,
+  scales: [1],
+  hash: "d54710903433aefed46a1fbeef429df2",
+  name: "login-bg-square",
+  type: "webp",
 });

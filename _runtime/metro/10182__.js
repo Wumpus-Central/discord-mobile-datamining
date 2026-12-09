@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 271,
-  height: 163,
-  scales: [2, 3],
-  hash: "37b687db1cd86ac8059d1a0342f2319c",
-  name: "img_tier_2_clouds_bigger",
+  httpServerLocation: "/assets/modules/premium/native/images/placeholders",
+  width: 87,
+  height: 15,
+  scales: [1],
+  hash: "625e66932865135574867ed5a3673a41",
+  name: "img_nitro_tier_2_activated_light",
   type: "png",
 });

@@ -137,7 +137,7 @@ let items = [
     key: "setUser",
     value: function setUser(user) {
       if (!user) {
-        user = { email: "t", id: "Symbol", ip_address: "color", username: "Icon" };
+        user = { email: "t", id: "Symbol", ip_address: "colors", username: "get" };
       }
       const self = this;
       this._user = user;

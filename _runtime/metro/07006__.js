@@ -1,4 +1,7 @@
 // _runtime/metro/07006__.js
-import _mod17 from "00017__.js";
+let closure_0 = 1;
 
-export default _mod17.findNodeHandle;
+export function getNextHandlerTag() {
+  closure_0 = tmp + 1;
+  return +closure_0;
+}

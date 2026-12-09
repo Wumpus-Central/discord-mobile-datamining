@@ -3,9 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/premium_payment_guild",
-  scales: [1],
-  hash: "03818b03424f6506e0d5e2e1aaabc1a3",
-  name: "index",
-  type: "lottiejson",
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/perks",
+  width: 26,
+  height: 23,
+  scales: [2, 3],
+  hash: "003a42f0642dbbdd7138be5c1629ced9",
+  name: "support",
+  type: "png",
 });

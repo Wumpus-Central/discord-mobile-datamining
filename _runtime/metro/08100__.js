@@ -1,14 +1,14 @@
 // _runtime/metro/08100__.js
 import _possibleConstructorReturnDefault from "00093__possibleConstructorReturn.js";
-import _modDef8087 from "08087__.js";
 import _modDef8101 from "08101__.js";
+import _modDef8103 from "08103__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const FeOffset = fn;
+const FeBlend = fn;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -29,12 +29,12 @@ function _isNativeReflectConstruct() {
 }
 _possibleConstructorReturnDefault;
 const jsx = fn(21).jsx;
-class FeOffset {
+class FeBlend {
   constructor() {
     self = this;
-    tmp = closure_3(this, FeOffset);
+    tmp = closure_3(this, FeBlend);
     tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(FeOffset);
+    obj = hasOwnProperty(FeBlend);
     tmp3 = closure_4;
     if (metroImportDefault()) {
       tmp7 = globalThis;
@@ -49,20 +49,21 @@ class FeOffset {
     return tmp3(self, constructResult);
   }
 }
-_inherits(FeOffset, _modDef8087);
+_inherits(FeBlend, _modDef8103);
 const entry = {
   key: "render",
   value: function render() {
     const self = this;
-    const merged = Object.assign(this.props);
     const obj = {
       ref(arg0) {
         return self.refMethod(arg0);
       },
     };
-    const merged1 = Object.assign(FeOffset(8086).extractFilter(this.props));
-    const obj2 = FeOffset(8086);
-    const merged2 = Object.assign(FeOffset(8086).extractIn(this.props));
+    const merged = Object.assign(FeBlend(8102).extractFilter(this.props));
+    const obj2 = FeBlend(8102);
+    const merged1 = Object.assign(FeBlend(8102).extractIn(this.props));
+    const obj3 = FeBlend(8102);
+    const merged2 = Object.assign(FeBlend(8102).extractFeBlend(this.props));
     return (
       <tmp
         ref={function ref(arg0) {
@@ -73,12 +74,11 @@ const entry = {
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(FeOffset, items);
-importDefaultResultResult.displayName = "FeOffset";
+const importDefaultResultResult = _createClass(FeBlend, items);
+importDefaultResultResult.displayName = "FeBlend";
 let obj = {};
 let merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
-obj.dx = 0;
-obj.dy = 0;
+obj.mode = "normal";
 importDefaultResultResult.defaultProps = obj;
 
 export default importDefaultResultResult;
