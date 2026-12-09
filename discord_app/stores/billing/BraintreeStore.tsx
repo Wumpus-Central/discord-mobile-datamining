@@ -1,6 +1,6 @@
-// === Module 5003: BraintreeStore ===
+// === Module 5019: BraintreeStore ===
 
-// Module 5003 (BraintreeStore)
+// Module 5019 (BraintreeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

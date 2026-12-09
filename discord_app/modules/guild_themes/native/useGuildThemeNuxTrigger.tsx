@@ -1,10 +1,10 @@
-// === Module 18321: useGuildThemeNuxTrigger ===
+// === Module 18345: useGuildThemeNuxTrigger ===
 
-// Module 18321 (useGuildThemeNuxTrigger)
+// Module 18345 (useGuildThemeNuxTrigger)
 import initialize from "initialize" /* 504 */;
-import guild_themes_useGuildThemeNuxTriggerDefault from "guild_themes/useGuildThemeNuxTrigger" /* 18327 */;
+import guild_themes_useGuildThemeNuxTriggerDefault from "guild_themes/useGuildThemeNuxTrigger" /* 18351 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5621 */;
+import ActionSheetStore from "ActionSheetStore" /* 5635 */;
 
 const require = globalThis.__r;
 

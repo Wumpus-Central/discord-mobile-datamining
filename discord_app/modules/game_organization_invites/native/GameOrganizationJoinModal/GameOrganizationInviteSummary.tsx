@@ -1,44 +1,39 @@
-// === Module 12250: GameOrganizationInviteSummary ===
+// === Module 12286: GameOrganizationInviteSummary ===
 
-// Module 12250 (GameOrganizationInviteSummary)
+// Module 12286 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2680 from "module_2680" /* 2680 */;
-import Stack_Stack from "Stack/Stack" /* 5710 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import GroupIcon from "GroupIcon" /* 6760 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12099 */;
+import _modDef2681 from "module_2681" /* 2681 */;
+import Stack_Stack from "Stack/Stack" /* 5724 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import GroupIcon from "GroupIcon" /* 6774 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12134 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12281 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_5 = createStyles.createStyles({ text: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationJoinModal/GameOrganizationInviteSummary.tsx");
 
 export default function GameOrganizationInviteSummary(invite) {
   invite = invite.invite;
-  ({ displayNoun, organization } = invite);
+  const organization = invite.organization;
+  const displayNoun = useGameOrganizationApplicationConfigDefault(invite.application.id).displayNoun;
   ({ memberCount, maxMembers } = organization);
   const obj = { spacing: nativeDefault.space.PX_16, align: "center", children: null };
   items = [React3(GameOrganizationIconDefault, { iconUrl: organization.iconUrl, size: 64, fallback: "guild" }), ];
   const obj3 = { spacing: nativeDefault.space.PX_8, align: "center", children: null };
+  const obj4 = { variant: "body-md/medium", color: "text-subtle", children: null };
   const intl = util.intl;
-  let str = displayNoun;
-  if (displayNoun == null) {
-    str = "other";
-  }
-  const obj2 = { iconUrl: organization.iconUrl, size: 64, fallback: "guild" };
-  const tmp = closure_5();
-  const items1 = [React3(Text_Text.Text, { variant: "body-md/medium", color: "text-subtle", children: intl.formatToPlainString(_modDef2680["jKi+kc"], { displayNoun: str }) }), , ];
-  const obj5 = { variant: "heading-xl/semibold", color: "text-subtle", style: tmp.text, children: null };
+  obj4.children = intl.formatToPlainString(_modDef2681["jKi+kc"], { displayNoun });
+  const items1 = [React3(Text_Text.Text, obj4), , ];
+  const obj5 = { variant: "heading-xl/semibold", color: "text-subtle", style: closure_5().text, children: null };
   const intl2 = util.intl;
-  if (displayNoun == null) {
-    displayNoun = "other";
-  }
-  obj5.children = intl2.format(_modDef2680.gptW7Y, {
+  obj5.children = intl2.format(_modDef2681.gptW7Y, {
     displayNoun,
     orgName: organization.name,
     gameName: invite.application.name,
@@ -47,20 +42,20 @@ export default function GameOrganizationInviteSummary(invite) {
     }
   });
   items1[1] = React3(Text_Text.Heading, obj5);
-  let tmp2Result = null != memberCount && null != maxMembers;
-  if (tmp2Result) {
+  let tmp4Result = null != memberCount && null != maxMembers;
+  if (tmp4Result) {
     const obj7 = { spacing: nativeDefault.space.PX_4, direction: "horizontal", align: "center", justify: "center", children: null };
     const obj8 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
     const items2 = [React3(GroupIcon.GroupIcon, obj8), ];
     const obj9 = { variant: "heading-sm/medium", color: "text-subtle", children: null };
     const intl3 = util.intl;
     const obj10 = { count: memberCount, max: maxMembers };
-    obj9.children = intl3.formatToPlainString(_modDef2680.VuENGl, obj10);
+    obj9.children = intl3.formatToPlainString(_modDef2681.VuENGl, obj10);
     items2[1] = React3(Text_Text.Text, obj9);
     obj7.children = items2;
-    tmp2Result = React4(Stack_Stack.Stack, obj7);
+    tmp4Result = React4(Stack_Stack.Stack, obj7);
   }
-  items1[2] = tmp2Result;
+  items1[2] = tmp4Result;
   obj3.children = items1;
   items[1] = React4(Stack_Stack.Stack, obj3);
   obj.children = items;

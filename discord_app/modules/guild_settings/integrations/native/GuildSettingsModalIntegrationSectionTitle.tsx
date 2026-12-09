@@ -1,15 +1,15 @@
-// === Module 20539: GuildSettingsModalIntegrationSectionTitle ===
+// === Module 20598: GuildSettingsModalIntegrationSectionTitle ===
 
-// Module 20539 (GuildSettingsModalIntegrationSectionTitle)
+// Module 20598 (GuildSettingsModalIntegrationSectionTitle)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5710 */;
-import Text_Text from "Text/Text" /* 5711 */;
+import Stack_Stack from "Stack/Stack" /* 5724 */;
+import Text_Text from "Text/Text" /* 5725 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 const obj2 = { title: { marginBottom: nativeDefault.space.PX_8 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

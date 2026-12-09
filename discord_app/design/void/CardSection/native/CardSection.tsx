@@ -1,15 +1,15 @@
-// === Module 8206: CardSection ===
+// === Module 8222: CardSection ===
 
-// Module 8206 (CardSection)
+// Module 8222 (CardSection)
 import nativeDefault from "native" /* 575 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8207 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8223 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5795 */;
+import TextStyles from "TextStyles" /* 5809 */;
 
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { paddingTop: 16, paddingHorizontal: 16 }, title: null, card: null };
 obj2.title = TextStyles(fn(1071).Fonts.DISPLAY_EXTRABOLD, nativeDefault.colors.TEXT_SUBTLE, 12, { uppercase: true, marginBottom: 6 });
 obj2.card = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };

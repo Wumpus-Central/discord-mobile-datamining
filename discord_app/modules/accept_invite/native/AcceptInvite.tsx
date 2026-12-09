@@ -1,21 +1,22 @@
-// === Module 13693: AcceptInvite ===
+// === Module 13717: AcceptInvite ===
 
-// Module 13693 (AcceptInvite)
+// Module 13717 (AcceptInvite)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5702 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13694 */;
-import InviteDetailsDefault from "InviteDetails" /* 13695 */;
-import InviteErrorDefault from "InviteError" /* 13698 */;
-import InviteBackgroundImage from "InviteBackgroundImage" /* 13703 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import useToken from "useToken" /* 5716 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13718 */;
+import InviteDetailsDefault from "InviteDetails" /* 13719 */;
+import InviteError from "InviteError" /* 13722 */;
+import InviteBackgroundImage from "InviteBackgroundImage" /* 13727 */;
 import noop from "module_19" /* 19 */;
 
-const module_1658 = _mod1658;
+const InviteErrorDefault = InviteError;
+const module_1659 = _mod1659;
 
 require = fn;
 function InviteResolving() {
@@ -24,8 +25,8 @@ function InviteResolving() {
   obj2.children = timestampProducer(React3, { color: useToken.useToken(nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT), size: "large" });
   return timestampProducer(React4, obj2);
 }
-function AcceptInviteCardComponent(invite) {
-  invite = invite.invite;
+function AcceptInviteCardComponent(isGuildMember) {
+  ({ invite, inviteError } = isGuildMember);
   const tmp = closure_8();
   let state1;
   ({ entering, exiting } = useEaseInEaseOutLayoutAnimationsDefault());
@@ -44,53 +45,67 @@ function AcceptInviteCardComponent(invite) {
     if (null != invite.state) {
       if (!tmp6) {
         state = invite.state;
-        if (InviteStates.RESOLVED !== state) {
-          if (InviteStates.ACCEPTED !== state) {
-            if (InviteStates.EXPIRED !== state) {
-              if (InviteStates.BANNED !== state) {
-                if (InviteStates.ERROR !== state) {
-                  if (InviteStates.RESOLVING !== state) {
-                    if (InviteStates.APP_NOT_OPENED !== state) {
-                      if (InviteStates.APP_OPENED !== state) {
-                        if (InviteStates.APP_OPENING !== state) {
-                          if (InviteStates.ACCEPTING !== state) {
-                            GlobalUtils.assertNever(state);
-                          }
+        if (InviteStates.RESOLVED === state) {
+          if (!isGuildMember.isGuildMember) {
+            let transient;
+            if (inviteError != null) {
+              transient = inviteError.transient;
+            }
+            if (transient) {
+              let DETAILS = constants.RETRY;
+            }
+            let LOADING = DETAILS;
+          }
+          DETAILS = constants.DETAILS;
+        } else if (InviteStates.ACCEPTED === state) {
+          LOADING = constants.DETAILS;
+        } else {
+          if (InviteStates.EXPIRED !== state) {
+            if (InviteStates.BANNED !== state) {
+              if (InviteStates.ERROR !== state) {
+                if (InviteStates.RESOLVING !== state) {
+                  if (InviteStates.APP_NOT_OPENED !== state) {
+                    if (InviteStates.APP_OPENED !== state) {
+                      if (InviteStates.APP_OPENING !== state) {
+                        if (InviteStates.ACCEPTING !== state) {
+                          GlobalUtils.assertNever(state);
                         }
                       }
                     }
                   }
-                  let LOADING = constants.LOADING;
                 }
+                LOADING = constants.LOADING;
               }
             }
-            LOADING = constants.ERROR;
           }
+          LOADING = constants.ERROR;
         }
-        LOADING = constants.DETAILS;
       }
-      let tmp14Result = timestampProducer(InviteResolving, {});
+      let tmp17Result = timestampProducer(InviteResolving, {});
       if (null != invite) {
         if (LOADING === constants.DETAILS) {
           const obj2 = {};
-          const merged = Object.assign(invite);
+          const merged = Object.assign(isGuildMember);
           obj2.invite = invite;
-          tmp14Result = timestampProducer(InviteDetailsDefault, obj2);
+          tmp17Result = timestampProducer(InviteDetailsDefault, obj2);
           const tmp2Result = InviteDetailsDefault;
         }
-        const obj3 = { style: tmp.cardState, entering, exiting, children: tmp14Result };
-        return timestampProducer(module_1658.View, obj3, LOADING);
+        const obj3 = { style: tmp.cardState, entering, exiting, children: tmp17Result };
+        return timestampProducer(module_1659.View, obj3, LOADING);
       }
-      let tmp18 = null != invite;
-      if (tmp18) {
-        tmp18 = LOADING === constants.ERROR;
+      if (null != invite) {
+        if (LOADING === constants.ERROR) {
+          const obj4 = {};
+          const merged1 = Object.assign(isGuildMember);
+          obj4.invite = invite;
+          tmp17Result = timestampProducer(InviteErrorDefault, obj4);
+          const tmp2Result2 = InviteErrorDefault;
+        }
       }
-      if (tmp18) {
-        const obj4 = {};
-        const merged1 = Object.assign(invite);
-        obj4.invite = invite;
-        tmp14Result = timestampProducer(InviteErrorDefault, obj4);
-        const tmp2Result2 = InviteErrorDefault;
+      if (LOADING === constants.RETRY) {
+        ({ onPressJoin: obj5.onPressRetry, onPressClose: obj5.onPressClose } = isGuildMember);
+        tmp17Result = timestampProducer(InviteError.RetryableInviteError, { onPressRetry: null, onPressClose: null });
+        const obj9 = { onPressRetry: null, onPressClose: null };
       }
     }
   }
@@ -102,7 +117,7 @@ get_ActivityIndicator = fn(17);
 const InviteStates = fn(1071).InviteStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { parentContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, alignItems: "center", justifyContent: "center" }, imageStyle: null, cardContainer: null, cardContent: null, cardState: null, resolvingContainer: null };
 let obj4 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -115,8 +130,8 @@ obj2.cardContent = { padding: 16, flex: 1, justifyContent: "center", alignItems:
 obj2.cardState = { alignSelf: "stretch", alignItems: "center", justifyContent: "center" };
 obj2.resolvingContainer = { padding: 64 };
 let closure_8 = createStyles.createStyles(obj2);
-let closure_9 = module_1658.createAnimatedComponent(fn(6805).Card);
-const constants = { LOADING: 0, [0]: "LOADING", DETAILS: 1, [1]: "DETAILS", ERROR: 2, [2]: "ERROR" };
+let closure_9 = module_1659.createAnimatedComponent(fn(6819).Card);
+const constants = { LOADING: 0, [0]: "LOADING", DETAILS: 1, [1]: "DETAILS", ERROR: 2, [2]: "ERROR", RETRY: 3, [3]: "RETRY" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/accept_invite/native/AcceptInvite.tsx");
 
@@ -167,7 +182,7 @@ export default function AcceptInvite(invite) {
   obj11.children = timestampProducer(AcceptInviteCardComponent, { invite });
   obj10.children = timestampProducer(React4, obj11);
   obj9.children = timestampProducer(closure_9, obj10);
-  items2[1] = timestampProducer(_mod1658.LayoutAnimationConfig, obj9);
+  items2[1] = timestampProducer(_mod1659.LayoutAnimationConfig, obj9);
   obj5.children = items2;
   return metroImportDefault(React4, obj5);
 };

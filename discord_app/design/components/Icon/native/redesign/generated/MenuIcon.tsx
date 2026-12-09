@@ -1,9 +1,9 @@
-// === Module 17976: MenuIcon ===
+// === Module 18000: MenuIcon ===
 
-// Module 17976 (MenuIcon)
+// Module 18000 (MenuIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod17977 from "module_17977" /* 17977 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod18001 from "module_18001" /* 18001 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MenuIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17977, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18001, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

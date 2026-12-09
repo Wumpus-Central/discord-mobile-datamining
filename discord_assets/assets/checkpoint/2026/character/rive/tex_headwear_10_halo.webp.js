@@ -1,6 +1,6 @@
-// === Module 12650: ? ===
+// === Module 12676: ? ===
 
-// Module 12650
+// Module 12676
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_10_halo.webp.js");

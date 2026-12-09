@@ -1,22 +1,22 @@
-// === Module 13395: GuildProgressHooks ===
+// === Module 13419: GuildProgressHooks ===
 
-// Module 13395 (GuildProgressHooks)
+// Module 13419 (GuildProgressHooks)
 import applyDefault from "apply" /* 12 */;
-import canViewInviteModal from "canViewInviteModal" /* 9198 */;
+import canViewInviteModal from "canViewInviteModal" /* 9214 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5119 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5571 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import LayerStore from "LayerStore" /* 13396 */;
-import MessageStore from "MessageStore" /* 6117 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5134 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5585 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import LayerStore from "LayerStore" /* 13420 */;
+import MessageStore from "MessageStore" /* 6131 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let GuildChannelStore = fn(5119);
+let GuildChannelStore = fn(5134);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: closure_6, GUILD_VOCAL_CHANNELS_KEY: metroImportDefault } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);

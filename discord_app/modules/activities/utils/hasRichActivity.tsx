@@ -1,7 +1,7 @@
-// === Module 5575: hasRichActivity ===
+// === Module 5589: hasRichActivity ===
 
-// Module 5575 (hasRichActivity)
-import ActivityTypes from "ActivityTypes" /* 5573 */;
+// Module 5589 (hasRichActivity)
+import ActivityTypes from "ActivityTypes" /* 5587 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/hasRichActivity.tsx");

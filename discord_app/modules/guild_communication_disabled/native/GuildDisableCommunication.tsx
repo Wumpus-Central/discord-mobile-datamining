@@ -1,17 +1,17 @@
-// === Module 12417: GuildDisableCommunication ===
+// === Module 12453: GuildDisableCommunication ===
 
-// Module 12417 (GuildDisableCommunication)
+// Module 12453 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import useMountEffectDefault from "useMountEffect" /* 5720 */;
-import components_Button_Button from "components/Button/Button" /* 5725 */;
-import TableRadioGroup from "TableRadioGroup" /* 6892 */;
-import TableRadioRow from "TableRadioRow" /* 6895 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7299 */;
-import TextArea from "TextArea" /* 7401 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11436 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import useMountEffectDefault from "useMountEffect" /* 5734 */;
+import components_Button_Button from "components/Button/Button" /* 5739 */;
+import TableRadioGroup from "TableRadioGroup" /* 6906 */;
+import TableRadioRow from "TableRadioRow" /* 6909 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7313 */;
+import TextArea from "TextArea" /* 7415 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11455 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -19,7 +19,7 @@ import noop from "module_19" /* 19 */;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const GuildDisableCommunicationConstants = fn(5103);
+const GuildDisableCommunicationConstants = fn(5118);
 ({ DisableCommunicationDuration, GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK: closure_8, SET_COMMUNICATION_DISABLED_MODAL_NAME: closure_9 } = GuildDisableCommunicationConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
@@ -68,7 +68,7 @@ let items = [
     }
   }
 ];
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, reasonTextArea: null, buttonContainer: null };
 let obj = {
   value: DisableCommunicationDuration.DURATION_60_SEC,
@@ -116,7 +116,7 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj4 = tmp4(12418);
+            const obj4 = tmp4(12454);
             dependencyMap = 1;
             c3 = 1;
             const obj5 = { value: obj4.setCommunicationDisabledDuration(guild_id, id.id, items[asyncGeneratorStep].value, ref.current), done: false };
@@ -131,8 +131,8 @@ export default noop.memo(function GuildDisableCommunication(arg0) {
           return obj6;
         } else {
           const intl = user(1113).intl;
-          const obj8 = tmp4(5902);
-          const name = tmp4(5806).getName(closure_129_1, null, closure_129_0);
+          const obj8 = tmp4(5916);
+          const name = tmp4(5820).getName(closure_129_1, null, closure_129_0);
           user = name;
           if (name == null) {
             user = "";

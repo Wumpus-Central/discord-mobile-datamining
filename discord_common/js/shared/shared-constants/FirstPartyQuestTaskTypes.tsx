@@ -1,6 +1,6 @@
-// === Module 6063: FirstPartyQuestTaskTypes ===
+// === Module 6077: FirstPartyQuestTaskTypes ===
 
-// Module 6063 (FirstPartyQuestTaskTypes)
+// Module 6077 (FirstPartyQuestTaskTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["PLAY_ACTIVITY", "PLAY_ON_DESKTOP", "PLAY_ON_PLAYSTATION", "PLAY_ON_XBOX", "STREAM_ON_DESKTOP", "WATCH_VIDEO", "WATCH_VIDEO_ON_MOBILE"]), DESKTOP: null, CONSOLE: null, IN_GAME: null, VIDEO: null };

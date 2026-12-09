@@ -1,8 +1,8 @@
-// === Module 20161: VoiceChannelHoistingExperiment ===
+// === Module 20217: VoiceChannelHoistingExperiment ===
 
-// Module 20161 (VoiceChannelHoistingExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5610 */;
-import createExperiment from "module_5607" /* 5607 */;
+// Module 20217 (VoiceChannelHoistingExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5624 */;
+import createExperiment from "module_5621" /* 5621 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2025-12_voice_channel_hoisting", label: "Voice Channel Hoisting", commonTriggerPoint: ExperimentConstants.CommonTriggerPoints.VOICE_CALL, defaultConfig: { enableWaveformIcon: false, enableHighlight: false }, treatments: null };

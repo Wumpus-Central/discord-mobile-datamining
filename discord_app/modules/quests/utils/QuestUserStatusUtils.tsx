@@ -1,6 +1,6 @@
-// === Module 9640: QuestUserStatusUtils ===
+// === Module 9656: QuestUserStatusUtils ===
 
-// Module 9640 (QuestUserStatusUtils)
+// Module 9656 (QuestUserStatusUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/utils/QuestUserStatusUtils.tsx");

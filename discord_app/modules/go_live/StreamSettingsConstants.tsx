@@ -1,6 +1,6 @@
-// === Module 5496: StreamSettingsConstants ===
+// === Module 5510: StreamSettingsConstants ===
 
-// Module 5496 (StreamSettingsConstants)
+// Module 5510 (StreamSettingsConstants)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;

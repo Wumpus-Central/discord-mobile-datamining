@@ -1,15 +1,15 @@
-// === Module 10578: getActivityStatusText ===
+// === Module 10591: getActivityStatusText ===
 
-// Module 10578 (getActivityStatusText)
+// Module 10591 (getActivityStatusText)
 import util from "util" /* 1113 */;
-import ActivityTypes from "ActivityTypes" /* 5573 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5574 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8749 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9306 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10579 */;
-import getChannelCopyForEmbeddedActivityDefault from "getChannelCopyForEmbeddedActivity" /* 10580 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10581 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10582 */;
+import ActivityTypes from "ActivityTypes" /* 5587 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5588 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8765 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9322 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10592 */;
+import getChannelCopyForEmbeddedActivityDefault from "getChannelCopyForEmbeddedActivity" /* 10593 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10594 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10595 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activity_status/getActivityStatusText.tsx");

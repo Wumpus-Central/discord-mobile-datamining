@@ -1,21 +1,21 @@
-// === Module 6683: MarkupChannelMentionRule ===
+// === Module 6697: MarkupChannelMentionRule ===
 
-// Module 6683 (MarkupChannelMentionRule)
+// Module 6697 (MarkupChannelMentionRule)
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _modDef2073 from "module_2073" /* 2073 */;
-import StringUtils from "StringUtils" /* 2158 */;
-import LinkUtils from "LinkUtils" /* 5755 */;
-import ChannelUtils from "ChannelUtils" /* 5798 */;
-import useChannelName from "useChannelName" /* 5807 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6682 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6684 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6685 */;
-import GatedChannelStore from "GatedChannelStore" /* 5093 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import _modDef2074 from "module_2074" /* 2074 */;
+import StringUtils from "StringUtils" /* 2159 */;
+import LinkUtils from "LinkUtils" /* 5769 */;
+import ChannelUtils from "ChannelUtils" /* 5812 */;
+import useChannelName from "useChannelName" /* 5821 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6696 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6698 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6699 */;
+import GatedChannelStore from "GatedChannelStore" /* 5108 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -326,7 +326,7 @@ let obj2 = {
   }
 };
 obj.channelOrMessageUrl = {
-  order: _modDef2073.defaultRules.url.order - 0.5,
+  order: _modDef2074.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = LinkUtils.CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
@@ -386,7 +386,7 @@ obj.channelOrMessageUrl = {
   }
 };
 let obj3 = {
-  order: _modDef2073.defaultRules.url.order - 0.5,
+  order: _modDef2074.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = LinkUtils.CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
@@ -446,7 +446,7 @@ let obj3 = {
   }
 };
 obj.mediaPostLink = {
-  order: _modDef2073.defaultRules.url.order - 0.5,
+  order: _modDef2074.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     const MEDIA_POST_URL_RE = LinkUtils.MEDIA_POST_URL_RE;

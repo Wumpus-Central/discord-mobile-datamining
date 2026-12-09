@@ -1,8 +1,8 @@
-// === Module 5244: DcfNewUserCooldownExperiment ===
+// === Module 5258: DcfNewUserCooldownExperiment ===
 
-// Module 5244 (DcfNewUserCooldownExperiment)
+// Module 5258 (DcfNewUserCooldownExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-08-dcf-new-user-cooldown", kind: "user", defaultConfig: { newUserCooldownMs: DurationsDefault.Millis.DAY }, variations: null };

@@ -1,6 +1,6 @@
-// === Module 8928: WaterwheelsDiscoverExperiment ===
+// === Module 8944: WaterwheelsDiscoverExperiment ===
 
-// Module 8928 (WaterwheelsDiscoverExperiment)
+// Module 8944 (WaterwheelsDiscoverExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -8,7 +8,7 @@ import UserStore from "UserStore" /* 1389 */;
 const require = globalThis.__r;
 
 const require = fn;
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1453);
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-waterwheels-discover", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/waterwheels/WaterwheelsDiscoverExperiment.tsx");

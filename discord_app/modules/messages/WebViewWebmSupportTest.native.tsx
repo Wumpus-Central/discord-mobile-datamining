@@ -1,8 +1,8 @@
-// === Module 5804: WebViewWebmSupportTest ===
+// === Module 5818: WebViewWebmSupportTest ===
 
-// Module 5804 (WebViewWebmSupportTest)
+// Module 5818 (WebViewWebmSupportTest)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5146 */;
+import DeviceUtils from "DeviceUtils" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 const ARM64_ = "ARM64_";

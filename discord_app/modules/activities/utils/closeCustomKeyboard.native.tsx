@@ -1,7 +1,7 @@
-// === Module 12187: closeCustomKeyboard ===
+// === Module 12222: closeCustomKeyboard ===
 
-// Module 12187 (closeCustomKeyboard)
-import ChatInputUtils from "ChatInputUtils" /* 5776 */;
+// Module 12222 (closeCustomKeyboard)
+import ChatInputUtils from "ChatInputUtils" /* 5790 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/closeCustomKeyboard.native.tsx");

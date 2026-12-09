@@ -1,27 +1,27 @@
-// === Module 9922: showUploadFileSizeError ===
+// === Module 9938: showUploadFileSizeError ===
 
-// Module 9922 (showUploadFileSizeError)
+// Module 9938 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5618 */;
-import FileSizeUtils from "FileSizeUtils" /* 5870 */;
-import UploadUtils from "UploadUtils" /* 6520 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6521 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6529 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 9923 */;
-import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 9924 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9925 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9926 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
+import FileSizeUtils from "FileSizeUtils" /* 5884 */;
+import UploadUtils from "UploadUtils" /* 6534 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6535 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6543 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 9939 */;
+import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 9940 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9941 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9942 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
-const FileUploadErrorTypes = fn(5194).FileUploadErrorTypes;
+const FileUploadErrorTypes = fn(5209).FileUploadErrorTypes;
 const PremiumConstants = fn(1391);
 ({ PremiumTypes: closure_8, PremiumUpsellTypes: closure_9 } = PremiumConstants);
 const constants = { NITRO_UPSELL: "Nitro Upsell", OVER_MAX_SIZE: "Over Max Size" };

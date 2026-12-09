@@ -1,12 +1,12 @@
-// === Module 18029: ContentAndSocialDiscordRouteSetting ===
+// === Module 18053: ContentAndSocialDiscordRouteSetting ===
 
-// Module 18029 (ContentAndSocialDiscordRouteSetting)
+// Module 18053 (ContentAndSocialDiscordRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import FriendsIcon from "FriendsIcon" /* 5905 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import ContentAndSocialScreen from "ContentAndSocialScreen" /* 18011 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import FriendsIcon from "FriendsIcon" /* 5919 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import ContentAndSocialScreen from "ContentAndSocialScreen" /* 18035 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const route = SettingBuilders.createRoute({

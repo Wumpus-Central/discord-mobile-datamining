@@ -1,24 +1,24 @@
-// === Module 14369: VoiceSensitivity ===
+// === Module 14393: VoiceSensitivity ===
 
-// Module 14369 (VoiceSensitivity)
+// Module 14393 (VoiceSensitivity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5422 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5436 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SpeakingStore from "SpeakingStore" /* 6030 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import SpeakingStore from "SpeakingStore" /* 6044 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
 
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
-const NativePermissionTypes = fn(6530).NativePermissionTypes;
+const NativePermissionTypes = fn(6544).NativePermissionTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { sensitivity: { position: "relative", height: 20 }, sensitivityBar: { position: "absolute", top: 7, left: 0, right: 0, bottom: 7, flexDirection: "row" }, sensitivityFill: null, sensitivityCommon: null, sensitivityMin: null, sensitivityMax: null, sensitivityDefault: null, sensitivitySpeaking: null, sensitivitySlider: null };
 const rect = { position: "absolute", backgroundColor: nativeDefault.unsafe_rawColors.WHITE, opacity: 0.5, top: 7, left: 0, right: 0, bottom: 7 };
 obj2.sensitivityFill = rect;
@@ -27,7 +27,7 @@ obj2.sensitivityMin = { backgroundColor: nativeDefault.unsafe_rawColors.YELLOW_3
 let obj3 = { backgroundColor: nativeDefault.unsafe_rawColors.YELLOW_300 };
 obj2.sensitivityMax = { backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360 };
 let obj5 = { flex: 1, backgroundColor: null };
-const ColorUtils = fn(5186);
+const ColorUtils = fn(5201);
 obj5.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_400, 0.6);
 obj2.sensitivityDefault = obj5;
 let obj4 = { backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360 };
@@ -117,7 +117,7 @@ export default function VoiceSensitivity(auto) {
               closure_0 = tmp4;
               c1 = 1;
               c2 = 1;
-              const obj4 = { value: onThresholdChange(6537).hasPermission(constants.AUDIO, { showAuthorizationError: false }), done: false };
+              const obj4 = { value: onThresholdChange(6551).hasPermission(constants.AUDIO, { showAuthorizationError: false }), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {
@@ -134,7 +134,7 @@ export default function VoiceSensitivity(auto) {
             }
             if (tmp5) {
               mediaEngine = mediaEngine.getMediaEngine();
-              mediaEngine.on(auto(5422).MediaEngineEvent.VoiceActivity, callback);
+              mediaEngine.on(auto(5436).MediaEngineEvent.VoiceActivity, callback);
             }
             c2 = 3;
             return { value: "JSON", done: null };

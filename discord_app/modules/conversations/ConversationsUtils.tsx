@@ -1,13 +1,13 @@
-// === Module 8379: ConversationsUtils ===
+// === Module 8395: ConversationsUtils ===
 
-// Module 8379 (ConversationsUtils)
+// Module 8395 (ConversationsUtils)
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conversations/ConversationsUtils.tsx");
 
-export function mapConversation(rawConversation) {
-  const summary_map = rawConversation.summary_map;
+export function mapConversation(summary_map) {
+  summary_map = summary_map.summary_map;
   let found;
   if (summary_map != null) {
     const entries = summary_map.entries;
@@ -65,27 +65,27 @@ export function mapConversation(rawConversation) {
   if (null != title) {
     tmp4 = null;
     if ("" !== tmp2.title) {
-      const obj3 = { id: rawConversation.id, title: null, briefSummary: null, keyPoints: null, channelId: null, guildId: null, messageIds: null, userIds: null, startMessageId: null, endMessageId: null, messageCount: null, userCount: null, keywords: null, summaryMap: null, engagement: null, substance: null, dynamics: null };
+      const obj3 = { id: summary_map.id, title: null, briefSummary: null, keyPoints: null, channelId: null, guildId: null, messageIds: null, userIds: null, startMessageId: null, endMessageId: null, messageCount: null, userCount: null, keywords: null, summaryMap: null, engagement: null, substance: null, dynamics: null };
       ({ title: obj2.title, brief_summary } = tmp2);
       if (brief_summary == null) {
         brief_summary = null;
       }
       obj3.briefSummary = brief_summary;
       obj3.keyPoints = tmp2.key_points;
-      ({ channel_id: obj2.channelId, guild_id: obj2.guildId, message_ids: obj2.messageIds, user_ids: obj2.userIds, start_message_id: obj2.startMessageId, end_message_id: obj2.endMessageId, message_count: obj2.messageCount, user_count: obj2.userCount, keywords } = rawConversation);
+      ({ channel_id: obj2.channelId, guild_id: obj2.guildId, message_ids: obj2.messageIds, user_ids: obj2.userIds, start_message_id: obj2.startMessageId, end_message_id: obj2.endMessageId, message_count: obj2.messageCount, user_count: obj2.userCount, keywords } = summary_map);
       if (keywords == null) {
         keywords = [];
       }
       obj3.keywords = keywords;
       let tmp5 = null;
-      if (null != rawConversation.summary_map) {
+      if (null != summary_map.summary_map) {
         let obj = { entries: null };
-        const entries1 = rawConversation.summary_map.entries;
+        const entries1 = summary_map.summary_map.entries;
         obj.entries = entries1.map((summaryType) => ({ summaryType: summaryType.summary_type, contentJson: summaryType.content_json }));
         tmp5 = obj;
       }
       obj3.summaryMap = tmp5;
-      ({ engagement: obj2.engagement, substance: obj2.substance, dynamics: obj2.dynamics } = rawConversation);
+      ({ engagement: obj2.engagement, substance: obj2.substance, dynamics: obj2.dynamics } = summary_map);
       tmp4 = obj3;
     }
   }

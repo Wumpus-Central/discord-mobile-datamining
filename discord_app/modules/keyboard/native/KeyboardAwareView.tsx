@@ -1,14 +1,14 @@
-// === Module 6649: KeyboardAwareView ===
+// === Module 6663: KeyboardAwareView ===
 
-// Module 6649 (KeyboardAwareView)
-import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6651 */;
+// Module 6663 (KeyboardAwareView)
+import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6665 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
 
 const require = globalThis.__r;
 
-const _modDef1658 = tmp8(1658);
+const _modDef1659 = tmp8(1659);
 const require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const jsx = fn(21).jsx;
@@ -29,14 +29,14 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
   _require = num;
   let systemKeyboardHeight = require("useSystemKeyboardHeight").getSystemKeyboardHeight();
   if (0 === systemKeyboardHeight) {
-    let keyboardType = tmp(5778).getKeyboardType();
+    let keyboardType = tmp(5792).getKeyboardType();
     let num2 = 0;
-    if (keyboardType !== tmp(1631).KeyboardTypes.SYSTEM) {
-      num2 = tmp(6650).getCustomKeyboardHeight();
-      const tmpResult3 = tmp(6650);
+    if (keyboardType !== tmp(1632).KeyboardTypes.SYSTEM) {
+      num2 = tmp(6664).getCustomKeyboardHeight();
+      const tmpResult3 = tmp(6664);
     }
     systemKeyboardHeight = num2;
-    const tmpResult = tmp(5778);
+    const tmpResult = tmp(5792);
   }
   const ref = noop.useRef(Math.max(0, systemKeyboardHeight + num));
   importDefault = ref;
@@ -44,23 +44,23 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
   dependencyMap = tmp6[1];
   items = [num];
   const effect = noop.useEffect(() => subscribeToKeyboardUIStore(function keyboardHeightUpdater() {
-    let systemKeyboardHeight = c0(2026).getSystemKeyboardHeight();
+    let systemKeyboardHeight = c0(2027).getSystemKeyboardHeight();
     if (0 === systemKeyboardHeight) {
-      const keyboardType = c0(5778).getKeyboardType();
+      const keyboardType = c0(5792).getKeyboardType();
       let num = 0;
-      if (keyboardType !== c0(1631).KeyboardTypes.SYSTEM) {
-        num = c0(6650).getCustomKeyboardHeight();
-        const tmp2Result2 = c0(6650);
+      if (keyboardType !== c0(1632).KeyboardTypes.SYSTEM) {
+        num = c0(6664).getCustomKeyboardHeight();
+        const tmp2Result2 = c0(6664);
       }
       systemKeyboardHeight = num;
-      const tmp2Result = c0(5778);
+      const tmp2Result = c0(5792);
     }
     const bound = Math.max(0, systemKeyboardHeight + closure_1_0);
     if (ref.current !== bound) {
       ref.current = bound;
       dependencyMap(bound);
     }
-    const obj = c0(2026);
+    const obj = c0(2027);
   }), items);
   const obj2 = require("useSystemKeyboardHeight");
   const flattenResult = StyleSheet.flatten(style);
@@ -87,9 +87,9 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
   KeyboardAwareViewTsx1.__closure = items2;
   KeyboardAwareViewTsx1.__workletHash = 11313678442315;
   KeyboardAwareViewTsx1.__initData = tmp12;
-  const animatedStyle = require("module_1658").useAnimatedStyle(KeyboardAwareViewTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(KeyboardAwareViewTsx1);
   const obj3 = { style: null, pointerEvents, children };
   const items3 = [style, animatedStyle];
   obj3.style = items3;
-  return jsx(_modDef1658.View, { style: null, pointerEvents, children });
+  return jsx(_modDef1659.View, { style: null, pointerEvents, children });
 });

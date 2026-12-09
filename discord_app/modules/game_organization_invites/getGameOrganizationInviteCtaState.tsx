@@ -1,19 +1,19 @@
-// === Module 11503: getGameOrganizationInviteCtaState ===
+// === Module 11523: getGameOrganizationInviteCtaState ===
 
-// Module 11503 (getGameOrganizationInviteCtaState)
+// Module 11523 (getGameOrganizationInviteCtaState)
 import util from "util" /* 1113 */;
-import _modDef2680 from "module_2680" /* 2680 */;
+import _modDef2681 from "module_2681" /* 2681 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteCtaState.tsx");
 
 export default function getGameOrganizationInviteCtaState(displayNoun) {
-  let str = displayNoun.displayNoun;
+  displayNoun = displayNoun.displayNoun;
   if (displayNoun.accepted) {
     if (displayNoun.canGoToGuild) {
       const obj2 = { kind: "go_to_server", label: null, actionable: true };
       const intl5 = util.intl;
-      obj2.label = intl5.string(_modDef2680.H1wMHV);
+      obj2.label = intl5.string(_modDef2681.H1wMHV);
       let obj3 = obj2;
     } else {
       obj3 = { kind: "joined", label: null, actionable: false };
@@ -22,28 +22,21 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
     }
   } else {
     if (tmp2) {
-      const intl3 = util.intl;
-      if (str == null) {
-        str = "other";
-      }
       const obj4 = { kind: "full", label: null, actionable: false };
-      const obj5 = { displayNoun: str };
-      obj4.label = intl3.formatToPlainString(_modDef2680.rMimTG, obj5);
+      const intl3 = util.intl;
+      const obj5 = { displayNoun };
+      obj4.label = intl3.formatToPlainString(_modDef2681.rMimTG, obj5);
       let obj = obj4;
     } else if (tmp) {
       const obj6 = { kind: "awaiting", label: null, actionable: false };
       const intl2 = util.intl;
-      obj6.label = intl2.string(_modDef2680.OkMPbI);
+      obj6.label = intl2.string(_modDef2681.OkMPbI);
       obj = obj6;
     } else {
-      const intl = util.intl;
-      let str2 = str;
-      if (str == null) {
-        str2 = "other";
-      }
       obj = { kind: "join", label: null, actionable: true };
-      const obj7 = { displayNoun: str2 };
-      obj.label = intl.formatToPlainString(_modDef2680["Cz/ZUM"], obj7);
+      const intl = util.intl;
+      const obj7 = { displayNoun };
+      obj.label = intl.formatToPlainString(_modDef2681["Cz/ZUM"], obj7);
     }
     return obj;
   }

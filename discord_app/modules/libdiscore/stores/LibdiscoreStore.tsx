@@ -1,6 +1,6 @@
-// === Module 5061: LibdiscoreStore ===
+// === Module 5076: LibdiscoreStore ===
 
-// Module 5061 (LibdiscoreStore)
+// Module 5076 (LibdiscoreStore)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

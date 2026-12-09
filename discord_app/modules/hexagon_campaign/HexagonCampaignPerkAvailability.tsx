@@ -1,17 +1,17 @@
-// === Module 5219: HexagonCampaignPerkAvailability ===
+// === Module 5233: HexagonCampaignPerkAvailability ===
 
-// Module 5219 (HexagonCampaignPerkAvailability)
+// Module 5233 (HexagonCampaignPerkAvailability)
 import initialize from "initialize" /* 504 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5217 */;
-import HexagonCampaignExperiment from "HexagonCampaignExperiment" /* 5220 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5232 */;
+import HexagonCampaignExperiment from "HexagonCampaignExperiment" /* 5234 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/hexagon_campaign/HexagonCampaignPerkAvailability.tsx");
 
-export function useHexagonCampaignPerkAvailability(DISPLAY_NAME_STYLE, HexagonCampaignSheet) {
-  const isHexagonCampaignEnabled = HexagonCampaignExperiment.useIsHexagonCampaignEnabled(HexagonCampaignSheet);
+export function useHexagonCampaignPerkAvailability(DISPLAY_NAME_STYLE, HexagonCampaignAppIconSection) {
+  const isHexagonCampaignEnabled = HexagonCampaignExperiment.useIsHexagonCampaignEnabled(HexagonCampaignAppIconSection);
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();

@@ -1,6 +1,6 @@
-// === Module 9086: GuildEventModalConstants ===
+// === Module 9102: GuildEventModalConstants ===
 
-// Module 9086 (GuildEventModalConstants)
+// Module 9102 (GuildEventModalConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/native/GuildEventModalConstants.tsx");

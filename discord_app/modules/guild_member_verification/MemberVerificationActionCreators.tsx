@@ -1,14 +1,14 @@
-// === Module 6608: MemberVerificationActionCreators ===
+// === Module 6622: MemberVerificationActionCreators ===
 
-// Module 6608 (MemberVerificationActionCreators)
+// Module 6622 (MemberVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5810 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5824 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5094 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import InviteStore from "InviteStore" /* 5809 */;
+import ImpersonateStore from "ImpersonateStore" /* 5109 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import InviteStore from "InviteStore" /* 5823 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -282,7 +282,7 @@ let closure_14 = async function _submitVerificationForm(arg0) {
           let body;
           c8 = 1;
           c9 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

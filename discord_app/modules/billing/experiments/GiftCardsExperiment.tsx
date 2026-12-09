@@ -1,7 +1,7 @@
-// === Module 14009: GiftCardsExperiment ===
+// === Module 14033: GiftCardsExperiment ===
 
-// Module 14009 (GiftCardsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 14033 (GiftCardsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-02-gift-cards", kind: "user", defaultConfig: { enabled: false }, variations: null };

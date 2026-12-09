@@ -1,13 +1,13 @@
-// === Module 20125: AgeGateManager ===
+// === Module 20181: AgeGateManager ===
 
-// Module 20125 (AgeGateManager)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import AgeGateUtils from "AgeGateUtils" /* 5853 */;
+// Module 20181 (AgeGateManager)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import AgeGateUtils from "AgeGateUtils" /* 5867 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
 const AgeGateConstants = fn(1096);
@@ -44,8 +44,8 @@ prototype["handleChannelSelect"] = function handleChannelSelect(arg0) {
 };
 prototype["handleAgeGateModalOpen"] = function handleAgeGateModalOpen(channelId) {
   const source = channelId.source;
-  importDefault = source(5853).getAgeGateType(source);
-  let obj = source(5853);
+  importDefault = source(5867).getAgeGateType(source);
+  let obj = source(5867);
   ModalActionCreatorsDefault.pushLazy(asyncGeneratorStep(async () => {
     if (c3 === 2) {
       c3 = 3;

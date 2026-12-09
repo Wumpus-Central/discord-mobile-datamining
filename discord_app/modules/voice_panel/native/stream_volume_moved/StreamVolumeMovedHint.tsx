@@ -1,18 +1,18 @@
-// === Module 19963: StreamVolumeMovedHint ===
+// === Module 20024: StreamVolumeMovedHint ===
 
-// Module 19963 (StreamVolumeMovedHint)
+// Module 20024 (StreamVolumeMovedHint)
 import nativeDefault from "native" /* 575 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
 import noop from "module_19" /* 19 */;
-import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 15737 */;
+import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 15766 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(15737).clearStreamVolumeMovedHint;
+let closure_6 = fn(15766).clearStreamVolumeMovedHint;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: null, pill: null };
 const rect = { position: "absolute", top: 0, right: 0, bottom: 0, left: 0, alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_8 };
 obj2.container = rect;
@@ -26,7 +26,7 @@ export default function StreamVolumeMovedHint(streamKey) {
   streamKey = streamKey.streamKey;
   _require = streamKey;
   const tmp = closure_8();
-  items = [closure_9, require("module_1658").interpolate, streamKey.longPressProgress, 0.9];
+  items = [closure_9, require("module_1659").interpolate, streamKey.longPressProgress, 0.9];
   _require = undefined;
   state = undefined;
   dependencyMap = undefined;
@@ -48,7 +48,7 @@ export default function StreamVolumeMovedHint(streamKey) {
   StreamVolumeMovedHintTsx1.__closure = items1;
   StreamVolumeMovedHintTsx1.__workletHash = 3187140271576;
   StreamVolumeMovedHintTsx1.__initData = tmp4;
-  const animatedStyle = require("module_1658").useAnimatedStyle(StreamVolumeMovedHintTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(StreamVolumeMovedHintTsx1);
   state = StreamVolumeMovedStore.useState((hintStreamKey) => hintStreamKey.hintStreamKey === c0);
   const intl = tmp2(1113).intl;
   const stringResult = intl.string(require("util").t["6nKlgr"]);
@@ -69,8 +69,8 @@ export default function StreamVolumeMovedHint(streamKey) {
     const items4 = [tmp.pill, animatedStyle];
     obj3.style = items4;
     const obj4 = { variant: "body-md/semibold", color: "text-overlay-light", children: stringResult };
-    obj3.children = jsx(tmp2(5711).Text, { variant: "body-md/semibold", color: "text-overlay-light", children: stringResult });
-    obj2.children = jsx(state(1658).View, { style: null, children: null });
+    obj3.children = jsx(tmp2(5725).Text, { variant: "body-md/semibold", color: "text-overlay-light", children: stringResult });
+    obj2.children = jsx(state(1659).View, { style: null, children: null });
     tmp13 = <View style={tmp.container} pointerEvents="none">{null}</View>;
   }
   return tmp13;

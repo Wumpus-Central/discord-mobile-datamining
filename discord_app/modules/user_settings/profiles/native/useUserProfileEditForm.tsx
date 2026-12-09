@@ -1,19 +1,19 @@
-// === Module 16473: useUserProfileEditForm ===
+// === Module 16503: useUserProfileEditForm ===
 
-// Module 16473 (useUserProfileEditForm)
+// Module 16503 (useUserProfileEditForm)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8648 */;
-import UserProfileStore from "UserProfileStore" /* 7791 */;
-import WidgetStore from "WidgetStore" /* 14889 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8664 */;
+import UserProfileStore from "UserProfileStore" /* 7808 */;
+import WidgetStore from "WidgetStore" /* 14914 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
 let closure_3 = ["bannerOriginalMd5"];
 const FormStates = fn(1071).FormStates;
-const HexagonCampaignPerk = fn(5214).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5229).HexagonCampaignPerk;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useUserProfileEditForm.tsx");
 
@@ -91,7 +91,7 @@ export default function useUserProfileEditForm() {
               const obj5 = { avatarDecoration: pendingChanges.pendingAvatarDecoration };
               dependencyMap = 1;
               c3 = 1;
-              const obj6 = { value: tmp5(7302).saveProfileAndAccountChanges(obj5), done: false };
+              const obj6 = { value: tmp5(7316).saveProfileAndAccountChanges(obj5), done: false };
               return obj6;
             }
           }
@@ -105,8 +105,8 @@ export default function useUserProfileEditForm() {
             ok = closure_128_0.ok;
           }
           if (ok) {
-            const result = tmp5(7302).resetPendingAccountChanges();
-            const obj = tmp5(7302);
+            const result = tmp5(7316).resetPendingAccountChanges();
+            const obj = tmp5(7316);
           }
         }
         c3 = 3;

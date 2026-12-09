@@ -1,8 +1,8 @@
-// === Module 20121: ManagerRegistry ===
+// === Module 20177: ManagerRegistry ===
 
-// Module 20121 (ManagerRegistry)
+// Module 20177 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 20906 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 20967 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,6 +71,7 @@ const obj = {
   ConjureProjectReconnectManager: null,
   ConjureProjectRemovalManager: null,
   ConjureTurnNotificationManager: null,
+  ConversationCacheManager: null,
   ContactSyncLifecycleManager: null,
   CustomStatusManager: null,
   DeclarativeSystemNotifPermissionManager: null,
@@ -89,6 +90,7 @@ const obj = {
   FramesNativeManager: null,
   FrecencyUserSettingsManager: null,
   GameConsoleManager: null,
+  CallTransferManager: null,
   GuildOnboardingHomeManager: null,
   GuildOnboardingManager: null,
   GuildPowerupsManager: null,
@@ -308,6 +310,13 @@ obj.ConjureTurnNotificationManager = {
     return require("ConjureTurnNotificationManager").default;
   }
 };
+obj.ConversationCacheManager = {
+  actions: ["CHANNEL_CONVERSATIONS_FETCH_SUCCESS", "CONVERSATION_PREVIEW_OPEN", "CONVERSATION_FETCH_SUCCESS", "CONVERSATION_FETCH_FAILURE", "CONVERSATION_MESSAGES_FETCH_SUCCESS", "SET_SELECTED_CONVERSATION", "CLEAR_CONVERSATION_SELECTION", "CHANNEL_SELECT", "CHANNEL_DELETE", "GUILD_DELETE", "LOGOUT"],
+  inlineRequire() {
+    return require("ConversationCacheManager").default;
+  },
+  neverLoadBeforeConnectionOpen: false
+};
 obj.ContactSyncLifecycleManager = {
   actions: ["POST_CONNECTION_OPEN"],
   inlineRequire() {
@@ -425,6 +434,13 @@ obj.GameConsoleManager = {
   inlineRequire() {
     return require("GameConsoleManager").default;
   }
+};
+obj.CallTransferManager = {
+  actions: ["POST_CONNECTION_OPEN", "VOICE_STATE_UPDATES", "PASSIVE_UPDATE_V2", "REMOTE_COMMAND_RECEIVED", "CALL_TRANSFER_WATCHED_STREAM_REQUESTED", "RTC_CONNECTION_STATE"],
+  inlineRequire() {
+    return require("CallTransferManager").default;
+  },
+  neverLoadBeforeConnectionOpen: true
 };
 obj.GuildOnboardingHomeManager = {
   actions: ["POST_CONNECTION_OPEN", "CHANNEL_SELECT", "MESSAGE_CREATE", "THREAD_CREATE", "GUILD_MEMBER_UPDATE", "GUILD_DELETE"],
@@ -552,6 +568,7 @@ obj.LoginRequiredActionManager = {
   }
 };
 obj.MessageCodedLinkManager = {
+  hasStoreChangeListeners: true,
   actions: ["POST_CONNECTION_OPEN", "MESSAGE_UPDATE", "LOAD_MESSAGES_SUCCESS", "LOAD_MESSAGES_AROUND_SUCCESS", "LOAD_RECENT_MENTIONS_SUCCESS", "LOAD_PINNED_MESSAGES_SUCCESS", "SEARCH_MESSAGES_SUCCESS", "MOD_VIEW_SEARCH_MESSAGES_SUCCESS"],
   inlineRequire() {
     return require("MessageCodedLinkManager").default;
@@ -972,7 +989,8 @@ obj.NativeExperimentBridgeManager = {
   actions: ["APP_STATE_UPDATE", "POST_CONNECTION_OPEN"],
   inlineRequire() {
     return require("NativeExperimentBridgeManager").default;
-  }
+  },
+  hasStoreChangeListeners: true
 };
 obj.SocialRpcNetworkConfigManager = {
   actions: ["POST_CONNECTION_OPEN"],

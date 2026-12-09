@@ -1,7 +1,7 @@
-// === Module 17587: UpcomingServerEventExperiment ===
+// === Module 17609: UpcomingServerEventExperiment ===
 
-// Module 17587 (UpcomingServerEventExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17609 (UpcomingServerEventExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-04-upcoming-server-event", defaultConfig: { showSettingsToggle: false }, variations: null };

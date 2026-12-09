@@ -1,19 +1,19 @@
-// === Module 20172: DiceRollLifecycleManager ===
+// === Module 20230: DiceRollLifecycleManager ===
 
-// Module 20172 (DiceRollLifecycleManager)
+// Module 20230 (DiceRollLifecycleManager)
 import util from "util" /* 1113 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
-import MessageParserDefault from "MessageParser" /* 8582 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import DiceRollStore from "DiceRollStore" /* 12880 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6026 */;
+import MessageParserDefault from "MessageParser" /* 8597 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import DiceRollStore from "DiceRollStore" /* 12906 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
-const INITIAL_STATE = fn(12880).INITIAL_STATE;
-const DiceRollConstants = fn(9911);
+const INITIAL_STATE = fn(12906).INITIAL_STATE;
+const DiceRollConstants = fn(9927);
 ({ AFTER_ROLL_DELAY_MS: metroImportDefault, ALLOWED_DICE_SIDES_SET: closure_8, DEFAULT_DICE_SIDES: closure_9, DISMISS_DELAY_MS: closure_10, MAX_DICE_COUNT: closure_11, ROLL_DURATION_MS: closure_12 } = DiceRollConstants);
-const MessageSendLocation = fn(5194).MessageSendLocation;
+const MessageSendLocation = fn(5209).MessageSendLocation;
 class DiceRollLifecycleManager extends tmp3 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);

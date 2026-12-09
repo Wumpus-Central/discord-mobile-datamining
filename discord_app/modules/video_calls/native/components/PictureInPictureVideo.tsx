@@ -1,23 +1,23 @@
-// === Module 14172: PictureInPictureVideo ===
+// === Module 14196: PictureInPictureVideo ===
 
-// Module 14172 (PictureInPictureVideo)
+// Module 14196 (PictureInPictureVideo)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5754 */;
-import transitionToActivityDefault from "transitionToActivity" /* 9855 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9879 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 9882 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 9883 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
+import transitionToActivityDefault from "transitionToActivity" /* 9871 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9895 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 9898 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 9899 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import SpeakingStore from "SpeakingStore" /* 6030 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9876 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import SpeakingStore from "SpeakingStore" /* 6044 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9892 */;
 
 require = fn;
 function areParticipantsEqual(arg0, arg1) {
@@ -27,12 +27,12 @@ function areParticipantsEqual(arg0, arg1) {
 }
 get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(9856);
+const ChannelCallStore = fn(9872);
 ({ togglePipFocus: map1, useIsVoiceChatFocused: closure_14 } = ChannelCallStore);
-const ParticipantTypes = fn(5397).ParticipantTypes;
+const ParticipantTypes = fn(5411).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_16, Fragment: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { elevationShadow: null, background: null, backgroundPipFab: null, pip: null, pipFab: null, avatarContainer: null, activityPipContainer: null, thermalAlertIconContainer: null, thermalAlertIcon: null };
 const native = fn(1188);
 obj.elevationShadow = native.generateBoxShadowStyle(fn(1188).EIGHT_DP_ELEVATION_SHADOW_PARAMS);

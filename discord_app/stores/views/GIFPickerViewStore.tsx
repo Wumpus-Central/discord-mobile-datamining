@@ -1,6 +1,6 @@
-// === Module 11113: GIFPickerViewStore ===
+// === Module 11132: GIFPickerViewStore ===
 
-// Module 11113 (GIFPickerViewStore)
+// Module 11132 (GIFPickerViewStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

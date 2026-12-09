@@ -1,7 +1,7 @@
-// === Module 14175: useParticipantTileTapGesture ===
+// === Module 14199: useParticipantTileTapGesture ===
 
-// Module 14175 (useParticipantTileTapGesture)
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
+// Module 14199 (useParticipantTileTapGesture)
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video_calls/native/useParticipantTileTapGesture.tsx");

@@ -1,6 +1,6 @@
-// === Module 5617: DaveMessageValidator ===
+// === Module 5631: DaveMessageValidator ===
 
-// Module 5617 (DaveMessageValidator)
+// Module 5631 (DaveMessageValidator)
 import size from "module_2" /* 2 */;
 
 const DaveSignal = { INIT: "init", EPOCH: "epoch", TRANSITION: "transition" };

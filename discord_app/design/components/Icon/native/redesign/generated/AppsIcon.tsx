@@ -1,9 +1,9 @@
-// === Module 6777: AppsIcon ===
+// === Module 6791: AppsIcon ===
 
-// Module 6777 (AppsIcon)
+// Module 6791 (AppsIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod6706 from "module_6706" /* 6706 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod6720 from "module_6720" /* 6720 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AppsIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6706, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6720, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,18 +1,19 @@
-// === Module 11023: trackOnEmojiPickerOpened ===
+// === Module 11041: trackOnEmojiPickerOpened ===
 
-// Module 11023 (trackOnEmojiPickerOpened)
-import EmojiUtilsDefault from "EmojiUtils" /* 5139 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5570 */;
-import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11024 */;
-import useEmojiHotrail from "useEmojiHotrail" /* 11025 */;
+// Module 11041 (trackOnEmojiPickerOpened)
+import EmojiUtilsDefault from "EmojiUtils" /* 5154 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5584 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11042 */;
+import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11043 */;
+import useEmojiHotrail from "useEmojiHotrail" /* 11044 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6067 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import EmojiStore from "EmojiStore" /* 6081 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
 
 require = fn;
 function trackOnEmojiPickerOpened(current) {
-  ({ intention, analyticsObject } = current);
+  ({ intention, analyticsObject, extraProperties } = current);
   ({ containerWidth, rowSize, isBurstReaction } = current);
   const channel = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
   let guildId;
@@ -77,6 +78,7 @@ function trackOnEmojiPickerOpened(current) {
     tmp16 = obj5;
   }
   const merged1 = Object.assign(tmp16);
+  const merged2 = Object.assign(extraProperties);
   obj6.trackWithMetadata(EXPRESSION_PICKER_OPENED, {
     width: containerWidth,
     tab: ExpressionPickerViewType.EMOJI,
@@ -144,7 +146,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const EmojiIntention = fn(1392).EmojiIntention;
 const ExpressionPickerViewType = fn(1229).ExpressionPickerViewType;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx");
+let result = size.fileFinishedImporting("modules/emoji_picker/analytics/trackOnEmojiPickerOpened.tsx");
 
 export default trackOnEmojiPickerOpened;
 export function useTrackOnEmojiPickerOpenedForReactions(arg0) {
@@ -152,6 +154,9 @@ export function useTrackOnEmojiPickerOpenedForReactions(arg0) {
   const effect = noop.useEffect(() => {
     if (ref.current.intention === EmojiIntention.REACTION) {
       trackOnEmojiPickerOpened(tmp.current);
+      const obj2 = { location: ExpressionPickerSession.REACTION_PICKER_SESSION_LOCATION, locationObject: tmp2 };
+      const result = ExpressionPickerSession.beginExpressionPickerSession(ExpressionPickerViewType.EMOJI, obj2);
+      return ExpressionPickerSession.endExpressionPickerSession;
     }
   }, []);
 }

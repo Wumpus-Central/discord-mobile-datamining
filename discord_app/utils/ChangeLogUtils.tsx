@@ -1,11 +1,11 @@
-// === Module 8514: ChangeLogUtils ===
+// === Module 8529: ChangeLogUtils ===
 
-// Module 8514 (ChangeLogUtils)
-import _modDef2073 from "module_2073" /* 2073 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6670 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6682 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 6698 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6699 */;
+// Module 8529 (ChangeLogUtils)
+import _modDef2074 from "module_2074" /* 2074 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6684 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6696 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 6712 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6713 */;
 
 const require = globalThis.__r;
 
@@ -15,12 +15,12 @@ function defaultRules(arg0) {
   const merged = Object.assign(require("utils/ChangeLogUtils").baseRules);
   if (null != require("utils/ChangeLogUtils").customRules.strong) {
     let obj2 = {};
-    const merged1 = Object.assign(tmp(8515).baseRules.strong);
-    if (typeof tmp(8515).customRules.strong === "function") {
-      const customRules = tmp(8515).customRules;
+    const merged1 = Object.assign(tmp(8530).baseRules.strong);
+    if (typeof tmp(8530).customRules.strong === "function") {
+      const customRules = tmp(8530).customRules;
       let strong = customRules.strong(arg0);
     } else {
-      strong = tmp(8515).customRules.strong;
+      strong = tmp(8530).customRules.strong;
     }
     const obj3 = { strong: null };
     const merged2 = Object.assign(strong);
@@ -30,31 +30,31 @@ function defaultRules(arg0) {
     const merged3 = Object.assign(obj4);
     const obj5 = {};
     const merged4 = Object.assign(image);
-    if (typeof tmp(8515).customRules.image === "function") {
-      const customRules2 = tmp(8515).customRules;
+    if (typeof tmp(8530).customRules.image === "function") {
+      const customRules2 = tmp(8530).customRules;
       image = customRules2.image(arg0);
     } else {
-      image = tmp(8515).customRules.image;
+      image = tmp(8530).customRules.image;
     }
     const merged5 = Object.assign(image);
     obj.image = obj5;
     const obj6 = {};
     const merged6 = Object.assign(link);
-    if (typeof tmp(8515).customRules.link === "function") {
-      const customRules3 = tmp(8515).customRules;
+    if (typeof tmp(8530).customRules.link === "function") {
+      const customRules3 = tmp(8530).customRules;
       link = customRules3.link(arg0);
     } else {
-      link = tmp(8515).customRules.link;
+      link = tmp(8530).customRules.link;
     }
     const merged7 = Object.assign(link);
     obj.link = obj6;
     const obj7 = {};
     const merged8 = Object.assign(list);
-    if (typeof tmp(8515).customRules.list === "function") {
-      const customRules4 = tmp(8515).customRules;
+    if (typeof tmp(8530).customRules.list === "function") {
+      const customRules4 = tmp(8530).customRules;
       list = customRules4.list(arg0);
     } else {
-      list = tmp(8515).customRules.list;
+      list = tmp(8530).customRules.list;
     }
     const merged9 = Object.assign(list);
     obj.list = obj7;
@@ -97,57 +97,57 @@ function defaultRules(arg0) {
         num = 1;
       }
       obj.level = num;
-      obj.content = _modDef2073.parseInline(arg1, formatted, arg2);
+      obj.content = _modDef2074.parseInline(arg1, formatted, arg2);
       return obj;
     };
-    if (typeof tmp(8515).customRules.lheading === "function") {
-      const customRules5 = tmp(8515).customRules;
+    if (typeof tmp(8530).customRules.lheading === "function") {
+      const customRules5 = tmp(8530).customRules;
       lheading = customRules5.lheading(arg0);
     } else {
-      lheading = tmp(8515).customRules.lheading;
+      lheading = tmp(8530).customRules.lheading;
     }
     const merged11 = Object.assign(lheading);
     obj.lheading = obj9;
     const obj10 = {};
     const merged12 = Object.assign(heading);
-    if (typeof tmp(8515).customRules.heading === "function") {
-      const customRules6 = tmp(8515).customRules;
+    if (typeof tmp(8530).customRules.heading === "function") {
+      const customRules6 = tmp(8530).customRules;
       heading = customRules6.heading(arg0);
     } else {
-      heading = tmp(8515).customRules.heading;
+      heading = tmp(8530).customRules.heading;
     }
     const merged13 = Object.assign(heading);
     obj.heading = obj10;
     const obj11 = {};
     const merged14 = Object.assign(blockQuote);
-    if (typeof tmp(8515).customRules.blockQuote === "function") {
-      const customRules7 = tmp(8515).customRules;
+    if (typeof tmp(8530).customRules.blockQuote === "function") {
+      const customRules7 = tmp(8530).customRules;
       blockQuote = customRules7.blockQuote(arg0);
     } else {
-      blockQuote = tmp(8515).customRules.blockQuote;
+      blockQuote = tmp(8530).customRules.blockQuote;
     }
     const merged15 = Object.assign(blockQuote);
     obj.blockQuote = obj11;
     const obj12 = {};
     const merged16 = Object.assign(paragraph);
-    if (typeof tmp(8515).customRules.paragraph === "function") {
-      const customRules8 = tmp(8515).customRules;
+    if (typeof tmp(8530).customRules.paragraph === "function") {
+      const customRules8 = tmp(8530).customRules;
       paragraph = customRules8.paragraph(arg0);
     } else {
-      paragraph = tmp(8515).customRules.paragraph;
+      paragraph = tmp(8530).customRules.paragraph;
     }
     const merged17 = Object.assign(paragraph);
     obj.paragraph = obj12;
     return obj;
   }
 }
-let lheading = _modDef2073.defaultRules.lheading;
-let heading = _modDef2073.defaultRules.heading;
-let link = _modDef2073.defaultRules.link;
-let image = _modDef2073.defaultRules.image;
-let list = _modDef2073.defaultRules.list;
-let blockQuote = _modDef2073.defaultRules.blockQuote;
-let paragraph = _modDef2073.defaultRules.paragraph;
+let lheading = _modDef2074.defaultRules.lheading;
+let heading = _modDef2074.defaultRules.heading;
+let link = _modDef2074.defaultRules.link;
+let image = _modDef2074.defaultRules.image;
+let list = _modDef2074.defaultRules.list;
+let blockQuote = _modDef2074.defaultRules.blockQuote;
+let paragraph = _modDef2074.defaultRules.paragraph;
 const re10 = /\{(.+?)}/;
 const re11 = /^\$(\w+?)\$/;
 const size = fn(2);
@@ -180,14 +180,14 @@ export default {
         num = 1;
       }
       obj.level = num;
-      obj.content = _modDef2073.parseInline(arg1, formatted, arg2);
+      obj.content = _modDef2074.parseInline(arg1, formatted, arg2);
       return obj;
     };
     if (typeof require("utils/ChangeLogUtils").customRules.lheading === "function") {
-      const customRules = tmp3(8515).customRules;
+      const customRules = tmp3(8530).customRules;
       lheading = customRules.lheading(arg0);
     } else {
-      lheading = tmp3(8515).customRules.lheading;
+      lheading = tmp3(8530).customRules.lheading;
     }
     const obj3 = { lheading: null };
     const merged2 = Object.assign(lheading);
@@ -198,7 +198,7 @@ export default {
   getMessageRules(arg0) {
     const obj2 = {};
     const merged = Object.assign(defaultRules(arg0));
-    const merged1 = Object.assign(_modDef2073.defaultRules.newline);
+    const merged1 = Object.assign(_modDef2074.defaultRules.newline);
     obj2.newline = {};
     obj2.text = MarkupTextRuleDefault;
     obj2.list = MarkupListRuleDefault;

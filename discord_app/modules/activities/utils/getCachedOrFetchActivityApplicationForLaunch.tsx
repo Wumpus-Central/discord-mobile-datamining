@@ -1,11 +1,11 @@
-// === Module 12175: getCachedOrFetchActivityApplicationForLaunch ===
+// === Module 12210: getCachedOrFetchActivityApplicationForLaunch ===
 
-// Module 12175 (getCachedOrFetchActivityApplicationForLaunch)
-import fetchShelf from "fetchShelf" /* 9894 */;
+// Module 12210 (getCachedOrFetchActivityApplicationForLaunch)
+import fetchShelf from "fetchShelf" /* 9910 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 
 require = fn;
 let closure_7 = async function _getCachedOrFetchActivityApplicationForLaunch() {

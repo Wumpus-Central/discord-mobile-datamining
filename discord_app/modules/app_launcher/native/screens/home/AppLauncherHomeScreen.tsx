@@ -1,50 +1,50 @@
-// === Module 12977: AppLauncherHomeScreen ===
+// === Module 13002: AppLauncherHomeScreen ===
 
-// Module 12977 (AppLauncherHomeScreen)
+// Module 13002 (AppLauncherHomeScreen)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import dismissible_content from "dismissible_content" /* 5021 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5221 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7272 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8253 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9044 */;
-import native from "native" /* 9100 */;
-import fetchShelf from "fetchShelf" /* 9894 */;
-import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 9901 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10886 */;
-import MessagePreviewParagraph from "MessagePreviewParagraph" /* 10894 */;
-import AppLauncherContext from "AppLauncherContext" /* 12128 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12129 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12158 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12936 */;
-import FrecencySection from "FrecencySection" /* 12937 */;
-import EntityBorderAppIconDefault from "EntityBorderAppIcon" /* 12941 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12943 */;
-import ApplicationDirectoryActionCreators from "ApplicationDirectoryActionCreators" /* 12958 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 12978 */;
-import HeroMedia from "HeroMedia" /* 12979 */;
-import BrokenImageDefault from "BrokenImage" /* 12980 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 12981 */;
-import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 12983 */;
-import AppLauncherOnboardingActionCreators from "AppLauncherOnboardingActionCreators" /* 12994 */;
-import ExpandableList from "ExpandableList" /* 13003 */;
-import InThisServerSection from "InThisServerSection" /* 13005 */;
-import ApplicationDirectoryCollectionType from "ApplicationDirectoryCollectionType" /* 13017 */;
-import ApplicationCollectionFlags from "ApplicationCollectionFlags" /* 13020 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import dismissible_content from "dismissible_content" /* 5036 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5235 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7286 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9060 */;
+import native from "native" /* 9116 */;
+import fetchShelf from "fetchShelf" /* 9910 */;
+import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 9917 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10904 */;
+import MessagePreviewParagraph from "MessagePreviewParagraph" /* 10912 */;
+import AppLauncherContext from "AppLauncherContext" /* 12163 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12164 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12193 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12961 */;
+import FrecencySection from "FrecencySection" /* 12962 */;
+import EntityBorderAppIconDefault from "EntityBorderAppIcon" /* 12966 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12968 */;
+import ApplicationDirectoryActionCreators from "ApplicationDirectoryActionCreators" /* 12983 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13003 */;
+import HeroMedia from "HeroMedia" /* 13004 */;
+import BrokenImageDefault from "BrokenImage" /* 13005 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13006 */;
+import AppLauncherHomeTypes from "AppLauncherHomeTypes" /* 13008 */;
+import AppLauncherOnboardingActionCreators from "AppLauncherOnboardingActionCreators" /* 13019 */;
+import ExpandableList from "ExpandableList" /* 13028 */;
+import InThisServerSection from "InThisServerSection" /* 13030 */;
+import ApplicationDirectoryCollectionType from "ApplicationDirectoryCollectionType" /* 13042 */;
+import ApplicationCollectionFlags from "ApplicationCollectionFlags" /* 13045 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import DevSettingsStore from "DevSettingsStore" /* 5714 */;
-import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 12960 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 12929 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import DevSettingsStore from "DevSettingsStore" /* 5728 */;
+import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 12985 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 12954 */;
 
 require = fn;
 function AppRowLabel(renderedName) {
@@ -164,7 +164,7 @@ function ActivityRow(section) {
   let tmp5 = null != applicationIconSource;
   if (tmp5) {
     let obj3 = { iconSource: applicationIconSource };
-    tmp5 = closure_19(onPress(12941), obj3);
+    tmp5 = closure_19(onPress(12966), obj3);
   }
   items = [section];
   const items1 = [section, onPress];
@@ -184,7 +184,7 @@ function ActivityRow(section) {
   const callback = noop.useCallback(() => {
     onPress(section);
   }, items1);
-  return closure_19(section(6803).TableRow, { icon: tmp5, label: section.application.name, subLabel: memo, subLabelLineClamp: 1, start: flag, end: flag2, arrow: true, onPress: callback });
+  return closure_19(section(6817).TableRow, { icon: tmp5, label: section.application.name, subLabel: memo, subLabelLineClamp: 1, start: flag, end: flag2, arrow: true, onPress: callback });
 }
 function ActivityItemTuple(arg0) {
   ({ context, sectionName, onPress, usesHandleActivityItemSelected, onActivityItemSelected, shelfItem2, entrypoint, containerWidth } = arg0);
@@ -193,7 +193,7 @@ function ActivityItemTuple(arg0) {
   items = [containerWidth];
   let size = noop.useMemo(() => {
     if (null == containerWidth) {
-      return { width: "fill", height: "AnalyticEvents" };
+      return { width: "find", height: "AnalyticEvents" };
     } else {
       const tmp5 = roundToNearestPixelDefault(tmp / 2 - DEFAULT_CONTENT_PADDING - 6);
       const size = { width: tmp5, height: roundToNearestPixelDefault(tmp5 / c22) };
@@ -328,7 +328,7 @@ function RecommendationItemTuple(isLastTuple) {
   const items1 = [containerWidth, num];
   styles = noop.useMemo(() => {
     if (null == containerWidth) {
-      return { width: "fill", height: "AnalyticEvents" };
+      return { width: "find", height: "AnalyticEvents" };
     } else {
       const tmp6 = roundToNearestPixelDefault((tmp - 2 * DEFAULT_CONTENT_PADDING - 12 * (2 - 1)) / 2);
       const size = { width: tmp6, height: roundToNearestPixelDefault(tmp6 / c22) };
@@ -491,20 +491,20 @@ function getRecommendationItemsWithViewAll(found1, in_this_server, stringResult)
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, StyleSheet } = get_ActivityIndicator);
-const ApplicationCommandIndexStore = fn(9902);
+const ApplicationCommandIndexStore = fn(9918);
 ({ useContextIndexState: closure_8, useUserIndexState: closure_9 } = ApplicationCommandIndexStore);
-const AppLauncherNativeConstants = fn(1504);
+const AppLauncherNativeConstants = fn(1505);
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 let closure_15 = AppLauncherNativeConstants.FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_16, Permissions: closure_17 } = Constants);
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20, Fragment: closure_21 } = jsxProd);
 let c22 = 1.7777777777777777;
 let closure_23 = [];
-const APP_LAUNCHER_IN_TEXT = fn(12971).ApplicationCollectionSurface.APP_LAUNCHER_IN_TEXT;
-const createStyles = fn(5189);
+const APP_LAUNCHER_IN_TEXT = fn(12996).ApplicationCollectionSurface.APP_LAUNCHER_IN_TEXT;
+const createStyles = fn(5204);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, flex: 1 }, topBackgroundFill: null, sectionHeader: null, list: null, searchBarContainer: null, divider: null, appRowLabelWithPromotedContainer: null, appRowLabelWithPromotedTextContainer: null, promotedLabel: null, activityItemContainer: null, activityImageContainer: null, activityDetailsContainer: null, activityItemTupleContainer: null, activityItemTupleShelfItemContainer: null, activityItemImage: null, submittingOverlay: null };
 let rect = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, position: "absolute", top: -16, left: 0, right: 0, height: 16 };
 obj2.topBackgroundFill = rect;
@@ -747,7 +747,7 @@ export default function AppLauncherHomeScreen(route) {
         if (arr.length % 2 === 1) {
           const obj2 = { type: null, shelfItem1: null, shelfItem2: null, sectionName: "activities", shelfItem1SectionPosition: null, shelfItem2SectionPosition: null, sectionOverallPosition: 0, isLastTuple: false };
           const diff1 = arr.length - 1;
-          obj2.type = tmp8(12983).AppLauncherHomeListItemType.SHELF_ITEM_TUPLE;
+          obj2.type = tmp8(13008).AppLauncherHomeListItemType.SHELF_ITEM_TUPLE;
           obj2.shelfItem1 = arr[arr.length - 1];
           obj2.shelfItem2 = undefined;
           obj2.shelfItem1SectionPosition = diff1;
@@ -755,7 +755,7 @@ export default function AppLauncherHomeScreen(route) {
           items.push(obj2);
         }
         items[items.length - 1].isLastTuple = true;
-        const obj5 = { type: tmp8(12983).AppLauncherHomeListItemType.SECTION_HEADER, section: null, sectionName: "activities", numItems: null, numVisibleItems: null };
+        const obj5 = { type: tmp8(13008).AppLauncherHomeListItemType.SECTION_HEADER, section: null, sectionName: "activities", numItems: null, numVisibleItems: null };
         const intl = tmp8(1113).intl;
         obj5.section = intl.string(tmp8(1113).t.aeuOoh);
         ({ length: obj3.numItems, length: obj3.numVisibleItems } = arr);
@@ -909,15 +909,15 @@ export default function AppLauncherHomeScreen(route) {
           obj.numVisibleItems = bound;
           items.push(obj);
           const mapped = application_directory_collection_items.map((type, sectionPosition) => {
-            if (type.type === found1(12161).ApplicationDirectoryCollectionItemType.APPLICATION) {
+            if (type.type === found1(12196).ApplicationDirectoryCollectionItemType.APPLICATION) {
               let collectionItemAssetUrl;
               if (tmp4) {
                 ({ id: obj2.itemId, image_hash: obj2.hash } = type);
-                collectionItemAssetUrl = found1(13018).getCollectionItemAssetUrl({ itemId: null, hash: null });
+                collectionItemAssetUrl = found1(13043).getCollectionItemAssetUrl({ itemId: null, hash: null });
                 const obj = { itemId: null, hash: null };
-                const tmpResult = found1(13018);
+                const tmpResult = found1(13043);
               }
-              const obj3 = { application: type.application, showsPromoted: found1(1407).hasFlag(type.flags, found1(13019).ApplicationCollectionItemFlags.PROMOTED), overrideImageUrl: collectionItemAssetUrl, sectionPosition };
+              const obj3 = { application: type.application, showsPromoted: found1(1407).hasFlag(type.flags, found1(13044).ApplicationCollectionItemFlags.PROMOTED), overrideImageUrl: collectionItemAssetUrl, sectionPosition };
               return obj3;
             }
           });
@@ -937,8 +937,8 @@ export default function AppLauncherHomeScreen(route) {
         } else if (type === ApplicationDirectoryCollectionType.ApplicationDirectoryCollectionType.EXPANDABLE_LIST) {
           const prop = title.application_directory_collection_items;
           const mapped1 = prop.map((type) => {
-            if (type.type === found1(12161).ApplicationDirectoryCollectionItemType.APPLICATION) {
-              const obj = { application: type.application, showsPromoted: found1(1407).hasFlag(type.flags, found1(13019).ApplicationCollectionItemFlags.PROMOTED) };
+            if (type.type === found1(12196).ApplicationDirectoryCollectionItemType.APPLICATION) {
+              const obj = { application: type.application, showsPromoted: found1(1407).hasFlag(type.flags, found1(13044).ApplicationCollectionItemFlags.PROMOTED) };
               return obj;
             }
           });
@@ -1317,7 +1317,7 @@ export default function AppLauncherHomeScreen(route) {
       items: memo,
       onAppSelected: callback3,
       onViewAllSelected: function onViewAllInThisServer() {
-          const found = memo.find((type) => type.type === context(12983).AppLauncherHomeListItemType.VIEW_ALL);
+          const found = memo.find((type) => type.type === context(13008).AppLauncherHomeListItemType.VIEW_ALL);
           let mapped;
           if (found != null) {
             const applications = found.applications;
@@ -1326,7 +1326,7 @@ export default function AppLauncherHomeScreen(route) {
             }
           }
           if (null != mapped) {
-            const obj2 = { location: ApplicationCommandTypes.ApplicationCommandTriggerLocations.APP_LAUNCHER_HOME, navigation, context, sectionName: AppLauncherTypes.AppLauncherSectionName.APPS_IN_THIS_SERVER, applications: mapped, sectionItemType: FrecencySection.SectionItemType.APPS, commands: [], sectionDescriptors: mapped.map((item) => context(8251).getApplicationCommandSection(item)), title: null };
+            const obj2 = { location: ApplicationCommandTypes.ApplicationCommandTriggerLocations.APP_LAUNCHER_HOME, navigation, context, sectionName: AppLauncherTypes.AppLauncherSectionName.APPS_IN_THIS_SERVER, applications: mapped, sectionItemType: FrecencySection.SectionItemType.APPS, commands: [], sectionDescriptors: mapped.map((item) => context(8267).getApplicationCommandSection(item)), title: null };
             const intl = util.intl;
             obj2.title = intl.string(util.t.oJyzCu);
             const result = AppLauncherNativeUtils.handleViewAllSelected(obj2);

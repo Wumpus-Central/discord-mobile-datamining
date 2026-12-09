@@ -1,10 +1,10 @@
-// === Module 15972: utils/KeyboardUtils ===
+// === Module 15999: utils/KeyboardUtils ===
 
-// Module 15972 (utils/KeyboardUtils)
+// Module 15999 (utils/KeyboardUtils)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
-import keyCodeDefault from "keyCode" /* 15973 */;
-import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 15974 */;
+import keyCodeDefault from "keyCode" /* 16000 */;
+import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16001 */;
 import _slicedToArray from "module_32" /* 32 */;
 import apply_mod from "apply" /* 12 */;
 
@@ -190,7 +190,7 @@ function toPrettyKey(str) {
   }
   return str;
 }
-const KeyboardConstants = fn(9719);
+const KeyboardConstants = fn(9735);
 ({ KeyboardDeviceTypes: hasOwnProperty, LinuxKeyToCode } = KeyboardConstants);
 const MacosKeyToCode = KeyboardConstants.MacosKeyToCode;
 const WindowsKeyToCode = KeyboardConstants.WindowsKeyToCode;
@@ -484,7 +484,7 @@ export function toCombo(shortcut) {
     }
     const str2 = shortcut.replace(/numpad plus/i, "");
     const str4 = shortcut.replace(/numpad plus/i, "").replace(/NUMPAD \+/i, "numpad plus");
-    const parts = shortcut.replace(/numpad plus/i, "").replace(/NUMPAD \+/i, "numpad plus").replace(/mod/i, KEYBOARD_KEY(15975).modKey).split("+");
+    const parts = shortcut.replace(/numpad plus/i, "").replace(/NUMPAD \+/i, "numpad plus").replace(/mod/i, KEYBOARD_KEY(16002).modKey).split("+");
     const mapped = parts.map((item) => item.trim().replace("plus", "+"));
     return mapped.reduce((arr, item) => {
       const tmp3 = keyToCode((function toUglyKey(item) {

@@ -1,8 +1,8 @@
-// === Module 12185: selectAndWaitForVoiceChannelJoin ===
+// === Module 12220: selectAndWaitForVoiceChannelJoin ===
 
-// Module 12185 (selectAndWaitForVoiceChannelJoin)
+// Module 12220 (selectAndWaitForVoiceChannelJoin)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
 
 let closure_5 = async function _selectAndWaitForVoiceChannelJoin(arg0) {
   if (c6 === 2) {
@@ -41,7 +41,7 @@ let closure_5 = async function _selectAndWaitForVoiceChannelJoin(arg0) {
           closure_129_2 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

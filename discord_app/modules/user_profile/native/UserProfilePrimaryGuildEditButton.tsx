@@ -1,18 +1,18 @@
-// === Module 16495: UserProfilePrimaryGuildEditButton ===
+// === Module 16536: UserProfilePrimaryGuildEditButton ===
 
-// Module 16495 (UserProfilePrimaryGuildEditButton)
+// Module 16536 (UserProfilePrimaryGuildEditButton)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5075 */;
 
 require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8382).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8397).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { tag: { paddingHorizontal: 6, paddingVertical: 2, columnGap: 4, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED }, refreshTag: null, refreshName: null };
 let obj3 = { paddingHorizontal: 6, paddingVertical: 2, columnGap: 4, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
 obj2.refreshTag = { paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, columnGap: nativeDefault.space.PX_4, borderWidth: 1, borderRadius: nativeDefault.radii.sm, borderColor: nativeDefault.colors.BORDER_MUTED, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
@@ -108,7 +108,7 @@ export default function UserProfilePrimaryGuildEditButton(containerRef) {
       combined = "" + name + ", " + tag;
     }
     function handleOpenSelectPrimaryGuild() {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16497, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild, isUserProfileEditingRefresh });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16538, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild, isUserProfileEditingRefresh });
     }
     if (isUserProfileEditingRefresh) {
       const obj4 = { ref: containerRef.containerRef, children: null };

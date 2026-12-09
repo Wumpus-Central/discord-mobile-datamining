@@ -1,6 +1,6 @@
-// === Module 6893: RedesignCompat ===
+// === Module 6907: RedesignCompat ===
 
-// Module 6893 (RedesignCompat)
+// Module 6907 (RedesignCompat)
 import noop from "module_19" /* 19 */;
 
 const jsx = fn(21).jsx;

@@ -1,22 +1,22 @@
-// === Module 15674: UserProfileOverflowMenuItems ===
+// === Module 15703: UserProfileOverflowMenuItems ===
 
-// Module 15674 (UserProfileOverflowMenuItems)
+// Module 15703 (UserProfileOverflowMenuItems)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import ToastUtils from "ToastUtils" /* 5901 */;
-import ClipboardUtils from "ClipboardUtils" /* 7647 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7653 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7955 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7960 */;
-import ReportModals from "ReportModals" /* 8260 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13558 */;
-import BotReportChooser from "BotReportChooser" /* 15675 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ToastUtils from "ToastUtils" /* 5915 */;
+import ClipboardUtils from "ClipboardUtils" /* 7661 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7667 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7969 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7974 */;
+import ReportModals from "ReportModals" /* 8276 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13582 */;
+import BotReportChooser from "BotReportChooser" /* 15704 */;
 import Constants from "Constants" /* 1071 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11663 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11694 */;
 import size from "module_2" /* 2 */;
 
 ({ AnalyticEvents: c3, AVATAR_MAX_SIZE: closure_4, NOOP: hasOwnProperty } = Constants);
@@ -44,7 +44,7 @@ export function getIgnoreMenuItem(arg0, isBlocked) {
       obj.label = string(t.ytCpKs);
       obj.action = function action() {
         const obj = ActionSheetActionCreatorsDefault;
-        const tmp = asyncRequireImpl(11667, dependencyMap.paths);
+        const tmp = asyncRequireImpl(11698, dependencyMap.paths);
         obj.openLazy(tmp, metroImportDefault, {
           userId: user.id,
           channelId,
@@ -82,7 +82,7 @@ export function getBlockMenuItem(arg0, isBlocked) {
     obj.label = intl.string(util.t.l4Emac);
     obj.action = function action() {
       const obj = ActionSheetActionCreatorsDefault;
-      const tmp = asyncRequireImpl(11664, dependencyMap.paths);
+      const tmp = asyncRequireImpl(11695, dependencyMap.paths);
       obj.openLazy(tmp, timestampProducer, {
         userId: user.id,
         channelId,
@@ -112,7 +112,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
       constants({ action: "REPORT", analyticsLocations });
       if (user.bot) {
         const obj4 = ActionSheetActionCreatorsDefault;
-        const tmp18 = asyncRequireImpl(15675, dependencyMap.paths);
+        const tmp18 = asyncRequireImpl(15704, dependencyMap.paths);
         const obj5 = { user, entrypoint, contextualGuildId, contextualChannelId };
         obj4.openLazy(tmp18, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj5, "replaceAll");
       } else {

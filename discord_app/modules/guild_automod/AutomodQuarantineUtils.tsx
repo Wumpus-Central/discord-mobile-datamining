@@ -1,24 +1,24 @@
-// === Module 12454: AutomodQuarantineUtils ===
+// === Module 12490: AutomodQuarantineUtils ===
 
-// Module 12454 (AutomodQuarantineUtils)
+// Module 12490 (AutomodQuarantineUtils)
 import util from "util" /* 1113 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5127 */;
-import openUserSettings2 from "openUserSettings" /* 8211 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10382 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5142 */;
+import openUserSettings2 from "openUserSettings" /* 8227 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10395 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10380 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10393 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Constants = fn(1071);
 ({ Permissions: closure_9, UserSettingsSections: closure_10 } = Constants);
-const GuildMemberFlags = fn(5107).GuildMemberFlags;
+const GuildMemberFlags = fn(5122).GuildMemberFlags;
 let closure_12 = fn(1081).ProfileCustomizationSubsection;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_automod/AutomodQuarantineUtils.tsx");
@@ -45,7 +45,7 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
     if (closure_0 == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
-    const obj = { nick: "fill", bio: "AnalyticEvents" };
+    const obj = { nick: "find", bio: "AnalyticEvents" };
     let guild = GuildStore.getGuild(guildId);
     if (null != guild) {
       if (null != guildId) {

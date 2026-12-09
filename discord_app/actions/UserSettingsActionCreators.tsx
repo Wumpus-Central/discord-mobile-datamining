@@ -1,12 +1,12 @@
-// === Module 5579: UserSettingsActionCreators ===
+// === Module 5593: UserSettingsActionCreators ===
 
-// Module 5579 (UserSettingsActionCreators)
+// Module 5593 (UserSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
-import UserSettings from "UserSettings" /* 5013 */;
+import UserSettings from "UserSettings" /* 5028 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5213 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5228 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
@@ -79,7 +79,7 @@ export default {
               return obj4;
             } else if (tmp3) {
               dependencyMap = 1;
-              const PreloadedUserSettingsActionCreators = tmp3(5018).PreloadedUserSettingsActionCreators;
+              const PreloadedUserSettingsActionCreators = tmp3(5033).PreloadedUserSettingsActionCreators;
               v2 = 2;
               c3 = 1;
               const obj5 = {
@@ -107,7 +107,7 @@ export default {
                           if (gradientPreset != null) {
                             id = gradientPreset.id;
                           }
-                          const ClientThemeSettings = tmp4(5013).ClientThemeSettings;
+                          const ClientThemeSettings = tmp4(5028).ClientThemeSettings;
                           const setting = ClientThemeSettings.getSetting();
                           let prop;
                           if (setting != null) {
@@ -128,7 +128,7 @@ export default {
                           }
                           obj6.customUserThemeSettings = tmp17;
                           arg0.clientThemeSettings = obj6;
-                        }, tmp3(5018).UserSettingsDelay.INFREQUENT_USER_ACTION),
+                        }, tmp3(5033).UserSettingsDelay.INFREQUENT_USER_ACTION),
                 done: false
               };
               return obj5;
@@ -159,10 +159,10 @@ export default {
               id = gradientPreset.id;
             }
             const obj8 = { backgroundGradientPresetId: id, customUserThemeSettings: null };
-            let ClientThemeSettings = tmp3(5013).ClientThemeSettings;
+            let ClientThemeSettings = tmp3(5028).ClientThemeSettings;
             obj8.customUserThemeSettings = ClientThemeSettings.getSetting().customUserThemeSettings;
             obj7.clientThemeSettings = obj8;
-            const DeveloperMode = tmp3(5013).DeveloperMode;
+            const DeveloperMode = tmp3(5028).DeveloperMode;
             obj7.developerMode = DeveloperMode.getSetting();
           }
           const obj9 = { type: "SELECTIVELY_SYNCED_USER_SETTINGS_UPDATE", changes: null };

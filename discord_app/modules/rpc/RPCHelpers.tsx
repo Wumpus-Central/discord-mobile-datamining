@@ -1,31 +1,31 @@
-// === Module 14256: RPCHelpers ===
+// === Module 14280: RPCHelpers ===
 
-// Module 14256 (RPCHelpers)
+// Module 14280 (RPCHelpers)
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import UrlDefault from "Url" /* 1384 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5388 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5827 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
-import transformUserDefault from "transformUser" /* 7735 */;
-import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7736 */;
-import RPCErrorDefault from "RPCError" /* 7737 */;
-import transformMessage from "transformMessage" /* 14257 */;
-import LeakyBucketDefault from "LeakyBucket" /* 14259 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5402 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6026 */;
+import transformUserDefault from "transformUser" /* 7749 */;
+import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7750 */;
+import RPCErrorDefault from "RPCError" /* 7751 */;
+import transformMessage from "transformMessage" /* 14281 */;
+import LeakyBucketDefault from "LeakyBucket" /* 14283 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import MessageStore from "MessageStore" /* 6117 */;
-import PresenceStore from "PresenceStore" /* 5572 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import MessageStore from "MessageStore" /* 6131 */;
+import PresenceStore from "PresenceStore" /* 5586 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 import URLUtils from "URLUtils" /* 1382 */;
 import "RegexUtils";
-import RegexUtils from "RegexUtils" /* 5757 */;
+import RegexUtils from "RegexUtils" /* 5771 */;
 
 require = fn;
 function validateOrigin(arg0) {
@@ -244,8 +244,8 @@ let closure_28 = async function _processSocketThrottlers(arg0) {
     }
   }
 };
-const GUILD_VOCAL_CHANNEL_TYPES = fn(5042).GUILD_VOCAL_CHANNEL_TYPES;
-let Constants = fn(5869);
+const GUILD_VOCAL_CHANNEL_TYPES = fn(5057).GUILD_VOCAL_CHANNEL_TYPES;
+let Constants = fn(5883);
 ({ RPC_LOCAL_SCOPE: map1, TransportTypes: closure_14 } = Constants);
 Constants = fn(1071);
 ({ ActivityActionTypes: closure_15, ChannelTypes: closure_16, Endpoints: closure_17, MAX_MESSAGES_PER_CHANNEL: closure_18, RPCCloseCodes: closure_19, RPCErrors: closure_20, RTCConnectionStates: closure_21 } = Constants);
@@ -417,10 +417,10 @@ export function transformChannel(channel, result, arg2) {
           const error = new Error("Invalid user id: " + userId);
           throw error;
         } else {
-          const obj = { nick: closure_1(5806).getName(dependencyMap, id.id, user), mute: MediaEngineStore.isLocalMute(user.id), volume: MediaEngineStore.getLocalVolume(user.id), pan: MediaEngineStore.getLocalPan(user.id), voice_state: null, user: null };
+          const obj = { nick: closure_1(5820).getName(dependencyMap, id.id, user), mute: MediaEngineStore.isLocalMute(user.id), volume: MediaEngineStore.getLocalVolume(user.id), pan: MediaEngineStore.getLocalPan(user.id), voice_state: null, user: null };
           const obj3 = { mute, deaf, self_mute: selfMute, self_deaf: selfDeaf, suppress };
           obj.voice_state = obj3;
-          obj.user = closure_1(7735)(user);
+          obj.user = closure_1(7749)(user);
           return obj;
         }
       });

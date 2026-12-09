@@ -1,9 +1,9 @@
-// === Module 19082: MediaKeyboardAccessoriesContainer ===
+// === Module 19132: MediaKeyboardAccessoriesContainer ===
 
-// Module 19082 (MediaKeyboardAccessoriesContainer)
-import _modDef1658 from "module_1658" /* 1658 */;
+// Module 19132 (MediaKeyboardAccessoriesContainer)
+import _modDef1659 from "module_1659" /* 1659 */;
 import noop from "module_19" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 10872 */;
+import NativeMenuStore from "NativeMenuStore" /* 10890 */;
 
 const require = globalThis.__r;
 
@@ -11,7 +11,7 @@ const require = fn;
 let jsx = fn(21).jsx;
 const PlatformUtils = fn(1381);
 let closure_6 = PlatformUtils.isAndroid();
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj3 = { androidContainer: { flex: 1 }, iosContainer: null };
 let merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
 obj3.iosContainer = {};
@@ -32,7 +32,7 @@ export default function MediaKeyboardAccessoriesContainer(arg0) {
     return obj;
   }, items);
   noop.useRef(false);
-  const sharedValue = require("module_1658").useSharedValue(false);
+  const sharedValue = require("module_1659").useSharedValue(false);
   const items1 = [sharedValue];
   const callback = noop.useCallback(() => {
     if (!_undefined.current) {
@@ -40,9 +40,9 @@ export default function MediaKeyboardAccessoriesContainer(arg0) {
       const result = _undefined2.set(true);
     }
   }, items1);
-  let obj = require("module_1658");
+  let obj = require("module_1659");
   const tmp3 = _require;
-  const items2 = [closure_8, animateOnMount, sharedValue, animatedIndex, initialPosition, animatedPosition, require("module_1658").interpolate, c6];
+  const items2 = [closure_8, animateOnMount, sharedValue, animatedIndex, initialPosition, animatedPosition, require("module_1659").interpolate, c6];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -91,8 +91,8 @@ export default function MediaKeyboardAccessoriesContainer(arg0) {
   MediaKeyboardAccessoriesContainerTsx1.__closure = items3;
   MediaKeyboardAccessoriesContainerTsx1.__workletHash = 1441834817653;
   MediaKeyboardAccessoriesContainerTsx1.__initData = tmp7;
-  const animatedStyle = require("module_1658").useAnimatedStyle(MediaKeyboardAccessoriesContainerTsx1);
-  let obj2 = require("module_1658");
+  const animatedStyle = require("module_1659").useAnimatedStyle(MediaKeyboardAccessoriesContainerTsx1);
+  let obj2 = require("module_1659");
   const items4 = [c4];
   const stateFromStores = tmp3(504).useStateFromStores(items4, () => _undefined3.isOpen());
   let str;
@@ -102,5 +102,5 @@ export default function MediaKeyboardAccessoriesContainer(arg0) {
   let obj3 = { importantForAccessibility: str, style: null, onLayout: callback, pointerEvents: "box-none", children };
   const items5 = [memo, animatedStyle];
   obj3.style = items5;
-  return jsx(_modDef1658.View, obj3);
+  return jsx(_modDef1659.View, obj3);
 };

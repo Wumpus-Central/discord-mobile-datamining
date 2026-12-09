@@ -1,17 +1,17 @@
-// === Module 13892: GiftingPostPurchaseSection ===
+// === Module 13916: GiftingPostPurchaseSection ===
 
-// Module 13892 (GiftingPostPurchaseSection)
+// Module 13916 (GiftingPostPurchaseSection)
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ClockIcon from "ClockIcon" /* 5929 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10440 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13521 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13694 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ClockIcon from "ClockIcon" /* 5943 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10453 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13545 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13718 */;
 import noop from "module_19" /* 19 */;
 
-const ChevronSmallDownIcon2 = ICON_SUBTLE(12852);
-const ChevronSmallUpIcon = ICON_SUBTLE(13893);
+const ChevronSmallDownIcon2 = ICON_SUBTLE(12878);
+const ChevronSmallUpIcon = ICON_SUBTLE(13917);
 require = fn;
 function ProgressRing(iconUrl) {
   iconUrl = iconUrl.iconUrl;
@@ -41,7 +41,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 let c9 = 50;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { card: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, overflow: "hidden" }, header: null, headerWithContent: null, headerContent: null, ring: null, ringLayer: null, ringTrack: null, ringFill: null, timeRemaining: null, clockIcon: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, overflow: "hidden" };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12 };
@@ -130,11 +130,11 @@ export default function GiftingPostPurchaseSection(id) {
     const items5 = [tmp14Result6, ];
     if (tmp14Result7) {
       const obj10 = { entering, exiting, children };
-      tmp14Result7 = timestampProducer(_modDef1658.View, obj10);
+      tmp14Result7 = timestampProducer(_modDef1659.View, obj10);
     }
     items5[1] = tmp14Result7;
     obj6.children = items5;
-    return metroImportDefault(_modDef1658.View, obj6);
+    return metroImportDefault(_modDef1659.View, obj6);
   } else {
     if (isExpanded) {
       let ChevronSmallDownIcon = ChevronSmallUpIcon.ChevronSmallUpIcon;

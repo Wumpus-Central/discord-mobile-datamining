@@ -1,12 +1,12 @@
-// === Module 14143: GiftCodeRow ===
+// === Module 14167: GiftCodeRow ===
 
-// Module 14143 (GiftCodeRow)
+// Module 14167 (GiftCodeRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5939 */;
-import showShareActionSheet from "showShareActionSheet" /* 8946 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11752 */;
-import copyGiftCodeDefault from "copyGiftCode" /* 14144 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5953 */;
+import showShareActionSheet from "showShareActionSheet" /* 8962 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11784 */;
+import copyGiftCodeDefault from "copyGiftCode" /* 14168 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticsSections = fn(1071).AnalyticsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { giftCodeRow: { paddingHorizontal: 16 }, giftCodeRowLegacy: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, giftCodeShare: null, giftCodeInput: null, giftCodeInputContent: null, giftCodeShareButton: null, codeText: null, subTextRow: null, expiryText: null, revokeHint: null, firstRow: null, buttonContainer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.giftCodeShare = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginVertical: 8, padding: 8, borderRadius: nativeDefault.radii.xs, borderWidth: StyleSheet.hairlineWidth, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
@@ -122,7 +122,7 @@ prototype["render"] = function render() {
       const obj11 = { hours: null, revokeHook: null };
       const expiresAt2 = diff.expiresAt;
       diff = expiresAt2.diff;
-      diffResult = diff(require("module_2174")(), "h");
+      diffResult = diff(require("module_2175")(), "h");
       obj11.hours = diffResult;
       obj11.revokeHook = function revokeHook(children, arg1) {
         const obj = {
@@ -143,7 +143,7 @@ prototype["render"] = function render() {
     } else {
       const obj12 = { hours: null };
       const expiresAt = diff.expiresAt;
-      obj12.hours = expiresAt.diff(require("module_2174")(), "h");
+      obj12.hours = expiresAt.diff(require("module_2175")(), "h");
       formatResult = format(t.ltVZcJ, obj12);
     }
     t = { variant: "body-xs/normal", color: "text-subtle", children: formatResult };
@@ -151,7 +151,7 @@ prototype["render"] = function render() {
   }
   const obj5 = require("GiftCodeUtils");
 };
-GiftCodeRow.contextType = fn(5250).ThemeContext;
+GiftCodeRow.contextType = fn(5264).ThemeContext;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/gifting/native/GiftCodeRow.tsx");
 

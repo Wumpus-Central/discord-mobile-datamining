@@ -1,11 +1,11 @@
-// === Module 5123: JoinedThreadsStore ===
+// === Module 5138: JoinedThreadsStore ===
 
-// Module 5123 (JoinedThreadsStore)
+// Module 5138 (JoinedThreadsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import MuteTimersDefault from "MuteTimers" /* 5124 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import MuteTimersDefault from "MuteTimers" /* 5139 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -270,7 +270,7 @@ obj = {
       if (null === guildId) {
         tmp3 = tmp5;
       } else if (isJoining) {
-        obj = { threadId: id, guildId, flags: 0, muted: true, muteConfig: { end_time: "isArray" }, joinTimestamp: null };
+        obj = { threadId: id, guildId, flags: 0, muted: true, muteConfig: { end_time: "guild" }, joinTimestamp: null };
         const _Date = Date;
         const date = new Date();
         guildId = date;

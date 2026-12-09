@@ -1,6 +1,6 @@
-// === Module 5818: rules ===
+// === Module 5832: rules ===
 
-// Module 5818 (rules)
+// Module 5832 (rules)
 import _mod1198 from "module_1198" /* 1198 */;
 import wrappers from "wrappers" /* 1228 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -568,7 +568,7 @@ class Filter$Type extends MessageType3 {
 }
 const prototype3 = Filter$Type.prototype;
 prototype3["create"] = function create(partialSettings) {
-  obj = { filter: { oneofKind: "isArray" }, negate: false };
+  obj = { filter: { oneofKind: "guild" }, negate: false };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -1598,7 +1598,7 @@ class ClientLocation_Location$Type extends MessageType13 {
 }
 const prototype13 = ClientLocation_Location$Type.prototype;
 prototype13["create"] = function create(partialSettings) {
-  obj = { location: { oneofKind: "isArray" } };
+  obj = { location: { oneofKind: "guild" } };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {

@@ -1,7 +1,7 @@
-// === Module 16435: PlainTextExperiment ===
+// === Module 16462: PlainTextExperiment ===
 
-// Module 16435 (PlainTextExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 16462 (PlainTextExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-07-react-native-plain-text", kind: "user", defaultConfig: { enabled: false }, variations: null };

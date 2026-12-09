@@ -1,15 +1,15 @@
-// === Module 16769: ExplicitMediaFiltersGuildsSetting ===
+// === Module 16807: ExplicitMediaFiltersGuildsSetting ===
 
-// Module 16769 (ExplicitMediaFiltersGuildsSetting)
+// Module 16807 (ExplicitMediaFiltersGuildsSetting)
 import util from "util" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8277 */;
-import useUserIsTeen from "useUserIsTeen" /* 8282 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8605 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16764 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16765 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8293 */;
+import useUserIsTeen from "useUserIsTeen" /* 8298 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8620 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16802 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16803 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

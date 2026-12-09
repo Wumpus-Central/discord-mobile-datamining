@@ -1,10 +1,10 @@
-// === Module 19955: VoiceChannelAppHeaderButtons ===
+// === Module 20016: VoiceChannelAppHeaderButtons ===
 
-// Module 19955 (VoiceChannelAppHeaderButtons)
-import _modDef4438 from "module_4438" /* 4438 */;
-import _modDef13769 from "module_13769" /* 13769 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13772 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19896 */;
+// Module 20016 (VoiceChannelAppHeaderButtons)
+import _modDef4443 from "module_4443" /* 4443 */;
+import _modDef13793 from "module_13793" /* 13793 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13796 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 19958 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,20 +16,20 @@ const result = size.fileFinishedImporting("modules/voice_channel_apps/native/Voi
 export default function VoiceChannelAppHeaderButtons(arg0) {
   ({ channel, inCall } = arg0);
   let id;
-  const voiceChannelAppAvailable = id(19956).useVoiceChannelAppAvailable(channel, inCall);
-  const obj = id(19956);
-  const voiceChannelAppOpen = id(19956).useVoiceChannelAppOpen(channel, inCall);
-  const obj2 = id(19956);
-  const voiceChannelAppVisible = id(19956).useVoiceChannelAppVisible(channel);
+  const voiceChannelAppAvailable = id(20017).useVoiceChannelAppAvailable(channel, inCall);
+  const obj = id(20017);
+  const voiceChannelAppOpen = id(20017).useVoiceChannelAppOpen(channel, inCall);
+  const obj2 = id(20017);
+  const voiceChannelAppVisible = id(20017).useVoiceChannelAppVisible(channel);
   id = channel.id;
   let tmp7Result = null;
   if (voiceChannelAppAvailable) {
-    const obj4 = { icon: importDefault(voiceChannelAppVisible ? 17879 : 6706), accessibilityLabel: null, onPress: null };
+    const obj4 = { icon: importDefault(voiceChannelAppVisible ? 17901 : 6720), accessibilityLabel: null, onPress: null };
     const intl = tmp(1113).intl;
     if (voiceChannelAppVisible) {
       let ZtYyOx = tmp(1113).t["3jrUBj"];
     } else {
-      ZtYyOx = _modDef4438.ZtYyOx;
+      ZtYyOx = _modDef4443.ZtYyOx;
     }
     obj4.accessibilityLabel = intl.string(ZtYyOx);
     obj4.onPress = function onPress() {
@@ -38,9 +38,9 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
     items = [closure_3(VoicePanelIconButtonDefault, obj4), ];
     let tmp9Result = null;
     if (voiceChannelAppOpen) {
-      const obj5 = { icon: _modDef13769, accessibilityLabel: null, onPress: null };
+      const obj5 = { icon: _modDef13793, accessibilityLabel: null, onPress: null };
       const intl2 = tmp(1113).intl;
-      obj5.accessibilityLabel = intl2.string(_modDef4438["D+wwh8"]);
+      obj5.accessibilityLabel = intl2.string(_modDef4443["D+wwh8"]);
       obj5.onPress = function onPress() {
         return VoiceChannelAppActionCreators.closeVoiceChannelApp(id);
       };

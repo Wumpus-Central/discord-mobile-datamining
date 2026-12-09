@@ -1,10 +1,10 @@
-// === Module 11763: useFetchCollectiblesProduct ===
+// === Module 11795: useFetchCollectiblesProduct ===
 
-// Module 11763 (useFetchCollectiblesProduct)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8288 */;
+// Module 11795 (useFetchCollectiblesProduct)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8304 */;
 import _slicedToArray from "module_32" /* 32 */;
-import SKUStore from "SKUStore" /* 6577 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8289 */;
+import SKUStore from "SKUStore" /* 6591 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8305 */;
 
 const require = globalThis.__r;
 
@@ -47,7 +47,7 @@ export function useFetchCollectiblesProduct(skuId, includeBundles) {
     if (product != null) {
       type = product.type;
     }
-    tmp10 = type === tmp(2117).CollectiblesItemType.BUNDLE;
+    tmp10 = type === tmp(2118).CollectiblesItemType.BUNDLE;
   }
   if (tmp10) {
     tmp10 = 0 === product.items.length;

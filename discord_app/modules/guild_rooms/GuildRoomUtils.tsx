@@ -1,10 +1,10 @@
-// === Module 11924: GuildRoomUtils ===
+// === Module 11959: GuildRoomUtils ===
 
-// Module 11924 (GuildRoomUtils)
-import GuildRoomTypes from "GuildRoomTypes" /* 11922 */;
-import GuildRoomSeats from "GuildRoomSeats" /* 11923 */;
-import GuildRoomBackgrounds from "GuildRoomBackgrounds" /* 11926 */;
-import GuildRoomStore from "GuildRoomStore" /* 11921 */;
+// Module 11959 (GuildRoomUtils)
+import GuildRoomTypes from "GuildRoomTypes" /* 11957 */;
+import GuildRoomSeats from "GuildRoomSeats" /* 11958 */;
+import GuildRoomBackgrounds from "GuildRoomBackgrounds" /* 11961 */;
+import GuildRoomStore from "GuildRoomStore" /* 11956 */;
 
 require = fn;
 function serverGuildRoomObjectToClient(object_type) {
@@ -37,7 +37,7 @@ function serverGuildRoomObjectToClient(object_type) {
   }
   return obj8;
 }
-let closure_3 = fn(11925).GUILD_ROOM_BACKGROUND_CONFIG;
+let closure_3 = fn(11960).GUILD_ROOM_BACKGROUND_CONFIG;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_rooms/GuildRoomUtils.tsx");
 

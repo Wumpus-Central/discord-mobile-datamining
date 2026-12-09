@@ -1,19 +1,19 @@
-// === Module 19922: usePIPAvoidanceSpecs ===
+// === Module 19984: usePIPAvoidanceSpecs ===
 
-// Module 19922 (usePIPAvoidanceSpecs)
+// Module 19984 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5702 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9885 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11592 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11595 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11598 */;
-import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11600 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18910 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 19730 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 19864 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 19865 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import useToken from "useToken" /* 5716 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9901 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11619 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11622 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11625 */;
+import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11627 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18960 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 19785 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 19926 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 19927 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
@@ -25,7 +25,7 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/pip/usePIP
 
 export default function usePIPAvoidanceSpecs(arg0) {
   ({ mode, controlsSpecs, safeArea, dockHeight } = arg0);
-  const sharedValue = _mod1658.useSharedValue({ top: 0, bottom: 0 });
+  const sharedValue = _mod1659.useSharedValue({ top: 0, bottom: 0 });
   const tmp5 = useAnimatedKeyboardHeightDefault();
   let tmp6 = useScreenNameSharedValueDefault();
   const token = useToken.useToken(nativeDefault.modules.mobile.VOICE_PANEL_GUTTER);
@@ -96,6 +96,6 @@ export default function usePIPAvoidanceSpecs(arg0) {
   usePIPAvoidanceSpecsTsx2.__closure = items3;
   usePIPAvoidanceSpecsTsx2.__workletHash = 1918666425620;
   usePIPAvoidanceSpecsTsx2.__initData = tmp15;
-  const animatedReaction = _mod1658.useAnimatedReaction(usePIPAvoidanceSpecsTsx1, usePIPAvoidanceSpecsTsx2);
+  const animatedReaction = _mod1659.useAnimatedReaction(usePIPAvoidanceSpecsTsx1, usePIPAvoidanceSpecsTsx2);
   return sharedValue;
 };

@@ -1,6 +1,6 @@
-// === Module 8287: FamilyCenterControlledSettingsStore ===
+// === Module 8303: FamilyCenterControlledSettingsStore ===
 
-// Module 8287 (FamilyCenterControlledSettingsStore)
+// Module 8303 (FamilyCenterControlledSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;

@@ -1,9 +1,9 @@
-// === Module 20159: CommonTriggerPointManager ===
+// === Module 20215: CommonTriggerPointManager ===
 
-// Module 20159 (CommonTriggerPointManager)
-import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 19709 */;
-import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 20160 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+// Module 20215 (CommonTriggerPointManager)
+import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 19764 */;
+import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 20216 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
 class CommonTriggerPointManager extends tmp2 {

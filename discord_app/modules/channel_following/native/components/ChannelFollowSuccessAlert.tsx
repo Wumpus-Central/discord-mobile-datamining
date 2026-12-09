@@ -1,20 +1,59 @@
-// === Module 11574: ChannelFollowSuccessAlert ===
+// === Module 11594: ChannelFollowSuccessAlert ===
 
-// Module 11574 (ChannelFollowSuccessAlert)
+// Module 11594 (ChannelFollowSuccessAlert)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import common_AlertDefault from "common/Alert" /* 5743 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import useThemeDefault from "useTheme" /* 5999 */;
+import common_AlertDefault from "common/Alert" /* 5757 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import _modDef11596 from "module_11596" /* 11596 */;
+import _modDef11598 from "module_11598" /* 11598 */;
+import _modDef11600 from "module_11600" /* 11600 */;
+import _modDef11602 from "module_11602" /* 11602 */;
+import _modDef11604 from "module_11604" /* 11604 */;
+import _modDef11606 from "module_11606" /* 11606 */;
 import noop from "module_19" /* 19 */;
+import metadata_mod from "module_11595" /* 11595 */;
+import metadata_mod from "module_11597" /* 11597 */;
+import metadata_mod from "module_11599" /* 11599 */;
+import metadata_mod from "module_11601" /* 11601 */;
+import metadata_mod from "module_11603" /* 11603 */;
+import metadata_mod from "module_11605" /* 11605 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-let items = [fn(11575), fn(11576), fn(11577)];
-let items1 = [fn(11578), fn(11579), fn(11580)];
+let metadata = metadata_mod;
+let obj = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+obj[3] = { uri: _modDef11596 };
+let items = [obj, , ];
+let metadata = metadata_mod;
+let obj3 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+let obj2 = { uri: _modDef11596 };
+obj3[3] = { uri: _modDef11598 };
+items[1] = obj3;
+let metadata = metadata_mod;
+let obj5 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+const obj4 = { uri: _modDef11598 };
+obj5[3] = { uri: _modDef11600 };
+items[2] = obj5;
+let metadata = metadata_mod;
+const obj7 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+const obj6 = { uri: _modDef11600 };
+obj7[3] = { uri: _modDef11602 };
+let items1 = [obj7, , ];
+let metadata = metadata_mod;
+const obj9 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+const obj8 = { uri: _modDef11602 };
+obj9[3] = { uri: _modDef11604 };
+items1[1] = obj9;
+let metadata = metadata_mod;
+const obj11 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
+const obj10 = { uri: _modDef11604 };
+obj11[3] = { uri: _modDef11606 };
+items1[2] = obj11;
 const items2 = [
   () => {
     const intl = util.intl;
@@ -57,8 +96,8 @@ const items2 = [
     return intl.string(util.t.jgC65t);
   }
 ];
-const createStyles = fn(5189);
-let closure_8 = createStyles.createStyles({ text: { marginTop: 16, lineHeight: 20, textAlign: "center" }, header: { textAlign: "center" }, image: { alignSelf: "center", marginTop: -72, marginBottom: 16, width: "100%", resizeMode: "contain" } });
+const createStyles = fn(5204);
+let closure_8 = createStyles.createStyles({ text: { marginTop: 16, lineHeight: 20, textAlign: "center" }, header: { textAlign: "center" }, image: { alignSelf: "center", marginTop: -72, marginBottom: 16, width: "100%", height: 120, resizeMode: "contain" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_following/native/components/ChannelFollowSuccessAlert.tsx");
 
@@ -73,13 +112,17 @@ export default function ChannelFollowSuccessAlert(arg0) {
   const tmp5Result = require("areHookInputsEqual");
   const stableMemo1 = require("areHookInputsEqual").useStableMemo(() => applyDefault.sample(items2), []);
   const obj2 = {};
-  const tmp5Result2 = require("areHookInputsEqual");
+  const tmp5Result3 = require("areHookInputsEqual");
   const merged = Object.assign(arg0);
   const intl = tmp5(1113).intl;
   obj2.confirmText = intl.string(require("util").t["+IrDzN"]);
-  items1 = [closure_3(FastImageDefault, { source: stableMemo, style: tmp.image }), , ];
-  const obj3 = { source: stableMemo, style: tmp.image };
+  const obj3 = { source: null, style: null };
   const tmp2Result = common_AlertDefault;
+  const tmp2Result2 = FastImageDefault;
+  obj3.source = require("assetHelpers").getAssetSource(stableMemo);
+  obj3.style = tmp.image;
+  items1 = [closure_3(tmp2Result2, obj3), , ];
+  const tmp5Result4 = require("assetHelpers");
   items1[1] = closure_3(require("Text/Text").Text, { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stableMemo1() });
   const obj5 = { style: tmp.text, variant: "body-md/medium", color: "text-muted", children: null };
   const intl2 = tmp5(1113).intl;

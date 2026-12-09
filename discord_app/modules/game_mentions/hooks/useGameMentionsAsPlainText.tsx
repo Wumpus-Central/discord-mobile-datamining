@@ -1,14 +1,14 @@
-// === Module 10569: useGameMentionsAsPlainText ===
+// === Module 10582: useGameMentionsAsPlainText ===
 
-// Module 10569 (useGameMentionsAsPlainText)
+// Module 10582 (useGameMentionsAsPlainText)
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2145 */;
+import GameStore from "GameStore" /* 2146 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ChannelAutocompleteConstants = fn(6677);
+const ChannelAutocompleteConstants = fn(6691);
 ({ extractGameMentionIds: hasOwnProperty, GAME_MENTION_RAW_RE_GLOBAL: closure_6 } = ChannelAutocompleteConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_mentions/hooks/useGameMentionsAsPlainText.tsx");

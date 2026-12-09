@@ -1,16 +1,16 @@
-// === Module 12958: ApplicationDirectoryActionCreators ===
+// === Module 12983: ApplicationDirectoryActionCreators ===
 
-// Module 12958 (ApplicationDirectoryActionCreators)
+// Module 12983 (ApplicationDirectoryActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5714 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import DevSettingsStore from "DevSettingsStore" /* 5728 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7615 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 12959 */;
-import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 12960 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 12955 */;
-import ApplicationDirectorySimilarApplicationsStore from "ApplicationDirectorySimilarApplicationsStore" /* 12961 */;
-import MyGuildApplicationsStore from "MyGuildApplicationsStore" /* 12962 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7629 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 12984 */;
+import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 12985 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 12980 */;
+import ApplicationDirectorySimilarApplicationsStore from "ApplicationDirectorySimilarApplicationsStore" /* 12986 */;
+import MyGuildApplicationsStore from "MyGuildApplicationsStore" /* 12987 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const require = globalThis.__r;
@@ -58,7 +58,7 @@ let closure_22 = async function _getApplication(arg0) {
           closure_131_7 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -232,7 +232,7 @@ let closure_24 = async function _getSimilarApplications(arg0) {
           closure_131_7 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -357,7 +357,7 @@ let closure_25 = async function _search(arg0) {
           closure_131_18 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -509,7 +509,7 @@ let closure_26 = async function _fetchCollections() {
           closure_129_7 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -698,11 +698,11 @@ let closure_27 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
     }
   }
 };
-fn(7615).FetchState;
-fn(12960).FetchState;
-fn(12955).FetchState;
-fn(12961).FetchState;
-const FetchState = fn(12962).FetchState;
+fn(7629).FetchState;
+fn(12985).FetchState;
+fn(12980).FetchState;
+fn(12986).FetchState;
+const FetchState = fn(12987).FetchState;
 const Endpoints = fn(1071).Endpoints;
 let c18 = 600000;
 const map = new Map();

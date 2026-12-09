@@ -1,7 +1,7 @@
-// === Module 20101: HttpRequestSampleExperiment ===
+// === Module 20157: HttpRequestSampleExperiment ===
 
-// Module 20101 (HttpRequestSampleExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20157 (HttpRequestSampleExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-04-http-request-sample", defaultConfig: { sampleRate: 0 }, variations: null };

@@ -1,6 +1,6 @@
-// === Module 8959: ForwardConstants ===
+// === Module 8975: ForwardConstants ===
 
-// Module 8959 (ForwardConstants)
+// Module 8975 (ForwardConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forwarding/ForwardConstants.tsx");

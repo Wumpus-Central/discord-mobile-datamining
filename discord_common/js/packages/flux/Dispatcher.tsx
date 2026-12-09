@@ -213,7 +213,7 @@ prototype["_computeCallbackTokenPositions"] = function _computeCallbackTokenPosi
 let result = size.fileFinishedImporting("../discord_common/js/packages/flux/Dispatcher.tsx");
 class Dispatcher {
   constructor(arg0, arg1) {
-    merged = Object.assign({ _interceptors: null, _subscriptions: null, _waitQueue: null, _processingWaitQueue: false, _currentDispatchActionType: null, _actionHandlers: null, _sentryUtils: "t", functionCache: "\u{1F9D1}\u{1F3FE}\u200D\u{1F9BD}\u200D\u27A1\uFE0F" });
+    merged = Object.assign({ _interceptors: null, _subscriptions: null, _waitQueue: null, _processingWaitQueue: false, _currentDispatchActionType: null, _actionHandlers: null, _sentryUtils: "t", functionCache: "\u{1F469}\u{1F3FB}\u200D\u{1F9BC}" });
     merged[0] = [];
     merged[1] = {};
     merged[2] = [];

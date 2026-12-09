@@ -1,9 +1,9 @@
-// === Module 7802: conjureBotPermissions ===
+// === Module 7776: conjureBotPermissions ===
 
-// Module 7802 (conjureBotPermissions)
+// Module 7776 (conjureBotPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import permissions from "permissions" /* 7803 */;
+import permissions from "permissions" /* 7777 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,11 +32,11 @@ export function conjurePendingBotPermissions(integrationStatus) {
   }
   return tmp2;
 }
-export function conjureBotPermissionsWithin(result, arg1) {
+export function conjureBotPermissionsWithin(result, turnedOffBotPermissions) {
   const deserializer = BigFlagUtilsAll;
   const arr = BigFlagUtilsAll;
   const deserializer2 = BigFlagUtilsAll;
-  const str = arr.filter(deserializer.deserialize(result), deserializer2.deserialize(arg1));
+  const str = arr.filter(deserializer.deserialize(result), deserializer2.deserialize(turnedOffBotPermissions));
   const deserializeResult = deserializer.deserialize(result);
   let str1 = null;
   if (!obj.equals(str, BigFlagUtilsAll.EMPTY_FLAG)) {
@@ -63,9 +63,9 @@ export function conjureBotPermissionEntries(arg0) {
     return { permission, name };
   });
 }
-export function conjureBotPermissionNames(pendingBotPermissions) {
+export function conjureBotPermissionNames(allowableBotPermissions) {
   const deserializer = BigFlagUtilsAll;
-  _require = deserializer.deserialize(pendingBotPermissions);
+  _require = deserializer.deserialize(allowableBotPermissions);
   const values = Object.values(Permissions);
   const found = values.filter((item) => BigFlagUtilsAll.has(closure_0, item));
   items = [...new Set(found.map(require("permissions").getPermissionName))];

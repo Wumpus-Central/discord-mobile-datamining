@@ -1,10 +1,10 @@
-// === Module 8561: useDiscountOffer ===
+// === Module 8576: useDiscountOffer ===
 
-// Module 8561 (useDiscountOffer)
+// Module 8576 (useDiscountOffer)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6006 */;
+import UserOfferStore from "UserOfferStore" /* 6020 */;
 
 const require = globalThis.__r;
 
@@ -109,7 +109,7 @@ export default function useDiscountOffer(arg0, arg1) {
                           num = time - Date.now();
                         }
                         if (closure_1_0 != null) {
-                          closure_1_0.start(num, /* F140477 */ function() { ... });
+                          closure_1_0.start(num, /* F140913 */ function() { ... });
                         }
                       }
                     });

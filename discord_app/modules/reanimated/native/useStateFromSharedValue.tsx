@@ -1,7 +1,7 @@
-// === Module 8854: useStateFromSharedValue ===
+// === Module 8870: useStateFromSharedValue ===
 
-// Module 8854 (useStateFromSharedValue)
-import _mod1711 from "module_1711" /* 1711 */;
+// Module 8870 (useStateFromSharedValue)
+import _mod1712 from "module_1712" /* 1712 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -71,7 +71,7 @@ export default function useStateFromSharedValue(tmp12Result5) {
         }
         useStateFromSharedValueTsx2.__workletHash = 7876346397934;
         useStateFromSharedValueTsx2.__initData = tmp3;
-        _mod1711.scheduleOnUI(useStateFromSharedValueTsx2, _undefined.listenerId, closure_0);
+        _mod1712.scheduleOnUI(useStateFromSharedValueTsx2, _undefined.listenerId, closure_0);
         map.delete(closure_0);
       }
     };
@@ -143,7 +143,7 @@ export function useDerivedStateFromSharedValue(activeIndex, current) {
         }
         useStateFromSharedValueTsx2.__workletHash = 7876346397934;
         useStateFromSharedValueTsx2.__initData = tmp3;
-        _mod1711.scheduleOnUI(useStateFromSharedValueTsx2, _undefined.listenerId, closure_0);
+        _mod1712.scheduleOnUI(useStateFromSharedValueTsx2, _undefined.listenerId, closure_0);
         map.delete(closure_0);
       }
     };

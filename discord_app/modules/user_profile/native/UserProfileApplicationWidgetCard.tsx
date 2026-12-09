@@ -1,20 +1,20 @@
-// === Module 14943: UserProfileApplicationWidgetCard ===
+// === Module 14968: UserProfileApplicationWidgetCard ===
 
-// Module 14943 (UserProfileApplicationWidgetCard)
+// Module 14968 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 14944 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 14945 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14946 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 14994 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 14969 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 14970 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14971 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15019 */;
 import noop from "module_19" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { editingHeader: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, zIndex: 1 }, refresh: null, divider: null, ownerState: null, authorization: null, authorizationCopy: null, authorizationButton: null, stillSyncing: null, syncingCopy: null };
   const obj2 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, zIndex: 1 };
@@ -69,11 +69,11 @@ export default function UserProfileApplicationWidgetCard(userId) {
   if (str == null) {
     str = "";
   }
-  const obj4 = userId(stateFromStores[16]);
   let canonicalGameId;
   if (getOrFetchApplication != null) {
     canonicalGameId = getOrFetchApplication.getCanonicalGameId();
   }
+  const obj4 = userId(stateFromStores[16]);
   const data = userId(tmp2[17]).useGame(canonicalGameId).data;
   let id;
   const tmpResult = userId(tmp2[17]);
@@ -244,9 +244,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
             obj15.children = items6;
             closure_8(tmp36, obj15);
           }
-          let tmp34Result4 = null;
           if (!isLoading) {
-            tmp34Result4 = null;
             if (!hasIdentity) {
               const obj21 = { style: null, children: null };
               const items7 = [, ];
@@ -254,12 +252,18 @@ export default function UserProfileApplicationWidgetCard(userId) {
               obj21.style = items7;
               const obj22 = { size: "xs", color: tmp8(tmp2[6]).colors.TEXT_MUTED };
               const items8 = [tmp19(tmp(tmp2[36]).HourglassIcon, obj22), ];
-              const obj23 = { variant: "body-sm/medium", color: "text-muted", style: tmp3.syncingCopy, children: null };
+              let obj23 = { variant: "body-sm/medium", color: "text-muted", style: tmp3.syncingCopy, children: null };
               const intl = tmp(tmp2[34]).intl;
-              obj23.children = intl.string(tmp(tmp2[34]).t.z5K4Uv);
-              items8[1] = tmp19(tmp(tmp2[33]).Text, obj23);
+              if (null != canonicalGameId) {
+                let z5K4Uv = tmp(tmp2[34]).t.z5K4Uv;
+              } else {
+                z5K4Uv = tmp(tmp2[34]).t["dHt+Mt"];
+              }
+              obj23.children = intl.string(z5K4Uv);
+              obj23 = tmp19(tmp(tmp2[33]).Text, obj23);
+              items8[1] = obj23;
               obj21.children = items8;
-              tmp34Result4 = closure_8(tmp36, obj21);
+              closure_8(tmp36, obj21);
             }
           }
         }

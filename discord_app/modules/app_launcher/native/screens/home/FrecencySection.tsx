@@ -1,21 +1,21 @@
-// === Module 12937: FrecencySection ===
+// === Module 12962: FrecencySection ===
 
-// Module 12937 (FrecencySection)
+// Module 12962 (FrecencySection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12129 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12158 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12852 */;
-import usePlaceholderSize from "usePlaceholderSize" /* 12939 */;
-import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 12940 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12164 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12193 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12878 */;
+import usePlaceholderSize from "usePlaceholderSize" /* 12964 */;
+import FrecencySectionStoreActionCreators from "FrecencySectionStoreActionCreators" /* 12965 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import FrecencySectionStore from "FrecencySectionStore" /* 12938 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import FrecencySectionStore from "FrecencySectionStore" /* 12963 */;
 
 const require = globalThis.__r;
 
@@ -104,7 +104,7 @@ function FrecentApp(app) {
   if (null == app.section) {
     return null;
   } else {
-    const appLauncherIconSource = app(12936).getAppLauncherIconSource(app.section.application);
+    const appLauncherIconSource = app(12961).getAppLauncherIconSource(app.section.application);
     let obj = { style: disabled ? tmp.appContainerDisabled : tmp.appContainer, disabled, accessible: true, accessibilityLabel: null, accessibilityRole: "button", onPress: null, children: null };
     const application = app.section.application;
     let name;
@@ -125,22 +125,22 @@ function FrecentApp(app) {
     let tmp3 = null != appLauncherIconSource;
     if (tmp3) {
       const obj2 = { style: tmp.appIcon, source: appLauncherIconSource };
-      tmp3 = closure_11(onAppSelected(5907), obj2);
+      tmp3 = closure_11(onAppSelected(5921), obj2);
     }
     items = [tmp3, ];
     const obj3 = { submitting, style: tmp.submittingOverlay };
-    items[1] = closure_11(app(12948).SubmittingOverlay, obj3);
+    items[1] = closure_11(app(12973).SubmittingOverlay, obj3);
     obj.children = items;
-    return closure_12(app(6812).PressableOpacity, obj, app.applicationId);
+    return closure_12(app(6826).PressableOpacity, obj, app.applicationId);
   }
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-let FrecencySectionSelection = fn(12938).FrecencySectionSelection;
+let FrecencySectionSelection = fn(12963).FrecencySectionSelection;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { marginBottom: nativeDefault.space.PX_16 }, headerContainer: { flexDirection: "row", justifyContent: "space-between", alignItems: "center" }, header: null, scrollView: null, scrollViewContentContainer: null, contextMenuIcon: null, appContainer: null, appContainerDisabled: null, commandContainer: null, appIcon: null, loadingCommandIcon: null, loadingTextPlaceholder: null, loadingTextPlaceholderSmall: null, submittingOverlay: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_16 };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
@@ -421,7 +421,7 @@ export default function FrecencySection(loading) {
                   const obj3 = { style, children: null };
                   const obj4 = { color: "interactive-text-default", style: selection.contextMenuIcon };
                   obj3.children = closure_2_11(ChevronSmallDownIcon.ChevronSmallDownIcon, obj4);
-                  tmp5Result = closure_2_11(_modDef1658.View, obj3);
+                  tmp5Result = closure_2_11(_modDef1659.View, obj3);
                 }
               }
               items[1] = tmp5Result;

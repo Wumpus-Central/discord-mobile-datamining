@@ -1,6 +1,6 @@
-// === Module 2027: getDevicePixelRatio ===
+// === Module 2028: getDevicePixelRatio ===
 
-// Module 2027 (getDevicePixelRatio)
+// Module 2028 (getDevicePixelRatio)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

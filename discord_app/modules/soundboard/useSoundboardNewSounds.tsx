@@ -1,14 +1,14 @@
-// === Module 18684: useSoundboardNewSounds ===
+// === Module 18732: useSoundboardNewSounds ===
 
-// Module 18684 (useSoundboardNewSounds)
-import dismissible_content from "dismissible_content" /* 5021 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5221 */;
+// Module 18732 (useSoundboardNewSounds)
+import dismissible_content from "dismissible_content" /* 5036 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5235 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import UserStore from "UserStore" /* 1389 */;
-import SoundboardStore from "SoundboardStore" /* 5398 */;
+import SoundboardStore from "SoundboardStore" /* 5412 */;
 import SnowflakeUtils from "SnowflakeUtils" /* 11 */;
 
 const require = globalThis.__r;
@@ -65,7 +65,7 @@ function getNewSoundsCutoffSnapshot() {
     return items;
   }));
 }
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const parsed = Date.parse("2026-11-01T00:00:00Z");
 let closure_10 = SnowflakeUtils.fromTimestamp(parsed);
 const size = fn(2);

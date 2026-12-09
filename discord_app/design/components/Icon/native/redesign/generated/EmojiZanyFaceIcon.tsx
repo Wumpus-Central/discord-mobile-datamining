@@ -1,9 +1,9 @@
-// === Module 17460: EmojiZanyFaceIcon ===
+// === Module 17482: EmojiZanyFaceIcon ===
 
-// Module 17460 (EmojiZanyFaceIcon)
+// Module 17482 (EmojiZanyFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod17461 from "module_17461" /* 17461 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod17483 from "module_17483" /* 17483 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiZanyFaceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17461, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17483, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

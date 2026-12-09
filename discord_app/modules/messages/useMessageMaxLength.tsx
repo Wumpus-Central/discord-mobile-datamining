@@ -1,8 +1,8 @@
-// === Module 9915: useMessageMaxLength ===
+// === Module 9931: useMessageMaxLength ===
 
-// Module 9915 (useMessageMaxLength)
+// Module 9931 (useMessageMaxLength)
 import initialize from "initialize" /* 504 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

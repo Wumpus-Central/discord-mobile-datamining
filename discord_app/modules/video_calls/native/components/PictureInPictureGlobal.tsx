@@ -1,36 +1,36 @@
-// === Module 19729: PictureInPictureGlobal ===
+// === Module 19784: PictureInPictureGlobal ===
 
-// Module 19729 (PictureInPictureGlobal)
+// Module 19784 (PictureInPictureGlobal)
 import nativeDefault from "native" /* 575 */;
 import native2 from "native" /* 1188 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import NavigatorConstants from "NavigatorConstants" /* 6889 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
-import transitionToActivityDefault from "transitionToActivity" /* 9855 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9866 */;
-import PictureInPictureDefault from "PictureInPicture" /* 9878 */;
-import isChannelFocused from "isChannelFocused" /* 10847 */;
-import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19730 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import NavigatorConstants from "NavigatorConstants" /* 6903 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9077 */;
+import transitionToActivityDefault from "transitionToActivity" /* 9871 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9882 */;
+import PictureInPictureDefault from "PictureInPicture" /* 9894 */;
+import isChannelFocused from "isChannelFocused" /* 10865 */;
+import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19785 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, TouchableOpacity: metroImportDefault } = get_ActivityIndicator);
-let closure_10 = fn(9875).useBestActiveChatInputContainerHeight;
+let closure_10 = fn(9891).useBestActiveChatInputContainerHeight;
 const PictureInPicturePositions = fn(1071).PictureInPicturePositions;
-const ParticipantTypes = fn(5397).ParticipantTypes;
+const ParticipantTypes = fn(5411).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { container: { flex: 1, marginLeft: 12, marginRight: 12 }, elevationShadow: null, pip: null, background: null };
 const native = fn(1188);
 obj.elevationShadow = native.generateBoxShadowStyle(fn(1188).EIGHT_DP_ELEVATION_SHADOW_PARAMS);
@@ -241,9 +241,9 @@ export default function PictureInPictureGlobal(channel) {
   PictureInPictureGlobalTsx1.__closure = items1;
   PictureInPictureGlobalTsx1.__workletHash = 16919925230637;
   PictureInPictureGlobalTsx1.__initData = tmp5;
-  const derivedValue = _mod1658.useDerivedValue(PictureInPictureGlobalTsx1);
-  const tmp2Result = _mod1658;
-  const items2 = [closure_21, _mod1658.interpolate, derivedValue, NavigatorConstants.NAV_BAR_HEIGHT, 12, tmp4, getPIPBottomOffsetForPIPMode.PIP_AVOIDANCE_TAB_BAR_HEIGHT];
+  const derivedValue = _mod1659.useDerivedValue(PictureInPictureGlobalTsx1);
+  const tmp2Result = _mod1659;
+  const items2 = [closure_21, _mod1659.interpolate, derivedValue, NavigatorConstants.NAV_BAR_HEIGHT, 12, tmp4, getPIPBottomOffsetForPIPMode.PIP_AVOIDANCE_TAB_BAR_HEIGHT];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -269,7 +269,7 @@ export default function PictureInPictureGlobal(channel) {
   PictureInPictureGlobalTsx2.__closure = items3;
   PictureInPictureGlobalTsx2.__workletHash = 6177116209527;
   PictureInPictureGlobalTsx2.__initData = tmp10;
-  const animatedStyle = _mod1658.useAnimatedStyle(PictureInPictureGlobalTsx2);
+  const animatedStyle = _mod1659.useAnimatedStyle(PictureInPictureGlobalTsx2);
   const rect = useSafeAreaInsetsDefault();
   const obj2 = { style: null, pointerEvents: "box-none", children: null };
   const items4 = [absoluteFill.absoluteFill, { paddingLeft: rect.left, paddingRight: rect.right }];
@@ -277,6 +277,6 @@ export default function PictureInPictureGlobal(channel) {
   const obj3 = { style: null, pointerEvents: "box-none", children: colors(closure_19, { channel: channel.channel }) };
   const items5 = [tmp.container, animatedStyle];
   obj3.style = items5;
-  obj2.children = colors(_modDef1658.View, obj3);
+  obj2.children = colors(_modDef1659.View, obj3);
   return colors(hasOwnProperty, obj2);
 };

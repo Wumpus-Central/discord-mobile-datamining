@@ -1,7 +1,7 @@
-// === Module 17244: QuestBarAndroidVideoExperiment ===
+// === Module 17258: QuestBarAndroidVideoExperiment ===
 
-// Module 17244 (QuestBarAndroidVideoExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17258 (QuestBarAndroidVideoExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-11-quest-bar-android-video", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

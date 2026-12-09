@@ -1,14 +1,14 @@
-// === Module 20801: GuildSettingsModalGuildSpace ===
+// === Module 20863: GuildSettingsModalGuildSpace ===
 
-// Module 20801 (GuildSettingsModalGuildSpace)
+// Module 20863 (GuildSettingsModalGuildSpace)
 import nativeDefault from "native" /* 575 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import _modDef2748 from "module_2748" /* 2748 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
-import ServerHubAnalytics from "ServerHubAnalytics" /* 20394 */;
+import _modDef2749 from "module_2749" /* 2749 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
+import ServerHubAnalytics from "ServerHubAnalytics" /* 20453 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9184 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9200 */;
 
 require = fn;
 function GuildSpaceSystemMessageSwitch(guild) {
@@ -29,7 +29,7 @@ const Constants = fn(1071);
 ({ Permissions: closure_6, SystemChannelFlags: metroImportDefault } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { flex: 1 }, content: { paddingTop: nativeDefault.space.PX_16 }, stackPadding: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_16 };
 obj2.stackPadding = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
@@ -58,29 +58,29 @@ export default function GuildSettingsModalGuildSpace(contentContainerStyle) {
     obj6.title = intl.string(tmp2(1113).t["0JLdD3"]);
     const intl2 = tmp2(1113).intl;
     obj6.description = intl2.string(tmp2(1113).t.Xa1KEN);
-    const obj7 = { guild: stateFromStores, flag: constants2.SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS, settingType: tmp2(20394).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES, label: null, subLabel: null, disabled: null };
+    const obj7 = { guild: stateFromStores, flag: constants2.SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS, settingType: tmp2(20453).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES, label: null, subLabel: null, disabled: null };
     const intl3 = tmp2(1113).intl;
-    obj7.label = intl3.string(_modDef2748.btBTIw);
+    obj7.label = intl3.string(_modDef2749.btBTIw);
     const intl4 = tmp2(1113).intl;
     obj7.subLabel = intl4.string(tmp2(1113).t.n3aRYQ);
     obj7.disabled = !stateFromStores1;
     const items4 = [closure_8(GuildSpaceSystemMessageSwitch, obj7), , ];
-    const obj8 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS, settingType: tmp2(20394).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES, label: null, disabled: null };
+    const obj8 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS, settingType: tmp2(20453).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES, label: null, disabled: null };
     const intl5 = tmp2(1113).intl;
     obj8.label = intl5.string(tmp2(1113).t["9tlK5J"]);
     obj8.disabled = !stateFromStores1;
     items4[1] = closure_8(GuildSpaceSystemMessageSwitch, obj8);
-    const obj9 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS, settingType: tmp2(20394).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES, label: null, subLabel: null, disabled: null };
+    const obj9 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS, settingType: tmp2(20453).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES, label: null, subLabel: null, disabled: null };
     const intl6 = tmp2(1113).intl;
-    obj9.label = intl6.string(_modDef2748["5xxUI2"]);
+    obj9.label = intl6.string(_modDef2749["5xxUI2"]);
     const intl7 = tmp2(1113).intl;
-    obj9.subLabel = intl7.string(_modDef2748.FMGoDB);
+    obj9.subLabel = intl7.string(_modDef2749.FMGoDB);
     obj9.disabled = !stateFromStores1;
     items4[2] = closure_8(GuildSpaceSystemMessageSwitch, obj9);
     obj6.children = items4;
-    obj5.children = closure_9(tmp2(6894).TableRowGroup, obj6);
-    obj4.children = closure_8(tmp2(5710).Stack, obj5);
-    const items5 = [closure_8(tmp2(8190).Form, obj4), closure_8(tmp2(7356).NavScrim, {})];
+    obj5.children = closure_9(tmp2(6908).TableRowGroup, obj6);
+    obj4.children = closure_8(tmp2(5724).Stack, obj5);
+    const items5 = [closure_8(tmp2(8206).Form, obj4), closure_8(tmp2(7370).NavScrim, {})];
     obj3.children = items5;
     tmp6 = closure_9(closure_10, obj3);
   }

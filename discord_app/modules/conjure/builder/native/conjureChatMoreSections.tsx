@@ -1,11 +1,11 @@
-// === Module 19054: conjureChatMoreSections ===
+// === Module 19105: conjureChatMoreSections ===
 
-// Module 19054 (conjureChatMoreSections)
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import conjureProjectMute from "conjureProjectMute" /* 7763 */;
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 18964 */;
-import conjureProjectActions from "conjureProjectActions" /* 19057 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19059 */;
+// Module 19105 (conjureChatMoreSections)
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import conjureProjectMute from "conjureProjectMute" /* 7780 */;
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 19015 */;
+import conjureProjectActions from "conjureProjectActions" /* 19108 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19110 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ export function conjureChatMoreSections(project) {
   if (null != onOpenSettings) {
     let obj = { kind: "action", key: "settings", label: null, IconComponent: null, onPress: null };
     const intl = project(removeTarget[1]).intl;
-    obj.label = intl.string(require("module_4340").I2XSKe);
+    obj.label = intl.string(require("module_4345").I2XSKe);
     obj.IconComponent = project(removeTarget[3]).SettingsIcon;
     obj.onPress = onOpenSettings;
     items.push(obj);
@@ -40,13 +40,13 @@ export function conjureChatMoreSections(project) {
   if (null != annotate) {
     const entry = { kind: "switch", key: "annotate", label: null, IconComponent: null, value: null, disabled: null, subLabel: null, closesOnEnable: true, onValueChange: null };
     const intl17 = project(removeTarget[1]).intl;
-    entry.label = intl17.string(require("module_4340")["6GOFLB"]);
+    entry.label = intl17.string(require("module_4345")["6GOFLB"]);
     entry.IconComponent = project(removeTarget[5]).ExperimentalDirectSelectIcon;
     ({ active: obj18.value, busy: obj18.disabled } = annotate);
     let stringResult;
     if (annotate.busy) {
       const intl3 = tmp30(removeTarget[1]).intl;
-      stringResult = intl3.string(require("module_4340").bcdhe6);
+      stringResult = intl3.string(require("module_4345").bcdhe6);
     }
     entry.subLabel = stringResult;
     entry.onValueChange = annotate.onToggle;
@@ -56,7 +56,7 @@ export function conjureChatMoreSections(project) {
   if (null != onRefresh) {
     const obj3 = { kind: "action", key: "refresh", label: null, IconComponent: null, onPress: null };
     const intl4 = project(removeTarget[1]).intl;
-    obj3.label = intl4.string(require("module_4340")["p4B/7M"]);
+    obj3.label = intl4.string(require("module_4345")["p4B/7M"]);
     obj3.IconComponent = project(removeTarget[6]).RefreshIcon;
     obj3.onPress = onRefresh;
     items.push(obj3);
@@ -71,7 +71,7 @@ export function conjureChatMoreSections(project) {
   };
   const obj4 = { kind: "action", key: "history", label: null, IconComponent: null, onPress: null };
   const intl6 = project(removeTarget[1]).intl;
-  obj4.label = intl6.string(require("module_4340")["3hIVou"]);
+  obj4.label = intl6.string(require("module_4345")["3hIVou"]);
   obj4.IconComponent = project(removeTarget[9]).ClockIcon;
   obj4.onPress = onHistory;
   items.push(entry1, obj4);
@@ -104,7 +104,7 @@ export function conjureChatMoreSections(project) {
   if (tmp) {
     const obj5 = { kind: "action", key: "move", label: null, IconComponent: null, onPress: null };
     const intl7 = tmp15(removeTarget[1]).intl;
-    obj5.label = intl7.string(require("module_4340").J9OF2X);
+    obj5.label = intl7.string(require("module_4345").J9OF2X);
     obj5.IconComponent = tmp15(removeTarget[12]).ArrowAngleRightUpIcon;
     obj5.onPress = onMove;
     items2.push(obj5);
@@ -118,7 +118,7 @@ export function conjureChatMoreSections(project) {
   };
   const obj7 = { kind: "action", key: "export", label: null, IconComponent: null, onPress: null };
   const intl9 = tmp15(removeTarget[1]).intl;
-  obj7.label = intl9.string(require("module_4340").WsEEP7);
+  obj7.label = intl9.string(require("module_4345").WsEEP7);
   obj7.IconComponent = project(removeTarget[15]).DownloadIcon;
   obj7.onPress = function onPress() {
     return conjureProjectActions.exportConjureProject(project);
@@ -127,7 +127,7 @@ export function conjureChatMoreSections(project) {
   if (tmp) {
     const obj8 = { kind: "action", key: "import", label: null, IconComponent: null, onPress: null };
     const intl10 = tmp15(removeTarget[1]).intl;
-    obj8.label = intl10.string(require("module_4340").rWGY3e);
+    obj8.label = intl10.string(require("module_4345").rWGY3e);
     obj8.IconComponent = tmp15(removeTarget[16]).FileUpIcon;
     obj8.onPress = function onPress() {
       return conjureProjectActions.importConjureProject(project);
@@ -138,7 +138,7 @@ export function conjureChatMoreSections(project) {
   if (null != onDebug) {
     const obj9 = { kind: "action", key: "debug", label: null, IconComponent: null, onPress: null };
     const intl11 = tmp15(removeTarget[1]).intl;
-    obj9.label = intl11.string(require("module_4340")["Q4FN+H"]);
+    obj9.label = intl11.string(require("module_4345")["Q4FN+H"]);
     obj9.IconComponent = tmp15(removeTarget[17]).BugIcon;
     obj9.onPress = onDebug;
     items3.push(obj9);
@@ -146,14 +146,14 @@ export function conjureChatMoreSections(project) {
   if (null != onConnectTool) {
     const obj10 = { kind: "action", key: "connect-tool", label: null, IconComponent: null, onPress: null };
     const intl12 = tmp15(removeTarget[1]).intl;
-    obj10.label = intl12.string(require("module_4340").yOIql5);
+    obj10.label = intl12.string(require("module_4345").yOIql5);
     obj10.IconComponent = tmp15(removeTarget[18]).LinkPlusIcon;
     obj10.onPress = onConnectTool;
     items3.push(obj10);
   }
   const obj11 = { kind: "action", key: "copy-project-id", label: null, IconComponent: null, onPress: null };
   const intl13 = tmp15(removeTarget[1]).intl;
-  obj11.label = intl13.string(require("module_4340")["nm/zuU"]);
+  obj11.label = intl13.string(require("module_4345")["nm/zuU"]);
   obj11.IconComponent = project(removeTarget[19]).IdIcon;
   obj11.onPress = function onPress() {
     return conjureProjectActions.copyConjureProjectId(project);
@@ -162,7 +162,7 @@ export function conjureChatMoreSections(project) {
   if (tmp15Result.canUnpublishConjureUserApp(project)) {
     const obj12 = { kind: "action", key: "unpublish", label: null, IconComponent: null, destructive: true, onPress: null };
     const intl14 = tmp15(removeTarget[1]).intl;
-    obj12.label = intl14.string(require("module_4340").jYAR58);
+    obj12.label = intl14.string(require("module_4345").jYAR58);
     obj12.IconComponent = tmp15(removeTarget[20]).EyeSlashIcon;
     obj12.onPress = function onPress() {
       return openConjureUnpublishUserAppAlertDefault(project);
@@ -175,7 +175,7 @@ export function conjureChatMoreSections(project) {
   if (null != result) {
     const obj13 = { kind: "action", key: "unpublish-from-server", label: null, IconComponent: null, destructive: true, onPress: null };
     const intl15 = tmp15(removeTarget[1]).intl;
-    obj13.label = intl15.string(require("module_4340").mS61Dm);
+    obj13.label = intl15.string(require("module_4345").mS61Dm);
     obj13.IconComponent = tmp15(removeTarget[20]).EyeSlashIcon;
     obj13.onPress = function onPress() {
       return openConjureRemoveAppAlertDefault({ project, target, action: "remove" });

@@ -1,8 +1,8 @@
-// === Module 14820: CustomActivityLinkRecord ===
+// === Module 14845: CustomActivityLinkRecord ===
 
-// Module 14820 (CustomActivityLinkRecord)
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7745 */;
-import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14821 */;
+// Module 14845 (CustomActivityLinkRecord)
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7759 */;
+import utils_CustomActivityLinkUtils from "utils/CustomActivityLinkUtils" /* 14846 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/activities/records/CustomActivityLinkRecord.tsx");

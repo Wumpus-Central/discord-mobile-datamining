@@ -1,6 +1,6 @@
-// === Module 2126: LifecycleManager ===
+// === Module 2127: LifecycleManager ===
 
-// Module 2126 (LifecycleManager)
+// Module 2127 (LifecycleManager)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/LifecycleManager.tsx");

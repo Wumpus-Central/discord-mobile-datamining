@@ -1,10 +1,10 @@
-// === Module 5723: ReanimatedConstants ===
+// === Module 5737: ReanimatedConstants ===
 
-// Module 5723 (ReanimatedConstants)
-import _mod1658 from "module_1658" /* 1658 */;
+// Module 5737 (ReanimatedConstants)
+import _mod1659 from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 
-const obj = { duration: 1, reduceMotion: _mod1658.ReduceMotion.Always };
+const obj = { duration: 1, reduceMotion: _mod1659.ReduceMotion.Always };
 const obj2 = {};
 const merged = Object.assign(obj);
 obj2.reduceMotion = undefined;

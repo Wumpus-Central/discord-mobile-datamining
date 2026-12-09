@@ -1,21 +1,21 @@
-// === Module 2143: ClipsStore ===
+// === Module 2144: ClipsStore ===
 
-// Module 2143 (ClipsStore)
+// Module 2144 (ClipsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import DiscordNativeDefault from "DiscordNative" /* 4998 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 15904 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 15906 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 15908 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 15909 */;
+import DiscordNativeDefault from "DiscordNative" /* 5014 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 15931 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 15933 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 15935 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 15936 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RunningGameStore from "RunningGameStore" /* 2144 */;
+import RunningGameStore from "RunningGameStore" /* 2145 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-let closure_48 = async function _migrateDefaultStorage() {
+let closure_49 = async function _migrateDefaultStorage() {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -89,8 +89,8 @@ let closure_48 = async function _migrateDefaultStorage() {
           c3 = 0;
           const obj = closure_129_0(closure_129_2[9]);
         }
-        closure_129_47.clipsSettings.storageLocation = closure_128_0;
-        closure_129_54.emitChange();
+        closure_129_48.clipsSettings.storageLocation = closure_128_0;
+        closure_129_55.emitChange();
       }
       c5 = 3;
       const obj7 = { value, done: true };
@@ -283,11 +283,11 @@ function trackClipMessage(message) {
   }
   obj = DistributedClipsExperimentDefault;
 }
-const ClipsConstants = fn(6523);
-({ CLIPS_HARDWARE_CLASSIFICATION_VERSION: metroImportDefault, ClipSaveTypes: closure_8, ClipsUserEducationType: closure_9, ClipsLogger: closure_10, MAX_SIMULTANEOUS_SAVE_CLIP_OPERATIONS: closure_11, ClipsHardwareClassification: closure_12, ClipsSaveNoOpReason: map1, ClipsEnabledSettingsSource: closure_14, ClipsLengthSettings, DEFAULT_CLIPS_BITRATE_PERCENT } = ClipsConstants);
+const ClipsConstants = fn(6537);
+({ CLIPS_HARDWARE_CLASSIFICATION_VERSION: metroImportDefault, ClipSaveTypes: closure_8, ClipsUserEducationType: closure_9, ClipsLogger: closure_10, MAX_SIMULTANEOUS_SAVE_CLIP_OPERATIONS: closure_11, ClipsHardwareClassification: closure_12, ClipsSaveNoOpReason: map1, ClipsEnabledSettingsSource: closure_14, ClipsAutoDeleteScope, ClipsLengthSettings, DEFAULT_CLIPS_AUTO_DELETE_DAYS, DEFAULT_CLIPS_BITRATE_PERCENT } = ClipsConstants);
 const Constants = fn(1071);
 ({ MessageAttachmentFlags: closure_15, MessageReferenceTypes: closure_16, VoiceFlags: closure_17 } = Constants);
-const StreamSettingsConstants = fn(5496);
+const StreamSettingsConstants = fn(5510);
 const ApplicationStreamFPS = StreamSettingsConstants.ApplicationStreamFPS;
 let c19 = "default";
 let c20 = "Discord Clips";
@@ -316,8 +316,9 @@ const map5 = new Map();
 const map6 = new Map();
 const map7 = new Map();
 let closure_45 = [];
-let clipsSettings = { clipsEnabled: false, storageLocation: "default", clipsQuality: { resolution: StreamSettingsConstants.ApplicationStreamResolutions.RESOLUTION_1080, frameRate: ApplicationStreamFPS.FPS_60, bitratePercent: DEFAULT_CLIPS_BITRATE_PERCENT }, clipsLength: ClipsLengthSettings.SECONDS_30, remindersEnabled: true, decoupledClipsEnabled: false, maxAutoClips: 20, clipSignals: { enableDistributedSignals: true, enableGameSignals: true }, debugTooltipsEnabled: false, enableAutoclipping: "formatToPlainString", showPovClipsInGallery: true };
-let obj2 = { clipsSettings, hardwareClassification: null, hardwareClassificationVersion: 0, clipsDefaultSettingsState: fn(15904).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE, hasAutoEnabledClipsForHardware: false, newClipIds: [], hasClips: false, hasTakenDecoupledClip: false, clipsEducationState: { dismissedAt: null, numberOfGamesLaunchedSinceDismissal: 0, numberOfTimesDismissed: 0 } };
+let clipsSettings = { clipsEnabled: false, storageLocation: "default", clipsQuality: { resolution: StreamSettingsConstants.ApplicationStreamResolutions.RESOLUTION_1080, frameRate: ApplicationStreamFPS.FPS_60, bitratePercent: DEFAULT_CLIPS_BITRATE_PERCENT }, clipsLength: ClipsLengthSettings.SECONDS_30, remindersEnabled: true, decoupledClipsEnabled: false, maxAutoClips: 20, clipSignals: { enableDistributedSignals: true, enableGameSignals: true }, debugTooltipsEnabled: false, enableAutoclipping: "String", showPovClipsInGallery: null, autoDeleteEnabled: null, autoDeleteScope: ClipsAutoDeleteScope.AUTO, autoDeleteAfterDays: DEFAULT_CLIPS_AUTO_DELETE_DAYS };
+let obj2 = { lastShownAt: null, dontShowAgain: false };
+obj2 = { clipsSettings, hardwareClassification: null, hardwareClassificationVersion: 0, clipsDefaultSettingsState: fn(15931).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE, hasAutoEnabledClipsForHardware: false, newClipIds: [], hasClips: false, hasTakenDecoupledClip: false, clipsEducationState: { dismissedAt: null, numberOfGamesLaunchedSinceDismissal: 0, numberOfTimesDismissed: 0 }, largeLibraryPromptState: obj2 };
 const DeviceSettingsStore = initializeDefault.DeviceSettingsStore;
 class ClipsStoreClass extends DeviceSettingsStore {
 }
@@ -325,7 +326,7 @@ const prototype = ClipsStoreClass.prototype;
 prototype["initialize"] = function initialize(arg0) {
   (function migrateDefaultStorage() {
     const self = this;
-    const apply = closure_1_48.apply;
+    const apply = closure_1_49.apply;
     if (typeof apply === "unknown") {
       let applyArgumentsResult = HermesBuiltin.applyArguments(self);
     } else {
@@ -368,6 +369,9 @@ prototype["getUserAgnosticState"] = function getUserAgnosticState() {
 };
 prototype["getSettings"] = function getSettings() {
   return obj2.clipsSettings;
+};
+prototype["getLargeLibraryPromptState"] = function getLargeLibraryPromptState() {
+  return obj2.largeLibraryPromptState;
 };
 prototype["getEnableAutoclipping"] = function getEnableAutoclipping() {
   enabled = obj2.clipsSettings.enableAutoclipping;
@@ -750,6 +754,39 @@ let items = [
     }
     obj.hasAutoEnabledClipsForHardware = tmp2;
     return obj;
+  },
+  (clipsSettings) => {
+    const obj = {};
+    const merged = Object.assign(clipsSettings);
+    obj2 = {};
+    const merged1 = Object.assign(clipsSettings.clipsSettings);
+    let autoDeleteEnabled = clipsSettings.clipsSettings.autoDeleteEnabled;
+    if (autoDeleteEnabled == null) {
+      autoDeleteEnabled = obj.autoDeleteEnabled;
+    }
+    obj2.autoDeleteEnabled = autoDeleteEnabled;
+    let autoDeleteScope = clipsSettings.clipsSettings.autoDeleteScope;
+    if (autoDeleteScope == null) {
+      autoDeleteScope = obj.autoDeleteScope;
+    }
+    obj2.autoDeleteScope = autoDeleteScope;
+    let autoDeleteAfterDays = clipsSettings.clipsSettings.autoDeleteAfterDays;
+    if (autoDeleteAfterDays == null) {
+      autoDeleteAfterDays = obj.autoDeleteAfterDays;
+    }
+    obj2.autoDeleteAfterDays = autoDeleteAfterDays;
+    obj.clipsSettings = obj2;
+    return obj;
+  },
+  (largeLibraryPromptState) => {
+    const obj = {};
+    const merged = Object.assign(largeLibraryPromptState);
+    largeLibraryPromptState = largeLibraryPromptState.largeLibraryPromptState;
+    if (largeLibraryPromptState == null) {
+      largeLibraryPromptState = obj2;
+    }
+    obj.largeLibraryPromptState = largeLibraryPromptState;
+    return obj;
   }
 ];
 ClipsStoreClass.migrations = items;
@@ -1069,6 +1106,28 @@ const clipsStoreClass = new ClipsStoreClass(DispatcherDefault, {
       obj2.clipsEducationState.numberOfGamesLaunchedSinceDismissal = 0;
       const clipsEducationState = obj2.clipsEducationState;
       clipsEducationState.numberOfTimesDismissed = clipsEducationState.numberOfTimesDismissed + 1;
+    }
+  },
+  CLIPS_LARGE_LIBRARY_PROMPT_SHOWN: function handleLargeLibraryPromptShown() {
+    const obj = {};
+    const merged = Object.assign(obj2);
+    obj2 = {};
+    const merged1 = Object.assign(obj2.largeLibraryPromptState);
+    obj2.lastShownAt = Date.now();
+    obj.largeLibraryPromptState = obj2;
+    obj2 = obj;
+  },
+  CLIPS_LARGE_LIBRARY_PROMPT_DONT_SHOW_AGAIN: function handleLargeLibraryPromptDontShowAgain() {
+    if (obj2.largeLibraryPromptState.dontShowAgain) {
+      return false;
+    } else {
+      const obj = {};
+      const merged = Object.assign(obj2);
+      obj2 = {};
+      const merged1 = Object.assign(obj2.largeLibraryPromptState);
+      obj2.dontShowAgain = true;
+      obj.largeLibraryPromptState = obj2;
+      obj2 = obj;
     }
   },
   RUNNING_GAMES_CHANGE: function handleRunningGamesChange(games) {

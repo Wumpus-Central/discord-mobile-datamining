@@ -1,20 +1,20 @@
-// === Module 19184: GoatIllocon ===
+// === Module 19236: GoatIllocon ===
 
-// Module 19184 (GoatIllocon)
-import FastImageDefault from "FastImage" /* 5907 */;
-import assetHelpers from "assetHelpers" /* 6903 */;
-import _modDef19185 from "module_19185" /* 19185 */;
-import _modDef19186 from "module_19186" /* 19186 */;
-import _modDef19187 from "module_19187" /* 19187 */;
+// Module 19236 (GoatIllocon)
+import FastImageDefault from "FastImage" /* 5921 */;
+import assetHelpers from "assetHelpers" /* 6917 */;
+import _modDef19237 from "module_19237" /* 19237 */;
+import _modDef19238 from "module_19238" /* 19238 */;
+import _modDef19239 from "module_19239" /* 19239 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19185 }, 3: null };
-const obj2 = { uri: _modDef19185 };
-obj[2] = { uri: _modDef19186 };
-const obj3 = { uri: _modDef19186 };
-obj[3] = { uri: _modDef19187 };
+let obj = { 1: null, 2: { uri: _modDef19237 }, 3: null };
+const obj2 = { uri: _modDef19237 };
+obj[2] = { uri: _modDef19238 };
+const obj3 = { uri: _modDef19238 };
+obj[3] = { uri: _modDef19239 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GoatIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function GoatIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6903).getAssetSource(obj);
+  obj.source = num(6917).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

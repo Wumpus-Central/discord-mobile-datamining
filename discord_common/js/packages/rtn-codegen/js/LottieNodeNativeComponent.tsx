@@ -1,10 +1,12 @@
-// === Module 8447: LottieNodeNativeComponent ===
+// === Module 8462: LottieNodeNativeComponent ===
 
-// Module 8447 (LottieNodeNativeComponent)
+// Module 8462 (LottieNodeNativeComponent)
 import renderElement from "renderElement" /* 114 */;
+import get_ActivityIndicator from "module_17" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+({ codegenNativeCommands, codegenNativeComponent } = get_ActivityIndicator);
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "NativeLottieNode", validAttributes: {} };
 const value = module_65.get("NativeLottieNode", () => obj);
 const result = size.fileFinishedImporting("../discord_common/js/packages/rtn-codegen/js/LottieNodeNativeComponent.tsx");

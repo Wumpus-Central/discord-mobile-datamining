@@ -1,22 +1,22 @@
-// === Module 15445: CutoutableAvatarImage ===
+// === Module 15471: CutoutableAvatarImage ===
 
-// Module 15445 (CutoutableAvatarImage)
+// Module 15471 (CutoutableAvatarImage)
 import LoggerDefault from "Logger" /* 3 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import v1 from "v1" /* 1271 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import ClipView from "ClipView" /* 8774 */;
-import getChannelIcon from "getChannelIcon" /* 14828 */;
-import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15447 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import ClipView from "ClipView" /* 8790 */;
+import getChannelIcon from "getChannelIcon" /* 14853 */;
+import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15473 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
 
-const inlineStyles = Circle(8048);
-const inlineStylesDefault = tmp9(8048);
+const inlineStyles = Circle(8062);
+const inlineStylesDefault = tmp9(8062);
 require = fn;
 function StaticNativeCutoutAvatarImage(cutout) {
   cutout = cutout.cutout;
@@ -77,7 +77,7 @@ function AnimatedNativeCutoutAvatarImage(arg0) {
   CutoutableAvatarImageTsx1.__closure = items1;
   CutoutableAvatarImageTsx1.__workletHash = 1467452427852;
   CutoutableAvatarImageTsx1.__initData = tmp3;
-  const animatedProps = _mod1658.useAnimatedProps(CutoutableAvatarImageTsx1);
+  const animatedProps = _mod1659.useAnimatedProps(CutoutableAvatarImageTsx1);
   obj2 = { style, animatedProps, children: null };
   const obj3 = { style: null, source: getReactNativeSVGImageSourceDefault(source), usesSmallCache: true };
   const items2 = [obj2.image, imageStyle];
@@ -189,7 +189,7 @@ function CutoutAvatarImage(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const CHANNEL_SPRING_CONFIG = fn(15446).CHANNEL_SPRING_CONFIG;
+const CHANNEL_SPRING_CONFIG = fn(15472).CHANNEL_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const logger = new LoggerDefault("UIKit - AvatarImage");

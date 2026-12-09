@@ -1,13 +1,13 @@
-// === Module 8562: UserOfferActionCreators ===
+// === Module 8577: UserOfferActionCreators ===
 
-// Module 8562 (UserOfferActionCreators)
+// Module 8577 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8563 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6010 */;
-import UserOfferStore from "UserOfferStore" /* 6006 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8578 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6024 */;
+import UserOfferStore from "UserOfferStore" /* 6020 */;
 
 const require = globalThis.__r;
 
@@ -63,7 +63,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_1 = flag;
           let obj7 = closure_2;
           if (closure_2 === undefined) {
-            obj7 = { offerId: "fill", paymentGatewayOverride: "AnalyticEvents" };
+            obj7 = { offerId: "find", paymentGatewayOverride: "AnalyticEvents" };
           }
           closure_136_2 = obj7;
           closure_136_3 = closure_3;
@@ -78,7 +78,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           closure_136_12 = undefined;
           c12 = 1;
           c13 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

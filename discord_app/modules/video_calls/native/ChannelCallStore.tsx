@@ -1,29 +1,29 @@
-// === Module 9856: ChannelCallStore ===
+// === Module 9872: ChannelCallStore ===
 
-// Module 9856 (ChannelCallStore)
+// Module 9872 (ChannelCallStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2150 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5754 */;
-import DeviceOrientation from "DeviceOrientation" /* 8915 */;
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9858 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 9859 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9861 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
+import DeviceOrientation from "DeviceOrientation" /* 8931 */;
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9874 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 9875 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9877 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
 import apply from "apply" /* 12 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelCallConstants = fn(9857);
+const ChannelCallConstants = fn(9873);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
-const ParticipantTypes = fn(5397).ParticipantTypes;
-const timeout = new fn(5032).Timeout();
+const ParticipantTypes = fn(5411).ParticipantTypes;
+const timeout = new fn(5047).Timeout();
 let obj = { focus: true, pipFocus: false, isGestureEnabled: true, voiceChatDrawerState: VoiceChatDrawerState.CLOSED, voiceCallOverlayLayoutStates: null };
 let obj2 = {};
-let size = { x: "t", y: "Symbol", width: "color", height: "Icon", screenOrientation: fn(8915).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1070512209>", isVisible: "AUTO_MODERATION_EVENT_TYPE" };
+let size = { x: "t", y: "Symbol", width: "colors", height: "get", screenOrientation: fn(8931).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: -2539.520000000041, isInitialized: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003058617, isVisible: -0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014656555790897006 };
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "Symbol", width: "color", height: "Icon", screenOrientation: fn(8915).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1070512209>", isVisible: "AUTO_MODERATION_EVENT_TYPE" };
+const size1 = { x: "t", y: "Symbol", width: "colors", height: "get", screenOrientation: fn(8931).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: -2539.520000000041, isInitialized: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003058617, isVisible: -0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014656555790897006 };
 obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 obj.voiceCallOverlayLayoutStates = obj2;
 let closure_8 = Object.freeze(obj);

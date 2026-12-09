@@ -1,33 +1,34 @@
-// === Module 11893: ConversationNavigatorMoreMenu ===
+// === Module 11928: ConversationNavigatorMoreMenu ===
 
-// Module 11893 (ConversationNavigatorMoreMenu)
+// Module 11928 (ConversationNavigatorMoreMenu)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import LinkIcon from "LinkIcon" /* 5916 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7853 */;
-import IconButton from "IconButton" /* 8045 */;
-import ThumbsUpIcon from "ThumbsUpIcon" /* 11894 */;
-import ThumbsDownIcon from "ThumbsDownIcon" /* 11896 */;
+import LinkIcon from "LinkIcon" /* 5930 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7867 */;
+import IconButton from "IconButton" /* 8059 */;
+import ThumbsUpIcon from "ThumbsUpIcon" /* 11929 */;
+import ThumbsDownIcon from "ThumbsDownIcon" /* 11931 */;
 import noop from "module_19" /* 19 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11804 */;
+import ConversationStore from "ConversationStore" /* 8393 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11837 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_12 } };
-let closure_6 = createStyles.createStyles(obj2);
+let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/components/native/ConversationNavigatorMoreMenu.tsx");
 
 export default function ConversationNavigatorMoreMenu(channelId) {
   channelId = channelId.channelId;
   const conversationId = channelId.conversationId;
-  noop = closure_6();
-  items = [SelectedConversationStore];
+  noop = closure_7();
+  items = [SelectedConversationStore, ConversationStore];
   let items1 = [channelId, conversationId];
-  const stateFromStores = channelId(conversationId[6]).useStateFromStores(items, () => {
-    const conversation = SelectedConversationStore.getConversation(channelId);
+  const stateFromStores = channelId(conversationId[7]).useStateFromStores(items, () => {
+    const conversation = ConversationStore.getConversation(SelectedConversationStore.getSelectedConversationId(channelId));
     let id;
     if (conversation != null) {
       id = conversation.id;
@@ -45,12 +46,12 @@ export default function ConversationNavigatorMoreMenu(channelId) {
     obj.label = intl.string(util.t["7iRs51"]);
     obj.IconComponent = ThumbsUpIcon.ThumbsUpIcon;
     obj.action = function action() {
-      const result = channelId(conversationId[9]).setConversationFeedbackRating(channelId, conversationId, "up");
-      const ConversationsAnalytics = channelId(conversationId[10]).ConversationsAnalytics;
+      const result = channelId(conversationId[10]).setConversationFeedbackRating(channelId, conversationId, "up");
+      const ConversationsAnalytics = channelId(conversationId[11]).ConversationsAnalytics;
       ConversationsAnalytics.trackThumbsClicked({ channelId, conversationId, isThumbsUp: true, isFocusMode: true });
-      const obj = channelId(conversationId[9]);
+      const obj = channelId(conversationId[10]);
       const obj2 = { channelId, conversationId, isThumbsUp: true, isFocusMode: true };
-      channelId(conversationId[11]).presentFeedbackSent();
+      channelId(conversationId[12]).presentFeedbackSent();
     };
     items = [obj, ];
     let obj2 = { label: null, IconComponent: null, action: null };
@@ -58,12 +59,12 @@ export default function ConversationNavigatorMoreMenu(channelId) {
     obj2.label = intl2.string(util.t.uNGhdg);
     obj2.IconComponent = ThumbsDownIcon.ThumbsDownIcon;
     obj2.action = function action() {
-      const result = channelId(conversationId[9]).setConversationFeedbackRating(channelId, conversationId, "down");
-      const ConversationsAnalytics = channelId(conversationId[10]).ConversationsAnalytics;
+      const result = channelId(conversationId[10]).setConversationFeedbackRating(channelId, conversationId, "down");
+      const ConversationsAnalytics = channelId(conversationId[11]).ConversationsAnalytics;
       ConversationsAnalytics.trackThumbsClicked({ channelId, conversationId, isThumbsUp: false, isFocusMode: true });
-      const obj = channelId(conversationId[9]);
+      const obj = channelId(conversationId[10]);
       const obj2 = { channelId, conversationId, isThumbsUp: false, isFocusMode: true };
-      channelId(conversationId[11]).presentFeedbackSent();
+      channelId(conversationId[12]).presentFeedbackSent();
     };
     items[1] = obj2;
     let tmp3 = items;
@@ -74,10 +75,10 @@ export default function ConversationNavigatorMoreMenu(channelId) {
       obj3.label = intl3.string(util.t.WqhZss);
       obj3.IconComponent = LinkIcon.LinkIcon;
       obj3.action = function action() {
-        const obj = channelId(conversationId[14]);
-        obj.copy(channelId(conversationId[15]).getConversationPermalink(stateFromStores));
-        const obj2 = channelId(conversationId[15]);
-        channelId(conversationId[11]).presentLinkCopied();
+        const obj = channelId(conversationId[15]);
+        obj.copy(channelId(conversationId[16]).getConversationPermalink(stateFromStores));
+        const obj2 = channelId(conversationId[16]);
+        channelId(conversationId[12]).presentLinkCopied();
       };
       items1[HermesBuiltin.arraySpread(items, 0)] = obj3;
       tmp3 = items1;
@@ -85,7 +86,7 @@ export default function ConversationNavigatorMoreMenu(channelId) {
     }
     return tmp3;
   }, items2);
-  return jsx(channelId(conversationId[16]).ContextMenu, {
+  return jsx(channelId(conversationId[17]).ContextMenu, {
     items: memo,
     children(ref) {
       const obj = { style: container.container, ref: ref.ref, children: null };

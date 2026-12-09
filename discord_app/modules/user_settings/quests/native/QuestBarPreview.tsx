@@ -1,17 +1,17 @@
-// === Module 17214: QuestBarPreview ===
+// === Module 17228: QuestBarPreview ===
 
-// Module 17214 (QuestBarPreview)
+// Module 17228 (QuestBarPreview)
 import nativeDefault from "native" /* 575 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17131 */;
-import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17215 */;
-import QuestDock from "QuestDock" /* 17216 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17142 */;
+import QuestDockVisibilityContextDefault from "QuestDockVisibilityContext" /* 17229 */;
+import QuestDock from "QuestDock" /* 17230 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const value = { isRendered: true, isVisibleToUser: true };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { overlay: { position: "absolute", bottom: 0, left: 0, right: 0, zIndex: 1000, elevation: 1000, pointerEvents: "box-none" }, questDockContainer: null };
 const rect = { position: "absolute", bottom: 0, left: nativeDefault.space.PX_16, right: nativeDefault.space.PX_16, zIndex: 1001, elevation: 1001 };
 obj2.questDockContainer = rect;

@@ -1,13 +1,13 @@
-// === Module 12395: CustomColorPickerActionSheet ===
+// === Module 12431: CustomColorPickerActionSheet ===
 
-// Module 12395 (CustomColorPickerActionSheet)
+// Module 12431 (CustomColorPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import ColorUtils from "ColorUtils" /* 5186 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12397 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import ColorUtils from "ColorUtils" /* 5201 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12433 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -45,7 +45,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let c8 = "#000000";
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 }, suggestedColor: null, suggestedColorsContainer: null };
 const obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
 obj2.suggestedColor = { minWidth: 32, height: 32, borderRadius: nativeDefault.radii.xs };
@@ -88,11 +88,11 @@ export default function CustomColorPickerActionSheet(arg0) {
     }
   }, items);
   let int2hsvResult = onSelect(1089).int2hsv(color);
-  sharedValue = onSelect(1658).useSharedValue(h);
-  const obj4 = onSelect(1658);
-  const sharedValue1 = onSelect(1658).useSharedValue(s);
-  const obj6 = onSelect(1658);
-  const sharedValue2 = onSelect(1658).useSharedValue(v);
+  sharedValue = onSelect(1659).useSharedValue(h);
+  const obj4 = onSelect(1659);
+  const sharedValue1 = onSelect(1659).useSharedValue(s);
+  const obj6 = onSelect(1659);
+  const sharedValue2 = onSelect(1659).useSharedValue(v);
   let combined;
   if (suggestedColors != null) {
     const mapped = suggestedColors.map((item) => onSelect(1089).hex2int(item));
@@ -127,8 +127,8 @@ export default function CustomColorPickerActionSheet(arg0) {
   const intl2 = onSelect(1113).intl;
   obj9.text = intl2.string(onSelect(1113).t.XqMe3N);
   obj9.onPress = callback1;
-  obj7.trailing = sharedValue2(onSelect(5725).Button, obj9);
-  obj5.header = sharedValue2(onSelect(7598).BottomSheetTitleHeader, obj7);
+  obj7.trailing = sharedValue2(onSelect(5739).Button, obj9);
+  obj5.header = sharedValue2(onSelect(7612).BottomSheetTitleHeader, obj7);
   const obj10 = { style: tmp.container, children: null };
   const obj11 = { accessibilityLabel: null, value: null, onChange: null, maxLength: 7 };
   const intl3 = onSelect(1113).intl;
@@ -151,9 +151,9 @@ export default function CustomColorPickerActionSheet(arg0) {
       const result2 = sharedValue2.set(hex2rgb2hsvResult.v / 100);
     }
   };
-  const items3 = [sharedValue2(onSelect(6916).TextInput, obj11), , ];
+  const items3 = [sharedValue2(onSelect(6930).TextInput, obj11), , ];
   const obj12 = { suggestedColors: null, onSelect: null, color: null };
-  const obj8 = onSelect(1658);
+  const obj8 = onSelect(1659);
   const tmp13 = updateInputHexValueFromHsv;
   const tmp14 = sharedValue1;
   const tmp16 = value;
@@ -174,16 +174,16 @@ export default function CustomColorPickerActionSheet(arg0) {
   }
   obj12.color = memo;
   items3[1] = sharedValue2(SuggestedColors, obj12);
-  items3[2] = sharedValue2(tmp16(12398), {
+  items3[2] = sharedValue2(tmp16(12434), {
     hue: sharedValue,
     saturation: sharedValue1,
     value: sharedValue2,
     onPanFinalize() {
-      const obj = _mod1711;
+      const obj = _mod1712;
       obj.scheduleOnRN(updateInputHexValueFromHsv, { h: sharedValue.get(), s: sharedValue1.get(), v: sharedValue2.get() });
     }
   });
   obj10.children = items3;
   obj5.children = tmp13(tmp14, obj10);
-  return sharedValue2(onSelect(7599).BottomSheet, obj5);
+  return sharedValue2(onSelect(7613).BottomSheet, obj5);
 };

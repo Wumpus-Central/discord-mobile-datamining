@@ -1,14 +1,14 @@
-// === Module 7683: ConjureUtils ===
+// === Module 7697: ConjureUtils ===
 
-// Module 7683 (ConjureUtils)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5374 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5576 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7684 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5119 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+// Module 7697 (ConjureUtils)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5388 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5590 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7698 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5134 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
 
 require = fn;
 function conjureChannelAppId(channel) {
@@ -26,7 +26,7 @@ function conjureChannelAppId(channel) {
   }
   return tmp2;
 }
-let GuildChannelStore = fn(5119);
+let GuildChannelStore = fn(5134);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
@@ -73,8 +73,8 @@ export function conjureSettingChannels(channels, channel_filter) {
   const mapped = items1.map((channel) => channel.channel);
   return mapped.filter((type) => !set.has(type.type));
 }
-export function getConjureProjectAccessSettings(flags) {
-  return { isPublic: flags & ConjureProjectTypes.ConjureProjectFlags.PUBLIC, isGuildCollaboration: flags & ConjureProjectTypes.ConjureProjectFlags.GUILD_COLLABORATION };
+export function getConjureProjectAccessSettings(arg0) {
+  return { isPublic: arg0 & ConjureProjectTypes.ConjureProjectFlags.PUBLIC, isGuildCollaboration: arg0 & ConjureProjectTypes.ConjureProjectFlags.GUILD_COLLABORATION };
 }
 export { conjureChannelAppId };
 export function isConjureProjectInGuild(item10020, arg1) {

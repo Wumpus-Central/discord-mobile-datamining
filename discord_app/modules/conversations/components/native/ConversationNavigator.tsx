@@ -1,21 +1,21 @@
-// === Module 11888: ConversationNavigator ===
+// === Module 11923: ConversationNavigator ===
 
-// Module 11888 (ConversationNavigator)
+// Module 11923 (ConversationNavigator)
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
-import useSelectedConversationDefault from "useSelectedConversation" /* 11803 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 11883 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 11889 */;
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
+import useSelectedConversationDefault from "useSelectedConversation" /* 11836 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 11917 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 11924 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11804 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11837 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const NativeStackNavigator = fn(10628);
+const NativeStackNavigator = fn(10641);
 const Navigator = NativeStackNavigator.createNativeStackNavigator();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conversations/components/native/ConversationNavigator.tsx");
@@ -40,9 +40,9 @@ export default function ConversationNavigator(route) {
   const obj2 = { id: "conversation-navigator", screenOptions: accessibilityNativeStackOptions, initialRouteName: null, children: null };
   let obj = require("Navigator");
   if (null != first) {
-    let LIST = tmp(11891).ConversationNavigatorScreens.FOCUS;
+    let LIST = tmp(11926).ConversationNavigatorScreens.FOCUS;
   } else {
-    LIST = tmp(11891).ConversationNavigatorScreens.LIST;
+    LIST = tmp(11926).ConversationNavigatorScreens.LIST;
   }
   obj2.initialRouteName = LIST;
   const tmp6 = AppFrameContainerDefault;
@@ -52,11 +52,11 @@ export default function ConversationNavigator(route) {
       name: require("ConversationNavigatorUtils").ConversationNavigatorScreens.LIST,
       options(arg0) {
         ({ route, navigation } = arg0);
-        const obj = closure_0(11892);
+        const obj = closure_0(11927);
         return obj.conversationNavigatorListHeaderOptions(route, navigation, { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND });
       },
       getComponent() {
-        return closure_0(11898).default;
+        return closure_0(11933).default;
       }
     }),
 
@@ -72,11 +72,11 @@ export default function ConversationNavigator(route) {
   obj4.initialParams = tmp9;
   obj4.options = function options(arg0) {
     ({ route, navigation } = arg0);
-    const obj = closure_0(11892);
+    const obj = closure_0(11927);
     return obj.conversationNavigatorFocusHeaderOptions(route, navigation, { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND });
   };
   obj4.getComponent = function getComponent() {
-    return closure_0(11904).default;
+    return closure_0(11939).default;
   };
   items[1] = closure_6(Navigator.Screen, obj4);
   obj2.children = items;

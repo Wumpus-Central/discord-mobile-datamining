@@ -1,13 +1,13 @@
-// === Module 12287: handleTapConjureProjectEmbed ===
+// === Module 12323: handleTapConjureProjectEmbed ===
 
-// Module 12287 (handleTapConjureProjectEmbed)
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9662 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11824 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12288 */;
+// Module 12323 (handleTapConjureProjectEmbed)
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9678 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11858 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12324 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11818 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11852 */;
 
 require = fn;
 let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
@@ -59,7 +59,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
                   }
                   c6 = 1;
                   c7 = 1;
-                  const obj6 = { value: asyncRequireImpl(12291, dependencyMap.paths), done: false };
+                  const obj6 = { value: asyncRequireImpl(12327, dependencyMap.paths), done: false };
                   return obj6;
                 } else {
                   openConjureMakeYourOwnDefault(tmp32);
@@ -87,7 +87,7 @@ let closure_7 = async function _handleTapConjureProjectEmbed(arg0) {
     }
   }
 };
-const canRemixProject = fn(5373).canRemixProject;
+const canRemixProject = fn(5387).canRemixProject;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/share/native/handleTapConjureProjectEmbed.tsx");
 

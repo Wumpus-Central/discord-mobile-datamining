@@ -1,11 +1,13 @@
-// === Module 11065: EmojiPickerNativeComponent ===
+// === Module 11084: EmojiPickerNativeComponent ===
 
-// Module 11065 (EmojiPickerNativeComponent)
+// Module 11084 (EmojiPickerNativeComponent)
 import renderElement from "renderElement" /* 114 */;
+import get_ActivityIndicator from "module_17" /* 17 */;
 import weakSet from "weakSet" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+({ codegenNativeCommands, codegenNativeComponent } = get_ActivityIndicator);
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "EmojiPickerView", directEventTypes: { topStickyHeaderRender: { registrationName: "onStickyHeaderRender" }, topPressEmoji: { registrationName: "onPressEmoji" }, topLongPressEmoji: { registrationName: "onLongPressEmoji" }, topScroll: { registrationName: "onScroll" }, topScrollBeginDrag: { registrationName: "onScrollBeginDrag" }, topScrollEndDrag: { registrationName: "onScrollEndDrag" }, topShowNitroUpsell: { registrationName: "onShowNitroUpsell" } }, validAttributes: null };
 const merged = Object.assign(weakSet.ConditionallyIgnoredEventHandlers({ onStickyHeaderRender: true, onPressEmoji: true, onLongPressEmoji: true, onScroll: true, onScrollBeginDrag: true, onScrollEndDrag: true, onShowNitroUpsell: true }));
 __INTERNAL_VIEW_CONFIG.validAttributes = { config: true, paddingTop: true, paddingBottom: true, useTier0UpsellContent: true, emojiData: true, emojiMargin: true, emojiSize: true };

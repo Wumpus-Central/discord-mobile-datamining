@@ -1,18 +1,18 @@
-// === Module 17219: QuestDockContentCollapsed ===
+// === Module 17233: QuestDockContentCollapsed ===
 
-// Module 17219 (QuestDockContentCollapsed)
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17128 */;
+// Module 17233 (QuestDockContentCollapsed)
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17139 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
-const QuestDockMode = fn(6055).QuestDockMode;
-let closure_5 = fn(17127).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+const QuestDockMode = fn(6069).QuestDockMode;
+let closure_5 = fn(17138).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { questDockContentCollapsed: null };
 const obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
@@ -59,7 +59,7 @@ export default noop.memo(function QuestDockContentCollapsed(children) {
   QuestDockContentCollapsedTsx1.__closure = items1;
   QuestDockContentCollapsedTsx1.__workletHash = 8739411300627;
   QuestDockContentCollapsedTsx1.__initData = tmp6;
-  const animatedStyle = _mod1658.useAnimatedStyle(QuestDockContentCollapsedTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(QuestDockContentCollapsedTsx1);
   const items2 = [closure_9, activeQuestDockMode, QuestDockMode, tmp];
   c0 = undefined;
   c1 = undefined;
@@ -82,9 +82,9 @@ export default noop.memo(function QuestDockContentCollapsed(children) {
   QuestDockContentCollapsedTsx2.__closure = items3;
   QuestDockContentCollapsedTsx2.__workletHash = 6789144201508;
   QuestDockContentCollapsedTsx2.__initData = tmp13;
-  const animatedProps = _mod1658.useAnimatedProps(QuestDockContentCollapsedTsx2);
+  const animatedProps = _mod1659.useAnimatedProps(QuestDockContentCollapsedTsx2);
   const obj2 = { style: null, animatedProps, children: children.children };
   const items4 = [tmp2.questDockContentCollapsed, animatedStyle];
   obj2.style = items4;
-  return jsx(_modDef1658.View, { style: null, animatedProps, children: children.children });
+  return jsx(_modDef1659.View, { style: null, animatedProps, children: children.children });
 });

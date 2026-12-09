@@ -1,8 +1,8 @@
-// === Module 8018: AppStoreAgeSignalSupport ===
+// === Module 8032: AppStoreAgeSignalSupport ===
 
-// Module 8018 (AppStoreAgeSignalSupport)
-import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import DeviceUtils from "DeviceUtils" /* 5146 */;
+// Module 8032 (AppStoreAgeSignalSupport)
+import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
+import DeviceUtils from "DeviceUtils" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 26;

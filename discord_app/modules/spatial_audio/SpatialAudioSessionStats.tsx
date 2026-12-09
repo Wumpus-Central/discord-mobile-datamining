@@ -1,14 +1,14 @@
-// === Module 5594: SpatialAudioSessionStats ===
+// === Module 5608: SpatialAudioSessionStats ===
 
-// Module 5594 (SpatialAudioSessionStats)
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5554 */;
-import classifyOutputDeviceDefault from "classifyOutputDevice" /* 5595 */;
+// Module 5608 (SpatialAudioSessionStats)
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5568 */;
+import classifyOutputDeviceDefault from "classifyOutputDevice" /* 5609 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5552 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5566 */;
 
 const require = fn;
 function requestNativeStats() {
@@ -152,12 +152,12 @@ function takeSnapshot(isSpatial, arg1) {
     OFF_UNSUPPORTED = obj.OFF_UNSUPPORTED;
   }
 }
-const React6 = fn(5553).SpatialAudioOverrideSource;
-const Constants = fn(5401);
+const React6 = fn(5567).SpatialAudioOverrideSource;
+const Constants = fn(5415);
 ({ DEFAULT_DEVICE_ID: closure_10, Features: closure_11, SpatialAudioStatus: closure_12 } = Constants);
 let obj = { OFF_UNSUPPORTED: "off_unsupported", OFF_EXPERIMENT: "off_experiment", OFF_USER: "off_user", OFF_OVERRIDE: "off_override", IDLE: "idle", ACTIVE: "active", ACTIVE_MONO: "active_mono", FAILED_INIT: "failed_init", FAILED_HRTF: "failed_hrtf", FAILED_MIX_TIMEOUT: "failed_mix_timeout" };
 let closure_14 = { [obj.OFF_UNSUPPORTED]: "duration_off_unsupported_ms", [obj.OFF_EXPERIMENT]: "duration_off_experiment_ms", [obj.OFF_USER]: "duration_off_user_ms", [obj.OFF_OVERRIDE]: "duration_off_override_ms", [obj.IDLE]: "duration_idle_ms", [obj.ACTIVE]: "duration_active_ms", [obj.ACTIVE_MONO]: "duration_active_mono_ms", [obj.FAILED_INIT]: "duration_failed_init_ms", [obj.FAILED_HRTF]: "duration_failed_hrtf_ms", [obj.FAILED_MIX_TIMEOUT]: "duration_failed_mix_timeout_ms" };
-const dependencyMap = Object.values(fn(5595).OutputDeviceClass);
+const dependencyMap = Object.values(fn(5609).OutputDeviceClass);
 let closure_16 = { mixUs: "mix_us", positioningUs: "positioning_us", renderUs: "render_us", reflectionsSimUs: "reflections_sim_us" };
 let closure_17 = ["mean", "p75", "p95", "p99", "max"];
 const size = fn(2);

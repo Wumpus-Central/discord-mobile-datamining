@@ -1,12 +1,12 @@
-// === Module 18429: useShouldRenderChannelList ===
+// === Module 18453: useShouldRenderChannelList ===
 
-// Module 18429 (useShouldRenderChannelList)
+// Module 18453 (useShouldRenderChannelList)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CacheStore from "CacheStore" /* 9692 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import CacheStore from "CacheStore" /* 9708 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
 
 require = fn;
 const ComponentActions = fn(1071).ComponentActions;
@@ -35,8 +35,8 @@ export function useShouldRenderChannelList() {
       }
     }
     function checkNavigationState() {
-      const obj = first(5365);
-      const rootNavigationRef = first(5366).getRootNavigationRef();
+      const obj = first(5379);
+      const rootNavigationRef = first(5380).getRootNavigationRef();
       let currentRoute;
       if (rootNavigationRef != null) {
         currentRoute = rootNavigationRef.getCurrentRoute();
@@ -45,14 +45,14 @@ export function useShouldRenderChannelList() {
         c7 = true;
         checkGatewayConnection(true);
       }
-      const obj2 = first(5366);
+      const obj2 = first(5380);
     }
     if (!allowRender) {
       let result = GatewayConnectionStore.addReactChangeListener(checkGatewayConnection);
       let result1 = CacheStore.addReactChangeListener(checkCacheLoadStatus);
       let ComponentDispatch = first(1108).ComponentDispatch;
       const subscription = ComponentDispatch.subscribe(constants.BOTTOM_CHANNEL_SCREEN_DRAG_START, allowRender);
-      let rootNavigationRef = first(5366).getRootNavigationRef();
+      let rootNavigationRef = first(5380).getRootNavigationRef();
       if (rootNavigationRef != null) {
         rootNavigationRef.addListener("state", checkNavigationState);
       }

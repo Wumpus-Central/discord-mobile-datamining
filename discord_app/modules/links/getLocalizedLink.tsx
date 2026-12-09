@@ -1,6 +1,6 @@
-// === Module 4999: getLocalizedLink ===
+// === Module 5015: getLocalizedLink ===
 
-// Module 4999 (getLocalizedLink)
+// Module 5015 (getLocalizedLink)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

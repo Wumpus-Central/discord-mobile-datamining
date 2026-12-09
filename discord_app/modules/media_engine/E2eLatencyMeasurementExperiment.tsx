@@ -1,7 +1,7 @@
-// === Module 15879: E2eLatencyMeasurementExperiment ===
+// === Module 15906: E2eLatencyMeasurementExperiment ===
 
-// Module 15879 (E2eLatencyMeasurementExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15906 (E2eLatencyMeasurementExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-e2e-latency-measurement", kind: "user", defaultConfig: { enabled: false }, variations: null };

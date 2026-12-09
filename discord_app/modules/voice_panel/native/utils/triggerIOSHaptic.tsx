@@ -1,8 +1,8 @@
-// === Module 19932: utils/triggerIOSHaptic ===
+// === Module 19994: utils/triggerIOSHaptic ===
 
-// Module 19932 (utils/triggerIOSHaptic)
-import HapticUtils from "HapticUtils" /* 5622 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
+// Module 19994 (utils/triggerIOSHaptic)
+import HapticUtils from "HapticUtils" /* 5636 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
 import size from "module_2" /* 2 */;
 
 const IS_IOS = VoicePanelConstants.IS_IOS;

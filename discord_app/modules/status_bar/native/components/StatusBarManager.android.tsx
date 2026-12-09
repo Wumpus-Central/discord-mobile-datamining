@@ -1,9 +1,9 @@
-// === Module 9872: StatusBarManager ===
+// === Module 9888: StatusBarManager ===
 
-// Module 9872 (StatusBarManager)
+// Module 9888 (StatusBarManager)
 import applyDefault from "apply" /* 12 */;
 import _mod17 from "module_17" /* 17 */;
-import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1645 */;
+import NativeSafeAreaInsetsModuleDefault from "NativeSafeAreaInsetsModule" /* 1646 */;
 import size from "module_2" /* 2 */;
 
 const StatusBar = _mod17.StatusBar;

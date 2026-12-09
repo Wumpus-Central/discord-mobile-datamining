@@ -1,9 +1,9 @@
-// === Module 7862: ScreenStreamIcon ===
+// === Module 7876: ScreenStreamIcon ===
 
-// Module 7862 (ScreenStreamIcon)
+// Module 7876 (ScreenStreamIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod7863 from "module_7863" /* 7863 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod7877 from "module_7877" /* 7877 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ScreenStreamIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7863, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7877, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

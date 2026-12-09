@@ -1,8 +1,8 @@
-// === Module 19326: useConjureServerProjects ===
+// === Module 19378: useConjureServerProjects ===
 
-// Module 19326 (useConjureServerProjects)
-import conjureServerProject from "conjureServerProject" /* 5375 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+// Module 19378 (useConjureServerProjects)
+import conjureServerProject from "conjureServerProject" /* 5389 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 
 const require = globalThis.__r;
 

@@ -1,10 +1,10 @@
-// === Module 10846: ThreadNotificationSettings ===
+// === Module 10864: ThreadNotificationSettings ===
 
-// Module 10846 (ThreadNotificationSettings)
+// Module 10864 (ThreadNotificationSettings)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 7676: Constants ===
+// === Module 7690: Constants ===
 
-// Module 7676 (Constants)
+// Module 7690 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_gate/native/components/Constants.tsx");

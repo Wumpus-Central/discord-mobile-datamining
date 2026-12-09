@@ -1,7 +1,7 @@
-// === Module 20815: AutoclipsExperiment ===
+// === Module 20877: AutoclipsExperiment ===
 
-// Module 20815 (AutoclipsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20877 (AutoclipsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-09-autoclips", defaultConfig: { enabled: false, marketingEnabled: false }, variations: null };

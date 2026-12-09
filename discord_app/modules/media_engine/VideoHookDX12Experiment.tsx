@@ -1,7 +1,7 @@
-// === Module 15917: VideoHookDX12Experiment ===
+// === Module 15944: VideoHookDX12Experiment ===
 
-// Module 15917 (VideoHookDX12Experiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15944 (VideoHookDX12Experiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-04-video-hook-dx12", kind: "user", defaultConfig: { enabled: false }, variations: null };

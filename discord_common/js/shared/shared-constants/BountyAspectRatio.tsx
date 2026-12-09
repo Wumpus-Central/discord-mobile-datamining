@@ -1,6 +1,6 @@
-// === Module 9781: BountyAspectRatio ===
+// === Module 9797: BountyAspectRatio ===
 
-// Module 9781 (BountyAspectRatio)
+// Module 9797 (BountyAspectRatio)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/BountyAspectRatio.tsx");

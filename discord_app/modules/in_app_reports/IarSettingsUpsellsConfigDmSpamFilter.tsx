@@ -1,11 +1,11 @@
-// === Module 8275: IarSettingsUpsellsConfigDmSpamFilter ===
+// === Module 8291: IarSettingsUpsellsConfigDmSpamFilter ===
 
-// Module 8275 (IarSettingsUpsellsConfigDmSpamFilter)
+// Module 8291 (IarSettingsUpsellsConfigDmSpamFilter)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import util from "util" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import MenuTypes from "MenuTypes" /* 8261 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import MenuTypes from "MenuTypes" /* 8277 */;
 import size from "module_2" /* 2 */;
 
 const obj = {

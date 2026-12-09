@@ -1,38 +1,38 @@
-// === Module 13913: useTimeUntilNextBadge ===
+// === Module 13937: useTimeUntilNextBadge ===
 
-// Module 13913 (useTimeUntilNextBadge)
+// Module 13937 (useTimeUntilNextBadge)
 import _mod19 from "module_19" /* 19 */;
-import _modDef2174 from "module_2174" /* 2174 */;
+import _modDef2175 from "module_2175" /* 2175 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/hooks/useTimeUntilNextBadge.tsx");
 
 export function computeDaysUntilNextBadgeDate(arg0, arg1) {
-  const obj = _modDef2174(arg0);
-  const addResult = _modDef2174(arg0).add(arg1, "months");
-  return Math.max(0, _modDef2174(arg0).add(arg1, "months").add(1, "day").diff(_modDef2174(), "days"));
+  const obj = _modDef2175(arg0);
+  const addResult = _modDef2175(arg0).add(arg1, "months");
+  return Math.max(0, _modDef2175(arg0).add(arg1, "months").add(1, "day").diff(_modDef2175(), "days"));
 }
 export function useTimeUntilNextBadge() {
-  nextTenureBadge = nextTenureBadge(13914).useNextTenureBadge();
-  let obj = nextTenureBadge(13914);
-  const premiumSince = nextTenureBadge(13911).usePremiumSince();
+  nextTenureBadge = nextTenureBadge(13938).useNextTenureBadge();
+  let obj = nextTenureBadge(13938);
+  const premiumSince = nextTenureBadge(13935).usePremiumSince();
   items = [nextTenureBadge, premiumSince];
   return useMemo(() => {
     if (null != nextTenureBadge) {
       if (null != premiumSince) {
         const tenureReqNumMonths = tmp.tenureReqNumMonths;
-        const obj = _modDef2174(premiumSince);
-        const addResult = _modDef2174(premiumSince).add(tenureReqNumMonths, "months");
+        const obj = _modDef2175(premiumSince);
+        const addResult = _modDef2175(premiumSince).add(tenureReqNumMonths, "months");
         const obj2 = { days: null, months: null };
         const _Math = Math;
-        const addResult1 = _modDef2174(premiumSince).add(tenureReqNumMonths, "months").add(1, "day");
-        const obj5 = _modDef2174(premiumSince);
-        const addResult2 = _modDef2174(premiumSince).add(tenureReqNumMonths, "months");
-        obj2.days = Math.max(0, _modDef2174(premiumSince).add(tenureReqNumMonths, "months").add(1, "day").diff(_modDef2174(), "days"));
+        const addResult1 = _modDef2175(premiumSince).add(tenureReqNumMonths, "months").add(1, "day");
+        const obj5 = _modDef2175(premiumSince);
+        const addResult2 = _modDef2175(premiumSince).add(tenureReqNumMonths, "months");
+        obj2.days = Math.max(0, _modDef2175(premiumSince).add(tenureReqNumMonths, "months").add(1, "day").diff(_modDef2175(), "days"));
         const _Math2 = Math;
         const _Math3 = Math;
-        obj2.months = Math.max(0, Math.round(addResult1.diff(_modDef2174(), "months", true)));
+        obj2.months = Math.max(0, Math.round(addResult1.diff(_modDef2175(), "months", true)));
         return obj2;
       }
     }

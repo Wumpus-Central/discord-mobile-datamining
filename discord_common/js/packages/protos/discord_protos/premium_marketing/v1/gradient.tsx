@@ -1,6 +1,6 @@
-// === Module 9584: gradient ===
+// === Module 9600: gradient ===
 
-// Module 9584 (gradient)
+// Module 9600 (gradient)
 import _mod1198 from "module_1198" /* 1198 */;
 import _slicedToArray from "module_32" /* 32 */;
 

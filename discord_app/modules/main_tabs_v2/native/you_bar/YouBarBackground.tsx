@@ -1,17 +1,17 @@
-// === Module 18631: YouBarBackground ===
+// === Module 18657: YouBarBackground ===
 
-// Module 18631 (YouBarBackground)
+// Module 18657 (YouBarBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5702 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import _modDef6871 from "module_6871" /* 6871 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17217 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import useToken from "useToken" /* 5716 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import _modDef6885 from "module_6885" /* 6885 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17231 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 function YouBarMaskedBackground(barWidth) {
@@ -31,7 +31,7 @@ function YouBarMaskedBackground(barWidth) {
   const size1 = { position: "absolute", top: YOU_BAR_HEIGHT / 2, width: 8, left: diff - 8, height: YOU_BAR_HEIGHT / 2 };
   obj5.style = size1;
   const obj4 = { style: { position: "absolute", top: YOU_BAR_HEIGHT / 2, left: diff - 1, right: 0, bottom: 0, backgroundColor: "black" } };
-  const tmp3 = _modDef6871;
+  const tmp3 = _modDef6885;
   const tmp4 = LinearGradientDefault;
   const obj9 = _modDef671("#000000");
   const items1 = [_modDef671("#000000").alpha(0).hex(), "#000000"];
@@ -89,19 +89,19 @@ function YouBarAnimatedBackground(arg0) {
   YouBarBackgroundTsx1.__closure = items1;
   YouBarBackgroundTsx1.__workletHash = 17537455487253;
   YouBarBackgroundTsx1.__initData = tmp8;
-  const animatedStyle = _mod1658.useAnimatedStyle(YouBarBackgroundTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(YouBarBackgroundTsx1);
   const obj3 = { style: null };
   const items2 = [{ position: "absolute" }, tmp.youRowFloating, { width: barWidth, height: YOU_BAR_HEIGHT, backgroundColor }, { borderTopRightRadius: 0, borderTopLeftRadius: 0 }, animatedStyle];
   obj3.style = items2;
-  return timestampProducer(_modDef1658.View, obj3);
+  return timestampProducer(_modDef1659.View, obj3);
 }
 const View = fn(17).View;
-const YouBarConstants = fn(17130);
+const YouBarConstants = fn(17141);
 const YOU_BAR_HEIGHT = YouBarConstants.YOU_BAR_HEIGHT;
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { youRowFloating: { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.modules.mobile.YOU_BAR_BORDER_RADIUS, borderTopLeftRadius: YOU_BAR_HEIGHT / 2, borderBottomLeftRadius: YOU_BAR_HEIGHT / 2 } };
 let closure_8 = createStyles.createStyles(obj);
 let closure_10 = { code: "(function YouBarBackgroundTsx1(){let[condensedReason,withSpring,questDockAnimatedBorderRadius,YOU_BAR_SPRING_CONFIG,questDockAnimatedBottomLeftRadius,borderRadius]=this.__closure;if(condensedReason==='quest-bar'){return{borderTopRightRadius:withSpring(questDockAnimatedBorderRadius.get(),YOU_BAR_SPRING_CONFIG),borderTopLeftRadius:withSpring(questDockAnimatedBorderRadius.get(),YOU_BAR_SPRING_CONFIG),borderBottomLeftRadius:withSpring(questDockAnimatedBottomLeftRadius.get(),YOU_BAR_SPRING_CONFIG)};}return{borderTopRightRadius:borderRadius,borderTopLeftRadius:borderRadius,borderBottomLeftRadius:borderRadius,borderBottomRightRadius:borderRadius};})" };

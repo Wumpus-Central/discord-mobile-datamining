@@ -1,9 +1,9 @@
-// === Module 17859: DesignSystemsLegacyButtonSetting ===
+// === Module 17881: DesignSystemsLegacyButtonSetting ===
 
-// Module 17859 (DesignSystemsLegacyButtonSetting)
+// Module 17881 (DesignSystemsLegacyButtonSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

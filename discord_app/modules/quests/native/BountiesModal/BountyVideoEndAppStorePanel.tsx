@@ -1,17 +1,17 @@
-// === Module 17019: BountyVideoEndAppStorePanel ===
+// === Module 17057: BountyVideoEndAppStorePanel ===
 
-// Module 17019 (BountyVideoEndAppStorePanel)
+// Module 17057 (BountyVideoEndAppStorePanel)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import native from "native" /* 5250 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import openURLDefault from "openURL" /* 5895 */;
-import timingPresets from "timingPresets" /* 6642 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import AnalyticsActions from "AnalyticsActions" /* 9673 */;
-import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9811 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import native from "native" /* 5264 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import openURLDefault from "openURL" /* 5909 */;
+import timingPresets from "timingPresets" /* 6656 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import AnalyticsActions from "AnalyticsActions" /* 9689 */;
+import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9827 */;
 import noop from "module_19" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
@@ -38,7 +38,7 @@ function BountyVideoEndAppStorePanelInner(metadata) {
   }, items);
   const unmountEffect = require("useMountEffect").useUnmountEffect(onPress);
   let obj2 = require("useMountEffect");
-  let items1 = [closure_10, require("module_1658").interpolate, revealProgress, sheetHeight, require("module_1658").Extrapolation];
+  let items1 = [closure_10, require("module_1659").interpolate, revealProgress, sheetHeight, require("module_1659").Extrapolation];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -63,7 +63,7 @@ function BountyVideoEndAppStorePanelInner(metadata) {
   BountyVideoEndAppStorePanelTsx1.__workletHash = 12486357955860;
   BountyVideoEndAppStorePanelTsx1.__initData = tmp6;
   let items3 = [metadata.storeUrl, onInstallPress];
-  const animatedStyle = require("module_1658").useAnimatedStyle(BountyVideoEndAppStorePanelTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(BountyVideoEndAppStorePanelTsx1);
   const callback1 = obj.useCallback(() => {
     onInstallPress(AnalyticsActions.AppStoreOverlaySurfaces.MAIN_CTA);
     openURLDefault(_undefined.storeUrl);
@@ -75,8 +75,8 @@ function BountyVideoEndAppStorePanelInner(metadata) {
     onInstallPress(AnalyticsActions.AppStoreOverlaySurfaces.RATING_STAT);
     AppStoreOverlayContent.openAppStoreReviews(_undefined.storeUrl, _undefined.platform, _undefined.appId);
   }, items4);
-  const obj3 = require("module_1658");
-  sharedValue = require("module_1658").useSharedValue(1);
+  const obj3 = require("module_1659");
+  sharedValue = require("module_1659").useSharedValue(1);
   let items5 = [sharedValue, onPress, revealProgress, sheetHeight];
   const items6 = [tmp.panel, sheetHeight];
   const memo = obj.useMemo(() => {
@@ -114,7 +114,7 @@ function BountyVideoEndAppStorePanelInner(metadata) {
     BountyVideoEndAppStorePanelTsx3.__workletHash = 14538440343336;
     BountyVideoEndAppStorePanelTsx3.__initData = tmp8;
     const onBeginResult = Gesture.Pan().activeOffsetY(8).failOffsetX([-24, 24]).onBegin(BountyVideoEndAppStorePanelTsx2);
-    const items4 = [closure_13, c2, 0.5, 800, _mod1711.scheduleOnRN, callback, timing_timing.withTiming, timingPresets.timingStandard];
+    const items4 = [closure_13, c2, 0.5, 800, _mod1712.scheduleOnRN, callback, timing_timing.withTiming, timingPresets.timingStandard];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -162,7 +162,7 @@ function BountyVideoEndAppStorePanelInner(metadata) {
   const obj5 = { style: null, children: null };
   const items8 = [memo1, animatedStyle];
   obj5.style = items8;
-  const tmp3Result = require("module_1658");
+  const tmp3Result = require("module_1659");
   const items9 = [onPress(onInstallPress, { style: tmp.scrollBody, contentContainerStyle: tmp.scrollContent, nestedScrollEnabled: true, showsVerticalScrollIndicator: false, keyboardShouldPersistTaps: "handled", children: onPress(require("AppStoreOverlayBody").AppStoreOverlayBody, { metadata, onOpenReviews: callback2, onMediaGetGamePress: callback1, onCarouselScroll, onOverlaySurfaceClick }) }), , ];
   const obj7 = { gesture: memo, children: null };
   const obj8 = { style: tmp.headerGestureTarget, children: onPress(require("ActionSheetHeaderBar").ActionSheetHeaderBar, { variant: "overlay", style: tmp.headerBar, onPress }) };
@@ -170,18 +170,18 @@ function BountyVideoEndAppStorePanelInner(metadata) {
   items9[1] = onPress(require("LegacyBaseButton").GestureDetector, obj7);
   items9[2] = onPress(require("AppStoreOverlayBody").AppStoreOverlayFooter, { onInstallPress: callback1 });
   obj5.children = items9;
-  obj4.children = sharedValue(_modDef1658.View, obj5);
+  obj4.children = sharedValue(_modDef1659.View, obj5);
   return onPress(closure_5, obj4);
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ACTION_SHEET_BORDER_RADIUS = fn(7600).ACTION_SHEET_BORDER_RADIUS;
+const ACTION_SHEET_BORDER_RADIUS = fn(7614).ACTION_SHEET_BORDER_RADIUS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { root: { position: "absolute", left: 0, right: 0, bottom: 0, zIndex: 10 }, panel: { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, borderTopLeftRadius: ACTION_SHEET_BORDER_RADIUS, borderTopRightRadius: ACTION_SHEET_BORDER_RADIUS, overflow: "hidden", flexDirection: "column" }, headerBar: { zIndex: 1 }, headerGestureTarget: { position: "absolute", top: 0, left: 0, right: 0, height: 48, zIndex: 2 }, scrollBody: { flex: 1, minHeight: 0 }, scrollContent: null };
 let obj3 = { backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND, borderTopLeftRadius: ACTION_SHEET_BORDER_RADIUS, borderTopRightRadius: ACTION_SHEET_BORDER_RADIUS, overflow: "hidden", flexDirection: "column" };
-obj2.scrollContent = { paddingBottom: fn(9816).APP_STORE_OVERLAY_FOOTER_GRADIENT_HEIGHT };
+obj2.scrollContent = { paddingBottom: fn(9832).APP_STORE_OVERLAY_FOOTER_GRADIENT_HEIGHT };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_10 = { code: "(function BountyVideoEndAppStorePanelTsx1(){let[interpolate,revealProgress,sheetHeight,Extrapolation]=this.__closure;return{transform:[{translateY:interpolate(revealProgress.get(),[0,1],[sheetHeight,0],Extrapolation.CLAMP)}]};})" };
 let closure_11 = { code: "(function BountyVideoEndAppStorePanelTsx2(){let[dragStartProgress,revealProgress]=this.__closure;dragStartProgress.set(revealProgress.get());})" };

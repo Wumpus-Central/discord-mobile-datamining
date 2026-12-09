@@ -1,10 +1,10 @@
-// === Module 2129: BaseTelemetryExportChannel ===
+// === Module 2130: BaseTelemetryExportChannel ===
 
-// Module 2129 (BaseTelemetryExportChannel)
+// Module 2130 (BaseTelemetryExportChannel)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2130 */;
+import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2131 */;
 
 require = fn;
 class BaseTelemetryExportChannel extends tmp2 {

@@ -1,15 +1,15 @@
-// === Module 19109: ConjureAppBuildRequest ===
+// === Module 19159: ConjureAppBuildRequest ===
 
-// Module 19109 (ConjureAppBuildRequest)
+// Module 19159 (ConjureAppBuildRequest)
 import util from "util" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import createNonce from "createNonce" /* 10760 */;
-import conjureSendToProject from "conjureSendToProject" /* 10767 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19105 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19110 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import createNonce from "createNonce" /* 10773 */;
+import conjureSendToProject from "conjureSendToProject" /* 10780 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19155 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19160 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 
 require = fn;
 const size = fn(2);
@@ -22,7 +22,7 @@ export function appBuildRequestSentToast(arr) {
   const obj = { names: null };
   const mapped = arr.map((name) => name.name);
   obj.names = mapped.join(", ");
-  return intl.formatToPlainString(_modDef4340.RZO35O, obj);
+  return intl.formatToPlainString(_modDef4345.RZO35O, obj);
 }
 export function useConjureAppBuildRequestForm(projectId, request, canSend, onDismiss, onSent) {
   importDefault = request;
@@ -102,11 +102,11 @@ export function useConjureAppBuildRequestForm(projectId, request, canSend, onDis
               [tmp, arr] = arg0;
               const mapped = arr.map((name) => {
                 const intl = closure_1_0(1113).intl;
-                return intl.formatToPlainString(closure_1_1(4340).tcDZw9, { name: name.name, projectId: name.projectId });
+                return intl.formatToPlainString(closure_1_1(4345).tcDZw9, { name: name.name, projectId: name.projectId });
               });
               const targets = mapped.join(", ");
               let intl = closure_1_0(1113).intl;
-              return "" + intl.formatToPlainString(closure_1_1(4340).jZlNst, { targets }) + "\n\n" + tmp;
+              return "" + intl.formatToPlainString(closure_1_1(4345).jZlNst, { targets }) + "\n\n" + tmp;
             });
             return arr.join("\n\n");
           })(arr));

@@ -1,25 +1,25 @@
-// === Module 6045: SubscribeModalGuildSelect ===
+// === Module 6059: SubscribeModalGuildSelect ===
 
-// Module 6045 (SubscribeModalGuildSelect)
+// Module 6059 (SubscribeModalGuildSelect)
 import nativeDefault from "native" /* 575 */;
-import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6042 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6053 */;
-import SearchBarNavDefault from "SearchBarNav" /* 13221 */;
+import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6056 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6067 */;
+import SearchBarNavDefault from "SearchBarNav" /* 13246 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SortedGuildStore from "SortedGuildStore" /* 6046 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SortedGuildStore from "SortedGuildStore" /* 6060 */;
 
 const require = fn;
 const ScrollView = fn(17).ScrollView;
-let closure_9 = fn(6044).PremiumGuildSubscribeModalScenes;
+let closure_9 = fn(6058).PremiumGuildSubscribeModalScenes;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { safeArea: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexGrow: 1, flexShrink: 1 }, guildList: { padding: 16 }, guildOption: { flexDirection: "row", alignItems: "center", paddingVertical: 10 }, guildName: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexGrow: 1, flexShrink: 1 };
-obj2.guildName = { marginLeft: 32, fontSize: 16, lineHeight: 20, color: fn(6052).DARK_WHITE_500_LIGHT_PRIMARY_660 };
+obj2.guildName = { marginLeft: 32, fontSize: 16, lineHeight: 20, color: fn(6066).DARK_WHITE_500_LIGHT_PRIMARY_660 };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_boosting/native/premium_guild_subscribe_modal/SubscribeModalGuildSelect.tsx");
@@ -30,7 +30,7 @@ export default function SubscribeModalGuildSelect(guildBoostSlots) {
   first = undefined;
   const tmp = closure_13();
   dependencyMap = tmp;
-  _slicedToArray = guildBoostSlots(1505).useNavigation();
+  _slicedToArray = guildBoostSlots(1506).useNavigation();
   [first, obj4.onChange] = first.useState("");
   items = [guildBoostSlots];
   const memo = first.useMemo(() => {
@@ -58,7 +58,7 @@ export default function SubscribeModalGuildSelect(guildBoostSlots) {
     }
     return set;
   }, items);
-  let obj = guildBoostSlots(1505);
+  let obj = guildBoostSlots(1506);
   const items1 = [GuildStore, SortedGuildStore];
   const items2 = [first, memo];
   const stateFromStoresArray = guildBoostSlots(504).useStateFromStoresArray(items1, () => {
@@ -109,7 +109,7 @@ export default function SubscribeModalGuildSelect(guildBoostSlots) {
   obj4.onClose = BoostingActionCreatorsAll.closeApplyBoostModal;
   const items3 = [closure_11(SearchBarNavDefault, obj4), ];
   const obj5 = { style: tmp.guildList, keyboardShouldPersistTaps: "always", children: null };
-  obj5.children = closure_11(guildBoostSlots(7571).SafeAreaPaddingView, {
+  obj5.children = closure_11(guildBoostSlots(7585).SafeAreaPaddingView, {
     bottom: true,
     children: stateFromStoresArray.map((guild) => {
       const obj = {
@@ -128,5 +128,5 @@ export default function SubscribeModalGuildSelect(guildBoostSlots) {
   });
   items3[1] = closure_11(memo, obj5);
   obj3.children = items3;
-  return closure_12(guildBoostSlots(7571).SafeAreaPaddingView, obj3);
+  return closure_12(guildBoostSlots(7585).SafeAreaPaddingView, obj3);
 };

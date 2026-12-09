@@ -1,16 +1,16 @@
-// === Module 14642: ForumChannelHeader ===
+// === Module 14667: ForumChannelHeader ===
 
-// Module 14642 (ForumChannelHeader)
-import ForumChannelSearch from "ForumChannelSearch" /* 14628 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14643 */;
+// Module 14667 (ForumChannelHeader)
+import ForumChannelSearch from "ForumChannelSearch" /* 14653 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14668 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
-let closure_5 = createStyles.createStyles({ search: { flex: 1, flexShrink: 1, flexDirection: "row", alignItems: "center", paddingStart: 4, height: fn(9022).MIN_HEADER_HEIGHT } });
-const obj = { search: { flex: 1, flexShrink: 1, flexDirection: "row", alignItems: "center", paddingStart: 4, height: fn(9022).MIN_HEADER_HEIGHT } };
+const createStyles = fn(5204);
+let closure_5 = createStyles.createStyles({ search: { flex: 1, flexShrink: 1, flexDirection: "row", alignItems: "center", paddingStart: 4, height: fn(9038).MIN_HEADER_HEIGHT } });
+const obj = { search: { flex: 1, flexShrink: 1, flexDirection: "row", alignItems: "center", paddingStart: 4, height: fn(9038).MIN_HEADER_HEIGHT } };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/header/ForumChannelHeader.tsx");
 

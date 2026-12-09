@@ -1,9 +1,9 @@
-// === Module 7700: SocialLayerStorefrontConstants ===
+// === Module 7714: SocialLayerStorefrontConstants ===
 
-// Module 7700 (SocialLayerStorefrontConstants)
+// Module 7714 (SocialLayerStorefrontConstants)
 import Constants from "Constants" /* 1071 */;
 import UserStoreConstants from "UserStoreConstants" /* 1406 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

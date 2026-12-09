@@ -1,29 +1,29 @@
-// === Module 2179: PremiumUtils ===
+// === Module 2180: PremiumUtils ===
 
-// Module 2179 (PremiumUtils)
+// Module 2180 (PremiumUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import initialize from "initialize" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import _modDef2174 from "module_2174" /* 2174 */;
-import PremiumSubscription from "PremiumSubscription" /* 2191 */;
-import _modDef2940 from "module_2940" /* 2940 */;
-import _modDef3756 from "module_3756" /* 3756 */;
-import BillingUtils from "BillingUtils" /* 5000 */;
-import DateUtils from "DateUtils" /* 5010 */;
-import openURLDefault from "openURL" /* 5895 */;
-import PriceUtils from "PriceUtils" /* 5979 */;
-import CheckoutError from "CheckoutError" /* 11760 */;
-import useFPDurationLeft from "useFPDurationLeft" /* 14017 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+import _modDef2175 from "module_2175" /* 2175 */;
+import PremiumSubscription from "PremiumSubscription" /* 2192 */;
+import _modDef2941 from "module_2941" /* 2941 */;
+import _modDef3759 from "module_3759" /* 3759 */;
+import BillingUtils from "BillingUtils" /* 5016 */;
+import DateUtils from "DateUtils" /* 5025 */;
+import openURLDefault from "openURL" /* 5909 */;
+import PriceUtils from "PriceUtils" /* 5993 */;
+import CheckoutError from "CheckoutError" /* 11792 */;
+import useFPDurationLeft from "useFPDurationLeft" /* 14041 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import BillingInfoStore from "BillingInfoStore" /* 2180 */;
-import PaymentSourceStore from "PaymentSourceStore" /* 2181 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import BillingInfoStore from "BillingInfoStore" /* 2181 */;
+import PaymentSourceStore from "PaymentSourceStore" /* 2182 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 
 require = fn;
 function getPremiumPlanItem(subscription) {
@@ -313,7 +313,7 @@ function getIntervalString(interval, arg1, arg2) {
       const formatToPlainString = intl9.formatToPlainString;
       if (flag) {
         const obj2 = { intervalCount: num };
-        let formatToPlainStringResult1 = formatToPlainString(_modDef2940.G1Q40N, obj2);
+        let formatToPlainStringResult1 = formatToPlainString(_modDef2941.G1Q40N, obj2);
       } else {
         const obj3 = { intervalCount: num };
         formatToPlainStringResult1 = formatToPlainString(util.t["0UlZnH"], obj3);
@@ -464,7 +464,7 @@ function getDisplayName(planId, arg1, arg2) {
       let stringResult = intl10.string(util.t.SmVbHc);
     } else {
       const obj5 = { premiumGroupProductName: closure_46() };
-      stringResult = intl10.formatToPlainString(_modDef3756["8bPDtb"], obj5);
+      stringResult = intl10.formatToPlainString(_modDef3759["8bPDtb"], obj5);
     }
     return stringResult;
   } else if (SubscriptionPlans.PREMIUM_YEAR_TIER_2 === planId) {
@@ -759,8 +759,8 @@ function getPlanDescription(arg0) {
                 } else if (constants4.PAUSE_PENDING === CANCELED) {
                   let diffResult = null;
                   if (null != subscription.pauseEndsAt) {
-                    diffResult = _modDef2174(subscription.pauseEndsAt).diff(subscription.currentPeriodEnd, "days");
-                    const obj19 = _modDef2174(subscription.pauseEndsAt);
+                    diffResult = _modDef2175(subscription.pauseEndsAt).diff(subscription.currentPeriodEnd, "days");
+                    const obj19 = _modDef2175(subscription.pauseEndsAt);
                   }
                   if (null != diffResult) {
                     const intl11 = util.intl;
@@ -782,8 +782,8 @@ function getPlanDescription(arg0) {
                 } else if (constants4.BILLING_RETRY === CANCELED) {
                   const intl8 = util.intl;
                   const obj15 = { endDate: null };
-                  const obj16 = _modDef2174(subscription.currentPeriodStart);
-                  obj15.endDate = _modDef2174(subscription.currentPeriodStart).add(closure_1_29, "days").toDate();
+                  const obj16 = _modDef2175(subscription.currentPeriodStart);
+                  obj15.endDate = _modDef2175(subscription.currentPeriodStart).add(closure_1_29, "days").toDate();
                   return intl8.format(util.t["IlJ/HV"], obj15);
                 } else if (constants4.PAST_DUE === CANCELED) {
                   const intl7 = util.intl;
@@ -889,8 +889,8 @@ function getPlanDescription(arg0) {
             } else if (constants4.PAUSE_PENDING === CANCELED) {
               let diffResult1 = null;
               if (null != subscription.pauseEndsAt) {
-                diffResult1 = _modDef2174(subscription.pauseEndsAt).diff(subscription.currentPeriodEnd, "days");
-                const obj32 = _modDef2174(subscription.pauseEndsAt);
+                diffResult1 = _modDef2175(subscription.pauseEndsAt).diff(subscription.currentPeriodEnd, "days");
+                const obj32 = _modDef2175(subscription.pauseEndsAt);
               }
               if (null != diffResult1) {
                 const intl18 = util.intl;
@@ -959,8 +959,8 @@ function getPlanDescription(arg0) {
         } else if (constants4.PAUSE_PENDING === CANCELED) {
           let diffResult2 = null;
           if (null != subscription.pauseEndsAt) {
-            diffResult2 = _modDef2174(subscription.pauseEndsAt).diff(subscription.currentPeriodEnd, "days");
-            const obj42 = _modDef2174(subscription.pauseEndsAt);
+            diffResult2 = _modDef2175(subscription.pauseEndsAt).diff(subscription.currentPeriodEnd, "days");
+            const obj42 = _modDef2175(subscription.pauseEndsAt);
           }
           if (null != diffResult2) {
             const intl25 = util.intl;
@@ -1064,9 +1064,9 @@ function getBillingGracePeriodDaysAndExpiresDate(subscription) {
       prop = metadata.apple_grace_period_expires_date;
     }
     if (null != prop) {
-      const obj11 = _modDef2174(subscription.metadata.apple_grace_period_expires_date);
+      const obj11 = _modDef2175(subscription.metadata.apple_grace_period_expires_date);
       const obj3 = { days: null, expiresDate: null };
-      obj3.days = _modDef2174.duration(obj11.diff(subscription.currentPeriodStart)).days();
+      obj3.days = _modDef2175.duration(obj11.diff(subscription.currentPeriodStart)).days();
       obj3.expiresDate = obj11;
       return obj3;
     }
@@ -1084,10 +1084,10 @@ function getBillingGracePeriodDaysAndExpiresDate(subscription) {
         prop2 = metadata3.google_original_expires_date;
       }
       if (null != prop2) {
-        const obj7 = _modDef2174(subscription.metadata.google_grace_period_expires_date);
+        const obj7 = _modDef2175(subscription.metadata.google_grace_period_expires_date);
         const obj4 = { days: null, expiresDate: null };
-        const tmp20 = _modDef2174(subscription.metadata.google_original_expires_date);
-        obj4.days = _modDef2174.duration(obj7.diff(tmp20)).days();
+        const tmp20 = _modDef2175(subscription.metadata.google_original_expires_date);
+        obj4.days = _modDef2175.duration(obj7.diff(tmp20)).days();
         obj4.expiresDate = obj7;
         return obj4;
       }
@@ -1095,7 +1095,7 @@ function getBillingGracePeriodDaysAndExpiresDate(subscription) {
   }
   if (subscription.isPurchasedExternally) {
     const tmp15 = subscription.isPurchasedViaApple ? closure_1_17 : collapsedCategories;
-    const obj5 = { days: tmp15, expiresDate: _modDef2174(subscription.currentPeriodStart).add(tmp15, "days") };
+    const obj5 = { days: tmp15, expiresDate: _modDef2175(subscription.currentPeriodStart).add(tmp15, "days") };
     return obj5;
   } else {
     const metadata4 = subscription.metadata;
@@ -1110,12 +1110,12 @@ function getBillingGracePeriodDaysAndExpiresDate(subscription) {
         prop4 = metadata5.grace_period_expires_date;
       }
       const obj8 = { days: null, expiresDate: null };
-      obj8.days = _modDef2174(prop4).diff(subscription.currentPeriodStart, "days");
-      obj8.expiresDate = _modDef2174(subscription.metadata.grace_period_expires_date);
+      obj8.days = _modDef2175(prop4).diff(subscription.currentPeriodStart, "days");
+      obj8.expiresDate = _modDef2175(subscription.metadata.grace_period_expires_date);
       return obj8;
     } else {
       const tmp8 = null == subscription.paymentSourceId ? closure_1_19 : closure_1_30;
-      obj = { days: tmp8, expiresDate: _modDef2174(subscription.currentPeriodStart).add(tmp8, "days") };
+      obj = { days: tmp8, expiresDate: _modDef2175(subscription.currentPeriodStart).add(tmp8, "days") };
       return obj;
     }
   }
@@ -1125,7 +1125,7 @@ function getExpectedRenewalDate(premiumSubscription, fractionalPremiumInfo) {
   let toDateResult = date;
   if (!tmp2) {
     const unactivatedUnits = fractionalPremiumInfo.unactivatedUnits;
-    obj = _modDef2174(date);
+    obj = _modDef2175(date);
     let addResult = obj;
     if (unactivatedUnits.length > 0) {
       const mapped = unactivatedUnits.map((skuId) => skuId.skuId);
@@ -1156,7 +1156,7 @@ function getBillingInformationString(status, subscriptionPeriodStart, arg2) {
   }
   let tmp2 = fractionalPremiumInfo;
   if (fractionalPremiumInfo === undefined) {
-    obj = { isFractionalPremiumActive: false, fetched: true, fractionalState: constants6.NONE, startsAt: _modDef2174(0), endsAt: _modDef2174(0), currentEntitlementId: "", currentEntitlementEndsAt: _modDef2174(0), unactivatedUnits: [] };
+    obj = { isFractionalPremiumActive: false, fetched: true, fractionalState: constants6.NONE, startsAt: _modDef2175(0), endsAt: _modDef2175(0), currentEntitlementId: "", currentEntitlementEndsAt: _modDef2175(0), unactivatedUnits: [] };
     tmp2 = obj;
   }
   let tmp6 = subscriptionPeriodStart;
@@ -1248,7 +1248,7 @@ function getBillingInformationString(status, subscriptionPeriodStart, arg2) {
       isPurchasedViaGoogle = null != prop;
     }
     if (isPurchasedViaGoogle) {
-      expiresDate = _modDef2174(status.metadata.google_grace_period_expires_date);
+      expiresDate = _modDef2175(status.metadata.google_grace_period_expires_date);
     }
     let isPurchasedViaApple = status.isPurchasedViaApple;
     if (isPurchasedViaApple) {
@@ -1260,7 +1260,7 @@ function getBillingInformationString(status, subscriptionPeriodStart, arg2) {
       isPurchasedViaApple = null != prop1;
     }
     if (isPurchasedViaApple) {
-      expiresDate = _modDef2174(status.metadata.apple_grace_period_expires_date);
+      expiresDate = _modDef2175(status.metadata.apple_grace_period_expires_date);
     }
     const intl9 = tmp14(1113).intl;
     const format2 = intl9.format;
@@ -1341,7 +1341,7 @@ function getBillingInformationString(status, subscriptionPeriodStart, arg2) {
           let toDateResult = date;
           if (!tmp26) {
             const unactivatedUnits = tmp2.unactivatedUnits;
-            const obj3 = _modDef2174(date);
+            const obj3 = _modDef2175(date);
             let addResult = obj3;
             if (unactivatedUnits.length > 0) {
               const mapped1 = unactivatedUnits.map((skuId) => skuId.skuId);
@@ -1378,8 +1378,8 @@ function getBillingInformationString(status, subscriptionPeriodStart, arg2) {
         }
       }
     }
-    const obj10 = _modDef2174(status.currentPeriodStart);
-    const toDateResult1 = _modDef2174(status.currentPeriodStart).add(status.status === constants4.BILLING_RETRY ? closure_1_29 : closure_1_26, "days").toDate();
+    const obj10 = _modDef2175(status.currentPeriodStart);
+    const toDateResult1 = _modDef2175(status.currentPeriodStart).add(status.status === constants4.BILLING_RETRY ? closure_1_29 : closure_1_26, "days").toDate();
     if (status.isPurchasedExternally) {
       if (!status.isPurchasedViaGoogle) {
         const intl7 = tmp14(1113).intl;
@@ -1403,7 +1403,7 @@ function getBillingInformationString(status, subscriptionPeriodStart, arg2) {
         }
         PAYMENT_SOURCE_MANAGEMENT = constants9.PAYMENT_SOURCE_MANAGEMENT;
       } else {
-        tmp14(2192);
+        tmp14(2193);
       }
       const intl8 = tmp14(1113).intl;
       const obj19 = { endDate: toDateResult1 };
@@ -1413,7 +1413,7 @@ function getBillingInformationString(status, subscriptionPeriodStart, arg2) {
       const obj20 = { endDate: toDateResult1, price: formatPriceResult };
       return intl6.format(tmp14(1113).t.EMTLOT, obj20);
     }
-    const addResult1 = _modDef2174(status.currentPeriodStart).add(status.status === constants4.BILLING_RETRY ? closure_1_29 : closure_1_26, "days");
+    const addResult1 = _modDef2175(status.currentPeriodStart).add(status.status === constants4.BILLING_RETRY ? closure_1_29 : closure_1_26, "days");
   }
 }
 function extendDateWithUnconsumedFractionalPremium(date, unactivatedFractionalPremiumUnits, diff, excludeReverseTrialFromCountdown) {
@@ -1421,7 +1421,7 @@ function extendDateWithUnconsumedFractionalPremium(date, unactivatedFractionalPr
   if (!excludeReverseTrialFromCountdown) {
     tmp4 = date;
   }
-  const tmp3Result = _modDef2174(tmp4);
+  const tmp3Result = _modDef2175(tmp4);
   let addResult = tmp3Result;
   if (unactivatedFractionalPremiumUnits.length > 0) {
     const mapped = unactivatedFractionalPremiumUnits.map((skuId) => skuId.skuId);
@@ -1442,7 +1442,7 @@ function extendDateWithUnconsumedFractionalPremium(date, unactivatedFractionalPr
   if (!excludeReverseTrialFromCountdown) {
     addResult1 = addResult;
     if (undefined !== diff) {
-      const diffResult = diff.diff(_modDef2174(), "hours", true);
+      const diffResult = diff.diff(_modDef2175(), "hours", true);
       addResult1 = addResult;
       if (diffResult > 0) {
         addResult1 = addResult.add(diffResult, "hours");
@@ -1735,7 +1735,7 @@ function getBillingReviewSubheader(arg0, id, arg2) {
   } else if (SubscriptionPlans.PREMIUM_GROUP_MONTH === id) {
     const intl4 = util.intl;
     const obj2 = { premiumGroupProductName: closure_46() };
-    return intl4.formatToPlainString(_modDef3756.LwdrNi, obj2);
+    return intl4.formatToPlainString(_modDef3759.LwdrNi, obj2);
   } else if (SubscriptionPlans.PREMIUM_YEAR_TIER_2 === id) {
     const intl3 = util.intl;
     const string = intl3.string;
@@ -2143,13 +2143,13 @@ function getDaysRemainingUntilSubscriptionCurrentPeriodEnds(currentPeriodEnd) {
   const date = new Date(currentPeriodEnd.currentPeriodEnd);
   return Math.max(1, Math.ceil(obj.differenceInDays(date, new Date())));
 }
-const isNoneSubscription = fn(2176).isNoneSubscription;
+const isNoneSubscription = fn(2177).isNoneSubscription;
 let Constants = fn(1071);
 ({ InvoiceStatusTypes: closure_11, PaymentGateways: closure_12, PriceSetAssignmentPurchaseTypes: map1, SubscriptionStatusTypes: closure_14 } = Constants);
 const PremiumConstants = fn(1391);
 ({ DISCOUNTS: closure_15, ANNUAL_DISCOUNT_PERCENTAGE_FALLBACK: closure_16, DEFAULT_APPLE_GRACE_PERIOD_DAYS: closure_17, DEFAULT_GOOGLE_GRACE_PERIOD_DAYS: closure_18, DEFAULT_MAX_GRACE_PERIOD_DAYS: closure_19, DISCOUNT_DURATION_FALLBACK: closure_20, DISCOUNT_PERCENTAGE_FALLBACK: closure_21, DiscountUserUsageLimitIntervalTypes: closure_22, FRACTIONAL_PREMIUM_SKU_INTERVAL_COUNTS: closure_23, FractionalPremiumIntervalTypes: closure_24, FractionalPremiumStates: closure_25, MAX_ACCOUNT_HOLD_DAYS: closure_26, MAX_PAYMENT_PROCESSING_TIME_DAYS: closure_27, NUM_FREE_GUILD_BOOSTS_WITH_PREMIUM: closure_28, PAID_SUBSCRIPTION_MAX_BILLING_RETRY_DAYS: closure_29, PAID_SUBSCRIPTION_MAX_GRACE_PERIOD_DAYS: closure_30, PREMIUM_GUILD_SUBSCRIPTION_PLANS: closure_31, PREMIUM_PLANS: closure_32, PREMIUM_SKU_TO_MONTHLY_PLAN: items, PREMIUM_TIER_2_PLANS: closure_34, PREMIUM_TIER_2_REVERSE_FOLLOWUP_TRIAL_ID: closure_35, PREMIUM_TIER_2_TRIAL_FOR_EVERYONE_TRIAL_ID: closure_36, PREMIUM_TYPE_DISPLAY_NAME: closure_37, PremiumSubscriptionSKUs: closure_38, PremiumTypes: closure_39, SubscriptionIntervalTypes: closure_40, SubscriptionPlanInfo: closure_41, SubscriptionPlans } = PremiumConstants);
 ({ TRIAL_FOR_EVERYONE_OFFER_EXPIRES_APPROACHING_THRESHOLD: closure_43, USER_PREMIUM_OFFER_EXPIRES_APPROACHING_4_DAY_THRESHOLD: closure_44, USER_PREMIUM_OFFER_EXPIRES_APPROACHING_7_DAY_THRESHOLD: closure_45 } = PremiumConstants);
-let closure_46 = fn(2193).getPremiumGroupProductName;
+let closure_46 = fn(2194).getPremiumGroupProductName;
 Constants = fn(1082);
 ({ CurrencyCodes: closure_47, PaymentGatewayToFriendlyName: closure_48, PREPAID_PAYMENT_SOURCES: closure_49 } = Constants);
 const constants9 = { PAYMENT_SOURCE_MANAGEMENT: "https://support.apple.com/HT201266", BILLING_HISTORY: "https://support.apple.com/HT201266", SUBSCRIPTION_MANAGEMENT: "https://support.apple.com/HT202039" };
@@ -2162,9 +2162,9 @@ let set = new Set(items);
 let tmp5 = new LoggerDefault("PremiumUtils.tsx");
 const frozen = Object.freeze({
   isNewUser,
-  isPremiumAtLeast: fn(2113).isPremiumAtLeast,
-  isPremium: fn(2113).isPremium,
-  isPremiumExactly: fn(2113).isPremiumExactly,
+  isPremiumAtLeast: fn(2114).isPremiumAtLeast,
+  isPremium: fn(2114).isPremium,
+  isPremiumExactly: fn(2114).isPremiumExactly,
   isPremiumEligible,
   getPrice,
   getDefaultPrice,
@@ -2181,7 +2181,7 @@ const frozen = Object.freeze({
     return skuId === regex.TIER_0 || skuId === regex.TIER_1 || skuId === regex.TIER_2;
   },
   getIntervalMonths,
-  getUserMaxFileSize: fn(9927).getUserMaxFileSize,
+  getUserMaxFileSize: fn(9943).getUserMaxFileSize,
   getSkuIdForPlan(planId) {
     if (null == dependencyMap2[planId]) {
       const _Error = Error;
@@ -2296,35 +2296,35 @@ const frozen = Object.freeze({
   calculateYearlyPlanMonthlyRateAmount,
   getDaysSincePremium,
   getDaysRemainingUntilSubscriptionCurrentPeriodEnds,
-  canUseAnimatedEmojis: fn(10060).canUseAnimatedEmojis,
-  canUseEmojisEverywhere: fn(10060).canUseEmojisEverywhere,
-  canUseSoundboardEverywhere: fn(10060).canUseSoundboardEverywhere,
-  canUseCustomCallSounds: fn(10060).canUseCustomCallSounds,
-  canUploadLargeFiles: fn(10060).canUploadLargeFiles,
-  canUseBadges: fn(10060).canUseBadges,
-  canUseHighVideoUploadQuality: fn(10060).canUseHighVideoUploadQuality,
-  canEditDiscriminator: fn(10060).canEditDiscriminator,
-  hasBoostDiscount: fn(10060).hasBoostDiscount,
-  canUseAnimatedAvatar: fn(10060).canUseAnimatedAvatar,
-  canInstallPremiumApplications: fn(10060).canInstallPremiumApplications,
-  canUseIncreasedMessageLength: fn(10060).canUseIncreasedMessageLength,
-  canUseIncreasedGuildCap: fn(10060).canUseIncreasedGuildCap,
-  canRedeemPremiumPerks: fn(10060).canRedeemPremiumPerks,
-  canUsePremiumProfileCustomization: fn(10060).canUsePremiumProfileCustomization,
-  canUsePremiumAppIcons: fn(10060).canUsePremiumAppIcons,
-  canUsePremiumGuildMemberProfile: fn(10060).canUsePremiumGuildMemberProfile,
-  canUseClientThemes: fn(10060).canUseClientThemes,
-  canStreamQuality: fn(10060).canStreamQuality,
-  canUseQuestOrbMultiplier: fn(10060).canUseQuestOrbMultiplier,
-  hasFreeBoosts: fn(10060).hasFreeBoosts,
-  canUseCustomStickersEverywhere: fn(10060).canUseCustomStickersEverywhere,
-  canUseCustomBackgrounds: fn(10060).canUseCustomBackgrounds,
-  canUseCollectibles: fn(10060).canUseCollectibles,
-  canUseMonthlyOrbs: fn(10060).canUseMonthlyOrbs,
-  canUseShopDiscounts: fn(10060).canUseShopDiscounts,
-  canUseMoreQuestOrbs: fn(10060).canUseMoreQuestOrbs,
+  canUseAnimatedEmojis: fn(10074).canUseAnimatedEmojis,
+  canUseEmojisEverywhere: fn(10074).canUseEmojisEverywhere,
+  canUseSoundboardEverywhere: fn(10074).canUseSoundboardEverywhere,
+  canUseCustomCallSounds: fn(10074).canUseCustomCallSounds,
+  canUploadLargeFiles: fn(10074).canUploadLargeFiles,
+  canUseBadges: fn(10074).canUseBadges,
+  canUseHighVideoUploadQuality: fn(10074).canUseHighVideoUploadQuality,
+  canEditDiscriminator: fn(10074).canEditDiscriminator,
+  hasBoostDiscount: fn(10074).hasBoostDiscount,
+  canUseAnimatedAvatar: fn(10074).canUseAnimatedAvatar,
+  canInstallPremiumApplications: fn(10074).canInstallPremiumApplications,
+  canUseIncreasedMessageLength: fn(10074).canUseIncreasedMessageLength,
+  canUseIncreasedGuildCap: fn(10074).canUseIncreasedGuildCap,
+  canRedeemPremiumPerks: fn(10074).canRedeemPremiumPerks,
+  canUsePremiumProfileCustomization: fn(10074).canUsePremiumProfileCustomization,
+  canUsePremiumAppIcons: fn(10074).canUsePremiumAppIcons,
+  canUsePremiumGuildMemberProfile: fn(10074).canUsePremiumGuildMemberProfile,
+  canUseClientThemes: fn(10074).canUseClientThemes,
+  canStreamQuality: fn(10074).canStreamQuality,
+  canUseQuestOrbMultiplier: fn(10074).canUseQuestOrbMultiplier,
+  hasFreeBoosts: fn(10074).hasFreeBoosts,
+  canUseCustomStickersEverywhere: fn(10074).canUseCustomStickersEverywhere,
+  canUseCustomBackgrounds: fn(10074).canUseCustomBackgrounds,
+  canUseCollectibles: fn(10074).canUseCollectibles,
+  canUseMonthlyOrbs: fn(10074).canUseMonthlyOrbs,
+  canUseShopDiscounts: fn(10074).canUseShopDiscounts,
+  canUseMoreQuestOrbs: fn(10074).canUseMoreQuestOrbs,
   formatPriceString,
-  StreamQuality: fn(10060).StreamQuality
+  StreamQuality: fn(10074).StreamQuality
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/PremiumUtils.tsx");
@@ -3286,12 +3286,12 @@ export function getPremiumTypeFromPlanId(arg0) {
 export function isNitroLockedState(arg0) {
   return "isNitroLocked" in arg0;
 }
-export const isPremiumAtLeast = fn(2113).isPremiumAtLeast;
-export const isPremiumAtMost = fn(2113).isPremiumAtMost;
-export const isPremium = fn(2113).isPremium;
-export const isPremiumExactly = fn(2113).isPremiumExactly;
-export const getMaxFileSizeForPremiumType = fn(10060).getMaxFileSizeForPremiumType;
-export const StreamQuality = fn(10060).StreamQuality;
+export const isPremiumAtLeast = fn(2114).isPremiumAtLeast;
+export const isPremiumAtMost = fn(2114).isPremiumAtMost;
+export const isPremium = fn(2114).isPremium;
+export const isPremiumExactly = fn(2114).isPremiumExactly;
+export const getMaxFileSizeForPremiumType = fn(10074).getMaxFileSizeForPremiumType;
+export const StreamQuality = fn(10074).StreamQuality;
 export function useHasTier2Premium() {
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());

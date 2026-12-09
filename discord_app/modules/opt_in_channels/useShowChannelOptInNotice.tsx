@@ -1,13 +1,13 @@
-// === Module 11738: useShowChannelOptInNotice ===
+// === Module 11770: useShowChannelOptInNotice ===
 
-// Module 11738 (useShowChannelOptInNotice)
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+// Module 11770 (useShowChannelOptInNotice)
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const NULL_STRING_GUILD_ID = fn(1071).NULL_STRING_GUILD_ID;
-const ChannelFlags = fn(5045).ChannelFlags;
+const ChannelFlags = fn(5060).ChannelFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/opt_in_channels/useShowChannelOptInNotice.tsx");
 

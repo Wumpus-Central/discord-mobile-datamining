@@ -1,9 +1,9 @@
-// === Module 9591: premium_tab_tooltip ===
+// === Module 9607: premium_tab_tooltip ===
 
-// Module 9591 (premium_tab_tooltip)
+// Module 9607 (premium_tab_tooltip)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9574 */;
-import theme_aware_asset from "theme_aware_asset" /* 9578 */;
+import localized_string from "localized_string" /* 9590 */;
+import theme_aware_asset from "theme_aware_asset" /* 9594 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

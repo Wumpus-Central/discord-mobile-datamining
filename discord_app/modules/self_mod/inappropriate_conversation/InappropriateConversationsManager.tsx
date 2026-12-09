@@ -1,9 +1,9 @@
-// === Module 20821: InappropriateConversationsManager ===
+// === Module 20883: InappropriateConversationsManager ===
 
-// Module 20821 (InappropriateConversationsManager)
-import _modDef5491 from "module_5491" /* 5491 */;
-import SoundUtils from "SoundUtils" /* 10864 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+// Module 20883 (InappropriateConversationsManager)
+import _modDef5505 from "module_5505" /* 5505 */;
+import SoundUtils from "SoundUtils" /* 10882 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 function fadeIn() {
@@ -20,7 +20,7 @@ function fadeIn() {
     const rounded2 = Math.round(100 * closure_3);
     if (rounded <= 0) {
       closure_3 = (rounded2 + rounded) / 100;
-      closure_2.volume = _modDef5491(closure_3, 0, 0.5);
+      closure_2.volume = _modDef5505(closure_3, 0, 0.5);
     }
     clearInterval(c5);
     if (tmp9) {
@@ -45,7 +45,7 @@ function handlePauseMusic() {
     const rounded2 = Math.round(100 * closure_3);
     if (rounded <= 0) {
       closure_3 = (rounded2 + rounded) / 100;
-      closure_2.volume = _modDef5491(closure_3, 0, 0.5);
+      closure_2.volume = _modDef5505(closure_3, 0, 0.5);
     }
     clearInterval(c5);
     let tmp10 = 0 === rounded1;
@@ -73,7 +73,7 @@ function handleStopMusic() {
     const rounded2 = Math.round(100 * closure_3);
     if (rounded <= 0) {
       closure_3 = (rounded2 + rounded) / 100;
-      closure_2.volume = _modDef5491(closure_3, 0, 0.5);
+      closure_2.volume = _modDef5505(closure_3, 0, 0.5);
     }
     clearInterval(c5);
     let tmp10 = 0 === rounded1;

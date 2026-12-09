@@ -1,24 +1,24 @@
-// === Module 17755: PasskeyUpsellPromoSheet ===
+// === Module 17777: PasskeyUpsellPromoSheet ===
 
-// Module 17755 (PasskeyUpsellPromoSheet)
-import FastImageDefault from "FastImage" /* 5907 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7276 */;
-import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 17754 */;
-import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 17757 */;
+// Module 17777 (PasskeyUpsellPromoSheet)
+import FastImageDefault from "FastImage" /* 5921 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7290 */;
+import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 17776 */;
+import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 17779 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/webauthn/native/PasskeyUpsellPromoSheet.tsx");
 
 export default function PasswordlessUpsellPromoSheet() {
-  let obj = { source: require("module_17756"), style: { height: 190, width: 220, resizeMode: "contain" } };
+  let obj = { source: require("module_17778"), style: { height: 190, width: 220, resizeMode: "contain" } };
   _require = noop.useRef(false);
   let obj2 = { illustration: closure_6(FastImageDefault, obj), title: null, description: null, onDismiss: null, actions: null };
   let intl = require("util").intl;
@@ -56,7 +56,7 @@ export default function PasswordlessUpsellPromoSheet() {
               const intl = ref(1113).intl;
               obj3.name = intl.string(ref(1113).t["8H5RmH"]);
               obj2.params = obj3;
-              ref(8211).openUserSettings(obj2);
+              ref(8227).openUserSettings(obj2);
             }
         };
         NativeCeremoniesDefault.registerPasskey(obj4).catch(() => {

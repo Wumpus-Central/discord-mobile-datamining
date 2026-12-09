@@ -1,12 +1,12 @@
-// === Module 20157: ChannelSafetyWarningsManager ===
+// === Module 20213: ChannelSafetyWarningsManager ===
 
-// Module 20157 (ChannelSafetyWarningsManager)
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11640 */;
-import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11681 */;
-import showTakeoverModal from "showTakeoverModal" /* 20158 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+// Module 20213 (ChannelSafetyWarningsManager)
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11671 */;
+import InappropriateConversationUtils from "InappropriateConversationUtils" /* 11712 */;
+import showTakeoverModal from "showTakeoverModal" /* 20214 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
 function handleChannelSelect(channelId) {

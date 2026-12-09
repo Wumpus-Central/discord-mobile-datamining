@@ -1,9 +1,9 @@
-// === Module 14993: UserProfileApplicationWidgetHeroImage ===
+// === Module 15018: UserProfileApplicationWidgetHeroImage ===
 
-// Module 14993 (UserProfileApplicationWidgetHeroImage)
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import _modDef6871 from "module_6871" /* 6871 */;
+// Module 15018 (UserProfileApplicationWidgetHeroImage)
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import _modDef6885 from "module_6885" /* 6885 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
@@ -11,7 +11,7 @@ const HorizontalGradient = fn(1071).HorizontalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const colors = ["transparent", "black"];
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_7 = createStyles.createStyles({ mask: { flex: 1, flexDirection: "row" }, gradient: { width: 130 }, remainder: { flex: 1, backgroundColor: "black" }, imageClip: { width: "100%", height: "100%", overflow: "hidden" }, image: { position: "absolute", top: 0, right: 0, width: "100%" } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/application_widget/native/UserProfileApplicationWidgetHeroImage.tsx");
@@ -79,7 +79,7 @@ export default function UserProfileApplicationWidgetHeroImage(arg0) {
   const items1 = [tmp.image, ];
   const obj3 = { start: HorizontalGradient.START, end: HorizontalGradient.END, colors, style: tmp.gradient };
   const obj4 = { style: tmp.remainder };
-  const tmp12 = _modDef6871;
+  const tmp12 = _modDef6885;
   if (str == null) {
     str = "100%";
   }

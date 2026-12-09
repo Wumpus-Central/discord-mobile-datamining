@@ -1,13 +1,13 @@
-// === Module 18808: getIconForChannel ===
+// === Module 18856: getIconForChannel ===
 
-// Module 18808 (getIconForChannel)
+// Module 18856 (getIconForChannel)
 import Constants from "Constants" /* 1071 */;
-import TextIcon from "TextIcon" /* 6751 */;
-import ImageIcon from "ImageIcon" /* 6758 */;
-import ForumIcon from "ForumIcon" /* 6759 */;
-import AnnouncementsIcon from "AnnouncementsIcon" /* 6765 */;
-import StageIcon from "StageIcon" /* 6768 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6772 */;
+import TextIcon from "TextIcon" /* 6765 */;
+import ImageIcon from "ImageIcon" /* 6772 */;
+import ForumIcon from "ForumIcon" /* 6773 */;
+import AnnouncementsIcon from "AnnouncementsIcon" /* 6779 */;
+import StageIcon from "StageIcon" /* 6782 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6786 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

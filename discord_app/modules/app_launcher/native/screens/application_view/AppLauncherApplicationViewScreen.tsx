@@ -1,10 +1,10 @@
-// === Module 13021: AppLauncherApplicationViewScreen ===
+// === Module 13046: AppLauncherApplicationViewScreen ===
 
-// Module 13021 (AppLauncherApplicationViewScreen)
-import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import AppLauncherContext from "AppLauncherContext" /* 12128 */;
+// Module 13046 (AppLauncherApplicationViewScreen)
+import KeyboardTypes from "KeyboardTypes" /* 1632 */;
+import AppLauncherContext from "AppLauncherContext" /* 12163 */;
 import noop from "module_19" /* 19 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9902 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9918 */;
 
 const require = globalThis.__r;
 
@@ -47,11 +47,11 @@ function AppLauncherApplicationViewScreenInner(application) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const AppLauncherNativeConstants = fn(1504);
+const AppLauncherNativeConstants = fn(1505);
 ({ AppLauncherRouteName: metroImportDefault, SCREEN_BACKGROUND_COLOR } = AppLauncherNativeConstants);
-const BuiltInSectionId = fn(6676).BuiltInSectionId;
+const BuiltInSectionId = fn(6690).BuiltInSectionId;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_10 = createStyles.createStyles({ container: { backgroundColor: SCREEN_BACKGROUND_COLOR, flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/native/screens/application_view/AppLauncherApplicationViewScreen.tsx");
@@ -91,7 +91,7 @@ export default function AppLauncherApplicationViewScreen(route) {
   }
   const tmpResult = require("useGetOrFetchApplications");
   items = [id, context, installOnDemand];
-  const sharedValue = require("module_1658").useSharedValue(0);
+  const sharedValue = require("module_1659").useSharedValue(0);
   const effect = navigation.useEffect(() => {
     let tmp2 = null != id;
     if (tmp2) {

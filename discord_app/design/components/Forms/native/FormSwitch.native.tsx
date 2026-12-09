@@ -1,24 +1,24 @@
-// === Module 7659: FormSwitch ===
+// === Module 7673: FormSwitch ===
 
-// Module 7659 (FormSwitch)
+// Module 7673 (FormSwitch)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5623 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import IconDefault from "Icon" /* 5727 */;
-import springPresets from "springPresets" /* 5728 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import IconDefault from "Icon" /* 5741 */;
+import springPresets from "springPresets" /* 5742 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const module_1658_mod = _mod1658;
+const module_1659_mod = _mod1659;
 
 require = fn;
 let jsx = fn(21).jsx;
-let module_1658 = module_1658_mod;
-let closure_6 = module_1658.createAnimatedComponent(fn(17).Pressable);
-const createStyles = fn(5189);
+let module_1659 = module_1659_mod;
+let closure_6 = module_1659.createAnimatedComponent(fn(17).Pressable);
+const createStyles = fn(5204);
 let obj = { switch: null, unselectedIcon: null, selectedIcon: null, knob: null };
 let size = { width: nativeDefault.modules.mobile.CONTROL_SWITCH_WIDTH, height: nativeDefault.modules.mobile.CONTROL_SWITCH_HEIGHT, padding: nativeDefault.space.PX_4 - 1, flexGrow: 0, flexShrink: 0, borderRadius: nativeDefault.radii.lg, borderWidth: 1, backgroundColor: nativeDefault.colors.SWITCH_BACKGROUND_DEFAULT, borderColor: nativeDefault.colors.SWITCH_BORDER_DEFAULT };
 obj.switch = size;
@@ -28,8 +28,8 @@ obj.selectedIcon = { tintColor: nativeDefault.colors.SWITCH_THUMB_ICON_ACTIVE };
 const size1 = { height: nativeDefault.modules.mobile.CONTROL_SWITCH_KNOB_SIZE, width: nativeDefault.modules.mobile.CONTROL_SWITCH_KNOB_SIZE, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.SWITCH_THUMB_BACKGROUND_DEFAULT };
 obj.knob = size1;
 let closure_7 = createStyles.createStyles(obj);
-let module_1658 = module_1658_mod;
-const Icon = module_1658.createAnimatedComponent(IconDefault);
+let module_1659 = module_1659_mod;
+const Icon = module_1659.createAnimatedComponent(IconDefault);
 let closure_9 = { code: "(function FormSwitchNativeTsx1(){let[progress,interpolateColor,trackColor,trackSelectedColor,trackBorderColor,trackBorderSelectedColor]=this.__closure;const t=progress.get();return{backgroundColor:interpolateColor(t,[0,1],[trackColor,trackSelectedColor]),borderColor:interpolateColor(t,[0,1],[trackBorderColor,trackBorderSelectedColor])};})" };
 let closure_10 = { code: "(function FormSwitchNativeTsx2(){let[progress,interpolate,knobCheckedLeft,interpolateColor,knobBackgroundColor,knobSelectedBackgroundColor]=this.__closure;const t=progress.get();return{left:interpolate(t,[0,1],[0,knobCheckedLeft]),backgroundColor:interpolateColor(t,[0,1],[knobBackgroundColor,knobSelectedBackgroundColor])};})" };
 let closure_11 = { code: "(function FormSwitchNativeTsx3(){let[progress,interpolate,off,on,useReducedMotion]=this.__closure;const t=progress.get();const opacity=interpolate(t,[0,1],[off,on]);const scale=useReducedMotion?1:interpolate(t,[0,1],[off,on]);return{opacity:opacity,transform:[{scale:scale}]};})" };
@@ -50,7 +50,7 @@ export function FormSwitch(onValueChange) {
   if (value) {
     num = 1;
   }
-  const sharedValue = require("module_1658").useSharedValue(num);
+  const sharedValue = require("module_1659").useSharedValue(num);
   items = [value, sharedValue];
   const effect = obj.useEffect(() => {
     _undefined3(c0);
@@ -61,7 +61,7 @@ export function FormSwitch(onValueChange) {
     const result = _undefined4.set(spring_spring.withSpring(num, springPresets.SUBTLE_SPRING, "animate-always"));
   }, items);
   const tmp9 = closure_7();
-  const obj2 = require("module_1658");
+  const obj2 = require("module_1659");
   const token = require("useToken").useToken(nativeDefault.colors.SWITCH_BACKGROUND_DEFAULT);
   const tmp2Result = require("useToken");
   const token1 = require("useToken").useToken(nativeDefault.colors.SWITCH_BACKGROUND_SELECTED_DEFAULT);
@@ -76,7 +76,7 @@ export function FormSwitch(onValueChange) {
   const tmp2Result13 = require("useToken");
   const token6 = require("useToken").useToken(nativeDefault.colors.SWITCH_THUMB_BACKGROUND_SELECTED_DEFAULT);
   const tmp2Result14 = require("useToken");
-  let items1 = [closure_9, sharedValue, require("module_1658").interpolateColor, token, token1, token2, token3];
+  let items1 = [closure_9, sharedValue, require("module_1659").interpolateColor, token, token1, token2, token3];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -103,9 +103,9 @@ export function FormSwitch(onValueChange) {
   FormSwitchNativeTsx1.__closure = items2;
   FormSwitchNativeTsx1.__workletHash = 962173607693;
   FormSwitchNativeTsx1.__initData = tmp18;
-  const animatedStyle = require("module_1658").useAnimatedStyle(FormSwitchNativeTsx1);
-  const tmp2Result15 = require("module_1658");
-  const items3 = [closure_10, sharedValue, require("module_1658").interpolate, token4, require("module_1658").interpolateColor, token5, token6];
+  const animatedStyle = require("module_1659").useAnimatedStyle(FormSwitchNativeTsx1);
+  const tmp2Result15 = require("module_1659");
+  const items3 = [closure_10, sharedValue, require("module_1659").interpolate, token4, require("module_1659").interpolateColor, token5, token6];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -114,7 +114,7 @@ export function FormSwitch(onValueChange) {
   jsx = undefined;
   [tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32] = items3;
   function useIconAnimation(arg0, arg1) {
-    items = [closure_11, c4, _mod1658.interpolate, arg1, arg0, c2];
+    items = [closure_11, c4, _mod1659.interpolate, arg1, arg0, c2];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -149,7 +149,7 @@ export function FormSwitch(onValueChange) {
     FormSwitchNativeTsx3.__closure = items1;
     FormSwitchNativeTsx3.__workletHash = 4913489422961;
     FormSwitchNativeTsx3.__initData = tmp;
-    return _mod1658.useAnimatedStyle(FormSwitchNativeTsx3);
+    return _mod1659.useAnimatedStyle(FormSwitchNativeTsx3);
   }
   class FormSwitchNativeTsx2 {
     constructor() {
@@ -169,7 +169,7 @@ export function FormSwitch(onValueChange) {
   FormSwitchNativeTsx2.__closure = items4;
   FormSwitchNativeTsx2.__workletHash = 13709465542766;
   FormSwitchNativeTsx2.__initData = tmp26;
-  const animatedStyle1 = require("module_1658").useAnimatedStyle(FormSwitchNativeTsx2);
+  const animatedStyle1 = require("module_1659").useAnimatedStyle(FormSwitchNativeTsx2);
   const iconAnimation = useIconAnimation(1, 0);
   if (!context.switchIconsEnabled) {
     if (tmp) {
@@ -220,24 +220,24 @@ export function FormSwitch(onValueChange) {
     const items6 = [tmp9.knob, animatedStyle1];
     obj6.style = items6;
     obj6.children = null;
-    obj5.children = jsx(tmp10(1658).View, { style: null, children: null });
+    obj5.children = jsx(tmp10(1659).View, { style: null, children: null });
     return <closure_6 style={null} onPress={null} disabled={null} />;
   } else {
     const obj7 = { source: null, size: null, style: null };
     if (tmp6) {
-      obj7.source = tmp10(6823);
-      obj7.size = tmp10(5727).Sizes.SMALL_20;
+      obj7.source = tmp10(6837);
+      obj7.size = tmp10(5741).Sizes.SMALL_20;
       const items7 = [tmp9.selectedIcon, iconAnimation];
       obj7.style = items7;
       let tmp38 = obj7;
     } else {
-      obj7.source = tmp10(7660);
-      obj7.size = tmp10(5727).Sizes.SMALL;
+      obj7.source = tmp10(7674);
+      obj7.size = tmp10(5741).Sizes.SMALL;
       const items8 = [tmp9.unselectedIcon, tmp35];
       obj7.style = items8;
       tmp38 = obj7;
     }
     <Icon {...tmp38} />;
   }
-  const tmp2Result16 = require("module_1658");
+  const tmp2Result16 = require("module_1659");
 }

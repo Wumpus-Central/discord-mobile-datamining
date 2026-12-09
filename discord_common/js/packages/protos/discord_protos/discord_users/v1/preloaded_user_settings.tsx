@@ -2064,7 +2064,7 @@ class VoiceAndVideoSettings$Type extends MessageType13 {
 }
 const prototype13 = VoiceAndVideoSettings$Type.prototype;
 prototype13["create"] = function create(partialSettings) {
-  const obj = { videoBackgroundFilterDesktop: { oneofKind: "isArray" } };
+  const obj = { videoBackgroundFilterDesktop: { oneofKind: "guild" } };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -7397,17 +7397,17 @@ class SafetySettings$Type extends MessageType43 {
             return items;
           }
     };
-    items = [, , , ];
+    items = [, , , , , ];
     items[0] = obj;
     items[1] = { no: 2, name: "ignore_profile_speedbump_disabled", kind: "scalar", T: 8 };
-    obj1 = { no: 3, name: "spending_limit_settings", kind: "message", T: null };
-    class T {
-      constructor() {
-        return closure_1_65;
-      }
-    }
-    obj1.T = T;
-    items[2] = obj1;
+    items[2] = {
+      no: 3,
+      name: "spending_limit_settings",
+      kind: "message",
+      T() {
+            return closure_1_65;
+          }
+    };
     items[3] = {
       no: 4,
       name: "subscription_purchases_allowed",
@@ -7416,13 +7416,30 @@ class SafetySettings$Type extends MessageType43 {
             return require("wrappers").BoolValue;
           }
     };
+    obj1 = { no: 5, name: "dm_friends_only_override", kind: "message", T: null };
+    class T {
+      constructor() {
+        return closure_1_0(closure_1_1[4]).BoolValue;
+      }
+    }
+    obj1.T = T;
+    items[4] = obj1;
+    items[5] = {
+      no: 6,
+      name: "profile_visibility_override",
+      kind: "enum",
+      T() {
+            items = ["discord_protos.discord_users.v1.ProfileVisibility", obj14, "PROFILE_VISIBILITY_"];
+            return items;
+          }
+    };
     tmp1 = new tmp("discord_protos.discord_users.v1.SafetySettings", items, T);
     return tmp1;
   }
 }
 const prototype43 = SafetySettings$Type.prototype;
 prototype43["create"] = function create(partialSettings) {
-  const obj = { safetySettingsPreset: 0, ignoreProfileSpeedbumpDisabled: false };
+  const obj = { safetySettingsPreset: 0, ignoreProfileSpeedbumpDisabled: false, profileVisibilityOverride: 0 };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -7449,8 +7466,13 @@ prototype43["internalBinaryRead"] = function internalBinaryRead(pos, arg1, readU
       } else if (3 === tmp5) {
         obj.spendingLimitSettings = closure_65.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.spendingLimitSettings);
       } else if (4 === tmp5) {
+        let BoolValue2 = wrappers.BoolValue;
+        obj.subscriptionPurchasesAllowed = BoolValue2.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.subscriptionPurchasesAllowed);
+      } else if (5 === tmp5) {
         let BoolValue = wrappers.BoolValue;
-        obj.subscriptionPurchasesAllowed = BoolValue.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.subscriptionPurchasesAllowed);
+        obj.dmFriendsOnlyOverride = BoolValue.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.dmFriendsOnlyOverride);
+      } else if (6 === tmp5) {
+        obj.profileVisibilityOverride = pos.int32();
       } else {
         let onRead = readUnknownField.readUnknownField;
         if ("throw" === onRead) {
@@ -7498,6 +7520,16 @@ prototype43["internalBinaryWrite"] = function internalBinaryWrite(safetySettings
     const joined1 = BoolValue.internalBinaryWrite(safetySettingsPreset.subscriptionPurchasesAllowed, tag.tag(4, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
     const internalBinaryWriteResult1 = BoolValue.internalBinaryWrite(safetySettingsPreset.subscriptionPurchasesAllowed, tag.tag(4, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
+  if (safetySettingsPreset.dmFriendsOnlyOverride) {
+    const BoolValue2 = wrappers.BoolValue;
+    const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
+    const joined2 = BoolValue2.internalBinaryWrite(safetySettingsPreset.dmFriendsOnlyOverride, tag.tag(5, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult2 = BoolValue2.internalBinaryWrite(safetySettingsPreset.dmFriendsOnlyOverride, tag.tag(5, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
+  }
+  if (0 !== safetySettingsPreset.profileVisibilityOverride) {
+    tag.tag(6, _mod1198.WireType.Varint).int32(safetySettingsPreset.profileVisibilityOverride);
+    const tagResult5 = tag.tag(6, _mod1198.WireType.Varint);
+  }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {
     if (1 == onWrite) {
@@ -7533,6 +7565,23 @@ const items36 = [
     kind: "message",
     T() {
       return require("wrappers").BoolValue;
+    }
+  },
+  {
+    no: 5,
+    name: "dm_friends_only_override",
+    kind: "message",
+    T() {
+      return require("wrappers").BoolValue;
+    }
+  },
+  {
+    no: 6,
+    name: "profile_visibility_override",
+    kind: "enum",
+    T() {
+      items = ["discord_protos.discord_users.v1.ProfileVisibility", obj14, "PROFILE_VISIBILITY_"];
+      return items;
     }
   }
 ];

@@ -1,9 +1,9 @@
-// === Module 9545: MobileWebHandoffLinking ===
+// === Module 9561: MobileWebHandoffLinking ===
 
-// Module 9545 (MobileWebHandoffLinking)
+// Module 9561 (MobileWebHandoffLinking)
 import FingerprintUtils from "FingerprintUtils" /* 1256 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9548 */;
+import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9564 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -87,7 +87,7 @@ let closure_10 = async function _redirectWithHandoffToken(arg0) {
           closure_131_5 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

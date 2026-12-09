@@ -1,19 +1,19 @@
-// === Module 6913: ConfirmEmailChangeCode ===
+// === Module 6927: ConfirmEmailChangeCode ===
 
-// Module 6913 (ConfirmEmailChangeCode)
+// Module 6927 (ConfirmEmailChangeCode)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const setEmailToken = fn(6830).setEmailToken;
+const setEmailToken = fn(6844).setEmailToken;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/verification/native/components/ConfirmEmailChangeCode.tsx");
 
 export default function ConfirmEmailChangeCode(isChangeEmail) {
   isChangeEmail = isChangeEmail.isChangeEmail;
-  const navigation = isChangeEmail(1505).useNavigation();
+  const navigation = isChangeEmail(1506).useNavigation();
   items = [isChangeEmail, navigation];
   const callback = noop.useCallback((arg0) => {
     let tmp = arg0;
@@ -30,7 +30,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
     }
   }, items);
   const obj2 = { onFormSubmit: null, onSuccess: null, onResend: null, headerText: null, confirmButtonText: null };
-  let obj = isChangeEmail(1505);
+  let obj = isChangeEmail(1506);
   closure_129_0 = asyncGeneratorStep(async (arg0) => {
     await closure_0(c2[7]).confirmEmailChange(closure_0);
     return value;
@@ -97,5 +97,5 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
   obj2.headerText = intl.string(isChangeEmail(1113).t["2x/2Uo"]);
   const intl2 = isChangeEmail(1113).intl;
   obj2.confirmButtonText = intl2.string(isChangeEmail(1113).t.PDTjLN);
-  return jsx(navigation(6914), { onFormSubmit: null, onSuccess: null, onResend: null, headerText: null, confirmButtonText: null });
+  return jsx(navigation(6928), { onFormSubmit: null, onSuccess: null, onResend: null, headerText: null, confirmButtonText: null });
 };

@@ -1,21 +1,26 @@
-// === Module 13691: AcceptInviteContainer ===
+// === Module 13715: AcceptInviteContainer ===
 
-// Module 13691 (AcceptInviteContainer)
+// Module 13715 (AcceptInviteContainer)
+import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import InviteStore from "InviteStore" /* 5809 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import InviteStore from "InviteStore" /* 5823 */;
 
 require = fn;
-const ThemeTypes = fn(1071).ThemeTypes;
-const GuildMemberFlags = fn(5107).GuildMemberFlags;
+const Constants = fn(1071);
+({ InviteStates: closure_8, ThemeTypes: closure_9 } = Constants);
+const GuildMemberFlags = fn(5122).GuildMemberFlags;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
-let obj2 = { flex: { flex: 1 }, paddingContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
-let closure_11 = createStyles.createStyles(obj2);
+let closure_12 = new LoggerDefault("AcceptInviteContainer");
+const createStyles = fn(5204);
+let obj2 = { flex: { flex: 1 }, paddingContainer: null };
+const tmp3 = new LoggerDefault("AcceptInviteContainer");
+obj2.paddingContainer = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/create_guild/native/components/AcceptInviteContainer.tsx");
 
@@ -27,11 +32,11 @@ export default function AcceptInviteContainer(code) {
   let stateFromStoresObject;
   let callback;
   const isRegistration = merged.isRegistration;
-  const tmp2 = closure_11();
-  const navigation = code(inviteInstanceId[10]).useNavigation();
-  let obj = code(inviteInstanceId[10]);
+  const tmp2 = closure_13();
+  const navigation = code(inviteInstanceId[11]).useNavigation();
+  let obj = code(inviteInstanceId[11]);
   items = [InviteStore, stateFromStoresObject, callback];
-  stateFromStoresObject = code(inviteInstanceId[11]).useStateFromStoresObject(items, () => {
+  stateFromStoresObject = code(inviteInstanceId[12]).useStateFromStoresObject(items, () => {
     const invite = InviteStore.getInvite(code);
     let guild;
     const inviteError = InviteStore.getInviteError(code);
@@ -131,10 +136,10 @@ export default function AcceptInviteContainer(code) {
                 if (!obj5.hasFlag(v0, constants.COMPLETED_ONBOARDING)) {
                   inviteInstanceId = 1;
                   c3 = 1;
-                  const obj4 = { value: tmp10(tmp11[15])(tmp11[14], tmp11.paths), done: false };
+                  const obj4 = { value: tmp10(tmp11[16])(tmp11[15], tmp11.paths), done: false };
                   return obj4;
                 }
-                obj5 = v0(inviteInstanceId[13]);
+                obj5 = v0(inviteInstanceId[14]);
                 tmp10 = v0;
               }
             }
@@ -248,7 +253,7 @@ export default function AcceptInviteContainer(code) {
                               return { value: "JSON", done: null };
                             } else {
                               closure_1();
-                              const result = v3(transitionToInviteChannel[17]).transitionToEventDetailsFromInvite(prop);
+                              const result = v3(transitionToInviteChannel[18]).transitionToEventDetailsFromInvite(prop);
                               c6 = 3;
                               const obj6 = { value: undefined, done: true };
                               return obj6;
@@ -263,13 +268,13 @@ export default function AcceptInviteContainer(code) {
                                 c4 = 1;
                                 c5 = 2;
                                 c6 = 1;
-                                const obj7 = { value: invite(transitionToInviteChannel[18]).performRoleSubscriptionUpsellRedirect(id), done: false };
+                                const obj7 = { value: invite(transitionToInviteChannel[19]).performRoleSubscriptionUpsellRedirect(id), done: false };
                                 return obj7;
                               }
                             }
-                            tmp11Result2 = v3(transitionToInviteChannel[16]);
+                            tmp11Result2 = v3(transitionToInviteChannel[17]);
                           }
-                          obj2 = v3(transitionToInviteChannel[16]);
+                          obj2 = v3(transitionToInviteChannel[17]);
                         } else {
                           closure_1();
                         }
@@ -292,7 +297,7 @@ export default function AcceptInviteContainer(code) {
                       closure_1();
                       const _setTimeout = setTimeout;
                       const timerId = setTimeout(() => {
-                        closure_1(closure_2[19]).transitionToInvite(closure_1_0);
+                        closure_1(closure_2[20]).transitionToInvite(closure_1_0);
                       }, 1);
                     } else {
                       closure_1();
@@ -330,30 +335,118 @@ export default function AcceptInviteContainer(code) {
             closure_4 = function _join() {
               const self = this;
               const tmp = isRegistration(function*() {
-                const inviteKey = tmp4;
-                if (!v3) {
-                  if (null != invite) {
-                    let obj4 = { inviteKey, context: null, callback: null };
-                    if (null != c2) {
-                      let obj6 = { invite_instance_id: tmp24 };
+                if (c5 === 2) {
+                  c5 = 3;
+                  throw new TypeError("Generator functions may not be called on executing generators");
+                } else if (tmp6 === 3) {
+                  if (arg0 === 1) {
+                    throw value;
+                  } else if (arg0 === 2) {
+                    const obj2 = { value, done: true };
+                    return obj2;
+                  } else {
+                    return { value: "JSON", done: null };
+                  }
+                } else {
+                  try {
+                    c5 = 2;
+                    if (0 === c4) {
+                      if (arg0 === 1) {
+                        c5 = 3;
+                        throw value;
+                      } else if (arg0 === 2) {
+                        c5 = 3;
+                        const obj3 = { value, done: true };
+                        return obj3;
+                      } else {
+                        closure_1 = tmp3;
+                        closure_0 = tmp7;
+                        if (!v3) {
+                          if (null != invite) {
+                            invite = invite.getInvite(closure_0);
+                            state = undefined;
+                            if (invite != null) {
+                              state = invite.state;
+                            }
+                            if (state === constants.ACCEPTING) {
+                              c5 = 3;
+                              return { value: "JSON", done: null };
+                            } else {
+                              c3 = 1;
+                              let acceptInvite = invite(7942).acceptInvite;
+                              const obj4 = { inviteKey: tmp47, context: null, preserveResolvedInviteOnTransientFailure: true, callback: null };
+                              if (null != closure_2) {
+                                const obj5 = { invite_instance_id: tmp52 };
+                                let obj6 = obj5;
+                              } else {
+                                obj6 = {};
+                              }
+                              const obj7 = { location: "Accept Invite Page" };
+                              const merged = Object.assign(obj6);
+                              obj4.context = obj7;
+                              obj4.callback = function callback(arg0) {
+                                closure_1_2(arg0);
+                              };
+                              acceptInvite = acceptInvite(obj4);
+                              c4 = 3;
+                              c5 = 1;
+                              const tmp51 = invite(7942);
+                            }
+                            tmp47 = closure_0;
+                          }
+                        }
+                        c4 = 1;
+                        c5 = 1;
+                        const obj8 = { value: closure_1_6(), done: false };
+                        return obj8;
+                      }
                     } else {
-                      obj6 = {};
+                      if (1 === tmp7) {
+                        if (arg0 === 1) {
+                          c5 = 3;
+                          throw value;
+                        } else if (arg0 === 2) {
+                          c5 = 3;
+                          const obj9 = { value, done: true };
+                          return obj9;
+                        } else {
+                          closure_129_2(closure_129_1);
+                        }
+                      } else {
+                        if (2 === tmp7) {
+                          c3 = 0;
+                          closure_128_0 = closure_2;
+                          let tmp15 = closure_128_0 instanceof invite(5024);
+                          if (!tmp15) {
+                            tmp15 = closure_128_0 instanceof v3(7942).InviteAcceptQuarantinedError;
+                          }
+                          if (!tmp15) {
+                            const obj10 = { error: closure_128_0 };
+                            logger.error("Unexpected invite acceptance error", obj10);
+                          }
+                        } else if (arg0 === 1) {
+                          c5 = 3;
+                          throw value;
+                        } else if (arg0 !== 2) {
+                          c3 = 0;
+                        }
+                        c3 = 0;
+                        c5 = 3;
+                        const obj = { value, done: true };
+                        return obj;
+                      }
+                      c5 = 3;
                     }
-                    const merged = Object.assign(obj6);
-                    obj4.context = { location: "Accept Invite Page" };
-                    obj4.callback = function callback(arg0) {
-                      closure_1_2(arg0);
-                    };
-                    obj4 = invite(transitionToInviteChannel[19]).acceptInvite(obj4);
-                    invite(transitionToInviteChannel[19]);
+                  } catch (tmp37) {
+                    closure_2 = tmp37;
+                    if (tmp4 === c3) {
+                      c5 = tmp2;
+                      throw tmp37;
+                    } else {
+                      c4 = tmp;
+                    }
                   }
                 }
-                yield closure_1_6();
-                if (arg0 !== 2) {
-                  closure_128_2(closure_128_1);
-                  c2 = 3;
-                }
-                return value;
               });
               closure_4 = tmp;
               const apply = tmp.apply;
@@ -372,7 +465,7 @@ export default function AcceptInviteContainer(code) {
               let obj6 = { value: join(), done: false };
               return obj6;
             }
-            obj5 = v3(inviteInstanceId[20]);
+            obj5 = v3(inviteInstanceId[22]);
           }
         } else if (arg0 === 1) {
           v3 = 3;
@@ -390,16 +483,16 @@ export default function AcceptInviteContainer(code) {
       }
     }
   }), items3);
-  let obj2 = code(inviteInstanceId[11]);
+  let obj2 = code(inviteInstanceId[12]);
   let obj3 = { code, onPressClose, onPressJoin: callback1 };
   const merged1 = Object.assign(merged);
   const merged2 = Object.assign(stateFromStoresObject);
-  const tmp8 = onPressClose(inviteInstanceId[21]);
+  const tmp8 = onPressClose(inviteInstanceId[23]);
   let obj4 = { style: null, bottom: true, children: null };
   const items4 = [, ];
   ({ flex: arr5[0], paddingContainer: arr5[1] } = tmp2);
   obj4.style = items4;
-  const tmp11 = jsx(onPressClose(inviteInstanceId[21]), { code, onPressClose, onPressJoin: callback1 });
-  obj4.children = jsx(code(inviteInstanceId[23]).ThemeContextProvider, { theme: ThemeTypes.DARK, children: jsx(onPressClose(inviteInstanceId[21]), { code, onPressClose, onPressJoin: callback1 }) });
-  return jsx(code(inviteInstanceId[22]).SafeAreaPaddingView, { style: null, bottom: true, children: null });
+  const tmp11 = jsx(onPressClose(inviteInstanceId[23]), { code, onPressClose, onPressJoin: callback1 });
+  obj4.children = jsx(code(inviteInstanceId[25]).ThemeContextProvider, { theme: constants.DARK, children: jsx(onPressClose(inviteInstanceId[23]), { code, onPressClose, onPressJoin: callback1 }) });
+  return jsx(code(inviteInstanceId[24]).SafeAreaPaddingView, { style: null, bottom: true, children: null });
 };

@@ -1,10 +1,10 @@
-// === Module 9130: StageChannelUpsellCardStore ===
+// === Module 9146: StageChannelUpsellCardStore ===
 
-// Module 9130 (StageChannelUpsellCardStore)
+// Module 9146 (StageChannelUpsellCardStore)
 import Storage2 from "Storage" /* 510 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5044 */;
-import _mod5104 from "module_5104" /* 5104 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5059 */;
+import _mod5119 from "module_5119" /* 5119 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -30,5 +30,5 @@ export function useStageChannelUpsellCardStore() {
     items = [, ];
     ({ hasSeenUpsellCard: arr[0], markAsSeen: arr[1] } = arg0);
     return items;
-  }, _mod5104.shallow);
+  }, _mod5119.shallow);
 }

@@ -1,7 +1,7 @@
-// === Module 17590: SummaryReminderNotificationExperiment ===
+// === Module 17612: SummaryReminderNotificationExperiment ===
 
-// Module 17590 (SummaryReminderNotificationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 17612 (SummaryReminderNotificationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-10-summary-reminder-notif-re-revival", defaultConfig: { showSettingsToggle: false }, variations: null };

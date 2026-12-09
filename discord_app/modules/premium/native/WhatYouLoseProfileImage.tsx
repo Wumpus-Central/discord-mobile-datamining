@@ -1,19 +1,19 @@
-// === Module 10276: WhatYouLoseProfileImage ===
+// === Module 10289: WhatYouLoseProfileImage ===
 
-// Module 10276 (WhatYouLoseProfileImage)
-import FastImageDefault from "FastImage" /* 5907 */;
-import assetHelpers from "assetHelpers" /* 6903 */;
-import _modDef10277 from "module_10277" /* 10277 */;
-import _modDef10278 from "module_10278" /* 10278 */;
+// Module 10289 (WhatYouLoseProfileImage)
+import FastImageDefault from "FastImage" /* 5921 */;
+import assetHelpers from "assetHelpers" /* 6917 */;
+import _modDef10290 from "module_10290" /* 10290 */;
+import _modDef10291 from "module_10291" /* 10291 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10277 }, 3: null };
-const obj2 = { uri: _modDef10277 };
-obj[2] = { uri: _modDef10277 };
-const obj3 = { uri: _modDef10277 };
-obj[3] = { uri: _modDef10278 };
+let obj = { 1: null, 2: { uri: _modDef10290 }, 3: null };
+const obj2 = { uri: _modDef10290 };
+obj[2] = { uri: _modDef10290 };
+const obj3 = { uri: _modDef10290 };
+obj[3] = { uri: _modDef10291 };
 let closure_5 = { width: 180, height: 108 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/WhatYouLoseProfileImage.tsx");

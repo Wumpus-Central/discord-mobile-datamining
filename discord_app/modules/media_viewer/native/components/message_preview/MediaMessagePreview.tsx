@@ -1,26 +1,26 @@
-// === Module 14685: MediaMessagePreview ===
+// === Module 14710: MediaMessagePreview ===
 
-// Module 14685 (MediaMessagePreview)
+// Module 14710 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import RowGeneratorDefault from "RowGenerator" /* 8353 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8395 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8630 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11449 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11841 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 11908 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14687 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import RowGeneratorDefault from "RowGenerator" /* 8369 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8410 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8645 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11468 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11875 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 11943 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14712 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8221 */;
-import SearchMessageStore from "SearchMessageStore" /* 8247 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MessageStore from "MessageStore" /* 6117 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8945 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8237 */;
+import SearchMessageStore from "SearchMessageStore" /* 8263 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MessageStore from "MessageStore" /* 6131 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 8961 */;
 
 require = fn;
 function MeasureMessage(message) {
@@ -113,7 +113,7 @@ function MeasureMessageAfterEntrance(entranceAnimationDriver) {
   MediaMessagePreviewTsx1.__closure = items1;
   MediaMessagePreviewTsx1.__workletHash = 9963261096022;
   MediaMessagePreviewTsx1.__initData = tmp7;
-  const items2 = [closure_20, _mod1711.scheduleOnRN, tmp4];
+  const items2 = [closure_20, _mod1712.scheduleOnRN, tmp4];
   c0 = undefined;
   c1 = undefined;
   [tmp9, tmp10, tmp11] = items2;
@@ -132,7 +132,7 @@ function MeasureMessageAfterEntrance(entranceAnimationDriver) {
   MediaMessagePreviewTsx2.__closure = items3;
   MediaMessagePreviewTsx2.__workletHash = 11835366583947;
   MediaMessagePreviewTsx2.__initData = tmp9;
-  const animatedReaction = _mod1658.useAnimatedReaction(MediaMessagePreviewTsx1, MediaMessagePreviewTsx2);
+  const animatedReaction = _mod1659.useAnimatedReaction(MediaMessagePreviewTsx1, MediaMessagePreviewTsx2);
   let tmp13 = null;
   if (tmp3) {
     const obj2 = {};
@@ -148,13 +148,13 @@ const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 let obj = new RowGeneratorDefault();
 obj.setOptions({ renderCodedLinks: false, renderGiftCode: false, renderActivityInstanceEmbed: false, renderActivityInviteEmbed: false, renderComponents: false, renderEmbeds: false, ignoreMentioned: true, inlineAttachmentMedia: false, inlineEmbedMedia: false, renderReactions: true, renderAttachments: false, renderReplies: false, renderThreadEmbeds: false, renderPolls: false, renderForumPostActions: false, forcedTheme: ThemeTypes.DARK, forceHideSimpleEmbedContent: true });
-let createStyles = fn(5189);
+let createStyles = fn(5204);
 let closure_17 = createStyles.createStyles({ dummyLayout: { position: "absolute", top: 0, left: -9999, width: "100%", opacity: 0 } });
 let closure_19 = { code: "(function MediaMessagePreviewTsx1(){let[entranceAnimationDriver]=this.__closure;return entranceAnimationDriver.get()>=1;})" };
 let closure_20 = { code: "(function MediaMessagePreviewTsx2(isFinished){let[scheduleOnRN,setHasEntranceFinished]=this.__closure;if(isFinished){scheduleOnRN(setHasEntranceFinished,true);}})" };
-createStyles = fn(5189);
+createStyles = fn(5204);
 let closure_22 = createStyles.createNativeStyleProperties({ reactionBackgroundColor: nativeDefault.colors.REACTION_BACKGROUND_DEFAULT, reactionBorderColor: nativeDefault.colors.REACTION_BORDER_DEFAULT, reactionTextColor: nativeDefault.colors.REACTION_TEXT_DEFAULT, activeReactionBackgroundColor: nativeDefault.colors.REACTION_BACKGROUND_REACTED_DEFAULT, activeReactionBorderColor: nativeDefault.colors.REACTION_BORDER_REACTED_DEFAULT, activeReactionTextColor: nativeDefault.colors.REACTION_TEXT_REACTED_DEFAULT });
-createStyles = fn(5189);
+createStyles = fn(5204);
 let obj2 = { renderCodedLinks: false, renderGiftCode: false, renderActivityInstanceEmbed: false, renderActivityInviteEmbed: false, renderComponents: false, renderEmbeds: false, ignoreMentioned: true, inlineAttachmentMedia: false, inlineEmbedMedia: false, renderReactions: true, renderAttachments: false, renderReplies: false, renderThreadEmbeds: false, renderPolls: false, renderForumPostActions: false, forcedTheme: ThemeTypes.DARK, forceHideSimpleEmbedContent: true };
 let obj5 = { reactionBackgroundColor: nativeDefault.colors.REACTION_BACKGROUND_DEFAULT, reactionBorderColor: nativeDefault.colors.REACTION_BORDER_DEFAULT, reactionTextColor: nativeDefault.colors.REACTION_TEXT_DEFAULT, activeReactionBackgroundColor: nativeDefault.colors.REACTION_BACKGROUND_REACTED_DEFAULT, activeReactionBorderColor: nativeDefault.colors.REACTION_BORDER_REACTED_DEFAULT, activeReactionTextColor: nativeDefault.colors.REACTION_TEXT_REACTED_DEFAULT };
 let closure_23 = createStyles.createNativeStyleProperties({ editedColor: nativeDefault.colors.TEXT_MUTED, seeMoreLabelColor: nativeDefault.colors.TEXT_DEFAULT });

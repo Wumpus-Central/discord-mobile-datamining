@@ -1,16 +1,16 @@
-// === Module 13461: useGuildPowerupOnActivate ===
+// === Module 13485: useGuildPowerupOnActivate ===
 
-// Module 13461 (useGuildPowerupOnActivate)
-import BoostingActionCreators from "BoostingActionCreators" /* 6042 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8453 */;
+// Module 13485 (useGuildPowerupOnActivate)
+import BoostingActionCreators from "BoostingActionCreators" /* 6056 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8468 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8454 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8469 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8464);
+const GuildPowerupsConstants = fn(8479);
 ({ BoostPurchaseIntent: closure_6, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnActivate.tsx");
@@ -34,13 +34,13 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
   obj2.onActivate = stateFromStores.useCallback(() => {
     if (null != stateFromStores) {
       if (null != PERK) {
-        if (closure_4 >= tmp14.cost) {
+        if (closure_4 >= tmp15.cost) {
           onToggle(true);
         } else {
-          const diff = tmp14.cost - tmp15;
+          const diff = tmp15.cost - tmp16;
           closure_0 = diff;
           let availableGuildBoostSlots = closure_0(onToggle[9]).getAvailableGuildBoostSlots(analyticsLocations.boostSlots);
-          if (tmp14.type === handleMobileWebRedirectCheckout.LEVEL) {
+          if (tmp15.type === handleMobileWebRedirectCheckout.LEVEL) {
             PERK = shouldUseMobileWebRedirectCheckout.LEVEL;
           } else {
             PERK = shouldUseMobileWebRedirectCheckout.PERK;
@@ -58,8 +58,8 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
                         }
                       }
             };
-            tmp17(onToggle[12]).openTransferModal(obj2);
-            const tmp17Result = tmp17(onToggle[12]);
+            tmp18(onToggle[12]).openTransferModal(obj2);
+            const tmp18Result = tmp18(onToggle[12]);
           } else if (shouldUseMobileWebRedirectCheckout) {
             handleMobileWebRedirectCheckout(analyticsLocations, stateFromStores.id);
           } else {
@@ -68,7 +68,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
               analyticsLocations,
               guildId: stateFromStores.id,
               onBack() {
-                        return PERK(5758).popWithKey(diff(10188).PREMIUM_KEY);
+                        return PERK(5772).popWithKey(diff(10202).PREMIUM_KEY);
                       },
               onPaymentSuccess() {
                         const availableGuildBoostSlots = GuildBoostingUtils.getAvailableGuildBoostSlots(GuildBoostSlotStore.boostSlots);
@@ -88,11 +88,11 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
                         }
                       },
               onPaymentDismiss() {
-                        return PERK(5758).popWithKey(diff(10188).PREMIUM_KEY);
+                        return PERK(5772).popWithKey(diff(10202).PREMIUM_KEY);
                       }
             };
-            const result = tmp17(onToggle[13]).launchGuildBoostFlowOrAlert(obj3);
-            const tmp17Result2 = tmp17(onToggle[13]);
+            const result = tmp18(onToggle[13]).launchGuildBoostFlowOrAlert(obj3);
+            const tmp18Result2 = tmp18(onToggle[13]);
           }
           let obj = PERK(onToggle[10]);
         }

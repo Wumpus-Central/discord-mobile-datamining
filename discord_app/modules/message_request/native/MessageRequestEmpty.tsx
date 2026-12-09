@@ -1,8 +1,8 @@
-// === Module 19690: MessageRequestEmpty ===
+// === Module 19742: MessageRequestEmpty ===
 
-// Module 19690 (MessageRequestEmpty)
+// Module 19742 (MessageRequestEmpty)
 import native from "native" /* 1188 */;
-import Pending from "Pending" /* 19691 */;
+import PendingIllustration from "PendingIllustration" /* 19743 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,5 +11,5 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/message_request/native/MessageRequestEmpty.tsx");
 
 export default function MessageRequestEmpty(body) {
-  return jsx(native.EmptyState, { Illustration: Pending.Pending, body: body.bodyText });
+  return jsx(native.EmptyState, { Illustration: PendingIllustration.PendingIllustration, body: body.bodyText });
 };

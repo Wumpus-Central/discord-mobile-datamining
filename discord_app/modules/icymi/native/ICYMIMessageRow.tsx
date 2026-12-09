@@ -1,19 +1,19 @@
-// === Module 18809: ICYMIMessageRow ===
+// === Module 18857: ICYMIMessageRow ===
 
-// Module 18809 (ICYMIMessageRow)
+// Module 18857 (ICYMIMessageRow)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6583 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8930 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10616 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11980 */;
-import ICYMIShared from "ICYMIShared" /* 18805 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6597 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8946 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10629 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12015 */;
+import ICYMIShared from "ICYMIShared" /* 18853 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -190,14 +190,14 @@ function ReplyMessageContent(message) {
   return tmp9;
 }
 const View = fn(17).View;
-const ITEM_PADDING = fn(18804).ITEM_PADDING;
+const ITEM_PADDING = fn(18852).ITEM_PADDING;
 const Constants = fn(1071);
 ({ DEFAULT_ROLE_COLOR_HEX: closure_12, MessageEmbedTypes: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_8 = nativeDefault.space.PX_8;
-const createICYMIStyles = fn(18766);
+const createICYMIStyles = fn(18814);
 const collapsedCategories = createICYMIStyles.createICYMIStyles((paddingLeft) => {
   const obj = { pressable: { flex: 1, paddingLeft: paddingLeft.inset, gap: nativeDefault.space.PX_8 }, messagePreview: null, replyPreview: null, replyInner: null, afterMessage: null, media: null, footer: null };
   const obj2 = { flex: 1, paddingLeft: paddingLeft.inset, gap: nativeDefault.space.PX_8 };
@@ -318,8 +318,8 @@ let result = size.fileFinishedImporting("modules/icymi/native/ICYMIMessageRow.ts
 export default function MessageRowWrapper(arg0) {
   let gravityMessage;
   ({ message, messageContext, visible } = arg0);
-  gravityMessage = gravityMessage(18797).useGravityMessage(message);
-  const obj = gravityMessage(18797);
+  gravityMessage = gravityMessage(18845).useGravityMessage(message);
+  const obj = gravityMessage(18845);
   items = [ChannelStore];
   const stateFromStores = gravityMessage(504).useStateFromStores(items, () => ChannelStore.getChannel(gravityMessage.getChannelId()));
   const obj2 = gravityMessage(504);

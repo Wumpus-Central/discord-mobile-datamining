@@ -1,19 +1,28 @@
-// === Module 18676: VoicePanelDockStatusDisplay ===
+// === Module 18705: VoicePanelDockStatusDisplay ===
 
-// Module 18676 (VoicePanelDockStatusDisplay)
-import _mod1658 from "module_1658" /* 1658 */;
-import _modDef3496 from "module_3496" /* 3496 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import timing_timing from "timing/timing" /* 5737 */;
+// Module 18705 (VoicePanelDockStatusDisplay)
+import nativeDefault from "native" /* 575 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _modDef3497 from "module_3497" /* 3497 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 18707 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CallStore from "CallStore" /* 7974 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import CallStore from "CallStore" /* 7988 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
+function TransferStatusText(children) {
+  const obj = { children: null };
+  items = [closure_1_11(VoicePanelDockStatusViews.DockChannelTitle, {}), closure_1_11(Text_Text.Text, { variant: "body-xs/medium", color: "text-voice-connected", lineClamp: 1, children: children.status.text })];
+  obj.children = items;
+  return application_id(hasOwnProperty, obj);
+}
 function StatusText(status) {
   status = status.status;
   _require = undefined;
@@ -22,47 +31,59 @@ function StatusText(status) {
   _slicedToArray = undefined;
   const kind = status.kind;
   let stringResult = null;
-  if ("channel" !== kind) {
+  if ("transfer" !== kind) {
     stringResult = null;
-    if ("speaker" !== kind) {
-      if ("joined" === kind) {
-        const intl3 = require("util").intl;
-        stringResult = intl3.string(_modDef3496.f9Cdb5);
-      } else if ("left" === kind) {
-        const intl2 = require("util").intl;
-        stringResult = intl2.string(_modDef3496.aZoM2c);
-      } else if ("streaming" === kind) {
-        const intl = require("util").intl;
-        stringResult = intl.string(_modDef3496.syN59i);
+    if ("channel" !== kind) {
+      stringResult = null;
+      if ("speaker" !== kind) {
+        if ("self-joined" === kind) {
+          const intl4 = require("util").intl;
+          stringResult = intl4.string(_modDef3497.ITAyPA);
+        } else if ("joined" === kind) {
+          const intl3 = require("util").intl;
+          stringResult = intl3.string(_modDef3497.f9Cdb5);
+        } else if ("left" === kind) {
+          const intl2 = require("util").intl;
+          stringResult = intl2.string(_modDef3497.aZoM2c);
+        } else if ("streaming" === kind) {
+          const intl = require("util").intl;
+          stringResult = intl.string(_modDef3497.syN59i);
+        }
       }
     }
   }
-  _require = tmp12;
-  const tmp13 = _slicedToArray(noop.useState(status.kind), 2);
-  let kind2 = tmp13[0];
-  let tmp14 = tmp12;
+  _require = tmp15;
+  const tmp16 = _slicedToArray(noop.useState(status.kind), 2);
+  let kind2 = tmp16[0];
+  let tmp17 = tmp15;
   if (null != stringResult) {
-    tmp14 = status.kind !== kind2;
+    tmp17 = status.kind !== kind2;
   }
-  if (tmp14) {
-    tmp13[1](status.kind);
+  if (tmp17) {
+    tmp16[1](status.kind);
   }
   if (null != stringResult) {
     kind2 = status.kind;
   }
   let stringResult1 = null;
-  if ("channel" !== kind2) {
+  if ("transfer" !== kind2) {
     stringResult1 = null;
-    if ("speaker" !== kind2) {
-      if ("joined" === kind2) {
-        const intl6 = require("util").intl;
-        stringResult1 = intl6.string(_modDef3496.f9Cdb5);
-      } else if ("left" === kind2) {
-        const intl5 = require("util").intl;
-        stringResult1 = intl5.string(_modDef3496.aZoM2c);
-      } else if ("streaming" === kind2) {
-        const intl4 = require("util").intl;
-        stringResult1 = intl4.string(_modDef3496.syN59i);
+    if ("channel" !== kind2) {
+      stringResult1 = null;
+      if ("speaker" !== kind2) {
+        if ("self-joined" === kind2) {
+          const intl8 = require("util").intl;
+          stringResult1 = intl8.string(_modDef3497.ITAyPA);
+        } else if ("joined" === kind2) {
+          const intl7 = require("util").intl;
+          stringResult1 = intl7.string(_modDef3497.f9Cdb5);
+        } else if ("left" === kind2) {
+          const intl6 = require("util").intl;
+          stringResult1 = intl6.string(_modDef3497.aZoM2c);
+        } else if ("streaming" === kind2) {
+          const intl5 = require("util").intl;
+          stringResult1 = intl5.string(_modDef3497.syN59i);
+        }
       }
     }
   }
@@ -71,11 +92,11 @@ function StatusText(status) {
   if (null != stringResult) {
     num = 1;
   }
-  const sharedValue = require("module_1658").useSharedValue(num);
+  const sharedValue = require("module_1659").useSharedValue(num);
   items = [sharedValue, null != stringResult];
   const effect = obj.useEffect(() => {
     if (c0) {
-      const tmp2Result = _mod1658;
+      const tmp2Result = _mod1659;
       let withDelayResult = tmp2Result.withDelay(70, timing_timing.withTiming(1, { duration: 175 }));
     } else {
       withDelayResult = spring_spring.withSpring(0, closure_13);
@@ -83,22 +104,22 @@ function StatusText(status) {
     }
     const result = _undefined2.set(withDelayResult);
   }, items);
-  let obj2 = require("module_1658");
-  const sharedValue1 = require("module_1658").useSharedValue(lineHeight);
-  const tmp26Result = require("module_1658");
-  const sharedValue2 = require("module_1658").useSharedValue(lineHeight);
+  let obj2 = require("module_1659");
+  const sharedValue1 = require("module_1659").useSharedValue(lineHeight);
+  const tmp32Result = require("module_1659");
+  const sharedValue2 = require("module_1659").useSharedValue(lineHeight);
   const items1 = [sharedValue1];
   const items2 = [sharedValue2];
   const callback = obj.useCallback((nativeEvent) => _undefined3.set(nativeEvent.nativeEvent.layout.height), items1);
   const callback1 = obj.useCallback((nativeEvent) => _undefined4.set(nativeEvent.nativeEvent.layout.height), items2);
-  const tmp26Result4 = require("module_1658");
-  const items3 = [closure_18, 1, sharedValue1, lineHeight, sharedValue, sharedValue2];
+  const tmp32Result4 = require("module_1659");
+  const items3 = [closure_19, 1, sharedValue1, lineHeight, sharedValue, sharedValue2];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   _slicedToArray = undefined;
   noop = undefined;
-  [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40] = items3;
+  [tmp41, tmp42, tmp43, tmp44, tmp45, tmp46] = items3;
   class VoicePanelDockStatusDisplayTsx1 {
     constructor() {
       obj = { transform: null };
@@ -112,13 +133,13 @@ function StatusText(status) {
       return obj;
     }
   }
-  const items4 = [tmp36, tmp37, tmp38, tmp39, tmp40];
+  const items4 = [tmp42, tmp43, tmp44, tmp45, tmp46];
   VoicePanelDockStatusDisplayTsx1.__closure = items4;
   VoicePanelDockStatusDisplayTsx1.__workletHash = 4330268106479;
-  VoicePanelDockStatusDisplayTsx1.__initData = tmp35;
-  const animatedStyle = require("module_1658").useAnimatedStyle(VoicePanelDockStatusDisplayTsx1);
-  const tmp26Result5 = require("module_1658");
-  const items5 = [closure_19, sharedValue1, 1, lineHeight, require("module_1658").interpolate, sharedValue, 0.5, require("module_1658").Extrapolation];
+  VoicePanelDockStatusDisplayTsx1.__initData = tmp41;
+  const animatedStyle = require("module_1659").useAnimatedStyle(VoicePanelDockStatusDisplayTsx1);
+  const tmp32Result5 = require("module_1659");
+  const items5 = [closure_20, sharedValue1, 1, lineHeight, require("module_1659").interpolate, sharedValue, 0.5, require("module_1659").Extrapolation];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -126,7 +147,7 @@ function StatusText(status) {
   noop = undefined;
   c5 = undefined;
   c6 = undefined;
-  [tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49] = items5;
+  [tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55] = items5;
   class VoicePanelDockStatusDisplayTsx2 {
     constructor() {
       obj = { top: closure_0.get() * (1 + closure_1 / closure_2), opacity: null };
@@ -137,54 +158,59 @@ function StatusText(status) {
       return obj;
     }
   }
-  const items6 = [tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49];
+  const items6 = [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55];
   VoicePanelDockStatusDisplayTsx2.__closure = items6;
   VoicePanelDockStatusDisplayTsx2.__workletHash = 5280168993712;
-  VoicePanelDockStatusDisplayTsx2.__initData = tmp42;
-  const animatedStyle1 = require("module_1658").useAnimatedStyle(VoicePanelDockStatusDisplayTsx2);
+  VoicePanelDockStatusDisplayTsx2.__initData = tmp48;
+  const animatedStyle1 = require("module_1659").useAnimatedStyle(VoicePanelDockStatusDisplayTsx2);
   let obj3 = { style: animatedStyle, children: null };
   const obj4 = { onLayout: callback, children: null };
-  if (null != status.userId) {
-    const obj5 = { userId: status.userId, dimmed: null, ringing: null };
-    let tmp56 = "left" === status.kind;
-    if (!tmp56) {
+  if ("self-joined" === status.kind) {
+    const obj5 = { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: null };
+    const intl9 = tmp32(1113).intl;
+    obj5.children = intl9.string(tmp32(1113).t.LuZzxn);
+    let tmp59Result = closure_11(tmp32(5725).Text, obj5);
+  } else if (null != status.userId) {
+    const obj6 = { userId: status.userId, dimmed: null, ringing: null };
+    let tmp62 = "left" === status.kind;
+    if (!tmp62) {
       const dm = status.dm;
       let alone;
       if (dm != null) {
         alone = dm.alone;
       }
-      tmp56 = true === alone;
+      tmp62 = true === alone;
     }
-    obj5.dimmed = tmp56;
+    obj6.dimmed = tmp62;
     const dm2 = status.dm;
     let ringing;
     if (dm2 != null) {
       ringing = dm2.ringing;
     }
-    obj5.ringing = ringing;
-    let tmp53Result = closure_11(tmp26(18678).DockUserTitle, obj5);
+    obj6.ringing = ringing;
+    tmp59Result = closure_11(tmp32(18707).DockUserTitle, obj6);
   } else {
-    tmp53Result = closure_11(tmp26(18678).DockChannelTitle, {});
+    tmp59Result = closure_11(tmp32(18707).DockChannelTitle, {});
   }
-  obj4.children = tmp53Result;
+  obj4.children = tmp59Result;
   const items7 = [closure_11(c5, obj4), ];
-  let tmp53Result2 = null != stringResult1;
-  if (tmp53Result2) {
-    const obj6 = { style: null, onLayout: null, children: null };
+  let tmp59Result2 = null != stringResult1;
+  if (tmp59Result2) {
+    const obj7 = { style: null, onLayout: null, children: null };
     const items8 = [tmp.subtext, animatedStyle1];
-    obj6.style = items8;
-    obj6.onLayout = callback1;
+    obj7.style = items8;
+    obj7.onLayout = callback1;
     let str4 = "text-voice-connected";
     if ("left" === kind2) {
       str4 = "text-muted";
     }
-    const obj7 = { variant: "body-xs/medium", color: str4, lineClamp: 1, children: stringResult1 };
-    obj6.children = closure_11(tmp26(5711).Text, obj7);
-    tmp53Result2 = closure_11(_modDef1658.View, obj6);
+    const obj8 = { variant: "body-xs/medium", color: str4, lineClamp: 1, children: stringResult1 };
+    obj7.children = closure_11(tmp32(5725).Text, obj8);
+    tmp59Result2 = closure_11(_modDef1659.View, obj7);
   }
-  items7[1] = tmp53Result2;
+  items7[1] = tmp59Result2;
   obj3.children = items7;
-  return closure_12(_modDef1658.View, obj3);
+  return closure_12(_modDef1659.View, obj3);
 }
 function StatusLayer(exit) {
   ({ status, enter } = exit);
@@ -207,9 +233,18 @@ function StatusLayer(exit) {
   let sharedValue6;
   closure_13 = undefined;
   const tmp = closure_16();
-  let str = status.userId;
-  if (str == null) {
-    str = "channel";
+  if (null != status.transfer) {
+    let str2 = "held";
+    if (status.transfer.moment) {
+      str2 = status.transfer.text;
+    }
+    const _HermesInternal = HermesInternal;
+    let str = "transfer:" + str2;
+  } else {
+    str = status.userId;
+    if (str == null) {
+      str = "channel";
+    }
   }
   c5 = str;
   let num;
@@ -219,8 +254,8 @@ function StatusLayer(exit) {
   if (num == null) {
     num = 0;
   }
-  sharedValue = require("module_1658").useSharedValue(num);
-  let obj = require("module_1658");
+  sharedValue = require("module_1659").useSharedValue(num);
+  let obj = require("module_1659");
   let num2;
   if (enter != null) {
     num2 = enter.x;
@@ -228,8 +263,8 @@ function StatusLayer(exit) {
   if (num2 == null) {
     num2 = 0;
   }
-  sharedValue1 = require("module_1658").useSharedValue(num2);
-  const tmp2Result = require("module_1658");
+  sharedValue1 = require("module_1659").useSharedValue(num2);
+  const tmp3Result = require("module_1659");
   let num3;
   if (enter != null) {
     num3 = enter.y;
@@ -237,8 +272,8 @@ function StatusLayer(exit) {
   if (num3 == null) {
     num3 = 0;
   }
-  sharedValue2 = require("module_1658").useSharedValue(num3);
-  const tmp2Result8 = require("module_1658");
+  sharedValue2 = require("module_1659").useSharedValue(num3);
+  const tmp3Result8 = require("module_1659");
   let num4;
   if (enter != null) {
     num4 = enter.y;
@@ -246,30 +281,30 @@ function StatusLayer(exit) {
   if (num4 == null) {
     num4 = 0;
   }
-  sharedValue3 = require("module_1658").useSharedValue(num4);
-  const tmp2Result9 = require("module_1658");
+  sharedValue3 = require("module_1659").useSharedValue(num4);
+  const tmp3Result9 = require("module_1659");
   let num5 = 1;
   let num6 = 1;
   if (null != enter) {
     num6 = 0;
   }
-  sharedValue4 = require("module_1658").useSharedValue(num6);
-  const tmp2Result10 = require("module_1658");
+  sharedValue4 = require("module_1659").useSharedValue(num6);
+  const tmp3Result10 = require("module_1659");
   if (null != enter) {
     num5 = 0;
   }
-  sharedValue5 = require("module_1658").useSharedValue(num5);
-  const tmp2Result11 = require("module_1658");
-  let tmp10 = enter;
+  sharedValue5 = require("module_1659").useSharedValue(num5);
+  const tmp3Result11 = require("module_1659");
+  let tmp11 = enter;
   if (enter == null) {
-    tmp10 = point;
+    tmp11 = point;
   }
-  sharedValue6 = require("module_1658").useSharedValue(tmp10.fadeStartProgress);
-  let tmp12 = _slicedToArray(noop.useState(null == enter), 2);
-  closure_13 = tmp12[1];
+  sharedValue6 = require("module_1659").useSharedValue(tmp11.fadeStartProgress);
+  const tmp13 = _slicedToArray(noop.useState(null == enter), 2);
+  closure_13 = tmp13[1];
   items = [cleanUp, enter, exit, sharedValue4, sharedValue, sharedValue2, sharedValue6, onExited, state, str, sharedValue5, sharedValue1, sharedValue3];
   const effect = noop.useEffect(() => {
-    const tmp3 = closure_2 === _undefined(_undefined3[17]).TransitionStates.YEETED;
+    const tmp3 = closure_2 === _undefined(_undefined3[18]).TransitionStates.YEETED;
     if (tmp3) {
       let tmp4 = c1;
     } else {
@@ -321,11 +356,11 @@ function StatusLayer(exit) {
       if (closure_2) {
         num2 = num + _undefined.fadeDelayMs;
       }
-      const obj = _mod1658;
+      const obj = _mod1659;
       const result = sharedValue.set(obj.withDelay(num, spring_spring.withSpring(_undefined2.x, _undefined.spring)));
-      const obj3 = _mod1658;
+      const obj3 = _mod1659;
       const result1 = sharedValue2.set(obj3.withDelay(num, spring_spring.withSpring(_undefined2.y, _undefined.spring)));
-      const obj5 = _mod1658;
+      const obj5 = _mod1659;
       const result2 = sharedValue4.set(obj5.withDelay(num2, timing_timing.withTiming(_undefined2.fade, closure_3, "respect-motion-settings", VoicePanelDockStatusDisplayTsx3)));
     }
     closure_2 = tmp12;
@@ -333,8 +368,8 @@ function StatusLayer(exit) {
     let result = sharedValue6.set(tmp4.fadeStartProgress);
     if (tmp3) {
       items = [
-        closure_1_21,
-        tmp(_undefined3[18]).scheduleOnRN,
+        closure_1_22,
+        tmp(_undefined3[19]).scheduleOnRN,
         function finishExit() {
             closure_3();
             _undefined5(_undefined6);
@@ -370,7 +405,7 @@ function StatusLayer(exit) {
       }
       animateView(sharedValue1, sharedValue3, sharedValue5, textLagMs, tmp47);
     } else {
-      const items2 = [closure_1_22, tmp(_undefined3[18]).scheduleOnRN, closure_13];
+      const items2 = [closure_1_23, tmp(_undefined3[19]).scheduleOnRN, closure_13];
       _undefined = undefined;
       c1 = undefined;
       class VoicePanelDockStatusDisplayTsx3 {
@@ -401,15 +436,15 @@ function StatusLayer(exit) {
       animateView(sharedValue1, sharedValue3, sharedValue5, tmp4.textLagMs);
     }
   }, items);
-  const tmp2Result12 = require("module_1658");
-  let items1 = [closure_23, require("module_1658").interpolate, sharedValue4, sharedValue6, require("module_1658").Extrapolation, sharedValue, sharedValue2];
+  const tmp3Result12 = require("module_1659");
+  let items1 = [closure_24, require("module_1659").interpolate, sharedValue4, sharedValue6, require("module_1659").Extrapolation, sharedValue, sharedValue2];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   _slicedToArray = undefined;
   noop = undefined;
   c5 = undefined;
-  [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items1;
+  [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items1;
   class VoicePanelDockStatusDisplayTsx5 {
     constructor() {
       obj = { opacity: null, transform: null };
@@ -427,20 +462,20 @@ function StatusLayer(exit) {
       return obj;
     }
   }
-  let items2 = [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20];
+  let items2 = [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21];
   VoicePanelDockStatusDisplayTsx5.__closure = items2;
   VoicePanelDockStatusDisplayTsx5.__workletHash = 7517298836265;
-  VoicePanelDockStatusDisplayTsx5.__initData = tmp14;
-  const animatedStyle = require("module_1658").useAnimatedStyle(VoicePanelDockStatusDisplayTsx5);
-  const tmp2Result13 = require("module_1658");
-  let items3 = [closure_24, require("module_1658").interpolate, sharedValue5, sharedValue6, require("module_1658").Extrapolation, sharedValue1, sharedValue3];
+  VoicePanelDockStatusDisplayTsx5.__initData = tmp15;
+  const animatedStyle = require("module_1659").useAnimatedStyle(VoicePanelDockStatusDisplayTsx5);
+  const tmp3Result13 = require("module_1659");
+  let items3 = [closure_25, require("module_1659").interpolate, sharedValue5, sharedValue6, require("module_1659").Extrapolation, sharedValue1, sharedValue3];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
   _slicedToArray = undefined;
   noop = undefined;
   c5 = undefined;
-  [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28] = items3;
+  [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29] = items3;
   class VoicePanelDockStatusDisplayTsx6 {
     constructor() {
       obj = { opacity: null, transform: null };
@@ -458,57 +493,91 @@ function StatusLayer(exit) {
       return obj;
     }
   }
-  const items4 = [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28];
+  const items4 = [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29];
   VoicePanelDockStatusDisplayTsx6.__closure = items4;
   VoicePanelDockStatusDisplayTsx6.__workletHash = 17078561971370;
-  VoicePanelDockStatusDisplayTsx6.__initData = tmp22;
+  VoicePanelDockStatusDisplayTsx6.__initData = tmp23;
   let obj2 = { style: tmp.layer, pointerEvents: "none", children: null };
-  const animatedStyle1 = require("module_1658").useAnimatedStyle(VoicePanelDockStatusDisplayTsx6);
-  let obj3 = { style: null, children: null };
-  const items5 = [tmp.tile, animatedStyle];
-  obj3.style = items5;
-  if (null != status.userId) {
-    let obj4 = { userId: status.userId, dimmed: null, entered: null };
-    let tmp35 = "left" === status.kind;
-    if (tmp35) {
-      tmp35 = null == status.dm;
-    }
-    obj4.dimmed = tmp35;
-    obj4.entered = tmp12[0];
-    let tmp32Result = tmp32(tmp2(18678).DockFace, obj4);
-  } else {
-    let obj5 = { streaming: status.streaming };
-    tmp32Result = tmp32(tmp2(18678).DockChannelIcon, obj5);
+  const animatedStyle1 = require("module_1659").useAnimatedStyle(VoicePanelDockStatusDisplayTsx6);
+  const items5 = [tmp.tile, , ];
+  let selfJoinTile = "self-joined" === status.kind;
+  if (selfJoinTile) {
+    selfJoinTile = tmp.selfJoinTile;
   }
-  obj3.children = tmp32Result;
-  const items6 = [sharedValue5(_modDef1658.View, obj3), ];
-  let obj6 = { style: null, children: sharedValue5(StatusText, { status }) };
+  let obj3 = { style: items5, children: null };
+  items5[1] = selfJoinTile;
+  items5[2] = animatedStyle;
+  const transfer = status.transfer;
+  let moment;
+  if (transfer != null) {
+    moment = transfer.moment;
+  }
+  if (moment) {
+    let obj4 = { glyph: status.transfer.glyph };
+    let tmp33Result = tmp33(tmp3(18711).TransferTile, obj4);
+  } else if ("self-joined" === status.kind) {
+    let obj5 = { size: "xs", color: tmp34(575).colors.ICON_VOICE_CONNECTED, accessible: false };
+    tmp33Result = tmp33(tmp3(18728).ArrowLargeRightIcon, obj5);
+  } else if (null != status.userId) {
+    let obj6 = { userId: status.userId, dimmed: null, entered: null };
+    let tmp37 = "left" === status.kind;
+    if (tmp37) {
+      tmp37 = null == status.dm;
+    }
+    obj6.dimmed = tmp37;
+    obj6.entered = tmp13[0];
+    tmp33Result = tmp33(tmp3(18707).DockFace, obj6);
+  } else {
+    const obj7 = { streaming: status.streaming };
+    tmp33Result = tmp33(tmp3(18707).DockChannelIcon, obj7);
+  }
+  obj3.children = tmp33Result;
+  const items6 = [sharedValue5(_modDef1659.View, obj3), ];
+  const obj8 = { style: null, children: null };
   const items7 = [tmp.textSlot, animatedStyle1];
-  obj6.style = items7;
-  items6[1] = sharedValue5(_modDef1658.View, obj6);
+  obj8.style = items7;
+  if (null != status.transfer) {
+    const obj9 = { status: status.transfer };
+    let tmp33Result2 = tmp33(TransferStatusText, obj9);
+  } else {
+    const obj10 = { status };
+    tmp33Result2 = tmp33(StatusText, obj10);
+  }
+  obj8.children = tmp33Result2;
+  items6[1] = sharedValue5(_modDef1659.View, obj8);
   obj2.children = items6;
   return sharedValue6(c5, obj2);
 }
 function getStatusItemKey(status) {
-  let str = status.status.userId;
-  if (str == null) {
-    str = "channel";
+  status = status.status;
+  if (null != status.transfer) {
+    let str2 = "held";
+    if (status.transfer.moment) {
+      str2 = status.transfer.text;
+    }
+    const _HermesInternal = HermesInternal;
+    let str = "transfer:" + str2;
+  } else {
+    str = status.userId;
+    if (str == null) {
+      str = "channel";
+    }
   }
   return str;
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const VoicePanelDockStatusStore = fn(18677);
+const VoicePanelDockStatusStore = fn(18706);
 ({ useDockHasStreamers: closure_9, useDockSubject: closure_10 } = VoicePanelDockStatusStore);
-const VoicePanelDockConstants = fn(11618);
-({ DOCK_TILE_SIZE, DOCK_GAP } = VoicePanelDockConstants);
+const VoicePanelDockConstants = fn(11645);
+({ DOCK_TILE_SIZE, DOCK_GAP, DOCK_TILE_RADIUS } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 const spring = { mass: 0.6, stiffness: 560, damping: 24 };
-fn(5711).TextStyleSheet["body-md/medium"].lineHeight;
-const lineHeight = fn(5711).TextStyleSheet["body-xs/medium"].lineHeight;
-const createStyles = fn(5189);
-let obj = { display: { flexGrow: 1, flexShrink: 1, height: DOCK_TILE_SIZE }, layer: null, tile: null, textSlot: null, subtext: null };
+fn(5725).TextStyleSheet["body-md/medium"].lineHeight;
+const lineHeight = fn(5725).TextStyleSheet["body-xs/medium"].lineHeight;
+const createStyles = fn(5204);
+let obj = { display: { flexGrow: 1, flexShrink: 1, height: DOCK_TILE_SIZE }, layer: null, tile: null, selfJoinTile: null, textSlot: null, subtext: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj3.flexDirection = "row";
@@ -516,32 +585,36 @@ obj3.alignItems = "center";
 obj3.gap = DOCK_GAP;
 obj.layer = obj3;
 obj.tile = { width: DOCK_TILE_SIZE, height: DOCK_TILE_SIZE, alignItems: "center", justifyContent: "center" };
+obj.selfJoinTile = { borderRadius: DOCK_TILE_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj.textSlot = { flexGrow: 1, flexShrink: 1, alignSelf: "stretch", justifyContent: "center" };
 obj.subtext = { position: "absolute", left: 0, right: 0, justifyContent: "center" };
 let closure_16 = createStyles.createStyles(obj);
 let point = { x: 0, y: 0, delayMs: 0, faceLagMs: 0, textLagMs: 0, fadeStartProgress: 0.5, fadeMs: 120, fadeDelayMs: 0, fadeEasing: null, spring: null };
-let Easing = fn(1658).Easing;
-point.fadeEasing = Easing.inOut(fn(1658).Easing.quad);
+let Easing = fn(1659).Easing;
+point.fadeEasing = Easing.inOut(fn(1659).Easing.quad);
 point.spring = { mass: 0.5, stiffness: 300, damping: 15 };
-let closure_18 = { code: "(function VoicePanelDockStatusDisplayTsx1(){let[SUBTEXT_GAP,nameHeight,NAME_LINE_HEIGHT,progress,subtextHeight]=this.__closure;const gap=SUBTEXT_GAP*nameHeight.get()/NAME_LINE_HEIGHT;return{transform:[{translateY:-progress.get()*(subtextHeight.get()+gap)/2}]};})" };
-let closure_19 = { code: "(function VoicePanelDockStatusDisplayTsx2(){let[nameHeight,SUBTEXT_GAP,NAME_LINE_HEIGHT,interpolate,progress,SUBTEXT_FADE_START,Extrapolation]=this.__closure;return{top:nameHeight.get()*(1+SUBTEXT_GAP/NAME_LINE_HEIGHT),opacity:interpolate(progress.get(),[SUBTEXT_FADE_START,1],[0,1],Extrapolation.CLAMP)};})" };
-let closure_21 = { code: "(function VoicePanelDockStatusDisplayTsx3(finished){let[scheduleOnRN,finishExit]=this.__closure;if(finished===true){scheduleOnRN(finishExit);}})" };
-let closure_22 = { code: "(function VoicePanelDockStatusDisplayTsx4(finished){let[scheduleOnRN,setFaceEntered]=this.__closure;if(finished===true){scheduleOnRN(setFaceEntered,true);}})" };
-let closure_23 = { code: "(function VoicePanelDockStatusDisplayTsx5(){let[interpolate,faceFade,fadeStartProgress,Extrapolation,faceX,faceY]=this.__closure;return{opacity:interpolate(faceFade.get(),[fadeStartProgress.get(),1],[0,1],Extrapolation.CLAMP),transform:[{translateX:faceX.get()},{translateY:faceY.get()}]};})" };
-let closure_24 = { code: "(function VoicePanelDockStatusDisplayTsx6(){let[interpolate,textFade,fadeStartProgress,Extrapolation,textX,textY]=this.__closure;return{opacity:interpolate(textFade.get(),[fadeStartProgress.get(),1],[0,1],Extrapolation.CLAMP),transform:[{translateX:textX.get()},{translateY:textY.get()}]};})" };
+let closure_19 = { code: "(function VoicePanelDockStatusDisplayTsx1(){let[SUBTEXT_GAP,nameHeight,NAME_LINE_HEIGHT,progress,subtextHeight]=this.__closure;const gap=SUBTEXT_GAP*nameHeight.get()/NAME_LINE_HEIGHT;return{transform:[{translateY:-progress.get()*(subtextHeight.get()+gap)/2}]};})" };
+let closure_20 = { code: "(function VoicePanelDockStatusDisplayTsx2(){let[nameHeight,SUBTEXT_GAP,NAME_LINE_HEIGHT,interpolate,progress,SUBTEXT_FADE_START,Extrapolation]=this.__closure;return{top:nameHeight.get()*(1+SUBTEXT_GAP/NAME_LINE_HEIGHT),opacity:interpolate(progress.get(),[SUBTEXT_FADE_START,1],[0,1],Extrapolation.CLAMP)};})" };
+let closure_22 = { code: "(function VoicePanelDockStatusDisplayTsx3(finished){let[scheduleOnRN,finishExit]=this.__closure;if(finished===true){scheduleOnRN(finishExit);}})" };
+let closure_23 = { code: "(function VoicePanelDockStatusDisplayTsx4(finished){let[scheduleOnRN,setFaceEntered]=this.__closure;if(finished===true){scheduleOnRN(setFaceEntered,true);}})" };
+let closure_24 = { code: "(function VoicePanelDockStatusDisplayTsx5(){let[interpolate,faceFade,fadeStartProgress,Extrapolation,faceX,faceY]=this.__closure;return{opacity:interpolate(faceFade.get(),[fadeStartProgress.get(),1],[0,1],Extrapolation.CLAMP),transform:[{translateX:faceX.get()},{translateY:faceY.get()}]};})" };
+let closure_25 = { code: "(function VoicePanelDockStatusDisplayTsx6(){let[interpolate,textFade,fadeStartProgress,Extrapolation,textX,textY]=this.__closure;return{opacity:interpolate(textFade.get(),[fadeStartProgress.get(),1],[0,1],Extrapolation.CLAMP),transform:[{translateX:textX.get()},{translateY:textY.get()}]};})" };
+let obj4 = { borderRadius: DOCK_TILE_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockStatusDisplay.tsx");
 
 export default noop.memo(function VoicePanelDockStatusDisplay() {
-  const channelId = first1.useContext(stateFromStores(obj5[19])).channelId;
-  obj5 = channelId;
+  const channelId = first1.useContext(stateFromStores(obj6[22])).channelId;
+  obj6 = channelId;
   const tmp3 = closure_10(channelId);
   const tmp = closure_16();
   const tmp4 = closure_9(channelId);
+  const callTransferStatus = obj6(obj6[20]).useCallTransferStatus(channelId);
+  const obj2 = obj6(obj6[20]);
   items = [ChannelStore];
   const items1 = [channelId];
-  stateFromStores = obj5(obj5[20]).useStateFromStores(items, () => {
-    const channel = ChannelStore.getChannel(obj5);
+  stateFromStores = obj6(obj6[23]).useStateFromStores(items, () => {
+    const channel = ChannelStore.getChannel(obj6);
     let isDMResult;
     if (channel != null) {
       isDMResult = channel.isDM();
@@ -552,13 +625,13 @@ export default noop.memo(function VoicePanelDockStatusDisplay() {
     }
     return recipientId;
   }, items1);
-  const obj2 = obj5(obj5[20]);
+  const obj3 = obj6(obj6[23]);
   const items2 = [onExited];
   const items3 = [channelId, stateFromStores];
-  const stateFromStores1 = obj5(obj5[20]).useStateFromStores(items2, () => {
+  const stateFromStores1 = obj6(obj6[23]).useStateFromStores(items2, () => {
     let tmp2 = null != stateFromStores;
     if (tmp2) {
-      const call = CallStore.getCall(obj5);
+      const call = CallStore.getCall(obj6);
       let hasItem;
       if (call != null) {
         const ringing = call.ringing;
@@ -568,66 +641,84 @@ export default noop.memo(function VoicePanelDockStatusDisplay() {
     }
     return tmp2;
   }, items3);
-  const obj3 = obj5(obj5[20]);
+  const obj4 = obj6(obj6[23]);
   const items4 = [VoiceStateStore];
   const items5 = [channelId, stateFromStores];
-  const stateFromStores2 = obj5(obj5[20]).useStateFromStores(items4, () => {
+  const stateFromStores2 = obj6(obj6[23]).useStateFromStores(items4, () => {
     let isInChannelResult = null != stateFromStores;
     if (isInChannelResult) {
-      isInChannelResult = VoiceStateStore.isInChannel(obj5, tmp);
+      isInChannelResult = VoiceStateStore.isInChannel(obj6, tmp);
     }
     return isInChannelResult;
   }, items5);
-  let str;
-  if (tmp3 != null) {
-    str = tmp3.kind;
+  let str = "transfer";
+  if (null == callTransferStatus) {
+    let str2;
+    if (tmp3 != null) {
+      str2 = tmp3.kind;
+    }
+    if (str2 == null) {
+      str2 = "channel";
+    }
+    str = str2;
   }
-  if (str == null) {
-    str = "channel";
-  }
-  obj5 = { kind: str, userId: null, streaming: null, dm: null };
-  let userId;
-  if (tmp3 != null) {
-    userId = tmp3.userId;
-  }
-  if (userId == null) {
-    userId = stateFromStores;
-  }
-  obj5.userId = userId;
-  obj5.streaming = tmp4;
+  obj6 = { kind: str, userId: null, transfer: null, streaming: null, dm: null };
   let tmp10 = null;
-  if (null != stateFromStores) {
-    let tmp11 = stateFromStores1;
-    if (stateFromStores1) {
-      tmp11 = !stateFromStores2;
+  if (null == callTransferStatus) {
+    let userId;
+    if (tmp3 != null) {
+      userId = tmp3.userId;
     }
-    const obj6 = { ringing: tmp11, alone: null };
-    let tmp12 = !stateFromStores1;
-    if (!stateFromStores1) {
-      tmp12 = !stateFromStores2;
+    if (userId == null) {
+      userId = stateFromStores;
     }
-    obj6.alone = tmp12;
-    tmp10 = obj6;
+    tmp10 = userId;
   }
-  obj5.dm = tmp10;
-  const tmp13 = first(first1.useState(() => ({ status: obj5, enter: null })), 2);
-  first = tmp13[0];
-  const obj4 = obj5(obj5[20]);
-  [arr7, tmp17] = first(first1.useState(() => {
-    if ("channel" === obj5.kind) {
+  obj6.userId = tmp10;
+  obj6.transfer = callTransferStatus;
+  obj6.streaming = tmp4;
+  let tmp12 = null;
+  if (null != stateFromStores) {
+    let tmp13 = stateFromStores1;
+    if (stateFromStores1) {
+      tmp13 = !stateFromStores2;
+    }
+    const obj7 = { ringing: tmp13, alone: null };
+    let tmp14 = !stateFromStores1;
+    if (!stateFromStores1) {
+      tmp14 = !stateFromStores2;
+    }
+    obj7.alone = tmp14;
+    tmp12 = obj7;
+  }
+  obj6.dm = tmp12;
+  const tmp15 = first(first1.useState(() => ({ status: obj6, enter: null })), 2);
+  first = tmp15[0];
+  const obj5 = obj6(obj6[23]);
+  [arr7, tmp19] = first(first1.useState(() => {
+    if ("channel" === obj6.kind) {
       items = [];
     } else {
-      let str = tmp.userId;
-      if (str == null) {
-        str = "channel";
+      if (null != obj6.transfer) {
+        let str2 = "held";
+        if (obj6.transfer.moment) {
+          str2 = obj6.transfer.text;
+        }
+        const _HermesInternal = HermesInternal;
+        let str = "transfer:" + str2;
+      } else {
+        str = obj6.userId;
+        if (str == null) {
+          str = "channel";
+        }
       }
       items = [str];
     }
     return items;
   }), 2);
-  const tmp18 = first(first1.useState(() => new Map()), 2);
-  first1 = tmp18[0];
-  closure_5 = tmp20;
+  const tmp20 = first(first1.useState(() => new Map()), 2);
+  first1 = tmp20[0];
+  closure_5 = tmp22;
   onExited = obj.useCallback((arg0) => {
     closure_0 = arg0;
     closure_5((arg0) => {
@@ -637,174 +728,329 @@ export default noop.memo(function VoicePanelDockStatusDisplay() {
     });
   }, []);
   const status = first.status;
-  let tmp22 = status.kind === obj5.kind && status.userId === obj5.userId && status.streaming === obj5.streaming;
-  if (tmp22) {
+  let tmp24 = status.kind === obj6.kind && status.userId === obj6.userId;
+  if (tmp24) {
+    const transfer = status.transfer;
+    let text;
+    if (transfer != null) {
+      text = transfer.text;
+    }
+    const transfer2 = obj6.transfer;
+    let text1;
+    if (transfer2 != null) {
+      text1 = transfer2.text;
+    }
+    tmp24 = text === text1;
+  }
+  if (tmp24) {
+    const transfer3 = status.transfer;
+    let moment;
+    if (transfer3 != null) {
+      moment = transfer3.moment;
+    }
+    const transfer4 = obj6.transfer;
+    let moment1;
+    if (transfer4 != null) {
+      moment1 = transfer4.moment;
+    }
+    tmp24 = moment === moment1;
+  }
+  if (tmp24) {
+    const transfer5 = status.transfer;
+    let glyph;
+    if (transfer5 != null) {
+      glyph = transfer5.glyph;
+    }
+    const transfer6 = obj6.transfer;
+    let glyph1;
+    if (transfer6 != null) {
+      glyph1 = transfer6.glyph;
+    }
+    tmp24 = glyph === glyph1;
+  }
+  if (tmp24) {
+    tmp24 = status.streaming === obj6.streaming;
+  }
+  if (tmp24) {
     const dm = status.dm;
     let ringing;
     if (dm != null) {
       ringing = dm.ringing;
     }
-    const dm2 = obj5.dm;
+    const dm2 = obj6.dm;
     let ringing1;
     if (dm2 != null) {
       ringing1 = dm2.ringing;
     }
-    tmp22 = ringing === ringing1;
+    tmp24 = ringing === ringing1;
   }
-  if (tmp22) {
+  if (tmp24) {
     const dm3 = status.dm;
     let alone;
     if (dm3 != null) {
       alone = dm3.alone;
     }
-    const dm4 = obj5.dm;
+    const dm4 = obj6.dm;
     let alone1;
     if (dm4 != null) {
       alone1 = dm4.alone;
     }
-    tmp22 = alone === alone1;
+    tmp24 = alone === alone1;
   }
-  if (!tmp22) {
-    let str2 = first.status.userId;
-    if (str2 == null) {
-      str2 = "channel";
+  if (!tmp24) {
+    const status2 = first.status;
+    if (null != status2.transfer) {
+      let str4 = "held";
+      if (status2.transfer.moment) {
+        str4 = status2.transfer.text;
+      }
+      let _HermesInternal = HermesInternal;
+      let str3 = "transfer:" + str4;
+    } else {
+      str3 = status2.userId;
+      if (str3 == null) {
+        str3 = "channel";
+      }
     }
-    let str3 = obj5.userId;
-    if (str3 == null) {
-      str3 = "channel";
+    if (null != obj6.transfer) {
+      let str7 = "held";
+      if (obj6.transfer.moment) {
+        str7 = obj6.transfer.text;
+      }
+      const _HermesInternal2 = HermesInternal;
+      let str6 = "transfer:" + str7;
+    } else {
+      str6 = obj6.userId;
+      if (str6 == null) {
+        str6 = "channel";
+      }
     }
-    if (str2 === str3) {
-      const obj7 = {};
+    if (str3 === str6) {
+      const obj8 = {};
       const merged = Object.assign(first);
-      obj7.status = obj5;
-      tmp15(obj7);
+      obj8.status = obj6;
+      tmp17(obj8);
     } else {
       let kind = first.status;
-      if ("channel" === obj5.kind) {
-        const obj8 = { recent: [], down: false };
-        let obj12 = obj8;
-      } else if ("joined" === obj5.kind) {
-        const items6 = [];
-        let str8 = obj5.userId;
-        if (str8 == null) {
-          str8 = "channel";
+      if ("channel" === obj6.kind) {
+        const obj9 = { recent: [], down: false };
+        let obj12 = obj9;
+      } else {
+        if ("joined" !== obj6.kind) {
+          if ("self-joined" !== obj6.kind) {
+            const transfer8 = obj6.transfer;
+            let moment2;
+            if (transfer8 != null) {
+              moment2 = transfer8.moment;
+            }
+            if (true !== moment2) {
+              if ("channel" === kind.kind) {
+                if (null != obj6.transfer) {
+                  let str13 = "held";
+                  if (obj6.transfer.moment) {
+                    str13 = obj6.transfer.text;
+                  }
+                  const _HermesInternal4 = HermesInternal;
+                  let str12 = "transfer:" + str13;
+                } else {
+                  str12 = obj6.userId;
+                  if (str12 == null) {
+                    str12 = "channel";
+                  }
+                }
+                const index = arr7.indexOf(str12);
+                if (-1 === index) {
+                  if ("left" === obj6.kind) {
+                    const obj10 = { recent: arr7, down: null };
+                    kind = kind.kind;
+                    obj10.down = "channel" === kind;
+                    let obj11 = obj10;
+                  } else {
+                    const items6 = [];
+                    if (null != obj6.transfer) {
+                      let str17 = "held";
+                      if (obj6.transfer.moment) {
+                        str17 = obj6.transfer.text;
+                      }
+                      const _HermesInternal5 = HermesInternal;
+                      let str16 = "transfer:" + str17;
+                    } else {
+                      str16 = obj6.userId;
+                      if (str16 == null) {
+                        str16 = "channel";
+                      }
+                    }
+                    obj11 = { recent: null, down: true };
+                    items6[HermesBuiltin.arraySpread(arr7, 0)] = str16;
+                    obj11.recent = items6;
+                    const arraySpreadResult = HermesBuiltin.arraySpread(arr7, 0);
+                  }
+                } else {
+                  obj12 = { recent: arr7, down: index > -1 };
+                }
+              } else {
+                if (null != kind.transfer) {
+                  let str10 = "held";
+                  if (kind.transfer.moment) {
+                    str10 = kind.transfer.text;
+                  }
+                  const _HermesInternal3 = HermesInternal;
+                  let str9 = "transfer:" + str10;
+                } else {
+                  str9 = kind.userId;
+                  if (str9 == null) {
+                    str9 = "channel";
+                  }
+                }
+                const index1 = arr7.indexOf(str9);
+              }
+            }
+          }
         }
-        const obj9 = { recent: null, down: true };
-        items6[HermesBuiltin.arraySpread(arr7.filter((item) => {
-          let str = obj5.userId;
-          if (str == null) {
-            str = "channel";
+        const items7 = [];
+        if (null != obj6.transfer) {
+          let str20 = "held";
+          if (obj6.transfer.moment) {
+            str20 = obj6.transfer.text;
+          }
+          const _HermesInternal6 = HermesInternal;
+          let str19 = "transfer:" + str20;
+        } else {
+          str19 = obj6.userId;
+          if (str19 == null) {
+            str19 = "channel";
+          }
+        }
+        const obj13 = { recent: null, down: true };
+        items7[HermesBuiltin.arraySpread(arr7.filter((item) => {
+          if (null != obj6.transfer) {
+            let str2 = "held";
+            if (obj6.transfer.moment) {
+              str2 = obj6.transfer.text;
+            }
+            const _HermesInternal = HermesInternal;
+            let str = "transfer:" + str2;
+          } else {
+            str = obj6.userId;
+            if (str == null) {
+              str = "channel";
+            }
           }
           return item !== str;
-        }), 0)] = str8;
-        obj9.recent = items6;
-        obj12 = obj9;
-        const arraySpreadResult = HermesBuiltin.arraySpread(arr7.filter((item) => {
-          let str = obj5.userId;
-          if (str == null) {
-            str = "channel";
+        }), 0)] = str19;
+        obj13.recent = items7;
+        obj12 = obj13;
+        const arraySpreadResult2 = HermesBuiltin.arraySpread(arr7.filter((item) => {
+          if (null != obj6.transfer) {
+            let str2 = "held";
+            if (obj6.transfer.moment) {
+              str2 = obj6.transfer.text;
+            }
+            const _HermesInternal = HermesInternal;
+            let str = "transfer:" + str2;
+          } else {
+            str = obj6.userId;
+            if (str == null) {
+              str = "channel";
+            }
           }
           return item !== str;
         }), 0);
-      } else {
-        let num = -1;
-        if ("channel" !== kind.kind) {
-          let str4 = kind.userId;
-          if (str4 == null) {
-            str4 = "channel";
-          }
-          num = arr7.indexOf(str4);
-        }
-        let str5 = obj5.userId;
-        if (str5 == null) {
-          str5 = "channel";
-        }
-        const index = arr7.indexOf(str5);
-        if (-1 === index) {
-          if ("left" === obj5.kind) {
-            const obj10 = { recent: arr7, down: null };
-            kind = kind.kind;
-            obj10.down = "channel" === kind;
-            let obj11 = obj10;
-          } else {
-            const items7 = [];
-            let str7 = obj5.userId;
-            if (str7 == null) {
-              str7 = "channel";
-            }
-            obj11 = { recent: null, down: true };
-            items7[HermesBuiltin.arraySpread(arr7, 0)] = str7;
-            obj11.recent = items7;
-            const arraySpreadResult2 = HermesBuiltin.arraySpread(arr7, 0);
-          }
-        } else {
-          obj12 = { recent: arr7, down: index > num };
-        }
       }
-      let num4 = -12;
+      const status3 = first.status;
+      let num3 = -12;
       if (obj12.down) {
-        num4 = 12;
+        num3 = 12;
       }
-      if ("joined" === obj5.kind) {
-        const obj13 = { enter: null, exit: null };
-        const obj14 = {};
-        const merged1 = Object.assign(point);
-        obj14.x = -24;
-        obj14.delayMs = 100;
-        obj14.faceLagMs = 80;
-        obj14.fadeStartProgress = 0.3333333333333333;
-        obj14.spring = spring;
-        obj13.enter = obj14;
-        const obj15 = {};
-        const merged2 = Object.assign(point);
-        obj15.y = -num4;
-        obj13.exit = obj15;
-        let obj19 = obj13;
-      } else if ("left" !== first.status.kind) {
-        const obj16 = { enter: null, exit: null };
-        const obj17 = {};
-        const merged3 = Object.assign(point);
-        obj17.y = num4;
-        obj17.textLagMs = 40;
-        obj17.fadeStartProgress = 0;
-        obj17.fadeMs = 89.99999999999999;
-        obj17.fadeDelayMs = 110.00000000000001;
-        obj16.enter = obj17;
-        const obj18 = {};
-        const merged4 = Object.assign(point);
-        obj18.y = -num4;
-        obj18.textLagMs = 40;
-        obj18.fadeStartProgress = 0;
-        obj18.fadeMs = 90;
-        const Easing = tmp5(tmp2[11]).Easing;
-        obj18.fadeEasing = Easing.out(tmp5(tmp2[11]).Easing.quad);
-        obj16.exit = obj18;
-        obj19 = obj16;
-      } else {
-        obj19 = { enter: null, exit: null };
-        const obj20 = {};
-        const merged5 = Object.assign(point);
-        obj20.y = num4;
-        obj20.delayMs = 400;
-        obj19.enter = obj20;
-        const obj21 = {};
-        const merged6 = Object.assign(point);
-        obj21.x = -24;
-        obj21.textLagMs = 100;
-        obj21.spring = { mass: 0.5, damping: 16, stiffness: 200 };
-        obj19.exit = obj21;
+      if ("joined" !== obj6.kind) {
+        if ("self-joined" !== obj6.kind) {
+          const transfer9 = obj6.transfer;
+          let moment3;
+          if (transfer9 != null) {
+            moment3 = transfer9.moment;
+          }
+          if (true !== moment3) {
+            if ("left" === status3.kind) {
+              let obj14 = { enter: null, exit: null };
+              const obj15 = {};
+              const merged1 = Object.assign(point);
+              obj15.y = num3;
+              obj15.delayMs = 400;
+              obj14.enter = obj15;
+              const obj16 = {};
+              const merged2 = Object.assign(point);
+              obj16.x = -24;
+              obj16.textLagMs = 100;
+              obj16.spring = { mass: 0.5, damping: 16, stiffness: 200 };
+              obj14.exit = obj16;
+            } else {
+              const transfer7 = status3.transfer;
+              let moment4;
+              if (transfer7 != null) {
+                moment4 = transfer7.moment;
+              }
+            }
+            const obj17 = { enter: null, exit: null };
+            const obj18 = {};
+            const merged3 = Object.assign(point);
+            obj18.y = num3;
+            obj18.textLagMs = 40;
+            obj18.fadeStartProgress = 0;
+            obj18.fadeMs = 89.99999999999999;
+            obj18.fadeDelayMs = 110.00000000000001;
+            obj17.enter = obj18;
+            const obj19 = {};
+            const merged4 = Object.assign(point);
+            obj19.y = -num3;
+            obj19.textLagMs = 40;
+            obj19.fadeStartProgress = 0;
+            obj19.fadeMs = 90;
+            const Easing = tmp5(tmp2[12]).Easing;
+            obj19.fadeEasing = Easing.out(tmp5(tmp2[12]).Easing.quad);
+            obj17.exit = obj19;
+            obj14 = obj17;
+          }
+          ({ enter, exit } = obj14);
+          tmp19(obj12.recent);
+          const _Map = Map;
+          let map = new Map(first1);
+          const status4 = first.status;
+          if (null != status4.transfer) {
+            let str26 = "held";
+            if (status4.transfer.moment) {
+              str26 = status4.transfer.text;
+            }
+            const _HermesInternal7 = HermesInternal;
+            let str25 = "transfer:" + str26;
+          } else {
+            str25 = status4.userId;
+            if (str25 == null) {
+              str25 = "channel";
+            }
+          }
+          tmp22(map.set(str25, exit));
+          const obj20 = { status: obj6, enter };
+          tmp17(obj20);
+        }
       }
-      ({ enter, exit } = obj19);
-      tmp17(obj12.recent);
-      const _Map = Map;
-      let map = new Map(first1);
-      let str11 = first.status.userId;
-      if (str11 == null) {
-        str11 = "channel";
+      const obj21 = {};
+      const merged5 = Object.assign(point);
+      obj21.x = -24;
+      let num13 = 100;
+      if ("self-joined" === obj6.kind) {
+        num13 = 275;
       }
-      tmp20(map.set(str11, exit));
-      const obj22 = { status: obj5, enter };
-      tmp15(obj22);
+      const obj22 = { enter: null, exit: null };
+      obj21.delayMs = num13;
+      obj21.faceLagMs = 80;
+      obj21.fadeStartProgress = 0.3333333333333333;
+      obj21.spring = spring;
+      obj22.enter = obj21;
+      const obj23 = {};
+      const merged6 = Object.assign(point);
+      obj23.y = -num3;
+      obj22.exit = obj23;
+      obj14 = obj22;
     }
   }
   const items8 = [first];
@@ -813,7 +1059,7 @@ export default noop.memo(function VoicePanelDockStatusDisplay() {
     items = [first];
     return items;
   }, items8);
-  const obj23 = { style: tmp.display, children: null };
+  const obj24 = { style: tmp.display, children: null };
   const callback1 = obj.useCallback((arg0, status, state, cleanUp) => {
     const obj = { status: status.status, enter: status.enter, exit: null, state: null, cleanUp: null, onExited: null };
     value = first1.get(arg0);
@@ -826,6 +1072,6 @@ export default noop.memo(function VoicePanelDockStatusDisplay() {
     obj.onExited = onExited;
     return closure_2_11(StatusLayer, obj, arg0);
   }, items9);
-  obj23.children = closure_11(obj5(obj5[17]).TransitionGroup, { items: memo, renderItem: callback1, getItemKey: getStatusItemKey });
-  return closure_11(closure_5, obj23);
+  obj24.children = closure_11(obj6(obj6[18]).TransitionGroup, { items: memo, renderItem: callback1, getItemKey: getStatusItemKey });
+  return closure_11(closure_5, obj24);
 });

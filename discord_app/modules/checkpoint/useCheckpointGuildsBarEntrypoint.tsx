@@ -1,14 +1,14 @@
-// === Module 12545: useCheckpointGuildsBarEntrypoint ===
+// === Module 12571: useCheckpointGuildsBarEntrypoint ===
 
-// Module 12545 (useCheckpointGuildsBarEntrypoint)
-import dismissible_content from "dismissible_content" /* 5021 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5221 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6494 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9652 */;
+// Module 12571 (useCheckpointGuildsBarEntrypoint)
+import dismissible_content from "dismissible_content" /* 5036 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5235 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6508 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9668 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const guilds_bar = "guilds_bar";
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/useCheckpointGuildsBarEntrypoint.tsx");

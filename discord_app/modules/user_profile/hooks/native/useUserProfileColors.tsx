@@ -1,14 +1,14 @@
-// === Module 8726: useUserProfileColors ===
+// === Module 8742: useUserProfileColors ===
 
-// Module 8726 (useUserProfileColors)
+// Module 8742 (useUserProfileColors)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useToken from "useToken" /* 5702 */;
-import useThemeDefault from "useTheme" /* 5999 */;
-import useProfileThemeValues from "useProfileThemeValues" /* 7642 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8727 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import useToken from "useToken" /* 5716 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import useProfileThemeValues from "useProfileThemeValues" /* 7656 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8743 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 
 require = fn;
 const ThemeTypes = fn(1082).ThemeTypes;

@@ -1,9 +1,9 @@
-// === Module 7853: MoreHorizontalIcon ===
+// === Module 7867: MoreHorizontalIcon ===
 
-// Module 7853 (MoreHorizontalIcon)
+// Module 7867 (MoreHorizontalIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod7854 from "module_7854" /* 7854 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod7868 from "module_7868" /* 7868 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MoreHorizontalIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7854, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7868, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

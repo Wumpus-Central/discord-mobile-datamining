@@ -1,25 +1,25 @@
-// === Module 16497: UserPrimaryGuildListBottomSheet ===
+// === Module 16538: UserPrimaryGuildListBottomSheet ===
 
-// Module 16497 (UserPrimaryGuildListBottomSheet)
+// Module 16538 (UserPrimaryGuildListBottomSheet)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import GuildIconDefault from "GuildIcon" /* 6654 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import Form from "Form" /* 8190 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 14565 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14566 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import GuildIconDefault from "GuildIcon" /* 6668 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import Form from "Form" /* 8206 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14590 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14591 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const GuildTagBadgeSize = fn(8382).GuildTagBadgeSize;
+const GuildTagBadgeSize = fn(8397).GuildTagBadgeSize;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { titleContainer: { paddingHorizontal: 16, flexDirection: "row", alignItems: "center", justifyContent: "center" }, guildIcon: { marginLeft: 4 }, tag: { padding: 2 }, tagStyles: null, divider: null, itemTrailingStyle: null, searchContainer: null, searchRow: null, searchField: null, emptyState: null, noResults: null };
 const PlatformUtils = fn(1381);
 let num = 18;
@@ -49,10 +49,10 @@ let closure_11 = noop.memo(function Item(item) {
     if (profile != null) {
       badge = profile.badge;
     }
-    guildTagBadgeUrl = item(8653).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
-    let obj = item(8653);
+    guildTagBadgeUrl = item(8669).getGuildTagBadgeUrl(item.id, badge, GuildTagBadgeSize.SIZE_24);
+    let obj = item(8669);
   }
-  const radioA11yNative = item(5251).useRadioA11yNative({ selected });
+  const radioA11yNative = item(5265).useRadioA11yNative({ selected });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   const obj3 = {
     start,
@@ -82,13 +82,13 @@ let closure_11 = noop.memo(function Item(item) {
   }
   obj3.label = name;
   if (null != item) {
-    const obj4 = { style: tmp.guildIcon, guild: item, size: tmp7(6654).GuildIconSizes.SMALL_32 };
+    const obj4 = { style: tmp.guildIcon, guild: item, size: tmp7(6668).GuildIconSizes.SMALL_32 };
     let tmp10Result = closure_7(GuildIconDefault, obj4);
   } else {
     tmp10Result = null;
     if (showNoneIcon) {
-      const obj5 = { IconComponent: tmp7(11669).DenyIcon };
-      tmp10Result = closure_7(tmp7(6803).TableRow.Icon, obj5);
+      const obj5 = { IconComponent: tmp7(11700).DenyIcon };
+      tmp10Result = closure_7(tmp7(6817).TableRow.Icon, obj5);
     }
   }
   obj3.icon = tmp10Result;
@@ -106,12 +106,12 @@ let closure_11 = noop.memo(function Item(item) {
     obj12.guildTag = tag;
     obj12.guildBadge = guildTagBadgeUrl;
     obj12.badgeSize = GuildTagBadgeSize.SIZE_16;
-    tmp10Result2 = closure_7(tmp7(9314).BaseGuildTagChiplet, obj12);
+    tmp10Result2 = closure_7(tmp7(9330).BaseGuildTagChiplet, obj12);
   }
-  items = [tmp10Result2, closure_7(item(6896).FormRadio, { selected })];
+  items = [tmp10Result2, closure_7(item(6910).FormRadio, { selected })];
   obj6.children = items;
   obj3.trailing = closure_8(View, obj6);
-  return closure_7(item(6803).TableRow, obj3);
+  return closure_7(item(6817).TableRow, obj3);
 });
 const UserPrimaryGuildListBottomSheet = "UserPrimaryGuildListBottomSheet";
 const size = fn(2);
@@ -149,7 +149,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const tmp7 = isUserProfileEditingRefresh(noop.useState(""), 2);
   first = tmp7[0];
   ref = noop.useRef(null);
-  const guildTagCreationUpsell = tmp6(14562).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
+  const guildTagCreationUpsell = tmp6(14587).useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   items = [availableGuilds];
   memo = noop.useMemo(() => applyDefault.sortBy(availableGuilds, (name) => name.name.toLowerCase()), items);
@@ -206,16 +206,16 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
         let obj2 = { title: stringResult, subtitle: null };
         const intl7 = tmp6(1113).intl;
         obj2.subtitle = intl7.string(tmp6(1113).t["NV+MBV"]);
-        const items4 = [c7(tmp6(7598).BottomSheetTitleHeader, obj2), ];
+        const items4 = [c7(tmp6(7612).BottomSheetTitleHeader, obj2), ];
         const obj3 = { style: tmp.emptyState, children: null };
         const obj4 = { text: null, onPress: null };
         const intl8 = tmp6(1113).intl;
         obj4.text = intl8.string(tmp6(1113).t["65zBhE"]);
         obj4.onPress = handleCreateGuildTag;
-        obj3.children = c7(tmp6(5725).Button, obj4);
+        obj3.children = c7(tmp6(5739).Button, obj4);
         items4[1] = c7(first, obj3);
         obj.children = items4;
-        return memo(tmp6(7655).ActionSheet, obj);
+        return memo(tmp6(7669).ActionSheet, obj);
       }
     }
   }
@@ -225,10 +225,10 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const intl3 = tmp6(1113).intl;
   obj5.accessibilityLabel = intl3.string(tmp6(1113).t.uohsSv);
   obj5.onChange = tmp7[1];
-  const tmp16 = c7(tmp6(7367).SearchBar, obj5);
+  const tmp16 = c7(tmp6(7381).SearchBar, obj5);
   const obj6 = { scrollable: true, startExpanded: !isUserProfileEditingRefresh, header: null, children: null };
-  const tmp6Result = tmp6(14562);
-  const items5 = [c7(first, { style: tmp.titleContainer, children: c7(tmp6(5711).Text, { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: stringResult }) }), ];
+  const tmp6Result = tmp6(14587);
+  const items5 = [c7(first, { style: tmp.titleContainer, children: c7(tmp6(5725).Text, { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: stringResult }) }), ];
   const obj8 = { style: tmp.searchContainer, children: null };
   let tmp17Result = tmp16;
   if (isUpsellVisible) {
@@ -241,7 +241,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     const intl5 = tmp6(1113).intl;
     obj11.accessibilityLabel = intl5.string(tmp6(1113).t.xO5QzM);
     obj11.onPress = handleCreateGuildTag;
-    items6[1] = tmp15(tmp6(5725).Button, obj11);
+    items6[1] = tmp15(tmp6(5739).Button, obj11);
     obj9.children = items6;
     tmp17Result = tmp17(tmp19, obj9);
   }
@@ -254,7 +254,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   const obj14 = { variant: "body-md/normal", color: "text-muted", style: tmp.noResults, children: null };
   const intl6 = tmp6(1113).intl;
   obj14.children = intl6.formatToPlainString(tmp6(1113).t.ZGVL3g, { count: 0 });
-  obj13.ListEmptyComponent = c7(tmp6(5711).Text, obj14);
+  obj13.ListEmptyComponent = c7(tmp6(5725).Text, obj14);
   obj13.ItemSeparatorComponent = function ItemSeparatorComponent() {
     return metroImportDefault(Form.FormDivider, { iconPush: true, style: divider.divider });
   };
@@ -286,6 +286,6 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
     obj.showNoneIcon = isUserProfileEditingRefresh;
     return metroImportDefault(closure_11, obj);
   };
-  obj6.children = c7(tmp6(7573).BottomSheetFlashList, obj13);
-  return c7(tmp6(7599).BottomSheet, obj6);
+  obj6.children = c7(tmp6(7587).BottomSheetFlashList, obj13);
+  return c7(tmp6(7613).BottomSheet, obj6);
 };

@@ -1,18 +1,18 @@
-// === Module 18218: ScreenAlignedThemedGradient ===
+// === Module 18242: ScreenAlignedThemedGradient ===
 
-// Module 18218 (ScreenAlignedThemedGradient)
+// Module 18242 (ScreenAlignedThemedGradient)
 import jsxProd from "jsxProd" /* 21 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import useActiveTheme from "useActiveTheme" /* 9039 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10555 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 12978 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18189 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import useActiveTheme from "useActiveTheme" /* 9055 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10568 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13003 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18213 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
 const jsx = jsxProd.jsx;
@@ -63,10 +63,10 @@ export function ScreenAlignedThemedGradientSliding(arg0) {
   ScreenAlignedThemedGradientTsx1.__closure = items1;
   ScreenAlignedThemedGradientTsx1.__workletHash = 8637379102627;
   ScreenAlignedThemedGradientTsx1.__initData = tmp4;
-  const animatedStyle = _mod1658.useAnimatedStyle(ScreenAlignedThemedGradientTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(ScreenAlignedThemedGradientTsx1);
   const obj4 = { pointerEvents: "none", style: null, children: null };
   const items2 = [React3.absoluteFill, animatedStyle];
   obj4.style = items2;
   obj4.children = jsx(ThemedGradientDefault, { absolute: true, tall: true, wide: true, mix: isClientThemeOrCustomThemeActive, componentStyles: { height: useWindowDimensionsDefault({ ignoreKeyboard: true }).height } });
-  return jsx(_modDef1658.View, { pointerEvents: "none", style: null, children: null });
+  return jsx(_modDef1659.View, { pointerEvents: "none", style: null, children: null });
 }

@@ -1,6 +1,6 @@
-// === Module 19600: NoticeActionCreators ===
+// === Module 19652: NoticeActionCreators ===
 
-// Module 19600 (NoticeActionCreators)
+// Module 19652 (NoticeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

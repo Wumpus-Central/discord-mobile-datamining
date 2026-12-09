@@ -1,14 +1,14 @@
-// === Module 13884: PremiumGiftDuration ===
+// === Module 13908: PremiumGiftDuration ===
 
-// Module 13884 (PremiumGiftDuration)
+// Module 13908 (PremiumGiftDuration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5251 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import TableRow from "TableRow" /* 6803 */;
-import RowButton2 from "RowButton" /* 8192 */;
-import NativeGiftContext from "NativeGiftContext" /* 10415 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10442 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5265 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import TableRow from "TableRow" /* 6817 */;
+import RowButton2 from "RowButton" /* 8208 */;
+import NativeGiftContext from "NativeGiftContext" /* 10428 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10455 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -80,7 +80,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let items = [, ];
 ({ YEAR: arr[0], MONTH: arr[1] } = SubscriptionIntervalTypes);
-let createStyles = fn(5189);
+let createStyles = fn(5204);
 let obj2 = { container: { marginTop: nativeDefault.space.PX_8 }, containerSelected: null, labelContainer: null, labelPromo: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8 };
 obj2.containerSelected = { borderColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.lg, borderWidth: 2 };
@@ -88,7 +88,7 @@ obj2.labelContainer = { flexDirection: "row" };
 let obj4 = { borderColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.lg, borderWidth: 2 };
 obj2.labelPromo = { marginStart: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.STATUS_POSITIVE_BACKGROUND, paddingHorizontal: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.round };
 let closure_9 = createStyles.createStyles(obj2);
-createStyles = fn(5189);
+createStyles = fn(5204);
 const obj7 = { durationContainer: null, durationTitle: null };
 let obj5 = { marginStart: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.STATUS_POSITIVE_BACKGROUND, paddingHorizontal: nativeDefault.space.PX_8, borderRadius: nativeDefault.radii.round };
 obj7.durationContainer = { marginHorizontal: nativeDefault.space.PX_16 };
@@ -100,12 +100,12 @@ const result = size.fileFinishedImporting("modules/premium/native/gifting/Premiu
 
 export default function PremiumGiftDuration() {
   const tmp = closure_11();
-  planInterval = planInterval(10415).useNativeGiftContext().planInterval;
+  planInterval = planInterval(10428).useNativeGiftContext().planInterval;
   const obj2 = { style: tmp.durationContainer, children: null };
   const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: null };
   const intl = planInterval(1113).intl;
   obj3.children = intl.string(planInterval(1113).t["8XT6Nf"]);
-  items = [closure_6(planInterval(5711).Text, obj3), ];
+  items = [closure_6(planInterval(5725).Text, obj3), ];
   items[1] = items.map((planInterval, index) => timestampProducer(PremiumGiftDurationButton, { selected: planInterval === planInterval, planInterval }, index));
   obj2.children = items;
   return closure_7(View, obj2);

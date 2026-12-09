@@ -1,11 +1,11 @@
-// === Module 14389: WindowsEffectsExperiment ===
+// === Module 14413: WindowsEffectsExperiment ===
 
-// Module 14389 (WindowsEffectsExperiment)
+// Module 14413 (WindowsEffectsExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 
 const require = fn;
 const obj = { preferSystemEffects: false };
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1453);
 const obj3 = { name: "2025-12-windows-audio-effects", kind: "user", defaultConfig: obj, variations: null };
 const obj4 = { 1: null };
 const obj5 = {};

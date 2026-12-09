@@ -1,8 +1,8 @@
-// === Module 5082: MessageDao ===
+// === Module 5097: MessageDao ===
 
-// Module 5082 (MessageDao)
-import Table from "Table" /* 5072 */;
-import TableId from "TableId" /* 5074 */;
+// Module 5097 (MessageDao)
+import Table from "Table" /* 5087 */;
+import TableId from "TableId" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 let MessageDao;

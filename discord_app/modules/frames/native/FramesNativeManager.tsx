@@ -1,12 +1,12 @@
-// === Module 16400: FramesNativeManager ===
+// === Module 16427: FramesNativeManager ===
 
-// Module 16400 (FramesNativeManager)
+// Module 16427 (FramesNativeManager)
 import util from "util" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
-import leaveFrame from "leaveFrame" /* 7789 */;
-import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16398 */;
-import FramesStore from "FramesStore" /* 5384 */;
-import FramesManager from "FramesManager" /* 16401 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
+import leaveFrame from "leaveFrame" /* 7806 */;
+import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16425 */;
+import FramesStore from "FramesStore" /* 5398 */;
+import FramesManager from "FramesManager" /* 16428 */;
 
 require = fn;
 const PlatformUtils = fn(1361);

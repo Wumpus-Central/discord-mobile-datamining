@@ -1,7 +1,7 @@
-// === Module 6545: openPrivacySettings ===
+// === Module 6559: openPrivacySettings ===
 
-// Module 6545 (openPrivacySettings)
-import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 6546 */;
+// Module 6559 (openPrivacySettings)
+import NativeDeviceSettingsModuleDefault from "NativeDeviceSettingsModule" /* 6560 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/native_permissions/mobile/openPrivacySettings.native.tsx");

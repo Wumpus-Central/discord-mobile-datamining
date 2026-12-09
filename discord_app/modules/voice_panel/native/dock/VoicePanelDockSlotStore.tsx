@@ -1,8 +1,8 @@
-// === Module 13349: VoicePanelDockSlotStore ===
+// === Module 13373: VoicePanelDockSlotStore ===
 
-// Module 13349 (VoicePanelDockSlotStore)
+// Module 13373 (VoicePanelDockSlotStore)
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
 
 const require = globalThis.__r;
 
@@ -16,18 +16,21 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/dock/Voice
 export function useShareVoicePanelDockState(channelId) {
   _require = channelId;
   channelId = channelId.channelId;
+  const isHeldElsewhere = require("CallTransferDockedCall").useIsHeldElsewhere(channelId);
+  let obj = require("CallTransferDockedCall");
   items = [RTCConnectionStore];
   const items1 = [channelId];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => RTCConnectionStore.getChannelId() === channelId, items1);
-  const items2 = [channelId, stateFromStores];
-  const layoutEffect = stateFromStores.useLayoutEffect(() => {
-    if (stateFromStores) {
+  const tmp2 = require("initialize").useStateFromStores(items, () => RTCConnectionStore.getChannelId() === channelId, items1) || isHeldElsewhere;
+  noop = tmp2;
+  const items2 = [channelId, tmp2];
+  const layoutEffect = noop.useLayoutEffect(() => {
+    if (closure_2) {
       const obj = { dockState };
       closure_4.setState(obj);
     }
   }, items2);
   const items3 = [channelId];
-  const layoutEffect1 = stateFromStores.useLayoutEffect(() => () => {
+  const layoutEffect1 = noop.useLayoutEffect(() => () => {
     dockState = closure_2_4.getState().dockState;
     channelId = undefined;
     if (dockState != null) {

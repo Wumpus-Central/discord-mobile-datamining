@@ -1,9 +1,9 @@
-// === Module 17133: useYouBarTotalHeight ===
+// === Module 17144: useYouBarTotalHeight ===
 
-// Module 17133 (useYouBarTotalHeight)
-import useYouBarMargins from "useYouBarMargins" /* 17129 */;
-import YouBarConstants from "YouBarConstants" /* 17130 */;
-import useConnectionBannerHeight from "useConnectionBannerHeight" /* 17134 */;
+// Module 17144 (useYouBarTotalHeight)
+import useYouBarMargins from "useYouBarMargins" /* 17140 */;
+import YouBarConstants from "YouBarConstants" /* 17141 */;
+import useConnectionBannerHeight from "useConnectionBannerHeight" /* 17145 */;
 import size from "module_2" /* 2 */;
 
 const YOU_BAR_HEIGHT = YouBarConstants.YOU_BAR_HEIGHT;

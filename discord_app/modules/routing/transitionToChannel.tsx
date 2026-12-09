@@ -1,12 +1,12 @@
-// === Module 5751: transitionToChannel ===
+// === Module 5765: transitionToChannel ===
 
-// Module 5751 (transitionToChannel)
+// Module 5765 (transitionToChannel)
 import _modDef38 from "module_38" /* 38 */;
 import router_utils from "router_utils" /* 1099 */;
-import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5752 */;
-import preloadChannelDefault from "preloadChannel" /* 5753 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5754 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5766 */;
+import preloadChannelDefault from "preloadChannel" /* 5767 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 
 require = fn;
 const Routes = fn(1071).Routes;

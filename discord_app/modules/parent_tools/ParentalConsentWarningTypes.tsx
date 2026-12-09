@@ -1,6 +1,6 @@
-// === Module 16807: ParentalConsentWarningTypes ===
+// === Module 16845: ParentalConsentWarningTypes ===
 
-// Module 16807 (ParentalConsentWarningTypes)
+// Module 16845 (ParentalConsentWarningTypes)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ BANNER: "banner", MODAL: "modal" });

@@ -1,16 +1,16 @@
-// === Module 19388: useChannelAppFrameTeardown ===
+// === Module 19440: useChannelAppFrameTeardown ===
 
-// Module 19388 (useChannelAppFrameTeardown)
-import leaveFrame from "leaveFrame" /* 7789 */;
+// Module 19440 (useChannelAppFrameTeardown)
+import leaveFrame from "leaveFrame" /* 7806 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import FramesStore from "FramesStore" /* 5384 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import FramesStore from "FramesStore" /* 5398 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const getFrameSurfaceForChannel = fn(5385).getFrameSurfaceForChannel;
+const getFrameSurfaceForChannel = fn(5399).getFrameSurfaceForChannel;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/useChannelAppFrameTeardown.tsx");

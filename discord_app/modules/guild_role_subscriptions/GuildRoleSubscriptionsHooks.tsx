@@ -1,15 +1,15 @@
-// === Module 17269: GuildRoleSubscriptionsHooks ===
+// === Module 17283: GuildRoleSubscriptionsHooks ===
 
-// Module 17269 (GuildRoleSubscriptionsHooks)
+// Module 17283 (GuildRoleSubscriptionsHooks)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7690 */;
-import useRequestDefault from "useRequest" /* 13104 */;
-import subscriptionUtils from "subscriptionUtils" /* 17271 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7704 */;
+import useRequestDefault from "useRequest" /* 13129 */;
+import subscriptionUtils from "subscriptionUtils" /* 17285 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5114 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5129 */;
 
 const require = globalThis.__r;
 
@@ -68,7 +68,7 @@ function useFetchListingsForGuild(guildId) {
   }
   return { listingsLoaded };
 }
-const FetchState = fn(5114).FetchState;
+const FetchState = fn(5129).FetchState;
 let closure_10 = [];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/GuildRoleSubscriptionsHooks.tsx");
@@ -524,7 +524,7 @@ export function usePublishSubscriptionListing() {
             ({ guildId: closure_129_0, groupListingId: closure_129_1, listingId: closure_129_2 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp9) {
           if (arg0 === 1) {

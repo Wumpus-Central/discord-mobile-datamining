@@ -1,17 +1,17 @@
-// === Module 7753: ConjureChatStore ===
+// === Module 7767: ConjureChatStore ===
 
-// Module 7753 (ConjureChatStore)
+// Module 7767 (ConjureChatStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import conjureChatTurns from "conjureChatTurns" /* 7754 */;
-import conjureStepTimeline from "conjureStepTimeline" /* 7755 */;
-import conjureChatHistory from "conjureChatHistory" /* 7756 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7757 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import conjureChatTurns from "conjureChatTurns" /* 7768 */;
+import conjureStepTimeline from "conjureStepTimeline" /* 7769 */;
+import conjureChatHistory from "conjureChatHistory" /* 7770 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7771 */;
 import _slicedToArray from "module_32" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 
 require = fn;
 function patchTurn(projectId, turnId, fn) {
@@ -188,7 +188,7 @@ function applyAgentReactions(items) {
       for (const item10022 of steps) {
         if ("reaction" === item10022.kind) {
           if (null != item10022.message_id) {
-            let obj2 = map(7757);
+            let obj2 = map(7771);
             let result = obj2.agentReactionFromStep(item10022);
             if (null != result) {
               let result1 = map.set(item10022.message_id, tmp10);
@@ -453,7 +453,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       return false;
     } else {
       const obj3 = { ts: timestamp, id, userId, attachments };
-      const newMessageResult = id(7756).newMessage("user", content, obj3);
+      const newMessageResult = id(7770).newMessage("user", content, obj3);
       let num2 = -1;
       if (null != optimisticId) {
         num2 = items2.findIndex((id) => id.id === optimisticId);
@@ -469,10 +469,10 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       } else {
         const items1 = [];
         items1[HermesBuiltin.arraySpread(items2, 0)] = newMessageResult;
-        let result1 = id(7758).isConjureAgentHiddenMessage(content);
+        let result1 = id(7772).isConjureAgentHiddenMessage(content);
         if (!result1) {
-          result1 = id(7754).hasOpenTurn(items1);
-          const tmpResult3 = id(7754);
+          result1 = id(7768).hasOpenTurn(items1);
+          const tmpResult3 = id(7768);
         }
         let tmp5 = items1;
         if (!result1) {
@@ -487,15 +487,15 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
               }
             });
           }
-          mapped.push(id(7756).newMessage("assistant", ""));
+          mapped.push(id(7770).newMessage("assistant", ""));
           tmp5 = mapped;
-          const tmpResult4 = id(7756);
+          const tmpResult4 = id(7770);
         }
         const result2 = map.set(projectId, tmp5);
         recordThinkingTransition(projectId);
-        const tmpResult = id(7758);
+        const tmpResult = id(7772);
       }
-      const obj2 = id(7756);
+      const obj2 = id(7770);
     }
   },
   CONJURE_CHAT_MESSAGE_DISPOSITION: function handleChatMessageDisposition(arg0) {
@@ -710,7 +710,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       return false;
     } else {
       const obj3 = { ts: timestamp, id, attachments };
-      const newMessageResult = id(7756).newMessage("assistant", content, obj3);
+      const newMessageResult = id(7770).newMessage("assistant", content, obj3);
       newMessageResult.kind = "side_reply";
       newMessageResult.in_reply_to = inReplyTo;
       const findIndexResult = value.findIndex((id) => id.id === inReplyTo);
@@ -727,12 +727,12 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
             everyResult = steps.every((kind) => "preview_ready" === kind.kind);
           }
           if (everyResult) {
-            everyResult = !id(7754).isOutsideTurn(tmp10);
-            const tmpResult = id(7754);
+            everyResult = !id(7768).isOutsideTurn(tmp10);
+            const tmpResult = id(7768);
           }
           if (everyResult) {
-            everyResult = !id(7754).turnSettled(tmp10);
-            const tmpResult3 = id(7754);
+            everyResult = !id(7768).turnSettled(tmp10);
+            const tmpResult3 = id(7768);
           }
           tmp9 = everyResult;
         }
@@ -760,7 +760,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
               if (!tmpResult4.turnSettled(items[findLastIndexResult])) {
                 items.splice(findIndexResult + 1, 0, _slicedToArray(items.splice(findLastIndexResult, 1), 1)[0]);
               }
-              tmpResult4 = id(7754);
+              tmpResult4 = id(7768);
             }
           }
         }
@@ -773,7 +773,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         items1[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
         const result1 = map.set(projectId, items1);
       }
-      const obj2 = id(7756);
+      const obj2 = id(7770);
     }
   },
   CONJURE_CHAT_PUBLISH_NOTICE: function handleChatPublishNotice(arg0) {
@@ -786,7 +786,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
       return false;
     } else {
       const obj3 = { ts: timestamp, id };
-      const newMessageResult = id(7756).newMessage("assistant", content, obj3);
+      const newMessageResult = id(7770).newMessage("assistant", content, obj3);
       newMessageResult.kind = "publish_notice";
       newMessageResult.publishNotice = publishNotice;
       newMessageResult.finished = true;
@@ -804,7 +804,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         if (!tmpResult.turnSettled(value[findLastIndexResult])) {
           turn_id = value[findLastIndexResult];
         }
-        tmpResult = id(7754);
+        tmpResult = id(7768);
       }
       if (null != turn_id) {
         if (0 !== turn_id.steps.length) {
@@ -831,9 +831,9 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
             obj6 = {};
           }
           arraySpreadResult4 = arraySpreadResult4 + 1;
-          items[arraySpreadResult4] = id(7756).newMessage("assistant", "", obj6);
+          items[arraySpreadResult4] = id(7770).newMessage("assistant", "", obj6);
           items = map.set(projectId, items);
-          const tmpResult2 = id(7756);
+          const tmpResult2 = id(7770);
         } else {
           const items1 = [, ];
           const arraySpreadResult6 = HermesBuiltin.arraySpread(value.slice(findLastIndexResult + 1), HermesBuiltin.arraySpread(value.slice(0, findLastIndexResult), 0));
@@ -847,7 +847,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
         items2[HermesBuiltin.arraySpread(value, 0)] = newMessageResult;
         const result1 = map.set(projectId, items2);
       }
-      const obj2 = id(7756);
+      const obj2 = id(7770);
     }
   },
   CONJURE_CHAT_PROJECT_EVENT: function handleChatProjectEvent(arg0) {
@@ -880,8 +880,8 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
     if (!tmp2) {
       let tmp5 = null != value;
       if (tmp5) {
-        tmp5 = -1 !== step(7754).resolveTurnIndex(value, undefined);
-        let obj2 = step(7754);
+        tmp5 = -1 !== step(7768).resolveTurnIndex(value, undefined);
+        let obj2 = step(7768);
       }
       tmp2 = tmp5;
     }
@@ -1201,7 +1201,7 @@ const conjureChatStore = new ConjureChatStore(DispatcherDefault, {
                 items = [];
                 const obj2 = { type: "step", kind: "terminal_error", message: null };
                 const intl = util.intl;
-                obj2.message = intl.string(_modDef4340.lmiuFX);
+                obj2.message = intl.string(_modDef4345.lmiuFX);
                 items[HermesBuiltin.arraySpread(disposition.steps, 0)] = obj2;
                 obj.steps = items;
                 tmp7 = obj;

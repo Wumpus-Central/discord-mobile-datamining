@@ -1,15 +1,15 @@
-// === Module 14230: ActivityTile ===
+// === Module 14254: ActivityTile ===
 
-// Module 14230 (ActivityTile)
+// Module 14254 (ActivityTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import native2 from "native" /* 5250 */;
-import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14234 */;
+import native2 from "native" /* 5264 */;
+import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14258 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -64,7 +64,7 @@ function ActivityTileInner(participant) {
               const obj4 = { applicationId: stateFromStores.applicationId, activityChannelId: id.id, locationObject: _location.location, analyticsLocations };
               v1 = 1;
               dependencyMap = 1;
-              const obj5 = { value: v1(12173)(obj4), done: false };
+              const obj5 = { value: v1(12208)(obj4), done: false };
               return obj5;
             } else {
               dependencyMap = 3;
@@ -74,8 +74,8 @@ function ActivityTileInner(participant) {
           dependencyMap = 3;
           throw value;
         } else if (arg0 !== 2) {
-          const result = tmp2(14233).setOrientationLockState(closure_128_3);
-          const obj = tmp2(14233);
+          const result = tmp2(14257).setOrientationLockState(closure_128_3);
+          const obj = tmp2(14257);
         }
         dependencyMap = 3;
         const obj6 = { value, done: true };
@@ -243,12 +243,12 @@ function ActivityTileInner(participant) {
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ ThemeTypes: closure_8, Fonts } = Constants);
-let ActivityLayoutMode = fn(12168).ActivityLayoutMode;
+let ActivityLayoutMode = fn(12203).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const XSMALL = fn(1188).AvatarSizes.XSMALL;
 const androidRippleConfig = fn(1192).getThemedRippleConfig({ foreground: true });
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { pressableOpacity: null, activityPreview: null, activityViewContainer: null, titleText: null, subtitleText: null, overflow: null, buttonWrapper: null, buttonPill: null };
 let size = { width: "100%", height: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, justifyContent: "center", alignItems: "center" };
 obj2.pressableOpacity = size;

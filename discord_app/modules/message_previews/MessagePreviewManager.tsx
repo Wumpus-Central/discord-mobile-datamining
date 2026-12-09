@@ -1,19 +1,19 @@
-// === Module 17377: MessagePreviewManager ===
+// === Module 17397: MessagePreviewManager ===
 
-// Module 17377 (MessagePreviewManager)
+// Module 17397 (MessagePreviewManager)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import RemoteFetchData from "RemoteFetchData" /* 17378 */;
+import RemoteFetchData from "RemoteFetchData" /* 17398 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15586 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15614 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
-const isThread = fn(5042).isThread;
+const isThread = fn(5057).isThread;
 const Endpoints = fn(1071).Endpoints;
 let closure_11 = new LoggerDefault("MessagePreviewManager");
 class MessagePreviewManager extends tmp3 {
@@ -103,7 +103,7 @@ class MessagePreviewManager extends tmp3 {
               closure_131_4 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             if (1 === tmp4) {

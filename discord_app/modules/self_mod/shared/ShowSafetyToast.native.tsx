@@ -1,8 +1,8 @@
-// === Module 11694: ShowSafetyToast ===
+// === Module 11726: ShowSafetyToast ===
 
-// Module 11694 (ShowSafetyToast)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
-import ShieldIcon from "ShieldIcon" /* 10807 */;
+// Module 11726 (ShowSafetyToast)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
+import ShieldIcon from "ShieldIcon" /* 10825 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/self_mod/shared/ShowSafetyToast.native.tsx");

@@ -1,6 +1,6 @@
-// === Module 16532: UserProfileTryItOutFields ===
+// === Module 16582: UserProfileTryItOutFields ===
 
-// Module 16532 (UserProfileTryItOutFields)
+// Module 16582 (UserProfileTryItOutFields)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
@@ -9,7 +9,7 @@ const View = fn(17).View;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { gap: nativeDefault.space.PX_24 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -100,11 +100,12 @@ export default function UserProfileTryItOutFields(initialTarget) {
   const intl4 = tmp6(tmp3[13]).intl;
   obj9.heading = intl4.string(mode(onPress[13]).t.Dt3ZUr);
   const obj10 = { user: currentUser, onPress: null };
+  const tmp2Result3 = initialTarget(onPress[18]);
   if ("edit" !== mode) {
     fn5 = () => mode(fn[16]).openPremiumTryItOutModal("avatar");
   }
   obj10.onPress = fn5;
-  obj9.children = fn5(mode(onPress[19]).TryItOutEditableTileAvatarButton, obj10);
+  obj9.children = fn5(initialTarget(onPress[19]), obj10);
   items1[3] = fn5(mode(onPress[12]).EditableTileGroup, obj9);
   obj2.children = items1;
   return tmp10(tmp11, obj2);

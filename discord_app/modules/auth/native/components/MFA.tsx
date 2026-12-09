@@ -1,8 +1,8 @@
-// === Module 18127: components/MFA ===
+// === Module 18151: components/MFA ===
 
-// Module 18127 (components/MFA)
+// Module 18151 (components/MFA)
 import applyDefault from "apply" /* 12 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5859 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5873 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -21,11 +21,11 @@ export default function ConnectedMFA() {
     obj = {};
   }
   ({ inContainer, isMultiAccount } = obj);
-  const navigation = isMultiAccount(1505).useNavigation();
+  const navigation = isMultiAccount(1506).useNavigation();
   if (inContainer) {
-    inContainer = navigation(7271)();
+    inContainer = navigation(7285)();
   }
-  const obj2 = isMultiAccount(1505);
+  const obj2 = isMultiAccount(1506);
   items = [AuthenticationStore];
   const items1 = [isMultiAccount];
   const stateFromStores = isMultiAccount(504).useStateFromStores(items, () => ({ ticket: AuthenticationStore.getMFATicket(), methods: AuthenticationStore.getMFAMethods() }), [], statesAreEqual);
@@ -56,7 +56,7 @@ export default function ConnectedMFA() {
       tmp13 = obj4;
     }
     obj3.headerRightContainerStyle = tmp13;
-    return jsx(isMultiAccount(17740).MFAModal, obj3);
+    return jsx(isMultiAccount(17762).MFAModal, obj3);
   } else {
     const tmpResult2 = isMultiAccount(1361);
     tmp4(575).space;

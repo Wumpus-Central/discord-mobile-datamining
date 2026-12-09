@@ -1,10 +1,10 @@
-// === Module 17054: HexagonCampaignPreviousPerkValues ===
+// === Module 17345: HexagonCampaignPreviousPerkValues ===
 
-// Module 17054 (HexagonCampaignPreviousPerkValues)
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5217 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15889 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16474 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5213 */;
+// Module 17345 (HexagonCampaignPreviousPerkValues)
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5232 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 15916 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16504 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5228 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -12,7 +12,7 @@ import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(5214).DEFAULT_HEXAGON_CAMPAIGN_CLIENT_THEME;
+let closure_6 = fn(5229).DEFAULT_HEXAGON_CAMPAIGN_CLIENT_THEME;
 const ClientThemesConstants = fn(1242);
 ({ BACKGROUND_GRADIENT_PRESETS_MAP: metroImportDefault, REFRESH_STANDARD_BACKGROUND_THEMES: closure_8 } = ClientThemesConstants);
 const SystemThemeState = fn(1196).SystemThemeState;

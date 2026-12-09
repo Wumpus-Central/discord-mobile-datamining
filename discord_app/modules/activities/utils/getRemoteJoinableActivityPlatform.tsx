@@ -1,12 +1,12 @@
-// === Module 12154: getRemoteJoinableActivityPlatform ===
+// === Module 12189: getRemoteJoinableActivityPlatform ===
 
-// Module 12154 (getRemoteJoinableActivityPlatform)
+// Module 12189 (getRemoteJoinableActivityPlatform)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7876 */;
-import ActivityFlagUtils from "ActivityFlagUtils" /* 12155 */;
-import ConnectedAppsStore from "ConnectedAppsStore" /* 7556 */;
-import SessionsStore from "SessionsStore" /* 5394 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7890 */;
+import ActivityFlagUtils from "ActivityFlagUtils" /* 12190 */;
+import ConnectedAppsStore from "ConnectedAppsStore" /* 7570 */;
+import SessionsStore from "SessionsStore" /* 5408 */;
 
 require = fn;
 const ActivityFlags = fn(1071).ActivityFlags;

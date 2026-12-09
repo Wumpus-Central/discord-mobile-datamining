@@ -1,57 +1,57 @@
-// === Module 5971: handleSupportedURL ===
+// === Module 5985: handleSupportedURL ===
 
-// Module 5971 (handleSupportedURL)
+// Module 5985 (handleSupportedURL)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5576 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6042 */;
-import QuestContent from "QuestContent" /* 6060 */;
-import AdPlacement from "AdPlacement" /* 6061 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import openUserSettings from "openUserSettings" /* 8211 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8288 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9285 */;
-import GameProfileActionCreators from "GameProfileActionCreators" /* 9340 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9345 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9450 */;
-import QuestUtils from "QuestUtils" /* 9664 */;
-import AnalyticsActions from "AnalyticsActions" /* 9673 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 9845 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10662 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12218 */;
-import ApplicationUtils from "ApplicationUtils" /* 12300 */;
-import authorizeCallbackDefault from "authorizeCallback" /* 12302 */;
-import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12503 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13645 */;
-import BountyActionCreators from "BountyActionCreators" /* 14496 */;
-import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15053 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15220 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15253 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15366 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5590 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6056 */;
+import QuestContent from "QuestContent" /* 6074 */;
+import AdPlacement from "AdPlacement" /* 6075 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import openUserSettings from "openUserSettings" /* 8227 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8304 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9301 */;
+import GameProfileActionCreators from "GameProfileActionCreators" /* 9356 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9361 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9466 */;
+import QuestUtils from "QuestUtils" /* 9680 */;
+import AnalyticsActions from "AnalyticsActions" /* 9689 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 9861 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10675 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12253 */;
+import ApplicationUtils from "ApplicationUtils" /* 12336 */;
+import authorizeCallbackDefault from "authorizeCallback" /* 12338 */;
+import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12529 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13669 */;
+import BountyActionCreators from "BountyActionCreators" /* 14521 */;
+import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15079 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15245 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15278 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15392 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5821 */;
-import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 10296 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5835 */;
+import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 10309 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
 let closure_4 = ["code", "state"];
-fn(5763).addPostConnectionCallback;
-let closure_9 = fn(5972).handleMobileWebCheckoutStatus;
+fn(5777).addPostConnectionCallback;
+let closure_9 = fn(5986).handleMobileWebCheckoutStatus;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, LinkingTypes: map1, Routes: closure_14, UserSettingsSections: closure_15, PlatformTypes: closure_16, ME: closure_17 } = Constants);
-const StaticChannelRoute = fn(5045).StaticChannelRoute;
-const StreamTypes = fn(5768).StreamTypes;
-const NativePermissionTypes = fn(6530).NativePermissionTypes;
-let closure_21 = fn(12301).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_22 = fn(8285).FAMILY_CENTER_LINK_REQUEST_REGEX;
-let closure_23 = fn(5937).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15213).SHARE_SCREEN_MODAL_KEY;
-const MobileUserSettings = fn(8424).MobileUserSettings;
+const StaticChannelRoute = fn(5060).StaticChannelRoute;
+const StreamTypes = fn(5782).StreamTypes;
+const NativePermissionTypes = fn(6544).NativePermissionTypes;
+let closure_21 = fn(12337).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_22 = fn(8301).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_23 = fn(5951).MobileWebRedirectCheckoutDeepLinkActions;
+const SHARE_SCREEN_MODAL_KEY = fn(15238).SHARE_SCREEN_MODAL_KEY;
+const MobileUserSettings = fn(8439).MobileUserSettings;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
 
@@ -245,23 +245,23 @@ export default function handleSupportedURL(payload) {
               closure_128_0 = undefined;
               closure_128_1 = undefined;
               closure_128_2 = undefined;
-              tmp2(5758).popAll();
-              const tmp42 = tmp3(10489);
+              tmp2(5772).popAll();
+              const tmp42 = tmp3(10502);
               const openSocialLayerStorefrontUnsupportedOnMobileAlert = tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
               closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
               closure_128_1 = tmp42.openSocialLayerStorefrontProductDetailsModal;
               if (null != payload.skuId) {
-                closure_128_2 = tmp3(6577).default;
+                closure_128_2 = tmp3(6591).default;
                 ({ guildId, skuId } = payload);
                 c2 = 1;
                 dependencyMap = 1;
-                const obj4 = { value: tmp3(10362).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10363).default()), done: false };
+                const obj4 = { value: tmp3(10375).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10376).default()), done: false };
                 return obj4;
               } else {
                 const result = openSocialLayerStorefrontUnsupportedOnMobileAlert();
                 dependencyMap = 3;
               }
-              const obj7 = tmp2(5758);
+              const obj7 = tmp2(5772);
             }
           } else if (arg0 === 1) {
             dependencyMap = 3;
@@ -273,7 +273,7 @@ export default function handleSupportedURL(payload) {
           } else if (null != closure_128_2.get(closure_129_0.skuId)) {
             if (!closure_128_2.didFetchingSkuFail(closure_129_0.skuId)) {
               const obj = { skuId: closure_129_0.skuId, analyticsLocations: null };
-              items = [tmp2(7640).URI_SCHEME];
+              items = [tmp2(7654).URI_SCHEME];
               obj.analyticsLocations = items;
               closure_128_1(obj);
             }
@@ -365,7 +365,7 @@ export default function handleSupportedURL(payload) {
         } else if (tmp.REMOTE_AUTH === type) {
           remoteAuthFingerprint = payload.remoteAuthFingerprint;
           pathname(null != remoteAuthFingerprint ? (() => {
-            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15224, dependencyMap.paths), { remoteAuthFingerprint }, "REMOTE_AUTH_MODAL");
+            ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(15249, dependencyMap.paths), { remoteAuthFingerprint }, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let obj = payload(inviteCode[46]);
             const tmp3 = payload(inviteCode[46]).isMetaQuest() ? NativePermissionTypes.HEADSET_CAMERA : NativePermissionTypes.CAMERA;
@@ -689,15 +689,15 @@ export default function handleSupportedURL(payload) {
                       if (null != tmp19) {
                         obj7.openid_params = tmp19;
                       }
-                      closure_1(5758).popAll();
-                      const obj5 = closure_1(5758);
+                      closure_1(5772).popAll();
+                      const obj5 = closure_1(5772);
                       tmp10 = tmp50;
                       const obj10 = { screen: constants.CONNECTIONS };
-                      dependencyMap(8211).openUserSettings(obj10);
-                      const obj6 = dependencyMap(8211);
+                      dependencyMap(8227).openUserSettings(obj10);
+                      const obj6 = dependencyMap(8227);
                       c7 = 1;
                       c8 = 1;
-                      const obj11 = { value: closure_1(7636).callback(payload.provider, obj7), done: false };
+                      const obj11 = { value: closure_1(7650).callback(payload.provider, obj7), done: false };
                       return obj11;
                     } else {
                       c8 = 3;
@@ -715,8 +715,8 @@ export default function handleSupportedURL(payload) {
                   }
                   closure_133_1 = closure_1(1382).toURLSafe(redirect);
                   if (null != closure_133_1) {
-                    closure_1(5899).openURL(closure_133_1.toString());
-                    const obj13 = closure_1(5899);
+                    closure_1(5913).openURL(closure_133_1.toString());
+                    const obj13 = closure_1(5913);
                   }
                   const obj12 = closure_1(1382);
                 }

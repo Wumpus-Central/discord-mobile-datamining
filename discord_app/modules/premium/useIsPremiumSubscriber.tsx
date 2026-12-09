@@ -1,7 +1,7 @@
-// === Module 14730: useIsPremiumSubscriber ===
+// === Module 14755: useIsPremiumSubscriber ===
 
-// Module 14730 (useIsPremiumSubscriber)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+// Module 14755 (useIsPremiumSubscriber)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

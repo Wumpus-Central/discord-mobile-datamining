@@ -1,12 +1,12 @@
-// === Module 16385: getNativeDiscordCustomTheme ===
+// === Module 16412: getNativeDiscordCustomTheme ===
 
-// Module 16385 (getNativeDiscordCustomTheme)
+// Module 16412 (getNativeDiscordCustomTheme)
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
-import ColorUtils from "ColorUtils" /* 5186 */;
-import shared from "shared" /* 5196 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5359 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15889 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5213 */;
+import ColorUtils from "ColorUtils" /* 5201 */;
+import shared from "shared" /* 5211 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5373 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 15916 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5228 */;
 
 require = fn;
 const size = fn(2);

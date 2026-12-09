@@ -1,6 +1,6 @@
-// === Module 10281: ApplePurchasesStore ===
+// === Module 10294: ApplePurchasesStore ===
 
-// Module 10281 (ApplePurchasesStore)
+// Module 10294 (ApplePurchasesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

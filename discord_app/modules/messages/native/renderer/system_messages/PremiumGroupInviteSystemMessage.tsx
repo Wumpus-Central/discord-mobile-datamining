@@ -1,16 +1,16 @@
-// === Module 8545: PremiumGroupInviteSystemMessage ===
+// === Module 8560: PremiumGroupInviteSystemMessage ===
 
-// Module 8545 (PremiumGroupInviteSystemMessage)
+// Module 8560 (PremiumGroupInviteSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8386 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8414 */;
-import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 8546 */;
-import _modDef8550 from "module_8550" /* 8550 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8401 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8429 */;
+import PremiumGroupInviteEmbed from "PremiumGroupInviteEmbed" /* 8561 */;
+import _modDef8565 from "module_8565" /* 8565 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 
 require = fn;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_5 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.ICON_STRONG, iconDividerColor: nativeDefault.colors.ICON_STRONG });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/PremiumGroupInviteSystemMessage.tsx");
@@ -27,7 +27,7 @@ export function createPremiumGroupInviteSystemMessage(message) {
     const merged = Object.assign(createCommonMessageDefault(message));
     obj3.premiumGroupInviteInfo = premiumGroupInviteEmbed;
     const tmp7 = closure_5(theme);
-    obj3.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8550);
+    obj3.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8565);
     ({ iconTintColor: obj2.iconTintColor, iconDividerColor: obj2.iconDividerColor } = tmp7);
     return obj3;
   }

@@ -1,6 +1,6 @@
-// === Module 19831: ChannelEmojiConstants ===
+// === Module 19893: ChannelEmojiConstants ===
 
-// Module 19831 (ChannelEmojiConstants)
+// Module 19893 (ChannelEmojiConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/channel_emoji/ChannelEmojiConstants.tsx");

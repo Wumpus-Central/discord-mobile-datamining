@@ -1,18 +1,18 @@
-// === Module 18494: InterestScrollHeader ===
+// === Module 18519: InterestScrollHeader ===
 
-// Module 18494 (InterestScrollHeader)
+// Module 18519 (InterestScrollHeader)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import Text_Text from "Text/Text" /* 5711 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import Text_Text from "Text/Text" /* 5725 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_5 = createStyles.createStyles({ title: { flex: 1, alignItems: "center", justifyContent: "center", minWidth: 0 }, normal: { maxWidth: "100%" } });
 let closure_6 = { code: "(function InterestScrollHeaderTsx1(event){let[scrollY,viewportScrollGeneration,onViewportScroll,scheduleOnRN]=this.__closure;var _viewportScrollGenera,_viewportScrollGenera2;const offset=event.contentOffset.y;scrollY.set(offset);const generation=(_viewportScrollGenera=(_viewportScrollGenera2=viewportScrollGeneration)===null||_viewportScrollGenera2===void 0?void 0:_viewportScrollGenera2.get())!==null&&_viewportScrollGenera!==void 0?_viewportScrollGenera:0;if(onViewportScroll!=null){scheduleOnRN(onViewportScroll,offset,event.layoutMeasurement.height,generation);}})" };
 let items = [{ code: "(function interestHeaderElevation_InterestScrollHeaderTsx2(scrollOffset,collapseOffset){let[tokens]=this.__closure;const progress=Math.max(0,Math.min(1,(scrollOffset-collapseOffset-tokens.space.PX_16)/tokens.space.PX_48));return progress*progress*(3-2*progress);})" }, nativeDefault];
@@ -31,8 +31,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestScrollHeader.tsx");
 
 export function useInterestScrollHeader(onScroll, sharedValue) {
-  sharedValue = _mod1658.useSharedValue(0);
-  items = [closure_6, sharedValue, sharedValue, onScroll, _mod1711.scheduleOnRN];
+  sharedValue = _mod1659.useSharedValue(0);
+  items = [closure_6, sharedValue, sharedValue, onScroll, _mod1712.scheduleOnRN];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -65,7 +65,7 @@ export function useInterestScrollHeader(onScroll, sharedValue) {
   InterestScrollHeaderTsx1.__closure = items1;
   InterestScrollHeaderTsx1.__workletHash = 7989151804106;
   InterestScrollHeaderTsx1.__initData = tmp2;
-  return { scrollY: sharedValue, onScroll: _mod1658.useAnimatedScrollHandler(InterestScrollHeaderTsx1) };
+  return { scrollY: sharedValue, onScroll: _mod1659.useAnimatedScrollHandler(InterestScrollHeaderTsx1) };
 }
 export { interestHeaderElevation };
 export function InterestCompactTitle(collapseOffset) {
@@ -92,10 +92,10 @@ export function InterestCompactTitle(collapseOffset) {
   InterestScrollHeaderTsx3.__workletHash = 14684811456024;
   InterestScrollHeaderTsx3.__initData = tmp4;
   const obj2 = { style: tmp.title, collapsable: false, children: null };
-  const animatedStyle = _mod1658.useAnimatedStyle(InterestScrollHeaderTsx3);
+  const animatedStyle = _mod1659.useAnimatedStyle(InterestScrollHeaderTsx3);
   const obj3 = { pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", style: null, children: jsx(Text_Text.Text, { variant: "body-md/semibold", lineClamp: 1, children: title }) };
   const items2 = [tmp.normal, animatedStyle];
   obj3.style = items2;
-  obj2.children = jsx(_modDef1658.View, { pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", style: null, children: jsx(Text_Text.Text, { variant: "body-md/semibold", lineClamp: 1, children: title }) });
+  obj2.children = jsx(_modDef1659.View, { pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", style: null, children: jsx(Text_Text.Text, { variant: "body-md/semibold", lineClamp: 1, children: title }) });
   return <View style={tmp.title} collapsable={false}>{null}</View>;
 }

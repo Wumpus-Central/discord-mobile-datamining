@@ -1,15 +1,15 @@
-// === Module 19921: useVoicePanelParticipants ===
+// === Module 19983: useVoicePanelParticipants ===
 
-// Module 19921 (useVoicePanelParticipants)
+// Module 19983 (useVoicePanelParticipants)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6031 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6045 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5400 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5414 */;
 
 const require = globalThis.__r;
 
@@ -23,7 +23,7 @@ function getMemoizedParticipant(item10013, get) {
   }
   return value;
 }
-const VoicePanelConstants = fn(11594);
+const VoicePanelConstants = fn(11621);
 ({ VoicePanelCardItemType: closure_12, VoicePanelCTACard: map1 } = VoicePanelConstants);
 const RTCConnectionStates = fn(1071).RTCConnectionStates;
 let closure_15 = [];

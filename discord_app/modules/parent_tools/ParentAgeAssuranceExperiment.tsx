@@ -1,7 +1,7 @@
-// === Module 16811: ParentAgeAssuranceExperiment ===
+// === Module 16849: ParentAgeAssuranceExperiment ===
 
-// Module 16811 (ParentAgeAssuranceExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 16849 (ParentAgeAssuranceExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-11-family-center-parent-age-assurance", defaultConfig: { enabled: false }, variations: null };

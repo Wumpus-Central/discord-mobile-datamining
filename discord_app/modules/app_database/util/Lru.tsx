@@ -1,6 +1,6 @@
-// === Module 9697: Lru ===
+// === Module 9713: Lru ===
 
-// Module 9697 (Lru)
+// Module 9713 (Lru)
 import size from "module_2" /* 2 */;
 
 class Lru {

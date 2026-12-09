@@ -1,7 +1,7 @@
-// === Module 14294: StageChannelHeightHooks ===
+// === Module 14318: StageChannelHeightHooks ===
 
-// Module 14294 (StageChannelHeightHooks)
-import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8188 */;
+// Module 14318 (StageChannelHeightHooks)
+import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8204 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stage_channels/StageChannelHeightHooks.tsx");

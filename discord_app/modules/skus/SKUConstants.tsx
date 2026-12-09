@@ -1,6 +1,6 @@
-// === Module 2173: SKUConstants ===
+// === Module 2174: SKUConstants ===
 
-// Module 2173 (SKUConstants)
+// Module 2174 (SKUConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/skus/SKUConstants.tsx");

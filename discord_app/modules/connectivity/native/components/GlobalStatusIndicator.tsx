@@ -1,14 +1,14 @@
-// === Module 14300: GlobalStatusIndicator ===
+// === Module 14324: GlobalStatusIndicator ===
 
-// Module 14300 (GlobalStatusIndicator)
-import _mod1658 from "module_1658" /* 1658 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
+// Module 14324 (GlobalStatusIndicator)
+import _mod1659 from "module_1659" /* 1659 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9077 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5621 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import NativeMenuStore from "NativeMenuStore" /* 10872 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import ActionSheetStore from "ActionSheetStore" /* 5635 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import NativeMenuStore from "NativeMenuStore" /* 10890 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -149,7 +149,7 @@ export default function GlobalStatusIndicator(children) {
   }, items2);
 };
 export function useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState) {
-  const sharedValue = _mod1658.useSharedValue(globalStatusIndicatorState.height);
+  const sharedValue = _mod1659.useSharedValue(globalStatusIndicatorState.height);
   items = [globalStatusIndicatorState.height, sharedValue];
   const effect = noop.useEffect(() => {
     const result = sharedValue.set(globalStatusIndicatorState.height);

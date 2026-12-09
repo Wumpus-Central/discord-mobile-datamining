@@ -1,20 +1,20 @@
-// === Module 18342: ChannelsUnreadBars ===
+// === Module 18366: ChannelsUnreadBars ===
 
-// Module 18342 (ChannelsUnreadBars)
+// Module 18366 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5623 */;
-import useFontScale from "useFontScale" /* 5732 */;
-import FastList from "FastList" /* 7389 */;
-import ChannelListState from "ChannelListState" /* 9728 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
+import useFontScale from "useFontScale" /* 5746 */;
+import FastList from "FastList" /* 7403 */;
+import ChannelListState from "ChannelListState" /* 9744 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
-import ReadStateStore from "ReadStateStore" /* 5382 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
+import ReadStateStore from "ReadStateStore" /* 5396 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
 
 const require = globalThis.__r;
 
@@ -202,11 +202,11 @@ function findNearestUnreadItem(c0, c1, headerHeight, youBarTotalHeight) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-const getScaledChannelRowHeight = fn(5748).getScaledChannelRowHeight;
-const UnreadSetting = fn(6050).UnreadSetting;
+const getScaledChannelRowHeight = fn(5762).getScaledChannelRowHeight;
+const UnreadSetting = fn(6064).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_16 = createStyles.createStyles({ wrapper: StyleSheet.absoluteFillObject });
 const constants = { MENTION: "mention", UNREAD: "unread" };
 let closure_18 = { beforeItem: null, afterItem: null };
@@ -290,7 +290,7 @@ export default noop.memo(function ChannelUnreadBarsComponent(fastList) {
   ChannelsUnreadBarsTsx1.__closure = items3;
   ChannelsUnreadBarsTsx1.__workletHash = 16683573593754;
   ChannelsUnreadBarsTsx1.__initData = tmp8;
-  const items4 = [closure_23, require("module_1711").scheduleOnRN, memo];
+  const items4 = [closure_23, require("module_1712").scheduleOnRN, memo];
   _require = undefined;
   importDefault = undefined;
   [tmp10, tmp11, tmp12] = items4;
@@ -308,7 +308,7 @@ export default noop.memo(function ChannelUnreadBarsComponent(fastList) {
   ChannelsUnreadBarsTsx2.__closure = items5;
   ChannelsUnreadBarsTsx2.__workletHash = 10887635959554;
   ChannelsUnreadBarsTsx2.__initData = tmp10;
-  const animatedReaction = require("module_1658").useAnimatedReaction(ChannelsUnreadBarsTsx1, ChannelsUnreadBarsTsx2);
+  const animatedReaction = require("module_1659").useAnimatedReaction(ChannelsUnreadBarsTsx1, ChannelsUnreadBarsTsx2);
   const tmp14 = closure_16();
   wrapper = tmp14;
   const tmp16 = require("useChannelListSpecs")(fastList.guild);
@@ -352,7 +352,7 @@ export default noop.memo(function ChannelUnreadBarsComponent(fastList) {
     }
     str = str3;
   }
-  let obj3 = require("module_1658");
+  let obj3 = require("module_1659");
   const items7 = [youBarTotalHeight];
   stateFromStores = require("initialize").useStateFromStores(items7, () => youBarTotalHeight.useReducedMotion);
   const items8 = [beforeItem, stateFromStores, fastList];

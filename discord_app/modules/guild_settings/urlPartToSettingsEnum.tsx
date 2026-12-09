@@ -1,6 +1,6 @@
-// === Module 5969: urlPartToSettingsEnum ===
+// === Module 5983: urlPartToSettingsEnum ===
 
-// Module 5969 (urlPartToSettingsEnum)
+// Module 5983 (urlPartToSettingsEnum)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/urlPartToSettingsEnum.tsx");

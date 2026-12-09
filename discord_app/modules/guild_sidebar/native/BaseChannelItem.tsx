@@ -1,10 +1,10 @@
-// === Module 13277: BaseChannelItem ===
+// === Module 13302: BaseChannelItem ===
 
-// Module 13277 (BaseChannelItem)
+// Module 13302 (BaseChannelItem)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import Text_Text from "Text/Text" /* 5711 */;
+import Text_Text from "Text/Text" /* 5725 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,12 +48,12 @@ class BaseChannelSubtitle {
   }
 }
 const View = fn(17).View;
-const RedesignChannelListConstants = fn(5748);
+const RedesignChannelListConstants = fn(5762);
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: hasOwnProperty, CHANNEL_TITLE_LINE_HEIGHT: closure_6 } = RedesignChannelListConstants);
-const UnreadSetting = fn(6050).UnreadSetting;
+const UnreadSetting = fn(6064).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = { rowPaddingNoIcon: { paddingHorizontal: 6 }, rowSelected: null, unreadIndicator: null, channelIcon: null, redesignedChannelIcon: null, channelIconNormal: null, channelIconUnread: null, channelIconMuted: null, channel: null, channelNameContainer: null, channelName: null };
   obj2 = { borderRadius: nativeDefault.modules.mobile.CHANNEL_ITEM_RADIUS, backgroundColor: nativeDefault.colors.MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED };
@@ -130,9 +130,9 @@ export default function BaseChannelItem(mode) {
     items1[3] = channelInfo;
     obj.children = items1;
     if (flag) {
-      let AnimatedPressableHighlight = hideIcon(13279);
+      let AnimatedPressableHighlight = hideIcon(13304);
     } else {
-      AnimatedPressableHighlight = mode(9100).AnimatedPressableHighlight;
+      AnimatedPressableHighlight = mode(9116).AnimatedPressableHighlight;
     }
     obj2 = {};
     const merged1 = Object.assign(merged);
@@ -147,8 +147,8 @@ export default function BaseChannelItem(mode) {
       ALL_MESSAGES = UnreadSetting.ALL_MESSAGES;
     }
     obj3.resolvedUnreadSetting = ALL_MESSAGES;
-    closure_8(hideIcon(13278), obj3);
-    const tmp9 = hideIcon(13278);
+    closure_8(hideIcon(13303), obj3);
+    const tmp9 = hideIcon(13303);
   }
 };
 export const ChannelModes = obj2;

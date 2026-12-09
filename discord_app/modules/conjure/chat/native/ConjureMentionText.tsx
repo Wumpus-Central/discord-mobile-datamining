@@ -1,10 +1,10 @@
-// === Module 19154: ConjureMentionText ===
+// === Module 19206: ConjureMentionText ===
 
-// Module 19154 (ConjureMentionText)
-import UserUtils from "UserUtils" /* 5245 */;
-import ConjureFileMentionDefault from "ConjureFileMention" /* 18978 */;
-import conjureMentions from "conjureMentions" /* 19143 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19150 */;
+// Module 19206 (ConjureMentionText)
+import UserUtils from "UserUtils" /* 5259 */;
+import ConjureFileMentionDefault from "ConjureFileMention" /* 19029 */;
+import conjureMentions from "conjureMentions" /* 19195 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19202 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 

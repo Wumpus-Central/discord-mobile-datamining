@@ -1,7 +1,7 @@
-// === Module 18977: conjureFileMentions ===
+// === Module 19028: conjureFileMentions ===
 
-// Module 18977 (conjureFileMentions)
-import _modDef2073 from "module_2073" /* 2073 */;
+// Module 19028 (conjureFileMentions)
+import _modDef2074 from "module_2074" /* 2074 */;
 import noop from "module_19" /* 19 */;
 
 let c2 = "<file:(\\d{16}-[a-z0-9]{6})>";
@@ -64,7 +64,7 @@ export function createConjureFileMentionRule(arg0) {
   closure_0 = arg0;
   regExp = new RegExp("^" + c2);
   return {
-    order: _modDef2073.defaultRules.autolink.order - 0.5,
+    order: _modDef2074.defaultRules.autolink.order - 0.5,
     requiredFirstCharacters: ["<"],
     match(arg0) {
       return regExp.exec(arg0);

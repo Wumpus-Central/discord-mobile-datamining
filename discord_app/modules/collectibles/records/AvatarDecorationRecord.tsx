@@ -1,8 +1,8 @@
-// === Module 8294: AvatarDecorationRecord ===
+// === Module 8310: AvatarDecorationRecord ===
 
-// Module 8294 (AvatarDecorationRecord)
-import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2116 */;
+// Module 8310 (AvatarDecorationRecord)
+import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2117 */;
 
 require = fn;
 const prototype = function AvatarDecorationRecord(arg0) {

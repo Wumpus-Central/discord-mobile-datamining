@@ -1,7 +1,7 @@
-// === Module 10730: InstantInviteUsesLabel ===
+// === Module 10743: InstantInviteUsesLabel ===
 
-// Module 10730 (InstantInviteUsesLabel)
-import Text_Text from "Text/Text" /* 5711 */;
+// Module 10743 (InstantInviteUsesLabel)
+import Text_Text from "Text/Text" /* 5725 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

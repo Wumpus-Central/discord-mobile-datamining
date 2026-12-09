@@ -1,11 +1,11 @@
-// === Module 12464: SafetyHubActionCreators ===
+// === Module 12500: SafetyHubActionCreators ===
 
-// Module 12464 (SafetyHubActionCreators)
+// Module 12500 (SafetyHubActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubStore from "SafetyHubStore" /* 8011 */;
+import SafetyHubStore from "SafetyHubStore" /* 8025 */;
 
 require = fn;
 function getSafetyHubData() {
@@ -67,7 +67,7 @@ let closure_11 = async function _getSafetyHubData() {
             const obj4 = require("HTTPUtils");
           }
           postResult.then((body) => {
-            ({ classifications, guild_classifications, appeal_eligibility, expressive_modal_v2_enabled, show_expressive_modal_subtitle_alt, manual_review_fallback_enabled, manual_review_decided_underage, account_standing, is_dsa_eligible, username, is_appeal_eligible } = body.body);
+            ({ classifications, guild_classifications, appeal_eligibility, show_expressive_modal_subtitle_alt, manual_review_fallback_enabled, manual_review_decided_underage, account_standing, is_dsa_eligible, username, is_appeal_eligible } = body.body);
             const mapped = classifications.map((flagged_content) => {
               if (null != flagged_content.flagged_content) {
                 if (flagged_content.flagged_content.length > 0) {
@@ -96,15 +96,11 @@ let closure_11 = async function _getSafetyHubData() {
             if (guild_classifications == null) {
               guild_classifications = [];
             }
-            let obj = { type: "SAFETY_HUB_FETCH_SUCCESS", classifications: mapped.concat(guild_classifications), accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible, appealEligibility: null, expressiveModalV2Enabled: null, showExpressiveModalSubtitleAlt: null, manualReviewFallbackEnabled: null, manualReviewDecidedUnderage: null };
+            let obj = { type: "SAFETY_HUB_FETCH_SUCCESS", classifications: mapped.concat(guild_classifications), accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible, appealEligibility: null, showExpressiveModalSubtitleAlt: null, manualReviewFallbackEnabled: null, manualReviewDecidedUnderage: null };
             if (appeal_eligibility == null) {
               appeal_eligibility = [];
             }
             obj.appealEligibility = appeal_eligibility;
-            if (expressive_modal_v2_enabled == null) {
-              expressive_modal_v2_enabled = false;
-            }
-            obj.expressiveModalV2Enabled = expressive_modal_v2_enabled;
             if (show_expressive_modal_subtitle_alt == null) {
               show_expressive_modal_subtitle_alt = false;
             }
@@ -134,7 +130,7 @@ let closure_11 = async function _getSafetyHubData() {
           c1 = 1;
           c0 = 1;
           const nextPromise = postResult.then((body) => {
-            ({ classifications, guild_classifications, appeal_eligibility, expressive_modal_v2_enabled, show_expressive_modal_subtitle_alt, manual_review_fallback_enabled, manual_review_decided_underage, account_standing, is_dsa_eligible, username, is_appeal_eligible } = body.body);
+            ({ classifications, guild_classifications, appeal_eligibility, show_expressive_modal_subtitle_alt, manual_review_fallback_enabled, manual_review_decided_underage, account_standing, is_dsa_eligible, username, is_appeal_eligible } = body.body);
             const mapped = classifications.map((flagged_content) => {
               if (null != flagged_content.flagged_content) {
                 if (flagged_content.flagged_content.length > 0) {
@@ -163,15 +159,11 @@ let closure_11 = async function _getSafetyHubData() {
             if (guild_classifications == null) {
               guild_classifications = [];
             }
-            let obj = { type: "SAFETY_HUB_FETCH_SUCCESS", classifications: mapped.concat(guild_classifications), accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible, appealEligibility: null, expressiveModalV2Enabled: null, showExpressiveModalSubtitleAlt: null, manualReviewFallbackEnabled: null, manualReviewDecidedUnderage: null };
+            let obj = { type: "SAFETY_HUB_FETCH_SUCCESS", classifications: mapped.concat(guild_classifications), accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible, appealEligibility: null, showExpressiveModalSubtitleAlt: null, manualReviewFallbackEnabled: null, manualReviewDecidedUnderage: null };
             if (appeal_eligibility == null) {
               appeal_eligibility = [];
             }
             obj.appealEligibility = appeal_eligibility;
-            if (expressive_modal_v2_enabled == null) {
-              expressive_modal_v2_enabled = false;
-            }
-            obj.expressiveModalV2Enabled = expressive_modal_v2_enabled;
             if (show_expressive_modal_subtitle_alt == null) {
               show_expressive_modal_subtitle_alt = false;
             }
@@ -279,7 +271,7 @@ let closure_12 = async function _getSafetyHubDataForClassification() {
                       items = [first];
                     }
                     found.flagged_content = items;
-                    obj3 = classificationId(7984);
+                    obj3 = classificationId(7998);
                   }
                 }
                 const obj2 = { type: "SAFETY_HUB_FETCH_CLASSIFICATION_SUCCESS", classification: found, accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible };
@@ -328,7 +320,7 @@ let closure_12 = async function _getSafetyHubDataForClassification() {
                       items = [first];
                     }
                     found.flagged_content = items;
-                    obj3 = classificationId(7984);
+                    obj3 = classificationId(7998);
                   }
                 }
                 const obj2 = { type: "SAFETY_HUB_FETCH_CLASSIFICATION_SUCCESS", classification: found, accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible };
@@ -724,7 +716,7 @@ let closure_18 = async function _checkSuspendedUserAgeVerificationV() {
     }
   })();
 };
-const SafetyHubConstants = fn(7985);
+const SafetyHubConstants = fn(7999);
 ({ AGE_CHECK_POLL_INTERVAL_MS: closure_6, AGE_CHECK_MAX_POLL_ATTEMPTS: metroImportDefault, SuspendedAgeCheckStatus: closure_8 } = SafetyHubConstants);
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);

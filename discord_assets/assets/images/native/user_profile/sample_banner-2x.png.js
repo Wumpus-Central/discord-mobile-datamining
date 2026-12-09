@@ -1,0 +1,9 @@
+// === Module 16599: ? ===
+
+// Module 16599
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/images/native/user_profile/sample_banner-2x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/9c4cfd5aed7668a6287148a3947c836ac88d8934f9592026acda73f5daa485e6.png";
+export const metadata = { fileBytes: 198228 };

@@ -4,8 +4,8 @@
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2109 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2110 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import Record from "Record" /* 1409 */;
 
 const AvatarUtilsDefault = AvatarUtils;

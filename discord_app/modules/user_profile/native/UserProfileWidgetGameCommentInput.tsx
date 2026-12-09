@@ -1,8 +1,8 @@
-// === Module 14913: UserProfileWidgetGameCommentInput ===
+// === Module 14938: UserProfileWidgetGameCommentInput ===
 
-// Module 14913 (UserProfileWidgetGameCommentInput)
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8837 */;
-import WidgetUtils from "WidgetUtils" /* 14894 */;
+// Module 14938 (UserProfileWidgetGameCommentInput)
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8853 */;
+import WidgetUtils from "WidgetUtils" /* 14919 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -10,7 +10,7 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(8722).TrackUserProfileEditActions;
+let closure_6 = fn(8738).TrackUserProfileEditActions;
 let jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetGameCommentInput.tsx");

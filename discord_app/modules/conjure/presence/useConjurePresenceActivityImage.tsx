@@ -1,9 +1,9 @@
-// === Module 15692: useConjurePresenceActivityImage ===
+// === Module 15721: useConjurePresenceActivityImage ===
 
-// Module 15692 (useConjurePresenceActivityImage)
-import shared from "shared" /* 5196 */;
-import useThemeDefault from "useTheme" /* 5999 */;
-import conjurePresenceActivityImageDefault from "conjurePresenceActivityImage" /* 15693 */;
+// Module 15721 (useConjurePresenceActivityImage)
+import shared from "shared" /* 5211 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import conjurePresenceActivityImageDefault from "conjurePresenceActivityImage" /* 15722 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/presence/useConjurePresenceActivityImage.tsx");

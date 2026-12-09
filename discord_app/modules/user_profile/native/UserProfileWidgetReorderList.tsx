@@ -1,25 +1,25 @@
-// === Module 14925: UserProfileWidgetReorderList ===
+// === Module 14950: UserProfileWidgetReorderList ===
 
-// Module 14925 (UserProfileWidgetReorderList)
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import timingPresets from "timingPresets" /* 6642 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import useStableCallbackDefault from "useStableCallback" /* 7291 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 14923 */;
+// Module 14950 (UserProfileWidgetReorderList)
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import timingPresets from "timingPresets" /* 6656 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import useStableCallbackDefault from "useStableCallback" /* 7305 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 14948 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 const useReorderAutoScrollDefault = useReorderAutoScroll;
 
 require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_6 = createStyles.createStyles({ list: { position: "relative", width: "100%" }, item: { position: "absolute", top: 0, width: "100%" } });
 let items = [{ code: "(function getItemTop_UserProfileWidgetReorderListTsx1(order,heights,gap,index){let top=0;for(let i=0;i<index;i++){var _heights$order$i;top+=((_heights$order$i=heights[order[i]])!==null&&_heights$order$i!==void 0?_heights$order$i:0)+gap;}return top;})" }];
 [tmp2] = items;
@@ -92,21 +92,21 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   let callback;
   ({ count, scrollOffset, renderItem } = id);
   let tmp = c6();
-  const sharedValue = require("module_1658").useSharedValue(false);
-  let obj = require("module_1658");
-  const sharedValue1 = require("module_1658").useSharedValue(null);
-  let obj2 = require("module_1658");
-  const sharedValue2 = require("module_1658").useSharedValue(index);
-  let obj3 = require("module_1658");
-  const sharedValue3 = require("module_1658").useSharedValue(0);
-  const obj4 = require("module_1658");
-  const sharedValue4 = require("module_1658").useSharedValue(1);
-  const obj5 = require("module_1658");
-  const sharedValue5 = require("module_1658").useSharedValue(false);
-  const obj6 = require("module_1658");
-  const sharedValue6 = require("module_1658").useSharedValue(null);
+  const sharedValue = require("module_1659").useSharedValue(false);
+  let obj = require("module_1659");
+  const sharedValue1 = require("module_1659").useSharedValue(null);
+  let obj2 = require("module_1659");
+  const sharedValue2 = require("module_1659").useSharedValue(index);
+  let obj3 = require("module_1659");
+  const sharedValue3 = require("module_1659").useSharedValue(0);
+  const obj4 = require("module_1659");
+  const sharedValue4 = require("module_1659").useSharedValue(1);
+  const obj5 = require("module_1659");
+  const sharedValue5 = require("module_1659").useSharedValue(false);
+  const obj6 = require("module_1659");
+  const sharedValue6 = require("module_1659").useSharedValue(null);
   closure_16 = noop.useRef(undefined);
-  const obj7 = require("module_1658");
+  const obj7 = require("module_1659");
   items = [sharedValue, orderShared, id, c7, heights, gap];
   _require = undefined;
   importDefault = undefined;
@@ -176,8 +176,8 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx4.__closure = items3;
   UserProfileWidgetReorderListTsx4.__workletHash = 2605925893373;
   UserProfileWidgetReorderListTsx4.__initData = tmp17;
-  const animatedReaction = require("module_1658").useAnimatedReaction(UserProfileWidgetReorderListTsx3, UserProfileWidgetReorderListTsx4);
-  let items4 = [sharedValue2, orderShared, id, heights, sharedValue3, gap, require("useReorderAutoScroll").moveItem, require("module_1711").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, require("HapticUtils").HapticFeedbackTypes];
+  const animatedReaction = require("module_1659").useAnimatedReaction(UserProfileWidgetReorderListTsx3, UserProfileWidgetReorderListTsx4);
+  let items4 = [sharedValue2, orderShared, id, heights, sharedValue3, gap, require("useReorderAutoScroll").moveItem, require("module_1712").scheduleOnRN, require("HapticUtils").triggerHapticFeedback, require("HapticUtils").HapticFeedbackTypes];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -253,7 +253,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx5.__initData = tmp23;
   let items6 = [id, gap, orderShared, heights, sharedValue3];
   callback = obj8.useCallback(UserProfileWidgetReorderListTsx5, items6);
-  const obj9 = require("module_1658");
+  const obj9 = require("module_1659");
   let items7 = [sharedValue3, scrollOffset];
   _require = undefined;
   [tmp34, tmp35] = items7;
@@ -292,10 +292,10 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx7.__closure = items10;
   UserProfileWidgetReorderListTsx7.__workletHash = 5946381343386;
   UserProfileWidgetReorderListTsx7.__initData = tmp36;
-  const animatedReaction1 = require("module_1658").useAnimatedReaction(UserProfileWidgetReorderListTsx6, UserProfileWidgetReorderListTsx7);
+  const animatedReaction1 = require("module_1659").useAnimatedReaction(UserProfileWidgetReorderListTsx6, UserProfileWidgetReorderListTsx7);
   let items11 = [id, gap, callback, scrollRef, sharedValue1, sharedValue2, autoScrollSpeed, orderShared, heights, isAnyDragActive, sharedValue, sharedValue6, onMove, sharedValue5, sharedValue3, sharedValue4];
   const memo = obj8.useMemo(() => {
-    items = [_undefined13, c4, sharedValue, sharedValue6, sharedValue2, c2, c0, _mod1658.measure, c5, sharedValue1, sharedValue4, timing_timing.withTiming, 1.03, timingPresets.timingStandard, _mod1711.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes];
+    items = [_undefined13, c4, sharedValue, sharedValue6, sharedValue2, c2, c0, _mod1659.measure, c5, sharedValue1, sharedValue4, timing_timing.withTiming, 1.03, timingPresets.timingStandard, _mod1712.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes];
     c6 = undefined;
     c7 = undefined;
     [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27] = items;
@@ -340,7 +340,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
     handleChange.__closure = items3;
     handleChange.__workletHash = 3076468378271;
     handleChange.__initData = tmp30;
-    const items4 = [closure_17, sharedValue6, c6, sharedValue1, c2, c0, sharedValue5, sharedValue3, timing_timing.withTiming, getItemTop, c3, c1, timingPresets.timingStandard, _undefined15, sharedValue4, sharedValue, c4, _mod1711.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, sharedValue2, c7];
+    const items4 = [closure_17, sharedValue6, c6, sharedValue1, c2, c0, sharedValue5, sharedValue3, timing_timing.withTiming, getItemTop, c3, c1, timingPresets.timingStandard, _undefined15, sharedValue4, sharedValue, c4, _mod1712.scheduleOnRN, HapticUtils.triggerHapticFeedback, HapticUtils.HapticFeedbackTypes, sharedValue2, c7];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -509,7 +509,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
     return { cardGesture: result1.onStart(UserProfileWidgetReorderListTsx16).onChange(UserProfileWidgetReorderListTsx17).onFinalize(UserProfileWidgetReorderListTsx18), handleGesture: onFinalizeResult };
   }, items11);
   ({ cardGesture, handleGesture } = memo);
-  const tmp2Result = require("module_1658");
+  const tmp2Result = require("module_1659");
   let items12 = [closure_25, sharedValue, sharedValue5, sharedValue3, sharedValue4];
   _require = undefined;
   importDefault = undefined;
@@ -539,7 +539,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   UserProfileWidgetReorderListTsx19.__workletHash = 3625049691739;
   UserProfileWidgetReorderListTsx19.__initData = tmp42;
   let items14 = [heights, id];
-  const animatedStyle = require("module_1658").useAnimatedStyle(UserProfileWidgetReorderListTsx19);
+  const animatedStyle = require("module_1659").useAnimatedStyle(UserProfileWidgetReorderListTsx19);
   let items15 = [];
   const callback1 = obj8.useCallback((nativeEvent) => {
     items = [closure_26, c0, nativeEvent.nativeEvent.layout.height];
@@ -591,7 +591,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
         if (tmp) {
           num2 = -1;
         }
-        const clampResult = _mod1658.clamp(index + num2, 0, value.length - 1);
+        const clampResult = _mod1659.clamp(index + num2, 0, value.length - 1);
         if (!tmp7) {
           const result = _undefined3.set(useReorderAutoScroll.moveItem(value, index, clampResult));
           _undefined7(index, clampResult);
@@ -607,9 +607,9 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
   };
   let items16 = [tmp.item, animatedStyle];
   obj13.style = items16;
-  const tmp2Result2 = require("module_1658");
+  const tmp2Result2 = require("module_1659");
   obj13.children = <c4 onLayout={callback1}>{renderItem(id, handleGesture)}</c4>;
-  obj12.children = jsx(_modDef1658.View, {
+  obj12.children = jsx(_modDef1659.View, {
     accessible: true,
     accessibilityActions: items15,
     onAccessibilityAction: function handleAccessibilityAction(nativeEvent) {
@@ -621,7 +621,7 @@ let closure_27 = noop.memo(function ReorderableListItem(id) {
         if (tmp) {
           num2 = -1;
         }
-        const clampResult = _mod1658.clamp(index + num2, 0, value.length - 1);
+        const clampResult = _mod1659.clamp(index + num2, 0, value.length - 1);
         if (!tmp7) {
           const result = _undefined3.set(useReorderAutoScroll.moveItem(value, index, clampResult));
           _undefined7(index, clampResult);
@@ -655,14 +655,14 @@ export default function UserProfileWidgetReorderList(ids) {
   c10 = undefined;
   ({ onMove, getMovedAnnouncement } = ids);
   const tmp = sharedValue2();
-  const sharedValue = require("module_1658").useSharedValue(ids);
-  let obj = require("module_1658");
-  const sharedValue1 = require("module_1658").useSharedValue({});
-  const obj2 = require("module_1658");
-  sharedValue2 = require("module_1658").useSharedValue(false);
+  const sharedValue = require("module_1659").useSharedValue(ids);
+  let obj = require("module_1659");
+  const sharedValue1 = require("module_1659").useSharedValue({});
+  const obj2 = require("module_1659");
+  sharedValue2 = require("module_1659").useSharedValue(false);
   onMove = useStableCallbackDefault(onMove);
   getMovedAnnouncement = useStableCallbackDefault(getMovedAnnouncement);
-  const obj3 = require("module_1658");
+  const obj3 = require("module_1659");
   ({ scrollOffset: c9, autoScrollSpeed: c10 } = useReorderAutoScrollDefault(scrollRef));
   items = [ids, sharedValue2, sharedValue];
   const effect = noop.useEffect(() => {
@@ -697,9 +697,9 @@ export default function UserProfileWidgetReorderList(ids) {
   UserProfileWidgetReorderListTsx21.__closure = items2;
   UserProfileWidgetReorderListTsx21.__workletHash = 5427626264657;
   UserProfileWidgetReorderListTsx21.__initData = tmp9;
-  const animatedStyle = require("module_1658").useAnimatedStyle(UserProfileWidgetReorderListTsx21);
+  const animatedStyle = require("module_1659").useAnimatedStyle(UserProfileWidgetReorderListTsx21);
   const obj5 = { accessibilityRole: "list", style: null, children: ids.map((id, index) => <closure_27 key={id} id={id} index={index} count={_undefined.length} gap={gap} orderShared={sharedValue} heights={sharedValue1} isAnyDragActive={sharedValue2} scrollRef={scrollRef} scrollOffset={scrollOffset} autoScrollSpeed={autoScrollSpeed} onMove={onMove} getMovedAnnouncement={getMovedAnnouncement} renderItem={renderItem} />) };
   const items3 = [tmp.list, animatedStyle];
   obj5.style = items3;
-  return sharedValue1(_modDef1658.View, obj5);
+  return sharedValue1(_modDef1659.View, obj5);
 };

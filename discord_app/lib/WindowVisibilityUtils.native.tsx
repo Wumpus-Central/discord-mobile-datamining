@@ -1,7 +1,7 @@
-// === Module 5510: WindowVisibilityUtils ===
+// === Module 5524: WindowVisibilityUtils ===
 
-// Module 5510 (WindowVisibilityUtils)
-import AppStateStore from "AppStateStore" /* 2123 */;
+// Module 5524 (WindowVisibilityUtils)
+import AppStateStore from "AppStateStore" /* 2124 */;
 
 const AppStates = fn(1071).AppStates;
 const size = fn(2);

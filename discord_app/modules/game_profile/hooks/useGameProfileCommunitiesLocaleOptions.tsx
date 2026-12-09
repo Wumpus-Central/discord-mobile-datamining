@@ -1,19 +1,19 @@
-// === Module 9560: useGameProfileCommunitiesLocaleOptions ===
+// === Module 9576: useGameProfileCommunitiesLocaleOptions ===
 
-// Module 9560 (useGameProfileCommunitiesLocaleOptions)
+// Module 9576 (useGameProfileCommunitiesLocaleOptions)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
-import GameProfileCommunitiesLocaleFilterStore from "GameProfileCommunitiesLocaleFilterStore" /* 9558 */;
+import GameProfileCommunitiesLocaleFilterStore from "GameProfileCommunitiesLocaleFilterStore" /* 9574 */;
 
 require = fn;
-let closure_4 = fn(9558).useGameProfileCommunitiesLocaleFilterExclusions;
+let closure_4 = fn(9574).useGameProfileCommunitiesLocaleFilterExclusions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileCommunitiesLocaleOptions.tsx");
 
-export default function useGameProfileCommunitiesLocaleOptions(stateFromStores, arg1) {
-  closure_0 = stateFromStores;
+export default function useGameProfileCommunitiesLocaleOptions(dependencyMap, arg1) {
+  closure_0 = dependencyMap;
   closure_1 = arg1;
-  const tmp = memo(stateFromStores);
+  const tmp = memo(dependencyMap);
   noop = tmp;
   let tmp2 = GameProfileCommunitiesLocaleFilterStore((toggleLocale) => toggleLocale.toggleLocale);
   GameProfileCommunitiesLocaleFilterStore = tmp2;
@@ -60,7 +60,7 @@ export default function useGameProfileCommunitiesLocaleOptions(stateFromStores, 
       return obj;
     });
   }, items1);
-  const items2 = [tmp2, stateFromStores];
+  const items2 = [tmp2, dependencyMap];
   obj.toggleLocale = noop.useCallback((arg0) => closure_3(closure_0, arg0), items2);
   return obj;
 };

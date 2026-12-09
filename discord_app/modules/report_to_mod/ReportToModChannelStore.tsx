@@ -1,16 +1,16 @@
-// === Module 13746: ReportToModChannelStore ===
+// === Module 13770: ReportToModChannelStore ===
 
-// Module 13746 (ReportToModChannelStore)
+// Module 13770 (ReportToModChannelStore)
 import module_560 from "module_560" /* 560 */;
-import "module_5781";
-import module_5781 from "module_5781" /* 5781 */;
+import "module_5795";
+import module_5795 from "module_5795" /* 5795 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let obj = { name: "report-to-mod-channel-storage", storage: null };
-obj.storage = module_5781.createJSONStorage(() => require("LocalStorageWrapper"));
-let obj2 = module_560.create(module_5781.persist((arg0, arg1) => {
+obj.storage = module_5795.createJSONStorage(() => require("LocalStorageWrapper"));
+let obj2 = module_560.create(module_5795.persist((arg0, arg1) => {
   closure_0 = arg0;
   closure_1 = arg1;
   return {

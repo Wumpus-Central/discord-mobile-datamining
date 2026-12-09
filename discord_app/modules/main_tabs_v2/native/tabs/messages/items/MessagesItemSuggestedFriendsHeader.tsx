@@ -1,11 +1,11 @@
-// === Module 18265: MessagesItemSuggestedFriendsHeader ===
+// === Module 18289: MessagesItemSuggestedFriendsHeader ===
 
-// Module 18265 (MessagesItemSuggestedFriendsHeader)
+// Module 18289 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10555 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10568 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,8 +13,8 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const sum = fn(5711).TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;
-const createStyles = fn(5189);
+const sum = fn(5725).TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;
+const createStyles = fn(5204);
 let obj = { headerContainer: { height: sum, justifyContent: "center", overflow: "hidden" }, stickyOverlay: null, headerText: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -50,7 +50,7 @@ export default noop.memo(function MessagesItemSuggestedFriendsHeader(stickyLeft)
   MessagesItemSuggestedFriendsHeaderTsx1.__closure = items1;
   MessagesItemSuggestedFriendsHeaderTsx1.__workletHash = 9510203774773;
   MessagesItemSuggestedFriendsHeaderTsx1.__initData = tmp4;
-  const derivedValue = _mod1658.useDerivedValue(MessagesItemSuggestedFriendsHeaderTsx1);
+  const derivedValue = _mod1659.useDerivedValue(MessagesItemSuggestedFriendsHeaderTsx1);
   const items2 = [stickyLeft, stickyTop];
   const obj2 = { style: tmp.headerContainer, collapsable: false, children: null };
   let tmp11Result = null;

@@ -1,18 +1,18 @@
-// === Module 14880: InAppReportsWidgetPreviewElement ===
+// === Module 14905: InAppReportsWidgetPreviewElement ===
 
-// Module 14880 (InAppReportsWidgetPreviewElement)
+// Module 14905 (InAppReportsWidgetPreviewElement)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8817 */;
-import UserProfileWidgetsBoard from "UserProfileWidgetsBoard" /* 14881 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8833 */;
+import UserProfileWidgetsBoard from "UserProfileWidgetsBoard" /* 14906 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { alignSelf: "stretch", marginHorizontal: 16, marginBottom: 16 }, title: { lineHeight: 16, marginBottom: 8 }, card: { backgroundColor: nativeDefault.colors.USER_PROFILE_CONTAINER_BACKGROUND } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

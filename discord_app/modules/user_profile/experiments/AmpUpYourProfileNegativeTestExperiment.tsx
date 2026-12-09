@@ -1,7 +1,7 @@
-// === Module 15830: AmpUpYourProfileNegativeTestExperiment ===
+// === Module 15857: AmpUpYourProfileNegativeTestExperiment ===
 
-// Module 15830 (AmpUpYourProfileNegativeTestExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15857 (AmpUpYourProfileNegativeTestExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-12-amp-up-your-profile-negative-test", kind: "user", defaultConfig: { dismissOnNavigation: false }, variations: null };

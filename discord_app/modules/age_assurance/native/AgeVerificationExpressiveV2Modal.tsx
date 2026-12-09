@@ -1,15 +1,15 @@
-// === Module 8021: AgeVerificationExpressiveV2Modal ===
+// === Module 8035: AgeVerificationExpressiveV2Modal ===
 
-// Module 8021 (AgeVerificationExpressiveV2Modal)
+// Module 8035 (AgeVerificationExpressiveV2Modal)
 import nativeDefault from "native" /* 575 */;
 import user from "user" /* 1402 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5837 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5847 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7979 */;
-import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8004 */;
-import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8005 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5851 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5861 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7993 */;
+import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8018 */;
+import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8019 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -402,11 +402,11 @@ function MethodsScreen(onClose) {
   return tmp20Result;
 }
 const ActivityIndicator = fn(17).ActivityIndicator;
-const TRUSTED_PROVIDERS_URL = fn(5846).TRUSTED_PROVIDERS_URL;
+const TRUSTED_PROVIDERS_URL = fn(5860).TRUSTED_PROVIDERS_URL;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { headerStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" }, container: { alignSelf: "stretch" }, header: { textAlign: "center" }, loadingContainer: null, emptyContainer: null, footer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" };
 obj2.loadingContainer = { marginTop: nativeDefault.space.PX_24 };

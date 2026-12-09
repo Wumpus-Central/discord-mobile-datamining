@@ -1,13 +1,13 @@
-// === Module 16259: AccessibilityActionCreators ===
+// === Module 16286: AccessibilityActionCreators ===
 
-// Module 16259 (AccessibilityActionCreators)
+// Module 16286 (AccessibilityActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5579 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5593 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const StickerAnimationSettings = fn(5016).StickerAnimationSettings;
+const StickerAnimationSettings = fn(5031).StickerAnimationSettings;
 const constants = fn(1081).SettingsOverrideReasonKeys;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/a11y/AccessibilityActionCreators.tsx");

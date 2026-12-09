@@ -1,10 +1,10 @@
-// === Module 16375: FramePoolManager ===
+// === Module 16402: FramePoolManager ===
 
-// Module 16375 (FramePoolManager)
-import leaveFrame from "leaveFrame" /* 7789 */;
-import FrameStackLevel from "FrameStackLevel" /* 16377 */;
-import FramePoolActionCreators from "FramePoolActionCreators" /* 16378 */;
-import AbstractFramePoolManager from "AbstractFramePoolManager" /* 16376 */;
+// Module 16402 (FramePoolManager)
+import leaveFrame from "leaveFrame" /* 7806 */;
+import FrameStackLevel from "FrameStackLevel" /* 16404 */;
+import FramePoolActionCreators from "FramePoolActionCreators" /* 16405 */;
+import AbstractFramePoolManager from "AbstractFramePoolManager" /* 16403 */;
 
 require = fn;
 class FramePoolManager extends tmp4 {

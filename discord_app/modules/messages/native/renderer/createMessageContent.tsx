@@ -1,38 +1,38 @@
-// === Module 8372: createMessageContent ===
+// === Module 8388: createMessageContent ===
 
-// Module 8372 (createMessageContent)
+// Module 8388 (createMessageContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1113 */;
-import useChannelName from "useChannelName" /* 5807 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5882 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8354 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8376 */;
-import GuildTagConstants from "GuildTagConstants" /* 8382 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8384 */;
-import MessageCountUtils from "MessageCountUtils" /* 8385 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8386 */;
-import _modDef8387 from "module_8387" /* 8387 */;
-import transformMessageComponentsDefault from "transformMessageComponents" /* 8614 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5213 */;
-import EmojiStore from "EmojiStore" /* 6067 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8359 */;
-import InteractionStore from "InteractionStore" /* 8373 */;
-import LurkingStore from "LurkingStore" /* 5122 */;
-import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8374 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8225 */;
+import useChannelName from "useChannelName" /* 5821 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5896 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8370 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8392 */;
+import GuildTagConstants from "GuildTagConstants" /* 8397 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8399 */;
+import MessageCountUtils from "MessageCountUtils" /* 8400 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8401 */;
+import _modDef8402 from "module_8402" /* 8402 */;
+import transformMessageComponentsDefault from "transformMessageComponents" /* 8629 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5228 */;
+import EmojiStore from "EmojiStore" /* 6081 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8375 */;
+import InteractionStore from "InteractionStore" /* 8389 */;
+import LurkingStore from "LurkingStore" /* 5137 */;
+import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8390 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8241 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import UploadStore from "UploadStore" /* 8381 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import UploadStore from "UploadStore" /* 8396 */;
 import UserStore from "UserStore" /* 1389 */;
-import MessageConstants from "MessageConstants" /* 5194 */;
+import MessageConstants from "MessageConstants" /* 5209 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -69,7 +69,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                 const obj3 = { title: channelName, messageCountLabel: intl5, messageCountAccessibilityLabel: string2, messagePreviewString: null, archived: true, archivedIconUrl: null, backgroundColor: null };
                 const intl4 = util.intl;
                 obj3.messagePreviewString = intl4.string(util.t.ZTo4HS);
-                obj3.archivedIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8387);
+                obj3.archivedIconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8402);
                 obj3.backgroundColor = backgroundColor;
                 obj4 = obj3;
                 const tmp15Result2 = renderer_EmbedUtils;
@@ -1152,7 +1152,7 @@ function createMessageContent(message) {
       applicationIconSource = author.getAvatarSource(undefined);
       tmp14Result76 = tmp14(tmp5[55]);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "pie", hasBailedAst: "cupcake" };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "unicorn", hasBailedAst: "unicorn_face" };
     const tmp14Result70 = tmp14(tmp5[45]);
   }
   const obj4 = message(tmp5[39]);

@@ -1,9 +1,9 @@
-// === Module 18318: FolderPlusIcon ===
+// === Module 18342: FolderPlusIcon ===
 
-// Module 18318 (FolderPlusIcon)
+// Module 18342 (FolderPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod17857 from "module_17857" /* 17857 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod17879 from "module_17879" /* 17879 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FolderPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17857, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17879, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

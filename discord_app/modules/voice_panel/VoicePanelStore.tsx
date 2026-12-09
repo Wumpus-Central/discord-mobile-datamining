@@ -1,6 +1,6 @@
-// === Module 7945: VoicePanelStore ===
+// === Module 7959: VoicePanelStore ===
 
-// Module 7945 (VoicePanelStore)
+// Module 7959 (VoicePanelStore)
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -57,35 +57,35 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       let obj = closure_0(1265);
     }
   };
-  obj.closeChannel = function closeChannel(channelId) {
-    channelId(1265).batchUpdates(() => {
-      channelId((arg0) => {
+  obj.closeChannel = function closeChannel(c0) {
+    c0(1265).batchUpdates(() => {
+      c0((arg0) => {
         ({ channels, voicePanelsFullscreen, voicePanelsOpened } = arg0);
-        if (!channels.has(channelId)) {
-          if (!voicePanelsFullscreen.has(channelId)) {
+        if (!channels.has(closure_1_0)) {
+          if (!voicePanelsFullscreen.has(closure_1_0)) {
             let tmp2 = arg0;
           }
           return tmp2;
         }
         let tmp3 = channels;
-        if (channels.has(channelId)) {
+        if (channels.has(closure_1_0)) {
           const _Set = Set;
           set = new Set(channels);
-          set.delete(channelId);
+          set.delete(closure_1_0);
           tmp3 = set;
         }
         let tmp10 = voicePanelsFullscreen;
-        if (voicePanelsFullscreen.has(channelId)) {
+        if (voicePanelsFullscreen.has(closure_1_0)) {
           const _Set2 = Set;
           const set1 = new Set(voicePanelsFullscreen);
-          set1.delete(channelId);
+          set1.delete(closure_1_0);
           tmp10 = set1;
         }
         let tmp17 = voicePanelsOpened;
-        if (voicePanelsOpened.has(channelId)) {
+        if (voicePanelsOpened.has(closure_1_0)) {
           const _Set3 = Set;
           const set2 = new Set(voicePanelsOpened);
-          set2.delete(channelId);
+          set2.delete(closure_1_0);
           tmp17 = set2;
         }
         const obj = {};

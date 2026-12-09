@@ -1,6 +1,6 @@
-// === Module 6695: getSoundString ===
+// === Module 6709: getSoundString ===
 
-// Module 6695 (getSoundString)
+// Module 6709 (getSoundString)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/sounds/soundmoji/utils/getSoundString.tsx");

@@ -1,9 +1,9 @@
-// === Module 9256: MicrophoneDenyIcon ===
+// === Module 9272: MicrophoneDenyIcon ===
 
-// Module 9256 (MicrophoneDenyIcon)
+// Module 9272 (MicrophoneDenyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod9257 from "module_9257" /* 9257 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod9273 from "module_9273" /* 9273 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MicrophoneDenyIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9257, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9273, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,6 +1,6 @@
-// === Module 15199: SentMessageIntentsHandler ===
+// === Module 15224: SentMessageIntentsHandler ===
 
-// Module 15199 (SentMessageIntentsHandler)
+// Module 15224 (SentMessageIntentsHandler)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/SentMessageIntentsHandler.android.tsx");

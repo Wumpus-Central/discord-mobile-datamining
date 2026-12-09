@@ -1,21 +1,21 @@
-// === Module 18581: GuildsBarDirectMessage ===
+// === Module 18606: GuildsBarDirectMessage ===
 
-// Module 18581 (GuildsBarDirectMessage)
+// Module 18606 (GuildsBarDirectMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9194 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9210 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7974 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import CallStore from "CallStore" /* 7988 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const ChannelTypes = fn(1071).ChannelTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { dm: null };
 let size = { width: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE, height: nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE };
 obj.dm = size;

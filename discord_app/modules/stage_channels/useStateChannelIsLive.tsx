@@ -1,7 +1,7 @@
-// === Module 7947: useStateChannelIsLive ===
+// === Module 7961: useStateChannelIsLive ===
 
-// Module 7947 (useStateChannelIsLive)
-import StageInstanceStore from "StageInstanceStore" /* 5043 */;
+// Module 7961 (useStateChannelIsLive)
+import StageInstanceStore from "StageInstanceStore" /* 5058 */;
 
 const require = globalThis.__r;
 

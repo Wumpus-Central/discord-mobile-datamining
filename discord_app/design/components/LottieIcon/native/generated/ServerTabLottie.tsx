@@ -1,8 +1,8 @@
-// === Module 15391: ServerTabLottie ===
+// === Module 15417: ServerTabLottie ===
 
-// Module 15391 (ServerTabLottie)
-import LottieIcon from "LottieIcon" /* 10388 */;
-import _mod15392 from "module_15392" /* 15392 */;
+// Module 15417 (ServerTabLottie)
+import LottieIcon from "LottieIcon" /* 10401 */;
+import _mod15418 from "module_15418" /* 15418 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("design/components/LottieIcon/native/g
 export function ServerTabLottie(ref) {
   const merged = Object.assign(ref, Object.assign({ ref: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15392, animation: "all", ref: ref.ref, layers, markers: items });
+  return jsx(LottieIcon.LottieIcon, { dotLottie: _mod15418, animation: "all", ref: ref.ref, layers, markers: items });
 }

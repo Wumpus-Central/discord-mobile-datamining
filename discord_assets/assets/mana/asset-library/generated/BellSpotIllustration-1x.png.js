@@ -1,6 +1,6 @@
-// === Module 18154: ? ===
+// === Module 18178: ? ===
 
-// Module 18154
+// Module 18178
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BellSpotIllustration-1x.png.js");

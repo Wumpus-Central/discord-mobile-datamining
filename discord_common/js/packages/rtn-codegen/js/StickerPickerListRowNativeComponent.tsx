@@ -1,10 +1,12 @@
-// === Module 11154: StickerPickerListRowNativeComponent ===
+// === Module 11173: StickerPickerListRowNativeComponent ===
 
-// Module 11154 (StickerPickerListRowNativeComponent)
+// Module 11173 (StickerPickerListRowNativeComponent)
+import _mod17 from "module_17" /* 17 */;
 import weakSet from "weakSet" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+const codegenNativeComponent = _mod17.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "StickerPickerRowView", directEventTypes: { topPressSticker: { registrationName: "onPressSticker" }, topLongPressSticker: { registrationName: "onLongPressSticker" } }, validAttributes: null };
 const merged = Object.assign(weakSet.ConditionallyIgnoredEventHandlers({ onPressSticker: true, onLongPressSticker: true }));
 __INTERNAL_VIEW_CONFIG.validAttributes = { rowData: true };

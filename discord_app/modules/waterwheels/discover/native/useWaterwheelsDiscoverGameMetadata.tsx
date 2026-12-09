@@ -1,10 +1,10 @@
-// === Module 18461: useWaterwheelsDiscoverGameMetadata ===
+// === Module 18485: useWaterwheelsDiscoverGameMetadata ===
 
-// Module 18461 (useWaterwheelsDiscoverGameMetadata)
+// Module 18485 (useWaterwheelsDiscoverGameMetadata)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameStore from "GameStore" /* 2145 */;
+import GameStore from "GameStore" /* 2146 */;
 
 const require = fn;
 const size = fn(2);

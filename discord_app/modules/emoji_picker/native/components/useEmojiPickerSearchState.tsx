@@ -1,9 +1,9 @@
-// === Module 11030: useEmojiPickerSearchState ===
+// === Module 11049: useEmojiPickerSearchState ===
 
-// Module 11030 (useEmojiPickerSearchState)
+// Module 11049 (useEmojiPickerSearchState)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6067 */;
+import EmojiStore from "EmojiStore" /* 6081 */;
 
 const require = fn;
 const size = fn(2);
@@ -25,7 +25,7 @@ export default function useEmojiPickerSearchState(channel, arg1, intention, bypa
       if (":" === arr[0]) {
         substr = arr.slice(1);
       }
-      const FrecencyUserSettingsActionCreators = channel(5018).FrecencyUserSettingsActionCreators;
+      const FrecencyUserSettingsActionCreators = channel(5033).FrecencyUserSettingsActionCreators;
       const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
       const obj2 = { channel, query: substr, count: 0, intention, bypassPremiumEmojiEntitlement };
       dependencyMap = ref.searchWithoutFetchingLatest(obj2);

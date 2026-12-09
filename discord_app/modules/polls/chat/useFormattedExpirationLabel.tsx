@@ -1,12 +1,12 @@
-// === Module 9456: useFormattedExpirationLabel ===
+// === Module 9472: useFormattedExpirationLabel ===
 
-// Module 9456 (useFormattedExpirationLabel)
+// Module 9472 (useFormattedExpirationLabel)
 import util from "util" /* 1113 */;
-import _modDef2174 from "module_2174" /* 2174 */;
+import _modDef2175 from "module_2175" /* 2175 */;
 import size from "module_2" /* 2 */;
 
 function formatExpirationLabel(expiry) {
-  const tmp2 = _modDef2174();
+  const tmp2 = _modDef2175();
   if (expiry > tmp2) {
     const diffResult = expiry.diff(tmp2, "days");
     if (diffResult > 1) {

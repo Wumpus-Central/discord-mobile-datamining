@@ -1,25 +1,25 @@
-// === Module 20284: NewUserUtils ===
+// === Module 20343: NewUserUtils ===
 
-// Module 20284 (NewUserUtils)
+// Module 20343 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Link from "Link" /* 1506 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6544 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8928 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10662 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13619 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13729 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18157 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 18485 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18487 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 20283 */;
+import Link from "Link" /* 1507 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6558 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8944 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10675 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13643 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13753 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18181 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 18510 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18512 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 20342 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18109 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7422 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18133 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7436 */;
 import UserStore from "UserStore" /* 1389 */;
-import NewUserStore from "NewUserStore" /* 5764 */;
+import NewUserStore from "NewUserStore" /* 5778 */;
 
 const require = globalThis.__r;
 
@@ -160,7 +160,7 @@ let closure_23 = async function _getNextOnboardingStep() {
           let transitionStep2;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -249,13 +249,13 @@ let closure_23 = async function _getNextOnboardingStep() {
     }
   }
 };
-const NewUserTypes = fn(13642).NewUserTypes;
-const NotificationPermissionConstants = fn(13319);
+const NewUserTypes = fn(13666).NewUserTypes;
+const NotificationPermissionConstants = fn(13343);
 ({ EventActionLocation: closure_9, EventActionType: closure_10 } = NotificationPermissionConstants);
 const Constants = fn(1071);
 ({ PlatformTypes: closure_11, Routes: closure_12 } = Constants);
-const ContactPermissions = fn(13614).ContactPermissions;
-let closure_14 = fn(6530).NotificationAuthorizationStatus;
+const ContactPermissions = fn(13638).ContactPermissions;
+let closure_14 = fn(6544).NotificationAuthorizationStatus;
 const NewUserUtils = "NewUserUtils";
 let obj2 = { key: "enable-notification", shouldShowStep: null };
 let closure_18 = asyncGeneratorStep(async () => {
@@ -513,7 +513,7 @@ let items = [
   },
   {
     key: "accept-invite",
-    shouldShowStep: fn(10662).hasDeferredInvite,
+    shouldShowStep: fn(10675).hasDeferredInvite,
     transitionStep() {
       DispatcherDefault.dispatch({ type: "DEFERRED_INVITE_SHOW" });
     }

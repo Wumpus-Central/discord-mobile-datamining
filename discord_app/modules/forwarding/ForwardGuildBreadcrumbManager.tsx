@@ -1,11 +1,11 @@
-// === Module 20834: ForwardGuildBreadcrumbManager ===
+// === Module 20896: ForwardGuildBreadcrumbManager ===
 
-// Module 20834 (ForwardGuildBreadcrumbManager)
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20256 */;
-import BasicGuildActionCreators from "BasicGuildActionCreators" /* 20835 */;
-import BasicGuildStore from "BasicGuildStore" /* 8405 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+// Module 20896 (ForwardGuildBreadcrumbManager)
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20315 */;
+import BasicGuildActionCreators from "BasicGuildActionCreators" /* 20897 */;
+import BasicGuildStore from "BasicGuildStore" /* 8420 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
 function fetchForwardReferencedGuilds(message_reference) {
@@ -24,8 +24,8 @@ function fetchForwardReferencedGuilds(message_reference) {
       tmp2 = null == BasicGuildStore.getGuildOrStatus(guild_id);
     }
     if (tmp2) {
-      const result = guild_id(12963).queueMessageLinkFetch(() => BasicGuildActionCreators.fetchBasicGuild(guild_id));
-      const obj = guild_id(12963);
+      const result = guild_id(12988).queueMessageLinkFetch(() => BasicGuildActionCreators.fetchBasicGuild(guild_id));
+      const obj = guild_id(12988);
     }
   }
 }

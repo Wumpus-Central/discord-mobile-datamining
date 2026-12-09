@@ -1,10 +1,10 @@
-// === Module 18692: ExpressionPickerStore ===
+// === Module 18740: ExpressionPickerStore ===
 
-// Module 18692 (ExpressionPickerStore)
+// Module 18740 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import uniqueIdDefault from "uniqueId" /* 5719 */;
+import uniqueIdDefault from "uniqueId" /* 5733 */;
 import identity_mod from "module_1260" /* 1260 */;
-import module_5781 from "module_5781" /* 5781 */;
+import module_5795 from "module_5795" /* 5795 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -13,13 +13,13 @@ const ExpressionPickerViewType = ExpressionPickerConstants.ExpressionPickerViewT
 let closure_3 = Object.freeze({ activeView: null, lastActiveView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, searchQuery: "", isSearchSuggestion: false, pickerId: uniqueIdDefault("uid_"), isNitroLockedSectionVisible: false, areOnlyNitroLockedSectionsVisible: false });
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-const withEqualityFnResult = identity(module_5781.persist(() => closure_3, {
+const withEqualityFnResult = identity(module_5795.persist(() => closure_3, {
   name: "expression-picker-last-active-view",
   partialize(lastActiveView) {
     return { lastActiveView: lastActiveView.lastActiveView };
   }
 }));
-const result = size.fileFinishedImporting("modules/expression_picker/ExpressionPickerStore.tsx");
+let result = size.fileFinishedImporting("modules/expression_picker/ExpressionPickerStore.tsx");
 
 export function openExpressionPicker(arg0, arg1, arg2, arg3) {
   _require = arg0;
@@ -45,7 +45,7 @@ export function openExpressionPicker(arg0, arg1, arg2, arg3) {
     return withEqualityFnResult.setState(obj2);
   });
 }
-export function closeExpressionPicker(arg0, arg1) {
+export function closeExpressionPicker(arg0, arg1, toggle) {
   state = withEqualityFnResult.getState();
   let tmp2 = undefined !== arg0 && arg0 !== state.activeViewType;
   if (!tmp2) {
@@ -54,11 +54,15 @@ export function closeExpressionPicker(arg0, arg1) {
   }
   if (!tmp2) {
     if (null !== state.activeView) {
+      if (null != toggle) {
+        const result = state(11042).setExpressionPickerCloseReason(toggle);
+        const obj = state(11042);
+      }
       state(1265).batchUpdates(() => {
         const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: activeView.activeView };
         return withEqualityFnResult.setState(obj);
       });
-      const obj = state(1265);
+      const obj2 = state(1265);
     }
   }
 }
@@ -137,11 +141,13 @@ export function toggleExpressionPicker(activeView, activeViewType, activeChannel
         const state1 = withEqualityFnResult.getState();
         closure_129_0 = state1;
         if (null !== state1.activeView) {
+          const result = require("ExpressionPickerSession").setExpressionPickerCloseReason("toggle");
+          const obj3 = require("ExpressionPickerSession");
           require("ReactBatchUpdates").batchUpdates(() => {
             const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: activeView.activeView };
             return withEqualityFnResult.setState(obj);
           });
-          const obj3 = require("ReactBatchUpdates");
+          const obj4 = require("ReactBatchUpdates");
         }
       }
     }

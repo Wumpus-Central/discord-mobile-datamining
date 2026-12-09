@@ -1,13 +1,13 @@
-// === Module 18173: getScreenAnalyticsName ===
+// === Module 18197: getScreenAnalyticsName ===
 
-// Module 18173 (getScreenAnalyticsName)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+// Module 18197 (getScreenAnalyticsName)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 
 require = fn;
-const ACCEPT_INVITE_MODAL_KEY = fn(9763).ACCEPT_INVITE_MODAL_KEY;
-const isStaticChannelRoute = fn(5045).isStaticChannelRoute;
+const ACCEPT_INVITE_MODAL_KEY = fn(9779).ACCEPT_INVITE_MODAL_KEY;
+const isStaticChannelRoute = fn(5060).isStaticChannelRoute;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/tti_analytics/native/getScreenAnalyticsName.tsx");
 

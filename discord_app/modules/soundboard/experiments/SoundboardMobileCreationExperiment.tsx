@@ -1,7 +1,7 @@
-// === Module 20386: SoundboardMobileCreationExperiment ===
+// === Module 20445: SoundboardMobileCreationExperiment ===
 
-// Module 20386 (SoundboardMobileCreationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20445 (SoundboardMobileCreationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", name: "2026-11-mobile-soundboard-sound-creation", defaultConfig: { enabled: false }, variations: null };

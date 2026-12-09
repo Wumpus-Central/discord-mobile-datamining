@@ -1,58 +1,58 @@
-// === Module 5382: ReadStateStore ===
+// === Module 5396: ReadStateStore ===
 
-// Module 5382 (ReadStateStore)
+// Module 5396 (ReadStateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import TypeUtils from "TypeUtils" /* 5050 */;
-import ThreadActionUtils from "ThreadActionUtils" /* 5129 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5130 */;
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
-import NSFWContentGate from "NSFWContentGate" /* 5881 */;
-import isMessageMentioned from "isMessageMentioned" /* 6500 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7924 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
-import isOptInEnabled from "isOptInEnabled" /* 9030 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9798 */;
-import networkAwareRetryDefault from "networkAwareRetry" /* 10242 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10846 */;
-import isChannelFocused from "isChannelFocused" /* 10847 */;
-import OverlaySupported from "OverlaySupported" /* 15883 */;
-import OverlayVisibility from "OverlayVisibility" /* 15884 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 15885 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 15887 */;
+import networkAwareRetryDefault from "networkAwareRetry" /* 1481 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import TypeUtils from "TypeUtils" /* 5065 */;
+import ThreadActionUtils from "ThreadActionUtils" /* 5144 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5145 */;
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
+import NSFWContentGate from "NSFWContentGate" /* 5895 */;
+import isMessageMentioned from "isMessageMentioned" /* 6514 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7938 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
+import isOptInEnabled from "isOptInEnabled" /* 9046 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9814 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10864 */;
+import isChannelFocused from "isChannelFocused" /* 10865 */;
+import OverlaySupported from "OverlaySupported" /* 15910 */;
+import OverlayVisibility from "OverlayVisibility" /* 15911 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 15912 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 15914 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import GatedChannelStore from "GatedChannelStore" /* 5093 */;
-import ExperimentStore from "ExperimentStore" /* 5609 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5821 */;
-import MessageRequestStore from "MessageRequestStore" /* 5380 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5381 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9027 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6114 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import GatedChannelStore from "GatedChannelStore" /* 5108 */;
+import ExperimentStore from "ExperimentStore" /* 5623 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5835 */;
+import MessageRequestStore from "MessageRequestStore" /* 5394 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5395 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9043 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6128 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8246 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import DimensionStore from "DimensionStore" /* 6505 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6048 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import IdleStore from "IdleStore" /* 6022 */;
-import MessageStore from "MessageStore" /* 6117 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8262 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import DimensionStore from "DimensionStore" /* 6519 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6062 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import IdleStore from "IdleStore" /* 6036 */;
+import MessageStore from "MessageStore" /* 6131 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
 import UserStore from "UserStore" /* 1389 */;
-import WindowStore from "WindowStore" /* 6628 */;
+import WindowStore from "WindowStore" /* 6642 */;
 
 const isMessageMentionedDefault = isMessageMentioned;
 
@@ -492,9 +492,9 @@ function mergeForGuild(guild) {
   }
   const value3 = obj.get(guild.id, tmp3.GUILD_HOME);
   const obj4 = id(11);
-  const tmp12 = id(2174);
-  const tmp12Result = id(2174)(Date.now());
-  value3.lastMessageId = obj4.fromTimestamp(id(2174)(Date.now()).subtract(24, "h").valueOf());
+  const tmp12 = id(2175);
+  const tmp12Result = id(2175)(Date.now());
+  value3.lastMessageId = obj4.fromTimestamp(id(2175)(Date.now()).subtract(24, "h").valueOf());
   guild = GuildStore.getGuild(guild.id);
   if (null != guild) {
     let prop2;
@@ -507,7 +507,7 @@ function mergeForGuild(guild) {
       value4.lastMessageId = prop2;
     }
   }
-  const subtractResult = id(2174)(Date.now()).subtract(24, "h");
+  const subtractResult = id(2175)(Date.now()).subtract(24, "h");
 }
 function mergeRelationships(relationships) {
   const currentUser = UserStore.getCurrentUser();
@@ -820,18 +820,18 @@ function handleGuildFeatureAck(id) {
   }
   return tmp;
 }
-const isEventUpcoming = fn(5821).isEventUpcoming;
-const ChannelRecord = fn(5042);
+const isEventUpcoming = fn(5835).isEventUpcoming;
+const ChannelRecord = fn(5057);
 ({ isChannelChatInSidebar: closure_17, isReadableType: closure_18, isThread: closure_19, isPrivate: closure_20, ALL_CHANNEL_TYPES: closure_21, THREAD_CHANNEL_TYPES: closure_22 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_37, AnalyticsObjects: closure_38, AnalyticsSections: closure_39, Endpoints: closure_40, ChannelLayouts: closure_41, OverlayWidgets, CURRENT_APP_CONTEXT: closure_42, ChannelTypes: closure_43, BasicPermissions } = Constants);
 ({ Permissions: closure_45, MessageTypes: closure_46, RelationshipTypes: closure_47, ChannelTypesSets: closure_48, UserNotificationSettings: closure_49, MessageTypesSets: closure_50, AppStates: closure_51 } = Constants);
-const ActivityPanelConstants = fn(5387);
+const ActivityPanelConstants = fn(5401);
 ({ ActivityPanelModes: closure_52, FocusedActivityLayouts: closure_53 } = ActivityPanelConstants);
-const ChannelConstants = fn(5045);
+const ChannelConstants = fn(5060);
 ({ ChannelFlags: closure_54, isStaticChannelRoute: closure_55 } = ChannelConstants);
-const GuildScheduledEventStatus = fn(5044).GuildScheduledEventStatus;
-const ReadStateTypes = fn(6050).ReadStateTypes;
+const GuildScheduledEventStatus = fn(5059).GuildScheduledEventStatus;
+const ReadStateTypes = fn(6064).ReadStateTypes;
 const ThreadMemberFlags = fn(1112).ThreadMemberFlags;
 const logger = new LoggerDefault("ReadStateStore");
 let closure_60 = BasicPermissions.VIEW_CHANNEL | BasicPermissions.READ_MESSAGE_HISTORY;
@@ -1925,14 +1925,14 @@ prototype2["_ack"] = function _ack(importDefault, ackMessageId) {
         }
         DispatcherDefault.dispatch({ type: "MESSAGE_ACKED" });
         if (closure_2) {
-          asyncRequireImpl(15886, dependencyMap.paths).then((result) => {
+          asyncRequireImpl(15913, dependencyMap.paths).then((result) => {
             let obj = importDefault;
             if (importDefault == null) {
               obj = {};
             }
             result.default(channelId.channelId, obj);
           });
-          const promise = asyncRequireImpl(15886, dependencyMap.paths);
+          const promise = asyncRequireImpl(15913, dependencyMap.paths);
         }
       }
     });
@@ -3233,7 +3233,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "internal", isExplicitUserAction: true, trackAnalytics: "/assets/images/platforms" });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "external-pip", isExplicitUserAction: true, trackAnalytics: "/assets/images/platforms" });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(channelId) {
     value = ReadState.get(channelId.channelId);
@@ -3620,7 +3620,7 @@ const readStateStoreClass = new ReadStateStoreClass(DispatcherDefault, {
     });
     const item = found.forEach((messageId) => {
       value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "BLURPLE_29", trackAnalytics: 1 });
+      value.ack({ messageId: messageId.messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "DCDVisualEffectView", trackAnalytics: null });
     });
     if (context === closure_1_42) {
       const push = navigation.push;

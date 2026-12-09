@@ -1,11 +1,11 @@
-// === Module 16850: ChangeSpendingLimitFormState ===
+// === Module 16888: ChangeSpendingLimitFormState ===
 
-// Module 16850 (ChangeSpendingLimitFormState)
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16758 */;
+// Module 16888 (ChangeSpendingLimitFormState)
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16796 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8284 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8300 */;
 
 const require = globalThis.__r;
 
@@ -55,9 +55,9 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
   const items2 = [formatted];
   const memo = noop.useMemo(() => SpendingLimitUtils.getCurrencySymbol(formatted), items2);
   const memo1 = noop.useMemo(tmp(tmp2[7]).getNextRenewalDateLabel, []);
-  _slicedToArray = noop.useRef(false);
+  asyncGeneratorStep = noop.useRef(false);
   const tmp10 = require("useLoadTeenSettings")(teenId, () => {
-    closure_4.current = true;
+    closure_3.current = true;
     closeChangeSpendingLimitModal();
   });
   const effect = noop.useEffect(() => () => {
@@ -67,48 +67,52 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
     }
   }, []);
   let obj2 = require("initialize");
-  const tmp12 = _slicedToArray;
-  [tmp14, noop] = noop.useState(null);
+  [tmp14, _slicedToArray] = noop.useState(null);
+  let tmp15 = tmp14;
   if (tmp14 == null) {
     let str2 = "";
     if (null != controlledSetting) {
       const _String = String;
-      str2 = String(controlledSetting.amount / 10 ** num);
+      const _Math = Math;
+      str2 = String(Math.trunc(controlledSetting.amount / 10 ** num));
     }
+    tmp15 = str2;
   }
-  const items3 = [num];
-  let tmp18 = "" === tmp14;
-  const callback = noop.useCallback((arg0) => noop(SpendingLimitUtils.sanitizeAmountInput(arg0, num)), items3);
-  if (tmp18) {
-    tmp18 = null != controlledSetting;
+  let tmp19 = "" === tmp15;
+  const callback = obj3.useCallback((arg0) => _slicedToArray(SpendingLimitUtils.sanitizeAmountInput(arg0)), []);
+  if (tmp19) {
+    tmp19 = null != controlledSetting;
   }
-  closure_6 = tmp18;
-  const parsed = parseFloat(tmp14);
+  noop = tmp19;
+  const parsed = parseFloat(tmp15);
   const isNaNResult = Number.isNaN(parsed);
-  let tmp21 = !isNaNResult;
+  let tmp22 = !isNaNResult;
   if (!isNaNResult) {
-    tmp21 = parsed >= 0;
+    tmp22 = parsed >= 0;
   }
-  let tmp22 = tmp10;
+  let tmp23 = tmp10;
   if (tmp10) {
-    let tmp23 = tmp18;
-    if (!tmp18) {
-      tmp23 = tmp21;
+    let tmp24 = tmp19;
+    if (!tmp19) {
+      tmp24 = tmp22;
     }
-    tmp22 = tmp23;
+    tmp23 = tmp24;
   }
-  closure_7 = tmp22;
-  let rounded = null;
-  if (tmp21) {
-    const _Math = Math;
-    rounded = Math.round(parsed * 10 ** num);
+  closure_6 = tmp23;
+  const tmp13 = _slicedToArray(noop.useState(null), 2);
+  let amount;
+  if (controlledSetting != null) {
+    amount = controlledSetting.amount;
   }
-  const tmp12Result = tmp12(noop.useState(false), 2);
-  closure_9 = tmp12Result[1];
-  const items4 = [tmp22, tmp18, rounded, teenId, formatted];
-  let obj4 = { isLoaded: tmp10, amountInput: tmp14, handleAmountChange: callback, currency: formatted, currencySymbol: memo, exponent: num, isClearingCap: tmp18, isOverspending: null, canSave: null, isSubmitting: null, renewalDate: null, monthlySpend: null, save: null };
-  let tmp28 = null != stateFromStores1;
-  const callback1 = noop.useCallback(num(function*() {
+  if (amount == null) {
+    amount = null;
+  }
+  const pendingCapAmount = require("SpendingLimitUtils").getPendingCapAmount(tmp14, amount, num);
+  [obj4.isSubmitting, closure_8] = noop.useState(false);
+  const items3 = [tmp23, tmp19, pendingCapAmount, teenId, formatted];
+  let obj4 = { isLoaded: tmp10, amountInput: tmp15, handleAmountChange: callback, currency: formatted, currencySymbol: memo, isClearingCap: tmp19, isOverspending: null, canSave: null, isSubmitting: null, renewalDate: null, monthlySpend: null, save: null };
+  let tmp29 = null != stateFromStores1;
+  const callback1 = obj3.useCallback(asyncGeneratorStep(async () => {
     if (c4 === 2) {
       c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -133,16 +137,16 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            if (closure_7) {
-              closure_9(true);
+            if (closure_6) {
+              closure_8(true);
               c3 = 1;
-              if (closure_6) {
+              if (closure_5) {
                 const ParentalControlledSpendingLimit2 = tmp3(tmp27[4]).ParentalControlledSpendingLimit;
                 c1 = 2;
                 c4 = 1;
                 const obj4 = { value: ParentalControlledSpendingLimit2.updateControlledSetting(tmp3, null), done: false };
                 return obj4;
-              } else if (null != rounded) {
+              } else if (null != pendingCapAmount) {
                 const ParentalControlledSpendingLimit = tmp3(tmp27[4]).ParentalControlledSpendingLimit;
                 const obj5 = { amount: tmp16, currency: formatted };
                 c1 = 3;
@@ -156,7 +160,7 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
           }
         } else if (1 === tmp7) {
           c3 = 0;
-          closure_128_9(false);
+          closure_128_8(false);
           throw tmp27;
         } else if (2 === tmp7) {
           if (arg0 === 1) {
@@ -164,7 +168,7 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
-            closure_128_9(false);
+            closure_128_8(false);
             c4 = 3;
             const obj7 = { value, done: true };
             return obj7;
@@ -174,13 +178,13 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
           throw value;
         } else if (arg0 === 2) {
           c3 = 0;
-          closure_128_9(false);
+          closure_128_8(false);
           c4 = 3;
           const obj = { value, done: true };
           return obj;
         }
         c3 = 0;
-        closure_128_9(false);
+        closure_128_8(false);
       } catch (tmp27) {
         if (tmp4 === c3) {
           c4 = tmp2;
@@ -190,19 +194,18 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
         }
       }
     }
-  }), items4);
-  if (tmp28) {
-    tmp28 = stateFromStores1 > 0;
+  }), items3);
+  if (tmp29) {
+    tmp29 = stateFromStores1 > 0;
   }
-  if (tmp28) {
-    tmp28 = null != rounded;
+  if (tmp29) {
+    tmp29 = null != pendingCapAmount;
   }
-  if (tmp28) {
-    tmp28 = rounded <= stateFromStores1;
+  if (tmp29) {
+    tmp29 = pendingCapAmount <= stateFromStores1;
   }
-  obj4.isOverspending = tmp28;
-  obj4.canSave = tmp22;
-  obj4.isSubmitting = tmp12Result[0];
+  obj4.isOverspending = tmp29;
+  obj4.canSave = tmp23;
   obj4.renewalDate = memo1;
   obj4.monthlySpend = stateFromStores1;
   obj4.save = callback1;

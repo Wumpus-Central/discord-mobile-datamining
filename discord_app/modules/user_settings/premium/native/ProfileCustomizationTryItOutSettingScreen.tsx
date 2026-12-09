@@ -1,12 +1,12 @@
-// === Module 17931: ProfileCustomizationTryItOutSettingScreen ===
+// === Module 17955: ProfileCustomizationTryItOutSettingScreen ===
 
-// Module 17931 (ProfileCustomizationTryItOutSettingScreen)
+// Module 17955 (ProfileCustomizationTryItOutSettingScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1397 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8301 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8655 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8738 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8317 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 8671 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8754 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -18,7 +18,7 @@ const Constants = fn(1071);
 const EFFECT_ORDER = fn(1398).EFFECT_ORDER;
 const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: null, activityIndicator: null };
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj2.container = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };

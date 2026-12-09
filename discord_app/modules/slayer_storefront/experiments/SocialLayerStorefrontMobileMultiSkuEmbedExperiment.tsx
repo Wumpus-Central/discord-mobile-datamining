@@ -1,7 +1,7 @@
-// === Module 11815: SocialLayerStorefrontMobileMultiSkuEmbedExperiment ===
+// === Module 11849: SocialLayerStorefrontMobileMultiSkuEmbedExperiment ===
 
-// Module 11815 (SocialLayerStorefrontMobileMultiSkuEmbedExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 11849 (SocialLayerStorefrontMobileMultiSkuEmbedExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-10-social-layer-storefront-mobile-multi-sku-embed", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

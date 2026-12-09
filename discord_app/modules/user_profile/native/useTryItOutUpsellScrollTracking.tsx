@@ -1,7 +1,7 @@
-// === Module 16556: useTryItOutUpsellScrollTracking ===
+// === Module 16600: useTryItOutUpsellScrollTracking ===
 
-// Module 16556 (useTryItOutUpsellScrollTracking)
-import _mod1658 from "module_1658" /* 1658 */;
+// Module 16600 (useTryItOutUpsellScrollTracking)
+import _mod1659 from "module_1659" /* 1659 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,7 +11,7 @@ let result = size.fileFinishedImporting("modules/user_profile/native/useTryItOut
 export default function useTryItOutUpsellScrollTracking(arg0, arg1) {
   closure_0 = arg0;
   closure_1 = arg1;
-  const sharedValue = _mod1658.useSharedValue(true);
+  const sharedValue = _mod1659.useSharedValue(true);
   noop.useRef({ contentHeight: 0, viewportHeight: 0, tryItOutSectionHeight: 0 });
   items = [arg0, sharedValue, arg1];
   const callback = noop.useCallback((arg0) => {

@@ -1,6 +1,6 @@
-// === Module 15086: ConjureGameCapturesStore ===
+// === Module 15112: ConjureGameCapturesStore ===
 
-// Module 15086 (ConjureGameCapturesStore)
+// Module 15112 (ConjureGameCapturesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

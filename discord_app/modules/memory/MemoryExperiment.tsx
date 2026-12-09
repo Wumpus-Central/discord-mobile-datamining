@@ -1,7 +1,7 @@
-// === Module 16255: MemoryExperiment ===
+// === Module 16282: MemoryExperiment ===
 
-// Module 16255 (MemoryExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 16282 (MemoryExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2025-12-shadow-node-spike", kind: "user", defaultConfig: { enabled: false }, variations: null };

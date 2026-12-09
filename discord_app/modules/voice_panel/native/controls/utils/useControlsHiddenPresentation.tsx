@@ -1,11 +1,11 @@
-// === Module 20029: useControlsHiddenPresentation ===
+// === Module 20090: useControlsHiddenPresentation ===
 
-// Module 20029 (useControlsHiddenPresentation)
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import native from "native" /* 5250 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
+// Module 20090 (useControlsHiddenPresentation)
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import native from "native" /* 5264 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
@@ -39,8 +39,8 @@ export default function useControlsHiddenPresentation(arg0, arg1) {
   useControlsHiddenPresentationTsx1.__closure = items1;
   useControlsHiddenPresentationTsx1.__workletHash = 10191676178362;
   useControlsHiddenPresentationTsx1.__initData = tmp4;
-  const animatedProps = _mod1658.useAnimatedProps(useControlsHiddenPresentationTsx1);
-  const items2 = [closure_5, spring_spring.withSpring, tmp3, arg1, obj, cleanUp, _mod1711.scheduleOnRN];
+  const animatedProps = _mod1659.useAnimatedProps(useControlsHiddenPresentationTsx1);
+  const items2 = [closure_5, spring_spring.withSpring, tmp3, arg1, obj, cleanUp, _mod1712.scheduleOnRN];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -72,6 +72,6 @@ export default function useControlsHiddenPresentation(arg0, arg1) {
   useControlsHiddenPresentationTsx2.__closure = items3;
   useControlsHiddenPresentationTsx2.__workletHash = 14159877281811;
   useControlsHiddenPresentationTsx2.__initData = tmp10;
-  const tmpResult = _mod1658;
-  return { hiddenProps: animatedProps, hiddenStyles: _mod1658.useAnimatedStyle(useControlsHiddenPresentationTsx2) };
+  const tmpResult = _mod1659;
+  return { hiddenProps: animatedProps, hiddenStyles: _mod1659.useAnimatedStyle(useControlsHiddenPresentationTsx2) };
 };

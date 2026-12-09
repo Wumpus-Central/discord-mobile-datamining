@@ -1,24 +1,24 @@
-// === Module 5901: ToastUtils ===
+// === Module 5915: ToastUtils ===
 
-// Module 5901 (ToastUtils)
-import Constants from "Constants" /* 1071 */;
+// Module 5915 (ToastUtils)
 import util from "util" /* 1113 */;
 import v1 from "v1" /* 1271 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
-import FriendsIcon from "FriendsIcon" /* 5905 */;
-import UserPlatformIcon from "UserPlatformIcon" /* 5912 */;
-import UserMinusIcon from "UserMinusIcon" /* 5914 */;
-import LinkIcon from "LinkIcon" /* 5916 */;
-import SendMessageIcon from "SendMessageIcon" /* 5918 */;
-import CopyIcon from "CopyIcon" /* 5920 */;
-import DownloadIcon from "DownloadIcon" /* 5922 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5924 */;
-import TrashIcon from "TrashIcon" /* 5927 */;
-import ClockIcon from "ClockIcon" /* 5929 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
+import FriendsIcon from "FriendsIcon" /* 5919 */;
+import UserPlatformIcon from "UserPlatformIcon" /* 5926 */;
+import UserMinusIcon from "UserMinusIcon" /* 5928 */;
+import LinkIcon from "LinkIcon" /* 5930 */;
+import SendMessageIcon from "SendMessageIcon" /* 5932 */;
+import CopyIcon from "CopyIcon" /* 5934 */;
+import DownloadIcon from "DownloadIcon" /* 5936 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
+import TrashIcon from "TrashIcon" /* 5941 */;
+import ClockIcon from "ClockIcon" /* 5943 */;
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-const VerificationCriteria = Constants.VerificationCriteria;
+({ AbortCodes: c3, VerificationCriteria: closure_4 } = Constants);
 const result = size.fileFinishedImporting("modules/toast/native/ToastUtils.tsx");
 
 export function presentAddedFriendToast() {
@@ -40,8 +40,8 @@ export function presentFriendRequestAcceptedToast(dependencyMap) {
     stringResult = intl.formatToPlainString(util.t.b3eoD4, obj2);
   }
   const obj = ToastActionCreatorsDefault;
-  obj.open("TOAST_FRIEND_REQUEST_ACCEPTED", { text: stringResult, icon: tmp2(5910).UserPlusIcon, iconColor: "status-positive" });
-  const obj3 = { text: stringResult, icon: tmp2(5910).UserPlusIcon, iconColor: "status-positive" };
+  obj.open("TOAST_FRIEND_REQUEST_ACCEPTED", { text: stringResult, icon: tmp2(5924).UserPlusIcon, iconColor: "status-positive" });
+  const obj3 = { text: stringResult, icon: tmp2(5924).UserPlusIcon, iconColor: "status-positive" };
 }
 export function presentGameFriendRequestAcceptedToast() {
   const obj2 = { text: null, icon: null, iconColor: "status-positive" };
@@ -215,11 +215,11 @@ export function unverifiedVoiceGate(check) {
     stringResult = intl4.string(util.t.vdSOpz);
   } else if (tmp4) {
     const intl3 = util.intl;
-    const obj2 = { min: VerificationCriteria.MEMBER_AGE };
+    const obj2 = { min: constants2.MEMBER_AGE };
     stringResult = intl3.formatToPlainString(util.t.v1ktYb, obj2);
   } else if (tmp3) {
     const intl2 = util.intl;
-    const obj3 = { min: VerificationCriteria.ACCOUNT_AGE };
+    const obj3 = { min: constants2.ACCOUNT_AGE };
     stringResult = intl2.formatToPlainString(util.t.sncw41, obj3);
   } else {
     if (missingVerificationRole) {
@@ -291,6 +291,46 @@ export function roleCreateFailedToast() {
   const intl = util.intl;
   obj2.text = intl.string(util.t.hbr6Uj);
   ToastActionCreatorsDefault.open("ROLE_CREATION_FAILED", obj2);
+}
+export function presentCollectiblesPurchasesLoadFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t.XoiBXs);
+  ToastActionCreatorsDefault.open("COLLECTIBLES_PURCHASES_LOAD_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentPrivateChannelOpenFailed(body) {
+  let code;
+  if (body != null) {
+    body = body.body;
+    if (body != null) {
+      code = body.code;
+    }
+  }
+  if (code !== constants.QUARANTINED) {
+    const intl = util.intl;
+    const stringResult = intl.string(util.t["18TrKr"]);
+    const obj2 = { text: stringResult, variant: "critical" };
+    ToastActionCreatorsDefault.open("PRIVATE_CHANNEL_OPEN_FAILED", obj2);
+  }
+}
+export function presentUserNoteSaveFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t.iQTVdR);
+  ToastActionCreatorsDefault.open("USER_NOTE_SAVE_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentPinsLoadFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t.MmBKoa);
+  ToastActionCreatorsDefault.open("PINS_LOAD_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentMessagesLoadFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t["1zUvlw"]);
+  ToastActionCreatorsDefault.open("MESSAGES_LOAD_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentMessageJumpLoadFailed() {
+  const intl = util.intl;
+  const stringResult = intl.string(util.t.cI9c1r);
+  ToastActionCreatorsDefault.open("MESSAGES_LOAD_FAILED", { text: stringResult, variant: "critical" });
 }
 export function presentFailedToast(intl) {
   ToastActionCreatorsDefault.open("FAILED", { text: intl, variant: "critical" });

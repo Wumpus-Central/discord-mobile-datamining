@@ -1,12 +1,12 @@
-// === Module 19081: useMediaKeyboardConfig ===
+// === Module 19131: useMediaKeyboardConfig ===
 
-// Module 19081 (useMediaKeyboardConfig)
-import Server from "Server" /* 2122 */;
-import useUploadDisabledDefault from "useUploadDisabled" /* 13124 */;
+// Module 19131 (useMediaKeyboardConfig)
+import Server from "Server" /* 2123 */;
+import useUploadDisabledDefault from "useUploadDisabled" /* 13149 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let MediaKeyboardTarget = fn(1629).MediaKeyboardTarget;
+let MediaKeyboardTarget = fn(1630).MediaKeyboardTarget;
 const Constants = fn(1071);
 ({ ChannelTypesSets: hasOwnProperty, MAX_UPLOAD_COUNT: closure_6 } = Constants);
 const size = fn(2);
@@ -16,12 +16,12 @@ export default function useMediaKeyboardConfig(arg0) {
   ({ channel, context } = arg0);
   MediaKeyboardTarget = undefined;
   let mediaKeyboardDraftType;
-  const tmp4 = context(8393).useCanPostPollsInChannel(channel) && context.target !== MediaKeyboardTarget.COMMAND;
+  const tmp4 = context(8408).useCanPostPollsInChannel(channel) && context.target !== MediaKeyboardTarget.COMMAND;
   importDefault = tmp4;
   const tmp5 = useUploadDisabledDefault(channel);
   dependencyMap = tmp5;
-  let obj = context(8393);
-  let canStartThread = context(7721).useCanStartThread(channel);
+  let obj = context(8408);
+  let canStartThread = context(7735).useCanStartThread(channel);
   if (canStartThread) {
     const GUILD_THREADS_ONLY = mediaKeyboardDraftType.GUILD_THREADS_ONLY;
     canStartThread = !GUILD_THREADS_ONLY.has(channel.type);
@@ -32,11 +32,11 @@ export default function useMediaKeyboardConfig(arg0) {
   if (canStartThread) {
     canStartThread = !tmp;
   }
-  const tmp2Result = context(7721);
-  const tmp8 = context(12186).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
+  const tmp2Result = context(7735);
+  const tmp8 = context(12221).useIsAppLauncherEnabled(channel.id) && context.target !== MediaKeyboardTarget.COMMAND;
   MediaKeyboardTarget = tmp8;
-  const tmp2Result3 = context(12186);
-  mediaKeyboardDraftType = context(11402).getMediaKeyboardDraftType(context.target);
+  const tmp2Result3 = context(12221);
+  mediaKeyboardDraftType = context(11421).getMediaKeyboardDraftType(context.target);
   items = [context, tmp4, tmp5, mediaKeyboardDraftType, canStartThread, tmp8];
   return canStartThread.useMemo(() => {
     const target = context.target;

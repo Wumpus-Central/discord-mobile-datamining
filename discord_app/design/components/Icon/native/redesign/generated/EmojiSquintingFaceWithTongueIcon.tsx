@@ -1,9 +1,9 @@
-// === Module 17454: EmojiSquintingFaceWithTongueIcon ===
+// === Module 17476: EmojiSquintingFaceWithTongueIcon ===
 
-// Module 17454 (EmojiSquintingFaceWithTongueIcon)
+// Module 17476 (EmojiSquintingFaceWithTongueIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod17455 from "module_17455" /* 17455 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod17477 from "module_17477" /* 17477 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiSquintingFaceWithTongueIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17455, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17477, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

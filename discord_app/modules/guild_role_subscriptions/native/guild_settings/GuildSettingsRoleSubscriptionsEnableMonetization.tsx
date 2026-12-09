@@ -1,10 +1,10 @@
-// === Module 20733: GuildSettingsRoleSubscriptionsEnableMonetization ===
+// === Module 20795: GuildSettingsRoleSubscriptionsEnableMonetization ===
 
-// Module 20733 (GuildSettingsRoleSubscriptionsEnableMonetization)
-import UnavailableNoticeDefault from "UnavailableNotice" /* 18856 */;
-import PlaceholderDefault from "Placeholder" /* 20669 */;
+// Module 20795 (GuildSettingsRoleSubscriptionsEnableMonetization)
+import UnavailableNoticeDefault from "UnavailableNotice" /* 18904 */;
+import PlaceholderDefault from "Placeholder" /* 20731 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5075 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

@@ -1,104 +1,162 @@
-// === Module 7411: doGuildOnboarding ===
+// === Module 7425: doGuildOnboarding ===
 
-// Module 7411 (doGuildOnboarding)
+// Module 7425 (doGuildOnboarding)
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2027 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2028 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import _mod7413 from "module_7413" /* 7413 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7420 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 2028 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2029 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import _mod7427 from "module_7427" /* 7427 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7434 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5378 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5392 */;
 
 require = fn;
 function getBaseAnimationData() {
-  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7413)));
+  return JSON.parse(JSON.stringify(AssetJsonUtils.loadLottieJson(_mod7427)));
 }
 let closure_14 = async function _doGuildOnboarding(arg0) {
   let guildId = arg0;
   c5 = 0;
   c6 = 0;
   let iter = (async (arg0) => {
-    closure_131_1(closure_131_2[9]).hideActionSheet();
-    closure_131_1(closure_131_2[9]);
-    closure_131_1(closure_131_2[10]).popAll();
-    closure_131_1(closure_131_2[10]);
-    await closure_131_0(closure_131_2[11]).waitForGuild(guildId2);
-    if (2 === tmp5) {
-      if (arg0 === 1) {
-        c6 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c6 = 3;
-        return { value, done: true };
-      } else {
-        closure_132_1 = value;
-        const features2 = closure_132_1.features;
-        let hasItem = features2.has(closure_131_9.GUILD_ONBOARDING);
-        if (hasItem) {
-          const features = closure_132_1.features;
-          hasItem = features.has(closure_131_9.COMMUNITY);
-        }
-        if (hasItem) {
-          c5 = 3;
-          c6 = 1;
-          return { value: closure_131_0(closure_131_2[12]).maybeFetchOnboardingPrompts(guildId2), done: false };
-        }
-      }
-    } else if (3 === tmp5) {
-      if (arg0 === 1) {
-        c6 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c6 = 3;
-        return { value, done: true };
-      } else if (closure_131_7.shouldShowOnboarding(guildId2)) {
-        closure_2 = closure_131_13;
-        closure_1 = guildId2;
-        c5 = 4;
-        c6 = 1;
-        return {
-          value: (function fetchLandingAsset() {
-                const self = this;
-                const apply = closure_1_15.apply;
-                if (typeof apply === "unknown") {
-                  let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-                } else {
-                  applyArgumentsResult = apply(self, arguments);
-                }
-                return applyArgumentsResult;
-              })(closure_132_1),
-          done: false
-        };
-      }
-    } else if (4 === tmp5) {
-      if (arg0 === 1) {
-        c6 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c6 = 3;
-        return { value, done: true };
-      } else {
-        closure_2[closure_1] = value;
-        c5 = 5;
-        c6 = 1;
-        return { value: closure_131_16(closure_132_1.id), done: false };
-      }
-    } else if (arg0 === 1) {
+    if (c6 === 2) {
       c6 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c6 = 3;
-      return { value, done: true };
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp4 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_3 = tmp2;
+            closure_4 = tmp5;
+            let guildId2;
+            guildId2 = guildId.guildId;
+            closure_132_1 = undefined;
+            c5 = 1;
+            c6 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else if (1 === tmp5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_131_1(closure_131_2[9]).hideActionSheet();
+            const obj9 = closure_131_1(closure_131_2[9]);
+            closure_131_1(closure_131_2[10]).popAll();
+            const obj10 = closure_131_1(closure_131_2[10]);
+            c5 = 2;
+            c6 = 1;
+            const obj5 = { value: closure_131_0(closure_131_2[11]).waitForGuild(guildId2), done: false };
+            return obj5;
+          }
+        } else {
+          if (2 === tmp5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj7 = { value, done: true };
+              return obj7;
+            } else {
+              closure_132_1 = value;
+              const features2 = closure_132_1.features;
+              let hasItem = features2.has(closure_131_9.GUILD_ONBOARDING);
+              if (hasItem) {
+                const features = closure_132_1.features;
+                hasItem = features.has(closure_131_9.COMMUNITY);
+              }
+              if (hasItem) {
+                c5 = 3;
+                c6 = 1;
+                const obj8 = { value: closure_131_0(closure_131_2[12]).maybeFetchOnboardingPrompts(guildId2), done: false };
+                return obj8;
+              }
+            }
+          } else if (3 === tmp5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj12 = { value, done: true };
+              return obj12;
+            } else if (closure_131_7.shouldShowOnboarding(guildId2)) {
+              closure_2 = closure_131_13;
+              closure_1 = guildId2;
+              c5 = 4;
+              c6 = 1;
+              const obj13 = {
+                value: (function fetchLandingAsset() {
+                            const self = this;
+                            const apply = closure_1_15.apply;
+                            if (typeof apply === "unknown") {
+                              let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+                            } else {
+                              applyArgumentsResult = apply(self, arguments);
+                            }
+                            return applyArgumentsResult;
+                          })(closure_132_1),
+                done: false
+              };
+              return obj13;
+            }
+          } else if (4 === tmp5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj14 = { value, done: true };
+              return obj14;
+            } else {
+              closure_2[closure_1] = value;
+              c5 = 5;
+              c6 = 1;
+              const obj15 = { value: closure_131_16(closure_132_1.id), done: false };
+              return obj15;
+            }
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj = { value, done: true };
+            return obj;
+          }
+          c6 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp42) {
+        c6 = tmp;
+        throw tmp42;
+      }
     }
-    await "JSON";
-    closure_3 = tmp2;
-    guildId2 = guildId.guildId;
-    return "formatToPlainString";
   })();
   iter.next();
   return iter;
@@ -226,7 +284,7 @@ function openAndWaitForOnboarding(guildId) {
       landingAnimation: dependencyMap[guildId],
       isFirstOpen: true
     };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7569, dependencyMap.paths), {
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7583, dependencyMap.paths), {
       guildId,
       backShouldLeaveGuild: true,
       onFinish() {
@@ -240,7 +298,7 @@ function openAndWaitForOnboarding(guildId) {
         const obj = closure_0(dependencyMap[21]);
       }
     });
-    const pushLazyResult = ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7569, dependencyMap.paths), {
+    const pushLazyResult = ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7583, dependencyMap.paths), {
       guildId,
       backShouldLeaveGuild: true,
       onFinish() {
@@ -252,7 +310,7 @@ function openAndWaitForOnboarding(guildId) {
   });
 }
 const Image = fn(17).Image;
-let closure_8 = fn(7412).GUILD_ONBOARDING_MODAL_KEY;
+let closure_8 = fn(7426).GUILD_ONBOARDING_MODAL_KEY;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_9, Routes: closure_10 } = Constants);
 let closure_12 = {};

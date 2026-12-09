@@ -1,12 +1,12 @@
-// === Module 17208: QuestCardPreview ===
+// === Module 17219: QuestCardPreview ===
 
-// Module 17208 (QuestCardPreview)
+// Module 17219 (QuestCardPreview)
 import jsxProd from "jsxProd" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import QuestTypes from "QuestTypes" /* 6058 */;
-import QuestCard from "QuestCard" /* 17120 */;
-import MobileQuestPreviewContainerDefault from "MobileQuestPreviewContainer" /* 17209 */;
+import QuestTypes from "QuestTypes" /* 6072 */;
+import QuestCard from "QuestCard" /* 17131 */;
+import MobileQuestPreviewContainerDefault from "MobileQuestPreviewContainer" /* 17220 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
@@ -14,10 +14,10 @@ const result = size.fileFinishedImporting("modules/user_settings/quests/native/Q
 
 export function QuestCardPreview(quest) {
   quest = quest.quest;
-  return jsx(quest(14506).QuestContentImpressionTrackerNative, {
+  return jsx(quest(14531).QuestContentImpressionTrackerNative, {
     questOrQuests: quest,
-    questContent: quest(6058).QuestContent.INTERNAL_PREVIEW_TOOL,
-    sourceQuestContent: quest(6058).QuestContent.INTERNAL_PREVIEW_TOOL,
+    questContent: quest(6072).QuestContent.INTERNAL_PREVIEW_TOOL,
+    sourceQuestContent: quest(6072).QuestContent.INTERNAL_PREVIEW_TOOL,
     trackGuildAndChannelMetadata: false,
     children() {
       const obj = { title: null, children: null };

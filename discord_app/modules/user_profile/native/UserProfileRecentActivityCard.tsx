@@ -1,27 +1,28 @@
-// === Module 15817: UserProfileRecentActivityCard ===
+// === Module 15844: UserProfileRecentActivityCard ===
 
-// Module 15817 (UserProfileRecentActivityCard)
+// Module 15844 (UserProfileRecentActivityCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import StringUtils from "StringUtils" /* 2158 */;
-import shared from "shared" /* 5196 */;
-import native from "native" /* 5250 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import Pressables from "Pressables" /* 6812 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7613 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8160 */;
-import utils from "utils" /* 8638 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8746 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9336 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9345 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 15690 */;
-import BadgesAll from "Badges" /* 15701 */;
-import TrendingType from "TrendingType" /* 15706 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 15713 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 15714 */;
+import StringUtils from "StringUtils" /* 2159 */;
+import shared from "shared" /* 5211 */;
+import native from "native" /* 5264 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import Pressables from "Pressables" /* 6826 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7627 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8176 */;
+import utils from "utils" /* 8653 */;
+import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8656 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8762 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9352 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9361 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 15719 */;
+import BadgesAll from "Badges" /* 15730 */;
+import TrendingType from "TrendingType" /* 15735 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 15742 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 15743 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -69,8 +70,8 @@ let obj = {
     return true;
   }
 };
-items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8638).isEntryNew };
-let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8638).isEntryNew };
+items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8653).isEntryNew };
+let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8653).isEntryNew };
 items[2] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {
@@ -128,7 +129,7 @@ items[5] = {
     return tmp3;
   }
 };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj7 = { body: null, content: null, imageContainer: null, imageAspectRatio: null, posterImageAspectRatio: null, largeImage: null, smallImageBackground: null, smallImage: null, badges: null, badgeCell: null };
 let obj6 = {
   Badge: BadgesAll.MarathonBadge,
@@ -289,16 +290,28 @@ export default function UserProfileRecentActivityCard(style) {
         if (first != null) {
           media = first.media;
         }
+        let media_type;
+        if (media != null) {
+          media_type = media.media_type;
+        }
         let title1;
         if (media != null) {
           title1 = media.title;
         }
         const obj6 = { title: title1, subtitle: null };
-        let name;
-        if (media != null) {
-          const first1 = media.artists[0];
-          if (first1 != null) {
-            name = first1.name;
+        if (media_type === ContentInventoryListenedMediaType.ContentInventoryListenedMediaType.PODCAST) {
+          let parent_title;
+          if (media != null) {
+            parent_title = media.parent_title;
+          }
+          let name = parent_title;
+        } else if (media != null) {
+          const artists = media.artists;
+          if (artists != null) {
+            const first1 = artists[0];
+            if (first1 != null) {
+              name = first1.name;
+            }
           }
         }
         obj6.subtitle = name;
@@ -308,7 +321,7 @@ export default function UserProfileRecentActivityCard(style) {
           const obj7 = { title: entry.extra.activity_name };
           obj8 = obj7;
         } else {
-          obj8 = { title: "isArray" };
+          obj8 = { title: "guild" };
         }
         tmpResult6 = ContentInventoryTypes;
       }
@@ -325,9 +338,9 @@ export default function UserProfileRecentActivityCard(style) {
   if (subtitle != null) {
     trimmed = subtitle.trim();
   }
-  const tmp20 = timestampProducer(closure_12, { entry, largeImage, smallImage, title: str, subtitle: trimmed, style: style.style });
+  const tmp21 = timestampProducer(closure_12, { entry, largeImage, smallImage, title: str, subtitle: trimmed, style: style.style });
   const obj9 = { value: analyticsLocations, children: null };
-  let tmp19Result = tmp20;
+  let tmp20Result = tmp21;
   if (null != tmp4ResultResult) {
     const obj10 = { onPress: callback, accessibilityRole: "button", accessibilityLabel: null, children: null };
     const intl = util.intl;
@@ -336,9 +349,9 @@ export default function UserProfileRecentActivityCard(style) {
     }
     const obj11 = { gameName: str };
     obj10.accessibilityLabel = intl.formatToPlainString(util.t["9sZWVp"], obj11);
-    obj10.children = tmp20;
-    tmp19Result = timestampProducer(Pressables.PressableOpacity, obj10);
+    obj10.children = tmp21;
+    tmp20Result = timestampProducer(Pressables.PressableOpacity, obj10);
   }
-  obj9.children = tmp19Result;
+  obj9.children = tmp20Result;
   return timestampProducer(useAnalyticsLocations.AnalyticsLocationProvider, obj9);
 };

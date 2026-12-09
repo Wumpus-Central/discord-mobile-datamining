@@ -1,13 +1,15 @@
-// === Module 12063: useInvitableGameOrganizations ===
+// === Module 12098: useInvitableGameOrganizations ===
 
-// Module 12063 (useInvitableGameOrganizations)
+// Module 12098 (useInvitableGameOrganizations)
 import DurationsDefault from "Durations" /* 1088 */;
-import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12061 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12065 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12066 */;
+import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12096 */;
+import useCanInviteToLinkedGameOrganizationDefault from "useCanInviteToLinkedGameOrganization" /* 12097 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12100 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12101 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12064 */;
+import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12099 */;
 
+let closure_4 = [];
 const initialize = fn(504);
 const obj2 = {
   getQueryId: fn(1071).QueryIds.INVITABLE_GAME_ORGANIZATIONS,
@@ -84,3 +86,16 @@ export default function useInvitableGameOrganizations(arg0) {
   return fetchStore(useCanInviteGuildIdsDefault(arg0));
 };
 export const useInvitableGameOrganizationsFetch = fetchStore;
+export function useIsLinkedGameOrganizationInvitable(guild, guild_action_sheet) {
+  let tmp = useCanInviteToLinkedGameOrganizationDefault(guild, guild_action_sheet);
+  let tmp2 = useCanInviteGuildIdsDefault(guild_action_sheet);
+  if (!tmp) {
+    tmp2 = closure_4;
+  }
+  const data = fetchStore(tmp2).data;
+  if (tmp) {
+    tmp = null == data || data.some((organization) => organization.organization.guildId === guild.id);
+    const tmp5 = null == data || data.some((organization) => organization.organization.guildId === guild.id);
+  }
+  return tmp;
+}

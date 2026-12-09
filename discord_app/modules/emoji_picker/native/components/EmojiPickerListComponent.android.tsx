@@ -1,29 +1,29 @@
-// === Module 11064: EmojiPickerListComponent ===
+// === Module 11083: EmojiPickerListComponent ===
 
-// Module 11064 (EmojiPickerListComponent)
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5135 */;
-import PortalToNativeViewDefault from "PortalToNativeView" /* 7387 */;
-import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11054 */;
-import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11065 */;
+// Module 11083 (EmojiPickerListComponent)
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5150 */;
+import PortalToNativeViewDefault from "PortalToNativeView" /* 7401 */;
+import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11073 */;
+import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11084 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6067 */;
-import module_1658 from "module_1658" /* 1658 */;
+import EmojiStore from "EmojiStore" /* 6081 */;
+import module_1659 from "module_1659" /* 1659 */;
 
 const require = globalThis.__r;
 const EmojiPickerNativeComponentDefault = EmojiPickerNativeComponent2;
 
 require = fn;
-const EmojiCategoryTypes = fn(6070).EmojiCategoryTypes;
-const IMAGE_SIZE = fn(11032).IMAGE_SIZE;
+const EmojiCategoryTypes = fn(6084).EmojiCategoryTypes;
+const IMAGE_SIZE = fn(11051).IMAGE_SIZE;
 const PADDING_VERTICAL = fn(1229).PADDING_VERTICAL;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_11 = createStyles.createStyles({ container: { flex: 1 } });
-const EmojiPickerNativeComponent = module_1658.createAnimatedComponent(EmojiPickerNativeComponentDefault);
-const BottomSheetModal = fn(6942);
-let closure_12 = BottomSheetModal.createBottomSheetScrollableComponent(fn(6942).SCROLLABLE_TYPE.SCROLLVIEW, EmojiPickerNativeComponent);
-const MetaQuestUtils = fn(1630);
+const EmojiPickerNativeComponent = module_1659.createAnimatedComponent(EmojiPickerNativeComponentDefault);
+const BottomSheetModal = fn(6956);
+let closure_12 = BottomSheetModal.createBottomSheetScrollableComponent(fn(6956).SCROLLABLE_TYPE.SCROLLVIEW, EmojiPickerNativeComponent);
+const MetaQuestUtils = fn(1631);
 let closure_13 = MetaQuestUtils.isMetaQuest();
 let closure_14 = { code: "(function EmojiPickerListComponentAndroidTsx1(){let[bottomSheetIndex]=this.__closure;return bottomSheetIndex.get();})" };
 let closure_15 = { code: "(function EmojiPickerListComponentAndroidTsx2(index){let[inPortalKeyboard,IS_META_QUEST,scheduleOnRN,scrollingEnabled]=this.__closure;if(!inPortalKeyboard||index<0||IS_META_QUEST){return;}if(index===0){scheduleOnRN(scrollingEnabled,false);}else if(index===1){scheduleOnRN(scrollingEnabled,true);}})" };
@@ -78,7 +78,7 @@ export default function EmojiPickerListComponent(analyticsLocations) {
   EmojiPickerListComponentAndroidTsx1.__closure = items2;
   EmojiPickerListComponentAndroidTsx1.__workletHash = 7865271848533;
   EmojiPickerListComponentAndroidTsx1.__initData = tmp7;
-  const items3 = [closure_15, inPortalKeyboard, closure_13, tmp5(1711).scheduleOnRN, callback];
+  const items3 = [closure_15, inPortalKeyboard, closure_13, tmp5(1712).scheduleOnRN, callback];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -118,7 +118,7 @@ export default function EmojiPickerListComponent(analyticsLocations) {
   EmojiPickerListComponentAndroidTsx2.__closure = items4;
   EmojiPickerListComponentAndroidTsx2.__workletHash = 15639036497539;
   EmojiPickerListComponentAndroidTsx2.__initData = tmp9;
-  const animatedReaction = require("module_1658").useAnimatedReaction(EmojiPickerListComponentAndroidTsx1, EmojiPickerListComponentAndroidTsx2);
+  const animatedReaction = require("module_1659").useAnimatedReaction(EmojiPickerListComponentAndroidTsx1, EmojiPickerListComponentAndroidTsx2);
   const items5 = [guildId];
   callback1 = obj.useCallback((emojiId) => {
     emojiId = emojiId.emojiId;
@@ -171,7 +171,7 @@ export default function EmojiPickerListComponent(analyticsLocations) {
     }
   }));
   const items10 = [animateEmoji];
-  let obj2 = require("module_1658");
+  let obj2 = require("module_1659");
   const items11 = [guildId, analyticsLocations, useTier0UpsellContent, data.hasSearchUpsell];
   const obj3 = { config: noop.useMemo(() => ({ animateEmoji, scrollFastOptimizationEnabled: true, scrollFastVelocity: 8000, disableAnimationsOnScroll: true }), items10), emojiData: data, emojiMargin: onShowNitroUpsell, emojiSize: onLongPressEmoji, onPressEmoji: callback2, onLongPressEmoji: callback3, onStickyHeaderRender: callback4, onShowNitroUpsell: callback5, paddingTop, paddingBottom, useTier0UpsellContent, ref: ref1, style: tmp.container };
   const obj4 = { children: null };

@@ -1,17 +1,17 @@
-// === Module 10915: NotificationProgress ===
+// === Module 10933: NotificationProgress ===
 
-// Module 10915 (NotificationProgress)
+// Module 10933 (NotificationProgress)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
+import _mod1659 from "module_1659" /* 1659 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { progress: { borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, height: 4 }, progressContainerBottom: { width: "100%", position: "absolute", bottom: -1 } };
 let closure_7 = createStyles.createStyles(obj2);
 let closure_8 = { code: "(function NotificationProgressTsx1(){let[percent,width]=this.__closure;const percentRemaining=(typeof percent==='number'?percent:percent.get())/100;return{transform:[{translateX:-width+width*percentRemaining}]};})" };
@@ -47,10 +47,10 @@ export default function NotificationProgress(percent) {
   NotificationProgressTsx1.__workletHash = 14085017050901;
   NotificationProgressTsx1.__initData = tmp6;
   let obj2 = { onLayout: callback, style: tmp.progressContainerBottom, children: null };
-  const animatedStyle = _mod1658.useAnimatedStyle(NotificationProgressTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(NotificationProgressTsx1);
   const obj3 = { style: null };
   const items2 = [tmp.progress, animatedStyle];
   obj3.style = items2;
-  obj2.children = jsx(_modDef1658.View, { style: null });
+  obj2.children = jsx(_modDef1659.View, { style: null });
   return <View onLayout={callback} style={tmp.progressContainerBottom}>{null}</View>;
 };

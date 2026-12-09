@@ -1,29 +1,29 @@
-// === Module 17304: SettingsVoiceScreen ===
+// === Module 17319: SettingsVoiceScreen ===
 
-// Module 17304 (SettingsVoiceScreen)
+// Module 17319 (SettingsVoiceScreen)
 import util from "util" /* 1113 */;
-import shared from "shared" /* 5196 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import useThemeDefault from "useTheme" /* 5999 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
-import KrispLogo2 from "KrispLogo" /* 14390 */;
-import _modDef14391 from "module_14391" /* 14391 */;
-import _modDef14392 from "module_14392" /* 14392 */;
-import SettingLayoutDefault from "SettingLayout" /* 16620 */;
+import shared from "shared" /* 5211 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
+import KrispLogo2 from "KrispLogo" /* 14414 */;
+import _modDef14415 from "module_14415" /* 14415 */;
+import _modDef14416 from "module_14416" /* 14416 */;
+import SettingLayoutDefault from "SettingLayout" /* 16655 */;
 import noop from "module_19" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import HelpdeskUtils from "HelpdeskUtils" /* 2194 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import HelpdeskUtils from "HelpdeskUtils" /* 2195 */;
 
 require = fn;
 function KrispLogo() {
   const tmp = closure_12();
   const tmp4 = useThemeDefault();
   if (obj.isThemeLight(tmp4)) {
-    let tmp2Result = _modDef14391;
+    let tmp2Result = _modDef14415;
   } else {
-    tmp2Result = _modDef14392;
+    tmp2Result = _modDef14416;
   }
   const obj2 = { style: tmp.krisp, children: null };
   const obj3 = { style: tmp.logo, source: tmp2Result, accessibilityLabel: null };
@@ -60,12 +60,12 @@ function SystemProcessingSubLabel() {
   return tmp3;
 }
 const View = fn(17).View;
-const MobileUserSettings = fn(8424).MobileUserSettings;
+const MobileUserSettings = fn(8439).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let closure_11 = "" + HelpdeskUtils.getArticleURL(HelpdeskArticles.VOICE_VIDEO_TROUBLESHOOTING) + "?utm_source=discord&utm_medium=blog&utm_campaign=2020-06_help-voice-video&utm_content=--t%3Apm";
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_12 = createStyles.createStyles({ krisp: { marginTop: 8, flexDirection: "row", alignItems: "center" }, logo: { marginRight: 8, height: 30, width: 67 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/voice/native/SettingsVoiceScreen.tsx");

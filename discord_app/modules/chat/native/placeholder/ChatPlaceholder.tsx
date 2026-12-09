@@ -1,23 +1,23 @@
-// === Module 13578: ChatPlaceholder ===
+// === Module 13602: ChatPlaceholder ===
 
-// Module 13578 (ChatPlaceholder)
+// Module 13602 (ChatPlaceholder)
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6651 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7299 */;
-import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 13579 */;
-import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 13580 */;
-import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 13581 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6665 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7313 */;
+import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 13603 */;
+import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 13604 */;
+import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 13605 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(9875).useChatInputContainerHeight;
+let closure_4 = fn(9891).useChatInputContainerHeight;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { placeholder: null };
 const obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);
@@ -55,7 +55,7 @@ export default noop.memo(function ChatPlaceholder(screenIndex) {
   ChatPlaceholderTsx1.__workletHash = 13868441581206;
   ChatPlaceholderTsx1.__initData = tmp8;
   _require = undefined;
-  const animatedStyle = require("module_1658").useAnimatedStyle(ChatPlaceholderTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(ChatPlaceholderTsx1);
   _require = callback.useRef([]);
   callback = callback.useCallback((arg0) => {
     let tmp2 = ref.current[arg0];
@@ -69,7 +69,7 @@ export default noop.memo(function ChatPlaceholder(screenIndex) {
     return tmp2;
   }, []);
   const items2 = [height, sum, tmp2, callback];
-  let obj = require("module_1658");
+  let obj = require("module_1659");
   const memo = callback.useMemo(() => {
     let diff;
     items = [];
@@ -89,5 +89,5 @@ export default noop.memo(function ChatPlaceholder(screenIndex) {
   const obj2 = { style: null, pointerEvents: "none", children: memo };
   const items3 = [tmp.placeholder, animatedStyle, useChatPlaceholderAnimatedStylesDefault({ visible: true, animated: true })];
   obj2.style = items3;
-  return jsx(_modDef1658.View, { style: null, pointerEvents: "none", children: memo });
+  return jsx(_modDef1659.View, { style: null, pointerEvents: "none", children: memo });
 });

@@ -1,31 +1,31 @@
-// === Module 17009: BountiesModalTimer ===
+// === Module 17047: BountiesModalTimer ===
 
-// Module 17009 (BountiesModalTimer)
+// Module 17047 (BountiesModalTimer)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const module_1658 = _mod1658;
+const module_1659 = _mod1659;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let c7 = "#2ECC71";
-let result = (fn(5730).SMALL_BUTTON_HEIGHT - 4) / 2;
+let result = (fn(5744).SMALL_BUTTON_HEIGHT - 4) / 2;
 const strokeDasharray = 2 * Math.PI * result;
-const Easing = fn(1658).Easing;
+const Easing = fn(1659).Easing;
 let closure_10 = Easing.bezier(0.15, 0.21, 0.58, 1);
-const Easing2 = fn(1658).Easing;
+const Easing2 = fn(1659).Easing;
 let closure_11 = Easing2.bezier(0.61, 0, 0.58, 1);
-const Easing3 = fn(1658).Easing;
+const Easing3 = fn(1659).Easing;
 let closure_12 = Easing3.bezier(0.42, 0, 0.58, 1);
-let closure_13 = module_1658.createAnimatedComponent(fn(8048).Circle);
-const createStyles = fn(5189);
+let closure_13 = module_1659.createAnimatedComponent(fn(8062).Circle);
+const createStyles = fn(5204);
 let obj = { progress: null, ring: null, trackPath: null, countdownText: null, checkmarkLayer: null, checkmarkBackground: null, checkmarkIcon: null };
-let size = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.round, width: fn(5730).SMALL_BUTTON_HEIGHT, height: fn(5730).SMALL_BUTTON_HEIGHT };
+let size = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.round, width: fn(5744).SMALL_BUTTON_HEIGHT, height: fn(5744).SMALL_BUTTON_HEIGHT };
 obj.progress = size;
 let obj3 = { position: "absolute", transform: null };
 let items = [{ rotate: "-90deg" }];
@@ -78,11 +78,11 @@ export default function BountiesModalTimer(arg0) {
       num2 = diff;
     }
   }
-  sharedValue = require("module_1658").useSharedValue(num2);
-  let obj = require("module_1658");
-  sharedValue1 = require("module_1658").useSharedValue(0);
-  let obj2 = require("module_1658");
-  sharedValue2 = require("module_1658").useSharedValue(0);
+  sharedValue = require("module_1659").useSharedValue(num2);
+  let obj = require("module_1659");
+  sharedValue1 = require("module_1659").useSharedValue(0);
+  let obj2 = require("module_1659");
+  sharedValue2 = require("module_1659").useSharedValue(0);
   items = [sharedValue, num2];
   const effect = sharedValue1.useEffect(() => {
     const result = sharedValue.set(timing_timing.withTiming(c1, { duration: 500 }, "animate-always"));
@@ -95,14 +95,14 @@ export default function BountiesModalTimer(arg0) {
     let withDelay = sharedValue1.set;
     if (c0) {
       if (ref.current) {
-        const obj = _mod1658;
+        const obj = _mod1659;
         const obj3 = { duration: 267, easing };
         const withTimingResult = timing_timing.withTiming(1.65, obj3);
         const obj5 = { duration: 233, easing: easing2 };
         withDelay(obj.withSequence(withTimingResult, timing_timing.withTiming(1, obj5)));
-        tmp = _mod1658;
+        tmp = _mod1659;
         withDelay = tmp.withDelay;
-        const obj6 = _mod1658;
+        const obj6 = _mod1659;
         const obj8 = { duration: 167, easing: easing3 };
         const withTimingResult1 = timing_timing.withTiming(1.25, obj8);
         const obj10 = { duration: 333, easing: easing3 };
@@ -116,7 +116,7 @@ export default function BountiesModalTimer(arg0) {
       const result2 = sharedValue2.set(0);
     }
   }, items1);
-  let obj3 = require("module_1658");
+  let obj3 = require("module_1659");
   const items2 = [closure_15, strokeDasharray, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -131,8 +131,8 @@ export default function BountiesModalTimer(arg0) {
   BountiesModalTimerTsx1.__closure = items3;
   BountiesModalTimerTsx1.__workletHash = 1981431490589;
   BountiesModalTimerTsx1.__initData = tmp13;
-  const animatedProps = require("module_1658").useAnimatedProps(BountiesModalTimerTsx1);
-  let obj4 = require("module_1658");
+  const animatedProps = require("module_1659").useAnimatedProps(BountiesModalTimerTsx1);
+  let obj4 = require("module_1659");
   const items4 = [closure_16, sharedValue1];
   _require = undefined;
   [tmp17, tmp18] = items4;
@@ -150,8 +150,8 @@ export default function BountiesModalTimer(arg0) {
   BountiesModalTimerTsx2.__closure = items5;
   BountiesModalTimerTsx2.__workletHash = 3015849196897;
   BountiesModalTimerTsx2.__initData = tmp17;
-  const animatedStyle = require("module_1658").useAnimatedStyle(BountiesModalTimerTsx2);
-  const tmp5Result = require("module_1658");
+  const animatedStyle = require("module_1659").useAnimatedStyle(BountiesModalTimerTsx2);
+  const tmp5Result = require("module_1659");
   const items6 = [closure_17, sharedValue2];
   _require = undefined;
   [tmp20, tmp21] = items6;
@@ -170,9 +170,9 @@ export default function BountiesModalTimer(arg0) {
   BountiesModalTimerTsx3.__workletHash = 10659255628480;
   BountiesModalTimerTsx3.__initData = tmp20;
   let obj5 = { style: tmp.progress, children: null };
-  const animatedStyle1 = require("module_1658").useAnimatedStyle(BountiesModalTimerTsx3);
+  const animatedStyle1 = require("module_1659").useAnimatedStyle(BountiesModalTimerTsx3);
   const size = { height: null, width: null, style: null, children: null };
-  const tmp5Result2 = require("module_1658");
+  const tmp5Result2 = require("module_1659");
   size.height = require("ButtonConstants").SMALL_BUTTON_HEIGHT;
   size.width = require("ButtonConstants").SMALL_BUTTON_HEIGHT;
   size.style = tmp.ring;
@@ -191,14 +191,14 @@ export default function BountiesModalTimer(arg0) {
   let obj9 = { style: null, children: ref(sharedValue2, { style: tmp.checkmarkBackground }) };
   const items10 = [tmp.checkmarkLayer, animatedStyle];
   obj9.style = items10;
-  items9[2] = ref(require("module_1658").View, obj9);
+  items9[2] = ref(require("module_1659").View, obj9);
   const obj11 = { style: null, children: null };
   const items11 = [tmp.checkmarkLayer, animatedStyle1];
   obj11.style = items11;
   let obj10 = { style: tmp.checkmarkBackground };
   let obj7 = { cx: require("ButtonConstants").SMALL_BUTTON_HEIGHT / 2, cy: require("ButtonConstants").SMALL_BUTTON_HEIGHT / 2, r, fill: "none", stroke, strokeWidth: 4, strokeDasharray, strokeLinecap: "round", animatedProps };
   obj11.children = ref(require("CheckmarkSmallBoldIcon").CheckmarkSmallBoldIcon, { size: "custom", color: require("native").colors.CONTROL_OVERLAY_PRIMARY_TEXT_DEFAULT, style: tmp.checkmarkIcon });
-  items9[3] = ref(require("module_1658").View, obj11);
+  items9[3] = ref(require("module_1659").View, obj11);
   obj5.children = items9;
   return closure_6(sharedValue2, obj5);
 };

@@ -1,6 +1,6 @@
-// === Module 5058: guildIncidentsSerialization ===
+// === Module 5073: guildIncidentsSerialization ===
 
-// Module 5058 (guildIncidentsSerialization)
+// Module 5073 (guildIncidentsSerialization)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_antiraid/guildIncidentsSerialization.tsx");

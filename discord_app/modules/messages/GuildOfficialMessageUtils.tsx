@@ -1,15 +1,15 @@
-// === Module 7719: GuildOfficialMessageUtils ===
+// === Module 7733: GuildOfficialMessageUtils ===
 
-// Module 7719 (GuildOfficialMessageUtils)
+// Module 7733 (GuildOfficialMessageUtils)
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import ColorUtils from "ColorUtils" /* 5186 */;
-import shared from "shared" /* 5196 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6575 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7720 */;
-import ThreadHooks from "ThreadHooks" /* 7721 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import ColorUtils from "ColorUtils" /* 5201 */;
+import shared from "shared" /* 5211 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6589 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7734 */;
+import ThreadHooks from "ThreadHooks" /* 7735 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 
 const require = globalThis.__r;
 
@@ -45,7 +45,7 @@ function useCanManageGuildOfficialMessages(guild_id, channel, location) {
   }
   return enabled;
 }
-let closure_5 = fn(5194).GUILD_OFFICIAL_HIGHLIGHT_ALPHA;
+let closure_5 = fn(5209).GUILD_OFFICIAL_HIGHLIGHT_ALPHA;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_6, GuildFeatures: metroImportDefault, MessageFlags: closure_8, Permissions: closure_9 } = Constants);
 const size = fn(2);

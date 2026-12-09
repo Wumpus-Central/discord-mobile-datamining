@@ -1,9 +1,9 @@
-// === Module 18660: MobilePhoneXIcon ===
+// === Module 18689: MobilePhoneXIcon ===
 
-// Module 18660 (MobilePhoneXIcon)
+// Module 18689 (MobilePhoneXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod18661 from "module_18661" /* 18661 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod18690 from "module_18690" /* 18690 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MobilePhoneXIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18661, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18690, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

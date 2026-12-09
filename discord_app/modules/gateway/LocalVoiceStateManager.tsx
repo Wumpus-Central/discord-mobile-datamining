@@ -1,25 +1,25 @@
-// === Module 15508: LocalVoiceStateManager ===
+// === Module 15534: LocalVoiceStateManager ===
 
-// Module 15508 (LocalVoiceStateManager)
+// Module 15534 (LocalVoiceStateManager)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
-import isClipsEnabled from "isClipsEnabled" /* 15454 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15509 */;
-import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15511 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5766 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5590 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5786 */;
+import isClipsEnabled from "isClipsEnabled" /* 15480 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15535 */;
+import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15537 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5780 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5604 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCRegionStore from "RTCRegionStore" /* 5495 */;
-import StateManager from "StateManager" /* 15506 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCRegionStore from "RTCRegionStore" /* 5509 */;
+import StateManager from "StateManager" /* 15532 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, VoiceFlags: closure_10 } = Constants);
-const StreamTypes = fn(5768).StreamTypes;
+const StreamTypes = fn(5782).StreamTypes;
 class LocalVoiceStateManager extends tmp3 {
   constructor(arg0) {
     tmp = new LocalVoiceStateManager(new.target);

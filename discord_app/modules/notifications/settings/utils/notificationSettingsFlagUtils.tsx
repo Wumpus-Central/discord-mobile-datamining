@@ -1,6 +1,6 @@
-// === Module 10905: notificationSettingsFlagUtils ===
+// === Module 10923: notificationSettingsFlagUtils ===
 
-// Module 10905 (notificationSettingsFlagUtils)
+// Module 10923 (notificationSettingsFlagUtils)
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;

@@ -1,8 +1,8 @@
-// === Module 19615: useVoiceChannelApp ===
+// === Module 19667: useVoiceChannelApp ===
 
-// Module 19615 (useVoiceChannelApp)
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+// Module 19667 (useVoiceChannelApp)
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 
 const require = globalThis.__r;
 

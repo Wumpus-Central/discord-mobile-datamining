@@ -1,9 +1,9 @@
-// === Module 9501: ImprovedMobileShopLoadingExperiment ===
+// === Module 9517: ImprovedMobileShopLoadingExperiment ===
 
-// Module 9501 (ImprovedMobileShopLoadingExperiment)
+// Module 9517 (ImprovedMobileShopLoadingExperiment)
 import noop from "module_19" /* 19 */;
 
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1453);
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2026-09-improved-mobile-shop-loading", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });
 const context = noop.createContext(false);
 const size = fn(2);

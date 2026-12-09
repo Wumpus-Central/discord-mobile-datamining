@@ -1,21 +1,21 @@
-// === Module 15172: SubscribeModalSuccessAlert ===
+// === Module 15197: SubscribeModalSuccessAlert ===
 
-// Module 15172 (SubscribeModalSuccessAlert)
+// Module 15197 (SubscribeModalSuccessAlert)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import common_AlertDefault from "common/Alert" /* 5743 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import useThemeDefault from "useTheme" /* 5999 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6042 */;
-import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15173 */;
-import _mod15174 from "module_15174" /* 15174 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import common_AlertDefault from "common/Alert" /* 5757 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6056 */;
+import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15198 */;
+import _mod15199 from "module_15199" /* 15199 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5075 */;
 
 require = fn;
 class PremiumPaymentGuildAnimation {
@@ -29,10 +29,10 @@ class PremiumPaymentGuildAnimation {
   }
 }
 const View = fn(17).View;
-const Gradients = fn(5992).Gradients;
+const Gradients = fn(6006).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { wrapper: { paddingHorizontal: 24, paddingBottom: 16, paddingTop: 4, alignItems: "stretch" }, animation: { width: "auto", height: 112, alignSelf: "center" }, text: { lineHeight: 18, textAlign: "center" }, activated: { padding: 2, borderRadius: nativeDefault.radii.xs, marginTop: 8 }, activatedBackground: null, activatedImage: null, successInfo: null };
 let obj3 = { padding: 2, borderRadius: nativeDefault.radii.xs, marginTop: 8 };
 obj2.activatedBackground = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingVertical: 12, paddingHorizontal: 20, alignItems: "center" };
@@ -72,8 +72,8 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const intl = util.intl;
   obj2.confirmText = intl.string(util.t.YKxJCI);
   obj2.onConfirm = function onConfirm() {
-    closure_1(5619).close();
-    const obj = closure_1(5619);
+    closure_1(5633).close();
+    const obj = closure_1(5633);
     BoostingActionCreators.closeApplyBoostModal();
   };
   const items1 = [
@@ -111,9 +111,9 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const tmp14 = LinearGradientDefault;
   const tmp15 = FastImageDefault;
   if (tmp2Result.isThemeLight(tmp9)) {
-    let tmp8Result = tmp8(15175);
+    let tmp8Result = tmp8(15200);
   } else {
-    tmp8Result = tmp8(15176);
+    tmp8Result = tmp8(15201);
   }
   obj6.source = tmp8Result;
   obj5.children = closure_8(tmp15, obj6);

@@ -1,9 +1,9 @@
-// === Module 9819: AppStoreOverlayStarRating ===
+// === Module 9835: AppStoreOverlayStarRating ===
 
-// Module 9819 (AppStoreOverlayStarRating)
+// Module 9835 (AppStoreOverlayStarRating)
 import nativeDefault from "native" /* 575 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9820 */;
-import StarIcon from "StarIcon" /* 9822 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9836 */;
+import StarIcon from "StarIcon" /* 9838 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -30,7 +30,7 @@ function FractionalStar(fillAmount) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 const obj2 = { row: { flexDirection: "row", alignItems: "center", gap: 2 }, star: null, starIcon: null, starFillMask: null };
 let size = { width: nativeDefault.space.PX_10, height: nativeDefault.space.PX_10, position: "relative" };
 obj2.star = size;

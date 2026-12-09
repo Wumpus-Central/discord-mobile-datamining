@@ -1,10 +1,10 @@
-// === Module 12054: Modal ===
+// === Module 12089: Modal ===
 
-// Module 12054 (Modal)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
-import Navigator from "Navigator" /* 7315 */;
-import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7317 */;
+// Module 12089 (Modal)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
+import Navigator from "Navigator" /* 7329 */;
+import NavigatorBackgroundContext from "NavigatorBackgroundContext" /* 7331 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

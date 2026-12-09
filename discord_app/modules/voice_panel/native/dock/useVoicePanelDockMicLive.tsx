@@ -1,9 +1,9 @@
-// === Module 18714: useVoicePanelDockMicLive ===
+// === Module 18762: useVoicePanelDockMicLive ===
 
-// Module 18714 (useVoicePanelDockMicLive)
-import timing_timing from "timing/timing" /* 5737 */;
+// Module 18762 (useVoicePanelDockMicLive)
+import timing_timing from "timing/timing" /* 5751 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 
 const require = globalThis.__r;
 
@@ -11,22 +11,27 @@ require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockMicLive.tsx");
 
-export default function useVoicePanelDockMicLive(arg0) {
-  _require = arg0;
+export default function useVoicePanelDockMicLive(channelId) {
+  _require = channelId;
   items = [ChannelStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ChannelStore.getChannel(closure_0));
   let obj = require("initialize");
-  mute = require("VoiceActionUtils").createMuteHandler(mute(sharedValue[4])(stateFromStores)).mute;
-  const obj2 = require("VoiceActionUtils");
+  const tmp = _require;
+  const tmp2 = sharedValue;
+  const isHeldElsewhere = require("CallTransferDockedCall").useIsHeldElsewhere(channelId);
+  const obj2 = require("CallTransferDockedCall");
+  const tmp5 = require("VoiceActionUtils").createMuteHandler(require("useMuteStates")(stateFromStores)).mute || isHeldElsewhere;
+  importDefault = tmp5;
+  const obj3 = require("VoiceActionUtils");
   let num = 1;
-  if (mute) {
+  if (tmp5) {
     num = 0;
   }
-  sharedValue = require("module_1658").useSharedValue(num);
-  const items1 = [mute, sharedValue];
+  sharedValue = tmp(tmp2[6]).useSharedValue(num);
+  const items1 = [tmp5, sharedValue];
   const effect = noop.useEffect(() => {
     let num = 1;
-    if (mute) {
+    if (closure_1) {
       num = 0;
     }
     const result = sharedValue.set(timing_timing.withTiming(num, { duration: 200 }));

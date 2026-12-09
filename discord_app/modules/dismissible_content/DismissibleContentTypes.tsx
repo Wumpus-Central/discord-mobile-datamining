@@ -1,7 +1,7 @@
-// === Module 5028: DismissibleContentTypes ===
+// === Module 5043: DismissibleContentTypes ===
 
-// Module 5028 (DismissibleContentTypes)
-import dismissible_content from "dismissible_content" /* 5021 */;
+// Module 5043 (DismissibleContentTypes)
+import dismissible_content from "dismissible_content" /* 5036 */;
 import size from "module_2" /* 2 */;
 
 function isSingleUseDismissibleContent(item) {

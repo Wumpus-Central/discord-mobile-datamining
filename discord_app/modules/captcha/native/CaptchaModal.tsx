@@ -1,27 +1,27 @@
-// === Module 20104: CaptchaModal ===
+// === Module 20160: CaptchaModal ===
 
-// Module 20104 (CaptchaModal)
+// Module 20160 (CaptchaModal)
 import util from "util" /* 1113 */;
-import Link from "Link" /* 1506 */;
-import Stack_Stack from "Stack/Stack" /* 5710 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import components_Button_Button from "components/Button/Button" /* 5725 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5945 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7599 */;
-import RegistrationUtils from "RegistrationUtils" /* 18105 */;
-import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20106 */;
-import CaptchaUtilsDefault from "CaptchaUtils" /* 20110 */;
+import Link from "Link" /* 1507 */;
+import Stack_Stack from "Stack/Stack" /* 5724 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import components_Button_Button from "components/Button/Button" /* 5739 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5959 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7613 */;
+import RegistrationUtils from "RegistrationUtils" /* 18129 */;
+import DisguiseSpotIllustration from "DisguiseSpotIllustration" /* 20162 */;
+import CaptchaUtilsDefault from "CaptchaUtils" /* 20166 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Keyboard: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(18098).doesRegistrationHaveIdentityType;
-const RegistrationConstants = fn(18099);
+let closure_6 = fn(18122).doesRegistrationHaveIdentityType;
+const RegistrationConstants = fn(18123);
 ({ RegisterTransitionSteps: metroImportDefault, RegistrationTransitionActionTypes: closure_8 } = RegistrationConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_11 = createStyles.createStyles((arg0) => {
   let num = 8;
   if (arg0) {
@@ -35,7 +35,7 @@ let result = size.fileFinishedImporting("modules/captcha/native/CaptchaModal.tsx
 export default function CaptchaModal(arg0) {
   ({ onCaptchaVerify: require, onReject } = arg0);
   ({ close: dependencyMap, sitekey: noop, captchaService: closure_4, headerText, bodyText, rqdata: closure_5, rqtoken: closure_6, userflow: closure_7 } = arg0);
-  const tmp2 = closure_11(onReject(7271)());
+  const tmp2 = closure_11(onReject(7285)());
   const navigation = Link.useNavigation();
   items = [navigation];
   const memo = noop.useMemo(() => {
@@ -56,7 +56,7 @@ export default function CaptchaModal(arg0) {
     }
     return str;
   }, items);
-  closure_9 = onReject(20105)({ onReject, analyticsType: memo });
+  closure_9 = onReject(20161)({ onReject, analyticsType: memo });
   const effect = noop.useEffect(() => {
     closure_1_4.dismiss();
   }, []);

@@ -1,8 +1,8 @@
-// === Module 5576: ConjureGuildExperiment ===
+// === Module 5590: ConjureGuildExperiment ===
 
-// Module 5576 (ConjureGuildExperiment)
-import ConjureUserExperiment from "ConjureUserExperiment" /* 5577 */;
-import GuildStore from "GuildStore" /* 5060 */;
+// Module 5590 (ConjureGuildExperiment)
+import ConjureUserExperiment from "ConjureUserExperiment" /* 5591 */;
+import GuildStore from "GuildStore" /* 5075 */;
 
 const require = globalThis.__r;
 
@@ -65,7 +65,7 @@ function hasConjureGuildWithoutExposure(PresenceStore) {
   return false;
 }
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1453);
 let closure_4 = ApexExperiment.createApexExperiment({ name: "2026-07-vibegrations-guild", kind: "guild", defaultConfig: { enabled: false, requiresUserExperiment: false }, variations: { 0: { enabled: false, requiresUserExperiment: false }, 1: { enabled: true, requiresUserExperiment: false }, 2: { enabled: true, requiresUserExperiment: true } } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/experiments/ConjureGuildExperiment.tsx");

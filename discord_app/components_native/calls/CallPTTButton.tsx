@@ -1,31 +1,31 @@
-// === Module 11581: CallPTTButton ===
+// === Module 11607: CallPTTButton ===
 
-// Module 11581 (CallPTTButton)
+// Module 11607 (CallPTTButton)
 import nativeDefault from "native" /* 575 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9896 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11582 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9912 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11608 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
 
 const require = globalThis.__r;
 
-const _modDef1658 = View(1658);
+const _modDef1659 = View(1659);
 require = fn;
 const InputModes = fn(1071).InputModes;
 const jsx = fn(21).jsx;
 const CallPTTButtonLooks = { BRAND: "brand", BLUR: "blur" };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { button: { margin: 13 }, container: null, buttonBlur: null, buttonBlurPressed: null, textStyle: null, brandButtonContainer: null };
 let obj4 = { borderRadius: nativeDefault.radii.xs, overflow: "hidden", backgroundColor: null };
-let ColorUtils = fn(5186);
+let ColorUtils = fn(5201);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.WHITE, 0.24);
 obj2.container = obj4;
 obj2.buttonBlur = { backgroundColor: "transparent" };
 const obj5 = { backgroundColor: null };
-ColorUtils = fn(5186);
+ColorUtils = fn(5201);
 obj5.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.6);
 obj2.buttonBlurPressed = obj5;
 obj2.textStyle = { fontSize: 16 };
@@ -105,9 +105,9 @@ export default noop.memo((look) => {
     }
     ref.current = tmp;
   }, items4);
-  const Gesture = tmp2(6970).Gesture;
+  const Gesture = tmp2(6984).Gesture;
   const tmp2Result = require("VoiceChatModalContext");
-  const items5 = [closure_12, require("module_1711").scheduleOnRN, tmp9[1], tmp6[1], prop];
+  const items5 = [closure_12, require("module_1712").scheduleOnRN, tmp9[1], tmp6[1], prop];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -129,7 +129,7 @@ export default noop.memo((look) => {
   CallPTTButtonTsx1.__workletHash = 7400317648187;
   CallPTTButtonTsx1.__initData = tmp17;
   const PanResult = Gesture.Pan();
-  const items7 = [closure_13, require("module_1711").scheduleOnRN, tmp9[1]];
+  const items7 = [closure_13, require("module_1712").scheduleOnRN, tmp9[1]];
   _require = undefined;
   importDefault = undefined;
   [tmp22, tmp23, tmp24] = items7;
@@ -167,7 +167,7 @@ export default noop.memo((look) => {
           buttonBlurPressed = string.buttonBlurPressed;
         }
         const obj4 = { gesture: onEndResult, children: null };
-        View = _modDef1658.View;
+        View = _modDef1659.View;
         const obj6 = { style: items11, children: null };
         style = tmp2(1188).Button;
         const obj7 = { style: buttonBlurPressed, textStyle: string.textStyle, text: null, onTouchStart: null, onTouchEnd: null, darkenOnPress: true };
@@ -191,7 +191,7 @@ export default noop.memo((look) => {
         obj6.children = <style style={buttonBlurPressed} textStyle={string.textStyle} text={null} onTouchStart={null} onTouchEnd={null} darkenOnPress />;
         onEndResult = <View style={items11}>{null}</View>;
         obj4.children = onEndResult;
-        jsx(tmp2(6970).GestureDetector, { gesture: onEndResult, children: null });
+        jsx(tmp2(6984).GestureDetector, { gesture: onEndResult, children: null });
       }
     }
   }

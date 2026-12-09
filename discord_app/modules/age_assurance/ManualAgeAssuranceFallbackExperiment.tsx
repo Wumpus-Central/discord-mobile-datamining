@@ -1,10 +1,10 @@
-// === Module 8010: ManualAgeAssuranceFallbackExperiment ===
+// === Module 8024: ManualAgeAssuranceFallbackExperiment ===
 
-// Module 8010 (ManualAgeAssuranceFallbackExperiment)
-import SafetyHubStore from "SafetyHubStore" /* 8011 */;
+// Module 8024 (ManualAgeAssuranceFallbackExperiment)
+import SafetyHubStore from "SafetyHubStore" /* 8025 */;
 
 const require = fn;
-const ApexExperiment = fn(1454);
+const ApexExperiment = fn(1453);
 let obj2 = { kind: "user", name: "2026-07-manual-age-assurance-fallback", defaultConfig: { enabled: false }, variations: null };
 const obj3 = { 1: null };
 obj3[1] = { enabled: true };

@@ -1,6 +1,6 @@
-// === Module 5192: GameModeConstants ===
+// === Module 5207: GameModeConstants ===
 
-// Module 5192 (GameModeConstants)
+// Module 5207 (GameModeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_mode/GameModeConstants.tsx");

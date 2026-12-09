@@ -1,22 +1,22 @@
-// === Module 18085: DevWidget ===
+// === Module 18109: DevWidget ===
 
-// Module 18085 (DevWidget)
+// Module 18109 (DevWidget)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import springPresets from "springPresets" /* 5728 */;
-import Pressables from "Pressables" /* 6812 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11621 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12918 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17648 */;
-import VEVOODefault from "VEVOO" /* 18086 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import springPresets from "springPresets" /* 5742 */;
+import Pressables from "Pressables" /* 6826 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11652 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12943 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17670 */;
+import VEVOODefault from "VEVOO" /* 18110 */;
 import noop from "module_19" /* 19 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9674 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9690 */;
 
 const require = globalThis.__r;
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 function DraggableContainer(arg0) {
@@ -26,11 +26,11 @@ function DraggableContainer(arg0) {
   }
   ({ onChangePosition, children } = arg0);
   const tmp = closure_9();
-  const sharedValue = _mod1658.useSharedValue(x.get());
-  const sharedValue1 = _mod1658.useSharedValue(y.get());
+  const sharedValue = _mod1659.useSharedValue(x.get());
+  const sharedValue1 = _mod1659.useSharedValue(y.get());
   const tmp7 = useSafeAreaInsetsSharedValueDefault();
   const tmp8 = useWindowDimensionsSharedValueDefault();
-  items = [closure_10, tmp8, tmp7, _mod1658.clamp, dragBoundsPadding, contentWidth, contentHeight];
+  items = [closure_10, tmp8, tmp7, _mod1659.clamp, dragBoundsPadding, contentWidth, contentHeight];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -93,7 +93,7 @@ function DraggableContainer(arg0) {
   DevWidgetTsx3.__workletHash = 9152627460216;
   DevWidgetTsx3.__initData = tmp23;
   obj3.onUpdate = DevWidgetTsx3;
-  const items7 = [closure_13, _mod1711.scheduleOnRN, onChangePosition, x, y];
+  const items7 = [closure_13, _mod1712.scheduleOnRN, onChangePosition, x, y];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -138,18 +138,18 @@ function DraggableContainer(arg0) {
   DevWidgetTsx5.__closure = items10;
   DevWidgetTsx5.__workletHash = 4562461506226;
   DevWidgetTsx5.__initData = tmp35;
-  const animatedStyle = _mod1658.useAnimatedStyle(DevWidgetTsx5);
+  const animatedStyle = _mod1659.useAnimatedStyle(DevWidgetTsx5);
   const obj4 = { gesture: panGesture, children: null };
   const obj5 = { style: null, children };
   const items11 = [tmp.widgetContainer, animatedStyle];
   obj5.style = items11;
-  obj4.children = timestampProducer(_modDef1658.View, obj5);
+  obj4.children = timestampProducer(_modDef1659.View, obj5);
   return timestampProducer(LegacyBaseButton.GestureDetector, obj4);
 }
 const DEV_WIDGET_SIZE = fn(573).DEV_WIDGET_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { widgetContainer: { position: "absolute" }, widget: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, justifyContent: "center", alignItems: "center", height: DEV_WIDGET_SIZE, width: DEV_WIDGET_SIZE, borderRadius: nativeDefault.radii.xl };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_MOBILE_NAVIGATOR_X);
@@ -176,8 +176,8 @@ size = fn(2);
 let result = size.fileFinishedImporting("modules/devtools/native/components/DevWidget.tsx");
 
 export default function DevWidget() {
-  const sharedValue = _mod1658.useSharedValue(DevToolsSettingsStore.devWidgetPosition.x);
-  const sharedValue1 = _mod1658.useSharedValue(DevToolsSettingsStore.devWidgetPosition.y);
+  const sharedValue = _mod1659.useSharedValue(DevToolsSettingsStore.devWidgetPosition.x);
+  const sharedValue1 = _mod1659.useSharedValue(DevToolsSettingsStore.devWidgetPosition.y);
   const obj3 = { children: null };
   items = [timestampProducer(VEVOODefault, { x: sharedValue, y: sharedValue1 }), ];
   const point = {

@@ -1,12 +1,12 @@
-// === Module 12162: ApplicationInstallUtils ===
+// === Module 12197: ApplicationInstallUtils ===
 
-// Module 12162 (ApplicationInstallUtils)
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7836 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 12163 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9902 */;
+// Module 12197 (ApplicationInstallUtils)
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7850 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 12198 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9918 */;
 
 require = fn;
-const BuiltInSectionId = fn(6676).BuiltInSectionId;
+const BuiltInSectionId = fn(6690).BuiltInSectionId;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/applications/utils/ApplicationInstallUtils.tsx");
 

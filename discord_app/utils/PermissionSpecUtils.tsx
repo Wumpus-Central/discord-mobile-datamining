@@ -1,19 +1,19 @@
-// === Module 19250: PermissionSpecUtils ===
+// === Module 19302: PermissionSpecUtils ===
 
-// Module 19250 (PermissionSpecUtils)
+// Module 19302 (PermissionSpecUtils)
 import util from "util" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6689 */;
-import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7686 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7720 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7952 */;
-import Tracking from "Tracking" /* 8218 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
-import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19251 */;
-import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19252 */;
-import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19254 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6703 */;
+import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7700 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7734 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7966 */;
+import Tracking from "Tracking" /* 8234 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
+import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19303 */;
+import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19304 */;
+import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19306 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -60,15 +60,15 @@ export default {
     const tmp3 = closure_11(stateFromStores, arg2, obj);
     const tmp4 = set;
     let channelEventsSection = dependencyMap;
-    const VoiceInThreadsExperiment = set(7721).VoiceInThreadsExperiment;
+    const VoiceInThreadsExperiment = set(7735).VoiceInThreadsExperiment;
     let enabled = VoiceInThreadsExperiment.getCurrentConfig({ guildId: guild_id, location: "3ad37d_1" }).enabled;
     if (enabled) {
       enabled = set.has(stateFromStores.type);
     }
     let obj2 = { guildId: guild_id, location: "3ad37d_1" };
-    const tmp4Result = tmp4(6028);
-    const isStageVideoEnabledResult = tmp4(6028).isStageVideoEnabled(guild_id);
-    let result = tmp4(19253).canCurrentUserManageMessageFilters(guild_id);
+    const tmp4Result = tmp4(6042);
+    const isStageVideoEnabledResult = tmp4(6042).isStageVideoEnabled(guild_id);
+    let result = tmp4(19305).canCurrentUserManageMessageFilters(guild_id);
     const isMediaChannelResult = stateFromStores.isMediaChannel();
     importDefault = isMediaChannelResult;
     set = new Set();
@@ -102,13 +102,13 @@ export default {
       items[4] = permissions_PermissionUtilsAll.generateChannelAppsSection(tmp3, intl27.string(tmp4(1113).t["rrh/W6"]));
       if (tmp.showStageChannelPermissions) {
         const intl28 = tmp4(1113).intl;
-        const items1 = [obj33(19254).generateChannelStageSection(tmp3, intl28.string(tmp4(1113).t.yniauk))];
+        const items1 = [obj33(19306).generateChannelStageSection(tmp3, intl28.string(tmp4(1113).t.yniauk))];
         let items2 = items1;
-        const obj33Result = obj33(19254);
+        const obj33Result = obj33(19306);
       } else {
         items2 = [];
       }
-      obj33 = obj33(19254);
+      obj33 = obj33(19306);
       const intl29 = tmp4(1113).intl;
       channelEventsSection = obj33.generateChannelEventsSection(tmp3, intl29.string(tmp4(1113).t.b8lplT));
       items[HermesBuiltin.arraySpread(items2, 5)] = channelEventsSection;
@@ -251,7 +251,7 @@ export default {
       }
       return mapped;
     }
-    const tmp4Result2 = tmp4(19253);
+    const tmp4Result2 = tmp4(19305);
   },
   generateGuildPermissionSpec(features) {
     set = new Set();

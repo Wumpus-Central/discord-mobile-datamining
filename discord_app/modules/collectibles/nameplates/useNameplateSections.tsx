@@ -1,11 +1,11 @@
-// === Module 16593: useNameplateSections ===
+// === Module 16631: useNameplateSections ===
 
-// Module 16593 (useNameplateSections)
+// Module 16631 (useNameplateSections)
 import util from "util" /* 1113 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8301 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8317 */;
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8289 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8305 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8305 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8321 */;
 
 require = fn;
 const useMemo = fn(19).useMemo;
@@ -29,7 +29,7 @@ export default function useNameplateSections() {
   dependencyMap = tmp4;
   const items2 = [first, tmp2[1], stateFromStores];
   obj2 = stateFromStores(563);
-  return first(14781)(useMemo(() => {
+  return first(14806)(useMemo(() => {
     let obj = CollectiblesUtils;
     const nameplates = obj.getNameplates(stateFromStores, first);
     const reduced = nameplates.reduce((premium_purchase, skuId) => {

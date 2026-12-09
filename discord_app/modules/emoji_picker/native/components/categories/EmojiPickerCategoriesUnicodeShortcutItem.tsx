@@ -1,12 +1,12 @@
-// === Module 11108: EmojiPickerCategoriesUnicodeShortcutItem ===
+// === Module 11127: EmojiPickerCategoriesUnicodeShortcutItem ===
 
-// Module 11108 (EmojiPickerCategoriesUnicodeShortcutItem)
+// Module 11127 (EmojiPickerCategoriesUnicodeShortcutItem)
 import util from "util" /* 1113 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import Pressables from "Pressables" /* 6812 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9885 */;
-import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 11093 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import Pressables from "Pressables" /* 6826 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9901 */;
+import EmojiPickerCategoryIconDefault from "EmojiPickerCategoryIcon" /* 11112 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ EXPRESSION_FOOTER_HEIGHT: closure_6, NODE_SIZE } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { itemInner: null, fadedItemOpacity: { opacity: 0.5 } };
 let size = { justifyContent: "center", alignItems: "center", height: NODE_SIZE, width: NODE_SIZE, borderRadius: NODE_SIZE / 2 };
 obj2.itemInner = size;
@@ -46,7 +46,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   EmojiPickerCategoriesUnicodeShortcutItemTsx1.__closure = items1;
   EmojiPickerCategoriesUnicodeShortcutItemTsx1.__workletHash = 6335031605135;
   EmojiPickerCategoriesUnicodeShortcutItemTsx1.__initData = tmp5;
-  const items2 = [closure_10, cheapWorkletShallowEqual.cheapWorkletShallowEqual, categoryIndex, timestampProducer, first, _mod1711.scheduleOnRN, tmp[1]];
+  const items2 = [closure_10, cheapWorkletShallowEqual.cheapWorkletShallowEqual, categoryIndex, timestampProducer, first, _mod1712.scheduleOnRN, tmp[1]];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -79,7 +79,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   EmojiPickerCategoriesUnicodeShortcutItemTsx2.__closure = items3;
   EmojiPickerCategoriesUnicodeShortcutItemTsx2.__workletHash = 7076312301625;
   EmojiPickerCategoriesUnicodeShortcutItemTsx2.__initData = tmp7;
-  const animatedReaction = _mod1658.useAnimatedReaction(EmojiPickerCategoriesUnicodeShortcutItemTsx1, EmojiPickerCategoriesUnicodeShortcutItemTsx2);
+  const animatedReaction = _mod1659.useAnimatedReaction(EmojiPickerCategoriesUnicodeShortcutItemTsx1, EmojiPickerCategoriesUnicodeShortcutItemTsx2);
   const items4 = [categoryIndex, category, onPress];
   let tmp17 = null;
   if (first) {

@@ -1,24 +1,24 @@
-// === Module 8446: NativeLottieView ===
+// === Module 8461: NativeLottieView ===
 
-// Module 8446 (NativeLottieView)
-import _mod17 from "module_17" /* 17 */;
+// Module 8461 (NativeLottieView)
 import jsxProd from "jsxProd" /* 21 */;
-import codegenNativeCommandsDefault from "codegenNativeCommands" /* 113 */;
-import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8447 */;
+import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8462 */;
 import noop_mod from "module_19" /* 19 */;
+import get_ActivityIndicator from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let noop = noop_mod;
 ({ useEffect: closure_0, useRef: closure_1 } = noop);
 let noop = noop_mod;
+({ codegenNativeCommands, requireNativeComponent } = get_ActivityIndicator);
 let jsx = jsxProd.jsx;
 if (PlatformUtils.isAndroid()) {
   let importDefaultResult = LottieNodeNativeComponentDefault;
 } else {
-  importDefaultResult = _mod17.requireNativeComponent("NativeLottieNode");
+  importDefaultResult = requireNativeComponent("NativeLottieNode");
 }
-let closure_5 = codegenNativeCommandsDefault({ supportedCommands: ["setup"] });
+let closure_5 = codegenNativeCommands({ supportedCommands: ["setup"] });
 const NativeLottieRenderMode = { LOOP: 0, [0]: "LOOP", STILL: 1, [1]: "STILL", ONCE: 2, [2]: "ONCE" };
 const result = size.fileFinishedImporting("modules/stickers/native/NativeLottieView.tsx");
 

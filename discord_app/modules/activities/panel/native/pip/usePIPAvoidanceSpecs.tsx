@@ -1,13 +1,13 @@
-// === Module 19863: pip/usePIPAvoidanceSpecs ===
+// === Module 19925: pip/usePIPAvoidanceSpecs ===
 
-// Module 19863 (pip/usePIPAvoidanceSpecs)
-import _mod1658 from "module_1658" /* 1658 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9885 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11598 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18910 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 19730 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 19864 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 19865 */;
+// Module 19925 (pip/usePIPAvoidanceSpecs)
+import _mod1659 from "module_1659" /* 1659 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9901 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11625 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18960 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 19785 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 19926 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 19927 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = { code: "(function usePIPAvoidanceSpecsTsx1(){let[keyboardHeight,safeArea,screenName]=this.__closure;return{keyboardHeight:keyboardHeight.get(),safeAreaBottom:safeArea.bottom,screenName:screenName.get()};})" };
@@ -15,7 +15,7 @@ let closure_4 = { code: "(function usePIPAvoidanceSpecsTsx2(props,previous){let[
 const result = size.fileFinishedImporting("modules/activities/panel/native/pip/usePIPAvoidanceSpecs.tsx");
 
 export default function usePIPAvoidanceSpecs(arg0) {
-  const sharedValue = _mod1658.useSharedValue({ top: 0, bottom: 0 });
+  const sharedValue = _mod1659.useSharedValue({ top: 0, bottom: 0 });
   const tmp5 = useAnimatedKeyboardHeightDefault();
   const tmp6 = useScreenNameSharedValueDefault();
   items = [_undefined4, tmp5, arg0, tmp6];
@@ -47,6 +47,6 @@ export default function usePIPAvoidanceSpecs(arg0) {
   usePIPAvoidanceSpecsTsx2.__closure = items3;
   usePIPAvoidanceSpecsTsx2.__workletHash = 12351742460170;
   usePIPAvoidanceSpecsTsx2.__initData = tmp11;
-  const animatedReaction = _mod1658.useAnimatedReaction(usePIPAvoidanceSpecsTsx1, usePIPAvoidanceSpecsTsx2);
+  const animatedReaction = _mod1659.useAnimatedReaction(usePIPAvoidanceSpecsTsx1, usePIPAvoidanceSpecsTsx2);
   return sharedValue;
 };

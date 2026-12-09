@@ -1,14 +1,14 @@
-// === Module 12266: GameOrganizationBenefitsCarousel ===
+// === Module 12302: GameOrganizationBenefitsCarousel ===
 
-// Module 12266 (GameOrganizationBenefitsCarousel)
+// Module 12302 (GameOrganizationBenefitsCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import Stack_Stack from "Stack/Stack" /* 5710 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import Card from "Card" /* 6805 */;
-import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12267 */;
-import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12268 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import Stack_Stack from "Stack/Stack" /* 5724 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import Card from "Card" /* 6819 */;
+import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12303 */;
+import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12304 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -35,17 +35,28 @@ function BenefitsCarousel(cardWidth) {
   const displayNoun = cardWidth.displayNoun;
   _slicedToArray = undefined;
   noop = undefined;
+  c6 = undefined;
+  c7 = undefined;
   const sum = cardWidth + PX_12;
   dependencyMap = sum;
   const tmp2 = closure_10(cardWidth);
-  [tmp4, c3] = noop.useState(0);
   const tmp3 = _slicedToArray(noop.useState(0), 2);
-  [tmp6, c4] = noop.useState(0);
-  const tmp7 = _slicedToArray(noop.useState(0), 2);
-  closure_5 = tmp7[1];
-  let obj = { style: tmp2.container, children: null };
-  const obj2 = { style: tmp2.carouselContainer, children: null };
-  const obj3 = {
+  _slicedToArray = tmp3[1];
+  [tmp5, c4] = noop.useState(false);
+  const tmp6 = _slicedToArray(noop.useState(false), 2);
+  closure_5 = tmp6[1];
+  const tmp4 = _slicedToArray(noop.useState(false), 2);
+  const token = cardWidth(5716).useToken(displayNoun(575).colors.BACKGROUND_SURFACE_HIGH);
+  let obj = cardWidth(5716);
+  const obj2 = displayNoun(671)(token);
+  const hexResult = displayNoun(671)(token).alpha(0).hex();
+  const alphaResult = displayNoun(671)(token).alpha(0);
+  [tmp13, c6] = noop.useState(0);
+  const tmp12 = _slicedToArray(noop.useState(0), 2);
+  [tmp15, c7] = noop.useState(0);
+  const obj3 = { style: tmp2.container, children: null };
+  const obj4 = { style: tmp2.carouselContainer, children: null };
+  const obj5 = {
     style: tmp2.carousel,
     width: sum,
     pageIndictor: false,
@@ -55,12 +66,14 @@ function BenefitsCarousel(cardWidth) {
         return _undefined2(nativeEvent.nativeEvent.layout.width);
       },
       onContentSizeChange(arg0) {
-        return closure_5(arg0);
+        return _undefined3(arg0);
       },
       onScroll: function handleScroll(nativeEvent) {
         nativeEvent = nativeEvent.nativeEvent;
         const contentOffset = nativeEvent.contentOffset;
         const diff = nativeEvent.contentSize.width - nativeEvent.layoutMeasurement.width;
+        _undefined(contentOffset.x > 1);
+        closure_5(contentOffset.x >= diff - 1);
         if (diff > 0) {
           if (contentOffset.x >= diff - 1) {
             let diff1 = GameOrganizationBenefits.GAME_ORGANIZATION_BENEFITS.length - 1;
@@ -68,7 +81,7 @@ function BenefitsCarousel(cardWidth) {
           const _Math = Math;
           const _Math2 = Math;
           const bound = Math.max(diff1, 0);
-          _undefined(Math.min(bound, GameOrganizationBenefits.GAME_ORGANIZATION_BENEFITS.length - 1));
+          closure_3(Math.min(bound, GameOrganizationBenefits.GAME_ORGANIZATION_BENEFITS.length - 1));
         }
         diff1 = Math.round(contentOffset.x / c2);
       },
@@ -79,46 +92,75 @@ function BenefitsCarousel(cardWidth) {
     },
     children: null
   };
-  const tmp5 = _slicedToArray(noop.useState(0), 2);
-  const tmp9 = closure_5;
-  const prop = cardWidth(12267).GAME_ORGANIZATION_BENEFITS;
-  obj3.children = prop.map((key, index) => {
+  const tmp14 = _slicedToArray(noop.useState(0), 2);
+  const prop = cardWidth(12303).GAME_ORGANIZATION_BENEFITS;
+  obj5.children = prop.map((key, index) => {
     const obj = { cardWidth, text: null, Illustration: null, isLast: null };
     const intl = util.intl;
-    let str = displayNoun;
-    if (displayNoun == null) {
-      str = "other";
-    }
-    obj.text = intl.formatToPlainString(key.key.message, { displayNoun: str });
+    obj.text = intl.formatToPlainString(key.key.message, { displayNoun });
     obj.Illustration = GameOrganizationBenefitIllustrations.GAME_ORGANIZATION_BENEFIT_ILLUSTRATIONS[key.key];
     obj.isLast = index === GameOrganizationBenefits.GAME_ORGANIZATION_BENEFITS.length - 1;
     return timestampProducer(BenefitCard, obj, key.key);
   });
-  obj2.children = closure_6(displayNoun(10062), obj3);
-  items = [closure_6(closure_5, obj2), ];
-  let tmp10Result = null;
-  if (cardWidth(12267).GAME_ORGANIZATION_BENEFITS.length > 1) {
-    tmp10Result = null;
-    if (tmp6 > 0) {
-      tmp10Result = null;
-      if (tmp7[0] > tmp6) {
-        const obj4 = { containerStyle: tmp2.pagination, numberOfItems: tmp13(12267).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp4 };
-        tmp10Result = closure_6(tmp13(1188).CarouselPagination, obj4);
+  items = [c6(displayNoun(10076), obj5), , ];
+  if (tmp18Result) {
+    const obj6 = { colors: null, start: null, end: null, style: null, pointerEvents: "none" };
+    const items1 = [token, hexResult];
+    obj6.colors = items1;
+    obj6.start = tmp7(1091).HorizontalGradient.START;
+    obj6.end = tmp7(1091).HorizontalGradient.END;
+    const items2 = [, ];
+    ({ edgeFade: arr4[0], leftFade: arr4[1] } = tmp2);
+    obj6.style = items2;
+    tmp18Result = tmp18(tmp9(5752), obj6);
+    const tmp9Result = tmp9(5752);
+  }
+  items[1] = tmp18Result;
+  let tmp18Result3 = tmp15 > tmp13 && !tmp6[0];
+  if (tmp18Result3) {
+    const obj7 = { colors: null, start: null, end: null, style: null, pointerEvents: "none" };
+    const items3 = [hexResult, token];
+    obj7.colors = items3;
+    obj7.start = tmp7(1091).HorizontalGradient.START;
+    obj7.end = tmp7(1091).HorizontalGradient.END;
+    const items4 = [, ];
+    ({ edgeFade: arr6[0], rightFade: arr6[1] } = tmp2);
+    obj7.style = items4;
+    tmp18Result3 = tmp18(tmp9(5752), obj7);
+    const tmp9Result2 = tmp9(5752);
+  }
+  items[2] = tmp18Result3;
+  obj4.children = items;
+  const items5 = [c7(closure_5, obj4), ];
+  let tmp18Result4 = null;
+  if (cardWidth(12303).GAME_ORGANIZATION_BENEFITS.length > 1) {
+    tmp18Result4 = null;
+    if (tmp13 > 0) {
+      tmp18Result4 = null;
+      if (tmp15 > tmp13) {
+        const obj8 = { containerStyle: tmp2.pagination, numberOfItems: tmp7(12303).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp3[0] };
+        tmp18Result4 = tmp18(tmp7(1188).CarouselPagination, obj8);
       }
     }
   }
-  items[1] = tmp10Result;
-  obj.children = items;
-  return closure_7(tmp9, obj);
+  items5[1] = tmp18Result4;
+  obj3.children = items5;
+  return c7(closure_5, obj3);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_10 = createStyles.createStyles((width) => {
-  const obj = { container: { paddingBottom: nativeDefault.space.PX_24 }, carouselContainer: { marginHorizontal: -PX_16 }, carousel: { alignItems: "stretch" }, carouselContent: { paddingHorizontal: PX_16 }, card: null, cardSpacing: null, pagination: null };
+  const obj = { container: { paddingBottom: nativeDefault.space.PX_24 }, carouselContainer: { marginHorizontal: -PX_16 }, edgeFade: null, leftFade: null, rightFade: null, carousel: null, carouselContent: null, card: null, cardSpacing: null, pagination: null };
+  const rect = { position: "absolute", top: 0, bottom: 0, width: nativeDefault.space.PX_40 };
+  obj.edgeFade = rect;
+  obj.leftFade = { left: 0 };
+  obj.rightFade = { right: 0 };
+  obj.carousel = { alignItems: "stretch" };
+  obj.carouselContent = { paddingHorizontal: PX_16 };
   const obj2 = { paddingBottom: nativeDefault.space.PX_24 };
   const obj3 = { marginHorizontal: -PX_16 };
   obj.card = { padding: nativeDefault.space.PX_16, width, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };

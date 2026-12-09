@@ -1,6 +1,6 @@
-// === Module 5341: ? ===
+// === Module 5355: ? ===
 
-// Module 5341
+// Module 5355
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/NitroQuestOrbsMultiplier.riv.js");

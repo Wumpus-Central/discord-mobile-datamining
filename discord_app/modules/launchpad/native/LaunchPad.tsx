@@ -1,35 +1,35 @@
-// === Module 19817: LaunchPad ===
+// === Module 19879: LaunchPad ===
 
-// Module 19817 (LaunchPad)
+// Module 19879 (LaunchPad)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ChatInputUtils from "ChatInputUtils" /* 5776 */;
-import Pressables from "Pressables" /* 6812 */;
-import AutocompleterDefault from "Autocompleter" /* 8964 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8975 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 13765 */;
-import RouteManagerDefault from "RouteManager" /* 14489 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 16443 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ChatInputUtils from "ChatInputUtils" /* 5790 */;
+import Pressables from "Pressables" /* 6826 */;
+import AutocompleterDefault from "Autocompleter" /* 8980 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8991 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 13789 */;
+import RouteManagerDefault from "RouteManager" /* 14513 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 16470 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5621 */;
-import ChannelListStore from "ChannelListStore" /* 9726 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 10848 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6113 */;
+import ActionSheetStore from "ActionSheetStore" /* 5635 */;
+import ChannelListStore from "ChannelListStore" /* 9742 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 10866 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6127 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9675 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15624 */;
-import ReadStateStore from "ReadStateStore" /* 5382 */;
-import SortedGuildStore from "SortedGuildStore" /* 6046 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9691 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15653 */;
+import ReadStateStore from "ReadStateStore" /* 5396 */;
+import SortedGuildStore from "SortedGuildStore" /* 6060 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 
 const require = globalThis.__r;
 
@@ -66,17 +66,17 @@ function createAndAppendChannel(item10022, set, items) {
   }
 }
 const View = fn(17).View;
-let NavigationHistoryStore = fn(10848);
+let NavigationHistoryStore = fn(10866);
 ({ CHANNEL_PREFIX: closure_8, getIdFromHistoryItem: closure_9, GUILD_PREFIX: closure_10 } = NavigationHistoryStore);
 let NavigationHistoryStore = NavigationHistoryStore_mod;
-const ChannelRecord = fn(5042);
+const ChannelRecord = fn(5057);
 ({ isGuildSelectableChannelType: map1, isGuildVocalChannelType: closure_14 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_25, GuildFeatures: closure_26 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_27, jsxs: closure_28 } = jsxProd);
 const md = nativeDefault.radii.md;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { wrapper: { flexGrow: 0, marginHorizontal: 16, marginBottom: 16, flexShrink: 1, borderRadius: 24, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexDirection: "column", justifyContent: "flex-start", alignItems: "stretch", overflow: "hidden" }, launchPadContent: { flex: -1, overflow: "hidden", borderBottomLeftRadius: 24, borderBottomRightRadius: 24 }, header: { paddingHorizontal: 16, paddingTop: 16, flexDirection: "row", flexShrink: 0, flexGrow: 0 }, subheader: { flexGrow: 1, flexShrink: 1, flexDirection: "row", alignItems: "center", alignSelf: "center", paddingStart: 8 }, tabs: null, tab: null, tabSelected: null };
 let obj3 = { flexGrow: 0, marginHorizontal: 16, marginBottom: 16, flexShrink: 1, borderRadius: 24, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexDirection: "column", justifyContent: "flex-start", alignItems: "stretch", overflow: "hidden" };
 obj.tabs = { marginStart: 8, flexDirection: "row", flexShrink: 0, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT, borderRadius: md, padding: 5, alignItems: "stretch", justifyContent: "center", gap: 5, borderWidth: 1, borderColor: nativeDefault.colors.INPUT_BORDER_DEFAULT };
@@ -100,7 +100,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   const stateFromStores = require("initialize").useStateFromStores(items, () => isDeveloper.isDeveloper);
   noop = noop.useRef(false);
   let obj = require("initialize");
-  const sharedValue = require("module_1658").useSharedValue(false);
+  const sharedValue = require("module_1659").useSharedValue(false);
   const ref2 = noop.useRef(tab);
   const effect = noop.useEffect(() => {
     closure_6.current = current;
@@ -143,7 +143,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
       const result1 = sharedValue.set(false);
     }
   }, items1);
-  const obj2 = require("module_1658");
+  const obj2 = require("module_1659");
   const items2 = [ref2];
   const stateFromStores1 = require("initialize").useStateFromStores(items2, () => ref2.isOpen());
   const items3 = [stateFromStores1, callback];
@@ -173,7 +173,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   LaunchPadTsx1.__closure = items6;
   LaunchPadTsx1.__workletHash = 5288317841417;
   LaunchPadTsx1.__initData = tmp11;
-  const items7 = [closure_34, sharedValue, require("module_1711").scheduleOnRN, callback];
+  const items7 = [closure_34, sharedValue, require("module_1712").scheduleOnRN, callback];
   _require = undefined;
   c1 = undefined;
   dependencyMap = undefined;
@@ -209,11 +209,11 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   LaunchPadTsx2.__closure = items8;
   LaunchPadTsx2.__workletHash = 4752313458637;
   LaunchPadTsx2.__initData = tmp13;
-  const animatedReaction = require("module_1658").useAnimatedReaction(LaunchPadTsx1, LaunchPadTsx2);
+  const animatedReaction = require("module_1659").useAnimatedReaction(LaunchPadTsx1, LaunchPadTsx2);
   const obj5 = { style: tmp.header, children: null };
   if (tab === constants3.SEARCH) {
     const obj6 = { size: "md", returnKeyType: "done", ref: searchRef, onChange: tab.updateQuery, autoComplete: "off", spellCheck: false, autoFocus: false };
-    let tmp24 = closure_27(tmp2(7367).SearchBar, obj6);
+    let tmp24 = closure_27(tmp2(7381).SearchBar, obj6);
     let tmp23 = closure_27;
   } else if (tab === constants3.MEMBERS) {
     const obj7 = { text: null };
@@ -303,7 +303,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   return closure_28(sharedValue, obj5);
 });
 const results = [];
-let items = [fn(8963).AutocompleterResultTypes.GUILD, fn(8963).AutocompleterResultTypes.TEXT_CHANNEL, fn(8963).AutocompleterResultTypes.GROUP_DM, fn(8963).AutocompleterResultTypes.VOICE_CHANNEL, fn(8963).AutocompleterResultTypes.USER];
+let items = [fn(8979).AutocompleterResultTypes.GUILD, fn(8979).AutocompleterResultTypes.TEXT_CHANNEL, fn(8979).AutocompleterResultTypes.GROUP_DM, fn(8979).AutocompleterResultTypes.VOICE_CHANNEL, fn(8979).AutocompleterResultTypes.USER];
 let closure_39 = { code: "(function LaunchPadTsx3(){let[sharedState]=this.__closure;return sharedState.get()===0;})" };
 let closure_40 = { code: "(function LaunchPadTsx4(hidden,prevHidden){let[scheduleOnRN,clearQuery,cancelTimeout]=this.__closure;if(hidden===prevHidden)return;if(hidden&&hidden!==prevHidden){scheduleOnRN(clearQuery);}else if(!hidden&&hidden!==prevHidden){scheduleOnRN(cancelTimeout);}})" };
 let obj5 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -711,7 +711,7 @@ export default noop.memo(function LaunchPad(arg0) {
   LaunchPadTsx3.__closure = items17;
   LaunchPadTsx3.__workletHash = 375435467238;
   LaunchPadTsx3.__initData = tmp49;
-  const items18 = [closure_40, require("module_1711").scheduleOnRN, callback2, callback3];
+  const items18 = [closure_40, require("module_1712").scheduleOnRN, callback2, callback3];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -744,21 +744,21 @@ export default noop.memo(function LaunchPad(arg0) {
   LaunchPadTsx4.__closure = items19;
   LaunchPadTsx4.__workletHash = 5415003155916;
   LaunchPadTsx4.__initData = tmp51;
-  const animatedReaction = require("module_1658").useAnimatedReaction(LaunchPadTsx3, LaunchPadTsx4);
+  const animatedReaction = require("module_1659").useAnimatedReaction(LaunchPadTsx3, LaunchPadTsx4);
   const obj8 = { style: memo2, children: null };
-  const obj7 = require("module_1658");
+  const obj7 = require("module_1659");
   const items20 = [closure_27(closure_35, { tab: first3, setTab: tmp40[1], updateQuery: callback1, searchRef: ref, sharedState }), , ];
   let tmp59Result = 0 === str.trim().length && first3 === constants3.SEARCH;
   if (tmp59Result) {
     const obj9 = { selectedGuildId: first1, setSelectedGuild: tmp22, unreadPrivateChannelIds: stateFromStores, unreadGuilds: stateFromStoresArray, guildHistory: memo, visible };
-    tmp59Result = closure_27(tmp43(19818), obj9);
+    tmp59Result = closure_27(tmp43(19880), obj9);
   }
   items20[1] = tmp59Result;
   const obj10 = { style: tmp.launchPadContent, children: null };
   if (first3 === constants3.SEARCH) {
     if (tmp56) {
       const obj11 = { results, query: str };
-      let tmp59Result2 = closure_27(tmp16(19825).SearchResults, obj11);
+      let tmp59Result2 = closure_27(tmp16(19887).SearchResults, obj11);
     }
     obj10.children = tmp59Result2;
     items20[2] = closure_27(View, obj10);
@@ -785,13 +785,13 @@ export default noop.memo(function LaunchPad(arg0) {
     obj12.history = channelHistory;
     obj12.expandedHistory = tmp3;
     obj12.toggleExpandedHistory = callback;
-    tmp59Result2 = closure_27(tmp16(19825).InitialResults, obj12);
+    tmp59Result2 = closure_27(tmp16(19887).InitialResults, obj12);
   } else if (first3 === constants3.DEV_TOOLS) {
-    tmp59Result2 = closure_27(tmp43(17842), {});
+    tmp59Result2 = closure_27(tmp43(17864), {});
   } else if (first3 === constants3.MEMBERS) {
-    tmp59Result2 = closure_27(tmp43(19838), {});
+    tmp59Result2 = closure_27(tmp43(19900), {});
   } else {
-    tmp59Result2 = closure_27(tmp43(19839), {});
+    tmp59Result2 = closure_27(tmp43(19901), {});
   }
   tmp56 = str.trim().length > 0;
 });

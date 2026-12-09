@@ -1,8 +1,8 @@
-// === Module 19791: bloonsTDBattlesUpsellExperiment ===
+// === Module 19846: bloonsTDBattlesUpsellExperiment ===
 
-// Module 19791 (bloonsTDBattlesUpsellExperiment)
-import accountLinkUpsellExperimentConfig from "accountLinkUpsellExperimentConfig" /* 19792 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 19846 (bloonsTDBattlesUpsellExperiment)
+import accountLinkUpsellExperimentConfig from "accountLinkUpsellExperimentConfig" /* 19847 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { 0: { enabled: true, orbQuantity: 100 }, 1: { enabled: true, orbQuantity: 200 } };

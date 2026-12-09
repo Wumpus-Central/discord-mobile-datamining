@@ -1,10 +1,10 @@
-// === Module 16741: RestrictedUserRowLabel ===
+// === Module 16779: RestrictedUserRowLabel ===
 
-// Module 16741 (RestrictedUserRowLabel)
+// Module 16779 (RestrictedUserRowLabel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useToken from "useToken" /* 5702 */;
-import Text_Text from "Text/Text" /* 5711 */;
+import useToken from "useToken" /* 5716 */;
+import Text_Text from "Text/Text" /* 5725 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,7 +1,7 @@
-// === Module 8262: showReportModal ===
+// === Module 8278: showReportModal ===
 
-// Module 8262 (showReportModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+// Module 8278 (showReportModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -55,7 +55,7 @@ let closure_6 = async function _showReportModal(arg0, arg1, arg2) {
             closure_131_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === tmp7) {

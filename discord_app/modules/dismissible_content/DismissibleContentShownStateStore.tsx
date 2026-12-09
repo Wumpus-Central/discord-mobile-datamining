@@ -1,14 +1,14 @@
-// === Module 5029: DismissibleContentShownStateStore ===
+// === Module 5044: DismissibleContentShownStateStore ===
 
-// Module 5029 (DismissibleContentShownStateStore)
+// Module 5044 (DismissibleContentShownStateStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import isActionRequiredDefault from "isActionRequired" /* 5034 */;
+import isActionRequiredDefault from "isActionRequired" /* 5049 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5030 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5031 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5024 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5045 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5046 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5039 */;
 
 function withContent(currentlyShown, content) {
   let tmp = found;
@@ -573,7 +573,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
     }
   }
 });
-const batchInvocationManager = new fn(5032).BatchInvocationManager(function() {
+const batchInvocationManager = new fn(5047).BatchInvocationManager(function() {
   const self = this;
   const apply = closure_0.apply;
   if (typeof apply === "unknown") {
@@ -654,9 +654,9 @@ export function isStateInCooldown(shownFatigableCandidate) {
 }
 export function addCandidateContent(content) {
   closure_0 = content;
-  closure_1 = closure_0(5025).bypassesFatigue(content.content);
+  closure_1 = closure_0(5040).bypassesFatigue(content.content);
   dependencyMap = null;
-  let obj = closure_0(5025);
+  let obj = closure_0(5040);
   closure_0(1265).batchUpdates(() => {
     state.setState((candidates) => {
       const obj = {};

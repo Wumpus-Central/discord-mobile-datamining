@@ -1,10 +1,10 @@
-// === Module 10850: hasSecondaryViewChat ===
+// === Module 10868: hasSecondaryViewChat ===
 
-// Module 10850 (hasSecondaryViewChat)
+// Module 10868 (hasSecondaryViewChat)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 10851 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 10869 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 const isChannelChatInSidebar = ChannelRecord.isChannelChatInSidebar;

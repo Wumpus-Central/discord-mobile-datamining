@@ -1,7 +1,7 @@
-// === Module 8328: ShelfBlockRecord ===
+// === Module 8344: ShelfBlockRecord ===
 
-// Module 8328 (ShelfBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8319 */;
+// Module 8344 (ShelfBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8335 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function ShelfBlockRecord(show_button) {

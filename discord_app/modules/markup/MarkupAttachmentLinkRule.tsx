@@ -1,8 +1,8 @@
-// === Module 6686: MarkupAttachmentLinkRule ===
+// === Module 6700: MarkupAttachmentLinkRule ===
 
-// Module 6686 (MarkupAttachmentLinkRule)
-import _modDef2073 from "module_2073" /* 2073 */;
-import AttachmentUrlConstants from "AttachmentUrlConstants" /* 6687 */;
+// Module 6700 (MarkupAttachmentLinkRule)
+import _modDef2074 from "module_2074" /* 2074 */;
+import AttachmentUrlConstants from "AttachmentUrlConstants" /* 6701 */;
 import size from "module_2" /* 2 */;
 
 const mapped = Array.from(AttachmentUrlConstants.ATTACHMENT_PATH_PREFIXES).map((item) => item.replaceAll("/", ""));
@@ -10,7 +10,7 @@ const regExp = new RegExp("^https://(?:[A-Za-z0-9-]+\\.)*(?:(?:media|images)" + 
 let obj = { attachmentLink: null };
 const arr = Array.from(AttachmentUrlConstants.ATTACHMENT_PATH_PREFIXES);
 obj.attachmentLink = {
-  order: _modDef2073.defaultRules.url.order - 0.5,
+  order: _modDef2074.defaultRules.url.order - 0.5,
   requiredFirstCharacters: ["h"],
   match(arg0) {
     return regExp.exec(arg0);

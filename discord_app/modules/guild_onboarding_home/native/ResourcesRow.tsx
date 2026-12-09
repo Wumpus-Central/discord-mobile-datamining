@@ -1,19 +1,19 @@
-// === Module 18878: ResourcesRow ===
+// === Module 18927: ResourcesRow ===
 
-// Module 18878 (ResourcesRow)
+// Module 18927 (ResourcesRow)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13168 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 18880 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13193 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 18929 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const ScrollView = fn(17).ScrollView;
-let closure_4 = fn(18879).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
+let closure_4 = fn(18928).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { display: "flex", flexDirection: "row", paddingBottom: 8, marginBottom: 16 }, channelItem: { display: "flex", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.round, marginLeft: 8, paddingVertical: 8, paddingHorizontal: 12 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -34,9 +34,9 @@ export default function ResourcesRow(guildId) {
         onPress() {
           const homeResourceChannel = GuildOnboardingHomeActionCreators.selectHomeResourceChannel(guildId, channelId.channelId);
         },
-        children: closure_1_5(guildId(5711).Text, { variant: "body-md/medium", color: "text-default", children: children.title })
+        children: closure_1_5(guildId(5725).Text, { variant: "body-md/medium", color: "text-default", children: children.title })
       };
-      return closure_1_5(guildId(6812).PressableOpacity, obj, children.channelId);
+      return closure_1_5(guildId(6826).PressableOpacity, obj, children.channelId);
     }),
 
   ];
@@ -45,7 +45,7 @@ export default function ResourcesRow(guildId) {
     const obj2 = {
       style: tmp.channelItem,
       onPress() {
-          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18881, dependencyMap.paths), closure_4, { guildId });
+          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18930, dependencyMap.paths), closure_4, { guildId });
         },
       children: null
     };
@@ -53,8 +53,8 @@ export default function ResourcesRow(guildId) {
     const intl = guildId(1113).intl;
     const obj4 = { count: arr.length - 2 };
     obj3.children = intl.format(guildId(1113).t.F6iMs4, obj4);
-    obj2.children = closure_5(guildId(5711).Text, obj3);
-    tmp6 = closure_5(guildId(6812).PressableOpacity, obj2);
+    obj2.children = closure_5(guildId(5725).Text, obj3);
+    tmp6 = closure_5(guildId(6826).PressableOpacity, obj2);
   }
   items[1] = tmp6;
   obj.children = items;

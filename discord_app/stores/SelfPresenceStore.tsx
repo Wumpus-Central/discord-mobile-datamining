@@ -1,26 +1,26 @@
-// === Module 7748: SelfPresenceStore ===
+// === Module 7762: SelfPresenceStore ===
 
-// Module 7748 (SelfPresenceStore)
+// Module 7762 (SelfPresenceStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import ActivityTypes from "ActivityTypes" /* 5573 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5574 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8338 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10581 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15110 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import SpotifyStore from "SpotifyStore" /* 7724 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import ActivityTypes from "ActivityTypes" /* 5587 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5588 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8354 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10594 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15135 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import SpotifyStore from "SpotifyStore" /* 7738 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import DetectableGameStore from "DetectableGameStore" /* 2164 */;
-import IdleStore from "IdleStore" /* 6022 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2168 */;
-import LocalActivityStore from "LocalActivityStore" /* 7749 */;
-import PresenceStore from "PresenceStore" /* 5572 */;
-import SessionsStore from "SessionsStore" /* 5394 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import DetectableGameStore from "DetectableGameStore" /* 2165 */;
+import IdleStore from "IdleStore" /* 6036 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2169 */;
+import LocalActivityStore from "LocalActivityStore" /* 7763 */;
+import PresenceStore from "PresenceStore" /* 5586 */;
+import SessionsStore from "SessionsStore" /* 5408 */;
 
 require = fn;
 function filterPlayingActivities(arg0) {
@@ -161,7 +161,7 @@ function handleConnectionOpen() {
   handleUpdate();
   const result = PresenceStore.setCurrentUserOnConnectionOpen(IDLE, valueResult);
 }
-const sortActivity = fn(5572).sortActivity;
+const sortActivity = fn(5586).sortActivity;
 const Constants = fn(1071);
 const StatusTypes = Constants.StatusTypes;
 const AppStates = Constants.AppStates;

@@ -1,10 +1,10 @@
-// === Module 14349: useIsVoiceChannelFull ===
+// === Module 14373: useIsVoiceChannelFull ===
 
-// Module 14349 (useIsVoiceChannelFull)
-import ChannelUtils from "ChannelUtils" /* 5798 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+// Module 14373 (useIsVoiceChannelFull)
+import ChannelUtils from "ChannelUtils" /* 5812 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 
 const require = globalThis.__r;
 

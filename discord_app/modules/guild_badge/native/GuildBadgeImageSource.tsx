@@ -1,30 +1,30 @@
-// === Module 9330: GuildBadgeImageSource ===
+// === Module 9346: GuildBadgeImageSource ===
 
-// Module 9330 (GuildBadgeImageSource)
-import shared from "shared" /* 5196 */;
-import _modDef6659 from "module_6659" /* 6659 */;
-import _modDef6660 from "module_6660" /* 6660 */;
-import GuildTraits from "GuildTraits" /* 9324 */;
-import BadgeCategory from "BadgeCategory" /* 9325 */;
-import _modDef9331 from "module_9331" /* 9331 */;
-import _modDef9332 from "module_9332" /* 9332 */;
-import _modDef9333 from "module_9333" /* 9333 */;
-import _modDef9334 from "module_9334" /* 9334 */;
+// Module 9346 (GuildBadgeImageSource)
+import shared from "shared" /* 5211 */;
+import _modDef6673 from "module_6673" /* 6673 */;
+import _modDef6674 from "module_6674" /* 6674 */;
+import GuildTraits from "GuildTraits" /* 9340 */;
+import BadgeCategory from "BadgeCategory" /* 9341 */;
+import _modDef9347 from "module_9347" /* 9347 */;
+import _modDef9348 from "module_9348" /* 9348 */;
+import _modDef9349 from "module_9349" /* 9349 */;
+import _modDef9350 from "module_9350" /* 9350 */;
 
 require = fn;
 const badgeVariants = {};
-badgeVariants[fn(9325).BadgeCategory.STAFF] = { imageSource: _modDef6659 };
-let obj2 = { imageSource: _modDef6659 };
-badgeVariants[fn(9325).BadgeCategory.PARTNERED] = { imageSource: _modDef6660 };
-const obj3 = { imageSource: _modDef6660 };
-badgeVariants[fn(9325).BadgeCategory.VERIFIED] = { imageSource: _modDef6659 };
-const obj4 = { imageSource: _modDef6659 };
-badgeVariants[fn(9325).BadgeCategory.COMMUNITY] = { imageSource: _modDef9331, imageSourceLight: _modDef9332, premiumImageSource: _modDef9333 };
-const obj5 = { imageSource: _modDef9331, imageSourceLight: _modDef9332, premiumImageSource: _modDef9333 };
-badgeVariants[fn(9325).BadgeCategory.DISCOVERABLE] = { imageSource: _modDef9334 };
-const obj6 = { imageSource: _modDef9334 };
-badgeVariants[fn(9325).BadgeCategory.VERIFIED_AND_PARTNERED] = { imageSource: _modDef6659 };
-badgeVariants[fn(9325).BadgeCategory.NONE] = {};
+badgeVariants[fn(9341).BadgeCategory.STAFF] = { imageSource: _modDef6673 };
+let obj2 = { imageSource: _modDef6673 };
+badgeVariants[fn(9341).BadgeCategory.PARTNERED] = { imageSource: _modDef6674 };
+const obj3 = { imageSource: _modDef6674 };
+badgeVariants[fn(9341).BadgeCategory.VERIFIED] = { imageSource: _modDef6673 };
+const obj4 = { imageSource: _modDef6673 };
+badgeVariants[fn(9341).BadgeCategory.COMMUNITY] = { imageSource: _modDef9347, imageSourceLight: _modDef9348, premiumImageSource: _modDef9349 };
+const obj5 = { imageSource: _modDef9347, imageSourceLight: _modDef9348, premiumImageSource: _modDef9349 };
+badgeVariants[fn(9341).BadgeCategory.DISCOVERABLE] = { imageSource: _modDef9350 };
+const obj6 = { imageSource: _modDef9350 };
+badgeVariants[fn(9341).BadgeCategory.VERIFIED_AND_PARTNERED] = { imageSource: _modDef6673 };
+badgeVariants[fn(9341).BadgeCategory.NONE] = {};
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_badge/native/GuildBadgeImageSource.tsx");
 

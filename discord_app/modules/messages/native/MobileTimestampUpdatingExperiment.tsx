@@ -1,7 +1,7 @@
-// === Module 11835: MobileTimestampUpdatingExperiment ===
+// === Module 11869: MobileTimestampUpdatingExperiment ===
 
-// Module 11835 (MobileTimestampUpdatingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 11869 (MobileTimestampUpdatingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-10-mobile-timestamp-updating", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

@@ -1,22 +1,22 @@
-// === Module 5121: PermissionStore ===
+// === Module 5136: PermissionStore ===
 
-// Module 5121 (PermissionStore)
+// Module 5136 (PermissionStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5052 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5126 */;
-import ThreadActionUtils from "ThreadActionUtils" /* 5129 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5130 */;
-import ImpersonateStore from "ImpersonateStore" /* 5094 */;
-import LurkingStore from "LurkingStore" /* 5122 */;
-import StageInstanceStore from "StageInstanceStore" /* 5043 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5067 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5141 */;
+import ThreadActionUtils from "ThreadActionUtils" /* 5144 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5145 */;
+import ImpersonateStore from "ImpersonateStore" /* 5109 */;
+import LurkingStore from "LurkingStore" /* 5137 */;
+import StageInstanceStore from "StageInstanceStore" /* 5058 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -242,12 +242,12 @@ function computePermissions(context, overwrites, roles, excludeGuildPermissions)
   NONE = tmpResult4.computePermissions({ user: UserStore.getCurrentUser(), context, overwrites, roles, checkElevated: true, excludeGuildPermissions });
   const obj3 = { user: UserStore.getCurrentUser(), context, overwrites, roles, checkElevated: true, excludeGuildPermissions };
 }
-const ChannelRecord = fn(5042);
+const ChannelRecord = fn(5057);
 ({ ChannelRecordBase: closure_8, THREAD_CHANNEL_TYPES: closure_9 } = ChannelRecord);
-const GuildRecord = fn(5056);
+const GuildRecord = fn(5071);
 ({ isGuildOwner: closure_10, isGuildOwnerWithRequiredMfaLevel: closure_11 } = GuildRecord);
 const Permissions = fn(1071).Permissions;
-let closure_18 = fn(5125).MemberSafetyPagePermissions;
+let closure_18 = fn(5140).MemberSafetyPagePermissions;
 const dependencyMap = {};
 const dependencyMap2 = {};
 const dependencyMap3 = {};

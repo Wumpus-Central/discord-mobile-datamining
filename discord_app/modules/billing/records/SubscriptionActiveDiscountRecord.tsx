@@ -1,6 +1,6 @@
-// === Module 2186: SubscriptionActiveDiscountRecord ===
+// === Module 2187: SubscriptionActiveDiscountRecord ===
 
-// Module 2186 (SubscriptionActiveDiscountRecord)
+// Module 2187 (SubscriptionActiveDiscountRecord)
 import Record from "Record" /* 1409 */;
 
 const constants = fn(1391).DiscountUserUsageLimitIntervalTypes;

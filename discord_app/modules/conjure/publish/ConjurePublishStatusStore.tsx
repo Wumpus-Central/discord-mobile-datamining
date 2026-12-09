@@ -1,11 +1,11 @@
-// === Module 7769: ConjurePublishStatusStore ===
+// === Module 7786: ConjurePublishStatusStore ===
 
-// Module 7769 (ConjurePublishStatusStore)
+// Module 7786 (ConjurePublishStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7770 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7787 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 
 require = fn;
 const map = new Map();
@@ -30,8 +30,8 @@ prototype["getPublishStatus"] = function getPublishStatus(id) {
   }
   return value;
 };
-prototype["isProjectPublishing"] = function isProjectPublishing(projectId) {
-  return set.has(projectId);
+prototype["isProjectPublishing"] = function isProjectPublishing(id) {
+  return set.has(id);
 };
 prototype["getPublishApprovalUrl"] = function getPublishApprovalUrl(projectId) {
   value = map1.get(projectId);

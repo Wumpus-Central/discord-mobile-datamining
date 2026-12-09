@@ -1,6 +1,6 @@
-// === Module 10498: OrderUtils ===
+// === Module 10511: OrderUtils ===
 
-// Module 10498 (OrderUtils)
+// Module 10511 (OrderUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -36,7 +36,7 @@ let closure_4 = async function _discardDraftOrder(arg0) {
           ({ checkoutSucceeded: closure_129_0, order: closure_129_1 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp8) {
@@ -89,7 +89,7 @@ let closure_4 = async function _discardDraftOrder(arg0) {
     }
   }
 };
-const OrderStatus = fn(5937).OrderStatus;
+const OrderStatus = fn(5951).OrderStatus;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/checkout/utils/OrderUtils.native.tsx");
 

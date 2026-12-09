@@ -1,12 +1,12 @@
-// === Module 6658: GuildBadge ===
+// === Module 6672: GuildBadge ===
 
-// Module 6658 (GuildBadge)
+// Module 6672 (GuildBadge)
 import native from "native" /* 1188 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5052 */;
-import _modDef6659 from "module_6659" /* 6659 */;
-import _modDef6660 from "module_6660" /* 6660 */;
-import _modDef6661 from "module_6661" /* 6661 */;
-import _modDef6662 from "module_6662" /* 6662 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5067 */;
+import _modDef6673 from "module_6673" /* 6673 */;
+import _modDef6674 from "module_6674" /* 6674 */;
+import _modDef6675 from "module_6675" /* 6675 */;
+import _modDef6676 from "module_6676" /* 6676 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -97,7 +97,7 @@ class GuildBadge {
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsx = fn(21).jsx;
 let obj = { PARTNERED: 0, [0]: "PARTNERED", VERIFIED: 1, [1]: "VERIFIED", PARTNERED_BLACK: 2, [2]: "PARTNERED_BLACK", VERIFIED_BLACK: 3, [3]: "VERIFIED_BLACK", NONE: 4, [4]: "NONE" };
-let obj2 = { [VERIFIED]: _modDef6659, [PARTNERED]: _modDef6660, [VERIFIED_BLACK]: _modDef6661, [PARTNERED_BLACK]: _modDef6662, [obj.NONE]: null };
+let obj2 = { [VERIFIED]: _modDef6673, [PARTNERED]: _modDef6674, [VERIFIED_BLACK]: _modDef6675, [PARTNERED_BLACK]: _modDef6676, [obj.NONE]: null };
 ({ VERIFIED, PARTNERED, VERIFIED_BLACK, PARTNERED_BLACK } = obj);
 GuildBadge.Sizes = fn(1188).Icon.Sizes;
 const size = fn(2);

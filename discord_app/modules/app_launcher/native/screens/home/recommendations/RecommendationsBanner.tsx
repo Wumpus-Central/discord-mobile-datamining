@@ -1,12 +1,12 @@
-// === Module 12987: RecommendationsBanner ===
+// === Module 13012: RecommendationsBanner ===
 
-// Module 12987 (RecommendationsBanner)
+// Module 13012 (RecommendationsBanner)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8635 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8741 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8823 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12943 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8650 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8757 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8839 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12968 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
 
@@ -15,12 +15,12 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ BANNER_HEIGHT: closure_6, EMPTY_STRING_SNOWFLAKE_ID: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_9 = createStyles.createStyles({ imageContainer: { width: "100%", height: "100%" }, image: { width: "100%", height: "100%" } });
 let closure_10 = noop.memo(function RecommendationBannerEmbedded(applicationId) {
   let heroMediaDimensions;
-  let obj = heroMediaDimensions(12128);
-  heroMediaDimensions = heroMediaDimensions(12979).useHeroMediaDimensions({ width: obj.useRequiredAppLauncherContext().width });
+  let obj = heroMediaDimensions(12163);
+  heroMediaDimensions = heroMediaDimensions(13004).useHeroMediaDimensions({ width: obj.useRequiredAppLauncherContext().width });
   const tmp4 = useEmbeddedActivityBackgroundDefault({ applicationId: applicationId.applicationId, size: heroMediaDimensions.width, names: ["embedded_cover"] });
   importDefault = tmp4;
   items = [heroMediaDimensions, tmp4];

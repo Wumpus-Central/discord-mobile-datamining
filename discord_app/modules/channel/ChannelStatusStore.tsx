@@ -1,10 +1,10 @@
-// === Module 9729: ChannelStatusStore ===
+// === Module 9745: ChannelStatusStore ===
 
-// Module 9729 (ChannelStatusStore)
+// Module 9745 (ChannelStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
 
 require = fn;
 function handleConnectionReset() {

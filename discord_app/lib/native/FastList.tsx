@@ -1,19 +1,19 @@
-// === Module 7389: FastList ===
+// === Module 7403: FastList ===
 
-// Module 7389 (FastList)
+// Module 7403 (FastList)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import NativeViewDefault from "NativeView" /* 6657 */;
-import BottomSheetModal from "BottomSheetModal" /* 6942 */;
-import refObjectUnionAsPropDefault from "refObjectUnionAsProp" /* 7391 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import NativeViewDefault from "NativeView" /* 6671 */;
+import BottomSheetModal from "BottomSheetModal" /* 6956 */;
+import refObjectUnionAsPropDefault from "refObjectUnionAsProp" /* 7405 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const discord_common_shallowEqualDefault = discord_common_shallowEqual;
-const module_1658 = _mod1658;
+const module_1659 = _mod1659;
 
 require = fn;
 function renderDefaultEmpty() {
@@ -26,8 +26,8 @@ function FastListScrollWorklet(scrollViewRef) {
   scrollViewRef = scrollViewRef.scrollViewRef;
   _require = scrollViewRef;
   ({ scrollPosValue, horizontal, onScrollWorklet } = scrollViewRef);
-  const mutable = require("module_1658").makeMutable(false);
-  obj = require("module_1658");
+  const mutable = require("module_1659").makeMutable(false);
+  obj = require("module_1659");
   items = [closure_29, horizontal, mutable, scrollPosValue, onScrollWorklet];
   _require = undefined;
   let event;
@@ -64,7 +64,7 @@ function FastListScrollWorklet(scrollViewRef) {
   FastListTsx2.__closure = items1;
   FastListTsx2.__workletHash = 15276307591274;
   FastListTsx2.__initData = tmp2;
-  event = require("module_1658").useEvent(FastListTsx2, ["onScroll"]);
+  event = require("module_1659").useEvent(FastListTsx2, ["onScroll"]);
   const items2 = [event, scrollViewRef];
   const effect = noop.useEffect(() => {
     const tmp = closure_1_9(_undefined.current);
@@ -1043,7 +1043,7 @@ let closure_20 = noop.memo(function FastListStickySectionRendererComponent(child
     items.push(layoutStart + 1);
     items1.push(1);
   }
-  const items2 = [closure_19, scrollPosValue, _mod1658.interpolate, items, items1, horizontal];
+  const items2 = [closure_19, scrollPosValue, _mod1659.interpolate, items, items1, horizontal];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -1086,7 +1086,7 @@ let closure_20 = noop.memo(function FastListStickySectionRendererComponent(child
   FastListTsx1.__workletHash = 2474480770200;
   FastListTsx1.__initData = tmp11;
   const Children = noop.Children;
-  const animatedStyle = _mod1658.useAnimatedStyle(FastListTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(FastListTsx1);
   const onlyResult = Children.only(children.children(section, fastListInstance, scrollPosValue, layoutStart));
   let style;
   if (null != onlyResult) {
@@ -1115,7 +1115,7 @@ let closure_20 = noop.memo(function FastListStickySectionRendererComponent(child
   }
   const items5 = [cloneElementResult, false];
   obj4.children = items5;
-  return refs(module_1658.View, obj4);
+  return refs(module_1659.View, obj4);
 });
 let closure_21 = noop.memo(function _FastListSectionRenderer(disableWrapper) {
   ({ layoutSize, children, fastListInstance, section, recyclerKey, horizontal } = disableWrapper);
@@ -1855,7 +1855,7 @@ prototype4["getInitialState"] = function getInitialState(endImportTime, setInfo,
     const result2 = scrollPosValue.set(tmp10);
     self.scrollPosValue = scrollPosValue;
   } else {
-    self.scrollPosValue = _mod1658.makeMutable(tmp10);
+    self.scrollPosValue = _mod1659.makeMutable(tmp10);
   }
   if (endImportTime > 0) {
     let computeResult = setInfo.compute(tmp3, sum, items, true);
@@ -2270,7 +2270,7 @@ prototype4["render"] = function render() {
 };
 FastList.defaultProps = { batchesToRender: 12, contentInset: { top: 0, right: 0, left: 0, bottom: 0 }, disableLegacyGestureHandling: false, disableRecyclingOnFullCompute: false, stickyHeaderFooter: false };
 let closure_29 = { code: "(function FastListTsx2(event){let[horizontal,workletMounted,scrollPosValue,onScrollWorklet]=this.__closure;const scrollPosition=!horizontal?event.contentOffset.y:event.contentOffset.x;const contentSize=!horizontal?event.contentSize.height:event.contentSize.width;if(contentSize===0&&!workletMounted.get())return;workletMounted.set(true);scrollPosValue.set(Math.min(scrollPosition,contentSize));if(onScrollWorklet!=null){const layoutSize=!horizontal?event.layoutMeasurement.height:event.layoutMeasurement.width;onScrollWorklet(scrollPosition,contentSize,layoutSize);}})" };
-const animatedComponent = module_1658.createAnimatedComponent(FastList);
+const animatedComponent = module_1659.createAnimatedComponent(FastList);
 let size = fn(2);
 let result = size.fileFinishedImporting("lib/native/FastList.tsx");
 

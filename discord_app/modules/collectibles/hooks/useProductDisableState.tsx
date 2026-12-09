@@ -1,10 +1,10 @@
-// === Module 9506: useProductDisableState ===
+// === Module 9522: useProductDisableState ===
 
-// Module 9506 (useProductDisableState)
+// Module 9522 (useProductDisableState)
 import initialize from "initialize" /* 504 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import util from "util" /* 1113 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 
 require = fn;
 const size = fn(2);

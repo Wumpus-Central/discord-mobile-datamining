@@ -1,9 +1,9 @@
-// === Module 17729: ClipboardCheckIcon ===
+// === Module 17751: ClipboardCheckIcon ===
 
-// Module 17729 (ClipboardCheckIcon)
+// Module 17751 (ClipboardCheckIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod17730 from "module_17730" /* 17730 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod17752 from "module_17752" /* 17752 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ClipboardCheckIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17730, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17752, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

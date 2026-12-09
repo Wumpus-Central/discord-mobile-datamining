@@ -1,7 +1,7 @@
-// === Module 2131: TelemetryRingNative ===
+// === Module 2132: TelemetryRingNative ===
 
-// Module 2131 (TelemetryRingNative)
-import NativeTelemetryRingModuleDefault from "NativeTelemetryRingModule" /* 2132 */;
+// Module 2132 (TelemetryRingNative)
+import NativeTelemetryRingModuleDefault from "NativeTelemetryRingModule" /* 2133 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/telemetry_ring/native/TelemetryRingNative.android.tsx");

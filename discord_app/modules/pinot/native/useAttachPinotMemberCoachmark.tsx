@@ -1,12 +1,12 @@
-// === Module 11711: useAttachPinotMemberCoachmark ===
+// === Module 11743: useAttachPinotMemberCoachmark ===
 
-// Module 11711 (useAttachPinotMemberCoachmark)
+// Module 11743 (useAttachPinotMemberCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef3628 from "module_3628" /* 3628 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ExperimentalWebIcon from "ExperimentalWebIcon" /* 11712 */;
-import PinotAnalytics from "PinotAnalytics" /* 11714 */;
+import _modDef3631 from "module_3631" /* 3631 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ExperimentalWebIcon from "ExperimentalWebIcon" /* 11744 */;
+import PinotAnalytics from "PinotAnalytics" /* 11746 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,7 +17,7 @@ function renderWebIcon() {
 }
 const Constants = fn(1071);
 ({ HelpdeskArticles: closure_4, UserSettingsSections: hasOwnProperty } = Constants);
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const size = fn(2);
@@ -40,10 +40,10 @@ export function useAttachPinotMemberCoachmark(ref1, channel, bottom) {
   const memo = guild_id.useMemo(() => {
     let obj = { title: null, description: null, renderImgComponent: null, visible: null, position: null, offsetY: 12, onDismiss: null, buttonLabel: null, buttonVariant: "primary", onButtonPress: null };
     const intl = util.intl;
-    obj.title = intl.string(_modDef3628.MrT2mn);
+    obj.title = intl.string(_modDef3631.MrT2mn);
     let obj2 = { children: null };
     const intl2 = util.intl;
-    items = [intl2.string(_modDef3628.x9NGts), "\n", ];
+    items = [intl2.string(_modDef3631.x9NGts), "\n", ];
     let obj3 = {
       variant: "body-sm/medium",
       color: "text-link",
@@ -57,7 +57,7 @@ export function useAttachPinotMemberCoachmark(ref1, channel, bottom) {
       children: null
     };
     const intl3 = util.intl;
-    obj3.children = intl3.string(_modDef3628.eJZ8MS);
+    obj3.children = intl3.string(_modDef3631.eJZ8MS);
     items[2] = metroImportDefault(Text_Text.Text, obj3);
     obj2.children = items;
     obj.description = React6(React5, obj2);

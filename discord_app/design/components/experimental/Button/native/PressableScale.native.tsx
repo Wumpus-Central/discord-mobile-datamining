@@ -1,17 +1,17 @@
-// === Module 9105: PressableScale ===
+// === Module 9121: PressableScale ===
 
-// Module 9105 (PressableScale)
-import _mod1658 from "module_1658" /* 1658 */;
-import ButtonHooks from "ButtonHooks" /* 5731 */;
+// Module 9121 (PressableScale)
+import _mod1659 from "module_1659" /* 1659 */;
+import ButtonHooks from "ButtonHooks" /* 5745 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
-const module_1658 = _mod1658;
+const module_1659 = _mod1659;
 
 require = fn;
 let closure_2 = ["style"];
 const jsx = fn(21).jsx;
-let closure_5 = module_1658.createAnimatedComponent(fn(17).Pressable);
+let closure_5 = module_1659.createAnimatedComponent(fn(17).Pressable);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/experimental/Button/native/PressableScale.native.tsx");
 
@@ -22,7 +22,7 @@ export function PressableScale(scaleAmountInPx) {
   }
   ({ onPressIn, onPressOut, ref } = scaleAmountInPx);
   const merged = Object.assign(scaleAmountInPx, Object.assign({ style: 0, scaleAmountInPx: 0, onLayout: 0, onPressIn: 0, onPressOut: 0, ref: 0 }));
-  const sharedValue = _mod1658.useSharedValue(0);
+  const sharedValue = _mod1659.useSharedValue(0);
   const buttonPressAnimationProps = ButtonHooks.useButtonPressAnimationProps(sharedValue, num, scaleAmountInPx.onLayout, onPressIn, onPressOut);
   const obj3 = {};
   const merged1 = Object.assign(_objectWithoutProperties(buttonPressAnimationProps, closure_2));

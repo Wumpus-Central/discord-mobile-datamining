@@ -1,8 +1,8 @@
-// === Module 11728: useCanSearchForumPostsByChannelId ===
+// === Module 11760: useCanSearchForumPostsByChannelId ===
 
-// Module 11728 (useCanSearchForumPostsByChannelId)
-import ChannelStore from "ChannelStore" /* 5038 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+// Module 11760 (useCanSearchForumPostsByChannelId)
+import ChannelStore from "ChannelStore" /* 5053 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 
 const require = globalThis.__r;
 

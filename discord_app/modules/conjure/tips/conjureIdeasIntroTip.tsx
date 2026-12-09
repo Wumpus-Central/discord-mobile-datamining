@@ -1,8 +1,8 @@
-// === Module 19121: conjureIdeasIntroTip ===
+// === Module 19171: conjureIdeasIntroTip ===
 
-// Module 19121 (conjureIdeasIntroTip)
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19122 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19123 */;
+// Module 19171 (conjureIdeasIntroTip)
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19172 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19173 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,22 +12,22 @@ function resolveIdeasIntroTip(agentIdle) {
       if (!agentIdle.isPublishing) {
         if (!agentIdle.publishEvalPending) {
           if (!agentIdle.publishEvalShown) {
-            if (obj.isBotPermissionsReviewPending(tmp)) {
+            if (obj.isBotPermissionsReviewPending(agentIdle)) {
               return null;
             } else {
               if (agentIdle.justRemixed) {
-                let tmp9 = c3;
+                let tmp8 = c3;
               } else {
-                tmp9 = null;
-                if (null != tmp5) {
-                  if (tmp6) {
+                tmp8 = null;
+                if (null != tmp4) {
+                  if (tmp5) {
                   }
                 }
               }
               let str = null;
-              if (null != tmp9) {
+              if (null != tmp8) {
                 str = null;
-                if (tmp2 >= tmp9) {
+                if (tmp >= tmp8) {
                   str = "card";
                 }
               }

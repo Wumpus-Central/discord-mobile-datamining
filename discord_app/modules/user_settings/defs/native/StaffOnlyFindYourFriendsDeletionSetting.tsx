@@ -1,7 +1,7 @@
-// === Module 16780: StaffOnlyFindYourFriendsDeletionSetting ===
+// === Module 16818: StaffOnlyFindYourFriendsDeletionSetting ===
 
-// Module 16780 (StaffOnlyFindYourFriendsDeletionSetting)
-import _mod5104 from "module_5104" /* 5104 */;
+// Module 16818 (StaffOnlyFindYourFriendsDeletionSetting)
+import _mod5119 from "module_5119" /* 5119 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -96,14 +96,14 @@ const ActivityIndicator = fn(17).ActivityIndicator;
 const jsx = fn(21).jsx;
 const identity = fn(1260);
 let closure_6 = identity.createWithEqualityFn(() => ({ isLoading: false }));
-const SettingBuilders = fn(11785);
+const SettingBuilders = fn(11818);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     return "STAFF ONLY - Find your friends deletion";
   },
-  parent: fn(8424).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8439).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useIsDisabled: function useIsFindYourFriendsDeletionDisabled() {
-    return closure_6((isLoading) => isLoading.isLoading, _mod5104.shallow);
+    return closure_6((isLoading) => isLoading.isLoading, _mod5119.shallow);
   },
   onPress: function onFindYourFriendsDeletionPress() {
     const self = this;
@@ -115,10 +115,10 @@ const pressable = SettingBuilders.createPressable({
     }
     return applyArgumentsResult;
   },
-  usePredicate: fn(16781).useStaffOrDeveloperSettingPredicate,
+  usePredicate: fn(16819).useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
-    if (closure_6((isLoading) => isLoading.isLoading, _mod5104.shallow)) {
+    if (closure_6((isLoading) => isLoading.isLoading, _mod5119.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;

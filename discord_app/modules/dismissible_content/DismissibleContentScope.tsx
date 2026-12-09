@@ -1,8 +1,8 @@
-// === Module 9655: DismissibleContentScope ===
+// === Module 9671: DismissibleContentScope ===
 
-// Module 9655 (DismissibleContentScope)
+// Module 9671 (DismissibleContentScope)
 import LoggerDefault from "Logger" /* 3 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5028 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5043 */;
 
 require = fn;
 function tagDismissibleContentKind(content) {

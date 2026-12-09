@@ -1,25 +1,25 @@
-// === Module 11885: ConversationExperiments ===
+// === Module 11920: ConversationExperiments ===
 
-// Module 11885 (ConversationExperiments)
-import GuildStore from "GuildStore" /* 5060 */;
+// Module 11920 (ConversationExperiments)
+import GuildStore from "GuildStore" /* 5075 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-let ApexExperiment = fn(1454);
+let ApexExperiment = fn(1453);
 let obj2 = { kind: "user", name: "2026-03-conversation-highlighting-utility", defaultConfig: { enabled: false }, variations: null };
 let obj3 = { 1: null, 2: { enabled: false } };
 obj3[2] = { enabled: true };
 obj2.variations = obj3;
 const apexExperiment = ApexExperiment.createApexExperiment(obj2);
-ApexExperiment = fn(1454);
+ApexExperiment = fn(1453);
 const obj5 = { kind: "guild", name: "2026-06-topical-navigation-guild", defaultConfig: { enabled: false }, variations: null };
 const obj6 = { 1: null };
 obj6[1] = { enabled: true };
 obj5.variations = obj6;
 const apexExperiment1 = ApexExperiment.createApexExperiment(obj5);
-ApexExperiment = fn(1454);
+ApexExperiment = fn(1453);
 const obj8 = { kind: "user", name: "2026-04-topical-navigation-staff-control", defaultConfig: { enabled: false }, variations: null };
 const obj9 = { 1: null };
 obj9[1] = { enabled: true };

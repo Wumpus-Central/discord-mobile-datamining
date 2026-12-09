@@ -1,6 +1,6 @@
-// === Module 8319: ShopBlockType ===
+// === Module 8335: ShopBlockType ===
 
-// Module 8319 (ShopBlockType)
+// Module 8335 (ShopBlockType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ShopBlockType.tsx");

@@ -1,11 +1,11 @@
-// === Module 7297: JoinServer ===
+// === Module 7311: JoinServer ===
 
-// Module 7297 (JoinServer)
+// Module 7311 (JoinServer)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7299 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7313 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -28,11 +28,11 @@ class OrSeparator {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const CreateGuildConstants = fn(7298);
+const CreateGuildConstants = fn(7312);
 ({ CREATE_GUILD_SMALL_SCREEN_MAX_HEIGHT: closure_6, CreateGuildModalStates: metroImportDefault } = CreateGuildConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { growSpacing: { flexGrow: 2, minHeight: nativeDefault.space.PX_24 }, container: null, innerSeparator: null, separator: null, orText: null, header: null, description: null, exampleText: null };
 let obj3 = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
 obj2.container = { flexGrow: 2, paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
@@ -55,7 +55,7 @@ export default function JoinServer(arg0) {
   let navigation;
   ({ error, inviteString, onInviteChange } = arg0);
   const tmp = closure_11();
-  navigation = navigation(1505).useNavigation();
+  navigation = navigation(1506).useNavigation();
   items = [navigation];
   const obj2 = { keyboardShouldPersistTaps: "handled", contentContainerStyle: null, children: null };
   const items1 = [tmp.container, ];
@@ -72,11 +72,11 @@ export default function JoinServer(arg0) {
     const obj5 = { style: tmp.header, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
     const intl = tmp3(1113).intl;
     obj5.children = intl.string(tmp3(1113).t.jlfuFW);
-    const items2 = [closure_8(tmp3(5711).Text, obj5), ];
+    const items2 = [closure_8(tmp3(5725).Text, obj5), ];
     const obj6 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: null };
     const intl2 = tmp3(1113).intl;
     obj6.children = intl2.string(tmp3(1113).t.lVvN3A);
-    items2[1] = closure_8(tmp3(5711).Text, obj6);
+    items2[1] = closure_8(tmp3(5725).Text, obj6);
     obj4.children = items2;
     tmp6Result = closure_9(closure_10, obj4);
   }
@@ -92,7 +92,7 @@ export default function JoinServer(arg0) {
   const intl4 = tmp3(1113).intl;
   obj8.accessibilityLabel = intl4.string(navigation(1113).t.qreV25);
   obj8.onSubmitEditing = onDone;
-  items3[1] = closure_8(navigation(6916).TextInput, obj8);
+  items3[1] = closure_8(navigation(6930).TextInput, obj8);
   const obj9 = { style: tmp.exampleText, variant: "body-sm/medium", color: "text-muted", children: null };
   const intl5 = tmp3(1113).intl;
   obj9.children = intl5.format(navigation(1113).t.vwWaTe, {
@@ -103,7 +103,7 @@ export default function JoinServer(arg0) {
       return closure_1_8(navigation(dependencyMap[6]).Text, { variant: "body-sm/medium", color: "text-default", children }, arg1);
     }
   });
-  items3[2] = closure_8(navigation(5711).Text, obj9);
+  items3[2] = closure_8(navigation(5725).Text, obj9);
   obj7.children = items3;
   const items4 = [closure_9(closure_4, obj7), ];
   const obj11 = { children: null };
@@ -116,7 +116,7 @@ export default function JoinServer(arg0) {
   obj13.loading = submitting;
   obj13.disabled = submitting;
   obj13.onPress = onDone;
-  items5[1] = closure_8(navigation(5725).Button, obj13);
+  items5[1] = closure_8(navigation(5739).Button, obj13);
   items5[2] = closure_8(OrSeparator, {});
   const obj14 = { size: "lg", variant: "secondary", text: null, accessibilityLabel: null, onPress: null };
   const intl8 = tmp3(1113).intl;
@@ -124,7 +124,7 @@ export default function JoinServer(arg0) {
   const intl9 = tmp3(1113).intl;
   obj14.accessibilityLabel = intl9.string(navigation(1113).t["MOqX/G"]);
   obj14.onPress = callback;
-  items5[3] = closure_8(navigation(5725).Button, obj14);
+  items5[3] = closure_8(navigation(5739).Button, obj14);
   obj11.children = items5;
   items4[1] = closure_9(closure_10, obj11);
   obj2.children = items4;

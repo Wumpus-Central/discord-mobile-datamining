@@ -1,14 +1,14 @@
-// === Module 19813: useLaunchPadAnimatedStyles ===
+// === Module 19875: useLaunchPadAnimatedStyles ===
 
-// Module 19813 (useLaunchPadAnimatedStyles)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11781 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12918 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18910 */;
+// Module 19875 (useLaunchPadAnimatedStyles)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11814 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12943 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18960 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const LAUNCH_PAD_SPRING_CONFIG = LaunchPadConstants.LAUNCH_PAD_SPRING_CONFIG;
@@ -25,7 +25,7 @@ export default function useLaunchpadAnimatedStyles(launchPadSharedState) {
   let tmp = closure_5();
   let tmp3 = useAnimatedKeyboardHeightDefault();
   const tmp4 = useWindowDimensionsSharedValueDefault();
-  items = [closure_7, spring_spring.withSpring, _mod1658.interpolate, launchPadSharedState, tmp4, LAUNCH_PAD_SPRING_CONFIG, closure_6, gestureState, launchPadShown, closure_4, tmp3];
+  items = [closure_7, spring_spring.withSpring, _mod1659.interpolate, launchPadSharedState, tmp4, LAUNCH_PAD_SPRING_CONFIG, closure_6, gestureState, launchPadShown, closure_4, tmp3];
   c4 = undefined;
   c5 = undefined;
   c6 = undefined;
@@ -76,8 +76,8 @@ export default function useLaunchpadAnimatedStyles(launchPadSharedState) {
   useLaunchPadAnimatedStylesNativeTsx2.__closure = items1;
   useLaunchPadAnimatedStylesNativeTsx2.__workletHash = 1394437830917;
   useLaunchPadAnimatedStylesNativeTsx2.__initData = tmp7;
-  const animatedStyle = _mod1658.useAnimatedStyle(useLaunchPadAnimatedStylesNativeTsx2);
-  let items2 = [closure_8, spring_spring.withSpring, _mod1658.interpolate, launchPadSharedState, LAUNCH_PAD_SPRING_CONFIG];
+  const animatedStyle = _mod1659.useAnimatedStyle(useLaunchPadAnimatedStylesNativeTsx2);
+  let items2 = [closure_8, spring_spring.withSpring, _mod1659.interpolate, launchPadSharedState, LAUNCH_PAD_SPRING_CONFIG];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -91,7 +91,7 @@ export default function useLaunchpadAnimatedStyles(launchPadSharedState) {
   useLaunchPadAnimatedStylesNativeTsx3.__workletHash = 7887737074117;
   useLaunchPadAnimatedStylesNativeTsx3.__initData = tmp19;
   let obj2 = { launchPadCoverStyles: null, launchPadStyles: null };
-  const items4 = [tmp.launchPadCover, _mod1658.useAnimatedStyle(useLaunchPadAnimatedStylesNativeTsx3)];
+  const items4 = [tmp.launchPadCover, _mod1659.useAnimatedStyle(useLaunchPadAnimatedStylesNativeTsx3)];
   obj2.launchPadCoverStyles = items4;
   const items5 = [tmp.launchPad, animatedStyle, { paddingTop: useSafeAreaInsetsDefault().top }];
   obj2.launchPadStyles = items5;

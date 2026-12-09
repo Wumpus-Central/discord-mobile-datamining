@@ -1,28 +1,28 @@
-// === Module 11463: EmojiPickerActionSheet ===
+// === Module 11482: EmojiPickerActionSheet ===
 
-// Module 11463 (EmojiPickerActionSheet)
+// Module 11482 (EmojiPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import Search_SearchBar from "Search/SearchBar" /* 7367 */;
-import EmojiPickerUtils from "EmojiPickerUtils" /* 11028 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11462 */;
-import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11464 */;
-import BurstReactionToggleDefault from "BurstReactionToggle" /* 11466 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import Search_SearchBar from "Search/SearchBar" /* 7381 */;
+import EmojiPickerUtils from "EmojiPickerUtils" /* 11047 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11481 */;
+import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11483 */;
+import BurstReactionToggleDefault from "BurstReactionToggle" /* 11485 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-const EmojiPickerSource = fn(11032).EmojiPickerSource;
+const EmojiPickerSource = fn(11051).EmojiPickerSource;
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;
 const EmojiIntention = fn(1392).EmojiIntention;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const EmojiPickerActionSheet = "EmojiPickerActionSheet";
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { header: { flexDirection: "column" }, searchContainer: { display: "flex", flexDirection: "row", marginBottom: -nativeDefault.space.PX_16 }, content: null, background: null, headerText: null, headerSpacer: null, burstReaction: null };
 let obj3 = { display: "flex", flexDirection: "row", marginBottom: -nativeDefault.space.PX_16 };
 obj2.content = { paddingHorizontal: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT };

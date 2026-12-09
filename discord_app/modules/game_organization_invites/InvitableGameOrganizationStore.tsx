@@ -1,21 +1,16 @@
-// === Module 12064: InvitableGameOrganizationStore ===
+// === Module 12099: InvitableGameOrganizationStore ===
 
-// Module 12064 (InvitableGameOrganizationStore)
+// Module 12099 (InvitableGameOrganizationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 11499 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 11500 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 11518 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 11519 */;
 import size from "module_2" /* 2 */;
 
 function fromServerInvitableGameOrganization(game_organization) {
-  const obj = { organization: GameOrganizationModels.gameOrganizationFromServer(game_organization.game_organization), application: null, displayNoun: null };
+  const obj = { organization: GameOrganizationModels.gameOrganizationFromServer(game_organization.game_organization), application: null };
   obj.application = fromServerGameOrganization.fromServerGameOrganizationApplication(game_organization.application);
-  let display_noun = game_organization.application_config.display_noun;
-  if (display_noun == null) {
-    display_noun = null;
-  }
-  obj.displayNoun = display_noun;
   return obj;
 }
 const QueryIds = Constants.QueryIds;

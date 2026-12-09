@@ -1,11 +1,11 @@
-// === Module 8244: ApplicationCommandAutocompleteStore ===
+// === Module 8260: ApplicationCommandAutocompleteStore ===
 
-// Module 8244 (ApplicationCommandAutocompleteStore)
+// Module 8260 (ApplicationCommandAutocompleteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2122 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8245 */;
+import Server from "Server" /* 2123 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8261 */;
 
 require = fn;
 function handleInit() {

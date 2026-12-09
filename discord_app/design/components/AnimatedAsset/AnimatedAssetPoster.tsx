@@ -1,8 +1,8 @@
-// === Module 17920: AnimatedAssetPoster ===
+// === Module 17943: AnimatedAssetPoster ===
 
-// Module 17920 (AnimatedAssetPoster)
-import AnimatedAssetLayout from "AnimatedAssetLayout" /* 17919 */;
-import webpLadder from "webpLadder" /* 17921 */;
+// Module 17943 (AnimatedAssetPoster)
+import AnimatedAssetLayout from "AnimatedAssetLayout" /* 17942 */;
+import webpLadder from "webpLadder" /* 17944 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 4096;
@@ -24,7 +24,7 @@ export function getAnimatedAssetPoster(usePlainPoster) {
   } else {
     if (null == measured) {
       if (tmp) {
-        return { url: "formatToPlainString", isProxy: true };
+        return { url: "formatToPlainString", isProxy: null };
       }
     }
     let ratio;

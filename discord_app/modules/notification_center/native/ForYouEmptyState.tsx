@@ -1,16 +1,16 @@
-// === Module 18758: ForYouEmptyState ===
+// === Module 18806: ForYouEmptyState ===
 
-// Module 18758 (ForYouEmptyState)
+// Module 18806 (ForYouEmptyState)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import MailboxSpotIllustration from "MailboxSpotIllustration" /* 18759 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import MailboxSpotIllustration from "MailboxSpotIllustration" /* 18807 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_5 = createStyles.createStyles({ image: { marginBottom: 16 }, container: { paddingHorizontal: 48, alignItems: "center", justifyContent: "center" }, headerText: { fontSize: 18, marginTop: 16, marginBottom: 8 }, text: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notification_center/native/ForYouEmptyState.tsx");

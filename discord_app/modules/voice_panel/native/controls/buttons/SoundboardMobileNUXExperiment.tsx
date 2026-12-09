@@ -1,7 +1,7 @@
-// === Module 18689: SoundboardMobileNUXExperiment ===
+// === Module 18737: SoundboardMobileNUXExperiment ===
 
-// Module 18689 (SoundboardMobileNUXExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18737 (SoundboardMobileNUXExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-12-soundboard-mobile-nux", defaultConfig: { enabled: false }, variations: null };

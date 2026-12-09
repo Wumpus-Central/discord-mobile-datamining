@@ -1,7 +1,7 @@
-// === Module 8935: DiscoverFetchFailureReason ===
+// === Module 8951: DiscoverFetchFailureReason ===
 
-// Module 8935 (DiscoverFetchFailureReason)
-import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 8934 */;
+// Module 8951 (DiscoverFetchFailureReason)
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 8950 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/DiscoverFetchFailureReason.tsx");

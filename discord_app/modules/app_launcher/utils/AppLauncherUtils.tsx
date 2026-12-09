@@ -1,22 +1,22 @@
-// === Module 12158: AppLauncherUtils ===
+// === Module 12193: AppLauncherUtils ===
 
-// Module 12158 (AppLauncherUtils)
+// Module 12193 (AppLauncherUtils)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Server from "Server" /* 2122 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2156 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7846 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8251 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12129 */;
-import getPlatformDefault from "getPlatform" /* 12160 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12162 */;
+import Server from "Server" /* 2123 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7860 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8267 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12164 */;
+import getPlatformDefault from "getPlatform" /* 12195 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12197 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9902 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import AppLauncherStore from "AppLauncherStore" /* 12159 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9918 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import AppLauncherStore from "AppLauncherStore" /* 12194 */;
 
 const require = globalThis.__r;
 
@@ -67,8 +67,8 @@ function getShelfBadgeTypeIfActive(application) {
 }
 let closure_3 = ["fakeAppIconURL"];
 const ApplicationFlags = fn(1071).ApplicationFlags;
-const BuiltInSectionId = fn(6676).BuiltInSectionId;
-const MessageSendLocation = fn(5194).MessageSendLocation;
+const BuiltInSectionId = fn(6690).BuiltInSectionId;
+const MessageSendLocation = fn(5209).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_launcher/utils/AppLauncherUtils.tsx");
 

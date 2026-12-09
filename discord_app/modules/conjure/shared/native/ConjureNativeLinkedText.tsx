@@ -1,10 +1,10 @@
-// === Module 18975: ConjureNativeLinkedText ===
+// === Module 19026: ConjureNativeLinkedText ===
 
-// Module 18975 (ConjureNativeLinkedText)
-import Text_Text from "Text/Text" /* 5711 */;
-import conjureMarkup from "conjureMarkup" /* 18976 */;
-import conjureLinkifyBareDomains from "conjureLinkifyBareDomains" /* 18985 */;
-import conjureShortLinks from "conjureShortLinks" /* 18986 */;
+// Module 19026 (ConjureNativeLinkedText)
+import Text_Text from "Text/Text" /* 5725 */;
+import conjureMarkup from "conjureMarkup" /* 19027 */;
+import conjureLinkifyBareDomains from "conjureLinkifyBareDomains" /* 19036 */;
+import conjureShortLinks from "conjureShortLinks" /* 19037 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

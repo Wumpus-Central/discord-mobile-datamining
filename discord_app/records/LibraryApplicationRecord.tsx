@@ -1,11 +1,11 @@
-// === Module 2169: LibraryApplicationRecord ===
+// === Module 2170: LibraryApplicationRecord ===
 
-// Module 2169 (LibraryApplicationRecord)
+// Module 2170 (LibraryApplicationRecord)
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import _modDef2174 from "module_2174" /* 2174 */;
+import _modDef2175 from "module_2175" /* 2175 */;
 import Record from "Record" /* 1409 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import EntitlementRecord from "EntitlementRecord" /* 2171 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import EntitlementRecord from "EntitlementRecord" /* 2172 */;
 
 const Constants = fn(1071);
 ({ LibraryApplicationFlags: hasOwnProperty, Distributors: closure_6, SKUTypes: metroImportDefault } = Constants);
@@ -32,7 +32,7 @@ LibraryApplicationRecord["createFromServer"] = function createFromServer(id) {
   const obj2 = { id: id.sku.id, type: id.sku.type, premium: id.sku.premium, preorderReleaseAt: null, preorderApproximateReleaseDate: null };
   let entitlementsResult = null;
   if (null != id.sku.preorder_release_at) {
-    entitlements = _modDef2174;
+    entitlements = _modDef2175;
     entitlementsResult = entitlements(id.sku.preorder_release_at);
   }
   obj2.preorderReleaseAt = entitlementsResult;

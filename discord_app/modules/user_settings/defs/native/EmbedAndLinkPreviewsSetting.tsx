@@ -1,10 +1,10 @@
-// === Module 17526: EmbedAndLinkPreviewsSetting ===
+// === Module 17548: EmbedAndLinkPreviewsSetting ===
 
-// Module 17526 (EmbedAndLinkPreviewsSetting)
+// Module 17548 (EmbedAndLinkPreviewsSetting)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

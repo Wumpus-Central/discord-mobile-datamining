@@ -1,9 +1,9 @@
-// === Module 12027: ClockXIcon ===
+// === Module 12062: ClockXIcon ===
 
-// Module 12027 (ClockXIcon)
+// Module 12062 (ClockXIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod12028 from "module_12028" /* 12028 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod12063 from "module_12063" /* 12063 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ClockXIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12028, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12063, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

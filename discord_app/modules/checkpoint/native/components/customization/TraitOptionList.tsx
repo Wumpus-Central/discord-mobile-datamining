@@ -1,14 +1,14 @@
-// === Module 12839: TraitOptionList ===
+// === Module 12865: TraitOptionList ===
 
-// Module 12839 (TraitOptionList)
+// Module 12865 (TraitOptionList)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6490 */;
-import inlineStyles from "inlineStyles" /* 8048 */;
-import TraitOptionItem from "TraitOptionItem" /* 12840 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6504 */;
+import inlineStyles from "inlineStyles" /* 8062 */;
+import TraitOptionItem from "TraitOptionItem" /* 12866 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 
 const inlineStylesDefault = inlineStyles;
 
@@ -24,12 +24,12 @@ function SelectedWindow(size) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const CHECKPOINT_PRIMARY = fn(6122).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6136).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_13 = createStyles.createStyles({ assetList: { paddingHorizontal: PX_16 }, radioGroup: { flexDirection: "row", gap: PX_12 }, selectorOverlay: { position: "absolute", left: PX_16, top: 0 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/native/components/customization/TraitOptionList.tsx");
@@ -89,17 +89,17 @@ export default function TraitOptionList(size) {
   closure_6 = size(504).useStateFromStores(items, () => closure_7.useReducedMotion);
   let obj = size(504);
   let tmp2 = size;
-  closure_7 = options(12584)(options(12814));
-  const tmp4 = options(12584);
-  const isScreenReaderEnabled = size(5694).useIsScreenReaderEnabled();
+  closure_7 = options(12610)(options(12840));
+  const tmp4 = options(12610);
+  const isScreenReaderEnabled = size(5708).useIsScreenReaderEnabled();
   noop.useRef(null);
   const ref = noop.useRef(false);
   closure_11 = noop.useRef(null);
   const bound = Math.max(options.findIndex((optionId) => optionId.optionId === dependencyMap), 0);
-  const tmp8 = options(6665)(bound);
-  let obj2 = size(5694);
-  [tmp10, c13] = disabled(noop.useState(options(1499)().width), 2);
-  const width = size(12840).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const tmp8 = options(6679)(bound);
+  let obj2 = size(5708);
+  [tmp10, c13] = disabled(noop.useState(options(1500)().width), 2);
+  const width = size(12866).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   c15 = sum;
   const ref1 = noop.useRef(null);
@@ -231,14 +231,14 @@ export default function TraitOptionList(size) {
   obj4.contentContainerStyle = items2;
   const obj5 = { style: tmp.radioGroup, accessibilityRole: "radiogroup", accessibilityLabel: null, children: null };
   const tmp15 = ref;
-  const tmp9 = disabled(noop.useState(options(1499)().width), 2);
-  obj5.accessibilityLabel = tmp2(6490).getCustomizationOptionName(size.customizationOption);
+  const tmp9 = disabled(noop.useState(options(1500)().width), 2);
+  obj5.accessibilityLabel = tmp2(6504).getCustomizationOptionName(size.customizationOption);
   obj5.children = options.map((traitOption, index) => {
     size = traitOption;
     closure_1 = index;
     const obj = { size, traitOption, accessibilityLabel: null, isSelected: null, showSelectedBorder: null, hideCornerFlag: null, disabled: null, onPress: null };
-    const tmp2 = options(12840);
-    obj.accessibilityLabel = size(6490).getAssetAccessibilityLabel(traitOption, { skipRarity: skipDescription, skipDescription });
+    const tmp2 = options(12866);
+    obj.accessibilityLabel = size(6504).getAssetAccessibilityLabel(traitOption, { skipRarity: skipDescription, skipDescription });
     obj.isSelected = traitOption.optionId === closure_2;
     let tmp5 = isScreenReaderEnabled;
     if (isScreenReaderEnabled) {

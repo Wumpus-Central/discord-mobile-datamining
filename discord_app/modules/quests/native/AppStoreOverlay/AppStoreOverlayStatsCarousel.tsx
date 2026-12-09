@@ -1,15 +1,15 @@
-// === Module 9817: AppStoreOverlayStatsCarousel ===
+// === Module 9833: AppStoreOverlayStatsCarousel ===
 
-// Module 9817 (AppStoreOverlayStatsCarousel)
+// Module 9833 (AppStoreOverlayStatsCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import AnalyticsActions from "AnalyticsActions" /* 9673 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9684 */;
-import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9818 */;
-import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9819 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import AnalyticsActions from "AnalyticsActions" /* 9689 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9700 */;
+import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9834 */;
+import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9835 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -118,7 +118,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 let closure_10 = 130 + nativeDefault.space.PX_16;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { carousel: { marginHorizontal: -nativeDefault.space.PX_16 }, carouselContent: null, statCard: null, statCardExpanded: null, expandedCarouselContent: null, secondaryRow: null };
 let obj3 = { marginHorizontal: -nativeDefault.space.PX_16 };
 obj2.carouselContent = { gap: nativeDefault.space.PX_16, paddingLeft: nativeDefault.space.PX_16, paddingRight: nativeDefault.space.PX_16 };

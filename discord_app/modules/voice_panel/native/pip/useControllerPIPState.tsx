@@ -1,25 +1,25 @@
-// === Module 19923: useControllerPIPState ===
+// === Module 19985: useControllerPIPState ===
 
-// Module 19923 (useControllerPIPState)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5110 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12186 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18711 */;
-import useSelfHasVideoDefault from "useSelfHasVideo" /* 19925 */;
-import calculatePIPStateDefault from "calculatePIPState" /* 19926 */;
+// Module 19985 (useControllerPIPState)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5125 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12221 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18759 */;
+import useSelfHasVideoDefault from "useSelfHasVideo" /* 19987 */;
+import calculatePIPStateDefault from "calculatePIPState" /* 19988 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import FramesStore from "FramesStore" /* 5384 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15612 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import FramesStore from "FramesStore" /* 5398 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15640 */;
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(19927);
+const useExternalPipSelectedTileDefault = tmp6(19989);
 require = fn;
-const VoicePanelModes = fn(11594).VoicePanelModes;
-const ActivityPanelModes = fn(5387).ActivityPanelModes;
-const asLaunched = fn(5385).asLaunched;
+const VoicePanelModes = fn(11621).VoicePanelModes;
+const ActivityPanelModes = fn(5401).ActivityPanelModes;
+const asLaunched = fn(5399).asLaunched;
 let closure_12 = { code: "(function useControllerPIPStateTsx1(){let[scale,pipAvoidanceSpecs,windowDimensions,safeArea]=this.__closure;return{scale:scale.get(),pipAvoidanceSpecs:pipAvoidanceSpecs.get(),windowDimensions:windowDimensions.get(),safeArea:safeArea.get()};})" };
 let closure_13 = { code: "(function useControllerPIPStateTsx2(current){let[clampPIPScale,pipState,scale]=this.__closure;const newScale=clampPIPScale({scale:current.scale,width:pipState.width,containerHeight:pipState.containerHeight,showSecondaryPIP:pipState.showSecondaryPIP,windowDimensions:current.windowDimensions,safeArea:current.safeArea,pipAvoidanceSpecs:current.pipAvoidanceSpecs});if(current.scale!==newScale){scale.set(newScale);}})" };
 const size = fn(2);
@@ -35,9 +35,9 @@ export function useControllerPIPState(channelId) {
   const mode = channelId.mode;
   _slicedToArray = undefined;
   ({ windowDimensions, pipAvoidanceSpecs, safeArea } = channelId);
-  let obj = require("module_1658");
+  let obj = require("module_1659");
   const sharedValue = obj.useSharedValue(require("VoicePanelPIPScaleCache").getVoicePanelPIPScaleCached());
-  const ref = noop.useRef({ id: "fill", mode: "AnalyticEvents", width: false, height: null, containerHeight: "body-xs/medium", showSecondaryPIP: "text-default", scale: sharedValue });
+  const ref = noop.useRef({ id: "find", mode: "AnalyticEvents", width: false, height: null, containerHeight: "sku", showSecondaryPIP: null, scale: sharedValue });
   const obj2 = require("VoicePanelPIPScaleCache");
   items = [PIPSpeakerStore];
   closure_129_0 = channelId;
@@ -150,7 +150,7 @@ export function useControllerPIPState(channelId) {
   useControllerPIPStateTsx2.__closure = items6;
   useControllerPIPStateTsx2.__workletHash = 16873305114518;
   useControllerPIPStateTsx2.__initData = tmp24;
-  const animatedReaction = require("module_1658").useAnimatedReaction(useControllerPIPStateTsx1, useControllerPIPStateTsx2);
+  const animatedReaction = require("module_1659").useAnimatedReaction(useControllerPIPStateTsx1, useControllerPIPStateTsx2);
   const items7 = [focusedId, layoutManager, tmp11];
   const effect1 = noop.useEffect(() => {
     _undefined3((safeAreaState) => {

@@ -1,7 +1,7 @@
-// === Module 19800: PremiumTrialOfferActionSheetKillSwitchExperiment ===
+// === Module 19862: PremiumTrialOfferActionSheetKillSwitchExperiment ===
 
-// Module 19800 (PremiumTrialOfferActionSheetKillSwitchExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 19862 (PremiumTrialOfferActionSheetKillSwitchExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2025-09-premium-trial-offer-action-sheet-ks", kind: "user", defaultConfig: { enabled: false }, variations: null };

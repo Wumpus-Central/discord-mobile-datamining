@@ -1,7 +1,7 @@
-// === Module 5033: DcfUnchangedPoolRemovalExperiment ===
+// === Module 5048: DcfUnchangedPoolRemovalExperiment ===
 
-// Module 5033 (DcfUnchangedPoolRemovalExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 5048 (DcfUnchangedPoolRemovalExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-12-dcf-skip-rearbitration-on-unchanged-pool-removal", kind: "user", defaultConfig: { enabled: false }, variations: null };

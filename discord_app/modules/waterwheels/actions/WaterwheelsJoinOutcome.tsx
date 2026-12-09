@@ -1,8 +1,8 @@
-// === Module 18453: WaterwheelsJoinOutcome ===
+// === Module 18477: WaterwheelsJoinOutcome ===
 
-// Module 18453 (WaterwheelsJoinOutcome)
+// Module 18477 (WaterwheelsJoinOutcome)
 import Constants from "Constants" /* 1071 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6587 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6601 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;

@@ -1,9 +1,9 @@
-// === Module 19521: ChannelDetailsMoreButton ===
+// === Module 19573: ChannelDetailsMoreButton ===
 
-// Module 19521 (ChannelDetailsMoreButton)
-import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9031 */;
-import _modDef9226 from "module_9226" /* 9226 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10616 */;
+// Module 19573 (ChannelDetailsMoreButton)
+import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9047 */;
+import _modDef9242 from "module_9242" /* 9242 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10629 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,9 +21,9 @@ export default function MoreButton(channel) {
       let obj2 = { accessibilityLabel: null, source: null, onPress: null };
       const intl = channel(1113).intl;
       obj2.accessibilityLabel = intl.string(channel(1113).t["UKOtz+"]);
-      obj2.source = _modDef9226;
+      obj2.source = _modDef9242;
       obj2.onPress = tmp;
-      obj.children = jsx(channel(9021).HeaderIconButton, { accessibilityLabel: null, source: null, onPress: null });
+      obj.children = jsx(channel(9037).HeaderIconButton, { accessibilityLabel: null, source: null, onPress: null });
       tmp2 = jsx(PressableNavigatorButtonWrapperDefault, { children: null });
     } else {
       tmp2 = null;

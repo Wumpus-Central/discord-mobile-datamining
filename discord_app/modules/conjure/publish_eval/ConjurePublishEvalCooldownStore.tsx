@@ -1,6 +1,6 @@
-// === Module 10796: ConjurePublishEvalCooldownStore ===
+// === Module 10811: ConjurePublishEvalCooldownStore ===
 
-// Module 10796 (ConjurePublishEvalCooldownStore)
+// Module 10811 (ConjurePublishEvalCooldownStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

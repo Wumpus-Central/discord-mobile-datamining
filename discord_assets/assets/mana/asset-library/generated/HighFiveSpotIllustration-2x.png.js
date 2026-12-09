@@ -1,6 +1,6 @@
-// === Module 12260: ? ===
+// === Module 12296: ? ===
 
-// Module 12260
+// Module 12296
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/HighFiveSpotIllustration-2x.png.js");

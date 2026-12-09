@@ -1,21 +1,21 @@
-// === Module 12479: AppealIngestionSpeedBump ===
+// === Module 12505: AppealIngestionSpeedBump ===
 
-// Module 12479 (AppealIngestionSpeedBump)
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12481 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12486 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12487 */;
+// Module 12505 (AppealIngestionSpeedBump)
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12507 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12512 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12513 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8011 */;
+import SafetyHubStore from "SafetyHubStore" /* 8025 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(7985);
+const SafetyHubConstants = fn(7999);
 ({ SafetyHubAnalyticsActions: hasOwnProperty, SafetyHubLinks: closure_6 } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_9 = createStyles.createStyles({ container: { flex: 1, alignSelf: "stretch", paddingHorizontal: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionSpeedBump.tsx");
@@ -100,7 +100,7 @@ export default function AppealIngestionSpeedBump(arg0) {
     const obj10 = { variant: "body-xs/normal", children: null };
     const intl6 = tmp2(1113).intl;
     obj10.children = intl6.format(tmp2(1113).t.WMUgCX, {});
-    isDsaEligible = closure_7(tmp2(5711).Text, obj10);
+    isDsaEligible = closure_7(tmp2(5725).Text, obj10);
   }
   const obj11 = { children: null };
   items2[5] = isDsaEligible;

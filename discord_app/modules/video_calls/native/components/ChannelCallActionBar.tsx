@@ -1,35 +1,35 @@
-// === Module 14353: ChannelCallActionBar ===
+// === Module 14377: ChannelCallActionBar ===
 
-// Module 14353 (ChannelCallActionBar)
+// Module 14377 (ChannelCallActionBar)
 import util from "util" /* 1113 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5754 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7613 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import CallsUtils from "CallsUtils" /* 9237 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9848 */;
-import VoiceChatHooks from "VoiceChatHooks" /* 9860 */;
-import CallBarActionAll from "CallBarAction" /* 9887 */;
-import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 9890 */;
-import useIsRemoteDefault from "useIsRemote" /* 9895 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9899 */;
-import StreamActionCreators from "StreamActionCreators" /* 11916 */;
-import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12203 */;
-import CameraLottie from "CameraLottie" /* 14354 */;
-import _modDef14357 from "module_14357" /* 14357 */;
-import _modDef14358 from "module_14358" /* 14358 */;
-import _modDef14359 from "module_14359" /* 14359 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14361 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 14399 */;
-import DisconnectRemoteButton from "DisconnectRemoteButton" /* 14423 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5786 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7627 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import CallsUtils from "CallsUtils" /* 9253 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9864 */;
+import VoiceChatHooks from "VoiceChatHooks" /* 9876 */;
+import CallBarActionAll from "CallBarAction" /* 9903 */;
+import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 9906 */;
+import useIsRemoteDefault from "useIsRemote" /* 9911 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9915 */;
+import StreamActionCreators from "StreamActionCreators" /* 11951 */;
+import useScreenshareUtilsDefault from "useScreenshareUtils" /* 12238 */;
+import CameraLottie from "CameraLottie" /* 14378 */;
+import _modDef14381 from "module_14381" /* 14381 */;
+import _modDef14382 from "module_14382" /* 14382 */;
+import _modDef14383 from "module_14383" /* 14383 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14385 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 14423 */;
+import DisconnectRemoteButton from "DisconnectRemoteButton" /* 14447 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import GameConsoleStore from "GameConsoleStore" /* 5393 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import GameConsoleStore from "GameConsoleStore" /* 5407 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9876 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9892 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
 
@@ -258,7 +258,7 @@ function LeaveActivityButton(isSmallSize) {
     obj2.applicationId = applicationId;
     const result = leaveEmbeddedActivity.leaveEmbeddedActivity(obj2);
   };
-  obj.source = _modDef14359;
+  obj.source = _modDef14383;
   obj.isSmallSize = isSmallSize.isSmallSize;
   return colors(CallBarActionAll.PrimaryActionButton, obj);
 }
@@ -297,8 +297,8 @@ function useActionBarSecondButton(channel) {
 }
 function useActionBarPrimaryButtons(channel) {
   channel = channel.channel;
-  const isConnectedToVoiceChannel = channel(9860).useIsConnectedToVoiceChannel(channel);
-  const obj = channel(9860);
+  const isConnectedToVoiceChannel = channel(9876).useIsConnectedToVoiceChannel(channel);
+  const obj = channel(9876);
   items = [ChannelRTCStore, AuthenticationStore];
   closure_1 = channel(504).useStateFromStores(items, () => {
     const selectedParticipant = ChannelRTCStore.getSelectedParticipant(channel.id);
@@ -339,14 +339,14 @@ function useActionBarPrimaryButtons(channel) {
   return obj6;
 }
 const View = fn(17).View;
-const ParticipantTypes = fn(5397).ParticipantTypes;
-const Features = fn(5401).Features;
+const ParticipantTypes = fn(5411).ParticipantTypes;
+const Features = fn(5415).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5189);
-let obj2 = { container: { height: fn(9886).CALL_ACTION_BAR_HEIGHT, justifyContent: "center", alignItems: "center", flexDirection: "row" }, containerForFiveButtonLayout: null };
-let obj3 = { height: fn(9886).CALL_ACTION_BAR_HEIGHT, justifyContent: "center", alignItems: "center", flexDirection: "row" };
-obj2.containerForFiveButtonLayout = { height: fn(9886).FIVE_BUTTON_LAYOUT_ACTION_BAR_HEIGHT, paddingHorizontal: 16, paddingTop: fn(9886).FIVE_BUTTON_CONTAINER_PADDING_TOP, paddingBottom: fn(9886).FIVE_BUTTON_CONTAINER_PADDING_BOTTOM, justifyContent: "center", flexDirection: "row" };
+const createStyles = fn(5204);
+let obj2 = { container: { height: fn(9902).CALL_ACTION_BAR_HEIGHT, justifyContent: "center", alignItems: "center", flexDirection: "row" }, containerForFiveButtonLayout: null };
+let obj3 = { height: fn(9902).CALL_ACTION_BAR_HEIGHT, justifyContent: "center", alignItems: "center", flexDirection: "row" };
+obj2.containerForFiveButtonLayout = { height: fn(9902).FIVE_BUTTON_LAYOUT_ACTION_BAR_HEIGHT, paddingHorizontal: 16, paddingTop: fn(9902).FIVE_BUTTON_CONTAINER_PADDING_TOP, paddingBottom: fn(9902).FIVE_BUTTON_CONTAINER_PADDING_BOTTOM, justifyContent: "center", flexDirection: "row" };
 let closure_18 = createStyles.createStyles(obj2);
 let obj5 = { NONE: 0, [0]: "NONE", SCREEN_SHARE_START: 1, [1]: "SCREEN_SHARE_START", SCREEN_SHARE_END: 2, [2]: "SCREEN_SHARE_END", AUDIO_ROUTE: 3, [3]: "AUDIO_ROUTE" };
 let obj6 = { END_STREAM: 0, [0]: "END_STREAM", END_ACTIVITY: 1, [1]: "END_ACTIVITY", END_CALL: 2, [2]: "END_CALL", END_REMOTE: 3, [3]: "END_REMOTE" };

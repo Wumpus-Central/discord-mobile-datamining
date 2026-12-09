@@ -1,13 +1,13 @@
-// === Module 17318: AppearanceSetting ===
+// === Module 17333: AppearanceSetting ===
 
-// Module 17318 (AppearanceSetting)
+// Module 17333 (AppearanceSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
-import _modDef3176 from "module_3176" /* 3176 */;
-import useThemeDefault from "useTheme" /* 5999 */;
-import useActiveTheme from "useActiveTheme" /* 9039 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5213 */;
+import _modDef3177 from "module_3177" /* 3177 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import useActiveTheme from "useActiveTheme" /* 9055 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5228 */;
 
 require = fn;
 function useAppearanceSettingTrailing() {
@@ -18,7 +18,7 @@ function useAppearanceSettingTrailing() {
   const activeThemeType = useActiveTheme.useActiveThemeType();
   if (ActiveThemeType.CUSTOM === activeThemeType) {
     const intl2 = util.intl;
-    return intl2.string(_modDef3176.KSBBpC);
+    return intl2.string(_modDef3177.KSBBpC);
   } else if (ActiveThemeType.CLIENT === activeThemeType) {
     let name;
     if (stateFromStores != null) {
@@ -39,14 +39,14 @@ function useAppearanceSettingTrailing() {
   }
 }
 const ActiveThemeType = fn(1196).ActiveThemeType;
-const SettingBuilders = fn(11785);
+const SettingBuilders = fn(11818);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["iHH+ky"]);
   },
   parent: null,
-  IconComponent: fn(17319).PaintPaletteIcon,
+  IconComponent: fn(17334).PaintPaletteIcon,
   useTrailing: useAppearanceSettingTrailing,
   screen: {
     route: fn(1071).UserSettingsSections.APPEARANCE,

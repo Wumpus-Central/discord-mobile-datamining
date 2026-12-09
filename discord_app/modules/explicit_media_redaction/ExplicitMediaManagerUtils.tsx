@@ -1,7 +1,7 @@
-// === Module 20189: ExplicitMediaManagerUtils ===
+// === Module 20247: ExplicitMediaManagerUtils ===
 
-// Module 20189 (ExplicitMediaManagerUtils)
-import ThreadMembersStore from "ThreadMembersStore" /* 8224 */;
+// Module 20247 (ExplicitMediaManagerUtils)
+import ThreadMembersStore from "ThreadMembersStore" /* 8240 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaManagerUtils.tsx");

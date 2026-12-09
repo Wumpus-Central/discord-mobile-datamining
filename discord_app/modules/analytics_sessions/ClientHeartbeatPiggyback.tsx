@@ -1,7 +1,7 @@
-// === Module 15185: ClientHeartbeatPiggyback ===
+// === Module 15210: ClientHeartbeatPiggyback ===
 
-// Module 15185 (ClientHeartbeatPiggyback)
-import RunningGameStore from "RunningGameStore" /* 2144 */;
+// Module 15210 (ClientHeartbeatPiggyback)
+import RunningGameStore from "RunningGameStore" /* 2145 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/analytics_sessions/ClientHeartbeatPiggyback.tsx");

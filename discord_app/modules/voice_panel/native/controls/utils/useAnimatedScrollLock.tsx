@@ -1,8 +1,8 @@
-// === Module 12998: useAnimatedScrollLock ===
+// === Module 13023: useAnimatedScrollLock ===
 
-// Module 12998 (useAnimatedScrollLock)
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
+// Module 13023 (useAnimatedScrollLock)
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,10 +26,10 @@ export function useAnimatedScrollLock(arg0) {
   ({ onScrollHandler, onScrollHandlerWorkletized } = obj);
   context = noop.useContext(context);
   const ref = noop.useRef(undefined);
-  const sharedValue = _mod1658.useSharedValue(false);
-  const sharedValue1 = _mod1658.useSharedValue(0);
+  const sharedValue = _mod1659.useSharedValue(false);
+  const sharedValue1 = _mod1659.useSharedValue(0);
   let gestureRef;
-  const sharedValue2 = _mod1658.useSharedValue(false);
+  const sharedValue2 = _mod1659.useSharedValue(false);
   if (context != null) {
     gestureRef = context.gestureRef;
   }
@@ -57,8 +57,8 @@ export function useAnimatedScrollLock(arg0) {
   if (isDragScrolling == null) {
     isDragScrolling = sharedValue2;
   }
-  const animatedRef = _mod1658.useAnimatedRef();
-  const tmp3Result = _mod1658;
+  const animatedRef = _mod1659.useAnimatedRef();
+  const tmp3Result = _mod1659;
   items = [_undefined5, isDragScrolling];
   [tmp13, tmp14] = items;
   const obj5 = { onBeginDrag: null, onEndDrag: null, onMomentumEnd: null, onScroll: null };
@@ -118,7 +118,7 @@ export function useAnimatedScrollLock(arg0) {
   onMomentumEnd.__workletHash = 3109808246259;
   onMomentumEnd.__initData = tmp18;
   obj5.onMomentumEnd = onMomentumEnd;
-  const items6 = [closure_8, isDragScrolling, closure_3, _mod1658.scrollTo, animatedRef, scrollOffsetValue, scrollLocked, onScrollHandler, _mod1711.scheduleOnRN, onScrollHandlerWorkletized];
+  const items6 = [closure_8, isDragScrolling, closure_3, _mod1659.scrollTo, animatedRef, scrollOffsetValue, scrollLocked, onScrollHandler, _mod1712.scheduleOnRN, onScrollHandlerWorkletized];
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
@@ -169,8 +169,8 @@ export function useAnimatedScrollLock(arg0) {
   onScroll.__workletHash = 12056309843492;
   onScroll.__initData = tmp21;
   obj5.onScroll = onScroll;
-  const tmp3Result3 = _mod1658;
-  const animatedScrollHandler = _mod1658.useAnimatedScrollHandler(obj5);
+  const tmp3Result3 = _mod1659;
+  const animatedScrollHandler = _mod1659.useAnimatedScrollHandler(obj5);
   const items8 = [closure_9, scrollLocked];
   c0 = undefined;
   [tmp32, tmp33] = items8;
@@ -181,6 +181,6 @@ export function useAnimatedScrollLock(arg0) {
   useAnimatedScrollLockTsx5.__closure = items9;
   useAnimatedScrollLockTsx5.__workletHash = 5672658583564;
   useAnimatedScrollLockTsx5.__initData = tmp32;
-  const tmp3Result4 = _mod1658;
-  return { onScroll: animatedScrollHandler, animatedProps: _mod1658.useAnimatedProps(useAnimatedScrollLockTsx5), scrollerRef: animatedRef, gestureRef };
+  const tmp3Result4 = _mod1659;
+  return { onScroll: animatedScrollHandler, animatedProps: _mod1659.useAnimatedProps(useAnimatedScrollLockTsx5), scrollerRef: animatedRef, gestureRef };
 }

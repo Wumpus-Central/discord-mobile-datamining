@@ -1,7 +1,7 @@
-// === Module 9839: VQRemainingTimeTruncationExperiment ===
+// === Module 9855: VQRemainingTimeTruncationExperiment ===
 
-// Module 9839 (VQRemainingTimeTruncationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 9855 (VQRemainingTimeTruncationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-08-vq-remaining-time-truncation", kind: "user", defaultConfig: { truncateMoreThanSeconds: null }, variations: null };

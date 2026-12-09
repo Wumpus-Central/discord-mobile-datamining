@@ -1,9 +1,9 @@
-// === Module 16314: resolveGameForProfile ===
+// === Module 16341: resolveGameForProfile ===
 
-// Module 16314 (resolveGameForProfile)
+// Module 16341 (resolveGameForProfile)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import GameStore from "GameStore" /* 2145 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import GameStore from "GameStore" /* 2146 */;
 
 const require = fn;
 let closure_6 = async function _resolveGameForProfile(arg0) {
@@ -40,7 +40,7 @@ let closure_6 = async function _resolveGameForProfile(arg0) {
           let application2;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp5) {

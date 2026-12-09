@@ -1,18 +1,18 @@
-// === Module 20191: KvBackgroundManager ===
+// === Module 20249: KvBackgroundManager ===
 
-// Module 20191 (KvBackgroundManager)
+// Module 20249 (KvBackgroundManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20192 */;
+import reportMalformedStorageValuesDefault from "reportMalformedStorageValues" /* 20250 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13322 */;
-import SaveableChannelsStore_mod from "SaveableChannelsStore" /* 9694 */;
-import FileSystemStore from "FileSystemStore" /* 9695 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import MultiAccountStore from "MultiAccountStore" /* 13346 */;
+import SaveableChannelsStore_mod from "SaveableChannelsStore" /* 9710 */;
+import FileSystemStore from "FileSystemStore" /* 9711 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 let require = fn;
-let SaveableChannelsStore = fn(9694);
+let SaveableChannelsStore = fn(9710);
 ({ MAXIMUM_MESSAGES_PER_CHANNEL_DEFAULT: closure_6, MAXIMUM_MESSAGES_PER_CHANNEL_EVER: metroImportDefault } = SaveableChannelsStore);
 let SaveableChannelsStore = SaveableChannelsStore_mod;
 let closure_10 = 5 * DurationsDefault.Millis.MINUTE;
@@ -64,12 +64,12 @@ class KvBackgroundManager extends tmp4 {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      prefix = v1(5067).channels(prefix);
-                      const obj5 = v1(5067);
+                      prefix = v1(5082).channels(prefix);
+                      const obj5 = v1(5082);
                       const obj6 = prefix;
-                      closure_1 = v1(5067).messages(prefix);
-                      const obj7 = v1(5067);
-                      closure_2 = v1(5067).channelsTemp(prefix);
+                      closure_1 = v1(5082).messages(prefix);
+                      const obj7 = v1(5082);
+                      closure_2 = v1(5082).channelsTemp(prefix);
                       if (closure_1_8.canEvictOrphans()) {
                         v1 = 1;
                         c0 = 1;
@@ -93,7 +93,7 @@ class KvBackgroundManager extends tmp4 {
                         };
                         return obj4;
                       }
-                      const obj8 = v1(5067);
+                      const obj8 = v1(5082);
                     }
                   } else if (arg0 === 1) {
                     c0 = 3;
@@ -150,12 +150,12 @@ class KvBackgroundManager extends tmp4 {
                                     let tmp10 = new.target;
                                     let tmp11 = new.target;
                                     let flag = true;
-                                    let table = new c0(5068).Table(items, tmp5, closure_1_0, true);
+                                    let table = new c0(5083).Table(items, tmp5, closure_1_0, true);
                                     let upgradeTransactionResult = table.upgradeTransaction(arg0);
                                     let deleteResult = upgradeTransactionResult.delete();
                                     continue;
                                   }
-                                  tmp = c0(5067).DEPRECATED_KEYSPACES[Symbol.iterator]();
+                                  tmp = c0(5082).DEPRECATED_KEYSPACES[Symbol.iterator]();
                                 }, "deleteDeprecatedKeyspaces"),
                         done: false
                       };

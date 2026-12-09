@@ -1,10 +1,10 @@
-// === Module 15546: DiscordLabsStore ===
+// === Module 15574: DiscordLabsStore ===
 
-// Module 15546 (DiscordLabsStore)
+// Module 15574 (DiscordLabsStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 15547 */;
+import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 15575 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -152,7 +152,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
         [tmp] = item;
         return tmp !== labId;
       }));
-      const f109936 = (arg0) => {
+      const f110238 = (arg0) => {
         currentUser = currentUser.getCurrentUser();
         let enabled;
         if (currentUser != null) {
@@ -170,7 +170,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
       const found = keys.filter((item) => {
         let tmp2 = !tmp;
         if (null == closure_11[item]) {
-          tmp2 = f109937(item);
+          tmp2 = f110239(item);
         }
         return tmp2;
       });
@@ -201,7 +201,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
     }
   },
   CURRENT_USER_UPDATE: function handleCurrentUserUpdate() {
-    const f109936 = (arg0) => {
+    const f110238 = (arg0) => {
       currentUser = currentUser.getCurrentUser();
       let enabled;
       if (currentUser != null) {
@@ -218,7 +218,7 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
     const found = keys.filter((item) => {
       let tmp2 = !tmp;
       if (null == closure_11[item]) {
-        tmp2 = f109937(item);
+        tmp2 = f110239(item);
       }
       return tmp2;
     });
@@ -230,12 +230,12 @@ const discordLabsStore = new DiscordLabsStore(DispatcherDefault, {
     return flag;
   },
   CONNECTION_OPEN: function handleConnectionOpen() {
-    const f109937 = () => true;
+    const f110239 = () => true;
     const keys = Object.keys(closure_12);
     const found = keys.filter((item) => {
       let tmp2 = !tmp;
       if (null == closure_11[item]) {
-        tmp2 = f109937(item);
+        tmp2 = f110239(item);
       }
       return tmp2;
     });

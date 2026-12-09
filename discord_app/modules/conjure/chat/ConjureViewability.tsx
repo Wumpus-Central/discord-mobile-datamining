@@ -1,6 +1,6 @@
-// === Module 19112: ConjureViewability ===
+// === Module 19162: ConjureViewability ===
 
-// Module 19112 (ConjureViewability)
+// Module 19162 (ConjureViewability)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureViewability.tsx");

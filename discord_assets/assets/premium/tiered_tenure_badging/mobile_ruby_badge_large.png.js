@@ -1,6 +1,6 @@
-// === Module 13936: ? ===
+// === Module 13960: ? ===
 
-// Module 13936
+// Module 13960
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/tiered_tenure_badging/mobile_ruby_badge_large.png.js");

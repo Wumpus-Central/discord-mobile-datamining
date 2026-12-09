@@ -1,6 +1,6 @@
-// === Module 6001: useInterval ===
+// === Module 6015: useInterval ===
 
-// Module 6001 (useInterval)
+// Module 6015 (useInterval)
 import noop from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 

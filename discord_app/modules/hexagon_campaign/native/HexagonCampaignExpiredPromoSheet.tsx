@@ -1,8 +1,8 @@
-// === Module 19795: HexagonCampaignExpiredPromoSheet ===
+// === Module 19850: HexagonCampaignExpiredPromoSheet ===
 
-// Module 19795 (HexagonCampaignExpiredPromoSheet)
-import _modDef4724 from "module_4724" /* 4724 */;
-import Text_Text from "Text/Text" /* 5711 */;
+// Module 19850 (HexagonCampaignExpiredPromoSheet)
+import _modDef4729 from "module_4729" /* 4729 */;
+import Text_Text from "Text/Text" /* 5725 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ import noop from "module_19" /* 19 */;
 const require = globalThis.__r;
 
 require = fn;
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/hexagon_campaign/native/HexagonCampaignExpiredPromoSheet.tsx");
@@ -185,16 +185,16 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items2);
   noop = noop.useCallback(() => {
-    const obj = closure_0(16475);
-    const result = obj.trackHexagonCampaignContentClicked({ content: closure_0(6058).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9684).QuestContentCTA.LEARN_MORE });
-    const obj2 = { content: closure_0(6058).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9684).QuestContentCTA.LEARN_MORE };
-    const result1 = closure_0(16567).openHexagonCampaignLearnMore();
+    const obj = closure_0(16505);
+    const result = obj.trackHexagonCampaignContentClicked({ content: closure_0(6072).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9700).QuestContentCTA.LEARN_MORE });
+    const obj2 = { content: closure_0(6072).QuestContent.AD_PERK_MODAL, questContentCTA: closure_0(9700).QuestContentCTA.LEARN_MORE };
+    const result1 = closure_0(16611).openHexagonCampaignLearnMore();
   }, []);
   let obj3 = { illustration: jsx(require("BundleAbstractUI").BundleAbstractUI, { accessible: false }), title: null, description: null, onDismiss: null, actions: null };
   let intl = require("util").intl;
-  obj3.title = intl.string(_modDef4724.bZTNDw);
+  obj3.title = intl.string(_modDef4729.bZTNDw);
   const intl2 = require("util").intl;
-  obj3.description = intl2.format(_modDef4724.uL0TOA, {
+  obj3.description = intl2.format(_modDef4729.uL0TOA, {
     learnMoreHook(children, key) {
       return jsx(Text_Text.Text, { variant: "heading-md/medium", color: "text-link", accessibilityRole: "link", onPress, children }, key);
     }

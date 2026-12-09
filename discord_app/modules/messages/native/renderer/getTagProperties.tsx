@@ -1,12 +1,12 @@
-// === Module 8496: getTagProperties ===
+// === Module 8511: getTagProperties ===
 
-// Module 8496 (getTagProperties)
+// Module 8511 (getTagProperties)
 import _mod17 from "module_17" /* 17 */;
 import util from "util" /* 1113 */;
-import MessageConstants from "MessageConstants" /* 5194 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8497 */;
-import isCrosspostDefault from "isCrosspost" /* 8499 */;
-import _modDef8501 from "module_8501" /* 8501 */;
+import MessageConstants from "MessageConstants" /* 5209 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8512 */;
+import isCrosspostDefault from "isCrosspost" /* 8514 */;
+import _modDef8516 from "module_8516" /* 8516 */;
 import size from "module_2" /* 2 */;
 
 const Image = _mod17.Image;
@@ -35,7 +35,7 @@ export default function getTagProperties(arg0) {
           const intl = util.intl;
           let uri;
           if (isVerifiedBotResult) {
-            uri = Image.resolveAssetSource(_modDef8501).uri;
+            uri = Image.resolveAssetSource(_modDef8516).uri;
           }
           flag = isVerifiedBotResult;
           stringResult = intl.string(util.t["9RNkeF"]);

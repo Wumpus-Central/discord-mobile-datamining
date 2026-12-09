@@ -1,9 +1,12 @@
-// === Module 6128: getComponentChildren ===
+// === Module 6142: getComponentChildren ===
 
-// Module 6128 (getComponentChildren)
-import Server from "Server" /* 2122 */;
-import size from "module_2" /* 2 */;
+// Module 6142 (getComponentChildren)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import Server from "Server" /* 2123 */;
+import _slicedToArray from "module_32" /* 32 */;
 
+require = fn;
+const size = fn(2);
 const result = size.fileFinishedImporting("modules/interaction_components/getComponentChildren.tsx");
 
 export function getComponentChildren(nextResult) {
@@ -30,6 +33,19 @@ export function getComponentChildren(nextResult) {
   } else if (Server.ComponentType.OVERFLOW_MENU === type) {
     const groups = nextResult.groups;
     return groups.flatMap((components) => components.components);
+  } else if (Server.ComponentType.SECTION_V2 === type) {
+    if ("leadingAccessory" in nextResult) {
+      const items3 = [, ];
+      ({ leadingAccessory: arr2[0], trailingAccessory: arr2[1] } = nextResult);
+      let items4 = items3;
+    } else {
+      items4 = [, ];
+      ({ leading_accessory: arr[0], trailing_accessory: arr[1] } = nextResult);
+    }
+    const tmp4 = _slicedToArray(items4, 2);
+    const items5 = [tmp4[0], ];
+    items5[HermesBuiltin.arraySpread(nextResult.components, 1)] = tmp4[1];
+    return items5.filter(GlobalUtils.isNotNullish);
   } else {
     const type2 = nextResult.type;
     return [];

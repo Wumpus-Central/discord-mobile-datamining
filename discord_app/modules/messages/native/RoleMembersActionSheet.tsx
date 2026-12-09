@@ -1,21 +1,21 @@
-// === Module 12055: RoleMembersActionSheet ===
+// === Module 12090: RoleMembersActionSheet ===
 
-// Module 12055 (RoleMembersActionSheet)
+// Module 12090 (RoleMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7578 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7592 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import GuildRoleStore from "GuildRoleStore" /* 5095 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import GuildRoleStore from "GuildRoleStore" /* 5110 */;
 
 require = fn;
 const View = fn(17).View;
-const EVERYONE_CHANNEL_ID = fn(7747).EVERYONE_CHANNEL_ID;
+const EVERYONE_CHANNEL_ID = fn(7761).EVERYONE_CHANNEL_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { header: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16 }, headerText: { flex: 1 }, roleDot: { paddingTop: 0 }, memberCount: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.memberCount = { color: nativeDefault.colors.TEXT_MUTED };
@@ -57,7 +57,7 @@ export default function RoleMembersActionSheet(guildId) {
   let obj2 = guildId(504);
   const tmp9 = roleId;
   const result = roleId(11).castGuildIdAsEveryoneGuildRoleId(guildId);
-  const tmp11 = roleId(7576)(guildId);
+  const tmp11 = roleId(7590)(guildId);
   let tmp12 = null;
   if (roleId !== result) {
     let tmp13;
@@ -80,9 +80,9 @@ export default function RoleMembersActionSheet(guildId) {
     }
     obj5.channelId = channelId;
     obj5.roleId = roleId;
-    obj4.children = closure_8(tmp9(12056), obj5);
-    tmp16Result = closure_8(tmp3(7599).BottomSheet, obj4);
-    let tmp9Result = tmp9(12056);
+    obj4.children = closure_8(tmp9(12091), obj5);
+    tmp16Result = closure_8(tmp3(7613).BottomSheet, obj4);
+    let tmp9Result = tmp9(12091);
   }
   return tmp16Result;
 };

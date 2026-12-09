@@ -1,9 +1,9 @@
-// === Module 19392: useSearchSuggestionsGesture ===
+// === Module 19444: useSearchSuggestionsGesture ===
 
-// Module 19392 (useSearchSuggestionsGesture)
-import _mod1658 from "module_1658" /* 1658 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13222 */;
+// Module 19444 (useSearchSuggestionsGesture)
+import _mod1659 from "module_1659" /* 1659 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13247 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -49,13 +49,13 @@ export function useSearchSuggestionsContext() {
 }
 export function useSearchSuggestionsGesture(channelDetailsSearchContext) {
   _require = channelDetailsSearchContext;
-  const sharedValue = require("module_1658").useSharedValue(false);
-  const obj = require("module_1658");
-  sharedValue1 = require("module_1658").useSharedValue(false);
-  const obj2 = require("module_1658");
-  const animatedRef = require("module_1658").useAnimatedRef();
-  const obj3 = require("module_1658");
-  const animatedRef1 = require("module_1658").useAnimatedRef();
+  const sharedValue = require("module_1659").useSharedValue(false);
+  const obj = require("module_1659");
+  sharedValue1 = require("module_1659").useSharedValue(false);
+  const obj2 = require("module_1659");
+  const animatedRef = require("module_1659").useAnimatedRef();
+  const obj3 = require("module_1659");
+  const animatedRef1 = require("module_1659").useAnimatedRef();
   items = [sharedValue];
   const callback = animatedRef.useCallback((arg0, arg1) => {
     if (arg0 !== arg1) {
@@ -68,7 +68,7 @@ export function useSearchSuggestionsGesture(channelDetailsSearchContext) {
   const memo = animatedRef.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     const ManualResult = Gesture.Manual();
-    items = [closure_7, sharedValue1, _mod1658.measure, animatedRef1, animatedRef, measureRelativeTo, containsPoint, sharedValue];
+    items = [closure_7, sharedValue1, _mod1659.measure, animatedRef1, animatedRef, measureRelativeTo, containsPoint, sharedValue];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;

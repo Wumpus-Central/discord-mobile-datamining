@@ -1,27 +1,28 @@
-// === Module 8633: transformContentInventoryEntryMessageComponent ===
+// === Module 8648: transformContentInventoryEntryMessageComponent ===
 
-// Module 8633 (transformContentInventoryEntryMessageComponent)
+// Module 8648 (transformContentInventoryEntryMessageComponent)
 import _mod17 from "module_17" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import Constants from "Constants" /* 2149 */;
-import ColorUtils from "ColorUtils" /* 5186 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
-import _modDef6706 from "module_6706" /* 6706 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7745 */;
-import _modDef7865 from "module_7865" /* 7865 */;
-import _modDef8161 from "module_8161" /* 8161 */;
-import _modDef8594 from "module_8594" /* 8594 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8634 */;
-import useAvatarColor from "useAvatarColor" /* 8635 */;
-import useHeroColors from "useHeroColors" /* 8636 */;
-import utils from "utils" /* 8638 */;
-import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8639 */;
-import _modDef8640 from "module_8640" /* 8640 */;
-import _modDef8641 from "module_8641" /* 8641 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
+import Constants from "Constants" /* 2150 */;
+import ColorUtils from "ColorUtils" /* 5201 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
+import _modDef6720 from "module_6720" /* 6720 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7759 */;
+import _modDef7879 from "module_7879" /* 7879 */;
+import _modDef8177 from "module_8177" /* 8177 */;
+import _modDef8609 from "module_8609" /* 8609 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8649 */;
+import useAvatarColor from "useAvatarColor" /* 8650 */;
+import useHeroColors from "useHeroColors" /* 8651 */;
+import utils from "utils" /* 8653 */;
+import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8654 */;
+import _modDef8655 from "module_8655" /* 8655 */;
+import ContentInventoryListenedMediaType from "ContentInventoryListenedMediaType" /* 8656 */;
+import _modDef8657 from "module_8657" /* 8657 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +39,7 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
     if (ContentInventoryEntryType.ContentInventoryEntryType.TOP_GAME !== content_type) {
       if (ContentInventoryEntryType.ContentInventoryEntryType.WATCHED_MEDIA === content_type) {
         items = [, ];
-        ({ LARGE: arr7[0], LARGE: arr7[1] } = ImageSizes);
+        ({ LARGE: arr8[0], LARGE: arr8[1] } = ImageSizes);
         const assetImage = ApplicationAssetUtils.getAssetImage(contentInventoryEntry.extra.application_id, contentInventoryEntry.extra.media_assets_large_image, items);
         const application = ApplicationStore.getApplication(contentInventoryEntry.extra.application_id);
         let iconURL;
@@ -46,35 +47,35 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           iconURL = application.getIconURL(ImageSizes.LARGE);
         }
         if (iconURL == null) {
-          iconURL = Image.resolveAssetSource(_modDef8161).uri;
+          iconURL = Image.resolveAssetSource(_modDef8177).uri;
         }
-        let tmp45 = assetImage;
+        let tmp47 = assetImage;
         if (assetImage == null) {
-          tmp45 = iconURL;
+          tmp47 = iconURL;
         }
-        if (tmp45 === Image.resolveAssetSource(_modDef8161).uri) {
-          let tmp47 = items;
+        if (tmp47 === Image.resolveAssetSource(_modDef8177).uri) {
+          let tmp49 = items;
         } else {
-          if (tmpResult29.hasFetchedColors(tmp45)) {
-            const heroColors = useHeroColors.getHeroColors(tmp45);
+          if (tmpResult29.hasFetchedColors(tmp47)) {
+            const heroColors = useHeroColors.getHeroColors(tmp47);
             ({ primaryColor: primaryColor4, secondaryColor: secondaryColor4 } = heroColors);
             const tmpResult30 = useHeroColors;
             const items1 = [ColorUtils.hexToRgba(primaryColor4), ];
             const tmpResult31 = ColorUtils;
             items1[1] = ColorUtils.hexToRgba(secondaryColor4);
-            tmp47 = items1;
+            tmp49 = items1;
             const tmpResult32 = ColorUtils;
           }
           tmpResult29 = useAvatarColor;
         }
-        let tmp49;
-        if (null != tmp47) {
-          let str = contentInventoryEntry.extra.media_assets_large_text;
-          if (str == null) {
-            str = "";
+        let tmp51;
+        if (null != tmp49) {
+          let str2 = contentInventoryEntry.extra.media_assets_large_text;
+          if (str2 == null) {
+            str2 = "";
           }
           const items2 = [];
-          const match = /\w+ (\d+), \w+ (\d+)/.exec(str);
+          const match = /\w+ (\d+), \w+ (\d+)/.exec(str2);
           if (null != match) {
             const intl4 = util.intl;
             const obj2 = { seasonNum: match[1], episodeNum: match[2] };
@@ -87,18 +88,18 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
             const obj3 = { text: sum };
             items2.push(obj3);
           }
-          const obj4 = { imageUrl: tmp45, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp47, platformIconUrl: Image.resolveAssetSource(_modDef8640).uri };
-          tmp49 = obj4;
-          const obj33 = /\w+ (\d+), \w+ (\d+)/;
+          const obj4 = { imageUrl: tmp47, title: contentInventoryEntry.extra.media_title, subtitles: items2, gradientColors: tmp49, platformIconUrl: Image.resolveAssetSource(_modDef8655).uri };
+          tmp51 = obj4;
+          const obj34 = /\w+ (\d+), \w+ (\d+)/;
         }
-        let tmp20 = tmp49;
+        let tmp20 = tmp51;
         const tmpResult = ApplicationAssetUtils;
       } else if (ContentInventoryEntryType.ContentInventoryEntryType.TOP_ARTIST === content_type) {
-        const image_url2 = contentInventoryEntry.extra.media.image_url;
-        let tmp30;
-        if (null != image_url2) {
-          if (tmpResult33.hasFetchedColors(image_url2)) {
-            const heroColors1 = useHeroColors.getHeroColors(image_url2);
+        const image_url = contentInventoryEntry.extra.media.image_url;
+        let tmp32;
+        if (null != image_url) {
+          if (tmpResult33.hasFetchedColors(image_url)) {
+            const heroColors1 = useHeroColors.getHeroColors(image_url);
             ({ primaryColor: primaryColor3, secondaryColor: secondaryColor3 } = heroColors1);
             const tmpResult34 = useHeroColors;
             const items3 = [ColorUtils.hexToRgba(primaryColor3), ];
@@ -114,58 +115,85 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
               const items4 = [];
               const intl = util.intl;
               const obj5 = { count };
-              const obj6 = { badgeUrl: Image.resolveAssetSource(_modDef8594).uri, text: intl.formatToPlainString(util.t.HtifnG, obj5) };
+              const obj6 = { badgeUrl: Image.resolveAssetSource(_modDef8609).uri, text: intl.formatToPlainString(util.t.HtifnG, obj5) };
               items4.push(obj6);
-              const obj7 = { imageUrl: image_url2, title: contentInventoryEntry.extra.artist.name, subtitles: items4, gradientColors: items3, platformIconUrl: Image.resolveAssetSource(_modDef8641).uri };
-              tmp30 = obj7;
+              const obj7 = { imageUrl: image_url, title: contentInventoryEntry.extra.artist.name, subtitles: items4, gradientColors: items3, platformIconUrl: Image.resolveAssetSource(_modDef8657).uri };
+              tmp32 = obj7;
               const formatToPlainStringResult1 = intl.formatToPlainString(util.t.HtifnG, obj5);
             }
             const tmpResult37 = utils;
           }
           tmpResult33 = useAvatarColor;
         }
-        tmp20 = tmp30;
+        tmp20 = tmp32;
       } else if (ContentInventoryEntryType.ContentInventoryEntryType.LISTENED_SESSION === content_type) {
         const first = contentInventoryEntry.extra.entries[0];
-        const image_url = first.media.image_url;
-        const first1 = first.media.artists[0];
-        let name;
-        if (first1 != null) {
-          name = first1.name;
+        let media;
+        if (first != null) {
+          media = first.media;
         }
-        if (name == null) {
-          name = first.media.title;
-        }
-        let tmp25;
-        if (null != image_url) {
-          if (tmpResult38.hasFetchedColors(image_url)) {
-            const heroColors2 = useHeroColors.getHeroColors(image_url);
-            ({ primaryColor: primaryColor2, secondaryColor: secondaryColor2 } = heroColors2);
-            const tmpResult39 = useHeroColors;
-            const items5 = [ColorUtils.hexToRgba(primaryColor2), ];
-            const tmpResult40 = ColorUtils;
-            items5[1] = ColorUtils.hexToRgba(secondaryColor2);
-            const obj8 = { imageUrl: image_url, title: first.media.title, subtitles: null, gradientColors: null, platformIconUrl: null };
-            const obj9 = { text: name };
-            const items6 = [obj9];
-            obj8.subtitles = items6;
-            obj8.gradientColors = items5;
-            obj8.platformIconUrl = Image.resolveAssetSource(_modDef8641).uri;
-            tmp25 = obj8;
-            const tmpResult41 = ColorUtils;
+        if (null != media) {
+          if ("" !== media.image_url) {
+            let uri2 = media.image_url;
+          } else {
+            uri2 = Image.resolveAssetSource(_modDef8177).uri;
           }
-          tmpResult38 = useAvatarColor;
+          ({ title, media_type } = media);
+          if (media_type === ContentInventoryListenedMediaType.ContentInventoryListenedMediaType.PODCAST) {
+            let parent_title = media.parent_title;
+          } else {
+            const artists = media.artists;
+            parent_title = undefined;
+            if (artists != null) {
+              const first1 = artists[0];
+              if (first1 != null) {
+                parent_title = first1.name;
+              }
+            }
+            if (parent_title == null) {
+              parent_title = title;
+            }
+          }
+          if (uri2 === Image.resolveAssetSource(_modDef8177).uri) {
+            let uri3 = items;
+          } else {
+            if (tmpResult38.hasFetchedColors(uri2)) {
+              const heroColors2 = useHeroColors.getHeroColors(uri2);
+              ({ primaryColor: primaryColor2, secondaryColor: secondaryColor2 } = heroColors2);
+              const tmpResult39 = useHeroColors;
+              const items5 = [ColorUtils.hexToRgba(primaryColor2), ];
+              const tmpResult40 = ColorUtils;
+              items5[1] = ColorUtils.hexToRgba(secondaryColor2);
+              uri3 = items5;
+              const tmpResult41 = ColorUtils;
+            }
+            tmpResult38 = useAvatarColor;
+          }
+          if (null != uri3) {
+            const obj8 = { imageUrl: uri2, title, subtitles: null, gradientColors: null, platformIconUrl: null };
+            if ("" !== parent_title) {
+              const obj9 = { text: parent_title };
+              parent_title = [obj9];
+              let items6 = parent_title;
+            } else {
+              items6 = [];
+            }
+            obj8.subtitles = items6;
+            obj8.gradientColors = uri3;
+            uri3 = Image.resolveAssetSource(_modDef8657).uri;
+            obj8.platformIconUrl = uri3;
+          }
         }
-        tmp20 = tmp25;
+        tmp20 = tmp24;
       } else if (ContentInventoryEntryType.ContentInventoryEntryType.LAUNCHED_ACTIVITY === content_type) {
         const application1 = ApplicationStore.getApplication(contentInventoryEntry.extra.application_id);
         let tmp9;
         if (null != application1) {
           let uri = application1.getIconURL(ImageSizes.LARGE);
           if (uri == null) {
-            uri = Image.resolveAssetSource(_modDef8161).uri;
+            uri = Image.resolveAssetSource(_modDef8177).uri;
           }
-          if (uri === Image.resolveAssetSource(_modDef8161).uri) {
+          if (uri === Image.resolveAssetSource(_modDef8177).uri) {
             let tmp7 = items;
           } else {
             if (tmpResult42.hasFetchedColors(uri)) {
@@ -182,18 +210,18 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
           }
           if (null != tmp7) {
             const items8 = [];
-            const obj10 = { badgeUrl: Image.resolveAssetSource(_modDef6706).uri };
+            const obj10 = { badgeUrl: Image.resolveAssetSource(_modDef6720).uri };
             const timestamp = message.timestamp;
             const time = timestamp.getTime();
             const obj11 = {};
             const merged = Object.assign(obj10);
             obj11.text = utils.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time);
             const tmpResult47 = utils;
-            const obj12 = { formatSet: utils.A11Y_FORMAT_SET };
-            obj11.ariaDescription = tmpResult47.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time, obj12);
+            const obj13 = { formatSet: utils.A11Y_FORMAT_SET };
+            obj11.ariaDescription = tmpResult47.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time, obj13);
             items8.push(obj11);
-            const obj13 = { imageUrl: uri, title: contentInventoryEntry.extra.activity_name, subtitles: items8, gradientColors: tmp7 };
-            tmp9 = obj13;
+            const obj14 = { imageUrl: uri, title: contentInventoryEntry.extra.activity_name, subtitles: items8, gradientColors: tmp7 };
+            tmp9 = obj14;
             const tmpResult46 = utils;
           }
         }
@@ -202,37 +230,37 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
     }
     const user = UserStore.getUser(contentInventoryEntry.author_id);
     if (null != user) {
-      const name1 = NicknameUtilsDefault.getName(undefined, undefined, user);
-      const obj14 = { authorId: contentInventoryEntry.author_id, avatarUrl: null, userActionDescription: null, userClickable: null };
+      const name = NicknameUtilsDefault.getName(undefined, undefined, user);
+      const obj15 = { authorId: contentInventoryEntry.author_id, avatarUrl: null, userActionDescription: null, userClickable: null };
       const ensureAvatarSourceResult = utils_AvatarUtils.ensureAvatarSource(user.getAvatarSource(null, undefined, 80));
       let uri1;
       if (ensureAvatarSourceResult != null) {
         uri1 = ensureAvatarSourceResult.uri;
       }
-      obj14.avatarUrl = uri1;
-      obj14.userActionDescription = name1;
-      const obj15 = { ariaDescription: name1 };
-      obj14.userClickable = obj15;
+      obj15.avatarUrl = uri1;
+      obj15.userActionDescription = name;
+      const obj16 = { ariaDescription: name };
+      obj15.userClickable = obj16;
       const tmpResult48 = utils_AvatarUtils;
     }
     if (null != tmp20) {
-      if (null != tmp81) {
-        const obj16 = { contentId: contentInventoryEntry.id };
+      if (null != tmp83) {
+        const obj17 = { contentId: contentInventoryEntry.id };
         const merged1 = Object.assign(tmp20);
-        const merged2 = Object.assign(tmp81);
-        return obj16;
+        const merged2 = Object.assign(tmp83);
+        return obj17;
       }
     }
   }
   const application2 = ApplicationStore.getApplication(contentInventoryEntry.extra.application_id);
-  let tmp54 = null;
+  let tmp56 = null;
   if (null != application2) {
     let game_name = application2.getIconURL(ImageSizes.LARGE);
-    if (game_name == tmp54) {
-      game_name = Image.resolveAssetSource(_modDef8161).uri;
+    if (game_name == tmp56) {
+      game_name = Image.resolveAssetSource(_modDef8177).uri;
     }
-    if (game_name === Image.resolveAssetSource(_modDef8161).uri) {
-      let tmp60 = items;
+    if (game_name === Image.resolveAssetSource(_modDef8177).uri) {
+      let tmp62 = items;
     } else {
       if (tmpResult49.hasFetchedColors(game_name)) {
         const heroColors4 = useHeroColors.getHeroColors(game_name);
@@ -241,51 +269,51 @@ export function transformToRowGeneratedContentInventoryEntryComponent(component)
         const items9 = [ColorUtils.hexToRgba(primaryColor5), ];
         const tmpResult51 = ColorUtils;
         items9[1] = ColorUtils.hexToRgba(secondaryColor5);
-        tmp60 = items9;
+        tmp62 = items9;
         const tmpResult52 = ColorUtils;
       }
       tmpResult49 = useAvatarColor;
     }
-    if (tmp54 != tmp60) {
+    if (tmp56 != tmp62) {
       const items10 = [];
       if (tmpResult53.isEntryTopGame(contentInventoryEntry)) {
         const entryDuration = utils.getEntryDuration(contentInventoryEntry);
-        tmp54 = tmp54 == entryDuration;
-        if (!tmp54) {
+        tmp56 = tmp56 == entryDuration;
+        if (!tmp56) {
           const _Math = Math;
           const rounded = Math.round(entryDuration / DurationsDefault.Seconds.HOUR);
           const intl2 = util.intl;
           const intl3 = util.intl;
-          const obj17 = { hours: rounded };
+          const obj18 = { hours: rounded };
           const _HermesInternal2 = HermesInternal;
-          const obj18 = { badgeUrl: null, text: null };
-          const combined = "" + intl2.string(util.t["/50eHi"]) + " - " + intl3.formatToPlainString(util.t.C0AxoR, obj17);
-          obj18.badgeUrl = Image.resolveAssetSource(_modDef8594).uri;
-          obj18.text = combined;
-          items10.push(obj18);
+          const obj19 = { badgeUrl: null, text: null };
+          const combined = "" + intl2.string(util.t["/50eHi"]) + " - " + intl3.formatToPlainString(util.t.C0AxoR, obj18);
+          obj19.badgeUrl = Image.resolveAssetSource(_modDef8609).uri;
+          obj19.text = combined;
+          items10.push(obj19);
           const stringResult = intl2.string(util.t["/50eHi"]);
         }
         const tmpResult54 = utils;
       } else {
-        const obj19 = { badgeUrl: Image.resolveAssetSource(_modDef7865).uri };
+        const obj20 = { badgeUrl: Image.resolveAssetSource(_modDef7879).uri };
         const timestamp2 = message.timestamp;
         const time1 = timestamp2.getTime();
-        const obj20 = {};
-        const merged3 = Object.assign(obj19);
-        obj20.text = utils.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time1);
+        const obj21 = {};
+        const merged3 = Object.assign(obj20);
+        obj21.text = utils.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time1);
         const tmpResult56 = utils;
-        const obj21 = { formatSet: utils.A11Y_FORMAT_SET };
-        obj20.ariaDescription = tmpResult56.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time1, obj21);
-        items10.push(obj20);
+        const obj22 = { formatSet: utils.A11Y_FORMAT_SET };
+        obj21.ariaDescription = tmpResult56.formatEntryTimestamp(contentInventoryEntry, LocaleStore.locale, time1, obj22);
+        items10.push(obj21);
         const tmpResult55 = utils;
       }
-      const obj22 = { imageUrl: game_name, title: null, subtitles: null, gradientColors: null };
+      const obj23 = { imageUrl: game_name, title: null, subtitles: null, gradientColors: null };
       game_name = contentInventoryEntry.extra.game_name;
-      obj22.title = game_name;
-      obj22.subtitles = items10;
-      obj22.gradientColors = tmp60;
+      obj23.title = game_name;
+      obj23.subtitles = items10;
+      obj23.gradientColors = tmp62;
       tmpResult53 = utils;
     }
   }
-  tmp20 = tmp55;
+  tmp20 = tmp57;
 }

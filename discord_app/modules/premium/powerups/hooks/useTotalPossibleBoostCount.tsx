@@ -1,8 +1,8 @@
-// === Module 18385: useTotalPossibleBoostCount ===
+// === Module 18409: useTotalPossibleBoostCount ===
 
-// Module 18385 (useTotalPossibleBoostCount)
+// Module 18409 (useTotalPossibleBoostCount)
 import _mod19 from "module_19" /* 19 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8464 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8479 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

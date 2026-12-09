@@ -1,16 +1,16 @@
-// === Module 18383: GuildPowerupsProgressBar ===
+// === Module 18407: GuildPowerupsProgressBar ===
 
-// Module 18383 (GuildPowerupsProgressBar)
+// Module 18407 (GuildPowerupsProgressBar)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13405 */;
-import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 18386 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13429 */;
+import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 18410 */;
 import noop from "module_19" /* 19 */;
-import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 18384 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import module_1658 from "module_1658" /* 1658 */;
+import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 18408 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import module_1659 from "module_1659" /* 1659 */;
 
 const require = globalThis.__r;
 
@@ -21,8 +21,8 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const colors = ["rgba(255, 115, 250, 0.4)", "rgba(255, 115, 250, 0.1)"];
 let result = 2 * nativeDefault.space.PX_4;
-const LinearGradient = module_1658.createAnimatedComponent(LinearGradientDefault);
-const createStyles = fn(5189);
+const LinearGradient = module_1659.createAnimatedComponent(LinearGradientDefault);
+const createStyles = fn(5204);
 let obj = { container: { paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16 }, track: null, fillContainer: null, fill: null, fillShadow: null, textContainer: null, headerText: null, rightContent: null, descriptionText: null };
 const obj3 = { paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16 };
 obj.track = { height: 30, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, justifyContent: "center" };
@@ -86,13 +86,13 @@ export default function GuildPowerupsProgressBar(guildId) {
     num2 = Math.min(stateFromStores1 / tmp6 * 100, 100);
   }
   const obj2 = require("useStateFromStores");
-  sharedValue = require("module_1658").useSharedValue(num2);
-  const tmp2Result = require("module_1658");
+  sharedValue = require("module_1659").useSharedValue(num2);
+  const tmp2Result = require("module_1659");
   let num4 = 0;
   if (num2 > 0) {
     num4 = 1;
   }
-  sharedValue1 = require("module_1658").useSharedValue(num4);
+  sharedValue1 = require("module_1659").useSharedValue(num4);
   const items5 = [sharedValue, sharedValue1, num2];
   const effect1 = obj3.useEffect(() => {
     const result = sharedValue.set(timing_timing.withTiming(num2, { duration: 500 }));
@@ -107,7 +107,7 @@ export default function GuildPowerupsProgressBar(guildId) {
       c0(num[6]).cancelAnimation(sharedValue1);
     };
   }, items5);
-  const tmp2Result3 = require("module_1658");
+  const tmp2Result3 = require("module_1659");
   const items6 = [closure_12, sharedValue, sharedValue1];
   _require = undefined;
   importDefault = undefined;
@@ -123,7 +123,7 @@ export default function GuildPowerupsProgressBar(guildId) {
   GuildPowerupsProgressBarTsx1.__workletHash = 14308508651993;
   GuildPowerupsProgressBarTsx1.__initData = tmp13;
   const items8 = [guildId];
-  const animatedStyle = require("module_1658").useAnimatedStyle(GuildPowerupsProgressBarTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(GuildPowerupsProgressBarTsx1);
   const callback = obj3.useCallback(() => {
     const obj = { guildId, analyticsLocation: AnalyticsLocationDefault.GUILD_BOOSTING_SIDEBAR_DISPLAY };
     openGuildPowerupsModalDefault(obj);
@@ -139,7 +139,7 @@ export default function GuildPowerupsProgressBar(guildId) {
   }
   const obj6 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityValue: null, onPress: null, style: null, children: null };
   const intl3 = tmp2(tmp3[15]).intl;
-  obj6.accessibilityLabel = intl3.string(require("module_2908").NI6Ihe);
+  obj6.accessibilityLabel = intl3.string(require("module_2909").NI6Ihe);
   obj6.accessibilityValue = { text: formatToPlainStringResult };
   obj6.onPress = callback;
   obj6.style = tmp.container;
@@ -167,7 +167,7 @@ export default function GuildPowerupsProgressBar(guildId) {
   const obj12 = { style: tmp.rightContent, children: null };
   const items12 = [closure_7(require("Text/Text").Text, { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, style: tmp.descriptionText, children: formatToPlainStringResult }), ];
   const obj13 = { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, style: tmp.descriptionText, children: formatToPlainStringResult };
-  const tmp2Result4 = require("module_1658");
+  const tmp2Result4 = require("module_1659");
   items12[1] = closure_7(require("ChevronSmallRightIcon").ChevronSmallRightIcon, { size: "sm", color: require("native").colors.TEXT_DEFAULT });
   obj12.children = items12;
   items11[1] = closure_8(sharedValue, obj12);

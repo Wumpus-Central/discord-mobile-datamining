@@ -1,29 +1,30 @@
-// === Module 15512: dispatchSocketMessage ===
+// === Module 15538: dispatchSocketMessage ===
 
-// Module 15512 (dispatchSocketMessage)
+// Module 15538 (dispatchSocketMessage)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5942 */;
-import SubscriptionPlanActionCreatorsAll from "SubscriptionPlanActionCreators" /* 7692 */;
-import UserActionCreatorsAll from "UserActionCreators" /* 7801 */;
-import convertServerThreadMemberDefault from "convertServerThreadMember" /* 8257 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8843 */;
-import ReadyPayloadUtilsAll from "ReadyPayloadUtils" /* 15513 */;
-import isUserSettingsOpen from "isUserSettingsOpen" /* 15632 */;
-import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15633 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5956 */;
+import SubscriptionPlanActionCreatorsAll from "SubscriptionPlanActionCreators" /* 7706 */;
+import UserActionCreatorsAll from "UserActionCreators" /* 7818 */;
+import convertServerThreadMemberDefault from "convertServerThreadMember" /* 8273 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8859 */;
+import ReadyPayloadUtilsAll from "ReadyPayloadUtils" /* 15539 */;
+import isUserSettingsOpen from "isUserSettingsOpen" /* 15661 */;
+import splitAgeRestrictedActivitiesDefault from "splitAgeRestrictedActivities" /* 15662 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8458 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8473 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import ActionBatcher_mod from "ActionBatcher" /* 15483 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import ActionBatcher_mod from "ActionBatcher" /* 15509 */;
 
 require = fn;
 function defineSimpleDispatch(arg0, dispatch) {
@@ -34,7 +35,7 @@ function defineSimpleDispatch(arg0, dispatch) {
         },
       dispatch
     };
-    closure_21[tmp2] = obj;
+    closure_22[tmp2] = obj;
     continue;
   }
   tmp = arg0[Symbol.iterator]();
@@ -42,7 +43,7 @@ function defineSimpleDispatch(arg0, dispatch) {
 function definePreloadableDispatch(arg0, preload, dispatch) {
   while (tmp !== undefined) {
     let obj = { preload, dispatch };
-    closure_21[tmp2] = obj;
+    closure_22[tmp2] = obj;
     continue;
   }
   tmp = arg0[Symbol.iterator]();
@@ -86,7 +87,7 @@ function dispatchOrResetSocket(arg0) {
   closure_0 = arg0;
   DispatcherDefault.dispatch(arg0).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -95,12 +96,12 @@ function dispatchGuildMemberAdd(guild_id, author, member) {
   ({ roles, nick, avatar, avatar_decoration_data, flags, premium_since, pending, joined_at, communication_disabled_until, unusual_dm_activity_until } = member);
   ({ collectibles, display_name_styles, member_gaming_leaderboard_data } = member);
   member = GuildMemberStore.getMember(guild_id, author.id);
-  const result = obj5(2110).parseServerUserCollectibles(collectibles);
-  const obj = obj5(2110);
+  const result = obj5(2111).parseServerUserCollectibles(collectibles);
+  const obj = obj5(2111);
   const tmp2 = obj5;
   const result1 = obj5(1397).parseServerDisplayNameStyles(display_name_styles);
   const obj2 = obj5(1397);
-  const result2 = obj5(5109).parseServerMemberGamingLeaderboardData(member_gaming_leaderboard_data);
+  const result2 = obj5(5124).parseServerMemberGamingLeaderboardData(member_gaming_leaderboard_data);
   let isEqualResult = null != member && member.nick === nick && member.avatar === avatar;
   if (isEqualResult) {
     isEqualResult = applyDefault.isEqual(member.roles, roles);
@@ -114,8 +115,8 @@ function dispatchGuildMemberAdd(guild_id, author, member) {
     if (avatar_decoration_data == null) {
       tmp10 = null;
     }
-    isEqualResult = tmp2(2109).isEqualAvatarDecoration(avatarDecoration, tmp10);
-    const tmp2Result = tmp2(2109);
+    isEqualResult = tmp2(2110).isEqualAvatarDecoration(avatarDecoration, tmp10);
+    const tmp2Result = tmp2(2110);
   }
   if (isEqualResult) {
     isEqualResult = member.premiumSince === premium_since;
@@ -180,23 +181,23 @@ function dispatchGuildMemberAdd(guild_id, author, member) {
     obj5 = { type: "GUILD_MEMBER_ADD", guildId: guild_id, user: author, roles, nick, avatar, avatarDecoration: avatar_decoration_data, premiumSince: premium_since, isPending: pending, joinedAt: joined_at, communicationDisabledUntil: communication_disabled_until, unusualDMActivityUntil: unusual_dm_activity_until, flags, collectibles: result, displayNameStyles: result1, gamingLeaderboardData: result2 };
     DispatcherDefault.dispatch(obj5).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
     const dispatchResult = DispatcherDefault.dispatch(obj5);
   }
-  const obj3 = obj5(5109);
+  const obj3 = obj5(5124);
 }
 function dispatchPresence(arg0) {
   importDefaultResult31.add(arg0);
 }
 let closure_4 = ["newly_created"];
-let closure_6 = fn(5042).createChannelRecordFromServer;
-const ChannelLoader = fn(5038).ChannelLoader;
-let closure_16 = new LoggerDefault("ConnectionStore");
+let closure_6 = fn(5057).createChannelRecordFromServer;
+const ChannelLoader = fn(5053).ChannelLoader;
+let closure_17 = new LoggerDefault("ConnectionStore");
 let ActionBatcher = ActionBatcher_mod;
-const importDefaultResult4 = new ActionBatcher(fn(15470).socket, (arg0, id) => {
+const importDefaultResult4 = new ActionBatcher(fn(15496).socket, (arg0, id) => {
   let tmp = arg0;
   if (arg0 == null) {
     const obj = { type: "CHANNEL_UPDATES", channels: [] };
@@ -224,7 +225,7 @@ const importDefaultResult4 = new ActionBatcher(fn(15470).socket, (arg0, id) => {
   return tmp;
 }, (arg0) => "CHANNEL_UPDATE" !== arg0);
 let ActionBatcher = ActionBatcher_mod;
-const importDefaultResult11 = new ActionBatcher(fn(15470).socket, (arg0, guildId) => {
+const importDefaultResult11 = new ActionBatcher(fn(15496).socket, (arg0, guildId) => {
   let tmp = arg0;
   if (null == arg0) {
     const obj = { type: "SOUNDBOARD_SOUNDS_RECEIVED", updates: [] };
@@ -238,7 +239,7 @@ const importDefaultResult11 = new ActionBatcher(fn(15470).socket, (arg0, guildId
   return tmp;
 }, (arg0) => "SOUNDBOARD_SOUNDS" !== arg0);
 let ActionBatcher = ActionBatcher_mod;
-const importDefaultResult21 = new ActionBatcher(fn(15470).socket, (arg0, arg1) => {
+const importDefaultResult21 = new ActionBatcher(fn(15496).socket, (arg0, arg1) => {
   let tmp = arg0;
   if (arg0 == null) {
     const obj = { type: "GUILD_MEMBERS_CHUNK_BATCH", chunks: [] };
@@ -249,7 +250,7 @@ const importDefaultResult21 = new ActionBatcher(fn(15470).socket, (arg0, arg1) =
   return tmp;
 }, (arg0) => "GUILD_MEMBERS_CHUNK" !== arg0);
 let ActionBatcher = ActionBatcher_mod;
-const importDefaultResult31 = new ActionBatcher(fn(15470).socket, (arg0, arg1) => {
+const importDefaultResult31 = new ActionBatcher(fn(15496).socket, (arg0, arg1) => {
   let tmp = arg0;
   if (null == arg0) {
     const obj = { type: "PRESENCE_UPDATES", updates: [] };
@@ -265,7 +266,7 @@ const importDefaultResult31 = new ActionBatcher(fn(15470).socket, (arg0, arg1) =
   }
   return tmp;
 });
-let closure_21 = {};
+let closure_22 = {};
 let result = definePreloadableDispatch(["INITIAL_GUILD"], (data_mode) => {
   let guildIds = null;
   if ("full" !== data_mode.data_mode) {
@@ -279,13 +280,13 @@ let result = definePreloadableDispatch(["INITIAL_GUILD"], (data_mode) => {
   initialGuild.measure(() => {
     const Emitter = initializeDefault.Emitter;
     Emitter.batched(() => {
-      const hydrateInitialGuildResult = ReadyPayloadUtilsAll.hydrateInitialGuild(closure_1_0, closure_0(15470).socket.identifyStartTime);
+      const hydrateInitialGuildResult = ReadyPayloadUtilsAll.hydrateInitialGuild(closure_1_0, closure_0(15496).socket.identifyStartTime);
       let obj4 = hydrateInitialGuildResult;
       if (null != currentUser.getCurrentUser()) {
         const obj2 = { type: "GUILD_CREATE", guild: hydrateInitialGuildResult };
         DispatcherDefault.dispatch(obj2).catch((error) => {
           logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-          const socket = pinotReadyAction(closure_3[13]).socket;
+          const socket = pinotReadyAction(closure_3[14]).socket;
           obj = { error, action: obj.type };
           result = socket.resetSocketOnDispatchError(obj);
         });
@@ -309,7 +310,7 @@ let result = definePreloadableDispatch(["INITIAL_GUILD"], (data_mode) => {
         const dispatchResult = DispatcherDefault.dispatch(obj2);
         DispatcherDefault.dispatch(obj4).catch((error) => {
           logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-          const socket = pinotReadyAction(closure_3[13]).socket;
+          const socket = pinotReadyAction(closure_3[14]).socket;
           obj = { error, action: obj.type };
           result = socket.resetSocketOnDispatchError(obj);
         });
@@ -328,8 +329,8 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
     Emitter.batched(() => {
       const hydrateReadySupplemental = closure_1_1(9).hydrateReadySupplemental;
       const measureResult = hydrateReadySupplemental.measure(() => {
-        obj = closure_2_2(15513);
-        return obj.hydrateReadySupplementalPayload(obj, closure_2_0(15470).socket.identifyStartTime);
+        obj = closure_2_2(15539);
+        return obj.hydrateReadySupplementalPayload(obj, closure_2_0(15496).socket.identifyStartTime);
       });
       let guilds = measureResult.guilds;
       const found = guilds.filter((unavailable) => true !== unavailable.unavailable);
@@ -345,10 +346,10 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
           if (hidden_activities == null) {
             hidden_activities = [];
           }
-          const tmp2Result = closure_1(items[40])(activities, hidden_activities);
+          const tmp2Result = closure_1(items[41])(activities, hidden_activities);
           obj = { user: activities.user, status: activities.status, clientStatus: activities.client_status, activities: null, hiddenActivities: tmp2Result.hiddenActivities, guildId: id, processedAtTimestamp: activities.processed_at_timestamp };
           const activities1 = tmp2Result.activities;
-          obj.activities = activities1.map(/* F109526 */ function() { ... });
+          obj.activities = activities1.map(/* F109827 */ function() { ... });
           return obj;
         });
       });
@@ -365,7 +366,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
         if (hidden_activities == null) {
           hidden_activities = [];
         }
-        const tmp2Result = closure_1(items[40])(activities, hidden_activities);
+        const tmp2Result = closure_1(items[41])(activities, hidden_activities);
         obj = { user: activities.user, status: activities.status, clientStatus: activities.client_status, activities: null, hiddenActivities: tmp2Result.hiddenActivities, guildId: id, processedAtTimestamp: activities.processed_at_timestamp };
         const activities1 = tmp2Result.activities;
         obj.activities = activities1.map((timestamps) => {
@@ -385,7 +386,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
               const merged1 = Object.assign(timestamps.timestamps);
               let tmp8 = end > created_at;
               if (tmp8) {
-                tmp8 = timestamps.type !== closure_1_0(closure_1_3[11]).ActivityTypes.LISTENING;
+                tmp8 = timestamps.type !== closure_1_0(closure_1_3[12]).ActivityTypes.LISTENING;
               }
               obj2.isCountDown = tmp8;
               obj.timestamps = obj2;
@@ -406,7 +407,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
         guilds = { type: "CONNECTION_OPEN_SUPPLEMENTAL", guilds, presences, lazyPrivateChannels };
         DispatcherDefault.dispatch(guilds).catch((error) => {
           logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-          const socket = pinotReadyAction(closure_3[13]).socket;
+          const socket = pinotReadyAction(closure_3[14]).socket;
           obj = { error, action: obj.type };
           result = socket.resetSocketOnDispatchError(obj);
         });
@@ -441,11 +442,11 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
       const tmpResult = closure_1_1(572);
       closure_1_1(572).dispatch(obj).catch((error) => {
         logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-        const socket = pinotReadyAction(closure_3[13]).socket;
+        const socket = pinotReadyAction(closure_3[14]).socket;
         obj = { error, action: obj.type };
         result = socket.resetSocketOnDispatchError(obj);
       });
-      const localVoiceState = closure_1_0(15470).localVoiceState;
+      const localVoiceState = closure_1_0(15496).localVoiceState;
       localVoiceState.update();
       const dispatchResult = closure_1_1(572).dispatch(obj);
     });
@@ -455,7 +456,7 @@ defineSimpleDispatch(["READY_SUPPLEMENTAL"], (arg0) => {
     const obj2 = closure_1(572);
     closure_1(572).dispatch(obj).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -505,7 +506,7 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
     closure_129_0 = obj;
     DispatcherDefault.dispatch(obj).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -516,7 +517,7 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
       const Emitter = initializeDefault.Emitter;
       Emitter.batched(() => {
         const hydrateReady = closure_1_1(9).hydrateReady;
-        const measureResult = hydrateReady.measure(() => closure_2_2(15513).hydrateReadyPayloadPrioritized(pinotReadyAction, user(15470).socket.identifyStartTime, closure_1));
+        const measureResult = hydrateReady.measure(() => closure_2_2(15539).hydrateReadyPayloadPrioritized(pinotReadyAction, user(15496).socket.identifyStartTime, closure_1));
         const private_channels = measureResult.private_channels;
         let pinotReadyAction = private_channels.map((item) => closure_1_6(item));
         let guilds = pinotReadyAction.guilds;
@@ -538,10 +539,10 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
         }
         let result1;
         if (null != prop) {
-          result1 = user(15514).b64ToDeclarativeSettingsProto(pinotReadyAction.notification_settings.declarative_settings_proto);
-          let obj2 = user(15514);
+          result1 = user(15540).b64ToDeclarativeSettingsProto(pinotReadyAction.notification_settings.declarative_settings_proto);
+          let obj2 = user(15540);
         }
-        closure_1_1(9708)("AllGatewayConnectionStores", () => pinotReadyAction(geoRestrictedGuilds[20]));
+        closure_1_1(9724)("AllGatewayConnectionStores", () => pinotReadyAction(geoRestrictedGuilds[21]));
         const dispatchReady = closure_1_1(9).dispatchReady;
         dispatchReady.measure(() => {
           let obj = { type: "CONNECTION_OPEN", sessionId: user.session_id, authSessionIdHash: user.auth_session_id_hash, staticAuthSessionId: user.static_client_session_id, user: user.user, users: user.users, guilds, initialPrivateChannels: pinotReadyAction, unavailableGuilds, readState: user.read_state, userGuildSettings: user.user_guild_settings, tutorial: user.tutorial, relationships: null, gameRelationships: null, friendSuggestionCount: null, analyticsToken: null, experiments: null, connectedAccounts: null, guildExperiments: null, apexExperiments: null, requiredAction: null, consents: null, sessions: null, pendingPayments: null, countryCode: null, guildJoinRequests: null, userSettingsProto: null, apiCodeVersion: null, auth: null, notificationSettings: null, geoRestrictedGuilds: null, explicitContentScanVersion: null, failedStates: null, linkedUsers: null, regionalFeatureConfig: null, qosToken: null };
@@ -570,7 +571,7 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
             if (activities == null) {
               activities = [];
             }
-            obj.activities = activities.map(/* F109526 */ function() { ... });
+            obj.activities = activities.map(/* F109827 */ function() { ... });
             let hidden_activities = sessionId.hidden_activities;
             if (hidden_activities == null) {
               hidden_activities = [];
@@ -602,10 +603,10 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
           const qos_token = user.qos_token;
           obj.qosToken = qos_token;
           const obj2 = { flags: user.notification_settings.flags, declarativeSettings: result1 };
-          const obj3 = unavailableGuilds(dependencyMap[22]);
-          unavailableGuilds(dependencyMap[22]).dispatch(obj).catch((error) => {
+          const obj3 = unavailableGuilds(dependencyMap[23]);
+          unavailableGuilds(dependencyMap[23]).dispatch(obj).catch((error) => {
             logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-            const socket = pinotReadyAction(closure_3[13]).socket;
+            const socket = pinotReadyAction(closure_3[14]).socket;
             obj = { error, action: obj.type };
             result = socket.resetSocketOnDispatchError(obj);
           });
@@ -616,7 +617,7 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
           const tmpResult = closure_1_1(572);
           closure_1_1(572).dispatch(obj3).catch((error) => {
             logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-            const socket = pinotReadyAction(closure_3[13]).socket;
+            const socket = pinotReadyAction(closure_3[14]).socket;
             obj = { error, action: obj.type };
             result = socket.resetSocketOnDispatchError(obj);
           });
@@ -628,24 +629,24 @@ let result1 = definePreloadableDispatch(["READY"], (guilds) => {
           const tmpResult3 = closure_1_1(572);
           closure_1_1(572).dispatch(obj4).catch((error) => {
             logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-            const socket = pinotReadyAction(closure_3[13]).socket;
+            const socket = pinotReadyAction(closure_3[14]).socket;
             obj = { error, action: obj.type };
             result = socket.resetSocketOnDispatchError(obj);
           });
           const dispatchResult1 = closure_1_1(572).dispatch(obj4);
         }
-        pinotReadyAction = user(15630).getPinotReadyAction(pinotReadyAction);
-        const obj7 = user(15630);
+        pinotReadyAction = user(15659).getPinotReadyAction(pinotReadyAction);
+        const obj7 = user(15659);
         const tmpResult4 = closure_1_1(572);
         closure_1_1(572).dispatch(pinotReadyAction).catch((error) => {
           logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-          const socket = pinotReadyAction(closure_3[13]).socket;
+          const socket = pinotReadyAction(closure_3[14]).socket;
           obj = { error, action: obj.type };
           result = socket.resetSocketOnDispatchError(obj);
         });
-        const localPresenceState = user(15470).localPresenceState;
+        const localPresenceState = user(15496).localPresenceState;
         localPresenceState.update();
-        const localVoiceState = user(15470).localVoiceState;
+        const localVoiceState = user(15496).localVoiceState;
         localVoiceState.update();
         const dispatchResult2 = closure_1_1(572).dispatch(pinotReadyAction);
       });
@@ -657,7 +658,7 @@ defineSimpleDispatch(["STATE_UPDATE"], (apex_experiments) => {
   const obj = { type: "CONNECTION_OPEN_STATE_UPDATE", apexExperiments: apex_experiments };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -669,14 +670,14 @@ defineSimpleDispatch(["EXPERIMENT_SESSION_OVERRIDE_DELETE"], (experimentName) =>
   DispatcherDefault.dispatch({ type: "APEX_EXPERIMENT_SESSION_OVERRIDE_DELETE", experimentName: experimentName.experiment_name });
 });
 defineSimpleDispatch(["RESUMED"], () => {
-  const localPresenceState = obj(15470).localPresenceState;
+  const localPresenceState = obj(15496).localPresenceState;
   localPresenceState.forceUpdate();
-  const localVoiceState = obj(15470).localVoiceState;
+  const localVoiceState = obj(15496).localVoiceState;
   localVoiceState.forceUpdate();
   obj = { type: "CONNECTION_RESUMED" };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -689,7 +690,7 @@ defineSimpleDispatch(["TYPING_START"], (guildId) => {
   const obj2 = obj(1411);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -699,7 +700,7 @@ defineSimpleDispatch(["ACTIVITY_START"], (userId) => {
   const obj = { type: "ACTIVITY_START", userId: userId.user_id, activity: userId.activity };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -708,7 +709,7 @@ defineSimpleDispatch(["ACTIVITY_USER_ACTION"], (actionType) => {
   const obj = { type: "ACTIVITY_USER_ACTION", actionType: actionType.action_type, user: actionType.user, applicationId: actionType.application_id, channelId: actionType.channel_id, messageId: actionType.message_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -742,7 +743,7 @@ let result2 = definePreloadableDispatch(["MESSAGE_CREATE"], (guild_id) => {
     closure_129_0 = obj;
     DispatcherDefault.dispatch(obj).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -775,7 +776,7 @@ const result3 = definePreloadableDispatch(["MESSAGE_UPDATE"], (guild_id) => {
   closure_129_0 = obj;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -788,7 +789,7 @@ const result4 = definePreloadableDispatch(["MESSAGE_DELETE"], (guild_id) => {
   const obj = { type: "MESSAGE_DELETE", guildId: guildId.guild_id, id: guildId.id, channelId: guildId.channel_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -800,7 +801,7 @@ const result5 = definePreloadableDispatch(["MESSAGE_DELETE_BULK"], (guild_id) =>
   const obj = { type: "MESSAGE_DELETE_BULK", guildId: guildId.guild_id, ids: guildId.ids, channelId: guildId.channel_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -809,7 +810,7 @@ const result6 = definePreloadableDispatch(["MESSAGE_ACK"], (channel_id) => Chann
   const obj = { type: "MESSAGE_ACK", channelId: channelId.channel_id, messageId: channelId.message_id, manual: channelId.manual, newMentionCount: channelId.mention_count, version: channelId.version };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -818,7 +819,7 @@ defineSimpleDispatch(["GUILD_FEATURE_ACK"], (id) => {
   const obj = { type: "GUILD_FEATURE_ACK", id: id.resource_id, ackType: id.ack_type, ackedId: id.entity_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -827,7 +828,7 @@ defineSimpleDispatch(["USER_NON_CHANNEL_ACK"], (ackType) => {
   const obj = { type: "USER_NON_CHANNEL_ACK", ackType: ackType.ack_type, ackedId: ackType.entity_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -836,7 +837,7 @@ defineSimpleDispatch(["CONJURING_PROJECT_CREATE_PROGRESS"], (nonce) => {
   const obj = { type: "CONJURE_PROJECT_CREATE_PROGRESS", nonce: nonce.nonce, projectId: nonce.project_id, wsTicket: nonce.ws_ticket };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -851,7 +852,7 @@ defineSimpleDispatch(["CONJURING_PROJECT_UPDATE"], (projectId) => {
   obj.removed = true === projectId.removed;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -860,7 +861,7 @@ defineSimpleDispatch(["APPLICATION_FRAME_UPDATE"], (projectId) => {
   const obj = { type: "APPLICATION_FRAME_UPDATE", projectId: projectId.project_id, applicationId: projectId.application_id, updatedAt: projectId.updated_at };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -879,7 +880,7 @@ defineSimpleDispatch(["CONJURING_TURN_SETTLED"], (projectId) => {
   obj.badgeCount = badge_count;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -891,7 +892,7 @@ const result7 = definePreloadableDispatch(["CHANNEL_PINS_ACK"], (guild_id) => {
   const obj = { type: "CHANNEL_PINS_ACK", channelId: channelId.channel_id, timestamp: channelId.timestamp, version: channelId.version };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -903,7 +904,7 @@ const result8 = definePreloadableDispatch(["CHANNEL_PINS_UPDATE"], (guild_id) =>
   const obj = { type: "CHANNEL_PINS_UPDATE", channelId: channelId.channel_id, lastPinTimestamp: channelId.last_pin_timestamp };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -915,7 +916,7 @@ const result9 = definePreloadableDispatch(["CHANNEL_CREATE", "CHANNEL_DELETE"], 
   const obj = { type, channel: closure_6(arg0) };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -924,7 +925,7 @@ defineSimpleDispatch(["VOICE_CHANNEL_STATUS_UPDATE"], (id, type) => {
   const obj = { type, id: id.id, guildId: id.guild_id, status: id.status };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -935,7 +936,7 @@ defineSimpleDispatch(["VOICE_CHANNEL_START_TIME_UPDATE"], (id, type) => {
   obj.voiceStartTime = voice_start_time;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -946,7 +947,7 @@ defineSimpleDispatch(["CHANNEL_INFO"], (guildId, type) => {
   obj.channels = channels.map((id) => ({ id: id.id, status: id.status, voiceStartTime: id.voice_start_time }));
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -955,7 +956,7 @@ defineSimpleDispatch(["CHANNEL_MEMBER_COUNT_UPDATE"], (guildId, type) => {
   const obj = { type, guildId: guildId.guild_id, channelId: guildId.channel_id, online: guildId.presence_count, total: guildId.member_count };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -973,7 +974,7 @@ const result11 = definePreloadableDispatch(["THREAD_CREATE", "THREAD_UPDATE", "T
   const obj = { type, isNewlyCreated: isNewlyCreated.newly_created, channel: closure_6(_objectWithoutProperties(isNewlyCreated, closure_4)) };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -999,7 +1000,7 @@ const result12 = definePreloadableDispatch(["THREAD_LIST_SYNC"], (guild_id) => {
   obj.channelIds = guildId.channel_ids;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1009,7 +1010,7 @@ defineSimpleDispatch(["THREAD_MEMBER_UPDATE"], (id) => {
   const obj = { type: "THREAD_MEMBER_UPDATE", id: id.id, guildId: id.guild_id, userId: id.user_id, flags: id.flags, muted: id.muted, muteConfig: id.mute_config, joinTimestamp: id.join_timestamp };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1028,7 +1029,7 @@ defineSimpleDispatch(["THREAD_MEMBERS_UPDATE"], (id) => {
   ({ removed_member_ids: obj.removedMemberIds, member_ids_preview: obj.memberIdsPreview } = id);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1040,7 +1041,7 @@ defineSimpleDispatch(["FORUM_UNREADS"], (permission_denied) => {
     obj.threads = threads.map((threadId) => ({ threadId: threadId.thread_id, missing: threadId.missing, count: threadId.count }));
     DispatcherDefault.dispatch(obj).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1054,7 +1055,7 @@ defineSimpleDispatch(["CHANNEL_RECIPIENT_ADD", "CHANNEL_RECIPIENT_REMOVE"], (cha
   const obj = { type, channelId: channelId.channel_id, user: channelId.user, nick: channelId.nick, isMember: null != ChannelStore.getBasicChannel(channelId.channel_id) };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1072,7 +1073,7 @@ const result13 = definePreloadableDispatch(["GUILD_CREATE"], (data_mode) => {
     closure_130_0 = obj2;
     DispatcherDefault.dispatch(obj2).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1082,7 +1083,7 @@ const result13 = definePreloadableDispatch(["GUILD_CREATE"], (data_mode) => {
     const obj4 = { type: "GUILD_CREATE", guild: result };
     DispatcherDefault.dispatch(obj4).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1107,7 +1108,7 @@ const result13 = definePreloadableDispatch(["GUILD_CREATE"], (data_mode) => {
     const dispatchResult1 = DispatcherDefault.dispatch(obj4);
     DispatcherDefault.dispatch(obj6).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1118,7 +1119,7 @@ defineSimpleDispatch(["GUILD_UPDATE"], (guild) => {
   const obj = { type: "GUILD_UPDATE", guild };
   DispatcherDefault.dispatch({ type: "GUILD_UPDATE", guild }).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1128,7 +1129,7 @@ defineSimpleDispatch(["GUILD_UPDATE"], (guild) => {
     const tmpResult = DispatcherDefault;
     DispatcherDefault.dispatch(obj3).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1140,7 +1141,7 @@ defineSimpleDispatch(["GUILD_PRUNE_UPDATE"], (guildId) => {
   const obj = { type: "GUILD_PRUNE_UPDATE", guildId: guildId.guild_id, prune: { isPreview: guildId.prune.is_preview, isFinished: guildId.prune.is_finished, days: guildId.prune.days, pruneCount: guildId.prune.prune_count, includeRoles: guildId.prune.include_roles } };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1168,7 +1169,7 @@ defineSimpleDispatch(["GUILD_BULK_BAN_UPDATE"], (guildId) => {
   obj.bulkBan = obj2;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1177,7 +1178,7 @@ defineSimpleDispatch(["GUILD_DELETE"], (guild) => {
   const obj = { type: "GUILD_DELETE", guild };
   DispatcherDefault.dispatch({ type: "GUILD_DELETE", guild }).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1188,7 +1189,7 @@ defineSimpleDispatch(["GUILD_DELETE"], (guild) => {
     const tmpResult = DispatcherDefault;
     DispatcherDefault.dispatch(obj3).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1199,7 +1200,7 @@ defineSimpleDispatch(["GUILD_DELETE"], (guild) => {
     const tmpResult2 = DispatcherDefault;
     DispatcherDefault.dispatch(obj4).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1223,7 +1224,7 @@ defineSimpleDispatch(["GUILD_MEMBERS_CHUNK"], (arg0) => {
         if (hidden_activities == null) {
           hidden_activities = [];
         }
-        const tmp2Result = closure_1(items[40])(activities, hidden_activities);
+        const tmp2Result = closure_1(items[41])(activities, hidden_activities);
         obj = { user: activities.user, status: activities.status, clientStatus: activities.client_status, activities: null, hiddenActivities: tmp2Result.hiddenActivities, guildId: id, processedAtTimestamp: activities.processed_at_timestamp };
         const activities1 = tmp2Result.activities;
         obj.activities = activities1.map((timestamps) => {
@@ -1243,7 +1244,7 @@ defineSimpleDispatch(["GUILD_MEMBERS_CHUNK"], (arg0) => {
               const merged1 = Object.assign(timestamps.timestamps);
               let tmp8 = end > created_at;
               if (tmp8) {
-                tmp8 = timestamps.type !== closure_1_0(closure_1_3[11]).ActivityTypes.LISTENING;
+                tmp8 = timestamps.type !== closure_1_0(closure_1_3[12]).ActivityTypes.LISTENING;
               }
               obj2.isCountDown = tmp8;
               obj.timestamps = obj2;
@@ -1267,7 +1268,7 @@ defineSimpleDispatch(["THREAD_MEMBER_LIST_UPDATE"], (arg0) => {
     obj = { type: "THREAD_MEMBER_LIST_UPDATE", guildId: closure_0.guild_id, threadId: closure_0.thread_id, members: closure_0.members };
     DispatcherDefault.dispatch({ type: "THREAD_MEMBER_LIST_UPDATE", guildId: closure_0.guild_id, threadId: closure_0.thread_id, members: closure_0.members }).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1282,7 +1283,7 @@ defineSimpleDispatch(["THREAD_MEMBER_LIST_UPDATE"], (arg0) => {
         if (hidden_activities == null) {
           hidden_activities = [];
         }
-        const tmp2Result = closure_1(items[40])(activities, hidden_activities);
+        const tmp2Result = closure_1(items[41])(activities, hidden_activities);
         obj = { user: activities.user, status: activities.status, clientStatus: activities.client_status, activities: null, hiddenActivities: tmp2Result.hiddenActivities, guildId: id, processedAtTimestamp: activities.processed_at_timestamp };
         const activities1 = tmp2Result.activities;
         obj.activities = activities1.map((timestamps) => {
@@ -1302,7 +1303,7 @@ defineSimpleDispatch(["THREAD_MEMBER_LIST_UPDATE"], (arg0) => {
               const merged1 = Object.assign(timestamps.timestamps);
               let tmp8 = end > created_at;
               if (tmp8) {
-                tmp8 = timestamps.type !== closure_1_0(closure_1_3[11]).ActivityTypes.LISTENING;
+                tmp8 = timestamps.type !== closure_1_0(closure_1_3[12]).ActivityTypes.LISTENING;
               }
               obj2.isCountDown = tmp8;
               obj.timestamps = obj2;
@@ -1321,15 +1322,15 @@ defineSimpleDispatch(["THREAD_MEMBER_LIST_UPDATE"], (arg0) => {
   });
 });
 defineSimpleDispatch(["GUILD_BAN_ADD", "GUILD_BAN_REMOVE", "GUILD_MEMBER_ADD", "GUILD_MEMBER_UPDATE", "GUILD_MEMBER_REMOVE"], (guildId, type) => {
-  obj = { type, guildId: guildId.guild_id, user: guildId.user, avatar: guildId.avatar, avatarDecoration: guildId.avatar_decoration_data, roles: guildId.roles, nick: guildId.nick, premiumSince: guildId.premium_since, isPending: guildId.pending, joinedAt: guildId.joined_at, communicationDisabledUntil: guildId.communication_disabled_until, unusualDMActivityUntil: guildId.unusual_dm_activity_until, flags: guildId.flags, collectibles: obj(2110).parseServerUserCollectibles(guildId.collectibles), displayNameStyles: null, gamingLeaderboardData: null };
-  const obj2 = obj(2110);
+  obj = { type, guildId: guildId.guild_id, user: guildId.user, avatar: guildId.avatar, avatarDecoration: guildId.avatar_decoration_data, roles: guildId.roles, nick: guildId.nick, premiumSince: guildId.premium_since, isPending: guildId.pending, joinedAt: guildId.joined_at, communicationDisabledUntil: guildId.communication_disabled_until, unusualDMActivityUntil: guildId.unusual_dm_activity_until, flags: guildId.flags, collectibles: obj(2111).parseServerUserCollectibles(guildId.collectibles), displayNameStyles: null, gamingLeaderboardData: null };
+  const obj2 = obj(2111);
   obj.displayNameStyles = obj(1397).parseServerDisplayNameStyles(guildId.display_name_styles);
   const obj3 = obj(1397);
-  obj.gamingLeaderboardData = obj(5109).parseServerMemberGamingLeaderboardData(guildId.member_gaming_leaderboard_data);
-  const obj4 = obj(5109);
+  obj.gamingLeaderboardData = obj(5124).parseServerMemberGamingLeaderboardData(guildId.member_gaming_leaderboard_data);
+  const obj4 = obj(5124);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1341,7 +1342,7 @@ const result14 = definePreloadableDispatch(["GUILD_ROLE_CREATE", "GUILD_ROLE_UPD
   const obj = { type, guildId: guildId.guild_id, role: guildId.role };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1353,7 +1354,7 @@ const result15 = definePreloadableDispatch(["GUILD_ROLE_DELETE"], (guild_id) => 
   const obj = { type: "GUILD_ROLE_DELETE", guildId: guildId.guild_id, roleId: guildId.role_id, version: guildId.version };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1362,7 +1363,7 @@ defineSimpleDispatch(["GUILD_EMOJIS_UPDATE"], (guildId) => {
   const obj = { type: "GUILD_EMOJIS_UPDATE", guildId: guildId.guild_id, emojis: guildId.emojis };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1371,7 +1372,7 @@ defineSimpleDispatch(["GUILD_STICKERS_UPDATE"], (guildId) => {
   const obj = { type: "GUILD_STICKERS_UPDATE", guildId: guildId.guild_id, stickers: guildId.stickers };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1380,7 +1381,7 @@ defineSimpleDispatch(["GUILD_INTEGRATIONS_UPDATE"], (guildId) => {
   const obj = { type: "GUILD_INTEGRATIONS_UPDATE", guildId: guildId.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1389,7 +1390,7 @@ defineSimpleDispatch(["INTEGRATION_CREATE"], (application) => {
   const obj = { type: "INTEGRATION_CREATE", application: application.application, guildId: application.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1398,7 +1399,7 @@ defineSimpleDispatch(["INTEGRATION_UPDATE"], (application) => {
   const obj = { type: "INTEGRATION_UPDATE", application: application.application, guildId: application.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1407,7 +1408,7 @@ defineSimpleDispatch(["INTEGRATION_DELETE"], (applicationId) => {
   const obj = { type: "INTEGRATION_DELETE", applicationId: applicationId.application_id, guildId: applicationId.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1416,7 +1417,7 @@ defineSimpleDispatch(["USER_UPDATE"], (user) => {
   const obj = { type: "CURRENT_USER_UPDATE", user };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1434,7 +1435,7 @@ defineSimpleDispatch(["USER_SETTINGS_PROTO_UPDATE"], (settings) => {
       obj2.partial = settings.partial;
       DispatcherDefault.dispatch(obj2).catch((error) => {
         logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-        const socket = pinotReadyAction(closure_3[13]).socket;
+        const socket = pinotReadyAction(closure_3[14]).socket;
         obj = { error, action: obj.type };
         result = socket.resetSocketOnDispatchError(obj);
       });
@@ -1449,7 +1450,7 @@ defineSimpleDispatch(["USER_GUILD_SETTINGS_UPDATE"], (arg0) => {
   obj.userGuildSettings = items;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1458,7 +1459,7 @@ defineSimpleDispatch(["USER_CONNECTIONS_UPDATE"], () => {
   const obj = { type: "USER_CONNECTIONS_UPDATE" };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1467,7 +1468,7 @@ defineSimpleDispatch(["USER_REQUIRED_ACTION_UPDATE"], (requiredAction) => {
   const obj = { type: "USER_REQUIRED_ACTION_UPDATE", requiredAction: requiredAction.required_action };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1477,7 +1478,7 @@ defineSimpleDispatch(["USER_NOTE_UPDATE"], (arg0) => {
   const merged = Object.assign(arg0);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1489,7 +1490,7 @@ defineSimpleDispatch(["RELATIONSHIP_ADD"], (id) => {
   const tmp = id.user_ignored || false;
   DispatcherDefault.dispatch(obj2).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1503,7 +1504,7 @@ defineSimpleDispatch(["RELATIONSHIP_REMOVE"], (user_ignored) => {
   const tmp2 = user_ignored.user_ignored || false;
   DispatcherDefault.dispatch(obj2).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1515,7 +1516,7 @@ defineSimpleDispatch(["RELATIONSHIP_UPDATE"], (id) => {
   const tmp = id.user_ignored || false;
   DispatcherDefault.dispatch(obj2).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1524,7 +1525,7 @@ defineSimpleDispatch(["GAME_RELATIONSHIP_ADD"], (id) => {
   const obj = { type: "GAME_RELATIONSHIP_ADD", gameRelationship: { id: id.id, applicationId: id.application_id, type: id.type, since: id.since, dmAccessType: id.dm_access_type, user: id.user } };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1533,7 +1534,7 @@ defineSimpleDispatch(["GAME_RELATIONSHIP_REMOVE"], (id) => {
   const obj = { type: "GAME_RELATIONSHIP_REMOVE", userId: id.id, applicationId: id.application_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1567,7 +1568,7 @@ defineSimpleDispatch(["PRESENCE_UPDATE"], (hidden_activities) => {
         const merged1 = Object.assign(timestamps.timestamps);
         let tmp8 = end > created_at;
         if (tmp8) {
-          tmp8 = timestamps.type !== closure_1_0(closure_1_3[11]).ActivityTypes.LISTENING;
+          tmp8 = timestamps.type !== closure_1_0(closure_1_3[12]).ActivityTypes.LISTENING;
         }
         obj2.isCountDown = tmp8;
         obj.timestamps = obj2;
@@ -1590,7 +1591,7 @@ defineSimpleDispatch(["PRESENCES_REPLACE"], (arr) => {
       if (hidden_activities == null) {
         hidden_activities = [];
       }
-      const tmp2Result = closure_1(items[40])(activities, hidden_activities);
+      const tmp2Result = closure_1(items[41])(activities, hidden_activities);
       obj = { user: activities.user, status: activities.status, clientStatus: activities.client_status, activities: null, hiddenActivities: tmp2Result.hiddenActivities, guildId: id, processedAtTimestamp: activities.processed_at_timestamp };
       const activities1 = tmp2Result.activities;
       obj.activities = activities1.map((timestamps) => {
@@ -1610,7 +1611,7 @@ defineSimpleDispatch(["PRESENCES_REPLACE"], (arr) => {
             const merged1 = Object.assign(timestamps.timestamps);
             let tmp8 = end > created_at;
             if (tmp8) {
-              tmp8 = timestamps.type !== closure_1_0(closure_1_3[11]).ActivityTypes.LISTENING;
+              tmp8 = timestamps.type !== closure_1_0(closure_1_3[12]).ActivityTypes.LISTENING;
             }
             obj2.isCountDown = tmp8;
             obj.timestamps = obj2;
@@ -1625,7 +1626,7 @@ defineSimpleDispatch(["PRESENCES_REPLACE"], (arr) => {
   closure_129_0 = obj;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1656,7 +1657,7 @@ defineSimpleDispatch(["SESSIONS_REPLACE"], (arr) => {
             const merged1 = Object.assign(timestamps.timestamps);
             let tmp8 = end > created_at;
             if (tmp8) {
-              tmp8 = timestamps.type !== closure_1_0(closure_1_3[11]).ActivityTypes.LISTENING;
+              tmp8 = timestamps.type !== closure_1_0(closure_1_3[12]).ActivityTypes.LISTENING;
             }
             obj2.isCountDown = tmp8;
             obj.timestamps = obj2;
@@ -1677,7 +1678,7 @@ defineSimpleDispatch(["SESSIONS_REPLACE"], (arr) => {
   };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1693,7 +1694,7 @@ defineSimpleDispatch(["VOICE_SERVER_UPDATE"], (guildId) => {
   const obj = { type: "VOICE_SERVER_UPDATE", guildId: guildId.guild_id, channelId: guildId.channel_id, endpoint: guildId.endpoint, token: guildId.token };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1702,7 +1703,7 @@ defineSimpleDispatch(["CALL_CREATE"], (channelId) => {
   let obj = { type: "CALL_CREATE", channelId: channelId.channel_id, messageId: channelId.message_id, region: channelId.region, ongoingRings: channelId.ongoing_rings };
   DispatcherDefault.dispatch({ type: "CALL_CREATE", channelId: channelId.channel_id, messageId: channelId.message_id, region: channelId.region, ongoingRings: channelId.ongoing_rings }).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1730,7 +1731,7 @@ defineSimpleDispatch(["CALL_CREATE"], (channelId) => {
     const tmpResult = DispatcherDefault;
     DispatcherDefault.dispatch(obj3).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1742,7 +1743,7 @@ defineSimpleDispatch(["CALL_UPDATE"], (channelId) => {
   const obj = { type: "CALL_UPDATE", channelId: channelId.channel_id, messageId: channelId.message_id, region: channelId.region, ongoingRings: channelId.ongoing_rings };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1751,7 +1752,7 @@ defineSimpleDispatch(["CALL_DELETE"], (channelId) => {
   const obj = { type: "CALL_DELETE", channelId: channelId.channel_id, unavailable: channelId.unavailable };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1760,7 +1761,7 @@ defineSimpleDispatch(["OAUTH2_TOKEN_CREATE"], (id) => {
   const obj = { type: "OAUTH2_TOKEN_CREATE", id: id.id, scopes: id.scopes, application: id.application };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1769,7 +1770,7 @@ defineSimpleDispatch(["OAUTH2_TOKEN_DELETE"], (id) => {
   const obj = { type: "OAUTH2_TOKEN_DELETE", id: id.id, applicationId: id.application_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1778,7 +1779,7 @@ defineSimpleDispatch(["OAUTH2_TOKEN_REVOKE"], (accessToken) => {
   const obj = { type: "OAUTH2_TOKEN_REVOKE", accessToken: accessToken.access_token };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1787,30 +1788,30 @@ defineSimpleDispatch(["RECENT_MENTION_DELETE"], (id) => {
   const obj = { type: "RECENT_MENTION_DELETE", id: id.message_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
 });
 defineSimpleDispatch(["SAVED_MESSAGE_CREATE"], (body) => {
-  obj = { type: "SAVED_MESSAGE_CREATE", savedMessage: obj(11517).savedMessageCreateObjectToClient(body), messages: null };
-  const obj2 = obj(11517);
+  obj = { type: "SAVED_MESSAGE_CREATE", savedMessage: obj(11537).savedMessageCreateObjectToClient(body), messages: null };
+  const obj2 = obj(11537);
   items = [body];
-  obj.messages = obj(11517).getSavedMessagesRawMessages(items);
-  const obj3 = obj(11517);
+  obj.messages = obj(11537).getSavedMessagesRawMessages(items);
+  const obj3 = obj(11537);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
 });
 defineSimpleDispatch(["SAVED_MESSAGE_DELETE"], (channelId) => {
-  obj = { type: "SAVED_MESSAGE_DELETE", savedMessageData: obj(11517).savedMessageDeleteObjectToClient(channelId) };
-  const obj2 = obj(11517);
+  obj = { type: "SAVED_MESSAGE_DELETE", savedMessageData: obj(11537).savedMessageDeleteObjectToClient(channelId) };
+  const obj2 = obj(11537);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1819,7 +1820,7 @@ defineSimpleDispatch(["FRIEND_SUGGESTION_CREATE"], (suggestion) => {
   const obj = { type: "FRIEND_SUGGESTION_CREATE", suggestion };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1828,7 +1829,7 @@ defineSimpleDispatch(["FRIEND_SUGGESTION_DELETE"], (suggestedUserId) => {
   const obj = { type: "FRIEND_SUGGESTION_DELETE", suggestedUserId: suggestedUserId.suggested_user_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1837,15 +1838,15 @@ defineSimpleDispatch(["WEBHOOKS_UPDATE"], (guildId) => {
   const obj = { type: "WEBHOOKS_UPDATE", guildId: guildId.guild_id, channelId: guildId.channel_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
 });
 defineSimpleDispatch(["MESSAGE_REACTION_ADD", "MESSAGE_REACTION_REMOVE"], (type, type2) => {
-  let hasItem = type.type !== obj(8396).ReactionTypes.SOUND;
+  let hasItem = type.type !== obj(8411).ReactionTypes.SOUND;
   if (hasItem) {
-    const SUPPORTED_REACTION_TYPES = tmp(8396).SUPPORTED_REACTION_TYPES;
+    const SUPPORTED_REACTION_TYPES = tmp(8411).SUPPORTED_REACTION_TYPES;
     hasItem = SUPPORTED_REACTION_TYPES.has(type.type);
   }
   if (hasItem) {
@@ -1853,7 +1854,7 @@ defineSimpleDispatch(["MESSAGE_REACTION_ADD", "MESSAGE_REACTION_REMOVE"], (type,
     ({ channel_id: obj.channelId, message_id: obj.messageId, user_id: obj.userId, emoji: obj.emoji, burst_colors: obj.colors, type: obj.reactionType, message_author_id: obj.messageAuthorId } = type);
     DispatcherDefault.dispatch(obj).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -1866,10 +1867,10 @@ defineSimpleDispatch(["MESSAGE_POLL_VOTE_ADD", "MESSAGE_POLL_VOTE_REMOVE"], (cha
   if ("MESSAGE_POLL_VOTE_ADD" === arg1) {
     str = "MESSAGE_REACTION_ADD";
   }
-  obj = { type: str, channelId: channelId.channel_id, messageId: channelId.message_id, userId: channelId.user_id, emoji: { id: channelId.answer_id, name: "" }, reactionType: obj(8396).ReactionTypes.VOTE };
+  obj = { type: str, channelId: channelId.channel_id, messageId: channelId.message_id, userId: channelId.user_id, emoji: { id: channelId.answer_id, name: "" }, reactionType: obj(8411).ReactionTypes.VOTE };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1881,12 +1882,12 @@ defineSimpleDispatch(["MESSAGE_POLL_VOTE_ADD_MANY"], (channelId) => {
     obj = {};
     const merged = Object.assign(answer_id);
     obj.emoji = { id: answer_id.answer_id, name: "" };
-    obj.reactionType = obj(dependencyMap[30]).ReactionTypes.VOTE;
+    obj.reactionType = obj(dependencyMap[31]).ReactionTypes.VOTE;
     return obj;
   });
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1895,7 +1896,7 @@ defineSimpleDispatch(["MESSAGE_REACTION_REMOVE_ALL"], (channelId) => {
   const obj = { type: "MESSAGE_REACTION_REMOVE_ALL", channelId: channelId.channel_id, messageId: channelId.message_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1904,7 +1905,7 @@ defineSimpleDispatch(["MESSAGE_REACTION_REMOVE_EMOJI"], (channelId) => {
   const obj = { type: "MESSAGE_REACTION_REMOVE_EMOJI", channelId: channelId.channel_id, messageId: channelId.message_id, emoji: channelId.emoji };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1913,7 +1914,7 @@ defineSimpleDispatch(["MESSAGE_REACTION_ADD_MANY"], (channelId) => {
   const obj = { type: "MESSAGE_REACTION_ADD_MANY", channelId: channelId.channel_id, messageId: channelId.message_id, reactions: channelId.reactions };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1922,7 +1923,7 @@ defineSimpleDispatch(["PAYMENT_UPDATE"], (payment) => {
   const obj = { type: "PAYMENT_UPDATE", payment };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1931,7 +1932,7 @@ defineSimpleDispatch(["ORDER_UPDATE"], (orderId) => {
   const obj = { type: "ORDER_UPDATE", orderId: orderId.order_id, revision: orderId.revision };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1940,7 +1941,7 @@ defineSimpleDispatch(["ENTITLEMENT_CREATE", "ENTITLEMENT_UPDATE", "ENTITLEMENT_D
   const obj = { type, entitlement };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1965,7 +1966,7 @@ defineSimpleDispatch(["WISHLIST_ITEM_PURCHASED"], (recipientId) => {
   const obj = { type: "WISHLIST_ITEM_PURCHASED", recipientId: recipientId.recipient_id, skuId: recipientId.sku_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1977,7 +1978,7 @@ defineSimpleDispatch(["USER_PREMIUM_GUILD_SUBSCRIPTION_SLOT_CREATE"], (subscript
   const obj = { type: "GUILD_BOOST_SLOT_CREATE", guildBoostSlot: GuildBoostSlotRecord.createFromServer(subscription_id, SubscriptionStore.getSubscriptionById(subscription_id.subscription_id)) };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1986,7 +1987,7 @@ defineSimpleDispatch(["USER_PREMIUM_GUILD_SUBSCRIPTION_SLOT_UPDATE"], (subscript
   const obj = { type: "GUILD_BOOST_SLOT_UPDATE", guildBoostSlot: GuildBoostSlotRecord.createFromServer(subscription_id, SubscriptionStore.getSubscriptionById(subscription_id.subscription_id)) };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -1995,7 +1996,7 @@ defineSimpleDispatch(["BILLING_POPUP_BRIDGE_CALLBACK"], (paymentSourceType) => {
   const obj = { type: "BILLING_POPUP_BRIDGE_CALLBACK", paymentSourceType: paymentSourceType.payment_source_type, state: paymentSourceType.state, path: paymentSourceType.path, query: paymentSourceType.query };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2004,7 +2005,7 @@ defineSimpleDispatch(["USER_PAYMENT_BROWSER_CHECKOUT_DONE"], (loadId) => {
   const obj = { type: "USER_PAYMENT_BROWSER_CHECKOUT_DONE", loadId: loadId.load_id, skuId: loadId.sku_id, skuSubscriptionPlanId: loadId.sku_subscription_plan_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2018,7 +2019,7 @@ defineSimpleDispatch(["USER_PAYMENT_CLIENT_ADD"], (arg0) => {
       const obj = { type: "USER_PAYMENT_CLIENT_ADD", purchaseTokenHash: purchase_token_hash, expiresAt: tmp.expires_at };
       DispatcherDefault.dispatch(obj).catch((error) => {
         logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-        const socket = pinotReadyAction(closure_3[13]).socket;
+        const socket = pinotReadyAction(closure_3[14]).socket;
         obj = { error, action: obj.type };
         result = socket.resetSocketOnDispatchError(obj);
       });
@@ -2065,7 +2066,7 @@ defineSimpleDispatch(["GUILD_MEMBER_LIST_UPDATE"], (arg0) => {
                 const merged1 = Object.assign(timestamps.timestamps);
                 let tmp8 = end > created_at;
                 if (tmp8) {
-                  tmp8 = timestamps.type !== closure_1_0(closure_1_3[11]).ActivityTypes.LISTENING;
+                  tmp8 = timestamps.type !== closure_1_0(closure_1_3[12]).ActivityTypes.LISTENING;
                 }
                 obj2.isCountDown = tmp8;
                 obj.timestamps = obj2;
@@ -2095,7 +2096,7 @@ defineSimpleDispatch(["GUILD_MEMBER_LIST_UPDATE"], (arg0) => {
     obj2 = { type: "GUILD_MEMBER_LIST_UPDATE", guildId: obj2.guild_id, id: obj2.id, ops: obj2.ops, groups: obj2.groups, memberCount: obj2.member_count, onlineCount: obj2.online_count };
     DispatcherDefault.dispatch(obj2).catch((error) => {
       logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-      const socket = pinotReadyAction(closure_3[13]).socket;
+      const socket = pinotReadyAction(closure_3[14]).socket;
       obj = { error, action: obj.type };
       result = socket.resetSocketOnDispatchError(obj);
     });
@@ -2105,7 +2106,7 @@ defineSimpleDispatch(["GIFT_CODE_UPDATE"], (uses) => {
   const obj = { type: "GIFT_CODE_UPDATE", uses: uses.uses, code: uses.code };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2114,7 +2115,7 @@ defineSimpleDispatch(["GIFT_CODE_CREATE"], (giftCode) => {
   const obj = { type: "GIFT_CODE_CREATE", giftCode };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2123,7 +2124,7 @@ defineSimpleDispatch(["LIBRARY_APPLICATION_UPDATE"], (libraryApplication) => {
   const obj = { type: "LIBRARY_APPLICATION_UPDATE", libraryApplication };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2132,7 +2133,7 @@ defineSimpleDispatch(["STREAM_CREATE"], (streamKey) => {
   const obj = { type: "STREAM_CREATE", streamKey: streamKey.stream_key, region: streamKey.region, viewerIds: streamKey.viewer_ids, rtcServerId: streamKey.rtc_server_id, rtcChannelId: streamKey.rtc_channel_id, paused: streamKey.paused };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2141,7 +2142,7 @@ defineSimpleDispatch(["STREAM_SERVER_UPDATE"], (streamKey) => {
   const obj = { type: "STREAM_SERVER_UPDATE", streamKey: streamKey.stream_key, endpoint: streamKey.endpoint, token: streamKey.token };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2150,7 +2151,7 @@ defineSimpleDispatch(["STREAM_UPDATE"], (streamKey) => {
   const obj = { type: "STREAM_UPDATE", streamKey: streamKey.stream_key, region: streamKey.region, viewerIds: streamKey.viewer_ids, paused: streamKey.paused };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2159,7 +2160,7 @@ defineSimpleDispatch(["STREAM_DELETE"], (streamKey) => {
   const obj = { type: "STREAM_DELETE", streamKey: streamKey.stream_key, unavailable: streamKey.unavailable, reason: streamKey.reason };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2168,7 +2169,7 @@ defineSimpleDispatch(["GENERIC_PUSH_NOTIFICATION_SENT"], (title) => {
   const obj = { type: "GENERIC_PUSH_NOTIFICATION_SENT", title: title.title, body: title.body, trackingType: title.tracking_type, icon: title.icon, route: title.route, tag: title.tag };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2177,7 +2178,7 @@ defineSimpleDispatch(["REACTION_NOTIFICATION_SENT"], (route) => {
   const obj = { type: "REACTION_NOTIFICATION_SENT", route: route.route, message: route.message, emoji: route.emoji, reactorUserId: route.reactor_user_id, title: route.title, body: route.body, trackingType: route.tracking_type, icon: route.icon };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2186,7 +2187,7 @@ defineSimpleDispatch(["NOTIFICATION_CENTER_ITEM_CREATE"], (item) => {
   const obj = { type: "NOTIFICATION_CENTER_ITEM_CREATE", item };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2195,7 +2196,7 @@ defineSimpleDispatch(["NOTIFICATION_CENTER_ITEM_DELETE"], (id) => {
   const obj = { type: "NOTIFICATION_CENTER_ITEM_DELETE", id: id.id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2206,7 +2207,7 @@ defineSimpleDispatch(["NOTIFICATION_CENTER_ITEMS_ACK"], (id) => {
   obj.ids = items;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2215,7 +2216,7 @@ defineSimpleDispatch(["NOTIFICATION_CENTER_ITEM_COMPLETED"], (item_enum) => {
   const obj = { type: "NOTIFICATION_CENTER_ITEM_COMPLETED", item_enum: item_enum.item_enum };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2224,7 +2225,7 @@ defineSimpleDispatch(["QUESTS_USER_STATUS_UPDATE"], (user_status) => {
   const obj = { type: "QUESTS_USER_STATUS_UPDATE", user_status: user_status.user_status };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2233,7 +2234,7 @@ defineSimpleDispatch(["ORBS_ARCADE_GAME_STATE_UPDATE"], (game_id) => {
   const obj = { type: "ORBS_ARCADE_GAME_STATE_UPDATE", game_id: game_id.game_id, game_state: game_id.game_state };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2242,7 +2243,7 @@ defineSimpleDispatch(["QUESTS_USER_COMPLETION_UPDATE"], (quest_enrollment_blocke
   const obj = { type: "QUESTS_USER_COMPLETION_UPDATE", quest_enrollment_blocked_until: quest_enrollment_blocked_until.quest_enrollment_blocked_until };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2251,7 +2252,7 @@ defineSimpleDispatch(["QUEST_PREVIEW_UPDATE"], (quest_id) => {
   const obj = { type: "QUEST_PREVIEW_UPDATE", quest_id: quest_id.quest_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2260,7 +2261,7 @@ defineSimpleDispatch(["APPLICATION_COMMAND_PERMISSIONS_UPDATE"], (guildId, type)
   const obj = { type, guildId: guildId.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2269,7 +2270,7 @@ defineSimpleDispatch(["GUILD_APPLICATION_COMMAND_INDEX_UPDATE"], (guildId) => {
   const obj = { type: "GUILD_APPLICATION_COMMAND_INDEX_UPDATE", guildId: guildId.guild_id, version: guildId.version };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2278,7 +2279,7 @@ defineSimpleDispatch(["GUILD_JOIN_REQUEST_CREATE"], (request) => {
   const obj = { type: "GUILD_JOIN_REQUEST_CREATE", request: request.request, status: request.status, guildId: request.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2287,7 +2288,7 @@ defineSimpleDispatch(["GUILD_JOIN_REQUEST_UPDATE"], (request) => {
   const obj = { type: "GUILD_JOIN_REQUEST_UPDATE", request: request.request, status: request.status, guildId: request.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2296,7 +2297,7 @@ defineSimpleDispatch(["GUILD_JOIN_REQUEST_DELETE"], (id) => {
   const obj = { type: "GUILD_JOIN_REQUEST_DELETE", id: id.id, userId: id.user_id, guildId: id.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2305,7 +2306,7 @@ defineSimpleDispatch(["INTERACTION_CREATE"], (id) => {
   const obj = { type: "INTERACTION_CREATE", interactionId: id.id, nonce: id.nonce };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2314,7 +2315,7 @@ defineSimpleDispatch(["INTERACTION_SUCCESS"], (id) => {
   const obj = { type: "INTERACTION_SUCCESS", interactionId: id.id, nonce: id.nonce };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2323,7 +2324,7 @@ defineSimpleDispatch(["INTERACTION_FAILURE"], (id) => {
   const obj = { type: "INTERACTION_FAILURE", interactionId: id.id, nonce: id.nonce, reasonCode: id.reason_code };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2332,18 +2333,18 @@ defineSimpleDispatch(["APPLICATION_COMMAND_AUTOCOMPLETE_RESPONSE"], (choices) =>
   const obj = { type: "APPLICATION_COMMAND_AUTOCOMPLETE_RESPONSE", choices: choices.choices, nonce: choices.nonce };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
 });
 defineSimpleDispatch(["INTERACTION_MODAL_CREATE"], (id) => {
-  obj = { type: "INTERACTION_MODAL_CREATE", id: id.id, channelId: id.channel_id, customId: id.custom_id, application: id.application, title: id.title, components: obj(6121).transformComponents(id.components), nonce: null, resolved: null };
+  obj = { type: "INTERACTION_MODAL_CREATE", id: id.id, channelId: id.channel_id, customId: id.custom_id, application: id.application, title: id.title, components: obj(6135).transformComponents(id.components), nonce: null, resolved: null };
   ({ nonce: obj.nonce, resolved: obj.resolved } = id);
-  const obj2 = obj(6121);
+  const obj2 = obj(6135);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2352,7 +2353,7 @@ defineSimpleDispatch(["INTERACTION_IFRAME_MODAL_CREATE"], (id) => {
   const obj = { type: "INTERACTION_IFRAME_MODAL_CREATE", id: id.id, channelId: id.channel_id, customId: id.custom_id, application: id.application, title: id.title, iframePath: id.iframe_path, modalSize: id.modal_size, nonce: id.nonce };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2361,7 +2362,7 @@ defineSimpleDispatch(["STAGE_INSTANCE_CREATE"], (instance) => {
   const obj = { type: "STAGE_INSTANCE_CREATE", instance };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2370,7 +2371,7 @@ defineSimpleDispatch(["STAGE_INSTANCE_UPDATE"], (instance) => {
   const obj = { type: "STAGE_INSTANCE_UPDATE", instance };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2379,7 +2380,7 @@ defineSimpleDispatch(["STAGE_INSTANCE_DELETE"], (instance) => {
   const obj = { type: "STAGE_INSTANCE_DELETE", instance };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2388,7 +2389,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_CREATE"], (guildScheduledEvent) => 
   const obj = { type: "GUILD_SCHEDULED_EVENT_CREATE", guildScheduledEvent };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2397,7 +2398,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_UPDATE"], (guildScheduledEvent) => 
   const obj = { type: "GUILD_SCHEDULED_EVENT_UPDATE", guildScheduledEvent };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2406,7 +2407,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_DELETE"], (guildScheduledEvent) => 
   const obj = { type: "GUILD_SCHEDULED_EVENT_DELETE", guildScheduledEvent };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2415,7 +2416,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_EXCEPTION_CREATE"], (eventException
   const obj = { type: "GUILD_SCHEDULED_EVENT_EXCEPTION_CREATE", eventException };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2424,7 +2425,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_EXCEPTION_UPDATE"], (eventException
   const obj = { type: "GUILD_SCHEDULED_EVENT_EXCEPTION_UPDATE", eventException };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2433,7 +2434,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_EXCEPTION_DELETE"], (eventException
   const obj = { type: "GUILD_SCHEDULED_EVENT_EXCEPTION_DELETE", eventException };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2442,7 +2443,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_USER_ADD"], (userId) => {
   const obj = { type: "GUILD_SCHEDULED_EVENT_USER_ADD", userId: userId.user_id, guildId: userId.guild_id, guildEventId: userId.guild_scheduled_event_id, guildEventExceptionId: userId.guild_scheduled_event_exception_id, response: userId.response };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2451,7 +2452,7 @@ defineSimpleDispatch(["GUILD_SCHEDULED_EVENT_USER_REMOVE"], (userId) => {
   const obj = { type: "GUILD_SCHEDULED_EVENT_USER_REMOVE", userId: userId.user_id, guildId: userId.guild_id, guildEventId: userId.guild_scheduled_event_id, guildEventExceptionId: userId.guild_scheduled_event_exception_id, response: userId.response };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2460,7 +2461,7 @@ defineSimpleDispatch(["GUILD_DIRECTORY_ENTRY_CREATE"], (channelId) => {
   const obj = { type: "GUILD_DIRECTORY_ENTRY_CREATE", channelId: channelId.directory_channel_id, entry: channelId };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2469,7 +2470,7 @@ defineSimpleDispatch(["GUILD_DIRECTORY_ENTRY_UPDATE"], (channelId) => {
   const obj = { type: "GUILD_DIRECTORY_ENTRY_UPDATE", channelId: channelId.directory_channel_id, entry: channelId };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2478,7 +2479,7 @@ defineSimpleDispatch(["GUILD_DIRECTORY_ENTRY_DELETE"], (channelId) => {
   const obj = { type: "GUILD_DIRECTORY_ENTRY_DELETE", channelId: channelId.directory_channel_id, guildId: channelId.entity_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2487,7 +2488,7 @@ defineSimpleDispatch(["AUTO_MODERATION_MENTION_RAID_DETECTION"], (guildId) => {
   const obj = { type: "AUTO_MODERATION_MENTION_RAID_DETECTION", guildId: guildId.guild_id, decisionId: guildId.decision_id, suspiciousMentionActivityUntil: guildId.suspicious_mention_activity_until };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2496,7 +2497,7 @@ defineSimpleDispatch(["AUTO_MODERATION_CONTENT_DELETED"], (guildId) => {
   const obj = { type: "AUTO_MODERATION_CONTENT_DELETED", guildId: guildId.guild_id, channelId: guildId.channel_id, notice: guildId.notice, message: guildId.message, thread: guildId.thread };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2505,7 +2506,7 @@ defineSimpleDispatch(["VOICE_CHANNEL_EFFECT_SEND"], (emoji) => {
   const obj = { type: "VOICE_CHANNEL_EFFECT_SEND", emoji: emoji.emoji, channelId: emoji.channel_id, userId: emoji.user_id, animationType: emoji.animation_type, animationId: emoji.animation_id, soundId: emoji.sound_id, soundVolume: emoji.sound_volume, soundName: emoji.name, sourceGuildId: emoji.source_guild_id, isEcho: emoji.is_echo, authorId: emoji.author_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2520,10 +2521,30 @@ defineSimpleDispatch(["CLIPS_REMOTE_TRIGGER"], (userId) => {
   obj.remoteClipId = userId.remote_clip_id;
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
+});
+defineSimpleDispatch(["REMOTE_COMMAND"], (from_session_id) => {
+  from_session_id = undefined;
+  if (from_session_id != null) {
+    from_session_id = from_session_id.from_session_id;
+  }
+  let tmp2 = typeof from_session_id === "string";
+  if (typeof from_session_id === "string") {
+    tmp2 = from_session_id !== AuthenticationStore.getSessionId();
+  }
+  if (tmp2) {
+    const action = { type: "REMOTE_COMMAND_RECEIVED", payload: from_session_id };
+    DispatcherDefault.dispatch(action).catch((error) => {
+      logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
+      const socket = pinotReadyAction(closure_3[14]).socket;
+      obj = { error, action: obj.type };
+      result = socket.resetSocketOnDispatchError(obj);
+    });
+    const dispatchResult = DispatcherDefault.dispatch(action);
+  }
 });
 defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUND_CREATE"], (guildId) => {
   const obj = { type: "GUILD_SOUNDBOARD_SOUND_CREATE", sound: null };
@@ -2533,7 +2554,7 @@ defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUND_CREATE"], (guildId) => {
   const tmp = new UserRecord(guildId.user);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2546,7 +2567,7 @@ defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUND_UPDATE"], (guildId) => {
   const tmp = new UserRecord(guildId.user);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2555,7 +2576,7 @@ defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUND_DELETE"], (guildId) => {
   const obj = { type: "GUILD_SOUNDBOARD_SOUND_DELETE", guildId: guildId.guild_id, soundId: guildId.sound_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2569,7 +2590,7 @@ defineSimpleDispatch(["GUILD_SOUNDBOARD_SOUNDS_UPDATE"], (guildId) => {
   });
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2588,7 +2609,7 @@ const result16 = definePreloadableDispatch(["EMBEDDED_ACTIVITY_UPDATE_V2"], (gui
   obj.content_classification = application_id.content_classification;
   DispatcherDefault.dispatch(obj2).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2597,7 +2618,7 @@ defineSimpleDispatch(["AUTH_SESSION_CHANGE"], (authSessionIdHash) => {
   const obj = { type: "AUTH_SESSION_CHANGE", authSessionIdHash: authSessionIdHash.auth_session_id_hash };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2606,7 +2627,7 @@ defineSimpleDispatch(["USER_CONNECTIONS_LINK_CALLBACK"], (provider) => {
   const obj = { type: "USER_CONNECTIONS_LINK_CALLBACK", provider: provider.provider, callbackCode: provider.callback_code, callbackState: provider.callback_state };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2615,7 +2636,7 @@ defineSimpleDispatch(["USER_CONNECTIONS_CALLBACK"], (provider) => {
   const obj = { type: "USER_CONNECTIONS_CALLBACK", provider: provider.provider, code: provider.code, state: provider.state, openid_params: provider.openid_params };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2625,7 +2646,7 @@ defineSimpleDispatch(["DELETED_ENTITY_IDS"], (arg0) => {
   const merged = Object.assign(arg0);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2643,7 +2664,7 @@ const result17 = definePreloadableDispatch(["CHANNEL_SYNC"], (guild_id) => {
   const obj = { type: "CHANNEL_SYNC", guild_id: guild_id.guild_id, channels: guild_id.channels, integrity_check: guild_id.integrity_check };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2652,7 +2673,7 @@ defineSimpleDispatch(["CONSOLE_COMMAND_UPDATE"], (id) => {
   const obj = { type: "CONSOLE_COMMAND_UPDATE", id: id.id, result: id.result, error: id.error };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2686,7 +2707,7 @@ const result18 = definePreloadableDispatch(["PASSIVE_UPDATE_V2"], (guild_id) => 
   });
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2695,7 +2716,7 @@ defineSimpleDispatch(["CREATOR_MONETIZATION_RESTRICTIONS_UPDATE"], (guildId) => 
   const obj = { type: "GUILD_ROLE_SUBSCRIPTIONS_FETCH_RESTRICTIONS_SUCCESS", guildId: guildId.guild_id, restrictions: guildId.restrictions };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2704,7 +2725,7 @@ defineSimpleDispatch(["BILLING_REFERRAL_TRIAL_OFFER_UPDATE"], (userTrialOfferId)
   const obj = { type: "BILLING_REFERRAL_TRIAL_OFFER_UPDATE", userTrialOfferId: userTrialOfferId.user_trial_offer_id, recipientId: userTrialOfferId.recipient_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2713,7 +2734,7 @@ defineSimpleDispatch(["LAST_MESSAGES"], (guildId) => {
   const obj = { type: "MESSAGE_PREVIEWS_LOADED", guildId: guildId.guild_id, messages: guildId.messages };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2722,7 +2743,7 @@ defineSimpleDispatch(["AUTHENTICATOR_UPDATE"], (credential) => {
   const obj = { type: "AUTHENTICATOR_UPDATE", credential };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2731,7 +2752,7 @@ defineSimpleDispatch(["AUTHENTICATOR_CREATE"], (credential) => {
   const obj = { type: "AUTHENTICATOR_CREATE", credential };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2740,7 +2761,7 @@ defineSimpleDispatch(["AUTHENTICATOR_DELETE"], (credential) => {
   const obj = { type: "AUTHENTICATOR_DELETE", credential };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2752,13 +2773,13 @@ defineSimpleDispatch(["NOTIFICATION_SETTINGS_UPDATE"], (flags) => {
   }
   let result;
   if (null != prop) {
-    result = obj2(15514).b64ToDeclarativeSettingsProto(flags.declarative_settings_proto);
-    const obj = obj2(15514);
+    result = obj2(15540).b64ToDeclarativeSettingsProto(flags.declarative_settings_proto);
+    const obj = obj2(15540);
   }
   obj2 = { type: "NOTIFICATION_SETTINGS_UPDATE", settings: { flags: flags.flags, declarativeSettings: result } };
   DispatcherDefault.dispatch(obj2).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2769,7 +2790,7 @@ defineSimpleDispatch(["CONVERSATION_SUMMARY_UPDATE"], (arg0) => {
   const merged = Object.assign(arg0);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2778,7 +2799,7 @@ defineSimpleDispatch(["PREMIUM_MARKETING_PREVIEW"], (data) => {
   const obj = { type: "PREMIUM_MARKETING_PREVIEW", data };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2787,7 +2808,7 @@ defineSimpleDispatch(["USER_APPLICATION_UPDATE"], (applicationId) => {
   const obj = { type: "USER_APPLICATION_UPDATE", applicationId: applicationId.application_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2796,7 +2817,7 @@ defineSimpleDispatch(["USER_APPLICATION_REMOVE"], (applicationId) => {
   const obj = { type: "USER_APPLICATION_REMOVE", applicationId: applicationId.application_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2805,7 +2826,7 @@ defineSimpleDispatch(["DM_SETTINGS_UPSELL_SHOW"], (guildId) => {
   const obj = { type: "DM_SETTINGS_UPSELL_SHOW", guildId: guildId.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2814,7 +2835,7 @@ defineSimpleDispatch(["CONTENT_INVENTORY_INBOX_STALE"], (refreshAfterMs) => {
   const obj = { type: "CONTENT_INVENTORY_INBOX_STALE", refreshAfterMs: refreshAfterMs.refresh_after_ms };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2823,7 +2844,7 @@ defineSimpleDispatch(["VIRTUAL_CURRENCY_BALANCE_UPDATE"], (balance) => {
   const obj = { type: "VIRTUAL_CURRENCY_BALANCE_UPDATE", balance: balance.balance, totalRedeemed: balance.total_redeemed };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2832,7 +2853,7 @@ defineSimpleDispatch(["USER_DISCORD_ACHIEVEMENT_STATE_UPDATE"], (payload) => {
   const action = { type: "USER_DISCORD_ACHIEVEMENT_STATE_UPDATE", payload };
   DispatcherDefault.dispatch(action).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2841,7 +2862,7 @@ defineSimpleDispatch(["WALLET_BALANCE_UPDATE"], (paymentSourceId) => {
   const obj = { type: "WALLET_BALANCE_UPDATE", paymentSourceId: paymentSourceId.payment_source_id, balance: paymentSourceId.balance, currency: paymentSourceId.currency };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2850,7 +2871,7 @@ defineSimpleDispatch(["GUILD_POWERUP_ENTITLEMENTS_CREATE", "GUILD_POWERUP_ENTITL
   const obj = { type, guildId: guildId.guild_id, entitlements: guildId.entitlements };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2859,7 +2880,7 @@ defineSimpleDispatch(["GAME_SERVER_CREATE", "GAME_SERVER_UPDATE"], (guildId, typ
   const obj = { type, guildId: guildId.guild_id, gameServer: guildId.game_server };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2868,7 +2889,7 @@ defineSimpleDispatch(["GAME_SERVER_DELETE"], (guildId, type) => {
   const obj = { type, guildId: guildId.guild_id, gameServerId: guildId.game_server_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2877,7 +2898,7 @@ defineSimpleDispatch(["GUILD_APPLIED_BOOSTS_UPDATE"], (guildId, type) => {
   const obj = { type, guildId: guildId.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2886,7 +2907,7 @@ defineSimpleDispatch(["USER_APPLICATION_IDENTITY_UPDATE"], (user_id, type) => {
   const obj = { type, user_id: user_id.user_id, application_id: user_id.application_id, username: user_id.username, avatar_hash: user_id.avatar_hash, metadata: user_id.metadata };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2895,7 +2916,7 @@ defineSimpleDispatch(["USER_APPLICATION_IDENTITY_REMOVE"], (user_id, type) => {
   const obj = { type, user_id: user_id.user_id, application_id: user_id.application_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2904,17 +2925,17 @@ defineSimpleDispatch(["SOCIAL_LAYER_SKU_PURCHASE_ELIGIBILITY_RESPONSE"], (intera
   const obj = { type: "SOCIAL_LAYER_SKU_PURCHASE_ELIGIBILITY_RESPONSE", interactionId: interactionId.interaction_id, applicationId: interactionId.application_id, skuId: interactionId.sku_id, recipientId: interactionId.recipient_id, eligible: interactionId.eligible, ineligibleReason: interactionId.ineligible_reason };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
 });
 defineSimpleDispatch(["GUILD_ROOM_CONNECT"], (body, type) => {
-  obj = { type, room: obj(11924).serverGuildRoomToClient(body) };
-  const obj2 = obj(11924);
+  obj = { type, room: obj(11959).serverGuildRoomToClient(body) };
+  const obj2 = obj(11959);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2923,17 +2944,17 @@ defineSimpleDispatch(["GUILD_ROOM_DISCONNECT"], (userId, type) => {
   const obj = { type, userId: userId.user_id, roomId: userId.room_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
 });
 defineSimpleDispatch(["GUILD_ROOM_UPDATE"], (body, type) => {
-  obj = { type, room: obj(11924).serverGuildRoomToClient(body) };
-  const obj2 = obj(11924);
+  obj = { type, room: obj(11959).serverGuildRoomToClient(body) };
+  const obj2 = obj(11959);
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2942,7 +2963,7 @@ defineSimpleDispatch(["GUILD_OFFICIAL_GAME_APPLICATIONS_UPDATE"], (gameApplicati
   const obj = { type, gameApplicationIds: gameApplicationIds.game_application_ids, guildId: gameApplicationIds.guild_id };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2951,7 +2972,7 @@ defineSimpleDispatch(["MESSAGE_REQUEST_NOTIFICATION_SENT"], (triggeringUserId) =
   const obj = { type: "MESSAGE_REQUEST_NOTIFICATION_SENT", triggeringUserId: triggeringUserId.triggering_user_id, numMutualGuilds: triggeringUserId.num_mutual_guilds };
   DispatcherDefault.dispatch(obj).catch((error) => {
     logger.error("dispatchOrResetSocket error during " + obj.type + ":", error);
-    const socket = pinotReadyAction(closure_3[13]).socket;
+    const socket = pinotReadyAction(closure_3[14]).socket;
     obj = { error, action: obj.type };
     result = socket.resetSocketOnDispatchError(obj);
   });
@@ -2960,5 +2981,5 @@ const size = fn(2);
 const result19 = size.fileFinishedImporting("modules/gateway/dispatchSocketMessage.tsx");
 
 export default function getDispatchHandler(type) {
-  return closure_21[type];
+  return closure_22[type];
 };

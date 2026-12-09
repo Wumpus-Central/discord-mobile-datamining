@@ -1,23 +1,23 @@
-// === Module 7831: conjurePreviewConnection ===
+// === Module 7845: conjurePreviewConnection ===
 
-// Module 7831 (conjurePreviewConnection)
+// Module 7845 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7765 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7768 */;
-import conjureChatConnection from "conjureChatConnection" /* 7820 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7832 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7834 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10789 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 15001 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15082 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 15087 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15090 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15091 */;
-import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 15092 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7782 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7785 */;
+import conjureChatConnection from "conjureChatConnection" /* 7834 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7846 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7848 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10803 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 15026 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15108 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 15113 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15116 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15117 */;
+import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 15118 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 
 require = fn;
 let closure_6 = async function _refetchWidgetData() {

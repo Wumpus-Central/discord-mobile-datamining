@@ -1,13 +1,13 @@
-// === Module 18974: conjureSettingsSaved ===
+// === Module 19025: conjureSettingsSaved ===
 
-// Module 18974 (conjureSettingsSaved)
+// Module 19025 (conjureSettingsSaved)
 import util from "util" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 15096 */;
-import ConjureChatStore from "ConjureChatStore" /* 7753 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 15121 */;
+import ConjureChatStore from "ConjureChatStore" /* 7767 */;
 
 require = fn;
-const sendUserMessage = fn(7804).sendUserMessage;
+const sendUserMessage = fn(7819).sendUserMessage;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSaved.tsx");
 
@@ -26,6 +26,6 @@ export function settleProjectSettingsSave(arg0, incomplete) {
   }
   if (!flag) {
     const intl = util.intl;
-    sendUserMessage(arg0, intl.string(_modDef4340["08bsJL"]));
+    sendUserMessage(arg0, intl.string(_modDef4345["08bsJL"]));
   }
 }

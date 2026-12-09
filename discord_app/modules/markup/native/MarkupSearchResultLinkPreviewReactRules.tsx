@@ -1,7 +1,7 @@
-// === Module 19454: MarkupSearchResultLinkPreviewReactRules ===
+// === Module 19506: MarkupSearchResultLinkPreviewReactRules ===
 
-// Module 19454 (MarkupSearchResultLinkPreviewReactRules)
-import MarkupMessagePreviewReactRules from "MarkupMessagePreviewReactRules" /* 10887 */;
+// Module 19506 (MarkupSearchResultLinkPreviewReactRules)
+import MarkupMessagePreviewReactRules from "MarkupMessagePreviewReactRules" /* 10905 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/native/MarkupSearchResultLinkPreviewReactRules.tsx");

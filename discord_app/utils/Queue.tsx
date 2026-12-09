@@ -1,6 +1,6 @@
-// === Module 6515: Queue ===
+// === Module 6529: Queue ===
 
-// Module 6515 (Queue)
+// Module 6529 (Queue)
 import LoggerDefault from "Logger" /* 3 */;
 import DequeDefault from "Deque" /* 8 */;
 

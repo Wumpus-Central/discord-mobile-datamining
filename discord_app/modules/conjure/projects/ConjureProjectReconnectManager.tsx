@@ -1,10 +1,10 @@
-// === Module 20165: ConjureProjectReconnectManager ===
+// === Module 20221: ConjureProjectReconnectManager ===
 
-// Module 20165 (ConjureProjectReconnectManager)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5576 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+// Module 20221 (ConjureProjectReconnectManager)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5590 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
 function handlePostConnectionOpen() {

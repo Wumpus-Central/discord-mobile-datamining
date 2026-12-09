@@ -1,6 +1,6 @@
-// === Module 17574: NotificationActionCreators ===
+// === Module 17596: NotificationActionCreators ===
 
-// Module 17574 (NotificationActionCreators)
+// Module 17596 (NotificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Constants from "Constants" /* 1071 */;

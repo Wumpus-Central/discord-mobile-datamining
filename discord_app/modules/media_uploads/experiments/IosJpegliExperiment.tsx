@@ -1,7 +1,7 @@
-// === Module 6559: IosJpegliExperiment ===
+// === Module 6573: IosJpegliExperiment ===
 
-// Module 6559 (IosJpegliExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 6573 (IosJpegliExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ name: "2025-11-enhanced-jpeg-encoding-on-ios", kind: "user", defaultConfig: { useJpegliEncoder: false }, variations: { 0: { useJpegliEncoder: false }, 1: { useJpegliEncoder: true } } });

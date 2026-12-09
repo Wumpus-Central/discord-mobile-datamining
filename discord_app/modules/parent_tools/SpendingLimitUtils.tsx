@@ -1,6 +1,6 @@
-// === Module 16758: SpendingLimitUtils ===
+// === Module 16796: SpendingLimitUtils ===
 
-// Module 16758 (SpendingLimitUtils)
+// Module 16796 (SpendingLimitUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/SpendingLimitUtils.tsx");
@@ -41,18 +41,21 @@ export function getCurrencySymbol(formatted) {
     return str.toUpperCase();
   }
 }
-export function sanitizeAmountInput(str, arg1) {
-  if (0 === arg1) {
-    return str.replace(/[^0-9]/g, "");
+export function sanitizeAmountInput(str) {
+  return str.replace(/[^0-9]/g, "");
+}
+export function getPendingCapAmount(arg0, amount, arg2) {
+  if (null == arg0) {
+    return amount;
   } else {
-    let str2 = str.replace(/[^0-9.]/g, "");
-    const parts = str2.split(".");
-    if (1 !== parts.length) {
-      const substr = parts.slice(1);
-      const joined = substr.join("");
-      const _HermesInternal = HermesInternal;
-      str2 = "" + parts[0] + "." + joined.slice(0, arg1);
+    const _parseFloat = parseFloat;
+    const parsed = parseFloat(arg0);
+    const _Number = Number;
+    let rounded = null;
+    if (!Number.isNaN(parsed)) {
+      const _Math = Math;
+      rounded = Math.round(parsed * 10 ** arg2);
     }
-    return str2;
+    return rounded;
   }
 }

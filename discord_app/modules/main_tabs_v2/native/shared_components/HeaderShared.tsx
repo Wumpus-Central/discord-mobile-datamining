@@ -1,17 +1,17 @@
-// === Module 9021: HeaderShared ===
+// === Module 9037: HeaderShared ===
 
-// Module 9021 (HeaderShared)
+// Module 9037 (HeaderShared)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useToken from "useToken" /* 5702 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import Pressables from "Pressables" /* 6812 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9023 */;
-import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9035 */;
-import ChannelActionsDefault from "ChannelActions" /* 9040 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 14634 */;
+import useToken from "useToken" /* 5716 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import Pressables from "Pressables" /* 6826 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9039 */;
+import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9051 */;
+import ChannelActionsDefault from "ChannelActions" /* 9056 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 14659 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -156,10 +156,10 @@ function HeaderChannelActions(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Platform } = get_ActivityIndicator);
-const MIN_HEADER_HEIGHT = fn(9022).MIN_HEADER_HEIGHT;
+const MIN_HEADER_HEIGHT = fn(9038).MIN_HEADER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { headerRightContainer: { marginRight: 16 }, headerWrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexDirection: "row", alignItems: "center", flexShrink: 0, flexGrow: 1, borderColor: nativeDefault.colors.MOBILE_HEADER_BORDER, borderBottomWidth: 1 }, actionButtonPressable: { padding: 8, zIndex: 100, width: 40, height: 40, borderRadius: 20 }, actionButtonIcon: null, headerText: null, subtitleText: null, headerTextButton: null, headerTextButtonAndroid: null, headerTextButtonDisabled: null, titleContainer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexDirection: "row", alignItems: "center", flexShrink: 0, flexGrow: 1, borderColor: nativeDefault.colors.MOBILE_HEADER_BORDER, borderBottomWidth: 1 };
 obj.actionButtonIcon = { tintColor: nativeDefault.colors.MOBILE_HEADER_ICON_DEFAULT };

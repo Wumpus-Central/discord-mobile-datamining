@@ -1,9 +1,9 @@
-// === Module 20524: getGuildTagPalettePresetColorPairLabel ===
+// === Module 20583: getGuildTagPalettePresetColorPairLabel ===
 
-// Module 20524 (getGuildTagPalettePresetColorPairLabel)
+// Module 20583 (getGuildTagPalettePresetColorPairLabel)
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildTagConstants from "GuildTagConstants" /* 8382 */;
+import GuildTagConstants from "GuildTagConstants" /* 8397 */;
 import size from "module_2" /* 2 */;
 
 function getGuildTagPalettePresetColorLabel(primary) {

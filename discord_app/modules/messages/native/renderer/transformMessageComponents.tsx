@@ -1,22 +1,22 @@
-// === Module 8614: transformMessageComponents ===
+// === Module 8629: transformMessageComponents ===
 
-// Module 8614 (transformMessageComponents)
+// Module 8629 (transformMessageComponents)
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5803 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6121 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8609 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8630 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5817 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6135 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8624 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8645 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import priv from "priv" /* 1458 */;
+import priv from "priv" /* 1457 */;
 
 const util = tmp4(1113);
 const FlagUtils = tmp4(1407);
-const AgeVerificationUtils = tmp4(5837);
-const MediaTypes = tmp4(6129);
-const sanitizeMediaDimension = tmp4(8608);
-const ExplicitMediaUtils = tmp4(8629);
+const AgeVerificationUtils = tmp4(5851);
+const MediaTypes = tmp4(6143);
+const sanitizeMediaDimension = tmp4(8623);
+const ExplicitMediaUtils = tmp4(8644);
 require = fn;
 function transformToRowGeneratedComponent(message, accessory) {
   _require = message;
@@ -52,11 +52,11 @@ function transformToRowGeneratedComponent(message, accessory) {
     } else {
       label = accessory.label;
     }
-    let obj3 = {};
+    const obj4 = {};
     const merged1 = Object.assign(accessory);
-    obj3.state = tmp(tmp2[9]).getActionComponentState(interaction, accessory, shouldDisableInteractiveComponents);
-    obj3.label = label;
-    return obj3;
+    obj4.state = tmp(tmp2[9]).getActionComponentState(interaction, accessory, shouldDisableInteractiveComponents);
+    obj4.label = label;
+    return obj4;
   } else if (tmp(tmp2[6]).ComponentType.STRING_SELECT === type) {
     const initialStringSelectOptions = tmp(tmp2[10]).getInitialStringSelectOptions(accessory, message.id);
     const mapped1 = initialStringSelectOptions.map((item) => {
@@ -65,18 +65,18 @@ function transformToRowGeneratedComponent(message, accessory) {
       return options.findIndex((value) => value.value === closure_0);
     });
     const found1 = mapped1.filter((item) => -1 !== item);
-    const obj4 = {};
+    const obj5 = {};
     const merged2 = Object.assign(accessory);
-    const tmpResult32 = tmp(tmp2[10]);
-    obj4.state = tmp(tmp2[9]).getActionComponentState(interaction, accessory, shouldDisableInteractiveComponents);
-    obj4.selectedOptions = found1;
-    const tmpResult33 = tmp(tmp2[9]);
-    obj4.placeholder = tmp(tmp2[7]).getSelectPlaceholder(accessory);
+    const tmpResult33 = tmp(tmp2[10]);
+    obj5.state = tmp(tmp2[9]).getActionComponentState(interaction, accessory, shouldDisableInteractiveComponents);
+    obj5.selectedOptions = found1;
+    const tmpResult34 = tmp(tmp2[9]);
+    obj5.placeholder = tmp(tmp2[7]).getSelectPlaceholder(accessory);
     closure_130_0 = accessory;
     closure_130_1 = found1;
     closure_130_2 = (arg0) => accessory.options[arg0].label;
-    const tmpResult34 = tmp(tmp2[7]);
-    const obj5 = {
+    const tmpResult35 = tmp(tmp2[7]);
+    let obj6 = {
       expensive() {
           if (null != accessory) {
             if (0 !== accessory.length) {
@@ -92,26 +92,26 @@ function transformToRowGeneratedComponent(message, accessory) {
         },
       cheap: null
     };
-    const tmpResult35 = tmp(tmp2[20]);
-    obj5.cheap = tmp(tmp2[7]).getSelectPlaceholder(accessory);
-    obj4.accessibilityLabel = tmpResult35.getAccessibilityLabelOrCheapFallbackUnsafe(obj5);
-    return obj4;
+    const tmpResult36 = tmp(tmp2[20]);
+    obj6.cheap = tmp(tmp2[7]).getSelectPlaceholder(accessory);
+    obj5.accessibilityLabel = tmpResult36.getAccessibilityLabelOrCheapFallbackUnsafe(obj6);
+    return obj5;
   } else {
     if (tmp(tmp2[6]).ComponentType.USER_SELECT !== type) {
       if (tmp(tmp2[6]).ComponentType.ROLE_SELECT !== type) {
         if (tmp(tmp2[6]).ComponentType.MENTIONABLE_SELECT !== type) {
           if (tmp(tmp2[6]).ComponentType.CHANNEL_SELECT !== type) {
             if (tmp(tmp2[6]).ComponentType.SECTION === type) {
-              let tmp67 = null;
+              let tmp79 = null;
               if (null != accessory.accessory) {
-                const tmp69 = transformToRowGeneratedComponent(message, accessory.accessory);
-                let tmp70 = null;
-                if (null != tmp69) {
-                  tmp70 = tmp69;
+                const tmp81 = transformToRowGeneratedComponent(message, accessory.accessory);
+                let tmp82 = null;
+                if (null != tmp81) {
+                  tmp82 = tmp81;
                 }
-                tmp67 = tmp70;
+                tmp79 = tmp82;
               }
-              let obj6 = {};
+              const obj7 = {};
               const merged3 = Object.assign(accessory);
               const components1 = accessory.components;
               const mapped2 = components1.map((item) => {
@@ -122,12 +122,12 @@ function transformToRowGeneratedComponent(message, accessory) {
                 }
                 return tmp2;
               });
-              obj6.components = mapped2.filter(tmp(tmp2[5]).isNotNullish);
-              obj6.accessory = tmp67;
-              obj6.errorText = tmp(tmp2[7]).getLayoutComponentErrorText(interaction, message, accessory);
-              return obj6;
+              obj7.components = mapped2.filter(tmp(tmp2[5]).isNotNullish);
+              obj7.accessory = tmp79;
+              obj7.errorText = tmp(tmp2[7]).getLayoutComponentErrorText(interaction, message, accessory);
+              return obj7;
             } else if (tmp(tmp2[6]).ComponentType.TEXT_DISPLAY === type) {
-              const obj7 = {};
+              const obj8 = {};
               const merged4 = Object.assign(accessory);
               const textDisplayComponent = message.markdownConfigs.textDisplayComponent;
               const content = accessory.content;
@@ -135,73 +135,73 @@ function transformToRowGeneratedComponent(message, accessory) {
               let combined = "" + textDisplayComponent.type + "-" + message.id + "-" + content;
               value = importDefaultResult1.get(combined);
               if (null == value) {
-                const obj8 = {};
+                const obj9 = {};
                 const merged5 = Object.assign(textDisplayComponent.parserState);
-                const parseToASTResult = require("MarkupUtils").parseToAST(content, true, obj8);
+                const parseToASTResult = require("MarkupUtils").parseToAST(content, true, obj9);
                 let result = importDefaultResult1.set(combined, parseToASTResult);
                 value = parseToASTResult;
-                const obj36 = require("MarkupUtils");
+                const obj38 = require("MarkupUtils");
               }
-              obj7.content = value;
-              return obj7;
+              obj8.content = value;
+              return obj8;
             } else if (tmp(tmp2[6]).ComponentType.THUMBNAIL === type) {
               ({ width, height, contentType } = accessory.media);
               if (null != width) {
                 if (width > 0) {
                   if (null != height) {
                     if (height > 0) {
-                      if (tmpResult38.isImageContentType(contentType)) {
+                      if (tmpResult39.isImageContentType(contentType)) {
                         let VISUAL_PLACEHOLDER = tmp(tmp2[14]).MediaGalleryItemType.IMAGE;
                       } else {
-                        if (tmpResult39.isVideoContentType(contentType)) {
+                        if (tmpResult40.isVideoContentType(contentType)) {
                           VISUAL_PLACEHOLDER = tmp(tmp2[14]).MediaGalleryItemType.VIDEO;
                         }
-                        tmpResult39 = tmp(tmp2[21]);
+                        tmpResult40 = tmp(tmp2[21]);
                       }
-                      tmpResult38 = tmp(tmp2[21]);
+                      tmpResult39 = tmp(tmp2[21]);
                     }
                     let str2 = "generic";
                     if (VISUAL_PLACEHOLDER === tmp(tmp2[14]).MediaGalleryItemType.IMAGE) {
                       str2 = "image";
                     }
-                    const obj9 = { type: str2, mediaItem: null, isSpoilered: null, isAuthorBot: null, shouldObscureSpoiler: null, shouldAgeVerify: null, enabledContentHarmTypeFlags: null };
-                    ({ media: obj30.mediaItem, spoiler: spoiler2 } = accessory);
+                    const obj10 = { type: str2, mediaItem: null, isSpoilered: null, isAuthorBot: null, shouldObscureSpoiler: null, shouldAgeVerify: null, enabledContentHarmTypeFlags: null };
+                    ({ media: obj32.mediaItem, spoiler: spoiler2 } = accessory);
                     if (spoiler2 == null) {
                       spoiler2 = false;
                     }
-                    obj9.isSpoilered = spoiler2;
-                    obj9.isAuthorBot = message.author.bot;
-                    obj9.shouldObscureSpoiler = shouldObscureSpoiler;
-                    obj9.shouldAgeVerify = shouldAgeVerify;
-                    obj9.enabledContentHarmTypeFlags = enabledContentHarmTypeFlags;
-                    let unfurledMediaItemObscurityProps = tmp(tmp2[13]).getUnfurledMediaItemObscurityProps(obj9);
+                    obj10.isSpoilered = spoiler2;
+                    obj10.isAuthorBot = message.author.bot;
+                    obj10.shouldObscureSpoiler = shouldObscureSpoiler;
+                    obj10.shouldAgeVerify = shouldAgeVerify;
+                    obj10.enabledContentHarmTypeFlags = enabledContentHarmTypeFlags;
+                    let unfurledMediaItemObscurityProps = tmp(tmp2[13]).getUnfurledMediaItemObscurityProps(obj10);
                     const isObscured2 = unfurledMediaItemObscurityProps.isObscured;
                     let isVerifiedTeenResult = isObscured2;
                     ({ isSpoiler: isSpoiler2, spoilerDescription: spoilerDescription2, obscureDescription: obscureDescription2, obscureAwaitingScan: obscureAwaitingScan2 } = unfurledMediaItemObscurityProps);
                     if (isObscured2) {
                       isVerifiedTeenResult = tmp(tmp2[15]).isVerifiedTeen();
-                      const tmpResult41 = tmp(tmp2[15]);
+                      const tmpResult42 = tmp(tmp2[15]);
                     }
-                    const obj10 = {};
+                    const obj11 = {};
                     const merged6 = Object.assign(accessory);
-                    obj10.media = transformUnfurledMediaItem(accessory.media, message);
-                    obj10.isSpoiler = isSpoiler2;
-                    obj10.spoilerDescription = spoilerDescription2;
-                    obj10.isObscure = isObscured2;
-                    obj10.isObscureAwaitingScan = obscureAwaitingScan2;
-                    obj10.obscureDescription = obscureDescription2;
-                    let tmp52 = isObscured2;
+                    obj11.media = transformUnfurledMediaItem(accessory.media, message);
+                    obj11.isSpoiler = isSpoiler2;
+                    obj11.spoilerDescription = spoilerDescription2;
+                    obj11.isObscure = isObscured2;
+                    obj11.isObscureAwaitingScan = obscureAwaitingScan2;
+                    obj11.obscureDescription = obscureDescription2;
+                    let tmp64 = isObscured2;
                     if (isObscured2) {
-                      tmp52 = shouldAgeVerify;
+                      tmp64 = shouldAgeVerify;
                     }
-                    obj10.verifyAge = tmp52;
-                    obj10.obscureHideControls = isVerifiedTeenResult;
-                    obj10.obscureIsOpaque = isObscured2;
+                    obj11.verifyAge = tmp64;
+                    obj11.obscureHideControls = isVerifiedTeenResult;
+                    obj11.obscureIsOpaque = isObscured2;
                     let intl4 = tmp(tmp2[8]).intl;
-                    obj10.descriptionHint = intl4.string(tmp(tmp2[8]).t.IPzNKE);
+                    obj11.descriptionHint = intl4.string(tmp(tmp2[8]).t.IPzNKE);
                     const intl5 = tmp(tmp2[8]).intl;
-                    obj10.accessibilityRole = intl5.string(tmp(tmp2[8]).t.fKyfca);
-                    return obj10;
+                    obj11.accessibilityRole = intl5.string(tmp(tmp2[8]).t.fKyfca);
+                    return obj11;
                   }
                 }
               }
@@ -310,73 +310,73 @@ function transformToRowGeneratedComponent(message, accessory) {
                 VISUAL_PLACEHOLDER = RowGeneratorTypes.MediaGalleryItemType.VISUAL_PLACEHOLDER;
               });
               const found2 = mapped3.filter(tmp(tmp2[5]).isNotNullish);
-              let tmp41 = null;
+              let tmp53 = null;
               if (0 !== found2.length) {
-                const obj11 = {};
+                const obj12 = {};
                 const merged7 = Object.assign(accessory);
-                obj11.items = found2;
-                tmp41 = obj11;
+                obj12.items = found2;
+                tmp53 = obj12;
               }
-              return tmp41;
+              return tmp53;
             } else if (tmp(tmp2[6]).ComponentType.FILE === type) {
-              const obj12 = { type: "file", mediaItem: null, isSpoilered: null, isAuthorBot: null, shouldObscureSpoiler: null, shouldAgeVerify: null, enabledContentHarmTypeFlags: null };
-              ({ file: obj21.mediaItem, spoiler } = accessory);
+              const obj13 = { type: "file", mediaItem: null, isSpoilered: null, isAuthorBot: null, shouldObscureSpoiler: null, shouldAgeVerify: null, enabledContentHarmTypeFlags: null };
+              ({ file: obj23.mediaItem, spoiler } = accessory);
               if (spoiler == null) {
                 spoiler = false;
               }
-              obj12.isSpoilered = spoiler;
-              obj12.isAuthorBot = message.author.bot;
-              obj12.shouldObscureSpoiler = shouldObscureSpoiler;
-              obj12.shouldAgeVerify = shouldAgeVerify;
-              obj12.enabledContentHarmTypeFlags = enabledContentHarmTypeFlags;
-              const unfurledMediaItemObscurityProps1 = tmp(tmp2[13]).getUnfurledMediaItemObscurityProps(obj12);
+              obj13.isSpoilered = spoiler;
+              obj13.isAuthorBot = message.author.bot;
+              obj13.shouldObscureSpoiler = shouldObscureSpoiler;
+              obj13.shouldAgeVerify = shouldAgeVerify;
+              obj13.enabledContentHarmTypeFlags = enabledContentHarmTypeFlags;
+              const unfurledMediaItemObscurityProps1 = tmp(tmp2[13]).getUnfurledMediaItemObscurityProps(obj13);
               let isObscured = unfurledMediaItemObscurityProps1.isObscured;
               let isVerifiedTeenResult1 = isObscured;
               ({ isSpoiler, spoilerDescription, obscureDescription, obscureAwaitingScan } = unfurledMediaItemObscurityProps1);
               if (isObscured) {
                 isVerifiedTeenResult1 = tmp(tmp2[15]).isVerifiedTeen();
-                const tmpResult43 = tmp(tmp2[15]);
+                const tmpResult44 = tmp(tmp2[15]);
               }
-              const obj13 = {};
+              const obj14 = {};
               const merged8 = Object.assign(accessory);
-              obj13.file = transformUnfurledMediaItem(accessory.file, message);
+              obj14.file = transformUnfurledMediaItem(accessory.file, message);
               let name = accessory.name;
               if (name == null) {
                 let intl3 = tmp(tmp2[8]).intl;
                 name = intl3.string(tmp(tmp2[8]).t.GnuJ5u);
               }
-              obj13.name = name;
-              const tmpResult42 = tmp(tmp2[13]);
-              let num2 = accessory.size;
-              if (num2 == null) {
-                num2 = 0;
+              obj14.name = name;
+              const tmpResult43 = tmp(tmp2[13]);
+              let num4 = accessory.size;
+              if (num4 == null) {
+                num4 = 0;
               }
-              obj13.size = require("noConflict").filesize(num2);
-              const obj24 = require("noConflict");
-              obj13.isSuspiciousDownload = null != tmp(tmp2[17]).isSuspiciousDownload(accessory.file.url);
-              obj13.isSpoiler = isSpoiler;
-              obj13.spoilerDescription = spoilerDescription;
-              obj13.isObscure = isObscured;
-              obj13.isObscureAwaitingScan = obscureAwaitingScan;
-              obj13.obscureDescription = obscureDescription;
-              let tmp40 = isObscured;
+              obj14.size = require("noConflict").filesize(num4);
+              const obj26 = require("noConflict");
+              obj14.isSuspiciousDownload = null != tmp(tmp2[17]).isSuspiciousDownload(accessory.file.url);
+              obj14.isSpoiler = isSpoiler;
+              obj14.spoilerDescription = spoilerDescription;
+              obj14.isObscure = isObscured;
+              obj14.isObscureAwaitingScan = obscureAwaitingScan;
+              obj14.obscureDescription = obscureDescription;
+              let tmp52 = isObscured;
               if (isObscured) {
-                tmp40 = shouldAgeVerify;
+                tmp52 = shouldAgeVerify;
               }
-              obj13.verifyAge = tmp40;
-              obj13.obscureHideControls = isVerifiedTeenResult1;
-              obj13.obscureIsOpaque = isObscured;
-              return obj13;
+              obj14.verifyAge = tmp52;
+              obj14.obscureHideControls = isVerifiedTeenResult1;
+              obj14.obscureIsOpaque = isObscured;
+              return obj14;
             } else if (tmp(tmp2[6]).ComponentType.SEPARATOR === type) {
               return accessory;
             } else if (tmp(tmp2[6]).ComponentType.CONTENT_INVENTORY_ENTRY === type) {
-              const obj14 = { type: null, id: null, contentInventoryEntry: null };
-              ({ type: obj17.type, id: obj17.id } = accessory);
-              const obj15 = { component: accessory, message };
-              obj14.contentInventoryEntry = tmp(tmp2[18]).transformToRowGeneratedContentInventoryEntryComponent(obj15);
-              return obj14;
+              const obj15 = { type: null, id: null, contentInventoryEntry: null };
+              ({ type: obj19.type, id: obj19.id } = accessory);
+              const obj16 = { component: accessory, message };
+              obj15.contentInventoryEntry = tmp(tmp2[18]).transformToRowGeneratedContentInventoryEntryComponent(obj16);
+              return obj15;
             } else if (tmp(tmp2[6]).ComponentType.CONTAINER === type) {
-              const obj16 = {};
+              const obj17 = {};
               const merged9 = Object.assign(accessory);
               const components2 = accessory.components;
               const mapped4 = components2.map((item) => {
@@ -387,69 +387,69 @@ function transformToRowGeneratedComponent(message, accessory) {
                 }
                 return tmp2;
               });
-              obj16.components = mapped4.filter(tmp(tmp2[5]).isNotNullish);
-              let tmp28 = null;
+              obj17.components = mapped4.filter(tmp(tmp2[5]).isNotNullish);
+              let tmp40 = null;
               if (null != accessory.accentColor) {
-                tmp28 = processColor(tmp(tmp2[19]).int2hsl(accessory.accentColor));
-                const tmpResult46 = tmp(tmp2[19]);
+                tmp40 = processColor(tmp(tmp2[19]).int2hsl(accessory.accentColor));
+                const tmpResult47 = tmp(tmp2[19]);
               }
-              obj16.accentColor = tmp28;
-              obj16.isSpoiler = accessory.spoiler && shouldObscureSpoiler;
+              obj17.accentColor = tmp40;
+              obj17.isSpoiler = accessory.spoiler && shouldObscureSpoiler;
               let stringResult = null;
               if (accessory.spoiler && shouldObscureSpoiler) {
                 let intl2 = tmp(tmp2[8]).intl;
                 stringResult = intl2.string(tmp(tmp2[8]).t.C8ci33);
               }
-              obj16.spoilerDescription = stringResult;
+              obj17.spoilerDescription = stringResult;
               let embedBackgroundColor = colors.embedBackgroundColor;
               if (embedBackgroundColor == null) {
                 embedBackgroundColor = null;
               }
-              obj16.themedBackgroundColor = embedBackgroundColor;
-              return obj16;
+              obj17.themedBackgroundColor = embedBackgroundColor;
+              return obj17;
             } else if (tmp(tmp2[6]).ComponentType.CHECKPOINT_CARD === type) {
               const checkpointData = accessory.checkpointData;
-              const tmp11 = enabledContentHarmTypeFlags(accessory, shouldObscureSpoiler);
+              const tmp23 = enabledContentHarmTypeFlags(accessory, shouldObscureSpoiler);
               const version = checkpointData.version;
               if (shouldAgeVerify.V2025 === version) {
                 const obj18 = {};
-                const merged10 = Object.assign(tmp11);
+                const merged10 = Object.assign(tmp23);
                 obj18.checkpointData = tmp(tmp2[30]).transformCheckpoint2025CardToRowGeneratedComponent(checkpointData, message);
                 let obj22 = obj18;
-                const tmpResult47 = tmp(tmp2[30]);
+                const tmpResult48 = tmp(tmp2[30]);
               } else {
-                if (tmp12.V2026 === version) {
-                  if (tmpResult48.getIsCheckpointCardEnabled("transformCheckpointCardToRowGeneratedComponent")) {
+                if (tmp24.V2026 === version) {
+                  if (tmpResult49.getIsCheckpointCardEnabled("transformCheckpointCardToRowGeneratedComponent")) {
                     const cardColors = tmp(tmp2[32]).getCardColors(checkpointData.cardColorPalette);
-                    const tmpResult49 = tmp(tmp2[32]);
-                    const tmpResult50 = tmp(tmp2[33]);
-                    const processColorOrThrowResult = tmp(tmp2[33]).processColorOrThrow(cardColors.primaryBackgroundColor);
+                    const tmpResult50 = tmp(tmp2[32]);
                     const tmpResult51 = tmp(tmp2[33]);
-                    const processColorOrThrowResult1 = tmp(tmp2[33]).processColorOrThrow(cardColors.secondaryBackgroundColor);
-                    const obj19 = {};
+                    const processColorOrThrowResult = tmp(tmp2[33]).processColorOrThrow(cardColors.primaryBackgroundColor);
                     const tmpResult52 = tmp(tmp2[33]);
-                    const merged11 = Object.assign(tmp11);
+                    const processColorOrThrowResult1 = tmp(tmp2[33]).processColorOrThrow(cardColors.secondaryBackgroundColor);
+                    const obj20 = {};
+                    const tmpResult53 = tmp(tmp2[33]);
+                    const merged11 = Object.assign(tmp23);
                     const processColorOrThrowResult2 = tmp(tmp2[33]).processColorOrThrow(cardColors.tertiaryBackgroundColor);
-                    const obj20 = { checkpointData, message, primaryBackgroundColor: processColorOrThrowResult, secondaryBackgroundColor: processColorOrThrowResult1, tertiaryBackgroundColor: processColorOrThrowResult2 };
-                    obj19.checkpointData = tmp(tmp2[34]).transformCheckpoint2026CardToRowGeneratedComponent(obj20);
-                    obj22 = obj19;
-                    const tmpResult53 = tmp(tmp2[34]);
+                    const obj21 = { checkpointData, message, primaryBackgroundColor: processColorOrThrowResult, secondaryBackgroundColor: processColorOrThrowResult1, tertiaryBackgroundColor: processColorOrThrowResult2 };
+                    obj20.checkpointData = tmp(tmp2[34]).transformCheckpoint2026CardToRowGeneratedComponent(obj21);
+                    obj22 = obj20;
+                    const tmpResult54 = tmp(tmp2[34]);
                   }
-                  tmpResult48 = tmp(tmp2[31]);
+                  tmpResult49 = tmp(tmp2[31]);
                 }
                 obj22 = { type: tmp(tmp2[6]).ComponentType.UNKNOWN, id: accessory.id };
               }
               return obj22;
             } else if (tmp(tmp2[6]).ComponentType.COLLAPSIBLE === type) {
-              const obj23 = {};
+              const obj24 = {};
               const merged12 = Object.assign(accessory);
               let embedBackgroundColor1 = colors.embedBackgroundColor;
               if (embedBackgroundColor1 == null) {
                 embedBackgroundColor1 = null;
               }
-              obj23.themedBackgroundColor = embedBackgroundColor1;
+              obj24.themedBackgroundColor = embedBackgroundColor1;
               const items1 = accessory.items;
-              obj23.items = items1.map((components) => {
+              obj24.items = items1.map((components) => {
                 const obj = {};
                 const merged = Object.assign(components);
                 components = components.components;
@@ -464,13 +464,48 @@ function transformToRowGeneratedComponent(message, accessory) {
                 obj.components = mapped.filter(GlobalUtils.isNotNullish);
                 return obj;
               });
-              obj23.errorText = tmp(tmp2[7]).getLayoutComponentErrorText(interaction, message, accessory);
-              return obj23;
+              obj24.errorText = tmp(tmp2[7]).getLayoutComponentErrorText(interaction, message, accessory);
+              return obj24;
             } else if (tmp(tmp2[6]).ComponentType.OVERFLOW_MENU === type) {
-              let obj = { type: null, id: null, accessibilityLabel: null };
-              ({ type: obj.type, id: obj.id } = accessory);
+              const obj25 = { type: null, id: null, accessibilityLabel: null };
+              ({ type: obj3.type, id: obj3.id } = accessory);
               let intl = tmp(tmp2[8]).intl;
-              obj.accessibilityLabel = intl.string(tmp(tmp2[8]).t.asPo8x);
+              obj25.accessibilityLabel = intl.string(tmp(tmp2[8]).t.asPo8x);
+              return obj25;
+            } else if (tmp(tmp2[6]).ComponentType.SECTION_V2 === type) {
+              let tmp5 = null;
+              if (null != accessory.leadingAccessory) {
+                const tmp7 = transformToRowGeneratedComponent(message, accessory.leadingAccessory);
+                let tmp8 = null;
+                if (null != tmp7) {
+                  tmp8 = tmp7;
+                }
+                tmp5 = tmp8;
+              }
+              let tmp9 = null;
+              if (null != accessory.trailingAccessory) {
+                const tmp11 = transformToRowGeneratedComponent(message, accessory.trailingAccessory);
+                let tmp12 = null;
+                if (null != tmp11) {
+                  tmp12 = tmp11;
+                }
+                tmp9 = tmp12;
+              }
+              let obj = {};
+              const merged13 = Object.assign(accessory);
+              const components3 = accessory.components;
+              const mapped5 = components3.map((item) => {
+                const tmp = transformToRowGeneratedComponent(closure_0, item);
+                let tmp2 = null;
+                if (null != tmp) {
+                  tmp2 = tmp;
+                }
+                return tmp2;
+              });
+              obj.components = mapped5.filter(tmp(tmp2[5]).isNotNullish);
+              obj.leadingAccessory = tmp5;
+              obj.trailingAccessory = tmp9;
+              obj.errorText = tmp(tmp2[7]).getLayoutComponentErrorText(interaction, message, accessory);
               return obj;
             } else {
               const type2 = accessory.type;
@@ -481,19 +516,19 @@ function transformToRowGeneratedComponent(message, accessory) {
       }
     }
     const initialSnowflakeSelectOptions = tmp(tmp2[11]).getInitialSnowflakeSelectOptions(accessory, message.id, guildId);
-    const obj25 = {};
-    const merged13 = Object.assign(accessory);
-    const tmpResult55 = tmp(tmp2[11]);
-    obj25.state = tmp(tmp2[9]).getActionComponentState(interaction, accessory, shouldDisableInteractiveComponents);
-    const tmpResult56 = tmp(tmp2[9]);
-    obj25.selectedOptions = tmp(tmp2[12]).transformSearchableSelectOptions(initialSnowflakeSelectOptions, guildId);
-    const tmpResult57 = tmp(tmp2[12]);
-    obj25.placeholder = tmp(tmp2[7]).getSelectPlaceholder(accessory);
+    const obj27 = {};
+    const merged14 = Object.assign(accessory);
+    const tmpResult57 = tmp(tmp2[11]);
+    obj27.state = tmp(tmp2[9]).getActionComponentState(interaction, accessory, shouldDisableInteractiveComponents);
+    const tmpResult58 = tmp(tmp2[9]);
+    obj27.selectedOptions = tmp(tmp2[12]).transformSearchableSelectOptions(initialSnowflakeSelectOptions, guildId);
+    const tmpResult59 = tmp(tmp2[12]);
+    obj27.placeholder = tmp(tmp2[7]).getSelectPlaceholder(accessory);
     closure_129_0 = accessory;
     closure_129_1 = initialSnowflakeSelectOptions;
     closure_129_2 = (label) => label.label;
-    const tmpResult58 = tmp(tmp2[7]);
-    const obj26 = {
+    const tmpResult60 = tmp(tmp2[7]);
+    const obj28 = {
       expensive() {
           if (null != accessory) {
             if (0 !== accessory.length) {
@@ -509,10 +544,10 @@ function transformToRowGeneratedComponent(message, accessory) {
         },
       cheap: null
     };
-    const tmpResult59 = tmp(tmp2[20]);
-    obj26.cheap = tmp(tmp2[7]).getSelectPlaceholder(accessory);
-    obj25.accessibilityLabel = tmpResult59.getAccessibilityLabelOrCheapFallbackUnsafe(obj26);
-    return obj25;
+    const tmpResult61 = tmp(tmp2[20]);
+    obj28.cheap = tmp(tmp2[7]).getSelectPlaceholder(accessory);
+    obj27.accessibilityLabel = tmpResult61.getAccessibilityLabelOrCheapFallbackUnsafe(obj28);
+    return obj27;
   }
 }
 function transformUnfurledMediaItem(media, shouldShowMedia) {
@@ -562,8 +597,8 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
 }
 let closure_3 = ["checkpointData"];
 const processColor = fn(17).processColor;
-const CheckpointVersions = fn(6122).CheckpointVersions;
-let closure_7 = fn(8615).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
+const CheckpointVersions = fn(6136).CheckpointVersions;
+let closure_7 = fn(8630).TEXT_DISPLAY_COMPONENT_MARKDOWN_RENDER_OPTIONS;
 let obj = { max: Infinity, maxAge: null, updateAgeOnGet: true };
 obj.maxAge = 15 * DurationsDefault.Millis.MINUTE;
 const importDefaultResult1 = new priv(obj);
@@ -571,7 +606,7 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/renderer/transformMessageComponents.tsx");
 
 export default function transformMessageComponents(message, arr) {
-  const obj = { type: "textDisplayComponent", parserState: obj3(8525).getInitialParserStateFromMessage(message.message, closure_7) };
+  const obj = { type: "textDisplayComponent", parserState: obj3(8540).getInitialParserStateFromMessage(message.message, closure_7) };
   obj3 = {};
   const merged = Object.assign(message);
   obj3.markdownConfigs = { textDisplayComponent: obj };

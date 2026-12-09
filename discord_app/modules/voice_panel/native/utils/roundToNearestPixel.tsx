@@ -1,6 +1,6 @@
-// === Module 12978: roundToNearestPixel ===
+// === Module 13003: roundToNearestPixel ===
 
-// Module 12978 (roundToNearestPixel)
+// Module 13003 (roundToNearestPixel)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

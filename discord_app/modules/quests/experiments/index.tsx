@@ -1,10 +1,10 @@
-// === Module 9805: apexExperiment ===
+// === Module 9821: apexExperiment ===
 
-// Module 9805 (apexExperiment)
-import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9789 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9790 */;
-import QuestOrbsMultiplier from "QuestOrbsMultiplier" /* 9806 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1454 */;
+// Module 9821 (apexExperiment)
+import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9805 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9806 */;
+import QuestOrbsMultiplier from "QuestOrbsMultiplier" /* 9822 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let ApexExperiment = ApexExperiment_mod;

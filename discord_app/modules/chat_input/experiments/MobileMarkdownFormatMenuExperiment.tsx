@@ -1,7 +1,7 @@
-// === Module 13142: MobileMarkdownFormatMenuExperiment ===
+// === Module 13167: MobileMarkdownFormatMenuExperiment ===
 
-// Module 13142 (MobileMarkdownFormatMenuExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 13167 (MobileMarkdownFormatMenuExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = ApexExperiment.createApexExperiment({ name: "2026-10-mobile-markdown-format-menu", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

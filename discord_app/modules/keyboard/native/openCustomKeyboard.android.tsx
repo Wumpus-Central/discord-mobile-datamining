@@ -1,10 +1,10 @@
-// === Module 12914: openCustomKeyboard ===
+// === Module 12939: openCustomKeyboard ===
 
-// Module 12914 (openCustomKeyboard)
-import KeyboardUIStore from "KeyboardUIStore" /* 1503 */;
-import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5779 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7354 */;
-import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12909 */;
+// Module 12939 (openCustomKeyboard)
+import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
+import PortalKeyboardUIStore from "PortalKeyboardUIStore" /* 5793 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7368 */;
+import ChatInputNativeCommandsDefault from "ChatInputNativeCommands" /* 12934 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/openCustomKeyboard.android.tsx");

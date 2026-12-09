@@ -1,6 +1,6 @@
-// === Module 2119: types ===
+// === Module 2120: types ===
 
-// Module 2119 (types)
+// Module 2120 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/nameplates/types.tsx");

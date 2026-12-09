@@ -1,6 +1,6 @@
-// === Module 10347: ? ===
+// === Module 10360: ? ===
 
-// Module 10347
+// Module 10360
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/sticker-2x.png.js");

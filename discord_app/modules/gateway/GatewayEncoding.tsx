@@ -1,8 +1,8 @@
-// === Module 15472: GatewayEncoding ===
+// === Module 15498: GatewayEncoding ===
 
-// Module 15472 (GatewayEncoding)
-import ProcessArgs2 from "ProcessArgs" /* 6538 */;
-import GatewayEncodingErlpackEncoding_mod from "GatewayEncodingErlpackEncoding" /* 15473 */;
+// Module 15498 (GatewayEncoding)
+import ProcessArgs2 from "ProcessArgs" /* 6552 */;
+import GatewayEncodingErlpackEncoding_mod from "GatewayEncodingErlpackEncoding" /* 15499 */;
 import size from "module_2" /* 2 */;
 
 let GatewayEncodingErlpackEncoding = GatewayEncodingErlpackEncoding_mod;

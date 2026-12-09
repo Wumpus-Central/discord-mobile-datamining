@@ -1,9 +1,9 @@
-// === Module 14705: useEntranceAnimation ===
+// === Module 14730: useEntranceAnimation ===
 
-// Module 14705 (useEntranceAnimation)
+// Module 14730 (useEntranceAnimation)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -31,7 +31,7 @@ export function useEntranceAnimation(entranceAnimationDriver) {
   const handleLoadStart = noop.useCallback(() => {
     obj = ReactBatchUpdates;
     obj.batchUpdates(() => state.setState({ isComplete: false }));
-    items = [closure_7, _mod1711.scheduleOnRN, setUseEntranceAnimationState];
+    items = [closure_7, _mod1712.scheduleOnRN, setUseEntranceAnimationState];
     c0 = undefined;
     c1 = undefined;
     [tmp4, tmp5, tmp6] = items;
@@ -48,7 +48,7 @@ export function useEntranceAnimation(entranceAnimationDriver) {
     if (1 !== entranceAnimationDriver.get()) {
       ReactBatchUpdates.batchUpdates(() => state.setState({ isComplete: false }));
       const obj3 = timing_timing;
-      items = [closure_8, _mod1711.scheduleOnRN, setUseEntranceAnimationState, callback];
+      items = [closure_8, _mod1712.scheduleOnRN, setUseEntranceAnimationState, callback];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;

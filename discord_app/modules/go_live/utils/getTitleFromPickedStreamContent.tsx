@@ -1,6 +1,6 @@
-// === Module 5774: getTitleFromPickedStreamContent ===
+// === Module 5788: getTitleFromPickedStreamContent ===
 
-// Module 5774 (getTitleFromPickedStreamContent)
+// Module 5788 (getTitleFromPickedStreamContent)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

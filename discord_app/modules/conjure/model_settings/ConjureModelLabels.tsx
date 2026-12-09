@@ -1,32 +1,32 @@
-// === Module 19013: ConjureModelLabels ===
+// === Module 19064: ConjureModelLabels ===
 
-// Module 19013 (ConjureModelLabels)
+// Module 19064 (ConjureModelLabels)
 import util from "util" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
+import _modDef4345 from "module_4345" /* 4345 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureModelLabels.tsx");
 
 export function modelTierMessage(value) {
   if ("simple" === value) {
-    return _modDef4340["/tlOR5"];
+    return _modDef4345["/tlOR5"];
   } else if ("balanced" === value) {
-    return _modDef4340.wNhuGQ;
+    return _modDef4345.wNhuGQ;
   } else if ("complex" === value) {
-    return _modDef4340.FxoUwB;
+    return _modDef4345.FxoUwB;
   } else {
     return null;
   }
 }
 export function tierTooltip(title, arg1) {
   if ("simple" === arg1) {
-    let prop = _modDef4340["/tlOR5"];
+    let prop = _modDef4345["/tlOR5"];
   } else if ("balanced" === arg1) {
-    prop = _modDef4340.wNhuGQ;
+    prop = _modDef4345.wNhuGQ;
   } else {
     prop = null;
     if ("complex" === arg1) {
-      prop = _modDef4340.FxoUwB;
+      prop = _modDef4345.FxoUwB;
     }
   }
   if (null != prop) {

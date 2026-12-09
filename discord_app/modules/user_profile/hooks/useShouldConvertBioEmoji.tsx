@@ -1,7 +1,7 @@
-// === Module 8656: useShouldConvertBioEmoji ===
+// === Module 8672: useShouldConvertBioEmoji ===
 
-// Module 8656 (useShouldConvertBioEmoji)
-import UserSettings from "UserSettings" /* 5013 */;
+// Module 8672 (useShouldConvertBioEmoji)
+import UserSettings from "UserSettings" /* 5028 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useShouldConvertBioEmoji.tsx");

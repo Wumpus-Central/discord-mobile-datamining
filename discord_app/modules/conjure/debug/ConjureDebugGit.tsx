@@ -1,11 +1,11 @@
-// === Module 19372: ConjureDebugGit ===
+// === Module 19424: ConjureDebugGit ===
 
-// Module 19372 (ConjureDebugGit)
-import conjureDebugConnection from "conjureDebugConnection" /* 7823 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19358 */;
+// Module 19424 (ConjureDebugGit)
+import conjureDebugConnection from "conjureDebugConnection" /* 7837 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19410 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7805 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7820 */;
 
 const require = globalThis.__r;
 

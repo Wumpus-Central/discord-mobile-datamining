@@ -1,20 +1,20 @@
-// === Module 19838: LaunchPadMembers ===
+// === Module 19900: LaunchPadMembers ===
 
-// Module 19838 (LaunchPadMembers)
+// Module 19900 (LaunchPadMembers)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import GuildChannelUserListDefault from "GuildChannelUserList" /* 12056 */;
-import PrivateChannelUserListDefault from "PrivateChannelUserList" /* 13087 */;
-import ThreadChannelUserListDefault from "ThreadChannelUserList" /* 19482 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import GuildChannelUserListDefault from "GuildChannelUserList" /* 12091 */;
+import PrivateChannelUserListDefault from "PrivateChannelUserList" /* 13112 */;
+import ThreadChannelUserListDefault from "ThreadChannelUserList" /* 19534 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_7 = createStyles.createStyles({ wrapper: { minHeight: 16 }, listStyle: { flex: 0 }, emptyWrapper: { padding: 20 }, emptyText: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/launchpad/native/LaunchPadMembers.tsx");
@@ -42,7 +42,7 @@ export default noop.memo(function LaunchPadMembers() {
         }
       }
     }
-    return { channelId: "color", type: 1716585341 };
+    return { channelId: "color", type: 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005452770721762015 };
   });
   if ("private" === stateFromStoresObject.type) {
     let obj2 = { style: tmp.wrapper, children: null };

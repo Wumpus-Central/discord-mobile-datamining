@@ -1,23 +1,23 @@
-// === Module 15690: ContentInventoryActivityImageUtils ===
+// === Module 15719: ContentInventoryActivityImageUtils ===
 
-// Module 15690 (ContentInventoryActivityImageUtils)
+// Module 15719 (ContentInventoryActivityImageUtils)
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Constants2 from "Constants" /* 2149 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5574 */;
-import PlatformsDefault from "Platforms" /* 7424 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7619 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7745 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8746 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8749 */;
-import useGame from "useGame" /* 9311 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10582 */;
-import isOnXboxDefault from "isOnXbox" /* 15622 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15691 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 15696 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
+import Constants2 from "Constants" /* 2150 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5588 */;
+import PlatformsDefault from "Platforms" /* 7438 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7633 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7759 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8762 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8765 */;
+import useGame from "useGame" /* 9327 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10595 */;
+import isOnXboxDefault from "isOnXbox" /* 15651 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15720 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15725 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -214,7 +214,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame.useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "fill", smallImage: "AnalyticEvents" };
+    return { largeImage: "find", smallImage: "AnalyticEvents" };
   } else {
     let large_image;
     if (activity != null) {

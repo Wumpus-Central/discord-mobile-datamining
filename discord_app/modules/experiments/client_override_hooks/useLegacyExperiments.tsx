@@ -1,9 +1,9 @@
-// === Module 11799: useLegacyExperiments ===
+// === Module 11832: useLegacyExperiments ===
 
-// Module 11799 (useLegacyExperiments)
-import ExperimentManager from "ExperimentManager" /* 5613 */;
+// Module 11832 (useLegacyExperiments)
+import ExperimentManager from "ExperimentManager" /* 5627 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5609 */;
+import ExperimentStore from "ExperimentStore" /* 5623 */;
 
 require = fn;
 function parseRegisteredExperiments(stateFromStoresObject) {
@@ -21,17 +21,17 @@ function parseRegisteredExperiments(stateFromStoresObject) {
       if (typeof type.description === "object") {
         let experimentBucketName = tmp.description[index];
       } else {
-        experimentBucketName = closure_1(5815).getExperimentBucketName(item);
-        const obj3 = closure_1(5815);
+        experimentBucketName = closure_1(5829).getExperimentBucketName(item);
+        const obj3 = closure_1(5829);
       }
       obj.label = experimentBucketName;
-      obj.shortLabel = closure_1(5815).getExperimentBucketName(item);
+      obj.shortLabel = closure_1(5829).getExperimentBucketName(item);
       if (item === constants.CONTROL) {
-        let TREATMENT = obj(5817).Variation_Type.CONTROL;
+        let TREATMENT = obj(5831).Variation_Type.CONTROL;
       } else if (item === tmp4.NOT_ELIGIBLE) {
-        TREATMENT = obj(5817).Variation_Type.UNSPECIFIED;
+        TREATMENT = obj(5831).Variation_Type.UNSPECIFIED;
       } else {
-        TREATMENT = obj(5817).Variation_Type.TREATMENT;
+        TREATMENT = obj(5831).Variation_Type.TREATMENT;
       }
       obj.type = TREATMENT;
       return obj;
@@ -63,7 +63,7 @@ function getLegacyOverridesInfo(stateFromStoresObject1) {
   return obj;
 }
 const useMemo = fn(19).useMemo;
-const ExperimentConstants = fn(5610);
+const ExperimentConstants = fn(5624);
 ({ ExperimentBuckets: closure_6, ExperimentTypes: metroImportDefault } = ExperimentConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/experiments/client_override_hooks/useLegacyExperiments.tsx");

@@ -1,10 +1,10 @@
-// === Module 19445: FileOrLinkGridPlaceholder ===
+// === Module 19497: FileOrLinkGridPlaceholder ===
 
-// Module 19445 (FileOrLinkGridPlaceholder)
-import _modDef1658 from "module_1658" /* 1658 */;
-import useFontScale from "useFontScale" /* 5732 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19421 */;
-import SearchListCard from "SearchListCard" /* 19446 */;
+// Module 19497 (FileOrLinkGridPlaceholder)
+import _modDef1659 from "module_1659" /* 1659 */;
+import useFontScale from "useFontScale" /* 5746 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19473 */;
+import SearchListCard from "SearchListCard" /* 19498 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,5 +26,5 @@ export default function FileOrLinkGridPlaceholderItem(imageStyle) {
   const obj3 = { style: null, pointerEvents: "none", children: jsx(SearchListCard.SearchListCardContainer, { containerStyle: memo }) };
   const items1 = [imageStyle.containerStyle, placeholderAnimatedStyle];
   obj3.style = items1;
-  return jsx(_modDef1658.View, { style: null, pointerEvents: "none", children: jsx(SearchListCard.SearchListCardContainer, { containerStyle: memo }) });
+  return jsx(_modDef1659.View, { style: null, pointerEvents: "none", children: jsx(SearchListCard.SearchListCardContainer, { containerStyle: memo }) });
 };

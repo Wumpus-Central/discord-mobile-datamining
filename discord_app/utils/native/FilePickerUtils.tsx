@@ -1,6 +1,6 @@
-// === Module 10938: FilePickerUtils ===
+// === Module 10956: FilePickerUtils ===
 
-// Module 10938 (FilePickerUtils)
+// Module 10956 (FilePickerUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -53,7 +53,7 @@ let closure_5 = async function _handleDocumentSelection() {
           closure_129_5 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

@@ -1,6 +1,6 @@
-// === Module 18460: WaterwheelsDiscoverFeedState ===
+// === Module 18484: WaterwheelsDiscoverFeedState ===
 
-// Module 18460 (WaterwheelsDiscoverFeedState)
+// Module 18484 (WaterwheelsDiscoverFeedState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/discover/WaterwheelsDiscoverFeedState.tsx");

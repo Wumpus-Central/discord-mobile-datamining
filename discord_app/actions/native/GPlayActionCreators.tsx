@@ -1,12 +1,12 @@
-// === Module 10068: GPlayActionCreators ===
+// === Module 10082: GPlayActionCreators ===
 
-// Module 10068 (GPlayActionCreators)
+// Module 10082 (GPlayActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IAPStore from "IAPStore" /* 5989 */;
+import IAPStore from "IAPStore" /* 6003 */;
 
 function getPlanIdForProduct(arg0, arg1) {
   if (arg1) {
@@ -98,7 +98,7 @@ let closure_25 = async function _fetchDesktopSubscriptionSkus(arg0) {
           closure_145_20 = undefined;
           c21 = 1;
           c22 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp4) {
         if (arg0 === 1) {
@@ -669,7 +669,7 @@ let closure_49 = async function _verifyPurchase(arg0) {
             const tmp75 = state.getState().analyticsByProductId[closure_0.productId];
             closure_131_1 = tmp75;
             id = id.getId();
-            const SubscriptionProductIds = closure_2_0(8553).SubscriptionProductIds;
+            const SubscriptionProductIds = closure_2_0(8568).SubscriptionProductIds;
             const hasItem = SubscriptionProductIds.includes(closure_0.productId);
             let tmp53 = !hasItem;
             closure_131_2 = tmp53;
@@ -861,11 +861,11 @@ let closure_3 = ["succeededOnlyFields"];
 let closure_4 = ["succeededOnlyFields"];
 let closure_5 = ["succeededOnlyFields"];
 let closure_6 = ["succeededOnlyFields"];
-const GPlayAnalyticsStore = fn(10069);
+const GPlayAnalyticsStore = fn(10083);
 ({ deleteGPlayAnalytics: closure_9, useGPlayAnalyticsStore: closure_10 } = GPlayAnalyticsStore);
 let Constants = fn(1071);
 ({ AnalyticEvents: map1, Endpoints: closure_14, PriceSetAssignmentPurchaseTypes: closure_15 } = Constants);
-Constants = fn(5990);
+Constants = fn(6004);
 const GPlayBillingResult = Constants.GPlayBillingResult;
 const GPlaySkusType = Constants.GPlaySkusType;
 const PremiumConstants = fn(1391);
@@ -909,7 +909,7 @@ asyncGeneratorStep(async () => {
           closure_129_1 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -997,106 +997,34 @@ const importDefaultResultResult = asyncGeneratorStep(async () => {
   c5 = 0;
   c6 = 0;
   c4 = 0;
-  const iter = (async (arg0) => {
-    if (c6 === 2) {
-      c6 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp6 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
+  const iter = (async () => {
+    closure_2 = tmp3;
+    closure_129_0 = closure_0;
+    await "formatToPlainString";
+    items = [];
+    HermesBuiltin.arraySpread(closure_129_0, 0);
+    await HermesBuiltin.apply(items, undefined);
+    closure_129_2 = closure_3;
+    let tmp12 = null != closure_129_2;
+    if (tmp12) {
+      tmp12 = typeof closure_129_2 === "object";
+    }
+    closure_129_1 = tmp12;
+    if (!closure_129_1) {
+      let tmp25;
+      if (null != closure_130_2) {
+        tmp25 = { source: tmp24 };
       }
-    } else {
-      try {
-        c6 = 2;
-        if (0 === c5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            closure_2 = tmp3;
-            closure_1 = tmp7;
-            closure_129_0 = closure_0;
-            closure_129_1 = undefined;
-            c5 = 1;
-            c6 = 1;
-            return { value: "formatToPlainString", done: true };
-          }
-        } else if (1 === tmp7) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            c4 = 1;
-            items = [];
-            HermesBuiltin.arraySpread(closure_129_0, 0);
-            c5 = 3;
-            c6 = 1;
-            const obj5 = { value: HermesBuiltin.apply(items, undefined), done: false };
-            return obj5;
-          }
-        } else if (2 === tmp7) {
-          c4 = 0;
-          closure_129_2 = closure_3;
-          let tmp12 = null != closure_129_2;
-          if (tmp12) {
-            tmp12 = typeof closure_129_2 === "object";
-          }
-          closure_129_1 = tmp12;
-          if (!closure_129_1) {
-            let tmp25;
-            if (null != closure_130_2) {
-              const obj6 = { source: tmp24 };
-              tmp25 = obj6;
-            }
-            const obj7 = { tags: tmp25 };
-            captureGPlayBillingException(closure_129_2, obj7);
-            if (closure_129_1) {
-              set.add(closure_129_2);
-            }
-          }
-          if (closure_130_1) {
-            throw closure_129_2;
-          } else {
-            c6 = 3;
-            return { value: "JSON", done: null };
-          }
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
-        } else {
-          c4 = 0;
-          c6 = 3;
-          const obj = { value, done: true };
-          return obj;
-        }
-      } catch (tmp46) {
-        closure_3 = tmp46;
-        if (tmp4 === c4) {
-          c6 = tmp2;
-          throw tmp46;
-        } else {
-          c5 = tmp;
-        }
+      captureGPlayBillingException(closure_129_2, { tags: tmp25 });
+      if (closure_129_1) {
+        set.add(closure_129_2);
       }
     }
+    if (closure_130_1) {
+      throw closure_129_2;
+    }
+    await "JSON";
+    return value;
   })();
   iter.next();
   return iter;
@@ -1137,7 +1065,7 @@ asyncGeneratorStep(async () => {
           closure_129_1 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1247,106 +1175,34 @@ const importDefaultResultResult1 = asyncGeneratorStep(async () => {
   c5 = 0;
   c6 = 0;
   c4 = 0;
-  const iter = (async (arg0) => {
-    if (c6 === 2) {
-      c6 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp6 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
+  const iter = (async () => {
+    closure_2 = tmp3;
+    closure_129_0 = closure_0;
+    await "formatToPlainString";
+    items = [];
+    HermesBuiltin.arraySpread(closure_129_0, 0);
+    await HermesBuiltin.apply(items, undefined);
+    closure_129_2 = closure_3;
+    let tmp12 = null != closure_129_2;
+    if (tmp12) {
+      tmp12 = typeof closure_129_2 === "object";
+    }
+    closure_129_1 = tmp12;
+    if (!closure_129_1) {
+      let tmp25;
+      if (null != closure_130_2) {
+        tmp25 = { source: tmp24 };
       }
-    } else {
-      try {
-        c6 = 2;
-        if (0 === c5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            closure_2 = tmp3;
-            closure_1 = tmp7;
-            closure_129_0 = closure_0;
-            closure_129_1 = undefined;
-            c5 = 1;
-            c6 = 1;
-            return { value: "formatToPlainString", done: true };
-          }
-        } else if (1 === tmp7) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            c4 = 1;
-            items = [];
-            HermesBuiltin.arraySpread(closure_129_0, 0);
-            c5 = 3;
-            c6 = 1;
-            const obj5 = { value: HermesBuiltin.apply(items, undefined), done: false };
-            return obj5;
-          }
-        } else if (2 === tmp7) {
-          c4 = 0;
-          closure_129_2 = closure_3;
-          let tmp12 = null != closure_129_2;
-          if (tmp12) {
-            tmp12 = typeof closure_129_2 === "object";
-          }
-          closure_129_1 = tmp12;
-          if (!closure_129_1) {
-            let tmp25;
-            if (null != closure_130_2) {
-              const obj6 = { source: tmp24 };
-              tmp25 = obj6;
-            }
-            const obj7 = { tags: tmp25 };
-            captureGPlayBillingException(closure_129_2, obj7);
-            if (closure_129_1) {
-              set.add(closure_129_2);
-            }
-          }
-          if (closure_130_1) {
-            throw closure_129_2;
-          } else {
-            c6 = 3;
-            return { value: "JSON", done: null };
-          }
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
-        } else {
-          c4 = 0;
-          c6 = 3;
-          const obj = { value, done: true };
-          return obj;
-        }
-      } catch (tmp46) {
-        closure_3 = tmp46;
-        if (tmp4 === c4) {
-          c6 = tmp2;
-          throw tmp46;
-        } else {
-          c5 = tmp;
-        }
+      captureGPlayBillingException(closure_129_2, { tags: tmp25 });
+      if (closure_129_1) {
+        set.add(closure_129_2);
       }
     }
+    if (closure_130_1) {
+      throw closure_129_2;
+    }
+    await "JSON";
+    return value;
   })();
   iter.next();
   return iter;
@@ -1405,106 +1261,34 @@ const importDefaultResultResult2 = asyncGeneratorStep(async () => {
   c5 = 0;
   c6 = 0;
   c4 = 0;
-  const iter = (async (arg0) => {
-    if (c6 === 2) {
-      c6 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp6 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
+  const iter = (async () => {
+    closure_2 = tmp3;
+    closure_129_0 = closure_0;
+    await "formatToPlainString";
+    items = [];
+    HermesBuiltin.arraySpread(closure_129_0, 0);
+    await HermesBuiltin.apply(items, undefined);
+    closure_129_2 = closure_3;
+    let tmp12 = null != closure_129_2;
+    if (tmp12) {
+      tmp12 = typeof closure_129_2 === "object";
+    }
+    closure_129_1 = tmp12;
+    if (!closure_129_1) {
+      let tmp25;
+      if (null != closure_130_2) {
+        tmp25 = { source: tmp24 };
       }
-    } else {
-      try {
-        c6 = 2;
-        if (0 === c5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            closure_2 = tmp3;
-            closure_1 = tmp7;
-            closure_129_0 = closure_0;
-            closure_129_1 = undefined;
-            c5 = 1;
-            c6 = 1;
-            return { value: "formatToPlainString", done: true };
-          }
-        } else if (1 === tmp7) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            c4 = 1;
-            items = [];
-            HermesBuiltin.arraySpread(closure_129_0, 0);
-            c5 = 3;
-            c6 = 1;
-            const obj5 = { value: HermesBuiltin.apply(items, undefined), done: false };
-            return obj5;
-          }
-        } else if (2 === tmp7) {
-          c4 = 0;
-          closure_129_2 = closure_3;
-          let tmp12 = null != closure_129_2;
-          if (tmp12) {
-            tmp12 = typeof closure_129_2 === "object";
-          }
-          closure_129_1 = tmp12;
-          if (!closure_129_1) {
-            let tmp25;
-            if (null != closure_130_2) {
-              const obj6 = { source: tmp24 };
-              tmp25 = obj6;
-            }
-            const obj7 = { tags: tmp25 };
-            captureGPlayBillingException(closure_129_2, obj7);
-            if (closure_129_1) {
-              set.add(closure_129_2);
-            }
-          }
-          if (closure_130_1) {
-            throw closure_129_2;
-          } else {
-            c6 = 3;
-            return { value: "JSON", done: null };
-          }
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
-        } else {
-          c4 = 0;
-          c6 = 3;
-          const obj = { value, done: true };
-          return obj;
-        }
-      } catch (tmp46) {
-        closure_3 = tmp46;
-        if (tmp4 === c4) {
-          c6 = tmp2;
-          throw tmp46;
-        } else {
-          c5 = tmp;
-        }
+      captureGPlayBillingException(closure_129_2, { tags: tmp25 });
+      if (closure_129_1) {
+        set.add(closure_129_2);
       }
     }
+    if (closure_130_1) {
+      throw closure_129_2;
+    }
+    await "JSON";
+    return value;
   })();
   iter.next();
   return iter;
@@ -1720,106 +1504,34 @@ const importDefaultResultResult3 = asyncGeneratorStep(async () => {
   c5 = 0;
   c6 = 0;
   c4 = 0;
-  const iter = (async (arg0) => {
-    if (c6 === 2) {
-      c6 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp6 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
+  const iter = (async () => {
+    closure_2 = tmp3;
+    closure_129_0 = closure_0;
+    await "formatToPlainString";
+    items = [];
+    HermesBuiltin.arraySpread(closure_129_0, 0);
+    await HermesBuiltin.apply(items, undefined);
+    closure_129_2 = closure_3;
+    let tmp12 = null != closure_129_2;
+    if (tmp12) {
+      tmp12 = typeof closure_129_2 === "object";
+    }
+    closure_129_1 = tmp12;
+    if (!closure_129_1) {
+      let tmp25;
+      if (null != closure_130_2) {
+        tmp25 = { source: tmp24 };
       }
-    } else {
-      try {
-        c6 = 2;
-        if (0 === c5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            closure_2 = tmp3;
-            closure_1 = tmp7;
-            closure_129_0 = closure_0;
-            closure_129_1 = undefined;
-            c5 = 1;
-            c6 = 1;
-            return { value: "formatToPlainString", done: true };
-          }
-        } else if (1 === tmp7) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            c4 = 1;
-            items = [];
-            HermesBuiltin.arraySpread(closure_129_0, 0);
-            c5 = 3;
-            c6 = 1;
-            const obj5 = { value: HermesBuiltin.apply(items, undefined), done: false };
-            return obj5;
-          }
-        } else if (2 === tmp7) {
-          c4 = 0;
-          closure_129_2 = closure_3;
-          let tmp12 = null != closure_129_2;
-          if (tmp12) {
-            tmp12 = typeof closure_129_2 === "object";
-          }
-          closure_129_1 = tmp12;
-          if (!closure_129_1) {
-            let tmp25;
-            if (null != closure_130_2) {
-              const obj6 = { source: tmp24 };
-              tmp25 = obj6;
-            }
-            const obj7 = { tags: tmp25 };
-            captureGPlayBillingException(closure_129_2, obj7);
-            if (closure_129_1) {
-              set.add(closure_129_2);
-            }
-          }
-          if (closure_130_1) {
-            throw closure_129_2;
-          } else {
-            c6 = 3;
-            return { value: "JSON", done: null };
-          }
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
-        } else {
-          c4 = 0;
-          c6 = 3;
-          const obj = { value, done: true };
-          return obj;
-        }
-      } catch (tmp46) {
-        closure_3 = tmp46;
-        if (tmp4 === c4) {
-          c6 = tmp2;
-          throw tmp46;
-        } else {
-          c5 = tmp;
-        }
+      captureGPlayBillingException(closure_129_2, { tags: tmp25 });
+      if (closure_129_1) {
+        set.add(closure_129_2);
       }
     }
+    if (closure_130_1) {
+      throw closure_129_2;
+    }
+    await "JSON";
+    return value;
   })();
   iter.next();
   return iter;

@@ -1,9 +1,9 @@
-// === Module 15726: getActivityChannelId ===
+// === Module 15755: getActivityChannelId ===
 
-// Module 15726 (getActivityChannelId)
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+// Module 15755 (getActivityChannelId)
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 import size from "module_2" /* 2 */;
 
 const isTextChannel = ChannelRecord.isTextChannel;

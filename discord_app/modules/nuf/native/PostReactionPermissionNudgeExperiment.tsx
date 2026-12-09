@@ -1,7 +1,7 @@
-// === Module 13329: PostReactionPermissionNudgeExperiment ===
+// === Module 13353: PostReactionPermissionNudgeExperiment ===
 
-// Module 13329 (PostReactionPermissionNudgeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 13353 (PostReactionPermissionNudgeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-04-post-reaction-push-banner", kind: "user", defaultConfig: { enabled: false }, variations: null };

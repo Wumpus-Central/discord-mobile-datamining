@@ -1,14 +1,14 @@
-// === Module 10448: GiftingBadgeProgressBanner ===
+// === Module 10461: GiftingBadgeProgressBanner ===
 
-// Module 10448 (GiftingBadgeProgressBanner)
+// Module 10461 (GiftingBadgeProgressBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef2972 from "module_2972" /* 2972 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5718 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7613 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10440 */;
+import _modDef2973 from "module_2973" /* 2973 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5732 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10453 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: null, iconContainer: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj2.container = { flexDirection: "row", alignItems: "center", padding: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderStyle: "solid", borderColor: nativeDefault.colors.BORDER_MUTED };
@@ -52,7 +52,7 @@ export default function GiftingBadgeProgressBanner(arg0) {
   const items2 = [React4(View, obj3), ];
   const obj5 = { variant: "body-md/semibold", children: null };
   const intl = util.intl;
-  obj5.children = intl.formatToPlainString(_modDef2972["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName });
+  obj5.children = intl.formatToPlainString(_modDef2973["0+xfd9"], { giftsRemaining: giftsToNextTier, nextTier: nextTierName });
   items2[1] = React4(Text_Text.Text, obj5);
   obj2.children = items2;
   return hasOwnProperty(View, obj2);

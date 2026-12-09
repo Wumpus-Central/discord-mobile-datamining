@@ -1,15 +1,15 @@
-// === Module 13492: GuildPowerupsLevelCard ===
+// === Module 13516: GuildPowerupsLevelCard ===
 
-// Module 13492 (GuildPowerupsLevelCard)
+// Module 13516 (GuildPowerupsLevelCard)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import BoostGemIcon from "BoostGemIcon" /* 10079 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13441 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13443 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13448 */;
-import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13494 */;
-import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13495 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import BoostGemIcon from "BoostGemIcon" /* 10093 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13465 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13467 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13472 */;
+import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13518 */;
+import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 13519 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -116,14 +116,14 @@ class GuildPowerupLevelBody {
   }
 }
 const View = fn(17).View;
-const GuildPowerupsConstants = fn(8464);
+const GuildPowerupsConstants = fn(8479);
 ({ LevelCardPosition: hasOwnProperty, PowerupActiveStatusType: closure_6 } = GuildPowerupsConstants);
 const Constants = fn(1071);
 ({ BoostedGuildTiers: metroImportDefault, HorizontalGradient: closure_8 } = Constants);
-const TIER_CARDS = fn(13493).TIER_CARDS;
+const TIER_CARDS = fn(13517).TIER_CARDS;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { cardContainer: { flex: 1 }, card: { padding: 0, overflow: "hidden", flex: 1 }, progressContainer: { marginVertical: nativeDefault.space.PX_24, position: "relative" }, progress: null, progressStart: null, progressEnd: null, boostContainerBackground: null, boostContainer: null, boostContainerActive: null, boostContainerInactive: null, contentContainer: null, perkRowContainer: null, perkRow: null, perkRowStyle: null, perkText: null, footerContainer: null };
 let obj3 = { marginVertical: nativeDefault.space.PX_24, position: "relative" };
 obj2.progress = { height: 6, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };

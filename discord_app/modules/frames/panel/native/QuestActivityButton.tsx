@@ -1,17 +1,17 @@
-// === Module 19892: QuestActivityButton ===
+// === Module 19954: QuestActivityButton ===
 
-// Module 19892 (QuestActivityButton)
+// Module 19954 (QuestActivityButton)
 import nativeDefault from "native" /* 575 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9840 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 9856 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import QuestStore from "QuestStore" /* 9634 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19893 */;
-import module_1658 from "module_1658" /* 1658 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import QuestStore from "QuestStore" /* 9650 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19955 */;
+import module_1659 from "module_1659" /* 1659 */;
 
 require = fn;
 function QuestActivityButtonInner(quest) {
@@ -43,10 +43,10 @@ function QuestActivityButtonInner(quest) {
     }
     if (null == enrolledAt) {
       const obj2 = { questId: _undefined.id };
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19894, dependencyMap.paths), obj2, QUEST_ACTIVITY_UNENROLLED_MODAL_KEY);
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19956, dependencyMap.paths), obj2, QUEST_ACTIVITY_UNENROLLED_MODAL_KEY);
     } else {
       const obj4 = { questId: _undefined.id };
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19895, dependencyMap.paths), "QuestProgressBottomSheet", obj4);
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19957, dependencyMap.paths), "QuestProgressBottomSheet", obj4);
     }
   }, items1);
   let result = 2 * Math.PI;
@@ -80,17 +80,17 @@ function QuestActivityButtonInner(quest) {
   }
   noop = tmp9;
   let obj2 = require("initialize");
-  sharedValue = require("module_1658").useSharedValue(num);
-  const tmpResult = require("module_1658");
+  sharedValue = require("module_1659").useSharedValue(num);
+  const tmpResult = require("module_1659");
   let num2 = 0;
   if (tmp9) {
     num2 = 1;
   }
-  sharedValue1 = require("module_1658").useSharedValue(num2);
+  sharedValue1 = require("module_1659").useSharedValue(num2);
   ref = obj3.useRef(null);
   const tmp14 = closure_13();
   confetti = tmp14;
-  const tmpResult4 = require("module_1658");
+  const tmpResult4 = require("module_1659");
   const items2 = [closure_14, sharedValue1];
   _require = undefined;
   [tmp15, tmp16] = items2;
@@ -106,7 +106,7 @@ function QuestActivityButtonInner(quest) {
   QuestActivityButtonTsx1.__workletHash = 8919500662559;
   QuestActivityButtonTsx1.__initData = tmp15;
   const items4 = [tmp14.confetti];
-  const animatedStyle = require("module_1658").useAnimatedStyle(QuestActivityButtonTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(QuestActivityButtonTsx1);
   const memo = obj3.useMemo(() => {
     const obj = {};
     const merged = Object.assign(confetti.confetti);
@@ -116,7 +116,7 @@ function QuestActivityButtonInner(quest) {
     obj.transform = items;
     return obj;
   }, items4);
-  const tmpResult5 = require("module_1658");
+  const tmpResult5 = require("module_1659");
   const items5 = [closure_15, result1, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -132,7 +132,7 @@ function QuestActivityButtonInner(quest) {
   QuestActivityButtonTsx2.__workletHash = 1636159470064;
   QuestActivityButtonTsx2.__initData = tmp20;
   const items7 = [sharedValue, num, stateFromStores];
-  const animatedProps = require("module_1658").useAnimatedProps(QuestActivityButtonTsx2);
+  const animatedProps = require("module_1659").useAnimatedProps(QuestActivityButtonTsx2);
   const effect = obj3.useEffect(() => {
     num = 500;
     if (c1) {
@@ -167,14 +167,14 @@ function QuestActivityButtonInner(quest) {
   obj4.style = items9;
   const obj5 = { style: memo, pointerEvents: "none", children: null };
   const obj6 = { ref, source: null, autoPlay: false, loop: false };
-  const tmpResult6 = require("module_1658");
-  obj6.source = require("module_17093");
+  const tmpResult6 = require("module_1659");
+  obj6.source = require("module_17104");
   obj5.children = closure_9(require("LottieAnimationView"), obj6);
   const items10 = [closure_9(sharedValue, obj5), , , ];
   const obj7 = { style: tmp14.buttonWrapper, children: null };
   const obj8 = { icon: null, onPress: null, accessibilityLabel: null };
   const tmp26 = require("LottieAnimationView");
-  obj8.icon = require("module_14548");
+  obj8.icon = require("module_14573");
   obj8.onPress = callback;
   const intl = tmp(tmp2[23]).intl;
   obj8.accessibilityLabel = intl.string(require("util").t.JALI2K);
@@ -191,15 +191,15 @@ function QuestActivityButtonInner(quest) {
   obj11.children = closure_9(require("inlineStyles").Svg, size1);
   items10[3] = closure_9(sharedValue, obj11);
   obj4.children = items10;
-  return closure_10(require("module_1658").View, obj4);
+  return closure_10(require("module_1659").View, obj4);
 }
 const View = fn(17).View;
-const QuestVariants = fn(6055).QuestVariants;
+const QuestVariants = fn(6069).QuestVariants;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let c11 = 32;
-let closure_12 = module_1658.createAnimatedComponent(fn(8048).Circle);
-const createStyles = fn(5189);
+let closure_12 = module_1659.createAnimatedComponent(fn(8062).Circle);
+const createStyles = fn(5204);
 let obj = { container: { position: "relative", width: 32, height: 32, justifyContent: "center", alignItems: "center" }, completionGlow: { shadowOffset: { width: 0, height: 0 }, shadowRadius: 12, shadowOpacity: 0, elevation: 4, shadowColor: "#30C77399" }, canvas: null, progressPath: { color: nativeDefault.colors.STATUS_POSITIVE }, buttonWrapper: { position: "absolute", borderRadius: 16, overflow: "hidden" }, confetti: { position: "absolute" } };
 let obj2 = { position: "absolute", transform: null };
 let items = [{ rotate: "-90deg" }];
@@ -258,7 +258,7 @@ export default noop.memo(function QuestActivityButton(applicationId) {
     }
     if (!tmp2) {
       const obj2 = { questId: memo.id };
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19894, dependencyMap.paths), obj2, QUEST_ACTIVITY_UNENROLLED_MODAL_KEY);
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(19956, dependencyMap.paths), obj2, QUEST_ACTIVITY_UNENROLLED_MODAL_KEY);
     }
   }, items4);
   let tmp6 = null;

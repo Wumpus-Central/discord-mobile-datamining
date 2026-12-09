@@ -1,6 +1,6 @@
-// === Module 12872: ChannelRecipientPrivateUserDataFlags ===
+// === Module 12898: ChannelRecipientPrivateUserDataFlags ===
 
-// Module 12872 (ChannelRecipientPrivateUserDataFlags)
+// Module 12898 (ChannelRecipientPrivateUserDataFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ChannelRecipientPrivateUserDataFlags.tsx");

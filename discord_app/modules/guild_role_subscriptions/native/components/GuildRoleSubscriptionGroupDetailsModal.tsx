@@ -1,19 +1,19 @@
-// === Module 20742: GuildRoleSubscriptionGroupDetailsModal ===
+// === Module 20804: GuildRoleSubscriptionGroupDetailsModal ===
 
-// Module 20742 (GuildRoleSubscriptionGroupDetailsModal)
+// Module 20804 (GuildRoleSubscriptionGroupDetailsModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import TableRowGroup from "TableRowGroup" /* 6894 */;
-import TextArea from "TextArea" /* 7401 */;
-import FormSeparatorDefault from "FormSeparator" /* 17274 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20739 */;
-import FormStylesDefault from "FormStyles" /* 20744 */;
-import FormImagePicker from "FormImagePicker" /* 20745 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20746 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import TableRowGroup from "TableRowGroup" /* 6908 */;
+import TextArea from "TextArea" /* 7415 */;
+import FormSeparatorDefault from "FormSeparator" /* 17288 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20801 */;
+import FormStylesDefault from "FormStyles" /* 20806 */;
+import FormImagePicker from "FormImagePicker" /* 20807 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20808 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20743 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20805 */;
 
 require = fn;
 class Content {
@@ -55,12 +55,12 @@ class Content {
   }
 }
 const View = fn(17).View;
-const GuildRoleSubscriptionsConstants = fn(17262);
+const GuildRoleSubscriptionsConstants = fn(17276);
 ({ GuildRoleSubscriptionsTierScenes: closure_6, MAX_SUBSCRIPTION_TIER_DESCRIPTION_LENGTH: metroImportDefault } = GuildRoleSubscriptionsConstants);
 const UPLOAD_BANNER_SIZE = fn(1071).UPLOAD_BANNER_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { coverPhoto: { height: 114, width: "100%" }, coverDescription: { marginTop: nativeDefault.space.PX_16 } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,12 +1,12 @@
-// === Module 18509: DiscoverFeedSkeleton ===
+// === Module 18534: DiscoverFeedSkeleton ===
 
-// Module 18509 (DiscoverFeedSkeleton)
+// Module 18534 (DiscoverFeedSkeleton)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 
 const require = globalThis.__r;
 
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" }, group: null, identity: null, labels: null, shape: null, icon: null, title: null, subtitle: null, art: null, masked: null, fill: null, staticFill: null, band: null, gradient: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" };
 obj2.group = { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_24 };
@@ -59,7 +59,7 @@ export default function DiscoverFeedSkeleton() {
   first = tmp10[0];
   noop = tmp10[1];
   let obj3 = require("initialize");
-  const sharedValue = require("module_1658").useSharedValue(0);
+  const sharedValue = require("module_1659").useSharedValue(0);
   const effect = noop.useEffect(() => {
     const timeout = setTimeout(() => closure_1_4(true), 80);
     return () => clearTimeout(closure_0);
@@ -69,17 +69,17 @@ export default function DiscoverFeedSkeleton() {
     if (!stateFromStores) {
       if (first) {
         const result = sharedValue.set(0);
-        const obj = _mod1658;
-        const obj2 = _mod1658;
-        const obj4 = { duration: 1400, easing: _mod1658.Easing.linear };
+        const obj = _mod1659;
+        const obj2 = _mod1659;
+        const obj4 = { duration: 1400, easing: _mod1659.Easing.linear };
         const withTimingResult = timing_timing.withTiming(1, obj4);
-        const obj5 = _mod1658;
+        const obj5 = _mod1659;
         const result1 = sharedValue.set(obj.withRepeat(obj2.withSequence(withTimingResult, obj5.withDelay(350, timing_timing.withTiming(0, { duration: 0 }))), -1, false));
         return () => c0(stateFromStores[9]).cancelAnimation(sharedValue);
       }
     }
   }, items1);
-  let obj4 = require("module_1658");
+  let obj4 = require("module_1659");
   let items2 = [closure_10, tmp8, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -101,7 +101,7 @@ export default function DiscoverFeedSkeleton() {
   DiscoverFeedSkeletonTsx1.__workletHash = 13926202515563;
   DiscoverFeedSkeletonTsx1.__initData = tmp15;
   let obj6 = { children: null };
-  const animatedStyle = require("module_1658").useAnimatedStyle(DiscoverFeedSkeletonTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(DiscoverFeedSkeletonTsx1);
   obj6.children = Array.from({ length: 3 }, (arg0, arg1) => {
     const obj = { style: _undefined.group, children: null };
     const obj2 = { style: _undefined.identity, children: null };
@@ -144,9 +144,9 @@ export default function DiscoverFeedSkeleton() {
     accessibilityLiveRegion: "polite",
     children: null
   };
-  let obj5 = require("module_1658");
+  let obj5 = require("module_1659");
   const intl = tmp2(tmp3[11]).intl;
-  obj7.accessibilityLabel = intl.string(require("module_2684")["71GnER"]);
+  obj7.accessibilityLabel = intl.string(require("module_2685")["71GnER"]);
   obj7.accessibilityState = { busy: true };
   const obj8 = { style: tmp.masked, maskElement: closure_7(sharedValue, obj6), children: null };
   let items4 = [tmp.fill, ];
@@ -188,6 +188,6 @@ export default function DiscoverFeedSkeleton() {
   }
   obj9.children = tmp19Result;
   obj8.children = closure_7(sharedValue, obj9);
-  obj7.children = closure_7(require("module_6871"), obj8);
+  obj7.children = closure_7(require("module_6885"), obj8);
   return closure_7(sharedValue, obj7);
 };

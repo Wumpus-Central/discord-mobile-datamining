@@ -1,9 +1,9 @@
-// === Module 16451: useOpenChangeBannerActionSheet ===
+// === Module 16478: useOpenChangeBannerActionSheet ===
 
-// Module 16451 (useOpenChangeBannerActionSheet)
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8655 */;
+// Module 16478 (useOpenChangeBannerActionSheet)
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 8671 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -51,7 +51,7 @@ export default function useOpenChangeBannerActionSheet(user) {
       obj3.guildId = guildId;
       obj2.openLazy(user(analyticsLocations[3])(analyticsLocations[6], analyticsLocations.paths), "Select GIF Banner", obj3);
     };
-    obj.openLazy(asyncRequireImpl(16452, dependencyMap.paths), "Change Banner", obj2);
-    const tmp3 = asyncRequireImpl(16452, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(16479, dependencyMap.paths), "Change Banner", obj2);
+    const tmp3 = asyncRequireImpl(16479, dependencyMap.paths);
   }, items);
 };

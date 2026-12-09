@@ -1,6 +1,6 @@
-// === Module 18334: ? ===
+// === Module 18358: ? ===
 
-// Module 18334
+// Module 18358
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/powerups/server-theme-powerup-static.png.js");

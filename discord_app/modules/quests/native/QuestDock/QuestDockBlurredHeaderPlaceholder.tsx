@@ -1,21 +1,21 @@
-// === Module 17232: QuestDockBlurredHeaderPlaceholder ===
+// === Module 17246: QuestDockBlurredHeaderPlaceholder ===
 
-// Module 17232 (QuestDockBlurredHeaderPlaceholder)
-import _modDef1658 from "module_1658" /* 1658 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import thumbHashToRGBA from "thumbHashToRGBA" /* 17233 */;
+// Module 17246 (QuestDockBlurredHeaderPlaceholder)
+import _modDef1659 from "module_1659" /* 1659 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import thumbHashToRGBA from "thumbHashToRGBA" /* 17247 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
-const QuestDockMode = fn(6055).QuestDockMode;
-const QuestDockConstants = fn(17127);
+const QuestDockMode = fn(6069).QuestDockMode;
+const QuestDockConstants = fn(17138);
 ({ QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { imageContainer: null, overlay: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -67,15 +67,15 @@ export default noop.memo(function QuestDockBlurredHeaderPlaceholder(arg0) {
   QuestDockBlurredHeaderPlaceholderTsx1.__workletHash = 16240509940580;
   QuestDockBlurredHeaderPlaceholderTsx1.__initData = tmp5;
   const obj2 = { children: null };
-  const animatedStyle = require("module_1658").useAnimatedStyle(QuestDockBlurredHeaderPlaceholderTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(QuestDockBlurredHeaderPlaceholderTsx1);
   const obj3 = { style: null, layout: layoutAnimation, children: closure_7(FastImageDefault, { source: memo, style: StyleSheet.absoluteFill }) };
   const items3 = [tmp4.imageContainer, layoutAnimatedStyle, animatedStyle, opacityAnimatedStyle];
   obj3.style = items3;
-  const items4 = [closure_7(_modDef1658.View, obj3), ];
+  const items4 = [closure_7(_modDef1659.View, obj3), ];
   const obj5 = { style: null };
   const items5 = [tmp4.overlay, opacityAnimatedStyle];
   obj5.style = items5;
-  items4[1] = closure_7(_modDef1658.View, obj5);
+  items4[1] = closure_7(_modDef1659.View, obj5);
   obj2.children = items4;
   return closure_9(closure_8, obj2);
 });

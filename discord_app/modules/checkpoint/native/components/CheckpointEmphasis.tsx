@@ -1,11 +1,11 @@
-// === Module 12802: CheckpointEmphasis ===
+// === Module 12828: CheckpointEmphasis ===
 
-// Module 12802 (CheckpointEmphasis)
+// Module 12828 (CheckpointEmphasis)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import useFontScale from "useFontScale" /* 5732 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5749 */;
-import inlineStyles from "inlineStyles" /* 8048 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import useFontScale from "useFontScale" /* 5746 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5763 */;
+import inlineStyles from "inlineStyles" /* 8062 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -13,13 +13,13 @@ const inlineStylesDefault = inlineStyles;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const CHECKPOINT_PRIMARY = fn(6122).CHECKPOINT_PRIMARY;
+const CHECKPOINT_PRIMARY = fn(6136).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const PlatformUtils = fn(1361);
-const CheckpointCustomizationUtils = fn(6490);
+const CheckpointCustomizationUtils = fn(6504);
 const points = CheckpointCustomizationUtils.getChamferedRectPoints(75, 22, 5.5);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj4 = { container: { paddingHorizontal: nativeDefault.space.PX_6 }, emphasis: { flexDirection: "row", alignItems: "center" }, text: null };
 let obj5 = { paddingHorizontal: nativeDefault.space.PX_6 };
 obj4.text = { color: "black", textTransform: "uppercase", paddingVertical: 2, paddingHorizontal: nativeDefault.space.PX_6, fontSize: 14, lineHeight: 19 };

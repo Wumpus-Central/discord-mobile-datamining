@@ -1,10 +1,10 @@
-// === Module 8211: openUserSettings ===
+// === Module 8227: openUserSettings ===
 
-// Module 8211 (openUserSettings)
+// Module 8227 (openUserSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
-import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8212 */;
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
+import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8228 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

@@ -1,27 +1,27 @@
-// === Module 17163: VideoQuestModal ===
+// === Module 17174: VideoQuestModal ===
 
-// Module 17163 (VideoQuestModal)
+// Module 17174 (VideoQuestModal)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8854 */;
-import QuestUtils from "QuestUtils" /* 9664 */;
-import AnalyticsActions from "AnalyticsActions" /* 9673 */;
-import applyOrientationLock2 from "applyOrientationLock" /* 14513 */;
-import QuestModalContentCloudBackgroundDefault from "QuestModalContentCloudBackground" /* 17165 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8870 */;
+import QuestUtils from "QuestUtils" /* 9680 */;
+import AnalyticsActions from "AnalyticsActions" /* 9689 */;
+import applyOrientationLock2 from "applyOrientationLock" /* 14538 */;
+import QuestModalContentCloudBackgroundDefault from "QuestModalContentCloudBackground" /* 17176 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(17127).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
+let closure_6 = fn(17138).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = { mass: 1.9, damping: 18, stiffness: 80, overshootClamping: true };
 const VideoQuestModalSteps = { WATCH_VIDEO: 0, [0]: "WATCH_VIDEO", POST_WATCH_VIDEO: 1, [1]: "POST_WATCH_VIDEO" };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { root: { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM }, pillarboxed: { alignSelf: "center" }, wrapper: { flexDirection: "column", flexGrow: 1, flexShrink: 1, zIndex: 1 }, contentWrapper: { flex: 1 }, contentBackground: null, modalContentWrapper: null, backgroundWrapper: null };
 let obj5 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -75,7 +75,7 @@ let closure_15 = noop.memo(function VideoQuestModalContent(sourceQuestContent) {
     }, items);
     const tmp15 = closure_12();
     const pillarboxed = tmp15;
-    const tmp17 = useStateFromSharedValueDefault(obj2.useContext(tmp(17128).QuestDockGestureContext).windowDimensions);
+    const tmp17 = useStateFromSharedValueDefault(obj2.useContext(tmp(17139).QuestDockGestureContext).windowDimensions);
     ({ width, height } = tmp17);
     let bound = null;
     if (tmp17.landscape) {
@@ -120,9 +120,9 @@ let closure_15 = noop.memo(function VideoQuestModalContent(sourceQuestContent) {
     if (first === sharedValue.POST_WATCH_VIDEO) {
       num3 = 1;
     }
-    sharedValue = tmp(1658).useSharedValue(num3);
-    const tmpResult = tmp(1658);
-    const items4 = [closure_13, tmp(5722).withSpring, tmp(1658).clamp, sharedValue, bound, tmp(1658).interpolate, -100];
+    sharedValue = tmp(1659).useSharedValue(num3);
+    const tmpResult = tmp(1659);
+    const items4 = [closure_13, tmp(5736).withSpring, tmp(1659).clamp, sharedValue, bound, tmp(1659).interpolate, -100];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -148,11 +148,11 @@ let closure_15 = noop.memo(function VideoQuestModalContent(sourceQuestContent) {
     VideoQuestModalTsx1.__closure = items5;
     VideoQuestModalTsx1.__workletHash = 9188931787878;
     VideoQuestModalTsx1.__initData = tmp29;
-    const animatedStyle = tmp(1658).useAnimatedStyle(VideoQuestModalTsx1);
+    const animatedStyle = tmp(1659).useAnimatedStyle(VideoQuestModalTsx1);
     const tmp37 = useSafeAreaInsetsDefault();
     const tmp27 = bound;
-    const tmpResult3 = tmp(1658);
-    const items6 = [closure_14, tmp(5722).withSpring, tmp(1658).interpolate, sharedValue, tmp37, tmp27];
+    const tmpResult3 = tmp(1659);
+    const items6 = [closure_14, tmp(5736).withSpring, tmp(1659).interpolate, sharedValue, tmp37, tmp27];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -179,7 +179,7 @@ let closure_15 = noop.memo(function VideoQuestModalContent(sourceQuestContent) {
     VideoQuestModalTsx2.__workletHash = 10709421427500;
     VideoQuestModalTsx2.__initData = tmp40;
     const items8 = [sharedValue, first];
-    const animatedStyle1 = tmp(1658).useAnimatedStyle(VideoQuestModalTsx2);
+    const animatedStyle1 = tmp(1659).useAnimatedStyle(VideoQuestModalTsx2);
     const effect = obj2.useEffect(() => {
       let num = 0;
       if (c5 === obj.POST_WATCH_VIDEO) {
@@ -201,13 +201,13 @@ let closure_15 = noop.memo(function VideoQuestModalContent(sourceQuestContent) {
     const obj8 = { top: tmp37.top };
     items11[1] = obj8;
     obj7.style = items11;
-    const items12 = [setIsFullscreen(_modDef1658.View, obj7), , ];
+    const items12 = [setIsFullscreen(_modDef1659.View, obj7), , ];
     const obj9 = { style: null };
     const items13 = [tmp15.contentBackground, animatedStyle1];
     obj9.style = items13;
-    items12[1] = setIsFullscreen(_modDef1658.View, obj9);
+    items12[1] = setIsFullscreen(_modDef1659.View, obj9);
     const obj10 = { style: animatedStyle, children: setIsFullscreen(QuestModalContentCloudBackgroundDefault, { align: "top" }) };
-    items12[2] = setIsFullscreen(_modDef1658.View, obj10);
+    items12[2] = setIsFullscreen(_modDef1659.View, obj10);
     obj5.children = items12;
     const items14 = [pillarboxed(c5, obj5), ];
     const obj11 = { top: true, style: null, children: null };
@@ -222,21 +222,21 @@ let closure_15 = noop.memo(function VideoQuestModalContent(sourceQuestContent) {
         bound = width;
       }
       const obj14 = { contentWidth: bound, isFullscreen: tmp12, onNavigateToPostWatchVideo: callback2, onClose, onEnd: callback2, setIsFullscreen, sourceQuestContent };
-      tmp48Result = tmp48(tmp16(17168), obj14);
-      const tmp16Result = tmp16(17168);
+      tmp48Result = tmp48(tmp16(17179), obj14);
+      const tmp16Result = tmp16(17179);
     }
     const items16 = [tmp48Result, ];
     let tmp48Result2 = first === tmp24.POST_WATCH_VIDEO;
     if (tmp48Result2) {
       const obj15 = { onClose, onRestartVideo: callback1, sourceQuestContent };
-      tmp48Result2 = tmp48(tmp16(17195), obj15);
+      tmp48Result2 = tmp48(tmp16(17206), obj15);
     }
     items16[1] = tmp48Result2;
     obj13.children = items16;
     obj11.children = pillarboxed(c5, obj13);
-    items14[1] = setIsFullscreen(tmp(7571).SafeAreaPaddingView, obj11);
+    items14[1] = setIsFullscreen(tmp(7585).SafeAreaPaddingView, obj11);
     obj4.children = items14;
-    obj3.children = pillarboxed(_modDef1658.View, obj4);
+    obj3.children = pillarboxed(_modDef1659.View, obj4);
     return setIsFullscreen(c5, obj3);
   }
   let obj = require("VideoQuestModalContext");

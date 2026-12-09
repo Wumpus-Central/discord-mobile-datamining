@@ -1,7 +1,7 @@
-// === Module 15915: MuteAwareNoiseCancellationExperiment ===
+// === Module 15942: MuteAwareNoiseCancellationExperiment ===
 
-// Module 15915 (MuteAwareNoiseCancellationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15942 (MuteAwareNoiseCancellationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const config = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-08-mute-aware-noise-cancellation", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

@@ -1,9 +1,9 @@
-// === Module 18398: ChannelItemEmbeddedActivities ===
+// === Module 18422: ChannelItemEmbeddedActivities ===
 
-// Module 18398 (ChannelItemEmbeddedActivities)
+// Module 18422 (ChannelItemEmbeddedActivities)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import GameIcon from "GameIcon" /* 7623 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import GameIcon from "GameIcon" /* 7637 */;
 import noop from "module_19" /* 19 */;
 
 const GameIconDefault = GameIcon;
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { overflow: { lineHeight: 16, textAlign: "center", textAlignVertical: "center", padding: 4 }, overflowContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs, display: "flex", alignItems: "center", justifyContent: "center" }, container: { display: "flex", flexDirection: "row" }, modeMuted: { opacity: 0.3 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

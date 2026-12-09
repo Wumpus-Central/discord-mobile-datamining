@@ -1,6 +1,6 @@
-// === Module 7812: ConjureManagedCopyStore ===
+// === Module 7827: ConjureManagedCopyStore ===
 
-// Module 7812 (ConjureManagedCopyStore)
+// Module 7827 (ConjureManagedCopyStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 
@@ -25,8 +25,8 @@ prototype["getLastSync"] = function getLastSync(arg0) {
   }
   return value;
 };
-prototype["getDownstreamUpdates"] = function getDownstreamUpdates(arg0) {
-  value = map2.get(arg0);
+prototype["getDownstreamUpdates"] = function getDownstreamUpdates(fn) {
+  value = map2.get(fn);
   if (value == null) {
     value = null;
   }
@@ -78,6 +78,21 @@ const conjureManagedCopyStore = new ConjureManagedCopyStore(DispatcherDefault, {
     let flag = null != map2.get(projectId);
     if (flag) {
       const obj2 = { enabled: projectId.enabled, pending: true, error: null };
+      const result = map2.set(projectId, obj2);
+      flag = true;
+    }
+    return flag;
+  },
+  CONJURE_DOWNSTREAM_UPDATES_UNANSWERED: function handleDownstreamUpdatesUnanswered(projectId) {
+    projectId = projectId.projectId;
+    value = map2.get(projectId);
+    let pending;
+    if (value != null) {
+      pending = value.pending;
+    }
+    let flag = true === pending;
+    if (flag) {
+      const obj2 = { enabled: projectId.enabled, pending: false, error: null };
       const result = map2.set(projectId, obj2);
       flag = true;
     }

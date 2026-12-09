@@ -1,11 +1,11 @@
-// === Module 8300: CollectiblesProductUtils ===
+// === Module 8316: CollectiblesProductUtils ===
 
-// Module 8300 (CollectiblesProductUtils)
-import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+// Module 8316 (CollectiblesProductUtils)
+import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const isProfileEffectRecord = fn(8295).isProfileEffectRecord;
+const isProfileEffectRecord = fn(8311).isProfileEffectRecord;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_4, PriceSetAssignmentPurchaseTypes: hasOwnProperty } = Constants);
 const size = fn(2);

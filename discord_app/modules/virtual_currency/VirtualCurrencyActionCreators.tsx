@@ -1,11 +1,11 @@
-// === Module 9491: VirtualCurrencyActionCreators ===
+// === Module 9507: VirtualCurrencyActionCreators ===
 
-// Module 9491 (VirtualCurrencyActionCreators)
+// Module 9507 (VirtualCurrencyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SKUStore from "SKUStore" /* 6577 */;
+import SKUStore from "SKUStore" /* 6591 */;
 
 require = fn;
 function fetchVirtualCurrencyBalance() {
@@ -228,7 +228,7 @@ let closure_10 = async function _redeemVirtualCurrencyForSKU(arg0) {
           closure_129_13 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

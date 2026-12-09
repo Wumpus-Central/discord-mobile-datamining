@@ -1,6 +1,6 @@
-// === Module 6789: ContentRatingPEGIRating ===
+// === Module 6803: ContentRatingPEGIRating ===
 
-// Module 6789 (ContentRatingPEGIRating)
+// Module 6803 (ContentRatingPEGIRating)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3, 4, 5]), IS_ADULT_ONLY: null };

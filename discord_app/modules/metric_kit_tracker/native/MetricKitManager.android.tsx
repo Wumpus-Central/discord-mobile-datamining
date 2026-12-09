@@ -1,7 +1,7 @@
-// === Module 20258: MetricKitManager ===
+// === Module 20317: MetricKitManager ===
 
-// Module 20258 (MetricKitManager)
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+// Module 20317 (MetricKitManager)
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 class MetricKitManager extends tmp2 {
 }

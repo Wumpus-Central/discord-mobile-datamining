@@ -1,19 +1,19 @@
-// === Module 20142: VoicePermissionManager ===
+// === Module 20198: VoicePermissionManager ===
 
-// Module 20142 (VoicePermissionManager)
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5800 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6537 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6031 */;
-import VoiceStateRecord from "VoiceStateRecord" /* 5396 */;
+// Module 20198 (VoicePermissionManager)
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5814 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6551 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6045 */;
+import VoiceStateRecord from "VoiceStateRecord" /* 5410 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
 const InputModes = fn(1071).InputModes;
-const NativePermissionTypes = fn(6530).NativePermissionTypes;
+const NativePermissionTypes = fn(6544).NativePermissionTypes;
 let c11 = null;
 class VoicePermissionManager extends tmp2 {
   constructor() {

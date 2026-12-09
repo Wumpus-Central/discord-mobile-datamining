@@ -1,6 +1,6 @@
-// === Module 11022: TopEmojisActionCreators ===
+// === Module 11040: TopEmojisActionCreators ===
 
-// Module 11022 (TopEmojisActionCreators)
+// Module 11040 (TopEmojisActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -1,8 +1,8 @@
-// === Module 9521: GameProfileVisibilityUtils ===
+// === Module 9537: GameProfileVisibilityUtils ===
 
-// Module 9521 (GameProfileVisibilityUtils)
-import useGameProfileObscured from "useGameProfileObscured" /* 6782 */;
-import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 9337 */;
+// Module 9537 (GameProfileVisibilityUtils)
+import useGameProfileObscured from "useGameProfileObscured" /* 6796 */;
+import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 9353 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileVisibilityUtils.tsx");

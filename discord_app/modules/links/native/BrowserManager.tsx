@@ -1,12 +1,12 @@
-// === Module 5931: BrowserManager ===
+// === Module 5945: BrowserManager ===
 
-// Module 5931 (BrowserManager)
+// Module 5945 (BrowserManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
-import LinkingDefault from "Linking" /* 5899 */;
-import NativeBrowserManagerModule from "NativeBrowserManagerModule" /* 5932 */;
-import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 5933 */;
+import LinkingDefault from "Linking" /* 5913 */;
+import NativeBrowserManagerModule from "NativeBrowserManagerModule" /* 5946 */;
+import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 5947 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const NativeBrowserManagerModuleDefault = NativeBrowserManagerModule;

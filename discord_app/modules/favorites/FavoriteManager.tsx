@@ -1,12 +1,12 @@
-// === Module 20364: FavoriteManager ===
+// === Module 20423: FavoriteManager ===
 
-// Module 20364 (FavoriteManager)
-import FavoritesUtils from "FavoritesUtils" /* 5063 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10736 */;
+// Module 20423 (FavoriteManager)
+import FavoritesUtils from "FavoritesUtils" /* 5078 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10749 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoriteStore from "FavoriteStore" /* 5041 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import FavoriteStore from "FavoriteStore" /* 5056 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
 function handleChannelDelete(channel) {
@@ -147,7 +147,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
             channel2 = channel.channel;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === tmp7) {
@@ -197,7 +197,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
   iter.next();
   return iter;
 };
-const FavoritesGuildSuggestionsStore = fn(18363);
+const FavoritesGuildSuggestionsStore = fn(18387);
 ({ NO_SUGGESTIONS: hasOwnProperty, setFavoritesGuildSuggestions: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
 const prototype = function FavoriteManager() {

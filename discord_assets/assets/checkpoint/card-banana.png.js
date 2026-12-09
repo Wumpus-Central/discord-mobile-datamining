@@ -1,6 +1,6 @@
-// === Module 6141: ? ===
+// === Module 6155: ? ===
 
-// Module 6141
+// Module 6155
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-banana.png.js");

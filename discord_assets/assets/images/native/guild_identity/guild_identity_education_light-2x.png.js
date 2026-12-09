@@ -1,6 +1,6 @@
-// === Module 9950: ? ===
+// === Module 9966: ? ===
 
-// Module 9950
+// Module 9966
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_identity/guild_identity_education_light-2x.png.js");

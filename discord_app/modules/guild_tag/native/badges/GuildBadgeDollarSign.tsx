@@ -1,8 +1,8 @@
-// === Module 15322: GuildBadgeDollarSign ===
+// === Module 15346: GuildBadgeDollarSign ===
 
-// Module 15322 (GuildBadgeDollarSign)
-import inlineStyles from "inlineStyles" /* 8048 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15291 */;
+// Module 15346 (GuildBadgeDollarSign)
+import inlineStyles from "inlineStyles" /* 8062 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15315 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,9 +1,9 @@
-// === Module 20147: BlockedDomainManager ===
+// === Module 20203: BlockedDomainManager ===
 
-// Module 20147 (BlockedDomainManager)
+// Module 20203 (BlockedDomainManager)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import js_shim_shim from "js_shim/shim" /* 1367 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
 class BlockedDomainManager extends tmp2 {

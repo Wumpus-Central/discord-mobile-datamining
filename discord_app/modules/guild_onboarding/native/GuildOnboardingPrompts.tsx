@@ -1,28 +1,28 @@
-// === Module 7570: GuildOnboardingPrompts ===
+// === Module 7584: GuildOnboardingPrompts ===
 
-// Module 7570 (GuildOnboardingPrompts)
+// Module 7584 (GuildOnboardingPrompts)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import ColorUtils from "ColorUtils" /* 5186 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6591 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7420 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7421 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import ColorUtils from "ColorUtils" /* 5201 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6605 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7434 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7435 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6635 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7415 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6649 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7429 */;
 
 const require = globalThis.__r;
 
@@ -54,15 +54,15 @@ function BackgroundImageGradient(uri) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const OnboardingPromptType = fn(7416).OnboardingPromptType;
-let closure_15 = fn(7412).GuildOnboardingModalStates;
+const OnboardingPromptType = fn(7430).OnboardingPromptType;
+let closure_15 = fn(7426).GuildOnboardingModalStates;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_16, MarketingURLs: closure_17, Routes: closure_18 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5189);
-let obj2 = { flex: { flex: 1 }, container: { display: "flex", flex: 1, flexGrow: 1, marginTop: fn(6889).NAV_BAR_HEIGHT, marginBottom: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, subtitle: null, onboardingTitle: null, onboardingPolicy: null, onboardingPolicyText: null, landingOverlay: null, artWrapper: null, landingBody: null, backgroundImage: null, backgroundColorGradient: null, darkColorGradient: null };
-let obj3 = { display: "flex", flex: 1, flexGrow: 1, marginTop: fn(6889).NAV_BAR_HEIGHT, marginBottom: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
+const createStyles = fn(5204);
+let obj2 = { flex: { flex: 1 }, container: { display: "flex", flex: 1, flexGrow: 1, marginTop: fn(6903).NAV_BAR_HEIGHT, marginBottom: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, subtitle: null, onboardingTitle: null, onboardingPolicy: null, onboardingPolicyText: null, landingOverlay: null, artWrapper: null, landingBody: null, backgroundImage: null, backgroundColorGradient: null, darkColorGradient: null };
+let obj3 = { display: "flex", flex: 1, flexGrow: 1, marginTop: fn(6903).NAV_BAR_HEIGHT, marginBottom: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.subtitle = { marginBottom: nativeDefault.space.PX_16, opacity: 0.8 };
 obj2.onboardingTitle = { textAlign: "center" };
 let obj4 = { marginBottom: nativeDefault.space.PX_16, opacity: 0.8 };
@@ -131,12 +131,12 @@ export default function GuildOnboardingPrompt(guildId) {
   skipped = tmp10;
   closure_10 = tmp11;
   let tmp2Result = require("useNavigation");
-  sharedValue = require("module_1658").useSharedValue(!isFirstOpen);
+  sharedValue = require("module_1659").useSharedValue(!isFirstOpen);
   const items3 = [guildId, prompts];
   callback = stateFromStores.useCallback(() => {
     GuildOnboardingActionCreatorsDefault.completeOnboarding(c0, c2);
   }, items3);
-  const tmp2Result13 = require("module_1658");
+  const tmp2Result13 = require("module_1659");
   const items4 = [sharedValue];
   stateFromStores2 = require("initialize").useStateFromStores(items4, () => GuildStore.getGuild(c0));
   const tmp2Result14 = require("initialize");
@@ -161,8 +161,8 @@ export default function GuildOnboardingPrompt(guildId) {
   required1 = tmp15;
   let tmp18 = currentPromptIdx + 1 >= prompts.length;
   if (tmp18) {
-    tmp18 = !tmp2(7421).showRulesInOnboarding(stateFromStores2, stateFromStores);
-    const tmp2Result16 = tmp2(7421);
+    tmp18 = !tmp2(7435).showRulesInOnboarding(stateFromStores2, stateFromStores);
+    const tmp2Result16 = tmp2(7435);
   }
   closure_16 = tmp18;
   const tmp19 = _slicedToArray(stateFromStores.useState(nativeDefault.unsafe_rawColors.PRIMARY_800), 2);
@@ -171,7 +171,7 @@ export default function GuildOnboardingPrompt(guildId) {
   if (null != stateFromStores2) {
     let obj4 = { id: null, splash: null, size: null };
     ({ id: obj11.id, splash: obj11.splash } = stateFromStores2);
-    obj4.size = 400 * tmp6(2027)();
+    obj4.size = 400 * tmp6(2028)();
     guildSplashURL = tmp6(1416).getGuildSplashURL(obj4);
     const tmp6Result = tmp6(1416);
   }
@@ -261,7 +261,7 @@ export default function GuildOnboardingPrompt(guildId) {
     }
   }, items11);
   const tmp2Result15 = require("initialize");
-  const items12 = [closure_25, sharedValue, require("timing/timing").withTiming, require("module_1658").Easing, stateFromStores1];
+  const items12 = [closure_25, sharedValue, require("timing/timing").withTiming, require("module_1659").Easing, stateFromStores1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -299,9 +299,9 @@ export default function GuildOnboardingPrompt(guildId) {
   GuildOnboardingPromptsTsx1.__closure = items13;
   GuildOnboardingPromptsTsx1.__workletHash = 4968831838677;
   GuildOnboardingPromptsTsx1.__initData = tmp26;
-  const animatedStyle = require("module_1658").useAnimatedStyle(GuildOnboardingPromptsTsx1);
-  const tmp2Result17 = require("module_1658");
-  const items14 = [closure_26, sharedValue, require("module_1658").withDelay, require("timing/timing").withTiming, require("module_1658").Easing, stateFromStores1];
+  const animatedStyle = require("module_1659").useAnimatedStyle(GuildOnboardingPromptsTsx1);
+  const tmp2Result17 = require("module_1659");
+  const items14 = [closure_26, sharedValue, require("module_1659").withDelay, require("timing/timing").withTiming, require("module_1659").Easing, stateFromStores1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -341,9 +341,9 @@ export default function GuildOnboardingPrompt(guildId) {
   GuildOnboardingPromptsTsx2.__closure = items15;
   GuildOnboardingPromptsTsx2.__workletHash = 15352699765229;
   GuildOnboardingPromptsTsx2.__initData = tmp32;
-  const animatedStyle1 = require("module_1658").useAnimatedStyle(GuildOnboardingPromptsTsx2);
-  const tmp2Result18 = require("module_1658");
-  const items16 = [closure_27, sharedValue, require("module_1658").withDelay, require("timing/timing").withTiming, require("module_1658").Easing];
+  const animatedStyle1 = require("module_1659").useAnimatedStyle(GuildOnboardingPromptsTsx2);
+  const tmp2Result18 = require("module_1659");
+  const items16 = [closure_27, sharedValue, require("module_1659").withDelay, require("timing/timing").withTiming, require("module_1659").Easing];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -365,8 +365,8 @@ export default function GuildOnboardingPrompt(guildId) {
   GuildOnboardingPromptsTsx3.__closure = items17;
   GuildOnboardingPromptsTsx3.__workletHash = 7281893132057;
   GuildOnboardingPromptsTsx3.__initData = tmp39;
-  const animatedStyle2 = require("module_1658").useAnimatedStyle(GuildOnboardingPromptsTsx3);
-  const tmp2Result19 = require("module_1658");
+  const animatedStyle2 = require("module_1659").useAnimatedStyle(GuildOnboardingPromptsTsx3);
+  const tmp2Result19 = require("module_1659");
   const items18 = [closure_28, sharedValue];
   _require = undefined;
   [tmp45, tmp46] = items18;
@@ -383,9 +383,9 @@ export default function GuildOnboardingPrompt(guildId) {
   GuildOnboardingPromptsTsx4.__closure = items19;
   GuildOnboardingPromptsTsx4.__workletHash = 7888519317763;
   GuildOnboardingPromptsTsx4.__initData = tmp45;
-  const animatedProps = require("module_1658").useAnimatedProps(GuildOnboardingPromptsTsx4);
-  const tmp2Result20 = require("module_1658");
-  const items20 = [closure_29, sharedValue, require("module_1658").withDelay, require("timing/timing").withTiming, require("module_1658").Easing];
+  const animatedProps = require("module_1659").useAnimatedProps(GuildOnboardingPromptsTsx4);
+  const tmp2Result20 = require("module_1659");
+  const items20 = [closure_29, sharedValue, require("module_1659").withDelay, require("timing/timing").withTiming, require("module_1659").Easing];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -407,9 +407,9 @@ export default function GuildOnboardingPrompt(guildId) {
   GuildOnboardingPromptsTsx5.__closure = items21;
   GuildOnboardingPromptsTsx5.__workletHash = 16271494377695;
   GuildOnboardingPromptsTsx5.__initData = tmp48;
-  const animatedStyle3 = require("module_1658").useAnimatedStyle(GuildOnboardingPromptsTsx5);
-  const tmp2Result21 = require("module_1658");
-  const items22 = [closure_30, sharedValue, require("module_1658").withDelay, require("timing/timing").withTiming, require("module_1658").Easing, stateFromStores1];
+  const animatedStyle3 = require("module_1659").useAnimatedStyle(GuildOnboardingPromptsTsx5);
+  const tmp2Result21 = require("module_1659");
+  const items22 = [closure_30, sharedValue, require("module_1659").withDelay, require("timing/timing").withTiming, require("module_1659").Easing, stateFromStores1];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -448,7 +448,7 @@ export default function GuildOnboardingPrompt(guildId) {
   GuildOnboardingPromptsTsx6.__workletHash = 7666305678501;
   GuildOnboardingPromptsTsx6.__initData = tmp54;
   const items24 = [navigation, currentPromptIdx, stateFromStoresArray, guildId, prompts, onClose, backShouldLeaveGuild, tmp8];
-  const animatedStyle4 = require("module_1658").useAnimatedStyle(GuildOnboardingPromptsTsx6);
+  const animatedStyle4 = require("module_1659").useAnimatedStyle(GuildOnboardingPromptsTsx6);
   const layoutEffect = obj6.useLayoutEffect(() => {
     if (0 === c1) {
       if (!closure_6) {
@@ -458,7 +458,7 @@ export default function GuildOnboardingPrompt(guildId) {
                 const obj2 = {};
                 let tmp = c0;
                 const obj = step(1258);
-                const merged = Object.assign(c0(5570).collectGuildAnalyticsMetadata(_undefined));
+                const merged = Object.assign(c0(5584).collectGuildAnalyticsMetadata(_undefined));
                 obj2.step = 0;
                 obj2.skipped = true;
                 obj2.back = false;
@@ -480,7 +480,7 @@ export default function GuildOnboardingPrompt(guildId) {
                 } else {
                   tmp5();
                 }
-                const obj3 = c0(5570);
+                const obj3 = c0(5584);
               })
         };
         navigation.setOptions(obj4);
@@ -490,7 +490,7 @@ export default function GuildOnboardingPrompt(guildId) {
       let headerBackButton = NavigatorHeader.getHeaderBackButton(() => {
         const obj2 = {};
         const obj = step(1258);
-        const merged = Object.assign(c0(5570).collectGuildAnalyticsMetadata(_undefined));
+        const merged = Object.assign(c0(5584).collectGuildAnalyticsMetadata(_undefined));
         obj2.step = step;
         obj2.skipped = false;
         obj2.back = true;
@@ -498,10 +498,10 @@ export default function GuildOnboardingPrompt(guildId) {
         obj2.in_onboarding = true;
         obj2.is_final_step = false;
         obj.track(constants.GUILD_ONBOARDING_STEP_COMPLETED, obj2);
-        const obj3 = c0(5570);
+        const obj3 = c0(5584);
         const obj5 = {};
         const obj4 = step(1258);
-        const merged1 = Object.assign(c0(5570).collectGuildAnalyticsMetadata(_undefined));
+        const merged1 = Object.assign(c0(5584).collectGuildAnalyticsMetadata(_undefined));
         obj5.step = step - 1;
         obj5.required = dependencyMap[step - 1].required;
         obj4.track(constants.GUILD_ONBOARDING_STEP_VIEWED, obj5);
@@ -511,7 +511,7 @@ export default function GuildOnboardingPrompt(guildId) {
     headerBackButton = NavigatorHeader.getHeaderBackButton(() => {
       const obj2 = {};
       const obj = step(1258);
-      const merged = Object.assign(c0(5570).collectGuildAnalyticsMetadata(_undefined));
+      const merged = Object.assign(c0(5584).collectGuildAnalyticsMetadata(_undefined));
       obj2.step = 0;
       obj2.skipped = false;
       obj2.back = true;
@@ -573,10 +573,10 @@ export default function GuildOnboardingPrompt(guildId) {
       const type = tmp11.type;
       if (stateFromStoresArray.MULTIPLE_CHOICE === type) {
         const obj8 = { guildId, currentPrompt: tmp11, lastPrompt: tmp18, currentPromptIndex: currentPromptIdx, numberOfPrompts: prompts.length, selectOption, handleOnPress };
-        tmp64Result = tmp64(tmp2(7572).MultipleChoicePrompt, obj8);
+        tmp64Result = tmp64(tmp2(7586).MultipleChoicePrompt, obj8);
       } else if (tmp66.DROPDOWN === type) {
         const obj9 = { guildId, currentPrompt: tmp11, lastPrompt: tmp18, currentPromptIndex: currentPromptIdx, numberOfPrompts: prompts.length, selectOption, handleOnPress };
-        tmp64Result = tmp64(tmp2(7572).DropdownPrompt, obj9);
+        tmp64Result = tmp64(tmp2(7586).DropdownPrompt, obj9);
       } else {
         tmp2(1257).assertNever(tmp11.type);
         const tmp2Result23 = tmp2(1257);
@@ -584,7 +584,7 @@ export default function GuildOnboardingPrompt(guildId) {
     }
   }
   obj7.children = tmp64Result;
-  rect.children = required(_modDef1658.View, obj7);
+  rect.children = required(_modDef1659.View, obj7);
   const items27 = [required(require("common/SafeAreaView").SafeAreaPaddingView, rect), ];
   const obj10 = { style: absoluteFill.absoluteFill, pointerEvents: "box-none", children: null };
   const obj12 = { style: null, pointerEvents: "none", children: null };
@@ -601,7 +601,7 @@ export default function GuildOnboardingPrompt(guildId) {
   }
   const items30 = [tmp64Result2, ];
   const obj15 = { style: tmp.darkColorGradient, start: null, end: null, colors: null };
-  const tmp2Result22 = require("module_1658");
+  const tmp2Result22 = require("module_1659");
   obj15.start = require("ConstantsIOS").VerticalGradient.START;
   obj15.end = require("ConstantsIOS").VerticalGradient.END;
   const tmp6Result2 = LinearGradientDefault;
@@ -609,11 +609,11 @@ export default function GuildOnboardingPrompt(guildId) {
   obj15.colors = items31;
   items30[1] = required(tmp6Result2, obj15);
   obj13.children = items30;
-  const items32 = [closure_21(_modDef1658.View, obj13), , ];
+  const items32 = [closure_21(_modDef1659.View, obj13), , ];
   const obj16 = { style: null, children: required(LottieAnimationViewDefault, { source: guildId.landingAnimation, autoPlay: !stateFromStores1, style: { width: "100%" } }) };
   const items33 = [tmp.artWrapper, animatedStyle];
   obj16.style = items33;
-  items32[1] = required(_modDef1658.View, obj16);
+  items32[1] = required(_modDef1659.View, obj16);
   const obj18 = { style: null, children: null };
   const items34 = [tmp.landingBody, animatedStyle1];
   obj18.style = items34;
@@ -633,7 +633,7 @@ export default function GuildOnboardingPrompt(guildId) {
   obj20.children = intl2.string(require("util").t["Alcl/e"]);
   items35[1] = required(require("Text/Text").Text, obj20);
   obj18.children = items35;
-  items32[2] = closure_21(_modDef1658.View, obj18);
+  items32[2] = closure_21(_modDef1659.View, obj18);
   obj12.children = items32;
   const items36 = [closure_21(isFirstOpen, obj12), ];
   const obj21 = { style: null, animatedProps, children: null };
@@ -643,7 +643,7 @@ export default function GuildOnboardingPrompt(guildId) {
   const intl3 = tmp2(1113).intl;
   obj22.children = intl3.format(require("util").t.kI6UoD, { privacyLink: constants2.PRIVACY });
   obj21.children = required(require("Text/Text").Text, obj22);
-  items36[1] = required(_modDef1658.View, obj21);
+  items36[1] = required(_modDef1659.View, obj21);
   obj10.children = items36;
   items27[1] = closure_21(isFirstOpen, obj10);
   obj5.children = items27;

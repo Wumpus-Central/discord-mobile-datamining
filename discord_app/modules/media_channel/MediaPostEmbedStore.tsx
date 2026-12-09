@@ -1,6 +1,6 @@
-// === Module 11745: MediaPostEmbedStore ===
+// === Module 11777: MediaPostEmbedStore ===
 
-// Module 11745 (MediaPostEmbedStore)
+// Module 11777 (MediaPostEmbedStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

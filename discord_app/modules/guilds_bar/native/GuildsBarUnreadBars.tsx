@@ -1,14 +1,14 @@
-// === Module 18597: GuildsBarUnreadBars ===
+// === Module 18622: GuildsBarUnreadBars ===
 
-// Module 18597 (GuildsBarUnreadBars)
+// Module 18622 (GuildsBarUnreadBars)
 import initialize from "initialize" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
-import FastList from "FastList" /* 7389 */;
+import FastList from "FastList" /* 7403 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
-import SortedGuildStore from "SortedGuildStore" /* 6046 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import SortedGuildStore from "SortedGuildStore" /* 6060 */;
 
 const require = globalThis.__r;
 
@@ -216,15 +216,15 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, top
   }
 }
 const View = fn(17).View;
-const GuildsNodeType = fn(6046).GuildsNodeType;
-const GuildsBarConstants = fn(18526);
+const GuildsNodeType = fn(6060).GuildsNodeType;
+const GuildsBarConstants = fn(18551);
 ({ FastListRenderSections: closure_10, useGuildWrapperSize: closure_11, GUILD_LIST_WIDTH } = GuildsBarConstants);
-const YouBarConstants = fn(17130);
+const YouBarConstants = fn(17141);
 ({ YOU_BAR_HEIGHT: closure_12, YOU_BAR_MARGIN: map1 } = YouBarConstants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_15 = createStyles.createStyles({ wrapper: { position: "absolute", top: 0, left: 0, bottom: 0, width: GUILD_LIST_WIDTH } });
-let closure_17 = { beforeItem: "fill", afterItem: "AnalyticEvents" };
+let closure_17 = { beforeItem: "find", afterItem: "AnalyticEvents" };
 let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "isArray" };
 let closure_20 = { code: "(function GuildsBarUnreadBarsTsx1(){let[scrollPosValue]=this.__closure;return scrollPosValue.get();})" };
 let closure_21 = { code: "(function GuildsBarUnreadBarsTsx2(position,lastPosition){let[scheduleOnRN,debouncedUpdate]=this.__closure;if(position!==lastPosition){scheduleOnRN(debouncedUpdate);}})" };
@@ -299,7 +299,7 @@ export default noop.memo(function GuildsBarUnreadBars(fastList) {
   GuildsBarUnreadBarsTsx1.__closure = items3;
   GuildsBarUnreadBarsTsx1.__workletHash = 8498913632251;
   GuildsBarUnreadBarsTsx1.__initData = tmp9;
-  const items4 = [closure_21, require("module_1711").scheduleOnRN, memo];
+  const items4 = [closure_21, require("module_1712").scheduleOnRN, memo];
   _require = undefined;
   top2 = undefined;
   [tmp11, tmp12, tmp13] = items4;
@@ -317,13 +317,13 @@ export default noop.memo(function GuildsBarUnreadBars(fastList) {
   GuildsBarUnreadBarsTsx2.__closure = items5;
   GuildsBarUnreadBarsTsx2.__workletHash = 12582382943587;
   GuildsBarUnreadBarsTsx2.__initData = tmp11;
-  const animatedReaction = require("module_1658").useAnimatedReaction(GuildsBarUnreadBarsTsx1, GuildsBarUnreadBarsTsx2);
+  const animatedReaction = require("module_1659").useAnimatedReaction(GuildsBarUnreadBarsTsx1, GuildsBarUnreadBarsTsx2);
   mobileQuestDockHeight = undefined;
   youBarTotalHeight = undefined;
   const tmp15 = closure_15();
   _require = tmp15;
   top2 = tmp(tmp2[11])().top;
-  const obj2 = require("module_1658");
+  const obj2 = require("module_1659");
   mobileQuestDockHeight = require("QuestHooks").useMobileQuestDockHeight();
   const tmp8Result = require("QuestHooks");
   let num = 8;

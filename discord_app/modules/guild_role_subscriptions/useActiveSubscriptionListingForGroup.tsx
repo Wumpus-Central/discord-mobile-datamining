@@ -1,48 +1,67 @@
-// === Module 18859: useActiveSubscriptionListingForGroup ===
+// === Module 18907: useActiveSubscriptionListingForGroup ===
 
-// Module 18859 (useActiveSubscriptionListingForGroup)
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7692 */;
-import subscriptionUtils from "subscriptionUtils" /* 17271 */;
+// Module 18907 (useActiveSubscriptionListingForGroup)
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7706 */;
+import subscriptionUtils from "subscriptionUtils" /* 17285 */;
+import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5114 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5129 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const SubscriptionTypes = fn(1071).SubscriptionTypes;
+const weakMap = new WeakMap();
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/guild_role_subscriptions/useActiveSubscriptionListingForGroup.tsx");
+let result = size.fileFinishedImporting("modules/guild_role_subscriptions/useActiveSubscriptionListingForGroup.tsx");
 
 export default function useActiveSubscriptionListingForGroup(arg0) {
   _require = arg0;
-  items = [sku_id];
-  stateFromStores = require("initialize").useStateFromStores(items, () => sku_id.getSubscriptions());
-  const items1 = [stateFromStores];
-  noop = noop.useMemo(() => {
+  items = [nextPeriodEnd];
+  stateFromStores = require("initialize").useStateFromStores(items, () => nextPeriodEnd.getSubscriptions());
+  const tmp4 = first(noop.useState(() => Date.now()), 2);
+  first = tmp4[0];
+  noop = tmp4[1];
+  const items1 = [stateFromStores, first];
+  const memo = noop.useMemo(() => {
     if (null == stateFromStores) {
-      return {};
+      const obj4 = { roleSubscriptionsByPlanIds: {}, nextPeriodEnd: null };
+      return obj4;
     } else {
-      const obj = {};
-      const _Object = Object;
-      const values = Object.values(tmp);
-      for (const item10012 of values) {
-        if (item10012.type === SubscriptionTypes.GUILD) {
-          let obj2 = subscriptionUtils;
-          obj[obj2.getRoleSubscriptionPlanId(item10012)] = item10012;
-        }
-        continue;
+      value = weakMap.get(stateFromStores);
+      if (null == value) {
+        const _Date = Date;
+        const timestamp = Date.now();
+        const result = weakMap.set(stateFromStores, timestamp);
+        value = timestamp;
       }
+      const bound = Math.max(first, value);
+      const _Object = Object;
+      const values = Object.values(stateFromStores);
+      const obj = { roleSubscriptionsByPlanIds: subscriptionUtils.getActiveRoleSubscriptionsByPlanId(values, bound), nextPeriodEnd: null };
+      obj.nextPeriodEnd = subscriptionUtils.getNextRoleSubscriptionPeriodEnd(values, bound);
       return obj;
     }
   }, items1);
+  ({ roleSubscriptionsByPlanIds: SubscriptionPlanStore, nextPeriodEnd } = memo);
+  const items2 = [nextPeriodEnd, first];
+  const effect = noop.useEffect(() => {
+    if (null != nextPeriodEnd) {
+      const _Math = Math;
+      const _Math2 = Math;
+      const _Date = Date;
+      const _setTimeout = setTimeout;
+      const timeout = setTimeout(() => closure_1_3(Date.now()), Math.min(Math.max(tmp - Date.now(), 0), 2147483647));
+      return () => clearTimeout(closure_0);
+    }
+  }, items2);
   let obj = require("initialize");
   let obj2 = noop;
   let tmp = _require;
   let tmp2 = stateFromStores;
-  const items2 = [activeSubscriptionPlanFromStore];
-  const activeSubscription = require("initialize").useStateFromStoresObject(items2, () => {
+  const items3 = [id];
+  const activeSubscription = require("initialize").useStateFromStoresObject(items3, () => {
     let tmp2 = null;
     let subscriptionGroupListing = null;
     if (null != closure_0) {
@@ -62,7 +81,7 @@ export default function useActiveSubscriptionListingForGroup(arg0) {
         id = subscriptionListing.subscription_plans[0].id;
       }
       if (null != id) {
-        let tmp13 = closure_2[tmp10];
+        let tmp13 = SubscriptionPlanStore[tmp10];
         if (null != tmp13) {
           tmp2 = tmp13;
           let tmp = subscriptionListing;
@@ -76,21 +95,21 @@ export default function useActiveSubscriptionListingForGroup(arg0) {
     }
   });
   const activeSubscriptionListing = activeSubscription.activeSubscriptionListing;
-  let first;
+  let first1;
   if (activeSubscriptionListing != null) {
-    first = activeSubscriptionListing.subscription_plans[0];
+    first1 = activeSubscriptionListing.subscription_plans[0];
   }
-  let id;
-  if (first != null) {
-    id = first.id;
+  id = undefined;
+  if (first1 != null) {
+    id = first1.id;
   }
-  sku_id = undefined;
-  if (first != null) {
-    sku_id = first.sku_id;
+  let sku_id;
+  if (first1 != null) {
+    sku_id = first1.sku_id;
   }
   const obj3 = require("initialize");
-  const items3 = [id];
-  activeSubscriptionPlanFromStore = tmp(tmp2[5]).useStateFromStores(items3, () => {
+  const items4 = [SubscriptionPlanStore];
+  const activeSubscriptionPlanFromStore = tmp(tmp2[5]).useStateFromStores(items4, () => {
     value = null;
     if (null != id) {
       value = SubscriptionPlanStore.get(tmp);
@@ -101,8 +120,8 @@ export default function useActiveSubscriptionListingForGroup(arg0) {
   if (activeSubscriptionListing != null) {
     soft_deleted = activeSubscriptionListing.soft_deleted;
   }
-  const items4 = [activeSubscriptionPlanFromStore, sku_id, soft_deleted];
-  const effect = obj2.useEffect(() => {
+  const items5 = [activeSubscriptionPlanFromStore, sku_id, soft_deleted];
+  const effect1 = obj2.useEffect(() => {
     let isFetchingForSKUResult = null != activeSubscriptionPlanFromStore;
     if (!isFetchingForSKUResult) {
       isFetchingForSKUResult = null == sku_id;
@@ -114,6 +133,6 @@ export default function useActiveSubscriptionListingForGroup(arg0) {
       const obj = SubscriptionPlanActionCreators;
       const subscriptionPlansForSKU = obj.fetchSubscriptionPlansForSKU(sku_id, undefined, undefined, soft_deleted);
     }
-  }, items4);
+  }, items5);
   return { activeSubscription: activeSubscription.activeSubscription, activeSubscriptionListing, activeSubscriptionPlanFromStore };
 };

@@ -1,9 +1,9 @@
-// === Module 19163: conjureSetupAskCard ===
+// === Module 19215: conjureSetupAskCard ===
 
-// Module 19163 (conjureSetupAskCard)
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19099 */;
+// Module 19215 (conjureSetupAskCard)
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19149 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7817 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7831 */;
 
 const require = globalThis.__r;
 
@@ -49,18 +49,18 @@ export function useConjureSetupAskCard(projectId, merged) {
     obj4.ask = obj5;
     ({ cardId, awaiting } = merged);
     const intl = tmp2(1113).intl;
-    obj4.body = intl.string(askId1(4340).MPGSHL);
+    obj4.body = intl.string(askId1(4345).MPGSHL);
     const fields = request.fields;
     obj4.keys = fields.map((name) => name.name);
     const fields1 = request.fields;
     obj4.tags = fields1.map((id) => ({ id: id.name, label: id.label }));
     const fields2 = request.fields;
-    obj4.summary = tmp2(19101).conjureSavedKeysSummary(fields2.map((label) => label.label));
+    obj4.summary = tmp2(19151).conjureSavedKeysSummary(fields2.map((label) => label.label));
     obj4.awaiting = null != awaiting;
     obj4.transitionId = cardId;
     let tmp9 = askId1;
     let obj6 = obj4;
-    const tmp2Result = tmp2(19101);
+    const tmp2Result = tmp2(19151);
   } else {
     const request2 = merged.request;
     const summary = conjureSettingsAskSource.summary;
@@ -69,7 +69,7 @@ export function useConjureSetupAskCard(projectId, merged) {
     ({ saved: obj13.saved, superseded: obj13.superseded } = conjureSettingsAskSource);
     obj6.ask = obj7;
     const intl6 = tmp2(1113).intl;
-    obj6.body = intl6.string(askId1(4340).XuOf5s);
+    obj6.body = intl6.string(askId1(4345).XuOf5s);
     obj6.keys = request2.keys;
     obj6.tags = [];
     obj6.summary = summary.join(" \u00B7 ");
@@ -113,18 +113,18 @@ export function useConjureSetupAskCard(projectId, merged) {
     flag = 1 === length;
   }
   if (flag) {
-    flag = keys[0] === tmp2(18989).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+    flag = keys[0] === tmp2(19040).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   }
   const obj8 = { state: conjureSetupAskStateResult, copy: null, awaiting: null, note: null, tags: null, summary: null, editForm: null, entering: null, transitionId: null, markSaved: null };
   const obj9 = { title: null, open: null, saved: null, superseded: null };
   const intl2 = tmp2(1113).intl;
-  obj9.title = intl2.string(tmp9(4340)["jZjP+I"]);
+  obj9.title = intl2.string(tmp9(4345)["jZjP+I"]);
   const intl3 = tmp2(1113).intl;
-  obj9.open = intl3.string(tmp9(4340).d49riY);
+  obj9.open = intl3.string(tmp9(4345).d49riY);
   const intl4 = tmp2(1113).intl;
-  obj9.saved = intl4.string(tmp9(4340).AxBLLy);
+  obj9.saved = intl4.string(tmp9(4345).AxBLLy);
   const intl5 = tmp2(1113).intl;
-  obj9.superseded = intl5.string(tmp9(4340)["+uXDk+"]);
+  obj9.superseded = intl5.string(tmp9(4345)["+uXDk+"]);
   obj8.copy = obj9;
   obj8.awaiting = obj6.awaiting;
   if (note == null) {

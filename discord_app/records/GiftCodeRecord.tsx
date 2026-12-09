@@ -1,11 +1,11 @@
-// === Module 10416: GiftCodeRecord ===
+// === Module 10429: GiftCodeRecord ===
 
-// Module 10416 (GiftCodeRecord)
-import _modDef2174 from "module_2174" /* 2174 */;
+// Module 10429 (GiftCodeRecord)
+import _modDef2175 from "module_2175" /* 2175 */;
 import Record from "Record" /* 1409 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6011 */;
-import PromotionRecord from "PromotionRecord" /* 9568 */;
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2176 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6025 */;
+import PromotionRecord from "PromotionRecord" /* 9584 */;
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2177 */;
 
 const require = fn;
 let closure_6 = fn(1391).PremiumSubscriptionSKUToPremiumType;
@@ -31,7 +31,7 @@ GiftCodeRecord["createFromServer"] = function createFromServer(user) {
   }
   let tmp5 = null;
   if (null != user.expires_at) {
-    tmp5 = _modDef2174(user.expires_at);
+    tmp5 = _modDef2175(user.expires_at);
   }
   const redeemed = user.redeemed;
   if (null != user.subscription_plan) {
@@ -90,8 +90,8 @@ prototype["isExpired"] = function isExpired() {
   const expiresAt = this.expiresAt;
   let isAfterResult = null != expiresAt;
   if (isAfterResult) {
-    isAfterResult = _modDef2174().isAfter(expiresAt);
-    const obj = _modDef2174();
+    isAfterResult = _modDef2175().isAfter(expiresAt);
+    const obj = _modDef2175();
   }
   return isAfterResult;
 };

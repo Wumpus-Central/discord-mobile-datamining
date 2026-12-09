@@ -1,14 +1,14 @@
-// === Module 11988: useReportToModHooks ===
+// === Module 12023: useReportToModHooks ===
 
-// Module 11988 (useReportToModHooks)
+// Module 12023 (useReportToModHooks)
 import _mod19 from "module_19" /* 19 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7717 */;
-import UserActionCreators from "UserActionCreators" /* 7801 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9735 */;
-import ReportToModUtils from "ReportToModUtils" /* 10983 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import MessageStore from "MessageStore" /* 6117 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6026 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7731 */;
+import UserActionCreators from "UserActionCreators" /* 7818 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9751 */;
+import ReportToModUtils from "ReportToModUtils" /* 11001 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import MessageStore from "MessageStore" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

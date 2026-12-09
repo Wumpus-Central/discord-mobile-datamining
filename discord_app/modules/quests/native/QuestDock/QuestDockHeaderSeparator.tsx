@@ -1,12 +1,12 @@
-// === Module 17234: QuestDockHeaderSeparator ===
+// === Module 17248: QuestDockHeaderSeparator ===
 
-// Module 17234 (QuestDockHeaderSeparator)
+// Module 17248 (QuestDockHeaderSeparator)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 const obj = { separator: null };
 let size = { backgroundColor: nativeDefault.colors.TEXT_DEFAULT, opacity: 0.2, height: 18, width: 1.5 };
 obj.separator = size;

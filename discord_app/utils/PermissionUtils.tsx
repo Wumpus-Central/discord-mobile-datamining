@@ -1,20 +1,20 @@
-// === Module 5126: PermissionUtils ===
+// === Module 5141: PermissionUtils ===
 
-// Module 5126 (PermissionUtils)
+// Module 5141 (PermissionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import Server from "Server" /* 2122 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5099 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5108 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5127 */;
-import AppChannelPermissions from "AppChannelPermissions" /* 5128 */;
-import ImpersonateStore from "ImpersonateStore" /* 5094 */;
-import LurkingStore from "LurkingStore" /* 5122 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
+import Server from "Server" /* 2123 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5114 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5123 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5142 */;
+import AppChannelPermissions from "AppChannelPermissions" /* 5143 */;
+import ImpersonateStore from "ImpersonateStore" /* 5109 */;
+import LurkingStore from "LurkingStore" /* 5137 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildRoleStore from "GuildRoleStore" /* 5095 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildRoleStore from "GuildRoleStore" /* 5110 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import UserStore from "UserStore" /* 1389 */;
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import apply from "apply" /* 12 */;
@@ -351,11 +351,11 @@ function getSyncedPermissionOverwrites(guild_id, appChannelBotUserId) {
   }
   return obj;
 }
-const ChannelRecord = fn(5042);
+const ChannelRecord = fn(5057);
 ({ THREAD_CHANNEL_TYPES: metroImportDefault, ChannelRecordBase: closure_8 } = ChannelRecord);
-const GuildRecord = fn(5056);
+const GuildRecord = fn(5071);
 ({ getGuildEveryoneRoleId: closure_9, isGuildOwner: closure_10 } = GuildRecord);
-const hasPermission = fn(5096).hasPermission;
+const hasPermission = fn(5111).hasPermission;
 const Constants = fn(1071);
 const Permissions = Constants.Permissions;
 ({ ElevatedPermissions: closure_19, MFALevels: closure_20, ChannelTypes: closure_21, EMPTY_STRING_SNOWFLAKE_ID: closure_22 } = Constants);
@@ -374,7 +374,7 @@ let BigFlagUtils = BigFlagUtils_mod;
 let closure_28 = BigFlagUtils.combine(Permissions.VIEW_CHANNEL, Permissions.READ_MESSAGE_HISTORY);
 let BigFlagUtils = BigFlagUtils_mod;
 let closure_29 = BigFlagUtils.combine(Permissions.VIEW_CHANNEL, Permissions.READ_MESSAGE_HISTORY, Permissions.CHANGE_NICKNAME);
-const items1 = [fn(5107).GuildMemberFlags.IS_GUEST, ...fn(5127).AUTOMOD_QUARANTINED_PROFILE_FLAGS];
+const items1 = [fn(5122).GuildMemberFlags.IS_GUEST, ...fn(5142).AUTOMOD_QUARANTINED_PROFILE_FLAGS];
 const reduced = items1.reduce((acc, item) => acc | item, 0);
 let BigFlagUtils = BigFlagUtils_mod;
 const size = fn(2);
@@ -461,7 +461,7 @@ export function areChannelsLocked(c18, c19, appChannelBotUserId) {
           const tmp12 = getSyncedPermissionOverwrites(guild_id, appChannelBotUserId);
           closure_1 = tmp12;
           if (null == obj2[guild_id]) {
-            let obj = { id: guild_id, type: obj2(2122).PermissionOverwriteType.ROLE, allow: deserializeResult, deny: deserializeResult };
+            let obj = { id: guild_id, type: obj2(2123).PermissionOverwriteType.ROLE, allow: deserializeResult, deny: deserializeResult };
             obj2[guild_id] = obj;
           }
           const _Object = Object;

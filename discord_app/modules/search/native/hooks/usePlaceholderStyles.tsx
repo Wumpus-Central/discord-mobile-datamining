@@ -1,15 +1,15 @@
-// === Module 19421: usePlaceholderStyles ===
+// === Module 19473: usePlaceholderStyles ===
 
-// Module 19421 (usePlaceholderStyles)
+// Module 19473 (usePlaceholderStyles)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1188 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 
 require = fn;
-let closure_4 = fn(9043).FADE_LAYOUT_ANIMATION_DURATION;
+let closure_4 = fn(9059).FADE_LAYOUT_ANIMATION_DURATION;
 let closure_5 = { code: "(function usePlaceholderStylesTsx1(){let[useReducedMotion,visible,withRepeat,withSequence,withTiming,STANDARD_EASING,FADE_LAYOUT_ANIMATION_DURATION]=this.__closure;if(useReducedMotion){return{opacity:visible?1:0};}if(visible){return{opacity:withRepeat(withSequence(withTiming(0.5,{duration:0}),withTiming(1,{duration:1300,easing:STANDARD_EASING}),withTiming(0.5,{duration:1300,easing:STANDARD_EASING})),-1)};}return{opacity:withTiming(0,{duration:FADE_LAYOUT_ANIMATION_DURATION})};})" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/search/native/hooks/usePlaceholderStyles.tsx");
@@ -21,7 +21,7 @@ export function useFullscreenPlaceholderCount(arg0) {
 export function usePlaceholderAnimatedStyle(visible) {
   items = [AccessibilityStore];
   const stateFromStores = initialize.useStateFromStores(items, () => _undefined2.useReducedMotion);
-  const items1 = [easing, stateFromStores, visible, _mod1658.withRepeat, _mod1658.withSequence, timing_timing.withTiming, native.STANDARD_EASING, _undefined3];
+  const items1 = [easing, stateFromStores, visible, _mod1659.withRepeat, _mod1659.withSequence, timing_timing.withTiming, native.STANDARD_EASING, _undefined3];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -57,5 +57,5 @@ export function usePlaceholderAnimatedStyle(visible) {
   usePlaceholderStylesTsx1.__closure = items2;
   usePlaceholderStylesTsx1.__workletHash = 3033147489043;
   usePlaceholderStylesTsx1.__initData = tmp2;
-  return _mod1658.useAnimatedStyle(usePlaceholderStylesTsx1);
+  return _mod1659.useAnimatedStyle(usePlaceholderStylesTsx1);
 }

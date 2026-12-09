@@ -1,9 +1,9 @@
-// === Module 19261: allowConjurePlanPermissions ===
+// === Module 19313: allowConjurePlanPermissions ===
 
-// Module 19261 (allowConjurePlanPermissions)
+// Module 19313 (allowConjurePlanPermissions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 
 const require = fn;
 let closure_8 = async function _allowConjurePlanPermissions(arg0) {
@@ -71,11 +71,11 @@ let closure_8 = async function _allowConjurePlanPermissions(arg0) {
                     }
                     closure_0 = obj2.add(deserializer.deserialize(str), deserializer2.deserialize(str2));
                     const str3 = bot_permissions.reduce((acc, item) => {
-                      const result = closure_2_0(19240).conjurePlanPermissionFlag(item);
+                      const result = closure_2_0(19292).conjurePlanPermissionFlag(item);
                       let addResult = acc;
                       if (null != result) {
                         addResult = acc;
-                        if (!obj2.hasAny(closure_2_6, result)) {
+                        if (!obj2.equals(result, constants.ADMINISTRATOR)) {
                           addResult = acc;
                           if (!tmp4Result.hasAny(closure_0, result)) {
                             addResult = closure_2_1(1083).add(acc, result);
@@ -90,12 +90,12 @@ let closure_8 = async function _allowConjurePlanPermissions(arg0) {
                     const deserializeResult = deserializer.deserialize(str);
                     let result = null;
                     if (!tmp6Result.equals(str3, closure_1(1083).EMPTY_FLAG)) {
-                      result = tmp9(7790).conjureChangeableBotPermissions(project, guild, str3.toString());
-                      const tmp9Result = tmp9(7790);
+                      result = tmp9(7807).conjureChangeableBotPermissions(project, guild, str3.toString());
+                      const tmp9Result = tmp9(7807);
                     }
                     return result;
                   }
-                  obj5 = closure_0(7802);
+                  obj5 = closure_0(7776);
                   tmp9 = closure_0;
                 }
               }
@@ -138,7 +138,7 @@ let closure_8 = async function _allowConjurePlanPermissions(arg0) {
     }
   }
 };
-const ElevatedPermissions = fn(1071).ElevatedPermissions;
+const Permissions = fn(1071).Permissions;
 const logger = new fn(4).Logger("allowConjurePlanPermissions");
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/plan/allowConjurePlanPermissions.tsx");

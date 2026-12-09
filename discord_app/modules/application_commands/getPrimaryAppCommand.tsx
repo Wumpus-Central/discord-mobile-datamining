@@ -1,14 +1,14 @@
-// === Module 13015: getPrimaryAppCommand ===
+// === Module 13040: getPrimaryAppCommand ===
 
-// Module 13015 (getPrimaryAppCommand)
-import Server from "Server" /* 2122 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7836 */;
-import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 9906 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9908 */;
+// Module 13040 (getPrimaryAppCommand)
+import Server from "Server" /* 2123 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7850 */;
+import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 9922 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9924 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9902 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9918 */;
 
 const require = globalThis.__r;
 
@@ -98,11 +98,11 @@ function queryForPrimaryAppCommand(withAffinitySuggestions, id) {
   obj.commandTypes = items;
   return ApplicationCommandIndexStore.query(withAffinitySuggestions, obj, { placeholderCount: 1, scoreMethod: ApplicationCommandQueryTypes.ScoreMethod.COMMAND_ONLY, applicationId: id, allowFetch: false, allowApplicationState: true }).commands[0];
 }
-let ApplicationCommandIndexStore = fn(9902);
+let ApplicationCommandIndexStore = fn(9918);
 ({ getOrFetchApplicationCommandIndexForTarget: hasOwnProperty, useQueryState: closure_6 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 let c8 = "no primary app command for application";
-let items = [fn(2122).ApplicationCommandType.PRIMARY_ENTRY_POINT];
+let items = [fn(2123).ApplicationCommandType.PRIMARY_ENTRY_POINT];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/getPrimaryAppCommand.tsx");
 

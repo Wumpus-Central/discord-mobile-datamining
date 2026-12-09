@@ -1,8 +1,8 @@
-// === Module 14663: CheckpointColors ===
+// === Module 14688: CheckpointColors ===
 
-// Module 14663 (CheckpointColors)
+// Module 14688 (CheckpointColors)
 import nativeDefault from "native" /* 575 */;
-import checkpoint_CheckpointConstants from "checkpoint/CheckpointConstants" /* 14662 */;
+import checkpoint_CheckpointConstants from "checkpoint/CheckpointConstants" /* 14687 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointPersonas = checkpoint_CheckpointConstants.CheckpointPersonas;

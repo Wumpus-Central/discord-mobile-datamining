@@ -1,11 +1,11 @@
-// === Module 17933: CollectiblesShopScreen ===
+// === Module 17957: CollectiblesShopScreen ===
 
-// Module 17933 (CollectiblesShopScreen)
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7310 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import useGiftCardMobileConsumptionHalfsheet from "useGiftCardMobileConsumptionHalfsheet" /* 14007 */;
-import useShopOrientationLock from "useShopOrientationLock" /* 17934 */;
-import CollectiblesShopV2 from "CollectiblesShopV2" /* 17935 */;
+// Module 17957 (CollectiblesShopScreen)
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7324 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import useGiftCardMobileConsumptionHalfsheet from "useGiftCardMobileConsumptionHalfsheet" /* 14031 */;
+import useShopOrientationLock from "useShopOrientationLock" /* 17958 */;
+import CollectiblesShopV2 from "CollectiblesShopV2" /* 17959 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

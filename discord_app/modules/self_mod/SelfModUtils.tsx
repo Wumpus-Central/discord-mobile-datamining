@@ -1,6 +1,6 @@
-// === Module 8606: SelfModUtils ===
+// === Module 8621: SelfModUtils ===
 
-// Module 8606 (SelfModUtils)
+// Module 8621 (SelfModUtils)
 import UserStore from "UserStore" /* 1389 */;
 
 const size = fn(2);

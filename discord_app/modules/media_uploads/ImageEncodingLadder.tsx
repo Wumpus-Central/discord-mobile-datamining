@@ -1,6 +1,6 @@
-// === Module 6556: ImageEncodingLadder ===
+// === Module 6570: ImageEncodingLadder ===
 
-// Module 6556 (ImageEncodingLadder)
+// Module 6570 (ImageEncodingLadder)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

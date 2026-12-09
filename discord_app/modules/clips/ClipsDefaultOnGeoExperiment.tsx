@@ -1,7 +1,7 @@
-// === Module 20816: ClipsDefaultOnGeoExperiment ===
+// === Module 20878: ClipsDefaultOnGeoExperiment ===
 
-// Module 20816 (ClipsDefaultOnGeoExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 20878 (ClipsDefaultOnGeoExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-10-clips-default-on-geo", defaultConfig: { allowDefaultOn: false }, variations: null };

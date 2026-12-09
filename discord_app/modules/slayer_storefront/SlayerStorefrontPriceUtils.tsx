@@ -1,6 +1,6 @@
-// === Module 7705: SlayerStorefrontPriceUtils ===
+// === Module 7719: SlayerStorefrontPriceUtils ===
 
-// Module 7705 (SlayerStorefrontPriceUtils)
+// Module 7719 (SlayerStorefrontPriceUtils)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;

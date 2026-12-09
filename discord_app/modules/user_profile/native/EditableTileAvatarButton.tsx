@@ -1,87 +1,63 @@
-// === Module 16544: EditableTileAvatarButton ===
+// === Module 16523: EditableTileAvatarButton ===
 
-// Module 16544 (EditableTileAvatarButton)
+// Module 16523 (EditableTileAvatarButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8657 */;
-import SpinAnimationDefault from "SpinAnimation" /* 16466 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16538 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16543 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8673 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16495 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16524 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16525 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8648 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 
 require = fn;
-class EditableTileAvatarButtonBase {
-  constructor(arg0) {
-    ({ user, avatarChange, enableSpinAnimation } = global);
-    if (enableSpinAnimation === undefined) {
-      enableSpinAnimation = false;
-    }
-    tmp = closure_0;
-    tmp2 = closure_2;
-    obj = closure_0(closure_2[4]);
-    items = [];
-    items[0] = closure_3;
-    stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-    GifAutoPlay = closure_0(closure_2[5]).GifAutoPlay;
-    setting = !stateFromStores;
-    if (!stateFromStores) {
-      setting = GifAutoPlay.useSetting();
-    }
-    tmpResult = tmp(tmp2[6]);
-    obj1 = { userId: user.id, image: avatarChange };
-    pendingAvatarSrc = tmpResult.getPendingAvatarSrc(obj1);
-    AVATAR_SIZE_MAP = tmp(tmp2[7]).AVATAR_SIZE_MAP;
-    if (null === avatarChange) {
-      tmpResult1 = tmp(tmp2[8]);
-      defaultAvatarURL = tmpResult1.getDefaultAvatarURL(user.id, user.discriminator);
-    } else {
-      defaultAvatarURL = pendingAvatarSrc;
-      if (pendingAvatarSrc == null) {
-        defaultAvatarURL = tmp6;
-      }
-    }
-    tmp8 = jsx;
-    obj10 = { accessibilityLabel: null, accessibilityValue: null, onPress: null, children: null };
-    tmp9 = closure_1(tmp2[9]);
-    intl = tmp(tmp2[10]).intl;
-    obj10.accessibilityLabel = intl.string(tmp(tmp2[10]).t.lqaIxI);
-    tmpResult2 = tmp(tmp2[11]);
-    obj10.accessibilityValue = tmpResult2.getAvatarAccessibleValue(avatarChange, user.avatar);
-    obj10.onPress = global.onPress;
-    tmp10 = closure_1(tmp2[12]);
-    if (setting) {
-      setting = enableSpinAnimation;
-    }
-    obj11 = { shouldAnimate: setting, children: null };
-    obj12 = { source: null, size: null };
-    tmpResult3 = tmp(tmp2[8]);
-    obj12.source = tmpResult3.makeSource(defaultAvatarURL);
-    obj12.size = tmp(tmp2[7]).AvatarSizes.XLARGE_72;
-    obj11.children = tmp8(tmp(tmp2[7]).Avatar, obj12);
-    obj10.children = tmp8(tmp10, obj11);
-    return tmp8(tmp9, obj10);
-  }
-}
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/EditableTileAvatarButton.tsx");
 
-export default EditableTileAvatarButtonBase;
-export function TryItOutEditableTileAvatarButton(arg0) {
-  ({ user, onPress } = arg0);
-  items = [UserProfileSettingsStore];
-  const stateFromStoresObject = initialize.useStateFromStoresObject(items, () => {
-    const tryItOutAvatar = UserProfileSettingsStore.getTryItOutChanges().tryItOutAvatar;
-    let pendingAvatar = tryItOutAvatar;
-    if (tryItOutAvatar == null) {
-      pendingAvatar = UserProfileSettingsStore.getPendingChanges().pendingAvatar;
+export default function EditableTileAvatarButtonBase(onPress) {
+  ({ user, avatarChange, enableSpinAnimation } = onPress);
+  if (enableSpinAnimation === undefined) {
+    enableSpinAnimation = false;
+  }
+  items = [AccessibilityStore];
+  const stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
+  const GifAutoPlay = UserSettings.GifAutoPlay;
+  let setting = !stateFromStores;
+  if (!stateFromStores) {
+    setting = GifAutoPlay.useSetting();
+  }
+  const pendingAvatarSrc = RecentAvatarUtils.getPendingAvatarSrc({ userId: user.id, image: avatarChange });
+  const AVATAR_SIZE_MAP = native.AVATAR_SIZE_MAP;
+  if (null === avatarChange) {
+    let defaultAvatarURL = AvatarUtils.getDefaultAvatarURL(user.id, user.discriminator);
+    const tmpResult4 = AvatarUtils;
+  } else {
+    defaultAvatarURL = pendingAvatarSrc;
+    if (pendingAvatarSrc == null) {
+      defaultAvatarURL = tmp6;
     }
-    return { avatarChange: pendingAvatar, enableSpinAnimation: null == tryItOutAvatar };
-  });
-  return <EditableTileAvatarButtonBase user={user} avatarChange={stateFromStoresObject.avatarChange} onPress={onPress} enableSpinAnimation={stateFromStoresObject.enableSpinAnimation} />;
-}
+  }
+  const obj3 = { accessibilityLabel: null, accessibilityValue: null, onPress: null, disabled: null, children: null };
+  const obj2 = { userId: user.id, image: avatarChange };
+  const tmpResult = RecentAvatarUtils;
+  const intl = util.intl;
+  obj3.accessibilityLabel = intl.string(util.t.lqaIxI);
+  obj3.accessibilityValue = UserProfileEditingAccessibilityUtils.getAvatarAccessibleValue(avatarChange, user.avatar);
+  obj3.onPress = onPress.onPress;
+  obj3.disabled = onPress.disabled;
+  const tmpResult5 = UserProfileEditingAccessibilityUtils;
+  if (setting) {
+    setting = enableSpinAnimation;
+  }
+  const obj4 = { shouldAnimate: setting, children: null };
+  const obj5 = { source: null, size: null };
+  obj5.source = AvatarUtils.makeSource(defaultAvatarURL);
+  obj5.size = native.AvatarSizes.XLARGE_72;
+  obj4.children = jsx(native.Avatar, { source: null, size: null });
+  obj3.children = <tmp10 shouldAnimate={setting}>{null}</tmp10>;
+  return <tmp9 accessibilityLabel={null} accessibilityValue={null} onPress={null} disabled={null}>{null}</tmp9>;
+};

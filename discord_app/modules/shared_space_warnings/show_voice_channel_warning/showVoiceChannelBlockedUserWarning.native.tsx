@@ -1,16 +1,16 @@
-// === Module 15603: showVoiceChannelBlockedUserWarning ===
+// === Module 15631: showVoiceChannelBlockedUserWarning ===
 
-// Module 15603 (showVoiceChannelBlockedUserWarning)
+// Module 15631 (showVoiceChannelBlockedUserWarning)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
 
 require = fn;
-const SharedSpacesWarningStore = fn(15602);
+const SharedSpacesWarningStore = fn(15630);
 ({ queueBlockWarning: closure_4, dequeueBlockWarning: hasOwnProperty } = SharedSpacesWarningStore);
-const constants = fn(15604).VoiceChannelWarningSurfaces;
+const constants = fn(15632).VoiceChannelWarningSurfaces;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/shared_space_warnings/show_voice_channel_warning/showVoiceChannelBlockedUserWarning.native.tsx");
 
@@ -26,8 +26,8 @@ export function showVoiceChannelBlockedUserWarning(channelId, items1) {
     obj3.blocked_user_ids = items;
     obj3.warning_surface = constants.POST_JOIN_SHEET;
     obj2.impressionProperties = obj3;
-    obj.openLazy(asyncRequireImpl(15605, dependencyMap.paths), "gdm_blocked_user_action_sheet", obj2);
-    const tmp11 = asyncRequireImpl(15605, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(15633, dependencyMap.paths), "gdm_blocked_user_action_sheet", obj2);
+    const tmp11 = asyncRequireImpl(15633, dependencyMap.paths);
   } else {
     React4();
   }

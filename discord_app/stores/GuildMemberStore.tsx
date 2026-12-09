@@ -1,6 +1,6 @@
-// === Module 5101: GuildMemberStore ===
+// === Module 5116: GuildMemberStore ===
 
-// Module 5101 (GuildMemberStore)
+// Module 5116 (GuildMemberStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -8,20 +8,20 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1397 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2109 */;
-import mappers from "mappers" /* 2110 */;
-import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2121 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5099 */;
-import useCommunicationDisabledNoticeStore from "useCommunicationDisabledNoticeStore" /* 5102 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5107 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5108 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5109 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5110 */;
-import ImpersonateStore from "ImpersonateStore" /* 5094 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2110 */;
+import mappers from "mappers" /* 2111 */;
+import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2122 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5114 */;
+import useCommunicationDisabledNoticeStore from "useCommunicationDisabledNoticeStore" /* 5117 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5122 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5123 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5124 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5125 */;
+import ImpersonateStore from "ImpersonateStore" /* 5109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildRoleStore from "GuildRoleStore" /* 5095 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildRoleStore from "GuildRoleStore" /* 5110 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import size from "module_2" /* 2 */;
 
 function trackCommunicationDisabled(guildId, tmp10Result) {
@@ -89,7 +89,7 @@ function computeDerivedMemberState(unsafeMutableRoles, roles) {
   let tmp3;
   let tmp4;
   if (0 === roles.length) {
-    return { colorString: null, colorStrings: null, colorRoleId: "JSON", hoistRoleId: "color", iconRoleId: "catch", highestRoleId: "floor" };
+    return { colorString: null, colorStrings: null, colorRoleId: "backgroundColor", hoistRoleId: "y", iconRoleId: "format", highestRoleId: "isArray" };
   } else {
     const iter = roles[Symbol.iterator]();
     while (iter !== undefined) {

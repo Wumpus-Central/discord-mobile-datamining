@@ -1,13 +1,13 @@
-// === Module 6525: FileUtils ===
+// === Module 6539: FileUtils ===
 
-// Module 6525 (FileUtils)
+// Module 6539 (FileUtils)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import FileSizeUtils from "FileSizeUtils" /* 5870 */;
-import UploadUtils from "UploadUtils" /* 6520 */;
-import noConflictDefault from "noConflict" /* 6526 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import FileSizeUtils from "FileSizeUtils" /* 5884 */;
+import UploadUtils from "UploadUtils" /* 6534 */;
+import noConflictDefault from "noConflict" /* 6540 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -153,7 +153,10 @@ export function uploadSumTooLarge(arg0) {
   return tmp > UploadUtils.getMaxTotalAttachmentSize({ location: "uploadSumTooLarge" });
 }
 export function fileUploadLimitRoadblockDescription(arg0) {
-  ({ guildId, maxSize } = arg0);
+  ({ guildId, maxSize, message } = arg0);
+  if (message === undefined) {
+    message = util.t["+R2TzS"];
+  }
   if (maxSize == null) {
     const currentUser = UserStore.getCurrentUser();
     const userMaxFileSize = PremiumUtilsDefault.getUserMaxFileSize(currentUser);
@@ -184,5 +187,5 @@ export function fileUploadLimitRoadblockDescription(arg0) {
   const maxSize1 = FileSizeUtils.formatSize(maxSize / 1024, { useKibibytes: true });
   const premiumMaxSize = PremiumUtils.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2, { useSpace: false });
   const intl = util.intl;
-  return intl.format(util.t["+R2TzS"], { maxSize: maxSize1, premiumMaxSize });
+  return intl.format(message, { maxSize: maxSize1, premiumMaxSize });
 }

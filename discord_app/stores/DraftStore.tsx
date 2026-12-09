@@ -1,16 +1,16 @@
-// === Module 8219: DraftStore ===
+// === Module 8235: DraftStore ===
 
-// Module 8219 (DraftStore)
+// Module 8235 (DraftStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import DraftCommand from "DraftCommand" /* 8220 */;
+import DraftCommand from "DraftCommand" /* 8236 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6048 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6062 */;
 
 require = fn;
 function handleChanged(type) {

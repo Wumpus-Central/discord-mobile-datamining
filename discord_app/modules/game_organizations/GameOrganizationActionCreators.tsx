@@ -1,29 +1,19 @@
-// === Module 15337: GameOrganizationActionCreators ===
+// === Module 15362: GameOrganizationActionCreators ===
 
-// Module 15337 (GameOrganizationActionCreators)
+// Module 15362 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
 
 require = fn;
-function fetchGameOrganization() {
-  const self = this;
-  const apply = closure_7.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
-  }
-  return applyArgumentsResult;
-}
-let closure_7 = async function _fetchGameOrganization() {
-  c6 = 0;
-  c7 = 0;
+let closure_6 = async function _fetchGameOrganization() {
   c5 = 0;
+  c6 = 0;
+  c4 = 0;
   return (async (arg0) => {
-    if (c7 === 2) {
-      c7 = 3;
+    if (c6 === 2) {
+      c6 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp6 === 3) {
       if (arg0 === 1) {
@@ -36,90 +26,81 @@ let closure_7 = async function _fetchGameOrganization() {
       }
     } else {
       try {
-        c7 = 2;
-        if (0 === c6) {
+        c6 = 2;
+        if (0 === c5) {
           if (arg0 === 1) {
-            c7 = 3;
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c7 = 3;
+            c6 = 3;
             const obj5 = { value, done: true };
             return obj5;
           } else {
-            closure_3 = tmp3;
-            closure_2 = tmp7;
-            closure_130_0 = guildId;
+            closure_2 = tmp3;
+            closure_1 = tmp7;
+            closure_129_0 = guildId;
             let body;
             let game_organization;
             let application;
             let application_config;
-            closure_130_5 = undefined;
-            closure_130_6 = undefined;
-            closure_130_7 = undefined;
+            closure_129_5 = undefined;
+            closure_129_6 = undefined;
+            closure_129_7 = undefined;
             if (null != guildId) {
               const obj6 = { type: "GAME_ORGANIZATION_FETCH_START", guildId };
               DispatcherDefault.dispatch(obj6);
-              c5 = 1;
+              c4 = 1;
               const HTTP = HTTPUtils.HTTP;
               const obj7 = { url: Endpoints.GAME_ORGANIZATION(guildId), rejectWithError: true };
-              c6 = 2;
-              c7 = 1;
+              c5 = 2;
+              c6 = 1;
               const obj8 = { value: HTTP.get(obj7), done: false };
               return obj8;
             } else {
-              c7 = 3;
+              c6 = 3;
             }
           }
         } else if (1 === tmp7) {
-          c5 = 0;
-          closure_130_8 = closure_4;
-          const aPIError = new closure_131_0(closure_131_2[6]).APIError(closure_130_8);
-          closure_130_7 = aPIError;
-          const obj9 = { type: "GAME_ORGANIZATION_FETCH_FAILURE", guildId: closure_130_0, error: closure_130_7 };
-          closure_131_1(closure_131_2[3]).dispatch(obj9);
-          throw closure_130_8;
+          c4 = 0;
+          closure_129_8 = closure_3;
+          const aPIError = new closure_130_0(closure_130_2[7]).APIError(closure_129_8);
+          closure_129_7 = aPIError;
+          const obj9 = { type: "GAME_ORGANIZATION_FETCH_FAILURE", guildId: closure_129_0, error: closure_129_7 };
+          closure_130_1(closure_130_2[4]).dispatch(obj9);
+          throw closure_129_8;
         } else if (arg0 === 1) {
-          c7 = 3;
+          c6 = 3;
           throw value;
         } else if (arg0 !== 2) {
           body = value.body;
           game_organization = body.game_organization;
           application = body.application;
           application_config = body.application_config;
-          closure_130_5 = closure_131_0(closure_131_2[5]).gameOrganizationFromServer(game_organization);
-          closure_130_6 = closure_131_4.createFromServer(application);
-          const obj10 = closure_131_0(closure_131_2[5]);
-          const obj12 = { type: "GAME_ORGANIZATION_FETCH_SUCCESS", gameOrganization: closure_130_5, application: closure_130_6, displayNoun: null };
-          let display_noun;
-          if (application_config != null) {
-            display_noun = application_config.display_noun;
-          }
-          displayNoun = display_noun;
-          if (display_noun == null) {
-            displayNoun = null;
-          }
-          obj12.displayNoun = displayNoun;
-          closure_131_1(closure_131_2[3]).dispatch(obj12);
-          c5 = 0;
-          const obj11 = closure_131_1(closure_131_2[3]);
+          closure_129_5 = closure_130_0(closure_130_2[6]).gameOrganizationFromServer(game_organization);
+          closure_129_6 = closure_130_4.createFromServer(application);
+          const obj10 = closure_130_0(closure_130_2[6]);
+          const obj12 = { type: "GAME_ORGANIZATION_FETCH_SUCCESS", gameOrganization: closure_129_5, application: closure_129_6, applicationConfig: application_config };
+          closure_130_1(closure_130_2[4]).dispatch(obj12);
+          c4 = 0;
+          const obj11 = closure_130_1(closure_130_2[4]);
         }
-        c5 = 0;
-        c7 = 3;
+        c4 = 0;
+        c6 = 3;
         const obj = { value, done: true };
         return obj;
-      } catch (tmp34) {
-        closure_4 = tmp34;
-        if (tmp4 === c5) {
-          c7 = tmp2;
-          throw tmp34;
+      } catch (tmp31) {
+        closure_3 = tmp31;
+        if (tmp4 === c4) {
+          c6 = tmp2;
+          throw tmp31;
         } else {
-          c6 = tmp;
+          c5 = tmp;
         }
       }
     }
   })();
 };
-let closure_8 = async function _fetchLinkableGameOrganizations(arg0) {
+let closure_7 = async function _fetchLinkableGameOrganizations(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -146,6 +127,10 @@ let closure_8 = async function _fetchLinkableGameOrganizations(arg0) {
         } else {
           closure_2 = tmp3;
           closure_1 = tmp7;
+          closure_129_0 = closure_0;
+          let body;
+          let game_organizations;
+          let application_config;
           c4 = 1;
           const HTTP = HTTPUtils.HTTP;
           const obj4 = { url: Endpoints.LINKABLE_GAME_ORGANIZATIONS(closure_0), rejectWithError: true };
@@ -156,8 +141,8 @@ let closure_8 = async function _fetchLinkableGameOrganizations(arg0) {
         }
       } else if (1 === tmp7) {
         c4 = 0;
-        closure_129_0 = closure_3;
-        const aPIError = new closure_130_0(closure_130_2[6]).APIError(closure_129_0);
+        closure_129_4 = closure_3;
+        const aPIError = new closure_130_0(closure_130_2[7]).APIError(closure_129_4);
         throw aPIError;
       } else if (arg0 === 1) {
         c6 = 3;
@@ -165,31 +150,35 @@ let closure_8 = async function _fetchLinkableGameOrganizations(arg0) {
       } else if (arg0 === 2) {
         c4 = 0;
         c6 = 3;
-        const obj6 = { value, done: true };
-        return obj6;
+        const obj7 = { value, done: true };
+        return obj7;
       } else {
-        const game_organizations = value.body.game_organizations;
+        body = value.body;
+        game_organizations = body.game_organizations;
+        application_config = body.application_config;
+        const obj8 = { type: "LINKABLE_GAME_ORGANIZATIONS_FETCH_SUCCESS", applicationId: closure_129_0, applicationConfig: application_config };
+        closure_130_1(closure_130_2[4]).dispatch(obj8);
         c4 = 0;
         c6 = 3;
-        const obj = { value: game_organizations.map(closure_130_0(closure_130_2[5]).linkableGameOrganizationFromServer), done: true };
+        const obj = { value: game_organizations.map(closure_130_0(closure_130_2[6]).linkableGameOrganizationFromServer), done: true };
         return obj;
       }
-    } catch (tmp26) {
-      closure_3 = tmp26;
+    } catch (tmp19) {
+      closure_3 = tmp19;
       if (tmp4 === c4) {
         c6 = tmp2;
-        throw tmp26;
+        throw tmp19;
       } else {
         c5 = tmp;
       }
     }
   }
 };
-let closure_9 = async function _linkGameOrganization(arg0) {
+let closure_8 = async function _linkGameOrganization(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp8 === 3) {
+  } else if (tmp7 === 3) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
@@ -211,17 +200,18 @@ let closure_9 = async function _linkGameOrganization(arg0) {
           return obj3;
         } else {
           closure_2 = tmp4;
-          closure_1 = tmp6;
+          closure_1 = tmp8;
           closure_129_0 = undefined;
           closure_129_1 = undefined;
           closure_129_2 = undefined;
           closure_129_3 = undefined;
           ({ guildId: closure_129_0, gameOrganizationId: closure_129_1, applicationId: closure_129_2, channelLinkChoices: closure_129_3 } = closure_0);
+          let body;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
-      } else if (1 === tmp9) {
+      } else if (1 === tmp8) {
         if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -231,57 +221,49 @@ let closure_9 = async function _linkGameOrganization(arg0) {
           return obj4;
         } else {
           c4 = 1;
-          const HTTP = closure_130_0(closure_130_2[4]).HTTP;
+          const HTTP = closure_130_0(closure_130_2[5]).HTTP;
           const request = { url: closure_130_5.GAME_ORGANIZATIONS, body: null, rejectWithError: true };
           const obj5 = { guild_id: closure_129_0, game_organization_id: closure_129_1, application_id: closure_129_2, channel_link_options: closure_129_3 };
           request.body = obj5;
           c5 = 4;
           c6 = 1;
-          const obj6 = { value: HTTP.put(request), done: false };
-          return obj6;
+          const obj7 = { value: HTTP.put(request), done: false };
+          return obj7;
         }
-      } else if (2 === tmp9) {
+      } else if (2 === tmp8) {
         c4 = 0;
-        closure_129_4 = closure_3;
-        const aPIError = new closure_130_0(closure_130_2[6]).APIError(closure_129_4);
+        closure_129_5 = closure_3;
+        const aPIError = new closure_130_0(closure_130_2[7]).APIError(closure_129_5);
         throw aPIError;
       } else {
-        if (3 === tmp9) {
+        if (3 === tmp8) {
           c4 = 0;
           c6 = 3;
-        } else if (4 === tmp9) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 0;
-            c6 = 3;
-            const obj7 = { value, done: true };
-            return obj7;
-          } else {
-            c4 = 2;
-            c5 = 5;
-            c6 = 1;
-            const obj8 = { value: closure_130_6(closure_129_0), done: false };
-            return obj8;
-          }
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
         } else if (arg0 !== 2) {
+          body = value.body;
+          c4 = 2;
+          const obj9 = { type: "GAME_ORGANIZATION_LINK_SUCCESS", gameOrganization: null, applicationConfig: null };
+          const obj6 = closure_130_1(closure_130_2[4]);
+          obj9.gameOrganization = closure_130_0(closure_130_2[6]).gameOrganizationFromServer(body.game_organization);
+          obj9.applicationConfig = body.application_config;
+          obj6.dispatch(obj9);
           c4 = 0;
+          const obj8 = closure_130_0(closure_130_2[6]);
         }
         c4 = 0;
         c6 = 3;
         const obj = { value, done: true };
         return obj;
       }
-    } catch (tmp26) {
-      closure_3 = tmp26;
+    } catch (tmp21) {
+      closure_3 = tmp21;
       if (tmp5 === c4) {
         c6 = tmp3;
-        throw tmp26;
-      } else if (tmp2 === tmp28) {
+        throw tmp21;
+      } else if (tmp2 === tmp23) {
         c5 = tmp;
       } else {
         c5 = tmp3;
@@ -289,12 +271,114 @@ let closure_9 = async function _linkGameOrganization(arg0) {
     }
   }
 };
+let closure_9 = async function _unlinkGameOrganization(arg0) {
+  if (c6 === 2) {
+    c6 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp7 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c6 = 2;
+      if (0 === c5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_2 = tmp3;
+          closure_1 = tmp5;
+          closure_129_0 = undefined;
+          closure_129_1 = undefined;
+          ({ gameOrganizationId: closure_129_0, applicationId: closure_129_1 } = closure_0);
+          c5 = 1;
+          c6 = 1;
+          return { value: "formatToPlainString", done: null };
+        }
+      } else if (1 === tmp8) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          c4 = 1;
+          const HTTP = closure_130_0(closure_130_2[5]).HTTP;
+          const request = { url: closure_130_5.GAME_ORGANIZATION_LINK(closure_129_0), query: null, rejectWithError: true };
+          const obj5 = { application_id: closure_129_1 };
+          request.query = obj5;
+          c5 = 3;
+          c6 = 1;
+          const obj6 = { value: HTTP.del(request), done: false };
+          return obj6;
+        }
+      } else if (2 === tmp8) {
+        c4 = 0;
+        closure_129_2 = closure_3;
+        const aPIError = new closure_130_0(closure_130_2[7]).APIError(closure_129_2);
+        throw aPIError;
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 0;
+        c6 = 3;
+        const obj = { value, done: true };
+        return obj;
+      } else {
+        c4 = 0;
+        c6 = 3;
+        return { value: "JSON", done: null };
+      }
+    } catch (tmp21) {
+      closure_3 = tmp21;
+      if (tmp4 === c4) {
+        c6 = tmp2;
+        throw tmp21;
+      } else {
+        c5 = tmp;
+      }
+    }
+  }
+};
 const Endpoints = fn(1071).Endpoints;
+const GameOrganizationApplicationConfigStore = fn(11520);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationActionCreators.tsx");
 
-export { fetchGameOrganization };
+export function fetchGameOrganization() {
+  const self = this;
+  const apply = closure_6.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
 export function fetchLinkableGameOrganizations() {
+  const self = this;
+  const apply = closure_7.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+export function linkGameOrganization() {
   const self = this;
   const apply = closure_8.apply;
   if (typeof apply === "unknown") {
@@ -304,7 +388,7 @@ export function fetchLinkableGameOrganizations() {
   }
   return applyArgumentsResult;
 }
-export function linkGameOrganization() {
+export function unlinkGameOrganization() {
   const self = this;
   const apply = closure_9.apply;
   if (typeof apply === "unknown") {

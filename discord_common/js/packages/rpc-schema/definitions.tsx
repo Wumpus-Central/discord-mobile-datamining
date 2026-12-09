@@ -1,22 +1,22 @@
-// === Module 16293: definitions ===
+// === Module 16320: definitions ===
 
-// Module 16293 (definitions)
+// Module 16320 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2150 */;
-import EntitlementTypes from "EntitlementTypes" /* 2178 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
-import ActivityTypes from "ActivityTypes" /* 5573 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5823 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5827 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7876 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10579 */;
-import ActivityPlatform from "ActivityPlatform" /* 14252 */;
-import ThermalStates from "ThermalStates" /* 16290 */;
-import SKUTypes from "SKUTypes" /* 16294 */;
-import discord_common_helpers from "discord_common/helpers" /* 16295 */;
-import contextMenuIcons from "contextMenuIcons" /* 16296 */;
-import Constants from "Constants" /* 12168 */;
+import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2151 */;
+import EntitlementTypes from "EntitlementTypes" /* 2179 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
+import ActivityTypes from "ActivityTypes" /* 5587 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5837 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7890 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10592 */;
+import ActivityPlatform from "ActivityPlatform" /* 14276 */;
+import ThermalStates from "ThermalStates" /* 16317 */;
+import SKUTypes from "SKUTypes" /* 16321 */;
+import discord_common_helpers from "discord_common/helpers" /* 16322 */;
+import contextMenuIcons from "contextMenuIcons" /* 16323 */;
+import Constants from "Constants" /* 12203 */;
 import size from "module_2" /* 2 */;
 
 function joiEnum(number, EmbeddedActivityOrientationLockState, arg2) {

@@ -1,6 +1,6 @@
-// === Module 5799: ChannelListUtils ===
+// === Module 5813: ChannelListUtils ===
 
-// Module 5799 (ChannelListUtils)
+// Module 5813 (ChannelListUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_sidebar/ChannelListUtils.tsx");

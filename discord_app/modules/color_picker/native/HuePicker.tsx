@@ -1,11 +1,11 @@
-// === Module 12400: HuePicker ===
+// === Module 12436: HuePicker ===
 
-// Module 12400 (HuePicker)
+// Module 12436 (HuePicker)
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12397 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12433 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = [0, 60, 120, 180, 240, 300, 360];
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { justifyContent: "center", alignItems: "center" }, containerFullWidth: { alignSelf: "stretch", overflow: "visible" }, slider: null, colorBar: null, colorBarFullWidth: null, colorBarInner: null, colorBarInnerFullWidth: null };
 let size = { left: 0, position: "absolute", borderColor: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, width: 24, height: 36, borderRadius: nativeDefault.radii.sm, borderWidth: 2 };
 obj2.slider = size;
@@ -57,17 +57,17 @@ export default function HuePicker(hue) {
     flag = false;
   }
   let tmp = closure_9();
-  const sharedValue = require("module_1658").useSharedValue(0);
+  const sharedValue = require("module_1659").useSharedValue(0);
   c5 = sharedValue;
-  let obj = require("module_1658");
-  const sharedValue1 = require("module_1658").useSharedValue(tmp.slider.height);
-  let obj2 = require("module_1658");
-  const sharedValue2 = require("module_1658").useSharedValue(tmp.colorBarInner.height);
-  let obj3 = require("module_1658");
-  const sharedValue3 = require("module_1658").useSharedValue(0);
+  let obj = require("module_1659");
+  const sharedValue1 = require("module_1659").useSharedValue(tmp.slider.height);
+  let obj2 = require("module_1659");
+  const sharedValue2 = require("module_1659").useSharedValue(tmp.colorBarInner.height);
+  let obj3 = require("module_1659");
+  const sharedValue3 = require("module_1659").useSharedValue(0);
   c6 = sharedValue3;
-  let obj4 = require("module_1658");
-  items = [closure_10, hue, require("ColorPickerUtils").normalizeValue, sharedValue3, onPanUpdate, require("module_1711").scheduleOnRN];
+  let obj4 = require("module_1659");
+  items = [closure_10, hue, require("ColorPickerUtils").normalizeValue, sharedValue3, onPanUpdate, require("module_1712").scheduleOnRN];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -90,7 +90,7 @@ export default function HuePicker(hue) {
   HuePickerTsx1.__workletHash = 2888417885837;
   HuePickerTsx1.__initData = tmp8;
   obj6.onBegin = HuePickerTsx1;
-  const items2 = [closure_11, hue, require("ColorPickerUtils").normalizeValue, sharedValue3, onPanUpdate, require("module_1711").scheduleOnRN];
+  const items2 = [closure_11, hue, require("ColorPickerUtils").normalizeValue, sharedValue3, onPanUpdate, require("module_1712").scheduleOnRN];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -112,7 +112,7 @@ export default function HuePicker(hue) {
   HuePickerTsx2.__workletHash = 1340523300494;
   HuePickerTsx2.__initData = tmp14;
   obj6.onUpdate = HuePickerTsx2;
-  const items4 = [closure_12, onPanFinalize, require("module_1711").scheduleOnRN];
+  const items4 = [closure_12, onPanFinalize, require("module_1712").scheduleOnRN];
   _require = undefined;
   importDefault = undefined;
   [tmp20, tmp21, tmp22] = items4;
@@ -172,7 +172,7 @@ export default function HuePicker(hue) {
   HuePickerTsx4.__workletHash = 9466436421270;
   HuePickerTsx4.__initData = tmp25;
   const items9 = [sharedValue];
-  const animatedStyle = require("module_1658").useAnimatedStyle(HuePickerTsx4);
+  const animatedStyle = require("module_1659").useAnimatedStyle(HuePickerTsx4);
   const items10 = [sharedValue3];
   const callback = obj7.useCallback((nativeEvent) => {
     const result = _undefined4.set(nativeEvent.nativeEvent.layout.width);
@@ -203,7 +203,7 @@ export default function HuePicker(hue) {
       num = num2;
     }
     if (null != num) {
-      items = [closure_14, c0, ColorPickerUtils.normalizeValue, num, c1, _mod1711.scheduleOnRN, c2];
+      items = [closure_14, c0, ColorPickerUtils.normalizeValue, num, c1, _mod1712.scheduleOnRN, c2];
       c0 = undefined;
       c1 = undefined;
       c2 = undefined;
@@ -229,10 +229,10 @@ export default function HuePicker(hue) {
       HuePickerTsx5.__closure = items1;
       HuePickerTsx5.__workletHash = 9734408359925;
       HuePickerTsx5.__initData = tmp;
-      _mod1711.scheduleOnUI(HuePickerTsx5);
+      _mod1712.scheduleOnUI(HuePickerTsx5);
     }
   }, items11);
-  const tmp2Result = require("module_1658");
+  const tmp2Result = require("module_1659");
   const items12 = [closure_15, sharedValue1, sharedValue2, flag, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -263,7 +263,7 @@ export default function HuePicker(hue) {
   HuePickerTsx6.__closure = items13;
   HuePickerTsx6.__workletHash = 10850743188842;
   HuePickerTsx6.__initData = tmp38;
-  const animatedStyle1 = require("module_1658").useAnimatedStyle(HuePickerTsx6);
+  const animatedStyle1 = require("module_1659").useAnimatedStyle(HuePickerTsx6);
   const items14 = [tmp.container, , , ];
   let containerFullWidth = flag;
   if (flag) {
@@ -277,7 +277,7 @@ export default function HuePicker(hue) {
   const obj10 = { colors: memo, start: { x: 0, y: 0.5 }, end: { x: 1, y: 0.5 }, style: null, children: null };
   const items15 = [tmp.colorBar, ];
   let colorBarFullWidth = flag;
-  const tmp2Result2 = require("module_1658");
+  const tmp2Result2 = require("module_1659");
   if (flag) {
     colorBarFullWidth = tmp.colorBarFullWidth;
   }
@@ -304,7 +304,7 @@ export default function HuePicker(hue) {
   const obj12 = { onLayout: callback, pointerEvents: "box-none", style: null };
   const items18 = [tmp.slider, sliderStyle, animatedStyle];
   obj12.style = items18;
-  items17[1] = c6(_modDef1658.View, obj12);
+  items17[1] = c6(_modDef1659.View, obj12);
   obj8.children = items17;
-  return closure_7(_modDef1658.View, obj8);
+  return closure_7(_modDef1659.View, obj8);
 };

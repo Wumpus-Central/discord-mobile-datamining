@@ -1,12 +1,12 @@
-// === Module 18278: openFavoritesGuildCategorySettingsModal ===
+// === Module 18302: openFavoritesGuildCategorySettingsModal ===
 
-// Module 18278 (openFavoritesGuildCategorySettingsModal)
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+// Module 18302 (openFavoritesGuildCategorySettingsModal)
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/favorites/native/modal/openFavoritesGuildCategorySettingsModal.tsx");
 
 export default function openFavoritesGuildCategorySettingsModal(categoryId) {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18279, dependencyMap.paths), { categoryId });
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18303, dependencyMap.paths), { categoryId });
 };

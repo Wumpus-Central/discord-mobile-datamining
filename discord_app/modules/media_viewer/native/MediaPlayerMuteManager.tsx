@@ -1,6 +1,6 @@
-// === Module 8850: MediaPlayerMuteManager ===
+// === Module 8866: MediaPlayerMuteManager ===
 
-// Module 8850 (MediaPlayerMuteManager)
+// Module 8866 (MediaPlayerMuteManager)
 import get_ActivityIndicator from "module_17" /* 17 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -10,7 +10,7 @@ const useMediaPlayerMutedStore = module_560.create(() => ({ isMuted: false }));
 const nativeEventEmitter = new NativeEventEmitter(NativeModules.MediaPlayerManager);
 class MediaPlayerMuteManager {
   constructor() {
-    return Object.assign({ muteSubscription: "isArray" });
+    return Object.assign({ muteSubscription: "guild" });
   }
 }
 const prototype = MediaPlayerMuteManager.prototype;
@@ -30,5 +30,5 @@ prototype["terminate"] = function terminate() {
 };
 const result = size.fileFinishedImporting("modules/media_viewer/native/MediaPlayerMuteManager.tsx");
 
-export default Object.assign({ muteSubscription: "isArray" });
+export default Object.assign({ muteSubscription: "guild" });
 export { useMediaPlayerMutedStore };

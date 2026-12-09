@@ -1,19 +1,19 @@
-// === Module 15625: PrivateChannelRecipientsInviteStore ===
+// === Module 15654: PrivateChannelRecipientsInviteStore ===
 
-// Module 15625 (PrivateChannelRecipientsInviteStore)
+// Module 15654 (PrivateChannelRecipientsInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StringUtils from "StringUtils" /* 2158 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8966 */;
-import ExperimentStore from "ExperimentStore" /* 5609 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8570 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import ConsentStore from "ConsentStore" /* 5861 */;
-import FrecencyStore from "FrecencyStore" /* 6116 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import StringUtils from "StringUtils" /* 2159 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8982 */;
+import ExperimentStore from "ExperimentStore" /* 5623 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8585 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import ConsentStore from "ConsentStore" /* 5875 */;
+import FrecencyStore from "FrecencyStore" /* 6130 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -219,7 +219,7 @@ function handleActionSheetDismiss(key) {
 function performQueryOnAffinityChange() {
   return false;
 }
-const PrivateChannelRecord = fn(5042).PrivateChannelRecord;
+const PrivateChannelRecord = fn(5057).PrivateChannelRecord;
 const Constants = fn(1071);
 ({ NEW_GROUP_DM_POPOUT_ID: closure_14, Consents } = Constants);
 let c15 = false;

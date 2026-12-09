@@ -1,6 +1,6 @@
-// === Module 5990: Constants ===
+// === Module 6004: Constants ===
 
-// Module 5990 (Constants)
+// Module 6004 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gplay/native/Constants.tsx");

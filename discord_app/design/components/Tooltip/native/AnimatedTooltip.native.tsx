@@ -1,11 +1,11 @@
-// === Module 8689: AnimatedTooltip ===
+// === Module 8705: AnimatedTooltip ===
 
-// Module 8689 (AnimatedTooltip)
-import _modDef1658 from "module_1658" /* 1658 */;
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5203 */;
-import Tooltip from "Tooltip" /* 8690 */;
-import TooltipConstants from "TooltipConstants" /* 8692 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8693 */;
+// Module 8705 (AnimatedTooltip)
+import _modDef1659 from "module_1659" /* 1659 */;
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5218 */;
+import Tooltip from "Tooltip" /* 8706 */;
+import TooltipConstants from "TooltipConstants" /* 8708 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8709 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -23,7 +23,7 @@ function renderTooltipItem(arg0, arg1) {
     tmpResult = jsx(Tooltip.Tooltip, {});
   }
   obj.children = tmpResult;
-  return jsx(_modDef1658.View, { style: null, pointerEvents: "box-none", children: null });
+  return jsx(_modDef1659.View, { style: null, pointerEvents: "box-none", children: null });
 }
 const size = fn(2);
 let result = size.fileFinishedImporting("design/components/Tooltip/native/AnimatedTooltip.native.tsx");

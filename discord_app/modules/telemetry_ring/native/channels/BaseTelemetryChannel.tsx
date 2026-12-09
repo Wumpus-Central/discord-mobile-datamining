@@ -1,6 +1,6 @@
-// === Module 2130: BaseTelemetryChannel ===
+// === Module 2131: BaseTelemetryChannel ===
 
-// Module 2130 (BaseTelemetryChannel)
+// Module 2131 (BaseTelemetryChannel)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/telemetry_ring/native/channels/BaseTelemetryChannel.tsx");

@@ -1,20 +1,20 @@
-// === Module 13160: ChatFloatingNavButton ===
+// === Module 13185: ChatFloatingNavButton ===
 
-// Module 13160 (ChatFloatingNavButton)
+// Module 13185 (ChatFloatingNavButton)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5702 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import springPresets from "springPresets" /* 5728 */;
-import FastImageDefault from "FastImage" /* 5907 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import useToken from "useToken" /* 5716 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import springPresets from "springPresets" /* 5742 */;
+import FastImageDefault from "FastImage" /* 5921 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { pill: null, icon: null };
 let size = { height: nativeDefault.modules.mobile.JUMP_TO_PRESENT_BUTTON_SIZE, width: nativeDefault.modules.mobile.JUMP_TO_PRESENT_BUTTON_SIZE, borderRadius: nativeDefault.modules.button.BORDER_RADIUS, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_PILL_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_MUTED, alignItems: "center", justifyContent: "center", overflow: "hidden" };
 obj2.pill = size;
@@ -28,11 +28,11 @@ let result = size.fileFinishedImporting("modules/chat_input/native/ChatFloatingN
 export default function ChatFloatingNavButton(arg0) {
   ({ accessibilityLabel, icon, onPress } = arg0);
   const tmp = closure_6();
-  const sharedValue = _mod1658.useSharedValue(0);
+  const sharedValue = _mod1659.useSharedValue(0);
   const token = useToken.useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND);
   const token1 = useToken.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
   const token2 = useToken.useToken(nativeDefault.colors.CHAT_INPUT_ICON_DEFAULT_TINT);
-  items = [closure_7, spring_spring.withSpring, _mod1658.interpolateColor, sharedValue, token, token1, springPresets.ON_PRESS_SPRING];
+  items = [closure_7, spring_spring.withSpring, _mod1659.interpolateColor, sharedValue, token, token1, springPresets.ON_PRESS_SPRING];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -55,7 +55,7 @@ export default function ChatFloatingNavButton(arg0) {
   ChatFloatingNavButtonTsx1.__workletHash = 13689460805797;
   ChatFloatingNavButtonTsx1.__initData = tmp8;
   const items2 = [sharedValue];
-  const animatedStyle = _mod1658.useAnimatedStyle(ChatFloatingNavButtonTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(ChatFloatingNavButtonTsx1);
   const items3 = [sharedValue];
   const callback = noop.useCallback(() => {
     const result = _undefined.set(1);
@@ -77,7 +77,7 @@ export default function ChatFloatingNavButton(arg0) {
   const items5 = [tmp.icon, { tintColor: token2 }];
   obj8.style = items5;
   obj7.children = jsx(FastImageDefault, { source: icon, style: null });
-  obj6.children = jsx(_modDef1658.View, { style: null, children: null });
+  obj6.children = jsx(_modDef1659.View, { style: null, children: null });
   return <Pressable accessibilityRole="button" accessibilityLabel={accessibilityLabel} onPress={onPress} onPressIn={callback} onPressOut={noop.useCallback(() => {
     const result = _undefined.set(0);
   }, items3)}>{null}</Pressable>;

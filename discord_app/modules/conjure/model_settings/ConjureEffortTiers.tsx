@@ -1,16 +1,16 @@
-// === Module 19012: ConjureEffortTiers ===
+// === Module 19063: ConjureEffortTiers ===
 
-// Module 19012 (ConjureEffortTiers)
+// Module 19063 (ConjureEffortTiers)
 import util from "util" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 19013 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 19064 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;
 let closure_3 = ["thinking"];
 let closure_4 = ["fast"];
-let obj = { simple: _modDef4340.Mqb8mc, balanced: _modDef4340.zCZfA6, complex: _modDef4340["8l2atm"] };
-const CONJURE_MODEL_TIERS = fn(19014).CONJURE_MODEL_TIERS;
+let obj = { simple: _modDef4345.Mqb8mc, balanced: _modDef4345.zCZfA6, complex: _modDef4345["8l2atm"] };
+const CONJURE_MODEL_TIERS = fn(19065).CONJURE_MODEL_TIERS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureEffortTiers.tsx");
 
@@ -120,7 +120,7 @@ export function conjureTierStopLabel(value) {
   if ("complex" === value) {
     const intl2 = util.intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + stringResult + ", " + intl2.string(_modDef4340["17yEQw"]);
+    combined = "" + stringResult + ", " + intl2.string(_modDef4345["17yEQw"]);
   }
   return combined;
 }

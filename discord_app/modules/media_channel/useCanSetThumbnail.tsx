@@ -1,7 +1,7 @@
-// === Module 11429: useCanSetThumbnail ===
+// === Module 11448: useCanSetThumbnail ===
 
-// Module 11429 (useCanSetThumbnail)
-import ChannelStore from "ChannelStore" /* 5038 */;
+// Module 11448 (useCanSetThumbnail)
+import ChannelStore from "ChannelStore" /* 5053 */;
 
 const require = globalThis.__r;
 

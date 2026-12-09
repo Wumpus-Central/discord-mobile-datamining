@@ -1,6 +1,6 @@
-// === Module 6687: AttachmentUrlConstants ===
+// === Module 6701: AttachmentUrlConstants ===
 
-// Module 6687 (AttachmentUrlConstants)
+// Module 6701 (AttachmentUrlConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/AttachmentUrlConstants.tsx");

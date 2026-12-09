@@ -1,7 +1,7 @@
-// === Module 18940: useConjurePublishRemix ===
+// === Module 18990: useConjurePublishRemix ===
 
-// Module 18940 (useConjurePublishRemix)
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 13818 */;
+// Module 18990 (useConjurePublishRemix)
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 13842 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ export default function useConjurePublishRemix(arg0) {
   let canChange = tmp.canChange;
   const changeMode = tmp.changeMode;
   items = [value, mode, canChange, changeMode];
-  const obj = { options: tmp.options, value: null, setValue: null, canChange: null, save: null };
+  const obj = { options: tmp.options, value: null, setValue: null, canChange: null, loading: null, loadFailed: null, reload: null, save: null };
   const callback = noop.useCallback(() => {
     if (null != first) {
       if (first !== mode) {
@@ -35,6 +35,9 @@ export default function useConjurePublishRemix(arg0) {
     canChange = !tmp.changing;
   }
   obj.canChange = canChange;
+  obj.loading = null != tmp.project && null == mode && !tmp.loadFailed;
+  obj.loadFailed = tmp.loadFailed && null == mode;
+  obj.reload = tmp.reload;
   obj.save = callback;
   return obj;
 };

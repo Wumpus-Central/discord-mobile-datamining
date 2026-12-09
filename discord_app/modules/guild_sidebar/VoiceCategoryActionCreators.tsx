@@ -1,6 +1,6 @@
-// === Module 18357: VoiceCategoryActionCreators ===
+// === Module 18381: VoiceCategoryActionCreators ===
 
-// Module 18357 (VoiceCategoryActionCreators)
+// Module 18381 (VoiceCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

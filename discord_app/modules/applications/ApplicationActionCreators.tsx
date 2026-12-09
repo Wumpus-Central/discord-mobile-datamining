@@ -1,10 +1,10 @@
-// === Module 7614: ApplicationActionCreators ===
+// === Module 7628: ApplicationActionCreators ===
 
-// Module 7614 (ApplicationActionCreators)
+// Module 7628 (ApplicationActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7615 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7629 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
 let obj4 = fn;
@@ -57,7 +57,7 @@ let closure_11 = async function _fetchApplication(arg0) {
           closure_131_3 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

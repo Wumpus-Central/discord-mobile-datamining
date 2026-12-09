@@ -1,29 +1,29 @@
-// === Module 10415: NativeGiftContext ===
+// === Module 10428: NativeGiftContext ===
 
-// Module 10415 (NativeGiftContext)
+// Module 10428 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import BillingUtils from "BillingUtils" /* 5000 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
-import ContextUtilsDefault from "ContextUtils" /* 5984 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10227 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10435 */;
+import BillingUtils from "BillingUtils" /* 5016 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
+import ContextUtilsDefault from "ContextUtils" /* 5998 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10241 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10448 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8838 */;
-import PromotionsStore from "PromotionsStore" /* 9567 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10416 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8854 */;
+import PromotionsStore from "PromotionsStore" /* 9583 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10429 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-fn(5990).GPlayBillingResult;
+fn(6004).GPlayBillingResult;
 const PremiumConstants = fn(1391);
 ({ PremiumTypes: closure_12, SubscriptionIntervalTypes: map1, SubscriptionPlanInfo: closure_14 } = PremiumConstants);
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -274,7 +274,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     closure_130_10 = tmp5;
     closure_130_11 = tmp9;
     closure_130_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "defineProperty", giftInfo: "bikini" };
+    let obj6 = { orderId: "Array", planId: "formatToPlainString", planSelection: "defineProperty", giftInfo: "app" };
     let obj7 = { premiumType, planInterval: first1 };
     obj6.planSelection = obj7;
     closure_130_13 = obj.useRef(obj6);
@@ -957,10 +957,10 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
         obj7.title = intl.string(closure_0(1113).t.R0RpRX);
         const intl2 = closure_0(1113).intl;
         obj7.body = intl2.string(closure_0(1113).t.CKsXk3);
-        tmp3(5619).show(obj7);
+        tmp3(5633).show(obj7);
         closure_129_2();
         c4 = 3;
-        tmp3(5619);
+        tmp3(5633);
       } else if (arg0 === 1) {
         c4 = 3;
         throw value;
@@ -1104,7 +1104,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                             closure_1 = closure_1_29;
                             c6 = 2;
                             c7 = 1;
-                            return { value: closure_2_0(5985).cancelOrderSigning(closure_2_1), done: false };
+                            return { value: closure_2_0(5999).cancelOrderSigning(closure_2_1), done: false };
                           }
                         }
                       }
@@ -1116,9 +1116,9 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                       closure_130_0 = closure_5;
                       const obj8 = { tags: { source: "NativeGiftContext_cancelOrderSigning" }, extra: null };
                       obj8.extra = { skuId, orderId: closure_131_1 };
-                      const result = closure_2_0(5000).captureBillingException(closure_130_0, obj8);
+                      const result = closure_2_0(5016).captureBillingException(closure_130_0, obj8);
                       logger.error("Failed to cancel order signing", { error: closure_130_0, skuId, orderId: closure_131_1 });
-                      closure_2_0(5000);
+                      closure_2_0(5016);
                     } else if (arg0 === 1) {
                       c7 = 3;
                       throw value;

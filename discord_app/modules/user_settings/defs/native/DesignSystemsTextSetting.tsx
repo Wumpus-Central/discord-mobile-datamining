@@ -1,9 +1,9 @@
-// === Module 17852: DesignSystemsTextSetting ===
+// === Module 17874: DesignSystemsTextSetting ===
 
-// Module 17852 (DesignSystemsTextSetting)
+// Module 17874 (DesignSystemsTextSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

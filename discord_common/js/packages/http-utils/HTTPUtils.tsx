@@ -581,15 +581,15 @@ function parseRetryAfter(retry_after, retry_after) {
     }
   }
 }
-function getRateLimitFloorMs(retry_after, retry_after) {
+function getRateLimitFloorMs(headers, body) {
   let prop;
-  if (retry_after != null) {
-    prop = retry_after["retry-after"];
+  if (headers != null) {
+    prop = headers["retry-after"];
   }
   if (prop == null) {
     let prop1;
-    if (retry_after != null) {
-      prop1 = retry_after["Retry-After"];
+    if (headers != null) {
+      prop1 = headers["Retry-After"];
     }
     prop = prop1;
   }
@@ -602,9 +602,9 @@ function getRateLimitFloorMs(retry_after, retry_after) {
     }
     return 1000 * num2;
   }
-  if (null != retry_after) {
-    if (typeof retry_after === "object") {
-      retry_after = retry_after.retry_after;
+  if (null != body) {
+    if (typeof body === "object") {
+      const retry_after = body.retry_after;
       if (typeof retry_after === "number") {
         const _Number2 = Number;
         if (Number.isFinite(retry_after)) {

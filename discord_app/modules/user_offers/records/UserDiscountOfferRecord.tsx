@@ -1,8 +1,8 @@
-// === Module 8563: UserDiscountOfferRecord ===
+// === Module 8578: UserDiscountOfferRecord ===
 
-// Module 8563 (UserDiscountOfferRecord)
+// Module 8578 (UserDiscountOfferRecord)
 import Record from "Record" /* 1409 */;
-import DiscountRecord from "DiscountRecord" /* 6007 */;
+import DiscountRecord from "DiscountRecord" /* 6021 */;
 
 let UserDiscountOfferRecord;
 class UserDiscountOfferRecord extends tmp2 {

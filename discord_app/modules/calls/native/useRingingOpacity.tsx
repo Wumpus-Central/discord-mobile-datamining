@@ -1,16 +1,16 @@
-// === Module 18681: useRingingOpacity ===
+// === Module 18710: useRingingOpacity ===
 
-// Module 18681 (useRingingOpacity)
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
+// Module 18710 (useRingingOpacity)
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 let obj = { duration: 1000, easing: null };
-const Easing = fn(1658).Easing;
-obj.easing = Easing.inOut(fn(1658).Easing.ease);
+const Easing = fn(1659).Easing;
+obj.easing = Easing.inOut(fn(1659).Easing.ease);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/calls/native/useRingingOpacity.tsx");
 
@@ -32,18 +32,18 @@ export default function useRingingOpacity(arg0) {
   if (num3 === undefined) {
     num3 = 1000;
   }
-  const sharedValue = require("module_1658").useSharedValue(num);
+  const sharedValue = require("module_1659").useSharedValue(num);
   items = [sharedValue, arg0, num, num2, num3];
   const effect = num2.useEffect(() => {
     if (closure_0) {
       const result = sharedValue.set(num);
       const withTimingResult = timing_timing.withTiming(num2, obj);
       const withTimingResult1 = timing_timing.withTiming(num, obj);
-      const obj5 = _mod1658;
-      const withRepeatResult = obj5.withRepeat(_mod1658.withSequence(withTimingResult, withTimingResult1), -1);
-      const result1 = sharedValue.set(_mod1658.withDelay(num3, withRepeatResult));
+      const obj5 = _mod1659;
+      const withRepeatResult = obj5.withRepeat(_mod1659.withSequence(withTimingResult, withTimingResult1), -1);
+      const result1 = sharedValue.set(_mod1659.withDelay(num3, withRepeatResult));
     } else {
-      obj = _mod1658;
+      obj = _mod1659;
       obj.cancelAnimation(sharedValue);
       if (0.1 !== 0.1) {
         const result2 = sharedValue.set(timing_timing.withTiming(tmp4, obj));

@@ -1,9 +1,9 @@
-// === Module 18927: useConjurePublishButton ===
+// === Module 18975: useConjurePublishButton ===
 
-// Module 18927 (useConjurePublishButton)
+// Module 18975 (useConjurePublishButton)
 import util from "util" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10777 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10791 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
   obj.variant = str3;
   if (tmp5) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef4340.kAfbEN);
+    let stringResult = intl2.string(_modDef4345.kAfbEN);
   } else {
     stringResult = undefined;
     if (tmp4 != null) {
@@ -41,7 +41,7 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
     }
     if (stringResult == null) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef4340["120EFN"]);
+      stringResult = intl.string(_modDef4345["120EFN"]);
     }
   }
   obj.text = stringResult;
@@ -54,14 +54,21 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
     str4 = str6;
   }
   obj.indicator = str4;
-  let stringResult1 = null;
-  if ("auto_synced" === str) {
-    const intl3 = util.intl;
-    stringResult1 = intl3.string(_modDef4340.W4LzCY);
+  let failure;
+  if (tmp4 != null) {
+    failure = tmp4.failure;
   }
-  obj.hint = stringResult1;
-  let tmp11 = null != tmp4;
-  if (tmp11) {
+  if (failure == null) {
+    let stringResult1 = null;
+    if ("auto_synced" === str) {
+      const intl3 = util.intl;
+      stringResult1 = intl3.string(_modDef4345.W4LzCY);
+    }
+    failure = stringResult1;
+  }
+  obj.hint = failure;
+  let tmp12 = null != tmp4;
+  if (tmp12) {
     let isUpdate = tmp4.isUpdate;
     if (!isUpdate) {
       const status = tmp4.status;
@@ -71,8 +78,8 @@ export default function useConjurePublishButton(arg0, guildId, busy, platform) {
       }
       isUpdate = "not_live" === publishState;
     }
-    tmp11 = isUpdate;
+    tmp12 = isUpdate;
   }
-  obj.pendingChanges = tmp11;
+  obj.pendingChanges = tmp12;
   return obj;
 };

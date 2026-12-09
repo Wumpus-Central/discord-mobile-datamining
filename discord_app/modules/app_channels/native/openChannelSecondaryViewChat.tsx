@@ -1,9 +1,9 @@
-// === Module 9046: openChannelSecondaryViewChat ===
+// === Module 9062: openChannelSecondaryViewChat ===
 
-// Module 9046 (openChannelSecondaryViewChat)
+// Module 9062 (openChannelSecondaryViewChat)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
-import MessageManagerDefault from "MessageManager" /* 8983 */;
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
+import MessageManagerDefault from "MessageManager" /* 8999 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -68,11 +68,11 @@ export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
   const effect = noop.useEffect(() => {
     function handleFrameDeepLinkQueued(channelId) {
       if (channelId.channelId === handleFrameDeepLinkQueued) {
-        const rootNavigationRef = handleFrameDeepLinkQueued(5366).getRootNavigationRef();
+        const rootNavigationRef = handleFrameDeepLinkQueued(5380).getRootNavigationRef();
         handleFrameDeepLinkQueued = tmp;
-        const obj2 = handleFrameDeepLinkQueued(5366);
+        const obj2 = handleFrameDeepLinkQueued(5380);
         const tmp6 = handleFrameDeepLinkQueued;
-        const rootNavigationRef1 = handleFrameDeepLinkQueued(5366).getRootNavigationRef();
+        const rootNavigationRef1 = handleFrameDeepLinkQueued(5380).getRootNavigationRef();
         let num = -1;
         if (null != rootNavigationRef1) {
           num = -1;
@@ -92,13 +92,13 @@ export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
           if (-1 !== num) {
             const rootState = rootNavigationRef.getRootState();
             const obj = {};
-            const StackActions = tmp6(1506).StackActions;
+            const StackActions = tmp6(1507).StackActions;
             const merged = Object.assign(StackActions.pop(rootState.routes.length - num));
             obj.target = rootState.key;
             rootNavigationRef.dispatch(obj);
           }
         }
-        const obj4 = handleFrameDeepLinkQueued(5366);
+        const obj4 = handleFrameDeepLinkQueued(5380);
       }
     }
     if (null != handleFrameDeepLinkQueued) {

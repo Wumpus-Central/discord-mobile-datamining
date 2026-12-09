@@ -1,9 +1,9 @@
-// === Module 7764: ConjureCreateErrors ===
+// === Module 7781: ConjureCreateErrors ===
 
-// Module 7764 (ConjureCreateErrors)
+// Module 7781 (ConjureCreateErrors)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
+import _modDef4345 from "module_4345" /* 4345 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;
@@ -62,12 +62,12 @@ export function getConjureCreateErrorMessage(reason) {
   }
   if ("project_limit" === str) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4340["lh+h/p"]);
+    return intl3.string(_modDef4345["lh+h/p"]);
   } else if ("rate_limited" === str) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4340.zBENJU);
+    return intl2.string(_modDef4345.zBENJU);
   } else {
     const intl = util.intl;
-    return intl.string(_modDef4340["9m86fn"]);
+    return intl.string(_modDef4345["9m86fn"]);
   }
 }

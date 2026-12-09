@@ -1,14 +1,14 @@
-// === Module 17596: AppIconRow ===
+// === Module 17618: AppIconRow ===
 
-// Module 17596 (AppIconRow)
+// Module 17618 (AppIconRow)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AppIconTypes from "AppIconTypes" /* 5215 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5251 */;
-import TableRow from "TableRow" /* 6803 */;
-import FormRadio from "FormRadio" /* 6896 */;
-import AppIconDefault from "AppIcon" /* 17060 */;
+import AppIconTypes from "AppIconTypes" /* 5230 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5265 */;
+import TableRow from "TableRow" /* 6817 */;
+import FormRadio from "FormRadio" /* 6910 */;
+import AppIconDefault from "AppIcon" /* 17435 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -38,7 +38,7 @@ const items = [
     return intl.string(util.t.RnMLvl);
   }
 ];
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { icon: { borderRadius: nativeDefault.radii.md } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

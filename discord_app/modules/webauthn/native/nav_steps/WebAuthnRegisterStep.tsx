@@ -1,10 +1,10 @@
-// === Module 16721: WebAuthnRegisterStep ===
+// === Module 16756: WebAuthnRegisterStep ===
 
-// Module 16721 (WebAuthnRegisterStep)
+// Module 16756 (WebAuthnRegisterStep)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7276 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7290 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -42,7 +42,7 @@ get_ActivityIndicator = fn(17);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { scrollContent: { flexGrow: 1 }, flexContainer: { flexGrow: 1, flexDirection: "column", alignItems: "stretch", justifyContent: "space-between", marginLeft: 16, marginRight: 16, marginTop: 16 }, centerFlex: { display: "flex", alignItems: "center" }, margin: { marginTop: 16, textAlign: "center" }, radioItem: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.md } };
 let closure_10 = createStyles.createStyles(obj2);
 let obj4 = { PASSKEY_CREDENTIAL_MANAGER: 0, [0]: "PASSKEY_CREDENTIAL_MANAGER", PASSKEY_DEVICE: 1, [1]: "PASSKEY_DEVICE", OTHER_AND_ANDROID_NONDISCOVERABLE: 2, [2]: "OTHER_AND_ANDROID_NONDISCOVERABLE" };
@@ -52,9 +52,9 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/webauthn/native/nav_steps/WebAuthnRegisterStep.tsx");
 
 export default function WebAuthnRegisterStep() {
-  navigation = navigation(1505).useNavigation();
+  navigation = navigation(1506).useNavigation();
   const tmp4 = closure_10();
-  const obj = navigation(1505);
+  const obj = navigation(1506);
   const tmp5 = authenticatorSelection;
   [tmp7, tmp8] = authenticatorSelection(onRegisterSuccess.useState(false), 2);
   importDefault = tmp8;
@@ -73,11 +73,11 @@ export default function WebAuthnRegisterStep() {
   const items2 = [onRegisterSuccess, tmp11, tmp8];
   closure_6 = obj2.useMemo(() => ({ onRegisterSuccess, setError, setRegistering }), items2);
   const obj3 = navigation(1381);
-  const announceError = navigation(16722).useAnnounceError(tmp10);
+  const announceError = navigation(16757).useAnnounceError(tmp10);
   obj4 = { contentContainerStyle: tmp4.scrollContent, alwaysBounceVertical: false, children: null };
   const rect = { bottom: true, left: true, right: true, style: tmp4.flexContainer, children: null };
   obj5 = { style: tmp4.centerFlex, children: null };
-  const items3 = [closure_8(navigation(16723).KeyImage, {}), , ];
+  const items3 = [closure_8(navigation(16758).KeyImage, {}), , ];
   const obj6 = { style: tmp4.margin, variant: "body-md/normal", children: null };
   const intl = tmp(1113).intl;
   const string = intl.string;
@@ -88,11 +88,11 @@ export default function WebAuthnRegisterStep() {
     stringResult = string(t.Lh5vTW);
   }
   obj6.children = stringResult;
-  items3[1] = closure_8(navigation(5711).Text, obj6);
+  items3[1] = closure_8(navigation(5725).Text, obj6);
   let tmp17Result = "" !== tmp10;
   if (tmp17Result) {
     const obj7 = { variant: "body-md/normal", color: "text-feedback-critical", children: tmp10 };
-    tmp17Result = closure_8(tmp(5711).Text, obj7);
+    tmp17Result = closure_8(tmp(5725).Text, obj7);
   }
   items3[2] = tmp17Result;
   obj5.children = items3;
@@ -112,7 +112,7 @@ export default function WebAuthnRegisterStep() {
     string2Result = string2(t2.oibaQa);
   }
   const obj9 = {
-    children: closure_8(navigation(5725).Button, {
+    children: closure_8(navigation(5739).Button, {
       text: string2Result,
       disabled: tmp7,
       loading: tmp7,
@@ -122,8 +122,8 @@ export default function WebAuthnRegisterStep() {
       size: "lg"
     })
   };
-  items4[2] = closure_8(navigation(6041).ButtonGroup, obj9);
+  items4[2] = closure_8(navigation(6055).ButtonGroup, obj9);
   rect.children = items4;
-  obj4.children = closure_9(navigation(7571).SafeAreaPaddingView, rect);
+  obj4.children = closure_9(navigation(7585).SafeAreaPaddingView, rect);
   return closure_8(closure_5, obj4);
 };

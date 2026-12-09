@@ -1,11 +1,11 @@
-// === Module 20560: openGuildSettingsRemoveAppAlert ===
+// === Module 20619: openGuildSettingsRemoveAppAlert ===
 
-// Module 20560 (openGuildSettingsRemoveAppAlert)
-import useAlertStore from "useAlertStore" /* 5633 */;
+// Module 20619 (openGuildSettingsRemoveAppAlert)
+import useAlertStore from "useAlertStore" /* 5647 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
 
 require = fn;
 function RemoveAppAlert(guildId) {

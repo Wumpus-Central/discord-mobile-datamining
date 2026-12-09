@@ -1,6 +1,6 @@
-// === Module 6820: BadgeShared ===
+// === Module 6834: BadgeShared ===
 
-// Module 6820 (BadgeShared)
+// Module 6834 (BadgeShared)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Badge/shared/BadgeShared.tsx");

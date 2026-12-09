@@ -1,11 +1,11 @@
-// === Module 16475: HexagonCampaignAnalytics ===
+// === Module 16505: HexagonCampaignAnalytics ===
 
-// Module 16475 (HexagonCampaignAnalytics)
+// Module 16505 (HexagonCampaignAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AdCreativeType from "AdCreativeType" /* 6062 */;
-import AnalyticsActions from "AnalyticsActions" /* 9673 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9684 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9690 */;
+import AdCreativeType from "AdCreativeType" /* 6076 */;
+import AnalyticsActions from "AnalyticsActions" /* 9689 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9700 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9706 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,29 +15,89 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
   c6 = 0;
   c7 = 0;
   let iter = (async (arg0) => {
-    const tmp22 = closure_131_0(closure_131_2[4]);
-    closure_5 = tmp22;
-    trackAdContentEvent = tmp22.trackAdContentEvent;
-    obj5 = { adContentId: closure_131_5, adCreativeType: closure_131_0(closure_131_2[5]).AdCreativeType.QUEST_HOME_HERO, event: closure_131_7.QUEST_CONTENT_CLICKED };
-    await closure_131_0(closure_131_2[4]).getCommonClickEventProperties({ questContent: closure_132_0, questContentCTA: closure_132_1 });
-    obj5.properties = value;
-    obj5.sourceQuestContent = closure_132_2;
-    trackAdContentEvent(obj5);
-    await "JSON";
-    closure_4 = tmp2;
-    content = content.content;
-    closure_132_0 = content;
-    ({ questContentCTA: closure_132_1, sourceQuestContent } = content);
-    if (sourceQuestContent === undefined) {
-      sourceQuestContent = content;
+    if (c7 === 2) {
+      c7 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp4 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c7 = 2;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_3 = tmp5;
+            closure_4 = tmp2;
+            closure_132_0 = undefined;
+            closure_132_1 = undefined;
+            closure_132_2 = undefined;
+            content = content.content;
+            closure_132_0 = content;
+            ({ questContentCTA: closure_132_1, sourceQuestContent } = content);
+            if (sourceQuestContent === undefined) {
+              sourceQuestContent = content;
+            }
+            closure_132_2 = sourceQuestContent;
+            c6 = 1;
+            c7 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else if (1 === tmp5) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            const tmp22 = closure_131_0(closure_131_2[4]);
+            closure_5 = tmp22;
+            trackAdContentEvent = tmp22.trackAdContentEvent;
+            obj5 = { adContentId: closure_131_5, adCreativeType: closure_131_0(closure_131_2[5]).AdCreativeType.QUEST_HOME_HERO, event: closure_131_7.QUEST_CONTENT_CLICKED };
+            const obj6 = { questContent: closure_132_0, questContentCTA: closure_132_1 };
+            c6 = 2;
+            c7 = 1;
+            const obj8 = { value: closure_131_0(closure_131_2[4]).getCommonClickEventProperties(obj6), done: false };
+            return obj8;
+          }
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c7 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          obj5.properties = value;
+          obj5.sourceQuestContent = closure_132_2;
+          trackAdContentEvent(obj5);
+          c7 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp13) {
+        c7 = tmp;
+        throw tmp13;
+      }
     }
-    closure_132_2 = sourceQuestContent;
-    return "formatToPlainString";
   })();
   iter.next();
   return iter;
 };
-const HexagonCampaignConstants = fn(5214);
+const HexagonCampaignConstants = fn(5229);
 ({ HEXAGON_CAMPAIGN_AD_CONTENT_ID: hasOwnProperty, HEXAGON_CAMPAIGN_PERK_ANALYTICS_ACTION: closure_6 } = HexagonCampaignConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

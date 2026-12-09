@@ -1,6 +1,6 @@
-// === Module 16323: fetchIsLinkTrusted ===
+// === Module 16350: fetchIsLinkTrusted ===
 
-// Module 16323 (fetchIsLinkTrusted)
+// Module 16350 (fetchIsLinkTrusted)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

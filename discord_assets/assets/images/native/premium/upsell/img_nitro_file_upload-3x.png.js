@@ -1,6 +1,6 @@
-// === Module 9939: ? ===
+// === Module 9955: ? ===
 
-// Module 9939
+// Module 9955
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/upsell/img_nitro_file_upload-3x.png.js");

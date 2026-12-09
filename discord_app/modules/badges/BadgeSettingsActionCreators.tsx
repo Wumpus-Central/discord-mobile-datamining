@@ -1,6 +1,6 @@
-// === Module 16477: BadgeSettingsActionCreators ===
+// === Module 16507: BadgeSettingsActionCreators ===
 
-// Module 16477 (BadgeSettingsActionCreators)
+// Module 16507 (BadgeSettingsActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -37,7 +37,7 @@ let closure_5 = async function _updateBadgeSettings(arg0) {
           closure_129_2 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

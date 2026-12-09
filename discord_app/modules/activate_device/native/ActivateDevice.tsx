@@ -1,11 +1,11 @@
-// === Module 15240: ActivateDevice ===
+// === Module 15265: ActivateDevice ===
 
-// Module 15240 (ActivateDevice)
+// Module 15265 (ActivateDevice)
 import nativeDefault from "native" /* 575 */;
-import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2028 */;
-import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 7878 */;
-import _modDef15244 from "module_15244" /* 15244 */;
-import _modDef15245 from "module_15245" /* 15245 */;
+import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2029 */;
+import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 7892 */;
+import _modDef15269 from "module_15269" /* 15269 */;
+import _modDef15270 from "module_15270" /* 15270 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ActivityIndicator: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { background: { flex: 1 }, imageStyle: null, safeArea: null, content: null, scroller: null, scrollerContent: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -81,11 +81,11 @@ export (onClose) => {
       const userCodeData = first.userCodeData;
       items = [ConsoleOAuthApplications.ConsoleOAuthApplications.PLAYSTATION_APPLICATION_ID, ConsoleOAuthApplications.ConsoleOAuthApplications.PLAYSTATION_STAGING_APPLICATION_ID];
       if (items.includes(userCodeData.clientId)) {
-        closure_3(_modDef15244);
+        closure_3(_modDef15269);
       } else {
         const scopes = userCodeData.scopes;
         if (scopes.some((item) => first(first1[11]).isSocialLayerUmbrellaScope(item))) {
-          closure_3(_modDef15245);
+          closure_3(_modDef15270);
         }
       }
     }
@@ -121,7 +121,7 @@ export (onClose) => {
   const obj7 = { source: null, style: null };
   let obj2 = first(first1[7]);
   const tmp23 = require("FastImage");
-  obj7.source = first(first1[18]).makeSource(require("module_15252"));
+  obj7.source = first(first1[18]).makeSource(require("module_15277"));
   obj7.style = tmp.imageStyle;
   const items6 = [closure_8(tmp23, obj7), ];
   const rect = { bottom: true, top: true, style: tmp.safeArea, children: null };

@@ -1,7 +1,8 @@
-// === Module 11803: useSelectedConversation ===
+// === Module 11836: useSelectedConversation ===
 
-// Module 11803 (useSelectedConversation)
-import SelectedConversationStore from "SelectedConversationStore" /* 11804 */;
+// Module 11836 (useSelectedConversation)
+import ConversationStore from "ConversationStore" /* 8393 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11837 */;
 
 const require = globalThis.__r;
 
@@ -11,10 +12,7 @@ const result = size.fileFinishedImporting("modules/conversations/useSelectedConv
 
 export default function useSelectedConversation(arg0) {
   _require = arg0;
-  items = [SelectedConversationStore];
+  items = [SelectedConversationStore, ConversationStore];
   const items1 = [arg0];
-  return require("initialize").useStateFromStores(items, () => {
-    const conversation = SelectedConversationStore.getConversation(closure_0);
-    return conversation;
-  }, items1);
+  return require("initialize").useStateFromStores(items, () => ConversationStore.getConversation(SelectedConversationStore.getSelectedConversationId(closure_0)), items1);
 };

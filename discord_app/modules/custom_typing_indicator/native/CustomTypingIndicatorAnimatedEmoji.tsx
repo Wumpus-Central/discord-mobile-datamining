@@ -1,23 +1,23 @@
-// === Module 12901: CustomTypingIndicatorAnimatedEmoji ===
+// === Module 12926: CustomTypingIndicatorAnimatedEmoji ===
 
-// Module 12901 (CustomTypingIndicatorAnimatedEmoji)
+// Module 12926 (CustomTypingIndicatorAnimatedEmoji)
 import user from "user" /* 1402 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import EmojiDefault from "Emoji" /* 7579 */;
-import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12902 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import EmojiDefault from "Emoji" /* 7593 */;
+import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12927 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
 
 const require = globalThis.__r;
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 const AppStates = fn(1071).AppStates;
 const jsx = fn(21).jsx;
 let c8 = 320;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_9 = createStyles.createStyles((width) => {
   const obj = { emojiContainer: { width, height: width, alignItems: "center", justifyContent: "center" }, textEmoji: null, imageEmoji: { width, height: width } };
   const size = { width: 18 * width / 14, height: 18 * width / 14, textAlign: "center", fontSize: 12 * width / 14, lineHeight: 18 * width / 14 };
@@ -59,12 +59,12 @@ export default function CustomTypingIndicatorAnimatedEmoji(emojiCount) {
     closure_6(name);
   }, items);
   const tmp7 = useCanPlayAnimatedEmojiDefault();
-  sharedValue = require("module_1658").useSharedValue(1);
-  const tmp2Result = require("module_1658");
-  sharedValue1 = require("module_1658").useSharedValue(0);
-  const tmp2Result5 = require("module_1658");
-  sharedValue2 = require("module_1658").useSharedValue(0);
-  const tmp2Result6 = require("module_1658");
+  sharedValue = require("module_1659").useSharedValue(1);
+  const tmp2Result = require("module_1659");
+  sharedValue1 = require("module_1659").useSharedValue(0);
+  const tmp2Result5 = require("module_1659");
+  sharedValue2 = require("module_1659").useSharedValue(0);
+  const tmp2Result6 = require("module_1659");
   const items1 = [name];
   stateFromStores = require("initialize").useStateFromStores(items1, () => name.getState() === closure_6.ACTIVE);
   const items2 = [animation, index, emojiCount, enabled, stateFromStores, sharedValue1, sharedValue, sharedValue2, num];
@@ -78,9 +78,9 @@ export default function CustomTypingIndicatorAnimatedEmoji(emojiCount) {
           const result3 = c0 * duration;
           const result4 = duration * (c1 - 1);
           if (user.TypingIndicatorAnimation.PULSE === c3) {
-            const tmp5Result = _mod1658;
-            const tmp5Result15 = _mod1658;
-            const tmp5Result16 = _mod1658;
+            const tmp5Result = _mod1659;
+            const tmp5Result15 = _mod1659;
+            const tmp5Result16 = _mod1659;
             const obj4 = { duration };
             const tmp5Result17 = timing_timing;
             const withTimingResult = timing_timing.withTiming(1.16, obj4);
@@ -91,18 +91,18 @@ export default function CustomTypingIndicatorAnimatedEmoji(emojiCount) {
             const result5 = sharedValue.set(tmp5Result.withDelay(result3, tmp5Result15.withRepeat(tmp5Result16.withSequence(withTimingResult, withTimingResult1, timing_timing.withTiming(1, obj6)), -1)));
             const tmp5Result19 = timing_timing;
           } else if (user.TypingIndicatorAnimation.RING === c3) {
-            const tmp5Result20 = _mod1658;
-            const tmp5Result21 = _mod1658;
+            const tmp5Result20 = _mod1659;
+            const tmp5Result21 = _mod1659;
             const _Math = Math;
             const obj7 = { duration: 1600, easing: null };
             const result6 = 2 * Math.PI;
-            obj7.easing = _mod1658.Easing.linear;
+            obj7.easing = _mod1659.Easing.linear;
             const result7 = sharedValue1.set(tmp5Result20.withDelay(result3, tmp5Result21.withRepeat(timing_timing.withTiming(result6, obj7), -1)));
             const tmp5Result22 = timing_timing;
           } else if (user.TypingIndicatorAnimation.WAVE === c3) {
-            const tmp5Result23 = _mod1658;
-            const tmp5Result24 = _mod1658;
-            const tmp5Result25 = _mod1658;
+            const tmp5Result23 = _mod1659;
+            const tmp5Result24 = _mod1659;
+            const tmp5Result25 = _mod1659;
             const obj8 = { duration };
             const tmp5Result26 = timing_timing;
             const withTimingResult2 = timing_timing.withTiming(-0.12 * c2, obj8);
@@ -114,11 +114,11 @@ export default function CustomTypingIndicatorAnimatedEmoji(emojiCount) {
             const tmp5Result28 = timing_timing;
           }
           return () => {
-            c0(1658).cancelAnimation(sharedValue);
-            const obj = c0(1658);
-            c0(1658).cancelAnimation(sharedValue1);
-            const obj2 = c0(1658);
-            c0(1658).cancelAnimation(sharedValue2);
+            c0(1659).cancelAnimation(sharedValue);
+            const obj = c0(1659);
+            c0(1659).cancelAnimation(sharedValue1);
+            const obj2 = c0(1659);
+            c0(1659).cancelAnimation(sharedValue2);
           };
         }
       }
@@ -154,11 +154,11 @@ export default function CustomTypingIndicatorAnimatedEmoji(emojiCount) {
   CustomTypingIndicatorAnimatedEmojiTsx1.__closure = items4;
   CustomTypingIndicatorAnimatedEmojiTsx1.__workletHash = 1185511828923;
   CustomTypingIndicatorAnimatedEmojiTsx1.__initData = tmp13;
-  const animatedStyle = require("module_1658").useAnimatedStyle(CustomTypingIndicatorAnimatedEmojiTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(CustomTypingIndicatorAnimatedEmojiTsx1);
   let obj2 = { style: animatedStyle, children: null };
   let obj3 = { style: tmp.emojiContainer, name: null, src: null, fastImageStyle: null, textEmojiStyle: null, onError: null };
   let str = "\u{1F615}";
-  const tmp2Result8 = require("module_1658");
+  const tmp2Result8 = require("module_1659");
   if (tmp4[0] !== name) {
     let str2 = "";
     if (null == emoji.id) {
@@ -188,5 +188,5 @@ export default function CustomTypingIndicatorAnimatedEmoji(emojiCount) {
   ({ imageEmoji: obj8.fastImageStyle, textEmoji: obj8.textEmojiStyle } = tmp);
   obj3.onError = callback;
   obj2.children = sharedValue(EmojiDefault, obj3, emojiCount.emojisKey);
-  return sharedValue(_modDef1658.View, obj2);
+  return sharedValue(_modDef1659.View, obj2);
 };

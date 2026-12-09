@@ -1,14 +1,14 @@
-// === Module 12172: _tryJoinAsFrame ===
+// === Module 12207: _tryJoinAsFrame ===
 
-// Module 12172 (_tryJoinAsFrame)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12157 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12169 */;
+// Module 12207 (_tryJoinAsFrame)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7971 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12192 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12204 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import PresenceStore from "PresenceStore" /* 5572 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import PresenceStore from "PresenceStore" /* 5586 */;
 
 require = fn;
 let closure_10 = async function _tryJoinAsFrame(arg0) {
@@ -265,7 +265,7 @@ let closure_12 = async function _startFrame(arg0) {
           let frameParticipantId;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -469,7 +469,7 @@ let closure_13 = async function _startActivity(arg0, arg1) {
   })();
 };
 const ActivityFlags = fn(1071).ActivityFlags;
-const MAIN_SURFACE = fn(5385).MAIN_SURFACE;
+const MAIN_SURFACE = fn(5399).MAIN_SURFACE;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GamesActionCreators.shared.tsx");
 

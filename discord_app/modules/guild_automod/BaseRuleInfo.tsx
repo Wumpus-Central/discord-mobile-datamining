@@ -1,10 +1,10 @@
-// === Module 20420: BaseRuleInfo ===
+// === Module 20479: BaseRuleInfo ===
 
-// Module 20420 (BaseRuleInfo)
+// Module 20479 (BaseRuleInfo)
 import util from "util" /* 1113 */;
-import Constants from "Constants" /* 12445 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20407 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20408 */;
+import Constants from "Constants" /* 12481 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20466 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20467 */;
 import size from "module_2" /* 2 */;
 
 const AutomodTriggerType = Constants.AutomodTriggerType;

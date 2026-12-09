@@ -1,32 +1,31 @@
-// === Module 18935: useConjurePublishReview ===
+// === Module 18985: useConjurePublishReview ===
 
-// Module 18935 (useConjurePublishReview)
-import conjureAppInServer from "conjureAppInServer" /* 7790 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7802 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9137 */;
-import conjurePublishReview from "conjurePublishReview" /* 18929 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18936 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18939 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18940 */;
+// Module 18985 (useConjurePublishReview)
+import conjureBotPermissions from "conjureBotPermissions" /* 7776 */;
+import conjureAppInServer from "conjureAppInServer" /* 7807 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9153 */;
+import conjurePublishReview from "conjurePublishReview" /* 18979 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 18986 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 18989 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 18990 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5095 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import GuildRoleStore from "GuildRoleStore" /* 5110 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7769 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 18977 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(18942);
+const useConjureViewPlacementDefault = tmp(18992);
 require = fn;
-const isProjectOwner = fn(5373).isProjectOwner;
+const isProjectOwner = fn(5387).isProjectOwner;
 const Constants = fn(1071);
-({ ChannelTypes: map1, Permissions: closure_14 } = Constants);
-let items = ["app_channel", fn(5374).ConjureSupportedSurface.ACTIVITY, fn(5374).ConjureSupportedSurface.VOICE_CHANNEL];
-const set = new Set(items);
+({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishReview.tsx");
 
@@ -34,96 +33,160 @@ export default function useConjurePublishReview(id, arg1) {
   _require = id;
   importDefault = arg1;
   closure_16 = async function _save(arg0) {
-    if (1 === tmp8) {
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp6 === 3) {
       if (arg0 === 1) {
-        c6 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c6 = 3;
-        return { value, done: true };
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        if (!closure_130_5) {
-          if (null == closure_130_9) {
-            closure_130_6(true);
-            c4 = 1;
-            let tmp41 = closure_130_7;
-            if (closure_130_7) {
-              let changed = closure_130_8 !== closure_130_0.name;
-              if (!changed) {
-                changed = closure_130_2.changed;
-              }
-              tmp41 = changed;
-            }
-            if (tmp41) {
-              const obj6 = {};
-              const merged = Object.assign(closure_130_2.changes);
-              obj6.name = closure_130_8;
-              c5 = 3;
-              c6 = 1;
-              return { value: user(tmp3[23]).updateProjectSettings(closure_130_0.id, obj6), done: false };
-            }
-          }
-        }
-        c6 = 3;
-        return { value: false, done: true };
-      }
-    } else if (2 === tmp8) {
-      c4 = 0;
-      closure_130_6(false);
-      throw closure_3;
-    } else if (3 === tmp8) {
-      if (arg0 === 1) {
-        c6 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c4 = 0;
-        closure_130_6(false);
-        c6 = 3;
-        return { value, done: true };
+        return { value: "JSON", done: null };
       }
     } else {
-      if (4 === tmp8) {
-        if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
-          closure_130_6(false);
-          c6 = 3;
-          return { value, done: true };
-        } else if (value) {
-          let tmp17 = publishing;
-          if (publishing) {
-            tmp17 = null != closure_130_12;
-          }
-          if (tmp17) {
-            c5 = 5;
+      try {
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            closure_1 = tmp7;
+            closure_129_0 = undefined;
+            closure_129_1 = undefined;
+            ({ publishing: closure_129_0, skipInvalidName } = user);
+            if (skipInvalidName === undefined) {
+              skipInvalidName = false;
+            }
+            closure_129_1 = skipInvalidName;
+            closure_129_2 = undefined;
+            c5 = 1;
             c6 = 1;
-            return { value: user(tmp3[23]).approveConjureBotPermissions(closure_130_0.id, closure_130_12), done: false };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
-          const _Error = Error;
-          const error = new Error("Saving who can make a copy failed");
-          throw error;
+          if (1 === tmp7) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj5 = { value, done: true };
+              return obj5;
+            } else {
+              if (!closure_130_5) {
+                closure_129_2 = null == closure_130_9;
+                closure_130_6(true);
+                c4 = 1;
+                let tmp41 = closure_130_7;
+                if (closure_130_7) {
+                  let changed = closure_129_2;
+                  if (closure_129_2) {
+                    changed = closure_130_8 !== closure_130_0.name;
+                  }
+                  if (!changed) {
+                    changed = closure_130_2.changed;
+                  }
+                  tmp41 = changed;
+                }
+                if (tmp41) {
+                  let id = closure_130_0.id;
+                  const obj6 = {};
+                  const merged = Object.assign(closure_130_2.changes);
+                  if (closure_129_2) {
+                    const obj8 = { name: closure_130_8 };
+                    let obj9 = obj8;
+                  } else {
+                    obj9 = {};
+                  }
+                  const merged1 = Object.assign(obj9);
+                  id = user(tmp3[23]).updateProjectSettings(id, obj6);
+                  c5 = 4;
+                  c6 = 1;
+                  const obj7 = user(tmp3[23]);
+                }
+              }
+              c6 = 3;
+              return { value: false, done: true };
+            }
+          } else if (2 === tmp7) {
+            c4 = 0;
+            closure_130_6(false);
+            throw closure_3;
+          } else {
+            if (3 === tmp7) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 0;
+                closure_130_6(false);
+                c6 = 3;
+                const obj10 = { value, done: true };
+                return obj10;
+              } else if (value) {
+                let tmp13 = closure_129_0;
+                if (closure_129_0) {
+                  tmp13 = null != closure_130_12;
+                }
+                if (tmp13) {
+                  c5 = 5;
+                  c6 = 1;
+                  const obj11 = { value: user(tmp3[23]).approveConjureBotPermissions(closure_130_0.id, closure_130_12), done: false };
+                  return obj11;
+                }
+              } else {
+                const _Error = Error;
+                const error = new Error("Saving who can make a copy failed");
+                throw error;
+              }
+            } else if (4 === tmp7) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 0;
+                closure_130_6(false);
+                c6 = 3;
+                const obj12 = { value, done: true };
+                return obj12;
+              }
+            } else if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 0;
+              closure_130_6(false);
+              c6 = 3;
+              const obj = { value, done: true };
+              return obj;
+            }
+            c4 = 0;
+            closure_130_6(false);
+            c6 = 3;
+            return { value: true, done: true };
+          }
+          c5 = 3;
+          c6 = 1;
+          const obj13 = { value: closure_130_3.save(), done: false };
+          return obj13;
         }
-      } else if (arg0 === 1) {
-        c6 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c4 = 0;
-        closure_130_6(false);
-        c6 = 3;
-        return { value, done: true };
+      } catch (tmp64) {
+        closure_3 = tmp64;
+        if (tmp4 === c4) {
+          c6 = tmp2;
+          throw tmp64;
+        } else {
+          c5 = tmp;
+        }
       }
-      c4 = 0;
-      closure_130_6(false);
-      c6 = 3;
-      return { value: true, done: true };
     }
-    await closure_130_3.save();
-    closure_1 = tmp5;
-    publishing = user.publishing;
-    return "formatToPlainString";
   };
   const tmp3 = useConjureAppIdentityDraftDefault(id.id);
   dependencyMap = tmp3;
@@ -132,22 +195,22 @@ export default function useConjurePublishReview(id, arg1) {
   const tmp7 = useConjurePublishRemixDefault(id.id);
   closure_3 = tmp7;
   const tmp6 = useConjurePreviewDevicePermissionsDefault(id.id);
-  items = [stateFromStores2];
+  items = [result2];
   const items1 = [id.id];
   const stateFromStores = require("initialize").useStateFromStores(items, () => ConjurePublishStatusStore.getPublishStatus(user.id), items1);
   const tmp9 = stateFromStores(saving.useState(id.name), 2);
   const tmp10 = stateFromStores(saving.useState(false), 2);
   saving = tmp10[0];
   closure_6 = tmp10[1];
-  const obj2 = require("initialize");
+  let obj2 = require("initialize");
   [tmp13, tmp14] = stateFromStores(saving.useState(false), 2);
   const tmp15 = result1(id);
   closure_7 = tmp15;
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(18941).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(18941);
+    result = tmp4(18991).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(18991);
   }
   UserStore = result;
   closure_10 = tmp18;
@@ -155,12 +218,12 @@ export default function useConjurePublishReview(id, arg1) {
   const items2 = [closure_10];
   const items3 = [id.id];
   const stateFromStores1 = require("initialize").useStateFromStores(items2, () => ConjureProjectStore.getIntegrationStatus(user.id), items3);
-  const tmp4Result9 = require("initialize");
+  const tmp4Result10 = require("initialize");
   result1 = require("conjureBotPermissions").conjurePendingBotPermissions(stateFromStores1);
-  const tmp4Result10 = require("conjureBotPermissions");
+  const tmp4Result11 = require("conjureBotPermissions");
   const items4 = [closure_7, closure_6, trimmed];
   const items5 = ["guild" === id.install_scope, arg1, result1, id];
-  stateFromStores2 = require("initialize").useStateFromStores(items4, () => {
+  const stateFromStores2 = require("initialize").useStateFromStores(items4, () => {
     let guild = null;
     if (closure_10) {
       guild = null;
@@ -190,47 +253,52 @@ export default function useConjurePublishReview(id, arg1) {
     return items;
   }, items6);
   const tmp22 = trimmed;
-  const tmp4Result11 = require("initialize");
-  const result2 = require("conjurePublishReview").conjurePublishReviewReason(id, stateFromStores, stateFromStores2);
-  const tmp26 = useConjureViewPlacementDefault(id, stateFromStores);
-  closure_14 = tmp27;
-  const items7 = [id, stateFromStores, result2, null != tmp26];
+  const tmp4Result12 = require("initialize");
+  result2 = require("conjurePublishReview").conjurePublishReviewReason(id, stateFromStores, stateFromStores2);
+  const tmp4Result13 = require("conjurePublishReview");
+  const items7 = [stateFromStores2];
+  const items8 = [id.id];
+  const stateFromStores3 = require("initialize").useStateFromStores(items7, () => ConjurePendingViewPlacementStore.getPending(user.id), items8);
+  const tmp27 = useConjureViewPlacementDefault(id, stateFromStores, stateFromStores3);
+  closure_14 = tmp28;
+  const items9 = [id, stateFromStores, result2, null != tmp27];
   const memo1 = obj3.useMemo(() => {
     result = conjurePublishReview.conjurePublishIncludes(closure_0, stateFromStores, result2);
-    let found = result;
+    result1 = result;
     if (closure_14) {
-      found = result.filter((icon) => !set.has(icon.icon));
+      result1 = conjurePublishReview.conjureIncludesBesideViews(result);
+      const tmpResult = conjurePublishReview;
     }
-    return found;
-  }, items7);
+    return result1;
+  }, items9);
   if (stateFromStores != null) {
     const views = stateFromStores.views;
     if (views != null) {
       let appChannels = views.mounts.appChannels;
     }
   }
-  if (null == tmp26) {
+  if (null == tmp27) {
     let length = memo1.filter((creates) => creates.creates).length;
   } else {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(18930).conjureViewPlacementCreatedChannels(tmp26.draft, appChannels);
-    const tmp4Result13 = tmp4(18930);
+    length = tmp4(18980).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(18980);
   }
-  let tmp28 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
-  let tmp29 = null;
+  let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
+  let tmp30 = null;
   if (tmp15) {
-    tmp29 = null;
-    if (tmp28) {
-      tmp29 = arg1;
+    tmp30 = null;
+    if (tmp29) {
+      tmp30 = arg1;
     }
   }
-  closure_15 = tmp29;
-  const tmp4Result12 = require("conjurePublishReview");
-  const items8 = [closure_7, tmp22];
-  const items9 = [tmp29];
-  const stateFromStores3 = require("initialize").useStateFromStores(items8, () => {
+  closure_15 = tmp30;
+  const tmp4Result14 = require("initialize");
+  const items10 = [closure_7, tmp22];
+  const items11 = [tmp30];
+  const stateFromStores4 = require("initialize").useStateFromStores(items10, () => {
     let guild = null;
     if (null != closure_15) {
       guild = GuildStore.getGuild(tmp);
@@ -245,54 +313,54 @@ export default function useConjurePublishReview(id, arg1) {
       const canResult1 = PermissionStore.can(constants2.VIEW_CHANNEL, guild);
     }
     return canResult;
-  }, items9);
-  const tmp4Result14 = require("initialize");
-  const items10 = [closure_7];
-  const items11 = [arg1];
-  const stateFromStores4 = require("initialize").useStateFromStores(items10, () => {
+  }, items11);
+  const tmp4Result16 = require("initialize");
+  const items12 = [closure_7];
+  const items13 = [arg1];
+  const stateFromStores5 = require("initialize").useStateFromStores(items12, () => {
     let guild = null;
     if (null != closure_1) {
       guild = GuildStore.getGuild(tmp);
     }
     return guild;
-  }, items11);
-  const tmp4Result15 = require("initialize");
-  const items12 = [UserStore];
-  const stateFromStores5 = require("initialize").useStateFromStores(items12, () => result.getCurrentUser());
-  const obj4 = { projectId: id.id, reason: result2, personal: "user" === id.install_scope, editable: tmp15, managedCopy: isConjureManagedCopy, identity: tmp3, name: tmp9[0], setName: tmp9[1], nameError: result, includes: memo1, placement: tmp26, appChannelsPrivate: null, appChannelsPrivateDenied: null, devicePermissions: null, botPermissions: null, remix: null, destination: null, saving: null, save: null };
-  let tmp33 = null;
-  if (stateFromStores3) {
-    const obj5 = { isPrivate: tmp13, setPrivate: tmp14, shared: null };
-    let tmp34 = null != tmp26;
-    if (!tmp34) {
-      tmp34 = length > 1;
+  }, items13);
+  const tmp4Result17 = require("initialize");
+  const items14 = [UserStore];
+  const stateFromStores6 = require("initialize").useStateFromStores(items14, () => result.getCurrentUser());
+  let obj4 = { projectId: id.id, reason: result2, personal: "user" === id.install_scope, editable: tmp15, managedCopy: isConjureManagedCopy, identity: tmp3, name: tmp9[0], setName: tmp9[1], nameError: result, includes: memo1, placement: tmp27, appChannelsPrivate: null, appChannelsPrivateDenied: null, devicePermissions: null, botPermissions: null, remix: null, destination: null, saving: null, save: null };
+  let tmp34 = null;
+  if (stateFromStores4) {
+    let obj5 = { isPrivate: tmp13, setPrivate: tmp14, shared: null };
+    let tmp35 = null != tmp27;
+    if (!tmp35) {
+      tmp35 = length > 1;
     }
-    obj5.shared = tmp34;
-    tmp33 = obj5;
+    obj5.shared = tmp35;
+    tmp34 = obj5;
   }
-  obj4.appChannelsPrivate = tmp33;
-  if (tmp28) {
-    tmp28 = !stateFromStores3;
+  obj4.appChannelsPrivate = tmp34;
+  if (tmp29) {
+    tmp29 = !stateFromStores4;
   }
-  obj4.appChannelsPrivateDenied = tmp28;
+  obj4.appChannelsPrivateDenied = tmp29;
   obj4.devicePermissions = tmp6;
   obj4.botPermissions = memo;
   obj4.remix = tmp7;
   if ("user" === id.install_scope) {
-    let tmp36 = null;
-    if (null != stateFromStores5) {
-      let obj6 = { type: "account", user: stateFromStores5 };
-      tmp36 = obj6;
+    let tmp37 = null;
+    if (null != stateFromStores6) {
+      let obj6 = { type: "account", user: stateFromStores6 };
+      tmp37 = obj6;
     }
-    let tmp35 = tmp36;
+    let tmp36 = tmp37;
   } else {
-    tmp35 = null;
-    if (null != stateFromStores4) {
-      const obj7 = { type: "server", guild: stateFromStores4 };
-      tmp35 = obj7;
+    tmp36 = null;
+    if (null != stateFromStores5) {
+      let obj7 = { type: "server", guild: stateFromStores5 };
+      tmp36 = obj7;
     }
   }
-  obj4.destination = tmp35;
+  obj4.destination = tmp36;
   obj4.saving = saving;
   obj4.save = function save(arg0) {
     const self = this;

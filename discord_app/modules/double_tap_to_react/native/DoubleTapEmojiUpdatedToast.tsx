@@ -1,12 +1,12 @@
-// === Module 11465: DoubleTapEmojiUpdatedToast ===
+// === Module 11484: DoubleTapEmojiUpdatedToast ===
 
-// Module 11465 (DoubleTapEmojiUpdatedToast)
+// Module 11484 (DoubleTapEmojiUpdatedToast)
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5694 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5708 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 
 require = fn;
 const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;

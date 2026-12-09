@@ -1,7 +1,7 @@
-// === Module 15913: GoLiveHdrExperiment ===
+// === Module 15940: GoLiveHdrExperiment ===
 
-// Module 15913 (GoLiveHdrExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 15940 (GoLiveHdrExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { Never: "never", Always: "always", PermittedDevicesOnly: "permittedDevicesOnly" };

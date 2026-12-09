@@ -1,40 +1,39 @@
-// === Module 8958: ForwardModal ===
+// === Module 8974: ForwardModal ===
 
-// Module 8958 (ForwardModal)
+// Module 8974 (ForwardModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5623 */;
-import ChannelUtils from "ChannelUtils" /* 5798 */;
-import ToastUtils from "ToastUtils" /* 5901 */;
-import LinkIcon from "LinkIcon" /* 5916 */;
-import ClipboardUtils from "ClipboardUtils" /* 7647 */;
-import HeaderActionButton from "HeaderActionButton" /* 7859 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 8955 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 8956 */;
-import formatResults from "formatResults" /* 8961 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 8978 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
+import ChannelUtils from "ChannelUtils" /* 5812 */;
+import ToastUtils from "ToastUtils" /* 5915 */;
+import LinkIcon from "LinkIcon" /* 5930 */;
+import ClipboardUtils from "ClipboardUtils" /* 7661 */;
+import HeaderActionButton from "HeaderActionButton" /* 7873 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 8971 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 8972 */;
+import formatResults from "formatResults" /* 8977 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 8994 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8377 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8380 */;
-import ICYMIStore from "ICYMIStore" /* 8918 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MessageStore from "MessageStore" /* 6117 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8945 */;
+import ConversationStore from "ConversationStore" /* 8393 */;
+import ICYMIStore from "ICYMIStore" /* 8934 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MessageStore from "MessageStore" /* 6131 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 8961 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(8959).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(8960).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(8975).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(8976).UserRowModes;
 const jsxProd = fn(21);
-({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5189);
+({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
+const createStyles = fn(5204);
 let obj2 = { container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
-let closure_17 = createStyles.createStyles(obj2);
+let closure_16 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/forwarding/native/ForwardModal.tsx");
 
@@ -54,24 +53,23 @@ export default function ForwardModal(message) {
   closure_10 = undefined;
   let trackForwardAddRecipientOnce;
   let trackForwardEditSearchOnce;
-  let ref;
   UserRowModes = undefined;
+  let ref2;
   let first;
   closure_16 = undefined;
-  let ref3;
   let first1;
   closure_19 = undefined;
   let callback4;
   let onPress;
-  let tmp = ref3();
-  let height = forwardOptions(source[15])({ ignoreKeyboard: true }).height;
+  let tmp = closure_16();
+  let height = forwardOptions(source[14])({ ignoreKeyboard: true }).height;
   const channel_id = message.channel_id;
   const id = message.id;
   items = [channel_id];
   const memo = channel_id.useMemo(() => formatResults.getDestinationIdFromChannelId(channel_id), items);
   [tmp7, c7] = height(channel_id.useState(false), 2);
   const tmp6 = height(channel_id.useState(false), 2);
-  const items1 = [trackForwardAddRecipientOnce, stateFromStores1, trackForwardEditSearchOnce, c7, stateFromStores];
+  const items1 = [closure_10, stateFromStores, trackForwardAddRecipientOnce, c7];
   const items2 = [channel_id, id, source, message];
   stateFromStores = require("initialize").useStateFromStores(items1, () => {
     if ("checkpoint" === source) {
@@ -85,16 +83,13 @@ export default function ForwardModal(message) {
         message = ICYMIStore.getMessage(id);
       }
       if (message == null) {
-        message = ChannelConversationsStore.getMessage(channel_id, id);
-      }
-      if (message == null) {
-        message = ConversationPreviewStore.getMessage(id);
+        message = ConversationStore.getMessage(id);
       }
     }
     return message;
   }, items2);
   let obj2 = require("initialize");
-  const items3 = [closure_10];
+  const items3 = [stateFromStores1];
   const items4 = [channel_id];
   stateFromStores1 = require("initialize").useStateFromStores(items3, () => ChannelStore.getChannel(channel_id), items4);
   let id1;
@@ -106,12 +101,12 @@ export default function ForwardModal(message) {
   trackForwardAddRecipientOnce = require("ForwardingAnalyticsUtils").useTrackForwardAddRecipientOnce();
   const tmp8Result = require("ForwardingAnalyticsUtils");
   trackForwardEditSearchOnce = require("ForwardingAnalyticsUtils").useTrackForwardEditSearchOnce();
-  ref = obj.useRef(0);
   UserRowModes = obj.useRef(0);
+  ref2 = obj.useRef(0);
   const tmp5Result = height(channel_id.useState(""), 2);
   first = tmp5Result[0];
   closure_16 = tmp5Result[1];
-  ref3 = obj.useRef("");
+  channel_id.useRef("");
   const items5 = [channel_id, id, trackForwardEditSearchOnce];
   const callback = obj.useCallback((current) => {
     closure_16(current);
@@ -142,7 +137,7 @@ export default function ForwardModal(message) {
     const obj2 = { channelId: channel_id, messageId: id, numDestinationChanges: ref.current, numQueryChanges: ref2.current };
     ForwardModalUtils.closeForwardModal();
   }, items7);
-  const tmp18 = ref;
+  const tmp18 = trackForwardEditSearchOnce;
   const tmp8Result3 = require("ForwardingAnalyticsUtils");
   require("useNavigatorBackPressHandler").useNavigatorBackPressHandler(() => {
     ForwardingAnalyticsUtils.trackForwardCancel({ channelId: channel_id, messageId: id, numDestinationChanges: ref.current, numQueryChanges: ref2.current });
@@ -194,14 +189,14 @@ export default function ForwardModal(message) {
                 _undefined(true);
                 c3 = 2;
                 c4 = 1;
-                const obj6 = { value: Promise.all(first1.map(closure_0(source[16]).getOrResolveChannelIdFromDestinationId)), done: false };
+                const obj6 = { value: Promise.all(first1.map(closure_0(source[15]).getOrResolveChannelIdFromDestinationId)), done: false };
                 return obj6;
               } else {
                 const obj7 = { text: null };
-                const intl2 = closure_0(source[23]).intl;
-                obj7.text = intl2.string(closure_0(source[23]).t.R0RpRX);
-                forwardOptions(source[22]).open("FORWARD_ERROR", obj7);
-                const obj27 = forwardOptions(source[22]);
+                const intl2 = closure_0(source[22]).intl;
+                obj7.text = intl2.string(closure_0(source[22]).t.R0RpRX);
+                forwardOptions(source[21]).open("FORWARD_ERROR", obj7);
+                const obj27 = forwardOptions(source[21]);
               }
             } else {
               const obj8 = { withMessage: tmp116 };
@@ -231,11 +226,11 @@ export default function ForwardModal(message) {
                 const obj12 = { value, done: true };
                 return obj12;
               } else {
-                closure_129_1 = value.filter(closure_0(source[24]).isNotNullish);
-                if (forwardOptions(source[25])(message, closure_129_1)) {
+                closure_129_1 = value.filter(closure_0(source[23]).isNotNullish);
+                if (forwardOptions(source[24])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5633).openAlert("staff-to-non-staff-forward", closure_1_15(forwardOptions(8982), {
+                    closure_1_0(5647).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(8998), {
                       onConfirm() {
                         return closure_0(true);
                       },
@@ -270,15 +265,15 @@ export default function ForwardModal(message) {
                   c4 = 3;
                   throw value;
                 } else if (arg0 !== 2) {
-                  closure_0(source[29]).transitionToChannel(closure_129_1[0], { navigationReplace: true, openTextInVoiceIfVoiceChannel: true });
-                  const obj9 = closure_0(source[29]);
+                  closure_0(source[28]).transitionToChannel(closure_129_1[0], { navigationReplace: true, openTextInVoiceIfVoiceChannel: true });
+                  const obj9 = closure_0(source[28]);
                   const obj19 = {};
                   const merged = Object.assign(forwardOptions);
                   obj19.withMessage = closure_129_0;
-                  forwardOptions(source[30]).sendForwards(message, closure_129_1, obj19);
+                  forwardOptions(source[29]).sendForwards(message, closure_129_1, obj19);
                   c3 = 5;
                   c4 = 1;
-                  const obj14 = forwardOptions(source[30]);
+                  const obj14 = forwardOptions(source[29]);
                 }
               } else if (arg0 === 1) {
                 c4 = 3;
@@ -303,24 +298,24 @@ export default function ForwardModal(message) {
                   obj28.trackForwardSent(obj);
                   closure_129_3 = first1.filter((item, index) => "rejected" === dependencyMap[index].status);
                   const obj21 = { message, failedDestinations: closure_129_3, forwardOptions };
-                  const result = closure_0(source[19]).showForwardFailedAlertModal(obj21);
-                  const obj2 = closure_0(source[19]);
+                  const result = closure_0(source[18]).showForwardFailedAlertModal(obj21);
+                  const obj2 = closure_0(source[18]);
                 }
-                obj28 = closure_0(source[18]);
+                obj28 = closure_0(source[17]);
               }
               c4 = 3;
               const obj22 = { value, done: true };
               return obj22;
             }
-            closure_0(source[19]).closeForwardModal();
+            closure_0(source[18]).closeForwardModal();
             if (1 === closure_129_1.length) {
               const obj23 = { channelId: closure_129_1[0] };
               c3 = 4;
               c4 = 1;
-              const obj24 = { value: forwardOptions(source[28]).fetchMessages(obj23), done: false };
+              const obj24 = { value: forwardOptions(source[27]).fetchMessages(obj23), done: false };
               return obj24;
             }
-            const obj13 = closure_0(source[19]);
+            const obj13 = closure_0(source[18]);
           }
           const obj25 = { channelId, messageId, hasError: false, hasContextMessage: null, numDestinations: null, numDestinationChanges: null, numQueryChanges: null, source: null };
           let tmp31 = null != closure_129_0;
@@ -334,10 +329,10 @@ export default function ForwardModal(message) {
           obj25.source = source;
           obj7(obj25);
           const obj26 = { text: null, icon: null };
-          const intl = closure_0(source[23]).intl;
-          obj26.text = intl.string(closure_0(source[23]).t.kwmYkt);
-          obj26.icon = forwardOptions(source[31]);
-          forwardOptions(source[22]).open("FORWARD_SUCCESS", obj26);
+          const intl = closure_0(source[22]).intl;
+          obj26.text = intl.string(closure_0(source[22]).t.kwmYkt);
+          obj26.icon = forwardOptions(source[30]);
+          forwardOptions(source[21]).open("FORWARD_SUCCESS", obj26);
           c4 = 3;
           const obj29 = { value: undefined, done: true };
           return obj29;
@@ -383,23 +378,23 @@ export default function ForwardModal(message) {
     return { height };
   }, items12);
   if (first1.length <= 1) {
-    let intl2 = tmp8(tmp3[23]).intl;
-    let stringResult = intl2.string(tmp8(tmp3[23]).t.TXNS7S);
+    let intl2 = tmp8(tmp3[22]).intl;
+    let stringResult = intl2.string(tmp8(tmp3[22]).t.TXNS7S);
   } else {
-    let intl = tmp8(tmp3[23]).intl;
+    let intl = tmp8(tmp3[22]).intl;
     let obj4 = { count: length };
-    stringResult = intl.formatToPlainString(tmp8(tmp3[23]).t.jWtYUm, obj4);
+    stringResult = intl.formatToPlainString(tmp8(tmp3[22]).t.jWtYUm, obj4);
   }
   let obj5 = { style: memo1, children: null };
   let obj6 = { title: null, subtitleColor: "text-feedback-warning", subtitle: null, headerRight: null, onClose: null };
   const tmp8Result4 = require("useNavigatorBackPressHandler");
-  const intl3 = tmp8(tmp3[23]).intl;
+  const intl3 = tmp8(tmp3[22]).intl;
   obj6.title = intl3.string(require("util").t["+SkRRj"]);
   let formatToPlainStringResult;
-  if (first1.length >= ref) {
-    const intl4 = tmp8(tmp3[23]).intl;
+  if (first1.length >= trackForwardEditSearchOnce) {
+    const intl4 = tmp8(tmp3[22]).intl;
     let obj7 = { count: tmp18 };
-    formatToPlainStringResult = intl4.formatToPlainString(tmp8(tmp3[23]).t["3Fbkir"], obj7);
+    formatToPlainStringResult = intl4.formatToPlainString(tmp8(tmp3[22]).t["3Fbkir"], obj7);
   }
   obj6.subtitle = formatToPlainStringResult;
   obj6.headerRight = function headerRight(arg0) {
@@ -411,26 +406,26 @@ export default function ForwardModal(message) {
       const intl = util.intl;
       obj.accessibilityLabel = intl.string(util.t.Xrt5Po);
       obj.IconComponent = LinkIcon.LinkIcon;
-      tmp = colors(HeaderActionButton.HeaderActionButton, obj);
+      tmp = gesture(HeaderActionButton.HeaderActionButton, obj);
     }
     return tmp;
   };
   obj6.onClose = callback2;
-  const items13 = [first(forwardOptions(source[38]), obj6), ];
+  const items13 = [ref2(forwardOptions(source[37]), obj6), ];
   let obj8 = { style: tmp.container, children: null };
-  const items14 = [first(forwardOptions(source[41]), { absolute: true }), first(forwardOptions(source[42]), { rowMode: UserRowModes.TOGGLE, initialSelectedDestinations: prop, onSelectedDestinationChange: callback1, onSearchTextChange: callback, getRowIsUnavailable: callback3, originDestination: memo, insetEnd: 0, disableGradient: true, disableStickySections: true, disableSelection: first1.length >= ref }), ];
+  const items14 = [ref2(forwardOptions(source[40]), { absolute: true }), ref2(forwardOptions(source[41]), { rowMode: UserRowModes.TOGGLE, initialSelectedDestinations: prop, onSelectedDestinationChange: callback1, onSearchTextChange: callback, getRowIsUnavailable: callback3, originDestination: memo, insetEnd: 0, disableGradient: true, disableStickySections: true, disableSelection: first1.length >= trackForwardEditSearchOnce }), ];
   if (null != stateFromStores) {
     let obj10 = { message: stateFromStores, forwardOptions, sendLabel: stringResult, canSend: length > 0, selectedDestinations: first1, isSending: tmp7, onSend: callback4 };
-    let tmp31Result = tmp31(tmp8(tmp3[43]).ForwardMessageFooter, obj10);
+    let tmp31Result = tmp31(tmp8(tmp3[42]).ForwardMessageFooter, obj10);
   } else {
     let obj11 = { isVisible: length > 0, floatingBackgroundColor: tmp.container.backgroundColor, text: null, onPress: null, loading: null };
     if (1 === length) {
-      const intl6 = tmp8(tmp3[23]).intl;
-      let stringResult1 = intl6.string(tmp8(tmp3[23]).t.TXNS7S);
+      const intl6 = tmp8(tmp3[22]).intl;
+      let stringResult1 = intl6.string(tmp8(tmp3[22]).t.TXNS7S);
     } else {
-      const intl5 = tmp8(tmp3[23]).intl;
+      const intl5 = tmp8(tmp3[22]).intl;
       let obj12 = { count: length };
-      stringResult1 = intl5.formatToPlainString(tmp8(tmp3[23]).t.jWtYUm, obj12);
+      stringResult1 = intl5.formatToPlainString(tmp8(tmp3[22]).t.jWtYUm, obj12);
     }
     obj11.text = stringResult1;
     let tmp35;
@@ -439,11 +434,11 @@ export default function ForwardModal(message) {
     }
     obj11.onPress = tmp35;
     obj11.loading = tmp7;
-    tmp31Result = tmp31(tmp8(tmp3[44]).ModalFloatingAction, obj11);
+    tmp31Result = tmp31(tmp8(tmp3[43]).ModalFloatingAction, obj11);
   }
   items14[2] = tmp31Result;
   obj8.children = items14;
-  items13[1] = closure_16(id, obj8);
+  items13[1] = first(id, obj8);
   obj5.children = items13;
-  return closure_16(id, obj5);
+  return first(id, obj5);
 };

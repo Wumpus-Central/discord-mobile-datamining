@@ -1,14 +1,14 @@
-// === Module 13845: useSyncGiftOptionsToOrder ===
+// === Module 13869: useSyncGiftOptionsToOrder ===
 
-// Module 13845 (useSyncGiftOptionsToOrder)
+// Module 13869 (useSyncGiftOptionsToOrder)
 import LoggerDefault from "Logger" /* 3 */;
-import BillingUtils from "BillingUtils" /* 5000 */;
-import useGiftOptionsSyncDebounceDefault from "useGiftOptionsSyncDebounce" /* 10417 */;
+import BillingUtils from "BillingUtils" /* 5016 */;
+import useGiftOptionsSyncDebounceDefault from "useGiftOptionsSyncDebounce" /* 10430 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-let closure_5 = fn(5975).useNativeCheckoutStoreOrNull;
+let closure_5 = fn(5989).useNativeCheckoutStoreOrNull;
 let closure_6 = new LoggerDefault("useSyncGiftOptionsToOrder");
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkout/native/useSyncGiftOptionsToOrder.tsx");

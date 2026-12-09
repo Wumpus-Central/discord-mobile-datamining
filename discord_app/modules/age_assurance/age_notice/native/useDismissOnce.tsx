@@ -1,9 +1,9 @@
-// === Module 16654: useDismissOnce ===
+// === Module 16689: useDismissOnce ===
 
-// Module 16654 (useDismissOnce)
+// Module 16689 (useDismissOnce)
 import noop from "module_19" /* 19 */;
 
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/useDismissOnce.tsx");
 

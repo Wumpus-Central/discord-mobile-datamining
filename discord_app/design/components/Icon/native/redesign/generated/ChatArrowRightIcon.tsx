@@ -1,9 +1,9 @@
-// === Module 11537: ChatArrowRightIcon ===
+// === Module 11557: ChatArrowRightIcon ===
 
-// Module 11537 (ChatArrowRightIcon)
+// Module 11557 (ChatArrowRightIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod11538 from "module_11538" /* 11538 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod11558 from "module_11558" /* 11558 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChatArrowRightIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod11538, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod11558, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

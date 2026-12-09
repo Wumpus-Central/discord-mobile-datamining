@@ -1,27 +1,27 @@
-// === Module 10971: useNativeForumPostHandlers ===
+// === Module 10989: useNativeForumPostHandlers ===
 
-// Module 10971 (useNativeForumPostHandlers)
+// Module 10989 (useNativeForumPostHandlers)
 import _modDef38 from "module_38" /* 38 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5623 */;
-import transitionToChannel from "transitionToChannel" /* 5751 */;
-import ChatInputUtils from "ChatInputUtils" /* 5776 */;
-import useChannelName from "useChannelName" /* 5807 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6701 */;
-import Tracking from "Tracking" /* 8218 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8396 */;
-import openMediaModal from "openMediaModal" /* 8846 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10973 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11449 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11450 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
+import transitionToChannel from "transitionToChannel" /* 5765 */;
+import ChatInputUtils from "ChatInputUtils" /* 5790 */;
+import useChannelName from "useChannelName" /* 5821 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6715 */;
+import Tracking from "Tracking" /* 8234 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8411 */;
+import openMediaModal from "openMediaModal" /* 8862 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 10991 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11468 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11469 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5621 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import ActionSheetStore from "ActionSheetStore" /* 5635 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import UserStore from "UserStore" /* 1389 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8221 */;
-import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10972 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8237 */;
+import ForumPostRecentMessageStore from "ForumPostRecentMessageStore" /* 10990 */;
 
 require = fn;
 const Constants = fn(1071);
@@ -34,7 +34,7 @@ export default function useNativeForumPostHandlers(threadId) {
   threadId = threadId.threadId;
   let NORMAL = threadId.reactionType;
   if (NORMAL === undefined) {
-    NORMAL = threadId(8396).ReactionTypes.NORMAL;
+    NORMAL = threadId(8411).ReactionTypes.NORMAL;
   }
   items = [threadId];
   const items1 = [threadId];

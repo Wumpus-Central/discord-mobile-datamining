@@ -1,6 +1,6 @@
-// === Module 7803: permissions ===
+// === Module 7777: permissions ===
 
-// Module 7803 (permissions)
+// Module 7777 (permissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1113 */;

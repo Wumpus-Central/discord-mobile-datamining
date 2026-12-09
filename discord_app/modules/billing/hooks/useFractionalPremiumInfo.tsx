@@ -1,18 +1,18 @@
-// === Module 8336: useFractionalPremiumInfo ===
+// === Module 8352: useFractionalPremiumInfo ===
 
-// Module 8336 (useFractionalPremiumInfo)
+// Module 8352 (useFractionalPremiumInfo)
 import _modDef38 from "module_38" /* 38 */;
-import _modDef2174 from "module_2174" /* 2174 */;
-import EntitlementTypes from "EntitlementTypes" /* 2178 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import BillingUtils from "BillingUtils" /* 5000 */;
-import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8339 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 8340 */;
+import _modDef2175 from "module_2175" /* 2175 */;
+import EntitlementTypes from "EntitlementTypes" /* 2179 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import BillingUtils from "BillingUtils" /* 5016 */;
+import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8355 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 8356 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import EntitlementStore from "EntitlementStore" /* 8337 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import EntitlementStore from "EntitlementStore" /* 8353 */;
 
 const require = globalThis.__r;
 
@@ -23,7 +23,7 @@ function calculateFractionalPremiumInfo(isFetching) {
     flag = false;
   }
   ({ entitlements, unactivatedFractionalPremiumUnits, premiumSubscription, fetchedAllEntitlements, excludeReverseTrialFromCountdown } = isFetching);
-  const obj = { isFractionalPremiumActive: false, fractionalState: constants.NONE, startsAt: _modDef2174(0), endsAt: _modDef2174(0), currentEntitlementId: "", currentEntitlementEndsAt: _modDef2174(0), unactivatedUnits: [], fetched: fetchedAllEntitlements };
+  const obj = { isFractionalPremiumActive: false, fractionalState: constants.NONE, startsAt: _modDef2175(0), endsAt: _modDef2175(0), currentEntitlementId: "", currentEntitlementEndsAt: _modDef2175(0), unactivatedUnits: [], fetched: fetchedAllEntitlements };
   if (flag) {
     const obj2 = {};
     const merged = Object.assign(obj);
@@ -75,17 +75,17 @@ function calculateFractionalPremiumInfo(isFetching) {
         }
         const obj7 = { isFractionalPremiumActive: null != first, fractionalState: tmp7, startsAt: null, endsAt: null, currentEntitlementId: null, currentEntitlementEndsAt: null, unactivatedUnits: null, fetched: null };
         if (null != first) {
-          let tmp11 = _modDef2174(first.startsAt);
+          let tmp11 = _modDef2175(first.startsAt);
         } else {
-          tmp11 = _modDef2174(0);
+          tmp11 = _modDef2175(0);
         }
         obj7.startsAt = tmp11;
         if (null != first) {
           const obj4 = PremiumUtils;
-          let tmp2ResultResult = _modDef2174(obj4.extendDateWithUnconsumedFractionalPremium(first.endsAt, unactivatedFractionalPremiumUnits, undefined, excludeReverseTrialFromCountdown));
-          const tmp2Result = _modDef2174;
+          let tmp2ResultResult = _modDef2175(obj4.extendDateWithUnconsumedFractionalPremium(first.endsAt, unactivatedFractionalPremiumUnits, undefined, excludeReverseTrialFromCountdown));
+          const tmp2Result = _modDef2175;
         } else {
-          tmp2ResultResult = _modDef2174(0);
+          tmp2ResultResult = _modDef2175(0);
         }
         obj7.endsAt = tmp2ResultResult;
         let str = "";
@@ -94,9 +94,9 @@ function calculateFractionalPremiumInfo(isFetching) {
         }
         obj7.currentEntitlementId = str;
         if (null != first) {
-          let tmp18 = _modDef2174(first.endsAt);
+          let tmp18 = _modDef2175(first.endsAt);
         } else {
-          tmp18 = _modDef2174(0);
+          tmp18 = _modDef2175(0);
         }
         obj7.currentEntitlementEndsAt = tmp18;
         obj7.unactivatedUnits = unactivatedFractionalPremiumUnits;

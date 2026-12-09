@@ -1,6 +1,6 @@
-// === Module 7971: SurveyActionSamplePercents ===
+// === Module 7985: SurveyActionSamplePercents ===
 
-// Module 7971 (SurveyActionSamplePercents)
+// Module 7985 (SurveyActionSamplePercents)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SurveyActionSamplePercents.tsx");

@@ -1,7 +1,7 @@
-// === Module 9859: useSelectedParticipant ===
+// === Module 9875: useSelectedParticipant ===
 
-// Module 9859 (useSelectedParticipant)
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+// Module 9875 (useSelectedParticipant)
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
 
 const require = globalThis.__r;
 

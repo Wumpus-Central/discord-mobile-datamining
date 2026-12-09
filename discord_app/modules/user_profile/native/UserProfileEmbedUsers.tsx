@@ -1,8 +1,8 @@
-// === Module 11795: UserProfileEmbedUsers ===
+// === Module 11828: UserProfileEmbedUsers ===
 
-// Module 11795 (UserProfileEmbedUsers)
-import CodedLink from "CodedLink" /* 5812 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11796 */;
+// Module 11828 (UserProfileEmbedUsers)
+import CodedLink from "CodedLink" /* 5826 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11829 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

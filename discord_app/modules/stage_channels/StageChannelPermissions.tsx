@@ -1,6 +1,6 @@
-// === Module 5046: StageChannelPermissions ===
+// === Module 5061: StageChannelPermissions ===
 
-// Module 5046 (StageChannelPermissions)
+// Module 5061 (StageChannelPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import "BigFlagUtils";

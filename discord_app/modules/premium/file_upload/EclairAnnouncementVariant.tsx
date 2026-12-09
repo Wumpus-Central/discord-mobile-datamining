@@ -1,6 +1,6 @@
-// === Module 19779: EclairAnnouncementVariant ===
+// === Module 19834: EclairAnnouncementVariant ===
 
-// Module 19779 (EclairAnnouncementVariant)
+// Module 19834 (EclairAnnouncementVariant)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 

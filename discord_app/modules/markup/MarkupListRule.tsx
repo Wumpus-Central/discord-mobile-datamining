@@ -1,8 +1,8 @@
-// === Module 6698: MarkupListRule ===
+// === Module 6712: MarkupListRule ===
 
-// Module 6698 (MarkupListRule)
+// Module 6712 (MarkupListRule)
 import _modDef38 from "module_38" /* 38 */;
-import _modDef2073 from "module_2073" /* 2073 */;
+import _modDef2074 from "module_2074" /* 2074 */;
 
 const re2 = /\n{2,}$/;
 const re3 = /(?:^|\n)( *)$/;
@@ -15,7 +15,7 @@ const re9 = /\n *$/;
 let closure_10 = "\n".charCodeAt(0);
 const re11 = /^[ \t\v\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000\ufeff]+$/;
 let obj = {};
-let merged = Object.assign(_modDef2073.defaultRules.list);
+let merged = Object.assign(_modDef2074.defaultRules.list);
 obj.requiredFirstCharacters = "\n *-0123456789".split("");
 obj.match = function match(str, allowList) {
   if (allowList.allowList) {

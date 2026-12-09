@@ -1,6 +1,6 @@
-// === Module 20876: SafetyFlowsModal ===
+// === Module 20938: SafetyFlowsModal ===
 
-// Module 20876 (SafetyFlowsModal)
+// Module 20938 (SafetyFlowsModal)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -14,19 +14,19 @@ export default function SafetyFlowsModal(initialRouteName) {
   setTask = undefined;
   [task, setTask] = noop.useState(initialRouteName.task);
   items = [task];
-  const navigatorScreens = task(7315).useNavigatorScreens(() => {
+  const navigatorScreens = task(7329).useNavigatorScreens(() => {
     const obj = { [closure_1_0(closure_1_2[4]).SafetyFlowScreens.OVERVIEW]: obj2, [closure_1_0(closure_1_2[4]).SafetyFlowScreens.ENTER_EMAIL]: obj3 };
     const obj4 = {
-      headerLeft: first(6831).getHeaderBackButton(),
+      headerLeft: first(6845).getHeaderBackButton(),
       headerTitle() {
         return null;
       },
       render() {
-        return closure_1_5(setTask(20883), {});
+        return closure_1_5(setTask(20945), {});
       }
     };
-    obj[first(20874).SafetyFlowScreens.VERIFY_EMAIL] = obj4;
-    obj[first(20874).SafetyFlowScreens.UPDATE_APP] = {
+    obj[first(20936).SafetyFlowScreens.VERIFY_EMAIL] = obj4;
+    obj[first(20936).SafetyFlowScreens.UPDATE_APP] = {
       headerLeft() {
         return null;
       },
@@ -34,36 +34,25 @@ export default function SafetyFlowsModal(initialRouteName) {
         return null;
       },
       render() {
-        return closure_1_5(setTask(20885), {});
+        return closure_1_5(setTask(20947), {});
       }
     };
-    obj[first(20874).SafetyFlowScreens.AGE_VERIFICATION] = {
-      headerLeft() {
-        return null;
-      },
-      headerTitle() {
-        return null;
-      },
-      render() {
-        return closure_1_5(setTask(20886), {});
-      }
-    };
-    obj[first(20874).SafetyFlowScreens.PARENTAL_CONSENT_CONNECTION] = {
+    obj[first(20936).SafetyFlowScreens.PARENTAL_CONSENT_CONNECTION] = {
       headerShown: false,
       customNavbar() {
-        return closure_1_5(task(20887).ParentalConsentConnectionNavbar, {});
+        return closure_1_5(task(20948).ParentalConsentConnectionNavbar, {});
       },
       render() {
-        return closure_1_5(setTask(20888), {});
+        return closure_1_5(setTask(20949), {});
       }
     };
-    obj[first(20874).SafetyFlowScreens.APP_STORE_PARENTAL_REVOCATION] = {
+    obj[first(20936).SafetyFlowScreens.APP_STORE_PARENTAL_REVOCATION] = {
       headerShown: false,
       render() {
-        return closure_1_5(setTask(20896), {});
+        return closure_1_5(setTask(20957), {});
       }
     };
-    obj[first(20874).SafetyFlowScreens.ERROR] = {
+    obj[first(20936).SafetyFlowScreens.ERROR] = {
       headerLeft() {
         return null;
       },
@@ -71,7 +60,7 @@ export default function SafetyFlowsModal(initialRouteName) {
         return null;
       },
       render() {
-        return closure_1_5(setTask(20897), {});
+        return closure_1_5(setTask(20958), {});
       }
     };
     return obj;
@@ -88,7 +77,7 @@ export default function SafetyFlowsModal(initialRouteName) {
       const tasks = first.flow_context.tasks;
       if (1 !== tasks.length) {
         const tasks1 = first.flow_context.tasks;
-        const mapped = tasks1.map((task_type) => task(dependencyMap[15]).getScreensForTaskType(task_type.task_type));
+        const mapped = tasks1.map((task_type) => task(dependencyMap[14]).getScreensForTaskType(task_type.task_type));
         const found = mapped.filter((item) => null != item);
         let flatResult = found.flat();
       } else {
@@ -98,6 +87,6 @@ export default function SafetyFlowsModal(initialRouteName) {
     }
   }, items);
   const memo1 = noop.useMemo(() => ({ task, setTask }), items1);
-  let obj = task(7315);
-  return jsx(task(20878).SafetyFlowTaskContext.Provider, { value: memo1, children: jsx(task(12281).StepModal, { initialRouteName: initialRouteName.initialScreen, screens: navigatorScreens, steps: memo }) });
+  let obj = task(7329);
+  return jsx(task(20940).SafetyFlowTaskContext.Provider, { value: memo1, children: jsx(task(12317).StepModal, { initialRouteName: initialRouteName.initialScreen, screens: navigatorScreens, steps: memo }) });
 };

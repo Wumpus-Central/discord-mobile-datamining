@@ -1,8 +1,8 @@
-// === Module 10495: AndroidSlayerOTPOrdersExperiment ===
+// === Module 10508: AndroidSlayerOTPOrdersExperiment ===
 
-// Module 10495 (AndroidSlayerOTPOrdersExperiment)
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2192 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 10508 (AndroidSlayerOTPOrdersExperiment)
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2193 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-android-slayer-storefront-otp-orders", kind: "user", defaultConfig: { enabled: false }, variations: null };

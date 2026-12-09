@@ -1,8 +1,8 @@
-// === Module 5147: burst_reactions/BurstReactionEffectUtils ===
+// === Module 5162: burst_reactions/BurstReactionEffectUtils ===
 
-// Module 5147 (burst_reactions/BurstReactionEffectUtils)
-import EmojiUtils from "EmojiUtils" /* 5139 */;
-import getBurstAnimation from "getBurstAnimation" /* 5148 */;
+// Module 5162 (burst_reactions/BurstReactionEffectUtils)
+import EmojiUtils from "EmojiUtils" /* 5154 */;
+import getBurstAnimation from "getBurstAnimation" /* 5163 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -225,7 +225,7 @@ let closure_8 = async function _generateAnimationSourceFromLocalImage(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

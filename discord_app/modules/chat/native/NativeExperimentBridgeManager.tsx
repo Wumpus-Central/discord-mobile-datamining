@@ -1,58 +1,125 @@
-// === Module 20829: NativeExperimentBridgeManager ===
+// === Module 20891: NativeExperimentBridgeManager ===
 
-// Module 20829 (NativeExperimentBridgeManager)
-import _mod17 from "module_17" /* 17 */;
+// Module 20891 (NativeExperimentBridgeManager)
+import initialize from "initialize" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9769 */;
-import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11563 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20830 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9785 */;
+import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11583 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20892 */;
+import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8887 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
-import size from "module_2" /* 2 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
+require = fn;
 function syncYYTextReplacementExperiment() {
   if (obj.isIOS()) {
-    const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
-    if (NSUserDefaultsBridge != null) {
-      const setShouldEnableYYTextReplacement = NSUserDefaultsBridge.setShouldEnableYYTextReplacement;
-      if (setShouldEnableYYTextReplacement != null) {
-        const result = setShouldEnableYYTextReplacement(YYTextReplacementExperiment.shouldEnableYYTextReplacement({ location: "NativeExperimentBridgeManager" }));
-        const tmpResult = YYTextReplacementExperiment;
+    if (c9) {
+      const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
+      result = YYTextReplacementExperiment.shouldEnableYYTextReplacement({ location: "NativeExperimentBridgeManager" });
+      let prop;
+      if (NSUserDefaultsBridge != null) {
+        prop = NSUserDefaultsBridge.setShouldEnableYYTextReplacement;
       }
+      let tmp8 = null != prop;
+      if (tmp8) {
+        tmp8 = result !== result;
+      }
+      if (tmp8) {
+        const result1 = NSUserDefaultsBridge.setShouldEnableYYTextReplacement(result);
+      }
+      const tmpResult = YYTextReplacementExperiment;
     }
   }
   obj = PlatformUtils;
 }
+let closure_11 = async function _initializeExperiments() {
+  if (c2 === 2) {
+    c2 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp3 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c2 = 2;
+      if (0 === c1) {
+        if (arg0 === 1) {
+          c2 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c2 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_0 = tmp4;
+          c1 = 1;
+          c2 = 1;
+          const obj4 = { value: initialize.Store.initialized, done: false };
+          return obj4;
+        }
+      } else if (arg0 === 1) {
+        c2 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c2 = 3;
+        const obj = { value, done: true };
+        return obj;
+      } else {
+        closure_128_9 = true;
+        closure_128_10();
+        c2 = 3;
+        return { value: "JSON", done: null };
+      }
+    } catch (tmp10) {
+      c2 = tmp;
+      throw tmp10;
+    }
+  }
+};
 function updateIOSExperiments() {
   if (obj.isIOS()) {
-    const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
-    if (NSUserDefaultsBridge != null) {
-      const setShouldEnableYYTextReplacement = NSUserDefaultsBridge.setShouldEnableYYTextReplacement;
-      if (setShouldEnableYYTextReplacement != null) {
-        const result = setShouldEnableYYTextReplacement(YYTextReplacementExperiment.shouldEnableYYTextReplacement({ location: "NativeExperimentBridgeManager" }));
-        const tmpResult = YYTextReplacementExperiment;
+    if (c9) {
+      const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
+      result = YYTextReplacementExperiment.shouldEnableYYTextReplacement({ location: "NativeExperimentBridgeManager" });
+      let prop;
+      if (NSUserDefaultsBridge != null) {
+        prop = NSUserDefaultsBridge.setShouldEnableYYTextReplacement;
       }
+      let tmp8 = null != prop;
+      if (tmp8) {
+        tmp8 = result !== result;
+      }
+      if (tmp8) {
+        const result1 = NSUserDefaultsBridge.setShouldEnableYYTextReplacement(result);
+      }
+      const tmpResult = YYTextReplacementExperiment;
     }
   }
   const NSUserDefaultsBridge2 = NativeModules.NSUserDefaultsBridge;
   if (NSUserDefaultsBridge2 != null) {
     const setShouldUseAnchoredChatScroller = NSUserDefaultsBridge2.setShouldUseAnchoredChatScroller;
     if (setShouldUseAnchoredChatScroller != null) {
-      const result1 = setShouldUseAnchoredChatScroller(IOSAnchoredChatScrollerExperiment.shouldUseIOSAnchoredChatScroller({ location: "NativeExperimentBridgeManager" }));
+      const result2 = setShouldUseAnchoredChatScroller(IOSAnchoredChatScrollerExperiment.shouldUseIOSAnchoredChatScroller({ location: "NativeExperimentBridgeManager" }));
       const tmpResult2 = IOSAnchoredChatScrollerExperiment;
     }
   }
   const RNVVideo = NativeModules.RNVVideo;
   if (RNVVideo != null) {
-    const result2 = RNVVideo.setOptimizeConfigureAudio(true);
+    const result3 = RNVVideo.setOptimizeConfigureAudio(true);
   }
   const RNVVideo2 = NativeModules.RNVVideo;
   if (RNVVideo2 != null) {
-    const result3 = RNVVideo2.setUseBackgroundProgressQueue(true);
+    const result4 = RNVVideo2.setUseBackgroundProgressQueue(true);
   }
   obj = PlatformUtils;
 }
@@ -67,12 +134,23 @@ function updateAndroidExperiments() {
     obj5.urlQueryParams = "?limit=" + tmp4;
     obj5.cooldownMs = tmp5;
     obj5.debounceMs = tmp6;
-    const result = NativeCacheModule.setItem("notificationNetworkRequest", JSON.stringify(obj5));
+    result = NativeCacheModule.setItem("notificationNetworkRequest", JSON.stringify(obj5));
   }
 }
-const NativeModules = _mod17.NativeModules;
-let MediaPlaybackExperiment = MediaPlaybackExperiment_mod;
+const NativeModules = fn(17).NativeModules;
+let MediaPlaybackExperiment = fn(8903);
 MediaPlaybackExperiment = MediaPlaybackExperiment.initializeMediaPlaybackExperiment();
+let c9 = false;
+!(function initializeExperiments() {
+  const self = this;
+  const apply = closure_11.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+})();
 const prototype = function NativeExperimentBridgeManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   if (obj.isIOS()) {
@@ -84,12 +162,17 @@ const prototype = function NativeExperimentBridgeManager() {
     const tmp3Result = PlatformUtils;
   }
   applyArgumentsResult.handleUpdate = tmp5;
+  items = [ApexExperimentStore, syncYYTextReplacementExperiment];
+  const items1 = [items];
+  obj = PlatformUtils;
+  applyArgumentsResult.stores = new Map(items1);
   applyArgumentsResult.actions = { APP_STATE_UPDATE: syncYYTextReplacementExperiment, POST_CONNECTION_OPEN: applyArgumentsResult.handleUpdate };
   return applyArgumentsResult;
 }.prototype;
-class prototype extends tmp3 {
+class prototype extends tmp4 {
 }
 const prototype1 = new prototype();
+const size = fn(2);
 let result1 = size.fileFinishedImporting("modules/chat/native/NativeExperimentBridgeManager.tsx");
 
 export default prototype1;

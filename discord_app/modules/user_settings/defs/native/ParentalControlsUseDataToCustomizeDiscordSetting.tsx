@@ -1,21 +1,21 @@
-// === Module 18048: ParentalControlsUseDataToCustomizeDiscordSetting ===
+// === Module 18072: ParentalControlsUseDataToCustomizeDiscordSetting ===
 
-// Module 18048 (ParentalControlsUseDataToCustomizeDiscordSetting)
+// Module 18072 (ParentalControlsUseDataToCustomizeDiscordSetting)
 import util from "util" /* 1113 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8286 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16755 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16760 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8284 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8302 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16793 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16798 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8300 */;
 
 require = fn;
 const Consents = fn(1071).Consents;
-const SettingBuilders = fn(11785);
+const SettingBuilders = fn(11818);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.MNKzyg);
   },
-  parent: fn(8424).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
+  parent: fn(8439).MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   useValue: function useDataToCustomizeDiscordSettingValue() {
     return useParentalControlSettings.useParentalControlledConsent(Consents.PERSONALIZATION).hasConsented;
   },

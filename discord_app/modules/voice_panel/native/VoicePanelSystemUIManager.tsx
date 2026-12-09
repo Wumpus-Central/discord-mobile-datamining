@@ -1,19 +1,19 @@
-// === Module 19999: VoicePanelSystemUIManager ===
+// === Module 20060: VoicePanelSystemUIManager ===
 
-// Module 19999 (VoicePanelSystemUIManager)
+// Module 20060 (VoicePanelSystemUIManager)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 9873 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 9889 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11594).VoicePanelModes;
-const VoicePanelControlsModes = fn(11592).VoicePanelControlsModes;
-const ParticipantTypes = fn(5397).ParticipantTypes;
+const VoicePanelModes = fn(11621).VoicePanelModes;
+const VoicePanelControlsModes = fn(11619).VoicePanelControlsModes;
+const ParticipantTypes = fn(5411).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
 let closure_12 = { code: "(function VoicePanelSystemUIManagerTsx1(){let[focused,mode,controlsSpecs,windowDimensions]=this.__closure;var _focused$get;return{focusedId:(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id,mode:mode.get(),controlsMode:controlsSpecs.get().mode,landscape:windowDimensions.get().landscape};})" };
@@ -135,7 +135,7 @@ export default noop.memo(function VoicePanelSystemUIManager() {
   VoicePanelSystemUIManagerTsx1.__closure = items3;
   VoicePanelSystemUIManagerTsx1.__workletHash = 5587147718300;
   VoicePanelSystemUIManagerTsx1.__initData = tmp13;
-  const items4 = [closure_13, require("cheapWorkletShallowEqual").cheapWorkletShallowEqual, require("module_1711").scheduleOnRN, memo.handleStateChange];
+  const items4 = [closure_13, require("cheapWorkletShallowEqual").cheapWorkletShallowEqual, require("module_1712").scheduleOnRN, memo.handleStateChange];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -156,11 +156,11 @@ export default noop.memo(function VoicePanelSystemUIManager() {
   VoicePanelSystemUIManagerTsx2.__closure = items5;
   VoicePanelSystemUIManagerTsx2.__workletHash = 4961093697158;
   VoicePanelSystemUIManagerTsx2.__initData = tmp18;
-  const animatedReaction = require("module_1658").useAnimatedReaction(VoicePanelSystemUIManagerTsx1, VoicePanelSystemUIManagerTsx2);
+  const animatedReaction = require("module_1659").useAnimatedReaction(VoicePanelSystemUIManagerTsx1, VoicePanelSystemUIManagerTsx2);
   let tmp25 = null;
   if (tmp6[0]) {
     const obj2 = { hidden: !tmp5, barStyle: "light-content" };
-    tmp25 = closure_9(tmp(9871), obj2);
+    tmp25 = closure_9(tmp(9887), obj2);
   }
   const obj3 = { children: null };
   const items6 = [tmp25, closure_9(HomeIndicatorDefault, { prefersHidden: tmp8, prefersDeferringSystemGestures: tmp9[0] })];

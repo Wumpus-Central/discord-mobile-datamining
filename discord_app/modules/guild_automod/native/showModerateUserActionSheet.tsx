@@ -1,12 +1,12 @@
-// === Module 12407: showModerateUserActionSheet ===
+// === Module 12443: showModerateUserActionSheet ===
 
-// Module 12407 (showModerateUserActionSheet)
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+// Module 12443 (showModerateUserActionSheet)
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_automod/native/showModerateUserActionSheet.tsx");
 
 export default function showModerateUserActionSheet(arg0) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12408, dependencyMap.paths), "ModerateUserActionSheet", arg0);
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12444, dependencyMap.paths), "ModerateUserActionSheet", arg0);
 };

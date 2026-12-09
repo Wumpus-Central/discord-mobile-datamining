@@ -1,27 +1,27 @@
-// === Module 10969: ReactionNotification ===
+// === Module 10987: ReactionNotification ===
 
-// Module 10969 (ReactionNotification)
+// Module 10987 (ReactionNotification)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import transitionToChannel from "transitionToChannel" /* 5751 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6576 */;
-import GuildIcon from "GuildIcon" /* 6654 */;
-import EmojiDefault from "Emoji" /* 7579 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9984 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10856 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10858 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10875 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 10876 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10895 */;
-import ForumPostReactionButton from "ForumPostReactionButton" /* 10970 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import transitionToChannel from "transitionToChannel" /* 5765 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6590 */;
+import GuildIcon from "GuildIcon" /* 6668 */;
+import EmojiDefault from "Emoji" /* 7593 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9998 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10874 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10876 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10893 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 10894 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10913 */;
+import ForumPostReactionButton from "ForumPostReactionButton" /* 10988 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -67,9 +67,9 @@ function ReactionNotificationBodyWrapper(arg0) {
   dependencyMap = tmp3;
   const tmp4 = closure_13();
   noop = tmp4;
-  const AnimateEmoji = message(5013).AnimateEmoji;
+  const AnimateEmoji = message(5028).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
-  const previewableMedia = message(10895).usePreviewableMedia(message);
+  const previewableMedia = message(10913).usePreviewableMedia(message);
   items = [setting, reaction, , , ];
   ({ imageEmoji: arr[2], textEmoji: arr[3], italic: arr[4] } = tmp4);
   const emojiHook = noop.useCallback(() => {
@@ -208,9 +208,9 @@ function ReactionNotificationBodyWrapper(arg0) {
     return { text, secondaryText: null };
   }, items1);
   ({ secondaryText, text } = memo);
-  let obj = message(10895);
-  const hasPreviewableMedia = message(10856).useHasPreviewableMedia(message);
-  let obj2 = message(10856);
+  let obj = message(10913);
+  const hasPreviewableMedia = message(10874).useHasPreviewableMedia(message);
+  let obj2 = message(10874);
   if (hasPreviewableMedia) {
     message = obj3.useGetInitialMessagePreview({ message });
   }
@@ -237,7 +237,7 @@ function ReactionNotificationBodyWrapper(arg0) {
     let obj9 = { text, secondaryText, hasMessageContent: tmp3, messagePreview: message };
     return closure_10(ReactionNotificationBody, obj9);
   }
-  obj3 = message(10901);
+  obj3 = message(10919);
 }
 function ReactorNotificationIcon(notification) {
   ({ user, guild, channel } = notification.notification);
@@ -264,14 +264,14 @@ function ReactorNotificationIcon(notification) {
   tmp = closure_13();
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10857);
+const InAppNotificationConstants = fn(10875);
 ({ IN_APP_NOTIFICATION_MAX_HEIGHT: closure_6, NOTIFICATION_PREVIEW_LINE_CLAMP: metroImportDefault } = InAppNotificationConstants);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_8, MessageEmbedTypes: closure_9 } = Constants);
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { newContainerRoleDot: { paddingRight: 4, paddingTop: 0 }, container: { flexDirection: "column" }, textEmoji: { fontSize: 12 }, imageEmoji: null, italic: null, guildIcon: null };
 let PlatformUtils = fn(1361);
 let tmp5;
@@ -384,7 +384,7 @@ export default function ReactionNotification(notification) {
     transitionToChannel.transitionToMessage(channel.id, message.id, { navigationReplace: true });
     InAppNotificationActionCreatorsDefault.clearNotification();
   }, items3);
-  const callback1 = obj2.useCallback(() => ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10903, dependencyMap.paths), { channelId: id }, "in-app-notification-settings-modal"), items4);
+  const callback1 = obj2.useCallback(() => ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(10921, dependencyMap.paths), { channelId: id }, "in-app-notification-settings-modal"), items4);
   let obj4 = { icon: closure_10(ReactorNotificationIcon, { notification, isMilestone: result }), accessoryLabelNode: tmp13Result, header: memo1, onPress: callback, onSettingsPress: callback1, notification, rightAccessory: closure_10(notification(guild[34]).MediaPreviewRightAccessory, { message }), children: null };
   const tmp3Result2 = notification(guild[27]);
   obj4.children = closure_10(id1, { style: tmp.container, children: closure_10(ReactionNotificationBodyWrapper, { message, reaction: notification.reaction, reactionCount: memo, renderAnnouncementText: tmp6, isMilestone: result }) });

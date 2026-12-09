@@ -1,11 +1,11 @@
-// === Module 10028: PremiumFeatureUpsellUtils ===
+// === Module 10042: PremiumFeatureUpsellUtils ===
 
-// Module 10028 (PremiumFeatureUpsellUtils)
+// Module 10042 (PremiumFeatureUpsellUtils)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import SoundboardTypes from "SoundboardTypes" /* 6693 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9965 */;
+import SoundboardTypes from "SoundboardTypes" /* 6707 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9981 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsPages = Constants.AnalyticsPages;
@@ -34,10 +34,6 @@ export function getAnalyticsPage(featureName) {
     return AnalyticsPages.PREMIUM_UPSELL_FILE_UPLOAD;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.SOUNDBOARD_EVERYWHERE === featureName) {
     return AnalyticsPages.PREMIUM_UPSELL_SOUNDBOARD_EVERYWHERE;
-  } else if (EntitlementFeatureNames.EntitlementFeatureNames.CLIENT_THEMES === featureName) {
-    return AnalyticsPages.PREMIUM_UPSELL_CLIENT_THEMES;
-  } else if (EntitlementFeatureNames.EntitlementFeatureNames.APP_ICONS === featureName) {
-    return AnalyticsPages.PREMIUM_UPSELL_APP_ICONS;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.SCHEDULED_MESSAGES === featureName) {
     return AnalyticsPages.PREMIUM_UPSELL_SCHEDULED_MESSAGES;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.STREAM_HIGH_QUALITY === featureName) {
@@ -70,10 +66,6 @@ export function getUpsellType(EMOJIS_EVERYWHERE) {
     return ConstantsIOS.UpsellTypes.UPLOAD;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.SOUNDBOARD_EVERYWHERE === EMOJIS_EVERYWHERE) {
     return ConstantsIOS.UpsellTypes.SOUNDBOARD;
-  } else if (EntitlementFeatureNames.EntitlementFeatureNames.CLIENT_THEMES === EMOJIS_EVERYWHERE) {
-    return ConstantsIOS.UpsellTypes.CLIENT_THEMES;
-  } else if (EntitlementFeatureNames.EntitlementFeatureNames.APP_ICONS === EMOJIS_EVERYWHERE) {
-    return ConstantsIOS.UpsellTypes.APP_ICONS;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.SCHEDULED_MESSAGES === EMOJIS_EVERYWHERE) {
     return ConstantsIOS.UpsellTypes.SCHEDULED_MESSAGES;
   } else if (EntitlementFeatureNames.EntitlementFeatureNames.STREAM_HIGH_QUALITY === EMOJIS_EVERYWHERE) {

@@ -1,18 +1,18 @@
-// === Module 9977: ScheduledMessageUtils ===
+// === Module 9991: ScheduledMessageUtils ===
 
-// Module 9977 (ScheduledMessageUtils)
+// Module 9991 (ScheduledMessageUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import _modDef2174 from "module_2174" /* 2174 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
-import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8584 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9978 */;
+import _modDef2175 from "module_2175" /* 2175 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6133 */;
+import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8599 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 9992 */;
 import _slicedToArray from "module_32" /* 32 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, MessageFlags: metroImportDefault, Permissions: closure_8 } = Constants);
 const PremiumTypes = fn(1391).PremiumTypes;
-const ScheduledMessagesConstants = fn(9964);
+const ScheduledMessagesConstants = fn(9980);
 ({ MAX_SCHEDULE_TIME_AFTER_CREATION_SECONDS: closure_10, MAX_SCHEDULE_TIME_INTO_FUTURE_SECONDS: closure_11, MAX_SCHEDULED_MESSAGES_PER_USER: closure_12, MAX_SCHEDULED_MESSAGES_PER_USER_WITHOUT_NITRO: map1, MIN_SCHEDULE_TIME_INTO_FUTURE_SECONDS: closure_14 } = ScheduledMessagesConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/scheduled_messages/ScheduledMessageUtils.tsx");
@@ -89,15 +89,15 @@ export function canSendScheduledMessagesInChannel(isPrivate) {
   return canResult;
 }
 export function getPresetScheduledTimes() {
-  const addResult = _modDef2174().add(gesture, "seconds");
-  const obj = _modDef2174();
-  const obj2 = _modDef2174();
-  const result = _modDef2174().startOf("day").set("hours", 9);
-  const startOfResult = _modDef2174().startOf("day");
-  const obj5 = _modDef2174();
-  const result1 = _modDef2174().startOf("day").set("hours", 13);
+  const addResult = _modDef2175().add(gesture, "seconds");
+  const obj = _modDef2175();
+  const obj2 = _modDef2175();
+  const result = _modDef2175().startOf("day").set("hours", 9);
+  const startOfResult = _modDef2175().startOf("day");
+  const obj5 = _modDef2175();
+  const result1 = _modDef2175().startOf("day").set("hours", 13);
   const obj3 = { label: null, value: null };
-  const startOfResult1 = _modDef2174().startOf("day");
+  const startOfResult1 = _modDef2175().startOf("day");
   const intl = util.intl;
   const string = intl.string;
   const t = util.t;
@@ -132,16 +132,16 @@ export function getPresetScheduledTimes() {
   const intl3 = tmp6(1113).intl;
   obj6.label = intl3.string(tmp6(1113).t["+P5MmK"]);
   isAfterResult1 = result1.isAfter(addResult);
-  const obj11 = _modDef2174();
-  const startOfResult2 = _modDef2174().startOf("isoWeek");
-  obj6.value = _modDef2174().startOf("isoWeek").add(1, "week").set("hours", 9);
+  const obj11 = _modDef2175();
+  const startOfResult2 = _modDef2175().startOf("isoWeek");
+  obj6.value = _modDef2175().startOf("isoWeek").add(1, "week").set("hours", 9);
   items[2] = obj6;
   return items;
 }
 export function getDefaultScheduledTime() {
-  const obj = _modDef2174();
-  const addResult = _modDef2174().startOf("hour").add(1, "hour");
-  const startOfResult = _modDef2174().startOf("hour");
+  const obj = _modDef2175();
+  const addResult = _modDef2175().startOf("hour").add(1, "hour");
+  const startOfResult = _modDef2175().startOf("hour");
   let addResult1 = addResult;
   if (addResult.isBefore(obj4.add(gesture, "seconds"))) {
     addResult1 = addResult.add(1, "hour");
@@ -153,38 +153,38 @@ export function getScheduledTimeError(isBefore, dependencyMap) {
     const intl2 = util.intl;
     let stringResult = intl2.string(util.t["w/fgvh"]);
   } else {
-    const addResult = _modDef2174().add(closure_1_11, "seconds");
+    const addResult = _modDef2175().add(closure_1_11, "seconds");
     let minResult = addResult;
     if (null != dependencyMap) {
-      const tmpResult = _modDef2174;
+      const tmpResult = _modDef2175;
       const tmpResult3 = SnowflakeUtilsDefault;
       const tmpResultResult = tmpResult(SnowflakeUtilsDefault.extractTimestamp(dependencyMap));
-      minResult = _modDef2174.min(addResult, tmpResultResult.add(refs, "seconds"));
-      const tmpResult4 = _modDef2174;
+      minResult = _modDef2175.min(addResult, tmpResultResult.add(refs, "seconds"));
+      const tmpResult4 = _modDef2175;
     }
     stringResult = null;
     if (isBefore.isAfter(minResult)) {
       const intl = util.intl;
       stringResult = intl.string(util.t.Nt0tz7);
     }
-    const obj2 = _modDef2174();
+    const obj2 = _modDef2175();
   }
   return stringResult;
 }
 export function getEarliestScheduledTime() {
-  return _modDef2174().add(gesture, "seconds");
+  return _modDef2175().add(gesture, "seconds");
 }
 export function getLatestScheduledTime(arg0) {
-  const addResult = _modDef2174().add(closure_1_11, "seconds");
+  const addResult = _modDef2175().add(closure_1_11, "seconds");
   if (null == arg0) {
     return addResult;
   } else {
-    const tmpResult = _modDef2174;
+    const tmpResult = _modDef2175;
     const tmpResult3 = SnowflakeUtilsDefault;
     const tmpResultResult = tmpResult(SnowflakeUtilsDefault.extractTimestamp(arg0));
-    return _modDef2174.min(addResult, tmpResultResult.add(refs, "seconds"));
+    return _modDef2175.min(addResult, tmpResultResult.add(refs, "seconds"));
   }
-  const obj = _modDef2174();
+  const obj = _modDef2175();
 }
 export function getScheduledMessagesLimit() {
   if (obj.isPremium(UserStore.getCurrentUser(), PremiumTypes.TIER_2)) {

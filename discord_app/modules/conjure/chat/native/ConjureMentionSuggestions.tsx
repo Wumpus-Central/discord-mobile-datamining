@@ -1,10 +1,10 @@
-// === Module 19302: ConjureMentionSuggestions ===
+// === Module 19354: ConjureMentionSuggestions ===
 
-// Module 19302 (ConjureMentionSuggestions)
+// Module 19354 (ConjureMentionSuggestions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import TableRowGroup from "TableRowGroup" /* 6894 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import TableRowGroup from "TableRowGroup" /* 6908 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { fileThumbnail: null };
 let size = { width: nativeDefault.space.PX_24, height: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.xs };
 obj2.fileThumbnail = size;
@@ -31,7 +31,7 @@ export default function ConjureMentionSuggestions(arg0) {
     if (found.length > 0) {
       let obj = { title: null, hasIcons: true, children: null };
       const intl = util.intl;
-      obj.title = intl.string(_modDef4340.Vb3sUg);
+      obj.title = intl.string(_modDef4345.Vb3sUg);
       obj.children = found.map((user) => {
         closure_0 = user;
         const obj = { icon: closure_1_3(projectId(fileThumbnail[8]).Avatar, { user: user.user, size: projectId(fileThumbnail[8]).AvatarSizes.XSMALL, guildId: "t" }), label: null, subLabel: null, onPress: null };
@@ -50,7 +50,7 @@ export default function ConjureMentionSuggestions(arg0) {
     if (found1.length > 0) {
       let obj2 = { title: null, hasIcons: true, children: null };
       const intl2 = util.intl;
-      obj2.title = intl2.string(_modDef4340.zA5KLM);
+      obj2.title = intl2.string(_modDef4345.zA5KLM);
       obj2.children = found1.map((file) => {
         projectId = file;
         const obj = {

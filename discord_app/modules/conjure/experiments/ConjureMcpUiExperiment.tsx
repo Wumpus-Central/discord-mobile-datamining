@@ -1,7 +1,7 @@
-// === Module 19045: ConjureMcpUiExperiment ===
+// === Module 19096: ConjureMcpUiExperiment ===
 
-// Module 19045 (ConjureMcpUiExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 19096 (ConjureMcpUiExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-conjure-mcp-ui", kind: "user", defaultConfig: { enabled: false }, variations: null };

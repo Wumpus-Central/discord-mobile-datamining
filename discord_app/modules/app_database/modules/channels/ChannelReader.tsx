@@ -1,8 +1,8 @@
-// === Module 5088: ChannelReader ===
+// === Module 5103: ChannelReader ===
 
-// Module 5088 (ChannelReader)
+// Module 5103 (ChannelReader)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5067 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5082 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const logger = new LoggerDefault("ChannelReader");

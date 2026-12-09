@@ -1,13 +1,13 @@
-// === Module 9564: GameProfileFloatingNav ===
+// === Module 9580: GameProfileFloatingNav ===
 
-// Module 9564 (GameProfileFloatingNav)
+// Module 9580 (GameProfileFloatingNav)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import native from "native" /* 9100 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9565 */;
-import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14529 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import native from "native" /* 9116 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9581 */;
+import YouScreenNavIconMeasurer from "YouScreenNavIconMeasurer" /* 14554 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -70,7 +70,7 @@ function FloatingNav(navigation) {
       return tmp6;
     });
   }, []);
-  require("module_1658");
+  require("module_1659");
   const items1 = [closure_16, tmp9[selectedTab], require("timing/timing").withTiming, 320, closure_13];
   _require = undefined;
   importDefault = undefined;
@@ -108,25 +108,25 @@ function FloatingNav(navigation) {
   GameProfileFloatingNavTsx1.__workletHash = 15050593289877;
   GameProfileFloatingNavTsx1.__initData = tmp11;
   if (isGameProfileCommunitiesMobileEnabled) {
-    let obj3 = { tab: tmp4(9370).GameProfileNavTab.OVERVIEW, IconComponent: tmp4(7864).GameControllerIcon, label: null };
+    let obj3 = { tab: tmp4(9386).GameProfileNavTab.OVERVIEW, IconComponent: tmp4(7878).GameControllerIcon, label: null };
     const intl = tmp4(1113).intl;
     obj3.label = intl.string(tmp4(1113).t.qHmbyh);
     const items3 = [obj3, ];
-    let obj4 = { tab: tmp4(9370).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6760).GroupIcon, label: null };
+    let obj4 = { tab: tmp4(9386).GameProfileNavTab.COMMUNITIES, IconComponent: tmp4(6774).GroupIcon, label: null };
     const intl2 = tmp4(1113).intl;
     obj4.label = intl2.string(tmp4(1113).t["3xFZEo"]);
     items3[1] = obj4;
     const obj5 = { style: tmp3.wrap, pointerEvents: "box-none", onLayout: navigation.onLayout, children: null };
     const obj6 = { colors: memo, style: tmp3.scrim, pointerEvents: "none" };
-    const items4 = [closure_7(tmp(5738), obj6), ];
+    const items4 = [closure_7(tmp(5752), obj6), ];
     const obj7 = { style: tmp3.pill, accessibilityRole: "tablist", children: null };
-    const obj8 = { style: tmp3.pillBlur, pointerEvents: "none", children: closure_7(tmp4(9100).BackgroundBlurFill, {}) };
+    const obj8 = { style: tmp3.pillBlur, pointerEvents: "none", children: closure_7(tmp4(9116).BackgroundBlurFill, {}) };
     const items5 = [closure_7(closure_5, obj8), ];
     const obj9 = { style: tmp3.pillRow, children: null };
     const obj10 = { style: null, pointerEvents: "none" };
     const items6 = [tmp3.selection, tmp16];
     obj10.style = items6;
-    const items7 = [closure_7(tmp(1658).View, obj10), ];
+    const items7 = [closure_7(tmp(1659).View, obj10), ];
     const obj11 = {
       children: items3.map((IconComponent) => {
           const tab = IconComponent.tab;
@@ -145,7 +145,7 @@ function FloatingNav(navigation) {
           }, tab);
         })
     };
-    items7[1] = closure_7(tmp4(14529).YouScreenNavIconMeasurer, obj11);
+    items7[1] = closure_7(tmp4(14554).YouScreenNavIconMeasurer, obj11);
     obj9.children = items7;
     items5[1] = closure_8(closure_5, obj9);
     obj7.children = items5;
@@ -165,9 +165,9 @@ const PX_4 = nativeDefault.space.PX_4;
 const PX_8 = nativeDefault.space.PX_8;
 const PX_48 = nativeDefault.space.PX_48;
 const PX_6 = nativeDefault.space.PX_6;
-const Easing = fn(1658).Easing;
-let closure_13 = Easing.inOut(fn(1658).Easing.cubic);
-const createStyles = fn(5189);
+const Easing = fn(1659).Easing;
+let closure_13 = Easing.inOut(fn(1659).Easing.cubic);
+const createStyles = fn(5204);
 let closure_14 = createStyles.createStyles((bottom) => {
   const obj = { wrap: null, scrim: null, pill: null, pillBlur: null, pillRow: null, selection: null, item: null, label: null };
   const obj2 = {};

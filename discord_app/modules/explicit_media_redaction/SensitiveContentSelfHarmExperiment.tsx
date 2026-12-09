@@ -1,7 +1,7 @@
-// === Module 8601: SensitiveContentSelfHarmExperiment ===
+// === Module 8616: SensitiveContentSelfHarmExperiment ===
 
-// Module 8601 (SensitiveContentSelfHarmExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 8616 (SensitiveContentSelfHarmExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2025-09-sensitive-content-self-harm", kind: "user", defaultConfig: { enabled: false }, variations: null };

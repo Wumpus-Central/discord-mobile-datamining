@@ -1,9 +1,9 @@
-// === Module 5810: InviteCodeUtils ===
+// === Module 5824: InviteCodeUtils ===
 
-// Module 5810 (InviteCodeUtils)
+// Module 5824 (InviteCodeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import _modDef1492 from "module_1492" /* 1492 */;
-import QueryStringUtils from "QueryStringUtils" /* 5811 */;
+import _modDef1493 from "module_1493" /* 1493 */;
+import QueryStringUtils from "QueryStringUtils" /* 5825 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -29,7 +29,7 @@ function generateInviteKeyFromExtraData(arg0) {
       obj[message] = targetMessageId;
     }
   }
-  const json = _modDef1492.stringify(obj);
+  const json = _modDef1493.stringify(obj);
   let combined = baseCode;
   if ("" !== json) {
     const _HermesInternal = HermesInternal;
@@ -53,7 +53,7 @@ export function generateInviteKeyFromUrlParams(match2, search) {
       substr = search.substring(1);
     }
     try {
-      const parsed = _modDef1492.parse(substr);
+      const parsed = _modDef1493.parse(substr);
       const firstQueryStringValue = QueryStringUtils.getFirstQueryStringValue(parsed[event]);
       const tmp12 = readSnowflake(QueryStringUtils.getFirstQueryStringValue(parsed[channel]));
       const obj4 = { baseCode: match2, guildScheduledEventId: firstQueryStringValue, targetChannelId: tmp12, targetMessageId: null };
@@ -76,7 +76,7 @@ export function parseExtraDataFromInviteKey(inviteKey) {
     const obj2 = { baseCode: tmp2 };
     return obj2;
   } else {
-    const parsed = _modDef1492.parse(tmp3);
+    const parsed = _modDef1493.parse(tmp3);
     const firstQueryStringValue = QueryStringUtils.getFirstQueryStringValue(parsed[event]);
     const firstQueryStringValue1 = QueryStringUtils.getFirstQueryStringValue(parsed[channel]);
     let tmp4;
@@ -105,8 +105,8 @@ export function parseExtraDataFromInviteKey(inviteKey) {
   }
   const tmp = _slicedToArray(inviteKey.split("?"), 2);
 }
-export function parseInviteCodeFromInviteKey(code) {
-  return _slicedToArray(code.split("?"), 1)[0];
+export function parseInviteCodeFromInviteKey(inviteKey) {
+  return _slicedToArray(inviteKey.split("?"), 1)[0];
 }
 export function getInviteKeySearchSuffix(inviteKeyFromExtraData) {
   const index = inviteKeyFromExtraData.indexOf("?");

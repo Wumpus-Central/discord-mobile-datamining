@@ -1,17 +1,17 @@
-// === Module 12040: PlaintextFilePreviewModal ===
+// === Module 12075: PlaintextFilePreviewModal ===
 
-// Module 12040 (PlaintextFilePreviewModal)
+// Module 12075 (PlaintextFilePreviewModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6648 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7582 */;
-import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12039 */;
-import useDownloadedFile from "useDownloadedFile" /* 12043 */;
-import _mod12044 from "module_12044" /* 12044 */;
-import PlaintextFileMarkdownPreviewDefault from "PlaintextFileMarkdownPreview" /* 12045 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6662 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7596 */;
+import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12074 */;
+import useDownloadedFile from "useDownloadedFile" /* 12078 */;
+import _mod12079 from "module_12079" /* 12079 */;
+import PlaintextFileMarkdownPreviewDefault from "PlaintextFileMarkdownPreview" /* 12080 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -63,7 +63,7 @@ function PlaintextFilePreviewContent(url) {
       const obj22 = { text: fileContents, notice: bytesLeftNotice };
       obj12.children = jsx(PlaintextFileMarkdownPreviewDefault, { text: fileContents, notice: bytesLeftNotice });
       obj11.children = <hasOwnProperty style={null} contentContainerStyle={null}>{null}</hasOwnProperty>;
-      tmp9Result2 = jsx(_mod12044.ErrorBoundary, { fallback: tmp9Result, children: null }, url);
+      tmp9Result2 = jsx(_mod12079.ErrorBoundary, { fallback: tmp9Result, children: null }, url);
     }
     return tmp9Result2;
   }
@@ -72,7 +72,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
 let closure_8 = { PREVIEW: "PREVIEW" };
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, loadingContainer: { flex: 1, alignItems: "center", justifyContent: "center" }, scroller: { flex: 1 }, scrollerContent: null, code: null, errorContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.scrollerContent = { padding: nativeDefault.space.PX_16 };
@@ -94,7 +94,7 @@ export default function PlaintextFilePreviewModal(url) {
   const tmp2 = first(noop.useState(true), 2);
   first = tmp2[0];
   noop = tmp2[1];
-  const MARKDOWN_LANGUAGES = url(12053).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(12088).MARKDOWN_LANGUAGES;
   const parts = str.split(".");
   const hasItem = MARKDOWN_LANGUAGES.has(parts.slice(-1)[0]);
   const tmp7 = first(noop.useState(true), 2);
@@ -166,12 +166,12 @@ export default function PlaintextFilePreviewModal(url) {
           items,
           children(ref) {
             const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-            const obj = { IconComponent: url(7853).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
+            const obj = { IconComponent: url(7867).MoreHorizontalIcon, accessibilityLabel: null, ref: null };
             const intl = url(1113).intl;
             obj.accessibilityLabel = intl.string(url(1113).t.PdRCRg);
             obj.ref = ref.ref;
             const merged1 = Object.assign(merged);
-            return renderMarkdown(url(7859).HeaderActionButton, obj);
+            return renderMarkdown(url(7873).HeaderActionButton, obj);
           }
         });
       },
@@ -183,5 +183,5 @@ export default function PlaintextFilePreviewModal(url) {
     obj[memo.PREVIEW] = obj2;
     return obj;
   }, items1);
-  return first1(url(12054).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
+  return first1(url(12089).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
 };

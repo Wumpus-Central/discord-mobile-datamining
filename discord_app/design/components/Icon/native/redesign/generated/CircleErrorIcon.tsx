@@ -1,10 +1,10 @@
-// === Module 6920: CircleErrorIcon ===
+// === Module 6934: CircleErrorIcon ===
 
-// Module 6920 (CircleErrorIcon)
+// Module 6934 (CircleErrorIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod6921 from "module_6921" /* 6921 */;
-import _mod6922 from "module_6922" /* 6922 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod6935 from "module_6935" /* 6935 */;
+import _mod6936 from "module_6936" /* 6936 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,8 +26,8 @@ export function CircleErrorIcon(color) {
   const merged = Object.assign(color, Object.assign({ style: 0, secondaryColor: 0, color: 0 }));
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod6921, color: secondaryColor, style }), ];
-  const obj3 = { source: _mod6922, color: INTERACTIVE_ICON_DEFAULT, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod6935, color: secondaryColor, style }), ];
+  const obj3 = { source: _mod6936, color: INTERACTIVE_ICON_DEFAULT, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };

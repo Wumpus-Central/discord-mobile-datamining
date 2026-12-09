@@ -1,26 +1,26 @@
-// === Module 9901: EmbeddedActivitiesActionCreators ===
+// === Module 9917: EmbeddedActivitiesActionCreators ===
 
-// Module 9901 (EmbeddedActivitiesActionCreators)
+// Module 9917 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import dismissible_content from "dismissible_content" /* 5021 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5022 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5110 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5754 */;
-import createProxyTicket from "createProxyTicket" /* 7786 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9866 */;
+import dismissible_content from "dismissible_content" /* 5036 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5037 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5125 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
+import createProxyTicket from "createProxyTicket" /* 7803 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9882 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 11917 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 11952 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
 
 require = fn;
 let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0) {
@@ -80,7 +80,7 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
           closure_141_26 = undefined;
           c17 = 1;
           c18 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -302,9 +302,9 @@ let closure_24 = async function _runPrimaryAppCommandOrJoinEmbeddedActivity(arg0
                 }
                 let tmp2 = type === constants.GUILD_VOICE;
                 application = application.getApplication(arg0);
-                const result = closure_1_0(2156).supportsEmbeddedSurface(application, closure_1_0(5386).EmbeddedSurfaceType.MAIN);
-                const obj = closure_1_0(2156);
-                const result1 = closure_1_0(12186).isActivityInTextSupportedForChannel(type);
+                const result = closure_1_0(2157).supportsEmbeddedSurface(application, closure_1_0(5400).EmbeddedSurfaceType.MAIN);
+                const obj = closure_1_0(2157);
+                const result1 = closure_1_0(12221).isActivityInTextSupportedForChannel(type);
                 if (tmp2) {
                   tmp2 = result;
                 }
@@ -473,7 +473,7 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
           let currentUser;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -604,26 +604,26 @@ let closure_26 = async function _maybeSendPrimaryAppCommand(arg0) {
                               const obj3 = { status: error_status, body: null };
                               const obj4 = { message: error_message, code: error_code };
                               obj3.body = obj4;
-                              const tmp21 = new nonce(5865)(obj3);
+                              const tmp21 = new nonce(5879)(obj3);
                               closure_1_1(tmp21);
                             }
                           }
                         }
                         if (null != error_reason_code) {
-                          if (error_reason_code in nonce(6125).ReasonCodes) {
-                            const tmp14 = new nonce(6125)(error_reason_code);
+                          if (error_reason_code in nonce(6139).ReasonCodes) {
+                            const tmp14 = new nonce(6139)(error_reason_code);
                             closure_1_1(tmp14);
                           }
                         }
                         const obj = nonce(1258);
-                        const tmp3Result = nonce(6125);
-                        closure_1_1(new nonce(6125)(nonce(6125).ReasonCodes.UNKNOWN));
-                        const tmp3Result1 = new nonce(6125)(nonce(6125).ReasonCodes.UNKNOWN);
+                        const tmp3Result = nonce(6139);
+                        closure_1_1(new nonce(6139)(nonce(6139).ReasonCodes.UNKNOWN));
+                        const tmp3Result1 = new nonce(6139)(nonce(6139).ReasonCodes.UNKNOWN);
                       }
                     };
                   }
                 };
-                nonce(11178)(obj);
+                nonce(11197)(obj);
               });
               c5 = 7;
               c6 = 1;
@@ -758,7 +758,7 @@ let closure_28 = async function _joinEmbeddedActivity(arg0) {
           closure_130_15 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -1093,39 +1093,184 @@ let closure_30 = async function _uploadImageAttachment(arg0) {
     }
   })();
 };
-let closure_31 = async function _sendEmbeddedActivityInvite() {
-  await closure_130_1(closure_130_2[55]).createInvite(closure_129_0, { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_2 }, closure_129_3);
-  closure_129_5 = value;
-  if (null != closure_130_10.getChannel(closure_129_1)) {
-    closure_130_1(closure_130_2[57]).sendInvite(closure_129_1, closure_129_5.code, closure_129_3, closure_129_4);
-    closure_130_1(closure_130_2[57]);
+let closure_31 = async function _sendEmbeddedActivityInvite(arg0) {
+  if (c4 === 2) {
+    c4 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c4 = 2;
+      if (0 === c3) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_2 = tmp5;
+          closure_1 = tmp2;
+          closure_129_0 = undefined;
+          closure_129_1 = undefined;
+          closure_129_2 = undefined;
+          closure_129_3 = undefined;
+          closure_129_4 = undefined;
+          ({ activityChannelId: closure_129_0, invitedChannelId: closure_129_1, applicationId: closure_129_2, location: closure_129_3, inviteAnalyticsMetadata: closure_129_4 } = closure_0);
+          closure_129_5 = undefined;
+          c3 = 1;
+          c4 = 1;
+          return { value: "formatToPlainString", done: null };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          const obj5 = { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_2 };
+          c3 = 2;
+          c4 = 1;
+          const obj6 = { value: closure_130_1(closure_130_2[55]).createInvite(closure_129_0, obj5, closure_129_3), done: false };
+          return obj6;
+        }
+      } else if (arg0 === 1) {
+        c4 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 3;
+        const obj8 = { value, done: true };
+        return obj8;
+      } else {
+        closure_129_5 = value;
+        if (null != closure_130_10.getChannel(closure_129_1)) {
+          const obj = closure_130_1(closure_130_2[57]);
+          obj.sendInvite(closure_129_1, closure_129_5.code, closure_129_3, closure_129_4);
+        }
+        c4 = 3;
+        return { value: "JSON", done: null };
+      }
+    } catch (tmp22) {
+      c4 = tmp;
+      throw tmp22;
+    }
   }
-  await "JSON";
-  closure_1 = tmp2;
-  ({ activityChannelId: closure_129_0, invitedChannelId: closure_129_1, applicationId: closure_129_2, location: closure_129_3, inviteAnalyticsMetadata: closure_129_4 } = closure_0);
-  return "formatToPlainString";
 };
-let closure_32 = async function _sendEmbeddedActivityInviteUser() {
-  await closure_130_1(closure_130_2[55]).createInvite(closure_129_0, { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 }, closure_129_3);
-  closure_129_6 = value;
-  await closure_130_1(closure_130_2[58]).ensurePrivateChannel(closure_129_2);
-  closure_129_7 = value;
-  const channel = closure_130_10.getChannel(closure_129_7);
-  if (null == channel) {
-    const _Error = Error;
-    const error = new Error("Private channel not found");
-    throw error;
+let closure_32 = async function _sendEmbeddedActivityInviteUser(arg0) {
+  if (c4 === 2) {
+    c4 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj3 = { value, done: true };
+      return obj3;
+    } else {
+      return { value: "JSON", done: null };
+    }
+  } else {
+    try {
+      c4 = 2;
+      if (0 === c3) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else {
+          closure_2 = tmp5;
+          closure_1 = tmp2;
+          closure_129_0 = undefined;
+          closure_129_1 = undefined;
+          closure_129_2 = undefined;
+          closure_129_3 = undefined;
+          closure_129_4 = undefined;
+          closure_129_5 = undefined;
+          ({ channelId: closure_129_0, applicationId: closure_129_1, userId: closure_129_2, location: closure_129_3, inviteAnalyticsMetadata: closure_129_4, prefixedContent: closure_129_5 } = closure_0);
+          closure_129_6 = undefined;
+          closure_129_7 = undefined;
+          let channel;
+          let content;
+          c3 = 1;
+          c4 = 1;
+          return { value: "formatToPlainString", done: null };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj6 = { value, done: true };
+          return obj6;
+        } else {
+          const obj7 = { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 };
+          c3 = 2;
+          c4 = 1;
+          const obj8 = { value: closure_130_1(closure_130_2[55]).createInvite(closure_129_0, obj7, closure_129_3), done: false };
+          return obj8;
+        }
+      } else if (2 === tmp5) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj9 = { value, done: true };
+          return obj9;
+        } else {
+          closure_129_6 = value;
+          c3 = 3;
+          c4 = 1;
+          const obj10 = { value: closure_130_1(closure_130_2[58]).ensurePrivateChannel(closure_129_2), done: false };
+          return obj10;
+        }
+      } else if (arg0 === 1) {
+        c4 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 3;
+        const obj12 = { value, done: true };
+        return obj12;
+      } else {
+        closure_129_7 = value;
+        channel = closure_130_10.getChannel(closure_129_7);
+        if (null == channel) {
+          const _Error = Error;
+          const error = new Error("Private channel not found");
+          throw error;
+        } else {
+          content = undefined;
+          if (null != closure_129_5) {
+            content = closure_130_1(closure_130_2[59]).parse(channel, closure_129_5).content;
+            const obj = closure_130_1(closure_130_2[59]);
+          }
+          const obj2 = closure_130_1(closure_130_2[57]);
+          obj2.sendInvite(closure_129_7, closure_129_6.code, closure_129_3, closure_129_4, content);
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      }
+    } catch (tmp33) {
+      c4 = tmp;
+      throw tmp33;
+    }
   }
-  if (null != closure_129_5) {
-    const content = closure_130_1(closure_130_2[59]).parse(channel, closure_129_5).content;
-    closure_130_1(closure_130_2[59]);
-  }
-  { target_type: closure_130_0(closure_130_2[56]).InviteTargetTypes.EMBEDDED_APPLICATION, target_application_id: closure_129_1 };
-  closure_130_1(closure_130_2[57]).sendInvite(closure_129_7, closure_129_6.code, closure_129_3, closure_129_4, content);
-  await "JSON";
-  closure_1 = tmp2;
-  ({ channelId: closure_129_0, applicationId: closure_129_1, userId: closure_129_2, location: closure_129_3, inviteAnalyticsMetadata: closure_129_4, prefixedContent: closure_129_5 } = closure_0);
-  return "formatToPlainString";
 };
 let closure_33 = async function _validateTestMode(arg0) {
   if (c1 === 2) {
@@ -1320,12 +1465,12 @@ let closure_34 = async function _refreshProxyTicket() {
     }
   })();
 };
-let closure_5 = fn(9902).getOrFetchApplicationCommandIndexForTarget;
-let closure_16 = fn(2149).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
+let closure_5 = fn(9918).getOrFetchApplicationCommandIndexForTarget;
+let closure_16 = fn(2150).SUPPORTED_ACTIVITY_IN_TEXT_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, AnalyticsGameOpenTypes: closure_18, ChannelTypes: closure_19, Endpoints: closure_20, PopoutWindowKeys: closure_21 } = Constants);
 const INSTALL_LESS_APP_IDS = fn(1366).INSTALL_LESS_APP_IDS;
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 let closure_25 = { NO_PRIMARY_APP_COMMAND: 1, [1]: "NO_PRIMARY_APP_COMMAND", UNAUTHORIZED: 2, [2]: "UNAUTHORIZED", NO_CHANNEL: 3, [3]: "NO_CHANNEL", FAILED_ACTIVITY_LAUNCH_CHECKS: 4, [4]: "FAILED_ACTIVITY_LAUNCH_CHECKS" };
 let closure_27 = { OTHER: 0, [0]: "OTHER", NO_APPLICATION_ID: 1, [1]: "NO_APPLICATION_ID", UNKNOWN_USER_OR_APPLICATION: 2, [2]: "UNKNOWN_USER_OR_APPLICATION", INVALID_CHANNEL: 3, [3]: "INVALID_CHANNEL", LAUNCHABILITY_CHECK_FAILED_OTHER: 4, [4]: "LAUNCHABILITY_CHECK_FAILED_OTHER", NO_USE_EMBEDDED_ACTIVITIES_PERMISSION: 5, [5]: "NO_USE_EMBEDDED_ACTIVITIES_PERMISSION", ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS: 6, [6]: "ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS", FAILED_ACTIVITY_LAUNCH_CHECKS: 7, [7]: "FAILED_ACTIVITY_LAUNCH_CHECKS", NOT_CONNECTED_TO_VOICE_CHANNEL: 8, [8]: "NOT_CONNECTED_TO_VOICE_CHANNEL", AIT_NOT_ENABLED_FOR_USER: 9, [9]: "AIT_NOT_ENABLED_FOR_USER", CHANNEL_CONTENT_GATED: 10, [10]: "CHANNEL_CONTENT_GATED" };
 const size = fn(2);

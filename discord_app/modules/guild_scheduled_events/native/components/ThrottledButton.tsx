@@ -1,7 +1,7 @@
-// === Module 9202: ThrottledButton ===
+// === Module 9218: ThrottledButton ===
 
-// Module 9202 (ThrottledButton)
-import components_Button_Button from "components/Button/Button" /* 5725 */;
+// Module 9218 (ThrottledButton)
+import components_Button_Button from "components/Button/Button" /* 5739 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

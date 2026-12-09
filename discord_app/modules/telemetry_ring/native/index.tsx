@@ -2,11 +2,11 @@
 
 // Module 1246 (TelemetryRingLifecycle)
 import telemetry_ring_TelemetryRingLifecycleDefault from "telemetry_ring/TelemetryRingLifecycle" /* 1247 */;
-import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2127 */;
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2128 */;
-import TelemetryRingNative from "TelemetryRingNative" /* 2131 */;
-import SentryTelemetryDefault from "SentryTelemetry" /* 15986 */;
-import NormalTelemetryDefault from "NormalTelemetry" /* 15987 */;
+import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2128 */;
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2129 */;
+import TelemetryRingNative from "TelemetryRingNative" /* 2132 */;
+import SentryTelemetryDefault from "SentryTelemetry" /* 16013 */;
+import NormalTelemetryDefault from "NormalTelemetry" /* 16014 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/telemetry_ring/native/index.tsx");

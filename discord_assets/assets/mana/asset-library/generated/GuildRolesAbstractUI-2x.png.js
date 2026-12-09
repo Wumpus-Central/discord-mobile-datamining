@@ -1,6 +1,6 @@
-// === Module 12271: ? ===
+// === Module 12307: ? ===
 
-// Module 12271
+// Module 12307
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GuildRolesAbstractUI-2x.png.js");

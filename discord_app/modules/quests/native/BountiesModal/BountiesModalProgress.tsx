@@ -1,21 +1,21 @@
-// === Module 16989: BountiesModalProgress ===
+// === Module 17027: BountiesModalProgress ===
 
-// Module 16989 (BountiesModalProgress)
+// Module 17027 (BountiesModalProgress)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import timingPresets from "timingPresets" /* 6642 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import timingPresets from "timingPresets" /* 6656 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_9 = createStyles.createStyles(() => {
   const obj = { progressContainer: { height: 4 }, progressTrack: null, progressBar: null, progressBarGlowLayer: null };
   const obj2 = {};
@@ -67,7 +67,7 @@ export default function BountiesModalProgress(progress) {
   BountiesModalProgressTsx1.__closure = items1;
   BountiesModalProgressTsx1.__workletHash = 13607903947935;
   BountiesModalProgressTsx1.__initData = tmp11;
-  const animatedStyle = _mod1658.useAnimatedStyle(BountiesModalProgressTsx1);
+  const animatedStyle = _mod1659.useAnimatedStyle(BountiesModalProgressTsx1);
   const items2 = [closure_11, timing_timing.withTiming, progress, tmp3, timingPresets.timingNone, timingPresets.timingFast];
   c0 = undefined;
   c1 = undefined;
@@ -85,7 +85,7 @@ export default function BountiesModalProgress(progress) {
   BountiesModalProgressTsx2.__closure = items3;
   BountiesModalProgressTsx2.__workletHash = 7029081522716;
   BountiesModalProgressTsx2.__initData = tmp16;
-  const animatedStyle1 = _mod1658.useAnimatedStyle(BountiesModalProgressTsx2);
+  const animatedStyle1 = _mod1659.useAnimatedStyle(BountiesModalProgressTsx2);
   const obj2 = { style: null, children: null };
   const items4 = [tmp.progressContainer, style, animatedStyle];
   obj2.style = items4;
@@ -93,12 +93,12 @@ export default function BountiesModalProgress(progress) {
   const obj4 = { style: null };
   const items6 = [tmp.progressBarGlowLayer, animatedStyle1];
   obj4.style = items6;
-  items5[1] = metroImportDefault(_modDef1658.View, obj4);
+  items5[1] = metroImportDefault(_modDef1659.View, obj4);
   const obj5 = { style: null };
   const items7 = [tmp.progressBar, animatedStyle1];
   obj5.style = items7;
-  items5[2] = metroImportDefault(_modDef1658.View, obj5);
+  items5[2] = metroImportDefault(_modDef1659.View, obj5);
   obj2.children = items5;
-  return React5(_modDef1658.View, obj2);
+  return React5(_modDef1659.View, obj2);
 };
 export const PROGRESS_BAR_HEIGHT = 4;

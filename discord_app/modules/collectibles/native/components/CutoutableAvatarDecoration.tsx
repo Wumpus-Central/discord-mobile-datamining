@@ -1,9 +1,9 @@
-// === Module 8773: CutoutableAvatarDecoration ===
+// === Module 8789: CutoutableAvatarDecoration ===
 
-// Module 8773 (CutoutableAvatarDecoration)
+// Module 8789 (CutoutableAvatarDecoration)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 
 require = fn;
 const jsx = fn(21).jsx;

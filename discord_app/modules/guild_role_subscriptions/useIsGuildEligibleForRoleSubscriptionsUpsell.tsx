@@ -1,9 +1,9 @@
-// === Module 18420: useIsGuildEligibleForRoleSubscriptionsUpsell ===
+// === Module 18444: useIsGuildEligibleForRoleSubscriptionsUpsell ===
 
-// Module 18420 (useIsGuildEligibleForRoleSubscriptionsUpsell)
+// Module 18444 (useIsGuildEligibleForRoleSubscriptionsUpsell)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 5056 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import GuildRecord from "GuildRecord" /* 5071 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

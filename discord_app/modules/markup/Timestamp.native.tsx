@@ -1,14 +1,14 @@
-// === Module 10892: Timestamp ===
+// === Module 10910: Timestamp ===
 
-// Module 10892 (Timestamp)
+// Module 10910 (Timestamp)
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
-import useFormattedTimestampDefault from "useFormattedTimestamp" /* 10893 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
+import useFormattedTimestampDefault from "useFormattedTimestamp" /* 10911 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { timestamp: { color: nativeDefault.colors.TEXT_DEFAULT, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -34,7 +34,7 @@ export default function Timestamp(node) {
     obj2.style = timestamp2;
     obj2.onPress = fn;
     obj2.children = tmp3;
-    let tmp4Result = jsx(node(5711).Text, { variant, color: "none", style: null, onPress: null, children: null });
+    let tmp4Result = jsx(node(5725).Text, { variant, color: "none", style: null, onPress: null, children: null });
   } else {
     let timestamp = tmp.timestamp;
     if (timestamp == null) {

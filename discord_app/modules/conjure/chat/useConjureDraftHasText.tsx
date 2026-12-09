@@ -1,9 +1,9 @@
-// === Module 19106: useConjureDraftHasText ===
+// === Module 19156: useConjureDraftHasText ===
 
-// Module 19106 (useConjureDraftHasText)
+// Module 19156 (useConjureDraftHasText)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19107 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19157 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/chat/useConjureDraftHasText.tsx");

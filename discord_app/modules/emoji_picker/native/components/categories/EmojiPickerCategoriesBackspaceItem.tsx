@@ -1,9 +1,9 @@
-// === Module 11109: EmojiPickerCategoriesBackspaceItem ===
+// === Module 11128: EmojiPickerCategoriesBackspaceItem ===
 
-// Module 11109 (EmojiPickerCategoriesBackspaceItem)
+// Module 11128 (EmojiPickerCategoriesBackspaceItem)
 import util from "util" /* 1113 */;
-import Timers from "Timers" /* 5032 */;
-import BackspaceIcon from "BackspaceIcon" /* 11110 */;
+import Timers from "Timers" /* 5047 */;
+import BackspaceIcon from "BackspaceIcon" /* 11129 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

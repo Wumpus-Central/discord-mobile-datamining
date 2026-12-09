@@ -1,15 +1,15 @@
-// === Module 20623: GuildSettingsModalCommunityIntro ===
+// === Module 20682: GuildSettingsModalCommunityIntro ===
 
-// Module 20623 (GuildSettingsModalCommunityIntro)
+// Module 20682 (GuildSettingsModalCommunityIntro)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ToastUtils from "ToastUtils" /* 5901 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20628 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ToastUtils from "ToastUtils" /* 5915 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20690 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9184 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9200 */;
 
 const require = globalThis.__r;
 
@@ -32,7 +32,7 @@ const Constants = fn(1071);
 ({ HelpdeskArticles: closure_9, GuildFeatures: closure_10, GuildSettingsSections: closure_11, Permissions: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { height: "100%" }, contentPadding: { padding: 16 }, header: { textAlign: "center", marginBottom: 8 }, body: { textAlign: "center", marginBottom: 24 }, details: { textAlign: "center", marginTop: 24 }, headerImage: { width: "100%" }, features: { marginTop: 32, marginBottom: 32 }, featureCard: { backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, flex: 1, flexDirection: "row", padding: 16, borderRadius: nativeDefault.radii.sm, marginTop: 8, alignItems: "flex-start" }, featureIcon: null, featureDescription: null };
 let obj3 = { backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, flex: 1, flexDirection: "row", padding: 16, borderRadius: nativeDefault.radii.sm, marginTop: 8, alignItems: "flex-start" };
 obj2.featureIcon = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, borderRadius: 40, marginRight: 16, padding: 8 };
@@ -78,43 +78,41 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
       const replaced = navigation.replace(constants3.COMMUNITY, obj2);
     }
   }, items3);
-  const obj4 = require("initialize");
-  const obj6 = { children: null };
-  const obj7 = { style: tmp.container, contentContainerStyle: null, children: null };
+  const obj5 = { children: null };
+  const obj6 = { style: tmp.container, contentContainerStyle: null, children: null };
   const items4 = [tmp.contentPadding, contentContainerStyle.contentContainerStyle];
-  obj7.contentContainerStyle = items4;
-  const introHeaderSource = require("IntroHeader").useIntroHeaderSource();
-  const items5 = [closure_13(onClose(navigation[18]), { resizeMode: "contain", source: introHeaderSource, style: tmp.headerImage }), , , , , ];
-  const obj9 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
+  obj6.contentContainerStyle = items4;
+  const items5 = [closure_13(require("IntroHeaderIllustration").IntroHeaderIllustration, { resizeMode: "contain", style: tmp.headerImage }), , , , , ];
+  const obj8 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: null };
   const intl = require("util").intl;
-  obj9.children = intl.string(require("util").t["M/gBcA"]);
-  items5[1] = closure_13(require("Text/Text").Heading, obj9);
-  const obj10 = { style: tmp.body, variant: "body-md/medium", color: "text-default", children: null };
+  obj8.children = intl.string(require("util").t["M/gBcA"]);
+  items5[1] = closure_13(require("Text/Text").Heading, obj8);
+  const obj9 = { style: tmp.body, variant: "body-md/medium", color: "text-default", children: null };
   const intl2 = require("util").intl;
-  const obj11 = { helpdeskArticle: null };
-  const obj5 = require("IntroHeader");
-  const obj8 = { resizeMode: "contain", source: introHeaderSource, style: tmp.headerImage };
-  obj11.helpdeskArticle = onClose(navigation[19]).getArticleURL(constants.FRIEND_COMMUNITY_DISCOVERABLE_GUILD_TYPES);
-  obj10.children = intl2.format(require("util").t["52EgsM"], obj11);
-  items5[2] = closure_13(require("Text/Text").Text, obj10);
-  const obj13 = { text: null, onPress: null, disabled: null };
+  const obj10 = { helpdeskArticle: null };
+  const obj4 = require("initialize");
+  const obj7 = { resizeMode: "contain", style: tmp.headerImage };
+  obj10.helpdeskArticle = onClose(navigation[18]).getArticleURL(constants.FRIEND_COMMUNITY_DISCOVERABLE_GUILD_TYPES);
+  obj9.children = intl2.format(require("util").t["52EgsM"], obj10);
+  items5[2] = closure_13(require("Text/Text").Text, obj9);
+  const obj12 = { text: null, onPress: null, disabled: null };
   const intl3 = require("util").intl;
-  obj13.text = intl3.string(require("util").t.LhlgY9);
-  obj13.onPress = function handlePress() {
+  obj12.text = intl3.string(require("util").t.LhlgY9);
+  obj12.onPress = function handlePress() {
     if (stateFromStores1) {
       EnableCommunityModalActionCreatorsDefault.open();
     } else {
       ToastUtils.communityAdminOnly();
     }
   };
-  obj13.disabled = !stateFromStores1;
-  items5[3] = closure_13(require("components/Button/Button").Button, obj13);
-  const obj14 = { style: tmp.details, variant: "body-sm/medium", color: "text-default", children: null };
+  obj12.disabled = !stateFromStores1;
+  items5[3] = closure_13(require("components/Button/Button").Button, obj12);
+  const obj13 = { style: tmp.details, variant: "body-sm/medium", color: "text-default", children: null };
   const intl4 = require("util").intl;
-  obj14.children = intl4.string(require("util").t.HgTI2N);
-  items5[4] = closure_13(require("Text/Text").Text, obj14);
-  const obj15 = { style: tmp.features, children: null };
-  const obj16 = {
+  obj13.children = intl4.string(require("util").t.HgTI2N);
+  items5[4] = closure_13(require("Text/Text").Text, obj13);
+  const obj14 = { style: tmp.features, children: null };
+  const obj15 = {
     icon() {
       return closure_1_13(require("AnalyticsIcon").AnalyticsIcon, { color: onClose(navigation[8]).unsafe_rawColors.GREEN_360 });
     },
@@ -122,15 +120,15 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
     body: null
   };
   const intl5 = require("util").intl;
-  obj16.header = intl5.string(require("util").t.oVQF2y);
+  obj15.header = intl5.string(require("util").t.oVQF2y);
   const intl6 = require("util").intl;
-  obj16.body = intl6.format(require("util").t.A6G7ak, {
+  obj15.body = intl6.format(require("util").t.A6G7ak, {
     featureHook(children, arg1) {
       return closure_1_13(require("Text/Text").Text, { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children }, arg1);
     }
   });
-  const items6 = [obj16, , ];
-  const obj18 = {
+  const items6 = [obj15, , ];
+  const obj17 = {
     icon() {
       return closure_1_13(require("LightbulbIcon").LightbulbIcon, { color: onClose(navigation[8]).unsafe_rawColors.YELLOW_300 });
     },
@@ -138,9 +136,9 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
     body: null
   };
   const intl7 = require("util").intl;
-  obj18.header = intl7.string(require("util").t["0rJl9y"]);
+  obj17.header = intl7.string(require("util").t["0rJl9y"]);
   const intl8 = require("util").intl;
-  obj18.body = intl8.format(require("util").t.XsCNky, {
+  obj17.body = intl8.format(require("util").t.XsCNky, {
     infoHook() {
       return null;
     },
@@ -148,8 +146,8 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
       return closure_1_13(require("Text/Text").Text, { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children }, arg1);
     }
   });
-  items6[1] = obj18;
-  const obj20 = {
+  items6[1] = obj17;
+  const obj19 = {
     icon() {
       return closure_1_13(require("CircleInformationIcon").CircleInformationIcon, { color: onClose(navigation[8]).unsafe_rawColors.PLATFORM_PARTNER });
     },
@@ -157,17 +155,17 @@ export default function GuildSettingsModalCommunityIntro(contentContainerStyle) 
     body: null
   };
   const intl9 = require("util").intl;
-  obj20.header = intl9.string(require("util").t.W2kLJC);
+  obj19.header = intl9.string(require("util").t.W2kLJC);
   const intl10 = require("util").intl;
-  obj20.body = intl10.string(require("util").t.hyNkHz);
-  items6[2] = obj20;
-  obj15.children = items6.map((item, index) => {
+  obj19.body = intl10.string(require("util").t.hyNkHz);
+  items6[2] = obj19;
+  obj14.children = items6.map((item, index) => {
     const merged = Object.assign(item);
     return closure_1_13(FeatureCard, {}, index);
   });
-  items5[5] = closure_13(stateFromStores1, obj15);
-  obj7.children = items5;
-  const items7 = [closure_14(stateFromStores2, obj7), closure_13(require("NavScrim").NavScrim, {})];
-  obj6.children = items7;
-  return closure_14(closure_15, obj6);
+  items5[5] = closure_13(stateFromStores1, obj14);
+  obj6.children = items5;
+  const items7 = [closure_14(stateFromStores2, obj6), closure_13(require("NavScrim").NavScrim, {})];
+  obj5.children = items7;
+  return closure_14(closure_15, obj5);
 };

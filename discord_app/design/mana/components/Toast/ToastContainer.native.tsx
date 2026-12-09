@@ -1,10 +1,10 @@
-// === Module 15436: ToastContainer ===
+// === Module 15462: ToastContainer ===
 
-// Module 15436 (ToastContainer)
+// Module 15462 (ToastContainer)
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import TransitionGroup_TransitionGroup from "TransitionGroup/TransitionGroup" /* 5255 */;
-import OverlayViewDefault from "OverlayView" /* 5638 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import TransitionGroup_TransitionGroup from "TransitionGroup/TransitionGroup" /* 5269 */;
+import OverlayViewDefault from "OverlayView" /* 5652 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,17 +15,17 @@ function AnimatedToast(cleanUp) {
   cleanUp = cleanUp.cleanUp;
   ({ entry, enterDelayMs } = cleanUp);
   let tmp = c12();
-  const sharedValue = require("module_1658").useSharedValue(0);
-  obj = require("module_1658");
+  const sharedValue = require("module_1659").useSharedValue(0);
+  obj = require("module_1659");
   const tmp2 = _require;
-  const sharedValue1 = require("module_1658").useSharedValue(c8.HIDDEN);
+  const sharedValue1 = require("module_1659").useSharedValue(c8.HIDDEN);
   _slicedToArray = sharedValue1;
-  obj2 = require("module_1658");
-  const sharedValue2 = require("module_1658").useSharedValue(false);
+  obj2 = require("module_1659");
+  const sharedValue2 = require("module_1659").useSharedValue(false);
   noop = sharedValue2;
   [first, c6] = noop.useState(false);
-  const obj3 = require("module_1658");
-  items = [c14, position, sharedValue, sharedValue2, sharedValue1, c8, _slicedToArray(noop.useState(enterDelayMs), 1)[0], require("module_1658").interpolate, c9, require("module_1658").withDelay, require("timing/timing").withTiming, c10, c13, state, require("TransitionGroup/TransitionGroup").TransitionStates, require("module_1711").scheduleOnRN, cleanUp];
+  const obj3 = require("module_1659");
+  items = [c14, position, sharedValue, sharedValue2, sharedValue1, c8, _slicedToArray(noop.useState(enterDelayMs), 1)[0], require("module_1659").interpolate, c9, require("module_1659").withDelay, require("timing/timing").withTiming, c10, c13, state, require("TransitionGroup/TransitionGroup").TransitionStates, require("module_1712").scheduleOnRN, cleanUp];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -139,7 +139,7 @@ function AnimatedToast(cleanUp) {
   ToastContainerNativeTsx2.__workletHash = 2210438006804;
   ToastContainerNativeTsx2.__initData = tmp9;
   let items2 = [sharedValue1, cleanUp, sharedValue2, first, state];
-  const animatedStyle = require("module_1658").useAnimatedStyle(ToastContainerNativeTsx2);
+  const animatedStyle = require("module_1659").useAnimatedStyle(ToastContainerNativeTsx2);
   const effect = obj4.useEffect(() => {
     if (c0 === TransitionGroup_TransitionGroup.TransitionStates.YEETED) {
       if (_undefined4.get()) {
@@ -165,8 +165,8 @@ function AnimatedToast(cleanUp) {
   let items4 = [tmp.toast, "top" === position ? tmp.toastTop : tmp.toastBottom, animatedStyle];
   obj6.style = items4;
   const merged = Object.assign(entry.toast);
-  obj6.children = jsx(tmp2(15432).Toast, {});
-  return jsx(_modDef1658.View, obj6);
+  obj6.children = jsx(tmp2(15458).Toast, {});
+  return jsx(_modDef1659.View, obj6);
 }
 function getItemKey(key) {
   return String(key.key);
@@ -181,10 +181,10 @@ let items = [, ];
 let obj2 = { duration: null, easing: null };
 const ANIMATION_DURATION_MS = nativeDefault.modules.toast.ANIMATION_DURATION_MS;
 obj2.duration = ANIMATION_DURATION_MS.resolve({});
-obj2.easing = fn(1658).Easing.linear;
+obj2.easing = fn(1659).Easing.linear;
 const QUEUE_ENTER_DELAY_MS = nativeDefault.modules.toast.QUEUE_ENTER_DELAY_MS;
 let closure_11 = QUEUE_ENTER_DELAY_MS.resolve({});
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj4 = { container: null, bounds: null, toast: null, toastTop: null, toastBottom: null };
 let obj5 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

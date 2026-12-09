@@ -1,9 +1,9 @@
-// === Module 17426: EmojiCowboyHatFaceIcon ===
+// === Module 17448: EmojiCowboyHatFaceIcon ===
 
-// Module 17426 (EmojiCowboyHatFaceIcon)
+// Module 17448 (EmojiCowboyHatFaceIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod17427 from "module_17427" /* 17427 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod17449 from "module_17449" /* 17449 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiCowboyHatFaceIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17427, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17449, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,9 +1,9 @@
-// === Module 7618: useAuthorizationApp ===
+// === Module 7632: useAuthorizationApp ===
 
-// Module 7618 (useAuthorizationApp)
+// Module 7632 (useAuthorizationApp)
 import noop from "module_19" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
 
 const require = globalThis.__r;
 

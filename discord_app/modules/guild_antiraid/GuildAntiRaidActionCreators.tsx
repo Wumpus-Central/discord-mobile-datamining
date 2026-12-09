@@ -1,14 +1,14 @@
-// === Module 12405: GuildAntiRaidActionCreators ===
+// === Module 12441: GuildAntiRaidActionCreators ===
 
-// Module 12405 (GuildAntiRaidActionCreators)
+// Module 12441 (GuildAntiRaidActionCreators)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef2174 from "module_2174" /* 2174 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
-import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 10861 */;
+import _modDef2175 from "module_2175" /* 2175 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
+import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 10879 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5075 */;
 
 require = fn;
 let closure_9 = async function _setGuildRaidAlerts(arg0, arg1) {
@@ -91,9 +91,9 @@ let closure_10 = async function _setGuildIncidentActions() {
   }
   let toISOStringResult = null;
   if (tmp5) {
-    _modDef2174();
-    toISOStringResult = _modDef2174().add(tmp8, "hours").toISOString();
-    _modDef2174().add(tmp8, "hours");
+    _modDef2175();
+    toISOStringResult = _modDef2175().add(tmp8, "hours").toISOString();
+    _modDef2175().add(tmp8, "hours");
   }
   let tmp12 = null;
   if (closure_1) {
@@ -186,7 +186,7 @@ let closure_12 = async function _handleReportRaid(arg0) {
     }
   }
 };
-const DEFAULT_LOCKDOWN_DURATION = fn(8478).DEFAULT_LOCKDOWN_DURATION;
+const DEFAULT_LOCKDOWN_DURATION = fn(8493).DEFAULT_LOCKDOWN_DURATION;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, Endpoints: metroImportDefault, GuildFeatures: closure_8 } = Constants);
 const size = fn(2);

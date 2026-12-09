@@ -1,15 +1,15 @@
-// === Module 19099: conjureSettingsAsks ===
+// === Module 19149: conjureSettingsAsks ===
 
-// Module 19099 (conjureSettingsAsks)
+// Module 19149 (conjureSettingsAsks)
 import util from "util" /* 1113 */;
-import conjureChatTurns from "conjureChatTurns" /* 7754 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 18971 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19100 */;
-import conjureSettingsSummary from "conjureSettingsSummary" /* 19101 */;
+import conjureChatTurns from "conjureChatTurns" /* 7768 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 19022 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19150 */;
+import conjureSettingsSummary from "conjureSettingsSummary" /* 19151 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import ConjureChatStore from "ConjureChatStore" /* 7753 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7817 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import ConjureChatStore from "ConjureChatStore" /* 7767 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7831 */;
 
 const require = globalThis.__r;
 

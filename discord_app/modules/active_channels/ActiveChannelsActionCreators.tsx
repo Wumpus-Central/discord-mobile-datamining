@@ -1,6 +1,6 @@
-// === Module 18230: ActiveChannelsActionCreators ===
+// === Module 18254: ActiveChannelsActionCreators ===
 
-// Module 18230 (ActiveChannelsActionCreators)
+// Module 18254 (ActiveChannelsActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -42,7 +42,7 @@ let closure_5 = async function _fetchActiveChannels(arg0) {
           closure_131_3 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

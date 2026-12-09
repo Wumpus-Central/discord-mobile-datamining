@@ -1,13 +1,13 @@
-// === Module 8877: useMediaViewerSyncer ===
+// === Module 8893: useMediaViewerSyncer ===
 
-// Module 8877 (useMediaViewerSyncer)
-import _mod1658 from "module_1658" /* 1658 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8852 */;
+// Module 8893 (useMediaViewerSyncer)
+import _mod1659 from "module_1659" /* 1659 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8868 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const Constants = fn(8878);
+const Constants = fn(8894);
 ({ THUMBNAIL_MARGIN: hasOwnProperty, THUMBNAIL_HEIGHT: closure_6, THUMBNAIL_MAX_WIDTH: metroImportDefault, THUMBNAIL_MIN_WIDTH: closure_8, THUMBNAIL_WIDTH_MARGIN: closure_9 } = Constants);
 const PlatformUtils = fn(1381);
 let closure_10 = PlatformUtils.isAndroid();
@@ -53,14 +53,14 @@ export function useMediaViewerSyncer(sources) {
   let memo;
   items = [initialIndex];
   memo = memo.useMemo(() => {
-    const obj = { selectedIndex: _mod1658.makeMutable(initialIndex), thumbnailsIndex: null, thumbnailsScrolling: null, thumbnailsAnimateTo: null, viewerPos: null, viewerScrolling: null, zoomed: null, swipeSource: null };
-    obj.thumbnailsIndex = _mod1658.makeMutable(initialIndex);
-    obj.thumbnailsScrolling = _mod1658.makeMutable(0);
-    obj.thumbnailsAnimateTo = _mod1658.makeMutable(-1);
-    obj.viewerPos = _mod1658.makeMutable(initialIndex);
-    obj.viewerScrolling = _mod1658.makeMutable(0);
-    obj.zoomed = _mod1658.makeMutable(false);
-    obj.swipeSource = _mod1658.makeMutable(undefined);
+    const obj = { selectedIndex: _mod1659.makeMutable(initialIndex), thumbnailsIndex: null, thumbnailsScrolling: null, thumbnailsAnimateTo: null, viewerPos: null, viewerScrolling: null, zoomed: null, swipeSource: null };
+    obj.thumbnailsIndex = _mod1659.makeMutable(initialIndex);
+    obj.thumbnailsScrolling = _mod1659.makeMutable(0);
+    obj.thumbnailsAnimateTo = _mod1659.makeMutable(-1);
+    obj.viewerPos = _mod1659.makeMutable(initialIndex);
+    obj.viewerScrolling = _mod1659.makeMutable(0);
+    obj.zoomed = _mod1659.makeMutable(false);
+    obj.swipeSource = _mod1659.makeMutable(undefined);
     return obj;
   }, items);
   let items1 = [sources, memo, onEndReached, onEndReachedThreshold];

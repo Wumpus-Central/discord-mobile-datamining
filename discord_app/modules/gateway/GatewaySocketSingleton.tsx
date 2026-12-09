@@ -1,16 +1,16 @@
-// === Module 15470: GatewaySocketSingleton ===
+// === Module 15496: GatewaySocketSingleton ===
 
-// Module 15470 (GatewaySocketSingleton)
+// Module 15496 (GatewaySocketSingleton)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import DiscordNativeDefault from "DiscordNative" /* 4998 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9798 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10992 */;
-import GatewaySocketDefault from "GatewaySocket" /* 15471 */;
-import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15505 */;
-import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15508 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15264 */;
+import DiscordNativeDefault from "DiscordNative" /* 5014 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9814 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11010 */;
+import GatewaySocketDefault from "GatewaySocket" /* 15497 */;
+import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15531 */;
+import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15534 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15289 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import NetworkUtils_mod from "NetworkUtils" /* 1482 */;
 
@@ -74,6 +74,10 @@ socket.on("disconnect", (arg0) => {
 socket.on("close", (arg0) => {
   ({ code, reason } = arg0);
   DispatcherDefault.dispatch({ type: "CONNECTION_INTERRUPTED", code, reason });
+});
+socket.on("reconnect_scheduled", (delayMs) => {
+  const obj = DispatcherDefault;
+  obj.dispatch({ type: "CONNECTION_RECONNECT_SCHEDULED", retryAt: Date.now() + delayMs.delayMs });
 });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/gateway/GatewaySocketSingleton.tsx");

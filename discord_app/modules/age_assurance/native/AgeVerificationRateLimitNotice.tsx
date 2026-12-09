@@ -1,9 +1,9 @@
-// === Module 8046: AgeVerificationRateLimitNotice ===
+// === Module 8060: AgeVerificationRateLimitNotice ===
 
-// Module 8046 (AgeVerificationRateLimitNotice)
+// Module 8060 (AgeVerificationRateLimitNotice)
 import util from "util" /* 1113 */;
-import _modDef3564 from "module_3564" /* 3564 */;
-import InlineNotice from "InlineNotice" /* 8042 */;
+import _modDef3567 from "module_3567" /* 3567 */;
+import InlineNotice from "InlineNotice" /* 8056 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ export default function AgeVerificationRateLimitNotice() {
   if (obj.useIsAgeVerificationRateLimited()) {
     const obj2 = { type: "warning", message: null, role: "status" };
     const intl = util.intl;
-    obj2.message = intl.string(_modDef3564.ltj4So);
+    obj2.message = intl.string(_modDef3567.ltj4So);
     tmp3 = jsx(InlineNotice.InlineNotice, { type: "warning", message: null, role: "status" });
   }
   return tmp3;

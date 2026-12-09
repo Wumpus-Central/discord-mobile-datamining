@@ -1,15 +1,15 @@
-// === Module 17946: ShopCategory ===
+// === Module 17970: ShopCategory ===
 
-// Module 17946 (ShopCategory)
+// Module 17970 (ShopCategory)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8288 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8664 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8682 */;
-import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9467 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8304 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8680 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8698 */;
+import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9483 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -26,8 +26,8 @@ let closure_5 = fn(1073).CollectiblesMobileShopScreen;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const sum = 100 + fn(9467).COLLECTIBLES_SHOP_CARD_HEIGHT;
-const createStyles = fn(5189);
+const sum = 100 + fn(9483).COLLECTIBLES_SHOP_CARD_HEIGHT;
+const createStyles = fn(5204);
 let obj2 = { categoryContainer: { marginTop: nativeDefault.space.PX_16, marginBottom: 24, height: sum }, categoryHeader: null, categoryHeaderBorderDark: null, categoryHeaderBorderLight: null, imageBackground: null, categoryHeaderSkeleton: null, productSkeleton: null, productsSkeleton: null, viewAllIcon: null };
 let obj3 = { marginTop: nativeDefault.space.PX_16, marginBottom: 24, height: sum };
 obj2.categoryHeader = { display: "flex", flexDirection: "row", justifyContent: "flex-end", alignItems: "center", marginBottom: 16, marginHorizontal: 16, borderRadius: nativeDefault.radii.sm, overflow: "hidden", borderWidth: 1, height: 84, padding: 20 };
@@ -38,7 +38,7 @@ obj2.categoryHeaderBorderLight = { borderColor: nativeDefault.colors.BACKGROUND_
 obj2.imageBackground = { top: 0, bottom: 0, left: 0, right: 0, position: "absolute" };
 let obj6 = { borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.categoryHeaderSkeleton = { height: 84, marginBottom: 16, marginHorizontal: 16, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
-let size = { width: fn(9467).COLLECTIBLES_SHOP_CARD_WIDTH, height: fn(9467).COLLECTIBLES_SHOP_CARD_HEIGHT, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
+let size = { width: fn(9483).COLLECTIBLES_SHOP_CARD_WIDTH, height: fn(9483).COLLECTIBLES_SHOP_CARD_HEIGHT, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.productSkeleton = size;
 obj2.productsSkeleton = { flexDirection: "row", gap: 12, paddingHorizontal: 16 };
 let obj7 = { height: 84, marginBottom: 16, marginHorizontal: 16, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -53,13 +53,13 @@ export const CATEGORY_CONTAINER_BOTTOM_MARGIN = 24;
 export function ShopCategorySkeleton() {
   const tmp = closure_9();
   _require = tmp;
-  const sharedValue = require("module_1658").useSharedValue(0.3);
+  const sharedValue = require("module_1659").useSharedValue(0.3);
   items = [sharedValue];
   const effect = noop.useEffect(() => {
-    const obj = _mod1658;
+    const obj = _mod1659;
     const result = sharedValue.set(obj.withRepeat(timing_timing.withTiming(1, { duration: 650 }), -1, true));
   }, items);
-  let obj = require("module_1658");
+  let obj = require("module_1659");
   const items1 = [closure_12, sharedValue];
   _require = undefined;
   [tmp6, tmp7] = items1;
@@ -73,7 +73,7 @@ export function ShopCategorySkeleton() {
   ShopCategoryTsx1.__closure = items2;
   ShopCategoryTsx1.__workletHash = 9135255151088;
   ShopCategoryTsx1.__initData = tmp6;
-  const animatedStyle = require("module_1658").useAnimatedStyle(ShopCategoryTsx1);
+  const animatedStyle = require("module_1659").useAnimatedStyle(ShopCategoryTsx1);
   const obj3 = { style: null, accessibilityLabel: null, accessibilityState: null, accessible: true, children: null };
   const items3 = [tmp.categoryContainer, animatedStyle];
   obj3.style = items3;
@@ -82,12 +82,12 @@ export function ShopCategorySkeleton() {
   obj3.accessibilityState = { busy: true };
   const items4 = [closure_7(View, { style: tmp.categoryHeaderSkeleton }), ];
   const obj5 = { style: tmp.productsSkeleton, children: null };
-  const obj2 = require("module_1658");
+  const obj2 = require("module_1659");
   const obj4 = { style: tmp.categoryHeaderSkeleton };
   obj5.children = Array.from({ length: 3 }).map((item, index) => metroImportDefault(View, { style: _undefined.productSkeleton }, index));
   items4[1] = closure_7(View, obj5);
   obj3.children = items4;
-  return closure_8(sharedValue(1658).View, obj3);
+  return closure_8(sharedValue(1659).View, obj3);
 }
 export function ShopCategory(category) {
   category = category.category;
@@ -96,38 +96,38 @@ export function ShopCategory(category) {
   let collectiblesAnalyticsContext;
   let isInImprovedMobileShopLoading;
   ({ index, isDarkTheme } = category);
-  analyticsLocations = analyticsLocations(7613)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7627)().analyticsLocations;
   const tmp3 = isInImprovedMobileShopLoading();
-  dependencyMap = category(1505).useNavigation();
+  dependencyMap = category(1506).useNavigation();
   const unpublishedAt = category.unpublishedAt;
-  let obj = category(1505);
-  const filteredAndSortedProducts = category(17037).useFilteredAndSortedProducts({ products: category.products, bypassAndroidUnsyncedFilter: category.isOrbsExclusive });
+  let obj = category(1506);
+  const filteredAndSortedProducts = category(17075).useFilteredAndSortedProducts({ products: category.products, bypassAndroidUnsyncedFilter: category.isOrbsExclusive });
   const mobileBannerUrl = category.mobileBannerUrl;
-  let obj2 = category(17037);
+  let obj2 = category(17075);
   let obj3 = { products: category.products, bypassAndroidUnsyncedFilter: category.isOrbsExclusive };
-  const collectiblesShopDeepLinkProps = category(17944).useCollectiblesShopDeepLinkProps({ products: filteredAndSortedProducts });
+  const collectiblesShopDeepLinkProps = category(17968).useCollectiblesShopDeepLinkProps({ products: filteredAndSortedProducts });
   ({ productIndex, initialProductSkuId } = collectiblesShopDeepLinkProps);
   const initialVariantIndex = collectiblesShopDeepLinkProps.initialVariantIndex;
   const ref = unpublishedAt.useRef(null);
-  const obj4 = category(17944);
+  const obj4 = category(17968);
   items = [category.storeListingId];
-  const recyclingState = category(7573).useRecyclingState(null, items, () => {
+  const recyclingState = category(7587).useRecyclingState(null, items, () => {
     const current = ref.current;
     if (current != null) {
       current.scrollToOffset({ offset: 0, animated: false });
     }
   });
-  const obj6 = category(7573);
+  const obj6 = category(7587);
   let tmp9 = null != productIndex;
   if (tmp9) {
     tmp9 = productIndex > 0;
   }
-  const obj7 = category(17947);
-  const scrollToInitialIndexOnce = obj7.useScrollToInitialIndexOnce({ shouldScroll: tmp9, initialScrollIndex: productIndex, flashListRef: ref, afterMs: category(17947).INITIAL_SCROLL_DELAY_MS, resetKey: category.storeListingId });
-  const obj8 = { shouldScroll: tmp9, initialScrollIndex: productIndex, flashListRef: ref, afterMs: category(17947).INITIAL_SCROLL_DELAY_MS, resetKey: category.storeListingId };
-  collectiblesAnalyticsContext = category(8682).useCollectiblesAnalyticsContext();
-  const tmp4Result = category(8682);
-  isInImprovedMobileShopLoading = category(9501).useIsInImprovedMobileShopLoading();
+  const obj7 = category(17971);
+  const scrollToInitialIndexOnce = obj7.useScrollToInitialIndexOnce({ shouldScroll: tmp9, initialScrollIndex: productIndex, flashListRef: ref, afterMs: category(17971).INITIAL_SCROLL_DELAY_MS, resetKey: category.storeListingId });
+  const obj8 = { shouldScroll: tmp9, initialScrollIndex: productIndex, flashListRef: ref, afterMs: category(17971).INITIAL_SCROLL_DELAY_MS, resetKey: category.storeListingId };
+  collectiblesAnalyticsContext = category(8698).useCollectiblesAnalyticsContext();
+  const tmp4Result = category(8698);
+  isInImprovedMobileShopLoading = category(9517).useIsInImprovedMobileShopLoading();
   const items1 = [isInImprovedMobileShopLoading, initialProductSkuId, initialVariantIndex, filteredAndSortedProducts, analyticsLocations, collectiblesAnalyticsContext];
   const effect = obj5.useEffect(() => {
     if (!isInImprovedMobileShopLoading) {
@@ -158,7 +158,7 @@ export function ShopCategory(category) {
   const intl2 = tmp4(1113).intl;
   obj11.accessibilityHint = intl2.string(category(1113).t.F8ma9x);
   const obj12 = { category: category.name };
-  const tmp4Result2 = category(9501);
+  const tmp4Result2 = category(9517);
   obj11.androidRippleConfig = { radius: analyticsLocations(575).radii.lg };
   obj11.onPress = function onPress() {
     if (category.isOrbsExclusive) {
@@ -179,25 +179,25 @@ export function ShopCategory(category) {
     const obj15 = { uri: mobileBannerUrl };
     obj14.source = obj15;
     obj14.style = tmp3.imageBackground;
-    tmp15Result = tmp15(tmp(5907), obj14);
+    tmp15Result = tmp15(tmp(5921), obj14);
   }
   const items4 = [tmp15Result, ];
   const obj13 = { radius: analyticsLocations(575).radii.lg };
-  items4[1] = ref(filteredAndSortedProducts, { style: tmp3.viewAllIcon, children: ref(category(7666).ChevronSmallRightIcon, { size: "sm", color: "white" }) });
+  items4[1] = ref(filteredAndSortedProducts, { style: tmp3.viewAllIcon, children: ref(category(7680).ChevronSmallRightIcon, { size: "sm", color: "white" }) });
   obj11.children = items4;
-  const items5 = [collectiblesAnalyticsContext(category(6812).PressableOpacity, obj11, category.storeListingId), ];
+  const items5 = [collectiblesAnalyticsContext(category(6826).PressableOpacity, obj11, category.storeListingId), ];
   const obj17 = { ref, horizontal: true, accessibilityLabel: null, accessibilityRole: "list", data: null, renderItem: null, drawDistance: 150, decelerationRate: "fast", snapToInterval: null, showsHorizontalScrollIndicator: false, ListHeaderComponent: null, ListFooterComponent: null, ItemSeparatorComponent: null, initialScrollIndex: null };
   const intl3 = tmp4(1113).intl;
   obj17.accessibilityLabel = intl3.formatToPlainString(category(1113).t.FNtLb3, { category: category.name });
   obj17.data = filteredAndSortedProducts;
   obj17.renderItem = callback;
-  obj17.snapToInterval = category(9467).COLLECTIBLES_SHOP_CARD_WIDTH + 12;
+  obj17.snapToInterval = category(9483).COLLECTIBLES_SHOP_CARD_WIDTH + 12;
   obj17.ListHeaderComponent = HeaderAndFooterSpacing;
   obj17.ListFooterComponent = HeaderAndFooterSpacing;
   obj17.ItemSeparatorComponent = Spacing;
   obj17.initialScrollIndex = productIndex;
-  items5[1] = ref(category(7573).FlashList, obj17);
+  items5[1] = ref(category(7587).FlashList, obj17);
   obj10.children = items5;
   obj9.children = collectiblesAnalyticsContext(filteredAndSortedProducts, obj10);
-  return ref(category(8682).CollectiblesAnalyticsProvider, obj9);
+  return ref(category(8698).CollectiblesAnalyticsProvider, obj9);
 }

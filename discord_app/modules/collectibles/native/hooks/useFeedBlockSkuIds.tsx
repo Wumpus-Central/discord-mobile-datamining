@@ -1,9 +1,9 @@
-// === Module 17940: useFeedBlockSkuIds ===
+// === Module 17964: useFeedBlockSkuIds ===
 
-// Module 17940 (useFeedBlockSkuIds)
-import ShopHomeSortType from "ShopHomeSortType" /* 17941 */;
+// Module 17964 (useFeedBlockSkuIds)
+import ShopHomeSortType from "ShopHomeSortType" /* 17965 */;
 import noop from "module_19" /* 19 */;
-import ConsentStore from "ConsentStore" /* 5861 */;
+import ConsentStore from "ConsentStore" /* 5875 */;
 
 const require = globalThis.__r;
 

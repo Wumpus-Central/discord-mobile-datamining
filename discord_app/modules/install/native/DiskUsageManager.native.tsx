@@ -1,14 +1,14 @@
-// === Module 17640: DiskUsageManager ===
+// === Module 17662: DiskUsageManager ===
 
-// Module 17640 (DiskUsageManager)
+// Module 17662 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import NativeClientInfoModule from "NativeClientInfoModule" /* 1359 */;
-import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 10990 */;
-import NativeDiskUsageModuleDefault from "NativeDiskUsageModule" /* 17641 */;
+import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11008 */;
+import NativeDiskUsageModuleDefault from "NativeDiskUsageModule" /* 17663 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 
 require = fn;
 function isStable() {

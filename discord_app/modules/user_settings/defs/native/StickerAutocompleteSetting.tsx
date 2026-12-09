@@ -1,11 +1,11 @@
-// === Module 17529: StickerAutocompleteSetting ===
+// === Module 17551: StickerAutocompleteSetting ===
 
-// Module 17529 (StickerAutocompleteSetting)
+// Module 17551 (StickerAutocompleteSetting)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import UserSettingsText from "UserSettingsText" /* 17522 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import UserSettingsText from "UserSettingsText" /* 17544 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

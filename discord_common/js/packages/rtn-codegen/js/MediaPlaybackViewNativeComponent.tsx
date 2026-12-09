@@ -1,11 +1,13 @@
-// === Module 8890: MediaPlaybackViewNativeComponent ===
+// === Module 8906: MediaPlaybackViewNativeComponent ===
 
-// Module 8890 (MediaPlaybackViewNativeComponent)
+// Module 8906 (MediaPlaybackViewNativeComponent)
 import renderElement from "renderElement" /* 114 */;
+import get_ActivityIndicator from "module_17" /* 17 */;
 import weakSet from "weakSet" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+({ codegenNativeCommands, codegenNativeComponent } = get_ActivityIndicator);
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "DCDMediaPlaybackView", directEventTypes: { topPlaybackEvent: { registrationName: "onPlaybackEvent" } }, validAttributes: null };
 const merged = Object.assign(weakSet.ConditionallyIgnoredEventHandlers({ onPlaybackEvent: true }));
 __INTERNAL_VIEW_CONFIG.validAttributes = { sourceId: true, sourceUri: true, sourceHeaders: true, resizeMode: true, disableFocus: true, disableTextTracks: true, httpEngine: true, bufferConfig: true, paused: true, muted: true, volume: true, rate: true, repeat: true, controls: true, audioPolicy: true, playInBackground: true, playWhenInactive: true, pictureInPicture: true, preventsDisplaySleepDuringVideoPlayback: true, automaticallyWaitsToMinimizeStalling: true, maxBitRate: true, preferredForwardBufferDuration: true };

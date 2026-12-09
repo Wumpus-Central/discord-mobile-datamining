@@ -1,9 +1,9 @@
-// === Module 5922: DownloadIcon ===
+// === Module 5936: DownloadIcon ===
 
-// Module 5922 (DownloadIcon)
+// Module 5936 (DownloadIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod5923 from "module_5923" /* 5923 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod5937 from "module_5937" /* 5937 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function DownloadIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod5923, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod5937, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

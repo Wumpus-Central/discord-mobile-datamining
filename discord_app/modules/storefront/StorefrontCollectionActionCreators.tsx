@@ -1,14 +1,14 @@
-// === Module 9518: StorefrontCollectionActionCreators ===
+// === Module 9534: StorefrontCollectionActionCreators ===
 
-// Module 9518 (StorefrontCollectionActionCreators)
+// Module 9534 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StoreUtils from "StoreUtils" /* 5941 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9514 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9517 */;
+import StoreUtils from "StoreUtils" /* 5955 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9530 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9533 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8711 */;
-import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8307 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8727 */;
+import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8323 */;
 
 require = fn;
 let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {
@@ -79,7 +79,7 @@ let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {
           closure_130_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -289,7 +289,7 @@ let closure_11 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
           closure_130_20 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -620,7 +620,7 @@ let closure_14 = async function _maybeFetchCollectionsForApplication(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else {
         if (1 === tmp7) {

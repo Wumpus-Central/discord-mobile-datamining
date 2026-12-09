@@ -1,11 +1,11 @@
-// === Module 13154: ChatInputScrimGradient ===
+// === Module 13179: ChatInputScrimGradient ===
 
-// Module 13154 (ChatInputScrimGradient)
+// Module 13179 (ChatInputScrimGradient)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5359 */;
-import useToken from "useToken" /* 5702 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5373 */;
+import useToken from "useToken" /* 5716 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

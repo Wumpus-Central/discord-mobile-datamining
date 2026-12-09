@@ -1,19 +1,19 @@
-// === Module 20441: GuildSettingsModalAuditLog ===
+// === Module 20500: GuildSettingsModalAuditLog ===
 
-// Module 20441 (GuildSettingsModalAuditLog)
+// Module 20500 (GuildSettingsModalAuditLog)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import showSimpleActionSheet from "showSimpleActionSheet" /* 7652 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 20444 */;
-import AuditLogActionCreators from "AuditLogActionCreators" /* 20447 */;
-import AuditLogDefault from "AuditLog" /* 20456 */;
+import showSimpleActionSheet from "showSimpleActionSheet" /* 7666 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20503 */;
+import AuditLogActionCreators from "AuditLogActionCreators" /* 20506 */;
+import AuditLogDefault from "AuditLog" /* 20515 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20442 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20501 */;
 
 require = fn;
 const View = fn(17).View;
@@ -21,7 +21,7 @@ const Constants = fn(1071);
 ({ GuildSettingsSections: closure_12, AuditLogFilterTypes: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { listView: { marginVertical: 12 }, spinner: { marginTop: 40 }, filterTextWrapper: { borderRadius: nativeDefault.radii.md, paddingVertical: 6, paddingHorizontal: 8, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT }, filtersWrapper: null, firstAuditRow: null, lastAuditRow: null, filterTrailing: null };
 let obj3 = { borderRadius: nativeDefault.radii.md, paddingVertical: 6, paddingHorizontal: 8, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj2.filtersWrapper = { paddingTop: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_8 };

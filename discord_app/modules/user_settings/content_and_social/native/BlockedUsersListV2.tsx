@@ -1,18 +1,18 @@
-// === Module 16735: BlockedUsersListV2 ===
+// === Module 16770: BlockedUsersListV2 ===
 
-// Module 16735 (BlockedUsersListV2)
+// Module 16770 (BlockedUsersListV2)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import TableRowGroup from "TableRowGroup" /* 6894 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7571 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7613 */;
-import Blocked from "Blocked" /* 16736 */;
-import BlockedUserRowV2Default from "BlockedUserRowV2" /* 16740 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import TableRowGroup from "TableRowGroup" /* 6908 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7585 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7627 */;
+import BlockedIllustration from "BlockedIllustration" /* 16771 */;
+import BlockedUserRowV2Default from "BlockedUserRowV2" /* 16778 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
 
@@ -22,7 +22,7 @@ function BlockedUsersList(userIds) {
   const tmp = closure_7();
   useAnalyticsLocationsDefault;
   if (0 === userIds.length) {
-    const obj = { Illustration: Blocked.Blocked, body: null };
+    const obj = { Illustration: BlockedIllustration.BlockedIllustration, body: null };
     const intl = util.intl;
     obj.body = intl.string(util.t.nnsFif);
     let tmp7 = hasOwnProperty(native.EmptyState, obj);
@@ -48,7 +48,7 @@ function BlockedUsersList(userIds) {
 const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { list: { flex: 1, paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 }, sectionLabelStyle: null };
 let obj3 = { flex: 1, paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.sectionLabelStyle = { marginTop: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_8 };

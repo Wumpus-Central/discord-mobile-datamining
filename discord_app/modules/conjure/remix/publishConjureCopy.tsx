@@ -1,12 +1,14 @@
-// === Module 10774: publishConjureCopy ===
+// === Module 10788: publishConjureCopy ===
 
-// Module 10774 (publishConjureCopy)
+// Module 10788 (publishConjureCopy)
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
-import transitionToGuild from "transitionToGuild" /* 8944 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10775 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+import transitionToGuild from "transitionToGuild" /* 8960 */;
+import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10787 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10789 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10820 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 
 require = fn;
 function needsInstallConsent(arg0) {
@@ -355,10 +357,16 @@ export function publishConjureCopy() {
   }
   return applyArgumentsResult;
 }
-export function openConjureCopy(guildId, appChannelId) {
+export function openConjureCopy(projectId, guildId, appChannelId, openOwnProfileWidgets) {
   if (null != appChannelId) {
     router_utils.transitionTo(Routes.CHANNEL(guildId, appChannelId));
   } else {
     transitionToGuild.transitionToGuild(guildId);
+    if (obj2.hasProfileWidget(ConjureProjectStore.getProject(projectId))) {
+      const conjureServerProfileWidgets = ConjureServerWidgetActionCreators.fetchConjureServerProfileWidgets();
+      openOwnProfileWidgets(guildId);
+      const tmp2Result = ConjureServerWidgetActionCreators;
+    }
+    obj2 = useConjureCopyWidgetSetup;
   }
 }

@@ -1,12 +1,16 @@
-// === Module 20000: VoicePanelAccessibilityView ===
+// === Module 20061: VoicePanelAccessibilityView ===
 
-// Module 20000 (VoicePanelAccessibilityView)
+// Module 20061 (VoicePanelAccessibilityView)
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8870 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11631 */;
 import noop from "module_19" /* 19 */;
 
-const require = fn;
-const VoicePanelPIPModes = fn(19861).VoicePanelPIPModes;
+require = fn;
+const VoicePanelModes = fn(11621).VoicePanelModes;
+const VoicePanelPIPModes = fn(19923).VoicePanelPIPModes;
 const jsx = fn(21).jsx;
-let closure_4 = noop.memo(fn(5691).AccessibilityViewAnimated);
+let closure_7 = noop.memo(fn(5705).AccessibilityViewAnimated);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/VoicePanelAccessibilityView.tsx");
 
@@ -18,12 +22,17 @@ export default function VoicePanelAccessibilityView(pointerEvents) {
   let accessibilityViewIsModal = pointerEvents.accessibilityViewIsModal;
   ({ nativeID, onAccessibilityEscape } = pointerEvents);
   const merged = Object.assign(pointerEvents, Object.assign({ style: 0, pointerEvents: 0, nativeID: 0, accessibilityViewIsModal: 0, onAccessibilityEscape: 0 }));
-  const obj2 = { style: pointerEvents.style, pointerEvents: str, nativeID, accessibilityViewIsModal: null, onAccessibilityEscape: null };
+  const pIPState = VoicePanelPIPStateContext.usePIPState();
+  const obj3 = { style: pointerEvents.style, pointerEvents: str, nativeID, accessibilityViewIsModal: null, onAccessibilityEscape: null };
+  const derivedStateFromSharedValue = useStateFromSharedValue.useDerivedStateFromSharedValue(noop.useContext(VoicePanelStateContextDefault).mode, (arg0) => arg0 === constants.PIP);
   if (accessibilityViewIsModal) {
-    accessibilityViewIsModal = obj.usePIPState().mode !== VoicePanelPIPModes.IN_APP;
+    accessibilityViewIsModal = pIPState.mode !== VoicePanelPIPModes.IN_APP;
   }
-  obj2.accessibilityViewIsModal = accessibilityViewIsModal;
-  obj2.onAccessibilityEscape = onAccessibilityEscape;
+  if (accessibilityViewIsModal) {
+    accessibilityViewIsModal = !derivedStateFromSharedValue;
+  }
+  obj3.accessibilityViewIsModal = accessibilityViewIsModal;
+  obj3.onAccessibilityEscape = onAccessibilityEscape;
   const merged1 = Object.assign(merged);
-  return <closure_4 style={pointerEvents.style} pointerEvents={str} nativeID={nativeID} accessibilityViewIsModal={null} onAccessibilityEscape={null} />;
+  return <closure_7 style={pointerEvents.style} pointerEvents={str} nativeID={nativeID} accessibilityViewIsModal={null} onAccessibilityEscape={null} />;
 };

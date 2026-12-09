@@ -1,7 +1,7 @@
-// === Module 18138: RegistrationEmailOptInCopyExperiment ===
+// === Module 18162: RegistrationEmailOptInCopyExperiment ===
 
-// Module 18138 (RegistrationEmailOptInCopyExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 18162 (RegistrationEmailOptInCopyExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "installation", name: "2026-09-registration-email-opt-in-copy", defaultConfig: { trackingCopy: false }, variations: null };

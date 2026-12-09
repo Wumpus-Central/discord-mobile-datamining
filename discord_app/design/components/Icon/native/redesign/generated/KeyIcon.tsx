@@ -1,9 +1,9 @@
-// === Module 7285: KeyIcon ===
+// === Module 7299: KeyIcon ===
 
-// Module 7285 (KeyIcon)
+// Module 7299 (KeyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod7286 from "module_7286" /* 7286 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod7300 from "module_7300" /* 7300 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function KeyIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7286, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7300, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

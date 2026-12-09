@@ -1,9 +1,9 @@
-// === Module 12238: gameOrganizationAccountLinkStatus ===
+// === Module 12273: gameOrganizationAccountLinkStatus ===
 
-// Module 12238 (gameOrganizationAccountLinkStatus)
-import useAuthorizationApp from "useAuthorizationApp" /* 7618 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7555 */;
+// Module 12273 (gameOrganizationAccountLinkStatus)
+import useAuthorizationApp from "useAuthorizationApp" /* 7632 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7569 */;
 
 const require = globalThis.__r;
 
@@ -48,15 +48,15 @@ function getGameOrganizationAccountLinkStatus(id) {
     return str;
   }
 }
-const FetchState = fn(7555).FetchState;
+const FetchState = fn(7569).FetchState;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/gameOrganizationAccountLinkStatus.tsx");
 
 export { getGameOrganizationAccountLinkStatus };
-export function useGameOrganizationAccountLinkStatus(id) {
-  _require = id;
+export function useGameOrganizationAccountLinkStatus(id1) {
+  _require = id1;
   items = [ApplicationStore, AuthorizedAppsStore];
-  const items1 = [id];
+  const items1 = [id1];
   return require("initialize").useStateFromStores(items, () => {
     let str = "loading";
     if (null != closure_0) {

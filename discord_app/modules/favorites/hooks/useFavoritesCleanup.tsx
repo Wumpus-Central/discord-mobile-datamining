@@ -1,10 +1,10 @@
-// === Module 18306: useFavoritesCleanup ===
+// === Module 18330: useFavoritesCleanup ===
 
-// Module 18306 (useFavoritesCleanup)
+// Module 18330 (useFavoritesCleanup)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5041 */;
+import FavoriteStore from "FavoriteStore" /* 5056 */;
 
 const require = globalThis.__r;
 
@@ -45,11 +45,11 @@ export default function useFavoritesCleanup(arg0) {
                 metroImportDefault(true);
                 React5(false);
                 c3 = 2;
-                const result = tmp4(10736).setFavoritesAutoAddJoinedThreads(autoAdd);
-                const obj2 = tmp4(10736);
+                const result = tmp4(10749).setFavoritesAutoAddJoinedThreads(autoAdd);
+                const obj2 = tmp4(10749);
                 dependencyMap = 3;
                 c4 = 1;
-                const obj6 = { value: tmp4(10736).setFavoritesPruneInactiveThreads(first1, first2, first3), done: false };
+                const obj6 = { value: tmp4(10749).setFavoritesPruneInactiveThreads(first1, first2, first3), done: false };
                 return obj6;
               }
             }

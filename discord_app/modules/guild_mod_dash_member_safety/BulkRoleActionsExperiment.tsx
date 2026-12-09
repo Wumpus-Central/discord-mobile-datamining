@@ -1,7 +1,7 @@
-// === Module 7716: BulkRoleActionsExperiment ===
+// === Module 7730: BulkRoleActionsExperiment ===
 
-// Module 7716 (BulkRoleActionsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 7730 (BulkRoleActionsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "guild", name: "2026-10-guild-bulk-role-actions", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

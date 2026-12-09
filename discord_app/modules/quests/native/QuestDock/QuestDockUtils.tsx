@@ -1,11 +1,11 @@
-// === Module 17126: QuestDockUtils ===
+// === Module 17137: QuestDockUtils ===
 
-// Module 17126 (QuestDockUtils)
+// Module 17137 (QuestDockUtils)
 import _mod17 from "module_17" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import QuestConstants from "QuestConstants" /* 6055 */;
-import QuestDockConstants from "QuestDockConstants" /* 17127 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import QuestConstants from "QuestConstants" /* 6069 */;
+import QuestDockConstants from "QuestDockConstants" /* 17138 */;
 import size from "module_2" /* 2 */;
 
 const PixelRatio = _mod17.PixelRatio;
@@ -16,8 +16,8 @@ const items = [{ code: "(function roundToNearestPixel_QuestDockUtilsTsx1(positio
 items[1] = PixelRatio.get();
 let closure_129_0;
 [tmp3, tmp4] = items;
-function roundToNearestPixel(arg0) {
-  return Math.round(arg0 * QuestDockMode) / QuestDockMode;
+function roundToNearestPixel(height) {
+  return Math.round(height * QuestDockMode) / QuestDockMode;
 }
 const items1 = [tmp4];
 roundToNearestPixel.__closure = items1;

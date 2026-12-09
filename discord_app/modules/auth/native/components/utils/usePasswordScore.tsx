@@ -1,6 +1,6 @@
-// === Module 18121: usePasswordScore ===
+// === Module 18145: usePasswordScore ===
 
-// Module 18121 (usePasswordScore)
+// Module 18145 (usePasswordScore)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;

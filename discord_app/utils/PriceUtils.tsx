@@ -1,10 +1,10 @@
-// === Module 5979: PriceUtils ===
+// === Module 5993: PriceUtils ===
 
-// Module 5979 (PriceUtils)
+// Module 5993 (PriceUtils)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import utils_PriceUtils from "utils/PriceUtils" /* 5980 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import utils_PriceUtils from "utils/PriceUtils" /* 5994 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 
 require = fn;
 function formatSingleCurrencyPrice(result, BGN, localeOverride) {

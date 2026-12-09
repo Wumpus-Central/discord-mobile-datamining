@@ -1,25 +1,25 @@
-// === Module 19934: useVoicePanelDockStatus ===
+// === Module 19996: useVoicePanelDockStatus ===
 
-// Module 19934 (useVoicePanelDockStatus)
+// Module 19996 (useVoicePanelDockStatus)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import SoundboardStore from "SoundboardStore" /* 5398 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import SoundboardStore from "SoundboardStore" /* 5412 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import SpeakingStore from "SpeakingStore" /* 6030 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import SpeakingStore from "SpeakingStore" /* 6044 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 
 const require = fn;
-const VoicePanelDockStatusStore = fn(18677);
-({ releaseDockStatus: closure_12, initDockStatus: map1, setDockActiveSpeakers: closure_14, setDockHasStreamers: closure_15, showVoiceMoment: closure_16 } = VoicePanelDockStatusStore);
-const ParticipantTypes = fn(5397).ParticipantTypes;
-let result = fn(6691).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
-let closure_18 = result + 3 * DurationsDefault.Millis.SECOND;
+const VoicePanelDockStatusStore = fn(18706);
+({ releaseDockStatus: closure_12, initDockStatus: map1, setDockActiveSpeakers: closure_14, setDockHasStreamers: closure_15, showVoiceMoment: closure_16, showSelfJoinMoment: closure_17 } = VoicePanelDockStatusStore);
+const ParticipantTypes = fn(5411).ParticipantTypes;
+let result = fn(6705).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
+let closure_19 = result + 3 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 let result1 = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockStatus.tsx");
 
@@ -105,6 +105,7 @@ export default function useVoicePanelDockStatus() {
       const batchedStoreListener = new channelId(504).BatchedStoreListener(items, update);
       batchedStoreListener.attach("useVoicePanelDockStatus.voiceState");
       update();
+      closure_1_17(tmp, batchedStoreListener);
       return () => batchedStoreListener.detach();
     }
   }, items2);
@@ -227,7 +228,7 @@ export default function useVoicePanelDockStatus() {
             } else {
               throw new TypeError("Trying to call a non-function");
             }
-          }, closure_2_18));
+          }, closure_2_19));
           update();
         }
       }

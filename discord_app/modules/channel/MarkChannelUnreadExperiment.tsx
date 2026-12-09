@@ -1,7 +1,7 @@
-// === Module 10821: MarkChannelUnreadExperiment ===
+// === Module 10839: MarkChannelUnreadExperiment ===
 
-// Module 10821 (MarkChannelUnreadExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 10839 (MarkChannelUnreadExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-08-mark-channel-unread", kind: "user", defaultConfig: { enabled: false }, variations: null };

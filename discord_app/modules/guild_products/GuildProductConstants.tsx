@@ -1,6 +1,6 @@
-// === Module 6568: GuildProductConstants ===
+// === Module 6582: GuildProductConstants ===
 
-// Module 6568 (GuildProductConstants)
+// Module 6582 (GuildProductConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_products/GuildProductConstants.tsx");

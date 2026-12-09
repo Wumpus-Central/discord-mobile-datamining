@@ -1,26 +1,26 @@
-// === Module 7791: UserProfileStore ===
+// === Module 7808: UserProfileStore ===
 
-// Module 7791 (UserProfileStore)
+// Module 7808 (UserProfileStore)
 import applyDefault from "apply" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import Timers from "Timers" /* 5032 */;
-import WidgetType from "WidgetType" /* 7792 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7793 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7795 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7796 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7797 */;
-import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 7798 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7799 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+import Timers from "Timers" /* 5047 */;
+import WidgetType from "WidgetType" /* 7809 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7810 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7812 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7813 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7814 */;
+import parseUserProfileCollectiblesDefault from "parseUserProfileCollectibles" /* 7815 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7816 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import PresenceStore from "PresenceStore" /* 5572 */;
-import SortedGuildStore from "SortedGuildStore" /* 6046 */;
+import PresenceStore from "PresenceStore" /* 5586 */;
+import SortedGuildStore from "SortedGuildStore" /* 6060 */;
 
 require = fn;
 function createUserWidgetFromServer(data) {

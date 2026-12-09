@@ -1,16 +1,16 @@
-// === Module 18679: useDockBoxShadow ===
+// === Module 18708: useDockBoxShadow ===
 
-// Module 18679 (useDockBoxShadow)
-import ColorUtils from "ColorUtils" /* 5186 */;
+// Module 18708 (useDockBoxShadow)
+import ColorUtils from "ColorUtils" /* 5201 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useDockBoxShadow.tsx");
 
-export default function useDockBoxShadow(SHADOW_HIGH) {
+export default function useDockBoxShadow(SHADOW_LOW) {
   let obj = shadowOffset(shadowRadius[1]);
-  const nativeStyles = SHADOW_HIGH[obj.useThemeContext(obj).theme].nativeStyles;
+  const nativeStyles = SHADOW_LOW[obj.useThemeContext(obj).theme].nativeStyles;
   shadowOffset = nativeStyles.shadowOffset;
   shadowRadius = nativeStyles.shadowRadius;
   const shadowColor = nativeStyles.shadowColor;

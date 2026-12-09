@@ -1,9 +1,9 @@
-// === Module 12837: CustomizationControls ===
+// === Module 12863: CustomizationControls ===
 
-// Module 12837 (CustomizationControls)
+// Module 12863 (CustomizationControls)
 import jsxProd from "jsxProd" /* 21 */;
-import FinalizeTraitPickerDefault from "FinalizeTraitPicker" /* 12838 */;
-import TraitPickerDefault from "TraitPicker" /* 12841 */;
+import FinalizeTraitPickerDefault from "FinalizeTraitPicker" /* 12864 */;
+import TraitPickerDefault from "TraitPicker" /* 12867 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;

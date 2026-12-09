@@ -1,8 +1,8 @@
-// === Module 18659: trackVoicePanelTabOpened ===
+// === Module 18688: trackVoicePanelTabOpened ===
 
-// Module 18659 (trackVoicePanelTabOpened)
+// Module 18688 (trackVoicePanelTabOpened)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ReadStateStore from "ReadStateStore" /* 5382 */;
+import ReadStateStore from "ReadStateStore" /* 5396 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

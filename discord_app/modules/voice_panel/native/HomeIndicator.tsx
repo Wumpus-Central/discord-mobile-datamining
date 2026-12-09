@@ -1,6 +1,6 @@
-// === Module 9873: HomeIndicator ===
+// === Module 9889: HomeIndicator ===
 
-// Module 9873 (HomeIndicator)
+// Module 9889 (HomeIndicator)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -63,8 +63,8 @@ HomeIndicator["_updatePropsStack"] = function _updatePropsStack() {
     const obj2 = autoHideHomeIndicator(1265);
     const tmp2 = undefined !== prefersDeferringSystemGestures && prefersDeferringSystemGestures;
     if (obj3.isAndroid()) {
-      const result = closure_1(1645).setNavigationBarVisible(!tmp);
-      const obj4 = closure_1(1645);
+      const result = closure_1(1646).setNavigationBarVisible(!tmp);
+      const obj4 = closure_1(1646);
     } else if (DCDHomeIndicator.DCDHomeIndicator) {
       DCDHomeIndicator = tmp5.DCDHomeIndicator;
       DCDHomeIndicator.setPrefersAutoHidden(tmp);

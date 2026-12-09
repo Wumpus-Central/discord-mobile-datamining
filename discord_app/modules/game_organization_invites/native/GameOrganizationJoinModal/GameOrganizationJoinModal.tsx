@@ -1,15 +1,16 @@
-// === Module 12247: GameOrganizationJoinModal ===
+// === Module 12283: GameOrganizationJoinModal ===
 
-// Module 12247 (GameOrganizationJoinModal)
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12245 */;
+// Module 12283 (GameOrganizationJoinModal)
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12280 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12281 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function SingleCharacterJoinModal(code) {
   code = code.code;
   items = [code];
-  const navigatorScreens = code(7315).useNavigatorScreens(() => {
+  const navigatorScreens = code(7329).useNavigatorScreens(() => {
     const obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(closure_5),
@@ -23,17 +24,17 @@ function SingleCharacterJoinModal(code) {
     obj[GameOrganizationJoinScenes.ACCEPT] = obj2;
     return obj;
   }, items);
-  return jsx(code(12054).Modal, { screens: navigatorScreens, initialRouteName: GameOrganizationJoinScenes.ACCEPT, gradientColor: "purple" });
+  return jsx(code(12089).Modal, { screens: navigatorScreens, initialRouteName: GameOrganizationJoinScenes.ACCEPT, gradientColor: "purple" });
 }
 function MultiCharacterJoinModal(code) {
   code = code.code;
   items = [code];
-  const navigatorScreens = code(7315).useNavigatorScreens(() => {
+  const navigatorScreens = code(7329).useNavigatorScreens(() => {
     let obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(closure_5),
       render() {
-        return jsx(code(12249).ViewStep, { code });
+        return jsx(code(12285).ViewStep, { code });
       }
     };
     obj[GameOrganizationJoinScenes.VIEW] = obj2;
@@ -46,7 +47,7 @@ function MultiCharacterJoinModal(code) {
         character = character.character;
       }
       obj.character = character;
-      return jsx(code(12254).AcceptStep, { code, character: null });
+      return jsx(code(12290).AcceptStep, { code, character: null });
     };
     obj[GameOrganizationJoinScenes.ACCEPT] = obj4;
     return obj;
@@ -54,10 +55,10 @@ function MultiCharacterJoinModal(code) {
   let obj2 = { screens: navigatorScreens, initialRouteName: GameOrganizationJoinScenes.VIEW, steps: items, headerBackTitle: null, gradientColor: "purple" };
   const intl = code(1113).intl;
   obj2.headerBackTitle = intl.string(code(1113).t["13/7kX"]);
-  return jsx(code(12281).StepModal, { screens: navigatorScreens, initialRouteName: GameOrganizationJoinScenes.VIEW, steps: items, headerBackTitle: null, gradientColor: "purple" });
+  return jsx(code(12317).StepModal, { screens: navigatorScreens, initialRouteName: GameOrganizationJoinScenes.VIEW, steps: items, headerBackTitle: null, gradientColor: "purple" });
 }
-const constants = fn(11498).GameOrganizationCharacterMode;
-const GameOrganizationJoinModalConstants = fn(12248);
+const constants = fn(11517).GameOrganizationCharacterMode;
+const GameOrganizationJoinModalConstants = fn(12284);
 const GameOrganizationJoinScenes = GameOrganizationJoinModalConstants.GameOrganizationJoinScenes;
 let closure_5 = GameOrganizationJoinModalConstants.closeGameOrganizationJoinModal;
 const jsx = fn(21).jsx;
@@ -69,13 +70,17 @@ const result = size.fileFinishedImporting("modules/game_organization_invites/nat
 export default function GameOrganizationJoinModal(code) {
   code = code.code;
   const tmp = useResolvedGameOrganizationInviteDefault(code);
+  useGameOrganizationApplicationConfigDefault;
+  if (tmp != null) {
+    const id = tmp.application.id;
+  }
   if (null == tmp) {
     return null;
-  } else if (tmp.characterMode === constants.MULTI) {
+  } else if (tmp3.characterMode === constants.MULTI) {
     const obj2 = { code };
-    let tmp5 = <MultiCharacterJoinModal code={code} />;
+    let tmp7 = <MultiCharacterJoinModal code={code} />;
   } else {
     const obj = { code };
-    tmp5 = <SingleCharacterJoinModal code={code} />;
+    tmp7 = <SingleCharacterJoinModal code={code} />;
   }
 };

@@ -1,11 +1,11 @@
-// === Module 8425: canReplyToMessage ===
+// === Module 8440: canReplyToMessage ===
 
-// Module 8425 (canReplyToMessage)
+// Module 8440 (canReplyToMessage)
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ThreadHooks from "ThreadHooks" /* 7721 */;
-import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8426 */;
+import ThreadHooks from "ThreadHooks" /* 7735 */;
+import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8441 */;
 import _slicedToArray from "module_32" /* 32 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;

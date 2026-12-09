@@ -1,10 +1,10 @@
-// === Module 9407: GameProfileSummary ===
+// === Module 9423: GameProfileSummary ===
 
-// Module 9407 (GameProfileSummary)
+// Module 9423 (GameProfileSummary)
 import nativeDefault from "native" /* 575 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9345 */;
-import findTextStart from "findTextStart" /* 9409 */;
-import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 9437 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9361 */;
+import findTextStart from "findTextStart" /* 9425 */;
+import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 9453 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,7 +13,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, Pressable: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: { flexDirection: "column", overflow: "hidden" }, descriptionText: null, measurement: null };
 const PlatformUtils = fn(1381);
 let num = 0;

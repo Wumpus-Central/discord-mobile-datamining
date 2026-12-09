@@ -1,15 +1,15 @@
-// === Module 6651: useKeyboardAnimatedValue ===
+// === Module 6665: useKeyboardAnimatedValue ===
 
-// Module 6651 (useKeyboardAnimatedValue)
+// Module 6665 (useKeyboardAnimatedValue)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import useKeyboardDuration from "useKeyboardDuration" /* 6652 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import useKeyboardDuration from "useKeyboardDuration" /* 6666 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const Easing = fn(1658).Easing;
+const Easing = fn(1659).Easing;
 const bezierResult = Easing.bezier(0.2, 0, 0, 1);
 let c3 = bezierResult;
 const size = fn(2);
@@ -21,7 +21,7 @@ export default function useKeyboardAnimatedValue(point) {
   if (arg1 === undefined) {
     flag = true;
   }
-  const sharedValue = require("module_1658").useSharedValue(point);
+  const sharedValue = require("module_1659").useSharedValue(point);
   items = [sharedValue, point, flag];
   const effect = sharedValue.useEffect(() => {
     if (flag) {

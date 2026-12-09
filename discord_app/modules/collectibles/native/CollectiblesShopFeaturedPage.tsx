@@ -1,17 +1,17 @@
-// === Module 17948: CollectiblesShopFeaturedPage ===
+// === Module 17972: CollectiblesShopFeaturedPage ===
 
-// Module 17948 (CollectiblesShopFeaturedPage)
+// Module 17972 (CollectiblesShopFeaturedPage)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import generated_NoResults from "generated/NoResults" /* 11478 */;
-import ShopBlockItemDefault from "ShopBlockItem" /* 17949 */;
+import generated_NoResults from "generated/NoResults" /* 11497 */;
+import ShopBlockItemDefault from "ShopBlockItem" /* 17973 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const constants = fn(1073).CollectiblesMobileShopScreen;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_6 = createStyles.createStyles({ container: { flex: 1, justifyContent: "center", alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopFeaturedPage.tsx");

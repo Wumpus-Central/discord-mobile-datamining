@@ -1,14 +1,14 @@
-// === Module 17595: AppIconRows ===
+// === Module 17617: AppIconRows ===
 
-// Module 17595 (AppIconRows)
+// Module 17617 (AppIconRows)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import AppIconTypes from "AppIconTypes" /* 5215 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5217 */;
-import AppIconUtils from "AppIconUtils" /* 14003 */;
-import AppIconRowDefault from "AppIconRow" /* 17596 */;
-import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17597 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+import AppIconTypes from "AppIconTypes" /* 5230 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5232 */;
+import AppIconUtils from "AppIconUtils" /* 14027 */;
+import AppIconRowDefault from "AppIconRow" /* 17618 */;
+import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17619 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -44,7 +44,7 @@ function BackwardsCompatibleAppIconRows(arg0) {
       obj.onLongPress = onLongPress;
       return createElement(AppIconRowDefault, {});
     });
-    obj.children = closure_8(merged(6894).TableRowGroup, obj2);
+    obj.children = closure_8(merged(6908).TableRowGroup, obj2);
     return closure_8(View, obj);
   }
 }
@@ -52,7 +52,7 @@ const View = fn(17).View;
 const createElement = fn(19).createElement;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_11 = createStyles.createStyles({ container: { padding: 16 }, bottomUpsellPadding: { paddingBottom: 56 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/app_icons/native/AppIconRows.tsx");

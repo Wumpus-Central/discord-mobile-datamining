@@ -1,13 +1,13 @@
-// === Module 18500: InterestTileEdge ===
+// === Module 18525: InterestTileEdge ===
 
-// Module 18500 (InterestTileEdge)
+// Module 18525 (InterestTileEdge)
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
+import _modDef1659 from "module_1659" /* 1659 */;
 import noop from "module_19" /* 19 */;
 
-const GRID_COVER_HAIRLINE_WIDTH = fn(18476).GRID_COVER_HAIRLINE_WIDTH;
+const GRID_COVER_HAIRLINE_WIDTH = fn(18501).GRID_COVER_HAIRLINE_WIDTH;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_4 = createStyles.createStyles((borderRadius) => {
   const obj = { edge: { position: "absolute", inset: 0, borderWidth: GRID_COVER_HAIRLINE_WIDTH, borderRadius, borderColor: nativeDefault.colors.BORDER_MUTED } };
   return obj;
@@ -19,5 +19,5 @@ export default function InterestTileEdge(radius) {
   const obj = { accessible: false, pointerEvents: "none", style: null };
   items = [closure_4(radius.radius).edge, radius.style];
   obj.style = items;
-  return jsx(_modDef1658.View, { accessible: false, pointerEvents: "none", style: null });
+  return jsx(_modDef1659.View, { accessible: false, pointerEvents: "none", style: null });
 };

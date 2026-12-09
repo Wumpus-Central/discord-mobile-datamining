@@ -1,6 +1,6 @@
-// === Module 6796: MarkupRulesUtils ===
+// === Module 6810: MarkupRulesUtils ===
 
-// Module 6796 (MarkupRulesUtils)
+// Module 6810 (MarkupRulesUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/MarkupRulesUtils.tsx");

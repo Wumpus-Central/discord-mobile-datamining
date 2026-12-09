@@ -1,11 +1,11 @@
-// === Module 17584: ServerTrendingNotificationSetting ===
+// === Module 17606: ServerTrendingNotificationSetting ===
 
-// Module 17584 (ServerTrendingNotificationSetting)
+// Module 17606 (ServerTrendingNotificationSetting)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import ServerTrendingNotificationUtils from "ServerTrendingNotificationUtils" /* 17585 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import ServerTrendingNotificationUtils from "ServerTrendingNotificationUtils" /* 17607 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

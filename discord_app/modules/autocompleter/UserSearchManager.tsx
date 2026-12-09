@@ -1,21 +1,21 @@
-// === Module 8966: UserSearchManager ===
+// === Module 8982: UserSearchManager ===
 
-// Module 8966 (UserSearchManager)
+// Module 8982 (UserSearchManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
-import UserSearchWorkerManager from "UserSearchWorkerManager" /* 8967 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
+import UserSearchWorkerManager from "UserSearchWorkerManager" /* 8983 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 function getTransformedUser(user) {

@@ -1,12 +1,12 @@
-// === Module 14882: UserProfileGameWidgetConstants ===
+// === Module 14907: UserProfileGameWidgetConstants ===
 
-// Module 14882 (UserProfileGameWidgetConstants)
+// Module 14907 (UserProfileGameWidgetConstants)
 import nativeDefault from "native" /* 575 */;
-import FriendsIcon from "FriendsIcon" /* 5905 */;
-import ThumbsUpIcon from "ThumbsUpIcon" /* 11894 */;
-import ThumbsDownIcon from "ThumbsDownIcon" /* 11896 */;
-import RibbonIcon from "RibbonIcon" /* 14885 */;
-import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14883 */;
+import FriendsIcon from "FriendsIcon" /* 5919 */;
+import ThumbsUpIcon from "ThumbsUpIcon" /* 11929 */;
+import ThumbsDownIcon from "ThumbsDownIcon" /* 11931 */;
+import RibbonIcon from "RibbonIcon" /* 14910 */;
+import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14908 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

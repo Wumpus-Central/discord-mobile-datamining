@@ -1,6 +1,6 @@
-// === Module 19572: profileModalTransition ===
+// === Module 19624: profileModalTransition ===
 
-// Module 19572 (profileModalTransition)
+// Module 19624 (profileModalTransition)
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -10,7 +10,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/profileModalTransition.tsx");
 
 export function useReportProfileModalTransition() {
-  navigation = navigation(1505).useNavigation();
+  navigation = navigation(1506).useNavigation();
   items = [navigation];
   const effect = noop.useEffect(() => {
     function leave() {

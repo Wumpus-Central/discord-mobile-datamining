@@ -1,9 +1,9 @@
-// === Module 10244: Helpers ===
+// === Module 10257: Helpers ===
 
-// Module 10244 (Helpers)
+// Module 10257 (Helpers)
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 
-const CommonTriggerPoints = fn(5610).CommonTriggerPoints;
+const CommonTriggerPoints = fn(5624).CommonTriggerPoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/experiments/trigger_points/Helpers.tsx");
 class CommonTriggerPointConfiguration {

@@ -1,15 +1,15 @@
-// === Module 20103: captcha/CaptchaUtils ===
+// === Module 20159: captcha/CaptchaUtils ===
 
-// Module 20103 (captcha/CaptchaUtils)
+// Module 20159 (captcha/CaptchaUtils)
 import initialize from "initialize" /* 504 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5945 */;
-import ActionSheetStore from "ActionSheetStore" /* 5621 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5959 */;
+import ActionSheetStore from "ActionSheetStore" /* 5635 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const CAPTCHA_MODAL_KEY = fn(5953).CAPTCHA_MODAL_KEY;
+const CAPTCHA_MODAL_KEY = fn(5967).CAPTCHA_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/captcha/CaptchaUtils.native.tsx");
 
@@ -34,7 +34,7 @@ export default {
     };
     const merged = Object.assign(obj);
     const merged1 = Object.assign(options.options);
-    obj2.openLazy(require("asyncRequireImpl")(20104, dependencyMap.paths), CAPTCHA_MODAL_KEY, obj3);
+    obj2.openLazy(require("asyncRequireImpl")(20160, dependencyMap.paths), CAPTCHA_MODAL_KEY, obj3);
   },
   showCaptchaAsync(nextResult1) {
     if (arg1 === undefined) {

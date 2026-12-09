@@ -1,20 +1,20 @@
-// === Module 13339: FormatMenuNuxCoachmark ===
+// === Module 13363: FormatMenuNuxCoachmark ===
 
-// Module 13339 (FormatMenuNuxCoachmark)
+// Module 13363 (FormatMenuNuxCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 6940 */;
+import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 6954 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const useChatInputKeyboardOffsetDefault = tmp5(13340);
+const useChatInputKeyboardOffsetDefault = tmp5(13364);
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 const rect = { position: "absolute", top: -nativeDefault.space.PX_8, bottom: 0, left: null, width: 0 };
 const PlatformUtils = fn(1381);
 let num = 5;
@@ -34,11 +34,11 @@ export default function FormatMenuNuxCoachmark() {
   require("useSelectedDismissibleContent");
   if (isMobileMarkdownFormatMenuEnabled) {
     if (tmp6) {
-      items = [tmp2(5021).DismissibleContent.MOBILE_MARKDOWN_FORMAT_MENU_COACHMARK];
+      items = [tmp2(5036).DismissibleContent.MOBILE_MARKDOWN_FORMAT_MENU_COACHMARK];
     }
     const tmp11 = _slicedToArray(tmp8([]), 2);
     importDefault = tmp12;
-    const tmp13 = tmp11[0] === tmp2(5021).DismissibleContent.MOBILE_MARKDOWN_FORMAT_MENU_COACHMARK;
+    const tmp13 = tmp11[0] === tmp2(5036).DismissibleContent.MOBILE_MARKDOWN_FORMAT_MENU_COACHMARK;
     dependencyMap = tmp13;
     const tmp14 = useChatInputKeyboardOffsetDefault();
     _slicedToArray = tmp14;
@@ -61,7 +61,7 @@ export default function FormatMenuNuxCoachmark() {
       return obj;
     }, items1);
     const ref = coachmark.useRef(null);
-    coachmark = tmp2(11468).useCoachmark(ref, memo);
+    coachmark = tmp2(11487).useCoachmark(ref, memo);
     const items2 = [coachmark];
     const obj2 = {
       style: tmp.anchor,

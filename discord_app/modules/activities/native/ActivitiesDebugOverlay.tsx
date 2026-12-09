@@ -1,21 +1,22 @@
-// === Module 19978: ActivitiesDebugOverlay ===
+// === Module 20039: ActivitiesDebugOverlay ===
 
-// Module 19978 (ActivitiesDebugOverlay)
+// Module 20039 (ActivitiesDebugOverlay)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import useThermalStateDefault from "useThermalState" /* 16289 */;
-import ThermalStates from "ThermalStates" /* 16290 */;
+import util from "util" /* 1113 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import useThermalStateDefault from "useThermalState" /* 16316 */;
+import ThermalStates from "ThermalStates" /* 16317 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsxs: closure_4, jsx: hasOwnProperty } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 const obj2 = { container: null, row: null };
 let rect = { position: "absolute", top: 0, left: 0, backgroundColor: null, paddingRight: 16, paddingBottom: 16 };
-const ColorUtils = fn(5186);
+const ColorUtils = fn(5201);
 rect.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.BLACK, 0.7);
 obj2.container = rect;
 obj2.row = { flexDirection: "row" };
@@ -29,21 +30,22 @@ export default function ActivitiesDebugOverlay() {
   let str = "text-overlay-light";
   let str2 = "";
   if (ThermalStates.ThermalStates.UNHANDLED !== tmp4) {
-    str = "text-feedback-positive";
-    str2 = "nominal";
-    if (ThermalStates.ThermalStates.NOMINAL !== tmp4) {
+    if (ThermalStates.ThermalStates.NOMINAL === tmp4) {
+      const intl3 = util.intl;
+      str2 = intl3.string(util.t.w403Q0);
+      str = "text-feedback-positive";
+    } else if (ThermalStates.ThermalStates.FAIR === tmp4) {
+      const intl2 = util.intl;
+      str2 = intl2.string(util.t.ZNZpLQ);
       str = "text-feedback-warning";
-      str2 = "fair";
-      if (ThermalStates.ThermalStates.FAIR !== tmp4) {
-        str2 = "serious";
-        str = "text-feedback-critical";
-        if (ThermalStates.ThermalStates.SERIOUS !== tmp4) {
-          if (ThermalStates.ThermalStates.CRITICAL === tmp4) {
-            str2 = "critical";
-            str = "text-feedback-critical";
-          }
-        }
-      }
+    } else if (ThermalStates.ThermalStates.SERIOUS === tmp4) {
+      const intl = util.intl;
+      str2 = intl.string(util.t.q6JNEL);
+      str = "text-feedback-critical";
+    } else if (ThermalStates.ThermalStates.CRITICAL === tmp4) {
+      const intl5 = util.intl;
+      str2 = intl5.string(util.t.uoznz8);
+      str = "text-feedback-critical";
     }
   }
   const rect = useSafeAreaInsetsDefault();
@@ -51,8 +53,12 @@ export default function ActivitiesDebugOverlay() {
   items = [tmp.container, { paddingTop: rect.top + 16, paddingLeft: rect.left + 16 }];
   obj.style = items;
   const obj3 = { style: tmp.row, children: null };
-  const items1 = [React4(Text_Text.Text, { variant: "body-md/normal", color: "text-overlay-light", children: ["thermal state:", " "] }), hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: str, children: str2 })];
-  obj3.children = items1;
+  const obj4 = { variant: "body-md/normal", color: "text-overlay-light", children: null };
+  const intl4 = util.intl;
+  const items1 = [intl4.string(util.t.bguoEH), " "];
+  obj4.children = items1;
+  const items2 = [React4(Text_Text.Text, obj4), hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: str, children: str2 })];
+  obj3.children = items2;
   obj.children = React4(View, obj3);
   return hasOwnProperty(View, obj);
 };

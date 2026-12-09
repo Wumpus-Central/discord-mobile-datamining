@@ -1,17 +1,17 @@
-// === Module 15648: UserProfileOverscrollBanner ===
+// === Module 15677: UserProfileOverscrollBanner ===
 
-// Module 15648 (UserProfileOverscrollBanner)
+// Module 15677 (UserProfileOverscrollBanner)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8823 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10710 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8839 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10723 */;
 import noop from "module_19" /* 19 */;
-import module_1658 from "module_1658" /* 1658 */;
+import module_1659 from "module_1659" /* 1659 */;
 
 require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const VisualEffectViewThemed = module_1658.createAnimatedComponent(VisualEffectViewThemedDefault);
+const VisualEffectViewThemed = module_1659.createAnimatedComponent(VisualEffectViewThemedDefault);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileOverscrollBanner.tsx");
 
@@ -30,6 +30,6 @@ export default function UserProfileOverscrollBanner(arg0) {
   }
   items[1] = tmp2Result;
   obj2.children = items;
-  obj.children = hasOwnProperty(module_1658.View, obj2);
-  return React4(module_1658.View, obj);
+  obj.children = hasOwnProperty(module_1659.View, obj2);
+  return React4(module_1659.View, obj);
 };

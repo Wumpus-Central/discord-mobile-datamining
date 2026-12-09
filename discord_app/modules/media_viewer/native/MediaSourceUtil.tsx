@@ -1,33 +1,33 @@
-// === Module 8852: MediaSourceUtil ===
+// === Module 8868: MediaSourceUtil ===
 
-// Module 8852 (MediaSourceUtil)
+// Module 8868 (MediaSourceUtil)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1446 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1495 */;
-import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1498 */;
-import Server from "Server" /* 2122 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5803 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5882 */;
-import ToastUtils from "ToastUtils" /* 5901 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6121 */;
-import MediaTypes from "MediaTypes" /* 6129 */;
-import EmbedUtils from "EmbedUtils" /* 6502 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8386 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8525 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8599 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8604 */;
-import transformMessageComponents from "transformMessageComponents" /* 8614 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8630 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8848 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8853 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8854 */;
-import MediaModalPortal from "MediaModalPortal" /* 8855 */;
+import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1445 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1496 */;
+import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1499 */;
+import Server from "Server" /* 2123 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5817 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5896 */;
+import ToastUtils from "ToastUtils" /* 5915 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6135 */;
+import MediaTypes from "MediaTypes" /* 6143 */;
+import EmbedUtils from "EmbedUtils" /* 6516 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8401 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8540 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8614 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8619 */;
+import transformMessageComponents from "transformMessageComponents" /* 8629 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8645 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8864 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8869 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8870 */;
+import MediaModalPortal from "MediaModalPortal" /* 8871 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 
 const require = globalThis.__r;
 
@@ -633,7 +633,7 @@ export function extractMediaSourcesFromComponent(message2, components, guild_id,
     return null;
   } else {
     const type = value.type;
-    if (tmp(2122).ComponentType.MEDIA_GALLERY === type) {
+    if (tmp(2123).ComponentType.MEDIA_GALLERY === type) {
       let num2 = 0;
       if (null != componentMediaIndex) {
         num2 = 0;
@@ -656,7 +656,7 @@ export function extractMediaSourcesFromComponent(message2, components, guild_id,
       });
       const obj2 = { initialIndex: dependencyMap, sources: mapped.filter(tmp(1257).isNotNullish) };
       return obj2;
-    } else if (tmp(2122).ComponentType.THUMBNAIL === type) {
+    } else if (tmp(2123).ComponentType.THUMBNAIL === type) {
       const tmp7 = toMediaSourceFromUnfurledMedia(message2, guild_id, value.media, value.description, value.spoiler);
       let tmp8 = null;
       if (null != tmp7) {

@@ -1,20 +1,20 @@
-// === Module 18238: HappeningNowCardPlaceholder ===
+// === Module 18262: HappeningNowCardPlaceholder ===
 
-// Module 18238 (HappeningNowCardPlaceholder)
+// Module 18262 (HappeningNowCardPlaceholder)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const HAPPENING_NOW_CONTENT_HEIGHT = fn(17353).HAPPENING_NOW_CONTENT_HEIGHT;
+const HAPPENING_NOW_CONTENT_HEIGHT = fn(17373).HAPPENING_NOW_CONTENT_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { placeholderContainer: { flexDirection: "row", alignItems: "center" }, placeholderIcon: null, placeholderContent: null, placeholderText: null, placeholderTextTop: null, placeholderTextBottom: null };
 let size = { height: HAPPENING_NOW_CONTENT_HEIGHT, width: HAPPENING_NOW_CONTENT_HEIGHT, borderRadius: nativeDefault.radii.sm, marginRight: 12, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.placeholderIcon = size;
@@ -37,10 +37,10 @@ export function HappeningNowCardPlaceholder(panelVariant) {
   _require = 1000;
   importDefault = 0.6;
   let sharedValue;
-  sharedValue = require("module_1658").useSharedValue(0.3);
+  sharedValue = require("module_1659").useSharedValue(0.3);
   items = [sharedValue, 1000, 0.6];
   const effect = noop.useEffect(() => {
-    items = [closure_8, sharedValue, _mod1658.withRepeat, timing_timing.withTiming, c1, c0, _mod1658.Easing];
+    items = [closure_8, sharedValue, _mod1659.withRepeat, timing_timing.withTiming, c1, c0, _mod1659.Easing];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -59,9 +59,9 @@ export function HappeningNowCardPlaceholder(panelVariant) {
     HappeningNowCardPlaceholderTsx1.__closure = items1;
     HappeningNowCardPlaceholderTsx1.__workletHash = 2445184542345;
     HappeningNowCardPlaceholderTsx1.__initData = tmp;
-    _mod1711.scheduleOnUI(HappeningNowCardPlaceholderTsx1);
+    _mod1712.scheduleOnUI(HappeningNowCardPlaceholderTsx1);
   }, items);
-  const obj = require("module_1658");
+  const obj = require("module_1659");
   let items1 = [closure_9, sharedValue];
   _require = undefined;
   [tmp5, tmp6] = items1;
@@ -75,9 +75,9 @@ export function HappeningNowCardPlaceholder(panelVariant) {
   HappeningNowCardPlaceholderTsx2.__closure = items2;
   HappeningNowCardPlaceholderTsx2.__workletHash = 8479372261668;
   HappeningNowCardPlaceholderTsx2.__initData = tmp5;
-  const animatedStyle = require("module_1658").useAnimatedStyle(HappeningNowCardPlaceholderTsx2);
+  const animatedStyle = require("module_1659").useAnimatedStyle(HappeningNowCardPlaceholderTsx2);
   let str = "medium";
-  const obj2 = require("module_1658");
+  const obj2 = require("module_1659");
   const tmp9 = importDefault;
   if (panelVariant.fullWidth) {
     str = "full";

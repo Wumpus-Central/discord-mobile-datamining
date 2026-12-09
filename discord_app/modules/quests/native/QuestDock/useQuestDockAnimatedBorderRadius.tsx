@@ -1,8 +1,8 @@
-// === Module 17217: useQuestDockAnimatedBorderRadius ===
+// === Module 17231: useQuestDockAnimatedBorderRadius ===
 
-// Module 17217 (useQuestDockAnimatedBorderRadius)
-import _mod1658 from "module_1658" /* 1658 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17131 */;
+// Module 17231 (useQuestDockAnimatedBorderRadius)
+import _mod1659 from "module_1659" /* 1659 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17142 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ export default function useQuestDockAnimatedBorderRadius(arg0) {
   if (arg1 === undefined) {
     num = 0;
   }
-  items = [closure_3, _mod1658.interpolate, noop.useContext(QuestDockExternalCoordinationContext.QuestDockExternalCoordinationContext).questDockOffset, num, arg0, _mod1658.Extrapolation];
+  items = [closure_3, _mod1659.interpolate, noop.useContext(QuestDockExternalCoordinationContext.QuestDockExternalCoordinationContext).questDockOffset, num, arg0, _mod1659.Extrapolation];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -30,5 +30,5 @@ export default function useQuestDockAnimatedBorderRadius(arg0) {
   useQuestDockAnimatedBorderRadiusTsx1.__closure = items1;
   useQuestDockAnimatedBorderRadiusTsx1.__workletHash = 16041776927081;
   useQuestDockAnimatedBorderRadiusTsx1.__initData = tmp;
-  return _mod1658.useDerivedValue(useQuestDockAnimatedBorderRadiusTsx1);
+  return _mod1659.useDerivedValue(useQuestDockAnimatedBorderRadiusTsx1);
 };

@@ -1,44 +1,44 @@
-// === Module 10843: NotificationTextUtils ===
+// === Module 10861: NotificationTextUtils ===
 
-// Module 10843 (NotificationTextUtils)
+// Module 10861 (NotificationTextUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import Server from "Server" /* 2122 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
-import useChannelName from "useChannelName" /* 5807 */;
-import AgeGateUtils from "AgeGateUtils" /* 5853 */;
-import isMessageMentioned from "isMessageMentioned" /* 6500 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6575 */;
-import isForwardMessage from "isForwardMessage" /* 6576 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8437 */;
-import MessageParserDefault from "MessageParser" /* 8582 */;
-import IsolateString from "IsolateString" /* 8586 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8853 */;
-import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 10845 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10846 */;
-import isChannelFocused from "isChannelFocused" /* 10847 */;
-import FocusModeUtils from "FocusModeUtils" /* 10852 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import LurkingStore from "LurkingStore" /* 5122 */;
-import MessageRequestStore from "MessageRequestStore" /* 5380 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
-import VoicePanelStore from "VoicePanelStore" /* 7945 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7748 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5031 */;
+import Server from "Server" /* 2123 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
+import useChannelName from "useChannelName" /* 5821 */;
+import AgeGateUtils from "AgeGateUtils" /* 5867 */;
+import isMessageMentioned from "isMessageMentioned" /* 6514 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6589 */;
+import isForwardMessage from "isForwardMessage" /* 6590 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8452 */;
+import MessageParserDefault from "MessageParser" /* 8597 */;
+import IsolateString from "IsolateString" /* 8601 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8869 */;
+import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 10863 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10864 */;
+import isChannelFocused from "isChannelFocused" /* 10865 */;
+import FocusModeUtils from "FocusModeUtils" /* 10870 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import LurkingStore from "LurkingStore" /* 5137 */;
+import MessageRequestStore from "MessageRequestStore" /* 5394 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
+import VoicePanelStore from "VoicePanelStore" /* 7959 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7762 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5046 */;
 import UserStore from "UserStore" /* 1389 */;
-import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 10844 */;
+import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 10862 */;
 
 const isForwardMessageDefault = isForwardMessage;
 
@@ -156,11 +156,11 @@ function getInviteEmbedFormatString(type, _TD0la, _TD0la2, _TD0la3) {
     return _TD0la;
   }
 }
-const ChannelRecord = fn(5042);
+const ChannelRecord = fn(5057);
 ({ GUILD_VOCAL_CHANNEL_TYPES: closure_8, THREAD_CHANNEL_TYPES: closure_9 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_21, ChannelTypes: closure_22, MessageFlags: closure_23, MessageTypes: closure_24, MessageTypesSets: closure_25, StatusTypes: closure_26, UserFlags: closure_27 } = Constants);
-const ActivityPanelModes = fn(5387).ActivityPanelModes;
+const ActivityPanelModes = fn(5401).ActivityPanelModes;
 const ThreadMemberFlags = fn(1112).ThreadMemberFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notifications/NotificationTextUtils.tsx");

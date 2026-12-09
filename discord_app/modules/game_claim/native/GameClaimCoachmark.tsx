@@ -1,19 +1,19 @@
-// === Module 18351: GameClaimCoachmark ===
+// === Module 18375: GameClaimCoachmark ===
 
-// Module 18351 (GameClaimCoachmark)
+// Module 18375 (GameClaimCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import components_Button_Button from "components/Button/Button" /* 5725 */;
-import ButtonConstants from "ButtonConstants" /* 5730 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5749 */;
-import Card from "Card" /* 6805 */;
-import Pressables from "Pressables" /* 6812 */;
-import XSmallIcon from "XSmallIcon" /* 6887 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12391 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14908 */;
-import GameClaimCardStack from "GameClaimCardStack" /* 18352 */;
-import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18353 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import components_Button_Button from "components/Button/Button" /* 5739 */;
+import ButtonConstants from "ButtonConstants" /* 5744 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5763 */;
+import Card from "Card" /* 6819 */;
+import Pressables from "Pressables" /* 6826 */;
+import XSmallIcon from "XSmallIcon" /* 6901 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12427 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14933 */;
+import GameClaimCardStack from "GameClaimCardStack" /* 18376 */;
+import UnclaimedGamesActionCreators from "UnclaimedGamesActionCreators" /* 18377 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -24,13 +24,13 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ GuildFeatures: hasOwnProperty, RelativeMarketingURLs: closure_6 } = Constants);
-const ContentDismissActionType = fn(5035).ContentDismissActionType;
+const ContentDismissActionType = fn(5050).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_8 = nativeDefault.space.PX_8;
 const PX_82 = nativeDefault.space.PX_8;
 let closure_12 = 2 * nativeDefault.space.PX_12;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj = { card: { padding: nativeDefault.space.PX_12 }, closeButton: null, centeredText: null, body: null, cta: null };
 let size = { position: "absolute", top: nativeDefault.space.PX_12, right: nativeDefault.space.PX_12, width: 24, height: 24, alignItems: "center", justifyContent: "center", zIndex: 1 };
 obj.closeButton = size;
@@ -122,7 +122,7 @@ export default noop.memo(function GameClaimCoachmark(arg0) {
               require(constants2.TAKE_ACTION);
               v1 = 1;
               v3 = 1;
-              const obj5 = { value: v1(9545).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9549).LoginHandoffSource.GAME_CLAIM), done: false };
+              const obj5 = { value: v1(9561).redirectDeveloperPortalWithHandoffToken(constants.DEVELOPER_PORTAL_APPLICATIONS_GAME_IDENTITY, v3(9565).LoginHandoffSource.GAME_CLAIM), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {

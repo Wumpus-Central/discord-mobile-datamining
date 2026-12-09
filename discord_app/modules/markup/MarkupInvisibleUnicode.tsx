@@ -1,6 +1,6 @@
-// === Module 6795: MarkupInvisibleUnicode ===
+// === Module 6809: MarkupInvisibleUnicode ===
 
-// Module 6795 (MarkupInvisibleUnicode)
+// Module 6809 (MarkupInvisibleUnicode)
 import size from "module_2" /* 2 */;
 
 const re0 = /^[\u200B-\u200D\uFEFF\u180E\u061C]+/;

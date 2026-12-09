@@ -1,14 +1,14 @@
-// === Module 2071: parse ===
+// === Module 2072: parse ===
 
-// Module 2071 (parse)
-import _modDef2034 from "module_2034" /* 2034 */;
-import _modDef2073 from "module_2073" /* 2073 */;
-import markdownRules from "markdownRules" /* 2074 */;
-import i18n_updateRules from "i18n/updateRules" /* 2075 */;
+// Module 2072 (parse)
+import _modDef2035 from "module_2035" /* 2035 */;
+import _modDef2074 from "module_2074" /* 2074 */;
+import markdownRules from "markdownRules" /* 2075 */;
+import i18n_updateRules from "i18n/updateRules" /* 2076 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const Constants = fn(2072);
+const Constants = fn(2073);
 ({ FORMAT_RE: closure_6, MARKDOWN_RE: metroImportDefault, UNSAFE_RE: closure_8, UNSAFE_RE_ALL: closure_9 } = Constants);
 class FormattedMessage {
   constructor(arg0, arg1, arg2) {
@@ -34,7 +34,7 @@ prototype["format"] = function format(_2d) {
     const first = tmp2[0];
     const intlMessage2 = self.intlMessage;
     const formatResult = intlMessage2.format(first);
-    if (typeof f125251 === "function") {
+    if (typeof f125646 === "function") {
       const hasItem = formatResult.includes("\n\n");
       let text = formatResult;
       if (hasItem) {
@@ -54,7 +54,7 @@ prototype["format"] = function format(_2d) {
 };
 prototype["astFormat"] = function astFormat(_2d) {
   const tmp = _slicedToArray(this.getContext(_2d), 2);
-  if (typeof f125252 === "function") {
+  if (typeof f125647 === "function") {
     const obj = { inline: false, context: tmp[0], unsafeContext: tmp[1] };
     return closure_132_0(tmp2 + "\n\n", obj);
   } else {
@@ -95,10 +95,10 @@ const result = size.fileFinishedImporting("../discord_common/js/packages/i18n/pa
 export { FormattedMessage };
 export function setUpdateRules(fn) {
   const rules = markdownRules.rules;
-  _modDef2073.parserFor(fn(rules));
-  const obj2 = _modDef2073;
-  closure_1 = obj2.reactFor(_modDef2073.ruleOutput(rules, "react"));
-  f125251 = (arr, context, unsafeContext) => {
+  _modDef2074.parserFor(fn(rules));
+  const obj2 = _modDef2074;
+  closure_1 = obj2.reactFor(_modDef2074.ruleOutput(rules, "react"));
+  f125646 = (arr, context, unsafeContext) => {
     const hasItem = arr.includes("\n\n");
     let text = arr;
     if (hasItem) {
@@ -108,19 +108,19 @@ export function setUpdateRules(fn) {
     }
     return closure_1(closure_0(text, { inline: !hasItem, context, unsafeContext }));
   };
-  closure_0 = _modDef2073.parserFor(markdownRules.rules);
-  f125252 = (arg0, context, unsafeContext) => closure_0(arg0 + "\n\n", { inline: false, context, unsafeContext });
+  closure_0 = _modDef2074.parserFor(markdownRules.rules);
+  f125647 = (arg0, context, unsafeContext) => closure_0(arg0 + "\n\n", { inline: false, context, unsafeContext });
 }
 export function getMessage(str, arg1) {
   if (null == str) {
     return "";
   } else {
-    if (null == f125251) {
+    if (null == f125646) {
       const rules = markdownRules.rules;
-      _modDef2073.parserFor(i18n_updateRules.default(rules));
-      const obj2 = _modDef2073;
-      closure_1 = obj2.reactFor(_modDef2073.ruleOutput(rules, "react"));
-      f125251 = (arr, context, unsafeContext) => {
+      _modDef2074.parserFor(i18n_updateRules.default(rules));
+      const obj2 = _modDef2074;
+      closure_1 = obj2.reactFor(_modDef2074.ruleOutput(rules, "react"));
+      f125646 = (arr, context, unsafeContext) => {
         const hasItem = arr.includes("\n\n");
         let text = arr;
         if (hasItem) {
@@ -130,8 +130,8 @@ export function getMessage(str, arg1) {
         }
         return closure_1(closure_0(text, { inline: !hasItem, context, unsafeContext }));
       };
-      closure_0 = _modDef2073.parserFor(markdownRules.rules);
-      f125252 = (arg0, context, unsafeContext) => closure_0(arg0 + "\n\n", { inline: false, context, unsafeContext });
+      closure_0 = _modDef2074.parserFor(markdownRules.rules);
+      f125647 = (arg0, context, unsafeContext) => closure_0(arg0 + "\n\n", { inline: false, context, unsafeContext });
     }
     const str2 = "".replace(/^\n+|\n+$/g, "");
     const isMatch = regex.test(str2);
@@ -145,7 +145,7 @@ export function getMessage(str, arg1) {
         const obj5 = Object.create(FormattedMessage.prototype);
         obj5.message = replaced;
         obj5.hasMarkdown = isMatch1;
-        const tmp15 = new _modDef2034(obj5.message, arg1);
+        const tmp15 = new _modDef2035(obj5.message, arg1);
         obj5.intlMessage = tmp15;
         let tmp5 = obj5;
       } else {

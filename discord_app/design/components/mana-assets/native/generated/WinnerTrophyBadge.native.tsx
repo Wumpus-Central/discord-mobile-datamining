@@ -1,19 +1,19 @@
-// === Module 10608: WinnerTrophyBadge ===
+// === Module 10621: WinnerTrophyBadge ===
 
-// Module 10608 (WinnerTrophyBadge)
-import assetHelpers from "assetHelpers" /* 6903 */;
-import _modDef10609 from "module_10609" /* 10609 */;
-import _modDef10610 from "module_10610" /* 10610 */;
-import _modDef10611 from "module_10611" /* 10611 */;
+// Module 10621 (WinnerTrophyBadge)
+import assetHelpers from "assetHelpers" /* 6917 */;
+import _modDef10622 from "module_10622" /* 10622 */;
+import _modDef10623 from "module_10623" /* 10623 */;
+import _modDef10624 from "module_10624" /* 10624 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10609 }, 3: null };
-let obj2 = { uri: _modDef10609 };
-obj[2] = { uri: _modDef10610 };
-const obj3 = { uri: _modDef10610 };
-obj[3] = { uri: _modDef10611 };
+let obj = { 1: null, 2: { uri: _modDef10622 }, 3: null };
+let obj2 = { uri: _modDef10622 };
+obj[2] = { uri: _modDef10623 };
+const obj3 = { uri: _modDef10623 };
+obj[3] = { uri: _modDef10624 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WinnerTrophyBadge.native.tsx");
 

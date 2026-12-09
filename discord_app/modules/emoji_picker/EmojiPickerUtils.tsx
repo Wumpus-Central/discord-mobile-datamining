@@ -1,24 +1,25 @@
-// === Module 11028: EmojiPickerUtils ===
+// === Module 11047: EmojiPickerUtils ===
 
-// Module 11028 (EmojiPickerUtils)
+// Module 11047 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5135 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5139 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5570 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11029 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5150 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5154 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5584 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11042 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11048 */;
 import noop from "module_19" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6067 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SortedGuildStore from "SortedGuildStore" /* 6046 */;
+import EmojiStore from "EmojiStore" /* 6081 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SortedGuildStore from "SortedGuildStore" /* 6060 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const EmojiPickerConstants = fn(6070);
+const EmojiPickerConstants = fn(6084);
 ({ EmojiCategories: closure_8, EmojiCategoryTypes: closure_9, EmojiSubCategory: closure_10 } = EmojiPickerConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, AnalyticsPages: closure_12, AnalyticsSections: map1, AutoCompleteResultTypes: closure_14, SearchTypes: closure_15 } = Constants);
@@ -31,20 +32,26 @@ const apply = fn(12);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/emoji_picker/EmojiPickerUtils.tsx");
 
-export function initializeSearch(location) {
-  const intention = location.intention;
+export function initializeSearch(intention) {
+  intention = intention.intention;
   const replaced = v1.v4().replace(re21, "");
   const EmojiPickerStore = ExpressionPickerGridStores.EmojiPickerStore;
   EmojiPickerStore.setAnalyticsId(replaced);
   const str = v1.v4();
+  const obj3 = {};
+  const obj2 = AppAnalyticsUtilsDefault;
+  const merged = Object.assign(ExpressionPickerSession.getSearchSessionPayload());
   if (constants8.REACTION === intention) {
     let EMOJI = constants7.EMOJI_REACTION;
-  } else if (tmp3.AUTO_SUGGESTION === intention) {
+  } else if (tmp4.AUTO_SUGGESTION === intention) {
     EMOJI = constants7.EMOJI_AUTO_SUGGESTION;
   } else {
     EMOJI = constants7.EMOJI;
   }
-  AppAnalyticsUtilsDefault.trackWithMetadata(constants4.SEARCH_OPENED, { search_type: EMOJI, load_id: replaced, location: location.location });
+  obj3.search_type = EMOJI;
+  obj3.load_id = replaced;
+  obj3.location = intention.location;
+  obj2.trackWithMetadata(constants4.SEARCH_OPENED, obj3);
 }
 export function useEmojiCategories(CHAT, channel, arg2) {
   _require = CHAT;
@@ -71,7 +78,7 @@ export function useEmojiCategories(CHAT, channel, arg2) {
   closure_5 = tmp4;
   closure_129_0 = guildId;
   const effect = flag.useEffect(() => {
-    const FrecencyUserSettingsActionCreators = CHAT(guildId[24]).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = CHAT(guildId[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   const obj2 = require("TopEmojisUtils");
@@ -82,7 +89,7 @@ export function useEmojiCategories(CHAT, channel, arg2) {
   });
   closure_130_0 = guildId;
   const effect1 = flag.useEffect(() => {
-    const FrecencyUserSettingsActionCreators = CHAT(guildId[24]).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = CHAT(guildId[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   let obj3 = require("initialize");
@@ -93,7 +100,7 @@ export function useEmojiCategories(CHAT, channel, arg2) {
   });
   closure_131_0 = guildId;
   const effect2 = flag.useEffect(() => {
-    const FrecencyUserSettingsActionCreators = CHAT(guildId[24]).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = CHAT(guildId[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   let obj4 = require("initialize");
@@ -125,7 +132,7 @@ export function useEmojiCategories(CHAT, channel, arg2) {
   const items7 = [stateFromStores, channel, guildId, CHAT, isPremiumResult, allEmojis, stateFromStores1, stateFromStoresArray1, stateFromStoresArray, stateFromStoresArray2, tmp4, flag];
   const memo = flag.useMemo(() => {
     function getEmojiUnavailableReasons(categoryEmojis) {
-      return channel(guildId[18]).getEmojiUnavailableReasons({ categoryEmojis, channel, guildId: getEmojiUnavailableReasons, intention, bypassPremiumEmojiEntitlement });
+      return channel(guildId[19]).getEmojiUnavailableReasons({ categoryEmojis, channel, guildId: getEmojiUnavailableReasons, intention, bypassPremiumEmojiEntitlement });
     }
     const intention = stateFromStores.getGroupedCustomEmoji();
     channel = [];
@@ -310,64 +317,86 @@ export function trackPremiumSettingsPaneOpened(getGuildId) {
   const tmp2 = null != guildId;
 }
 export function trackEmojiSearchStart(location, arg1) {
+  const result = ExpressionPickerSession.recordExpressionPickerSearch();
+  const obj3 = {};
+  const obj2 = AppAnalyticsUtilsDefault;
+  const merged = Object.assign(ExpressionPickerSession.getSearchSessionPayload());
   if (constants8.REACTION === arg1) {
     let EMOJI = constants7.EMOJI_REACTION;
-  } else if (tmp2.AUTO_SUGGESTION === arg1) {
+  } else if (tmp5.AUTO_SUGGESTION === arg1) {
     EMOJI = constants7.EMOJI_AUTO_SUGGESTION;
   } else {
     EMOJI = constants7.EMOJI;
   }
-  const obj2 = { search_type: EMOJI, location };
+  obj3.search_type = EMOJI;
+  obj3.location = location;
   const EmojiPickerStore = ExpressionPickerGridStores.EmojiPickerStore;
   const analyticsId = EmojiPickerStore.getAnalyticsId();
   if (null != analyticsId) {
     if ("" !== analyticsId) {
-      const obj3 = { load_id: analyticsId };
-      let obj4 = obj3;
+      const obj5 = { load_id: analyticsId };
+      let obj6 = obj5;
     }
-    const merged = Object.assign(obj4);
-    obj.trackWithMetadata(constants4.SEARCH_STARTED, obj2);
+    const merged1 = Object.assign(obj6);
+    obj2.trackWithMetadata(constants4.SEARCH_STARTED, obj3);
   }
-  obj4 = {};
-  obj = AppAnalyticsUtilsDefault;
+  obj6 = {};
 }
 export function trackEmojiSearchResultsViewed(arg0) {
   ({ intention, loadId } = arg0);
   ({ totalResults, numEmojiLocked, location: _location, searchQuery } = arg0);
+  const obj2 = {};
+  const obj = AppAnalyticsUtilsDefault;
+  const merged = Object.assign(ExpressionPickerSession.getSearchSessionPayload());
   if (constants8.REACTION === intention) {
     let EMOJI = constants7.EMOJI_REACTION;
-  } else if (tmp.AUTO_SUGGESTION === intention) {
+  } else if (tmp2.AUTO_SUGGESTION === intention) {
     EMOJI = constants7.EMOJI_AUTO_SUGGESTION;
   } else {
     EMOJI = constants7.EMOJI;
   }
-  const obj2 = { search_type: EMOJI, total_results: totalResults, num_results_locked: numEmojiLocked, query: searchQuery, location: _location };
+  obj2.search_type = EMOJI;
+  obj2.total_results = totalResults;
+  obj2.num_results_locked = numEmojiLocked;
+  obj2.query = searchQuery;
+  obj2.location = _location;
   if (null != loadId) {
     if ("" !== loadId) {
-      const obj3 = { load_id: loadId };
-      let obj4 = obj3;
+      const obj4 = { load_id: loadId };
+      let obj5 = obj4;
     }
-    const merged = Object.assign(obj4);
+    const merged1 = Object.assign(obj5);
     obj.trackWithMetadata(constants4.SEARCH_RESULT_VIEWED, obj2);
   }
-  obj4 = {};
-  obj = AppAnalyticsUtilsDefault;
+  obj5 = {};
 }
 export function trackEmojiSearchSelect(tmp2Result2) {
   ({ emoji, emojiSuggestions, intention } = tmp2Result2);
-  let name = emoji.uniqueName;
   ({ searchQuery, isLocked, location: _location, index, messageId } = tmp2Result2);
+  const result = ExpressionPickerSession.recordExpressionPickerSelection();
+  let name = emoji.uniqueName;
   if (name == null) {
     name = emoji.name;
   }
   if (constants8.REACTION === intention) {
     let EMOJI = constants7.EMOJI_REACTION;
-  } else if (tmp.AUTO_SUGGESTION === intention) {
+  } else if (tmp4.AUTO_SUGGESTION === intention) {
     EMOJI = constants7.EMOJI_AUTO_SUGGESTION;
   } else {
     EMOJI = constants7.EMOJI;
   }
-  const obj2 = { search_type: EMOJI, location: _location, expression_guild_id: emoji.guildId, emoji_id: emoji.id, emoji_name: name, is_custom: null != emoji.id, is_animated: emoji.animated, is_locked: isLocked, query: searchQuery, index_num: index };
+  const obj4 = {};
+  const obj2 = AppAnalyticsUtilsDefault;
+  const merged = Object.assign(ExpressionPickerSession.getSearchSessionPayload());
+  obj4.search_type = EMOJI;
+  obj4.location = _location;
+  ({ guildId: obj3.expression_guild_id, id: obj3.emoji_id } = emoji);
+  obj4.emoji_name = name;
+  obj4.is_custom = null != emoji.id;
+  obj4.is_animated = emoji.animated;
+  obj4.is_locked = isLocked;
+  obj4.query = searchQuery;
+  obj4.index_num = index;
   let loadId;
   if (emojiSuggestions != null) {
     loadId = emojiSuggestions.loadId;
@@ -378,10 +407,10 @@ export function trackEmojiSearchSelect(tmp2Result2) {
   }
   if (null != loadId) {
     if ("" !== loadId) {
-      const obj3 = { load_id: loadId };
-      let obj4 = obj3;
+      const obj5 = { load_id: loadId };
+      let obj6 = obj5;
     }
-    const merged = Object.assign(obj4);
+    const merged1 = Object.assign(obj6);
     let length;
     if (emojiSuggestions != null) {
       const results = emojiSuggestions.results;
@@ -389,7 +418,7 @@ export function trackEmojiSearchSelect(tmp2Result2) {
         length = results.length;
       }
     }
-    obj2.total_results = length;
+    obj4.total_results = length;
     let found;
     if (emojiSuggestions != null) {
       const results1 = emojiSuggestions.results;
@@ -398,34 +427,38 @@ export function trackEmojiSearchSelect(tmp2Result2) {
         found = mapped.filter((item) => null != item);
       }
     }
-    obj2.emoji_suggestion_ids = found;
-    obj2.message_id = messageId;
-    obj.trackWithMetadata(constants4.SEARCH_RESULT_SELECTED, obj2);
+    obj4.emoji_suggestion_ids = found;
+    obj4.message_id = messageId;
+    obj2.trackWithMetadata(constants4.SEARCH_RESULT_SELECTED, obj4);
   }
-  obj4 = {};
-  obj = AppAnalyticsUtilsDefault;
+  obj6 = {};
+  const tmpResult = ExpressionPickerSession;
 }
 export function trackEmojiSearchEmpty(arg0) {
   ({ intention, loadId } = arg0);
   ({ location: _location, searchQuery } = arg0);
+  const obj2 = {};
+  const obj = AppAnalyticsUtilsDefault;
+  const merged = Object.assign(ExpressionPickerSession.getSearchSessionPayload());
   if (constants8.REACTION === intention) {
     let EMOJI = constants7.EMOJI_REACTION;
-  } else if (tmp.AUTO_SUGGESTION === intention) {
+  } else if (tmp2.AUTO_SUGGESTION === intention) {
     EMOJI = constants7.EMOJI_AUTO_SUGGESTION;
   } else {
     EMOJI = constants7.EMOJI;
   }
-  const obj2 = { search_type: EMOJI, query: searchQuery, location: _location };
+  obj2.search_type = EMOJI;
+  obj2.query = searchQuery;
+  obj2.location = _location;
   if (null != loadId) {
     if ("" !== loadId) {
-      const obj3 = { load_id: loadId };
-      let obj4 = obj3;
+      const obj4 = { load_id: loadId };
+      let obj5 = obj4;
     }
-    const merged = Object.assign(obj4);
+    const merged1 = Object.assign(obj5);
     obj.trackWithMetadata(constants4.SEARCH_RESULT_EMPTY, obj2);
   }
-  obj4 = {};
-  obj = AppAnalyticsUtilsDefault;
+  obj5 = {};
 }
 export function trackEmojiFocus(arg0) {
   ({ emoji, subCategory } = arg0);
@@ -443,8 +476,10 @@ export function trackEmojiSelect(arg0) {
     subCategory = constants3.NONE;
   }
   ({ isBurstReaction, lockedReason } = arg0);
+  ({ position, newlyAddedHighlight, messageId, visibleRowIndex } = arg0);
+  const result = ExpressionPickerSession.recordExpressionPickerSelection();
   if (constants8.REACTION !== pickerIntention) {
-    if (tmp6.STATUS === pickerIntention) {
+    if (tmp4.STATUS === pickerIntention) {
       let EMOJI_PICKER_EMOJI_CLICKED = PremiumUpsellTypes.EMOJI_PICKER_STATUS_EMOJI_CLICKED;
     } else {
       EMOJI_PICKER_EMOJI_CLICKED = PremiumUpsellTypes.EMOJI_PICKER_EMOJI_CLICKED;
@@ -458,23 +493,23 @@ export function trackEmojiSelect(arg0) {
     } else {
       EXPRESSION_PICKER_EXPRESSION_SELECTED = constants4.EXPRESSION_PICKER_EXPRESSION_SELECTED;
     }
-    const obj2 = { type: EMOJI_PICKER_EMOJI_CLICKED, location: _location, expression_id: emoji.id, expression_name: name, expression_guild_id: emoji.guildId, is_custom: null != emoji.id, is_animated: emoji.animated, expression_picker_section: category, expression_section: null, emoji_position: null, newly_added_highlight: null, is_burst: null, message_id: null };
+    const obj3 = { type: EMOJI_PICKER_EMOJI_CLICKED, location: _location, expression_id: emoji.id, expression_name: name, expression_guild_id: emoji.guildId, is_custom: null != emoji.id, is_animated: emoji.animated, expression_picker_section: category, expression_section: null, emoji_position: null, newly_added_highlight: null, is_burst: null, message_id: null };
     let str;
     if (subCategory != null) {
       str = subCategory.toString();
     }
-    obj2.expression_section = str;
-    obj2.emoji_position = tmp2;
-    obj2.newly_added_highlight = tmp3;
-    obj2.is_burst = isBurstReaction;
-    obj2.message_id = tmp4;
-    let tmp17 = null != lockedReason;
-    if (tmp17) {
-      const obj3 = { locked_reason: closure_1_17[lockedReason], visible_row_index: tmp5 };
-      tmp17 = obj3;
+    obj3.expression_section = str;
+    obj3.emoji_position = position;
+    obj3.newly_added_highlight = newlyAddedHighlight;
+    obj3.is_burst = isBurstReaction;
+    obj3.message_id = messageId;
+    let tmp14 = null != lockedReason;
+    if (tmp14) {
+      const obj4 = { locked_reason: closure_1_17[lockedReason], visible_row_index: visibleRowIndex };
+      tmp14 = obj4;
     }
-    const merged = Object.assign(tmp17);
-    AppAnalyticsUtilsDefault.trackWithMetadata(EXPRESSION_PICKER_EXPRESSION_SELECTED, obj2);
+    const merged = Object.assign(tmp14);
+    AppAnalyticsUtilsDefault.trackWithMetadata(EXPRESSION_PICKER_EXPRESSION_SELECTED, obj3);
   }
 }
 export function trackEmojiFavorited(emoji) {
@@ -555,7 +590,7 @@ export function useEmojiSearchResults(arg0, channel, intention, showOnlyUnicode)
   dependencyMap = intention;
   noop = showOnlyUnicode;
   const effect = noop.useEffect(() => {
-    const FrecencyUserSettingsActionCreators = closure_0(intention[24]).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = closure_0(intention[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   const tmp2 = closure_16(intention);
@@ -575,7 +610,7 @@ export function useEmojiSearchResults(arg0, channel, intention, showOnlyUnicode)
 export function useFrequentlyUsedEmojis(arg0) {
   _require = arg0;
   const effect = noop.useEffect(() => {
-    const FrecencyUserSettingsActionCreators = CHAT(guildId[24]).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = CHAT(guildId[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   items = [EmojiStore];
@@ -587,7 +622,7 @@ export function useFrequentlyUsedEmojis(arg0) {
 export function useFrequentlyUsedReactionEmojis(guildId) {
   _require = guildId;
   const effect = noop.useEffect(() => {
-    const FrecencyUserSettingsActionCreators = CHAT(guildId[24]).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = CHAT(guildId[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   items = [EmojiStore];
@@ -599,7 +634,7 @@ export function useFrequentlyUsedReactionEmojis(guildId) {
 export function useFavoriteEmojis(arg0) {
   _require = arg0;
   const effect = noop.useEffect(() => {
-    const FrecencyUserSettingsActionCreators = CHAT(guildId[24]).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = CHAT(guildId[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   items = [EmojiStore];
@@ -609,7 +644,7 @@ export function useIsFavoriteEmoji(guildId, customEmojiFromJoinedGuild) {
   _require = guildId;
   closure_1 = customEmojiFromJoinedGuild;
   const effect = noop.useEffect(() => {
-    const FrecencyUserSettingsActionCreators = guildId(dependencyMap[24]).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = guildId(dependencyMap[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   items = [EmojiStore];
@@ -625,7 +660,7 @@ export function useIsFavoriteEmoji(guildId, customEmojiFromJoinedGuild) {
 export function useEmojiInPriorityOrder(arg0) {
   _require = arg0;
   const effect = noop.useEffect(() => {
-    const FrecencyUserSettingsActionCreators = closure_0(dependencyMap[24]).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = closure_0(dependencyMap[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   items = [EmojiStore];

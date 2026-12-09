@@ -1,9 +1,9 @@
-// === Module 6755: ExperimentalLfgLockIcon ===
+// === Module 6769: ExperimentalLfgLockIcon ===
 
-// Module 6755 (ExperimentalLfgLockIcon)
+// Module 6769 (ExperimentalLfgLockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5906 */;
-import _mod6735 from "module_6735" /* 6735 */;
+import BaseIconImage from "BaseIconImage" /* 5920 */;
+import _mod6749 from "module_6749" /* 6749 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ExperimentalLfgLockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6735, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6749, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

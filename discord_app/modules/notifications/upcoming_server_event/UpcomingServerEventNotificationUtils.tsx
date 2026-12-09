@@ -1,10 +1,10 @@
-// === Module 17588: UpcomingServerEventNotificationUtils ===
+// === Module 17610: UpcomingServerEventNotificationUtils ===
 
-// Module 17588 (UpcomingServerEventNotificationUtils)
+// Module 17610 (UpcomingServerEventNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import NotificationConstants from "NotificationConstants" /* 5134 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import NotificationConstants from "NotificationConstants" /* 5149 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

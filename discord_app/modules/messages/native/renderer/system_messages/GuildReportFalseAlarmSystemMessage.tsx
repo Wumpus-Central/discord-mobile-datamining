@@ -1,16 +1,16 @@
-// === Module 8503: GuildReportFalseAlarmSystemMessage ===
+// === Module 8518: GuildReportFalseAlarmSystemMessage ===
 
-// Module 8503 (GuildReportFalseAlarmSystemMessage)
+// Module 8518 (GuildReportFalseAlarmSystemMessage)
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8403 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8410 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8412 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8414 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8495 */;
-import getTagPropertiesDefault from "getTagProperties" /* 8496 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8418 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8429 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8510 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8511 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 
 require = fn;
 const size = fn(2);

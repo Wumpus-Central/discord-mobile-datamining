@@ -1,6 +1,6 @@
-// === Module 16777: HighlightedSettingsTypes ===
+// === Module 16815: HighlightedSettingsTypes ===
 
-// Module 16777 (HighlightedSettingsTypes)
+// Module 16815 (HighlightedSettingsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/safety/HighlightedSettingsTypes.tsx");

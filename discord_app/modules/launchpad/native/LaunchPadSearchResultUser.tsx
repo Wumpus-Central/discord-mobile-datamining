@@ -1,26 +1,26 @@
-// === Module 19837: LaunchPadSearchResultUser ===
+// === Module 19899: LaunchPadSearchResultUser ===
 
-// Module 19837 (LaunchPadSearchResultUser)
+// Module 19899 (LaunchPadSearchResultUser)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
-import isStreamingDefault from "isStreaming" /* 8835 */;
-import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18583 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19437 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19438 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19440 */;
-import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19826 */;
-import UnreadBadgeDefault from "UnreadBadge" /* 19827 */;
-import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 19828 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
+import isStreamingDefault from "isStreaming" /* 8851 */;
+import useChannelUnreadBadgeState from "useChannelUnreadBadgeState" /* 18608 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19489 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19490 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19492 */;
+import renderChannelPressableWrapperDefault from "renderChannelPressableWrapper" /* 19888 */;
+import UnreadBadgeDefault from "UnreadBadge" /* 19889 */;
+import shared_renderChannelBadgeDefault from "shared/renderChannelBadge" /* 19890 */;
+import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import PresenceStore from "PresenceStore" /* 5572 */;
-import TypingStore from "TypingStore" /* 12370 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import PresenceStore from "PresenceStore" /* 5586 */;
+import TypingStore from "TypingStore" /* 12406 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
 
 require = fn;
 function UserResult(user) {
@@ -41,20 +41,33 @@ function UserResult(user) {
   if (flag2 === undefined) {
     flag2 = false;
   }
-  const tmp = closure_15();
+  const tmp = closure_16();
   const tmp4 = getLayoutStylesDefault();
   items = [user.id];
-  const callback = noop.useCallback(() => {
-    const obj2 = { recipientIds: null };
+  const callback = noop.useCallback(asyncGeneratorStep(async () => {
+    const obj6 = { recipientIds: null };
     items = [user.id];
-    obj2.recipientIds = items;
-    ChannelActionCreatorsDefault.openPrivateChannel(obj2);
-  }, items);
-  const fontScale = user(5732).useFontScale();
-  const obj = user(5732);
+    obj6.recipientIds = items;
+    await tmp3(tmp19[14]).openPrivateChannel(obj6);
+    if (1 === tmp7) {
+      c3 = 0;
+      closure_128_0 = tmp19;
+      const result = user(tmp19[15]).presentPrivateChannelOpenFailed(closure_128_0);
+      c5 = 3;
+      user(tmp19[15]);
+    } else if (arg0 === 1) {
+      c5 = 3;
+      throw value;
+    } else if (arg0 !== 2) {
+      c3 = 0;
+    }
+    return value;
+  }), items);
+  const fontScale = user(5746).useFontScale();
+  const obj = user(5746);
   const items1 = [LocaleStore];
   const stateFromStores = user(504).useStateFromStores(items1, () => locale.locale);
-  let obj2 = user(504);
+  const obj2 = user(504);
   const items2 = [AccessibilityStore];
   const stateFromStores1 = user(504).useStateFromStores(items2, () => useReducedMotion.useReducedMotion);
   const obj3 = user(504);
@@ -69,8 +82,8 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    relativeTimestamp = tmp6(9029).getRelativeTimestamp(extractTimestampResult);
-    const tmp6Result = tmp6(9029);
+    relativeTimestamp = tmp6(9045).getRelativeTimestamp(extractTimestampResult);
+    const tmp6Result = tmp6(9045);
   }
   let str = "text-muted";
   if (unread) {
@@ -84,8 +97,8 @@ function UserResult(user) {
   const items4 = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
   obj5.style = items4;
   const tmp2Result5 = renderChannelPressableWrapperDefault;
-  const items5 = [closure_12(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), , ];
-  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "522c3c6900c0ea1346876420fb3f7889", style: "th.messages.522c3c6900c0ea1346876420fb3f7889.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
+  const items5 = [closure_13(UnreadBadgeDefault, { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES }), , ];
+  const obj7 = { user, guildId: "Date", isMobileOnline, isVROnline, status: null, streaming: "4c46a7e87fbc340a71e163fa2a4922c8", style: "cs.messages.4c46a7e87fbc340a71e163fa2a4922c8.compiled.messages", size: "jsona", animate: "ConjureAppPictureInPicture", typing: null, autoStatusCutout: null };
   let tmp19 = null;
   if (!user.isSystemUser()) {
     tmp19 = null;
@@ -107,8 +120,8 @@ function UserResult(user) {
   }
   obj7.animate = tmp21;
   obj7.typing = flag2;
-  items5[1] = closure_12(user(1188).Avatar, obj7);
-  const obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };
+  items5[1] = closure_13(user(1188).Avatar, obj7);
+  let obj6 = { unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES };
   const tmp2Result6 = renderChannelWrapperDefault;
   if (comparator == null) {
     comparator = UserUtilsDefault.getUserTag(user);
@@ -118,8 +131,8 @@ function UserResult(user) {
   let tmp14Result;
   if (null != lastMessage) {
     if (null != channel) {
-      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: tmp6(9044).ChannelListLayoutTypes.COMPACT };
-      tmp14Result = closure_12(tmp6(10876).ChannelRowPreview, obj9);
+      const obj9 = { channel, message: lastMessage, color: str, muted: flag, layout: tmp6(9060).ChannelListLayoutTypes.COMPACT };
+      tmp14Result = closure_13(tmp6(10894).ChannelRowPreview, obj9);
     }
   }
   const obj10 = { children: null };
@@ -132,8 +145,8 @@ function UserResult(user) {
   obj8.mentionBadge = shared_renderChannelBadgeDefault({ mentionCount: num, locale: stateFromStores });
   items5[2] = renderChannelContentDefault(obj8);
   obj10.children = items5;
-  obj5.children = tmp2Result6(closure_14(closure_13, obj10), { fontScale });
-  return tmp2Result5(closure_12(user(6812).PressableHighlight, obj5));
+  obj5.children = tmp2Result6(closure_15(closure_14, obj10), { fontScale });
+  return tmp2Result5(closure_13(user(6826).PressableHighlight, obj5));
 }
 function UserResultWithChannel(arg0) {
   ({ user: require, channel } = arg0);
@@ -146,23 +159,23 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(17375)(channel, { unread });
+  obj4.lastMessage = channel(17395)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;
   obj4.isTyping = stateFromStores1;
-  return closure_12(UserResult, obj4);
+  return closure_13(UserResult, obj4);
 }
 const StatusTypes = fn(1071).StatusTypes;
-const UnreadSetting = fn(6050).UnreadSetting;
+const UnreadSetting = fn(6064).UnreadSetting;
 const jsxProd = fn(21);
-({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5189);
+({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
+const createStyles = fn(5204);
 let obj = { pressable: { flex: 1 }, pressableUnderlayColor: { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE } };
-let closure_15 = createStyles.createStyles(obj);
+let closure_16 = createStyles.createStyles(obj);
 let obj3 = { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE };
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/launchpad/native/LaunchPadSearchResultUser.tsx");
+let result = size.fileFinishedImporting("modules/launchpad/native/LaunchPadSearchResultUser.tsx");
 
 export default noop.memo(function LaunchPadSearchResultUser(user) {
   user = user.user;
@@ -175,11 +188,11 @@ export default noop.memo(function LaunchPadSearchResultUser(user) {
     const obj3 = {};
     const merged = Object.assign(user);
     obj3.channel = stateFromStores;
-    let tmp7 = closure_12(UserResultWithChannel, obj3);
+    let tmp7 = closure_13(UserResultWithChannel, obj3);
   } else {
     const obj4 = {};
     const merged1 = Object.assign(user);
-    tmp7 = closure_12(UserResult, obj4);
+    tmp7 = closure_13(UserResult, obj4);
   }
   return tmp7;
 });

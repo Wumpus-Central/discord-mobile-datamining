@@ -1,21 +1,21 @@
-// === Module 16465: ChangeAvatarActionSheet ===
+// === Module 16494: ChangeAvatarActionSheet ===
 
-// Module 16465 (ChangeAvatarActionSheet)
+// Module 16494 (ChangeAvatarActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import TableRow from "TableRow" /* 6803 */;
-import TableRowGroup from "TableRowGroup" /* 6894 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7598 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7613 */;
-import ActionSheet from "ActionSheet" /* 7655 */;
-import Form from "Form" /* 8190 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8696 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16453 */;
-import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 16455 */;
-import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 16456 */;
-import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 16457 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
+import TableRow from "TableRow" /* 6817 */;
+import TableRowGroup from "TableRowGroup" /* 6908 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7612 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7627 */;
+import ActionSheet from "ActionSheet" /* 7669 */;
+import Form from "Form" /* 8206 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8712 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16480 */;
+import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 16482 */;
+import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 16483 */;
+import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 16484 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -24,7 +24,7 @@ const View = fn(17).View;
 const AnalyticsObjects = fn(1071).AnalyticsObjects;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { nitroWheel: { marginLeft: nativeDefault.space.PX_8 }, sublabel: null, label: null, remove: null, upsellButton: null, upsellTitleContainer: null, titleWrapper: null, titleContainer: null };
 let obj3 = { marginLeft: nativeDefault.space.PX_8 };
 obj2.sublabel = { color: nativeDefault.colors.TEXT_DEFAULT };

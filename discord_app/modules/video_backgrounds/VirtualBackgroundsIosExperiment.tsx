@@ -1,7 +1,7 @@
-// === Module 5588: VirtualBackgroundsIosExperiment ===
+// === Module 5602: VirtualBackgroundsIosExperiment ===
 
-// Module 5588 (VirtualBackgroundsIosExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 5602 (VirtualBackgroundsIosExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-08-virtual-backgrounds-ios", kind: "user", defaultConfig: { enabled: false }, variations: null };

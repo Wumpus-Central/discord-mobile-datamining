@@ -1,17 +1,17 @@
-// === Module 10789: ConjurePublishActionCreators ===
+// === Module 10803: ConjurePublishActionCreators ===
 
-// Module 10789 (ConjurePublishActionCreators)
+// Module 10803 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7821 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7832 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10790 */;
-import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10792 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7835 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7846 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10805 */;
+import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10807 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import FramesStore from "FramesStore" /* 5384 */;
+import FramesStore from "FramesStore" /* 5398 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7769 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
 
 require = fn;
 function unpublishProject() {
@@ -58,7 +58,7 @@ let closure_10 = async function _unpublishProject(arg0) {
           ({ guildId: closure_130_1, alsoRemovePreviewBot: closure_130_2, deleteChannels: closure_130_3 } = closure_1);
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -256,7 +256,7 @@ let closure_12 = async function _refreshPublishedProject(arg0) {
           closure_130_15 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -297,7 +297,7 @@ let closure_12 = async function _refreshPublishedProject(arg0) {
             closure_130_8 = tmp73Result;
             c4 = 2;
             c5 = 1;
-            const obj5 = { value: closure_131_0(closure_131_2[8]).getProject(closure_130_0), done: false };
+            const obj5 = { value: closure_131_0(closure_131_2[11]).queueConjureProjectSave(closure_130_0, () => closure_0(closure_2[8]).getProject(closure_1_0)), done: false };
             return obj5;
           } else if (closure_130_1) {
             let application_id2 = tmp50.preview_application_id;

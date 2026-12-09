@@ -1,7 +1,7 @@
-// === Module 6685: markup/ChannelUtils ===
+// === Module 6699: markup/ChannelUtils ===
 
-// Module 6685 (markup/ChannelUtils)
-import ChannelRecord from "ChannelRecord" /* 5042 */;
+// Module 6699 (markup/ChannelUtils)
+import ChannelRecord from "ChannelRecord" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 ({ isGuildSelectableChannelType: closure_0, isGuildVocalChannelType: closure_1 } = ChannelRecord);

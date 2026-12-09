@@ -1,24 +1,24 @@
-// === Module 7994: AgeVerificationWebViewScreen ===
+// === Module 8008: AgeVerificationWebViewScreen ===
 
-// Module 7994 (AgeVerificationWebViewScreen)
+// Module 8008 (AgeVerificationWebViewScreen)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5837 */;
-import LinkingDefault from "Linking" /* 5899 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7983 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5851 */;
+import LinkingDefault from "Linking" /* 5913 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7997 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(5846).AGE_VERIFICATION_MODAL_KEY;
-const AgeVerificationIncodeWebViewConstants = fn(7980);
+let closure_6 = fn(5860).AGE_VERIFICATION_MODAL_KEY;
+const AgeVerificationIncodeWebViewConstants = fn(7994);
 ({ AgeVerificationIncodeResultStatus: metroImportDefault, buildIncodeFallbackSessionInjection: closure_8, parseIncodeWebViewMessage: closure_9 } = AgeVerificationIncodeWebViewConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let closure_12 = new LoggerDefault("AgeVerificationWebViewScreen");
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let obj2 = { container: null, loadingOverlay: null, webView: null };
 const tmp4 = new LoggerDefault("AgeVerificationWebViewScreen");
 obj2.container = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };

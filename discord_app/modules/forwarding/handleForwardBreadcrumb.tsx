@@ -1,10 +1,10 @@
-// === Module 12525: handleForwardBreadcrumb ===
+// === Module 12551: handleForwardBreadcrumb ===
 
-// Module 12525 (handleForwardBreadcrumb)
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8943 */;
+// Module 12551 (handleForwardBreadcrumb)
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8959 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
 
 require = fn;
 let closure_9 = async function _handleForwardBreadcrumb(arg0) {

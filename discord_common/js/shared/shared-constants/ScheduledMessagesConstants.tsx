@@ -1,6 +1,6 @@
-// === Module 9964: ScheduledMessagesConstants ===
+// === Module 9980: ScheduledMessagesConstants ===
 
-// Module 9964 (ScheduledMessagesConstants)
+// Module 9980 (ScheduledMessagesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ScheduledMessagesConstants.tsx");

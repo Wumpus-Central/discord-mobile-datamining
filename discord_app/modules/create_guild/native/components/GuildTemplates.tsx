@@ -1,13 +1,13 @@
-// === Module 13647: GuildTemplates ===
+// === Module 13671: GuildTemplates ===
 
-// Module 13647 (GuildTemplates)
+// Module 13671 (GuildTemplates)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ListSelectionItemDefault from "ListSelectionItem" /* 13207 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13619 */;
-import CreateGuildIcons from "CreateGuildIcons" /* 13648 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ListSelectionItemDefault from "ListSelectionItem" /* 13232 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13643 */;
+import CreateGuildIcons from "CreateGuildIcons" /* 13672 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -30,7 +30,7 @@ function GuildTemplatesJoinFooter(trigger) {
   trigger = trigger.trigger;
   const onHeightChange = trigger.onHeightChange;
   const tmp = closure_16();
-  dependencyMap = trigger(1505).useNavigation();
+  dependencyMap = trigger(1506).useNavigation();
   if (trigger === constants3.NUF) {
     const intl2 = tmp2(1113).intl;
     let stringResult = intl2.string(tmp2(1113).t.INo2NK);
@@ -46,15 +46,15 @@ function GuildTemplatesJoinFooter(trigger) {
     }, items),
     children: null
   };
-  const items1 = [tmp.footerSafeAreaContainer, { paddingBottom: onHeightChange(1633)().bottom }];
+  const items1 = [tmp.footerSafeAreaContainer, { paddingBottom: onHeightChange(1634)().bottom }];
   obj2.style = items1;
   let obj3 = { style: tmp.footerContainer, children: null };
   let obj4 = { style: tmp.footerTitle, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: null };
   const intl3 = tmp2(1113).intl;
   obj4.children = intl3.string(trigger(1113).t["N+Mi/U"]);
   const items2 = [
-    closure_14(trigger(5711).Text, obj4),
-    closure_14(trigger(5725).Button, {
+    closure_14(trigger(5725).Text, obj4),
+    closure_14(trigger(5739).Button, {
       variant: "primary",
       grow: true,
       text: stringResult,
@@ -88,17 +88,17 @@ function GuildTemplatesItem(guildTemplate) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-let CreateGuildConstants = fn(13644);
+let CreateGuildConstants = fn(13668);
 ({ getGuildTemplatesMap: metroImportDefault, GuildTemplateId: closure_8 } = CreateGuildConstants);
-CreateGuildConstants = fn(7298);
+CreateGuildConstants = fn(7312);
 ({ CreateGuildModalStates: closure_9, GuildTemplateTriggers: closure_10, NUXGuildTemplatesAnalytics: closure_11 } = CreateGuildConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsLocations: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5189);
-let obj2 = { flex: { flex: 1 }, contentContainer: { marginTop: fn(6889).NAV_BAR_HEIGHT }, scrollContainer: null, sections: null, headerContainer: null, headerTitle: null, headerDescription: null, footerSafeAreaContainer: null, footerContainer: null, footerTitle: null };
-let obj3 = { marginTop: fn(6889).NAV_BAR_HEIGHT };
+const createStyles = fn(5204);
+let obj2 = { flex: { flex: 1 }, contentContainer: { marginTop: fn(6903).NAV_BAR_HEIGHT }, scrollContainer: null, sections: null, headerContainer: null, headerTitle: null, headerDescription: null, footerSafeAreaContainer: null, footerContainer: null, footerTitle: null };
+let obj3 = { marginTop: fn(6903).NAV_BAR_HEIGHT };
 obj2.scrollContainer = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 let obj4 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.sections = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING, gap: 24 };

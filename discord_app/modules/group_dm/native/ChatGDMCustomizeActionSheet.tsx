@@ -1,9 +1,9 @@
-// === Module 10623: ChatGDMCustomizeActionSheet ===
+// === Module 10636: ChatGDMCustomizeActionSheet ===
 
-// Module 10623 (ChatGDMCustomizeActionSheet)
-import useNavigatorConfirmChangesOnBackDefault from "useNavigatorConfirmChangesOnBack" /* 10624 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10627 */;
-import ChatGDMCustomizeDefault from "ChatGDMCustomize" /* 10639 */;
+// Module 10636 (ChatGDMCustomizeActionSheet)
+import useNavigatorConfirmChangesOnBackDefault from "useNavigatorConfirmChangesOnBack" /* 10637 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10640 */;
+import ChatGDMCustomizeDefault from "ChatGDMCustomize" /* 10652 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

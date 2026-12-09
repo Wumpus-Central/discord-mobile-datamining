@@ -1,19 +1,19 @@
-// === Module 11533: ForLaterCardActionButtons ===
+// === Module 11553: ForLaterCardActionButtons ===
 
-// Module 11533 (ForLaterCardActionButtons)
+// Module 11553 (ForLaterCardActionButtons)
 import util from "util" /* 1113 */;
-import asyncRequireImpl from "asyncRequireImpl" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import _modDef7854 from "module_7854" /* 7854 */;
-import IconButton from "IconButton" /* 8045 */;
-import ContextMenu from "ContextMenu" /* 9997 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11527 */;
+import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import _modDef7868 from "module_7868" /* 7868 */;
+import IconButton from "IconButton" /* 8059 */;
+import ContextMenu from "ContextMenu" /* 10011 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11547 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_6 = createStyles.createStyles({ actionGroup: { flexDirection: "row", gap: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/saved_messages/native/ForLaterCardActionButtons.tsx");
@@ -34,7 +34,7 @@ export default function ForLaterCardActionButtons(items) {
       const intl = util.intl;
       obj.accessibilityLabel = intl.string(util.t.e1heBD);
       obj.size = "sm";
-      obj.icon = _modDef7854;
+      obj.icon = _modDef7868;
       return jsx(IconButton.IconButton, { ref: ref.ref });
     }
   });
@@ -46,23 +46,23 @@ export function useForLaterCardMenuItems(savedMessage) {
   items = [savedMessage];
   const obj = { label: null, IconComponent: null, action: null };
   let tmp2Result = dependencyMap;
-  const callback = noop.useCallback(() => ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11534, dependencyMap.paths), "MessageReminderDurationActionSheet", {
+  const callback = noop.useCallback(() => ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(11554, dependencyMap.paths), "MessageReminderDurationActionSheet", {
     createReminder(dueAt) {
       const obj2 = {};
       const merged = Object.assign(closure_1_0.saveData);
       obj2.dueAt = dueAt;
-      obj2.source = savedMessage(11536).SavedMessageSources.FOR_LATER_LIST;
-      return savedMessage(11527).addOrUpdateSavedMessage(obj2);
+      obj2.source = savedMessage(11556).SavedMessageSources.FOR_LATER_LIST;
+      return savedMessage(11547).addOrUpdateSavedMessage(obj2);
     },
     removeReminder() {
-      return savedMessage(11527).removeSavedMessage({ channelId: closure_1_0.saveData.channelId, messageId: closure_1_0.saveData.messageId, displayToast: true, isReminder: true });
+      return savedMessage(11547).removeSavedMessage({ channelId: closure_1_0.saveData.channelId, messageId: closure_1_0.saveData.messageId, displayToast: true, isReminder: true });
     },
     channelId: savedMessage.saveData.channelId,
     messageId: savedMessage.saveData.messageId
   }), items);
   const intl = savedMessage(1113).intl;
   obj.label = intl.string(savedMessage(1113).t["+TSRGD"]);
-  obj.IconComponent = savedMessage(11537).ChatArrowRightIcon;
+  obj.IconComponent = savedMessage(11557).ChatArrowRightIcon;
   obj.action = function action() {
     return jumpToMessage();
   };
@@ -75,7 +75,7 @@ export function useForLaterCardMenuItems(savedMessage) {
   }
   items1[1] = {
     label: intl2.string(SvXS1Z),
-    IconComponent: savedMessage(6887).XSmallIcon,
+    IconComponent: savedMessage(6901).XSmallIcon,
     action() {
       return SavedMessageHelpers.removeSavedMessage(savedMessage.saveData);
     },
@@ -88,10 +88,10 @@ export function useForLaterCardMenuItems(savedMessage) {
     const t = tmp2(1113).t;
     let obj3 = { label: intl3.string(savedMessage.throttledNow > savedMessage.saveData.dueAt ? t.GtBCnz : t.vrbqs1), IconComponent: null, action: null };
     if (savedMessage.throttledNow > savedMessage.saveData.dueAt) {
-      tmp2Result = tmp2(11539);
+      tmp2Result = tmp2(11559);
       let PencilIcon = tmp2Result.BellZIcon;
     } else {
-      PencilIcon = tmp2(9996).PencilIcon;
+      PencilIcon = tmp2(10010).PencilIcon;
     }
     obj3.IconComponent = PencilIcon;
     obj3.action = callback;

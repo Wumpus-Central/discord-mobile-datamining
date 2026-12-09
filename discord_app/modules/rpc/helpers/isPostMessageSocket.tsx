@@ -1,7 +1,7 @@
-// === Module 7731: isPostMessageSocket ===
+// === Module 7745: isPostMessageSocket ===
 
-// Module 7731 (isPostMessageSocket)
-import Constants from "Constants" /* 5869 */;
+// Module 7745 (isPostMessageSocket)
+import Constants from "Constants" /* 5883 */;
 import size from "module_2" /* 2 */;
 
 const TransportTypes = Constants.TransportTypes;

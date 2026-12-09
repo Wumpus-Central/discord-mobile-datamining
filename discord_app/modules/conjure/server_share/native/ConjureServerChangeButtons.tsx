@@ -1,8 +1,8 @@
-// === Module 19281: ConjureServerChangeButtons ===
+// === Module 19333: ConjureServerChangeButtons ===
 
-// Module 19281 (ConjureServerChangeButtons)
-import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19283 */;
-import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19286 */;
+// Module 19333 (ConjureServerChangeButtons)
+import openConjureMakePersonalAlertDefault from "openConjureMakePersonalAlert" /* 19335 */;
+import showConjureProjectServerSheetDefault from "showConjureProjectServerSheet" /* 19338 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -16,7 +16,7 @@ export default function ConjureServerChangeButtons(projectId) {
   ({ change, current, onReply } = projectId);
   dependencyMap = undefined;
   action = undefined;
-  const iter = onReply(19282)(projectId, change);
+  const iter = onReply(19334)(projectId, change);
   ({ project: c2, action } = iter);
   let done = iter.done;
   const keep_label = change.keep_label;
@@ -32,15 +32,10 @@ export default function ConjureServerChangeButtons(projectId) {
     done = note;
   }
   if (null != done) {
-    let tmp9Result = null;
+    let tmp8 = null;
     if (tmp2) {
-      let obj = { text: action.label, variant: null, disabled: null, onPress: null };
-      let str = "primary";
-      if ("remove_from_server" === action.kind) {
-        str = "critical-secondary";
-      }
-      obj.variant = str;
-      obj.disabled = action.disabled;
+      let obj = { text: null, variant: "primary", disabled: null, onPress: null };
+      ({ label: obj.text, disabled: obj.disabled } = action);
       obj.onPress = function onPress() {
         if (null != c2) {
           let kind;
@@ -56,9 +51,9 @@ export default function ConjureServerChangeButtons(projectId) {
           }
         }
       };
-      tmp9Result = action(tmp7(5725).Button, obj);
+      tmp8 = action(tmp7(5739).Button, obj);
     }
-    items = [tmp9Result, , ];
+    items = [tmp8, , ];
     let tmp10 = null;
     if (tmp2) {
       tmp10 = null;
@@ -72,7 +67,7 @@ export default function ConjureServerChangeButtons(projectId) {
                       return onReply(keep_label);
                     }
           };
-          tmp10 = action(tmp7(5725).Button, obj2);
+          tmp10 = action(tmp7(5739).Button, obj2);
         }
       }
     }
@@ -80,12 +75,12 @@ export default function ConjureServerChangeButtons(projectId) {
     let tmp12 = null;
     if (null != done) {
       const obj3 = { variant: "body-sm/normal", color: "text-muted", children: done };
-      tmp12 = action(tmp7(5711).Text, obj3);
+      tmp12 = action(tmp7(5725).Text, obj3);
     }
     const obj4 = { direction: "vertical", spacing: 8, children: null };
     items[2] = tmp12;
     obj4.children = items;
-    let tmp6Result = keep_label(projectId(5710).Stack, obj4);
+    let tmp6Result = keep_label(projectId(5724).Stack, obj4);
   } else {
     tmp6Result = null;
   }

@@ -1,20 +1,20 @@
-// === Module 13273: UpcomingEventsLongPressActionSheet ===
+// === Module 13298: UpcomingEventsLongPressActionSheet ===
 
-// Module 13273 (UpcomingEventsLongPressActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7558 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7562 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7567 */;
+// Module 13298 (UpcomingEventsLongPressActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7572 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7576 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7581 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
 
 require = fn;
 const View = fn(17).View;
-const ReadStateTypes = fn(6050).ReadStateTypes;
+const ReadStateTypes = fn(6064).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_9 = createStyles.createStyles({ headerIcon: { marginRight: 16 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/components/UpcomingEventsLongPressActionSheet.tsx");
@@ -32,27 +32,27 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
   const obj5 = { guild: stateFromStores, size: null };
   const obj2 = guildId(504);
   const tmp8 = stateFromStores1;
-  obj5.size = guildId(6654).GuildIconSizes.LARGE;
-  obj4.children = closure_7(stateFromStores1(6654), obj5);
+  obj5.size = guildId(6668).GuildIconSizes.LARGE;
+  obj4.children = closure_7(stateFromStores1(6668), obj5);
   obj3.leading = closure_7(View, obj4);
   const intl = guildId(1113).intl;
   obj3.title = intl.string(guildId(1113).t.tlopTM);
-  const items2 = [closure_7(guildId(7598).BottomSheetTitleHeader, obj3), , ];
+  const items2 = [closure_7(guildId(7612).BottomSheetTitleHeader, obj3), , ];
   const obj6 = { leading: null, label: null, onPress: null };
-  const tmp9 = stateFromStores1(6654);
-  obj6.leading = closure_7(guildId(1188).Icon, { source: stateFromStores1(13274) });
+  const tmp9 = stateFromStores1(6668);
+  obj6.leading = closure_7(guildId(1188).Icon, { source: stateFromStores1(13299) });
   const obj8 = { text: null };
   const intl2 = guildId(1113).intl;
   obj8.text = intl2.string(guildId(1113).t.e6RscS);
-  obj6.label = closure_7(guildId(8190).FormLabel, obj8);
+  obj6.label = closure_7(guildId(8206).FormLabel, obj8);
   obj6.onPress = function onPress() {
     ReadStateActionCreators.ackGuildFeature(guildId, ReadStateTypes.GUILD_EVENT);
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  items2[1] = closure_7(guildId(8190).FormRow, obj6);
+  items2[1] = closure_7(guildId(8206).FormRow, obj6);
   const obj9 = { leading: null, label: null, onPress: null };
-  const obj7 = { source: stateFromStores1(13274) };
-  obj9.leading = closure_7(guildId(1188).Icon, { source: tmp8(stateFromStores1 ? 13275 : 13276) });
+  const obj7 = { source: stateFromStores1(13299) };
+  obj9.leading = closure_7(guildId(1188).Icon, { source: tmp8(stateFromStores1 ? 13300 : 13301) });
   const intl3 = tmp2(1113).intl;
   const string = intl3.string;
   const t = tmp2(1113).t;
@@ -62,12 +62,12 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
     stringResult = string(t.ONG3Yz);
   }
   const obj11 = { children: null };
-  obj9.label = closure_7(guildId(8190).FormLabel, { text: stringResult });
+  obj9.label = closure_7(guildId(8206).FormLabel, { text: stringResult });
   obj9.onPress = function onPress() {
     const NotificationLabel = NotificationSettingsUtils.NotificationLabel;
     const result = NotificationSettingsModalActionCreatorsDefault.updateGuildNotificationSettings(guildId, { mute_scheduled_events: !stateFromStores1 }, NotificationLabel.mutedEvents(!stateFromStores1));
   };
-  items2[2] = closure_7(guildId(8190).FormRow, obj9);
+  items2[2] = closure_7(guildId(8206).FormRow, obj9);
   obj11.children = items2;
-  return closure_8(guildId(7655).ActionSheet, obj11);
+  return closure_8(guildId(7669).ActionSheet, obj11);
 };

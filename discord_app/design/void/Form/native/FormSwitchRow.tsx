@@ -1,15 +1,15 @@
-// === Module 8203: FormSwitchRow ===
+// === Module 8219: FormSwitchRow ===
 
-// Module 8203 (FormSwitchRow)
+// Module 8219 (FormSwitchRow)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RedesignCompat from "RedesignCompat" /* 6893 */;
-import FormRowDefault from "FormRow" /* 7586 */;
-import FormLabelDefault from "FormLabel" /* 7588 */;
-import TableSwitchRow from "TableSwitchRow" /* 7658 */;
+import RedesignCompat from "RedesignCompat" /* 6907 */;
+import FormRowDefault from "FormRow" /* 7600 */;
+import FormLabelDefault from "FormLabel" /* 7602 */;
+import TableSwitchRow from "TableSwitchRow" /* 7672 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const Form_FormSwitchDefault = tmp13(8201);
+const Form_FormSwitchDefault = tmp13(8217);
 require = fn;
 function FormSwitchRow(onValueChange) {
   onValueChange = onValueChange.onValueChange;
@@ -86,7 +86,7 @@ function FormSwitchRow(onValueChange) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5189);
+const createStyles = fn(5204);
 let closure_8 = createStyles.createStyles({ trailing: { flex: 1, flexDirection: "row", width: "100%", alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/void/Form/native/FormSwitchRow.tsx");
