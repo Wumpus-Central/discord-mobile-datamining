@@ -1,24 +1,24 @@
-// === Module 13172: VoiceMessageButton ===
+// === Module 13215: VoiceMessageButton ===
 
-// Module 13172 (VoiceMessageButton)
+// Module 13215 (VoiceMessageButton)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import useAccessibilityPressDefault from "useAccessibilityPress" /* 9190 */;
-import isChannelFocused from "isChannelFocused" /* 10865 */;
-import useChatWidthDefault from "useChatWidth" /* 11840 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13152 */;
-import VoiceMessageUtils from "VoiceMessageUtils" /* 13173 */;
-import useVoiceMessageTooltipDefault from "useVoiceMessageTooltip" /* 13175 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import useAccessibilityPressDefault from "useAccessibilityPress" /* 9226 */;
+import isChannelFocused from "isChannelFocused" /* 10902 */;
+import useChatWidthDefault from "useChatWidth" /* 11883 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13195 */;
+import VoiceMessageUtils from "VoiceMessageUtils" /* 13216 */;
+import useVoiceMessageTooltipDefault from "useVoiceMessageTooltip" /* 13218 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5635 */;
-import PendingReplyStore from "PendingReplyStore" /* 11781 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import DraftStore from "DraftStore" /* 8235 */;
+import ActionSheetStore from "ActionSheetStore" /* 5669 */;
+import PendingReplyStore from "PendingReplyStore" /* 11819 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import DraftStore from "DraftStore" /* 8271 */;
 
 const require = globalThis.__r;
 
@@ -29,14 +29,14 @@ function triggerHapticGuarded() {
   }
 }
 let AppState = fn(17).AppState;
-const VoiceMessagesUIStore = fn(12907);
+const VoiceMessagesUIStore = fn(12950);
 ({ setIsVoiceMessageButtonMounted: closure_11, setIsUsingHoldGesture: closure_12, setVoiceMessageAnimationState: map1, showVoiceMessagesTooltip: closure_14, useVoiceMessagesUIStore: closure_15, setShowRecordingOverlay: closure_16, hideVoiceMessagesTooltip: closure_17 } = VoiceMessagesUIStore);
-const VoiceMessageConstants = fn(12908);
+const VoiceMessageConstants = fn(12951);
 ({ VoiceMessageAnimationState: closure_18, VOICE_RECORDING_MIN_DURATION_MILLIS: closure_19 } = VoiceMessageConstants);
 const Constants = fn(1071);
 ({ ComponentActions: closure_20, ComponentActionsKeyed: closure_21, MessageFlags: closure_22 } = Constants);
-const MessageSendLocation = fn(5209).MessageSendLocation;
-const NativePermissionTypes = fn(6544).NativePermissionTypes;
+const MessageSendLocation = fn(5243).MessageSendLocation;
+const NativePermissionTypes = fn(6578).NativePermissionTypes;
 const jsx = fn(21).jsx;
 let closure_27 = { code: "(function VoiceMessageButtonTsx1(newValue){let[voiceMessageAnimationState,scheduleOnRN,triggerHapticGuarded]=this.__closure;if(voiceMessageAnimationState.get()[1]===newValue)return;const prevValue=voiceMessageAnimationState.get()[1];voiceMessageAnimationState.set([prevValue,newValue]);scheduleOnRN(triggerHapticGuarded);})" };
 let closure_28 = { code: "(function VoiceMessageButtonTsx2(e){let[isGestureActiveValue,scheduleOnRN,setIsUsingHoldGesture,voiceMessageAnimationState,VoiceMessageAnimationState,startRecording]=this.__closure;if(e.numberOfTouches>1)return;if(isGestureActiveValue.get())return;scheduleOnRN(setIsUsingHoldGesture,true);voiceMessageAnimationState.set([VoiceMessageAnimationState.SENDING,VoiceMessageAnimationState.SENDING]);scheduleOnRN(startRecording);})" };
@@ -110,7 +110,7 @@ export default noop.memo(function VoiceMessageButton(disabled) {
             closure_129_1 = undefined;
             ({ isCancelling: closure_129_0, cancelReason } = closure_0);
             if (cancelReason === undefined) {
-              cancelReason = c0(12491).VoiceMessageRecordingResult.CANCELLED_USER_REQUESTED;
+              cancelReason = c0(12534).VoiceMessageRecordingResult.CANCELLED_USER_REQUESTED;
             }
             closure_129_1 = cancelReason;
             closure_129_2 = undefined;
@@ -135,7 +135,7 @@ export default noop.memo(function VoiceMessageButton(disabled) {
           } else {
             c3 = 2;
             c4 = 1;
-            const obj8 = { value: c0(13173).endAudioRecording(), done: false };
+            const obj8 = { value: c0(13216).endAudioRecording(), done: false };
             return obj8;
           }
         } else if (arg0 === 1) {
@@ -152,27 +152,27 @@ export default noop.memo(function VoiceMessageButton(disabled) {
           closure_1_6(false);
           if (closure_129_0) {
             closure_1_9.current = closure_129_1;
-            let result = c0(13173).emitVoiceMessageRecorded(closure_129_1, data.durationSecs, startTimeMillis);
+            let result = c0(13216).emitVoiceMessageRecorded(closure_129_1, data.durationSecs, startTimeMillis);
             c4 = 3;
             const obj10 = { value: undefined, done: true };
             return obj10;
           } else if (data.durationSecs < closure_2_19 / 1000) {
-            const result1 = c0(13173).emitVoiceMessageRecorded(c0(12491).VoiceMessageRecordingResult.CANCELLED_DURATION, data.durationSecs, startTimeMillis);
+            const result1 = c0(13216).emitVoiceMessageRecorded(c0(12534).VoiceMessageRecordingResult.CANCELLED_DURATION, data.durationSecs, startTimeMillis);
             _undefined();
             c4 = 3;
             const obj11 = { value: undefined, done: true };
             return obj11;
           } else {
-            const result2 = c0(13173).emitVoiceMessageRecorded(c0(12491).VoiceMessageRecordingResult.SENT, data.durationSecs, startTimeMillis);
+            const result2 = c0(13216).emitVoiceMessageRecorded(c0(12534).VoiceMessageRecordingResult.SENT, data.durationSecs, startTimeMillis);
             channel2 = channel.getChannel(closure_1);
             if (null != channel2) {
-              const obj13 = { uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(6533).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform };
-              const cloudUpload = new c0(6531).CloudUpload(obj13, channel2.id);
+              const obj13 = { uri: data.filename, originalUri: data.filename, mimeType: "audio/ogg", filename: "voice-message.ogg", platform: c0(6567).UploadPlatform.REACT_NATIVE, durationSecs: data.durationSecs, waveform: data.waveform };
+              const cloudUpload = new c0(6565).CloudUpload(obj13, channel2.id);
               items = [cloudUpload];
               closure_129_6 = items;
               pendingReply2 = pendingReply.getPendingReply(closure_1);
-              sendMessageOptionsForReply = tmp2(6026).getSendMessageOptionsForReply(pendingReply2);
-              const obj15 = tmp2(6026);
+              sendMessageOptionsForReply = tmp2(6060).getSendMessageOptionsForReply(pendingReply2);
+              const obj15 = tmp2(6060);
               const id = channel2.id;
               const obj16 = { content: "", tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
               const obj17 = { flags: constants3.IS_VOICE_MESSAGE, location: constants4.VOICE_MESSAGE, attachmentsToUpload: closure_129_6, scheduledTimestamp: null, onAttachmentUploadError: null };
@@ -188,9 +188,9 @@ export default noop.memo(function VoiceMessageButton(disabled) {
               };
               const merged = Object.assign(sendMessageOptionsForReply);
               obj15.sendMessage(id, obj16, undefined, obj17);
-              const obj14 = tmp2(6026);
-              c0(12026).deletePendingReply(closure_1);
-              let obj = c0(12026);
+              const obj14 = tmp2(6060);
+              c0(12069).deletePendingReply(closure_1);
+              let obj = c0(12069);
             }
             c4 = 3;
             return { value: "JSON", done: null };
@@ -330,7 +330,7 @@ export default noop.memo(function VoiceMessageButton(disabled) {
               closure_1_6(false);
               c2 = 1;
               c3 = 1;
-              const obj5 = { value: cancel(13173).endAudioRecording(), done: false };
+              const obj5 = { value: cancel(13216).endAudioRecording(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -338,8 +338,8 @@ export default noop.memo(function VoiceMessageButton(disabled) {
             throw value;
           } else if (arg0 !== 2) {
             closure_128_0 = value;
-            const result = cancel(13173).emitVoiceMessageRecorded(cancel(12491).VoiceMessageRecordingResult.CANCELLED_GESTURE_CONFLICT, closure_128_0.data.durationSecs, closure_128_0.startTimeMillis);
-            const obj = cancel(13173);
+            const result = cancel(13216).emitVoiceMessageRecorded(cancel(12534).VoiceMessageRecordingResult.CANCELLED_GESTURE_CONFLICT, closure_128_0.data.durationSecs, closure_128_0.startTimeMillis);
+            const obj = cancel(13216);
           }
           c3 = 3;
           const obj6 = { value, done: true };
@@ -817,9 +817,9 @@ export default noop.memo(function VoiceMessageButton(disabled) {
     }
   }), intl.string(require("util").t.lwy6aX));
   if (isMobileRTCV2Enabled) {
-    let MicrophoneIcon = tmp(10914).WaveformIcon;
+    let MicrophoneIcon = tmp(10951).WaveformIcon;
   } else {
-    MicrophoneIcon = tmp(12587).MicrophoneIcon;
+    MicrophoneIcon = tmp(12630).MicrophoneIcon;
   }
   obj7.IconComponent = MicrophoneIcon;
   const intl2 = tmp(1113).intl;

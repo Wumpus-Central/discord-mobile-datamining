@@ -1,24 +1,24 @@
-// === Module 6648: MemberVerificationModal ===
+// === Module 6682: MemberVerificationModal ===
 
-// Module 6648 (MemberVerificationModal)
+// Module 6682 (MemberVerificationModal)
 import nativeDefault from "native" /* 575 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5239 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6603 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5273 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6637 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6649 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6683 */;
 import module_1659 from "module_1659" /* 1659 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MemberVerificationFormConstants = fn(6650);
+const MemberVerificationFormConstants = fn(6684);
 ({ SCROLL_EVENT_TIMER_MS: metroImportDefault, SHEET_RADIUS, useBannerHeight: closure_8 } = MemberVerificationFormConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let closure_11 = module_1659.createAnimatedComponent(fn(1188).Icon);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { flex: { flex: 1 }, flexLoading: { flex: 1, alignItems: "center", justifyContent: "center" }, scrollContent: { flexGrow: 1 }, sheet: { flexGrow: 1, marginTop: -SHEET_RADIUS, borderTopLeftRadius: SHEET_RADIUS, borderTopRightRadius: SHEET_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, closeButtonContainer: { position: "absolute", right: 0 }, closeIconContainer: { position: "relative", marginTop: 10, marginRight: 20, width: 24, height: 24 }, closeIconOverBanner: null, closeIconAfterBanner: null, headerSeparator: null };
 let obj3 = { flexGrow: 1, marginTop: -SHEET_RADIUS, borderTopLeftRadius: SHEET_RADIUS, borderTopRightRadius: SHEET_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj.closeIconOverBanner = { position: "absolute", tintColor: nativeDefault.colors.WHITE };

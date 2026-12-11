@@ -1,9 +1,9 @@
-// === Module 7776: conjureBotPermissions ===
+// === Module 7810: conjureBotPermissions ===
 
-// Module 7776 (conjureBotPermissions)
+// Module 7810 (conjureBotPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import permissions from "permissions" /* 7777 */;
+import permissions from "permissions" /* 7811 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,6 +41,22 @@ export function conjureBotPermissionsWithin(result, turnedOffBotPermissions) {
   let str1 = null;
   if (!obj.equals(str, BigFlagUtilsAll.EMPTY_FLAG)) {
     str1 = str.toString();
+  }
+  return str1;
+}
+export function conjureBotPermissionsWithout(arg0, arg1) {
+  let str = arg1;
+  const deserializer = BigFlagUtilsAll;
+  const obj = BigFlagUtilsAll;
+  const deserializer2 = BigFlagUtilsAll;
+  if (arg1 == null) {
+    str = "0";
+  }
+  const str2 = obj.remove(deserializer.deserialize(arg0), deserializer2.deserialize(str));
+  const deserializeResult = deserializer.deserialize(arg0);
+  let str1 = null;
+  if (!tmpResult.equals(str2, BigFlagUtilsAll.EMPTY_FLAG)) {
+    str1 = str2.toString();
   }
   return str1;
 }

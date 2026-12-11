@@ -1,11 +1,11 @@
-// === Module 14968: UserProfileApplicationWidgetCard ===
+// === Module 15012: UserProfileApplicationWidgetCard ===
 
-// Module 14968 (UserProfileApplicationWidgetCard)
+// Module 15012 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 14969 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 14970 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 14971 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15019 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 15013 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15014 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15015 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15063 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_9 = createStyles.createStyles((arg0) => {
   const obj = { editingHeader: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, zIndex: 1 }, refresh: null, divider: null, ownerState: null, authorization: null, authorizationCopy: null, authorizationButton: null, stillSyncing: null, syncingCopy: null };
   const obj2 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, zIndex: 1 };

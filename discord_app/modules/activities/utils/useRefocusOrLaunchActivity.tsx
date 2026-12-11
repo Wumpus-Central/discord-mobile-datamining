@@ -1,13 +1,13 @@
-// === Module 9859: useRefocusOrLaunchActivity ===
+// === Module 9894: useRefocusOrLaunchActivity ===
 
-// Module 9859 (useRefocusOrLaunchActivity)
+// Module 9894 (useRefocusOrLaunchActivity)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5398 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import FramesStore from "FramesStore" /* 5432 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
 
 const require = fn;
-const FrameLayoutModes = fn(5399).FrameLayoutModes;
+const FrameLayoutModes = fn(5433).FrameLayoutModes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/utils/useRefocusOrLaunchActivity.tsx");
 

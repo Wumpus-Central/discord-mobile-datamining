@@ -1,9 +1,9 @@
-// === Module 18049: DefaultDMSettingsExperiment ===
+// === Module 18094: DefaultDMSettingsExperiment ===
 
-// Module 18049 (DefaultDMSettingsExperiment)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5851 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5863 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5864 */;
+// Module 18094 (DefaultDMSettingsExperiment)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5885 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5897 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5898 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/content_and_social/DefaultDMSettingsExperiment.tsx");

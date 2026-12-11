@@ -1,9 +1,9 @@
-// === Module 20542: EmptyServerSettingsEmoji ===
+// === Module 20590: EmptyServerSettingsEmoji ===
 
-// Module 20542 (EmptyServerSettingsEmoji)
-import shared from "shared" /* 5211 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import _mod9192 from "module_9192" /* 9192 */;
+// Module 20590 (EmptyServerSettingsEmoji)
+import shared from "shared" /* 5245 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import _mod9228 from "module_9228" /* 9228 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,55 +14,55 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/EmptyServerSettingsEmoji.tsx");
 
 export function getEmptyServerSettingsEmojiSource(theme) {
-  return _mod9192.getIllustrationSource(theme, {
+  return _mod9228.getIllustrationSource(theme, {
     dark() {
-      return require("module_20543");
+      return require("module_20591");
     },
     darker() {
-      return require("module_20544");
+      return require("module_20592");
     },
     light() {
-      return require("module_20545");
+      return require("module_20593");
     }
   });
 }
 export function useEmptyServerSettingsEmojiSource() {
   const obj = shared;
-  return _mod9192.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9228.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20543");
+      return require("module_20591");
     },
     darker() {
-      return require("module_20544");
+      return require("module_20592");
     },
     light() {
-      return require("module_20545");
+      return require("module_20593");
     }
   });
 }
 export function EmptyServerSettingsEmoji(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9192.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9228.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20543");
+      return require("module_20591");
     },
     darker() {
-      return require("module_20544");
+      return require("module_20592");
     },
     light() {
-      return require("module_20545");
+      return require("module_20593");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_20543");
+      return require("module_20591");
     },
     darker() {
-      return require("module_20544");
+      return require("module_20592");
     },
     light() {
-      return require("module_20545");
+      return require("module_20593");
     }
   };
   const merged = Object.assign(arg0);

@@ -1,9 +1,9 @@
-// === Module 8019: AgeVerificationAuthSession ===
+// === Module 8055: AgeVerificationAuthSession ===
 
-// Module 8019 (AgeVerificationAuthSession)
+// Module 8055 (AgeVerificationAuthSession)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 5947 */;
+import NativeBrowserManagerModuleIOSDefault from "NativeBrowserManagerModuleIOS" /* 5981 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

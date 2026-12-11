@@ -1,9 +1,9 @@
-// === Module 8627: NativeChatCapabilities ===
+// === Module 8663: NativeChatCapabilities ===
 
-// Module 8627 (NativeChatCapabilities)
+// Module 8663 (NativeChatCapabilities)
 import _mod17 from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NativeChatModuleDefault from "NativeChatModule" /* 8628 */;
+import NativeChatModuleDefault from "NativeChatModule" /* 8664 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;
@@ -39,19 +39,31 @@ export function nativeChatSupportsAudioEmbeds() {
   }
 }
 export function nativeChatSupportsUserProfileEmbed() {
-  if (null == isAndroidResult) {
-    isAndroidResult = PlatformUtils.isAndroid();
-    if (isAndroidResult) {
+  let flag = null;
+  if (null != closure_4) {
+    return closure_4;
+  } else {
+    let prop = dependencyMap;
+    if (obj.isAndroid()) {
       const getConstants = NativeChatModuleDefault.getConstants;
-      let prop;
-      if (getConstants != null) {
+      prop = undefined;
+      if (getConstants != flag) {
         constants = getConstants();
-        if (constants != null) {
+        if (constants != flag) {
           prop = constants.supportsUserProfileEmbed;
         }
       }
-      isAndroidResult = true === prop;
+      flag = true;
+      let tmp3 = true === prop;
+    } else {
+      const DCDChatManager = NativeModules.DCDChatManager;
+      let prop1;
+      if (DCDChatManager != flag) {
+        prop1 = DCDChatManager.supportsUserProfileEmbed;
+      }
+      tmp3 = true === prop1;
     }
+    closure_4 = tmp3;
+    obj = PlatformUtils;
   }
-  return isAndroidResult;
 }

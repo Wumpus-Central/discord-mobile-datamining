@@ -1,12 +1,12 @@
-// === Module 14546: useConjureWandStatus ===
+// === Module 14590: useConjureWandStatus ===
 
-// Module 14546 (useConjureWandStatus)
+// Module 14590 (useConjureWandStatus)
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import useMountEffectDefault from "useMountEffect" /* 5734 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
-import useConjureTitleBarStatusDefault from "useConjureTitleBarStatus" /* 14547 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import useMountEffectDefault from "useMountEffect" /* 5768 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
+import useConjureTitleBarStatusDefault from "useConjureTitleBarStatus" /* 14591 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 
 require = fn;
 const size = fn(2);
@@ -31,11 +31,11 @@ export default function useConjureWandStatus() {
   }
   obj.hasBadge = hasUnread;
   const intl = util.intl;
-  items = [intl.string(_modDef4345.uk6jhJ), , , ];
+  items = [intl.string(_modDef4379.uk6jhJ), , , ];
   let stringResult = null;
   if ("working" === kind) {
     const intl2 = util.intl;
-    stringResult = intl2.string(_modDef4345["Y8pS+n"]);
+    stringResult = intl2.string(_modDef4379["Y8pS+n"]);
   }
   items[1] = stringResult;
   let kind1;
@@ -45,7 +45,7 @@ export default function useConjureWandStatus() {
   let stringResult1 = null;
   if ("needs_input" === kind1) {
     const intl3 = util.intl;
-    stringResult1 = intl3.string(_modDef4345.hfIuc7);
+    stringResult1 = intl3.string(_modDef4379.hfIuc7);
   }
   items[2] = stringResult1;
   let kind2;
@@ -55,7 +55,7 @@ export default function useConjureWandStatus() {
   let stringResult2 = null;
   if ("unread" === kind2) {
     const intl4 = util.intl;
-    stringResult2 = intl4.string(_modDef4345["6XGnHJ"]);
+    stringResult2 = intl4.string(_modDef4379["6XGnHJ"]);
   }
   items[3] = stringResult2;
   const found = items.filter((item) => null != item);

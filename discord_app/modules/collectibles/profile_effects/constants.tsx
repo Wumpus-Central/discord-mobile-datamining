@@ -1,6 +1,6 @@
-// === Module 8781: constants ===
+// === Module 8817: constants ===
 
-// Module 8781 (constants)
+// Module 8817 (constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_effects/constants.tsx");

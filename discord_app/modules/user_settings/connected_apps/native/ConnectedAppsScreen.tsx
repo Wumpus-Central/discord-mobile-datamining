@@ -1,24 +1,24 @@
-// === Module 16922: ConnectedAppsScreen ===
+// === Module 16967: ConnectedAppsScreen ===
 
-// Module 16922 (ConnectedAppsScreen)
+// Module 16967 (ConnectedAppsScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5211 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import useThemeDefault from "useTheme" /* 6013 */;
-import Card from "Card" /* 6819 */;
-import useConnectionFilteredAppIdentitiesDefault from "useConnectionFilteredAppIdentities" /* 15861 */;
-import ConnectedApplicationIdentityDefault from "ConnectedApplicationIdentity" /* 16923 */;
-import ConnectedAccountDefault from "ConnectedAccount" /* 16924 */;
-import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16933 */;
+import shared from "shared" /* 5245 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import useThemeDefault from "useTheme" /* 6047 */;
+import Card from "Card" /* 6853 */;
+import useConnectionFilteredAppIdentitiesDefault from "useConnectionFilteredAppIdentities" /* 15903 */;
+import ConnectedApplicationIdentityDefault from "ConnectedApplicationIdentity" /* 16968 */;
+import ConnectedAccountDefault from "ConnectedAccount" /* 16969 */;
+import UserSettingsAuthedApps from "UserSettingsAuthedApps" /* 16978 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7569 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7603 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7436 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7470 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 
-const _modDef4761 = tmp2(4761);
+const _modDef4795 = tmp2(4795);
 require = fn;
 function ConnectionsSection(onAdd) {
   onAdd = onAdd.onAdd;
@@ -69,7 +69,7 @@ function ConnectionsSection(onAdd) {
   const items5 = [closure_12(closure_5, obj8), ];
   const obj12 = { variant: "body-sm/normal", color: "text-default", children: null };
   const intl4 = tmp4(1113).intl;
-  obj12.children = intl4.string(_modDef4761["0y44+Q"]);
+  obj12.children = intl4.string(_modDef4795["0y44+Q"]);
   items5[1] = closure_11(require("Text/Text").Text, obj12);
   obj7.children = items5;
   const items6 = [closure_12(closure_5, obj7), ];
@@ -83,7 +83,7 @@ function ConnectionsSection(onAdd) {
       accounts.map((account) => closure_2_11(ConnectedAccountDefault, { theme, locale, account }, account.id))
     ];
     obj13.children = items7;
-    let tmp12Result = closure_12(tmp4(5724).Stack, obj13);
+    let tmp12Result = closure_12(tmp4(5758).Stack, obj13);
   } else {
     if (!fetching) {
       if (!tmp7.isLoading) {
@@ -100,8 +100,8 @@ function ConnectionsSection(onAdd) {
                     style: tile.tile,
                     accessibilityLabel: accessibilityLabel.name,
                     onPress() {
-                      closure_1(7869)({ platformType: type, location: constants.CONNECTIONS_EMPTY_STATE });
-                      const result = type(16932).trackEmptyStateCardClicked({ platformType: type });
+                      closure_1(7905)({ platformType: type, location: constants.CONNECTIONS_EMPTY_STATE });
+                      const result = type(16977).trackEmptyStateCardClicked({ platformType: type });
                     },
                     children: null
                   };
@@ -117,7 +117,7 @@ function ConnectionsSection(onAdd) {
         const intl5 = tmp4(1113).intl;
         obj16.text = intl5.string(tmp4(1113).t["UKOtz+"]);
         obj16.onPress = onAdd;
-        obj15.children = closure_11(tmp4(5739).Button, obj16);
+        obj15.children = closure_11(tmp4(5773).Button, obj16);
         items8[1] = closure_11(closure_5, obj15);
         obj14.children = items8;
         tmp12Result = closure_12(closure_5, obj14);
@@ -134,7 +134,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticsLocations = fn(1071).AnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 }, section: null, header: null, title: null, tiles: null, tile: null, moreButton: null, addAction: null, icon: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 };
 obj2.section = { marginBottom: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16 };
@@ -156,9 +156,9 @@ let result = size.fileFinishedImporting("modules/user_settings/connected_apps/na
 
 export default function ConnectedAppsScreen() {
   const tmp = closure_14();
-  const authorizedApps = apps(16933).useAuthorizedApps();
+  const authorizedApps = apps(16978).useAuthorizedApps();
   apps = authorizedApps.apps;
-  let obj = apps(16933);
+  let obj = apps(16978);
   const stackNavigation = apps(1506).useStackNavigation();
   items = [stackNavigation];
   const callback = noop.useCallback(() => {
@@ -176,10 +176,10 @@ export default function ConnectedAppsScreen() {
   items1[1] = { paddingBottom: stackNavigation(1634)().bottom + stackNavigation(575).space.PX_24 };
   obj3.contentContainerStyle = items1;
   const obj5 = { children: null };
-  const items2 = [closure_11(ConnectionsSection, { onAdd: callback }), closure_11(apps(16933).AuthorizedAppsHeader, {})];
+  const items2 = [closure_11(ConnectionsSection, { onAdd: callback }), closure_11(apps(16978).AuthorizedAppsHeader, {})];
   obj5.children = items2;
   obj3.ListHeaderComponent = closure_12(closure_13, obj5);
-  obj3.ListEmptyComponent = closure_11(apps(16933).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
+  obj3.ListEmptyComponent = closure_11(apps(16978).AuthorizedAppsEmpty, { loading: authorizedApps.loading });
   obj3.data = apps;
   obj3.renderItem = function renderItem(app) {
     const index = app.index;
@@ -188,5 +188,5 @@ export default function ConnectedAppsScreen() {
   obj3.keyExtractor = function keyExtractor(id) {
     return id.id;
   };
-  return closure_11(apps(7587).FlashList, obj3);
+  return closure_11(apps(7621).FlashList, obj3);
 };

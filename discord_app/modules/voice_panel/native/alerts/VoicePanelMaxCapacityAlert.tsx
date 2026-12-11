@@ -1,9 +1,9 @@
-// === Module 18726: VoicePanelMaxCapacityAlert ===
+// === Module 18771: VoicePanelMaxCapacityAlert ===
 
-// Module 18726 (VoicePanelMaxCapacityAlert)
-import VoicePanelLockedIconDefault from "VoicePanelLockedIcon" /* 18724 */;
+// Module 18771 (VoicePanelMaxCapacityAlert)
+import VoicePanelLockedIconDefault from "VoicePanelLockedIcon" /* 18769 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -26,7 +26,7 @@ export default function VoicePanelMaxCapacityAlert(channelId) {
     return num;
   }, items1);
   const obj = channelId(563);
-  const obj2 = channelId(5651);
+  const obj2 = channelId(5685);
   const obj3 = { header: jsx(VoicePanelLockedIconDefault, {}), title: null, content: null, actions: null };
   const intl = channelId(1113).intl;
   obj3.title = intl.string(channelId(1113).t.hHbsQj);
@@ -35,8 +35,8 @@ export default function VoicePanelMaxCapacityAlert(channelId) {
   const obj4 = { variant: "secondary", text: null, onPress: null };
   const intl3 = channelId(1113).intl;
   obj4.text = intl3.string(channelId(1113).t["NX+WJN"]);
-  obj4.onPress = channelId(5651).useDismissModalCallback();
-  obj3.actions = jsx(channelId(5651).AlertActionButton, { variant: "secondary", text: null, onPress: null });
-  return jsx(channelId(5651).AlertModal, { header: jsx(VoicePanelLockedIconDefault, {}), title: null, content: null, actions: null });
+  obj4.onPress = channelId(5685).useDismissModalCallback();
+  obj3.actions = jsx(channelId(5685).AlertActionButton, { variant: "secondary", text: null, onPress: null });
+  return jsx(channelId(5685).AlertModal, { header: jsx(VoicePanelLockedIconDefault, {}), title: null, content: null, actions: null });
 };
 export const VOICE_PANEL_MAX_CAPACITY_KEY = "voice-panel-max-capacity";

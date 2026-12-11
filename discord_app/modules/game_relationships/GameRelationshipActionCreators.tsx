@@ -1,10 +1,10 @@
-// === Module 10574: GameRelationshipActionCreators ===
+// === Module 10610: GameRelationshipActionCreators ===
 
-// Module 10574 (GameRelationshipActionCreators)
+// Module 10610 (GameRelationshipActionCreators)
 import util from "util" /* 1113 */;
-import shared from "shared" /* 5211 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5878 */;
+import shared from "shared" /* 5245 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5912 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -98,7 +98,7 @@ let closure_9 = async function _removeGameFriend(arg0) {
             userId: closure_129_0,
             applicationId: closure_129_1,
             onSuccess() {
-                      const AccessibilityAnnouncer = closure_1_0(5211).AccessibilityAnnouncer;
+                      const AccessibilityAnnouncer = closure_1_0(5245).AccessibilityAnnouncer;
                       const intl = closure_1_0(1113).intl;
                       AccessibilityAnnouncer.announce(intl.string(closure_1_0(1113).t.zRf8cO));
                     }
@@ -172,7 +172,7 @@ let closure_10 = async function _cancelGameFriendRequest(arg0) {
             userId: closure_129_0,
             applicationId: closure_129_1,
             onSuccess() {
-                      const AccessibilityAnnouncer = closure_1_0(5211).AccessibilityAnnouncer;
+                      const AccessibilityAnnouncer = closure_1_0(5245).AccessibilityAnnouncer;
                       const intl = closure_1_0(1113).intl;
                       AccessibilityAnnouncer.announce(intl.string(closure_1_0(1113).t.XMf21q));
                     }
@@ -228,7 +228,7 @@ export default {
       const intl = util.intl;
       AccessibilityAnnouncer.announce(intl.string(util.t.taJiuc));
     }).catch((error) => {
-      const aPIError = new onSuccess(5878).APIError(error);
+      const aPIError = new onSuccess(5912).APIError(error);
       let anyErrorMessage = aPIError.getAnyErrorMessage();
       const obj = { title: null, body: null };
       const intl = onSuccess(1113).intl;

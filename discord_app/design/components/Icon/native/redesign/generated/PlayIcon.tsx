@@ -1,9 +1,9 @@
-// === Module 7920: PlayIcon ===
+// === Module 7956: PlayIcon ===
 
-// Module 7920 (PlayIcon)
+// Module 7956 (PlayIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod7921 from "module_7921" /* 7921 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod7957 from "module_7957" /* 7957 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PlayIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7921, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7957, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

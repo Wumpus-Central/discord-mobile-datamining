@@ -1,6 +1,6 @@
-// === Module 20642: ? ===
+// === Module 20690: ? ===
 
-// Module 20642
+// Module 20690
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MemberRolesAbstractUI-3x.png.js");

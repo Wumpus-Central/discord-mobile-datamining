@@ -1,6 +1,6 @@
-// === Module 17994: ? ===
+// === Module 18039: ? ===
 
-// Module 17994
+// Module 18039
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/orb_coachmark_asset_2x.png.js");

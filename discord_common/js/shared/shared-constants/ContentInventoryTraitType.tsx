@@ -1,6 +1,6 @@
-// === Module 8654: ContentInventoryTraitType ===
+// === Module 8690: ContentInventoryTraitType ===
 
-// Module 8654 (ContentInventoryTraitType)
+// Module 8690 (ContentInventoryTraitType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryTraitType.tsx");

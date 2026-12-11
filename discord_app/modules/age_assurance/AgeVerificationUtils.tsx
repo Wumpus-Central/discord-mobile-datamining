@@ -1,20 +1,20 @@
-// === Module 5851: AgeVerificationUtils ===
+// === Module 5885: AgeVerificationUtils ===
 
-// Module 5851 (AgeVerificationUtils)
+// Module 5885 (AgeVerificationUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import Server from "Server" /* 2123 */;
-import _modDef3567 from "module_3567" /* 3567 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5863 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5864 */;
-import usePreviousDefault from "usePrevious" /* 5865 */;
-import ReactiveCheckActionCreators from "ReactiveCheckActionCreators" /* 5866 */;
+import _modDef3601 from "module_3601" /* 3601 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5897 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5898 */;
+import usePreviousDefault from "usePrevious" /* 5899 */;
+import ReactiveCheckActionCreators from "ReactiveCheckActionCreators" /* 5900 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5852 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5886 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 5859 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5893 */;
 
 const require = globalThis.__r;
 
@@ -36,7 +36,7 @@ function useShouldCallReactiveCheck() {
   }
   _require = tmp5;
   const obj = require("initialize");
-  const isFeatureAgeGated = require("RegionalFeatureConfigUtils").useIsFeatureAgeGated(tmp(5863).AgeGatedFeature.REACTIVE_CHECK);
+  const isFeatureAgeGated = require("RegionalFeatureConfigUtils").useIsFeatureAgeGated(tmp(5897).AgeGatedFeature.REACTIVE_CHECK);
   const tmpResult = require("RegionalFeatureConfigUtils");
   const items1 = [AgeVerificationStore];
   const items2 = [tmp5, isFeatureAgeGated];
@@ -129,10 +129,10 @@ let closure_15 = async function _maybePerformReactiveCheck() {
     }
   }
 };
-fn(5860).FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS;
+fn(5894).FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS;
 const AgeGateConstants = fn(1096);
 ({ AgeGateSource, REACTIVE_CHECK_AGE_GATE_SOURCES: closure_10 } = AgeGateConstants);
-let items = [fn(5861).AgeVerificationModalEntryPoint.STAGE_CHANNEL_AGE_VERIFICATION_PROMPT, fn(5861).AgeVerificationModalEntryPoint.START_STAGE_PROMPT, fn(5861).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND];
+let items = [fn(5895).AgeVerificationModalEntryPoint.STAGE_CHANNEL_AGE_VERIFICATION_PROMPT, fn(5895).AgeVerificationModalEntryPoint.START_STAGE_PROMPT, fn(5895).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND];
 const set = new Set(items);
 let items1 = [, , , , , ];
 ({ NSFW_SERVER: arr2[0], NSFW_SERVER_INVITE: arr2[1], NSFW_SERVER_INVITE_EMBED: arr2[2], LARGE_GUILD: arr2[3], JOIN_LARGE_GUILD_UNDERAGE: arr2[4], ACCESS_LARGE_GUILD_UNDERAGE: arr2[5] } = AgeGateSource);
@@ -390,7 +390,7 @@ export function getAgeVerificationGetStartedTitle(entryPoint, arg1) {
   if (hasItem) {
     let stringResult = string(util.t.lSWVTM);
   } else if (flag) {
-    stringResult = string(_modDef3567["/kgWIg"]);
+    stringResult = string(_modDef3601["/kgWIg"]);
   } else {
     stringResult = string(util.t.xYXsr6);
   }
@@ -410,14 +410,14 @@ export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrl
     let stringResult = intl6.string(util.t["S/xS/w"]);
   } else if (flag) {
     const intl5 = util.intl;
-    stringResult = intl5.string(_modDef3567.h7qzoa);
+    stringResult = intl5.string(_modDef3601.h7qzoa);
   } else {
     if (flag2) {
       if (null != handleOnHelpUrlHook) {
         if (null != fn) {
           const intl4 = util.intl;
           const obj2 = { handleOnHelpUrlHook, handleOnTrustedProvidersHook: fn };
-          stringResult = intl4.format(_modDef3567["+Ft5ch"], obj2);
+          stringResult = intl4.format(_modDef3601["+Ft5ch"], obj2);
         }
       }
     }
@@ -425,13 +425,13 @@ export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrl
       if (null != handleOnHelpUrlHook) {
         const intl3 = util.intl;
         const obj3 = { handleOnHelpUrlHook };
-        stringResult = intl3.format(_modDef3567["22HSSI"], obj3);
+        stringResult = intl3.format(_modDef3601["22HSSI"], obj3);
       }
     }
     if (null != handleOnHelpUrlHook) {
       const intl2 = util.intl;
       const obj = { handleOnHelpUrlHook };
-      stringResult = intl2.format(_modDef3567.RpMIT0, obj);
+      stringResult = intl2.format(_modDef3601.RpMIT0, obj);
     } else {
       const intl = util.intl;
       stringResult = intl.string(util.t.HxS3oQ);

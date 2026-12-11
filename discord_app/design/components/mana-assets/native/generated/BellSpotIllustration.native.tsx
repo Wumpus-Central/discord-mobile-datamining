@@ -1,19 +1,19 @@
-// === Module 18177: BellSpotIllustration ===
+// === Module 18222: BellSpotIllustration ===
 
-// Module 18177 (BellSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef18178 from "module_18178" /* 18178 */;
-import _modDef18179 from "module_18179" /* 18179 */;
-import _modDef18180 from "module_18180" /* 18180 */;
+// Module 18222 (BellSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef18223 from "module_18223" /* 18223 */;
+import _modDef18224 from "module_18224" /* 18224 */;
+import _modDef18225 from "module_18225" /* 18225 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18178 }, 3: null };
-let obj2 = { uri: _modDef18178 };
-obj[2] = { uri: _modDef18179 };
-const obj3 = { uri: _modDef18179 };
-obj[3] = { uri: _modDef18180 };
+let obj = { 1: null, 2: { uri: _modDef18223 }, 3: null };
+let obj2 = { uri: _modDef18223 };
+obj[2] = { uri: _modDef18224 };
+const obj3 = { uri: _modDef18224 };
+obj[3] = { uri: _modDef18225 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BellSpotIllustration.native.tsx");
 

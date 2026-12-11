@@ -1,6 +1,6 @@
-// === Module 9864: leaveEmbeddedActivity ===
+// === Module 9899: leaveEmbeddedActivity ===
 
-// Module 9864 (leaveEmbeddedActivity)
+// Module 9899 (leaveEmbeddedActivity)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

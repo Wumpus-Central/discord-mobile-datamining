@@ -1,11 +1,11 @@
-// === Module 13283: NewMessagesTagListInput ===
+// === Module 13326: NewMessagesTagListInput ===
 
-// Module 13283 (NewMessagesTagListInput)
+// Module 13326 (NewMessagesTagListInput)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 10562 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 10598 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -14,7 +14,7 @@ const require = globalThis.__r;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { searchBarContainer: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND }, header: null, showSearchButton: null };
 let obj4 = { marginLeft: nativeDefault.space.PX_12, marginBottom: null };
 const PlatformUtils = fn(1381);

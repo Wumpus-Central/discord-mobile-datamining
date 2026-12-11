@@ -1,15 +1,15 @@
-// === Module 8786: useProfileEffect ===
+// === Module 8822: useProfileEffect ===
 
-// Module 8786 (useProfileEffect)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8304 */;
+// Module 8822 (useProfileEffect)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8340 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8305 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8321 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8341 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8357 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isProfileEffectRecord = fn(8311).isProfileEffectRecord;
+const isProfileEffectRecord = fn(8347).isProfileEffectRecord;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/profile_effects/useProfileEffect.tsx");
 

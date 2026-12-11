@@ -1,10 +1,10 @@
-// === Module 5264: native ===
+// === Module 5298: native ===
 
-// Module 5264 (native)
-import ManaContext from "ManaContext" /* 5320 */;
-import GraphicTypes from "GraphicTypes" /* 5366 */;
+// Module 5298 (native)
+import ManaContext from "ManaContext" /* 5354 */;
+import GraphicTypes from "GraphicTypes" /* 5400 */;
 import size from "module_2" /* 2 */;
-import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5219 */;
+import AccessibilityConstants from "AccessibilityPreferencesContext/AccessibilityConstants" /* 5253 */;
 
 const require = globalThis.__r;
 
@@ -61,8 +61,8 @@ for (const key10067 in require("ThemeContextFlags")) {
   arg5[key10067] = require("ThemeContextFlags")[key10067];
   continue;
 }
-for (const key10071 in require("module_5270")) {
-  arg5[key10071] = require("module_5270")[key10071];
+for (const key10071 in require("module_5304")) {
+  arg5[key10071] = require("module_5304")[key10071];
   continue;
 }
 for (const key10075 in require("shared/Colors")) {
@@ -73,4 +73,5 @@ for (const key10075 in require("shared/Colors")) {
 export const ManaContext = ManaContext.ManaContext;
 export const ManaContextProvider = ManaContext.ManaContextProvider;
 export const useManaContext = ManaContext.useManaContext;
+export const isAnimatedAsset = GraphicTypes.isAnimatedAsset;
 export const isImage = GraphicTypes.isImage;

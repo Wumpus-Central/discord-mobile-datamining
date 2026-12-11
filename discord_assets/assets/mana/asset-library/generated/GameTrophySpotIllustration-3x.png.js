@@ -1,6 +1,6 @@
-// === Module 17122: ? ===
+// === Module 17167: ? ===
 
-// Module 17122
+// Module 17167
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameTrophySpotIllustration-3x.png.js");

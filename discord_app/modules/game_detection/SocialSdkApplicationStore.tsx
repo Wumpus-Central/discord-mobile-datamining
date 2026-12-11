@@ -1,6 +1,6 @@
-// === Module 7764: SocialSdkApplicationStore ===
+// === Module 7798: SocialSdkApplicationStore ===
 
-// Module 7764 (SocialSdkApplicationStore)
+// Module 7798 (SocialSdkApplicationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;

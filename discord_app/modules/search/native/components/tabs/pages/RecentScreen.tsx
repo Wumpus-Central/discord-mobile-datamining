@@ -1,24 +1,24 @@
-// === Module 19467: RecentScreen ===
+// === Module 19514: RecentScreen ===
 
-// Module 19467 (RecentScreen)
+// Module 19514 (RecentScreen)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5861 */;
-import Pressables from "Pressables" /* 6826 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7993 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13247 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13250 */;
-import SearchUtils from "SearchUtils" /* 13255 */;
-import TrackingDefault from "Tracking" /* 13269 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13276 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16803 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5895 */;
+import Pressables from "Pressables" /* 6860 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8029 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13290 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13293 */;
+import SearchUtils from "SearchUtils" /* 13298 */;
+import TrackingDefault from "Tracking" /* 13312 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13319 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16846 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8263 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13278 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19468 */;
-import SearchQueryStore from "SearchQueryStore" /* 13262 */;
+import SearchMessageStore from "SearchMessageStore" /* 8299 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13321 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19515 */;
+import SearchQueryStore from "SearchQueryStore" /* 13305 */;
 
 require = fn;
 function ClearAllHistory(searchContext) {
@@ -37,8 +37,8 @@ function ClearAllHistory(searchContext) {
   const obj2 = { variant: "body-sm/semibold", color: "text-brand", children: null };
   const intl2 = searchContext(1113).intl;
   obj2.children = intl2.string(searchContext(1113).t.LFTAUp);
-  obj.children = jsx(searchContext(5725).Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
-  return jsx(searchContext(6826).PressableHighlight, {
+  obj.children = jsx(searchContext(5759).Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
+  return jsx(searchContext(6860).PressableHighlight, {
     onPress() {
       return SearchPlatformActionCreatorsDefault.clearSearchHistory(searchContext);
     },
@@ -58,9 +58,9 @@ function ViewAll(onJumpToMedia) {
   obj.children = jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
   return jsx(Pressables.PressableHighlight, { onPress: onJumpToMedia.onJumpToMedia, accessibilityRole: "button", unstable_pressDelay: 130, accessibilityLabel: null, children: null });
 }
-const SearchConstants = fn(9059);
+const SearchConstants = fn(9095);
 ({ EMPTY_SEARCH_QUERY_STRING: closure_10, MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_11, SearchListItemTypes: closure_12, SearchTabs: map1 } = SearchConstants);
-const EMPTY_MEDIA_RESULTS = fn(13264).EMPTY_MEDIA_RESULTS;
+const EMPTY_MEDIA_RESULTS = fn(13307).EMPTY_MEDIA_RESULTS;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
 let closure_19 = noop.memo(function RecentScreen(searchContext) {

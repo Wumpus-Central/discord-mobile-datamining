@@ -1,6 +1,6 @@
-// === Module 5570: CertifiedDeviceStoreRemovalExperiment ===
+// === Module 5604: CertifiedDeviceStoreRemovalExperiment ===
 
-// Module 5570 (CertifiedDeviceStoreRemovalExperiment)
+// Module 5604 (CertifiedDeviceStoreRemovalExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

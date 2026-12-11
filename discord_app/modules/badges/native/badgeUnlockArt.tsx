@@ -1,7 +1,7 @@
-// === Module 13993: badgeUnlockArt ===
+// === Module 14033: badgeUnlockArt ===
 
-// Module 13993 (badgeUnlockArt)
-import BadgeDetailsUtils from "BadgeDetailsUtils" /* 13971 */;
+// Module 14033 (badgeUnlockArt)
+import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14011 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/badges/native/badgeUnlockArt.tsx");

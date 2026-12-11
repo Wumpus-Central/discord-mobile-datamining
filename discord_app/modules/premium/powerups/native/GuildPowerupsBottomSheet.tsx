@@ -1,40 +1,40 @@
-// === Module 13464: GuildPowerupsBottomSheet ===
+// === Module 13507: GuildPowerupsBottomSheet ===
 
-// Module 13464 (GuildPowerupsBottomSheet)
+// Module 13507 (GuildPowerupsBottomSheet)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2909 from "module_2909" /* 2909 */;
-import GameServerHostingRive from "GameServerHostingRive" /* 5350 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7613 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7627 */;
-import Powerups from "Powerups" /* 8398 */;
-import GameServerConstants from "GameServerConstants" /* 8480 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9202 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13459 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13465 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13466 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13467 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13468 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13469 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13471 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13472 */;
-import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13474 */;
-import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13475 */;
-import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13483 */;
-import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13484 */;
-import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13485 */;
-import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13490 */;
-import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13494 */;
-import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 13496 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8479 */;
+import _modDef2911 from "module_2911" /* 2911 */;
+import GameServerHostingRive from "GameServerHostingRive" /* 5384 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5972 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7647 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7661 */;
+import Powerups from "Powerups" /* 8434 */;
+import GameServerConstants from "GameServerConstants" /* 8516 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9238 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13502 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13508 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13509 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13510 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13511 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13512 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13514 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13515 */;
+import useGuildPowerupLevelPerksDefault from "useGuildPowerupLevelPerks" /* 13517 */;
+import GuildBoostingMarketingUtils from "GuildBoostingMarketingUtils" /* 13518 */;
+import useGuildPowerupCardFooterConfigDefault from "useGuildPowerupCardFooterConfig" /* 13526 */;
+import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13527 */;
+import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13528 */;
+import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13533 */;
+import GuildPowerupAnalytics from "GuildPowerupAnalytics" /* 13537 */;
+import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 13539 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8515 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -114,7 +114,7 @@ function GuildPowerupsBottomSheetBody(powerup) {
       const obj5 = { variant: "body-sm/medium", color: "text-muted", children: null };
       const intl = util.intl;
       const obj6 = { cooldownDays: powerup.deactivationCooldownPeriodDays };
-      obj5.children = intl.formatToPlainString(_modDef2909.GMhQcE, obj6);
+      obj5.children = intl.formatToPlainString(_modDef2911.GMhQcE, obj6);
       items1[1] = React5(Text_Text.Text, obj5);
       obj3.children = items1;
       tmp5Result = React6(View, obj3);
@@ -168,7 +168,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
     if (tmp14) {
       const obj2 = { style: tmp.description, variant: "body-md/semibold", children: null };
       const intl = util.intl;
-      obj2.children = intl.string(_modDef2909["jo5++h"]);
+      obj2.children = intl.string(_modDef2911["jo5++h"]);
       tmp14 = React5(Text_Text.Text, obj2);
     }
     items = [tmp14, , , ];
@@ -184,7 +184,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
     if (showConfigureButton) {
       const obj4 = { variant: "primary", text: null, onPress: null };
       const intl2 = util.intl;
-      obj4.text = intl2.string(_modDef2909.g5Ds69);
+      obj4.text = intl2.string(_modDef2911.g5Ds69);
       obj4.onPress = tmp10;
       showConfigureButton = React5(components_Button_Button.Button, obj4);
     }
@@ -204,7 +204,7 @@ function GuildPowerupsBottomSheetFooter(arg0) {
       const obj5 = { variant: str, text: null, loading: null, disabled: null, onPress: null };
       const intl3 = util.intl;
       const string = intl3.string;
-      let TZsu1U = _modDef2909;
+      let TZsu1U = _modDef2911;
       if (isPowerupActive) {
         TZsu1U = TZsu1U.TZsu1U;
         let stringResult = string(TZsu1U);

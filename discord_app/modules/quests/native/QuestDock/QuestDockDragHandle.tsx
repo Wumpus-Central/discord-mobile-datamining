@@ -1,13 +1,13 @@
-// === Module 17235: QuestDockDragHandle ===
+// === Module 17280: QuestDockDragHandle ===
 
-// Module 17235 (QuestDockDragHandle)
+// Module 17280 (QuestDockDragHandle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7618 */;
-import QuestDockUtils from "QuestDockUtils" /* 17137 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17139 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7652 */;
+import QuestDockUtils from "QuestDockUtils" /* 17182 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17184 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -15,11 +15,11 @@ const _modDef1659 = _mod1659;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
-const QuestDockMode = fn(6069).QuestDockMode;
-let closure_6 = fn(17138).QUEST_DOCK_MODE_CHANGE_PHYSICS;
+const QuestDockMode = fn(6103).QuestDockMode;
+let closure_6 = fn(17183).QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { dragHandleWrapper: null, dragHandle: null, dragHandleOverlay: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

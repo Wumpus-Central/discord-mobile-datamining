@@ -1,6 +1,6 @@
-// === Module 19629: ConsoleConnectionCoachmarkConstants ===
+// === Module 19676: ConsoleConnectionCoachmarkConstants ===
 
-// Module 19629 (ConsoleConnectionCoachmarkConstants)
+// Module 19676 (ConsoleConnectionCoachmarkConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/connections/console_coachmark/ConsoleConnectionCoachmarkConstants.tsx");

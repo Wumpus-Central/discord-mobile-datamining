@@ -1,9 +1,9 @@
-// === Module 7810: UserProfileGameWidgetTypes ===
+// === Module 7844: UserProfileGameWidgetTypes ===
 
-// Module 7810 (UserProfileGameWidgetTypes)
-import GameWidgetLimits from "GameWidgetLimits" /* 6795 */;
-import WidgetType from "WidgetType" /* 7809 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7811 */;
+// Module 7844 (UserProfileGameWidgetTypes)
+import GameWidgetLimits from "GameWidgetLimits" /* 6829 */;
+import WidgetType from "WidgetType" /* 7843 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7845 */;
 import size from "module_2" /* 2 */;
 
 ({ widgetSupportsComment: c2, widgetSupportsTags: c3 } = UserProfileWidgetConstants);

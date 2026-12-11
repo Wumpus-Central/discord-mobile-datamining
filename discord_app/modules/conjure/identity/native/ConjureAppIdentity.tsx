@@ -1,15 +1,15 @@
-// === Module 18999: ConjureAppIdentity ===
+// === Module 19045: ConjureAppIdentity ===
 
-// Module 18999 (ConjureAppIdentity)
+// Module 19045 (ConjureAppIdentity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import ImagePickerDefault from "ImagePicker" /* 6545 */;
-import Card from "Card" /* 6819 */;
-import UploadIcon from "UploadIcon" /* 10089 */;
-import MagicWandIcon from "MagicWandIcon" /* 10827 */;
-import ImagePlusIcon from "ImagePlusIcon" /* 19001 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import ImagePickerDefault from "ImagePicker" /* 6579 */;
+import Card from "Card" /* 6853 */;
+import UploadIcon from "UploadIcon" /* 10124 */;
+import MagicWandIcon from "MagicWandIcon" /* 10864 */;
+import ImagePlusIcon from "ImagePlusIcon" /* 19047 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -255,7 +255,7 @@ class ConjureAppIconTile {
         items = [obj, ];
         const obj2 = { label: null, IconComponent: null, action: null };
         const intl2 = util.intl;
-        obj2.label = intl2.string(_modDef4345.vrKnie);
+        obj2.label = intl2.string(_modDef4379.vrKnie);
         obj2.IconComponent = MagicWandIcon.MagicWandIcon;
         obj2.action = tmp;
         items[1] = obj2;
@@ -345,7 +345,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const PX_4 = nativeDefault.space.PX_4;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { nameRow: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_16 }, tileFrame: { alignSelf: "flex-start" }, tile: { padding: 0, alignItems: "center", justifyContent: "center", overflow: "hidden" }, tileEmpty: { borderStyle: "dashed" }, tileImage: { width: "100%", height: "100%" }, editIcon: null, nameField: null };
 const rect = { position: "absolute", top: -nativeDefault.space.PX_4, right: -nativeDefault.space.PX_4, pointerEvents: "none" };
 obj2.editIcon = rect;
@@ -380,13 +380,13 @@ export function ConjureAppIdentitySection(nameError) {
   const obj3 = { style: tmp.nameField, onLayout: callback, children: null };
   const obj4 = { label: null, value: null, onChange: null, maxLength: null, disabled: null, errorMessage: null };
   const intl = nameError(1113).intl;
-  obj4.label = intl.string(_modDef4345.GWBCF9);
+  obj4.label = intl.string(_modDef4379.GWBCF9);
   obj4.value = name;
   obj4.onChange = onNameChange;
-  obj4.maxLength = nameError(5388).MAX_PROJECT_NAME_LENGTH;
+  obj4.maxLength = nameError(5422).MAX_PROJECT_NAME_LENGTH;
   obj4.disabled = flag;
   obj4.errorMessage = nameError;
-  obj3.children = closure_7(nameError(6930).TextInput, obj4);
+  obj3.children = closure_7(nameError(6964).TextInput, obj4);
   items1[1] = closure_7(View, obj3);
   obj2.children = items1;
   const items2 = [closure_8(View, obj2), ];
@@ -394,23 +394,23 @@ export function ConjureAppIdentitySection(nameError) {
   if (null != first) {
     const obj5 = { accessibilityLiveRegion: "polite", children: null };
     const obj6 = { variant: "body-xs/normal", color: "text-feedback-critical", children: first };
-    obj5.children = closure_7(tmp8(5725).Text, obj6);
+    obj5.children = closure_7(tmp8(5759).Text, obj6);
     tmp12Result = closure_7(View, obj5);
   }
   const obj7 = { children: null };
   items2[1] = tmp12Result;
   obj.children = items2;
-  const items3 = [closure_8(nameError(5724).Stack, obj), ];
+  const items3 = [closure_8(nameError(5758).Stack, obj), ];
   const obj8 = { label: null, placeholder: null, value: null, onChange: null, maxLength: null, disabled: null };
   const intl2 = tmp8(1113).intl;
-  obj8.label = intl2.string(_modDef4345.ynaGa1);
+  obj8.label = intl2.string(_modDef4379.ynaGa1);
   const intl3 = tmp8(1113).intl;
-  obj8.placeholder = intl3.string(_modDef4345["I+3UTL"]);
+  obj8.placeholder = intl3.string(_modDef4379["I+3UTL"]);
   obj8.value = description;
   obj8.onChange = onDescriptionChange;
-  obj8.maxLength = nameError(5388).MAX_APP_DESCRIPTION_LENGTH;
+  obj8.maxLength = nameError(5422).MAX_APP_DESCRIPTION_LENGTH;
   obj8.disabled = flag;
-  items3[1] = closure_7(nameError(7415).TextArea, obj8);
+  items3[1] = closure_7(nameError(7449).TextArea, obj8);
   obj7.children = items3;
   return closure_8(closure_9, obj7);
 }

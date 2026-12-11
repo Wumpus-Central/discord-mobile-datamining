@@ -1,6 +1,6 @@
-// === Module 11004: ForumChannelTypes ===
+// === Module 11041: ForumChannelTypes ===
 
-// Module 11004 (ForumChannelTypes)
+// Module 11041 (ForumChannelTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forums/ForumChannelTypes.tsx");

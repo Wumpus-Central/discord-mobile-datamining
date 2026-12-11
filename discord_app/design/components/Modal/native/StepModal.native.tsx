@@ -1,10 +1,10 @@
-// === Module 12317: StepModal ===
+// === Module 12360: StepModal ===
 
-// Module 12317 (StepModal)
+// Module 12360 (StepModal)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import NavigatorHeader from "NavigatorHeader" /* 6845 */;
-import Modal from "Modal" /* 12089 */;
-import ModalStepIndicator from "ModalStepIndicator" /* 12318 */;
+import NavigatorHeader from "NavigatorHeader" /* 6879 */;
+import Modal from "Modal" /* 12132 */;
+import ModalStepIndicator from "ModalStepIndicator" /* 12361 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_8 = createStyles.createStyles({ container: { height: "100%" }, stepContainer: { flexDirection: "column", alignItems: "center", justifyContent: "center", top: 0, left: 0, right: 0, zIndex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Modal/native/StepModal.native.tsx");

@@ -1,10 +1,10 @@
-// === Module 18677: NumericRatingSelector ===
+// === Module 18722: NumericRatingSelector ===
 
-// Module 18677 (NumericRatingSelector)
+// Module 18722 (NumericRatingSelector)
 import nativeDefault from "native" /* 575 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5265 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5299 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -41,7 +41,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const arr = Array.from({ length: 11 }, (arg0, arg1) => arg1);
 let items = [arr.slice(0, 6), arr.slice(6)];
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { scale: { gap: nativeDefault.space.PX_8, direction: "ltr" }, row: null, score: null, selected: null, pressed: null };
 const obj3 = { gap: nativeDefault.space.PX_8, direction: "ltr" };
 obj2.row = { flexDirection: "row", justifyContent: "center", gap: nativeDefault.space.PX_8 };

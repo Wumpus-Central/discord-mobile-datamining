@@ -1,17 +1,17 @@
-// === Module 6798: ContentClassificationToAgeRestriction ===
+// === Module 6832: ContentClassificationToAgeRestriction ===
 
-// Module 6798 (ContentClassificationToAgeRestriction)
+// Module 6832 (ContentClassificationToAgeRestriction)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AgeRestrictionSource from "AgeRestrictionSource" /* 6799 */;
-import AgeRestrictionStatus11 from "AgeRestrictionStatus" /* 6800 */;
-import DiscordContentClassificationFlags from "DiscordContentClassificationFlags" /* 6801 */;
-import ContentRatingESRBRating from "ContentRatingESRBRating" /* 6802 */;
-import ContentRatingPEGIRating from "ContentRatingPEGIRating" /* 6803 */;
-import ContentRatingGOPClassification from "ContentRatingGOPClassification" /* 6804 */;
-import ContentRatingIGDBTheme from "ContentRatingIGDBTheme" /* 6805 */;
-import ContentRatingAppleRating from "ContentRatingAppleRating" /* 6806 */;
-import ContentRatingRobloxRating from "ContentRatingRobloxRating" /* 6807 */;
-import AgeRestrictionUtilsAll from "AgeRestrictionUtils" /* 6808 */;
+import AgeRestrictionSource from "AgeRestrictionSource" /* 6833 */;
+import AgeRestrictionStatus11 from "AgeRestrictionStatus" /* 6834 */;
+import DiscordContentClassificationFlags from "DiscordContentClassificationFlags" /* 6835 */;
+import ContentRatingESRBRating from "ContentRatingESRBRating" /* 6836 */;
+import ContentRatingPEGIRating from "ContentRatingPEGIRating" /* 6837 */;
+import ContentRatingGOPClassification from "ContentRatingGOPClassification" /* 6838 */;
+import ContentRatingIGDBTheme from "ContentRatingIGDBTheme" /* 6839 */;
+import ContentRatingAppleRating from "ContentRatingAppleRating" /* 6840 */;
+import ContentRatingRobloxRating from "ContentRatingRobloxRating" /* 6841 */;
+import AgeRestrictionUtilsAll from "AgeRestrictionUtils" /* 6842 */;
 import size from "module_2" /* 2 */;
 
 function contentClassificationToAgeRestrictionConclusion(arg0) {
@@ -90,7 +90,7 @@ function contentClassificationToAgeRestrictionConclusion(arg0) {
                       EVERYONE2 = AgeRestrictionStatus10.EVERYONE;
                       tmp29 = require;
                     }
-                    const obj5 = { source: tmp29(6799).AgeRestrictionSource.AGENCY_CLASSIFICATION_IGDB_CSR, status: EVERYONE2 };
+                    const obj5 = { source: tmp29(6833).AgeRestrictionSource.AGENCY_CLASSIFICATION_IGDB_CSR, status: EVERYONE2 };
                     AgeRestrictionStatus10 = items.push(obj5);
                     someResult = ratings.some((severity) => null != obj3[severity.category] && severity.severity >= obj3[severity.category]);
                   }
@@ -130,7 +130,7 @@ function contentClassificationToAgeRestrictionConclusion(arg0) {
                 EVERYONE = AgeRestrictionStatus7.EVERYONE;
                 tmp21 = require;
               }
-              const obj8 = { source: tmp21(6799).AgeRestrictionSource.AGENCY_CLASSIFICATION_IGDB, status: EVERYONE };
+              const obj8 = { source: tmp21(6833).AgeRestrictionSource.AGENCY_CLASSIFICATION_IGDB, status: EVERYONE };
               AgeRestrictionStatus7 = items.push(obj8);
               someResult1 = themes.some((item) => {
                 const ADULT_THEMES = ContentRatingIGDBTheme.ContentRatingIGDBThemeSets.ADULT_THEMES;
@@ -201,7 +201,7 @@ function contentClassificationToAgeRestrictionConclusion(arg0) {
           EVERYONE3 = AgeRestrictionStatus11.AgeRestrictionStatus.EVERYONE;
           tmp32 = require;
         }
-        const obj13 = { source: tmp32(6799).AgeRestrictionSource.DEVELOPER_SELF_LABEL, status: EVERYONE3 };
+        const obj13 = { source: tmp32(6833).AgeRestrictionSource.DEVELOPER_SELF_LABEL, status: EVERYONE3 };
         items.push(obj13);
       }
     }

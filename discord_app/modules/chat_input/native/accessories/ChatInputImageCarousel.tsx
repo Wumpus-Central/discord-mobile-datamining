@@ -1,13 +1,13 @@
-// === Module 13147: ChatInputImageCarousel ===
+// === Module 13190: ChatInputImageCarousel ===
 
-// Module 13147 (ChatInputImageCarousel)
+// Module 13190 (ChatInputImageCarousel)
 import noop from "module_19" /* 19 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8261 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8242 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8297 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8278 */;
 
 const require = fn;
-const DraftType = fn(8235).DraftType;
-let closure_6 = fn(9891).useChatShowingAutoComplete;
+const DraftType = fn(8271).DraftType;
+let closure_6 = fn(9926).useChatShowingAutoComplete;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat_input/native/accessories/ChatInputImageCarousel.tsx");
@@ -36,7 +36,7 @@ export default noop.memo(function ChatInputImageCarousel(canUpload) {
   let tmp4 = null;
   if (null != stateFromStores) {
     const obj2 = { attachments: stateFromStores, channelId };
-    tmp4 = jsx(channelId(11417), { attachments: stateFromStores, channelId });
+    tmp4 = jsx(channelId(11455), { attachments: stateFromStores, channelId });
   }
   return tmp4;
 });

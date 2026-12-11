@@ -1,17 +1,17 @@
-// === Module 13765: VoicePanelDockScrim ===
+// === Module 13805: VoicePanelDockScrim ===
 
-// Module 13765 (VoicePanelDockScrim)
+// Module 13805 (VoicePanelDockScrim)
 import nativeDefault from "native" /* 575 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5373 */;
-import useToken from "useToken" /* 5716 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11644 */;
-import ChatInputScrimGradient from "ChatInputScrimGradient" /* 13179 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5407 */;
+import useToken from "useToken" /* 5750 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 11682 */;
+import ChatInputScrimGradient from "ChatInputScrimGradient" /* 13222 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: c3 } = get_ActivityIndicator);
-let closure_4 = fn(11645).getVoicePanelDockButtonsTop;
+let closure_4 = fn(11683).getVoicePanelDockButtonsTop;
 const jsx = fn(21).jsx;
 const scrim = StyleSheet.create({ scrim: { position: "absolute", left: 0, right: 0, bottom: 0 } });
 const size = fn(2);

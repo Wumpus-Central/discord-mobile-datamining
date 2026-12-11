@@ -1,18 +1,18 @@
-// === Module 19192: ConjureMessageRow ===
+// === Module 19239: ConjureMessageRow ===
 
-// Module 19192 (ConjureMessageRow)
+// Module 19239 (ConjureMessageRow)
 import nativeDefault from "native" /* 575 */;
-import conjureChatTurns from "conjureChatTurns" /* 7768 */;
-import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 19082 */;
-import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19090 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19104 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19141 */;
-import ConjureTimelineTree from "ConjureTimelineTree" /* 19146 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19155 */;
-import ConjureTodoAgents from "ConjureTodoAgents" /* 19163 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19198 */;
-import ConjureChatRestore from "ConjureChatRestore" /* 19203 */;
-import ConjureActivityBox from "ConjureActivityBox" /* 19230 */;
+import conjureChatTurns from "conjureChatTurns" /* 7802 */;
+import ConjureVersionRestoreConfirm from "ConjureVersionRestoreConfirm" /* 19128 */;
+import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19136 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19150 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19188 */;
+import ConjureTimelineTree from "ConjureTimelineTree" /* 19193 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 19202 */;
+import ConjureTodoAgents from "ConjureTodoAgents" /* 19210 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19245 */;
+import ConjureChatRestore from "ConjureChatRestore" /* 19250 */;
+import ConjureActivityBox from "ConjureActivityBox" /* 19277 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -23,24 +23,24 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5204);
-let obj = { row: { position: "relative", paddingLeft: fn(19186).MESSAGE_CONTENT_INSET, paddingRight: fn(19186).MESSAGE_EDGE_INSET, paddingVertical: fn(19193).ROW_PAD, gap: fn(19193).BLOCK_GAP }, rowGroupStart: null, avatar: null, spoken: null, avatarSpoken: null, avatarSpokenReplying: null, header: null, activityBox: null };
-let obj3 = { position: "relative", paddingLeft: fn(19186).MESSAGE_CONTENT_INSET, paddingRight: fn(19186).MESSAGE_EDGE_INSET, paddingVertical: fn(19193).ROW_PAD, gap: fn(19193).BLOCK_GAP };
-obj.rowGroupStart = { marginTop: fn(19193).GROUP_GAP };
-const rect = { position: "absolute", left: fn(19186).MESSAGE_EDGE_INSET, top: fn(19193).ROW_PAD };
+const createStyles = fn(5238);
+let obj = { row: { position: "relative", paddingLeft: fn(19233).MESSAGE_CONTENT_INSET, paddingRight: fn(19233).MESSAGE_EDGE_INSET, paddingVertical: fn(19240).ROW_PAD, gap: fn(19240).BLOCK_GAP }, rowGroupStart: null, avatar: null, spoken: null, avatarSpoken: null, avatarSpokenReplying: null, header: null, activityBox: null };
+let obj3 = { position: "relative", paddingLeft: fn(19233).MESSAGE_CONTENT_INSET, paddingRight: fn(19233).MESSAGE_EDGE_INSET, paddingVertical: fn(19240).ROW_PAD, gap: fn(19240).BLOCK_GAP };
+obj.rowGroupStart = { marginTop: fn(19240).GROUP_GAP };
+const rect = { position: "absolute", left: fn(19233).MESSAGE_EDGE_INSET, top: fn(19240).ROW_PAD };
 obj.avatar = rect;
-let obj4 = { marginTop: fn(19193).GROUP_GAP };
-obj.spoken = { position: "relative", gap: fn(19193).BLOCK_GAP };
-const rect1 = { left: fn(19186).MESSAGE_EDGE_INSET - fn(19186).MESSAGE_CONTENT_INSET, top: 0 };
+let obj4 = { marginTop: fn(19240).GROUP_GAP };
+obj.spoken = { position: "relative", gap: fn(19240).BLOCK_GAP };
+const rect1 = { left: fn(19233).MESSAGE_EDGE_INSET - fn(19233).MESSAGE_CONTENT_INSET, top: 0 };
 obj.avatarSpoken = rect1;
-let obj5 = { position: "relative", gap: fn(19193).BLOCK_GAP };
-obj.avatarSpokenReplying = { top: fn(19194).REPLY_PREVIEW_HEIGHT + fn(19193).BLOCK_GAP };
-let obj6 = { top: fn(19194).REPLY_PREVIEW_HEIGHT + fn(19193).BLOCK_GAP };
+let obj5 = { position: "relative", gap: fn(19240).BLOCK_GAP };
+obj.avatarSpokenReplying = { top: fn(19241).REPLY_PREVIEW_HEIGHT + fn(19240).BLOCK_GAP };
+let obj6 = { top: fn(19241).REPLY_PREVIEW_HEIGHT + fn(19240).BLOCK_GAP };
 obj.header = { marginBottom: -nativeDefault.space.PX_4 };
 let obj7 = { marginBottom: -nativeDefault.space.PX_4 };
-obj.activityBox = { marginLeft: -fn(19193).RAIL_INDENT };
+obj.activityBox = { marginLeft: -fn(19240).RAIL_INDENT };
 let closure_10 = createStyles.createStyles(obj);
-let obj8 = { marginLeft: -fn(19193).RAIL_INDENT };
+let obj8 = { marginLeft: -fn(19240).RAIL_INDENT };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureMessageRow.tsx");
 

@@ -1,13 +1,13 @@
-// === Module 20314: resolveMessageInvite ===
+// === Module 20362: resolveMessageInvite ===
 
-// Module 20314 (resolveMessageInvite)
+// Module 20362 (resolveMessageInvite)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5824 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15069 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5858 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15113 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import InviteStore from "InviteStore" /* 5823 */;
+import InviteStore from "InviteStore" /* 5857 */;
 
 require = fn;
 function scheduleBudgetNotification() {
@@ -940,7 +940,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   if (signal != null) {
     const listener = signal.addEventListener("abort", cancelOrphanedLookup, { once: true });
   }
-  const f121650 = () => {
+  const f121890 = () => {
     signal = signal.signal;
     if (signal != null) {
       const removed = signal.removeEventListener("abort", closure_3);
@@ -966,7 +966,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   retry();
   return () => {
     abortController.abort();
-    f121650();
+    f121890();
     set1.delete(retry);
     let tmp4 = 0 === set1.size;
     if (tmp4) {

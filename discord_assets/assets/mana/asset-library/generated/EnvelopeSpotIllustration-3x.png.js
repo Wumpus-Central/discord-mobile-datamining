@@ -1,6 +1,6 @@
-// === Module 12545: ? ===
+// === Module 12588: ? ===
 
-// Module 12545
+// Module 12588
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EnvelopeSpotIllustration-3x.png.js");

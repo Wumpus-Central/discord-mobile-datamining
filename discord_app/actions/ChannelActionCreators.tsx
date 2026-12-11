@@ -1,28 +1,28 @@
-// === Module 7971: ChannelActionCreators ===
+// === Module 8007: ChannelActionCreators ===
 
-// Module 7971 (ChannelActionCreators)
+// Module 8007 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import shared from "shared" /* 5211 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import transitionToChannel from "transitionToChannel" /* 5765 */;
-import preloadChannelDefault from "preloadChannel" /* 5767 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6037 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7938 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7979 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 7986 */;
+import shared from "shared" /* 5245 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import transitionToChannel from "transitionToChannel" /* 5799 */;
+import preloadChannelDefault from "preloadChannel" /* 5801 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6071 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7974 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8015 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 8022 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 7972 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
+import ChangelogStore from "ChangelogStore" /* 8008 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(5057).createChannelRecordFromServer;
+let closure_6 = fn(5091).createChannelRecordFromServer;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AbortCodes: closure_10, Endpoints: closure_11, Routes: closure_12, ChannelTypes: map1 } = Constants);
 const size = fn(2);
@@ -305,8 +305,8 @@ export default {
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(7979).fireSurveyAction(tmp2(7986).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(7979);
+        tmp5(8015).fireSurveyAction(tmp2(8022).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(8015);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });
@@ -559,8 +559,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(7989).checkGuildTemplateDirty(closure_128_2);
-        name(7989);
+        const result = name(8025).checkGuildTemplateDirty(closure_128_2);
+        name(8025);
       }
       return closure_128_1;
     })();

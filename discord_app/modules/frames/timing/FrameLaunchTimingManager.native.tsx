@@ -1,7 +1,7 @@
-// === Module 7802: FrameLaunchTimingManager ===
+// === Module 7836: FrameLaunchTimingManager ===
 
-// Module 7802 (FrameLaunchTimingManager)
-import noopFrameLaunchTiming from "noopFrameLaunchTiming" /* 7801 */;
+// Module 7836 (FrameLaunchTimingManager)
+import noopFrameLaunchTiming from "noopFrameLaunchTiming" /* 7835 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/FrameLaunchTimingManager.native.tsx");

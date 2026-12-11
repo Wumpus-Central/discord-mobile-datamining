@@ -1,18 +1,18 @@
-// === Module 8352: useFractionalPremiumInfo ===
+// === Module 8388: useFractionalPremiumInfo ===
 
-// Module 8352 (useFractionalPremiumInfo)
+// Module 8388 (useFractionalPremiumInfo)
 import _modDef38 from "module_38" /* 38 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import BillingUtils from "BillingUtils" /* 5016 */;
-import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8355 */;
-import EntitlementActionCreators from "EntitlementActionCreators" /* 8356 */;
+import BillingUtils from "BillingUtils" /* 5050 */;
+import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8391 */;
+import EntitlementActionCreators from "EntitlementActionCreators" /* 8392 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import EntitlementStore from "EntitlementStore" /* 8353 */;
+import EntitlementStore from "EntitlementStore" /* 8389 */;
 
 const require = globalThis.__r;
 

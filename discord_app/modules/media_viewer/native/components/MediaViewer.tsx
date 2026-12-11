@@ -1,16 +1,16 @@
-// === Module 14726: MediaViewer ===
+// === Module 14770: MediaViewer ===
 
-// Module 14726 (MediaViewer)
+// Module 14770 (MediaViewer)
 import _modDef1659 from "module_1659" /* 1659 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5719 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import useVideoControls from "useVideoControls" /* 8865 */;
-import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 8895 */;
-import StatusBarDefault from "StatusBar" /* 9887 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 9889 */;
-import MediaViewerItem from "MediaViewerItem" /* 14728 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 14733 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5753 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import useVideoControls from "useVideoControls" /* 8901 */;
+import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 8931 */;
+import StatusBarDefault from "StatusBar" /* 9922 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 9924 */;
+import MediaViewerItem from "MediaViewerItem" /* 14772 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 14777 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -297,7 +297,7 @@ function MediaViewer(arg0) {
   obj14.style = items17;
   if (isMediaViewerImprovementsEnabled) {
     const obj15 = { entranceAnimationDriver: sharedValue, onLongPress, onScrollWorklets, originLayout, pagerIndex, panGestureConfig: mediaViewerPanGestureConfig, renderMedia, sources, useItemVisible, windowWidth: width, windowHeight: height, zoomed };
-    tmp63Result = tmp63(tmp(14735), obj15);
+    tmp63Result = tmp63(tmp(14779), obj15);
   }
   obj14.children = tmp63Result;
   items15[2] = callback(_modDef1659.View, obj14);

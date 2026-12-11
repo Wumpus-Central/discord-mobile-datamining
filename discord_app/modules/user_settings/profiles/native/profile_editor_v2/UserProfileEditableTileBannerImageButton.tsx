@@ -1,13 +1,13 @@
-// === Module 16528: UserProfileEditableTileBannerImageButton ===
+// === Module 16574: UserProfileEditableTileBannerImageButton ===
 
-// Module 16528 (UserProfileEditableTileBannerImageButton)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16478 */;
-import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16529 */;
+// Module 16574 (UserProfileEditableTileBannerImageButton)
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16520 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16575 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8664 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -33,8 +33,8 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
   const obj2 = { user, analyticsLocations: tmp(AnalyticsLocationDefault.EDIT_BANNER).analyticsLocations, showRemoveBanner: null };
   let obj = user(504);
   const tmp3 = useOpenChangeBannerActionSheetDefault;
-  obj2.showRemoveBanner = user(8670).showRemoveBanner(pendingBanner, currentProfileBanner);
-  const obj3 = user(8670);
+  obj2.showRemoveBanner = user(8706).showRemoveBanner(pendingBanner, currentProfileBanner);
+  const obj3 = user(8706);
   const tmp3Result = tmp3(obj2);
   return jsx(EditableTileBannerImageButtonDefault, { userId: user.id, bannerChange: pendingBanner, currentProfileBanner, onPress: tmp3(obj2), disabled: disabled.disabled });
 };

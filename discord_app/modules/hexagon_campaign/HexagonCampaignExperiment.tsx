@@ -1,6 +1,6 @@
-// === Module 5234: HexagonCampaignExperiment ===
+// === Module 5268: HexagonCampaignExperiment ===
 
-// Module 5234 (HexagonCampaignExperiment)
+// Module 5268 (HexagonCampaignExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

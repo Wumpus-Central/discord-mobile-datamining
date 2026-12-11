@@ -1,6 +1,6 @@
-// === Module 9931: useMessageMaxLength ===
+// === Module 9966: useMessageMaxLength ===
 
-// Module 9931 (useMessageMaxLength)
+// Module 9966 (useMessageMaxLength)
 import initialize from "initialize" /* 504 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import UserStore from "UserStore" /* 1389 */;

@@ -1,6 +1,6 @@
-// === Module 13912: GiftingPostPurchaseModalExperiment ===
+// === Module 13952: GiftingPostPurchaseModalExperiment ===
 
-// Module 13912 (GiftingPostPurchaseModalExperiment)
+// Module 13952 (GiftingPostPurchaseModalExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

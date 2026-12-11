@@ -1,17 +1,17 @@
-// === Module 14312: StageChannelCallNavigator ===
+// === Module 14356: StageChannelCallNavigator ===
 
-// Module 14312 (StageChannelCallNavigator)
+// Module 14356 (StageChannelCallNavigator)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
-import MessageManagerDefault from "MessageManager" /* 8999 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11626 */;
-import ModeratorOverlayState from "ModeratorOverlayState" /* 14313 */;
-import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14314 */;
-import StageActionBarButtons from "StageActionBarButtons" /* 14336 */;
-import JoinStageViewDefault from "JoinStageView" /* 14375 */;
-import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14504 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5802 */;
+import MessageManagerDefault from "MessageManager" /* 9035 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11664 */;
+import ModeratorOverlayState from "ModeratorOverlayState" /* 14357 */;
+import ModeratorStartStageViewDefault from "ModeratorStartStageView" /* 14358 */;
+import StageActionBarButtons from "StageActionBarButtons" /* 14380 */;
+import JoinStageViewDefault from "JoinStageView" /* 14419 */;
+import ThemeContextProvider_RootThemeContextProvider from "ThemeContextProvider/RootThemeContextProvider" /* 14548 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -125,7 +125,7 @@ let closure_11 = { mass: 0.5, stiffness: 600, damping: 30, overshootClamping: fa
 const fullScreen = { fullScreen: { flex: 1 } };
 let closure_13 = { code: "(function StageChannelCallNavigatorTsx1(){let[withSpring,showStartStageView,viewAnimationConfig]=this.__closure;return{opacity:withSpring(showStartStageView?1:0,viewAnimationConfig)};})" };
 let closure_15 = { code: "(function StageChannelCallNavigatorTsx2(){let[withSpring,showOverlay,viewAnimationConfig]=this.__closure;return{opacity:withSpring(showOverlay?1:0,viewAnimationConfig)};})" };
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { startStagePrompt: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_17 = createStyles.createStyles(obj2);
 const size = fn(2);

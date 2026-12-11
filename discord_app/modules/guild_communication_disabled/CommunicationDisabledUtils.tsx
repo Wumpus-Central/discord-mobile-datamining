@@ -1,6 +1,6 @@
-// === Module 5123: CommunicationDisabledUtils ===
+// === Module 5157: CommunicationDisabledUtils ===
 
-// Module 5123 (CommunicationDisabledUtils)
+// Module 5157 (CommunicationDisabledUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_communication_disabled/CommunicationDisabledUtils.tsx");

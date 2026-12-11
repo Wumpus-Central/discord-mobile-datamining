@@ -1,9 +1,9 @@
-// === Module 16484: ProfileEditNitroUpsellRow ===
+// === Module 16526: ProfileEditNitroUpsellRow ===
 
-// Module 16484 (ProfileEditNitroUpsellRow)
+// Module 16526 (ProfileEditNitroUpsellRow)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9978 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9981 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10013 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10016 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 20410: sendStageRequestToSpeakEphemeralMessage ===
+// === Module 20458: sendStageRequestToSpeakEphemeralMessage ===
 
-// Module 20410 (sendStageRequestToSpeakEphemeralMessage)
+// Module 20458 (sendStageRequestToSpeakEphemeralMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

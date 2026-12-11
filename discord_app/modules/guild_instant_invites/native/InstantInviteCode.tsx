@@ -1,17 +1,17 @@
-// === Module 10668: InstantInviteCode ===
+// === Module 10704: InstantInviteCode ===
 
-// Module 10668 (InstantInviteCode)
+// Module 10704 (InstantInviteCode)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import ClockIcon from "ClockIcon" /* 5943 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6715 */;
-import TextIcon2 from "TextIcon" /* 6765 */;
-import CountDownDefault from "CountDown" /* 10656 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useChannelName from "useChannelName" /* 5855 */;
+import ClockIcon from "ClockIcon" /* 5977 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6749 */;
+import TextIcon2 from "TextIcon" /* 6799 */;
+import CountDownDefault from "CountDown" /* 10692 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -60,10 +60,10 @@ class InstantInviteDetails {
   }
 }
 const View = fn(17).View;
-let closure_5 = fn(5057).createChannelRecordFromInvite;
+let closure_5 = fn(5091).createChannelRecordFromInvite;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { flex: { flex: 1 }, channel: { flex: 0 }, time: { color: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE } };
 const refs = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -75,12 +75,12 @@ export default function InstantInviteCode(invite) {
   const obj = { style: closure_10().flex, children: null };
   const memo = noop.useMemo(() => closure_5(invite.channel), items);
   const obj2 = { children: null };
-  const items1 = [closure_8(invite(5725).Text, { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code }), ];
+  const items1 = [closure_8(invite(5759).Text, { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code }), ];
   const obj3 = { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code };
   const tmp = closure_10();
   items1[1] = closure_8(InstantInviteDetails, { channel: memo, expiresAt: invite.getExpiresAt() });
   obj2.children = items1;
-  obj.children = closure_9(invite(5724).Stack, obj2);
+  obj.children = closure_9(invite(5758).Stack, obj2);
   return closure_8(View, obj);
 };
 export { InstantInviteDetails };

@@ -1,6 +1,6 @@
-// === Module 11514: MediaPlaybackFacts ===
+// === Module 11552: MediaPlaybackFacts ===
 
-// Module 11514 (MediaPlaybackFacts)
+// Module 11552 (MediaPlaybackFacts)
 import size from "module_2" /* 2 */;
 
 const map = new Map();

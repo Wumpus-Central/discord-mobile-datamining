@@ -1,10 +1,10 @@
-// === Module 8506: StageSpeakerSystemMessage ===
+// === Module 8542: StageSpeakerSystemMessage ===
 
-// Module 8506 (StageSpeakerSystemMessage)
+// Module 8542 (StageSpeakerSystemMessage)
 import util from "util" /* 1113 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8429 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8465 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/StageSpeakerSystemMessage.tsx");

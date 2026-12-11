@@ -1,16 +1,16 @@
-// === Module 14769: NameplateProductPreview ===
+// === Module 14813: NameplateProductPreview ===
 
-// Module 14769 (NameplateProductPreview)
+// Module 14813 (NameplateProductPreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import utils from "utils" /* 2115 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import LinearGradientDefault from "LinearGradient" /* 5752 */;
-import TableRow from "TableRow" /* 6817 */;
-import useShopProductItems from "useShopProductItems" /* 8675 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import LinearGradientDefault from "LinearGradient" /* 5786 */;
+import TableRow from "TableRow" /* 6851 */;
+import useShopProductItems from "useShopProductItems" /* 8711 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 
 require = fn;
 function NameplateUser(arg0) {
@@ -42,7 +42,7 @@ function NameplateUser(arg0) {
   }
   const items1 = [currentUser, tmp5Result, stateFromStores];
   const icon = noop.useMemo(() => {
-    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: null, "aria-hidden": null };
+    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: "/assets/design/components/Icon/native/redesign/generated/images", "aria-hidden": 24 };
     return timestampProducer(native.Avatar, obj);
   }, items1);
   return closure_6(currentUser(stateFromStores[20]).UserNameplateRow, { nameplate, icon, label, isPreviewRow: true });
@@ -62,7 +62,7 @@ function PlaceholderUser(end) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { container: { position: "relative", flex: 1, justifyContent: "center", overflow: "hidden" }, memberListContainer: { paddingHorizontal: nativeDefault.space.PX_16 }, memberListTitle: null, memberListGradient: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.memberListTitle = { paddingVertical: nativeDefault.space.PX_8 };

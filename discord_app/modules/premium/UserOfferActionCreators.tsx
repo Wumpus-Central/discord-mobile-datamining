@@ -1,13 +1,13 @@
-// === Module 8577: UserOfferActionCreators ===
+// === Module 8613: UserOfferActionCreators ===
 
-// Module 8577 (UserOfferActionCreators)
+// Module 8613 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8578 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6024 */;
-import UserOfferStore from "UserOfferStore" /* 6020 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8614 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6058 */;
+import UserOfferStore from "UserOfferStore" /* 6054 */;
 
 const require = globalThis.__r;
 
@@ -99,11 +99,11 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           offerId = closure_136_2.offerId;
           closure_136_6 = closure_136_2.paymentGatewayOverride;
           if (undefined !== closure_136_6) {
-            let tmp94 = closure_136_6;
+            let tmp96 = closure_136_6;
           } else {
-            tmp94 = closure_137_10();
+            tmp96 = closure_137_10();
           }
-          closure_136_7 = tmp94;
+          closure_136_7 = tmp96;
           if (null == closure_136_7) {
             if (null == offerId) {
               let obj13 = { allow_triggers: false };
@@ -183,7 +183,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
         if (null != closure_136_10) {
           fromServer = closure_137_5.createFromServer(closure_136_10);
         }
-        const obj19 = { type: "BILLING_USER_OFFER_FETCH_SUCCESS", userTrialOffer: fromServer, userDiscountOffer: null, shouldTriggerOffer: null };
+        const obj19 = { type: "BILLING_USER_OFFER_FETCH_SUCCESS", userTrialOffer: fromServer, userDiscountOffer: null, shouldTriggerOffer: null, offerCreated: null };
         let fromServer1 = null;
         if (null != closure_136_11) {
           fromServer1 = closure_137_4.createFromServer(closure_136_11);
@@ -195,16 +195,17 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           shouldTriggerOffer = null;
         }
         obj19.shouldTriggerOffer = shouldTriggerOffer;
+        obj19.offerCreated = true === closure_136_9.body.offer_created;
         closure_137_1(closure_137_2[6]).dispatch(obj19);
         c11 = 0;
         c13 = 3;
         return { value: true, done: true };
       }
-    } catch (tmp115) {
-      closure_10 = tmp115;
+    } catch (tmp117) {
+      closure_10 = tmp117;
       if (tmp4 === c11) {
         c13 = tmp2;
-        throw tmp115;
+        throw tmp117;
       } else {
         c12 = tmp;
       }
@@ -386,7 +387,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
       if (offer2 != null) {
         user_discount_offer = offer2.user_discount_offer;
       }
-      const obj2 = { type: "BILLING_USER_OFFER_TRIGGER_SUCCESS", triggerType, retryAfter: body.retry_after, triggerSuccess: body.trigger_success, userTrialOffer: null, userDiscountOffer: null };
+      const obj2 = { type: "BILLING_USER_OFFER_TRIGGER_SUCCESS", triggerType, retryAfter: body.retry_after, triggerSuccess: body.trigger_success, userTrialOffer: null, userDiscountOffer: null, offerCreated: null };
       let fromServer = null;
       if (null != user_trial_offer) {
         fromServer = UserTrialOfferRecord.createFromServer(user_trial_offer);
@@ -397,6 +398,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
         fromServer1 = UserDiscountOfferRecord.createFromServer(user_discount_offer);
       }
       obj2.userDiscountOffer = fromServer1;
+      obj2.offerCreated = true === body.offer_created;
       DispatcherDefault.dispatch(obj2);
     });
     obj4 = require("PlatformUtils");

@@ -1,43 +1,43 @@
-// === Module 12239: MobileGoLiveActionSheet ===
+// === Module 12282: MobileGoLiveActionSheet ===
 
-// Module 12239 (MobileGoLiveActionSheet)
+// Module 12282 (MobileGoLiveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import _modDef2617 from "module_2617" /* 2617 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5565 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import NativeViewDefault from "NativeView" /* 6671 */;
-import TableRadioRow from "TableRadioRow" /* 6909 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7301 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9942 */;
-import _modDef10025 from "module_10025" /* 10025 */;
-import StreamActionCreators from "StreamActionCreators" /* 11951 */;
-import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 12240 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 12245 */;
-import ImageSparkleIcon from "ImageSparkleIcon" /* 12247 */;
+import _modDef2619 from "module_2619" /* 2619 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5599 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import NativeViewDefault from "NativeView" /* 6705 */;
+import TableRadioRow from "TableRadioRow" /* 6943 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7335 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9977 */;
+import _modDef10060 from "module_10060" /* 10060 */;
+import StreamActionCreators from "StreamActionCreators" /* 11994 */;
+import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 12283 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12288 */;
+import ImageSparkleIcon from "ImageSparkleIcon" /* 12290 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5604 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5638 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const getStreamSettingsForPresetDefault = getStreamSettingsForPreset;
 
 require = fn;
-let ApplicationStreamPresets = fn(5510).ApplicationStreamPresets;
+let ApplicationStreamPresets = fn(5544).ApplicationStreamPresets;
 const ApplicationStreamStates = fn(1071).ApplicationStreamStates;
-const MediaEngineContextTypes = fn(5415).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5449).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { wrapper: { gap: nativeDefault.space.PX_24 }, header: { textAlign: "center" }, section: null, highQualityLabel: null };
 let obj3 = { gap: nativeDefault.space.PX_24 };
 obj.section = { marginHorizontal: nativeDefault.space.PX_16 };
@@ -184,22 +184,22 @@ export default noop.memo(function MobileGoLiveActionSheet() {
           const maxSettingsForPreset2 = getStreamSettingsForPreset.getMaxSettingsForPreset(ApplicationStreamPresets.PRESET_MOBILE_HIGH_QUALITY);
           const obj5 = { icon: gesture(MobilePhoneIcon.MobilePhoneIcon, {}), label: null, subLabel: null };
           const intl = util.intl;
-          obj5.label = intl.string(_modDef2617["2qmQ8N"]);
+          obj5.label = intl.string(_modDef2619["2qmQ8N"]);
           let str = "";
           let str2 = "";
           if (null != maxSettingsForPreset) {
             const intl2 = util.intl;
-            str2 = intl2.formatToPlainString(_modDef2617.ibH7vy, maxSettingsForPreset);
+            str2 = intl2.formatToPlainString(_modDef2619.ibH7vy, maxSettingsForPreset);
           }
           const obj6 = { [closure_2_11.PRESET_MOBILE_DEFAULT]: obj5 };
           obj5.subLabel = str2;
           const obj7 = { icon: gesture(SpeedometerIcon.SpeedometerIcon, {}), label: null, subLabel: null };
           const intl3 = util.intl;
-          obj7.label = intl3.string(_modDef2617["5eO4/m"]);
+          obj7.label = intl3.string(_modDef2619["5eO4/m"]);
           let formatToPlainStringResult = str;
           if (null != maxSettingsForPreset1) {
             const intl4 = util.intl;
-            formatToPlainStringResult = intl4.formatToPlainString(_modDef2617.fN0UQY, maxSettingsForPreset1);
+            formatToPlainStringResult = intl4.formatToPlainString(_modDef2619.fN0UQY, maxSettingsForPreset1);
           }
           obj7.subLabel = formatToPlainStringResult;
           obj6[ApplicationStreamPresets.PRESET_MOBILE_PERFORMANCE] = obj7;
@@ -208,15 +208,15 @@ export default noop.memo(function MobileGoLiveActionSheet() {
           const obj4 = { value };
           const obj10 = { variant: "body-md/semibold", color: "text-strong", children: null };
           const intl5 = util.intl;
-          obj10.children = intl5.string(_modDef2617.nMcXo1);
+          obj10.children = intl5.string(_modDef2619.nMcXo1);
           items = [gesture(Text_Text.Text, obj10), ];
           const tmp8Result = NativeViewDefault;
-          items[1] = gesture(BaseIconImage.BaseIconImage, { source: _modDef10025, size: "xs" });
+          items[1] = gesture(BaseIconImage.BaseIconImage, { source: _modDef10060, size: "xs" });
           obj9.children = items;
           obj8.label = colors(tmp8Result, obj9);
           if (null != maxSettingsForPreset2) {
             const intl6 = util.intl;
-            str = intl6.formatToPlainString(_modDef2617.q4gYBi, maxSettingsForPreset2);
+            str = intl6.formatToPlainString(_modDef2619.q4gYBi, maxSettingsForPreset2);
           }
           obj8.subLabel = str;
           obj6[ApplicationStreamPresets.PRESET_MOBILE_HIGH_QUALITY] = obj8;
@@ -312,5 +312,5 @@ export function showMobileGoLiveActionSheet(location_stack) {
   const obj = ActionSheetActionCreatorsDefault;
   obj2.impressionName = discord_common_AnalyticsUtils.ImpressionNames.MOBILE_GO_LIVE_ACTION_SHEET;
   obj2.impressionProperties = { location_stack };
-  obj.openLazy(asyncRequireImpl(12239, dependencyMap.paths), MobileGoLiveActionSheet, obj2);
+  obj.openLazy(asyncRequireImpl(12282, dependencyMap.paths), MobileGoLiveActionSheet, obj2);
 }

@@ -1,6 +1,6 @@
-// === Module 6713: MarkupSubtextRule ===
+// === Module 6747: MarkupSubtextRule ===
 
-// Module 6713 (MarkupSubtextRule)
+// Module 6747 (MarkupSubtextRule)
 import _mod2074 from "module_2074" /* 2074 */;
 import size from "module_2" /* 2 */;
 

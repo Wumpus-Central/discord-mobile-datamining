@@ -1,9 +1,9 @@
-// === Module 16998: FiltersHorizontalIcon ===
+// === Module 17043: FiltersHorizontalIcon ===
 
-// Module 16998 (FiltersHorizontalIcon)
+// Module 17043 (FiltersHorizontalIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod16999 from "module_16999" /* 16999 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod17044 from "module_17044" /* 17044 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FiltersHorizontalIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod16999, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17044, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

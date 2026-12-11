@@ -1,8 +1,8 @@
-// === Module 10580: useDiscoverableApplicationStream ===
+// === Module 10616: useDiscoverableApplicationStream ===
 
-// Module 10580 (useDiscoverableApplicationStream)
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+// Module 10616 (useDiscoverableApplicationStream)
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 
 const require = globalThis.__r;
 

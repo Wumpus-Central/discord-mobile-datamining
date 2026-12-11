@@ -1,6 +1,6 @@
-// === Module 15141: matchesGroupDMRecipients ===
+// === Module 15185: matchesGroupDMRecipients ===
 
-// Module 15141 (matchesGroupDMRecipients)
+// Module 15185 (matchesGroupDMRecipients)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/autocompleter/matchesGroupDMRecipients.tsx");

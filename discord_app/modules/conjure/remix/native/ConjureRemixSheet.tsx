@@ -1,19 +1,19 @@
-// === Module 10769: ConjureRemixSheet ===
+// === Module 10806: ConjureRemixSheet ===
 
-// Module 10769 (ConjureRemixSheet)
+// Module 10806 (ConjureRemixSheet)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5634 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import AppsIcon from "AppsIcon" /* 6791 */;
-import TableRowIcon from "TableRowIcon" /* 6829 */;
-import ConjureRemix from "ConjureRemix" /* 10771 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10774 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10786 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5668 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import AppsIcon from "AppsIcon" /* 6825 */;
+import TableRowIcon from "TableRowIcon" /* 6863 */;
+import ConjureRemix from "ConjureRemix" /* 10808 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10811 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10823 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 const require = globalThis.__r;
 
@@ -23,7 +23,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const ConjureRemixSheet = "ConjureRemixSheet";
 const ConjureRemixServerSheet = "ConjureRemixServerSheet";
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_12 = createStyles.createStyles((arg0) => {
   const obj = { list: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 }, footer: null, footerBody: null, permissions: null, permissionsScreen: null };
   const obj2 = { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 };
@@ -116,12 +116,12 @@ export default function ConjureRemixSheet(project) {
   const items3 = [memo];
   const effect = obj.useEffect(() => () => memo.dismiss(), items3);
   const intl = tmp16(tmp2[14]).intl;
-  const stringResult = intl.string(require("module_4345")["maL0+X"]);
+  const stringResult = intl.string(require("module_4379")["maL0+X"]);
   c14 = stringResult;
   const intl2 = tmp16(tmp2[14]).intl;
   stringResult1 = intl2.string(tmp(tmp2[15])["0Vceid"]);
   const intl3 = tmp16(tmp2[14]).intl;
-  const stringResult2 = intl3.string(require("module_4345")["pgbZu+"]);
+  const stringResult2 = intl3.string(require("module_4379")["pgbZu+"]);
   id = undefined;
   if (destinationGuild != null) {
     id = destinationGuild.id;
@@ -364,9 +364,9 @@ export default function ConjureRemixSheet(project) {
   let obj4 = { startExpanded: true, keyboardShouldPersistTaps: "handled", header: null, footer: null, children: null };
   let obj5 = { title: null, subtitle: null };
   const intl6 = tmp16(tmp2[14]).intl;
-  obj5.title = intl6.formatToPlainString(require("module_4345").vU1gB6, { projectName: project.name });
+  obj5.title = intl6.formatToPlainString(require("module_4379").vU1gB6, { projectName: project.name });
   const intl7 = tmp16(tmp2[14]).intl;
-  obj5.subtitle = intl7.string(require("module_4345").PrV2rD);
+  obj5.subtitle = intl7.string(require("module_4379").PrV2rD);
   obj4.header = closure_8(require("BottomSheetTitleHeader").BottomSheetTitleHeader, obj5);
   let obj7 = { style: tmp23Result.footer, ref, onLayout, children: null };
   const obj8 = { bottom: true, style: tmp23Result.footerBody, children: null };
@@ -511,7 +511,7 @@ export default function ConjureRemixSheet(project) {
     items10[2] = tmp42(tmp16(tmp2[39]).TableRadioGroup, obj29);
     obj23.children = items10;
   }
-  const obj34 = { variant: "primary", size: "md", text: intl5.string(require("module_4345").XWgAfc), loading: tmp8, disabled: null, onPress: null };
+  const obj34 = { variant: "primary", size: "md", text: intl5.string(require("module_4379").XWgAfc), loading: tmp8, disabled: null, onPress: null };
   let tmp47 = !tmp33;
   if (tmp33) {
     tmp47 = loading;

@@ -1,18 +1,18 @@
-// === Module 13262: SearchQueryStore ===
+// === Module 13305: SearchQueryStore ===
 
-// Module 13262 (SearchQueryStore)
+// Module 13305 (SearchQueryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SearchUtils from "SearchUtils" /* 13255 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13263 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import SearchUtils from "SearchUtils" /* 13298 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13306 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const SearchConstants = fn(9059);
+const SearchConstants = fn(9095);
 ({ EMPTY_SEARCH_QUERY_STRING: closure_6, SearchQueryTagTypes: metroImportDefault } = SearchConstants);
-const SearchFilterAddLocations = fn(9058).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9094).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ SearchTokenTypes: closure_9, SearchTypes: closure_10 } = Constants);
 const prototype = function SearchQueryStateManager(type) {
@@ -173,8 +173,8 @@ const prototype = function SearchQueryStateManager(type) {
   } else {
     let channelName;
     if (null != channel) {
-      channelName = obj(5821).computeChannelName(channel, UserStore, RelationshipStore);
-      const obj2 = obj(5821);
+      channelName = obj(5855).computeChannelName(channel, UserStore, RelationshipStore);
+      const obj2 = obj(5855);
     }
     if (null == channelName) {
       let items1 = [];
@@ -183,11 +183,11 @@ const prototype = function SearchQueryStateManager(type) {
       const intl = obj(1113).intl;
       const stringResult = intl.string(obj(1113).t.WNpFHa);
       let _HermesInternal = HermesInternal;
-      obj3.text = "" + stringResult + ": " + obj(13255).quoteChannelName(channelName);
+      obj3.text = "" + stringResult + ": " + obj(13298).quoteChannelName(channelName);
       obj3.channelId = type.channelId;
       obj3.location = SearchFilterAddLocations.CLIENT_AUTO_ADD;
       items1 = [obj3];
-      const obj4 = obj(13255);
+      const obj4 = obj(13298);
     }
     items = items1;
   }

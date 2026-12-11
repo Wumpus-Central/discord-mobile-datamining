@@ -1,8 +1,8 @@
-// === Module 13459: useHasAllocateBoostPermission ===
+// === Module 13502: useHasAllocateBoostPermission ===
 
-// Module 13459 (useHasAllocateBoostPermission)
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+// Module 13502 (useHasAllocateBoostPermission)
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 
 const require = globalThis.__r;
 

@@ -1,10 +1,10 @@
-// === Module 18234: AddFriendsScreenUtils ===
+// === Module 18279: AddFriendsScreenUtils ===
 
-// Module 18234 (AddFriendsScreenUtils)
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7974 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10573 */;
+// Module 18279 (AddFriendsScreenUtils)
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8010 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10609 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 
 const require = fn;
 let closure_7 = async function _sendWave(arg0) {
@@ -83,7 +83,7 @@ let closure_7 = async function _sendWave(arg0) {
   return value;
 };
 const AnalyticsSections = fn(1071).AnalyticsSections;
-const MessageSendLocation = fn(5209).MessageSendLocation;
+const MessageSendLocation = fn(5243).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/friends/components/AddFriendsScreenUtils.tsx");
 

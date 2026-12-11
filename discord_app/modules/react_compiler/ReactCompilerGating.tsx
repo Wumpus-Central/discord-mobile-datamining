@@ -1,6 +1,6 @@
-// === Module 16016: ReactCompilerGating ===
+// === Module 16058: ReactCompilerGating ===
 
-// Module 16016 (ReactCompilerGating)
+// Module 16058 (ReactCompilerGating)
 import size from "module_2" /* 2 */;
 
 let c0 = false;

@@ -1,19 +1,19 @@
-// === Module 19897: VoiceOrStageChannel ===
+// === Module 19944: VoiceOrStageChannel ===
 
-// Module 19897 (VoiceOrStageChannel)
-import StageChannelParticipants from "StageChannelParticipants" /* 6047 */;
-import transitionToGuild from "transitionToGuild" /* 8960 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10629 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10904 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 13789 */;
-import useStageChannelSpeakerVoiceStates from "useStageChannelSpeakerVoiceStates" /* 18428 */;
+// Module 19944 (VoiceOrStageChannel)
+import StageChannelParticipants from "StageChannelParticipants" /* 6081 */;
+import transitionToGuild from "transitionToGuild" /* 8996 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10665 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10941 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 13829 */;
+import useStageChannelSpeakerVoiceStates from "useStageChannelSpeakerVoiceStates" /* 18473 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6043 */;
-import StageInstanceStore from "StageInstanceStore" /* 5058 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6077 */;
+import StageInstanceStore from "StageInstanceStore" /* 5092 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5414 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5448 */;
 
 require = fn;
 function handleVoiceOrStageChannelConnectPress() {
@@ -79,10 +79,10 @@ let closure_17 = async function _handleVoiceOrStageChannelConnectPress(arg0) {
 const View = fn(17).View;
 const Routes = fn(1071).Routes;
 const getThemedRippleConfig = fn(1192).getThemedRippleConfig;
-const StaticChannelRoute = fn(5060).StaticChannelRoute;
+const StaticChannelRoute = fn(5094).StaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_18 = createStyles.createStyles(() => ({ voiceUsers: { display: "flex", flexDirection: "row", paddingRight: 16, marginTop: -2 }, pressable: { flex: 1 } }));
 let closure_19 = [];
 let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
@@ -97,20 +97,20 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
     speakerVoiceStates = closure_19;
   }
   ({ id, guild_id } = channel);
-  const tmp3 = subtitle(6013)();
-  const tmp4 = subtitle(9054)();
-  const tmp6 = closure_18(tmp4, channel(5211).isThemeLight(tmp3));
-  const tmp7 = subtitle(19489)();
-  let obj = channel(5211);
-  const isConnectedToVoiceChannel = channel(9876).useIsConnectedToVoiceChannel(channel);
-  let obj2 = channel(9876);
-  const baseChannelUnreadBadgeState = channel(18608).useBaseChannelUnreadBadgeState(channel, !isConnectedToVoiceChannel);
+  const tmp3 = subtitle(6047)();
+  const tmp4 = subtitle(9090)();
+  const tmp6 = closure_18(tmp4, channel(5245).isThemeLight(tmp3));
+  const tmp7 = subtitle(19536)();
+  let obj = channel(5245);
+  const isConnectedToVoiceChannel = channel(9911).useIsConnectedToVoiceChannel(channel);
+  let obj2 = channel(9911);
+  const baseChannelUnreadBadgeState = channel(18653).useBaseChannelUnreadBadgeState(channel, !isConnectedToVoiceChannel);
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
-  let obj3 = channel(18608);
+  let obj3 = channel(18653);
   items = [UserGuildSettingsStore];
   const stateFromStores = channel(504).useStateFromStores(items, () => UserGuildSettingsStore.resolveUnreadSetting(channel));
   let obj4 = channel(504);
-  const stageParticipantsCount = channel(6053).useStageParticipantsCount(channel.id, channel(6047).StageChannelParticipantNamedIndex.AUDIENCE);
+  const stageParticipantsCount = channel(6087).useStageParticipantsCount(channel.id, channel(6081).StageChannelParticipantNamedIndex.AUDIENCE);
   let userLimit = stageParticipantsCount + voiceStates.length;
   closure_129_0 = channel;
   closure_130_0 = asyncGeneratorStep(async (arg0) => {
@@ -207,10 +207,10 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   }, items1);
   const items2 = [channel.id];
   obj7.onLongPress = noop.useCallback(() => openChannelLongPressActionSheet.openChannelLongPressActionSheet(channel.id), items2);
-  const arr5 = subtitle(12970)(channel);
-  const obj5 = channel(6053);
-  const channelAccessibilityProps = channel(19488).getChannelAccessibilityProps({ channel, unread, mentionCount, voiceStates, embeddedActivitiesCount: arr5.length });
-  const obj8 = channel(19488);
+  const arr5 = subtitle(13013)(channel);
+  const obj5 = channel(6087);
+  const channelAccessibilityProps = channel(19535).getChannelAccessibilityProps({ channel, unread, mentionCount, voiceStates, embeddedActivitiesCount: arr5.length });
+  const obj8 = channel(19535);
   const obj9 = { channel, unread, mentionCount, voiceStates, embeddedActivitiesCount: arr5.length };
   const items3 = [StageInstanceStore];
   const items4 = [channel.id];
@@ -218,21 +218,21 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   if (stateFromStores1 != null) {
     let topic = stateFromStores1.topic;
   }
-  const tmp15 = subtitle(5821)(channel, false);
+  const tmp15 = subtitle(5855)(channel, false);
   let arr8 = voiceStates;
   if (channel.isGuildStageVoice()) {
     arr8 = speakerVoiceStates;
   }
   const mapped = arr8.map((user) => user.user);
-  const tmp17 = subtitle(19892)();
+  const tmp17 = subtitle(19939)();
   const obj10 = channel(504);
-  const fontScale = channel(5746).useFontScale();
-  const tmp5Result = channel(5746);
+  const fontScale = channel(5780).useFontScale();
+  const tmp5Result = channel(5780);
   const items5 = [LocaleStore];
   const stateFromStores2 = channel(504).useStateFromStores(items5, () => locale.locale);
   const tmp5Result3 = channel(504);
   const items6 = [isConnectedToVoiceChannel, subtitle];
-  ({ isSubscriptionGated, needSubscriptionToAccess } = subtitle(6698)(channel.id));
+  ({ isSubscriptionGated, needSubscriptionToAccess } = subtitle(6732)(channel.id));
   const effect = noop.useEffect(() => {
     let tmp2 = null != subtitle && typeof subtitle !== "string";
     if (tmp2) {
@@ -243,7 +243,7 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
       messagePreviewASTCache.del(subtitle.text);
     }
   }, items6);
-  const tmp20 = subtitle(6698)(channel.id);
+  const tmp20 = subtitle(6732)(channel.id);
   const items7 = [tmp6.pressable, ];
   let num = 0;
   if (voiceStates.length > 0) {
@@ -255,12 +255,12 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   if (!channel.isGuildStageVoice()) {
     const merged1 = Object.assign(channelAccessibilityProps);
     const obj12 = { channel, subtitle: null, unread: null, resolvedUnreadSetting: null, mentionCount: null, mentionBadge: null, live: null, end: null, connected: null, fontScale: null, isSubscriptionGated: null, needSubscriptionToAccess: null, showGuildBadgeIcon: true };
-    const tmpResult2 = tmp(19488);
+    const tmpResult2 = tmp(19535);
     if (topic == null) {
       topic = subtitle;
     }
     const obj13 = { subtitle: topic, channelId: id, guildId: guild_id, connected: isConnectedToVoiceChannel };
-    obj12.subtitle = tmp5(19894).renderChannelSubtitle(obj13);
+    obj12.subtitle = tmp5(19941).renderChannelSubtitle(obj13);
     if (!unread) {
       unread = mentionCount > 0;
     }
@@ -268,16 +268,16 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
     obj12.resolvedUnreadSetting = stateFromStores;
     obj12.mentionCount = mentionCount;
     const obj14 = { mentionCount, locale: stateFromStores2 };
-    obj12.mentionBadge = tmp(19890)(obj14);
+    obj12.mentionBadge = tmp(19937)(obj14);
     obj12.live = null != stateFromStores1;
     if (arr5.length > 0) {
       const obj15 = { embeddedApps: arr5, size: tmp7.joinVoiceButton.icon.gameSize };
-      let tmp32 = closure_14(tmp(18422), obj15);
+      let tmp32 = closure_14(tmp(18467), obj15);
       let tmp31 = closure_14;
     } else {
       tmp31 = closure_14;
       const obj16 = { channel, voiceStates };
-      tmp32 = closure_14(tmp5(13199).VocalChannelJoinButton, obj16);
+      tmp32 = closure_14(tmp5(13242).VocalChannelJoinButton, obj16);
     }
     obj12.end = tmp32;
     obj12.connected = isConnectedToVoiceChannel;
@@ -291,12 +291,12 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
       const items9 = [tmp6.voiceUsers, tmp7.voiceUsers.margin];
       obj17.style = items9;
       const obj18 = { users: mapped, max: 5, guildId: channel.guild_id, audienceCount: stageParticipantsCount };
-      obj17.children = tmp31(tmp(19898), obj18);
+      obj17.children = tmp31(tmp(19945), obj18);
       tmp31Result = tmp31(View, obj17);
     }
     items8[1] = tmp31Result;
     obj11.children = items8;
-    return tmpResult(closure_15(tmp5(6826).PressableHighlight, obj11));
+    return tmpResult(closure_15(tmp5(6860).PressableHighlight, obj11));
   } else {
     const intl = tmp5(1113).intl;
     const obj19 = { channelName: tmp15 };
@@ -317,7 +317,7 @@ let closure_20 = noop.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
     obj22.limit = userLimit;
     formatToPlainStringResult = intl2.formatToPlainString(tmp5(1113).t.rhh6Ev, obj22);
   }
-  tmpResult = subtitle(19888);
+  tmpResult = subtitle(19935);
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/launchpad/native/shared/VoiceOrStageChannel.tsx");

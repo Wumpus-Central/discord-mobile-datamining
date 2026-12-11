@@ -1,9 +1,9 @@
-// === Module 12324: openConjureMakeYourOwn ===
+// === Module 12367: openConjureMakeYourOwn ===
 
-// Module 12324 (openConjureMakeYourOwn)
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10784 */;
-import conjureMakeYourOwnServerIdDefault from "conjureMakeYourOwnServerId" /* 12325 */;
-import openConjureProject from "openConjureProject" /* 12326 */;
+// Module 12367 (openConjureMakeYourOwn)
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10821 */;
+import conjureMakeYourOwnServerIdDefault from "conjureMakeYourOwnServerId" /* 12368 */;
+import openConjureProject from "openConjureProject" /* 12369 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/create/native/openConjureMakeYourOwn.tsx");

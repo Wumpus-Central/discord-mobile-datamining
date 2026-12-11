@@ -1,9 +1,9 @@
-// === Module 10831: PinIcon ===
+// === Module 10868: PinIcon ===
 
-// Module 10831 (PinIcon)
+// Module 10868 (PinIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod10832 from "module_10832" /* 10832 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod10869 from "module_10869" /* 10869 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function PinIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10832, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10869, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

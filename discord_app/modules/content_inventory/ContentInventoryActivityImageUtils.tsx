@@ -1,22 +1,22 @@
-// === Module 15719: ContentInventoryActivityImageUtils ===
+// === Module 15761: ContentInventoryActivityImageUtils ===
 
-// Module 15719 (ContentInventoryActivityImageUtils)
+// Module 15761 (ContentInventoryActivityImageUtils)
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Constants2 from "Constants" /* 2150 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5588 */;
-import PlatformsDefault from "Platforms" /* 7438 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7633 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7759 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8762 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8765 */;
-import useGame from "useGame" /* 9327 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10595 */;
-import isOnXboxDefault from "isOnXbox" /* 15651 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15720 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 15725 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5622 */;
+import PlatformsDefault from "Platforms" /* 7472 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7667 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7793 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8798 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8801 */;
+import useGame from "useGame" /* 9363 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10631 */;
+import isOnXboxDefault from "isOnXbox" /* 15695 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15762 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15767 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

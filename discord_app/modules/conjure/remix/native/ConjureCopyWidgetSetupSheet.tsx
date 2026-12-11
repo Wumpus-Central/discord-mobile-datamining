@@ -1,15 +1,15 @@
-// === Module 10822: ConjureCopyWidgetSetupSheet ===
+// === Module 10859: ConjureCopyWidgetSetupSheet ===
 
-// Module 10822 (ConjureCopyWidgetSetupSheet)
+// Module 10859 (ConjureCopyWidgetSetupSheet)
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5634 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6662 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7612 */;
-import ActionSheetContextDefault from "ActionSheetContext" /* 7616 */;
-import ActionSheet from "ActionSheet" /* 7669 */;
-import useConjureCopyWidgetSetupDefault from "useConjureCopyWidgetSetup" /* 10787 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5668 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6696 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7646 */;
+import ActionSheetContextDefault from "ActionSheetContext" /* 7650 */;
+import ActionSheet from "ActionSheet" /* 7703 */;
+import useConjureCopyWidgetSetupDefault from "useConjureCopyWidgetSetup" /* 10824 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -48,7 +48,7 @@ class ConjureCopyWidgetSetupSheet {
     return jsx(closure_0(tmp2[8]).ActionSheet, obj);
   }
 }
-const UserProfileSections = fn(8738).UserProfileSections;
+const UserProfileSections = fn(8774).UserProfileSections;
 const jsx = fn(21).jsx;
 const ConjureCopyWidgetSetupSheet = "ConjureCopyWidgetSetupSheet";
 const size = fn(2);

@@ -1,12 +1,12 @@
-// === Module 18051: GuildSettingActivityJoining ===
+// === Module 18096: GuildSettingActivityJoining ===
 
-// Module 18051 (GuildSettingActivityJoining)
+// Module 18096 (GuildSettingActivityJoining)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7325 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18037 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import UserSettings from "UserSettings" /* 5062 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7359 */;
+import SettingsConstants from "SettingsConstants" /* 8475 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18082 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
 import size from "module_2" /* 2 */;
 
 ({ getSelectedGuildId: c2, useUserSafetySettingsSelectedGuildStore: c3 } = UserSettingsSafetySelectedGuildStore);

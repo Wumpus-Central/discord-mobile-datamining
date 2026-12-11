@@ -1,6 +1,6 @@
-// === Module 11823: PresenceSubscriptionsActionCreators ===
+// === Module 11861: PresenceSubscriptionsActionCreators ===
 
-// Module 11823 (PresenceSubscriptionsActionCreators)
+// Module 11861 (PresenceSubscriptionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

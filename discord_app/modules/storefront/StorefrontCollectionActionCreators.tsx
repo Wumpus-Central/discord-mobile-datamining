@@ -1,17 +1,73 @@
-// === Module 9534: StorefrontCollectionActionCreators ===
+// === Module 9569: StorefrontCollectionActionCreators ===
 
-// Module 9534 (StorefrontCollectionActionCreators)
+// Module 9569 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StoreUtils from "StoreUtils" /* 5955 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9530 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9533 */;
+import StoreUtils from "StoreUtils" /* 5989 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9565 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9568 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8727 */;
-import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8323 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8763 */;
+import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8359 */;
 
 require = fn;
-let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {
+function fetchCollectionsWithProducts() {
+  const self = this;
+  const apply = closure_9.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+let closure_9 = async function _fetchCollectionsWithProducts() {
+  closure_3 = tmp3;
+  closure_2 = tmp2;
+  ({ collectionIds: closure_130_0, includeUnpublishedProducts } = _require);
+  if (includeUnpublishedProducts === undefined) {
+    includeUnpublishedProducts = false;
+  }
+  closure_130_1 = includeUnpublishedProducts;
+  let flag = _require.includeUnpublishedCollections;
+  if (flag === undefined) {
+    flag = false;
+  }
+  closure_130_2 = flag;
+  let flag2 = _require.ignoreCache;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
+  closure_130_3 = flag2;
+  let flag3 = _require.includePricing;
+  if (flag3 === undefined) {
+    flag3 = false;
+  }
+  closure_130_4 = flag3;
+  let storefrontNativeStoreQuery = closure_1;
+  if (closure_1 === undefined) {
+    storefrontNativeStoreQuery = getStorefrontNativeStoreQuery.getStorefrontNativeStoreQuery();
+    getStorefrontNativeStoreQuery;
+  }
+  closure_130_5 = storefrontNativeStoreQuery;
+  await "formatToPlainString";
+  const request = { url: closure_131_7.STOREFRONT_COLLECTIONS_WITH_PRODUCTS, query: null, rejectWithError: true };
+  const obj6 = {};
+  const merged = Object.assign(closure_130_5);
+  obj6.collection_ids = closure_130_0;
+  obj6.locale = closure_131_4.locale;
+  obj6.with_bundled_skus = true;
+  obj6.include_pricing = closure_130_4;
+  obj6.include_google_sku_ids = true;
+  obj6.include_unpublished_products = closure_130_1;
+  obj6.include_unpublished_collections = closure_130_2;
+  obj6.ignore_cache = closure_130_3;
+  request.query = obj6;
+  await closure_131_0(closure_131_2[6]).httpGetWithCountryCodeQuery(request);
+  const collections = value.body.collections;
+  return collections.map(closure_131_6.fromServer);
+};
+let closure_10 = async function _maybeFetchCollectionsWithProducts(arg0) {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -19,8 +75,8 @@ let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {
     if (arg0 === 1) {
       throw value;
     } else if (arg0 === 2) {
-      let obj3 = { value, done: true };
-      return obj3;
+      let obj2 = { value, done: true };
+      return obj2;
     } else {
       return { value: "JSON", done: null };
     }
@@ -33,8 +89,8 @@ let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c7 = 3;
-          const obj5 = { value, done: true };
-          return obj5;
+          let obj3 = { value, done: true };
+          return obj3;
         } else {
           closure_3 = tmp3;
           closure_2 = tmp7;
@@ -64,11 +120,11 @@ let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {
             flag3 = false;
           }
           closure_130_4 = flag3;
-          let obj7 = closure_1;
+          let obj5 = closure_1;
           if (closure_1 === undefined) {
-            obj7 = {};
+            obj5 = {};
           }
-          let flag4 = obj7.retryAfterError;
+          let flag4 = obj5.retryAfterError;
           if (flag4 === undefined) {
             flag4 = false;
           }
@@ -88,11 +144,11 @@ let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
+            const obj7 = { value, done: true };
+            return obj7;
           } else {
             storefrontNativeStoreQuery = closure_131_0(closure_131_2[5]).getStorefrontNativeStoreQuery();
-            const obj16 = closure_131_0(closure_131_2[5]);
+            const obj14 = closure_131_0(closure_131_2[5]);
             storefrontPricingKey = closure_131_0(closure_131_2[5]).getStorefrontPricingKey(storefrontNativeStoreQuery);
             closure_130_8 = closure_130_0.filter((item) => {
               if (Boolean(item)) {
@@ -116,8 +172,8 @@ let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {
                   let shouldRefetchEntryResult = !tmp6;
                   if (tmp6) {
                     const obj3 = { fetchState, fetchedAt: obj.getFetchedAt(item), needsPricing, hasPricingCoverage: obj.hasPricingCoverage(item) };
-                    shouldRefetchEntryResult = closure_0(dependencyMap[6]).shouldRefetchEntry(obj3);
-                    const obj2 = closure_0(dependencyMap[6]);
+                    shouldRefetchEntryResult = closure_0(dependencyMap[7]).shouldRefetchEntry(obj3);
+                    const obj2 = closure_0(dependencyMap[7]);
                   }
                   tmp4 = shouldRefetchEntryResult;
                 }
@@ -128,63 +184,47 @@ let closure_8 = async function _maybeFetchCollectionsWithProducts(arg0) {
             });
             if (0 !== closure_130_8.length) {
               c5 = 1;
-              const obj9 = { type: "STOREFRONT_COLLECTIONS_WITH_PRODUCTS_FETCH", collectionIds: closure_130_8, includePricing: closure_130_4 };
-              closure_131_1(closure_131_2[7]).dispatch(obj9);
-              const obj4 = closure_131_1(closure_131_2[7]);
-              const request = { url: closure_131_7.STOREFRONT_COLLECTIONS_WITH_PRODUCTS, query: null, rejectWithError: true };
-              const obj10 = {};
-              const merged = Object.assign(storefrontNativeStoreQuery);
-              obj10.collection_ids = closure_130_8;
-              obj10.locale = closure_131_4.locale;
-              obj10.with_bundled_skus = true;
-              obj10.include_pricing = closure_130_4;
-              obj10.include_google_sku_ids = true;
-              obj10.include_unpublished_products = closure_130_1;
-              obj10.include_unpublished_collections = closure_130_2;
-              obj10.ignore_cache = closure_130_3;
-              request.query = obj10;
+              const obj8 = { type: "STOREFRONT_COLLECTIONS_WITH_PRODUCTS_FETCH", collectionIds: closure_130_8, includePricing: closure_130_4 };
+              closure_131_1(closure_131_2[8]).dispatch(obj8);
+              const obj9 = { collectionIds: closure_130_8, includeUnpublishedProducts: closure_130_1, includeUnpublishedCollections: closure_130_2, ignoreCache: closure_130_3, includePricing: closure_130_4 };
               c6 = 3;
               c7 = 1;
-              const obj11 = { value: closure_131_0(closure_131_2[8]).httpGetWithCountryCodeQuery(request), done: false };
-              return obj11;
+              const obj10 = { value: closure_131_8(obj9, storefrontNativeStoreQuery), done: false };
+              return obj10;
             }
-            const obj17 = closure_131_0(closure_131_2[5]);
+            const obj15 = closure_131_0(closure_131_2[5]);
           }
         } else {
           if (2 === tmp7) {
             c5 = 0;
             closure_130_10 = needsPricing;
-            const obj12 = { type: "STOREFRONT_COLLECTIONS_WITH_PRODUCTS_FETCH_FAILURE", collectionIds: closure_130_8, apiError: null };
-            const tmp20 = new closure_131_1(closure_131_2[9])(closure_130_10);
-            obj12.apiError = tmp20;
-            closure_131_1(closure_131_2[7]).dispatch(obj12);
-            let obj2 = closure_131_1(closure_131_2[7]);
+            const obj11 = { type: "STOREFRONT_COLLECTIONS_WITH_PRODUCTS_FETCH_FAILURE", collectionIds: closure_130_8, apiError: null };
+            const tmp29 = new closure_131_1(closure_131_2[9])(closure_130_10);
+            obj11.apiError = tmp29;
+            closure_131_1(closure_131_2[8]).dispatch(obj11);
+            const obj4 = closure_131_1(closure_131_2[8]);
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
           } else if (arg0 !== 2) {
             closure_130_9 = value;
-            const obj13 = { type: "STOREFRONT_COLLECTIONS_WITH_PRODUCTS_FETCH_SUCCESS", collectionIds: closure_130_8, collections: null, includePricing: null, pricingKey: null };
-            const collections = closure_130_9.body.collections;
-            obj13.collections = collections.map(closure_131_6.fromServer);
-            obj13.includePricing = closure_130_4;
-            obj13.pricingKey = storefrontPricingKey;
-            closure_131_1(closure_131_2[7]).dispatch(obj13);
+            const obj12 = { type: "STOREFRONT_COLLECTIONS_WITH_PRODUCTS_FETCH_SUCCESS", collectionIds: closure_130_8, collections: closure_130_9, includePricing: closure_130_4, pricingKey: storefrontPricingKey };
+            closure_131_1(closure_131_2[8]).dispatch(obj12);
             c5 = 0;
-            const obj14 = closure_131_1(closure_131_2[7]);
+            const obj = closure_131_1(closure_131_2[8]);
           }
           c5 = 0;
           c7 = 3;
-          const obj = { value, done: true };
-          return obj;
+          const obj13 = { value, done: true };
+          return obj13;
         }
         c7 = 3;
       }
-    } catch (tmp42) {
-      needsPricing = tmp42;
+    } catch (tmp46) {
+      needsPricing = tmp46;
       if (tmp4 === c5) {
         c7 = tmp2;
-        throw tmp42;
+        throw tmp46;
       } else {
         c6 = tmp;
       }
@@ -230,7 +270,7 @@ function getCollectionPageKey(includeUnpublishedProducts) {
   }
   return "" + "" + applicationId + ":" + useShopOrdering + ":" + flag + ":" + flag2 + ":" + storefrontPricingKey + ":" + includeUnpublishedProducts.offset + ":" + includeUnpublishedProducts.limit;
 }
-let closure_11 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
+let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -333,8 +373,8 @@ let closure_11 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
               storefrontNativeStoreQuery = closure_131_0(closure_131_2[5]).getStorefrontNativeStoreQuery();
               const obj4 = closure_131_0(closure_131_2[5]);
               storefrontPricingKey = closure_131_0(closure_131_2[5]).getStorefrontPricingKey(storefrontNativeStoreQuery);
-              closure_130_15 = closure_131_10(closure_130_0, storefrontPricingKey);
-              closure_130_16 = closure_131_9(closure_130_0, storefrontPricingKey);
+              closure_130_15 = closure_131_12(closure_130_0, storefrontPricingKey);
+              closure_130_16 = closure_131_11(closure_130_0, storefrontPricingKey);
               collectionPageFetchState = closure_131_5.getCollectionPageFetchState(closure_130_15);
               if ("loading" !== collectionPageFetchState) {
                 collectionPageFetchedAt = closure_131_5.getCollectionPageFetchedAt(closure_130_15);
@@ -342,9 +382,9 @@ let closure_11 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
                   if (null != collectionPageFetchedAt) {
                     if (!closure_130_1) {
                       if ("error" === collectionPageFetchState) {
-                        let TWELVE_HOURS_MS = closure_131_0(closure_131_2[6]).ERROR_STALE_THRESHOLD_MS;
+                        let TWELVE_HOURS_MS = closure_131_0(closure_131_2[7]).ERROR_STALE_THRESHOLD_MS;
                       } else {
-                        TWELVE_HOURS_MS = closure_131_0(closure_131_2[6]).TWELVE_HOURS_MS;
+                        TWELVE_HOURS_MS = closure_131_0(closure_131_2[7]).TWELVE_HOURS_MS;
                       }
                       closure_130_19 = TWELVE_HOURS_MS;
                       const _Date = Date;
@@ -357,8 +397,8 @@ let closure_11 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
                 }
                 c5 = 1;
                 const obj11 = { type: "STOREFRONT_COLLECTIONS_FOR_APPLICATION_PAGE_FETCH", pageKey: closure_130_15 };
-                closure_131_1(closure_131_2[7]).dispatch(obj11);
-                const obj6 = closure_131_1(closure_131_2[7]);
+                closure_131_1(closure_131_2[8]).dispatch(obj11);
+                const obj6 = closure_131_1(closure_131_2[8]);
                 const request = { url: closure_131_7.STOREFRONT_COLLECTIONS_FOR_APPLICATION, query: null, rejectWithError: true };
                 const obj12 = {};
                 const merged = Object.assign(storefrontNativeStoreQuery);
@@ -376,7 +416,7 @@ let closure_11 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
                 request.query = obj12;
                 c6 = 3;
                 c7 = 1;
-                const obj13 = { value: closure_131_0(closure_131_2[8]).httpGetWithCountryCodeQuery(request), done: false };
+                const obj13 = { value: closure_131_0(closure_131_2[6]).httpGetWithCountryCodeQuery(request), done: false };
                 return obj13;
               }
               const obj5 = closure_131_0(closure_131_2[5]);
@@ -389,8 +429,8 @@ let closure_11 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
             const obj14 = { type: "STOREFRONT_COLLECTIONS_FOR_APPLICATION_PAGE_FETCH_FAILURE", pageKey: closure_130_15, apiError: null };
             const tmp20 = new closure_131_1(closure_131_2[9])(closure_130_21);
             obj14.apiError = tmp20;
-            closure_131_1(closure_131_2[7]).dispatch(obj14);
-            const obj2 = closure_131_1(closure_131_2[7]);
+            closure_131_1(closure_131_2[8]).dispatch(obj14);
+            const obj2 = closure_131_1(closure_131_2[8]);
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -401,9 +441,9 @@ let closure_11 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
             obj15.collections = collections.map(closure_131_6.fromServer);
             obj15.total = closure_130_20.body.total;
             obj15.pricingKey = storefrontPricingKey;
-            closure_131_1(closure_131_2[7]).dispatch(obj15);
+            closure_131_1(closure_131_2[8]).dispatch(obj15);
             c5 = 0;
-            const obj16 = closure_131_1(closure_131_2[7]);
+            const obj16 = closure_131_1(closure_131_2[8]);
           }
           c5 = 0;
           c7 = 3;
@@ -434,7 +474,7 @@ function getCollectionsAfterKey(includeUnpublishedCollections) {
   }
   return "" + applicationId + ":after:" + anchorCollectionId + ":" + limit + ":" + includeUnpublishedProducts + ":" + flag;
 }
-let closure_13 = async function _maybeFetchCollectionsAfter(arg0) {
+let closure_15 = async function _maybeFetchCollectionsAfter(arg0) {
   let limit = arg0;
   c5 = 0;
   c6 = 0;
@@ -528,8 +568,8 @@ let closure_13 = async function _maybeFetchCollectionsAfter(arg0) {
             const obj11 = { type: "STOREFRONT_COLLECTIONS_AFTER_FETCH_FAILURE", requestKey: closure_129_0, apiError: null };
             const tmp28 = new closure_130_1(closure_130_2[9])(closure_129_2);
             obj11.apiError = tmp28;
-            closure_130_1(closure_130_2[7]).dispatch(obj11);
-            const obj4 = closure_130_1(closure_130_2[7]);
+            closure_130_1(closure_130_2[8]).dispatch(obj11);
+            const obj4 = closure_130_1(closure_130_2[8]);
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -538,9 +578,9 @@ let closure_13 = async function _maybeFetchCollectionsAfter(arg0) {
             const obj12 = { type: "STOREFRONT_COLLECTIONS_AFTER_FETCH_SUCCESS", requestKey: closure_129_0, collections: null };
             const collections = closure_129_1.body.collections;
             obj12.collections = collections.map(closure_130_6.fromServer);
-            closure_130_1(closure_130_2[7]).dispatch(obj12);
+            closure_130_1(closure_130_2[8]).dispatch(obj12);
             c4 = 0;
-            const obj = closure_130_1(closure_130_2[7]);
+            const obj = closure_130_1(closure_130_2[8]);
           }
           c4 = 0;
           c6 = 3;
@@ -560,7 +600,7 @@ let closure_13 = async function _maybeFetchCollectionsAfter(arg0) {
     }
   })();
 };
-let closure_14 = async function _maybeFetchCollectionsForApplication(arg0) {
+let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -639,9 +679,9 @@ let closure_14 = async function _maybeFetchCollectionsForApplication(arg0) {
                 fetchedAtForApplication = closure_130_5.getFetchedAtForApplication(closure_129_0);
                 if (null != fetchedAtForApplication) {
                   if ("error" === fetchStateForApplication) {
-                    let TWELVE_HOURS_MS = closure_130_0(closure_130_2[6]).ERROR_STALE_THRESHOLD_MS;
+                    let TWELVE_HOURS_MS = closure_130_0(closure_130_2[7]).ERROR_STALE_THRESHOLD_MS;
                   } else {
-                    TWELVE_HOURS_MS = closure_130_0(closure_130_2[6]).TWELVE_HOURS_MS;
+                    TWELVE_HOURS_MS = closure_130_0(closure_130_2[7]).TWELVE_HOURS_MS;
                   }
                   closure_129_8 = TWELVE_HOURS_MS;
                   const _Date = Date;
@@ -658,9 +698,9 @@ let closure_14 = async function _maybeFetchCollectionsForApplication(arg0) {
                 }
                 c4 = 1;
                 const obj8 = { type: "STOREFRONT_COLLECTIONS_FOR_APPLICATION_FETCH", applicationId: closure_129_0 };
-                closure_130_1(closure_130_2[7]).dispatch(obj8);
-                const obj5 = closure_130_1(closure_130_2[7]);
-                let httpGetWithCountryCodeQuery = closure_130_0(closure_130_2[8]).httpGetWithCountryCodeQuery;
+                closure_130_1(closure_130_2[8]).dispatch(obj8);
+                const obj5 = closure_130_1(closure_130_2[8]);
+                let httpGetWithCountryCodeQuery = closure_130_0(closure_130_2[6]).httpGetWithCountryCodeQuery;
                 const request = { url: closure_130_7.STOREFRONT_COLLECTIONS_FOR_APPLICATION, query: null, rejectWithError: true };
                 const obj9 = { application_id: closure_129_0, locale: closure_130_4.locale, with_bundled_skus: true, include_google_sku_ids: true, include_unpublished_products: closure_129_1, include_unpublished_collections: closure_129_2, ignore_cache: closure_129_3 };
                 if (null != closure_129_4) {
@@ -680,7 +720,7 @@ let closure_14 = async function _maybeFetchCollectionsForApplication(arg0) {
                 httpGetWithCountryCodeQuery = httpGetWithCountryCodeQuery(request);
                 c5 = 3;
                 c6 = 1;
-                const tmp59 = closure_130_0(closure_130_2[8]);
+                const tmp59 = closure_130_0(closure_130_2[6]);
               }
             }
           }
@@ -691,8 +731,8 @@ let closure_14 = async function _maybeFetchCollectionsForApplication(arg0) {
             const obj13 = { type: "STOREFRONT_COLLECTIONS_FOR_APPLICATION_FETCH_FAILURE", applicationId: closure_129_0, apiError: null };
             const tmp20 = new closure_130_1(closure_130_2[9])(closure_129_11);
             obj13.apiError = tmp20;
-            closure_130_1(closure_130_2[7]).dispatch(obj13);
-            const obj2 = closure_130_1(closure_130_2[7]);
+            closure_130_1(closure_130_2[8]).dispatch(obj13);
+            const obj2 = closure_130_1(closure_130_2[8]);
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -703,9 +743,9 @@ let closure_14 = async function _maybeFetchCollectionsForApplication(arg0) {
             obj14.collections = collections.map(closure_130_6.fromServer);
             obj14.includePricing = closure_129_5;
             obj14.skuTypes = closure_129_4;
-            closure_130_1(closure_130_2[7]).dispatch(obj14);
+            closure_130_1(closure_130_2[8]).dispatch(obj14);
             c4 = 0;
-            const obj15 = closure_130_1(closure_130_2[7]);
+            const obj15 = closure_130_1(closure_130_2[8]);
           }
           c4 = 0;
           c6 = 3;
@@ -729,9 +769,10 @@ const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/storefront/StorefrontCollectionActionCreators.tsx");
 
+export { fetchCollectionsWithProducts };
 export function maybeFetchCollectionsWithProducts() {
   const self = this;
-  const apply = closure_8.apply;
+  const apply = closure_10.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -743,7 +784,7 @@ export { getCollectionListKey };
 export { getCollectionPageKey };
 export function maybeFetchCollectionsForApplicationPage() {
   const self = this;
-  const apply = closure_11.apply;
+  const apply = closure_13.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -754,7 +795,7 @@ export function maybeFetchCollectionsForApplicationPage() {
 export { getCollectionsAfterKey };
 export function maybeFetchCollectionsAfter() {
   const self = this;
-  const apply = closure_13.apply;
+  const apply = closure_15.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -764,7 +805,7 @@ export function maybeFetchCollectionsAfter() {
 }
 export function maybeFetchCollectionsForApplication() {
   const self = this;
-  const apply = closure_14.apply;
+  const apply = closure_16.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

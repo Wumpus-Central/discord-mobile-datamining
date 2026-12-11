@@ -1,20 +1,20 @@
-// === Module 19755: RestrictedMessagePreviewHeader ===
+// === Module 19802: RestrictedMessagePreviewHeader ===
 
-// Module 19755 (RestrictedMessagePreviewHeader)
+// Module 19802 (RestrictedMessagePreviewHeader)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import ToastUtils from "ToastUtils" /* 5915 */;
-import ClipboardUtils from "ClipboardUtils" /* 7661 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import ToastUtils from "ToastUtils" /* 5949 */;
+import ClipboardUtils from "ClipboardUtils" /* 7695 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(13389).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
+let closure_5 = fn(13432).MOBILE_MESSAGE_REQUESTS_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { container: { alignItems: "flex-start", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12 }, avatar: null };
 let obj3 = { alignItems: "flex-start", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12 };
 obj2.avatar = { marginBottom: nativeDefault.space.PX_4 };
@@ -43,16 +43,16 @@ export default function RestrictedMessagePreviewHeader(channel) {
   }, items1);
   let obj3 = { style: tmp.container, children: null };
   const callback2 = userTag.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13559, dependencyMap.paths), "MutualGuildsActionSheet", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13602, dependencyMap.paths), "MutualGuildsActionSheet", {
       user,
       onPressMutualGuild(arg0) {
-        const result = channel(8853).trackUserProfileAction({ action: "PRESS_MUTUAL_GUILD" });
-        const obj = channel(8853);
-        channel(8960).transitionToGuild(arg0);
-        const obj2 = channel(8960);
-        user(5634).hideActionSheet();
-        const obj3 = user(5634);
-        user(5772).popWithKey(closure_1_5);
+        const result = channel(8889).trackUserProfileAction({ action: "PRESS_MUTUAL_GUILD" });
+        const obj = channel(8889);
+        channel(8996).transitionToGuild(arg0);
+        const obj2 = channel(8996);
+        user(5668).hideActionSheet();
+        const obj3 = user(5668);
+        user(5806).popWithKey(closure_1_5);
       }
     });
   }, items2);

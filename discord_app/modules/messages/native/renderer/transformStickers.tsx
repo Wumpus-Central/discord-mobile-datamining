@@ -1,10 +1,10 @@
-// === Module 14893: transformStickers ===
+// === Module 14936: transformStickers ===
 
-// Module 14893 (transformStickers)
+// Module 14936 (transformStickers)
 import util from "util" /* 1113 */;
-import StickersUtils from "StickersUtils" /* 6518 */;
-import getAccessibilityLabelOrCheapFallbackUnsafe from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8406 */;
-import NativeLottieView from "NativeLottieView" /* 8461 */;
+import StickersUtils from "StickersUtils" /* 6552 */;
+import getAccessibilityLabelOrCheapFallbackUnsafe from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8442 */;
+import NativeLottieView from "NativeLottieView" /* 8497 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/transformStickers.tsx");

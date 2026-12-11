@@ -1,9 +1,9 @@
-// === Module 14305: EmbeddedActivityBackgroundImageWithOverlay ===
+// === Module 14349: EmbeddedActivityBackgroundImageWithOverlay ===
 
-// Module 14305 (EmbeddedActivityBackgroundImageWithOverlay)
+// Module 14349 (EmbeddedActivityBackgroundImageWithOverlay)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12968 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13011 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { overlay: { flex: 1, opacity: 0.6, backgroundColor: nativeDefault.colors.BLACK } };
 let closure_8 = createStyles.createStyles(obj2);
 const names = ["embedded_background"];

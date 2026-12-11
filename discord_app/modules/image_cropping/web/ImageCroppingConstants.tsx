@@ -1,7 +1,7 @@
-// === Module 7318: ImageCroppingConstants ===
+// === Module 7352: ImageCroppingConstants ===
 
-// Module 7318 (ImageCroppingConstants)
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5579 */;
+// Module 7352 (ImageCroppingConstants)
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5613 */;
 import size from "module_2" /* 2 */;
 
 const BACKGROUND_REPLACEMENT_SIZE = VideoBackgroundConstants.BACKGROUND_REPLACEMENT_SIZE;

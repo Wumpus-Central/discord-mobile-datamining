@@ -1,7 +1,7 @@
-// === Module 12988: codedLinkQueue ===
+// === Module 13031: codedLinkQueue ===
 
-// Module 12988 (codedLinkQueue)
-import _isNativeReflectConstruct from "module_12989" /* 12989 */;
+// Module 13031 (codedLinkQueue)
+import _isNativeReflectConstruct from "module_13032" /* 13032 */;
 import Logger from "Logger" /* 3 */;
 
 class RemovableQueue {
@@ -148,8 +148,8 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/coded_links/codedLinkQueue.tsx");
 
 export { MessageLinkQueue };
-export function queueMessageLinkFetch(arg0, arg1) {
-  return importDefaultResult12.fetch(arg0, arg1);
+export function queueMessageLinkFetch(arg0, signal) {
+  return importDefaultResult12.fetch(arg0, signal);
 }
 export function queueMessageInviteFetch(arg0, signal, arg2) {
   return prototype21.fetch(arg0, signal, arg2);

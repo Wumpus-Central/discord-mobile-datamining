@@ -1,17 +1,17 @@
-// === Module 19946: ActivityPanelFocusedView ===
+// === Module 19993: ActivityPanelFocusedView ===
 
-// Module 19946 (ActivityPanelFocusedView)
+// Module 19993 (ActivityPanelFocusedView)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14259 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18960 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19939 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14303 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19006 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19986 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
 
 const require = fn;
 class BaseActivityPanelFocusedView {
@@ -343,20 +343,20 @@ class BaseActivityPanelFocusedView {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
-const ActivityPanelConstants = fn(5401);
+const ActivityPanelConstants = fn(5435);
 ({ ACTIVITY_LAYOUT_PHYSICS_GESTURE: closure_8, ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_9, ActivityPanelModes: closure_10 } = ActivityPanelConstants);
-const ActivityPanelNativeConstants = fn(19780);
+const ActivityPanelNativeConstants = fn(19827);
 ({ DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG: closure_11, DEFAULT_PORTRAIT_LETTERBOX_CONFIG: closure_12, DEFAULT_LANDSCAPE_PILLERBOX_CONFIG: map1 } = ActivityPanelNativeConstants);
 let ThemeTypes = fn(1071).ThemeTypes;
-const IS_IOS = fn(11621).IS_IOS;
-const ActivityLayoutMode = fn(12203).ActivityLayoutMode;
+const IS_IOS = fn(11659).IS_IOS;
+const ActivityLayoutMode = fn(12246).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = { duration: 300 };
 const nativeID = "activity-panel-focused-view-header";
 const nativeID2 = "activity-panel-focused-view-activity";
 let items = ["activity-panel-focused-view-header", "activity-panel-focused-view-activity"];
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { wrapper: { position: "absolute", flexDirection: "row", alignItems: "center", justifyContent: "center", overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, shade: null, headerLayer: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -364,7 +364,7 @@ obj4.backgroundColor = nativeDefault.colors.BLACK;
 obj.shade = obj4;
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
 obj.headerLayer = {};
-createStyles.createStyles(obj);
+let dependencyMap = createStyles.createStyles(obj);
 let closure_24 = { code: "(function transitionComplete_ActivityPanelFocusedViewTsx1(finished=false){let[transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]=this.__closure;if(finished&&transitionState===TransitionStates.YEETED){scheduleOnRN(transitionCleanUp);}})" };
 let closure_25 = { code: "(function ActivityPanelFocusedViewTsx2(){let[wrapperDimensions,lg,IS_IOS,animatedKeyboardHeight,windowDimensions,safeArea,shown,wrapperOffset,_worklet_7132668688042_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp,reduceMotion,withTiming,REDUCED_MOTION_TIMING,withSpring,ACTIVITY_LAYOUT_PHYSICS_GESTURE,ACTIVITY_LAYOUT_PHYSICS_DEFAULT]=this.__closure;const topBorderRadius=!wrapperDimensions.isWindowLandscape?lg:0;const keyboardHeight=IS_IOS?animatedKeyboardHeight.get():0;const width=windowDimensions.width;const height=windowDimensions.height-keyboardHeight-(!wrapperDimensions.isWindowLandscape?safeArea.top:0);const y=shown.get()?wrapperOffset.get().y:windowDimensions.height;const transitionComplete=function transitionComplete_ActivityPanelFocusedViewTsx1Factory([_worklet_7132668688042_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]){const transitionComplete=function(finished=false){if(finished&&transitionState===TransitionStates.YEETED){scheduleOnRN(transitionCleanUp);}};transitionComplete.__closure=[transitionState,TransitionStates,scheduleOnRN,transitionCleanUp];transitionComplete.__workletHash=7132668688042;transitionComplete.__initData=_worklet_7132668688042_init_data;return transitionComplete;}([_worklet_7132668688042_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]);const targetOpacity=reduceMotion&&shown.get()?1-wrapperOffset.get().y/windowDimensions.height:0;return{opacity:reduceMotion?withTiming(targetOpacity,REDUCED_MOTION_TIMING,shown.get()&&wrapperOffset.get().gestureActive?'animate-never':'animate-always',transitionComplete):1,transform:[{translateY:!reduceMotion?withSpring(y,wrapperOffset.get().gestureActive&&transitionState!==TransitionStates.YEETED?ACTIVITY_LAYOUT_PHYSICS_GESTURE:ACTIVITY_LAYOUT_PHYSICS_DEFAULT,'animate-always',transitionComplete):0}],top:!wrapperDimensions.isWindowLandscape?safeArea.top:0,width:width,height:height,borderTopStartRadius:topBorderRadius,borderTopEndRadius:topBorderRadius};})" };
 let closure_26 = { code: "(function ActivityPanelFocusedViewTsx3(){let[wrapperOffset,shown,windowDimensions,withSpring,ACTIVITY_LAYOUT_PHYSICS_DEFAULT]=this.__closure;const opacity=function(){if(!wrapperOffset.get().gestureActive){return shown.get()?1:0;}return 1-wrapperOffset.get().y/windowDimensions.height;}();return{opacity:withSpring(opacity,ACTIVITY_LAYOUT_PHYSICS_DEFAULT)};})" };

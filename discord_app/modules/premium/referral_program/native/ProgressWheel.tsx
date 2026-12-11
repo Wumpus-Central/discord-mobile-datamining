@@ -1,13 +1,13 @@
-// === Module 14022: ProgressWheel ===
+// === Module 14062: ProgressWheel ===
 
-// Module 14022 (ProgressWheel)
+// Module 14062 (ProgressWheel)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5716 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import inlineStyles from "inlineStyles" /* 8062 */;
-import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14005 */;
-import _modDef14023 from "module_14023" /* 14023 */;
-import _modDef14024 from "module_14024" /* 14024 */;
+import useToken from "useToken" /* 5750 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import inlineStyles from "inlineStyles" /* 8098 */;
+import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14045 */;
+import _modDef14063 from "module_14063" /* 14063 */;
+import _modDef14064 from "module_14064" /* 14064 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -18,7 +18,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 let c6 = 160;
 const strokeDasharray = 2 * Math.PI * 77;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_8 = createStyles.createStyles({ progressCircleContainer: { width: 160, height: 160, alignItems: "center", justifyContent: "center", marginTop: 24 }, progressCircleImage: { position: "absolute", width: 93, height: 93, borderRadius: 46.5 }, glowImage: { position: "absolute", width: 180, height: 180 } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/referral_program/native/ProgressWheel.tsx");
@@ -31,7 +31,7 @@ export default function ProgressWheel(arg0) {
   const token1 = useToken.useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
   let tmp9 = nReferralsSent === useReferralProgramBannerDetails.MAX_REFERRALS_SENT;
   if (tmp9) {
-    const obj4 = { source: _modDef14023, style: tmp.glowImage };
+    const obj4 = { source: _modDef14063, style: tmp.glowImage };
     tmp9 = React4(FastImageDefault, obj4);
     const tmp4Result = FastImageDefault;
   }
@@ -43,7 +43,7 @@ export default function ProgressWheel(arg0) {
   const obj5 = { cx: 80, cy: 80, r: 77, stroke: "#53ac66", strokeWidth: 6, fill: "transparent", strokeDasharray, strokeDashoffset: strokeDasharray * (1 - 33.3 * nReferralsSent / 100), strokeLinecap: "round", rotation: -90, origin: "80, 80" };
   const tmp4Result3 = inlineStylesDefault;
   if (altImage == null) {
-    altImage = _modDef14024;
+    altImage = _modDef14064;
   }
   items[2] = React4(FastImageDefault, { source: { uri: altImage }, style: tmp.progressCircleImage });
   obj3.children = items;

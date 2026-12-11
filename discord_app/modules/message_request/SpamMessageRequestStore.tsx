@@ -1,7 +1,7 @@
-// === Module 5395: SpamMessageRequestStore ===
+// === Module 5429: SpamMessageRequestStore ===
 
-// Module 5395 (SpamMessageRequestStore)
-import ChannelStore from "ChannelStore" /* 5053 */;
+// Module 5429 (SpamMessageRequestStore)
+import ChannelStore from "ChannelStore" /* 5087 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 
 function processChannel(isSpam) {

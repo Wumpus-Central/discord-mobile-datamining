@@ -1,16 +1,16 @@
-// === Module 20061: VoicePanelAccessibilityView ===
+// === Module 20108: VoicePanelAccessibilityView ===
 
-// Module 20061 (VoicePanelAccessibilityView)
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8870 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11631 */;
+// Module 20108 (VoicePanelAccessibilityView)
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8906 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11669 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const VoicePanelModes = fn(11621).VoicePanelModes;
-const VoicePanelPIPModes = fn(19923).VoicePanelPIPModes;
+const VoicePanelModes = fn(11659).VoicePanelModes;
+const VoicePanelPIPModes = fn(19970).VoicePanelPIPModes;
 const jsx = fn(21).jsx;
-let closure_7 = noop.memo(fn(5705).AccessibilityViewAnimated);
+let closure_7 = noop.memo(fn(5739).AccessibilityViewAnimated);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/VoicePanelAccessibilityView.tsx");
 

@@ -1,8 +1,8 @@
-// === Module 20250: reportMalformedStorageValues ===
+// === Module 20298: reportMalformedStorageValues ===
 
-// Module 20250 (reportMalformedStorageValues)
+// Module 20298 (reportMalformedStorageValues)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import _mod5083 from "module_5083" /* 5083 */;
+import _mod5117 from "module_5117" /* 5117 */;
 import size from "module_2" /* 2 */;
 
 let c3 = false;
@@ -10,9 +10,9 @@ const result = size.fileFinishedImporting("modules/app_database/app/reportMalfor
 
 export default function reportMalformedStorageValues(source) {
   if (!c3) {
-    const Stats = _mod5083.Stats;
+    const Stats = _mod5117.Stats;
     const malformedValueCountResult = Stats.malformedValueCount();
-    const Stats2 = _mod5083.Stats;
+    const Stats2 = _mod5117.Stats;
     const malformedEntryCountResult = Stats2.malformedEntryCount();
     if (!tmp5) {
       c3 = true;

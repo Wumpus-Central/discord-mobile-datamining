@@ -1,12 +1,12 @@
-// === Module 10929: notifications/NotificationUtils ===
+// === Module 10966: notifications/NotificationUtils ===
 
-// Module 10929 (notifications/NotificationUtils)
+// Module 10966 (notifications/NotificationUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import MuteTimers from "MuteTimers" /* 5139 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import MuteTimers from "MuteTimers" /* 5173 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
 
 require = fn;
 const UserNotificationSettings = fn(1071).UserNotificationSettings;

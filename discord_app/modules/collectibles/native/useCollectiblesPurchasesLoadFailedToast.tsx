@@ -1,7 +1,7 @@
-// === Module 16499: useCollectiblesPurchasesLoadFailedToast ===
+// === Module 16541: useCollectiblesPurchasesLoadFailedToast ===
 
-// Module 16499 (useCollectiblesPurchasesLoadFailedToast)
-import ToastUtils from "ToastUtils" /* 5915 */;
+// Module 16541 (useCollectiblesPurchasesLoadFailedToast)
+import ToastUtils from "ToastUtils" /* 5949 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,15 +1,14 @@
-// === Module 19109: ConjureArchivePicker ===
+// === Module 19155: ConjureArchivePicker ===
 
-// Module 19109 (ConjureArchivePicker)
+// Module 19155 (ConjureArchivePicker)
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import FilePickerUtils from "FilePickerUtils" /* 10956 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19000 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19032 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import FilePickerUtils from "FilePickerUtils" /* 10993 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19046 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-let closure_7 = async function _pickConjureArchive() {
+let closure_5 = async function _pickConjureArchive() {
   await FilePickerUtils.handleDocumentSelection({ pickMultiple: false, extensions });
   closure_130_0 = value;
   if (closure_130_0 != null) {
@@ -40,72 +39,13 @@ let closure_7 = async function _pickConjureArchive() {
   value.contentType = closure_130_2;
   return value;
 };
-let closure_8 = async function _sendConjureArchiveImport(arg0) {
-  if (c6 === 2) {
-    c6 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp5 === 3) {
-    if (arg0 === 1) {
-      throw value;
-    } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
-    } else {
-      return { value: "JSON", done: null };
-    }
-  } else {
-    try {
-      c6 = 2;
-      if (0 === c5) {
-        if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c6 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          closure_4 = tmp2;
-          closure_3 = tmp3;
-          closure_131_0 = closure_0;
-          closure_131_1 = closure_2;
-          closure_131_2 = undefined;
-          React4(closure_0);
-          const obj5 = conjureAttachmentRequests;
-          c5 = 1;
-          c6 = 1;
-          const obj4 = { value: obj5.uploadAttachmentBytes(closure_0, importDefault.bytes, importDefault.name, importDefault.contentType), done: false };
-          return obj4;
-        }
-      } else if (arg0 === 1) {
-        c6 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c6 = 3;
-        const obj = { value, done: true };
-        return obj;
-      } else {
-        closure_131_2 = value;
-        items = [closure_131_2];
-        closure_132_5(closure_131_0, closure_131_1, items);
-        c6 = 3;
-        return { value: "JSON", done: null };
-      }
-    } catch (tmp14) {
-      c6 = tmp;
-      throw tmp14;
-    }
-  }
-};
-const ConjureConnectionStore = fn(7819);
-({ ensureConnection: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
-let closure_6 = ["zip", "tar", "gz", "tgz", "bz2", "xz"];
+let closure_4 = ["zip", "tar", "gz", "tgz", "bz2", "xz"];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/archive/native/ConjureArchivePicker.tsx");
 
 export function pickConjureArchive() {
   const self = this;
-  const apply = closure_7.apply;
+  const apply = closure_5.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -120,18 +60,8 @@ export function describeConjureArchiveRejection(bytes) {
     const obj2 = { size: null };
     const tmpResult = ConjureAttachmentTypes;
     obj2.size = tmpResult.formatConjureAttachmentLimit(ConjureAttachmentTypes.conjureAttachmentLimit(bytes.contentType));
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4345.ThxcOX, obj2);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4379.ThxcOX, obj2);
     const tmpResult2 = ConjureAttachmentTypes;
   }
   return formatToPlainStringResult;
-}
-export function sendConjureArchiveImport() {
-  const self = this;
-  const apply = closure_8.apply;
-  if (typeof apply === "unknown") {
-    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-  } else {
-    applyArgumentsResult = apply(self, arguments);
-  }
-  return applyArgumentsResult;
 }

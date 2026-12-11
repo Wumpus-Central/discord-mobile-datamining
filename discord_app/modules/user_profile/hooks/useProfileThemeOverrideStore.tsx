@@ -1,10 +1,10 @@
-// === Module 8832: useProfileThemeOverrideStore ===
+// === Module 8868: useProfileThemeOverrideStore ===
 
-// Module 8832 (useProfileThemeOverrideStore)
+// Module 8868 (useProfileThemeOverrideStore)
 import Constants from "Constants" /* 1071 */;
-import shared from "shared" /* 5211 */;
-import useThemeDefault from "useTheme" /* 6013 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8743 */;
+import shared from "shared" /* 5245 */;
+import useThemeDefault from "useTheme" /* 6047 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8779 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

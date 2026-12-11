@@ -1,6 +1,6 @@
-// === Module 7331: NavigatorBackgroundContext ===
+// === Module 7365: NavigatorBackgroundContext ===
 
-// Module 7331 (NavigatorBackgroundContext)
+// Module 7365 (NavigatorBackgroundContext)
 import _mod19 from "module_19" /* 19 */;
 import size from "module_2" /* 2 */;
 

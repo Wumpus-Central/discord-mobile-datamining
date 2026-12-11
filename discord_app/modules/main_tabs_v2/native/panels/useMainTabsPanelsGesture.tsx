@@ -1,24 +1,24 @@
-// === Module 18189: useMainTabsPanelsGesture ===
+// === Module 18234: useMainTabsPanelsGesture ===
 
-// Module 18189 (useMainTabsPanelsGesture)
+// Module 18234 (useMainTabsPanelsGesture)
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import timingPresets from "timingPresets" /* 6656 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11815 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import timingPresets from "timingPresets" /* 6690 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11853 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const LaunchPadGestureRefContextDefault = tmp(18191);
+const LaunchPadGestureRefContextDefault = tmp(18236);
 require = fn;
-const LaunchPadTypes = fn(11814).LaunchPadTypes;
+const LaunchPadTypes = fn(11852).LaunchPadTypes;
 let PlatformUtils = fn(1381);
 PlatformUtils = PlatformUtils.isAndroid();
-const PanelsConfig = fn(18190);
+const PanelsConfig = fn(18235);
 let closure_6 = PlatformUtils ? PanelsConfig.ANDROID_PANELS_ANIMATION_CONFIG : PanelsConfig.DEFAULT_PANELS_ANIMATION_CONFIG;
 let closure_7 = { code: "(function useMainTabsPanelsGestureTsx1(width){let[isDragging,translateX,IS_ANDROID,withTiming,timingInstant,isFoldChange,timingStandard]=this.__closure;if(isDragging.get())return;if(translateX.get()===0)return;if(IS_ANDROID){translateX.set(withTiming(width,timingInstant,'animate-always'));}else{translateX.set(isFoldChange?withTiming(width,timingStandard,'respect-motion-settings'):width);}})" };
 let closure_8 = { code: "(function handleAnimationFinish_useMainTabsPanelsGestureTsx2(finished){let[onVisibilityChange,scheduleOnRN,show]=this.__closure;if(!finished)return;if(onVisibilityChange!=null){scheduleOnRN(onVisibilityChange,show);}})" };

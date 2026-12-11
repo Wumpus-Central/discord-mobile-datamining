@@ -1,10 +1,10 @@
-// === Module 16527: UserProfileEditableTileAvatarDecorationButton ===
+// === Module 16573: UserProfileEditableTileAvatarDecorationButton ===
 
-// Module 16527 (UserProfileEditableTileAvatarDecorationButton)
+// Module 16573 (UserProfileEditableTileAvatarDecorationButton)
 import nativeDefault from "native" /* 575 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8661 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8697 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8664 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
 
 require = fn;
 const View = fn(17).View;
@@ -12,7 +12,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const XLARGE_72 = fn(1188).AvatarSizes.XLARGE_72;
 const sum = fn(1188).AVATAR_SIZE_MAP[XLARGE_72] + 2 * nativeDefault.space.PX_8;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { emptyRing: null };
 let size = { position: "absolute", width: sum, height: sum, borderWidth: 2, borderStyle: "dotted", borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.round };
 obj2.emptyRing = size;

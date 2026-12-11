@@ -1,21 +1,21 @@
-// === Module 18433: GuildRoleSubscriptionsUpsellActionSheet ===
+// === Module 18478: GuildRoleSubscriptionsUpsellActionSheet ===
 
-// Module 18433 (GuildRoleSubscriptionsUpsellActionSheet)
+// Module 18478 (GuildRoleSubscriptionsUpsellActionSheet)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7613 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
-import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18434 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7647 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9235 */;
+import PremiumRoleUnavailableImage from "PremiumRoleUnavailableImage" /* 18479 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
-const ContentDismissActionType = fn(5050).ContentDismissActionType;
+const ContentDismissActionType = fn(5084).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_8 = createStyles.createStyles({ title: { marginTop: 24, textAlign: "center" }, description: { marginTop: 8, marginBottom: 24, textAlign: "center" }, dismissButton: { marginTop: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/guild_sidebar/GuildRoleSubscriptionsUpsellActionSheet.tsx");

@@ -1,15 +1,15 @@
-// === Module 17845: PhoenixSetting ===
+// === Module 17890: PhoenixSetting ===
 
-// Module 17845 (PhoenixSetting)
+// Module 17890 (PhoenixSetting)
 import jsxProd from "jsxProd" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import _modDef4825 from "module_4825" /* 4825 */;
-import Badge from "Badge" /* 6833 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8712 */;
-import FireIcon from "FireIcon" /* 14580 */;
-import PhoenixEntrypoint from "PhoenixEntrypoint" /* 17847 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import _modDef4859 from "module_4859" /* 4859 */;
+import Badge from "Badge" /* 6867 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8748 */;
+import FireIcon from "FireIcon" /* 14624 */;
+import PhoenixEntrypoint from "PhoenixEntrypoint" /* 17892 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const jsx = jsxProd.jsx;
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef4825["3uRAgZ"]);
+    return intl.string(_modDef4859["3uRAgZ"]);
   },
   useSearchTerms() {
     const intl = util.intl;

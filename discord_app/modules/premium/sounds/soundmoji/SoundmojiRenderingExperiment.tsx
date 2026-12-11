@@ -1,6 +1,6 @@
-// === Module 6703: SoundmojiRenderingExperiment ===
+// === Module 6737: SoundmojiRenderingExperiment ===
 
-// Module 6703 (SoundmojiRenderingExperiment)
+// Module 6737 (SoundmojiRenderingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// === Module 19822: ShopIllocon ===
+// === Module 19869: ShopIllocon ===
 
-// Module 19822 (ShopIllocon)
-import FastImageDefault from "FastImage" /* 5921 */;
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef19823 from "module_19823" /* 19823 */;
-import _modDef19824 from "module_19824" /* 19824 */;
-import _modDef19825 from "module_19825" /* 19825 */;
+// Module 19869 (ShopIllocon)
+import FastImageDefault from "FastImage" /* 5955 */;
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef19870 from "module_19870" /* 19870 */;
+import _modDef19871 from "module_19871" /* 19871 */;
+import _modDef19872 from "module_19872" /* 19872 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19823 }, 3: null };
-const obj2 = { uri: _modDef19823 };
-obj[2] = { uri: _modDef19824 };
-const obj3 = { uri: _modDef19824 };
-obj[3] = { uri: _modDef19825 };
+let obj = { 1: null, 2: { uri: _modDef19870 }, 3: null };
+const obj2 = { uri: _modDef19870 };
+obj[2] = { uri: _modDef19871 };
+const obj3 = { uri: _modDef19871 };
+obj[3] = { uri: _modDef19872 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ShopIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function ShopIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6917).getAssetSource(obj);
+  obj.source = num(6951).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

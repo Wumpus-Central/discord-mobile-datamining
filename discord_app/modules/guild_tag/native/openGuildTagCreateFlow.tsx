@@ -1,11 +1,11 @@
-// === Module 14591: openGuildTagCreateFlow ===
+// === Module 14635: openGuildTagCreateFlow ===
 
-// Module 14591 (openGuildTagCreateFlow)
+// Module 14635 (openGuildTagCreateFlow)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import Powerups from "Powerups" /* 8398 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13429 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import Powerups from "Powerups" /* 8434 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13472 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_tag/native/openGuildTagCreateFlow.tsx");
@@ -19,8 +19,8 @@ export default function openGuildTagCreateFlow(guilds, analyticsLocation) {
     items = [analyticsLocation];
     obj4.location_stack = items;
     obj3.impressionProperties = obj4;
-    obj2.openLazy(asyncRequireImpl(14592, dependencyMap.paths), "GuildTagCreateGuildListBottomSheet", obj3);
-    const tmp9 = asyncRequireImpl(14592, dependencyMap.paths);
+    obj2.openLazy(asyncRequireImpl(14636, dependencyMap.paths), "GuildTagCreateGuildListBottomSheet", obj3);
+    const tmp9 = asyncRequireImpl(14636, dependencyMap.paths);
   } else {
     const obj = { guildId: guilds[0].id, autoOpenPerkId: Powerups.GUILD_POWERUP_TAG_SKU_ID, analyticsLocation };
     openGuildPowerupsModalDefault(obj);

@@ -1,7 +1,7 @@
-// === Module 5080: BridgedStore ===
+// === Module 5114: BridgedStore ===
 
-// Module 5080 (BridgedStore)
-import FluxApi from "FluxApi" /* 5081 */;
+// Module 5114 (BridgedStore)
+import FluxApi from "FluxApi" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/libdiscore/stores/BridgedStore.tsx");

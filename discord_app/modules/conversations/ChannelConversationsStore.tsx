@@ -1,15 +1,15 @@
-// === Module 11918: ChannelConversationsStore ===
+// === Module 11961: ChannelConversationsStore ===
 
-// Module 11918 (ChannelConversationsStore)
+// Module 11961 (ChannelConversationsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import privDefault from "priv" /* 1457 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 11838 */;
-import ConversationStore from "ConversationStore" /* 8393 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11837 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11881 */;
+import ConversationStore from "ConversationStore" /* 8429 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11880 */;
 
 const require = fn;
 function evictChannel(arg0) {
@@ -20,7 +20,7 @@ function evictChannel(arg0) {
   }
   return hasItem;
 }
-const ConversationConstants = fn(5770);
+const ConversationConstants = fn(5804);
 ({ CONVERSATION_COLORS: closure_8, CONVERSATION_FEEDBACK_RATINGS_CACHE_MAX: closure_9, MAX_CONVERSATIONS_PER_CHANNEL: closure_10, MAX_CHANNELS_WITH_CONVERSATIONS } = ConversationConstants);
 const navigation = new privDefault({
   max: MAX_CHANNELS_WITH_CONVERSATIONS,

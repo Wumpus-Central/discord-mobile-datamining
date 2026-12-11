@@ -1,13 +1,13 @@
-// === Module 12298: GameOrganizationJoinOutcomeChecklist ===
+// === Module 12341: GameOrganizationJoinOutcomeChecklist ===
 
-// Module 12298 (GameOrganizationJoinOutcomeChecklist)
+// Module 12341 (GameOrganizationJoinOutcomeChecklist)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import ClockIcon from "ClockIcon" /* 5943 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6934 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7643 */;
-import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12293 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import ClockIcon from "ClockIcon" /* 5977 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6968 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7677 */;
+import useGameOrganizationJoinOutcome from "useGameOrganizationJoinOutcome" /* 12336 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function RowIcon(status) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { card: { padding: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, content: { flex: 1 }, divider: null };
 let obj3 = { padding: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj2.divider = { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
@@ -39,7 +39,7 @@ export default function GameOrganizationJoinOutcomeChecklist(rows) {
   rows = rows.rows;
   const tmp = closure_6();
   importDefault = tmp;
-  return closure_4(rows(5724).Stack, {
+  return closure_4(rows(5758).Stack, {
     spacing: nativeDefault.space.PX_16,
     style: tmp.card,
     children: rows.map((subtitle, index) => {
@@ -52,7 +52,7 @@ export default function GameOrganizationJoinOutcomeChecklist(rows) {
       const items1 = [React4(Text_Text.Text, { variant: "heading-sm/semibold", color: "text-strong", children: title }), ];
       let tmp4Result = null;
       if (null != subtitle) {
-        const obj4 = { variant: "body-md/normal", color: "text-default", children: subtitle };
+        const obj4 = { variant: "body-md/normal", color: "text-subtle", children: subtitle };
         tmp4Result = React4(Text_Text.Text, obj4);
       }
       items1[1] = tmp4Result;

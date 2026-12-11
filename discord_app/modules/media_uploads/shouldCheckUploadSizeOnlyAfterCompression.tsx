@@ -1,6 +1,6 @@
-// === Module 11013: shouldCheckUploadSizeOnlyAfterCompression ===
+// === Module 11050: shouldCheckUploadSizeOnlyAfterCompression ===
 
-// Module 11013 (shouldCheckUploadSizeOnlyAfterCompression)
+// Module 11050 (shouldCheckUploadSizeOnlyAfterCompression)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import UserStore from "UserStore" /* 1389 */;
 

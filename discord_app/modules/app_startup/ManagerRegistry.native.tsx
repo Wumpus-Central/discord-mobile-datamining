@@ -1,8 +1,8 @@
-// === Module 20177: ManagerRegistry ===
+// === Module 20225: ManagerRegistry ===
 
-// Module 20177 (ManagerRegistry)
+// Module 20225 (ManagerRegistry)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 20967 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21015 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -698,7 +698,7 @@ obj.PhoenixRolloutManager = {
   neverLoadBeforeConnectionOpen: true
 };
 obj.PromotionsManager = {
-  actions: ["POST_CONNECTION_OPEN", "EXPERIMENTS_FETCH_SUCCESS", "IAP_PURCHASE_PRODUCT_SUCCESS", "GPLAY_PURCHASE_VERIFIED", "BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS", "BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS", "BILLING_REFERRAL_RESOLVE_SUCCESS", "VIRTUAL_CURRENCY_REDEEM_SUCCESS"],
+  actions: ["POST_CONNECTION_OPEN", "EXPERIMENTS_FETCH_SUCCESS", "IAP_PURCHASE_PRODUCT_SUCCESS", "GPLAY_PURCHASE_VERIFIED", "BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS", "BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS", "BILLING_REFERRAL_RESOLVE_SUCCESS", "VIRTUAL_CURRENCY_REDEEM_SUCCESS", "BILLING_USER_OFFER_FETCH_SUCCESS", "BILLING_USER_OFFER_TRIGGER_SUCCESS"],
   inlineRequire() {
     return require("PromotionsManager").default;
   },
@@ -956,7 +956,7 @@ obj.ContentInventoryManager = {
   neverLoadBeforeConnectionOpen: true
 };
 obj.OrbsArcadeFetchManager = {
-  actions: ["POST_CONNECTION_OPEN", "USER_SETTINGS_PROTO_UPDATE", "ORBS_ARCADE_GAME_STATE_UPDATE", "LOGOUT"],
+  actions: ["POST_CONNECTION_OPEN", "USER_SETTINGS_PROTO_UPDATE", "ORBS_ARCADE_GAME_STATE_UPDATE", "ORBS_ARCADE_CLAIM_REWARDS_SUCCESS", "ORBS_ARCADE_FETCH_GAMES_SUCCESS", "ORBS_ARCADE_FETCH_GAMES_FAILURE", "LOGOUT"],
   inlineRequire() {
     return require("OrbsArcadeFetchManager").default;
   },

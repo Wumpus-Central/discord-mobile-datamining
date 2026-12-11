@@ -1,6 +1,6 @@
-// === Module 14328: FocusedControlsBottomControls ===
+// === Module 14372: FocusedControlsBottomControls ===
 
-// Module 14328 (FocusedControlsBottomControls)
+// Module 14372 (FocusedControlsBottomControls)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
@@ -9,14 +9,14 @@ import native from "native" /* 1188 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7618 */;
-import useBottomVoiceControlsSheetWidthDefault from "useBottomVoiceControlsSheetWidth" /* 9904 */;
-import CallPTTButton from "CallPTTButton" /* 11607 */;
-import useCanShowTooltip from "useCanShowTooltip" /* 14329 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7652 */;
+import useBottomVoiceControlsSheetWidthDefault from "useBottomVoiceControlsSheetWidth" /* 9939 */;
+import CallPTTButton from "CallPTTButton" /* 11645 */;
+import useCanShowTooltip from "useCanShowTooltip" /* 14373 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5809 */;
+import TextStyles from "TextStyles" /* 5843 */;
 
 const _modDef1659 = _mod1659;
 const CallPTTButtonDefault = CallPTTButton;
@@ -740,9 +740,9 @@ class FocusedControlsBottomDrawer {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, TouchableWithoutFeedback: closure_6, ScrollView: metroImportDefault, StyleSheet } = get_ActivityIndicator);
-const ChannelCallStore = fn(9872);
+const ChannelCallStore = fn(9907);
 ({ clearFocusTimer: closure_8, resetFocusTimer: closure_9 } = ChannelCallStore);
-const ChannelCallConstants = fn(9873);
+const ChannelCallConstants = fn(9908);
 ({ BOX_MODE_THRESHOLD_WIDTH: closure_10, BOX_MODE_ACTIONSHEET_HEIGHT: closure_11 } = ChannelCallConstants);
 const Constants = fn(1071);
 ({ ComponentActions: closure_12, Fonts } = Constants);
@@ -754,7 +754,7 @@ function EXTENDED_CONTROLS_OFFSET_Y(arg0) {
 function EXTENDED_CONTROLS_LANDSCAPE_OFFSET_Y(arg0) {
 
 }
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { bottomDrawerContainer: null, visualEffectView: null, visualEffectViewBackground: null, expandedControlsContainer: null, aboveActionBarContainer: null, aboveActionBarChildrenContainer: null, ptbButton: null, tooltipStyle: null, containerStyle: null, labelStyle: null };
 const rect = { position: "absolute", left: 0, right: 0, bottom: 0, borderRadius: nativeDefault.radii.sm };
 obj2.bottomDrawerContainer = rect;

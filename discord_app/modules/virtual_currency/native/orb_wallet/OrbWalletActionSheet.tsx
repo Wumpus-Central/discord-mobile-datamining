@@ -1,16 +1,16 @@
-// === Module 16978: OrbWalletActionSheet ===
+// === Module 17023: OrbWalletActionSheet ===
 
-// Module 16978 (OrbWalletActionSheet)
+// Module 17023 (OrbWalletActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2417 from "module_2417" /* 2417 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15639 */;
+import _modDef2419 from "module_2419" /* 2419 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15683 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 15637 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 15681 */;
 
 require = fn;
 function StatefulOrbChallengesCard(reopenWallet) {
@@ -41,7 +41,7 @@ function StatefulOrbChallengesCard(reopenWallet) {
     if (null != orbChallengesDisplayError) {
       if (orbChallengesDisplayError.errorType === orbChallengesDisplayError.CLAIM_CHALLENGE) {
         const intl3 = util.intl;
-        let stringResult = intl3.string(_modDef2417.FYb5rH);
+        let stringResult = intl3.string(_modDef2419.FYb5rH);
       } else {
         const intl2 = util.intl;
         const obj2 = {
@@ -58,7 +58,7 @@ function StatefulOrbChallengesCard(reopenWallet) {
                 });
               }
         };
-        stringResult = intl2.format(_modDef2417.ggLzeg, obj2);
+        stringResult = intl2.format(_modDef2419.ggLzeg, obj2);
       }
       const obj3 = { type: "warning", message: stringResult, role: "status" };
     } else {
@@ -102,7 +102,7 @@ function StatefulOrbChallengesCard(reopenWallet) {
   }), items4);
   const obj6 = { title: null, isLoading: null, inlineNoticeProps: null, challenges: null, onClaim: null };
   let intl = reopenWallet(orbWalletAnalyticsPage[14]).intl;
-  obj6.title = intl.string(require("module_2417").H6Ny8N);
+  obj6.title = intl.string(require("module_2419").H6Ny8N);
   obj6.isLoading = !fetchOrbChallenges.hasFetchedChallenges;
   obj6.inlineNoticeProps = memo;
   obj6.challenges = memo1;
@@ -168,12 +168,12 @@ function OrbWalletContent(reopenWallet) {
   return closure_11(hasFetchedChallenges, obj4);
 }
 const View = fn(17).View;
-let closure_7 = fn(15637).OrbChallengesDisplayErrorType;
-let closure_8 = fn(16976).ORB_WALLET_ACTION_SHEET_KEY;
+let closure_7 = fn(15681).OrbChallengesDisplayErrorType;
+let closure_8 = fn(17021).ORB_WALLET_ACTION_SHEET_KEY;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { container: { width: "100%", paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 }, section: null, tryAgainLink: null, divider: null };
 let obj3 = { width: "100%", paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };
 obj2.section = { paddingHorizontal: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };

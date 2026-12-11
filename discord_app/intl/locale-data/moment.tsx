@@ -1,6 +1,6 @@
-// === Module 4984: moment ===
+// === Module 5018: moment ===
 
-// Module 4984 (moment)
+// Module 5018 (moment)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import size from "module_2" /* 2 */;
 
@@ -8,79 +8,79 @@ const result = size.fileFinishedImporting("intl/locale-data/moment.tsx");
 
 export const momentLocales = {
   bg() {
-    return asyncRequireImpl(4985, dependencyMap.paths);
+    return asyncRequireImpl(5019, dependencyMap.paths);
   },
   cs() {
-    return asyncRequireImpl(4986, dependencyMap.paths);
+    return asyncRequireImpl(5020, dependencyMap.paths);
   },
   da() {
-    return asyncRequireImpl(4987, dependencyMap.paths);
+    return asyncRequireImpl(5021, dependencyMap.paths);
   },
   de() {
-    return asyncRequireImpl(4988, dependencyMap.paths);
+    return asyncRequireImpl(5022, dependencyMap.paths);
   },
   el() {
-    return asyncRequireImpl(4989, dependencyMap.paths);
+    return asyncRequireImpl(5023, dependencyMap.paths);
   },
-  () => asyncRequireImpl(4990, dependencyMap.paths),
-  () => asyncRequireImpl(4991, dependencyMap.paths),
-  () => asyncRequireImpl(4991, dependencyMap.paths),
+  () => asyncRequireImpl(5024, dependencyMap.paths),
+  () => asyncRequireImpl(5025, dependencyMap.paths),
+  () => asyncRequireImpl(5025, dependencyMap.paths),
   fi() {
-    return asyncRequireImpl(4992, dependencyMap.paths);
+    return asyncRequireImpl(5026, dependencyMap.paths);
   },
   fr() {
-    return asyncRequireImpl(4993, dependencyMap.paths);
+    return asyncRequireImpl(5027, dependencyMap.paths);
   },
   hr() {
-    return asyncRequireImpl(4994, dependencyMap.paths);
+    return asyncRequireImpl(5028, dependencyMap.paths);
   },
   hu() {
-    return asyncRequireImpl(4995, dependencyMap.paths);
+    return asyncRequireImpl(5029, dependencyMap.paths);
   },
   it() {
-    return asyncRequireImpl(4996, dependencyMap.paths);
+    return asyncRequireImpl(5030, dependencyMap.paths);
   },
   ja() {
-    return asyncRequireImpl(4997, dependencyMap.paths);
+    return asyncRequireImpl(5031, dependencyMap.paths);
   },
   ko() {
-    return asyncRequireImpl(4998, dependencyMap.paths);
+    return asyncRequireImpl(5032, dependencyMap.paths);
   },
   lt() {
-    return asyncRequireImpl(4999, dependencyMap.paths);
+    return asyncRequireImpl(5033, dependencyMap.paths);
   },
   nl() {
-    return asyncRequireImpl(5000, dependencyMap.paths);
+    return asyncRequireImpl(5034, dependencyMap.paths);
   },
   no() {
-    return asyncRequireImpl(5001, dependencyMap.paths);
+    return asyncRequireImpl(5035, dependencyMap.paths);
   },
   pl() {
-    return asyncRequireImpl(5002, dependencyMap.paths);
+    return asyncRequireImpl(5036, dependencyMap.paths);
   },
-  () => asyncRequireImpl(5003, dependencyMap.paths),
+  () => asyncRequireImpl(5037, dependencyMap.paths),
   ro() {
-    return asyncRequireImpl(5004, dependencyMap.paths);
+    return asyncRequireImpl(5038, dependencyMap.paths);
   },
   ru() {
-    return asyncRequireImpl(5005, dependencyMap.paths);
+    return asyncRequireImpl(5039, dependencyMap.paths);
   },
-  () => asyncRequireImpl(5006, dependencyMap.paths),
+  () => asyncRequireImpl(5040, dependencyMap.paths),
   th() {
-    return asyncRequireImpl(5007, dependencyMap.paths);
+    return asyncRequireImpl(5041, dependencyMap.paths);
   },
   tr() {
-    return asyncRequireImpl(5008, dependencyMap.paths);
+    return asyncRequireImpl(5042, dependencyMap.paths);
   },
   uk() {
-    return asyncRequireImpl(5009, dependencyMap.paths);
+    return asyncRequireImpl(5043, dependencyMap.paths);
   },
   vi() {
-    return asyncRequireImpl(5010, dependencyMap.paths);
+    return asyncRequireImpl(5044, dependencyMap.paths);
   },
-  () => asyncRequireImpl(5011, dependencyMap.paths),
-  () => asyncRequireImpl(5012, dependencyMap.paths),
+  () => asyncRequireImpl(5045, dependencyMap.paths),
+  () => asyncRequireImpl(5046, dependencyMap.paths),
   hi() {
-    return asyncRequireImpl(5013, dependencyMap.paths);
+    return asyncRequireImpl(5047, dependencyMap.paths);
   }
 };

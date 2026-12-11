@@ -1,6 +1,6 @@
-// === Module 5556: Avx512EntropyHistogramExperiment ===
+// === Module 5590: Avx512EntropyHistogramExperiment ===
 
-// Module 5556 (Avx512EntropyHistogramExperiment)
+// Module 5590 (Avx512EntropyHistogramExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

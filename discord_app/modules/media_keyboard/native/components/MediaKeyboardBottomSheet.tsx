@@ -1,18 +1,18 @@
-// === Module 19134: MediaKeyboardBottomSheet ===
+// === Module 19181: MediaKeyboardBottomSheet ===
 
-// Module 19134 (MediaKeyboardBottomSheet)
+// Module 19181 (MediaKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5375 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
-import useMountEffectDefault from "useMountEffect" /* 5734 */;
-import ChatInputUtils from "ChatInputUtils" /* 5790 */;
-import BottomSheetModalDefault from "BottomSheetModal" /* 6956 */;
-import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 12999 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5409 */;
+import HapticUtils from "HapticUtils" /* 5670 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5671 */;
+import useMountEffectDefault from "useMountEffect" /* 5768 */;
+import ChatInputUtils from "ChatInputUtils" /* 5824 */;
+import BottomSheetModalDefault from "BottomSheetModal" /* 6990 */;
+import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13042 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -38,7 +38,7 @@ const MetaQuestUtils = fn(1631);
 let closure_11 = MetaQuestUtils.isMetaQuest();
 const PlatformUtils = fn(1381);
 let closure_12 = PlatformUtils.isIOS();
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { background: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, borderRadius: nativeDefault.modules.mobile.MOBILE_MEDIA_KEYBOARD_TOP_BORDER_RADIUS } };
 let closure_13 = createStyles.createStyles(obj);
 let closure_15 = { code: "(function MediaKeyboardBottomSheetTsx1(){let[animatedIndex]=this.__closure;return animatedIndex.get()>=0;})" };

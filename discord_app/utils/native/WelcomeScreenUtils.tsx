@@ -1,18 +1,18 @@
-// === Module 13619: WelcomeScreenUtils ===
+// === Module 13659: WelcomeScreenUtils ===
 
-// Module 13619 (WelcomeScreenUtils)
+// Module 13659 (WelcomeScreenUtils)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13622 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13662 */;
 import noop from "module_19" /* 19 */;
-import WelcomeScreenStore from "WelcomeScreenStore" /* 13620 */;
-import GuildChannelStore from "GuildChannelStore" /* 5134 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import WelcomeScreenStore from "WelcomeScreenStore" /* 13660 */;
+import GuildChannelStore from "GuildChannelStore" /* 5168 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const NO_WELCOME_SCREEN = fn(13620).NO_WELCOME_SCREEN;
+const NO_WELCOME_SCREEN = fn(13660).NO_WELCOME_SCREEN;
 let closure_8 = { welcomeScreenModalVisible: false, shouldFetchGuildId: "isArray" };
 const size = fn(2);
 const result = size.fileFinishedImporting("utils/native/WelcomeScreenUtils.tsx");
@@ -20,9 +20,9 @@ const result = size.fileFinishedImporting("utils/native/WelcomeScreenUtils.tsx")
 export function useShowWelcomeModal(guildId, channelId) {
   _require = guildId;
   importDefault = channelId;
-  welcomeModalChannelId = require("module_5247").useLocation().welcomeModalChannelId;
+  welcomeModalChannelId = require("module_5281").useLocation().welcomeModalChannelId;
   noop = require("useWelcomeScreenEnabled")(channelId, guildId);
-  let obj = require("module_5247");
+  let obj = require("module_5281");
   items = [GuildStore, shouldFetchGuildId, GuildChannelStore];
   const stateFromStoresObject = require("initialize").useStateFromStoresObject(items, () => {
     if (closure_3) {
@@ -70,5 +70,5 @@ export function useShowWelcomeModal(guildId, channelId) {
 export function openWelcomeActionSheet(onHide) {
   const guildId = onHide.guildId;
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequireImpl(13623, dependencyMap.paths), "GuildWelcomeActionSheet" + guildId, { guildId, onHide: onHide.onHide });
+  obj.openLazy(asyncRequireImpl(13663, dependencyMap.paths), "GuildWelcomeActionSheet" + guildId, { guildId, onHide: onHide.onHide });
 }

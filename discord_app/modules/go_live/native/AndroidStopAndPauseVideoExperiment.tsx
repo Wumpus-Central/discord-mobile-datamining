@@ -1,6 +1,6 @@
-// === Module 15479: AndroidStopAndPauseVideoExperiment ===
+// === Module 15523: AndroidStopAndPauseVideoExperiment ===
 
-// Module 15479 (AndroidStopAndPauseVideoExperiment)
+// Module 15523 (AndroidStopAndPauseVideoExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

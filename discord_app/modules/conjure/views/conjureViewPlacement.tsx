@@ -1,9 +1,9 @@
-// === Module 18980: conjureViewPlacement ===
+// === Module 19026: conjureViewPlacement ===
 
-// Module 18980 (conjureViewPlacement)
+// Module 19026 (conjureViewPlacement)
 import apply from "apply" /* 12 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7788 */;
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 18981 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7822 */;
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 19027 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -124,7 +124,7 @@ let result = size.fileFinishedImporting("modules/conjure/views/conjureViewPlacem
 export function initialConjureViewPlacement(views, buildAppChannels) {
   ({ personal, live, channelName } = buildAppChannels);
   if (channelName === undefined) {
-    channelName = function u() {
+    channelName = function s() {
 
     };
   }
@@ -209,7 +209,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               items1 = [obj];
             }
             return items1;
-          }).slice(0, set(7788).CONJURE_MAX_VIEW_APP_CHANNELS);
+          }).slice(0, set(7822).CONJURE_MAX_VIEW_APP_CHANNELS);
           tmp6 = obj;
           const flatMapResult = found.flatMap((name) => {
             items = [name.name.trim(), name.id];
@@ -352,7 +352,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
               let merged = Object.assign(tmp6);
               let items1 = [];
               HermesBuiltin.arraySpread(flatMapResult1, HermesBuiltin.arraySpread(tmp6.appChannels, 0));
-              obj5.appChannels = items1.slice(0, set(7788).CONJURE_MAX_VIEW_APP_CHANNELS);
+              obj5.appChannels = items1.slice(0, set(7822).CONJURE_MAX_VIEW_APP_CHANNELS);
               tmp25 = obj5;
             }
             tmp22 = tmp25;
@@ -366,7 +366,7 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
   closure_130_0 = channelName;
   const obj6 = { activity: mounts.activity, voiceChannel: mounts.voiceChannel, appChannels: null };
   const appChannels1 = mounts.appChannels;
-  const substr = appChannels1.slice(0, set(7788).CONJURE_MAX_VIEW_APP_CHANNELS);
+  const substr = appChannels1.slice(0, set(7822).CONJURE_MAX_VIEW_APP_CHANNELS);
   obj6.appChannels = substr.map((name) => {
     name = name.name;
     let tmp = set(name.id);
@@ -383,6 +383,38 @@ export function initialConjureViewPlacement(views, buildAppChannels) {
     return obj;
   });
   tmp6 = obj6;
+}
+export function withConjureNewViewChannels(appChannels, views) {
+  appChannels = appChannels.appChannels;
+  set = new Set(appChannels.map((view) => view.view));
+  if (null != appChannels.activity) {
+    set.add(appChannels.activity);
+  }
+  if (null != appChannels.voiceChannel) {
+    set.add(appChannels.voiceChannel);
+  }
+  let newViewChannels = views.newViewChannels;
+  if (newViewChannels == null) {
+    newViewChannels = [];
+  }
+  const found = newViewChannels.filter((view) => !set.has(view.view));
+  let tmp3 = appChannels;
+  if (0 !== found.length) {
+    let obj = {};
+    const merged = Object.assign(appChannels);
+    items = [];
+    HermesBuiltin.arraySpread(found.map((item) => {
+      const obj = { key: null, name, view };
+      sum = sum + 1;
+      ({ name, view } = item);
+      obj.key = "channel-" + sum;
+      return obj;
+    }), HermesBuiltin.arraySpread(appChannels.appChannels, 0));
+    obj.appChannels = items.slice(0, set(7822).CONJURE_MAX_VIEW_APP_CHANNELS);
+    tmp3 = obj;
+    const arraySpreadResult = HermesBuiltin.arraySpread(appChannels.appChannels, 0);
+  }
+  return tmp3;
 }
 export function addConjureViewAppChannel(appChannels, arr) {
   if (appChannels.appChannels.length < ConjureViewsTypes.CONJURE_MAX_VIEW_APP_CHANNELS) {
@@ -443,24 +475,39 @@ export function addConjureViewAppChannel(appChannels, arr) {
   return appChannels;
 }
 export function conjureViewRows(first1, views1, appChannels1) {
+  let appChannels = first1;
   closure_1 = appChannels1;
-  set = new Set(views1.map((id) => id.id));
-  let appChannels = first1.appChannels;
-  const set1 = new Set(appChannels.map((view) => view.view));
+  set = set1;
+  if (set1 === undefined) {
+    const _Set = Set;
+    set = new Set();
+  }
+  let set2;
+  appChannels = first1.appChannels;
+  set1 = new Set(appChannels.map((view) => view.view));
   if (null != first1.activity) {
     set1.add(first1.activity);
   }
   if (null != first1.voiceChannel) {
     set1.add(first1.voiceChannel);
   }
-  items = [...set1];
-  let found = items.filter((item) => !set.has(item));
+  set2 = new Set(views1.map((id) => id.id));
+  appChannels1 = first1.appChannels;
+  const set3 = new Set(appChannels1.map((view) => view.view));
+  if (null != first1.activity) {
+    set3.add(first1.activity);
+  }
+  if (null != first1.voiceChannel) {
+    set3.add(first1.voiceChannel);
+  }
+  items = [...set3];
+  let found = items.filter((item) => !set2.has(item));
   const items1 = [
     ...views1.map((id) => {
       id = id.id;
       appChannels = id.appChannels;
       const found = appChannels.filter((view) => view.view === closure_0);
-      return {
+      const obj = {
         view: id,
         name: id.name,
         missing: false,
@@ -471,7 +518,7 @@ export function conjureViewRows(first1, views1, appChannels1) {
             currentName = existing.currentName;
           }
           if (currentName == null) {
-            currentName = appChannels1(18981)(existing.name);
+            currentName = appChannels1(19027)(existing.name);
           }
           return currentName;
         }),
@@ -486,10 +533,19 @@ export function conjureViewRows(first1, views1, appChannels1) {
             if (recordedName == null) {
               recordedName = name.trim();
             }
-            return name.name === appChannels1(18981)(recordedName);
+            return name.name === appChannels1(19027)(recordedName);
           });
         })
       };
+      if (set.has(id)) {
+        if (0 === found.length) {
+          obj.status = "cant_add";
+        }
+        return obj;
+      }
+      if (!set1.has(id)) {
+        obj.status = "unplaced";
+      }
     }),
     ...found.map((view) => {
       appChannels = view;
@@ -506,7 +562,7 @@ export function conjureViewRows(first1, views1, appChannels1) {
             currentName = existing.currentName;
           }
           if (currentName == null) {
-            currentName = appChannels1(18981)(existing.name);
+            currentName = appChannels1(19027)(existing.name);
           }
           return currentName;
         }),
@@ -521,7 +577,7 @@ export function conjureViewRows(first1, views1, appChannels1) {
             if (recordedName == null) {
               recordedName = name.trim();
             }
-            return name.name === appChannels1(18981)(recordedName);
+            return name.name === appChannels1(19027)(recordedName);
           });
         })
       };
@@ -640,12 +696,54 @@ export function conjureViewPlacementForPublish(placed) {
     if (placed.placed) {
       const tmp2 = conjureViewPlacementForMissingViews(placed);
       if (null != tmp2) {
-        return tmp2.wire;
+        const wire = tmp2.wire;
+        const _Set = Set;
+        items = [, ];
+        ({ activity: arr4[0], voice_channel: arr4[1], app_channels } = wire);
+        HermesBuiltin.arraySpread(app_channels.map((view) => view.view), 2);
+        set = new Set(items);
+        let set1 = set;
+        let newViewChannels = placed.newViewChannels;
+        if (newViewChannels == null) {
+          newViewChannels = [];
+        }
+        const found = newViewChannels.filter((view) => !set1.has(view.view));
+        let tmp21 = wire;
+        if (0 !== found.length) {
+          const obj2 = {};
+          const merged = Object.assign(wire);
+          const items1 = [];
+          HermesBuiltin.arraySpread(found.map((name) => ({ name: name.name, view: name.view })), HermesBuiltin.arraySpread(wire.app_channels, 0));
+          obj2.app_channels = items1.slice(0, ConjureViewsTypes.CONJURE_MAX_VIEW_APP_CHANNELS);
+          tmp21 = obj2;
+          const arraySpreadResult6 = HermesBuiltin.arraySpread(wire.app_channels, 0);
+        }
+        return tmp21;
       } else {
-        const obj = { activity: null, voice_channel: null, app_channels: null };
-        ({ activity: obj.activity, voiceChannel: obj.voice_channel, appChannels } = placed.mounts);
-        obj.app_channels = appChannels.map((name) => ({ name: name.name, view: name.view }));
-        return obj;
+        const obj5 = { activity: null, voice_channel: null, app_channels: null };
+        ({ activity: obj3.activity, voiceChannel: obj3.voice_channel, appChannels } = placed.mounts);
+        obj5.app_channels = appChannels.map((name) => ({ name: name.name, view: name.view }));
+        const _Set2 = Set;
+        const items2 = [, ];
+        ({ activity: arr8[0], voice_channel: arr8[1], app_channels: app_channels2 } = obj5);
+        HermesBuiltin.arraySpread(app_channels2.map((view) => view.view), 2);
+        set1 = new Set(items2);
+        let newViewChannels1 = placed.newViewChannels;
+        if (newViewChannels1 == null) {
+          newViewChannels1 = [];
+        }
+        const found1 = newViewChannels1.filter((view) => !set1.has(view.view));
+        let tmp3 = obj5;
+        if (0 !== found1.length) {
+          const obj = {};
+          const merged1 = Object.assign(obj5);
+          const items3 = [];
+          HermesBuiltin.arraySpread(found1.map((name) => ({ name: name.name, view: name.view })), HermesBuiltin.arraySpread(obj5.app_channels, 0));
+          obj.app_channels = items3.slice(0, ConjureViewsTypes.CONJURE_MAX_VIEW_APP_CHANNELS);
+          tmp3 = obj;
+          const arraySpreadResult9 = HermesBuiltin.arraySpread(obj5.app_channels, 0);
+        }
+        return tmp3;
       }
     }
   }
@@ -676,7 +774,7 @@ export function conjureViewPlacementCreatedChannels(draft, appChannels) {
       if (recordedName == null) {
         recordedName = name.trim();
       }
-      return name.name === appChannels1(18981)(recordedName);
+      return name.name === appChannels1(19027)(recordedName);
     });
   }).length;
 }

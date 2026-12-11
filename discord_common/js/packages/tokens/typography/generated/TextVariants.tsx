@@ -1,6 +1,6 @@
-// === Module 5726: TextVariants ===
+// === Module 5760: TextVariants ===
 
-// Module 5726 (TextVariants)
+// Module 5760 (TextVariants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/tokens/typography/generated/TextVariants.tsx");

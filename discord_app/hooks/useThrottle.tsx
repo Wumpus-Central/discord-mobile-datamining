@@ -1,6 +1,6 @@
-// === Module 14356: useThrottle ===
+// === Module 14400: useThrottle ===
 
-// Module 14356 (useThrottle)
+// Module 14400 (useThrottle)
 import apply from "apply" /* 12 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,10 +1,10 @@
-// === Module 20560: SoundboardCreationUtils ===
+// === Module 20608: SoundboardCreationUtils ===
 
-// Module 20560 (SoundboardCreationUtils)
+// Module 20608 (SoundboardCreationUtils)
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -443,7 +443,7 @@ export function showAddSoundboardSoundOptions(guildId) {
   const intl2 = require("util").intl;
   obj4.label = intl2.string(require("util").t["/VJ/Sp"]);
   obj4.onPress = function onPress() {
-    return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20562, dependencyMap.paths), "SoundboardRecordSoundActionSheet", { guildId, analyticsSource: "guild_settings_record" });
+    return ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(20610, dependencyMap.paths), "SoundboardRecordSoundActionSheet", { guildId, analyticsSource: "guild_settings_record" });
   };
   items = [obj4, ];
   let obj5 = { label: null, onPress: null };

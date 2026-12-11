@@ -1,11 +1,11 @@
-// === Module 9502: useTargetedOfferPromotion ===
+// === Module 9538: useTargetedOfferPromotion ===
 
-// Module 9502 (useTargetedOfferPromotion)
+// Module 9538 (useTargetedOfferPromotion)
 import Constants from "Constants" /* 1071 */;
-import StorefrontTypes from "StorefrontTypes" /* 7718 */;
-import usePromotionForApplicationDefault from "usePromotionForApplication" /* 8719 */;
-import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8720 */;
-import CollectiblesTargetedOfferPromotionUtils from "CollectiblesTargetedOfferPromotionUtils" /* 8728 */;
+import StorefrontTypes from "StorefrontTypes" /* 7752 */;
+import usePromotionForApplicationDefault from "usePromotionForApplication" /* 8755 */;
+import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8756 */;
+import CollectiblesTargetedOfferPromotionUtils from "CollectiblesTargetedOfferPromotionUtils" /* 8764 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = Constants.COLLECTIBLES_APPLICATION_ID;

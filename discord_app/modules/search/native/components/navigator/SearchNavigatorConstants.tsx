@@ -1,6 +1,6 @@
-// === Module 19470: SearchNavigatorConstants ===
+// === Module 19517: SearchNavigatorConstants ===
 
-// Module 19470 (SearchNavigatorConstants)
+// Module 19517 (SearchNavigatorConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/native/components/navigator/SearchNavigatorConstants.tsx");

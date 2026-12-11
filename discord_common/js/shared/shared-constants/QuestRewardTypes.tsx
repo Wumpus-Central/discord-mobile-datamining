@@ -1,6 +1,6 @@
-// === Module 9655: QuestRewardTypes ===
+// === Module 9690: QuestRewardTypes ===
 
-// Module 9655 (QuestRewardTypes)
+// Module 9690 (QuestRewardTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestRewardTypes.tsx");

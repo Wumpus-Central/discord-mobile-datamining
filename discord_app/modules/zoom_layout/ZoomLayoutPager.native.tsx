@@ -1,9 +1,9 @@
-// === Module 14737: ZoomLayoutPager ===
+// === Module 14781: ZoomLayoutPager ===
 
-// Module 14737 (ZoomLayoutPager)
+// Module 14781 (ZoomLayoutPager)
 import _modDef1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
 let obj = {};
-let merged = Object.assign(fn(5742).springStandard);
+let merged = Object.assign(fn(5776).springStandard);
 obj.stiffness = 100;
 obj.overshootClamping = true;
 let closure_8 = { code: "(function ZoomLayoutPagerNativeTsx1(){let[cancelAnimation,translateX,dragging,onEndDrag,onMomentumEnd,isPaging]=this.__closure;var _onMomentumEnd;cancelAnimation(translateX);if(dragging.get()){var _onEndDrag;dragging.set(false);(_onEndDrag=onEndDrag)===null||_onEndDrag===void 0||_onEndDrag();}(_onMomentumEnd=onMomentumEnd)===null||_onMomentumEnd===void 0||_onMomentumEnd();isPaging.set(false);})" };

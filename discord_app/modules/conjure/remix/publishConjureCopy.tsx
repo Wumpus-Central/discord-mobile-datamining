@@ -1,14 +1,14 @@
-// === Module 10788: publishConjureCopy ===
+// === Module 10825: publishConjureCopy ===
 
-// Module 10788 (publishConjureCopy)
+// Module 10825 (publishConjureCopy)
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
-import transitionToGuild from "transitionToGuild" /* 8960 */;
-import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10787 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10789 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10820 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
+import transitionToGuild from "transitionToGuild" /* 8996 */;
+import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10824 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10826 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10857 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 
 require = fn;
 function needsInstallConsent(arg0) {

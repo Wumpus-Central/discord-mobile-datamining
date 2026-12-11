@@ -1,6 +1,6 @@
-// === Module 5064: ThreadSearchTagSetting ===
+// === Module 5098: ThreadSearchTagSetting ===
 
-// Module 5064 (ThreadSearchTagSetting)
+// Module 5098 (ThreadSearchTagSetting)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["match_all", "match_some"]) };

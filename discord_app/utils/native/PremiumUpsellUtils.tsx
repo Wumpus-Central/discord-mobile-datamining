@@ -1,24 +1,24 @@
-// === Module 9942: PremiumUpsellUtils ===
+// === Module 9977: PremiumUpsellUtils ===
 
-// Module 9942 (PremiumUpsellUtils)
+// Module 9977 (PremiumUpsellUtils)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import _modDef3013 from "module_3013" /* 3013 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import ChatInputUtils from "ChatInputUtils" /* 5790 */;
-import FileSizeUtils from "FileSizeUtils" /* 5884 */;
-import UploadLimits from "UploadLimits" /* 6568 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 9943 */;
-import _modDef9945 from "module_9945" /* 9945 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9946 */;
-import _modDef9974 from "module_9974" /* 9974 */;
-import _modDef9975 from "module_9975" /* 9975 */;
-import _modDef9976 from "module_9976" /* 9976 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10078 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10201 */;
+import _modDef3015 from "module_3015" /* 3015 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import ChatInputUtils from "ChatInputUtils" /* 5824 */;
+import FileSizeUtils from "FileSizeUtils" /* 5918 */;
+import UploadLimits from "UploadLimits" /* 6602 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 9978 */;
+import _modDef9980 from "module_9980" /* 9980 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9981 */;
+import _modDef10009 from "module_10009" /* 10009 */;
+import _modDef10010 from "module_10010" /* 10010 */;
+import _modDef10011 from "module_10011" /* 10011 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10113 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10236 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -32,7 +32,7 @@ function getUploadUpsellDescription(stateFromStores) {
   if (obj6.isPremiumExactly(stateFromStores, React6.TIER_0)) {
     if (tmpResult.getIsEclairEnabled("PremiumUpsellUploadDescription")) {
       const intl2 = util.intl;
-      let formatResult = intl2.format(_modDef3013.zrDnxE, obj3);
+      let formatResult = intl2.format(_modDef3015.zrDnxE, obj3);
     }
     return formatResult;
   }
@@ -230,7 +230,7 @@ export default {
       if (!analyticsLocation(analyticsLocations[18])(initialUpsellKey)) {
         let obj = {
           importer() {
-                return asyncRequireImpl(10046, dependencyMap.paths).then((result) => {
+                return asyncRequireImpl(10081, dependencyMap.paths).then((result) => {
                   closure_0 = result.default;
                   return (arg0) => {
                     const obj = {};
@@ -259,7 +259,7 @@ export default {
 };
 export { getUploadUpsellDescription };
 export function getUpsellItems(stateFromStores) {
-  const obj = { key: constants3.GLOBAL_EMOJI, image: _modDef9945, activeTitle: null, passiveTitle: null, description: null };
+  const obj = { key: constants3.GLOBAL_EMOJI, image: _modDef9980, activeTitle: null, passiveTitle: null, description: null };
   const intl = util.intl;
   obj.activeTitle = intl.string(util.t.gKtr8N);
   const intl2 = util.intl;
@@ -275,7 +275,7 @@ export function getUpsellItems(stateFromStores) {
   const intl6 = util.intl;
   obj2.description = intl6.format(util.t.JxTzzb, {});
   items[1] = obj2;
-  const obj3 = { key: constants3.ANIMATED_AVATAR, image: _modDef9974, activeTitle: null, passiveTitle: null, description: null };
+  const obj3 = { key: constants3.ANIMATED_AVATAR, image: _modDef10009, activeTitle: null, passiveTitle: null, description: null };
   const intl7 = util.intl;
   obj3.activeTitle = intl7.string(util.t["tQh+gF"]);
   const intl8 = util.intl;
@@ -290,7 +290,7 @@ export function getUpsellItems(stateFromStores) {
   obj4.passiveTitle = intl11.string(util.t.tB51W4);
   obj4.description = getUploadUpsellDescription(stateFromStores);
   items[3] = obj4;
-  const obj5 = { key: constants3.BADGE, image: _modDef9975, activeTitle: null, passiveTitle: null, description: null };
+  const obj5 = { key: constants3.BADGE, image: _modDef10010, activeTitle: null, passiveTitle: null, description: null };
   const intl12 = util.intl;
   obj5.activeTitle = intl12.string(util.t["602BK4"]);
   const intl13 = util.intl;
@@ -298,7 +298,7 @@ export function getUpsellItems(stateFromStores) {
   const intl14 = util.intl;
   obj5.description = intl14.format(util.t["p7i+li"], {});
   items[4] = obj5;
-  const obj6 = { key: constants3.APP_ICONS, image: _modDef9976, activeTitle: null, passiveTitle: null, description: null };
+  const obj6 = { key: constants3.APP_ICONS, image: _modDef10011, activeTitle: null, passiveTitle: null, description: null };
   const intl15 = util.intl;
   obj6.activeTitle = intl15.string(util.t["1B1Cyn"]);
   const intl16 = util.intl;

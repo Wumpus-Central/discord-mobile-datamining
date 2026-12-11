@@ -1,10 +1,10 @@
-// === Module 15111: ConjureBuilderPreviewStore ===
+// === Module 15155: ConjureBuilderPreviewStore ===
 
-// Module 15111 (ConjureBuilderPreviewStore)
+// Module 15155 (ConjureBuilderPreviewStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
-import FramesStore from "FramesStore" /* 5398 */;
+import FramesStore from "FramesStore" /* 5432 */;
 
 require = fn;
 let applicationId = null;

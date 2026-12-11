@@ -1,22 +1,22 @@
-// === Module 16320: definitions ===
+// === Module 16362: definitions ===
 
-// Module 16320 (definitions)
+// Module 16362 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2151 */;
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
-import ActivityTypes from "ActivityTypes" /* 5587 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5837 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7890 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10592 */;
-import ActivityPlatform from "ActivityPlatform" /* 14276 */;
-import ThermalStates from "ThermalStates" /* 16317 */;
-import SKUTypes from "SKUTypes" /* 16321 */;
-import discord_common_helpers from "discord_common/helpers" /* 16322 */;
-import contextMenuIcons from "contextMenuIcons" /* 16323 */;
-import Constants from "Constants" /* 12203 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5434 */;
+import ActivityTypes from "ActivityTypes" /* 5621 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5871 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5875 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7926 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10628 */;
+import ActivityPlatform from "ActivityPlatform" /* 14320 */;
+import ThermalStates from "ThermalStates" /* 16359 */;
+import SKUTypes from "SKUTypes" /* 16363 */;
+import discord_common_helpers from "discord_common/helpers" /* 16364 */;
+import contextMenuIcons from "contextMenuIcons" /* 16365 */;
+import Constants from "Constants" /* 12246 */;
 import size from "module_2" /* 2 */;
 
 function joiEnum(number, EmbeddedActivityOrientationLockState, arg2) {
@@ -2502,7 +2502,7 @@ export const RPCCommandSchemas = {
       return obj;
     }
   },
-  [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "colors", response: "" },
+  [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "concat", response: "code" },
   [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: {
     embeddedAppSDK: true,
     request(string) {

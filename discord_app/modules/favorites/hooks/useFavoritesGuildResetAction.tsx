@@ -1,14 +1,14 @@
-// === Module 18328: useFavoritesGuildResetAction ===
+// === Module 18373: useFavoritesGuildResetAction ===
 
-// Module 18328 (useFavoritesGuildResetAction)
+// Module 18373 (useFavoritesGuildResetAction)
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
-import _modDef3925 from "module_3925" /* 3925 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import FavoritesUtils from "FavoritesUtils" /* 5078 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10749 */;
+import _modDef3959 from "module_3959" /* 3959 */;
+import UserSettings from "UserSettings" /* 5062 */;
+import FavoritesUtils from "FavoritesUtils" /* 5112 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10785 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
 
 require = fn;
 const Routes = fn(1071).Routes;
@@ -29,9 +29,9 @@ export default function useFavoritesGuildResetAction() {
     const tmpResult2 = FavoritesActionCreators;
   }, []);
   const intl = util.intl;
-  obj.label = intl.string(_modDef3925.YkET6R);
+  obj.label = intl.string(_modDef3959.YkET6R);
   const intl2 = util.intl;
-  obj.subLabel = intl2.string(_modDef3925.ZzcwNk);
+  obj.subLabel = intl2.string(_modDef3959.ZzcwNk);
   obj.perform = callback;
   return obj;
 };

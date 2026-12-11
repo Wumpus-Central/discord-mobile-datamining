@@ -1,18 +1,18 @@
-// === Module 18203: guilds/Guilds ===
+// === Module 18248: guilds/Guilds ===
 
-// Module 18203 (guilds/Guilds)
+// Module 18248 (guilds/Guilds)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15915 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15957 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
 
 require = fn;
-const YouBarNavigatorScreens = fn(10388).YouBarNavigatorScreens;
+const YouBarNavigatorScreens = fn(10424).YouBarNavigatorScreens;
 const ComponentActions = fn(1071).ComponentActions;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
@@ -21,11 +21,11 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/guilds/Guilds.tsx");
 
 export default noop.memo(function GuildsOnly() {
-  const trackTabPerformance = enabled(18204).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
-  let obj = enabled(18204);
-  const tmp5 = isChatBesideChannelList(5375)();
-  const isEligibleForQuests = enabled(9675).getIsEligibleForQuests();
-  const GuildsRenderExperiment = enabled(18205).GuildsRenderExperiment;
+  const trackTabPerformance = enabled(18249).useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
+  let obj = enabled(18249);
+  const tmp5 = isChatBesideChannelList(5409)();
+  const isEligibleForQuests = enabled(9710).getIsEligibleForQuests();
+  const GuildsRenderExperiment = enabled(18250).GuildsRenderExperiment;
   enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
   isChatBesideChannelList = undefined;
   dependencyMap = undefined;
@@ -83,7 +83,7 @@ export default noop.memo(function GuildsOnly() {
       let ComponentDispatch = enabled(1108).ComponentDispatch;
       const subscription1 = ComponentDispatch.subscribe(constants.BOTTOM_CHANNEL_SCREEN_DRAG_START, allowRender);
       let obj = isChatBesideChannelList(572);
-      let rootNavigationRef = enabled(5380).getRootNavigationRef();
+      let rootNavigationRef = enabled(5414).getRootNavigationRef();
       if (rootNavigationRef != null) {
         rootNavigationRef.addListener("state", handleNavigationChange);
       }
@@ -101,21 +101,21 @@ export default noop.memo(function GuildsOnly() {
     }
   }, items);
   if (!isChatBesideChannelList) {
-    isChatBesideChannelList = isChatBesideChannelList(5382)().isChatBesideChannelList;
+    isChatBesideChannelList = isChatBesideChannelList(5416)().isChatBesideChannelList;
   }
   if (!enabled) {
     const obj3 = { gradient: tmp5, children: null };
-    const items1 = [closure_8(tmp4(18206), {}), closure_8(tmp4(18631), {}), closure_8(tmp4(18675), {}), closure_8(tmp4(18678), { placement: "channel-list" }), , ];
+    const items1 = [closure_8(tmp4(18251), {}), closure_8(tmp4(18676), {}), closure_8(tmp4(18720), {}), closure_8(tmp4(18723), { placement: "channel-list" }), , ];
     let tmp10Result = isEligibleForQuests;
     if (isEligibleForQuests) {
-      tmp10Result = closure_8(tmp4(17230), {});
+      tmp10Result = closure_8(tmp4(17275), {});
     }
     const obj4 = { children: null };
     items1[4] = tmp10Result;
-    items1[5] = closure_8(tmp(18188).BackgroundChatHost, {});
+    items1[5] = closure_8(tmp(18233).BackgroundChatHost, {});
     obj4.children = items1;
-    obj3.children = closure_9(tmp(17142).QuestDockExternalCoordinationContextProvider, obj4);
-    let tmp10Result2 = closure_8(tmp(5264).ThemeContextProvider, obj3);
+    obj3.children = closure_9(tmp(17187).QuestDockExternalCoordinationContextProvider, obj4);
+    let tmp10Result2 = closure_8(tmp(5298).ThemeContextProvider, obj3);
   } else {
     tmp10Result2 = null;
   }

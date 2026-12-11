@@ -1,8 +1,8 @@
-// === Module 11164: StickersSearchUtils ===
+// === Module 11202: StickersSearchUtils ===
 
-// Module 11164 (StickersSearchUtils)
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6067 */;
-import StickerSendability from "StickerSendability" /* 11158 */;
+// Module 11202 (StickersSearchUtils)
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6101 */;
+import StickerSendability from "StickerSendability" /* 11196 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stickers/StickersSearchUtils.tsx");

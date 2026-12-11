@@ -1,6 +1,6 @@
-// === Module 5321: useRivePlayback ===
+// === Module 5355: useRivePlayback ===
 
-// Module 5321 (useRivePlayback)
+// Module 5355 (useRivePlayback)
 import noop from "module_19" /* 19 */;
 
 const AppState = fn(17).AppState;

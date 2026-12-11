@@ -1,6 +1,6 @@
-// === Module 10336: ? ===
+// === Module 10372: ? ===
 
-// Module 10336
+// Module 10372
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/emoji-2x.png.js");

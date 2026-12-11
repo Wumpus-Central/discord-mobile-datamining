@@ -1,19 +1,19 @@
-// === Module 10280: WhatYouLoseEmojisImage ===
+// === Module 10316: WhatYouLoseEmojisImage ===
 
-// Module 10280 (WhatYouLoseEmojisImage)
-import FastImageDefault from "FastImage" /* 5921 */;
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef10281 from "module_10281" /* 10281 */;
-import _modDef10282 from "module_10282" /* 10282 */;
+// Module 10316 (WhatYouLoseEmojisImage)
+import FastImageDefault from "FastImage" /* 5955 */;
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef10317 from "module_10317" /* 10317 */;
+import _modDef10318 from "module_10318" /* 10318 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10281 }, 3: null };
-const obj2 = { uri: _modDef10281 };
-obj[2] = { uri: _modDef10281 };
-const obj3 = { uri: _modDef10281 };
-obj[3] = { uri: _modDef10282 };
+let obj = { 1: null, 2: { uri: _modDef10317 }, 3: null };
+const obj2 = { uri: _modDef10317 };
+obj[2] = { uri: _modDef10317 };
+const obj3 = { uri: _modDef10317 };
+obj[3] = { uri: _modDef10318 };
 let closure_5 = { width: 180.5, height: 88 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/WhatYouLoseEmojisImage.tsx");

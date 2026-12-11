@@ -1,9 +1,9 @@
-// === Module 14809: useShouldPinCollectiblesEditPreview ===
+// === Module 14852: useShouldPinCollectiblesEditPreview ===
 
-// Module 14809 (useShouldPinCollectiblesEditPreview)
+// Module 14852 (useShouldPinCollectiblesEditPreview)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import NavigatorConstants from "NavigatorConstants" /* 6903 */;
+import NavigatorConstants from "NavigatorConstants" /* 6937 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/native/hooks/useShouldPinCollectiblesEditPreview.tsx");

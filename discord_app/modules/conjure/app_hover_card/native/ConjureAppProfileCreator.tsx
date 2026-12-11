@@ -1,9 +1,9 @@
-// === Module 13858: ConjureAppProfileCreator ===
+// === Module 13898: ConjureAppProfileCreator ===
 
-// Module 13858 (ConjureAppProfileCreator)
+// Module 13898 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -11,7 +11,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { footer: { marginTop: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, creator: null, text: null };
 let obj3 = { marginTop: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.creator = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12 };
@@ -24,11 +24,11 @@ export default function ConjureAppProfileCreator(creator) {
   creator = creator.creator;
   ({ guildId, onClose: importDefault } = creator);
   const tmp = closure_7();
-  const name = creator(5259).getName(creator);
+  const name = creator(5293).getName(creator);
   const obj2 = { style: tmp.footer, children: null };
   const obj3 = { style: tmp.creator, accessibilityRole: "button", accessibilityLabel: null, onPress: null, children: null };
   const intl = creator(1113).intl;
-  obj3.accessibilityLabel = intl.formatToPlainString(_modDef4345.ThorDA, { name });
+  obj3.accessibilityLabel = intl.formatToPlainString(_modDef4379.ThorDA, { name });
   obj3.onPress = function onPress() {
     closure_1_1();
     showUserProfileActionSheetDefault({ userId: creator.id });
@@ -37,9 +37,9 @@ export default function ConjureAppProfileCreator(creator) {
   items = [closure_5(creator(1188).Avatar, obj4), ];
   const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: null };
   const intl2 = tmp2(1113).intl;
-  const obj = creator(5259);
-  obj5.children = intl2.format(_modDef4345.ThorDA, { name: closure_5(creator(5725).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name") });
-  items[1] = closure_5(creator(5725).Text, obj5);
+  const obj = creator(5293);
+  obj5.children = intl2.format(_modDef4379.ThorDA, { name: closure_5(creator(5759).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name") });
+  items[1] = closure_5(creator(5759).Text, obj5);
   obj3.children = items;
   obj2.children = closure_6(closure_3, obj3);
   return closure_5(closure_4, obj2);

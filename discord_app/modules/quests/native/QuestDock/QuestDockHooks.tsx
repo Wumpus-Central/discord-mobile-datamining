@@ -1,38 +1,38 @@
-// === Module 17135: QuestDockHooks ===
+// === Module 17180: QuestDockHooks ===
 
-// Module 17135 (QuestDockHooks)
+// Module 17180 (QuestDockHooks)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import useToken from "useToken" /* 5716 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9053 */;
-import captureAdUserAction from "captureAdUserAction" /* 9688 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9700 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9789 */;
-import AssetUtils from "AssetUtils" /* 9798 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9901 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11652 */;
-import QuestDockUtils from "QuestDockUtils" /* 17137 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17139 */;
-import useYouBarMargins from "useYouBarMargins" /* 17140 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17142 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17144 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 17146 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import useToken from "useToken" /* 5750 */;
+import QuestTypes from "QuestTypes" /* 6106 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9089 */;
+import captureAdUserAction from "captureAdUserAction" /* 9723 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9735 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9824 */;
+import AssetUtils from "AssetUtils" /* 9833 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9936 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11690 */;
+import QuestDockUtils from "QuestDockUtils" /* 17182 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17184 */;
+import useYouBarMargins from "useYouBarMargins" /* 17185 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17187 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17189 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 17191 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17136 */;
+import QuestDockStore from "QuestDockStore" /* 17181 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const QuestConstants = fn(6069);
+const QuestConstants = fn(6103);
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: closure_6, QuestDockMode: metroImportDefault } = QuestConstants);
-const QuestDockConstants = fn(17138);
+const QuestDockConstants = fn(17183);
 ({ QUEST_DOCK_CLOSED_HEIGHT: closure_8, QUEST_DOCK_COLLAPSED_HEIGHT: closure_9, QUEST_DOCK_EXTERNAL_OFFSET_CLOSED: closure_10, QUEST_DOCK_EXTERNAL_OFFSET_COLLAPSED_WITH_YOU_BAR: closure_11, QUEST_DOCK_EXTERNAL_OFFSET_EXPANDED_WITH_YOU_BAR: closure_12, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: map1 } = QuestDockConstants);
 let closure_14 = { code: "(function QuestDockHooksTsx1(){let[restingQuestDockMode,minExpandedContentHeight,windowDimensions,safeArea,youBarHorizontalMargin]=this.__closure;return{restingQuestDockMode:restingQuestDockMode.get(),minExpandedContentHeight:minExpandedContentHeight.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,safeArea:safeArea.get(),youBarHorizontalMargin:youBarHorizontalMargin};})" };
 let closure_15 = { code: "(function QuestDockHooksTsx2(props,previous){let[cheapWorkletShallowEqual,QuestDockMode,scheduleOnRN,setRestingQuestDockMode,questDockWrapperSpecs,getQuestDockCollapsedWidth,youBarHorizontalMargin,QUEST_DOCK_COLLAPSED_HEIGHT,activeQuestDockMode,getQuestDockClosedWidth,QUEST_DOCK_CLOSED_HEIGHT,getQuestDockExpandedHeightLimits,youBarHeight,QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,getQuestDockExpandedWidth]=this.__closure;var _previous$restingQues;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{restingQuestDockMode:restingQuestDockMode,minExpandedContentHeight:minExpandedContentHeight,windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea}=props;switch(restingQuestDockMode){case QuestDockMode.RESET_TO_PREVIOUS:if((previous===null||previous===void 0?void 0:previous.restingQuestDockMode)===QuestDockMode.RESET_TO_PREVIOUS)return;scheduleOnRN(setRestingQuestDockMode,(_previous$restingQues=previous===null||previous===void 0?void 0:previous.restingQuestDockMode)!==null&&_previous$restingQues!==void 0?_previous$restingQues:QuestDockMode.COLLAPSED);return;case QuestDockMode.COLLAPSED:questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:0,width:getQuestDockCollapsedWidth(windowWidth,safeArea.left,safeArea.right,youBarHorizontalMargin),height:QUEST_DOCK_COLLAPSED_HEIGHT});activeQuestDockMode.set(QuestDockMode.COLLAPSED);break;case QuestDockMode.CLOSED:case QuestDockMode.SOFT_DISMISSED:questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:0,width:getQuestDockClosedWidth(windowWidth,safeArea.left,safeArea.right,youBarHorizontalMargin),height:QUEST_DOCK_CLOSED_HEIGHT});activeQuestDockMode.set(restingQuestDockMode);break;case QuestDockMode.EXPANDED:const minContentHeight=minExpandedContentHeight;const{minHeight:minHeight,maxHeight:maxHeight}=getQuestDockExpandedHeightLimits(windowHeight,safeArea.top,minContentHeight);const heightMidpoint=(maxHeight+minHeight)/2;let height;if(questDockWrapperSpecs.get().height<=QUEST_DOCK_COLLAPSED_HEIGHT){height=maxHeight;}else if(previous!=null&&questDockWrapperSpecs.get().height===getQuestDockExpandedHeightLimits(previous.windowHeight,previous.safeArea.top,minContentHeight).maxHeight){height=maxHeight;}else if(questDockWrapperSpecs.get().height>=heightMidpoint){height=maxHeight;}else{height=maxHeight;}questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:youBarHeight>0?youBarHeight:QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,width:getQuestDockExpandedWidth(windowWidth,safeArea.left,safeArea.right),height:height});activeQuestDockMode.set(QuestDockMode.EXPANDED);break;}})" };
@@ -284,7 +284,7 @@ export function useActionSheetPressHandler(questCreative) {
     obj2.sourceQuestContent = QuestTypes.QuestContent.QUEST_BAR_MOBILE;
     obj2.impressionId = questImpressionId;
     obj.captureAdUserAction(obj2);
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17147, dependencyMap.paths), "QuestDockContextMenuActionSheet", { creative, impressionId: questImpressionId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17192, dependencyMap.paths), "QuestDockContextMenuActionSheet", { creative, impressionId: questImpressionId });
   }, items);
 }
 export function useQuestDockExpandHandler(questDockCreative) {

@@ -1,9 +1,9 @@
-// === Module 20397: SavedMessagesManager ===
+// === Module 20445: SavedMessagesManager ===
 
-// Module 20397 (SavedMessagesManager)
-import SavedMessagesActions from "SavedMessagesActions" /* 11544 */;
+// Module 20445 (SavedMessagesManager)
+import SavedMessagesActions from "SavedMessagesActions" /* 11582 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 
 require = fn;
 let closure_3 = async function _refreshSavedMessages() {

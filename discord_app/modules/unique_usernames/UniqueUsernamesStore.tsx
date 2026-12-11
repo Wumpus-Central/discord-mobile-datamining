@@ -1,13 +1,13 @@
-// === Module 16676: UniqueUsernamesStore ===
+// === Module 16719: UniqueUsernamesStore ===
 
-// Module 16676 (UniqueUsernamesStore)
+// Module 16719 (UniqueUsernamesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import privDefault from "priv" /* 1457 */;
 
 let closure_2 = { taken: null, error: "JSON", rateLimited: null };
-let obj = { validations: new privDefault({ max: 100, maxAge: 60000 }), currentUsernameInvalid: false, retryAfterTime: null, suggestions: { migration: { suggestion: { username: "guild" }, fetched: false, usernameSuggestionLoading: false }, registration: { suggestion: { username: "guild" }, source: "formatToPlainString", fetched: null } } };
+let obj = { validations: new privDefault({ max: 100, maxAge: 60000 }), currentUsernameInvalid: false, retryAfterTime: null, suggestions: { migration: { suggestion: { username: "useCallback" }, fetched: false, usernameSuggestionLoading: false }, registration: { suggestion: { username: "useCallback" }, source: "formatToPlainString", fetched: null } } };
 const Store = initializeDefault.Store;
 class UniqueUsernamesStore extends Store {
 }
@@ -80,8 +80,8 @@ const uniqueUsernamesStore = new UniqueUsernamesStore(DispatcherDefault, {
     }
   },
   UNIQUE_USERNAME_SUGGESTIONS_RESET: function handleUniqueUsernameSuggestionsReset() {
-    obj.suggestions.migration = { suggestion: { username: "guild" }, fetched: false, usernameSuggestionLoading: false };
-    obj.suggestions.registration = { suggestion: { username: "guild" }, source: "formatToPlainString", fetched: null };
+    obj.suggestions.migration = { suggestion: { username: "useCallback" }, fetched: false, usernameSuggestionLoading: false };
+    obj.suggestions.registration = { suggestion: { username: "useCallback" }, source: "formatToPlainString", fetched: null };
   },
   UNIQUE_USERNAME_SUGGESTIONS_SUCCESS: function handleUniqueUsernameSuggestionsSuccess(suggestion) {
     suggestion = suggestion.suggestion;

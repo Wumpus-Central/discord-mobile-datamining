@@ -1,8 +1,9 @@
-// === Module 10756: Graphic ===
+// === Module 10792: Graphic ===
 
-// Module 10756 (Graphic)
-import GraphicTypes from "GraphicTypes" /* 5366 */;
-import FastImageDefault from "FastImage" /* 5921 */;
+// Module 10792 (Graphic)
+import native from "native" /* 5298 */;
+import GraphicTypes from "GraphicTypes" /* 5400 */;
+import FastImageDefault from "FastImage" /* 5955 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,56 +24,45 @@ function RiveGraphic(riveProps) {
   obj.children = <riveProps.rive />;
   return <View style={tmp.image}>{null}</View>;
 }
+function AnimatedAssetGraphic(fit) {
+  let str = fit.fit;
+  if (str === undefined) {
+    str = "pad";
+  }
+  ({ anchor, padColor, loop } = fit);
+  return <View style={closure_7().image}><fit.animation width="100%" height="100%" fit={str} anchor={anchor} padColor={padColor} loop={loop} aria-hidden /></View>;
+}
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-let closure_6 = { "21/9": 2.3333333333333335, "16/9": 1.7777777777777777, "6/4": 1.5, "2/1": 2, "1/1": 1 };
-const createStyles = fn(5204);
+const ASPECT_RATIO_MAP = { "21/9": 2.3333333333333335, "16/9": 1.7777777777777777, "6/4": 1.5, "2/1": 2, "1/1": 1 };
+const createStyles = fn(5238);
 let closure_7 = createStyles.createStyles({ container: { width: "100%", justifyContent: "center", alignItems: "center", overflow: "hidden" }, image: { width: "100%", height: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Graphic/native/Graphic.native.tsx");
 
+export { ASPECT_RATIO_MAP };
 export function Graphic(aspectRatio) {
   let str = aspectRatio.aspectRatio;
-  if (str === undefined) {
+  let merged = Object.assign(aspectRatio, Object.assign({ aspectRatio: 0, style: 0 }));
+  [][0] = merged;
+  if (null == str) {
+    const obj = merged(5298);
+    if (obj.isAnimatedAsset(merged)) {
+      let animatedAssetAspectRatio = merged(10793).getAnimatedAssetAspectRatio(merged.animation);
+      const tmp4Result = merged(10793);
+    }
+    let obj2 = { style: null, children: null };
+    items = [tmp2.container, , ];
+    let obj3 = { aspectRatio: animatedAssetAspectRatio };
+    items[1] = obj3;
+    items[2] = aspectRatio.style;
+    obj2.style = items;
+    obj2.children = tmp3;
+    return <View style={null}>{null}</View>;
+  }
+  if (str == null) {
     str = "16/9";
   }
-  let merged = Object.assign(aspectRatio, Object.assign({ aspectRatio: 0, style: 0 }));
-  items = [merged];
-  const obj = {
-    style: null,
-    children: noop.useMemo(() => {
-      if (obj.isImage(merged)) {
-        const obj2 = {};
-        merged = Object.assign(tmp3);
-        let tmp4 = <ImageGraphic />;
-      } else {
-        tmp4 = null;
-        if (tmpResult.isRive(tmp3)) {
-          const obj3 = {};
-          const merged1 = Object.assign(tmp3);
-          tmp4 = <RiveGraphic />;
-        }
-        tmpResult = GraphicTypes;
-      }
-      return tmp4;
-    }, items)
-  };
-  const items1 = [closure_7().container, { aspectRatio: closure_6[str] }, aspectRatio.style];
-  obj.style = items1;
-  return <View style={null}>{noop.useMemo(() => {
-    if (obj.isImage(merged)) {
-      const obj2 = {};
-      merged = Object.assign(tmp3);
-      let tmp4 = <ImageGraphic />;
-    } else {
-      tmp4 = null;
-      if (tmpResult.isRive(tmp3)) {
-        const obj3 = {};
-        const merged1 = Object.assign(tmp3);
-        tmp4 = <RiveGraphic />;
-      }
-      tmpResult = GraphicTypes;
-    }
-    return tmp4;
-  }, items)}</View>;
+  animatedAssetAspectRatio = obj[str];
+  tmp2 = closure_7();
 }

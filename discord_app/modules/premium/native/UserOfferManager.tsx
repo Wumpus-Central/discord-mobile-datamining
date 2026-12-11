@@ -1,9 +1,9 @@
-// === Module 20425: UserOfferManager ===
+// === Module 20473: UserOfferManager ===
 
-// Module 20425 (UserOfferManager)
+// Module 20473 (UserOfferManager)
 import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6020 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import UserOfferStore from "UserOfferStore" /* 6054 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 
 let require = fn;
 const PaymentGateways = fn(1082).PaymentGateways;

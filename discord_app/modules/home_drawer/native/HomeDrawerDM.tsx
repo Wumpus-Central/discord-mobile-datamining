@@ -1,17 +1,17 @@
-// === Module 18607: HomeDrawerDM ===
+// === Module 18652: HomeDrawerDM ===
 
-// Module 18607 (HomeDrawerDM)
-import Text_Text from "Text/Text" /* 5725 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9060 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10844 */;
-import ChannelRowPreview from "ChannelRowPreview" /* 10894 */;
-import BellZIcon from "BellZIcon" /* 11559 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15915 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 17395 */;
+// Module 18652 (HomeDrawerDM)
+import Text_Text from "Text/Text" /* 5759 */;
+import useChannelName from "useChannelName" /* 5855 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9096 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10881 */;
+import ChannelRowPreview from "ChannelRowPreview" /* 10931 */;
+import BellZIcon from "BellZIcon" /* 11597 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15957 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17440 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -37,9 +37,9 @@ function HomeDrawerDMExpandedChildren(channel) {
     return tmp2;
   });
   let obj2 = channel(504);
-  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(18608).useBaseChannelUnreadBadgeState(channel, false).unread });
+  const tmp3 = useMessagePreviewsDefault(channel, { unread: channel(18653).useBaseChannelUnreadBadgeState(channel, false).unread });
   closure_4 = tmp3;
-  const obj3 = channel(18608);
+  const obj3 = channel(18653);
   const items2 = [UserGuildSettingsStore];
   const stateFromStores1 = channel(504).useStateFromStores(items2, () => UserGuildSettingsStore.getChannelMuteConfig(channel.guild_id, channel.id));
   const items3 = [stateFromStores1];
@@ -95,14 +95,14 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(18575).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(18620).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = fn(17).View;
-const isMultiUserDM = fn(5057).isMultiUserDM;
+const isMultiUserDM = fn(5091).isMultiUserDM;
 const NOOP = fn(1082).NOOP;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_12 = createStyles.createStyles({ title: { flexDirection: "row", alignItems: "center", gap: 4 }, titleText: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerDM.tsx");

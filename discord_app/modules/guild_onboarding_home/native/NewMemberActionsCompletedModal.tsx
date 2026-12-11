@@ -1,6 +1,6 @@
-// === Module 20274: NewMemberActionsCompletedModal ===
+// === Module 20322: NewMemberActionsCompletedModal ===
 
-// Module 20274 (NewMemberActionsCompletedModal)
+// Module 20322 (NewMemberActionsCompletedModal)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import noop from "module_19" /* 19 */;
@@ -11,10 +11,11 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5204);
-const obj2 = { screen: { flex: 1, position: "absolute", width: "100%", height: "100%", backgroundColor: "rgba(0, 0, 0, 0.8)", display: "flex", alignItems: "center", justifyContent: "center" }, text: { marginBottom: 16 }, progressBackground: null, progressForeground: null };
+const createStyles = fn(5238);
+const obj2 = { screen: { flex: 1, position: "absolute", width: "100%", height: "100%", backgroundColor: "rgba(0, 0, 0, 0.8)", display: "flex", alignItems: "center", justifyContent: "center" }, text: { marginBottom: 16, paddingHorizontal: nativeDefault.space.PX_24, textAlign: "center" }, progressBackground: null, progressForeground: null };
 let size = { borderRadius: nativeDefault.radii.round, height: 8, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, width: "60%" };
 obj2.progressBackground = size;
+const obj3 = { marginBottom: 16, paddingHorizontal: nativeDefault.space.PX_24, textAlign: "center" };
 obj2.progressForeground = { backgroundColor: nativeDefault.unsafe_rawColors.GREEN_330, borderRadius: nativeDefault.radii.round, height: 8 };
 let closure_7 = createStyles.createStyles(obj2);
 let closure_8 = { code: "(function NewMemberActionsCompletedModalTsx1(){let[withDelay,withTiming,barWidth]=this.__closure;return{width:withDelay(500,withTiming(barWidth.get()*100+\"%\",{duration:700}))};})" };
@@ -49,7 +50,7 @@ export default function NewMemberActionsCompleted(arg0) {
   NewMemberActionsCompletedModalTsx1.__initData = tmp6;
   const animatedStyle = require("module_1659").useAnimatedStyle(NewMemberActionsCompletedModalTsx1);
   const effect1 = noop.useEffect(() => {
-    const timerId = setTimeout(() => _undefined2(5772).popWithKey(_undefined(7726).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY), 2500);
+    const timerId = setTimeout(() => _undefined2(5806).popWithKey(_undefined(7760).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY), 2500);
   }, []);
   const obj4 = { style: tmp.screen, children: null };
   const obj5 = { style: tmp.text, variant: "heading-xl/semibold", color: "text-overlay-light", children: null };

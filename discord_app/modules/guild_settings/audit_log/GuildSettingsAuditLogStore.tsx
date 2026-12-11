@@ -1,19 +1,19 @@
-// === Module 20501: GuildSettingsAuditLogStore ===
+// === Module 20549: GuildSettingsAuditLogStore ===
 
-// Module 20501 (GuildSettingsAuditLogStore)
+// Module 20549 (GuildSettingsAuditLogStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AuditLogRecord from "AuditLogRecord" /* 20502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildRoleStore from "GuildRoleStore" /* 5110 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import AuditLogRecord from "AuditLogRecord" /* 20550 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import GuildRoleStore from "GuildRoleStore" /* 5144 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 
 const require = globalThis.__r;
 
-const AuditLogChange = fn(20502).AuditLogChange;
-let closure_4 = fn(5057).isGuildSelectableChannelType;
-const hasAnyPermission = fn(5111).hasAnyPermission;
+const AuditLogChange = fn(20550).AuditLogChange;
+let closure_4 = fn(5091).isGuildSelectableChannelType;
+const hasAnyPermission = fn(5145).hasAnyPermission;
 const Constants = fn(1071);
 const AuditLogActions = Constants.AuditLogActions;
 ({ AuditLogActionTypes: closure_10, AuditLogTargetTypes: closure_11, AuditLogChangeKeys: closure_12, AUDIT_LOG_PAGE_LIMIT: map1, GuildSettingsSections: closure_14, Permissions } = Constants);

@@ -1,8 +1,8 @@
-// === Module 18629: HomeDrawerTTIFirstContentfulPaint ===
+// === Module 18674: HomeDrawerTTIFirstContentfulPaint ===
 
-// Module 18629 (HomeDrawerTTIFirstContentfulPaint)
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9707 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12157 */;
+// Module 18674 (HomeDrawerTTIFirstContentfulPaint)
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9742 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12200 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

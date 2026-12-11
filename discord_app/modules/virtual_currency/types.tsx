@@ -1,6 +1,6 @@
-// === Module 8858: types ===
+// === Module 8894: types ===
 
-// Module 8858 (types)
+// Module 8894 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/types.tsx");

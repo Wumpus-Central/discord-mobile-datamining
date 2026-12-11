@@ -1,13 +1,13 @@
-// === Module 15365: useGameOrganizationInviteSuggestions ===
+// === Module 15409: useGameOrganizationInviteSuggestions ===
 
-// Module 15365 (useGameOrganizationInviteSuggestions)
-import InstantInviteUtils from "InstantInviteUtils" /* 10677 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10690 */;
+// Module 15409 (useGameOrganizationInviteSuggestions)
+import InstantInviteUtils from "InstantInviteUtils" /* 10713 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10726 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10688 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10724 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ export default function useGameOrganizationInviteSuggestions() {
               obj5.omitUserIds = set;
               c4 = 3;
               c5 = 1;
-              const obj6 = { value: closure_2_0(10690).loadInviteSuggestions(obj5), done: false };
+              const obj6 = { value: closure_2_0(10726).loadInviteSuggestions(obj5), done: false };
               return obj6;
             }
           } else if (1 === tmp8) {
@@ -117,8 +117,8 @@ export default function useGameOrganizationInviteSuggestions() {
             c3 = 0;
             tmp4(false);
             if ("" !== tmp31.current) {
-              const result = closure_2_0(10690).searchInviteSuggestions(tmp31.current);
-              const obj = closure_2_0(10690);
+              const result = closure_2_0(10726).searchInviteSuggestions(tmp31.current);
+              const obj = closure_2_0(10726);
             }
             c5 = 3;
             return { value: "JSON", done: null };

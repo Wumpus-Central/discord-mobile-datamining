@@ -1,12 +1,12 @@
-// === Module 11850: useFetchSocialLayerStorefrontEmbedWishlist ===
+// === Module 11893: useFetchSocialLayerStorefrontEmbedWishlist ===
 
-// Module 11850 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8751 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8752 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8754 */;
+// Module 11893 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8787 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8788 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8790 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
-import WishlistStore from "WishlistStore" /* 8745 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
+import WishlistStore from "WishlistStore" /* 8781 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 

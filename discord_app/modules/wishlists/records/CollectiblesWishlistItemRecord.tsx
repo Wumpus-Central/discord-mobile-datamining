@@ -1,13 +1,13 @@
-// === Module 8748: CollectiblesWishlistItemRecord ===
+// === Module 8784: CollectiblesWishlistItemRecord ===
 
-// Module 8748 (CollectiblesWishlistItemRecord)
+// Module 8784 (CollectiblesWishlistItemRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8310 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8346 */;
 import NameplateRecord from "NameplateRecord" /* 2116 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8311 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8312 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8347 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8348 */;
 import SKURecord from "SKURecord" /* 2173 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8747 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8783 */;
 
 require = fn;
 function createCollectiblesItemFromServerResponse(collectibles_item) {
@@ -24,7 +24,7 @@ function createCollectiblesItemFromServerResponse(collectibles_item) {
     return null;
   }
 }
-let closure_3 = fn(8309).transformSKUToCollectiblesItem;
+let closure_3 = fn(8345).transformSKUToCollectiblesItem;
 const SKUProductLines = fn(1071).SKUProductLines;
 const prototype = function CollectiblesWishlistItemRecord(bundle_items) {
   const tmp2 = new prototype(bundle_items, tmp);

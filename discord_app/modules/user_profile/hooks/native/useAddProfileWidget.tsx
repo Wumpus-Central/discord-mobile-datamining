@@ -1,19 +1,19 @@
-// === Module 15830: useAddProfileWidget ===
+// === Module 15872: useAddProfileWidget ===
 
-// Module 15830 (useAddProfileWidget)
+// Module 15872 (useAddProfileWidget)
 import util from "util" /* 1113 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8853 */;
-import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10392 */;
-import WidgetUtils from "WidgetUtils" /* 14919 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 14921 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8889 */;
+import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10428 */;
+import WidgetUtils from "WidgetUtils" /* 14962 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 14964 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const Constants = fn(8738);
+const Constants = fn(8774);
 ({ TrackUserProfileEditActions: hasOwnProperty, UserProfileSections: closure_6 } = Constants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const size = fn(2);

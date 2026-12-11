@@ -1,14 +1,14 @@
-// === Module 10444: GiftingPromotionUtils ===
+// === Module 10480: GiftingPromotionUtils ===
 
-// Module 10444 (GiftingPromotionUtils)
-import dismissible_content from "dismissible_content" /* 5036 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5235 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9587 */;
-import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10446 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10447 */;
+// Module 10480 (GiftingPromotionUtils)
+import dismissible_content from "dismissible_content" /* 5070 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5269 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9622 */;
+import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10482 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10483 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PromotionsStore from "PromotionsStore" /* 9583 */;
+import PromotionsStore from "PromotionsStore" /* 9618 */;
 
 const require = globalThis.__r;
 

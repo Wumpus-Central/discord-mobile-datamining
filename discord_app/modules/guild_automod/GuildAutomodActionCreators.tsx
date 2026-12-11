@@ -1,14 +1,14 @@
-// === Module 12486: GuildAutomodActionCreators ===
+// === Module 12529: GuildAutomodActionCreators ===
 
-// Module 12486 (GuildAutomodActionCreators)
+// Module 12529 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import DataUtils from "DataUtils" /* 12487 */;
+import DataUtils from "DataUtils" /* 12530 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildRoleStore from "GuildRoleStore" /* 5110 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import GuildRoleStore from "GuildRoleStore" /* 5144 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 
 const require = globalThis.__r;
 
@@ -327,8 +327,8 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            const obj4 = { feedback_type: tmp2(8387).Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
-            tmp2(5584).trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, obj4);
+            const obj4 = { feedback_type: tmp2(8423).Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
+            tmp2(5618).trackWithMetadata(constants.GUILD_AUTOMOD_FEEDBACK, obj4);
             const HTTP = tmp2(1287).HTTP;
             const obj6 = { url: closure_1_8.GUILD_AUTOMOD_CLEAR_MENTION_RAID(_require), rejectWithError: true };
             c1 = 1;

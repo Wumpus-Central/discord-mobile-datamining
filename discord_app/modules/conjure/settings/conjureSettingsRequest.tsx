@@ -1,7 +1,7 @@
-// === Module 19022: conjureSettingsRequest ===
+// === Module 19068: conjureSettingsRequest ===
 
-// Module 19022 (conjureSettingsRequest)
-import conjureSettingValues from "conjureSettingValues" /* 15122 */;
+// Module 19068 (conjureSettingsRequest)
+import conjureSettingValues from "conjureSettingValues" /* 15166 */;
 import size from "module_2" /* 2 */;
 
 function conjureSettingsEntryRequired(kind) {

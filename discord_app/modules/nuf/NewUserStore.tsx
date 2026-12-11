@@ -1,6 +1,6 @@
-// === Module 5778: NewUserStore ===
+// === Module 5812: NewUserStore ===
 
-// Module 5778 (NewUserStore)
+// Module 5812 (NewUserStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

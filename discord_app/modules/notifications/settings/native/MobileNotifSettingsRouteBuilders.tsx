@@ -1,9 +1,9 @@
-// === Module 18092: MobileNotifSettingsRouteBuilders ===
+// === Module 18137: MobileNotifSettingsRouteBuilders ===
 
-// Module 18092 (MobileNotifSettingsRouteBuilders)
+// Module 18137 (MobileNotifSettingsRouteBuilders)
 import util from "util" /* 1113 */;
-import _modDef3273 from "module_3273" /* 3273 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17570 */;
+import _modDef3277 from "module_3277" /* 3277 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17615 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/settings/native/MobileNotifSettingsRouteBuilders.tsx");
@@ -11,7 +11,7 @@ const result = size.fileFinishedImporting("modules/notifications/settings/native
 export function buildOverviewCategoriesSection() {
   const obj = { label: null, settings: null };
   const intl = util.intl;
-  obj.label = intl.string(_modDef3273.ZbuMjU);
+  obj.label = intl.string(_modDef3277.ZbuMjU);
   items = [MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_CALLS_MESSAGES, MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS, MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_FRIENDS_ACTIVITY, MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_SERVERS];
   obj.settings = items;
   return obj;

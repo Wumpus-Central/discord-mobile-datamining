@@ -1,32 +1,32 @@
-// === Module 13768: ForumChannel ===
+// === Module 13808: ForumChannel ===
 
-// Module 13768 (ForumChannel)
+// Module 13808 (ForumChannel)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6645 */;
-import Tracking from "Tracking" /* 8234 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8258 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9053 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9356 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9361 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 10995 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 11528 */;
-import ForumPostDefault from "ForumPost" /* 12387 */;
-import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12419 */;
-import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 13777 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5972 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6679 */;
+import Tracking from "Tracking" /* 8270 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8294 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9089 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9392 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9397 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11032 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 11566 */;
+import ForumPostDefault from "ForumPost" /* 12430 */;
+import ForumPostPlaceholderDefault from "ForumPostPlaceholder" /* 12462 */;
+import CreateGameInvitePostModalActionCreators from "CreateGameInvitePostModalActionCreators" /* 13817 */;
 import noop from "module_19" /* 19 */;
-import LurkingStore from "LurkingStore" /* 5137 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6128 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import DraftStore from "DraftStore" /* 8235 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6039 */;
-import TextStyles_mod from "TextStyles" /* 5809 */;
+import LurkingStore from "LurkingStore" /* 5171 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6162 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import DraftStore from "DraftStore" /* 8271 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6073 */;
+import TextStyles_mod from "TextStyles" /* 5843 */;
 
 const require = globalThis.__r;
 
@@ -132,7 +132,7 @@ function SortAndViewOptions(channel) {
   items = [id];
   const callback = noop.useCallback(() => {
     const combined = "ForumDisplaySettingsActionSheet-" + id;
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13771, dependencyMap.paths), combined, {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13811, dependencyMap.paths), combined, {
       channelId: id,
       onClose() {
         ActionSheetActionCreatorsDefault.hideActionSheet(combined);
@@ -148,7 +148,7 @@ function SortAndViewOptions(channel) {
     stringResult = string(t.xyYt8A);
   }
   isMediaChannelResult = channel.isMediaChannel();
-  return closure_15(id(5739).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13077).ArrowsUpDownIcon, { size: "xxs" }) });
+  return closure_15(id(5773).Button, { variant: "secondary", text: stringResult, onPress: callback, size: "sm", icon: closure_15(id(13120).ArrowsUpDownIcon, { size: "xxs" }) });
 }
 function TagFilter(channel) {
   channel = channel.channel;
@@ -156,10 +156,10 @@ function TagFilter(channel) {
   const intl = channel(1113).intl;
   obj.text = intl.string(channel(1113).t["112vVE"]);
   obj.onPress = function handlePress() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13772, dependencyMap.paths), "ForumTagFilterActionSheet", { channel });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(13812, dependencyMap.paths), "ForumTagFilterActionSheet", { channel });
   };
-  obj.icon = closure_15(channel(8822).TagIcon, { size: "xxs" });
-  return closure_15(channel(5739).Button, obj);
+  obj.icon = closure_15(channel(8858).TagIcon, { size: "xxs" });
+  return closure_15(channel(5773).Button, obj);
 }
 function getForumItemType(arg0) {
   let str = "thread";
@@ -414,10 +414,10 @@ function onCreatePostWithoutPermission() {
   ToastActionCreatorsDefault.open("FORUM_NO_POST_PERMISSION_HELP", obj2);
 }
 const View = fn(17).View;
-const useForumChannelStore = fn(12388).useForumChannelStore;
+const useForumChannelStore = fn(12431).useForumChannelStore;
 const Constants = fn(1071);
 ({ AnalyticsObjects: closure_11, AnalyticsPages: closure_12, AnalyticsSections: map1 } = Constants);
-let closure_14 = fn(11645).getVoicePanelDockButtonsTop;
+let closure_14 = fn(11683).getVoicePanelDockButtonsTop;
 const Fonts = fn(1082).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_15, Fragment: closure_16, jsxs: closure_17 } = jsxProd);
@@ -428,7 +428,7 @@ const missing_permission_archived_threads = "missing_permission_archived_threads
 const loading_section = "loading_section";
 let items = ["archived_section", "search_section", "missing_permission_search", "missing_permission_archived_threads", "loading_section"];
 const set = new Set(items);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { background: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, headerRow: { display: "flex", flexDirection: "row", justifyContent: "space-between", paddingHorizontal: 12, paddingVertical: 8 }, headerLeftContainer: { flexDirection: "row", alignItems: "center", gap: 8 }, headerDivider: null, container: null, noHeight: null, list: null, section: null, divider: null, missingPermissionContainer: null, missingPermissionText: null };
 let size = { backgroundColor: nativeDefault.colors.BORDER_SUBTLE, width: "100%", height: 1 };
 obj2.headerDivider = size;
@@ -637,7 +637,7 @@ export default function ForumChannel(channel) {
   const obj14 = { accessibilityLabel: null, icon: null, disabled: null, positionBottom: null, onPress: null, onPressDisabled: null, accessibilityHint: null };
   const intl = tmp2(tmp3[17]).intl;
   obj14.accessibilityLabel = intl.string(channel(analyticsLocations[17]).t.TyAuoT);
-  obj14.icon = require("module_13780");
+  obj14.icon = require("module_13820");
   obj14.disabled = tmp17;
   obj14.positionBottom = sum;
   obj14.onPress = callback1;

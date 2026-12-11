@@ -1,20 +1,20 @@
-// === Module 13692: PaintIllocon ===
+// === Module 13732: PaintIllocon ===
 
-// Module 13692 (PaintIllocon)
-import FastImageDefault from "FastImage" /* 5921 */;
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef13693 from "module_13693" /* 13693 */;
-import _modDef13694 from "module_13694" /* 13694 */;
-import _modDef13695 from "module_13695" /* 13695 */;
+// Module 13732 (PaintIllocon)
+import FastImageDefault from "FastImage" /* 5955 */;
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef13733 from "module_13733" /* 13733 */;
+import _modDef13734 from "module_13734" /* 13734 */;
+import _modDef13735 from "module_13735" /* 13735 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13693 }, 3: null };
-const obj2 = { uri: _modDef13693 };
-obj[2] = { uri: _modDef13694 };
-const obj3 = { uri: _modDef13694 };
-obj[3] = { uri: _modDef13695 };
+let obj = { 1: null, 2: { uri: _modDef13733 }, 3: null };
+const obj2 = { uri: _modDef13733 };
+obj[2] = { uri: _modDef13734 };
+const obj3 = { uri: _modDef13734 };
+obj[3] = { uri: _modDef13735 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PaintIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function PaintIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6917).getAssetSource(obj);
+  obj.source = num(6951).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

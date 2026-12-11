@@ -1,6 +1,6 @@
-// === Module 10638: useNavigatorBackHandler ===
+// === Module 10674: useNavigatorBackHandler ===
 
-// Module 10638 (useNavigatorBackHandler)
+// Module 10674 (useNavigatorBackHandler)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

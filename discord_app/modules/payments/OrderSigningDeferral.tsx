@@ -1,8 +1,8 @@
-// === Module 9512: OrderSigningDeferral ===
+// === Module 9547: OrderSigningDeferral ===
 
-// Module 9512 (OrderSigningDeferral)
-import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9513 */;
-import StripeNextAction from "StripeNextAction" /* 9514 */;
+// Module 9547 (OrderSigningDeferral)
+import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9548 */;
+import StripeNextAction from "StripeNextAction" /* 9549 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -94,7 +94,7 @@ let closure_8 = async function _performSigningDeferralAction(arg0) {
     }
   }
 };
-const OrderStatus = fn(5951).OrderStatus;
+const OrderStatus = fn(5985).OrderStatus;
 const prototype = function PaymentRedirectUrlMissingError() {
   const tmp2 = new tmp("Payment redirect context has no redirect url", new.target);
   tmp2.name = "PaymentRedirectUrlMissing";
@@ -157,6 +157,27 @@ export function getStripeNextActionContext(billing_facet) {
     prop1 = null;
   }
   return prop1;
+}
+export function getStripe3DSContext(billing_facet) {
+  billing_facet = null;
+  if (null != billing_facet) {
+    billing_facet = billing_facet.billing_facet;
+  }
+  let prop;
+  if (billing_facet != null) {
+    prop = billing_facet.order_signing_deferral_context;
+  }
+  if (prop == null) {
+    prop = null;
+  }
+  let stripe_3ds_context;
+  if (prop != null) {
+    stripe_3ds_context = prop.stripe_3ds_context;
+  }
+  if (stripe_3ds_context == null) {
+    stripe_3ds_context = null;
+  }
+  return stripe_3ds_context;
 }
 export function isAwaitingStripeNextAction(status) {
   let tmp = null != status;

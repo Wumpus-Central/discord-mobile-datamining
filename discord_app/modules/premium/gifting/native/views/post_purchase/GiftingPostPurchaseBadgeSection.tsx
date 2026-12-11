@@ -1,16 +1,16 @@
-// === Module 13922: GiftingPostPurchaseBadgeSection ===
+// === Module 13962: GiftingPostPurchaseBadgeSection ===
 
-// Module 13922 (GiftingPostPurchaseBadgeSection)
+// Module 13962 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2973 from "module_2973" /* 2973 */;
-import _modDef2979 from "module_2979" /* 2979 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import _modDef8602 from "module_8602" /* 8602 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10453 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13916 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13923 */;
+import _modDef2975 from "module_2975" /* 2975 */;
+import _modDef2981 from "module_2981" /* 2981 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import _modDef8638 from "module_8638" /* 8638 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10489 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13956 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13963 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -43,7 +43,7 @@ function GiftingBadgeTier(tier) {
   ({ a11yLabel, incomingFill, outgoingFill, isFirst, isLast } = tier);
   const tmp = closure_10();
   const intl = util.intl;
-  const formatToPlainStringResult = intl.formatToPlainString(_modDef2973.QsbVMM, { count: closure_7(tier2) });
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef2975.QsbVMM, { count: closure_7(tier2) });
   const obj2 = { style: null, accessible: true, accessibilityLabel: "" + a11yLabel + ", " + formatToPlainStringResult, children: null };
   items = [tmp.tier, { width: tier.width }];
   obj2.style = items;
@@ -106,7 +106,7 @@ function GiftingBadgeTierTrack(tiers) {
       num = first / tiers.length;
     }
   }
-  const findIndexResult = tiers.findIndex((state) => state.state === ref(13923).TierState.CURRENT);
+  const findIndexResult = tiers.findIndex((state) => state.state === ref(13963).TierState.CURRENT);
   c6 = findIndexResult;
   items = [first > 0 && result > first, findIndexResult, first, result];
   const callback = obj.useCallback((nativeEvent) => {
@@ -130,17 +130,17 @@ function GiftingBadgeTierTrack(tiers) {
   }, items);
   const obj2 = { ref, horizontal: true, scrollEnabled: first > 0 && result > first, showsHorizontalScrollIndicator: false, contentContainerStyle: closure_10().tiers, accessibilityLabel: null, onLayout: null, children: null };
   const intl = ref(1113).intl;
-  obj2.accessibilityLabel = intl.string(first(2979)["6iMo+4"]);
+  obj2.accessibilityLabel = intl.string(first(2981)["6iMo+4"]);
   obj2.onLayout = callback;
   obj2.children = tiers.map((tier) => React5(GiftingBadgeTier, { tier, width: num }, tier.tier.key));
   return closure_8(num, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_7 = fn(8854).getSingleRequirementThreshold;
+let closure_7 = fn(8890).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { tiers: { flexGrow: 1, paddingVertical: nativeDefault.space.PX_12 }, tier: { alignItems: "center" }, tierTrack: null, connector: null, connectorIncoming: null, connectorOutgoing: null, connectorSpacer: null, connectorFill: null, tierFrame: null, tierFrameCurrent: null, tierFrameLocked: null, tierIconLocked: null, tierLabel: null, footer: null };
 let obj3 = { flexGrow: 1, paddingVertical: nativeDefault.space.PX_12 };
 obj2.tierTrack = { flexDirection: "row", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_4 };
@@ -156,8 +156,8 @@ obj2.connectorFill = { height: "100%", backgroundColor: nativeDefault.colors.BAC
 let size = { width: 60, height: 60, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj2.tierFrame = size;
 const obj8 = { height: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
-obj2.tierFrameCurrent = { borderWidth: 2, borderColor: nativeDefault.colors.BORDER_FOCUS };
-let obj9 = { borderWidth: 2, borderColor: nativeDefault.colors.BORDER_FOCUS };
+obj2.tierFrameCurrent = { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND };
+let obj9 = { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj2.tierFrameLocked = { backgroundColor: "transparent", borderWidth: 1.5, borderStyle: "dashed", borderColor: nativeDefault.colors.BORDER_STRONG };
 obj2.tierIconLocked = { opacity: 0.3 };
 obj2.tierLabel = { textAlign: "center" };
@@ -181,9 +181,9 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     let tmp9Result = null != isExpanded;
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: null };
-      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8602, text: null, onPress: null };
+      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8638, text: null, onPress: null };
       const intl = util.intl;
-      obj9.text = intl.string(_modDef2979.pDCIPB);
+      obj9.text = intl.string(_modDef2981.pDCIPB);
       obj9.onPress = onSendGift;
       obj5.children = React5(components_Button_Button.Button, obj9);
       tmp9Result = React5(timestampProducer, obj5);

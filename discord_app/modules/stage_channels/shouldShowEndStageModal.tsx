@@ -1,10 +1,10 @@
-// === Module 14346: shouldShowEndStageModal ===
+// === Module 14390: shouldShowEndStageModal ===
 
-// Module 14346 (shouldShowEndStageModal)
+// Module 14390 (shouldShowEndStageModal)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6043 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6045 */;
-import StageInstanceStore from "StageInstanceStore" /* 5058 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6077 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6079 */;
+import StageInstanceStore from "StageInstanceStore" /* 5092 */;
 
 const require = globalThis.__r;
 

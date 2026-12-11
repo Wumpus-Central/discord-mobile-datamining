@@ -1,9 +1,9 @@
-// === Module 15044: MicrophoneWarningIcon ===
+// === Module 15088: MicrophoneWarningIcon ===
 
-// Module 15044 (MicrophoneWarningIcon)
+// Module 15088 (MicrophoneWarningIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod15045 from "module_15045" /* 15045 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod15089 from "module_15089" /* 15089 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MicrophoneWarningIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod15045, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod15089, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

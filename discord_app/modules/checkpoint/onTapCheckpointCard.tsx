@@ -1,8 +1,8 @@
-// === Module 12559: onTapCheckpointCard ===
+// === Module 12602: onTapCheckpointCard ===
 
-// Module 12559 (onTapCheckpointCard)
+// Module 12602 (onTapCheckpointCard)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 
 const require = fn;
 let closure_4 = async function _onTapCheckpointCard(arg0) {

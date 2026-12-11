@@ -1,9 +1,9 @@
-// === Module 17039: FullscreenEnterIcon ===
+// === Module 17084: FullscreenEnterIcon ===
 
-// Module 17039 (FullscreenEnterIcon)
+// Module 17084 (FullscreenEnterIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod17040 from "module_17040" /* 17040 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod17085 from "module_17085" /* 17085 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FullscreenEnterIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17040, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17085, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

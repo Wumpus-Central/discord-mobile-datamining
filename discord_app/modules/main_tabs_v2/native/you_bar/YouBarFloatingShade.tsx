@@ -1,25 +1,25 @@
-// === Module 18669: YouBarFloatingShade ===
+// === Module 18714: YouBarFloatingShade ===
 
-// Module 18669 (YouBarFloatingShade)
+// Module 18714 (YouBarFloatingShade)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5373 */;
-import useChatLayoutDefault from "useChatLayout" /* 5382 */;
-import useToken from "useToken" /* 5716 */;
-import LinearGradientDefault from "LinearGradient" /* 5752 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17144 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5407 */;
+import useChatLayoutDefault from "useChatLayout" /* 5416 */;
+import useToken from "useToken" /* 5750 */;
+import LinearGradientDefault from "LinearGradient" /* 5786 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17189 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5228 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5262 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(17141).YOU_BAR_GRADIENT_EXTRA_HEIGHT;
-const GUILD_LIST_WIDTH = fn(18551).GUILD_LIST_WIDTH;
+let closure_5 = fn(17186).YOU_BAR_GRADIENT_EXTRA_HEIGHT;
+const GUILD_LIST_WIDTH = fn(18596).GUILD_LIST_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_10 = createStyles.createStyles({ container: { position: "absolute", bottom: 0, left: 0, right: 0 } });
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/YouBarFloatingShade.tsx");

@@ -1,6 +1,6 @@
-// === Module 5202: utils/Color ===
+// === Module 5236: utils/Color ===
 
-// Module 5202 (utils/Color)
+// Module 5236 (utils/Color)
 import _slicedToArray from "module_32" /* 32 */;
 
 function hslToRgb(alpha) {

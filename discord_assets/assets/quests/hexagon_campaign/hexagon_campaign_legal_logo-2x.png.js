@@ -1,6 +1,6 @@
-// === Module 17353: ? ===
+// === Module 17398: ? ===
 
-// Module 17353
+// Module 17398
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/hexagon_campaign/hexagon_campaign_legal_logo-2x.png.js");

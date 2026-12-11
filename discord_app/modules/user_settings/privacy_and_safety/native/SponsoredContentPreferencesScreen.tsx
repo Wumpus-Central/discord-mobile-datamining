@@ -1,13 +1,13 @@
-// === Module 18028: SponsoredContentPreferencesScreen ===
+// === Module 18073: SponsoredContentPreferencesScreen ===
 
-// Module 18028 (SponsoredContentPreferencesScreen)
+// Module 18073 (SponsoredContentPreferencesScreen)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
-import SettingLayoutDefault from "SettingLayout" /* 16655 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
+import SettingLayoutDefault from "SettingLayout" /* 16698 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const MobileUserSettings = fn(8439).MobileUserSettings;
+const MobileUserSettings = fn(8475).MobileUserSettings;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
 const size = fn(2);

@@ -1,10 +1,10 @@
-// === Module 5407: GameConsoleStore ===
+// === Module 5441: GameConsoleStore ===
 
-// Module 5407 (GameConsoleStore)
+// Module 5441 (GameConsoleStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SessionsStore from "SessionsStore" /* 5408 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import SessionsStore from "SessionsStore" /* 5442 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
 
 let c2 = null;
 let obj = null;

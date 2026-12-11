@@ -1,6 +1,6 @@
-// === Module 11569: ? ===
+// === Module 11607: ? ===
 
-// Module 11569
+// Module 11607
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BookmarksSpotIllustration-2x.png.js");

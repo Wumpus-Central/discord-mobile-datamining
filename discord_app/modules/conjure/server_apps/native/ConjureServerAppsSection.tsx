@@ -1,11 +1,11 @@
-// === Module 20533: ConjureServerAppsSection ===
+// === Module 20581: ConjureServerAppsSection ===
 
-// Module 20533 (ConjureServerAppsSection)
+// Module 20581 (ConjureServerAppsSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 13835 */;
-import GuildSettingsModalIntegrationsAppsDefault from "GuildSettingsModalIntegrationsApps" /* 20531 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 13875 */;
+import GuildSettingsModalIntegrationsAppsDefault from "GuildSettingsModalIntegrationsApps" /* 20579 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ export default function ConjureServerAppsSection(arg0) {
   let obj = {};
   const merged = Object.assign(arg0);
   const intl = util.intl;
-  obj.title = intl.string(_modDef4345.EPSYTs);
+  obj.title = intl.string(_modDef4379.EPSYTs);
   obj.renderIcon = function renderIcon(application) {
     const obj = { application, size: 32, radius: nativeDefault.radii.sm };
     return jsx(ConjureAppSheetIconDefault, { application, size: 32, radius: nativeDefault.radii.sm });

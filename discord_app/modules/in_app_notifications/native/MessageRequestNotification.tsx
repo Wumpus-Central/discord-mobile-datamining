@@ -1,6 +1,6 @@
-// === Module 11575: MessageRequestNotification ===
+// === Module 11613: MessageRequestNotification ===
 
-// Module 11575 (MessageRequestNotification)
+// Module 11613 (MessageRequestNotification)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,9 +21,9 @@ export default function MessageRequestInAppNotification(notification) {
     return obj;
   }, items);
   const callback = noop.useCallback(() => {
-    numMutualGuilds(10876).clearNotification();
-    const obj = numMutualGuilds(10876);
-    const rootNavigationRef = author(5380).getRootNavigationRef();
+    numMutualGuilds(10913).clearNotification();
+    const obj = numMutualGuilds(10913);
+    const rootNavigationRef = author(5414).getRootNavigationRef();
     if (rootNavigationRef != null) {
       rootNavigationRef.navigate("message-requests");
     }
@@ -32,8 +32,8 @@ export default function MessageRequestInAppNotification(notification) {
   const obj3 = { text: null };
   let intl = author(1113).intl;
   obj3.text = intl.string(author(1113).t["Bx4/Lf"]);
-  obj.children = jsx(author(10892).SystemMessageText, { text: null });
+  obj.children = jsx(author(10929).SystemMessageText, { text: null });
   obj.onPress = callback;
   obj.notification = notification;
-  return jsx(author(10930).NotificationPressable, { icon: jsx(author(1188).Avatar, { user: author, size: author(1188).AvatarSizes.NORMAL, guildId: "t" }), header: memo, children: null, onPress: null, notification: null });
+  return jsx(author(10967).NotificationPressable, { icon: jsx(author(1188).Avatar, { user: author, size: author(1188).AvatarSizes.NORMAL, guildId: "t" }), header: memo, children: null, onPress: null, notification: null });
 };

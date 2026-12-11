@@ -1,11 +1,11 @@
-// === Module 18587: useHomeDrawerGuildTyping ===
+// === Module 18632: useHomeDrawerGuildTyping ===
 
-// Module 18587 (useHomeDrawerGuildTyping)
+// Module 18632 (useHomeDrawerGuildTyping)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import TypingStore from "TypingStore" /* 12406 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5172 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import TypingStore from "TypingStore" /* 12449 */;
 
 const require = globalThis.__r;
 
@@ -17,7 +17,7 @@ function areHomeDrawerGuildTypingStatesEqual(typingChannelId, typingChannelId2) 
   }
   return result;
 }
-const isThread = fn(5057).isThread;
+const isThread = fn(5091).isThread;
 let closure_7 = { typingChannelId: "t", typingChannelName: "formatToPlainString", typingUserIds: [] };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/home_drawer/native/useHomeDrawerGuildTyping.tsx");

@@ -1,7 +1,7 @@
-// === Module 7648: useStartProviderConnection ===
+// === Module 7682: useStartProviderConnection ===
 
-// Module 7648 (useStartProviderConnection)
-import LinkingDefault from "Linking" /* 5913 */;
+// Module 7682 (useStartProviderConnection)
+import LinkingDefault from "Linking" /* 5947 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,15 +1,15 @@
-// === Module 16327: application ===
+// === Module 16369: application ===
 
-// Module 16327 (application)
+// Module 16369 (application)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import RPCErrorDefault from "RPCError" /* 7751 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7860 */;
-import TestModeUtils from "TestModeUtils" /* 9508 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14277 */;
-import RPCHelpers from "RPCHelpers" /* 14280 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16328 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16329 */;
+import RPCErrorDefault from "RPCError" /* 7785 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7896 */;
+import TestModeUtils from "TestModeUtils" /* 10294 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14321 */;
+import RPCHelpers from "RPCHelpers" /* 14324 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16370 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16371 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 
 require = fn;
@@ -69,7 +69,7 @@ export default {
     }
   },
   [RPCCommands.GET_APPLICATION_TICKET]: {
-    scope: fn(5883).RPC_LOCAL_SCOPE,
+    scope: fn(5917).RPC_LOCAL_SCOPE,
     handler(socket) {
       const id = socket.socket.application.id;
       if (null == id) {

@@ -1,6 +1,6 @@
-// === Module 7841: useToggleDraft ===
+// === Module 7877: useToggleDraft ===
 
-// Module 7841 (useToggleDraft)
+// Module 7877 (useToggleDraft)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

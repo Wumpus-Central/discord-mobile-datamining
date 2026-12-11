@@ -1,11 +1,11 @@
-// === Module 9337: guild_profile/GuildProfileUtils ===
+// === Module 9373: guild_profile/GuildProfileUtils ===
 
-// Module 9337 (guild_profile/GuildProfileUtils)
+// Module 9373 (guild_profile/GuildProfileUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import tinycolorDefault from "tinycolor" /* 8315 */;
-import useAvatarColor from "useAvatarColor" /* 8650 */;
+import tinycolorDefault from "tinycolor" /* 8351 */;
+import useAvatarColor from "useAvatarColor" /* 8686 */;
 import _slicedToArray from "module_32" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 
 const useAvatarColorDefault = useAvatarColor;
 

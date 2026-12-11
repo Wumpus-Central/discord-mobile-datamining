@@ -1,6 +1,6 @@
-// === Module 13907: useGiftingPromotionDefaultSelection ===
+// === Module 13947: useGiftingPromotionDefaultSelection ===
 
-// Module 13907 (useGiftingPromotionDefaultSelection)
+// Module 13947 (useGiftingPromotionDefaultSelection)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/hooks/useGiftingPromotionDefaultSelection.tsx");

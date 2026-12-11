@@ -1,11 +1,11 @@
-// === Module 12926: CustomTypingIndicatorAnimatedEmoji ===
+// === Module 12969: CustomTypingIndicatorAnimatedEmoji ===
 
-// Module 12926 (CustomTypingIndicatorAnimatedEmoji)
+// Module 12969 (CustomTypingIndicatorAnimatedEmoji)
 import user from "user" /* 1402 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import EmojiDefault from "Emoji" /* 7593 */;
-import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12927 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import EmojiDefault from "Emoji" /* 7627 */;
+import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12970 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
@@ -17,7 +17,7 @@ require = fn;
 const AppStates = fn(1071).AppStates;
 const jsx = fn(21).jsx;
 let c8 = 320;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_9 = createStyles.createStyles((width) => {
   const obj = { emojiContainer: { width, height: width, alignItems: "center", justifyContent: "center" }, textEmoji: null, imageEmoji: { width, height: width } };
   const size = { width: 18 * width / 14, height: 18 * width / 14, textAlign: "center", fontSize: 12 * width / 14, lineHeight: 18 * width / 14 };

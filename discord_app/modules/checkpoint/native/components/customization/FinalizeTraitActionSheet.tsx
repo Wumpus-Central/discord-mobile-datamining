@@ -1,9 +1,9 @@
-// === Module 12877: FinalizeTraitActionSheet ===
+// === Module 12920: FinalizeTraitActionSheet ===
 
-// Module 12877 (FinalizeTraitActionSheet)
+// Module 12920 (FinalizeTraitActionSheet)
 import jsxProd from "jsxProd" /* 21 */;
-import _modDef3563 from "module_3563" /* 3563 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import _modDef3597 from "module_3597" /* 3597 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;
@@ -14,21 +14,21 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
   let obj = { startExpanded: true, header: null, children: null };
   const obj2 = { title: null };
   const intl = onSelectOption(1113).intl;
-  obj2.title = intl.string(_modDef3563.Zl5vPW);
-  obj.header = jsx(onSelectOption(7612).BottomSheetTitleHeader, { title: null });
+  obj2.title = intl.string(_modDef3597.Zl5vPW);
+  obj.header = jsx(onSelectOption(7646).BottomSheetTitleHeader, { title: null });
   const obj3 = { hasIcons: false, accessibilityLabel: null, defaultValue: null, onChange: null, children: null };
   const intl2 = onSelectOption(1113).intl;
-  obj3.accessibilityLabel = intl2.string(_modDef3563.Zl5vPW);
+  obj3.accessibilityLabel = intl2.string(_modDef3597.Zl5vPW);
   obj3.defaultValue = onSelectOption.selectedOption;
   obj3.onChange = function onChange(arg0) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     onSelectOption(arg0);
   };
-  const prop = onSelectOption(6504).FINALIZE_MORE_OPTIONS;
+  const prop = onSelectOption(6538).FINALIZE_MORE_OPTIONS;
   obj3.children = prop.map((value) => {
-    const obj = { value, label: onSelectOption(6504).getCustomizationOptionName(value) };
-    return jsx(onSelectOption(6909).TableRadioRow, { value, label: onSelectOption(6504).getCustomizationOptionName(value) }, value);
+    const obj = { value, label: onSelectOption(6538).getCustomizationOptionName(value) };
+    return jsx(onSelectOption(6943).TableRadioRow, { value, label: onSelectOption(6538).getCustomizationOptionName(value) }, value);
   });
-  obj.children = jsx(onSelectOption(6906).TableRadioGroup, { hasIcons: false, accessibilityLabel: null, defaultValue: null, onChange: null, children: null });
-  return jsx(onSelectOption(7669).ActionSheet, { startExpanded: true, header: null, children: null });
+  obj.children = jsx(onSelectOption(6940).TableRadioGroup, { hasIcons: false, accessibilityLabel: null, defaultValue: null, onChange: null, children: null });
+  return jsx(onSelectOption(7703).ActionSheet, { startExpanded: true, header: null, children: null });
 };

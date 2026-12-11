@@ -1,9 +1,9 @@
-// === Module 5763: useScaledTextLineHeight ===
+// === Module 5797: useScaledTextLineHeight ===
 
-// Module 5763 (useScaledTextLineHeight)
-import Text_Text from "Text/Text" /* 5725 */;
-import useFontScale from "useFontScale" /* 5746 */;
-import NativeFontModuleDefault from "NativeFontModule" /* 5764 */;
+// Module 5797 (useScaledTextLineHeight)
+import Text_Text from "Text/Text" /* 5759 */;
+import useFontScale from "useFontScale" /* 5780 */;
+import NativeFontModuleDefault from "NativeFontModule" /* 5798 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();

@@ -1,17 +1,17 @@
-// === Module 17249: QuestDockEnrolledBody ===
+// === Module 17294: QuestDockEnrolledBody ===
 
-// Module 17249 (QuestDockEnrolledBody)
+// Module 17294 (QuestDockEnrolledBody)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import QuestDockUtils from "QuestDockUtils" /* 17137 */;
-import QuestBottomSheet from "QuestBottomSheet" /* 17168 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17169 */;
-import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17171 */;
+import QuestTypes from "QuestTypes" /* 6106 */;
+import QuestDockUtils from "QuestDockUtils" /* 17182 */;
+import QuestBottomSheet from "QuestBottomSheet" /* 17213 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17214 */;
+import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17216 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import QuestStore from "QuestStore" /* 9650 */;
-import QuestDockStore from "QuestDockStore" /* 17136 */;
+import QuestStore from "QuestStore" /* 9685 */;
+import QuestDockStore from "QuestDockStore" /* 17181 */;
 
 require = fn;
 function EnrolledBodyWatchTask(quest) {
@@ -77,10 +77,10 @@ function EnrolledBodyWatchTask(quest) {
                 tmp12 = tmp16;
               }
               if (tmp12) {
-                const obj4 = { questId: tmp2.id, sourceQuestContent: quest(6072).QuestContent.QUEST_BAR_MOBILE };
+                const obj4 = { questId: tmp2.id, sourceQuestContent: quest(6106).QuestContent.QUEST_BAR_MOBILE };
                 v1 = 1;
                 c2 = 1;
-                const obj5 = { value: setRestingQuestDockMode(17173)(obj4), done: false };
+                const obj5 = { value: setRestingQuestDockMode(17218)(obj4), done: false };
                 return obj5;
               } else {
                 c2 = 3;
@@ -162,14 +162,14 @@ function EnrolledBodyPlayStreamTask(quest) {
   return gesture(state, obj3);
 }
 const View = fn(17).View;
-const QuestConstants = fn(6069);
+const QuestConstants = fn(6103);
 ({ QuestDockMode: closure_8, QuestsExperimentLocations: closure_9 } = QuestConstants);
-const QuestDockConstants = fn(17138);
+const QuestDockConstants = fn(17183);
 ({ QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT: closure_10, QUEST_DOCK_EXPANDED_PADDING_BOTTOM } = QuestDockConstants);
 ({ QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL, QUEST_DOCK_EXPANDED_ENROLLED_PADDING_TOP } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { wrapper: { flexGrow: 0, flexShrink: 0, paddingBottom: QUEST_DOCK_EXPANDED_PADDING_BOTTOM, paddingTop: QUEST_DOCK_EXPANDED_ENROLLED_PADDING_TOP, paddingHorizontal: QUEST_DOCK_EXPANDED_PADDING_HORIZONTAL }, headerWrapper: { marginBottom: nativeDefault.space.PX_16 }, contentWrapper: null, footer: null, footerWrapper: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_16 };
 obj.contentWrapper = { display: "flex", gap: nativeDefault.space.PX_16, flexGrow: 0, flexShrink: 0 };
@@ -183,9 +183,9 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockEnrolledBody.tsx");
 
 export default noop.memo(function QuestDockEnrolledBody() {
-  const questDockQuest = minExpandedContentHeight(17170).useQuestDockQuest();
-  let obj = minExpandedContentHeight(17170);
-  minExpandedContentHeight = noop.useContext(minExpandedContentHeight(17139).QuestDockGestureContext).minExpandedContentHeight;
+  const questDockQuest = minExpandedContentHeight(17215).useQuestDockQuest();
+  let obj = minExpandedContentHeight(17215);
+  minExpandedContentHeight = noop.useContext(minExpandedContentHeight(17184).QuestDockGestureContext).minExpandedContentHeight;
   items = [minExpandedContentHeight];
   const items1 = [minExpandedContentHeight];
   const callback = noop.useCallback((nativeEvent) => {

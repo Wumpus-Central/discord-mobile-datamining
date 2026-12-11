@@ -1,6 +1,6 @@
-// === Module 10296: PremiumSubscriptionInvoice ===
+// === Module 10332: PremiumSubscriptionInvoice ===
 
-// Module 10296 (PremiumSubscriptionInvoice)
+// Module 10332 (PremiumSubscriptionInvoice)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

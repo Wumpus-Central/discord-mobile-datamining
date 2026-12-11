@@ -1,9 +1,9 @@
-// === Module 7878: GameControllerIcon ===
+// === Module 7914: GameControllerIcon ===
 
-// Module 7878 (GameControllerIcon)
+// Module 7914 (GameControllerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod7879 from "module_7879" /* 7879 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod7915 from "module_7915" /* 7915 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function GameControllerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod7879, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod7915, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

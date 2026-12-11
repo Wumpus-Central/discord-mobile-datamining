@@ -1,10 +1,10 @@
-// === Module 7699: useRoleSubscriptionsVisibleInGuild ===
+// === Module 7733: useRoleSubscriptionsVisibleInGuild ===
 
-// Module 7699 (useRoleSubscriptionsVisibleInGuild)
-import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7700 */;
-import useHasRoleSubscriptionInGuild from "useHasRoleSubscriptionInGuild" /* 7701 */;
-import ImpersonateStore from "ImpersonateStore" /* 5109 */;
-import GuildStore from "GuildStore" /* 5075 */;
+// Module 7733 (useRoleSubscriptionsVisibleInGuild)
+import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7734 */;
+import useHasRoleSubscriptionInGuild from "useHasRoleSubscriptionInGuild" /* 7735 */;
+import ImpersonateStore from "ImpersonateStore" /* 5143 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 const require = globalThis.__r;
 const useHasRoleSubscriptionInGuildDefault = useHasRoleSubscriptionInGuild;
@@ -85,7 +85,7 @@ export function useShowRoleSubscriptionsInChannelList(id) {
     tmp5 = stateFromStores;
   }
   const obj2 = require("CreatorMonetizationRestrictionsHooks");
-  const guildEligibleForGuildProducts = tmp3(7707).useGuildEligibleForGuildProducts(id);
+  const guildEligibleForGuildProducts = tmp3(7741).useGuildEligibleForGuildProducts(id);
   if (tmp5) {
     let flag = !guildEligibleForGuildProducts;
     if (guildEligibleForGuildProducts) {

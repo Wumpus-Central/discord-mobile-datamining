@@ -1,14 +1,14 @@
-// === Module 8248: ThreadAnalyticsUtils ===
+// === Module 8284: ThreadAnalyticsUtils ===
 
-// Module 8248 (ThreadAnalyticsUtils)
+// Module 8284 (ThreadAnalyticsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1099 */;
-import ThreadMembersStore from "ThreadMembersStore" /* 8240 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8241 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import ThreadMembersStore from "ThreadMembersStore" /* 8276 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8277 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 
 require = fn;
-const THREAD_CHANNEL_TYPES = fn(5057).THREAD_CHANNEL_TYPES;
+const THREAD_CHANNEL_TYPES = fn(5091).THREAD_CHANNEL_TYPES;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/app_analytics/ThreadAnalyticsUtils.tsx");

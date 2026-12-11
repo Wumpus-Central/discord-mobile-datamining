@@ -1,24 +1,24 @@
-// === Module 12490: AutomodQuarantineUtils ===
+// === Module 12533: AutomodQuarantineUtils ===
 
-// Module 12490 (AutomodQuarantineUtils)
+// Module 12533 (AutomodQuarantineUtils)
 import util from "util" /* 1113 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5142 */;
-import openUserSettings2 from "openUserSettings" /* 8227 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10395 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5176 */;
+import openUserSettings2 from "openUserSettings" /* 8263 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10431 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10393 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10429 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Constants = fn(1071);
 ({ Permissions: closure_9, UserSettingsSections: closure_10 } = Constants);
-const GuildMemberFlags = fn(5122).GuildMemberFlags;
+const GuildMemberFlags = fn(5156).GuildMemberFlags;
 let closure_12 = fn(1081).ProfileCustomizationSubsection;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_automod/AutomodQuarantineUtils.tsx");

@@ -1,11 +1,11 @@
-// === Module 13336: FloatingChatInputContainer ===
+// === Module 13379: FloatingChatInputContainer ===
 
-// Module 13336 (FloatingChatInputContainer)
+// Module 13379 (FloatingChatInputContainer)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5792 */;
-import timingPresets from "timingPresets" /* 6656 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5826 */;
+import timingPresets from "timingPresets" /* 6690 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

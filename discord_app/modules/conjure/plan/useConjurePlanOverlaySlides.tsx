@@ -1,15 +1,15 @@
-// === Module 19290: useConjurePlanOverlaySlides ===
+// === Module 19337: useConjurePlanOverlaySlides ===
 
-// Module 19290 (useConjurePlanOverlaySlides)
-import _modDef4345 from "module_4345" /* 4345 */;
+// Module 19337 (useConjurePlanOverlaySlides)
+import _modDef4379 from "module_4379" /* 4379 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let items = [_modDef4345["3eTjcV"], _modDef4345.l3j5nS];
+let items = [_modDef4379["3eTjcV"], _modDef4379.l3j5nS];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/plan/useConjurePlanOverlaySlides.tsx");
 

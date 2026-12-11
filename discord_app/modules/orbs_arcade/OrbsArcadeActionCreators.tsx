@@ -1,19 +1,30 @@
-// === Module 17094: OrbsArcadeActionCreators ===
+// === Module 17139: OrbsArcadeActionCreators ===
 
-// Module 17094 (OrbsArcadeActionCreators)
+// Module 17139 (OrbsArcadeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17089 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17134 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17088 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17133 */;
 import Backoff from "Backoff" /* 559 */;
 
 require = fn;
+function isTemporaryFetchError(status) {
+  status = status.status;
+  let tmp = null == status;
+  if (!tmp) {
+    tmp = 429 === status;
+  }
+  if (!tmp) {
+    tmp = status >= 500;
+  }
+  return tmp;
+}
 function fetchOrbsArcadeGames() {
   const self = this;
-  const apply = closure_13.apply;
+  const apply = closure_14.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -21,7 +32,7 @@ function fetchOrbsArcadeGames() {
   }
   return applyArgumentsResult;
 }
-let closure_13 = async function _fetchOrbsArcadeGames() {
+let closure_14 = async function _fetchOrbsArcadeGames() {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -54,6 +65,7 @@ let closure_13 = async function _fetchOrbsArcadeGames() {
           let games;
           let gameStateByGameId;
           let ownedRewardSkuIds;
+          closure_128_6 = undefined;
           if (!OrbsArcadeStore.isFetchingOrbsArcadeGames) {
             DispatcherDefault.dispatch({ type: "ORBS_ARCADE_FETCH_GAMES_BEGIN" });
             id2 = id.getId();
@@ -69,13 +81,18 @@ let closure_13 = async function _fetchOrbsArcadeGames() {
       } else {
         if (1 === tmp8) {
           c3 = 0;
-          closure_128_6 = closure_2;
+          closure_128_7 = closure_2;
+          const tmp18 = new closure_129_1(closure_129_2[9])(closure_128_7);
+          closure_128_6 = tmp18;
           const _Date = Date;
           const timestamp = Date.now();
           closure_129_11 = timestamp + closure_129_10.fail();
-          const obj8 = { type: "ORBS_ARCADE_FETCH_GAMES_FAILURE", userId: id2, error: null };
-          const tmp23 = new closure_129_1(closure_129_2[9])(closure_128_6);
-          obj8.error = tmp23;
+          const obj8 = { type: "ORBS_ARCADE_FETCH_GAMES_FAILURE", userId: id2, error: closure_128_6, retryAt: null };
+          let tmp28 = null;
+          if (closure_129_12(closure_128_6)) {
+            tmp28 = closure_129_11;
+          }
+          obj8.retryAt = tmp28;
           closure_129_1(closure_129_2[6]).dispatch(obj8);
           const obj2 = closure_129_1(closure_129_2[6]);
         } else if (arg0 === 1) {
@@ -103,18 +120,18 @@ let closure_13 = async function _fetchOrbsArcadeGames() {
         return obj;
       }
       c5 = 3;
-    } catch (tmp33) {
-      closure_2 = tmp33;
+    } catch (tmp38) {
+      closure_2 = tmp38;
       if (tmp4 === c3) {
         c5 = tmp2;
-        throw tmp33;
+        throw tmp38;
       } else {
         c4 = tmp;
       }
     }
   }
 };
-let closure_14 = async function _resetOrbsArcadeGame(arg0) {
+let closure_15 = async function _resetOrbsArcadeGame(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -178,7 +195,7 @@ let closure_14 = async function _resetOrbsArcadeGame(arg0) {
         c4 = 0;
         c5 = 2;
         c6 = 1;
-        const obj = { value: closure_130_12(), done: false };
+        const obj = { value: closure_130_13(), done: false };
         return obj;
       }
     } catch (tmp25) {
@@ -192,7 +209,7 @@ let closure_14 = async function _resetOrbsArcadeGame(arg0) {
     }
   }
 };
-let closure_15 = async function _ensureOrbsArcadeEnrollment(arg0) {
+let closure_16 = async function _ensureOrbsArcadeEnrollment(arg0) {
   if (c6 === 2) {
     c6 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -265,7 +282,7 @@ let closure_15 = async function _ensureOrbsArcadeEnrollment(arg0) {
 };
 function postOrbsArcadeClaimRewards() {
   const self = this;
-  const apply = closure_17.apply;
+  const apply = closure_18.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -273,7 +290,7 @@ function postOrbsArcadeClaimRewards() {
   }
   return applyArgumentsResult;
 }
-let closure_17 = async function _postOrbsArcadeClaimRewards() {
+let closure_18 = async function _postOrbsArcadeClaimRewards() {
   closure_2 = tmp2;
   closure_1 = tmp5;
   const HTTP = HTTPUtils.HTTP;
@@ -281,7 +298,7 @@ let closure_17 = async function _postOrbsArcadeClaimRewards() {
   closure_129_0 = value;
   return closure_130_0(closure_130_2[8]).orbsArcadeClaimedRewardFromServer(closure_129_0.body);
 };
-let closure_18 = async function _postOrbsArcadeClaimRewardsWithRetry(arg0) {
+let closure_19 = async function _postOrbsArcadeClaimRewardsWithRetry(arg0) {
   closure_4 = tmp3;
   closure_131_0 = closure_0;
   const id2 = id.getId();
@@ -320,7 +337,7 @@ let closure_18 = async function _postOrbsArcadeClaimRewardsWithRetry(arg0) {
       c6 = 2;
       c7 = 5;
       c8 = 1;
-      return { value: closure_132_16(closure_131_0), done: false };
+      return { value: closure_132_17(closure_131_0), done: false };
     }
   } else if (3 === tmp8) {
     if (arg0 === 1) {
@@ -375,7 +392,7 @@ let closure_18 = async function _postOrbsArcadeClaimRewardsWithRetry(arg0) {
   }
   return value;
 };
-let closure_19 = async function _claimOrbsArcadeRewards() {
+let closure_20 = async function _claimOrbsArcadeRewards() {
   c5 = 0;
   c6 = 0;
   c4 = 0;
@@ -423,7 +440,7 @@ let closure_19 = async function _claimOrbsArcadeRewards() {
               const obj7 = {
                 value: (function postOrbsArcadeClaimRewardsWithRetry() {
                             const self = this;
-                            const apply = closure_1_18.apply;
+                            const apply = closure_1_19.apply;
                             if (typeof apply === "unknown") {
                               let applyArgumentsResult = HermesBuiltin.applyArguments(self);
                             } else {
@@ -527,7 +544,7 @@ export function fetchOrbsArcadeGamesIfStale() {
 }
 export function resetOrbsArcadeGame() {
   const self = this;
-  const apply = closure_14.apply;
+  const apply = closure_15.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -537,7 +554,7 @@ export function resetOrbsArcadeGame() {
 }
 export function ensureOrbsArcadeEnrollment() {
   const self = this;
-  const apply = closure_15.apply;
+  const apply = closure_16.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -547,7 +564,7 @@ export function ensureOrbsArcadeEnrollment() {
 }
 export function claimOrbsArcadeRewards() {
   const self = this;
-  const apply = closure_19.apply;
+  const apply = closure_20.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

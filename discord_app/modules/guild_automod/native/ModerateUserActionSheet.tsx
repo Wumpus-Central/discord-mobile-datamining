@@ -1,24 +1,24 @@
-// === Module 12444: ModerateUserActionSheet ===
+// === Module 12487: ModerateUserActionSheet ===
 
-// Module 12444 (ModerateUserActionSheet)
+// Module 12487 (ModerateUserActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import GuildMemberUtils from "GuildMemberUtils" /* 12445 */;
-import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 12446 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12451 */;
-import showKickConfirmModalDefault from "showKickConfirmModal" /* 12472 */;
-import showBanConfirmModalDefault from "showBanConfirmModal" /* 12476 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import GuildMemberUtils from "GuildMemberUtils" /* 12488 */;
+import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 12489 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12494 */;
+import showKickConfirmModalDefault from "showKickConfirmModal" /* 12515 */;
+import showBanConfirmModalDefault from "showBanConfirmModal" /* 12519 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_11 = createStyles.createStyles({ container: { padding: 16, gap: 16 }, memberRoles: { justifyContent: "flex-start" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_automod/native/ModerateUserActionSheet.tsx");
@@ -103,7 +103,7 @@ export default noop.memo(function ModerateUserActionSheet(user) {
         obj2.icon = closure_9(tmp2(tmp3[13]).ActionSheetRow.Icon, obj3);
         obj2.onPress = function onPress() {
           hideActionSheet();
-          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12447, dependencyMap.paths), {
+          ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(12490, dependencyMap.paths), {
             userId: user.id,
             guildId: guild.id,
             onClose() {

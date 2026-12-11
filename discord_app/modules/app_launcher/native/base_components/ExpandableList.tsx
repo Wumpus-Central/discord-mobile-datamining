@@ -1,13 +1,13 @@
-// === Module 13028: ExpandableList ===
+// === Module 13071: ExpandableList ===
 
-// Module 13028 (ExpandableList)
+// Module 13071 (ExpandableList)
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import usePreviousDefault from "usePrevious" /* 5865 */;
-import timingPresets from "timingPresets" /* 6656 */;
-import TableRow from "TableRow" /* 6817 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import usePreviousDefault from "usePrevious" /* 5899 */;
+import timingPresets from "timingPresets" /* 6690 */;
+import TableRow from "TableRow" /* 6851 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_9 = createStyles.createStyles({ animatedListContainer: { overflow: "hidden" }, expandCTALabelContainer: { alignItems: "center" } });
 let closure_10 = { code: "(function ExpandableListTsx1(){let[expanded,collapsedListHeight,remainingListHeight]=this.__closure;if(expanded&&collapsedListHeight.get()!==0&&remainingListHeight.get()!==0){return collapsedListHeight.get()+remainingListHeight.get();}return collapsedListHeight.get();})" };
 let closure_11 = { code: "(function ExpandableListTsx2(){let[collapsedListHeight,withTiming,containerHeight,timingStandard]=this.__closure;if(collapsedListHeight.get()!==0){return{height:withTiming(containerHeight.get(),timingStandard)};}else{return{};}})" };

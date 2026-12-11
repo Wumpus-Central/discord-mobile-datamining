@@ -1,6 +1,6 @@
-// === Module 5327: ? ===
+// === Module 5361: ? ===
 
-// Module 5327
+// Module 5361
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/BadgeUnlockPulse.riv.js");

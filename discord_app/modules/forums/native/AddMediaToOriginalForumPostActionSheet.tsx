@@ -1,17 +1,17 @@
-// === Module 12385: AddMediaToOriginalForumPostActionSheet ===
+// === Module 12428: AddMediaToOriginalForumPostActionSheet ===
 
-// Module 12385 (AddMediaToOriginalForumPostActionSheet)
+// Module 12428 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6543 */;
-import Tracking from "Tracking" /* 8234 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6577 */;
+import Tracking from "Tracking" /* 8270 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import MessageStore from "MessageStore" /* 6131 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import MessageStore from "MessageStore" /* 6165 */;
 
 require = fn;
 let closure_16 = async function _upload2(arg0) {
@@ -72,28 +72,28 @@ let closure_16 = async function _upload2(arg0) {
             dependencyMap(true);
           });
           closure_132_5.on("progress", (currentSize) => {
-            const maxFileSizeResult = closure_0(6539).maxFileSize(id.id);
-            const obj = closure_0(6539);
-            const effectiveUploadLimit = closure_0(6568).getEffectiveUploadLimit(maxFileSizeResult);
+            const maxFileSizeResult = closure_0(6573).maxFileSize(id.id);
+            const obj = closure_0(6573);
+            const effectiveUploadLimit = closure_0(6602).getEffectiveUploadLimit(maxFileSizeResult);
             if (currentSize.currentSize > effectiveUploadLimit) {
               closure_1_5.cancel();
               dependencyMap(false);
-              closure_1(5634).hideActionSheet();
+              closure_1(5668).hideActionSheet();
               const obj4 = { file: currentSize, maxSize: effectiveUploadLimit, baseMaxSize: maxFileSizeResult, guildId: id.id, analyticsLocations };
-              closure_1(9938)(obj4);
-              const obj3 = closure_1(5634);
+              closure_1(9973)(obj4);
+              const obj3 = closure_1(5668);
             }
-            const obj2 = closure_0(6568);
+            const obj2 = closure_0(6602);
           });
           closure_132_5.on("error", () => {
             dependencyMap(false);
-            closure_1(5634).hideActionSheet();
+            closure_1(5668).hideActionSheet();
           });
           closure_132_5.on("complete", () => {
             dependencyMap(false);
-            closure_1(9935).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
-            const obj = closure_1(9935);
-            closure_1(5634).hideActionSheet();
+            closure_1(9970).clearAll(closure_1_0, ChannelMessage.ChannelMessage);
+            const obj = closure_1(9970);
+            closure_1(5668).hideActionSheet();
           });
           const messages = closure_133_10.getMessages(closure_132_0);
           closure_132_7 = messages.get(closure_133_1(closure_133_2[18]).castChannelIdAsMessageId(closure_132_0));
@@ -141,7 +141,7 @@ let closure_16 = async function _upload2(arg0) {
           closure_1 = 0;
           items = [];
           closure_1 = HermesBuiltin.arraySpread(closure_132_8, 0);
-          const mapped = closure_132_9.map((item, index) => closure_1_0(6534).getAttachmentPayload(item, index));
+          const mapped = closure_132_9.map((item, index) => closure_1_0(6568).getAttachmentPayload(item, index));
           dependencyMap = mapped;
           if (mapped == null) {
             dependencyMap = [];
@@ -227,12 +227,12 @@ let closure_16 = async function _upload2(arg0) {
   }
 };
 const View = fn(17).View;
-const DraftType = fn(8235).DraftType;
+const DraftType = fn(8271).DraftType;
 const Constants = fn(1071);
 ({ AbortCodes: closure_11, Endpoints: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { container: { paddingHorizontal: 16, paddingTop: 24 }, post: { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, marginBottom: 32, shadowColor: nativeDefault.colors.BLACK, shadowOffset: { width: 0, height: 1 }, shadowOpacity: 0.25, shadowRadius: 4, elevation: 4 }, postContent: { marginBottom: 0, padding: 8 }, title: { textAlign: "center", marginBottom: 8 }, description: { textAlign: "center", marginBottom: 32 }, button: null, buttonMargin: null };
 let obj3 = { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, marginBottom: 32, shadowColor: nativeDefault.colors.BLACK, shadowOffset: { width: 0, height: 1 }, shadowOpacity: 0.25, shadowRadius: 4, elevation: 4 };
 obj2.button = { borderRadius: nativeDefault.radii.sm };

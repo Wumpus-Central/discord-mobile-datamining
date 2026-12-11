@@ -1,15 +1,15 @@
-// === Module 11449: useSetMediaPostThumbnail ===
+// === Module 11487: useSetMediaPostThumbnail ===
 
-// Module 11449 (useSetMediaPostThumbnail)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9935 */;
+// Module 11487 (useSetMediaPostThumbnail)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9970 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8242 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8278 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const DraftType = fn(8235).DraftType;
+const DraftType = fn(8271).DraftType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/media_channel/native/useSetMediaPostThumbnail.tsx");
 

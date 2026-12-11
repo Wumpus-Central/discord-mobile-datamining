@@ -1,8 +1,8 @@
-// === Module 12943: useWindowDimensionsSharedValue ===
+// === Module 12986: useWindowDimensionsSharedValue ===
 
-// Module 12943 (useWindowDimensionsSharedValue)
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11625 */;
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 12944 */;
+// Module 12986 (useWindowDimensionsSharedValue)
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11663 */;
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 12987 */;
 import module_1659_mod from "module_1659" /* 1659 */;
 import useWindowDimensions_mod from "useWindowDimensions" /* 1500 */;
 import size from "module_2" /* 2 */;

@@ -1,13 +1,13 @@
-// === Module 12399: MessageAttachmentUtils ===
+// === Module 12442: MessageAttachmentUtils ===
 
-// Module 12399 (MessageAttachmentUtils)
+// Module 12442 (MessageAttachmentUtils)
 import util from "util" /* 1113 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8614 */;
-import ObscureMediaModels from "ObscureMediaModels" /* 8618 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8619 */;
-import computeGlobalSpoilerDisplayDefault from "computeGlobalSpoilerDisplay" /* 8874 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8955 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8650 */;
+import ObscureMediaModels from "ObscureMediaModels" /* 8654 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8655 */;
+import computeGlobalSpoilerDisplayDefault from "computeGlobalSpoilerDisplay" /* 8910 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 8991 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 
 require = fn;
 function getForumPostShouldObscure(media, arg1, enabledHarmTypesBitmaskForChannelType) {
@@ -149,10 +149,10 @@ export function useShouldObscure(channel) {
     }
     return canResult;
   });
-  const RenderSpoilers = channel(5028).RenderSpoilers;
+  const RenderSpoilers = channel(5062).RenderSpoilers;
   const setting = RenderSpoilers.useSetting();
   const obj = channel(563);
-  const enabledHarmTypesBitmaskForChannelType = channel(8614).getEnabledHarmTypesBitmaskForChannelType(channel(8619).ContentHarmTypeChannel.GUILD);
+  const enabledHarmTypesBitmaskForChannelType = channel(8650).getEnabledHarmTypesBitmaskForChannelType(channel(8655).ContentHarmTypeChannel.GUILD);
   return getForumPostShouldObscure(channel.media, !computeGlobalSpoilerDisplayDefault(setting, stateFromStores), enabledHarmTypesBitmaskForChannelType);
 }
 export function getObscuredAlt(arg0) {

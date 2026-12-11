@@ -1,6 +1,6 @@
-// === Module 19982: VoicePanelStreamOutputSinkStack ===
+// === Module 20029: VoicePanelStreamOutputSinkStack ===
 
-// Module 19982 (VoicePanelStreamOutputSinkStack)
+// Module 20029 (VoicePanelStreamOutputSinkStack)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

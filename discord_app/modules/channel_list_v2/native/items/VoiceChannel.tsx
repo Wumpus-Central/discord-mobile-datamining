@@ -1,18 +1,18 @@
-// === Module 18424: VoiceChannel ===
+// === Module 18469: VoiceChannel ===
 
-// Module 18424 (VoiceChannel)
+// Module 18469 (VoiceChannel)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9210 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10629 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12970 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9246 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10665 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13013 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9743 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5414 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9778 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5448 */;
 
 require = fn;
 let closure_17 = async function _handleVoiceChannelPress(arg0) {
@@ -38,8 +38,8 @@ let closure_17 = async function _handleVoiceChannelPress(arg0) {
   })();
 };
 const View = fn(17).View;
-const NO_VOICE_STATES = fn(5414).NO_VOICE_STATES;
-const RedesignChannelListConstants = fn(5762);
+const NO_VOICE_STATES = fn(5448).NO_VOICE_STATES;
+const RedesignChannelListConstants = fn(5796);
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: closure_12, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: map1, Permissions: closure_14 } = Constants);

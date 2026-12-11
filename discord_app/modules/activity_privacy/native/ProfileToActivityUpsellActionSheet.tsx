@@ -1,8 +1,8 @@
-// === Module 16829: ProfileToActivityUpsellActionSheet ===
+// === Module 16872: ProfileToActivityUpsellActionSheet ===
 
-// Module 16829 (ProfileToActivityUpsellActionSheet)
-import UserSettings from "UserSettings" /* 5028 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16828 */;
+// Module 16872 (ProfileToActivityUpsellActionSheet)
+import UserSettings from "UserSettings" /* 5062 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16871 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

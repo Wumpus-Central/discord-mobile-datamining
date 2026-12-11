@@ -1,13 +1,13 @@
-// === Module 15136: GuildSubscriptions ===
+// === Module 15180: GuildSubscriptions ===
 
-// Module 15136 (GuildSubscriptions)
+// Module 15180 (GuildSubscriptions)
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import Timers from "Timers" /* 5047 */;
-import FavoritesUtils from "FavoritesUtils" /* 5078 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12093 */;
-import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15137 */;
-import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15138 */;
+import Timers from "Timers" /* 5081 */;
+import FavoritesUtils from "FavoritesUtils" /* 5112 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12136 */;
+import GuildMemberSubscriptionsDefault from "GuildMemberSubscriptions" /* 15181 */;
+import GuildThreadSubscriptionsDefault from "GuildThreadSubscriptions" /* 15182 */;
 import size from "module_2" /* 2 */;
 
 const ME = Constants.ME;

@@ -1,24 +1,24 @@
-// === Module 19996: useVoicePanelDockStatus ===
+// === Module 20043: useVoicePanelDockStatus ===
 
-// Module 19996 (useVoicePanelDockStatus)
+// Module 20043 (useVoicePanelDockStatus)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
-import SoundboardStore from "SoundboardStore" /* 5412 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
+import SoundboardStore from "SoundboardStore" /* 5446 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import SpeakingStore from "SpeakingStore" /* 6044 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import SpeakingStore from "SpeakingStore" /* 6078 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
 
 const require = fn;
-const VoicePanelDockStatusStore = fn(18706);
+const VoicePanelDockStatusStore = fn(18751);
 ({ releaseDockStatus: closure_12, initDockStatus: map1, setDockActiveSpeakers: closure_14, setDockHasStreamers: closure_15, showVoiceMoment: closure_16, showSelfJoinMoment: closure_17 } = VoicePanelDockStatusStore);
-const ParticipantTypes = fn(5411).ParticipantTypes;
-let result = fn(6705).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
+const ParticipantTypes = fn(5445).ParticipantTypes;
+let result = fn(6739).MAX_SOUND_LENGTH_SECONDS * DurationsDefault.Millis.SECOND;
 let closure_19 = result + 3 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 let result1 = size.fileFinishedImporting("modules/voice_panel/native/dock/useVoicePanelDockStatus.tsx");

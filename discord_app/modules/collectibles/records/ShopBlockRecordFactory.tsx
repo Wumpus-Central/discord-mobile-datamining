@@ -1,15 +1,15 @@
-// === Module 8336: ShopBlockRecordFactory ===
+// === Module 8372: ShopBlockRecordFactory ===
 
-// Module 8336 (ShopBlockRecordFactory)
-import ShopBlockType from "ShopBlockType" /* 8335 */;
-import CountdownTimerBlockRecord2 from "CountdownTimerBlockRecord" /* 8337 */;
-import FeaturedBlockRecord2 from "FeaturedBlockRecord" /* 8338 */;
-import FeedBlockRecord2 from "FeedBlockRecord" /* 8341 */;
-import GameServerHostingBannerBlockRecord from "GameServerHostingBannerBlockRecord" /* 8342 */;
-import ImmersiveBannerBlockRecord from "ImmersiveBannerBlockRecord" /* 8343 */;
-import ShelfBlockRecord2 from "ShelfBlockRecord" /* 8344 */;
-import SocialLayerStorefrontPromotionalBannerBlockRecord from "SocialLayerStorefrontPromotionalBannerBlockRecord" /* 8345 */;
-import WideBannerBlockRecord2 from "WideBannerBlockRecord" /* 8346 */;
+// Module 8372 (ShopBlockRecordFactory)
+import ShopBlockType from "ShopBlockType" /* 8371 */;
+import CountdownTimerBlockRecord2 from "CountdownTimerBlockRecord" /* 8373 */;
+import FeaturedBlockRecord2 from "FeaturedBlockRecord" /* 8374 */;
+import FeedBlockRecord2 from "FeedBlockRecord" /* 8377 */;
+import GameServerHostingBannerBlockRecord from "GameServerHostingBannerBlockRecord" /* 8378 */;
+import ImmersiveBannerBlockRecord from "ImmersiveBannerBlockRecord" /* 8379 */;
+import ShelfBlockRecord2 from "ShelfBlockRecord" /* 8380 */;
+import SocialLayerStorefrontPromotionalBannerBlockRecord from "SocialLayerStorefrontPromotionalBannerBlockRecord" /* 8381 */;
+import WideBannerBlockRecord2 from "WideBannerBlockRecord" /* 8382 */;
 import size from "module_2" /* 2 */;
 
 const CountdownTimerBlockRecord = CountdownTimerBlockRecord2.CountdownTimerBlockRecord;

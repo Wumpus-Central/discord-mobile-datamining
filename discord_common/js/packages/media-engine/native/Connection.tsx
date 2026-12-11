@@ -1,24 +1,24 @@
-// === Module 5448: Connection ===
+// === Module 5482: Connection ===
 
-// Module 5448 (Connection)
+// Module 5482 (Connection)
 import _modDef1412 from "module_1412" /* 1412 */;
 import inject from "inject" /* 2139 */;
 import RosterUpdate from "RosterUpdate" /* 2143 */;
-import VideoQualityManager from "VideoQualityManager" /* 5450 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5453 */;
-import _modDef5454 from "module_5454" /* 5454 */;
-import VideoCodecUtils from "VideoCodecUtils" /* 5497 */;
-import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5501 */;
-import reduceDefault from "reduce" /* 5502 */;
-import _modDef5505 from "module_5505" /* 5505 */;
+import VideoQualityManager from "VideoQualityManager" /* 5484 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5487 */;
+import _modDef5488 from "module_5488" /* 5488 */;
+import VideoCodecUtils from "VideoCodecUtils" /* 5531 */;
+import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5535 */;
+import reduceDefault from "reduce" /* 5536 */;
+import _modDef5539 from "module_5539" /* 5539 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import BaseConnection from "BaseConnection" /* 5449 */;
+import BaseConnection from "BaseConnection" /* 5483 */;
 
 require = fn;
-let Constants = fn(5415);
+let Constants = fn(5449);
 ({ StatsFilter: hasOwnProperty, ExperimentFlags: closure_6, DESKTOP_BITRATE_ENHANCED: metroImportDefault, DESKTOP_BITRATE: closure_8, MEDIA_SINK_WANTS_PROPERTIES: closure_9, MediaTypes: closure_10, SIMULCAST_HQ_QUALITY: closure_11 } = Constants);
-Constants = fn(5438);
+Constants = fn(5472);
 ({ NATIVE_MODE_VALUES: closure_12, InputModes: map1, ConnectionStates: closure_14, Codecs: closure_15, MediaEngineContextTypes: closure_16, SpeakingFlags: closure_17, ResolutionTypes: closure_18, NativeFeatures: closure_19, NoiseCancellerError: closure_20, DEFAULT_VOLUME: closure_21, DEFAULT_STREAM_VOLUME: closure_22, DEFAULT_SOUNDSHARE_VOICE_BITRATE: closure_23, DEFAULT_CALL_BITRATE: closure_24, DEFAULT_CALL_MIN_BITRATE: closure_25, DEFAULT_CALL_MAX_BITRATE: closure_26, DEFAULT_PRIORITY_SPEAKER_DUCKING: closure_27, PING_INTERVAL: closure_28 } = Constants);
 let c29 = 0;
 let Connection;
@@ -225,7 +225,7 @@ class Connection extends tmp4 {
       closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.VideoCodecError, arg0);
     };
     tmp1.handleVideo = function handleVideo(arg0, ssrc, arg2, arr) {
-      const tmp2 = _modDef5454(closure_0.videoStreamParameters);
+      const tmp2 = _modDef5488(closure_0.videoStreamParameters);
       closure_0 = tmp2;
       if (arg0 === closure_0.userId) {
         if (null != arr) {
@@ -316,7 +316,7 @@ class Connection extends tmp4 {
         const conn = closure_0.conn;
         const obj = { encodingVoiceBitRate: null };
         const _Math = Math;
-        obj.encodingVoiceBitRate = Math.max(set, closure_0.voiceBitrate);
+        obj.encodingVoiceBitRate = Math.max(dependencyMap, closure_0.voiceBitrate);
         conn.setTransportOptions(obj);
         closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.SoundshareAttached);
       }
@@ -373,8 +373,8 @@ class Connection extends tmp4 {
               closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate, 0);
             } else if (diff > 0) {
               if (diff1 >= 0) {
-                closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate, 100 * _modDef5505(diff1 / (diff + diff1), 0, 1));
-                const tmp6 = _modDef5505(diff1 / (diff + diff1), 0, 1);
+                closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate, 100 * _modDef5539(diff1 / (diff + diff1), 0, 1));
+                const tmp6 = _modDef5539(diff1 / (diff + diff1), 0, 1);
               }
             }
             const outbound = rtp.rtp.outbound;
@@ -1147,7 +1147,7 @@ prototype["setVoiceBitRate"] = function setVoiceBitRate(voiceBitrate) {
     let bound = voiceBitrate;
     if (self.soundshareActive) {
       const _Math = Math;
-      bound = Math.max(set, voiceBitrate);
+      bound = Math.max(dependencyMap, voiceBitrate);
     }
     const conn = self.conn;
     const obj = { encodingVoiceBitRate: bound };
@@ -1700,7 +1700,7 @@ prototype["setStreamParameters"] = function setStreamParameters(arg0) {
         const _Error = Error;
         const error = new Error("Invalid rid");
         iter(error);
-        return { v: "guild" };
+        return { v: "useCallback" };
       } else {
         items = [];
         if (!_modDef1412(self.videoStreamParameters[findIndexResult], closure_1[findIndexResult])) {

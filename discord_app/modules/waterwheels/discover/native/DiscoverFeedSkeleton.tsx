@@ -1,12 +1,12 @@
-// === Module 18534: DiscoverFeedSkeleton ===
+// === Module 18579: DiscoverFeedSkeleton ===
 
-// Module 18534 (DiscoverFeedSkeleton)
+// Module 18579 (DiscoverFeedSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
+import timing_timing from "timing/timing" /* 5785 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 
 const require = globalThis.__r;
 
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" }, group: null, identity: null, labels: null, shape: null, icon: null, title: null, subtitle: null, art: null, masked: null, fill: null, staticFill: null, band: null, gradient: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" };
 obj2.group = { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_24 };
@@ -146,7 +146,7 @@ export default function DiscoverFeedSkeleton() {
   };
   let obj5 = require("module_1659");
   const intl = tmp2(tmp3[11]).intl;
-  obj7.accessibilityLabel = intl.string(require("module_2685")["71GnER"]);
+  obj7.accessibilityLabel = intl.string(require("module_2687")["71GnER"]);
   obj7.accessibilityState = { busy: true };
   const obj8 = { style: tmp.masked, maskElement: closure_7(sharedValue, obj6), children: null };
   let items4 = [tmp.fill, ];
@@ -188,6 +188,6 @@ export default function DiscoverFeedSkeleton() {
   }
   obj9.children = tmp19Result;
   obj8.children = closure_7(sharedValue, obj9);
-  obj7.children = closure_7(require("module_6885"), obj8);
+  obj7.children = closure_7(require("module_6919"), obj8);
   return closure_7(sharedValue, obj7);
 };

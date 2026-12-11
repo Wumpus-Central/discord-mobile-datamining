@@ -1,10 +1,10 @@
-// === Module 15483: InputConnection ===
+// === Module 15527: InputConnection ===
 
-// Module 15483 (InputConnection)
+// Module 15527 (InputConnection)
 import LoggerDefault from "Logger" /* 3 */;
-import DatagramEvent from "DatagramEvent" /* 15486 */;
-import InputEvent from "InputEvent" /* 15490 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5439 */;
+import DatagramEvent from "DatagramEvent" /* 15530 */;
+import InputEvent from "InputEvent" /* 15534 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5473 */;
 
 require = fn;
 _instance_members_initializer_InputConnection_ = function() {

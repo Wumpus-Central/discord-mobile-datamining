@@ -1,6 +1,6 @@
-// === Module 17165: ReturnFullQuestStatusInDecisionExperiment ===
+// === Module 17210: ReturnFullQuestStatusInDecisionExperiment ===
 
-// Module 17165 (ReturnFullQuestStatusInDecisionExperiment)
+// Module 17210 (ReturnFullQuestStatusInDecisionExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

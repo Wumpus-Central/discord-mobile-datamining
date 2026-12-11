@@ -1,23 +1,23 @@
-// === Module 18391: GuildRoleSubscriptionsChannelLongPressActionSheet ===
+// === Module 18436: GuildRoleSubscriptionsChannelLongPressActionSheet ===
 
-// Module 18391 (GuildRoleSubscriptionsChannelLongPressActionSheet)
+// Module 18436 (GuildRoleSubscriptionsChannelLongPressActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7612 */;
-import ActionSheet from "ActionSheet" /* 7669 */;
-import Form from "Form" /* 8206 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10833 */;
-import _modDef13786 from "module_13786" /* 13786 */;
-import _modDef18291 from "module_18291" /* 18291 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7646 */;
+import ActionSheet from "ActionSheet" /* 7703 */;
+import Form from "Form" /* 8242 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 10870 */;
+import _modDef13826 from "module_13826" /* 13826 */;
+import _modDef18336 from "module_18336" /* 18336 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const StaticChannelRoute = fn(5060).StaticChannelRoute;
+const StaticChannelRoute = fn(5094).StaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { headerIcon: null };
 let size = { marginRight: 16, tintColor: nativeDefault.colors.CHANNEL_ICON, width: 20, height: 20 };
 obj2.headerIcon = size;
@@ -31,14 +31,14 @@ export default function GuildRoleSubscriptionsChannelLongPressActionSheet(arg0) 
   const obj2 = { leading: null, title: null };
   const obj3 = { style: closure_7().headerIcon, children: null };
   const tmp = closure_7();
-  obj3.children = closure_5(native.Icon, { disableColor: true, source: _modDef13786 });
+  obj3.children = closure_5(native.Icon, { disableColor: true, source: _modDef13826 });
   obj2.leading = closure_5(View, obj3);
   const intl = util.intl;
   obj2.title = intl.string(util.t["KzCF/6"]);
   items = [closure_5(BottomSheetTitleHeader.BottomSheetTitleHeader, obj2), ];
   const obj5 = { leading: null, label: null, onPress: null };
-  const obj4 = { disableColor: true, source: _modDef13786 };
-  obj5.leading = closure_5(native.Icon, { source: _modDef18291 });
+  const obj4 = { disableColor: true, source: _modDef13826 };
+  obj5.leading = closure_5(native.Icon, { source: _modDef18336 });
   const obj7 = { text: null };
   const intl2 = util.intl;
   obj7.text = intl2.string(util.t.WqhZss);

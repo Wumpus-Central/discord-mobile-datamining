@@ -1,6 +1,6 @@
-// === Module 8553: StaticMentionRoutes ===
+// === Module 8589: StaticMentionRoutes ===
 
-// Module 8553 (StaticMentionRoutes)
+// Module 8589 (StaticMentionRoutes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/StaticMentionRoutes.tsx");

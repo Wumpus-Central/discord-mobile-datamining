@@ -1,6 +1,6 @@
-// === Module 13349: DragAndDropUtils ===
+// === Module 13392: DragAndDropUtils ===
 
-// Module 13349 (DragAndDropUtils)
+// Module 13392 (DragAndDropUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
 

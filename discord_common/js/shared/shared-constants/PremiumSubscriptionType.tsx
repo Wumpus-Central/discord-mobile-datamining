@@ -1,6 +1,6 @@
-// === Module 9640: PremiumSubscriptionType ===
+// === Module 9675: PremiumSubscriptionType ===
 
-// Module 9640 (PremiumSubscriptionType)
+// Module 9675 (PremiumSubscriptionType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PremiumSubscriptionType.tsx");

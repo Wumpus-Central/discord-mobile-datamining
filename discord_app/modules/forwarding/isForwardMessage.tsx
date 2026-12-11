@@ -1,6 +1,6 @@
-// === Module 6590: isForwardMessage ===
+// === Module 6624: isForwardMessage ===
 
-// Module 6590 (isForwardMessage)
+// Module 6624 (isForwardMessage)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

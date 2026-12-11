@@ -1,9 +1,9 @@
-// === Module 5924: UserPlusIcon ===
+// === Module 5958: UserPlusIcon ===
 
-// Module 5924 (UserPlusIcon)
+// Module 5958 (UserPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod5925 from "module_5925" /* 5925 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod5959 from "module_5959" /* 5959 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function UserPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod5925, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod5959, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

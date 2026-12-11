@@ -1,16 +1,16 @@
-// === Module 19934: ActivityPanelUtils ===
+// === Module 19981: ActivityPanelUtils ===
 
-// Module 19934 (ActivityPanelUtils)
+// Module 19981 (ActivityPanelUtils)
 import initialize from "initialize" /* 504 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5125 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11772 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5159 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11810 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
 
 require = fn;
-const ActivityPanelModes = fn(5401).ActivityPanelModes;
+const ActivityPanelModes = fn(5435).ActivityPanelModes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/panel/native/utils/ActivityPanelUtils.tsx");
 

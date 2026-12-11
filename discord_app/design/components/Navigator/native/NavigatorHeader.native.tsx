@@ -1,15 +1,15 @@
-// === Module 6845: NavigatorHeader ===
+// === Module 6879: NavigatorHeader ===
 
-// Module 6845 (NavigatorHeader)
+// Module 6879 (NavigatorHeader)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useFontScale from "useFontScale" /* 5746 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6846 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6849 */;
-import _mod6852 from "module_6852" /* 6852 */;
-import XSmallIcon from "XSmallIcon" /* 6901 */;
-import NavigatorConstants from "NavigatorConstants" /* 6903 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useFontScale from "useFontScale" /* 5780 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6880 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6883 */;
+import _mod6886 from "module_6886" /* 6886 */;
+import XSmallIcon from "XSmallIcon" /* 6935 */;
+import NavigatorConstants from "NavigatorConstants" /* 6937 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -51,12 +51,12 @@ function CloseButton(onPress) {
     return timestampProducer(XSmallIcon.XSmallIcon, obj);
   };
   obj2.accessibilityLabel = stringResult;
-  return closure_6(require("module_6852").HeaderBackButton, obj2);
+  return closure_6(require("module_6886").HeaderBackButton, obj2);
 }
 function CustomHeaderBackButton(onPress) {
   onPress = onPress.onPress;
   const merged = Object.assign(onPress, Object.assign({ onPress: 0 }));
-  onPress(6851).useNavigatorBackPressHandler(() => {
+  onPress(6885).useNavigatorBackPressHandler(() => {
     if (null != onPress) {
       tmp();
     }
@@ -69,7 +69,7 @@ function CustomHeaderBackButton(onPress) {
   obj2.backImage = function backImage() {
     return closure_1_6(HeaderBackImage, {});
   };
-  return closure_6(onPress(6852).HeaderBackButton, obj2);
+  return closure_6(onPress(6886).HeaderBackButton, obj2);
 }
 function HeaderTextButton(text) {
   text = text.text;
@@ -87,16 +87,16 @@ function HeaderTextButton(text) {
     return null;
   };
   obj2.accessibilityLabel = text;
-  return timestampProducer(_mod6852.HeaderBackButton, obj2);
+  return timestampProducer(_mod6886.HeaderBackButton, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { fauxHeaderWrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overflow: "hidden" }, headerTitle: null, headerBackTitleStyle: null, navigatorHeaderTitleContainer: null, navigatorHeaderContainer: null, navigatorHeaderSubtitle: null, headerButtonIcon: null, submittingIndicator: null };
 let obj4 = {};
-let merged = Object.assign(fn(5725).TextStyleSheet["heading-md/semibold"]);
+let merged = Object.assign(fn(5759).TextStyleSheet["heading-md/semibold"]);
 obj4.color = nativeDefault.colors.TEXT_STRONG;
 obj2.headerTitle = obj4;
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, overflow: "hidden" };

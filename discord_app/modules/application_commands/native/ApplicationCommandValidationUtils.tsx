@@ -1,6 +1,6 @@
-// === Module 13084: application_commands/ApplicationCommandValidationUtils ===
+// === Module 13127: application_commands/ApplicationCommandValidationUtils ===
 
-// Module 13084 (application_commands/ApplicationCommandValidationUtils)
+// Module 13127 (application_commands/ApplicationCommandValidationUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/native/ApplicationCommandValidationUtils.tsx");

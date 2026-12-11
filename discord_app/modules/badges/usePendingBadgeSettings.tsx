@@ -1,8 +1,8 @@
-// === Module 16491: usePendingBadgeSettings ===
+// === Module 16533: usePendingBadgeSettings ===
 
-// Module 16491 (usePendingBadgeSettings)
+// Module 16533 (usePendingBadgeSettings)
 import initialize from "initialize" /* 504 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8664 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
 
 require = fn;
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 8796: NameplateUtils ===
+// === Module 8832: NameplateUtils ===
 
-// Module 8796 (NameplateUtils)
+// Module 8832 (NameplateUtils)
 import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2112 */;
 import size from "module_2" /* 2 */;
 

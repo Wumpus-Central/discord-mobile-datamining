@@ -1,15 +1,15 @@
-// === Module 19006: ConjureSettingsSheet ===
+// === Module 19052: ConjureSettingsSheet ===
 
-// Module 19006 (ConjureSettingsSheet)
+// Module 19052 (ConjureSettingsSheet)
 import nativeDefault from "native" /* 575 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5634 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5668 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7819 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7828 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5387 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7853 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7863 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5421 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
 
@@ -568,14 +568,14 @@ function SettingsTabStrip(tabs) {
   return closure_12(View, obj3);
 }
 const View = fn(17).View;
-let ConjureProjectStore = fn(5387);
+let ConjureProjectStore = fn(5421);
 ({ canPublishProject: closure_9, isProjectOwner: closure_10 } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const ConjureSettingsSheet = "ConjureSettingsSheet";
-let obj = { project: _modDef4345.W0eQfN, app: _modDef4345.lFaJYF, secrets: _modDef4345.vDpCPU, permissions: _modDef4345.mfJiDj, model: _modDef4345.Rs3qc9, linked: _modDef4345.fBEHdq, experimental: _modDef4345["0Pe9uw"] };
-const createStyles = fn(5204);
+let obj = { project: _modDef4379.W0eQfN, app: _modDef4379.lFaJYF, secrets: _modDef4379.vDpCPU, permissions: _modDef4379.mfJiDj, model: _modDef4379.Rs3qc9, linked: _modDef4379.fBEHdq, experimental: _modDef4379["0Pe9uw"] };
+const createStyles = fn(5238);
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: null };
   const obj2 = { gap: nativeDefault.space.PX_16, paddingBottom };

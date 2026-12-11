@@ -1,8 +1,8 @@
-// === Module 15581: MobileConnectionOpenTriggerPoint ===
+// === Module 15625: MobileConnectionOpenTriggerPoint ===
 
-// Module 15581 (MobileConnectionOpenTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5624 */;
-import Helpers from "Helpers" /* 10257 */;
+// Module 15625 (MobileConnectionOpenTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5658 */;
+import Helpers from "Helpers" /* 10292 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.CONNECTION_OPEN_MOBILE, { location: "app open mobile" });

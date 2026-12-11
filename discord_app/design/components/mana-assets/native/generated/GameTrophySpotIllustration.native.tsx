@@ -1,19 +1,19 @@
-// === Module 17119: GameTrophySpotIllustration ===
+// === Module 17164: GameTrophySpotIllustration ===
 
-// Module 17119 (GameTrophySpotIllustration)
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef17120 from "module_17120" /* 17120 */;
-import _modDef17121 from "module_17121" /* 17121 */;
-import _modDef17122 from "module_17122" /* 17122 */;
+// Module 17164 (GameTrophySpotIllustration)
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef17165 from "module_17165" /* 17165 */;
+import _modDef17166 from "module_17166" /* 17166 */;
+import _modDef17167 from "module_17167" /* 17167 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17120 }, 3: null };
-let obj2 = { uri: _modDef17120 };
-obj[2] = { uri: _modDef17121 };
-const obj3 = { uri: _modDef17121 };
-obj[3] = { uri: _modDef17122 };
+let obj = { 1: null, 2: { uri: _modDef17165 }, 3: null };
+let obj2 = { uri: _modDef17165 };
+obj[2] = { uri: _modDef17166 };
+const obj3 = { uri: _modDef17166 };
+obj[3] = { uri: _modDef17167 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GameTrophySpotIllustration.native.tsx");
 

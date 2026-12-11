@@ -1,12 +1,12 @@
-// === Module 14167: GiftCodeRow ===
+// === Module 14211: GiftCodeRow ===
 
-// Module 14167 (GiftCodeRow)
+// Module 14211 (GiftCodeRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5953 */;
-import showShareActionSheet from "showShareActionSheet" /* 8962 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11784 */;
-import copyGiftCodeDefault from "copyGiftCode" /* 14168 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5987 */;
+import showShareActionSheet from "showShareActionSheet" /* 8998 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11822 */;
+import copyGiftCodeDefault from "copyGiftCode" /* 14212 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticsSections = fn(1071).AnalyticsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { giftCodeRow: { paddingHorizontal: 16 }, giftCodeRowLegacy: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, giftCodeShare: null, giftCodeInput: null, giftCodeInputContent: null, giftCodeShareButton: null, codeText: null, subTextRow: null, expiryText: null, revokeHint: null, firstRow: null, buttonContainer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.giftCodeShare = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginVertical: 8, padding: 8, borderRadius: nativeDefault.radii.xs, borderWidth: StyleSheet.hairlineWidth, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
@@ -151,7 +151,7 @@ prototype["render"] = function render() {
   }
   const obj5 = require("GiftCodeUtils");
 };
-GiftCodeRow.contextType = fn(5264).ThemeContext;
+GiftCodeRow.contextType = fn(5298).ThemeContext;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/gifting/native/GiftCodeRow.tsx");
 

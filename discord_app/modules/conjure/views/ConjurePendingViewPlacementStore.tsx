@@ -1,10 +1,10 @@
-// === Module 18977: ConjurePendingViewPlacementStore ===
+// === Module 19023: ConjurePendingViewPlacementStore ===
 
-// Module 18977 (ConjurePendingViewPlacementStore)
+// Module 19023 (ConjurePendingViewPlacementStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10808 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 18978 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10845 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19024 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;

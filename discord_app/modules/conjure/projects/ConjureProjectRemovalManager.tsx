@@ -1,8 +1,8 @@
-// === Module 20222: ConjureProjectRemovalManager ===
+// === Module 20270: ConjureProjectRemovalManager ===
 
-// Module 20222 (ConjureProjectRemovalManager)
+// Module 20270 (ConjureProjectRemovalManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 
 function handleProjectUpdate(removed) {
   if (removed.removed) {

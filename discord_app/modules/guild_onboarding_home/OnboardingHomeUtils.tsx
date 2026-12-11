@@ -1,22 +1,22 @@
-// === Module 7724: OnboardingHomeUtils ===
+// === Module 7758: OnboardingHomeUtils ===
 
-// Module 7724 (OnboardingHomeUtils)
-import FavoritesUtils from "FavoritesUtils" /* 5078 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7435 */;
-import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7726 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7727 */;
-import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7728 */;
-import ImpersonateStore from "ImpersonateStore" /* 5109 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7725 */;
+// Module 7758 (OnboardingHomeUtils)
+import FavoritesUtils from "FavoritesUtils" /* 5112 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7469 */;
+import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7760 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7761 */;
+import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7762 */;
+import ImpersonateStore from "ImpersonateStore" /* 5143 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7759 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const Constants = fn(1071);
 ({ GuildFeatures: metroImportDefault, ME: closure_8 } = Constants);
-const ChannelFlags = fn(5060).ChannelFlags;
+const ChannelFlags = fn(5094).ChannelFlags;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_onboarding_home/OnboardingHomeUtils.tsx");
 
@@ -41,7 +41,7 @@ export function useCanSeeOnboardingHome(guild_id) {
           return tmp7;
         } else if (ImpersonateStore.isFullServerPreview(closure_0)) {
           const id = has.id;
-          const isSettingsEmptyResult = enabled(7726).isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
+          const isSettingsEmptyResult = enabled(7760).isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
           hasItem1 = !isSettingsEmptyResult;
           enabled = GuildOnboardingHomeSettingsStore.getEnabled(id);
           if (!isSettingsEmptyResult) {
@@ -55,7 +55,7 @@ export function useCanSeeOnboardingHome(guild_id) {
             const tmp23 = has(constants.GUILD_ONBOARDING) && !enabled;
           }
           let tmp10 = hasItem1;
-          const enabledResult = enabled(7726);
+          const enabledResult = enabled(7760);
         } else {
           tmp10 = guildHasOnboardingHomeDefault(has);
           if (tmp10) {

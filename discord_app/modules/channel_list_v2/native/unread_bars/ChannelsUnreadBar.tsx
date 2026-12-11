@@ -1,9 +1,9 @@
-// === Module 18367: ChannelsUnreadBar ===
+// === Module 18412: ChannelsUnreadBar ===
 
-// Module 18367 (ChannelsUnreadBar)
+// Module 18412 (ChannelsUnreadBar)
 import nativeDefault from "native" /* 575 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5584 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9054 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5618 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9090 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import module_1659 from "module_1659" /* 1659 */;
@@ -11,13 +11,13 @@ import module_1659 from "module_1659" /* 1659 */;
 const require = globalThis.__r;
 
 const require = fn;
-const RedesignChannelListConstants = fn(5762);
+const RedesignChannelListConstants = fn(5796);
 ({ getScaledSearchBarHeight: hasOwnProperty, VIEWABILITY_CONFIG: closure_6 } = RedesignChannelListConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = module_1659.createAnimatedComponent(fn(17).Pressable);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_11 = createStyles.createStyles((arg0, arg1) => {
   let num = 5;
   if (arg0) {
@@ -267,11 +267,11 @@ export default noop.memo(function ChannelsUnreadBar(position) {
   ChannelsUnreadBarTsx1.__initData = tmp25;
   const animatedStyle = require("module_1659").useAnimatedStyle(ChannelsUnreadBarTsx1);
   if (first) {
-    let ArrowSmallUpIcon = tmp7(6775).AtIcon;
+    let ArrowSmallUpIcon = tmp7(6809).AtIcon;
   } else if ("bottom" === position) {
-    ArrowSmallUpIcon = tmp7(17868).ArrowSmallDownIcon;
+    ArrowSmallUpIcon = tmp7(17913).ArrowSmallDownIcon;
   } else {
-    ArrowSmallUpIcon = tmp7(17866).ArrowSmallUpIcon;
+    ArrowSmallUpIcon = tmp7(17911).ArrowSmallUpIcon;
   }
   const tmp4Result = nativeDefault;
   if (first) {

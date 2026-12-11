@@ -1,10 +1,10 @@
-// === Module 8422: EmojiColorUtils ===
+// === Module 8458: EmojiColorUtils ===
 
-// Module 8422 (EmojiColorUtils)
+// Module 8458 (EmojiColorUtils)
 import _modDef671 from "module_671" /* 671 */;
-import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5160 */;
-import ColorUtils from "ColorUtils" /* 5201 */;
-import utils_ColorDefault from "utils/Color" /* 5202 */;
+import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5194 */;
+import ColorUtils from "ColorUtils" /* 5235 */;
+import utils_ColorDefault from "utils/Color" /* 5236 */;
 import size from "module_2" /* 2 */;
 
 function buildPlatformedThemedEmojiColorPalette(shouldProcessMobileColors) {

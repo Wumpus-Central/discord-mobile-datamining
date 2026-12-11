@@ -1,9 +1,9 @@
-// === Module 9268: HeadphonesDenyIcon ===
+// === Module 9304: HeadphonesDenyIcon ===
 
-// Module 9268 (HeadphonesDenyIcon)
+// Module 9304 (HeadphonesDenyIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod9269 from "module_9269" /* 9269 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod9305 from "module_9305" /* 9305 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function HeadphonesDenyIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9269, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9305, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

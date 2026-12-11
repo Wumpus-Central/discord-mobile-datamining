@@ -1,9 +1,9 @@
-// === Module 5930: LinkIcon ===
+// === Module 5964: LinkIcon ===
 
-// Module 5930 (LinkIcon)
+// Module 5964 (LinkIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod5931 from "module_5931" /* 5931 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod5965 from "module_5965" /* 5965 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LinkIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod5931, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod5965, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

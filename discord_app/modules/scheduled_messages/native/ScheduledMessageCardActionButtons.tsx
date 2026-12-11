@@ -1,57 +1,26 @@
-// === Module 10009: ScheduledMessageCardActionButtons ===
+// === Module 10032: ScheduledMessageCardActionButtons ===
 
-// Module 10009 (ScheduledMessageCardActionButtons)
+// Module 10032 (ScheduledMessageCardActionButtons)
+import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1113 */;
-import SendMessageIcon from "SendMessageIcon" /* 5932 */;
-import ClockIcon from "ClockIcon" /* 5943 */;
-import CircleXIcon from "CircleXIcon" /* 6940 */;
-import _modDef7868 from "module_7868" /* 7868 */;
-import IconButton from "IconButton" /* 8059 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 9990 */;
-import PencilIcon from "PencilIcon" /* 10010 */;
-import ContextMenu from "ContextMenu" /* 10011 */;
+import _modDef7904 from "module_7904" /* 7904 */;
+import IconButton from "IconButton" /* 8095 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10025 */;
 import size from "module_2" /* 2 */;
 
+const require = globalThis.__r;
+
+const View = _mod17.View;
 const jsx = jsxProd.jsx;
 const result = size.fileFinishedImporting("modules/scheduled_messages/native/ScheduledMessageCardActionButtons.tsx");
 
-export default function ScheduledMessageCardActionButtons(arg0) {
-  ({ scheduledMessage: require, isPendingRemoval: importDefault } = arg0);
-  let obj = { label: null, IconComponent: null, action: null };
-  let intl = util.intl;
-  obj.label = intl.string(util.t.JLba51);
-  obj.IconComponent = SendMessageIcon.SendMessageIcon;
-  obj.action = function action() {
-    return ScheduledMessagesUtils.sendScheduledMessageNow(closure_1_0.scheduledMessageId);
-  };
-  items = [obj, , , ];
-  const obj2 = { label: null, IconComponent: null, action: null };
-  const intl2 = util.intl;
-  obj2.label = intl2.string(util.t.ZXE1s4);
-  obj2.IconComponent = PencilIcon.PencilIcon;
-  obj2.action = function action() {
-    return ScheduledMessagesUtils.openScheduledMessageEditContentModal(closure_1_0);
-  };
-  items[1] = obj2;
-  const obj3 = { label: null, IconComponent: null, action: null };
-  const intl3 = util.intl;
-  obj3.label = intl3.string(util.t.SBcdAN);
-  obj3.IconComponent = ClockIcon.ClockIcon;
-  obj3.action = function action() {
-    return ScheduledMessagesUtils.openRescheduleMessageActionSheet(closure_1_0.scheduledMessageId, closure_1_0.sendAtTimestamp, closure_1_0.createArgs.channelId);
-  };
-  items[2] = obj3;
-  const obj4 = { label: null, IconComponent: null, action: null, variant: "destructive" };
-  const intl4 = util.intl;
-  obj4.label = intl4.string(util.t.O3sL8F);
-  obj4.IconComponent = CircleXIcon.CircleXIcon;
-  obj4.action = function action() {
-    return ScheduledMessagesUtils.cancelScheduledMessage(closure_1_0.scheduledMessageId);
-  };
-  items[3] = obj4;
-  return jsx(ContextMenu.ContextMenu, {
-    items,
+export default function ScheduledMessageCardActionButtons(isPendingRemoval) {
+  isPendingRemoval = isPendingRemoval.isPendingRemoval;
+  let obj = {};
+  let merged = Object.assign(Object.assign(isPendingRemoval, Object.assign({ menuItems: 0, isPendingRemoval: 0 })));
+  obj.children = jsx(isPendingRemoval(10034).ContextMenu, {
+    items: isPendingRemoval.menuItems,
     keyboardShouldPersistTaps: "handled",
     triggerOnTap: true,
     children(ref) {
@@ -62,9 +31,46 @@ export default function ScheduledMessageCardActionButtons(arg0) {
       const intl = util.intl;
       obj.accessibilityLabel = intl.string(util.t.sHmiIC);
       obj.size = "sm";
-      obj.disabled = disabled;
-      obj.icon = _modDef7868;
+      obj.disabled = isPendingRemoval;
+      obj.icon = _modDef7904;
       return jsx(IconButton.IconButton, { ref: ref.ref });
     }
   });
+  return <View />;
 };
+export function useScheduledMessageCardMenuItems(scheduledMessage) {
+  _require = scheduledMessage;
+  const obj = { label: null, IconComponent: null, action: null };
+  const intl = require("util").intl;
+  obj.label = intl.string(require("util").t.JLba51);
+  obj.IconComponent = require("SendMessageIcon").SendMessageIcon;
+  obj.action = function action() {
+    return ScheduledMessagesUtils.sendScheduledMessageNow(scheduledMessage.scheduledMessageId);
+  };
+  items = [obj, , , ];
+  const obj2 = { label: null, IconComponent: null, action: null };
+  const intl2 = require("util").intl;
+  obj2.label = intl2.string(require("util").t.ZXE1s4);
+  obj2.IconComponent = require("PencilIcon").PencilIcon;
+  obj2.action = function action() {
+    return ScheduledMessagesUtils.openScheduledMessageEditContentModal(closure_0);
+  };
+  items[1] = obj2;
+  const obj3 = { label: null, IconComponent: null, action: null };
+  const intl3 = require("util").intl;
+  obj3.label = intl3.string(require("util").t.SBcdAN);
+  obj3.IconComponent = require("ClockIcon").ClockIcon;
+  obj3.action = function action() {
+    return ScheduledMessagesUtils.openRescheduleMessageActionSheet(scheduledMessage.scheduledMessageId, scheduledMessage.sendAtTimestamp, scheduledMessage.createArgs.channelId);
+  };
+  items[2] = obj3;
+  const obj4 = { label: null, IconComponent: null, action: null, variant: "destructive" };
+  const intl4 = require("util").intl;
+  obj4.label = intl4.string(require("util").t.O3sL8F);
+  obj4.IconComponent = require("CircleXIcon").CircleXIcon;
+  obj4.action = function action() {
+    return ScheduledMessagesUtils.cancelScheduledMessage(scheduledMessage.scheduledMessageId);
+  };
+  items[3] = obj4;
+  return items;
+}

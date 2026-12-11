@@ -1,18 +1,18 @@
-// === Module 19044: ConjureSecretKeysPanel ===
+// === Module 19090: ConjureSecretKeysPanel ===
 
-// Module 19044 (ConjureSecretKeysPanel)
+// Module 19090 (ConjureSecretKeysPanel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import LockIcon from "LockIcon" /* 6780 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import LockIcon from "LockIcon" /* 6814 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { panel: { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, header: null, iconTile: null, titles: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12 };
@@ -35,7 +35,7 @@ export default function ConjureSecretKeysPanel(arg0) {
   const items1 = [React4(Text_Text.Heading, { variant: "heading-sm/semibold", children: title }), ];
   const obj6 = { variant: "body-xs/normal", color: "text-muted", children: null };
   const intl = util.intl;
-  obj6.children = intl.string(_modDef4345.jgDBJZ);
+  obj6.children = intl.string(_modDef4379.jgDBJZ);
   items1[1] = React4(Text_Text.Text, obj6);
   obj5.children = items1;
   items[1] = hasOwnProperty(View, obj5);

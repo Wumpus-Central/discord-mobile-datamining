@@ -1,6 +1,6 @@
-// === Module 19152: conjureCardOverrides ===
+// === Module 19199: conjureCardOverrides ===
 
-// Module 19152 (conjureCardOverrides)
+// Module 19199 (conjureCardOverrides)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureCardOverrides.tsx");

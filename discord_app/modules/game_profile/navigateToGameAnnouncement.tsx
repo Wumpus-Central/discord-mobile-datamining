@@ -1,8 +1,8 @@
-// === Module 9481: navigateToGameAnnouncement ===
+// === Module 9517: navigateToGameAnnouncement ===
 
-// Module 9481 (navigateToGameAnnouncement)
+// Module 9517 (navigateToGameAnnouncement)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 const require = fn;
 let closure_8 = async function _navigateToGameAnnouncement(arg0) {

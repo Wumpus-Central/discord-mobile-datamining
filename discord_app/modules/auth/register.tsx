@@ -1,16 +1,16 @@
-// === Module 18132: auth/register ===
+// === Module 18177: auth/register ===
 
-// Module 18132 (auth/register)
+// Module 18177 (auth/register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5877 */;
-import APIErrorDefault from "APIError" /* 5879 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5959 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18134 */;
-import formatDateForAPIDefault from "formatDateForAPI" /* 18135 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18136 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5911 */;
+import APIErrorDefault from "APIError" /* 5913 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5993 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18179 */;
+import formatDateForAPIDefault from "formatDateForAPI" /* 18180 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18181 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -278,7 +278,7 @@ function registerFull(giftCodeSKUId) {
     }
   });
 }
-const ParentalConsentStore = fn(18133);
+const ParentalConsentStore = fn(18178);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, AnalyticsSections: metroImportDefault, Endpoints: closure_8 } = Constants);
 const AgeGateConstants = fn(1096);

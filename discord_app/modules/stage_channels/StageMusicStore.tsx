@@ -1,6 +1,6 @@
-// === Module 14337: StageMusicStore ===
+// === Module 14381: StageMusicStore ===
 
-// Module 14337 (StageMusicStore)
+// Module 14381 (StageMusicStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

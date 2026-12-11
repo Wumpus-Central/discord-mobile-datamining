@@ -1,19 +1,19 @@
-// === Module 19693: ChannelSettingsIntegrationsOverview ===
+// === Module 19740: ChannelSettingsIntegrationsOverview ===
 
-// Module 19693 (ChannelSettingsIntegrationsOverview)
+// Module 19740 (ChannelSettingsIntegrationsOverview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import TableRow from "TableRow" /* 6817 */;
-import TableRowGroup from "TableRowGroup" /* 6908 */;
-import Form from "Form" /* 8206 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9164 */;
-import WebhookIcon from "WebhookIcon" /* 19570 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19694 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import TableRow from "TableRow" /* 6851 */;
+import TableRowGroup from "TableRowGroup" /* 6942 */;
+import Form from "Form" /* 8242 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9200 */;
+import WebhookIcon from "WebhookIcon" /* 19617 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19741 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 
 require = fn;
 function LinkedLobbyFormSection(channel) {
@@ -25,7 +25,7 @@ function LinkedLobbyFormSection(channel) {
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
-  const getOrFetchApplication = channel(7633).useGetOrFetchApplication(application_id);
+  const getOrFetchApplication = channel(7667).useGetOrFetchApplication(application_id);
   let tmp5 = null;
   if (null != getOrFetchApplication) {
     const obj3 = { title: null, hasIcons: true, children: null };
@@ -37,16 +37,16 @@ function LinkedLobbyFormSection(channel) {
     obj4.onPress = function onPress() {
       closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, { channel, numScreensToPop: 1 });
     };
-    obj3.children = closure_6(tmp(6817).TableRow, obj4);
-    tmp5 = closure_6(tmp(6908).TableRowGroup, obj3);
+    obj3.children = closure_6(tmp(6851).TableRow, obj4);
+    tmp5 = closure_6(tmp(6942).TableRowGroup, obj3);
   }
   return tmp5;
 }
-fn(5057).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
+fn(5091).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 const obj2 = { screenContainer: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: nativeDefault.space.PX_16 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

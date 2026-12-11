@@ -1,17 +1,17 @@
-// === Module 20021: VoicePanelCardView ===
+// === Module 20068: VoicePanelCardView ===
 
-// Module 20021 (VoicePanelCardView)
+// Module 20068 (VoicePanelCardView)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
-import native from "native" /* 5264 */;
-import Suspender from "Suspender" /* 5676 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 20022 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
+import native from "native" /* 5298 */;
+import Suspender from "Suspender" /* 5710 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 20069 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
 
 const require = globalThis.__r;
 
@@ -282,12 +282,12 @@ function CardContentFreezer(children) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const VoicePanelConstants = fn(11621);
+const VoicePanelConstants = fn(11659);
 ({ LAYOUT_PHYSICS: closure_9, VoicePanelModes: closure_10, UI_SHOW_HIDE_PHYSICS, VOICE_PANEL_CHUNK_DIVISOR } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11619).VoicePanelControlsModes;
-let VoicePanelPIPModes = fn(19923).VoicePanelPIPModes;
-const EDGE_GUTTER = fn(11624).EDGE_GUTTER;
-const isUserParticipant = fn(5411).isUserParticipant;
+const VoicePanelControlsModes = fn(11657).VoicePanelControlsModes;
+let VoicePanelPIPModes = fn(19970).VoicePanelPIPModes;
+const EDGE_GUTTER = fn(11662).EDGE_GUTTER;
+const isUserParticipant = fn(5445).isUserParticipant;
 const jsx = fn(21).jsx;
 let obj = {};
 const merged = Object.assign(UI_SHOW_HIDE_PHYSICS);

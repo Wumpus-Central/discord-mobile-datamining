@@ -1,9 +1,9 @@
-// === Module 16537: useUserAvailableGuildsWithTags ===
+// === Module 16583: useUserAvailableGuildsWithTags ===
 
-// Module 16537 (useUserAvailableGuildsWithTags)
+// Module 16583 (useUserAvailableGuildsWithTags)
 import initialize from "initialize" /* 504 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 require = fn;
 const size = fn(2);

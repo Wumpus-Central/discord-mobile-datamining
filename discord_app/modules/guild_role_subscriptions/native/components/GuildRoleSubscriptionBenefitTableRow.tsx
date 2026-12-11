@@ -1,13 +1,13 @@
-// === Module 20833: GuildRoleSubscriptionBenefitTableRow ===
+// === Module 20881: GuildRoleSubscriptionBenefitTableRow ===
 
-// Module 20833 (GuildRoleSubscriptionBenefitTableRow)
+// Module 20881 (GuildRoleSubscriptionBenefitTableRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import TableRow from "TableRow" /* 6817 */;
-import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17303 */;
-import EmojiIconDefault from "EmojiIcon" /* 17311 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17314 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import TableRow from "TableRow" /* 6851 */;
+import GuildRoleSubscriptionTierTemplatesUtils from "GuildRoleSubscriptionTierTemplatesUtils" /* 17348 */;
+import EmojiIconDefault from "EmojiIcon" /* 17356 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17359 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,10 +33,10 @@ function ChannelBenefitLabel(benefit) {
   return tmp8;
 }
 const View = fn(17).View;
-const constants = fn(17276).GuildRoleSubscriptionBenefitTypes;
+const constants = fn(17321).GuildRoleSubscriptionBenefitTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { channelLabel: { flexDirection: "row", alignItems: "center" }, channelIcon: { marginEnd: nativeDefault.space.PX_4 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

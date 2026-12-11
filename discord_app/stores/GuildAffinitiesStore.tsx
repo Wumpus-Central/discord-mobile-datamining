@@ -1,10 +1,10 @@
-// === Module 8936: GuildAffinitiesStore ===
+// === Module 8972: GuildAffinitiesStore ===
 
-// Module 8936 (GuildAffinitiesStore)
+// Module 8972 (GuildAffinitiesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildAffinitiesActionCreators from "GuildAffinitiesActionCreators" /* 8937 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildAffinitiesActionCreators from "GuildAffinitiesActionCreators" /* 8973 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 require = fn;
 let closure_3 = { guildAffinitiesByGuildId: {}, guildAffinities: [], lastFetched: 0 };

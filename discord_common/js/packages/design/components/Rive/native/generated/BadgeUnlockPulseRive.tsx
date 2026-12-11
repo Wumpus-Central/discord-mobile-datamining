@@ -1,8 +1,8 @@
-// === Module 5326: BadgeUnlockPulseRive ===
+// === Module 5360: BadgeUnlockPulseRive ===
 
-// Module 5326 (BadgeUnlockPulseRive)
-import BaseRive from "BaseRive" /* 5272 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5325 */;
+// Module 5360 (BadgeUnlockPulseRive)
+import BaseRive from "BaseRive" /* 5306 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5359 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

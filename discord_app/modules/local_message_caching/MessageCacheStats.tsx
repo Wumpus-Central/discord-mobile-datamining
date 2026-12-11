@@ -1,6 +1,6 @@
-// === Module 9720: MessageCacheStats ===
+// === Module 9755: MessageCacheStats ===
 
-// Module 9720 (MessageCacheStats)
+// Module 9755 (MessageCacheStats)
 import size from "module_2" /* 2 */;
 
 class MessageCacheStats {

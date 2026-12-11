@@ -1,6 +1,6 @@
-// === Module 12527: ExplicitMediaFalsePositiveActionCreators ===
+// === Module 12570: ExplicitMediaFalsePositiveActionCreators ===
 
-// Module 12527 (ExplicitMediaFalsePositiveActionCreators)
+// Module 12570 (ExplicitMediaFalsePositiveActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

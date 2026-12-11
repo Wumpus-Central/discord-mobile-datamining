@@ -1,10 +1,10 @@
-// === Module 11638: ChannelSummariesExperiment ===
+// === Module 11676: ChannelSummariesExperiment ===
 
-// Module 11638 (ChannelSummariesExperiment)
-import ChannelConstants from "ChannelConstants" /* 5060 */;
-import GuildRecord from "GuildRecord" /* 5071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5078 */;
-import GuildStore from "GuildStore" /* 5075 */;
+// Module 11676 (ChannelSummariesExperiment)
+import ChannelConstants from "ChannelConstants" /* 5094 */;
+import GuildRecord from "GuildRecord" /* 5105 */;
+import FavoritesUtils from "FavoritesUtils" /* 5112 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

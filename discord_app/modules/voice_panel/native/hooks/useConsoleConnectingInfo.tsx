@@ -1,12 +1,12 @@
-// === Module 20085: useConsoleConnectingInfo ===
+// === Module 20133: useConsoleConnectingInfo ===
 
-// Module 20085 (useConsoleConnectingInfo)
-import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14322 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 14598 */;
-import useShouldDisplayCancelConsoleTransferDefault from "useShouldDisplayCancelConsoleTransfer" /* 20086 */;
-import getConsoleColorDefault from "getConsoleColor" /* 20088 */;
-import GameConsoleStore from "GameConsoleStore" /* 5407 */;
-import SessionsStore from "SessionsStore" /* 5408 */;
+// Module 20133 (useConsoleConnectingInfo)
+import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14366 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 14642 */;
+import useShouldDisplayCancelConsoleTransferDefault from "useShouldDisplayCancelConsoleTransfer" /* 20134 */;
+import getConsoleColorDefault from "getConsoleColor" /* 20136 */;
+import GameConsoleStore from "GameConsoleStore" /* 5441 */;
+import SessionsStore from "SessionsStore" /* 5442 */;
 
 const require = globalThis.__r;
 
@@ -63,7 +63,7 @@ export default function useConsoleConnectingInfo(arg0) {
   obj3.isConnectingOrConnectedToConsole = channelId2 === arg0 || channelId === arg0;
   obj3.icon = getConsoleIconDefault(str);
   const tmp9 = useShouldDisplayCancelConsoleTransferDefault(stateFromStores);
-  obj3.text = tmp5(20087).getConsoleConnectingText(stateFromStores1, stateFromStores, channelId === arg0);
+  obj3.text = tmp5(20135).getConsoleConnectingText(stateFromStores1, stateFromStores, channelId === arg0);
   obj3.color = getConsoleColorDefault(str);
   obj3.displayCancel = tmp9;
   return obj3;

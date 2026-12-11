@@ -1,15 +1,15 @@
-// === Module 8526: ChangeLogStandardTemplate ===
+// === Module 8562: ChangeLogStandardTemplate ===
 
-// Module 8526 (ChangeLogStandardTemplate)
+// Module 8562 (ChangeLogStandardTemplate)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod2074 from "module_2074" /* 2074 */;
-import getLocalizedLinkDefault from "getLocalizedLink" /* 5015 */;
-import LinkingDefault from "Linking" /* 5913 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6684 */;
-import ChangeLogUtilsDefault from "ChangeLogUtils" /* 8529 */;
+import getLocalizedLinkDefault from "getLocalizedLink" /* 5049 */;
+import LinkingDefault from "Linking" /* 5947 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6718 */;
+import ChangeLogUtilsDefault from "ChangeLogUtils" /* 8565 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 
@@ -85,7 +85,7 @@ function LinkInner(target) {
   items = [LocaleStore];
   const stateFromStores = target(563).useStateFromStores(items, () => locale.locale);
   let obj = target(563);
-  const changelog = target(8527).useChangelog(changelogId, stateFromStores).changelog;
+  const changelog = target(8563).useChangelog(changelogId, stateFromStores).changelog;
   return closure_10(target(1188).LegacyText, {
     accessibilityRole: "link",
     style: className,
@@ -121,9 +121,9 @@ const Constants = fn(1071);
 ({ LocalizedLinks: metroImportDefault, SOCIAL_LINKS: closure_8, AnalyticEvents: closure_9, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-let createStyles = fn(5204);
+let createStyles = fn(5238);
 let closure_12 = createStyles.createStyleProperties({ added: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE, fixed: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL, progress: nativeDefault.colors.TEXT_FEEDBACK_WARNING, improved: nativeDefault.colors.TEXT_BRAND });
-createStyles = fn(5204);
+createStyles = fn(5238);
 let obj3 = { flex: { flex: 1 }, container: null, footer: null, scrollViewContainer: null, lheading: null, lheadingText: null, lheadingLine: null, bulletPoint: null, listItem: null, listText: null };
 let obj = { added: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE, fixed: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL, progress: nativeDefault.colors.TEXT_FEEDBACK_WARNING, improved: nativeDefault.colors.TEXT_BRAND };
 obj3.container = { padding: 18, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -196,29 +196,29 @@ export default noop.memo((video) => {
   obj2.children = items1;
   const items2 = [closure_11(closure_5, obj2), ];
   const obj7 = { bottom: true, style: tmp.footer, children: null };
-  const obj8 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8534).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
+  const obj8 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8570).XNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
   const intl = onScroll(1113).intl;
   obj8.accessibilityLabel = intl.string(onScroll(1113).t["/lXfom"]);
   obj8.onPress = function onPress() {
     LinkingDefault.openURL(getLocalizedLinkDefault(constants.TWITTER));
   };
-  const items3 = [closure_10(onScroll(8059).IconButton, obj8), , ];
-  const obj9 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8536).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
+  const items3 = [closure_10(onScroll(8095).IconButton, obj8), , ];
+  const obj9 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8572).FacebookNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
   const intl2 = onScroll(1113).intl;
   obj9.accessibilityLabel = intl2.string(onScroll(1113).t["h0or/l"]);
   obj9.onPress = function onPress() {
     LinkingDefault.openURL(constants2.FACEBOOK_URL);
   };
-  items3[1] = closure_10(onScroll(8059).IconButton, obj9);
-  const obj10 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8538).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
+  items3[1] = closure_10(onScroll(8095).IconButton, obj9);
+  const obj10 = { size: "sm", variant: "tertiary", accessibilityRole: "link", icon: closure_10(onScroll(8574).InstagramNeutralIcon, { size: "sm", color: "interactive-icon-default" }), accessibilityLabel: null, onPress: null };
   const intl3 = onScroll(1113).intl;
   obj10.accessibilityLabel = intl3.string(onScroll(1113).t["5uVPyf"]);
   obj10.onPress = function onPress() {
     LinkingDefault.openURL(constants2.INSTAGRAM_URL);
   };
-  items3[2] = closure_10(onScroll(8059).IconButton, obj10);
+  items3[2] = closure_10(onScroll(8095).IconButton, obj10);
   obj7.children = items3;
-  items2[1] = closure_11(onScroll(7585).SafeAreaPaddingView, obj7);
+  items2[1] = closure_11(onScroll(7619).SafeAreaPaddingView, obj7);
   obj.children = items2;
   return closure_11(closure_4, obj);
 });

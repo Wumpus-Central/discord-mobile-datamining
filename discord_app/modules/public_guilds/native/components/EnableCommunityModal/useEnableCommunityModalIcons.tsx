@@ -1,7 +1,7 @@
-// === Module 20695: useEnableCommunityModalIcons ===
+// === Module 20743: useEnableCommunityModalIcons ===
 
-// Module 20695 (useEnableCommunityModalIcons)
-import useThemeDefault from "useTheme" /* 6013 */;
+// Module 20743 (useEnableCommunityModalIcons)
+import useThemeDefault from "useTheme" /* 6047 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -19,9 +19,9 @@ const prototype = EnableCommunityModalIcons.prototype;
 Object.defineProperty(prototype, "safetyCheck", {
   get: function safetyCheck() {
     if (obj.isThemeDark(this.theme)) {
-      let tmpResult = require("module_20696");
+      let tmpResult = require("module_20744");
     } else {
-      tmpResult = require("module_20697");
+      tmpResult = require("module_20745");
     }
     return tmpResult;
   },
@@ -36,9 +36,9 @@ Object.defineProperty(prototype, "channelSetup", {
 Object.defineProperty(prototype, "finishingTouches", {
   get: function finishingTouches() {
     if (obj.isThemeDark(this.theme)) {
-      let tmpResult = require("module_20702");
+      let tmpResult = require("module_20750");
     } else {
-      tmpResult = require("module_20703");
+      tmpResult = require("module_20751");
     }
     return tmpResult;
   },
@@ -46,7 +46,7 @@ Object.defineProperty(prototype, "finishingTouches", {
 });
 Object.defineProperty(prototype, "close", {
   get: function close() {
-    return require("module_7874");
+    return require("module_7910");
   },
   set: undefined
 });

@@ -1,20 +1,20 @@
-// === Module 14664: ChatLoadingIndicator ===
+// === Module 14708: ChatLoadingIndicator ===
 
-// Module 14664 (ChatLoadingIndicator)
+// Module 14708 (ChatLoadingIndicator)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import Pressables from "Pressables" /* 6826 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import Pressables from "Pressables" /* 6860 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
-import MessageStore from "MessageStore" /* 6131 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
+import MessageStore from "MessageStore" /* 6165 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 import UserStore from "UserStore" /* 1389 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 
@@ -58,7 +58,7 @@ const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { container: { flexDirection: "row", alignItems: "center", gap: 4 }, pulse: null };
 let size = { height: 8, width: 8, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj.pulse = size;

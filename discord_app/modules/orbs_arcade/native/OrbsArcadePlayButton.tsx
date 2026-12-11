@@ -1,14 +1,14 @@
-// === Module 17111: OrbsArcadePlayButton ===
+// === Module 17156: OrbsArcadePlayButton ===
 
-// Module 17111 (OrbsArcadePlayButton)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import ButtonConstants from "ButtonConstants" /* 5744 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17097 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17114 */;
+// Module 17156 (OrbsArcadePlayButton)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import ButtonConstants from "ButtonConstants" /* 5778 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17142 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17160 */;
 import noop from "module_19" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9681 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17088 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9716 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17133 */;
 
 require = fn;
 function OrbsArcadePaidPlayLabel(count) {
@@ -19,7 +19,7 @@ function OrbsArcadePaidPlayLabel(count) {
   const formatResult = intl.format(size(1113).t.oSWYca, {
     count: count.orbCost,
     orbIconHook() {
-      return jsx(size(8716).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
+      return jsx(size(8752).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
     }
   });
   let arr = formatResult;
@@ -38,9 +38,9 @@ function OrbsArcadePaidPlayLabel(count) {
   })}</View>;
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9681).QuestHomeSection;
+const QuestHomeSection = fn(9716).QuestHomeSection;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_9 = createStyles.createStyles({ paidPlayLabel: { flexDirection: "row", alignItems: "center" }, paidPlayText: { flexShrink: 1 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadePlayButton.tsx");
@@ -53,19 +53,19 @@ export default function OrbsArcadePlayButton(game) {
   }
   const _location = game.location;
   surface = game.surface;
-  const analyticsLocations = _location(surface[11])().analyticsLocations;
-  const tmp4 = _location(surface[12])(game);
-  const text = tmp4.text;
+  const analyticsLocations = _location(surface[12])().analyticsLocations;
+  const tmp4 = _location(surface[13])(game);
+  let text = tmp4.text;
   ({ isPaidPlay, canAffordPlay } = tmp4);
   items = [OrbsArcadeStore];
   const items1 = [game.id];
-  const stateFromStores = game(surface[13]).useStateFromStores(items, () => OrbsArcadeStore.getGameStateForGame(game.id), items1);
-  let result = _location(surface[14])(game, stateFromStores);
-  let obj = game(surface[13]);
+  const stateFromStores = game(surface[14]).useStateFromStores(items, () => OrbsArcadeStore.getGameStateForGame(game.id), items1);
+  let str = _location(surface[15])(game, stateFromStores);
+  let obj = game(surface[14]);
   const items2 = [OrbsArcadeStore];
   const items3 = [game.id];
   const items4 = [game, _location, surface];
-  const stateFromStores1 = game(surface[13]).useStateFromStores(items2, () => OrbsArcadeStore.isLaunchingGame(game.id), items3);
+  const stateFromStores1 = game(surface[14]).useStateFromStores(items2, () => OrbsArcadeStore.isLaunchingGame(game.id), items3);
   const items5 = [game, analyticsLocations, _location, surface];
   const callback = analyticsLocations.useCallback(() => {
     const result = OrbsArcadeAnalytics.trackOrbsArcadeCtaClicked(game, OrbsArcadeAnalytics.OrbsArcadeCta.EARN_ORBS, _location, surface);
@@ -78,47 +78,47 @@ export default function OrbsArcadePlayButton(game) {
   }, items5);
   if (null != stateFromStores) {
     if (tmp5Result.mustClaimOrbsArcadeRewardsToPlay(stateFromStores)) {
-      const obj3 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "Array" };
+      const obj3 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "t" };
       const intl3 = tmp5(tmp3[6]).intl;
-      const obj4 = { count: tmp5(tmp3[18]).getOrbsArcadeClaimableRewards(game.rewards, stateFromStores).length };
+      const obj4 = { count: tmp5(tmp3[19]).getOrbsArcadeClaimableRewards(game.rewards, stateFromStores).length };
       obj3.text = intl3.formatToPlainString(tmp5(tmp3[6]).t["18ToNc"], obj4);
-      let tmp18Result2 = jsx(tmp5(tmp3[19]).Button, { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "Array" });
-      const tmp5Result3 = tmp5(tmp3[18]);
+      let tmp17Result2 = jsx(tmp5(tmp3[20]).Button, { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "t" });
+      const tmp5Result3 = tmp5(tmp3[19]);
     }
-    return tmp18Result2;
+    return tmp17Result2;
   }
-  if (null != result) {
-    const obj5 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "Array" };
-    if (null != result.timeUntilNextRound) {
+  if (null != str) {
+    const obj5 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, loading: null, disabled: true, onPress: "Array" };
+    const kind = str.kind;
+    if ("enrollmentClosed" === kind) {
       const intl2 = tmp5(tmp3[6]).intl;
-      const obj6 = { duration: null };
-      result = tmp5(tmp3[20]).formatOrbsArcadeTimeUntil(result.timeUntilNextRound);
-      obj6.duration = result;
-      let formatToPlainStringResult = intl2.formatToPlainString(tmp5(tmp3[6]).t["Uk+BE3"], obj6);
-      const tmp5Result4 = tmp5(tmp3[20]);
-    } else {
-      const intl = tmp5(tmp3[6]).intl;
-      formatToPlainStringResult = intl.string(tmp5(tmp3[6]).t.iJjbMd);
+      const obj6 = { duration: tmp5(tmp3[11]).formatOrbsArcadeTimeUntil(str.timeUntilNextRound) };
+      text = intl2.formatToPlainString(tmp5(tmp3[6]).t["Uk+BE3"], obj6);
+      obj5.text = text;
+      str = "nextRoundStarting";
+      obj5.loading = "nextRoundStarting" === str.kind;
+      <tmp14 {...obj5} />;
+      const tmp5Result4 = tmp5(tmp3[11]);
     }
-    obj5.text = formatToPlainStringResult;
-    jsx(tmp5(tmp3[19]).Button, { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "Array" });
+    const intl = tmp5(tmp3[6]).intl;
+    text = intl.string(tmp5(tmp3[6]).t.iJjbMd);
   } else if (canAffordPlay) {
     const obj7 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, textElement: null, disabled: null, loading: null, onPress: null };
-    let tmp18Result;
+    let tmp17Result;
     if (isPaidPlay) {
       if (null != game.orbCost) {
         const obj8 = { orbCost: game.orbCost, size: DEFAULT_BUTTON_SIZE };
-        tmp18Result = <OrbsArcadePaidPlayLabel orbCost={game.orbCost} size={DEFAULT_BUTTON_SIZE} />;
+        tmp17Result = <OrbsArcadePaidPlayLabel orbCost={game.orbCost} size={DEFAULT_BUTTON_SIZE} />;
       }
     }
-    obj7.textElement = tmp18Result;
+    obj7.textElement = tmp17Result;
     obj7.disabled = null == game.applicationId;
     obj7.loading = stateFromStores1;
     obj7.onPress = callback1;
-    tmp18Result2 = jsx(tmp5(tmp3[21]).BaseTextButton, { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, textElement: null, disabled: null, loading: null, onPress: null });
+    tmp17Result2 = jsx(tmp5(tmp3[21]).BaseTextButton, { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, textElement: null, disabled: null, loading: null, onPress: null });
   } else {
     const obj9 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, onPress: callback };
-    tmp18Result2 = jsx(tmp5(tmp3[19]).Button, { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, onPress: callback });
+    tmp17Result2 = jsx(tmp5(tmp3[20]).Button, { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, onPress: callback });
   }
-  const obj2 = game(surface[13]);
+  const obj2 = game(surface[14]);
 };

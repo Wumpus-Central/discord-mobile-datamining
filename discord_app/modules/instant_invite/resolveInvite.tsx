@@ -1,18 +1,18 @@
-// === Module 15068: resolveInvite ===
+// === Module 15112: resolveInvite ===
 
-// Module 15068 (resolveInvite)
+// Module 15112 (resolveInvite)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TypeUtils from "TypeUtils" /* 5065 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5834 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5837 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13723 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15069 */;
+import TypeUtils from "TypeUtils" /* 5099 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5868 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5871 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 13763 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15113 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 require = fn;
-const InviteTypes = fn(5836).InviteTypes;
+const InviteTypes = fn(5870).InviteTypes;
 const Constants = fn(1071);
 ({ Endpoints: closure_6, AnalyticEvents: metroImportDefault, LoggingInviteTypes: closure_8, AbortCodes: closure_9 } = Constants);
 const map = new Map();

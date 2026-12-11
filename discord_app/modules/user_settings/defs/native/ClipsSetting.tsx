@@ -1,10 +1,10 @@
-// === Module 16949: ClipsSetting ===
+// === Module 16994: ClipsSetting ===
 
-// Module 16949 (ClipsSetting)
+// Module 16994 (ClipsSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import ClipsIcon from "ClipsIcon" /* 16950 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import ClipsIcon from "ClipsIcon" /* 16995 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

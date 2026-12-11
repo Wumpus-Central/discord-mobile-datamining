@@ -1,14 +1,14 @@
-// === Module 16894: FamilyCenterLinkingBanner ===
+// === Module 16939: FamilyCenterLinkingBanner ===
 
-// Module 16894 (FamilyCenterLinkingBanner)
+// Module 16939 (FamilyCenterLinkingBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2877 from "module_2877" /* 2877 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12535 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12536 */;
-import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 16856 */;
-import WizardHatAndBookSpotIllustration from "WizardHatAndBookSpotIllustration" /* 16895 */;
+import _modDef2879 from "module_2879" /* 2879 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12578 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12579 */;
+import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 16901 */;
+import WizardHatAndBookSpotIllustration from "WizardHatAndBookSpotIllustration" /* 16940 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,21 +16,21 @@ function FamilyCenterLinkingBannerParentContent() {
   const obj = { style: closure_7().container, children: null };
   const obj2 = { index: 1, header: null, description: null };
   const intl = util.intl;
-  obj2.header = intl.string(_modDef2877["7xxAni"]);
+  obj2.header = intl.string(_modDef2879["7xxAni"]);
   const intl2 = util.intl;
-  obj2.description = intl2.string(_modDef2877["1M9So2"]);
+  obj2.description = intl2.string(_modDef2879["1M9So2"]);
   items = [React4(FamilyCenterLinkingInstructionsRow, obj2), , , ];
   const obj3 = { index: 2, header: null, description: null };
   const intl3 = util.intl;
-  obj3.header = intl3.string(_modDef2877["AXgx+a"]);
+  obj3.header = intl3.string(_modDef2879["AXgx+a"]);
   const intl4 = util.intl;
-  obj3.description = intl4.string(_modDef2877.GzMFnb);
+  obj3.description = intl4.string(_modDef2879.GzMFnb);
   items[1] = React4(FamilyCenterLinkingInstructionsRow, obj3);
   const obj4 = { index: 3, header: null, description: null, isLast: true };
   const intl5 = util.intl;
-  obj4.header = intl5.string(_modDef2877.MZn1tG);
+  obj4.header = intl5.string(_modDef2879.MZn1tG);
   const intl6 = util.intl;
-  obj4.description = intl6.string(_modDef2877["8rLBxD"]);
+  obj4.description = intl6.string(_modDef2879["8rLBxD"]);
   items[2] = React4(FamilyCenterLinkingInstructionsRow, obj4);
   items[3] = React4(FamilyCenterBannerButton.FamilyCenterParentQRCodeButton, {});
   obj.children = items;
@@ -60,7 +60,7 @@ function FamilyCenterLinkingInstructionsRow(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let createStyles = fn(5204);
+let createStyles = fn(5238);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2, overflow: "hidden" }, content: null, art: null, header: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, marginTop: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16, alignItems: "center", borderRadius: nativeDefault.radii.md, elevation: 2, overflow: "hidden" };
 obj2.content = { padding: nativeDefault.space.PX_16 };
@@ -69,17 +69,17 @@ obj2.art = { marginBottom: nativeDefault.space.PX_12 };
 let obj5 = { marginBottom: nativeDefault.space.PX_12 };
 obj2.header = { marginBottom: nativeDefault.space.PX_8 };
 let closure_6 = createStyles.createStyles(obj2);
-createStyles = fn(5204);
+createStyles = fn(5238);
 const obj8 = { container: null };
 const obj6 = { marginBottom: nativeDefault.space.PX_8 };
 obj8.container = { marginTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, width: "100%" };
 let closure_7 = createStyles.createStyles(obj8);
-createStyles = fn(5204);
+createStyles = fn(5238);
 const obj11 = { container: null };
 const obj9 = { marginTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_16, width: "100%" };
 obj11.container = { width: "100%", paddingHorizontal: nativeDefault.space.PX_16 };
 let closure_9 = createStyles.createStyles(obj11);
-createStyles = fn(5204);
+createStyles = fn(5238);
 const obj14 = { row: { display: "flex", flexDirection: "row", alignItems: "flex-start" }, gap: { marginBottom: 12 }, circle: null, rowContent: null };
 let size = { display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", overflow: "hidden", width: 32, height: 32, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj14.circle = size;
@@ -94,14 +94,14 @@ export default function FamilyCenterLinkingBanner() {
   const intl = util.intl;
   const obj = useAgeSpecificText;
   const intl2 = util.intl;
-  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2877.zUCWEL), intl2.string(_modDef2877.B0NPbp));
-  const stringResult = intl.string(_modDef2877.zUCWEL);
+  const ageSpecificText = obj.useAgeSpecificText(intl.string(_modDef2879.zUCWEL), intl2.string(_modDef2879.B0NPbp));
+  const stringResult = intl.string(_modDef2879.zUCWEL);
   const intl3 = util.intl;
   const obj2 = useAgeSpecificText;
   const intl4 = util.intl;
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { style: tmp.art, children: null };
-  const ageSpecificText1 = obj2.useAgeSpecificText(intl3.format(_modDef2877.yMnoDl, { link: "https://support.discord.com/hc/articles/14155060633623" }), intl4.string(_modDef2877.JsAEDi));
+  const ageSpecificText1 = obj2.useAgeSpecificText(intl3.format(_modDef2879.yMnoDl, { link: "https://support.discord.com/hc/articles/14155060633623" }), intl4.string(_modDef2879.JsAEDi));
   obj4.children = React4(WizardHatAndBookSpotIllustration.WizardHatAndBookSpotIllustration, { accessible: false });
   items = [React4(View, obj4), , ];
   const obj5 = { style: tmp.content, children: null };

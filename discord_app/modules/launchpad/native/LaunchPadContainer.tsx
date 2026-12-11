@@ -1,17 +1,17 @@
-// === Module 19872: LaunchPadContainer ===
+// === Module 19919: LaunchPadContainer ===
 
-// Module 19872 (LaunchPadContainer)
+// Module 19919 (LaunchPadContainer)
 import _mod1659 from "module_1659" /* 1659 */;
-import OverlayViewDefault from "OverlayView" /* 5652 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8870 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11815 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12943 */;
-import LaunchPadGestureRefContextDefault from "LaunchPadGestureRefContext" /* 18191 */;
-import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 19873 */;
-import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 19874 */;
-import useLaunchPadStateDefault from "useLaunchPadState" /* 19902 */;
+import OverlayViewDefault from "OverlayView" /* 5686 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8906 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11853 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12986 */;
+import LaunchPadGestureRefContextDefault from "LaunchPadGestureRefContext" /* 18236 */;
+import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 19920 */;
+import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 19921 */;
+import useLaunchPadStateDefault from "useLaunchPadState" /* 19949 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -32,11 +32,11 @@ function LaunchPadOverlay(shown) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
-const LaunchPadConstants = fn(11814);
+const LaunchPadConstants = fn(11852);
 ({ LAUNCH_PAD_SPRING_CONFIG: hasOwnProperty, LaunchPadTypes: closure_6 } = LaunchPadConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { wrapper: null, container: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

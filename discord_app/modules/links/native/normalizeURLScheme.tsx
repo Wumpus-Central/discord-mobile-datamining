@@ -1,6 +1,6 @@
-// === Module 5948: normalizeURLScheme ===
+// === Module 5982: normalizeURLScheme ===
 
-// Module 5948 (normalizeURLScheme)
+// Module 5982 (normalizeURLScheme)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/links/native/normalizeURLScheme.tsx");

@@ -1,6 +1,6 @@
-// === Module 18978: conjurePendingViewPlacement ===
+// === Module 19024: conjurePendingViewPlacement ===
 
-// Module 18978 (conjurePendingViewPlacement)
+// Module 19024 (conjurePendingViewPlacement)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/views/conjurePendingViewPlacement.tsx");

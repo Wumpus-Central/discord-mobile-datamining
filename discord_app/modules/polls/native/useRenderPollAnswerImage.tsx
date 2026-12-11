@@ -1,19 +1,19 @@
-// === Module 13138: useRenderPollAnswerImage ===
+// === Module 13181: useRenderPollAnswerImage ===
 
-// Module 13138 (useRenderPollAnswerImage)
+// Module 13181 (useRenderPollAnswerImage)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmojiTypes from "EmojiTypes" /* 5153 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import EmojiDefault from "Emoji" /* 7593 */;
+import EmojiTypes from "EmojiTypes" /* 5187 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import EmojiDefault from "Emoji" /* 7627 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8242 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8278 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const ActivityIndicator = fn(17).ActivityIndicator;
-const DraftType = fn(8235).DraftType;
+const DraftType = fn(8271).DraftType;
 const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
 const jsx = fn(21).jsx;
 let size = fn(2);

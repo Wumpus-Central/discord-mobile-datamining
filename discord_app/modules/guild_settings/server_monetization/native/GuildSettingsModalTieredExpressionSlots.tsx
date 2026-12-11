@@ -1,6 +1,6 @@
-// === Module 20556: GuildSettingsModalTieredExpressionSlots ===
+// === Module 20604: GuildSettingsModalTieredExpressionSlots ===
 
-// Module 20556 (GuildSettingsModalTieredExpressionSlots)
+// Module 20604 (GuildSettingsModalTieredExpressionSlots)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

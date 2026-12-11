@@ -1,11 +1,11 @@
-// === Module 8931: DeviceOrientation ===
+// === Module 8967: DeviceOrientation ===
 
-// Module 8931 (DeviceOrientation)
+// Module 8967 (DeviceOrientation)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5161 */;
+import DeviceUtils from "DeviceUtils" /* 5195 */;
 import noop from "module_19" /* 19 */;
-import get_ActivityIndicator_mod from "module_8932" /* 8932 */;
+import get_ActivityIndicator_mod from "module_8968" /* 8968 */;
 
 require = fn;
 function handleOrientationChange(initialOrientation) {

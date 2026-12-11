@@ -1,12 +1,12 @@
-// === Module 19765: useAutoSettingsSearchSessionAnalytics ===
+// === Module 19812: useAutoSettingsSearchSessionAnalytics ===
 
-// Module 19765 (useAutoSettingsSearchSessionAnalytics)
-import useMountEffectDefault from "useMountEffect" /* 5734 */;
-import usePreviousDefault from "usePrevious" /* 5865 */;
-import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7326 */;
+// Module 19812 (useAutoSettingsSearchSessionAnalytics)
+import useMountEffectDefault from "useMountEffect" /* 5768 */;
+import usePreviousDefault from "usePrevious" /* 5899 */;
+import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7360 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16657 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16700 */;
 
 const require = fn;
 const size = fn(2);

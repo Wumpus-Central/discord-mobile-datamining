@@ -1,6 +1,6 @@
-// === Module 20888: QuestFetchReconnectJitterExperiment ===
+// === Module 20936: QuestFetchReconnectJitterExperiment ===
 
-// Module 20888 (QuestFetchReconnectJitterExperiment)
+// Module 20936 (QuestFetchReconnectJitterExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;

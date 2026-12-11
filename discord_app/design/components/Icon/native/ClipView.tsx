@@ -1,8 +1,8 @@
-// === Module 8790: ClipView ===
+// === Module 8826: ClipView ===
 
-// Module 8790 (ClipView)
-import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8791 */;
-import ClipViewNativeComponentDefault from "ClipViewNativeComponent" /* 8793 */;
+// Module 8826 (ClipView)
+import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8827 */;
+import ClipViewNativeComponentDefault from "ClipViewNativeComponent" /* 8829 */;
 import noop from "module_19" /* 19 */;
 import module_1659 from "module_1659" /* 1659 */;
 

@@ -1,18 +1,18 @@
-// === Module 18047: SafetyGuildSettingMessageRequests ===
+// === Module 18092: SafetyGuildSettingMessageRequests ===
 
-// Module 18047 (SafetyGuildSettingMessageRequests)
+// Module 18092 (SafetyGuildSettingMessageRequests)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import common_AlertDefault from "common/Alert" /* 5757 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5861 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7325 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7993 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16793 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18040 */;
-import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18048 */;
-import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18049 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import UserSettings from "UserSettings" /* 5062 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
+import common_AlertDefault from "common/Alert" /* 5791 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5895 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7359 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8029 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16836 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18085 */;
+import useShouldDisableMessageRequestSettings from "useShouldDisableMessageRequestSettings" /* 18093 */;
+import DefaultDMSettingsExperiment from "DefaultDMSettingsExperiment" /* 18094 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 require = fn;
 function showMessageRequestRestrictionModal(arg0) {
@@ -44,10 +44,10 @@ function showMessageRequestRestrictionModal(arg0) {
   };
   AlertActionCreatorsDefault.show(obj2);
 }
-const UserSettingsSafetySelectedGuildStore = fn(18037);
+const UserSettingsSafetySelectedGuildStore = fn(18082);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } = UserSettingsSafetySelectedGuildStore);
-let closure_6 = fn(11819).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
-const SettingBuilders = fn(11818);
+let closure_6 = fn(11857).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
+const SettingBuilders = fn(11856);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -57,7 +57,7 @@ const toggle = SettingBuilders.createToggle({
     const intl = util.intl;
     return intl.string(util.t.o5fjz6);
   },
-  parent: fn(8439).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8475).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue() {
     const selectedGuildId = hasOwnProperty().selectedGuildId;
     const defaultGuildsRestricted = DefultGuildsRestrictedSetting.useDefaultGuildsRestricted();

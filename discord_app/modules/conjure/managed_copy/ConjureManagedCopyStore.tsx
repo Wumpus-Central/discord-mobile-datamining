@@ -1,6 +1,6 @@
-// === Module 7827: ConjureManagedCopyStore ===
+// === Module 7862: ConjureManagedCopyStore ===
 
-// Module 7827 (ConjureManagedCopyStore)
+// Module 7862 (ConjureManagedCopyStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

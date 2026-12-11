@@ -1,8 +1,8 @@
-// === Module 5271: BadgesCoachmarkRive ===
+// === Module 5305: BadgesCoachmarkRive ===
 
-// Module 5271 (BadgesCoachmarkRive)
-import BaseRive from "BaseRive" /* 5272 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5325 */;
+// Module 5305 (BadgesCoachmarkRive)
+import BaseRive from "BaseRive" /* 5306 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5359 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

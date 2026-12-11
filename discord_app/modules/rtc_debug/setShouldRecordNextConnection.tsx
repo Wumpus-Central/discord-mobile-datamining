@@ -1,9 +1,9 @@
-// === Module 5527: setShouldRecordNextConnection ===
+// === Module 5561: setShouldRecordNextConnection ===
 
-// Module 5527 (setShouldRecordNextConnection)
+// Module 5561 (setShouldRecordNextConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5528 */;
-import RTCDebugStore from "RTCDebugStore" /* 5434 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5562 */;
+import RTCDebugStore from "RTCDebugStore" /* 5468 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc_debug/setShouldRecordNextConnection.tsx");

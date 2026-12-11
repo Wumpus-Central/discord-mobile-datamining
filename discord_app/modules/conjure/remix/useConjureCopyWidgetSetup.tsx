@@ -1,13 +1,13 @@
-// === Module 10787: useConjureCopyWidgetSetup ===
+// === Module 10824: useConjureCopyWidgetSetup ===
 
-// Module 10787 (useConjureCopyWidgetSetup)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5388 */;
+// Module 10824 (useConjureCopyWidgetSetup)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7830 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7865 */;
 
 const require = globalThis.__r;
 

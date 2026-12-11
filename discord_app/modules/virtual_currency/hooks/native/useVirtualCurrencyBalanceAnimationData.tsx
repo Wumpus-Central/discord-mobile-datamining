@@ -1,9 +1,9 @@
-// === Module 10398: useVirtualCurrencyBalanceAnimationData ===
+// === Module 10434: useVirtualCurrencyBalanceAnimationData ===
 
-// Module 10398 (useVirtualCurrencyBalanceAnimationData)
+// Module 10434 (useVirtualCurrencyBalanceAnimationData)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 
 const require = fn;
 const size = fn(2);

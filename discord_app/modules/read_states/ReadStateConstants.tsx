@@ -1,6 +1,6 @@
-// === Module 6064: ReadStateConstants ===
+// === Module 6098: ReadStateConstants ===
 
-// Module 6064 (ReadStateConstants)
+// Module 6098 (ReadStateConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/read_states/ReadStateConstants.tsx");

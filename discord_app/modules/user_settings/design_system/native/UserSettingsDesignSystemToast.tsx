@@ -1,17 +1,17 @@
-// === Module 17904: UserSettingsDesignSystemToast ===
+// === Module 17949: UserSettingsDesignSystemToast ===
 
-// Module 17904 (UserSettingsDesignSystemToast)
+// Module 17949 (UserSettingsDesignSystemToast)
 import nativeDefault from "native" /* 575 */;
-import EmojiUtils from "EmojiUtils" /* 5154 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import toastUtils from "toastUtils" /* 5917 */;
-import CopyIcon from "CopyIcon" /* 5934 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
-import Card from "Card" /* 6819 */;
-import Toast from "Toast" /* 15458 */;
+import EmojiUtils from "EmojiUtils" /* 5188 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
+import toastUtils from "toastUtils" /* 5951 */;
+import CopyIcon from "CopyIcon" /* 5968 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5972 */;
+import Card from "Card" /* 6853 */;
+import Toast from "Toast" /* 15502 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -81,7 +81,7 @@ const jsxProd = fn(21);
 let c6 = "This is a toast message";
 let c7 = "https://cdn.discordapp.com/embed/avatars/0.png";
 let sum2 = 0;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { container: { padding: nativeDefault.space.PX_16 }, previews: { alignItems: "center" } };
 let closure_9 = createStyles.createStyles(obj2);
 let items = [

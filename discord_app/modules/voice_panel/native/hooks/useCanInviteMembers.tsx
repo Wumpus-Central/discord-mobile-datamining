@@ -1,8 +1,8 @@
-// === Module 18683: useCanInviteMembers ===
+// === Module 18728: useCanInviteMembers ===
 
-// Module 18683 (useCanInviteMembers)
-import ChannelStore from "ChannelStore" /* 5053 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+// Module 18728 (useCanInviteMembers)
+import ChannelStore from "ChannelStore" /* 5087 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 
 const require = globalThis.__r;
 
@@ -11,10 +11,10 @@ const Permissions = fn(1082).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useCanInviteMembers.tsx");
 
-export function useCanInviteMembers(channelId) {
-  _require = channelId;
+export function useCanInviteMembers(id) {
+  _require = id;
   items = [ChannelStore, PermissionStore];
-  const items1 = [channelId];
+  const items1 = [id];
   return require("useStateFromStores").useStateFromStores(items, () => {
     const channel = ChannelStore.getChannel(closure_0);
     let canResult = null != channel;

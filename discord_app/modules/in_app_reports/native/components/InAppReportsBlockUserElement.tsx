@@ -1,13 +1,13 @@
-// === Module 15054: InAppReportsBlockUserElement ===
+// === Module 15098: InAppReportsBlockUserElement ===
 
-// Module 15054 (InAppReportsBlockUserElement)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5584 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7969 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7974 */;
+// Module 15098 (InAppReportsBlockUserElement)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5618 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5854 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8005 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8010 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 
 const require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

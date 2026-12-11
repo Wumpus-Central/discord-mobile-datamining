@@ -1,6 +1,6 @@
-// === Module 11468: messages/MessagesUtils ===
+// === Module 11506: messages/MessagesUtils ===
 
-// Module 11468 (messages/MessagesUtils)
+// Module 11506 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -10,48 +10,48 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import Server from "Server" /* 2123 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5123 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5124 */;
-import ReactionUtils from "ReactionUtils" /* 5148 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
-import ChannelUtils from "ChannelUtils" /* 5812 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5817 */;
-import ToastUtils from "ToastUtils" /* 5915 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6026 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6135 */;
-import InteractionTypes from "InteractionTypes" /* 6140 */;
-import Client from "Client" /* 6522 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6645 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6744 */;
-import ClipboardUtils from "ClipboardUtils" /* 7661 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8232 */;
-import Tracking from "Tracking" /* 8234 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8267 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8410 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8411 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8415 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8619 */;
-import QuestActionCreators from "QuestActionCreators" /* 9686 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11469 */;
-import computeScrollData from "computeScrollData" /* 11510 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11511 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11514 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11515 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5157 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5158 */;
+import ReactionUtils from "ReactionUtils" /* 5182 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
+import HapticUtils from "HapticUtils" /* 5670 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5671 */;
+import ChannelUtils from "ChannelUtils" /* 5846 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5851 */;
+import ToastUtils from "ToastUtils" /* 5949 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5972 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6060 */;
+import QuestTypes from "QuestTypes" /* 6106 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6169 */;
+import InteractionTypes from "InteractionTypes" /* 6174 */;
+import Client from "Client" /* 6556 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6679 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6778 */;
+import ClipboardUtils from "ClipboardUtils" /* 7695 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8268 */;
+import Tracking from "Tracking" /* 8270 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8303 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8446 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8447 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8451 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8655 */;
+import QuestActionCreators from "QuestActionCreators" /* 9721 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11507 */;
+import computeScrollData from "computeScrollData" /* 11548 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11549 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11552 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11553 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8392 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6039 */;
-import MessageStore from "MessageStore" /* 6131 */;
-import NetworkStore from "NetworkStore" /* 5550 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8428 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6073 */;
+import MessageStore from "MessageStore" /* 6165 */;
+import NetworkStore from "NetworkStore" /* 5584 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -211,8 +211,8 @@ function parseVoiceStateChannelIdSummary(prop) {
   }
   return map;
 }
-let closure_5 = fn(9891).updateShouldShowJumpToPresentButton;
-const RowGeneratorConstants = fn(8370);
+let closure_5 = fn(9926).updateShouldShowJumpToPresentButton;
+const RowGeneratorConstants = fn(8406);
 ({ RowType: closure_15, Changeset: closure_16 } = RowGeneratorConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, MessageEmbedTypes: closure_18, MessageTypes: closure_19, Permissions: closure_20, MAX_MESSAGES_PER_CHANNEL: closure_21 } = Constants);

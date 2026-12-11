@@ -1,21 +1,21 @@
-// === Module 9232: GuildScheduledEventDetailsActionSheet ===
+// === Module 9268: GuildScheduledEventDetailsActionSheet ===
 
-// Module 9232 (GuildScheduledEventDetailsActionSheet)
+// Module 9268 (GuildScheduledEventDetailsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9222 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9258 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5835 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5869 */;
 
 require = fn;
 const View = fn(17).View;
-const GuildScheduledEventsConstants = fn(5059);
+const GuildScheduledEventsConstants = fn(5093);
 ({ EventDetailSections: closure_8, MAX_RSVP_USER_DISPLAY_COUNT: closure_9 } = GuildScheduledEventsConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { segmentedControl: { paddingTop: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12 }, header: { flexDirection: "column" } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);

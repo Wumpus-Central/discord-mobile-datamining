@@ -1,24 +1,24 @@
-// === Module 18583: HomeDrawerGuildRow ===
+// === Module 18628: HomeDrawerGuildRow ===
 
-// Module 18583 (HomeDrawerGuildRow)
-import Text_Text from "Text/Text" /* 5725 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10844 */;
-import BellZIcon from "BellZIcon" /* 11559 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 18588 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 18589 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 18590 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 18592 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 18593 */;
+// Module 18628 (HomeDrawerGuildRow)
+import Text_Text from "Text/Text" /* 5759 */;
+import useChannelName from "useChannelName" /* 5855 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10881 */;
+import BellZIcon from "BellZIcon" /* 11597 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 18633 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 18634 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 18635 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 18637 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 18638 */;
 import noop from "module_19" /* 19 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildChannelStore from "GuildChannelStore" /* 5134 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5172 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildChannelStore from "GuildChannelStore" /* 5168 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9076 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -249,7 +249,7 @@ function GuildRowWrapper(guild) {
       tmp(memo2);
     }
   }, items11);
-  const items12 = [memo2, guild, streamingUser, voiceUsers1, mentionChannel, mentionChannelName, mentionChannelCount, stateFromStores2, typingChannelName, tmp15Result, unreadChannel, unreadChannelName, unreadChannelCount];
+  const items12 = [memo2, guild, streamingUser, voiceUsers1, mentionChannel, mentionChannelName, stateFromStores2, typingChannelName, tmp15Result, unreadChannel, unreadChannelName, unreadChannelCount];
   const memo3 = obj3.useMemo(() => {
     if (obj.STREAMING === memo2) {
       const obj2 = { guildId: guild.id, streamingUser };
@@ -260,7 +260,7 @@ function GuildRowWrapper(guild) {
     } else if (tmp2.MENTION === memo2) {
       let tmp20 = null;
       if (null != mentionChannelName) {
-        const obj4 = { guild, channel: mentionChannel, channelName: tmp19, count: mentionChannelCount };
+        const obj4 = { guild, channel: mentionChannel, channelName: tmp19 };
         tmp20 = collapsedCategories(MentionSubtitleDefault, obj4);
       }
       return tmp20;
@@ -294,14 +294,14 @@ function GuildRowWrapper(guild) {
   return typingChannelName(guild(onActiveHookChange[34]).HomeDrawerSharedItem, obj12);
 }
 const View = fn(17).View;
-const isThread = fn(5057).isThread;
+const isThread = fn(5091).isThread;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_15, NOOP: closure_16 } = Constants);
-const UnreadSetting = fn(6064).UnreadSetting;
+const UnreadSetting = fn(6098).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 const HomeDrawerActiveHook = { STREAMING: "streaming", VOICE: "voice", MENTION: "mention", TYPING: "typing", UNREAD: "unread", NONE: "none" };
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_21 = createStyles.createStyles({ guildName: { flexDirection: "row", alignItems: "center", gap: 4 }, guildNameText: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerGuildRow.tsx");
@@ -311,7 +311,7 @@ export default function HomeDrawerGuildRow(guildId) {
   ({ disableSubtitle, onActiveHookChange } = guildId);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(15915).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(15957).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

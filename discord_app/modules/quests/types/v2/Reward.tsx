@@ -1,8 +1,8 @@
-// === Module 9665: Reward ===
+// === Module 9700: Reward ===
 
-// Module 9665 (Reward)
-import QuestTypes from "QuestTypes" /* 6072 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9655 */;
+// Module 9700 (Reward)
+import QuestTypes from "QuestTypes" /* 6106 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9690 */;
 import size from "module_2" /* 2 */;
 
 function _rewardRedemptionInstructionsFromServer(redemption_instructions_by_platform) {

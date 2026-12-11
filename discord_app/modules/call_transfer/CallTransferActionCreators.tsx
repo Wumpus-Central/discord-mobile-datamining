@@ -1,16 +1,16 @@
-// === Module 18722: CallTransferActionCreators ===
+// === Module 18767: CallTransferActionCreators ===
 
-// Module 18722 (CallTransferActionCreators)
+// Module 18767 (CallTransferActionCreators)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5565 */;
-import CallTransferSession from "CallTransferSession" /* 11650 */;
-import CallTransferTypes from "CallTransferTypes" /* 15559 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5599 */;
+import CallTransferSession from "CallTransferSession" /* 11688 */;
+import CallTransferTypes from "CallTransferTypes" /* 15603 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
 require = fn;
-const MediaEngineContextTypes = fn(5415).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5449).MediaEngineContextTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferActionCreators.tsx");
 
@@ -38,9 +38,34 @@ export function queryRemoteDeviceInfo(sessionId) {
     DispatcherDefault.dispatch(action);
   }
 }
-export function sendRemoteDeviceInfo(sessionId, value) {
-  const obj = { type: CallTransferTypes.CallTransferCommandTypes.DEVICE_INFO_STATE, platform, form_factor: formFactor, name };
+export function sendRemoteDeviceInfo(sessionId, value, remote_controls) {
+  const obj = { type: CallTransferTypes.CallTransferCommandTypes.DEVICE_INFO_STATE, platform, form_factor: formFactor, name, remote_controls };
   ({ platform, formFactor, name } = value);
+  sessionId = AuthenticationStore.getSessionId();
+  if (null != sessionId) {
+    const action = { type: "REMOTE_COMMAND", sessionId, payload: null };
+    const obj3 = {};
+    const merged = Object.assign(obj);
+    obj3.from_session_id = sessionId;
+    action.payload = obj3;
+    DispatcherDefault.dispatch(action);
+  }
+}
+export function setRemoteVoiceState(sessionId, arg1) {
+  const obj = { type: CallTransferTypes.CallTransferCommandTypes.VOICE_STATE_UPDATE, self_mute: selfMute, self_deaf: selfDeaf };
+  ({ selfMute, selfDeaf } = arg1);
+  sessionId = AuthenticationStore.getSessionId();
+  if (null != sessionId) {
+    const action = { type: "REMOTE_COMMAND", sessionId, payload: null };
+    const obj3 = {};
+    const merged = Object.assign(obj);
+    obj3.from_session_id = sessionId;
+    action.payload = obj3;
+    DispatcherDefault.dispatch(action);
+  }
+}
+export function disconnectRemoteCall(sessionId) {
+  const obj = { type: CallTransferTypes.CallTransferCommandTypes.DISCONNECT };
   sessionId = AuthenticationStore.getSessionId();
   if (null != sessionId) {
     const action = { type: "REMOTE_COMMAND", sessionId, payload: null };

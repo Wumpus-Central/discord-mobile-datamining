@@ -1,11 +1,11 @@
-// === Module 12013: showLongPressURLActionSheet ===
+// === Module 12056: showLongPressURLActionSheet ===
 
-// Module 12013 (showLongPressURLActionSheet)
-import LinkingDefault from "Linking" /* 5913 */;
-import ToastUtils from "ToastUtils" /* 5915 */;
-import ClipboardUtils from "ClipboardUtils" /* 7661 */;
-import showShareActionSheet from "showShareActionSheet" /* 8962 */;
-import handleContentLinkingDefault from "handleContentLinking" /* 12014 */;
+// Module 12056 (showLongPressURLActionSheet)
+import LinkingDefault from "Linking" /* 5947 */;
+import ToastUtils from "ToastUtils" /* 5949 */;
+import ClipboardUtils from "ClipboardUtils" /* 7695 */;
+import showShareActionSheet from "showShareActionSheet" /* 8998 */;
+import handleContentLinkingDefault from "handleContentLinking" /* 12057 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/links/native/showLongPressURLActionSheet.tsx");

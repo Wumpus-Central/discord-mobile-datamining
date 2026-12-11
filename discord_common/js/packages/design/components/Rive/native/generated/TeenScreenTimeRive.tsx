@@ -1,9 +1,9 @@
-// === Module 5362: TeenScreenTimeRive ===
+// === Module 5396: TeenScreenTimeRive ===
 
-// Module 5362 (TeenScreenTimeRive)
-import BaseRive from "BaseRive" /* 5272 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5325 */;
-import _modDef5363 from "module_5363" /* 5363 */;
+// Module 5396 (TeenScreenTimeRive)
+import BaseRive from "BaseRive" /* 5306 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5359 */;
+import _modDef5397 from "module_5397" /* 5397 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,7 +21,7 @@ function TeenScreenTimeRiveInner(defaultViewModelInstance) {
   }
   const tmp2 = _objectWithoutProperties(defaultViewModelInstance, closure_3);
   const merged = Object.assign(tmp2);
-  return jsx(BaseRive.BaseRive, { ref: defaultViewModelInstance.ref, src: _modDef5363, artboard: str, artboardProperties, artboardViewModelInstances, defaultViewModelInstance: tmp, stateMachine: defaultViewModelInstance.stateMachine });
+  return jsx(BaseRive.BaseRive, { ref: defaultViewModelInstance.ref, src: _modDef5397, artboard: str, artboardProperties, artboardViewModelInstances, defaultViewModelInstance: tmp, stateMachine: defaultViewModelInstance.stateMachine });
 }
 let closure_3 = ["ref", "fallback", "artboard", "stateMachine", "defaultViewModelInstance"];
 const jsx = fn(21).jsx;

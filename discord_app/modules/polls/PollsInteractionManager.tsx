@@ -1,8 +1,8 @@
-// === Module 20369: PollsInteractionManager ===
+// === Module 20417: PollsInteractionManager ===
 
-// Module 20369 (PollsInteractionManager)
-import PollsInteractionStore from "PollsInteractionStore" /* 11779 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+// Module 20417 (PollsInteractionManager)
+import PollsInteractionStore from "PollsInteractionStore" /* 11817 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 const clearAllPollState = PollsInteractionStore.clearAllPollState;

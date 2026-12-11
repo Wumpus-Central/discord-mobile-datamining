@@ -1,15 +1,15 @@
-// === Module 16877: FamilyCenterTopUsersBottomSheet ===
+// === Module 16922: FamilyCenterTopUsersBottomSheet ===
 
-// Module 16877 (FamilyCenterTopUsersBottomSheet)
+// Module 16922 (FamilyCenterTopUsersBottomSheet)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import _modDef2877 from "module_2877" /* 2877 */;
-import UserUtilsDefault from "UserUtils" /* 5259 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import TableRow from "TableRow" /* 6817 */;
-import TableRowGroup from "TableRowGroup" /* 6908 */;
-import ActionSheet from "ActionSheet" /* 7669 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8364 */;
+import _modDef2879 from "module_2879" /* 2879 */;
+import UserUtilsDefault from "UserUtils" /* 5293 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import TableRow from "TableRow" /* 6851 */;
+import TableRowGroup from "TableRowGroup" /* 6942 */;
+import ActionSheet from "ActionSheet" /* 7703 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8400 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -31,7 +31,7 @@ function UserRow(userActivity) {
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_6 = createStyles.createStyles({ header: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterTopUsersBottomSheet.tsx");
@@ -41,7 +41,7 @@ export default function FamilyCenterTopUsersBottomSheet(topUserActivities) {
   const obj = { children: null };
   const obj2 = { variant: "body-md/semibold", style: closure_6().header, children: null };
   const intl = util.intl;
-  obj2.children = intl.string(_modDef2877.BxbvS7);
+  obj2.children = intl.string(_modDef2879.BxbvS7);
   items = [React4(Text_Text.Text, obj2), ];
   const tmp = closure_6();
   items[1] = React4(TableRowGroup.TableRowGroup, { hasIcons: true, children: topUserActivities.map((userActivity) => closure_1_4(UserRow, { userActivity }, userActivity.user_id)) });

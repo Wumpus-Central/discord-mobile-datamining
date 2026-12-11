@@ -1,22 +1,24 @@
-// === Module 17434: DisplayNameStylesEditPreview ===
+// === Module 17479: DisplayNameStylesEditPreview ===
 
-// Module 17434 (DisplayNameStylesEditPreview)
+// Module 17479 (DisplayNameStylesEditPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import _modDef3369 from "module_3369" /* 3369 */;
-import DateUtils from "DateUtils" /* 5025 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8663 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8673 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8840 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 9886 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10417 */;
-import types from "types" /* 10418 */;
+import _modDef3373 from "module_3373" /* 3373 */;
+import DateUtils from "DateUtils" /* 5059 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8699 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8709 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8876 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9921 */;
+import UsernameWithEffects from "UsernameWithEffects" /* 10453 */;
+import types from "types" /* 10454 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8664 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
+
+const UsernameWithEffectsDefault = UsernameWithEffects;
 
 require = fn;
 function ChatPreview(chatMessage) {
@@ -26,56 +28,67 @@ function ChatPreview(chatMessage) {
     isTryItOut = false;
   }
   chatMessage = chatMessage.chatMessage;
-  const tmp = closure_9();
+  const tmp = closure_10();
+  const tmp5 = Text_Text.TextStyleSheet[variant];
+  let num = tmp5.fontSize;
+  if (num == null) {
+    num = 0;
+  }
+  const tmp6Result = closure_11(UsernameWithEffects.getMaxDisplayNameLineHeight(num, tmp5.lineHeight));
   const avatarDecoration = useAvatarDecoration.useAvatarDecoration(user, guildId);
   const pendingAvatarDecoration = usePendingAvatarSettingsDefault({ guildId, isTryItOut }).pendingAvatarDecoration;
+  const tmp2Result = useAvatarDecoration;
   items = [AccessibilityStore];
   const stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  let tmp8 = avatarDecoration;
+  let tmp12 = avatarDecoration;
   const memo = noop.useMemo(() => {
     const obj = DateUtils;
     return obj.calendarFormat(new Date(), true);
   }, []);
   if (undefined !== pendingAvatarDecoration) {
-    tmp8 = pendingAvatarDecoration;
+    tmp12 = pendingAvatarDecoration;
   }
-  const obj3 = { style: tmp.chatContainer, pointerEvents: "none", children: null };
+  const obj2 = { style: tmp.chatContainer, pointerEvents: "none", children: null };
   if (undefined !== avatarSrcOverride) {
-    const obj4 = { source: null, size: null, avatarDecoration: null };
-    const tmp2Result = profile_customization_ProfileCustomizationUtils;
-    obj4.source = tmp2Result.getAvatarSource(user, guildId, avatarSrcOverride, stateFromStores);
-    obj4.size = native.AvatarSizes.NORMAL;
-    obj4.avatarDecoration = tmp8;
-    let obj5 = obj4;
+    const obj3 = { source: null, size: null, avatarDecoration: null };
+    const tmp2Result4 = profile_customization_ProfileCustomizationUtils;
+    obj3.source = tmp2Result4.getAvatarSource(user, guildId, avatarSrcOverride, stateFromStores);
+    obj3.size = native.AvatarSizes.NORMAL;
+    obj3.avatarDecoration = tmp12;
+    let obj4 = obj3;
   } else {
-    obj5 = { user, size: native.AvatarSizes.NORMAL, guildId, avatarDecoration: tmp8, animate: !stateFromStores };
+    obj4 = { user, size: native.AvatarSizes.NORMAL, guildId, avatarDecoration: tmp12, animate: !stateFromStores };
   }
-  const items1 = [metroImportDefault(native.Avatar, obj5), ];
-  const obj6 = { style: tmp.chatContent, children: null };
-  const obj7 = { style: tmp.chatHeader, children: null };
-  const obj8 = { userId: user.id, guildId, userName: displayName, variant: "body-md/semibold", effectDisplayType: null, lineClamp: 1, pendingDisplayNameStyles: null, style: null };
-  obj8.effectDisplayType = types.EffectDisplayType.PLAIN;
-  obj8.pendingDisplayNameStyles = displayNameStyles;
-  obj8.style = tmp.chatUsername;
-  const items2 = [metroImportDefault(UsernameWithEffectsDefault, obj8), metroImportDefault(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", style: tmp.chatTimestamp, children: memo })];
-  obj7.children = items2;
-  const items3 = [React5(View, obj7), ];
-  const obj10 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: null };
+  const items1 = [metroImportDefault(native.Avatar, obj4), ];
+  const obj5 = { style: tmp.chatContent, children: null };
+  const obj6 = { style: null, children: null };
+  const items2 = [tmp.chatHeader, tmp6Result.chatHeaderStable];
+  obj6.style = items2;
+  const obj7 = { userId: user.id, guildId, userName: displayName, variant, effectDisplayType: null, lineClamp: 1, pendingDisplayNameStyles: null, style: null };
+  const tmp2Result3 = initialize;
+  obj7.effectDisplayType = types.EffectDisplayType.PLAIN;
+  obj7.pendingDisplayNameStyles = displayNameStyles;
+  obj7.style = tmp.chatUsername;
+  const items3 = [metroImportDefault(UsernameWithEffectsDefault, obj7), metroImportDefault(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", style: tmp.chatTimestamp, children: memo })];
+  obj6.children = items3;
+  const items4 = [React5(View, obj6), ];
+  const obj9 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: null };
   if (chatMessage == null) {
     const intl = util.intl;
-    chatMessage = intl.string(_modDef3369.h5Cuej);
+    chatMessage = intl.string(_modDef3373.h5Cuej);
   }
-  obj10.children = chatMessage;
-  items3[1] = metroImportDefault(Text_Text.Text, obj10);
-  obj6.children = items3;
-  items1[1] = React5(View, obj6);
-  obj3.children = items1;
-  return React5(View, obj3);
+  obj9.children = chatMessage;
+  items4[1] = metroImportDefault(Text_Text.Text, obj9);
+  obj5.children = items4;
+  items1[1] = React5(View, obj5);
+  obj2.children = items1;
+  return React5(View, obj2);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5204);
+let c9 = "body-md/semibold";
+let createStyles = fn(5238);
 let obj2 = { previewSection: { marginBottom: nativeDefault.space.PX_24, alignItems: "center", alignSelf: "center", width: "100%", maxWidth: 360 }, previewSectionTilted: { marginBottom: 0 }, profilePreviewTilted: null, chatPreviewWrapper: null, chatPreviewWrapperTilted: null, nameplatePreviewWrapper: null, chatContainer: null, chatContent: null, chatHeader: null, chatUsername: null, chatTimestamp: null, chatMessageText: null };
 let obj4 = { transform: null };
 let items = [{ rotate: "-2.63deg" }];
@@ -95,9 +108,14 @@ obj2.chatHeader = { flexDirection: "row", alignItems: "baseline", gap: 6 };
 obj2.chatUsername = { flexShrink: 1, minWidth: 0 };
 obj2.chatTimestamp = { marginTop: -8, flexShrink: 0 };
 obj2.chatMessageText = {};
-let closure_9 = createStyles.createStyles(obj2);
-createStyles = fn(5204);
-let closure_10 = createStyles.createStyles((scale) => {
+let closure_10 = createStyles.createStyles(obj2);
+createStyles = fn(5238);
+let closure_11 = createStyles.createStyles((minHeight) => {
+  const obj = { chatHeaderStable: { minHeight } };
+  return obj;
+});
+createStyles = fn(5238);
+let closure_12 = createStyles.createStyles((scale) => {
   const obj = { appIconTilted: null };
   const rect = { position: "absolute", top: 64, right: 0, borderRadius: nativeDefault.radii.xl, borderCurve: "continuous", borderWidth: 0, transform: null };
   items = [{ rotate: "15deg" }, { scale }];
@@ -142,8 +160,8 @@ export default function DisplayNameStylesEditPreview(chatMessage) {
   if (flag6 === undefined) {
     flag6 = false;
   }
-  const tmp = closure_9();
-  const tmp2 = closure_10(appIconScale);
+  const tmp = closure_10();
+  const tmp2 = closure_12(appIconScale);
   const guildMemberAndUserPendingNameplate = user(selectedFontId[7]).useGuildMemberAndUserPendingNameplate(user, guildId);
   ({ pendingNameplate, userNameplate, guildNameplate } = guildMemberAndUserPendingNameplate);
   const obj = user(selectedFontId[7]);
@@ -167,7 +185,7 @@ export default function DisplayNameStylesEditPreview(chatMessage) {
   }
   const obj4 = { style: items2, children: null };
   items2[1] = previewSectionTilted;
-  const obj5 = { user, displayName, guildId, displayNameStylesOverride: memo, isPremiumTryItOut: flag, compact: true, hideFrame: true, hideBadges: flag3, hidePronouns: flag4, hideGuildTag: flag5, maxWidth: 320, style: null, accessibilityLabel: null };
+  const obj5 = { user, displayName, guildId, displayNameStylesOverride: memo, isPremiumTryItOut: flag, compact: true, hideFrame: true, hideBadges: flag3, hidePronouns: flag4, hideGuildTag: flag5, maxWidth: 320, stableDisplayNameHeight: true, style: null, accessibilityLabel: null };
   let profilePreviewTilted;
   const obj3 = user(selectedFontId[9]);
   if (flag6) {

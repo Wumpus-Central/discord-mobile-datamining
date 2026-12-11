@@ -1,16 +1,16 @@
-// === Module 14515: convertRouteToNavigation ===
+// === Module 14559: convertRouteToNavigation ===
 
-// Module 14515 (convertRouteToNavigation)
+// Module 14559 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5060 */;
-import matchPathCompat from "matchPathCompat" /* 5241 */;
-import RouteUtils from "RouteUtils" /* 5254 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import useChatLayout from "useChatLayout" /* 5382 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5590 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9062 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10784 */;
+import ChannelConstants from "ChannelConstants" /* 5094 */;
+import matchPathCompat from "matchPathCompat" /* 5275 */;
+import RouteUtils from "RouteUtils" /* 5288 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import useChatLayout from "useChatLayout" /* 5416 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5624 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9098 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10821 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -103,7 +103,7 @@ export function convertRouteToNavigation(pathname) {
                   const tmpResult26 = NavigationRouteUtils;
                 }
                 if (tmp18) {
-                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "t" };
+                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "getId" };
                   NavigationRouteUtils.navigateToChannel(obj11);
                   const tmpResult27 = NavigationRouteUtils;
                 }

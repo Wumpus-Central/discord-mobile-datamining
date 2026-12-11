@@ -1,20 +1,19 @@
-// === Module 9996: ScheduledMessageCard ===
+// === Module 10031: ScheduledMessageCard ===
 
-// Module 9996 (ScheduledMessageCard)
+// Module 10031 (ScheduledMessageCard)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 9991 */;
-import ForLaterCardStatusHeader from "ForLaterCardStatusHeader" /* 10006 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10007 */;
-import ScheduledMessageCardActionButtonsDefault from "ScheduledMessageCardActionButtons" /* 10009 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10026 */;
+import ForLaterCardStatusHeader from "ForLaterCardStatusHeader" /* 10048 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10049 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 
 require = fn;
-function ScheduledMessageCardStatusHeader(isPendingRemoval) {
-  const scheduledMessage = isPendingRemoval.scheduledMessage;
+function ScheduledMessageCardStatusHeader(scheduledMessage) {
+  scheduledMessage = scheduledMessage.scheduledMessage;
   const messageForState = ScheduledMessageUtils.getMessageForState(scheduledMessage.state);
   ({ isError, stateMessage } = messageForState);
   const obj2 = { IconComponent: CalendarPlusIcon.CalendarPlusIcon, label: null, isCritical: null, lineClamp: 2, actions: null };
@@ -28,14 +27,14 @@ function ScheduledMessageCardStatusHeader(isPendingRemoval) {
   }
   obj2.label = stateMessage;
   obj2.isCritical = isError;
-  obj2.actions = metroImportDefault(ScheduledMessageCardActionButtonsDefault, { scheduledMessage, isPendingRemoval: isPendingRemoval.isPendingRemoval });
+  obj2.actions = scheduledMessage.actions;
   return metroImportDefault(ForLaterCardStatusHeader.ForLaterCardStatusHeader, obj2);
 }
 const View = fn(17).View;
 const Routes = fn(1071).Routes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { card: { gap: 16, marginBottom: 16 }, cardDivider: { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, attachmentCount: { flexDirection: "row", alignItems: "center", gap: 4 }, pendingRemoval: { alignItems: "center", paddingVertical: 16 } };
 let closure_9 = createStyles.createStyles(obj);
 let obj3 = { marginHorizontal: -16, height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
@@ -45,44 +44,76 @@ const result = size.fileFinishedImporting("modules/scheduled_messages/native/Sch
 export default noop.memo(function ScheduledMessageCard(scheduledMessage) {
   scheduledMessage = scheduledMessage.scheduledMessage;
   const isPendingRemoval = scheduledMessage.isPendingRemoval;
+  let stateFromStores;
+  let scheduledMessageCardMenuItems;
   const tmp = closure_9();
   items = [ChannelStore];
-  const stateFromStores = scheduledMessage(504).useStateFromStores(items, () => ChannelStore.getChannel(scheduledMessage.createArgs.channelId));
-  [][0] = stateFromStores;
+  stateFromStores = scheduledMessage(stateFromStores[7]).useStateFromStores(items, () => ChannelStore.getChannel(scheduledMessage.createArgs.channelId));
+  const items1 = [stateFromStores];
+  const callback = scheduledMessageCardMenuItems.useCallback(() => {
+    if (null != stateFromStores) {
+      router_utils.transitionTo(Routes.CHANNEL(stateFromStores.getGuildId(), stateFromStores.id));
+      ModalActionCreatorsDefault.pop();
+    }
+  }, items1);
+  const obj = scheduledMessage(stateFromStores[7]);
+  scheduledMessageCardMenuItems = scheduledMessage(stateFromStores[10]).useScheduledMessageCardMenuItems(scheduledMessage);
   if (null == stateFromStores) {
     return null;
   } else {
-    let obj2 = { variant: "primary", border: "subtle", shadow: "none", style: tmp.card, onPress: tmp5, children: null };
-    const obj3 = { scheduledMessage, isPendingRemoval };
-    const items1 = [closure_7(ScheduledMessageCardStatusHeader, obj3), , , ];
-    const obj4 = { channel: stateFromStores, actions: null };
-    items1[1] = closure_7(tmp2(9997).ForLaterCardHeader, obj4);
-    const obj5 = { style: tmp.cardDivider };
-    items1[2] = closure_7(View, obj5);
     if (isPendingRemoval) {
-      const obj6 = { style: tmp.pendingRemoval, children: closure_7(tmp2(6662).ActivityIndicator, { size: "small" }) };
-      let tmp10Result = closure_7(View, obj6);
+      let items2 = [];
     } else {
-      const obj7 = { message: scheduledMessage.record, lineClamp: 10, maxHeight: 400, footer: null };
-      let tmp9Result;
-      if (length > 0) {
-        const obj8 = { style: tmp.attachmentCount, children: null };
-        const obj9 = { size: "xxs", color: stateFromStores(575).colors.TEXT_MUTED };
-        const items2 = [closure_7(tmp2(10004).AttachmentIcon, obj9), ];
-        const obj10 = { variant: "body-sm/normal", color: "text-muted", children: null };
-        const intl = tmp2(1113).intl;
-        const obj11 = { count: length };
-        obj10.children = intl.format(tmp2(1113).t.ZJ1tPW, obj11);
-        items2[1] = closure_7(tmp2(5725).Text, obj10);
-        obj8.children = items2;
-        tmp9Result = closure_8(View, obj8);
-      }
-      obj7.footer = tmp9Result;
-      tmp10Result = closure_7(tmp2(9999).ForLaterMessageRow, obj7);
+      items2 = scheduledMessageCardMenuItems.map((label) => ({ name: label.label, label: label.label }));
     }
-    items1[3] = tmp10Result;
-    obj2.children = items1;
-    return closure_8(tmp2(6819).Card, obj2);
+    const obj3 = { variant: "primary", border: "subtle", shadow: "none", style: tmp.card, onPress: callback, accessibilityActions: items2, accessibilityHint: null, onAccessibilityAction: null, children: null };
+    let stringResult;
+    if (!isPendingRemoval) {
+      const intl = tmp2(tmp3[12]).intl;
+      stringResult = intl.string(tmp2(tmp3[12]).t.X2x0MF);
+    }
+    obj3.accessibilityHint = stringResult;
+    obj3.onAccessibilityAction = function onAccessibilityAction(arg0) {
+      const nativeEvent = arg0;
+      if (!isPendingRemoval) {
+        const found = scheduledMessageCardMenuItems.find((label) => label.label === nativeEvent.nativeEvent.actionName);
+        if (found != null) {
+          found.action();
+        }
+      }
+    };
+    const obj4 = { scheduledMessage, actions: null };
+    const obj5 = { menuItems: scheduledMessageCardMenuItems, isPendingRemoval, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
+    obj4.actions = closure_7(isPendingRemoval(tmp3[10]), obj5);
+    const items3 = [closure_7(ScheduledMessageCardStatusHeader, obj4), , , ];
+    const obj6 = { channel: stateFromStores, actions: null };
+    items3[1] = closure_7(tmp2(tmp3[13]).ForLaterCardHeader, obj6);
+    const obj7 = { style: tmp.cardDivider };
+    items3[2] = closure_7(View, obj7);
+    if (isPendingRemoval) {
+      const obj8 = { style: tmp.pendingRemoval, children: closure_7(tmp2(tmp3[14]).ActivityIndicator, { size: "small" }) };
+      let tmp8Result = closure_7(View, obj8);
+    } else {
+      const obj9 = { message: scheduledMessage.record, lineClamp: 10, maxHeight: 400, footer: null };
+      let tmp6Result;
+      if (length > 0) {
+        const obj10 = { style: tmp.attachmentCount, children: null };
+        const obj11 = { size: "xxs", color: isPendingRemoval(tmp3[6]).colors.TEXT_MUTED };
+        const items4 = [closure_7(tmp2(tmp3[16]).AttachmentIcon, obj11), ];
+        const obj12 = { variant: "body-sm/normal", color: "text-muted", children: null };
+        const intl2 = tmp2(tmp3[12]).intl;
+        const obj13 = { count: length };
+        obj12.children = intl2.format(tmp2(tmp3[12]).t.ZJ1tPW, obj13);
+        items4[1] = closure_7(tmp2(tmp3[17]).Text, obj12);
+        obj10.children = items4;
+        tmp6Result = closure_8(View, obj10);
+      }
+      obj9.footer = tmp6Result;
+      tmp8Result = closure_7(tmp2(tmp3[15]).ForLaterMessageRow, obj9);
+    }
+    items3[3] = tmp8Result;
+    obj3.children = items3;
+    return closure_8(tmp2(tmp3[11]).Card, obj3);
   }
-  const obj = scheduledMessage(504);
+  let obj2 = scheduledMessage(stateFromStores[10]);
 });

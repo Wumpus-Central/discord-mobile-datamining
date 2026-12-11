@@ -1,13 +1,13 @@
-// === Module 14785: OrbCheckoutModal ===
+// === Module 14829: OrbCheckoutModal ===
 
-// Module 14785 (OrbCheckoutModal)
+// Module 14829 (OrbCheckoutModal)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9790 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10256 */;
-import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 14786 */;
-import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 14788 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9825 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10291 */;
+import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 14830 */;
+import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 14832 */;
 import "module_19";
 
 require = fn;
@@ -185,7 +185,6 @@ export default function _default(skuId) {
   c7 = undefined;
   c8 = undefined;
   c9 = undefined;
-  c10 = undefined;
   markCheckoutSucceeded = undefined;
   let onCheckoutSuccess;
   onCheckoutSuccess(analyticsLocations[15])(null != skuId, "SKU ID is required");
@@ -195,7 +194,7 @@ export default function _default(skuId) {
   const virtualCurrencyBalance = skuId(analyticsLocations[7]).useVirtualCurrencyBalance();
   let obj2 = skuId(analyticsLocations[7]);
   const orbCheckoutOrder = skuId(analyticsLocations[17]).useOrbCheckoutOrder({ skuId });
-  ({ isOrdersCheckout: c6, order: c7, isCreatingOrder: c8, createOrderError: c9, onSignFailure: c10, markCheckoutSucceeded } = orbCheckoutOrder);
+  ({ order: c6, isCreatingOrder: c7, createOrderError: c8, onSignFailure: c9, markCheckoutSucceeded } = orbCheckoutOrder);
   items = [markCheckoutSucceeded, onCheckoutSuccess];
   onCheckoutSuccess = current.useCallback((arg0) => {
     markCheckoutSucceeded();
@@ -228,16 +227,9 @@ export default function _default(skuId) {
   const intl2 = skuId(analyticsLocations[18]).intl;
   obj5.headerLeft = skuId(analyticsLocations[19]).getHeaderTextButton(intl2.string(skuId(analyticsLocations[18]).t["ETE/oC"]), callback);
   obj5.render = function render() {
-    const obj = { skuId, loadId: current, onCheckoutSuccess, onSignFailure, order, isOrdersCheckout, isCreatingOrder, createOrderError, analyticsLocations, children: null };
-    const obj2 = { startTime: current2, canEmitPaymentFlowStarted: null };
-    let tmp4 = !isOrdersCheckout;
-    if (isOrdersCheckout) {
-      tmp4 = null != tmp2;
-    }
-    obj2.canEmitPaymentFlowStarted = tmp4;
-    obj.children = closure_2_11(OrbCheckoutModalScreen, obj2);
+    const obj = { skuId, loadId: current, onCheckoutSuccess, onSignFailure, order, isCreatingOrder, createOrderError, analyticsLocations, children: closure_2_11(OrbCheckoutModalScreen, { startTime: current2, canEmitPaymentFlowStarted: null != order }) };
     return closure_2_11(OrbCheckoutModalContext.OrbCheckoutModalContextProvider, obj);
   };
   obj4[constants3.MAIN] = obj5;
-  return markCheckoutSucceeded(skuId(analyticsLocations[20]).Modal, { screens: obj4, initialRouteName: constants3.MAIN, headerTitleAlign: "center" });
+  return onCheckoutSuccess(skuId(analyticsLocations[20]).Modal, { screens: obj4, initialRouteName: constants3.MAIN, headerTitleAlign: "center" });
 };

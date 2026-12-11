@@ -1,7 +1,7 @@
-// === Module 19074: conjureExternalConnectionRequests ===
+// === Module 19120: conjureExternalConnectionRequests ===
 
-// Module 19074 (conjureExternalConnectionRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15117 */;
+// Module 19120 (conjureExternalConnectionRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15161 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

@@ -1,8 +1,8 @@
-// === Module 15356: GuildBadgeBee ===
+// === Module 15400: GuildBadgeBee ===
 
-// Module 15356 (GuildBadgeBee)
-import inlineStyles from "inlineStyles" /* 8062 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15315 */;
+// Module 15400 (GuildBadgeBee)
+import inlineStyles from "inlineStyles" /* 8098 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15359 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

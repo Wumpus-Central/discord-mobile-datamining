@@ -1,10 +1,10 @@
-// === Module 14955: SortableDragPreview ===
+// === Module 14999: SortableDragPreview ===
 
-// Module 14955 (SortableDragPreview)
+// Module 14999 (SortableDragPreview)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import SortableListContext from "SortableListContext" /* 14947 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import SortableListContext from "SortableListContext" /* 14990 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -238,5 +238,5 @@ export function SortableDragPreview(children) {
   SortableDragPreviewNativeTsx2.__workletHash = 13755998548208;
   SortableDragPreviewNativeTsx2.__initData = tmp4;
   const style = _mod1659.useAnimatedStyle(SortableDragPreviewNativeTsx2);
-  return jsx(_modDef1659.View, { style, children: children.children });
+  return jsx(_modDef1659.View, { style, "aria-hidden": true, children: children.children });
 }

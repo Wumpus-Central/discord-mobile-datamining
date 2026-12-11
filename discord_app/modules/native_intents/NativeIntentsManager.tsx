@@ -1,21 +1,21 @@
-// === Module 20930: NativeIntentsManager ===
+// === Module 20978: NativeIntentsManager ===
 
-// Module 20930 (NativeIntentsManager)
+// Module 20978 (NativeIntentsManager)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserUtilsDefault from "UserUtils" /* 5259 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import getChannelIcon from "getChannelIcon" /* 14853 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20931 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 20932 */;
+import UserUtilsDefault from "UserUtils" /* 5293 */;
+import useChannelName from "useChannelName" /* 5855 */;
+import getChannelIcon from "getChannelIcon" /* 14896 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 20979 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 20980 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 
 require = fn;
 function indexingEnabled() {

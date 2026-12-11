@@ -1,14 +1,14 @@
-// === Module 11184: StickerPickerEmptyState ===
+// === Module 11222: StickerPickerEmptyState ===
 
-// Module 11184 (StickerPickerEmptyState)
+// Module 11222 (StickerPickerEmptyState)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
-import StickerDefault from "Sticker" /* 10936 */;
-import StickersHooks from "StickersHooks" /* 11156 */;
+import HapticUtils from "HapticUtils" /* 5670 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5671 */;
+import StickerDefault from "Sticker" /* 10973 */;
+import StickersHooks from "StickersHooks" /* 11194 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StickersStore from "StickersStore" /* 6122 */;
+import StickersStore from "StickersStore" /* 6156 */;
 
 const require = globalThis.__r;
 
@@ -23,13 +23,13 @@ function EmptyStateSticker(sticker) {
   return closure_1_11(StickerDefault, { sticker, size: 60, animated }, id);
 }
 const View = fn(17).View;
-const EMPTY_STATE_STICKERS = fn(5031).EMPTY_STATE_STICKERS;
+const EMPTY_STATE_STICKERS = fn(5065).EMPTY_STATE_STICKERS;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, AnalyticsSections: closure_9 } = Constants);
 const PremiumUpsellTypes = fn(1391).PremiumUpsellTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_13 = createStyles.createStyles({ header: { marginBottom: 8, textAlign: "center" }, blurb: { lineHeight: 18, textAlign: "center", marginBottom: 12 }, premiumButton: { marginTop: 20, alignSelf: "center", paddingLeft: 5, paddingRight: 10, flexGrow: 0 }, nitroWheel: { width: 32 }, stickersRow: { flexDirection: "row", alignSelf: "center" }, sticker: { paddingHorizontal: 2 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/stickers/native/StickerPickerEmptyState.tsx");
@@ -39,8 +39,8 @@ export default function _default() {
   _require = tmp;
   const fetchStickerPacks = require("StickersHooks").useFetchStickerPacks();
   let obj = require("StickersHooks");
-  analyticsLocations = analyticsLocations(7627)(analyticsLocations(7654).EMPTY_STATE).analyticsLocations;
-  const tmp3 = analyticsLocations(7627);
+  analyticsLocations = analyticsLocations(7661)(analyticsLocations(7688).EMPTY_STATE).analyticsLocations;
+  const tmp3 = analyticsLocations(7661);
   items = [StickersStore];
   const stateFromStoresArray = require("initialize").useStateFromStoresArray(items, () => {
     const mapped = EMPTY_STATE_STICKERS.map((item) => stickerById.getStickerById(item));
@@ -79,7 +79,7 @@ export default function _default() {
       if (sticker != null) {
         id = sticker.id;
       }
-      return closure_1_11(sticker(6826).PressableOpacity, obj, id);
+      return closure_1_11(sticker(6860).PressableOpacity, obj, id);
     })
   });
   const obj7 = { style: tmp.premiumButton, children: null };
@@ -101,16 +101,16 @@ export default function _default() {
       if (sticker != null) {
         id = sticker.id;
       }
-      return closure_1_11(sticker(6826).PressableOpacity, obj, id);
+      return closure_1_11(sticker(6860).PressableOpacity, obj, id);
     })
   };
-  obj9.source = analyticsLocations(10077);
+  obj9.source = analyticsLocations(10112);
   obj9.style = tmp.nitroWheel;
-  obj8.icon = closure_11(analyticsLocations(5921), obj9);
+  obj8.icon = closure_11(analyticsLocations(5955), obj9);
   const intl3 = require("util").intl;
   obj8.text = intl3.string(require("util").t.pj0XBN);
   obj8.onPress = function onPress() {
-    return analyticsLocations(11178)({ section: constants.EXPRESSION_PICKER });
+    return analyticsLocations(11216)({ section: constants.EXPRESSION_PICKER });
   };
   obj7.children = closure_11(require("components/Button/Button").Button, obj8);
   items2[3] = closure_11(View, obj7);

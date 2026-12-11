@@ -1,11 +1,11 @@
-// === Module 11772: isVoiceEmbeddedActivity ===
+// === Module 11810: isVoiceEmbeddedActivity ===
 
-// Module 11772 (isVoiceEmbeddedActivity)
+// Module 11810 (isVoiceEmbeddedActivity)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
 
 require = fn;
 const size = fn(2);

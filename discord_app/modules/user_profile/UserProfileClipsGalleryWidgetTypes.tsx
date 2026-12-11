@@ -1,15 +1,15 @@
-// === Module 7813: UserProfileClipsGalleryWidgetTypes ===
+// === Module 7847: UserProfileClipsGalleryWidgetTypes ===
 
-// Module 7813 (UserProfileClipsGalleryWidgetTypes)
+// Module 7847 (UserProfileClipsGalleryWidgetTypes)
 import _modDef1346 from "module_1346" /* 1346 */;
-import WidgetType from "WidgetType" /* 7809 */;
+import WidgetType from "WidgetType" /* 7843 */;
 import size from "module_2" /* 2 */;
 
 function isUploadedWidgetClip(status) {
   return "uploading" !== status.status;
 }
 function convertClip(gameId) {
-  const obj = { game_id: gameId.gameId, title: gameId.title, tags: gameId.tags, clip_events_timeline: gameId.clipEventsTimeline };
+  const obj = { game_id: gameId.gameId, title: gameId.title, clip_events_timeline: gameId.clipEventsTimeline };
   if ("saved" === gameId.status) {
     const obj5 = {};
     const merged = Object.assign(obj);

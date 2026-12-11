@@ -1,22 +1,22 @@
-// === Module 17816: UserSettingsSurveyChangelogOverride ===
+// === Module 17861: UserSettingsSurveyChangelogOverride ===
 
-// Module 17816 (UserSettingsSurveyChangelogOverride)
+// Module 17861 (UserSettingsSurveyChangelogOverride)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import usePreviousDefault from "usePrevious" /* 5865 */;
-import TableRow from "TableRow" /* 6817 */;
-import TableRowGroup from "TableRowGroup" /* 6908 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7612 */;
-import ActionSheet from "ActionSheet" /* 7669 */;
-import ActionSheetRow from "ActionSheetRow" /* 7671 */;
-import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8528 */;
-import SurveyActionCreatorsAll from "SurveyActionCreators" /* 17817 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import usePreviousDefault from "usePrevious" /* 5899 */;
+import TableRow from "TableRow" /* 6851 */;
+import TableRowGroup from "TableRowGroup" /* 6942 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7646 */;
+import ActionSheet from "ActionSheet" /* 7703 */;
+import ActionSheetRow from "ActionSheetRow" /* 7705 */;
+import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8564 */;
+import SurveyActionCreatorsAll from "SurveyActionCreators" /* 17862 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChangelogStore from "ChangelogStore" /* 7972 */;
-import SurveyStore from "SurveyStore" /* 7980 */;
+import ChangelogStore from "ChangelogStore" /* 8008 */;
+import SurveyStore from "SurveyStore" /* 8016 */;
 
 require = fn;
 function SurveyOverrideInfoActionSheet(survey) {
@@ -32,7 +32,7 @@ function SurveyOverrideInfoActionSheet(survey) {
       str = JSON.stringify(tmp2);
     }
     obj.subLabel = str;
-    obj.icon = closure_9(closure_0(5934).CopyIcon, {});
+    obj.icon = closure_9(closure_0(5968).CopyIcon, {});
     obj.onPress = function onPress() {
       let str = "null";
       if (null != closure_1_0) {
@@ -41,7 +41,7 @@ function SurveyOverrideInfoActionSheet(survey) {
       }
       require("ClipboardUtils").copy(str);
     };
-    return closure_9(closure_0(7671).ActionSheetRow, obj, tmp);
+    return closure_9(closure_0(7705).ActionSheetRow, obj, tmp);
   });
   obj.children = React6(ActionSheetRow.ActionSheetRow.Group, obj2);
   return React6(ActionSheet.ActionSheet, obj);
@@ -55,8 +55,8 @@ function SurveyOverrideActionSheet() {
     return surveyOverride;
   }), 2);
   const first = tmp[0];
-  let obj = { header: closure_9(first(7612).BottomSheetTitleHeader, { title: "Survey Override" }), children: null };
-  items = [closure_9(first(6930).TextInput, { label: "Survey Override", size: "md", placeholder: "Enter the ID of the Survey you want to test", onChange: tmp[1], clearable: true }), ];
+  let obj = { header: closure_9(first(7646).BottomSheetTitleHeader, { title: "Survey Override" }), children: null };
+  items = [closure_9(first(6964).TextInput, { label: "Survey Override", size: "md", placeholder: "Enter the ID of the Survey you want to test", onChange: tmp[1], clearable: true }), ];
   let str = "Fetch Survey";
   if ("" === first) {
     str = "Reset Survey Override";
@@ -79,9 +79,9 @@ function SurveyOverrideActionSheet() {
     }
     ActionSheetActionCreatorsDefault.hideActionSheet("SurveyOverrideActionSheet");
   };
-  items[1] = closure_9(first(5739).Button, obj2);
+  items[1] = closure_9(first(5773).Button, obj2);
   obj.children = items;
-  return closure_10(first(7669).ActionSheet, obj);
+  return closure_10(first(7703).ActionSheet, obj);
 }
 function SurveyInfo() {
   items = [SurveyStore];
@@ -123,8 +123,8 @@ function ChangelogOverrideDebuggingActionSheet() {
 function ChangelogOverrideActionSheet() {
   const tmp = _slicedToArray(noop.useState(() => ChangelogStore.overrideId()), 2);
   const first = tmp[0];
-  let obj = { header: closure_9(first(7612).BottomSheetTitleHeader, { title: "Changelog Override" }), children: null };
-  items = [closure_9(first(6930).TextInput, { label: "Changelog Override", size: "md", placeholder: "Enter the ID of the changelog you want to test", onChange: tmp[1], clearable: true }), ];
+  let obj = { header: closure_9(first(7646).BottomSheetTitleHeader, { title: "Changelog Override" }), children: null };
+  items = [closure_9(first(6964).TextInput, { label: "Changelog Override", size: "md", placeholder: "Enter the ID of the changelog you want to test", onChange: tmp[1], clearable: true }), ];
   let str = "Fetch Changelog";
   if ("" === first) {
     str = "Reset Changelog Override";
@@ -147,9 +147,9 @@ function ChangelogOverrideActionSheet() {
     }
     ActionSheetActionCreatorsDefault.hideActionSheet("ChangelogOverrideActionSheet");
   };
-  items[1] = closure_9(first(5739).Button, obj2);
+  items[1] = closure_9(first(5773).Button, obj2);
   obj.children = items;
-  return closure_10(first(7669).ActionSheet, obj);
+  return closure_10(first(7703).ActionSheet, obj);
 }
 function ChangelogInfo() {
   const obj = { title: "Changelog", hasIcons: false, children: null };
@@ -176,7 +176,7 @@ function ChangelogInfo() {
 const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { scrollView: { padding: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW } };
 let closure_11 = createStyles.createStyles(obj);
 let obj3 = { padding: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };

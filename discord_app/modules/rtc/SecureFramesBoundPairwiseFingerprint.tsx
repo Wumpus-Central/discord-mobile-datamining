@@ -1,11 +1,11 @@
-// === Module 9304: SecureFramesBoundPairwiseFingerprint ===
+// === Module 9340: SecureFramesBoundPairwiseFingerprint ===
 
-// Module 9304 (SecureFramesBoundPairwiseFingerprint)
+// Module 9340 (SecureFramesBoundPairwiseFingerprint)
 import byteLengthDefault from "byteLength" /* 206 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
 
 const require = fn;
 function memoizedPairwiseFingerprint(id, secureFramesRosterMapEntry1, arg2, secureFramesRosterMapEntry) {
@@ -28,7 +28,7 @@ function memoizedPairwiseFingerprint(id, secureFramesRosterMapEntry1, arg2, secu
         return uint8Array;
       });
     } else {
-      const obj4 = joined(9282);
+      const obj4 = joined(9318);
       const _Uint8Array = Uint8Array;
       const uint8Array2 = new Uint8Array(secureFramesRosterMapEntry1);
       const _Uint8Array2 = Uint8Array;
@@ -122,8 +122,8 @@ let closure_11 = async function _computeBoundPairwiseFingerprint(arg0) {
     }
   }
 };
-let closure_7 = fn(9298).SECURE_FRAMES_GENERATE_FINGERPRINT_VERSION;
-const Features = fn(5415).Features;
+let closure_7 = fn(9334).SECURE_FRAMES_GENERATE_FINGERPRINT_VERSION;
+const Features = fn(5449).Features;
 const map = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/rtc/SecureFramesBoundPairwiseFingerprint.tsx");

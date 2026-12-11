@@ -1,17 +1,17 @@
-// === Module 11540: ForLaterScreen ===
+// === Module 11578: ForLaterScreen ===
 
-// Module 11540 (ForLaterScreen)
+// Module 11578 (ForLaterScreen)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5732 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import springPresets from "springPresets" /* 5742 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11542 */;
-import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11546 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5766 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import springPresets from "springPresets" /* 5776 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
+import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11580 */;
+import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11584 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11541 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11579 */;
 
 const require = globalThis.__r;
 
@@ -29,12 +29,12 @@ function ForLaterPage(type) {
   items = [SavedMessagesStore];
   const stateFromStoresObject = throttledNow(504).useStateFromStoresObject(items, () => ({ overdueReminderCount: SavedMessagesStore.getOverdueMessageReminderCount(), bookmarkCount: SavedMessagesStore.getBookmarkCount() }));
   ({ overdueReminderCount, bookmarkCount } = stateFromStoresObject);
-  if (type !== throttledNow(11537).SavedMessageSortTypes.BOOKMARK) {
+  if (type !== throttledNow(11575).SavedMessageSortTypes.BOOKMARK) {
     bookmarkCount = savedMessages.length;
   }
-  const tmp6 = fetchState === throttledNow(11537).BookmarksFetchState.LOADING;
+  const tmp6 = fetchState === throttledNow(11575).BookmarksFetchState.LOADING;
   const obj = throttledNow(504);
-  const analyticsLocations = useAnalyticsLocationsDefault(tmp(7654).FOR_LATER_POPOUT).analyticsLocations;
+  const analyticsLocations = useAnalyticsLocationsDefault(tmp(7688).FOR_LATER_POPOUT).analyticsLocations;
   const obj2 = { type: null, name: null, properties: null };
   const tmpResult = useAnalyticsLocationsDefault;
   obj2.type = throttledNow(1266).ImpressionTypes.MODAL;
@@ -53,11 +53,11 @@ function ForLaterPage(type) {
   [][0] = throttledNow;
   if (0 === savedMessages.length) {
     if (!tmp6) {
-      if (fetchState !== tmp4(11537).BookmarksFetchState.LOADED_HAS_MORE) {
+      if (fetchState !== tmp4(11575).BookmarksFetchState.LOADED_HAS_MORE) {
         const obj3 = { value: analyticsLocations, children: null };
         const obj4 = { type };
-        obj3.children = closure_8(tmp(11562), obj4);
-        let tmp18 = closure_8(tmp4(7627).AnalyticsLocationProvider, obj3);
+        obj3.children = closure_8(tmp(11600), obj4);
+        let tmp18 = closure_8(tmp4(7661).AnalyticsLocationProvider, obj3);
       }
     }
     const obj5 = { style: null };
@@ -74,9 +74,9 @@ function ForLaterPage(type) {
       tmp22Result = closure_8(closure_5, obj9);
     }
     obj8.ListFooterComponent = tmp22Result;
-    obj7.children = closure_8(tmp4(7587).FlashList, obj8);
+    obj7.children = closure_8(tmp4(7621).FlashList, obj8);
     obj6.children = closure_8(closure_6, obj7);
-    return closure_8(tmp4(7627).AnalyticsLocationProvider, obj6);
+    return closure_8(tmp4(7661).AnalyticsLocationProvider, obj6);
   }
   const date = new Date();
 }
@@ -84,7 +84,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { container: { flexGrow: 1 }, headerBorder: null, cardContainer: null, listContainer: null, loading: null };
 let size = { height: 1, width: "100%", backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 obj.headerBorder = size;

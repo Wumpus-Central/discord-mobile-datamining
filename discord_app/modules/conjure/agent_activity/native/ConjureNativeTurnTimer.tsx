@@ -1,14 +1,14 @@
-// === Module 19345: ConjureNativeTurnTimer ===
+// === Module 19392: ConjureNativeTurnTimer ===
 
-// Module 19345 (ConjureNativeTurnTimer)
-import Text_Text from "Text/Text" /* 5725 */;
-import ConjureDuration from "ConjureDuration" /* 10819 */;
-import useConjureElapsedMs from "useConjureElapsedMs" /* 19346 */;
+// Module 19392 (ConjureNativeTurnTimer)
+import Text_Text from "Text/Text" /* 5759 */;
+import ConjureDuration from "ConjureDuration" /* 10856 */;
+import useConjureElapsedMs from "useConjureElapsedMs" /* 19393 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_3 = createStyles.createStyles({ timer: { fontVariant: ["tabular-nums"] } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/native/ConjureNativeTurnTimer.tsx");

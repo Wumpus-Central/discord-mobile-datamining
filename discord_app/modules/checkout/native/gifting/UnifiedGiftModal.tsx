@@ -1,10 +1,10 @@
-// === Module 10524: UnifiedGiftModal ===
+// === Module 10560: UnifiedGiftModal ===
 
-// Module 10524 (UnifiedGiftModal)
+// Module 10560 (UnifiedGiftModal)
 import util from "util" /* 1113 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import NavigatorHeader from "NavigatorHeader" /* 6845 */;
-import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10525 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import NavigatorHeader from "NavigatorHeader" /* 6879 */;
+import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10561 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

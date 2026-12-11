@@ -1,6 +1,6 @@
-// === Module 12789: useCheckpointCharacterTextureSwaps ===
+// === Module 12832: useCheckpointCharacterTextureSwaps ===
 
-// Module 12789 (useCheckpointCharacterTextureSwaps)
+// Module 12832 (useCheckpointCharacterTextureSwaps)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;

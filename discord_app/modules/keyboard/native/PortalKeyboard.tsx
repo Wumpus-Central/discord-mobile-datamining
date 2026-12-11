@@ -1,8 +1,8 @@
-// === Module 5796: PortalKeyboard ===
+// === Module 5830: PortalKeyboard ===
 
-// Module 5796 (PortalKeyboard)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import Portal from "Portal" /* 5797 */;
+// Module 5830 (PortalKeyboard)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
+import Portal from "Portal" /* 5831 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

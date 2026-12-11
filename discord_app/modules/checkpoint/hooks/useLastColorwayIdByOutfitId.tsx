@@ -1,12 +1,12 @@
-// === Module 12874: useLastColorwayIdByOutfitId ===
+// === Module 12917: useLastColorwayIdByOutfitId ===
 
-// Module 12874 (useLastColorwayIdByOutfitId)
+// Module 12917 (useLastColorwayIdByOutfitId)
 import initialize from "initialize" /* 504 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6181 */;
-import CheckpointTrait from "CheckpointTrait" /* 6182 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6215 */;
+import CheckpointTrait from "CheckpointTrait" /* 6216 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12562 */;
+import CheckpointStore from "CheckpointStore" /* 12605 */;
 
 require = fn;
 const size = fn(2);

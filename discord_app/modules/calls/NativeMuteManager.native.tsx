@@ -1,11 +1,11 @@
-// === Module 5564: NativeMuteManager ===
+// === Module 5598: NativeMuteManager ===
 
-// Module 5564 (NativeMuteManager)
+// Module 5598 (NativeMuteManager)
 import LoggerDefault from "Logger" /* 3 */;
 import inject from "inject" /* 2139 */;
-import Timers from "Timers" /* 5047 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5565 */;
-import AudioRouteStore from "AudioRouteStore" /* 5431 */;
+import Timers from "Timers" /* 5081 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5599 */;
+import AudioRouteStore from "AudioRouteStore" /* 5465 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
@@ -83,7 +83,7 @@ let closure_129_0 = obj;
 obj.ignoreForNativeUnmute = false;
 obj.needToUnmuteNative = false;
 obj.ignoreForAudioRouteChange = false;
-let timeout = new fn(5047).Timeout();
+let timeout = new fn(5081).Timeout();
 obj.audioRouteChangeIgnoreTimer = timeout;
 obj.AUDIO_ROUTE_CHANGE_IGNORE_DURATION_MS = 300;
 obj.handleAudioRouteChange = function handleAudioRouteChange() {

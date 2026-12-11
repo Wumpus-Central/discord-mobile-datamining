@@ -1,8 +1,8 @@
-// === Module 8900: MediaModalWebVideoFile ===
+// === Module 8936: MediaModalWebVideoFile ===
 
-// Module 8900 (MediaModalWebVideoFile)
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8864 */;
-import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8899 */;
+// Module 8936 (MediaModalWebVideoFile)
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8900 */;
+import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8935 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

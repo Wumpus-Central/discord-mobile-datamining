@@ -1,23 +1,23 @@
-// === Module 19930: conjureAppPictureInPictureActions ===
+// === Module 19977: conjureAppPictureInPictureActions ===
 
-// Module 19930 (conjureAppPictureInPictureActions)
-import _modDef4345 from "module_4345" /* 4345 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7667 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7789 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10783 */;
-import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 13791 */;
-import closeFrameDefault from "closeFrame" /* 13794 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13824 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16395 */;
-import FramesStore from "FramesStore" /* 5398 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+// Module 19977 (conjureAppPictureInPictureActions)
+import _modDef4379 from "module_4379" /* 4379 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7701 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7823 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10820 */;
+import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 13831 */;
+import closeFrameDefault from "closeFrame" /* 13834 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13864 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16437 */;
+import FramesStore from "FramesStore" /* 5432 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 
 require = fn;
 function getConjureAppPictureInPictureActions(id, c8, c9) {
   _require = id;
   let obj = { label: null, IconComponent: null, onPress: null };
   const intl = require("util").intl;
-  obj.label = intl.formatToPlainString(_modDef4345.dPf03z, { appName });
+  obj.label = intl.formatToPlainString(_modDef4379.dPf03z, { appName });
   obj.IconComponent = require("WindowLaunchIcon").WindowLaunchIcon;
   obj.onPress = function onPress() {
     if (obj.isConjurePreviewSurface(id.surface)) {
@@ -45,7 +45,7 @@ function getConjureAppPictureInPictureActions(id, c8, c9) {
   items.push(obj3);
   return items;
 }
-const asLaunched = fn(5399).asLaunched;
+const asLaunched = fn(5433).asLaunched;
 const ConjureAppPictureInPicture = "ConjureAppPictureInPicture";
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/native/conjureAppPictureInPictureActions.tsx");

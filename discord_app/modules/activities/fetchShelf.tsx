@@ -1,10 +1,10 @@
-// === Module 9910: fetchShelf ===
+// === Module 9945: fetchShelf ===
 
-// Module 9910 (fetchShelf)
+// Module 9945 (fetchShelf)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
 
 const require = fn;
 function handleFetchDone(arg0, fn, guildId) {

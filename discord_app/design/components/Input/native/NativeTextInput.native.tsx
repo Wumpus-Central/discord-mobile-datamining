@@ -1,6 +1,6 @@
-// === Module 6953: NativeTextInput ===
+// === Module 6987: NativeTextInput ===
 
-// Module 6953 (NativeTextInput)
+// Module 6987 (NativeTextInput)
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
 

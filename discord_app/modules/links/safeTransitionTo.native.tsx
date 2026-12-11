@@ -1,12 +1,12 @@
-// === Module 7694: safeTransitionTo ===
+// === Module 7728: safeTransitionTo ===
 
-// Module 7694 (safeTransitionTo)
+// Module 7728 (safeTransitionTo)
 import router_utils from "router_utils" /* 1099 */;
-import LinkUtils from "LinkUtils" /* 5769 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7695 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7696 */;
+import LinkUtils from "LinkUtils" /* 5803 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7729 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7730 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 require = fn;
 let closure_6 = async function _safeTransitionTo(arg0) {
@@ -141,7 +141,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       }
       closure_2 = closure_131_2;
       if (closure_131_2 == null) {
-        closure_2 = { guildId: "guild" };
+        closure_2 = { guildId: "useCallback" };
       }
       c5 = 2;
       c6 = 1;

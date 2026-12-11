@@ -1,6 +1,6 @@
-// === Module 5390: ConjureActivity ===
+// === Module 5424: ConjureActivity ===
 
-// Module 5390 (ConjureActivity)
+// Module 5424 (ConjureActivity)
 import size from "module_2" /* 2 */;
 
 let closure_0 = { building: 0, done: 1, idle: 2 };

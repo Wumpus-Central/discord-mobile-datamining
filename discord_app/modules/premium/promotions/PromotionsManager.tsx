@@ -1,19 +1,19 @@
-// === Module 20387: PromotionsManager ===
+// === Module 20435: PromotionsManager ===
 
-// Module 20387 (PromotionsManager)
+// Module 20435 (PromotionsManager)
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9646 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9681 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import PromotionsStore from "PromotionsStore" /* 9583 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import PromotionsStore from "PromotionsStore" /* 9618 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 
 require = fn;
 const SubscriptionTypes = fn(1082).SubscriptionTypes;
 class PromotionsManager extends tmp2 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
-    obj = { POST_CONNECTION_OPEN: null, EXPERIMENTS_FETCH_SUCCESS: null, IAP_PURCHASE_PRODUCT_SUCCESS: null, GPLAY_PURCHASE_VERIFIED: null, BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS: null, BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS: null, BILLING_REFERRAL_RESOLVE_SUCCESS: null, VIRTUAL_CURRENCY_REDEEM_SUCCESS: null };
+    obj = { POST_CONNECTION_OPEN: null, EXPERIMENTS_FETCH_SUCCESS: null, IAP_PURCHASE_PRODUCT_SUCCESS: null, GPLAY_PURCHASE_VERIFIED: null, BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS: null, BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS: null, BILLING_REFERRAL_RESOLVE_SUCCESS: null, VIRTUAL_CURRENCY_REDEEM_SUCCESS: null, BILLING_USER_OFFER_FETCH_SUCCESS: null, BILLING_USER_OFFER_TRIGGER_SUCCESS: null };
     onPostConnectionOpen = applyArgumentsResult.onPostConnectionOpen;
     obj.POST_CONNECTION_OPEN = onPostConnectionOpen.bind(applyArgumentsResult);
     onPostConnectionOpen2 = applyArgumentsResult.onPostConnectionOpen;
@@ -30,6 +30,10 @@ class PromotionsManager extends tmp2 {
     obj.BILLING_REFERRAL_RESOLVE_SUCCESS = onOfferUpdated3.bind(applyArgumentsResult);
     onVCRedeemed = applyArgumentsResult.onVCRedeemed;
     obj.VIRTUAL_CURRENCY_REDEEM_SUCCESS = onVCRedeemed.bind(applyArgumentsResult);
+    onUserOfferResponse = applyArgumentsResult.onUserOfferResponse;
+    obj.BILLING_USER_OFFER_FETCH_SUCCESS = onUserOfferResponse.bind(applyArgumentsResult);
+    onUserOfferResponse2 = applyArgumentsResult.onUserOfferResponse;
+    obj.BILLING_USER_OFFER_TRIGGER_SUCCESS = onUserOfferResponse2.bind(applyArgumentsResult);
     applyArgumentsResult.actions = obj;
     map = new Map();
     onLocaleChanged = applyArgumentsResult.onLocaleChanged;
@@ -106,6 +110,16 @@ prototype["onVCRedeemed"] = function onVCRedeemed(entitlements) {
   entitlements = entitlements.entitlements;
   if (entitlements.some((type) => type.type === EntitlementTypes.EntitlementTypes.FRACTIONAL_REDEMPTION)) {
     const result = PromotionsActionCreators.maybeFetchActivePromotions(false);
+  }
+};
+prototype["onUserOfferResponse"] = function onUserOfferResponse(offerCreated) {
+  if (offerCreated.offerCreated) {
+    if (PromotionsStore.isFetchingActivePromotions) {
+      const self = this;
+      this.hasPendingSubscriptionRefetch = true;
+    } else {
+      const result = PromotionsActionCreators.maybeFetchActivePromotions(false);
+    }
   }
 };
 const promotionsManager = new PromotionsManager();

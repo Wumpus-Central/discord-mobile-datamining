@@ -1,7 +1,7 @@
-// === Module 19032: conjureAttachmentRequests ===
+// === Module 19078: conjureAttachmentRequests ===
 
-// Module 19032 (conjureAttachmentRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15117 */;
+// Module 19078 (conjureAttachmentRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15161 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

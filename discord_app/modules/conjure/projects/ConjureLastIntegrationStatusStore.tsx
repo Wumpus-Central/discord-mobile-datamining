@@ -1,6 +1,6 @@
-// === Module 7778: ConjureLastIntegrationStatusStore ===
+// === Module 7812: ConjureLastIntegrationStatusStore ===
 
-// Module 7778 (ConjureLastIntegrationStatusStore)
+// Module 7812 (ConjureLastIntegrationStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

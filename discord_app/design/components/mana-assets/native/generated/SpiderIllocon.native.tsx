@@ -1,20 +1,20 @@
-// === Module 19264: SpiderIllocon ===
+// === Module 19311: SpiderIllocon ===
 
-// Module 19264 (SpiderIllocon)
-import FastImageDefault from "FastImage" /* 5921 */;
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef19265 from "module_19265" /* 19265 */;
-import _modDef19266 from "module_19266" /* 19266 */;
-import _modDef19267 from "module_19267" /* 19267 */;
+// Module 19311 (SpiderIllocon)
+import FastImageDefault from "FastImage" /* 5955 */;
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef19312 from "module_19312" /* 19312 */;
+import _modDef19313 from "module_19313" /* 19313 */;
+import _modDef19314 from "module_19314" /* 19314 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19265 }, 3: null };
-const obj2 = { uri: _modDef19265 };
-obj[2] = { uri: _modDef19266 };
-const obj3 = { uri: _modDef19266 };
-obj[3] = { uri: _modDef19267 };
+let obj = { 1: null, 2: { uri: _modDef19312 }, 3: null };
+const obj2 = { uri: _modDef19312 };
+obj[2] = { uri: _modDef19313 };
+const obj3 = { uri: _modDef19313 };
+obj[3] = { uri: _modDef19314 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SpiderIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function SpiderIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6917).getAssetSource(obj);
+  obj.source = num(6951).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

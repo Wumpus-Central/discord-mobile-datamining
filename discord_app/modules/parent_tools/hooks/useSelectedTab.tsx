@@ -1,13 +1,13 @@
-// === Module 16848: useSelectedTab ===
+// === Module 16891: useSelectedTab ===
 
-// Module 16848 (useSelectedTab)
+// Module 16891 (useSelectedTab)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8302 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8300 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8338 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8336 */;
 
 require = fn;
-const FamilyCenterConstants = fn(8301);
+const FamilyCenterConstants = fn(8337);
 ({ FamilyCenterAction: closure_4, FamilyCenterSubPages } = FamilyCenterConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
@@ -16,9 +16,9 @@ const result = size.fileFinishedImporting("modules/parent_tools/hooks/useSelecte
 export default function useSelectedMyFamilyTab() {
   let obj = {
     selectedTab: null,
-    handleTabChange(tab) {
-      tab = FamilyCenterActionCreatorsDefault.selectTab(tab);
-      AnalyticsUtilsDefault.track(constants.FAMILY_CENTER_ACTION, { action: TabChange.TabChange, tab });
+    handleTabChange(dependencyMap) {
+      const tab = FamilyCenterActionCreatorsDefault.selectTab(dependencyMap);
+      AnalyticsUtilsDefault.track(constants.FAMILY_CENTER_ACTION, { action: TabChange.TabChange, tab: dependencyMap });
     }
   };
   items = [FamilyCenterStore];

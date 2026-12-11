@@ -1,11 +1,11 @@
-// === Module 9771: FriendSuggestionStore ===
+// === Module 9806: FriendSuggestionStore ===
 
-// Module 9771 (FriendSuggestionStore)
+// Module 9806 (FriendSuggestionStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9772 */;
-import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9773 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9807 */;
+import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9808 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import UserStore from "UserStore" /* 1389 */;
 

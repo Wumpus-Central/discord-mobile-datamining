@@ -1,19 +1,19 @@
-// === Module 17397: MessagePreviewManager ===
+// === Module 17442: MessagePreviewManager ===
 
-// Module 17397 (MessagePreviewManager)
+// Module 17442 (MessagePreviewManager)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import RemoteFetchData from "RemoteFetchData" /* 17398 */;
+import RemoteFetchData from "RemoteFetchData" /* 17443 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15614 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 15658 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 
 require = fn;
-const isThread = fn(5057).isThread;
+const isThread = fn(5091).isThread;
 const Endpoints = fn(1071).Endpoints;
 let closure_11 = new LoggerDefault("MessagePreviewManager");
 class MessagePreviewManager extends tmp3 {

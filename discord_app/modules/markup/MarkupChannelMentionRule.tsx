@@ -1,21 +1,21 @@
-// === Module 6697: MarkupChannelMentionRule ===
+// === Module 6731: MarkupChannelMentionRule ===
 
-// Module 6697 (MarkupChannelMentionRule)
+// Module 6731 (MarkupChannelMentionRule)
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2074 from "module_2074" /* 2074 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import LinkUtils from "LinkUtils" /* 5769 */;
-import ChannelUtils from "ChannelUtils" /* 5812 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6696 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6698 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6699 */;
-import GatedChannelStore from "GatedChannelStore" /* 5108 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import LinkUtils from "LinkUtils" /* 5803 */;
+import ChannelUtils from "ChannelUtils" /* 5846 */;
+import useChannelName from "useChannelName" /* 5855 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6730 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6732 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6733 */;
+import GatedChannelStore from "GatedChannelStore" /* 5142 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

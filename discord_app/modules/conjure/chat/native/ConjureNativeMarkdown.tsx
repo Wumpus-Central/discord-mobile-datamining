@@ -1,11 +1,11 @@
-// === Module 19090: ConjureNativeMarkdown ===
+// === Module 19136: ConjureNativeMarkdown ===
 
-// Module 19090 (ConjureNativeMarkdown)
+// Module 19136 (ConjureNativeMarkdown)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import conjureMarkup from "conjureMarkup" /* 19027 */;
-import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 19091 */;
-import useConjureRevealedText from "useConjureRevealedText" /* 19092 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import conjureMarkup from "conjureMarkup" /* 19073 */;
+import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 19137 */;
+import useConjureRevealedText from "useConjureRevealedText" /* 19138 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -56,7 +56,7 @@ let obj2 = {};
 const merged = Object.assign(CONJURE_MARKUP_OPTIONS);
 obj2.allowList = false;
 const PX_16 = nativeDefault.space.PX_16;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 const obj4 = { blocks: { gap: nativeDefault.space.PX_8 }, list: null, item: null, marker: null, itemText: null };
 let obj5 = { gap: nativeDefault.space.PX_8 };
 obj4.list = { gap: nativeDefault.space.PX_4 };

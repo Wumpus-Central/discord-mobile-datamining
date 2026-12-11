@@ -1,6 +1,6 @@
-// === Module 18852: DesignConstants ===
+// === Module 18898: DesignConstants ===
 
-// Module 18852 (DesignConstants)
+// Module 18898 (DesignConstants)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

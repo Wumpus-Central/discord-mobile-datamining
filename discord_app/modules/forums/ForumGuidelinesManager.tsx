@@ -1,8 +1,8 @@
-// === Module 11030: ForumGuidelinesManager ===
+// === Module 11067: ForumGuidelinesManager ===
 
-// Module 11030 (ForumGuidelinesManager)
+// Module 11067 (ForumGuidelinesManager)
 import Storage2 from "Storage" /* 510 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 
 require = fn;
 const formGuidelinesStorageKey = "formGuidelinesStorageKey";

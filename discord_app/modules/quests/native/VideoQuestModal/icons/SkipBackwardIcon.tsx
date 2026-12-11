@@ -1,7 +1,7 @@
-// === Module 17037: SkipBackwardIcon ===
+// === Module 17082: SkipBackwardIcon ===
 
-// Module 17037 (SkipBackwardIcon)
-import inlineStyles from "inlineStyles" /* 8062 */;
+// Module 17082 (SkipBackwardIcon)
+import inlineStyles from "inlineStyles" /* 8098 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

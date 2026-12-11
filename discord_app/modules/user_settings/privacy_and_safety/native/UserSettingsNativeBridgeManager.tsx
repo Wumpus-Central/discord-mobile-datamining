@@ -1,10 +1,10 @@
-// === Module 20895: UserSettingsNativeBridgeManager ===
+// === Module 20943: UserSettingsNativeBridgeManager ===
 
-// Module 20895 (UserSettingsNativeBridgeManager)
+// Module 20943 (UserSettingsNativeBridgeManager)
 import _mod17 from "module_17" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = _mod17.NativeModules;

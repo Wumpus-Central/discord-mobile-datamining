@@ -1,14 +1,14 @@
-// === Module 13787: ActivitiesPrivateChannelCallTooltip ===
+// === Module 13827: ActivitiesPrivateChannelCallTooltip ===
 
-// Module 13787 (ActivitiesPrivateChannelCallTooltip)
+// Module 13827 (ActivitiesPrivateChannelCallTooltip)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import timing_timing from "timing/timing" /* 5751 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import timing_timing from "timing/timing" /* 5785 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 
 const _modDef1659 = _mod1659;
 
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const helpdeskUrl = fn(2150).EMBEDDED_ACTIVITIES_BLOG_POST_URL;
 const jsx = fn(21).jsx;
 let closure_7 = { duration: 500 };
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { arrow: null, tooltip: { padding: 16 }, tooltipContainer: { position: "absolute", width: 280, zIndex: 2, right: -48, top: -8 }, tooltipText: { textAlign: "center", fontSize: 14 }, closeButtonWrapper: { marginTop: 14 } };
 let obj3 = { marginLeft: 200, top: 9, position: "relative", borderTopWidth: 0, borderRightWidth: 0, borderBottomWidth: 16, borderLeftWidth: 16, transform: null };
 let items = [{ rotateZ: "225deg" }];

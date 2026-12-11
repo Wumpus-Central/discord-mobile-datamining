@@ -1,6 +1,6 @@
-// === Module 17054: ? ===
+// === Module 17099: ? ===
 
-// Module 17054
+// Module 17099
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/_3d_orbs.png.js");

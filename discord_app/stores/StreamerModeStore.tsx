@@ -1,10 +1,10 @@
-// === Module 5260: StreamerModeStore ===
+// === Module 5294: StreamerModeStore ===
 
-// Module 5260 (StreamerModeStore)
+// Module 5294 (StreamerModeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import OverlayV3Experiment from "OverlayV3Experiment" /* 5261 */;
+import OverlayV3Experiment from "OverlayV3Experiment" /* 5295 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;

@@ -1,16 +1,16 @@
-// === Module 10016: ScheduledMessagesIntro ===
+// === Module 10051: ScheduledMessagesIntro ===
 
-// Module 10016 (ScheduledMessagesIntro)
+// Module 10051 (ScheduledMessagesIntro)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import AttachmentIcon from "AttachmentIcon" /* 10004 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10007 */;
-import ScheduleMessageSpotIllustration from "ScheduleMessageSpotIllustration" /* 10017 */;
-import PlusLargeIcon from "PlusLargeIcon" /* 10021 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import AttachmentIcon from "AttachmentIcon" /* 10046 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10049 */;
+import ScheduleMessageSpotIllustration from "ScheduleMessageSpotIllustration" /* 10052 */;
+import PlusLargeIcon from "PlusLargeIcon" /* 10056 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 function MenuRow(arg0) {

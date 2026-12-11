@@ -1,19 +1,19 @@
-// === Module 20060: VoicePanelSystemUIManager ===
+// === Module 20107: VoicePanelSystemUIManager ===
 
-// Module 20060 (VoicePanelSystemUIManager)
+// Module 20107 (VoicePanelSystemUIManager)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 9889 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 9924 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const VoicePanelModes = fn(11621).VoicePanelModes;
-const VoicePanelControlsModes = fn(11619).VoicePanelControlsModes;
-const ParticipantTypes = fn(5411).ParticipantTypes;
+const VoicePanelModes = fn(11659).VoicePanelModes;
+const VoicePanelControlsModes = fn(11657).VoicePanelControlsModes;
+const ParticipantTypes = fn(5445).ParticipantTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
 let closure_12 = { code: "(function VoicePanelSystemUIManagerTsx1(){let[focused,mode,controlsSpecs,windowDimensions]=this.__closure;var _focused$get;return{focusedId:(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id,mode:mode.get(),controlsMode:controlsSpecs.get().mode,landscape:windowDimensions.get().landscape};})" };
@@ -160,7 +160,7 @@ export default noop.memo(function VoicePanelSystemUIManager() {
   let tmp25 = null;
   if (tmp6[0]) {
     const obj2 = { hidden: !tmp5, barStyle: "light-content" };
-    tmp25 = closure_9(tmp(9887), obj2);
+    tmp25 = closure_9(tmp(9922), obj2);
   }
   const obj3 = { children: null };
   const items6 = [tmp25, closure_9(HomeIndicatorDefault, { prefersHidden: tmp8, prefersDeferringSystemGestures: tmp9[0] })];

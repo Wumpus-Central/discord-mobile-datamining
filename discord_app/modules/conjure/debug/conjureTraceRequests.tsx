@@ -1,6 +1,6 @@
-// === Module 18964: conjureTraceRequests ===
+// === Module 19010: conjureTraceRequests ===
 
-// Module 18964 (conjureTraceRequests)
+// Module 19010 (conjureTraceRequests)
 import noop from "module_19" /* 19 */;
 
 const set = new Set();

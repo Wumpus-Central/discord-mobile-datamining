@@ -1,15 +1,16 @@
-// === Module 16519: UserProfileEditorV2StylesSection ===
+// === Module 16561: UserProfileEditorV2StylesSection ===
 
-// Module 16519 (UserProfileEditorV2StylesSection)
+// Module 16561 (UserProfileEditorV2StylesSection)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import EditableTileGroup from "EditableTileGroup" /* 16520 */;
-import UserProfileEditableTileAvatarButtonDefault from "UserProfileEditableTileAvatarButton" /* 16521 */;
-import UserProfileEditableTileAvatarDecorationButtonDefault from "UserProfileEditableTileAvatarDecorationButton" /* 16527 */;
-import UserProfileEditableTileBannerImageButtonDefault from "UserProfileEditableTileBannerImageButton" /* 16528 */;
+import EditableTileGroup from "EditableTileGroup" /* 16562 */;
+import UserProfileEditableTileNameplateButtonDefault from "UserProfileEditableTileNameplateButton" /* 16563 */;
+import UserProfileEditableTileAvatarButtonDefault from "UserProfileEditableTileAvatarButton" /* 16570 */;
+import UserProfileEditableTileAvatarDecorationButtonDefault from "UserProfileEditableTileAvatarDecorationButton" /* 16573 */;
+import UserProfileEditableTileBannerImageButtonDefault from "UserProfileEditableTileBannerImageButton" /* 16574 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10393 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10429 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -17,8 +18,8 @@ const View = fn(17).View;
 const constants = fn(1081).ProfileCustomizationSubsection;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
-let obj2 = { container: { paddingHorizontal: fn(7679).PROFILE_SIDE_PADDING, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 } };
+const createStyles = fn(5238);
+let obj2 = { container: { paddingHorizontal: fn(7713).PROFILE_SIDE_PADDING, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2StylesSection.tsx");
@@ -35,20 +36,26 @@ export default function UserProfileEditorV2StylesSection(editingDisabled) {
       const obj2 = { style: tmp.container, children: null };
       const obj3 = { heading: null, children: null };
       const intl = util.intl;
-      obj3.heading = intl.string(util.t["50Nwpc"]);
+      obj3.heading = intl.string(util.t.x5CoXR);
       const obj4 = { user: stateFromStores, disabled: editingDisabled };
-      const items1 = [metroImportDefault(UserProfileEditableTileAvatarButtonDefault, obj4), ];
-      const obj5 = { user: stateFromStores, disabled: editingDisabled };
-      items1[1] = metroImportDefault(UserProfileEditableTileAvatarDecorationButtonDefault, obj5);
-      obj3.children = items1;
-      const items2 = [React5(EditableTileGroup.EditableTileGroup, obj3), ];
-      const obj6 = { heading: null, showNitroIcon: true, children: null };
+      obj3.children = metroImportDefault(UserProfileEditableTileNameplateButtonDefault, obj4);
+      const items1 = [metroImportDefault(EditableTileGroup.EditableTileGroup, obj3), , ];
+      const obj5 = { heading: null, children: null };
       const intl2 = util.intl;
-      obj6.heading = intl2.string(util.t.Zenogr);
+      obj5.heading = intl2.string(util.t["50Nwpc"]);
+      const obj6 = { user: stateFromStores, disabled: editingDisabled };
+      const items2 = [metroImportDefault(UserProfileEditableTileAvatarButtonDefault, obj6), ];
       const obj7 = { user: stateFromStores, disabled: editingDisabled };
-      obj6.children = metroImportDefault(UserProfileEditableTileBannerImageButtonDefault, obj7);
-      items2[1] = metroImportDefault(EditableTileGroup.EditableTileGroup, obj6);
-      obj2.children = items2;
+      items2[1] = metroImportDefault(UserProfileEditableTileAvatarDecorationButtonDefault, obj7);
+      obj5.children = items2;
+      items1[1] = React5(EditableTileGroup.EditableTileGroup, obj5);
+      const obj8 = { heading: null, showNitroIcon: true, children: null };
+      const intl3 = util.intl;
+      obj8.heading = intl3.string(util.t.Zenogr);
+      const obj9 = { user: stateFromStores, disabled: editingDisabled };
+      obj8.children = metroImportDefault(UserProfileEditableTileBannerImageButtonDefault, obj9);
+      items1[2] = metroImportDefault(EditableTileGroup.EditableTileGroup, obj8);
+      obj2.children = items1;
       tmp6 = React5(View, obj2);
     }
   }

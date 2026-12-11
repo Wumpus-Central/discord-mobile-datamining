@@ -1,13 +1,13 @@
-// === Module 18017: SecureFramesPersistentCodesSetting ===
+// === Module 18062: SecureFramesPersistentCodesSetting ===
 
-// Module 18017 (SecureFramesPersistentCodesSetting)
+// Module 18062 (SecureFramesPersistentCodesSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import updatePersistentCodesEnabled from "updatePersistentCodesEnabled" /* 18018 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5429 */;
+import updatePersistentCodesEnabled from "updatePersistentCodesEnabled" /* 18063 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5463 */;
 
 require = fn;
-const SettingBuilders = fn(11818);
+const SettingBuilders = fn(11856);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
@@ -17,7 +17,7 @@ const toggle = SettingBuilders.createToggle({
     const intl = util.intl;
     return intl.string(util.t.opw5ls);
   },
-  parent: fn(8439).MobileUserSettings.DATA_AND_PRIVACY,
+  parent: fn(8475).MobileUserSettings.DATA_AND_PRIVACY,
   useValue: function useSecureFramesPersistentCodesValue() {
     items = [SecureFramesPersistedStore];
     return initialize.useStateFromStores(items, () => persistentCodesEnabled.getPersistentCodesEnabled());

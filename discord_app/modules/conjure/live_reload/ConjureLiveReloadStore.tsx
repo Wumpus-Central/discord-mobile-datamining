@@ -1,6 +1,6 @@
-// === Module 7826: ConjureLiveReloadStore ===
+// === Module 7861: ConjureLiveReloadStore ===
 
-// Module 7826 (ConjureLiveReloadStore)
+// Module 7861 (ConjureLiveReloadStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

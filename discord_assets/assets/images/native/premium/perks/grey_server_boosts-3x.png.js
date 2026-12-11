@@ -1,6 +1,6 @@
-// === Module 10346: ? ===
+// === Module 10382: ? ===
 
-// Module 10346
+// Module 10382
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/grey_server_boosts-3x.png.js");

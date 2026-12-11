@@ -1,10 +1,10 @@
-// === Module 9403: CirclePlayIcon ===
+// === Module 9439: CirclePlayIcon ===
 
-// Module 9403 (CirclePlayIcon)
+// Module 9439 (CirclePlayIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod9404 from "module_9404" /* 9404 */;
-import _mod9405 from "module_9405" /* 9405 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod9440 from "module_9440" /* 9440 */;
+import _mod9441 from "module_9441" /* 9441 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,8 +26,8 @@ export function CirclePlayIcon(color) {
   const merged = Object.assign(color, Object.assign({ style: 0, secondaryColor: 0, color: 0 }));
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod9404, color: secondaryColor, style }), ];
-  const obj3 = { source: _mod9405, color: INTERACTIVE_ICON_DEFAULT, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod9440, color: secondaryColor, style }), ];
+  const obj3 = { source: _mod9441, color: INTERACTIVE_ICON_DEFAULT, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };

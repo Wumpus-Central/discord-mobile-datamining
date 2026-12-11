@@ -1,6 +1,6 @@
-// === Module 15476: getSoundshareAnalyticsContext ===
+// === Module 15520: getSoundshareAnalyticsContext ===
 
-// Module 15476 (getSoundshareAnalyticsContext)
+// Module 15520 (getSoundshareAnalyticsContext)
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 
 const size = fn(2);

@@ -1,9 +1,9 @@
-// === Module 12163: AppLauncherContext ===
+// === Module 12206: AppLauncherContext ===
 
-// Module 12163 (AppLauncherContext)
+// Module 12206 (AppLauncherContext)
 import _mod1659 from "module_1659" /* 1659 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12164 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12165 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12207 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12208 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

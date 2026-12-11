@@ -1,12 +1,12 @@
-// === Module 13067: useIsPrimaryEntryPointDisabled ===
+// === Module 13110: useIsPrimaryEntryPointDisabled ===
 
-// Module 13067 (useIsPrimaryEntryPointDisabled)
+// Module 13110 (useIsPrimaryEntryPointDisabled)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import getPlatformDefault from "getPlatform" /* 12195 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12221 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12888 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 12967 */;
+import getPlatformDefault from "getPlatform" /* 12238 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12264 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12931 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 13010 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
 
 require = fn;

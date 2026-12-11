@@ -1,17 +1,17 @@
-// === Module 20138: MediaPlaybackPanelController ===
+// === Module 20186: MediaPlaybackPanelController ===
 
-// Module 20138 (MediaPlaybackPanelController)
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16430 */;
+// Module 20186 (MediaPlaybackPanelController)
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16472 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
-import VoicePanelStore from "VoicePanelStore" /* 7959 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import VoicePanelStore from "VoicePanelStore" /* 7995 */;
 
 const require = fn;
-const MediaPlaybackPanelModes = fn(16431).MediaPlaybackPanelModes;
-const ActivityPanelModes = fn(5401).ActivityPanelModes;
-const MorphablePanelModes = fn(11622).MorphablePanelModes;
+const MediaPlaybackPanelModes = fn(16473).MediaPlaybackPanelModes;
+const ActivityPanelModes = fn(5435).ActivityPanelModes;
+const MorphablePanelModes = fn(11660).MorphablePanelModes;
 const jsx = fn(21).jsx;
 let closure_12 = { code: "(function MediaPlaybackPanelControllerTsx1(){let[mode,MediaPlaybackPanelModes,MorphablePanelModes]=this.__closure;switch(mode.get()){case MediaPlaybackPanelModes.PIP:{return MorphablePanelModes.PIP;}default:{return MorphablePanelModes.UNDEFINED;}}})" };
 const size = fn(2);

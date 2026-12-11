@@ -1,19 +1,19 @@
-// === Module 18109: DevWidget ===
+// === Module 18154: DevWidget ===
 
-// Module 18109 (DevWidget)
+// Module 18154 (DevWidget)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import springPresets from "springPresets" /* 5742 */;
-import Pressables from "Pressables" /* 6826 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11652 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12943 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17670 */;
-import VEVOODefault from "VEVOO" /* 18110 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import springPresets from "springPresets" /* 5776 */;
+import Pressables from "Pressables" /* 6860 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11690 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12986 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17715 */;
+import VEVOODefault from "VEVOO" /* 18155 */;
 import noop from "module_19" /* 19 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9690 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9725 */;
 
 const require = globalThis.__r;
 const _modDef1659 = _mod1659;
@@ -149,7 +149,7 @@ function DraggableContainer(arg0) {
 const DEV_WIDGET_SIZE = fn(573).DEV_WIDGET_SIZE;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { widgetContainer: { position: "absolute" }, widget: null };
 let size = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, justifyContent: "center", alignItems: "center", height: DEV_WIDGET_SIZE, width: DEV_WIDGET_SIZE, borderRadius: nativeDefault.radii.xl };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_MOBILE_NAVIGATOR_X);

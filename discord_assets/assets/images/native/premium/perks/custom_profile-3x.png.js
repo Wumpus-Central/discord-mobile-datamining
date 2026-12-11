@@ -1,6 +1,6 @@
-// === Module 10328: ? ===
+// === Module 10364: ? ===
 
-// Module 10328
+// Module 10364
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/custom_profile-3x.png.js");

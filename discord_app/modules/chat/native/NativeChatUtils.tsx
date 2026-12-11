@@ -1,11 +1,11 @@
-// === Module 11511: NativeChatUtils ===
+// === Module 11549: NativeChatUtils ===
 
-// Module 11511 (NativeChatUtils)
+// Module 11549 (NativeChatUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NativeChatModuleDefault from "NativeChatModule" /* 8628 */;
-import ChatNativeComponent from "ChatNativeComponent" /* 11512 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11513 */;
+import NativeChatModuleDefault from "NativeChatModule" /* 8664 */;
+import ChatNativeComponent from "ChatNativeComponent" /* 11550 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11551 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

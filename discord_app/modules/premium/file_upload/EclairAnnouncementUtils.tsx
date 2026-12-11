@@ -1,13 +1,13 @@
-// === Module 19833: EclairAnnouncementUtils ===
+// === Module 19880: EclairAnnouncementUtils ===
 
-// Module 19833 (EclairAnnouncementUtils)
+// Module 19880 (EclairAnnouncementUtils)
 import util from "util" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef3013 from "module_3013" /* 3013 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5235 */;
-import FileSizeUtils from "FileSizeUtils" /* 5884 */;
-import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 19834 */;
+import _modDef3015 from "module_3015" /* 3015 */;
+import dismissible_content from "dismissible_content" /* 5070 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5269 */;
+import FileSizeUtils from "FileSizeUtils" /* 5918 */;
+import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 19881 */;
 import size from "module_2" /* 2 */;
 
 const MAX_ECLAIR_SIZE = PremiumConstants.MAX_ECLAIR_SIZE;
@@ -22,18 +22,18 @@ export function getEclairAnnouncementCopy(SUBSCRIBER) {
     const obj2 = { title: null, body: null };
     const intl3 = util.intl;
     const obj3 = { maxSize: formatSizeResult };
-    obj2.title = intl3.formatToPlainString(_modDef3013.BZm6pe, obj3);
+    obj2.title = intl3.formatToPlainString(_modDef3015.BZm6pe, obj3);
     const intl4 = util.intl;
     const obj4 = { maxSize: formatSizeResult };
-    obj2.body = intl4.formatToPlainString(_modDef3013.IEqWmf, obj4);
+    obj2.body = intl4.formatToPlainString(_modDef3015.IEqWmf, obj4);
     let obj5 = obj2;
   } else {
     obj5 = { title: null, body: null };
     const intl = util.intl;
-    obj5.title = intl.string(_modDef3013.p7a7oc);
+    obj5.title = intl.string(_modDef3015.p7a7oc);
     const intl2 = util.intl;
     const obj6 = { maxSize: formatSizeResult };
-    obj5.body = intl2.formatToPlainString(_modDef3013.Z8GK4c, obj6);
+    obj5.body = intl2.formatToPlainString(_modDef3015.Z8GK4c, obj6);
   }
   return obj5;
 }

@@ -1,6 +1,6 @@
-// === Module 11965: ? ===
+// === Module 12008: ? ===
 
-// Module 11965
+// Module 12008
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/plant_dead.png.js");

@@ -1,14 +1,14 @@
-// === Module 13278: SearchGuildChannelTabStore ===
+// === Module 13321: SearchGuildChannelTabStore ===
 
-// Module 13278 (SearchGuildChannelTabStore)
+// Module 13321 (SearchGuildChannelTabStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6067 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6592 */;
-import GuildChannelStore from "GuildChannelStore" /* 5134 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6101 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6626 */;
+import GuildChannelStore from "GuildChannelStore" /* 5168 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
 import size from "module_2" /* 2 */;
 
 const AutocompleteUtilsDefault = AutocompleteUtils;

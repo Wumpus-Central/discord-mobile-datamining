@@ -1,8 +1,8 @@
-// === Module 12552: getInlineForwardOptions ===
+// === Module 12595: getInlineForwardOptions ===
 
-// Module 12552 (getInlineForwardOptions)
+// Module 12595 (getInlineForwardOptions)
 import Constants from "Constants" /* 1071 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5817 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5851 */;
 import size from "module_2" /* 2 */;
 
 const MessageReferenceTypes = Constants.MessageReferenceTypes;

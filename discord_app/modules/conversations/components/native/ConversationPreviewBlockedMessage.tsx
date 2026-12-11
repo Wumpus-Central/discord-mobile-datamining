@@ -1,12 +1,12 @@
-// === Module 11936: ConversationPreviewBlockedMessage ===
+// === Module 11979: ConversationPreviewBlockedMessage ===
 
-// Module 11936 (ConversationPreviewBlockedMessage)
+// Module 11979 (ConversationPreviewBlockedMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import EyeSlashIcon2 from "EyeSlashIcon" /* 6944 */;
-import DenyIcon from "DenyIcon" /* 11700 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import EyeSlashIcon2 from "EyeSlashIcon" /* 6978 */;
+import DenyIcon from "DenyIcon" /* 11738 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

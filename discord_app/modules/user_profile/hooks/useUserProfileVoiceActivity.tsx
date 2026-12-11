@@ -1,9 +1,9 @@
-// === Module 15763: useUserProfileVoiceActivity ===
+// === Module 15805: useUserProfileVoiceActivity ===
 
-// Module 15763 (useUserProfileVoiceActivity)
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9322 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+// Module 15805 (useUserProfileVoiceActivity)
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9358 */;
+import PresenceStore from "PresenceStore" /* 5620 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
 
 const require = fn;
 const size = fn(2);
@@ -12,7 +12,7 @@ const result = size.fileFinishedImporting("modules/user_profile/hooks/useUserPro
 export default function useUserProfileVoiceActivity(guildId) {
   const userId = guildId.userId;
   let id;
-  const tmp2 = id(10581)({ userId, guildId: guildId.guildId });
+  const tmp2 = id(10617)({ userId, guildId: guildId.guildId });
   const voiceChannel = tmp2.voiceChannel;
   id = undefined;
   if (voiceChannel != null) {

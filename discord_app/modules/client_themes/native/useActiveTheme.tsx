@@ -1,10 +1,10 @@
-// === Module 9055: useActiveTheme ===
+// === Module 9091: useActiveTheme ===
 
-// Module 9055 (useActiveTheme)
+// Module 9091 (useActiveTheme)
 import initialize from "initialize" /* 504 */;
-import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5378 */;
+import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5412 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5228 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5262 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
 
 require = fn;

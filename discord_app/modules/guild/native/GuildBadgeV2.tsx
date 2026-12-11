@@ -1,18 +1,18 @@
-// === Module 9342: GuildBadgeV2 ===
+// === Module 9378: GuildBadgeV2 ===
 
-// Module 9342 (GuildBadgeV2)
+// Module 9378 (GuildBadgeV2)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import shared from "shared" /* 5211 */;
-import GuildTraits from "GuildTraits" /* 9340 */;
-import BadgeCategory from "BadgeCategory" /* 9341 */;
-import ExperimentalWebBadgeIcon from "ExperimentalWebBadgeIcon" /* 9343 */;
-import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9346 */;
+import shared from "shared" /* 5245 */;
+import GuildTraits from "GuildTraits" /* 9376 */;
+import BadgeCategory from "BadgeCategory" /* 9377 */;
+import ExperimentalWebBadgeIcon from "ExperimentalWebBadgeIcon" /* 9379 */;
+import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9382 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_4 = createStyles.createStyles({ icon: { marginRight: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild/native/GuildBadgeV2.tsx");

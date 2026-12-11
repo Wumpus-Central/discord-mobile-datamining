@@ -1,6 +1,6 @@
-// === Module 16425: NativeAppLifecycleModule ===
+// === Module 16467: NativeAppLifecycleModule ===
 
-// Module 16425 (NativeAppLifecycleModule)
+// Module 16467 (NativeAppLifecycleModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

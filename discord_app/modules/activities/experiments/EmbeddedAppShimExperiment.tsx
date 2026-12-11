@@ -1,6 +1,6 @@
-// === Module 13824: EmbeddedAppShimExperiment ===
+// === Module 13864: EmbeddedAppShimExperiment ===
 
-// Module 13824 (EmbeddedAppShimExperiment)
+// Module 13864 (EmbeddedAppShimExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

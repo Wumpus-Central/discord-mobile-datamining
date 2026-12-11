@@ -1,9 +1,9 @@
-// === Module 7824: ConjureDebugLogStore ===
+// === Module 7859: ConjureDebugLogStore ===
 
-// Module 7824 (ConjureDebugLogStore)
+// Module 7859 (ConjureDebugLogStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureSequencedBuffer from "ConjureSequencedBuffer" /* 7825 */;
+import ConjureSequencedBuffer from "ConjureSequencedBuffer" /* 7860 */;
 
 require = fn;
 function logSeq(log) {

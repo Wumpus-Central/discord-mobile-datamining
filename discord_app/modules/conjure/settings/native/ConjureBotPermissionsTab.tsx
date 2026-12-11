@@ -1,8 +1,8 @@
-// === Module 19059: ConjureBotPermissionsTab ===
+// === Module 19105: ConjureBotPermissionsTab ===
 
-// Module 19059 (ConjureBotPermissionsTab)
+// Module 19105 (ConjureBotPermissionsTab)
 import nativeDefault from "native" /* 575 */;
-import _modDef4345 from "module_4345" /* 4345 */;
+import _modDef4379 from "module_4379" /* 4379 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -11,7 +11,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 const obj2 = { container: { gap: nativeDefault.space.PX_12 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -24,7 +24,7 @@ export default function ConjureBotPermissionsTab(permissions) {
   ({ serverName, failed } = permissions);
   let obj = { style: closure_6().container, children: null };
   let intl = canChange(1113).intl;
-  const tmp7 = _modDef4345;
+  const tmp7 = _modDef4379;
   if (canChange) {
     let SbFbob = tmp7.SbFbob;
     let tmp9 = importDefault;
@@ -32,12 +32,12 @@ export default function ConjureBotPermissionsTab(permissions) {
     SbFbob = tmp7["4gdNQL"];
     tmp9 = importDefault;
   }
-  items = [closure_4(canChange(5725).Text, { variant: "body-sm/normal", color: "text-subtle", children: intl.formatToPlainString(SbFbob, { server: serverName }) }), , ];
+  items = [closure_4(canChange(5759).Text, { variant: "body-sm/normal", color: "text-subtle", children: intl.formatToPlainString(SbFbob, { server: serverName }) }), , ];
   if (0 === settings.length) {
     const obj3 = { variant: "body-sm/normal", color: "text-muted", children: null };
     let intl2 = canChange(1113).intl;
-    obj3.children = intl2.string(tmp9(4345)["5z/H7v"]);
-    let tmp3Result = closure_4(canChange(5725).Text, obj3);
+    obj3.children = intl2.string(tmp9(4379)["5z/H7v"]);
+    let tmp3Result = closure_4(canChange(5759).Text, obj3);
   } else {
     const obj4 = {
       hasIcons: false,
@@ -67,19 +67,19 @@ export default function ConjureBotPermissionsTab(permissions) {
           if (!label.allowed) {
             if (label.everyoneHas) {
               const intl3 = intl(prop[6]).intl;
-              let stringResult = intl3.string(require("module_4345")["qJ/3eC"]);
+              let stringResult = intl3.string(require("module_4379")["qJ/3eC"]);
             }
           }
           let stringResult1;
           if (!label.requested) {
             intl = intl(prop[6]).intl;
-            prop = require("module_4345")["Y1cUP+"];
+            prop = require("module_4379")["Y1cUP+"];
             stringResult1 = intl.string(prop);
           }
           stringResult = stringResult1;
         })
     };
-    tmp3Result = closure_4(canChange(6908).TableRowGroup, obj4);
+    tmp3Result = closure_4(canChange(6942).TableRowGroup, obj4);
   }
   items[1] = tmp3Result;
   let tmp3Result2 = null;
@@ -87,8 +87,8 @@ export default function ConjureBotPermissionsTab(permissions) {
     const obj5 = { accessibilityRole: "alert", children: null };
     const obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };
     let intl3 = canChange(1113).intl;
-    obj6.children = intl3.string(tmp9(4345)["e/Ront"]);
-    obj5.children = closure_4(canChange(5725).Text, obj6);
+    obj6.children = intl3.string(tmp9(4379)["e/Ront"]);
+    obj5.children = closure_4(canChange(5759).Text, obj6);
     tmp3Result2 = closure_4(View, obj5);
   }
   items[2] = tmp3Result2;

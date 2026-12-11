@@ -1,23 +1,23 @@
-// === Module 18568: GuildsBarGuildJoinRequestBadge ===
+// === Module 18613: GuildsBarGuildJoinRequestBadge ===
 
-// Module 18568 (GuildsBarGuildJoinRequestBadge)
+// Module 18613 (GuildsBarGuildJoinRequestBadge)
 import nativeDefault from "native" /* 575 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5239 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import _modDef13197 from "module_13197" /* 13197 */;
-import _modDef18569 from "module_18569" /* 18569 */;
-import _modDef18570 from "module_18570" /* 18570 */;
-import _modDef18571 from "module_18571" /* 18571 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5273 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import _modDef13240 from "module_13240" /* 13240 */;
+import _modDef18614 from "module_18614" /* 18614 */;
+import _modDef18615 from "module_18615" /* 18615 */;
+import _modDef18616 from "module_18616" /* 18616 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { badgeImageContainer: null, badgeImage: null };
 let size = { position: "absolute", bottom: -3, right: -3, height: 22, width: 22, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderWidth: 3, borderRadius: 11, justifyContent: "center", alignItems: "center", overflow: "hidden" };
 obj2.badgeImageContainer = size;
-const size1 = { height: 16, width: 16, opacity: fn(6066).DARK_1_LIGHT_08 };
+const size1 = { height: 16, width: 16, opacity: fn(6100).DARK_1_LIGHT_08 };
 obj2.badgeImage = size1;
 let closure_5 = createStyles.createStyles(obj2);
 size = fn(2);
@@ -27,15 +27,15 @@ export default function GuildsBarGuildJoinRequestBadge(joinRequestState) {
   joinRequestState = joinRequestState.joinRequestState;
   const tmp = closure_5();
   if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.REJECTED === joinRequestState) {
-    let tmp4 = _modDef18569;
+    let tmp4 = _modDef18614;
   } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.SUBMITTED === joinRequestState) {
-    tmp4 = _modDef18570;
+    tmp4 = _modDef18615;
   } else if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.STARTED === joinRequestState) {
-    tmp4 = _modDef18571;
+    tmp4 = _modDef18616;
   } else {
     tmp4 = null;
     if (MemberVerificationTypes.GuildJoinRequestApplicationStatuses.APPROVED === joinRequestState) {
-      tmp4 = _modDef13197;
+      tmp4 = _modDef13240;
     }
   }
   let tmp9 = null;

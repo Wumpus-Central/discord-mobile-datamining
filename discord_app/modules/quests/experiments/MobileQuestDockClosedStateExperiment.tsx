@@ -1,6 +1,6 @@
-// === Module 17143: MobileQuestDockClosedStateExperiment ===
+// === Module 17188: MobileQuestDockClosedStateExperiment ===
 
-// Module 17143 (MobileQuestDockClosedStateExperiment)
+// Module 17188 (MobileQuestDockClosedStateExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

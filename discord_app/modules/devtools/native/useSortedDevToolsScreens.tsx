@@ -1,11 +1,11 @@
-// === Module 17865: useSortedDevToolsScreens ===
+// === Module 17910: useSortedDevToolsScreens ===
 
-// Module 17865 (useSortedDevToolsScreens)
+// Module 17910 (useSortedDevToolsScreens)
 import initialize from "initialize" /* 504 */;
-import DevToolsActionCreators from "DevToolsActionCreators" /* 17669 */;
-import DevToolsScreens from "DevToolsScreens" /* 17673 */;
+import DevToolsActionCreators from "DevToolsActionCreators" /* 17714 */;
+import DevToolsScreens from "DevToolsScreens" /* 17718 */;
 import _slicedToArray from "module_32" /* 32 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9690 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9725 */;
 
 require = fn;
 function getSortedDevToolsScreens() {

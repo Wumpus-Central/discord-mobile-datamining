@@ -1,11 +1,11 @@
-// === Module 11776: VoiceChannelStartTimeStore ===
+// === Module 11814: VoiceChannelStartTimeStore ===
 
-// Module 11776 (VoiceChannelStartTimeStore)
+// Module 11814 (VoiceChannelStartTimeStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
 
 require = fn;
 function _toTimestampMs(arg0) {

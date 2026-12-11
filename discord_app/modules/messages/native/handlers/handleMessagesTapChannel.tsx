@@ -1,11 +1,11 @@
-// === Module 11876: handleMessagesTapChannel ===
+// === Module 11919: handleMessagesTapChannel ===
 
-// Module 11876 (handleMessagesTapChannel)
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8959 */;
+// Module 11919 (handleMessagesTapChannel)
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8995 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 
 const require = fn;
 function maybeStartLurking() {
@@ -336,8 +336,8 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
     }
   }
 };
-const isGuildVocalChannelType = fn(5057).isGuildVocalChannelType;
-const isGuildLurker = fn(5071).isGuildLurker;
+const isGuildVocalChannelType = fn(5091).isGuildVocalChannelType;
+const isGuildLurker = fn(5105).isGuildLurker;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, LinkingTypes: closure_11, Permissions: closure_12, Routes: map1 } = Constants);
 const size = fn(2);

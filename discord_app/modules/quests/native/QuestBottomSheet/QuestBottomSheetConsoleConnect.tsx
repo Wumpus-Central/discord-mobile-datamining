@@ -1,22 +1,22 @@
-// === Module 17210: QuestBottomSheetConsoleConnect ===
+// === Module 17255: QuestBottomSheetConsoleConnect ===
 
-// Module 17210 (QuestBottomSheetConsoleConnect)
+// Module 17255 (QuestBottomSheetConsoleConnect)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import AdCreativeType from "AdCreativeType" /* 6076 */;
-import TableRow from "TableRow" /* 6817 */;
-import TableRowGroup from "TableRowGroup" /* 6908 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7869 */;
-import openUserSettings from "openUserSettings" /* 8227 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9383 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9541 */;
-import captureAdUserAction from "captureAdUserAction" /* 9688 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9700 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9789 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9825 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import QuestTypes from "QuestTypes" /* 6106 */;
+import AdCreativeType from "AdCreativeType" /* 6110 */;
+import TableRow from "TableRow" /* 6851 */;
+import TableRowGroup from "TableRowGroup" /* 6942 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7905 */;
+import openUserSettings from "openUserSettings" /* 8263 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9419 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9576 */;
+import captureAdUserAction from "captureAdUserAction" /* 9723 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9735 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9824 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9860 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -75,7 +75,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs, Fragment } = jsxProd);
 const PLATFORM_XBOX = nativeDefault.unsafe_rawColors.PLATFORM_XBOX;
 const PLATFORM_PLAYSTATION = nativeDefault.unsafe_rawColors.PLATFORM_PLAYSTATION;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { platformButtonsContainer: { display: "flex", flexDirection: "row", gap: nativeDefault.space.PX_16, justifyContent: "space-between" }, platformButton: { flex: 1, display: "flex", justifyContent: "center", alignItems: "center" } };
 const styles = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -85,13 +85,13 @@ export default function QuestBottomSheetConsoleConnect(quest) {
   quest = quest.quest;
   ({ step: importDefault, sourceQuestContent: dependencyMap } = quest);
   function openQuestBottomSheet() {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17168, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, initialStep, sourceQuestContent });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17213, dependencyMap.paths), "QuestBottomSheet", { questId: quest.id, initialStep, sourceQuestContent });
   }
-  const xboxAndPlaystationAccounts = quest(9683).useConnectedAccounts().xboxAndPlaystationAccounts;
-  let obj = quest(9683);
-  closure_4 = quest(9823).useGetQuestImpressionId();
+  const xboxAndPlaystationAccounts = quest(9718).useConnectedAccounts().xboxAndPlaystationAccounts;
+  let obj = quest(9718);
+  closure_4 = quest(9858).useGetQuestImpressionId();
   items = [quest, xboxAndPlaystationAccounts];
-  let obj2 = quest(9823);
+  let obj2 = quest(9858);
   return closure_6(NonInlineConsoleConnection, {
     consoles: xboxAndPlaystationAccounts.useMemo(() => QuestPlatformUtils.supportedConsoles(quest).map((type) => {
       closure_0 = type;

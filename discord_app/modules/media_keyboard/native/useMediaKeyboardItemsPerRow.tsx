@@ -1,7 +1,7 @@
-// === Module 11433: useMediaKeyboardItemsPerRow ===
+// === Module 11471: useMediaKeyboardItemsPerRow ===
 
-// Module 11433 (useMediaKeyboardItemsPerRow)
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5383 */;
+// Module 11471 (useMediaKeyboardItemsPerRow)
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5417 */;
 import noop from "module_19" /* 19 */;
 
 const useWindowSizeClassifierDefault = useWindowSizeClassifier;

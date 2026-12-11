@@ -1,7 +1,7 @@
-// === Module 16287: updateSaturation ===
+// === Module 16329: updateSaturation ===
 
-// Module 16287 (updateSaturation)
-import NativeThemeModuleDefault from "NativeThemeModule" /* 16288 */;
+// Module 16329 (updateSaturation)
+import NativeThemeModuleDefault from "NativeThemeModule" /* 16330 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/themes/native/updateSaturation.tsx");

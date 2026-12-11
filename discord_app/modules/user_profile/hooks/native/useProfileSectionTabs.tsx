@@ -1,10 +1,10 @@
-// === Module 15852: useProfileSectionTabs ===
+// === Module 15894: useProfileSectionTabs ===
 
-// Module 15852 (useProfileSectionTabs)
+// Module 15894 (useProfileSectionTabs)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const UserProfileSections = fn(8738).UserProfileSections;
+const UserProfileSections = fn(8774).UserProfileSections;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/hooks/native/useProfileSectionTabs.tsx");
 

@@ -1,6 +1,6 @@
-// === Module 18632: NPSSurveyInviteStore ===
+// === Module 18677: NPSSurveyInviteStore ===
 
-// Module 18632 (NPSSurveyInviteStore)
+// Module 18677 (NPSSurveyInviteStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

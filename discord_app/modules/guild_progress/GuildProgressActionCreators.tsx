@@ -1,6 +1,6 @@
-// === Module 13424: GuildProgressActionCreators ===
+// === Module 13467: GuildProgressActionCreators ===
 
-// Module 13424 (GuildProgressActionCreators)
+// Module 13467 (GuildProgressActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

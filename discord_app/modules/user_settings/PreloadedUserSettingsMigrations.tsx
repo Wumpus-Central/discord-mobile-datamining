@@ -1,16 +1,16 @@
-// === Module 16306: PreloadedUserSettingsMigrations ===
+// === Module 16348: PreloadedUserSettingsMigrations ===
 
-// Module 16306 (PreloadedUserSettingsMigrations)
+// Module 16348 (PreloadedUserSettingsMigrations)
 import initializeDefault from "initialize" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5035 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import HotspotStore2 from "HotspotStore" /* 7684 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8267 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5069 */;
+import dismissible_content from "dismissible_content" /* 5070 */;
+import HotspotStore2 from "HotspotStore" /* 7718 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8303 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 
 require = fn;
 function migrateHotspotLocation(userContent, HUB_LINK_CHANNEL_NOTICE, CHANNEL_NOTICE_HUBLINK) {

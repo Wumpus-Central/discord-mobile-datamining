@@ -1,37 +1,37 @@
-// === Module 12883: createAppMessageEmbed ===
+// === Module 12926: createAppMessageEmbed ===
 
-// Module 12883 (createAppMessageEmbed)
+// Module 12926 (createAppMessageEmbed)
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import ChatInputUtils from "ChatInputUtils" /* 5790 */;
-import ToastUtils from "ToastUtils" /* 5915 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7628 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import ClipboardUtils from "ClipboardUtils" /* 7661 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7759 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8399 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12192 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12193 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12202 */;
-import ApplicationUtils from "ApplicationUtils" /* 12336 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12885 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12886 */;
-import getPlayInContext from "getPlayInContext" /* 12887 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12889 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 12890 */;
+import ChatInputUtils from "ChatInputUtils" /* 5824 */;
+import ToastUtils from "ToastUtils" /* 5949 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7662 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import ClipboardUtils from "ClipboardUtils" /* 7695 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7793 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8305 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8435 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12235 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12236 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12245 */;
+import ApplicationUtils from "ApplicationUtils" /* 12379 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12928 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12929 */;
+import getPlayInContext from "getPlayInContext" /* 12930 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12932 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 12933 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7760 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7794 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 
 require = fn;
-const FetchState = fn(7760).FetchState;
+const FetchState = fn(7794).FetchState;
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const CodedLinkExtendedType = fn(12884).CodedLinkExtendedType;
+const CodedLinkExtendedType = fn(12927).CodedLinkExtendedType;
 let closure_10 = ["embedded_cover"];
 let c11 = 512;
 const size = fn(2);

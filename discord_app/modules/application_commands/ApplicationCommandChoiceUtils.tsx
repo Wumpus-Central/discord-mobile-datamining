@@ -1,9 +1,9 @@
-// === Module 11200: ApplicationCommandChoiceUtils ===
+// === Module 11238: ApplicationCommandChoiceUtils ===
 
-// Module 11200 (ApplicationCommandChoiceUtils)
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8260 */;
+// Module 11238 (ApplicationCommandChoiceUtils)
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8296 */;
 
-const ApplicationCommandConstants = fn(6690);
+const ApplicationCommandConstants = fn(6724);
 ({ FALSE_OPTION_NAME: closure_1, TRUE_OPTION_NAME: c2 } = ApplicationCommandConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandChoiceUtils.tsx");

@@ -1,6 +1,6 @@
-// === Module 18650: ManageAccountsConstants ===
+// === Module 18695: ManageAccountsConstants ===
 
-// Module 18650 (ManageAccountsConstants)
+// Module 18695 (ManageAccountsConstants)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

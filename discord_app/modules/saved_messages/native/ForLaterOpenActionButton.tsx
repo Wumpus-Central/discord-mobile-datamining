@@ -1,17 +1,17 @@
-// === Module 18765: ForLaterOpenActionButton ===
+// === Module 18811: ForLaterOpenActionButton ===
 
-// Module 18765 (ForLaterOpenActionButton)
+// Module 18811 (ForLaterOpenActionButton)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5716 */;
-import ButtonHooks from "ButtonHooks" /* 5745 */;
-import ClockIcon from "ClockIcon" /* 5943 */;
-import useThemeDefault from "useTheme" /* 6013 */;
-import ClipViewDefault from "ClipView" /* 8790 */;
-import showForLaterModal from "showForLaterModal" /* 11536 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11537 */;
-import BookmarkIcon2 from "BookmarkIcon" /* 11549 */;
+import useToken from "useToken" /* 5750 */;
+import ButtonHooks from "ButtonHooks" /* 5779 */;
+import ClockIcon from "ClockIcon" /* 5977 */;
+import useThemeDefault from "useTheme" /* 6047 */;
+import ClipViewDefault from "ClipView" /* 8826 */;
+import showForLaterModal from "showForLaterModal" /* 11574 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11575 */;
+import BookmarkIcon2 from "BookmarkIcon" /* 11587 */;
 import noop from "module_19" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11541 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11579 */;
 
 require = fn;
 function BadgedIcon(arg0) {
@@ -51,10 +51,10 @@ function BadgedIcon(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const point = { shape: fn(8790).CutoutShape.Circle, x: fn(14553).ICON_SIZE.sm - 7, y: fn(14553).ICON_SIZE.sm - 8, size: 10 };
-const createStyles = fn(5204);
+const point = { shape: fn(8826).CutoutShape.Circle, x: fn(14597).ICON_SIZE.sm - 7, y: fn(14597).ICON_SIZE.sm - 8, size: 10 };
+const createStyles = fn(5238);
 let obj = { container: { aspectRatio: 1, alignItems: "center", justifyContent: "center", position: "relative" }, iconAnchor: null, dot: null };
-let size = { width: fn(14553).ICON_SIZE.sm, height: fn(14553).ICON_SIZE.sm, position: "relative" };
+let size = { width: fn(14597).ICON_SIZE.sm, height: fn(14597).ICON_SIZE.sm, position: "relative" };
 obj.iconAnchor = size;
 const size1 = { position: "absolute", height: 6.5, width: 6.5, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_NOTIFICATION, borderRadius: nativeDefault.radii.lg, right: -2, bottom: -0.5 };
 obj.dot = size1;
@@ -65,7 +65,7 @@ const result = size.fileFinishedImporting("modules/saved_messages/native/ForLate
 export default function ForLaterActionButton(ref) {
   const type = ref.type;
   const onOpen = ref.onOpen;
-  const tmp3 = type === type(11537).SavedMessageSortTypes.REMINDER;
+  const tmp3 = type === type(11575).SavedMessageSortTypes.REMINDER;
   dependencyMap = tmp3;
   items = [SavedMessagesStore];
   const items1 = [tmp3];
@@ -93,6 +93,6 @@ export default function ForLaterActionButton(ref) {
   }
   const obj3 = { ref: ref.ref, children: null };
   const obj = type(504);
-  obj3.children = closure_6(type(8059).IconButton, { variant: "tertiary", size: "sm", icon: closure_6(BadgedIcon, { type, showRedDot: stateFromStores > 0 }), onPress: callback, accessibilityLabel: combined, maxFontSizeMultiplier: 2 });
+  obj3.children = closure_6(type(8095).IconButton, { variant: "tertiary", size: "sm", icon: closure_6(BadgedIcon, { type, showRedDot: stateFromStores > 0 }), onPress: callback, accessibilityLabel: combined, maxFontSizeMultiplier: 2 });
   return closure_6(View, obj3);
 };

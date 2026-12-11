@@ -1,9 +1,9 @@
-// === Module 12213: confirmActivityLaunchChecks ===
+// === Module 12256: confirmActivityLaunchChecks ===
 
-// Module 12213 (confirmActivityLaunchChecks)
+// Module 12256 (confirmActivityLaunchChecks)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
 
 const require = fn;
 function getOrFetchApplicationForLaunch() {
@@ -69,20 +69,20 @@ let closure_9 = async function _confirmActivityChange(arg0) {
         if (value != null) {
           _location = value.location;
         }
-        channel = channel.getChannel(closure_1_0(5125).getEmbeddedActivityLocationChannelId(_location));
+        channel = channel.getChannel(closure_1_0(5159).getEmbeddedActivityLocationChannelId(_location));
         if (null != value) {
           if (null != channel) {
             if (dependencyMap != null) {
               dependencyMap();
             }
-            shouldClosePopout(12215)(tmp, channel, () => {
+            shouldClosePopout(12258)(tmp, channel, () => {
               const result = closure_0(c2[10]).leaveEmbeddedActivity({ location: value.location, applicationId: closure_2_0.id, shouldClosePopout });
               closure_0(true);
             }, () => closure_0(false));
           }
         }
         fn(true);
-        const obj2 = closure_1_0(5125);
+        const obj2 = closure_1_0(5159);
       });
       return {
         value: new Promise((fn) => {
@@ -94,20 +94,20 @@ let closure_9 = async function _confirmActivityChange(arg0) {
               if (value != null) {
                 _location = value.location;
               }
-              channel = channel.getChannel(closure_1_0(5125).getEmbeddedActivityLocationChannelId(_location));
+              channel = channel.getChannel(closure_1_0(5159).getEmbeddedActivityLocationChannelId(_location));
               if (null != value) {
                 if (null != channel) {
                   if (dependencyMap != null) {
                     dependencyMap();
                   }
-                  shouldClosePopout(12215)(tmp, channel, () => {
+                  shouldClosePopout(12258)(tmp, channel, () => {
                     const result = closure_0(c2[10]).leaveEmbeddedActivity({ location: value.location, applicationId: closure_2_0.id, shouldClosePopout });
                     closure_0(true);
                   }, () => closure_0(false));
                 }
               }
               fn(true);
-              const obj2 = closure_1_0(5125);
+              const obj2 = closure_1_0(5159);
             }),
         done: false
       };

@@ -1,17 +1,17 @@
-// === Module 20057: VoicePanelVoiceChannelApp ===
+// === Module 20104: VoicePanelVoiceChannelApp ===
 
-// Module 20057 (VoicePanelVoiceChannelApp)
+// Module 20104 (VoicePanelVoiceChannelApp)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import useSystemKeyboardHeightDefault from "useSystemKeyboardHeight" /* 2027 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18759 */;
-import useControlsLockDefault from "useControlsLock" /* 19993 */;
-import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 20017 */;
-import VoiceChannelAppSurfaceDefault from "VoiceChannelAppSurface" /* 20059 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18805 */;
+import useControlsLockDefault from "useControlsLock" /* 20040 */;
+import useVoiceChannelAppSurface from "useVoiceChannelAppSurface" /* 20064 */;
+import VoiceChannelAppSurfaceDefault from "VoiceChannelAppSurface" /* 20106 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import VoicePanelStore from "VoicePanelStore" /* 7959 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import VoicePanelStore from "VoicePanelStore" /* 7995 */;
 
 require = fn;
 function VoiceChannelAppLayer(applicationId) {
@@ -103,9 +103,9 @@ function VoicePanelVoiceChannelAppForChannel(channel) {
   }
   return tmp5;
 }
-const VoicePanelControlsModes = fn(11619).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11657).VoicePanelControlsModes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { layer: null };
 let obj3 = {};
 const merged = Object.assign(fn(17).StyleSheet.absoluteFillObject);

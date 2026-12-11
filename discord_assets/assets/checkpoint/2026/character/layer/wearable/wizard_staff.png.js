@@ -1,6 +1,6 @@
-// === Module 6452: ? ===
+// === Module 6486: ? ===
 
-// Module 6452
+// Module 6486
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/wearable/wizard_staff.png.js");

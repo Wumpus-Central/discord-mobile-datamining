@@ -1,19 +1,19 @@
-// === Module 14945: UserProfileWidgetDraggableCard ===
+// === Module 14988: UserProfileWidgetDraggableCard ===
 
-// Module 14945 (UserProfileWidgetDraggableCard)
+// Module 14988 (UserProfileWidgetDraggableCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import Card from "Card" /* 6819 */;
-import DragHandle from "DragHandle" /* 6821 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import useSortable from "useSortable" /* 14946 */;
+import Card from "Card" /* 6853 */;
+import DragHandle from "DragHandle" /* 6855 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import useSortable from "useSortable" /* 14989 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { handleCard: { flexDirection: "row", alignItems: "stretch", overflow: "hidden" }, dragHandleWrapper: { flexDirection: "row", alignItems: "stretch", flexGrow: 0, flexShrink: 1 }, dragHandle: { minWidth: 40, height: "100%" }, handleCardContent: { flexGrow: 0, flexShrink: 1, flexBasis: "100%", padding: nativeDefault.space.PX_16, paddingStart: nativeDefault.space.PX_4 } };
 let closure_6 = createStyles.createStyles(obj);
 const memoResult = noop.memo(function UserProfileWidgetDraggableCardBase(isPreview) {
@@ -21,7 +21,8 @@ const memoResult = noop.memo(function UserProfileWidgetDraggableCardBase(isPrevi
   if (flag === undefined) {
     flag = false;
   }
-  const obj = { onLayout: isPreview.onLayout, draggable: true, radius: 12, variant: null, shadow: null, style: null, children: null };
+  ({ onLayout, disabled, accessibilityHint, accessibilityActions, onAccessibilityAction } = isPreview);
+  const obj = { onLayout, disabled, accessibilityHint, accessibilityActions, onAccessibilityAction, draggable: true, radius: 12, variant: null, shadow: null, style: null, children: null };
   let str = "primary";
   if (flag) {
     str = "surface-highest";
@@ -62,7 +63,7 @@ export default noop.memo(function UserProfileWidgetDraggableCard(isPreview) {
   if (flag === undefined) {
     flag = false;
   }
-  const sortable = useSortable.useSortable(id);
+  const sortable = useSortable.useSortable(id, isPreview.accessibilityLabel);
   const obj2 = {};
   const merged = Object.assign(sortable.animatedWrapperProps);
   const obj3 = { isPreview: flag };

@@ -1,11 +1,11 @@
-// === Module 12318: ModalStepIndicator ===
+// === Module 12361: ModalStepIndicator ===
 
-// Module 12318 (ModalStepIndicator)
+// Module 12361 (ModalStepIndicator)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import _modDef2263 from "module_2263" /* 2263 */;
-import spring_spring from "spring/spring" /* 5736 */;
+import _modDef2265 from "module_2265" /* 2265 */;
+import spring_spring from "spring/spring" /* 5770 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -85,7 +85,7 @@ function StepPill(isActive) {
 const View = fn(17).View;
 let jsx = fn(21).jsx;
 let closure_6 = { overshootClamping: true };
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_7 = createStyles.createStyles({ container: { flexDirection: "row", gap: 4 }, stepPill: { height: 4, borderRadius: 2 } });
 let closure_8 = { code: "(function ModalStepIndicatorNativeTsx1(){let[interpolate,sharedValue,WIDTH_INACTIVE,WIDTH_ACTIVE,interpolateColor,inactiveColor,activeColor,inactiveOpacity]=this.__closure;return{width:interpolate(sharedValue.get(),[0,1],[WIDTH_INACTIVE,WIDTH_ACTIVE]),backgroundColor:interpolateColor(sharedValue.get(),[0,1],[inactiveColor,activeColor]),opacity:interpolate(sharedValue.get(),[0,1],[inactiveOpacity,1])};})" };
 const size = fn(2);
@@ -109,12 +109,12 @@ export function ModalStepIndicator(arg0) {
       return <View style={tmp.container}>{items}</View>;
     } else {
       const intl = util.intl;
-      const obj4 = { accessible: true, accessibilityRole: "progressbar", accessibilityLabel: intl.string(_modDef2263.KUwsC0), accessibilityValue: null, importantForAccessibility: "yes", style: null, children: null };
+      const obj4 = { accessible: true, accessibilityRole: "progressbar", accessibilityLabel: intl.string(_modDef2265.KUwsC0), accessibilityValue: null, importantForAccessibility: "yes", style: null, children: null };
       const range = { min: 1, max: totalSteps, now: currentStep + 1 };
       obj4.accessibilityValue = range;
       obj4.style = tmp.container;
       obj4.children = items;
-      return <View accessible accessibilityRole="progressbar" accessibilityLabel={intl.string(_modDef2263.KUwsC0)} accessibilityValue={null} importantForAccessibility="yes" style={null}>{null}</View>;
+      return <View accessible accessibilityRole="progressbar" accessibilityLabel={intl.string(_modDef2265.KUwsC0)} accessibilityValue={null} importantForAccessibility="yes" style={null}>{null}</View>;
     }
   }
 }

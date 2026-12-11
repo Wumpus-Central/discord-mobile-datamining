@@ -1,9 +1,9 @@
-// === Module 5941: TrashIcon ===
+// === Module 5975: TrashIcon ===
 
-// Module 5941 (TrashIcon)
+// Module 5975 (TrashIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod5942 from "module_5942" /* 5942 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod5976 from "module_5976" /* 5976 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function TrashIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod5942, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod5976, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,11 +1,11 @@
-// === Module 8745: WishlistStore ===
+// === Module 8781: WishlistStore ===
 
-// Module 8745 (WishlistStore)
+// Module 8781 (WishlistStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
-import WishlistRecord_mod from "WishlistRecord" /* 8746 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
+import WishlistRecord_mod from "WishlistRecord" /* 8782 */;
 import size from "module_2" /* 2 */;
 
 let WishlistRecord = WishlistRecord_mod;
@@ -23,8 +23,8 @@ prototype["get"] = function get(arg0) {
   }
   return obj;
 };
-prototype["getWishlist"] = function getWishlist(wishlistId) {
-  return this.get(wishlistId).data;
+prototype["getWishlist"] = function getWishlist(firstWishlistId) {
+  return this.get(firstWishlistId).data;
 };
 prototype["getWishlistItems"] = function getWishlistItems(firstWishlistId) {
   const data = this.get(firstWishlistId).data;

@@ -1,9 +1,9 @@
-// === Module 8180: AppStoreAgeSignalReport ===
+// === Module 8216: AppStoreAgeSignalReport ===
 
-// Module 8180 (AppStoreAgeSignalReport)
+// Module 8216 (AppStoreAgeSignalReport)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5864 */;
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8032 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5898 */;
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8068 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -309,8 +309,8 @@ function startAgeSignalReport(isColdLaunch, connection) {
   if (tmp) {
     let result = require("AppStoreAgeSignalSupport").isAppStoreAgeSignalSupported();
     if (result) {
-      result = tmp2(5864).shouldCollectAppStoreSignal();
-      const tmp2Result = tmp2(5864);
+      result = tmp2(5898).shouldCollectAppStoreSignal();
+      const tmp2Result = tmp2(5898);
     }
     tmp = result;
     const obj = require("AppStoreAgeSignalSupport");

@@ -1,12 +1,12 @@
-// === Module 9788: BrandSafetyContext ===
+// === Module 9823: BrandSafetyContext ===
 
-// Module 9788 (BrandSafetyContext)
+// Module 9823 (BrandSafetyContext)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9687 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9722 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -105,14 +105,14 @@ export function getBrandSafetyContext(surfaceId) {
             if (null !== tmp16) {
               obj3.selected_guild_banner_url = tmp16;
             }
-            if (obj3.guilds.length > tmp(6071).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
+            if (obj3.guilds.length > tmp(6105).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const guilds = obj3.guilds;
-              obj3.guilds = guilds.slice(0, tmp(6071).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
+              obj3.guilds = guilds.slice(0, tmp(6105).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
-            if (obj3.channels.length > tmp(6071).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
+            if (obj3.channels.length > tmp(6105).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const channels = obj3.channels;
-              obj3.channels = channels.slice(0, tmp(6071).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
+              obj3.channels = channels.slice(0, tmp(6105).MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
             const obj9 = { brand_safety_context: null };

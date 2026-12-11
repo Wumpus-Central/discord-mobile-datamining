@@ -1,9 +1,9 @@
-// === Module 17676: BeakerIcon ===
+// === Module 17721: BeakerIcon ===
 
-// Module 17676 (BeakerIcon)
+// Module 17721 (BeakerIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod17677 from "module_17677" /* 17677 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod17722 from "module_17722" /* 17722 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function BeakerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17677, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17722, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

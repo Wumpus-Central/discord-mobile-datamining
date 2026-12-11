@@ -1,10 +1,10 @@
-// === Module 18554: GuildsBarDnDStore ===
+// === Module 18599: GuildsBarDnDStore ===
 
-// Module 18554 (GuildsBarDnDStore)
+// Module 18599 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import _mod5119 from "module_5119" /* 5119 */;
-import SortedGuildStore from "SortedGuildStore" /* 6060 */;
+import _mod5153 from "module_5153" /* 5153 */;
+import SortedGuildStore from "SortedGuildStore" /* 6094 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileFinishedImporting", dropSpecs: "AnalyticEvents", dragRegion: require("module_1659").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: "LOAD_FORUM_POSTS", scrollPosition: null, windowSize: null, setStateShallow: true, dropStart: null, dropComplete: null };
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileFinishedImporting", dropSpecs: "AnalyticEvents", dragRegion: require("module_1659").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 12, scrollPosition: 12, windowSize: null, setStateShallow: null, dropStart: 0, dropComplete: "No Output Devices" };
   let obj2 = require("module_1659");
   obj.gestureState = require("module_1659").makeMutable(obj);
   let obj3 = require("module_1659");
@@ -80,7 +80,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "guild" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "useCallback" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {
@@ -198,7 +198,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5119.shallow);
+  }, _mod5153.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

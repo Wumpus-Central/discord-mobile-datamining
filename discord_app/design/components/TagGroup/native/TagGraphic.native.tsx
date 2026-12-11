@@ -1,15 +1,15 @@
-// === Module 15453: TagGraphic ===
+// === Module 15497: TagGraphic ===
 
-// Module 15453 (TagGraphic)
+// Module 15497 (TagGraphic)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import TagGroupTypes from "TagGroupTypes" /* 15450 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import TagGroupTypes from "TagGroupTypes" /* 15494 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_5 = createStyles.createStyles((width, backgroundColor) => {
   const obj = { image: { width, height: width }, avatar: null, roleDot: null };
   const size = { width, height: width, borderRadius: nativeDefault.radii.round, overflow: "hidden" };

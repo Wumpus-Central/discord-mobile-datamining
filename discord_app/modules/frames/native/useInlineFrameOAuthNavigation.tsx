@@ -1,16 +1,16 @@
-// === Module 19119: useInlineFrameOAuthNavigation ===
+// === Module 19166: useInlineFrameOAuthNavigation ===
 
-// Module 19119 (useInlineFrameOAuthNavigation)
+// Module 19166 (useInlineFrameOAuthNavigation)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5398 */;
+import FramesStore from "FramesStore" /* 5432 */;
 
 require = fn;
-const isLaunched = fn(5399).isLaunched;
+const isLaunched = fn(5433).isLaunched;
 const ComponentActions = fn(1071).ComponentActions;
-let closure_8 = fn(12337).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_8 = fn(12380).OAUTH2_AUTHORIZE_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/native/useInlineFrameOAuthNavigation.tsx");
 

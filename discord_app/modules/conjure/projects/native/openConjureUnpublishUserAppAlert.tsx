@@ -1,7 +1,7 @@
-// === Module 19015: openConjureUnpublishUserAppAlert ===
+// === Module 19061: openConjureUnpublishUserAppAlert ===
 
-// Module 19015 (openConjureUnpublishUserAppAlert)
-import useAlertStore from "useAlertStore" /* 5647 */;
+// Module 19061 (openConjureUnpublishUserAppAlert)
+import useAlertStore from "useAlertStore" /* 5681 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -41,7 +41,7 @@ function ConjureUnpublishUserAppAlert(project) {
             importDefault(null);
             dependencyMap = 1;
             c3 = 1;
-            const obj4 = { value: tmp2(10803).unpublishLiveApp(project), done: false };
+            const obj4 = { value: tmp2(10840).unpublishLiveApp(project), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -55,13 +55,13 @@ function ConjureUnpublishUserAppAlert(project) {
           const obj7 = { text: null, variant: "success" };
           const intl2 = tmp2(1113).intl;
           const obj8 = { app: closure_129_2 };
-          obj7.text = intl2.formatToPlainString(tmp5(4345).b8LN7N, obj8);
-          tmp5(5916).open("CONJURE_USER_APP_UNPUBLISHED", obj7);
+          obj7.text = intl2.formatToPlainString(tmp5(4379).b8LN7N, obj8);
+          tmp5(5950).open("CONJURE_USER_APP_UNPUBLISHED", obj7);
           c3 = 3;
           return { value: "JSON", done: null };
         } else {
           const intl = tmp2(1113).intl;
-          closure_128_0 = intl.string(tmp5(4345)["rE/0SD"]);
+          closure_128_0 = intl.string(tmp5(4379)["rE/0SD"]);
           closure_129_1(closure_128_0);
           const _Error = Error;
           const error = new Error(closure_128_0);
@@ -91,7 +91,7 @@ function ConjureUnpublishUserAppAlert(project) {
   }, items1);
   let obj2 = { title: null, content: null, extraContent: null, actions: null };
   let intl = project(stateFromStores[7]).intl;
-  obj2.title = intl.formatToPlainString(require("module_4345").m8KWic, { app: stateFromStores });
+  obj2.title = intl.formatToPlainString(require("module_4379").m8KWic, { app: stateFromStores });
   let intl2 = project(stateFromStores[7]).intl;
   if ("guild" === project.install_scope) {
     let wve4kB = tmp7(tmp4[8])["6upWvS"];
@@ -108,7 +108,7 @@ function ConjureUnpublishUserAppAlert(project) {
   let obj4 = { children: null };
   const obj5 = { variant: "destructive", text: null, onPress: null };
   const intl3 = tmp3(tmp4[7]).intl;
-  obj5.text = intl3.string(require("module_4345").GqcQyH);
+  obj5.text = intl3.string(require("module_4379").GqcQyH);
   obj5.onPress = function submit() {
     const self = this;
     const apply = closure_3.apply;

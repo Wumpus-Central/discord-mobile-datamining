@@ -1,13 +1,13 @@
-// === Module 5386: ConjureServerProjectRouteStore ===
+// === Module 5420: ConjureServerProjectRouteStore ===
 
-// Module 5386 (ConjureServerProjectRouteStore)
+// Module 5420 (ConjureServerProjectRouteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureServerProject from "conjureServerProject" /* 5389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import conjureServerProject from "conjureServerProject" /* 5423 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 
 require = fn;
-const StaticChannelRoute = fn(5060).StaticChannelRoute;
+const StaticChannelRoute = fn(5094).StaticChannelRoute;
 let map = new Map();
 const Store = initializeDefault.Store;
 class ConjureServerProjectRouteStore extends Store {

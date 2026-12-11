@@ -1,6 +1,6 @@
-// === Module 13685: ? ===
+// === Module 13725: ? ===
 
-// Module 13685
+// Module 13725
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AppleIllocon-1x.png.js");

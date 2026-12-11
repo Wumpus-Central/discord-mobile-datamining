@@ -1,42 +1,42 @@
-// === Module 14222: UserTile ===
+// === Module 14266: UserTile ===
 
-// Module 14222 (UserTile)
+// Module 14266 (UserTile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import _modDef12440 from "module_12440" /* 12440 */;
-import _modDef14248 from "module_14248" /* 14248 */;
-import _modDef14249 from "module_14249" /* 14249 */;
-import _modDef14250 from "module_14250" /* 14250 */;
-import _modDef14251 from "module_14251" /* 14251 */;
-import mediaEngineContextFromParticipantTypeDefault from "mediaEngineContextFromParticipantType" /* 14252 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import _modDef12483 from "module_12483" /* 12483 */;
+import _modDef14292 from "module_14292" /* 14292 */;
+import _modDef14293 from "module_14293" /* 14293 */;
+import _modDef14294 from "module_14294" /* 14294 */;
+import _modDef14295 from "module_14295" /* 14295 */;
+import mediaEngineContextFromParticipantTypeDefault from "mediaEngineContextFromParticipantType" /* 14296 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 5412 */;
-import VoiceChannelEffectsStore from "VoiceChannelEffectsStore" /* 14223 */;
+import SoundboardStore from "SoundboardStore" /* 5446 */;
+import VoiceChannelEffectsStore from "VoiceChannelEffectsStore" /* 14267 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(14223).clearVoiceChannelEffectForUser;
+let closure_8 = fn(14267).clearVoiceChannelEffectForUser;
 const VideoToggleState = fn(1071).VideoToggleState;
-const ParticipantTypes = fn(5411).ParticipantTypes;
-const MediaEngineContextTypes = fn(5415).MediaEngineContextTypes;
+const ParticipantTypes = fn(5445).ParticipantTypes;
+const MediaEngineContextTypes = fn(5449).MediaEngineContextTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { container: { flex: 1, width: "100%", alignItems: "center", justifyContent: "center", overflow: "hidden", backgroundColor: nativeDefault.colors.BLACK }, imageBackground: { flex: 1, justifyContent: "center", alignItems: "center", alignSelf: "stretch" }, autoDisabledVideoWrapper: { width: "100%", flexDirection: "row", justifyContent: "center" }, autoDisabledVideo: null, autoDisabledVideoTextWrapper: null, statusWrapper: null, labelText: null };
 let obj4 = { backgroundColor: null, alignItems: "center", height: 24 };
-let ColorUtils = fn(5201);
+let ColorUtils = fn(5235);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 obj.autoDisabledVideo = obj4;
 let obj3 = { flex: 1, width: "100%", alignItems: "center", justifyContent: "center", overflow: "hidden", backgroundColor: nativeDefault.colors.BLACK };
 obj.autoDisabledVideoTextWrapper = { borderRadius: nativeDefault.radii.sm, flexDirection: "row", justifyContent: "space-evenly", paddingHorizontal: 8, paddingVertical: 4, alignItems: "center" };
 let size = { position: "absolute", bottom: 8, right: 8, backgroundColor: null, borderRadius: null, width: 24, height: 24, justifyContent: "center", alignItems: "center" };
-ColorUtils = fn(5201);
+ColorUtils = fn(5235);
 size.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 size.borderRadius = nativeDefault.radii.md;
 obj.statusWrapper = size;
@@ -106,7 +106,7 @@ let closure_19 = noop.memo(function VideoContent(guildId) {
       items = [, ];
       ({ autoDisabledVideo: arr[0], autoDisabledVideoTextWrapper: arr[1] } = closure_1);
       obj2.style = items;
-      const obj3 = { source: _modDef12440, size: native.Icon.Sizes.SMALL, disableColor: true };
+      const obj3 = { source: _modDef12483, size: native.Icon.Sizes.SMALL, disableColor: true };
       const items1 = [colors(native.Icon, obj3), ];
       const obj4 = { variant: "body-sm/normal", color: "text-default", style: closure_1.labelText, children: null };
       const intl = util.intl;
@@ -136,11 +136,11 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
   }, items1), 3);
   let tmp5 = tmp4[1];
   if (tmp4[0]) {
-    let tmp6 = _modDef14248;
+    let tmp6 = _modDef14292;
   } else if (deafened) {
-    tmp6 = _modDef14249;
+    tmp6 = _modDef14293;
   } else if (muted) {
-    tmp6 = _modDef14250;
+    tmp6 = _modDef14294;
   }
   if (tmp5) {
     tmp5 = !tmp4[2];
@@ -151,7 +151,7 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
       const obj2 = { style: null, children: null };
       const items2 = [tmp.statusWrapper, style];
       obj2.style = items2;
-      const obj3 = { source: _modDef14251, size: tmp2(1188).Icon.Sizes.SMALL, disableColor: true };
+      const obj3 = { source: _modDef14295, size: tmp2(1188).Icon.Sizes.SMALL, disableColor: true };
       obj2.children = closure_15(tmp2(1188).Icon, obj3);
       tmp14 = closure_15(View, obj2);
     }
@@ -166,7 +166,7 @@ let closure_20 = noop.memo(function VoiceStatus(userId) {
       const obj5 = { style: null, children: null };
       items4[2] = obj4;
       obj5.style = items4;
-      const obj6 = { source: tmp6, size: tmp2(1188).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE, disableColor: tmp6 === _modDef14248 };
+      const obj6 = { source: tmp6, size: tmp2(1188).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE, disableColor: tmp6 === _modDef14292 };
       obj5.children = closure_15(tmp2(1188).Icon, obj6);
       tmp19Result = closure_15(View, obj5);
     }

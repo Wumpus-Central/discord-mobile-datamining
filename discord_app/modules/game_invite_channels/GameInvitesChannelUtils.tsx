@@ -1,14 +1,14 @@
-// === Module 12413: GameInvitesChannelUtils ===
+// === Module 12456: GameInvitesChannelUtils ===
 
-// Module 12413 (GameInvitesChannelUtils)
+// Module 12456 (GameInvitesChannelUtils)
 import _modDef38 from "module_38" /* 38 */;
-import ActivityTypes from "ActivityTypes" /* 5587 */;
-import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6129 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9160 */;
-import hasFlagDefault from "hasFlag" /* 9323 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 11528 */;
+import ActivityTypes from "ActivityTypes" /* 5621 */;
+import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6163 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9196 */;
+import hasFlagDefault from "hasFlag" /* 9359 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 11566 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 
 const require = globalThis.__r;
 
@@ -17,8 +17,8 @@ let closure_3 = ["data"];
 const useMemo = fn(19).useMemo;
 const Constants = fn(1071);
 ({ ActivityFlags: metroImportDefault, MAX_CHANNEL_NAME_LENGTH: closure_8 } = Constants);
-const ChannelFlags = fn(5060).ChannelFlags;
-const MAX_FORUM_POST_TAGS = fn(8247).MAX_FORUM_POST_TAGS;
+const ChannelFlags = fn(5094).ChannelFlags;
+const MAX_FORUM_POST_TAGS = fn(8283).MAX_FORUM_POST_TAGS;
 let c11 = "No Mic";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_invite_channels/GameInvitesChannelUtils.tsx");

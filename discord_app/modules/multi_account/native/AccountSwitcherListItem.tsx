@@ -1,19 +1,19 @@
-// === Module 15298: AccountSwitcherListItem ===
+// === Module 15342: AccountSwitcherListItem ===
 
-// Module 15298 (AccountSwitcherListItem)
+// Module 15342 (AccountSwitcherListItem)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5259 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5265 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
-import Pressables from "Pressables" /* 6826 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7643 */;
+import UserUtilsDefault from "UserUtils" /* 5293 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5299 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5972 */;
+import Pressables from "Pressables" /* 6860 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7677 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import StreamerModeStore from "StreamerModeStore" /* 5260 */;
+import StreamerModeStore from "StreamerModeStore" /* 5294 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -52,10 +52,10 @@ class AccountStatusIcon {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13346).MultiAccountTokenStatus;
+const MultiAccountTokenStatus = fn(13389).MultiAccountTokenStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_11 = createStyles.createStyles({ accountListTag: { marginLeft: 12, flex: 1 }, tagContainer: { display: "flex", flexDirection: "row" }, accountSwitcherListItem: { display: "flex", flexDirection: "row", justifyContent: "flex-start", alignItems: "center", paddingVertical: 8, paddingHorizontal: 16 }, username: { flexShrink: 1 }, accountInfo: { flex: 1, minWidth: "30%", display: "flex", flexDirection: "row", alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/multi_account/native/AccountSwitcherListItem.tsx");

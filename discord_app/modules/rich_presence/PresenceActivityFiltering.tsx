@@ -1,6 +1,6 @@
-// === Module 15134: PresenceActivityFiltering ===
+// === Module 15178: PresenceActivityFiltering ===
 
-// Module 15134 (PresenceActivityFiltering)
+// Module 15178 (PresenceActivityFiltering)
 import Server from "Server" /* 2123 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 

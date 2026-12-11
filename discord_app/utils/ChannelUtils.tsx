@@ -1,22 +1,22 @@
-// === Module 5812: ChannelUtils ===
+// === Module 5846: ChannelUtils ===
 
-// Module 5812 (ChannelUtils)
+// Module 5846 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import util from "util" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Server from "Server" /* 2123 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5141 */;
-import UserUtilsDefault from "UserUtils" /* 5259 */;
-import ChannelListUtils from "ChannelListUtils" /* 5813 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5814 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5849 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildChannelStore from "GuildChannelStore" /* 5134 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5414 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5175 */;
+import UserUtilsDefault from "UserUtils" /* 5293 */;
+import ChannelListUtils from "ChannelListUtils" /* 5847 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5848 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5883 */;
+import ChannelRecord from "ChannelRecord" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildChannelStore from "GuildChannelStore" /* 5168 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5448 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ function allowChannelAccess(id, channelType, ROLE) {
     tmp7 = channelType === experimental_accessibilityOrder;
   }
   if (!tmp7) {
-    let tmp10 = channelType === set;
+    let tmp10 = channelType === dependencyMap;
     if (!tmp10) {
       tmp10 = channelType === experimental_accessibilityOrder;
     }
@@ -142,7 +142,7 @@ export function isChannelFull(channel, VoiceStateStore, GuildStore) {
   const result = SortedVoiceStateStore.countVoiceStatesForChannel(channel.id);
   const voiceStatesForChannel = SortedVoiceStateStore.getVoiceStatesForChannel(channel);
   const tmp6 = PermissionStore.can(constants.MOVE_MEMBERS, channel) && PermissionStore.can(constants.CONNECT, channel);
-  if (channel.type === set) {
+  if (channel.type === dependencyMap) {
     let tmp8 = null != guildId;
     if (tmp8) {
       let hasVideoResult = VoiceStateStore.hasVideo(channel.id);

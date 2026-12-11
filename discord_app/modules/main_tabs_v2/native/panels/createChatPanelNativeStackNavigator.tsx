@@ -1,8 +1,8 @@
-// === Module 18118: createChatPanelNativeStackNavigator ===
+// === Module 18163: createChatPanelNativeStackNavigator ===
 
-// Module 18118 (createChatPanelNativeStackNavigator)
+// Module 18163 (createChatPanelNativeStackNavigator)
 import Link from "Link" /* 1507 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

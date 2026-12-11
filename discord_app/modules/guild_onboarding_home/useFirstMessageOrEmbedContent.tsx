@@ -1,6 +1,6 @@
-// === Module 18938: useFirstMessageOrEmbedContent ===
+// === Module 18984: useFirstMessageOrEmbedContent ===
 
-// Module 18938 (useFirstMessageOrEmbedContent)
+// Module 18984 (useFirstMessageOrEmbedContent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/useFirstMessageOrEmbedContent.tsx");

@@ -1,10 +1,10 @@
-// === Module 17951: UserSettingsDesignSystemAILoader ===
+// === Module 17996: UserSettingsDesignSystemAILoader ===
 
-// Module 17951 (UserSettingsDesignSystemAILoader)
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import Card from "Card" /* 6819 */;
-import AILoader from "AILoader" /* 15405 */;
+// Module 17996 (UserSettingsDesignSystemAILoader)
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import Card from "Card" /* 6853 */;
+import AILoader from "AILoader" /* 15449 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: c2, View: c3 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_6 = createStyles.createStyles({ container: { padding: 16 }, row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" } });
 let closure_7 = [12, 16, 24];
 let items = [{ color: "text-default", label: "text-default" }, { color: "text-subtle", label: "text-subtle" }];

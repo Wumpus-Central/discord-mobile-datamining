@@ -1,8 +1,8 @@
-// === Module 6561: PermissionsAlertModal ===
+// === Module 6595: PermissionsAlertModal ===
 
-// Module 6561 (PermissionsAlertModal)
+// Module 6595 (PermissionsAlertModal)
 import util from "util" /* 1113 */;
-import AlertModal from "AlertModal" /* 5651 */;
+import AlertModal from "AlertModal" /* 5685 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

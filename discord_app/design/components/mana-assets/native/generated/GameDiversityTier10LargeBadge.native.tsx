@@ -1,19 +1,19 @@
-// === Module 15798: GameDiversityTier10LargeBadge ===
+// === Module 15840: GameDiversityTier10LargeBadge ===
 
-// Module 15798 (GameDiversityTier10LargeBadge)
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef15799 from "module_15799" /* 15799 */;
-import _modDef15800 from "module_15800" /* 15800 */;
-import _modDef15801 from "module_15801" /* 15801 */;
+// Module 15840 (GameDiversityTier10LargeBadge)
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef15841 from "module_15841" /* 15841 */;
+import _modDef15842 from "module_15842" /* 15842 */;
+import _modDef15843 from "module_15843" /* 15843 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef15799 }, 3: null };
-let obj2 = { uri: _modDef15799 };
-obj[2] = { uri: _modDef15800 };
-const obj3 = { uri: _modDef15800 };
-obj[3] = { uri: _modDef15801 };
+let obj = { 1: null, 2: { uri: _modDef15841 }, 3: null };
+let obj2 = { uri: _modDef15841 };
+obj[2] = { uri: _modDef15842 };
+const obj3 = { uri: _modDef15842 };
+obj[3] = { uri: _modDef15843 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GameDiversityTier10LargeBadge.native.tsx");
 

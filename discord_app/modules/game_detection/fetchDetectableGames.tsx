@@ -1,10 +1,10 @@
-// === Module 12205: fetchDetectableGames ===
+// === Module 12248: fetchDetectableGames ===
 
-// Module 12205 (fetchDetectableGames)
+// Module 12248 (fetchDetectableGames)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5877 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5911 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DetectableGameStore from "DetectableGameStore" /* 2165 */;
 
@@ -107,7 +107,7 @@ let closure_6 = async function _fetchDetectableGames() {
     }
   }
 };
-let closure_5 = fn(12206).detectableGamesPayloadCdnUrl;
+let closure_5 = fn(12249).detectableGamesPayloadCdnUrl;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_detection/fetchDetectableGames.tsx");
 

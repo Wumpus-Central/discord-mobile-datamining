@@ -1,25 +1,25 @@
-// === Module 17708: DevToolsDismissableContentsScreen ===
+// === Module 17753: DevToolsDismissableContentsScreen ===
 
-// Module 17708 (DevToolsDismissableContentsScreen)
+// Module 17753 (DevToolsDismissableContentsScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5033 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import TrashIcon from "TrashIcon" /* 5941 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6594 */;
-import TableRow from "TableRow" /* 6817 */;
-import TableRowArrow from "TableRowArrow" /* 6830 */;
-import TableRowGroup from "TableRowGroup" /* 6908 */;
-import Search_SearchBar from "Search/SearchBar" /* 7381 */;
-import TableSwitchRow from "TableSwitchRow" /* 7672 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10765 */;
-import SearchEmpty from "SearchEmpty" /* 11077 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17709 */;
-import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17710 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5067 */;
+import dismissible_content from "dismissible_content" /* 5070 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import TrashIcon from "TrashIcon" /* 5975 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6628 */;
+import TableRow from "TableRow" /* 6851 */;
+import TableRowArrow from "TableRowArrow" /* 6864 */;
+import TableRowGroup from "TableRowGroup" /* 6942 */;
+import Search_SearchBar from "Search/SearchBar" /* 7415 */;
+import TableSwitchRow from "TableSwitchRow" /* 7706 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10802 */;
+import SearchEmpty from "SearchEmpty" /* 11115 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17754 */;
+import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 17755 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5039 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5073 */;
 
 require = fn;
 function DismissableContentsEmpty() {
@@ -32,7 +32,7 @@ function DismissableContentsEmpty() {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, contentContainer: null, headerSection: null, search: null, sectionHeader: null, emptyState: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj.contentContainer = { padding: nativeDefault.space.PX_16 };
@@ -88,8 +88,8 @@ export default function DevToolsDismissableContentsScreen() {
   const ref = initialSearchQuery.useRef(null);
   importDefault = initialSearchQuery.useRef(0);
   const tmp2 = useSafeAreaInsetsDefault();
-  let obj = ref(14367);
-  [dependencyMap, tmp5] = ref(14367).useLocalStorageState("devtools-dc-search", "");
+  let obj = ref(14411);
+  [dependencyMap, tmp5] = ref(14411).useLocalStorageState("devtools-dc-search", "");
   _slicedToArray = tmp5;
   initialSearchQuery = _slicedToArray(initialSearchQuery.useState(() => {
     let str = dependencyMap;
@@ -127,7 +127,7 @@ export default function DevToolsDismissableContentsScreen() {
     const sorted = items.sort((localeCompare, arg1) => localeCompare.localeCompare(arg1));
     return items;
   });
-  let tmp4 = _slicedToArray(ref(14367).useLocalStorageState("devtools-dc-search", ""), 2);
+  let tmp4 = _slicedToArray(ref(14411).useLocalStorageState("devtools-dc-search", ""), 2);
   items = [closure_6];
   const stateFromStoresObject = ref(504).useStateFromStoresObject(items, () => ({ dailyCapOverridden: closure_6.dailyCapOverridden, newUserMinAgeRequiredOverridden: closure_6.newUserMinAgeRequiredOverridden }));
   const dailyCapOverridden = stateFromStoresObject.dailyCapOverridden;
@@ -193,6 +193,6 @@ export default function DevToolsDismissableContentsScreen() {
   };
   obj4.renderItem = callback3;
   obj4.onScroll = callback2;
-  obj3.children = dailyCapOverridden(ref(7587).FlashList, obj4);
+  obj3.children = dailyCapOverridden(ref(7621).FlashList, obj4);
   return dailyCapOverridden(first1, obj3);
 };

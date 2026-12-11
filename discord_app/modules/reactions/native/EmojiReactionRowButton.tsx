@@ -1,27 +1,27 @@
-// === Module 12058: EmojiReactionRowButton ===
+// === Module 12101: EmojiReactionRowButton ===
 
-// Module 12058 (EmojiReactionRowButton)
+// Module 12101 (EmojiReactionRowButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import EmojiTypes from "EmojiTypes" /* 5153 */;
-import shared from "shared" /* 5211 */;
-import Pressables from "Pressables" /* 6826 */;
-import EmojiDefault from "Emoji" /* 7593 */;
-import ReactionIcon from "ReactionIcon" /* 9476 */;
+import EmojiTypes from "EmojiTypes" /* 5187 */;
+import shared from "shared" /* 5245 */;
+import Pressables from "Pressables" /* 6860 */;
+import EmojiDefault from "Emoji" /* 7627 */;
+import ReactionIcon from "ReactionIcon" /* 9512 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Platform = fn(17).Platform;
 const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
 const jsx = fn(21).jsx;
-let createStyles = fn(5204);
+let createStyles = fn(5238);
 let closure_6 = createStyles.createStyles((width) => {
   const obj = { emojiContainer: null };
   const size = { width, height: width, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.MOBILE_EMOJI_BUTTON_BACKGROUND, borderRadius: nativeDefault.modules.button.BORDER_RADIUS, overflow: "hidden" };
   obj.emojiContainer = size;
   return obj;
 });
-createStyles = fn(5204);
+createStyles = fn(5238);
 let closure_7 = createStyles.createStyles((width, fontSize, lineHeight) => {
   const obj = { emojiImage: { width, height: width }, emojiText: null };
   const size = { lineHeight, fontSize, color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, textAlign: "center", width: lineHeight, height: lineHeight };

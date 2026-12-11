@@ -1,10 +1,10 @@
-// === Module 9461: GameProfileSkeletonPulse ===
+// === Module 9497: GameProfileSkeletonPulse ===
 
-// Module 9461 (GameProfileSkeletonPulse)
+// Module 9497 (GameProfileSkeletonPulse)
 import initialize from "initialize" /* 504 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 
 require = fn;
 let c4 = 1300;

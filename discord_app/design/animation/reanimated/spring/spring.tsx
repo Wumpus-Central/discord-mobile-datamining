@@ -1,9 +1,9 @@
-// === Module 5736: spring/spring ===
+// === Module 5770: spring/spring ===
 
-// Module 5736 (spring/spring)
+// Module 5770 (spring/spring)
 import _mod1659 from "module_1659" /* 1659 */;
-import ReanimatedConstants from "ReanimatedConstants" /* 5737 */;
-import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5738 */;
+import ReanimatedConstants from "ReanimatedConstants" /* 5771 */;
+import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5772 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function withSpring_springTsx1(toValue,config,shouldAnimate='respect-motion-settings',callback){let[accessibilityPreferencesSharedValue,CONFIG_NEVER_ANIMATE,ReduceMotion,REAwithSpring]=this.__closure;const reducedMotionEnabled=accessibilityPreferencesSharedValue.get().reduceMotion;const animate=shouldAnimate==='animate-always'||shouldAnimate==='respect-motion-settings'&&!reducedMotionEnabled;const configForRea=!animate?CONFIG_NEVER_ANIMATE:shouldAnimate==='animate-always'?{...(config!==null&&config!==void 0?config:{}),reduceMotion:ReduceMotion.Never}:config;return REAwithSpring(toValue,configForRea,callback);})" }, reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue, ReanimatedConstants.CONFIG_NEVER_ANIMATE, _mod1659.ReduceMotion, _mod1659.withSpring];

@@ -1,28 +1,28 @@
-// === Module 12829: CheckpointMessagesStatsScreen ===
+// === Module 12872: CheckpointMessagesStatsScreen ===
 
-// Module 12829 (CheckpointMessagesStatsScreen)
+// Module 12872 (CheckpointMessagesStatsScreen)
 import _mod17 from "module_17" /* 17 */;
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef3531 from "module_3531" /* 3531 */;
-import _modDef3563 from "module_3563" /* 3563 */;
-import CheckpointConstants from "CheckpointConstants" /* 6136 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6507 */;
-import ChatIcon from "ChatIcon" /* 6756 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12795 */;
-import CheckpointTextDefault from "CheckpointText" /* 12797 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12799 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12805 */;
-import CheckpointGlobalStatNumberDefault from "CheckpointGlobalStatNumber" /* 12825 */;
-import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12826 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12827 */;
-import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12828 */;
-import _modDef12830 from "module_12830" /* 12830 */;
-import _modDef12831 from "module_12831" /* 12831 */;
-import CheckpointStore from "CheckpointStore" /* 12562 */;
+import _modDef3565 from "module_3565" /* 3565 */;
+import _modDef3597 from "module_3597" /* 3597 */;
+import CheckpointConstants from "CheckpointConstants" /* 6170 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6541 */;
+import ChatIcon from "ChatIcon" /* 6790 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12838 */;
+import CheckpointTextDefault from "CheckpointText" /* 12840 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12842 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12848 */;
+import CheckpointGlobalStatNumberDefault from "CheckpointGlobalStatNumber" /* 12868 */;
+import CheckpointCountUpStatNumberDefault from "CheckpointCountUpStatNumber" /* 12869 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12870 */;
+import CheckpointEmphasisDefault from "CheckpointEmphasis" /* 12871 */;
+import _modDef12873 from "module_12873" /* 12873 */;
+import _modDef12874 from "module_12874" /* 12874 */;
+import CheckpointStore from "CheckpointStore" /* 12605 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const useIsCheckpointWideDefault = useIsCheckpointWide;
@@ -88,9 +88,9 @@ export default function CheckpointMessagesStatsScreen() {
   const checkpointTopPercent = CheckpointStatsUtils.getCheckpointTopPercent(prop);
   const intl = util.intl;
   if (rounded <= 0 && null != stateFromStores1) {
-    let wWKySP = _modDef3563["2BuyVC"];
+    let wWKySP = _modDef3597["2BuyVC"];
   } else {
-    wWKySP = _modDef3531.wWKySP;
+    wWKySP = _modDef3565.wWKySP;
   }
   const tmp5Result = CheckpointStatsUtils;
   let formatToPlainStringResult;
@@ -98,7 +98,7 @@ export default function CheckpointMessagesStatsScreen() {
     if (null != checkpointTopPercent) {
       const intl2 = util.intl;
       const obj3 = { percent: checkpointTopPercent };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef3563.wHn2YM, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef3597.wHn2YM, obj3);
     }
   }
   const obj4 = { centered: tmp4, children: null };
@@ -107,8 +107,8 @@ export default function CheckpointMessagesStatsScreen() {
   const stringResult = intl.string(wWKySP);
   const obj7 = { animatedUri: null, staticUri: null, style: null };
   const tmp2Result = CheckpointScreenDefault;
-  obj7.animatedUri = _modDef12830;
-  obj7.staticUri = _modDef12831;
+  obj7.animatedUri = _modDef12873;
+  obj7.staticUri = _modDef12874;
   const items2 = [tmp.image, ];
   let wideImage = tmp4;
   if (tmp4) {
@@ -147,7 +147,7 @@ export default function CheckpointMessagesStatsScreen() {
     const tmp5Result6 = CheckpointStatsUtils;
     const tmp5Result7 = CheckpointStatsUtils;
     obj16.numCopies = tmp5Result7.formatCheckpointCompactNumber(CheckpointStatsUtils.getCheckpointOdysseyCopies(stateFromStores1));
-    let formatToPlainStringResult1 = intl5.formatToPlainString(_modDef3563.bAxEs2, obj16);
+    let formatToPlainStringResult1 = intl5.formatToPlainString(_modDef3597.bAxEs2, obj16);
     const tmp5Result8 = CheckpointStatsUtils;
   } else if (null != checkpointTopPercent) {
     const intl4 = util.intl;
@@ -157,11 +157,11 @@ export default function CheckpointMessagesStatsScreen() {
           return closure_1_6(CheckpointEmphasisDefault, { children }, arg1);
         }
     };
-    formatToPlainStringResult1 = intl4.format(_modDef3563.TOMBAW, obj17);
+    formatToPlainStringResult1 = intl4.format(_modDef3597.TOMBAW, obj17);
   } else {
     const intl3 = util.intl;
     const obj18 = { numMessages: rounded };
-    formatToPlainStringResult1 = intl3.format(_modDef3563.cYCqz8, obj18);
+    formatToPlainStringResult1 = intl3.format(_modDef3597.cYCqz8, obj18);
   }
   obj15.children = formatToPlainStringResult1;
   items5[2] = timestampProducer(CheckpointTextDefault, obj15);

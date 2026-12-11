@@ -1,17 +1,17 @@
-// === Module 10441: GPlayManager ===
+// === Module 10477: GPlayManager ===
 
-// Module 10441 (GPlayManager)
+// Module 10477 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5956 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10082 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5990 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10117 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 10210 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10245 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import IAPStore from "IAPStore" /* 6003 */;
+import IAPStore from "IAPStore" /* 6037 */;
 
 require = fn;
 function handleConnectionStateUpdated(connectionState) {
@@ -780,14 +780,14 @@ let closure_43 = async function _handleAppStateUpdated(arg0) {
 let closure_3 = ["succeededOnlyFields"];
 get_ActivityIndicator = fn(17);
 ({ NativeEventEmitter, NativeModules } = get_ActivityIndicator);
-const PremiumPlanPurchasedStore = fn(5986);
+const PremiumPlanPurchasedStore = fn(6020);
 ({ setPaymentSuccess: metroImportDefault, showOldPaymentFlowSuccess: closure_8 } = PremiumPlanPurchasedStore);
-const useGPlayAnalyticsStore = fn(10083).useGPlayAnalyticsStore;
-let Constants = fn(6004);
+const useGPlayAnalyticsStore = fn(10118).useGPlayAnalyticsStore;
+let Constants = fn(6038);
 ({ GPlayConnectionState: map1, GPlayDowngradeCommand: closure_14, GPlayPurchaseState: closure_15 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_16, AppStates: closure_17, PaymentGateways: closure_18 } = Constants);
-const OrderStatus = fn(5951).OrderStatus;
+const OrderStatus = fn(5985).OrderStatus;
 const SubscriptionPlanInfo = fn(1391).SubscriptionPlanInfo;
 const jsx = fn(21).jsx;
 let closure_22 = new LoggerDefault("GPlayManager.android");
@@ -798,7 +798,7 @@ let closure_26 = null;
 let closure_27 = null;
 let closure_28 = null;
 let closure_29 = null;
-const items = [fn(8568).ProductIds.PREMIUM_TIER_2_MONTHLY];
+const items = [fn(8604).ProductIds.PREMIUM_TIER_2_MONTHLY];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/gplay/native/GPlayManager.android.tsx");
 

@@ -1,14 +1,14 @@
-// === Module 7957: StageChannelModalActionCreators ===
+// === Module 7993: StageChannelModalActionCreators ===
 
-// Module 7957 (StageChannelModalActionCreators)
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6037 */;
-import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7958 */;
+// Module 7993 (StageChannelModalActionCreators)
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6071 */;
+import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 7994 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 
 const require = fn;
 let closure_10 = async function _connectOrLurkStage() {
@@ -107,15 +107,15 @@ function connectAndOpen(channel) {
     const obj = require("shouldShowVoiceChannelChangeConfirmation");
   }
   if (result) {
-    result = flag2(7958).showChannelChangeConfirmationAlert(channel, () => {
+    result = flag2(7994).showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(closure_0, flag, flag2, true);
     });
-    const obj2 = flag2(7958);
+    const obj2 = flag2(7994);
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      flag2(7958).navigateToStage(channel, voiceChannelId);
-      const obj3 = flag2(7958);
+      flag2(7994).navigateToStage(channel, voiceChannelId);
+      const obj3 = flag2(7994);
     }
   }
 }

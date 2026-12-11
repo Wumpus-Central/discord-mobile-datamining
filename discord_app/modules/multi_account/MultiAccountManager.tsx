@@ -1,14 +1,14 @@
-// === Module 20320: MultiAccountManager ===
+// === Module 20368: MultiAccountManager ===
 
-// Module 20320 (MultiAccountManager)
+// Module 20368 (MultiAccountManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import transitionToChannel from "transitionToChannel" /* 5765 */;
-import GatewaySocket from "GatewaySocket" /* 15497 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import transitionToChannel from "transitionToChannel" /* 5799 */;
+import GatewaySocket from "GatewaySocket" /* 15541 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import UserStore from "UserStore" /* 1389 */;
-import MultiAccountStore from "MultiAccountStore" /* 13346 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15289 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import MultiAccountStore from "MultiAccountStore" /* 13389 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15333 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 
 require = fn;
 class MultiAccountManager extends tmp2 {

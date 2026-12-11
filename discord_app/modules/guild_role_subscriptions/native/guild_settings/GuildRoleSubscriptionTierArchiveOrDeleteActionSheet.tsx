@@ -1,17 +1,17 @@
-// === Module 20811: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet ===
+// === Module 20859: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet ===
 
-// Module 20811 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
+// Module 20859 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import BottomSheetModal from "BottomSheetModal" /* 6956 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7613 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20812 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import BottomSheetModal from "BottomSheetModal" /* 6990 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7647 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20860 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ get_ActivityIndicator = fn(17);
 ({ TouchableOpacity: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: 24 }, cancel: { alignSelf: "center" } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,8 +1,8 @@
-// === Module 9001: NitroFetchExperiment ===
+// === Module 9037: NitroFetchExperiment ===
 
-// Module 9001 (NitroFetchExperiment)
+// Module 9037 (NitroFetchExperiment)
 import ApexExperiment2 from "ApexExperiment" /* 1453 */;
-import _mod9002 from "module_9002" /* 9002 */;
+import _mod9038 from "module_9038" /* 9038 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
@@ -11,7 +11,7 @@ function synchronizeNetworkLayer() {
   if (tmp !== closure_7) {
     if (tmp) {
       if (null == closure_8) {
-        closure_8 = _mod9002;
+        closure_8 = _mod9038;
       }
       global.XMLHttpRequest = closure_8.XMLHttpRequest;
     } else {
@@ -41,7 +41,7 @@ export function initializeNitroFetchExperiment() {
     if (tmp5 !== closure_7) {
       if (tmp5) {
         if (null == closure_8) {
-          closure_8 = tmp(9002);
+          closure_8 = tmp(9038);
         }
         tmp = global;
         _XMLHttpRequest = closure_8.XMLHttpRequest;

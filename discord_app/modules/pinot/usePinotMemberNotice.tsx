@@ -1,9 +1,9 @@
-// === Module 11733: usePinotMemberNotice ===
+// === Module 11771: usePinotMemberNotice ===
 
-// Module 11733 (usePinotMemberNotice)
-import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 11740 */;
+// Module 11771 (usePinotMemberNotice)
+import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 11778 */;
 import noop from "module_19" /* 19 */;
-import PinotMemberNoticeAckStore from "PinotMemberNoticeAckStore" /* 11734 */;
+import PinotMemberNoticeAckStore from "PinotMemberNoticeAckStore" /* 11772 */;
 
 require = fn;
 let closure_4 = { visible: false };

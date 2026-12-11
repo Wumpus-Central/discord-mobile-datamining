@@ -1,13 +1,13 @@
-// === Module 11522: MessageViewTrackingManager ===
+// === Module 11560: MessageViewTrackingManager ===
 
-// Module 11522 (MessageViewTrackingManager)
+// Module 11560 (MessageViewTrackingManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import privDefault from "priv" /* 1457 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 function getAnalyticsConfig(type) {

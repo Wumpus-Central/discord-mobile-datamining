@@ -1,9 +1,9 @@
-// === Module 15216: applicationDirectoryAnalytics ===
+// === Module 15260: applicationDirectoryAnalytics ===
 
-// Module 15216 (applicationDirectoryAnalytics)
+// Module 15260 (applicationDirectoryAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
 
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

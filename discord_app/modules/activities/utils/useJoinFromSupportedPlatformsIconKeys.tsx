@@ -1,7 +1,7 @@
-// === Module 14888: useJoinFromSupportedPlatformsIconKeys ===
+// === Module 14931: useJoinFromSupportedPlatformsIconKeys ===
 
-// Module 14888 (useJoinFromSupportedPlatformsIconKeys)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7890 */;
+// Module 14931 (useJoinFromSupportedPlatformsIconKeys)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -54,7 +54,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/activities/utils/useJoinFromSupportedPlatformsIconKeys.tsx");
 
 export { IconKey };
-export const ACTIVITY_GAME_PLATFORM_TO_ICON_KEY = { [fn(7890).ActivityGamePlatforms.DESKTOP]: IconKey.DESKTOP, [fn(7890).ActivityGamePlatforms.ANDROID]: IconKey.ANDROID, [fn(7890).ActivityGamePlatforms.IOS]: IconKey.IOS, [fn(7890).ActivityGamePlatforms.XBOX]: IconKey.XBOX, [fn(7890).ActivityGamePlatforms.PLAYSTATION_4]: IconKey.PLAYSTATION, [fn(7890).ActivityGamePlatforms.PLAYSTATION_5]: IconKey.PLAYSTATION, [fn(7890).ActivityGamePlatforms.SAMSUNG]: null, [fn(7890).ActivityGamePlatforms.EMBEDDED]: null, [fn(7890).ActivityGamePlatforms.META_QUEST]: IconKey.VR };
+export const ACTIVITY_GAME_PLATFORM_TO_ICON_KEY = { [fn(7926).ActivityGamePlatforms.DESKTOP]: IconKey.DESKTOP, [fn(7926).ActivityGamePlatforms.ANDROID]: IconKey.ANDROID, [fn(7926).ActivityGamePlatforms.IOS]: IconKey.IOS, [fn(7926).ActivityGamePlatforms.XBOX]: IconKey.XBOX, [fn(7926).ActivityGamePlatforms.PLAYSTATION_4]: IconKey.PLAYSTATION, [fn(7926).ActivityGamePlatforms.PLAYSTATION_5]: IconKey.PLAYSTATION, [fn(7926).ActivityGamePlatforms.SAMSUNG]: null, [fn(7926).ActivityGamePlatforms.EMBEDDED]: null, [fn(7926).ActivityGamePlatforms.META_QUEST]: IconKey.VR };
 export { getJoinFromSupportedPlatformsIconKeys };
 export function useJoinFromSupportedPlatformsIconKeys(platforms) {
   platforms = platforms.platforms;

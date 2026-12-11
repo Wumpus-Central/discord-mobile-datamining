@@ -1,7 +1,7 @@
-// === Module 8050: AgeVerificationRateLimitExperiment ===
+// === Module 8086: AgeVerificationRateLimitExperiment ===
 
-// Module 8050 (AgeVerificationRateLimitExperiment)
-import SafetyHubUtils from "SafetyHubUtils" /* 7998 */;
+// Module 8086 (AgeVerificationRateLimitExperiment)
+import SafetyHubUtils from "SafetyHubUtils" /* 8034 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

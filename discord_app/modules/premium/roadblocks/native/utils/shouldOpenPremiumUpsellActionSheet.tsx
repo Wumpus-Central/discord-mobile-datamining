@@ -1,9 +1,9 @@
-// === Module 9977: shouldOpenPremiumUpsellActionSheet ===
+// === Module 10012: shouldOpenPremiumUpsellActionSheet ===
 
-// Module 9977 (shouldOpenPremiumUpsellActionSheet)
+// Module 10012 (shouldOpenPremiumUpsellActionSheet)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9978 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9981 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10013 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10016 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/roadblocks/native/utils/shouldOpenPremiumUpsellActionSheet.tsx");

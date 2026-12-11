@@ -1,9 +1,9 @@
-// === Module 12064: StampIcon ===
+// === Module 12107: StampIcon ===
 
-// Module 12064 (StampIcon)
+// Module 12107 (StampIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod12065 from "module_12065" /* 12065 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod12108 from "module_12108" /* 12108 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StampIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12065, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12108, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

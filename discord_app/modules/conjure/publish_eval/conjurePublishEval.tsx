@@ -1,20 +1,20 @@
-// === Module 10810: conjurePublishEval ===
+// === Module 10847: conjurePublishEval ===
 
-// Module 10810 (conjurePublishEval)
+// Module 10847 (conjurePublishEval)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 10813 */;
-import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 10815 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 10850 */;
+import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 10852 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureChatStore from "ConjureChatStore" /* 7767 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
-import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 10811 */;
-import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 10812 */;
+import ConjureChatStore from "ConjureChatStore" /* 7801 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7820 */;
+import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 10848 */;
+import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 10849 */;
 
 const require = globalThis.__r;
 
@@ -50,8 +50,8 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   }, items1);
   let result = null;
   if (null != stateFromStores) {
-    result = tmp(10813).conjurePublishEvalShowAt(stateFromStores, arg1);
-    const tmpResult = tmp(10813);
+    result = tmp(10850).conjurePublishEvalShowAt(stateFromStores, arg1);
+    const tmpResult = tmp(10850);
   }
   importDefault = result;
   const items2 = [stateFromStores, result];
@@ -73,7 +73,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   if (createdAt == null) {
     createdAt = null;
   }
-  const conjureTipClock = stateFromStores(10814).useConjureTipClock(createdAt, memo);
+  const conjureTipClock = stateFromStores(10851).useConjureTipClock(createdAt, memo);
   if (null != stateFromStores) {
     if (null != result) {
       if (!tmpResult4.isConjurePublishEvalExpired(stateFromStores, conjureTipClock)) {
@@ -83,7 +83,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
     }
   }
   obj2 = { active: null, soaked: false };
-  const tmpResult3 = stateFromStores(10814);
+  const tmpResult3 = stateFromStores(10851);
 }
 let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
   let projectId = arg0;
@@ -171,7 +171,7 @@ let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
 };
 let closure_12 = [];
 let closure_14 = { quality: null, metExpectations: null, speed: null };
-let obj = { quality: _modDef4345["N94/JU"], metExpectations: _modDef4345["7mnit0"], speed: _modDef4345["J/xftE"] };
+let obj = { quality: _modDef4379["N94/JU"], metExpectations: _modDef4379["7mnit0"], speed: _modDef4379["J/xftE"] };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish_eval/conjurePublishEval.tsx");
 
@@ -352,7 +352,7 @@ export function conjurePublishEvalScoreLabel(dimension, score) {
   obj = { score, dimension: null };
   const intl2 = util.intl;
   obj.dimension = intl2.string(obj[dimension]);
-  return intl.formatToPlainString(_modDef4345.fML8aJ, obj);
+  return intl.formatToPlainString(_modDef4379.fML8aJ, obj);
 }
 export function useConjurePublishEvalForm(pending) {
   _require = pending;
@@ -480,7 +480,7 @@ export function useConjurePublishEvalForm(pending) {
   let stringResult = null;
   if (tmp7[0]) {
     const intl = require("util").intl;
-    stringResult = intl.string(require("module_4345").Nu6mEB);
+    stringResult = intl.string(require("module_4379").Nu6mEB);
   }
   obj3.error = stringResult;
   obj3.submit = callback1;

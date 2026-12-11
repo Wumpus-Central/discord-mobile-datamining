@@ -1,11 +1,11 @@
-// === Module 19046: useConjureLinkedApps ===
+// === Module 19092: useConjureLinkedApps ===
 
-// Module 19046 (useConjureLinkedApps)
-import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+// Module 19092 (useConjureLinkedApps)
+import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 
 const require = globalThis.__r;
 
@@ -386,7 +386,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   if (name == null) {
     let intl = tmp26(tmp27[7]).intl;
     let obj6 = { projectId };
-    name = intl.formatToPlainString(require("module_4345").HHCa93, obj6);
+    name = intl.formatToPlainString(require("module_4379").HHCa93, obj6);
   }
   const obj9 = { name, project: null, live: null, hasPreview: null, callers: null, targets: null, projects: null, names: null, failed: null, saved: null, setBuild: null, remove: null };
   if (stateFromStores1 == null) {

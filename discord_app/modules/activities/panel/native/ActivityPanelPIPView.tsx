@@ -1,20 +1,20 @@
-// === Module 19941: ActivityPanelPIPView ===
+// === Module 19988: ActivityPanelPIPView ===
 
-// Module 19941 (ActivityPanelPIPView)
+// Module 19988 (ActivityPanelPIPView)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11625 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14259 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19939 */;
-import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 19944 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11663 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14303 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19986 */;
+import useMorphablePanelGestureDefault from "useMorphablePanelGesture" /* 19991 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14311 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14355 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
 
 require = fn;
 class BaseActivityPanelPIPView {
@@ -323,18 +323,18 @@ class BaseActivityPanelPIPView {
   }
 }
 const View = fn(17).View;
-const ActivityPanelConstants = fn(5401);
+const ActivityPanelConstants = fn(5435);
 const ACTIVITY_PIP_SIZE = ActivityPanelConstants.ACTIVITY_PIP_SIZE;
 ({ ActivityPanelModes: closure_10, ACTIVITY_LAYOUT_PHYSICS_GESTURE: closure_11, ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_12, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: map1 } = ActivityPanelConstants);
-let closure_14 = fn(19780).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
+let closure_14 = fn(19827).DEFAULT_PORTRAIT_LETTERBOX_CONFIG;
 let ThemeTypes = fn(1071).ThemeTypes;
-const PIP_WINDOW_OFFSET = fn(11622).PIP_WINDOW_OFFSET;
-const ActivityLayoutMode = fn(12203).ActivityLayoutMode;
+const PIP_WINDOW_OFFSET = fn(11660).PIP_WINDOW_OFFSET;
+const ActivityLayoutMode = fn(12246).ActivityLayoutMode;
 let jsx = fn(21).jsx;
 let closure_19 = { duration: 300 };
 const native = fn(1188);
 const boxShadowStyle = native.generateBoxShadowStyle(fn(1188).EXPERIMENTAL_HIGH_ELEVATION_SHADOW_PARAMS);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { wrapper: null, mask: null };
 let merged = Object.assign(ACTIVITY_PIP_SIZE);
 const merged1 = Object.assign(boxShadowStyle);

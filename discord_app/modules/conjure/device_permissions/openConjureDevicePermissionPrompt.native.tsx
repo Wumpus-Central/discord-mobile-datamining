@@ -1,10 +1,10 @@
-// === Module 10797: openConjureDevicePermissionPrompt ===
+// === Module 10834: openConjureDevicePermissionPrompt ===
 
-// Module 10797 (openConjureDevicePermissionPrompt)
+// Module 10834 (openConjureDevicePermissionPrompt)
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import AlertModal from "AlertModal" /* 5651 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10796 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import AlertModal from "AlertModal" /* 5685 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10833 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/device_permissions/openConjureDevicePermissionPrompt.native.tsx");
@@ -19,9 +19,9 @@ export default function _default(arg0) {
     const mapped = closure_1_1.map(conjureDevicePermissions.getConjureDevicePermissionLabel);
     obj2.content = mapped.join("\n");
     const intl = util.intl;
-    obj2.confirmText = intl.string(_modDef4345.xbsXd9);
+    obj2.confirmText = intl.string(_modDef4379.xbsXd9);
     const intl2 = util.intl;
-    obj2.cancelText = intl2.string(_modDef4345.rDyl56);
+    obj2.cancelText = intl2.string(_modDef4379.rDyl56);
     obj2.onConfirm = function onConfirm() {
       return closure_0(true);
     };

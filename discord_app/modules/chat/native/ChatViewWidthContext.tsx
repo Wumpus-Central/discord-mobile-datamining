@@ -1,6 +1,6 @@
-// === Module 11841: ChatViewWidthContext ===
+// === Module 11884: ChatViewWidthContext ===
 
-// Module 11841 (ChatViewWidthContext)
+// Module 11884 (ChatViewWidthContext)
 import noop from "module_19" /* 19 */;
 
 const context = noop.createContext(null);

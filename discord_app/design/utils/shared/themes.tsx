@@ -1,6 +1,6 @@
-// === Module 5226: themes ===
+// === Module 5260: themes ===
 
-// Module 5226 (themes)
+// Module 5260 (themes)
 import Constants from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 

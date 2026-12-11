@@ -1,6 +1,6 @@
-// === Module 8649: ContentInventoryEntryType ===
+// === Module 8685: ContentInventoryEntryType ===
 
-// Module 8649 (ContentInventoryEntryType)
+// Module 8685 (ContentInventoryEntryType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryEntryType.tsx");

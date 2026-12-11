@@ -1,16 +1,16 @@
-// === Module 12867: TraitPicker ===
+// === Module 12910: TraitPicker ===
 
-// Module 12867 (TraitPicker)
+// Module 12910 (TraitPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef3563 from "module_3563" /* 3563 */;
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5383 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6504 */;
-import CheckpointTextDefault from "CheckpointText" /* 12797 */;
-import TraitOptionListDefault from "TraitOptionList" /* 12865 */;
-import TraitOptionDetailsDefault from "TraitOptionDetails" /* 12868 */;
-import useTraitPicker from "useTraitPicker" /* 12870 */;
+import _modDef3597 from "module_3597" /* 3597 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5417 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6538 */;
+import CheckpointTextDefault from "CheckpointText" /* 12840 */;
+import TraitOptionListDefault from "TraitOptionList" /* 12908 */;
+import TraitOptionDetailsDefault from "TraitOptionDetails" /* 12911 */;
+import useTraitPicker from "useTraitPicker" /* 12913 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -19,7 +19,7 @@ function EarnedCountHeader(customizationOption) {
   const tmp = closure_9();
   const customizationOptionName = CheckpointCustomizationUtils.getCustomizationOptionName(customizationOption.customizationOption);
   const intl = util.intl;
-  const combined = "" + customizationOptionName + ", " + intl.formatToPlainString(_modDef3563.Vfq58K, {
+  const combined = "" + customizationOptionName + ", " + intl.formatToPlainString(_modDef3597.Vfq58K, {
     earnedCount,
     totalCount,
     countHook(arg0) {
@@ -28,7 +28,7 @@ function EarnedCountHeader(customizationOption) {
   });
   const obj3 = { variant: "body-md/medium", color: "text-default", style: tmp.earnedRow, accessibilityRole: "header", accessibilityLabel: combined, children: null };
   const intl2 = util.intl;
-  obj3.children = intl2.format(_modDef3563.Vfq58K, {
+  obj3.children = intl2.format(_modDef3597.Vfq58K, {
     earnedCount,
     totalCount,
     countHook(children, arg1) {
@@ -144,14 +144,14 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
 const createElement = fn(19).createElement;
-const createStyles = fn(5204);
-let obj2 = { container: { gap: fn(12865).TRAIT_OPTION_SPACING }, earnedRow: null, landscapeGap: null, details: null, landscapeScrollContent: null };
-let obj3 = { gap: fn(12865).TRAIT_OPTION_SPACING };
-obj2.earnedRow = { paddingHorizontal: fn(12865).CONTENT_INSET };
-let obj4 = { paddingHorizontal: fn(12865).CONTENT_INSET };
+const createStyles = fn(5238);
+let obj2 = { container: { gap: fn(12908).TRAIT_OPTION_SPACING }, earnedRow: null, landscapeGap: null, details: null, landscapeScrollContent: null };
+let obj3 = { gap: fn(12908).TRAIT_OPTION_SPACING };
+obj2.earnedRow = { paddingHorizontal: fn(12908).CONTENT_INSET };
+let obj4 = { paddingHorizontal: fn(12908).CONTENT_INSET };
 obj2.landscapeGap = { flexGrow: 1, minHeight: nativeDefault.space.PX_8, maxHeight: nativeDefault.space.PX_16 };
 let obj5 = { flexGrow: 1, minHeight: nativeDefault.space.PX_8, maxHeight: nativeDefault.space.PX_16 };
-obj2.details = { paddingHorizontal: fn(12865).CONTENT_INSET };
+obj2.details = { paddingHorizontal: fn(12908).CONTENT_INSET };
 obj2.landscapeScrollContent = { flexGrow: 1, justifyContent: "center" };
 const React6 = createStyles.createStyles(obj2);
 const size = fn(2);

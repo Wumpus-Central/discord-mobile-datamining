@@ -1,9 +1,9 @@
-// === Module 15677: UserProfileOverscrollBanner ===
+// === Module 15721: UserProfileOverscrollBanner ===
 
-// Module 15677 (UserProfileOverscrollBanner)
+// Module 15721 (UserProfileOverscrollBanner)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8839 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10723 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8875 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10759 */;
 import noop from "module_19" /* 19 */;
 import module_1659 from "module_1659" /* 1659 */;
 

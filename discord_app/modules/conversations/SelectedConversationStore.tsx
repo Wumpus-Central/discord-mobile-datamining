@@ -1,9 +1,9 @@
-// === Module 11837: SelectedConversationStore ===
+// === Module 11880: SelectedConversationStore ===
 
-// Module 11837 (SelectedConversationStore)
+// Module 11880 (SelectedConversationStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 11838 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11881 */;
 
 let c1 = null;
 let closure_2 = 0;

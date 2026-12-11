@@ -1,12 +1,12 @@
-// === Module 11925: useAppFrame ===
+// === Module 11968: useAppFrame ===
 
-// Module 11925 (useAppFrame)
+// Module 11968 (useAppFrame)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import DeviceUtils from "DeviceUtils" /* 5161 */;
-import useChatLayoutDefault from "useChatLayout" /* 5382 */;
-import createStyles from "createStyles" /* 5204 */;
+import DeviceUtils from "DeviceUtils" /* 5195 */;
+import useChatLayoutDefault from "useChatLayout" /* 5416 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = _mod17.StyleSheet;

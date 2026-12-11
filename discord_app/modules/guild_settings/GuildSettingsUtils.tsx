@@ -1,9 +1,9 @@
-// === Module 20654: GuildSettingsUtils ===
+// === Module 20702: GuildSettingsUtils ===
 
-// Module 20654 (GuildSettingsUtils)
+// Module 20702 (GuildSettingsUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5111 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19302 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5145 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19349 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

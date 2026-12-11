@@ -1,9 +1,9 @@
-// === Module 16057: Atoms ===
+// === Module 16099: Atoms ===
 
-// Module 16057 (Atoms)
+// Module 16099 (Atoms)
 import _mod17 from "module_17" /* 17 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8223 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8259 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/void/Atoms/native/Atoms.tsx");

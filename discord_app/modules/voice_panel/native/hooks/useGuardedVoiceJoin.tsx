@@ -1,16 +1,16 @@
-// === Module 18720: useGuardedVoiceJoin ===
+// === Module 18765: useGuardedVoiceJoin ===
 
-// Module 18720 (useGuardedVoiceJoin)
-import useAlertStore from "useAlertStore" /* 5647 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6037 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7957 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15071 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 18722 */;
-import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 18723 */;
-import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 18726 */;
-import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 18727 */;
+// Module 18765 (useGuardedVoiceJoin)
+import useAlertStore from "useAlertStore" /* 5681 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6071 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7993 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15115 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 18767 */;
+import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 18768 */;
+import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 18771 */;
+import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 18772 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 
 const require = globalThis.__r;
 const VoicePanelSpoilerAlertDefault = VoicePanelSpoilerAlert;

@@ -1,15 +1,15 @@
-// === Module 18243: MessagesEmptyState ===
+// === Module 18288: MessagesEmptyState ===
 
-// Module 18243 (MessagesEmptyState)
+// Module 18288 (MessagesEmptyState)
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5732 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 9913 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17144 */;
-import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 18244 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5766 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 9948 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17189 */;
+import ActivitiesTogetherSpotIllustration from "ActivitiesTogetherSpotIllustration" /* 18289 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_8 = createStyles.createStyles({ container: { flex: 1, justifyContent: "center" }, scrollViewContentContainer: { flexGrow: 2 }, innerContainer: { alignItems: "center", justifyContent: "center" }, imageContainer: { alignItems: "center", marginBottom: 24 }, textWrapper: { paddingHorizontal: 48 }, body: { marginBottom: 24, textAlign: "center" }, title: { textAlign: "center", fontSize: 18, marginBottom: 8 }, buttonWrapper: { paddingHorizontal: 16, paddingBottom: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/messages/MessagesEmptyState.tsx");

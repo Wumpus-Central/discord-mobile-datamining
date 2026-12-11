@@ -1,11 +1,11 @@
-// === Module 19114: ConjurePublishStatusBadge ===
+// === Module 19161: ConjurePublishStatusBadge ===
 
-// Module 19114 (ConjurePublishStatusBadge)
+// Module 19161 (ConjurePublishStatusBadge)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13545 */;
-import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 19113 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13588 */;
+import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 19160 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -50,9 +50,9 @@ function ConjurePublishSpinner() {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { dot: null, spinner: null };
-let size = { width: fn(19113).CONJURE_HEADER_BADGE_SIZE, height: fn(19113).CONJURE_HEADER_BADGE_SIZE, borderRadius: fn(19113).CONJURE_HEADER_BADGE_SIZE / 2, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
+let size = { width: fn(19160).CONJURE_HEADER_BADGE_SIZE, height: fn(19160).CONJURE_HEADER_BADGE_SIZE, borderRadius: fn(19160).CONJURE_HEADER_BADGE_SIZE / 2, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj2.dot = size;
 obj2.spinner = { width: 12, height: 12 };
 let closure_6 = createStyles.createStyles(obj2);

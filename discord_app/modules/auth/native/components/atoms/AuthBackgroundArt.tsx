@@ -1,8 +1,8 @@
-// === Module 6654: AuthBackgroundArt ===
+// === Module 6688: AuthBackgroundArt ===
 
-// Module 6654 (AuthBackgroundArt)
-import timing_timing from "timing/timing" /* 5751 */;
-import timingPresets from "timingPresets" /* 6656 */;
+// Module 6688 (AuthBackgroundArt)
+import timing_timing from "timing/timing" /* 5785 */;
+import timingPresets from "timingPresets" /* 6690 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/auth/native/components/atoms/AuthBackgroundArt.tsx");
 
 export default noop.memo(function AuthBackgroundArt() {
-  const tmp3 = sharedValue(6655)();
+  const tmp3 = sharedValue(6689)();
   _require = tmp3;
   let num = 0;
   if ("square" === tmp3) {
@@ -57,15 +57,15 @@ export default noop.memo(function AuthBackgroundArt() {
   const animatedStyle = require("module_1659").useAnimatedStyle(AuthBackgroundArtTsx1);
   const obj3 = { backgroundImageSource: null, backgroundImageCover: true };
   const tmp4Result = require("module_1659");
-  obj3.backgroundImageSource = sharedValue(6660);
-  const items3 = [closure_6(sharedValue(6657), obj3), ];
+  obj3.backgroundImageSource = sharedValue(6694);
+  const items3 = [closure_6(sharedValue(6691), obj3), ];
   const obj4 = { style: null, children: null };
   const items4 = [StyleSheet.absoluteFill, animatedStyle];
   obj4.style = items4;
   const obj5 = { backgroundImageSource: null, backgroundImageCover: true };
-  const tmpResult = sharedValue(6657);
-  obj5.backgroundImageSource = sharedValue(6661);
-  obj4.children = closure_6(sharedValue(6657), obj5);
+  const tmpResult = sharedValue(6691);
+  obj5.backgroundImageSource = sharedValue(6695);
+  obj4.children = closure_6(sharedValue(6691), obj5);
   items3[1] = closure_6(sharedValue(1659).View, obj4);
   obj2.children = items3;
   return closure_7(View, obj2);

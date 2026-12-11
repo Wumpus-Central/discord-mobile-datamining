@@ -1,7 +1,7 @@
-// === Module 14966: showReportModalForUserWidget ===
+// === Module 15010: showReportModalForUserWidget ===
 
-// Module 14966 (showReportModalForUserWidget)
-import ReportModals from "ReportModals" /* 8276 */;
+// Module 15010 (showReportModalForUserWidget)
+import ReportModals from "ReportModals" /* 8312 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 
 const require = globalThis.__r;

@@ -1,11 +1,11 @@
-// === Module 18029: ManageSponsoredContentSetting ===
+// === Module 18074: ManageSponsoredContentSetting ===
 
-// Module 18029 (ManageSponsoredContentSetting)
+// Module 18074 (ManageSponsoredContentSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import _modDef2318 from "module_2318" /* 2318 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import _modDef2320 from "module_2320" /* 2320 */;
+import SettingsConstants from "SettingsConstants" /* 8475 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -13,7 +13,7 @@ const require = globalThis.__r;
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef2318.yyhs9L);
+    return intl.string(_modDef2320.yyhs9L);
   },
   parent: SettingsConstants.MobileUserSettings.SPONSORED_CONTENT_PREFERENCES,
   screen: {

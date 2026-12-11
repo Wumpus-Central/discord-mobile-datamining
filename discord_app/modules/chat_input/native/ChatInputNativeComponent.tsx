@@ -1,17 +1,17 @@
-// === Module 13166: chat_input/ChatInputNativeComponent ===
+// === Module 13209: chat_input/ChatInputNativeComponent ===
 
-// Module 13166 (chat_input/ChatInputNativeComponent)
+// Module 13209 (chat_input/ChatInputNativeComponent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ColorUtils from "ColorUtils" /* 5201 */;
-import shared from "shared" /* 5211 */;
-import useTheme from "useTheme" /* 6013 */;
-import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12935 */;
-import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13167 */;
-import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13168 */;
+import ColorUtils from "ColorUtils" /* 5235 */;
+import shared from "shared" /* 5245 */;
+import useTheme from "useTheme" /* 6047 */;
+import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12978 */;
+import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13210 */;
+import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13211 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5228 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5262 */;
 
 require = fn;
 class ChatInputNativeComponent {
@@ -97,7 +97,7 @@ class ChatInputNativeComponent {
   }
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { style: { flex: 1 }, textColor: { color: nativeDefault.colors.TEXT_DEFAULT }, placeholderColor: null };
 let obj3 = { color: nativeDefault.colors.TEXT_DEFAULT };
 obj2.placeholderColor = { color: nativeDefault.colors.TEXT_MUTED };

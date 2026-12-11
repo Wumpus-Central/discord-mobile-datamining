@@ -1,8 +1,8 @@
-// === Module 6124: StickersTypes ===
+// === Module 6158: StickersTypes ===
 
-// Module 6124 (StickersTypes)
-import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5069 */;
-import shared from "shared" /* 5211 */;
+// Module 6158 (StickersTypes)
+import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5103 */;
+import shared from "shared" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 const TypeTag = js_shim_PlainRecord.TypeTag;

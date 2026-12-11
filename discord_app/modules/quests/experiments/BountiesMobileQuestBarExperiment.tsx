@@ -1,6 +1,6 @@
-// === Module 17017: BountiesMobileQuestBarExperiment ===
+// === Module 17062: BountiesMobileQuestBarExperiment ===
 
-// Module 17017 (BountiesMobileQuestBarExperiment)
+// Module 17062 (BountiesMobileQuestBarExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// === Module 12820: CheckpointUnavailableScreen ===
+// === Module 12863: CheckpointUnavailableScreen ===
 
-// Module 12820 (CheckpointUnavailableScreen)
+// Module 12863 (CheckpointUnavailableScreen)
 import nativeDefault from "native" /* 575 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12795 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12838 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { container: { flexGrow: 1, justifyContent: "center", gap: nativeDefault.space.PX_32, paddingBottom: nativeDefault.space.PX_64 } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);

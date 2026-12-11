@@ -1,16 +1,16 @@
-// === Module 8805: ProfileFrameLayerParser ===
+// === Module 8841: ProfileFrameLayerParser ===
 
-// Module 8805 (ProfileFrameLayerParser)
-import ProfileFrameLayerType from "ProfileFrameLayerType" /* 8807 */;
-import ProfileFrameLayerAnchor from "ProfileFrameLayerAnchor" /* 8808 */;
+// Module 8841 (ProfileFrameLayerParser)
+import ProfileFrameLayerType from "ProfileFrameLayerType" /* 8843 */;
+import ProfileFrameLayerAnchor from "ProfileFrameLayerAnchor" /* 8844 */;
 import _toArray from "_toArray" /* 717 */;
 
 require = fn;
 const preview = "preview";
 const responsive = "responsive";
-const items = [fn(8807).ProfileFrameLayerType.STAPLE, fn(8807).ProfileFrameLayerType.RAIL, fn(8807).ProfileFrameLayerType.BORDER];
+const items = [fn(8843).ProfileFrameLayerType.STAPLE, fn(8843).ProfileFrameLayerType.RAIL, fn(8843).ProfileFrameLayerType.BORDER];
 const set = new Set(items);
-const items1 = [fn(8808).ProfileFrameLayerAnchor.TOP, fn(8808).ProfileFrameLayerAnchor.BOTTOM, fn(8808).ProfileFrameLayerAnchor.CENTER];
+const items1 = [fn(8844).ProfileFrameLayerAnchor.TOP, fn(8844).ProfileFrameLayerAnchor.BOTTOM, fn(8844).ProfileFrameLayerAnchor.CENTER];
 const set1 = new Set(items1);
 let obj2 = { WRONG_PART_COUNT: "wrong_part_count", INVALID_INDEX: "invalid_index", INVALID_TYPE: "invalid_type", INVALID_ANCHOR: "invalid_anchor", INVALID_RESPONSIVE: "invalid_responsive", BORDER_HAS_ANCHOR: "border_has_anchor" };
 let obj3 = { [obj2.WRONG_PART_COUNT]: "wrong filename format", [obj2.INVALID_INDEX]: "invalid index" };
@@ -20,13 +20,13 @@ const items3 = [...set1];
 obj3[obj2.INVALID_ANCHOR] = "invalid anchor (expected: " + items3.join(", ") + ")";
 obj3[obj2.INVALID_RESPONSIVE] = "invalid suffix (expected '" + "responsive" + "')";
 obj3[obj2.BORDER_HAS_ANCHOR] = "border layers must omit the anchor";
-const dependencyMap = { [fn(8806).ProfileFrameLayerOrder.FRONT]: 0, [fn(8806).ProfileFrameLayerOrder.BACK]: 1 };
+const dependencyMap = { [fn(8842).ProfileFrameLayerOrder.FRONT]: 0, [fn(8842).ProfileFrameLayerOrder.BACK]: 1 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/profile_frames/tooling/ProfileFrameLayerParser.tsx");
 
 export const PREVIEW_FILENAME = "preview";
 export const RESPONSIVE_KEYWORD = "responsive";
-export const FOLDER_ORDER_MAP = { foreground: fn(8806).ProfileFrameLayerOrder.FRONT, background: fn(8806).ProfileFrameLayerOrder.BACK };
+export const FOLDER_ORDER_MAP = { foreground: fn(8842).ProfileFrameLayerOrder.FRONT, background: fn(8842).ProfileFrameLayerOrder.BACK };
 export const ParseErrorKind = obj2;
 export const PARSE_ERROR_LABELS = obj3;
 export function parseLayerFilename(str) {

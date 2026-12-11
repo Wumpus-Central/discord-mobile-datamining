@@ -1,6 +1,6 @@
-// === Module 14922: WidgetActionCreators ===
+// === Module 14965: WidgetActionCreators ===
 
-// Module 14922 (WidgetActionCreators)
+// Module 14965 (WidgetActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -122,7 +122,7 @@ export default {
       const request1 = {
         url: upload_url,
         body: closure_129_0,
-        headers: { "Content-Type": closure_0(7813).WIDGET_CLIP_CONTENT_TYPE },
+        headers: { "Content-Type": closure_0(7847).WIDGET_CLIP_CONTENT_TYPE },
         onRequestProgress(direction) {
           let tmp = "upload" === direction.direction;
           if (tmp) {

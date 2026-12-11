@@ -1,7 +1,7 @@
-// === Module 9755: MobileAppDatabaseManager ===
+// === Module 9790: MobileAppDatabaseManager ===
 
-// Module 9755 (MobileAppDatabaseManager)
-import AppDatabaseManager from "AppDatabaseManager" /* 9756 */;
+// Module 9790 (MobileAppDatabaseManager)
+import AppDatabaseManager from "AppDatabaseManager" /* 9791 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

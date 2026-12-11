@@ -1,181 +1,9 @@
-// === Module 5163: getBurstAnimation ===
+// === Module 5197: getBurstAnimation ===
 
-// Module 5163 (getBurstAnimation)
+// Module 5197 (getBurstAnimation)
 import asyncGeneratorStepDefault from "asyncGeneratorStep" /* 5 */;
 
 const items = [
-  {
-    load() {
-      return closure_0(5164);
-    }
-  },
-  {
-    load() {
-      return closure_0(5165);
-    }
-  },
-  {
-    load() {
-      return closure_0(5166);
-    }
-  },
-  {
-    load() {
-      return closure_0(5167);
-    }
-  },
-  {
-    load() {
-      return closure_0(5168);
-    }
-  },
-  {
-    load() {
-      return closure_0(5169);
-    }
-  },
-  {
-    load() {
-      return closure_0(5170);
-    }
-  },
-  {
-    load() {
-      return closure_0(5171);
-    }
-  },
-  {
-    load() {
-      return closure_0(5172);
-    }
-  },
-  {
-    load() {
-      return closure_0(5173);
-    }
-  },
-  {
-    load() {
-      return closure_0(5174);
-    }
-  },
-  {
-    load() {
-      return closure_0(5175);
-    }
-  },
-  {
-    load() {
-      return closure_0(5176);
-    }
-  },
-  {
-    load() {
-      return closure_0(5177);
-    }
-  },
-  {
-    load() {
-      return closure_0(5178);
-    }
-  },
-  {
-    load() {
-      return closure_0(5179);
-    }
-  },
-  {
-    load() {
-      return closure_0(5180);
-    }
-  },
-  {
-    load() {
-      return closure_0(5181);
-    }
-  }
-];
-const items1 = [
-  {
-    load() {
-      return closure_0(5182);
-    }
-  },
-  {
-    load() {
-      return closure_0(5183);
-    }
-  },
-  {
-    load() {
-      return closure_0(5184);
-    }
-  },
-  {
-    load() {
-      return closure_0(5185);
-    }
-  },
-  {
-    load() {
-      return closure_0(5186);
-    }
-  },
-  {
-    load() {
-      return closure_0(5187);
-    }
-  },
-  {
-    load() {
-      return closure_0(5188);
-    }
-  },
-  {
-    load() {
-      return closure_0(5189);
-    }
-  },
-  {
-    load() {
-      return closure_0(5190);
-    }
-  },
-  {
-    load() {
-      return closure_0(5191);
-    }
-  },
-  {
-    load() {
-      return closure_0(5192);
-    }
-  },
-  {
-    load() {
-      return closure_0(5193);
-    }
-  },
-  {
-    load() {
-      return closure_0(5194);
-    }
-  },
-  {
-    load() {
-      return closure_0(5195);
-    }
-  },
-  {
-    load() {
-      return closure_0(5196);
-    }
-  },
-  {
-    load() {
-      return closure_0(5197);
-    }
-  },
   {
     load() {
       return closure_0(5198);
@@ -184,6 +12,178 @@ const items1 = [
   {
     load() {
       return closure_0(5199);
+    }
+  },
+  {
+    load() {
+      return closure_0(5200);
+    }
+  },
+  {
+    load() {
+      return closure_0(5201);
+    }
+  },
+  {
+    load() {
+      return closure_0(5202);
+    }
+  },
+  {
+    load() {
+      return closure_0(5203);
+    }
+  },
+  {
+    load() {
+      return closure_0(5204);
+    }
+  },
+  {
+    load() {
+      return closure_0(5205);
+    }
+  },
+  {
+    load() {
+      return closure_0(5206);
+    }
+  },
+  {
+    load() {
+      return closure_0(5207);
+    }
+  },
+  {
+    load() {
+      return closure_0(5208);
+    }
+  },
+  {
+    load() {
+      return closure_0(5209);
+    }
+  },
+  {
+    load() {
+      return closure_0(5210);
+    }
+  },
+  {
+    load() {
+      return closure_0(5211);
+    }
+  },
+  {
+    load() {
+      return closure_0(5212);
+    }
+  },
+  {
+    load() {
+      return closure_0(5213);
+    }
+  },
+  {
+    load() {
+      return closure_0(5214);
+    }
+  },
+  {
+    load() {
+      return closure_0(5215);
+    }
+  }
+];
+const items1 = [
+  {
+    load() {
+      return closure_0(5216);
+    }
+  },
+  {
+    load() {
+      return closure_0(5217);
+    }
+  },
+  {
+    load() {
+      return closure_0(5218);
+    }
+  },
+  {
+    load() {
+      return closure_0(5219);
+    }
+  },
+  {
+    load() {
+      return closure_0(5220);
+    }
+  },
+  {
+    load() {
+      return closure_0(5221);
+    }
+  },
+  {
+    load() {
+      return closure_0(5222);
+    }
+  },
+  {
+    load() {
+      return closure_0(5223);
+    }
+  },
+  {
+    load() {
+      return closure_0(5224);
+    }
+  },
+  {
+    load() {
+      return closure_0(5225);
+    }
+  },
+  {
+    load() {
+      return closure_0(5226);
+    }
+  },
+  {
+    load() {
+      return closure_0(5227);
+    }
+  },
+  {
+    load() {
+      return closure_0(5228);
+    }
+  },
+  {
+    load() {
+      return closure_0(5229);
+    }
+  },
+  {
+    load() {
+      return closure_0(5230);
+    }
+  },
+  {
+    load() {
+      return closure_0(5231);
+    }
+  },
+  {
+    load() {
+      return closure_0(5232);
+    }
+  },
+  {
+    load() {
+      return closure_0(5233);
     }
   }
 ];
@@ -244,7 +244,7 @@ let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
           return obj4;
         } else {
           const _HermesInternal = HermesInternal;
-          burstAnimationHash = closure_0(5200).getBurstAnimationHash("" + closure_132_0 + closure_132_1 + closure_132_2);
+          burstAnimationHash = closure_0(5234).getBurstAnimationHash("" + closure_132_0 + closure_132_1 + closure_132_2);
           let loadResult = closure_5;
           if (closure_132_3) {
             let tmp6 = closure_2;
@@ -252,7 +252,7 @@ let closure_0 = asyncGeneratorStepDefault((arg0, arg1, arg2) => {
             tmp6 = length;
           }
           closure_132_5 = tmp6[burstAnimationHash % length.length];
-          const obj5 = closure_0(5200);
+          const obj5 = closure_0(5234);
           loadResult = closure_132_5.load();
           const lottieJson = closure_0(1117).loadLottieJson(loadResult);
           c7 = 3;

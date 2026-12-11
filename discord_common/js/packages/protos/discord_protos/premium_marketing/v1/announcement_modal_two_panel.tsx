@@ -1,11 +1,11 @@
-// === Module 9629: announcement_modal_two_panel ===
+// === Module 9664: announcement_modal_two_panel ===
 
-// Module 9629 (announcement_modal_two_panel)
+// Module 9664 (announcement_modal_two_panel)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9590 */;
-import cta_button from "cta_button" /* 9592 */;
-import theme_aware_asset from "theme_aware_asset" /* 9594 */;
-import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9628 */;
+import localized_string from "localized_string" /* 9625 */;
+import cta_button from "cta_button" /* 9627 */;
+import theme_aware_asset from "theme_aware_asset" /* 9629 */;
+import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9663 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

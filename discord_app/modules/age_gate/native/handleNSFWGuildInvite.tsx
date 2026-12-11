@@ -1,16 +1,16 @@
-// === Module 11946: handleNSFWGuildInvite ===
+// === Module 11989: handleNSFWGuildInvite ===
 
-// Module 11946 (handleNSFWGuildInvite)
+// Module 11989 (handleNSFWGuildInvite)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import GuildRecord from "GuildRecord" /* 5071 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5864 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5870 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5871 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7691 */;
-import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 11947 */;
-import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 11948 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildRecord from "GuildRecord" /* 5105 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5898 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5904 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5905 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7725 */;
+import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 11990 */;
+import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 11991 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

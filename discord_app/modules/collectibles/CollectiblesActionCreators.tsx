@@ -1,25 +1,25 @@
-// === Module 8304: CollectiblesActionCreators ===
+// === Module 8340: CollectiblesActionCreators ===
 
-// Module 8304 (CollectiblesActionCreators)
+// Module 8340 (CollectiblesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8317 */;
-import LayerActionCreators from "LayerActionCreators" /* 8349 */;
-import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8350 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8351 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8357 */;
-import CollectiblesMarketingReleaseType from "CollectiblesMarketingReleaseType" /* 8359 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8353 */;
+import LayerActionCreators from "LayerActionCreators" /* 8385 */;
+import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8386 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8387 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8393 */;
+import CollectiblesMarketingReleaseType from "CollectiblesMarketingReleaseType" /* 8395 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5728 */;
+import DevSettingsStore from "DevSettingsStore" /* 5762 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8305 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8320 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8321 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8307 */;
-import CollectiblesPurchaseRecord from "CollectiblesPurchaseRecord" /* 8332 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8341 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8356 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8357 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8343 */;
+import CollectiblesPurchaseRecord from "CollectiblesPurchaseRecord" /* 8368 */;
 
 require = fn;
 function openCollectiblesShop(arg0) {
@@ -815,16 +815,16 @@ let closure_32 = async function _fetchCollectiblesShopHome() {
     return value;
   })();
 };
-const addDebugLog = fn(8319).addDebugLog;
-let closure_11 = fn(8322).CollectiblesCategoriesRecord;
-const CollectiblesMarketingRecord = fn(8326);
+const addDebugLog = fn(8355).addDebugLog;
+let closure_11 = fn(8358).CollectiblesCategoriesRecord;
+const CollectiblesMarketingRecord = fn(8362);
 ({ CollectiblesMarketingsRecord: closure_12, rehydratePersistedMarketings: map1 } = CollectiblesMarketingRecord);
-let closure_16 = fn(8333).CollectiblesShopHomeRecord;
+let closure_16 = fn(8369).CollectiblesShopHomeRecord;
 const constants = fn(1073).CollectiblesMobileShopScreen;
 const Constants = fn(1071);
 ({ Endpoints: closure_18, Routes, UserSettingsSections: closure_19 } = Constants);
-const CollectiblesShopHomeStore = fn(8347);
-const CollectiblesShopStore = fn(8348);
+const CollectiblesShopHomeStore = fn(8383);
+const CollectiblesShopStore = fn(8384);
 let result = 10 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/collectibles/CollectiblesActionCreators.tsx");
@@ -833,7 +833,7 @@ export default { openCollectiblesShop, closeCollectiblesShop, fetchCollectiblesP
 export { openCollectiblesShop };
 export { openCollectiblesShopMobile };
 export function isCollectiblesShopOpen() {
-  const rootNavigationRef = isCollectiblesShopRoute(5380).getRootNavigationRef();
+  const rootNavigationRef = isCollectiblesShopRoute(5414).getRootNavigationRef();
   const tmp = null == rootNavigationRef || !rootNavigationRef.isReady();
   let tmp2 = !tmp;
   if (!tmp) {

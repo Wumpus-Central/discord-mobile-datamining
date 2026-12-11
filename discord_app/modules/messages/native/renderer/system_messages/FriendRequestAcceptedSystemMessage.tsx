@@ -1,15 +1,15 @@
-// === Module 8589: FriendRequestAcceptedSystemMessage ===
+// === Module 8625: FriendRequestAcceptedSystemMessage ===
 
-// Module 8589 (FriendRequestAcceptedSystemMessage)
+// Module 8625 (FriendRequestAcceptedSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import createStyles from "createStyles" /* 5204 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8401 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8429 */;
-import _modDef8590 from "module_8590" /* 8590 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import createStyles from "createStyles" /* 5238 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8437 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8465 */;
+import _modDef8626 from "module_8626" /* 8626 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -66,7 +66,7 @@ export function createFriendRequestAcceptedSystemMessage(message) {
             formatToPartsResult = formatToParts(t.hyPOTm, obj2);
           }
           const obj6 = { content: formatToPartsResult, iconUrl: null, textColor: null };
-          obj6.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8590);
+          obj6.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8626);
           obj6.textColor = undefined;
           const merged1 = Object.assign(createCommonMessageDefault(message));
           return obj6;

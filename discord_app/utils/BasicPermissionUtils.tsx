@@ -1,6 +1,6 @@
-// === Module 5145: BasicPermissionUtils ===
+// === Module 5179: BasicPermissionUtils ===
 
-// Module 5145 (BasicPermissionUtils)
+// Module 5179 (BasicPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

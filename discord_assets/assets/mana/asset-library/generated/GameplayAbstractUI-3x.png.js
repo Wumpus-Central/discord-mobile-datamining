@@ -1,6 +1,6 @@
-// === Module 19778: ? ===
+// === Module 19825: ? ===
 
-// Module 19778
+// Module 19825
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GameplayAbstractUI-3x.png.js");

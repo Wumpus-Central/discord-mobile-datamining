@@ -1,6 +1,6 @@
-// === Module 20298: NativeImageLoadMetricsModule ===
+// === Module 20346: NativeImageLoadMetricsModule ===
 
-// Module 20298 (NativeImageLoadMetricsModule)
+// Module 20346 (NativeImageLoadMetricsModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

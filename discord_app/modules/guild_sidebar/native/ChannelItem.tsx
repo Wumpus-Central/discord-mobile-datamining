@@ -1,18 +1,18 @@
-// === Module 18307: ChannelItem ===
+// === Module 18352: ChannelItem ===
 
-// Module 18307 (ChannelItem)
+// Module 18352 (ChannelItem)
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6715 */;
-import BookCheckIcon2 from "BookCheckIcon" /* 6760 */;
-import BaseChannelItem from "BaseChannelItem" /* 13302 */;
-import _modDef18308 from "module_18308" /* 18308 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6749 */;
+import BookCheckIcon2 from "BookCheckIcon" /* 6794 */;
+import BaseChannelItem from "BaseChannelItem" /* 13345 */;
+import _modDef18353 from "module_18353" /* 18353 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import PresenceStore from "PresenceStore" /* 5620 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -65,7 +65,7 @@ function ChannelIcon(arg0) {
       }
     }
     if (tmp2) {
-      let tmp12 = _modDef18308;
+      let tmp12 = _modDef18353;
       let BookCheckIcon = BookCheckIcon2.BookCheckIcon;
       let tmp9 = require;
     } else {
@@ -89,7 +89,7 @@ function ChannelIcon(arg0) {
       obj19 = {};
     }
     const merged = Object.assign(obj19);
-    return state(tmp9(13302).BaseChannelIcon, obj10);
+    return state(tmp9(13345).BaseChannelIcon, obj10);
   }
 }
 function DMChannelIcon(userId) {
@@ -118,23 +118,23 @@ const View = fn(17).View;
 const Constants = fn(1071);
 const ChannelTypes = Constants.ChannelTypes;
 const Routes = Constants.Routes;
-const StaticChannelRoute = fn(5060).StaticChannelRoute;
-const UnreadSetting = fn(6064).UnreadSetting;
+const StaticChannelRoute = fn(5094).StaticChannelRoute;
+const UnreadSetting = fn(6098).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [, ];
 ({ GUILD_VOICE: arr[0], GUILD_STAGE_VOICE: arr[1] } = ChannelTypes);
 const set = new Set(items);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { channelIconLive: { tintColor: nativeDefault.unsafe_rawColors.GREEN_360 }, dmAvatar: { marginRight: 8 }, avatarStatus: null, groupDmAvatar: null, channelInfoContainer: null, avatarStatusSelected: null };
 let obj3 = { tintColor: nativeDefault.unsafe_rawColors.GREEN_360 };
 obj.avatarStatus = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj.groupDmAvatar = { width: 20, height: 20, borderRadius: 10, marginRight: 8 };
 obj.channelInfoContainer = { paddingStart: 4 };
 let obj4 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
-obj.avatarStatusSelected = { backgroundColor: fn(6066).DARK_393C42_LIGHT_DEE0E4 };
+obj.avatarStatusSelected = { backgroundColor: fn(6100).DARK_393C42_LIGHT_DEE0E4 };
 let closure_16 = createStyles.createStyles(obj);
-let obj5 = { backgroundColor: fn(6066).DARK_393C42_LIGHT_DEE0E4 };
+let obj5 = { backgroundColor: fn(6100).DARK_393C42_LIGHT_DEE0E4 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/ChannelItem.tsx");
 

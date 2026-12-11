@@ -1,9 +1,9 @@
-// === Module 11520: GameOrganizationApplicationConfigStore ===
+// === Module 11558: GameOrganizationApplicationConfigStore ===
 
-// Module 11520 (GameOrganizationApplicationConfigStore)
+// Module 11558 (GameOrganizationApplicationConfigStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11517 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11555 */;
 import size from "module_2" /* 2 */;
 
 function storeConfig(id, application_config) {

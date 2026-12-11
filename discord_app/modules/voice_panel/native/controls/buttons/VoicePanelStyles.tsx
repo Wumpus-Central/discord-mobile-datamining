@@ -1,9 +1,9 @@
-// === Module 20096: VoicePanelStyles ===
+// === Module 20144: VoicePanelStyles ===
 
-// Module 20096 (VoicePanelStyles)
+// Module 20144 (VoicePanelStyles)
 import nativeDefault from "native" /* 575 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8870 */;
-import createStyles from "createStyles" /* 5204 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8906 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = createStyles.createStyles((arg0) => {

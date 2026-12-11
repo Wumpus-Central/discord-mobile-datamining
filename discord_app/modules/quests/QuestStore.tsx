@@ -1,20 +1,20 @@
-// === Module 9650: QuestStore ===
+// === Module 9685: QuestStore ===
 
-// Module 9650 (QuestStore)
+// Module 9685 (QuestStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6077 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9655 */;
-import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9656 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9657 */;
-import getQuestLogger from "getQuestLogger" /* 9658 */;
-import QuestServerUtils from "QuestServerUtils" /* 9659 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9667 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6111 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9690 */;
+import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9691 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9692 */;
+import getQuestLogger from "getQuestLogger" /* 9693 */;
+import QuestServerUtils from "QuestServerUtils" /* 9694 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9702 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9651 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9652 */;
+import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9686 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9687 */;
 
 require = fn;
 function initializeState() {
@@ -173,7 +173,7 @@ function _startExpirationChecker() {
   }
   _runExpirationCheck();
 }
-const QuestsExperimentLocations = fn(6069).QuestsExperimentLocations;
+const QuestsExperimentLocations = fn(6103).QuestsExperimentLocations;
 new Map();
 let c34 = null;
 let c35 = null;
@@ -429,11 +429,11 @@ const questStore = new QuestStore(DispatcherDefault, {
       let tmp9 = nextResult;
       let result = map.set(nextResult.id, nextResult);
       let tmp13 = mapped;
-      let obj5 = mapped(9657);
+      let obj5 = mapped(9692);
       let result1 = map1.set(nextResult.id, obj5.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
-      if (targetedContent.includes(mapped(6072).QuestContent.QUEST_BAR)) {
-        let tmp13Result = tmp13(9658);
+      if (targetedContent.includes(mapped(6106).QuestContent.QUEST_BAR)) {
+        let tmp13Result = tmp13(9693);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp13Result.getQuestLogger(obj4);
         let _HermesInternal2 = HermesInternal;
@@ -455,7 +455,7 @@ const questStore = new QuestStore(DispatcherDefault, {
     for (const item10132 of values) {
       if (!map.has(item10132.id)) {
         let result3 = map.set(item10132.id, item10132);
-        let obj10 = mapped(9657);
+        let obj10 = mapped(9692);
         let result4 = map1.set(item10132.id, obj10.isQuestExpired(item10132));
       }
       continue;
@@ -671,6 +671,31 @@ const questStore = new QuestStore(DispatcherDefault, {
     }
     set = new Set(set);
     set.delete(enrolledQuestUserStatus.questId);
+  },
+  QUESTS_IN_PLATFORM_CHECK_SUCCESS(userStatus) {
+    userStatus = userStatus.userStatus;
+    const questId = userStatus.questId;
+    const obj = { userStatus };
+    map = new Map(map);
+    value = map.get(questId);
+    if (null != value) {
+      const obj2 = {};
+      const merged = Object.assign(value);
+      const merged1 = Object.assign(obj);
+      syncQuestProgressingOnDesktop(questId, obj);
+      const result = map.set(questId, obj2);
+      if (map1.has(questId)) {
+        const value2 = map1.get(questId);
+        if (null != value2) {
+          const _Map = Map;
+          map1 = new Map(map1);
+          const obj3 = {};
+          const merged2 = Object.assign(value2);
+          const merged3 = Object.assign(obj);
+          const result1 = map1.set(questId, obj3);
+        }
+      }
+    }
   },
   QUESTS_ENROLL_FAILURE: function handleEnrollFailure(questId) {
     set = new Set(set);

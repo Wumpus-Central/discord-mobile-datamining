@@ -1,12 +1,12 @@
-// === Module 20826: GuildRoleSubscriptionBenefitEditorModalStateStore ===
+// === Module 20874: GuildRoleSubscriptionBenefitEditorModalStateStore ===
 
-// Module 20826 (GuildRoleSubscriptionBenefitEditorModalStateStore)
+// Module 20874 (GuildRoleSubscriptionBenefitEditorModalStateStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import _mod5119 from "module_5119" /* 5119 */;
+import _mod5153 from "module_5153" /* 5153 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
-let closure_2 = Object.freeze({ name: "", emojiId: "body", emojiName: "userId", description: "diversity", refId: "t" });
+let closure_2 = Object.freeze({ name: "", emojiId: "body", emojiName: "getChannel", description: "diversity", refId: "t" });
 let closure_3 = identity.createWithEqualityFn((arg0) => {
   closure_0 = arg0;
   const obj = {};
@@ -59,33 +59,33 @@ export function useDescriptionState() {
     items = [, ];
     ({ description: arr[0], setDescription: arr[1] } = arg0);
     return items;
-  }, _mod5119.shallow);
+  }, _mod5153.shallow);
 }
 export function useEmojiIdState() {
   return closure_3((arg0) => {
     items = [, ];
     ({ emojiId: arr[0], setEmojiId: arr[1] } = arg0);
     return items;
-  }, _mod5119.shallow);
+  }, _mod5153.shallow);
 }
 export function useEmojiNameState() {
   return closure_3((arg0) => {
     items = [, ];
     ({ emojiName: arr[0], setEmojiName: arr[1] } = arg0);
     return items;
-  }, _mod5119.shallow);
+  }, _mod5153.shallow);
 }
 export function useNameState() {
   return closure_3((arg0) => {
     items = [, ];
     ({ name: arr[0], setName: arr[1] } = arg0);
     return items;
-  }, _mod5119.shallow);
+  }, _mod5153.shallow);
 }
 export function useRefIdState() {
   return closure_3((arg0) => {
     items = [, ];
     ({ refId: arr[0], setRefId: arr[1] } = arg0);
     return items;
-  }, _mod5119.shallow);
+  }, _mod5153.shallow);
 }

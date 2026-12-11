@@ -1,8 +1,8 @@
-// === Module 6013: useTheme ===
+// === Module 6047: useTheme ===
 
-// Module 6013 (useTheme)
+// Module 6047 (useTheme)
 import Constants from "Constants" /* 1071 */;
-import shared from "shared" /* 5211 */;
+import shared from "shared" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 function useTheme() {

@@ -1,12 +1,12 @@
-// === Module 6037: SelectedChannelActionCreators ===
+// === Module 6071: SelectedChannelActionCreators ===
 
-// Module 6037 (SelectedChannelActionCreators)
+// Module 6071 (SelectedChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
-import SelectedChannelActionCreatorsAdditional from "SelectedChannelActionCreatorsAdditional" /* 6038 */;
-import GameConsoleActionCreatorsAll from "GameConsoleActionCreators" /* 14430 */;
-import GameConsoleStore from "GameConsoleStore" /* 5407 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import SelectedChannelActionCreatorsAdditional from "SelectedChannelActionCreatorsAdditional" /* 6072 */;
+import GameConsoleActionCreatorsAll from "GameConsoleActionCreators" /* 14474 */;
+import GameConsoleStore from "GameConsoleStore" /* 5441 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
 require = fn;

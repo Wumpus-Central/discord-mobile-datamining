@@ -1,6 +1,6 @@
-// === Module 10015: FWOMeasureUtils ===
+// === Module 10038: FWOMeasureUtils ===
 
-// Module 10015 (FWOMeasureUtils)
+// Module 10038 (FWOMeasureUtils)
 import size from "module_2" /* 2 */;
 
 const items = [{ code: "(function measureInWindowForFWO_FWOMeasureUtilsAndroidTsx1(_tag){return null;})" }];

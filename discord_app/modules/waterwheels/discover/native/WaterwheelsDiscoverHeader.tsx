@@ -1,15 +1,15 @@
-// === Module 18506: WaterwheelsDiscoverHeader ===
+// === Module 18551: WaterwheelsDiscoverHeader ===
 
-// Module 18506 (WaterwheelsDiscoverHeader)
+// Module 18551 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
-import _modDef2685 from "module_2685" /* 2685 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import GameControllerIcon from "GameControllerIcon" /* 7878 */;
-import useGameRecordsDefault from "useGameRecords" /* 14917 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18507 */;
+import _modDef2687 from "module_2687" /* 2687 */;
+import HapticUtils from "HapticUtils" /* 5670 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import GameControllerIcon from "GameControllerIcon" /* 7914 */;
+import useGameRecordsDefault from "useGameRecords" /* 14960 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18552 */;
 import noop from "module_19" /* 19 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8947 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8983 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_11 = createStyles.createStyles((arg0) => {
   let BACKGROUND_BASE_LOWER = arg0;
   const obj = { header: null, title: null, picks: null, icon: null, ring: null, overflowChip: null, overflowBacking: null, overflowBase: null, overflowFill: null, overlap: null, image: null, placeholder: null };
@@ -88,19 +88,19 @@ export default function WaterwheelsDiscoverHeader(status) {
   } else if (0 === stateFromStoresArray.length) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: null, icon: null, onPress: null };
     const intl2 = tmp(1113).intl;
-    obj4.accessibilityLabel = intl2.string(tmp4(2685).SCFT8N);
-    obj4.icon = closure_7(tmp(7878).GameControllerIcon, { size: "sm" });
+    obj4.accessibilityLabel = intl2.string(tmp4(2687).SCFT8N);
+    obj4.icon = closure_7(tmp(7914).GameControllerIcon, { size: "sm" });
     obj4.onPress = openPicker;
-    tmp13Result = closure_7(tmp(8059).IconButton, obj4);
+    tmp13Result = closure_7(tmp(8095).IconButton, obj4);
     tmp8 = closure_7;
   } else {
     let obj5 = { style: tmp3.picks, accessibilityRole: "button", accessibilityLabel: null, accessibilityValue: null, onPress: null, children: null };
     const intl4 = tmp(1113).intl;
-    obj5.accessibilityLabel = intl4.string(tmp4(2685)["788GGP"]);
+    obj5.accessibilityLabel = intl4.string(tmp4(2687)["788GGP"]);
     const obj6 = { text: null };
     const intl5 = tmp(1113).intl;
     const obj7 = { count: stateFromStoresArray.length };
-    let items1 = [intl5.formatToPlainString(tmp4(2685).tQPcpe, obj7)];
+    let items1 = [intl5.formatToPlainString(tmp4(2687).tQPcpe, obj7)];
     HermesBuiltin.arraySpread(substr.flatMap((item) => {
       closure_0 = item;
       const found = closure_1.find((id) => id.id === closure_0);
@@ -188,8 +188,8 @@ export default function WaterwheelsDiscoverHeader(status) {
       const obj15 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: null };
       const intl = tmp(1113).intl;
       const obj16 = { count: diff };
-      obj15.children = intl.formatToPlainString(tmp4(2685)["OxfP+s"], obj16);
-      items6[3] = closure_7(tmp(5725).Text, obj15);
+      obj15.children = intl.formatToPlainString(tmp4(2687)["OxfP+s"], obj16);
+      items6[3] = closure_7(tmp(5759).Text, obj15);
       obj11.children = items6;
       items4[1] = closure_8(closure_5, obj11);
       obj9.children = items4;
@@ -204,7 +204,7 @@ export default function WaterwheelsDiscoverHeader(status) {
   const obj17 = { style: tmp3.header, children: null };
   const obj18 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp3.title, lineClamp: 1, maxFontSizeMultiplier: 2, children: null };
   const intl3 = tmp(1113).intl;
-  obj18.children = intl3.string(_modDef2685.v010oN);
+  obj18.children = intl3.string(_modDef2687.v010oN);
   const items7 = [tmp8(require("Text/Text").Heading, obj18), tmp13Result];
   obj17.children = items7;
   return closure_8(closure_5, obj17);

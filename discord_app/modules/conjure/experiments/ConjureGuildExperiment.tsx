@@ -1,8 +1,8 @@
-// === Module 5590: ConjureGuildExperiment ===
+// === Module 5624: ConjureGuildExperiment ===
 
-// Module 5590 (ConjureGuildExperiment)
-import ConjureUserExperiment from "ConjureUserExperiment" /* 5591 */;
-import GuildStore from "GuildStore" /* 5075 */;
+// Module 5624 (ConjureGuildExperiment)
+import ConjureUserExperiment from "ConjureUserExperiment" /* 5625 */;
+import GuildStore from "GuildStore" /* 5109 */;
 
 const require = globalThis.__r;
 

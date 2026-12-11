@@ -1,59 +1,65 @@
-// === Module 17113: useOrbsArcadeEnrollmentPause ===
+// === Module 17159: useOrbsArcadeEnrollmentPause ===
 
-// Module 17113 (useOrbsArcadeEnrollmentPause)
+// Module 17159 (useOrbsArcadeEnrollmentPause)
 import DurationsDefault from "Durations" /* 1088 */;
-import DateUtils from "DateUtils" /* 5025 */;
-import useIntervalDefault from "useInterval" /* 6015 */;
+import DateUtils from "DateUtils" /* 5059 */;
+import useIntervalDefault from "useInterval" /* 6049 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-
-const require = globalThis.__r;
 
 require = fn;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/orbs_arcade/hooks/useOrbsArcadeEnrollmentPause.tsx");
 
-export default function useOrbsArcadeEnrollmentPause(endsAt, expiresAt) {
-  ({ windowEndsAt, enrollmentClosesAt } = endsAt);
-  [tmp2, require] = noop.useState(Date.now);
-  let MINUTE = null;
-  const tmp = _slicedToArray(noop.useState(Date.now), 2);
-  if (null != windowEndsAt) {
-    MINUTE = DurationsDefault.Millis.MINUTE;
+export default function useOrbsArcadeEnrollmentPause(arg0, expiresAt) {
+  ({ windowEndsAt, enrollmentClosesAt, endsAt } = arg0);
+  if (null != expiresAt) {
+    windowEndsAt = expiresAt.expiresAt;
   }
-  useIntervalDefault(() => require(Date.now()), MINUTE);
-  if (null == expiresAt) {
-    let tmp8 = null;
-    if (null != windowEndsAt) {
-      tmp8 = null;
-      if (null != enrollmentClosesAt) {
-        const _Date2 = Date;
-        tmp8 = null;
-        if (tmp2 >= Date.parse(enrollmentClosesAt)) {
-          const _Date3 = Date;
-          tmp8 = null;
-          if (tmp2 < Date.parse(windowEndsAt)) {
-            if (null == endsAt.endsAt) {
-              const _Date6 = Date;
-              let diffAsUnitsResult = DateUtils.diffAsUnits(tmp2, Date.parse(windowEndsAt));
+  [first, closure_1] = noop.useState(Date.now);
+  items = [DurationsDefault.Millis.MINUTE];
+  const items1 = [enrollmentClosesAt, windowEndsAt];
+  const found = items1.filter((item) => null != item);
+  const mapped = found.map((item) => Date.parse(item) - first);
+  HermesBuiltin.arraySpread(mapped.filter((item) => item > 0), 1);
+  useIntervalDefault(() => closure_1(Date.now()), Math.min.apply(items));
+  if (null == windowEndsAt) {
+    return null;
+  } else {
+    let tmp8 = null != endsAt;
+    if (tmp8) {
+      const _Date = Date;
+      const _Date2 = Date;
+      const parsed = Date.parse(windowEndsAt);
+      tmp8 = parsed >= Date.parse(endsAt);
+    }
+    const _Date3 = Date;
+    if (first >= Date.parse(windowEndsAt)) {
+      let obj3 = null;
+      if (!tmp8) {
+        obj3 = { kind: "nextRoundStarting" };
+      }
+      let tmp9 = obj3;
+    } else {
+      tmp9 = null;
+      if (null == expiresAt) {
+        tmp9 = null;
+        if (null != enrollmentClosesAt) {
+          const _Date4 = Date;
+          tmp9 = null;
+          if (first >= Date.parse(enrollmentClosesAt)) {
+            if (tmp8) {
+              let obj = { kind: "gameEnding" };
             } else {
-              const _Date4 = Date;
+              obj = { kind: "enrollmentClosed", timeUntilNextRound: null };
               const _Date5 = Date;
-              const parsed = Date.parse(windowEndsAt);
-              diffAsUnitsResult = null;
+              obj.timeUntilNextRound = DateUtils.diffAsUnits(first, Date.parse(windowEndsAt));
             }
-            const obj2 = { timeUntilNextRound: diffAsUnitsResult };
-            tmp8 = obj2;
           }
         }
       }
     }
-  } else {
-    tmp8 = null;
-    if (null != expiresAt.expiresAt) {
-      const _Date = Date;
-      tmp8 = null;
-    }
+    return tmp9;
   }
-  return tmp8;
+  const applyResult = Math.min.apply(items);
 };

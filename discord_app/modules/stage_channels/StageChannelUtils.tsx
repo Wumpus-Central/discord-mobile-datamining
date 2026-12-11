@@ -1,17 +1,17 @@
-// === Module 7965: StageChannelUtils ===
+// === Module 8001: StageChannelUtils ===
 
-// Module 7965 (StageChannelUtils)
+// Module 8001 (StageChannelUtils)
 import apply from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5141 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import StageInstanceStore from "StageInstanceStore" /* 5058 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5175 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5854 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import StageInstanceStore from "StageInstanceStore" /* 5092 */;
 
 require = fn;
-const constants = fn(6040).RequestToSpeakPermissionStates;
+const constants = fn(6074).RequestToSpeakPermissionStates;
 const Permissions = fn(1071).Permissions;
-const RowType = fn(7966).RowType;
+const RowType = fn(8002).RowType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/stage_channels/StageChannelUtils.tsx");
 

@@ -1,11 +1,11 @@
-// === Module 9379: MinecraftNeutralIcon ===
+// === Module 9415: MinecraftNeutralIcon ===
 
-// Module 9379 (MinecraftNeutralIcon)
+// Module 9415 (MinecraftNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod9380 from "module_9380" /* 9380 */;
-import _mod9381 from "module_9381" /* 9381 */;
-import _mod9382 from "module_9382" /* 9382 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod9416 from "module_9416" /* 9416 */;
+import _mod9417 from "module_9417" /* 9417 */;
+import _mod9418 from "module_9418" /* 9418 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,15 +31,15 @@ export function MinecraftNeutralIcon(secondaryColor) {
   const merged = Object.assign(secondaryColor, Object.assign({ style: 0, color: 0, secondaryColor: 0, tertiaryColor: 0 }));
   const obj = { children: null };
   const merged1 = Object.assign(merged);
-  items = [React4(BaseIconImage.BaseIconImage, { source: _mod9380, color, style }), , ];
-  const obj3 = { source: _mod9381, color: str, style: null };
+  items = [React4(BaseIconImage.BaseIconImage, { source: _mod9416, color, style }), , ];
+  const obj3 = { source: _mod9417, color: str, style: null };
   const items1 = [style];
   const items2 = [];
   items2[HermesBuiltin.arraySpread(items1.flat(), 0)] = { position: "absolute", top: 0 };
   obj3.style = items2;
   const merged2 = Object.assign(merged);
   items[1] = React4(BaseIconImage.BaseIconImage, obj3);
-  const obj4 = { source: _mod9382, color: str2, style: null };
+  const obj4 = { source: _mod9418, color: str2, style: null };
   const items3 = [style];
   const items4 = [];
   items4[HermesBuiltin.arraySpread(items3.flat(), 0)] = { position: "absolute", top: 0 };

@@ -1,23 +1,23 @@
-// === Module 17315: PremiumRestoreSubscriptionSetting ===
+// === Module 17360: PremiumRestoreSubscriptionSetting ===
 
-// Module 17315 (PremiumRestoreSubscriptionSetting)
+// Module 17360 (PremiumRestoreSubscriptionSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 10209 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10244 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const SettingBuilders = fn(11818);
+const SettingBuilders = fn(11856);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.s9h22P);
   },
   parent: null,
-  IconComponent: fn(8712).NitroWheelIcon,
+  IconComponent: fn(8748).NitroWheelIcon,
   onPress: function handleNitroRestoreSettingPress() {
     const result = BillingActionCreatorsDefault.restoreAndApplyPurchases(true);
     result.then((result) => {

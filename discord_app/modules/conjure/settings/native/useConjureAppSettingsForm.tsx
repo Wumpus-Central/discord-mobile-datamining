@@ -1,23 +1,23 @@
-// === Module 19019: useConjureAppSettingsForm ===
+// === Module 19065: useConjureAppSettingsForm ===
 
-// Module 19019 (useConjureAppSettingsForm)
+// Module 19065 (useConjureAppSettingsForm)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5634 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11591 */;
-import conjureSettingValues from "conjureSettingValues" /* 15122 */;
-import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 19020 */;
-import conjureSetupForm from "conjureSetupForm" /* 19024 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19045 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5668 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11629 */;
+import conjureSettingValues from "conjureSettingValues" /* 15166 */;
+import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 19066 */;
+import conjureSetupForm from "conjureSetupForm" /* 19070 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19091 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5134 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import GuildChannelStore from "GuildChannelStore" /* 5168 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7831 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7866 */;
 
 require = fn;
 function ConjureChannelSettingRow(guildId) {
@@ -38,7 +38,7 @@ function ConjureChannelSettingRow(guildId) {
   }, items1);
   if (null != guildId) {
     if (null != stateFromStores) {
-      const result = tmp(7697).conjureSettingChannels(stateFromStores, def.channel_filter);
+      const result = tmp(7731).conjureSettingChannels(stateFromStores, def.channel_filter);
       c4 = result;
       found = result.find((id) => id.id === dependencyMap);
       if (found == null) {
@@ -47,22 +47,22 @@ function ConjureChannelSettingRow(guildId) {
       let obj2 = { label: def.label, subLabel: null, arrow: true, disabled: null, trailing: null, onPress: null };
       let tmp5Result;
       if (null != hint) {
-        let obj3 = { variant: "body-xs/medium", color: "text-subtle", children: tmp(19026).conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
-        tmp5Result = closure_12(tmp(5725).Text, obj3);
-        const tmpResult3 = tmp(19026);
+        let obj3 = { variant: "body-xs/medium", color: "text-subtle", children: tmp(19072).conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
+        tmp5Result = closure_12(tmp(5759).Text, obj3);
+        const tmpResult3 = tmp(19072);
       }
       obj2.subLabel = tmp5Result;
       obj2.disabled = disabled;
       if (null != found) {
-        const tmpResult4 = tmp(5821);
+        const tmpResult4 = tmp(5855);
         let channelName = tmpResult4.computeChannelName(found, UserStore, RelationshipStore, true);
       } else {
         let intl = tmp(1113).intl;
-        channelName = intl.string(def(4345).iZIF9m);
+        channelName = intl.string(def(4379).iZIF9m);
       }
       let obj4 = { hasIcons: false, children: null };
       const obj5 = { text: channelName };
-      obj2.trailing = closure_12(tmp(6832).TableRowTrailingText, obj5);
+      obj2.trailing = closure_12(tmp(6866).TableRowTrailingText, obj5);
       obj2.onPress = function onPress() {
         const obj2 = { content: null, key: "ConjureSettingsChannelSheet", stackingBehavior: "stack" };
         const obj3 = { header: { title: def.label }, guild: null, channels: null, selectedChannel: null, noChannelOptionLabel: null, onSelect: null };
@@ -72,7 +72,7 @@ function ConjureChannelSettingRow(guildId) {
         obj3.channels = channels;
         obj3.selectedChannel = found;
         const intl = util.intl;
-        obj3.noChannelOptionLabel = intl.string(_modDef4345["jtBVV+"]);
+        obj3.noChannelOptionLabel = intl.string(_modDef4379["jtBVV+"]);
         obj3.onSelect = function onSelect(id) {
           let str;
           if (id != null) {
@@ -86,8 +86,8 @@ function ConjureChannelSettingRow(guildId) {
         obj2.content = application_id(ChannelPickerActionSheetDefault, obj3);
         obj.showActionSheet(obj2);
       };
-      obj4.children = closure_12(tmp(6817).TableRow, obj2);
-      return closure_12(tmp(6908).TableRowGroup, obj4);
+      obj4.children = closure_12(tmp(6851).TableRow, obj2);
+      return closure_12(tmp(6942).TableRowGroup, obj4);
     }
   }
   return fallback;
@@ -99,24 +99,24 @@ function ConjurePickerSettingRow(guildId) {
   c4 = undefined;
   closure_5 = undefined;
   ({ shortLinks, disabled, fallback } = guildId);
-  let tmp3 = def(19020)(guildId, def);
-  const result = guildId(19020).conjureSettingPickedIds(value);
+  let tmp3 = def(19066)(guildId, def);
+  const result = guildId(19066).conjureSettingPickedIds(value);
   c3 = result;
-  let obj = guildId(19020);
+  let obj = guildId(19066);
   let tmp5 = null;
   if ("user" === def.type) {
     tmp5 = guildId;
   }
-  const conjureMemberRequests = guildId(19021).useConjureMemberRequests(tmp5, result);
+  const conjureMemberRequests = guildId(19067).useConjureMemberRequests(tmp5, result);
   if (null != guildId) {
     if (null != tmp3) {
-      const withSavedPicksResult = tmp4(19020).withSavedPicks(tmp3, value, (id) => ({ id, label: id }));
+      const withSavedPicksResult = tmp4(19066).withSavedPicks(tmp3, value, (id) => ({ id, label: id }));
       c4 = withSavedPicksResult;
       closure_5 = tmp11;
       if (true === def.multiple) {
         const intl2 = tmp4(1113).intl;
         let obj3 = { count: result.length };
-        let formatToPlainStringResult = intl2.formatToPlainString(tmp(4345)["LPs/Pv"], obj3);
+        let formatToPlainStringResult = intl2.formatToPlainString(tmp(4379)["LPs/Pv"], obj3);
       } else {
         const found = withSavedPicksResult.find((id) => id.id === _undefined[0]);
         formatToPlainStringResult = undefined;
@@ -125,21 +125,21 @@ function ConjurePickerSettingRow(guildId) {
         }
         if (formatToPlainStringResult == null) {
           const intl = tmp4(1113).intl;
-          formatToPlainStringResult = intl.string(tmp(4345).rn7w7I);
+          formatToPlainStringResult = intl.string(tmp(4379).rn7w7I);
         }
       }
       const obj4 = { label: def.label, subLabel: null, arrow: true, disabled: null, trailing: null, onPress: null };
       let tmp9Result;
       if (null != hint) {
-        const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: tmp4(19026).conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
-        tmp9Result = closure_12(tmp4(5725).Text, obj5);
-        const tmp4Result2 = tmp4(19026);
+        const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: tmp4(19072).conjureLinkedNodes(hint, "body-xs/medium", shortLinks) };
+        tmp9Result = closure_12(tmp4(5759).Text, obj5);
+        const tmp4Result2 = tmp4(19072);
       }
       const obj6 = { hasIcons: false, children: null };
       obj4.subLabel = tmp9Result;
       obj4.disabled = disabled;
       const obj7 = { text: formatToPlainStringResult };
-      obj4.trailing = closure_12(tmp4(6832).TableRowTrailingText, obj7);
+      obj4.trailing = closure_12(tmp4(6866).TableRowTrailingText, obj7);
       obj4.onPress = function onPress() {
         const obj2 = { guildId, type: def.type, channelFilter: def.channel_filter, title: def.label, maxPicks: null, selected: null, onSubmit: null };
         let num = 1;
@@ -165,8 +165,8 @@ function ConjurePickerSettingRow(guildId) {
         obj3.content = application_id(ConjureGuildPickerSheetDefault, obj2);
         obj.showActionSheet(obj3);
       };
-      obj6.children = closure_12(tmp4(6817).TableRow, obj4);
-      return closure_12(tmp4(6908).TableRowGroup, obj6);
+      obj6.children = closure_12(tmp4(6851).TableRow, obj4);
+      return closure_12(tmp4(6942).TableRowGroup, obj6);
     }
   }
   return fallback;
@@ -174,7 +174,7 @@ function ConjurePickerSettingRow(guildId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { linkedField: { gap: nativeDefault.space.PX_4 }, setupField: null, section: null, setupForm: null, sectionHeader: null, secretRow: null, secretRowInfo: null };
 let obj3 = { gap: nativeDefault.space.PX_4 };
 obj2.setupField = { gap: nativeDefault.space.PX_8 };
@@ -238,14 +238,14 @@ export default function useConjureAppSettingsForm(projectId) {
       if ("min" === result.kind) {
         const intl3 = util.intl;
         const obj2 = { min: result.min };
-        let formatToPlainStringResult = intl3.formatToPlainString(_modDef4345.kDApFd, obj2);
+        let formatToPlainStringResult = intl3.formatToPlainString(_modDef4379.kDApFd, obj2);
       } else if ("max" === result.kind) {
         const intl2 = util.intl;
         const obj3 = { max: result.max };
-        formatToPlainStringResult = intl2.formatToPlainString(_modDef4345["5ft/Ii"], obj3);
+        formatToPlainStringResult = intl2.formatToPlainString(_modDef4379["5ft/Ii"], obj3);
       } else {
         const intl = util.intl;
-        formatToPlainStringResult = intl.string(_modDef4345["0A2STI"]);
+        formatToPlainStringResult = intl.string(_modDef4379["0A2STI"]);
       }
       return formatToPlainStringResult;
     }

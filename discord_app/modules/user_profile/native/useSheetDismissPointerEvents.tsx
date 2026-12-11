@@ -1,9 +1,9 @@
-// === Module 15689: useSheetDismissPointerEvents ===
+// === Module 15733: useSheetDismissPointerEvents ===
 
-// Module 15689 (useSheetDismissPointerEvents)
+// Module 15733 (useSheetDismissPointerEvents)
 import _mod1659 from "module_1659" /* 1659 */;
-import BottomSheetModal from "BottomSheetModal" /* 6956 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import BottomSheetModal from "BottomSheetModal" /* 6990 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useSheetDismissPointerEventsTsx1(){let[contentGestureState,State,handleGestureState]=this.__closure;var _contentGestureState,_handleGestureState;const isDragging=((_contentGestureState=contentGestureState)===null||_contentGestureState===void 0?void 0:_contentGestureState.get())===State.ACTIVE||((_handleGestureState=handleGestureState)===null||_handleGestureState===void 0?void 0:_handleGestureState.get())===State.ACTIVE;return{pointerEvents:isDragging?'none':'box-none'};})" };

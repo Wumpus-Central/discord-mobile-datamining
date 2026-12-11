@@ -1,18 +1,18 @@
-// === Module 20505: GuildSettingsModalAuditLogFilter ===
+// === Module 20553: GuildSettingsModalAuditLogFilter ===
 
-// Module 20505 (GuildSettingsModalAuditLogFilter)
+// Module 20553 (GuildSettingsModalAuditLogFilter)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5259 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5265 */;
-import FormRadio from "FormRadio" /* 6910 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10670 */;
-import AuditLogUtils from "AuditLogUtils" /* 20503 */;
-import AuditLogActionCreators from "AuditLogActionCreators" /* 20506 */;
+import UserUtilsDefault from "UserUtils" /* 5293 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5299 */;
+import FormRadio from "FormRadio" /* 6944 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10706 */;
+import AuditLogUtils from "AuditLogUtils" /* 20551 */;
+import AuditLogActionCreators from "AuditLogActionCreators" /* 20554 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20501 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20549 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ const View = fn(17).View;
 const AuditLogFilterTypes = fn(1071).AuditLogFilterTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { searchBar: { paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_16 }, allUsersIconContainer: { height: 30, width: 30, alignItems: "center" } };
 let closure_12 = createStyles.createStyles(obj);
 let closure_13 = noop.memo(function AuditLogFilterUserRow(selected) {

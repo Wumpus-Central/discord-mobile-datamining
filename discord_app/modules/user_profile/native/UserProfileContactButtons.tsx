@@ -1,17 +1,17 @@
-// === Module 15894: UserProfileContactButtons ===
+// === Module 15936: UserProfileContactButtons ===
 
-// Module 15894 (UserProfileContactButtons)
+// Module 15936 (UserProfileContactButtons)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7974 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12166 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13582 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 14657 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8010 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12209 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13622 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 14701 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 
 const require = globalThis.__r;
 
@@ -40,19 +40,19 @@ function FriendRequestButton(user) {
   let stateFromStores;
   let userDisplayName;
   ({ hasCustomProfileTheme, ButtonComponent } = user);
-  const trackUserProfileAction = user(8852).useUserProfileAnalyticsContext().trackUserProfileAction;
+  const trackUserProfileAction = user(8888).useUserProfileAnalyticsContext().trackUserProfileAction;
   if (newestAnalyticsLocation == null) {
-    newestAnalyticsLocation = trackUserProfileAction(7627)().newestAnalyticsLocation;
+    newestAnalyticsLocation = trackUserProfileAction(7661)().newestAnalyticsLocation;
   }
   dependencyMap = { location: newestAnalyticsLocation };
-  let obj = user(8852);
+  let obj = user(8888);
   const tmp = trackUserProfileAction;
-  const gameFriendsForUser = user(15785).useGameFriendsForUser(user.id);
-  const tmp3Result = user(15785);
+  const gameFriendsForUser = user(15827).useGameFriendsForUser(user.id);
+  const tmp3Result = user(15827);
   items = [RelationshipStore];
   stateFromStores = user(504).useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
   const tmp3Result2 = user(504);
-  userDisplayName = tmp(5259).useName(user);
+  userDisplayName = tmp(5293).useName(user);
   if (stateFromStores !== RelationshipTypes.FRIEND) {
     if (stateFromStores !== RelationshipTypes.BLOCKED) {
       if (gameFriendsForUser.length > 0) {
@@ -61,9 +61,9 @@ function FriendRequestButton(user) {
         return null;
       } else {
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          let UserPlusIcon = tmp3(15895).UserClockIcon;
+          let UserPlusIcon = tmp3(15937).UserClockIcon;
         } else {
-          UserPlusIcon = tmp3(5924).UserPlusIcon;
+          UserPlusIcon = tmp3(5958).UserPlusIcon;
         }
         const intl = tmp3(1113).intl;
         const string = intl.string;
@@ -114,7 +114,7 @@ const View = fn(17).View;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { threeButtonLayout: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, flexGrow: { flex: 1 }, iconButtonGroup: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj2.iconButtonGroup = { flexDirection: "row", gap: nativeDefault.space.PX_12 };

@@ -1,6 +1,6 @@
-// === Module 15311: GuildTagActionCreators ===
+// === Module 15355: GuildTagActionCreators ===
 
-// Module 15311 (GuildTagActionCreators)
+// Module 15355 (GuildTagActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;

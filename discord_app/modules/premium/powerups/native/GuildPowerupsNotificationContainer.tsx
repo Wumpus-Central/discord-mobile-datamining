@@ -1,16 +1,16 @@
-// === Module 13506: GuildPowerupsNotificationContainer ===
+// === Module 13549: GuildPowerupsNotificationContainer ===
 
-// Module 13506 (GuildPowerupsNotificationContainer)
+// Module 13549 (GuildPowerupsNotificationContainer)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2909 from "module_2909" /* 2909 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useGuildPowerupTier3OverrideConfigDefault from "useGuildPowerupTier3OverrideConfig" /* 13507 */;
-import useGuildPowerupExpiringNotificationsConfigDefault from "useGuildPowerupExpiringNotificationsConfig" /* 13508 */;
-import GuildPowerupsWarningDefault from "GuildPowerupsWarning" /* 13511 */;
+import _modDef2911 from "module_2911" /* 2911 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useGuildPowerupTier3OverrideConfigDefault from "useGuildPowerupTier3OverrideConfig" /* 13550 */;
+import useGuildPowerupExpiringNotificationsConfigDefault from "useGuildPowerupExpiringNotificationsConfig" /* 13551 */;
+import GuildPowerupsWarningDefault from "GuildPowerupsWarning" /* 13554 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 function Tier3OverrideNotice(children) {
@@ -32,7 +32,7 @@ export default function GuildPowerupsNotificationContainer(guildId) {
     const obj = { style: tmp.container, children: null };
     const obj2 = { color: "text-strong", variant: "heading-lg/semibold", children: null };
     const intl = util.intl;
-    obj2.children = intl.string(_modDef2909["3FRirU"]);
+    obj2.children = intl.string(_modDef2911["3FRirU"]);
     items = [React4(Text_Text.Text, obj2), , ];
     let shouldShow = tmp4.shouldShow;
     if (shouldShow) {

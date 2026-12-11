@@ -1,8 +1,8 @@
-// === Module 15342: GuildBadgeDiamond ===
+// === Module 15386: GuildBadgeDiamond ===
 
-// Module 15342 (GuildBadgeDiamond)
-import inlineStyles from "inlineStyles" /* 8062 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15315 */;
+// Module 15386 (GuildBadgeDiamond)
+import inlineStyles from "inlineStyles" /* 8098 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15359 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

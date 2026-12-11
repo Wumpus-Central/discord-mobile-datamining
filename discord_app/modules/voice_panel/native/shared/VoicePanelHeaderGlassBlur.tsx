@@ -1,13 +1,13 @@
-// === Module 13190: VoicePanelHeaderGlassBlur ===
+// === Module 13233: VoicePanelHeaderGlassBlur ===
 
-// Module 13190 (VoicePanelHeaderGlassBlur)
+// Module 13233 (VoicePanelHeaderGlassBlur)
 import _mod1659 from "module_1659" /* 1659 */;
-import shared from "shared" /* 5211 */;
-import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5710 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import springPresets from "springPresets" /* 5742 */;
-import useThemeDefault from "useTheme" /* 6013 */;
-import NativeViewDefault from "NativeView" /* 6671 */;
+import shared from "shared" /* 5245 */;
+import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5744 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import springPresets from "springPresets" /* 5776 */;
+import useThemeDefault from "useTheme" /* 6047 */;
+import NativeViewDefault from "NativeView" /* 6705 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -16,7 +16,7 @@ require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_6 = createStyles.createStyles({ blur: { position: "absolute", top: 0, left: 0, right: 0 }, strokeContainer: { position: "absolute", left: 0, right: 0, bottom: -StyleSheet.hairlineWidth, height: StyleSheet.hairlineWidth }, stroke: { height: StyleSheet.hairlineWidth, opacity: 0.15, backgroundColor: "white" }, strokeAlt: { height: StyleSheet.hairlineWidth, opacity: 0.8, backgroundColor: "black" }, strokeAltLight: { height: StyleSheet.hairlineWidth, opacity: 0.2, backgroundColor: "black" } });
 const PlatformUtils = fn(1381);
 let closure_7 = PlatformUtils.isAndroid();

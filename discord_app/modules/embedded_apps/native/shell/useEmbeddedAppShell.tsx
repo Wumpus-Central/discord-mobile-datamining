@@ -1,8 +1,8 @@
-// === Module 14295: useEmbeddedAppShell ===
+// === Module 14339: useEmbeddedAppShell ===
 
-// Module 14295 (useEmbeddedAppShell)
-import getEmbeddedAppShellUrl from "getEmbeddedAppShellUrl" /* 14296 */;
-import createShellHtml from "createShellHtml" /* 14299 */;
+// Module 14339 (useEmbeddedAppShell)
+import getEmbeddedAppShellUrl from "getEmbeddedAppShellUrl" /* 14340 */;
+import createShellHtml from "createShellHtml" /* 14343 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,6 +1,6 @@
-// === Module 5568: SpatialAudioForVoiceExperiment ===
+// === Module 5602: SpatialAudioForVoiceExperiment ===
 
-// Module 5568 (SpatialAudioForVoiceExperiment)
+// Module 5602 (SpatialAudioForVoiceExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

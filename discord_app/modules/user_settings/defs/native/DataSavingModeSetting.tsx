@@ -1,20 +1,20 @@
-// === Module 17546: DataSavingModeSetting ===
+// === Module 17591: DataSavingModeSetting ===
 
-// Module 17546 (DataSavingModeSetting)
+// Module 17591 (DataSavingModeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import UserSettingsText from "UserSettingsText" /* 17544 */;
+import UserSettings from "UserSettings" /* 5062 */;
+import UserSettingsText from "UserSettingsText" /* 17589 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 
 require = fn;
-const SettingBuilders = fn(11818);
+const SettingBuilders = fn(11856);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.ix8XIj);
   },
-  parent: fn(8439).MobileUserSettings.CHAT,
+  parent: fn(8475).MobileUserSettings.CHAT,
   useValue: function useDataSavingModeSettingValue() {
     items = [UnsyncedUserSettingsStore];
     return initialize.useStateFromStores(items, () => dataSavingMode.dataSavingMode);

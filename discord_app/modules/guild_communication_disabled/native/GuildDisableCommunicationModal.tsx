@@ -1,7 +1,7 @@
-// === Module 12452: GuildDisableCommunicationModal ===
+// === Module 12495: GuildDisableCommunicationModal ===
 
-// Module 12452 (GuildDisableCommunicationModal)
-import GuildDisableCommunicationDefault from "GuildDisableCommunication" /* 12453 */;
+// Module 12495 (GuildDisableCommunicationModal)
+import GuildDisableCommunicationDefault from "GuildDisableCommunication" /* 12496 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;

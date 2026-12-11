@@ -1,6 +1,6 @@
-// === Module 5045: LoginRequiredActionStore ===
+// === Module 5079: LoginRequiredActionStore ===
 
-// Module 5045 (LoginRequiredActionStore)
+// Module 5079 (LoginRequiredActionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

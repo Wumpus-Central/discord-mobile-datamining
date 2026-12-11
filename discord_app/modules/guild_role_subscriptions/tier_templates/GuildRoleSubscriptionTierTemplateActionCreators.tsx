@@ -1,6 +1,6 @@
-// === Module 20861: GuildRoleSubscriptionTierTemplateActionCreators ===
+// === Module 20909: GuildRoleSubscriptionTierTemplateActionCreators ===
 
-// Module 20861 (GuildRoleSubscriptionTierTemplateActionCreators)
+// Module 20909 (GuildRoleSubscriptionTierTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;

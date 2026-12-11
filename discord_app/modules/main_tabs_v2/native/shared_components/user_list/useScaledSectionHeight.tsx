@@ -1,8 +1,8 @@
-// === Module 10570: useScaledSectionHeight ===
+// === Module 10606: useScaledSectionHeight ===
 
-// Module 10570 (useScaledSectionHeight)
-import useFontScale from "useFontScale" /* 5746 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10566 */;
+// Module 10606 (useScaledSectionHeight)
+import useFontScale from "useFontScale" /* 5780 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10602 */;
 import size from "module_2" /* 2 */;
 
 ({ USERS_LIST_SECTION_HEIGHT: c2, USERS_LIST_SECTION_TEXT_HEIGHT: c3 } = UsersFastListConstants);

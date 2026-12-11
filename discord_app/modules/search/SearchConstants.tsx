@@ -1,7 +1,7 @@
-// === Module 9059: SearchConstants ===
+// === Module 9095: SearchConstants ===
 
-// Module 9059 (SearchConstants)
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9060 */;
+// Module 9095 (SearchConstants)
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9096 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

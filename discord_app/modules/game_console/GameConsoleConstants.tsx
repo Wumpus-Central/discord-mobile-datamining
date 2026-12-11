@@ -1,8 +1,8 @@
-// === Module 7889: GameConsoleConstants ===
+// === Module 7925: GameConsoleConstants ===
 
-// Module 7889 (GameConsoleConstants)
-import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7890 */;
+// Module 7925 (GameConsoleConstants)
+import OAuth2Scopes from "OAuth2Scopes" /* 5875 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7926 */;
 import size from "module_2" /* 2 */;
 
 const items = [OAuth2Scopes.OAuth2Scopes.VOICE, OAuth2Scopes.OAuth2Scopes.DM_CHANNELS_READ, OAuth2Scopes.OAuth2Scopes.GUILDS, OAuth2Scopes.OAuth2Scopes.GUILDS_MEMBERS_READ, OAuth2Scopes.OAuth2Scopes.IDENTIFY, OAuth2Scopes.OAuth2Scopes.CONNECTIONS, OAuth2Scopes.OAuth2Scopes.ACTIVITIES_READ];

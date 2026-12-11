@@ -1,23 +1,23 @@
-// === Module 18553: useGuildsBarGesture ===
+// === Module 18598: useGuildsBarGesture ===
 
-// Module 18553 (useGuildsBarGesture)
+// Module 18598 (useGuildsBarGesture)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import shared from "shared" /* 5211 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5708 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import FastList from "FastList" /* 7403 */;
-import ContextMenuState from "ContextMenuState" /* 10013 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13003 */;
+import shared from "shared" /* 5245 */;
+import HapticUtils from "HapticUtils" /* 5670 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5742 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import FastList from "FastList" /* 7437 */;
+import ContextMenuState from "ContextMenuState" /* 10036 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13046 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import SortedGuildStore from "SortedGuildStore" /* 6060 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18554 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import SortedGuildStore from "SortedGuildStore" /* 6094 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18599 */;
 import debounce from "debounce" /* 551 */;
 
 const require = globalThis.__r;
@@ -276,8 +276,8 @@ function getItemAndNodeFromTouchEvent(absoluteY, arg1, c4, map) {
   }
 }
 const Dimensions = fn(17).Dimensions;
-const GuildsNodeType = fn(6060).GuildsNodeType;
-const GuildsBarConstants = fn(18551);
+const GuildsNodeType = fn(6094).GuildsNodeType;
+const GuildsBarConstants = fn(18596);
 ({ FastListRenderSections: closure_10, useGuildWrapperSize: closure_11 } = GuildsBarConstants);
 let c12 = 160;
 let obj = { pan: null, itemMeasurements: null, activeIndex: null };
@@ -287,7 +287,7 @@ module_1659 = fn(1659);
 obj.itemMeasurements = module_1659.makeMutable([]);
 module_1659 = fn(1659);
 obj.activeIndex = module_1659.makeMutable(-1);
-let closure_15 = debounce(fn(5636).triggerHapticFeedback, 16);
+let closure_15 = debounce(fn(5670).triggerHapticFeedback, 16);
 let closure_16 = debounce((intl) => {
   const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
   AccessibilityAnnouncer.announce(intl);
@@ -329,7 +329,7 @@ export default function useGuildsBarGesture() {
   const sharedValue = require("module_1659").useSharedValue(0);
   let obj5 = require("module_1659");
   const sharedValue1 = require("module_1659").useSharedValue(0);
-  let tmp9 = frameCallback((gestureState) => ({ gestureState: gestureState.gestureState, scrollPosition: gestureState.scrollPosition, dragRegion: gestureState.dragRegion, windowSize: gestureState.windowSize, listInsets: gestureState.listInsets, dragDropInProgress: gestureState.dragDropInProgress }), require("module_5119").shallow);
+  let tmp9 = frameCallback((gestureState) => ({ gestureState: gestureState.gestureState, scrollPosition: gestureState.scrollPosition, dragRegion: gestureState.dragRegion, windowSize: gestureState.windowSize, listInsets: gestureState.listInsets, dragDropInProgress: gestureState.dragDropInProgress }), require("module_5153").shallow);
   let gestureState = tmp9.gestureState;
   let scrollPosition = tmp9.scrollPosition;
   let dragRegion = tmp9.dragRegion;
@@ -351,7 +351,7 @@ export default function useGuildsBarGesture() {
       arr = Array.from(set);
     }
     return arr;
-  }, require("module_5119").shallow);
+  }, require("module_5153").shallow);
   const effect = noop.useEffect(() => {
     const current = _undefined5.current;
     scrollPosition = undefined;
@@ -774,10 +774,10 @@ export default function useGuildsBarGesture() {
         id1 = node.id;
       }
       if (id !== id1) {
-        const ContextMenuStore = tmp66(10013).ContextMenuStore;
+        const ContextMenuStore = tmp66(10036).ContextMenuStore;
         if (null != ContextMenuStore.getState().menu) {
-          tmp66(10013).hideContextMenu();
-          const tmp66Result = tmp66(10013);
+          tmp66(10036).hideContextMenu();
+          const tmp66Result = tmp66(10036);
         }
         node2 = node;
         overPercentage2 = overPercentage;
@@ -814,9 +814,9 @@ export default function useGuildsBarGesture() {
                 str3 = "self";
                 if (node3.id !== node2.id) {
                   const type2 = item3.type;
-                  if (tmp66(7403).FastListItemTypes.SECTION === type2) {
+                  if (tmp66(7437).FastListItemTypes.SECTION === type2) {
                     let type = item2.type;
-                    if (tmp66(7403).FastListItemTypes.SECTION === type) {
+                    if (tmp66(7437).FastListItemTypes.SECTION === type) {
                       const str5 = "self";
                       if (item2.recyclerKey !== item3.recyclerKey) {
                         let str6 = "after";
@@ -992,7 +992,7 @@ export default function useGuildsBarGesture() {
   }, items4);
   let obj7 = require("module_1659");
   let items5 = [callback4];
-  const onFastListScrollWorklet = tmp(17142).useExternalScrollEventHandler({ id: "guilds" });
+  const onFastListScrollWorklet = tmp(17187).useExternalScrollEventHandler({ id: "guilds" });
   let items6 = [dragDropInProgress, dragRegion, gestureState, callback3, state, callback4, callback2, callback1, listInsets, scrollPosition, scrollerRef, windowSize, gesture];
   const onFastListScroll = obj4.useCallback(() => {
     const gestureState = GuildsBarDnDStore.getState().gestureState;

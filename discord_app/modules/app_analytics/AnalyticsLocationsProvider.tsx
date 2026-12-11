@@ -1,7 +1,7 @@
-// === Module 16995: AnalyticsLocationsProvider ===
+// === Module 17040: AnalyticsLocationsProvider ===
 
-// Module 16995 (AnalyticsLocationsProvider)
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7627 */;
+// Module 17040 (AnalyticsLocationsProvider)
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7661 */;
 import noop from "module_19" /* 19 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;

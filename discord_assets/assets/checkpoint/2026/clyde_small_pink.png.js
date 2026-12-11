@@ -1,6 +1,6 @@
-// === Module 6169: ? ===
+// === Module 6203: ? ===
 
-// Module 6169
+// Module 6203
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/clyde_small_pink.png.js");

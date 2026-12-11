@@ -1,9 +1,9 @@
-// === Module 8712: NitroWheelIcon ===
+// === Module 8748: NitroWheelIcon ===
 
-// Module 8712 (NitroWheelIcon)
+// Module 8748 (NitroWheelIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod8565 from "module_8565" /* 8565 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod8601 from "module_8601" /* 8601 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function NitroWheelIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8565, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8601, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

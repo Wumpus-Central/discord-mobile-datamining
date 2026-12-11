@@ -1,6 +1,6 @@
-// === Module 17570: MobileNotifSettings ===
+// === Module 17615: MobileNotifSettings ===
 
-// Module 17570 (MobileNotifSettings)
+// Module 17615 (MobileNotifSettings)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/notifications/native/codegen/MobileNotifSettings.tsx");

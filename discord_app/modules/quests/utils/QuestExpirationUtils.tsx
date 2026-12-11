@@ -1,6 +1,6 @@
-// === Module 9657: QuestExpirationUtils ===
+// === Module 9692: QuestExpirationUtils ===
 
-// Module 9657 (QuestExpirationUtils)
+// Module 9692 (QuestExpirationUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/utils/QuestExpirationUtils.tsx");
@@ -12,6 +12,10 @@ export function isQuestConfigExpired(expiresAt) {
 export function isQuestExpired(config) {
   const date = new Date(config.config.expiresAt);
   return new Date(config.config.expiresAt).valueOf() <= Date.now();
+}
+export function isQuestRewardExpired(config) {
+  const date = new Date(config.config.rewardsConfig.rewardsExpireAt);
+  return new Date(config.config.rewardsConfig.rewardsExpireAt).valueOf() <= Date.now();
 }
 export function findNextUpcomingExpirationEpochMs(arg0) {
   let tmp = null;

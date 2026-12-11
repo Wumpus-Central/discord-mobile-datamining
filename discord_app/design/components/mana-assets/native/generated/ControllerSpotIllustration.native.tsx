@@ -1,19 +1,19 @@
-// === Module 16991: ControllerSpotIllustration ===
+// === Module 17036: ControllerSpotIllustration ===
 
-// Module 16991 (ControllerSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef16992 from "module_16992" /* 16992 */;
-import _modDef16993 from "module_16993" /* 16993 */;
-import _modDef16994 from "module_16994" /* 16994 */;
+// Module 17036 (ControllerSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef17037 from "module_17037" /* 17037 */;
+import _modDef17038 from "module_17038" /* 17038 */;
+import _modDef17039 from "module_17039" /* 17039 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef16992 }, 3: null };
-let obj2 = { uri: _modDef16992 };
-obj[2] = { uri: _modDef16993 };
-const obj3 = { uri: _modDef16993 };
-obj[3] = { uri: _modDef16994 };
+let obj = { 1: null, 2: { uri: _modDef17037 }, 3: null };
+let obj2 = { uri: _modDef17037 };
+obj[2] = { uri: _modDef17038 };
+const obj3 = { uri: _modDef17038 };
+obj[3] = { uri: _modDef17039 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ControllerSpotIllustration.native.tsx");
 

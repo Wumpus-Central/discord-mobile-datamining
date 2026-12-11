@@ -1,6 +1,6 @@
-// === Module 10781: ConjureWebSocket ===
+// === Module 10818: ConjureWebSocket ===
 
-// Module 10781 (ConjureWebSocket)
+// Module 10818 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -187,6 +187,20 @@ prototype["sendPublishOptions"] = function sendPublishOptions(combined) {
       const socket = self.socket;
       const _JSON = JSON;
       const obj = { type: "publish_options", nonce: combined };
+      socket.send(JSON.stringify(obj));
+    }
+  }
+  const error = new Error("Not connected");
+  throw error;
+};
+prototype["sendCaptureCover"] = function sendCaptureCover(combined) {
+  const self = this;
+  if (null != this.socket) {
+    const _WebSocket = WebSocket;
+    if (self.socket.readyState === WebSocket.OPEN) {
+      const socket = self.socket;
+      const _JSON = JSON;
+      const obj = { type: "capture_cover", nonce: combined };
       socket.send(JSON.stringify(obj));
     }
   }
@@ -462,6 +476,19 @@ prototype["sendBuilderOpened"] = function sendBuilderOpened() {
       const socket = self.socket;
       const _JSON = JSON;
       socket.send(JSON.stringify({ type: "builder_opened" }));
+    }
+  }
+  const error = new Error("WebSocket not open");
+  throw error;
+};
+prototype["sendBuilderClosed"] = function sendBuilderClosed() {
+  const self = this;
+  if (null != this.socket) {
+    const _WebSocket = WebSocket;
+    if (self.socket.readyState === WebSocket.OPEN) {
+      const socket = self.socket;
+      const _JSON = JSON;
+      socket.send(JSON.stringify({ type: "builder_closed" }));
     }
   }
   const error = new Error("WebSocket not open");

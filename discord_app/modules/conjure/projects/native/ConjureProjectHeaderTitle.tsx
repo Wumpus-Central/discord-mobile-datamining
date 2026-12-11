@@ -1,13 +1,13 @@
-// === Module 19112: ConjureProjectHeaderTitle ===
+// === Module 19159: ConjureProjectHeaderTitle ===
 
-// Module 19112 (ConjureProjectHeaderTitle)
+// Module 19159 (ConjureProjectHeaderTitle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import Pressables from "Pressables" /* 6826 */;
-import Badge from "Badge" /* 6833 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13846 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import Pressables from "Pressables" /* 6860 */;
+import Badge from "Badge" /* 6867 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13886 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const hitSlop = { top: 12, bottom: 12, left: 12, right: 12 };
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { row: { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, titles: null, titleText: null };
 let obj3 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj2.titles = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -36,7 +36,7 @@ export default function ConjureProjectHeaderTitle(arg0) {
   if (null != project) {
     const obj2 = { onPress: onPressIcon, hitSlop, accessibilityRole: "button", accessibilityLabel: null, children: null };
     const intl = util.intl;
-    obj2.accessibilityLabel = intl.string(_modDef4345.FzfmQ8);
+    obj2.accessibilityLabel = intl.string(_modDef4379.FzfmQ8);
     const obj3 = { project, size: "list" };
     obj2.children = React4(ConjureProjectIconDefault, obj3);
     tmp4 = React4(Pressables.PressableOpacity, obj2);
@@ -49,7 +49,7 @@ export default function ConjureProjectHeaderTitle(arg0) {
     const obj6 = { type: null, variant: "secondary" };
     const obj7 = { text: null };
     const intl2 = util.intl;
-    obj7.text = intl2.string(_modDef4345["2+GiMw"]);
+    obj7.text = intl2.string(_modDef4379["2+GiMw"]);
     obj6.type = obj7;
     tmp10Result = React4(Badge.Badge, obj6);
   }

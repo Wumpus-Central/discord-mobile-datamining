@@ -1,16 +1,16 @@
-// === Module 6682: TermsField ===
+// === Module 6716: TermsField ===
 
-// Module 6682 (TermsField)
+// Module 6716 (TermsField)
 import util from "util" /* 1113 */;
-import TermsFieldListDefault from "TermsFieldList" /* 6683 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6816 */;
+import TermsFieldListDefault from "TermsFieldList" /* 6717 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6850 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_6 = createStyles.createStyles({ container: { marginVertical: 12, flexDirection: "column" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_member_verification/native/components/form_fields/TermsField.tsx");

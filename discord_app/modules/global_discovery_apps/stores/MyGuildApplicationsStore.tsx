@@ -1,6 +1,6 @@
-// === Module 12987: MyGuildApplicationsStore ===
+// === Module 13030: MyGuildApplicationsStore ===
 
-// Module 12987 (MyGuildApplicationsStore)
+// Module 13030 (MyGuildApplicationsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

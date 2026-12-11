@@ -1,6 +1,6 @@
-// === Module 5223: ThemeContextProvider/ThemeTypes ===
+// === Module 5257: ThemeContextProvider/ThemeTypes ===
 
-// Module 5223 (ThemeContextProvider/ThemeTypes)
+// Module 5257 (ThemeContextProvider/ThemeTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/ThemeContextProvider/ThemeTypes.tsx");

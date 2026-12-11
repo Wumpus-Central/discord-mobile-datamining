@@ -1,6 +1,6 @@
-// === Module 15694: CollectiblesSKUSourceType ===
+// === Module 15738: CollectiblesSKUSourceType ===
 
-// Module 15694 (CollectiblesSKUSourceType)
+// Module 15738 (CollectiblesSKUSourceType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesSKUSourceType.tsx");

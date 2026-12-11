@@ -1,15 +1,15 @@
-// === Module 13083: ApplicationCommandValidators ===
+// === Module 13126: ApplicationCommandValidators ===
 
-// Module 13083 (ApplicationCommandValidators)
+// Module 13126 (ApplicationCommandValidators)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1113 */;
 import Server from "Server" /* 2123 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8267 */;
-import ApplicationCommandOptionUtilsAll from "ApplicationCommandOptionUtils" /* 11198 */;
-import ApplicationCommandChoiceUtils from "ApplicationCommandChoiceUtils" /* 11200 */;
-import PlaintextResolvers from "PlaintextResolvers" /* 11201 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8303 */;
+import ApplicationCommandOptionUtilsAll from "ApplicationCommandOptionUtils" /* 11236 */;
+import ApplicationCommandChoiceUtils from "ApplicationCommandChoiceUtils" /* 11238 */;
+import PlaintextResolvers from "PlaintextResolvers" /* 11239 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8242 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8278 */;
 
 require = fn;
 function validateNumericOptionRange(NumberResult, minValue, _8Y5zsp, CyRLmH, VD3Q_S) {

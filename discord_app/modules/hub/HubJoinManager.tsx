@@ -1,9 +1,9 @@
-// === Module 13746: HubJoinManager ===
+// === Module 13786: HubJoinManager ===
 
-// Module 13746 (HubJoinManager)
+// Module 13786 (HubJoinManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import transitionToGuild from "transitionToGuild" /* 8960 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import transitionToGuild from "transitionToGuild" /* 8996 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 
 require = fn;

@@ -1,8 +1,8 @@
-// === Module 11003: ReportUtils ===
+// === Module 11040: ReportUtils ===
 
-// Module 11003 (ReportUtils)
-import ChannelStore from "ChannelStore" /* 5053 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+// Module 11040 (ReportUtils)
+import ChannelStore from "ChannelStore" /* 5087 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const Constants = fn(1071);

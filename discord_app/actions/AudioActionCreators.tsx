@@ -1,22 +1,22 @@
-// === Module 5565: AudioActionCreators ===
+// === Module 5599: AudioActionCreators ===
 
-// Module 5565 (AudioActionCreators)
+// Module 5599 (AudioActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5528 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5572 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5573 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5577 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5603 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5562 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5606 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5607 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 5611 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5637 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5566 */;
-import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5569 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5600 */;
+import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5603 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -77,8 +77,8 @@ function trackDeviceChanged(inputDevices, inputDeviceId, found, Video) {
 }
 const Constants = fn(1071);
 ({ InputModes: closure_11, AnalyticEvents: closure_12 } = Constants);
-const SoundOutputChannel = fn(5571).SoundOutputChannel;
-const MediaEngineContextTypes = fn(5415).MediaEngineContextTypes;
+const SoundOutputChannel = fn(5605).SoundOutputChannel;
+const MediaEngineContextTypes = fn(5449).MediaEngineContextTypes;
 let obj = new LoggerDefault("AudioActionCreators");
 obj.enableNativeLogger(true);
 let closure_16 = debounceDefault((target_user_id, context, volume) => {
@@ -656,7 +656,7 @@ export default {
               isNotSupported();
               v1 = 1;
               dependencyMap = 1;
-              const obj4 = { value: v1(5528)("debug_logging_enabled", closure_0, debugLogging.getDebugLogging()), done: false };
+              const obj4 = { value: v1(5562)("debug_logging_enabled", closure_0, debugLogging.getDebugLogging()), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {
@@ -737,7 +737,7 @@ export default {
               isNotSupported();
               v1 = 1;
               dependencyMap = 1;
-              const obj4 = { value: v1(5528)("audio_subsystem", closure_0, audioSubsystem.getAudioSubsystem()), done: false };
+              const obj4 = { value: v1(5562)("audio_subsystem", closure_0, audioSubsystem.getAudioSubsystem()), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {

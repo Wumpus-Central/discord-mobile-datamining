@@ -1,12 +1,12 @@
-// === Module 13971: BadgeDetailsUtils ===
+// === Module 14011: BadgeDetailsUtils ===
 
-// Module 13971 (BadgeDetailsUtils)
+// Module 14011 (BadgeDetailsUtils)
 import util from "util" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import BadgeId from "BadgeId" /* 8739 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8854 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8855 */;
-import BadgeUtils from "BadgeUtils" /* 13967 */;
+import BadgeId from "BadgeId" /* 8775 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8890 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 8891 */;
+import BadgeUtils from "BadgeUtils" /* 14007 */;
 import size from "module_2" /* 2 */;
 
 const getObtainedAtFromBadge = BadgeDirectoryStore.getObtainedAtFromBadge;

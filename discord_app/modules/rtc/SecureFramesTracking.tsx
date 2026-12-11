@@ -1,10 +1,10 @@
-// === Module 9300: SecureFramesTracking ===
+// === Module 9336: SecureFramesTracking ===
 
-// Module 9300 (SecureFramesTracking)
+// Module 9336 (SecureFramesTracking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5584 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8853 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5618 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8889 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

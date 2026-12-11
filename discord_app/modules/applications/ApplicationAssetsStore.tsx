@@ -1,6 +1,6 @@
-// === Module 7760: ApplicationAssetsStore ===
+// === Module 7794: ApplicationAssetsStore ===
 
-// Module 7760 (ApplicationAssetsStore)
+// Module 7794 (ApplicationAssetsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

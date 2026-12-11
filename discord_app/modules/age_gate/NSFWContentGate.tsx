@@ -1,8 +1,8 @@
-// === Module 5895: NSFWContentGate ===
+// === Module 5929: NSFWContentGate ===
 
-// Module 5895 (NSFWContentGate)
-import GuildRecord from "GuildRecord" /* 5071 */;
-import GuildStore from "GuildStore" /* 5075 */;
+// Module 5929 (NSFWContentGate)
+import GuildRecord from "GuildRecord" /* 5105 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

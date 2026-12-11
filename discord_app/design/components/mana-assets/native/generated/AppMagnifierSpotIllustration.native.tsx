@@ -1,19 +1,19 @@
-// === Module 20526: AppMagnifierSpotIllustration ===
+// === Module 20574: AppMagnifierSpotIllustration ===
 
-// Module 20526 (AppMagnifierSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef20527 from "module_20527" /* 20527 */;
-import _modDef20528 from "module_20528" /* 20528 */;
-import _modDef20529 from "module_20529" /* 20529 */;
+// Module 20574 (AppMagnifierSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef20575 from "module_20575" /* 20575 */;
+import _modDef20576 from "module_20576" /* 20576 */;
+import _modDef20577 from "module_20577" /* 20577 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20527 }, 3: null };
-let obj2 = { uri: _modDef20527 };
-obj[2] = { uri: _modDef20528 };
-const obj3 = { uri: _modDef20528 };
-obj[3] = { uri: _modDef20529 };
+let obj = { 1: null, 2: { uri: _modDef20575 }, 3: null };
+let obj2 = { uri: _modDef20575 };
+obj[2] = { uri: _modDef20576 };
+const obj3 = { uri: _modDef20576 };
+obj[3] = { uri: _modDef20577 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AppMagnifierSpotIllustration.native.tsx");
 

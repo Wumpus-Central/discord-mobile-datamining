@@ -1,23 +1,23 @@
-// === Module 18890: MainTabsChannelScreenStack ===
+// === Module 18936: MainTabsChannelScreenStack ===
 
-// Module 18890 (MainTabsChannelScreenStack)
+// Module 18936 (MainTabsChannelScreenStack)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import native from "native" /* 5264 */;
-import useChatLayout from "useChatLayout" /* 5382 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5384 */;
-import Suspender from "Suspender" /* 5676 */;
-import useThemeDefault from "useTheme" /* 6013 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11651 */;
-import ChatViewWidthContextDefault from "ChatViewWidthContext" /* 11841 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18186 */;
-import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18188 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18189 */;
-import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 18894 */;
-import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 18895 */;
-import ChannelScreenFrameContainerDefault from "ChannelScreenFrameContainer" /* 18896 */;
-import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 18897 */;
+import native from "native" /* 5298 */;
+import useChatLayout from "useChatLayout" /* 5416 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5418 */;
+import Suspender from "Suspender" /* 5710 */;
+import useThemeDefault from "useTheme" /* 6047 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11689 */;
+import ChatViewWidthContextDefault from "ChatViewWidthContext" /* 11884 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18231 */;
+import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18233 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18234 */;
+import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 18940 */;
+import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 18941 */;
+import ChannelScreenFrameContainerDefault from "ChannelScreenFrameContainer" /* 18942 */;
+import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 18943 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -223,14 +223,14 @@ function getKey(index) {
 }
 get_ActivityIndicator = fn(17);
 ({ NativeModules: hasOwnProperty, StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const setVisibleChannelScreen = fn(18891).setVisibleChannelScreen;
-const ONYX_BORDER_WIDTH = fn(9038).ONYX_BORDER_WIDTH;
+const setVisibleChannelScreen = fn(18937).setVisibleChannelScreen;
+const ONYX_BORDER_WIDTH = fn(9074).ONYX_BORDER_WIDTH;
 const Constants = fn(1071);
 ({ AnalyticsObjectTypes: closure_9, AnalyticsObjects: closure_10, AnalyticsSections: closure_11 } = Constants);
 const ThemeTypes = fn(1082).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_15 = createStyles.createStyles({ onyxContainerStyles: { marginTop: -ONYX_BORDER_WIDTH, marginLeft: -ONYX_BORDER_WIDTH } });
 let closure_16 = { code: "(function MainTabsChannelScreenStackTsx1(){let[isStackVisible,highestFullyRenderedScreenIndex,index,alwaysVisible,translateX,maxWidth]=this.__closure;return isStackVisible&&highestFullyRenderedScreenIndex.get()<=index&&(alwaysVisible||translateX.get()<maxWidth);})" };
 let closure_17 = { code: "(function MainTabsChannelScreenStackTsx2(visible,wasVisible){let[scheduleOnRN,setIsVisible]=this.__closure;if(visible===wasVisible)return;scheduleOnRN(setIsVisible,visible);})" };

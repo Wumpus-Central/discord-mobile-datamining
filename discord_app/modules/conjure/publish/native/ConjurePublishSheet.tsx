@@ -1,18 +1,18 @@
-// === Module 18984: ConjurePublishSheet ===
+// === Module 19030: ConjurePublishSheet ===
 
-// Module 18984 (ConjurePublishSheet)
+// Module 19030 (ConjurePublishSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import GuildIcon from "GuildIcon" /* 6668 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10791 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 18983 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import GuildIcon from "GuildIcon" /* 6702 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10828 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19029 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -388,7 +388,7 @@ function PublishDestination(destination) {
     let name = destination.guild.name;
   } else {
     const intl = util.intl;
-    name = intl.string(_modDef4345["11Xr/r"]);
+    name = intl.string(_modDef4379["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: null };
   if ("server" === destination.type) {
@@ -406,8 +406,8 @@ function PublishDestination(destination) {
   const obj4 = { style: tmp.destinationText, children: null };
   const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: null };
   const intl2 = tmp8(1113).intl;
-  obj5.children = intl2.string(_modDef4345.XHjO6t);
-  const items1 = [tmp10(tmp8(5725).Text, obj5), tmp10(tmp8(5725).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  obj5.children = intl2.string(_modDef4379.XHjO6t);
+  const items1 = [tmp10(tmp8(5759).Text, obj5), tmp10(tmp8(5759).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   obj4.children = items1;
   items[1] = React6(View, obj4);
   obj.children = items;
@@ -416,7 +416,7 @@ function PublishDestination(destination) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5204);
+let createStyles = fn(5238);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = { content: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 }, footer: null, footerError: null, footerBody: null };
   const obj2 = { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 };
@@ -427,7 +427,7 @@ let closure_10 = createStyles.createStyles((arg0) => {
   obj.footerBody = { flexDirection: "row", alignItems: "center", justifyContent: "flex-end", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12 };
   return obj;
 });
-createStyles = fn(5204);
+createStyles = fn(5238);
 let obj3 = { destination: { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, destinationText: null };
 let obj4 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj3.destinationText = { flexShrink: 1, gap: nativeDefault.space.PX_4 / 2 };

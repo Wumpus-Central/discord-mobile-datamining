@@ -1,19 +1,19 @@
-// === Module 10757: FavoritesSpotIllustration ===
+// === Module 10794: FavoritesSpotIllustration ===
 
-// Module 10757 (FavoritesSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6917 */;
-import _modDef10758 from "module_10758" /* 10758 */;
-import _modDef10759 from "module_10759" /* 10759 */;
-import _modDef10760 from "module_10760" /* 10760 */;
+// Module 10794 (FavoritesSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6951 */;
+import _modDef10795 from "module_10795" /* 10795 */;
+import _modDef10796 from "module_10796" /* 10796 */;
+import _modDef10797 from "module_10797" /* 10797 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10758 }, 3: null };
-let obj2 = { uri: _modDef10758 };
-obj[2] = { uri: _modDef10759 };
-const obj3 = { uri: _modDef10759 };
-obj[3] = { uri: _modDef10760 };
+let obj = { 1: null, 2: { uri: _modDef10795 }, 3: null };
+let obj2 = { uri: _modDef10795 };
+obj[2] = { uri: _modDef10796 };
+const obj3 = { uri: _modDef10796 };
+obj[3] = { uri: _modDef10797 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FavoritesSpotIllustration.native.tsx");
 

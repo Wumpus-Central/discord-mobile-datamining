@@ -1,10 +1,10 @@
-// === Module 11835: getMessageJumpData ===
+// === Module 11878: getMessageJumpData ===
 
-// Module 11835 (getMessageJumpData)
+// Module 11878 (getMessageJumpData)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2027 */;
-import Client from "Client" /* 6522 */;
+import Client from "Client" /* 6556 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;

@@ -1,6 +1,6 @@
-// === Module 8298: useUserIsTeen ===
+// === Module 8334: useUserIsTeen ===
 
-// Module 8298 (useUserIsTeen)
+// Module 8334 (useUserIsTeen)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1389 */;
 

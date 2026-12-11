@@ -1,10 +1,10 @@
-// === Module 19593: trackFriendListViewed ===
+// === Module 19640: trackFriendListViewed ===
 
-// Module 19593 (trackFriendListViewed)
+// Module 19640 (trackFriendListViewed)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Clickstream from "Clickstream" /* 8254 */;
-import getTrackFriendsListViewedDataDefault from "getTrackFriendsListViewedData" /* 19594 */;
+import Clickstream from "Clickstream" /* 8290 */;
+import getTrackFriendsListViewedDataDefault from "getTrackFriendsListViewedData" /* 19641 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

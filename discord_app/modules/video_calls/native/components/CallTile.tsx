@@ -1,23 +1,23 @@
-// === Module 14487: CallTile ===
+// === Module 14531: CallTile ===
 
-// Module 14487 (CallTile)
+// Module 14531 (CallTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import _modDef7895 from "module_7895" /* 7895 */;
-import RevealProvider from "RevealProvider" /* 9880 */;
-import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14488 */;
-import _modDef14493 from "module_14493" /* 14493 */;
-import _modDef14494 from "module_14494" /* 14494 */;
-import _modDef14495 from "module_14495" /* 14495 */;
-import _modDef14496 from "module_14496" /* 14496 */;
-import ParticipantTitleDefault from "ParticipantTitle" /* 14497 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5802 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import _modDef7931 from "module_7931" /* 7931 */;
+import RevealProvider from "RevealProvider" /* 9915 */;
+import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14532 */;
+import _modDef14537 from "module_14537" /* 14537 */;
+import _modDef14538 from "module_14538" /* 14538 */;
+import _modDef14539 from "module_14539" /* 14539 */;
+import _modDef14540 from "module_14540" /* 14540 */;
+import ParticipantTitleDefault from "ParticipantTitle" /* 14541 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -45,17 +45,17 @@ class StreamPreviewTile {
 function ParticipantIcon(participant) {
   participant = participant.participant;
   if (participant.type === constants.STREAM) {
-    let tmp3 = _modDef14493;
+    let tmp3 = _modDef14537;
   } else if (participant.type === tmp2.USER) {
     const voicePlatform = participant.voicePlatform;
     if (constants2.MOBILE === voicePlatform) {
-      tmp3 = _modDef14494;
+      tmp3 = _modDef14538;
     } else if (constants2.XBOX === voicePlatform) {
-      tmp3 = _modDef7895;
+      tmp3 = _modDef7931;
     } else if (constants2.PLAYSTATION === voicePlatform) {
-      tmp3 = _modDef14495;
+      tmp3 = _modDef14539;
     } else if (constants2.QUEST === voicePlatform) {
-      tmp3 = _modDef14496;
+      tmp3 = _modDef14540;
     }
   }
   let tmp14 = null;
@@ -157,16 +157,16 @@ class TileOverlay {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
-const ChannelCallStore = fn(9872);
+const ChannelCallStore = fn(9907);
 ({ resetFocus: closure_8, toggleFocus: closure_9 } = ChannelCallStore);
-const CallConstants = fn(5411);
+const CallConstants = fn(5445);
 ({ ParticipantTypes: closure_10, isStreamParticipant: closure_11, VoicePlatforms: closure_12 } = CallConstants);
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { liveContainer: { position: "absolute", top: 8, right: 8 }, titleIcon: { marginRight: 6 }, usernameContainer: null, usernamePosition: null, streamPreview: null, screenshareContainer: null, stageStreamContainer: null };
 let obj3 = { flexDirection: "row", alignItems: "center", alignSelf: "flex-start", backgroundColor: null, borderRadius: null, paddingHorizontal: 8, paddingVertical: 4 };
-const ColorUtils = fn(5201);
+const ColorUtils = fn(5235);
 obj3.backgroundColor = ColorUtils.hexOpacityToRgba(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.5);
 obj3.borderRadius = nativeDefault.radii.sm;
 obj.usernameContainer = obj3;

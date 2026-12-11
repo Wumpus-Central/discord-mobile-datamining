@@ -1,16 +1,16 @@
-// === Module 20568: SoundboardSoundCreationPreview ===
+// === Module 20616: SoundboardSoundCreationPreview ===
 
-// Module 20568 (SoundboardSoundCreationPreview)
+// Module 20616 (SoundboardSoundCreationPreview)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5716 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import _modDef8907 from "module_8907" /* 8907 */;
-import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20569 */;
+import useToken from "useToken" /* 5750 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import _modDef8943 from "module_8943" /* 8943 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20617 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 
 const _modDef1659 = _mod1659;
 
@@ -48,19 +48,19 @@ function PlayheadLine(arg0) {
   return refs(_modDef1659.View, obj3);
 }
 const View = fn(17).View;
-const MAX_SOUND_LENGTH_SECONDS = fn(6705).MAX_SOUND_LENGTH_SECONDS;
-const SoundOutputChannel = fn(5571).SoundOutputChannel;
+const MAX_SOUND_LENGTH_SECONDS = fn(6739).MAX_SOUND_LENGTH_SECONDS;
+const SoundOutputChannel = fn(5605).SoundOutputChannel;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
 const PX_48 = nativeDefault.space.PX_48;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { waveformRow: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_16 }, playButton: null, playButtonDisabled: null, waveformCard: null, waveformCardBackground: null, waveformContainer: null, playheadLine: null, trimError: null, hiddenPlayer: null };
-let size = { width: fn(5744).SMALL_BUTTON_HEIGHT, height: fn(5744).SMALL_BUTTON_HEIGHT, borderRadius: fn(5744).SMALL_BUTTON_HEIGHT / 2, flexShrink: 0, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT };
+let size = { width: fn(5778).SMALL_BUTTON_HEIGHT, height: fn(5778).SMALL_BUTTON_HEIGHT, borderRadius: fn(5778).SMALL_BUTTON_HEIGHT / 2, flexShrink: 0, alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT };
 obj2.playButton = size;
 obj2.playButtonDisabled = { opacity: 0.5 };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_16 };
-obj2.waveformCard = { flex: 1, borderRadius: fn(20569).OUTER_RADIUS, paddingVertical: fn(20569).TOP_BORDER_WIDTH, paddingHorizontal: fn(20569).SIDE_BORDER_WIDTH };
-let obj4 = { flex: 1, borderRadius: fn(20569).OUTER_RADIUS, paddingVertical: fn(20569).TOP_BORDER_WIDTH, paddingHorizontal: fn(20569).SIDE_BORDER_WIDTH };
+obj2.waveformCard = { flex: 1, borderRadius: fn(20617).OUTER_RADIUS, paddingVertical: fn(20617).TOP_BORDER_WIDTH, paddingHorizontal: fn(20617).SIDE_BORDER_WIDTH };
+let obj4 = { flex: 1, borderRadius: fn(20617).OUTER_RADIUS, paddingVertical: fn(20617).TOP_BORDER_WIDTH, paddingHorizontal: fn(20617).SIDE_BORDER_WIDTH };
 obj2.waveformCardBackground = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT };
 obj2.waveformContainer = { height: PX_48, justifyContent: "center" };
 const size1 = { position: "absolute", top: 0, width: 3, height: PX_48, borderRadius: nativeDefault.radii.sm };
@@ -75,7 +75,7 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   onLoad = onLoad.onLoad;
   ({ uri, volume, onEnd, onError } = onLoad);
   const tmp = closure_14();
-  return refs(_modDef8907, {
+  return refs(_modDef8943, {
     source: { uri },
     audioOnly: true,
     paused: false,
@@ -92,11 +92,11 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  const tmp = volume(7305)(onLoad);
+  const tmp = volume(7339)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7305)(onEnd);
+  const tmp2 = volume(7339)(onEnd);
   closure_3 = tmp2;
-  const tmp3 = volume(7305)(onError);
+  const tmp3 = volume(7339)(onError);
   closure_4 = tmp3;
   items = [uri, volume, tmp, tmp2, tmp3];
   const effect = noop.useEffect(() => {
@@ -186,7 +186,7 @@ export default function SoundboardSoundCreationPreview(source) {
   const effect = obj.useEffect(() => {
     closure_1 = async function _load() {
       closure_1 = tmp3;
-      await closure_2_0(20561).loadSoundboardAudioPreview(c4, closure_2_0(20561).WAVEFORM_BAR_COUNT);
+      await closure_2_0(20609).loadSoundboardAudioPreview(c4, closure_2_0(20609).WAVEFORM_BAR_COUNT);
       if (1 === tmp7) {
         c2 = 0;
         if (!closure_129_0) {

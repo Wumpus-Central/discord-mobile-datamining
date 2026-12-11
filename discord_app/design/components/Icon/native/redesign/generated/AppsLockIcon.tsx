@@ -1,9 +1,9 @@
-// === Module 6790: AppsLockIcon ===
+// === Module 6824: AppsLockIcon ===
 
-// Module 6790 (AppsLockIcon)
+// Module 6824 (AppsLockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5920 */;
-import _mod6754 from "module_6754" /* 6754 */;
+import BaseIconImage from "BaseIconImage" /* 5954 */;
+import _mod6788 from "module_6788" /* 6788 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function AppsLockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6754, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6788, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

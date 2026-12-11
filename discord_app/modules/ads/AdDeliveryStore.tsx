@@ -1,14 +1,14 @@
-// === Module 9684: AdDeliveryStore ===
+// === Module 9719: AdDeliveryStore ===
 
-// Module 9684 (AdDeliveryStore)
+// Module 9719 (AdDeliveryStore)
 import initializeDefault from "initialize" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AdPlacement from "AdPlacement" /* 6075 */;
-import AdCreativeType from "AdCreativeType" /* 6076 */;
-import QuestServerUtils from "QuestServerUtils" /* 9659 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9667 */;
+import AdPlacement from "AdPlacement" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6110 */;
+import QuestServerUtils from "QuestServerUtils" /* 9694 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9702 */;
 import _toArray from "_toArray" /* 717 */;
 
 require = fn;
@@ -76,6 +76,7 @@ let closure_13 = null;
 let c14 = false;
 let map2 = new Map();
 let set = new Set();
+let items = [fn(6109).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA, fn(6109).AdPlacement.MOBILE_HOME_DOCK_AREA];
 const Store = initializeDefault.Store;
 class AdDeliveryStore extends Store {
 }
@@ -244,6 +245,19 @@ const adDeliveryStore = new AdDeliveryStore(DispatcherDefault, {
     }
     const result = map.set(placement, items);
     map1 = map;
+  },
+  QUEST_PREVIEW_UPDATE: function handleQuestPreviewUpdate() {
+    let flag = false;
+    map = new Map(map1);
+    for (const item10014 of items) {
+      if (map.delete(item10014)) {
+        flag = true;
+      }
+      continue;
+    }
+    if (!flag) {
+      return false;
+    }
   },
   QUESTS_FETCH_QUEST_HOME_HERO_BEGIN: function handleFetchQuestHomeHeroBegin(placement) {
     c14 = true;

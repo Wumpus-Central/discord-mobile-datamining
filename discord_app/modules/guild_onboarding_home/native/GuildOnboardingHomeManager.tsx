@@ -1,25 +1,25 @@
-// === Module 20273: GuildOnboardingHomeManager ===
+// === Module 20321: GuildOnboardingHomeManager ===
 
-// Module 20273 (GuildOnboardingHomeManager)
+// Module 20321 (GuildOnboardingHomeManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7726 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7760 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5109 */;
+import ImpersonateStore from "ImpersonateStore" /* 5143 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7725 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8252 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7759 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8288 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 
 require = fn;
-const GuildMemberFlags = fn(5122).GuildMemberFlags;
+const GuildMemberFlags = fn(5156).GuildMemberFlags;
 const prototype = function GuildOnboardingHomeManager() {
   let applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   require = applyArgumentsResult;
@@ -91,7 +91,7 @@ const prototype = function GuildOnboardingHomeManager() {
           }
           if (0 !== num) {
             const obj2 = ModalActionCreatorsDefault;
-            const tmp9 = asyncRequireImpl(20274, dependencyMap.paths);
+            const tmp9 = asyncRequireImpl(20322, dependencyMap.paths);
             const obj3 = { initialPercent: (num - 1) / num, numActions: num };
             const obj4 = { animation: ConstantsIOS.ModalAnimation.FADE };
             obj2.pushLazy(tmp9, obj3, GuildOnboardingHomeTypes.NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY, obj4);
@@ -148,11 +148,11 @@ const prototype = function GuildOnboardingHomeManager() {
         tmp13 = null != closure_129_5;
       }
       if (tmp13) {
-        tmp13 = closure_129_5.actionType === applyArgumentsResult(7726).NewMemberActionTypes.VIEW;
+        tmp13 = closure_129_5.actionType === applyArgumentsResult(7760).NewMemberActionTypes.VIEW;
       }
       if (tmp13) {
-        const result = applyArgumentsResult(13193).completeNewMemberAction(closure_129_0, closure_129_1);
-        applyArgumentsResult(13193);
+        const result = applyArgumentsResult(13236).completeNewMemberAction(closure_129_0, closure_129_1);
+        applyArgumentsResult(13236);
       }
       arr = memberActions;
     }

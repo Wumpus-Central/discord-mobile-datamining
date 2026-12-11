@@ -1,14 +1,14 @@
-// === Module 13582: UserProfileAlertUtils ===
+// === Module 13622: UserProfileAlertUtils ===
 
-// Module 13582 (UserProfileAlertUtils)
-import useAlertStore from "useAlertStore" /* 5647 */;
-import UserProfileConfirmCancelFriendRequestDefault from "UserProfileConfirmCancelFriendRequest" /* 13583 */;
-import UserProfileConfirmRemoveFriendDefault from "UserProfileConfirmRemoveFriend" /* 13584 */;
-import UserProfileConfirmRemoveGameFriendDefault from "UserProfileConfirmRemoveGameFriend" /* 13585 */;
-import UserProfileConfirmVideoUnstableConnectionDefault from "UserProfileConfirmVideoUnstableConnection" /* 13586 */;
-import UserProfileAlertUserReportedDefault from "UserProfileAlertUserReported" /* 13587 */;
-import UserProfileConfirmThreadRemoveDefault from "UserProfileConfirmThreadRemove" /* 13588 */;
-import UserProfileConfirmRemoveWidgetDefault from "UserProfileConfirmRemoveWidget" /* 13589 */;
+// Module 13622 (UserProfileAlertUtils)
+import useAlertStore from "useAlertStore" /* 5681 */;
+import UserProfileConfirmCancelFriendRequestDefault from "UserProfileConfirmCancelFriendRequest" /* 13623 */;
+import UserProfileConfirmRemoveFriendDefault from "UserProfileConfirmRemoveFriend" /* 13624 */;
+import UserProfileConfirmRemoveGameFriendDefault from "UserProfileConfirmRemoveGameFriend" /* 13625 */;
+import UserProfileConfirmVideoUnstableConnectionDefault from "UserProfileConfirmVideoUnstableConnection" /* 13626 */;
+import UserProfileAlertUserReportedDefault from "UserProfileAlertUserReported" /* 13627 */;
+import UserProfileConfirmThreadRemoveDefault from "UserProfileConfirmThreadRemove" /* 13628 */;
+import UserProfileConfirmRemoveWidgetDefault from "UserProfileConfirmRemoveWidget" /* 13629 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

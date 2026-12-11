@@ -1,22 +1,22 @@
-// === Module 18540: FavoritesGuildChannels ===
+// === Module 18585: FavoritesGuildChannels ===
 
-// Module 18540 (FavoritesGuildChannels)
-import useFontScale from "useFontScale" /* 5746 */;
-import useScaledRowHeightDefault from "useScaledRowHeight" /* 7380 */;
-import RedesignChannelList from "RedesignChannelList" /* 18294 */;
-import FavoritesGuildSuggestedChannels from "FavoritesGuildSuggestedChannels" /* 18386 */;
-import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18453 */;
-import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18541 */;
-import useFavoritesPruneInactiveThreadsDefault from "useFavoritesPruneInactiveThreads" /* 18542 */;
+// Module 18585 (FavoritesGuildChannels)
+import useFontScale from "useFontScale" /* 5780 */;
+import useScaledRowHeightDefault from "useScaledRowHeight" /* 7414 */;
+import RedesignChannelList from "RedesignChannelList" /* 18339 */;
+import FavoritesGuildSuggestedChannels from "FavoritesGuildSuggestedChannels" /* 18431 */;
+import useShouldRenderChannelList from "useShouldRenderChannelList" /* 18498 */;
+import FavoritesGuildChannelList from "FavoritesGuildChannelList" /* 18586 */;
+import useFavoritesPruneInactiveThreadsDefault from "useFavoritesPruneInactiveThreads" /* 18587 */;
 import noop from "module_19" /* 19 */;
 
-const ChannelListPanelBackdropDefault = tmp2(18241);
-const ChannelListStickyHeaderDefault = tmp2(18324);
-const FavoritesGuildSuggestedChannelsDefault = tmp2(18386);
-const FavoritesGuildSuggestionsLoaderDefault = tmp2(18543);
-const FavoritesGuildSidebarHeaderDefault = tmp2(18548);
+const ChannelListPanelBackdropDefault = tmp2(18286);
+const ChannelListStickyHeaderDefault = tmp2(18369);
+const FavoritesGuildSuggestedChannelsDefault = tmp2(18431);
+const FavoritesGuildSuggestionsLoaderDefault = tmp2(18588);
+const FavoritesGuildSidebarHeaderDefault = tmp2(18593);
 require = fn;
-let closure_3 = fn(18387).useFavoritesGuildSuggestionCount;
+let closure_3 = fn(18432).useFavoritesGuildSuggestionCount;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
 const size = fn(2);

@@ -542,8 +542,8 @@ global = function awaitOnline() {
 global = function migratedRejectEnabled() {
   return true;
 };
-function isRateLimitedStatus(arg0) {
-  return set1.has(arg0);
+function isRateLimitedStatus(status) {
+  return set1.has(status);
 }
 function parseRetryAfter(retry_after, retry_after) {
   let prop;

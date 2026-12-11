@@ -1,11 +1,11 @@
-// === Module 18590: MentionSubtitle ===
+// === Module 18635: MentionSubtitle ===
 
-// Module 18590 (MentionSubtitle)
+// Module 18635 (MentionSubtitle)
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6715 */;
-import TextIcon from "TextIcon" /* 6765 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18591 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6749 */;
+import TextIcon from "TextIcon" /* 6799 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 18636 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const result = size.fileFinishedImporting("modules/home_drawer/native/subtitles/
 
 export default function MentionSubtitle(channel) {
   channel = channel.channel;
-  ({ guild, channelName, count } = channel);
+  ({ guild, channelName } = channel);
   const subtitleStyles = useSubtitleStyles.useSubtitleStyles();
   let channelIconComponentWithGuild;
   if (null != channel) {
@@ -33,7 +33,6 @@ export default function MentionSubtitle(channel) {
   const intl = util.intl;
   obj4.children = intl.format(util.t.L9YdGH, {
     channelName,
-    count: count - 1,
     channelHook(children, arg1) {
       return closure_1_3(Text_Text.Text, { variant: "body-xs/medium", children }, arg1);
     }

@@ -1,26 +1,26 @@
-// === Module 11748: ChannelHeaderShared ===
+// === Module 11786: ChannelHeaderShared ===
 
-// Module 11748 (ChannelHeaderShared)
+// Module 11786 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useToken from "useToken" /* 5716 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6715 */;
-import Pressables from "Pressables" /* 6826 */;
-import BotTagDefault from "BotTag" /* 9249 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9998 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10417 */;
-import _modDef11749 from "module_11749" /* 11749 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11750 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11751 */;
+import useToken from "useToken" /* 5750 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useChannelName from "useChannelName" /* 5855 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6749 */;
+import Pressables from "Pressables" /* 6860 */;
+import BotTagDefault from "BotTag" /* 9285 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10040 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10453 */;
+import _modDef11787 from "module_11787" /* 11787 */;
+import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11788 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11789 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -75,7 +75,7 @@ function ChannelTitle(guildId) {
   items[1] = tmp8;
   let tmp5Result = !disableArrow;
   if (!disableArrow) {
-    const obj6 = { source: _modDef11749, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
+    const obj6 = { source: _modDef11787, size: native.Icon.Sizes.REFRESH_SMALL_16, style: tmp.arrowIcon };
     tmp5Result = tmp5(native.Icon, obj6);
   }
   items[2] = tmp5Result;
@@ -215,7 +215,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let c11 = 16;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_12 = createStyles.createStyles(() => {
   const obj = { wrapper: { flex: 1, alignItems: "center", flexShrink: 1, flexDirection: "row", paddingEnd: 8 }, channelContent: { flex: 1, flexShrink: 1, justifyContent: "center", marginTop: 4 }, nameWithArrow: { flexDirection: "row", alignItems: "center", flexShrink: 1 }, channelNameContainer: { flexShrink: 1 }, channelName: { flexShrink: 1 }, arrowIcon: { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, flexShrink: 0, flexGrow: 0, marginTop: 2, marginLeft: 2 }, channelIcon: { marginRight: 12, flexShrink: 0 }, channelIconWrapper: { width: 32, height: 32, justifyContent: "center", alignItems: "center" }, guildChannelIcon: null, subTitleContainer: null, appSubTitle: null, appIcon: null, appName: null, noApp: null, skeletonIcon: null, skeletonName: null, parentChannelName: null };
   const obj2 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, flexShrink: 0, flexGrow: 0, marginTop: 2, marginLeft: 2 };

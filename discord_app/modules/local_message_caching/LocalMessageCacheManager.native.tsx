@@ -1,21 +1,21 @@
-// === Module 16445: LocalMessageCacheManager ===
+// === Module 16487: LocalMessageCacheManager ===
 
-// Module 16445 (LocalMessageCacheManager)
+// Module 16487 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import DateUtils from "DateUtils" /* 5025 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6026 */;
-import createMessageDefault from "createMessage" /* 11206 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 12177 */;
+import DateUtils from "DateUtils" /* 5059 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6060 */;
+import createMessageDefault from "createMessage" /* 11244 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12220 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5147 */;
+import MessageRecord from "MessageRecord" /* 5181 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import MessageStore from "MessageStore" /* 6131 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import MessageStore from "MessageStore" /* 6165 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 
 require = fn;
@@ -261,10 +261,10 @@ let closure_26 = async function _rehydrateFailedMessages(arg0) {
     }
   }
 };
-const SendMessageOptionsStore = fn(12025);
+const SendMessageOptionsStore = fn(12068);
 const Constants = fn(1071);
 ({ MessageStates: closure_9, MessageTypes: closure_10 } = Constants);
-const MutexUtils = fn(16446);
+const MutexUtils = fn(16488);
 let closure_11 = MutexUtils.createLock();
 let closure_12 = new LoggerDefault("LocalMessageCacheManager");
 const LocalMessageCacheManagerMessageCacheKey = "LocalMessageCacheManagerMessageCacheKey";
@@ -985,7 +985,7 @@ prototype["_initialize"] = function _initialize() {
                 c6 = 1;
                 closure_131_1 = tmp10;
                 channel_id = closure_131_1.channel_id;
-                let obj9 = values(6520);
+                let obj9 = values(6554);
                 value = obj9.get(channel_id);
                 dependencyMap = value;
                 if (value == null) {

@@ -1,15 +1,15 @@
-// === Module 9902: useActionBarHeight ===
+// === Module 9937: useActionBarHeight ===
 
-// Module 9902 (useActionBarHeight)
+// Module 9937 (useActionBarHeight)
 import initialize from "initialize" /* 504 */;
-import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 9906 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9912 */;
+import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 9941 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9947 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
 require = fn;
 const InputModes = fn(1071).InputModes;
-let closure_5 = fn(7614).ACTION_SHEET_HANDLE_SPACING;
-let sum = 2 * fn(9903).SMALL_ACTION_BUTTON_DIMENSIONS.buttonRadius + 16 + 16;
+let closure_5 = fn(7648).ACTION_SHEET_HANDLE_SPACING;
+let sum = 2 * fn(9938).SMALL_ACTION_BUTTON_DIMENSIONS.buttonRadius + 16 + 16;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/useActionBarHeight.tsx");
 

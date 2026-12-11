@@ -1,11 +1,11 @@
-// === Module 12889: nativeAppMessageEmbedUtil ===
+// === Module 12932: nativeAppMessageEmbedUtil ===
 
-// Module 12889 (nativeAppMessageEmbedUtil)
+// Module 12932 (nativeAppMessageEmbedUtil)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useAvatarColor from "useAvatarColor" /* 8650 */;
-import useHeroColors from "useHeroColors" /* 8651 */;
-import ColorUtils_mod from "ColorUtils" /* 5201 */;
+import useAvatarColor from "useAvatarColor" /* 8686 */;
+import useHeroColors from "useHeroColors" /* 8687 */;
+import ColorUtils_mod from "ColorUtils" /* 5235 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "#000000";

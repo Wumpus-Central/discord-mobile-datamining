@@ -1,17 +1,17 @@
-// === Module 20097: VoicePanelAnimatedButtonWrapper ===
+// === Module 20145: VoicePanelAnimatedButtonWrapper ===
 
-// Module 20097 (VoicePanelAnimatedButtonWrapper)
+// Module 20145 (VoicePanelAnimatedButtonWrapper)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import timing_timing from "timing/timing" /* 5751 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import timing_timing from "timing/timing" /* 5785 */;
 import noop from "module_19" /* 19 */;
 import module_1659 from "module_1659" /* 1659 */;
 
 require = fn;
-const MODE_CHANGE_PHYSICS = fn(11621).MODE_CHANGE_PHYSICS;
+const MODE_CHANGE_PHYSICS = fn(11659).MODE_CHANGE_PHYSICS;
 let jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { pressableWrapper: { justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.modules.button.BORDER_RADIUS_LG } };
 let closure_6 = createStyles.createStyles(obj2);
 let closure_7 = module_1659.createAnimatedComponent(fn(17).Pressable);
@@ -23,6 +23,11 @@ let result = size.fileFinishedImporting("modules/voice_panel/native/controls/but
 export default function AnimatedButtonWrapper(onPressOut) {
   ({ props, onPressIn } = onPressOut);
   onPressOut = onPressOut.onPressOut;
+  let str = onPressOut.accessibilityRole;
+  ({ onPress, onLongPress, accessibilityLabel, accessibilityHint } = onPressOut);
+  if (str === undefined) {
+    str = "button";
+  }
   const style = onPressOut.style;
   let pressed;
   closure_4 = undefined;
@@ -30,7 +35,7 @@ export default function AnimatedButtonWrapper(onPressOut) {
   let width;
   let height;
   let sharedValue;
-  ({ onPress, onLongPress, accessibilityLabel, accessibilityHint, children, disabled } = onPressOut);
+  ({ accessibilityState, accessibilityActions, onAccessibilityAction, children, disabled } = onPressOut);
   if (pressed == null) {
     pressed = obj.useSharedValue(false);
   }
@@ -141,9 +146,12 @@ export default function AnimatedButtonWrapper(onPressOut) {
     return items;
   }, items3);
   const merged = Object.assign(memo);
-  obj2.accessibilityRole = "button";
+  obj2.accessibilityRole = str;
   obj2.accessibilityLabel = accessibilityLabel;
   obj2.accessibilityHint = accessibilityHint;
+  obj2.accessibilityState = accessibilityState;
+  obj2.accessibilityActions = accessibilityActions;
+  obj2.onAccessibilityAction = onAccessibilityAction;
   obj2.style = memo3;
   obj2.children = children;
   return <height entering={memo1} exiting={memo2} onPress={onPress} onLongPress={onLongPress} disabled={disabled} />;

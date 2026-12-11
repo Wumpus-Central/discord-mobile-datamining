@@ -1,24 +1,24 @@
-// === Module 19356: ConjureHomeCarousel ===
+// === Module 19403: ConjureHomeCarousel ===
 
-// Module 19356 (ConjureHomeCarousel)
+// Module 19403 (ConjureHomeCarousel)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8825 */;
-import LocalSvgDefault from "LocalSvg" /* 16985 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19359 */;
-import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 19360 */;
-import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19368 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8861 */;
+import LocalSvgDefault from "LocalSvg" /* 17030 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19406 */;
+import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 19407 */;
+import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19415 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 
 const require = globalThis.__r;
 const _modDef1659 = _mod1659;
 
-const _modDef4345 = tmp7(4345);
+const _modDef4379 = tmp7(4379);
 require = fn;
 const View = fn(17).View;
 const AppStates = fn(1071).AppStates;
@@ -28,8 +28,8 @@ let closure_10 = 240 + nativeDefault.space.PX_24;
 const sum = 36 + 2 * nativeDefault.space.PX_6 + 2;
 const sum1 = sum + nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-let obj = { games: fn(7878).GameControllerIcon, apps: fn(6791).AppsIcon, profile_widget: fn(19357).WidgetsIcon, overlay_widget: fn(9539).ScreenIcon, automod: fn(10825).ShieldIcon, chat_bot: fn(12070).RobotIcon };
-const createStyles = fn(5204);
+let obj = { games: fn(7914).GameControllerIcon, apps: fn(6825).AppsIcon, profile_widget: fn(19404).WidgetsIcon, overlay_widget: fn(9574).ScreenIcon, automod: fn(10862).ShieldIcon, chat_bot: fn(12113).RobotIcon };
+const createStyles = fn(5238);
 let obj2 = { carousel: { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" }, item: null, promptRow: null, avatar: null, bubble: null, card: null, thumbnail: null, footer: null, categoryIcon: null, footerText: null };
 const rect = { position: "absolute", top: 0, left: 0, width: 240, gap: nativeDefault.space.PX_12 };
 obj2.item = rect;
@@ -199,7 +199,7 @@ export default noop.memo(function ConjureHomeCarousel(onScreen) {
   }, items4);
   const obj5 = { style: tmp.carousel, accessible: true, accessibilityLabel: null, ref: null, onLayout: null, children: null };
   const intl = tmp2(1113).intl;
-  obj5.accessibilityLabel = intl.string(_modDef4345.Qc4S39);
+  obj5.accessibilityLabel = intl.string(_modDef4379.Qc4S39);
   obj5.ref = ref;
   obj5.onLayout = onLayout;
   let mapped = null;
