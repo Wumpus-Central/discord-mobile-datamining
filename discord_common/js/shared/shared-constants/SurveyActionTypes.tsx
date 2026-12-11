@@ -1,6 +1,6 @@
-// === Module 8022: SurveyActionTypes ===
+// === Module 8027: SurveyActionTypes ===
 
-// Module 8022 (SurveyActionTypes)
+// Module 8027 (SurveyActionTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SurveyActionTypes.tsx");

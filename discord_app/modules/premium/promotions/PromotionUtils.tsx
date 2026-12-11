@@ -1,16 +1,16 @@
-// === Module 9680: PromotionUtils ===
+// === Module 9691: PromotionUtils ===
 
-// Module 9680 (PromotionUtils)
+// Module 9691 (PromotionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import dismissible_content from "dismissible_content" /* 5070 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5071 */;
-import constants from "constants" /* 9667 */;
+import dismissible_content from "dismissible_content" /* 5074 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5075 */;
+import constants from "constants" /* 9678 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import PromotionRecord from "PromotionRecord" /* 9619 */;
-import PromotionsStore from "PromotionsStore" /* 9618 */;
+import PromotionRecord from "PromotionRecord" /* 9630 */;
+import PromotionsStore from "PromotionsStore" /* 9629 */;
 
 require = fn;
 function claimedOutboundPromotionCodeFromServer(code) {
@@ -19,7 +19,7 @@ function claimedOutboundPromotionCodeFromServer(code) {
 let closure_12 = async function _claimOutboundPromotion() {
   closure_3 = tmp2;
   ({ promotionId: closure_131_0, promotionTitle: closure_131_1, partnerId: closure_131_2, analyticsLocations: closure_131_3 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_132_0(closure_132_2[7]).HTTP;
   await HTTP.post({ url: closure_132_9.CLAIM_OUTBOUND_PROMOTION_CODE(closure_131_0), rejectWithError: closure_132_0(closure_132_2[7]).rejectWithMigratedError() });
   closure_131_4 = value;

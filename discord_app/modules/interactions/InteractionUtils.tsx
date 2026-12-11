@@ -1,15 +1,15 @@
-// === Module 8670: InteractionUtils ===
+// === Module 8681: InteractionUtils ===
 
-// Module 8670 (InteractionUtils)
+// Module 8681 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2123 */;
-import InteractionTypes from "InteractionTypes" /* 6174 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8671 */;
-import SkemaUtils from "SkemaUtils" /* 8672 */;
+import InteractionTypes from "InteractionTypes" /* 6177 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8682 */;
+import SkemaUtils from "SkemaUtils" /* 8683 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8425 */;
+import InteractionStore from "InteractionStore" /* 8430 */;
 
 require = fn;
 let closure_10 = async function _executeMessageComponentInteraction(arg0) {
@@ -23,7 +23,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -53,7 +53,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
           closure_129_10 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -79,7 +79,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
         } else if (2 === tmp7) {
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } else if (3 === tmp7) {
           if (arg0 === 1) {
             c5 = 3;
@@ -137,7 +137,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
           return obj;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp46) {
       if (tmp4 === c3) {
@@ -409,4 +409,4 @@ export function canRetryInteractionData(interactionData) {
   }
   return true;
 }
-export const interactionCallbackErrorReason = fn(6172).interactionCallbackErrorReason;
+export const interactionCallbackErrorReason = fn(6175).interactionCallbackErrorReason;

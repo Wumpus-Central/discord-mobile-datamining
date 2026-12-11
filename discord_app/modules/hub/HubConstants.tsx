@@ -1,6 +1,6 @@
-// === Module 13760: HubConstants ===
+// === Module 13777: HubConstants ===
 
-// Module 13760 (HubConstants)
+// Module 13777 (HubConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/hub/HubConstants.tsx");

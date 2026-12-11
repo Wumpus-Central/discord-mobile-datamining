@@ -1,6 +1,6 @@
-// === Module 15961: MemoizerUtils ===
+// === Module 15979: MemoizerUtils ===
 
-// Module 15961 (MemoizerUtils)
+// Module 15979 (MemoizerUtils)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("utils/MemoizerUtils.tsx");

@@ -1,24 +1,24 @@
-// === Module 6577: utils/UploadUtils ===
+// === Module 6580: utils/UploadUtils ===
 
-// Module 6577 (utils/UploadUtils)
+// Module 6580 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import NativeFileModuleDefault from "NativeFileModule" /* 1149 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import NativeMediaManagerModuleDefault from "NativeMediaManagerModule" /* 1445 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import UploadPlatform from "UploadPlatform" /* 6567 */;
-import UploadUtils from "UploadUtils" /* 6568 */;
-import FileUtils from "FileUtils" /* 6573 */;
-import ImagePickerDefault from "ImagePicker" /* 6579 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6585 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 6599 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 6601 */;
-import UploadLimits from "UploadLimits" /* 6602 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6609 */;
+import UploadPlatform from "UploadPlatform" /* 6570 */;
+import UploadUtils from "UploadUtils" /* 6571 */;
+import FileUtils from "FileUtils" /* 6576 */;
+import ImagePickerDefault from "ImagePicker" /* 6582 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6588 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 6602 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 6604 */;
+import UploadLimits from "UploadLimits" /* 6605 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6612 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1195 */;
-import NetworkStore from "NetworkStore" /* 5584 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -43,7 +43,7 @@ let closure_25 = async function _openImagePickerUnhandled(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -373,7 +373,7 @@ let closure_26 = async function _openImagePicker(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -469,11 +469,11 @@ let closure_28 = async function _mediaManager(arg0) {
     closure_2 = tmp5;
     closure_130_0 = closure_0;
     closure_130_1 = closure_1;
-    await "formatToPlainString";
+    await "format";
     await closure_130_0.apply(closure_131_1(closure_131_2[16]), closure_130_1);
     closure_130_2 = closure_4;
     closure_131_19.warn(closure_130_2);
-    await "JSON";
+    await "IconComponent";
     return value;
   })();
   iter.next();
@@ -587,7 +587,7 @@ let closure_30 = async function _getPhotoKitDataUTI(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -613,7 +613,7 @@ let closure_30 = async function _getPhotoKitDataUTI(arg0) {
             }
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else if (1 === tmp7) {
         c5 = 0;
@@ -662,7 +662,7 @@ let closure_31 = async function _shouldConvertToPNG(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -785,7 +785,7 @@ function convertVideo(videoMetadata) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -920,7 +920,7 @@ function convertVideo(videoMetadata) {
                               if (closure_129_1) {
                                 closure_7 = closure_7 + 1;
                                 c4 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               } else {
                                 logger.error("No adjustments possible for current failures", { currentFailures: closure_129_0.failures, config, capabilities: closure_129_0.capabilities, attempt: closure_7 + 1 });
                                 const _Error = Error;
@@ -1269,7 +1269,7 @@ let closure_36 = async function _buildResolvedUpload(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1345,7 +1345,7 @@ let closure_36 = async function _buildResolvedUpload(arg0) {
 let closure_37 = async function _processVideoUpload() {
   closure_1 = tmp2;
   ({ originalUri: closure_129_0, filename: closure_129_1, mimeType: closure_129_2, fileSize: closure_129_3, spoiler: closure_129_4, description: closure_129_5, i: closure_129_6 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   closure_129_7 = closure_130_29();
   let dataSavingMode = closure_130_9.dataSavingMode;
   if (dataSavingMode) {
@@ -1391,7 +1391,7 @@ let closure_37 = async function _processVideoUpload() {
 let closure_38 = async function _processImageOrFileUpload(arg0) {
   closure_3 = tmp2;
   ({ originalUri: closure_131_0, filename: closure_131_1, mimeType: closure_131_2, spoiler: closure_131_3, description: closure_131_4, i: closure_131_5, width: closure_131_6, height: closure_131_7, allowOptimization: closure_131_8 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   let dataSavingMode = closure_132_9.dataSavingMode;
   if (dataSavingMode) {
     dataSavingMode = closure_132_10.getType() === closure_132_14.CELLULAR;
@@ -1564,7 +1564,7 @@ let closure_39 = async function _tryConvertImage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1604,7 +1604,7 @@ let closure_39 = async function _tryConvertImage(arg0) {
             closure_130_19 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         break;
         case 1:
@@ -1703,7 +1703,7 @@ let closure_39 = async function _tryConvertImage(arg0) {
                       } else {
                         tmp7 = null != str.match(/^assets-library:\/\/.+&ext=gif$/i);
                       }
-                      tmpResult = closure_1_0(6599);
+                      tmpResult = closure_1_0(6602);
                     }
                     const obj = closure_1_0(1381);
                   })(closure_130_0, closure_130_1)) {
@@ -1910,7 +1910,7 @@ let closure_40 = async function _fetchVideoMetadata(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -2014,7 +2014,7 @@ let closure_41 = async function _getImageDimensionsIfMissing() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -2155,7 +2155,7 @@ let closure_43 = async function _checkVideoEncodingSupport(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -2232,7 +2232,7 @@ let closure_45 = async function _calculateImageQualityMetrics(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -2352,7 +2352,7 @@ let UnsyncedUserSettingsStore = UnsyncedUserSettingsStore_mod;
 const Constants = fn(1071);
 ({ Base64PNGPrefix: closure_12, Base64GIFPrefix } = Constants);
 ({ NetworkConnectionTypes: closure_14, CompressionQuality: closure_15, Base64WEBPPrefix: closure_16, Base64AVIFPrefix: closure_17, Base64JPEGPrefix } = Constants);
-const NativePermissionTypes = fn(6578).NativePermissionTypes;
+const NativePermissionTypes = fn(6581).NativePermissionTypes;
 let closure_19 = new LoggerDefault("UploadUtils.tsx");
 const regExp = new RegExp("^" + Base64JPEGPrefix, "i");
 const regExp1 = new RegExp("^" + Base64GIFPrefix, "i");
@@ -2421,8 +2421,8 @@ export function getFileSize(uri) {
 }
 export { getAppDir };
 export { getFileInfo };
-export const shouldConvertToJPG = fn(6599).shouldConvertToJPG;
-export const shouldForceConvertToJPG = fn(6599).shouldForceConvertToJPG;
+export const shouldConvertToJPG = fn(6602).shouldConvertToJPG;
+export const shouldForceConvertToJPG = fn(6602).shouldForceConvertToJPG;
 export function shouldResolveToMediaFilePath(str) {
   let isAndroidResult = PlatformUtils.isAndroid();
   if (isAndroidResult) {

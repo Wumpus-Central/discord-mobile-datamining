@@ -1,67 +1,68 @@
-// === Module 11812: Messages ===
+// === Module 11824: Messages ===
 
-// Module 11812 (Messages)
+// Module 11824 (Messages)
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqual from "discord_common/shallowEqual" /* 558 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7662 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11506 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11882 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11518 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 11895 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7794 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7799 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11813 */;
-import CacheStore from "CacheStore" /* 9743 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11814 */;
-import EmojiStore from "EmojiStore" /* 6115 */;
-import ExperimentStore from "ExperimentStore" /* 5657 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8651 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11554 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11558 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7663 */;
-import BasicGuildStore from "BasicGuildStore" /* 8456 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8411 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5869 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6063 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8668 */;
-import InteractionStore from "InteractionStore" /* 8425 */;
-import MediaPostEmbedStore from "MediaPostEmbedStore" /* 11815 */;
-import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8426 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7603 */;
-import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11816 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6056 */;
-import PushFeedbackStore from "PushFeedbackStore" /* 11818 */;
-import PendingReplyStore from "PendingReplyStore" /* 11819 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8428 */;
-import SummaryStore from "SummaryStore" /* 11674 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5172 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8277 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11825 */;
+import CacheStore from "CacheStore" /* 9754 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11826 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
+import ExperimentStore from "ExperimentStore" /* 5660 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8662 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11566 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11570 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11827 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7668 */;
+import BasicGuildStore from "BasicGuildStore" /* 8461 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8416 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6066 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8679 */;
+import InteractionStore from "InteractionStore" /* 8430 */;
+import MediaPostEmbedStore from "MediaPostEmbedStore" /* 11828 */;
+import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8431 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
+import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11829 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
+import PushFeedbackStore from "PushFeedbackStore" /* 11831 */;
+import PendingReplyStore from "PendingReplyStore" /* 11832 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8433 */;
+import SummaryStore from "SummaryStore" /* 11686 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8282 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import EditMessageStore from "EditMessageStore" /* 11820 */;
-import GiftCodeStore from "GiftCodeStore" /* 11821 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6073 */;
-import InviteStore from "InviteStore" /* 5857 */;
-import MessageStore from "MessageStore" /* 6165 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import PresenceStore from "PresenceStore" /* 5620 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import ReadStateStore from "ReadStateStore" /* 5430 */;
-import SessionsStore from "SessionsStore" /* 5442 */;
-import UploadStore from "UploadStore" /* 8432 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import EditMessageStore from "EditMessageStore" /* 11833 */;
+import GiftCodeStore from "GiftCodeStore" /* 11834 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
+import InviteStore from "InviteStore" /* 5860 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import ReadStateStore from "ReadStateStore" /* 5434 */;
+import SessionsStore from "SessionsStore" /* 5446 */;
+import UploadStore from "UploadStore" /* 8437 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
-import SKUStore from "SKUStore" /* 6625 */;
-import ActivityLauncherStore from "ActivityLauncherStore" /* 11850 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5448 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import SKUStore from "SKUStore" /* 6628 */;
+import ActivityLauncherStore from "ActivityLauncherStore" /* 11863 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
 
 require = fn;
 class MessagesConnected {
@@ -81,9 +82,9 @@ class MessagesConnected {
     channel = merged.channel;
     tmp2 = channel;
     tmp3 = id;
-    obj = channel(id[60]);
+    obj = channel(id[61]);
     items = [];
-    items[0] = closure_48;
+    items[0] = closure_49;
     items1 = [];
     items1[0] = channel.id;
     stateFromStores = obj.useStateFromStores(items, () => MessageStore.getMessages(channel.id), items1);
@@ -91,44 +92,44 @@ class MessagesConnected {
     id = channel.id;
     guildId = channel.getGuildId();
     closure_3 = guildId;
-    obj2 = channel(id[60]);
+    obj2 = channel(id[61]);
     items2 = [];
-    items2[0] = closure_45;
-    tmp5 = closure_45;
+    items2[0] = closure_46;
+    tmp5 = closure_46;
     stateFromStores1 = obj2.useStateFromStores(items2, () => GuildStore.getGuild(guildId));
     closure_4 = stateFromStores1;
     systemChannelFlags = undefined;
     if (stateFromStores1 != null) {
       systemChannelFlags = stateFromStores1.systemChannelFlags;
     }
-    tmp2Result = tmp2(tmp3[60]);
+    tmp2Result = tmp2(tmp3[61]);
     items3 = [];
-    items3[0] = closure_40;
+    items3[0] = closure_41;
     stateFromStores2 = tmp2Result.useStateFromStores(items3, () => id.getId(), []);
     closure_5 = stateFromStores2;
-    InlineAttachmentMedia = tmp2(tmp3[65]).InlineAttachmentMedia;
+    InlineAttachmentMedia = tmp2(tmp3[66]).InlineAttachmentMedia;
     setting = InlineAttachmentMedia.useSetting();
-    InlineEmbedMedia = tmp2(tmp3[65]).InlineEmbedMedia;
+    InlineEmbedMedia = tmp2(tmp3[66]).InlineEmbedMedia;
     setting1 = InlineEmbedMedia.useSetting();
-    RenderEmbeds = tmp2(tmp3[65]).RenderEmbeds;
+    RenderEmbeds = tmp2(tmp3[66]).RenderEmbeds;
     setting2 = RenderEmbeds.useSetting();
-    RenderReactions = tmp2(tmp3[65]).RenderReactions;
+    RenderReactions = tmp2(tmp3[66]).RenderReactions;
     setting3 = RenderReactions.useSetting();
-    DeveloperMode = tmp2(tmp3[65]).DeveloperMode;
+    DeveloperMode = tmp2(tmp3[66]).DeveloperMode;
     setting4 = DeveloperMode.useSetting();
-    AnimateEmoji = tmp2(tmp3[65]).AnimateEmoji;
+    AnimateEmoji = tmp2(tmp3[66]).AnimateEmoji;
     setting5 = AnimateEmoji.useSetting();
-    AnimateStickers = tmp2(tmp3[65]).AnimateStickers;
+    AnimateStickers = tmp2(tmp3[66]).AnimateStickers;
     setting6 = AnimateStickers.useSetting();
-    GifAutoPlay = tmp2(tmp3[65]).GifAutoPlay;
+    GifAutoPlay = tmp2(tmp3[66]).GifAutoPlay;
     setting7 = GifAutoPlay.useSetting();
-    TimestampHourCycle = tmp2(tmp3[65]).TimestampHourCycle;
+    TimestampHourCycle = tmp2(tmp3[66]).TimestampHourCycle;
     setting8 = TimestampHourCycle.useSetting();
-    tmp2Result1 = tmp2(tmp3[60]);
+    tmp2Result1 = tmp2(tmp3[61]);
     items4 = [];
-    items4[0] = closure_39;
+    items4[0] = closure_40;
     stateFromStores3 = tmp2Result1.useStateFromStores(items4, () => theme.theme, []);
-    tmp2Result2 = tmp2(tmp3[66]);
+    tmp2Result2 = tmp2(tmp3[67]);
     closure_129_0 = stateFromStores;
     closure_129_1 = undefined;
     obj6 = closure_4;
@@ -146,12 +147,12 @@ class MessagesConnected {
       return obj;
     }, items5);
     closure_129_1 = memo;
-    tmp2Result3 = tmp2(tmp3[60]);
+    tmp2Result3 = tmp2(tmp3[61]);
     items6 = [];
-    items6[0] = closure_50;
+    items6[0] = closure_51;
     items7 = [];
     items7[0] = memo;
-    tmp21 = closure_50;
+    tmp21 = closure_51;
     linkedLobby = channel.linkedLobby;
     application_id = undefined;
     stateFromStoresObject = tmp2Result3.useStateFromStoresObject(items6, () => applyDefault.mapValues(stateFromStores, (arg0, arg1) => primaryActivity.getPrimaryActivity(arg1)), items7);
@@ -193,33 +194,33 @@ class MessagesConnected {
     }, items9);
     tmp26 = closure_1;
     tmp27 = closure_3;
-    tmp28 = closure_3(closure_1(tmp3[67])(stateFromStores, channel), 2);
+    tmp28 = closure_3(closure_1(tmp3[68])(stateFromStores, channel), 2);
     [tmp29, r10132] = tmp28;
-    tmp2Result4 = tmp2(tmp3[60]);
+    tmp2Result4 = tmp2(tmp3[61]);
     items10 = [];
-    items10[0] = closure_47;
-    tmp30 = closure_47;
+    items10[0] = closure_48;
+    tmp30 = closure_48;
     stateFromStores4 = tmp2Result4.useStateFromStores(items10, () => InviteStore.getInvites(), []);
-    tmp2Result5 = tmp2(tmp3[68]);
+    tmp2Result5 = tmp2(tmp3[69]);
     fetchVoiceChannelInviteStartTimes = tmp2Result5.useFetchVoiceChannelInviteStartTimes(stateFromStores4);
-    tmp2Result6 = tmp2(tmp3[60]);
+    tmp2Result6 = tmp2(tmp3[61]);
     items11 = [];
-    items11[0] = closure_18;
+    items11[0] = closure_19;
     stateFromStoresObject1 = tmp2Result6.useStateFromStoresObject(items11, () => ({ appDirectoryEmbedApplications: ApplicationDirectoryApplicationsStore.getApplications(), invalidAppDirectoryEmbedApplicationIds: ApplicationDirectoryApplicationsStore.getInvalidApplicationIds(), appDirectoryEmbedApplicationFetchStates: ApplicationDirectoryApplicationsStore.getApplicationFetchStates() }), []);
     ({ appDirectoryEmbedApplications, invalidAppDirectoryEmbedApplicationIds, appDirectoryEmbedApplicationFetchStates } = stateFromStoresObject1);
-    tmp2Result7 = tmp2(tmp3[60]);
+    tmp2Result7 = tmp2(tmp3[61]);
     items12 = [];
     items12[0] = closure_8;
     stateFromStoresArray = tmp2Result7.useStateFromStoresArray(items12, () => channelSummariesExperiment.getFetchingOrFailedFetchingIds());
-    tmp2Result8 = tmp2(tmp3[60]);
+    tmp2Result8 = tmp2(tmp3[61]);
     items13 = [];
     items13[0] = closure_7;
     stateFromStoresArray1 = tmp2Result8.useStateFromStoresArray(items13, () => closure_7.getFetchingIds());
-    tmp2Result9 = tmp2(tmp3[60]);
+    tmp2Result9 = tmp2(tmp3[61]);
     items14 = [];
-    items14[0] = closure_57;
+    items14[0] = closure_58;
     stateFromStoresArray2 = tmp2Result9.useStateFromStoresArray(items14, () => fetchingSkuIds.getFetchingSkuIds());
-    tmp2Result10 = tmp2(tmp3[60]);
+    tmp2Result10 = tmp2(tmp3[61]);
     items15 = [];
     items15[0] = closure_6;
     items16 = [];
@@ -229,7 +230,7 @@ class MessagesConnected {
       const mapped = embeddedActivitiesForChannel.map((launchId) => launchId.launchId);
       return mapped.filter(GlobalUtils.isNotNullish);
     }, items16);
-    tmp2Result11 = tmp2(tmp3[60]);
+    tmp2Result11 = tmp2(tmp3[61]);
     items17 = [, ];
     items17[0] = closure_6;
     items17[1] = tmp21;
@@ -260,12 +261,12 @@ class MessagesConnected {
       }
       return items;
     });
-    tmp2Result12 = tmp2(tmp3[60]);
+    tmp2Result12 = tmp2(tmp3[61]);
     items18 = [];
     items18[0] = closure_6;
     stateFromStoresArray5 = tmp2Result12.useStateFromStoresArray(items18, () => {
       set = new Set();
-      const embeddedActivitiesByChannel = stateFromStores8.getEmbeddedActivitiesByChannel();
+      const embeddedActivitiesByChannel = stateFromStores9.getEmbeddedActivitiesByChannel();
       let item = embeddedActivitiesByChannel.forEach((arr, index) => {
         closure_0 = index;
         let item = arr.forEach((userIds) => {
@@ -277,11 +278,11 @@ class MessagesConnected {
       });
       return Array.from(set);
     });
-    tmp2Result13 = tmp2(tmp3[60]);
+    tmp2Result13 = tmp2(tmp3[61]);
     items19 = [];
     items19[0] = closure_6;
     stateFromStoresArray6 = tmp2Result13.useStateFromStoresArray(items19, () => {
-      const launchStates = stateFromStores8.getLaunchStates();
+      const launchStates = stateFromStores9.getLaunchStates();
       items = [];
       while (tmp2 !== undefined) {
         let tmp5 = guildId(tmp3, 2);
@@ -300,35 +301,39 @@ class MessagesConnected {
       }
       return items;
     });
-    tmp2Result14 = tmp2(tmp3[60]);
+    tmp2Result14 = tmp2(tmp3[61]);
     items20 = [];
-    items20[0] = closure_25;
+    items20[0] = closure_26;
     stateFromStores5 = tmp2Result14.useStateFromStores(items20, () => mediaPostEmbeds.getMediaPostEmbeds());
-    tmp2Result15 = tmp2(tmp3[60]);
+    tmp2Result15 = tmp2(tmp3[61]);
     items21 = [];
-    items21[0] = closure_22;
+    items21[0] = closure_23;
     stateFromStores6 = tmp2Result15.useStateFromStores(items21, () => guildTemplates.getGuildTemplates(), []);
-    tmp2Result16 = tmp2(tmp3[60]);
+    tmp2Result16 = tmp2(tmp3[61]);
     items22 = [];
     items22[0] = closure_17;
     stateFromStores7 = tmp2Result16.useStateFromStores(items22, () => configs.getConfigs());
-    tmp2Result17 = tmp2(tmp3[60]);
+    tmp2Result17 = tmp2(tmp3[61]);
     items23 = [];
-    items23[0] = closure_16;
-    stateFromStores8 = tmp2Result17.useStateFromStores(items23, () => GameOrganizationInviteStore.getInvites(), []);
-    closure_6 = stateFromStores8;
-    tmp2Result18 = tmp2(tmp3[60]);
+    items23[0] = closure_18;
+    stateFromStores8 = tmp2Result17.useStateFromStores(items23, () => games.getGames());
+    tmp2Result18 = tmp2(tmp3[61]);
     items24 = [];
     items24[0] = closure_16;
-    stateFromStores9 = tmp2Result18.useStateFromStores(items24, () => GameOrganizationInviteStore.getPendingJoinFlowCodes(), []);
-    tmp2Result19 = tmp2(tmp3[60]);
+    stateFromStores9 = tmp2Result18.useStateFromStores(items24, () => GameOrganizationInviteStore.getInvites(), []);
+    closure_6 = stateFromStores9;
+    tmp2Result19 = tmp2(tmp3[61]);
     items25 = [];
-    items25[0] = tmp5;
+    items25[0] = closure_16;
+    stateFromStores10 = tmp2Result19.useStateFromStores(items25, () => GameOrganizationInviteStore.getPendingJoinFlowCodes(), []);
+    tmp2Result20 = tmp2(tmp3[61]);
     items26 = [];
-    items26[0] = stateFromStores8;
-    stateFromStoresArray7 = tmp2Result19.useStateFromStoresArray(items25, () => {
+    items26[0] = tmp5;
+    items27 = [];
+    items27[0] = stateFromStores9;
+    stateFromStoresArray7 = tmp2Result20.useStateFromStoresArray(items26, () => {
       items = [];
-      const values = stateFromStores8.values();
+      const values = stateFromStores9.values();
       const iter = values[Symbol.iterator]();
       const nextResult = iter.next();
       while (iter !== undefined) {
@@ -343,24 +348,24 @@ class MessagesConnected {
         continue;
       }
       return items;
-    }, items26);
-    tmp47 = closure_1(tmp3[69])(stateFromStores, guildId, id);
-    tmp2Result20 = tmp2(tmp3[60]);
-    items27 = [];
-    items27[0] = closure_9;
-    stateFromStores10 = tmp2Result20.useStateFromStores(items27, () => items73.getBuildOverrides(), []);
-    tmp2Result21 = tmp2(tmp3[70]);
-    codedLinksExperimentEmbeds = tmp2Result21.useCodedLinksExperimentEmbeds();
+    }, items27);
+    tmp48 = closure_1(tmp3[70])(stateFromStores, guildId, id);
+    tmp2Result21 = tmp2(tmp3[61]);
+    items28 = [];
+    items28[0] = closure_9;
+    stateFromStores11 = tmp2Result21.useStateFromStores(items28, () => items74.getBuildOverrides(), []);
     tmp2Result22 = tmp2(tmp3[71]);
-    quests1 = tmp2Result22.useQuests({ fetchPolicy: "cache-or-network", callerSource: "messages_native" });
+    codedLinksExperimentEmbeds = tmp2Result22.useCodedLinksExperimentEmbeds();
+    tmp2Result23 = tmp2(tmp3[72]);
+    quests1 = tmp2Result23.useQuests({ fetchPolicy: "cache-or-network", callerSource: "messages_native" });
     ({ quests, isFetchingCurrentQuests } = quests1);
     found = stateFromStores.filter((type) => type.type === constants.PREMIUM_REFERRAL);
     mapped = found.map((referralTrialOfferId) => referralTrialOfferId.referralTrialOfferId);
-    closure_7 = mapped.filter(tmp2(tmp3[64]).isNotNullish);
-    tmp2Result23 = tmp2(tmp3[60]);
-    items28 = [];
-    items28[0] = closure_31;
-    stateFromStoresArray8 = tmp2Result23.useStateFromStoresArray(items28, () => {
+    closure_7 = mapped.filter(tmp2(tmp3[65]).isNotNullish);
+    tmp2Result24 = tmp2(tmp3[61]);
+    items29 = [];
+    items29[0] = closure_32;
+    stateFromStoresArray8 = tmp2Result24.useStateFromStoresArray(items29, () => {
       const mapped = closure_7.map((item) => {
         relevantUserTrialOffer = relevantUserTrialOffer.getRelevantUserTrialOffer(item);
         id = undefined;
@@ -371,75 +376,75 @@ class MessagesConnected {
       });
       return mapped.filter(GlobalUtils.isNotNullish);
     });
-    tmp2Result24 = tmp2(tmp3[72]);
-    trialOffer = tmp2Result24.useTrialOffer(closure_66);
-    tmp2Result25 = tmp2(tmp3[60]);
-    tmp53 = closure_55;
-    items29 = [];
-    items29[0] = closure_55;
-    stateFromStores11 = tmp2Result25.useStateFromStores(items29, () => stateFromStores(id[73]).isPremiumExactly(authStore2.getCurrentUser(), TIER_2.TIER_2));
-    tmp2Result26 = tmp2(tmp3[60]);
+    tmp2Result25 = tmp2(tmp3[73]);
+    trialOffer = tmp2Result25.useTrialOffer(closure_67);
+    tmp2Result26 = tmp2(tmp3[61]);
+    tmp54 = closure_56;
     items30 = [];
-    items30[0] = closure_42;
+    items30[0] = closure_56;
+    stateFromStores12 = tmp2Result26.useStateFromStores(items30, () => stateFromStores(id[74]).isPremiumExactly(authStore2.getCurrentUser(), TIER_2.TIER_2));
+    tmp2Result27 = tmp2(tmp3[61]);
     items31 = [];
-    items31[0] = id;
-    stateFromStores12 = tmp2Result26.useStateFromStores(items30, () => EditMessageStore.getEditingMessageId(id), items31);
-    tmp2Result27 = tmp2(tmp3[60]);
+    items31[0] = closure_43;
     items32 = [];
-    items32[0] = closure_33;
+    items32[0] = id;
+    stateFromStores13 = tmp2Result27.useStateFromStores(items31, () => EditMessageStore.getEditingMessageId(id), items32);
+    tmp2Result28 = tmp2(tmp3[61]);
     items33 = [];
-    items33[0] = id;
-    stateFromStores13 = tmp2Result27.useStateFromStores(items32, () => {
+    items33[0] = closure_34;
+    items34 = [];
+    items34[0] = id;
+    stateFromStores14 = tmp2Result28.useStateFromStores(items33, () => {
       const pendingReply = PendingReplyStore.getPendingReply(id);
       id = undefined;
       if (pendingReply != null) {
         id = pendingReply.message.id;
       }
       return id;
-    }, items33);
-    tmp2Result28 = tmp2(tmp3[60]);
-    items34 = [];
-    items34[0] = closure_52;
+    }, items34);
+    tmp2Result29 = tmp2(tmp3[61]);
     items35 = [];
-    items35[0] = id;
-    stateFromStores14 = tmp2Result28.useStateFromStores(items34, () => ReadStateStore.getOldestUnreadMessageId(id), items35);
-    tmp2Result29 = tmp2(tmp3[60]);
+    items35[0] = closure_53;
     items36 = [];
-    items36[0] = closure_46;
+    items36[0] = id;
+    stateFromStores15 = tmp2Result29.useStateFromStores(items35, () => ReadStateStore.getOldestUnreadMessageId(id), items36);
+    tmp2Result30 = tmp2(tmp3[61]);
     items37 = [];
-    items37[0] = guildId;
-    stateFromStores15 = tmp2Result29.useStateFromStores(items36, () => {
+    items37[0] = closure_47;
+    items38 = [];
+    items38[0] = guildId;
+    stateFromStores16 = tmp2Result30.useStateFromStores(items37, () => {
       let canChatInGuildResult = null != guildId;
       if (canChatInGuildResult) {
         canChatInGuildResult = GuildVerificationStore.canChatInGuild(tmp);
       }
       return canChatInGuildResult;
-    }, items37);
-    tmp2Result30 = tmp2(tmp3[60]);
-    items38 = [];
-    items38[0] = closure_49;
+    }, items38);
+    tmp2Result31 = tmp2(tmp3[61]);
     items39 = [];
-    items39[0] = channel;
-    tmp59 = closure_49;
-    stateFromStores16 = tmp2Result30.useStateFromStores(items38, () => PermissionStore.can(constants2.SEND_MESSAGES, channel), items39);
-    tmp61 = closure_1(tmp3[74])(id);
-    tmp2Result31 = tmp2(tmp3[60]);
+    items39[0] = closure_50;
     items40 = [];
-    items40[0] = closure_56;
+    items40[0] = channel;
+    tmp60 = closure_50;
+    stateFromStores17 = tmp2Result31.useStateFromStores(items39, () => PermissionStore.can(constants2.SEND_MESSAGES, channel), items40);
+    tmp62 = closure_1(tmp3[75])(id);
+    tmp2Result32 = tmp2(tmp3[61]);
     items41 = [];
-    items41[0] = stateFromStores2;
-    tmp62 = closure_56;
-    stateFromStores17 = tmp2Result31.useStateFromStores(items40, () => VoiceStateStore.getUserVoiceChannelId(closure_2_62, stateFromStores2), items41);
-    tmp2Result32 = tmp2(tmp3[60]);
+    items41[0] = closure_57;
     items42 = [];
-    items42[0] = closure_51;
-    stateFromStores18 = tmp2Result32.useStateFromStores(items42, () => channelId.getChannelId(), []);
-    tmp2Result33 = tmp2(tmp3[60]);
+    items42[0] = stateFromStores2;
+    tmp63 = closure_57;
+    stateFromStores18 = tmp2Result32.useStateFromStores(items41, () => VoiceStateStore.getUserVoiceChannelId(closure_2_63, stateFromStores2), items42);
+    tmp2Result33 = tmp2(tmp3[61]);
     items43 = [];
-    items43[0] = closure_34;
+    items43[0] = closure_52;
+    stateFromStores19 = tmp2Result33.useStateFromStores(items43, () => channelId.getChannelId(), []);
+    tmp2Result34 = tmp2(tmp3[61]);
     items44 = [];
-    items44[0] = channel;
-    stateFromStores19 = tmp2Result33.useStateFromStores(items43, () => {
+    items44[0] = closure_35;
+    items45 = [];
+    items45[0] = channel;
+    stateFromStores20 = tmp2Result34.useStateFromStores(items44, () => {
       const THREADS = constants.THREADS;
       let message = null;
       if (THREADS.has(channel.type)) {
@@ -451,87 +456,93 @@ class MessagesConnected {
         }
       }
       return message;
-    }, items44);
-    tmp2Result34 = tmp2(tmp3[60]);
-    items45 = [];
-    items45[0] = closure_43;
-    stateFromStoresObject2 = tmp2Result34.useStateFromStoresObject(items45, () => ({ resolvingGiftCodes: GiftCodeStore.getResolvingCodes(), resolvedGiftCodes: GiftCodeStore.getResolvedCodes(), acceptingGiftCodes: GiftCodeStore.getAcceptingCodes() }), []);
-    ({ resolvingGiftCodes, resolvedGiftCodes, acceptingGiftCodes } = stateFromStoresObject2);
-    tmp2Result35 = tmp2(tmp3[60]);
+    }, items45);
+    tmp2Result35 = tmp2(tmp3[61]);
     items46 = [];
-    items46[0] = closure_11;
+    items46[0] = closure_44;
+    stateFromStoresObject2 = tmp2Result35.useStateFromStoresObject(items46, () => ({ resolvingGiftCodes: GiftCodeStore.getResolvingCodes(), resolvedGiftCodes: GiftCodeStore.getResolvedCodes(), acceptingGiftCodes: GiftCodeStore.getAcceptingCodes() }), []);
+    ({ resolvingGiftCodes, resolvedGiftCodes, acceptingGiftCodes } = stateFromStoresObject2);
+    tmp2Result36 = tmp2(tmp3[61]);
     items47 = [];
-    items47[0] = id;
-    stateFromStores20 = tmp2Result35.useStateFromStores(items46, () => ChannelRTCStore.getParticipants(id).length, items47);
-    tmp2Result36 = tmp2(tmp3[60]);
+    items47[0] = closure_11;
     items48 = [];
-    items48[0] = closure_54;
+    items48[0] = id;
+    stateFromStores21 = tmp2Result36.useStateFromStores(items47, () => ChannelRTCStore.getParticipants(id).length, items48);
+    tmp2Result37 = tmp2(tmp3[61]);
     items49 = [];
-    items49[0] = id;
-    stateFromStores21 = tmp2Result36.useStateFromStores(items48, () => UploadStore.getFiles(id), items49);
-    tmp2Result37 = tmp2(tmp3[60]);
+    items49[0] = closure_55;
     items50 = [];
-    items50[0] = closure_34;
+    items50[0] = id;
+    stateFromStores22 = tmp2Result37.useStateFromStores(items49, () => UploadStore.getFiles(id), items50);
+    tmp2Result38 = tmp2(tmp3[61]);
     items51 = [];
-    items51[0] = id;
-    stateFromStores22 = tmp2Result37.useStateFromStores(items50, () => ReferencedMessageStore.getReplyIdsForChannel(id), items51);
-    tmp2Result38 = tmp2(tmp3[60]);
+    items51[0] = closure_35;
     items52 = [];
-    items52[0] = closure_5;
-    stateFromStoresObject3 = tmp2Result38.useStateFromStoresObject(items52, () => ({ useReducedMotion: stateFromStores2.useReducedMotion, roleStyle: stateFromStores2.roleStyle, officialMessageStyle: stateFromStores2.officialMessageStyle, saturation: stateFromStores2.saturation, displayNameStylesEnabled: stateFromStores2.displayNameStylesEnabled }), []);
-    ({ useReducedMotion, roleStyle, officialMessageStyle, saturation, displayNameStylesEnabled } = stateFromStoresObject3);
-    tmp2Result39 = tmp2(tmp3[60]);
+    items52[0] = id;
+    stateFromStores23 = tmp2Result38.useStateFromStores(items51, () => ReferencedMessageStore.getReplyIdsForChannel(id), items52);
+    tmp2Result39 = tmp2(tmp3[61]);
     items53 = [];
-    items53[0] = closure_37;
+    items53[0] = closure_5;
+    stateFromStoresObject3 = tmp2Result39.useStateFromStoresObject(items53, () => ({ useReducedMotion: stateFromStores2.useReducedMotion, roleStyle: stateFromStores2.roleStyle, officialMessageStyle: stateFromStores2.officialMessageStyle, saturation: stateFromStores2.saturation, displayNameStylesEnabled: stateFromStores2.displayNameStylesEnabled }), []);
+    ({ useReducedMotion, roleStyle, officialMessageStyle, saturation, displayNameStylesEnabled } = stateFromStoresObject3);
+    tmp2Result40 = tmp2(tmp3[61]);
     items54 = [];
-    items54[0] = id;
-    stateFromStores23 = tmp2Result39.useStateFromStores(items53, () => ThreadMessageStore.getChannelThreadsVersion(id), items54);
-    tmp2Result40 = tmp2(tmp3[60]);
+    items54[0] = closure_38;
     items55 = [];
-    items55[0] = closure_24;
-    stateFromStoresObject4 = tmp2Result40.useStateFromStoresObject(items55, () => messageInteractionStates.getMessageInteractionStates());
-    tmp2Result41 = tmp2(tmp3[60]);
+    items55[0] = id;
+    stateFromStores24 = tmp2Result40.useStateFromStores(items54, () => ThreadMessageStore.getChannelThreadsVersion(id), items55);
+    tmp2Result41 = tmp2(tmp3[61]);
     items56 = [];
-    items56[0] = closure_23;
-    tmp73 = closure_3(tmp2Result41.useStateFromStores(items56, () => {
+    items56[0] = closure_25;
+    stateFromStoresObject4 = tmp2Result41.useStateFromStoresObject(items56, () => messageInteractionStates.getMessageInteractionStates());
+    tmp2Result42 = tmp2(tmp3[61]);
+    items57 = [];
+    items57[0] = closure_24;
+    tmp74 = closure_3(tmp2Result42.useStateFromStores(items57, () => {
       items = [LocalInteractionComponentStateStore.getInteractionComponentStates(), LocalInteractionComponentStateStore.getInteractionComponentStateVersion()];
       return items;
-    }, [], tmp2(tmp3[75]).isVersionEqual), 2);
-    [tmp74, tmp75] = tmp73;
-    tmp2Result42 = tmp2(tmp3[60]);
-    items57 = [];
-    items57[0] = closure_14;
-    stateFromStores24 = tmp2Result42.useStateFromStores(items57, () => hasLoadedExperiments.hasLoadedExperiments);
-    tmp2Result43 = tmp2(tmp3[76]);
-    isSpamMessageRequest = tmp2Result43.useIsSpamMessageRequest(channel.id);
-    tmp2Result44 = tmp2(tmp3[77]);
-    tmp79 = null != stateFromStores;
-    isMessageRequest = tmp2Result44.useIsMessageRequest(channel.id);
-    if (tmp79) {
-      tmp80 = stateFromStores.ready || stateFromStores.cached;
-      tmp79 = tmp80;
-    }
-    tmp81 = null != stateFromStores && stateFromStores.cached;
-    tmp82 = null != stateFromStores && stateFromStores.ready && !stateFromStores.loadingMore;
-    tmp2Result45 = tmp2(tmp3[60]);
+    }, [], tmp2(tmp3[76]).isVersionEqual), 2);
+    [tmp75, tmp76] = tmp74;
+    tmp2Result43 = tmp2(tmp3[61]);
     items58 = [];
-    items58[0] = closure_21;
-    stateFromStores25 = tmp2Result45.useStateFromStores(items58, () => rsvpVersion.getRsvpVersion());
-    tmp2Result46 = tmp2(tmp3[60]);
+    items58[0] = closure_14;
+    stateFromStores25 = tmp2Result43.useStateFromStores(items58, () => hasLoadedExperiments.hasLoadedExperiments);
+    LinearSyntaxHighlightingExperiment = tmp2(tmp3[77]).LinearSyntaxHighlightingExperiment;
+    config = LinearSyntaxHighlightingExperiment.useConfig({ location: "messages_renderer" }, { autoTrackExposure: false });
+    tmp2Result44 = tmp2(tmp3[78]);
+    mobileGrammarsLoaded = tmp2Result44.useMobileGrammarsLoaded();
+    tmp2Result45 = tmp2(tmp3[78]);
+    linearHighlightState = tmp2Result45.getLinearHighlightState(config.enabled, mobileGrammarsLoaded);
+    tmp2Result46 = tmp2(tmp3[79]);
+    isSpamMessageRequest = tmp2Result46.useIsSpamMessageRequest(channel.id);
+    tmp2Result47 = tmp2(tmp3[80]);
+    tmp83 = null != stateFromStores;
+    isMessageRequest = tmp2Result47.useIsMessageRequest(channel.id);
+    if (tmp83) {
+      tmp84 = stateFromStores.ready || stateFromStores.cached;
+      tmp83 = tmp84;
+    }
+    tmp85 = null != stateFromStores && stateFromStores.cached;
+    tmp86 = null != stateFromStores && stateFromStores.ready && !stateFromStores.loadingMore;
+    tmp2Result48 = tmp2(tmp3[61]);
     items59 = [];
-    items59[0] = closure_20;
-    stateFromStores26 = tmp2Result46.useStateFromStores(items59, () => messagesVersion.getMessagesVersion());
-    tmp2Result47 = tmp2(tmp3[60]);
+    items59[0] = closure_22;
+    stateFromStores26 = tmp2Result48.useStateFromStores(items59, () => rsvpVersion.getRsvpVersion());
+    tmp2Result49 = tmp2(tmp3[61]);
     items60 = [];
-    items60[0] = closure_44;
-    stateFromStores27 = tmp2Result47.useStateFromStores(items60, () => communicationDisabledVersion.getCommunicationDisabledVersion());
-    tmp2Result48 = tmp2(tmp3[60]);
+    items60[0] = closure_21;
+    stateFromStores27 = tmp2Result49.useStateFromStores(items60, () => messagesVersion.getMessagesVersion());
+    tmp2Result50 = tmp2(tmp3[61]);
     items61 = [];
-    items61[0] = closure_44;
-    items62 = [, ];
-    items62[0] = guildId;
-    items62[1] = stateFromStores;
-    stateFromStoresObject5 = tmp2Result48.useStateFromStoresObject(items61, () => {
+    items61[0] = closure_45;
+    stateFromStores28 = tmp2Result50.useStateFromStores(items61, () => communicationDisabledVersion.getCommunicationDisabledVersion());
+    tmp2Result51 = tmp2(tmp3[61]);
+    items62 = [];
+    items62[0] = closure_45;
+    items63 = [, ];
+    items63[0] = guildId;
+    items63[1] = stateFromStores;
+    stateFromStoresObject5 = tmp2Result51.useStateFromStoresObject(items62, () => {
       if (null != guildId) {
         if (null != stateFromStores) {
           const item = stateFromStores.forEach((item) => {
@@ -552,67 +563,67 @@ class MessagesConnected {
         }
       }
       return {};
-    }, items62);
-    tmp2Result49 = tmp2(tmp3[60]);
-    items63 = [];
-    items63[0] = tmp59;
-    stateFromStores28 = tmp2Result49.useStateFromStores(items63, () => PermissionStore.can(constants2.MODERATE_MEMBERS, stateFromStores1));
-    tmp2Result50 = tmp2(tmp3[79]);
+    }, items63);
+    tmp2Result52 = tmp2(tmp3[61]);
+    items64 = [];
+    items64[0] = tmp60;
+    stateFromStores29 = tmp2Result52.useStateFromStores(items64, () => PermissionStore.can(constants2.MODERATE_MEMBERS, stateFromStores1));
+    tmp2Result53 = tmp2(tmp3[82]);
     id1 = undefined;
     if (stateFromStores1 != null) {
       id1 = stateFromStores1.id;
     }
-    tmp2Result51 = tmp2(tmp3[60]);
-    items64 = [];
-    items64[0] = closure_38;
-    stateFromStores29 = tmp2Result51.useStateFromStores(items64, () => locale.locale);
-    tmp2Result52 = tmp2(tmp3[80]);
-    isPaymentsBlocked = tmp2Result52.useIsPaymentsBlocked();
-    tmp2Result53 = tmp2(tmp3[60]);
+    tmp2Result54 = tmp2(tmp3[61]);
     items65 = [];
-    items65[0] = closure_36;
-    stateFromStores30 = tmp2Result53.useStateFromStores(items65, () => {
+    items65[0] = closure_39;
+    stateFromStores30 = tmp2Result54.useStateFromStores(items65, () => locale.locale);
+    tmp2Result55 = tmp2(tmp3[83]);
+    isPaymentsBlocked = tmp2Result55.useIsPaymentsBlocked();
+    tmp2Result56 = tmp2(tmp3[61]);
+    items66 = [];
+    items66[0] = closure_37;
+    stateFromStores31 = tmp2Result56.useStateFromStores(items66, () => {
       let hasJoinedResult = channel.isForumPost();
       if (hasJoinedResult) {
         hasJoinedResult = JoinedThreadsStore.hasJoined(id);
       }
       return hasJoinedResult;
     });
-    tmp2Result54 = tmp2(tmp3[60]);
-    items66 = [];
-    items66[0] = closure_26;
-    stateFromStores31 = tmp2Result54.useStateFromStores(items66, () => MediaPostSharePromptStore.shouldDisplayPrompt(id));
-    tmp2Result55 = tmp2(tmp3[60]);
+    tmp2Result57 = tmp2(tmp3[61]);
     items67 = [];
-    items67[0] = closure_32;
-    stateFromStores32 = tmp2Result55.useStateFromStores(items67, () => eligible.isEligible());
-    tmp2Result56 = tmp2(tmp3[60]);
+    items67[0] = closure_27;
+    stateFromStores32 = tmp2Result57.useStateFromStores(items67, () => MediaPostSharePromptStore.shouldDisplayPrompt(id));
+    tmp2Result58 = tmp2(tmp3[61]);
     items68 = [];
-    items68[0] = closure_10;
-    stateFromStores33 = tmp2Result56.useStateFromStores(items68, () => stateFromStoresArray9.getLazyCacheStatus());
-    tmp2Result57 = tmp2(tmp3[81]);
-    messageJumpAndroidKeyboardHeight = tmp2Result57.useMessageJumpAndroidKeyboardHeight();
-    tmp96 = tmp26(tmp3[82])();
-    tmp2Result58 = tmp2(tmp3[83]);
-    channelSummariesExperiment = tmp2Result58.useChannelSummariesExperiment(channel);
-    closure_8 = channelSummariesExperiment;
-    tmp2Result59 = tmp2(tmp3[60]);
+    items68[0] = closure_33;
+    stateFromStores33 = tmp2Result58.useStateFromStores(items68, () => eligible.isEligible());
+    tmp2Result59 = tmp2(tmp3[61]);
     items69 = [];
-    items69[0] = closure_35;
-    items70 = [, ];
-    items70[0] = channelSummariesExperiment;
-    items70[1] = channel.id;
-    stateFromStores34 = tmp2Result59.useStateFromStores(items69, () => {
+    items69[0] = closure_10;
+    stateFromStores34 = tmp2Result59.useStateFromStores(items69, () => stateFromStoresArray9.getLazyCacheStatus());
+    tmp2Result60 = tmp2(tmp3[84]);
+    messageJumpAndroidKeyboardHeight = tmp2Result60.useMessageJumpAndroidKeyboardHeight();
+    tmp100 = tmp26(tmp3[85])();
+    tmp2Result61 = tmp2(tmp3[86]);
+    channelSummariesExperiment = tmp2Result61.useChannelSummariesExperiment(channel);
+    closure_8 = channelSummariesExperiment;
+    tmp2Result62 = tmp2(tmp3[61]);
+    items70 = [];
+    items70[0] = closure_36;
+    items71 = [, ];
+    items71[0] = channelSummariesExperiment;
+    items71[1] = channel.id;
+    stateFromStores35 = tmp2Result62.useStateFromStores(items70, () => {
       let selectedSummaryResult = null;
       if (channelSummariesExperiment) {
         selectedSummaryResult = SummaryStore.selectedSummary(channel.id);
       }
       return selectedSummaryResult;
-    }, items70);
-    tmp99 = tmp26(tmp3[84])(channel.id);
-    items71 = [, , , , ];
-    items71[0] = channel.id;
-    ({ hasMoreAfter: arr75[1], hasMoreBefore: arr75[2], length: arr75[3], ready: arr75[4] } = stateFromStores);
+    }, items71);
+    tmp103 = tmp26(tmp3[87])(channel.id);
+    items72 = [, , , , ];
+    items72[0] = channel.id;
+    ({ hasMoreAfter: arr76[1], hasMoreBefore: arr76[2], length: arr76[3], ready: arr76[4] } = stateFromStores);
     effect1 = obj6.useEffect(() => {
       const ready = stateFromStores.ready;
       let hasMoreAfter = !ready;
@@ -630,33 +641,33 @@ class MessagesConnected {
         const _Date = Date;
         const result = obj.updateChannelDimensions(channel.id, Date.now(), 1, 1, 0);
       }
-    }, items71);
-    tmp2Result60 = tmp2(tmp3[86]);
-    shouldTrackAnnouncementMessageViews = tmp2Result60.useShouldTrackAnnouncementMessageViews({ guild: stateFromStores1, channel, messages: stateFromStores, isMessagesReady: tmp79 });
-    tmp2Result61 = tmp2(tmp3[86]);
-    shouldTrackRichPresenceInviteEmbedViews = tmp2Result61.useShouldTrackRichPresenceInviteEmbedViews({ messages: stateFromStores, isMessagesReady: tmp79 });
-    tmp2Result62 = tmp2(tmp3[86]);
-    shouldTrackOfficialMessageViews = tmp2Result62.useShouldTrackOfficialMessageViews({ guild: stateFromStores1, messages: stateFromStores, isMessagesReady: tmp79 });
-    tmp2Result63 = tmp2(tmp3[86]);
-    shouldTrackVoiceInviteEmbedViews = tmp2Result63.useShouldTrackVoiceInviteEmbedViews({ messages: stateFromStores, isMessagesReady: tmp79 });
-    tmp2Result64 = tmp2(tmp3[87]);
-    shouldDisplaySpoilerObscurity = tmp2Result64.useShouldDisplaySpoilerObscurity(channel);
-    tmp2Result65 = tmp2(tmp3[88]);
-    items72 = [, ];
-    items72[0] = id;
-    items72[1] = guildId;
-    isAgeVerified = tmp2Result65.useIsAgeVerified();
-    effect2 = obj6.useEffect(() => {
-      stateFromStores(id[89]).handleChannelSelect();
-      return () => {
-        stateFromStores(id[89]).handleChannelSelect();
-      };
     }, items72);
-    tmp2Result66 = tmp2(tmp3[90]);
-    shouldDisableInteractiveComponents = tmp2Result66.useShouldDisableInteractiveComponents(channel.id);
-    items73 = [];
-    closure_9 = items73;
-    tmp109 = closure_29(channel.id);
+    tmp2Result63 = tmp2(tmp3[89]);
+    shouldTrackAnnouncementMessageViews = tmp2Result63.useShouldTrackAnnouncementMessageViews({ guild: stateFromStores1, channel, messages: stateFromStores, isMessagesReady: tmp83 });
+    tmp2Result64 = tmp2(tmp3[89]);
+    shouldTrackRichPresenceInviteEmbedViews = tmp2Result64.useShouldTrackRichPresenceInviteEmbedViews({ messages: stateFromStores, isMessagesReady: tmp83 });
+    tmp2Result65 = tmp2(tmp3[89]);
+    shouldTrackOfficialMessageViews = tmp2Result65.useShouldTrackOfficialMessageViews({ guild: stateFromStores1, messages: stateFromStores, isMessagesReady: tmp83 });
+    tmp2Result66 = tmp2(tmp3[89]);
+    shouldTrackVoiceInviteEmbedViews = tmp2Result66.useShouldTrackVoiceInviteEmbedViews({ messages: stateFromStores, isMessagesReady: tmp83 });
+    tmp2Result67 = tmp2(tmp3[90]);
+    shouldDisplaySpoilerObscurity = tmp2Result67.useShouldDisplaySpoilerObscurity(channel);
+    tmp2Result68 = tmp2(tmp3[91]);
+    items73 = [, ];
+    items73[0] = id;
+    items73[1] = guildId;
+    isAgeVerified = tmp2Result68.useIsAgeVerified();
+    effect2 = obj6.useEffect(() => {
+      stateFromStores(id[92]).handleChannelSelect();
+      return () => {
+        stateFromStores(id[92]).handleChannelSelect();
+      };
+    }, items73);
+    tmp2Result69 = tmp2(tmp3[93]);
+    shouldDisableInteractiveComponents = tmp2Result69.useShouldDisableInteractiveComponents(channel.id);
+    items74 = [];
+    closure_9 = items74;
+    tmp113 = closure_30(channel.id);
     item = stateFromStores.forEach((messageReference) => {
       messageReference = messageReference.messageReference;
       let message_id;
@@ -664,27 +675,27 @@ class MessagesConnected {
         message_id = messageReference.message_id;
       }
       if (null != message_id) {
-        items73.push(message_id);
+        items74.push(message_id);
       }
     });
-    tmp111 = closure_30(items73);
-    tmp2Result67 = tmp2(tmp3[60]);
-    items74 = [];
-    items74[0] = closure_15;
+    tmp115 = closure_31(items74);
+    tmp2Result70 = tmp2(tmp3[61]);
     items75 = [];
-    items75[0] = id;
-    stateFromStores35 = tmp2Result67.useStateFromStores(items74, () => ExplicitMediaStore.getChannelFpInfo(id), items75);
-    tmp2Result68 = tmp2(tmp3[60]);
+    items75[0] = closure_15;
     items76 = [];
-    items76[0] = closure_28;
-    stateFromStores36 = tmp2Result68.useStateFromStores(items76, () => pendingConnection.getPendingConnection());
-    tmp114 = tmp26(tmp3[91])();
-    tmp115 = tmp26(tmp3[92])(stateFromStores);
-    ({ unloadedContentEntryMessageIds, unloadableContentEntryMessageIds } = tmp115);
-    tmp2Result69 = tmp2(tmp3[60]);
+    items76[0] = id;
+    stateFromStores36 = tmp2Result70.useStateFromStores(items75, () => ExplicitMediaStore.getChannelFpInfo(id), items76);
+    tmp2Result71 = tmp2(tmp3[61]);
     items77 = [];
-    items77[0] = tmp53;
-    stateFromStores37 = tmp2Result69.useStateFromStores(items77, () => {
+    items77[0] = closure_29;
+    stateFromStores37 = tmp2Result71.useStateFromStores(items77, () => pendingConnection.getPendingConnection());
+    tmp118 = tmp26(tmp3[94])();
+    tmp119 = tmp26(tmp3[95])(stateFromStores);
+    ({ unloadedContentEntryMessageIds, unloadableContentEntryMessageIds } = tmp119);
+    tmp2Result72 = tmp2(tmp3[61]);
+    items78 = [];
+    items78[0] = tmp54;
+    stateFromStores38 = tmp2Result72.useStateFromStores(items78, () => {
       const currentUser = authStore2.getCurrentUser();
       let flag;
       if (currentUser != null) {
@@ -695,36 +706,36 @@ class MessagesConnected {
       }
       return flag;
     });
-    tmp2Result70 = tmp2(tmp3[60]);
-    items78 = [];
-    items78[0] = closure_19;
-    stateFromStores38 = tmp2Result70.useStateFromStores(items78, () => version.getVersion());
-    tmp2Result71 = tmp2(tmp3[93]);
-    colorStore = tmp2Result71.useColorStore((palette) => Object.keys(palette.palette).length);
-    tmp2Result72 = tmp2(tmp3[60]);
+    tmp2Result73 = tmp2(tmp3[61]);
     items79 = [];
-    items79[0] = closure_13;
-    stateFromStores39 = tmp2Result72.useStateFromStores(items79, () => EmojiStore.getGuildEmoji(guildId));
-    tmp2Result73 = tmp2(tmp3[60]);
+    items79[0] = closure_20;
+    stateFromStores39 = tmp2Result73.useStateFromStores(items79, () => version.getVersion());
+    tmp2Result74 = tmp2(tmp3[96]);
+    colorStore = tmp2Result74.useColorStore((palette) => Object.keys(palette.palette).length);
+    tmp2Result75 = tmp2(tmp3[61]);
     items80 = [];
-    items80[0] = tmp62;
+    items80[0] = closure_13;
+    stateFromStores40 = tmp2Result75.useStateFromStores(items80, () => EmojiStore.getGuildEmoji(guildId));
+    tmp2Result76 = tmp2(tmp3[61]);
     items81 = [];
-    items81[0] = guildId;
-    stateFromStores40 = tmp2Result73.useStateFromStores(items80, () => {
+    items81[0] = tmp63;
+    items82 = [];
+    items82[0] = guildId;
+    stateFromStores41 = tmp2Result76.useStateFromStores(items81, () => {
       if (null == guildId) {
         return null;
       } else {
         const voiceStates = VoiceStateStore.getVoiceStates(tmp);
         return messages_MessagesUtils.getVoiceStateChannelSummaryFromVoiceStates(voiceStates);
       }
-    }, items81);
-    tmp2Result74 = tmp2(tmp3[60]);
-    items82 = [, , , ];
-    items82[0] = closure_59;
-    items82[1] = closure_12;
-    items82[2] = tmp30;
-    items82[3] = closure_41;
-    stateFromStoresObject6 = tmp2Result74.useStateFromStoresObject(items82, () => {
+    }, items82);
+    tmp2Result77 = tmp2(tmp3[61]);
+    items83 = [, , , ];
+    items83[0] = closure_60;
+    items83[1] = closure_12;
+    items83[2] = tmp30;
+    items83[3] = closure_42;
+    stateFromStoresObject6 = tmp2Result77.useStateFromStoresObject(items83, () => {
       const obj = {};
       const invites = InviteStore.getInvites();
       const values = invites.values();
@@ -738,7 +749,7 @@ class MessagesConnected {
           id1 = channel.id;
         }
         if (null != id1) {
-          let obj4 = channel(id[94]);
+          let obj4 = channel(id[97]);
           if (obj4.isVoiceChannelInvite(tmp3)) {
             id = tmp3.channel.id;
             let guild = tmp3.guild;
@@ -767,18 +778,18 @@ class MessagesConnected {
       }
       return obj;
     });
-    tmp2Result75 = tmp2(tmp3[60]);
-    items83 = [];
-    items83[0] = closure_53;
-    stateFromStoresArray9 = tmp2Result75.useStateFromStoresArray(items83, () => {
-      items = [...closure_1_53.getRemoteActivities(), ...closure_1_53.getHiddenActivities()];
-      return items.filter(channel(id[64]).isNotNullish);
+    tmp2Result78 = tmp2(tmp3[61]);
+    items84 = [];
+    items84[0] = closure_54;
+    stateFromStoresArray9 = tmp2Result78.useStateFromStoresArray(items84, () => {
+      items = [...closure_1_54.getRemoteActivities(), ...closure_1_54.getHiddenActivities()];
+      return items.filter(channel(id[65]).isNotNullish);
     });
     closure_10 = stateFromStoresArray9;
-    tmp2Result76 = tmp2(tmp3[60]);
-    items84 = [];
-    items84[0] = closure_58;
-    stateFromStoresObject7 = tmp2Result76.useStateFromStoresObject(items84, () => stateFromStoresArray9.reduce((acc, application_id) => {
+    tmp2Result79 = tmp2(tmp3[61]);
+    items85 = [];
+    items85[0] = closure_59;
+    stateFromStoresObject7 = tmp2Result79.useStateFromStoresObject(items85, () => stateFromStoresArray9.reduce((acc, application_id) => {
       if (null == application_id.application_id) {
         return acc;
       } else {
@@ -789,17 +800,17 @@ class MessagesConnected {
         return acc;
       }
     }, {}));
-    tmp2Result77 = tmp2(tmp3[60]);
-    items85 = [];
-    items85[0] = closure_27;
-    stateFromStoresArray10 = tmp2Result77.useStateFromStoresArray(items85, () => {
+    tmp2Result80 = tmp2(tmp3[61]);
+    items86 = [];
+    items86[0] = closure_28;
+    stateFromStoresArray10 = tmp2Result80.useStateFromStoresArray(items86, () => {
       items = [authStore.getNewestTokens(), authStore.getApplicationFetchStateVersion()];
       return items;
     }, []);
-    tmp2Result78 = tmp2(tmp3[60]);
-    items86 = [];
-    items86[0] = tmp53;
-    stateFromStores41 = tmp2Result78.useStateFromStores(items86, () => {
+    tmp2Result81 = tmp2(tmp3[61]);
+    items87 = [];
+    items87[0] = tmp54;
+    stateFromStores42 = tmp2Result81.useStateFromStores(items87, () => {
       const currentUser = authStore2.getCurrentUser();
       let displayNameStyles;
       if (currentUser != null) {
@@ -807,90 +818,90 @@ class MessagesConnected {
       }
       return displayNameStyles;
     });
-    tmp2Result79 = tmp2(tmp3[95]);
-    socialLayerStorefrontEmbedData = tmp2Result79.useSocialLayerStorefrontEmbedData(stateFromStores);
-    tmp127 = tmp26(tmp3[96])(stateFromStores);
-    tmp128 = jsxs;
+    tmp2Result82 = tmp2(tmp3[98]);
+    socialLayerStorefrontEmbedData = tmp2Result82.useSocialLayerStorefrontEmbedData(stateFromStores);
+    tmp131 = tmp26(tmp3[99])(stateFromStores);
+    tmp132 = jsxs;
     obj1 = { profile: null, children: null };
-    tmp26Result = tmp26(tmp3[97]);
-    obj1.profile = tmp2(tmp3[97]).Profiles.Messages;
+    tmp26Result = tmp26(tmp3[100]);
+    obj1.profile = tmp2(tmp3[100]).Profiles.Messages;
     isThreadResult = channel.isThread();
     if (isThreadResult) {
-      tmp131 = jsx;
-      isThreadResult = jsx(tmp26(tmp3[98]), { absolute: true });
+      tmp135 = jsx;
+      isThreadResult = jsx(tmp26(tmp3[101]), { absolute: true });
     }
-    items87 = [, ];
-    items87[0] = isThreadResult;
-    tmp132 = jsx;
-    obj86 = { ref: global.ref, theme: stateFromStores3, saturation, isStaff: stateFromStores37, animateEmoji: setting5, animateStickers: setting6, containerWidth: tmp114, gifAutoPlay: setting7, timestampHourCycle: setting8, inlineAttachmentMedia: setting, inlineEmbedMedia: setting1, renderEmbeds: setting2, renderReactions: setting3, developerMode: setting4, roleStyle, officialMessageStyle, guildId, currentUserId: stateFromStores2, channelId: id, isMessagesReady: tmp79, isMessagesCached: tmp81, isMessagesAckable: tmp82, isMessageRequest, isSpamMessageRequest, messageAuthorActivities: stateFromStoresObject, invites: stateFromStores4, appDirectoryEmbedApplications, invalidAppDirectoryEmbedApplicationIds, invalidApplicationIds: stateFromStoresArray, applicationAssetFetchingIds: stateFromStoresArray1, messages: stateFromStores, messagesWithActivitiesLaunching: stateFromStoresArray6, activityInstanceIds: stateFromStoresArray3, activityParticipants: stateFromStoresArray5, activityInstancePresenceDetails: stateFromStoresArray4, appDirectoryEmbedApplicationFetchStates, mediaPostPreviewEmbeds: stateFromStores5, guildTemplates: stateFromStores6, gameOrganizationInvites: stateFromStores8, gameOrganizationApplicationConfigs: stateFromStores7, joinedGameOrganizationGuildIds: stateFromStoresArray7, pendingGameOrganizationJoinFlowCodes: stateFromStores9, userProfileEmbedUsers: tmp47, buildOverrides: stateFromStores10, fetchingSkuIds: stateFromStoresArray2, socialLayerStorefrontEmbedData, conjureProjectLinkEmbeds: tmp127, experimentEmbeds: codedLinksExperimentEmbeds, quests, isFetchingCurrentQuests, editingMessageId: stateFromStores12, replyingMessageId: stateFromStores13, oldestUnreadMessageId: stateFromStores14, canChat: stateFromStores15, canSendMessages: stateFromStores16, isCallActive: tmp61, voiceStatePrivateChannelId: stateFromStores17, currentClientVoiceChannelId: stateFromStores18, voiceStateChannelIdSummaryForGuild: stateFromStores40, resolvingGiftCodes, resolvedGiftCodes, acceptingGiftCodes, participantsLength: stateFromStores20, uploads: stateFromStores21, repliedIds: stateFromStores22, useReducedMotion, displayNameStylesEnabled, channelThreadsVersion: stateFromStores23, rsvpVersion: stateFromStores25, failedMessagesVersion: stateFromStores26, communicationDisabledVersion: stateFromStores27, messageAuthorMembers: stateFromStoresObject5, forwardGuildsVersion: stateFromStores38, interactionStates: stateFromStoresObject4, interactionComponentStates: tmp74, interactionComponentStatesVersion: tmp75, hasLoadedExperiments: null, guildSystemChannelFlags: null, currentUserCommunicationDisabled: null, renderCommunicationDisabled: null, userSettingsLocale: null, paymentsBlocked: null, isFollowingForumPost: null, showMediaPostSharePrompt: null, showPushFeedback: null, cacheStoreLoaded: null, androidKeyboardHeight: null, selectedSummary: null, selectedConversation: null, keyboardType: null, shouldTrackAnnouncementMessageViews: null, shouldTrackRichPresenceInviteEmbedViews: null, shouldTrackOfficialMessageViews: null, shouldTrackVoiceInviteEmbedViews: null, shouldObscureSpoiler: null, shouldDisableInteractiveComponents: null, channelPolls: null, messageReferencePolls: null, explicitMediaFalsePositiveInfo: null, familyCenterPendingConnection: null, threadStartingReferenceMessage: null, unloadedContentEntryMessageIds: null, unloadableContentEntryMessageIds: null, resolvedReferralTrialOfferIds: null, referralTrialOfferId: null, isPremiumTier2User: null, activityInviteMessageIds: null, guildInviteColorsFetched: null, isAgeVerified: null, guildEmojis: null, enableSwipeActions: null, selfActivities: null, activityLaunchJoinStates: null, authorizedAppsTokens: null, currentUserDisplayNameStyles: null, voiceInviteDataByChannelId: null, officialMessageColor: null };
-    tmp26Result1 = tmp26(tmp3[99]);
-    if (stateFromStores24) {
-      stateFromStores24 = tmp79;
+    items88 = [, ];
+    items88[0] = isThreadResult;
+    tmp136 = jsx;
+    obj89 = { ref: global.ref, theme: stateFromStores3, saturation, isStaff: stateFromStores38, animateEmoji: setting5, animateStickers: setting6, containerWidth: tmp118, gifAutoPlay: setting7, timestampHourCycle: setting8, inlineAttachmentMedia: setting, inlineEmbedMedia: setting1, renderEmbeds: setting2, renderReactions: setting3, developerMode: setting4, roleStyle, officialMessageStyle, guildId, currentUserId: stateFromStores2, channelId: id, isMessagesReady: tmp83, isMessagesCached: tmp85, isMessagesAckable: tmp86, isMessageRequest, isSpamMessageRequest, messageAuthorActivities: stateFromStoresObject, invites: stateFromStores4, appDirectoryEmbedApplications, invalidAppDirectoryEmbedApplicationIds, invalidApplicationIds: stateFromStoresArray, applicationAssetFetchingIds: stateFromStoresArray1, messages: stateFromStores, messagesWithActivitiesLaunching: stateFromStoresArray6, activityInstanceIds: stateFromStoresArray3, activityParticipants: stateFromStoresArray5, activityInstancePresenceDetails: stateFromStoresArray4, appDirectoryEmbedApplicationFetchStates, mediaPostPreviewEmbeds: stateFromStores5, guildTemplates: stateFromStores6, gameOrganizationInvites: stateFromStores9, gameOrganizationApplicationConfigs: stateFromStores7, gameOrganizationGames: stateFromStores8, joinedGameOrganizationGuildIds: stateFromStoresArray7, pendingGameOrganizationJoinFlowCodes: stateFromStores10, userProfileEmbedUsers: tmp48, buildOverrides: stateFromStores11, fetchingSkuIds: stateFromStoresArray2, socialLayerStorefrontEmbedData, conjureProjectLinkEmbeds: tmp131, experimentEmbeds: codedLinksExperimentEmbeds, quests, isFetchingCurrentQuests, editingMessageId: stateFromStores13, replyingMessageId: stateFromStores14, oldestUnreadMessageId: stateFromStores15, canChat: stateFromStores16, canSendMessages: stateFromStores17, isCallActive: tmp62, voiceStatePrivateChannelId: stateFromStores18, currentClientVoiceChannelId: stateFromStores19, voiceStateChannelIdSummaryForGuild: stateFromStores41, resolvingGiftCodes, resolvedGiftCodes, acceptingGiftCodes, participantsLength: stateFromStores21, uploads: stateFromStores22, repliedIds: stateFromStores23, useReducedMotion, displayNameStylesEnabled, syntaxHighlighting: linearHighlightState, channelThreadsVersion: stateFromStores24, rsvpVersion: stateFromStores26, failedMessagesVersion: stateFromStores27, communicationDisabledVersion: stateFromStores28, messageAuthorMembers: stateFromStoresObject5, forwardGuildsVersion: stateFromStores39, interactionStates: stateFromStoresObject4, interactionComponentStates: tmp75, interactionComponentStatesVersion: tmp76, hasLoadedExperiments: null, guildSystemChannelFlags: null, currentUserCommunicationDisabled: null, renderCommunicationDisabled: null, userSettingsLocale: null, paymentsBlocked: null, isFollowingForumPost: null, showMediaPostSharePrompt: null, showPushFeedback: null, cacheStoreLoaded: null, androidKeyboardHeight: null, selectedSummary: null, selectedConversation: null, keyboardType: null, shouldTrackAnnouncementMessageViews: null, shouldTrackRichPresenceInviteEmbedViews: null, shouldTrackOfficialMessageViews: null, shouldTrackVoiceInviteEmbedViews: null, shouldObscureSpoiler: null, shouldDisableInteractiveComponents: null, channelPolls: null, messageReferencePolls: null, explicitMediaFalsePositiveInfo: null, familyCenterPendingConnection: null, threadStartingReferenceMessage: null, unloadedContentEntryMessageIds: null, unloadableContentEntryMessageIds: null, resolvedReferralTrialOfferIds: null, referralTrialOfferId: null, isPremiumTier2User: null, activityInviteMessageIds: null, guildInviteColorsFetched: null, isAgeVerified: null, guildEmojis: null, enableSwipeActions: null, selfActivities: null, activityLaunchJoinStates: null, authorizedAppsTokens: null, currentUserDisplayNameStyles: null, voiceInviteDataByChannelId: null, officialMessageColor: null };
+    tmp26Result1 = tmp26(tmp3[102]);
+    if (stateFromStores25) {
+      stateFromStores25 = tmp83;
     }
-    obj86.hasLoadedExperiments = stateFromStores24;
-    obj86.guildSystemChannelFlags = systemChannelFlags;
-    obj86.currentUserCommunicationDisabled = tmp27(tmp2Result50.useCurrentUserCommunicationDisabled(id1), 2)[1];
-    obj86.renderCommunicationDisabled = stateFromStores28;
-    obj86.userSettingsLocale = stateFromStores29;
-    obj86.paymentsBlocked = isPaymentsBlocked;
-    obj86.isFollowingForumPost = stateFromStores30;
-    obj86.showMediaPostSharePrompt = stateFromStores31;
-    obj86.showPushFeedback = stateFromStores32;
-    obj86.cacheStoreLoaded = "initializing" !== stateFromStores33;
-    obj86.androidKeyboardHeight = messageJumpAndroidKeyboardHeight;
-    obj86.selectedSummary = stateFromStores34;
-    obj86.selectedConversation = tmp99;
-    obj86.keyboardType = tmp96;
-    obj86.shouldTrackAnnouncementMessageViews = shouldTrackAnnouncementMessageViews;
-    obj86.shouldTrackRichPresenceInviteEmbedViews = shouldTrackRichPresenceInviteEmbedViews;
-    obj86.shouldTrackOfficialMessageViews = shouldTrackOfficialMessageViews;
-    obj86.shouldTrackVoiceInviteEmbedViews = shouldTrackVoiceInviteEmbedViews;
-    obj86.shouldObscureSpoiler = shouldDisplaySpoilerObscurity;
-    obj86.shouldDisableInteractiveComponents = shouldDisableInteractiveComponents;
-    obj86.channelPolls = tmp109;
-    obj86.messageReferencePolls = tmp111;
-    obj86.explicitMediaFalsePositiveInfo = stateFromStores35;
-    obj86.familyCenterPendingConnection = stateFromStores36;
-    obj86.threadStartingReferenceMessage = stateFromStores19;
-    obj86.unloadedContentEntryMessageIds = unloadedContentEntryMessageIds;
-    obj86.unloadableContentEntryMessageIds = unloadableContentEntryMessageIds;
-    obj86.resolvedReferralTrialOfferIds = stateFromStoresArray8;
+    obj89.hasLoadedExperiments = stateFromStores25;
+    obj89.guildSystemChannelFlags = systemChannelFlags;
+    obj89.currentUserCommunicationDisabled = tmp27(tmp2Result53.useCurrentUserCommunicationDisabled(id1), 2)[1];
+    obj89.renderCommunicationDisabled = stateFromStores29;
+    obj89.userSettingsLocale = stateFromStores30;
+    obj89.paymentsBlocked = isPaymentsBlocked;
+    obj89.isFollowingForumPost = stateFromStores31;
+    obj89.showMediaPostSharePrompt = stateFromStores32;
+    obj89.showPushFeedback = stateFromStores33;
+    obj89.cacheStoreLoaded = "initializing" !== stateFromStores34;
+    obj89.androidKeyboardHeight = messageJumpAndroidKeyboardHeight;
+    obj89.selectedSummary = stateFromStores35;
+    obj89.selectedConversation = tmp103;
+    obj89.keyboardType = tmp100;
+    obj89.shouldTrackAnnouncementMessageViews = shouldTrackAnnouncementMessageViews;
+    obj89.shouldTrackRichPresenceInviteEmbedViews = shouldTrackRichPresenceInviteEmbedViews;
+    obj89.shouldTrackOfficialMessageViews = shouldTrackOfficialMessageViews;
+    obj89.shouldTrackVoiceInviteEmbedViews = shouldTrackVoiceInviteEmbedViews;
+    obj89.shouldObscureSpoiler = shouldDisplaySpoilerObscurity;
+    obj89.shouldDisableInteractiveComponents = shouldDisableInteractiveComponents;
+    obj89.channelPolls = tmp113;
+    obj89.messageReferencePolls = tmp115;
+    obj89.explicitMediaFalsePositiveInfo = stateFromStores36;
+    obj89.familyCenterPendingConnection = stateFromStores37;
+    obj89.threadStartingReferenceMessage = stateFromStores20;
+    obj89.unloadedContentEntryMessageIds = unloadedContentEntryMessageIds;
+    obj89.unloadableContentEntryMessageIds = unloadableContentEntryMessageIds;
+    obj89.resolvedReferralTrialOfferIds = stateFromStoresArray8;
     id2 = undefined;
     if (trialOffer != null) {
       id2 = trialOffer.id;
     }
-    obj86.referralTrialOfferId = id2;
-    obj86.isPremiumTier2User = stateFromStores11;
-    obj86.activityInviteMessageIds = tmp29;
-    obj86.guildInviteColorsFetched = colorStore;
-    obj86.isAgeVerified = isAgeVerified;
-    obj86.guildEmojis = stateFromStores39;
-    obj86.enableSwipeActions = isMessageSwipeActionsEnabled;
-    obj86.selfActivities = stateFromStoresArray9;
-    obj86.activityLaunchJoinStates = stateFromStoresObject7;
-    obj86.authorizedAppsTokens = stateFromStoresArray10;
-    obj86.currentUserDisplayNameStyles = stateFromStores41;
-    obj86.voiceInviteDataByChannelId = stateFromStoresObject6;
+    obj89.referralTrialOfferId = id2;
+    obj89.isPremiumTier2User = stateFromStores12;
+    obj89.activityInviteMessageIds = tmp29;
+    obj89.guildInviteColorsFetched = colorStore;
+    obj89.isAgeVerified = isAgeVerified;
+    obj89.guildEmojis = stateFromStores40;
+    obj89.enableSwipeActions = isMessageSwipeActionsEnabled;
+    obj89.selfActivities = stateFromStoresArray9;
+    obj89.activityLaunchJoinStates = stateFromStoresObject7;
+    obj89.authorizedAppsTokens = stateFromStoresArray10;
+    obj89.currentUserDisplayNameStyles = stateFromStores42;
+    obj89.voiceInviteDataByChannelId = stateFromStoresObject6;
     officialMessageColor = undefined;
     if (stateFromStores1 != null) {
       officialMessageColor = stateFromStores1.officialMessageColor;
     }
-    obj86.officialMessageColor = officialMessageColor;
+    obj89.officialMessageColor = officialMessageColor;
     merged1 = Object.assign(merged);
-    items87[1] = tmp132(tmp26Result1, obj86);
-    obj1.children = items87;
-    return tmp128(tmp26Result, obj1);
+    items88[1] = tmp136(tmp26Result1, obj89);
+    obj1.children = items88;
+    return tmp132(tmp26Result, obj1);
   }
 }
-const PollsInteractionStore = fn(11817);
-({ useChannelPollInteractions: closure_29, useMessagePollInteractions: closure_30 } = PollsInteractionStore);
+const PollsInteractionStore = fn(11830);
+({ useChannelPollInteractions: closure_30, useMessagePollInteractions: closure_31 } = PollsInteractionStore);
 const Constants = fn(1071);
-({ ActivityActionTypes: closure_60, ChannelTypesSets: closure_61, ME: closure_62, MessageTypes: closure_63, Permissions: closure_64 } = Constants);
-let closure_65 = fn(11555).GameOrganizationInviteStates;
+({ ActivityActionTypes: closure_61, ChannelTypesSets: closure_62, ME: closure_63, MessageTypes: closure_64, Permissions: closure_65 } = Constants);
+let closure_66 = fn(11567).GameOrganizationInviteStates;
 const PremiumConstants = fn(1391);
-({ PREMIUM_TIER_2_REFERRAL_TRIAL_ID: closure_66, PremiumTypes: closure_67 } = PremiumConstants);
+({ PREMIUM_TIER_2_REFERRAL_TRIAL_ID: closure_67, PremiumTypes: closure_68 } = PremiumConstants);
 const jsxProd = fn(21);
-({ jsx: closure_68, jsxs: closure_69 } = jsxProd);
+({ jsx: closure_69, jsxs: closure_70 } = jsxProd);
 MessagesConnected.displayName = "MessagesConnected";
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/Messages.tsx");

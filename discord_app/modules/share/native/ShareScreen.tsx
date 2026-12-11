@@ -1,19 +1,19 @@
-// === Module 15332: ShareScreen ===
+// === Module 15347: ShareScreen ===
 
-// Module 15332 (ShareScreen)
+// Module 15347 (ShareScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Pressables from "Pressables" /* 6860 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15338 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15339 */;
+import Pressables from "Pressables" /* 6865 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15353 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15354 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13389 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15333 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import MultiAccountStore from "MultiAccountStore" /* 13406 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15348 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -32,15 +32,15 @@ function getAttachmentsRestriction(type) {
   }
 }
 const View = fn(17).View;
-const ChannelRecord = fn(5091);
+const ChannelRecord = fn(5095);
 ({ ChannelRecordBase: closure_9, isGuildChannelType: closure_10 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
-const MAX_DESTINATION_COUNT = fn(9011).MAX_DESTINATION_COUNT;
-const UserRowModes = fn(9012).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9022).MAX_DESTINATION_COUNT;
+const UserRowModes = fn(9023).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_22 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -146,7 +146,7 @@ export default function ShareScreen(appEntryKey) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -234,7 +234,7 @@ export default function ShareScreen(appEntryKey) {
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "JSON", done: null };
+                                  return { value: "IconComponent", done: "IconComponent" };
                                 }
                               } else {
                                 try {
@@ -256,7 +256,7 @@ export default function ShareScreen(appEntryKey) {
                                       let channel2;
                                       c5 = 1;
                                       c6 = 1;
-                                      return { value: "formatToPlainString", done: null };
+                                      return { value: "format", done: null };
                                     }
                                   } else if (1 === tmp7) {
                                     if (arg0 === 1) {
@@ -387,7 +387,7 @@ export default function ShareScreen(appEntryKey) {
             closure_129_9(false);
             closure_129_10.current = false;
             React = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (arg0 === 1) {
           React = 3;

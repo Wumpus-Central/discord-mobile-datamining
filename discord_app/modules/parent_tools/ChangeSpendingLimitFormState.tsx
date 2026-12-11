@@ -1,11 +1,11 @@
-// === Module 16933: ChangeSpendingLimitFormState ===
+// === Module 16952: ChangeSpendingLimitFormState ===
 
-// Module 16933 (ChangeSpendingLimitFormState)
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16839 */;
+// Module 16952 (ChangeSpendingLimitFormState)
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16858 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8336 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
 
 const require = globalThis.__r;
 
@@ -123,7 +123,7 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -156,7 +156,7 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
               }
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (1 === tmp7) {
           c3 = 0;

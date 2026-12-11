@@ -1,13 +1,13 @@
-// === Module 16400: providers ===
+// === Module 16418: providers ===
 
-// Module 16400 (providers)
+// Module 16418 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7684 */;
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14321 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7689 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14338 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7470 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
 
 require = fn;
 let closure_10 = async function _refreshProviderAccessToken() {
@@ -20,7 +20,7 @@ let closure_10 = async function _refreshProviderAccessToken() {
   }
   return { access_token: closure_130_0 };
 };
-let Constants = fn(5917);
+let Constants = fn(5920);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = fn(1071);
 ({ AnalyticsLocations: hasOwnProperty, ComponentActions: closure_6, PlatformTypes: metroImportDefault } = Constants);
@@ -163,7 +163,7 @@ let closure_11 = asyncGeneratorStep(async (arg0) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -189,7 +189,7 @@ let closure_11 = asyncGeneratorStep(async (arg0) => {
           closure_129_5 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

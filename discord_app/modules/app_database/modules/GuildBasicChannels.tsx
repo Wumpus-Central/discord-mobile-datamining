@@ -1,23 +1,23 @@
-// === Module 9794: GuildBasicChannels ===
+// === Module 9805: GuildBasicChannels ===
 
-// Module 9794 (GuildBasicChannels)
+// Module 9805 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5116 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5157 */;
-import PermissionUtils from "PermissionUtils" /* 5175 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5179 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5161 */;
+import PermissionUtils from "PermissionUtils" /* 5179 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5183 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5088 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5092 */;
 
 require = fn;
 function hasBasicChannelChanged(basicChannel, nextResult) {
@@ -253,8 +253,8 @@ function isCurrentSyncStatus(version) {
   }
   return false;
 }
-let closure_7 = fn(5091).createChannelRecordFromServer;
-const ChannelLoader = fn(5087).ChannelLoader;
+let closure_7 = fn(5095).createChannelRecordFromServer;
+const ChannelLoader = fn(5091).ChannelLoader;
 let closure_16 = new LoggerDefault("GuildBasicChannels");
 const re17 = /^\d+$/;
 class GuildBasicChannels {
@@ -314,9 +314,9 @@ prototype["getAsync"] = function getAsync(arg0) {
     closure_0 = tmp2;
     const _performance2 = performance;
     closure_128_0 = performance.now();
-    items = [tmp3(5116).basicChannels(closure_0).getKvEntries(), ];
-    tmp3(5116).basicChannels(closure_0);
-    items[1] = tmp3(5116).syncedBasicChannels(closure_0).getKvEntries();
+    items = [tmp3(5120).basicChannels(closure_0).getKvEntries(), ];
+    tmp3(5120).basicChannels(closure_0);
+    items[1] = tmp3(5120).syncedBasicChannels(closure_0).getKvEntries();
     await Promise.all(items);
     closure_128_1 = value;
     closure_128_2 = _slicedToArray(closure_128_1, 2);
@@ -473,7 +473,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -520,7 +520,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "IconComponent", done: "IconComponent" };
                         }
                       } else {
                         try {
@@ -566,7 +566,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
                             closure_129_1 = closure_3;
                             closure_2_16.warn("couldn't optimstically write basic_channel:", closure_129_1);
                             c6 = 3;
-                            const obj5 = { value: { v: "useCallback" }, done: true };
+                            const obj5 = { value: { v: "fileFinishedImporting" }, done: true };
                             return obj5;
                           } else if (2 === tmp7) {
                             if (arg0 === 1) {
@@ -578,7 +578,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
                               return obj6;
                             } else {
                               c6 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "IconComponent", done: "IconComponent" };
                             }
                           } else if (3 === tmp7) {
                             if (arg0 === 1) {
@@ -638,7 +638,7 @@ prototype["handlePostConnectionOpen"] = function handlePostConnectionOpen() {
               }
             }
             c10 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (1 === tmp7) {
           c7 = 0;

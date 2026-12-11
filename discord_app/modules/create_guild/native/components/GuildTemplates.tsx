@@ -1,13 +1,13 @@
-// === Module 13711: GuildTemplates ===
+// === Module 13728: GuildTemplates ===
 
-// Module 13711 (GuildTemplates)
+// Module 13728 (GuildTemplates)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import ListSelectionItemDefault from "ListSelectionItem" /* 13275 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13683 */;
-import CreateGuildIcons from "CreateGuildIcons" /* 13712 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ListSelectionItemDefault from "ListSelectionItem" /* 13292 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13700 */;
+import CreateGuildIcons from "CreateGuildIcons" /* 13729 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -53,8 +53,8 @@ function GuildTemplatesJoinFooter(trigger) {
   const intl3 = tmp2(1113).intl;
   obj4.children = intl3.string(trigger(1113).t["N+Mi/U"]);
   const items2 = [
-    closure_14(trigger(5759).Text, obj4),
-    closure_14(trigger(5773).Button, {
+    closure_14(trigger(5762).Text, obj4),
+    closure_14(trigger(5776).Button, {
       variant: "primary",
       grow: true,
       text: stringResult,
@@ -88,17 +88,17 @@ function GuildTemplatesItem(guildTemplate) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-let CreateGuildConstants = fn(13708);
+let CreateGuildConstants = fn(13725);
 ({ getGuildTemplatesMap: metroImportDefault, GuildTemplateId: closure_8 } = CreateGuildConstants);
-CreateGuildConstants = fn(7346);
+CreateGuildConstants = fn(7351);
 ({ CreateGuildModalStates: closure_9, GuildTemplateTriggers: closure_10, NUXGuildTemplatesAnalytics: closure_11 } = CreateGuildConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, AnalyticsLocations: map1 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5238);
-let obj2 = { flex: { flex: 1 }, contentContainer: { marginTop: fn(6937).NAV_BAR_HEIGHT }, scrollContainer: null, sections: null, headerContainer: null, headerTitle: null, headerDescription: null, footerSafeAreaContainer: null, footerContainer: null, footerTitle: null };
-let obj3 = { marginTop: fn(6937).NAV_BAR_HEIGHT };
+const createStyles = fn(5242);
+let obj2 = { flex: { flex: 1 }, contentContainer: { marginTop: fn(6942).NAV_BAR_HEIGHT }, scrollContainer: null, sections: null, headerContainer: null, headerTitle: null, headerDescription: null, footerSafeAreaContainer: null, footerContainer: null, footerTitle: null };
+let obj3 = { marginTop: fn(6942).NAV_BAR_HEIGHT };
 obj2.scrollContainer = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 let obj4 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.sections = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING, gap: 24 };

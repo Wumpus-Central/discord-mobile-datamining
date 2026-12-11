@@ -1,22 +1,22 @@
-// === Module 17479: DisplayNameStylesEditPreview ===
+// === Module 17500: DisplayNameStylesEditPreview ===
 
-// Module 17479 (DisplayNameStylesEditPreview)
+// Module 17500 (DisplayNameStylesEditPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import _modDef3373 from "module_3373" /* 3373 */;
-import DateUtils from "DateUtils" /* 5059 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8699 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8709 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8876 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 9921 */;
-import UsernameWithEffects from "UsernameWithEffects" /* 10453 */;
-import types from "types" /* 10454 */;
+import _modDef3375 from "module_3375" /* 3375 */;
+import DateUtils from "DateUtils" /* 5063 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 8710 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8720 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 8887 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9932 */;
+import UsernameWithEffects from "UsernameWithEffects" /* 10462 */;
+import types from "types" /* 10463 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
 
 const UsernameWithEffectsDefault = UsernameWithEffects;
 
@@ -75,7 +75,7 @@ function ChatPreview(chatMessage) {
   const obj9 = { variant: "body-md/normal", color: "text-default", style: tmp.chatMessageText, children: null };
   if (chatMessage == null) {
     const intl = util.intl;
-    chatMessage = intl.string(_modDef3373.h5Cuej);
+    chatMessage = intl.string(_modDef3375.h5Cuej);
   }
   obj9.children = chatMessage;
   items4[1] = metroImportDefault(Text_Text.Text, obj9);
@@ -88,7 +88,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let c9 = "body-md/semibold";
-let createStyles = fn(5238);
+let createStyles = fn(5242);
 let obj2 = { previewSection: { marginBottom: nativeDefault.space.PX_24, alignItems: "center", alignSelf: "center", width: "100%", maxWidth: 360 }, previewSectionTilted: { marginBottom: 0 }, profilePreviewTilted: null, chatPreviewWrapper: null, chatPreviewWrapperTilted: null, nameplatePreviewWrapper: null, chatContainer: null, chatContent: null, chatHeader: null, chatUsername: null, chatTimestamp: null, chatMessageText: null };
 let obj4 = { transform: null };
 let items = [{ rotate: "-2.63deg" }];
@@ -109,12 +109,12 @@ obj2.chatUsername = { flexShrink: 1, minWidth: 0 };
 obj2.chatTimestamp = { marginTop: -8, flexShrink: 0 };
 obj2.chatMessageText = {};
 let closure_10 = createStyles.createStyles(obj2);
-createStyles = fn(5238);
+createStyles = fn(5242);
 let closure_11 = createStyles.createStyles((minHeight) => {
   const obj = { chatHeaderStable: { minHeight } };
   return obj;
 });
-createStyles = fn(5238);
+createStyles = fn(5242);
 let closure_12 = createStyles.createStyles((scale) => {
   const obj = { appIconTilted: null };
   const rect = { position: "absolute", top: 64, right: 0, borderRadius: nativeDefault.radii.xl, borderCurve: "continuous", borderWidth: 0, transform: null };

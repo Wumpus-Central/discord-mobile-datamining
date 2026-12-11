@@ -1,8 +1,8 @@
-// === Module 15873: ConjureCustomWidget ===
+// === Module 15891: ConjureCustomWidget ===
 
-// Module 15873 (ConjureCustomWidget)
-import ConjureUtils from "ConjureUtils" /* 7731 */;
-import GuildStore from "GuildStore" /* 5109 */;
+// Module 15891 (ConjureCustomWidget)
+import ConjureUtils from "ConjureUtils" /* 7736 */;
+import GuildStore from "GuildStore" /* 5113 */;
 
 const require = globalThis.__r;
 

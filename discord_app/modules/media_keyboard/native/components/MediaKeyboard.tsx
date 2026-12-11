@@ -1,32 +1,32 @@
-// === Module 19176: MediaKeyboard ===
+// === Module 19205: MediaKeyboard ===
 
-// Module 19176 (MediaKeyboard)
+// Module 19205 (MediaKeyboard)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChatInputUtils from "ChatInputUtils" /* 5824 */;
-import Upload from "Upload" /* 6566 */;
-import ThreadIcon from "ThreadIcon" /* 6792 */;
-import ImageIcon from "ImageIcon" /* 6806 */;
-import AppsIcon from "AppsIcon" /* 6825 */;
-import AttachmentIcon from "AttachmentIcon" /* 10046 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11459 */;
-import PollsIcon from "PollsIcon" /* 11462 */;
-import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11464 */;
-import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11466 */;
-import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13166 */;
-import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19179 */;
-import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19180 */;
+import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import Upload from "Upload" /* 6569 */;
+import ThreadIcon from "ThreadIcon" /* 6797 */;
+import ImageIcon from "ImageIcon" /* 6811 */;
+import AppsIcon from "AppsIcon" /* 6830 */;
+import AttachmentIcon from "AttachmentIcon" /* 10057 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11471 */;
+import PollsIcon from "PollsIcon" /* 11474 */;
+import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11476 */;
+import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11478 */;
+import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13183 */;
+import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19208 */;
+import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19209 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8278 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
 
 require = fn;
-const DraftType = fn(8271).DraftType;
+const DraftType = fn(8276).DraftType;
 const MediaKeyboardConstants = fn(1630);
 ({ MediaKeyboardTarget: closure_6, MediaPickerActionSheetEngagedActions: metroImportDefault } = MediaKeyboardConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, ChatInputComponentViewedTypes: closure_9 } = Constants);
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const KEYBOARD_ANIMATION_CONFIG = fn(12989).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(13006).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const size = fn(2);

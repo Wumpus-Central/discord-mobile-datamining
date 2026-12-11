@@ -1,7 +1,7 @@
-// === Module 9443: GameProfileHorizontalScrollView ===
+// === Module 9454: GameProfileHorizontalScrollView ===
 
-// Module 9443 (GameProfileHorizontalScrollView)
-import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+// Module 9454 (GameProfileHorizontalScrollView)
+import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

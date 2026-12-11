@@ -1,15 +1,15 @@
-// === Module 6156: StickersStore ===
+// === Module 6159: StickersStore ===
 
-// Module 6156 (StickersStore)
+// Module 6159 (StickersStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5116 */;
-import TryLoad from "TryLoad" /* 5136 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
+import TryLoad from "TryLoad" /* 5140 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5089 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GuildStickersStore from "GuildStickersStore" /* 6157 */;
-import StickersPackStore from "StickersPackStore" /* 6159 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GuildStickersStore from "GuildStickersStore" /* 6160 */;
+import StickersPackStore from "StickersPackStore" /* 6162 */;
 
 require = fn;
 function loadSavedGuildStickers() {
@@ -33,7 +33,7 @@ let closure_11 = async function _loadSavedGuildStickers() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -58,7 +58,7 @@ let closure_11 = async function _loadSavedGuildStickers() {
               Loaded = tmp27.Loaded;
               c2 = 1;
               c3 = 1;
-              const obj6 = { value: TryLoad.tryLoadOrResetCacheGatewayAsync("StickerStore.loadSavedGuildStickers", async () => closure_1(10).timeAsync("\u{1F4BE}", "loadSavedGuildStickers", async () => closure_2_1(6160).getAsync(closure_1_0))), done: false };
+              const obj6 = { value: TryLoad.tryLoadOrResetCacheGatewayAsync("StickerStore.loadSavedGuildStickers", async () => closure_1(10).timeAsync("\u{1F4BE}", "loadSavedGuildStickers", async () => closure_2_1(6163).getAsync(closure_1_0))), done: false };
               return obj6;
             }
           }

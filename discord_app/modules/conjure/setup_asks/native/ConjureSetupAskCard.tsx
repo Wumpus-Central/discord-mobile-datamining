@@ -1,15 +1,15 @@
-// === Module 19261: ConjureSetupAskCard ===
+// === Module 19290: ConjureSetupAskCard ===
 
-// Module 19261 (ConjureSetupAskCard)
+// Module 19290 (ConjureSetupAskCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import spring_spring from "spring/spring" /* 5770 */;
-import springPresets from "springPresets" /* 5776 */;
-import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 19065 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19263 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import springPresets from "springPresets" /* 5779 */;
+import useConjureAppSettingsFormDefault from "useConjureAppSettingsForm" /* 19092 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19292 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 
 const require = globalThis.__r;
 
@@ -26,7 +26,7 @@ function InlineSettingsForm(projectId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -60,7 +60,7 @@ function InlineSettingsForm(projectId) {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp5) {
         c0 = tmp;
         throw tmp5;
@@ -74,7 +74,7 @@ function InlineSettingsForm(projectId) {
   items = [tmp.fields, ];
   let obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
   const intl = require("util").intl;
-  obj3.text = intl.string(_modDef4379.A7dQd9);
+  obj3.text = intl.string(_modDef4381.A7dQd9);
   obj3.loading = tmp.saving;
   obj3.disabled = !tmp.canSave;
   obj3.onPress = function handleSave() {
@@ -94,7 +94,7 @@ function InlineSettingsForm(projectId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 }, cardAwaiting: null, status: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 };
 obj2.cardAwaiting = { borderColor: nativeDefault.colors.BACKGROUND_BRAND };

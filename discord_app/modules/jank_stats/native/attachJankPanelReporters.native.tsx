@@ -1,17 +1,17 @@
-// === Module 20350: attachJankPanelReporters ===
+// === Module 20381: attachJankPanelReporters ===
 
-// Module 20350 (attachJankPanelReporters)
-import getJankSurfaceName from "getJankSurfaceName" /* 18245 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
-import FramesStore from "FramesStore" /* 5432 */;
-import VoicePanelStore from "VoicePanelStore" /* 7995 */;
+// Module 20381 (attachJankPanelReporters)
+import getJankSurfaceName from "getJankSurfaceName" /* 18266 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import FramesStore from "FramesStore" /* 5436 */;
+import VoicePanelStore from "VoicePanelStore" /* 8000 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 
 require = fn;
-const isStreamParticipant = fn(5445).isStreamParticipant;
+const isStreamParticipant = fn(5449).isStreamParticipant;
 let c10 = false;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/jank_stats/native/attachJankPanelReporters.native.tsx");
@@ -20,7 +20,7 @@ export default function attachJankPanelReporters() {
   if (!c10) {
     c10 = true;
     let update = "voice";
-    const f121849 = () => {
+    const f122039 = () => {
       state = state.getState();
       return state.isAnyVoicePanelOpen();
     };
@@ -28,11 +28,11 @@ export default function attachJankPanelReporters() {
     const isAnyVoicePanelOpenResult = state.isAnyVoicePanelOpen();
     closure_2 = isAnyVoicePanelOpenResult;
     if (isAnyVoicePanelOpenResult) {
-      update(f121849[8]).setJankPanelOpen("voice", true);
-      const obj3 = update(f121849[8]);
+      update(f122039[8]).setJankPanelOpen("voice", true);
+      const obj3 = update(f122039[8]);
     }
     const subscription = VoicePanelStore.subscribe(() => {
-      const tmp = f121849();
+      const tmp = f122039();
       if (tmp !== closure_2) {
         closure_2 = tmp;
         getJankSurfaceName.setJankPanelOpen(update, tmp);
@@ -41,15 +41,15 @@ export default function attachJankPanelReporters() {
     items = [closure_2, ChannelStore, SelectedChannelStore];
     closure_129_0 = "activity";
     closure_129_1 = () => {
-      let result = update(f121849[10]).isConnectedToActivityInText();
+      let result = update(f122039[10]).isConnectedToActivityInText();
       if (result) {
-        result = update(f121849[10]).isActivityPanelFullscreen();
-        const tmpResult = update(f121849[10]);
+        result = update(f122039[10]).isActivityPanelFullscreen();
+        const tmpResult = update(f122039[10]);
       }
       return result;
     };
     closure_129_2 = undefined;
-    let result = update(f121849[10]).isConnectedToActivityInText();
+    let result = update(f122039[10]).isConnectedToActivityInText();
     if (result) {
       result = tmp9(tmp10[10]).isActivityPanelFullscreen();
       const tmp9Result = tmp9(tmp10[10]);
@@ -60,7 +60,7 @@ export default function attachJankPanelReporters() {
       const tmp9Result4 = tmp9(tmp10[8]);
     }
     update = () => {
-      const tmp = f121849();
+      const tmp = f122039();
       if (tmp !== closure_2) {
         closure_2 = tmp;
         getJankSurfaceName.setJankPanelOpen(update, tmp);
@@ -78,7 +78,7 @@ export default function attachJankPanelReporters() {
       const tmp9Result5 = tmp9(tmp10[8]);
     }
     update = () => {
-      const tmp = f121849();
+      const tmp = f122039();
       if (tmp !== closure_2) {
         closure_2 = tmp;
         getJankSurfaceName.setJankPanelOpen(update, tmp);
@@ -86,7 +86,7 @@ export default function attachJankPanelReporters() {
     };
     const item1 = items1.forEach((addChangeListener) => addChangeListener.addChangeListener(update));
     update = function update() {
-      const result = update(f121849[8]).setJankVoicePanelFocus((function getVoicePanelFocus() {
+      const result = update(f122039[8]).setJankVoicePanelFocus((function getVoicePanelFocus() {
         const voicePanelsOpened = state.getState().voicePanelsOpened;
         if (0 === voicePanelsOpened.size) {
           return null;
@@ -121,9 +121,9 @@ export default function attachJankPanelReporters() {
         }
       })());
     };
-    let obj4 = update(f121849[10]);
+    let obj4 = update(f122039[10]);
     const tmp6 = closure_2;
-    const result2 = update(f121849[8]).setJankVoicePanelFocus((function getVoicePanelFocus() {
+    const result2 = update(f122039[8]).setJankVoicePanelFocus((function getVoicePanelFocus() {
       const voicePanelsOpened = state.getState().voicePanelsOpened;
       if (0 === voicePanelsOpened.size) {
         return null;
@@ -160,6 +160,6 @@ export default function attachJankPanelReporters() {
     const subscription1 = VoicePanelStore.subscribe(update);
     const items2 = [ChannelRTCStore, tmp6];
     const item2 = items2.forEach((addChangeListener) => addChangeListener.addChangeListener(update));
-    const tmp9Result6 = update(f121849[8]);
+    const tmp9Result6 = update(f122039[8]);
   }
 };

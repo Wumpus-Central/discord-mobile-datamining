@@ -1,11 +1,11 @@
-// === Module 5180: RelationshipStore ===
+// === Module 5184: RelationshipStore ===
 
-// Module 5180 (RelationshipStore)
+// Module 5184 (RelationshipStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5158 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5162 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5181 */;
+import MessageRecord from "MessageRecord" /* 5185 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -109,7 +109,7 @@ function matchesClearFilters(arg0, arr) {
   return tmp;
 }
 const RelationshipTypes = fn(1071).RelationshipTypes;
-const ClearFriendRequestFilters = fn(8011).ClearFriendRequestFilters;
+const ClearFriendRequestFilters = fn(8016).ClearFriendRequestFilters;
 const map = new Map();
 let set = new Set();
 const set1 = new Set();
@@ -118,7 +118,7 @@ let closure_16 = 0;
 const dependencyMap = {};
 let closure_18 = 0;
 let size = 0;
-let closure_21 = { friends: "getId", blocked: "Reflect", ignored: "color", blockedOrIgnored: "window" };
+let closure_21 = { friends: "t", blocked: "String", ignored: "assign", blockedOrIgnored: "construct" };
 const set3 = new Set();
 const map1 = new Map();
 const Store = initializeDefault.Store;

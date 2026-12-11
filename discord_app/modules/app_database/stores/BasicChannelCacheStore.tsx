@@ -1,11 +1,11 @@
-// === Module 5088: BasicChannelCacheStore ===
+// === Module 5092: BasicChannelCacheStore ===
 
-// Module 5088 (BasicChannelCacheStore)
+// Module 5092 (BasicChannelCacheStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5089 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5093 */;
 
 new LoggerDefault("BasicChannelCacheStore");
 const Store = initializeDefault.Store;

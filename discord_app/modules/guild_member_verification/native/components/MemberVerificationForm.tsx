@@ -1,21 +1,21 @@
-// === Module 6712: MemberVerificationForm ===
+// === Module 6717: MemberVerificationForm ===
 
-// Module 6712 (MemberVerificationForm)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5273 */;
+// Module 6717 (MemberVerificationForm)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5277 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6683 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6688 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(6683).NO_MEMBER_VERIFICATION_FORM;
+let closure_8 = fn(6688).NO_MEMBER_VERIFICATION_FORM;
 const VerificationLevels = fn(1071).VerificationLevels;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_12 = createStyles.createStyles({ container: { flex: 1, flexDirection: "column", alignItems: "stretch", paddingHorizontal: 16, paddingVertical: 0 }, submitButton: { marginTop: 12, marginBottom: 12 }, error: { alignSelf: "center", paddingVertical: 16, fontSize: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_member_verification/native/components/MemberVerificationForm.tsx");
@@ -40,7 +40,7 @@ export default function MemberVerificationForm(guild) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -63,10 +63,10 @@ export default function MemberVerificationForm(guild) {
                   const obj2 = { text: null, variant: "critical" };
                   const intl = closure_1_0(1113).intl;
                   obj2.text = intl.string(closure_1_0(1113).t.StC497);
-                  closure_1_1(5950).open("MEMBER_VERIFICATION_FORM_INCOMPLETE", obj2);
+                  closure_1_1(5953).open("MEMBER_VERIFICATION_FORM_INCOMPLETE", obj2);
                 })();
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 VerificationLevels(null);
                 closure_2_8(true);

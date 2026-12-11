@@ -1,6 +1,6 @@
-// === Module 16056: NormalTelemetry ===
+// === Module 16074: NormalTelemetry ===
 
-// Module 16056 (NormalTelemetry)
+// Module 16074 (NormalTelemetry)
 import TelemetryRingNative2 from "TelemetryRingNative" /* 2132 */;
 import BaseTelemetryChannel from "BaseTelemetryChannel" /* 2131 */;
 

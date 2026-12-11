@@ -1,12 +1,12 @@
-// === Module 10410: navigateToSocialLayerStorefront ===
+// === Module 10419: navigateToSocialLayerStorefront ===
 
-// Module 10410 (navigateToSocialLayerStorefront)
+// Module 10419 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1099 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7745 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10411 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7750 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10420 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7747 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7752 */;
 
 require = fn;
 function navigateToSocialLayerStorefrontWithGuildPreview() {
@@ -22,7 +22,7 @@ function navigateToSocialLayerStorefrontWithGuildPreview() {
 let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(arg0) {
   closure_1 = tmp2;
   ({ guildId: closure_129_0, invite: closure_129_1, pageIndex: closure_129_2, skuId: closure_129_3, slug: closure_129_4 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c4 = 3;
@@ -69,7 +69,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
         }
       } else {
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     }
   } else if (2 === tmp5) {

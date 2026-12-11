@@ -1,20 +1,20 @@
-// === Module 7881: conjurePreviewConnection ===
+// === Module 7886: conjurePreviewConnection ===
 
-// Module 7881 (conjurePreviewConnection)
+// Module 7886 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7816 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7819 */;
-import conjureChatConnection from "conjureChatConnection" /* 7869 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7882 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7884 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10840 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 15070 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15152 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15160 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7824 */;
+import conjureChatConnection from "conjureChatConnection" /* 7874 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7887 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7889 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10851 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 10853 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15167 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15175 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 
 const require = globalThis.__r;
 
@@ -30,7 +30,7 @@ let closure_6 = async function _refetchWidgetData() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -120,7 +120,7 @@ let closure_10 = async function _uploadOverlayBackground(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -153,7 +153,7 @@ let closure_10 = async function _uploadOverlayBackground(arg0) {
           closure_130_0 = value;
           if (closure_130_0.ok) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;
@@ -179,7 +179,7 @@ let closure_11 = async function _resetOverlayBackground(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -211,7 +211,7 @@ let closure_11 = async function _resetOverlayBackground(arg0) {
         closure_129_0 = value;
         if (closure_129_0.ok) {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;

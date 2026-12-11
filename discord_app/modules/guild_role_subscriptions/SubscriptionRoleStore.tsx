@@ -1,14 +1,14 @@
-// === Module 5193: SubscriptionRoleStore ===
+// === Module 5197: SubscriptionRoleStore ===
 
-// Module 5193 (SubscriptionRoleStore)
+// Module 5197 (SubscriptionRoleStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecord from "GuildRecord" /* 5105 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5145 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5160 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildRecord from "GuildRecord" /* 5109 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5149 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5164 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

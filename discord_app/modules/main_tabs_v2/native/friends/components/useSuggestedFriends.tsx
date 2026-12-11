@@ -1,13 +1,13 @@
-// === Module 18281: useSuggestedFriends ===
+// === Module 18302: useSuggestedFriends ===
 
-// Module 18281 (useSuggestedFriends)
+// Module 18302 (useSuggestedFriends)
 import applyDefault from "apply" /* 12 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9806 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9817 */;
 
 const require = fn;
-const SuggestedFriendSource = fn(13700).SuggestedFriendSource;
+const SuggestedFriendSource = fn(13717).SuggestedFriendSource;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/friends/components/useSuggestedFriends.tsx");
 
@@ -35,9 +35,9 @@ export default function useSuggestedFriends(arg0) {
         return obj;
       });
       return applyDefault.unionBy(found, mapped, (user) => user.user.id).sort((user, user2) => {
-        const name = added(5293).getName(user.user);
-        const obj = added(5293);
-        return name.localeCompare(added(5293).getName(user2.user));
+        const name = added(5297).getName(user.user);
+        const obj = added(5297);
+        return name.localeCompare(added(5297).getName(user2.user));
       });
     } else {
       return [];

@@ -1,7 +1,7 @@
-// === Module 8381: SocialLayerStorefrontPromotionalBannerBlockRecord ===
+// === Module 8386: SocialLayerStorefrontPromotionalBannerBlockRecord ===
 
-// Module 8381 (SocialLayerStorefrontPromotionalBannerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8371 */;
+// Module 8386 (SocialLayerStorefrontPromotionalBannerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8376 */;
 import size from "module_2" /* 2 */;
 
 const prototype = function SocialLayerStorefrontPromotionalBannerBlockRecord(arg0) {

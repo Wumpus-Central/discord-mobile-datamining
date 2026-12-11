@@ -1,9 +1,9 @@
-// === Module 13632: useProvisionalAccountExplanationText ===
+// === Module 13649: useProvisionalAccountExplanationText ===
 
-// Module 13632 (useProvisionalAccountExplanationText)
+// Module 13649 (useProvisionalAccountExplanationText)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import useProvisionalAccountApplicationDefault from "useProvisionalAccountApplication" /* 13633 */;
+import useProvisionalAccountApplicationDefault from "useProvisionalAccountApplication" /* 13650 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

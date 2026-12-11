@@ -1,22 +1,22 @@
-// === Module 11455: ImageCarousel ===
+// === Module 11467: ImageCarousel ===
 
-// Module 11455 (ImageCarousel)
+// Module 11467 (ImageCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5770 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import Upload from "Upload" /* 6566 */;
-import Pressables from "Pressables" /* 6860 */;
-import _modDef7315 from "module_7315" /* 7315 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9970 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11005 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11457 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11459 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import Upload from "Upload" /* 6569 */;
+import Pressables from "Pressables" /* 6865 */;
+import _modDef7320 from "module_7320" /* 7320 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9981 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11016 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11469 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11471 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8278 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
@@ -329,14 +329,14 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8271).DraftType;
-const ImageCarouselConstants = fn(11456);
+const DraftType = fn(8276).DraftType;
+const ImageCarouselConstants = fn(11468);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { container: { width: "100%" }, pressableContainer: { marginHorizontal: 4 }, tileContainer: { position: "relative", minWidth: 60, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden", borderRadius: nativeDefault.radii.md - 1 }, decorationsContainer: null, highlightedTileContainer: null, closeButton: null, scrollview: null, closeContainer: null, closeButtonIcon: null, altTagText: null, iconContainer: null, spoilerOverlay: null, footerRightContainer: null };
 let obj4 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

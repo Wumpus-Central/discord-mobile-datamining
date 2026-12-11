@@ -1,9 +1,9 @@
-// === Module 14748: MoreVerticalIcon ===
+// === Module 14765: MoreVerticalIcon ===
 
-// Module 14748 (MoreVerticalIcon)
+// Module 14765 (MoreVerticalIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod14749 from "module_14749" /* 14749 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod14766 from "module_14766" /* 14766 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MoreVerticalIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14749, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14766, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

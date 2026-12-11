@@ -1,9 +1,9 @@
-// === Module 20776: ArrowLargeDownIcon ===
+// === Module 20807: ArrowLargeDownIcon ===
 
-// Module 20776 (ArrowLargeDownIcon)
+// Module 20807 (ArrowLargeDownIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod13229 from "module_13229" /* 13229 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod13246 from "module_13246" /* 13246 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ArrowLargeDownIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13229, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13246, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

@@ -1,8 +1,8 @@
-// === Module 5930: SpoilerChannelUtils ===
+// === Module 5933: SpoilerChannelUtils ===
 
-// Module 5930 (SpoilerChannelUtils)
-import ChannelStore from "ChannelStore" /* 5087 */;
-import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5931 */;
+// Module 5933 (SpoilerChannelUtils)
+import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5934 */;
 
 const require = globalThis.__r;
 

@@ -1,14 +1,14 @@
-// === Module 12328: ViewStep ===
+// === Module 12345: ViewStep ===
 
-// Module 12328 (ViewStep)
+// Module 12345 (ViewStep)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const constants = fn(11555).GameOrganizationInviteJoinImpressionSteps;
-let closure_6 = fn(12327).GameOrganizationJoinScenes;
+const constants = fn(11567).GameOrganizationInviteJoinImpressionSteps;
+let closure_6 = fn(12344).GameOrganizationJoinScenes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const size = fn(2);

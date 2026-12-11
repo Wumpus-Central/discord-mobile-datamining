@@ -1,12 +1,12 @@
-// === Module 13228: ChatFloatingNavButton ===
+// === Module 13245: ChatFloatingNavButton ===
 
-// Module 13228 (ChatFloatingNavButton)
+// Module 13245 (ChatFloatingNavButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5750 */;
-import spring_spring from "spring/spring" /* 5770 */;
-import springPresets from "springPresets" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5955 */;
+import useToken from "useToken" /* 5753 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import springPresets from "springPresets" /* 5779 */;
+import FastImageDefault from "FastImage" /* 5958 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -14,7 +14,7 @@ const _modDef1659 = _mod1659;
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { pill: null, icon: null };
 let size = { height: nativeDefault.modules.mobile.JUMP_TO_PRESENT_BUTTON_SIZE, width: nativeDefault.modules.mobile.JUMP_TO_PRESENT_BUTTON_SIZE, borderRadius: nativeDefault.modules.button.BORDER_RADIUS, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_PILL_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_MUTED, alignItems: "center", justifyContent: "center", overflow: "hidden" };
 obj2.pill = size;

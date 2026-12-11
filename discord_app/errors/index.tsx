@@ -1,14 +1,14 @@
-// === Module 5912: V6OrEarlierAPIError ===
+// === Module 5915: V6OrEarlierAPIError ===
 
-// Module 5912 (V6OrEarlierAPIError)
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5058 */;
-import APIErrorDefault from "APIError" /* 5913 */;
-import BillingErrorDefault from "BillingError" /* 5914 */;
-import StripeErrorDefault from "StripeError" /* 5915 */;
-import NativeDispatchErrorDefault from "NativeDispatchError" /* 5916 */;
-import AppliedGuildBoostErrorDefault from "AppliedGuildBoostError" /* 5919 */;
-import ClientOutdatedAcceptGiftErrorDefault from "ClientOutdatedAcceptGiftError" /* 5920 */;
-import UploadVoiceDebugLogsError from "UploadVoiceDebugLogsError" /* 5921 */;
+// Module 5915 (V6OrEarlierAPIError)
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5062 */;
+import APIErrorDefault from "APIError" /* 5916 */;
+import BillingErrorDefault from "BillingError" /* 5917 */;
+import StripeErrorDefault from "StripeError" /* 5918 */;
+import NativeDispatchErrorDefault from "NativeDispatchError" /* 5919 */;
+import AppliedGuildBoostErrorDefault from "AppliedGuildBoostError" /* 5922 */;
+import ClientOutdatedAcceptGiftErrorDefault from "ClientOutdatedAcceptGiftError" /* 5923 */;
+import UploadVoiceDebugLogsError from "UploadVoiceDebugLogsError" /* 5924 */;
 import size from "module_2" /* 2 */;
 
 const UploadVoiceDebugLogsErrorDefault = UploadVoiceDebugLogsError;

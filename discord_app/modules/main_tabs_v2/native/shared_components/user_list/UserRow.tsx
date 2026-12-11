@@ -1,37 +1,37 @@
-// === Module 10607: UserRow ===
+// === Module 10616: UserRow ===
 
-// Module 10607 (UserRow)
+// Module 10616 (UserRow)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import utils_StringUtils from "utils/StringUtils" /* 2160 */;
-import UserUtils from "UserUtils" /* 5293 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import ToastUtils from "ToastUtils" /* 5949 */;
-import ChatIcon from "ChatIcon" /* 6790 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6874 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8007 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8010 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9099 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9807 */;
-import BoostGemIcon from "BoostGemIcon" /* 10128 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10609 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10610 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10614 */;
-import ActionButtonDefault from "ActionButton" /* 10635 */;
-import XLargeIcon from "XLargeIcon" /* 10636 */;
-import CrownIcon from "CrownIcon" /* 10639 */;
+import UserUtils from "UserUtils" /* 5297 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import ChatIcon from "ChatIcon" /* 6795 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6879 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8015 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9110 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9818 */;
+import BoostGemIcon from "BoostGemIcon" /* 10137 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10618 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10619 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10623 */;
+import ActionButtonDefault from "ActionButton" /* 10644 */;
+import XLargeIcon from "XLargeIcon" /* 10645 */;
+import CrownIcon from "CrownIcon" /* 10648 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9806 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import PresenceStore from "PresenceStore" /* 5620 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9817 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 
 const UserUtilsDefault = UserUtils;
 
@@ -62,7 +62,7 @@ let closure_25 = async function _handleCall(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -197,19 +197,19 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(9012).UserRowModes;
+const UserRowModes = fn(9023).UserRowModes;
 const Constants = fn(1071);
 ({ AbortCodes: map1, RelationshipTypes: closure_14, StatusTypes: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
 const PlatformUtils = fn(1361);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "useCallback" };
+  let obj = { lineHeight: "fileFinishedImporting" };
 }
 let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
-let createStyles = fn(5238);
+let createStyles = fn(5242);
 let closure_21 = createStyles.createStyles({ avatar: { flexShrink: 0, flexGrow: 0 }, actions: { flexDirection: "row" }, action: { marginLeft: 12, alignSelf: "center" }, buttonWrapper: { marginLeft: 8 }, labelContainer: { flexDirection: "row", alignItems: "center" }, roleDot: { marginRight: 4, paddingTop: 0 }, usernameLabelContainer: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 }, usernameLabel: { display: "flex", flexShrink: 1 } });
-createStyles = fn(5238);
+createStyles = fn(5242);
 let obj3 = { activityText: { color: nativeDefault.colors.TEXT_SUBTLE }, gameContainer: null, gameIcon: null };
 let obj6 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj3.gameContainer = { flexDirection: "row", gap: 4, cornerRadius: nativeDefault.radii.xs };
@@ -362,11 +362,11 @@ export default noop.memo(function UserRow(type) {
             location: status,
             onSuccess() {
               if (null != closure_0) {
-                const result = type(5949).presentGameFriendRequestAcceptedToast();
-                const obj2 = type(5949);
+                const result = type(5952).presentGameFriendRequestAcceptedToast();
+                const obj2 = type(5952);
               } else {
-                const result1 = type(5949).presentFriendRequestAcceptedToast();
-                obj = type(5949);
+                const result1 = type(5952).presentFriendRequestAcceptedToast();
+                obj = type(5952);
               }
             }
           });
@@ -425,7 +425,7 @@ export default noop.memo(function UserRow(type) {
         const intl3 = util.intl;
         obj27.text = utils_StringUtils.truncateText(intl3.string(util.t.OYkgVk), 8);
         obj27.onPress = function onPress() {
-          const obj2 = { userId: closure_1_26.current.id, context: { location: status }, type: "JSON", fromFriendSuggestion: null };
+          const obj2 = { userId: closure_1_26.current.id, context: { location: status }, type: "IconComponent", fromFriendSuggestion: null };
           user(NONE[22]).addRelationship(obj2);
           obj = user(NONE[22]);
           const obj3 = { location: status };
@@ -501,11 +501,11 @@ export default noop.memo(function UserRow(type) {
         location: Friends_v2,
         onSuccess() {
             if (null != closure_0) {
-              const result = type(5949).presentGameFriendRequestAcceptedToast();
-              const obj2 = type(5949);
+              const result = type(5952).presentGameFriendRequestAcceptedToast();
+              const obj2 = type(5952);
             } else {
-              const result1 = type(5949).presentFriendRequestAcceptedToast();
-              obj = type(5949);
+              const result1 = type(5952).presentFriendRequestAcceptedToast();
+              obj = type(5952);
             }
           }
       };
@@ -514,7 +514,7 @@ export default noop.memo(function UserRow(type) {
       if (constants.DECLINE !== actionName) {
         if (constants.CANCEL !== actionName) {
           if (constants.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: null, type: "JSON", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: null, type: "IconComponent", fromFriendSuggestion: null };
             const obj7 = { location: Friends_v2 };
             obj4.context = obj7;
             RelationshipActionCreatorsDefault.addRelationship(obj4);
@@ -537,8 +537,8 @@ export default noop.memo(function UserRow(type) {
   }, items7);
   const callback2 = flag3.useCallback(() => {
     if (null == onLongPress) {
-      asyncRequireImpl(5810, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
-      const promise = asyncRequireImpl(5810, dependencyMap.paths);
+      asyncRequireImpl(5813, dependencyMap.paths).then((result) => result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }));
+      const promise = asyncRequireImpl(5813, dependencyMap.paths);
     } else {
       tmp(user);
     }

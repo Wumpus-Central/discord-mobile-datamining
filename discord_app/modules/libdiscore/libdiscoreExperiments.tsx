@@ -1,10 +1,10 @@
-// === Module 5113: libdiscoreExperiments ===
+// === Module 5117: libdiscoreExperiments ===
 
-// Module 5113 (libdiscoreExperiments)
+// Module 5117 (libdiscoreExperiments)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import js_shim_shim from "js_shim/shim" /* 1367 */;
-import BridgedStore from "BridgedStore" /* 5114 */;
+import BridgedStore from "BridgedStore" /* 5118 */;
 import size from "module_2" /* 2 */;
 
 const ensureValidMode = BridgedStore.ensureValidMode;

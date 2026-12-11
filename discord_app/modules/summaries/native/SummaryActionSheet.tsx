@@ -1,22 +1,22 @@
-// === Module 12215: SummaryActionSheet ===
+// === Module 12232: SummaryActionSheet ===
 
-// Module 12215 (SummaryActionSheet)
+// Module 12232 (SummaryActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import ChannelUtils from "ChannelUtils" /* 5846 */;
-import ToastUtils from "ToastUtils" /* 5949 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8268 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8294 */;
-import showShareActionSheet from "showShareActionSheet" /* 8998 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ChannelUtils from "ChannelUtils" /* 5849 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8273 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8299 */;
+import showShareActionSheet from "showShareActionSheet" /* 9009 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import MessageStore from "MessageStore" /* 6165 */;
-import SummaryStore from "SummaryStore" /* 11674 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import SummaryStore from "SummaryStore" /* 11686 */;
 
 require = fn;
 const View = fn(17).View;
@@ -24,7 +24,7 @@ const Constants = fn(1071);
 ({ AnalyticsSections: closure_8, MessageFlags: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { summaryContainer: { padding: 16, margin: 16, marginBottom: 24, justifyContent: "center", alignItems: "center" }, summaryContent: { textAlign: "center" }, summaryIconContainer: { marginBottom: 8, borderRadius: nativeDefault.radii.round, border: 1, overflow: "hidden", alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND }, summaryIcon: null, summaryTopic: null, divider: null, actionsContainer: null };
 let size = { margin: 8, width: 20, height: 20, tintColor: nativeDefault.colors.WHITE };
 obj2.summaryIcon = size;
@@ -72,8 +72,8 @@ export default function SummaryActionSheet(summary) {
         guild_id1 = channel.guild_id;
       }
       const obj2 = { guildId: guild_id1 };
-      tmpResult.openLazy(asyncRequireImpl(12032, dependencyMap.paths), "GuildHighlightsNotifications", obj2);
-      const tmp7 = asyncRequireImpl(12032, dependencyMap.paths);
+      tmpResult.openLazy(asyncRequireImpl(12045, dependencyMap.paths), "GuildHighlightsNotifications", obj2);
+      const tmp7 = asyncRequireImpl(12045, dependencyMap.paths);
     }
   }, items);
   const items2 = [summary, channel, message];
@@ -182,7 +182,7 @@ export function openSummaryDividerActionSheet(channelId, summaryId) {
     const _HermesInternal = HermesInternal;
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { summary: findSummaryResult };
-    obj.openLazy(asyncRequireImpl(12215, dependencyMap.paths), "SummaryDivider" + summaryId, obj2);
-    const tmp5 = asyncRequireImpl(12215, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(12232, dependencyMap.paths), "SummaryDivider" + summaryId, obj2);
+    const tmp5 = asyncRequireImpl(12232, dependencyMap.paths);
   }
 }

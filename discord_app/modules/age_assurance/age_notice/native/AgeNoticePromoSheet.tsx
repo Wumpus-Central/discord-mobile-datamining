@@ -1,24 +1,24 @@
-// === Module 16731: AgeNoticePromoSheet ===
+// === Module 16750: AgeNoticePromoSheet ===
 
-// Module 16731 (AgeNoticePromoSheet)
+// Module 16750 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import _modDef3633 from "module_3633" /* 3633 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5895 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8029 */;
-import openUserSettings from "openUserSettings" /* 8263 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 16730 */;
+import _modDef3635 from "module_3635" /* 3635 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
+import openUserSettings from "openUserSettings" /* 8268 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 16749 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const AGE_NOTICE_BLOG_URL = fn(5904).AGE_NOTICE_BLOG_URL;
+const AGE_NOTICE_BLOG_URL = fn(5907).AGE_NOTICE_BLOG_URL;
 const Constants = fn(1071);
 ({ HelpdeskArticles: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { illustration: null, actions: null };
 let size = { width: 198, height: 132, marginTop: nativeDefault.space.PX_16 };
 obj2.illustration = size;
@@ -30,9 +30,9 @@ let result = size.fileFinishedImporting("modules/age_assurance/age_notice/native
 export default function AgeNoticePromoSheet(markAsDismissed) {
   let dismissOnce;
   const tmp = closure_10();
-  const isVerifiedTeen = dismissOnce(5885).useIsVerifiedTeen();
-  let obj = dismissOnce(5885);
-  dismissOnce = dismissOnce(16732).useDismissOnce(markAsDismissed.markAsDismissed);
+  const isVerifiedTeen = dismissOnce(5888).useIsVerifiedTeen();
+  let obj = dismissOnce(5888);
+  dismissOnce = dismissOnce(16751).useDismissOnce(markAsDismissed.markAsDismissed);
   items = [dismissOnce];
   const items1 = [dismissOnce];
   const callback = noop.useCallback(() => {
@@ -68,7 +68,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }, items4);
   const intl = dismissOnce(1113).intl;
   const string = intl.string;
-  const tmp13 = _modDef3633;
+  const tmp13 = _modDef3635;
   if (isVerifiedTeen) {
     obj3.text = string(tmp13["+7NlgO"]);
     obj3.onPress = callback3;
@@ -82,15 +82,15 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }
   const obj4 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj5 = { source: null, style: null, resizeMode: "contain" };
-  let obj2 = dismissOnce(16732);
-  obj5.source = tmp14(16733);
+  let obj2 = dismissOnce(16751);
+  obj5.source = tmp14(16752);
   obj5.style = tmp.illustration;
-  obj4.illustration = closure_8(tmp14(5955), obj5);
+  obj4.illustration = closure_8(tmp14(5958), obj5);
   const intl2 = tmp2(1113).intl;
-  obj4.title = intl2.string(tmp14(3633).GdTVPF);
+  obj4.title = intl2.string(tmp14(3635).GdTVPF);
   const intl3 = tmp2(1113).intl;
   const format = intl3.format;
-  const tmp14Result2 = tmp14(3633);
+  const tmp14Result2 = tmp14(3635);
   if (isVerifiedTeen) {
     const obj6 = { handleOnConfirmAgeHook: callback2 };
     let formatResult = format(tmp14Result2["Ga2z/E"], obj6);
@@ -101,13 +101,13 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   obj4.description = formatResult;
   obj4.onDismiss = callback;
   const obj8 = { size: "lg", style: tmp.actions, children: null };
-  const items5 = [closure_8(dismissOnce(5773).Button, { size: "lg", text: tmp15.text, onPress: tmp15.onPress }), ];
+  const items5 = [closure_8(dismissOnce(5776).Button, { size: "lg", text: tmp15.text, onPress: tmp15.onPress }), ];
   const obj10 = { size: "lg", variant: "secondary", text: null, onPress: null };
   const intl4 = tmp2(1113).intl;
   obj10.text = intl4.string(dismissOnce(1113).t["NX+WJN"]);
   obj10.onPress = callback1;
-  items5[1] = closure_8(dismissOnce(5773).Button, obj10);
+  items5[1] = closure_8(dismissOnce(5776).Button, obj10);
   obj8.children = items5;
-  obj4.actions = closure_9(dismissOnce(6089).ButtonGroup, obj8);
-  return closure_8(dismissOnce(10791).PromoSheet, obj4);
+  obj4.actions = closure_9(dismissOnce(6092).ButtonGroup, obj8);
+  return closure_8(dismissOnce(10800).PromoSheet, obj4);
 };

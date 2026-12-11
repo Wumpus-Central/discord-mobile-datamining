@@ -1,27 +1,27 @@
-// === Module 20713: GuildSettingsModalVanityURL ===
+// === Module 20744: GuildSettingsModalVanityURL ===
 
-// Module 20713 (GuildSettingsModalVanityURL)
+// Module 20744 (GuildSettingsModalVanityURL)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import TextInput from "TextInput" /* 6964 */;
-import HeaderActionButton from "HeaderActionButton" /* 7909 */;
-import getInviteURLDefault from "getInviteURL" /* 10710 */;
-import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20492 */;
-import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20715 */;
-import _modDef20716 from "module_20716" /* 20716 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import TextInput from "TextInput" /* 6969 */;
+import HeaderActionButton from "HeaderActionButton" /* 7914 */;
+import getInviteURLDefault from "getInviteURL" /* 10719 */;
+import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20523 */;
+import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20746 */;
+import _modDef20747 from "module_20747" /* 20747 */;
 import noop from "module_19" /* 19 */;
-import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20714 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9236 */;
+import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20745 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
 
 require = fn;
 const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { wrapper: { flex: 1, justifyContent: "space-between", paddingTop: nativeDefault.space.PX_32 }, section: null, hints: null, center: null, image: null };
 let obj3 = { flex: 1, justifyContent: "space-between", paddingTop: nativeDefault.space.PX_32 };
 obj2.section = { paddingHorizontal: nativeDefault.space.PX_12 };
@@ -92,8 +92,8 @@ prototype["updateNavigator"] = function updateNavigator(submitting, isEditing) {
     if (submitting) {
       let fn = () => null;
     } else if (isEditing) {
-      fn = self(6879).getHeaderConditionalBackButton(this.handleCancel);
-      let obj = self(6879);
+      fn = self(6884).getHeaderConditionalBackButton(this.handleCancel);
+      let obj = self(6884);
     }
     let obj2 = { headerLeft: fn, headerRight: null };
     if (submitting) {
@@ -183,7 +183,7 @@ prototype["render"] = function render() {
     obj5.children = items1;
     const items3 = [React6(View, obj5), ];
     const obj12 = { style: styles.center, children: null };
-    const obj13 = { source: _modDef20716, style: styles.image, resizeMode: "contain" };
+    const obj13 = { source: _modDef20747, style: styles.image, resizeMode: "contain" };
     obj12.children = React5(FastImageDefault, obj13);
     items3[1] = React5(View, obj12);
     obj4.children = items3;
@@ -220,7 +220,7 @@ export default function ConnectedGuildSettingsModalVanityURL(guildId) {
   if (null != stateFromStores) {
     const obj5 = { children: null };
     const obj6 = { guild: stateFromStores, vanityURLCode: stateFromStores1, submitting: tmp8, errorDetails: tmp9, navigation, styles: tmp, contentContainerStyle: guildId.contentContainerStyle };
-    const items3 = [closure_8(GuildSettingsModalVanityURL, obj6), closure_8(tmp2(7404).NavScrim, {})];
+    const items3 = [closure_8(GuildSettingsModalVanityURL, obj6), closure_8(tmp2(7409).NavScrim, {})];
     obj5.children = items3;
     tmp10 = closure_9(closure_10, obj5);
   }

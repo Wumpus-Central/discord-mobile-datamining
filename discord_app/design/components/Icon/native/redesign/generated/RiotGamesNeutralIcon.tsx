@@ -1,9 +1,9 @@
-// === Module 9413: RiotGamesNeutralIcon ===
+// === Module 9424: RiotGamesNeutralIcon ===
 
-// Module 9413 (RiotGamesNeutralIcon)
+// Module 9424 (RiotGamesNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod9414 from "module_9414" /* 9414 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod9425 from "module_9425" /* 9425 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function RiotGamesNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9414, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9425, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

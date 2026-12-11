@@ -1,10 +1,10 @@
-// === Module 10943: MarkupReactGameMentionRule ===
+// === Module 10954: MarkupReactGameMentionRule ===
 
-// Module 10943 (MarkupReactGameMentionRule)
+// Module 10954 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
-import useGame from "useGame" /* 9363 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9392 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9397 */;
+import useGame from "useGame" /* 9374 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9403 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9408 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -171,12 +171,12 @@ function FetchingGameMention(node) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
-const MUTED_OPACITY_CONTENT = fn(5796).MUTED_OPACITY_CONTENT;
+const MUTED_OPACITY_CONTENT = fn(5799).MUTED_OPACITY_CONTENT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = nativeDefault.space.PX_4 / 2;
 let c9 = "body-sm/semibold";
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 const refs = createStyles.createStyles((width, arg1) => {
   const obj = { inlineRoot: { flexDirection: "row" }, pill: { width: "auto", minWidth: 0, flexShrink: 1, overflow: "hidden", backgroundColor: nativeDefault.colors.MENTION_BACKGROUND, borderRadius: nativeDefault.radii.xs, paddingHorizontal: gap, gap }, name: { minWidth: 0, flexShrink: 1 }, icon: null };
   const size = { width, height: width, borderRadius: nativeDefault.radii.xs, opacity: null };

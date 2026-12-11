@@ -1,13 +1,13 @@
-// === Module 7793: ApplicationAssetUtils ===
+// === Module 7798: ApplicationAssetUtils ===
 
-// Module 7793 (ApplicationAssetUtils)
+// Module 7798 (ApplicationAssetUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7794 */;
+import ApplicationAssetsStore from "ApplicationAssetsStore" /* 7799 */;
 
 require = fn;
 function updateAssets() {
@@ -71,7 +71,7 @@ let closure_18 = async function _resolveExternalAssets(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     while (true) {
@@ -137,7 +137,7 @@ let closure_18 = async function _resolveExternalAssets(arg0) {
         throw closure_1_6;
       }
       c9 = 3;
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   }
 };
@@ -245,7 +245,7 @@ let closure_22 = async function _fetchAssetIds(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -274,7 +274,7 @@ let closure_22 = async function _fetchAssetIds(arg0) {
           closure_131_5 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {

@@ -1,12 +1,12 @@
-// === Module 13539: GuildPowerupsDisabledWarning ===
+// === Module 13556: GuildPowerupsDisabledWarning ===
 
-// Module 13539 (GuildPowerupsDisabledWarning)
+// Module 13556 (GuildPowerupsDisabledWarning)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import WarningIcon from "WarningIcon" /* 8093 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import WarningIcon from "WarningIcon" /* 8098 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

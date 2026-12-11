@@ -1,9 +1,9 @@
-// === Module 12280: useHasVideoPermission ===
+// === Module 12297: useHasVideoPermission ===
 
-// Module 12280 (useHasVideoPermission)
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5844 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+// Module 12297 (useHasVideoPermission)
+import StreamPermissionUtils from "StreamPermissionUtils" /* 5847 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 
 const require = globalThis.__r;
 

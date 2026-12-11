@@ -1,9 +1,9 @@
-// === Module 15153: conjurePreviewNativeSurfaces ===
+// === Module 15168: conjurePreviewNativeSurfaces ===
 
-// Module 15153 (conjurePreviewNativeSurfaces)
-import RpcCommandInterception from "RpcCommandInterception" /* 7790 */;
-import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 10831 */;
-import FramesStore from "FramesStore" /* 5432 */;
+// Module 15168 (conjurePreviewNativeSurfaces)
+import RpcCommandInterception from "RpcCommandInterception" /* 7795 */;
+import requestConjureDevicePermissions from "requestConjureDevicePermissions" /* 10842 */;
+import FramesStore from "FramesStore" /* 5436 */;
 
 const require = globalThis.__r;
 
@@ -67,14 +67,14 @@ function answerFor(cmd) {
       if (obj2.hasConjurePreviewGameCapture(applicationId)) {
         if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
           const obj3 = { result: null, answered: "returned the selected game capture" };
-          obj = obj(15154);
+          obj = obj(15169);
           conjurePreviewGameCapture = obj.readConjurePreviewGameCapture(applicationId);
           obj3.result = conjurePreviewGameCapture;
           let obj4 = obj3;
         } else {
           obj4 = { result: null, answered: "screen capture allowed for the selected game capture" };
           const obj5 = { permissions: null };
-          const prop = obj(10833).CONJURE_DEVICE_PERMISSION_NAMES;
+          const prop = obj(10844).CONJURE_DEVICE_PERMISSION_NAMES;
           obj5.permissions = prop.map((permission) => {
             if ("screen_capture" === permission) {
               const obj2 = { permission, state: "granted" };
@@ -231,8 +231,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "color", answered: false }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "color", answered: false })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004431135675436169 }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004431135675436169 })
 };
 let closure_7 = {
   drain() {
@@ -271,7 +271,7 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
     } else {
       tmp9 = null;
     }
-    let result = obj2(7790).setRpcCommandInterceptor(tmp9);
+    let result = obj2(7795).setRpcCommandInterceptor(tmp9);
     const obj3 = {
       iframeId,
       drain() {

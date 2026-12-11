@@ -1,6 +1,6 @@
-// === Module 10024: ? ===
+// === Module 10035: ? ===
 
-// Module 10024
+// Module 10035
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StickersSpotIllustration-3x.png.js");

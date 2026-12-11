@@ -1,9 +1,9 @@
-// === Module 8025: GuildTemplateTooltipActionCreators ===
+// === Module 8030: GuildTemplateTooltipActionCreators ===
 
-// Module 8025 (GuildTemplateTooltipActionCreators)
+// Module 8030 (GuildTemplateTooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
@@ -23,7 +23,7 @@ export default {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -55,7 +55,7 @@ export default {
             return obj;
           }
           guildId = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp7) {
           guildId = tmp;
           throw tmp7;

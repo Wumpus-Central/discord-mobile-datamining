@@ -1,57 +1,75 @@
-// === Module 16542: UserProfileEditorV2RouteContext ===
+// === Module 16560: UserProfileEditorV2RouteContext ===
 
-// Module 16542 (UserProfileEditorV2RouteContext)
-import ContextUtilsDefault from "ContextUtils" /* 6032 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16543 */;
+// Module 16560 (UserProfileEditorV2RouteContext)
+import ContextUtilsDefault from "ContextUtils" /* 6035 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16561 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10429 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10438 */;
+
+const require = globalThis.__r;
 
 require = fn;
-let closure_5 = fn(1081).ProfileCustomizationSubsection;
-let UserProfileSections = fn(8774).UserProfileSections;
+let closure_6 = fn(1081).ProfileCustomizationSubsection;
+const UserProfileSections = fn(8785).UserProfileSections;
 const jsx = fn(21).jsx;
-[closure_8, tmp4] = ContextUtilsDefault();
+[closure_9, tmp4] = ContextUtilsDefault();
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2RouteContext.tsx");
+let result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2RouteContext.tsx");
 
 export const useUserProfileEditorV2Route = tmp4;
 export function UserProfileEditorV2RouteProvider(children) {
-  const defaultSection = children.defaultSection;
+  ({ currentUser, defaultSection: require } = children);
+  let isMobileWidgetEditingEnabled;
   let memo;
+  ProfileCustomizationNavigationStore = undefined;
+  let result1;
+  let memo1;
   let route;
-  UserProfileSections = undefined;
-  const tmp = memo.useField("subsection") === route.GUILD;
-  dependencyMap = tmp;
-  const isMobileWidgetEditingEnabled = defaultSection(15000).useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
-  let obj = defaultSection(15000);
-  const params = defaultSection(7358).useSettingNavigationRoute().params;
+  redux = undefined;
+  const tmp = ProfileCustomizationNavigationStore.useField("subsection") === result1.GUILD;
+  importDefault = tmp;
+  isMobileWidgetEditingEnabled = require("MobileWidgetEditingExperiment").useIsMobileWidgetEditingEnabled("ProfileCustomizationSettingScreenV2");
+  let obj = require("MobileWidgetEditingExperiment");
+  const params = require("useSettingNavigationRoute").useSettingNavigationRoute().params;
   let initialTab;
   if (params != null) {
     initialTab = params.initialTab;
   }
   items = [tmp, isMobileWidgetEditingEnabled];
-  memo = initialTab.useMemo(() => UserProfileEditorV2Route.getAvailableContentTabs({ isGuildProfile, isWidgetEditingEnabled: isMobileWidgetEditingEnabled }), items);
-  const tmp4 = isMobileWidgetEditingEnabled(initialTab.useState(() => {
+  memo = memo.useMemo(() => UserProfileEditorV2Route.getAvailableContentTabs({ isGuildProfile, isWidgetEditingEnabled: isMobileWidgetEditingEnabled }), items);
+  let obj2 = require("useSettingNavigationRoute");
+  const obj3 = memo;
+  const result = require("PremiumUtils").canUsePremiumGuildMemberProfile(currentUser);
+  ProfileCustomizationNavigationStore = result;
+  const obj5 = require("PremiumUtils");
+  result1 = require("PremiumUtils").canUsePremiumProfileCustomization(currentUser);
+  const items1 = [tmp, result, result1];
+  memo1 = memo.useMemo(() => UserProfileEditorV2Route.getUserProfileEditorNavModel({ isGuildProfile, canUseGuildStyles, canUsePremiumProfileCustomization: result1 }), items1);
+  const tmp8 = initialTab(memo.useState(() => {
     if (null != initialTab) {
       const obj2 = { section: "content", tab: tmp };
       let obj = obj2;
-    } else if ("styles" === defaultSection) {
+    } else if ("styles" === require) {
       obj = { section: "styles" };
     } else {
       obj = { section: "content", tab: UserProfileSections.MAIN };
     }
     return obj;
   }), 2);
-  route = tmp4[0];
-  UserProfileSections = tmp6;
-  let obj2 = defaultSection(7358);
-  const obj3 = initialTab;
-  if (!tmp7) {
-    const obj4 = { section: "content", tab: UserProfileSections.MAIN };
-    tmp6(obj4);
+  route = tmp8[0];
+  redux = tmp10;
+  if ("styles" === route.section) {
+    const sections = memo1.sections;
+    let hasItem = sections.includes("styles");
+  } else {
+    hasItem = memo.includes(route.tab);
   }
-  const items1 = [route, memo];
-  tmp7 = "content" !== route.section || memo.includes(route.tab);
-  return <redux.Provider value={obj3.useMemo(() => ({ route, availableTabs: memo, navigate }), items1)}>{children.children}</redux.Provider>;
+  if (!hasItem) {
+    const obj4 = { section: "content", tab: memo1.MAIN };
+    tmp10(obj4);
+  }
+  const items2 = [route, memo, memo1];
+  const obj6 = require("PremiumUtils");
+  return route(redux.Provider, { value: obj3.useMemo(() => ({ route, availableTabs: memo, navModel: memo1, navigate }), items2), children: children.children });
 }

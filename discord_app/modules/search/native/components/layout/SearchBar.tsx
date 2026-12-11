@@ -1,29 +1,29 @@
-// === Module 19494: layout/SearchBar ===
+// === Module 19525: layout/SearchBar ===
 
-// Module 19494 (layout/SearchBar)
+// Module 19525 (layout/SearchBar)
 import util from "util" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13290 */;
-import TrackingDefault from "Tracking" /* 13312 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13319 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13307 */;
+import TrackingDefault from "Tracking" /* 13329 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13336 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchQueryStore from "SearchQueryStore" /* 13305 */;
+import SearchQueryStore from "SearchQueryStore" /* 13322 */;
 
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
 
 require = fn;
 const View = fn(17).View;
-const SearchConstants = fn(9095);
+const SearchConstants = fn(9106);
 ({ SEARCH_BAR_HEIGHT: closure_10, SearchQueryTagTypes: closure_11 } = SearchConstants);
-const SearchFilterAddLocations = fn(9094).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9105).SearchFilterAddLocations;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_15 = createStyles.createStyles((minHeight) => {
   const obj = { searchBar: { minHeight: minHeight + 2 }, icon: { width: 32, minHeight, justifyContent: "center", zIndex: 10 } };
   return obj;

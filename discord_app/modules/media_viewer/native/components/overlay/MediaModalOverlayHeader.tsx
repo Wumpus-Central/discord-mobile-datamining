@@ -1,21 +1,21 @@
-// === Module 14746: MediaModalOverlayHeader ===
+// === Module 14763: MediaModalOverlayHeader ===
 
-// Module 14746 (MediaModalOverlayHeader)
+// Module 14763 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import XSmallIcon from "XSmallIcon" /* 6935 */;
-import MediaShareActions from "MediaShareActions" /* 8969 */;
-import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 9005 */;
-import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9006 */;
-import ContextMenu from "ContextMenu" /* 10034 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12062 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14743 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14747 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import XSmallIcon from "XSmallIcon" /* 6940 */;
+import MediaShareActions from "MediaShareActions" /* 8980 */;
+import MediaModalOverlayHeaderWrapper from "MediaModalOverlayHeaderWrapper" /* 9016 */;
+import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9017 */;
+import ContextMenu from "ContextMenu" /* 10045 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12075 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14760 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14764 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -23,10 +23,10 @@ const _modDef1659 = _mod1659;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const SHARE_PREPARING_MODAL_KEY = fn(9001).SHARE_PREPARING_MODAL_KEY;
+const SHARE_PREPARING_MODAL_KEY = fn(9012).SHARE_PREPARING_MODAL_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_8 = createStyles.createStyles({ navbarInner: { flex: 1, justifyContent: "space-between" }, navbarLeft: { flexShrink: 1, flexDirection: "row", marginRight: 8 }, navbarRight: { flexShrink: 0, justifyContent: "flex-end", flexDirection: "row", gap: 8 }, navbarName: { flexShrink: 1, alignItems: "center", height: 40, marginLeft: 8 }, navbarNameInner: { borderRadius: 20, justifyContent: "center", alignItems: "center", backgroundColor: "rgba(0, 0, 0, 0.7)", flex: 1, flexDirection: "row", paddingHorizontal: 18 }, navbarNameShrinkWrapper: { flexShrink: 1 }, contextIcon: { width: 18, height: 18, marginRight: 6 } });
 let closure_9 = { code: "(function MediaModalOverlayHeaderTsx1(){let[withTiming,isPreparing]=this.__closure;return{opacity:withTiming(isPreparing?0:1)};})" };
 const size = fn(2);
@@ -115,11 +115,11 @@ export function MediaModalOverlayHeader(arg0) {
               const obj = { accessibilityLabel: null, icon: null, ref: null };
               const intl = _undefined(1113).intl;
               obj.accessibilityLabel = intl.string(_undefined(1113).t.PdRCRg);
-              const tmp4 = _undefined2(9006);
+              const tmp4 = _undefined2(9017);
               if (obj2.isAndroid()) {
-                let tmp2Result = closure_1_6(_undefined(14748).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
+                let tmp2Result = closure_1_6(_undefined(14765).MoreVerticalIcon, { size: "md", color: "interactive-text-active" });
               } else {
-                tmp2Result = closure_1_6(_undefined(7903).MoreHorizontalIcon, { size: "md", color: "interactive-text-active" });
+                tmp2Result = closure_1_6(_undefined(7908).MoreHorizontalIcon, { size: "md", color: "interactive-text-active" });
               }
               obj.icon = tmp2Result;
               obj.ref = ref.ref;

@@ -1,8 +1,8 @@
-// === Module 11585: SavedMessageHelpers ===
+// === Module 11597: SavedMessageHelpers ===
 
-// Module 11585 (SavedMessageHelpers)
+// Module 11597 (SavedMessageHelpers)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11579 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11591 */;
 
 const require = fn;
 let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
@@ -20,7 +20,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -45,7 +45,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
             closure_129_4 = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -83,10 +83,10 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
                           const intl5 = tmp9(1113).intl;
                           obj3.cancelText = intl5.string(closure_0(1113).t.ZGbTcy);
                           obj3.onCancel = function onCancel() {
-                            const SavedMessageSortTypes = displayToast(11575).SavedMessageSortTypes;
-                            return displayToast(11574).showForLaterModal(closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK);
+                            const SavedMessageSortTypes = displayToast(11587).SavedMessageSortTypes;
+                            return displayToast(11586).showForLaterModal(closure_0 ? SavedMessageSortTypes.REMINDER : SavedMessageSortTypes.BOOKMARK);
                           };
-                          closure_1(5666).show(obj3);
+                          closure_1(5669).show(obj3);
                           return null;
                         } else {
                           let message;
@@ -101,7 +101,7 @@ let closure_8 = async function _addOrUpdateSavedMessage(arg0) {
                             message = intl.string(closure_0(1113).t.R0RpRX);
                           }
                           const obj = { text: message, variant: "critical" };
-                          closure_1(5950).open("SAVED_MESSAGE_CREATE_ERROR", obj);
+                          closure_1(5953).open("SAVED_MESSAGE_CREATE_ERROR", obj);
                           return null;
                         }
                       }),
@@ -166,7 +166,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -191,7 +191,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
           closure_129_4 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -273,7 +273,7 @@ let closure_9 = async function _removeSavedMessage(arg0) {
   }
 };
 const AbortCodes = fn(1071).AbortCodes;
-const SavedMessagesConstants = fn(11586);
+const SavedMessagesConstants = fn(11598);
 ({ SAVED_BOOKMARKS_MAX: closure_6, SAVED_REMINDERS_MAX: metroImportDefault } = SavedMessagesConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/saved_messages/SavedMessageHelpers.native.tsx");

@@ -1,15 +1,15 @@
-// === Module 13402: EmojiSuggestionBarUtils ===
+// === Module 13419: EmojiSuggestionBarUtils ===
 
-// Module 13402 (EmojiSuggestionBarUtils)
+// Module 13419 (EmojiSuggestionBarUtils)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import native from "native" /* 5298 */;
-import spring_spring from "spring/spring" /* 5770 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9977 */;
+import native from "native" /* 5302 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9988 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 
 const require = globalThis.__r;
 
@@ -174,21 +174,21 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   items = [setDataImmediate];
   const stateFromStores = chatInputRef(504).useStateFromStores(items, () => setDataImmediate.useReducedMotion);
   obj2 = chatInputRef(504);
-  analyticsLocations = chatInputStateRef(7661)(chatInputStateRef(7688).EMOJI_SUGGESTIONS).analyticsLocations;
-  const tmp5 = chatInputStateRef(13362)(tmp[1], 16);
+  analyticsLocations = chatInputStateRef(7666)(chatInputStateRef(7693).EMOJI_SUGGESTIONS).analyticsLocations;
+  const tmp5 = chatInputStateRef(13379)(tmp[1], 16);
   setData = tmp5.setData;
   setDataImmediate = tmp5.setDataImmediate;
   const items1 = [setData];
   const imperativeHandle = setData.useImperativeHandle(ref, () => ({ setData }), items1);
   let obj3 = { channel, text, selectionStart, selectionEnd, enabled: null, maxCount: null, minUnlockedEmojis: null };
-  const tmp4 = chatInputStateRef(7661);
+  const tmp4 = chatInputStateRef(7666);
   if (focused) {
     focused = !suppressed;
   }
   obj3.enabled = focused;
   obj3.maxCount = MAX_SUGGESTIONS_LARGE;
   obj3.minUnlockedEmojis = minUnlockedEmojis;
-  const tmp7Result = chatInputStateRef(13403)(obj3);
+  const tmp7Result = chatInputStateRef(13420)(obj3);
   unlockedEmojis = tmp7Result.unlockedEmojis;
   queryEnd = tmp7Result.queryEnd;
   clear = tmp7Result.clear;
@@ -232,7 +232,7 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
       ref = queryEnd + combined.length;
     }
   }, items2);
-  const tmp7 = chatInputStateRef(13403);
+  const tmp7 = chatInputStateRef(13420);
   return {
     unlockedEmojis,
     lockedEmojis: tmp7Result.lockedEmojis,

@@ -1,21 +1,21 @@
-// === Module 5448: SortedVoiceStateStore ===
+// === Module 5452: SortedVoiceStateStore ===
 
-// Module 5448 (SortedVoiceStateStore)
+// Module 5452 (SortedVoiceStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5165 */;
-import UserUtilsDefault from "UserUtils" /* 5293 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5169 */;
+import UserUtilsDefault from "UserUtils" /* 5297 */;
 import _slicedToArray from "module_32" /* 32 */;
-import FavoriteStore from "FavoriteStore" /* 5090 */;
+import FavoriteStore from "FavoriteStore" /* 5094 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 
 require = fn;
 function getVoiceStatesForGuild(guildId) {

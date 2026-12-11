@@ -1,9 +1,9 @@
-// === Module 17453: getSettingsOverrideReason ===
+// === Module 17474: getSettingsOverrideReason ===
 
-// Module 17453 (getSettingsOverrideReason)
+// Module 17474 (getSettingsOverrideReason)
 import util from "util" /* 1113 */;
-import _modDef4541 from "module_4541" /* 4541 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5063 */;
+import _modDef4543 from "module_4543" /* 4543 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5067 */;
 
 const require = globalThis.__r;
 
@@ -21,7 +21,7 @@ export default function getSettingsOverrideReason(arg0) {
     return intl2.string(util.t["2ExvRu"]);
   } else if (constants.GAME_MODE === arg0) {
     const intl = util.intl;
-    return intl.string(_modDef4541.VGcdxP);
+    return intl.string(_modDef4543.VGcdxP);
   }
 };
 export function useSettingsOverrideReason(arg0) {
@@ -37,7 +37,7 @@ export function useSettingsOverrideReason(arg0) {
       formatResult = intl.string(util.t["2ExvRu"]);
     } else if (constants.GAME_MODE === appliedOverrideReasonKey) {
       const intl3 = util.intl;
-      formatResult = intl3.string(_modDef4541.VGcdxP);
+      formatResult = intl3.string(_modDef4543.VGcdxP);
     }
     return formatResult;
   });

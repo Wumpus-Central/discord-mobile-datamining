@@ -1,10 +1,10 @@
-// === Module 16532: useProfileEditorBadges ===
+// === Module 16550: useProfileEditorBadges ===
 
-// Module 16532 (useProfileEditorBadges)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8895 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15893 */;
+// Module 16550 (useProfileEditorBadges)
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8906 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 15911 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8890 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8901 */;
 
 const require = globalThis.__r;
 

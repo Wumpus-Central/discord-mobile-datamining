@@ -1,7 +1,7 @@
-// === Module 19093: conjureLinkedApps ===
+// === Module 19120: conjureLinkedApps ===
 
-// Module 19093 (conjureLinkedApps)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15161 */;
+// Module 19120 (conjureLinkedApps)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15176 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -89,7 +89,7 @@ let closure_7 = async function _linkConjureApp(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -118,7 +118,7 @@ let closure_7 = async function _linkConjureApp(arg0) {
           closure_131_5 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -148,7 +148,7 @@ let closure_7 = async function _linkConjureApp(arg0) {
         closure_131_5 = value;
         if (closure_131_5.ok) {
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;
@@ -177,7 +177,7 @@ let closure_8 = async function _unlinkConjureApp(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -212,7 +212,7 @@ let closure_8 = async function _unlinkConjureApp(arg0) {
           closure_130_0 = value;
           if (closure_130_0.ok) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             const _Error = Error;
             const _HermesInternal = HermesInternal;

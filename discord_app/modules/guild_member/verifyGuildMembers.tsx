@@ -1,14 +1,14 @@
-// === Module 11447: verifyGuildMembers ===
+// === Module 11459: verifyGuildMembers ===
 
-// Module 11447 (verifyGuildMembers)
+// Module 11459 (verifyGuildMembers)
 import BackoffDefault from "Backoff" /* 559 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6631 */;
-import createMessage from "createMessage" /* 11244 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
+import createMessage from "createMessage" /* 11256 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
 import UserStore from "UserStore" /* 1389 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 
@@ -278,8 +278,8 @@ function clearRetryBackoffs() {
   }
   map5.clear();
 }
-let closure_5 = fn(5813).MAX_GUILD_MEMBER_REQUEST_SIZE;
-const GuildMemberFlags = fn(5156).GuildMemberFlags;
+let closure_5 = fn(5816).MAX_GUILD_MEMBER_REQUEST_SIZE;
+const GuildMemberFlags = fn(5160).GuildMemberFlags;
 let c10 = 300000;
 let map = new Map();
 let map1 = new Map();
@@ -291,7 +291,7 @@ const map6 = new Map();
 let c18 = null;
 let Infinity = Infinity;
 let c20 = 0;
-const delayedCall = new fn(5081).DelayedCall(500, () => {
+const delayedCall = new fn(5085).DelayedCall(500, () => {
   (function pruneExpired(arg0) {
     closure_0 = arg0;
     let item = set.forEach((size, index) => {

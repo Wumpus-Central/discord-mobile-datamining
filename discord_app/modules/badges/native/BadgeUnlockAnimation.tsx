@@ -1,17 +1,17 @@
-// === Module 14029: BadgeUnlockAnimation ===
+// === Module 14046: BadgeUnlockAnimation ===
 
-// Module 14029 (BadgeUnlockAnimation)
+// Module 14046 (BadgeUnlockAnimation)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import ColorUtils from "ColorUtils" /* 5235 */;
-import shared from "shared" /* 5245 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import BadgeUtils from "BadgeUtils" /* 14007 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14022 */;
-import useTimeoutDefault from "useTimeout" /* 14032 */;
+import ColorUtils from "ColorUtils" /* 5239 */;
+import shared from "shared" /* 5249 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import BadgeUtils from "BadgeUtils" /* 14024 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14039 */;
+import useTimeoutDefault from "useTimeout" /* 14049 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 
 const require = globalThis.__r;
 const _modDef1659 = _mod1659;
@@ -220,7 +220,7 @@ let closure_13 = Easing5.bezier(0.67, 0, 0.28, 1);
 let c14 = 250;
 let c15 = 1000;
 let c16 = 200;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_17 = createStyles.createStyles({ pulse: { position: "absolute", top: -40, left: -54, width: 300, height: 200 }, pulseHidden: { opacity: 0 }, layer: { position: "absolute", top: 0, left: 0 }, artSize: { width: 192, height: 120 }, nitroAmbientArt: { position: "absolute", left: -6.857142857142847, top: -25.714285714285708 }, edgeGlow: { shadowOpacity: 1, shadowRadius: 4, shadowOffset: { width: 0, height: 0 } }, haloGlow: { shadowOpacity: 0.8, shadowRadius: 10, shadowOffset: { width: 0, height: 0 } }, glowArea: { margin: -30, padding: 30 } });
 let closure_18 = { code: "(function BadgeUnlockAnimationTsx1(){let[opacity]=this.__closure;return{opacity:opacity.get()};})" };
 let closure_19 = { code: "(function BadgeUnlockAnimationTsx2(){let[fillOpacity]=this.__closure;return{opacity:fillOpacity.get()};})" };
@@ -336,7 +336,7 @@ export default function BadgeUnlockAnimation(badge) {
   const tmp2Result14 = require("module_1659");
   FALLBACK_BADGE_COLOR = require("useBadgeColor").useBadgeColor(badgeUnlockArt.rasterUrl);
   if (FALLBACK_BADGE_COLOR == null) {
-    FALLBACK_BADGE_COLOR = tmp2(14030).FALLBACK_BADGE_COLOR;
+    FALLBACK_BADGE_COLOR = tmp2(14047).FALLBACK_BADGE_COLOR;
   }
   const items5 = [FALLBACK_BADGE_COLOR];
   const memo = noop.useMemo(() => ({ fill: FALLBACK_BADGE_COLOR }), items5);
@@ -543,7 +543,7 @@ export default function BadgeUnlockAnimation(badge) {
     items14[1] = pulseHidden;
     obj7.style = items14;
     let obj8 = { ref, artboard: "Mobile", dataBinding: memo };
-    obj7.children = stateFromStores(tmp2(5360).BadgeUnlockPulseRive, obj8);
+    obj7.children = stateFromStores(tmp2(5364).BadgeUnlockPulseRive, obj8);
     tmp55Result = tmp55(View, obj7);
   }
   const items15 = [tmp55Result, ];

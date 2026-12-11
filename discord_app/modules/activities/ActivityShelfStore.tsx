@@ -1,6 +1,6 @@
-// === Module 16372: ActivityShelfStore ===
+// === Module 16390: ActivityShelfStore ===
 
-// Module 16372 (ActivityShelfStore)
+// Module 16390 (ActivityShelfStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

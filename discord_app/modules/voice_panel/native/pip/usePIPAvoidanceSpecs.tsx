@@ -1,19 +1,19 @@
-// === Module 20031: usePIPAvoidanceSpecs ===
+// === Module 20062: usePIPAvoidanceSpecs ===
 
-// Module 20031 (usePIPAvoidanceSpecs)
+// Module 20062 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5750 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9936 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11657 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11659 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11660 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11663 */;
-import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11665 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19006 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 19832 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 19973 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 19974 */;
+import useToken from "useToken" /* 5753 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9947 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11669 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11671 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11672 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11675 */;
+import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 11677 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19032 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 19863 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20004 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20005 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;

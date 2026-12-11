@@ -1,10 +1,10 @@
-// === Module 17456: DisplayNameStylesRouteSetting ===
+// === Module 17477: DisplayNameStylesRouteSetting ===
 
-// Module 17456 (DisplayNameStylesRouteSetting)
+// Module 17477 (DisplayNameStylesRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import _modDef3373 from "module_3373" /* 3373 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import _modDef3375 from "module_3375" /* 3375 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3373.ZPMAlX);
+    return intl.string(_modDef3375.ZPMAlX);
   },
   parent: null,
   unsearchable: true,

@@ -1,6 +1,6 @@
-// === Module 17654: UpcomingServerEventExperiment ===
+// === Module 17675: UpcomingServerEventExperiment ===
 
-// Module 17654 (UpcomingServerEventExperiment)
+// Module 17675 (UpcomingServerEventExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

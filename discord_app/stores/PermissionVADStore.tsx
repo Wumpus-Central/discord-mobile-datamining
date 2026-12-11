@@ -1,14 +1,14 @@
-// === Module 16320: PermissionVADStore ===
+// === Module 16338: PermissionVADStore ===
 
-// Module 16320 (PermissionVADStore)
+// Module 16338 (PermissionVADStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 
 function handleUpdateVADPermission() {
   const channelId = RTCConnectionStore.getChannelId();

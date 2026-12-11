@@ -1,6 +1,6 @@
-// === Module 5072: DCFEventStore ===
+// === Module 5076: DCFEventStore ===
 
-// Module 5072 (DCFEventStore)
+// Module 5076 (DCFEventStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

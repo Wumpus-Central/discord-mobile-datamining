@@ -1,10 +1,10 @@
-// === Module 8854: useWishlistButtonState ===
+// === Module 8865: useWishlistButtonState ===
 
-// Module 8854 (useWishlistButtonState)
+// Module 8865 (useWishlistButtonState)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
 
 const require = globalThis.__r;
 
@@ -65,7 +65,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

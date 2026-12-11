@@ -1,18 +1,18 @@
-// === Module 6634: QuarantineModeInfoAlert ===
+// === Module 6637: QuarantineModeInfoAlert ===
 
-// Module 6634 (QuarantineModeInfoAlert)
+// Module 6637 (QuarantineModeInfoAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import common_AlertDefault from "common/Alert" /* 5791 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import common_AlertDefault from "common/Alert" /* 5794 */;
 import noop from "module_19" /* 19 */;
-import TextStyles from "TextStyles" /* 5843 */;
+import TextStyles from "TextStyles" /* 5846 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { header: null, text: null };
 let obj3 = {};
 const merged = Object.assign(TextStyles(fn(1071).Fonts.PRIMARY_BOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 24));

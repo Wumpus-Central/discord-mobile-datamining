@@ -1,18 +1,18 @@
-// === Module 14462: VideoBackgroundOptions ===
+// === Module 14479: VideoBackgroundOptions ===
 
-// Module 14462 (VideoBackgroundOptions)
+// Module 14479 (VideoBackgroundOptions)
 import nativeDefault from "native" /* 575 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5628 */;
-import FastImageDefault from "FastImage" /* 5955 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5631 */;
+import FastImageDefault from "FastImage" /* 5958 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const BLUR_BACKGROUND_OPTION = fn(5613).BLUR_BACKGROUND_OPTION;
+const BLUR_BACKGROUND_OPTION = fn(5616).BLUR_BACKGROUND_OPTION;
 const jsx = fn(21).jsx;
 const none = "none";
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { imageThumbnail: null };
 let size = { width: nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE, height: nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE, borderRadius: nativeDefault.radii.lg };
 obj2.imageThumbnail = size;

@@ -1,15 +1,15 @@
-// === Module 18602: GuildsBarFolderSettingsModalActionCreators ===
+// === Module 18624: GuildsBarFolderSettingsModalActionCreators ===
 
-// Module 18602 (GuildsBarFolderSettingsModalActionCreators)
+// Module 18624 (GuildsBarFolderSettingsModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import size from "module_2" /* 2 */;
 
 const GUILD_FOLDER_SETTINGS_MODAL_KEY = "GUILD_FOLDER_SETTINGS_MODAL_KEY";
 const result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarFolderSettingsModalActionCreators.tsx");
 
 export function showGuildsBarFolderModal(folderId) {
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18603, dependencyMap.paths), { folderId }, GUILD_FOLDER_SETTINGS_MODAL_KEY);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(18625, dependencyMap.paths), { folderId }, GUILD_FOLDER_SETTINGS_MODAL_KEY);
 }
 export function hideGuildsBarFolderModal() {
   ModalActionCreatorsDefault.popWithKey(GUILD_FOLDER_SETTINGS_MODAL_KEY);

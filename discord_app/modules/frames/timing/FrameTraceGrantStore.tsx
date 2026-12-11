@@ -1,6 +1,6 @@
-// === Module 7831: FrameTraceGrantStore ===
+// === Module 7836: FrameTraceGrantStore ===
 
-// Module 7831 (FrameTraceGrantStore)
+// Module 7836 (FrameTraceGrantStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

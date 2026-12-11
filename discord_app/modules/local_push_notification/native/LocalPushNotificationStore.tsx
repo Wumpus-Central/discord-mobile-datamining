@@ -1,16 +1,16 @@
-// === Module 15657: LocalPushNotificationStore ===
+// === Module 15674: LocalPushNotificationStore ===
 
-// Module 15657 (LocalPushNotificationStore)
+// Module 15674 (LocalPushNotificationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import PushNotificationDefault from "PushNotification" /* 13382 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6073 */;
+import PushNotificationDefault from "PushNotification" /* 13399 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
 
 require = fn;
-const Constants = fn(7885);
+const Constants = fn(7890);
 ({ LocalNotificationTypes: hasOwnProperty, FIRE_DATE_FORMAT: closure_6 } = Constants);
 const VerificationLevels = fn(1071).VerificationLevels;
 const set = new Set();
@@ -41,11 +41,11 @@ const localPushNotificationStore = new LocalPushNotificationStore(DispatcherDefa
               set.add(userInfo);
             }
           }
-          const result = closure_1_1(13382).cancelLocalNotifications(userInfo);
-          const obj = closure_1_1(13382);
-          const result1 = closure_1_1(13382).cancelLocalNotifications(userInfo);
+          const result = closure_1_1(13399).cancelLocalNotifications(userInfo);
+          const obj = closure_1_1(13399);
+          const result1 = closure_1_1(13399).cancelLocalNotifications(userInfo);
           set.delete(userInfo);
-          const obj2 = closure_1_1(13382);
+          const obj2 = closure_1_1(13399);
         }
       });
     });

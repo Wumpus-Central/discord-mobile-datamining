@@ -1,14 +1,14 @@
-// === Module 13517: useGuildPowerupLevelPerks ===
+// === Module 13534: useGuildPowerupLevelPerks ===
 
-// Module 13517 (useGuildPowerupLevelPerks)
+// Module 13534 (useGuildPowerupLevelPerks)
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import _modDef2911 from "module_2911" /* 2911 */;
+import _modDef2913 from "module_2913" /* 2913 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const PerkIcons = fn(1391).PerkIcons;
-const GUILD_FEATURE_TO_PERK = fn(8515).GUILD_FEATURE_TO_PERK;
+const GUILD_FEATURE_TO_PERK = fn(8520).GUILD_FEATURE_TO_PERK;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupLevelPerks.tsx");
 
@@ -29,21 +29,21 @@ export default function useGuildPowerupLevelPerks(arg0) {
       const obj = { perkIcon: PerkIcons.EMOJI, description: null };
       const intl = util.intl;
       const obj2 = { totalEmojis: closure_0.features.total_emoji_slots, additionalEmojis: closure_0.features.additional_emoji_slots };
-      obj.description = intl.formatToPlainString(_modDef2911["NXvV0+"], obj2);
+      obj.description = intl.formatToPlainString(_modDef2913["NXvV0+"], obj2);
       items.push(obj);
     }
     if (includeStickers) {
       const obj3 = { perkIcon: PerkIcons.STICKER, description: null };
       const intl2 = util.intl;
       const obj4 = { totalStickers: closure_0.features.total_sticker_slots, additionalStickers: closure_0.features.additional_sticker_slots };
-      obj3.description = intl2.formatToPlainString(_modDef2911.ZEvvPz, obj4);
+      obj3.description = intl2.formatToPlainString(_modDef2913.ZEvvPz, obj4);
       items.push(obj3);
     }
     if (includeSoundboards) {
       const obj5 = { perkIcon: PerkIcons.SOUNDBOARD, description: null };
       const intl3 = util.intl;
       const obj6 = { totalSoundboards: closure_0.features.total_sound_slots, additionalSoundboards: closure_0.features.additional_sound_slots };
-      obj5.description = intl3.formatToPlainString(_modDef2911["s9u/E7"], obj6);
+      obj5.description = intl3.formatToPlainString(_modDef2913["s9u/E7"], obj6);
       items.push(obj5);
     }
     const features = closure_0.features.features;

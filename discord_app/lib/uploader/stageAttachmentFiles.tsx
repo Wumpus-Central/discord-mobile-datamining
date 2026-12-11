@@ -1,6 +1,6 @@
-// === Module 11053: stageAttachmentFiles ===
+// === Module 11064: stageAttachmentFiles ===
 
-// Module 11053 (stageAttachmentFiles)
+// Module 11064 (stageAttachmentFiles)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_4 = async function _stageAttachmentFiles(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -42,7 +42,7 @@ let closure_4 = async function _stageAttachmentFiles(arg0) {
           closure_131_3 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -106,7 +106,7 @@ let closure_4 = async function _stageAttachmentFiles(arg0) {
         return obj;
       } else {
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp12) {
       c5 = tmp;

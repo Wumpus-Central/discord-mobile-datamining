@@ -1,6 +1,6 @@
-// === Module 18402: ? ===
+// === Module 18423: ? ===
 
-// Module 18402
+// Module 18423
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/powerups/level_background.png.js");

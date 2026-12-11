@@ -1,16 +1,16 @@
-// === Module 19348: conjurePlanExperienceSections ===
+// === Module 19377: conjurePlanExperienceSections ===
 
-// Module 19348 (conjurePlanExperienceSections)
+// Module 19377 (conjurePlanExperienceSections)
 import util from "util" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 19339 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19349 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19368 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19378 */;
 import size from "module_2" /* 2 */;
 
-let obj = { frame: _modDef4379.Z2bt4u, bot: _modDef4379.EbvC13, commands: _modDef4379.EbvC13, automod: _modDef4379.tiMvei };
-let obj2 = { user_widget: { server: _modDef4379.VlI3et, personal: _modDef4379.njJ4YL }, overlay_widget: null };
-let obj3 = { server: _modDef4379.VlI3et, personal: _modDef4379.njJ4YL };
-obj2.overlay_widget = { server: _modDef4379.nUcjJ1, personal: _modDef4379.RDpKqP };
+let obj = { frame: _modDef4381.Z2bt4u, bot: _modDef4381.EbvC13, commands: _modDef4381.EbvC13, automod: _modDef4381.tiMvei };
+let obj2 = { user_widget: { server: _modDef4381.VlI3et, personal: _modDef4381.njJ4YL }, overlay_widget: null };
+let obj3 = { server: _modDef4381.VlI3et, personal: _modDef4381.njJ4YL };
+obj2.overlay_widget = { server: _modDef4381.nUcjJ1, personal: _modDef4381.RDpKqP };
 const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanExperienceSections.tsx");
 
 export function conjurePlanExperienceIsApp(experience) {
@@ -27,7 +27,7 @@ export function conjurePlanExperienceKindLabel(experience, inServer) {
   }
   if (tmp) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4379.BM4Ymz);
+    return intl3.string(_modDef4381.BM4Ymz);
   } else {
     if ("user_widget" !== experience.kind) {
       if ("overlay_widget" !== experience.kind) {
@@ -45,7 +45,7 @@ export function conjurePlanExperienceKindNote(experience, inServer) {
     stringResult = null;
     if (experience.kind in obj2) {
       const intl = util.intl;
-      stringResult = intl.string(_modDef4379.UXJCSG);
+      stringResult = intl.string(_modDef4381.UXJCSG);
     }
   }
   return stringResult;
@@ -103,7 +103,7 @@ export function conjurePlanRequirementsSectionId(arr) {
 export function conjurePlanFrameFeatures(usableInVoice) {
   if (usableInVoice.usableInVoice) {
     const intl = util.intl;
-    items = [intl.string(_modDef4379["4oGg2h"])];
+    items = [intl.string(_modDef4381["4oGg2h"])];
     let items1 = items;
   } else {
     items1 = [];
@@ -111,7 +111,7 @@ export function conjurePlanFrameFeatures(usableInVoice) {
   const items2 = [...items1];
   if (usableInVoice.launchableAnywhere) {
     const intl2 = util.intl;
-    const items3 = [intl2.string(_modDef4379.BTGCfR)];
+    const items3 = [intl2.string(_modDef4381.BTGCfR)];
     let items4 = items3;
   } else {
     items4 = [];
@@ -127,7 +127,7 @@ export function conjurePlanRequirementGroups(proposal, guild) {
   items = [
     {
       key: "permissions",
-      caption: _modDef4379["2UbW6r"],
+      caption: _modDef4381["2UbW6r"],
       names: proposal.bot_permissions,
       label(arg0) {
         return conjurePlanFormat.conjurePlanPermissionLabel(arg0, guildPermissionSpecMap);
@@ -137,13 +137,13 @@ export function conjurePlanRequirementGroups(proposal, guild) {
   ];
   obj2 = {
     key: "permissions",
-    caption: _modDef4379["2UbW6r"],
+    caption: _modDef4381["2UbW6r"],
     names: proposal.bot_permissions,
     label(arg0) {
       return conjurePlanFormat.conjurePlanPermissionLabel(arg0, guildPermissionSpecMap);
     }
   };
-  items[1] = { key: "intents", caption: _modDef4379["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19339).formatConjurePlanRequirementLabel };
+  items[1] = { key: "intents", caption: _modDef4381["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19368).formatConjurePlanRequirementLabel };
   return items.flatMap((names) => {
     names = names.names;
     if (null != names) {

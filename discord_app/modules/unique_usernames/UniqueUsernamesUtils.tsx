@@ -1,18 +1,18 @@
-// === Module 16721: UniqueUsernamesUtils ===
+// === Module 16740: UniqueUsernamesUtils ===
 
-// Module 16721 (UniqueUsernamesUtils)
+// Module 16740 (UniqueUsernamesUtils)
 import util from "util" /* 1113 */;
-import _mod6012 from "module_6012" /* 6012 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16716 */;
+import _mod6015 from "module_6015" /* 6015 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16735 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/unique_usernames/UniqueUsernamesUtils.tsx");
 
 export function formatUsernameLiveCheckValidation(config) {
-  const match = _mod6012.match(config);
+  const match = _mod6015.match(config);
   let obj = { error: null };
-  const P = _mod6012.P;
-  obj.error = P.not(_mod6012.P.nullish);
+  const P = _mod6015.P;
+  obj.error = P.not(_mod6015.P.nullish);
   const withResult = match.with({ rateLimited: true }, () => {
     const obj = { type: UniqueUsernamesTypes.NameValidationState.RATE_LIMIT, message: null };
     const intl = util.intl;
@@ -52,8 +52,8 @@ export function formatUsernameLiveCheckValidation(config) {
     obj.message = intl.string(util.t.mCrAUb);
     return obj;
   });
-  const obj2 = { error: _mod6012.P.nullish };
-  return withResult3.with({ error: _mod6012.P.nullish }, () => ({ type: UniqueUsernamesTypes.NameValidationState.INTERNAL_ERROR, message: "" })).otherwise(() => {
+  const obj2 = { error: _mod6015.P.nullish };
+  return withResult3.with({ error: _mod6015.P.nullish }, () => ({ type: UniqueUsernamesTypes.NameValidationState.INTERNAL_ERROR, message: "" })).otherwise(() => {
 
   });
 }

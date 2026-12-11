@@ -1,15 +1,15 @@
-// === Module 12336: useGameOrganizationJoinOutcome ===
+// === Module 12353: useGameOrganizationJoinOutcome ===
 
-// Module 12336 (useGameOrganizationJoinOutcome)
-import transitionToGuild from "transitionToGuild" /* 8996 */;
+// Module 12353 (useGameOrganizationJoinOutcome)
+import transitionToGuild from "transitionToGuild" /* 9007 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildStore from "GuildStore" /* 5113 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GameOrganizationInviteConstants = fn(11555);
+const GameOrganizationInviteConstants = fn(11567);
 ({ GameOrganizationInviteAcceptFailureReason: closure_6, GameOrganizationInviteAcceptStatus: metroImportDefault, GameOrganizationLinkedGuildJoinStatus: closure_8 } = GameOrganizationInviteConstants);
 const GameOrganizationJoinOutcomeRowStatus = { SUCCESS: "SUCCESS", PENDING: "PENDING", ERROR: "ERROR" };
 const size = fn(2);
@@ -25,8 +25,14 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
   if (tmp3 != null) {
     id = tmp3.application.id;
   }
-  guildId = undefined;
   const tmp4 = guildId(stateFromStores[7]);
+  let id1;
+  const tmp4Result = guildId(stateFromStores[7])(id);
+  if (tmp3 != null) {
+    id1 = tmp3.application.id;
+  }
+  guildId = undefined;
+  const v316VszResult = v316Vsz(formatToPlainStringResult2[8]);
   if (tmp3 != null) {
     guildId = tmp3.guildId;
   }
@@ -40,8 +46,8 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
     }
     return tmp2;
   });
-  const tmp9 = _slicedToArray(flag2.useState(false), 2);
-  _slicedToArray = tmp9[1];
+  const tmp12 = _slicedToArray(flag2.useState(false), 2);
+  _slicedToArray = tmp12[1];
   let guildJoinStatus1;
   if (guildJoinStatus != null) {
     guildJoinStatus1 = guildJoinStatus.guildJoinStatus;
@@ -57,8 +63,8 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
       ALREADY_MEMBER = guildJoinStatus1;
     }
   }
-  let tmp13 = null != guildJoinStatus && !stateFromStores && !tmp9[0];
-  if (tmp13) {
+  let tmp16 = null != guildJoinStatus && !stateFromStores && !tmp12[0];
+  if (tmp16) {
     flag2 = false;
     if (guildJoinStatus.joinStatus === constants2.JOINED) {
       if (constants3.NEW_MEMBER !== ALREADY_MEMBER) {
@@ -68,10 +74,10 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
       }
       flag2 = true;
     }
-    tmp13 = flag2;
+    tmp16 = flag2;
   }
-  flag2 = tmp13;
-  const items1 = [tmp13];
+  flag2 = tmp16;
+  const items1 = [tmp16];
   const effect = flag2.useEffect(() => {
     if (flag2) {
       const _setTimeout = setTimeout;
@@ -100,12 +106,10 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
     if (str2 == null) {
       str2 = "";
     }
-    let str3;
-    if (tmp3 != null) {
-      str3 = tmp3.application.name;
-    }
-    if (str3 == null) {
-      str3 = "";
+    let str3 = "";
+    if (null != tmp3) {
+      str3 = intl(formatToPlainStringResult2[10]).getGameOrganizationGameName(tmp3.application, tmpResultResult);
+      const intlResult = intl(formatToPlainStringResult2[10]);
     }
     const character = guildJoinStatus.character;
     let name;
@@ -116,7 +120,7 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
       name = null;
     }
     if (stateFromStores) {
-      let tmp21 = function handleGoToServer() {
+      let tmp24 = function handleGoToServer() {
         let tmp2 = null != guildId;
         if (tmp2) {
           tmp2 = stateFromStores;
@@ -127,7 +131,7 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
         }
       };
     } else {
-      tmp21 = null;
+      tmp24 = null;
     }
     ({ failureReason, guildJoinStatus } = obj3);
     if (obj3.joinStatus === constants2.JOINED) {
@@ -135,13 +139,13 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
       const intl9 = intl(formatToPlainStringResult2[4]).intl;
       obj4.text = intl9.string(intl(formatToPlainStringResult2[4]).t.i4jeWR);
       obj4.action = action;
-      let tmp26 = obj4;
-      if (null != tmp21) {
+      let tmp29 = obj4;
+      if (null != tmp24) {
         const obj5 = { text: null, action: null };
         const intl10 = intl(formatToPlainStringResult2[4]).intl;
         obj5.text = intl10.string(v316Vsz(formatToPlainStringResult2[5]).H1wMHV);
-        obj5.action = tmp21;
-        tmp26 = obj5;
+        obj5.action = tmp24;
+        tmp29 = obj5;
       }
       const obj6 = { key: "organization", status: obj.SUCCESS, title: null, subtitle: null };
       const intl11 = intl(formatToPlainStringResult2[4]).intl;
@@ -164,18 +168,18 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
       if (constants3.NEW_MEMBER !== guildJoinStatus) {
         if (constants3.ALREADY_MEMBER !== guildJoinStatus) {
           if (constants3.PENDING_VERIFICATION === guildJoinStatus) {
-            let obj11 = { key: "server", status: tmp27.PENDING, title: formatToPlainStringResult1, subtitle: null };
+            let obj11 = { key: "server", status: tmp30.PENDING, title: formatToPlainStringResult1, subtitle: null };
             const intl16 = intl(formatToPlainStringResult2[4]).intl;
             obj11.subtitle = intl16.string(v316Vsz(formatToPlainStringResult2[5]).MgcCQT);
             let obj12 = obj11;
           } else if (constants3.APPLICATION === guildJoinStatus) {
-            obj11 = { key: "server", status: tmp27.PENDING, title: formatToPlainStringResult1, subtitle: null };
+            obj11 = { key: "server", status: tmp30.PENDING, title: formatToPlainStringResult1, subtitle: null };
             const intl15 = intl(formatToPlainStringResult2[4]).intl;
             obj11.subtitle = intl15.string(v316Vsz(formatToPlainStringResult2[5])["mZ/VKS"]);
             obj12 = obj11;
           } else {
             const FAILED = constants3.FAILED;
-            obj12 = { key: "server", status: tmp27.ERROR, title: null, subtitle: null };
+            obj12 = { key: "server", status: tmp30.ERROR, title: null, subtitle: null };
             const intl21 = intl(formatToPlainStringResult2[4]).intl;
             const obj13 = { guildName: str2 };
             obj12.title = intl21.formatToPlainString(v316Vsz(formatToPlainStringResult2[5])["4XMetY"], obj13);
@@ -197,7 +201,7 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
           flag = true;
         }
         if (flag) {
-          obj4 = tmp26;
+          obj4 = tmp29;
         }
         obj9.cta = obj4;
         let obj24 = obj9;
@@ -217,13 +221,13 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
       const intl18 = intl(formatToPlainStringResult2[4]).intl;
       obj11.text = intl18.string(intl(formatToPlainStringResult2[4]).t.cpT0Cq);
       obj11.action = action;
-      let tmp23 = obj11;
-      if (null != tmp21) {
+      let tmp26 = obj11;
+      if (null != tmp24) {
         const obj17 = { text: null, action: null };
         const intl2 = intl(formatToPlainStringResult2[4]).intl;
         obj17.text = intl2.string(v316Vsz(formatToPlainStringResult2[5]).H1wMHV);
-        obj17.action = tmp21;
-        tmp23 = obj17;
+        obj17.action = tmp24;
+        tmp26 = obj17;
       }
       if (constants.ALREADY_JOINED === failureReason) {
         const obj18 = { title: null, subtitle: null, cta: null };
@@ -231,7 +235,7 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
         const obj19 = { displayNoun };
         obj18.title = intl7.formatToPlainString(v316Vsz(formatToPlainStringResult2[5])["1PMPYk"], obj19);
         const intl8 = intl(formatToPlainStringResult2[4]).intl;
-        if (null != tmp21) {
+        if (null != tmp24) {
           let Y9O92D = v316Vsz(formatToPlainStringResult2[5]).Y9O92D;
         } else {
           Y9O92D = v316Vsz(formatToPlainStringResult2[5])["6jk81f"];
@@ -239,7 +243,7 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
         const obj20 = { displayNoun, guildName: str2 };
         obj11 = intl8.formatToPlainString(Y9O92D, obj20);
         obj18.subtitle = obj11;
-        obj18.cta = tmp23;
+        obj18.cta = tmp26;
         obj24 = obj18;
       } else {
         if (constants.IN_ANOTHER_ORGANIZATION === failureReason) {
@@ -274,8 +278,8 @@ export default function useGameOrganizationJoinOutcome(arg0, guildJoinStatus, ac
     }
     const obj28 = {};
     const merged1 = Object.assign(obj24);
-    obj28.isWaitingForGuild = tmp13;
+    obj28.isWaitingForGuild = tmp16;
   }
-  tmp4Result = guildId(stateFromStores[7])(id);
+  tmpResultResult = v316Vsz(formatToPlainStringResult2[8])(id1);
 };
 export { GameOrganizationJoinOutcomeRowStatus };

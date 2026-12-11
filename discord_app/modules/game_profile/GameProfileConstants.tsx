@@ -1,6 +1,6 @@
-// === Module 9427: GameProfileConstants ===
+// === Module 9438: GameProfileConstants ===
 
-// Module 9427 (GameProfileConstants)
+// Module 9438 (GameProfileConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileConstants.tsx");

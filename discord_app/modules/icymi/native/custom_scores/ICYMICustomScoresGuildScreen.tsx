@@ -1,22 +1,22 @@
-// === Module 18865: ICYMICustomScoresGuildScreen ===
+// === Module 18891: ICYMICustomScoresGuildScreen ===
 
-// Module 18865 (ICYMICustomScoresGuildScreen)
+// Module 18891 (ICYMICustomScoresGuildScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import ICYMIUtils from "ICYMIUtils" /* 8981 */;
-import ChannelListState from "ChannelListState" /* 9779 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12921 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18867 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ICYMIUtils from "ICYMIUtils" /* 8992 */;
+import ChannelListState from "ChannelListState" /* 9790 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12938 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18893 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelListStore from "ChannelListStore" /* 9777 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
-import ICYMIStore from "ICYMIStore" /* 8970 */;
+import ChannelListStore from "ChannelListStore" /* 9788 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import ICYMIStore from "ICYMIStore" /* 8981 */;
 
 require = fn;
 function ICYMICustomScoreChannelRow(channelId) {
@@ -108,7 +108,7 @@ function keyExtractor(kind, arg1) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_12 }, guildHeader: null, categoryHeader: null, channelNameContainer: null, channelMutedIcon: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingHorizontal: nativeDefault.space.PX_12 };
 obj2.guildHeader = { marginBottom: nativeDefault.space.PX_32 };
@@ -151,9 +151,9 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   const items2 = [ICYMIStore];
   const stateFromStores1 = navigation(504).useStateFromStores(items2, () => ICYMIStore.getCustomGuildScore(guildId));
   const tmp2Result = navigation(504);
-  const numberToCustomScoreResult = navigation(8981).numberToCustomScore(stateFromStores1);
+  const numberToCustomScoreResult = navigation(8992).numberToCustomScore(stateFromStores1);
   noop = numberToCustomScoreResult;
-  const tmp2Result3 = navigation(8981);
+  const tmp2Result3 = navigation(8992);
   const items3 = [ChannelListStore];
   guildChannels = navigation(504).useStateFromStoresObject(items3, () => ChannelListStore.getGuild(guildId)).guildChannels;
   const items4 = [numberToCustomScoreResult, guildChannels];
@@ -265,6 +265,6 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   obj4.renderItem = callback;
   obj4.data = memo;
   obj4.keyExtractor = keyExtractor;
-  obj3.children = closure_11(navigation(7621).AnimatedFlashList, obj4);
+  obj3.children = closure_11(navigation(7626).AnimatedFlashList, obj4);
   return closure_11(guildChannels, obj3);
 };

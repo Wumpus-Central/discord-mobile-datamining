@@ -1,7 +1,7 @@
-// === Module 10979: BugReportStore ===
+// === Module 10990: BugReportStore ===
 
-// Module 10979 (BugReportStore)
-import ZustandStore from "ZustandStore" /* 5828 */;
+// Module 10990 (BugReportStore)
+import ZustandStore from "ZustandStore" /* 5831 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ isReportOpen: false }));

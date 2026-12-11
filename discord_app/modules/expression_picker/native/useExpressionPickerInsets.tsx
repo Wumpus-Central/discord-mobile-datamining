@@ -1,9 +1,9 @@
-// === Module 11082: useExpressionPickerInsets ===
+// === Module 11093: useExpressionPickerInsets ===
 
-// Module 11082 (useExpressionPickerInsets)
+// Module 11093 (useExpressionPickerInsets)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7347 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
 import noop from "module_19" /* 19 */;
 
 const EXPRESSION_FOOTER_HEIGHT = fn(1071).EXPRESSION_FOOTER_HEIGHT;

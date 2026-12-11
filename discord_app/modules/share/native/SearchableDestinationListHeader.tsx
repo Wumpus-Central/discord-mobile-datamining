@@ -1,48 +1,90 @@
-// === Module 9072: SearchableDestinationListHeader ===
+// === Module 9083: SearchableDestinationListHeader ===
 
-// Module 9072 (SearchableDestinationListHeader)
+// Module 9083 (SearchableDestinationListHeader)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Link from "Link" /* 1507 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import _mod6886 from "module_6886" /* 6886 */;
-import HeaderShared from "HeaderShared" /* 9073 */;
+import HeaderShared from "HeaderShared" /* 9084 */;
 import noop from "module_19" /* 19 */;
+
+const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
-const obj2 = { headerLeftContainer: { paddingLeft: nativeDefault.space.PX_16 }, headerRightContainer: null, header: null };
-let obj3 = { paddingLeft: nativeDefault.space.PX_16 };
+const createStyles = fn(5242);
+let obj2 = { headerLeftContainer: { paddingLeft: nativeDefault.space.PX_16 }, headerRightContainer: null, header: null };
+const obj3 = { paddingLeft: nativeDefault.space.PX_16 };
 obj2.headerRightContainer = { paddingRight: nativeDefault.space.PX_16 };
-const obj4 = { paddingRight: nativeDefault.space.PX_16 };
+let obj4 = { paddingRight: nativeDefault.space.PX_16 };
 obj2.header = { borderBottomWidth: 0, shadowColor: "transparent", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/share/native/SearchableDestinationListHeader.tsx");
+let result = size.fileFinishedImporting("modules/share/native/SearchableDestinationListHeader.tsx");
 
 export default function SearchableDestinationListHeader(arg0) {
-  ({ subtitle: require, subtitleColor: importDefault, headerStatusBarHeight, onClose } = arg0);
+  ({ subtitle: require, subtitleColor: importDefault, headerStatusBarHeight, onClose, focusTitleOnMount } = arg0);
   ({ title, headerRight } = arg0);
-  const tmp = closure_5();
-  const context = noop.useContext(Link.NavigationRouteContext);
-  let isIOSResult = PlatformUtils.isIOS();
+  if (focusTitleOnMount === undefined) {
+    focusTitleOnMount = false;
+  }
+  let ref;
+  ref = ref.useRef(null);
+  closure_129_0 = ref;
+  closure_129_1 = focusTitleOnMount;
+  const context = ref.useContext(require("Link").NavigationContext);
+  closure_129_2 = context;
+  const isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
+  closure_129_3 = isScreenReaderEnabled;
+  closure_129_4 = ref.useRef(false);
+  items = [focusTitleOnMount, context, isScreenReaderEnabled, ref];
+  const effect = ref.useEffect(() => {
+    if (subtitleColor) {
+      if (ref) {
+        if (null != focusTitleOnMount) {
+          return focusTitleOnMount.addListener("transitionEnd", (data) => {
+            let current = data.data.closing;
+            if (!current) {
+              current = ref2.current;
+            }
+            if (!current) {
+              current = null == ref.current;
+            }
+            if (!current) {
+              ref2.current = true;
+              const obj2 = { ref, delay: 300 };
+              const result = subtitle(focusTitleOnMount[6]).setAccessibilityFocus(obj2);
+              const obj = subtitle(focusTitleOnMount[6]);
+            }
+          });
+        }
+      }
+    }
+  }, items);
+  const tmp7 = closure_5();
+  const context1 = ref.useContext(require("Link").NavigationRouteContext);
+  let obj = require("useIsScreenReaderEnabled");
+  let isIOSResult = require("PlatformUtils").isIOS();
   if (isIOSResult) {
     let presentation;
-    if (context != null) {
-      const params = context.params;
+    if (context1 != null) {
+      const params = context1.params;
       if (params != null) {
         presentation = params.presentation;
       }
     }
     isIOSResult = "modal" === presentation;
   }
-  const obj3 = {
-    headerStyle: tmp.header,
+  const obj4 = {
+    headerStyle: tmp7.header,
     title,
     headerTitle(children) {
-      return jsx(HeaderShared.GenericHeaderTitle, { title: children.children, subtitle, subtitleColor, variant: "heading-md/semibold" });
+      const obj = { title: children.children, titleRef: null, subtitle: null, subtitleColor: null, variant: "heading-md/semibold" };
+      let tmp2;
+      if (focusTitleOnMount) {
+        tmp2 = ref;
+      }
+      obj.titleRef = tmp2;
+      obj.subtitle = subtitle;
+      obj.subtitleColor = subtitleColor;
+      return jsx(HeaderShared.GenericHeaderTitle, { title: children.children, titleRef: null, subtitle: null, subtitleColor: null, variant: "heading-md/semibold" });
     },
     headerTitleAlign: "center",
     headerLeft: null,
@@ -53,25 +95,33 @@ export default function SearchableDestinationListHeader(arg0) {
   };
   let headerCloseButton;
   if (null != onClose) {
-    headerCloseButton = NavigatorHeader.getHeaderCloseButton(onClose);
-    const tmp4Result = NavigatorHeader;
+    headerCloseButton = require("NavigatorHeader").getHeaderCloseButton(onClose);
+    const tmp2Result = require("NavigatorHeader");
   }
-  obj3.headerLeft = headerCloseButton;
-  obj3.headerRight = headerRight;
-  ({ headerLeftContainer: obj2.headerLeftContainerStyle, headerRightContainer: obj2.headerRightContainerStyle } = tmp);
+  obj4.headerLeft = headerCloseButton;
+  obj4.headerRight = headerRight;
+  ({ headerLeftContainer: obj3.headerLeftContainerStyle, headerRightContainer: obj3.headerRightContainerStyle } = tmp7);
   if (headerStatusBarHeight == null) {
     let num = 0;
     if (!isIOSResult) {
-      num = useSafeAreaInsetsDefault().top;
+      num = require("useSafeAreaInsets")().top;
     }
-    headerStatusBarHeight = num + nativeDefault.space.PX_8;
+    headerStatusBarHeight = num + require("native").space.PX_8;
   }
-  obj3.headerStatusBarHeight = headerStatusBarHeight;
-  return jsx(_mod6886.Header, {
-    headerStyle: tmp.header,
+  obj4.headerStatusBarHeight = headerStatusBarHeight;
+  return jsx(require("module_6891").Header, {
+    headerStyle: tmp7.header,
     title,
     headerTitle(children) {
-      return jsx(HeaderShared.GenericHeaderTitle, { title: children.children, subtitle, subtitleColor, variant: "heading-md/semibold" });
+      const obj = { title: children.children, titleRef: null, subtitle: null, subtitleColor: null, variant: "heading-md/semibold" };
+      let tmp2;
+      if (focusTitleOnMount) {
+        tmp2 = ref;
+      }
+      obj.titleRef = tmp2;
+      obj.subtitle = subtitle;
+      obj.subtitleColor = subtitleColor;
+      return jsx(HeaderShared.GenericHeaderTitle, { title: children.children, titleRef: null, subtitle: null, subtitleColor: null, variant: "heading-md/semibold" });
     },
     headerTitleAlign: "center",
     headerLeft: null,

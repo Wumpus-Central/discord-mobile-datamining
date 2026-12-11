@@ -1,14 +1,14 @@
-// === Module 19821: PlayableCompletionGlow ===
+// === Module 19852: PlayableCompletionGlow ===
 
-// Module 19821 (PlayableCompletionGlow)
+// Module 19852 (PlayableCompletionGlow)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import NativeImageManagerModuleDefault from "NativeImageManagerModule" /* 2029 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 19818 */;
-import _modDef19822 from "module_19822" /* 19822 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 19849 */;
+import _modDef19853 from "module_19853" /* 19853 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 
 const require = globalThis.__r;
 
@@ -35,7 +35,7 @@ function PlayableEdgeGlow(onFinished) {
   obj.renderToHardwareTextureAndroid = PlatformUtils.isAndroid();
   const obj4 = { source: null, style: null, resizeMode: "stretch", enableAnimation: true, fadeDuration: 0, accessible: false, importantForAccessibility: "no-hide-descendants", onLoad: null, onError: null };
   const obj5 = { uri: null };
-  obj5.uri = _modDef19822;
+  obj5.uri = _modDef19853;
   obj4.source = obj5;
   obj4.style = StyleSheet.absoluteFillObject;
   obj4.onLoad = callback;
@@ -47,7 +47,7 @@ get_ActivityIndicator = fn(17);
 const StyleSheet = get_ActivityIndicator.StyleSheet;
 const View = get_ActivityIndicator.View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { glow: null };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -80,7 +80,7 @@ export default function PlayableCompletionGlow(playable) {
   const items1 = [tmp8];
   const effect = noop.useEffect(() => {
     if (closure_1) {
-      const obj2 = { uri: _modDef19822 };
+      const obj2 = { uri: _modDef19853 };
       NativeImageManagerModuleDefault.preload(obj2);
     }
   }, items1);

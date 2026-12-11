@@ -1,15 +1,15 @@
-// === Module 7617: GuildOnboardingModal ===
+// === Module 7622: GuildOnboardingModal ===
 
-// Module 7617 (GuildOnboardingModal)
-import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6656 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7468 */;
+// Module 7622 (GuildOnboardingModal)
+import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6659 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7473 */;
 import noop from "module_19" /* 19 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6683 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7463 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6688 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
 
 require = fn;
 function headerTitle() {
@@ -18,7 +18,7 @@ function headerTitle() {
 function headerRight() {
   return null;
 }
-let closure_9 = fn(7460).GuildOnboardingModalStates;
+let closure_9 = fn(7465).GuildOnboardingModalStates;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Routes: closure_11 } = Constants);
 const jsx = fn(21).jsx;

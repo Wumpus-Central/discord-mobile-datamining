@@ -1,98 +1,28 @@
-// === Module 10824: useConjureCopyWidgetSetup ===
+// === Module 10833: useConjureCopyWidgetSetup ===
 
-// Module 10824 (useConjureCopyWidgetSetup)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
+// Module 10833 (useConjureCopyWidgetSetup)
+import DispatcherDefault from "Dispatcher" /* 572 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7865 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7870 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_8 = async function _isOnOwnProfile(arg0) {
-  if (c6 === 2) {
-    c6 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp6 === 3) {
-    if (arg0 === 1) {
-      throw value;
-    } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
-    } else {
-      return { value: "JSON", done: null };
-    }
-  } else {
-    try {
-      c6 = 2;
-      if (0 === c5) {
-        if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c6 = 3;
-          const obj4 = { value, done: true };
-          return obj4;
-        } else {
-          closure_3 = tmp3;
-          closure_2 = tmp7;
-          closure_130_0 = closure_0;
-          closure_130_1 = undefined;
-          id = id.getId();
-          closure_130_1 = id;
-          c4 = 1;
-          c5 = 2;
-          c6 = 1;
-          const obj5 = { value: require("UserActionCreators").fetchProfile(id), done: false };
-          return obj5;
-        }
-      } else if (1 === tmp7) {
-        c4 = 0;
-        c6 = 3;
-        return { value: false, done: true };
-      } else if (arg0 === 1) {
-        c6 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c4 = 0;
-        c6 = 3;
-        const obj6 = { value, done: true };
-        return obj6;
-      } else {
-        c4 = 0;
-        const userProfile = closure_131_4.getUserProfile(closure_130_1);
-        let widgets;
-        if (userProfile != null) {
-          widgets = userProfile.widgets;
-        }
-        dependencyMap = widgets;
-        if (widgets == null) {
-          dependencyMap = [];
-        }
-        c6 = 3;
-        const obj = { value: dependencyMap.some((item) => closure_0(closure_1[8]).isApplicationWidgetWithId(item, closure_1_0)), done: true };
-        return obj;
-      }
-    } catch (tmp21) {
-      if (tmp4 === c4) {
-        c6 = tmp2;
-        throw tmp21;
-      } else {
-        c5 = tmp;
-      }
-    }
-  }
-};
+function setConjureCopyWidgetOffered(applicationId, offered) {
+  DispatcherDefault.dispatch({ type: "CONJURE_COPY_WIDGET_OFFER_SET", applicationId, offered });
+}
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/remix/useConjureCopyWidgetSetup.tsx");
 
 export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOwnProfileWidgets) {
   const _require = projectId;
-  dependencyMap = arg1;
-  noop = openOwnProfileWidgets;
+  closure_1 = arg1;
+  dependencyMap = close;
+  closure_3 = openOwnProfileWidgets;
   items = [ConjureRemixStore];
   const items1 = [projectId];
   const stateFromStores = require("initialize").useStateFromStores(items, () => null != ConjureRemixStore.getFailure(closure_0), items1);
@@ -122,17 +52,17 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
     return tmp4;
   }, items3);
   const items4 = [arg1, stateFromStores, close];
-  const effect = noop.useEffect(() => {
+  const effect = stateFromStores.useEffect(() => {
     let tmp = closure_1;
     if (closure_1) {
       tmp = stateFromStores;
     }
     if (tmp) {
-      close();
+      dependencyMap();
     }
   }, items4);
   const items5 = [arg1, stateFromStores1, close, openOwnProfileWidgets];
-  const effect1 = noop.useEffect(() => {
+  const effect1 = stateFromStores.useEffect(() => {
     closure_1 = async function _finish(arg0) {
       if (c4 === 2) {
         c4 = 3;
@@ -144,7 +74,7 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -159,22 +89,13 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
               return obj3;
             } else {
               closure_1 = tmp2;
-              closure_129_0 = undefined;
+              closure_129_0 = closure_0;
+              let id;
+              id = stateFromStores1.getId();
+              const obj5 = projectId(5361);
               v1 = 1;
               c4 = 1;
-              const obj4 = {
-                value: (function isOnOwnProfile() {
-                          const self = this;
-                          const apply = closure_1_8.apply;
-                          if (typeof apply === "unknown") {
-                            let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-                          } else {
-                            applyArgumentsResult = apply(self, arguments);
-                          }
-                          return applyArgumentsResult;
-                        })(closure_0),
-                done: false
-              };
+              const obj4 = { value: obj5.ignoreErrors(projectId(10834).fetchWidgetConfigs(closure_0, { force: true })), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {
@@ -185,26 +106,28 @@ export default function useConjureCopyWidgetSetup(projectId, arg1, close, openOw
             const obj = { value, done: true };
             return obj;
           } else {
-            closure_129_0 = value;
+            let tmp7 = closure_130_0;
             if (!closure_130_0) {
+              tmp7 = stateFromStores1.getId() !== id;
+            }
+            if (!tmp7) {
+              setConjureCopyWidgetOffered(closure_129_0, true);
               tmp5();
-              if (closure_129_0) {
-                v1();
-              }
+              v1();
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
-        } catch (tmp16) {
+        } catch (tmp20) {
           c4 = tmp;
-          throw tmp16;
+          throw tmp20;
         }
       }
     };
     if (closure_1) {
       if (null != stateFromStores1) {
         c0 = false;
-        projectId(closure_1[10]).ignoreErrors((function finish(arg0) {
+        projectId(5361).ignoreErrors((function finish(arg0) {
           const self = this;
           const apply = closure_1.apply;
           if (typeof apply === "unknown") {
@@ -234,3 +157,4 @@ export function hasProfileWidget(c0) {
   }
   return flag;
 }
+export { setConjureCopyWidgetOffered };

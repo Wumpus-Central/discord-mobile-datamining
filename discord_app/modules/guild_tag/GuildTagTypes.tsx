@@ -1,6 +1,6 @@
-// === Module 9242: GuildTagTypes ===
+// === Module 9253: GuildTagTypes ===
 
-// Module 9242 (GuildTagTypes)
+// Module 9253 (GuildTagTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_tag/GuildTagTypes.tsx");

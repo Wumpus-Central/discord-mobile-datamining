@@ -1,17 +1,17 @@
-// === Module 11671: useIsSelectedResourceChannel ===
+// === Module 11683: useIsSelectedResourceChannel ===
 
-// Module 11671 (useIsSelectedResourceChannel)
+// Module 11683 (useIsSelectedResourceChannel)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import isSelectedFromHomeChannelDefault from "isSelectedFromHomeChannel" /* 11672 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8298 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import isSelectedFromHomeChannelDefault from "isSelectedFromHomeChannel" /* 11684 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8303 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
-const ChannelFlags = fn(5094).ChannelFlags;
+const ChannelFlags = fn(5098).ChannelFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/useIsSelectedResourceChannel.tsx");
 

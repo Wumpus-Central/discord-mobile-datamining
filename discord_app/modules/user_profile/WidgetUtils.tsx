@@ -1,20 +1,20 @@
-// === Module 14962: WidgetUtils ===
+// === Module 14979: WidgetUtils ===
 
-// Module 14962 (WidgetUtils)
+// Module 14979 (WidgetUtils)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import GameWidgetLimits from "GameWidgetLimits" /* 6829 */;
-import utils from "utils" /* 6831 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7844 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7847 */;
-import useGame2 from "useGame" /* 9363 */;
-import WidgetGameTag from "WidgetGameTag" /* 14952 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 14964 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14965 */;
+import GameWidgetLimits from "GameWidgetLimits" /* 6834 */;
+import utils from "utils" /* 6836 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7849 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7852 */;
+import useGame2 from "useGame" /* 9374 */;
+import WidgetGameTag from "WidgetGameTag" /* 14969 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 14981 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14982 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
-import WidgetStore from "WidgetStore" /* 14957 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
+import WidgetStore from "WidgetStore" /* 14974 */;
 
 require = fn;
 function getCurrentWidgets() {
@@ -163,8 +163,8 @@ function reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex) {
     }
   }
 }
-const WIDGET_TITLES_BY_TYPE = fn(7845).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(14963).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+const WIDGET_TITLES_BY_TYPE = fn(7850).WIDGET_TITLES_BY_TYPE;
+let closure_8 = fn(14980).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 

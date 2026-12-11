@@ -1,7 +1,7 @@
-// === Module 19224: conjureTipTurn ===
+// === Module 19253: conjureTipTurn ===
 
-// Module 19224 (conjureTipTurn)
-import conjureChatTurns from "conjureChatTurns" /* 7802 */;
+// Module 19253 (conjureTipTurn)
+import conjureChatTurns from "conjureChatTurns" /* 7807 */;
 import size from "module_2" /* 2 */;
 
 function isTranscriptNote(kind) {
@@ -94,7 +94,7 @@ export function hasBlockingAsk(newestSettledTurnResult) {
   if (num == null) {
     num = 0;
   }
-  return num > 0 || null != newestSettledTurnResult.clarification || null != newestSettledTurnResult.appBuildRequest || null != newestSettledTurnResult.restoreProposal || null != newestSettledTurnResult.serverChange || null != newestSettledTurnResult.publishScheduleProposal;
+  return num > 0 || null != newestSettledTurnResult.clarification || null != newestSettledTurnResult.appBuildRequest || null != newestSettledTurnResult.restoreProposal || null != newestSettledTurnResult.serverChange || null != newestSettledTurnResult.discordAccessRequest || null != newestSettledTurnResult.publishScheduleProposal;
 }
 export function hasOpenAsk(newestSettledTurnResult) {
   const intake = newestSettledTurnResult.intake;
@@ -105,7 +105,7 @@ export function hasOpenAsk(newestSettledTurnResult) {
   if (num == null) {
     num = 0;
   }
-  return num > 0 || null != newestSettledTurnResult.clarification || null != newestSettledTurnResult.appBuildRequest || null != newestSettledTurnResult.restoreProposal || null != newestSettledTurnResult.serverChange || null != newestSettledTurnResult.publishScheduleProposal || null != newestSettledTurnResult.awaitingUser || null != newestSettledTurnResult.secretRequest || null != newestSettledTurnResult.settingsRequest;
+  return num > 0 || null != newestSettledTurnResult.clarification || null != newestSettledTurnResult.appBuildRequest || null != newestSettledTurnResult.restoreProposal || null != newestSettledTurnResult.serverChange || null != newestSettledTurnResult.discordAccessRequest || null != newestSettledTurnResult.publishScheduleProposal || null != newestSettledTurnResult.awaitingUser || null != newestSettledTurnResult.secretRequest || null != newestSettledTurnResult.settingsRequest;
 }
 export function entryActivityAt(atResult) {
   let num = atResult.finished_at;

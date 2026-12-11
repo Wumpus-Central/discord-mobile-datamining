@@ -1,9 +1,9 @@
-// === Module 11216: openStickersPremiumUpsellAlert ===
+// === Module 11227: openStickersPremiumUpsellAlert ===
 
-// Module 11216 (openStickersPremiumUpsellAlert)
+// Module 11227 (openStickersPremiumUpsellAlert)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5990 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7740 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7745 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -22,7 +22,7 @@ let closure_7 = async function _openStickersPremiumUpsellAlert() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -72,7 +72,7 @@ let closure_7 = async function _openStickersPremiumUpsellAlert() {
           };
           closure_130_1(closure_130_2[7]).openLazy(obj8);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp11) {
         c4 = tmp;

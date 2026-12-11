@@ -1,21 +1,21 @@
-// === Module 17851: DevToolsGuildPowerupsScreen ===
+// === Module 17872: DevToolsGuildPowerupsScreen ===
 
-// Module 17851 (DevToolsGuildPowerupsScreen)
+// Module 17872 (DevToolsGuildPowerupsScreen)
 import nativeDefault from "native" /* 575 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5067 */;
-import dismissible_content from "dismissible_content" /* 5070 */;
-import TableSwitchRow from "TableSwitchRow" /* 7706 */;
-import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13487 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17754 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5071 */;
+import dismissible_content from "dismissible_content" /* 5074 */;
+import TableSwitchRow from "TableSwitchRow" /* 7711 */;
+import GuildDismissibleContentUtils from "GuildDismissibleContentUtils" /* 13504 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 17775 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13556 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 13573 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
 
 require = fn;
 function setWarningBoosts() {
@@ -39,7 +39,7 @@ let closure_21 = async function _setWarningBoosts(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -83,7 +83,7 @@ let closure_21 = async function _setWarningBoosts(arg0) {
         const obj = closure_132_0(closure_132_2[14]);
         const guildBoostEntitlements = closure_132_0(closure_132_2[15]).fetchGuildBoostEntitlements(closure_131_0, true);
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp20) {
       c6 = tmp;
@@ -102,7 +102,7 @@ let closure_22 = async function _sendPowerupsSystemMessage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -132,7 +132,7 @@ let closure_22 = async function _sendPowerupsSystemMessage(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp9) {
       c1 = tmp;
@@ -160,16 +160,16 @@ function GuildDCSwitchRow(dc) {
       const result2 = GuildDismissibleContentUtils.unmarkContentAsDismissed(dc, guildId);
     }
   }, items);
-  return closure_17(dc(7706).TableSwitchRow, { label: closure_14(dc), value: dc.isDismissed, onValueChange: callback });
+  return closure_17(dc(7711).TableSwitchRow, { label: closure_14(dc), value: dc.isDismissed, onValueChange: callback });
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const DevToolsGuildPowerupsConstants = fn(17852);
+const DevToolsGuildPowerupsConstants = fn(17873);
 ({ GUILD_DCS: closure_11, SERVER_TAG_GUILD_DCS: closure_12, USER_DCS: map1, getGuildDCString: closure_14, getUserDCString: closure_15 } = DevToolsGuildPowerupsConstants);
 const Endpoints = fn(1071).Endpoints;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, scrollContainer: null, noGuildContainer: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.scrollContainer = { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };
@@ -230,7 +230,7 @@ export default function DevToolsGuildPowerupsScreen() {
     const items4 = [, ];
     ({ container: arr7[0], noGuildContainer: arr7[1] } = tmp);
     obj5.style = items4;
-    obj5.children = closure_17(tmp5(5759).Text, { variant: "heading-sm/semibold", color: "text-muted", children: "No guild selected" });
+    obj5.children = closure_17(tmp5(5762).Text, { variant: "heading-sm/semibold", color: "text-muted", children: "No guild selected" });
     let tmp15Result = closure_17(closure_6, obj5);
   } else {
     const obj6 = { style: tmp.container, contentContainerStyle: null, children: null };
@@ -251,8 +251,8 @@ export default function DevToolsGuildPowerupsScreen() {
           return stateFromStores(closure_2[15]).guildPowerupsResetNotifications();
         }
     };
-    obj8.children = closure_17(tmp5(6851).TableRow, obj9);
-    const items6 = [closure_17(tmp5(6942).TableRowGroup, obj8), , , , , ];
+    obj8.children = closure_17(tmp5(6856).TableRow, obj9);
+    const items6 = [closure_17(tmp5(6947).TableRowGroup, obj8), , , , , ];
     const obj10 = { title: "Warning State", hasIcons: false, children: null };
     const obj11 = {
       label: "Set Half Boosts expiring in 1 day",
@@ -260,22 +260,22 @@ export default function DevToolsGuildPowerupsScreen() {
           return setWarningBoosts(stateFromStores, closure_2.slice(Math.floor(closure_2.length / 2)), false);
         }
     };
-    const items7 = [closure_17(tmp5(6851).TableRow, obj11), ];
+    const items7 = [closure_17(tmp5(6856).TableRow, obj11), ];
     const obj12 = {
       label: "Reset End Date",
       onPress() {
           return setWarningBoosts(stateFromStores, closure_2, true);
         }
     };
-    items7[1] = closure_17(tmp5(6851).TableRow, obj12);
+    items7[1] = closure_17(tmp5(6856).TableRow, obj12);
     obj10.children = items7;
-    items6[1] = closure_18(tmp5(6942).TableRowGroup, obj10);
+    items6[1] = closure_18(tmp5(6947).TableRowGroup, obj10);
     const obj13 = { title: "User Level DCs", hasIcons: false, children: closure_13.map((dc) => closure_1_17(UserDCSwitchRow, { dc }, dc)) };
-    items6[2] = closure_17(tmp5(6942).TableRowGroup, obj13);
+    items6[2] = closure_17(tmp5(6947).TableRowGroup, obj13);
     const obj14 = { title: "Guild Level DCs", hasIcons: false, children: closure_11.map((dc) => closure_2_17(GuildDCSwitchRow, { dc, guildId: stateFromStores, isDismissed: closure_1.includes(dc) }, dc)) };
-    items6[3] = closure_17(tmp5(6942).TableRowGroup, obj14);
+    items6[3] = closure_17(tmp5(6947).TableRowGroup, obj14);
     const obj15 = { title: "Server Tag Guild Level DCs", hasIcons: false, children: closure_12.map((dc) => closure_2_17(GuildDCSwitchRow, { dc, guildId: stateFromStores, isDismissed: closure_1.includes(dc) }, dc)) };
-    items6[4] = closure_17(tmp5(6942).TableRowGroup, obj15);
+    items6[4] = closure_17(tmp5(6947).TableRowGroup, obj15);
     const obj16 = { title: "System Messages", hasIcons: false, children: null };
     const obj17 = {
       label: "Send Powerups System Message",
@@ -292,8 +292,8 @@ export default function DevToolsGuildPowerupsScreen() {
           })(stateFromStores);
         }
     };
-    obj16.children = closure_17(tmp5(6851).TableRow, obj17);
-    items6[5] = closure_17(tmp5(6942).TableRowGroup, obj16);
+    obj16.children = closure_17(tmp5(6856).TableRow, obj17);
+    items6[5] = closure_17(tmp5(6947).TableRowGroup, obj16);
     obj6.children = items6;
     tmp15Result = closure_18(closure_5, obj6);
   }

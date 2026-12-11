@@ -1,6 +1,6 @@
-// === Module 15016: createCompactNumberFormat ===
+// === Module 15033: createCompactNumberFormat ===
 
-// Module 15016 (createCompactNumberFormat)
+// Module 15033 (createCompactNumberFormat)
 import size from "module_2" /* 2 */;
 
 function toAsciiDigits(arg0, get) {

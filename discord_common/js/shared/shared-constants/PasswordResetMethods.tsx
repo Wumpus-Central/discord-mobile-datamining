@@ -1,6 +1,6 @@
-// === Module 7321: PasswordResetMethods ===
+// === Module 7326: PasswordResetMethods ===
 
-// Module 7321 (PasswordResetMethods)
+// Module 7326 (PasswordResetMethods)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PasswordResetMethods.tsx");

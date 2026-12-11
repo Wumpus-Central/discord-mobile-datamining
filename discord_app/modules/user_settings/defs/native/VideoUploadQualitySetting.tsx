@@ -1,21 +1,21 @@
-// === Module 17590: VideoUploadQualitySetting ===
+// === Module 17611: VideoUploadQualitySetting ===
 
-// Module 17590 (VideoUploadQualitySetting)
+// Module 17611 (VideoUploadQualitySetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import UserSettingsText from "UserSettingsText" /* 17589 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import UserSettingsText from "UserSettingsText" /* 17610 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 
 require = fn;
 const VideoQualitySettings = fn(1195).VideoQualitySettings;
-const SettingBuilders = fn(11856);
+const SettingBuilders = fn(11869);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.PXq9f1);
   },
-  parent: fn(8475).MobileUserSettings.CHAT,
+  parent: fn(8480).MobileUserSettings.CHAT,
   useValue: function useVideoUploadQualitySettingValue() {
     items = [UnsyncedUserSettingsStore];
     return initialize.useStateFromStores(items, () => videoUploadQuality.videoUploadQuality);

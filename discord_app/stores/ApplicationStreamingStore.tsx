@@ -1,26 +1,26 @@
-// === Module 5819: ApplicationStreamingStore ===
+// === Module 5822: ApplicationStreamingStore ===
 
-// Module 5819 (ApplicationStreamingStore)
+// Module 5822 (ApplicationStreamingStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5244 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5820 */;
-import windowSourceMatchesDefault from "windowSourceMatches" /* 5821 */;
-import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5822 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5844 */;
-import canSpectateDefault from "canSpectate" /* 5932 */;
-import GameConsoleStore from "GameConsoleStore" /* 5441 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5248 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
+import windowSourceMatchesDefault from "windowSourceMatches" /* 5824 */;
+import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5825 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 5847 */;
+import canSpectateDefault from "canSpectate" /* 5935 */;
+import GameConsoleStore from "GameConsoleStore" /* 5445 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 
 require = fn;
 function reset() {
@@ -50,7 +50,7 @@ function handleStreamUpdate(streamKey) {
 }
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_18, RTCConnectionStates: closure_19, ApplicationStreamDeleteReasons: closure_20, NULL_STRING_GUILD_ID: closure_21, BasicPermissions: closure_22 } = Constants);
-const StreamTypes = fn(5816).StreamTypes;
+const StreamTypes = fn(5819).StreamTypes;
 const selfStreamParticipantsHidden = {};
 let closure_26 = 10 * DurationsDefault.Millis.SECOND;
 let map = new Map();
@@ -670,7 +670,7 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
   STREAM_START: function handleStreamStart(arg0) {
     ({ streamType, guildId, channelId, pid, sourceId } = arg0);
     ({ sourceName, sourceIcon, previewDisabled } = arg0);
-    const obj = sourceId(5820);
+    const obj = sourceId(5823);
     const encodeStreamKeyResult = obj.encodeStreamKey({ streamType, guildId, channelId, ownerId: AuthenticationStore.getId() });
     let startsWithResult;
     if (sourceId != null) {
@@ -771,11 +771,11 @@ const applicationStreamingStore = new ApplicationStreamingStore(DispatcherDefaul
         FAILED = constants.FAILED;
       } else if (reason === constants3.SAFETY_GUILD_RATE_LIMITED) {
         guildId = StreamKeyUtils.decodeStreamKey(streamKey).guildId;
-        asyncRequireImpl(5823, dependencyMap.paths).then((result) => {
+        asyncRequireImpl(5826, dependencyMap.paths).then((result) => {
           result.default(guildId);
         });
         FAILED = constants.ENDED;
-        const promise = asyncRequireImpl(5823, dependencyMap.paths);
+        const promise = asyncRequireImpl(5826, dependencyMap.paths);
       } else {
         if (tmp9) {
           FAILED = constants.FAILED;

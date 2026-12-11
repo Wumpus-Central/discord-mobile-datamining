@@ -1,6 +1,6 @@
-// === Module 12771: ? ===
+// === Module 12788: ? ===
 
-// Module 12771
+// Module 12788
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_10_traveler_chrono.webp.js");

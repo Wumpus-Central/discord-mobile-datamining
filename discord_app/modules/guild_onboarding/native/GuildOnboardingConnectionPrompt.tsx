@@ -1,31 +1,31 @@
-// === Module 7658: GuildOnboardingConnectionPrompt ===
+// === Module 7663: GuildOnboardingConnectionPrompt ===
 
-// Module 7658 (GuildOnboardingConnectionPrompt)
+// Module 7663 (GuildOnboardingConnectionPrompt)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7462 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7469 */;
-import ConnectionCardDefault from "ConnectionCard" /* 7659 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7467 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7474 */;
+import ConnectionCardDefault from "ConnectionCard" /* 7664 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
 import noop from "module_19" /* 19 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6683 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7603 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7470 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7463 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6688 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const OnboardingConnectionType = fn(7464).OnboardingConnectionType;
-let closure_12 = fn(7460).GuildOnboardingModalStates;
+const OnboardingConnectionType = fn(7469).OnboardingConnectionType;
+let closure_12 = fn(7465).GuildOnboardingModalStates;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5238);
-let obj2 = { flex: { flex: 1 }, container: { display: "flex", flex: 1, flexGrow: 1, marginTop: fn(6937).NAV_BAR_HEIGHT, marginBottom: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, scrollContainer: null, header: null, title: null, description: null, connectionsList: null, footer: null, footerContent: null };
-let obj3 = { display: "flex", flex: 1, flexGrow: 1, marginTop: fn(6937).NAV_BAR_HEIGHT, marginBottom: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
+const createStyles = fn(5242);
+let obj2 = { flex: { flex: 1 }, container: { display: "flex", flex: 1, flexGrow: 1, marginTop: fn(6942).NAV_BAR_HEIGHT, marginBottom: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, scrollContainer: null, header: null, title: null, description: null, connectionsList: null, footer: null, footerContent: null };
+let obj3 = { display: "flex", flex: 1, flexGrow: 1, marginTop: fn(6942).NAV_BAR_HEIGHT, marginBottom: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.scrollContainer = { display: "flex", flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 let obj4 = { display: "flex", flexGrow: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.header = { marginBottom: nativeDefault.space.PX_24 };

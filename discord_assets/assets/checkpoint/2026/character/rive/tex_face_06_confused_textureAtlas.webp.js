@@ -1,6 +1,6 @@
-// === Module 12702: ? ===
+// === Module 12719: ? ===
 
-// Module 12702
+// Module 12719
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_06_confused_textureAtlas.webp.js");

@@ -1,20 +1,20 @@
-// === Module 16676: UserProfilePremiumTryItOutSection ===
+// === Module 16695: UserProfilePremiumTryItOutSection ===
 
-// Module 16676 (UserProfilePremiumTryItOutSection)
+// Module 16695 (UserProfilePremiumTryItOutSection)
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10113 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10236 */;
-import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16603 */;
-import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16627 */;
-import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16628 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
+import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16625 */;
+import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16649 */;
+import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16650 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { marginTop: nativeDefault.space.PX_16 }, cardInner: null, divider: null, dividerLine: null, lockCircle: null, lockIcon: null };
 let obj3 = { marginTop: nativeDefault.space.PX_16 };
 obj2.cardInner = { paddingTop: nativeDefault.space.PX_24 };
@@ -51,7 +51,7 @@ export default function UserProfilePremiumTryItOutSection(arg0) {
   const obj4 = { style: tmp.lockCircle, children: null };
   const obj3 = { style: tmp.dividerLine };
   const tmp4 = UserProfileUpsellCardV2Default;
-  obj4.children = closure_5(analyticsLocations(6814).LockIcon, { size: "xs", color: nativeDefault.colors.ICON_MUTED, style: tmp.lockIcon });
+  obj4.children = closure_5(analyticsLocations(6819).LockIcon, { size: "xs", color: nativeDefault.colors.ICON_MUTED, style: tmp.lockIcon });
   items1[1] = closure_5(View, obj4);
   obj2.children = items1;
   const items2 = [closure_6(View, obj2), closure_5(UserProfileTryItOutFieldsDefault, { currentUser, mode: "entrypoint" })];

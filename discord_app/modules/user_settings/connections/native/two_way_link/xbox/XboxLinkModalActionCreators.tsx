@@ -1,8 +1,8 @@
-// === Module 7906: XboxLinkModalActionCreators ===
+// === Module 7911: XboxLinkModalActionCreators ===
 
-// Module 7906 (XboxLinkModalActionCreators)
+// Module 7911 (XboxLinkModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "USER_SETTINGS_CONNECTIONS_XBOX_LINK_MODAL_KEY";
@@ -18,7 +18,7 @@ export default {
     if (flag === undefined) {
       flag = false;
     }
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7907, dependencyMap.paths), { locationStack, startAtSignIn: flag }, c3);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(7912, dependencyMap.paths), { locationStack, startAtSignIn: flag }, c3);
   },
   hideModal() {
     ModalActionCreatorsDefault.popWithKey(c3);

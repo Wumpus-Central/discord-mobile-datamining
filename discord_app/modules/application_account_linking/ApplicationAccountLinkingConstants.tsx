@@ -1,6 +1,6 @@
-// === Module 7665: ApplicationAccountLinkingConstants ===
+// === Module 7670: ApplicationAccountLinkingConstants ===
 
-// Module 7665 (ApplicationAccountLinkingConstants)
+// Module 7670 (ApplicationAccountLinkingConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_account_linking/ApplicationAccountLinkingConstants.tsx");

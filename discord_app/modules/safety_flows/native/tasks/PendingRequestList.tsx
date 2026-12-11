@@ -1,12 +1,12 @@
-// === Module 21000: PendingRequestList ===
+// === Module 21031: PendingRequestList ===
 
-// Module 21000 (PendingRequestList)
+// Module 21031 (PendingRequestList)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import _modDef3245 from "module_3245" /* 3245 */;
-import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16902 */;
-import _modDef16951 from "module_16951" /* 16951 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import _modDef3247 from "module_3247" /* 3247 */;
+import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16921 */;
+import _modDef16972 from "module_16972" /* 16972 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -159,7 +159,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { card: { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden" }, row: null, divider: null, avatar: null, details: null, actions: null, actionButton: null, acceptButton: null, declineButton: null, acceptIcon: null, declineIcon: null, inviteIconContainer: null, inviteQrButton: null, inviteShareButton: null, dividerRow: null, dividerLine: null, dividerLabel: null };
 let obj3 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden" };
 obj2.row = { flexDirection: "row", alignItems: "center", paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16 };
@@ -259,7 +259,7 @@ export default function PendingRequestList(arg0) {
   const items1 = [c7(c5, { style: tmp.dividerLine }), , ];
   const obj7 = { style: tmp.dividerLabel, variant: "body-sm/medium", color: "text-muted", children: null };
   let intl = tmp5(1113).intl;
-  obj7.children = intl.string(_modDef3245["/SbB94"]);
+  obj7.children = intl.string(_modDef3247["/SbB94"]);
   items1[1] = c7(require("Text/Text").Text, obj7);
   items1[2] = c7(c5, { style: tmp.dividerLine });
   obj5.children = items1;
@@ -285,11 +285,11 @@ export default function PendingRequestList(arg0) {
   const obj11 = { style: tmp.details, children: null };
   const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: null };
   const intl2 = tmp5(1113).intl;
-  obj12.children = intl2.string(_modDef3245.z9gkwZ);
+  obj12.children = intl2.string(_modDef3247.z9gkwZ);
   const items4 = [c7(require("Text/Text").Text, obj12), ];
   const obj13 = { variant: "body-xs/medium", color: "text-default", children: null };
   const intl3 = tmp5(1113).intl;
-  obj13.children = intl3.string(_modDef3245["9t4+vC"]);
+  obj13.children = intl3.string(_modDef3247["9t4+vC"]);
   items4[1] = c7(require("Text/Text").Text, obj13);
   obj11.children = items4;
   items3[1] = closure_8(c5, obj11);
@@ -305,7 +305,7 @@ export default function PendingRequestList(arg0) {
   const items6 = [c7(require("Pressables").PressableOpacity, obj15), ];
   const obj17 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, style: null, children: null };
   const intl5 = tmp5(1113).intl;
-  obj17.accessibilityLabel = intl5.string(_modDef3245.z9gkwZ);
+  obj17.accessibilityLabel = intl5.string(_modDef3247.z9gkwZ);
   obj17.onPress = onInviteAnotherGuardian;
   const items7 = [, ];
   ({ actionButton: arr8[0], inviteQrButton: arr8[1] } = tmp);

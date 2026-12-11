@@ -1,6 +1,6 @@
-// === Module 14648: useStartEvent ===
+// === Module 14665: useStartEvent ===
 
-// Module 14648 (useStartEvent)
+// Module 14665 (useStartEvent)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -41,14 +41,14 @@ export default function useStartEvent() {
         permissionOverwrites = c6.permissionOverwrites;
       }
       closure_131_3 = permissionOverwrites;
-      await "formatToPlainString";
+      await "format";
       closure_132_0(true);
       c6 = 1;
-      await closure_1(14649).preStartEventActions(closure_131_0, closure_131_3);
+      await closure_1(14666).preStartEventActions(closure_131_0, closure_131_3);
       if (2 === tmp7) {
         c6 = 0;
         closure_131_5 = closure_5;
-        const aPIError = new closure_0(5912).APIError(closure_131_5);
+        const aPIError = new closure_0(5915).APIError(closure_131_5);
         closure_131_4 = aPIError;
         closure_132_1(closure_131_4);
         closure_132_0(false);
@@ -65,7 +65,7 @@ export default function useStartEvent() {
         } else {
           c7 = 4;
           c8 = 1;
-          return { value: closure_1(14649).setEventAsActive(closure_131_0, closure_131_1), done: false };
+          return { value: closure_1(14666).setEventAsActive(closure_131_0, closure_131_1), done: false };
         }
       } else if (4 === tmp7) {
         if (arg0 === 1) {
@@ -78,7 +78,7 @@ export default function useStartEvent() {
         } else {
           c7 = 5;
           c8 = 1;
-          return { value: closure_0(14650).navigateToEvent(closure_131_0, closure_131_2), done: false };
+          return { value: closure_0(14667).navigateToEvent(closure_131_0, closure_131_2), done: false };
         }
       } else if (5 === tmp7) {
         if (arg0 === 1) {
@@ -91,7 +91,7 @@ export default function useStartEvent() {
         } else {
           c7 = 6;
           c8 = 1;
-          return { value: closure_0(14650).postStartActions(closure_131_0, closure_131_2), done: false };
+          return { value: closure_0(14667).postStartActions(closure_131_0, closure_131_2), done: false };
         }
       } else if (arg0 === 1) {
         c8 = 3;

@@ -1,10 +1,10 @@
-// === Module 6063: GuildTemplateStore ===
+// === Module 6066: GuildTemplateStore ===
 
-// Module 6063 (GuildTemplateStore)
+// Module 6066 (GuildTemplateStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6064 */;
-import createResolvedGuildTemplateDefault from "createResolvedGuildTemplate" /* 6065 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6067 */;
+import createResolvedGuildTemplateDefault from "createResolvedGuildTemplate" /* 6068 */;
 import size from "module_2" /* 2 */;
 
 function handleGuildTemplateResolveSuccess(guildTemplate) {

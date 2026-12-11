@@ -1,9 +1,9 @@
-// === Module 17359: GuildRoleSubscriptionBenefitUtils ===
+// === Module 17380: GuildRoleSubscriptionBenefitUtils ===
 
-// Module 17359 (GuildRoleSubscriptionBenefitUtils)
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5184 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6749 */;
-import TextIcon2 from "TextIcon" /* 6799 */;
+// Module 17380 (GuildRoleSubscriptionBenefitUtils)
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
+import TextIcon2 from "TextIcon" /* 6804 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ export function getChannelIconComponentOrDefault(channel, guild) {
     TextIcon = utils_ChannelUtils.getChannelIconComponent(channel);
   }
   if (TextIcon == null) {
-    TextIcon = tmp(6799).TextIcon;
+    TextIcon = tmp(6804).TextIcon;
   }
   return TextIcon;
 }

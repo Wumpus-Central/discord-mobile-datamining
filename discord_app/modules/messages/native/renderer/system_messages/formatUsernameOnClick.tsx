@@ -1,8 +1,8 @@
-// === Module 8463: formatUsernameOnClick ===
+// === Module 8468: formatUsernameOnClick ===
 
-// Module 8463 (formatUsernameOnClick)
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8462 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8464 */;
+// Module 8468 (formatUsernameOnClick)
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8467 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8469 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 15450: AILoaderConstants ===
+// === Module 15465: AILoaderConstants ===
 
-// Module 15450 (AILoaderConstants)
+// Module 15465 (AILoaderConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/visual-identities/ai/AILoader/AILoaderConstants.tsx");

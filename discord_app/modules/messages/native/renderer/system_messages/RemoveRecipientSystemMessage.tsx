@@ -1,12 +1,12 @@
-// === Module 8480: RemoveRecipientSystemMessage ===
+// === Module 8485: RemoveRecipientSystemMessage ===
 
-// Module 8480 (RemoveRecipientSystemMessage)
+// Module 8485 (RemoveRecipientSystemMessage)
 import util from "util" /* 1113 */;
-import ChannelRecord from "ChannelRecord" /* 5091 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8465 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelRecord from "ChannelRecord" /* 5095 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8470 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

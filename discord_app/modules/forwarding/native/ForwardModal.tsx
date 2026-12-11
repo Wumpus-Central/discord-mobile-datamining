@@ -1,37 +1,37 @@
-// === Module 9010: ForwardModal ===
+// === Module 9021: ForwardModal ===
 
-// Module 9010 (ForwardModal)
+// Module 9021 (ForwardModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5671 */;
-import ChannelUtils from "ChannelUtils" /* 5846 */;
-import ToastUtils from "ToastUtils" /* 5949 */;
-import LinkIcon from "LinkIcon" /* 5964 */;
-import ClipboardUtils from "ClipboardUtils" /* 7695 */;
-import HeaderActionButton from "HeaderActionButton" /* 7909 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9007 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9008 */;
-import formatResults from "formatResults" /* 9013 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9030 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
+import ChannelUtils from "ChannelUtils" /* 5849 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import LinkIcon from "LinkIcon" /* 5967 */;
+import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import HeaderActionButton from "HeaderActionButton" /* 7914 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9018 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9019 */;
+import formatResults from "formatResults" /* 9024 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9041 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8429 */;
-import ICYMIStore from "ICYMIStore" /* 8970 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import MessageStore from "MessageStore" /* 6165 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8997 */;
+import ConversationStore from "ConversationStore" /* 8434 */;
+import ICYMIStore from "ICYMIStore" /* 8981 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9008 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(9011).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(9012).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9022).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(9023).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
 let closure_16 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -164,7 +164,7 @@ export default function ForwardModal(message) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -230,7 +230,7 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[24])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5681).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9034), {
+                    closure_1_0(5684).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9045), {
                       onConfirm() {
                         return closure_0(true);
                       },
@@ -386,7 +386,7 @@ export default function ForwardModal(message) {
     stringResult = intl.formatToPlainString(tmp8(tmp3[22]).t.jWtYUm, obj4);
   }
   let obj5 = { style: memo1, children: null };
-  let obj6 = { title: null, subtitleColor: "text-feedback-warning", subtitle: null, headerRight: null, onClose: null };
+  let obj6 = { title: null, subtitleColor: "text-feedback-warning", subtitle: null, headerRight: null, onClose: null, focusTitleOnMount: true };
   const tmp8Result4 = require("useNavigatorBackPressHandler");
   const intl3 = tmp8(tmp3[22]).intl;
   obj6.title = intl3.string(require("util").t["+SkRRj"]);

@@ -1,21 +1,33 @@
-// === Module 15851: useConjureServerWidgetOffers ===
+// === Module 15868: useConjureServerWidgetOffers ===
 
-// Module 15851 (useConjureServerWidgetOffers)
+// Module 15868 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7846 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10857 */;
-import useAddableWidgets from "useAddableWidgets" /* 15853 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7851 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10868 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 15869 */;
+import useAddableWidgets from "useAddableWidgets" /* 15870 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10843 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10835 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10858 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10869 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
+function hasOfferableWidgetConfig(stateFromStores2) {
+  let found;
+  if (stateFromStores2 != null) {
+    found = stateFromStores2.find((status) => status.status === ApplicationWidgetConfigStatus.ApplicationWidgetConfigStatus.PUBLISHED);
+  }
+  let result = null != found;
+  if (result) {
+    result = useAddableWidgets.hasAddableApplicationWidgetSurfaces(found);
+  }
+  return result;
+}
+let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
   dependencyMap = arg0;
   closure_1 = arg1;
   c11 = 0;
@@ -32,7 +44,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -61,7 +73,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -79,25 +91,25 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
                       closure_129_0 = undefined;
                       if (dependencyMap()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "useCallback" }, done: true };
+                        const obj5 = { value: { v: "fileFinishedImporting" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
                         c5 = 2;
                         c6 = 1;
-                        const obj6 = { value: closure_0(tmp3[7]).fetchWidgetConfigs(closure_2_3), done: false };
+                        const obj6 = { value: closure_0(tmp3[9]).fetchWidgetConfigs(closure_2_3), done: false };
                         return obj6;
                       }
                     }
                   } else if (1 === tmp8) {
                     c4 = 0;
                     closure_129_1 = closure_3;
-                    if (closure_129_1 instanceof closure_0(tmp3[8]).HTTPResponseError) {
+                    if (closure_129_1 instanceof closure_0(tmp3[10]).HTTPResponseError) {
                       if (429 === closure_129_1.status) {
                         const retryAfter = closure_129_1.retryAfter;
                         closure_0 = retryAfter;
                         if (retryAfter == null) {
-                          closure_0 = closure_0(tmp3[8]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
+                          closure_0 = closure_0(tmp3[10]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
                         }
                         closure_129_0 = closure_0;
                         const promise = new Promise((arg0) => setTimeout(arg0, 1000 * closure_1_0));
@@ -132,13 +144,13 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "useCallback" }, done: true };
+                        const obj11 = { value: { v: "fileFinishedImporting" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;
                         c5 = 5;
                         c6 = 1;
-                        const obj12 = { value: closure_0(tmp3[7]).fetchWidgetConfigs(closure_130_3), done: false };
+                        const obj12 = { value: closure_0(tmp3[9]).fetchWidgetConfigs(closure_130_3), done: false };
                         return obj12;
                       }
                     } else {
@@ -175,7 +187,7 @@ let closure_10 = async function _loadWidgetConfigs(arg0, arg1) {
             closure_2 = dependencyMap[Symbol.iterator]();
             if (closure_2 === undefined) {
               c12 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               c9 = 1;
               closure_136_3 = tmp33;
@@ -289,12 +301,12 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_widgets/useConjureServerWidgetOffers.tsx");
 
 export default function useConjureServerWidgetOffers() {
-  items = [GuildStore, stateFromStores2(stateFromStores4[10]).ApexExperimentStore];
-  const stateFromStores = stateFromStores2(stateFromStores4[9]).useStateFromStores(items, () => stateFromStores2(stateFromStores4[11]).hasConjureExperimentGuild(GuildStore.getGuildsArray(), "useConjureServerWidgetOffers"));
+  items = [GuildStore, stateFromStores2(stateFromStores4[12]).ApexExperimentStore];
+  const stateFromStores = stateFromStores2(stateFromStores4[11]).useStateFromStores(items, () => stateFromStores2(stateFromStores4[13]).hasConjureExperimentGuild(GuildStore.getGuildsArray(), "useConjureServerWidgetOffers"));
   closure_129_0 = stateFromStores;
-  let obj = stateFromStores2(stateFromStores4[9]);
+  let obj = stateFromStores2(stateFromStores4[11]);
   let items1 = [ConjureServerWidgetStore];
-  const stateFromStores1 = stateFromStores2(stateFromStores4[9]).useStateFromStores(items1, () => ConjureServerWidgetStore.getFetchState());
+  const stateFromStores1 = stateFromStores2(stateFromStores4[11]).useStateFromStores(items1, () => ConjureServerWidgetStore.getFetchState());
   closure_129_1 = stateFromStores1;
   const items2 = [stateFromStores, stateFromStores1];
   const effect = noop.useEffect(() => {
@@ -310,20 +322,20 @@ export default function useConjureServerWidgetOffers() {
           pending = closure_9.pending;
         }
         if (!pending) {
-          closure_9.fail(() => stateFromStores2(stateFromStores4[12]).fetchConjureServerProfileWidgets());
+          closure_9.fail(() => stateFromStores2(stateFromStores4[14]).fetchConjureServerProfileWidgets());
         }
       }
     }
   }, items2);
-  const obj2 = stateFromStores2(stateFromStores4[9]);
+  const obj2 = stateFromStores2(stateFromStores4[11]);
   const items3 = [ConjureServerWidgetStore];
-  stateFromStores2 = stateFromStores2(stateFromStores4[9]).useStateFromStores(items3, () => ConjureServerWidgetStore.getProjects());
+  stateFromStores2 = stateFromStores2(stateFromStores4[11]).useStateFromStores(items3, () => ConjureServerWidgetStore.getProjects());
   const items4 = [stateFromStores2];
   const effect1 = noop.useEffect(() => {
     c0 = false;
     (function loadWidgetConfigs() {
       const self = this;
-      const apply = closure_1_10.apply;
+      const apply = closure_1_11.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
@@ -335,66 +347,53 @@ export default function useConjureServerWidgetOffers() {
       c0 = true;
     };
   }, items4);
-  const obj4 = stateFromStores2(stateFromStores4[9]);
+  const obj4 = stateFromStores2(stateFromStores4[11]);
   const items5 = [UserStore];
-  const stateFromStores3 = stateFromStores2(stateFromStores4[9]).useStateFromStores(items5, () => currentUser.getCurrentUser());
+  const stateFromStores3 = stateFromStores2(stateFromStores4[11]).useStateFromStores(items5, () => currentUser.getCurrentUser());
   let id;
-  const obj5 = stateFromStores2(stateFromStores4[9]);
+  const obj5 = stateFromStores2(stateFromStores4[11]);
   if (stateFromStores3 != null) {
     id = stateFromStores3.id;
   }
   const tmp10Result = require("useUserProfileWidgets")(id);
   importDefault = tmp10Result;
-  let tmp10 = require("useUserProfileWidgets");
+  const tmp10 = require("useUserProfileWidgets");
   const items6 = [ApplicationWidgetConfigStore];
-  stateFromStores4 = stateFromStores2(stateFromStores4[9]).useStateFromStores(items6, () => allConfigsByApplication.getAllConfigsByApplication());
-  const tmpResult = stateFromStores2(stateFromStores4[9]);
+  stateFromStores4 = stateFromStores2(stateFromStores4[11]).useStateFromStores(items6, () => allConfigsByApplication.getAllConfigsByApplication());
+  const tmpResult = stateFromStores2(stateFromStores4[11]);
   const items7 = [GuildStore];
-  const stateFromStores5 = stateFromStores2(stateFromStores4[9]).useStateFromStores(items7, () => GuildStore.getGuilds());
+  const stateFromStores5 = stateFromStores2(stateFromStores4[11]).useStateFromStores(items7, () => GuildStore.getGuilds());
   const items8 = [stateFromStores2, stateFromStores4, stateFromStores5, tmp10Result];
   return noop.useMemo(() => {
-    const found = closure_1.filter((item) => item instanceof stateFromStores2(7846).ApplicationWidget);
+    const found = closure_1.filter((item) => item instanceof stateFromStores2(stateFromStores4[16]).ApplicationWidget);
     const map = new Map();
     const iter = stateFromStores2[Symbol.iterator]();
-    const nextResult = iter.next();
+    set = new Set(found.map((applicationId) => applicationId.applicationId));
     while (iter !== undefined) {
-      application_id = nextResult.application_id;
-      let tmp3 = application_id;
-      let guild_id = nextResult.guild_id;
-      let arr2 = stateFromStores4[application_id];
-      let found1;
-      if (arr2 != null) {
-        found1 = arr2.find((status) => status.status === stateFromStores2(15852).ApplicationWidgetConfigStatus.PUBLISHED);
+      ({ application_id, guild_id } = nextResult);
+      let tmp4 = null != guild_id;
+      if (tmp4) {
+        tmp4 = null != stateFromStores5[guild_id];
       }
-      let tmp6 = found1;
-      let result = null != guild_id;
-      if (result) {
-        result = null != stateFromStores5[guild_id];
+      if (tmp4) {
+        tmp4 = !set.has(application_id);
       }
-      if (result) {
-        result = !set.has(tmp3);
+      if (tmp4) {
+        tmp4 = hasOfferableWidgetConfig(stateFromStores4[application_id]);
       }
-      if (result) {
-        result = null != tmp6;
-      }
-      if (result) {
-        let obj3 = useAddableWidgets;
-        result = obj3.hasAddableApplicationWidgetSurfaces(tmp6);
-      }
-      if (result) {
+      if (tmp4) {
         let items1 = map.get(guild_id);
         if (items1 == null) {
           items1 = [];
         }
         items = [];
         let arraySpreadResult = HermesBuiltin.arraySpread(items1, 0);
-        let obj = { applicationId: null };
-        obj.applicationId = tmp3;
-        let tmp23 = new.target;
-        let tmp24 = new.target;
+        let obj = { applicationId: application_id };
+        let tmp18 = new.target;
+        let tmp19 = new.target;
         let applicationWidget = new UserProfileApplicationWidgetTypes.ApplicationWidget(obj);
         items[arraySpreadResult] = applicationWidget;
-        let result1 = map.set(guild_id, items);
+        let result = map.set(guild_id, items);
       }
       continue;
     }
@@ -414,3 +413,4 @@ export default function useConjureServerWidgetOffers() {
     });
   }, items8);
 };
+export { hasOfferableWidgetConfig };

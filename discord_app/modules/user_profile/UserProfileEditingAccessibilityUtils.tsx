@@ -1,11 +1,11 @@
-// === Module 16568: UserProfileEditingAccessibilityUtils ===
+// === Module 16586: UserProfileEditingAccessibilityUtils ===
 
-// Module 16568 (UserProfileEditingAccessibilityUtils)
+// Module 16586 (UserProfileEditingAccessibilityUtils)
 import util from "util" /* 1113 */;
-import _modDef3373 from "module_3373" /* 3373 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7354 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10456 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16569 */;
+import _modDef3375 from "module_3375" /* 3375 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7359 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10465 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16587 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileEditingAccessibilityUtils.tsx");
@@ -19,7 +19,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     const intl4 = util.intl;
     let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[displayNameStyles.effectId];
     if (OpWJ3f == null) {
-      OpWJ3f = _modDef3373.OpWJ3f;
+      OpWJ3f = _modDef3375.OpWJ3f;
     }
     colors = displayNameStyles.colors;
     const stringResult = intl3.string(getDisplayNameStylesFontNameDefault(displayNameStyles.fontId));
@@ -30,16 +30,16 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     return intl.formatToPlainString(util.t.Igwax6, obj);
   }
 }
-export function getBannerAccessibleValue(bannerChange, currentProfileBanner) {
-  if (null !== bannerChange) {
-    if (undefined === bannerChange) {
+export function getBannerAccessibleValue(pendingBanner, currentProfileBanner) {
+  if (null !== pendingBanner) {
+    if (undefined === pendingBanner) {
       return description;
     }
-    if (undefined === bannerChange) {
+    if (undefined === pendingBanner) {
       const intl = util.intl;
       description = intl.string(util.t.keN7ib);
     } else {
-      description = bannerChange.description;
+      description = pendingBanner.description;
     }
   }
   const intl2 = util.intl;
@@ -96,6 +96,23 @@ export function getNameplateAccessibleValue(arg0) {
       const intl = util.intl;
       const t = util.t;
       intl.string(hasPendingSelection ? t.mo1Huz : t.s9kNKK);
+    }
+    return productName;
+  }
+  const intl2 = util.intl;
+  productName = intl2.string(util.t["3Xph0/"]);
+}
+export function getProfileEffectAccessibleValue(arg0) {
+  ({ productName, isPreviewingMainProfileFallback } = arg0);
+  ({ profileEffectPreview, hasPendingSelection } = arg0);
+  if (isPreviewingMainProfileFallback === undefined) {
+    isPreviewingMainProfileFallback = false;
+  }
+  if (null != profileEffectPreview) {
+    if (!isPreviewingMainProfileFallback) {
+      const intl = util.intl;
+      const t = util.t;
+      intl.string(hasPendingSelection ? t["1M4m8w"] : t["+Du7ua"]);
     }
     return productName;
   }

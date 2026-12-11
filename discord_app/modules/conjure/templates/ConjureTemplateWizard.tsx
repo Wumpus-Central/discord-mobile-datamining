@@ -1,16 +1,16 @@
-// === Module 19433: ConjureTemplateWizard ===
+// === Module 19463: ConjureTemplateWizard ===
 
-// Module 19433 (ConjureTemplateWizard)
+// Module 19463 (ConjureTemplateWizard)
 import util from "util" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import ConjureUtils from "ConjureUtils" /* 7731 */;
-import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19434 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureUtils from "ConjureUtils" /* 7736 */;
+import conjureTemplateIntakeRequests from "conjureTemplateIntakeRequests" /* 19464 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
 function conjureTemplateStartMessage(templateName) {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4379["/qSx7+"], { templateName, locale: util.intl.currentLocale });
+  return intl.formatToPlainString(_modDef4381["/qSx7+"], { templateName, locale: util.intl.currentLocale });
 }
 let closure_7 = async function _startConjureTemplateWizard(arg0, arg1) {
   closure_0 = arg0;
@@ -28,7 +28,7 @@ let closure_7 = async function _startConjureTemplateWizard(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -75,7 +75,7 @@ let closure_7 = async function _startConjureTemplateWizard(arg0, arg1) {
     }
   })();
 };
-const ConjureConnectionStore = fn(7853);
+const ConjureConnectionStore = fn(7858);
 ({ prepareTemplate: closure_4, sendUserMessage: hasOwnProperty } = ConjureConnectionStore);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/templates/ConjureTemplateWizard.tsx");
@@ -196,9 +196,9 @@ export function conjureWizardServerCopy(stateFromStores1) {
   if (server == null) {
     const obj = { title: null, hint: null };
     const intl = util.intl;
-    obj.title = intl.string(_modDef4379.vcxYIA);
+    obj.title = intl.string(_modDef4381.vcxYIA);
     const intl2 = util.intl;
-    obj.hint = intl2.string(_modDef4379.auUHPZ);
+    obj.hint = intl2.string(_modDef4381.auUHPZ);
     server = obj;
   }
   return server;

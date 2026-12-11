@@ -1,11 +1,11 @@
-// === Module 20777: GuildSettingsRoleSubscriptionsEmpty ===
+// === Module 20808: GuildSettingsRoleSubscriptionsEmpty ===
 
-// Module 20777 (GuildSettingsRoleSubscriptionsEmpty)
+// Module 20808 (GuildSettingsRoleSubscriptionsEmpty)
 import useNavigation from "useNavigation" /* 1506 */;
-import PlaceholderDefault from "Placeholder" /* 20779 */;
-import GuildSettingsRoleSubscriptionWelcomeViewDefault from "GuildSettingsRoleSubscriptionWelcomeView" /* 20780 */;
+import PlaceholderDefault from "Placeholder" /* 20810 */;
+import GuildSettingsRoleSubscriptionWelcomeViewDefault from "GuildSettingsRoleSubscriptionWelcomeView" /* 20811 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildStore from "GuildStore" /* 5113 */;
 
 require = fn;
 function GuildSettingsRoleSubscriptionsEmptyContent(guild) {

@@ -1,19 +1,19 @@
-// === Module 19158: ConjureChatHeader ===
+// === Module 19184: ConjureChatHeader ===
 
-// Module 19158 (ConjureChatHeader)
+// Module 19184 (ConjureChatHeader)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9075 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9089 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9086 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9100 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: c3, View: closure_4 } = get_ActivityIndicator);
-const MIN_HEADER_HEIGHT = fn(9074).MIN_HEADER_HEIGHT;
+const MIN_HEADER_HEIGHT = fn(9085).MIN_HEADER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_8 = createStyles.createStyles((paddingTop) => {
   const obj = { header: { flexDirection: "row", alignItems: "center", flexShrink: 0, paddingTop, minHeight: paddingTop + MIN_HEADER_HEIGHT, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, title: null, actions: null, border: null };
   const obj2 = { flexDirection: "row", alignItems: "center", flexShrink: 0, paddingTop, minHeight: paddingTop + MIN_HEADER_HEIGHT, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };

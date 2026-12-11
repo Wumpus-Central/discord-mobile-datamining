@@ -1,14 +1,14 @@
-// === Module 18625: useFavoritesGuildUnreads ===
+// === Module 18647: useFavoritesGuildUnreads ===
 
-// Module 18625 (useFavoritesGuildUnreads)
+// Module 18647 (useFavoritesGuildUnreads)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6161 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5172 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9076 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import ReadStateStore from "ReadStateStore" /* 5430 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import ReadStateStore from "ReadStateStore" /* 5434 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 
 const require = globalThis.__r;
 

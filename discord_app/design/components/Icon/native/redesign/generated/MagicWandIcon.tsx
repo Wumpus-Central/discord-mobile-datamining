@@ -1,9 +1,9 @@
-// === Module 10864: MagicWandIcon ===
+// === Module 10875: MagicWandIcon ===
 
-// Module 10864 (MagicWandIcon)
+// Module 10875 (MagicWandIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod10865 from "module_10865" /* 10865 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod10876 from "module_10876" /* 10876 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MagicWandIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10865, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10876, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

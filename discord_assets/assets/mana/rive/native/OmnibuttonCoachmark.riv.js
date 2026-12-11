@@ -1,6 +1,6 @@
-// === Module 5391: ? ===
+// === Module 5395: ? ===
 
-// Module 5391
+// Module 5395
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/OmnibuttonCoachmark.riv.js");

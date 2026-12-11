@@ -1,9 +1,9 @@
-// === Module 19429: ConjureTemplates ===
+// === Module 19459: ConjureTemplates ===
 
-// Module 19429 (ConjureTemplates)
+// Module 19459 (ConjureTemplates)
 import util from "util" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7853 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -13,29 +13,29 @@ export const CONJURE_TEMPLATE_IDS = ["moderation-bot", "feature-showcase", "rust
 export function conjureTemplates() {
   const obj = { id: "moderation-bot", name: null, description: null, wizard: true };
   const intl = util.intl;
-  obj.name = intl.string(_modDef4379.lGLnE8);
+  obj.name = intl.string(_modDef4381.lGLnE8);
   const intl2 = util.intl;
-  obj.description = intl2.string(_modDef4379["pAC6k/"]);
+  obj.description = intl2.string(_modDef4381["pAC6k/"]);
   items = [obj, , ];
   const obj2 = { id: "feature-showcase", name: null, description: null };
   const intl3 = util.intl;
-  obj2.name = intl3.string(_modDef4379.uJKQTs);
+  obj2.name = intl3.string(_modDef4381.uJKQTs);
   const intl4 = util.intl;
-  obj2.description = intl4.string(_modDef4379["+dKy/B"]);
+  obj2.description = intl4.string(_modDef4381["+dKy/B"]);
   items[1] = obj2;
   const obj3 = { id: "rust-sphere", name: null, description: null };
   const intl5 = util.intl;
-  obj3.name = intl5.string(_modDef4379.iF5Oru);
+  obj3.name = intl5.string(_modDef4381.iF5Oru);
   const intl6 = util.intl;
-  obj3.description = intl6.string(_modDef4379.NbDDO6);
+  obj3.description = intl6.string(_modDef4381.NbDDO6);
   items[2] = obj3;
   return items;
 }
 export function templateImportMessage(templateName) {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4379["0PQip6"], { templateName });
+  return intl.formatToPlainString(_modDef4381["0PQip6"], { templateName });
 }
 export function startConjureTemplateProject(arg0, templateName) {
   const intl = util.intl;
-  sendUserMessage(arg0, intl.formatToPlainString(_modDef4379["0PQip6"], { templateName: templateName.name }), undefined, { templateId: templateName.id });
+  sendUserMessage(arg0, intl.formatToPlainString(_modDef4381["0PQip6"], { templateName: templateName.name }), undefined, { templateId: templateName.id });
 }

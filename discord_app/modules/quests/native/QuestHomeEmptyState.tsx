@@ -1,15 +1,15 @@
-// === Module 17106: QuestHomeEmptyState ===
+// === Module 17127: QuestHomeEmptyState ===
 
-// Module 17106 (QuestHomeEmptyState)
+// Module 17127 (QuestHomeEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useChatLayoutDefault from "useChatLayout" /* 5416 */;
-import useToken from "useToken" /* 5750 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import LinearGradientDefault from "LinearGradient" /* 5786 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7619 */;
-import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17107 */;
+import useChatLayoutDefault from "useChatLayout" /* 5420 */;
+import useToken from "useToken" /* 5753 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
+import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17128 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ get_ActivityIndicator = fn(17);
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { flex: 1 }, emptyStateContainer: { justifyContent: "center", alignItems: "center", flex: 1 }, emptyStateContentContainer: { paddingHorizontal: nativeDefault.space.PX_32 }, emptyStateContentContainerScreenCentered: { top: -55 }, emptyStateContentTitle: { textAlign: "center" }, emptyStateContentDescription: { textAlign: "center", marginTop: 4 }, emptyImage: { flex: 1, width: "100%", aspectRatio: 1.6375545851528384, minWidth: "100%", position: "absolute", bottom: 0 }, backgroundImage: null, gradient: null, actionWrapper: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

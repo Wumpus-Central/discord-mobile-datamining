@@ -1,17 +1,17 @@
-// === Module 14818: ProductDetailsActionSheetInfo ===
+// === Module 14835: ProductDetailsActionSheetInfo ===
 
-// Module 14818 (ProductDetailsActionSheetInfo)
+// Module 14835 (ProductDetailsActionSheetInfo)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8353 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8855 */;
-import useProductDescription from "useProductDescription" /* 14819 */;
-import InlinePriceTagDefault from "InlinePriceTag" /* 14820 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8358 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8866 */;
+import useProductDescription from "useProductDescription" /* 14836 */;
+import InlinePriceTagDefault from "InlinePriceTag" /* 14837 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 function ProductNameAndDescription(product) {

@@ -1,10 +1,10 @@
-// === Module 21058: ToggleDeafen ===
+// === Module 21090: ToggleDeafen ===
 
-// Module 21058 (ToggleDeafen)
-import VoiceActionUtils from "VoiceActionUtils" /* 13417 */;
-import useDeafStates from "useDeafStates" /* 14497 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21055 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+// Module 21090 (ToggleDeafen)
+import VoiceActionUtils from "VoiceActionUtils" /* 13434 */;
+import useDeafStates from "useDeafStates" /* 14514 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 
 require = fn;
 const size = fn(2);

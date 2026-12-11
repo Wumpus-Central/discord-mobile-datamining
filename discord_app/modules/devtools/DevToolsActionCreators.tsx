@@ -1,8 +1,8 @@
-// === Module 17714: DevToolsActionCreators ===
+// === Module 17735: DevToolsActionCreators ===
 
-// Module 17714 (DevToolsActionCreators)
+// Module 17735 (DevToolsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9725 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9736 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/devtools/DevToolsActionCreators.tsx");

@@ -1,29 +1,29 @@
-// === Module 10464: NativeGiftContext ===
+// === Module 10473: NativeGiftContext ===
 
-// Module 10464 (NativeGiftContext)
+// Module 10473 (NativeGiftContext)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import BillingUtils from "BillingUtils" /* 5050 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
-import ContextUtilsDefault from "ContextUtils" /* 6032 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10276 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10484 */;
+import BillingUtils from "BillingUtils" /* 5054 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import ContextUtilsDefault from "ContextUtils" /* 6035 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10285 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10493 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8890 */;
-import PromotionsStore from "PromotionsStore" /* 9618 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 10465 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8901 */;
+import PromotionsStore from "PromotionsStore" /* 9629 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 10474 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-fn(6038).GPlayBillingResult;
+fn(6041).GPlayBillingResult;
 const PremiumConstants = fn(1391);
 ({ PremiumTypes: closure_12, SubscriptionIntervalTypes: map1, SubscriptionPlanInfo: closure_14 } = PremiumConstants);
 const PaymentGateways = fn(1082).PaymentGateways;
@@ -274,7 +274,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
     closure_130_10 = tmp5;
     closure_130_11 = tmp9;
     closure_130_12 = tmp26;
-    let obj6 = { orderId: "Array", planId: null, planSelection: "v1", giftInfo: "3.112.1" };
+    let obj6 = { orderId: "Array", planId: "format", planSelection: "default", giftInfo: "app" };
     let obj7 = { premiumType, planInterval: first1 };
     obj6.planSelection = obj7;
     closure_130_13 = obj.useRef(obj6);
@@ -375,7 +375,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } else {
                       try {
@@ -450,7 +450,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               } else {
                                 revision = closure_128_0.revision;
                                 v0(closure_128_0);
@@ -470,7 +470,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               }
                             }
                           } else if (arg0 === 1) {
@@ -494,7 +494,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                           v0 = 0;
                         }
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       } catch (tmp70) {
                         if (tmp4 === v0) {
                           c5 = tmp2;
@@ -516,7 +516,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } else {
                       try {
@@ -591,7 +591,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               } else {
                                 revision = closure_128_0.revision;
                                 v0(closure_128_0);
@@ -611,7 +611,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               }
                             }
                           } else if (arg0 === 1) {
@@ -635,7 +635,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                           v0 = 0;
                         }
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       } catch (tmp70) {
                         if (tmp4 === v0) {
                           c5 = tmp2;
@@ -659,7 +659,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } else {
                       try {
@@ -734,7 +734,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               } else {
                                 revision = closure_128_0.revision;
                                 v0(closure_128_0);
@@ -754,7 +754,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                               if (ref.current.orderId !== closure_129_6) {
                                 v0 = 0;
                                 c5 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               }
                             }
                           } else if (arg0 === 1) {
@@ -778,7 +778,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                           v0 = 0;
                         }
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       } catch (tmp70) {
                         if (tmp4 === v0) {
                           c5 = tmp2;
@@ -862,7 +862,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -957,10 +957,10 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
         obj7.title = intl.string(closure_0(1113).t.R0RpRX);
         const intl2 = closure_0(1113).intl;
         obj7.body = intl2.string(closure_0(1113).t.CKsXk3);
-        tmp3(5667).show(obj7);
+        tmp3(5670).show(obj7);
         closure_129_2();
         c4 = 3;
-        tmp3(5667);
+        tmp3(5670);
       } else if (arg0 === 1) {
         c4 = 3;
         throw value;
@@ -981,7 +981,7 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1104,21 +1104,21 @@ export function NativeGiftContextProvider(basePurchaseAnalytics) {
                             closure_1 = closure_1_29;
                             c6 = 2;
                             c7 = 1;
-                            return { value: closure_2_0(6033).cancelOrderSigning(closure_2_1), done: false };
+                            return { value: closure_2_0(6036).cancelOrderSigning(closure_2_1), done: false };
                           }
                         }
                       }
                       closure_2_1(572);
                     }
-                    yield "JSON";
+                    yield "IconComponent";
                     if (1 === tmp7) {
                       c4 = 0;
                       closure_130_0 = closure_5;
                       const obj8 = { tags: { source: "NativeGiftContext_cancelOrderSigning" }, extra: null };
                       obj8.extra = { skuId, orderId: closure_131_1 };
-                      const result = closure_2_0(5050).captureBillingException(closure_130_0, obj8);
+                      const result = closure_2_0(5054).captureBillingException(closure_130_0, obj8);
                       logger.error("Failed to cancel order signing", { error: closure_130_0, skuId, orderId: closure_131_1 });
-                      closure_2_0(5050);
+                      closure_2_0(5054);
                     } else if (arg0 === 1) {
                       c7 = 3;
                       throw value;

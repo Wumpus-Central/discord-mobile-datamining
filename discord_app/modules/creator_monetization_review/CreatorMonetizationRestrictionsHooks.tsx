@@ -1,16 +1,16 @@
-// === Module 7736: CreatorMonetizationRestrictionsHooks ===
+// === Module 7741: CreatorMonetizationRestrictionsHooks ===
 
-// Module 7736 (CreatorMonetizationRestrictionsHooks)
-import useUnmountAbortSignalDefault from "useUnmountAbortSignal" /* 7737 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7738 */;
+// Module 7741 (CreatorMonetizationRestrictionsHooks)
+import useUnmountAbortSignalDefault from "useUnmountAbortSignal" /* 7742 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7743 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5163 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5113 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const FetchState = fn(5163).FetchState;
+const FetchState = fn(5167).FetchState;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_8, GuildFeatures: closure_9 } = Constants);
 const size = fn(2);
@@ -95,8 +95,8 @@ export function useShouldHideGuildPurchaseEntryPoints(id2) {
     }
     let result = flag;
   } else {
-    result = tmp(5162).isRestrictedFromShowingGuildPurchaseEntryPoints(stateFromStoresArray);
-    const tmpResult4 = tmp(5162);
+    result = tmp(5166).isRestrictedFromShowingGuildPurchaseEntryPoints(stateFromStoresArray);
+    const tmpResult4 = tmp(5166);
   }
   const tmpResult3 = require("initialize");
 }
@@ -162,8 +162,8 @@ export function useShouldRestrictUpdatingCreatorMonetizationSettings(guildId) {
     }
     let result = flag;
   } else {
-    result = tmp(5162).isRestrictedFromUpdatingCreatorMonetizationSettings(stateFromStoresArray);
-    const tmpResult4 = tmp(5162);
+    result = tmp(5166).isRestrictedFromUpdatingCreatorMonetizationSettings(stateFromStoresArray);
+    const tmpResult4 = tmp(5166);
   }
   if (stateFromStores != null) {
     const features2 = stateFromStores.features;

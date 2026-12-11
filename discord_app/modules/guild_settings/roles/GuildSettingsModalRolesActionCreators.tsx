@@ -1,6 +1,6 @@
-// === Module 20686: GuildSettingsModalRolesActionCreators ===
+// === Module 20717: GuildSettingsModalRolesActionCreators ===
 
-// Module 20686 (GuildSettingsModalRolesActionCreators)
+// Module 20717 (GuildSettingsModalRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -18,7 +18,7 @@ function updateGuildRole() {
 let closure_6 = async function _updateGuildRole() {
   closure_2 = tmp2;
   ({ guildId: closure_130_0, roleId: closure_130_1, name: closure_130_2, permissions: closure_130_3, color: closure_130_4, hoist: closure_130_5, mentionable: closure_130_6 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_131_0(closure_131_2[2]).HTTP;
   const request = { url: closure_131_4.GUILD_ROLE(closure_130_0, closure_130_1), body: null, oldFormErrors: true, rejectWithError: null };
   const obj6 = { name: closure_130_2, permissions: closure_130_3, color: null, hoist: null, mentionable: null };

@@ -1,10 +1,10 @@
-// === Module 9945: fetchShelf ===
+// === Module 9956: fetchShelf ===
 
-// Module 9945 (fetchShelf)
+// Module 9956 (fetchShelf)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
 
 const require = fn;
 function handleFetchDone(arg0, fn, guildId) {
@@ -25,7 +25,7 @@ let closure_9 = async function _fetchShelf(arg0) {
     force = false;
   }
   closure_132_1 = force;
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp7) {
     if (arg0 === 1) {
       c9 = 3;

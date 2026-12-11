@@ -1,8 +1,8 @@
-// === Module 13015: useCurrentEmbeddedApplication ===
+// === Module 13032: useCurrentEmbeddedApplication ===
 
-// Module 13015 (useCurrentEmbeddedApplication)
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7667 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13014 */;
+// Module 13032 (useCurrentEmbeddedApplication)
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7672 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13031 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 5904: AgeNoticeConstants ===
+// === Module 5907: AgeNoticeConstants ===
 
-// Module 5904 (AgeNoticeConstants)
+// Module 5907 (AgeNoticeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/AgeNoticeConstants.tsx");

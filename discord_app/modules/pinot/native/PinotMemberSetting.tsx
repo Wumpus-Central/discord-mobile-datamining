@@ -1,20 +1,20 @@
-// === Module 18071: PinotMemberSetting ===
+// === Module 18092: PinotMemberSetting ===
 
-// Module 18071 (PinotMemberSetting)
+// Module 18092 (PinotMemberSetting)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import _modDef3665 from "module_3665" /* 3665 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import InlineNotice from "InlineNotice" /* 8092 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import PinotExperiment from "PinotExperiment" /* 9215 */;
-import PinotMemberSettingState from "PinotMemberSettingState" /* 11776 */;
+import _modDef3667 from "module_3667" /* 3667 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import InlineNotice from "InlineNotice" /* 8097 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import PinotExperiment from "PinotExperiment" /* 9226 */;
+import PinotMemberSettingState from "PinotMemberSettingState" /* 11788 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import createStyles from "createStyles" /* 5242 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 function PinotMemberSettingFooter() {
@@ -24,14 +24,14 @@ function PinotMemberSettingFooter() {
   const obj3 = { style: tmp.footer, children: null };
   const obj4 = { variant: "body-xs/normal", color: "text-muted", children: null };
   const intl = util.intl;
-  obj4.children = intl.format(_modDef3665.V0EPTo, { learnMoreURL: articleURL });
+  obj4.children = intl.format(_modDef3667.V0EPTo, { learnMoreURL: articleURL });
   items = [timestampProducer(Text_Text.Text, obj4), ];
   let tmp8Result = null;
   if (obj.usePinotMemberSettingState().locked) {
     const obj5 = { type: "info", message: null, role: "none" };
     const intl2 = util.intl;
     const obj6 = { learnMoreURL: articleURL };
-    obj5.message = intl2.format(_modDef3665.Z9bKIJ, obj6);
+    obj5.message = intl2.format(_modDef3667.Z9bKIJ, obj6);
     tmp8Result = timestampProducer(InlineNotice.InlineNotice, obj5);
   }
   items[1] = tmp8Result;
@@ -48,7 +48,7 @@ let closure_9 = createStyles.createStyles(obj);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3665.M33rl6);
+    return intl.string(_modDef3667.M33rl6);
   },
   parent: MobileUserSettings.DATA_AND_PRIVACY,
   usePredicate() {

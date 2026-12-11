@@ -1,6 +1,6 @@
-// === Module 11135: emojis/EmojiActionCreators ===
+// === Module 11146: emojis/EmojiActionCreators ===
 
-// Module 11135 (emojis/EmojiActionCreators)
+// Module 11146 (emojis/EmojiActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

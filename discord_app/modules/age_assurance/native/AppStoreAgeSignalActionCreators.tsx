@@ -1,6 +1,6 @@
-// === Module 8229: AppStoreAgeSignalActionCreators ===
+// === Module 8234: AppStoreAgeSignalActionCreators ===
 
-// Module 8229 (AppStoreAgeSignalActionCreators)
+// Module 8234 (AppStoreAgeSignalActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -29,7 +29,7 @@ let closure_6 = async function _requestAgeSignalChallenge() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -85,7 +85,7 @@ let closure_6 = async function _requestAgeSignalChallenge() {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp12) {
         c4 = tmp;
@@ -121,7 +121,7 @@ let closure_8 = async function _submitAgeSignal() {
   }
   closure_134_3 = str;
   closure_134_4 = closure_4;
-  await "formatToPlainString";
+  await "format";
   function toSubmitOutcome(body) {
     let result;
     if (body != null) {

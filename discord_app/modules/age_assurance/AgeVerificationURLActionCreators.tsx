@@ -1,9 +1,9 @@
-// === Module 8033: AgeVerificationURLActionCreators ===
+// === Module 8038: AgeVerificationURLActionCreators ===
 
-// Module 8033 (AgeVerificationURLActionCreators)
+// Module 8038 (AgeVerificationURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8034 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8039 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -29,7 +29,7 @@ let closure_8 = async function _requestAgeVerification(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -51,7 +51,7 @@ let closure_8 = async function _requestAgeVerification(arg0) {
           ({ method: closure_129_0, classificationId: closure_129_1, vendor: closure_129_2 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -208,7 +208,7 @@ let closure_16 = async function _requestAgeVerificationV(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -276,7 +276,7 @@ function initiateSuspendedUserAgeVerification() {
 let closure_18 = async function _initiateSuspendedUserAgeVerification() {
   closure_1 = tmp2;
   ({ classificationId: closure_129_0, method: closure_129_1 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const suspendedUserToken = closure_130_4.getSuspendedUserToken();
   const HTTP = closure_130_0(closure_130_2[5]).HTTP;
   const request = { url: closure_130_6.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION, body: { token: suspendedUserToken, from_classification_id: closure_129_0, method: closure_129_1 }, rejectWithError: true, failImmediatelyWhenRateLimited: true };
@@ -297,7 +297,7 @@ let closure_19 = async function _registerIncodeInterview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -329,7 +329,7 @@ let closure_19 = async function _registerIncodeInterview() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp9) {
         c1 = tmp;
@@ -345,7 +345,7 @@ let closure_20 = async function _requestIncodeSessionBootstrap() {
     obj4 = {};
   }
   closure_129_0 = obj4;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_2[5]).HTTP;
   const request = { url: closure_130_6.CREATE_INCODE_SESSION, body: null, rejectWithError: true };
   if (null != closure_129_0.previousInterviewId) {
@@ -385,7 +385,7 @@ function fetchAgeVerificationMethodsSuspendedUser() {
   const request = { url: Endpoints.SAFETY_HUB_GET_SUSPENDED_AGE_VERIFICATION_METHODS, rejectWithError: true, body: { token: suspendedUserToken } };
   return HTTP.post(request);
 }
-const VerificationVendorName = fn(5894).VerificationVendorName;
+const VerificationVendorName = fn(5897).VerificationVendorName;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/AgeVerificationURLActionCreators.tsx");

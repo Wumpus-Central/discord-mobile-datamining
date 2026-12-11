@@ -1,6 +1,6 @@
-// === Module 8701: NotificationsInboxConstants ===
+// === Module 8712: NotificationsInboxConstants ===
 
-// Module 8701 (NotificationsInboxConstants)
+// Module 8712 (NotificationsInboxConstants)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
@@ -38,7 +38,7 @@ export function getNotificationsInboxGuild(arg0) {
     stringResult = intl.string(util.t.HcoRu0);
   }
   const obj = { id: NOTIFICATIONS_INBOX, name: stringResult, description: "", icon: "t", features: [] };
-  return tmp2(5101).fromGuildBasic(obj);
+  return tmp2(5105).fromGuildBasic(obj);
 }
 export const MessageCategory = obj;
 export const InboxFilters = obj2;

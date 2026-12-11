@@ -1,17 +1,17 @@
-// === Module 13912: CollectiblesShopGiftModal ===
+// === Module 13929: CollectiblesShopGiftModal ===
 
-// Module 13912 (CollectiblesShopGiftModal)
+// Module 13929 (CollectiblesShopGiftModal)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import Navigator from "Navigator" /* 7363 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8340 */;
-import generated_NoResults from "generated/NoResults" /* 11535 */;
-import openGiftModal from "openGiftModal" /* 13911 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 13914 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 13917 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
+import Navigator from "Navigator" /* 7368 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8345 */;
+import generated_NoResults from "generated/NoResults" /* 11547 */;
+import openGiftModal from "openGiftModal" /* 13928 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 13931 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 13934 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8341 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8346 */;
 
 require = fn;
 function CollectiblesShopGiftModalContent(product) {
@@ -115,18 +115,18 @@ export default function CollectiblesShopGiftModal(skuId) {
   let skuId1;
   ({ lockedRecipientUser, giftingOrigin } = skuId);
   const effect = noop.useEffect(() => {
-    const badge = skuId(8895).fetchBadge(skuId(8775).BadgeId.GIFTING);
+    const badge = skuId(8906).fetchBadge(skuId(8786).BadgeId.GIFTING);
   }, []);
   items = [CollectiblesCategoryStore];
   const items1 = [skuId];
   const stateFromStores = skuId(504).useStateFromStores(items, () => CollectiblesCategoryStore.getProduct(skuId), items1);
   const obj = skuId(504);
   const items2 = [];
-  const obj2 = skuId(9562);
+  const obj2 = skuId(9573);
   const obj3 = { needsCategory: false, seedCategoryStore: true, shouldFetchProduct: null == stateFromStores };
   const tmp5 = skuId1;
-  const tmp6 = skuId1(7661);
-  items2[HermesBuiltin.arraySpread(analyticsLocations, 0)] = skuId1(7688).COLLECTIBLES_MOBILE_GIFT_MODAL;
+  const tmp6 = skuId1(7666);
+  items2[HermesBuiltin.arraySpread(analyticsLocations, 0)] = skuId1(7693).COLLECTIBLES_MOBILE_GIFT_MODAL;
   skuId1 = undefined;
   if (stateFromStores != null) {
     skuId1 = stateFromStores.skuId;
@@ -143,8 +143,8 @@ export default function CollectiblesShopGiftModal(skuId) {
       const obj6 = { onDismiss: onGiftModalDismiss, title: null };
       const intl = tmp2(1113).intl;
       obj6.title = intl.string(tmp2(1113).t["JCFN/y"]);
-      tmp15Result = jsx(tmp5(10559), { onDismiss: onGiftModalDismiss, title: null });
-      const tmp5Result = tmp5(10559);
+      tmp15Result = jsx(tmp5(10568), { onDismiss: onGiftModalDismiss, title: null });
+      const tmp5Result = tmp5(10568);
     }
     tmp2Result = tmp2(2193);
   }

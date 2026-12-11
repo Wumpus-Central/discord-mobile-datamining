@@ -1,9 +1,9 @@
-// === Module 8572: FacebookNeutralIcon ===
+// === Module 8583: FacebookNeutralIcon ===
 
-// Module 8572 (FacebookNeutralIcon)
+// Module 8583 (FacebookNeutralIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod8573 from "module_8573" /* 8573 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod8584 from "module_8584" /* 8584 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function FacebookNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8573, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8584, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

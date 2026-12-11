@@ -1,14 +1,14 @@
-// === Module 10880: markUnread ===
+// === Module 10891: markUnread ===
 
-// Module 10880 (markUnread)
+// Module 10891 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8268 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8273 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5172 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import MessageStore from "MessageStore" /* 6165 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import MessageStore from "MessageStore" /* 6168 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -23,7 +23,7 @@ let closure_11 = async function _markUnread(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -89,7 +89,7 @@ let closure_11 = async function _markUnread(arg0) {
             const toArrayResult = messages.toArray();
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -125,7 +125,7 @@ function manualAck(arg0, arg1, mention_count) {
   const request = { url: Endpoints.MESSAGE_ACK(arg0, arg1), body: { manual: true, mention_count }, oldFormErrors: true, rejectWithError: true };
   return HTTP.post(request);
 }
-const shouldBadgeMessage = fn(5430).shouldBadgeMessage;
+const shouldBadgeMessage = fn(5434).shouldBadgeMessage;
 const Endpoints = fn(1071).Endpoints;
 let closure_10 = new LoggerDefault("markUnread");
 const size = fn(2);

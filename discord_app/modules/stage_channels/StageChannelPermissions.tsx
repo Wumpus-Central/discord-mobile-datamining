@@ -1,6 +1,6 @@
-// === Module 5095: StageChannelPermissions ===
+// === Module 5099: StageChannelPermissions ===
 
-// Module 5095 (StageChannelPermissions)
+// Module 5099 (StageChannelPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import "BigFlagUtils";

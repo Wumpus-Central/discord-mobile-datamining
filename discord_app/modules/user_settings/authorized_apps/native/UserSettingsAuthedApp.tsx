@@ -1,27 +1,27 @@
-// === Module 16976: UserSettingsAuthedApp ===
+// === Module 16997: UserSettingsAuthedApp ===
 
-// Module 16976 (UserSettingsAuthedApp)
+// Module 16997 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Link from "Link" /* 1507 */;
-import RootNavigationRef from "RootNavigationRef" /* 5414 */;
-import useAlertStore from "useAlertStore" /* 5681 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5972 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7355 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7359 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7610 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7615 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7669 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7970 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9899 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13596 */;
+import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import useAlertStore from "useAlertStore" /* 5684 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7360 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7615 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7620 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7674 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7975 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9910 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13613 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7603 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 
 require = fn;
@@ -55,11 +55,11 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ UserSettingsSections: closure_12, AnalyticsSections: map1, AnalyticsPages: closure_14 } = Constants);
-let closure_15 = fn(10668).ChannelDetailsNavigatorScreens;
-let closure_16 = fn(11732).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
+let closure_15 = fn(10677).ChannelDetailsNavigatorScreens;
+let closure_16 = fn(11744).BLOCK_CONFIRMATION_ACTION_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { paddingHorizontal: 16, paddingVertical: 24 }, section: { marginBottom: 24 }, header: { flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 12 }, appAboutDescription: { width: "100%" }, warningContainer: { marginTop: nativeDefault.space.PX_12, display: "flex", flexDirection: "row" }, warningIcon: null };
 let size = { width: 16, height: 16, marginRight: 8, color: nativeDefault.colors.TEXT_MUTED };
 obj2.warningIcon = size;

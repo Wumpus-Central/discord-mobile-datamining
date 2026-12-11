@@ -1,19 +1,19 @@
-// === Module 18511: MiniaturesSpotIllustration ===
+// === Module 18532: MiniaturesSpotIllustration ===
 
-// Module 18511 (MiniaturesSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6951 */;
-import _modDef18512 from "module_18512" /* 18512 */;
-import _modDef18513 from "module_18513" /* 18513 */;
-import _modDef18514 from "module_18514" /* 18514 */;
+// Module 18532 (MiniaturesSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6956 */;
+import _modDef18533 from "module_18533" /* 18533 */;
+import _modDef18534 from "module_18534" /* 18534 */;
+import _modDef18535 from "module_18535" /* 18535 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18512 }, 3: null };
-let obj2 = { uri: _modDef18512 };
-obj[2] = { uri: _modDef18513 };
-const obj3 = { uri: _modDef18513 };
-obj[3] = { uri: _modDef18514 };
+let obj = { 1: null, 2: { uri: _modDef18533 }, 3: null };
+let obj2 = { uri: _modDef18533 };
+obj[2] = { uri: _modDef18534 };
+const obj3 = { uri: _modDef18534 };
+obj[3] = { uri: _modDef18535 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MiniaturesSpotIllustration.native.tsx");
 

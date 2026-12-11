@@ -1,14 +1,14 @@
-// === Module 15900: UserProfileGameFriendsCard ===
+// === Module 15918: UserProfileGameFriendsCard ===
 
-// Module 15900 (UserProfileGameFriendsCard)
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7667 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13631 */;
+// Module 15918 (UserProfileGameFriendsCard)
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7672 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13648 */;
 import noop from "module_19" /* 19 */;
 
-const UserProfileCardDefault = tmp2(7712);
+const UserProfileCardDefault = tmp2(7717);
 const require = fn;
 let jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_4 = createStyles.createStyles({ card: { flexDirection: "column" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileGameFriendsCard.tsx");
@@ -66,7 +66,7 @@ export default function UserProfileGameFriendsCard(arg0) {
     const intl3 = tmp6(1113).intl;
     obj4.title = intl3.string(tmp6(1113).t["Uv/eTx"]);
     const obj5 = { variant: "body-md/normal", color: "text-default", children: formatResult };
-    obj4.children = jsx(tmp6(5759).Text, { variant: "body-md/normal", color: "text-default", children: formatResult });
+    obj4.children = jsx(tmp6(5762).Text, { variant: "body-md/normal", color: "text-default", children: formatResult });
     return jsx(UserProfileCardDefault, { style: null, title: null, children: null });
   }
   const arr = useGetOrFetchApplicationsDefault(applicationIds);

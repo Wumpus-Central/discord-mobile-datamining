@@ -1,9 +1,9 @@
-// === Module 14237: getInitialFocusedActivityLayout ===
+// === Module 14254: getInitialFocusedActivityLayout ===
 
-// Module 14237 (getInitialFocusedActivityLayout)
+// Module 14254 (getInitialFocusedActivityLayout)
 import EmbeddedActivityFocusedLayout from "EmbeddedActivityFocusedLayout" /* 2153 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5435 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8305 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5439 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
 import size from "module_2" /* 2 */;
 
 const FocusedActivityLayouts = ActivityPanelConstants.FocusedActivityLayouts;

@@ -1,8 +1,8 @@
-// === Module 12275: focusVoiceChannelActivity ===
+// === Module 12292: focusVoiceChannelActivity ===
 
-// Module 12275 (focusVoiceChannelActivity)
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5802 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
+// Module 12292 (focusVoiceChannelActivity)
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
 
 const ChannelLayouts = fn(1071).ChannelLayouts;
 const size = fn(2);

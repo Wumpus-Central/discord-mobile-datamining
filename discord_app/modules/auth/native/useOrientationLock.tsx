@@ -1,15 +1,15 @@
-// === Module 18228: useOrientationLock ===
+// === Module 18249: useOrientationLock ===
 
-// Module 18228 (useOrientationLock)
+// Module 18249 (useOrientationLock)
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import DeviceUtils from "DeviceUtils" /* 5195 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7319 */;
-import DeviceOrientation from "DeviceOrientation" /* 8967 */;
+import DeviceUtils from "DeviceUtils" /* 5199 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7324 */;
+import DeviceOrientation from "DeviceOrientation" /* 8978 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/auth/native/useOrientationLock.tsx");
+let result = size.fileFinishedImporting("modules/auth/native/useOrientationLock.tsx");
 
 export default function usePortraitOrientationOnly() {
   const tmp = useWideAuthViewDefault();
@@ -32,7 +32,7 @@ export default function usePortraitOrientationOnly() {
     }
     return () => {
       if (closure_0) {
-        closure_0(dependencyMap[4]).unlockOrientation({ unlockAfterRotatingToPreviousLock: false });
+        const result = closure_0(dependencyMap[4]).restoreDefaultOrientation();
         const obj = closure_0(dependencyMap[4]);
       }
     };

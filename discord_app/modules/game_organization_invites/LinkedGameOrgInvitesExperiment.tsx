@@ -1,6 +1,6 @@
-// === Module 8579: LinkedGameOrgInvitesExperiment ===
+// === Module 8590: LinkedGameOrgInvitesExperiment ===
 
-// Module 8579 (LinkedGameOrgInvitesExperiment)
+// Module 8590 (LinkedGameOrgInvitesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

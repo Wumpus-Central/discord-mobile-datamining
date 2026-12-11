@@ -1,12 +1,12 @@
-// === Module 9495: GameProfileSection ===
+// === Module 9506: GameProfileSection ===
 
-// Module 9495 (GameProfileSection)
+// Module 9506 (GameProfileSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7714 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9496 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7719 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9507 */;
 import noop from "module_19" /* 19 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -15,7 +15,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { gap: nativeDefault.space.PX_8 }, header: null, skeletonTitle: null };
 let obj3 = { gap: nativeDefault.space.PX_8 };
 obj2.header = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, minHeight: nativeDefault.space.PX_32, paddingHorizontal: nativeDefault.space.PX_8 };

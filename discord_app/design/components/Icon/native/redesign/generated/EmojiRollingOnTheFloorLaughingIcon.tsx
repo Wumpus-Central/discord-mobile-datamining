@@ -1,9 +1,9 @@
-// === Module 17529: EmojiRollingOnTheFloorLaughingIcon ===
+// === Module 17550: EmojiRollingOnTheFloorLaughingIcon ===
 
-// Module 17529 (EmojiRollingOnTheFloorLaughingIcon)
+// Module 17550 (EmojiRollingOnTheFloorLaughingIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod17530 from "module_17530" /* 17530 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod17551 from "module_17551" /* 17551 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function EmojiRollingOnTheFloorLaughingIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod17530, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod17551, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

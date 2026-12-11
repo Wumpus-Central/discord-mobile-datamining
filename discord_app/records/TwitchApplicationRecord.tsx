@@ -1,8 +1,8 @@
-// === Module 15693: TwitchApplicationRecord ===
+// === Module 15710: TwitchApplicationRecord ===
 
-// Module 15693 (TwitchApplicationRecord)
+// Module 15710 (TwitchApplicationRecord)
 import util from "util" /* 1113 */;
-import PlatformsDefault from "Platforms" /* 7472 */;
+import PlatformsDefault from "Platforms" /* 7477 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
 
 require = fn;

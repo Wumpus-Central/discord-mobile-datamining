@@ -1,10 +1,10 @@
-// === Module 17595: ChatEmojiEmoticonsSetting ===
+// === Module 17616: ChatEmojiEmoticonsSetting ===
 
-// Module 17595 (ChatEmojiEmoticonsSetting)
+// Module 17616 (ChatEmojiEmoticonsSetting)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

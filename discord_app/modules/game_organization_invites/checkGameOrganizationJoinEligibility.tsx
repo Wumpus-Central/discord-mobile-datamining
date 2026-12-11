@@ -1,12 +1,12 @@
-// === Module 12318: checkGameOrganizationJoinEligibility ===
+// === Module 12335: checkGameOrganizationJoinEligibility ===
 
-// Module 12318 (checkGameOrganizationJoinEligibility)
-import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12319 */;
+// Module 12335 (checkGameOrganizationJoinEligibility)
+import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12336 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11558 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12145 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11554 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11570 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12158 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11566 */;
 
 const require = fn;
 let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
@@ -20,7 +20,7 @@ let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -93,7 +93,7 @@ let closure_11 = async function _checkGameOrganizationJoinEligibility(arg0) {
     }
   }
 };
-const GameOrganizationInviteConstants = fn(11555);
+const GameOrganizationInviteConstants = fn(11567);
 ({ GameOrganizationCharacterMode: closure_8, GameOrganizationCantJoinReasons: closure_9, GameOrganizationInviteStates: closure_10 } = GameOrganizationInviteConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/checkGameOrganizationJoinEligibility.tsx");

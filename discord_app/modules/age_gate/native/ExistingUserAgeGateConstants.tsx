@@ -1,6 +1,6 @@
-// === Module 20231: ExistingUserAgeGateConstants ===
+// === Module 20262: ExistingUserAgeGateConstants ===
 
-// Module 20231 (ExistingUserAgeGateConstants)
+// Module 20262 (ExistingUserAgeGateConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_gate/native/ExistingUserAgeGateConstants.tsx");

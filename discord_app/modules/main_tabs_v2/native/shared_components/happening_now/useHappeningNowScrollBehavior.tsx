@@ -1,6 +1,6 @@
-// === Module 18306: useHappeningNowScrollBehavior ===
+// === Module 18327: useHappeningNowScrollBehavior ===
 
-// Module 18306 (useHappeningNowScrollBehavior)
+// Module 18327 (useHappeningNowScrollBehavior)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

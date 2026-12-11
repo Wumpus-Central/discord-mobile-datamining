@@ -1,17 +1,17 @@
-// === Module 17068: useBountiesModalVideoAnalytics ===
+// === Module 17089: useBountiesModalVideoAnalytics ===
 
-// Module 17068 (useBountiesModalVideoAnalytics)
-import MonitoringAgentDefault from "MonitoringAgent" /* 5995 */;
-import MetricEvents from "MetricEvents" /* 6000 */;
-import AdCreativeType from "AdCreativeType" /* 6110 */;
-import AnalyticsActions from "AnalyticsActions" /* 9724 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9888 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17058 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17070 */;
+// Module 17089 (useBountiesModalVideoAnalytics)
+import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
+import MetricEvents from "MetricEvents" /* 6003 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import AnalyticsActions from "AnalyticsActions" /* 9735 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9899 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17079 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17091 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5584 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -98,7 +98,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -120,7 +120,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               closure_129_3 = undefined;
               let impressionId;
               closure_129_5 = undefined;
-              VIDEO_MODAL_MOBILE = closure_0(6108).QuestContent.VIDEO_MODAL_MOBILE;
+              VIDEO_MODAL_MOBILE = closure_0(6111).QuestContent.VIDEO_MODAL_MOBILE;
               ({ bountyId: closure_129_2, sourceQuestContent: closure_129_3 } = ref.current);
               c4 = 1;
               const current = ref.current;
@@ -133,7 +133,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           } else if (1 === tmp8) {
             c4 = 0;
             closure_129_6 = closure_3;
-            const questLogger = closure_0(9693).getQuestLogger();
+            const questLogger = closure_0(9704).getQuestLogger();
             questLogger.warn("[EngagedView] failed to emit quest_content_engaged_viewed", closure_129_6);
             throw closure_129_6;
           } else if (arg0 === 1) {
@@ -146,11 +146,11 @@ export function useBountiesModalVideoAnalytics(bountyId) {
             return obj7;
           } else {
             closure_129_5 = value;
-            const obj8 = { adContentId: closure_129_2, adCreativeType: closure_0(6110).AdCreativeType.BOUNTY, event: constants.QUEST_CONTENT_ENGAGED_VIEWED, properties: null, sourceQuestContent: null };
+            const obj8 = { adContentId: closure_129_2, adCreativeType: closure_0(6113).AdCreativeType.BOUNTY, event: constants.QUEST_CONTENT_ENGAGED_VIEWED, properties: null, sourceQuestContent: null };
             const obj10 = {};
-            const obj9 = closure_0(9724);
-            const merged = Object.assign(closure_0(9735).getContentProperties(VIDEO_MODAL_MOBILE));
-            const merged1 = Object.assign(sourceQuestContent(9741)());
+            const obj9 = closure_0(9735);
+            const merged = Object.assign(closure_0(9746).getContentProperties(VIDEO_MODAL_MOBILE));
+            const merged1 = Object.assign(sourceQuestContent(9752)());
             obj10.impression_id = impressionId;
             obj10.video_watch_seconds = closure_129_0.video_watch_seconds;
             obj10.video_position_seconds = closure_129_0.video_position_seconds;
@@ -178,7 +178,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
             obj9.trackAdContentEvent(obj8);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp35) {
           closure_3 = tmp35;

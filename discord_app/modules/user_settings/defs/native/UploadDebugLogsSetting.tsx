@@ -1,9 +1,9 @@
-// === Module 17674: UploadDebugLogsSetting ===
+// === Module 17695: UploadDebugLogsSetting ===
 
-// Module 17674 (UploadDebugLogsSetting)
+// Module 17695 (UploadDebugLogsSetting)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DebugUploadManager from "DebugUploadManager" /* 10983 */;
+import DebugUploadManager from "DebugUploadManager" /* 10994 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -18,7 +18,7 @@ let closure_8 = async function _handleUploadDebugLogSettingPress() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -111,14 +111,14 @@ const DebugLogCategory = fn(1071).DebugLogCategory;
 const jsx = fn(21).jsx;
 const module_560 = fn(560);
 let closure_7 = module_560.create(() => ({ isDisabled: false, isUploading: false }));
-const SettingBuilders = fn(11856);
+const SettingBuilders = fn(11869);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.aY1OH2);
   },
   parent: null,
-  IconComponent: fn(5972).CircleInformationIcon,
+  IconComponent: fn(5975).CircleInformationIcon,
   onPress: function handleUploadDebugLogSettingPress() {
     const self = this;
     const apply = closure_8.apply;

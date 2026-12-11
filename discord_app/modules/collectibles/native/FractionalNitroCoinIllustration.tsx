@@ -1,8 +1,8 @@
-// === Module 9526: FractionalNitroCoinIllustration ===
+// === Module 9537: FractionalNitroCoinIllustration ===
 
-// Module 9526 (FractionalNitroCoinIllustration)
-import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9527 */;
-import NitroCoinStackSpotIllustration2 from "NitroCoinStackSpotIllustration" /* 9531 */;
+// Module 9537 (FractionalNitroCoinIllustration)
+import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9538 */;
+import NitroCoinStackSpotIllustration2 from "NitroCoinStackSpotIllustration" /* 9542 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

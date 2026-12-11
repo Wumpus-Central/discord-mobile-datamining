@@ -1,9 +1,9 @@
-// === Module 15346: NsfwGateGuildSettingsActionSheet ===
+// === Module 15361: NsfwGateGuildSettingsActionSheet ===
 
-// Module 15346 (NsfwGateGuildSettingsActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7615 */;
-import GuildActionSheetActions from "GuildActionSheetActions" /* 15348 */;
+// Module 15361 (NsfwGateGuildSettingsActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7620 */;
+import GuildActionSheetActions from "GuildActionSheetActions" /* 15363 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,8 +14,8 @@ const result = size.fileFinishedImporting("modules/age_gate/native/components/Ns
 
 export default function NsfwGateGuildSettingsActionSheet(guild) {
   guild = guild.guild;
-  const messageRequestPrivacyOption = guild(15347).useMessageRequestPrivacyOption({ guild });
-  const obj2 = { header: closure_3(guild(7646).BottomSheetTitleHeader, { title: guild.name }), children: null };
+  const messageRequestPrivacyOption = guild(15362).useMessageRequestPrivacyOption({ guild });
+  const obj2 = { header: closure_3(guild(7651).BottomSheetTitleHeader, { title: guild.name }), children: null };
   const obj4 = { hasIcons: false, children: null };
   const obj5 = { label: null, onPress: null };
   const intl = guild(1113).intl;
@@ -24,15 +24,15 @@ export default function NsfwGateGuildSettingsActionSheet(guild) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     NotificationSettingsModalActionCreatorsDefault.open(guild.id);
   };
-  items = [closure_3(guild(7705).ActionSheetRow, obj5), closure_3(guild(15348).RestrictedGuildPrivacyOption, { guild }), messageRequestPrivacyOption, ];
+  items = [closure_3(guild(7710).ActionSheetRow, obj5), closure_3(guild(15363).RestrictedGuildPrivacyOption, { guild }), messageRequestPrivacyOption, ];
   const obj6 = { variant: "danger", label: null, onPress: null };
   const intl2 = guild(1113).intl;
   obj6.label = intl2.string(guild(1113).t.J2TBi3);
   obj6.onPress = function onPress() {
     return GuildActionSheetActions.handleLeaveServer(guild);
   };
-  items[3] = closure_3(guild(7705).ActionSheetRow, obj6);
+  items[3] = closure_3(guild(7710).ActionSheetRow, obj6);
   obj4.children = items;
-  obj2.children = closure_4(guild(7705).ActionSheetRow.Group, obj4);
-  return closure_3(guild(7703).ActionSheet, obj2);
+  obj2.children = closure_4(guild(7710).ActionSheetRow.Group, obj4);
+  return closure_3(guild(7708).ActionSheet, obj2);
 };

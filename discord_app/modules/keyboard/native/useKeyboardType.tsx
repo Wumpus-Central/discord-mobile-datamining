@@ -1,6 +1,6 @@
-// === Module 5826: useKeyboardType ===
+// === Module 5829: useKeyboardType ===
 
-// Module 5826 (useKeyboardType)
+// Module 5829 (useKeyboardType)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
 import noop from "module_19" /* 19 */;

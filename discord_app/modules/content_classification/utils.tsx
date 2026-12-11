@@ -1,8 +1,8 @@
-// === Module 6831: utils ===
+// === Module 6836: utils ===
 
-// Module 6831 (utils)
-import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 6832 */;
-import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6834 */;
+// Module 6836 (utils)
+import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 6837 */;
+import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6839 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/content_classification/utils.tsx");

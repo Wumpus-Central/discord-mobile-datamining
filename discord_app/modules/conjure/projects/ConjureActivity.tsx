@@ -1,6 +1,6 @@
-// === Module 5424: ConjureActivity ===
+// === Module 5428: ConjureActivity ===
 
-// Module 5424 (ConjureActivity)
+// Module 5428 (ConjureActivity)
 import size from "module_2" /* 2 */;
 
 let closure_0 = { building: 0, done: 1, idle: 2 };
@@ -40,18 +40,6 @@ export function sortConjureProjects(items) {
       return localeCompareResult;
     }
   });
-}
-export function compareConjureProjectsByUpdatedAt(updated_at, updated_at2) {
-  let num = 1;
-  if (null != updated_at.updated_at) {
-    let num2 = -1;
-    if (null != updated_at2.updated_at) {
-      updated_at = updated_at2.updated_at;
-      num2 = updated_at.localeCompare(updated_at.updated_at);
-    }
-    num = num2;
-  }
-  return num;
 }
 export function conjureProjectGuildId(project) {
   let guild_id = project.guild_id;

@@ -1,10 +1,10 @@
-// === Module 8686: useAvatarColor ===
+// === Module 8697: useAvatarColor ===
 
-// Module 8686 (useAvatarColor)
+// Module 8697 (useAvatarColor)
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 
 const require = globalThis.__r;
 
@@ -23,7 +23,7 @@ let closure_9 = async function _maybeFetchColors(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -51,7 +51,7 @@ let closure_9 = async function _maybeFetchColors(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp8) {
       c1 = tmp;
       throw tmp8;
@@ -79,7 +79,7 @@ let closure_11 = async function _fetchColors(arg0) {
       obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -218,11 +218,11 @@ export default function useAvatarColor(uri, arg1) {
     if (dependencyMap != null) {
       mapped = dependencyMap.map((item) => {
         [tmp, tmp2, tmp3] = item;
-        const obj = flag(8351)({ r: tmp, g: tmp2, b: tmp3 });
-        ({ h, s, l } = flag(8351)({ r: tmp, g: tmp2, b: tmp3 }).toHsl());
+        const obj = flag(8356)({ r: tmp, g: tmp2, b: tmp3 });
+        ({ h, s, l } = flag(8356)({ r: tmp, g: tmp2, b: tmp3 }).toHsl());
         const obj2 = { h, s: s * stateFromStores, l };
-        const toHslResult = flag(8351)({ r: tmp, g: tmp2, b: tmp3 }).toHsl();
-        return flag(8351)({ h, s: s * stateFromStores, l }).toHexString();
+        const toHslResult = flag(8356)({ r: tmp, g: tmp2, b: tmp3 }).toHsl();
+        return flag(8356)({ h, s: s * stateFromStores, l }).toHexString();
       });
     }
     return mapped;
@@ -296,11 +296,11 @@ export function useAvatarColors(pendingAvatarSrc, PRIMARY_530, arg2) {
     if (dependencyMap != null) {
       mapped = dependencyMap.map((item) => {
         [tmp, tmp2, tmp3] = item;
-        const obj = flag(8351)({ r: tmp, g: tmp2, b: tmp3 });
-        ({ h, s, l } = flag(8351)({ r: tmp, g: tmp2, b: tmp3 }).toHsl());
+        const obj = flag(8356)({ r: tmp, g: tmp2, b: tmp3 });
+        ({ h, s, l } = flag(8356)({ r: tmp, g: tmp2, b: tmp3 }).toHsl());
         const obj2 = { h, s: s * stateFromStores, l };
-        const toHslResult = flag(8351)({ r: tmp, g: tmp2, b: tmp3 }).toHsl();
-        return flag(8351)({ h, s: s * stateFromStores, l }).toHexString();
+        const toHslResult = flag(8356)({ r: tmp, g: tmp2, b: tmp3 }).toHsl();
+        return flag(8356)({ h, s: s * stateFromStores, l }).toHexString();
       });
     }
     return mapped;

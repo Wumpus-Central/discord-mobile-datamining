@@ -1,29 +1,29 @@
-// === Module 9721: QuestActionCreators ===
+// === Module 9732: QuestActionCreators ===
 
-// Module 9721 (QuestActionCreators)
+// Module 9732 (QuestActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5911 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6069 */;
-import QuestTypes from "QuestTypes" /* 6106 */;
-import AdCreativeType from "AdCreativeType" /* 6110 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9702 */;
-import captureAdUserAction from "captureAdUserAction" /* 9723 */;
-import QuestDataUtils from "QuestDataUtils" /* 9729 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9824 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9825 */;
-import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9850 */;
-import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9851 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6072 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9713 */;
+import captureAdUserAction from "captureAdUserAction" /* 9734 */;
+import QuestDataUtils from "QuestDataUtils" /* 9740 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9835 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9836 */;
+import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9861 */;
+import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9862 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9719 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6095 */;
-import NetworkStore from "NetworkStore" /* 5584 */;
-import SortedGuildStore from "SortedGuildStore" /* 6094 */;
-import QuestStore from "QuestStore" /* 9685 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9687 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9730 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6098 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import QuestStore from "QuestStore" /* 9696 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9698 */;
 
 require = fn;
 let closure_19 = async function _manuallyStartConsoleQuest(arg0) {
@@ -37,7 +37,7 @@ let closure_19 = async function _manuallyStartConsoleQuest(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -65,7 +65,7 @@ let closure_19 = async function _manuallyStartConsoleQuest(arg0) {
           closure_131_4 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -174,7 +174,7 @@ let closure_20 = async function _manualStopConsoleQuest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -204,7 +204,7 @@ let closure_20 = async function _manualStopConsoleQuest(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp9) {
       c1 = tmp;
@@ -223,7 +223,7 @@ let closure_21 = async function _resetRecentQuestCompletions() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -253,7 +253,7 @@ let closure_21 = async function _resetRecentQuestCompletions() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp8) {
       c0 = tmp;
@@ -282,7 +282,7 @@ let closure_23 = async function _fetchCurrentQuests() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -343,8 +343,8 @@ let closure_23 = async function _fetchCurrentQuests() {
         } else if (arg0 !== 2) {
           closure_129_1 = value;
           quests2 = closure_129_1.body.quests;
-          const found = quests2.filter((item) => closure_1_0(9694).isQuestWithKnownConfigVersion(item));
-          closure_129_3 = found.map((item) => closure_1_0(9694).questWithUserStatusFromServer(item));
+          const found = quests2.filter((item) => closure_1_0(9705).isQuestWithKnownConfigVersion(item));
+          closure_129_3 = found.map((item) => closure_1_0(9705).questWithUserStatusFromServer(item));
           closure_129_4 = closure_129_1.body.quest_enrollment_blocked_until;
           closure_129_5 = closure_129_1.body.quest_access_suspended_until;
           closure_129_6 = closure_129_3.filter((userStatus) => {
@@ -370,7 +370,7 @@ let closure_23 = async function _fetchCurrentQuests() {
           obj10.data = obj11;
           closure_130_1(closure_130_2[17]).addBreadcrumb(obj10);
           const excluded_quests = closure_129_1.body.excluded_quests;
-          closure_129_13 = excluded_quests.map((item) => closure_1_0(9694).excludedQuestFromServer(item));
+          closure_129_13 = excluded_quests.map((item) => closure_1_0(9705).excludedQuestFromServer(item));
           const obj9 = closure_130_1(closure_130_2[17]);
           const obj13 = { type: "QUESTS_FETCH_CURRENT_QUESTS_SUCCESS", quests: closure_129_6, excludedQuests: closure_129_13, questEnrollmentBlockedUntil: closure_129_4, questAccessSuspendedUntil: closure_129_5 };
           closure_130_1(closure_130_2[13]).dispatch(obj13);
@@ -402,7 +402,7 @@ let closure_24 = async function _sendHeartbeat(arg0) {
   }
   closure_130_3 = terminal;
   ({ executablePath: closure_130_4, executableFingerprint: closure_130_5 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const request = { url: closure_131_16.QUESTS_HEARTBEAT(closure_130_0), body: { stream_key: closure_130_1, application_id: closure_130_2, terminal: closure_130_3, executable_path: closure_130_4, executable_fingerprint: closure_130_5 }, trackedActionData: null, rejectWithError: false };
   const obj8 = { event: closure_131_0(closure_131_2[19]).NetworkActionNames.QUEST_HEARTBEAT, properties: null };
   const obj9 = { quest_id: closure_130_0, application_id: closure_130_2, terminal: closure_130_3, is_overlay: false, stack_trace: null, is_playtime_eligible: true };
@@ -461,7 +461,7 @@ let closure_26 = async function _enrollInQuest(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -600,7 +600,7 @@ let closure_30 = async function _trackClaimQuestReward(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -681,7 +681,7 @@ let closure_31 = async function _performClaimQuestReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -785,7 +785,7 @@ let closure_32 = async function _fetchQuestRewardCode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -869,7 +869,7 @@ let closure_33 = async function _dismissQuestContent() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1009,7 +1009,7 @@ let closure_34 = async function _completeQuestPreview(arg0) {
     num7 = 1;
   }
   closure_130_1 = num7;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_131_0(closure_131_2[12]).HTTP;
   const request = { url: closure_131_16.QUESTS_PREVIEW_COMPLETE(closure_130_0), body: { percent: closure_130_1 }, rejectWithError: false };
   await HTTP.post(request);
@@ -1078,7 +1078,7 @@ let closure_36 = async function _resetQuestSeriesRewardPreviewStatus(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1110,7 +1110,7 @@ let closure_36 = async function _resetQuestSeriesRewardPreviewStatus(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp5) {
       c1 = tmp;
@@ -1160,7 +1160,7 @@ let closure_38 = async function _fetchClaimedQuests() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1236,7 +1236,7 @@ let closure_39 = async function _fetchQuestToDeliver(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1284,7 +1284,7 @@ let closure_39 = async function _fetchQuestToDeliver(arg0) {
           let deliveredAdCreativeId;
           c9 = 1;
           c10 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1640,7 +1640,7 @@ let closure_39 = async function _fetchQuestToDeliver(arg0) {
         }
         c8 = 0;
         c10 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp241) {
       closure_7 = tmp241;
@@ -1670,7 +1670,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1710,7 +1710,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
                 if (content != null) {
                   value = content.get(item);
                 }
-                return !closure_0(9729).earnedDecisionIsValid(value);
+                return !closure_0(9740).earnedDecisionIsValid(value);
               });
               closure_132_2 = found;
               if (0 !== found.length) {
@@ -1783,7 +1783,7 @@ let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
                 if (obj.isQuestWithKnownConfigVersion(tmp)) {
                   tmp2 = tmp;
                 }
-                obj = closure_0(9694);
+                obj = closure_0(9705);
               }
               items[1] = tmp2;
               return items;
@@ -1834,7 +1834,7 @@ let closure_41 = async function _updateVideoProgress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1877,7 +1877,7 @@ let closure_41 = async function _updateVideoProgress() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp6) {
         c3 = tmp;
@@ -1897,7 +1897,7 @@ let closure_42 = async function _fetchVideoTranscript(arg0) {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1924,7 +1924,7 @@ let closure_42 = async function _fetchVideoTranscript(arg0) {
           closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -2012,7 +2012,7 @@ let closure_44 = async function _fetchQuestPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -2092,7 +2092,7 @@ let closure_46 = async function _fetchQuestHomeHero() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -2128,14 +2128,14 @@ let closure_46 = async function _fetchQuestHomeHero() {
                   AdDecisionUtils;
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 const lastFetchedQuestHomeHero = fetchingAdToDeliverByPlacement.getLastFetchedQuestHomeHero();
                 if (null != lastFetchedQuestHomeHero) {
                   const _Date2 = Date;
                   if (Date.now() - lastFetchedQuestHomeHero <= closure_2_45) {
                     c7 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 }
               }
@@ -2353,7 +2353,7 @@ let closure_47 = async function _fetchQuestHomeHeroPreview(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -2523,7 +2523,7 @@ let closure_47 = async function _fetchQuestHomeHeroPreview(arg0) {
         closure_132_1(closure_132_2[13]).dispatch(obj12);
         c6 = 0;
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp74) {
       closure_5 = tmp74;
@@ -2580,7 +2580,7 @@ let closure_51 = async function _trackClaimQuestSeriesReward(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -2662,7 +2662,7 @@ let closure_52 = async function _performClaimQuestSeriesReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -2780,14 +2780,14 @@ let closure_52 = async function _performClaimQuestSeriesReward() {
     }
   })();
 };
-const getVisibleGuildIdsMethod = fn(9722).getVisibleGuildIdsMethod;
-const FetchStatus = fn(9687).FetchStatus;
-const QuestConstants = fn(6103);
+const getVisibleGuildIdsMethod = fn(9733).getVisibleGuildIdsMethod;
+const FetchStatus = fn(9698).FetchStatus;
+const QuestConstants = fn(6106);
 ({ EMPTY_AD_DECISION_DATA: closure_12, ORBS_INTRO_QUEST_ID: map1, QuestsExperimentLocations: closure_14 } = QuestConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, Endpoints: closure_16 } = Constants);
 let closure_17 = new LoggerDefault("QuestActionCreators");
-let items = [fn(6106).QuestContent.QUEST_BAR, fn(6106).QuestContent.QUEST_BAR_V2, fn(6106).QuestContent.QUEST_BAR_MOBILE];
+let items = [fn(6109).QuestContent.QUEST_BAR, fn(6109).QuestContent.QUEST_BAR_V2, fn(6109).QuestContent.QUEST_BAR_MOBILE];
 const set = new Set(items);
 const QuestEnrollmentResultType = { SUCCESS: "success", UNKNOWN_ERROR: "unknown_error", PREVIOUS_IN_FLIGHT_REQUEST: "previous_in_flight_request" };
 let map = new Map();
@@ -2958,7 +2958,7 @@ export function fetchQuestToDeliver() {
   }
   return applyArgumentsResult;
 }
-export const clearQuestAdDecision = fn(9854).clearQuestAdDecision;
+export const clearQuestAdDecision = fn(9865).clearQuestAdDecision;
 export function fetchEarnedQuestToDeliver() {
   const self = this;
   const apply = closure_40.apply;

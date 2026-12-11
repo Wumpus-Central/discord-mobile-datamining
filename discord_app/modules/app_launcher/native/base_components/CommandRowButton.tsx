@@ -1,11 +1,11 @@
-// === Module 13068: CommandRowButton ===
+// === Module 13085: CommandRowButton ===
 
-// Module 13068 (CommandRowButton)
+// Module 13085 (CommandRowButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import SendMessageIcon from "SendMessageIcon" /* 5966 */;
-import TableRowArrow from "TableRowArrow" /* 6864 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import SendMessageIcon from "SendMessageIcon" /* 5969 */;
+import TableRowArrow from "TableRowArrow" /* 6869 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -58,7 +58,7 @@ export function useCommandRowSend(command) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -108,7 +108,7 @@ export function useCommandRowSend(command) {
           c3 = 0;
           closure_128_5(false);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp27) {
         if (tmp4 === c3) {

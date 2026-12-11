@@ -1,8 +1,8 @@
-// === Module 9634: gift_icon ===
+// === Module 9645: gift_icon ===
 
-// Module 9634 (gift_icon)
+// Module 9645 (gift_icon)
 import _mod1198 from "module_1198" /* 1198 */;
-import gradient from "gradient" /* 9635 */;
+import gradient from "gradient" /* 9646 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

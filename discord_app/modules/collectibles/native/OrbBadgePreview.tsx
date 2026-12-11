@@ -1,16 +1,16 @@
-// === Module 14817: OrbBadgePreview ===
+// === Module 14834: OrbBadgePreview ===
 
-// Module 14817 (OrbBadgePreview)
+// Module 14834 (OrbBadgePreview)
 import util from "util" /* 1113 */;
-import useCurrentUser from "useCurrentUser" /* 8718 */;
-import UserProfilePreviewDefault from "UserProfilePreview" /* 8866 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9536 */;
+import useCurrentUser from "useCurrentUser" /* 8729 */;
+import UserProfilePreviewDefault from "UserProfilePreview" /* 8877 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9547 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_5 = createStyles.createStyles({ container: { flex: 1, justifyContent: "center", alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/OrbBadgePreview.tsx");

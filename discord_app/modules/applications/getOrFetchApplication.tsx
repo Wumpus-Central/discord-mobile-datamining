@@ -1,7 +1,7 @@
-// === Module 12247: getOrFetchApplication ===
+// === Module 12264: getOrFetchApplication ===
 
-// Module 12247 (getOrFetchApplication)
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7662 */;
+// Module 12264 (getOrFetchApplication)
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7667 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 
@@ -17,7 +17,7 @@ let closure_4 = async function _getOrFetchApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

@@ -1,10 +1,10 @@
-// === Module 21052: BackgroundSync ===
+// === Module 21084: BackgroundSync ===
 
-// Module 21052 (BackgroundSync)
+// Module 21084 (BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5133 */;
-import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20250 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5137 */;
+import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20281 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 

@@ -1,11 +1,11 @@
-// === Module 16599: UserProfileStickyTabs ===
+// === Module 16621: UserProfileStickyTabs ===
 
-// Module 16599 (UserProfileStickyTabs)
+// Module 16621 (UserProfileStickyTabs)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import ChatInputUtils from "ChatInputUtils" /* 5824 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8861 */;
-import UserProfileTabPagesDefault from "UserProfileTabPages" /* 15927 */;
+import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8872 */;
+import UserProfileTabPagesDefault from "UserProfileTabPages" /* 15945 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { stickyTabs: { zIndex: 1, paddingTop: nativeDefault.space.PX_12 } };
 let closure_9 = createStyles.createStyles(obj);
 let closure_10 = { code: "(function UserProfileStickyTabsTsx1(){let[stickyTranslateY]=this.__closure;return{transform:[{translateY:stickyTranslateY.get()}]};})" };

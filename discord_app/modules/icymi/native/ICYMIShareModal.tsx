@@ -1,18 +1,18 @@
-// === Module 18910: ICYMIShareModal ===
+// === Module 18936: ICYMIShareModal ===
 
-// Module 18910 (ICYMIShareModal)
+// Module 18936 (ICYMIShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7347 */;
-import ShareEventUtils from "ShareEventUtils" /* 9251 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 14724 */;
-import ShareChatInputDefault from "ShareChatInput" /* 14736 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
+import ShareEventUtils from "ShareEventUtils" /* 9262 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 14741 */;
+import ShareChatInputDefault from "ShareChatInput" /* 14753 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 
 const require = globalThis.__r;
 
@@ -75,7 +75,7 @@ class ICYMIShareModal {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -118,7 +118,7 @@ class ICYMIShareModal {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -161,7 +161,7 @@ class ICYMIShareModal {
                       return obj;
                     }
                     c1 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   } catch (tmp17) {
                     c1 = tmp;
                     throw tmp17;
@@ -181,7 +181,7 @@ class ICYMIShareModal {
             })());
             tmp3(tmp2[19]).pop();
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp7) {
           c4 = tmp;
@@ -242,11 +242,11 @@ class ICYMIShareModal {
 }
 const View = fn(17).View;
 const AbortCodes = fn(1071).AbortCodes;
-const UserRowModes = fn(9012).UserRowModes;
-const MessageSendLocation = fn(5243).MessageSendLocation;
+const UserRowModes = fn(9023).UserRowModes;
+const MessageSendLocation = fn(5247).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { footer: { display: "flex", flexDirection: "row", alignItems: "flex-end", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_12, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_13 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -284,7 +284,7 @@ export function GameShareModal(content) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -305,7 +305,7 @@ export function GameShareModal(content) {
             const obj6 = { channel: entry, content: "", entry, whenReady: false, doNotNotifyOnError: true, location: constants2.ICYMI };
             c5 = 2;
             c6 = 1;
-            const obj7 = { value: entry(18911).sendMessageWithEmbed(obj6), done: false };
+            const obj7 = { value: entry(18937).sendMessageWithEmbed(obj6), done: false };
             return obj7;
           }
         } else if (1 === tmp7) {

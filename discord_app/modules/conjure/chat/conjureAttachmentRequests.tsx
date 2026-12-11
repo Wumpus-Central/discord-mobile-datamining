@@ -1,7 +1,7 @@
-// === Module 19078: conjureAttachmentRequests ===
+// === Module 19105: conjureAttachmentRequests ===
 
-// Module 19078 (conjureAttachmentRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15161 */;
+// Module 19105 (conjureAttachmentRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15176 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -33,7 +33,7 @@ let closure_4 = async function _importAttachmentFromUrl(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -162,7 +162,7 @@ let closure_8 = async function _deleteStagedAttachment(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -194,7 +194,7 @@ let closure_8 = async function _deleteStagedAttachment(arg0) {
         closure_130_0 = value;
         if (closure_130_0.ok) {
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;
@@ -231,7 +231,7 @@ let closure_10 = async function _getAttachmentUrl() {
     flag = false;
   }
   closure_131_2 = flag;
-  await "formatToPlainString";
+  await "format";
   await closure_132_0(closure_132_1[2]).getMediaTicket(closure_131_0);
   closure_131_3 = value;
   const ticket = closure_131_3.ticket;
@@ -256,7 +256,7 @@ let closure_11 = async function _isAttachmentAvailable(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

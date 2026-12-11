@@ -1,6 +1,6 @@
-// === Module 11198: StickerPickerStore ===
+// === Module 11209: StickerPickerStore ===
 
-// Module 11198 (StickerPickerStore)
+// Module 11209 (StickerPickerStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

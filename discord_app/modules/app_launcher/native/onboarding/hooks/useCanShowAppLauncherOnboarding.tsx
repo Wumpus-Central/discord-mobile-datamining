@@ -1,17 +1,17 @@
-// === Module 12996: useCanShowAppLauncherOnboarding ===
+// === Module 13013: useCanShowAppLauncherOnboarding ===
 
-// Module 12996 (useCanShowAppLauncherOnboarding)
+// Module 13013 (useCanShowAppLauncherOnboarding)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5619 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import UserStore from "UserStore" /* 1389 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 12997 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 12998 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13014 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13015 */;
 
 const require = fn;
-const BuiltInSectionId = fn(6724).BuiltInSectionId;
+const BuiltInSectionId = fn(6729).BuiltInSectionId;
 let result = 5 * DurationsDefault.Millis.SECOND;
 let closure_11 = 5 * DurationsDefault.Millis.SECOND;
 let closure_12 = 14 * DurationsDefault.Millis.DAY;
@@ -59,10 +59,10 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
   }
   const items4 = [];
   if (!tmp16) {
-    items4.push(tmp2(5070).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING);
+    items4.push(tmp2(5074).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING);
   }
   const tmp2Result10 = channelId(504);
-  const tmp2Result11 = channelId(9703);
+  const tmp2Result11 = channelId(9714);
   const items5 = [AppLauncherOnboardingStore];
   const stateFromStoresObject = channelId(504).useStateFromStoresObject(items5, () => ({ recentMessageMetadata: AppLauncherOnboardingStore.getRecentMessageMetadata(), recentApplicationCommandMetadata: AppLauncherOnboardingStore.getRecentApplicationCommandMetadata() }));
   ({ recentMessageMetadata, recentApplicationCommandMetadata } = stateFromStoresObject);
@@ -95,12 +95,12 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
     const applicationId = recentApplicationCommandMetadata.applicationId;
   }
   const tmp2Result13 = channelId(504);
-  result = channelId(5269).useIsDismissibleContentDismissed_UNSAFE(tmp2(5070).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER);
-  const tmp2Result14 = channelId(5269);
-  let result1 = channelId(5269).useIsDismissibleContentDismissed_UNSAFE(tmp2(5070).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER);
-  const tmp2Result15 = channelId(5269);
+  result = channelId(5273).useIsDismissibleContentDismissed_UNSAFE(tmp2(5074).DismissibleContent.APP_LAUNCHER_ONBOARDING_BOTS_BANNER);
+  const tmp2Result14 = channelId(5273);
+  let result1 = channelId(5273).useIsDismissibleContentDismissed_UNSAFE(tmp2(5074).DismissibleContent.APP_LAUNCHER_ONBOARDING_APPS_BANNER);
+  const tmp2Result15 = channelId(5273);
   let tmp30 = null != stateFromStores4;
-  const result2 = channelId(5269).useIsDismissibleContentDismissed_UNSAFE(tmp2(5070).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
+  const result2 = channelId(5273).useIsDismissibleContentDismissed_UNSAFE(tmp2(5074).DismissibleContent.APP_LAUNCHER_ONBOARDING_ACTIVITIES_BANNER);
   if (tmp30) {
     tmp30 = stateFromStores4.channelId === channelId;
   }
@@ -142,7 +142,7 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
       obj2.canShowOnboarding = true;
       obj2.canShowAppsOrActivitiesBanner = true;
     }
-    if (_slicedToArray(tmp2Result11.useSelectedDismissibleContent(items4), 1)[0] === tmp2(5070).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING) {
+    if (_slicedToArray(tmp2Result11.useSelectedDismissibleContent(items4), 1)[0] === tmp2(5074).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING) {
       obj2.willShowGlobalSearchOnboarding = true;
       obj2.canShowOnboarding = true;
     }

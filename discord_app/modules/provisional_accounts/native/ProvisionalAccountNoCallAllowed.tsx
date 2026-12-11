@@ -1,16 +1,16 @@
-// === Module 14677: ProvisionalAccountNoCallAllowed ===
+// === Module 14694: ProvisionalAccountNoCallAllowed ===
 
-// Module 14677 (ProvisionalAccountNoCallAllowed)
+// Module 14694 (ProvisionalAccountNoCallAllowed)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import AlertModal from "AlertModal" /* 5685 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6968 */;
+import AlertModal from "AlertModal" /* 5688 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6973 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_5 = createStyles.createStyles({ header: { alignSelf: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/provisional_accounts/native/ProvisionalAccountNoCallAllowed.tsx");

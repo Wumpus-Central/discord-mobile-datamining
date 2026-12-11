@@ -1,29 +1,29 @@
-// === Module 16395: ActivityShareLinkModal ===
+// === Module 16413: ActivityShareLinkModal ===
 
-// Module 16395 (ActivityShareLinkModal)
+// Module 16413 (ActivityShareLinkModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ToastUtils from "ToastUtils" /* 5949 */;
-import LinkIcon from "LinkIcon" /* 5964 */;
-import ClipboardUtils from "ClipboardUtils" /* 7695 */;
-import HeaderActionButton from "HeaderActionButton" /* 7909 */;
-import formatResults from "formatResults" /* 9013 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13094 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16394 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import LinkIcon from "LinkIcon" /* 5967 */;
+import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import HeaderActionButton from "HeaderActionButton" /* 7914 */;
+import formatResults from "formatResults" /* 9024 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13111 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16412 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
 
 require = fn;
 const View = fn(17).View;
-const UserRowModes = fn(9012).UserRowModes;
-const MessageSendLocation = fn(5243).MessageSendLocation;
+const UserRowModes = fn(9023).UserRowModes;
+const MessageSendLocation = fn(5247).MessageSendLocation;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
 let closure_14 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -100,7 +100,7 @@ export default function ActivityShareLinkModal(applicationId) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -119,7 +119,7 @@ export default function ActivityShareLinkModal(applicationId) {
             if (null != first3) {
               dependencyMap = 1;
               c3 = 1;
-              let obj4 = { value: Promise.all(first1.map(tmp2(9013).getOrResolveChannelIdFromDestinationId)), done: false };
+              let obj4 = { value: Promise.all(first1.map(tmp2(9024).getOrResolveChannelIdFromDestinationId)), done: false };
               return obj4;
             } else {
               c3 = 3;
@@ -130,7 +130,7 @@ export default function ActivityShareLinkModal(applicationId) {
           throw value;
         } else if (arg0 !== 2) {
           closure_128_0 = value.filter(tmp2(1257).isNotNullish);
-          closure_128_1 = tmp2(16396).resolveActivityShareMessageContent(closure_129_4, closure_129_15, closure_129_13);
+          closure_128_1 = tmp2(16414).resolveActivityShareMessageContent(closure_129_4, closure_129_15, closure_129_13);
           closure_129_7(true);
           const item = closure_128_0.forEach((() => {
             closure_0 = closure_1_3(function*(arg0) {
@@ -144,7 +144,7 @@ export default function ActivityShareLinkModal(applicationId) {
                   const obj4 = { value, done: true };
                   return obj4;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -160,11 +160,11 @@ export default function ActivityShareLinkModal(applicationId) {
                     } else {
                       channel = channel.getChannel(closure_0);
                       if (null != channel) {
-                        const obj2 = closure_2_1(6060);
+                        const obj2 = closure_2_1(6063);
                         const obj6 = { location: constants.ACTIVITY_SHARE };
                         c2 = 1;
                         c1 = 1;
-                        const obj7 = { value: obj2.sendMessage(closure_0, closure_2_1(8633).parse(channel, c1), false, obj6), done: false };
+                        const obj7 = { value: obj2.sendMessage(closure_0, closure_2_1(8644).parse(channel, c1), false, obj6), done: false };
                         return obj7;
                       }
                     }
@@ -177,7 +177,7 @@ export default function ActivityShareLinkModal(applicationId) {
                     return obj;
                   }
                   c1 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } catch (tmp12) {
                   c1 = tmp;
                   throw tmp12;
@@ -195,16 +195,16 @@ export default function ActivityShareLinkModal(applicationId) {
               return applyArgumentsResult;
             };
           })());
-          let obj5 = tmp2(16396);
+          let obj5 = tmp2(16414);
           let obj7 = { text: null };
           const intl = tmp2(1113).intl;
           const obj8 = { applicationName: closure_129_15.name };
           obj7.text = intl.formatToPlainString(tmp2(1113).t.jQULqL, obj8);
-          tmp3(5950).open("ACTIVITY_SHARE_LINK_SUCCESS", obj7);
+          tmp3(5953).open("ACTIVITY_SHARE_LINK_SUCCESS", obj7);
           closure_129_5(true, closure_129_8);
-          let obj6 = tmp3(5950);
-          const result = tmp2(16394).closeActivityShareLinkModal();
-          const obj9 = tmp2(16394);
+          let obj6 = tmp3(5953);
+          const result = tmp2(16412).closeActivityShareLinkModal();
+          const obj9 = tmp2(16412);
         }
         c3 = 3;
         let obj = { value, done: true };

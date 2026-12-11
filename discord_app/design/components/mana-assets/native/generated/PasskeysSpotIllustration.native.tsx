@@ -1,19 +1,19 @@
-// === Module 16790: PasskeysSpotIllustration ===
+// === Module 16809: PasskeysSpotIllustration ===
 
-// Module 16790 (PasskeysSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6951 */;
-import _modDef16791 from "module_16791" /* 16791 */;
-import _modDef16792 from "module_16792" /* 16792 */;
-import _modDef16793 from "module_16793" /* 16793 */;
+// Module 16809 (PasskeysSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6956 */;
+import _modDef16810 from "module_16810" /* 16810 */;
+import _modDef16811 from "module_16811" /* 16811 */;
+import _modDef16812 from "module_16812" /* 16812 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef16791 }, 3: null };
-let obj2 = { uri: _modDef16791 };
-obj[2] = { uri: _modDef16792 };
-const obj3 = { uri: _modDef16792 };
-obj[3] = { uri: _modDef16793 };
+let obj = { 1: null, 2: { uri: _modDef16810 }, 3: null };
+let obj2 = { uri: _modDef16810 };
+obj[2] = { uri: _modDef16811 };
+const obj3 = { uri: _modDef16811 };
+obj[3] = { uri: _modDef16812 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PasskeysSpotIllustration.native.tsx");
 

@@ -1,9 +1,9 @@
-// === Module 17710: CacheActionCreators ===
+// === Module 17731: CacheActionCreators ===
 
-// Module 17710 (CacheActionCreators)
+// Module 17731 (CacheActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import CacheStore from "CacheStore" /* 9743 */;
+import CacheStore from "CacheStore" /* 9754 */;
 
 let closure_5 = async function _writeCaches() {
   if (c4 === 2) {
@@ -16,7 +16,7 @@ let closure_5 = async function _writeCaches() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -41,7 +41,7 @@ let closure_5 = async function _writeCaches() {
           closure_129_1 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -84,7 +84,7 @@ let closure_5 = async function _writeCaches() {
           return obj;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp20) {
       c4 = tmp;
@@ -92,7 +92,7 @@ let closure_5 = async function _writeCaches() {
     }
   }
 };
-const ChannelLoader = fn(5087).ChannelLoader;
+const ChannelLoader = fn(5091).ChannelLoader;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/cache/CacheActionCreators.tsx");
 

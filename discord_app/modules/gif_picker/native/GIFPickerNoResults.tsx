@@ -1,15 +1,15 @@
-// === Module 11184: GIFPickerNoResults ===
+// === Module 11195: GIFPickerNoResults ===
 
-// Module 11184 (GIFPickerNoResults)
+// Module 11195 (GIFPickerNoResults)
 import nativeDefault from "native" /* 575 */;
-import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 11082 */;
+import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 11093 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const ScrollView = fn(17).ScrollView;
 fn(1071).GIFPickerResultTypes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 const obj = { emptyStateContainer: { padding: 0, flex: 1 }, emptyStateBody: { color: nativeDefault.colors.TEXT_SUBTLE }, emptyStateImage: null };
 let obj3 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj.emptyStateImage = { marginBottom: nativeDefault.space.PX_8, marginTop: 0 };
@@ -26,7 +26,7 @@ export default noop.memo(function GIFPickerNoResults(inActionSheet) {
   const safeAreaBottomKeyboardAware = useExpressionPickerInsetsDefault({ hasCategories: false }).safeAreaBottomKeyboardAware;
   items = [safeAreaBottomKeyboardAware];
   const memo = noop.useMemo(() => ({ paddingBottom: safeAreaBottomKeyboardAware, flex: 1 }), items);
-  const searchEmptySource = safeAreaBottomKeyboardAware(11115).useSearchEmptySource();
+  const searchEmptySource = safeAreaBottomKeyboardAware(11126).useSearchEmptySource();
   if (categoryType === GIFPickerResultTypes.FAVORITES) {
     const intl2 = tmp4(1113).intl;
     let stringResult = intl2.string(tmp4(1113).t.ZH4o6l);
@@ -43,10 +43,10 @@ export default noop.memo(function GIFPickerNoResults(inActionSheet) {
     }, 1000);
     return () => clearTimeout(closure_0);
   }, items1);
-  const obj2 = safeAreaBottomKeyboardAware(11115);
-  const modalDismissGuardRefreshControl = safeAreaBottomKeyboardAware(11119).useModalDismissGuardRefreshControl();
+  const obj2 = safeAreaBottomKeyboardAware(11126);
+  const modalDismissGuardRefreshControl = safeAreaBottomKeyboardAware(11130).useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp4(6990).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp4(6995).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }

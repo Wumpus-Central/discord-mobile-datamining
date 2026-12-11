@@ -1,15 +1,15 @@
-// === Module 17314: QuestDockPlayableBody ===
+// === Module 17335: QuestDockPlayableBody ===
 
-// Module 17314 (QuestDockPlayableBody)
-import QuestTypes from "QuestTypes" /* 6106 */;
-import AdCreativeType from "AdCreativeType" /* 6110 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9735 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9860 */;
+// Module 17335 (QuestDockPlayableBody)
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9871 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const QuestDockMode = fn(6103).QuestDockMode;
+const QuestDockMode = fn(6106).QuestDockMode;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockPlayableBody.tsx");
@@ -38,7 +38,7 @@ export default noop.memo(function QuestDockPlayableBody() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -53,12 +53,12 @@ export default noop.memo(function QuestDockPlayableBody() {
             return obj3;
           } else {
             const tmp11 = getQuestImpressionId();
-            const obj4 = { type: v3(9824).AdUserActionType.CLICK_INTERNAL, adCreativeType: v3(6110).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: v3(9735).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: v3(6106).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: v3(6106).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp11 };
-            v3(9723).captureAdUserAction(obj4);
+            const obj4 = { type: v3(9835).AdUserActionType.CLICK_INTERNAL, adCreativeType: v3(6113).AdCreativeType.PLAYABLE, adCreativeId: questDockPlayable.id, questContentCTA: v3(9746).QuestContentCTA.LAUNCH_MOBILE_ACTIVITY, surfaceId: v3(6109).QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: v3(6109).QuestContent.QUEST_BAR_MOBILE, impressionId: tmp11 };
+            v3(9734).captureAdUserAction(obj4);
             setRestingQuestDockMode(constants.COLLAPSED);
             v1 = 1;
             v3 = 1;
-            const obj6 = { value: v1(17315)(questDockPlayable, analyticsLocations, tmp11), done: false };
+            const obj6 = { value: v1(17336)(questDockPlayable, analyticsLocations, tmp11), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {
@@ -70,7 +70,7 @@ export default noop.memo(function QuestDockPlayableBody() {
           return obj;
         } else {
           v3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp5) {
         v3 = tmp;

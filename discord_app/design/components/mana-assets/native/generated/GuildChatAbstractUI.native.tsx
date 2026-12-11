@@ -1,19 +1,19 @@
-// === Module 12352: GuildChatAbstractUI ===
+// === Module 12369: GuildChatAbstractUI ===
 
-// Module 12352 (GuildChatAbstractUI)
-import assetHelpers from "assetHelpers" /* 6951 */;
-import _modDef12353 from "module_12353" /* 12353 */;
-import _modDef12354 from "module_12354" /* 12354 */;
-import _modDef12355 from "module_12355" /* 12355 */;
+// Module 12369 (GuildChatAbstractUI)
+import assetHelpers from "assetHelpers" /* 6956 */;
+import _modDef12370 from "module_12370" /* 12370 */;
+import _modDef12371 from "module_12371" /* 12371 */;
+import _modDef12372 from "module_12372" /* 12372 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12353 }, 3: null };
-let obj2 = { uri: _modDef12353 };
-obj[2] = { uri: _modDef12354 };
-const obj3 = { uri: _modDef12354 };
-obj[3] = { uri: _modDef12355 };
+let obj = { 1: null, 2: { uri: _modDef12370 }, 3: null };
+let obj2 = { uri: _modDef12370 };
+obj[2] = { uri: _modDef12371 };
+const obj3 = { uri: _modDef12371 };
+obj[3] = { uri: _modDef12372 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GuildChatAbstractUI.native.tsx");
 

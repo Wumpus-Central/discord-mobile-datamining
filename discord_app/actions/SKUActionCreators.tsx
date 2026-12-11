@@ -1,16 +1,16 @@
-// === Module 10293: SKUActionCreators ===
+// === Module 10302: SKUActionCreators ===
 
-// Module 10293 (SKUActionCreators)
+// Module 10302 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import BillingUtils from "BillingUtils" /* 5050 */;
-import StoreUtils from "StoreUtils" /* 5989 */;
-import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6009 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8387 */;
-import TestModeUtils from "TestModeUtils" /* 10294 */;
+import BillingUtils from "BillingUtils" /* 5054 */;
+import StoreUtils from "StoreUtils" /* 5992 */;
+import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6012 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8392 */;
+import TestModeUtils from "TestModeUtils" /* 10303 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8723 */;
-import SKUStore from "SKUStore" /* 6625 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8734 */;
+import SKUStore from "SKUStore" /* 6628 */;
 
 require = fn;
 let closure_8 = async function _fetchSKU() {
@@ -28,7 +28,7 @@ let closure_8 = async function _fetchSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ let closure_9 = async function _fetchPublicSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -194,7 +194,7 @@ let closure_10 = async function _fetchPublishedSKU(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -299,7 +299,7 @@ let closure_11 = async function _fetchTestSKUsForApplication() {
     flag = true;
   }
   closure_130_1 = flag;
-  await "formatToPlainString";
+  await "format";
   if (!obj12.isTestModeForApplication(closure_130_0)) {
     if (closure_130_1) {
       const _Error = Error;
@@ -324,7 +324,7 @@ let closure_12 = async function _previewPurchaseSku(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -353,7 +353,7 @@ let closure_12 = async function _previewPurchaseSku(arg0) {
           closure_129_9 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -448,7 +448,7 @@ let closure_13 = async function _grantChannelBranchEntitlement() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -533,7 +533,7 @@ let closure_15 = async function _orderSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -626,7 +626,7 @@ let closure_16 = async function _purchaseSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -867,7 +867,7 @@ let closure_18 = async function _resendPaymentVerificationEmail() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

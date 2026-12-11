@@ -1,7 +1,7 @@
-// === Module 18906: ThumbhashUtils ===
+// === Module 18932: ThumbhashUtils ===
 
-// Module 18906 (ThumbhashUtils)
-import thumbHashToRGBA2 from "thumbHashToRGBA" /* 17292 */;
+// Module 18932 (ThumbhashUtils)
+import thumbHashToRGBA2 from "thumbHashToRGBA" /* 17313 */;
 import size from "module_2" /* 2 */;
 
 function thumbHashToRGBA(arg0) {

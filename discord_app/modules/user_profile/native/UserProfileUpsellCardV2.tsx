@@ -1,20 +1,20 @@
-// === Module 16627: UserProfileUpsellCardV2 ===
+// === Module 16649: UserProfileUpsellCardV2 ===
 
-// Module 16627 (UserProfileUpsellCardV2)
+// Module 16649 (UserProfileUpsellCardV2)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import LinearGradientDefault from "LinearGradient" /* 5786 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8748 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8759 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const Gradients = fn(6040).Gradients;
+const Gradients = fn(6043).Gradients;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { outer: { borderRadius: nativeDefault.radii.lg, padding: 1 }, inner: null, text: null, textCenter: null };
 let obj3 = { borderRadius: nativeDefault.radii.lg, padding: 1 };
 obj2.inner = { borderRadius: nativeDefault.radii.lg - 1, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: nativeDefault.space.PX_16 };

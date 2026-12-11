@@ -1,43 +1,43 @@
-// === Module 13920: PremiumGiftBackgroundSelectTile ===
+// === Module 13937: PremiumGiftBackgroundSelectTile ===
 
-// Module 13920 (PremiumGiftBackgroundSelectTile)
+// Module 13937 (PremiumGiftBackgroundSelectTile)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2943 from "module_2943" /* 2943 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import _modDef13922 from "module_13922" /* 13922 */;
-import _modDef13923 from "module_13923" /* 13923 */;
-import _modDef13924 from "module_13924" /* 13924 */;
-import _modDef13925 from "module_13925" /* 13925 */;
-import _modDef13926 from "module_13926" /* 13926 */;
-import _modDef13927 from "module_13927" /* 13927 */;
-import _modDef13928 from "module_13928" /* 13928 */;
-import _modDef13929 from "module_13929" /* 13929 */;
-import _modDef13930 from "module_13930" /* 13930 */;
+import _modDef2945 from "module_2945" /* 2945 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import _modDef13939 from "module_13939" /* 13939 */;
+import _modDef13940 from "module_13940" /* 13940 */;
+import _modDef13941 from "module_13941" /* 13941 */;
+import _modDef13942 from "module_13942" /* 13942 */;
+import _modDef13943 from "module_13943" /* 13943 */;
+import _modDef13944 from "module_13944" /* 13944 */;
+import _modDef13945 from "module_13945" /* 13945 */;
+import _modDef13946 from "module_13946" /* 13946 */;
+import _modDef13947 from "module_13947" /* 13947 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, Pressable: closure_4 } = get_ActivityIndicator);
 const PremiumGiftStyles = fn(1391).PremiumGiftStyles;
-const GIFT_STYLE_DESCRIPTIONS = fn(13921).GIFT_STYLE_DESCRIPTIONS;
+const GIFT_STYLE_DESCRIPTIONS = fn(13938).GIFT_STYLE_DESCRIPTIONS;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const GIFT_STYLE_IMG = { [STANDARD_BOX]: _modDef13922, [CAKE]: _modDef13923, [CHEST]: _modDef13924, [COFFEE]: _modDef13925 };
+const GIFT_STYLE_IMG = { [STANDARD_BOX]: _modDef13939, [CAKE]: _modDef13940, [CHEST]: _modDef13941, [COFFEE]: _modDef13942 };
 ({ STANDARD_BOX, CAKE, CHEST, COFFEE } = PremiumGiftStyles);
-GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = { uri: _modDef13926 };
+GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = { uri: _modDef13943 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SNOWGLOBE] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.BOX] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.CUP] = null;
-let obj2 = { uri: _modDef13926 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = { uri: _modDef13927 };
-let obj3 = { uri: _modDef13927 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = { uri: _modDef13928 };
-let obj4 = { uri: _modDef13928 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef13929 };
-const obj5 = { uri: _modDef13929 };
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef13930 };
-const createStyles = fn(5238);
+let obj2 = { uri: _modDef13943 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = { uri: _modDef13944 };
+let obj3 = { uri: _modDef13944 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = { uri: _modDef13945 };
+let obj4 = { uri: _modDef13945 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef13946 };
+const obj5 = { uri: _modDef13946 };
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef13947 };
+const createStyles = fn(5242);
 let closure_9 = createStyles.createStyles((arg0) => {
   const size = { width: 78, height: 44, justifyContent: "center", marginEnd: nativeDefault.space.PX_8, marginStart: null };
   let num = 0;
@@ -64,7 +64,7 @@ export default function GiftBackgroundSelectTile(index) {
     const obj2 = { giftStyle: null };
     const intl2 = util.intl;
     obj2.giftStyle = intl2.string(GIFT_STYLE_DESCRIPTIONS[giftStyle]);
-    obj["aria-label"] = intl.formatToPlainString(_modDef2943["+utqaz"], obj2);
+    obj["aria-label"] = intl.formatToPlainString(_modDef2945["+utqaz"], obj2);
     obj["aria-selected"] = selected;
     obj.style = tmp.container;
     obj.onPress = index.onPress;

@@ -1,25 +1,25 @@
-// === Module 18164: Auth ===
+// === Module 18185: Auth ===
 
-// Module 18164 (Auth)
+// Module 18185 (Auth)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1648 */;
-import BackgroundImageDefault from "BackgroundImage" /* 6691 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7319 */;
-import WideAuthScrollContext from "WideAuthScrollContext" /* 7342 */;
-import Navigator from "Navigator" /* 7363 */;
-import StackNavigator from "StackNavigator" /* 7366 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 18165 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18171 */;
-import RegistrationUtils from "RegistrationUtils" /* 18174 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18217 */;
-import _mod18218 from "module_18218" /* 18218 */;
-import AuthManagerDefault from "AuthManager" /* 18219 */;
-import useOrientationLockDefault from "useOrientationLock" /* 18228 */;
+import BackgroundImageDefault from "BackgroundImage" /* 6696 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7324 */;
+import WideAuthScrollContext from "WideAuthScrollContext" /* 7347 */;
+import Navigator from "Navigator" /* 7368 */;
+import StackNavigator from "StackNavigator" /* 7371 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 18186 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18192 */;
+import RegistrationUtils from "RegistrationUtils" /* 18195 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18238 */;
+import _mod18239 from "module_18239" /* 18239 */;
+import AuthManagerDefault from "AuthManager" /* 18240 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18249 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13389 */;
+import MultiAccountStore from "MultiAccountStore" /* 13406 */;
 
 require = fn;
 function getInitialAuthRouteStack() {
@@ -64,7 +64,7 @@ function NavigatorWithCaptchaHook() {
     closure_1(false);
   }, []);
   const obj3 = { backgroundImageSource: null, backgroundImageCover: true };
-  obj3.backgroundImageSource = _mod18218;
+  obj3.backgroundImageSource = _mod18239;
   const children = [closure_9(BackgroundImageDefault, obj3), , ];
   let tmp18Result = null;
   if (tmp5) {
@@ -72,7 +72,7 @@ function NavigatorWithCaptchaHook() {
     if (tmp9 === AuthStates.WELCOME) {
       tmp18Result = null;
       if (tmp7) {
-        tmp18Result = closure_9(tmp4(6688), {});
+        tmp18Result = closure_9(tmp4(6693), {});
       }
     }
   }
@@ -145,7 +145,7 @@ get_ActivityIndicator = fn(17);
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-let RegistrationStepsUtils = fn(18166);
+let RegistrationStepsUtils = fn(18187);
 RegistrationStepsUtils = RegistrationStepsUtils.getAllAuthScreens();
 RegistrationStepsUtils = Object.entries(RegistrationStepsUtils);
 const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {
@@ -198,13 +198,13 @@ const screens = Object.fromEntries(RegistrationStepsUtils.map((item) => {
   return items;
 }));
 let num = 540;
-if (fn(7326).hasWebAuthn) {
+if (fn(7331).hasWebAuthn) {
   num = 600;
 }
 let obj = {};
 obj[AuthStates.LOGIN] = num;
 obj[AuthStates.MFA] = 600;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj3 = { transparent: { backgroundColor: "transparent" }, cardContainer: { flex: 1, position: "relative", backgroundColor: "transparent" }, wideOuterContainer: { flex: 1, justifyContent: "center" }, wideCard: null, wideHeaderFlat: null, wideHeader: null };
 let size = { backgroundColor: "transparent", borderRadius: nativeDefault.radii.lg, maxWidth: 600, alignSelf: "center", width: "100%", maxHeight: "90%", overflow: "hidden", height: 520 };
 obj3.wideCard = size;
@@ -224,7 +224,7 @@ export default noop.memo(function Auth() {
     AuthManagerDefault.initialize();
     return () => closure_1_1(dependencyMap[25]).terminate();
   }, []);
-  const layoutEffect = noop.useLayoutEffect(() => closure_0(9742).trackAppUIViewed(), []);
+  const layoutEffect = noop.useLayoutEffect(() => closure_0(9753).trackAppUIViewed(), []);
   useOrientationLockDefault();
   closure_0 = noop.useRef(undefined);
   return closure_9(context.Provider, { value: noop.useMemo(() => RegistrationUtils.getTrackRegTransition(closure_0), []), children: closure_9(NavigatorWithCaptchaHook, {}) });

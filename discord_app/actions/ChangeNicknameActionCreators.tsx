@@ -1,9 +1,9 @@
-// === Module 9965: ChangeNicknameActionCreators ===
+// === Module 9976: ChangeNicknameActionCreators ===
 
-// Module 9965 (ChangeNicknameActionCreators)
+// Module 9976 (ChangeNicknameActionCreators)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6060 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,14 +1,14 @@
-// === Module 16357: guildVoice ===
+// === Module 16375: guildVoice ===
 
-// Module 16357 (guildVoice)
-import OAuth2Scopes from "OAuth2Scopes" /* 5875 */;
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+// Module 16375 (guildVoice)
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 
 require = fn;
-const RPC_EMBEDDED_APP_SCOPE = fn(5917).RPC_EMBEDDED_APP_SCOPE;
+const RPC_EMBEDDED_APP_SCOPE = fn(5920).RPC_EMBEDDED_APP_SCOPE;
 const Constants = fn(1071);
 ({ ChannelTypes: metroImportDefault, Permissions: closure_8, RPCErrors: closure_9 } = Constants);
 const size = fn(2);

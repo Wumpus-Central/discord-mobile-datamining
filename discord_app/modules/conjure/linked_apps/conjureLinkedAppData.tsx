@@ -1,8 +1,8 @@
-// === Module 19100: conjureLinkedAppData ===
+// === Module 19127: conjureLinkedAppData ===
 
-// Module 19100 (conjureLinkedAppData)
+// Module 19127 (conjureLinkedAppData)
 import util from "util" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
+import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -12,7 +12,7 @@ function settingOption(targetLive, data, arg2, arg3) {
     if (!targetLive.targetLive) {
       const intl = util.intl;
       obj = { target: targetLive.target };
-      let formatToPlainStringResult = intl.formatToPlainString(_modDef4379.GNcOoY, obj);
+      let formatToPlainStringResult = intl.formatToPlainString(_modDef4381.GNcOoY, obj);
     }
     obj2 = { data, label: null, description: null, disabled: null };
     const intl3 = util.intl;
@@ -30,15 +30,15 @@ function settingOption(targetLive, data, arg2, arg3) {
     if ("preview" === data) {
       if (targetLive.callerLiveOnVibeyard) {
         const intl2 = util.intl;
-        stringResult = intl2.string(_modDef4379.bSQXpN);
+        stringResult = intl2.string(_modDef4381.bSQXpN);
       }
     }
   }
   formatToPlainStringResult = stringResult;
 }
-let obj = { live: _modDef4379.MLa86y, preview: _modDef4379["6uafcy"] };
-let obj2 = { live: _modDef4379["PeX+1n"], preview: _modDef4379["Gtd/KL"] };
-let obj3 = { gets: _modDef4379.aiHmSc, sends: _modDef4379.i1D8eM, both: _modDef4379.QEIP5j };
+let obj = { live: _modDef4381.MLa86y, preview: _modDef4381["6uafcy"] };
+let obj2 = { live: _modDef4381["PeX+1n"], preview: _modDef4381["Gtd/KL"] };
+let obj3 = { gets: _modDef4381.aiHmSc, sends: _modDef4381.i1D8eM, both: _modDef4381.QEIP5j };
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/conjureLinkedAppData.tsx");
 
 export function linkedAppCallerSides(project_id, callerHasPreview) {
@@ -54,7 +54,7 @@ export function linkedAppChatData(targetHasPreview, build) {
     if ("preview" === build) {
       obj3 = { sentence: null, options: null };
       const intl5 = util.intl;
-      obj3.sentence = intl5.formatToPlainString(_modDef4379.Q0D9Ie, obj2);
+      obj3.sentence = intl5.formatToPlainString(_modDef4381.Q0D9Ie, obj2);
       obj3.options = [];
       return obj3;
     } else if (targetHasPreview.callerHasPreview) {
@@ -63,9 +63,9 @@ export function linkedAppChatData(targetHasPreview, build) {
       }
       const intl2 = util.intl;
       if ("live" === str) {
-        let FKHnHv = _modDef4379["9iFuxr"];
+        let FKHnHv = _modDef4381["9iFuxr"];
       } else {
-        FKHnHv = _modDef4379.FKHnHv;
+        FKHnHv = _modDef4381.FKHnHv;
       }
       const obj4 = { sentence: intl2.formatToPlainString(FKHnHv, obj2), options: null };
       if (targetHasPreview.targetLive) {
@@ -87,7 +87,7 @@ export function linkedAppChatData(targetHasPreview, build) {
     } else {
       const obj7 = { sentence: null, options: null };
       const intl = util.intl;
-      obj7.sentence = intl.formatToPlainString(_modDef4379.QhPlAe, obj2);
+      obj7.sentence = intl.formatToPlainString(_modDef4381.QhPlAe, obj2);
       obj7.options = [];
       return obj7;
     }
@@ -108,7 +108,7 @@ export function linkedAppSettings(targetHasPreview, build) {
       str3 = str2;
     }
     const intl = require("util").intl;
-    const tmp5 = require("module_4379");
+    const tmp5 = require("module_4381");
     if (targetHasPreview.callerHasPreview) {
       let YbEDjJ = tmp5.zxQdoh;
       let tmp6 = tmp4;
@@ -177,7 +177,7 @@ export function linkedAppDataSummary(linkedAppTargetSidesResult, build) {
   if (linkedAppTargetSidesResult.targetHasPreview) {
     const intl = util.intl;
     const formatToPlainString = intl.formatToPlainString;
-    const tmp6 = _modDef4379;
+    const tmp6 = _modDef4381;
     if (linkedAppTargetSidesResult.callerHasPreview) {
       obj2 = { caller: linkedAppTargetSidesResult.caller, preview: null, live: null };
       let str5 = "preview";
@@ -227,7 +227,7 @@ export function linkedAppPurpose(purpose) {
 export function linkedAppHeaderAria(caller, flow) {
   const intl = util.intl;
   if (null == flow) {
-    let tkCyiM = _modDef4379.tkCyiM;
+    let tkCyiM = _modDef4381.tkCyiM;
   } else {
     tkCyiM = obj3[flow];
   }
@@ -235,5 +235,5 @@ export function linkedAppHeaderAria(caller, flow) {
 }
 export function linkedAppChatAria(caller) {
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef4379.rCqv8t, { caller: caller.caller, target: caller.target });
+  return intl.formatToPlainString(_modDef4381.rCqv8t, { caller: caller.caller, target: caller.target });
 }

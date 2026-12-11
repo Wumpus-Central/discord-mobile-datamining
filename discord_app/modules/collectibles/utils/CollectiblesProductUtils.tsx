@@ -1,11 +1,11 @@
-// === Module 8352: CollectiblesProductUtils ===
+// === Module 8357: CollectiblesProductUtils ===
 
-// Module 8352 (CollectiblesProductUtils)
+// Module 8357 (CollectiblesProductUtils)
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
-const isProfileEffectRecord = fn(8347).isProfileEffectRecord;
+const isProfileEffectRecord = fn(8352).isProfileEffectRecord;
 const Constants = fn(1071);
 ({ CurrencyCodes: closure_4, PriceSetAssignmentPurchaseTypes: hasOwnProperty } = Constants);
 const size = fn(2);

@@ -1,16 +1,18 @@
-// === Module 9147: GuildEventRsvpUtils ===
+// === Module 9158: GuildEventRsvpUtils ===
 
-// Module 9147 (GuildEventRsvpUtils)
+// Module 9158 (GuildEventRsvpUtils)
 import util from "util" /* 1113 */;
-import ScheduleUtils from "ScheduleUtils" /* 9130 */;
-import useEventSchedule from "useEventSchedule" /* 9133 */;
-import useEventException from "useEventException" /* 9134 */;
+import _modDef4989 from "module_4989" /* 4989 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
+import ScheduleUtils from "ScheduleUtils" /* 9141 */;
+import useEventSchedule from "useEventSchedule" /* 9144 */;
+import useEventException from "useEventException" /* 9145 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5869 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 
 require = fn;
-const GuildScheduledEventsConstants = fn(5093);
-({ GuildScheduledEventUserResponses: closure_4, GuildScheduledEventStatusDone: hasOwnProperty } = GuildScheduledEventsConstants);
+const GuildScheduledEventsConstants = fn(5097);
+({ GuildScheduledEventUserResponses: hasOwnProperty, GuildScheduledEventStatusDone: closure_6 } = GuildScheduledEventsConstants);
 const ResponseOptions = { SERIES: 0, [0]: "SERIES", RECURRENCE: 1, [1]: "RECURRENCE" };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/utils/GuildEventRsvpUtils.tsx");
@@ -22,14 +24,14 @@ export { ResponseOptions };
 export function getResponseOptions() {
   const obj = { name: null, value: null };
   const intl = util.intl;
-  obj.name = intl.string(util.t.uoorxi);
+  obj.name = intl.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.uoorxi, _modDef4989.kTCAOR));
   obj.value = obj.SERIES;
   items = [obj, ];
-  const obj2 = { name: null, value: null };
+  const obj3 = { name: null, value: null };
   const intl2 = util.intl;
-  obj2.name = intl2.string(util.t.lwZCFT);
-  obj2.value = obj.RECURRENCE;
-  items[1] = obj2;
+  obj3.name = intl2.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.lwZCFT, _modDef4989.hMtFpI));
+  obj3.value = obj.RECURRENCE;
+  items[1] = obj3;
   return items;
 }
 export function handleRsvp(openRsvpPicker) {

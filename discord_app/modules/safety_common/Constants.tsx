@@ -1,6 +1,6 @@
-// === Module 8000: Constants ===
+// === Module 8005: Constants ===
 
-// Module 8000 (Constants)
+// Module 8005 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_common/Constants.tsx");

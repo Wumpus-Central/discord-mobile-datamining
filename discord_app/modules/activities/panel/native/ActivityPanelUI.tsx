@@ -1,17 +1,17 @@
-// === Module 19987: ActivityPanelUI ===
+// === Module 20018: ActivityPanelUI ===
 
-// Module 19987 (ActivityPanelUI)
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18805 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19986 */;
-import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 20006 */;
+// Module 20018 (ActivityPanelUI)
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18831 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20017 */;
+import ActivityPanelSystemUIManagerDefault from "ActivityPanelSystemUIManager" /* 20037 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 function renderActivityOrPIP(id, arg1, transitionState, transitionCleanUp) {
   if ("pip" === arg1) {
-    let tmp4 = 19988;
+    let tmp4 = 20019;
   } else {
-    tmp4 = 19993;
+    tmp4 = 20024;
   }
   return metroImportDefault(importDefault(tmp4), { transitionState, transitionCleanUp }, id);
 }
@@ -52,7 +52,7 @@ class BaseActivityPanelUI {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet: hasOwnProperty } = get_ActivityIndicator);
-const ActivityPanelModes = fn(5435).ActivityPanelModes;
+const ActivityPanelModes = fn(5439).ActivityPanelModes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_12 = [];

@@ -1,15 +1,15 @@
-// === Module 8234: ManualReviewDecidedTeenAlertModal ===
+// === Module 8239: ManualReviewDecidedTeenAlertModal ===
 
-// Module 8234 (ManualReviewDecidedTeenAlertModal)
+// Module 8239 (ManualReviewDecidedTeenAlertModal)
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef3697 from "module_3697" /* 3697 */;
-import AlertModal from "AlertModal" /* 5685 */;
-import Text_Text from "Text/Text" /* 5759 */;
+import _modDef3699 from "module_3699" /* 3699 */;
+import AlertModal from "AlertModal" /* 5688 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const FALLBACK_TEEN_AGE_RANGE = fn(5894).FALLBACK_TEEN_AGE_RANGE;
+const FALLBACK_TEEN_AGE_RANGE = fn(5897).FALLBACK_TEEN_AGE_RANGE;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/native/ManualReviewDecidedTeenAlertModal.tsx");
@@ -21,19 +21,19 @@ export default function ManualReviewDecidedTeenAlertModal(teenAgeRange) {
       variant: "body-md/normal",
       color: "text-link",
       onPress() {
-        const obj = closure_1_1(8029);
+        const obj = closure_1_1(8034);
         const intl = closure_1_0(1113).intl;
-        return obj.openUrl(closure_1_1(2195).getArticleURL(intl.string(closure_1_1(3697).agiNYw)));
+        return obj.openUrl(closure_1_1(2195).getArticleURL(intl.string(closure_1_1(3699).agiNYw)));
       },
       children
     }, key);
   }
   let obj = { title: null, content: null, actions: null, trackingProps: null };
   let intl = util.intl;
-  obj.title = intl.string(_modDef3697.AA3xYb);
+  obj.title = intl.string(_modDef3699.AA3xYb);
   const intl2 = util.intl;
   const format = intl2.format;
-  const tmp4 = _modDef3697;
+  const tmp4 = _modDef3699;
   if (teenAgeRange.decidedPassed) {
     if (teenAgeRange == null) {
       teenAgeRange = FALLBACK_TEEN_AGE_RANGE;

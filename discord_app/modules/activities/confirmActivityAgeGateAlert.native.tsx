@@ -1,12 +1,12 @@
-// === Module 12259: confirmActivityAgeGateAlert ===
+// === Module 12276: confirmActivityAgeGateAlert ===
 
-// Module 12259 (confirmActivityAgeGateAlert)
+// Module 12276 (confirmActivityAgeGateAlert)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import ActivityAnnouncementDefault from "ActivityAnnouncement" /* 12260 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ActivityAnnouncementDefault from "ActivityAnnouncement" /* 12277 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function ConfirmActivityGateContent(children) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 const obj2 = { alertContainer: { display: "flex", alignItems: "center", padding: 8 }, alertBodyText: { fontSize: 16, lineHeight: 24, color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, textAlign: "center" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

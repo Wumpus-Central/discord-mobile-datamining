@@ -1,6 +1,6 @@
-// === Module 9503: DisplayedInviteStore ===
+// === Module 9514: DisplayedInviteStore ===
 
-// Module 9503 (DisplayedInviteStore)
+// Module 9514 (DisplayedInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

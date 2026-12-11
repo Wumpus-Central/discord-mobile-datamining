@@ -1,8 +1,8 @@
-// === Module 17340: GuildRoleSubscriptionCancelSettingScreen ===
+// === Module 17361: GuildRoleSubscriptionCancelSettingScreen ===
 
-// Module 17340 (GuildRoleSubscriptionCancelSettingScreen)
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7358 */;
-import UserSettingsGuildRoleSubscriptionsCancelDefault from "UserSettingsGuildRoleSubscriptionsCancel" /* 17341 */;
+// Module 17361 (GuildRoleSubscriptionCancelSettingScreen)
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7363 */;
+import UserSettingsGuildRoleSubscriptionsCancelDefault from "UserSettingsGuildRoleSubscriptionsCancel" /* 17362 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

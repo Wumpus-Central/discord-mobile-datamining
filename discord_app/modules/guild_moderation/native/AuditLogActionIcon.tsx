@@ -1,13 +1,13 @@
-// === Module 20555: AuditLogActionIcon ===
+// === Module 20586: AuditLogActionIcon ===
 
-// Module 20555 (AuditLogActionIcon)
+// Module 20586 (AuditLogActionIcon)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import ChatIcon from "ChatIcon" /* 6790 */;
-import RobotIcon2 from "RobotIcon" /* 12113 */;
-import _modDef20560 from "module_20560" /* 20560 */;
-import _modDef20561 from "module_20561" /* 20561 */;
-import _modDef20562 from "module_20562" /* 20562 */;
+import ChatIcon from "ChatIcon" /* 6795 */;
+import RobotIcon2 from "RobotIcon" /* 12125 */;
+import _modDef20591 from "module_20591" /* 20591 */;
+import _modDef20592 from "module_20592" /* 20592 */;
+import _modDef20593 from "module_20593" /* 20593 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,13 +16,13 @@ function AuditIcons(action) {
   const tmp = closure_10();
   const tmp2 = hasOwnProperty(action);
   if (constants.CREATE === tmp2) {
-    let tmp4 = _modDef20560;
+    let tmp4 = _modDef20591;
   } else if (constants.UPDATE === tmp2) {
-    tmp4 = _modDef20561;
+    tmp4 = _modDef20592;
   } else {
     tmp4 = null;
     if (constants.DELETE === tmp2) {
-      tmp4 = _modDef20562;
+      tmp4 = _modDef20593;
     }
   }
   if (action === constants2.MESSAGE_DELETE) {
@@ -51,20 +51,20 @@ function AuditIcons(action) {
   return React6(View, obj);
 }
 const View = fn(17).View;
-const AuditLogRecord = fn(20550);
+const AuditLogRecord = fn(20581);
 ({ getTargetType: closure_4, getActionType: hasOwnProperty } = AuditLogRecord);
 const Constants = fn(1071);
 ({ AuditLogTargetTypes, AuditLogActionTypes: closure_6, AuditLogActions: metroImportDefault } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 const obj2 = { actionImageContainer: { height: 24, width: 24 }, actionImageOverlay: null, iconComponent: null, actionImage: null };
 let size = { borderRadius: nativeDefault.radii.round, width: 13, height: 13, bottom: 0, right: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.actionImageOverlay = size;
 obj2.iconComponent = { width: 22, height: 22 };
 obj2.actionImage = { position: "absolute" };
 let closure_10 = createStyles.createStyles(obj2);
-let obj3 = { [ALL]: fn(20556).ListBulletsIcon, [CHANNEL]: fn(20490).ChannelListIcon, [CHANNEL_OVERWRITE]: fn(20490).ChannelListIcon, [EMOJI]: fn(9512).ReactionIcon, [GUILD]: fn(5972).CircleInformationIcon, [GUILD_PROFILE]: fn(5972).CircleInformationIcon, [INTEGRATION]: fn(19720).PuzzlePieceIcon, [INVITE]: fn(5964).LinkIcon, [ROLE]: fn(11161).FlagIcon, [USER]: fn(6808).GroupIcon, [WEBHOOK]: fn(19617).WebhookIcon, [STAGE_INSTANCE]: fn(6816).StageIcon, [GUILD_SCHEDULED_EVENT]: fn(9262).CalendarIcon, [GUILD_SCHEDULED_EVENT_EXCEPTION]: fn(9262).CalendarIcon, [THREAD]: fn(6792).ThreadIcon, [STICKER]: fn(10934).StickerIcon, [APPLICATION_COMMAND]: fn(12204).SlashBoxIcon, [AUTO_MODERATION_RULE]: fn(19617).WebhookIcon, [GUILD_SOUNDBOARD]: fn(13519).SoundboardIcon, [ONBOARDING_PROMPT]: fn(6808).GroupIcon, [GUILD_ONBOARDING]: fn(6808).GroupIcon, [HOME_SETTINGS]: fn(6808).GroupIcon, [GUILD_MEMBER_VERIFICATION]: fn(6808).GroupIcon, [VOICE_CHANNEL_STATUS]: fn(20490).ChannelListIcon, [GUILD_HOME]: fn(20558).HomeIcon, [UNKNOWN]: fn(10448).CircleQuestionIcon };
+let obj3 = { [ALL]: fn(20587).ListBulletsIcon, [CHANNEL]: fn(20521).ChannelListIcon, [CHANNEL_OVERWRITE]: fn(20521).ChannelListIcon, [EMOJI]: fn(9523).ReactionIcon, [GUILD]: fn(5975).CircleInformationIcon, [GUILD_PROFILE]: fn(5975).CircleInformationIcon, [INTEGRATION]: fn(19751).PuzzlePieceIcon, [INVITE]: fn(5967).LinkIcon, [ROLE]: fn(11172).FlagIcon, [USER]: fn(6813).GroupIcon, [WEBHOOK]: fn(19648).WebhookIcon, [STAGE_INSTANCE]: fn(6821).StageIcon, [GUILD_SCHEDULED_EVENT]: fn(9273).CalendarIcon, [GUILD_SCHEDULED_EVENT_EXCEPTION]: fn(9273).CalendarIcon, [THREAD]: fn(6797).ThreadIcon, [STICKER]: fn(10945).StickerIcon, [APPLICATION_COMMAND]: fn(12221).SlashBoxIcon, [AUTO_MODERATION_RULE]: fn(19648).WebhookIcon, [GUILD_SOUNDBOARD]: fn(13536).SoundboardIcon, [ONBOARDING_PROMPT]: fn(6813).GroupIcon, [GUILD_ONBOARDING]: fn(6813).GroupIcon, [HOME_SETTINGS]: fn(6813).GroupIcon, [GUILD_MEMBER_VERIFICATION]: fn(6813).GroupIcon, [VOICE_CHANNEL_STATUS]: fn(20521).ChannelListIcon, [GUILD_HOME]: fn(20589).HomeIcon, [UNKNOWN]: fn(10457).CircleQuestionIcon };
 ({ ALL, CHANNEL, CHANNEL_OVERWRITE, EMOJI, GUILD, GUILD_PROFILE, INTEGRATION, INVITE, ROLE, USER, WEBHOOK, STAGE_INSTANCE, GUILD_SCHEDULED_EVENT, GUILD_SCHEDULED_EVENT_EXCEPTION, THREAD, STICKER, APPLICATION_COMMAND, AUTO_MODERATION_RULE, GUILD_SOUNDBOARD, ONBOARDING_PROMPT, GUILD_ONBOARDING, HOME_SETTINGS, GUILD_MEMBER_VERIFICATION, VOICE_CHANNEL_STATUS, GUILD_HOME, UNKNOWN } = AuditLogTargetTypes);
 size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_moderation/native/AuditLogActionIcon.tsx");

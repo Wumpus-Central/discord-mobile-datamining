@@ -1,12 +1,12 @@
-// === Module 9246: getChannelA11yLabel ===
+// === Module 9257: getChannelA11yLabel ===
 
-// Module 9246 (getChannelA11yLabel)
+// Module 9257 (getChannelA11yLabel)
 import util from "util" /* 1113 */;
-import UserUtils from "UserUtils" /* 5293 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6781 */;
-import utils from "utils" /* 8689 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import UserUtils from "UserUtils" /* 5297 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6786 */;
+import utils from "utils" /* 8700 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -335,6 +335,8 @@ export function getStatusLabel(status) {
     return UserUtils.humanizeStatus(constants2.DND);
   } else if (constants2.INVISIBLE === status) {
     return UserUtils.humanizeStatus(constants2.INVISIBLE);
+  } else if (constants2.OFFLINE === status) {
+    return UserUtils.humanizeStatus(constants2.OFFLINE);
   } else {
     return "";
   }
@@ -354,22 +356,23 @@ export function getChannelA11yHint(userStatus) {
   } else {
     if (channel.type === constants.DM) {
       if (null != userStatus) {
-        let ONLINE = constants2;
         if (constants2.ONLINE === userStatus) {
-          ONLINE = ONLINE.ONLINE;
-          let str = UserUtils.humanizeStatus(ONLINE);
+          let str = UserUtils.humanizeStatus(constants2.ONLINE);
+        } else if (constants2.IDLE === userStatus) {
+          str = UserUtils.humanizeStatus(constants2.IDLE);
+        } else if (constants2.DND === userStatus) {
+          str = UserUtils.humanizeStatus(constants2.DND);
+        } else if (constants2.INVISIBLE === userStatus) {
+          str = UserUtils.humanizeStatus(constants2.INVISIBLE);
         } else {
-          if (ONLINE.IDLE === userStatus) {
-            str = UserUtils.humanizeStatus(ONLINE.IDLE);
-          } else if (ONLINE.DND !== userStatus) {
-            str = "";
-            if (ONLINE.INVISIBLE === userStatus) {
-              str = UserUtils.humanizeStatus(ONLINE.INVISIBLE);
-            }
+          str = "";
+          if (constants2.OFFLINE === userStatus) {
+            str = UserUtils.humanizeStatus(constants2.OFFLINE);
           }
-          str = UserUtils.humanizeStatus(ONLINE.DND);
         }
-        items.push(str);
+        if ("" !== str) {
+          items.push(str);
+        }
       }
     }
     let joined;

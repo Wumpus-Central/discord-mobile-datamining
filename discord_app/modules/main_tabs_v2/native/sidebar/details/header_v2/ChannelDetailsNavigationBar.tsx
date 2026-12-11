@@ -1,23 +1,23 @@
-// === Module 19619: ChannelDetailsNavigationBar ===
+// === Module 19650: ChannelDetailsNavigationBar ===
 
-// Module 19619 (ChannelDetailsNavigationBar)
+// Module 19650 (ChannelDetailsNavigationBar)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import native from "native" /* 5298 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import _modDef7417 from "module_7417" /* 7417 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8266 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10665 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12170 */;
-import useSearchContext from "useSearchContext" /* 13250 */;
-import TrackingDefault from "Tracking" /* 13312 */;
-import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19492 */;
+import native from "native" /* 5302 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import _modDef7422 from "module_7422" /* 7422 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8271 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10674 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12185 */;
+import useSearchContext from "useSearchContext" /* 13267 */;
+import TrackingDefault from "Tracking" /* 13329 */;
+import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 19523 */;
 import noop from "module_19" /* 19 */;
-import LurkingStore from "LurkingStore" /* 5171 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5172 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
+import LurkingStore from "LurkingStore" /* 5175 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 
 const _modDef1659 = _mod1659;
 
@@ -43,18 +43,18 @@ function MuteButton(channelId) {
     navigation.navigate("sidebar", { screen: constants2.MUTE, channelId, source: "channel-details-navigation-bar" });
   }, items1);
   const obj2 = channelId(1506);
-  const token = channelId(5750).useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
-  const obj3 = channelId(5750);
+  const token = channelId(5753).useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
+  const obj3 = channelId(5753);
   const tmp5 = navigation;
-  const token1 = channelId(5750).useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
+  const token1 = channelId(5753).useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
   const obj5 = { accessibilityLabel: null, onPress: null, variant: null, size: null, icon: null };
   const intl = channelId(1113).intl;
   obj5.accessibilityLabel = intl.string(channelId(1113).t.w4m945);
   obj5.onPress = callback;
   obj5.variant = token1;
   obj5.size = token;
-  obj5.icon = tmp5(stateFromStores ? 10882 : 8440);
-  return closure_15(channelId(8095).IconButton, obj5, constants.MUTE);
+  obj5.icon = tmp5(stateFromStores ? 10893 : 8445);
+  return closure_15(channelId(8100).IconButton, obj5, constants.MUTE);
 }
 function SearchButton(channelId) {
   channelId = channelId.channelId;
@@ -75,20 +75,20 @@ function SearchButton(channelId) {
   const items1 = [ChannelStore];
   const stateFromStores = channelId(504).useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
   let obj = channelId(504);
-  const shouldHideChannelContent = channelId(5901).useShouldHideChannelContent(stateFromStores);
-  let obj2 = channelId(5901);
-  const token = channelId(5750).useToken(nativeDefault.modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
-  const obj3 = channelId(5750);
-  const token1 = channelId(5750).useToken(nativeDefault.modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
+  const shouldHideChannelContent = channelId(5904).useShouldHideChannelContent(stateFromStores);
+  let obj2 = channelId(5904);
+  const token = channelId(5753).useToken(nativeDefault.modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
+  const obj3 = channelId(5753);
+  const token1 = channelId(5753).useToken(nativeDefault.modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
   const obj5 = { accessibilityLabel: null, onPress: null, variant: null, size: null, icon: null, disabled: null };
   const intl = channelId(1113).intl;
   obj5.accessibilityLabel = intl.string(channelId(1113).t["5h0QOP"]);
   obj5.onPress = callback;
   obj5.variant = token1;
   obj5.size = token;
-  obj5.icon = _modDef7417;
+  obj5.icon = _modDef7422;
   obj5.disabled = shouldHideChannelContent;
-  return closure_15(channelId(8095).IconButton, obj5, constants.SEARCH);
+  return closure_15(channelId(8100).IconButton, obj5, constants.SEARCH);
 }
 function SettingsButton(channel) {
   channel = channel.channel;
@@ -107,17 +107,17 @@ function SettingsButton(channel) {
     }
   }, items);
   const obj = channel(1506);
-  const token = channel(5750).useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
-  let obj2 = channel(5750);
-  const token1 = channel(5750).useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
+  const token = channel(5753).useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
+  let obj2 = channel(5753);
+  const token1 = channel(5753).useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
   let obj4 = { accessibilityLabel: null, onPress: null, accessibilityRole: "button", variant: null, size: null, icon: null };
   const intl = channel(1113).intl;
   obj4.accessibilityLabel = intl.string(channel(1113).t["3D5yo/"]);
   obj4.onPress = callback;
   obj4.variant = token1;
   obj4.size = token;
-  obj4.icon = navigation(10734);
-  return closure_15(channel(8095).IconButton, obj4, constants.SETTINGS);
+  obj4.icon = navigation(10743);
+  return closure_15(channel(8100).IconButton, obj4, constants.SETTINGS);
 }
 function SearchBar(channel) {
   channel = channel.channel;
@@ -293,20 +293,20 @@ function getItemKey(arg0) {
   return arg0;
 }
 const View = fn(17).View;
-const ChannelDetailsStore = fn(9093);
+const ChannelDetailsStore = fn(9104);
 ({ setIsChannelDetailsSearchActive: closure_9, useIsChannelDetailsSearchActive: closure_10 } = ChannelDetailsStore);
-const ChannelDetailsConstants = fn(10668);
+const ChannelDetailsConstants = fn(10677);
 ({ ChannelDetailsButtonTypes: closure_11, ChannelDetailsNavigatorScreens: closure_12 } = ChannelDetailsConstants);
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
-let closure_14 = fn(9094).SearchEntrypointAnalyticsLocations;
+let closure_14 = fn(9105).SearchEntrypointAnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5238);
-let obj = { container: { position: "relative", zIndex: 1, height: fn(13336).SEARCH_BAR_HEIGHT, marginTop: nativeDefault.space.PX_8 }, navigationHeader: null, backButton: null, buttonsContainer: null, searchHeader: null };
-let obj3 = { position: "relative", zIndex: 1, height: fn(13336).SEARCH_BAR_HEIGHT, marginTop: nativeDefault.space.PX_8 };
-obj.navigationHeader = { flexDirection: "row", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, position: "absolute", height: fn(13336).SEARCH_BAR_HEIGHT };
+const createStyles = fn(5242);
+let obj = { container: { position: "relative", zIndex: 1, height: fn(13353).SEARCH_BAR_HEIGHT, marginTop: nativeDefault.space.PX_8 }, navigationHeader: null, backButton: null, buttonsContainer: null, searchHeader: null };
+let obj3 = { position: "relative", zIndex: 1, height: fn(13353).SEARCH_BAR_HEIGHT, marginTop: nativeDefault.space.PX_8 };
+obj.navigationHeader = { flexDirection: "row", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, position: "absolute", height: fn(13353).SEARCH_BAR_HEIGHT };
 obj.backButton = { alignSelf: "stretch", justifyContent: "center" };
-let obj4 = { flexDirection: "row", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, position: "absolute", height: fn(13336).SEARCH_BAR_HEIGHT };
+let obj4 = { flexDirection: "row", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_4, position: "absolute", height: fn(13353).SEARCH_BAR_HEIGHT };
 obj.buttonsContainer = { flex: 1, flexDirection: "row", gap: nativeDefault.modules.mobile.CHANNEL_DETAILS_NAV_BUTTONS_GAP, justifyContent: "flex-end" };
 obj.searchHeader = { position: "absolute" };
 let closure_17 = createStyles.createStyles(obj);

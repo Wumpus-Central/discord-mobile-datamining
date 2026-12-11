@@ -1,20 +1,20 @@
-// === Module 9724: AnalyticsActions ===
+// === Module 9735: AnalyticsActions ===
 
-// Module 9724 (AnalyticsActions)
+// Module 9735 (AnalyticsActions)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5618 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6069 */;
-import QuestTypes from "QuestTypes" /* 6106 */;
-import AdCreativeType from "AdCreativeType" /* 6110 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9727 */;
-import QuestDataUtils from "QuestDataUtils" /* 9729 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9730 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9732 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9735 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6072 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9738 */;
+import QuestDataUtils from "QuestDataUtils" /* 9740 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9741 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9743 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9725 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9736 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import QuestStore from "QuestStore" /* 9685 */;
+import QuestStore from "QuestStore" /* 9696 */;
 
 require = fn;
 function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExtendSession) {
@@ -176,7 +176,7 @@ function getCommonClickEventProperties() {
 let closure_13 = async function _getCommonClickEventProperties() {
   closure_2 = tmp2;
   ({ questContent: closure_130_0, questContentPosition: closure_130_1, questContentRowIndex: closure_130_2, questContentCTA: closure_130_3, impressionId: closure_130_4, clickId: closure_130_5 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const _Date = Date;
   closure_130_6 = Date.now();
   await closure_131_0(closure_131_2[14]).getAdUser(closure_131_0(closure_131_2[10]).getQuestContentName(closure_130_0));
@@ -223,7 +223,7 @@ let closure_14 = async function _trackQuestContentClicked(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -252,7 +252,7 @@ let closure_14 = async function _trackQuestContentClicked(arg0) {
           let adTrafficMetadataSealed;
           c9 = 1;
           c10 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -311,7 +311,7 @@ let closure_14 = async function _trackQuestContentClicked(arg0) {
         obj6.sourceQuestContent = closure_135_8;
         set(obj6);
         c10 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp29) {
       c10 = tmp;
@@ -330,7 +330,7 @@ let closure_15 = async function _trackAdContentClicked(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -359,7 +359,7 @@ let closure_15 = async function _trackAdContentClicked(arg0) {
           ({ adContentId: closure_132_0, relatedQuestId: closure_132_1, adCreativeType: closure_132_2, questContent: closure_132_3, questContentCTA: closure_132_4, questContentPosition: closure_132_5, questContentRowIndex: closure_132_6, impressionId: closure_132_7, trackGuildAndChannelMetadata: closure_132_8, sourceQuestContent: closure_132_9 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -392,7 +392,7 @@ let closure_15 = async function _trackAdContentClicked(arg0) {
         obj5.sourceQuestContent = closure_132_9;
         dependencyMap(obj5);
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp16) {
       c6 = tmp;

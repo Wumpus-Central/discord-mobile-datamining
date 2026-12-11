@@ -1,6 +1,6 @@
-// === Module 8482: getHumanizedCallDuration ===
+// === Module 8487: getHumanizedCallDuration ===
 
-// Module 8482 (getHumanizedCallDuration)
+// Module 8487 (getHumanizedCallDuration)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/getHumanizedCallDuration.tsx");

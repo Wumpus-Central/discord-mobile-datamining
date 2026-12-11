@@ -1,10 +1,10 @@
-// === Module 13267: GuildDirectoryActionCreators ===
+// === Module 13284: GuildDirectoryActionCreators ===
 
-// Module 13267 (GuildDirectoryActionCreators)
+// Module 13284 (GuildDirectoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5911 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13254 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13271 */;
 import "debounce";
 import debounce_mod from "debounce" /* 551 */;
 
@@ -21,7 +21,7 @@ let closure_7 = async function _addDirectoryGuildEntry(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -49,7 +49,7 @@ let closure_7 = async function _addDirectoryGuildEntry(arg0) {
           closure_132_4 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -86,7 +86,7 @@ let closure_7 = async function _addDirectoryGuildEntry(arg0) {
         const obj11 = { type: "GUILD_DIRECTORY_ENTRY_CREATE", channelId: closure_132_0, entry: closure_132_4.body };
         closure_133_1(closure_133_2[5]).dispatch(obj11);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp18) {
       c7 = tmp;
@@ -105,7 +105,7 @@ let closure_8 = async function _updateDirectoryEntry(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -133,7 +133,7 @@ let closure_8 = async function _updateDirectoryEntry(arg0) {
           closure_132_4 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -166,7 +166,7 @@ let closure_8 = async function _updateDirectoryEntry(arg0) {
         const obj8 = { type: "GUILD_DIRECTORY_ENTRY_UPDATE", channelId: closure_132_0, entry: closure_132_4.body };
         closure_133_1(closure_133_2[5]).dispatch(obj8);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp18) {
       c7 = tmp;
@@ -200,7 +200,7 @@ let closure_9 = async function _fetchGuildEntriesForIds(arg0) {
     return value;
   })();
 };
-const DirectoryEntryCategories = fn(13256).DirectoryEntryCategories;
+const DirectoryEntryCategories = fn(13273).DirectoryEntryCategories;
 let Endpoints = fn(1071).Endpoints;
 asyncGeneratorStep(async (arg0, category_id) => {
   closure_0 = arg0;
@@ -276,7 +276,7 @@ let closure_0 = asyncGeneratorStep(async (channelId, query) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

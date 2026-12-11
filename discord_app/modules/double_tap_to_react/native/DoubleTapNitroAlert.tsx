@@ -1,20 +1,20 @@
-// === Module 8474: DoubleTapNitroAlert ===
+// === Module 8479: DoubleTapNitroAlert ===
 
-// Module 8474 (DoubleTapNitroAlert)
+// Module 8479 (DoubleTapNitroAlert)
 import util from "util" /* 1113 */;
-import AlertModal from "AlertModal" /* 5685 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6968 */;
-import openUserSettings from "openUserSettings" /* 8263 */;
+import AlertModal from "AlertModal" /* 5688 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6973 */;
+import openUserSettings from "openUserSettings" /* 8268 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const NITRO_UPSELL_ALERT_KEY = fn(8470).NITRO_UPSELL_ALERT_KEY;
+const NITRO_UPSELL_ALERT_KEY = fn(8475).NITRO_UPSELL_ALERT_KEY;
 const UserSettingsSections = fn(1071).UserSettingsSections;
-const MobileUserSettings = fn(8475).MobileUserSettings;
+const MobileUserSettings = fn(8480).MobileUserSettings;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_10 = createStyles.createStyles({ icon: { alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/double_tap_to_react/native/DoubleTapNitroAlert.tsx");

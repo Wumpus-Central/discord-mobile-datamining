@@ -1,16 +1,18 @@
-// === Module 9900: activityLaunchErrorUtils ===
+// === Module 9911: activityLaunchErrorUtils ===
 
-// Module 9900 (activityLaunchErrorUtils)
+// Module 9911 (activityLaunchErrorUtils)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6173 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7833 */;
-import InteractionUtils from "InteractionUtils" /* 8670 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9902 */;
+import _modDef4989 from "module_4989" /* 4989 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6176 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7838 */;
+import InteractionUtils from "InteractionUtils" /* 8681 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9913 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9901 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5438 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9912 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5442 */;
 
 require = fn;
 let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
@@ -24,7 +26,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -48,7 +50,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
           closure_131_5 = undefined;
           let articleURL;
           const intl9 = util.intl;
-          closure_131_5 = intl9.string(util.t["IOy+I5"]);
+          closure_131_5 = intl9.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t["IOy+I5"], _modDef4989.KxWFP3));
           if (_require instanceof EmbeddedActivityClientErrorDefault) {
             ClientError2 = ClientError.ClientError;
             reason2 = _require.reason;
@@ -108,7 +110,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
           if (null == closure_132_4.getCountryCode()) {
             c5 = 2;
             c6 = 1;
-            const obj10 = { value: closure_132_1(closure_132_2[12]).getLocationMetadata(), done: false };
+            const obj10 = { value: closure_132_1(closure_132_2[14]).getLocationMetadata(), done: false };
             return obj10;
           } else {
             const countryCode = closure_132_4.getCountryCode();
@@ -117,13 +119,13 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
               alpha2 = countryCode.alpha2;
             }
             if ("BR" === alpha2) {
-              articleURL = closure_132_1(closure_132_2[13]).getArticleURL("42704051358359");
+              articleURL = closure_132_1(closure_132_2[15]).getArticleURL("42704051358359");
               const intl11 = closure_132_0(closure_132_2[6]).intl;
               const obj11 = { supportArticleUrl: null };
-              const obj13 = { href: articleURL, children: articleURL };
-              obj11.supportArticleUrl = closure_132_8(closure_132_1(closure_132_2[14]), obj13, "supportArticleUrl");
+              const obj14 = { href: articleURL, children: articleURL };
+              obj11.supportArticleUrl = closure_132_8(closure_132_1(closure_132_2[16]), obj14, "supportArticleUrl");
               closure_131_5 = intl11.format(closure_132_0(closure_132_2[6]).t.GJ27pD, obj11);
-              const obj12 = closure_132_1(closure_132_2[13]);
+              const obj13 = closure_132_1(closure_132_2[15]);
             }
           }
         }
@@ -133,8 +135,8 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
           throw value;
         } else if (arg0 === 2) {
           c6 = 3;
-          const obj14 = { value, done: true };
-          return obj14;
+          const obj15 = { value, done: true };
+          return obj15;
         }
       } else if (arg0 === 1) {
         c6 = 3;
@@ -145,15 +147,15 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
         return obj;
       }
       const reason = closure_131_0.reason;
-      if (closure_132_1(closure_132_2[7]).Reasons.PRIMARY_APP_COMMAND_NOT_FOUND === reason) {
+      if (closure_132_1(closure_132_2[9]).Reasons.PRIMARY_APP_COMMAND_NOT_FOUND === reason) {
         if (closure_132_5.inDevModeForApplication(closure_131_1)) {
           const intl8 = closure_132_0(closure_132_2[6]).intl;
           closure_131_5 = intl8.string(closure_132_0(closure_132_2[6]).t.hXRXfz);
         }
-      } else if (closure_132_1(closure_132_2[7]).Reasons.INVALID_CHANNEL === reason) {
+      } else if (closure_132_1(closure_132_2[9]).Reasons.INVALID_CHANNEL === reason) {
         const intl7 = closure_132_0(closure_132_2[6]).intl;
         closure_131_5 = intl7.string(closure_132_0(closure_132_2[6]).t.j29zCr);
-      } else if (closure_132_1(closure_132_2[7]).Reasons.LEGACY_LAUNCH_CLIENT_VALIDATION_FAILED === reason) {
+      } else if (closure_132_1(closure_132_2[9]).Reasons.LEGACY_LAUNCH_CLIENT_VALIDATION_FAILED === reason) {
         detailCode = closure_131_0.detailCode;
       }
     } catch (tmp102) {
@@ -162,7 +164,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
     }
   }
 };
-const DevShelfFetchState = fn(5438).DevShelfFetchState;
+const DevShelfFetchState = fn(5442).DevShelfFetchState;
 const AbortCodes = fn(1071).AbortCodes;
 const jsx = fn(21).jsx;
 const ActivityLaunchFailErrorType = { ClientError: 0, [0]: "ClientError", CallbackError: 1, [1]: "CallbackError", ApiError: 2, [2]: "ApiError" };

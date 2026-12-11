@@ -1,6 +1,6 @@
-// === Module 11664: participantHasVideo ===
+// === Module 11676: participantHasVideo ===
 
-// Module 11664 (participantHasVideo)
+// Module 11676 (participantHasVideo)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
@@ -53,9 +53,9 @@ function canRenderParticipantVideo(participant) {
   }
   return tmp;
 }
-const CallConstants = fn(5445);
+const CallConstants = fn(5449);
 ({ ParticipantTypes: closure_4, isStreamParticipant: hasOwnProperty, isUserParticipant: closure_6 } = CallConstants);
-const Features = fn(5449).Features;
+const Features = fn(5453).Features;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/participantHasVideo.tsx");
 

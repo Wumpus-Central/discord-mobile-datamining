@@ -1,22 +1,22 @@
-// === Module 14317: PostMessageTransport ===
+// === Module 14334: PostMessageTransport ===
 
-// Module 14317 (PostMessageTransport)
+// Module 14334 (PostMessageTransport)
 import DurationsDefault from "Durations" /* 1088 */;
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7834 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7836 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14318 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7839 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7841 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14335 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import FramesStore from "FramesStore" /* 5432 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import FramesStore from "FramesStore" /* 5436 */;
 
 require = fn;
-let Constants = fn(5917);
+let Constants = fn(5920);
 ({ MAX_POST_MESSAGE_STRING_LENGTH: metroImportDefault, RPC_EMBEDDED_APP_SCOPE: closure_8 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_9, ComponentActions: closure_10, RPCCloseCodes: closure_11, RPCErrors: closure_12, RPCCommands: map1 } = Constants);
-const asLaunched = fn(5433).asLaunched;
+const asLaunched = fn(5437).asLaunched;
 let closure_15 = 10 * DurationsDefault.Millis.SECOND;
 const map = new Map();
 map1 = new Map();
@@ -61,9 +61,9 @@ class PostMessageTransport extends EventEmitter {
           [tmp, tmp2] = item;
           const obj2 = { application_id: tmp, channel_id: null, guild_id: null, timeout_ms: null };
           const obj = closure_1_1(1258);
-          obj2.channel_id = closure_1_0(5159).getEmbeddedActivityLocationChannelId(tmp2.location);
-          const obj3 = closure_1_0(5159);
-          obj2.guild_id = closure_1_0(5159).getEmbeddedActivityLocationGuildId(tmp2.location);
+          obj2.channel_id = closure_1_0(5163).getEmbeddedActivityLocationChannelId(tmp2.location);
+          const obj3 = closure_1_0(5163);
+          obj2.guild_id = closure_1_0(5163).getEmbeddedActivityLocationGuildId(tmp2.location);
           obj2.timeout_ms = timeout_ms;
           obj.track(constants.ACTIVITY_HANDSHAKE_TIMED_OUT, obj2);
         });
@@ -159,7 +159,7 @@ class PostMessageTransport extends EventEmitter {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -320,7 +320,7 @@ class PostMessageTransport extends EventEmitter {
               logger2.info("Socket Validated: " + closure_132_7.id);
               c7 = 0;
               constants = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               const logger = closure_133_1.logger;
               const _HermesInternal = HermesInternal;
@@ -369,7 +369,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -416,7 +416,7 @@ class PostMessageTransport extends EventEmitter {
               c5 = 0;
               closure_131_1.disconnectSocket(closure_130_0, closure_130_1);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             c5 = 0;
@@ -592,7 +592,7 @@ prototype["handleFrameTicketRefresh"] = function handleFrameTicketRefresh(contex
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "JSON", done: null };
+                                  return { value: "IconComponent", done: "IconComponent" };
                                 }
                               } else {
                                 try {
@@ -658,7 +658,7 @@ prototype["handleFrameTicketRefresh"] = function handleFrameTicketRefresh(contex
                                         const pendingTicketRefreshes2 = tmp59.pendingTicketRefreshes;
                                         pendingTicketRefreshes2.delete(source.iframeId);
                                         c5 = 3;
-                                        return { value: "JSON", done: null };
+                                        return { value: "IconComponent", done: "IconComponent" };
                                       }
                                     } else if (arg0 === 1) {
                                       c5 = 3;

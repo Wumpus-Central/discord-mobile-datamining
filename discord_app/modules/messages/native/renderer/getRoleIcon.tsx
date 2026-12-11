@@ -1,8 +1,8 @@
-// === Module 8533: getRoleIcon ===
+// === Module 8538: getRoleIcon ===
 
-// Module 8533 (getRoleIcon)
+// Module 8538 (getRoleIcon)
 import util from "util" /* 1113 */;
-import useRoleIconProps from "useRoleIconProps" /* 7693 */;
+import useRoleIconProps from "useRoleIconProps" /* 7698 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/getRoleIcon.tsx");

@@ -1,22 +1,22 @@
-// === Module 19614: AutocompleteScreen ===
+// === Module 19645: AutocompleteScreen ===
 
-// Module 19614 (AutocompleteScreen)
-import UserUtilsDefault from "UserUtils" /* 5293 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13290 */;
-import TrackingDefault from "Tracking" /* 13312 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13319 */;
-import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 19616 */;
+// Module 19645 (AutocompleteScreen)
+import UserUtilsDefault from "UserUtils" /* 5297 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13307 */;
+import TrackingDefault from "Tracking" /* 13329 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13336 */;
+import AutocompleteScreenUtils from "AutocompleteScreenUtils" /* 19647 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchAutocompleteStore from "SearchAutocompleteStore" /* 19615 */;
-import SearchQueryStore from "SearchQueryStore" /* 13305 */;
+import SearchAutocompleteStore from "SearchAutocompleteStore" /* 19646 */;
+import SearchQueryStore from "SearchQueryStore" /* 13322 */;
 
 require = fn;
-const SearchConstants = fn(9095);
+const SearchConstants = fn(9106);
 ({ SearchListItemTypes: closure_10, SearchQueryTagTypes: closure_11, USER_ESTIMATED_ITEM_SIZE: closure_12 } = SearchConstants);
 const Constants = fn(1071);
 ({ SearchPopoutModes: map1, SearchTokenTypes: closure_14 } = Constants);

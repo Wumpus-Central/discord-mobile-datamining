@@ -1,13 +1,13 @@
-// === Module 7603: AuthorizedAppsStore ===
+// === Module 7608: AuthorizedAppsStore ===
 
-// Module 7603 (AuthorizedAppsStore)
+// Module 7608 (AuthorizedAppsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import ConnectedAppsStore from "ConnectedAppsStore" /* 7604 */;
-import MessageStore from "MessageStore" /* 6165 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import ConnectedAppsStore from "ConnectedAppsStore" /* 7609 */;
+import MessageStore from "MessageStore" /* 6168 */;
 
 require = fn;
 function recomputeFromAppTokens() {

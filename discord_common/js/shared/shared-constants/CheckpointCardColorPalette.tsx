@@ -1,6 +1,6 @@
-// === Module 6193: CheckpointCardColorPalette ===
+// === Module 6196: CheckpointCardColorPalette ===
 
-// Module 6193 (CheckpointCardColorPalette)
+// Module 6196 (CheckpointCardColorPalette)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCardColorPalette.tsx");

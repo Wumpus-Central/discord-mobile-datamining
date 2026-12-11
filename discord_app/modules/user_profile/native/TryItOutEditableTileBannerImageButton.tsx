@@ -1,18 +1,20 @@
-// === Module 16633: TryItOutEditableTileBannerImageButton ===
+// === Module 16655: TryItOutEditableTileBannerImageButton ===
 
-// Module 16633 (TryItOutEditableTileBannerImageButton)
-import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16575 */;
+// Module 16655 (TryItOutEditableTileBannerImageButton)
+import useDisplayProfileDefault from "useDisplayProfile" /* 8804 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16593 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/TryItOutEditableTileBannerImageButton.tsx");
 
-export default function TryItOutEditableTileBannerImageButton(onPress) {
-  const user = onPress.user;
+export default function TryItOutEditableTileBannerImageButton(user) {
+  user = user.user;
+  const tmp = useDisplayProfileDefault(user.id);
   items = [UserProfileSettingsStore, UserProfileStore];
   const items1 = [user.id];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => {
@@ -25,6 +27,10 @@ export default function TryItOutEditableTileBannerImageButton(onPress) {
     obj.currentProfileBanner = banner;
     return obj;
   }, items1);
-  ({ tryItOutBanner, currentProfileBanner } = stateFromStoresObject);
-  return jsx(EditableTileBannerImageButtonDefault, { userId: user.id, bannerChange: tryItOutBanner, currentProfileBanner, onPress: onPress.onPress });
+  const tryItOutBanner = stateFromStoresObject.tryItOutBanner;
+  const obj2 = { displayProfile: tmp, bannerChange: tryItOutBanner, accessibilityValue: null, onPress: null };
+  let obj = user(504);
+  obj2.accessibilityValue = user(16586).getBannerAccessibleValue(tryItOutBanner, stateFromStoresObject.currentProfileBanner);
+  obj2.onPress = user.onPress;
+  return <tmp3 displayProfile={tmp} bannerChange={tryItOutBanner} accessibilityValue={null} onPress={null} />;
 };

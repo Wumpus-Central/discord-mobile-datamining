@@ -1,18 +1,16 @@
-// === Module 16575: EditableTileBannerImageButton ===
+// === Module 16593: EditableTileBannerImageButton ===
 
-// Module 16575 (EditableTileBannerImageButton)
+// Module 16593 (EditableTileBannerImageButton)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8793 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16567 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16568 */;
-import useDesaturatedUserColorValueDefault from "useDesaturatedUserColorValue" /* 16576 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16585 */;
+import useDesaturatedUserColorValueDefault from "useDesaturatedUserColorValue" /* 16594 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -23,49 +21,46 @@ let closure_7 = ColorUtils.hex2int(nativeDefault.unsafe_rawColors.PRIMARY_800);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/EditableTileBannerImageButton.tsx");
 
-export default function EditableTileBannerImageButtonBase(bannerChange) {
-  bannerChange = bannerChange.bannerChange;
-  ({ userId, currentProfileBanner, onPress, disabled } = bannerChange);
+export default function EditableTileBannerImageButtonBase(displayProfile) {
+  displayProfile = displayProfile.displayProfile;
+  ({ bannerChange, accessibilityValue, onPress, disabled } = displayProfile);
   items = [AccessibilityStore];
   const stateFromStores = initialize.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const GifAutoPlay = UserSettings.GifAutoPlay;
-  const setting = GifAutoPlay.useSetting();
-  const obj2 = useDisplayProfileDefault(userId);
   let previewBanner;
-  if (obj2 != null) {
-    let tmp7 = !stateFromStores;
+  if (displayProfile != null) {
+    let tmp6 = !stateFromStores;
     if (!stateFromStores) {
-      tmp7 = setting;
+      tmp6 = tmp4;
     }
-    previewBanner = obj2.getPreviewBanner(bannerChange, tmp7, 600);
+    previewBanner = displayProfile.getPreviewBanner(bannerChange, tmp6, 600);
   }
   let primaryColor;
-  if (obj2 != null) {
-    primaryColor = obj2.primaryColor;
+  if (displayProfile != null) {
+    primaryColor = displayProfile.primaryColor;
   }
   if (primaryColor == null) {
     primaryColor = closure_7;
   }
-  const obj3 = { onPress, disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
+  const obj2 = { onPress, disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
   const intl = util.intl;
-  obj3.accessibilityLabel = intl.string(util.t.yiRnNO);
-  const tmp5Result = UserProfileEditableTileBaseDefault;
-  obj3.accessibilityValue = UserProfileEditingAccessibilityUtils.getBannerAccessibleValue(bannerChange, currentProfileBanner);
+  obj2.accessibilityLabel = intl.string(util.t.yiRnNO);
+  obj2.accessibilityValue = accessibilityValue;
   if (null != previewBanner) {
-    const obj4 = { source: null, style: null, resizeMode: "cover" };
-    const tmp5Result2 = FastImageDefault;
-    obj4.source = AvatarUtils.makeSource(previewBanner);
-    obj4.style = React3.absoluteFill;
-    let tmp9Result = <tmp5Result2 source={null} style={null} resizeMode="cover" />;
-    const tmpResult2 = AvatarUtils;
+    const obj3 = { source: null, style: null, resizeMode: "cover" };
+    const tmp8Result = FastImageDefault;
+    obj3.source = AvatarUtils.makeSource(previewBanner);
+    obj3.style = React3.absoluteFill;
+    let tmp9Result = <tmp8Result source={null} style={null} resizeMode="cover" />;
+    const tmpResult = AvatarUtils;
   } else {
-    const obj5 = { style: null };
+    const obj4 = { style: null };
     const items1 = [React3.absoluteFill, ];
-    const obj6 = { backgroundColor: useDesaturatedUserColorValueDefault(primaryColor).hex };
-    items1[1] = obj6;
-    obj5.style = items1;
+    const obj5 = { backgroundColor: useDesaturatedUserColorValueDefault(primaryColor).hex };
+    items1[1] = obj5;
+    obj4.style = items1;
     tmp9Result = <React4 style={null} />;
   }
-  obj3.children = tmp9Result;
-  return <tmp5Result onPress={onPress} disabled={disabled} accessibilityLabel={null} accessibilityValue={null}>{null}</tmp5Result>;
+  obj2.children = tmp9Result;
+  return jsx(UserProfileEditableTileBaseDefault, { onPress, disabled, accessibilityLabel: null, accessibilityValue: null, children: null });
 };

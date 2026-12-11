@@ -1,8 +1,8 @@
-// === Module 19354: ConjurePlanCommandText ===
+// === Module 19383: ConjurePlanCommandText ===
 
-// Module 19354 (ConjurePlanCommandText)
+// Module 19383 (ConjurePlanCommandText)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5759 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,9 +25,9 @@ class ConjurePlanCommandMention {
     return tmp2(closure_0(closure_1[5]).Text, obj);
   }
 }
-const COMMAND_SENTINEL = fn(6725).COMMAND_SENTINEL;
+const COMMAND_SENTINEL = fn(6730).COMMAND_SENTINEL;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 const obj2 = { mention: { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND } };
 const hasOwnProperty = createStyles.createStyles(obj2);
 let size = fn(2);
@@ -37,9 +37,9 @@ export { ConjurePlanCommandMention };
 export function ConjurePlanCommandText(text) {
   text = text.text;
   ({ commandNames, size } = text);
-  const conjurePlanCommandPattern = size(19338).useConjurePlanCommandPattern(commandNames);
-  const obj = size(19338);
-  const result = size(19338).splitConjurePlanCommandText(text, conjurePlanCommandPattern);
+  const conjurePlanCommandPattern = size(19367).useConjurePlanCommandPattern(commandNames);
+  const obj = size(19367);
+  const result = size(19367).splitConjurePlanCommandText(text, conjurePlanCommandPattern);
   if (null != result) {
     text = result.map((kind) => {
       if ("command" === kind.kind) {
@@ -119,7 +119,7 @@ export function ConjurePlanCommandMarkup(markup) {
                           size = closure_1;
                           const result = markup(size[6]).splitConjurePlanCommandText(mapped, size);
                           if (null != result) {
-                            mapped = result.map(/* F118992 */ function() { ... });
+                            mapped = result.map(/* F119175 */ function() { ... });
                           }
                           let cloneElementResult = mapped;
                           let obj = markup(size[6]);
@@ -129,7 +129,7 @@ export function ConjurePlanCommandMarkup(markup) {
                             cloneElementResult = mapped;
                             if (null != mapped.props.children) {
                               ({ Children, cloneElement } = conjurePlanCommandPattern);
-                              cloneElementResult = cloneElement(mapped, undefined, Children.map(mapped.props.children, /* F118993 */ function() { ... }));
+                              cloneElementResult = cloneElement(mapped, undefined, Children.map(mapped.props.children, /* F119176 */ function() { ... }));
                             }
                           }
                         }

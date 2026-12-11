@@ -1,16 +1,16 @@
-// === Module 17853: DevToolsGuildTagBadgesModal ===
+// === Module 17874: DevToolsGuildTagBadgesModal ===
 
-// Module 17853 (DevToolsGuildTagBadgesModal)
-import HeaderShared from "HeaderShared" /* 9073 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10687 */;
-import DevToolsGuildTagBadgesScreenDefault from "DevToolsGuildTagBadgesScreen" /* 17854 */;
+// Module 17874 (DevToolsGuildTagBadgesModal)
+import HeaderShared from "HeaderShared" /* 9084 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10696 */;
+import DevToolsGuildTagBadgesScreenDefault from "DevToolsGuildTagBadgesScreen" /* 17875 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const jsx = fn(21).jsx;
-const NativeStackNavigator = fn(10677);
+const NativeStackNavigator = fn(10686);
 let closure_4 = NativeStackNavigator.createNativeStackNavigator();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/devtools/native/components/screens/DevToolsGuildTagBadgesModal.tsx");

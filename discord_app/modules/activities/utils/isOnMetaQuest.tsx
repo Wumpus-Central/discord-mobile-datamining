@@ -1,7 +1,7 @@
-// === Module 15781: isOnMetaQuest ===
+// === Module 15798: isOnMetaQuest ===
 
-// Module 15781 (isOnMetaQuest)
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7926 */;
+// Module 15798 (isOnMetaQuest)
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7931 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isOnMetaQuest.tsx");

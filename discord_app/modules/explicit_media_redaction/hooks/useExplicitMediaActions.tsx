@@ -1,6 +1,6 @@
-// === Module 12079: useExplicitMediaActions ===
+// === Module 12091: useExplicitMediaActions ===
 
-// Module 12079 (useExplicitMediaActions)
+// Module 12091 (useExplicitMediaActions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -30,7 +30,7 @@ export function useExplicitMediaActions(onError) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

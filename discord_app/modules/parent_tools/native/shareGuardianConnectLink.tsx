@@ -1,10 +1,10 @@
-// === Module 16903: shareGuardianConnectLink ===
+// === Module 16922: shareGuardianConnectLink ===
 
-// Module 16903 (shareGuardianConnectLink)
+// Module 16922 (shareGuardianConnectLink)
 import util from "util" /* 1113 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8337 */;
-import showShareActionSheet from "showShareActionSheet" /* 8998 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
+import showShareActionSheet from "showShareActionSheet" /* 9009 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = FamilyCenterConstants.FAMILY_CENTER_REQUEST_QR_CODE_URL;
@@ -18,6 +18,6 @@ export function shareGuardianConnectLink(stateFromStores, linkCode) {
   const tmp = closure_3(stateFromStores.id, linkCode);
   const obj2 = { message: null };
   const intl = util.intl;
-  obj2.message = intl.formatToPlainString(_modDef2879.lVD5Nd, { username, url: tmp });
+  obj2.message = intl.formatToPlainString(_modDef2881.lVD5Nd, { username, url: tmp });
   showShareActionSheet.showShareActionSheet(obj2, "Family Center Connect Guardian");
 }

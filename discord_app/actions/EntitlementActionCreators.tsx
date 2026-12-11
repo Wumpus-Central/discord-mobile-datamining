@@ -1,6 +1,6 @@
-// === Module 8392: EntitlementActionCreators ===
+// === Module 8397: EntitlementActionCreators ===
 
-// Module 8392 (EntitlementActionCreators)
+// Module 8397 (EntitlementActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -30,7 +30,7 @@ let closure_5 = async function _fetchUserEntitlements(arg0) {
     }
     closure_129_2 = flag3;
     const entitlementType = withSku.entitlementType;
-    await "formatToPlainString";
+    await "format";
     closure_130_1(closure_130_2[2]).dispatch({ type: "ENTITLEMENTS_FETCH_FOR_USER_START" });
     const HTTP = closure_130_0(closure_130_2[3]).HTTP;
     const request = { url: closure_130_4.ENTITLEMENTS_FOR_USER, query: { with_sku: closure_129_0, with_application: closure_129_1, entitlement_type: entitlementType, exclude_ended: closure_129_2 }, rejectWithError: true };

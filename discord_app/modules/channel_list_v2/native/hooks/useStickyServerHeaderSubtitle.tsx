@@ -1,7 +1,7 @@
-// === Module 18368: useStickyServerHeaderSubtitle ===
+// === Module 18389: useStickyServerHeaderSubtitle ===
 
-// Module 18368 (useStickyServerHeaderSubtitle)
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5619 */;
+// Module 18389 (useStickyServerHeaderSubtitle)
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 
 const require = globalThis.__r;
 

@@ -1,9 +1,9 @@
-// === Module 15701: GuildMFAWarningStore ===
+// === Module 15718: GuildMFAWarningStore ===
 
-// Module 15701 (GuildMFAWarningStore)
+// Module 15718 (GuildMFAWarningStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildChannelStore from "GuildChannelStore" /* 5168 */;
+import GuildChannelStore from "GuildChannelStore" /* 5172 */;
 import UserStore from "UserStore" /* 1389 */;
 
 function handleUserStoreUpdates() {

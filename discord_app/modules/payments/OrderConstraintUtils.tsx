@@ -1,10 +1,10 @@
-// === Module 6031: OrderConstraintUtils ===
+// === Module 6034: OrderConstraintUtils ===
 
-// Module 6031 (OrderConstraintUtils)
+// Module 6034 (OrderConstraintUtils)
 import util from "util" /* 1113 */;
-import _modDef3793 from "module_3793" /* 3793 */;
-import PaymentConstants from "PaymentConstants" /* 5985 */;
-import OrderConstants from "OrderConstants" /* 6030 */;
+import _modDef3795 from "module_3795" /* 3795 */;
+import PaymentConstants from "PaymentConstants" /* 5988 */;
+import OrderConstants from "OrderConstants" /* 6033 */;
 import size from "module_2" /* 2 */;
 
 function isSpendingLimitReasonCode(reason_code) {
@@ -32,8 +32,8 @@ function getOrderConstraintMessage(reason_code, intl) {
         const intl2 = util.intl;
         const obj = { premiumGroupProductName: null };
         const intl3 = util.intl;
-        obj.premiumGroupProductName = intl3.string(_modDef3793.aFBQ3d);
-        return intl2.formatToPlainString(_modDef3793.Mssjzg, obj);
+        obj.premiumGroupProductName = intl3.string(_modDef3795.aFBQ3d);
+        return intl2.formatToPlainString(_modDef3795.Mssjzg, obj);
       } else if (ConstraintReasonCode.EMAIL_VERIFICATION_REQUIRED === reason_code) {
         intl = util.intl;
         return intl.string(util.t["0LgOKH"]);

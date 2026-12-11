@@ -1,8 +1,8 @@
-// === Module 15804: UserProfileStackedActivityCardUtils ===
+// === Module 15821: UserProfileStackedActivityCardUtils ===
 
-// Module 15804 (UserProfileStackedActivityCardUtils)
+// Module 15821 (UserProfileStackedActivityCardUtils)
 import apply from "apply" /* 12 */;
-import ActivityTypes from "ActivityTypes" /* 5621 */;
+import ActivityTypes from "ActivityTypes" /* 5624 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/UserProfileStackedActivityCardUtils.tsx");

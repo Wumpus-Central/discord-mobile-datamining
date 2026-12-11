@@ -1,10 +1,10 @@
-// === Module 8002: ChannelPermissionsConstants ===
+// === Module 8007: ChannelPermissionsConstants ===
 
-// Module 8002 (ChannelPermissionsConstants)
+// Module 8007 (ChannelPermissionsConstants)
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import ForumPlatformUtilsDefault from "ForumPlatformUtils" /* 8003 */;
-import GuildTiVPlatformUtilsDefault from "GuildTiVPlatformUtils" /* 8004 */;
+import ForumPlatformUtilsDefault from "ForumPlatformUtils" /* 8008 */;
+import GuildTiVPlatformUtilsDefault from "GuildTiVPlatformUtils" /* 8009 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

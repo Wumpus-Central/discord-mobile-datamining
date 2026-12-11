@@ -1,13 +1,13 @@
-// === Module 9803: UserSearchItems ===
+// === Module 9814: UserSearchItems ===
 
-// Module 9803 (UserSearchItems)
+// Module 9814 (UserSearchItems)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5116 */;
-import UserSearchUtils from "UserSearchUtils" /* 9805 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
+import UserSearchUtils from "UserSearchUtils" /* 9816 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9804 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8621 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9815 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8632 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -40,7 +40,7 @@ prototype["getAll"] = function getAll() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

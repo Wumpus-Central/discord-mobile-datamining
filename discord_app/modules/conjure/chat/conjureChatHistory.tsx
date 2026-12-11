@@ -1,8 +1,8 @@
-// === Module 7804: conjureChatHistory ===
+// === Module 7809: conjureChatHistory ===
 
-// Module 7804 (conjureChatHistory)
+// Module 7809 (conjureChatHistory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import conjureStepTimeline from "conjureStepTimeline" /* 7803 */;
+import conjureStepTimeline from "conjureStepTimeline" /* 7808 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;
@@ -125,6 +125,9 @@ function newMessageFromHistory(ts) {
   }
   if (null != ts.server_change) {
     tmp.serverChange = ts.server_change;
+  }
+  if (null != ts.discord_access_request) {
+    tmp.discordAccessRequest = ts.discord_access_request;
   }
   if (null != ts.source_sha) {
     tmp.sourceSha = ts.source_sha;

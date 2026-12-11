@@ -1,13 +1,13 @@
-// === Module 11958: openConversationFocusLink ===
+// === Module 11971: openConversationFocusLink ===
 
-// Module 11958 (openConversationFocusLink)
+// Module 11971 (openConversationFocusLink)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
 let closure_3 = async function _openConversationFocusLink(arg0) {
   closure_1 = tmp2;
   ({ guildId: closure_129_0, channelId: closure_129_1, conversationId: closure_129_2, messageId: closure_129_3 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   await closure_130_0(closure_130_1[1]).resolveConversationFocusLink({ channelId: closure_129_1, conversationId: closure_129_2, messageId: closure_129_3 });
   if (2 === tmp5) {
     if (arg0 === 1) {

@@ -1,6 +1,6 @@
-// === Module 11944: GuildRoleConnectionsModal ===
+// === Module 11957: GuildRoleConnectionsModal ===
 
-// Module 11944 (GuildRoleConnectionsModal)
+// Module 11957 (GuildRoleConnectionsModal)
 import util from "util" /* 1113 */;
 import noop from "module_19" /* 19 */;
 
@@ -24,16 +24,16 @@ export default noop.memo(function GuildRoleConnectionsModal(guildId) {
       return null;
     };
     obj2.headerRight = function headerRight() {
-      const obj = { source: onClose(7910), onPress, accessibilityLabel: null };
+      const obj = { source: onClose(7915), onPress, accessibilityLabel: null };
       const intl = guildId(1113).intl;
       obj.accessibilityLabel = intl.string(guildId(1113).t.cpT0Cq);
-      return jsx(guildId(7909).HeaderActionButton, { source: onClose(7910), onPress, accessibilityLabel: null });
+      return jsx(guildId(7914).HeaderActionButton, { source: onClose(7915), onPress, accessibilityLabel: null });
     };
     obj2.render = function render() {
-      return jsx(onClose(11945), { guildId, onCloseModal });
+      return jsx(onClose(11958), { guildId, onCloseModal });
     };
     obj[GUILD_ROLE_CONNECTIONS_SCREEN] = obj2;
     return obj;
   }, items);
-  return jsx(guildId(7363).Navigator, { screens: memo, initialRouteName: GUILD_ROLE_CONNECTIONS_SCREEN });
+  return jsx(guildId(7368).Navigator, { screens: memo, initialRouteName: GUILD_ROLE_CONNECTIONS_SCREEN });
 });

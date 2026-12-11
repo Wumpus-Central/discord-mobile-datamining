@@ -1,6 +1,6 @@
-// === Module 6178: InteractionComponentTypes ===
+// === Module 6181: InteractionComponentTypes ===
 
-// Module 6178 (InteractionComponentTypes)
+// Module 6181 (InteractionComponentTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interaction_components/InteractionComponentTypes.tsx");

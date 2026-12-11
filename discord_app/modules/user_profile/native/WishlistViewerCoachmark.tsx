@@ -1,9 +1,9 @@
-// === Module 15940: WishlistViewerCoachmark ===
+// === Module 15958: WishlistViewerCoachmark ===
 
-// Module 15940 (WishlistViewerCoachmark)
+// Module 15958 (WishlistViewerCoachmark)
 import util from "util" /* 1113 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import _modDef15941 from "module_15941" /* 15941 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import _modDef15959 from "module_15959" /* 15959 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,16 +11,16 @@ function CoachmarkImage() {
   const tmp = closure_7();
   const obj = { style: tmp.imageContainer, children: null };
   const obj2 = { source: null, style: null };
-  const obj3 = { uri: _modDef15941 };
+  const obj3 = { uri: _modDef15959 };
   obj2.source = obj3;
   obj2.style = tmp.image;
   obj.children = jsx(FastImageDefault, { source: null, style: null });
   return <View style={tmp.imageContainer}>{null}</View>;
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "center", justifyContent: "center" }, image: { width: 160, height: 106 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/WishlistViewerCoachmark.tsx");

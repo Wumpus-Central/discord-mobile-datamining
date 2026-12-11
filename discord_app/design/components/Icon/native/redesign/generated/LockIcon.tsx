@@ -1,9 +1,9 @@
-// === Module 6814: LockIcon ===
+// === Module 6819: LockIcon ===
 
-// Module 6814 (LockIcon)
+// Module 6819 (LockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod6787 from "module_6787" /* 6787 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod6792 from "module_6792" /* 6792 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LockIcon(WHITE) {
   }
   const merged = Object.assign(WHITE, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6787, color: INTERACTIVE_ICON_DEFAULT, style: WHITE.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6792, color: INTERACTIVE_ICON_DEFAULT, style: WHITE.style });
 }

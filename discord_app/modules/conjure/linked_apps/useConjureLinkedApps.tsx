@@ -1,11 +1,11 @@
-// === Module 19092: useConjureLinkedApps ===
+// === Module 19119: useConjureLinkedApps ===
 
-// Module 19092 (useConjureLinkedApps)
-import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
+// Module 19119 (useConjureLinkedApps)
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 
 const require = globalThis.__r;
 
@@ -106,7 +106,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       }
       return value;
@@ -217,7 +217,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -309,7 +309,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -386,7 +386,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   if (name == null) {
     let intl = tmp26(tmp27[7]).intl;
     let obj6 = { projectId };
-    name = intl.formatToPlainString(require("module_4379").HHCa93, obj6);
+    name = intl.formatToPlainString(require("module_4381").HHCa93, obj6);
   }
   const obj9 = { name, project: null, live: null, hasPreview: null, callers: null, targets: null, projects: null, names: null, failed: null, saved: null, setBuild: null, remove: null };
   if (stateFromStores1 == null) {

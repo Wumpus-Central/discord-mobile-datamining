@@ -1,9 +1,9 @@
-// === Module 6817: VoiceLockIcon ===
+// === Module 6822: VoiceLockIcon ===
 
-// Module 6817 (VoiceLockIcon)
+// Module 6822 (VoiceLockIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod6761 from "module_6761" /* 6761 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod6766 from "module_6766" /* 6766 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VoiceLockIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6761, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6766, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

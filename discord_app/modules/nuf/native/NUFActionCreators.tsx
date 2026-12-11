@@ -1,14 +1,14 @@
-// === Module 13705: NUFActionCreators ===
+// === Module 13722: NUFActionCreators ===
 
-// Module 13705 (NUFActionCreators)
+// Module 13722 (NUFActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13680 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13684 */;
-import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13790 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13793 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13697 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13701 */;
+import HubEmailConnectionModalActionCreatorsDefault from "HubEmailConnectionModalActionCreators" /* 13807 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13810 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7470 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp25) {
         c3 = tmp;
@@ -95,11 +95,11 @@ let closure_13 = async function _startContactSyncForDiscoverability() {
     }
   })();
 };
-const ContactSyncModalStore = fn(13677);
+const ContactSyncModalStore = fn(13694);
 ({ setAllowEmail: closure_4, setAllowSync: hasOwnProperty, setName: closure_6, useContactSyncModalStore: metroImportDefault } = ContactSyncModalStore);
-let closure_10 = fn(13706).NUF_DISCOVERABILITY_MODAL_KEY;
+let closure_10 = fn(13723).NUF_DISCOVERABILITY_MODAL_KEY;
 const PlatformTypes = fn(1071).PlatformTypes;
-let closure_12 = fn(7346).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
+let closure_12 = fn(7351).IN_APP_GUILD_TEMPLATES_MODAL_KEY;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/nuf/native/NUFActionCreators.tsx");
 

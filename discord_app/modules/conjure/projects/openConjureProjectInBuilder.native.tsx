@@ -1,7 +1,7 @@
-// === Module 10820: openConjureProjectInBuilder ===
+// === Module 10829: openConjureProjectInBuilder ===
 
-// Module 10820 (openConjureProjectInBuilder)
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10821 */;
+// Module 10829 (openConjureProjectInBuilder)
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10830 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/projects/openConjureProjectInBuilder.native.tsx");

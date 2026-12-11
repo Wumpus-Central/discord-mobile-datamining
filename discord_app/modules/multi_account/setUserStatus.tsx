@@ -1,9 +1,9 @@
-// === Module 10908: setUserStatus ===
+// === Module 10919: setUserStatus ===
 
-// Module 10908 (setUserStatus)
+// Module 10919 (setUserStatus)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7611 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7796 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7616 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
 
 const require = fn;
 let closure_7 = async function _setUserStatus(arg0) {
@@ -17,7 +17,7 @@ let closure_7 = async function _setUserStatus(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -48,7 +48,7 @@ let closure_7 = async function _setUserStatus(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -101,13 +101,13 @@ let closure_7 = async function _setUserStatus(arg0) {
         return obj7;
       } else {
         closure_129_6 = (function getStatusUpdateAnnouncement(DND, arg1) {
-          const humanizeStatusResult = value(5293).humanizeStatus(DND);
+          const humanizeStatusResult = value(5297).humanizeStatus(DND);
           if ("0" === arg1) {
             const intl3 = value(1113).intl;
             const obj2 = { statusLabel: humanizeStatusResult };
             return intl3.formatToPlainString(value(1113).t.dO2aLi, obj2);
           } else {
-            const statusExpiryParts = value(10909).getStatusExpiryParts(arg1);
+            const statusExpiryParts = value(10920).getStatusExpiryParts(arg1);
             const timeString = statusExpiryParts.timeString;
             if ("today" === statusExpiryParts.kind) {
               const intl2 = value(1113).intl;
@@ -120,7 +120,7 @@ let closure_7 = async function _setUserStatus(arg0) {
             }
             return formatToPlainStringResult;
           }
-          const obj = value(5293);
+          const obj = value(5297);
         })(closure_129_0, closure_129_5);
         const AccessibilityAnnouncer = closure_130_0(closure_130_2[9]).AccessibilityAnnouncer;
         AccessibilityAnnouncer.announce(closure_129_6);
@@ -148,7 +148,7 @@ let closure_7 = async function _setUserStatus(arg0) {
           let obj4 = closure_130_1(closure_130_2[10]);
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp54) {
       c4 = tmp;

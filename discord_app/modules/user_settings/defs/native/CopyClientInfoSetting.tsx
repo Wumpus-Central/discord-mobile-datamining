@@ -1,18 +1,18 @@
-// === Module 17693: CopyClientInfoSetting ===
+// === Module 17714: CopyClientInfoSetting ===
 
-// Module 17693 (CopyClientInfoSetting)
+// Module 17714 (CopyClientInfoSetting)
 import util from "util" /* 1113 */;
-import DeviceUtils from "DeviceUtils" /* 5195 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import ToastUtils from "ToastUtils" /* 5949 */;
-import CopyIcon from "CopyIcon" /* 5968 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7646 */;
-import ClipboardUtils from "ClipboardUtils" /* 7695 */;
-import ActionSheet from "ActionSheet" /* 7703 */;
-import ActionSheetRow from "ActionSheetRow" /* 7705 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9820 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12310 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11813 */;
+import DeviceUtils from "DeviceUtils" /* 5199 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import CopyIcon from "CopyIcon" /* 5971 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
+import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import ActionSheet from "ActionSheet" /* 7708 */;
+import ActionSheetRow from "ActionSheetRow" /* 7710 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9831 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12327 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11825 */;
 import ClientInfoUtils from "ClientInfoUtils" /* 1380 */;
 
 require = fn;
@@ -159,18 +159,18 @@ function ClientClientInfoActionSheet() {
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const Manifest = ClientInfoUtils.getConstants();
-const SettingBuilders = fn(11856);
+const SettingBuilders = fn(11869);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.Na2lF9);
   },
   parent: null,
-  IconComponent: fn(6648).ClipboardListIcon,
+  IconComponent: fn(6651).ClipboardListIcon,
   onPress: function handleClientInfoPress() {
     ActionSheetActionCreatorsDefault.openLazy(Promise.resolve({ default: ClientClientInfoActionSheet }), "ClientClientInfoActionSheet");
   },
-  usePredicate: fn(5062).DeveloperMode.useSetting,
+  usePredicate: fn(5066).DeveloperMode.useSetting,
   withArrow: true
 });
 const size = fn(2);

@@ -1,14 +1,14 @@
-// === Module 17156: OrbsArcadePlayButton ===
+// === Module 17177: OrbsArcadePlayButton ===
 
-// Module 17156 (OrbsArcadePlayButton)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import ButtonConstants from "ButtonConstants" /* 5778 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17142 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17160 */;
+// Module 17177 (OrbsArcadePlayButton)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ButtonConstants from "ButtonConstants" /* 5781 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17163 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17181 */;
 import noop from "module_19" /* 19 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9716 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17133 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9727 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17154 */;
 
 require = fn;
 function OrbsArcadePaidPlayLabel(count) {
@@ -19,7 +19,7 @@ function OrbsArcadePaidPlayLabel(count) {
   const formatResult = intl.format(size(1113).t.oSWYca, {
     count: count.orbCost,
     orbIconHook() {
-      return jsx(size(8752).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
+      return jsx(size(8763).OrbsIcon, { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT }, "orbs-icon");
     }
   });
   let arr = formatResult;
@@ -38,9 +38,9 @@ function OrbsArcadePaidPlayLabel(count) {
   })}</View>;
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9716).QuestHomeSection;
+const QuestHomeSection = fn(9727).QuestHomeSection;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_9 = createStyles.createStyles({ paidPlayLabel: { flexDirection: "row", alignItems: "center" }, paidPlayText: { flexShrink: 1 } });
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadePlayButton.tsx");
@@ -78,17 +78,17 @@ export default function OrbsArcadePlayButton(game) {
   }, items5);
   if (null != stateFromStores) {
     if (tmp5Result.mustClaimOrbsArcadeRewardsToPlay(stateFromStores)) {
-      const obj3 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "t" };
+      const obj3 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "Array" };
       const intl3 = tmp5(tmp3[6]).intl;
       const obj4 = { count: tmp5(tmp3[19]).getOrbsArcadeClaimableRewards(game.rewards, stateFromStores).length };
       obj3.text = intl3.formatToPlainString(tmp5(tmp3[6]).t["18ToNc"], obj4);
-      let tmp17Result2 = jsx(tmp5(tmp3[20]).Button, { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "t" });
+      let tmp17Result2 = jsx(tmp5(tmp3[20]).Button, { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, disabled: true, onPress: "Array" });
       const tmp5Result3 = tmp5(tmp3[19]);
     }
     return tmp17Result2;
   }
   if (null != str) {
-    const obj5 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, loading: null, disabled: true, onPress: "Array" };
+    const obj5 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text: null, loading: null, disabled: true, onPress: "Boolean" };
     const kind = str.kind;
     if ("enrollmentClosed" === kind) {
       const intl2 = tmp5(tmp3[6]).intl;

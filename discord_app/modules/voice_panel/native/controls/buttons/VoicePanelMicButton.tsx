@@ -1,26 +1,26 @@
-// === Module 20143: VoicePanelMicButton ===
+// === Module 20174: VoicePanelMicButton ===
 
-// Module 20143 (VoicePanelMicButton)
+// Module 20174 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
-import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9308 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11646 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13417 */;
-import useMuteStates from "useMuteStates" /* 13418 */;
-import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 14468 */;
-import useDeafStates from "useDeafStates" /* 14497 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
+import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9319 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11658 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13434 */;
+import useMuteStates from "useMuteStates" /* 13435 */;
+import VoicePanelRiveMicButton from "VoicePanelRiveMicButton" /* 14485 */;
+import useDeafStates from "useDeafStates" /* 14514 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5441 */;
-import ImpersonateStore from "ImpersonateStore" /* 5143 */;
+import GameConsoleStore from "GameConsoleStore" /* 5445 */;
+import ImpersonateStore from "ImpersonateStore" /* 5147 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ require = fn;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 let closure_16 = new LoggerDefault("VoicePanelMicButton");
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_17 = createStyles.createStyles({ text: { position: "absolute", left: 0, right: 0, bottom: 4, textAlign: "center", opacity: 0.5 } });
 let closure_18 = { code: "(function VoicePanelMicButtonTsx1(event,manager){let[State,scheduleOnRN,handleDragStart]=this.__closure;if(event.state!==State.BEGAN)return;manager.activate();scheduleOnRN(handleDragStart);})" };
 let closure_19 = { code: "(function VoicePanelMicButtonTsx2(){let[scheduleOnRN,handleGestureEnd]=this.__closure;scheduleOnRN(handleGestureEnd);})" };

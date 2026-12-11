@@ -1,6 +1,6 @@
-// === Module 17117: useRecentOrbShopProducts ===
+// === Module 17138: useRecentOrbShopProducts ===
 
-// Module 17117 (useRecentOrbShopProducts)
+// Module 17138 (useRecentOrbShopProducts)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -41,7 +41,7 @@ export function useRecentOrbShopProducts(enabled) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -58,11 +58,11 @@ export function useRecentOrbShopProducts(enabled) {
                 closure_1 = tmp8;
                 closure_129_0 = undefined;
                 let v0 = 2;
-                const obj4 = { item_types: [], colors: [], themes: [], orbs_eligible: true, currency: _true(17119).CollectibleSearchCurrencyFilter.ORBS, offset: 0, limit: 10, sort_type: _true(1076).CollectibleSearchSortType.RECENCY, sort_direction: _true(1077).CollectibleSearchSortDirection.DESC };
+                const obj4 = { item_types: [], colors: [], themes: [], orbs_eligible: true, currency: _true(17140).CollectibleSearchCurrencyFilter.ORBS, offset: 0, limit: 10, sort_type: _true(1076).CollectibleSearchSortType.RECENCY, sort_direction: _true(1077).CollectibleSearchSortDirection.DESC };
                 const obj6 = { timeout };
                 c5 = 3;
                 c6 = 1;
-                const obj7 = { value: _true(17118).search(obj4, obj6), done: false };
+                const obj7 = { value: _true(17139).search(obj4, obj6), done: false };
                 return obj7;
               }
             } else if (1 === tmp8) {
@@ -105,7 +105,7 @@ export function useRecentOrbShopProducts(enabled) {
                 v0(true);
               }
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp34) {
             closure_3 = tmp34;

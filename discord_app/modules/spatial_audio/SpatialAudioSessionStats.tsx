@@ -1,14 +1,14 @@
-// === Module 5642: SpatialAudioSessionStats ===
+// === Module 5645: SpatialAudioSessionStats ===
 
-// Module 5642 (SpatialAudioSessionStats)
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5602 */;
-import classifyOutputDeviceDefault from "classifyOutputDevice" /* 5643 */;
+// Module 5645 (SpatialAudioSessionStats)
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5605 */;
+import classifyOutputDeviceDefault from "classifyOutputDevice" /* 5646 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5600 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5603 */;
 
 const require = fn;
 function requestNativeStats() {
@@ -40,7 +40,7 @@ let closure_20 = async function _readNativeStats() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -152,12 +152,12 @@ function takeSnapshot(isSpatial, arg1) {
     OFF_UNSUPPORTED = obj.OFF_UNSUPPORTED;
   }
 }
-const React6 = fn(5601).SpatialAudioOverrideSource;
-const Constants = fn(5449);
+const React6 = fn(5604).SpatialAudioOverrideSource;
+const Constants = fn(5453);
 ({ DEFAULT_DEVICE_ID: closure_10, Features: closure_11, SpatialAudioStatus: closure_12 } = Constants);
 let obj = { OFF_UNSUPPORTED: "off_unsupported", OFF_EXPERIMENT: "off_experiment", OFF_USER: "off_user", OFF_OVERRIDE: "off_override", IDLE: "idle", ACTIVE: "active", ACTIVE_MONO: "active_mono", FAILED_INIT: "failed_init", FAILED_HRTF: "failed_hrtf", FAILED_MIX_TIMEOUT: "failed_mix_timeout" };
 let closure_14 = { [obj.OFF_UNSUPPORTED]: "duration_off_unsupported_ms", [obj.OFF_EXPERIMENT]: "duration_off_experiment_ms", [obj.OFF_USER]: "duration_off_user_ms", [obj.OFF_OVERRIDE]: "duration_off_override_ms", [obj.IDLE]: "duration_idle_ms", [obj.ACTIVE]: "duration_active_ms", [obj.ACTIVE_MONO]: "duration_active_mono_ms", [obj.FAILED_INIT]: "duration_failed_init_ms", [obj.FAILED_HRTF]: "duration_failed_hrtf_ms", [obj.FAILED_MIX_TIMEOUT]: "duration_failed_mix_timeout_ms" };
-const dependencyMap = Object.values(fn(5643).OutputDeviceClass);
+const dependencyMap = Object.values(fn(5646).OutputDeviceClass);
 let closure_16 = { mixUs: "mix_us", positioningUs: "positioning_us", renderUs: "render_us", reflectionsSimUs: "reflections_sim_us" };
 let closure_17 = ["mean", "p75", "p95", "p99", "max"];
 const size = fn(2);
@@ -370,7 +370,7 @@ prototype["takeNativeStats"] = function takeNativeStats() {
       if (mixFrames == null) {
         mixFrames = null;
       }
-      obj = { mix_frames: mixFrames, mix_frames_over_budget: null, reflections_sim_runs: null, max_sources: null, max_audible_sources: null, max_pinned_sources: null, positioning_model_effective: null };
+      obj = { mix_frames: mixFrames, mix_frames_over_budget: null, reflections_sim_runs: null, max_sources: null, max_audible_sources: null, max_pinned_sources: null, positioning_model_effective: null, mix_call_us_max: null, mix_calls_over_10ms: null, mix_calls_over_100ms: null };
       let mixFramesOverBudget;
       if (mixFrames != null) {
         mixFramesOverBudget = mixFrames.mixFramesOverBudget;
@@ -419,23 +419,47 @@ prototype["takeNativeStats"] = function takeNativeStats() {
         positioningModel = null;
       }
       obj.positioning_model_effective = positioningModel;
+      let mixCallUsMax;
+      if (mixFrames != null) {
+        mixCallUsMax = mixFrames.mixCallUsMax;
+      }
+      if (mixCallUsMax == null) {
+        mixCallUsMax = null;
+      }
+      obj.mix_call_us_max = mixCallUsMax;
+      let mixCallsOver10Ms;
+      if (mixFrames != null) {
+        mixCallsOver10Ms = mixFrames.mixCallsOver10Ms;
+      }
+      if (mixCallsOver10Ms == null) {
+        mixCallsOver10Ms = null;
+      }
+      obj.mix_calls_over_10ms = mixCallsOver10Ms;
+      let mixCallsOver100Ms;
+      if (mixFrames != null) {
+        mixCallsOver100Ms = mixFrames.mixCallsOver100Ms;
+      }
+      if (mixCallsOver100Ms == null) {
+        mixCallsOver100Ms = null;
+      }
+      obj.mix_calls_over_100ms = mixCallsOver100Ms;
       const keys = Object.keys(closure_1_16);
       const iter = keys[Symbol.iterator]();
       const nextResult = iter.next();
       while (iter !== undefined) {
-        let tmp12 = closure_1_16[nextResult];
-        let tmp13;
+        let tmp15 = closure_1_16[nextResult];
+        let tmp16;
         if (mixFrames != null) {
-          tmp13 = mixFrames[tmp10];
+          tmp16 = mixFrames[tmp13];
         }
-        let tmp15 = tmp13;
-        for (const item10045 of closure_1_17) {
+        let tmp18 = tmp16;
+        for (const item10051 of closure_1_17) {
           let _HermesInternal = HermesInternal;
           let rounded = null;
-          let combined = "" + tmp12 + "_" + item10045;
-          if (null != tmp15) {
+          let combined = "" + tmp15 + "_" + item10051;
+          if (null != tmp18) {
             let _Math = Math;
-            rounded = Math.round(tmp15[item10045]);
+            rounded = Math.round(tmp18[item10051]);
           }
           obj[combined] = rounded;
           continue;

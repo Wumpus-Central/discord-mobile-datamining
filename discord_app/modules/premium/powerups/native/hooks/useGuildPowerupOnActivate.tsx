@@ -1,16 +1,16 @@
-// === Module 13528: useGuildPowerupOnActivate ===
+// === Module 13545: useGuildPowerupOnActivate ===
 
-// Module 13528 (useGuildPowerupOnActivate)
-import BoostingActionCreators from "BoostingActionCreators" /* 6090 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8504 */;
+// Module 13545 (useGuildPowerupOnActivate)
+import BoostingActionCreators from "BoostingActionCreators" /* 6093 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8509 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8505 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8510 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8515);
+const GuildPowerupsConstants = fn(8520);
 ({ BoostPurchaseIntent: closure_6, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnActivate.tsx");
@@ -68,7 +68,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
               analyticsLocations,
               guildId: stateFromStores.id,
               onBack() {
-                        return PERK(5806).popWithKey(diff(10237).PREMIUM_KEY);
+                        return PERK(5809).popWithKey(diff(10246).PREMIUM_KEY);
                       },
               onPaymentSuccess() {
                         const availableGuildBoostSlots = GuildBoostingUtils.getAvailableGuildBoostSlots(GuildBoostSlotStore.boostSlots);
@@ -88,7 +88,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
                         }
                       },
               onPaymentDismiss() {
-                        return PERK(5806).popWithKey(diff(10237).PREMIUM_KEY);
+                        return PERK(5809).popWithKey(diff(10246).PREMIUM_KEY);
                       }
             };
             const result = tmp17(onToggle[13]).launchGuildBoostFlowOrAlert(obj3);

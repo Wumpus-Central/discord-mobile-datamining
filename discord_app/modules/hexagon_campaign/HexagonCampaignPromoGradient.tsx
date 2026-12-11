@@ -1,6 +1,6 @@
-// === Module 16656: hexagon_campaign/HexagonCampaignPromoGradient ===
+// === Module 16678: hexagon_campaign/HexagonCampaignPromoGradient ===
 
-// Module 16656 (hexagon_campaign/HexagonCampaignPromoGradient)
+// Module 16678 (hexagon_campaign/HexagonCampaignPromoGradient)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/hexagon_campaign/HexagonCampaignPromoGradient.tsx");

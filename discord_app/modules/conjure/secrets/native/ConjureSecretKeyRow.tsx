@@ -1,22 +1,22 @@
-// === Module 19089: ConjureSecretKeyRow ===
+// === Module 19116: ConjureSecretKeyRow ===
 
-// Module 19089 (ConjureSecretKeyRow)
+// Module 19116 (ConjureSecretKeyRow)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import TextInput from "TextInput" /* 6964 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7677 */;
-import ConjureNativeFieldHeadingDefault from "ConjureNativeFieldHeading" /* 19088 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import TextInput from "TextInput" /* 6969 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7682 */;
+import ConjureNativeFieldHeadingDefault from "ConjureNativeFieldHeading" /* 19115 */;
 import noop from "module_19" /* 19 */;
 
-const GlobeEarthIcon = tmp11(9209);
+const GlobeEarthIcon = tmp11(9220);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { row: { gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, connected: null, inputSurface: null, stored: null, hosts: null, hostsText: null };
 let obj3 = { gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.connected = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
@@ -50,7 +50,7 @@ export default function ConjureSecretKeyRow(onReplace) {
     items = [React4(CircleCheckIcon.CircleCheckIcon, obj4), ];
     const obj5 = { variant: "body-xs/semibold", color: "text-feedback-positive", children: null };
     const intl = util.intl;
-    obj5.children = intl.string(_modDef4379["6KzZZY"]);
+    obj5.children = intl.string(_modDef4381["6KzZZY"]);
     items[1] = React4(Text_Text.Text, obj5);
     obj3.children = items;
     tmp2Result = hasOwnProperty(View, obj3);
@@ -64,10 +64,10 @@ export default function ConjureSecretKeyRow(onReplace) {
         const items2 = [React4(Text_Text.Text, { variant: "body-sm/normal", color: "text-muted", accessible: false, importantForAccessibility: "no", children: "\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022" }), ];
         const obj7 = { variant: "secondary", size: "sm", text: null, accessibilityLabel: null, disabled: null, onPress: null };
         const intl3 = util.intl;
-        obj7.text = intl3.string(_modDef4379.du47JY);
+        obj7.text = intl3.string(_modDef4381.du47JY);
         const intl4 = util.intl;
         const obj8 = { label };
-        obj7.accessibilityLabel = intl4.formatToPlainString(_modDef4379.hqR5SF, obj8);
+        obj7.accessibilityLabel = intl4.formatToPlainString(_modDef4381.hqR5SF, obj8);
         obj7.disabled = disabled;
         obj7.onPress = onReplace.onReplace;
         items2[1] = React4(components_Button_Button.Button, obj7);
@@ -84,7 +84,7 @@ export default function ConjureSecretKeyRow(onReplace) {
           const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp.hostsText, children: null };
           const intl2 = util.intl;
           const obj12 = { hosts: hosts.join(", ") };
-          obj11.children = intl2.formatToPlainString(_modDef4379.Ww9HFO, obj12);
+          obj11.children = intl2.formatToPlainString(_modDef4381.Ww9HFO, obj12);
           items3[1] = React4(Text_Text.Text, obj11);
           obj9.children = items3;
           tmp2Result2 = hasOwnProperty(View, obj9);

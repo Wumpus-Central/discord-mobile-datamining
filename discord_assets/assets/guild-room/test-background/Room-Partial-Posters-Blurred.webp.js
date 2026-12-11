@@ -1,6 +1,6 @@
-// === Module 12006: ? ===
+// === Module 12019: ? ===
 
-// Module 12006
+// Module 12019
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/test-background/Room-Partial-Posters-Blurred.webp.js");

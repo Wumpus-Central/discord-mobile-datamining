@@ -1,36 +1,36 @@
-// === Module 18824: ForYouItems ===
+// === Module 18850: ForYouItems ===
 
-// Module 18824 (ForYouItems)
+// Module 18850 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Link from "Link" /* 1507 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import CustomMarkupAll from "CustomMarkup" /* 5792 */;
-import parseURLDefault from "parseURL" /* 5983 */;
-import handleSupportedURLDefault from "handleSupportedURL" /* 6019 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9080 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13631 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18822 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18823 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18839 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18840 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18841 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18842 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18843 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 18849 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18850 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 18851 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import CustomMarkupAll from "CustomMarkup" /* 5795 */;
+import parseURLDefault from "parseURL" /* 5986 */;
+import handleSupportedURLDefault from "handleSupportedURL" /* 6022 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9091 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13648 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18848 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18849 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18865 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18866 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18867 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18868 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18869 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 18875 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18876 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 18877 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import UserStore from "UserStore" /* 1389 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18818 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18844 */;
 
 require = fn;
 function ForYouFooter(loading) {
@@ -65,10 +65,10 @@ function ForYouMessagePreviewV2(item) {
   ({ compactMode, roleStyle } = item);
   let messagePreviewIconV2 = closure_30();
   let SMALL = dependencyMap;
-  const notifCenterV2MessagePreviewParser = message_channel_id(5792).getNotifCenterV2MessagePreviewParser(closure_28(), closure_29, roleStyle);
+  const notifCenterV2MessagePreviewParser = message_channel_id(5795).getNotifCenterV2MessagePreviewParser(closure_28(), closure_29, roleStyle);
   const intl = item(1113).intl;
   const stringResult = intl.string(item(1113).t.BOi07B);
-  const obj = message_channel_id(5792);
+  const obj = message_channel_id(5795);
   let message = item.message;
   let num;
   if (message != null) {
@@ -120,11 +120,11 @@ function ForYouMessagePreviewV2(item) {
         first = embeds[0];
       }
     }
-    const tmp15 = guild_id(8592)(first);
+    const tmp15 = guild_id(8603)(first);
     let result = stringResult;
     if (null != tmp15) {
-      result = tmp2(8444).formatPollResultNotificationCenterText(tmp15);
-      const tmp2Result = tmp2(8444);
+      result = tmp2(8449).formatPollResultNotificationCenterText(tmp15);
+      const tmp2Result = tmp2(8449);
     }
   } else if (stickers.length > 0) {
     const intl6 = tmp2(1113).intl;
@@ -231,17 +231,17 @@ function ForYouMessagePreviewV2(item) {
   if (acked) {
     str2 = "text-muted";
   }
-  const items5 = [item(8576).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 }), ];
+  const items5 = [item(8587).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 }), ];
   if (null == ATTACHMENT) {
     items5[1] = tmp26;
     obj5.children = items5;
-    items3[1] = closure_22(tmp2(5759).Text, obj5);
+    items3[1] = closure_22(tmp2(5762).Text, obj5);
     obj3.children = items3;
     return closure_22(closure_7, obj3);
   } else {
     let obj7 = { style: messagePreviewIconV2.messagePreviewIconV2Container, children: null };
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      let tmp30 = guild_id(11499);
+      let tmp30 = guild_id(11511);
       const obj8 = { children: null };
       const obj9 = { source: tmp30, size: null, style: null };
       SMALL = tmp2(1188).IconSizes.SMALL;
@@ -256,12 +256,12 @@ function ForYouMessagePreviewV2(item) {
     } else if (constants4.STICKER !== ATTACHMENT) {
       tmp30 = null;
       if (constants4.VOICE_MESSAGE === ATTACHMENT) {
-        tmp30 = guild_id(8239);
+        tmp30 = guild_id(8244);
       }
     }
-    tmp30 = guild_id(11230);
+    tmp30 = guild_id(11241);
   }
-  const tmp2Result10 = item(8576);
+  const tmp2Result10 = item(8587);
 }
 function ApplicationName(applicationId) {
   applicationId = applicationId.applicationId;
@@ -307,34 +307,34 @@ get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, RefreshControl: closure_8, StyleSheet } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, MessageFlags: closure_16, AnalyticsLocations: closure_17, MessageTypes: closure_18, EMPTY_STRING_SNOWFLAKE_ID: closure_19 } = Constants);
-const NotificationTypes = fn(5910).NotificationTypes;
+const NotificationTypes = fn(5913).NotificationTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);
 const viewabilityConfig = { waitForInteraction: false, viewAreaCoveragePercentThreshold: 100, minimumViewTime: 1000 };
-let createStyles = fn(5238);
+let createStyles = fn(5242);
 let obj = { strong: null };
 let obj3 = {};
-const merged = Object.assign(fn(5759).TextStyleSheet["body-md/medium"]);
+const merged = Object.assign(fn(5762).TextStyleSheet["body-md/medium"]);
 obj3.color = nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY;
 obj.strong = obj3;
 let closure_25 = createStyles.createStyles(obj);
-createStyles = fn(5238);
+createStyles = fn(5242);
 let obj4 = { strong: null };
 let obj6 = {};
-const merged1 = Object.assign(fn(5759).TextStyleSheet["body-md/medium"]);
+const merged1 = Object.assign(fn(5762).TextStyleSheet["body-md/medium"]);
 obj6.color = nativeDefault.colors.TEXT_MUTED;
 obj4.strong = obj6;
 let closure_26 = createStyles.createStyles(obj4);
-createStyles = fn(5238);
+createStyles = fn(5242);
 let obj7 = { mention: { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND } };
 let closure_27 = createStyles.createStyles(obj7);
-createStyles = fn(5238);
+createStyles = fn(5242);
 let obj10 = { mention: null };
 let obj9 = { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND };
 obj10.mention = { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: "transparent" };
 let closure_28 = createStyles.createStyles(obj10);
 let closure_29 = { channelMentionText: "heading-sm/medium" };
-createStyles = fn(5238);
+createStyles = fn(5242);
 let obj13 = { container: { flex: 1 }, row: null, rowCompact: null, rowActive: null, col: null, unreadIndicatorV2: null, unreadIndicatorCompactV2: null, rowTextV2: null, rowBody: null, rowBodyV2: null, rowBodyAcked: null, rowTime: null, rowTimeV2: null, itemV2: null, calloutContainer: null, calloutTextAcked: null, calloutTextNotAcked: null, messagePreviewContainerV2: null, messagePreviewBarV2: null, messagePreviewIconV2Container: null, messagePreviewIconV2: null, messagePreviewTextV2Acked: null, messagePreviewTextV2NotAcked: null, messagePreviewSystemTextV2: null, refreshSpinner: null, forYouDivider: null, friendRequestNoteContainer: null };
 let obj12 = { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: "transparent" };
 obj13.row = { marginHorizontal: 4, paddingHorizontal: 12, paddingVertical: 8, marginBottom: 4, borderRadius: nativeDefault.radii.lg, flexDirection: "row", justifyContent: "space-between" };
@@ -486,20 +486,20 @@ let closure_37 = noop.memo(function ForYouRowWrapped(item) {
       obj3.icon = tmp6(notificationCenterItemAcked[42]);
       obj3.IconComponent = tmp2(notificationCenterItemAcked[43]).TrashIcon;
       item = navigation(function*() {
-        yield tmp3(18820).deleteNotificationCenterItem(tmp3);
+        yield tmp3(18846).deleteNotificationCenterItem(tmp3);
         if (1 === tmp7) {
           c3 = 0;
           const obj7 = { text: null };
           const intl2 = tmp3(1113).intl;
           obj7.text = intl2.string(tmp3(1113).t.WDxhvB);
-          rowIndex(5950).open("REMOVE_NOTIFICATION_ERROR", obj7);
+          rowIndex(5953).open("REMOVE_NOTIFICATION_ERROR", obj7);
           c4 = 3;
-          rowIndex(5950);
+          rowIndex(5953);
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
         } else if (arg0 !== 2) {
-          const AccessibilityAnnouncer = tmp3(5247).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = tmp3(5251).AccessibilityAnnouncer;
           const intl = tmp3(1113).intl;
           AccessibilityAnnouncer.announce(intl.string(tmp3(1113).t["4ZT33b"]));
           c3 = 0;

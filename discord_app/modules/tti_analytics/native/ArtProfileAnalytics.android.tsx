@@ -1,8 +1,8 @@
-// === Module 9821: ArtProfileAnalytics ===
+// === Module 9832: ArtProfileAnalytics ===
 
-// Module 9821 (ArtProfileAnalytics)
-import Timers from "Timers" /* 5081 */;
-import NativeTTIModuleDefault from "NativeTTIModule" /* 9817 */;
+// Module 9832 (ArtProfileAnalytics)
+import Timers from "Timers" /* 5085 */;
+import NativeTTIModuleDefault from "NativeTTIModule" /* 9828 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -18,7 +18,7 @@ let closure_7 = async function _trackAndroidArtProfileSnapshotAsync(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -80,7 +80,7 @@ let closure_7 = async function _trackAndroidArtProfileSnapshotAsync(arg0) {
         closure_130_6 = obj5;
         closure_131_1(closure_131_2[5]).track(closure_131_5.ANDROID_ART_PROFILE_SNAPSHOT, closure_130_6, { logEventProperties: true });
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp6) {
       c5 = tmp;

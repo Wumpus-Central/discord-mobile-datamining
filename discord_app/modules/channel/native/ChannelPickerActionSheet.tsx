@@ -1,13 +1,13 @@
-// === Module 11629: ChannelPickerActionSheet ===
+// === Module 11641: ChannelPickerActionSheet ===
 
-// Module 11629 (ChannelPickerActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6749 */;
-import TableRowIcon from "TableRowIcon" /* 6863 */;
-import TableRadioRow from "TableRadioRow" /* 6943 */;
+// Module 11641 (ChannelPickerActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
+import TableRowIcon from "TableRowIcon" /* 6868 */;
+import TableRadioRow from "TableRadioRow" /* 6948 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ export default function ChannelPickerActionSheet(noChannelOptionLabel) {
   items = undefined;
   if (null != noChannelOptionLabel.noChannelOptionLabel) {
     let obj3 = { value: "", label: noChannelOptionLabel.noChannelOptionLabel, icon: null };
-    let obj4 = { source: require("module_11630") };
+    let obj4 = { source: require("module_11642") };
     obj3.icon = closure_5(require("TableRowIcon").TableRowIcon, obj4);
     items = closure_5(require("TableRadioRow").TableRadioRow, obj3);
   }

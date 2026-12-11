@@ -1,8 +1,8 @@
-// === Module 9800: KvCacheVersion ===
+// === Module 9811: KvCacheVersion ===
 
-// Module 9800 (KvCacheVersion)
+// Module 9811 (KvCacheVersion)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5116 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const KvCacheVersionConstants = fn(499);
@@ -62,7 +62,7 @@ prototype["doesDatabaseVersionMatchJsConstants"] = function doesDatabaseVersionM
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

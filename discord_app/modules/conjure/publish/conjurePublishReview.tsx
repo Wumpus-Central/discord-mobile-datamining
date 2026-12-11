@@ -1,23 +1,23 @@
-// === Module 19025: conjurePublishReview ===
+// === Module 19051: conjurePublishReview ===
 
-// Module 19025 (conjurePublishReview)
-import _modDef4379 from "module_4379" /* 4379 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
+// Module 19051 (conjurePublishReview)
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4379.UnoAgo];
+let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4381.UnoAgo];
 let items1 = [items, , , , , ];
-let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4379["I88/iG"]];
+let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4381["I88/iG"]];
 items1[1] = items2;
-let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4379.skjf5I];
+let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4381.skjf5I];
 items1[2] = items3;
-let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4379.gXY1x1];
+let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4381.gXY1x1];
 items1[3] = items4;
-const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4379.Q9ruoM];
+const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4381.Q9ruoM];
 items1[4] = items5;
-const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4379.KR5R34];
+const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4381.KR5R34];
 items1[5] = items6;
 const items7 = [
   ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL,
@@ -56,7 +56,7 @@ export function conjureReviewComponents(arr) {
     return obj;
   });
 }
-export const CONJURE_REVIEW_PERMISSION_LABELS = { screen_capture: _modDef4379["8/7kE7"], connect_user_to_voice: _modDef4379.uvDWXa };
+export const CONJURE_REVIEW_PERMISSION_LABELS = { screen_capture: _modDef4381["8/7kE7"], connect_user_to_voice: _modDef4381.uvDWXa };
 export function conjureAddedSurfaces(supported_surfaces) {
   supported_surfaces = supported_surfaces.supported_surfaces;
   if (supported_surfaces == null) {
@@ -110,7 +110,7 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
         str = "adds_surfaces";
       }
       tmp = str2;
-      obj = set(10845);
+      obj = set(10856);
     }
   }
   return tmp;

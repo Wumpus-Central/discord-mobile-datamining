@@ -1,11 +1,11 @@
-// === Module 9805: UserSearchUtils ===
+// === Module 9816: UserSearchUtils ===
 
-// Module 9805 (UserSearchUtils)
+// Module 9816 (UserSearchUtils)
 import StringUtils from "StringUtils" /* 2159 */;
-import UserUtilsDefault from "UserUtils" /* 5293 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9806 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import UserUtilsDefault from "UserUtils" /* 5297 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9817 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 
 require = fn;
 const RelationshipTypes = fn(1071).RelationshipTypes;

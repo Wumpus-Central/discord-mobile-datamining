@@ -1,10 +1,10 @@
-// === Module 16918: useSelectedTeenUser ===
+// === Module 16937: useSelectedTeenUser ===
 
-// Module 16918 (useSelectedTeenUser)
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12579 */;
+// Module 16937 (useSelectedTeenUser)
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12596 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8339 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8336 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8344 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
 
 const require = globalThis.__r;
 
@@ -57,8 +57,8 @@ export function useShouldLoadSettingsForSelectedTeenUser() {
   }
   return tmp4;
 }
-export function useHasLoadedSettingsForTeen(id1) {
-  _require = id1;
+export function useHasLoadedSettingsForTeen(id2) {
+  _require = id2;
   items = [FamilyCenterControlledSettingsStore];
   return require("useStateFromStores").useStateFromStores(items, () => {
     let hasSettingsForUserResult = null != closure_0;

@@ -1,6 +1,6 @@
-// === Module 20135: getConsoleConnectingText ===
+// === Module 20166: getConsoleConnectingText ===
 
-// Module 20135 (getConsoleConnectingText)
+// Module 20166 (getConsoleConnectingText)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;

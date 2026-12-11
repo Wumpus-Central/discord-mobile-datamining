@@ -1,24 +1,24 @@
-// === Module 19670: YouScreen ===
+// === Module 19701: YouScreen ===
 
-// Module 19670 (YouScreen)
+// Module 19701 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import RootNavigationRef from "RootNavigationRef" /* 5414 */;
-import Pressables from "Pressables" /* 6860 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8790 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9616 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10759 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15724 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 16556 */;
+import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import Pressables from "Pressables" /* 6865 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8801 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9627 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10768 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 15741 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 16574 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16700 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9076 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16719 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
 import UserStore from "UserStore" /* 1389 */;
 import module_1659_mod from "module_1659" /* 1659 */;
 
@@ -550,18 +550,18 @@ function UnconnectedYouScreen(isCard) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6, ScrollView } = get_ActivityIndicator);
-const YouConstants = fn(18689);
+const YouConstants = fn(18711);
 ({ YOU_ACTION_SHEET_TOP_INSET: closure_12, YOU_AVATAR_SIZE: map1, YOU_SCREEN_ID: closure_14, YOU_SCROLL_EVENT_THROTTLE: closure_15 } = YouConstants);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 let closure_17 = fn(1073).CollectiblesMobileShopScreen;
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
-const Constants = fn(7713);
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const Constants = fn(7718);
 ({ BANNER_ASPECT_RATIO: closure_19, UserProfileThemeTypes: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);
 let module_1659 = module_1659_mod;
 const VisualEffectViewThemed = module_1659.createAnimatedComponent(VisualEffectViewThemedDefault);
-let createStyles = fn(5238);
+let createStyles = fn(5242);
 let closure_25 = createStyles.createStyles(() => {
   let xl;
   if (obj.isIOS()) {
@@ -604,12 +604,12 @@ let closure_25 = createStyles.createStyles(() => {
   obj3.cardDecorations = obj10;
   return obj3;
 });
-createStyles = fn(5238);
+createStyles = fn(5242);
 let closure_26 = createStyles.createStyles(() => {
   const obj = { backButton: { position: "absolute", marginTop: nativeDefault.space.PX_4, left: nativeDefault.space.PX_16, zIndex: 99, alignItems: "center", justifyContent: "center" } };
   return obj;
 });
-createStyles = fn(5238);
+createStyles = fn(5242);
 let closure_27 = createStyles.createStyles(() => {
   const obj = { overflowMenuButton: { position: "absolute", marginTop: nativeDefault.space.PX_4, right: nativeDefault.space.PX_16, zIndex: 99 } };
   return obj;

@@ -1,19 +1,19 @@
-// === Module 19535: renderChannelItem ===
+// === Module 19566: renderChannelItem ===
 
-// Module 19535 (renderChannelItem)
+// Module 19566 (renderChannelItem)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import GuildIconDefault from "GuildIcon" /* 6702 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9081 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9246 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10040 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19536 */;
-import renderChannelWrapperDefault from "renderChannelWrapper" /* 19537 */;
-import renderChannelContentDefault from "renderChannelContent" /* 19539 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import GuildIconDefault from "GuildIcon" /* 6707 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9092 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9257 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10051 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19567 */;
+import renderChannelWrapperDefault from "renderChannelWrapper" /* 19568 */;
+import renderChannelContentDefault from "renderChannelContent" /* 19570 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -26,15 +26,15 @@ function LaunchpadChannelIcon(channel) {
   const obj3 = { style: tmp.guildBadgeIcon, children: null };
   const stateFromStores = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.guild_id));
   obj3.children = closure_8(GuildIconDefault, { guild: stateFromStores, size: tmp2.icon.guildBadgeIconSize });
-  const items1 = [closure_8(View, obj3), closure_8(channel(13160).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
+  const items1 = [closure_8(View, obj3), closure_8(channel(13177).ChannelIcon, { channel, size: "sm", wrapperSize: 32 })];
   obj2.children = items1;
   return closure_10(closure_9, obj2);
 }
 const View = fn(17).View;
-const UnreadSetting = fn(6098).UnreadSetting;
+const UnreadSetting = fn(6101).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_11 = createStyles.createStyles(() => {
   const obj = { guildBadgeIcon: null };
   const rect = { position: "absolute", zIndex: 1, bottom: -4, right: -4, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderWidth: 2, borderRadius: 6 };

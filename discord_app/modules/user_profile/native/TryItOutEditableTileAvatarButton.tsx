@@ -1,18 +1,19 @@
-// === Module 16634: TryItOutEditableTileAvatarButton ===
+// === Module 16656: TryItOutEditableTileAvatarButton ===
 
-// Module 16634 (TryItOutEditableTileAvatarButton)
+// Module 16656 (TryItOutEditableTileAvatarButton)
 import initialize from "initialize" /* 504 */;
-import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 16572 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16586 */;
+import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 16590 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/TryItOutEditableTileAvatarButton.tsx");
 
-export default function TryItOutEditableTileAvatarButton(arg0) {
-  ({ user, onPress } = arg0);
+export default function TryItOutEditableTileAvatarButton(user) {
+  user = user.user;
   items = [UserProfileSettingsStore];
   const stateFromStoresObject = initialize.useStateFromStoresObject(items, () => {
     const tryItOutAvatar = UserProfileSettingsStore.getTryItOutChanges().tryItOutAvatar;
@@ -22,6 +23,10 @@ export default function TryItOutEditableTileAvatarButton(arg0) {
     }
     return { avatarChange: pendingAvatar, enableSpinAnimation: null == tryItOutAvatar };
   });
-  ({ avatarChange, enableSpinAnimation } = stateFromStoresObject);
-  return jsx(EditableTileAvatarButtonDefault, { user, avatarChange, onPress, enableSpinAnimation });
+  const avatarChange = stateFromStoresObject.avatarChange;
+  const obj2 = { user, avatarChange, accessibilityValue: null, onPress: null, enableSpinAnimation: null };
+  obj2.accessibilityValue = UserProfileEditingAccessibilityUtils.getAvatarAccessibleValue(avatarChange, user.avatar);
+  obj2.onPress = user.onPress;
+  obj2.enableSpinAnimation = stateFromStoresObject.enableSpinAnimation;
+  return <tmp2 user={user} avatarChange={avatarChange} accessibilityValue={null} onPress={null} enableSpinAnimation={null} />;
 };

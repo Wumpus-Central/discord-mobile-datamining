@@ -1,21 +1,21 @@
-// === Module 18606: useGuildsBarProps ===
+// === Module 18628: useGuildsBarProps ===
 
-// Module 18606 (useGuildsBarProps)
+// Module 18628 (useGuildsBarProps)
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18660 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18682 */;
 import noop from "module_19" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
-import LurkingStore from "LurkingStore" /* 5171 */;
-import MessageRequestStore from "MessageRequestStore" /* 5428 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5429 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15689 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6096 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15697 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
-import SortedGuildStore from "SortedGuildStore" /* 6094 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18599 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import LurkingStore from "LurkingStore" /* 5175 */;
+import MessageRequestStore from "MessageRequestStore" /* 5432 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5433 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15706 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15714 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18621 */;
 
 const require = globalThis.__r;
 
@@ -75,8 +75,8 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
   }
   return tmp;
 }
-const GuildsNodeType = fn(6094).GuildsNodeType;
-const GuildsBarConstants = fn(18596);
+const GuildsNodeType = fn(6097).GuildsNodeType;
+const GuildsBarConstants = fn(18618);
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
@@ -470,13 +470,13 @@ export default function useGuildsBarProps(arg0) {
         const obj = {
           children: items1.map((item) => {
             if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(18661), {}, item);
+              return pendingFolderNode(closure_1_1(18683), {}, item);
             } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(18662), {}, item);
+              return pendingFolderNode(closure_1_1(18684), {}, item);
             } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(18663), {}, item);
+              return pendingFolderNode(closure_1_1(18685), {}, item);
             } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(18664), {}, item);
+              return pendingFolderNode(closure_1_1(18686), {}, item);
             }
           })
         };
@@ -501,7 +501,7 @@ export default function useGuildsBarProps(arg0) {
       };
       obj.renderAccessory = function renderAccessory(memo1) {
         const obj = { children: null };
-        items = [pendingFolderNode(closure_1_1(18666), { scrollPosition: memo1.scrollPosValue }), pendingFolderNode(closure_1_1(18667), { fastList: memo1 })];
+        items = [pendingFolderNode(closure_1_1(18688), { scrollPosition: memo1.scrollPosValue }), pendingFolderNode(closure_1_1(18689), { fastList: memo1 })];
         obj.children = items;
         return isScreenReaderEnabled(stateFromStores3, obj);
       };

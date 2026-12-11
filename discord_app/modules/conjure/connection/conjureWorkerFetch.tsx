@@ -1,6 +1,6 @@
-// === Module 15161: conjureWorkerFetch ===
+// === Module 15176: conjureWorkerFetch ===
 
-// Module 15161 (conjureWorkerFetch)
+// Module 15176 (conjureWorkerFetch)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -37,7 +37,7 @@ let closure_3 = async function _fetchConjureWorker(arg0) {
     }
     return response;
   };
-  await "formatToPlainString";
+  await "format";
   const headers = closure_134_6;
   await closure_133_0(closure_133_1[1]).getMediaTicket(closure_134_0);
   await headers(value);

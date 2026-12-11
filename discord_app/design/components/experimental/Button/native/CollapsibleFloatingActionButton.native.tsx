@@ -1,13 +1,13 @@
-// === Module 9158: CollapsibleFloatingActionButton ===
+// === Module 9169: CollapsibleFloatingActionButton ===
 
-// Module 9158 (CollapsibleFloatingActionButton)
+// Module 9169 (CollapsibleFloatingActionButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5770 */;
-import BaseTextButton from "BaseTextButton" /* 5774 */;
-import springPresets from "springPresets" /* 5776 */;
-import ButtonConstants2 from "ButtonConstants" /* 5778 */;
-import FloatingActionButton from "FloatingActionButton" /* 9159 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import BaseTextButton from "BaseTextButton" /* 5777 */;
+import springPresets from "springPresets" /* 5779 */;
+import ButtonConstants2 from "ButtonConstants" /* 5781 */;
+import FloatingActionButton from "FloatingActionButton" /* 9170 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -50,9 +50,9 @@ function CollapsableButton(arg0) {
   return jsx(BaseTextButton.BaseTextButton, {});
 }
 const jsx = fn(21).jsx;
-const ButtonConstants = fn(5778);
-const buttonPadding = ButtonConstants.getButtonPadding(fn(5778).FAB_BUTTON_SIZE, fn(5778).FAB_BUTTON_ICON_SIZE);
-const createStyles = fn(5238);
+const ButtonConstants = fn(5781);
+const buttonPadding = ButtonConstants.getButtonPadding(fn(5781).FAB_BUTTON_SIZE, fn(5781).FAB_BUTTON_ICON_SIZE);
+const createStyles = fn(5242);
 let closure_6 = createStyles.createStyles({ textButtonPill: { paddingHorizontal: 20, paddingVertical: buttonPadding } });
 let closure_7 = { code: "(function CollapsibleFloatingActionButtonNativeTsx1(){let[FAB_BUTTON_SIZE,withSpring,interpolate,collapseText,FAB_PADDING_HORIZONTAL,FAB_PADDING_VERTICAL,SUBTLE_SPRING]=this.__closure;return{minWidth:FAB_BUTTON_SIZE,minHeight:FAB_BUTTON_SIZE,paddingHorizontal:withSpring(interpolate(collapseText.get(),[0,1],[FAB_PADDING_HORIZONTAL,FAB_PADDING_VERTICAL]),SUBTLE_SPRING,'animate-always'),paddingVertical:FAB_PADDING_VERTICAL};})" };
 const size = fn(2);

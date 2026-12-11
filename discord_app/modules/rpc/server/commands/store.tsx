@@ -1,9 +1,9 @@
-// === Module 16404: merged17 ===
+// === Module 16422: merged17 ===
 
-// Module 16404 (merged17)
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8392 */;
-import validateTransportType from "validateTransportType" /* 16406 */;
+// Module 16422 (merged17)
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8397 */;
+import validateTransportType from "validateTransportType" /* 16424 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -114,7 +114,7 @@ let closure_13 = async function _getSkusHandler(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -140,7 +140,7 @@ let closure_13 = async function _getSkusHandler(arg0) {
             closure_131_6 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -265,7 +265,7 @@ function getEntitlementsHandler(socket) {
     return EntitlementActionCreatorsAll.fetchUserEntitlementsForApplication(id);
   }
 }
-let Constants = fn(5917);
+let Constants = fn(5920);
 ({ RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = fn(1071);
 ({ CurrencyCodes: hasOwnProperty, RPCCommands, RPCErrors: closure_6, SKUTypes: metroImportDefault } = Constants);
@@ -276,7 +276,7 @@ obj2.scope = { [RPC_SCOPE_CONFIG.ANY]: items };
 obj3 = { scope: null, handler: getEntitlementsHandler };
 let items1 = [RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE];
 obj3.scope = { [RPC_SCOPE_CONFIG.ANY]: items1 };
-let CONTEXT_MENU_ICON_NAMES = fn(16361);
+let CONTEXT_MENU_ICON_NAMES = fn(16379);
 let obj5 = {
   scope: null,
   handler(arg0) {
@@ -292,7 +292,7 @@ let obj5 = {
 const items2 = [RPC_AUTHENTICATED_SCOPE, RPC_LOCAL_SCOPE];
 obj5.scope = { [RPC_SCOPE_CONFIG.ANY]: items2 };
 obj[RPCCommands.GET_SKUS_EMBEDDED] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.GET_SKUS_EMBEDDED, obj5);
-CONTEXT_MENU_ICON_NAMES = fn(16361);
+CONTEXT_MENU_ICON_NAMES = fn(16379);
 let obj7 = {
   scope: null,
   handler(arg0) {

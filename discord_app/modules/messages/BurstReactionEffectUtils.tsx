@@ -1,7 +1,7 @@
-// === Module 5234: BurstReactionEffectUtils ===
+// === Module 5238: BurstReactionEffectUtils ===
 
-// Module 5234 (BurstReactionEffectUtils)
-import ColorUtils from "ColorUtils" /* 5235 */;
+// Module 5238 (BurstReactionEffectUtils)
+import ColorUtils from "ColorUtils" /* 5239 */;
 import apply from "apply" /* 12 */;
 import size from "module_2" /* 2 */;
 

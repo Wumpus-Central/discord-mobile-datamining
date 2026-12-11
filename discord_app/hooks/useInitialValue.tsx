@@ -1,6 +1,6 @@
-// === Module 6713: useInitialValue ===
+// === Module 6718: useInitialValue ===
 
-// Module 6713 (useInitialValue)
+// Module 6718 (useInitialValue)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

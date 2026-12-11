@@ -1,8 +1,8 @@
-// === Module 14026: BadgeCatalogIcon ===
+// === Module 14043: BadgeCatalogIcon ===
 
-// Module 14026 (BadgeCatalogIcon)
-import FastImageDefault from "FastImage" /* 5955 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14027 */;
+// Module 14043 (BadgeCatalogIcon)
+import FastImageDefault from "FastImage" /* 5958 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14044 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

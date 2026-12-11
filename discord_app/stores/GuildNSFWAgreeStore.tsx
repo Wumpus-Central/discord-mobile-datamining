@@ -1,10 +1,10 @@
-// === Module 5902: GuildNSFWAgreeStore ===
+// === Module 5905: GuildNSFWAgreeStore ===
 
-// Module 5902 (GuildNSFWAgreeStore)
+// Module 5905 (GuildNSFWAgreeStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5884 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5887 */;
 
 require = fn;
 const GuildNSFWAgreeStore = "GuildNSFWAgreeStore";

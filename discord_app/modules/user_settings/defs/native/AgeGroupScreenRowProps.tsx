@@ -1,12 +1,12 @@
-// === Module 16741: AgeGroupScreenRowProps ===
+// === Module 16760: AgeGroupScreenRowProps ===
 
-// Module 16741 (AgeGroupScreenRowProps)
+// Module 16760 (AgeGroupScreenRowProps)
 import util from "util" /* 1113 */;
-import _modDef3601 from "module_3601" /* 3601 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5885 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5895 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8029 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16694 */;
+import _modDef3603 from "module_3603" /* 3603 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16713 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/user_settings/defs/native/AgeGroupScreenRowProps.tsx");
@@ -14,11 +14,11 @@ let result = size.fileFinishedImporting("modules/user_settings/defs/native/AgeGr
 export const AGE_GROUP_CONFIRM_ROW_PROPS = {
   useTitle() {
     const intl = util.intl;
-    return intl.string(_modDef3601.SH6Tcv);
+    return intl.string(_modDef3603.SH6Tcv);
   },
   useDescription() {
     const intl = util.intl;
-    return intl.string(_modDef3601.rJiO86);
+    return intl.string(_modDef3603.rJiO86);
   },
   onPress: function onAgeGroupConfirmPress() {
     const obj = AgeVerificationActionCreatorsDefault;

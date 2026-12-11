@@ -1,8 +1,8 @@
-// === Module 5652: ThermalUtils ===
+// === Module 5655: ThermalUtils ===
 
-// Module 5652 (ThermalUtils)
+// Module 5655 (ThermalUtils)
 import _mod17 from "module_17" /* 17 */;
-import NativeDeviceThermalStateModuleDefault from "NativeDeviceThermalStateModule" /* 5653 */;
+import NativeDeviceThermalStateModuleDefault from "NativeDeviceThermalStateModule" /* 5656 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

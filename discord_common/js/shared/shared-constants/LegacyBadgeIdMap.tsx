@@ -1,6 +1,6 @@
-// === Module 8893: LegacyBadgeIdMap ===
+// === Module 8904: LegacyBadgeIdMap ===
 
-// Module 8893 (LegacyBadgeIdMap)
+// Module 8904 (LegacyBadgeIdMap)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/LegacyBadgeIdMap.tsx");

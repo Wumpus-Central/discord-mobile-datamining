@@ -1,6 +1,6 @@
-// === Module 20948: GlobalDiscoveryServersUtils ===
+// === Module 20979: GlobalDiscoveryServersUtils ===
 
-// Module 20948 (GlobalDiscoveryServersUtils)
+// Module 20979 (GlobalDiscoveryServersUtils)
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import v1 from "v1" /* 1271 */;
@@ -19,7 +19,7 @@ let closure_13 = async function _navigateToGuild(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -45,7 +45,7 @@ let closure_13 = async function _navigateToGuild(arg0) {
           closure_129_6 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -76,7 +76,7 @@ let closure_13 = async function _navigateToGuild(arg0) {
         const obj9 = { guild_id: closure_129_1, load_id: closure_129_0, card_index: closure_129_2, category_id: closure_129_3, location: closure_129_4 };
         closure_130_1(closure_130_3[7]).track(closure_130_12.GUILD_DISCOVERY_GUILD_SELECTED, obj9);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp28) {
       c4 = tmp;
@@ -84,7 +84,7 @@ let closure_13 = async function _navigateToGuild(arg0) {
     }
   }
 };
-const GlobalDiscoveryServersConstants = fn(9237);
+const GlobalDiscoveryServersConstants = fn(9248);
 ({ GlobalDiscoveryServerTab: closure_6, FEATURED_GUILDS_CACHE_DURATION: metroImportDefault, CategoryId: closure_8, DISCOVERY_ALL_CATEGORIES_ID: closure_9, getLanguageOptions: closure_10, HUBS_CATEGORY_ID: closure_11 } = GlobalDiscoveryServersConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
@@ -228,8 +228,9 @@ export function fromDiscoverableGuildServer(id) {
   return obj;
 }
 export function fromDiscoverableGuildSearchResult(id) {
-  const obj = { id: id.id, name: id.name, description: id.description, splash: id.splash, banner: id.banner, icon: id.icon, features: new Set(id.features), presenceCount: null, memberCount: null, premiumSubscriptionCount: "isArray", preferredLocale: "round", discoverySplash: null, emojis: [] };
+  const obj = { id: id.id, name: id.name, description: id.description, splash: id.splash, banner: id.banner, icon: id.icon, features: new Set(id.features), presenceCount: null, memberCount: null, premiumSubscriptionCount: "isArray", preferredLocale: "code", discoverySplash: "fileBytes", emojis: "t" };
   ({ approximate_presence_count: obj.presenceCount, approximate_member_count: obj.memberCount, discovery_splash: obj.discoverySplash } = id);
+  obj.emojis = [];
   return obj;
 }
 export function getLanguageCodeFallback() {

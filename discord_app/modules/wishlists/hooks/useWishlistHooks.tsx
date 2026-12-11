@@ -1,15 +1,15 @@
-// === Module 8780: useWishlistHooks ===
+// === Module 8791: useWishlistHooks ===
 
-// Module 8780 (useWishlistHooks)
+// Module 8791 (useWishlistHooks)
 import apply from "apply" /* 12 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8788 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8790 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8799 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8801 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
-import WishlistStore from "WishlistStore" /* 8781 */;
+import WishlistStore from "WishlistStore" /* 8792 */;
 
 const require = globalThis.__r;
 
@@ -103,7 +103,7 @@ function useFetchWishlist(wishlistId) {
   return obj4;
 }
 let useEffect = fn(19).useEffect;
-const getWishlistSkuIds = fn(8782).getWishlistSkuIds;
+const getWishlistSkuIds = fn(8793).getWishlistSkuIds;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/wishlists/hooks/useWishlistHooks.tsx");
 

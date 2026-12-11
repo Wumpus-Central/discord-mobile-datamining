@@ -1,15 +1,15 @@
-// === Module 19277: ConjureActivityBox ===
+// === Module 19306: ConjureActivityBox ===
 
-// Module 19277 (ConjureActivityBox)
+// Module 19306 (ConjureActivityBox)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import WarningIcon from "WarningIcon" /* 8093 */;
-import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19233 */;
-import ConjureSubagentMark from "ConjureSubagentMark" /* 19278 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import WarningIcon from "WarningIcon" /* 8098 */;
+import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19262 */;
+import ConjureSubagentMark from "ConjureSubagentMark" /* 19307 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const ConjureNativeStepImagesDefault = tmp5(19325);
+const ConjureNativeStepImagesDefault = tmp5(19354);
 require = fn;
 function TurnStatusLine(epoch) {
   ({ projectId: require, tree, turnActive } = epoch);
@@ -186,7 +186,7 @@ function TimelineRow(inGutter) {
   });
   let obj = { line: null, live: null, settled: null, failed: null, presentation: null, crestColor: null, inGutter: null, epoch: null, trailing: null };
   let tmp7 = ConjureNativeStatusLineDefault;
-  obj.line = node(19193).describeNode(node);
+  obj.line = node(19222).describeNode(node);
   obj.live = flag2;
   let tmp9 = !flag2;
   if (!flag2) {
@@ -204,9 +204,9 @@ function TimelineRow(inGutter) {
   obj.epoch = epoch;
   let tmp4Result = null;
   if (null != node.durationMs) {
-    let obj3 = { variant: "body-xs/normal", color: "text-subtle", children: node(10856).describeDuration(node.durationMs) };
-    tmp4Result = closure_6(node(5759).Text, obj3);
-    const tmp8Result = node(10856);
+    let obj3 = { variant: "body-xs/normal", color: "text-subtle", children: node(10867).describeDuration(node.durationMs) };
+    tmp4Result = closure_6(node(5762).Text, obj3);
+    const tmp8Result = node(10867);
   }
   obj.trailing = tmp4Result;
   const children = [closure_6(tmp7, obj), , ];
@@ -256,11 +256,11 @@ function TimelineRow(inGutter) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
-let obj2 = { activityBox: { marginLeft: -fn(19240).RAIL_INDENT }, activityDetail: null, stepDetail: null, stepLine: null, stepCommand: null };
-let obj3 = { marginLeft: -fn(19240).RAIL_INDENT };
-obj2.activityDetail = { paddingLeft: fn(19240).RAIL_INDENT };
-let obj4 = { paddingLeft: fn(19240).RAIL_INDENT };
+const createStyles = fn(5242);
+let obj2 = { activityBox: { marginLeft: -fn(19269).RAIL_INDENT }, activityDetail: null, stepDetail: null, stepLine: null, stepCommand: null };
+let obj3 = { marginLeft: -fn(19269).RAIL_INDENT };
+obj2.activityDetail = { paddingLeft: fn(19269).RAIL_INDENT };
+let obj4 = { paddingLeft: fn(19269).RAIL_INDENT };
 obj2.stepDetail = { marginTop: nativeDefault.space.PX_4, paddingLeft: nativeDefault.space.PX_12, borderLeftWidth: 2, borderLeftColor: nativeDefault.colors.BORDER_SUBTLE, gap: 2 };
 let obj5 = { marginTop: nativeDefault.space.PX_4, paddingLeft: nativeDefault.space.PX_12, borderLeftWidth: 2, borderLeftColor: nativeDefault.colors.BORDER_SUBTLE, gap: 2 };
 obj2.stepLine = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };

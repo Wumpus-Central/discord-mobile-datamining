@@ -1,12 +1,12 @@
-// === Module 19885: AccountLinkManager ===
+// === Module 19916: AccountLinkManager ===
 
-// Module 19885 (AccountLinkManager)
+// Module 19916 (AccountLinkManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7603 */;
-import AccountLinkStore from "AccountLinkStore" /* 19886 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
+import AccountLinkStore from "AccountLinkStore" /* 19917 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 
 let require = fn;
 let closure_9 = async function _claimIncentivizedAccountLinkingReward(arg0) {
@@ -20,7 +20,7 @@ let closure_9 = async function _claimIncentivizedAccountLinkingReward(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -43,7 +43,7 @@ let closure_9 = async function _claimIncentivizedAccountLinkingReward(arg0) {
           closure_129_3 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -96,7 +96,7 @@ let closure_9 = async function _claimIncentivizedAccountLinkingReward(arg0) {
         }
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp27) {
       closure_3 = tmp27;

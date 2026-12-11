@@ -1,6 +1,6 @@
-// === Module 10629: getChannelCopyForEmbeddedActivity ===
+// === Module 10638: getChannelCopyForEmbeddedActivity ===
 
-// Module 10629 (getChannelCopyForEmbeddedActivity)
+// Module 10638 (getChannelCopyForEmbeddedActivity)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

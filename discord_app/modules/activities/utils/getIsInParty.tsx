@@ -1,6 +1,6 @@
-// === Module 12230: getIsInParty ===
+// === Module 12247: getIsInParty ===
 
-// Module 12230 (getIsInParty)
+// Module 12247 (getIsInParty)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getIsInParty.tsx");

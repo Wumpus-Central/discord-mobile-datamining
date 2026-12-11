@@ -1,9 +1,9 @@
-// === Module 13896: LinkPlusIcon ===
+// === Module 13913: LinkPlusIcon ===
 
-// Module 13896 (LinkPlusIcon)
+// Module 13913 (LinkPlusIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod13897 from "module_13897" /* 13897 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod13914 from "module_13914" /* 13914 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function LinkPlusIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod13897, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod13914, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

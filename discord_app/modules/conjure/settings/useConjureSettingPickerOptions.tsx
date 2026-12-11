@@ -1,13 +1,13 @@
-// === Module 19066: useConjureSettingPickerOptions ===
+// === Module 19093: useConjureSettingPickerOptions ===
 
-// Module 19066 (useConjureSettingPickerOptions)
-import ConjureUtils from "ConjureUtils" /* 7731 */;
+// Module 19093 (useConjureSettingPickerOptions)
+import ConjureUtils from "ConjureUtils" /* 7736 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5168 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import StreamerModeStore from "StreamerModeStore" /* 5294 */;
+import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import StreamerModeStore from "StreamerModeStore" /* 5298 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 
 const require = globalThis.__r;
 
@@ -58,7 +58,7 @@ export default function useConjureSettingPickerOptions(arg0, type) {
       if (null != stateFromStores) {
         let result = ConjureUtils.conjureSettingChannels(tmp4, tmp.channel_filter);
         mapped = result.map((id) => {
-          const obj = { id: id.id, label: closure_1_0(5855).computeChannelName(id, closure_1_6, conjureGuildMemberUsers) };
+          const obj = { id: id.id, label: closure_1_0(5858).computeChannelName(id, closure_1_6, conjureGuildMemberUsers) };
           return obj;
         });
       }
@@ -67,10 +67,10 @@ export default function useConjureSettingPickerOptions(arg0, type) {
       return conjureGuildRoles.map((id) => ({ id: id.id, label: id.name }));
     } else if ("user" === type) {
       return conjureGuildMemberUsers.map((id) => {
-        const result = closure_0(19067).conjureMemberUsername(id, stateFromStores1);
+        const result = closure_0(19094).conjureMemberUsername(id, stateFromStores1);
         const obj2 = { id: id.id, label: null };
-        const obj = closure_0(19067);
-        obj2.label = closure_0(5854).getName(closure_1_0, null, id);
+        const obj = closure_0(19094);
+        obj2.label = closure_0(5857).getName(closure_1_0, null, id);
         if ("" === result) {
           let obj4 = {};
         } else {

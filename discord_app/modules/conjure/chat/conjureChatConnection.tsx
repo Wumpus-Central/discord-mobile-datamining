@@ -1,13 +1,13 @@
-// === Module 7869: conjureChatConnection ===
+// === Module 7874: conjureChatConnection ===
 
-// Module 7869 (conjureChatConnection)
+// Module 7874 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7805 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7816 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7870 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7810 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7875 */;
 import size from "module_2" /* 2 */;
 
 function appendFailureStep(turnId, projectId) {
@@ -102,7 +102,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4379["913RMa"]);
+      const stringResult = intl.string(_modDef4381["913RMa"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -191,7 +191,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4379["0+RUWx"]);
+      const stringResult = intl.string(_modDef4381["0+RUWx"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -232,6 +232,14 @@ let obj2 = {
     if (null != server_change.server_change) {
       const obj2 = { type: "CONJURE_CHAT_TURN_PATCH", projectId: tmp, turnId: server_change.turn_id, patch: null };
       obj3 = { serverChange: server_change.server_change };
+      obj2.patch = obj3;
+      DispatcherDefault.dispatch(obj2);
+    }
+  },
+  discord_access_request(discord_access_request, arg1) {
+    if (null != discord_access_request.discord_access_request) {
+      const obj2 = { type: "CONJURE_CHAT_TURN_PATCH", projectId: tmp, turnId: discord_access_request.turn_id, patch: null };
+      obj3 = { discordAccessRequest: discord_access_request.discord_access_request };
       obj2.patch = obj3;
       DispatcherDefault.dispatch(obj2);
     }

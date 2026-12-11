@@ -1,15 +1,15 @@
-// === Module 5269: DismissibleContentUnsafeUtils ===
+// === Module 5273: DismissibleContentUnsafeUtils ===
 
-// Module 5269 (DismissibleContentUnsafeUtils)
+// Module 5273 (DismissibleContentUnsafeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5069 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5071 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5077 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5291 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5073 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5075 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5081 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5295 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
 
 const require = globalThis.__r;
 
@@ -131,7 +131,7 @@ let closure_7 = async function _UNSAFE_markDismissibleContentAsDismissed(arg0) {
     obj6 = {};
   }
   closure_130_1 = obj6;
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c5 = 3;
@@ -168,7 +168,7 @@ let closure_8 = async function _UNSAFE_markSingleUseGuildDismissibleContentAsDis
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -194,7 +194,7 @@ let closure_8 = async function _UNSAFE_markSingleUseGuildDismissibleContentAsDis
           closure_131_2 = obj6;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -222,7 +222,7 @@ let closure_8 = async function _UNSAFE_markSingleUseGuildDismissibleContentAsDis
       } else {
         const result1 = closure_132_0(closure_132_2[6]).markDismissibleContentAsDismissedPostProcessing(closure_131_0, closure_131_2);
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp26) {
       c6 = tmp;
@@ -241,7 +241,7 @@ let closure_9 = async function _UNSAFE_markTimeRecurringGuildDismissibleContentA
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -278,7 +278,7 @@ let closure_9 = async function _UNSAFE_markTimeRecurringGuildDismissibleContentA
       } else {
         const result1 = closure_132_0(closure_132_2[6]).markDismissibleContentAsDismissedPostProcessing(closure_131_0, closure_131_1);
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp13) {
       c6 = tmp;
@@ -303,7 +303,7 @@ let closure_10 = async function _UNSAFE_markSnowflakeBoundGuildDismissibleConten
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -343,7 +343,7 @@ let closure_10 = async function _UNSAFE_markSnowflakeBoundGuildDismissibleConten
         } else {
           const result1 = closure_133_0(closure_133_2[6]).markDismissibleContentAsDismissedPostProcessing(closure_132_0, closure_132_1);
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp13) {
         c7 = tmp;

@@ -1,6 +1,6 @@
-// === Module 11817: PollsInteractionStore ===
+// === Module 11830: PollsInteractionStore ===
 
-// Module 11817 (PollsInteractionStore)
+// Module 11830 (PollsInteractionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;

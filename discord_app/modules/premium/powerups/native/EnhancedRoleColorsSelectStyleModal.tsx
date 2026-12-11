@@ -1,27 +1,27 @@
-// === Module 20699: EnhancedRoleColorsSelectStyleModal ===
+// === Module 20730: EnhancedRoleColorsSelectStyleModal ===
 
-// Module 20699 (EnhancedRoleColorsSelectStyleModal)
+// Module 20730 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1113 */;
-import _modDef2911 from "module_2911" /* 2911 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5147 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import useThemeDefault from "useTheme" /* 6047 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6728 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7646 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7647 */;
-import RowGeneratorDefault from "RowGenerator" /* 8405 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8462 */;
-import _modDef11609 from "module_11609" /* 11609 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20678 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20679 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20681 */;
-import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 20700 */;
+import _modDef2913 from "module_2913" /* 2913 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5151 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useThemeDefault from "useTheme" /* 6050 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6733 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
+import RowGeneratorDefault from "RowGenerator" /* 8410 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8467 */;
+import _modDef11621 from "module_11621" /* 11621 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20709 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20710 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20712 */;
+import useGuildSettingsRoleExampleMessage from "useGuildSettingsRoleExampleMessage" /* 20731 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -117,7 +117,7 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
               const result = EnhancedRoleColorUtils.extractColorStringsFromServerColors(id.colors);
               message.message.roleColors = enhanced_role_colors_EnhancedRoleColorUtils.processColorStrings(result);
               message.message.shouldShowRoleOnName = true;
-              message.message.avatarURL = _modDef11609;
+              message.message.avatarURL = _modDef11621;
             }
           }),
 
@@ -143,13 +143,13 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
     ({ primary_color: arr2[0], secondary_color: arr2[1], tertiary_color: arr2[2] } = HOLOGRAPHIC_ROLE_COLORS);
     obj10.gradientColors = items1;
     const intl4 = util.intl;
-    obj10.children = intl4.string(_modDef2911["+/IHLl"]);
+    obj10.children = intl4.string(_modDef2913["+/IHLl"]);
     obj9.magical = closure_9(Text_Text.Text, obj10);
-    obj8.children = intl3.format(_modDef2911.VpEDJc, obj9);
+    obj8.children = intl3.format(_modDef2913.VpEDJc, obj9);
     const items2 = [closure_9(Text_Text.Text, obj8), ];
     const obj11 = { style: tmp3.upsellText, variant: "body-sm/normal", children: null };
     const intl5 = util.intl;
-    obj11.children = intl5.string(_modDef2911.FJZeZF);
+    obj11.children = intl5.string(_modDef2913.FJZeZF);
     items2[1] = closure_9(Text_Text.Text, obj11);
     obj7.children = items2;
     tmp8Result = closure_10(tmp9, obj7);

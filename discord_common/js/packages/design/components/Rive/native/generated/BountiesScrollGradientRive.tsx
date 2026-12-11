@@ -1,9 +1,9 @@
-// === Module 5364: BountiesScrollGradientRive ===
+// === Module 5368: BountiesScrollGradientRive ===
 
-// Module 5364 (BountiesScrollGradientRive)
-import BaseRive from "BaseRive" /* 5306 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5359 */;
-import _modDef5365 from "module_5365" /* 5365 */;
+// Module 5368 (BountiesScrollGradientRive)
+import BaseRive from "BaseRive" /* 5310 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5363 */;
+import _modDef5369 from "module_5369" /* 5369 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,7 +21,7 @@ function BountiesScrollGradientRiveInner(defaultViewModelInstance) {
   }
   const tmp2 = _objectWithoutProperties(defaultViewModelInstance, closure_3);
   const merged = Object.assign(tmp2);
-  return jsx(BaseRive.BaseRive, { ref: defaultViewModelInstance.ref, src: _modDef5365, artboard: str, artboardProperties, artboardViewModelInstances, defaultViewModelInstance: tmp, stateMachine: defaultViewModelInstance.stateMachine });
+  return jsx(BaseRive.BaseRive, { ref: defaultViewModelInstance.ref, src: _modDef5369, artboard: str, artboardProperties, artboardViewModelInstances, defaultViewModelInstance: tmp, stateMachine: defaultViewModelInstance.stateMachine });
 }
 let closure_3 = ["ref", "fallback", "artboard", "stateMachine", "defaultViewModelInstance"];
 const jsx = fn(21).jsx;

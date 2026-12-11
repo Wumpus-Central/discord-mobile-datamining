@@ -1,7 +1,7 @@
-// === Module 7997: useStateChannelIsLive ===
+// === Module 8002: useStateChannelIsLive ===
 
-// Module 7997 (useStateChannelIsLive)
-import StageInstanceStore from "StageInstanceStore" /* 5092 */;
+// Module 8002 (useStateChannelIsLive)
+import StageInstanceStore from "StageInstanceStore" /* 5096 */;
 
 const require = globalThis.__r;
 

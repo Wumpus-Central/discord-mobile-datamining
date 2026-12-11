@@ -1,11 +1,11 @@
-// === Module 16547: HexagonCampaignAnalytics ===
+// === Module 16565: HexagonCampaignAnalytics ===
 
-// Module 16547 (HexagonCampaignAnalytics)
+// Module 16565 (HexagonCampaignAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AdCreativeType from "AdCreativeType" /* 6110 */;
-import AnalyticsActions from "AnalyticsActions" /* 9724 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9735 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9741 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import AnalyticsActions from "AnalyticsActions" /* 9735 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9752 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -25,7 +25,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -53,7 +53,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
             closure_132_2 = sourceQuestContent;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -86,7 +86,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
           obj5.sourceQuestContent = closure_132_2;
           trackAdContentEvent(obj5);
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp13) {
         c7 = tmp;
@@ -97,7 +97,7 @@ let closure_8 = async function _trackHexagonCampaignContentClicked(arg0) {
   iter.next();
   return iter;
 };
-const HexagonCampaignConstants = fn(5263);
+const HexagonCampaignConstants = fn(5267);
 ({ HEXAGON_CAMPAIGN_AD_CONTENT_ID: hasOwnProperty, HEXAGON_CAMPAIGN_PERK_ANALYTICS_ACTION: closure_6 } = HexagonCampaignConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);

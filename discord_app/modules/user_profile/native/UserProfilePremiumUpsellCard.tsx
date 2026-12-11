@@ -1,14 +1,14 @@
-// === Module 16681: UserProfilePremiumUpsellCard ===
+// === Module 16700: UserProfilePremiumUpsellCard ===
 
-// Module 16681 (UserProfilePremiumUpsellCard)
-import Text_Text from "Text/Text" /* 5759 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7355 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10113 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10236 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16591 */;
-import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16680 */;
+// Module 16700 (UserProfilePremiumUpsellCard)
+import Text_Text from "Text/Text" /* 5762 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7360 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16613 */;
+import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16699 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ function PreviewNitroCard() {
   return <UpsellCardLayout ctaText={null} description={null} onPress={null} />;
 }
 function GetNitroCard() {
-  const nitroTrialCtaOverride = analyticsLocations(6050).useNitroTrialCtaOverride();
+  const nitroTrialCtaOverride = analyticsLocations(6053).useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];
   let stringResult = nitroTrialCtaOverride;

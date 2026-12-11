@@ -1,15 +1,15 @@
-// === Module 8811: BundleSampleV2 ===
+// === Module 8822: BundleSampleV2 ===
 
-// Module 8811 (BundleSampleV2)
+// Module 8822 (BundleSampleV2)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import utils from "utils" /* 2115 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8813 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8823 */;
-import NameplateDummyUserPreview from "NameplateDummyUserPreview" /* 8830 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8824 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8834 */;
+import NameplateDummyUserPreview from "NameplateDummyUserPreview" /* 8841 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -142,7 +142,7 @@ function BundleSampleV2Composed(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio: c3, StyleSheet, View: closure_4 } = get_ActivityIndicator);
-const BUNDLE_PREVIEW_CONFIG = fn(8812).BUNDLE_PREVIEW_CONFIG;
+const BUNDLE_PREVIEW_CONFIG = fn(8823).BUNDLE_PREVIEW_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let obj = { container: null, bgBleedClip: null, bgMutedWrap: null, bgImage: null, fgClip: null, fgImage: null };
@@ -170,7 +170,7 @@ obj.fgClip = obj5;
 const merged4 = Object.assign(StyleSheet.absoluteFillObject);
 obj.fgImage = {};
 const styles = StyleSheet.create(obj);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = { bundle: null, pfx: null, avatar: null, avatarWithNameplate: null, nameplate: null };
   const size = { width: tmp.bundleWidth, height: tmp.bundleHeight, borderRadius: nativeDefault.radii.xs };

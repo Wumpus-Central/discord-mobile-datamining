@@ -1,6 +1,6 @@
-// === Module 13128: useLatch ===
+// === Module 13145: useLatch ===
 
-// Module 13128 (useLatch)
+// Module 13145 (useLatch)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

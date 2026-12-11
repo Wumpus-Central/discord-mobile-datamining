@@ -1,11 +1,11 @@
-// === Module 15074: refreshApplicationWidget ===
+// === Module 15089: refreshApplicationWidget ===
 
-// Module 15074 (refreshApplicationWidget)
+// Module 15089 (refreshApplicationWidget)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
 const Endpoints = fn(1071).Endpoints;
-const promiseDeduper = new fn(5357).PromiseDeduper();
+const promiseDeduper = new fn(5361).PromiseDeduper();
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_widget/refreshApplicationWidget.tsx");
 
@@ -22,7 +22,7 @@ export function refreshApplicationWidget(play) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

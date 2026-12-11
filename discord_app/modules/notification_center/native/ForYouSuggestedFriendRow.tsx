@@ -1,15 +1,15 @@
-// === Module 18843: ForYouSuggestedFriendRow ===
+// === Module 18869: ForYouSuggestedFriendRow ===
 
-// Module 18843 (ForYouSuggestedFriendRow)
+// Module 18869 (ForYouSuggestedFriendRow)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import UserUtilsDefault from "UserUtils" /* 5293 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
-import ChannelListLayout from "ChannelListLayout" /* 10936 */;
+import UserUtilsDefault from "UserUtils" /* 5297 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
+import ChannelListLayout from "ChannelListLayout" /* 10947 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 
 require = fn;
 const View = fn(17).View;
@@ -17,7 +17,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, RelationshipTypes: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10, Fragment: closure_11 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_12 = createStyles.createStyles((layout) => {
   const layoutStyles = ChannelListLayout.getLayoutStyles(layout);
   const sizeStyle = ChannelListLayout.makeSizeStyle(layoutStyles.icon.wrapper.size);
@@ -49,14 +49,14 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
   }
   let sharedValue;
   let stateFromStores;
-  const messagesTabLayout = suggestedFriend(10936).useMessagesTabLayout(panelVariant);
+  const messagesTabLayout = suggestedFriend(10947).useMessagesTabLayout(panelVariant);
   const tmp4 = closure_12(messagesTabLayout);
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  const obj = suggestedFriend(10936);
-  const layoutStyles = suggestedFriend(10936).getLayoutStyles(messagesTabLayout);
-  const obj2 = suggestedFriend(10936);
-  const fontScale = suggestedFriend(5780).useFontScale();
-  const obj3 = suggestedFriend(5780);
+  const obj = suggestedFriend(10947);
+  const layoutStyles = suggestedFriend(10947).getLayoutStyles(messagesTabLayout);
+  const obj2 = suggestedFriend(10947);
+  const fontScale = suggestedFriend(5783).useFontScale();
+  const obj3 = suggestedFriend(5783);
   items = [stateFromStores];
   const stateFromStoresObject = suggestedFriend(563).useStateFromStoresObject(items, () => stateFromStores.useReducedMotion);
   const items1 = [suggestedFriend, analyticsLocations];
@@ -64,7 +64,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
     if (suggestedFriend.friendSuggestionName.length > 0) {
       let friendSuggestionName = suggestedFriend.friendSuggestionName;
     }
-    const suggestedContactNameForSuggestion = tmp(18278).getSuggestedContactNameForSuggestion(friendSuggestionName, suggestedFriend);
+    const suggestedContactNameForSuggestion = tmp(18299).getSuggestedContactNameForSuggestion(friendSuggestionName, suggestedFriend);
     let str2 = "";
     if (null != suggestedContactNameForSuggestion) {
       const _HermesInternal = HermesInternal;
@@ -92,15 +92,15 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
       const obj8 = { borderRadius: layoutStyles.container.borderRadius };
       items4[1] = obj8;
       obj7.style = items4;
-      const tmpResult10 = tmp(18844);
+      const tmpResult10 = tmp(18870);
       const obj9 = { style: tmp4.avatar, children: null };
       const obj10 = { user: suggestedFriend.user, guildId: "isArray", size: layoutStyles.icon.avatarSize, animate: !stateFromStoresObject };
       obj9.children = closure_9(tmp(1188).Avatar, obj10);
       const items5 = [closure_9(sharedValue, obj9), , ];
       const obj11 = { style: tmp4.textContainer, children: null };
       const obj12 = { lineClamp: 1, variant: layoutStyles.channelName.text.variant, color: "text-default", style: tmp4.nameText, children: friendSuggestionName };
-      const items6 = [closure_9(tmp(5759).Text, obj12), ];
-      const tmpResult11 = tmp(18845);
+      const items6 = [closure_9(tmp(5762).Text, obj12), ];
+      const tmpResult11 = tmp(18871);
       let num3 = 0;
       if (tmpResult12.isAndroid()) {
         num3 = -2;
@@ -119,7 +119,7 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
       const intl2 = tmp(1113).intl;
       obj15.actionStatus = intl2.string(tmp(1113).t.Kzyxm9);
       obj15.animate = !stateFromStoresObject;
-      obj13.children = closure_9(tmp(18846).ActionStatusSubLabel, obj15);
+      obj13.children = closure_9(tmp(18872).ActionStatusSubLabel, obj15);
       items6[1] = closure_9(sharedValue, obj13);
       obj11.children = items6;
       items5[1] = closure_10(sharedValue, obj11);
@@ -139,14 +139,14 @@ export default function ForYouSuggestedFriendRow(suggestedFriend) {
         dependencyMap(suggestedFriend);
       };
       obj16.animate = !stateFromStoresObject;
-      items5[2] = closure_9(tmp(18847).ContactSuggestionActions, obj16);
+      items5[2] = closure_9(tmp(18873).ContactSuggestionActions, obj16);
       obj17.children = items5;
       const obj18 = { layout: messagesTabLayout, fontScale, panelVariant };
       obj7.children = tmpResult11.renderChannelWrapper(closure_10(closure_11, obj17), obj18);
       const obj19 = { layout: messagesTabLayout, panelVariant };
-      return tmpResult10.renderChannelPressableWrapper(closure_9(tmp(6860).PressableHighlight, obj7), obj19);
+      return tmpResult10.renderChannelPressableWrapper(closure_9(tmp(6865).PressableHighlight, obj7), obj19);
     }
-    const tmpResult = tmp(18278);
+    const tmpResult = tmp(18299);
     formatToPlainStringResult = UserUtilsDefault.getName(suggestedFriend.user);
     const tmp5Result = UserUtilsDefault;
   }

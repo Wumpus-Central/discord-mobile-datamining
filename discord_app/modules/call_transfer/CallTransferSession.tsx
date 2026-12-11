@@ -1,12 +1,12 @@
-// === Module 11688: CallTransferSession ===
+// === Module 11700: CallTransferSession ===
 
-// Module 11688 (CallTransferSession)
-import GameConsoleStore from "GameConsoleStore" /* 5441 */;
+// Module 11700 (CallTransferSession)
+import GameConsoleStore from "GameConsoleStore" /* 5445 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import SessionsStore from "SessionsStore" /* 5442 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import SessionsStore from "SessionsStore" /* 5446 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 
 const require = globalThis.__r;
 
@@ -60,7 +60,7 @@ function getOtherDeviceCall(channelId) {
     return null;
   }
 }
-const GAME_CONSOLE_SESSIONS = fn(7925).GAME_CONSOLE_SESSIONS;
+const GAME_CONSOLE_SESSIONS = fn(7930).GAME_CONSOLE_SESSIONS;
 let items = [AuthenticationStore, ChannelStore, GameConsoleStore, RTCConnectionStore, SessionsStore, VoiceStateStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferSession.tsx");

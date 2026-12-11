@@ -1,13 +1,13 @@
-// === Module 7344: AuthNavbarPlaceholder ===
+// === Module 7349: AuthNavbarPlaceholder ===
 
-// Module 7344 (AuthNavbarPlaceholder)
+// Module 7349 (AuthNavbarPlaceholder)
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 const obj2 = { navBar: { backgroundColor: nativeDefault.unsafe_rawColors.TRANSPARENT, borderBottomWidth: 0 } };
 let closure_3 = createStyles.createStyles(obj2);
 const size = fn(2);

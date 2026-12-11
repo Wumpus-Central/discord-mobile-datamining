@@ -1,13 +1,13 @@
-// === Module 8484: ChangeChannelNameSystemMessage ===
+// === Module 8489: ChangeChannelNameSystemMessage ===
 
-// Module 8484 (ChangeChannelNameSystemMessage)
+// Module 8489 (ChangeChannelNameSystemMessage)
 import util from "util" /* 1113 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8454 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8465 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8468 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8459 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8470 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8473 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 
 require = fn;
 const size = fn(2);
@@ -30,6 +30,16 @@ export function createChangeChannelNameSystemMessage(message) {
   if (flag == null) {
     flag = false;
   }
+  let flag2;
+  if (channel != null) {
+    const isThread = channel.isThread;
+    if (isThread != null) {
+      flag2 = isThread();
+    }
+  }
+  if (flag2 == null) {
+    flag2 = false;
+  }
   if ("" === message.content) {
     let rk0be9 = util.t.hToFyf;
   } else {
@@ -49,11 +59,16 @@ export function createChangeChannelNameSystemMessage(message) {
     let formatToPartsResult = formatToParts(rk0be9, obj2);
   } else {
     const t = util.t;
+    if (message.isForumPost) {
+      let prop = t["qa0e/n"];
+    } else {
+      prop = flag2 ? t.yREUp4 : t.XCPMEG;
+    }
     const obj4 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: tmp6, channelName: message.content };
-    formatToPartsResult = formatToParts(message.isForumPost ? t["qa0e/n"] : t.XCPMEG, obj4);
+    formatToPartsResult = formatToParts(prop, obj4);
   }
   const merged = Object.assign(tmp8);
-  let tmp12;
+  let tmp13;
   if (flag) {
     let accessibilityActions = tmp8.accessibilityActions;
     if (accessibilityActions == null) {
@@ -67,9 +82,9 @@ export function createChangeChannelNameSystemMessage(message) {
     obj7.name = MessageAccessibilityActions.MessageAccessibilityAction.EDIT_GDM;
     items[HermesBuiltin.arraySpread(accessibilityActions, 0)] = obj7;
     obj6.accessibilityActions = items;
-    tmp12 = obj6;
+    tmp13 = obj6;
     const arraySpreadResult = HermesBuiltin.arraySpread(accessibilityActions, 0);
   }
-  const merged1 = Object.assign(tmp12);
+  const merged1 = Object.assign(tmp13);
   return { content: formatToPartsResult };
 }

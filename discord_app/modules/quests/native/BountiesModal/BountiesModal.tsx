@@ -1,6 +1,6 @@
-// === Module 17047: BountiesModal ===
+// === Module 17068: BountiesModal ===
 
-// Module 17047 (BountiesModal)
+// Module 17068 (BountiesModal)
 import noop from "module_19" /* 19 */;
 
 const require = fn;

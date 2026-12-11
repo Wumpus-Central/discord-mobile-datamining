@@ -1,9 +1,9 @@
-// === Module 8739: DynamicBadgeTooltip ===
+// === Module 8750: DynamicBadgeTooltip ===
 
-// Module 8739 (DynamicBadgeTooltip)
+// Module 8750 (DynamicBadgeTooltip)
 import util from "util" /* 1113 */;
-import Pressables from "Pressables" /* 6860 */;
-import useTooltip from "useTooltip" /* 8740 */;
+import Pressables from "Pressables" /* 6865 */;
+import useTooltip from "useTooltip" /* 8751 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

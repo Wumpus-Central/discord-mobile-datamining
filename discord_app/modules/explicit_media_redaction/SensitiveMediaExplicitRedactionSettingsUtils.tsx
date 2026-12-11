@@ -1,12 +1,12 @@
-// === Module 8329: SensitiveMediaExplicitRedactionSettingsUtils ===
+// === Module 8334: SensitiveMediaExplicitRedactionSettingsUtils ===
 
-// Module 8329 (SensitiveMediaExplicitRedactionSettingsUtils)
+// Module 8334 (SensitiveMediaExplicitRedactionSettingsUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5885 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5898 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8330 */;
-import SensitiveMediaRedactionSettingUtils from "SensitiveMediaRedactionSettingUtils" /* 8331 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8335 */;
+import SensitiveMediaRedactionSettingUtils from "SensitiveMediaRedactionSettingUtils" /* 8336 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -83,7 +83,7 @@ function resolveExplicitContentSettingWithDefaults(isFriend) {
   const ExplicitContentFilter2 = UserSettings.ExplicitContentFilter;
   const setting2 = ExplicitContentFilter2.getSetting();
 }
-const ExplicitContentFilterTypes = fn(5064).ExplicitContentFilterTypes;
+const ExplicitContentFilterTypes = fn(5068).ExplicitContentFilterTypes;
 let obj = {};
 const DISABLED = ExplicitContentFilterTypes.DISABLED;
 obj[DISABLED.valueOf()] = fn(1197).ExplicitContentRedaction.SHOW;

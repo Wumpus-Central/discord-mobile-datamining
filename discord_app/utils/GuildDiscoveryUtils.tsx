@@ -1,13 +1,13 @@
-// === Module 8995: GuildDiscoveryUtils ===
+// === Module 9006: GuildDiscoveryUtils ===
 
-// Module 8995 (GuildDiscoveryUtils)
+// Module 9006 (GuildDiscoveryUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef1493 from "module_1493" /* 1493 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5171 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5619 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import LurkingStore from "LurkingStore" /* 5175 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
+import GuildStore from "GuildStore" /* 5113 */;
 
 require = fn;
 let closure_11 = async function _startLurking(arg0) {
@@ -21,7 +21,7 @@ let closure_11 = async function _startLurking(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -61,7 +61,7 @@ let closure_11 = async function _startLurking(arg0) {
           closure_133_15 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -202,7 +202,7 @@ let closure_11 = async function _startLurking(arg0) {
           tmp116();
         }
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp120) {
       c8 = tmp;
@@ -230,7 +230,7 @@ let closure_13 = async function _getDiscoverableGuild() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -310,7 +310,7 @@ let closure_14 = async function _fetchPublicDiscoveryGuild(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

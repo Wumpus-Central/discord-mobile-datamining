@@ -1,12 +1,12 @@
-// === Module 6080: useStageSpeakingForCurrentUser ===
+// === Module 6083: useStageSpeakingForCurrentUser ===
 
-// Module 6080 (useStageSpeakingForCurrentUser)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5885 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5897 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5898 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+// Module 6083 (useStageSpeakingForCurrentUser)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5900 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 
 require = fn;
 const Permissions = fn(1082).Permissions;
@@ -57,10 +57,10 @@ export function useShouldAgeVerifyToSpeakForCurrentUser(id) {
     return canResult;
   }, items1);
   const obj = channelId(504);
-  const isVerifiedAdult = channelId(5885).useIsVerifiedAdult();
-  const obj2 = channelId(5885);
-  const obj3 = channelId(5898);
-  return channelId(5898).useIsFeatureAgeGated(channelId(5897).AgeGatedFeature.STAGE_SPEAKING) && !isVerifiedAdult && stateFromStores;
+  const isVerifiedAdult = channelId(5888).useIsVerifiedAdult();
+  const obj2 = channelId(5888);
+  const obj3 = channelId(5901);
+  return channelId(5901).useIsFeatureAgeGated(channelId(5900).AgeGatedFeature.STAGE_SPEAKING) && !isVerifiedAdult && stateFromStores;
 }
 export function useShouldShowAgeVerificationPopover(id) {
   let channelId = id;
@@ -81,10 +81,10 @@ export function useShouldShowAgeVerificationPopover(id) {
     return canResult;
   }, items1);
   const obj = channelId(504);
-  const isAgeVerified = channelId(5885).useIsAgeVerified();
-  const obj2 = channelId(5885);
-  const obj3 = channelId(5898);
-  return channelId(5898).useIsFeatureAgeGated(channelId(5897).AgeGatedFeature.STAGE_SPEAKING) && !isAgeVerified && stateFromStores;
+  const isAgeVerified = channelId(5888).useIsAgeVerified();
+  const obj2 = channelId(5888);
+  const obj3 = channelId(5901);
+  return channelId(5901).useIsFeatureAgeGated(channelId(5900).AgeGatedFeature.STAGE_SPEAKING) && !isAgeVerified && stateFromStores;
 }
 export function useShouldShowAgeVerificationForEvent() {
   const isVerifiedAdult = AgeVerificationUtils.useIsVerifiedAdult();

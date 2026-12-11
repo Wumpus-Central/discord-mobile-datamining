@@ -1,6 +1,6 @@
-// === Module 13272: directory_channels/GuildDirectoryUtils ===
+// === Module 13289: directory_channels/GuildDirectoryUtils ===
 
-// Module 13272 (directory_channels/GuildDirectoryUtils)
+// Module 13289 (directory_channels/GuildDirectoryUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -16,7 +16,7 @@ let closure_6 = async function _onAddDirectoryGuildEntry(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -41,7 +41,7 @@ let closure_6 = async function _onAddDirectoryGuildEntry(arg0) {
           ({ directoryChannelId: closure_129_0, directoryGuildName: closure_129_1, guild: closure_129_2, description: closure_129_3, category: closure_129_4, onClose: closure_129_5 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -84,7 +84,7 @@ let closure_6 = async function _onAddDirectoryGuildEntry(arg0) {
         };
         closure_130_1(closure_130_3[4]).openLazy(obj8);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp22) {
       c4 = tmp;

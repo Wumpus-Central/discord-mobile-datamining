@@ -1,14 +1,14 @@
-// === Module 20868: EmojiAlias ===
+// === Module 20899: EmojiAlias ===
 
-// Module 20868 (EmojiAlias)
-import Text_Text from "Text/Text" /* 5759 */;
+// Module 20899 (EmojiAlias)
+import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_5 = createStyles.createStyles({ emojiAlias: { alignItems: "center", flexDirection: "row" }, emojiColon: { width: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/components/EmojiAlias.tsx");

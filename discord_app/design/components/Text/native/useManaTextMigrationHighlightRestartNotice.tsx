@@ -1,9 +1,9 @@
-// === Module 15501: useManaTextMigrationHighlightRestartNotice ===
+// === Module 15516: useManaTextMigrationHighlightRestartNotice ===
 
-// Module 15501 (useManaTextMigrationHighlightRestartNotice)
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
+// Module 15516 (useManaTextMigrationHighlightRestartNotice)
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import noop from "module_19" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5762 */;
+import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 
 const require = globalThis.__r;
 

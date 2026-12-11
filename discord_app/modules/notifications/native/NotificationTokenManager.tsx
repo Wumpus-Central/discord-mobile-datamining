@@ -1,6 +1,6 @@
-// === Module 16336: NotificationTokenManager ===
+// === Module 16354: NotificationTokenManager ===
 
-// Module 16336 (NotificationTokenManager)
+// Module 16354 (NotificationTokenManager)
 import _mod17 from "module_17" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -8,15 +8,15 @@ import util from "util" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef3277 from "module_3277" /* 3277 */;
-import PushNotificationDefault from "PushNotification" /* 13382 */;
-import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13388 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16337 */;
-import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16343 */;
-import NativeNotifSettingsModuleDefault from "NativeNotifSettingsModule" /* 16344 */;
+import _modDef3279 from "module_3279" /* 3279 */;
+import PushNotificationDefault from "PushNotification" /* 13399 */;
+import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13405 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16355 */;
+import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16361 */;
+import NativeNotifSettingsModuleDefault from "NativeNotifSettingsModule" /* 16362 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import MultiAccountStore from "MultiAccountStore" /* 13389 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15333 */;
+import MultiAccountStore from "MultiAccountStore" /* 13406 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15348 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
@@ -100,8 +100,8 @@ const prototype = NotificationTokenManager.prototype;
 prototype["_initialize"] = function _initialize() {
   const self = this;
   if (obj.isAndroid()) {
-    self._denylistUnsubscribe = tmp(16340).initializeClientNotifDenylist();
-    const tmpResult = tmp(16340);
+    self._denylistUnsubscribe = tmp(16358).initializeClientNotifDenylist();
+    const tmpResult = tmp(16358);
   }
   if (null != self.token) {
     self.handleToken(self.token);
@@ -164,44 +164,44 @@ prototype["registerLegacyNotificationCategories"] = function registerLegacyNotif
   if (null != registerNotificationCategoriesAndGroups) {
     const obj = { calls: null, mediaConnections: null, messages: null, directMessages: null, friendRequests: null, polls: null, social: null, stageLive: null, guildEventLive: null, guildHighlights: null, forumThreadCreated: null, systemMessages: null, other: null, default: null, reactions: null };
     const intl = util.intl;
-    obj.calls = intl.string(_modDef3277["IUH/Oe"]);
+    obj.calls = intl.string(_modDef3279["IUH/Oe"]);
     const intl2 = util.intl;
-    obj.mediaConnections = intl2.string(_modDef3277.VeBD1N);
+    obj.mediaConnections = intl2.string(_modDef3279.VeBD1N);
     const intl3 = util.intl;
-    obj.messages = intl3.string(_modDef3277["4qWUAO"]);
+    obj.messages = intl3.string(_modDef3279["4qWUAO"]);
     const intl4 = util.intl;
-    obj.directMessages = intl4.string(_modDef3277.NGdNZb);
+    obj.directMessages = intl4.string(_modDef3279.NGdNZb);
     const intl5 = util.intl;
-    obj.friendRequests = intl5.string(_modDef3277.NxgGZA);
+    obj.friendRequests = intl5.string(_modDef3279.NxgGZA);
     const intl6 = util.intl;
-    obj.polls = intl6.string(_modDef3277.MOjygY);
+    obj.polls = intl6.string(_modDef3279.MOjygY);
     const intl7 = util.intl;
-    obj.social = intl7.string(_modDef3277["UzRF+8"]);
+    obj.social = intl7.string(_modDef3279["UzRF+8"]);
     const intl8 = util.intl;
-    obj.stageLive = intl8.string(_modDef3277["4n388K"]);
+    obj.stageLive = intl8.string(_modDef3279["4n388K"]);
     const intl9 = util.intl;
-    obj.guildEventLive = intl9.string(_modDef3277["40TIqW"]);
+    obj.guildEventLive = intl9.string(_modDef3279["40TIqW"]);
     const intl10 = util.intl;
     obj.guildHighlights = intl10.string(util.t.p5jg9S);
     const intl11 = util.intl;
-    obj.forumThreadCreated = intl11.string(_modDef3277.HibKoy);
+    obj.forumThreadCreated = intl11.string(_modDef3279.HibKoy);
     const intl12 = util.intl;
-    obj.systemMessages = intl12.string(_modDef3277.zJlwvV);
+    obj.systemMessages = intl12.string(_modDef3279.zJlwvV);
     const intl13 = util.intl;
-    obj.other = intl13.string(_modDef3277.kIrLfg);
+    obj.other = intl13.string(_modDef3279.kIrLfg);
     const intl14 = util.intl;
-    obj.default = intl14.string(_modDef3277["T+79Eo"]);
+    obj.default = intl14.string(_modDef3279["T+79Eo"]);
     const intl15 = util.intl;
     obj.reactions = intl15.string(util.t.gHp0C4);
     const obj2 = { realtime: null, social: null, server: null, other: null };
     const intl16 = util.intl;
-    obj2.realtime = intl16.string(_modDef3277.S5cB9e);
+    obj2.realtime = intl16.string(_modDef3279.S5cB9e);
     const intl17 = util.intl;
-    obj2.social = intl17.string(_modDef3277["UzRF+8"]);
+    obj2.social = intl17.string(_modDef3279["UzRF+8"]);
     const intl18 = util.intl;
-    obj2.server = intl18.string(_modDef3277.zRKbpz);
+    obj2.server = intl18.string(_modDef3279.zRKbpz);
     const intl19 = util.intl;
-    obj2.other = intl19.string(_modDef3277.q5M7HV);
+    obj2.other = intl19.string(_modDef3279.q5M7HV);
     const result = registerNotificationCategoriesAndGroups(obj, obj2);
   } else if (null != registerNotificationCategories) {
     const obj3 = { calls: null, mediaConnections: null, messages: null, directMessages: null, social: null, gameDetection: null, stageLive: null, guildEventLive: null, guildHighlights: null, forumThreadCreated: null, other: null, otherHighPriority: null };

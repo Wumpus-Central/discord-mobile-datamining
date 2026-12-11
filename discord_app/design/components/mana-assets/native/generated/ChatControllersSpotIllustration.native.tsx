@@ -1,19 +1,19 @@
-// === Module 18507: ChatControllersSpotIllustration ===
+// === Module 18528: ChatControllersSpotIllustration ===
 
-// Module 18507 (ChatControllersSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6951 */;
-import _modDef18508 from "module_18508" /* 18508 */;
-import _modDef18509 from "module_18509" /* 18509 */;
-import _modDef18510 from "module_18510" /* 18510 */;
+// Module 18528 (ChatControllersSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6956 */;
+import _modDef18529 from "module_18529" /* 18529 */;
+import _modDef18530 from "module_18530" /* 18530 */;
+import _modDef18531 from "module_18531" /* 18531 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef18508 }, 3: null };
-let obj2 = { uri: _modDef18508 };
-obj[2] = { uri: _modDef18509 };
-const obj3 = { uri: _modDef18509 };
-obj[3] = { uri: _modDef18510 };
+let obj = { 1: null, 2: { uri: _modDef18529 }, 3: null };
+let obj2 = { uri: _modDef18529 };
+obj[2] = { uri: _modDef18530 };
+const obj3 = { uri: _modDef18530 };
+obj[3] = { uri: _modDef18531 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChatControllersSpotIllustration.native.tsx");
 

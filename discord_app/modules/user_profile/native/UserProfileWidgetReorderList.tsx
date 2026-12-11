@@ -1,15 +1,15 @@
-// === Module 14993: UserProfileWidgetReorderList ===
+// === Module 15010: UserProfileWidgetReorderList ===
 
-// Module 14993 (UserProfileWidgetReorderList)
+// Module 15010 (UserProfileWidgetReorderList)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import timingPresets from "timingPresets" /* 6690 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
-import useStableCallbackDefault from "useStableCallback" /* 7339 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 14991 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import timingPresets from "timingPresets" /* 6695 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
+import useStableCallbackDefault from "useStableCallback" /* 7344 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15008 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ const useReorderAutoScrollDefault = useReorderAutoScroll;
 require = fn;
 const View = fn(17).View;
 let jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_6 = createStyles.createStyles({ list: { position: "relative", width: "100%" }, item: { position: "absolute", top: 0, width: "100%" } });
 let items = [{ code: "(function getItemTop_UserProfileWidgetReorderListTsx1(order,heights,gap,index){let top=0;for(let i=0;i<index;i++){var _heights$order$i;top+=((_heights$order$i=heights[order[i]])!==null&&_heights$order$i!==void 0?_heights$order$i:0)+gap;}return top;})" }];
 [tmp2] = items;

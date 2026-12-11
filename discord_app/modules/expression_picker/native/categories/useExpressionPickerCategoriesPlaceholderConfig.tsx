@@ -1,13 +1,13 @@
-// === Module 11163: useExpressionPickerCategoriesPlaceholderConfig ===
+// === Module 11174: useExpressionPickerCategoriesPlaceholderConfig ===
 
-// Module 11163 (useExpressionPickerCategoriesPlaceholderConfig)
+// Module 11174 (useExpressionPickerCategoriesPlaceholderConfig)
 import nativeDefault from "native" /* 575 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7427 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7432 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const CATEGORY_ICON_SIZE = fn(1071).CATEGORY_ICON_SIZE;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 const obj2 = { placeholder: { color: nativeDefault.colors.BACKGROUND_MOD_STRONG, opacity: 0.5 } };
 let closure_4 = createStyles.createStyles(obj2);
 let size = fn(2);

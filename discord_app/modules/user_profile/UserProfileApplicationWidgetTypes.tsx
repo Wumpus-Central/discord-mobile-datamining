@@ -1,7 +1,7 @@
-// === Module 7846: UserProfileApplicationWidgetTypes ===
+// === Module 7851: UserProfileApplicationWidgetTypes ===
 
-// Module 7846 (UserProfileApplicationWidgetTypes)
-import WidgetType from "WidgetType" /* 7843 */;
+// Module 7851 (UserProfileApplicationWidgetTypes)
+import WidgetType from "WidgetType" /* 7848 */;
 import size from "module_2" /* 2 */;
 
 let ApplicationWidget;
@@ -48,13 +48,13 @@ prototype["getProfileEditAnalyticsOptions"] = function getProfileEditAnalyticsOp
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileApplicationWidgetTypes.tsx");
 
 export { ApplicationWidget };
-export function isApplicationWidgetWithId(applicationId, applicationId) {
-  let tmp = null != applicationId;
+export function isApplicationWidgetWithId(applicationId, application_id) {
+  let tmp = null != application_id;
   if (tmp) {
     tmp = applicationId instanceof ApplicationWidget;
   }
   if (tmp) {
-    tmp = applicationId.applicationId === applicationId;
+    tmp = applicationId.applicationId === application_id;
   }
   return tmp;
 }

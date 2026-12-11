@@ -1,17 +1,17 @@
-// === Module 9866: AppStoreOverlayBottomSheet ===
+// === Module 9877: AppStoreOverlayBottomSheet ===
 
-// Module 9866 (AppStoreOverlayBottomSheet)
-import openURLDefault from "openURL" /* 5943 */;
-import AnalyticsActions from "AnalyticsActions" /* 9724 */;
-import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9862 */;
-import AppStoreOverlayBody from "AppStoreOverlayBody" /* 9867 */;
+// Module 9877 (AppStoreOverlayBottomSheet)
+import openURLDefault from "openURL" /* 5946 */;
+import AnalyticsActions from "AnalyticsActions" /* 9735 */;
+import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9873 */;
+import AppStoreOverlayBody from "AppStoreOverlayBody" /* 9878 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_7 = createStyles.createStyles({ headerBar: { zIndex: 1 }, bodyContainer: { flex: 1, minHeight: 0 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/AppStoreOverlay/AppStoreOverlayBottomSheet.tsx");

@@ -1,6 +1,6 @@
-// === Module 6004: StripeActionCreators ===
+// === Module 6007: StripeActionCreators ===
 
-// Module 6004 (StripeActionCreators)
+// Module 6007 (StripeActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -11,7 +11,7 @@ let closure_4 = async function _createStripeSetupIntent() {
     obj4 = {};
   }
   closure_129_0 = obj4;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_1[2]).HTTP;
   const merged = Object.assign(closure_129_0);
   await HTTP.post({ url: closure_130_3.BILLING_STRIPE_SETUP_INTENT_SECRET, oldFormErrors: true, rejectWithError: true });
@@ -24,7 +24,7 @@ let closure_5 = async function _createSetupIntentForPaymentElements() {
     obj4 = {};
   }
   closure_129_0 = obj4;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_1[2]).HTTP;
   const merged = Object.assign(closure_129_0);
   await HTTP.post({ url: closure_130_3.BILLING_STRIPE_SETUP_INTENT_SECRET_FOR_PAYMENT_ELEMENTS, oldFormErrors: true, rejectWithError: true, failImmediatelyWhenRateLimited: true });

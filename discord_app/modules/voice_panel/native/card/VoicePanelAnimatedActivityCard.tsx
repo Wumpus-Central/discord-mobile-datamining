@@ -1,23 +1,23 @@
-// === Module 20083: VoicePanelAnimatedActivityCard ===
+// === Module 20114: VoicePanelAnimatedActivityCard ===
 
-// Module 20083 (VoicePanelAnimatedActivityCard)
+// Module 20114 (VoicePanelAnimatedActivityCard)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
-import native from "native" /* 5298 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9912 */;
-import fetchShelf from "fetchShelf" /* 9945 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13015 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19006 */;
+import native from "native" /* 5302 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9923 */;
+import fetchShelf from "fetchShelf" /* 9956 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13032 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19032 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9927 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9938 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 
 require = fn;
 function VoicePanelAnimatedActivityCardInner(applicationId) {
@@ -70,7 +70,7 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
     const shelf = fetchShelf.fetchShelf({ guildId });
   }, items2);
   const items3 = [applicationId];
-  const first = tmp2(tmp4(7667)(items3), 1)[0];
+  const first = tmp2(tmp4(7672)(items3), 1)[0];
   c8 = first;
   const tmp8Result = require("useActivityShelfItemData");
   const items4 = [c5];
@@ -179,9 +179,9 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
   let embeddedActivityParticipantId = null;
   if (null != stateFromStores1) {
     ({ applicationId: obj9.applicationId, compositeInstanceId: obj9.instanceId } = stateFromStores1);
-    embeddedActivityParticipantId = tmp8(9917).getEmbeddedActivityParticipantId({ applicationId: null, instanceId: null });
+    embeddedActivityParticipantId = tmp8(9928).getEmbeddedActivityParticipantId({ applicationId: null, instanceId: null });
     const obj3 = { applicationId: null, instanceId: null };
-    const tmp8Result14 = tmp8(9917);
+    const tmp8Result14 = tmp8(9928);
   }
   const tmp28 = gridOrientationLockState;
   const tmp8Result13 = require("module_1659");
@@ -413,43 +413,43 @@ function VoicePanelAnimatedActivityCardInner(applicationId) {
       obj6.activityName = name;
       obj6.isActivityFocused = first1;
       const obj7 = { channel: stateFromStores, layoutMode: tmp75 };
-      obj6.children = closure_14(tmp4(14303), obj7, tmp3[0]);
-      const items27 = [closure_14(tmp4(20085), obj6), ];
+      obj6.children = closure_14(tmp4(14320), obj7, tmp3[0]);
+      const items27 = [closure_14(tmp4(20116), obj6), ];
       let tmp79Result = null;
       if (stateFromStores2) {
-        tmp79Result = closure_14(tmp4(20086), {});
+        tmp79Result = closure_14(tmp4(20117), {});
       }
       items27[1] = tmp79Result;
       obj5.children = items27;
       obj4.children = closure_15(tmp4(1659).View, obj5);
-      let tmp79Result2 = closure_14(tmp8(7018).GestureDetector, obj4);
+      let tmp79Result2 = closure_14(tmp8(7023).GestureDetector, obj4);
       let tmp76 = closure_14;
-      const tmp4Result2 = tmp4(20085);
+      const tmp4Result2 = tmp4(20116);
     } else if (null == activityShelfItemData) {
       const obj8 = { activity: stateFromStores1, application: first };
-      tmp79Result2 = closure_14(tmp4(20087), obj8);
+      tmp79Result2 = closure_14(tmp4(20118), obj8);
       tmp76 = closure_14;
     } else {
       tmp76 = closure_14;
       const obj10 = { gesture: memo1, children: null };
       const obj11 = { context: memo, guildId: stateFromStores.guild_id, activityItem: activityShelfItemData, locationObject: analyticsContext.location, itemDimensions: tmp2Result2[0], disableBadges: true };
-      obj10.children = closure_14(tmp4(20091), obj11);
-      tmp79Result2 = closure_14(tmp8(7018).GestureDetector, obj10);
+      obj10.children = closure_14(tmp4(20122), obj11);
+      tmp79Result2 = closure_14(tmp8(7023).GestureDetector, obj10);
     }
-    const obj12 = { value: tmp4Result(tmp4(7688).ACTIVITY_TILE).analyticsLocations, children: tmp79Result2 };
-    return tmp76(tmp8(7661).AnalyticsLocationProvider, obj12);
+    const obj12 = { value: tmp4Result(tmp4(7693).ACTIVITY_TILE).analyticsLocations, children: tmp79Result2 };
+    return tmp76(tmp8(7666).AnalyticsLocationProvider, obj12);
   }
   const tmp8Result18 = require("initialize");
 }
-const VoicePanelConstants = fn(11659);
+const VoicePanelConstants = fn(11671);
 ({ IS_IOS: closure_8, VoicePanelModes: closure_9 } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11657).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11669).VoicePanelControlsModes;
 const ThemeTypes = fn(1071).ThemeTypes;
 let closure_12 = fn(2150).ACTIVITY_LOCKED_ASPECT_RATIO;
-const ActivityLayoutMode = fn(12246).ActivityLayoutMode;
+const ActivityLayoutMode = fn(12263).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { activityContainerBackground: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH } };
 let closure_16 = createStyles.createStyles(obj);
 let closure_17 = { code: "(function VoicePanelAnimatedActivityCardTsx1(){let[sharedVisible,mode]=this.__closure;return{visible:sharedVisible.get(),mode:mode.get()};})" };

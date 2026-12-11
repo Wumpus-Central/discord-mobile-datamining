@@ -1,6 +1,6 @@
-// === Module 15265: InteractionObserverUtils ===
+// === Module 15280: InteractionObserverUtils ===
 
-// Module 15265 (InteractionObserverUtils)
+// Module 15280 (InteractionObserverUtils)
 import size from "module_2" /* 2 */;
 
 function __handleIntersections(arr, arg1) {

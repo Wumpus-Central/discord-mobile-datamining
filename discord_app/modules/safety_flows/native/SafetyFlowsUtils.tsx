@@ -1,12 +1,12 @@
-// === Module 20989: SafetyFlowsUtils ===
+// === Module 21020: SafetyFlowsUtils ===
 
-// Module 20989 (SafetyFlowsUtils)
+// Module 21020 (SafetyFlowsUtils)
 import util from "util" /* 1113 */;
-import _modDef3245 from "module_3245" /* 3245 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
-import constants from "constants" /* 20478 */;
-import types from "types" /* 20984 */;
+import _modDef3247 from "module_3247" /* 3247 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import constants from "constants" /* 20509 */;
+import types from "types" /* 21015 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -39,7 +39,7 @@ function navigateToScreenForTask(arr, task_type) {
     ModalActionCreatorsDefault.popWithKey(constants.SAFETY_FLOWS_MODAL_KEY);
     const obj3 = { text: null, variant: "success" };
     const intl = util.intl;
-    obj3.text = intl.string(_modDef3245["/fHz9S"]);
+    obj3.text = intl.string(_modDef3247["/fHz9S"]);
     ToastActionCreatorsDefault.open("SAFETY_FLOWS_VERIFY_EMAIL_SUCCESS", obj3);
   } else {
     task_type = task_type.task_type;
@@ -115,7 +115,7 @@ export function useOnTaskComplete() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -163,7 +163,7 @@ export function useOnTaskComplete() {
             closure_129_0 = value;
             navigateToScreenForTask(data, closure_129_0);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp15) {
           c4 = tmp;

@@ -1,17 +1,17 @@
-// === Module 18542: DiscoverServerCounts ===
+// === Module 18564: DiscoverServerCounts ===
 
-// Module 18542 (DiscoverServerCounts)
+// Module 18564 (DiscoverServerCounts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef2687 from "module_2687" /* 2687 */;
-import Text_Text from "Text/Text" /* 5759 */;
+import _modDef2689 from "module_2689" /* 2689 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { counts: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, count: null, countText: null, dot: null, onlineDot: null, memberDot: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj2.count = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4, flexShrink: 1, minWidth: 0 };
@@ -129,7 +129,7 @@ export default function DiscoverServerCounts(arg0) {
       if (null != tmp12) {
         const intl3 = util.intl;
         const obj7 = { formattedCount: tmp12 };
-        formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2687["1T9/af"], obj7);
+        formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2689["1T9/af"], obj7);
       }
       obj6.children = formatToPlainStringResult1;
       items2[1] = hasOwnProperty(Text_Text.Text, obj6);
@@ -149,7 +149,7 @@ export default function DiscoverServerCounts(arg0) {
       if (null != tmp7) {
         const intl4 = util.intl;
         const obj11 = { formattedCount: tmp7 };
-        formatToPlainStringResult = intl4.formatToPlainString(_modDef2687.zLb6Nu, obj11);
+        formatToPlainStringResult = intl4.formatToPlainString(_modDef2689.zLb6Nu, obj11);
       }
       obj10.children = formatToPlainStringResult;
       items5[1] = hasOwnProperty(Text_Text.Text, obj10);

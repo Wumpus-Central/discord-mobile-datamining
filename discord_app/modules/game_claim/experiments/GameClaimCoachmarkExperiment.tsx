@@ -1,7 +1,7 @@
-// === Module 18504: GameClaimCoachmarkExperiment ===
+// === Module 18525: GameClaimCoachmarkExperiment ===
 
-// Module 18504 (GameClaimCoachmarkExperiment)
-import createExperiment from "module_5655" /* 5655 */;
+// Module 18525 (GameClaimCoachmarkExperiment)
+import createExperiment from "module_5658" /* 5658 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "guild", id: "2026-02_game_claim_coachmark", label: "Game Claim Coachmark", defaultConfig: { enabled: false }, treatments: null };

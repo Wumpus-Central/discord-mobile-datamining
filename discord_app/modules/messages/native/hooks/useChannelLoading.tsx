@@ -1,8 +1,8 @@
-// === Module 11909: useChannelLoading ===
+// === Module 11922: useChannelLoading ===
 
-// Module 11909 (useChannelLoading)
-import hooks_useMountEffectDefault from "hooks/useMountEffect" /* 5769 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11506 */;
+// Module 11922 (useChannelLoading)
+import hooks_useMountEffectDefault from "hooks/useMountEffect" /* 5772 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11518 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,13 +1,13 @@
-// === Module 8706: ProfileCustomizationUtils ===
+// === Module 8717: ProfileCustomizationUtils ===
 
-// Module 8706 (ProfileCustomizationUtils)
+// Module 8717 (ProfileCustomizationUtils)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import shared from "shared" /* 5245 */;
+import shared from "shared" /* 5249 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
 
 const require = globalThis.__r;
 
@@ -166,13 +166,13 @@ export function useUserProfileFrame(arg0) {
     return profileFrame;
   });
 }
-export function useAvatarDecorationSettings(arg0) {
-  _require = arg0;
+export function useAvatarDecorationSettings(guildId) {
+  _require = guildId;
   items = [UserProfileSettingsStore];
   return require("initialize").useStateFromStoresObject(items, () => ({ pendingAvatarDecoration: UserProfileSettingsStore.getPendingChanges(closure_0).pendingAvatarDecoration, errors: UserProfileSettingsStore.getErrors(closure_0).avatarDecoration }));
 }
-export function useProfileEffectSettings(arg0) {
-  _require = arg0;
+export function useProfileEffectSettings(guildId) {
+  _require = guildId;
   items = [UserProfileSettingsStore];
   return require("initialize").useStateFromStoresObject(items, () => ({ pendingProfileEffect: UserProfileSettingsStore.getPendingChanges(closure_0).pendingProfileEffect, errors: UserProfileSettingsStore.getErrors(closure_0).profileEffect }));
 }

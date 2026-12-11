@@ -1,18 +1,18 @@
-// === Module 14830: OrbCheckoutModalContext ===
+// === Module 14847: OrbCheckoutModalContext ===
 
-// Module 14830 (OrbCheckoutModalContext)
+// Module 14847 (OrbCheckoutModalContext)
 import jsxProd from "jsxProd" /* 21 */;
-import OrderConstraintUtils from "OrderConstraintUtils" /* 6031 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7754 */;
-import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14831 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 6034 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7759 */;
+import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14848 */;
 import noop from "module_19" /* 19 */;
-import OrderRecord from "OrderRecord" /* 6024 */;
+import OrderRecord from "OrderRecord" /* 6027 */;
 import v1 from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 
 ({ useContext: c2, useMemo: c3 } = noop);
 const jsx = jsxProd.jsx;
-let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "String", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: null, blockingConstraintReasonCode: "md", orbProductContext: null, orbChargeAmount: null, onRedeemVirtualCurrency: null };
+let obj = { skuId: "123", skuProductLine: null, skuApplicationId: "isArray", loadId: "formatToPlainString", analyticsLocations: null, analyticsSourceLocation: null, isRedeeming: null, isCreatingOrder: null, orbRedemptionError: null, orbCheckoutErrorMessage: null, blockingConstraintReasonCode: "radiogroup", orbProductContext: null, orbChargeAmount: "handled", onRedeemVirtualCurrency: null };
 obj.loadId = v1.v4();
 obj.analyticsLocations = [];
 obj.onRedeemVirtualCurrency = function onRedeemVirtualCurrency() {

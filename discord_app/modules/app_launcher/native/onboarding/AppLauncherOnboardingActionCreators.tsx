@@ -1,6 +1,6 @@
-// === Module 13062: AppLauncherOnboardingActionCreators ===
+// === Module 13079: AppLauncherOnboardingActionCreators ===
 
-// Module 13062 (AppLauncherOnboardingActionCreators)
+// Module 13079 (AppLauncherOnboardingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

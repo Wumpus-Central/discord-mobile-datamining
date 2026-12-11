@@ -1,26 +1,26 @@
-// === Module 13230: VoicePanelChatView ===
+// === Module 13247: VoicePanelChatView ===
 
-// Module 13230 (VoicePanelChatView)
+// Module 13247 (VoicePanelChatView)
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5802 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8007 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10604 */;
-import _modDef10637 from "module_10637" /* 10637 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
-import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13228 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10613 */;
+import _modDef10646 from "module_10646" /* 10646 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
+import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13245 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
 
 require = fn;
 const Platform = fn(17).Platform;
-const CONTROLS_DRAWER_HEADER_SIZE = fn(11657).CONTROLS_DRAWER_HEADER_SIZE;
+const CONTROLS_DRAWER_HEADER_SIZE = fn(11669).CONTROLS_DRAWER_HEADER_SIZE;
 const Constants = fn(1071);
 ({ ComponentActions: closure_4, ME: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_8 = createStyles.createStyles({ container: { flex: 1, overflow: "hidden", paddingTop: CONTROLS_DRAWER_HEADER_SIZE }, gradientWrapper: { position: "absolute", top: CONTROLS_DRAWER_HEADER_SIZE, left: 0 }, titleBlur: { opacity: 0 } });
 let closure_9 = { code: "(function VoicePanelChatViewTsx1(){let[windowDimensions]=this.__closure;return{width:windowDimensions.get().width,height:windowDimensions.get().height};})" };
 let closure_10 = noop.memo(function GradientHack() {
@@ -52,7 +52,7 @@ const memoResult = noop.memo(function VoicePanelDismissChatButton() {
   const obj = { accessibilityLabel: null, icon: null, onPress: null };
   const intl = util.intl;
   obj.accessibilityLabel = intl.string(util.t["5MstTl"]);
-  obj.icon = _modDef10637;
+  obj.icon = _modDef10646;
   obj.onPress = callback;
   return timestampProducer(ChatFloatingNavButtonDefault, obj);
 });

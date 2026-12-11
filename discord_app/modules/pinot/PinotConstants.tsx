@@ -1,6 +1,6 @@
-// === Module 9194: PinotConstants ===
+// === Module 9205: PinotConstants ===
 
-// Module 9194 (PinotConstants)
+// Module 9205 (PinotConstants)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ SWP_CHANNEL_SUMMARIES_DISABLED: "SWP_CHANNEL_SUMMARIES_DISABLED", SWP_CHANNEL_MESSAGES_DISABLED: "SWP_CHANNEL_MESSAGES_DISABLED" });

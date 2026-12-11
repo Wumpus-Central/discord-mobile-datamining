@@ -1,7 +1,7 @@
-// === Module 10559: UnsupportedFeatureModal ===
+// === Module 10568: UnsupportedFeatureModal ===
 
-// Module 10559 (UnsupportedFeatureModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+// Module 10568 (UnsupportedFeatureModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -16,7 +16,7 @@ export default function UnsupportedFeatureModal(onDismiss) {
   let obj2 = { Unsupported: null };
   const obj3 = {
     title: onDismiss.title,
-    headerLeft: onDismiss(6879).getHeaderCloseButton(function handleClose() {
+    headerLeft: onDismiss(6884).getHeaderCloseButton(function handleClose() {
       ModalActionCreatorsDefault.pop();
       if (onDismiss != null) {
         onDismiss();
@@ -27,11 +27,11 @@ export default function UnsupportedFeatureModal(onDismiss) {
       const obj2 = { variant: "body-lg/normal", color: "text-default", children: null };
       const intl = onDismiss(1113).intl;
       obj2.children = intl.string(onDismiss(1113).t.I22zuX);
-      obj.children = jsx(onDismiss(5759).Text, { variant: "body-lg/normal", color: "text-default", children: null });
+      obj.children = jsx(onDismiss(5762).Text, { variant: "body-lg/normal", color: "text-default", children: null });
       return <View style={{ flex: 1, alignItems: "center", justifyContent: "center", padding: 24 }}>{null}</View>;
     }
   };
   obj2.Unsupported = obj3;
   obj.screens = obj2;
-  return jsx(onDismiss(7363).Navigator, { initialRouteName: "Unsupported", screens: null });
+  return jsx(onDismiss(7368).Navigator, { initialRouteName: "Unsupported", screens: null });
 };

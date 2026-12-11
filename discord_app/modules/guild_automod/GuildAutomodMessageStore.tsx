@@ -1,15 +1,15 @@
-// === Module 8411: GuildAutomodMessageStore ===
+// === Module 8416: GuildAutomodMessageStore ===
 
-// Module 8411 (GuildAutomodMessageStore)
+// Module 8416 (GuildAutomodMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6167 */;
-import MessageQueue from "MessageQueue" /* 6562 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8412 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8413 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import MessageStore from "MessageStore" /* 6165 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import MessageQueue from "MessageQueue" /* 6565 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8417 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8418 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import MessageStore from "MessageStore" /* 6168 */;
 
 require = fn;
 function handleMessageSendFailedAutomod(messageData) {
@@ -150,7 +150,7 @@ const guildAutomodMessageStore = new GuildAutomodMessageStore(DispatcherDefault,
     message = message.message;
     let flag = null != message;
     if (flag) {
-      const obj = { id: message.id, messageData: "formatToPlainString", isBlockedEdit: null, errorMessage: tmp };
+      const obj = { id: message.id, messageData: "format", isBlockedEdit: null, errorMessage: tmp };
       closure_8[message.id] = obj;
       closure_9 = closure_9 + 1;
       flag = true;

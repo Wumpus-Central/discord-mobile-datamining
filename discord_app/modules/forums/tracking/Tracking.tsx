@@ -1,22 +1,22 @@
-// === Module 8270: Tracking ===
+// === Module 8275: Tracking ===
 
-// Module 8270 (Tracking)
+// Module 8275 (Tracking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
-import TrackingUtils from "TrackingUtils" /* 8275 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8284 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8285 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8289 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import DraftStore from "DraftStore" /* 8271 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8273 */;
-import ForumSearchStore from "ForumSearchStore" /* 8274 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import TrackingUtils from "TrackingUtils" /* 8280 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8289 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8290 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8294 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import DraftStore from "DraftStore" /* 8276 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8278 */;
+import ForumSearchStore from "ForumSearchStore" /* 8279 */;
 
 const AppAnalyticsUtilsDefault = AppAnalyticsUtils;
 
 require = fn;
-const DraftType = fn(8271).DraftType;
+const DraftType = fn(8276).DraftType;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, AnalyticsSections: closure_9 } = Constants);
 let size = fn(2);

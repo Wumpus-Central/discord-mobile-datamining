@@ -1,10 +1,10 @@
-// === Module 15115: VoicePanelSpoilerAlert ===
+// === Module 15130: VoicePanelSpoilerAlert ===
 
-// Module 15115 (VoicePanelSpoilerAlert)
+// Module 15130 (VoicePanelSpoilerAlert)
 import util from "util" /* 1113 */;
-import AlertModal from "AlertModal" /* 5685 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6071 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6631 */;
+import AlertModal from "AlertModal" /* 5688 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

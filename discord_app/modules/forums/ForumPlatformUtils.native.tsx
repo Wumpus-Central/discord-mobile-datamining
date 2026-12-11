@@ -1,6 +1,6 @@
-// === Module 8003: ForumPlatformUtils ===
+// === Module 8008: ForumPlatformUtils ===
 
-// Module 8003 (ForumPlatformUtils)
+// Module 8008 (ForumPlatformUtils)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

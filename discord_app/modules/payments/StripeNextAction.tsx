@@ -1,6 +1,6 @@
-// === Module 9549: StripeNextAction ===
+// === Module 9560: StripeNextAction ===
 
-// Module 9549 (StripeNextAction)
+// Module 9560 (StripeNextAction)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -25,7 +25,7 @@ let closure_7 = async function _handleStripeNextAction(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -50,7 +50,7 @@ let closure_7 = async function _handleStripeNextAction(arg0) {
           let error;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -112,7 +112,7 @@ let closure_7 = async function _handleStripeNextAction(arg0) {
           }
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp22) {
       c5 = tmp;

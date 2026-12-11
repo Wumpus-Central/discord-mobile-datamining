@@ -1,11 +1,11 @@
-// === Module 5470: BaseConnectionEvent ===
+// === Module 5474: BaseConnectionEvent ===
 
-// Module 5470 (BaseConnectionEvent)
-import destroy from "destroy" /* 5471 */;
-import MediaEngineEvent from "MediaEngineEvent" /* 5479 */;
-import BaseConnection from "BaseConnection" /* 5483 */;
-import MediaEngineDummy from "MediaEngineDummy" /* 5542 */;
-import Constants from "Constants" /* 5449 */;
+// Module 5474 (BaseConnectionEvent)
+import destroy from "destroy" /* 5475 */;
+import MediaEngineEvent from "MediaEngineEvent" /* 5483 */;
+import BaseConnection from "BaseConnection" /* 5487 */;
+import MediaEngineDummy from "MediaEngineDummy" /* 5546 */;
+import Constants from "Constants" /* 5453 */;
 import size from "module_2" /* 2 */;
 
 const constants = Constants.MediaEngineImplementations;

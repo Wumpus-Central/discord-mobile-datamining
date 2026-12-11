@@ -1,12 +1,12 @@
-// === Module 15125: ConjureAppProfileSheet ===
+// === Module 15140: ConjureAppProfileSheet ===
 
-// Module 15125 (ConjureAppProfileSheet)
+// Module 15140 (ConjureAppProfileSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11897 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 13898 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 15124 */;
-import useConjureProjectCreator from "useConjureProjectCreator" /* 15127 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11910 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 13915 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 15139 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 15142 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ function hideSheet() {
 }
 function Creator(arg0) {
   ({ project, guildId } = arg0);
-  const creator = useConjureProjectCreator.useConjureProjectPeople(project).creator;
+  const creator = useConjureProjectPeople.useConjureProjectPeople(project).creator;
   let tmp2 = null;
   if (null != creator) {
     const obj2 = { creator, guildId, onClose: hideSheet };
@@ -26,7 +26,7 @@ function Creator(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { state: { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 }, notice: { flexShrink: 1 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

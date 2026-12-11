@@ -1,7 +1,7 @@
-// === Module 20040: useControlsLock ===
+// === Module 20071: useControlsLock ===
 
-// Module 20040 (useControlsLock)
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
+// Module 20071 (useControlsLock)
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

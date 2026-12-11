@@ -1,23 +1,24 @@
-// === Module 8566: utils/ChangeLogUtils ===
+// === Module 8577: utils/ChangeLogUtils ===
 
-// Module 8566 (utils/ChangeLogUtils)
+// Module 8577 (utils/ChangeLogUtils)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6844 */;
-import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8568 */;
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5256 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6849 */;
+import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8579 */;
 import noop from "module_19" /* 19 */;
-import CustomMarkup from "CustomMarkup" /* 5792 */;
+import CustomMarkup from "CustomMarkup" /* 5795 */;
 
 require = fn;
 function ChangeLogLink(arg0) {
   ({ node, state } = arg0);
   ({ output, styling } = arg0);
-  const obj = { className: closure_6().link, target: node.target, children: null };
+  const obj = { className: closure_6(noop.useContext(AccessibilityPreferencesContext.AccessibilityPreferencesContext).alwaysShowLinkDecorations).link, target: node.target, children: null };
   const obj2 = {};
   const merged = Object.assign(state);
   obj2.inLink = true;
   obj.children = output(node.content, obj2);
-  return jsx(styling.components.Link, { className: closure_6().link, target: node.target, children: null }, state.key);
+  return jsx(styling.components.Link, { className: closure_6(noop.useContext(AccessibilityPreferencesContext.AccessibilityPreferencesContext).alwaysShowLinkDecorations).link, target: node.target, children: null }, state.key);
 }
 function ChangeLogList(styling) {
   ({ output: require, state } = styling);
@@ -26,7 +27,7 @@ function ChangeLogList(styling) {
   if (!List) {
     List = View;
   }
-  let obj = { style: closure_6().list, children: null };
+  let obj = { style: closure_7().list, children: null };
   items = styling.node.items;
   obj.children = items.map((item, index) => jsx(styling.components.ListItem, {
     children(arg0) {
@@ -65,12 +66,12 @@ function ChangeLogList(styling) {
       return items;
     }
   }, index));
-  return <List key={state.key} style={closure_6().list}>{null}</List>;
+  return <List key={state.key} style={closure_7().list}>{null}</List>;
 }
 function ChangeLogParagraph(state) {
   ({ node, output } = state);
   state = state.state;
-  const tmp = closure_6();
+  const tmp = closure_7();
   dependencyMap = tmp;
   const components = state.styling.components;
   let Paragraph;
@@ -78,9 +79,9 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5759).Text;
+    Paragraph = output(5762).Text;
   }
-  const result = output(8567).splitParagraphAtImages(node.content);
+  const result = output(8578).splitParagraphAtImages(node.content);
   if (true !== state.changelogImagesDisabled) {
     if (tmp5Result.hasImageSegment(result)) {
       let obj2 = {
@@ -118,7 +119,7 @@ function ChangeLogParagraph(state) {
     }
     return tmp7;
   }
-  let obj = output(8567);
+  let obj = output(8578);
   tmp7 = <Paragraph key={state.key} variant="body-sm/normal" style={tmp.text}>{output(node.content, state)}</Paragraph>;
   let obj3 = { variant: "body-sm/normal", style: tmp.text, children: output(node.content, state) };
 }
@@ -138,7 +139,7 @@ function ChangeLogStrong(state) {
 function ChangeLogBlockQuote(state) {
   state = state.state;
   ({ node, output } = state);
-  const tmp = closure_6();
+  const tmp = closure_7();
   const obj = { style: tmp.container, children: null };
   const obj2 = { variant: "body-sm/normal", style: tmp.text, children: null };
   const obj3 = {};
@@ -150,13 +151,21 @@ function ChangeLogBlockQuote(state) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
-let obj2 = { link: { color: nativeDefault.colors.TEXT_LINK }, list: { marginBottom: 10 }, container: null, text: null };
-let obj3 = { color: nativeDefault.colors.TEXT_LINK };
-obj2.container = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6100).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
-const obj4 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6100).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
-obj2.text = { fontSize: 14, lineHeight: 18, marginBottom: 8, color: nativeDefault.colors.TEXT_MUTED };
-let closure_6 = createStyles.createStyles(obj2);
+let createStyles = fn(5242);
+let closure_6 = createStyles.createStyles((arg0) => {
+  const link = { color: nativeDefault.colors.TEXT_LINK, textDecorationLine: null };
+  let str = "none";
+  if (arg0) {
+    str = "underline";
+  }
+  link.textDecorationLine = str;
+  return { link };
+});
+createStyles = fn(5242);
+let obj3 = { list: { marginBottom: 10 }, container: { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6103).DARK_PRIMARY_500_LIGHT_PRIMARY_300 }, text: null };
+const obj4 = { borderLeftWidth: 2, paddingLeft: 8, marginBottom: 10, borderLeftColor: fn(6103).DARK_PRIMARY_500_LIGHT_PRIMARY_300 };
+obj3.text = { fontSize: 14, lineHeight: 18, marginBottom: 8, color: nativeDefault.colors.TEXT_MUTED };
+let closure_7 = createStyles.createStyles(obj3);
 const rules = CustomMarkup.createRules({});
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/native/ChangeLogUtils.tsx");

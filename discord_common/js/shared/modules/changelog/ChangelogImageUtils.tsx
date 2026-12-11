@@ -1,6 +1,6 @@
-// === Module 8567: ChangelogImageUtils ===
+// === Module 8578: ChangelogImageUtils ===
 
-// Module 8567 (ChangelogImageUtils)
+// Module 8578 (ChangelogImageUtils)
 import size from "module_2" /* 2 */;
 
 function toURL(target) {

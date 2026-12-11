@@ -1,9 +1,9 @@
-// === Module 16680: UserProfileAnimatedFloatingUpsell ===
+// === Module 16699: UserProfileAnimatedFloatingUpsell ===
 
-// Module 16680 (UserProfileAnimatedFloatingUpsell)
+// Module 16699 (UserProfileAnimatedFloatingUpsell)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5770 */;
+import spring_spring from "spring/spring" /* 5773 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -11,7 +11,7 @@ const _modDef1659 = _mod1659;
 require = fn;
 const jsx = fn(21).jsx;
 let closure_4 = { mass: 1, damping: 25, stiffness: 400, overshootClamping: false };
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_5 = createStyles.createStyles((bottom) => {
   const obj = { container: { position: "absolute", bottom, start: 0, end: 0 } };
   return obj;

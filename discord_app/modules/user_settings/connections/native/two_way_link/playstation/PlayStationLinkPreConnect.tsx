@@ -1,13 +1,13 @@
-// === Module 7946: PlayStationLinkPreConnect ===
+// === Module 7951: PlayStationLinkPreConnect ===
 
-// Module 7946 (PlayStationLinkPreConnect)
-import _modDef7947 from "module_7947" /* 7947 */;
+// Module 7951 (PlayStationLinkPreConnect)
+import _modDef7952 from "module_7952" /* 7952 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_4 = fn(7943).PlayStationLinkModalScenes;
+let closure_4 = fn(7948).PlayStationLinkModalScenes;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_6 = createStyles.createStyles({ image: { width: 231, height: 160 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/playstation/PlayStationLinkPreConnect.tsx");
@@ -25,12 +25,12 @@ export function PlayStationLinkPreConnect(arg0) {
   const callback1 = noop.useCallback(() => {
     navigation.push(constants.ERROR, {});
   }, items1);
-  const memo = noop.useMemo(() => ({ uri: _modDef7947 }), []);
+  const memo = noop.useMemo(() => ({ uri: _modDef7952 }), []);
   const obj2 = { platformType, onError: callback1, onNext: callback, img: memo, imgStyle: tmp.image, title: null, body: null, autoStart: null };
   const intl = navigation(1113).intl;
   obj2.title = intl.string(navigation(1113).t["6n+UPR"]);
   const intl2 = navigation(1113).intl;
   obj2.body = intl2.string(navigation(1113).t.JaaqIf);
   obj2.autoStart = autoStart;
-  return jsx(navigation(7922).TwoWayLinkPreConnect, { platformType, onError: callback1, onNext: callback, img: memo, imgStyle: tmp.image, title: null, body: null, autoStart: null });
+  return jsx(navigation(7927).TwoWayLinkPreConnect, { platformType, onError: callback1, onNext: callback, img: memo, imgStyle: tmp.image, title: null, body: null, autoStart: null });
 }

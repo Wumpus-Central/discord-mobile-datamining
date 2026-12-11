@@ -1,12 +1,13 @@
-// === Module 7671: GameIcon ===
+// === Module 7676: GameIcon ===
 
-// Module 7671 (GameIcon)
+// Module 7676 (GameIcon)
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import _modDef7672 from "module_7672" /* 7672 */;
-import _modDef7673 from "module_7673" /* 7673 */;
-import _modDef7674 from "module_7674" /* 7674 */;
-import _modDef7675 from "module_7675" /* 7675 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2158 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import _modDef7677 from "module_7677" /* 7677 */;
+import _modDef7678 from "module_7678" /* 7678 */;
+import _modDef7679 from "module_7679" /* 7679 */;
+import _modDef7680 from "module_7680" /* 7680 */;
 import noop from "module_19" /* 19 */;
 
 class GameIcon {
@@ -26,35 +27,45 @@ class GameIcon {
       tmp12 = undefined;
       if (null != game) {
         if (null == undefined) {
-          tmp13 = closure_6;
-          iconURL = game.getIconURL(closure_6[size]);
+          str = "getIconURL";
+          if ("getIconURL" in game) {
+            tmp17 = closure_6;
+            iconURL = game.getIconURL(closure_6[size]);
+          } else {
+            tmp13 = closure_0;
+            tmp14 = closure_1;
+            obj1 = { size: null };
+            tmp15 = closure_6;
+            obj1.size = closure_6[size];
+            iconURL = closure_0(closure_1[9])(game.id, game.icon, obj1);
+          }
           if (null != iconURL) {
-            obj1 = { uri: null };
-            obj1.uri = iconURL;
-            tmp12 = obj1;
+            obj6 = { uri: null };
+            obj6.uri = iconURL;
+            tmp12 = obj6;
           }
         }
       }
       if (null == tmp12) {
-        tmp15 = closure_0;
-        tmp16 = closure_1;
-        tmp12 = closure_0(closure_1[9]);
+        tmp18 = closure_0;
+        tmp19 = closure_1;
+        tmp12 = closure_0(closure_1[10]);
         arr1 = items.push(tmp2.placeholder);
       }
-      tmp18 = jsx;
-      tmp19 = View;
-      obj5 = { style: null, children: null };
+      tmp21 = jsx;
+      tmp22 = View;
+      obj7 = { style: null, children: null };
       items1 = [, ];
       items1[0] = items;
       items1[1] = tmp2.entityWrapper;
-      obj5.style = items1;
-      tmp20 = closure_0;
-      tmp21 = closure_1;
-      obj6 = { style: null, source: null };
-      obj6.style = obj[size];
-      obj6.source = tmp12;
-      obj5.children = jsx(closure_0(closure_1[10]), obj6);
-      return jsx(View, obj5);
+      obj7.style = items1;
+      tmp23 = closure_0;
+      tmp24 = closure_1;
+      obj8 = { style: null, source: null };
+      obj8.style = obj[size];
+      obj8.source = tmp12;
+      obj7.children = jsx(closure_0(closure_1[11]), obj8);
+      return jsx(View, obj7);
     } else {
       tmp3 = PremiumSubscriptionSKUs;
       if (PremiumSubscriptionSKUs.TIER_0 === skuId) {
@@ -83,7 +94,7 @@ const PremiumSubscriptionSKUs = fn(1391).PremiumSubscriptionSKUs;
 const jsx = fn(21).jsx;
 const GameIconSizes = { SIZE_24: "size_24", SMALL: "small", NORMAL: "normal", LARGE: "large" };
 let obj2 = { [GameIconSizes.SIZE_24]: 24, [GameIconSizes.SMALL]: 32, [GameIconSizes.NORMAL]: 48, [GameIconSizes.LARGE]: 80 };
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj4 = { gameIcon: { justifyContent: "center", alignItems: "center" }, size24: null, small: null, normal: null, large: null, placeholder: null, entityWrapper: null };
 let size = { width: obj2.size_24, height: obj2.size_24, borderRadius: nativeDefault.radii.sm };
 obj4.size24 = size;
@@ -94,7 +105,7 @@ obj4.normal = size2;
 const size3 = { width: obj2.large, height: obj2.large, borderRadius: nativeDefault.radii.sm };
 obj4.large = size3;
 obj4.placeholder = { borderRadius: nativeDefault.radii.none, tintColor: nativeDefault.colors.ICON_MUTED };
-const obj5 = { borderRadius: nativeDefault.radii.none, tintColor: nativeDefault.colors.ICON_MUTED };
+let obj5 = { borderRadius: nativeDefault.radii.none, tintColor: nativeDefault.colors.ICON_MUTED };
 obj4.entityWrapper = { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden" };
 const metroImportDefault = createStyles.createStyles(obj4);
 GameIcon.Sizes = GameIconSizes;

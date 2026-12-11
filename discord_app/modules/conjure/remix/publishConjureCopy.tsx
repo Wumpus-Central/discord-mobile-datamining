@@ -1,14 +1,14 @@
-// === Module 10825: publishConjureCopy ===
+// === Module 10836: publishConjureCopy ===
 
-// Module 10825 (publishConjureCopy)
+// Module 10836 (publishConjureCopy)
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
-import transitionToGuild from "transitionToGuild" /* 8996 */;
-import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10824 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10826 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10857 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+import transitionToGuild from "transitionToGuild" /* 9007 */;
+import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10833 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10837 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10868 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 
 require = fn;
 function needsInstallConsent(arg0) {
@@ -63,7 +63,7 @@ let closure_8 = async function _allowConjureRemixPermissions(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -158,7 +158,7 @@ let closure_9 = async function _publishConjureCopy(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

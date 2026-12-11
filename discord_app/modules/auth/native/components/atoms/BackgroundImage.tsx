@@ -1,8 +1,8 @@
-// === Module 6691: BackgroundImage ===
+// === Module 6696: BackgroundImage ===
 
-// Module 6691 (BackgroundImage)
-import shared from "shared" /* 5245 */;
-import _modDef6693 from "module_6693" /* 6693 */;
+// Module 6696 (BackgroundImage)
+import shared from "shared" /* 5249 */;
+import _modDef6698 from "module_6698" /* 6698 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,7 +18,7 @@ export default function BackgroundImage(backgroundImageSource) {
   if (flag === undefined) {
     flag = false;
   }
-  const tmp = flag(6047)();
+  const tmp = flag(6050)();
   dependencyMap = tmp;
   items = [backgroundImageSource, flag, tmp];
   let obj = { style: absoluteFill.absoluteFill, children: null };
@@ -32,15 +32,15 @@ export default function BackgroundImage(backgroundImageSource) {
     } else {
       let tmp2 = dependencyMap;
       if (obj2.isThemeDark(closure_2)) {
-        tmp2 = 6692;
+        tmp2 = 6697;
         let tmp4Result = importDefault(tmp2);
       } else {
-        tmp4Result = _modDef6693;
+        tmp4Result = _modDef6698;
       }
       obj2 = shared;
     }
   }, items);
   const merged = Object.assign(memo);
-  obj.children = jsx(flag(5955), {});
+  obj.children = jsx(flag(5958), {});
   return <closure_4 style={absoluteFill.absoluteFill}>{null}</closure_4>;
 };

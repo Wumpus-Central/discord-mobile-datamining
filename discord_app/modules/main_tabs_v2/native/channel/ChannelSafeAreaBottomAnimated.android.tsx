@@ -1,11 +1,11 @@
-// === Module 13648: ChannelSafeAreaBottomAnimated ===
+// === Module 13665: ChannelSafeAreaBottomAnimated ===
 
-// Module 13648 (ChannelSafeAreaBottomAnimated)
+// Module 13665 (ChannelSafeAreaBottomAnimated)
 import _mod1659 from "module_1659" /* 1659 */;
-import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 11681 */;
-import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 11686 */;
-import useIsChannelFullyOpenDefault from "useIsChannelFullyOpen" /* 11694 */;
-import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11696 */;
+import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 11693 */;
+import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 11698 */;
+import useIsChannelFullyOpenDefault from "useIsChannelFullyOpen" /* 11706 */;
+import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11708 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;

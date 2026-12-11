@@ -1,20 +1,20 @@
-// === Module 18317: HappeningNowCardActivitySubtitle ===
+// === Module 18338: HappeningNowCardActivitySubtitle ===
 
-// Module 18317 (HappeningNowCardActivitySubtitle)
+// Module 18338 (HappeningNowCardActivitySubtitle)
 import util from "util" /* 1113 */;
-import ActivityTypes from "ActivityTypes" /* 5621 */;
-import useChannelNameDefault from "useChannelName" /* 5855 */;
-import isStreamingDefault from "isStreaming" /* 8887 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9246 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10630 */;
-import HappeningNowCard from "HappeningNowCard" /* 17419 */;
+import ActivityTypes from "ActivityTypes" /* 5624 */;
+import useChannelNameDefault from "useChannelName" /* 5858 */;
+import isStreamingDefault from "isStreaming" /* 8898 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9257 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10639 */;
+import HappeningNowCard from "HappeningNowCard" /* 17440 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_6 = createStyles.createStyles({ cardDetails: { marginTop: 2, flexDirection: "row", alignItems: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowCardActivitySubtitle.tsx");
@@ -31,7 +31,7 @@ export function HappeningNowVoiceCardSubtitle(voiceState) {
     const obj3 = { channel: stateFromStores };
     tmp8 = getChannelA11yLabelDefault(obj3);
   }
-  obj2.children = jsx(voiceState(17419).HappeningNowCardSubtitle, { lineClamp: 1, accessibilityLabel: tmp8, children: useChannelNameDefault(stateFromStores) });
+  obj2.children = jsx(voiceState(17440).HappeningNowCardSubtitle, { lineClamp: 1, accessibilityLabel: tmp8, children: useChannelNameDefault(stateFromStores) });
   return <View style={tmp.cardDetails}>{null}</View>;
 }
 export function HappeningNowActivityCardSubtitle(activity) {

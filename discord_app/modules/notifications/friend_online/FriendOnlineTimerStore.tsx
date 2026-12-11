@@ -1,6 +1,6 @@
-// === Module 20930: FriendOnlineTimerStore ===
+// === Module 20961: FriendOnlineTimerStore ===
 
-// Module 20930 (FriendOnlineTimerStore)
+// Module 20961 (FriendOnlineTimerStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

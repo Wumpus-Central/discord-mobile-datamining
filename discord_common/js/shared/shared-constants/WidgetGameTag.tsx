@@ -1,6 +1,6 @@
-// === Module 14952: WidgetGameTag ===
+// === Module 14969: WidgetGameTag ===
 
-// Module 14952 (WidgetGameTag)
+// Module 14969 (WidgetGameTag)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/WidgetGameTag.tsx");

@@ -1,9 +1,9 @@
-// === Module 12060: ReportToModStore ===
+// === Module 12073: ReportToModStore ===
 
-// Module 12060 (ReportToModStore)
+// Module 12073 (ReportToModStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
 
 function handleSelectedGuildChange() {
   let lastSelectedGuildId = SelectedGuildStore.getLastSelectedGuildId();

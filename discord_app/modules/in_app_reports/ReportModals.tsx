@@ -1,14 +1,14 @@
-// === Module 8312: ReportModals ===
+// === Module 8317: ReportModals ===
 
-// Module 8312 (ReportModals)
-import GuildRecordUtils from "GuildRecordUtils" /* 5101 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5618 */;
-import MenuTypes from "MenuTypes" /* 8313 */;
-import showReportModal from "showReportModal" /* 8314 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8318 */;
+// Module 8317 (ReportModals)
+import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import MenuTypes from "MenuTypes" /* 8318 */;
+import showReportModal from "showReportModal" /* 8319 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8323 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import StageInstanceStore from "StageInstanceStore" /* 5092 */;
-import MessageRecord from "MessageRecord" /* 5181 */;
+import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import MessageRecord from "MessageRecord" /* 5185 */;
 import UserRecord from "UserRecord" /* 1408 */;
 
 require = fn;
@@ -217,7 +217,7 @@ export function showUnauthenticatedReportModalForTida(emailToken, onClose) {
 export function showUnauthenticatedReportModalForMessage(emailToken, onClose) {
   const tmp = new MessageRecord({});
   const obj = AppAnalyticsUtilsDefault;
-  const merged = Object.assign({ message_id: "find", channel_id: "AnalyticEvents" });
+  const merged = Object.assign({ message_id: "t", channel_id: "format" });
   obj.trackWithMetadata(AnalyticEvents.IAR_MODAL_OPEN, { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" });
   const obj2 = { report_type: MenuTypes.UnauthenticatedReportNames.MESSAGE, location: "isArray" };
   const obj3 = showReportModal;

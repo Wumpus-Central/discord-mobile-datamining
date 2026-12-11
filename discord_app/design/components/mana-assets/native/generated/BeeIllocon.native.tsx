@@ -1,20 +1,20 @@
-// === Module 19315: BeeIllocon ===
+// === Module 19344: BeeIllocon ===
 
-// Module 19315 (BeeIllocon)
-import FastImageDefault from "FastImage" /* 5955 */;
-import assetHelpers from "assetHelpers" /* 6951 */;
-import _modDef19316 from "module_19316" /* 19316 */;
-import _modDef19317 from "module_19317" /* 19317 */;
-import _modDef19318 from "module_19318" /* 19318 */;
+// Module 19344 (BeeIllocon)
+import FastImageDefault from "FastImage" /* 5958 */;
+import assetHelpers from "assetHelpers" /* 6956 */;
+import _modDef19345 from "module_19345" /* 19345 */;
+import _modDef19346 from "module_19346" /* 19346 */;
+import _modDef19347 from "module_19347" /* 19347 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19316 }, 3: null };
-const obj2 = { uri: _modDef19316 };
-obj[2] = { uri: _modDef19317 };
-const obj3 = { uri: _modDef19317 };
-obj[3] = { uri: _modDef19318 };
+let obj = { 1: null, 2: { uri: _modDef19345 }, 3: null };
+const obj2 = { uri: _modDef19345 };
+obj[2] = { uri: _modDef19346 };
+const obj3 = { uri: _modDef19346 };
+obj[3] = { uri: _modDef19347 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BeeIllocon.native.tsx");
 
@@ -30,7 +30,7 @@ export function BeeIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6951).getAssetSource(obj);
+  obj.source = num(6956).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

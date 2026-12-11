@@ -46,7 +46,7 @@ let closure_6 = async function _loadDeliveredJsonAsset(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -135,7 +135,7 @@ let closure_8 = async function _loadJsonAsset() {
     flag = true;
   }
   closure_130_1 = flag;
-  await "formatToPlainString";
+  await "format";
   if (null != closure_131_5[closure_130_0]) {
     if (closure_130_1) {
       c5 = 3;

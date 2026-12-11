@@ -1,10 +1,10 @@
-// === Module 11913: useRelativeTimestampUpdates ===
+// === Module 11926: useRelativeTimestampUpdates ===
 
-// Module 11913 (useRelativeTimestampUpdates)
+// Module 11926 (useRelativeTimestampUpdates)
 import DurationsDefault from "Durations" /* 1088 */;
-import MarkupTypes from "MarkupTypes" /* 5793 */;
-import TimestampUtils from "TimestampUtils" /* 6744 */;
-import useFormattedTimestamp from "useFormattedTimestamp" /* 10948 */;
+import MarkupTypes from "MarkupTypes" /* 5796 */;
+import TimestampUtils from "TimestampUtils" /* 6749 */;
+import useFormattedTimestamp from "useFormattedTimestamp" /* 10959 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -61,7 +61,7 @@ function getRowId(type) {
   }
   return context;
 }
-const RowGeneratorConstants = fn(8406);
+const RowGeneratorConstants = fn(8411);
 ({ Changeset: closure_4, RowType: hasOwnProperty } = RowGeneratorConstants);
 const weakMap = new WeakMap();
 const weakMap1 = new WeakMap();
@@ -75,7 +75,7 @@ export default function useRelativeTimestampUpdates(isActive) {
   dependencyMap = noop.useRef({ first: -1, last: -1 });
   noop = noop.useRef(null);
   noop.useRef(undefined);
-  const tmp = chatManager(7339)(isActive.onRefresh);
+  const tmp = chatManager(7344)(isActive.onRefresh);
   closure_5 = tmp;
   function update() {
     clearTimeout(ref3.current);

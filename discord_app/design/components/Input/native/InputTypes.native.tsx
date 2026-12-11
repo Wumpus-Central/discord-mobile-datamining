@@ -1,6 +1,6 @@
-// === Module 6985: InputTypes ===
+// === Module 6990: InputTypes ===
 
-// Module 6985 (InputTypes)
+// Module 6990 (InputTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Input/native/InputTypes.native.tsx");

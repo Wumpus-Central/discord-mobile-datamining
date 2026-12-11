@@ -1,7 +1,7 @@
-// === Module 13871: useIsConjureProjectLive ===
+// === Module 13888: useIsConjureProjectLive ===
 
-// Module 13871 (useIsConjureProjectLive)
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7820 */;
+// Module 13888 (useIsConjureProjectLive)
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
 
 const require = fn;
 const size = fn(2);
@@ -30,8 +30,8 @@ export default function useIsConjureProjectLive(id) {
     return tmp2;
   }, items1);
   if (null != stateFromStores) {
-    let isConjureLiveResult = id(10845).isConjureLive(stateFromStores);
-    const tmp2Result = id(10845);
+    let isConjureLiveResult = id(10856).isConjureLive(stateFromStores);
+    const tmp2Result = id(10856);
   } else {
     let num;
     if (id != null) {

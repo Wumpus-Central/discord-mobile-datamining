@@ -1,12 +1,12 @@
-// === Module 15009: UserProfileWidgetReportButton ===
+// === Module 15026: UserProfileWidgetReportButton ===
 
-// Module 15009 (UserProfileWidgetReportButton)
+// Module 15026 (UserProfileWidgetReportButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7903 */;
-import ContextMenu from "ContextMenu" /* 10034 */;
-import FlagIcon from "FlagIcon" /* 11161 */;
-import showReportModalForUserWidget from "showReportModalForUserWidget" /* 15010 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7908 */;
+import ContextMenu from "ContextMenu" /* 10045 */;
+import FlagIcon from "FlagIcon" /* 11172 */;
+import showReportModalForUserWidget from "showReportModalForUserWidget" /* 15027 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

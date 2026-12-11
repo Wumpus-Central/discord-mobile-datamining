@@ -1,13 +1,13 @@
-// === Module 14363: FocusedControls ===
+// === Module 14380: FocusedControls ===
 
-// Module 14363 (FocusedControls)
+// Module 14380 (FocusedControls)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7619 */;
-import inlineStyles from "inlineStyles" /* 8098 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11615 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
+import inlineStyles from "inlineStyles" /* 8103 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11627 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -84,7 +84,7 @@ get_ActivityIndicator = fn(17);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_9 = createStyles.createStyles({ backgroundGradient: { position: "absolute", left: 0, right: 0, top: 0, height: 130 }, headerContainer: { position: "relative", height: 54 } });
 let obj = { easing: fn(1188).STANDARD_EASING, duration: 250 };
 let closure_11 = { code: "(function FocusedControlsTsx1(){let[reveal,FOCUSED_CONTROLS_HEADER_HEIGHT]=this.__closure;return reveal?0:-FOCUSED_CONTROLS_HEADER_HEIGHT;})" };
@@ -114,7 +114,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
   const globalStatusIndicatorHeightSharedValue = require("GlobalStatusIndicator").useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
   let obj2 = require("GlobalStatusIndicator");
   let reveal = noop.useContext(require("RevealProvider").RevealContext).reveal;
-  const tmp6 = analyticsLocations(11615)();
+  const tmp6 = analyticsLocations(11627)();
   const isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
   if (!reveal) {
     reveal = forceReveal;
@@ -179,8 +179,8 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
   FocusedControlsTsx5.__initData = tmp15;
   const animatedStyle = require("module_1659").useAnimatedStyle(FocusedControlsTsx5);
   const tmpResult4 = require("module_1659");
-  analyticsLocations = analyticsLocations(7661)(tmp5(7688).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13014)();
+  analyticsLocations = analyticsLocations(7666)(tmp5(7693).FOCUSED_VOICE_CONTROLS).analyticsLocations;
+  dependencyMap = tmp5(13031)();
   if (containerStyle == null) {
     containerStyle = absoluteFill.absoluteFill;
   }
@@ -225,7 +225,7 @@ export default noop.memo(function FocusedControlsRevamped(disableGradient) {
         reveal,
         children
       };
-      tmp27Result = closure_7(tmp5(14372), obj5);
+      tmp27Result = closure_7(tmp5(14389), obj5);
     }
   }
   items7[2] = tmp27Result;

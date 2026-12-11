@@ -1,17 +1,17 @@
-// === Module 12898: FriendsHeader ===
+// === Module 12915: FriendsHeader ===
 
-// Module 12898 (FriendsHeader)
+// Module 12915 (FriendsHeader)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef3565 from "module_3565" /* 3565 */;
-import _modDef3597 from "module_3597" /* 3597 */;
-import FriendsIcon from "FriendsIcon" /* 5953 */;
-import CheckpointConstants from "CheckpointConstants" /* 6170 */;
-import CheckpointTextDefault from "CheckpointText" /* 12840 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12876 */;
+import _modDef3567 from "module_3567" /* 3567 */;
+import _modDef3599 from "module_3599" /* 3599 */;
+import FriendsIcon from "FriendsIcon" /* 5956 */;
+import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import CheckpointTextDefault from "CheckpointText" /* 12857 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12893 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;
@@ -38,12 +38,12 @@ export default function FriendsHeader(title) {
   const intl = util.intl;
   const obj4 = { size: "refresh_sm", color: CHECKPOINT_PRIMARY };
   const tmp2 = CheckpointTextDefault;
-  obj5.children = intl.string(_modDef3565.ZQakPR).toLocaleUpperCase();
+  obj5.children = intl.string(_modDef3567.ZQakPR).toLocaleUpperCase();
   items[1] = hasOwnProperty(tmp2, obj5);
   obj3.children = items;
   const items1 = [timestampProducer(View, obj3), ];
   const obj6 = { accessibilityLabel: titleAccessibilityLabel, children: null };
-  const stringResult = intl.string(_modDef3565.ZQakPR);
+  const stringResult = intl.string(_modDef3567.ZQakPR);
   obj6.children = title.toLocaleUpperCase();
   items1[1] = hasOwnProperty(CheckpointDisplayTextDefault, obj6);
   obj2.children = items1;
@@ -55,25 +55,25 @@ export function getSquadTitleAccessibilityLabel(items7) {
   const found = items7.filter((item) => "" !== item.trim());
   if (0 === found.length) {
     const intl = util.intl;
-    let stringResult = intl.string(_modDef3565.OzY5Ns);
+    let stringResult = intl.string(_modDef3567.OzY5Ns);
   } else {
     const intl2 = util.intl;
     const obj = { names: null };
     const _Intl = Intl;
     const listFormat = new Intl.ListFormat(util.intl.currentLocale, { type: "conjunction" });
     obj.names = listFormat.format(found);
-    stringResult = intl2.formatToPlainString(_modDef3597.XB99KC, obj);
+    stringResult = intl2.formatToPlainString(_modDef3599.XB99KC, obj);
   }
   return stringResult;
 }
 export function getSidekickTitleAccessibilityLabel(name) {
   if ("" === name.trim()) {
     const intl2 = util.intl;
-    let stringResult = intl2.string(_modDef3565["+uwOHt"]);
+    let stringResult = intl2.string(_modDef3567["+uwOHt"]);
   } else {
     const intl = util.intl;
     const obj = { name };
-    stringResult = intl.formatToPlainString(_modDef3597.xRtlbW, obj);
+    stringResult = intl.formatToPlainString(_modDef3599.xRtlbW, obj);
   }
   return stringResult;
 }

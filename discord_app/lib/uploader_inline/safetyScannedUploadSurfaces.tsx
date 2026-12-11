@@ -1,7 +1,7 @@
-// === Module 7351: safetyScannedUploadSurfaces ===
+// === Module 7356: safetyScannedUploadSurfaces ===
 
-// Module 7351 (safetyScannedUploadSurfaces)
-import ImageCroppingConstants from "ImageCroppingConstants" /* 7352 */;
+// Module 7356 (safetyScannedUploadSurfaces)
+import ImageCroppingConstants from "ImageCroppingConstants" /* 7357 */;
 import size from "module_2" /* 2 */;
 
 const UploadTypes = ImageCroppingConstants.UploadTypes;

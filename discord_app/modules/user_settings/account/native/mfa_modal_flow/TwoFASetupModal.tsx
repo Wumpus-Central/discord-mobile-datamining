@@ -1,21 +1,21 @@
-// === Module 16768: TwoFASetupModal ===
+// === Module 16787: TwoFASetupModal ===
 
-// Module 16768 (TwoFASetupModal)
+// Module 16787 (TwoFASetupModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import useInitialValueDefault from "useInitialValue" /* 6713 */;
-import Navigator from "Navigator" /* 7363 */;
-import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 16767 */;
-import TwoFASetupScanDefault from "TwoFASetupScan" /* 16774 */;
-import TwoFASetupEnterCodeDefault from "TwoFASetupEnterCode" /* 16775 */;
+import useInitialValueDefault from "useInitialValue" /* 6718 */;
+import Navigator from "Navigator" /* 7368 */;
+import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 16786 */;
+import TwoFASetupScanDefault from "TwoFASetupScan" /* 16793 */;
+import TwoFASetupEnterCodeDefault from "TwoFASetupEnterCode" /* 16794 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const TwoFAModalSetupSections = fn(16769).TwoFAModalSetupSections;
+const TwoFAModalSetupSections = fn(16788).TwoFAModalSetupSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, floatingButton: { position: "absolute", bottom: 12, left: 12, right: 12 } };
 let closure_8 = createStyles.createStyles(obj2);
 let closure_9 = { [TwoFAModalSetupSections.LANDING]: 1, [TwoFAModalSetupSections.SCAN]: 2, [TwoFAModalSetupSections.ENTER_CODE]: 3 };
@@ -30,21 +30,21 @@ export default function TwoFASetupModal(initialRouteName) {
   let obj = {
     initialRouteName: LANDING,
     screens: useInitialValueDefault(() => {
-      totpSecret = totpSecret(7326).generateTotpSecret();
+      totpSecret = totpSecret(7331).generateTotpSecret();
       const obj2 = {};
       const obj3 = { headerLeft: null, headerTitle: null, render: null };
-      const obj = totpSecret(7326);
-      obj3.headerLeft = totpSecret(6879).getHeaderCloseButton(closure_1(16767).close);
+      const obj = totpSecret(7331);
+      obj3.headerLeft = totpSecret(6884).getHeaderCloseButton(closure_1(16786).close);
       obj3.headerTitle = function headerTitle() {
-        return closure_1_6(totpSecret(16770).PageMarker, { currentPage: dependencyMap2[constants.LANDING], numMarkers: Object.keys(dependencyMap2).length - 1 });
+        return closure_1_6(totpSecret(16789).PageMarker, { currentPage: dependencyMap2[constants.LANDING], numMarkers: Object.keys(dependencyMap2).length - 1 });
       };
       obj3.render = function render() {
-        return closure_1_6(closure_1_1(16771), {});
+        return closure_1_6(closure_1_1(16790), {});
       };
       obj2[constants.LANDING] = obj3;
       obj2[constants.SCAN] = {
         headerTitle() {
-          return closure_1_6(totpSecret(16770).PageMarker, { currentPage: dependencyMap2[constants.SCAN], numMarkers: Object.keys(dependencyMap2).length - 1 });
+          return closure_1_6(totpSecret(16789).PageMarker, { currentPage: dependencyMap2[constants.SCAN], numMarkers: Object.keys(dependencyMap2).length - 1 });
         },
         render() {
           return closure_2_6(TwoFASetupScanDefault, { totpSecret });
@@ -52,20 +52,20 @@ export default function TwoFASetupModal(initialRouteName) {
       };
       obj2[constants.ENTER_CODE] = {
         headerTitle() {
-          return closure_1_6(totpSecret(16770).PageMarker, { currentPage: dependencyMap2[constants.ENTER_CODE], numMarkers: Object.keys(dependencyMap2).length - 1 });
+          return closure_1_6(totpSecret(16789).PageMarker, { currentPage: dependencyMap2[constants.ENTER_CODE], numMarkers: Object.keys(dependencyMap2).length - 1 });
         },
         render() {
           return closure_2_6(TwoFASetupEnterCodeDefault, { totpSecret });
         }
       };
       const obj5 = { headerLeft: null, headerTitle: null, render: null };
-      const obj4 = totpSecret(6879);
-      obj5.headerLeft = totpSecret(6879).getHeaderCloseButton(closure_1(16767).close);
+      const obj4 = totpSecret(6884);
+      obj5.headerLeft = totpSecret(6884).getHeaderCloseButton(closure_1(16786).close);
       obj5.headerTitle = function headerTitle() {
         return null;
       };
       obj5.render = function render() {
-        return closure_1_6(closure_1_1(16778), {});
+        return closure_1_6(closure_1_1(16797), {});
       };
       obj2[constants.SUCCESS] = obj5;
       return obj2;
@@ -103,9 +103,9 @@ export function TwoFASetupModalScreen(children) {
       stringResult = intl.string(tmp2(1113).t.XiOHRX);
     }
     obj5.text = stringResult;
-    obj5 = closure_6(tmp2(5773).Button, obj5);
+    obj5 = closure_6(tmp2(5776).Button, obj5);
     obj4.children = obj5;
-    closure_6(tmp2(7619).SafeAreaPaddingView, obj4);
+    closure_6(tmp2(7624).SafeAreaPaddingView, obj4);
   }
   const obj2 = navigation(1507);
 }

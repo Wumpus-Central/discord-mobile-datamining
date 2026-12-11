@@ -1,18 +1,18 @@
-// === Module 20112: VoicePanelDockPIPWatchPrompt ===
+// === Module 20143: VoicePanelDockPIPWatchPrompt ===
 
-// Module 20112 (VoicePanelDockPIPWatchPrompt)
+// Module 20143 (VoicePanelDockPIPWatchPrompt)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import native from "native" /* 5298 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
-import StreamActionCreators from "StreamActionCreators" /* 11994 */;
-import VoicePanelDockActionCreators from "VoicePanelDockActionCreators" /* 20113 */;
+import native from "native" /* 5302 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
+import StreamActionCreators from "StreamActionCreators" /* 12007 */;
+import VoicePanelDockActionCreators from "VoicePanelDockActionCreators" /* 20144 */;
 import noop from "module_19" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -23,7 +23,7 @@ function WatchPrompt(ownerId) {
   let sharedValue;
   ({ hideContent, transitionState } = ownerId);
   const tmp = closure_10();
-  const context = sharedValue.useContext(cleanUp(11658));
+  const context = sharedValue.useContext(cleanUp(11670));
   ({ channelId, guildId } = context);
   items = [UserStore];
   let items1 = [ownerId];
@@ -32,14 +32,14 @@ function WatchPrompt(ownerId) {
   closure_129_0 = ownerId;
   closure_129_1 = streamKey;
   closure_129_2 = isConnecting;
-  const name = cleanUp(5854).useName(guildId, channelId, stateFromStores);
-  const context1 = sharedValue.useContext(cleanUp(11658));
+  const name = cleanUp(5857).useName(guildId, channelId, stateFromStores);
+  const context1 = sharedValue.useContext(cleanUp(11670));
   const channelId2 = context1.channelId;
   closure_129_3 = channelId2;
   const guildId2 = context1.guildId;
   closure_129_4 = guildId2;
-  let obj2 = cleanUp(5854);
-  const analyticsLocations = cleanUp(7661)(cleanUp(7688).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
+  let obj2 = cleanUp(5857);
+  const analyticsLocations = cleanUp(7666)(cleanUp(7693).STREAM_WATCH_PROMPT_PIP).analyticsLocations;
   closure_129_5 = analyticsLocations;
   const items2 = [ownerId, guildId2, isConnecting, analyticsLocations];
   const items3 = [guildId2, channelId2, isConnecting, streamKey, analyticsLocations];
@@ -68,7 +68,7 @@ function WatchPrompt(ownerId) {
   }, items3);
   const tmp12 = transitionState !== require("native").TransitionStates.YEETED;
   dependencyMap = tmp12;
-  const tmp9 = cleanUp(7661);
+  const tmp9 = cleanUp(7666);
   sharedValue = require("module_1659").useSharedValue(1);
   const items4 = [sharedValue, tmp12, cleanUp];
   const effect = sharedValue.useEffect(() => {
@@ -124,7 +124,7 @@ function WatchPrompt(ownerId) {
     str = "none";
   }
   obj5.pointerEvents = str;
-  const items8 = [closure_7(cleanUp(6705), { style: tmp.border, pointerEvents: "none" }), , ];
+  const items8 = [closure_7(cleanUp(6710), { style: tmp.border, pointerEvents: "none" }), , ];
   const items9 = [tmp.content, ];
   let hidden = null;
   let obj4 = require("module_1659");
@@ -145,8 +145,8 @@ function WatchPrompt(ownerId) {
     const obj10 = { variant: "body-sm/medium", color: "text-default", lineClamp: 1, style: tmp.label, children: null };
     const intl2 = tmp5(1113).intl;
     const obj11 = { username: name };
-    obj10.children = intl2.formatToPlainString(cleanUp(3501)["g9x8/M"], obj11);
-    tmp20Result = closure_7(tmp5(5759).Text, obj10);
+    obj10.children = intl2.formatToPlainString(cleanUp(3503)["g9x8/M"], obj11);
+    tmp20Result = closure_7(tmp5(5762).Text, obj10);
   }
   items10[1] = tmp20Result;
   const obj12 = { size: "sm", variant: "primary-overlay", text: null, onPress: null, loading: null };
@@ -156,10 +156,10 @@ function WatchPrompt(ownerId) {
   obj12.loading = isConnecting;
   items10[2] = closure_7(require("components/Button/Button").Button, obj12);
   obj7.children = items10;
-  items8[1] = closure_8(cleanUp(6705), obj7);
+  items8[1] = closure_8(cleanUp(6710), obj7);
   const items11 = [tmp.dismissButton, ];
   let hidden1 = null;
-  const tmp2Result = cleanUp(6705);
+  const tmp2Result = cleanUp(6710);
   if (tmp18) {
     hidden1 = tmp.hidden;
   }
@@ -169,7 +169,7 @@ function WatchPrompt(ownerId) {
   const intl4 = tmp5(1113).intl;
   obj14.accessibilityLabel = intl4.string(require("util").t.WAI6xu);
   obj13.children = closure_7(require("IconButton").IconButton, obj14);
-  items8[2] = closure_7(cleanUp(6705), obj13);
+  items8[2] = closure_7(cleanUp(6710), obj13);
   obj5.children = items8;
   return closure_8(cleanUp(1659).View, obj5);
 }
@@ -185,7 +185,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 let closure_9 = { duration: 200 };
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { container: null, border: null, content: null, hidden: null, dismissButton: null, label: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

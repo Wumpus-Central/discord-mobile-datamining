@@ -1,14 +1,14 @@
-// === Module 16837: ParentalControlledUserSettings ===
+// === Module 16856: ParentalControlledUserSettings ===
 
-// Module 16837 (ParentalControlledUserSettings)
+// Module 16856 (ParentalControlledUserSettings)
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 5064 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16839 */;
-import ParentalControlledUserSettingsDefinitions_mod from "ParentalControlledUserSettingsDefinitions" /* 16838 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5068 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16858 */;
+import ParentalControlledUserSettingsDefinitions_mod from "ParentalControlledUserSettingsDefinitions" /* 16857 */;
 import size from "module_2" /* 2 */;
 
 const constants = DMSafetyConstants.ExplicitContentFilterTypes;
@@ -137,7 +137,18 @@ const result9 = ParentalControlledUserSettingsDefinitions.defineParentalControll
     return SpendingLimitSettings.create(obj);
   }
 }, { comparator: SpendingLimitUtils.spendingLimitEqual });
-const result10 = size.fileFinishedImporting("modules/user_settings/family_center/ParentalControlledUserSettings.tsx");
+let ParentalControlledUserSettingsDefinitions = ParentalControlledUserSettingsDefinitions_mod;
+const result10 = ParentalControlledUserSettingsDefinitions.defineParentalControlledSetting("safetySettings", "subscriptionPurchasesAllowed", (value) => {
+  value = undefined;
+  if (value != null) {
+    value = value.value;
+  }
+  return value;
+}, (value) => {
+  const BoolValue = wrappers.BoolValue;
+  return BoolValue.create({ value });
+});
+const result11 = size.fileFinishedImporting("modules/user_settings/family_center/ParentalControlledUserSettings.tsx");
 
 export const ParentalControlledExplicitContent = result;
 export const ParentalControlledLegacyExplicitContent = result1;
@@ -149,3 +160,4 @@ export const ParentalControlledFriendSourceFlags = result6;
 export const ParentalControlledDropsOptedOut = result7;
 export const ParentalControlledQuests3PDataOptedOut = result8;
 export const ParentalControlledSpendingLimit = result9;
+export const ParentalControlledSubscriptionPurchasesAllowed = result10;

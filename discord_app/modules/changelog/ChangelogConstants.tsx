@@ -1,6 +1,6 @@
-// === Module 5140: ChangelogConstants ===
+// === Module 5144: ChangelogConstants ===
 
-// Module 5140 (ChangelogConstants)
+// Module 5144 (ChangelogConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/changelog/ChangelogConstants.tsx");

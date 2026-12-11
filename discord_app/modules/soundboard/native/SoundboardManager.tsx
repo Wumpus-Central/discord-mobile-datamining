@@ -1,16 +1,16 @@
-// === Module 16474: SoundboardManager ===
+// === Module 16492: SoundboardManager ===
 
-// Module 16474 (SoundboardManager)
+// Module 16492 (SoundboardManager)
 import LoggerDefault from "Logger" /* 3 */;
-import SoundUtils from "SoundUtils" /* 10919 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11835 */;
-import getVolumeForSoundDefault from "getVolumeForSound" /* 16476 */;
-import getSoundboardSoundURLDefault from "getSoundboardSoundURL" /* 16477 */;
+import SoundUtils from "SoundUtils" /* 10930 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11848 */;
+import getVolumeForSoundDefault from "getVolumeForSound" /* 16494 */;
+import getSoundboardSoundURLDefault from "getSoundboardSoundURL" /* 16495 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import SoundboardStore from "SoundboardStore" /* 5446 */;
-import BaseSoundboardManager from "BaseSoundboardManager" /* 16475 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SoundboardStore from "SoundboardStore" /* 5450 */;
+import BaseSoundboardManager from "BaseSoundboardManager" /* 16493 */;
 
 require = fn;
 let map = new Map();
@@ -73,7 +73,7 @@ const prototype = function SoundboardManager() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -96,7 +96,7 @@ const prototype = function SoundboardManager() {
             closure_129_4 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -143,7 +143,7 @@ const prototype = function SoundboardManager() {
             const obj3 = applyArgumentsResult(tmp3[6]);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp34) {
         closure_3 = tmp34;

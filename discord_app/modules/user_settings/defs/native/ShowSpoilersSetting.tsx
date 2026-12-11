@@ -1,20 +1,20 @@
-// === Module 17597: ShowSpoilersSetting ===
+// === Module 17618: ShowSpoilersSetting ===
 
-// Module 17597 (ShowSpoilersSetting)
+// Module 17618 (ShowSpoilersSetting)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5062 */;
+import UserSettings from "UserSettings" /* 5066 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const SpoilerRenderSetting = fn(1071).SpoilerRenderSetting;
-const SettingBuilders = fn(11856);
+const SettingBuilders = fn(11869);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.QgwmVz);
   },
-  parent: fn(8475).MobileUserSettings.CHAT,
-  useValue: fn(5062).RenderSpoilers.useSetting,
+  parent: fn(8480).MobileUserSettings.CHAT,
+  useValue: fn(5066).RenderSpoilers.useSetting,
   onValueChange: function onShowSpoilersChange(arg0) {
     const RenderSpoilers = UserSettings.RenderSpoilers;
     RenderSpoilers.updateSetting(arg0);

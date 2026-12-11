@@ -1,6 +1,6 @@
-// === Module 5556: NativeExternalPipModule ===
+// === Module 5560: NativeExternalPipModule ===
 
-// Module 5556 (NativeExternalPipModule)
+// Module 5560 (NativeExternalPipModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

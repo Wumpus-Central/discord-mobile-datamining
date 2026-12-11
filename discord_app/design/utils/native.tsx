@@ -1,10 +1,10 @@
-// === Module 5402: native ===
+// === Module 5406: native ===
 
-// Module 5402 (native)
-import themes from "themes" /* 5260 */;
-import shared_getNodeText from "shared/getNodeText" /* 5403 */;
-import mergeProps from "mergeProps" /* 5404 */;
-import useFocus from "useFocus" /* 5405 */;
+// Module 5406 (native)
+import themes from "themes" /* 5264 */;
+import shared_getNodeText from "shared/getNodeText" /* 5407 */;
+import mergeProps from "mergeProps" /* 5408 */;
+import useFocus from "useFocus" /* 5409 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/utils/native.tsx");

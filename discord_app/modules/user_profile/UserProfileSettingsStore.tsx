@@ -1,12 +1,12 @@
-// === Module 8700: UserProfileSettingsStore ===
+// === Module 8711: UserProfileSettingsStore ===
 
-// Module 8700 (UserProfileSettingsStore)
+// Module 8711 (UserProfileSettingsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
-import FavoritesConstants from "FavoritesConstants" /* 5100 */;
-import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8701 */;
-import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8702 */;
+import FavoritesConstants from "FavoritesConstants" /* 5104 */;
+import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8712 */;
+import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8713 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

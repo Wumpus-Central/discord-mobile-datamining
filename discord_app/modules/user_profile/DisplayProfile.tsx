@@ -1,9 +1,9 @@
-// === Module 8794: DisplayProfile ===
+// === Module 8805: DisplayProfile ===
 
-// Module 8794 (DisplayProfile)
+// Module 8805 (DisplayProfile)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8706 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8717 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -261,13 +261,13 @@ prototype["getBannerURL"] = function getBannerURL(arg0) {
   guildMemberBannerURL = AvatarUtils.getUserBannerURL({ id: self.userId, banner: self.banner, canAnimate, size });
   const obj6 = { id: self.userId, banner: self.banner, canAnimate, size };
 };
-prototype["getPreviewBanner"] = function getPreviewBanner(bannerChange, setting, arg2) {
+prototype["getPreviewBanner"] = function getPreviewBanner(bannerChange, canAnimate, arg2) {
   let num = arg2;
   if (arg2 === undefined) {
     num = 480;
   }
   if (null != bannerChange) {
-    if (setting) {
+    if (canAnimate) {
       let imageUri = bannerChange.imageUri;
     } else {
       imageUri = bannerChange.staticImageUri;
@@ -280,12 +280,12 @@ prototype["getPreviewBanner"] = function getPreviewBanner(bannerChange, setting,
     if (null === bannerChange) {
       let userBannerURL = null;
       if (self.isUsingGuildMemberBanner()) {
-        const obj3 = { id: self.userId, banner: self._userProfile.banner, canAnimate: setting, size: num };
+        const obj3 = { id: self.userId, banner: self._userProfile.banner, canAnimate, size: num };
         userBannerURL = AvatarUtils.getUserBannerURL(obj3);
       }
       let bannerURL = userBannerURL;
     } else {
-      const obj = { canAnimate: setting, size: num };
+      const obj = { canAnimate, size: num };
       bannerURL = self.getBannerURL(obj);
     }
     return bannerURL;

@@ -1,8 +1,8 @@
-// === Module 7817: ConjureWorkerTickets ===
+// === Module 7822: ConjureWorkerTickets ===
 
-// Module 7817 (ConjureWorkerTickets)
+// Module 7822 (ConjureWorkerTickets)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import conjureLocalDev from "conjureLocalDev" /* 7818 */;
+import conjureLocalDev from "conjureLocalDev" /* 7823 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;

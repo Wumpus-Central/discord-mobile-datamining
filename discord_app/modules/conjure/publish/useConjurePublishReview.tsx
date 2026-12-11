@@ -1,29 +1,29 @@
-// === Module 19031: useConjurePublishReview ===
+// === Module 19057: useConjurePublishReview ===
 
-// Module 19031 (useConjurePublishReview)
-import conjureBotPermissions from "conjureBotPermissions" /* 7810 */;
-import conjureAppInServer from "conjureAppInServer" /* 7841 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9189 */;
-import conjurePublishReview from "conjurePublishReview" /* 19025 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19032 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19035 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19036 */;
+// Module 19057 (useConjurePublishReview)
+import conjureBotPermissions from "conjureBotPermissions" /* 7815 */;
+import conjureAppInServer from "conjureAppInServer" /* 7846 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9200 */;
+import conjurePublishReview from "conjurePublishReview" /* 19051 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19058 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19061 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19062 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19023 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7820 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19049 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19038);
+const useConjureViewPlacementDefault = tmp(19064);
 require = fn;
-const isProjectOwner = fn(5421).isProjectOwner;
+const isProjectOwner = fn(5425).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
 const size = fn(2);
@@ -43,7 +43,7 @@ export default function useConjurePublishReview(id, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -68,7 +68,7 @@ export default function useConjurePublishReview(id, arg1) {
             closure_129_2 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === tmp7) {
@@ -209,8 +209,8 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(19037).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(19037);
+    result = tmp4(19063).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(19063);
   }
   UserStore = result;
   closure_10 = tmp18;
@@ -283,8 +283,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19026).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
-    const tmp4Result15 = tmp4(19026);
+    length = tmp4(19052).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(19052);
   }
   let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp30 = null;
@@ -327,18 +327,29 @@ export default function useConjurePublishReview(id, arg1) {
   const tmp4Result17 = require("initialize");
   const items14 = [UserStore];
   const stateFromStores6 = require("initialize").useStateFromStores(items14, () => result.getCurrentUser());
-  let obj4 = { projectId: id.id, reason: result2, personal: "user" === id.install_scope, editable: tmp15, managedCopy: isConjureManagedCopy, identity: tmp3, name: tmp9[0], setName: tmp9[1], nameError: result, includes: memo1, placement: tmp27, appChannelsPrivate: null, appChannelsPrivateDenied: null, devicePermissions: null, botPermissions: null, remix: null, destination: null, saving: null, save: null };
+  let obj4 = { projectId: id.id, reason: result2, personal: "user" === id.install_scope, editable: tmp15, managedCopy: isConjureManagedCopy, identity: tmp3, name: tmp9[0], setName: tmp9[1], nameError: result, includes: memo1, placement: tmp27, appChannelsPrivate: null, placedChannelsPrivate: null, appChannelsPrivateDenied: null, devicePermissions: null, botPermissions: null, remix: null, destination: null, saving: null, save: null };
   let tmp34 = null;
   if (stateFromStores4) {
-    let obj5 = { isPrivate: tmp13, setPrivate: tmp14, shared: null };
-    let tmp35 = null != tmp27;
-    if (!tmp35) {
-      tmp35 = length > 1;
+    tmp34 = null;
+    if (null == tmp27) {
+      let obj5 = { isPrivate: tmp13, setPrivate: tmp14, shared: length > 1 };
+      tmp34 = obj5;
     }
-    obj5.shared = tmp35;
-    tmp34 = obj5;
   }
   obj4.appChannelsPrivate = tmp34;
+  let tmp35 = null;
+  if (stateFromStores4) {
+    tmp35 = null;
+    if (null != tmp27) {
+      tmp35 = null;
+      if (tmp27.createdAppChannels.length > 0) {
+        ({ createdAppChannels: obj16.channels, setAppChannelPrivate: obj16.setPrivate } = tmp27);
+        tmp35 = { channels: null, setPrivate: null };
+        let obj6 = { channels: null, setPrivate: null };
+      }
+    }
+  }
+  obj4.placedChannelsPrivate = tmp35;
   if (tmp29) {
     tmp29 = !stateFromStores4;
   }
@@ -349,15 +360,15 @@ export default function useConjurePublishReview(id, arg1) {
   if ("user" === id.install_scope) {
     let tmp37 = null;
     if (null != stateFromStores6) {
-      let obj6 = { type: "account", user: stateFromStores6 };
-      tmp37 = obj6;
+      let obj7 = { type: "account", user: stateFromStores6 };
+      tmp37 = obj7;
     }
     let tmp36 = tmp37;
   } else {
     tmp36 = null;
     if (null != stateFromStores5) {
-      let obj7 = { type: "server", guild: stateFromStores5 };
-      tmp36 = obj7;
+      let obj8 = { type: "server", guild: stateFromStores5 };
+      tmp36 = obj8;
     }
   }
   obj4.destination = tmp36;
@@ -376,20 +387,34 @@ export default function useConjurePublishReview(id, arg1) {
 };
 export function conjurePublishReviewRequest(arg0) {
   ({ appChannelsPrivate, placement } = arg0);
-  let isPrivate;
-  if (appChannelsPrivate != null) {
-    isPrivate = appChannelsPrivate.isPrivate;
-  }
   let wire;
   if (placement != null) {
     wire = placement.wire;
   }
+  if (wire == null) {
+    wire = null;
+  }
+  let flag;
+  if (wire != null) {
+    const app_channels = wire.app_channels;
+    flag = app_channels.some((item) => item.private);
+  }
+  if (flag == null) {
+    flag = false;
+  }
+  let isPrivate;
+  if (appChannelsPrivate != null) {
+    isPrivate = appChannelsPrivate.isPrivate;
+  }
+  if (!isPrivate) {
+    isPrivate = flag;
+  }
   if (null != wire) {
-    const obj2 = { viewMounts: placement.wire };
+    const obj2 = { viewMounts: wire };
     let obj3 = obj2;
   } else {
     obj3 = {};
   }
   const merged = Object.assign(obj3);
-  return { appChannelsPrivate: true === isPrivate };
+  return { appChannelsPrivate: isPrivate };
 }

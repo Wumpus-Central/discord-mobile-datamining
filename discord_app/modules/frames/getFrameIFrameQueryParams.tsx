@@ -1,11 +1,11 @@
-// === Module 19958: getFrameIFrameQueryParams ===
+// === Module 19989: getFrameIFrameQueryParams ===
 
-// Module 19958 (getFrameIFrameQueryParams)
-import DiscordEnvironment from "DiscordEnvironment" /* 14305 */;
-import _mod19955 from "module_19955" /* 19955 */;
-import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 19959 */;
-import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 19960 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7831 */;
+// Module 19989 (getFrameIFrameQueryParams)
+import DiscordEnvironment from "DiscordEnvironment" /* 14322 */;
+import _mod19986 from "module_19986" /* 19986 */;
+import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 19990 */;
+import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 19991 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7836 */;
 
 require = fn;
 const size = fn(2);
@@ -27,9 +27,9 @@ export default function getFrameIFrameQueryParams(data, platform, arg2) {
 };
 export function useFrameIFrameQueryParams(data, platform) {
   items = [data.data.url];
-  const memoOne = _mod19955.useMemoOne(() => DiscordEnvironment.getDiscordEnvQueryParams(), items);
+  const memoOne = _mod19986.useMemoOne(() => DiscordEnvironment.getDiscordEnvQueryParams(), items);
   const items1 = [data.data.proxyTicket];
-  const memoOne1 = _mod19955.useMemoOne(() => grant.getGrant(), items1);
+  const memoOne1 = _mod19986.useMemoOne(() => grant.getGrant(), items1);
   let discordEnvQueryParams = memoOne;
   if (memoOne === undefined) {
     discordEnvQueryParams = DiscordEnvironment.getDiscordEnvQueryParams();

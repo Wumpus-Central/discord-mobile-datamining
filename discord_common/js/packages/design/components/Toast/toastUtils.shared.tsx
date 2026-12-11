@@ -1,13 +1,13 @@
-// === Module 5952: ? ===
+// === Module 5955: ? ===
 
-// Module 5952
-import module_5249 from "module_5249" /* 5249 */;
+// Module 5955
+import module_5253 from "module_5253" /* 5253 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let c2 = 1;
-const useToastStore = module_5249.create(() => {
+const useToastStore = module_5253.create(() => {
   const obj = { currentToastMap: new Map(), queuedToastsMap: null };
   const map = new Map();
   obj.queuedToastsMap = new Map();

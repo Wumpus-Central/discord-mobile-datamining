@@ -1,6 +1,6 @@
-// === Module 18885: GuildSettingsDiscoveryConstants ===
+// === Module 18911: GuildSettingsDiscoveryConstants ===
 
-// Module 18885 (GuildSettingsDiscoveryConstants)
+// Module 18911 (GuildSettingsDiscoveryConstants)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

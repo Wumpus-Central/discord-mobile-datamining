@@ -1,6 +1,6 @@
-// === Module 20781: CreatorMonetizationEligibilityConstants ===
+// === Module 20812: CreatorMonetizationEligibilityConstants ===
 
-// Module 20781 (CreatorMonetizationEligibilityConstants)
+// Module 20812 (CreatorMonetizationEligibilityConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/creator_monetization_eligibility/CreatorMonetizationEligibilityConstants.tsx");

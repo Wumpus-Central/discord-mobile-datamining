@@ -1,12 +1,12 @@
-// === Module 8590: transformNativeMarkupLink ===
+// === Module 8601: transformNativeMarkupLink ===
 
-// Module 8590 (transformNativeMarkupLink)
-import MarkupTypes from "MarkupTypes" /* 5793 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5882 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6731 */;
-import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 6734 */;
-import transformNativeMarkupMention from "transformNativeMarkupMention" /* 8588 */;
-import ChannelLinkUrls from "ChannelLinkUrls" /* 8591 */;
+// Module 8601 (transformNativeMarkupLink)
+import MarkupTypes from "MarkupTypes" /* 5796 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5885 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6736 */;
+import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 6739 */;
+import transformNativeMarkupMention from "transformNativeMarkupMention" /* 8599 */;
+import ChannelLinkUrls from "ChannelLinkUrls" /* 8602 */;
 import size from "module_2" /* 2 */;
 
 function stripCredentialsForDisplay(url) {

@@ -1,14 +1,14 @@
-// === Module 13083: getPrimaryAppCommand ===
+// === Module 13100: getPrimaryAppCommand ===
 
-// Module 13083 (getPrimaryAppCommand)
+// Module 13100 (getPrimaryAppCommand)
 import Server from "Server" /* 2123 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7886 */;
-import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 9957 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9959 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7891 */;
+import ApplicationCommandIndexActionCreators from "ApplicationCommandIndexActionCreators" /* 9968 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9970 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9953 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9964 */;
 
 const require = globalThis.__r;
 
@@ -28,7 +28,7 @@ let closure_10 = async function _getPrimaryAppCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -98,7 +98,7 @@ function queryForPrimaryAppCommand(withAffinitySuggestions, id) {
   obj.commandTypes = items;
   return ApplicationCommandIndexStore.query(withAffinitySuggestions, obj, { placeholderCount: 1, scoreMethod: ApplicationCommandQueryTypes.ScoreMethod.COMMAND_ONLY, applicationId: id, allowFetch: false, allowApplicationState: true }).commands[0];
 }
-let ApplicationCommandIndexStore = fn(9953);
+let ApplicationCommandIndexStore = fn(9964);
 ({ getOrFetchApplicationCommandIndexForTarget: hasOwnProperty, useQueryState: closure_6 } = ApplicationCommandIndexStore);
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 let c8 = "no primary app command for application";

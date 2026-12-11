@@ -1,11 +1,11 @@
-// === Module 9360: usePlayingGameActivities ===
+// === Module 9371: usePlayingGameActivities ===
 
-// Module 9360 (usePlayingGameActivities)
-import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9361 */;
+// Module 9371 (usePlayingGameActivities)
+import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9372 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 5620 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7796 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
 
 const require = globalThis.__r;
 

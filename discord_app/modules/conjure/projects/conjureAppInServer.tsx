@@ -1,16 +1,16 @@
-// === Module 7841: conjureAppInServer ===
+// === Module 7846: conjureAppInServer ===
 
-// Module 7841 (conjureAppInServer)
+// Module 7846 (conjureAppInServer)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ConjureUtils from "ConjureUtils" /* 7731 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7810 */;
+import ConjureUtils from "ConjureUtils" /* 7736 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7815 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
-import GuildChannelStore from "GuildChannelStore" /* 5168 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
+import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 
 require = fn;
 function conjureProductionBotUserId(project) {
@@ -62,7 +62,7 @@ let closure_14 = async function _fetchConjureAppInGuild() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -213,7 +213,7 @@ function canEditConjureProjectRole(project, guild) {
   }
   return false;
 }
-let closure_7 = fn(5168).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_7 = fn(5172).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAppInServer.tsx");
@@ -350,7 +350,7 @@ export function readConjureAppServerPresence(install_scope) {
               } else {
                 tmp7 = null;
               }
-              obj2 = application_id(5422);
+              obj2 = application_id(5426);
             }
             str2 = tmp7;
           }

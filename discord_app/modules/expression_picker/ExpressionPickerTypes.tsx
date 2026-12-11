@@ -1,6 +1,6 @@
-// === Module 11086: ExpressionPickerTypes ===
+// === Module 11097: ExpressionPickerTypes ===
 
-// Module 11086 (ExpressionPickerTypes)
+// Module 11097 (ExpressionPickerTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/expression_picker/ExpressionPickerTypes.tsx");

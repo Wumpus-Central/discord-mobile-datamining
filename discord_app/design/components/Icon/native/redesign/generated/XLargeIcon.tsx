@@ -1,9 +1,9 @@
-// === Module 10636: XLargeIcon ===
+// === Module 10645: XLargeIcon ===
 
-// Module 10636 (XLargeIcon)
+// Module 10645 (XLargeIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod10637 from "module_10637" /* 10637 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod10646 from "module_10646" /* 10646 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function XLargeIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10637, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10646, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

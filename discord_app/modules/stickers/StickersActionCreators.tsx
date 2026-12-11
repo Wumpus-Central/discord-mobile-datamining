@@ -1,16 +1,16 @@
-// === Module 11195: StickersActionCreators ===
+// === Module 11206: StickersActionCreators ===
 
-// Module 11195 (StickersActionCreators)
+// Module 11206 (StickersActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import InlineUploaderDefault from "InlineUploader" /* 6610 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import InlineUploaderDefault from "InlineUploader" /* 6613 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6096 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
 import UserStore from "UserStore" /* 1389 */;
-import StickersStore from "StickersStore" /* 6156 */;
+import StickersStore from "StickersStore" /* 6159 */;
 
 const require = globalThis.__r;
 
@@ -37,7 +37,7 @@ let closure_13 = async function _fetchStickerPacks() {
     locale = locale.locale;
   }
   closure_129_0 = locale;
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp6) {
     if (arg0 === 1) {
       c4 = 3;
@@ -82,7 +82,7 @@ let closure_14 = async function _fetchSticker(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -155,7 +155,7 @@ let closure_15 = async function _fetchGuildStickersWithCreator(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -206,7 +206,7 @@ let closure_15 = async function _fetchGuildStickersWithCreator(arg0) {
           };
           closure_131_1(closure_131_2[10]).dispatch(obj7);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp13) {
         c5 = tmp;
@@ -226,7 +226,7 @@ let closure_16 = async function _deleteGuildSticker(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -256,7 +256,7 @@ let closure_16 = async function _deleteGuildSticker(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp5) {
       c1 = tmp;

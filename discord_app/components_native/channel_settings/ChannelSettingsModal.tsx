@@ -1,20 +1,20 @@
-// === Module 19702: ChannelSettingsModal ===
+// === Module 19733: ChannelSettingsModal ===
 
-// Module 19702 (ChannelSettingsModal)
+// Module 19733 (ChannelSettingsModal)
 import nativeDefault from "native" /* 575 */;
-import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 10959 */;
-import messages_PinsScreenDefault from "messages/PinsScreen" /* 19606 */;
-import ChannelSettingsOverviewDefault from "ChannelSettingsOverview" /* 19703 */;
-import MessagePreviewDefault from "MessagePreview" /* 19722 */;
-import EasyChannelPermissionSettingsDefault from "EasyChannelPermissionSettings" /* 19725 */;
-import ChannelSettingsPermissionsListDefault from "ChannelSettingsPermissionsList" /* 19732 */;
-import ChannelSettingsPermissionsOverridesDefault from "ChannelSettingsPermissionsOverrides" /* 19733 */;
-import ChannelSettingsIntegrationsOverviewDefault from "ChannelSettingsIntegrationsOverview" /* 19740 */;
-import IntegrationsSettingsWebhooksOverviewDefault from "IntegrationsSettingsWebhooksOverview" /* 19743 */;
-import ChannelSettingsChangeCategoryDefault from "ChannelSettingsChangeCategory" /* 19755 */;
-import ChannelSettingsChangeRTCRegionDefault from "ChannelSettingsChangeRTCRegion" /* 19756 */;
-import ChannelSettingsEditForumTagDefault from "ChannelSettingsEditForumTag" /* 19757 */;
-import ChannelSettingsChangeDefaultForumLayoutDefault from "ChannelSettingsChangeDefaultForumLayout" /* 19758 */;
+import ChannelSettingsNotificationsDefault from "ChannelSettingsNotifications" /* 10970 */;
+import messages_PinsScreenDefault from "messages/PinsScreen" /* 19637 */;
+import ChannelSettingsOverviewDefault from "ChannelSettingsOverview" /* 19734 */;
+import MessagePreviewDefault from "MessagePreview" /* 19753 */;
+import EasyChannelPermissionSettingsDefault from "EasyChannelPermissionSettings" /* 19756 */;
+import ChannelSettingsPermissionsListDefault from "ChannelSettingsPermissionsList" /* 19763 */;
+import ChannelSettingsPermissionsOverridesDefault from "ChannelSettingsPermissionsOverrides" /* 19764 */;
+import ChannelSettingsIntegrationsOverviewDefault from "ChannelSettingsIntegrationsOverview" /* 19771 */;
+import IntegrationsSettingsWebhooksOverviewDefault from "IntegrationsSettingsWebhooksOverview" /* 19774 */;
+import ChannelSettingsChangeCategoryDefault from "ChannelSettingsChangeCategory" /* 19786 */;
+import ChannelSettingsChangeRTCRegionDefault from "ChannelSettingsChangeRTCRegion" /* 19787 */;
+import ChannelSettingsEditForumTagDefault from "ChannelSettingsEditForumTag" /* 19788 */;
+import ChannelSettingsChangeDefaultForumLayoutDefault from "ChannelSettingsChangeDefaultForumLayout" /* 19789 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -23,9 +23,9 @@ const require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_4, SearchTypes: hasOwnProperty, WebhookTypes: closure_6 } = Constants);
-const SearchTabs = fn(9095).SearchTabs;
+const SearchTabs = fn(9106).SearchTabs;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND }, pinsScreen: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 obj2.pinsScreen = { flex: 1, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };

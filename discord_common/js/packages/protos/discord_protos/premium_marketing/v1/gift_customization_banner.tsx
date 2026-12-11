@@ -1,10 +1,10 @@
-// === Module 9638: gift_customization_banner ===
+// === Module 9649: gift_customization_banner ===
 
-// Module 9638 (gift_customization_banner)
+// Module 9649 (gift_customization_banner)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9625 */;
-import theme_aware_asset from "theme_aware_asset" /* 9629 */;
-import gradient from "gradient" /* 9635 */;
+import localized_string from "localized_string" /* 9636 */;
+import theme_aware_asset from "theme_aware_asset" /* 9640 */;
+import gradient from "gradient" /* 9646 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

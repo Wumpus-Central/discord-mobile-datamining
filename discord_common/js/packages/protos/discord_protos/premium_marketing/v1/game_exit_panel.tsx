@@ -1,10 +1,10 @@
-// === Module 9661: game_exit_panel ===
+// === Module 9672: game_exit_panel ===
 
-// Module 9661 (game_exit_panel)
+// Module 9672 (game_exit_panel)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9625 */;
-import cta_button from "cta_button" /* 9627 */;
-import theme_aware_asset from "theme_aware_asset" /* 9629 */;
+import localized_string from "localized_string" /* 9636 */;
+import cta_button from "cta_button" /* 9638 */;
+import theme_aware_asset from "theme_aware_asset" /* 9640 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 13288: getChatPlaceholderRowWidth ===
+// === Module 13305: getChatPlaceholderRowWidth ===
 
-// Module 13288 (getChatPlaceholderRowWidth)
+// Module 13305 (getChatPlaceholderRowWidth)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/chat/native/placeholder/getChatPlaceholderRowWidth.tsx");

@@ -1,10 +1,10 @@
-// === Module 18763: getDeviceIdentity ===
+// === Module 18789: getDeviceIdentity ===
 
-// Module 18763 (getDeviceIdentity)
+// Module 18789 (getDeviceIdentity)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5195 */;
-import DeviceType from "DeviceType" /* 18762 */;
-import normalizeDeviceModel from "normalizeDeviceModel" /* 18764 */;
+import DeviceUtils from "DeviceUtils" /* 5199 */;
+import DeviceType from "DeviceType" /* 18788 */;
+import normalizeDeviceModel from "normalizeDeviceModel" /* 18790 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/getDeviceIdentity.native.tsx");

@@ -1,10 +1,10 @@
-// === Module 7412: CountrySelectModal ===
+// === Module 7417: CountrySelectModal ===
 
-// Module 7412 (CountrySelectModal)
+// Module 7417 (CountrySelectModal)
 import util from "util" /* 1113 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import Navigator from "Navigator" /* 7363 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
+import Navigator from "Navigator" /* 7368 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,10 +22,10 @@ export default function CountrySelectModal() {
     obj2.render = function render() {
       return closure_1_4(closure_1_1(dependencyMap[5]), {
         onClose() {
-          return closure_1_1(5806).pop();
+          return closure_1_1(5809).pop();
         },
         onCountrySelected(countryCode) {
-          return closure_1_1(7410).setCountryCode(countryCode);
+          return closure_1_1(7415).setCountryCode(countryCode);
         }
       });
     };
@@ -33,7 +33,7 @@ export default function CountrySelectModal() {
     return obj;
   }, []);
   const effect = noop.useEffect(() => () => {
-    closure_1_1(7402).runAfterInteractions(closure_1_1(7440).setCountrySelectorClosed, 400);
+    closure_1_1(7407).runAfterInteractions(closure_1_1(7445).setCountrySelectorClosed, 400);
   }, []);
   return jsx(Navigator.Navigator, { screens, initialRouteName: "COUNTRY_SELECT" });
 };

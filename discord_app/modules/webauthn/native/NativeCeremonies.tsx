@@ -1,9 +1,9 @@
-// === Module 7324: NativeCeremonies ===
+// === Module 7329: NativeCeremonies ===
 
-// Module 7324 (NativeCeremonies)
+// Module 7329 (NativeCeremonies)
 import LoggerDefault from "Logger" /* 3 */;
 import util from "util" /* 1113 */;
-import NativeSecurityKeyManagerModuleDefault from "NativeSecurityKeyManagerModule" /* 5926 */;
+import NativeSecurityKeyManagerModuleDefault from "NativeSecurityKeyManagerModule" /* 5929 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -15,7 +15,7 @@ let closure_5 = async function _promptForRegisterCredential() {
     register = NativeSecurityKeyManagerModuleDefault.register;
   }
   closure_130_0 = register;
-  await "formatToPlainString";
+  await "format";
   await closure_131_0(closure_131_2[3]).startRegisterWebAuthnCredential();
   closure_130_1 = value;
   const ticket = closure_130_1.ticket;
@@ -59,7 +59,7 @@ obj.getPasskeyAuthenticator = function getPasskeyAuthenticator() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -77,7 +77,7 @@ obj.getPasskeyAuthenticator = function getPasskeyAuthenticator() {
               closure_129_0 = closure_0;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp8) {
             if (arg0 === 1) {
@@ -140,7 +140,7 @@ obj.getPasskeyAuthenticator = function getPasskeyAuthenticator() {
   });
 };
 obj.registerAndroidCredentialManagerPasskey = function registerAndroidCredentialManagerPasskey(setError) {
-  setRegistering(5926).registerPasskey;
+  setRegistering(5929).registerPasskey;
   setError = undefined;
   setError = setError.setError;
   setRegistering = setError.setRegistering;
@@ -193,7 +193,7 @@ obj.registerAndroidCredentialManagerPasskey = function registerAndroidCredential
   }).finally(() => setRegistering(false));
 };
 obj.registerAndroidDevicePasskey = function registerAndroidDevicePasskey(setError) {
-  setRegistering(5926).register;
+  setRegistering(5929).register;
   setError = undefined;
   setError = setError.setError;
   setRegistering = setError.setRegistering;
@@ -247,7 +247,7 @@ obj.registerAndroidDevicePasskey = function registerAndroidDevicePasskey(setErro
 };
 obj.registerPasskey = function registerPasskey(setError) {
   const obj = setError(1381);
-  const tmp2 = setRegistering(5926);
+  const tmp2 = setRegistering(5929);
   if (isAndroidResult) {
     setError = undefined;
     const setError2 = setError.setError;
@@ -389,7 +389,7 @@ obj.registerPasskey = function registerPasskey(setError) {
 obj.registerSecurityKey = function registerSecurityKey(setError) {
   let register = fn;
   if (fn === undefined) {
-    register = setRegistering(5926).register;
+    register = setRegistering(5929).register;
   }
   setError = undefined;
   setError = setError.setError;

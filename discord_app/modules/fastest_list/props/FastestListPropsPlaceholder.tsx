@@ -1,6 +1,6 @@
-// === Module 7427: FastestListPropsPlaceholder ===
+// === Module 7432: FastestListPropsPlaceholder ===
 
-// Module 7427 (FastestListPropsPlaceholder)
+// Module 7432 (FastestListPropsPlaceholder)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/props/FastestListPropsPlaceholder.tsx");

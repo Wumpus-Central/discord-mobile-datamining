@@ -1,16 +1,16 @@
-// === Module 18851: ForYouLoadMore ===
+// === Module 18877: ForYouLoadMore ===
 
-// Module 18851 (ForYouLoadMore)
+// Module 18877 (ForYouLoadMore)
 import util from "util" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
 import noop from "module_19" /* 19 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9079 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9090 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: c2, View: c3 } = get_ActivityIndicator);
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_6 = createStyles.createStyles({ container: { alignItems: "center", flexDirection: "row", justifyContent: "center", marginTop: 8, marginBottom: 24, marginHorizontal: 16, height: 42 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/notification_center/native/ForYouLoadMore.tsx");

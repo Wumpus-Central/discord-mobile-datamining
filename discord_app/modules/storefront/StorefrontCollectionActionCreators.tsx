@@ -1,14 +1,14 @@
-// === Module 9569: StorefrontCollectionActionCreators ===
+// === Module 9580: StorefrontCollectionActionCreators ===
 
-// Module 9569 (StorefrontCollectionActionCreators)
+// Module 9580 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StoreUtils from "StoreUtils" /* 5989 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9565 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9568 */;
+import StoreUtils from "StoreUtils" /* 5992 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9576 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9579 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8763 */;
-import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8359 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8774 */;
+import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8364 */;
 
 require = fn;
 function fetchCollectionsWithProducts() {
@@ -50,7 +50,7 @@ let closure_9 = async function _fetchCollectionsWithProducts() {
     getStorefrontNativeStoreQuery;
   }
   closure_130_5 = storefrontNativeStoreQuery;
-  await "formatToPlainString";
+  await "format";
   const request = { url: closure_131_7.STOREFRONT_COLLECTIONS_WITH_PRODUCTS, query: null, rejectWithError: true };
   const obj6 = {};
   const merged = Object.assign(closure_130_5);
@@ -78,7 +78,7 @@ let closure_10 = async function _maybeFetchCollectionsWithProducts(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -135,7 +135,7 @@ let closure_10 = async function _maybeFetchCollectionsWithProducts(arg0) {
           closure_130_9 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -281,7 +281,7 @@ let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -329,7 +329,7 @@ let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
           closure_130_20 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -390,7 +390,7 @@ let closure_13 = async function _maybeFetchCollectionsForApplicationPage(arg0) {
                       const _Date = Date;
                       if (Date.now() - collectionPageFetchedAt <= closure_130_19) {
                         c7 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     }
                   }
@@ -490,7 +490,7 @@ let closure_15 = async function _maybeFetchCollectionsAfter(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -542,7 +542,7 @@ let closure_15 = async function _maybeFetchCollectionsAfter(arg0) {
                       const _Date = Date;
                       if (Date.now() - collectionsAfterFetchedAt <= TWELVE_HOURS_MS) {
                         c6 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     }
                   }
@@ -611,7 +611,7 @@ let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -660,7 +660,7 @@ let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -693,7 +693,7 @@ let closure_16 = async function _maybeFetchCollectionsForApplication(arg0) {
                       }
                     }
                     c6 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 }
                 c4 = 1;

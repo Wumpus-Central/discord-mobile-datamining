@@ -1,22 +1,22 @@
-// === Module 15761: ContentInventoryActivityImageUtils ===
+// === Module 15778: ContentInventoryActivityImageUtils ===
 
-// Module 15761 (ContentInventoryActivityImageUtils)
+// Module 15778 (ContentInventoryActivityImageUtils)
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Constants2 from "Constants" /* 2150 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5622 */;
-import PlatformsDefault from "Platforms" /* 7472 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7667 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7793 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8798 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8801 */;
-import useGame from "useGame" /* 9363 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10631 */;
-import isOnXboxDefault from "isOnXbox" /* 15695 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15762 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 15767 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5625 */;
+import PlatformsDefault from "Platforms" /* 7477 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7672 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7798 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8809 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8812 */;
+import useGame from "useGame" /* 9374 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10640 */;
+import isOnXboxDefault from "isOnXbox" /* 15712 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15779 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15784 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -214,7 +214,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame.useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "find", smallImage: "AnalyticEvents" };
+    return { largeImage: "t", smallImage: "format" };
   } else {
     let large_image;
     if (activity != null) {

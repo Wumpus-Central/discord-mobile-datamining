@@ -1,17 +1,17 @@
-// === Module 17129: QuestHomeOrbShopCarousel ===
+// === Module 17150: QuestHomeOrbShopCarousel ===
 
-// Module 17129 (QuestHomeOrbShopCarousel)
+// Module 17150 (QuestHomeOrbShopCarousel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8734 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9560 */;
-import AnalyticsActions from "AnalyticsActions" /* 9724 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9735 */;
-import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17130 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8745 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9571 */;
+import AnalyticsActions from "AnalyticsActions" /* 9735 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
+import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17151 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BountyStore from "BountyStore" /* 9720 */;
+import BountyStore from "BountyStore" /* 9731 */;
 
 const require = globalThis.__r;
 
@@ -66,13 +66,13 @@ function QuestHomeOrbShopCarouselPlaceholder(cardWidth) {
   return closure_8(cardWidth(listEdgeSpacing[13]).FlashList, obj);
 }
 const View = fn(17).View;
-const BOUNTY_ORB_AMOUNT = fn(6103).BOUNTY_ORB_AMOUNT;
+const BOUNTY_ORB_AMOUNT = fn(6106).BOUNTY_ORB_AMOUNT;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const PX_20 = nativeDefault.space.PX_20;
 const PX_12 = nativeDefault.space.PX_12;
 const contentContainerStyle = { backgroundColor: "transparent" };
-const data = Array.from({ length: fn(17117).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
+const data = Array.from({ length: fn(17138).MIN_PRODUCTS_FOR_ORB_SHOP_CAROUSEL }, (arg0, arg1) => arg1);
 let size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestHomeOrbShopCarousel.tsx");
 
@@ -84,8 +84,8 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
   }
   closure_10 = undefined;
   dependencyMap = closure_10;
-  const COLLECTIBLES_SHOP_CARD_WIDTH = obtainableOrbRewards(9519).COLLECTIBLES_SHOP_CARD_WIDTH;
-  const COLLECTIBLES_SHOP_CARD_HEIGHT = obtainableOrbRewards(9519).COLLECTIBLES_SHOP_CARD_HEIGHT;
+  const COLLECTIBLES_SHOP_CARD_WIDTH = obtainableOrbRewards(9530).COLLECTIBLES_SHOP_CARD_WIDTH;
+  const COLLECTIBLES_SHOP_CARD_HEIGHT = obtainableOrbRewards(9530).COLLECTIBLES_SHOP_CARD_HEIGHT;
   const sum = COLLECTIBLES_SHOP_CARD_WIDTH + PX_12;
   c5 = sum;
   items = [COLLECTIBLES_SHOP_CARD_HEIGHT];
@@ -147,7 +147,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
   if (!tmp10) {
     return null;
   } else {
-    let obj2 = { theme: obtainableOrbRewards(16654).ThemeTypes.ONYX, children: null };
+    let obj2 = { theme: obtainableOrbRewards(16676).ThemeTypes.ONYX, children: null };
     const obj3 = { orbRewardAmount: obtainableOrbRewards };
     const items6 = [length(QuestHomeOrbShopCarouselHeading, obj3), ];
     let obj4 = { style: memo, children: null };
@@ -169,7 +169,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
       obj6.ListFooterComponent = callback1;
       obj6.ItemSeparatorComponent = ItemSeparator;
       obj6.onMomentumScrollEnd = callback2;
-      tmp16Result = tmp16(obtainableOrbRewards(7621).FlashList, obj6);
+      tmp16Result = tmp16(obtainableOrbRewards(7626).FlashList, obj6);
     }
     const obj7 = { children: null };
     obj4.children = tmp16Result;
@@ -177,7 +177,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
     items6[1] = obj4;
     obj7.children = items6;
     obj2.children = ref(c5, obj7);
-    length(obtainableOrbRewards(5298).ThemeContextProvider, obj2);
+    length(obtainableOrbRewards(5302).ThemeContextProvider, obj2);
   }
   tmp = closure_10;
 };

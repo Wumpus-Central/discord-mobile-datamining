@@ -1,6 +1,6 @@
-// === Module 20195: NativeAppStartup ===
+// === Module 20226: NativeAppStartup ===
 
-// Module 20195 (NativeAppStartup)
+// Module 20226 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -9,14 +9,14 @@ import TokenManagerAll from "TokenManager" /* 1098 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5133 */;
-import timeRequireDefault from "timeRequire" /* 9759 */;
-import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16116 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21019 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21020 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5137 */;
+import timeRequireDefault from "timeRequire" /* 9770 */;
+import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16134 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21050 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21051 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 
 require = fn;
@@ -250,7 +250,7 @@ let closure_27 = async function _trackFirstLaunched() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -391,7 +391,7 @@ let closure_37 = async function _initializeIntl(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -412,7 +412,7 @@ let closure_37 = async function _initializeIntl(arg0) {
             closure_129_1 = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {
@@ -425,7 +425,7 @@ let closure_37 = async function _initializeIntl(arg0) {
           } else {
             c3 = 2;
             c4 = 1;
-            const obj7 = { value: closure_130_0(closure_130_3[42]).preloadAllIntlMessageFiles(), done: false };
+            const obj7 = { value: closure_130_0(closure_130_3[46]).preloadAllIntlMessageFiles(), done: false };
             return obj7;
           }
         } else if (2 === tmp5) {
@@ -439,7 +439,7 @@ let closure_37 = async function _initializeIntl(arg0) {
           } else {
             c3 = 3;
             c4 = 1;
-            const obj10 = { value: closure_130_0(closure_130_3[43]).waitForAllDefaultIntlMessagesLoaded(), done: false };
+            const obj10 = { value: closure_130_0(closure_130_3[47]).waitForAllDefaultIntlMessagesLoaded(), done: false };
             return obj10;
           }
         } else if (3 === tmp5) {
@@ -457,7 +457,7 @@ let closure_37 = async function _initializeIntl(arg0) {
             }
             c3 = 4;
             c4 = 1;
-            const obj12 = { value: closure_130_0(closure_130_3[45])(closure_130_3[44], closure_130_3.paths), done: false };
+            const obj12 = { value: closure_130_0(closure_130_3[49])(closure_130_3[48], closure_130_3.paths), done: false };
             return obj12;
           }
         } else if (arg0 === 1) {
@@ -472,7 +472,7 @@ let closure_37 = async function _initializeIntl(arg0) {
           closure_129_1();
           closure_130_11(() => closure_1_1());
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp29) {
         c4 = tmp;
@@ -494,7 +494,7 @@ let closure_39 = async function _init(_payload) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -570,7 +570,7 @@ let closure_40 = async function _initializeApp() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -608,10 +608,10 @@ let closure_40 = async function _initializeApp() {
           closure_128_17 = undefined;
           closure_128_18 = undefined;
           closure_128_19 = undefined;
-          closure_128_0 = tmp234;
-          const Full = constants.Full;
+          closure_128_0 = tmp235;
+          const Full = closure_2_34.Full;
           onStorageInitialize = undefined;
-          if (Full !== constants.HeadlessRan) {
+          if (Full !== closure_2_34.HeadlessRan) {
             onStorageInitialize = sharedInit().onStorageInitialize;
           }
           const obj13 = require("PlatformUtils");
@@ -633,12 +633,12 @@ let closure_40 = async function _initializeApp() {
           items[3] = loadKvStorage();
           num2 = require("asyncRequireImpl");
           const obj14 = require("PushNotification");
-          nextPromise = num2(paths[47], paths.paths).then((result) => result.default());
+          nextPromise = num2(paths[50], paths.paths).then((result) => result.default());
           items[4] = nextPromise;
           Promise.all(items);
           c2 = 1;
           c3 = 1;
-          const num2Result = num2(paths[47], paths.paths);
+          const num2Result = num2(paths[50], paths.paths);
         }
       } else {
         if (1 === tmp6) {
@@ -657,8 +657,8 @@ let closure_40 = async function _initializeApp() {
             const loadStorageEnd = closure_129_1(closure_129_3[12]).imports.loadStorageEnd;
             loadStorageEnd.record();
             if (obj17.isAndroid()) {
-              if (closure_129_0(closure_129_3[48]).isTTITest) {
-                closure_128_6 = closure_129_0(closure_129_3[49]).default;
+              if (closure_129_0(closure_129_3[51]).isTTITest) {
+                closure_128_6 = closure_129_0(closure_129_3[52]).default;
                 c2 = 2;
                 c3 = 1;
                 const obj11 = { value: closure_128_6.yieldConfig(), done: false };
@@ -700,10 +700,10 @@ let closure_40 = async function _initializeApp() {
           if (!closure_128_0) {
             closure_128_19.init();
           }
-          closure_129_0(closure_129_3[69]);
-          const sessionHeartbeatScheduler = closure_129_0(closure_129_3[70]).initSessionHeartbeatScheduler();
+          closure_129_0(closure_129_3[72]);
+          const sessionHeartbeatScheduler = closure_129_0(closure_129_3[73]).initSessionHeartbeatScheduler();
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
         if (closure_128_0) {
           let resolved = Promise.resolve();
@@ -745,7 +745,7 @@ let closure_40 = async function _initializeApp() {
           }
         }
         closure_129_1(closure_129_3[16])("DispatcherBridge", () => {
-          closure_1_0(paths[50]);
+          closure_1_0(paths[53]);
         });
         if (closure_128_0) {
           closure_129_1(closure_129_3[18]).markAndLog(closure_129_20, "\u{1F3C3}", "Flux already initialized.");
@@ -758,9 +758,22 @@ let closure_40 = async function _initializeApp() {
           const obj5 = closure_129_1(closure_129_3[18]);
         }
         closure_129_31();
-        closure_129_1(closure_129_3[51])();
+        (function initializeMobileLandscapeOrientation() {
+          if (obj.isIOS()) {
+            if (!tmpResult.isIpadOS()) {
+              closure_0 = closure_1(paths[16])("MobileLandscapeExperiment", () => closure_0(21057)).getIsMobileLandscapeEnabled;
+              const _default = closure_1(paths[16])("ApexExperimentStore", () => closure_0(1248)).default;
+              const result = tmp(paths[44]).setLandscapeEnabledGetter(() => closure_0("mobile_landscape_orientation"));
+              _default.addChangeListener(tmp(paths[44]).synchronizeDefaultOrientation);
+              const tmpResult2 = tmp(paths[44]);
+            }
+            tmpResult = tmp(paths[41]);
+          }
+          obj = closure_0(paths[15]);
+        })();
+        closure_129_1(closure_129_3[54])();
         const obj4 = closure_129_1(closure_129_3[18]);
-        const result3 = closure_129_0(closure_129_3[52]).setupLibdiscoreTimersMonitor();
+        const result3 = closure_129_0(closure_129_3[55]).setupLibdiscoreTimersMonitor();
         const item = closure_128_4.forEach((item) => {
           closure_1_1(paths[16])("handleURL", () => closure_1_0(paths[17])).default(item, true);
         });
@@ -774,9 +787,9 @@ let closure_40 = async function _initializeApp() {
         if (!closure_128_8) {
           channelId = closure_129_12.getChannelId();
           if (null != channelId) {
-            const obj16 = { channelId, isPreload: true, skipLocalFetch: true, fetchKey: closure_129_0(closure_129_3[54]).INITIAL_MESSAGE_FETCH_KEY, useNativeMessagePrefetch: true };
-            const messages = closure_129_1(closure_129_3[53]).fetchMessages(obj16);
-            const obj8 = closure_129_1(closure_129_3[53]);
+            const obj16 = { channelId, isPreload: true, skipLocalFetch: true, fetchKey: closure_129_0(closure_129_3[57]).INITIAL_MESSAGE_FETCH_KEY, useNativeMessagePrefetch: true };
+            const messages = closure_129_1(closure_129_3[56]).fetchMessages(obj16);
+            const obj8 = closure_129_1(closure_129_3[56]);
           }
         }
         const loadMiniCacheStart = closure_129_1(closure_129_3[12]).imports.loadMiniCacheStart;
@@ -784,42 +797,42 @@ let closure_40 = async function _initializeApp() {
         let items2 = globalThis;
         promise = new Promise((arg0) => {
           closure_0 = arg0;
-          closure_0(paths[45])(paths[55], paths.paths).then((result) => result.default.loadCacheAsync(closure_2_4(closure_2_0(paths[56]).computeInitialNavigationState(), 1)[0], async () => {
-            closure_0(16329).updateSaturation(closure_0(5239).default.saturation);
-            obj = closure_0(16329);
-            closure_0(19917).updateVisualRefresh(true);
-            const obj2 = closure_0(19917);
-            closure_0(19918).updateTheme(closure_0(1193).default.theme);
+          closure_0(paths[49])(paths[58], paths.paths).then((result) => result.default.loadCacheAsync(closure_2_4(closure_2_0(paths[59]).computeInitialNavigationState(), 1)[0], async () => {
+            closure_0(16347).updateSaturation(closure_0(5243).default.saturation);
+            obj = closure_0(16347);
+            closure_0(19948).updateVisualRefresh(true);
+            const obj2 = closure_0(19948);
+            closure_0(19949).updateTheme(closure_0(1193).default.theme);
             closure_1_0();
           }));
         });
         closure_128_11 = promise;
         promise2 = null;
-        const obj7 = closure_129_0(closure_129_3[52]);
+        const obj7 = closure_129_0(closure_129_3[55]);
         if (null != obj10.getToken()) {
           promise2 = items2.Promise.resolve();
           const _Promise3 = items2.Promise;
         } else {
-          closure_128_13 = closure_129_0(closure_129_3[63]);
+          closure_128_13 = closure_129_0(closure_129_3[66]);
           const result4 = closure_128_13.beginLoadedExperimentsTimeout();
           promise2 = closure_128_13.getPromise();
         }
         const items1 = [closure_128_11, promise2];
         const _Promise4 = items2.Promise;
-        obj10 = closure_129_2(closure_129_3[62]);
+        obj10 = closure_129_2(closure_129_3[65]);
         items2.Promise.all(items1).then(() => {
           closure_1_33.resolve();
         });
-        items2 = [closure_129_0(closure_129_3[45])(closure_129_3[64], closure_129_3.paths), closure_129_0(closure_129_3[45])(closure_129_3[65], closure_129_3.paths), closure_129_0(closure_129_3[45])(closure_129_3[66], closure_129_3.paths), closure_129_0(closure_129_3[45])(closure_129_3[67], closure_129_3.paths), closure_129_0(closure_129_3[45])(closure_129_3[68], closure_129_3.paths), closure_128_7];
+        items2 = [closure_129_0(closure_129_3[49])(closure_129_3[67], closure_129_3.paths), closure_129_0(closure_129_3[49])(closure_129_3[68], closure_129_3.paths), closure_129_0(closure_129_3[49])(closure_129_3[69], closure_129_3.paths), closure_129_0(closure_129_3[49])(closure_129_3[70], closure_129_3.paths), closure_129_0(closure_129_3[49])(closure_129_3[71], closure_129_3.paths), closure_128_7];
         items2.Promise.all(items2);
         c2 = 3;
         c3 = 1;
         const _Promise5 = items2.Promise;
         const allResult = items2.Promise.all(items1);
       }
-    } catch (tmp197) {
+    } catch (tmp198) {
       c3 = tmp;
-      throw tmp197;
+      throw tmp198;
     }
   }
 };
@@ -834,7 +847,7 @@ let closure_41 = async function _initHeadlessTask() {
       obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -852,8 +865,8 @@ let closure_41 = async function _initHeadlessTask() {
           closure_0 = tmp2;
           let onStorageInitialize;
           closure_128_1 = undefined;
-          if (HeadlessRan === constants.None) {
-            HeadlessRan = constants.HeadlessRan;
+          if (HeadlessRan === closure_2_34.None) {
+            HeadlessRan = closure_2_34.HeadlessRan;
             onStorageInitialize = sharedInit().onStorageInitialize;
             items = [loadStorage(), loadKvStorage(), initializeIntl({ log: false })];
             c2 = 1;
@@ -875,17 +888,17 @@ let closure_41 = async function _initHeadlessTask() {
         } else {
           closure_129_42();
           onStorageInitialize();
-          closure_129_0(closure_129_3[71]);
-          closure_129_0(closure_129_3[50]);
+          closure_129_0(closure_129_3[74]);
+          closure_129_0(closure_129_3[53]);
           closure_129_1(closure_129_3[22]).initialize();
           closure_129_31();
           const obj8 = closure_129_1(closure_129_3[22]);
-          closure_129_0(closure_129_3[45])(closure_129_3[55], closure_129_3.paths).then((result) => {
+          closure_129_0(closure_129_3[49])(closure_129_3[58], closure_129_3.paths).then((result) => {
             const cacheAsync = result.default.loadCacheAsync({ page: "other" }, async () => {
               closure_1_33.resolve();
             });
           });
-          const items1 = [closure_129_0(closure_129_3[45])(closure_129_3[68], closure_129_3.paths)];
+          const items1 = [closure_129_0(closure_129_3[49])(closure_129_3[71], closure_129_3.paths)];
           c2 = 2;
           c3 = 1;
           const obj5 = { value: Promise.all(items1), done: false };
@@ -898,7 +911,7 @@ let closure_41 = async function _initHeadlessTask() {
         closure_128_1 = value;
         const first = closure_129_4(closure_128_1, 1)[0];
         first.init();
-        closure_129_1(closure_129_3[51])();
+        closure_129_1(closure_129_3[54])();
       }
       c3 = 3;
       const obj6 = { value, done: true };
@@ -933,14 +946,14 @@ function initializeTokenStorage() {
   global();
   const obj5 = { storageHasToken: null != Storage3.get(closure_1_17), tokenManagerHasToken: null != TokenManagerAll.getToken() };
 }
-const module_20196 = fn(20196);
-const superagentPatch = fn(20198);
+const module_20227 = fn(20227);
+const superagentPatch = fn(20229);
 get_ActivityIndicator = fn(17);
 ({ AppState: closure_6, NativeEventEmitter: metroImportDefault, Linking: closure_8, LogBox: closure_9, NativeModules: closure_10 } = get_ActivityIndicator);
-const logThirdPartyImportsDone = fn(20224);
+const logThirdPartyImportsDone = fn(20255);
 let closure_11 = fn(2197).subscribeToIntlLoadingSuccess;
-const AnalyticsTrackingStore = fn(6068);
-const ManagerRegistry = fn(20225);
+const AnalyticsTrackingStore = fn(6071);
+const ManagerRegistry = fn(20256);
 const Constants = fn(1071);
 ({ AppStates: closure_14, AnalyticEvents: closure_15, FIRST_RUN_DATE_KEY: closure_16, TOKEN_KEY: closure_17, STORAGE_SECURE_KEYS: closure_18, Platforms: closure_19 } = Constants);
 const loadImports = TTITrackerDefault.loadImports;
@@ -963,7 +976,7 @@ let closure_25 = new DeepLinkProcessorDefault(function handleLinkingEventURL(url
     const mapDeepLinkEventResult = DeepLinkEventMapping.mapDeepLinkEvent(url, closure_1, tmp8);
   });
 });
-const future = new fn(9956).Future();
+const future = new fn(9967).Future();
 let obj = { None: 0, [0]: "None", HeadlessRan: 1, [1]: "HeadlessRan", Full: 2, [2]: "Full" };
 const None = obj.None;
 let promise = new Promise((arg0) => {

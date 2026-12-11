@@ -1,17 +1,17 @@
-// === Module 13889: ConjurePrivateLinkSection ===
+// === Module 13906: ConjurePrivateLinkSection ===
 
-// Module 13889 (ConjurePrivateLinkSection)
+// Module 13906 (ConjurePrivateLinkSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import useAlertStore from "useAlertStore" /* 5681 */;
-import AlertModal from "AlertModal" /* 5685 */;
-import ToastUtils from "ToastUtils" /* 5949 */;
-import ClipboardUtils from "ClipboardUtils" /* 7695 */;
-import showShareActionSheet from "showShareActionSheet" /* 8998 */;
-import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 13890 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import useAlertStore from "useAlertStore" /* 5684 */;
+import AlertModal from "AlertModal" /* 5688 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import showShareActionSheet from "showShareActionSheet" /* 9009 */;
+import conjureShareLinkMaxAges from "conjureShareLinkMaxAges" /* 13907 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { failed: { paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -37,7 +37,7 @@ export default function ConjurePrivateLinkSection(project) {
   first1 = undefined;
   _slicedToArray = undefined;
   noop = undefined;
-  [value, dependencyMap] = noop.useState(project(13890).CONJURE_SHARE_LINK_DEFAULT_MAX_AGE);
+  [value, dependencyMap] = noop.useState(project(13907).CONJURE_SHARE_LINK_DEFAULT_MAX_AGE);
   [first1, _slicedToArray] = noop.useState(null);
   const tmp = closure_10();
   [tmp9, c5] = noop.useState(false);
@@ -49,7 +49,7 @@ export default function ConjurePrivateLinkSection(project) {
   const callback = noop.useCallback(first1(function*() {
     _undefined(true);
     closure_6(false);
-    yield closure_0(13891).mintConjureShareLink(project.id, first);
+    yield closure_0(13908).mintConjureShareLink(project.id, first);
     if (1 === tmp7) {
       dependencyMap = 0;
       closure_129_6(true);
@@ -60,7 +60,7 @@ export default function ConjurePrivateLinkSection(project) {
       throw value;
     } else if (arg0 !== 2) {
       closure_128_0 = value;
-      closure_129_4(tmp3(13892)(closure_129_0.application_id, closure_129_0.name, closure_128_0));
+      closure_129_4(tmp3(13909)(closure_129_0.application_id, closure_129_0.name, closure_128_0));
       dependencyMap = 0;
     }
     return value;
@@ -68,17 +68,17 @@ export default function ConjurePrivateLinkSection(project) {
   const items1 = [project.id];
   const callback1 = noop.useCallback(first1(function*() {
     _undefined(true);
-    yield tmp3(7808).updateProjectSettings(project.id, { reset_share_links: true });
+    yield tmp3(7813).updateProjectSettings(project.id, { reset_share_links: true });
     if (1 === tmp7) {
       dependencyMap = 0;
       const obj7 = { text: null, icon: null, iconColor: "icon-feedback-critical" };
       const intl = tmp3(1113).intl;
-      obj7.text = intl.string(v2(4379)["5lL390"]);
-      obj7.icon = tmp3(13893).RefreshIcon;
-      v2(5950).open("CONJURE_PRIVATE_LINK_RESET", obj7);
+      obj7.text = intl.string(v2(4381)["5lL390"]);
+      obj7.icon = tmp3(13910).RefreshIcon;
+      v2(5953).open("CONJURE_PRIVATE_LINK_RESET", obj7);
       closure_128_5(false);
       c3 = 3;
-      v2(5950);
+      v2(5953);
     } else if (arg0 === 1) {
       c3 = 3;
       throw value;
@@ -86,11 +86,11 @@ export default function ConjurePrivateLinkSection(project) {
       closure_128_4(null);
       const obj9 = { text: null, icon: null };
       const intl2 = tmp3(1113).intl;
-      obj9.text = intl2.string(v2(4379).w9w1Zh);
-      obj9.icon = tmp3(13893).RefreshIcon;
-      v2(5950).open("CONJURE_PRIVATE_LINK_RESET", obj9);
+      obj9.text = intl2.string(v2(4381).w9w1Zh);
+      obj9.icon = tmp3(13910).RefreshIcon;
+      v2(5953).open("CONJURE_PRIVATE_LINK_RESET", obj9);
       dependencyMap = 0;
-      v2(5950);
+      v2(5953);
     }
     return value;
   }), items1);
@@ -100,29 +100,29 @@ export default function ConjurePrivateLinkSection(project) {
     let obj = ActionSheetActionCreatorsDefault;
     const obj2 = { title: null, options: null, value: null, onChange: null };
     const intl = util.intl;
-    obj2.title = intl.string(_modDef4379.eMlOXz);
+    obj2.title = intl.string(_modDef4381.eMlOXz);
     const prop = conjureShareLinkMaxAges.CONJURE_SHARE_LINK_MAX_AGES;
     obj2.options = prop.map((value) => {
-      const obj = { value, label: project(13890).conjureShareLinkMaxAgeLabel(value) };
+      const obj = { value, label: project(13907).conjureShareLinkMaxAgeLabel(value) };
       return obj;
     });
     obj2.value = value;
     obj2.onChange = function onChange(arg0) {
       return dependencyMap(arg0);
     };
-    obj.openLazy(asyncRequireImpl(13895, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
+    obj.openLazy(asyncRequireImpl(13912, dependencyMap.paths), "ConjurePrivateLinkMaxAge", obj2, "stack");
   }, items2);
   const items4 = [first1];
   const callback3 = noop.useCallback(() => {
     const obj2 = { title: null, content: null, actions: null };
     const intl = util.intl;
-    obj2.title = intl.string(_modDef4379.LQawVH);
+    obj2.title = intl.string(_modDef4381.LQawVH);
     const intl2 = util.intl;
-    obj2.content = intl2.string(_modDef4379.xBBqXx);
+    obj2.content = intl2.string(_modDef4381.xBBqXx);
     const obj3 = { children: null };
     const obj4 = { variant: "destructive", text: null, onPress: null };
     const intl3 = util.intl;
-    obj4.text = intl3.string(_modDef4379.oq0hBy);
+    obj4.text = intl3.string(_modDef4381.oq0hBy);
     obj4.onPress = callback1;
     items = [metroImportDefault(AlertModal.AlertActionButton, obj4), ];
     const obj5 = { variant: "secondary", text: null };
@@ -148,55 +148,55 @@ export default function ConjurePrivateLinkSection(project) {
   }, items5);
   let obj = { title: null, description: null, hasIcons: true, children: null };
   let intl = project(1113).intl;
-  obj.title = intl.string(value(4379)["/lZVfj"]);
+  obj.title = intl.string(value(4381)["/lZVfj"]);
   let intl2 = project(1113).intl;
-  obj.description = intl2.string(value(4379).wp7r6t);
+  obj.description = intl2.string(value(4381).wp7r6t);
   let obj2 = { icon: null, label: null, trailing: null, arrow: true, disabled: null, onPress: null };
   const tmp8 = _slicedToArray(noop.useState(false), 2);
-  obj2.icon = callback1(project(6863).TableRowIcon, { IconComponent: project(5977).ClockIcon });
+  obj2.icon = callback1(project(6868).TableRowIcon, { IconComponent: project(5980).ClockIcon });
   let intl3 = project(1113).intl;
-  obj2.label = intl3.string(value(4379).eMlOXz);
+  obj2.label = intl3.string(value(4381).eMlOXz);
   let obj4 = { text: null };
-  let obj3 = { IconComponent: project(5977).ClockIcon };
-  obj4.text = project(13890).conjureShareLinkMaxAgeLabel(value);
-  obj2.trailing = callback1(project(6851).TableRow.TrailingText, obj4);
+  let obj3 = { IconComponent: project(5980).ClockIcon };
+  obj4.text = project(13907).conjureShareLinkMaxAgeLabel(value);
+  obj2.trailing = callback1(project(6856).TableRow.TrailingText, obj4);
   let tmp21 = tmp9;
   if (!tmp9) {
     tmp21 = flag;
   }
   obj2.disabled = tmp21;
   obj2.onPress = callback2;
-  const items6 = [callback1(project(6851).TableRow, obj2), , , ];
+  const items6 = [callback1(project(6856).TableRow, obj2), , , ];
   const obj6 = { icon: null, label: null, disabled: null, onPress: null };
-  let obj5 = project(13890);
-  obj6.icon = callback1(project(6863).TableRowIcon, { IconComponent: project(13896).LinkPlusIcon });
+  let obj5 = project(13907);
+  obj6.icon = callback1(project(6868).TableRowIcon, { IconComponent: project(13913).LinkPlusIcon });
   let intl4 = tmp2(1113).intl;
-  obj6.label = intl4.string(value(4379).wELODD);
+  obj6.label = intl4.string(value(4381).wELODD);
   let tmp22 = tmp9;
   if (!tmp9) {
     tmp22 = flag;
   }
   obj6.disabled = tmp22;
   obj6.onPress = callback;
-  items6[1] = callback1(project(6851).TableRow, obj6);
+  items6[1] = callback1(project(6856).TableRow, obj6);
   let tmp17Result = null;
   if (null != first1) {
     const obj8 = { children: null };
     let obj9 = { icon: null, label: null, subLabel: null, subLabelLineClamp: 1, onPress: null };
-    const obj10 = { IconComponent: tmp2(5964).LinkIcon };
-    obj9.icon = tmp20(tmp2(6863).TableRowIcon, obj10);
+    const obj10 = { IconComponent: tmp2(5967).LinkIcon };
+    obj9.icon = tmp20(tmp2(6868).TableRowIcon, obj10);
     const intl5 = tmp2(1113).intl;
     obj9.label = intl5.string(tmp2(1113).t.WqhZss);
     obj9.subLabel = first1;
     obj9.onPress = callback4;
-    const items7 = [tmp20(tmp2(6851).TableRow, obj9), ];
+    const items7 = [tmp20(tmp2(6856).TableRow, obj9), ];
     const obj11 = { icon: null, label: null, onPress: null };
-    const obj12 = { IconComponent: tmp2(12859).ShareIcon };
-    obj11.icon = tmp20(tmp2(6863).TableRowIcon, obj12);
+    const obj12 = { IconComponent: tmp2(12876).ShareIcon };
+    obj11.icon = tmp20(tmp2(6868).TableRowIcon, obj12);
     const intl6 = tmp2(1113).intl;
     obj11.label = intl6.string(tmp2(1113).t.RDE0Sc);
     obj11.onPress = callback5;
-    items7[1] = tmp20(tmp2(6851).TableRow, obj11);
+    items7[1] = tmp20(tmp2(6856).TableRow, obj11);
     obj8.children = items7;
     tmp17Result = closure_9(closure_8, obj8);
   }
@@ -204,24 +204,24 @@ export default function ConjurePrivateLinkSection(project) {
   let tmp20Result = null;
   if (project.isOwner) {
     const obj13 = { icon: null, variant: "danger", label: null, disabled: null, onPress: null };
-    const obj14 = { IconComponent: tmp2(13893).RefreshIcon, variant: "danger" };
-    obj13.icon = tmp20(tmp2(6863).TableRowIcon, obj14);
+    const obj14 = { IconComponent: tmp2(13910).RefreshIcon, variant: "danger" };
+    obj13.icon = tmp20(tmp2(6868).TableRowIcon, obj14);
     const intl7 = tmp2(1113).intl;
-    obj13.label = intl7.string(tmp19(4379).oq0hBy);
+    obj13.label = intl7.string(tmp19(4381).oq0hBy);
     obj13.disabled = tmp9;
     obj13.onPress = callback3;
-    tmp20Result = tmp20(tmp2(6851).TableRow, obj13);
+    tmp20Result = tmp20(tmp2(6856).TableRow, obj13);
   }
   items6[3] = tmp20Result;
   obj.children = items6;
-  const children = [closure_9(project(6942).TableRowGroup, obj), ];
+  const children = [closure_9(project(6947).TableRowGroup, obj), ];
   let tmp20Result2 = null;
   if (tmp10[0]) {
     const obj15 = { style: tmp.failed, children: null };
     const obj16 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };
     const intl8 = tmp2(1113).intl;
-    obj16.children = intl8.string(tmp19(4379).KIrnzC);
-    obj15.children = tmp20(tmp2(5759).Text, obj16);
+    obj16.children = intl8.string(tmp19(4381).KIrnzC);
+    obj15.children = tmp20(tmp2(5762).Text, obj16);
     tmp20Result2 = tmp20(tmp18, obj15);
   }
   children[1] = tmp20Result2;

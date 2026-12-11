@@ -1,6 +1,6 @@
-// === Module 12001: GuildRoomSeats ===
+// === Module 12014: GuildRoomSeats ===
 
-// Module 12001 (GuildRoomSeats)
+// Module 12014 (GuildRoomSeats)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GuildRoomSeats.tsx");

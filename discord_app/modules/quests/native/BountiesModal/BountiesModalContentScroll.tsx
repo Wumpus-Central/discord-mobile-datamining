@@ -1,29 +1,29 @@
-// === Module 17049: BountiesModalContentScroll ===
+// === Module 17070: BountiesModalContentScroll ===
 
-// Module 17049 (BountiesModalContentScroll)
+// Module 17070 (BountiesModalContentScroll)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import native from "native" /* 5298 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import QuestContent from "QuestContent" /* 6108 */;
-import AdCreativeType from "AdCreativeType" /* 6110 */;
-import timingPresets from "timingPresets" /* 6690 */;
-import QuestActionCreators from "QuestActionCreators" /* 9721 */;
-import AnalyticsActions from "AnalyticsActions" /* 9724 */;
-import QuestDataUtils from "QuestDataUtils" /* 9729 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9735 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9861 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9888 */;
-import shared_ThemeTypes from "shared/ThemeTypes" /* 16654 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17046 */;
-import BountiesScrollVideoItem from "BountiesScrollVideoItem" /* 17057 */;
-import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 17098 */;
+import native from "native" /* 5302 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import QuestContent from "QuestContent" /* 6111 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import timingPresets from "timingPresets" /* 6695 */;
+import QuestActionCreators from "QuestActionCreators" /* 9732 */;
+import AnalyticsActions from "AnalyticsActions" /* 9735 */;
+import QuestDataUtils from "QuestDataUtils" /* 9740 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9872 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9899 */;
+import shared_ThemeTypes from "shared/ThemeTypes" /* 16676 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17067 */;
+import BountiesScrollVideoItem from "BountiesScrollVideoItem" /* 17078 */;
+import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 17119 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import BountyStore from "BountyStore" /* 9720 */;
+import BountyStore from "BountyStore" /* 9731 */;
 
 const _modDef1659 = _mod1659;
 
@@ -921,7 +921,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     let tmp178 = null;
     if (tmp41) {
       const obj13 = { orbAmount: stateFromStores };
-      tmp178 = callback2(tmp5(17097).BountiesScrollRecapFooter, obj13);
+      tmp178 = callback2(tmp5(17118).BountiesScrollRecapFooter, obj13);
     }
     const obj14 = { value: memo3, children: null };
     const obj15 = { style: tmp.root, children: null };
@@ -937,15 +937,15 @@ function BountiesModalContentScrollInner(initialBountyId) {
       obj16.pointerEvents = str;
       const obj17 = {
         adContentId,
-        adCreativeType: tmp5(6110).AdCreativeType.BOUNTY,
-        questContent: tmp5(6108).QuestContent.BOUNTIES_END_INTERSTITIAL,
+        adCreativeType: tmp5(6113).AdCreativeType.BOUNTY,
+        questContent: tmp5(6111).QuestContent.BOUNTIES_END_INTERSTITIAL,
         overrideVisibility: first2,
         sourceQuestContent,
         children() {
               return closure_2_17(BountiesScrollRecapPage.BountiesScrollRecapPage, { orbAmount, onClose, style: { flex: 1 } });
             }
       };
-      obj16.children = tmp179(tmp5(14575).QuestContentImpressionTrackerNative, obj17);
+      obj16.children = tmp179(tmp5(14592).QuestContentImpressionTrackerNative, obj17);
       tmp179Result = tmp179(tmp2(1659).View, obj16);
     }
     const items70 = [tmp179Result, , , , , ];
@@ -971,13 +971,13 @@ function BountiesModalContentScrollInner(initialBountyId) {
       scrollEnabled: !tmp17,
       contentContainerStyle: memo9
     };
-    obj18.children = callback2(tmp5(7621).AnimatedFlashList, obj19);
+    obj18.children = callback2(tmp5(7626).AnimatedFlashList, obj19);
     items70[1] = callback2(tmp2(1659).View, obj18);
     let tmp179Result4 = null;
     if (null != tmp16) {
       const obj20 = { metadata: tmp16.metadata, sheetHeight: memo2, revealProgress: sharedValue, onDismiss: callback2, onInstallPress: null, onOverlaySurfaceClick: null, onCarouselScroll: null };
       ({ onInstallPress: obj32.onInstallPress, onOverlaySurfaceClick: obj32.onOverlaySurfaceClick, onCarouselScroll: obj32.onCarouselScroll } = tmp16);
-      tmp179Result4 = tmp179(tmp2(17102), obj20);
+      tmp179Result4 = tmp179(tmp2(17123), obj20);
     }
     items70[2] = tmp179Result4;
     let tmp179Result5 = null;
@@ -988,7 +988,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
         const items71 = [memo13, animatedStyle4];
         obj21.style = items71;
         const obj22 = { colors: first1, style: absoluteFill.absoluteFill };
-        obj21.children = tmp179(tmp2(5786), obj22);
+        obj21.children = tmp179(tmp2(5789), obj22);
         tmp179Result5 = tmp179(tmp2(1659).View, obj21);
       }
     }
@@ -1004,27 +1004,27 @@ function BountiesModalContentScrollInner(initialBountyId) {
     let tmp179Result6 = null;
     if (tmp38) {
       const obj24 = { onPress: callback5 };
-      tmp179Result6 = tmp179(tmp2(17103), obj24);
+      tmp179Result6 = tmp179(tmp2(17124), obj24);
     }
     obj23.children = tmp179Result6;
     items70[4] = callback2(tmp2(1659).View, obj23);
     const obj25 = { visible: tmp41, onContentLayout: callback, zIndex: height3, opacityStyle: animatedStyle3, children: tmp178 };
-    items70[5] = callback2(tmp2(17051), obj25);
+    items70[5] = callback2(tmp2(17072), obj25);
     obj15.children = items70;
     obj14.children = hasRecurringSwipeUpNux(questHomeBounties, obj15);
-    return callback2(tmp5(17060).BountyVideoEndAppStoreProvider, obj14);
+    return callback2(tmp5(17081).BountyVideoEndAppStoreProvider, obj14);
   }
   const tmp5Result22 = require("module_1659");
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const QuestConstants = fn(6103);
+const QuestConstants = fn(6106);
 ({ BOUNTY_ORB_AMOUNT: closure_8, DEFAULT_PLACEHOLDER_ENTRYPOINT_BOUNTY_ID: closure_9 } = QuestConstants);
-const BountiesModalConstants = fn(17050);
+const BountiesModalConstants = fn(17071);
 ({ getBountyVideoEndAppStoreSheetHeight: closure_10, getBountyVideoEndPeekClipHeight: closure_11, getBountyVideoEndPeekScale: closure_12, getBountyVideoEndPeekTargetScale: map1 } = BountiesModalConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, ComponentActions: closure_15 } = Constants);
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 const PlatformUtils = fn(1361);
@@ -1043,7 +1043,7 @@ function isScrollEventInBounds(contentOffset) {
 }
 isScrollEventInBounds.__workletHash = 3579964422615;
 isScrollEventInBounds.__initData = tmp7;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_30 = createStyles.createStyles(() => {
   const obj = { root: { flex: 1 }, recapPage: { position: "absolute", zIndex }, listWrapper: { position: "absolute", zIndex: zIndex2, overflow: "hidden" }, closeButton: { position: "absolute", zIndex: zIndex4 }, peekGradient: { position: "absolute", zIndex: zIndex3 } };
   return obj;

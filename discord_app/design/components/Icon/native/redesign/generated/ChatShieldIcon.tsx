@@ -1,9 +1,9 @@
-// === Module 19431: ChatShieldIcon ===
+// === Module 19461: ChatShieldIcon ===
 
-// Module 19431 (ChatShieldIcon)
+// Module 19461 (ChatShieldIcon)
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage from "BaseIconImage" /* 5954 */;
-import _mod19432 from "module_19432" /* 19432 */;
+import BaseIconImage from "BaseIconImage" /* 5957 */;
+import _mod19462 from "module_19462" /* 19462 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ChatShieldIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19432, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19462, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

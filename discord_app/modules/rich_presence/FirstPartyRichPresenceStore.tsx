@@ -1,11 +1,11 @@
-// === Module 7799: FirstPartyRichPresenceStore ===
+// === Module 7804: FirstPartyRichPresenceStore ===
 
-// Module 7799 (FirstPartyRichPresenceStore)
+// Module 7804 (FirstPartyRichPresenceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import StageChannelSelfRichPresenceStoreDefault from "StageChannelSelfRichPresenceStore" /* 15175 */;
-import ConjureRichPresenceStore from "ConjureRichPresenceStore" /* 7800 */;
+import StageChannelSelfRichPresenceStoreDefault from "StageChannelSelfRichPresenceStore" /* 15190 */;
+import ConjureRichPresenceStore from "ConjureRichPresenceStore" /* 7805 */;
 
 function updateActivities() {
   items = [];

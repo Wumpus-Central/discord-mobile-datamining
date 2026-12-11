@@ -1,11 +1,11 @@
-// === Module 15605: ConjureOverlayWidgetsStore ===
+// === Module 15622: ConjureOverlayWidgetsStore ===
 
-// Module 15605 (ConjureOverlayWidgetsStore)
+// Module 15622 (ConjureOverlayWidgetsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureOverlayApps from "conjureOverlayApps" /* 15612 */;
-import LayoutStore from "LayoutStore" /* 15606 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import conjureOverlayApps from "conjureOverlayApps" /* 15629 */;
+import LayoutStore from "LayoutStore" /* 15623 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 
 require = fn;
 function syncProjects() {
@@ -79,7 +79,7 @@ function markServerListStale(guildId) {
   const arraySpreadResult = HermesBuiltin.arraySpread(closure_9, 0);
 }
 const OverlayWidgets = fn(1071).OverlayWidgets;
-const OVERLAY_V3_LAYOUT_ID = fn(15609).OVERLAY_V3_LAYOUT_ID;
+const OVERLAY_V3_LAYOUT_ID = fn(15626).OVERLAY_V3_LAYOUT_ID;
 let items = [];
 let closure_7 = items;
 let closure_8 = items;

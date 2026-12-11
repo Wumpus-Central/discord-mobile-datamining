@@ -1,8 +1,8 @@
-// === Module 16492: useTrackNavigatorScreenImpression ===
+// === Module 16510: useTrackNavigatorScreenImpression ===
 
-// Module 16492 (useTrackNavigatorScreenImpression)
+// Module 16510 (useTrackNavigatorScreenImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5766 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_analytics/native/useTrackNavigatorScreenImpression.tsx");

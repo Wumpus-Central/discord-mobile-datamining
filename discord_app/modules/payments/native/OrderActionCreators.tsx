@@ -1,6 +1,6 @@
-// === Module 6033: OrderActionCreators ===
+// === Module 6036: OrderActionCreators ===
 
-// Module 6033 (OrderActionCreators)
+// Module 6036 (OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -27,7 +27,7 @@ let closure_8 = async function _getOrders(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -148,7 +148,7 @@ function createOrder() {
 let closure_10 = async function _createOrder() {
   closure_3 = tmp3;
   ({ orderLineItems: closure_130_0, paymentGateway: closure_130_1, recipientUserId: closure_130_2, isGift: closure_130_3, giftInfo: closure_130_4, subscriptionFacet: closure_130_5, externalGatewayFacet: closure_130_6, countryCode: closure_130_7 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   closure_131_1(closure_131_2[6]).dispatch({ type: "ORDER_CREATE_START" });
   if (closure_130_3) {
     closure_130_8 = { recipient_id: closure_130_2 };
@@ -242,7 +242,7 @@ let closure_10 = async function _createOrder() {
 let closure_12 = async function _getOrCreateOrder(arg0) {
   closure_1 = tmp2;
   ({ skuId: closure_129_0, paymentGateway: closure_129_1, recipientUserId: closure_129_2, purchaseType: closure_129_3, isGift: closure_129_4, giftInfo: closure_129_5, createdAfter: closure_129_6, subscriptionPlanId: closure_129_7, externalGatewayFacet: closure_129_8, countryCode: closure_129_9 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   await closure_130_7({ isGift: closure_129_4, status: closure_130_4.DRAFT, skuId: closure_129_0, createdAfter: closure_129_6, recipientUserId: closure_129_2, paymentGateway: closure_129_1 });
   if (2 === tmp5) {
     if (arg0 === 1) {
@@ -328,7 +328,7 @@ let closure_12 = async function _getOrCreateOrder(arg0) {
 let closure_13 = async function _patchOrderLineItem() {
   closure_2 = tmp3;
   ({ orderId: closure_129_0, orderLineItemId: closure_129_1, subscriptionPlanId: closure_129_2, expectedRevision: closure_129_3 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   closure_130_1(closure_130_2[6]).dispatch({ type: "ORDER_UPDATE_START" });
   closure_129_4 = { expected_revision: closure_129_3, subscription_plan_id: closure_129_2 };
   const HTTP = closure_130_0(closure_130_2[4]).HTTP;
@@ -347,7 +347,7 @@ let closure_13 = async function _patchOrderLineItem() {
 let closure_14 = async function _patchOrder() {
   closure_2 = tmp3;
   ({ orderId: closure_129_0, expectedRevision: closure_129_1, orderLineItems: closure_129_2, subscriptionFacet: closure_129_3, externalGatewayFacet: closure_129_4 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   closure_130_1(closure_130_2[6]).dispatch({ type: "ORDER_UPDATE_START" });
   closure_129_5 = { expected_revision: closure_129_1 };
   if (null != closure_129_2) {
@@ -375,7 +375,7 @@ let closure_14 = async function _patchOrder() {
 let closure_15 = async function _updateOrder() {
   closure_2 = tmp3;
   ({ orderId: closure_129_0, giftInfo: closure_129_1, expectedRevision: closure_129_2 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   closure_130_1(closure_130_2[6]).dispatch({ type: "ORDER_UPDATE_START" });
   closure_129_3 = { expected_revision: closure_129_2 };
   if (null != closure_129_1) {
@@ -439,7 +439,7 @@ let closure_17 = async function _markOrderAsSigningInProgress(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -471,7 +471,7 @@ let closure_17 = async function _markOrderAsSigningInProgress(arg0) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } else {
               try {
@@ -583,7 +583,7 @@ let closure_17 = async function _markOrderAsSigningInProgress(arg0) {
                     c4 = 0;
                     c11 = null;
                     logger = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else if (arg0 === 1) {
                   logger = 3;
@@ -642,7 +642,7 @@ let closure_17 = async function _markOrderAsSigningInProgress(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp9) {
       c1 = tmp;
@@ -664,7 +664,7 @@ let closure_19 = async function _cancelOrderSigning() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -698,7 +698,7 @@ let closure_19 = async function _cancelOrderSigning() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -851,7 +851,7 @@ let closure_19 = async function _cancelOrderSigning() {
     }
   })();
 };
-const OrderStatus = fn(5985).OrderStatus;
+const OrderStatus = fn(5988).OrderStatus;
 const Endpoints = fn(1071).Endpoints;
 const tmp2 = new LoggerDefault("OrderActionCreators");
 let closure_6 = tmp2;

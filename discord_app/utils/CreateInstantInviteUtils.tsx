@@ -1,9 +1,9 @@
-// === Module 20915: CreateInstantInviteUtils ===
+// === Module 20946: CreateInstantInviteUtils ===
 
-// Module 20915 (CreateInstantInviteUtils)
+// Module 20946 (CreateInstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5168 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5172 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 let GuildChannelStore = GuildChannelStore_mod;

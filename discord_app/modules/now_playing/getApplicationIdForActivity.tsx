@@ -1,13 +1,13 @@
-// === Module 15692: getApplicationIdForActivity ===
+// === Module 15709: getApplicationIdForActivity ===
 
-// Module 15692 (getApplicationIdForActivity)
+// Module 15709 (getApplicationIdForActivity)
 import Constants from "Constants" /* 2150 */;
-import isStreamingDefault from "isStreaming" /* 8887 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10630 */;
-import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 14922 */;
-import TwitchApplicationRecord from "TwitchApplicationRecord" /* 15693 */;
-import XboxApplicationRecord from "XboxApplicationRecord" /* 15694 */;
-import isOnXboxDefault from "isOnXbox" /* 15695 */;
+import isStreamingDefault from "isStreaming" /* 8898 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10639 */;
+import SpotifyApplicationRecord from "SpotifyApplicationRecord" /* 14939 */;
+import TwitchApplicationRecord from "TwitchApplicationRecord" /* 15710 */;
+import XboxApplicationRecord from "XboxApplicationRecord" /* 15711 */;
+import isOnXboxDefault from "isOnXbox" /* 15712 */;
 import size from "module_2" /* 2 */;
 
 const SpotifyApplication = SpotifyApplicationRecord.SpotifyApplication;

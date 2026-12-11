@@ -1,15 +1,15 @@
-// === Module 20051: VoicePanelHeaderUserState ===
+// === Module 20082: VoicePanelHeaderUserState ===
 
-// Module 20051 (VoicePanelHeaderUserState)
+// Module 20082 (VoicePanelHeaderUserState)
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6705 */;
-import native from "native" /* 9152 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 9303 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
-import useStableParticipant from "useStableParticipant" /* 20050 */;
-import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20052 */;
+import NativeViewDefault from "NativeView" /* 6710 */;
+import native from "native" /* 9163 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 9314 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
+import useStableParticipant from "useStableParticipant" /* 20081 */;
+import useVoicePanelCardUserStateIcons from "useVoicePanelCardUserStateIcons" /* 20083 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
 import module_1659 from "module_1659" /* 1659 */;
 
 const require = globalThis.__r;
@@ -67,9 +67,9 @@ function useVoicePanelHeaderUserStateIcons(participant, guildId, userIcons) {
   const tmp4Result = tmp4(type, id, guildId);
 }
 const jsx = fn(21).jsx;
-let closure_6 = module_1659.createAnimatedComponent(fn(9152).BackgroundBlurView);
+let closure_6 = module_1659.createAnimatedComponent(fn(9163).BackgroundBlurView);
 let closure_7 = { duration: 100 };
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { container: null, iconContainer: null, floatingIconWrapper: null, floatingIcon: null, leftMargin: null };
 const rect = { position: "absolute", top: 0, left: 0, borderRadius: nativeDefault.radii.round, padding: 6 };
 obj.container = rect;

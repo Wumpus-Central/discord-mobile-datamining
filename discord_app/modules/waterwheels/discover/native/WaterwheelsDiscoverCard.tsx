@@ -1,29 +1,30 @@
-// === Module 18539: WaterwheelsDiscoverCard ===
+// === Module 18560: WaterwheelsDiscoverCard ===
 
-// Module 18539 (WaterwheelsDiscoverCard)
+// Module 18560 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import ImageProxyUtils from "ImageProxyUtils" /* 2163 */;
-import _modDef2687 from "module_2687" /* 2687 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5101 */;
-import useToken from "useToken" /* 5750 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import LinearGradientDefault from "LinearGradient" /* 5786 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5797 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import _mod7621 from "module_7621" /* 7621 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8985 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9378 */;
-import ServerIcon from "ServerIcon" /* 10782 */;
-import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18541 */;
-import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18542 */;
+import _modDef2689 from "module_2689" /* 2689 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
+import useToken from "useToken" /* 5753 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import _mod7626 from "module_7626" /* 7626 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8996 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9389 */;
+import ServerIcon from "ServerIcon" /* 10791 */;
+import selectDiscoverServerAction from "selectDiscoverServerAction" /* 18562 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 18563 */;
+import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 18564 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5271 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import GuildStore from "GuildStore" /* 5113 */;
 
 const require = globalThis.__r;
 
@@ -123,8 +124,9 @@ function ServerRowCard(onAction) {
   [tmp10, c2] = noop.useState(0);
   const tmp9 = _slicedToArray(noop.useState(0), 2);
   items = [server.guildId];
-  const tmp13 = _slicedToArray(_mod7621.useRecyclingState(3, items), 2);
+  const tmp13 = _slicedToArray(_mod7626.useRecyclingState(3, items), 2);
   closure_3 = tmp14;
+  const discoverShortWindow = DiscoverShortWindowLayout.useDiscoverShortWindow();
   const scaledTextLineHeight = useScaledTextLineHeight.useScaledTextLineHeight("body-sm/normal");
   const scaledTextLineHeight1 = useScaledTextLineHeight.useScaledTextLineHeight("body-xs/medium");
   const token = useToken.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
@@ -132,34 +134,47 @@ function ServerRowCard(onAction) {
   if (str == null) {
     str = "";
   }
-  const tmp19 = str.trim().length > 0;
+  const tmp20 = str.trim().length > 0;
   let num = 0;
-  if (tmp19) {
+  if (tmp20) {
     num = tmp13[0];
   }
   let num2 = 140;
-  const sum = nativeDefault.space.PX_192 + (scaledTextLineHeight - 18) * num + scaledTextLineHeight1;
-  if (1 === num) {
-    num2 = c14;
+  if (num <= 1) {
+    num2 = DiscoverShortWindowLayout.SERVER_IMAGE_HEIGHT;
   }
-  const diff = sum - 16;
+  let DISCOVER_SHORT_WINDOW_ART_HEIGHT = num2;
+  if (discoverShortWindow) {
+    DISCOVER_SHORT_WINDOW_ART_HEIGHT = DiscoverShortWindowLayout.DISCOVER_SHORT_WINDOW_ART_HEIGHT;
+  }
+  const diff = nativeDefault.space.PX_192 + (scaledTextLineHeight - 18) * num + scaledTextLineHeight1 - 16;
   let tmp23 = items[Math.max(Math, 0, num - 1)];
+  let sum = DISCOVER_SHORT_WINDOW_ART_HEIGHT;
   if (0 === num) {
-    const sum1 = c14 + scaledTextLineHeight;
-    const _Math2 = Math;
-    const sum2 = c14 * tmp22[0][2] + scaledTextLineHeight;
+    sum = DISCOVER_SHORT_WINDOW_ART_HEIGHT + scaledTextLineHeight;
+    const sum1 = num2 + scaledTextLineHeight;
+    let _Math = Math;
+    const sum2 = num2 * tmp22[0][2] + scaledTextLineHeight;
     const diff1 = diff - nativeDefault.space.PX_12 - scaledTextLineHeight1;
     const bound = Math.min(sum2, diff1 - nativeDefault.space.PX_8);
-    const items1 = [(c14 * tmp22[0][0] + scaledTextLineHeight) / sum1, , ];
-    const _Math3 = Math;
-    items1[1] = Math.min(c14 * tmp22[0][1] + scaledTextLineHeight, bound) / sum1;
+    const items1 = [(num2 * tmp22[0][0] + scaledTextLineHeight) / sum1, , ];
+    const _Math2 = Math;
+    items1[1] = Math.min(num2 * tmp22[0][1] + scaledTextLineHeight, bound) / sum1;
     items1[2] = bound / sum1;
     tmp23 = items1;
-    num2 = sum1;
   }
-  let roundToNearestPixelResult = num2;
-  if (tmp11Result.isAndroid()) {
-    roundToNearestPixelResult = PixelRatio.roundToNearestPixel(num2);
+  let result1 = tmp23;
+  if (discoverShortWindow) {
+    let sum3 = num2;
+    if (tmp24) {
+      sum3 = num2 + scaledTextLineHeight;
+    }
+    result1 = DiscoverShortWindowLayout.anchorGradientStopsToBottom(tmp23, sum3, sum);
+    const tmp11Result = DiscoverShortWindowLayout;
+  }
+  let roundToNearestPixelResult = sum;
+  if (tmp11Result4.isAndroid()) {
+    roundToNearestPixelResult = PixelRatio.roundToNearestPixel(sum);
   }
   const items2 = [tmp13[1]];
   let sizedImageAssetURL = null;
@@ -169,25 +184,31 @@ function ServerRowCard(onAction) {
       closure_3(Math.min(3, nativeEvent.nativeEvent.lines.length));
     }
   }, items2);
+  if (null != server.iconUrl) {
+    const obj10 = { size: PX_40 };
+    sizedImageAssetURL = ImageProxyUtils.getSizedImageAssetURL(server.iconUrl, obj10);
+    const tmp11Result5 = ImageProxyUtils;
+  }
+  let sizedImageAssetURL1 = null;
   if (null != server.bannerUrl) {
-    sizedImageAssetURL = null;
+    sizedImageAssetURL1 = null;
     if (tmp10 > 0) {
-      const obj9 = { size: null };
-      let _Math = Math;
-      obj9.size = Math.min(tmp10, MAX_ART_REQUEST_WIDTH);
-      sizedImageAssetURL = ImageProxyUtils.getSizedImageAssetURL(server.bannerUrl, obj9);
-      const tmp11Result2 = ImageProxyUtils;
+      const obj11 = { size: null };
+      const _Math3 = Math;
+      obj11.size = Math.min(tmp10, MAX_ART_REQUEST_WIDTH);
+      sizedImageAssetURL1 = ImageProxyUtils.getSizedImageAssetURL(server.bannerUrl, obj11);
+      const tmp11Result6 = ImageProxyUtils;
     }
   }
   const items3 = [, , , ];
-  ({ name: arr3[0], description: arr3[1] } = server);
+  ({ name: arr4[0], description: arr4[1] } = server);
   let formatToPlainStringResult = null;
   if (Number.isFinite(server.online)) {
     formatToPlainStringResult = null;
     if (server.online >= 0) {
       const intl = util.intl;
-      const obj10 = { membersOnline: server.online };
-      formatToPlainStringResult = intl.formatToPlainString(util.t["LC+S+m"], obj10);
+      const obj12 = { membersOnline: server.online };
+      formatToPlainStringResult = intl.formatToPlainString(util.t["LC+S+m"], obj12);
     }
   }
   items3[2] = formatToPlainStringResult;
@@ -196,8 +217,8 @@ function ServerRowCard(onAction) {
     formatToPlainStringResult1 = null;
     if (server.members >= 0) {
       const intl2 = util.intl;
-      const obj11 = { count: server.members };
-      formatToPlainStringResult1 = intl2.formatToPlainString(util.t.zRl6XR, obj11);
+      const obj13 = { count: server.members };
+      formatToPlainStringResult1 = intl2.formatToPlainString(util.t.zRl6XR, obj13);
     }
   }
   items3[3] = formatToPlainStringResult1;
@@ -208,130 +229,130 @@ function ServerRowCard(onAction) {
     }
     return tmp;
   });
-  const obj12 = { style: tmp.row, children: null };
-  const obj13 = { style: tmp.header, children: null };
-  const obj14 = { style: tmp.identity, accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, onPress: null, children: null };
+  const obj14 = { style: tmp.row, children: null };
+  const obj15 = { style: tmp.header, children: null };
+  const obj16 = { style: tmp.identity, accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, onPress: null, children: null };
   const items4 = [server.name, ];
   const joined = found.join(", ");
   const intl3 = util.intl;
-  items4[1] = intl3.string(_modDef2687.xDj1c6);
-  obj14.accessibilityLabel = items4.join(", ");
+  items4[1] = intl3.string(_modDef2689.xDj1c6);
+  obj16.accessibilityLabel = items4.join(", ");
   const intl4 = util.intl;
-  obj14.accessibilityHint = intl4.string(_modDef2687.nkweXX);
-  obj14.onPress = function onPress() {
+  obj16.accessibilityHint = intl4.string(_modDef2689.nkweXX);
+  obj16.onPress = function onPress() {
     return onProfileOpen(server);
   };
-  if (null != server.iconUrl) {
-    const obj15 = { accessible: false, source: null, style: null };
-    const obj16 = { uri: server.iconUrl };
-    obj15.source = obj16;
+  if (null != sizedImageAssetURL) {
+    const obj17 = { accessible: false, source: null, style: null };
+    const obj18 = { uri: sizedImageAssetURL };
+    obj17.source = obj18;
     const items5 = [, ];
-    ({ icon: arr6[0], serverIcon: arr6[1] } = tmp);
-    obj15.style = items5;
-    let tmp36 = application_id(FastImageDefault, obj15);
-    let tmp35 = application_id;
+    ({ icon: arr7[0], serverIcon: arr7[1] } = tmp);
+    obj17.style = items5;
+    let tmp46 = application_id(FastImageDefault, obj17);
+    let tmp45 = application_id;
   } else {
-    tmp35 = application_id;
-    const obj17 = { style: null };
+    tmp45 = application_id;
+    const obj19 = { style: null };
     const items6 = [, ];
-    ({ icon: arr5[0], serverIcon: arr5[1] } = tmp);
-    obj17.style = items6;
-    tmp36 = application_id(metroImportDefault, obj17);
+    ({ icon: arr6[0], serverIcon: arr6[1] } = tmp);
+    obj19.style = items6;
+    tmp46 = application_id(metroImportDefault, obj19);
   }
-  const items7 = [tmp36, ];
-  const obj18 = { style: tmp.identityCopy, children: null };
-  const obj19 = { style: tmp.title, children: null };
-  const items8 = [tmp35(Text_Text.Text, { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: server.name }), ];
-  let tmp35Result = null;
+  const items7 = [tmp46, ];
+  const obj20 = { style: tmp.identityCopy, children: null };
+  const obj21 = { style: tmp.title, children: null };
+  const items8 = [tmp45(Text_Text.Text, { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: server.name }), ];
+  let tmp45Result = null;
   if (null != result) {
-    const obj21 = { guild: result, style: tmp.badge };
-    tmp35Result = tmp35(GuildBadgeV2Default, obj21);
+    const obj23 = { guild: result, style: tmp.badge };
+    tmp45Result = tmp45(GuildBadgeV2Default, obj23);
   }
-  items8[1] = tmp35Result;
-  obj19.children = items8;
-  const items9 = [state(metroImportDefault, obj19), ];
-  const obj22 = { style: tmp.subtitle, children: null };
-  const obj20 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: server.name };
-  tmp11Result = PlatformUtils;
-  const items10 = [tmp35(ServerIcon.ServerIcon, { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false }), ];
-  const obj24 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: null };
+  items8[1] = tmp45Result;
+  obj21.children = items8;
+  const items9 = [state(metroImportDefault, obj21), ];
+  const obj24 = { style: tmp.subtitle, children: null };
+  const obj22 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, style: tmp.name, children: server.name };
+  tmp11Result4 = PlatformUtils;
+  const items10 = [tmp45(ServerIcon.ServerIcon, { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false }), ];
+  const obj26 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: null };
   const intl5 = util.intl;
-  obj24.children = intl5.string(_modDef2687.xDj1c6);
-  items10[1] = tmp35(Text_Text.Text, obj24);
-  obj22.children = items10;
-  items9[1] = state(metroImportDefault, obj22);
-  obj18.children = items9;
-  items7[1] = state(metroImportDefault, obj18);
-  obj14.children = items7;
-  const items11 = [state(timestampProducer, obj14), tmp35(ServerActionButton, { server, onAction: onAction.onAction })];
-  obj13.children = items11;
-  const items12 = [state(metroImportDefault, obj13), ];
-  const obj25 = { style: tmp.shadow, children: null };
+  obj26.children = intl5.string(_modDef2689.xDj1c6);
+  items10[1] = tmp45(Text_Text.Text, obj26);
+  obj24.children = items10;
+  items9[1] = state(metroImportDefault, obj24);
+  obj20.children = items9;
+  items7[1] = state(metroImportDefault, obj20);
+  obj16.children = items7;
+  const items11 = [state(timestampProducer, obj16), tmp45(ServerActionButton, { server, onAction: onAction.onAction })];
+  obj15.children = items11;
+  const items12 = [state(metroImportDefault, obj15), ];
+  const obj27 = { style: tmp.shadow, children: null };
   const items13 = [tmp.card, ];
-  let tmp39 = null != server.bannerUrl;
-  if (tmp39) {
-    const obj26 = { height: diff };
-    tmp39 = obj26;
+  let tmp49 = null != server.bannerUrl;
+  if (tmp49) {
+    const obj28 = { height: diff - (num2 - DISCOVER_SHORT_WINDOW_ART_HEIGHT) };
+    tmp49 = obj28;
   }
-  const obj27 = { style: items13, accessibilityRole: "button", accessibilityLabel: joined, accessibilityHint: null, onPress: null, onLayout: null, children: null };
-  items13[1] = tmp39;
+  const obj29 = { style: items13, accessibilityRole: "button", accessibilityLabel: joined, accessibilityHint: null, onPress: null, onLayout: null, children: null };
+  items13[1] = tmp49;
   const intl6 = util.intl;
-  obj27.accessibilityHint = intl6.string(_modDef2687.nkweXX);
-  obj27.onPress = function onPress() {
+  obj29.accessibilityHint = intl6.string(_modDef2689.nkweXX);
+  obj29.onPress = function onPress() {
     return onProfileOpen(server);
   };
-  obj27.onLayout = function onLayout(nativeEvent) {
+  obj29.onLayout = function onLayout(nativeEvent) {
     return _undefined(nativeEvent.nativeEvent.layout.width);
   };
-  let tmp32Result = null;
+  let tmp42Result = null;
   if (null != server.bannerUrl) {
-    const obj28 = { style: null, children: null };
+    const obj30 = { style: null, children: null };
     const items14 = [tmp.serverBanner, ];
-    const obj29 = { height: roundToNearestPixelResult };
-    items14[1] = obj29;
-    obj28.style = items14;
-    let tmp35Result3 = null;
-    if (null != sizedImageAssetURL) {
-      const obj30 = { accessible: false, source: null, style: null, resizeMode: "cover" };
-      const obj31 = { uri: sizedImageAssetURL };
-      obj30.source = obj31;
-      obj30.style = tmp.bannerImage;
-      tmp35Result3 = tmp35(FastImageDefault, obj30);
+    const obj31 = { height: roundToNearestPixelResult };
+    items14[1] = obj31;
+    obj30.style = items14;
+    let tmp45Result3 = null;
+    if (null != sizedImageAssetURL1) {
+      const obj32 = { accessible: false, source: null, style: null, resizeMode: "cover" };
+      const obj33 = { uri: sizedImageAssetURL1 };
+      obj32.source = obj33;
+      obj32.style = tmp.bannerImage;
+      tmp45Result3 = tmp45(FastImageDefault, obj32);
     }
-    const items15 = [tmp35Result3, ];
-    const obj32 = { pointerEvents: "none", colors: null, locations: null, style: null };
-    const tmp17Result = LinearGradientDefault;
-    const obj36 = _modDef671(token);
+    const items15 = [tmp45Result3, ];
+    const obj34 = { pointerEvents: "none", colors: null, locations: null, style: null };
+    const tmp18Result = LinearGradientDefault;
+    const obj40 = _modDef671(token);
     const items16 = [_modDef671(token).alpha(0).hex(), , ];
     const alphaResult = _modDef671(token).alpha(0);
-    const obj38 = _modDef671(token);
+    const obj42 = _modDef671(token);
     items16[1] = _modDef671(token).alpha(0.9).hex();
     items16[2] = token;
-    obj32.colors = items16;
-    obj32.locations = tmp23;
-    obj32.style = tmp.image;
-    items15[1] = tmp35(tmp17Result, obj32);
-    obj28.children = items15;
-    tmp32Result = state(metroImportDefault, obj28);
+    obj34.colors = items16;
+    obj34.locations = result1;
+    obj34.style = tmp.image;
+    items15[1] = tmp45(tmp18Result, obj34);
+    obj30.children = items15;
+    tmp42Result = state(metroImportDefault, obj30);
     const alphaResult1 = _modDef671(token).alpha(0.9);
   }
-  const items17 = [tmp32Result, ];
+  const items17 = [tmp42Result, ];
   const items18 = [tmp.body, ];
-  const obj33 = { style: items18, children: null };
+  const obj35 = { style: items18, children: null };
   items18[1] = null != server.bannerUrl ? tmp.serverBody : tmp.serverBodyWithoutBanner;
-  let tmp35Result4 = null;
-  if (tmp19) {
-    const obj34 = { variant: "body-sm/normal", color: "text-default", lineClamp: 3, onTextLayout: callback, children: server.description };
-    tmp35Result4 = tmp35(Text_Text.Text, obj34);
+  let tmp45Result4 = null;
+  if (tmp20) {
+    const obj36 = { variant: "body-sm/normal", color: "text-default", lineClamp: 3, onTextLayout: callback, children: server.description };
+    tmp45Result4 = tmp45(Text_Text.Text, obj36);
   }
-  const items19 = [tmp35Result4, tmp35(DiscoverServerCountsDefault, { members: server.members, online: server.online })];
-  obj33.children = items19;
-  items17[1] = state(metroImportDefault, obj33);
-  obj27.children = items17;
-  obj25.children = state(timestampProducer, obj27);
-  items12[1] = tmp35(metroImportDefault, obj25);
-  obj12.children = items12;
-  return state(metroImportDefault, obj12);
+  const items19 = [tmp45Result4, tmp45(DiscoverServerCountsDefault, { members: server.members, online: server.online })];
+  obj35.children = items19;
+  items17[1] = state(metroImportDefault, obj35);
+  obj29.children = items17;
+  obj27.children = state(timestampProducer, obj29);
+  items12[1] = tmp45(metroImportDefault, obj27);
+  obj14.children = items12;
+  return state(metroImportDefault, obj14);
 }
 function WaterwheelsDiscoverCardContent(entry) {
   entry = entry.entry;
@@ -355,14 +376,14 @@ function WaterwheelsDiscoverCardContent(entry) {
           return dependencyMap(entry, arg0);
         }
     };
-    return closure_12(onAction(18543), obj2);
+    return closure_12(onAction(18565), obj2);
   } else if ("server_row" === type) {
     const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_12(ServerRowCard, obj3);
   } else if ("post" === type) {
     if ("connection" === card.type) {
       const actions = card.actions;
-      value = actions.find((type) => type.type === entry(8985).WaterwheelsActionType.OPEN_CONNECTION);
+      value = actions.find((type) => type.type === entry(8996).WaterwheelsActionType.OPEN_CONNECTION);
       const obj4 = { style: null, children: null };
       const items2 = [, ];
       ({ row: arr4[0], connectionRow: arr4[1] } = tmp);
@@ -376,7 +397,7 @@ function WaterwheelsDiscoverCardContent(entry) {
               return onConnectionOpen(entry, provider);
             }
       };
-      obj4.children = closure_12(onAction(18549), obj5);
+      obj4.children = closure_12(onAction(18571), obj5);
       return closure_12(closure_7, obj4);
     } else {
       const obj = { style: tmp.row, children: null };
@@ -388,7 +409,7 @@ function WaterwheelsDiscoverCardContent(entry) {
               return callback(arg0, "button");
             }
       };
-      obj.children = closure_12(onAction(18527), obj6);
+      obj.children = closure_12(onAction(18548), obj6);
       return closure_12(closure_7, obj);
     }
   } else if ("carousel" === type) {
@@ -398,14 +419,13 @@ function WaterwheelsDiscoverCardContent(entry) {
 get_ActivityIndicator = fn(17);
 const PixelRatio = get_ActivityIndicator.PixelRatio;
 ({ Platform, Pressable: closure_6, StyleSheet, View: metroImportDefault } = get_ActivityIndicator);
-const MAX_ART_REQUEST_WIDTH = fn(18540).MAX_ART_REQUEST_WIDTH;
+const MAX_ART_REQUEST_WIDTH = fn(18561).MAX_ART_REQUEST_WIDTH;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
-let c14 = 148;
 let items = [[0.23889, 0.86687, 0.98649], [0.23889, 0.83322, 0.94643], [0.23889, 0.70422, 0.79286]];
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { shadow: null, row: null, header: null, identity: null, identityCopy: null, subtitle: null, subtitleIcon: null, title: null, name: null, icon: null, badge: null, card: null, image: null, bannerImage: null, body: null, serverIcon: null, serverBanner: null, serverBody: null, serverBodyWithoutBanner: null, connectionRow: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 obj2.shadow = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -466,6 +486,6 @@ export default function WaterwheelsDiscoverCard(entry) {
   obj.resetKeys = items;
   const merged = Object.assign(entry);
   obj.children = closure_12(WaterwheelsDiscoverCardContent, {});
-  return closure_12(require("module_12122").ErrorBoundary, obj);
+  return closure_12(require("module_12135").ErrorBoundary, obj);
 };
 export { ServerActionButton };

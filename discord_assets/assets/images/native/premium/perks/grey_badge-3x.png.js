@@ -1,6 +1,6 @@
-// === Module 10379: ? ===
+// === Module 10388: ? ===
 
-// Module 10379
+// Module 10388
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/grey_badge-3x.png.js");

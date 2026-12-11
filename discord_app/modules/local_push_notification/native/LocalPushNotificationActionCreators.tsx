@@ -1,12 +1,12 @@
-// === Module 21025: LocalPushNotificationActionCreators ===
+// === Module 21056: LocalPushNotificationActionCreators ===
 
-// Module 21025 (LocalPushNotificationActionCreators)
+// Module 21056 (LocalPushNotificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6631 */;
-import Constants2 from "Constants" /* 7885 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
+import Constants2 from "Constants" /* 7890 */;
 import size from "module_2" /* 2 */;
 
 const LocalNotificationTypes = Constants2.LocalNotificationTypes;
@@ -15,7 +15,7 @@ let result = size.fileFinishedImporting("modules/local_push_notification/native/
 
 export function receiveLocalNotification(getData) {
   if (null != getData.getData) {
-    data(9742).trackAppOpened("notification");
+    data(9753).trackAppOpened("notification");
     data = getData.getData();
     let type = data.type;
     function dispatch() {
@@ -35,21 +35,21 @@ export function receiveLocalNotification(getData) {
         const result = GuildActionCreatorsDefault.transitionToGuildSync(tmp4.guildId);
         const tmpResult = GuildActionCreatorsDefault;
       } else if (constants.CALL_RING === type) {
-        data(2125)(12269, dependencyMap.paths).then((result) => result.default(projectId.channelId));
-        const promise2 = data(2125)(12269, dependencyMap.paths);
+        data(2125)(12286, dependencyMap.paths).then((result) => result.default(projectId.channelId));
+        const promise2 = data(2125)(12286, dependencyMap.paths);
       } else if (constants.MESSAGE_SEND_FAILED === type) {
-        data(2125)(5799, dependencyMap.paths).then((transitionToMessage) => {
+        data(2125)(5802, dependencyMap.paths).then((transitionToMessage) => {
           ({ channelId, messageId } = projectId);
-          return transitionToMessage.transitionToMessage(channelId, messageId, { jumpType: data(6556).JumpType.INSTANT });
+          return transitionToMessage.transitionToMessage(channelId, messageId, { jumpType: data(6559).JumpType.INSTANT });
         });
-        const promise = data(2125)(5799, dependencyMap.paths);
+        const promise = data(2125)(5802, dependencyMap.paths);
       } else if (constants.CONJURE === type) {
         projectId = tmp4.projectId;
-        data(2125)(10821, dependencyMap.paths).then((openConjureHomeScreenWhenReady) => openConjureHomeScreenWhenReady.openConjureHomeScreenWhenReady(projectId));
-        const promise3 = data(2125)(10821, dependencyMap.paths);
+        data(2125)(10830, dependencyMap.paths).then((openConjureHomeScreenWhenReady) => openConjureHomeScreenWhenReady.openConjureHomeScreenWhenReady(projectId));
+        const promise3 = data(2125)(10830, dependencyMap.paths);
       }
     }
-    let obj2 = data(9742);
+    let obj2 = data(9753);
     if (obj.isDispatching()) {
       const _setImmediate = setImmediate;
       setImmediate(dispatch);

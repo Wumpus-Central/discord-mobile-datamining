@@ -1,14 +1,14 @@
-// === Module 15507: DEFAULT_TOAST_POSITION ===
+// === Module 15522: DEFAULT_TOAST_POSITION ===
 
-// Module 15507 (DEFAULT_TOAST_POSITION)
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
+// Module 15522 (DEFAULT_TOAST_POSITION)
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const top = "top";
-const module_5249 = fn(5249);
-let closure_5 = module_5249.create(() => {
+const module_5253 = fn(5253);
+let closure_5 = module_5253.create(() => {
   const obj = { containerIdsBySurface: new Map() };
   return obj;
 });

@@ -1,13 +1,13 @@
-// === Module 18030: WishlistButtonCoachmark ===
+// === Module 18051: WishlistButtonCoachmark ===
 
-// Module 18030 (WishlistButtonCoachmark)
+// Module 18051 (WishlistButtonCoachmark)
 import util from "util" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5070 */;
+import dismissible_content from "dismissible_content" /* 5074 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/native/WishlistButtonCoachmark.tsx");
 
@@ -15,7 +15,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
   let hasNeverWishlisted;
   _slicedToArray = undefined;
   let registerDismiss;
-  hasNeverWishlisted = hasNeverWishlisted(8772).useHasNeverWishlisted();
+  hasNeverWishlisted = hasNeverWishlisted(8783).useHasNeverWishlisted();
   items = [hasNeverWishlisted];
   const memo = registerDismiss.useMemo(() => {
     if (hasNeverWishlisted) {
@@ -26,13 +26,13 @@ export default function WishlistButtonCoachmark(anchorRef) {
     }
     return items1;
   }, items);
-  let obj = hasNeverWishlisted(8772);
-  const tmp3 = _slicedToArray(hasNeverWishlisted(9703).useSelectedDismissibleContent(memo), 2);
+  let obj = hasNeverWishlisted(8783);
+  const tmp3 = _slicedToArray(hasNeverWishlisted(9714).useSelectedDismissibleContent(memo), 2);
   dependencyMap = tmp4;
-  const tmp5 = tmp3[0] === hasNeverWishlisted(5070).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
+  const tmp5 = tmp3[0] === hasNeverWishlisted(5074).DismissibleContent.WISHLIST_MOBILE_NUX_PRODUCT_CARD_COACHMARK;
   _slicedToArray = tmp5;
-  const obj2 = hasNeverWishlisted(9703);
-  registerDismiss = hasNeverWishlisted(18026).useCollectiblesCoachmarkScrollDismissContext().registerDismiss;
+  const obj2 = hasNeverWishlisted(9714);
+  registerDismiss = hasNeverWishlisted(18047).useCollectiblesCoachmarkScrollDismissContext().registerDismiss;
   let items1 = [tmp5, registerDismiss, tmp3[1]];
   const effect = registerDismiss.useEffect(() => {
     if (closure_2) {
@@ -52,7 +52,7 @@ export default function WishlistButtonCoachmark(anchorRef) {
     };
     return obj;
   }, items2);
-  const obj3 = hasNeverWishlisted(18026);
-  const coachmark = hasNeverWishlisted(11525).useCoachmark(anchorRef.anchorRef, memo1);
+  const obj3 = hasNeverWishlisted(18047);
+  const coachmark = hasNeverWishlisted(11537).useCoachmark(anchorRef.anchorRef, memo1);
   return null;
 };

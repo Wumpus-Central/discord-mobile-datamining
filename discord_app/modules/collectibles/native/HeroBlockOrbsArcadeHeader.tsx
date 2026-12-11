@@ -1,20 +1,20 @@
-// === Module 18023: HeroBlockOrbsArcadeHeader ===
+// === Module 18044: HeroBlockOrbsArcadeHeader ===
 
-// Module 18023 (HeroBlockOrbsArcadeHeader)
+// Module 18044 (HeroBlockOrbsArcadeHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import shared from "shared" /* 5245 */;
-import native from "native" /* 5298 */;
-import useToken from "useToken" /* 5750 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import useThemeDefault from "useTheme" /* 6047 */;
-import QuestContent from "QuestContent" /* 6108 */;
-import inlineStyles from "inlineStyles" /* 8098 */;
-import QuestUtils from "QuestUtils" /* 9715 */;
-import _modDef18024 from "module_18024" /* 18024 */;
+import shared from "shared" /* 5249 */;
+import native from "native" /* 5302 */;
+import useToken from "useToken" /* 5753 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useThemeDefault from "useTheme" /* 6050 */;
+import QuestContent from "QuestContent" /* 6111 */;
+import inlineStyles from "inlineStyles" /* 8103 */;
+import QuestUtils from "QuestUtils" /* 9726 */;
+import _modDef18045 from "module_18045" /* 18045 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 
 const inlineStylesDefault = inlineStyles;
 
@@ -219,7 +219,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
   const obj22 = { source: null, style: null, accessible: false };
   const obj23 = { uri: null };
   const tmp2Result2 = require("useFontScale");
-  obj23.uri = require("module_18025");
+  obj23.uri = require("module_18046");
   obj22.source = obj23;
   obj22.style = tmp.image;
   tmp25Result = closure_10(require("FastImage"), obj22);
@@ -227,19 +227,19 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: hasOwnProperty } = get_ActivityIndicator);
-const QuestHomeSection = fn(9716).QuestHomeSection;
+const QuestHomeSection = fn(9727).QuestHomeSection;
 const Constants = fn(1071);
 ({ ThemeTypes: closure_8, VerticalGradient: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let c13 = 289;
 const PX_16 = nativeDefault.space.PX_16;
-const AssetUtils = fn(9833);
-const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18024);
+const AssetUtils = fn(9844);
+const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18045);
 const PX_48 = nativeDefault.space.PX_48;
 const ellipse = { cx: 85.5, cy: 267.5, rx: 329, ry: 217, rotation: 63 };
 const ellipse2 = { cx: 67, cy: 231, rx: 185, ry: 155 };
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj4 = { header: { justifyContent: "flex-end" }, art: null, artFrame: null, image: null, video: null, gradient: null, glow: null, glowWithBleed: null, bleedFade: null, content: null, contentWithPadding: null, productsTitle: null };
 let obj5 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

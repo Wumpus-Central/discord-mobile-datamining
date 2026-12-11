@@ -1,11 +1,11 @@
-// === Module 19423: ConjureHomeTargetPicker ===
+// === Module 19453: ConjureHomeTargetPicker ===
 
-// Module 19423 (ConjureHomeTargetPicker)
+// Module 19453 (ConjureHomeTargetPicker)
 import util from "util" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import UserIcon from "UserIcon" /* 12401 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12921 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import UserIcon from "UserIcon" /* 12418 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12938 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,7 +48,7 @@ export default function ConjureHomeTargetPicker(target) {
       },
       ...guilds.map((label) => ({
         label: label.name,
-        IconComponent: target(10782).ServerIcon,
+        IconComponent: target(10791).ServerIcon,
         action() {
           return dependencyMap(label.id);
         }
@@ -63,7 +63,7 @@ export default function ConjureHomeTargetPicker(target) {
     ({ ref, onPress, accessibilityActions, onAccessibilityAction } = arg0);
     const obj = { ref, variant: "tertiary", size: "sm", shrink: true, text: name, icon: jsx(ChevronSmallDownIcon.ChevronSmallDownIcon, { size: "xs" }), iconPosition: "end", onPress, accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null };
     const intl = util.intl;
-    obj.accessibilityLabel = intl.formatToPlainString(_modDef4379.Lyx6pW, { name });
+    obj.accessibilityLabel = intl.formatToPlainString(_modDef4381.Lyx6pW, { name });
     obj.accessibilityActions = accessibilityActions;
     obj.onAccessibilityAction = onAccessibilityAction;
     return jsx(components_Button_Button.Button, { ref, variant: "tertiary", size: "sm", shrink: true, text: name, icon: jsx(ChevronSmallDownIcon.ChevronSmallDownIcon, { size: "xs" }), iconPosition: "end", onPress, accessibilityLabel: null, accessibilityActions: null, onAccessibilityAction: null });

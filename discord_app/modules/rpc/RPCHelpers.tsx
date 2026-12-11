@@ -1,31 +1,31 @@
-// === Module 14324: RPCHelpers ===
+// === Module 14341: RPCHelpers ===
 
-// Module 14324 (RPCHelpers)
+// Module 14341 (RPCHelpers)
 import applyDefault from "apply" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import UrlDefault from "Url" /* 1384 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5436 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5854 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5875 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6060 */;
-import transformUserDefault from "transformUser" /* 7783 */;
-import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7784 */;
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import transformMessage from "transformMessage" /* 14325 */;
-import LeakyBucketDefault from "LeakyBucket" /* 14327 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5440 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
+import transformUserDefault from "transformUser" /* 7788 */;
+import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7789 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import transformMessage from "transformMessage" /* 14342 */;
+import LeakyBucketDefault from "LeakyBucket" /* 14344 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import MessageStore from "MessageStore" /* 6165 */;
-import PresenceStore from "PresenceStore" /* 5620 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import URLUtils from "URLUtils" /* 1382 */;
 import "RegexUtils";
-import RegexUtils from "RegexUtils" /* 5805 */;
+import RegexUtils from "RegexUtils" /* 5808 */;
 
 require = fn;
 function validateOrigin(arg0) {
@@ -59,7 +59,7 @@ let closure_27 = async function _validateSocketApplication(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -184,7 +184,7 @@ let closure_28 = async function _processSocketThrottlers(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -231,7 +231,7 @@ let closure_28 = async function _processSocketThrottlers(arg0) {
       } else {
         c6 = 0;
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp26) {
       closure_5 = tmp26;
@@ -244,8 +244,8 @@ let closure_28 = async function _processSocketThrottlers(arg0) {
     }
   }
 };
-const GUILD_VOCAL_CHANNEL_TYPES = fn(5091).GUILD_VOCAL_CHANNEL_TYPES;
-let Constants = fn(5917);
+const GUILD_VOCAL_CHANNEL_TYPES = fn(5095).GUILD_VOCAL_CHANNEL_TYPES;
+let Constants = fn(5920);
 ({ RPC_LOCAL_SCOPE: map1, TransportTypes: closure_14 } = Constants);
 Constants = fn(1071);
 ({ ActivityActionTypes: closure_15, ChannelTypes: closure_16, Endpoints: closure_17, MAX_MESSAGES_PER_CHANNEL: closure_18, RPCCloseCodes: closure_19, RPCErrors: closure_20, RTCConnectionStates: closure_21 } = Constants);
@@ -417,10 +417,10 @@ export function transformChannel(channel, result, arg2) {
           const error = new Error("Invalid user id: " + userId);
           throw error;
         } else {
-          const obj = { nick: closure_1(5854).getName(dependencyMap, id.id, user), mute: MediaEngineStore.isLocalMute(user.id), volume: MediaEngineStore.getLocalVolume(user.id), pan: MediaEngineStore.getLocalPan(user.id), voice_state: null, user: null };
+          const obj = { nick: closure_1(5857).getName(dependencyMap, id.id, user), mute: MediaEngineStore.isLocalMute(user.id), volume: MediaEngineStore.getLocalVolume(user.id), pan: MediaEngineStore.getLocalPan(user.id), voice_state: null, user: null };
           const obj3 = { mute, deaf, self_mute: selfMute, self_deaf: selfDeaf, suppress };
           obj.voice_state = obj3;
-          obj.user = closure_1(7783)(user);
+          obj.user = closure_1(7788)(user);
           return obj;
         }
       });

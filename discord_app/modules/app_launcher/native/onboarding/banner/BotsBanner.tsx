@@ -1,9 +1,9 @@
-// === Module 13020: BotsBanner ===
+// === Module 13037: BotsBanner ===
 
-// Module 13020 (BotsBanner)
+// Module 13037 (BotsBanner)
 import util from "util" /* 1113 */;
-import BannerBaseDefault from "BannerBase" /* 13017 */;
-import useBannerBots from "useBannerBots" /* 13021 */;
+import BannerBaseDefault from "BannerBase" /* 13034 */;
+import useBannerBots from "useBannerBots" /* 13038 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 19150: ConjureDesignFeedback ===
+// === Module 19199: ConjureDesignFeedback ===
 
-// Module 19150 (ConjureDesignFeedback)
+// Module 19199 (ConjureDesignFeedback)
 import size from "module_2" /* 2 */;
 
 function labelConjureDesignTarget(target) {
@@ -160,45 +160,8 @@ function labelConjureDesignTarget(target) {
       }
   }
 }
-function targetLine(target) {
-  items = ["<" + target.tag + ">"];
-  if ("" !== target.role) {
-    const _HermesInternal = HermesInternal;
-    items.push("role=" + target.role);
-  }
-  const trimmed = target.name.trim();
-  if ("" !== trimmed) {
-    const _HermesInternal2 = HermesInternal;
-    items.push("name=\"" + trimmed + "\"");
-  }
-  if (tmp4) {
-    const _HermesInternal3 = HermesInternal;
-    items.push("value=\"" + target.value + "\"");
-  }
-  if (tmp6) {
-    const _HermesInternal4 = HermesInternal;
-    items.push("path=\"" + target.path + "\"");
-  }
-  if (null != target.marker) {
-    const _HermesInternal5 = HermesInternal;
-    items.push("marker=\"" + target.marker + "\"");
-  }
-  items.push("at x=" + target.rect.x + " y=" + target.rect.y);
-  items.push("size " + target.rect.width + "x" + target.rect.height);
-  items.push("ref=" + target.ref);
-  return items.join(" ");
-}
 const frozen = Object.freeze({ x: 0.5, y: 0.5 });
-let c1 = 1000;
-let c4 = "[conjure:selected] ";
-const re5 = /^My design feedback: (\d+) comments? on the app\.$/;
-const re6 = /^(\d+)\. (.+)$/;
-const re7 = /^ {3}Feedback: ?(.*)$/;
-const re8 = /^Page: (.+), viewport \d+x\d+\.$/;
-const re9 = /^Note for the whole batch: ?(.*)$/;
-const re10 = /name="([^"]*)"/;
-const re11 = /\brole=(\S+)/;
-const re12 = /^<([a-zA-Z0-9-]+)>/;
+let c2 = "[conjure:selected] ";
 let result = size.fileFinishedImporting("modules/conjure/design_feedback/ConjureDesignFeedback.tsx");
 
 export const CONJURE_DESIGN_ANCHOR_CENTER = frozen;
@@ -264,11 +227,36 @@ export function formatConjureDesignRemark(target, str) {
   ({ kind: arr[0], name: arr[1] } = labelConjureDesignTarget(target));
   const found = items.filter((item) => "" !== item);
   const joined = found.join(": ");
-  const tmp = labelConjureDesignTarget(target);
-  return "" + c4 + joined + " \u2014 " + targetLine(target) + "\n" + str.trim();
+  const items1 = ["<" + target.tag + ">"];
+  if ("" !== target.role) {
+    const _HermesInternal = HermesInternal;
+    items1.push("role=" + target.role);
+  }
+  const trimmed = target.name.trim();
+  if ("" !== trimmed) {
+    const _HermesInternal2 = HermesInternal;
+    items1.push("name=\"" + trimmed + "\"");
+  }
+  if (tmp7) {
+    const _HermesInternal3 = HermesInternal;
+    items1.push("value=\"" + target.value + "\"");
+  }
+  if (tmp9) {
+    const _HermesInternal4 = HermesInternal;
+    items1.push("path=\"" + target.path + "\"");
+  }
+  if (null != target.marker) {
+    const _HermesInternal5 = HermesInternal;
+    items1.push("marker=\"" + target.marker + "\"");
+  }
+  items1.push("at x=" + target.rect.x + " y=" + target.rect.y);
+  items1.push("size " + target.rect.width + "x" + target.rect.height);
+  items1.push("ref=" + target.ref);
+  const joined1 = items1.join(" ");
+  return "" + c2 + joined + " \u2014 " + joined1 + "\n" + str.trim();
 }
 export function parseConjureDesignRemark(content) {
-  if (content.startsWith(c4)) {
+  if (content.startsWith(c2)) {
     const index = content.indexOf("\n");
     let substr = content;
     if (-1 !== index) {
@@ -293,165 +281,5 @@ export function parseConjureDesignRemark(content) {
     return tmp6;
   } else {
     return null;
-  }
-}
-export function formatConjureDesignFeedback(arg0) {
-  ({ annotations, metaComment, context } = arg0);
-  const found = annotations.filter((comment) => "" !== comment.comment.trim());
-  items = [];
-  let str = "1 comment";
-  if (1 !== found.length) {
-    let _HermesInternal = HermesInternal;
-    str = "" + found.length + " comments";
-  }
-  items.push("My design feedback: " + str + " on the app.");
-  if (null == context) {
-    const item = found.forEach((target, index) => {
-      items.push("");
-      const sum = index + 1;
-      items.push("" + sum + ". " + targetLine(target.target));
-      const trimmed = target.comment.trim();
-      let combined = trimmed;
-      if (trimmed.length > c1) {
-        const _HermesInternal = HermesInternal;
-        combined = "" + trimmed.slice(0, tmp5) + "\u2026";
-      }
-      items.push("   Feedback: " + combined);
-    });
-    let trimmed = metaComment.trim();
-    if ("" !== trimmed) {
-      items.push("");
-      const _HermesInternal4 = HermesInternal;
-      items.push("Note for the whole batch: " + trimmed);
-    }
-    return items.join("\n");
-  } else {
-    const trimmed1 = context.title.trim();
-    let str6 = "";
-    if ("" !== trimmed1) {
-      const _HermesInternal2 = HermesInternal;
-      let url = `` + trimmed1 + " (" + context.url + ")";
-    } else {
-      url = context.url;
-    }
-    const _HermesInternal3 = HermesInternal;
-    str6 = HermesInternal.concat;
-    items.push(str6(url, ", viewport ", context.viewport.width, "x", context.viewport.height, "."));
-    context = items.push("Element coordinates below are viewport coordinates in that frame. The refs come from one snapshot taken when this feedback was collected, so re-snapshot before acting on them.");
-  }
-}
-export function parseConjureDesignFeedback(raw) {
-  const parts = raw.split("\n");
-  let str = parts[0];
-  if (str == null) {
-    str = "";
-  }
-  let match = re5.exec(str);
-  if (null == match) {
-    return null;
-  } else {
-    let tmp31 = null;
-    let tmp16 = null;
-    items = [];
-    let tmp9 = null;
-    const substr = parts.slice(1);
-    for (const item10019 of substr) {
-      let match1 = re6.exec(item10019);
-      if (null == match1) {
-        let match2 = re9.exec(item10019);
-        if (null == match2) {
-          if (null == tmp9) {
-            let match3 = re8.exec(item10019);
-            if (null != match3) {
-              tmp31 = tmp29[1];
-            }
-          } else {
-            let match4 = re7.exec(item10019);
-            let comment = tmp9.comment;
-            if (null != match4) {
-              let tmp23 = tmp21[1];
-            } else {
-              tmp23 = item10019;
-            }
-            let arr = comment.push(tmp23);
-          }
-        } else {
-          tmp16 = tmp14[1];
-          tmp9 = null;
-        }
-      } else {
-        let obj = { detail: null, comment: null };
-        obj.detail = tmp7[2];
-        obj.comment = [];
-        tmp9 = obj;
-        let arr2 = items.push(obj);
-      }
-      continue;
-    }
-    let tmp32 = null;
-    if (0 !== items.length) {
-      const _Number = Number;
-      tmp32 = null;
-      if (items.length === Number(match[1])) {
-        let obj2 = { count: items.length, page: tmp31, raw, note: null, items: null };
-        let trimmed = null;
-        if (null != tmp16) {
-          trimmed = null;
-          if ("" !== tmp16.trim()) {
-            trimmed = tmp16.trim();
-          }
-        }
-        obj2.note = trimmed;
-        obj2.items = items.map((item) => {
-          ({ detail, comment } = item);
-          const match = regex.exec(detail);
-          let str;
-          if (match != null) {
-            if (match[1] != null) {
-              str = str2.trim();
-            }
-          }
-          if (str == null) {
-            str = "";
-          }
-          const match1 = regex2.exec(detail);
-          let str3;
-          if (match1 != null) {
-            str3 = match1[1];
-          }
-          if (str3 == null) {
-            str3 = "";
-          }
-          const match2 = regex3.exec(detail);
-          let str4;
-          if (match2 != null) {
-            str4 = match2[1];
-          }
-          if (str4 == null) {
-            str4 = "";
-          }
-          if ("" !== str3) {
-            str4 = str3;
-          }
-          if ("" !== str) {
-            const obj2 = { label: str, kind: str4 };
-            let obj = obj2;
-          } else {
-            let tmp4 = detail;
-            if ("" !== str4) {
-              tmp4 = str4;
-            }
-            obj = { label: tmp4, kind: "" };
-          }
-          const obj3 = {};
-          const merged = Object.assign(obj);
-          obj3.detail = detail;
-          obj3.comment = comment.join("\n").trim();
-          return obj3;
-        });
-        tmp32 = obj2;
-      }
-    }
-    return tmp32;
   }
 }

@@ -1,9 +1,9 @@
-// === Module 15173: conjureWakeSignals ===
+// === Module 15188: conjureWakeSignals ===
 
-// Module 15173 (conjureWakeSignals)
+// Module 15188 (conjureWakeSignals)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
-import DiscordNativeDefault from "DiscordNative" /* 5048 */;
+import DiscordNativeDefault from "DiscordNative" /* 5052 */;
 import size from "module_2" /* 2 */;
 
 let c3 = false;

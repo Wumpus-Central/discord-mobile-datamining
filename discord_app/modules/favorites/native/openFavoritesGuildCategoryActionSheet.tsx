@@ -1,14 +1,14 @@
-// === Module 18345: openFavoritesGuildCategoryActionSheet ===
+// === Module 18366: openFavoritesGuildCategoryActionSheet ===
 
-// Module 18345 (openFavoritesGuildCategoryActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+// Module 18366 (openFavoritesGuildCategoryActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/favorites/native/openFavoritesGuildCategoryActionSheet.tsx");
 
 export default function openFavoritesGuildCategoryActionSheet(categoryId) {
   const combined = "FavoritesGuildCategoryLongPress-" + categoryId;
-  ActionSheetActionCreatorsDefault.openLazy(combined(2125)(18346, dependencyMap.paths), combined, {
+  ActionSheetActionCreatorsDefault.openLazy(combined(2125)(18367, dependencyMap.paths), combined, {
     categoryId,
     onClose() {
       ActionSheetActionCreatorsDefault.hideActionSheet(combined);

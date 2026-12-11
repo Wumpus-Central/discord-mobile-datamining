@@ -1,9 +1,9 @@
-// === Module 11582: SavedMessagesActions ===
+// === Module 11594: SavedMessagesActions ===
 
-// Module 11582 (SavedMessagesActions)
+// Module 11594 (SavedMessagesActions)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11579 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11591 */;
 
 require = fn;
 let closure_6 = async function _upsertSavedMessage() {
@@ -27,7 +27,7 @@ let closure_10 = async function _fetchSavedMessages() {
   const request = { url: constants.GET_SAVED_MESSAGES, query: { bookmark_ids: true }, rejectWithError: HTTPUtils.rejectWithMigratedError() };
   await HTTP.get(request);
   await closure_129_1(closure_129_2[5]).dispatch({ type: "SAVED_MESSAGES_UPDATE", reminders: [], bookmarkIds: [], messages: [] });
-  await "JSON";
+  await "IconComponent";
   closure_128_0 = value;
   const body = closure_128_0.body;
   const obj13 = { type: "SAVED_MESSAGES_UPDATE", reminders: null, bookmarkIds: body.bookmark_ids, messages: closure_129_0(closure_129_2[4]).getSavedMessagesRawMessages(body.reminders) };
@@ -47,7 +47,7 @@ let closure_11 = async function _fetchBookmarks() {
     flag = false;
   }
   closure_131_0 = flag;
-  await "formatToPlainString";
+  await "format";
   await closure_132_8;
   if (2 === tmp6) {
     if (arg0 === 1) {

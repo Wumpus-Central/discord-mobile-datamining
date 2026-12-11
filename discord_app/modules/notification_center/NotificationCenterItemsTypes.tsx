@@ -1,6 +1,6 @@
-// === Module 9080: NotificationCenterItemsTypes ===
+// === Module 9091: NotificationCenterItemsTypes ===
 
-// Module 9080 (NotificationCenterItemsTypes)
+// Module 9091 (NotificationCenterItemsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notification_center/NotificationCenterItemsTypes.tsx");

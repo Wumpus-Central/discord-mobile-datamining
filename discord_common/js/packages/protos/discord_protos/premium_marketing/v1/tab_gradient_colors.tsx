@@ -1,6 +1,6 @@
-// === Module 9630: tab_gradient_colors ===
+// === Module 9641: tab_gradient_colors ===
 
-// Module 9630 (tab_gradient_colors)
+// Module 9641 (tab_gradient_colors)
 import _mod1198 from "module_1198" /* 1198 */;
 import _slicedToArray from "module_32" /* 32 */;
 

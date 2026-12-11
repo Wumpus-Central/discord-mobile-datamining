@@ -1,23 +1,23 @@
-// === Module 19260: useConjureVoiceChannelPin ===
+// === Module 19289: useConjureVoiceChannelPin ===
 
-// Module 19260 (useConjureVoiceChannelPin)
-import useChannelName from "useChannelName" /* 5855 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10839 */;
+// Module 19289 (useConjureVoiceChannelPin)
+import useChannelName from "useChannelName" /* 5858 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10850 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildChannelStore from "GuildChannelStore" /* 5168 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7868 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7873 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5168).GUILD_VOCAL_CHANNELS_KEY;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5172).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ ChannelTypes: map1, Permissions: closure_14 } = Constants);
 const size = fn(2);
@@ -109,7 +109,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

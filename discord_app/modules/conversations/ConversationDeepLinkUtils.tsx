@@ -1,9 +1,9 @@
-// === Module 11959: ConversationDeepLinkUtils ===
+// === Module 11972: ConversationDeepLinkUtils ===
 
-// Module 11959 (ConversationDeepLinkUtils)
-import ChannelUtils from "ChannelUtils" /* 5846 */;
+// Module 11972 (ConversationDeepLinkUtils)
+import ChannelUtils from "ChannelUtils" /* 5849 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConversationStore from "ConversationStore" /* 8429 */;
+import ConversationStore from "ConversationStore" /* 8434 */;
 
 require = fn;
 function resolveConversationFocusLink() {
@@ -19,7 +19,7 @@ function resolveConversationFocusLink() {
 let closure_8 = async function _resolveConversationFocusLink() {
   closure_1 = tmp2;
   ({ channelId: closure_129_0, conversationId: closure_129_1, messageId: closure_129_2 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   await closure_130_0(closure_130_2[5]).fetchConversation(closure_129_0, closure_129_1);
   const conversation = closure_130_5.getConversation(closure_129_1);
   let tmp8 = null == conversation;
@@ -39,8 +39,8 @@ let closure_8 = async function _resolveConversationFocusLink() {
   }
   return tmp9;
 };
-fn(5811).addPostConnectionCallback;
-const CONVERSATION_QUERY_PARAM = fn(5804).CONVERSATION_QUERY_PARAM;
+fn(5814).addPostConnectionCallback;
+const CONVERSATION_QUERY_PARAM = fn(5807).CONVERSATION_QUERY_PARAM;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conversations/ConversationDeepLinkUtils.tsx");
 
@@ -90,7 +90,7 @@ export function consumeConversationFocusParam(state) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -107,7 +107,7 @@ export function consumeConversationFocusParam(state) {
                       channelId = tmp4;
                       v2 = 1;
                       dependencyMap = 1;
-                      const obj4 = { value: v2(11965)(guildId), done: false };
+                      const obj4 = { value: v2(11978)(guildId), done: false };
                       return obj4;
                     }
                   } else if (1 === tmp4) {
@@ -134,11 +134,11 @@ export function consumeConversationFocusParam(state) {
                     return obj8;
                   } else {
                     if (value) {
-                      const conversationFocus = channelId(11960).requestConversationFocus();
-                      const obj = channelId(11960);
+                      const conversationFocus = channelId(11973).requestConversationFocus();
+                      const obj = channelId(11973);
                     }
                     dependencyMap = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } catch (tmp17) {
                   dependencyMap = tmp;

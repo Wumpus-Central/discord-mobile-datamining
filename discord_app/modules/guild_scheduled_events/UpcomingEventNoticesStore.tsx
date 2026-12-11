@@ -1,14 +1,14 @@
-// === Module 9128: UpcomingEventNoticesStore ===
+// === Module 9139: UpcomingEventNoticesStore ===
 
-// Module 9128 (UpcomingEventNoticesStore)
+// Module 9139 (UpcomingEventNoticesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9129 */;
+import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 9140 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5869 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 
 require = fn;
-const GuildScheduledEventsConstants = fn(5093);
+const GuildScheduledEventsConstants = fn(5097);
 ({ GuildScheduledEventStatus: closure_4, UpcomingGuildEventNoticeTypes: hasOwnProperty } = GuildScheduledEventsConstants);
 let upcomingEventSeenTimestamps = {};
 const PersistedStore = initializeDefault.PersistedStore;

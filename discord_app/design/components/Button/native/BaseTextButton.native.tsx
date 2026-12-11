@@ -1,13 +1,13 @@
-// === Module 5774: BaseTextButton ===
+// === Module 5777: BaseTextButton ===
 
-// Module 5774 (BaseTextButton)
+// Module 5777 (BaseTextButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import spring_spring from "spring/spring" /* 5770 */;
-import IconDefault from "Icon" /* 5775 */;
-import springPresets from "springPresets" /* 5776 */;
-import ButtonHooks from "ButtonHooks" /* 5779 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import IconDefault from "Icon" /* 5778 */;
+import springPresets from "springPresets" /* 5779 */;
+import ButtonHooks from "ButtonHooks" /* 5782 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -371,7 +371,7 @@ get_ActivityIndicator = fn(17);
 ({ Text: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5238);
+let createStyles = fn(5242);
 const React6 = createStyles.createStyles((arg0, sm) => {
   const obj = { grow: { flexGrow: 1, alignSelf: "stretch" }, shrink: { flexShrink: 1 }, buttonText: { flexShrink: 1, flexGrow: 0 }, androidLineHeight: null, icon: null, iconLeft: null, iconRight: null, expressiveButtonContainer: null };
   if (typeof getTextPlatformLineHeight === "function") {
@@ -394,9 +394,9 @@ const React6 = createStyles.createStyles((arg0, sm) => {
     throw new TypeError("Trying to call a non-function");
   }
 });
-createStyles = fn(5238);
+createStyles = fn(5242);
 let closure_10 = createStyles.createStyles({ container: { flexDirection: "row", alignItems: "center", position: "relative" }, textCollapsed: { position: "absolute", left: 0 } });
-createStyles = fn(5238);
+createStyles = fn(5242);
 let obj = { entityWrapper: { borderWidth: 1, borderRadius: nativeDefault.radii.round, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden" } };
 let closure_11 = createStyles.createStyles(obj);
 const Icon = module_1659.createAnimatedComponent(IconDefault);
@@ -404,7 +404,7 @@ const state = noop.createContext("md");
 let closure_14 = { code: "(function BaseTextButtonNativeTsx1({nativeEvent:nativeEvent}){let[containerWidth]=this.__closure;if(containerWidth.get()!==0)return;const{width:width}=nativeEvent.layout;containerWidth.set(width);})" };
 let closure_16 = { code: "(function BaseTextButtonNativeTsx2(){let[containerWidth,withSpring,collapsed,SUBTLE_SPRING]=this.__closure;if(containerWidth.get()===0)return{};return{width:withSpring(collapsed.get()===1?0:containerWidth.get(),SUBTLE_SPRING,'animate-always'),opacity:withSpring(collapsed.get()===1?0:1,SUBTLE_SPRING,'animate-always')};})" };
 let closure_17 = { code: "(function BaseTextButtonNativeTsx3(){let[collapsed,textCollapsed,containerWidth]=this.__closure;if(collapsed.get()===0)return{};return{...textCollapsed,width:containerWidth.get()};})" };
-createStyles = fn(5238);
+createStyles = fn(5242);
 let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
   if (0 === marginLeft) {
     const obj2 = { offset: {} };
@@ -425,16 +425,16 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
   }
 });
 let obj6 = { sm: null, md: null, lg: null };
-const LARGE_BUTTON_HEIGHT = fn(5778).LARGE_BUTTON_HEIGHT;
-const bound = Math.max((fn(5778).MINIMUM_HIT_AREA - fn(5778).SMALL_BUTTON_HEIGHT) / 2, 0);
-const rect = { top: bound, left: "t", right: "JSON", bottom: bound };
+const LARGE_BUTTON_HEIGHT = fn(5781).LARGE_BUTTON_HEIGHT;
+const bound = Math.max((fn(5781).MINIMUM_HIT_AREA - fn(5781).SMALL_BUTTON_HEIGHT) / 2, 0);
+const rect = { top: bound, left: "t", right: "IconComponent", bottom: bound };
 obj6.sm = rect;
-const LARGE_BUTTON_HEIGHT2 = fn(5778).LARGE_BUTTON_HEIGHT;
-const bound1 = Math.max((fn(5778).MINIMUM_HIT_AREA - fn(5778).MEDIUM_BUTTON_HEIGHT) / 2, 0);
-const rect1 = { top: bound1, left: "t", right: "JSON", bottom: bound1 };
+const LARGE_BUTTON_HEIGHT2 = fn(5781).LARGE_BUTTON_HEIGHT;
+const bound1 = Math.max((fn(5781).MINIMUM_HIT_AREA - fn(5781).MEDIUM_BUTTON_HEIGHT) / 2, 0);
+const rect1 = { top: bound1, left: "t", right: "IconComponent", bottom: bound1 };
 obj6.md = rect1;
-const bound2 = Math.max((fn(5778).MINIMUM_HIT_AREA - fn(5778).LARGE_BUTTON_HEIGHT) / 2, 0);
-const rect2 = { top: bound2, left: "t", right: "JSON", bottom: bound2 };
+const bound2 = Math.max((fn(5781).MINIMUM_HIT_AREA - fn(5781).LARGE_BUTTON_HEIGHT) / 2, 0);
+const rect2 = { top: bound2, left: "t", right: "IconComponent", bottom: bound2 };
 obj6.lg = rect2;
 function getTextPlatformLineHeight(arg0, arg1) {
 

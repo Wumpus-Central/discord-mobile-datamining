@@ -1,6 +1,6 @@
-// === Module 5177: AppChannelPermissions ===
+// === Module 5181: AppChannelPermissions ===
 
-// Module 5177 (AppChannelPermissions)
+// Module 5181 (AppChannelPermissions)
 import Constants from "Constants" /* 1071 */;
 import "BigFlagUtils";
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;

@@ -1,10 +1,10 @@
-// === Module 5989: StoreUtils ===
+// === Module 5992: StoreUtils ===
 
-// Module 5989 (StoreUtils)
+// Module 5992 (StoreUtils)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5990 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import BillingInfoStore from "BillingInfoStore" /* 2181 */;
@@ -23,7 +23,7 @@ let closure_10 = async function _waitForSubscriptionsToBeFetched() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -111,7 +111,7 @@ let closure_12 = async function _httpGetWithCountryCodeQuery(arg0) {
     flag = true;
   }
   closure_132_1 = flag;
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c7 = 3;
@@ -192,14 +192,14 @@ let closure_12 = async function _httpGetWithCountryCodeQuery(arg0) {
 };
 const Constants = fn(1071);
 ({ Endpoints: metroImportDefault, OperatingSystems: closure_8 } = Constants);
-const isMobile = fn(5650).isMobile;
+const isMobile = fn(5653).isMobile;
 let tmp3 = !isMobile;
 if (!isMobile) {
-  tmp3 = !fn(5650).isTablet;
+  tmp3 = !fn(5653).isTablet;
 }
 if (tmp3) {
-  tmp3 = -1 !== fn(5552).getChromeVersion();
-  let obj = fn(5552);
+  tmp3 = -1 !== fn(5556).getChromeVersion();
+  let obj = fn(5556);
 }
 let closure_9 = tmp3;
 const size = fn(2);

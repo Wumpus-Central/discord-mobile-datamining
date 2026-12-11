@@ -1,11 +1,11 @@
-// === Module 8281: ForumPostAnalyticsManager ===
+// === Module 8286: ForumPostAnalyticsManager ===
 
-// Module 8281 (ForumPostAnalyticsManager)
+// Module 8286 (ForumPostAnalyticsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6162 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6165 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 
 let require = fn;
 class ForumPostAnalyticsManager extends tmp2 {

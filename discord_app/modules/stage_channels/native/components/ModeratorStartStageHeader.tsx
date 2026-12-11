@@ -1,8 +1,8 @@
-// === Module 14546: ModeratorStartStageHeader ===
+// === Module 14563: ModeratorStartStageHeader ===
 
-// Module 14546 (ModeratorStartStageHeader)
-import StageActionHeader from "StageActionHeader" /* 14506 */;
-import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 14510 */;
+// Module 14563 (ModeratorStartStageHeader)
+import StageActionHeader from "StageActionHeader" /* 14523 */;
+import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 14527 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

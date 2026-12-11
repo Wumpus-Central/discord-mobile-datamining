@@ -1,10 +1,10 @@
-// === Module 5245: shared ===
+// === Module 5249: shared ===
 
-// Module 5245 (shared)
-import design_shared from "design/shared" /* 5246 */;
-import StickerTypes from "StickerTypes" /* 5259 */;
-import themes from "themes" /* 5260 */;
-import shared_Colors from "shared/Colors" /* 5261 */;
+// Module 5249 (shared)
+import design_shared from "design/shared" /* 5250 */;
+import StickerTypes from "StickerTypes" /* 5263 */;
+import themes from "themes" /* 5264 */;
+import shared_Colors from "shared/Colors" /* 5265 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/shared.tsx");

@@ -1,6 +1,6 @@
-// === Module 6668: LanguageDetector ===
+// === Module 6671: LanguageDetector ===
 
-// Module 6668 (LanguageDetector)
+// Module 6671 (LanguageDetector)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

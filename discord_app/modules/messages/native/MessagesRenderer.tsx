@@ -1,6 +1,6 @@
-// === Module 11903: MessagesRenderer ===
+// === Module 11916: MessagesRenderer ===
 
-// Module 11903 (MessagesRenderer)
+// Module 11916 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
@@ -8,29 +8,29 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import CodedLink from "CodedLink" /* 5860 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5868 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6060 */;
-import QuestTypes from "QuestTypes" /* 6106 */;
-import Client from "Client" /* 6556 */;
-import QuestActionCreators from "QuestActionCreators" /* 9721 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11506 */;
-import computeScrollData from "computeScrollData" /* 11548 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11549 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11551 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11553 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11888 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11904 */;
-import MessagesHandlers from "MessagesHandlers" /* 11914 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11918 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12195 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12945 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 12946 */;
+import CodedLink from "CodedLink" /* 5863 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5871 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import Client from "Client" /* 6559 */;
+import QuestActionCreators from "QuestActionCreators" /* 9732 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11518 */;
+import computeScrollData from "computeScrollData" /* 11560 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11561 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11563 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11565 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11901 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11917 */;
+import MessagesHandlers from "MessagesHandlers" /* 11927 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11931 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12212 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12962 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 12963 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import ReadStateStore from "ReadStateStore" /* 5430 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import ReadStateStore from "ReadStateStore" /* 5434 */;
 
 require = fn;
 function handleTapShowAltText(description) {
@@ -55,9 +55,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(9926).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(5150).getUserCommunicationDisabledVersion;
-const Changeset = fn(8406).Changeset;
+let closure_6 = fn(9937).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5154).getUserCommunicationDisabledVersion;
+const Changeset = fn(8411).Changeset;
 const Constants = fn(1071);
 ({ ActivityActionTypes: closure_11, MAX_MESSAGES_PER_CHANNEL: closure_12, MessageFlags: map1, MessageTypes: closure_14, Permissions: closure_15 } = Constants);
 const jsxProd = fn(21);
@@ -134,7 +134,7 @@ class MessagesRenderer {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -167,7 +167,7 @@ class MessagesRenderer {
                     const tmp26 = findMessageIndex(tmp11(tmp12[21]).castChannelIdAsMessageId(channel.id));
                     if (null == tmp26) {
                       hasJumpedToOriginalPost = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     } else {
                       const obj8 = { animated: !useReducedMotion };
                       tmp11(tmp12[16]).scrollTo(ref.current, tmp26, obj8);
@@ -335,12 +335,12 @@ class MessagesRenderer {
           }
           if (null != messageId) {
             if (jump.flash) {
-              const result = merged(5949).presentMessageJumpLoadFailed();
-              const obj2 = merged(5949);
+              const result = merged(5952).presentMessageJumpLoadFailed();
+              const obj2 = merged(5952);
             }
           }
-          const result1 = merged(5949).presentMessagesLoadFailed();
-          const obj = merged(5949);
+          const result1 = merged(5952).presentMessagesLoadFailed();
+          const obj = merged(5952);
         }
       }
       const subscription = first(hasJumpedToOriginalPost[19]).subscribe("LOAD_MESSAGES_FAILURE", handleLoadMessagesFailure);
@@ -564,6 +564,9 @@ class MessagesRenderer {
         if (!tmp29) {
           tmp29 = props.displayNameStylesEnabled !== tmp2.displayNameStylesEnabled;
         }
+        if (!tmp29) {
+          tmp29 = props.syntaxHighlighting !== tmp2.syntaxHighlighting;
+        }
         previousMessages = tmp31;
         const tmp34 = first(hasJumpedToOriginalPost[38])(props.interactionStates, tmp2.interactionStates);
         closure_2 = !tmp34;
@@ -640,70 +643,72 @@ class MessagesRenderer {
                                     if (props.guildTemplates === tmp2.guildTemplates) {
                                       if (props.gameOrganizationInvites === tmp2.gameOrganizationInvites) {
                                         if (props.gameOrganizationApplicationConfigs === tmp2.gameOrganizationApplicationConfigs) {
-                                          if (props.joinedGameOrganizationGuildIds === tmp2.joinedGameOrganizationGuildIds) {
-                                            if (props.pendingGameOrganizationJoinFlowCodes === tmp2.pendingGameOrganizationJoinFlowCodes) {
-                                              if (props.userProfileEmbedUsers === tmp2.userProfileEmbedUsers) {
-                                                if (props.buildOverrides === tmp2.buildOverrides) {
-                                                  if (props.experimentEmbeds === tmp2.experimentEmbeds) {
-                                                    if (props.conjureProjectLinkEmbeds === tmp2.conjureProjectLinkEmbeds) {
-                                                      if (props.quests === tmp2.quests) {
-                                                        if (props.isFetchingCurrentQuests === tmp2.isFetchingCurrentQuests) {
-                                                          if (props.participantsLength === tmp2.participantsLength) {
-                                                            if (props.isMessagesReady === tmp2.isMessagesReady) {
-                                                              if (props.channelThreadsVersion === tmp2.channelThreadsVersion) {
-                                                                if (props.rsvpVersion === tmp2.rsvpVersion) {
-                                                                  if (props.repliedIds === tmp2.repliedIds) {
-                                                                    if (props.hasLoadedExperiments === tmp2.hasLoadedExperiments) {
-                                                                      if (props.isMessageRequest === tmp2.isMessageRequest) {
-                                                                        if (props.isSpamMessageRequest === tmp2.isSpamMessageRequest) {
-                                                                          if (props.currentUserCommunicationDisabled === tmp2.currentUserCommunicationDisabled) {
-                                                                            if (props.userSettingsLocale === tmp2.userSettingsLocale) {
-                                                                              if (props.selectedSummary === tmp2.selectedSummary) {
-                                                                                if (props.selectedConversation === tmp2.selectedConversation) {
-                                                                                  if (props.showPushFeedback === tmp2.showPushFeedback) {
-                                                                                    if (props.cacheStoreLoaded === tmp2.cacheStoreLoaded) {
-                                                                                      if (!tmp55) {
-                                                                                        if (!tmp38) {
-                                                                                          if (!tmp39) {
-                                                                                            if (!tmp40) {
-                                                                                              if (props.forwardGuildsVersion === tmp2.forwardGuildsVersion) {
-                                                                                                if (!tmp41) {
-                                                                                                  if (tmp34) {
-                                                                                                    if (!tmp37) {
-                                                                                                      if (!tmp42) {
-                                                                                                        if (null == jumpTargetId) {
-                                                                                                          if (null == focusTargetId) {
-                                                                                                            if (props.androidKeyboardHeight === tmp2.androidKeyboardHeight) {
-                                                                                                              if (props.mediaPostPreviewEmbeds === tmp2.mediaPostPreviewEmbeds) {
-                                                                                                                if (props.shouldObscureSpoiler === tmp2.shouldObscureSpoiler) {
-                                                                                                                  if (props.shouldDisableInteractiveComponents === tmp2.shouldDisableInteractiveComponents) {
-                                                                                                                    if (!tmp35) {
-                                                                                                                      if (!tmp36) {
-                                                                                                                        if (!tmp43) {
-                                                                                                                          if (props.threadStartingReferenceMessage === tmp2.threadStartingReferenceMessage) {
-                                                                                                                            if (!tmp44) {
-                                                                                                                              if (result2) {
-                                                                                                                                if (!tmp52) {
-                                                                                                                                  if (!tmp53) {
-                                                                                                                                    if (props.guildEmojis === tmp2.guildEmojis) {
-                                                                                                                                      if (!tmp54) {
-                                                                                                                                        if (!tmp57) {
-                                                                                                                                          if (!tmp58) {
-                                                                                                                                            if (props.displayNameStylesEnabled === tmp2.displayNameStylesEnabled) {
-                                                                                                                                              if (!tmp62) {
-                                                                                                                                                if (!tmp56) {
-                                                                                                                                                  if (!tmp66) {
-                                                                                                                                                    if (!tmp63) {
-                                                                                                                                                      if (result4) {
-                                                                                                                                                        ({ channelId: channelId2, messages } = tmp2);
-                                                                                                                                                        const obj8 = first(hasJumpedToOriginalPost[10]);
-                                                                                                                                                        const mapped = messages.map((id) => id.id);
-                                                                                                                                                        let hasFetched = messages.hasFetched;
-                                                                                                                                                        if (!hasFetched) {
-                                                                                                                                                          hasFetched = messages.ready && !messages.cached;
-                                                                                                                                                          const tmp70 = messages.ready && !messages.cached;
+                                          if (props.gameOrganizationGames === tmp2.gameOrganizationGames) {
+                                            if (props.joinedGameOrganizationGuildIds === tmp2.joinedGameOrganizationGuildIds) {
+                                              if (props.pendingGameOrganizationJoinFlowCodes === tmp2.pendingGameOrganizationJoinFlowCodes) {
+                                                if (props.userProfileEmbedUsers === tmp2.userProfileEmbedUsers) {
+                                                  if (props.buildOverrides === tmp2.buildOverrides) {
+                                                    if (props.experimentEmbeds === tmp2.experimentEmbeds) {
+                                                      if (props.conjureProjectLinkEmbeds === tmp2.conjureProjectLinkEmbeds) {
+                                                        if (props.quests === tmp2.quests) {
+                                                          if (props.isFetchingCurrentQuests === tmp2.isFetchingCurrentQuests) {
+                                                            if (props.participantsLength === tmp2.participantsLength) {
+                                                              if (props.isMessagesReady === tmp2.isMessagesReady) {
+                                                                if (props.channelThreadsVersion === tmp2.channelThreadsVersion) {
+                                                                  if (props.rsvpVersion === tmp2.rsvpVersion) {
+                                                                    if (props.repliedIds === tmp2.repliedIds) {
+                                                                      if (props.hasLoadedExperiments === tmp2.hasLoadedExperiments) {
+                                                                        if (props.isMessageRequest === tmp2.isMessageRequest) {
+                                                                          if (props.isSpamMessageRequest === tmp2.isSpamMessageRequest) {
+                                                                            if (props.currentUserCommunicationDisabled === tmp2.currentUserCommunicationDisabled) {
+                                                                              if (props.userSettingsLocale === tmp2.userSettingsLocale) {
+                                                                                if (props.selectedSummary === tmp2.selectedSummary) {
+                                                                                  if (props.selectedConversation === tmp2.selectedConversation) {
+                                                                                    if (props.showPushFeedback === tmp2.showPushFeedback) {
+                                                                                      if (props.cacheStoreLoaded === tmp2.cacheStoreLoaded) {
+                                                                                        if (!tmp55) {
+                                                                                          if (!tmp38) {
+                                                                                            if (!tmp39) {
+                                                                                              if (!tmp40) {
+                                                                                                if (props.forwardGuildsVersion === tmp2.forwardGuildsVersion) {
+                                                                                                  if (!tmp41) {
+                                                                                                    if (tmp34) {
+                                                                                                      if (!tmp37) {
+                                                                                                        if (!tmp42) {
+                                                                                                          if (null == jumpTargetId) {
+                                                                                                            if (null == focusTargetId) {
+                                                                                                              if (props.androidKeyboardHeight === tmp2.androidKeyboardHeight) {
+                                                                                                                if (props.mediaPostPreviewEmbeds === tmp2.mediaPostPreviewEmbeds) {
+                                                                                                                  if (props.shouldObscureSpoiler === tmp2.shouldObscureSpoiler) {
+                                                                                                                    if (props.shouldDisableInteractiveComponents === tmp2.shouldDisableInteractiveComponents) {
+                                                                                                                      if (!tmp35) {
+                                                                                                                        if (!tmp36) {
+                                                                                                                          if (!tmp43) {
+                                                                                                                            if (props.threadStartingReferenceMessage === tmp2.threadStartingReferenceMessage) {
+                                                                                                                              if (!tmp44) {
+                                                                                                                                if (result2) {
+                                                                                                                                  if (!tmp52) {
+                                                                                                                                    if (!tmp53) {
+                                                                                                                                      if (props.guildEmojis === tmp2.guildEmojis) {
+                                                                                                                                        if (!tmp54) {
+                                                                                                                                          if (!tmp57) {
+                                                                                                                                            if (!tmp58) {
+                                                                                                                                              if (props.displayNameStylesEnabled === tmp2.displayNameStylesEnabled) {
+                                                                                                                                                if (!tmp62) {
+                                                                                                                                                  if (!tmp56) {
+                                                                                                                                                    if (!tmp66) {
+                                                                                                                                                      if (!tmp63) {
+                                                                                                                                                        if (result4) {
+                                                                                                                                                          ({ channelId: channelId2, messages } = tmp2);
+                                                                                                                                                          const obj8 = first(hasJumpedToOriginalPost[10]);
+                                                                                                                                                          const mapped = messages.map((id) => id.id);
+                                                                                                                                                          let hasFetched = messages.hasFetched;
+                                                                                                                                                          if (!hasFetched) {
+                                                                                                                                                            hasFetched = messages.ready && !messages.cached;
+                                                                                                                                                            const tmp70 = messages.ready && !messages.cached;
+                                                                                                                                                          }
+                                                                                                                                                          obj8.recordMessageRender(channelId2, mapped, hasFetched, messages.hasMoreAfter);
                                                                                                                                                         }
-                                                                                                                                                        obj8.recordMessageRender(channelId2, mapped, hasFetched, messages.hasMoreAfter);
                                                                                                                                                       }
                                                                                                                                                     }
                                                                                                                                                   }

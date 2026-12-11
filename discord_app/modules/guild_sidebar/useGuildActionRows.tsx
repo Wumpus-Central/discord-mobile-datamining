@@ -1,18 +1,18 @@
-// === Module 18499: useGuildActionRows ===
+// === Module 18520: useGuildActionRows ===
 
-// Module 18499 (useGuildActionRows)
-import useIsNewMemberDefault from "useIsNewMember" /* 7761 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11922 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13338 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13502 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18454 */;
+// Module 18520 (useGuildActionRows)
+import useIsNewMemberDefault from "useIsNewMember" /* 7766 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11935 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13355 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13519 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18475 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7759 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7764 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const ChannelListGuildActionRow = fn(9785).ChannelListGuildActionRow;
+const ChannelListGuildActionRow = fn(9796).ChannelListGuildActionRow;
 const GuildFeatures = fn(1071).GuildFeatures;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_sidebar/useGuildActionRows.tsx");
@@ -65,7 +65,7 @@ export default function useGuildActionRows(id) {
   if (gameServerEnabled) {
     if (isGameServerTabAlwaysOnEnabled) {
       if (!hasItem3) {
-        let items2 = [tmp3(5070).DismissibleContent.EMPTY_GAME_SERVER_TAB];
+        let items2 = [tmp3(5074).DismissibleContent.EMPTY_GAME_SERVER_TAB];
       }
       const items3 = [];
       if (hasItem) {

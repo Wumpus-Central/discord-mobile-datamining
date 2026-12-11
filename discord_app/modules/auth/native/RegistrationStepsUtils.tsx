@@ -1,25 +1,25 @@
-// === Module 18166: RegistrationStepsUtils ===
+// === Module 18187: RegistrationStepsUtils ===
 
-// Module 18166 (RegistrationStepsUtils)
+// Module 18187 (RegistrationStepsUtils)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import Link from "Link" /* 1507 */;
-import LoginDefault from "Login" /* 7317 */;
-import WelcomeDefault from "Welcome" /* 18169 */;
-import RegistrationUtils from "RegistrationUtils" /* 18174 */;
-import RegisterIdentity from "RegisterIdentity" /* 18175 */;
-import auth_register from "auth/register" /* 18177 */;
-import RegisterDisplayNameDefault from "RegisterDisplayName" /* 18187 */;
-import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 18188 */;
-import components_VerifyPhoneDefault from "components/VerifyPhone" /* 18194 */;
-import components_MFADefault from "components/MFA" /* 18196 */;
-import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 18197 */;
-import ExternalLinkDefault from "ExternalLink" /* 18201 */;
-import RegisterAgeGateDefault from "RegisterAgeGate" /* 18202 */;
-import AgeGateUnderageDefault from "AgeGateUnderage" /* 18208 */;
-import CompanionRemoteAuth from "CompanionRemoteAuth" /* 18209 */;
+import LoginDefault from "Login" /* 7322 */;
+import WelcomeDefault from "Welcome" /* 18190 */;
+import RegistrationUtils from "RegistrationUtils" /* 18195 */;
+import RegisterIdentity from "RegisterIdentity" /* 18196 */;
+import auth_register from "auth/register" /* 18198 */;
+import RegisterDisplayNameDefault from "RegisterDisplayName" /* 18208 */;
+import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 18209 */;
+import components_VerifyPhoneDefault from "components/VerifyPhone" /* 18215 */;
+import components_MFADefault from "components/MFA" /* 18217 */;
+import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 18218 */;
+import ExternalLinkDefault from "ExternalLink" /* 18222 */;
+import RegisterAgeGateDefault from "RegisterAgeGate" /* 18223 */;
+import AgeGateUnderageDefault from "AgeGateUnderage" /* 18229 */;
+import CompanionRemoteAuth from "CompanionRemoteAuth" /* 18230 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16719 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16738 */;
 
 require = fn;
 function headerTitle() {
@@ -44,7 +44,7 @@ let closure_19 = async function _handleNextOrSubmitRegistration(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -81,7 +81,7 @@ let closure_19 = async function _handleNextOrSubmitRegistration(arg0) {
         return obj;
       }
       c3 = 3;
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp12) {
       c3 = tmp;
       throw tmp12;
@@ -135,7 +135,7 @@ let closure_21 = async function _handleRegistrationSubmit(arg0) {
       closure_132_0(closure_132_2[28]);
     } else {
       c8 = 3;
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else if (arg0 === 1) {
     c8 = 3;
@@ -148,10 +148,10 @@ let closure_21 = async function _handleRegistrationSubmit(arg0) {
   }
   return value;
 };
-const usePromoEmailConsentStore = fn(5908).usePromoEmailConsentStore;
-const RegistrationUIStore = fn(18167);
+const usePromoEmailConsentStore = fn(5911).usePromoEmailConsentStore;
+const RegistrationUIStore = fn(18188);
 ({ setRegistrationErrors: closure_6, setSubmitting: metroImportDefault, useRegistrationUIStore: closure_8, clearRegistrationErrorMessage: closure_9 } = RegistrationUIStore);
-const RegistrationConstants = fn(18168);
+const RegistrationConstants = fn(18189);
 ({ authStateToRegisterTransitionStep: closure_10, RegisterTransitionSteps: closure_11, RegistrationSteps: closure_12, RegistrationTransitionActionTypes: map1 } = RegistrationConstants);
 const AuthStates = fn(1071).AuthStates;
 const jsx = fn(21).jsx;
@@ -305,7 +305,7 @@ export function getAllAuthScreens() {
     headerTitle,
     render(arg0, arg1) {
       closure_0 = arg1;
-      return closure_15(closure_1(7413), {
+      return closure_15(closure_1(7418), {
         onClose() {
           return closure_0.pop();
         },

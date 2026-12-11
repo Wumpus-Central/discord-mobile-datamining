@@ -1,7 +1,7 @@
-// === Module 9716: QuestHomeNavigationStore ===
+// === Module 9727: QuestHomeNavigationStore ===
 
-// Module 9716 (QuestHomeNavigationStore)
-import ZustandStore from "ZustandStore" /* 5828 */;
+// Module 9727 (QuestHomeNavigationStore)
+import ZustandStore from "ZustandStore" /* 5831 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ sort: null, filter: null, scrollToQuestId: null, scrollToSection: null }));

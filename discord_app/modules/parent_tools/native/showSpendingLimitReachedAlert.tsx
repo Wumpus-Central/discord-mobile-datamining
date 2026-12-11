@@ -1,12 +1,12 @@
-// === Module 10284: showSpendingLimitReachedAlert ===
+// === Module 10293: showSpendingLimitReachedAlert ===
 
-// Module 10284 (showSpendingLimitReachedAlert)
-import _modDef2879 from "module_2879" /* 2879 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5912 */;
-import BillingError from "BillingError" /* 5914 */;
-import LayerActionCreators from "LayerActionCreators" /* 8385 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10285 */;
+// Module 10293 (showSpendingLimitReachedAlert)
+import _modDef2881 from "module_2881" /* 2881 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
+import BillingError from "BillingError" /* 5917 */;
+import LayerActionCreators from "LayerActionCreators" /* 8390 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10294 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/native/showSpendingLimitReachedAlert.tsx");
@@ -23,8 +23,8 @@ export function isSpendingLimitError(billingError) {
   return tmp3;
 }
 export function showSpendingLimitReachedAlert() {
-  activeLinkUserIds = activeLinkUserIds(8335).getActiveLinkUserIds();
-  const obj = activeLinkUserIds(8335);
+  activeLinkUserIds = activeLinkUserIds(8340).getActiveLinkUserIds();
+  const obj = activeLinkUserIds(8340);
   const obj3 = { title: null, body: null, isDismissable: true };
   let intl = activeLinkUserIds(1113).intl;
   obj3.title = intl.string(activeLinkUserIds(1113).t.QJKKrT);
@@ -37,7 +37,7 @@ export function showSpendingLimitReachedAlert() {
     obj4.onConfirm = function onConfirm() {
       return openLinkedUsersChannelDefault(activeLinkUserIds, LayerActionCreators.popLayer, () => {
         const intl = activeLinkUserIds(1113).intl;
-        return activeLinkUserIds(5949).presentFailedToast(intl.formatToPlainString(_modDef2879.D1BwNC, { count: length.length }));
+        return activeLinkUserIds(5952).presentFailedToast(intl.formatToPlainString(_modDef2881.D1BwNC, { count: length.length }));
       });
     };
     const intl4 = tmp(1113).intl;

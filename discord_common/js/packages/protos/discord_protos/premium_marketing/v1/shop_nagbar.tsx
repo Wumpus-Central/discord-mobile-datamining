@@ -1,10 +1,10 @@
-// === Module 9647: shop_nagbar ===
+// === Module 9658: shop_nagbar ===
 
-// Module 9647 (shop_nagbar)
+// Module 9658 (shop_nagbar)
 import _mod1198 from "module_1198" /* 1198 */;
 import wrappers from "wrappers" /* 1228 */;
-import localized_string from "localized_string" /* 9625 */;
-import help_article from "help_article" /* 9626 */;
+import localized_string from "localized_string" /* 9636 */;
+import help_article from "help_article" /* 9637 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,6 +1,6 @@
-// === Module 9987: ? ===
+// === Module 9998: ? ===
 
-// Module 9987
+// Module 9998
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/upsell/img_profile_upsell-3x.png.js");

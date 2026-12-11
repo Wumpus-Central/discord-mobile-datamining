@@ -1,6 +1,6 @@
-// === Module 20311: trackVoiceFeedback ===
+// === Module 20342: trackVoiceFeedback ===
 
-// Module 20311 (trackVoiceFeedback)
+// Module 20342 (trackVoiceFeedback)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
@@ -16,7 +16,7 @@ let closure_6 = async function _trackVoiceFeedback(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -57,7 +57,7 @@ let closure_6 = async function _trackVoiceFeedback(arg0) {
           closure_132_21 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -142,7 +142,7 @@ let closure_6 = async function _trackVoiceFeedback(arg0) {
         const merged = Object.assign(closure_132_21);
         obj.track(tmp15, obj7);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp60) {
       c7 = tmp;

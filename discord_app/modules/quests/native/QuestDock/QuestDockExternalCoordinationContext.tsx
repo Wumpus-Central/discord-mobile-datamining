@@ -1,29 +1,29 @@
-// === Module 17187: QuestDockExternalCoordinationContext ===
+// === Module 17208: QuestDockExternalCoordinationContext ===
 
-// Module 17187 (QuestDockExternalCoordinationContext)
+// Module 17208 (QuestDockExternalCoordinationContext)
 import DurationsDefault from "Durations" /* 1088 */;
-import QuestActionCreators from "QuestActionCreators" /* 9721 */;
+import QuestActionCreators from "QuestActionCreators" /* 9732 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17181 */;
+import QuestDockStore from "QuestDockStore" /* 17202 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const QuestConstants = fn(6103);
+const QuestConstants = fn(6106);
 const QuestDockMode = QuestConstants.QuestDockMode;
 let QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-let closure_6 = fn(17183).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
+let closure_6 = fn(17204).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
 const jsx = fn(21).jsx;
 const SECOND = DurationsDefault.Millis.SECOND;
 let obj = { restingQuestDockMode: null, setRestingQuestDockMode: null, lastScrollEventSourceId: null, questDockOffset: null };
-let ReanimatedHelperTypes = fn(7438);
+let ReanimatedHelperTypes = fn(7443);
 obj.restingQuestDockMode = ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED);
 obj.setRestingQuestDockMode = function setRestingQuestDockMode() {
 
 };
-ReanimatedHelperTypes = fn(7438);
+ReanimatedHelperTypes = fn(7443);
 obj.lastScrollEventSourceId = ReanimatedHelperTypes.createFakeSharedValue(null);
-ReanimatedHelperTypes = fn(7438);
+ReanimatedHelperTypes = fn(7443);
 obj.questDockOffset = ReanimatedHelperTypes.createFakeSharedValue(0);
 let context = noop.createContext(obj);
 const PlatformUtils = fn(1381);

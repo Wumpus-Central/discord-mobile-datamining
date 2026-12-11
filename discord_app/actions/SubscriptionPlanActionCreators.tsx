@@ -1,8 +1,8 @@
-// === Module 7740: SubscriptionPlanActionCreators ===
+// === Module 7745: SubscriptionPlanActionCreators ===
 
-// Module 7740 (SubscriptionPlanActionCreators)
+// Module 7745 (SubscriptionPlanActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5990 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import BillingInfoStore from "BillingInfoStore" /* 2181 */;
 
@@ -32,7 +32,7 @@ let closure_9 = async function _fetchSubscriptionPlansForSKU() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

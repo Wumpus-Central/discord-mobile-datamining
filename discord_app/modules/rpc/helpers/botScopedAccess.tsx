@@ -1,15 +1,15 @@
-// === Module 7788: botScopedAccess ===
+// === Module 7793: botScopedAccess ===
 
-// Module 7788 (botScopedAccess)
+// Module 7793 (botScopedAccess)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5175 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5875 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7779 */;
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import validateScopeDefault from "validateScope" /* 7787 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7789 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7784 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import validateScopeDefault from "validateScope" /* 7792 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7794 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 
 require = fn;
 const Constants = fn(1071);

@@ -1,6 +1,6 @@
-// === Module 11550: ChatNativeComponent ===
+// === Module 11562: ChatNativeComponent ===
 
-// Module 11550 (ChatNativeComponent)
+// Module 11562 (ChatNativeComponent)
 import _mod26 from "module_26" /* 26 */;
 import renderElement from "renderElement" /* 114 */;
 import get_ActivityIndicator from "module_17" /* 17 */;

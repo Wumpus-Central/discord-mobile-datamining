@@ -1,24 +1,24 @@
-// === Module 15001: UserProfileWidgetGameCoverGridReorderActionSheet ===
+// === Module 15018: UserProfileWidgetGameCoverGridReorderActionSheet ===
 
-// Module 15001 (UserProfileWidgetGameCoverGridReorderActionSheet)
+// Module 15018 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
-import DragHandle from "DragHandle" /* 6855 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14958 */;
-import WidgetUtils from "WidgetUtils" /* 14962 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14968 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14976 */;
-import GameCoverImageDefault from "GameCoverImage" /* 14978 */;
-import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDragReorderActionSheet" /* 14992 */;
+import DragHandle from "DragHandle" /* 6860 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14975 */;
+import WidgetUtils from "WidgetUtils" /* 14979 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14985 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14993 */;
+import GameCoverImageDefault from "GameCoverImage" /* 14995 */;
+import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDragReorderActionSheet" /* 15009 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
-const UserProfileWidgetGameReorderGridDefault = tmp4(15002);
+const UserProfileWidgetGameReorderGridDefault = tmp4(15019);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { dragHandle: { position: "absolute", top: nativeDefault.space.PX_8, start: 0 } };
 let closure_9 = createStyles.createStyles(obj);
 let closure_10 = noop.memo(function ReorderableGameCover(arg0) {
@@ -77,7 +77,7 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
   obj3.scrollRef = animatedRef;
   const obj4 = { ref, onLayout, children: null };
   if (isMeasured) {
-    const obj5 = { gameIds: memo, columns, itemWidth: coverWidth, itemHeight: coverWidth / tmp(14950).GAME_COVER_ASPECT_RATIO, gap: tmp(14950).GAME_COVER_GRID_GAP, scrollRef: animatedRef, onCommitOrder: callback, renderGame: callback1 };
+    const obj5 = { gameIds: memo, columns, itemWidth: coverWidth, itemHeight: coverWidth / tmp(14967).GAME_COVER_ASPECT_RATIO, gap: tmp(14967).GAME_COVER_GRID_GAP, scrollRef: animatedRef, onCommitOrder: callback, renderGame: callback1 };
     isMeasured = closure_6(UserProfileWidgetGameReorderGridDefault, obj5);
     const tmp4Result = UserProfileWidgetGameReorderGridDefault;
   }

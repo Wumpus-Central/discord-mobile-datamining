@@ -1,9 +1,9 @@
-// === Module 9884: IosAttributionImpressionRegistry ===
+// === Module 9895: IosAttributionImpressionRegistry ===
 
-// Module 9884 (IosAttributionImpressionRegistry)
+// Module 9895 (IosAttributionImpressionRegistry)
 import LoggerDefault from "Logger" /* 3 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9882 */;
-import IosAttributionMetrics from "IosAttributionMetrics" /* 9886 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9893 */;
+import IosAttributionMetrics from "IosAttributionMetrics" /* 9897 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -34,7 +34,7 @@ let closure_9 = async function _startNativeImpression(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -61,7 +61,7 @@ let closure_9 = async function _startNativeImpression(arg0) {
           closure_129_7 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -83,7 +83,7 @@ let closure_9 = async function _startNativeImpression(arg0) {
             const result = closure_130_0(closure_130_1[4]).trackIosAttributionImpression(closure_130_0(closure_130_1[4]).IosAttributionImpressionResult.NO_FRAMEWORK, closure_129_2);
             closure_130_7(closure_129_0, closure_129_3);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             const obj8 = { metadataSealed: closure_129_1, impressionId: closure_129_0, specs: null, signal: null };
             items = [closure_129_4];
@@ -181,7 +181,7 @@ let closure_10 = async function _getImpressionToken(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -244,7 +244,7 @@ let closure_11 = async function _getStoreKitCredential(arg0) {
   let iter = (async (arg0) => {
     closure_1 = tmp2;
     const impressionId2 = impressionId.impressionId;
-    await "formatToPlainString";
+    await "format";
     const activeIosAttributionFramework = closure_130_0(closure_130_1[3]).getActiveIosAttributionFramework();
     if (null != activeIosAttributionFramework) {
       if (null != closure_130_3[activeIosAttributionFramework]) {
@@ -265,7 +265,7 @@ let closure_11 = async function _getStoreKitCredential(arg0) {
         };
       }
     }
-    await "JSON";
+    await "IconComponent";
     closure_129_2 = value;
     if (null != closure_129_2) {
       const tmp9 = { impressionToken: closure_129_2 };
@@ -276,9 +276,9 @@ let closure_11 = async function _getStoreKitCredential(arg0) {
   return iter;
 };
 let obj = {};
-let obj2 = { viewThroughSpec: { kind: fn(9885).IosAttributionFramework.AD_ATTRIBUTION_KIT } };
-obj[fn(9885).IosAttributionFramework.AD_ATTRIBUTION_KIT] = obj2;
-let obj3 = { kind: fn(9885).IosAttributionFramework.AD_ATTRIBUTION_KIT };
+let obj2 = { viewThroughSpec: { kind: fn(9896).IosAttributionFramework.AD_ATTRIBUTION_KIT } };
+obj[fn(9896).IosAttributionFramework.AD_ATTRIBUTION_KIT] = obj2;
+let obj3 = { kind: fn(9896).IosAttributionFramework.AD_ATTRIBUTION_KIT };
 let closure_4 = new LoggerDefault("IosAttribution");
 const map = new Map();
 const size = fn(2);

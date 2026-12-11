@@ -1,13 +1,13 @@
-// === Module 8290: Clickstream ===
+// === Module 8295: Clickstream ===
 
-// Module 8290 (Clickstream)
+// Module 8295 (Clickstream)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ClickstreamExperiment from "ClickstreamExperiment" /* 8291 */;
-import ClickstreamEvents from "ClickstreamEvents" /* 8292 */;
+import ClickstreamExperiment from "ClickstreamExperiment" /* 8296 */;
+import ClickstreamEvents from "ClickstreamEvents" /* 8297 */;
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
 
 require = fn;
 function isClickstreamEnabled() {

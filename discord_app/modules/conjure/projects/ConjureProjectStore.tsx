@@ -1,9 +1,9 @@
-// === Module 5421: ConjureProjectStore ===
+// === Module 5425: ConjureProjectStore ===
 
-// Module 5421 (ConjureProjectStore)
+// Module 5425 (ConjureProjectStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -71,7 +71,6 @@ let obj = null;
 const set4 = new Set();
 const map5 = new Map();
 let error = "unattempted";
-error = "unattempted";
 const Store = initializeDefault.Store;
 class ConjureProjectStore extends Store {
 }
@@ -223,9 +222,6 @@ prototype["getGuildProjectsFetchState"] = function getGuildProjectsFetchState(st
 prototype["getOwnedProjectsFetchState"] = function getOwnedProjectsFetchState() {
   return error;
 };
-prototype["getSharedWithMeProjectsFetchState"] = function getSharedWithMeProjectsFetchState() {
-  return error;
-};
 prototype["isConjureProjectApplication"] = function isConjureProjectApplication(applicationId) {
   let tmp = null != applicationId;
   if (tmp) {
@@ -285,7 +281,6 @@ obj = {
     obj = null;
     c21 = false;
     error = "unattempted";
-    error = "unattempted";
     maxProjects = null;
     c23 = false;
     map4.clear();
@@ -293,7 +288,6 @@ obj = {
   CONJURE_PROJECTS_FETCH_START: function handleProjectsFetchStart(guildId) {
     guildId = guildId.guildId;
     if (null == guildId) {
-      error = "loading";
       error = "loading";
       c15 = false;
     } else {
@@ -375,7 +369,6 @@ obj = {
       set4.add(guildId);
       const result1 = map5.set(guildId, "success");
     } else {
-      error = "success";
       c21 = true;
       error = "success";
       const _Date = Date;
@@ -387,7 +380,6 @@ obj = {
   CONJURE_PROJECTS_FETCH_FAIL: function handleProjectsFetchFail(guildId) {
     guildId = guildId.guildId;
     if (null == guildId) {
-      error = "error";
       error = "error";
       const _Date = Date;
       { type: "error", fetchedAt: null }.fetchedAt = Date.now();

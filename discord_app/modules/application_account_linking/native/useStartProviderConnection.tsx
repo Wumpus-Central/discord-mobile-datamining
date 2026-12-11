@@ -1,7 +1,7 @@
-// === Module 7682: useStartProviderConnection ===
+// === Module 7687: useStartProviderConnection ===
 
-// Module 7682 (useStartProviderConnection)
-import LinkingDefault from "Linking" /* 5947 */;
+// Module 7687 (useStartProviderConnection)
+import LinkingDefault from "Linking" /* 5950 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -26,7 +26,7 @@ export function useStartProviderConnection(provider_id) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

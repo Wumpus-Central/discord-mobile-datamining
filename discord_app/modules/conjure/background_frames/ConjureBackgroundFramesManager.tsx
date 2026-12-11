@@ -1,8 +1,8 @@
-// === Module 20268: ConjureBackgroundFramesManager ===
+// === Module 20299: ConjureBackgroundFramesManager ===
 
-// Module 20268 (ConjureBackgroundFramesManager)
+// Module 20299 (ConjureBackgroundFramesManager)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 
 const require = fn;
 function handleFrameLaunchStart() {
@@ -18,7 +18,7 @@ function handleFrameLaunchStart() {
 let closure_4 = async function _handleFrameLaunchStart(arg0) {
   closure_1 = tmp2;
   ({ applicationId: closure_129_0, frameId: closure_129_1, surface: closure_129_2 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c4 = 3;

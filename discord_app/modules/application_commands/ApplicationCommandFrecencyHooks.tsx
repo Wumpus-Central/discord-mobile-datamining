@@ -1,13 +1,13 @@
-// === Module 9960: ApplicationCommandFrecencyHooks ===
+// === Module 9971: ApplicationCommandFrecencyHooks ===
 
-// Module 9960 (ApplicationCommandFrecencyHooks)
+// Module 9971 (ApplicationCommandFrecencyHooks)
 import noop from "module_19" /* 19 */;
-import ApplicationCommandFrecencyStore_mod from "ApplicationCommandFrecencyStore" /* 9955 */;
+import ApplicationCommandFrecencyStore_mod from "ApplicationCommandFrecencyStore" /* 9966 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-let ApplicationCommandFrecencyStore = fn(9955);
+let ApplicationCommandFrecencyStore = fn(9966);
 ({ getFilteredTopCommands: c3, getTopRealCommands: closure_4 } = ApplicationCommandFrecencyStore);
 let ApplicationCommandFrecencyStore = ApplicationCommandFrecencyStore_mod;
 const UserSettingsTypes = fn(1081).UserSettingsTypes;

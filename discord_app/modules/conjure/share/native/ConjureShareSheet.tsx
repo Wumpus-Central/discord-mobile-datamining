@@ -1,16 +1,16 @@
-// === Module 13881: ConjureShareSheet ===
+// === Module 13898: ConjureShareSheet ===
 
-// Module 13881 (ConjureShareSheet)
+// Module 13898 (ConjureShareSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7646 */;
-import ActionSheet from "ActionSheet" /* 7703 */;
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 13882 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13886 */;
-import ConjureShareAccessDefault from "ConjureShareAccess" /* 13887 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
+import ActionSheet from "ActionSheet" /* 7708 */;
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 13899 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13903 */;
+import ConjureShareAccessDefault from "ConjureShareAccess" /* 13904 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -21,7 +21,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const ConjureShareSheet = "ConjureShareSheet";
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { header: { alignItems: "center", gap: nativeDefault.space.PX_12 }, body: null };
 let obj3 = { alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj2.body = { gap: nativeDefault.space.PX_16 };
@@ -49,9 +49,9 @@ export default function ConjureShareSheet(projectId) {
     str = "";
   }
   const obj3 = { header: null, children: null };
-  const obj4 = { title: intl.formatToPlainString(_modDef4379.pgxjO4, { app: str }), subtitle: null };
+  const obj4 = { title: intl.formatToPlainString(_modDef4381.pgxjO4, { app: str }), subtitle: null };
   const intl2 = util.intl;
-  obj4.subtitle = intl2.string(_modDef4379.mbybxl);
+  obj4.subtitle = intl2.string(_modDef4381.mbybxl);
   items[1] = React4(BottomSheetTitleHeader.BottomSheetTitleHeader, obj4);
   obj.children = items;
   obj3.header = hasOwnProperty(View, obj);

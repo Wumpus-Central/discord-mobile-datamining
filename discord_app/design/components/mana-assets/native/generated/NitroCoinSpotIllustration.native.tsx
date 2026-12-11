@@ -1,19 +1,19 @@
-// === Module 9527: NitroCoinSpotIllustration ===
+// === Module 9538: NitroCoinSpotIllustration ===
 
-// Module 9527 (NitroCoinSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6951 */;
-import _modDef9528 from "module_9528" /* 9528 */;
-import _modDef9529 from "module_9529" /* 9529 */;
-import _modDef9530 from "module_9530" /* 9530 */;
+// Module 9538 (NitroCoinSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6956 */;
+import _modDef9539 from "module_9539" /* 9539 */;
+import _modDef9540 from "module_9540" /* 9540 */;
+import _modDef9541 from "module_9541" /* 9541 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef9528 }, 3: null };
-let obj2 = { uri: _modDef9528 };
-obj[2] = { uri: _modDef9529 };
-const obj3 = { uri: _modDef9529 };
-obj[3] = { uri: _modDef9530 };
+let obj = { 1: null, 2: { uri: _modDef9539 }, 3: null };
+let obj2 = { uri: _modDef9539 };
+obj[2] = { uri: _modDef9540 };
+const obj3 = { uri: _modDef9540 };
+obj[3] = { uri: _modDef9541 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroCoinSpotIllustration.native.tsx");
 

@@ -1,9 +1,9 @@
-// === Module 8713: useCollectiblesData ===
+// === Module 8724: useCollectiblesData ===
 
-// Module 8713 (useCollectiblesData)
+// Module 8724 (useCollectiblesData)
 import _slicedToArray from "module_32" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8341 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8357 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8346 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8362 */;
 
 const require = globalThis.__r;
 

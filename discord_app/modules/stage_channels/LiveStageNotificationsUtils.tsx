@@ -1,8 +1,8 @@
-// === Module 14652: LiveStageNotificationsUtils ===
+// === Module 14669: LiveStageNotificationsUtils ===
 
-// Module 14652 (LiveStageNotificationsUtils)
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5619 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+// Module 14669 (LiveStageNotificationsUtils)
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 
 const require = globalThis.__r;
 

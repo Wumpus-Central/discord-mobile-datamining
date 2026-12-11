@@ -1,6 +1,6 @@
-// === Module 8631: FriendAnniversaryGate ===
+// === Module 8642: FriendAnniversaryGate ===
 
-// Module 8631 (FriendAnniversaryGate)
+// Module 8642 (FriendAnniversaryGate)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/FriendAnniversaryGate.tsx");

@@ -1,6 +1,6 @@
-// === Module 14567: AdRefreshImmediateOnFocusExperiment ===
+// === Module 14584: AdRefreshImmediateOnFocusExperiment ===
 
-// Module 14567 (AdRefreshImmediateOnFocusExperiment)
+// Module 14584 (AdRefreshImmediateOnFocusExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

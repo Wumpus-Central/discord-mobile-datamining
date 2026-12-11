@@ -1,15 +1,15 @@
-// === Module 20432: PhoenixRolloutManager ===
+// === Module 20463: PhoenixRolloutManager ===
 
-// Module 20432 (PhoenixRolloutManager)
+// Module 20463 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 17893 */;
-import LaunchClient from "LaunchClient" /* 17895 */;
-import PhoenixInstallRollout from "PhoenixInstallRollout" /* 17896 */;
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20433 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 17914 */;
+import LaunchClient from "LaunchClient" /* 17916 */;
+import PhoenixInstallRollout from "PhoenixInstallRollout" /* 17917 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20464 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13389 */;
+import MultiAccountStore from "MultiAccountStore" /* 13406 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 
 const PhoenixRolloutExperimentDefault = PhoenixRolloutExperiment;
 
@@ -35,7 +35,7 @@ let closure_10 = async function _withTimeout(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -165,7 +165,7 @@ let closure_15 = async function _applyReevaluation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -235,7 +235,7 @@ let closure_16 = async function _applyPhoenixRollout(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -260,7 +260,7 @@ let closure_16 = async function _applyPhoenixRollout(arg0) {
           closure_129_5 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -363,7 +363,7 @@ let closure_16 = async function _applyPhoenixRollout(arg0) {
           return obj;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp58) {
       c4 = tmp;
@@ -440,7 +440,7 @@ function enqueuePhoenixRollout() {
 }
 const logger = new LoggerDefault("PhoenixRolloutManager");
 const PhoenixRolloutManager = "PhoenixRolloutManager";
-let LEGACY = fn(17895).LaunchClient.LEGACY;
+let LEGACY = fn(17916).LaunchClient.LEGACY;
 let closure_17 = Promise.resolve();
 class PhoenixRolloutManager extends tmp3 {
   constructor() {

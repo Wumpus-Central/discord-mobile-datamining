@@ -1,6 +1,6 @@
-// === Module 13087: ApplicationCollectionItemFlags ===
+// === Module 13104: ApplicationCollectionItemFlags ===
 
-// Module 13087 (ApplicationCollectionItemFlags)
+// Module 13104 (ApplicationCollectionItemFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationCollectionItemFlags.tsx");

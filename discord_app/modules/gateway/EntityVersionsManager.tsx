@@ -1,18 +1,18 @@
-// === Module 20293: EntityVersionsManager ===
+// === Module 20324: EntityVersionsManager ===
 
-// Module 20293 (EntityVersionsManager)
+// Module 20324 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9797 */;
-import EmojiStore from "EmojiStore" /* 6115 */;
-import StickersStore from "StickersStore" /* 6156 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9808 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
+import StickersStore from "StickersStore" /* 6159 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 
 function handleDeletedEntityIds(guild_id) {
   importDefault = guild_id;

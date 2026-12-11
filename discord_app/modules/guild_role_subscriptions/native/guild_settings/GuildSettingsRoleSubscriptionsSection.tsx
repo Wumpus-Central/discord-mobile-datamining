@@ -1,14 +1,14 @@
-// === Module 20497: GuildSettingsRoleSubscriptionsSection ===
+// === Module 20528: GuildSettingsRoleSubscriptionsSection ===
 
-// Module 20497 (GuildSettingsRoleSubscriptionsSection)
+// Module 20528 (GuildSettingsRoleSubscriptionsSection)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5972 */;
-import TableRow from "TableRow" /* 6851 */;
-import TableRowGroup from "TableRowGroup" /* 6942 */;
-import TagsIcon from "TagsIcon" /* 11504 */;
-import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 17507 */;
-import WalletIcon from "WalletIcon" /* 20498 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+import TableRow from "TableRow" /* 6856 */;
+import TableRowGroup from "TableRowGroup" /* 6947 */;
+import TagsIcon from "TagsIcon" /* 11516 */;
+import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 17528 */;
+import WalletIcon from "WalletIcon" /* 20529 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -61,7 +61,7 @@ function HasCreatedListingsSection(arg0) {
   obj2.children = items1;
   return closure_7(TableRowGroup.TableRowGroup, obj2);
 }
-const isGuildOwner = fn(5105).isGuildOwner;
+const isGuildOwner = fn(5109).isGuildOwner;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_4, GuildSettingsSections: hasOwnProperty } = Constants);
 const jsxProd = fn(21);

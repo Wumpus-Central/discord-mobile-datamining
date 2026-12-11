@@ -1,11 +1,11 @@
-// === Module 17897: PhoenixSettingsScreen ===
+// === Module 17918: PhoenixSettingsScreen ===
 
-// Module 17897 (PhoenixSettingsScreen)
+// Module 17918 (PhoenixSettingsScreen)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10113 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10236 */;
-import switchToPhoenix from "switchToPhoenix" /* 17898 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
+import switchToPhoenix from "switchToPhoenix" /* 17919 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -27,7 +27,7 @@ const AnalyticsSections = fn(1071).AnalyticsSections;
 const PremiumTypes = fn(1391).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { flex: 1 }, content: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 }, heading: { maxWidth: 281 } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -42,8 +42,8 @@ export default function PhoenixSettingsScreen() {
     items = [closure_0.content, { paddingBottom: bottom + nativeDefault.space.PX_16 }];
     return items;
   }, items);
-  const requiresNitro = bottom(17891).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
-  let obj2 = bottom(17891);
+  const requiresNitro = bottom(17912).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
+  let obj2 = bottom(17912);
   const items1 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items1, () => closure_0(dependencyMap[22]).isPremium(currentUser.getCurrentUser(), TIER_2.TIER_2));
   let obj3 = require("initialize");
@@ -63,7 +63,7 @@ export default function PhoenixSettingsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ export default function PhoenixSettingsScreen() {
           c4 = 0;
           v2(false);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp22) {
         closure_3 = tmp22;
@@ -136,59 +136,59 @@ export default function PhoenixSettingsScreen() {
   const callback2 = noop.useCallback(() => callback(switchToPhoenix.cancelSwitchToPhoenix), items3);
   const intl = tmp5(1113).intl;
   const string = intl.string;
-  const tmp2Result = bottom(4859);
+  const tmp2Result = bottom(4861);
   if (tmp12) {
     obj6.title = string(tmp2Result["zq7l/x"]);
     const intl4 = tmp5(1113).intl;
     const tmp5Result = tmp5(1381);
-    const tmp2Result2 = tmp2(4859);
+    const tmp2Result2 = tmp2(4861);
     obj6.note = intl4.string(tmp5(1381).isAndroid() ? tmp2Result2.EbZ9Ec : tmp2Result2.sDKQNC);
     if (shouldLaunchPhoenix) {
       const obj7 = { variant: "secondary", text: null, loading: null, onPress: null };
       const intl6 = tmp5(1113).intl;
-      obj7.text = intl6.string(tmp2(4859).TUZMAM);
+      obj7.text = intl6.string(tmp2(4861).TUZMAM);
       obj7.loading = tmp10;
       obj7.onPress = callback2;
       let obj8 = obj7;
     } else {
       obj8 = { variant: "primary", icon: null, text: null, loading: null, onPress: null };
       const obj9 = { size: "sm", color: tmp2(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-      obj8.icon = closure_10(tmp5(14624).FireIcon, obj9);
+      obj8.icon = closure_10(tmp5(14641).FireIcon, obj9);
       const intl5 = tmp5(1113).intl;
-      obj8.text = intl5.string(tmp2(4859).vVxb4Y);
+      obj8.text = intl5.string(tmp2(4861).vVxb4Y);
       obj8.loading = tmp10;
       obj8.onPress = callback1;
     }
-    obj6.action = closure_10(tmp5(5773).Button, obj8);
+    obj6.action = closure_10(tmp5(5776).Button, obj8);
     const isAndroidResult = tmp5(1381).isAndroid();
   } else {
     obj6.title = string(tmp2Result.y9iUhJ);
     const intl2 = tmp5(1113).intl;
-    obj6.body = intl2.string(tmp2(4859)["4AA4MK"]);
-    const obj10 = { variant: "expressive", icon: tmp2(8601), text: null, onPress: null };
+    obj6.body = intl2.string(tmp2(4861)["4AA4MK"]);
+    const obj10 = { variant: "expressive", icon: tmp2(8612), text: null, onPress: null };
     const intl3 = tmp5(1113).intl;
-    obj10.text = intl3.string(tmp2(4859).SdwcaZ);
+    obj10.text = intl3.string(tmp2(4861).SdwcaZ);
     obj10.onPress = openNitroUpgrade;
-    obj6.action = closure_10(tmp5(5773).Button, obj10);
+    obj6.action = closure_10(tmp5(5776).Button, obj10);
     ({ body, note } = obj6);
     const obj11 = { style: tmp.container, contentContainerStyle: memo, children: null };
     ({ title, action } = obj6);
     const obj12 = { spacing: tmp2(575).space.PX_16, children: null };
     const obj13 = { spacing: tmp2(575).space.PX_8, children: null };
     const obj14 = { variant: "display-sm", style: tmp.heading, children: title };
-    const items4 = [closure_10(tmp5(5759).Heading, obj14), , ];
+    const items4 = [closure_10(tmp5(5762).Heading, obj14), , ];
     const obj15 = { variant: "body-sm/medium", color: "text-subtle", children: null };
     const intl7 = tmp5(1113).intl;
-    obj15.children = intl7.string(tmp2(4859).Ej7Ybg);
-    items4[1] = closure_10(tmp5(5759).Text, obj15);
+    obj15.children = intl7.string(tmp2(4861).Ej7Ybg);
+    items4[1] = closure_10(tmp5(5762).Text, obj15);
     let tmp16Result = null;
     if (null != body) {
       const obj16 = { variant: "body-sm/medium", color: "text-subtle", children: body };
-      tmp16Result = closure_10(tmp5(5759).Text, obj16);
+      tmp16Result = closure_10(tmp5(5762).Text, obj16);
     }
     items4[2] = tmp16Result;
     obj13.children = items4;
-    const items5 = [closure_11(tmp5(5758).Stack, obj13), ];
+    const items5 = [closure_11(tmp5(5761).Stack, obj13), ];
     const obj17 = { spacing: tmp2(575).space.PX_12, children: null };
     let tmp28 = null;
     if (!isPhoenixRolloutForced) {
@@ -198,13 +198,13 @@ export default function PhoenixSettingsScreen() {
     let tmp16Result2 = null;
     if (null != note) {
       const obj18 = { variant: "body-xs/normal", color: "text-subtle", children: note };
-      tmp16Result2 = closure_10(tmp5(5759).Text, obj18);
+      tmp16Result2 = closure_10(tmp5(5762).Text, obj18);
     }
     items6[1] = tmp16Result2;
     obj17.children = items6;
-    items5[1] = closure_11(tmp5(5758).Stack, obj17);
+    items5[1] = closure_11(tmp5(5761).Stack, obj17);
     obj12.children = items5;
-    obj11.children = closure_11(tmp5(5758).Stack, obj12);
+    obj11.children = closure_11(tmp5(5761).Stack, obj12);
     return closure_10(ScrollView, obj11);
   }
   const tmp9 = _slicedToArray(noop.useState(false), 2);

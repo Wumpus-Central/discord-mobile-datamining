@@ -1,7 +1,7 @@
-// === Module 9810: SafePostTTIScheduler ===
+// === Module 9821: SafePostTTIScheduler ===
 
-// Module 9810 (SafePostTTIScheduler)
-import PostTTIScheduler from "PostTTIScheduler" /* 9811 */;
+// Module 9821 (SafePostTTIScheduler)
+import PostTTIScheduler from "PostTTIScheduler" /* 9822 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_startup/PostTTIScheduler/SafePostTTIScheduler.tsx");

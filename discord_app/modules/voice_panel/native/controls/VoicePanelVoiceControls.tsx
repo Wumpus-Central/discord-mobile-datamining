@@ -1,25 +1,27 @@
-// === Module 20172: VoicePanelVoiceControls ===
+// === Module 20203: VoicePanelVoiceControls ===
 
-// Module 20172 (VoicePanelVoiceControls)
+// Module 20203 (VoicePanelVoiceControls)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import Stack_Stack from "Stack/Stack" /* 5758 */;
-import TableRowGroup from "TableRowGroup" /* 6942 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11617 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12931 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14433 */;
-import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14453 */;
-import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14670 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20048 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20167 */;
-import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20173 */;
-import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20183 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import TableRowGroup from "TableRowGroup" /* 6947 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11629 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12948 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14434 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 14450 */;
+import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 14470 */;
+import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 14687 */;
+import useCanInviteMembers from "useCanInviteMembers" /* 18750 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20079 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20198 */;
+import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20204 */;
+import StreamVolumeMovedNoticeDefault from "StreamVolumeMovedNotice" /* 20214 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import module_1659 from "module_1659" /* 1659 */;
 
 const require = globalThis.__r;
@@ -29,10 +31,10 @@ require = fn;
 function NOOP() {
 
 }
-const CONTROLS_DRAWER_HEADER_EXPANDED_SIZE = fn(11657).CONTROLS_DRAWER_HEADER_EXPANDED_SIZE;
+const CONTROLS_DRAWER_HEADER_EXPANDED_SIZE = fn(11669).CONTROLS_DRAWER_HEADER_EXPANDED_SIZE;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { scrollView: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 }, scrollViewScreenReader: null, blurRegion: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 };
 obj.scrollViewScreenReader = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, marginTop: CONTROLS_DRAWER_HEADER_EXPANDED_SIZE };
@@ -50,102 +52,110 @@ let closure_10 = noop.memo(function ListItems(arg0) {
   const tmp7 = useSelectedActiveStreamDefault(channel);
   const obj3 = MobileAudioOutputExperimentDefault;
   const isStageUnifiedCall = StageChannelUnifiedCallExperiment.useIsStageUnifiedCall(channel, "VoicePanelVoiceControls");
-  let tmp10 = tmp3;
-  if (tmp3) {
-    tmp10 = isStageUnifiedCall;
-  }
-  if (tmp10) {
-    const obj5 = { channel, openTab };
-    tmp10 = hasOwnProperty(VoicePanelVoiceControlsButtons.StageButtons, obj5);
-  }
-  items = [tmp10, , , , , , , ];
+  const canInviteMembers = useCanInviteMembers.useCanInviteMembers(channel.id);
   let tmp12 = tmp3;
   if (tmp3) {
-    tmp12 = !isStageUnifiedCall;
+    tmp12 = isStageUnifiedCall;
   }
-  if (!tmp12) {
-    items[1] = tmp12;
-    let tmp16 = !isStageUnifiedCall;
+  if (tmp12) {
+    const obj6 = { channel, openTab };
+    tmp12 = hasOwnProperty(VoicePanelVoiceControlsButtons.StageButtons, obj6);
+  }
+  items = [tmp12, , , , , , , ];
+  let tmp14 = tmp3;
+  if (tmp3) {
+    tmp14 = !isStageUnifiedCall;
+  }
+  if (!tmp14) {
+    items[1] = tmp14;
+    let tmp18 = !isStageUnifiedCall;
     if (!isStageUnifiedCall) {
-      const obj6 = { channel, connected: tmp3 };
-      tmp16 = hasOwnProperty(VoicePanelVoiceControlsButtons.GameConsoles, obj6);
+      const obj7 = { channel, connected: tmp3 };
+      tmp18 = hasOwnProperty(VoicePanelVoiceControlsButtons.GameConsoles, obj7);
     }
-    items[2] = tmp16;
+    items[2] = tmp18;
     if (obj3.useConfig({ location: "VoicePanelVoiceControls" }).nonContextualStreamOutputPresent) {
       let StreamVolumeItem = VoicePanelVoiceControlsButtons.StreamVolumeItem;
     } else {
       StreamVolumeItem = StreamVolumeMovedNoticeDefault;
     }
     items[3] = hasOwnProperty(StreamVolumeItem, {});
-    const obj7 = { title: null, hasIcons: true, children: null };
+    const obj8 = { title: null, hasIcons: true, children: null };
     const intl = util.intl;
-    obj7.title = intl.string(util.t.dsXapM);
+    obj8.title = intl.string(util.t.dsXapM);
     const items1 = [hasOwnProperty(VoicePanelVoiceControlsButtons.DeafenSwitch, {}), , , , ];
-    const obj8 = { channel, connected: tmp3 };
-    items1[1] = hasOwnProperty(VoicePanelVoiceControlsButtons.AudioRouteButton, obj8);
-    let tmp18Result = !isStageUnifiedCall;
+    const obj9 = { channel, connected: tmp3 };
+    items1[1] = hasOwnProperty(VoicePanelVoiceControlsButtons.AudioRouteButton, obj9);
+    let tmp20Result = !isStageUnifiedCall;
     if (!isStageUnifiedCall) {
-      const obj9 = { channelId };
-      tmp18Result = hasOwnProperty(VoicePanelVoiceControlsButtons.HideNonVideoParticipants, obj9);
+      const obj10 = { channelId };
+      tmp20Result = hasOwnProperty(VoicePanelVoiceControlsButtons.HideNonVideoParticipants, obj10);
     }
-    items1[2] = tmp18Result;
+    items1[2] = tmp20Result;
     items1[3] = hasOwnProperty(VoicePanelVoiceControlsButtons.HideSelfVideo, {});
-    let tmp18Result3 = tmp3;
+    let tmp20Result3 = tmp3;
     if (tmp3) {
-      const obj10 = { channel, connected: tmp3 };
-      tmp18Result3 = hasOwnProperty(VoicePanelVoiceControlsButtons.InviteButton, obj10);
+      tmp20Result3 = canInviteMembers;
     }
-    items1[4] = tmp18Result3;
-    obj7.children = items1;
-    items[4] = timestampProducer(TableRowGroup.TableRowGroup, obj7);
+    if (tmp20Result3) {
+      tmp20Result3 = !tmp10;
+    }
+    if (tmp20Result3) {
+      const obj11 = { channel, connected: tmp3 };
+      tmp20Result3 = hasOwnProperty(VoicePanelVoiceControlsButtons.InviteButton, obj11);
+    }
+    items1[4] = tmp20Result3;
+    obj8.children = items1;
+    items[4] = timestampProducer(TableRowGroup.TableRowGroup, obj8);
     items[5] = hasOwnProperty(UserSettingsVoiceProcessing.VoiceProcessingOptions, {});
-    const obj11 = { guildId: channel.guild_id };
-    const items2 = [hasOwnProperty(VoicePanelVoiceControlsButtons.VoiceSettingsButton, obj11), ];
-    let tmp18Result4 = null != tmp7;
-    if (tmp18Result4) {
-      const obj12 = { stream: tmp7 };
-      tmp18Result4 = hasOwnProperty(VoicePanelVoiceControlsButtons.ReportStreamIssueButton, obj12);
+    const obj12 = { guildId: channel.guild_id };
+    const items2 = [hasOwnProperty(VoicePanelVoiceControlsButtons.VoiceSettingsButton, obj12), ];
+    let tmp20Result4 = null != tmp7;
+    if (tmp20Result4) {
+      const obj13 = { stream: tmp7 };
+      tmp20Result4 = hasOwnProperty(VoicePanelVoiceControlsButtons.ReportStreamIssueButton, obj13);
     }
-    const obj13 = { hasIcons: true, children: null };
-    items2[1] = tmp18Result4;
-    obj13.children = items2;
-    items[6] = timestampProducer(TableRowGroup.TableRowGroup, obj13);
-    let tmp9Result = null;
+    const obj14 = { hasIcons: true, children: null };
+    items2[1] = tmp20Result4;
+    obj14.children = items2;
+    items[6] = timestampProducer(TableRowGroup.TableRowGroup, obj14);
+    let tmp11Result = null;
     if (tmp3) {
-      tmp9Result = null;
+      tmp11Result = null;
       if (setting) {
-        tmp9Result = null;
+        tmp11Result = null;
         if (embeddedActivityLaunchability === getEmbeddedActivityLaunchability.EmbeddedActivityLaunchability.CAN_LAUNCH) {
-          const obj14 = { title: null, hasIcons: true, children: null };
+          const obj15 = { title: null, hasIcons: true, children: null };
           const intl2 = util.intl;
-          obj14.title = intl2.string(util.t.J6rqB7);
+          obj15.title = intl2.string(util.t.J6rqB7);
           const items3 = [hasOwnProperty(VoicePanelVoiceControlsButtons.LeaveActivitiesButton, {}), hasOwnProperty(VoicePanelVoiceControlsButtons.ShareActivityLogsButton, {}), hasOwnProperty(VoicePanelVoiceControlsButtons.ToggleShowActivitiesDebugOverlay, {})];
-          obj14.children = items3;
-          tmp9Result = timestampProducer(TableRowGroup.TableRowGroup, obj14);
+          obj15.children = items3;
+          tmp11Result = timestampProducer(TableRowGroup.TableRowGroup, obj15);
         }
       }
     }
-    const obj15 = { spacing: 24, children: null };
-    items[7] = tmp9Result;
-    obj15.children = items;
-    return timestampProducer(Stack_Stack.Stack, obj15);
+    const obj16 = { spacing: 24, children: null };
+    items[7] = tmp11Result;
+    obj16.children = items;
+    return timestampProducer(Stack_Stack.Stack, obj16);
   } else {
-    const obj16 = { openTab };
-    const items4 = [hasOwnProperty(VoicePanelVoiceControlsButtons.ActivitiesButton, obj16), ];
+    const obj17 = { openTab };
+    const items4 = [hasOwnProperty(VoicePanelVoiceControlsButtons.ActivitiesButton, obj17), ];
     if (MobileGoLiveEntrypointExperiment.MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT === treatment) {
-      const obj17 = { openTab };
-      let tmp13Result = hasOwnProperty(VoicePanelVoiceControlsButtons.ChatButton, obj17);
-      const obj18 = { hasIcons: true, children: null };
-      items4[1] = tmp13Result;
-      obj18.children = items4;
-      timestampProducer(TableRowGroup.TableRowGroup, obj18);
+      const obj18 = { openTab };
+      let tmp15Result = hasOwnProperty(VoicePanelVoiceControlsButtons.ChatButton, obj18);
+      const obj19 = { hasIcons: true, children: null };
+      items4[1] = tmp15Result;
+      obj19.children = items4;
+      timestampProducer(TableRowGroup.TableRowGroup, obj19);
     } else if (MobileGoLiveEntrypointExperiment.MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_SOUNDBOARD !== treatment) {
-      const obj19 = { channel };
-      tmp13Result = hasOwnProperty(VoicePanelVoiceControlsButtons.ScreenshareButton, obj19);
+      const obj20 = { channel };
+      tmp15Result = hasOwnProperty(VoicePanelVoiceControlsButtons.ScreenshareButton, obj20);
     }
-    const obj20 = { channel };
-    tmp13Result = hasOwnProperty(VoicePanelVoiceControlsButtons.SoundboardButton, obj20);
+    const obj21 = { channel };
+    tmp15Result = hasOwnProperty(VoicePanelVoiceControlsButtons.SoundboardButton, obj21);
   }
+  tmp10 = useIsVoiceChannelFullDefault(channel);
 });
 const scrollIndicatorInsets = { top: CONTROLS_DRAWER_HEADER_EXPANDED_SIZE };
 let closure_13 = { code: "(function VoicePanelVoiceControlsTsx1({offset:offset}){let[isScrolled]=this.__closure;isScrolled.set(offset>0);})" };
@@ -207,7 +217,7 @@ export default noop.memo(function VoicePanelVoiceControls(isVisible) {
   let tmp16Result = !isScreenReaderEnabled;
   if (!isScreenReaderEnabled) {
     const obj6 = { style: tmp.blurRegion };
-    tmp16Result = closure_5(tmp2(tmp3[27]), obj6);
+    tmp16Result = closure_5(tmp2(tmp3[29]), obj6);
   }
   const items6 = [tmp16Result, , ];
   let tmp16Result3 = null != stateFromStores;
@@ -223,7 +233,7 @@ export default noop.memo(function VoicePanelVoiceControls(isVisible) {
   let tmp16Result4 = !isScreenReaderEnabled;
   if (!isScreenReaderEnabled) {
     const obj8 = { shown: sharedValue, style: tmp.blurRegion };
-    tmp16Result4 = closure_5(tmp2(tmp3[29]), obj8);
+    tmp16Result4 = closure_5(tmp2(tmp3[31]), obj8);
   }
   children[1] = tmp16Result4;
   return closure_6(closure_7, { children });

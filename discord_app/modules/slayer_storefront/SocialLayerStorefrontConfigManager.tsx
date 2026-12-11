@@ -1,8 +1,8 @@
-// === Module 15678: SocialLayerStorefrontConfigManager ===
+// === Module 15695: SocialLayerStorefrontConfigManager ===
 
-// Module 15678 (SocialLayerStorefrontConfigManager)
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10411 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+// Module 15695 (SocialLayerStorefrontConfigManager)
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10420 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 
 require = fn;
 class SocialLayerStorefrontConfigManager extends tmp2 {

@@ -1,6 +1,6 @@
-// === Module 6508: CheckpointCharacterAura ===
+// === Module 6511: CheckpointCharacterAura ===
 
-// Module 6508 (CheckpointCharacterAura)
+// Module 6511 (CheckpointCharacterAura)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCharacterAura.tsx");

@@ -1,33 +1,33 @@
-// === Module 15906: CheckpointProfileEntrypoint ===
+// === Module 15924: CheckpointProfileEntrypoint ===
 
-// Module 15906 (CheckpointProfileEntrypoint)
+// Module 15924 (CheckpointProfileEntrypoint)
 import jsxProd from "jsxProd" /* 21 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import openCheckpoint from "openCheckpoint" /* 12610 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import openCheckpoint from "openCheckpoint" /* 12627 */;
 import size from "module_2" /* 2 */;
 
 function CheckpointProfileEntrypointRow(source) {
   source = source.source;
-  const checkpointQAMode = source(6542).useCheckpointQAMode("CheckpointProfileEntrypoint");
+  const checkpointQAMode = source(6545).useCheckpointQAMode("CheckpointProfileEntrypoint");
   const obj2 = { label: null, subLabel: null, icon: null, onPress: null, onLongPress: null, arrow: true, start: true, end: true };
   const intl = source(1113).intl;
-  obj2.label = intl.string(checkpointQAMode(3597)["8hclXY"]);
+  obj2.label = intl.string(checkpointQAMode(3599)["8hclXY"]);
   const intl2 = source(1113).intl;
-  obj2.subLabel = intl2.string(checkpointQAMode(3597).BFc4lY);
-  const obj = source(6542);
-  obj2.icon = jsx(source(6851).TableRow.Icon, { IconComponent: source(14734).ExperimentalCheckpointIcon });
+  obj2.subLabel = intl2.string(checkpointQAMode(3599).BFc4lY);
+  const obj = source(6545);
+  obj2.icon = jsx(source(6856).TableRow.Icon, { IconComponent: source(14751).ExperimentalCheckpointIcon });
   obj2.onPress = function onPress() {
     return openCheckpoint.openCheckpoint(source);
   };
   let fn;
   if ("off" !== checkpointQAMode) {
     fn = () => {
-      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15907, dependencyMap.paths), "CheckpointTestingActionSheet", { mode: checkpointQAMode });
+      ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15925, dependencyMap.paths), "CheckpointTestingActionSheet", { mode: checkpointQAMode });
     };
   }
   obj2.onLongPress = fn;
-  return jsx(source(6851).TableRow, { label: null, subLabel: null, icon: null, onPress: null, onLongPress: null, arrow: true, start: true, end: true });
+  return jsx(source(6856).TableRow, { label: null, subLabel: null, icon: null, onPress: null, onLongPress: null, arrow: true, start: true, end: true });
 }
 const jsx = jsxProd.jsx;
 const result = size.fileFinishedImporting("modules/checkpoint/native/components/CheckpointProfileEntrypoint.tsx");

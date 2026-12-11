@@ -1,8 +1,8 @@
-// === Module 20613: SoundboardSoundEditModalRootScreen ===
+// === Module 20644: SoundboardSoundEditModalRootScreen ===
 
-// Module 20613 (SoundboardSoundEditModalRootScreen)
+// Module 20644 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11519 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11531 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -12,13 +12,13 @@ const require = globalThis.__r;
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const SoundboardConstants = fn(6739);
+const SoundboardConstants = fn(6744);
 ({ MAX_LENGTH_SOUND_NAME: closure_8, MAX_SOUND_LENGTH_SECONDS: closure_9 } = SoundboardConstants);
 const EmojiConstants = fn(1392);
 ({ EMOJI_URL_BASE_SIZE: closure_10, EmojiIntention: closure_11 } = EmojiConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { padding: nativeDefault.space.PX_16 }, label: null, previewButton: null, emojiPreview: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.label = { marginTop: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_8 };
@@ -113,7 +113,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         while (true) {
@@ -223,7 +223,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -254,7 +254,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 obj5.localSource = tmp77;
                 obj5.durationMs = first4;
                 obj5.trim = first5;
-                ref.current = emojiId(20608).createSoundboardSound(obj5);
+                ref.current = emojiId(20639).createSoundboardSound(obj5);
                 v4 = 3;
                 c7 = 1;
                 const obj8 = { value: ref.current, done: false };
@@ -273,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 obj9.emojiName = emojiName;
                 v4 = 4;
                 c7 = 1;
-                const obj10 = { value: emojiId(11835).updateSound(obj9), done: false };
+                const obj10 = { value: emojiId(11848).updateSound(obj9), done: false };
                 return obj10;
               }
             }
@@ -288,7 +288,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
         } else if (2 === tmp8) {
           c5 = 1;
           closure_130_2 = closure_4;
-          const tmp41 = new emojiName(5913)(closure_130_2);
+          const tmp41 = new emojiName(5916)(closure_130_2);
           closure_130_0 = tmp41;
           firstFieldErrorMessage = closure_130_0.getFirstFieldErrorMessage("name");
           if (null != firstFieldErrorMessage) {
@@ -304,8 +304,8 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             const obj12 = { value: undefined, done: true };
             return obj12;
           }
-          emojiId(5949).presentError(closure_130_0.getAnyErrorMessage());
-          const obj3 = emojiId(5949);
+          emojiId(5952).presentError(closure_130_0.getAnyErrorMessage());
+          const obj3 = emojiId(5952);
         } else {
           if (3 === tmp8) {
             if (arg0 === 1) {

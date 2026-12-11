@@ -1,11 +1,11 @@
-// === Module 18761: CallTransferDevices ===
+// === Module 18787: CallTransferDevices ===
 
-// Module 18761 (CallTransferDevices)
-import _modDef3533 from "module_3533" /* 3533 */;
-import DeviceType from "DeviceType" /* 18762 */;
+// Module 18787 (CallTransferDevices)
+import _modDef3535 from "module_3535" /* 3535 */;
+import DeviceType from "DeviceType" /* 18788 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SessionsStore from "SessionsStore" /* 5442 */;
-import CallTransferStore from "CallTransferStore" /* 15602 */;
+import SessionsStore from "SessionsStore" /* 5446 */;
+import CallTransferStore from "CallTransferStore" /* 15619 */;
 
 const require = globalThis.__r;
 
@@ -79,7 +79,7 @@ let closure_8 = async function _getLocalTransferDeviceInfo() {
 };
 const re5 = /^(DESKTOP|LAPTOP)-[A-Z0-9]{7}$/i;
 let closure_6 = { ios: "ios", android: "android", macos: "mac", windows: "windows", linux: "linux" };
-let obj = { iphone: _modDef3533.IOfV3x, ipad: _modDef3533.iDW5G5, android_phone: _modDef3533.zKgXUd, android_tablet: _modDef3533.SdgFJP, mac: _modDef3533.PLgAGy, macbook: _modDef3533.bhO39t, windows_desktop: _modDef3533.lkFZEk, windows_laptop: _modDef3533.BqYryl, linux_desktop: _modDef3533.RwbjOr, linux_laptop: _modDef3533["Vg/Uvb"], laptop: _modDef3533.Wm4OMS, desktop: _modDef3533.oRVh5u, browser: _modDef3533["s4p+ge"] };
+let obj = { iphone: _modDef3535.IOfV3x, ipad: _modDef3535.iDW5G5, android_phone: _modDef3535.zKgXUd, android_tablet: _modDef3535.SdgFJP, mac: _modDef3535.PLgAGy, macbook: _modDef3535.bhO39t, windows_desktop: _modDef3535.lkFZEk, windows_laptop: _modDef3535.BqYryl, linux_desktop: _modDef3535.RwbjOr, linux_laptop: _modDef3535["Vg/Uvb"], laptop: _modDef3535.Wm4OMS, desktop: _modDef3535.oRVh5u, browser: _modDef3535["s4p+ge"] };
 let items = [SessionsStore, CallTransferStore];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferDevices.tsx");

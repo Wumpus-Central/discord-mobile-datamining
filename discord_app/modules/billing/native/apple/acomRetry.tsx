@@ -1,8 +1,8 @@
-// === Module 10290: acomRetry ===
+// === Module 10299: acomRetry ===
 
-// Module 10290 (acomRetry)
+// Module 10299 (acomRetry)
 import networkAwareRetryDefault from "networkAwareRetry" /* 1481 */;
-import ErrorUtilsAll from "ErrorUtils" /* 10286 */;
+import ErrorUtilsAll from "ErrorUtils" /* 10295 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function parseACOMErrorCode(message) {
@@ -85,7 +85,7 @@ export function retryACOMRequest(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

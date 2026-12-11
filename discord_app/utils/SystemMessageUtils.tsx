@@ -1,25 +1,25 @@
-// === Module 8488: SystemMessageUtils ===
+// === Module 8493: SystemMessageUtils ===
 
-// Module 8488 (SystemMessageUtils)
+// Module 8493 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5854 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6167 */;
-import useMessageAuthor from "useMessageAuthor" /* 6543 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6845 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8450 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8489 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8490 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8492 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8493 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8494 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import useMessageAuthor from "useMessageAuthor" /* 6546 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6850 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8455 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8494 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8495 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8497 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8498 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8499 */;
 import _slicedToArray from "module_32" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5181 */;
+import MessageRecord from "MessageRecord" /* 5185 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -89,10 +89,15 @@ export default {
         return astToStringResult1;
       } else if (constants.CHANNEL_NAME_CHANGE === type) {
         const intl16 = util.intl;
-        const obj58 = markup_MarkupParser;
-        const t = util.t;
+        if (isForumPost.isForumPost()) {
+          let prop = util.t["qa0e/n"];
+        } else {
+          const t = util.t;
+          prop = isForumPost.isThread() ? t.yREUp4 : t.XCPMEG;
+          const isThreadResult = isForumPost.isThread();
+        }
         const obj9 = { username: name, usernameOnClick, channelName: mentions.content };
-        return obj58.astToString(intl16.formatToParts(isForumPost.isForumPost() ? t["qa0e/n"] : t.XCPMEG, obj9));
+        return markup_MarkupParser.astToString(intl16.formatToParts(prop, obj9));
       } else if (constants.CHANNEL_ICON_CHANGE === type) {
         const intl15 = util.intl;
         const obj10 = { username: name, usernameOnClick };

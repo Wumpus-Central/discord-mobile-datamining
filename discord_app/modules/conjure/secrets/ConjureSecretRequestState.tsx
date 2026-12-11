@@ -1,9 +1,9 @@
-// === Module 19194: ConjureSecretRequestState ===
+// === Module 19223: ConjureSecretRequestState ===
 
-// Module 19194 (ConjureSecretRequestState)
+// Module 19223 (ConjureSecretRequestState)
 import util from "util" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import conjureChatTurns from "conjureChatTurns" /* 7802 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import conjureChatTurns from "conjureChatTurns" /* 7807 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,10 +11,10 @@ require = fn;
 function isSecretsSavedMessage(content) {
   const trimmed = content.content.trim();
   const intl = util.intl;
-  let tmp5 = trimmed === intl.string(_modDef4379.UGqnoV);
+  let tmp5 = trimmed === intl.string(_modDef4381.UGqnoV);
   if (!tmp5) {
     const intl2 = util.intl;
-    tmp5 = trimmed === intl2.string(_modDef4379.sMQt5O);
+    tmp5 = trimmed === intl2.string(_modDef4381.sMQt5O);
   }
   return tmp5;
 }

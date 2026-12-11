@@ -1,8 +1,8 @@
-// === Module 12121: useDownloadedFile ===
+// === Module 12133: useDownloadedFile ===
 
-// Module 12121 (useDownloadedFile)
+// Module 12133 (useDownloadedFile)
 import util from "util" /* 1113 */;
-import FileSizeUtils from "FileSizeUtils" /* 5918 */;
+import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -12,11 +12,11 @@ let c5 = "utf-8";
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/media/useDownloadedFile.tsx");
 
-export function getBytesLeftNotice(MAX_STICKER_FILE_SIZE) {
+export function getBytesLeftNotice(bytesLeft) {
   let str = "";
-  if (MAX_STICKER_FILE_SIZE > 0) {
+  if (bytesLeft > 0) {
     const intl = util.intl;
-    const obj = { formattedBytes: FileSizeUtils.formatKbSize(MAX_STICKER_FILE_SIZE) };
+    const obj = { formattedBytes: FileSizeUtils.formatKbSize(bytesLeft) };
     const _HermesInternal = HermesInternal;
     str = "... " + intl.formatToPlainString(util.t["1+gGcK"], obj);
   }

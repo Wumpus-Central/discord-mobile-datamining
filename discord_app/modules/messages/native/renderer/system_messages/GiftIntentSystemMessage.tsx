@@ -1,13 +1,13 @@
-// === Module 8627: GiftIntentSystemMessage ===
+// === Module 8638: GiftIntentSystemMessage ===
 
-// Module 8627 (GiftIntentSystemMessage)
+// Module 8638 (GiftIntentSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8437 */;
-import _modDef8440 from "module_8440" /* 8440 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8465 */;
-import GiftIntentEmbed from "GiftIntentEmbed" /* 8628 */;
-import EphemeralIndication from "EphemeralIndication" /* 8640 */;
-import createStyles from "createStyles" /* 5238 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8442 */;
+import _modDef8445 from "module_8445" /* 8445 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8470 */;
+import GiftIntentEmbed from "GiftIntentEmbed" /* 8639 */;
+import EphemeralIndication from "EphemeralIndication" /* 8651 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = createStyles.createNativeStyleProperties({ iconTintColor: nativeDefault.colors.BACKGROUND_BRAND, iconDividerColor: nativeDefault.colors.ICON_STRONG });
@@ -25,7 +25,7 @@ export function createGiftIntentSystemMessage(message) {
     const tmp5 = closure_3(theme);
     obj3.ephemeralIndication = EphemeralIndication.createEphemeralIndication(message);
     const tmpResult = EphemeralIndication;
-    obj3.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8440);
+    obj3.iconUrl = renderer_EmbedUtils.getAssetUriForEmbed(_modDef8445);
     ({ iconTintColor: obj2.iconTintColor, iconDividerColor: obj2.iconDividerColor } = tmp5);
     return obj3;
   }

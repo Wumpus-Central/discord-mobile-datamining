@@ -1,9 +1,9 @@
-// === Module 7838: releaseConjurePreviewFrame ===
+// === Module 7843: releaseConjurePreviewFrame ===
 
-// Module 7838 (releaseConjurePreviewFrame)
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7823 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7839 */;
-import leaveFrame from "leaveFrame" /* 7840 */;
+// Module 7843 (releaseConjurePreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7828 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7844 */;
+import leaveFrame from "leaveFrame" /* 7845 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 
 require = fn;

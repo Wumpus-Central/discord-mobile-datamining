@@ -1,9 +1,9 @@
-// === Module 11032: ForumComposerModalActionCreators ===
+// === Module 11043: ForumComposerModalActionCreators ===
 
-// Module 11032 (ForumComposerModalActionCreators)
+// Module 11043 (ForumComposerModalActionCreators)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import Tracking from "Tracking" /* 8270 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import Tracking from "Tracking" /* 8275 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "create-forum-post";
@@ -19,7 +19,7 @@ export function openCreateForumPostModal(guildId) {
   }
   const obj2 = { guildId: guildId.guildId, channelId: guildId.parentChannelId, location: guildId.analyticsLocationObject };
   tmp4 = null != guildId.isEdit && guildId.isEdit;
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11033, dependencyMap.paths), guildId, c3);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(11044, dependencyMap.paths), guildId, c3);
 }
 export function closeCreateForumPostModal() {
   let flag = arg0;

@@ -1,7 +1,7 @@
-// === Module 9933: usePipDimensions ===
+// === Module 9944: usePipDimensions ===
 
-// Module 9933 (usePipDimensions)
-import DeviceOrientation from "DeviceOrientation" /* 8967 */;
+// Module 9944 (usePipDimensions)
+import DeviceOrientation from "DeviceOrientation" /* 8978 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

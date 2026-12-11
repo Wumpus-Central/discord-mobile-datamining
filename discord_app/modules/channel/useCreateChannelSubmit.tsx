@@ -1,7 +1,7 @@
-// === Module 9187: useCreateChannelSubmit ===
+// === Module 9198: useCreateChannelSubmit ===
 
-// Module 9187 (useCreateChannelSubmit)
-import CreateChannelActionCreatorsDefault from "CreateChannelActionCreators" /* 9188 */;
+// Module 9198 (useCreateChannelSubmit)
+import CreateChannelActionCreatorsDefault from "CreateChannelActionCreators" /* 9199 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -28,7 +28,7 @@ export default function useCreateChannelSubmit(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ export default function useCreateChannelSubmit(arg0) {
             let guild_id;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp8) {
           if (arg0 === 1) {
@@ -100,7 +100,7 @@ export default function useCreateChannelSubmit(arg0) {
           if (3 === tmp8) {
             c6 = 1;
             closure_131_14 = closure_5;
-            const AccessibilityAnnouncer = closure_0(5245).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = closure_0(5249).AccessibilityAnnouncer;
             const intl = closure_0(1113).intl;
             AccessibilityAnnouncer.announce(intl.string(closure_0(1113).t["0SbUzm"]));
             const body = closure_131_14.body;
@@ -131,7 +131,7 @@ export default function useCreateChannelSubmit(arg0) {
               id = closure_131_11.id;
               guild_id = closure_131_11.guild_id;
               if (null != id) {
-                const AccessibilityAnnouncer2 = closure_0(5245).AccessibilityAnnouncer;
+                const AccessibilityAnnouncer2 = closure_0(5249).AccessibilityAnnouncer;
                 const intl2 = closure_0(1113).intl;
                 const obj9 = { name: closure_131_5 };
                 AccessibilityAnnouncer2.announce(intl2.formatToPlainString(closure_0(1113).t.Wke70b, obj9));

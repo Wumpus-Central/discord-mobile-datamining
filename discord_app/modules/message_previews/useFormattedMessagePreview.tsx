@@ -1,16 +1,16 @@
-// === Module 10910: useFormattedMessagePreview ===
+// === Module 10921: useFormattedMessagePreview ===
 
-// Module 10910 (useFormattedMessagePreview)
+// Module 10921 (useFormattedMessagePreview)
 import apply from "apply" /* 12 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import util from "util" /* 1113 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6543 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6624 */;
-import useIsCallActiveDefault from "useIsCallActive" /* 8483 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8488 */;
-import VoiceSessionUtils from "VoiceSessionUtils" /* 8620 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6546 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6627 */;
+import useIsCallActiveDefault from "useIsCallActive" /* 8488 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8493 */;
+import VoiceSessionUtils from "VoiceSessionUtils" /* 8631 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -199,7 +199,7 @@ function formatMessagePreview(type, isBlocked) {
                   tmp10 = obj;
                 }
               }
-              ({ authorNick, otherUser, otherUserNick, isCallActive, currentUserId, actorNick } = isBlocked);
+              ({ channel, authorNick, otherUser, otherUserNick, isCallActive, currentUserId, actorNick } = isBlocked);
               if (type.type === MessageTypes.MessageTypes.RECIPIENT_ADD) {
                 if (null != otherUserNick) {
                   const obj29 = { type: "text", text: null };
@@ -208,11 +208,11 @@ function formatMessagePreview(type, isBlocked) {
                   obj29.text = intl28.formatToPlainString(util.t.MMN2Jq, obj30);
                   let tmp21 = obj29;
                 }
-                let tmp31;
+                let tmp32;
                 if (null != tmp21) {
-                  tmp31 = tmp21;
+                  tmp32 = tmp21;
                 }
-                return tmp31;
+                return tmp32;
               }
               if (type.type === MessageTypes.MessageTypes.RECIPIENT_REMOVE) {
                 if (null != otherUserNick) {
@@ -261,10 +261,17 @@ function formatMessagePreview(type, isBlocked) {
                 obj34.trailingIcon = str3;
                 tmp21 = obj34;
               } else if (type.type === MessageTypes.MessageTypes.CHANNEL_NAME_CHANGE) {
-                const obj35 = { type: "text", text: null };
                 const intl22 = util.intl;
+                if (channel.isForumPost()) {
+                  let SOQ4hJ = util.t.SOQ4hJ;
+                } else {
+                  const t = util.t;
+                  SOQ4hJ = channel.isThread() ? t["8qFYH7"] : t.oItgEw;
+                  const isThreadResult = channel.isThread();
+                }
+                const obj35 = { type: "text", text: null };
                 const obj36 = { username: authorNick, usernameHook: apply.identity, channelName: type.content };
-                obj35.text = intl22.formatToPlainString(util.t.oItgEw, obj36);
+                obj35.text = intl22.formatToPlainString(SOQ4hJ, obj36);
                 tmp21 = obj35;
               } else if (type.type === MessageTypes.MessageTypes.CHANNEL_ICON_CHANGE) {
                 const obj37 = { type: "text", text: null };

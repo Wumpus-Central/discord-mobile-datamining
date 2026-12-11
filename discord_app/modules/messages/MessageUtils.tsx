@@ -1,8 +1,8 @@
-// === Module 10897: MessageUtils ===
+// === Module 10908: MessageUtils ===
 
-// Module 10897 (MessageUtils)
-import AgeGateUtils from "AgeGateUtils" /* 5901 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+// Module 10908 (MessageUtils)
+import AgeGateUtils from "AgeGateUtils" /* 5904 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

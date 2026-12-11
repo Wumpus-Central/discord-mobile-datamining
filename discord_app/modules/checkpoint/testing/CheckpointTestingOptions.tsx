@@ -1,19 +1,19 @@
-// === Module 15910: CheckpointTestingOptions ===
+// === Module 15928: CheckpointTestingOptions ===
 
-// Module 15910 (CheckpointTestingOptions)
-import _modDef3599 from "module_3599" /* 3599 */;
+// Module 15928 (CheckpointTestingOptions)
+import _modDef3601 from "module_3601" /* 3601 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
-let closure_2 = fn(15908).getCheckpointMitigationMock;
+let closure_2 = fn(15926).getCheckpointMitigationMock;
 const items = [
   {
     id: "open",
-    label: _modDef3599.yLZjcu,
+    label: _modDef3601.yLZjcu,
     action() {
       const tmp = c2();
       const merged = Object.assign(tmp);
       const merged1 = Object.assign(UNAVAILABLE);
-      return UNAVAILABLE(12610).openCheckpoint("qa_menu", {});
+      return UNAVAILABLE(12627).openCheckpoint("qa_menu", {});
     }
   },
 ,
@@ -21,7 +21,7 @@ const items = [
 ,
 
 ];
-const obj2 = { id: "reset", label: _modDef3599["2DL3aX"], description: _modDef3599.X1JWCe, action: null };
+const obj2 = { id: "reset", label: _modDef3601["2DL3aX"], description: _modDef3601.X1JWCe, action: null };
 let closure_3 = asyncGeneratorStep(async () => {
   if (c2 === 2) {
     c2 = 3;
@@ -33,7 +33,7 @@ let closure_3 = asyncGeneratorStep(async () => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -50,7 +50,7 @@ let closure_3 = asyncGeneratorStep(async () => {
           closure_0 = tmp4;
           c1 = 1;
           c2 = 1;
-          const obj5 = { value: UNAVAILABLE(12613).resetCheckpoint(), done: false };
+          const obj5 = { value: UNAVAILABLE(12630).resetCheckpoint(), done: false };
           return obj5;
         }
       } else if (arg0 === 1) {
@@ -91,60 +91,60 @@ obj2.action = function action() {
   return applyArgumentsResult;
 };
 items[1] = obj2;
-fn(15909).CheckpointMocks.FAKE_DATA;
+fn(15927).CheckpointMocks.FAKE_DATA;
 items[2] = {
   id: "open-fake-data",
-  label: _modDef3599.kPBZ5M,
+  label: _modDef3601.kPBZ5M,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12610).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12627).openCheckpoint("qa_menu", {});
   }
 };
-fn(15909).CheckpointMocks.GLOBAL_STATS;
+fn(15927).CheckpointMocks.GLOBAL_STATS;
 items[3] = {
   id: "open-global-stats",
-  label: _modDef3599.UwiUbM,
+  label: _modDef3601.UwiUbM,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12610).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12627).openCheckpoint("qa_menu", {});
   }
 };
-fn(15909).CheckpointMocks.ZERO_STATS;
+fn(15927).CheckpointMocks.ZERO_STATS;
 items[4] = {
   id: "open-zero-stats",
-  label: _modDef3599.BYW9oX,
+  label: _modDef3601.BYW9oX,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12610).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12627).openCheckpoint("qa_menu", {});
   }
 };
 const items1 = [...items];
-const UNAVAILABLE = fn(15909).CheckpointMocks.UNAVAILABLE;
+const UNAVAILABLE = fn(15927).CheckpointMocks.UNAVAILABLE;
 let obj = {
   id: "open",
-  label: _modDef3599.yLZjcu,
+  label: _modDef3601.yLZjcu,
   action() {
     const tmp = c2();
     const merged = Object.assign(tmp);
     const merged1 = Object.assign(UNAVAILABLE);
-    return UNAVAILABLE(12610).openCheckpoint("qa_menu", {});
+    return UNAVAILABLE(12627).openCheckpoint("qa_menu", {});
   }
 };
 const items2 = [
   {
     id: "open-unavailable",
-    label: _modDef3599["58TARv"],
+    label: _modDef3601["58TARv"],
     action() {
       const tmp = c2();
       const merged = Object.assign(tmp);
       const merged1 = Object.assign(UNAVAILABLE);
-      return UNAVAILABLE(12610).openCheckpoint("qa_menu", {});
+      return UNAVAILABLE(12627).openCheckpoint("qa_menu", {});
     }
   }
 ];

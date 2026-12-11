@@ -1,16 +1,16 @@
-// === Module 14697: ForumChannelSearch ===
+// === Module 14714: ForumChannelSearch ===
 
-// Module 14697 (ForumChannelSearch)
-import Tracking from "Tracking" /* 8270 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9107 */;
+// Module 14714 (ForumChannelSearch)
+import Tracking from "Tracking" /* 8275 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9118 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import ForumSearchStore from "ForumSearchStore" /* 8274 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import ForumSearchStore from "ForumSearchStore" /* 8279 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_8 = createStyles.createStyles({ inputContainer: { flexGrow: 1, marginLeft: 8 }, cancelButtonContainer: { paddingLeft: 8 } });
 const memoResult = noop.memo(function SearchButton(channelId) {
   channelId = channelId.channelId;
@@ -52,8 +52,8 @@ export const ForumChannelSearchInput = noop.memo(function SearchInput(channelId)
   channelId = channelId.channelId;
   ({ guildId: importDefault, placeholder } = channelId);
   const tmp = closure_8();
-  const canSearchForumPostsByChannelId = channelId(11798).useCanSearchForumPostsByChannelId(channelId);
-  let obj = channelId(11798);
+  const canSearchForumPostsByChannelId = channelId(11810).useCanSearchForumPostsByChannelId(channelId);
+  let obj = channelId(11810);
   items = [ForumSearchStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => {

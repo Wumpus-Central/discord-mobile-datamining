@@ -1,8 +1,8 @@
-// === Module 21030: native_required_assets ===
+// === Module 21062: native_required_assets ===
 
-// Module 21030 (native_required_assets)
-import native_required_assets_icons from "native_required_assets_icons" /* 21031 */;
-import native_required_assets_misc from "native_required_assets_misc" /* 21037 */;
+// Module 21062 (native_required_assets)
+import native_required_assets_icons from "native_required_assets_icons" /* 21063 */;
+import native_required_assets_misc from "native_required_assets_misc" /* 21069 */;
 import size from "module_2" /* 2 */;
 
 const merged = Object.assign(native_required_assets_icons.NATIVE_REQUIRED_ASSETS_ICONS);

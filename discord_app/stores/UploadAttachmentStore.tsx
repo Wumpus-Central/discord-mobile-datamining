@@ -1,12 +1,12 @@
-// === Module 8278: UploadAttachmentStore ===
+// === Module 8283: UploadAttachmentStore ===
 
-// Module 8278 (UploadAttachmentStore)
+// Module 8283 (UploadAttachmentStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CloudUpload from "CloudUpload" /* 6565 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6575 */;
-import DraftStore from "DraftStore" /* 8271 */;
+import CloudUpload from "CloudUpload" /* 6568 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6578 */;
+import DraftStore from "DraftStore" /* 8276 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 8397: parseCollectiblesSequencedOffers ===
+// === Module 8402: parseCollectiblesSequencedOffers ===
 
-// Module 8397 (parseCollectiblesSequencedOffers)
+// Module 8402 (parseCollectiblesSequencedOffers)
 import size from "module_2" /* 2 */;
 
 function parseSequencedOffer(assets) {

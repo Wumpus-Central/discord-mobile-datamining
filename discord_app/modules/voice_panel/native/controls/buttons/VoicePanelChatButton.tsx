@@ -1,17 +1,17 @@
-// === Module 20147: VoicePanelChatButton ===
+// === Module 20178: VoicePanelChatButton ===
 
-// Module 20147 (VoicePanelChatButton)
+// Module 20178 (VoicePanelChatButton)
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6705 */;
-import ChatIcon from "ChatIcon" /* 6790 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18733 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 20148 */;
+import NativeViewDefault from "NativeView" /* 6710 */;
+import ChatIcon from "ChatIcon" /* 6795 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18755 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 20179 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { iconContainer: { position: "absolute", justifyContent: "center", alignItems: "center", width: "100%", height: "100%" }, badge: null, notificationBadge: null };
 let size = { position: "absolute", zIndex: 1, width: 10, height: 10, borderRadius: nativeDefault.radii.round, top: 0, right: 0 };
 obj2.badge = size;

@@ -1,6 +1,6 @@
-// === Module 12273: openFrameInAppChannel ===
+// === Module 12290: openFrameInAppChannel ===
 
-// Module 12273 (openFrameInAppChannel)
+// Module 12290 (openFrameInAppChannel)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_4 = async function _openFrameInAppChannel(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -39,7 +39,7 @@ let closure_4 = async function _openFrameInAppChannel(arg0) {
           closure_129_4 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -76,7 +76,7 @@ let closure_4 = async function _openFrameInAppChannel(arg0) {
         const obj7 = { applicationId: closure_129_0, channel: closure_129_4, analyticsContext: closure_129_2, launch: closure_129_3 };
         closure_130_1(closure_130_2[1])(obj7);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp23) {
       c4 = tmp;

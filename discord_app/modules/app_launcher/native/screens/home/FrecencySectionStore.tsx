@@ -1,6 +1,6 @@
-// === Module 13006: FrecencySectionStore ===
+// === Module 13023: FrecencySectionStore ===
 
-// Module 13006 (FrecencySectionStore)
+// Module 13023 (FrecencySectionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

@@ -1,33 +1,33 @@
-// === Module 20937: QuestMobileEmbedVisibilityManager ===
+// === Module 20968: QuestMobileEmbedVisibilityManager ===
 
-// Module 20937 (QuestMobileEmbedVisibilityManager)
+// Module 20968 (QuestMobileEmbedVisibilityManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import privDefault from "priv" /* 1457 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
-import RootNavigationRef from "RootNavigationRef" /* 5414 */;
-import useAlertStore2 from "useAlertStore" /* 5681 */;
-import QuestTypes from "QuestTypes" /* 6106 */;
-import AdCreativeType from "AdCreativeType" /* 6110 */;
-import getQuestLogger from "getQuestLogger" /* 9693 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9735 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 14577 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import useAlertStore2 from "useAlertStore" /* 5684 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import getQuestLogger from "getQuestLogger" /* 9704 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 14594 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ActionSheetStore from "ActionSheetStore" /* 5669 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
-import VoicePanelStore from "VoicePanelStore" /* 7995 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import AlertStore from "AlertStore" /* 11916 */;
+import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import VoicePanelStore from "VoicePanelStore" /* 8000 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import AlertStore from "AlertStore" /* 11929 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import QuestStore from "QuestStore" /* 9685 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import QuestStore from "QuestStore" /* 9696 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 
 require = fn;
-const ChannelDetailsStore = fn(9093);
+const ChannelDetailsStore = fn(9104);
 ({ useChannelDetailsStore: metroImportDefault, getIsChannelDetailsSearchActive: closure_8 } = ChannelDetailsStore);
-const isTextChannel = fn(5091).isTextChannel;
-let closure_16 = fn(14576).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
+const isTextChannel = fn(5095).isTextChannel;
+let closure_16 = fn(14593).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
 const MessageStates = fn(1071).MessageStates;
 function log() {
   if (questLogger == null) {
@@ -82,7 +82,7 @@ class QuestMobileEmbedVisibilityManager extends tmp3 {
       set = new Set();
       codedLinks = codedLinks.codedLinks;
       const item = codedLinks.forEach((type, questContentPosition) => {
-        if (type.type === applyArgumentsResult(5860).CodedLinkType.QUESTS_EMBED) {
+        if (type.type === applyArgumentsResult(5863).CodedLinkType.QUESTS_EMBED) {
           const code = type.code;
           if (!set.has(code)) {
             const obj3 = { questId: code, questContentPosition, messageId: null, channelId: null };
@@ -206,8 +206,8 @@ class QuestMobileEmbedVisibilityManager extends tmp3 {
       return { channelId: tmp[0], messageId: tmp[1], questId: tmp[2] };
     };
     applyArgumentsResult.isOnChannelNavigationRoute = function isOnChannelNavigationRoute() {
-      let isChannelFocusedResult = applyArgumentsResult(10902).isChannelFocused();
-      applyArgumentsResult(5413);
+      let isChannelFocusedResult = applyArgumentsResult(10913).isChannelFocused();
+      applyArgumentsResult(5417);
       if (isChannelFocusedResult) {
         isChannelFocusedResult = "channel" === tmp3;
       }

@@ -1,22 +1,22 @@
-// === Module 17972: UserSettingsDesignSystemBadge ===
+// === Module 17993: UserSettingsDesignSystemBadge ===
 
-// Module 17972 (UserSettingsDesignSystemBadge)
+// Module 17993 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Stack_Stack from "Stack/Stack" /* 5758 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import LockIcon from "LockIcon" /* 6814 */;
-import Card from "Card" /* 6853 */;
-import Badge from "Badge" /* 6867 */;
-import TableRadioGroup from "TableRadioGroup" /* 6940 */;
-import TextInput from "TextInput" /* 6964 */;
-import TableSwitchRow from "TableSwitchRow" /* 7706 */;
-import TagIcon from "TagIcon" /* 8858 */;
-import StarIcon3 from "StarIcon" /* 9873 */;
-import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14013 */;
-import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14015 */;
-import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14017 */;
-import ExperimentalMythicIcon2 from "ExperimentalMythicIcon" /* 14019 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LockIcon from "LockIcon" /* 6819 */;
+import Card from "Card" /* 6858 */;
+import Badge from "Badge" /* 6872 */;
+import TableRadioGroup from "TableRadioGroup" /* 6945 */;
+import TextInput from "TextInput" /* 6969 */;
+import TableSwitchRow from "TableSwitchRow" /* 7711 */;
+import TagIcon from "TagIcon" /* 8869 */;
+import StarIcon3 from "StarIcon" /* 9884 */;
+import ExperimentalCommonIcon from "ExperimentalCommonIcon" /* 14030 */;
+import ExperimentalRareIcon from "ExperimentalRareIcon" /* 14032 */;
+import ExperimentalEpicIcon from "ExperimentalEpicIcon" /* 14034 */;
+import ExperimentalMythicIcon2 from "ExperimentalMythicIcon" /* 14036 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -260,7 +260,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: { padding: nativeDefault.space.PX_16 }, preview: null, badgeRow: null, narrow: null, comparisonLabel: null, comparisonCell: null, layoutCase: null, inlineRow: null, trailingRow: null, inlineBadge: null, selfStart: null, selfStartParent: null };
 let obj3 = { padding: nativeDefault.space.PX_16 };
 obj2.preview = { minHeight: nativeDefault.space.PX_32, alignItems: "center", justifyContent: "center" };

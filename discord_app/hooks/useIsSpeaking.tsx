@@ -1,10 +1,10 @@
-// === Module 7792: useIsSpeaking ===
+// === Module 7797: useIsSpeaking ===
 
-// Module 7792 (useIsSpeaking)
-import SoundboardStore from "SoundboardStore" /* 5446 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import SpeakingStore from "SpeakingStore" /* 6078 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+// Module 7797 (useIsSpeaking)
+import SoundboardStore from "SoundboardStore" /* 5450 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 13560: GuildBoostingMarketingConstants ===
+// === Module 13577: GuildBoostingMarketingConstants ===
 
-// Module 13560 (GuildBoostingMarketingConstants)
+// Module 13577 (GuildBoostingMarketingConstants)
 import util from "util" /* 1113 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;

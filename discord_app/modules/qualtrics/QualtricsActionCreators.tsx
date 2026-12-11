@@ -1,11 +1,11 @@
-// === Module 8015: QualtricsActionCreators ===
+// === Module 8020: QualtricsActionCreators ===
 
-// Module 8015 (QualtricsActionCreators)
+// Module 8020 (QualtricsActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SurveyStore from "SurveyStore" /* 8016 */;
-import QualtricsStore from "QualtricsStore" /* 8019 */;
+import SurveyStore from "SurveyStore" /* 8021 */;
+import QualtricsStore from "QualtricsStore" /* 8024 */;
 
 require = fn;
 function fetchSurveyDetails() {
@@ -29,7 +29,7 @@ let closure_11 = async function _fetchSurveyDetails(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -110,7 +110,7 @@ let closure_12 = async function _submitSurveyResponse(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -329,8 +329,8 @@ let closure_13 = async function _fireSurveyAction() {
     return value;
   })();
 };
-const useQualtricsResponseStore = fn(8018).useQualtricsResponseStore;
-const QualtricsConstants = fn(8020);
+const useQualtricsResponseStore = fn(8023).useQualtricsResponseStore;
+const QualtricsConstants = fn(8025);
 ({ QuestionSelectorEnum: closure_8, QuestionTypeEnum: closure_9 } = QualtricsConstants);
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);

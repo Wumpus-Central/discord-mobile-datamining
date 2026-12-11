@@ -1,15 +1,15 @@
-// === Module 13393: MultiAccountActionCreators ===
+// === Module 13410: MultiAccountActionCreators ===
 
-// Module 13393 (MultiAccountActionCreators)
+// Module 13410 (MultiAccountActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5907 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import MultiAccountStore from "MultiAccountStore" /* 13389 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import MultiAccountStore from "MultiAccountStore" /* 13406 */;
 
 const require = fn;
 const Constants = fn(1071);
@@ -24,7 +24,7 @@ export function validateMultiAccountTokens() {
   let id = asyncGeneratorStep(async (arg0) => {
     closure_3 = tmp3;
     const id2 = closure_0.id;
-    await "formatToPlainString";
+    await "format";
     if (1 === tmp7) {
       if (arg0 === 1) {
         c7 = 3;

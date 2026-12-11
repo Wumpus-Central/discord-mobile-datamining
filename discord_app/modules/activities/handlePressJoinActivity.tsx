@@ -1,18 +1,18 @@
-// === Module 14302: handlePressJoinActivity ===
+// === Module 14319: handlePressJoinActivity ===
 
-// Module 14302 (handlePressJoinActivity)
+// Module 14319 (handlePressJoinActivity)
 import util from "util" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14238 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14299 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14255 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14316 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
 
 require = fn;
 function handlePressJoinActivity(arg0) {
@@ -72,7 +72,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -115,7 +115,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -144,7 +144,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
                     return obj;
                   }
                   c0 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } catch (tmp13) {
                   c0 = tmp;
                   throw tmp13;
@@ -162,7 +162,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
           };
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -236,7 +236,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp33) {
       c4 = tmp;

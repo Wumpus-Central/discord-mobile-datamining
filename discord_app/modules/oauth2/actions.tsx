@@ -1,12 +1,12 @@
-// === Module 7897: oauth2/actions ===
+// === Module 7902: oauth2/actions ===
 
-// Module 7897 (oauth2/actions)
+// Module 7902 (oauth2/actions)
 import utils_PathUtils from "utils/PathUtils" /* 1080 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5907 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 
 require = fn;
 function getLocationContextServer() {
@@ -40,7 +40,7 @@ function getLocationContextServer() {
 let closure_9 = async function _authorize() {
   closure_1 = tmp2;
   ({ authorize: closure_129_0, clientId: closure_129_1, scopes: closure_129_2, responseType: closure_129_3, redirectUri: closure_129_4, codeChallenge: closure_129_5, codeChallengeMethod: closure_129_6, state: closure_129_7, permissions: closure_129_8, guildId: closure_129_9, channelId: closure_129_10, integrationType: closure_129_11, connectedAccountProvider: closure_129_12, nonce: closure_129_13 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_2[4]).HTTP;
   const request = { url: closure_130_7.OAUTH2_AUTHORIZE, query: { client_id: closure_129_1, response_type: closure_129_3, redirect_uri: closure_129_4, code_challenge: closure_129_5, code_challenge_method: closure_129_6, scope: closure_129_2.join(" "), state: closure_129_7, nonce: closure_129_13 }, body: null, oldFormErrors: true, rejectWithError: null };
   const obj7 = { guild_id: closure_129_9, webhook_channel_id: null, channel_id: null, permissions: null, authorize: null, integration_type: null, connected_account_provider: null, location_context: null };
@@ -69,7 +69,7 @@ let closure_9 = async function _authorize() {
 let closure_10 = async function _fetchAuthorization() {
   closure_1 = tmp2;
   ({ clientId: closure_129_0, scopes: closure_129_1, responseType: closure_129_2, redirectUri: closure_129_3, codeChallenge: closure_129_4, codeChallengeMethod: closure_129_5, state: closure_129_6, integrationType: closure_129_7, connectedAccountProvider: closure_129_8, nonce: closure_129_9, signal: closure_129_10 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_2[4]).HTTP;
   const request = { url: closure_130_7.OAUTH2_AUTHORIZE, query: { client_id: closure_129_0, response_type: closure_129_2, redirect_uri: closure_129_3, code_challenge: closure_129_4, code_challenge_method: closure_129_5, scope: closure_129_1.join(" "), state: closure_129_6, integration_type: closure_129_7, connected_account_provider: closure_129_8, nonce: closure_129_9 }, signal: closure_129_10, retries: 3, oldFormErrors: true, rejectWithError: closure_130_0(closure_130_2[4]).rejectWithMigratedError() };
   await HTTP.get(request);
@@ -90,7 +90,7 @@ let closure_11 = async function _startSamsungAuthorization() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -123,7 +123,7 @@ let closure_11 = async function _startSamsungAuthorization() {
           return obj;
         } else {
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp5) {
         c5 = tmp;

@@ -1,11 +1,11 @@
-// === Module 5306: BaseRive ===
+// === Module 5310: BaseRive ===
 
-// Module 5306 (BaseRive)
-import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5252 */;
-import DataBindByName from "DataBindByName" /* 5307 */;
-import ManaContext from "ManaContext" /* 5354 */;
-import useRivePlayback from "useRivePlayback" /* 5355 */;
-import RiveTypes from "RiveTypes" /* 5356 */;
+// Module 5310 (BaseRive)
+import AccessibilityPreferencesContext from "AccessibilityPreferencesContext" /* 5256 */;
+import DataBindByName from "DataBindByName" /* 5311 */;
+import ManaContext from "ManaContext" /* 5358 */;
+import useRivePlayback from "useRivePlayback" /* 5359 */;
+import RiveTypes from "RiveTypes" /* 5360 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 

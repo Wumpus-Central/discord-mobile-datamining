@@ -1,18 +1,18 @@
-// === Module 9796: Guilds ===
+// === Module 9807: Guilds ===
 
-// Module 9796 (Guilds)
+// Module 9807 (Guilds)
 import LoggerDefault from "Logger" /* 3 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5101 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5116 */;
-import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5146 */;
-import GuildRoleUtilsAll from "GuildRoleUtils" /* 5148 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5105 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
+import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5150 */;
+import GuildRoleUtilsAll from "GuildRoleUtils" /* 5152 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
 
-const updateJoinedAt = fn(5105).updateJoinedAt;
+const updateJoinedAt = fn(5109).updateJoinedAt;
 let closure_9 = new LoggerDefault("Guilds");
 class Guilds {
   constructor() {
@@ -98,10 +98,10 @@ prototype["handleBackgroundSync"] = function handleBackgroundSync(arg0, arg1) {
           filterRoleDeletesResult = obj.fromServerArray(tmp2.id, tmp2.roles);
           tmp7 = importAll;
         }
-        let tmp7Result = tmp7(5101);
-        let tmp7Result3 = tmp7(5101);
+        let tmp7Result = tmp7(5105);
+        let tmp7Result3 = tmp7(5105);
         let fromBackgroundSyncResult = tmp7Result3.fromBackgroundSync(tmp2, tmp22);
-        let tmp7Result4 = tmp7(5146);
+        let tmp7Result4 = tmp7(5150);
         let result = tmp7Result4.toSerializedPartition(filterRoleDeletesResult);
         let putResult = self.put(tmp7Result.attachSerializedData(fromBackgroundSyncResult, result, GuildMemberStore.getSelfMember(tmp2.id)), arg1);
       }

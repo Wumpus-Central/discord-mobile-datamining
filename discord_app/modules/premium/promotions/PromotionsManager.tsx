@@ -1,12 +1,12 @@
-// === Module 20435: PromotionsManager ===
+// === Module 20466: PromotionsManager ===
 
-// Module 20435 (PromotionsManager)
+// Module 20466 (PromotionsManager)
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9681 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9692 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import PromotionsStore from "PromotionsStore" /* 9618 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import PromotionsStore from "PromotionsStore" /* 9629 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 
 require = fn;
 const SubscriptionTypes = fn(1082).SubscriptionTypes;

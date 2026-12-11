@@ -1,14 +1,14 @@
-// === Module 16354: validateEmbeddedAppFrame ===
+// === Module 16371: validateEmbeddedAppFrame ===
 
-// Module 16354 (validateEmbeddedAppFrame)
+// Module 16371 (validateEmbeddedAppFrame)
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5434 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7778 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7779 */;
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7823 */;
-import RPCHelpers from "RPCHelpers" /* 14324 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15155 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7783 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7784 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7828 */;
+import RPCHelpers from "RPCHelpers" /* 14341 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15170 */;
 
 require = fn;
 function validateEmbeddedAppFrame(socket) {
@@ -93,8 +93,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/rpc/helpers/validateEmbeddedAppFrame.tsx");
 
 export default validateEmbeddedAppFrame;
-export function validateEmbeddedAppFrameOnAnySurface(require) {
-  return validateFrame(require, true);
+export function validateEmbeddedAppFrameOnAnySurface(socket) {
+  return validateFrame(socket, true);
 }
 export function tryValidateEmbeddedAppFrame(socket) {
   try {

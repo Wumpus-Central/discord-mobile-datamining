@@ -1,14 +1,14 @@
-// === Module 8813: ProfileEffectSampleV2 ===
+// === Module 8824: ProfileEffectSampleV2 ===
 
-// Module 8813 (ProfileEffectSampleV2)
+// Module 8824 (ProfileEffectSampleV2)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8812 */;
-import _modDef8814 from "module_8814" /* 8814 */;
-import ProfileEffectDefault from "ProfileEffect" /* 8815 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8823 */;
+import _modDef8825 from "module_8825" /* 8825 */;
+import ProfileEffectDefault from "ProfileEffect" /* 8826 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = _mod17.View;
@@ -34,7 +34,7 @@ export default function ProfileEffectSample(hideBackground) {
   const obj = { style: items, children: null };
   items[1] = profileBackground;
   const obj2 = { style: tmp.sampleProfileImage, source: null, accessible: false, resizeMode: "cover" };
-  const obj3 = { uri: _modDef8814 };
+  const obj3 = { uri: _modDef8825 };
   obj2.source = obj3;
   const items1 = [React3(FastImageDefault, obj2), , ];
   let tmp4Result = !flag;

@@ -1,13 +1,12 @@
-// === Module 19374: ConjurePublishCtaCard ===
+// === Module 19403: ConjurePublishCtaCard ===
 
-// Module 19374 (ConjurePublishCtaCard)
-import Stack_Stack from "Stack/Stack" /* 5758 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10828 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19022 */;
-import conjurePublishCard from "conjurePublishCard" /* 19187 */;
-import ConjureTipInlineCalloutDefault from "ConjureTipInlineCallout" /* 19375 */;
+// Module 19403 (ConjurePublishCtaCard)
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10839 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19048 */;
+import conjurePublishCard from "conjurePublishCard" /* 19216 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -32,27 +31,24 @@ const result = size.fileFinishedImporting("modules/conjure/publish/native/Conjur
 
 export default function ConjurePublishCtaCard(projectId) {
   projectId = projectId.projectId;
-  const tmp3 = useConjurePublishActionDefault(projectId);
-  let tmp6Result2 = null;
-  if (null != tmp3) {
-    tmp6Result2 = null;
-    if (obj.isConjurePublishCtaVisible(tmp3, projectId.cta)) {
-      const obj2 = { projectId, publish: tmp3 };
+  const tmp2 = useConjurePublishActionDefault(projectId);
+  let tmp5Result = null;
+  if (null != tmp2) {
+    tmp5Result = null;
+    if (obj.isConjurePublishCtaVisible(tmp2, projectId.cta)) {
+      const obj2 = { projectId, publish: tmp2 };
       items = [React3(PublishCta, obj2), ];
       let tmp6Result = null;
-      if (null != tmp3.failure) {
-        const obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: tmp3.failure };
+      if (null != tmp2.failure) {
+        const obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: tmp2.failure };
         tmp6Result = React3(Text_Text.Text, obj3);
       }
-      const obj4 = { children: null };
-      const obj5 = { spacing: 12, children: null };
+      const obj4 = { spacing: 12, children: null };
       items[1] = tmp6Result;
-      obj5.children = items;
-      obj4.children = React4(Stack_Stack.Stack, obj5);
-      tmp6Result2 = React3(ConjureTipInlineCalloutDefault, obj4);
-      const tmpResult = ConjureTipInlineCalloutDefault;
+      obj4.children = items;
+      tmp5Result = React4(Stack_Stack.Stack, obj4);
     }
     obj = conjurePublishCard;
   }
-  return tmp6Result2;
+  return tmp5Result;
 };

@@ -1,24 +1,38 @@
-// === Module 16570: UserProfileEditableTileAvatarButton ===
+// === Module 16588: UserProfileEditableTileAvatarButton ===
 
-// Module 16570 (UserProfileEditableTileAvatarButton)
-import initialize from "initialize" /* 504 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
-import useOpenChangeAvatarActionSheetDefault from "useOpenChangeAvatarActionSheet" /* 16571 */;
-import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 16572 */;
+// Module 16588 (UserProfileEditableTileAvatarButton)
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
 
-require = fn;
+const require = fn;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditableTileAvatarButton.tsx");
 
 export default function UserProfileEditableTileAvatarButton(disabled) {
-  const user = disabled.user;
-  const tmp = useAnalyticsLocationsDefault;
-  items = [UserProfileSettingsStore];
-  const avatarChange = initialize.useStateFromStores(items, () => pendingChanges.getPendingChanges().pendingAvatar);
-  const onPress = useOpenChangeAvatarActionSheetDefault({ user, analyticsLocations: tmp(AnalyticsLocationDefault.EDIT_AVATAR).analyticsLocations, isTryItOut: false });
-  return jsx(EditableTileAvatarButtonDefault, { user, avatarChange, onPress, disabled: disabled.disabled });
+  ({ user, guildId } = disabled);
+  const tmp = guildId(7666);
+  items = [UserProfileSettingsStore, GuildMemberStore];
+  const items1 = [guildId, user];
+  const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => {
+    const obj = { pendingAvatar: UserProfileSettingsStore.getPendingChanges(guildId).pendingAvatar, currentProfileAvatarHash: null };
+    if (null != guildId) {
+      const member = GuildMemberStore.getMember(guildId, user.id);
+      let avatar1;
+      if (member != null) {
+        avatar1 = member.avatar;
+      }
+      let avatar = avatar1;
+    } else {
+      avatar = user.avatar;
+    }
+    obj.currentProfileAvatarHash = avatar;
+    return obj;
+  }, items1);
+  ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
+  let obj = user(504);
+  const accessibilityValue = user(16586).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
+  const onPress = guildId(16589)({ user, guildId, analyticsLocations: tmp(guildId(7693).EDIT_AVATAR).analyticsLocations, isTryItOut: false });
+  return jsx(guildId(16590), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
 };

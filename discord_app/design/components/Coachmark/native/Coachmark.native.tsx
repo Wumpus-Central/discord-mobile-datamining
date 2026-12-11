@@ -1,12 +1,12 @@
-// === Module 11527: Coachmark ===
+// === Module 11539: Coachmark ===
 
-// Module 11527 (Coachmark)
+// Module 11539 (Coachmark)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5298 */;
-import setAccessibilityFocus from "setAccessibilityFocus" /* 5752 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import Graphic from "Graphic" /* 10792 */;
-import _mod10793 from "module_10793" /* 10793 */;
+import native from "native" /* 5302 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5755 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import Graphic from "Graphic" /* 10801 */;
+import _mod10802 from "module_10802" /* 10802 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -76,7 +76,7 @@ class Coachmark {
       if (null != graphic) {
         if (null == graphic.aspectRatio) {
           if (obj3.isAnimatedAsset(graphic)) {
-            const animatedAssetAspectRatio = _mod10793.getAnimatedAssetAspectRatio(graphic.animation);
+            const animatedAssetAspectRatio = _mod10802.getAnimatedAssetAspectRatio(graphic.animation);
             const _Object = Object;
             const keys = Object.keys(closure_15);
             let str = keys.reduce((acc, item) => {
@@ -294,7 +294,7 @@ const ThemeTypes = fn(1071).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let closure_13 = module_1659.createAnimatedComponent(Pressable);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { container: { position: "absolute", alignItems: "center" }, shadow: null, body: null, textGap: null, textOnlyPadding: null, bodyBgColor: null, gradient: null, bodyContainer: null, center: null, buttonSpacing: null, text: null, cursorContainer: null, cursorHead: null, cursorSpine: null, image: null, bottomMargin: null, closeButton: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_BUTTON_OVERLAY);
 obj.shadow = {};

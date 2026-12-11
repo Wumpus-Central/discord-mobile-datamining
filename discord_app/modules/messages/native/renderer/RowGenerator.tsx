@@ -1,19 +1,19 @@
-// === Module 8405: RowGenerator ===
+// === Module 8410: RowGenerator ===
 
-// Module 8405 (RowGenerator)
+// Module 8410 (RowGenerator)
 import applyDefault from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import BlockedGroup from "BlockedGroup" /* 8408 */;
-import MessageWithContent from "MessageWithContent" /* 8410 */;
-import Separator from "Separator" /* 14945 */;
-import Loading from "Loading" /* 14946 */;
+import BlockedGroup from "BlockedGroup" /* 8413 */;
+import MessageWithContent from "MessageWithContent" /* 8415 */;
+import Separator from "Separator" /* 14962 */;
+import Loading from "Loading" /* 14963 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
-const RowGeneratorConstants = fn(8406);
+const RowGeneratorConstants = fn(8411);
 ({ RowType: closure_4, SeparatorType: hasOwnProperty, LoadingType: closure_6 } = RowGeneratorConstants);
 let obj = { constrainedWidth: 0, animatingStickerMessageId: null, forcedTheme: null, shouldObscureSpoiler: true, shouldDisableInteractiveComponents: true };
-let merged = Object.assign(fn(8407).DEFAULT_OPTIONS);
+let merged = Object.assign(fn(8412).DEFAULT_OPTIONS);
 class RowManager {
   constructor() {
     merged = Object.assign({ options: null });

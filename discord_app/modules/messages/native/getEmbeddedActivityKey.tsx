@@ -1,6 +1,6 @@
-// === Module 11908: getEmbeddedActivityKey ===
+// === Module 11921: getEmbeddedActivityKey ===
 
-// Module 11908 (getEmbeddedActivityKey)
+// Module 11921 (getEmbeddedActivityKey)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/getEmbeddedActivityKey.tsx");

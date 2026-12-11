@@ -1,15 +1,15 @@
-// === Module 14383: StageMusicManager ===
+// === Module 14400: StageMusicManager ===
 
-// Module 14383 (StageMusicManager)
-import StageChannelParticipants from "StageChannelParticipants" /* 6081 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+// Module 14400 (StageMusicManager)
+import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6077 */;
-import StageInstanceStore from "StageInstanceStore" /* 5092 */;
-import StageMusicStore from "StageMusicStore" /* 14381 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
+import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import StageMusicStore from "StageMusicStore" /* 14398 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 
 const require = globalThis.__r;
 
@@ -69,7 +69,7 @@ function checkVoiceStates() {
   }
 }
 let c9 = false;
-const SoundUtils = fn(10919);
+const SoundUtils = fn(10930);
 let closure_10 = SoundUtils.createSound("stage_waiting", "stage_waiting", MediaEngineStore.getOutputVolume() / 400);
 class StageMusicManager extends tmp2 {
   constructor() {
