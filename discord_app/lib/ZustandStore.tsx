@@ -12,7 +12,7 @@ export function createZustandStore(arg0) {
   _require = arg0;
   let obj = require("../../_runtime/metro/01260__.js");
   dependencyMap = obj.createWithEqualityFn(
-    require("../../_runtime/metro/05795__.js").subscribeWithSelector((arg0, arg1, arg2) => {
+    require("../../_runtime/metro/05829__.js").subscribeWithSelector((arg0, arg1, arg2) => {
       closure_0 = arg0;
       return closure_0(
         (arg0) => {

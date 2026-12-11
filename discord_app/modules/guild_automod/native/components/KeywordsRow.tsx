@@ -21,7 +21,7 @@ export default function KeywordsRow(label) {
     const intl = tmp2(1113).intl;
     StringResult = intl.string(tmp2(1113).t.PoWNfe);
   }
-  obj.trailing = keywords(label(5725).Text, {
+  obj.trailing = keywords(label(5759).Text, {
     variant: "body-sm/medium",
     color: "text-muted",
     lineClamp: 1,
@@ -37,8 +37,8 @@ export default function KeywordsRow(label) {
       obj4 = { type, maxWordCount };
     }
     const merged = Object.assign(obj4);
-    obj.openLazy(asyncRequireImpl(20487, dependencyMap.paths), "AutomodKeywords", obj2);
-    const tmp = asyncRequireImpl(20487, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(20535, dependencyMap.paths), "AutomodKeywords", obj2);
+    const tmp = asyncRequireImpl(20535, dependencyMap.paths);
   };
-  return keywords(label(6817).TableRow, obj);
+  return keywords(label(6851).TableRow, obj);
 }

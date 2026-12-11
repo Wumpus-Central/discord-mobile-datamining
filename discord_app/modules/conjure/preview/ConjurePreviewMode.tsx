@@ -1,12 +1,12 @@
 // discord_app/modules/conjure/preview/ConjurePreviewMode.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4345 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4379 from "../intl/ConjureUntranslated.messages.js";
 
 require = fn;
 const obj = {};
-obj[fn(5400).EmbeddedSurfaceType.APP_CHANNEL] = _modDef4345.xI4N6Q;
-obj[fn(5400).EmbeddedSurfaceType.VOICE_CHANNEL] = _modDef4345.oWMDh6;
-obj[fn(5400).EmbeddedSurfaceType.MAIN] = _modDef4345["0ICBnS"];
+obj[fn(5434).EmbeddedSurfaceType.APP_CHANNEL] = _modDef4379.xI4N6Q;
+obj[fn(5434).EmbeddedSurfaceType.VOICE_CHANNEL] = _modDef4379.oWMDh6;
+obj[fn(5434).EmbeddedSurfaceType.MAIN] = _modDef4379["0ICBnS"];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewMode.tsx");
 

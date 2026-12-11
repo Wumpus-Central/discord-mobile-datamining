@@ -67,8 +67,8 @@ let obj = {
     return true;
   },
 };
-items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8653).isEntryNew };
-let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8653).isEntryNew };
+items[1] = { Badge: BadgesAll.NewGameBadge, predicate: fn(8689).isEntryNew };
+let obj2 = { Badge: BadgesAll.NewGameBadge, predicate: fn(8689).isEntryNew };
 items[2] = {
   Badge: BadgesAll.StreakBadge,
   predicate(entry) {
@@ -126,7 +126,7 @@ items[5] = {
     return tmp3;
   },
 };
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj7 = {
   body: null,
   content: null,
@@ -359,7 +359,7 @@ export default function UserProfileRecentActivityCard(style) {
           const obj7 = { title: entry.extra.activity_name };
           obj8 = obj7;
         } else {
-          obj8 = { title: "guild" };
+          obj8 = { title: "useCallback" };
         }
         tmpResult6 = ContentInventoryTypes;
       }

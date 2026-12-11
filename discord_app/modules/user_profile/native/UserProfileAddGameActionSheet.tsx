@@ -10,7 +10,7 @@ import TableRow from "../../../design/components/TableRow/native/TableRow.native
 import UserProfileGameWidgetTypes from "../UserProfileGameWidgetTypes.tsx";
 import UnknownGameIcon from "../../../design/components/Icon/native/redesign/generated/UnknownGameIcon.tsx";
 import UserProfileAnalyticsUtils from "../UserProfileAnalyticsUtils.tsx";
-import _mod9634 from "../../../../_runtime/metro/09634__.js";
+import _mod9669 from "../../../../_runtime/metro/09669__.js";
 import GamePlatformBadgeRowDefault from "../../games/native/GamePlatformBadgeRow.tsx";
 import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet.tsx";
 import WidgetUtils from "../WidgetUtils.tsx";
@@ -21,10 +21,10 @@ import WidgetStore from "../WidgetStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_8 = fn(8738).TrackUserProfileEditActions;
+let closure_8 = fn(8774).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = {
   searchBar: { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_12 },
   list: null,
@@ -280,7 +280,7 @@ export default function UserProfileAddGameActionSheet(widgetType) {
     if (!closure_4) {
       if ("" !== query.trim()) {
         const obj2 = { keys: ["label"] };
-        let length = _mod9634.matchSorter(memo1, query, obj2).length;
+        let length = _mod9669.matchSorter(memo1, query, obj2).length;
       }
       return length;
     }

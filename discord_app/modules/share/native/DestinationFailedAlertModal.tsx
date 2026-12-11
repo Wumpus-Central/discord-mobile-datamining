@@ -59,7 +59,7 @@ function FailedUserRow(user) {
       isMobileOnline: false,
       isVROnline: null,
       size: true,
-      avatarDecoration: "above",
+      avatarDecoration: false,
       autoStatusCutout: null,
     };
     let tmp13 = null;
@@ -77,7 +77,7 @@ function FailedUserRow(user) {
       stateFromStores = UserUtilsDefault.getName(user);
     }
     obj5.children = stateFromStores;
-    items2[1] = closure_10(tmp2(5725).Text, obj5);
+    items2[1] = closure_10(tmp2(5759).Text, obj5);
     obj3.children = items2;
     tmp9Result = closure_11(View, obj3);
   }
@@ -98,13 +98,13 @@ function FailedChannelRow(channel) {
   const obj = channel(504);
   const tmp3 = useChannelNameDefault(channel);
   const items1 = [
-    closure_10(channel(13862).GuildIconWithChannelType, {
+    closure_10(channel(13902).GuildIconWithChannelType, {
       "aria-label": "",
       guild: stateFromStores,
       channel,
-      size: channel(13862).GuildIconWithChannelTypeSizes.SMALL_32,
+      size: channel(13902).GuildIconWithChannelTypeSizes.SMALL_32,
     }),
-    closure_10(channel(5725).Text, {
+    closure_10(channel(5759).Text, {
       style: tmp.label,
       variant: "body-md/medium",
       lineClamp: 1,
@@ -155,7 +155,7 @@ const View = fn(17).View;
 const StatusTypes = fn(1082).StatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   container: {
     borderWidth: 1,

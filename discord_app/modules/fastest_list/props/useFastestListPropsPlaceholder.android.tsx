@@ -16,33 +16,33 @@ function createNativePlaceholderConfig(listFooter) {
   const size = {
     borderRadius: "t",
     borderTopLeftRadius: "disabled",
-    borderTopRightRadius: "flex",
-    borderBottomLeftRadius: "useSharedValue",
-    borderBottomRightRadius: "Date",
-    divider: "AnalyticEvents",
-    dividerColor: "AnalyticEvents",
-    dividerPaddingLeft: "useState",
-    dividerPaddingRight: "Date",
-    placeholderShape: "AnalyticEvents",
-    placeholderShapeColor: "AnalyticEvents",
-    placeholderShapeCount: "useStateFromStores",
-    placeholderShapeGap: "Date",
-    placeholderShapePaddingHorizontal: "AnalyticEvents",
-    placeholderShapePaddingVertical: "AnalyticEvents",
-    placeholderFeedBackgroundColor: "user",
-    placeholderFeedColor: "Date",
-    placeholderFeedLabelPadding: "AnalyticEvents",
-    placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents",
-    placeholderFeedLabelSize: "userId",
-    placeholderFeedLabelSecondarySize: "Date",
-    placeholderFeedPadding: "AnalyticEvents",
-    placeholderFeedShape: "AnalyticEvents",
-    placeholderFeedShapeSize: "flex",
+    borderTopRightRadius: "color",
+    borderBottomLeftRadius: "width",
+    borderBottomRightRadius: "flex",
+    divider: "t",
+    dividerColor: "TypeError",
+    dividerPaddingLeft: "AnalyticEvents",
+    dividerPaddingRight: "AnalyticEvents",
+    placeholderShape: "isArray",
+    placeholderShapeColor: "TypeError",
+    placeholderShapeCount: "AnalyticEvents",
+    placeholderShapeGap: "AnalyticEvents",
+    placeholderShapePaddingHorizontal: "Array",
+    placeholderShapePaddingVertical: "TypeError",
+    placeholderFeedBackgroundColor: "AnalyticEvents",
+    placeholderFeedColor: "AnalyticEvents",
+    placeholderFeedLabelPadding: "y",
+    placeholderFeedLabelPaddingInnerRatio: "TypeError",
+    placeholderFeedLabelSize: "AnalyticEvents",
+    placeholderFeedLabelSecondarySize: "AnalyticEvents",
+    placeholderFeedPadding: "Boolean",
+    placeholderFeedShape: "TypeError",
+    placeholderFeedShapeSize: "AnalyticEvents",
     placeholderType: NONE,
-    width: 150536192,
-    height: 150601728,
-    verticalAlignment: 150667264,
-    horizontalAlignment: -59441152,
+    width: 2310,
+    height: 2311,
+    verticalAlignment: 2312,
+    horizontalAlignment: 2313,
   };
   if (null == listFooter) {
     return size;
@@ -161,7 +161,7 @@ function createNativePlaceholderConfig(listFooter) {
   }
 }
 const processColor = fn(17).processColor;
-const obj = { sectionItem: { type: fn(7393).FastestListPropsPlaceholderType.NONE } };
+const obj = { sectionItem: { type: fn(7427).FastestListPropsPlaceholderType.NONE } };
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/fastest_list/props/useFastestListPropsPlaceholder.android.tsx");
 

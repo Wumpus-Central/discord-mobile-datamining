@@ -60,6 +60,9 @@ export const HorizontalScrollingDirection = { LEFT: "LEFT", RIGHT: "RIGHT" };
 export const VerticalScrollingDirection = { UP: "UP", DOWN: "DOWN" };
 export const QuestHomeScrollingType = { ARROW: "ARROW", AUTO: "AUTO", MANUAL: "MANUAL" };
 export const QuestContentCTA = {
+  JOIN_SERVER: "JOIN_SERVER",
+  DEFIBRILLATOR_IN_PLATFORM_STATUS: "DEFIBRILLATOR_IN_PLATFORM_STATUS",
+  OPEN_IN_PLATFORM_MODAL: "OPEN_IN_PLATFORM_MODAL",
   LEARN_MORE: "LEARN_MORE",
   OPEN_AD_PERK_MODAL: "OPEN_AD_PERK_MODAL",
   SHOW_REWARD: "SHOW_REWARD",

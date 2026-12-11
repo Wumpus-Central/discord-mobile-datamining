@@ -83,11 +83,10 @@ export function useOrbCheckoutRedemption(skuId) {
   skuId = skuId.skuId;
   const loadId = skuId.loadId;
   const onCheckoutSuccess = skuId.onCheckoutSuccess;
-  ({ useOrdersAPI, onSignFailure, order, onSetIsSubmitting } = skuId);
+  ({ onSignFailure, order, onSetIsSubmitting } = skuId);
   const redeemVirtualCurrency1 = useRedeemVirtualCurrency.useRedeemVirtualCurrency({
     skuId,
     loadId,
-    useOrdersAPI,
     order,
     onSignFailure,
     onSetIsSubmitting,

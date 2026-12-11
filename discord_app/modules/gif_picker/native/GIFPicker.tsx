@@ -20,7 +20,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_15 = createStyles.createStyles({ container: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/gif_picker/native/GIFPicker.tsx");
@@ -273,7 +273,7 @@ export default noop.memo(function GIFPicker(bottomSheetRef) {
   }
   if (0 === resultItems.length) {
     if (!tmp10) {
-      const obj7 = { categoryType, inActionSheet: flag };
+      const obj7 = { categoryType, inActionSheet: flag, favoritesQuery: first1 };
       let tmp30Result = tmp30(tmp3(obj8[18]), obj7);
     }
   }

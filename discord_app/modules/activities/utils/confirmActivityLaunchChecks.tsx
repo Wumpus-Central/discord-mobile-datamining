@@ -79,13 +79,13 @@ let closure_9 = async function _confirmActivityChange(arg0) {
         if (value != null) {
           _location = value.location;
         }
-        channel = channel.getChannel(closure_1_0(5125).getEmbeddedActivityLocationChannelId(_location));
+        channel = channel.getChannel(closure_1_0(5159).getEmbeddedActivityLocationChannelId(_location));
         if (null != value) {
           if (null != channel) {
             if (dependencyMap != null) {
               dependencyMap();
             }
-            shouldClosePopout(12215)(
+            shouldClosePopout(12258)(
               tmp,
               channel,
               () => {
@@ -101,7 +101,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
           }
         }
         fn(true);
-        const obj2 = closure_1_0(5125);
+        const obj2 = closure_1_0(5159);
       });
       return {
         value: new Promise((fn) => {
@@ -113,13 +113,13 @@ let closure_9 = async function _confirmActivityChange(arg0) {
           if (value != null) {
             _location = value.location;
           }
-          channel = channel.getChannel(closure_1_0(5125).getEmbeddedActivityLocationChannelId(_location));
+          channel = channel.getChannel(closure_1_0(5159).getEmbeddedActivityLocationChannelId(_location));
           if (null != value) {
             if (null != channel) {
               if (dependencyMap != null) {
                 dependencyMap();
               }
-              shouldClosePopout(12215)(
+              shouldClosePopout(12258)(
                 tmp,
                 channel,
                 () => {
@@ -135,7 +135,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
             }
           }
           fn(true);
-          const obj2 = closure_1_0(5125);
+          const obj2 = closure_1_0(5159);
         }),
         done: false,
       };

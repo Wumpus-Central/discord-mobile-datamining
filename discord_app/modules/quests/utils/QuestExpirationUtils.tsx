@@ -11,6 +11,10 @@ export function isQuestExpired(config) {
   const date = new Date(config.config.expiresAt);
   return new Date(config.config.expiresAt).valueOf() <= Date.now();
 }
+export function isQuestRewardExpired(config) {
+  const date = new Date(config.config.rewardsConfig.rewardsExpireAt);
+  return new Date(config.config.rewardsConfig.rewardsExpireAt).valueOf() <= Date.now();
+}
 export function findNextUpcomingExpirationEpochMs(arg0) {
   let tmp = null;
   const timestamp = Date.now();

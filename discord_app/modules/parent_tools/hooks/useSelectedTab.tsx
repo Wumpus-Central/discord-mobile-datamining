@@ -5,7 +5,7 @@ import FamilyCenterActionCreatorsDefault from "../FamilyCenterActionCreators.tsx
 import FamilyCenterStore from "../FamilyCenterStore.tsx";
 
 require = fn;
-const FamilyCenterConstants = fn(8301);
+const FamilyCenterConstants = fn(8337);
 ({ FamilyCenterAction: closure_4, FamilyCenterSubPages } = FamilyCenterConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
@@ -14,9 +14,9 @@ const result = size.fileFinishedImporting("modules/parent_tools/hooks/useSelecte
 export default function useSelectedMyFamilyTab() {
   let obj = {
     selectedTab: null,
-    handleTabChange(tab) {
-      tab = FamilyCenterActionCreatorsDefault.selectTab(tab);
-      AnalyticsUtilsDefault.track(constants.FAMILY_CENTER_ACTION, { action: TabChange.TabChange, tab });
+    handleTabChange(dependencyMap) {
+      const tab = FamilyCenterActionCreatorsDefault.selectTab(dependencyMap);
+      AnalyticsUtilsDefault.track(constants.FAMILY_CENTER_ACTION, { action: TabChange.TabChange, tab: dependencyMap });
     },
   };
   items = [FamilyCenterStore];

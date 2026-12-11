@@ -87,18 +87,18 @@ export function hasOrbsArcadeUnclaimedRewards(gameState) {
   const values = Object.values(rewardGrants);
   return values.some((pendingAt) => null != pendingAt.pendingAt && null == pendingAt.claimedAt);
 }
-export function isOrbsArcadeEnrollmentOver(gameStateForGame) {
-  let tmp = null != gameStateForGame.expiresAt;
+export function isOrbsArcadeEnrollmentOver(gameState) {
+  let tmp = null != gameState.expiresAt;
   if (tmp) {
     const _Date = Date;
     const _Date2 = Date;
-    const parsed = Date.parse(gameStateForGame.expiresAt);
+    const parsed = Date.parse(gameState.expiresAt);
     tmp = parsed <= Date.now();
   }
   if (tmp) {
     let rewardGrants;
-    if (gameStateForGame != null) {
-      rewardGrants = gameStateForGame.rewardGrants;
+    if (gameState != null) {
+      rewardGrants = gameState.rewardGrants;
     }
     if (rewardGrants == null) {
       rewardGrants = {};

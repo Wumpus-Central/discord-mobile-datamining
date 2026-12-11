@@ -2,20 +2,22 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import common_SafeAreaView from "../../../components_native/common/SafeAreaView.tsx";
 import useUserLinks from "../hooks/useUserLinks.tsx";
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation.tsx";
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice.tsx";
-import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice.tsx";
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner.tsx";
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow.tsx";
-import FamilyCenterActivityCardDefault from "FamilyCenterActivityCard.tsx";
+import useShowParentAgeLockoutDefault from "../hooks/useShowParentAgeLockout.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
+const FamilyCenterDataConfirmationDefault = tmp2(12577);
+const FamilyCenterLockedParentDefault = tmp2(16895);
+const FamilyCenterParentalConsentNoticeDefault = tmp2(16897);
+const FamilyCenterParentVerificationNoticeDefault = tmp2(16899);
+const FamilyCenterActivityBannerDefault = tmp2(16900);
+const FamilyCenterFeatureRowDefault = tmp2(16910);
+const FamilyCenterActivityCardDefault = tmp2(16914);
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { scrollView: { flex: 1 }, dataConfirmation: { marginTop: nativeDefault.space.PX_8 }, container: null };
 let obj3 = { marginTop: nativeDefault.space.PX_8 };
 obj2.container = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
@@ -24,30 +26,43 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterActivityPage.tsx");
 
 export default function FamilyCenterActivityPage() {
-  const tmp = closure_8();
-  const obj2 = { style: tmp.scrollView, children: null };
+  let dataConfirmation = closure_8();
+  let tmp = dependencyMap;
+  let tmp2 = importDefault;
   const activeLinkUserIds = useUserLinks.useActiveLinkUserIds();
-  const obj3 = { style: tmp.container, children: null };
-  items = [hasOwnProperty(FamilyCenterParentalConsentNoticeDefault, {})];
-  if (0 === activeLinkUserIds.length) {
-    const obj4 = { children: null };
+  const tmp3 = useShowParentAgeLockoutDefault();
+  const obj2 = { style: dataConfirmation.scrollView, children: null };
+  const obj3 = { style: dataConfirmation.container, children: null };
+  if (tmp3) {
+    let tmp4Result = hasOwnProperty(FamilyCenterLockedParentDefault, { showDisconnect: true });
+  } else {
+    tmp4Result = hasOwnProperty(FamilyCenterParentalConsentNoticeDefault, {});
+  }
+  items = [tmp4Result];
+  if (tmp3) {
+    const obj4 = { bottom: true, children: null };
+    items[1] = null;
+    obj3.children = items;
+    obj4.children = metroImportDefault(React3, obj3);
+    obj2.children = hasOwnProperty(common_SafeAreaView.SafeAreaPaddingView, obj4);
+    return hasOwnProperty(React4, obj2);
+  } else if (0 === activeLinkUserIds.length) {
+    const obj5 = { children: null };
     const items1 = [
       hasOwnProperty(FamilyCenterParentVerificationNoticeDefault, {}),
       hasOwnProperty(FamilyCenterActivityBannerDefault, {}),
       hasOwnProperty(FamilyCenterFeatureRowDefault, {}),
     ];
-    const obj5 = { style: tmp.dataConfirmation, children: hasOwnProperty(FamilyCenterDataConfirmationDefault, {}) };
-    items1[3] = hasOwnProperty(React3, obj5);
-    obj4.children = items1;
-    let tmp3Result = metroImportDefault(timestampProducer, obj4);
+    const obj6 = { style: null, children: null };
+    dataConfirmation = dataConfirmation.dataConfirmation;
+    obj6.style = dataConfirmation;
+    tmp2 = FamilyCenterDataConfirmationDefault;
+    tmp = hasOwnProperty(tmp2, {});
+    obj6.children = tmp;
+    items1[3] = hasOwnProperty(React3, obj6);
+    obj5.children = items1;
+    let tmp4Result1 = metroImportDefault(timestampProducer, obj5);
   } else {
-    tmp3Result = hasOwnProperty(FamilyCenterActivityCardDefault, {});
+    tmp4Result1 = hasOwnProperty(FamilyCenterActivityCardDefault, {});
   }
-  items[1] = tmp3Result;
-  obj3.children = items;
-  obj2.children = hasOwnProperty(common_SafeAreaView.SafeAreaPaddingView, {
-    bottom: true,
-    children: metroImportDefault(React3, obj3),
-  });
-  return hasOwnProperty(React4, obj2);
 }

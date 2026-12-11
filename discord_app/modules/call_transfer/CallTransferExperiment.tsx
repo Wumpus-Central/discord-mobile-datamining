@@ -5,8 +5,12 @@ import size from "../../../_runtime/metro/00002__.js";
 const apexExperiment = ApexExperiment.createApexExperiment({
   name: "2026-11-remote-voice-controls",
   kind: "user",
-  defaultConfig: { enabled: false },
-  variations: { 0: { enabled: false }, 1: { enabled: true } },
+  defaultConfig: { enabled: false, remoteControls: false },
+  variations: {
+    0: { enabled: false, remoteControls: false },
+    1: { enabled: true, remoteControls: false },
+    2: { enabled: true, remoteControls: true },
+  },
 });
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferExperiment.tsx");
 

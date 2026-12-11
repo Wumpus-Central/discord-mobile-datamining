@@ -121,15 +121,15 @@ function LeftSlot(state) {
     channel,
     onPress,
     styleButton: "formatToPlainString",
-    shouldShowThread: 1995,
+    shouldShowThread: "Suomi",
   });
   return metroImportDefault(_modDef1659.View, obj2);
 }
 const View = fn(17).View;
-const enterDelayMs = fn(12909).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
+const enterDelayMs = fn(12952).CHAT_INPUT_FLOATING_BOUNCE_ENTER_DELAY_MS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 const React6 = createStyles.createStyles(() => {
   const obj = {
     container: {

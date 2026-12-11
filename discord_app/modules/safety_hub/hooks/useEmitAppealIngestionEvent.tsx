@@ -4,7 +4,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 import SafetyHubStore from "../SafetyHubStore.tsx";
 
 const require = fn;
-let closure_5 = fn(7999).SafetyHubAnalyticsActionSource;
+let closure_5 = fn(8035).SafetyHubAnalyticsActionSource;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useEmitAppealIngestionEvent.tsx");

@@ -87,7 +87,7 @@ function showPrompt(arg0, arg1, arg2) {
     obj3.impressionName = discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT;
     obj3.impressionProperties = { action_location: location };
     obj3.location = location;
-    obj2.openLazy(asyncRequireImpl(20366, dependencyMap.paths), gesture, obj3);
+    obj2.openLazy(asyncRequireImpl(20414, dependencyMap.paths), gesture, obj3);
   }, arg2);
 }
 function _logNotificationPermissionStatus() {
@@ -170,11 +170,11 @@ let closure_25 = async function _logNotificationPermissionStatus2() {
     }
   }
 };
-const PermissionPromptType = fn(13338).PermissionPromptType;
+const PermissionPromptType = fn(13381).PermissionPromptType;
 const Constants = fn(1071);
 ({ RelationshipTypes: closure_10, GuildFeatures: closure_11, AnalyticEvents: closure_12 } = Constants);
-let closure_13 = fn(6544).NotificationAuthorizationStatus;
-const NotificationPermissionConstants = fn(13343);
+let closure_13 = fn(6578).NotificationAuthorizationStatus;
+const NotificationPermissionConstants = fn(13386);
 ({ NOTIFICATION_REACTIVATION_ACTIONSHEET_KEY: closure_14, EventActionLocation: closure_15 } =
   NotificationPermissionConstants);
 const items = [,];
@@ -732,7 +732,7 @@ class NotificationsManager extends tmp4 {
               closure_128_0 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: tmp5(6558).getNotificationAuthorizationStatus(), done: false };
+              const obj5 = { value: tmp5(6592).getNotificationAuthorizationStatus(), done: false };
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -744,7 +744,7 @@ class NotificationsManager extends tmp4 {
             return obj6;
           } else {
             closure_128_0 = value;
-            const result = tmp2(13345).updateNotificationAuthorizationStatus(closure_128_0);
+            const result = tmp2(13388).updateNotificationAuthorizationStatus(closure_128_0);
             c3 = 3;
             return { value: "JSON", done: null };
           }

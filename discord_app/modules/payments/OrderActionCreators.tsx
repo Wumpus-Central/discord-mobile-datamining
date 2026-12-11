@@ -2,7 +2,7 @@
 import LoggerDefault from "../debug/Logger.tsx";
 import util from "../../intl/index.native.tsx";
 import HTTPUtils from "../../../discord_common/js/packages/http-utils/HTTPUtils.tsx";
-import _modDef2481 from "../checkout/messages/Checkout.messages.js";
+import _modDef2483 from "../checkout/messages/Checkout.messages.js";
 import OrderSigningErrors from "OrderSigningErrors.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import BillingError_mod from "../../errors/BillingError.tsx";
@@ -621,14 +621,14 @@ let closure_20 = async function _fetchOrderEntitlementsWithRetry(arg0) {
     }
   }
 };
-const OrderConstants = fn(5996);
+const OrderConstants = fn(6030);
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
 let closure_5 = OrderConstants.ORDER_ERROR_CODE_CONSTRAINTS_NOT_SATISFIED;
 const Endpoints = fn(1071).Endpoints;
 let closure_7 = new LoggerDefault("OrderActionCreators");
 let obj = {
-  [SPENDING_LIMIT_REACHED]: fn(5880).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
-  [SPENDING_LIMIT_WILL_EXCEED]: fn(5880).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
+  [SPENDING_LIMIT_REACHED]: fn(5914).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED,
+  [SPENDING_LIMIT_WILL_EXCEED]: fn(5914).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED,
 };
 ({ SPENDING_LIMIT_REACHED, SPENDING_LIMIT_WILL_EXCEED } = ConstraintReasonCode);
 let BillingError = BillingError_mod;

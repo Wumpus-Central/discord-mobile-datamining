@@ -17,10 +17,10 @@ function AddApplicationIdentityTableRow(application) {
   _require = undefined;
   let analyticsLocations;
   ({ start, end } = application);
-  ({ startAuthorization: c0, canStartAuthorization } = analyticsLocations(7630)(application));
-  const tmp2 = analyticsLocations(7630)(application);
-  analyticsLocations = analyticsLocations(7627)(analyticsLocations(7654).ACTION_SHEET).analyticsLocations;
-  const tmp3 = analyticsLocations(7627);
+  ({ startAuthorization: c0, canStartAuthorization } = analyticsLocations(7664)(application));
+  const tmp2 = analyticsLocations(7664)(application);
+  analyticsLocations = analyticsLocations(7661)(analyticsLocations(7688).ACTION_SHEET).analyticsLocations;
+  const tmp3 = analyticsLocations(7661);
   const tmp4 = closure_7();
   const iconSource = application.getIconSource(require("native").getIconSize(require("native").IconSizes.LARGE));
   const obj2 = {

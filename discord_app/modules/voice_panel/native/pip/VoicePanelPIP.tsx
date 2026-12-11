@@ -4,7 +4,7 @@ import _mod1712 from "../../../../../_runtime/metro/01712__.js";
 import embeddedActivityLocationUtils from "../../../activities/utils/embeddedActivityLocationUtils.tsx";
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import ExternalPipDefault from "../../../external_pip/ExternalPip.android.tsx";
-import LegacyBaseButton from "../../../../../_runtime/06984_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07018_LegacyBaseButton.js";
 import FramesActionCreatorsDefault from "../../../frames/FramesActionCreators.native.tsx";
 import EmbeddedActivitiesActionCreatorsAll from "../../../activities/EmbeddedActivitiesActionCreators.tsx";
 import VoicePanelStateContextDefault from "../VoicePanelStateContext.tsx";
@@ -469,7 +469,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(/* F146131 */ function() { ... });
+          found = allTouches.filter(/* F146415 */ function() { ... });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -1131,16 +1131,16 @@ function renderPIPWrapper(arg0, arg1, transitionState, transitionCleanUp) {
 }
 get_ActivityIndicator = fn(17);
 let StyleSheet = get_ActivityIndicator.StyleSheet;
-const VoicePanelConstants = fn(11621);
+const VoicePanelConstants = fn(11659);
 ({ DRAWER_SPRING_PHYSICS: closure_9, VoicePanelModes: closure_10, SECONDARY_PIP_TOP_MARGIN } = VoicePanelConstants);
-const VoicePanelControlsModes = fn(11619).VoicePanelControlsModes;
-const VoicePanelPIPConstants = fn(19923);
+const VoicePanelControlsModes = fn(11657).VoicePanelControlsModes;
+const VoicePanelPIPConstants = fn(19970);
 ({ PIP_FIRST_FRAME_DELAY_MS: closure_12, VoicePanelPIPModes: map1 } = VoicePanelPIPConstants);
-const ActivityPanelModes = fn(5401).ActivityPanelModes;
-const isLaunched = fn(5399).isLaunched;
+const ActivityPanelModes = fn(5435).ActivityPanelModes;
+const isLaunched = fn(5433).isLaunched;
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { container: { position: "absolute", zIndex: 10 }, pipContentWrapper: { backgroundColor: "black" }, inAppElevationShadow: {}, pipMask: null, multiPipContainer: null, pushToTalkContainer: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -1228,12 +1228,12 @@ function usePIPTileHandoff() {
 let closure_41 = noop.memo(function PIPWrapper(transitionState) {
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
-  const pipHandoff = noop.useContext(transitionCleanUp(11620)).pipHandoff;
-  const mode = transitionState(11631).usePIPState().mode;
-  const obj = transitionState(11631);
-  const pIPCardsSettled = transitionState(11629).usePIPCardsSettled(pipHandoff);
-  const obj2 = transitionState(11629);
-  const pIPPanelLayoutCommitted = transitionState(11629).usePIPPanelLayoutCommitted(pipHandoff);
+  const pipHandoff = noop.useContext(transitionCleanUp(11658)).pipHandoff;
+  const mode = transitionState(11669).usePIPState().mode;
+  const obj = transitionState(11669);
+  const pIPCardsSettled = transitionState(11667).usePIPCardsSettled(pipHandoff);
+  const obj2 = transitionState(11667);
+  const pIPPanelLayoutCommitted = transitionState(11667).usePIPPanelLayoutCommitted(pipHandoff);
   items = [transitionState, pIPPanelLayoutCommitted, transitionCleanUp];
   const effect = noop.useEffect(() => {
     if (tmp) {

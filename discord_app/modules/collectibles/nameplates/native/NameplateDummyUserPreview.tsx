@@ -23,12 +23,18 @@ NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1188).AvatarSizes.XSMALL] = {
   placeholderBarHeight: 8,
 };
 let obj2 = { padding: nativeDefault.space.PX_4, avatarMarginRight: nativeDefault.space.PX_4, placeholderBarHeight: 6 };
+NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1188).AvatarSizes.REFRESH_MEDIUM_32] = {
+  padding: nativeDefault.space.PX_8,
+  avatarMarginRight: nativeDefault.space.PX_8,
+  placeholderBarHeight: 12,
+};
+let obj3 = { padding: nativeDefault.space.PX_8, avatarMarginRight: nativeDefault.space.PX_8, placeholderBarHeight: 12 };
 NAMEPLATE_DUMMY_USER_PREVIEW_CONFIG[fn(1188).AvatarSizes.NORMAL] = {
   padding: nativeDefault.space.PX_8,
   avatarMarginRight: nativeDefault.space.PX_8,
   placeholderBarHeight: 14,
 };
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_8 = createStyles.createStyles((arg0, arg1) => {
   obj = {
     container: {
@@ -113,7 +119,7 @@ export function NameplateDummyUserPreview(hideAvatar) {
   const obj4 = { style: tmp3.avatarContainer, children: null };
   const obj3 = { nameplate, fullOpacity: true, style: tmp3.nameplate, animate };
   obj4.children = hasOwnProperty(native.Avatar, {
-    source: importDefault(stateFromStores ? 8797 : 8798),
+    source: importDefault(stateFromStores ? 8833 : 8834),
     size: NORMAL,
     "aria-hidden": true,
     style: tmp3.avatar,

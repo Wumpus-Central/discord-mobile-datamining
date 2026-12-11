@@ -2,7 +2,7 @@
 import util from "../../../../intl/index.native.tsx";
 import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import _mod1712 from "../../../../../_runtime/metro/01712__.js";
-import _modDef3497 from "VoicePanelDock.messages.js";
+import _modDef3501 from "VoicePanelDock.messages.js";
 import PerceptualVolumeUtils from "../../../../utils/PerceptualVolumeUtils.tsx";
 import setAccessibilityFocus from "../../../a11y/native/setAccessibilityFocus.android.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
@@ -178,12 +178,12 @@ function getTileAccessibilityProps(onActivate) {
 function renderVoicePanelDockPIP(arg0, arg1, transitionState, transitionCleanUp) {
   return state(closure_23, { transitionState, transitionCleanUp }, arg0);
 }
-const VoicePanelModes = fn(11621).VoicePanelModes;
-const VoicePanelPIPConstants = fn(19923);
+const VoicePanelModes = fn(11659).VoicePanelModes;
+const VoicePanelPIPConstants = fn(19970);
 ({ PIP_FIRST_FRAME_DELAY_MS: closure_8, VoicePanelPIPModes: closure_9 } = VoicePanelPIPConstants);
-const DOCK_FADE_TIMING = fn(11645).DOCK_FADE_TIMING;
-const ParticipantTypes = fn(5411).ParticipantTypes;
-let closure_12 = fn(5415).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
+const DOCK_FADE_TIMING = fn(11683).DOCK_FADE_TIMING;
+const ParticipantTypes = fn(5445).ParticipantTypes;
+let closure_12 = fn(5449).MAX_EMBEDDED_VOLUME_PERCEPTUAL;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
 let closure_16 = { width: 16, height: 9 };
@@ -285,18 +285,18 @@ let closure_23 = noop.memo(function VoicePanelDockPIP(transitionCleanUp) {
   const tmp15Result = sharedValue(noop.useState(tmp18), 2);
   if (tmp15Result[0] !== tmp18) {
     tmp15Result[1](tmp18);
-    tmp17(tmp4(20067).VoicePanelDockPIPOverlayModes.HIDDEN);
+    tmp17(tmp4(20114).VoicePanelDockPIPOverlayModes.HIDDEN);
   }
   if (!tmp12) {
-    HIDDEN = tmp4(20067).VoicePanelDockPIPOverlayModes.HIDDEN;
+    HIDDEN = tmp4(20114).VoicePanelDockPIPOverlayModes.HIDDEN;
   }
   closure_129_10 = HIDDEN;
   let tmp22 = tmp11;
   if (null == streamKey && tmp7) {
-    tmp22 = HIDDEN === tmp4(20067).VoicePanelDockPIPOverlayModes.VOLUME;
+    tmp22 = HIDDEN === tmp4(20114).VoicePanelDockPIPOverlayModes.VOLUME;
   }
   if (tmp22) {
-    const CONTROLS = tmp4(20067).VoicePanelDockPIPOverlayModes.CONTROLS;
+    const CONTROLS = tmp4(20114).VoicePanelDockPIPOverlayModes.CONTROLS;
     closure_129_10 = CONTROLS;
     HIDDEN = CONTROLS;
   }
@@ -365,7 +365,7 @@ let closure_23 = noop.memo(function VoicePanelDockPIP(transitionCleanUp) {
       StreamActionCreators.stopStream(tmp);
       const obj4 = { icon: ScreenIcon.ScreenIcon, text: null };
       const intl = util.intl;
-      obj4.text = intl.string(_modDef3497.gLoosj);
+      obj4.text = intl.string(_modDef3501.gLoosj);
       toastUtils.showToast(obj4);
     }
   }, items4);
@@ -425,17 +425,17 @@ let closure_23 = noop.memo(function VoicePanelDockPIP(transitionCleanUp) {
     if (!tmp11) {
       tmp51 = ownerId;
     }
-    const tmpResult1Result = tmp(14452)(tmp51, tmp4(5436).MediaEngineContextTypes.STREAM);
+    const tmpResult1Result = tmp(14496)(tmp51, tmp4(5470).MediaEngineContextTypes.STREAM);
     const effectiveVolume = tmpResult1Result.effectiveVolume;
     closure_130_7 = effectiveVolume;
     const handleVolumeChange = tmpResult1Result.handleVolumeChange;
     closure_130_8 = handleVolumeChange;
-    const tmpResult5 = tmp(14452);
+    const tmpResult5 = tmp(14496);
     let tmp53;
     if (tmp48) {
       tmp53 = ownerId;
     }
-    const voicePanelDockWatchPromptActions = tmp4(20065).useVoicePanelDockWatchPromptActions(tmp53, streamKey, tmp49);
+    const voicePanelDockWatchPromptActions = tmp4(20112).useVoicePanelDockWatchPromptActions(tmp53, streamKey, tmp49);
     const handleWatch = voicePanelDockWatchPromptActions.handleWatch;
     closure_130_9 = handleWatch;
     const handleDismiss = voicePanelDockWatchPromptActions.handleDismiss;
@@ -588,7 +588,7 @@ let closure_23 = noop.memo(function VoicePanelDockPIP(transitionCleanUp) {
     obj4.showContent = tmp58;
     obj4.mainTileAccessibilityProps = memo;
     obj4.mainTileRef = ref;
-    obj4.dragEnabled = HIDDEN !== tmp4(20067).VoicePanelDockPIPOverlayModes.VOLUME;
+    obj4.dragEnabled = HIDDEN !== tmp4(20114).VoicePanelDockPIPOverlayModes.VOLUME;
     obj4.resizeEnabled = tmp12;
     obj4.onMainTileTap = callback2;
     obj4.onStreamReady = tmp8.onStreamReady;
@@ -606,14 +606,14 @@ let closure_23 = noop.memo(function VoicePanelDockPIP(transitionCleanUp) {
           obj5.isConnecting = isConnecting;
           obj5.hideContent = isWatching;
           obj5.visible = !showStream;
-          tmp62Result = closure_13(tmp(20065), obj5);
-          const tmpResult6 = tmp(20065);
+          tmp62Result = closure_13(tmp(20112), obj5);
+          const tmpResult6 = tmp(20112);
         }
       }
     }
     const items11 = [tmp62Result];
     let str = "stream";
-    const tmp4Result13 = tmp4(20065);
+    const tmp4Result13 = tmp4(20112);
     if (tmp11) {
       str = "video";
     }
@@ -628,17 +628,17 @@ let closure_23 = noop.memo(function VoicePanelDockPIP(transitionCleanUp) {
       onStopWatching: callback4,
       onOpenCall: callback5,
     };
-    items11[1] = closure_13(tmp(20067), obj7);
+    items11[1] = closure_13(tmp(20114), obj7);
     obj6.children = items11;
     obj4.controlsOverlay = closure_15(closure_14, obj6);
-    const tmpResult7 = tmp(20067);
-    const pIPState2 = tmp4(11631).usePIPState();
+    const tmpResult7 = tmp(20114);
+    const pIPState2 = tmp4(11669).usePIPState();
     let id = pIPState2.id;
     closure_131_0 = id;
-    const channelId3 = obj.useContext(tmp(11620)).channelId;
+    const channelId3 = obj.useContext(tmp(11658)).channelId;
     closure_131_1 = channelId3;
-    let tmp67 = tmp(19980)();
-    const tmp4Result14 = tmp4(11631);
+    let tmp67 = tmp(20027)();
+    const tmp4Result14 = tmp4(11669);
     const items12 = [tmp13];
     const items13 = [channelId3, id];
     let stateFromStores2 = tmp4(504).useStateFromStores(
@@ -671,11 +671,11 @@ let closure_23 = noop.memo(function VoicePanelDockPIP(transitionCleanUp) {
       tmp70 = stateFromStores2;
     }
     const tmp4Result15 = tmp4(504);
-    const panelLayoutCommitted = tmp4(20074).usePIPTileHandoff().panelLayoutCommitted;
+    const panelLayoutCommitted = tmp4(20121).usePIPTileHandoff().panelLayoutCommitted;
     importDefault = panelLayoutCommitted;
-    const tmp71 = transitionCleanUp.transitionState === tmp4(5264).TransitionStates.YEETED;
+    const tmp71 = transitionCleanUp.transitionState === tmp4(5298).TransitionStates.YEETED;
     dependencyMap = tmp71;
-    const tmp4Result16 = tmp4(20074);
+    const tmp4Result16 = tmp4(20121);
     [tmp73, tmp74] = tmp15(obj.useState(pIPState), 2);
     const tmp15Result11 = tmp15(obj.useState(tmp70), 2);
     const first2 = tmp15Result11[0];
@@ -782,7 +782,7 @@ let closure_23 = noop.memo(function VoicePanelDockPIP(transitionCleanUp) {
     VoicePanelDockPIPTsx2.__closure = items17;
     VoicePanelDockPIPTsx2.__workletHash = 14999017166726;
     VoicePanelDockPIPTsx2.__initData = tmp100;
-    const items18 = [closure_21, sharedValue1, tmp4(5751).withTiming, DOCK_FADE_TIMING];
+    const items18 = [closure_21, sharedValue1, tmp4(5785).withTiming, DOCK_FADE_TIMING];
     _require = undefined;
     importDefault = undefined;
     dependencyMap = undefined;
@@ -834,11 +834,11 @@ let closure_23 = noop.memo(function VoicePanelDockPIP(transitionCleanUp) {
     let obj9 = {};
     const merged = Object.assign(tmp116);
     obj9.opacity = derivedValue;
-    obj8.children = closure_13(tmp4(20074).VoicePanelPIPTiles, obj9);
-    return closure_13(tmp4(11631).VoicePanelPIPStateContext.Provider, obj8);
+    obj8.children = closure_13(tmp4(20121).VoicePanelPIPTiles, obj9);
+    return closure_13(tmp4(11669).VoicePanelPIPStateContext.Provider, obj8);
   } else {
     let intl = tmp4(1113).intl;
-    tmp(3497);
+    tmp(3501);
     const tmpResult8 = { username: tmp44 };
     intl.formatToPlainString(tmp11 ? tmpResult8.w1cTI7 : tmpResult8["g9x8/M"], tmpResult8);
     const tmp45 = tmp11 ? tmpResult8.w1cTI7 : tmpResult8["g9x8/M"];
@@ -849,16 +849,16 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockPIP.tsx");
 
 export default noop.memo(function VoicePanelDockPIPProvider() {
-  const channelId = noop.useContext(channelId2(11620)).channelId;
-  let tmp2 = channelId2(20070)(channelId);
-  const tmp3 = channelId2(20072)(channelId);
+  const channelId = noop.useContext(channelId2(11658)).channelId;
+  let tmp2 = channelId2(20117)(channelId);
+  const tmp3 = channelId2(20119)(channelId);
   let id;
   channelId2 = undefined;
-  const pIPState = id(11631).usePIPState();
+  const pIPState = id(11669).usePIPState();
   id = pIPState.id;
-  channelId2 = noop.useContext(channelId2(11620)).channelId;
-  let tmp6 = channelId2(19980)();
-  const obj = id(11631);
+  channelId2 = noop.useContext(channelId2(11658)).channelId;
+  let tmp6 = channelId2(20027)();
+  const obj = id(11669);
   items = [ChannelRTCStore];
   const items1 = [channelId2, id];
   let stateFromStores = id(504).useStateFromStores(
@@ -891,12 +891,12 @@ export default noop.memo(function VoicePanelDockPIPProvider() {
     tmp8 = stateFromStores;
   }
   const obj2 = id(504);
-  const tmp10 = useVoicePanelDockPIPState(tmp2, tmp3, id(11631).usePIPState(), tmp2.isWatching, tmp8);
+  const tmp10 = useVoicePanelDockPIPState(tmp2, tmp3, id(11669).usePIPState(), tmp2.isWatching, tmp8);
   const obj3 = { value: tmp10, children: null };
   if (null != tmp10.mode) {
     const obj4 = { pipMode: tmp10.mode };
     const tmp12 = obj4;
   }
-  obj3.children = closure_13(id(5264).TransitionItem, { item: tmp12, renderItem: renderVoicePanelDockPIP });
-  return closure_13(id(11631).VoicePanelPIPStateContext.Provider, obj3);
+  obj3.children = closure_13(id(5298).TransitionItem, { item: tmp12, renderItem: renderVoicePanelDockPIP });
+  return closure_13(id(11669).VoicePanelPIPStateContext.Provider, obj3);
 });

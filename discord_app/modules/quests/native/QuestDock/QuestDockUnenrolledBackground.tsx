@@ -5,26 +5,26 @@ import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const QuestsExperimentLocations = fn(6069).QuestsExperimentLocations;
-const expandedHeight = fn(17138).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
+const QuestsExperimentLocations = fn(6103).QuestsExperimentLocations;
+const expandedHeight = fn(17183).QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockUnenrolledBackground.tsx");
 
 export default noop.memo(function QuestDockUnenrolledBackground() {
-  const questDockQuest = handleAcceptQuest(17170).useQuestDockQuest();
-  const obj = handleAcceptQuest(17170);
-  const questDockHeroAsset = handleAcceptQuest(17132).useQuestDockHeroAsset(questDockQuest);
+  const questDockQuest = handleAcceptQuest(17215).useQuestDockQuest();
+  const obj = handleAcceptQuest(17215);
+  const questDockHeroAsset = handleAcceptQuest(17177).useQuestDockHeroAsset(questDockQuest);
   ({ videoAsset, staticUrl } = questDockHeroAsset);
-  const obj2 = handleAcceptQuest(17132);
-  const token = handleAcceptQuest(5716).useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
-  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17255).QuestBarStartQuestOnClickExperiment;
+  const obj2 = handleAcceptQuest(17177);
+  const token = handleAcceptQuest(5750).useToken(nativeDefault.colors.BACKGROUND_SURFACE_HIGH);
+  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17300).QuestBarStartQuestOnClickExperiment;
   let isEnrolling = QuestBarStartQuestOnClickExperiment.useConfig({
     location: QuestsExperimentLocations.QUESTS_BAR_MOBILE,
   }).enabled;
-  const obj3 = handleAcceptQuest(5716);
+  const obj3 = handleAcceptQuest(5750);
   const obj4 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  const questDockAcceptQuest = handleAcceptQuest(17251).useQuestDockAcceptQuest();
+  const questDockAcceptQuest = handleAcceptQuest(17296).useQuestDockAcceptQuest();
   handleAcceptQuest = questDockAcceptQuest.handleAcceptQuest;
   items = [handleAcceptQuest];
   const callback = noop.useCallback(() => {
@@ -40,7 +40,7 @@ export default noop.memo(function QuestDockUnenrolledBackground() {
     disabled: null,
   };
   let url;
-  const obj5 = handleAcceptQuest(17251);
+  const obj5 = handleAcceptQuest(17296);
   if (videoAsset != null) {
     url = videoAsset.url;
   }

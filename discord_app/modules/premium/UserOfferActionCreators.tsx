@@ -97,11 +97,11 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           offerId = closure_136_2.offerId;
           closure_136_6 = closure_136_2.paymentGatewayOverride;
           if (undefined !== closure_136_6) {
-            let tmp94 = closure_136_6;
+            let tmp96 = closure_136_6;
           } else {
-            tmp94 = closure_137_10();
+            tmp96 = closure_137_10();
           }
-          closure_136_7 = tmp94;
+          closure_136_7 = tmp96;
           if (null == closure_136_7) {
             if (null == offerId) {
               let obj13 = { allow_triggers: false };
@@ -195,6 +195,7 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           userTrialOffer: fromServer,
           userDiscountOffer: null,
           shouldTriggerOffer: null,
+          offerCreated: null,
         };
         let fromServer1 = null;
         if (null != closure_136_11) {
@@ -207,16 +208,17 @@ let closure_11 = async function _fetchUserOffer(arg0) {
           shouldTriggerOffer = null;
         }
         obj19.shouldTriggerOffer = shouldTriggerOffer;
+        obj19.offerCreated = true === closure_136_9.body.offer_created;
         closure_137_1(closure_137_2[6]).dispatch(obj19);
         c11 = 0;
         c13 = 3;
         return { value: true, done: true };
       }
-    } catch (tmp115) {
-      closure_10 = tmp115;
+    } catch (tmp117) {
+      closure_10 = tmp117;
       if (tmp4 === c11) {
         c13 = tmp2;
-        throw tmp115;
+        throw tmp117;
       } else {
         c12 = tmp;
       }
@@ -434,6 +436,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
         triggerSuccess: body.trigger_success,
         userTrialOffer: null,
         userDiscountOffer: null,
+        offerCreated: null,
       };
       let fromServer = null;
       if (null != user_trial_offer) {
@@ -445,6 +448,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
         fromServer1 = UserDiscountOfferRecord.createFromServer(user_discount_offer);
       }
       obj2.userDiscountOffer = fromServer1;
+      obj2.offerCreated = true === body.offer_created;
       DispatcherDefault.dispatch(obj2);
     });
     obj4 = require("PlatformUtils");

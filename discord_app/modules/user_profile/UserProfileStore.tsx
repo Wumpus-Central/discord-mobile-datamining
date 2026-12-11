@@ -45,7 +45,6 @@ function createUserWidgetFromServer(data) {
                     fileId: null,
                     gameId: null,
                     title: null,
-                    tags: null,
                     localClipId: null,
                     clipEventsTimeline: null,
                     videoURL: null,
@@ -55,7 +54,7 @@ function createUserWidgetFromServer(data) {
                   };
                   ({ id: obj.id, file_id: obj.fileId, game_id: obj.gameId, title } = id);
                   obj.title = title;
-                  ({ tags: obj.tags, local_clip_id } = id);
+                  const local_clip_id = id.local_clip_id;
                   obj.localClipId = local_clip_id;
                   ({
                     clip_events_timeline: obj.clipEventsTimeline,

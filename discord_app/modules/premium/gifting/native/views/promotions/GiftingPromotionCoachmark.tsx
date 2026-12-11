@@ -14,10 +14,10 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsSections: metroImportDefault, AnalyticsObjects: closure_8, AnalyticsPages: closure_9 } = Constants);
-const ContentDismissActionType = fn(5050).ContentDismissActionType;
+const ContentDismissActionType = fn(5084).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   container: { alignItems: "center", padding: nativeDefault.space.PX_16 },
   textContainer: null,
@@ -62,10 +62,10 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   if (coachmarkComponent != null) {
     asset = coachmarkComponent.asset;
   }
-  const themeAndReducedMotionAwareAssetUrl = markAsDismissed(10457).useThemeAndReducedMotionAwareAssetUrl(asset);
-  const GiftPromotionReminderExperiment = markAsDismissed(10447).GiftPromotionReminderExperiment;
+  const themeAndReducedMotionAwareAssetUrl = markAsDismissed(10493).useThemeAndReducedMotionAwareAssetUrl(asset);
+  const GiftPromotionReminderExperiment = markAsDismissed(10483).GiftPromotionReminderExperiment;
   let enabled = GiftPromotionReminderExperiment.useConfig({ location: "GiftingPromotionCoachmarkActionSheet" }).enabled;
-  let obj2 = markAsDismissed(10457);
+  let obj2 = markAsDismissed(10493);
   const items1 = [url];
   const stateFromStores1 = markAsDismissed(504).useStateFromStores(items1, () => url.getGiftPromotion());
   const tmp2Result = markAsDismissed(504);
@@ -73,7 +73,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
   if (stateFromStores1 != null) {
     endDate = stateFromStores1.endDate;
   }
-  const tickingFormattedLimitedOfferTimeLeft = markAsDismissed(10458).useTickingFormattedLimitedOfferTimeLeft(endDate);
+  const tickingFormattedLimitedOfferTimeLeft = markAsDismissed(10494).useTickingFormattedLimitedOfferTimeLeft(endDate);
   importDefault = tmp10;
   const tmp12 = usePreviousDefault(null != stateFromStores1);
   dependencyMap = tmp12;
@@ -102,7 +102,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       markAsDismissed(ContentDismissActionType.AUTO_DISMISS);
     }
   }, items2);
-  const tmp2Result3 = markAsDismissed(10458);
+  const tmp2Result3 = markAsDismissed(10494);
   analyticsLocations = useAnalyticsLocationsDefault(
     AnalyticsLocationDefault.GIFTING_PROMOTION_COACHMARK,
   ).analyticsLocations;
@@ -126,7 +126,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       helpArticle = coachmarkComponent.helpArticle;
     }
   }
-  const helpArticleLinkProps = markAsDismissed(13932).getHelpArticleLinkProps(helpArticle, "");
+  const helpArticleLinkProps = markAsDismissed(13972).getHelpArticleLinkProps(helpArticle, "");
   url = undefined;
   if (helpArticleLinkProps != null) {
     url = helpArticleLinkProps.url;
@@ -149,7 +149,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       obj5.source = obj6;
       obj5.style = tmp.imageShared;
       obj5.enableAnimation = !stateFromStores;
-      tmp23Result = closure_11(tmp11(5921), obj5);
+      tmp23Result = closure_11(tmp11(5955), obj5);
     }
     const items4 = [tmp23Result, , ,];
     if (enabled) {
@@ -157,7 +157,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
     }
     if (enabled) {
       const obj7 = { text: tickingFormattedLimitedOfferTimeLeft, style: tmp.countdownBadge };
-      enabled = closure_11(tmp11(10460), obj7);
+      enabled = closure_11(tmp11(10496), obj7);
     }
     items4[1] = enabled;
     const obj8 = { style: tmp.textContainer, children: null };
@@ -167,7 +167,7 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
       color: "mobile-text-heading-primary",
       children: coachmarkComponent.header,
     };
-    const items5 = [closure_11(markAsDismissed(5725).Heading, obj9)];
+    const items5 = [closure_11(markAsDismissed(5759).Heading, obj9)];
     const obj10 = { style: tmp.text, variant: "body-md/normal", color: "text-default", children: null };
     const items6 = [coachmarkComponent.body];
     let tmp24Result = null != helpArticleLinkProps;
@@ -180,25 +180,25 @@ export default function GiftingPromotionCoachmarkActionSheet(arg0) {
         onPress: tmp21,
         children: helpArticleLinkProps.linkText,
       };
-      const items7 = [" ", closure_11(markAsDismissed(5725).Text, obj12)];
+      const items7 = [" ", closure_11(markAsDismissed(5759).Text, obj12)];
       obj11.children = items7;
       tmp24Result = closure_13(closure_12, obj11);
     }
     items6[1] = tmp24Result;
     obj10.children = items6;
-    items5[1] = closure_13(markAsDismissed(5725).Text, obj10);
+    items5[1] = closure_13(markAsDismissed(5759).Text, obj10);
     obj8.children = items5;
     items4[2] = closure_13(closure_4, obj8);
     const obj13 = { grow: true, icon: null, text: null, onPress: null };
     const obj14 = { size: "sm", color: tmp11(575).colors.WHITE };
-    obj13.icon = closure_11(markAsDismissed(12539).GiftIcon, obj14);
+    obj13.icon = closure_11(markAsDismissed(12582).GiftIcon, obj14);
     const intl = markAsDismissed(1113).intl;
     obj13.text = intl.string(markAsDismissed(1113).t.Ve9Ge6);
     obj13.onPress = callback;
-    items4[3] = closure_11(markAsDismissed(5739).Button, obj13);
+    items4[3] = closure_11(markAsDismissed(5773).Button, obj13);
     obj4.children = items4;
     obj3.children = closure_13(closure_4, obj4);
-    tmp23Result2 = closure_11(markAsDismissed(7613).BottomSheet, obj3);
+    tmp23Result2 = closure_11(markAsDismissed(7647).BottomSheet, obj3);
   }
   return tmp23Result2;
 }

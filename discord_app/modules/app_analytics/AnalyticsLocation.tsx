@@ -47,6 +47,9 @@ export default {
   REVENUE_SMOKE_TEST: "revenue smoke test",
   REVENUE_STORYBOOK_TEST_PAGE: "revenue storybook test page",
   VIRTUAL_CURRENCY_BALANCE_WIDGET: "virtual currency balance widget",
+  ORB_VOID: "orb void",
+  ORB_VOID_ACCOUNT_POPOUT: "orb void account popout",
+  ORB_VOID_PROFILE_BADGE: "orb void profile badge",
   VIRTUAL_CURRENCY_ORB_PROFILE_BADGE: "virtual currency orb profile badge",
   INTRO_TO_ORBS_QUEST: "intro to orbs quest",
   INTRO_TO_ORBS_QUEST_BANNER: "intro to orbs quest banner",
@@ -419,6 +422,7 @@ export default {
   VIEW_ALL_RENTALS_MODAL: "view all rentals modal",
   PREMIUM_BILLING_INFO: "premium billing info",
   PREMIUM_SUBSCRIPTION_DETAILS: "premium subscription details",
+  MOBILE_PREMIUM_DUPLICATE_SUBSCRIPTIONS_NOTICE: "mobile premium duplicate subscriptions notice",
   APP_SUBSCRIPTION_PAYMENT_SOURCE_WITH_INVOICE: "application subscription payment source with invoice",
   GUILD_BOOST_SLOT_CANCELLATION_MODAL_CURRENT_INVOICE_PREVIEW:
     "guild boost slot cancellation modal current invoice preview",

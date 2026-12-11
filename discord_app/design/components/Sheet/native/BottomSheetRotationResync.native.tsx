@@ -1,5 +1,5 @@
 // discord_app/design/components/Sheet/native/BottomSheetRotationResync.native.tsx
-import LegacyBaseButton from "../../../../../_runtime/06984_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07018_LegacyBaseButton.js";
 import BottomSheetSnapPoints from "BottomSheetSnapPoints.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 

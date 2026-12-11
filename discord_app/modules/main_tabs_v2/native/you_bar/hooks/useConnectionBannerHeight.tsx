@@ -4,8 +4,8 @@ import ConnectionIndicatorExperimentDefault from "../../ConnectionIndicatorExper
 import ConnectivityIndicatorStateStore from "../../../../connectivity/native/ConnectivityIndicatorStateStore.tsx";
 
 require = fn;
-const constants = fn(15570).ConnectivityIndicatorState;
-const CONNECTION_BANNER_HEIGHT = fn(17141).CONNECTION_BANNER_HEIGHT;
+const constants = fn(15614).ConnectivityIndicatorState;
+const CONNECTION_BANNER_HEIGHT = fn(17186).CONNECTION_BANNER_HEIGHT;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/hooks/useConnectionBannerHeight.tsx");
 

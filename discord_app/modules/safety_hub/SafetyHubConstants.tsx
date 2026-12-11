@@ -76,7 +76,6 @@ prototype2.CLASSIFICATION_ID = "classification_id";
 
 export const SafetyHubView = obj;
 export const SafetyHubViewOrder = items;
-export const AGE_APPEAL_ACTION_SHEET_NAME = "AUTOMATED_UNDERAGE_APPEAL";
 export const SafetyHubLinks = prototype;
 export { SafetyHubPolicyNoticeKeys };
 export const SafetySystemNotificationCtaType = {

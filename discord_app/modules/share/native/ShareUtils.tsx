@@ -14,12 +14,12 @@ let closure_6 = async function _sendShareMessage() {
       originalUri: uri.uri,
       mimeType: uri.mimeType,
       filename: uri.name,
-      platform: closure_0(6533).UploadPlatform.REACT_NATIVE,
+      platform: closure_0(6567).UploadPlatform.REACT_NATIVE,
       width: uri.width,
       height: uri.height,
       preTranscodeSourceSize: uri.originalSize,
     };
-    const cloudUpload = new closure_0(6531).CloudUpload(size, guildId.id);
+    const cloudUpload = new closure_0(6565).CloudUpload(size, guildId.id);
     return cloudUpload;
   });
   c1 = closure_130_2;
@@ -41,17 +41,17 @@ let closure_6 = async function _sendShareMessage() {
       const obj = { uploadError: { file, guildId: guildId.getGuildId(), code, reason } };
       closure_1_6.reject(obj);
       const obj2 = { file, guildId: guildId.getGuildId(), code, reason };
-      guildId(9935).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
-      const obj3 = guildId(9935);
+      guildId(9970).setUploads({ channelId, uploads, draftType: uploads.ChannelMessage, resetState: true });
+      const obj3 = guildId(9970);
       const obj4 = { channelId, uploads, draftType: uploads.ChannelMessage, resetState: true };
-      guildId(8258).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
+      guildId(8294).saveDraft(channelId, dependencyMap, uploads.ChannelMessage);
     },
   });
   closure_130_6.resolve(undefined);
   return closure_130_6.promise;
 };
-const DraftType = fn(8235).DraftType;
-const MessageSendLocation = fn(5209).MessageSendLocation;
+const DraftType = fn(8271).DraftType;
+const MessageSendLocation = fn(5243).MessageSendLocation;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/share/native/ShareUtils.tsx");
 

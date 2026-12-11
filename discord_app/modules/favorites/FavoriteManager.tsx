@@ -195,7 +195,7 @@ let closure_18 = async function _handleThreadUpdate(arg0) {
   iter.next();
   return iter;
 };
-const FavoritesGuildSuggestionsStore = fn(18387);
+const FavoritesGuildSuggestionsStore = fn(18432);
 ({ NO_SUGGESTIONS: hasOwnProperty, setFavoritesGuildSuggestions: closure_6 } = FavoritesGuildSuggestionsStore);
 const NOOP = fn(1071).NOOP;
 const prototype = function FavoriteManager() {

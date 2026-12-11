@@ -1,18 +1,18 @@
 // discord_app/design/components/mana-assets/native/generated/DogIllocon.native.tsx
 import FastImageDefault from "../../../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../assetHelpers.native.tsx";
-import _modDef19261 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DogIllocon-1x.png.js";
-import _modDef19262 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DogIllocon-2x.png.js";
-import _modDef19263 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DogIllocon-3x.png.js";
+import _modDef19308 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DogIllocon-1x.png.js";
+import _modDef19309 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DogIllocon-2x.png.js";
+import _modDef19310 from "../../../../../../discord_assets/assets/mana/asset-library/generated/DogIllocon-3x.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19261 }, 3: null };
-const obj2 = { uri: _modDef19261 };
-obj[2] = { uri: _modDef19262 };
-const obj3 = { uri: _modDef19262 };
-obj[3] = { uri: _modDef19263 };
+let obj = { 1: null, 2: { uri: _modDef19308 }, 3: null };
+const obj2 = { uri: _modDef19308 };
+obj[2] = { uri: _modDef19309 };
+const obj3 = { uri: _modDef19309 };
+obj[3] = { uri: _modDef19310 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DogIllocon.native.tsx");
 
@@ -28,7 +28,7 @@ export function DogIllocon(size) {
     return assetHelpers.getAssetSizeStyle(size);
   }, items);
   obj = { fadeDuration: 0, source: null, style: null, accessible: null, accessibilityLabel: null, resizeMode: null };
-  obj.source = num(6917).getAssetSource(obj);
+  obj.source = num(6951).getAssetSource(obj);
   obj.style = memo;
   obj.accessible = accessible;
   obj.accessibilityLabel = accessibilityLabel;

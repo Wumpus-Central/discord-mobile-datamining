@@ -25,8 +25,8 @@ function GuildRow(guild) {
   obj2.subLabel = formatToPlainStringResult;
   const obj4 = { guild, size: null };
   let obj = guild(504);
-  obj4.size = guild(6668).GuildIconSizes.SMALL_32;
-  obj2.icon = closure_4(analyticsLocation(6668), obj4);
+  obj4.size = guild(6702).GuildIconSizes.SMALL_32;
+  obj2.icon = closure_4(analyticsLocation(6702), obj4);
   obj2.onPress = function onPress() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
     const obj2 = { guildId: guild.id, autoOpenPerkId: null, analyticsLocation: null };
@@ -34,7 +34,7 @@ function GuildRow(guild) {
     obj2.analyticsLocation = analyticsLocation;
     openGuildPowerupsModalDefault(obj2);
   };
-  return closure_4(guild(6817).TableRow, obj2);
+  return closure_4(guild(6851).TableRow, obj2);
 }
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);

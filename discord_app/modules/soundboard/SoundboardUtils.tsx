@@ -193,9 +193,9 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
               tmp23 = null;
               if (closure_130_16(closure_129_1)) {
                 (function playCustomJoinSound(sound, id) {
-                  closure_1_0(11797).playSoundLocally(id, sound);
-                  const obj = closure_1_0(11797);
-                  const result = closure_1_0(14401).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
+                  closure_1_0(11835).playSoundLocally(id, sound);
+                  const obj = closure_1_0(11835);
+                  const result = closure_1_0(14445).sendVoiceChannelCustomCallSoundEffect(id, sound, false);
                 })(sound, closure_129_1.id);
               }
             }
@@ -213,8 +213,8 @@ let closure_17 = async function _maybePlayCustomJoinSound(arg0) {
     }
   }
 };
-let closure_5 = fn(5057).SILENT_JOIN_LEAVE_CHANNEL_TYPES;
-const SoundboardConstants = fn(6705);
+let closure_5 = fn(5091).SILENT_JOIN_LEAVE_CHANNEL_TYPES;
+const SoundboardConstants = fn(6739);
 ({ CUSTOM_CALL_SOUND_GLOBAL_GUILD_ID: closure_9, DEFAULT_SOUND_GUILD_ID: closure_10 } = SoundboardConstants);
 const Constants = fn(1071);
 ({ Permissions: closure_11, AnalyticEvents: closure_12 } = Constants);
@@ -361,9 +361,9 @@ export function updateCustomJoinSound(guildId, guildId, location_stack) {
         tmp6 = require;
       }
       if (null != joinSound.joinSound) {
-        let ADDED = tmp6(6707).AnalyticsChangeType.UPDATED;
+        let ADDED = tmp6(6741).AnalyticsChangeType.UPDATED;
       } else {
-        ADDED = tmp6(6707).AnalyticsChangeType.ADDED;
+        ADDED = tmp6(6741).AnalyticsChangeType.ADDED;
       }
       joinSound.joinSound = { soundId: guildId.soundId, guildId: guildId.guildId === refs ? React6 : guildId.guildId };
       const obj2 = { location_stack, guild_id: null, change_type: null, sound_type: null, sound_source: null };
@@ -374,7 +374,7 @@ export function updateCustomJoinSound(guildId, guildId, location_stack) {
       }
       obj2.guild_id = num;
       obj2.change_type = ADDED;
-      obj2.sound_type = tmp6(6707).AnalyticsSoundType.ENTRY;
+      obj2.sound_type = tmp6(6741).AnalyticsSoundType.ENTRY;
       obj2.sound_source = CUSTOM;
       AnalyticsUtilsDefault.track(constants2.USER_CUSTOM_CALL_SOUND_SETTING_UPDATED, obj2);
     },

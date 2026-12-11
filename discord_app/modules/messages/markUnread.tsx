@@ -128,7 +128,7 @@ function manualAck(arg0, arg1, mention_count) {
   };
   return HTTP.post(request);
 }
-const shouldBadgeMessage = fn(5396).shouldBadgeMessage;
+const shouldBadgeMessage = fn(5430).shouldBadgeMessage;
 const Endpoints = fn(1071).Endpoints;
 let closure_10 = new LoggerDefault("markUnread");
 const size = fn(2);

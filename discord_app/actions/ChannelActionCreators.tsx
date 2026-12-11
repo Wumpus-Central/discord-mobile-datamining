@@ -20,7 +20,7 @@ import ReadStateStore from "../stores/ReadStateStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_6 = fn(5057).createChannelRecordFromServer;
+let closure_6 = fn(5091).createChannelRecordFromServer;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_9,
@@ -333,8 +333,8 @@ export default {
       await HTTP.post(request);
       closure_128_0 = value;
       if (closure_128_0.body.type === constants2.GROUP_DM) {
-        tmp5(7979).fireSurveyAction(tmp2(7986).SurveyActionTypes.GROUP_DM_CREATED);
-        tmp5(7979);
+        tmp5(8015).fireSurveyAction(tmp2(8022).SurveyActionTypes.GROUP_DM_CREATED);
+        tmp5(8015);
       }
       closure_128_1 = closure_1_6(closure_128_0.body);
       tmp5(572).dispatch({ type: "CHANNEL_CREATE", channel: closure_128_1 });
@@ -630,8 +630,8 @@ export default {
         obj = channel2;
       }
       if (!tmp10) {
-        const result = name(7989).checkGuildTemplateDirty(closure_128_2);
-        name(7989);
+        const result = name(8025).checkGuildTemplateDirty(closure_128_2);
+        name(8025);
       }
       return closure_128_1;
     })();

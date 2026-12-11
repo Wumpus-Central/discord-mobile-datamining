@@ -8,7 +8,7 @@ const apexExperiment = ApexExperiment.createApexExperiment({
   kind: "guild",
   name: "2026-09-guild-spaces",
   defaultConfig: { enabled: false },
-  variations: { 0: { enabled: false }, 1: { enabled: true } },
+  variations: { 0: { enabled: false }, 1: { enabled: true }, 2: { enabled: true } },
 });
 const result = size.fileFinishedImporting("modules/guild_space/GuildSpaceExperiment.tsx");
 

@@ -1,7 +1,7 @@
 // discord_app/modules/premium/gifting/native/views/post_purchase/GiftingPostPurchaseStep.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../intl/index.native.tsx";
-import _modDef2979 from "../../../GiftingPostPurchase.messages.js";
+import _modDef2981 from "../../../GiftingPostPurchase.messages.js";
 import utils_openGiftModal from "../../../../native/utils/openGiftModal.tsx";
 import _slicedToArray from "../../../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_10 = createStyles.createStyles((arg0, arg1) => {
   const obj = {
     container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW },
@@ -80,7 +80,7 @@ export default function GiftingPostPurchaseStep(quantity) {
   const layoutEffect = noop.useLayoutEffect(() => {
     const obj = { title: null, headerTransparent: true, headerStyle: null };
     const intl = util.intl;
-    obj.title = intl.formatToPlainString(_modDef2979.qDxWRO, { count: 1 });
+    obj.title = intl.formatToPlainString(_modDef2981.qDxWRO, { count: 1 });
     obj.headerStyle = headerStyle;
     navigation.setOptions(obj);
   }, items1);

@@ -17,3 +17,10 @@ export default function useShouldShowMutualInfo(id) {
   const tmp2 = useIsUserProfileObfuscatedDefault(id);
   return id !== id.id && !useIsUserProfileObfuscatedDefault(id);
 }
+export function getShouldShowMutualInfo(user, id, isUserProfileObfuscated) {
+  let tmp = id !== user.id;
+  if (tmp) {
+    tmp = !isUserProfileObfuscated;
+  }
+  return tmp;
+}

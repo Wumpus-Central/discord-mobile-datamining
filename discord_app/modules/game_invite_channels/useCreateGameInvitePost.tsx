@@ -9,9 +9,9 @@ import SelfPresenceStore from "../../stores/SelfPresenceStore.tsx";
 import SlowmodeStore from "../../stores/SlowmodeStore.tsx";
 
 require = fn;
-const SlowmodeType = fn(9933).SlowmodeType;
+const SlowmodeType = fn(9968).SlowmodeType;
 const ActivityActionTypes = fn(1071).ActivityActionTypes;
-const ChannelFlags = fn(5060).ChannelFlags;
+const ChannelFlags = fn(5094).ChannelFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_invite_channels/useCreateGameInvitePost.tsx");
 

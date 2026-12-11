@@ -14,7 +14,7 @@ import AutomaticLifecycleManager from "../../../lib/AutomaticLifecycleManager.ts
 
 require = fn;
 const GuildFeatures = fn(1071).GuildFeatures;
-const GuildMemberFlags = fn(5122).GuildMemberFlags;
+const GuildMemberFlags = fn(5156).GuildMemberFlags;
 const WATERWHEELS = fn(1072).WATERWHEELS;
 let c10 = "2020_02_nuf_channels";
 let c11 = "2020_02_nuf_voice_channels";
@@ -85,7 +85,7 @@ class NUFChannelsManager extends tmp2 {
             }
             if (isNewUserResult) {
               ActionSheetActionCreatorsDefault.openLazy(
-                asyncRequireImpl(9081, dependencyMap.paths),
+                asyncRequireImpl(9117, dependencyMap.paths),
                 "NUFChannelsActionSheet",
               );
               const Storage2 = Storage3.Storage;
@@ -102,8 +102,8 @@ class NUFChannelsManager extends tmp2 {
       value = Storage.get(closure_1_11);
       let isNewUserResult = !value;
       if (!value) {
-        isNewUserResult = applyArgumentsResult(5259).isNewUser(currentUser.getCurrentUser());
-        const tmpResult = applyArgumentsResult(5259);
+        isNewUserResult = applyArgumentsResult(5293).isNewUser(currentUser.getCurrentUser());
+        const tmpResult = applyArgumentsResult(5293);
       }
       return isNewUserResult;
     };

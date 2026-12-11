@@ -9,7 +9,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 const obj2 = {
   screen: {
     flex: 1,
@@ -21,7 +21,7 @@ const obj2 = {
     alignItems: "center",
     justifyContent: "center",
   },
-  text: { marginBottom: 16 },
+  text: { marginBottom: 16, paddingHorizontal: nativeDefault.space.PX_24, textAlign: "center" },
   progressBackground: null,
   progressForeground: null,
 };
@@ -32,6 +32,7 @@ let size = {
   width: "60%",
 };
 obj2.progressBackground = size;
+const obj3 = { marginBottom: 16, paddingHorizontal: nativeDefault.space.PX_24, textAlign: "center" };
 obj2.progressForeground = {
   backgroundColor: nativeDefault.unsafe_rawColors.GREEN_330,
   borderRadius: nativeDefault.radii.round,
@@ -80,7 +81,7 @@ export default function NewMemberActionsCompleted(arg0) {
   );
   const effect1 = noop.useEffect(() => {
     const timerId = setTimeout(
-      () => _undefined2(5772).popWithKey(_undefined(7726).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY),
+      () => _undefined2(5806).popWithKey(_undefined(7760).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY),
       2500,
     );
   }, []);

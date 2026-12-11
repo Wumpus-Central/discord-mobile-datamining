@@ -11,6 +11,6 @@ let closure_0 = ApexExperiment.createApexExperiment({
 });
 const result = size.fileFinishedImporting("modules/collectibles/experiments/ShopTwelveDaysPromoExperiment.tsx");
 
-export function useShopTwelveDaysPromoConfig(TwelveDaysHomeNagbar, autoTrackExposure) {
-  return closure_0.useConfig({ location: TwelveDaysHomeNagbar }, autoTrackExposure);
+export function useShopTwelveDaysPromoConfig(TwelveDaysHomeNagbar, NO_EXPOSURE) {
+  return closure_0.useConfig({ location: TwelveDaysHomeNagbar }, NO_EXPOSURE);
 }

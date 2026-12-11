@@ -183,8 +183,8 @@ function handleLocalPresenceChange() {
 const Constants = fn(1071);
 ({ RTCConnectionStates: closure_17, AppStates: closure_18 } = Constants);
 const UserSettingsTypes = fn(1081).UserSettingsTypes;
-const MediaEngineContextTypes = fn(5415).MediaEngineContextTypes;
-fn(15496).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
+const MediaEngineContextTypes = fn(5449).MediaEngineContextTypes;
+fn(15540).socket.dispatcher.getDispatchHandler = dispatchSocketMessageDefault;
 let closure_22 = new LoggerDefault("ConnectionStore");
 let closure_23 = 0;
 let c24 = null;
@@ -542,13 +542,13 @@ const gatewayConnectionStore = new GatewayConnectionStore(DispatcherDefault, {
     if (socket.isSessionEstablished()) {
       if (!allowMultiple) {
         const allActiveStreamKeys = StreamRTCConnectionStore.getAllActiveStreamKeys();
-        _require = allActiveStreamKeys.find((item) => closure_0(5786).decodeStreamKey(item).ownerId === id.getId());
+        _require = allActiveStreamKeys.find((item) => closure_0(5820).decodeStreamKey(item).ownerId === id.getId());
         const allActiveStreamKeys1 = StreamRTCConnectionStore.getAllActiveStreamKeys();
         const found = allActiveStreamKeys1.filter((item) => item !== closure_0);
         const item = found.forEach((item) => {
-          const socket = closure_0(15496).socket;
+          const socket = closure_0(15540).socket;
           if (socket.isSessionEstablished()) {
-            const socket2 = closure_0(15496).socket;
+            const socket2 = closure_0(15540).socket;
             socket2.streamDelete(item);
           }
         });

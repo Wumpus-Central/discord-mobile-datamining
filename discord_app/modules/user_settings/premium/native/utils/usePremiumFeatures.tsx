@@ -2,7 +2,7 @@
 import util from "../../../../../intl/index.native.tsx";
 import user from "../../../../../../discord_common/js/packages/protos/discord_protos/users/v1/user.tsx";
 import PremiumUtils from "../../../../../utils/PremiumUtils.tsx";
-import _modDef3759 from "../../../../premium/premium_group/PremiumGroup.messages.js";
+import _modDef3793 from "../../../../premium/premium_group/PremiumGroup.messages.js";
 import FriendsIcon from "../../../../../design/components/Icon/native/redesign/generated/FriendsIcon.tsx";
 import ScreenStreamIcon from "../../../../../design/components/Icon/native/redesign/generated/ScreenStreamIcon.tsx";
 import NitroWheelIcon from "../../../../../design/components/Icon/native/redesign/generated/NitroWheelIcon.tsx";
@@ -57,7 +57,7 @@ export default function usePremiumFeatures(arg0) {
       availableOnFractional: false,
     };
     const intl = util.intl;
-    obj.label = intl.formatToPlainString(_modDef3759.gsE005, { totalSeats: TOTAL_PREMIUM_GROUP_USERS });
+    obj.label = intl.formatToPlainString(_modDef3793.gsE005, { totalSeats: TOTAL_PREMIUM_GROUP_USERS });
     items = [hasOwnProperty.TIER_2];
     obj.premiumTypes = new Set(items);
     const items1 = [user.PremiumSubscriptionGroupRole.PRIMARY];
@@ -71,7 +71,7 @@ export default function usePremiumFeatures(arg0) {
       availableOnFractional: false,
     };
     const intl2 = util.intl;
-    obj3.label = intl2.string(_modDef3759["G6K/+s"]);
+    obj3.label = intl2.string(_modDef3793["G6K/+s"]);
     const items3 = [hasOwnProperty.TIER_2];
     const obj2 = { totalSeats: TOTAL_PREMIUM_GROUP_USERS };
     set = new Set(items);
@@ -184,7 +184,7 @@ export default function usePremiumFeatures(arg0) {
       availableOnFractional: false,
     };
     const intl8 = util.intl;
-    obj12.label = intl8.formatToPlainString(_modDef3759.HVCRVf, { numBoosts });
+    obj12.label = intl8.formatToPlainString(_modDef3793.HVCRVf, { numBoosts });
     const items15 = [hasOwnProperty.TIER_2];
     const obj13 = { numBoosts };
     const set6 = new Set(items13);

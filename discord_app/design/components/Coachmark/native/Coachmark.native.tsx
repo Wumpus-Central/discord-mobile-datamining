@@ -4,6 +4,7 @@ import native from "../../../../../discord_common/js/packages/design/native.tsx"
 import setAccessibilityFocus from "../../../../modules/a11y/native/setAccessibilityFocus.android.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Graphic from "../../Graphic/native/Graphic.native.tsx";
+import _mod10793 from "../../../../../discord_common/js/packages/design/components/Graphic/GraphicTypes.shared.tsx";
 import _objectWithoutProperties from "../../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -30,7 +31,7 @@ class Coachmark {
     [tmp4, closure_5] = tmp3;
     tmp5 = imgSource;
     tmp6 = renderImgComponent;
-    tmp7 = imgSource(renderImgComponent[9])(tmp4, surfaceMeasurements, targetMeasurements, position, -8 + num);
+    tmp7 = imgSource(renderImgComponent[10])(tmp4, surfaceMeasurements, targetMeasurements, position, -8 + num);
     adjustmentX = tmp7.adjustmentX;
     tmp8 = graphic;
     ({ tooltipX, tooltipY } = tmp7);
@@ -47,7 +48,7 @@ class Coachmark {
     callback1 = closure_6.useCallback(() => {
       const result = sharedValue.set(0);
     }, items1);
-    obj2 = graphic(renderImgComponent[10]);
+    obj2 = graphic(renderImgComponent[11]);
     buttonPressAnimationProps = obj2.useButtonPressAnimationProps(sharedValue);
     tmp13 = closure_4(buttonPressAnimationProps, closure_3);
     items2 = [, , , ];
@@ -71,30 +72,48 @@ class Coachmark {
     items3 = [, ];
     items3[0] = closure_6.useMemo(() => {
       if (null != graphic) {
-        const obj2 = { style: closure_3.bottomMargin, children: null };
-        const obj3 = {};
-        const merged = Object.assign(graphic);
-        let str = graphic.aspectRatio;
+        if (null == graphic.aspectRatio) {
+          if (obj3.isAnimatedAsset(graphic)) {
+            const animatedAssetAspectRatio = _mod10793.getAnimatedAssetAspectRatio(graphic.animation);
+            const _Object = Object;
+            const keys = Object.keys(closure_15);
+            let str = keys.reduce((acc, item) => {
+              let tmp = acc;
+              const absolute = Math.abs(Math.log(graphic(renderImgComponent[9]).ASPECT_RATIO_MAP[item] / closure_0));
+              if (absolute < Math.abs(Math.log(graphic(renderImgComponent[9]).ASPECT_RATIO_MAP[acc] / closure_0))) {
+                tmp = item;
+              }
+              return tmp;
+            });
+          }
+          const size = { height: closure_15[str], width: "auto" };
+          obj3 = native;
+          const tmp21 = native.isAnimatedAsset(graphic) && { maxWidth: "100%" };
+          const merged = Object.assign(tmp21);
+          const obj2 = { style: closure_3.bottomMargin, children: null };
+          const obj5 = {};
+          const merged1 = Object.assign(graphic);
+          obj5.style = size;
+          obj2.children = refs(Graphic.Graphic, obj5);
+          return refs(metroImportDefault, obj2);
+        }
+        str = graphic.aspectRatio;
         if (str == null) {
           str = "1/1";
         }
-        const size = { height: closure_15[str], width: "auto" };
-        obj3.style = size;
-        obj2.children = refs(Graphic.Graphic, obj3);
-        return refs(metroImportDefault, obj2);
       } else {
-        let tmp2 = null;
+        let tmp34Result = null;
         if (null != renderImgComponent) {
-          tmp2 = tmp22();
+          tmp34Result = tmp34();
         }
         if (null != imgSource) {
           const obj = { source: tmp3, style: closure_3.image };
-          tmp2 = refs(FastImageDefault, obj);
+          tmp34Result = refs(FastImageDefault, obj);
         }
         let tmp8 = null;
-        if (null != tmp2) {
-          const obj4 = { style: closure_3.bottomMargin, children: tmp2 };
-          tmp8 = refs(metroImportDefault, obj4);
+        if (null != tmp34Result) {
+          const obj7 = { style: closure_3.bottomMargin, children: tmp34Result };
+          tmp8 = refs(metroImportDefault, obj7);
         }
         return tmp8;
       }
@@ -109,9 +128,9 @@ class Coachmark {
     }
     items4[1] = textOnlyPadding;
     items5 = [, ];
-    items5[0] = tmp17(graphic(renderImgComponent[14]).Text, { style: items4, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: title });
+    items5[0] = tmp17(graphic(renderImgComponent[16]).Text, { style: items4, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: title });
     obj23 = { style: tmp.text, variant: "body-sm/medium", color: "text-subtle", children: description };
-    items5[1] = tmp17(tmp8(tmp6[14]).Text, obj23);
+    items5[1] = tmp17(tmp8(tmp6[16]).Text, obj23);
     obj22.children = items5;
     items3[1] = tmp14(tmp16, obj22);
     obj1.children = items3;
@@ -143,7 +162,7 @@ class Coachmark {
           obj26.shiny = buttonShiny;
         }
         obj27 = { children: null };
-        items7[1] = tmp17(tmp8(tmp6[15]).Button, obj26);
+        items7[1] = tmp17(tmp8(tmp6[17]).Button, obj26);
         obj27.children = items7;
         tmp14Result = tmp14(tmp15, obj27);
       }
@@ -151,14 +170,14 @@ class Coachmark {
     obj28 = { children: null };
     items6[1] = tmp19;
     obj29 = { accessibilityRole: "button", accessibilityLabel: null, style: null, onPress: null, onPressIn: null, onPressOut: null, children: null };
-    intl = tmp8(tmp6[16]).intl;
-    obj29.accessibilityLabel = intl.string(tmp8(tmp6[16]).t.cpT0Cq);
+    intl = tmp8(tmp6[18]).intl;
+    obj29.accessibilityLabel = intl.string(tmp8(tmp6[18]).t.cpT0Cq);
     obj29.style = tmp.closeButton;
     obj29.onPress = onDismiss;
     obj29.onPressIn = callback;
     obj29.onPressOut = callback1;
     obj30 = { size: "xs", color: tmp5(tmp6[8]).colors.ICON_STRONG };
-    obj29.children = tmp17(tmp8(tmp6[17]).XSmallIcon, obj30);
+    obj29.children = tmp17(tmp8(tmp6[19]).XSmallIcon, obj30);
     items6[2] = tmp17(Pressable, obj29);
     obj28.children = items6;
     tmp14Result1 = tmp14(tmp15, obj28);
@@ -167,7 +186,7 @@ class Coachmark {
       obj31.style = tmp.bodyContainer;
       obj31.pressed = sharedValue;
       obj31.children = tmp14Result1;
-      tmp17Result = tmp17(tmp8(tmp6[18]).BackgroundBlurView, obj31);
+      tmp17Result = tmp17(tmp8(tmp6[20]).BackgroundBlurView, obj31);
     } else {
       obj32 = { style: null, children: null };
       items8 = [, ];
@@ -179,7 +198,7 @@ class Coachmark {
         obj33.style = tmp.gradient;
         obj33.color = gradientColor;
         obj33.backgroundColor = tmp5(tmp6[8]).colors.MOBILE_COACHMARK_BACKGROUND_DEFAULT;
-        tmp17Result1 = tmp17(tmp8(tmp6[19]).ExpressiveGradient, obj33);
+        tmp17Result1 = tmp17(tmp8(tmp6[21]).ExpressiveGradient, obj33);
       }
       items9 = [, ];
       items9[0] = tmp17Result1;
@@ -198,7 +217,7 @@ class Coachmark {
     };
     items10 = [, , ];
     items10[0] = tmp.container;
-    tmp8Result = tmp8(tmp6[20]);
+    tmp8Result = tmp8(tmp6[22]);
     shadow = undefined;
     if (tmp8Result.isIOS()) {
       shadow = tmp.shadow;
@@ -227,7 +246,7 @@ class Coachmark {
     obj36.onPress = onDismiss;
     items12 = [, ];
     items12[0] = tmp.body;
-    tmp8Result1 = tmp8(tmp6[20]);
+    tmp8Result1 = tmp8(tmp6[22]);
     if (tmp8Result1.isAndroid()) {
       items13 = [, ];
       items13[0] = tmp.shadow;
@@ -273,7 +292,7 @@ const ThemeTypes = fn(1071).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let closure_13 = module_1659.createAnimatedComponent(Pressable);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { container: { position: "absolute", alignItems: "center" }, shadow: null, body: null, textGap: null, textOnlyPadding: null, bodyBgColor: null, gradient: null, bodyContainer: null, center: null, buttonSpacing: null, text: null, cursorContainer: null, cursorHead: null, cursorSpine: null, image: null, bottomMargin: null, closeButton: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_BUTTON_OVERLAY);
 obj.shadow = {};

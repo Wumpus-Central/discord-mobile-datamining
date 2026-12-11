@@ -1701,7 +1701,7 @@ let closure_39 = async function _tryConvertImage(arg0) {
                       } else {
                         tmp7 = null != str.match(/^assets-library:\/\/.+&ext=gif$/i);
                       }
-                      tmpResult = closure_1_0(6565);
+                      tmpResult = closure_1_0(6599);
                     }
                     const obj = closure_1_0(1381);
                   })(closure_130_0, closure_130_1)) {
@@ -2350,7 +2350,7 @@ let UnsyncedUserSettingsStore = UnsyncedUserSettingsStore_mod;
 const Constants = fn(1071);
 ({ Base64PNGPrefix: closure_12, Base64GIFPrefix } = Constants);
 ({ NetworkConnectionTypes: closure_14, CompressionQuality: closure_15, Base64WEBPPrefix: closure_16, Base64AVIFPrefix: closure_17, Base64JPEGPrefix } = Constants);
-const NativePermissionTypes = fn(6544).NativePermissionTypes;
+const NativePermissionTypes = fn(6578).NativePermissionTypes;
 let closure_19 = new LoggerDefault("UploadUtils.tsx");
 const regExp = new RegExp("^" + Base64JPEGPrefix, "i");
 const regExp1 = new RegExp("^" + Base64GIFPrefix, "i");
@@ -2419,8 +2419,8 @@ export function getFileSize(uri) {
 }
 export { getAppDir };
 export { getFileInfo };
-export const shouldConvertToJPG = fn(6565).shouldConvertToJPG;
-export const shouldForceConvertToJPG = fn(6565).shouldForceConvertToJPG;
+export const shouldConvertToJPG = fn(6599).shouldConvertToJPG;
+export const shouldForceConvertToJPG = fn(6599).shouldForceConvertToJPG;
 export function shouldResolveToMediaFilePath(str) {
   let isAndroidResult = PlatformUtils.isAndroid();
   if (isAndroidResult) {

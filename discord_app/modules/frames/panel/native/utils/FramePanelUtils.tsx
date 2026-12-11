@@ -3,8 +3,8 @@ import initialize from "../../../../../../discord_common/js/packages/flux/index.
 import FramesStore from "../../../FramesStore.tsx";
 
 require = fn;
-const asLaunched = fn(5399).asLaunched;
-const ActivityPanelModes = fn(5401).ActivityPanelModes;
+const asLaunched = fn(5433).asLaunched;
+const ActivityPanelModes = fn(5435).ActivityPanelModes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/utils/FramePanelUtils.tsx");
 

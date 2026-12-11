@@ -13,16 +13,11 @@ import UserStore from "../../../../../stores/UserStore.tsx";
 require = fn;
 let useState = fn(19).useState;
 const View = fn(17).View;
-const Constants = fn(11664);
-({
-  MODAL_LOCATION_CONTEXT_MOBILE: closure_10,
-  NOFILTR_URL: closure_11,
-  THROUGHLINE_URL: closure_12,
-  REPORTED_USER_CONFIRMATION_TOAST_KEY: map1,
-} = Constants);
+const Constants = fn(11702);
+({ MODAL_LOCATION_CONTEXT_MOBILE: closure_10, NOFILTR_URL: closure_11, THROUGHLINE_URL: closure_12 } = Constants);
 const jsxProd = fn(21);
-({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5204);
+({ jsx: map1, jsxs: closure_14 } = jsxProd);
+const createStyles = fn(5238);
 let obj2 = {
   container: { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 },
   helplineGroup: null,
@@ -31,7 +26,7 @@ let obj2 = {
 let obj3 = { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 };
 obj2.helplineGroup = { display: "flex", alignSelf: "stretch", gap: nativeDefault.space.PX_4 };
 obj2.textCenter = { textAlign: "center" };
-let closure_16 = createStyles.createStyles(obj2);
+let closure_15 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting(
   "modules/self_mod/inappropriate_conversation/native/components/TakeActionScreen.tsx",
@@ -44,7 +39,7 @@ export default function TakeActionButtons(senderId) {
   const trackAnalyticsEvent = senderId.trackAnalyticsEvent;
   noop = undefined;
   useState = undefined;
-  const tmp = closure_16();
+  const tmp = closure_15();
   items = [RelationshipStore];
   const items1 = [senderId];
   const stateFromStores = senderId(setReported[10]).useStateFromStores(
@@ -56,7 +51,7 @@ export default function TakeActionButtons(senderId) {
   const lastChannelMessage = senderId(setReported[11]).useLastChannelMessage(channelId);
   let obj2 = senderId(setReported[11]);
   const shouldShowHelplineLink = senderId(setReported[12]).useShouldShowHelplineLink();
-  const obj3 = senderId(setReported[12]);
+  let obj3 = senderId(setReported[12]);
   [tmp8, c5] = lastChannelMessage(useState(false), 2);
   const tmp7 = lastChannelMessage(useState(false), 2);
   useState = senderId(setReported[13]).useNavigation();
@@ -87,15 +82,15 @@ export default function TakeActionButtons(senderId) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          let obj2 = { value, done: true };
-          return obj2;
+          const obj3 = { value, done: true };
+          return obj3;
         } else {
           return { value: "JSON", done: null };
         }
       } else {
         try {
           dependencyMap = 2;
-          if (0 === v1) {
+          if (0 === c1) {
             if (arg0 === 1) {
               dependencyMap = 3;
               throw value;
@@ -105,21 +100,18 @@ export default function TakeActionButtons(senderId) {
               return obj4;
             } else if (null != user.getUser(senderId)) {
               _undefined(true);
-              v1 = 1;
+              c1 = 1;
               dependencyMap = 1;
               const obj5 = {
-                value: tmp4(8276).submitReportForInappropriateConversationSafetyAlert(
+                value: tmp4(8312).submitReportForInappropriateConversationSafetyAlert(
                   lastChannelMessage,
                   () => {
                     dependencyMap(true);
-                    const obj2 = { text: null, variant: "success" };
-                    const intl = closure_0(1113).intl;
-                    obj2.text = intl.string(closure_0(1113).t.gn2c6X);
-                    c1(5916).open(closure_2_13, obj2);
+                    const result = c1(8005).showReportSuccessToast(closure_1_0, closure_1_1);
                   },
                   () => {
                     const intl = closure_1_0(1113).intl;
-                    closure_1_0(5915).presentFailedToast(intl.string(closure_1_0(1113).t["0YV04/"]));
+                    closure_1_0(5949).presentFailedToast(intl.string(closure_1_0(1113).t["0YV04/"]));
                   },
                 ),
                 done: false,
@@ -133,26 +125,24 @@ export default function TakeActionButtons(senderId) {
             throw value;
           } else if (arg0 !== 2) {
             closure_128_5(false);
-            const result = v1(7969).showReportSuccessToast(closure_128_0, closure_128_1);
-            closure_128_3(tmp4(11677).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
-            const obj = v1(7969);
+            closure_128_3(tmp4(11715).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
           }
           dependencyMap = 3;
-          const obj6 = { value, done: true };
-          return obj6;
-        } catch (tmp22) {
+          const obj = { value, done: true };
+          return obj;
+        } catch (tmp17) {
           dependencyMap = tmp;
-          throw tmp22;
+          throw tmp17;
         }
       }
     }),
     items4,
   );
-  let obj6 = { style: tmp.container, children: null };
+  const obj6 = { style: tmp.container, children: null };
   const obj7 = {
     variant: "primary",
     size: "lg",
-    icon: channelId(setReported[22]),
+    icon: channelId(setReported[21]),
     text: null,
     grow: true,
     onPress: null,
@@ -170,11 +160,11 @@ export default function TakeActionButtons(senderId) {
     callback = callback1;
   }
   obj7.onPress = callback;
-  const items5 = [closure_14(senderId(setReported[21]).Button, obj7), ,];
+  const items5 = [closure_13(senderId(setReported[20]).Button, obj7), ,];
   const obj8 = {
     variant: "secondary",
     size: "lg",
-    icon: channelId(setReported[23]),
+    icon: channelId(setReported[22]),
     loading: tmp8,
     disabled: isReported,
     text: null,
@@ -193,12 +183,12 @@ export default function TakeActionButtons(senderId) {
   obj8.onPress = function onPress() {
     closure_7();
   };
-  items5[1] = closure_14(senderId(setReported[21]).Button, obj8);
+  items5[1] = closure_13(senderId(setReported[20]).Button, obj8);
   if (shouldShowHelplineLink) {
     const obj9 = {
       variant: "secondary",
       size: "lg",
-      icon: tmp15(setReported[24]),
+      icon: tmp15(setReported[23]),
       text: null,
       grow: true,
       onPress: null,
@@ -209,14 +199,14 @@ export default function TakeActionButtons(senderId) {
       closure_6.push("CRISIS_TEXT_LINE");
       trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_CTL);
     };
-    let tmp12Result = closure_14(tmp2(setReported[21]).Button, obj9);
+    let tmp12Result = closure_13(tmp2(setReported[20]).Button, obj9);
   } else {
     const obj10 = { style: tmp.helplineGroup, children: null };
-    const Button = tmp2(setReported[21]).Button;
+    const Button = tmp2(setReported[20]).Button;
     const obj11 = {
       variant: "secondary",
       size: "lg",
-      icon: tmp15(setReported[25]),
+      icon: tmp15(setReported[24]),
       text: null,
       grow: true,
       onPress: null,
@@ -230,11 +220,11 @@ export default function TakeActionButtons(senderId) {
         LinkingDefault.openURL(application_id);
         trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_THROUGHLINE);
       };
-      const items6 = [closure_14(Button, obj11)];
+      const items6 = [closure_13(Button, obj11)];
       const obj12 = { variant: "body-xs/medium", color: "text-default", style: tmp.textCenter, children: null };
       const intl5 = tmp2(setReported[19]).intl;
       obj12.children = intl5.string(tmp2(setReported[19]).t["PMeb/r"]);
-      items6[1] = closure_14(tmp2(setReported[27]).Text, obj12);
+      items6[1] = closure_13(tmp2(setReported[26]).Text, obj12);
       obj10.children = items6;
       let tmp18 = obj10;
     } else {
@@ -243,17 +233,17 @@ export default function TakeActionButtons(senderId) {
         LinkingDefault.openURL(closure_2_11);
         trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_NO_FILTR);
       };
-      const items7 = [closure_14(Button, obj11)];
+      const items7 = [closure_13(Button, obj11)];
       const obj13 = { variant: "body-xs/medium", color: "text-default", style: tmp.textCenter, children: null };
       const intl4 = tmp2(setReported[19]).intl;
       obj13.children = intl4.string(tmp2(setReported[19]).t.XNwhxC);
-      items7[1] = closure_14(tmp2(setReported[27]).Text, obj13);
+      items7[1] = closure_13(tmp2(setReported[26]).Text, obj13);
       obj10.children = items7;
       tmp18 = obj10;
     }
-    tmp12Result = closure_15(tmp13, tmp18);
+    tmp12Result = closure_14(tmp13, tmp18);
   }
   items5[2] = tmp12Result;
   obj6.children = items5;
-  return closure_15(closure_7, obj6);
+  return closure_14(closure_7, obj6);
 }

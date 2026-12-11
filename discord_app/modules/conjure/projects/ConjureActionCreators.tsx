@@ -885,6 +885,9 @@ function applyProjectRead(projectId, project, applied, arg3) {
       approvable_bot_permissions: null,
       pending_bot_permissions: null,
       approved_bot_permissions: null,
+      removed_bot_permissions: null,
+      cover_image: null,
+      preview_cover_image: null,
     };
     ({
       bot_permissions_changed: obj3.bot_permissions_changed,
@@ -899,6 +902,9 @@ function applyProjectRead(projectId, project, applied, arg3) {
       approvable_bot_permissions: obj3.approvable_bot_permissions,
       pending_bot_permissions: obj3.pending_bot_permissions,
       approved_bot_permissions: obj3.approved_bot_permissions,
+      removed_bot_permissions: obj3.removed_bot_permissions,
+      cover_image: obj3.cover_image,
+      preview_cover_image: obj3.preview_cover_image,
     } = project);
     const obj8 = {
       type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
@@ -1196,12 +1202,13 @@ function updateProjectSettings() {
 let closure_57 = async function _updateProjectSettings() {
   closure_3 = tmp5;
   closure_2 = tmp2;
-  closure_130_0 = closure_1;
+  closure_130_0 = closure_0;
+  closure_130_1 = closure_1;
   project = project.getProject(closure_0);
   if (project != null) {
     const prop = project.preview_application_id;
   }
-  closure_130_1 = prop;
+  closure_130_2 = prop;
   await (function patchProject() {
     const self = this;
     const apply = closure_1_52.apply;
@@ -1212,34 +1219,38 @@ let closure_57 = async function _updateProjectSettings() {
     }
     return applyArgumentsResult;
   })(closure_0, closure_1);
-  closure_130_2 = value;
-  closure_130_3 = closure_130_2.body.preview_application_id;
-  let tmp9 = null != closure_130_1;
+  closure_130_3 = value;
+  closure_130_4 = closure_130_3.body.preview_application_id;
+  let tmp9 = null != closure_130_2;
   if (tmp9) {
-    tmp9 = closure_130_1 !== closure_130_3;
+    tmp9 = closure_130_2 !== closure_130_4;
   }
   if (tmp9) {
-    closure_131_1(closure_131_3[25])(closure_130_1);
+    closure_131_1(closure_131_3[25])(closure_130_2);
   }
-  let tmp18 = null == closure_130_3;
+  let tmp18 = null == closure_130_4;
   if (!tmp18) {
-    let tmp21 = null == closure_130_0.name;
+    let tmp21 = null == closure_130_1.name;
     if (tmp21) {
-      tmp21 = null == closure_130_0.icon;
+      tmp21 = null == closure_130_1.icon;
     }
     if (tmp21) {
-      tmp21 = null == closure_130_0.description;
+      tmp21 = null == closure_130_1.description;
     }
     if (tmp21) {
-      tmp21 = !("cover_image" in closure_130_0);
+      tmp21 = !("cover_image" in closure_130_1);
     }
     tmp18 = tmp21;
   }
   if (!tmp18) {
-    closure_131_53(closure_130_3).catch(() => {});
-    closure_131_53(closure_130_3);
+    closure_131_53(closure_130_4).catch(() => {});
+    closure_131_53(closure_130_4);
   }
-  return closure_130_2;
+  if ("cover_image" in closure_130_1) {
+    closure_131_0(closure_131_3[26]).ignoreErrors(closure_131_42(closure_130_0, undefined, closure_131_23()));
+    closure_131_0(closure_131_3[26]);
+  }
+  return closure_130_3;
 };
 let closure_58 = async function _setConjureProjectServer(arg0) {
   if (c5 === 2) {
@@ -1403,6 +1414,7 @@ let closure_61 = async function _deleteProject() {
             closure_1 = tmp7;
             closure_129_0 = projectId;
             closure_129_1 = undefined;
+            closure_129_2 = undefined;
             const obj4 = { type: "CONJURE_PROJECT_DELETE_START", projectId };
             DispatcherDefault.dispatch(obj4);
             c4 = 1;
@@ -1415,10 +1427,10 @@ let closure_61 = async function _deleteProject() {
           }
         } else if (1 === tmp7) {
           c4 = 0;
-          closure_129_2 = closure_3;
+          closure_129_3 = closure_3;
           const obj8 = { type: "CONJURE_PROJECT_DELETE_FAIL", projectId: closure_129_0 };
           closure_130_1(closure_130_3[11]).dispatch(obj8);
-          throw closure_129_2;
+          throw closure_129_3;
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -1430,6 +1442,10 @@ let closure_61 = async function _deleteProject() {
         } else {
           closure_129_1 = value;
           c4 = 0;
+          closure_129_2 = closure_130_44.get(closure_129_0);
+          if (null != closure_129_2) {
+            closure_129_2.applied = closure_130_45(closure_129_0);
+          }
           const obj11 = { type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId: closure_129_0 };
           closure_130_1(closure_130_3[11]).dispatch(obj11);
           closure_130_11(closure_129_0);
@@ -1437,11 +1453,11 @@ let closure_61 = async function _deleteProject() {
           const obj12 = { value: closure_129_1, done: true };
           return obj12;
         }
-      } catch (tmp26) {
-        closure_3 = tmp26;
+      } catch (tmp31) {
+        closure_3 = tmp31;
         if (tmp4 === c4) {
           c6 = tmp2;
-          throw tmp26;
+          throw tmp31;
         } else {
           c5 = tmp;
         }
@@ -1645,11 +1661,11 @@ function refreshConjureInstallState(id) {
 }
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
-const ConjureTurnedOffBotPermissionsStore = fn(7775);
+const ConjureTurnedOffBotPermissionsStore = fn(7809);
 ({ clearConjureTurnedOffBotPermissions: closure_11, recordConjureBotPermissionsChange: closure_12 } =
   ConjureTurnedOffBotPermissionsStore);
 const Endpoints = fn(1071).Endpoints;
-const ReadStateTypes = fn(6064).ReadStateTypes;
+const ReadStateTypes = fn(6098).ReadStateTypes;
 const logger = new fn(4).Logger("ConjureActionCreators");
 let closure_26 = new BackoffDefault(30000, 300000);
 const set = new Set();
@@ -1684,6 +1700,8 @@ export function applyPublishedPreview(projectId, project) {
   if (integrationStatus == null) {
     integrationStatus = ConjureLastIntegrationStatusStore.getIntegrationStatus(projectId);
   }
+  const obj5 = {};
+  const merged1 = Object.assign(integrationStatus);
   let flag;
   if (integrationStatus != null) {
     flag = integrationStatus.owner_authorization_revoked;
@@ -1691,7 +1709,7 @@ export function applyPublishedPreview(projectId, project) {
   if (flag == null) {
     flag = false;
   }
-  const obj5 = { owner_authorization_revoked: flag, test_app_authorization_missing: null };
+  obj5.owner_authorization_revoked = flag;
   let flag2;
   if (integrationStatus != null) {
     flag2 = integrationStatus.test_app_authorization_missing;
@@ -1700,50 +1718,6 @@ export function applyPublishedPreview(projectId, project) {
     flag2 = false;
   }
   obj5.test_app_authorization_missing = flag2;
-  let preview_app_channels;
-  if (integrationStatus != null) {
-    preview_app_channels = integrationStatus.preview_app_channels;
-  }
-  if (null != preview_app_channels) {
-    const obj6 = { preview_app_channels: integrationStatus.preview_app_channels };
-    let obj7 = obj6;
-  } else {
-    obj7 = {};
-  }
-  const merged1 = Object.assign(obj7);
-  let prop;
-  if (integrationStatus != null) {
-    prop = integrationStatus.approvable_bot_permissions;
-  }
-  if (null != prop) {
-    const obj8 = { approvable_bot_permissions: integrationStatus.approvable_bot_permissions };
-    let obj9 = obj8;
-  } else {
-    obj9 = {};
-  }
-  const merged2 = Object.assign(obj9);
-  let prop1;
-  if (integrationStatus != null) {
-    prop1 = integrationStatus.pending_bot_permissions;
-  }
-  if (null != prop1) {
-    const obj10 = { pending_bot_permissions: integrationStatus.pending_bot_permissions };
-    let obj11 = obj10;
-  } else {
-    obj11 = {};
-  }
-  const merged3 = Object.assign(obj11);
-  let prop2;
-  if (integrationStatus != null) {
-    prop2 = integrationStatus.approved_bot_permissions;
-  }
-  if (null != prop2) {
-    const obj12 = { approved_bot_permissions: integrationStatus.approved_bot_permissions };
-    let obj13 = obj12;
-  } else {
-    obj13 = {};
-  }
-  const merged4 = Object.assign(obj13);
   obj5.preview_ready = true;
   obj5.has_activity = hasActivity;
   obj5.integration_installed = integrationInstalled;
@@ -1754,7 +1728,7 @@ export function applyPublishedPreview(projectId, project) {
     integrationStatus: obj5,
     staleBotPermissions: true,
   });
-  const obj14 = {
+  const obj6 = {
     type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE",
     projectId,
     integrationStatus: obj5,

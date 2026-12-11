@@ -106,46 +106,62 @@ export function getCheckoutAppliedCollectiblesPromotion(tenantMetadata, getDisco
           }
         }
       }
-      let tmp2 = null != id;
-      if (tmp2) {
+      let tmp3 = null != id;
+      if (tmp3) {
         let discountIdIfExists;
         if (getDiscountIdIfExists != null) {
           discountIdIfExists = getDiscountIdIfExists.getDiscountIdIfExists();
         }
         const _String = String;
-        tmp2 = discountIdIfExists === String(id);
+        tmp3 = discountIdIfExists === String(id);
       }
-      if (tmp2) {
+      if (tmp3) {
         const type = collectibles.type;
         if (StorefrontCollectiblesTypes.StorefrontPromotionCollectiblesType.TARGETED_OFFER === type) {
           const reward = collectibles.reward;
           let tmp13 = null;
           if (null != reward) {
-            const obj2 = { type: collectibles.type, promotion: tenantMetadata, reward };
-            tmp13 = obj2;
+            const obj = { type: collectibles.type, promotion: tenantMetadata, reward };
+            tmp13 = obj;
           }
           return tmp13;
         } else if (StorefrontCollectiblesTypes.StorefrontPromotionCollectiblesType.COLLECTION_SALE === type) {
           const promotionFiatPercentOff = CollectiblesPromotionDiscountUtils.getPromotionFiatPercentOff(tenantMetadata);
           let tmp12 = null;
           if (null != promotionFiatPercentOff) {
-            const obj3 = { type: collectibles.type, promotion: tenantMetadata, percentOff: promotionFiatPercentOff };
-            tmp12 = obj3;
+            const obj2 = { type: collectibles.type, promotion: tenantMetadata, percentOff: promotionFiatPercentOff };
+            tmp12 = obj2;
           }
           return tmp12;
         } else if (
           StorefrontCollectiblesTypes.StorefrontPromotionCollectiblesType.COLLECTION_SEQUENCED_OFFER === type
         ) {
-          const obj4 = { type: collectibles.type, promotion: tenantMetadata, position: collectibles.position };
-          return obj4;
+          const obj3 = { type: collectibles.type, promotion: tenantMetadata, position: collectibles.position };
+          return obj3;
         }
       }
-      let tmp10 = null;
-      if (collectibles.type === StorefrontCollectiblesTypes.StorefrontPromotionCollectiblesType.COLLECT_AND_CLAIM) {
-        const obj = { type: collectibles.type, promotion: tenantMetadata, collectionId: collectibles.collectionId };
-        tmp10 = obj;
+      if (getDiscountIdIfExists != null) {
+        const orbsReward = getDiscountIdIfExists.orbsReward;
       }
-      return tmp10;
+      if (
+        collectibles.type === StorefrontCollectiblesTypes.StorefrontPromotionCollectiblesType.COLLECTION_SEQUENCED_OFFER
+      ) {
+        if (tmp8Result.isOrbsBackPromotion(tenantMetadata)) {
+          if (null != orbsReward) {
+            if (orbsReward > 0) {
+              const obj4 = { type: collectibles.type, promotion: tenantMetadata, position: collectibles.position };
+              let tmp10 = obj4;
+            }
+            return tmp10;
+          }
+        }
+        tmp8Result = CollectiblesSequencedOfferPromotionUtils;
+      }
+      tmp10 = null;
+      if (collectibles.type === StorefrontCollectiblesTypes.StorefrontPromotionCollectiblesType.COLLECT_AND_CLAIM) {
+        const obj5 = { type: collectibles.type, promotion: tenantMetadata, collectionId: collectibles.collectionId };
+        tmp10 = obj5;
+      }
     }
   }
   return null;

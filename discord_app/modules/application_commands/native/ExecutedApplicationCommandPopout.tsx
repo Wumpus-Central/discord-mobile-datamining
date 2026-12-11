@@ -63,7 +63,7 @@ function getCommandOptionComponents(option) {
             },
             children: null,
           };
-          items = [closure_1_21, channel(5259).getUserTag(user, { decoration: "never" })];
+          items = [closure_1_21, channel(5293).getUserTag(user, { decoration: "never" })];
           obj.children = items;
           return closure_1_23(user(1188).LegacyText, obj, "optionValue-" + user.name);
         }
@@ -86,18 +86,18 @@ function getCommandOptionComponents(option) {
           userComponent = null;
           if (null != channel1) {
             let obj = { style: styles.commandOptionMentionText, children: null };
-            const items1 = [closure_19, tmp6(5821).computeChannelName(channel1, UserStore, RelationshipStore)];
+            const items1 = [closure_19, tmp6(5855).computeChannelName(channel1, UserStore, RelationshipStore)];
             obj.children = items1;
             const _HermesInternal3 = HermesInternal;
             userComponent = closure_23(tmp6(1188).LegacyText, obj, "optionValue-" + iter.name);
-            const tmp6Result = tmp6(5821);
+            const tmp6Result = tmp6(5855);
           }
         } else {
           function getRoleComponent(role) {
             const obj = { style: styles.commandOptionMentionText, children: null };
             items = [nativeID2, role.name];
             obj.children = items;
-            return set(native.LegacyText, obj, "optionValue-" + iter.name);
+            return dependencyMap(native.LegacyText, obj, "optionValue-" + iter.name);
           }
           if (tmp6(2123).ApplicationCommandOptionType.ROLE === type) {
             value = iter.value;
@@ -429,7 +429,7 @@ function CommandContentContainer(channelId) {
         }),
       ];
       obj.children = items;
-      return set(timestampProducer, obj, "application");
+      return dependencyMap(timestampProducer, obj, "application");
     },
   };
   const tmp4Result6 = channelId(data[29]);
@@ -530,7 +530,7 @@ function CommandContentContainer(channelId) {
           }),
         ];
         obj.children = items;
-        return set(timestampProducer, obj, "application");
+        return dependencyMap(timestampProducer, obj, "application");
       },
     }),
     (children, arg1) => {
@@ -724,11 +724,11 @@ function CommandActionsContainer(channelId) {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SUB_COMMAND_KEY_SEPARATOR = fn(6690).SUB_COMMAND_KEY_SEPARATOR;
+const SUB_COMMAND_KEY_SEPARATOR = fn(6724).SUB_COMMAND_KEY_SEPARATOR;
 const Constants = fn(1071);
 ({ MessageTypes: closure_16, WHITESPACE_RE: closure_17 } = Constants);
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const ChannelAutocompleteConstants = fn(6691);
+const ChannelAutocompleteConstants = fn(6725);
 ({
   CHANNEL_SENTINEL: closure_19,
   COMMAND_SENTINEL: closure_20,
@@ -736,7 +736,7 @@ const ChannelAutocompleteConstants = fn(6691);
 } = ChannelAutocompleteConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_22, jsxs: closure_23, Fragment: closure_24 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   container: { paddingVertical: 8, paddingHorizontal: 16, gap: 16 },
   activityIndicator: { padding: 16 },
@@ -798,7 +798,7 @@ export default function ExecutedCommandPopout(channelId) {
       const messageInteractionData = InteractionActionCreatorsAll.fetchMessageInteractionData(channelId, messageId);
     }
   }, items1);
-  const obj2 = { value: messageId(7627)(messageId(7654).EXECUTED_COMMAND).analyticsLocations, children: null };
+  const obj2 = { value: messageId(7661)(messageId(7688).EXECUTED_COMMAND).analyticsLocations, children: null };
   const obj3 = { startExpanded: true, bodyStyles: tmp.container, children: null };
   let interactionData1;
   if (stateFromStores != null) {
@@ -828,6 +828,6 @@ export default function ExecutedCommandPopout(channelId) {
     tmp9Result = closure_22(closure_5, obj7);
   }
   obj3.children = tmp9Result;
-  obj2.children = closure_22(channelId(7613).BottomSheet, obj3);
-  return closure_22(channelId(7627).AnalyticsLocationProvider, obj2);
+  obj2.children = closure_22(channelId(7647).BottomSheet, obj3);
+  return closure_22(channelId(7661).AnalyticsLocationProvider, obj2);
 }

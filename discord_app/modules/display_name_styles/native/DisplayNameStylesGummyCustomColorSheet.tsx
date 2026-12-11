@@ -12,7 +12,7 @@ const DisplayNameStylesConstants = fn(1398);
   DisplayNameStylesConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   body: {
     paddingHorizontal: nativeDefault.space.PX_16,
@@ -50,7 +50,7 @@ export default function DisplayNameStylesGummyCustomColorSheet(onSelect) {
   const sharedValue = obj.useSharedValue(obj2.wrapHue(onSelect(1089).int2hslRaw(onSelect.initialColor).h));
   items = [sharedValue, onSelect];
   const callback = noop.useCallback(() => {
-    const result = onSelect(5636).triggerHapticFeedback(onSelect(5636).HapticFeedbackTypes.IMPACT_LIGHT);
+    const result = onSelect(5670).triggerHapticFeedback(onSelect(5670).HapticFeedbackTypes.IMPACT_LIGHT);
   }, []);
   const callback1 = noop.useCallback(() => {
     const result = HapticUtils.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
@@ -66,19 +66,19 @@ export default function DisplayNameStylesGummyCustomColorSheet(onSelect) {
   const intl2 = onSelect(1113).intl;
   obj6.text = intl2.string(onSelect(1113).t.XqMe3N);
   obj6.onPress = callback1;
-  obj5.trailing = closure_7(onSelect(5739).Button, obj6);
-  obj4.header = closure_7(sharedValue(17418), obj5);
+  obj5.trailing = closure_7(onSelect(5773).Button, obj6);
+  obj4.header = closure_7(sharedValue(17463), obj5);
   const obj7 = { style: tmp.body, children: null };
   const obj8 = { style: tmp.previewWrapper, children: null };
-  const tmp5 = sharedValue(17418);
+  const tmp5 = sharedValue(17463);
   obj8.children = closure_7(View, {
     style: tmp.preview,
-    children: closure_7(sharedValue(17426), { hue: sharedValue }),
+    children: closure_7(sharedValue(17471), { hue: sharedValue }),
   });
   const items1 = [closure_7(View, obj8)];
   const obj10 = {
     style: tmp.huePickerInset,
-    children: closure_7(sharedValue(12436), {
+    children: closure_7(sharedValue(12479), {
       hue: sharedValue,
       onPanFinalize: callback,
       saturation,
@@ -89,5 +89,5 @@ export default function DisplayNameStylesGummyCustomColorSheet(onSelect) {
   items1[1] = closure_7(View, obj10);
   obj7.children = items1;
   obj4.children = closure_8(View, obj7);
-  return closure_7(onSelect(7613).BottomSheet, obj4);
+  return closure_7(onSelect(7647).BottomSheet, obj4);
 }

@@ -1,7 +1,7 @@
 // discord_app/design/void/GradientBorder/native/GradientBorder.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05752_LinearGradient.js";
-import _mod5978 from "module_5978" /* 5978 */;
+import LinearGradientDefault from "../../../../../_runtime/05786_LinearGradient.js";
+import _mod6012 from "module_6012" /* 6012 */;
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;

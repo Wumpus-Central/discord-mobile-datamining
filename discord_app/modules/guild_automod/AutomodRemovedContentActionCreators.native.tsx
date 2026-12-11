@@ -29,7 +29,7 @@ export function showRemovedMessageToast(arg0, channel_id) {
 }
 export function openRemovedContentModal(action) {
   ActionSheetActionCreatorsDefault.openLazy(
-    asyncRequireImpl(20195, dependencyMap.paths),
+    asyncRequireImpl(20243, dependencyMap.paths),
     "AutomodRemovedContentSheet",
     { action },
   );

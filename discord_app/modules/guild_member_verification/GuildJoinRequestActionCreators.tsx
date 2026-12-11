@@ -422,8 +422,8 @@ let closure_13 = async function _updateGuildJoinRequest(arg0) {
                 obj2.title = intl.string(closure_1_0(1113).t.DxJj4e);
                 const intl2 = closure_1_0(1113).intl;
                 obj2.body = intl2.string(closure_1_0(1113).t.rSAOk9);
-                closure_1_1(5632).show(obj2);
-                const obj = closure_1_1(5632);
+                closure_1_1(5666).show(obj2);
+                const obj = closure_1_1(5666);
               }
               return Promise.reject(error);
             }),
@@ -621,8 +621,8 @@ let closure_17 = async function _createOrEnterJoinRequestInterview() {
   }
   return closure_130_3.id;
 };
-let closure_4 = fn(5057).createChannelRecordFromServer;
-const joinRequestFromServer = fn(5237).joinRequestFromServer;
+let closure_4 = fn(5091).createChannelRecordFromServer;
+const joinRequestFromServer = fn(5271).joinRequestFromServer;
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, Endpoints: closure_8 } = Constants);
 const size = fn(2);

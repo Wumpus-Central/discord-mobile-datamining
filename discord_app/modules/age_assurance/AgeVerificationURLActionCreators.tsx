@@ -409,7 +409,7 @@ function fetchAgeVerificationMethodsSuspendedUser() {
   };
   return HTTP.post(request);
 }
-const VerificationVendorName = fn(5860).VerificationVendorName;
+const VerificationVendorName = fn(5894).VerificationVendorName;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/AgeVerificationURLActionCreators.tsx");

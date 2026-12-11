@@ -5,11 +5,11 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 const obj2 = {
   button: {
-    aspectRatio: fn(14907).GAME_COVER_ASPECT_RATIO,
-    borderRadius: fn(14907).GAME_COVER_BORDER_RADIUS,
+    aspectRatio: fn(14950).GAME_COVER_ASPECT_RATIO,
+    borderRadius: fn(14950).GAME_COVER_BORDER_RADIUS,
     backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE,
     alignItems: "center",
     justifyContent: "center",
@@ -37,8 +37,8 @@ export default function UserProfileAddGameCoverButton(ref) {
   items = [closure_4().button, { width: ref.coverWidth }];
   obj.style = items;
   const tmp = closure_4();
-  obj.children = jsx(ref(10021).PlusLargeIcon, { size: "md", color: widgetType(575).colors.ICON_MUTED });
-  return jsx(ref(6826).PressableOpacity, {
+  obj.children = jsx(ref(10056).PlusLargeIcon, { size: "md", color: widgetType(575).colors.ICON_MUTED });
+  return jsx(ref(6860).PressableOpacity, {
     ref,
     onPress() {
       return openUserProfileAddGameActionSheetDefault({ widgetType, returnFocusRef: ref });

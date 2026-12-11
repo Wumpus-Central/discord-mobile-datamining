@@ -18,9 +18,9 @@ function sortChannelsByLastMessageId(id, id2) {
   const obj = SnowflakeUtilsDefault;
   return obj.compare(ReadStateStore.lastMessageId(id2.id), ReadStateStore.lastMessageId(id.id));
 }
-const isTextChannel = fn(5057).isTextChannel;
-let closure_6 = fn(5134).GUILD_SELECTABLE_CHANNELS_KEY;
-const TextAreaCta = fn(12909).TextAreaCta;
+const isTextChannel = fn(5091).isTextChannel;
+let closure_6 = fn(5168).GUILD_SELECTABLE_CHANNELS_KEY;
+const TextAreaCta = fn(12952).TextAreaCta;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, Permissions: map1 } = Constants);
 const jsx = fn(21).jsx;

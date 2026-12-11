@@ -270,5 +270,5 @@ export function SortableDragPreview(children) {
   SortableDragPreviewNativeTsx2.__workletHash = 13755998548208;
   SortableDragPreviewNativeTsx2.__initData = tmp4;
   const style = _mod1659.useAnimatedStyle(SortableDragPreviewNativeTsx2);
-  return jsx(_modDef1659.View, { style, children: children.children });
+  return jsx(_modDef1659.View, { style, "aria-hidden": true, children: children.children });
 }

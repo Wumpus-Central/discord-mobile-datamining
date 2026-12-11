@@ -1,6 +1,6 @@
 // discord_app/modules/user_profile/UserProfileEditingAccessibilityUtils.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef3369 from "../display_name_styles/intl/DisplayNameStyles.messages.js";
+import _modDef3373 from "../display_name_styles/intl/DisplayNameStyles.messages.js";
 import ProfilePendingImageTypes from "../profile_customization/ProfilePendingImageTypes.tsx";
 import useDisplayNameStylesEffectConfigs from "../display_name_styles/hooks/useDisplayNameStylesEffectConfigs.tsx";
 import getDisplayNameStylesFontNameDefault from "../display_name_styles/getDisplayNameStylesFontName.tsx";
@@ -17,7 +17,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     const intl4 = util.intl;
     let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[displayNameStyles.effectId];
     if (OpWJ3f == null) {
-      OpWJ3f = _modDef3369.OpWJ3f;
+      OpWJ3f = _modDef3373.OpWJ3f;
     }
     colors = displayNameStyles.colors;
     const stringResult = intl3.string(getDisplayNameStylesFontNameDefault(displayNameStyles.fontId));
@@ -66,15 +66,41 @@ export function getAvatarAccessibleValue(avatarChange, avatar) {
   const intl3 = util.intl;
   description = intl3.string(util.t["3Xph0/"]);
 }
-export function getAvatarDecorationAccessibleValue(productName) {
-  productName = productName.productName;
-  if (null == productName.avatarDecorationPreview) {
-    const intl2 = util.intl;
-    productName = intl2.string(util.t["3Xph0/"]);
-  } else {
-    const intl = util.intl;
-    const t = util.t;
-    intl.string(tmp ? t.SZPJG4 : t.K77yQe);
+export function getAvatarDecorationAccessibleValue(arg0) {
+  ({ productName, isPreviewingMainProfileFallback } = arg0);
+  ({ avatarDecorationPreview, hasPendingSelection } = arg0);
+  if (isPreviewingMainProfileFallback === undefined) {
+    isPreviewingMainProfileFallback = false;
   }
-  return productName;
+  if (null != avatarDecorationPreview) {
+    if (!isPreviewingMainProfileFallback) {
+      const intl = util.intl;
+      const t = util.t;
+      intl.string(hasPendingSelection ? t.SZPJG4 : t.K77yQe);
+    }
+    return productName;
+  }
+  const intl2 = util.intl;
+  productName = intl2.string(util.t["3Xph0/"]);
+}
+export function getNameplateAccessibleValue(arg0) {
+  ({ productName, isPreviewingMainProfileFallback } = arg0);
+  ({ nameplatePreview, hasPendingSelection } = arg0);
+  if (isPreviewingMainProfileFallback === undefined) {
+    isPreviewingMainProfileFallback = false;
+  }
+  if (null != nameplatePreview) {
+    if (!isPreviewingMainProfileFallback) {
+      const intl = util.intl;
+      const t = util.t;
+      intl.string(hasPendingSelection ? t.mo1Huz : t.s9kNKK);
+    }
+    return productName;
+  }
+  const intl2 = util.intl;
+  productName = intl2.string(util.t["3Xph0/"]);
+}
+export function getPerServerFallbackA11yHint(value) {
+  const intl = util.intl;
+  return intl.formatToPlainString(util.t["7Q/ajl"], { value });
 }

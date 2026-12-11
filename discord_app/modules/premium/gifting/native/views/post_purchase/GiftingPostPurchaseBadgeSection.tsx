@@ -1,11 +1,11 @@
 // discord_app/modules/premium/gifting/native/views/post_purchase/GiftingPostPurchaseBadgeSection.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../../../intl/index.native.tsx";
-import _modDef2973 from "../../../GiftingBadge.messages.js";
-import _modDef2979 from "../../../GiftingPostPurchase.messages.js";
+import _modDef2975 from "../../../GiftingBadge.messages.js";
+import _modDef2981 from "../../../GiftingPostPurchase.messages.js";
 import Text_Text from "../../../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../../../design/components/Button/native/Button.native.tsx";
-import _modDef8602 from "../../../../../../../_runtime/metro/08602__.js";
+import _modDef8638 from "../../../../../../../_runtime/metro/08638__.js";
 import GiftingBadgeIconDefault from "../GiftingBadgeIcon.tsx";
 import GiftingPostPurchaseSection from "GiftingPostPurchaseSection.tsx";
 import useGiftingPostPurchaseBadge from "../../../hooks/useGiftingPostPurchaseBadge.tsx";
@@ -41,7 +41,7 @@ function GiftingBadgeTier(tier) {
   ({ a11yLabel, incomingFill, outgoingFill, isFirst, isLast } = tier);
   const tmp = closure_10();
   const intl = util.intl;
-  const formatToPlainStringResult = intl.formatToPlainString(_modDef2973.QsbVMM, { count: closure_7(tier2) });
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef2975.QsbVMM, { count: closure_7(tier2) });
   const obj2 = {
     style: null,
     accessible: true,
@@ -120,7 +120,7 @@ function GiftingBadgeTierTrack(tiers) {
       num = first / tiers.length;
     }
   }
-  const findIndexResult = tiers.findIndex((state) => state.state === ref(13923).TierState.CURRENT);
+  const findIndexResult = tiers.findIndex((state) => state.state === ref(13963).TierState.CURRENT);
   c6 = findIndexResult;
   items = [first > 0 && result > first, findIndexResult, first, result];
   const callback = obj.useCallback((nativeEvent) => {
@@ -153,17 +153,17 @@ function GiftingBadgeTierTrack(tiers) {
     children: null,
   };
   const intl = ref(1113).intl;
-  obj2.accessibilityLabel = intl.string(first(2979)["6iMo+4"]);
+  obj2.accessibilityLabel = intl.string(first(2981)["6iMo+4"]);
   obj2.onLayout = callback;
   obj2.children = tiers.map((tier) => React5(GiftingBadgeTier, { tier, width: num }, tier.tier.key));
   return closure_8(num, obj2);
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_7 = fn(8854).getSingleRequirementThreshold;
+let closure_7 = fn(8890).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   tiers: { flexGrow: 1, paddingVertical: nativeDefault.space.PX_12 },
   tier: { alignItems: "center" },
@@ -224,8 +224,8 @@ let size = {
 };
 obj2.tierFrame = size;
 const obj8 = { height: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
-obj2.tierFrameCurrent = { borderWidth: 2, borderColor: nativeDefault.colors.BORDER_FOCUS };
-let obj9 = { borderWidth: 2, borderColor: nativeDefault.colors.BORDER_FOCUS };
+obj2.tierFrameCurrent = { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND };
+let obj9 = { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj2.tierFrameLocked = {
   backgroundColor: "transparent",
   borderWidth: 1.5,
@@ -269,9 +269,9 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     let tmp9Result = null != isExpanded;
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: null };
-      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8602, text: null, onPress: null };
+      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8638, text: null, onPress: null };
       const intl = util.intl;
-      obj9.text = intl.string(_modDef2979.pDCIPB);
+      obj9.text = intl.string(_modDef2981.pDCIPB);
       obj9.onPress = onSendGift;
       obj5.children = React5(components_Button_Button.Button, obj9);
       tmp9Result = React5(timestampProducer, obj5);

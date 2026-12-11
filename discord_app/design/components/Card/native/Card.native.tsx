@@ -226,7 +226,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 let closure_10 = module_1659.createAnimatedComponent(Pressable);
-let createStyles = fn(5204);
+let createStyles = fn(5238);
 let closure_11 = createStyles.createStyleProperties((arg0) => {
   if ("primary" === arg0) {
     let backgroundColor = nativeDefault.colors.TABLEROW_BACKGROUND_DEFAULT;
@@ -258,7 +258,7 @@ let closure_11 = createStyles.createStyleProperties((arg0) => {
   }
   return { backgroundColor, backgroundColorPressed };
 });
-createStyles = fn(5204);
+createStyles = fn(5238);
 const application_id = createStyles.createStyles((arg0, arg1, arg2, arg3, arg4, arg5, arg6) => {
   if ("primary" === arg2) {
     let BACKGROUND_SURFACE_HIGHEST = nativeDefault.colors.TABLEROW_BACKGROUND_DEFAULT;

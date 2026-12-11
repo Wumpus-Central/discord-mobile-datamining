@@ -4,8 +4,8 @@ import util from "../../../../intl/index.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../../../../design/components/mana-assets/native/assetHelpers.native.tsx";
-import _modDef11612 from "../../../../../discord_assets/assets/images/native/age_gate/nsfw_gate_unavailable-2x.png.js";
-import _modDef11613 from "../../../../../discord_assets/assets/images/native/age_gate/nsfw_gate_unavailable-3x.png.js";
+import _modDef11650 from "../../../../../discord_assets/assets/images/native/age_gate/nsfw_gate_unavailable-2x.png.js";
+import _modDef11651 from "../../../../../discord_assets/assets/images/native/age_gate/nsfw_gate_unavailable-3x.png.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -13,14 +13,14 @@ get_ActivityIndicator = fn(17);
 ({ View: c3, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-let obj = { 1: null, 2: { uri: _modDef11612 }, 3: null };
-let obj2 = { uri: _modDef11612 };
-obj[2] = { uri: _modDef11612 };
-let obj3 = { uri: _modDef11612 };
-obj[3] = { uri: _modDef11613 };
-const createStyles = fn(5204);
+let obj = { 1: null, 2: { uri: _modDef11650 }, 3: null };
+let obj2 = { uri: _modDef11650 };
+obj[2] = { uri: _modDef11650 };
+let obj3 = { uri: _modDef11650 };
+obj[3] = { uri: _modDef11651 };
+const createStyles = fn(5238);
 let obj6 = { container: null, border: null, image: null, description: null };
-let obj4 = { uri: _modDef11613 };
+let obj4 = { uri: _modDef11651 };
 obj6.container = {
   flex: 1,
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW,

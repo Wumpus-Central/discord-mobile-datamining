@@ -7,7 +7,7 @@ import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.t
 import KeyboardChatScrollView from "../../../../_runtime/01648_KeyboardChatScrollView.js";
 import _mod1659 from "../../../../_runtime/metro/01659__.js";
 import useKeyboardType from "useKeyboardType.tsx";
-import Portal from "../../../../_runtime/05797_Portal.js";
+import Portal from "../../../../_runtime/05831_Portal.js";
 import Sheet_BottomSheet from "../../../design/components/Sheet/native/BottomSheet.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -15,7 +15,7 @@ const _modDef1659 = _mod1659;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { keyboardStickyFooter: null };
 const rect = {
   position: "absolute",

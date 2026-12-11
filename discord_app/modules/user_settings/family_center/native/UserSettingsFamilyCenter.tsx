@@ -3,7 +3,7 @@ import DispatcherDefault from "../../../../Dispatcher.tsx";
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
-import _modDef2877 from "../../../parent_tools/FamilyCenter.messages.js";
+import _modDef2879 from "../../../parent_tools/FamilyCenter.messages.js";
 import AccessibilityAnnouncer2 from "../../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -30,7 +30,7 @@ function FamilyCenterLoading() {
 function FamilyCenterLoadError() {
   const tmp = closure_18();
   const intl = util.intl;
-  const stringResult = intl.string(_modDef2877.nGX8Co);
+  const stringResult = intl.string(_modDef2879.nGX8Co);
   require = stringResult;
   items = [stringResult];
   const effect = noop.useEffect(() => {
@@ -77,16 +77,16 @@ function FamilyCenter() {
   let obj2 = navigation(isLoading[21]);
   const selectedTeenId = navigation(isLoading[24]).useSelectedTeenId();
   let obj3 = navigation(isLoading[24]);
-  items = [closure_6];
+  items = [setActiveIndex];
   const stateFromStoresObject = navigation(isLoading[25]).useStateFromStoresObject(items, () => ({
-    familyCenterInitialized: closure_6.getIsInitialized(),
-    isLoading: closure_6.isLoading(),
-    hasLoadFailed: closure_6.hasInitialLoadFailed(),
+    familyCenterInitialized: setActiveIndex.getIsInitialized(),
+    isLoading: setActiveIndex.isLoading(),
+    hasLoadFailed: setActiveIndex.hasInitialLoadFailed(),
   }));
   familyCenterInitialized = stateFromStoresObject.familyCenterInitialized;
   isLoading = stateFromStoresObject.isLoading;
   const hasLoadFailed = stateFromStoresObject.hasLoadFailed;
-  const currentUser = UserStore.getCurrentUser();
+  const currentUser = obj9.getCurrentUser();
   let obj4 = navigation(isLoading[25]);
   noop = tmp12;
   let tmp13 = familyCenterInitialized;
@@ -134,20 +134,24 @@ function FamilyCenter() {
   obj6.pageWidth = num;
   obj6.defaultIndex = items.indexOf(selectedTab);
   const segmentedControlState = navigation(isLoading[28]).useSegmentedControlState(obj6);
-  closure_6 = noop.useRef({
-    ageGroup: tmp8,
-    numOfAcceptedRequests: acceptedRequestsCount,
-    selectedTab,
-    selectedTeenId,
-  });
+  const index = items.indexOf(selectedTab);
+  setActiveIndex = segmentedControlState.setActiveIndex;
+  const items2 = [index, setActiveIndex];
   const effect = noop.useEffect(() => {
-    closure_6.current = obj9;
-  });
-  const items2 = [familyCenterInitialized, null != tmp8];
+    if (index >= 0) {
+      setActiveIndex(tmp, false);
+    }
+  }, items2);
+  obj9 = { ageGroup: tmp8, numOfAcceptedRequests: acceptedRequestsCount, selectedTab, selectedTeenId };
+  const tmp2Result = navigation(isLoading[28]);
   const effect1 = noop.useEffect(() => {
+    closure_8.current = obj9;
+  });
+  const items3 = [familyCenterInitialized, null != tmp8];
+  const effect2 = noop.useEffect(() => {
     if (familyCenterInitialized) {
       if (closure_3) {
-        ({ ageGroup, numOfAcceptedRequests, selectedTab, selectedTeenId } = closure_6.current);
+        ({ ageGroup, numOfAcceptedRequests, selectedTab, selectedTeenId } = ref.current);
         const obj2 = {
           is_considered_adult: "adult" === ageGroup,
           num_of_accepted_links: numOfAcceptedRequests,
@@ -160,7 +164,7 @@ function FamilyCenter() {
         MonitoringAgentDefault.increment(obj4);
       }
     }
-  }, items2);
+  }, items3);
   familyCenterInitialized(isLoading[34])(() => {
     let canRefetchResult = !isLoading;
     if (!isLoading) {
@@ -171,25 +175,24 @@ function FamilyCenter() {
     }
   });
   familyCenterInitialized(isLoading[35])();
-  const obj9 = { ageGroup: tmp8, numOfAcceptedRequests: acceptedRequestsCount, selectedTab, selectedTeenId };
-  const tmp2Result = navigation(isLoading[28]);
+  ref = noop.useRef(obj9);
   const onAgeGroupChange = navigation(isLoading[36]).useOnAgeGroupChange(() =>
     familyCenterInitialized(isLoading[16]).initialPageLoad({ showLoading: false }),
   );
-  UserStore = noop.useRef(false);
-  const items3 = [tmp13];
-  const effect2 = noop.useEffect(() => {
+  noop.useRef(false);
+  const items4 = [tmp13];
+  const effect3 = noop.useEffect(() => {
     let tmp = closure_4;
     if (closure_4) {
-      tmp = !ref.current;
+      tmp = !ref2.current;
     }
     if (tmp) {
-      ref.current = true;
+      ref2.current = true;
       AgeGateModalActionCreators.openAgeGateModal(AgeGateSource.FAMILY_CENTER);
     }
-  }, items3);
-  const items4 = [navigation];
-  const effect3 = noop.useEffect(() => {
+  }, items4);
+  const items5 = [navigation];
+  const effect4 = noop.useEffect(() => {
     function handleGateClose(arg0) {
       if (ref.current) {
         tmp2.current = false;
@@ -202,7 +205,7 @@ function FamilyCenter() {
     return () => {
       DispatcherDefault.unsubscribe("AGE_GATE_MODAL_CLOSE", handleGateClose);
     };
-  }, items4);
+  }, items5);
   if (tmp13) {
     return null;
   } else {
@@ -214,7 +217,7 @@ function FamilyCenter() {
     const obj12 = { style: tmp.segmentedControlContainer, children: null };
     const obj13 = { state: segmentedControlState };
     obj12.children = closure_13(tmp2(tmp3[39]).SegmentedControl, obj13);
-    const items5 = [closure_13(closure_4, obj12)];
+    const items6 = [closure_13(closure_4, obj12)];
     let obj14 = { style: tmp.container, children: null };
     if (hasLoadFailed) {
       let tmp15Result = closure_13(FamilyCenterLoadError, {});
@@ -225,10 +228,10 @@ function FamilyCenter() {
       tmp15Result = closure_13(tmp2(tmp3[40]).SegmentedControlPages, obj15);
     }
     obj14.children = tmp15Result;
-    obj14 = closure_13(tmp25, obj14);
-    items5[1] = obj14;
-    obj11.children = items5;
-    obj11 = closure_14(tmp25, obj11);
+    obj14 = closure_13(tmp27, obj14);
+    items6[1] = obj14;
+    obj11.children = items6;
+    obj11 = closure_14(tmp27, obj11);
     obj10.children = obj11;
     closure_13(tmp2(tmp3[19]).AnalyticsLocationProvider, obj10);
   }
@@ -238,7 +241,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const AgeGateSource = fn(1096).AgeGateSource;
-const FamilyCenterConstants = fn(8301);
+const FamilyCenterConstants = fn(8337);
 ({
   FamilyCenterPageLocationAnalyticsIds: closure_10,
   FamilyCenterSubPageAnalyticsIds: closure_11,
@@ -248,7 +251,7 @@ const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [,];
 ({ ACTIVITY: arr[0], REQUESTS: arr[1] } = FamilyCenterSubPages);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   container: { display: "flex", flex: 1 },
   segmentedControlContainer: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 },

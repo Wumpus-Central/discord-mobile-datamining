@@ -111,13 +111,13 @@ let closure_7 = async function _setUserStatus(arg0) {
         return obj7;
       } else {
         closure_129_6 = (function getStatusUpdateAnnouncement(DND, arg1) {
-          const humanizeStatusResult = value(5259).humanizeStatus(DND);
+          const humanizeStatusResult = value(5293).humanizeStatus(DND);
           if ("0" === arg1) {
             const intl3 = value(1113).intl;
             const obj2 = { statusLabel: humanizeStatusResult };
             return intl3.formatToPlainString(value(1113).t.dO2aLi, obj2);
           } else {
-            const statusExpiryParts = value(10872).getStatusExpiryParts(arg1);
+            const statusExpiryParts = value(10909).getStatusExpiryParts(arg1);
             const timeString = statusExpiryParts.timeString;
             if ("today" === statusExpiryParts.kind) {
               const intl2 = value(1113).intl;
@@ -130,7 +130,7 @@ let closure_7 = async function _setUserStatus(arg0) {
             }
             return formatToPlainStringResult;
           }
-          const obj = value(5259);
+          const obj = value(5293);
         })(closure_129_0, closure_129_5);
         const AccessibilityAnnouncer = closure_130_0(closure_130_2[9]).AccessibilityAnnouncer;
         AccessibilityAnnouncer.announce(closure_129_6);

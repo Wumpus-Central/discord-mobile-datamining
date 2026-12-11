@@ -9,10 +9,10 @@ const Permissions = fn(1082).Permissions;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useCanInviteMembers.tsx");
 
-export function useCanInviteMembers(channelId) {
-  _require = channelId;
+export function useCanInviteMembers(id) {
+  _require = id;
   items = [ChannelStore, PermissionStore];
-  const items1 = [channelId];
+  const items1 = [id];
   return require("useStateFromStores").useStateFromStores(
     items,
     () => {

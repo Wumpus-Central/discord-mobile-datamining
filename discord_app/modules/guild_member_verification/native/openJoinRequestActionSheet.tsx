@@ -7,7 +7,7 @@ const result = size.fileFinishedImporting("modules/guild_member_verification/nat
 
 export default function openJoinRequestActionSheet(joinRequest) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequireImpl(18951, dependencyMap.paths), "joinRequestActionSheet" + joinRequest.joinRequestId, {
+  obj.openLazy(asyncRequireImpl(18997, dependencyMap.paths), "joinRequestActionSheet" + joinRequest.joinRequestId, {
     joinRequest,
   });
 }

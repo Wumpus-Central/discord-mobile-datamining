@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
-import _modDef4345 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4379 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
 import useConjurePublishActionDefault from "../useConjurePublishAction.tsx";
@@ -398,7 +398,7 @@ function PublishDestination(destination) {
     let name = destination.guild.name;
   } else {
     const intl = util.intl;
-    name = intl.string(_modDef4345["11Xr/r"]);
+    name = intl.string(_modDef4379["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: null };
   if ("server" === destination.type) {
@@ -416,10 +416,10 @@ function PublishDestination(destination) {
   const obj4 = { style: tmp.destinationText, children: null };
   const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: null };
   const intl2 = tmp8(1113).intl;
-  obj5.children = intl2.string(_modDef4345.XHjO6t);
+  obj5.children = intl2.string(_modDef4379.XHjO6t);
   const items1 = [
-    tmp10(tmp8(5725).Text, obj5),
-    tmp10(tmp8(5725).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
+    tmp10(tmp8(5759).Text, obj5),
+    tmp10(tmp8(5759).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name }),
   ];
   obj4.children = items1;
   items[1] = React6(View, obj4);
@@ -429,7 +429,7 @@ function PublishDestination(destination) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5204);
+let createStyles = fn(5238);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = {
     content: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 },
@@ -460,7 +460,7 @@ let closure_10 = createStyles.createStyles((arg0) => {
   };
   return obj;
 });
-createStyles = fn(5204);
+createStyles = fn(5238);
 let obj3 = {
   destination: { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 },
   destinationText: null,

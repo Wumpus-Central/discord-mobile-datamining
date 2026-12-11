@@ -1,6 +1,6 @@
 // discord_app/modules/checkpoint/native/CheckpointNumberUtils.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef3563 from "../Checkpoint2026.messages.js";
+import _modDef3597 from "../Checkpoint2026.messages.js";
 import FunctionUtils from "../../../utils/FunctionUtils.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
 
@@ -19,27 +19,27 @@ export function formatCheckpointStatAccessibilityLabel(messages, rounded) {
     const obj2 = { duration: null };
     const intl7 = util.intl;
     const obj3 = { minutes: rounded };
-    obj2.duration = intl7.formatToPlainString(_modDef3563.x7PkHm, obj3);
-    return intl6.formatToPlainString(_modDef3563.lw35aH, obj2);
+    obj2.duration = intl7.formatToPlainString(_modDef3597.x7PkHm, obj3);
+    return intl6.formatToPlainString(_modDef3597.lw35aH, obj2);
   } else if ("messages" === messages) {
     const intl5 = util.intl;
     const obj4 = { count: rounded };
-    return intl5.formatToPlainString(_modDef3563.IdRUAC, obj4);
+    return intl5.formatToPlainString(_modDef3597.IdRUAC, obj4);
   } else if ("topServerDays" === messages) {
     const intl4 = util.intl;
     const obj5 = { days: rounded };
-    return intl4.formatToPlainString(_modDef3563.MpSH8v, obj5);
+    return intl4.formatToPlainString(_modDef3597.MpSH8v, obj5);
   } else if ("emoji" === messages) {
     const intl3 = util.intl;
     const obj6 = { count: rounded };
-    return intl3.formatToPlainString(_modDef3563["36qpUG"], obj6);
+    return intl3.formatToPlainString(_modDef3597["36qpUG"], obj6);
   } else if ("games" === messages) {
     const intl2 = util.intl;
     const obj7 = { count: rounded };
-    return intl2.formatToPlainString(_modDef3563.z72P4t, obj7);
+    return intl2.formatToPlainString(_modDef3597.z72P4t, obj7);
   } else if ("gameDays" === messages) {
     const intl = util.intl;
     const obj = { days: rounded };
-    return intl.formatToPlainString(_modDef3563.LYcKX7, obj);
+    return intl.formatToPlainString(_modDef3597.LYcKX7, obj);
   }
 }

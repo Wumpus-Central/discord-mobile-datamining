@@ -1,5 +1,5 @@
 // discord_app/modules/user_settings/defs/native/StaffOnlyFindYourFriendsDeletionSetting.tsx
-import _mod5119 from "../../../../../_runtime/metro/05119__.js";
+import _mod5153 from "../../../../../_runtime/metro/05153__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 
 require = fn;
@@ -96,14 +96,14 @@ const ActivityIndicator = fn(17).ActivityIndicator;
 const jsx = fn(21).jsx;
 const identity = fn(1260);
 let closure_6 = identity.createWithEqualityFn(() => ({ isLoading: false }));
-const SettingBuilders = fn(11818);
+const SettingBuilders = fn(11856);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     return "STAFF ONLY - Find your friends deletion";
   },
-  parent: fn(8439).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8475).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useIsDisabled: function useIsFindYourFriendsDeletionDisabled() {
-    return closure_6((isLoading) => isLoading.isLoading, _mod5119.shallow);
+    return closure_6((isLoading) => isLoading.isLoading, _mod5153.shallow);
   },
   onPress: function onFindYourFriendsDeletionPress() {
     const self = this;
@@ -115,10 +115,10 @@ const pressable = SettingBuilders.createPressable({
     }
     return applyArgumentsResult;
   },
-  usePredicate: fn(16819).useStaffOrDeveloperSettingPredicate,
+  usePredicate: fn(16862).useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
-    if (closure_6((isLoading) => isLoading.isLoading, _mod5119.shallow)) {
+    if (closure_6((isLoading) => isLoading.isLoading, _mod5153.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;

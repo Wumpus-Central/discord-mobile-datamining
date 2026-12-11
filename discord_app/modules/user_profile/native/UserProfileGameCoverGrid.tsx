@@ -5,9 +5,9 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 const obj2 = {
-  grid: { flexDirection: "row", flexWrap: "wrap", gap: fn(14907).GAME_COVER_GRID_GAP },
+  grid: { flexDirection: "row", flexWrap: "wrap", gap: fn(14950).GAME_COVER_GRID_GAP },
   cover: { flexGrow: 1 },
 };
 let closure_7 = createStyles.createStyles(obj2);
@@ -20,7 +20,7 @@ export default function UserProfileGameCoverGrid(coverWidth) {
   ({ games, columns } = coverWidth);
   const tmp = closure_7();
   noop = tmp;
-  const expandableItems = coverWidth(14962).useExpandableItems(games, 2 * columns);
+  const expandableItems = coverWidth(15006).useExpandableItems(games, 2 * columns);
   const visibleItems = expandableItems.visibleItems;
   items = [tmp.cover, coverWidth];
   ({ hiddenCount, expanded, toggleExpanded } = expandableItems);
@@ -28,7 +28,7 @@ export default function UserProfileGameCoverGrid(coverWidth) {
     items = [cover.cover, { flexBasis: coverWidth - 1, maxWidth: coverWidth }];
     return items;
   }, items);
-  const obj = coverWidth(14962);
+  const obj = coverWidth(15006);
   const tmp2 = coverWidth;
   const children = [
     closure_4(style, {
@@ -39,7 +39,7 @@ export default function UserProfileGameCoverGrid(coverWidth) {
   let tmp7Result = !disableInteraction;
   if (!disableInteraction) {
     const obj3 = { expanded, hiddenCount, onPress: toggleExpanded };
-    tmp7Result = closure_4(tmp2(14962).WidgetViewMoreButton, obj3);
+    tmp7Result = closure_4(tmp2(15006).WidgetViewMoreButton, obj3);
   }
   children[1] = tmp7Result;
   return closure_6(closure_5, { children });

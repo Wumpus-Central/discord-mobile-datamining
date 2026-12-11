@@ -11,10 +11,10 @@ import InviteStore from "../../../../stores/InviteStore.tsx";
 require = fn;
 const Constants = fn(1071);
 ({ InviteStates: closure_8, ThemeTypes: closure_9 } = Constants);
-const GuildMemberFlags = fn(5122).GuildMemberFlags;
+const GuildMemberFlags = fn(5156).GuildMemberFlags;
 const jsx = fn(21).jsx;
 let closure_12 = new LoggerDefault("AcceptInviteContainer");
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = { flex: { flex: 1 }, paddingContainer: null };
 const tmp3 = new LoggerDefault("AcceptInviteContainer");
 obj2.paddingContainer = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
@@ -382,7 +382,7 @@ export default function AcceptInviteContainer(code) {
                                 return { value: "JSON", done: null };
                               } else {
                                 c3 = 1;
-                                let acceptInvite = invite(7942).acceptInvite;
+                                let acceptInvite = invite(7978).acceptInvite;
                                 const obj4 = {
                                   inviteKey: tmp47,
                                   context: null,
@@ -404,7 +404,7 @@ export default function AcceptInviteContainer(code) {
                                 acceptInvite = acceptInvite(obj4);
                                 c4 = 3;
                                 c5 = 1;
-                                const tmp51 = invite(7942);
+                                const tmp51 = invite(7978);
                               }
                               tmp47 = closure_0;
                             }
@@ -430,9 +430,9 @@ export default function AcceptInviteContainer(code) {
                           if (2 === tmp7) {
                             c3 = 0;
                             closure_128_0 = closure_2;
-                            let tmp15 = closure_128_0 instanceof invite(5024);
+                            let tmp15 = closure_128_0 instanceof invite(5058);
                             if (!tmp15) {
-                              tmp15 = closure_128_0 instanceof v3(7942).InviteAcceptQuarantinedError;
+                              tmp15 = closure_128_0 instanceof v3(7978).InviteAcceptQuarantinedError;
                             }
                             if (!tmp15) {
                               const obj10 = { error: closure_128_0 };

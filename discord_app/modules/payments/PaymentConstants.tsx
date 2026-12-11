@@ -42,7 +42,7 @@ export const ItemPurchaseType = {
   SUBSCRIPTION: 2,
   [2]: "SUBSCRIPTION",
 };
-export const PricingOption = { FIAT: 1, [1]: "FIAT", ORBS: 2, [2]: "ORBS", FIAT_AND_ORBS: 3, [3]: "FIAT_AND_ORBS" };
+export const PricingOption = { FIAT: 1, [1]: "FIAT", ORBS: 2, [2]: "ORBS", SPLIT_FIAT_ORBS: 3, [3]: "SPLIT_FIAT_ORBS" };
 export const OrderClientErrorCode = {
   SMITE_TOKEN_AUTHORIZATION_REQUIRED: 1003,
   [1003]: "SMITE_TOKEN_AUTHORIZATION_REQUIRED",

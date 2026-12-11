@@ -30,7 +30,7 @@ import _mod2226 from "../../../_runtime/metro/02226__.js";
 import _mod2227 from "../../../_runtime/metro/02227__.js";
 import _mod2228 from "../../../_runtime/metro/02228__.js";
 import _mod2229 from "../../../_runtime/metro/02229__.js";
-import _mod2353 from "../../../_runtime/metro/02353__.js";
+import _mod2355 from "../../../_runtime/metro/02355__.js";
 import module_1153_mod from "../../../_runtime/metro/01153__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
@@ -157,7 +157,7 @@ const loader = module_1153.createLoader({
     return jsonAsset.then((result) => ({ default: result }));
   },
   () => {
-    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod2353);
+    const jsonAsset = AssetJsonUtils.loadJsonAsset(_mod2355);
     return jsonAsset.then((result) => ({ default: result }));
   }
 }, "en-US");

@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import _modDef1659 from "../../../../_runtime/metro/01659__.js";
 import _mod1712 from "../../../../_runtime/metro/01712__.js";
-import LinearGradientDefault from "../../../../_runtime/05752_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05786_LinearGradient.js";
 import ColorPickerUtils from "ColorPickerUtils.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -14,7 +14,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = [0, 60, 120, 180, 240, 300, 360];
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   container: { justifyContent: "center", alignItems: "center" },
   containerFullWidth: { alignSelf: "stretch", overflow: "visible" },

@@ -13,7 +13,7 @@ export default function useCheckpointBlockedTraits() {
   return initialize.useStateFromStoresArray(items, () => {
     ({ selectedCharacterTraits: closure_0, stats: closure_1, character: closure_2 } = hasNitro);
     hasNitro = closure_0(2114).isPremium(currentUser.getCurrentUser());
-    const values = Object.values(closure_0(6182).CheckpointTrait);
+    const values = Object.values(closure_0(6216).CheckpointTrait);
     return values.filter((item) => {
       let result = null != tmp;
       if (result) {

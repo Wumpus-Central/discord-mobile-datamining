@@ -9,12 +9,12 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/VideoQuestModal/hooks/useVideoQuestCaptions.tsx");
 
 export (quest) => {
-  const questAsset = url(9798).getQuestAsset(quest, url(9798).QuestAssetType.VIDEO_PLAYER_CAPTION, undefined, true);
+  const questAsset = url(9833).getQuestAsset(quest, url(9833).QuestAssetType.VIDEO_PLAYER_CAPTION, undefined, true);
   url = undefined;
   if (questAsset != null) {
     url = questAsset.url;
   }
-  let obj = url(9798);
+  let obj = url(9833);
   [tmp4, dependencyMap] = noop.useState(constants.NONE);
   const captions = _slicedToArray(noop.useState(null), 2);
   _slicedToArray = captions[1];
@@ -26,9 +26,9 @@ export (quest) => {
       value = HTTP.get(obj);
       value.then((text) => {
         try {
-          closure_1_2(url(17194).parseVtt(text.text).cues);
+          closure_1_2(url(17239).parseVtt(text.text).cues);
           dependencyMap(constants.SUCCESS);
-          const obj = url(17194);
+          const obj = url(17239);
         } catch (err) {
           dependencyMap(constants.ERROR);
         }
@@ -37,9 +37,9 @@ export (quest) => {
       });
       const nextPromise = value.then((text) => {
         try {
-          closure_1_2(url(17194).parseVtt(text.text).cues);
+          closure_1_2(url(17239).parseVtt(text.text).cues);
           dependencyMap(constants.SUCCESS);
-          const obj = url(17194);
+          const obj = url(17239);
         } catch (err) {
           dependencyMap(constants.ERROR);
         }

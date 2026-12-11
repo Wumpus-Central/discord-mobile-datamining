@@ -9,13 +9,13 @@ const obj = {
   isInMainTabs: false,
   isNavigatorPanelsBesideChannelList: false,
 };
-const Gesture = fn(6984).Gesture;
+const Gesture = fn(7018).Gesture;
 obj.gesture = Gesture.Pan();
-let ReanimatedHelperTypes = fn(7404);
+let ReanimatedHelperTypes = fn(7438);
 obj.disallowGesture = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7404);
+ReanimatedHelperTypes = fn(7438);
 obj.edgeSwipeOnly = ReanimatedHelperTypes.createFakeSharedValue(false);
-ReanimatedHelperTypes = fn(7404);
+ReanimatedHelperTypes = fn(7438);
 obj.translateX = ReanimatedHelperTypes.createFakeSharedValue(0);
 const context = noop.createContext(obj);
 const context1 = noop.createContext(undefined);

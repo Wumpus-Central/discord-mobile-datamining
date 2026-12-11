@@ -18,8 +18,8 @@ let items = [
   0,
   4,
   fn(1712).scheduleOnRN,
-  fn(5636).triggerHapticFeedback,
-  fn(5636).HapticFeedbackTypes,
+  fn(5670).triggerHapticFeedback,
+  fn(5670).HapticFeedbackTypes,
 ];
 let closure_129_0;
 let closure_129_1;

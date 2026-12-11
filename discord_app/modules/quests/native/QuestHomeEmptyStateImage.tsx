@@ -1,17 +1,17 @@
 // discord_app/modules/quests/native/QuestHomeEmptyStateImage.tsx
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import assetHelpers from "../../../design/components/mana-assets/native/assetHelpers.native.tsx";
-import _modDef17063 from "../../../../discord_assets/assets/images/native/empties/empty_quest_home-2x.png.js";
-import _modDef17064 from "../../../../discord_assets/assets/images/native/empties/empty_quest_home-3x.png.js";
+import _modDef17108 from "../../../../discord_assets/assets/images/native/empties/empty_quest_home-2x.png.js";
+import _modDef17109 from "../../../../discord_assets/assets/images/native/empties/empty_quest_home-3x.png.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef17063 }, 3: null };
-const obj2 = { uri: _modDef17063 };
-obj[2] = { uri: _modDef17063 };
-const obj3 = { uri: _modDef17063 };
-obj[3] = { uri: _modDef17064 };
+let obj = { 1: null, 2: { uri: _modDef17108 }, 3: null };
+const obj2 = { uri: _modDef17108 };
+obj[2] = { uri: _modDef17108 };
+const obj3 = { uri: _modDef17108 };
+obj[3] = { uri: _modDef17109 };
 let closure_5 = { width: 375, height: 229 };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/quests/native/QuestHomeEmptyStateImage.tsx");

@@ -22,7 +22,7 @@ function areStableParticipantsEqual(arg0, arg1) {
   }
   return tmp;
 }
-const ParticipantTypes = fn(5411).ParticipantTypes;
+const ParticipantTypes = fn(5445).ParticipantTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/voice_panel/native/utils/useStableParticipant.tsx");
 
@@ -50,7 +50,7 @@ export default function useStableParticipant(id, channelId, guildId) {
               userAvatarDecoration: null,
               streamId: "String",
               ringing: null,
-              hasVideo: "APPLICATION_COMMANDS_FETCH_FOR_APPLICATION",
+              hasVideo: "CONJURE_SANDBOX_RESTART_RESULT",
               isSelf: null,
             };
             id = AuthenticationStore.getId();

@@ -5,11 +5,18 @@ import DispatcherDefault from "../../Dispatcher.tsx";
 import CallTransferTypes from "CallTransferTypes.tsx";
 
 require = fn;
-function reset() {}
+function reset() {
+  set.clear();
+}
+const set = new Set();
 const Store = initializeDefault.Store;
 class CallTransferStore extends Store {}
-CallTransferStore.prototype["getDeviceInfo"] = function getDeviceInfo(arg0) {
+const prototype = CallTransferStore.prototype;
+prototype["getDeviceInfo"] = function getDeviceInfo(arg0) {
   return obj2[arg0];
+};
+prototype["supportsRemoteControls"] = function supportsRemoteControls(channelId) {
+  return set.has(channelId);
 };
 CallTransferStore.displayName = "CallTransferStore";
 const callTransferStore = new CallTransferStore(DispatcherDefault, {
@@ -40,15 +47,27 @@ const callTransferStore = new CallTransferStore(DispatcherDefault, {
           tmp3 = obj;
         }
       }
-      if (null != tmp3) {
-        if (!tmpResult.isEqual(obj2[from_session_id], tmp3)) {
+      if (null == tmp3) {
+        return false;
+      } else {
+        const isEqualResult = apply.isEqual(obj2[from_session_id], tmp3);
+        if (isEqualResult) {
+          if (set.has(from_session_id) === tmp12) {
+            return false;
+          }
+        }
+        if (!isEqualResult) {
           obj2 = {};
           const merged = Object.assign(obj2);
           obj2[from_session_id] = tmp3;
         }
-        tmpResult = apply;
+        if (true === payload.remote_controls) {
+          set.add(from_session_id);
+        } else {
+          set.delete(from_session_id);
+        }
+        const tmpResult = apply;
       }
-      return false;
     }
   },
 });

@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/setup_asks/native/ConjureSetupAskCard.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef4345 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4379 from "../../intl/ConjureUntranslated.messages.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../../design/animation/reanimated/spring/springPresets.tsx";
 import useConjureAppSettingsFormDefault from "../../settings/native/useConjureAppSettingsForm.tsx";
@@ -79,7 +79,7 @@ function InlineSettingsForm(projectId) {
   items = [tmp.fields];
   let obj3 = { variant: "primary", size: "sm", text: null, loading: null, disabled: null, onPress: null };
   const intl = require("util").intl;
-  obj3.text = intl.string(_modDef4345.A7dQd9);
+  obj3.text = intl.string(_modDef4379.A7dQd9);
   obj3.loading = tmp.saving;
   obj3.disabled = !tmp.canSave;
   obj3.onPress = function handleSave() {
@@ -99,7 +99,7 @@ function InlineSettingsForm(projectId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 },
   cardAwaiting: null,

@@ -253,6 +253,8 @@ export const WebUserSettings = {
   ENABLE_STICKER_BUTTON: "enable_sticker_button",
   CHAT_BAR_ADVANCED_ACCORDION: "chat_bar_advanced_accordion",
   EXPRESSION_PICKER_FIELD_SET: "expression_picker_field_set",
+  APPEARANCE_TYPING_INDICATOR_CATEGORY: "appearance_typing_indicator_category",
+  APPEARANCE_TYPING_INDICATOR: "appearance_typing_indicator",
   APPEARANCE_SEARCH_CATEGORY: "appearance_search_category",
   MESSAGE_SEARCH_DEFAULT_DM_SEARCH_BEHAVIOR: "message_search_default_dm_search_behavior",
   STREAMER_MODE_CATEGORY: "streamer_mode_category",

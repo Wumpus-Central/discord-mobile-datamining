@@ -1,17 +1,17 @@
 // discord_app/modules/premium/native/PremiumPlanActionSheetHeader.tsx
 import ConstantsIOS from "../../../ConstantsIOS.tsx";
 import PremiumUtils from "../../../utils/PremiumUtils.tsx";
-import LinearGradientDefault from "../../../../_runtime/05752_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05786_LinearGradient.js";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef6007 from "../../../../_runtime/metro/06007__.js";
-import _modDef6008 from "../../../../_runtime/metro/06008__.js";
-import _modDef6009 from "../../../../_runtime/metro/06009__.js";
-import _modDef6010 from "../../../../_runtime/metro/06010__.js";
-import _modDef6011 from "../../../../_runtime/metro/06011__.js";
+import _modDef6041 from "../../../../_runtime/metro/06041__.js";
+import _modDef6042 from "../../../../_runtime/metro/06042__.js";
+import _modDef6043 from "../../../../_runtime/metro/06043__.js";
+import _modDef6044 from "../../../../_runtime/metro/06044__.js";
+import _modDef6045 from "../../../../_runtime/metro/06045__.js";
 import PremiumPill from "../../user_settings/premium/native/PremiumPill.tsx";
 import PremiumImages from "PremiumImages.tsx";
 import PremiumImage from "PremiumImage.tsx";
-import _modDef10198 from "../../../../_runtime/metro/10198__.js";
+import _modDef10233 from "../../../../_runtime/metro/10233__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -20,10 +20,10 @@ require = fn;
 const View = fn(17).View;
 const PremiumConstants = fn(1391);
 ({ PremiumTypes: closure_4, SubscriptionIntervalTypes: hasOwnProperty } = PremiumConstants);
-const getPremiumGradientColor = fn(6006).getPremiumGradientColor;
+const getPremiumGradientColor = fn(6040).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   header: { height: 112, justifyContent: "center", alignItems: "center" },
   logoContainer: { position: "absolute", top: 16, left: 16 },
@@ -76,12 +76,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp14 = LinearGradientDefault;
   obj2.accessibilityLabel = PremiumUtils.getPremiumTypeDisplayName(premiumType);
   if (TIER_0.TIER_0 === premiumType) {
-    let tmp13Result = _modDef6007;
+    let tmp13Result = _modDef6041;
   } else {
     tmp13Result = null;
     if (TIER_0.TIER_1 !== premiumType) {
       if (TIER_0.TIER_2 === premiumType) {
-        tmp13Result = _modDef6008;
+        tmp13Result = _modDef6042;
       }
     }
   }
@@ -89,11 +89,11 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     items = [tmp13Result, ,];
     const obj3 = { style: tmp.logoContainer, children: null };
     if (TIER_0.TIER_0 === premiumType) {
-      let tmp13Result6 = _modDef6009;
+      let tmp13Result6 = _modDef6043;
     } else if (TIER_0.TIER_1 === premiumType) {
-      tmp13Result6 = _modDef6010;
+      tmp13Result6 = _modDef6044;
     } else if (TIER_0.TIER_2 === premiumType) {
-      tmp13Result6 = _modDef6011;
+      tmp13Result6 = _modDef6045;
     }
     const obj4 = { source: tmp13Result6, resizeMode: "contain" };
     const items1 = [metroImportDefault(FastImageDefault, obj4), ,];
@@ -128,7 +128,7 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     } else if (TIER_0.TIER_1 === premiumType) {
       tier1Wumpus = PremiumImages.PremiumImages.tier1Wumpus;
     } else if (TIER_0.TIER_2 === premiumType) {
-      tier1Wumpus = _modDef10198;
+      tier1Wumpus = _modDef10233;
     }
     const obj7 = { image: tier1Wumpus, style: null, resizeMode: "contain" };
     const items2 = [tmp.imgWumpus];
@@ -148,12 +148,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     const tmp13Result5 = FastImageDefault;
   } else {
     if (TIER_0.TIER_0 === premiumType) {
-      let tmp13Result8 = _modDef6007;
+      let tmp13Result8 = _modDef6041;
     } else {
       tmp13Result8 = null;
       if (TIER_0.TIER_1 !== premiumType) {
         if (TIER_0.TIER_2 === premiumType) {
-          tmp13Result8 = _modDef6008;
+          tmp13Result8 = _modDef6042;
         }
       }
     }

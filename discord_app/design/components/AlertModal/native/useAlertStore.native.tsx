@@ -38,7 +38,7 @@ export function dismissAlerts() {
     });
   });
   if (tmp4) {
-    arr4(5648)();
+    arr4(5682)();
   }
   const obj = first(1265);
   tmp4 = 0 === tmp[1].length && first.length > 0;
@@ -70,7 +70,7 @@ export function dismissAlert(c6) {
       }
     });
     if (tmp2) {
-      found(5648)();
+      found(5682)();
     }
     let obj = require("ReactBatchUpdates");
   }

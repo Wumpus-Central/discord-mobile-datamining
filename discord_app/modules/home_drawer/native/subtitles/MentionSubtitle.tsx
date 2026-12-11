@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/home_drawer/native/subtitles/
 
 export default function MentionSubtitle(channel) {
   channel = channel.channel;
-  ({ guild, channelName, count } = channel);
+  ({ guild, channelName } = channel);
   const subtitleStyles = useSubtitleStyles.useSubtitleStyles();
   let channelIconComponentWithGuild;
   if (null != channel) {
@@ -39,7 +39,6 @@ export default function MentionSubtitle(channel) {
   const intl = util.intl;
   obj4.children = intl.format(util.t.L9YdGH, {
     channelName,
-    count: count - 1,
     channelHook(children, arg1) {
       return closure_1_3(Text_Text.Text, { variant: "body-xs/medium", children }, arg1);
     },

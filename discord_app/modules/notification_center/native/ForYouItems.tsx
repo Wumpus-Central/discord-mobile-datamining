@@ -68,14 +68,14 @@ function ForYouMessagePreviewV2(item) {
   ({ compactMode, roleStyle } = item);
   let messagePreviewIconV2 = closure_30();
   let SMALL = dependencyMap;
-  const notifCenterV2MessagePreviewParser = message_channel_id(5758).getNotifCenterV2MessagePreviewParser(
+  const notifCenterV2MessagePreviewParser = message_channel_id(5792).getNotifCenterV2MessagePreviewParser(
     closure_28(),
     closure_29,
     roleStyle,
   );
   const intl = item(1113).intl;
   const stringResult = intl.string(item(1113).t.BOi07B);
-  const obj = message_channel_id(5758);
+  const obj = message_channel_id(5792);
   let message = item.message;
   let num;
   if (message != null) {
@@ -127,11 +127,11 @@ function ForYouMessagePreviewV2(item) {
         first = embeds[0];
       }
     }
-    const tmp15 = guild_id(8556)(first);
+    const tmp15 = guild_id(8592)(first);
     let result = stringResult;
     if (null != tmp15) {
-      result = tmp2(8408).formatPollResultNotificationCenterText(tmp15);
-      const tmp2Result = tmp2(8408);
+      result = tmp2(8444).formatPollResultNotificationCenterText(tmp15);
+      const tmp2Result = tmp2(8444);
     }
   } else if (stickers.length > 0) {
     const intl6 = tmp2(1113).intl;
@@ -246,17 +246,17 @@ function ForYouMessagePreviewV2(item) {
   if (acked) {
     str2 = "text-muted";
   }
-  const items5 = [item(8540).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 })];
+  const items5 = [item(8576).renderMessageContentMarkup(notifCenterV2MessagePreviewParser, obj6, { textColor: str2 })];
   if (null == ATTACHMENT) {
     items5[1] = tmp26;
     obj5.children = items5;
-    items3[1] = closure_22(tmp2(5725).Text, obj5);
+    items3[1] = closure_22(tmp2(5759).Text, obj5);
     obj3.children = items3;
     return closure_22(closure_7, obj3);
   } else {
     let obj7 = { style: messagePreviewIconV2.messagePreviewIconV2Container, children: null };
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      let tmp30 = guild_id(11461);
+      let tmp30 = guild_id(11499);
       const obj8 = { children: null };
       const obj9 = { source: tmp30, size: null, style: null };
       SMALL = tmp2(1188).IconSizes.SMALL;
@@ -271,12 +271,12 @@ function ForYouMessagePreviewV2(item) {
     } else if (constants4.STICKER !== ATTACHMENT) {
       tmp30 = null;
       if (constants4.VOICE_MESSAGE === ATTACHMENT) {
-        tmp30 = guild_id(8203);
+        tmp30 = guild_id(8239);
       }
     }
-    tmp30 = guild_id(11192);
+    tmp30 = guild_id(11230);
   }
-  const tmp2Result10 = item(8540);
+  const tmp2Result10 = item(8576);
 }
 function ApplicationName(applicationId) {
   applicationId = applicationId.applicationId;
@@ -330,36 +330,36 @@ const Constants = fn(1071);
   MessageTypes: closure_18,
   EMPTY_STRING_SNOWFLAKE_ID: closure_19,
 } = Constants);
-const NotificationTypes = fn(5876).NotificationTypes;
+const NotificationTypes = fn(5910).NotificationTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);
 const viewabilityConfig = { waitForInteraction: false, viewAreaCoveragePercentThreshold: 100, minimumViewTime: 1000 };
-let createStyles = fn(5204);
+let createStyles = fn(5238);
 let obj = { strong: null };
 let obj3 = {};
-const merged = Object.assign(fn(5725).TextStyleSheet["body-md/medium"]);
+const merged = Object.assign(fn(5759).TextStyleSheet["body-md/medium"]);
 obj3.color = nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY;
 obj.strong = obj3;
 let closure_25 = createStyles.createStyles(obj);
-createStyles = fn(5204);
+createStyles = fn(5238);
 let obj4 = { strong: null };
 let obj6 = {};
-const merged1 = Object.assign(fn(5725).TextStyleSheet["body-md/medium"]);
+const merged1 = Object.assign(fn(5759).TextStyleSheet["body-md/medium"]);
 obj6.color = nativeDefault.colors.TEXT_MUTED;
 obj4.strong = obj6;
 let closure_26 = createStyles.createStyles(obj4);
-createStyles = fn(5204);
+createStyles = fn(5238);
 let obj7 = {
   mention: { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND },
 };
 let closure_27 = createStyles.createStyles(obj7);
-createStyles = fn(5204);
+createStyles = fn(5238);
 let obj10 = { mention: null };
 let obj9 = { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: nativeDefault.colors.MENTION_BACKGROUND };
 obj10.mention = { color: nativeDefault.colors.MENTION_FOREGROUND, backgroundColor: "transparent" };
 let closure_28 = createStyles.createStyles(obj10);
 let closure_29 = { channelMentionText: "heading-sm/medium" };
-createStyles = fn(5204);
+createStyles = fn(5238);
 let obj13 = {
   container: { flex: 1 },
   row: null,
@@ -616,20 +616,20 @@ let closure_37 = noop.memo(function ForYouRowWrapped(item) {
       obj3.icon = tmp6(notificationCenterItemAcked[42]);
       obj3.IconComponent = tmp2(notificationCenterItemAcked[43]).TrashIcon;
       item = navigation(function* () {
-        yield tmp3(18774).deleteNotificationCenterItem(tmp3);
+        yield tmp3(18820).deleteNotificationCenterItem(tmp3);
         if (1 === tmp7) {
           c3 = 0;
           const obj7 = { text: null };
           const intl2 = tmp3(1113).intl;
           obj7.text = intl2.string(tmp3(1113).t.WDxhvB);
-          rowIndex(5916).open("REMOVE_NOTIFICATION_ERROR", obj7);
+          rowIndex(5950).open("REMOVE_NOTIFICATION_ERROR", obj7);
           c4 = 3;
-          rowIndex(5916);
+          rowIndex(5950);
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
         } else if (arg0 !== 2) {
-          const AccessibilityAnnouncer = tmp3(5213).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = tmp3(5247).AccessibilityAnnouncer;
           const intl = tmp3(1113).intl;
           AccessibilityAnnouncer.announce(intl.string(tmp3(1113).t["4ZT33b"]));
           c3 = 0;

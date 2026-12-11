@@ -295,8 +295,8 @@ let closure_14 = async function _setEventAsActive(arg0) {
     }
   }
 };
-let closure_4 = fn(5057).createChannelRecordFromServer;
-const GuildScheduledEventsConstants = fn(5059);
+let closure_4 = fn(5091).createChannelRecordFromServer;
+const GuildScheduledEventsConstants = fn(5093);
 ({ GuildScheduledEventEntityTypes: metroImportDefault, GuildScheduledEventPrivacyLevel: closure_8 } =
   GuildScheduledEventsConstants);
 const ChannelTypes = fn(1071).ChannelTypes;

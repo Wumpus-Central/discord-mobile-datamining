@@ -53,9 +53,9 @@ function isLoadingAtTop(arg0, arg1) {
     return false;
   }
 }
-let closure_6 = fn(9891).updateShouldShowJumpToPresentButton;
-let closure_7 = fn(5116).getUserCommunicationDisabledVersion;
-const Changeset = fn(8370).Changeset;
+let closure_6 = fn(9926).updateShouldShowJumpToPresentButton;
+let closure_7 = fn(5150).getUserCommunicationDisabledVersion;
+const Changeset = fn(8406).Changeset;
 const Constants = fn(1071);
 ({
   ActivityActionTypes: closure_11,
@@ -403,12 +403,12 @@ class MessagesRenderer {
           }
           if (null != messageId) {
             if (jump.flash) {
-              const result = merged(5915).presentMessageJumpLoadFailed();
-              const obj2 = merged(5915);
+              const result = merged(5949).presentMessageJumpLoadFailed();
+              const obj2 = merged(5949);
             }
           }
-          const result1 = merged(5915).presentMessagesLoadFailed();
-          const obj = merged(5915);
+          const result1 = merged(5949).presentMessagesLoadFailed();
+          const obj = merged(5949);
         }
       }
       const subscription = first(hasJumpedToOriginalPost[19]).subscribe(

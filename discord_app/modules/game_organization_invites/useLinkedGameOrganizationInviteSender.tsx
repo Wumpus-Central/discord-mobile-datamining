@@ -8,7 +8,7 @@ import GuildStore from "../../stores/GuildStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-let closure_4 = fn(10738).useInstantInviteSendStates;
+let closure_4 = fn(10774).useInstantInviteSendStates;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/game_organization_invites/useLinkedGameOrganizationInviteSender.tsx",

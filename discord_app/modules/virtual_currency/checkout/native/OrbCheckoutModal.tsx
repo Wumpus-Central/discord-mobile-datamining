@@ -202,7 +202,6 @@ export default function _default(skuId) {
   c7 = undefined;
   c8 = undefined;
   c9 = undefined;
-  c10 = undefined;
   markCheckoutSucceeded = undefined;
   let onCheckoutSuccess;
   onCheckoutSuccess(analyticsLocations[15])(null != skuId, "SKU ID is required");
@@ -213,11 +212,10 @@ export default function _default(skuId) {
   let obj2 = skuId(analyticsLocations[7]);
   const orbCheckoutOrder = skuId(analyticsLocations[17]).useOrbCheckoutOrder({ skuId });
   ({
-    isOrdersCheckout: c6,
-    order: c7,
-    isCreatingOrder: c8,
-    createOrderError: c9,
-    onSignFailure: c10,
+    order: c6,
+    isCreatingOrder: c7,
+    createOrderError: c8,
+    onSignFailure: c9,
     markCheckoutSucceeded,
   } = orbCheckoutOrder);
   items = [markCheckoutSucceeded, onCheckoutSuccess];
@@ -274,23 +272,15 @@ export default function _default(skuId) {
       onCheckoutSuccess,
       onSignFailure,
       order,
-      isOrdersCheckout,
       isCreatingOrder,
       createOrderError,
       analyticsLocations,
-      children: null,
+      children: closure_2_11(OrbCheckoutModalScreen, { startTime: current2, canEmitPaymentFlowStarted: null != order }),
     };
-    const obj2 = { startTime: current2, canEmitPaymentFlowStarted: null };
-    let tmp4 = !isOrdersCheckout;
-    if (isOrdersCheckout) {
-      tmp4 = null != tmp2;
-    }
-    obj2.canEmitPaymentFlowStarted = tmp4;
-    obj.children = closure_2_11(OrbCheckoutModalScreen, obj2);
     return closure_2_11(OrbCheckoutModalContext.OrbCheckoutModalContextProvider, obj);
   };
   obj4[constants3.MAIN] = obj5;
-  return markCheckoutSucceeded(skuId(analyticsLocations[20]).Modal, {
+  return onCheckoutSuccess(skuId(analyticsLocations[20]).Modal, {
     screens: obj4,
     initialRouteName: constants3.MAIN,
     headerTitleAlign: "center",

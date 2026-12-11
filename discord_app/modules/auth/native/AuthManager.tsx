@@ -11,10 +11,10 @@ import LifecycleManager from "../../../lib/LifecycleManager.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ NativeModules: closure_4, Keyboard: hasOwnProperty } = get_ActivityIndicator);
-const PermissionStateType = fn(13338).PermissionStateType;
+const PermissionStateType = fn(13381).PermissionStateType;
 const ME = fn(1071).ME;
-let closure_8 = fn(6544).NotificationAuthorizationStatus;
-const NewUserTypes = fn(13666).NewUserTypes;
+let closure_8 = fn(6578).NotificationAuthorizationStatus;
+const NewUserTypes = fn(13706).NewUserTypes;
 let closure_10 = { REGISTER: "register", LOGIN: "login" };
 let c11 = null;
 class AuthManager extends tmp3 {
@@ -56,13 +56,13 @@ class AuthManager extends tmp3 {
               dependencyMap = 0;
               closure_129_0 = applyArgumentsResult;
               closure_1_5.dismiss();
-              if (tmp2(5049)()) {
+              if (tmp2(5083)()) {
                 applyArgumentsResult();
                 c4 = 3;
               } else {
                 c3 = 1;
                 c4 = 1;
-                const obj4 = { value: tmp2(6558).getNotificationAuthorizationStatus(), done: false };
+                const obj4 = { value: tmp2(6592).getNotificationAuthorizationStatus(), done: false };
                 return obj4;
               }
             }
@@ -77,8 +77,8 @@ class AuthManager extends tmp3 {
             closure_129_0();
           }
           const obj6 = { onComplete: closure_129_0 };
-          const result = applyArgumentsResult(18175).showPushNotificationPromptModal(obj6);
-          const obj = applyArgumentsResult(18175);
+          const result = applyArgumentsResult(18220).showPushNotificationPromptModal(obj6);
+          const obj = applyArgumentsResult(18220);
         } catch (tmp19) {
           c4 = tmp;
           throw tmp19;
@@ -105,18 +105,18 @@ class AuthManager extends tmp3 {
     };
     applyArgumentsResult.handleRegisterComplete = function handleRegisterComplete() {
       if (!obj.hasDeferredInvite()) {
-        applyArgumentsResult(13753).setNewUser(constants.ORGANIC_REGISTERED);
-        const tmpResult = applyArgumentsResult(13753);
+        applyArgumentsResult(13793).setNewUser(constants.ORGANIC_REGISTERED);
+        const tmpResult = applyArgumentsResult(13793);
       }
-      obj = applyArgumentsResult(10675);
+      obj = applyArgumentsResult(10711);
       const result = MobileOnboardingFrictionExperimentDefault.trackMobileOnboardingFrictionExposure("AuthManager");
-      applyArgumentsResult(13665).startOnboarding();
-      const tmpResult2 = applyArgumentsResult(13665);
+      applyArgumentsResult(13705).startOnboarding();
+      const tmpResult2 = applyArgumentsResult(13705);
     };
     applyArgumentsResult.handleLoginWithConnection = function handleLoginWithConnection() {
       const result = applyArgumentsResult.handlePushNotificationOptIn(() => {
-        closure_1_0(8960).transitionToGuild(closure_1_7);
-        const obj = closure_1_0(8960);
+        closure_1_0(8996).transitionToGuild(closure_1_7);
+        const obj = closure_1_0(8996);
         closure_1_1(572).dispatch({ type: "DEFERRED_INVITE_SHOW" });
       });
     };

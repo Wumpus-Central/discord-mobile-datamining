@@ -18,7 +18,6 @@ export const CRISIS_TEXT_LINE_URL = "https://www.crisistextline.org/";
 export const CRISIS_TEXT_LINE_SMS_URI = "sms:741-741?body=DISCORD";
 export const NOFILTR_URL = "https://nofiltr.org/resources-hub/";
 export const THROUGHLINE_URL = "https://discord.findahelpline.com/";
-export const REPORTED_USER_CONFIRMATION_TOAST_KEY = "STRANGER_DANGER_WARNING_REPORTED_USER_CONFIRMED";
 export const MODAL_LOCATION_CONTEXT_MOBILE = "InappropriateConversationModal-mobile";
 export const MODAL_LOCATION_CONTEXT_WEB = "InappropriateConversationModal-web";
 export const ACTION_SHEET_CONTEXT_MOBILE = "SafetyToolsActionSheet-mobile";

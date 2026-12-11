@@ -14,7 +14,7 @@ const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;
 const AnalyticsSections = fn(1071).AnalyticsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   disclaimer: { marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_16 },
   title: null,
@@ -37,10 +37,10 @@ let result = size.fileFinishedImporting("modules/premium/native/gifting/PremiumG
 export default function PremiumGiftSuccessBody(giftCodeRecord) {
   giftCodeRecord = giftCodeRecord.giftCodeRecord;
   const tmp = closure_11();
-  const nativeGiftContext = giftCodeRecord(10428).useNativeGiftContext();
+  const nativeGiftContext = giftCodeRecord(10464).useNativeGiftContext();
   ({ giftStyle, premiumType, planInterval } = nativeGiftContext);
-  let obj = giftCodeRecord(10428);
-  const giftCodeURL = giftCodeRecord(5953).getGiftCodeURL(giftCodeRecord.code);
+  let obj = giftCodeRecord(10464);
+  const giftCodeURL = giftCodeRecord(5987).getGiftCodeURL(giftCodeRecord.code);
   if (null != giftCodeRecord.giftStyle) {
     giftStyle = giftCodeRecord.giftStyle;
   }
@@ -50,7 +50,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
     subscriptionPlanId = tmp2(2180).getPlanIdForPremiumType(premiumType, planInterval);
     const tmp2Result = tmp2(2180);
   }
-  let obj2 = giftCodeRecord(5953);
+  let obj2 = giftCodeRecord(5987);
   const tmp6 = giftCodeURL;
   const tierDisplayNameByPlanId = giftCodeURL(2180).getTierDisplayNameByPlanId(subscriptionPlanId);
   const obj4 = giftCodeURL(2180);
@@ -64,12 +64,12 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
     ClipboardUtils.copy(giftCodeURL);
     const result = ToastUtils.presentCopiedToClipboard();
   }, items);
-  obj3.children = closure_8(giftCodeURL(10528), { giftStyle });
+  obj3.children = closure_8(giftCodeURL(10564), { giftStyle });
   const items1 = [closure_8(View, obj3), , , ,];
   const obj6 = { style: tmp.title, variant: "heading-lg/semibold", children: null };
   const intl = tmp2(1113).intl;
   obj6.children = intl.string(giftCodeRecord(1113).t["/s1xR7"]);
-  items1[1] = closure_8(giftCodeRecord(5725).Text, obj6);
+  items1[1] = closure_8(giftCodeRecord(5759).Text, obj6);
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: null };
   const intl2 = tmp2(1113).intl;
   if (obj5.getInterval(subscriptionPlanId).intervalType === SubscriptionIntervalTypes.YEAR) {
@@ -79,16 +79,16 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   }
   const obj8 = { children: null };
   obj7.children = intl2.format(bUdTqI, { intervalCount: 1, name: tierDisplayNameByPlanId });
-  items1[2] = closure_8(giftCodeRecord(5725).Text, obj7);
+  items1[2] = closure_8(giftCodeRecord(5759).Text, obj7);
   const obj9 = { style: tmp.input, children: null };
   const obj10 = { style: tmp.inputLabel, variant: "heading-sm/semibold", children: null };
   const intl3 = tmp2(1113).intl;
   obj10.children = intl3.string(giftCodeRecord(1113).t["qS+yMo"]);
-  const items2 = [closure_8(giftCodeRecord(5725).Text, obj10)];
+  const items2 = [closure_8(giftCodeRecord(5759).Text, obj10)];
   obj5 = giftCodeURL(2180);
-  items2[1] = closure_8(giftCodeRecord(9116).InputButton, {
+  items2[1] = closure_8(giftCodeRecord(9152).InputButton, {
     text: giftCodeURL,
-    icon: tmp6(5935),
+    icon: tmp6(5969),
     iconPosition: "end",
     onPress: callback,
   });
@@ -97,7 +97,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   const obj12 = { style: tmp.disclaimer, variant: "body-xs/normal", children: null };
   const intl4 = tmp2(1113).intl;
   obj12.children = intl4.string(giftCodeRecord(1113).t.As9eLl);
-  items1[4] = closure_8(giftCodeRecord(5725).Text, obj12);
+  items1[4] = closure_8(giftCodeRecord(5759).Text, obj12);
   obj8.children = items1;
   return closure_10(closure_9, obj8);
 }

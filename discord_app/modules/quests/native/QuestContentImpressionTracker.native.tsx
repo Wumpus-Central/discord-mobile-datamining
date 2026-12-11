@@ -10,8 +10,8 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
   let obj = adContentIds2(504);
   const ref = noop.useRef(null);
   const tmp5 = visibilityRef;
-  let tmp6 = visibilityRef(5865)(tmp3);
-  const adContentImpressionTrackerProps = adContentIds2(9823).useAdContentImpressionTrackerProps(skipRemountKey);
+  let tmp6 = visibilityRef(5899)(tmp3);
+  const adContentImpressionTrackerProps = adContentIds2(9858).useAdContentImpressionTrackerProps(skipRemountKey);
   const adContentIds = adContentImpressionTrackerProps.adContentIds;
   const obj3 = {};
   let merged = Object.assign(skipRemountKey);
@@ -20,9 +20,9 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
   visibilityRef = obj3.visibilityRef;
   let overrideVisibility = obj3.overrideVisibility;
   const joined = adContentIds2.join("_");
-  const obj2 = adContentIds2(9823);
+  const obj2 = adContentIds2(9858);
   let items1 = [joined];
-  const tmp10 = _slicedToArray(adContentIds2(7587).useRecyclingState(false, items1), 2);
+  const tmp10 = _slicedToArray(adContentIds2(7621).useRecyclingState(false, items1), 2);
   dependencyMap = tmp11;
   let items2 = [adContentIds2, tmp10[1], visibilityRef];
   const effect = noop.useEffect(() => {
@@ -131,12 +131,12 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
   if (overrideVisibility == null) {
     overrideVisibility = tmp10[0];
   }
-  const obj4 = adContentIds2(7587);
+  const obj4 = adContentIds2(7621);
   const obj6 = {};
   const merged1 = Object.assign(skipRemountKey);
   const merged2 = Object.assign({
     visible: overrideVisibility,
-    visibleChanged: overrideVisibility !== tmp5(5865)(overrideVisibility),
+    visibleChanged: overrideVisibility !== tmp5(5899)(overrideVisibility),
   });
   obj6.focused = tmp3;
   obj6.focusedChanged = tmp3 !== tmp6;
@@ -151,15 +151,15 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
   obj7.key = key;
   obj7.adContentIds = adContentIds;
   if (tmp17) {
-    obj7.adCreativeType = tmp(6076).AdCreativeType.QUEST;
+    obj7.adCreativeType = tmp(6110).AdCreativeType.QUEST;
     let tmp19 = obj7;
   } else {
     obj7.adCreativeType = skipRemountKey.adCreativeType;
     tmp19 = obj7;
   }
-  return createElement(adContentIds2(14533).QuestContentImpressionTracker, tmp19);
+  return createElement(adContentIds2(14577).QuestContentImpressionTracker, tmp19);
 }
-let closure_6 = fn(14532).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
+let closure_6 = fn(14576).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
 const AppStates = fn(1071).AppStates;
 const createElement = fn(19).createElement;
 const jsx = fn(21).jsx;

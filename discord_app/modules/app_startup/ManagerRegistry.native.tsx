@@ -846,6 +846,8 @@ obj.PromotionsManager = {
     "BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS",
     "BILLING_REFERRAL_RESOLVE_SUCCESS",
     "VIRTUAL_CURRENCY_REDEEM_SUCCESS",
+    "BILLING_USER_OFFER_FETCH_SUCCESS",
+    "BILLING_USER_OFFER_TRIGGER_SUCCESS",
   ],
   inlineRequire() {
     return require("PromotionsManager").default;
@@ -1215,7 +1217,15 @@ obj.ContentInventoryManager = {
   neverLoadBeforeConnectionOpen: true,
 };
 obj.OrbsArcadeFetchManager = {
-  actions: ["POST_CONNECTION_OPEN", "USER_SETTINGS_PROTO_UPDATE", "ORBS_ARCADE_GAME_STATE_UPDATE", "LOGOUT"],
+  actions: [
+    "POST_CONNECTION_OPEN",
+    "USER_SETTINGS_PROTO_UPDATE",
+    "ORBS_ARCADE_GAME_STATE_UPDATE",
+    "ORBS_ARCADE_CLAIM_REWARDS_SUCCESS",
+    "ORBS_ARCADE_FETCH_GAMES_SUCCESS",
+    "ORBS_ARCADE_FETCH_GAMES_FAILURE",
+    "LOGOUT",
+  ],
   inlineRequire() {
     return require("OrbsArcadeFetchManager").default;
   },

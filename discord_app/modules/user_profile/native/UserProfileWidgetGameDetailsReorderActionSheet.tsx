@@ -3,6 +3,7 @@ import util from "../../../intl/index.native.tsx";
 import WidgetUtils from "../WidgetUtils.tsx";
 import useGameCoverLayoutDefault from "useGameCoverLayout.tsx";
 import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow.tsx";
+import useGameNameAndCoverImageDefault from "../../games/hooks/useGameNameAndCoverImage.tsx";
 import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard.tsx";
 import useReorderAutoScroll from "useReorderAutoScroll.tsx";
 import getSortableReorderIndices from "getSortableReorderIndices.tsx";
@@ -24,7 +25,7 @@ function CustomDragAndDropGameDetailsReorderActionSheet(widgetType) {
   const games = widgetType.games;
   const gameIds = widgetType.gameIds;
   let memo;
-  const animatedRef = widgetType(games[8]).useAnimatedRef();
+  const animatedRef = widgetType(games[10]).useAnimatedRef();
   items = [games];
   memo = memo.useMemo(
     () =>
@@ -57,19 +58,19 @@ function CustomDragAndDropGameDetailsReorderActionSheet(widgetType) {
     return obj.setGameOrderInWidget(widgetType, useReorderAutoScroll.moveItem(gameIds, index, clampResult));
   }, items2);
   let obj2 = { dismissAccessibilityLabel: null, returnFocusRef: null, scrollRef: null, children: null };
-  let obj = widgetType(games[8]);
-  const intl = widgetType(games[7]).intl;
-  obj2.dismissAccessibilityLabel = intl.string(widgetType(games[7]).t.rnh54p);
+  let obj = widgetType(games[10]);
+  const intl = widgetType(games[9]).intl;
+  obj2.dismissAccessibilityLabel = intl.string(widgetType(games[9]).t.rnh54p);
   obj2.returnFocusRef = widgetType.returnFocusRef;
   obj2.scrollRef = animatedRef;
   const obj3 = { ids: gameIds, gap: null, scrollRef: null, onMove: null, getMovedAnnouncement: null, renderItem: null };
-  const tmp5 = currentUserId(games[12]);
-  obj3.gap = currentUserId(games[14]).space.PX_16;
+  const tmp5 = currentUserId(games[13]);
+  obj3.gap = currentUserId(games[15]).space.PX_16;
   obj3.scrollRef = animatedRef;
   obj3.onMove = callback1;
   obj3.getMovedAnnouncement = getGameMovedAnnouncement;
   obj3.renderItem = callback;
-  obj2.children = jsx(currentUserId(games[13]), {
+  obj2.children = jsx(currentUserId(games[14]), {
     ids: gameIds,
     gap: null,
     scrollRef: null,
@@ -126,20 +127,13 @@ function ManaDragAndDropGameDetailsReorderActionSheet(widgetType) {
     onDragEnd: null,
     children: null,
   };
-  const intl = widgetType(games[7]).intl;
-  obj.dismissAccessibilityLabel = intl.string(widgetType(games[7]).t.rnh54p);
+  const intl = widgetType(games[9]).intl;
+  obj.dismissAccessibilityLabel = intl.string(widgetType(games[9]).t.rnh54p);
   obj.returnFocusRef = widgetType.returnFocusRef;
   obj.renderDragPreview = callback;
   obj.onDragEnd = callback1;
-  obj.children = games.map((game) => {
-    const obj = { id: game.gameId, children: <closure_8 userId={currentUserId} game={game} /> };
-    return jsx(
-      UserProfileWidgetDraggableCardDefault,
-      { id: game.gameId, children: <closure_8 userId={currentUserId} game={game} /> },
-      game.gameId,
-    );
-  });
-  return jsx(currentUserId(games[16]), {
+  obj.children = games.map((game) => <closure_9 key={game.gameId} userId={currentUserId} game={game} />);
+  return jsx(currentUserId(games[17]), {
     dismissAccessibilityLabel: null,
     returnFocusRef: null,
     renderDragPreview: null,
@@ -171,6 +165,19 @@ let closure_8 = noop.memo(function CompactGameWithDetails(arg0) {
     </View>
   );
 });
+let closure_9 = noop.memo(function DraggableGameCard(userId) {
+  const game = userId.game;
+  const obj = {
+    id: game.gameId,
+    accessibilityLabel: useGameNameAndCoverImageDefault(game.gameId).gameName,
+    children: <closure_8 userId={userId.userId} game={game} />,
+  };
+  return jsx(UserProfileWidgetDraggableCardDefault, {
+    id: game.gameId,
+    accessibilityLabel: useGameNameAndCoverImageDefault(game.gameId).gameName,
+    children: <closure_8 userId={userId.userId} game={game} />,
+  });
+});
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/user_profile/native/UserProfileWidgetGameDetailsReorderActionSheet.tsx",
@@ -181,13 +188,13 @@ export default function UserProfileWidgetGameDetailsReorderActionSheet(returnFoc
   importDefault = undefined;
   let games;
   items = [AuthenticationStore];
-  const currentUserId = widgetType(games[17]).useStateFromStores(items, () => id.getId());
+  const currentUserId = widgetType(games[18]).useStateFromStores(items, () => id.getId());
   const tmp2 = require("useUserProfileWidgets")(currentUserId);
   importDefault = tmp2;
   const items1 = [tmp2, widgetType];
   games = noop.useMemo(() => {
     const found = closure_1.find((type) => {
-      let isGameWidgetResult = widgetType(games[19]).isGameWidget(type);
+      let isGameWidgetResult = widgetType(games[20]).isGameWidget(type);
       if (isGameWidgetResult) {
         isGameWidgetResult = type.type === closure_1_0;
       }
@@ -202,9 +209,9 @@ export default function UserProfileWidgetGameDetailsReorderActionSheet(returnFoc
   }, items1);
   const items2 = [games];
   const gameIds = noop.useMemo(() => games.map((gameId) => gameId.gameId), items2);
-  let obj = widgetType(games[17]);
+  let obj = widgetType(games[18]);
   return jsx(
-    widgetType(games[20]).useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetGameDetailsReorderActionSheet")
+    widgetType(games[21]).useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetGameDetailsReorderActionSheet")
       ? ManaDragAndDropGameDetailsReorderActionSheet
       : CustomDragAndDropGameDetailsReorderActionSheet,
     { widgetType, returnFocusRef: returnFocusRef.returnFocusRef, currentUserId, games, gameIds },

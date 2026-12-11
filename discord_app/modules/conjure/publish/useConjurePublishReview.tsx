@@ -19,9 +19,9 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(18992);
+const useConjureViewPlacementDefault = tmp(19038);
 require = fn;
-const isProjectOwner = fn(5387).isProjectOwner;
+const isProjectOwner = fn(5421).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
 const size = fn(2);
@@ -214,8 +214,8 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(18991).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(18991);
+    result = tmp4(19037).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(19037);
   }
   UserStore = result;
   closure_10 = tmp18;
@@ -300,8 +300,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(18980).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
-    const tmp4Result15 = tmp4(18980);
+    length = tmp4(19026).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(19026);
   }
   let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp30 = null;

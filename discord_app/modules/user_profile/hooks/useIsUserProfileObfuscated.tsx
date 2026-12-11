@@ -4,59 +4,65 @@ import UserProfileStore from "../UserProfileStore.tsx";
 const require = globalThis.__r;
 
 const require = fn;
-const size = fn(2);
-const result = size.fileFinishedImporting("modules/user_profile/hooks/useIsUserProfileObfuscated.tsx");
-
-export default function useIsUserProfileObfuscated(flags) {
-  _require = flags;
-  items = [UserProfileStore];
-  const stateFromStores = require("initialize").useStateFromStores(items, () => UserProfileStore.getUserProfile(id.id));
+function getIsUserProfileObfuscated(user, userProfile) {
   let bio;
-  if (stateFromStores != null) {
-    bio = stateFromStores.bio;
+  if (userProfile != null) {
+    bio = userProfile.bio;
   }
-  let tmp3 = "" === bio;
-  if (tmp3) {
+  let tmp2 = "" === bio;
+  if (tmp2) {
     let pronouns;
-    if (stateFromStores != null) {
-      pronouns = stateFromStores.pronouns;
+    if (userProfile != null) {
+      pronouns = userProfile.pronouns;
     }
-    tmp3 = "" === pronouns;
+    tmp2 = "" === pronouns;
   }
-  if (tmp3) {
+  if (tmp2) {
     let banner;
-    if (stateFromStores != null) {
-      banner = stateFromStores.banner;
+    if (userProfile != null) {
+      banner = userProfile.banner;
     }
-    tmp3 = undefined === banner;
+    tmp2 = undefined === banner;
   }
-  if (tmp3) {
+  if (tmp2) {
     let accentColor;
-    if (stateFromStores != null) {
-      accentColor = stateFromStores.accentColor;
+    if (userProfile != null) {
+      accentColor = userProfile.accentColor;
     }
-    tmp3 = undefined === accentColor;
+    tmp2 = undefined === accentColor;
   }
-  if (tmp3) {
-    tmp3 = flags.flags === flags.publicFlags;
+  if (tmp2) {
+    tmp2 = user.flags === user.publicFlags;
   }
-  if (tmp3) {
+  if (tmp2) {
     let badges;
-    if (stateFromStores != null) {
-      badges = stateFromStores.badges;
+    if (userProfile != null) {
+      badges = userProfile.badges;
     }
     let tmp8 = null == badges;
     if (!tmp8) {
       let length;
-      if (stateFromStores != null) {
-        const badges1 = stateFromStores.badges;
+      if (userProfile != null) {
+        const badges1 = userProfile.badges;
         if (badges1 != null) {
           length = badges1.length;
         }
       }
       tmp8 = 0 === length;
     }
-    tmp3 = tmp8;
+    tmp2 = tmp8;
   }
-  return tmp3;
+  return tmp2;
 }
+const size = fn(2);
+const result = size.fileFinishedImporting("modules/user_profile/hooks/useIsUserProfileObfuscated.tsx");
+
+export default function useIsUserProfileObfuscated(user) {
+  _require = user;
+  items = [UserProfileStore];
+  return getIsUserProfileObfuscated(
+    user,
+    require("initialize").useStateFromStores(items, () => UserProfileStore.getUserProfile(user.id)),
+  );
+}
+export { getIsUserProfileObfuscated };

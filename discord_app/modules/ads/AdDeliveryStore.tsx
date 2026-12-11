@@ -74,6 +74,7 @@ let closure_13 = null;
 let c14 = false;
 let map2 = new Map();
 let set = new Set();
+let items = [fn(6109).AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA, fn(6109).AdPlacement.MOBILE_HOME_DOCK_AREA];
 const Store = initializeDefault.Store;
 class AdDeliveryStore extends Store {}
 const prototype = AdDeliveryStore.prototype;
@@ -267,6 +268,19 @@ const adDeliveryStore = new AdDeliveryStore(DispatcherDefault, {
     }
     const result = map.set(placement, items);
     map1 = map;
+  },
+  QUEST_PREVIEW_UPDATE: function handleQuestPreviewUpdate() {
+    let flag = false;
+    map = new Map(map1);
+    for (const item10014 of items) {
+      if (map.delete(item10014)) {
+        flag = true;
+      }
+      continue;
+    }
+    if (!flag) {
+      return false;
+    }
   },
   QUESTS_FETCH_QUEST_HOME_HERO_BEGIN: function handleFetchQuestHomeHeroBegin(placement) {
     c14 = true;

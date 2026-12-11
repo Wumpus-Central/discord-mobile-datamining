@@ -10,7 +10,7 @@ import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
 import GuildStore from "../../stores/GuildStore.tsx";
 
 require = fn;
-const InviteTypes = fn(5836).InviteTypes;
+const InviteTypes = fn(5870).InviteTypes;
 const Constants = fn(1071);
 ({
   Endpoints: closure_6,

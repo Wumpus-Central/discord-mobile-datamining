@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/ShieldUserIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod8642 from "../../../../../../../_runtime/metro/08642__.js";
+import _mod8678 from "../../../../../../../_runtime/metro/08678__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -17,7 +17,7 @@ export function ShieldUserIcon(tmp2Result) {
   const merged = Object.assign(tmp2Result, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
   return jsx(BaseIconImage.BaseIconImage, {
-    source: _mod8642,
+    source: _mod8678,
     color: INTERACTIVE_ICON_DEFAULT,
     style: tmp2Result.style,
   });

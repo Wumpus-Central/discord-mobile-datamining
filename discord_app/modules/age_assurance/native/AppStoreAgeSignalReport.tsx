@@ -359,8 +359,8 @@ function startAgeSignalReport(isColdLaunch, connection) {
   if (tmp) {
     let result = require("AppStoreAgeSignalSupport").isAppStoreAgeSignalSupported();
     if (result) {
-      result = tmp2(5864).shouldCollectAppStoreSignal();
-      const tmp2Result = tmp2(5864);
+      result = tmp2(5898).shouldCollectAppStoreSignal();
+      const tmp2Result = tmp2(5898);
     }
     tmp = result;
     const obj = require("AppStoreAgeSignalSupport");

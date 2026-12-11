@@ -29,19 +29,37 @@ const metroImportDefault = {
   order_signing_reopen_next_action: "OrderSigningReopenNextAction",
   subscription_plans_fetch: "SubscriptionPlansFetch",
 };
+let obj = { STRIPE_ERROR_TYPES: null, STRIPE_ERROR_CODES: null };
+let tmp2 = new LoggerDefault("ClientBillingError");
+obj.STRIPE_ERROR_TYPES = new Set(["card_error", "api_connection_error", "validation_error"]);
 const set = new Set(["card_error", "api_connection_error", "validation_error"]);
-const set1 = new Set(["setup_intent_authentication_failure", "payment_intent_authentication_failure"]);
-const set2 = new Set(["email_invalid", "tax_id_invalid"]);
+obj.STRIPE_ERROR_CODES = new Set([
+  "email_invalid",
+  "tax_id_invalid",
+  "invalid_owner_name",
+  "consumer_session_credentials_invalid",
+  "consumer_session_expired",
+  "rate_limit_exceeded",
+  "payment_intent_payment_attempt_failed",
+  "payment_method_provider_decline",
+  "setup_intent_authentication_failure",
+  "payment_intent_authentication_failure",
+]);
 let items = [
   BillingErrorDefault.Fields.CARD_NUMBER,
   BillingErrorDefault.Fields.CARD_CVC,
   BillingErrorDefault.Fields.CARD_EXPIRATION_DATE,
 ];
-const set3 = new Set(items);
-let closure_12 = ["google_pay.", "apple_pay."];
-const set4 = new Set(["BraintreeError", "AdyenCheckoutError"]);
-const re14 = /Failed to fetch|NetworkError|Load failed|Failed to load Stripe\.js/;
-const set5 = new Set(["PAYPAL_TOKENIZATION_REQUEST_ACTIVE"]);
+const set2 = new Set(items);
+let closure_10 = ["google_pay.", "apple_pay."];
+const set3 = new Set(["BraintreeError", "AdyenCheckoutError"]);
+const re12 = /Failed to fetch|NetworkError|Load failed|Failed to load Stripe\.js/;
+const set4 = new Set([
+  "PAYPAL_TOKENIZATION_REQUEST_ACTIVE",
+  "VENMO_TOKENIZATION_REQUEST_ACTIVE",
+  "PAYPAL_POPUP_OPEN_FAILED",
+  "CLIENT_GATEWAY_NETWORK",
+]);
 let items1 = [/authentication/gi, "verification"];
 const items2 = [items1, , ,];
 const items3 = [/authoriz/gi, "approv"];
@@ -134,109 +152,124 @@ ClientBillingError["classify"] = function classify(error) {
     } else if (error instanceof HTTPUtils.HTTPResponseError) {
       const obj4 = { shape: "http_error", error };
       return obj4;
-    } else if (typeof error === "string") {
-      const obj5 = { shape: "string", error };
-      return obj5;
     } else {
-      let tmp4 = null;
+      let tmp4 = typeof error === "object";
       if (typeof error === "object") {
-        tmp4 = null;
-        if (null !== error) {
-          let code = error.code;
-          let tmp3 = null;
-          if (typeof code === "string") {
-            tmp3 = code;
-          }
-          tmp4 = tmp3;
-        }
+        tmp4 = null !== error;
       }
-      code = tmp4;
-      if (null != tmp4) {
-        if (closure_12.some((item) => code.startsWith(item))) {
-          const obj6 = { shape: "stripe_wallet_exception", error };
-          let obj9 = obj6;
-        }
-        return obj9;
+      if (tmp4) {
+        tmp4 = "body" in error && typeof error.status === "number";
+        const tmp5 = "body" in error && typeof error.status === "number";
       }
-      if (null != tmp4) {
-        const _Error2 = Error;
-        let tmp11 = error instanceof Error;
-        if (!tmp11) {
-          let tmp6 = null;
-          if (typeof error === "object") {
-            tmp6 = null;
-            if (null !== error) {
-              const name = error.name;
-              let tmp7 = null;
-              if (typeof name === "string") {
-                tmp7 = name;
-              }
-              tmp6 = tmp7;
+      if (tmp4) {
+        const obj5 = { shape: "billing_error", error: null };
+        const tmp26 = new BillingErrorDefault(error);
+        obj5.error = tmp26;
+        return obj5;
+      } else if (typeof error === "string") {
+        const obj6 = { shape: "string", error };
+        return obj6;
+      } else {
+        let tmp7 = null;
+        if (typeof error === "object") {
+          tmp7 = null;
+          if (null !== error) {
+            let code = error.code;
+            let tmp6 = null;
+            if (typeof code === "string") {
+              tmp6 = code;
             }
+            tmp7 = tmp6;
           }
-          let tmp8 = null != tmp6;
-          if (tmp8) {
+        }
+        code = tmp7;
+        if (null != tmp7) {
+          if (closure_10.some((item) => code.startsWith(item))) {
+            const obj7 = { shape: "stripe_wallet_exception", error };
+            let obj10 = obj7;
+          }
+          return obj10;
+        }
+        if (null != tmp7) {
+          const _Error2 = Error;
+          let tmp14 = error instanceof Error;
+          if (!tmp14) {
             let tmp9 = null;
             if (typeof error === "object") {
               tmp9 = null;
               if (null !== error) {
-                const message = error.message;
+                const name = error.name;
                 let tmp10 = null;
-                if (typeof message === "string") {
-                  tmp10 = message;
+                if (typeof name === "string") {
+                  tmp10 = name;
                 }
                 tmp9 = tmp10;
               }
             }
-            tmp8 = null != tmp9;
-          }
-          tmp11 = tmp8;
-        }
-        if (tmp11) {
-          if (set4.has(error.name)) {
-            const obj7 = { shape: "gateway_sdk_error", error };
-            obj9 = obj7;
-          }
-        }
-      }
-      const _Error = Error;
-      let tmp14 = error instanceof Error;
-      if (!tmp14) {
-        let tmp15 = null;
-        if (typeof error === "object") {
-          tmp15 = null;
-          if (null !== error) {
-            const name2 = error.name;
-            let tmp16 = null;
-            if (typeof name2 === "string") {
-              tmp16 = name2;
+            let tmp11 = null != tmp9;
+            if (tmp11) {
+              let tmp12 = null;
+              if (typeof error === "object") {
+                tmp12 = null;
+                if (null !== error) {
+                  const message = error.message;
+                  let tmp13 = null;
+                  if (typeof message === "string") {
+                    tmp13 = message;
+                  }
+                  tmp12 = tmp13;
+                }
+              }
+              tmp11 = null != tmp12;
             }
-            tmp15 = tmp16;
+            tmp14 = tmp11;
+          }
+          if (tmp14) {
+            if (set3.has(error.name)) {
+              const obj8 = { shape: "gateway_sdk_error", error };
+              obj10 = obj8;
+            }
           }
         }
-        let tmp17 = null != tmp15;
-        if (tmp17) {
+        const _Error = Error;
+        let tmp17 = error instanceof Error;
+        if (!tmp17) {
           let tmp18 = null;
           if (typeof error === "object") {
             tmp18 = null;
             if (null !== error) {
-              const message2 = error.message;
+              const name2 = error.name;
               let tmp19 = null;
-              if (typeof message2 === "string") {
-                tmp19 = message2;
+              if (typeof name2 === "string") {
+                tmp19 = name2;
               }
               tmp18 = tmp19;
             }
           }
-          tmp17 = null != tmp18;
+          let tmp20 = null != tmp18;
+          if (tmp20) {
+            let tmp21 = null;
+            if (typeof error === "object") {
+              tmp21 = null;
+              if (null !== error) {
+                const message2 = error.message;
+                let tmp22 = null;
+                if (typeof message2 === "string") {
+                  tmp22 = message2;
+                }
+                tmp21 = tmp22;
+              }
+            }
+            tmp20 = null != tmp21;
+          }
+          tmp17 = tmp20;
         }
-        tmp14 = tmp17;
-      }
-      if (tmp14) {
-        const obj8 = { shape: "error", error };
-        obj9 = obj8;
-      } else {
-        obj9 = { shape: "unknown", error };
+        if (tmp17) {
+          const obj9 = { shape: "error", error };
+          obj10 = obj9;
+        } else {
+          obj10 = { shape: "unknown", error };
+        }
       }
     }
     obj = BillingUtils;
@@ -386,39 +419,42 @@ prototype["getShouldReport"] = function getShouldReport() {
     const shape = classification.shape;
     if ("billing_error" === shape) {
       const error = classification.error;
-      let tmp17 = error.code !== BillingErrorDefault.ErrorCodes.INVALID_PAYMENT_SOURCE;
-      if (tmp17) {
+      let tmp15 = error.code !== BillingErrorDefault.ErrorCodes.INVALID_PAYMENT_SOURCE;
+      if (tmp15) {
         const billingErrorFieldNames = ClientBillingError.getBillingErrorFieldNames(error);
         let someResult = billingErrorFieldNames.some((item) => !set.has(item));
         if (!someResult) {
           someResult = !BillingUtils.isExpectedHttpClientError(error);
         }
-        tmp17 = someResult;
+        tmp15 = someResult;
       }
-      return tmp17;
+      return tmp15;
     } else if ("stripe_error" === shape) {
       let str7 = classification.error;
-      const hasItem = set.has(str7.type);
+      const STRIPE_ERROR_TYPES = ClientBillingError.STRIPE_ERROR_TYPES;
+      const hasItem = STRIPE_ERROR_TYPES.has(str7.type);
       let tmp7 = !hasItem;
       if (!hasItem) {
         let tmp8 = "invalid_request_error" !== str7.type;
         if (!tmp8) {
           let tmp10 = null == str7.code;
           if (!tmp10) {
-            tmp10 = !set2.has(str7.code);
+            const STRIPE_ERROR_CODES = ClientBillingError.STRIPE_ERROR_CODES;
+            tmp10 = !STRIPE_ERROR_CODES.has(str7.code);
           }
           if (!tmp10) {
             tmp8 = tmp10;
           } else {
             if ("setup_intent_unexpected_state" !== str7.code) {
-              if (null != str7.code) {
-                let tmp12 = !set1.has(str7.code);
-              } else {
-                tmp12 = !self.isStripeWalletSelected();
+              if ("payment_intent_unexpected_state" === str7.code) {
+                if (null != str7.payment_intent) {
+                  let tmp11 = "canceled" !== str7.payment_intent.status;
+                }
               }
+              tmp11 = null != str7.code || !self.isStripeWalletSelected();
             }
             str7 = "canceled";
-            tmp12 = "canceled" !== str7.setup_intent.status;
+            tmp11 = "canceled" !== str7.setup_intent.status;
           }
         }
         tmp7 = tmp8;
@@ -429,9 +465,9 @@ prototype["getShouldReport"] = function getShouldReport() {
     } else if ("stripe_wallet_exception" === shape) {
       return false;
     } else if ("error" === shape) {
-      return !re14.test(classification.error.message);
+      return !re12.test(classification.error.message);
     } else if ("gateway_sdk_error" === shape) {
-      return !set5.has(classification.error.code);
+      return !set4.has(classification.error.code);
     } else {
       return true;
     }
@@ -503,7 +539,7 @@ prototype["getErrorTags"] = function getErrorTags() {
     const obj6 = { gateway_error_name: classification.error.name, gateway_error_code: classification.error.code };
     return obj6;
   } else if ("error" === shape) {
-    const obj = { error_name: classification.error.name };
+    obj = { error_name: classification.error.name };
     return obj;
   } else {
     return {};
@@ -513,7 +549,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
   const classification = this.classification;
   const shape = classification.shape;
   if ("billing_error" === shape) {
-    const obj = { raw_error: null };
+    obj = { raw_error: null };
     const obj2 = { code: null, status: null, message: null, fields: null };
     ({ code: obj14.code, status: obj14.status, message: obj14.message } = classification.error);
     obj2.fields = ClientBillingError.getBillingErrorFieldNames(classification.error);
@@ -546,7 +582,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
             items1[1] = arr.map((item) => {
               let reduced = item;
               if (typeof item === "string") {
-                reduced = closure_1_16.reduce((acc, item) => {
+                reduced = closure_1_14.reduce((acc, item) => {
                   [tmp] = item;
                   return acc.replace(tmp, (str) => {
                     if (str === str.toUpperCase()) {
@@ -616,7 +652,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
             items1[1] = arr.map((item) => {
               let reduced = item;
               if (typeof item === "string") {
-                reduced = closure_1_16.reduce((acc, item) => {
+                reduced = closure_1_14.reduce((acc, item) => {
                   [tmp] = item;
                   return acc.replace(tmp, (str) => {
                     if (str === str.toUpperCase()) {
@@ -672,7 +708,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
             items1[1] = arr.map((item) => {
               let reduced = item;
               if (typeof item === "string") {
-                reduced = closure_1_16.reduce((acc, item) => {
+                reduced = closure_1_14.reduce((acc, item) => {
                   [tmp] = item;
                   return acc.replace(tmp, (str) => {
                     if (str === str.toUpperCase()) {
@@ -728,7 +764,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
             items1[1] = arr.map((item) => {
               let reduced = item;
               if (typeof item === "string") {
-                reduced = closure_1_16.reduce((acc, item) => {
+                reduced = closure_1_14.reduce((acc, item) => {
                   [tmp] = item;
                   return acc.replace(tmp, (str) => {
                     if (str === str.toUpperCase()) {
@@ -784,7 +820,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
             items1[1] = arr.map((item) => {
               let reduced = item;
               if (typeof item === "string") {
-                reduced = closure_1_16.reduce((acc, item) => {
+                reduced = closure_1_14.reduce((acc, item) => {
                   [tmp] = item;
                   return acc.replace(tmp, (str) => {
                     if (str === str.toUpperCase()) {
@@ -840,7 +876,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
             items1[1] = arr.map((item) => {
               let reduced = item;
               if (typeof item === "string") {
-                reduced = closure_1_16.reduce((acc, item) => {
+                reduced = closure_1_14.reduce((acc, item) => {
                   [tmp] = item;
                   return acc.replace(tmp, (str) => {
                     if (str === str.toUpperCase()) {
@@ -914,7 +950,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
               items1[1] = arr.map((item) => {
                 let reduced = item;
                 if (typeof item === "string") {
-                  reduced = closure_1_16.reduce((acc, item) => {
+                  reduced = closure_1_14.reduce((acc, item) => {
                     [tmp] = item;
                     return acc.replace(tmp, (str) => {
                       if (str === str.toUpperCase()) {
@@ -944,7 +980,7 @@ prototype["getRawErrorExtra"] = function getRawErrorExtra() {
   }
 };
 prototype["getUserFacingApiError"] = function getUserFacingApiError() {
-  let obj = arg0;
+  obj = arg0;
   if (arg0 === undefined) {
     obj = {};
   }
@@ -986,7 +1022,7 @@ prototype["getUserFacingMessage"] = function getUserFacingMessage() {
 prototype["getSentryOptions"] = function getSentryOptions(arg0) {
   const self = this;
   ({ site, selectedElementType, tags, extra } = this.source);
-  const obj = { source: site, error_shape: this.classification.shape, error_key: this.key };
+  obj = { source: site, error_shape: this.classification.shape, error_key: this.key };
   const merged = Object.assign(this.getErrorTags());
   let tmp2 = null;
   if (null != selectedElementType) {

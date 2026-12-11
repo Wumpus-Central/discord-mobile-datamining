@@ -8,6 +8,8 @@ export const CallTransferCommandTypes = {
   WATCHED_STREAM_STATE: "WATCHED_STREAM_STATE",
   DEVICE_INFO_QUERY: "DEVICE_INFO_QUERY",
   DEVICE_INFO_STATE: "DEVICE_INFO_STATE",
+  VOICE_STATE_UPDATE: "VOICE_STATE_UPDATE",
+  DISCONNECT: "DISCONNECT",
 };
 export const TRANSFER_DEVICE_FORM_FACTORS = ["phone", "tablet", "laptop", "desktop", "browser"];
 export const TRANSFER_DEVICE_PLATFORMS = ["ios", "android", "mac", "windows", "linux", "web", "other"];

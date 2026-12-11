@@ -1,7 +1,7 @@
 // discord_app/utils/web/KeyboardUtils.tsx
 import GlobalUtils from "../GlobalUtils.tsx";
 import PlatformUtils2 from "../PlatformUtils.tsx";
-import keyCodeDefault from "../../../_runtime/16000_keyCode.js";
+import keyCodeDefault from "../../../_runtime/16042_keyCode.js";
 import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 import apply_mod from "../../../_runtime/00012_apply.js";
@@ -191,7 +191,7 @@ function toPrettyKey(str) {
   }
   return str;
 }
-const KeyboardConstants = fn(9735);
+const KeyboardConstants = fn(9770);
 ({ KeyboardDeviceTypes: hasOwnProperty, LinuxKeyToCode } = KeyboardConstants);
 const MacosKeyToCode = KeyboardConstants.MacosKeyToCode;
 const WindowsKeyToCode = KeyboardConstants.WindowsKeyToCode;
@@ -525,7 +525,7 @@ export function toCombo(shortcut) {
     const parts = shortcut
       .replace(/numpad plus/i, "")
       .replace(/NUMPAD \+/i, "numpad plus")
-      .replace(/mod/i, KEYBOARD_KEY(16002).modKey)
+      .replace(/mod/i, KEYBOARD_KEY(16044).modKey)
       .split("+");
     const mapped = parts.map((item) => item.trim().replace("plus", "+"));
     return mapped.reduce((arr, item) => {
@@ -565,6 +565,44 @@ export function toCombo(shortcut) {
       tmpResult = tmp(1381);
     }
     obj = KEYBOARD_KEY(1381);
+  }
+}
+export function normalizeModifierDeviceTypes(arr) {
+  if (Array.isArray(arr)) {
+    let num3 = 0;
+    let tmp2 = null;
+    let tmp3 = null;
+    if (0 < arr.length) {
+      do {
+        let tmp4 = arr[num3];
+        let _Array = Array;
+        let isArray = Array.isArray(tmp4);
+        if (isArray) {
+          isArray = tmp4[0] === constants.KEYBOARD_MODIFIER_KEY;
+        }
+        let tmp9 = tmp2;
+        if (isArray) {
+          let substr = tmp2;
+          if (tmp2 == null) {
+            substr = arr.slice();
+          }
+          items = [];
+          let arraySpreadResult = HermesBuiltin.arraySpread(tmp4, 0);
+          substr[num3] = items;
+          substr[num3][0] = constants.KEYBOARD_KEY;
+          tmp9 = substr;
+        }
+        num3 = num3 + 1;
+        tmp2 = tmp9;
+        tmp3 = tmp9;
+      } while (num3 < arr.length);
+    }
+    if (tmp3 == null) {
+      tmp3 = arr;
+    }
+    return tmp3;
+  } else {
+    return arr;
   }
 }
 export { toKeyNames };

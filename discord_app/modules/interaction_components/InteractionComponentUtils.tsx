@@ -386,7 +386,7 @@ function transformComponent(type) {
       const obj73 = {
         type: tmp(2123).ComponentType.THUMBNAIL,
         id: type.id,
-        media: tmp(6143).toUnfurledMediaItem(type.media),
+        media: tmp(6177).toUnfurledMediaItem(type.media),
         description: null,
         spoiler: null,
         size: null,
@@ -410,7 +410,7 @@ function transformComponent(type) {
       const obj75 = {
         type: tmp(2123).ComponentType.FILE,
         id: type.id,
-        file: tmp(6143).toUnfurledMediaItem(type.file),
+        file: tmp(6177).toUnfurledMediaItem(type.file),
         name: null,
         size: null,
         spoiler: null,
@@ -497,13 +497,13 @@ function transformComponent(type) {
       if (CheckpointVersions.V2025 === version) {
         const obj81 = { type: null, id: null, checkpointData: null };
         ({ type: obj13.type, id: obj13.id } = type);
-        obj81.checkpointData = tmp(6145).transformCheckpoint2025CardComponent(checkpoint_data);
+        obj81.checkpointData = tmp(6179).transformCheckpoint2025CardComponent(checkpoint_data);
         let tmp28 = obj81;
-        const tmpResult5 = tmp(6145);
+        const tmpResult5 = tmp(6179);
       } else {
         tmp28 = null;
         if (tmp26.V2026 === version) {
-          const result = tmp(6158).transformCheckpoint2026CardComponent(checkpoint_data);
+          const result = tmp(6192).transformCheckpoint2026CardComponent(checkpoint_data);
           let tmp29 = null;
           if (null != result) {
             const obj82 = { type: null, id: null, checkpointData: null };
@@ -512,7 +512,7 @@ function transformComponent(type) {
             tmp29 = obj82;
           }
           tmp28 = tmp29;
-          const tmpResult6 = tmp(6158);
+          const tmpResult6 = tmp(6192);
         }
       }
       return tmp28;

@@ -60,7 +60,7 @@ const Constants = fn(1071);
 ({ BITRATE_DEFAULT: hasOwnProperty, ChannelTypes } = Constants);
 const BasicPermissions = Constants.BasicPermissions;
 ({ ChannelTypesSets: closure_8, Permissions } = Constants);
-const ChannelFlags = fn(5060).ChannelFlags;
+const ChannelFlags = fn(5094).ChannelFlags;
 let items = [, , , , , , , , , ,];
 ({
   GUILD_TEXT: arr[0],
@@ -870,20 +870,20 @@ UnknownChannelRecord["fromServer"] = function fromServer(application_id, arg1) {
     rawRecipients: true,
     recipients: true,
     recipientFlags: true,
-    rtcRegion: "audio",
+    rtcRegion: "M2 1H4V2H5V3H6V4H10V3H11V2H12V1H14V6H15V13H14V14H13V15H3V14H2V13H1V6H2V1Z",
     safetyWarnings: null,
-    blockedUserWarningDismissed: null,
-    template: null,
+    blockedUserWarningDismissed: 64,
+    template: 64,
     themeColor: null,
-    threadMetadata: null,
-    topic_: null,
+    threadMetadata: 2,
+    topic_: "transparent",
     totalMessageSent: null,
     type: null,
-    userLimit_: null,
-    version: null,
+    userLimit_: "Configuration",
+    version: false,
     videoQualityMode: null,
-    linkedLobby: null,
-    hdStreamingUntil: null,
+    linkedLobby: "VISA_CHECKOUT_NOT_ENABLED",
+    hdStreamingUntil: "Visa Checkout is not enabled for this merchant.",
     hdStreamingBuyerId: null,
     voiceHangout: null,
   };
@@ -1042,7 +1042,7 @@ UnknownChannelRecord["fromServer"] = function fromServer(application_id, arg1) {
       hd_streaming_buyer_id: obj.hdStreamingBuyerId,
       voice_hangout: obj.voiceHangout,
     } = application_id);
-    return obj7(5065).dangerouslyCast(obj, UnknownChannelRecord);
+    return obj7(5099).dangerouslyCast(obj, UnknownChannelRecord);
   } else {
     const available_tags = application_id.available_tags;
     if (null == available_tags) {
@@ -1199,7 +1199,7 @@ GuildVocalChannelRecord["fromServer"] = function fromServer(application_id, arg1
   if (tmp7 == null) {
     tmp7 = UnknownChannelRecord;
   }
-  return obj6(5065).dangerouslyCast(obj, tmp7);
+  return obj6(5099).dangerouslyCast(obj, tmp7);
 };
 class GuildTextualChannelRecord extends ChannelRecordBase {
   constructor(arg0) {
@@ -1331,7 +1331,7 @@ GuildTextualChannelRecord["fromServer"] = function fromServer(application_id, ar
   if (tmp7 == null) {
     tmp7 = UnknownChannelRecord;
   }
-  return obj6(5065).dangerouslyCast(obj, tmp7);
+  return obj6(5099).dangerouslyCast(obj, tmp7);
 };
 class GuildAnnouncementChannelRecord extends GuildTextualChannelRecord {}
 class GuildCategoryChannelRecord extends GuildTextualChannelRecord {}
@@ -1506,7 +1506,7 @@ ForumChannelRecord["fromServer"] = function fromServer(available_tags, arg1) {
     }
     obj.type = GUILD_TEXT;
     obj.version = available_tags.version;
-    return obj8(5065).dangerouslyCast(obj, ForumChannelRecord);
+    return obj8(5099).dangerouslyCast(obj, ForumChannelRecord);
   }
 };
 class IdAsNumberCache {

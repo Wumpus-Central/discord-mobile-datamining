@@ -11,3 +11,6 @@ export function isImage(type) {
 export function isRive(merged) {
   return "rive" === merged.type;
 }
+export function isAnimatedAsset(graphic) {
+  return "animated-asset" === graphic.type;
+}

@@ -1,6 +1,6 @@
 // discord_app/modules/voice_panel/native/controls/buttons/SoundboardButtonCoachmark.tsx
 import util from "../../../../../intl/index.native.tsx";
-import _modDef13477 from "../../../../../../_runtime/metro/13477__.js";
+import _modDef13520 from "../../../../../../_runtime/metro/13520__.js";
 import soundboard_SoundboardActionCreators from "../../../../soundboard/native/SoundboardActionCreators.tsx";
 import SpeakerSpotIllustration from "../../../../../design/components/mana-assets/native/generated/SpeakerSpotIllustration.native.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
@@ -14,9 +14,9 @@ function SoundboardButtonCoachmarkImage() {
   );
 }
 const View = fn(17).View;
-const ContentDismissActionType = fn(5050).ContentDismissActionType;
+const ContentDismissActionType = fn(5084).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "center", justifyContent: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/SoundboardButtonCoachmark.tsx");
@@ -59,7 +59,7 @@ export default function SoundboardButtonCoachmark(isVisible) {
     obj.onDismiss = function onDismiss() {
       return markAsDismissed(constants.DISMISS);
     };
-    obj.buttonIcon = _modDef13477;
+    obj.buttonIcon = _modDef13520;
     const intl3 = util.intl;
     obj.buttonLabel = intl3.string(util.t["6EJvHt"]);
     obj.onButtonPress = onButtonPress;

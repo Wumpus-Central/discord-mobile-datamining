@@ -5,7 +5,7 @@ import GuildStore from "../../../../stores/GuildStore.tsx";
 import ConjureProjectStore from "../../projects/ConjureProjectStore.tsx";
 
 const require = fn;
-const isProjectOwner = fn(5387).isProjectOwner;
+const isProjectOwner = fn(5421).isProjectOwner;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_share/native/ConjureProjectServer.tsx");
@@ -20,9 +20,9 @@ export default function ConjureProjectServer(projectId) {
     items1,
   );
   const obj = projectId(504);
-  const result = projectId(5389).conjureServerProjectGuildId(stateFromStores);
+  const result = projectId(5423).conjureServerProjectGuildId(stateFromStores);
   dependencyMap = result;
-  const obj2 = projectId(5389);
+  const obj2 = projectId(5423);
   const items2 = [GuildStore];
   const items3 = [result];
   const stateFromStores1 = projectId(504).useStateFromStores(
@@ -45,23 +45,23 @@ export default function ConjureProjectServer(projectId) {
       if ("guild" === stateFromStores.install_scope) {
         const obj4 = { title: null, description: null, hasIcons: false, children: null };
         const intl3 = tmp(1113).intl;
-        obj4.title = intl3.string(stateFromStores(4345).n431L5);
+        obj4.title = intl3.string(stateFromStores(4379).n431L5);
         const intl4 = tmp(1113).intl;
         let stringResult = stateFromStores1;
         if (stateFromStores1 == null) {
           const intl = tmp(1113).intl;
-          stringResult = intl.string(tmp10(4345)["6bhivN"]);
+          stringResult = intl.string(tmp10(4379)["6bhivN"]);
         }
         const obj5 = { server: stringResult };
-        obj4.description = intl4.formatToPlainString(stateFromStores(4345)["KWBh/Q"], obj5);
+        obj4.description = intl4.formatToPlainString(stateFromStores(4379)["KWBh/Q"], obj5);
         const obj6 = { label: null, variant: "danger", onPress: null };
         const intl2 = tmp(1113).intl;
-        obj6.label = intl2.string(stateFromStores(4345).mS61Dm);
+        obj6.label = intl2.string(stateFromStores(4379).mS61Dm);
         obj6.onPress = function onPress() {
           return openConjureUnpublishUserAppAlertDefault(stateFromStores);
         };
-        obj4.children = jsx(tmp(6817).TableRow, { label: null, variant: "danger", onPress: null });
-        tmp9Result = jsx(tmp(6908).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
+        obj4.children = jsx(tmp(6851).TableRow, { label: null, variant: "danger", onPress: null });
+        tmp9Result = jsx(tmp(6942).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
       }
     }
   }

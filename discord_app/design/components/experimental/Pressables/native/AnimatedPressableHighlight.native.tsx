@@ -8,7 +8,7 @@ import 01659__ from "../../../../../../_runtime/metro/01659__.js";
 require = fn;
 const Pressable = fn(17).Pressable;
 const jsx = fn(21).jsx;
-let closure_6 = module_1659.createAnimatedComponent(fn(6826).PressableHighlight);
+let closure_6 = module_1659.createAnimatedComponent(fn(6860).PressableHighlight);
 const PlatformUtils = fn(1381);
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/experimental/Pressables/native/AnimatedPressableHighlight.native.tsx");

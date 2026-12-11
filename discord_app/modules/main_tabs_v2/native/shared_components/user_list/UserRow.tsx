@@ -195,14 +195,14 @@ function UserRowSubLabel(arg0) {
   }
 }
 const View = fn(17).View;
-const UserRowModes = fn(8976).UserRowModes;
+const UserRowModes = fn(9012).UserRowModes;
 const Constants = fn(1071);
 ({ AbortCodes: map1, RelationshipTypes: closure_14, StatusTypes: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = jsxProd);
 const PlatformUtils = fn(1361);
 if (PlatformUtils.isIOS()) {
-  let obj = { lineHeight: "guild" };
+  let obj = { lineHeight: "useCallback" };
 }
 let closure_20 = {
   CALL: "call",
@@ -214,7 +214,7 @@ let closure_20 = {
   IGNORE_SUGGESTION: "ignore-suggestion",
   TOGGLE: "toggle",
 };
-let createStyles = fn(5204);
+let createStyles = fn(5238);
 let closure_21 = createStyles.createStyles({
   avatar: { flexShrink: 0, flexGrow: 0 },
   actions: { flexDirection: "row" },
@@ -225,7 +225,7 @@ let closure_21 = createStyles.createStyles({
   usernameLabelContainer: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 },
   usernameLabel: { display: "flex", flexShrink: 1 },
 });
-createStyles = fn(5204);
+createStyles = fn(5238);
 let obj3 = { activityText: { color: nativeDefault.colors.TEXT_SUBTLE }, gameContainer: null, gameIcon: null };
 let obj6 = { color: nativeDefault.colors.TEXT_SUBTLE };
 obj3.gameContainer = { flexDirection: "row", gap: 4, cornerRadius: nativeDefault.radii.xs };
@@ -427,11 +427,11 @@ export default noop.memo(function UserRow(type) {
             location: status,
             onSuccess() {
               if (null != closure_0) {
-                const result = type(5915).presentGameFriendRequestAcceptedToast();
-                const obj2 = type(5915);
+                const result = type(5949).presentGameFriendRequestAcceptedToast();
+                const obj2 = type(5949);
               } else {
-                const result1 = type(5915).presentFriendRequestAcceptedToast();
-                obj = type(5915);
+                const result1 = type(5949).presentFriendRequestAcceptedToast();
+                obj = type(5949);
               }
             },
           });
@@ -589,11 +589,11 @@ export default noop.memo(function UserRow(type) {
         location: Friends_v2,
         onSuccess() {
           if (null != closure_0) {
-            const result = type(5915).presentGameFriendRequestAcceptedToast();
-            const obj2 = type(5915);
+            const result = type(5949).presentGameFriendRequestAcceptedToast();
+            const obj2 = type(5949);
           } else {
-            const result1 = type(5915).presentFriendRequestAcceptedToast();
-            obj = type(5915);
+            const result1 = type(5949).presentFriendRequestAcceptedToast();
+            obj = type(5949);
           }
         },
       };
@@ -625,10 +625,10 @@ export default noop.memo(function UserRow(type) {
   }, items7);
   const callback2 = flag3.useCallback(() => {
     if (null == onLongPress) {
-      asyncRequireImpl(5776, dependencyMap.paths).then((result) =>
+      asyncRequireImpl(5810, dependencyMap.paths).then((result) =>
         result.default({ userId: localUser.id, localUser, sourceAnalyticsLocations }),
       );
-      const promise = asyncRequireImpl(5776, dependencyMap.paths);
+      const promise = asyncRequireImpl(5810, dependencyMap.paths);
     } else {
       tmp(user);
     }

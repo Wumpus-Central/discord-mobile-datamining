@@ -4,36 +4,32 @@ import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const require = fn;
-const ItemPurchaseType = fn(5951).ItemPurchaseType;
+const ItemPurchaseType = fn(5985).ItemPurchaseType;
 const PaymentGateways = fn(1082).PaymentGateways;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/virtual_currency/checkout/native/useOrbCheckoutOrder.tsx");
 
 export function useOrbCheckoutOrder(skuId) {
   skuId = skuId.skuId;
-  let isOrdersCheckout;
-  dependencyMap = undefined;
-  c3 = undefined;
+  c2 = undefined;
   _slicedToArray = undefined;
   noop = undefined;
-  isOrdersCheckout = isOrdersCheckout(14792).useConfig({ location: "orb_checkout_modal" }).enabled;
-  const obj = isOrdersCheckout(14792);
-  [tmp2, c2] = noop.useState(null);
-  let tmp = _slicedToArray(noop.useState(null), 2);
-  [tmp4, c3] = noop.useState(isOrdersCheckout);
+  const order = _slicedToArray(noop.useState(null), 2);
+  closure_1 = order[1];
+  [tmp3, c2] = noop.useState(true);
   const createOrderError = _slicedToArray(noop.useState(null), 2);
-  _slicedToArray = createOrderError[1];
-  noop = noop.useRef(false);
-  closure_6 = noop.useRef(null);
+  closure_3 = createOrderError[1];
+  _slicedToArray = noop.useRef(false);
+  noop = noop.useRef(null);
+  closure_6 = noop.useRef(false);
   closure_7 = noop.useRef(false);
-  closure_8 = noop.useRef(false);
   const onSignFailure = noop.useCallback((current) => {
-    closure_6.current = current;
-    _undefined(current);
+    closure_5.current = current;
+    closure_1(current);
   }, []);
-  items = [isOrdersCheckout, skuId, onSignFailure];
+  items = [skuId, onSignFailure];
   const markCheckoutSucceeded = noop.useCallback(() => {
-    closure_7.current = true;
+    closure_6.current = true;
   }, []);
   const effect = noop.useEffect(() => {
     closure_0 = async function _createOrbOrder() {
@@ -64,7 +60,7 @@ export function useOrbCheckoutOrder(skuId) {
               closure_1 = tmp4;
               skuId = tmp8;
               closure_128_0 = undefined;
-              let v0 = 2;
+              c3 = 2;
               const obj4 = { orderLineItems: null, paymentGateway: null, isGift: false };
               const obj7 = { sku_id: skuId, quantity: 1, purchase_type: constants.ONE_TIME };
               items = [obj7];
@@ -72,23 +68,23 @@ export function useOrbCheckoutOrder(skuId) {
               obj4.paymentGateway = constants2.VIRTUAL_CURRENCY;
               c4 = 3;
               c5 = 1;
-              const obj8 = { value: skuId(5999).createOrder(obj4), done: false };
+              const obj8 = { value: skuId(6033).createOrder(obj4), done: false };
               return obj8;
             }
           } else if (1 === tmp8) {
-            v0 = 0;
-            v0(false);
-            throw closure_2;
+            c3 = 0;
+            tmp66(false);
+            throw tmp66;
           } else if (2 === tmp8) {
-            v0 = 1;
-            closure_128_1 = closure_2;
+            c3 = 1;
+            closure_128_1 = tmp66;
             if (obj5.isExpectedHttpClientError(closure_128_1)) {
-              if (closure_128_1 instanceof isOrdersCheckout(5880)) {
+              if (closure_128_1 instanceof closure_2_1(5914)) {
                 let tmp56 = closure_128_1;
               } else {
-                tmp56 = new isOrdersCheckout(5880)(closure_128_1);
+                tmp56 = new closure_2_1(5914)(closure_128_1);
               }
-              c4(tmp56);
+              c3(tmp56);
             } else {
               const _Error = Error;
               if (closure_128_1 instanceof Error) {
@@ -103,16 +99,16 @@ export function useOrbCheckoutOrder(skuId) {
               const _String2 = String;
               obj10.paymentGateway = String(constants2.VIRTUAL_CURRENCY);
               obj9.extra = obj10;
-              const result = skuId(5016).captureBillingException(error, obj9);
-              const obj6 = skuId(5016);
+              const result = skuId(5050).captureBillingException(error, obj9);
+              const obj6 = skuId(5050);
             }
-            obj5 = skuId(5016);
+            obj5 = skuId(5050);
           } else if (arg0 === 1) {
             c5 = 3;
             throw value;
           } else if (arg0 === 2) {
-            v0 = 0;
-            v0(false);
+            c3 = 0;
+            tmp66(false);
             c5 = 3;
             const obj11 = { value, done: true };
             return obj11;
@@ -120,22 +116,21 @@ export function useOrbCheckoutOrder(skuId) {
             closure_128_0 = value;
             if (!ref.current) {
               onSignFailure(closure_128_0);
-              v0 = 1;
-              v0 = 0;
-              v0(false);
+              c3 = 1;
+              c3 = 0;
+              tmp66(false);
               c5 = 3;
             }
             const obj13 = { checkoutSucceeded: false, order: closure_128_0 };
-            skuId(10511).discardDraftOrder(obj13);
-            v0 = 0;
-            v0(false);
+            skuId(10547).discardDraftOrder(obj13);
+            c3 = 0;
+            tmp66(false);
             c5 = 3;
             const obj14 = { value: undefined, done: true };
             return obj14;
           }
         } catch (tmp66) {
-          closure_2 = tmp66;
-          if (tmp5 === v0) {
+          if (tmp5 === c3) {
             c5 = tmp3;
             throw tmp66;
           } else if (tmp2 === tmp68) {
@@ -146,12 +141,8 @@ export function useOrbCheckoutOrder(skuId) {
         }
       }
     };
-    let tmp = isOrdersCheckout;
-    if (isOrdersCheckout) {
-      tmp = !ref.current;
-    }
-    if (tmp) {
-      ref.current = true;
+    if (!ref.current) {
+      tmp.current = true;
       (function createOrbOrder() {
         const self = this;
         const apply = closure_0.apply;
@@ -165,15 +156,14 @@ export function useOrbCheckoutOrder(skuId) {
     }
   }, items);
   const effect1 = noop.useEffect(() => {
-    closure_8.current = false;
+    closure_7.current = false;
     return () => {
-      closure_1_8.current = true;
-      skuId(c2[7]).discardDraftOrder({ checkoutSucceeded: ref2.current, order: ref.current });
+      closure_1_7.current = true;
+      skuId(c2[6]).discardDraftOrder({ checkoutSucceeded: ref2.current, order: ref.current });
     };
   }, []);
   return {
-    isOrdersCheckout,
-    order,
+    order: order[0],
     isCreatingOrder,
     createOrderError: createOrderError[0],
     onSignFailure,

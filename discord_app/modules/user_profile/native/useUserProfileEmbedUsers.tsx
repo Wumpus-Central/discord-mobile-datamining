@@ -2,10 +2,12 @@
 import UserProfileEmbedUsers from "UserProfileEmbedUsers.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
+import UserAffinitiesV2Store from "../../user_affinities/UserAffinitiesV2Store.tsx";
 import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.tsx";
 import ChannelStore from "../../../stores/ChannelStore.tsx";
 import GuildMemberStore from "../../../stores/GuildMemberStore.tsx";
 import RelationshipStore from "../../../stores/RelationshipStore.tsx";
+import SortedGuildStore from "../../../stores/SortedGuildStore.tsx";
 import StreamerModeStore from "../../../stores/StreamerModeStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 import UserProfileStore from "../UserProfileStore.tsx";
@@ -32,6 +34,8 @@ export default function useUserProfileEmbedUsers(arg0, arg1, arg2) {
     UserSettingsProtoStore,
     memo,
     StreamerModeStore,
+    UserAffinitiesV2Store,
+    SortedGuildStore,
   ];
   const items2 = [memo, arg1, arg2];
   return require("initialize").useStateFromStores(

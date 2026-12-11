@@ -137,7 +137,7 @@ const View = fn(17).View;
 const BotTagTypes = fn(1366).BotTagTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   tag: {
     paddingLeft: 4,

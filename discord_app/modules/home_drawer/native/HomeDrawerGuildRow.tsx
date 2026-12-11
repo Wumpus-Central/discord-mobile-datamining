@@ -308,7 +308,6 @@ function GuildRowWrapper(guild) {
     voiceUsers1,
     mentionChannel,
     mentionChannelName,
-    mentionChannelCount,
     stateFromStores2,
     typingChannelName,
     tmp15Result,
@@ -326,7 +325,7 @@ function GuildRowWrapper(guild) {
     } else if (tmp2.MENTION === memo2) {
       let tmp20 = null;
       if (null != mentionChannelName) {
-        const obj4 = { guild, channel: mentionChannel, channelName: tmp19, count: mentionChannelCount };
+        const obj4 = { guild, channel: mentionChannel, channelName: tmp19 };
         tmp20 = collapsedCategories(MentionSubtitleDefault, obj4);
       }
       return tmp20;
@@ -365,10 +364,10 @@ function GuildRowWrapper(guild) {
   return typingChannelName(guild(onActiveHookChange[34]).HomeDrawerSharedItem, obj12);
 }
 const View = fn(17).View;
-const isThread = fn(5057).isThread;
+const isThread = fn(5091).isThread;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_15, NOOP: closure_16 } = Constants);
-const UnreadSetting = fn(6064).UnreadSetting;
+const UnreadSetting = fn(6098).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 const HomeDrawerActiveHook = {
@@ -379,7 +378,7 @@ const HomeDrawerActiveHook = {
   UNREAD: "unread",
   NONE: "none",
 };
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_21 = createStyles.createStyles({
   guildName: { flexDirection: "row", alignItems: "center", gap: 4 },
   guildNameText: { flexShrink: 1 },
@@ -392,7 +391,7 @@ export default function HomeDrawerGuildRow(guildId) {
   ({ disableSubtitle, onActiveHookChange } = guildId);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(15915).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(15957).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

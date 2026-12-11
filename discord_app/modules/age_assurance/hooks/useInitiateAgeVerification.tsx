@@ -205,7 +205,7 @@ function useAgeVerificationRunner(onComplete) {
   };
 }
 const AbortCodes = fn(1071).AbortCodes;
-const SafetyToastType = fn(7964).SafetyToastType;
+const SafetyToastType = fn(8000).SafetyToastType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_assurance/hooks/useInitiateAgeVerification.tsx");
 

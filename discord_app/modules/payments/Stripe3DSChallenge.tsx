@@ -69,7 +69,7 @@ let closure_6 = async function _confirmCardPayment(arg0) {
           return obj3;
         } else {
           closure_3 = tmp2;
-          let error2;
+          let error;
           c4 = 1;
           c5 = 1;
           const obj4 = { value: _require.confirmCardPayment(closure_1, closure_2), done: false };
@@ -83,20 +83,17 @@ let closure_6 = async function _confirmCardPayment(arg0) {
         const obj = { value, done: true };
         return obj;
       } else {
-        error2 = value.error;
-        if (null != error2) {
-          const _Error = Error;
-          const _HermesInternal = HermesInternal;
-          const error = new Error("Card authentication failed: " + error2.message);
+        error = value.error;
+        if (null != error) {
           throw error;
         } else {
           c5 = 3;
           return { value: "JSON", done: null };
         }
       }
-    } catch (tmp19) {
+    } catch (tmp14) {
       c5 = tmp;
-      throw tmp19;
+      throw tmp14;
     }
   }
 };

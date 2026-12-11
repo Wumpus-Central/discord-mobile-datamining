@@ -10,7 +10,7 @@ import HelpdeskUtilsDefault from "../../../../utils/HelpdeskUtils.tsx";
 import VisualEffectViewAnimatedDefault from "../../../visual_effect_view/native/VisualEffectViewAnimated.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import useMountEffectDefault from "../../../../hooks/useMountEffect.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05752_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05786_LinearGradient.js";
 import actions_BillingActionCreators from "../../../billing/actions/BillingActionCreators.tsx";
 import Card from "../../../../design/components/Card/native/Card.native.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
@@ -18,7 +18,7 @@ import ArrowLargeLeftIcon from "../../../../design/components/Icon/native/redesi
 import UserSettingsModalActionCreatorsDefault from "../../../../actions/UserSettingsModalActionCreators.tsx";
 import UserSettingsUtils from "../../../../utils/UserSettingsUtils.tsx";
 import useFractionalPremiumInfoDefault from "../../../billing/hooks/useFractionalPremiumInfo.tsx";
-import _modDef8565 from "../../../../../_runtime/metro/08565__.js";
+import _modDef8601 from "../../../../../_runtime/metro/08601__.js";
 import PremiumFeaturesCardDefault from "PremiumFeaturesCard.tsx";
 import PremiumSubscriptionDetails from "../../../premium/native/PremiumSubscriptionDetails.tsx";
 import PremiumManagementUtils from "../../../premium/native/utils/PremiumManagementUtils.tsx";
@@ -26,6 +26,7 @@ import PremiumAccountCreditDefault from "../../../premium/native/PremiumAccountC
 import PremiumNitroHomeUtils from "utils/PremiumNitroHomeUtils.tsx";
 import useFPDurationLeftDefault from "../../../billing/hooks/useFPDurationLeft.tsx";
 import PremiumFeaturesTableDefault from "PremiumFeaturesTable.tsx";
+import DuplicatePremiumSubscriptionsNoticeDefault from "../../../premium/native/DuplicatePremiumSubscriptionsNotice.tsx";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -546,7 +547,7 @@ function FractionalPremiumCredits(durationText) {
   const tmp11 = LinearGradientDefault;
   obj12.children = closure_1_28(native.Icon, {
     color: nativeDefault.unsafe_rawColors.WHITE,
-    source: _modDef8565,
+    source: _modDef8601,
     size: native.IconSizes.LARGE,
   });
   obj10.children = closure_1_28(metroImportDefault, obj12);
@@ -626,7 +627,7 @@ function FractionalPremiumCredits(durationText) {
   const intl4 = util.intl;
   obj31.children = intl4.string(util.t["B66Z+f"]);
   tmp8Result = closure_1_28(Text_Text.Text, obj31);
-  const obj13 = { color: nativeDefault.unsafe_rawColors.WHITE, source: _modDef8565, size: native.IconSizes.LARGE };
+  const obj13 = { color: nativeDefault.unsafe_rawColors.WHITE, source: _modDef8601, size: native.IconSizes.LARGE };
 }
 get_ActivityIndicator = fn(17);
 ({
@@ -635,7 +636,7 @@ get_ActivityIndicator = fn(17);
   ScrollView: closure_8,
   ActivityIndicator: closure_9,
 } = get_ActivityIndicator);
-const TABLE_DIVIDER_WIDTH = fn(6815).TABLE_DIVIDER_WIDTH;
+const TABLE_DIVIDER_WIDTH = fn(6849).TABLE_DIVIDER_WIDTH;
 const isNoneSubscription = fn(2177).isNoneSubscription;
 const Constants = fn(1071);
 ({
@@ -644,7 +645,7 @@ const Constants = fn(1071);
   SubscriptionStatusTypes: closure_21,
   UserSettingsSections: closure_22,
 } = Constants);
-const CustomCheckoutFlow = fn(5951).CustomCheckoutFlow;
+const CustomCheckoutFlow = fn(5985).CustomCheckoutFlow;
 const PremiumConstants = fn(1391);
 ({
   FractionalPremiumStates: closure_24,
@@ -655,7 +656,7 @@ const PremiumConstants = fn(1391);
 const jsxProd = fn(21);
 ({ jsx: closure_28, jsxs: closure_29 } = jsxProd);
 let closure_30 = new LoggerDefault("PremiumManagePlan");
-let createStyles = fn(5204);
+let createStyles = fn(5238);
 let obj2 = {
   background: null,
   container: null,
@@ -683,7 +684,7 @@ obj2.featuresTable = { paddingTop: 16 };
 obj2.subscriptionHeader = { marginTop: 20, width: "100%" };
 obj2.billingInfo = { marginTop: 20, width: "100%" };
 let closure_31 = createStyles.createStyles(obj2);
-createStyles = fn(5204);
+createStyles = fn(5238);
 let obj7 = {
   headerContainer: {
     display: "flex",
@@ -704,7 +705,7 @@ let size = {
 };
 obj7.backButtonWrapper = size;
 let closure_32 = createStyles.createStyles(obj7);
-createStyles = fn(5204);
+createStyles = fn(5238);
 let closure_34 = createStyles.createStyles(() => {
   const obj = {
     container: { display: "flex", flexDirection: "column", gap: 12 },
@@ -873,8 +874,8 @@ export default function PremiumManagePlan() {
   const tmp = closure_31();
   const rect = useSafeAreaInsetsDefault();
   const top = rect.top;
-  const youBarSettingsOutsideSafeAreaTop = navigation(14039).useYouBarSettingsOutsideSafeAreaTop();
-  let obj = navigation(14039);
+  const youBarSettingsOutsideSafeAreaTop = navigation(14079).useYouBarSettingsOutsideSafeAreaTop();
+  let obj = navigation(14079);
   navigation = navigation(1506).useNavigation();
   items = [navigation];
   const layoutEffect = noop.useLayoutEffect(() => {
@@ -908,19 +909,19 @@ export default function PremiumManagePlan() {
       isSubscriptionFetching = BillingInfoStore.isSubscriptionFetching;
     }
     if (!isSubscriptionFetching) {
-      const subscriptions = navigation(5956).fetchSubscriptions();
-      const obj = navigation(5956);
+      const subscriptions = navigation(5990).fetchSubscriptions();
+      const obj = navigation(5990);
     }
     if (!tmp5) {
-      const premiumSubscriptionPlans = navigation(7706).fetchPremiumSubscriptionPlans();
-      const obj3 = navigation(7706);
+      const premiumSubscriptionPlans = navigation(7740).fetchPremiumSubscriptionPlans();
+      const obj3 = navigation(7740);
     }
     tmp5 = SubscriptionPlanStore.isLoadedForPremiumSKUs() || SubscriptionPlanStore.isFetchingForPremiumSKUs();
   });
   const obj6 = navigation(504);
-  let isInReverseTrial = navigation(8579).useIsInReverseTrial();
-  const obj8 = navigation(8579);
-  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14041).CountDownMessageTypes.SHORT_TIME);
+  let isInReverseTrial = navigation(8615).useIsInReverseTrial();
+  const obj8 = navigation(8615);
+  const tmp15Result = useFPDurationLeftDefault(tmp12.endsAt, navigation(14081).CountDownMessageTypes.SHORT_TIME);
   const unactivatedFractionalPremiumDurationString =
     navigation(2180).getUnactivatedFractionalPremiumDurationString(tmp12);
   if (null !== tmp10) {
@@ -950,7 +951,7 @@ export default function PremiumManagePlan() {
       }),
     [],
   );
-  const tmp4Result = navigation(5264);
+  const tmp4Result = navigation(5298);
   const items4 = [EntitlementStore];
   let tmp23 = null != tmp10;
   const stateFromStores2 = navigation(504).useStateFromStores(
@@ -964,7 +965,7 @@ export default function PremiumManagePlan() {
       return forApplication;
     },
     [],
-    tmp4(5070).areSetsEqual,
+    tmp4(5104).areSetsEqual,
   );
   if (tmp23) {
     tmp23 = !tmp10.isBoostOnly;
@@ -1014,17 +1015,18 @@ export default function PremiumManagePlan() {
   items7[1] = { paddingTop: num2, paddingBottom: rect.bottom };
   const items8 = [closure_28(ManagePlanHeader, {})];
   const obj11 = { style: tmp.contentContainer, children: null };
+  const items9 = [closure_28(DuplicatePremiumSubscriptionsNoticeDefault, {}), , , , , , ,];
   let tmp29Result = tmp23;
   if (tmp23) {
     const obj12 = { subscription: tmp10, fractionalPremiumInfo: tmp12, isPremiumGroup: result, premiumGroupRole };
     tmp29Result = closure_28(SubscriptionAndBillingInfo, obj12);
   }
-  const items9 = [tmp29Result, , , , , ,];
+  items9[1] = tmp29Result;
   if (isInReverseTrial) {
     const obj13 = { premiumType: closure_26.TIER_2, forFractionalPremium: true, hideButton: true };
-    isInReverseTrial = closure_28(tmp2(10079), obj13);
+    isInReverseTrial = closure_28(tmp2(10114), obj13);
   }
-  items9[1] = isInReverseTrial;
+  items9[2] = isInReverseTrial;
   let tmp29Result3 = result;
   if (result) {
     tmp29Result3 = !tmp23;
@@ -1037,9 +1039,9 @@ export default function PremiumManagePlan() {
       isPremiumGroup: true,
       premiumGroupRole,
     };
-    tmp29Result3 = closure_28(tmp2(10079), obj14);
+    tmp29Result3 = closure_28(tmp2(10114), obj14);
   }
-  items9[2] = tmp29Result3;
+  items9[3] = tmp29Result3;
   if (tmp29Result4) {
     const obj15 = {
       fractionalPremiumInfo: tmp12,
@@ -1051,7 +1053,7 @@ export default function PremiumManagePlan() {
     };
     tmp29Result4 = closure_28(FractionalPremiumCredits, obj15);
   }
-  items9[3] = tmp29Result4;
+  items9[4] = tmp29Result4;
   if (tmp27Result) {
     const obj16 = { children: null };
     const obj17 = {
@@ -1070,13 +1072,13 @@ export default function PremiumManagePlan() {
       },
       subscription: tmp10,
     };
-    const items10 = [closure_28(tmp2(10261), obj17)];
+    const items10 = [closure_28(tmp2(10297), obj17)];
     const obj18 = { style: tmp.billingInfo, subscription: tmp10 };
-    items10[1] = closure_28(tmp2(10301), obj18);
+    items10[1] = closure_28(tmp2(10337), obj18);
     obj16.children = items10;
     tmp27Result = closure_29(closure_7, obj16);
   }
-  items9[4] = tmp27Result;
+  items9[5] = tmp27Result;
   const obj19 = {
     style: tmp.accountCredit,
     creditListContainerStyle: tmp.accountCreditList,
@@ -1090,7 +1092,7 @@ export default function PremiumManagePlan() {
     flag = false;
   }
   obj19.hasPremiumGroup = flag;
-  items9[5] = closure_28(PremiumAccountCreditDefault, obj19);
+  items9[6] = closure_28(PremiumAccountCreditDefault, obj19);
   const obj20 = {
     style: tmp.featuresTable,
     variant: "nitro_home",
@@ -1105,7 +1107,7 @@ export default function PremiumManagePlan() {
   obj20.isFractionalOnly = tmp12.fractionalState === constants4.FP_ONLY;
   obj20.isPremiumGroup = result;
   obj20.premiumGroupRole = premiumGroupRole;
-  items9[6] = closure_28(PremiumFeaturesTableDefault, obj20);
+  items9[7] = closure_28(PremiumFeaturesTableDefault, obj20);
   obj11.children = items9;
   items8[1] = closure_29(closure_7, obj11);
   obj10.children = items8;

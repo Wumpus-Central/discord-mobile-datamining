@@ -4,7 +4,7 @@ import native from "../../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators.tsx";
-import _modDef13214 from "../../../../../_runtime/metro/13214__.js";
+import _modDef13257 from "../../../../../_runtime/metro/13257__.js";
 import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators.tsx";
 import GuildDirectoryActionCreatorsAll from "../../GuildDirectoryActionCreators.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
@@ -19,7 +19,7 @@ function DefaultState() {
   const tmp = closure_12();
   _require = tmp;
   const obj = { style: tmp.emptyWrapper, children: null };
-  const obj2 = { style: tmp.emptyStateImage, source: _modDef13214 };
+  const obj2 = { style: tmp.emptyStateImage, source: _modDef13257 };
   items = [closure_10(FastImageDefault, obj2)];
   const obj3 = { style: tmp.emptyStateText, variant: "body-sm/medium", color: "text-default", children: null };
   const intl = require("util").intl;
@@ -38,7 +38,7 @@ function EmptyState(channel) {
   items = [GuildStore];
   importDefault = channel(504).useStateFromStores(items, () => GuildStore.getGuild(channel.getGuildId()));
   const obj = channel(504);
-  const canCreateOrAddGuildInDirectory = channel(13215).useCanCreateOrAddGuildInDirectory(channel);
+  const canCreateOrAddGuildInDirectory = channel(13258).useCanCreateOrAddGuildInDirectory(channel);
   const intl = channel(1113).intl;
   if (canCreateOrAddGuildInDirectory) {
     const obj3 = {
@@ -56,8 +56,8 @@ function EmptyState(channel) {
   }
   const obj4 = { style: tmp.emptyWrapper, children: null };
   const obj5 = { style: tmp.emptyStateImage, source: null };
-  const obj2 = channel(13215);
-  obj5.source = _modDef13214;
+  const obj2 = channel(13258);
+  obj5.source = _modDef13257;
   const items1 = [closure_10(FastImageDefault, obj5), ,];
   const obj6 = {
     style: tmp.emptyStateTitle,
@@ -67,8 +67,8 @@ function EmptyState(channel) {
   };
   const intl2 = tmp2(1113).intl;
   obj6.children = intl2.string(channel(1113).t["6HXiuE"]);
-  items1[1] = closure_10(channel(5725).Text, obj6);
-  items1[2] = closure_10(channel(5725).Text, {
+  items1[1] = closure_10(channel(5759).Text, obj6);
+  items1[2] = closure_10(channel(5759).Text, {
     style: tmp.emptyStateText,
     variant: "body-sm/medium",
     color: "text-default",
@@ -82,7 +82,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   flex: { flex: 1, height: "100%" },
   fauxHeader: { paddingHorizontal: 0 },

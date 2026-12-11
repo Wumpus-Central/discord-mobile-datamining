@@ -6,7 +6,7 @@ import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.t
 import _modDef1659 from "../../../../_runtime/metro/01659__.js";
 import ColorUtils from "../../../utils/ColorUtils.tsx";
 import AppAnalyticsUtils from "../../app_analytics/AppAnalyticsUtils.tsx";
-import LinearGradientDefault from "../../../../_runtime/05752_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05786_LinearGradient.js";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import LottieAnimationViewDefault from "../../../components_native/common/LottieAnimationView.tsx";
 import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
@@ -59,20 +59,20 @@ function BackgroundImageGradient(uri) {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_6, View: metroImportDefault } = get_ActivityIndicator);
-const OnboardingPromptType = fn(7430).OnboardingPromptType;
-let closure_15 = fn(7426).GuildOnboardingModalStates;
+const OnboardingPromptType = fn(7464).OnboardingPromptType;
+let closure_15 = fn(7460).GuildOnboardingModalStates;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_16, MarketingURLs: closure_17, Routes: closure_18 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   flex: { flex: 1 },
   container: {
     display: "flex",
     flex: 1,
     flexGrow: 1,
-    marginTop: fn(6903).NAV_BAR_HEIGHT,
+    marginTop: fn(6937).NAV_BAR_HEIGHT,
     marginBottom: nativeDefault.space.PX_16,
     backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER,
   },
@@ -91,7 +91,7 @@ let obj3 = {
   display: "flex",
   flex: 1,
   flexGrow: 1,
-  marginTop: fn(6903).NAV_BAR_HEIGHT,
+  marginTop: fn(6937).NAV_BAR_HEIGHT,
   marginBottom: nativeDefault.space.PX_16,
   backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER,
 };
@@ -240,8 +240,8 @@ export default function GuildOnboardingPrompt(guildId) {
   required1 = tmp15;
   let tmp18 = currentPromptIdx + 1 >= prompts.length;
   if (tmp18) {
-    tmp18 = !tmp2(7435).showRulesInOnboarding(stateFromStores2, stateFromStores);
-    const tmp2Result16 = tmp2(7435);
+    tmp18 = !tmp2(7469).showRulesInOnboarding(stateFromStores2, stateFromStores);
+    const tmp2Result16 = tmp2(7469);
   }
   closure_16 = tmp18;
   const tmp19 = _slicedToArray(stateFromStores.useState(nativeDefault.unsafe_rawColors.PRIMARY_800), 2);
@@ -578,7 +578,7 @@ export default function GuildOnboardingPrompt(guildId) {
             const obj2 = {};
             let tmp = c0;
             const obj = step(1258);
-            const merged = Object.assign(c0(5584).collectGuildAnalyticsMetadata(_undefined));
+            const merged = Object.assign(c0(5618).collectGuildAnalyticsMetadata(_undefined));
             obj2.step = 0;
             obj2.skipped = true;
             obj2.back = false;
@@ -600,7 +600,7 @@ export default function GuildOnboardingPrompt(guildId) {
             } else {
               tmp5();
             }
-            const obj3 = c0(5584);
+            const obj3 = c0(5618);
           }),
         };
         navigation.setOptions(obj4);
@@ -610,7 +610,7 @@ export default function GuildOnboardingPrompt(guildId) {
       let headerBackButton = NavigatorHeader.getHeaderBackButton(() => {
         const obj2 = {};
         const obj = step(1258);
-        const merged = Object.assign(c0(5584).collectGuildAnalyticsMetadata(_undefined));
+        const merged = Object.assign(c0(5618).collectGuildAnalyticsMetadata(_undefined));
         obj2.step = step;
         obj2.skipped = false;
         obj2.back = true;
@@ -618,10 +618,10 @@ export default function GuildOnboardingPrompt(guildId) {
         obj2.in_onboarding = true;
         obj2.is_final_step = false;
         obj.track(constants.GUILD_ONBOARDING_STEP_COMPLETED, obj2);
-        const obj3 = c0(5584);
+        const obj3 = c0(5618);
         const obj5 = {};
         const obj4 = step(1258);
-        const merged1 = Object.assign(c0(5584).collectGuildAnalyticsMetadata(_undefined));
+        const merged1 = Object.assign(c0(5618).collectGuildAnalyticsMetadata(_undefined));
         obj5.step = step - 1;
         obj5.required = dependencyMap[step - 1].required;
         obj4.track(constants.GUILD_ONBOARDING_STEP_VIEWED, obj5);
@@ -631,7 +631,7 @@ export default function GuildOnboardingPrompt(guildId) {
     headerBackButton = NavigatorHeader.getHeaderBackButton(() => {
       const obj2 = {};
       const obj = step(1258);
-      const merged = Object.assign(c0(5584).collectGuildAnalyticsMetadata(_undefined));
+      const merged = Object.assign(c0(5618).collectGuildAnalyticsMetadata(_undefined));
       obj2.step = 0;
       obj2.skipped = false;
       obj2.back = true;
@@ -701,7 +701,7 @@ export default function GuildOnboardingPrompt(guildId) {
           selectOption,
           handleOnPress,
         };
-        tmp64Result = tmp64(tmp2(7586).MultipleChoicePrompt, obj8);
+        tmp64Result = tmp64(tmp2(7620).MultipleChoicePrompt, obj8);
       } else if (tmp66.DROPDOWN === type) {
         const obj9 = {
           guildId,
@@ -712,7 +712,7 @@ export default function GuildOnboardingPrompt(guildId) {
           selectOption,
           handleOnPress,
         };
-        tmp64Result = tmp64(tmp2(7586).DropdownPrompt, obj9);
+        tmp64Result = tmp64(tmp2(7620).DropdownPrompt, obj9);
       } else {
         tmp2(1257).assertNever(tmp11.type);
         const tmp2Result23 = tmp2(1257);

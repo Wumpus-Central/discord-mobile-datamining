@@ -17,5 +17,5 @@ export function setMediaModalFooterAction(footerAction) {
   });
 }
 export function clearMediaModalFooterAction() {
-  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "guild" }));
+  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "useCallback" }));
 }

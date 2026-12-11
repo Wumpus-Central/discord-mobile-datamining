@@ -4,15 +4,16 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 const NOOP = fn(1082).NOOP;
 const obj = {
   gap: 0,
-  gestureState: "Array",
-  dragRegion: "backgroundColor",
-  dragSource: "theme",
-  dropTarget: "applicationId",
+  gestureState: "y",
+  dragRegion: "color",
+  dragSource: "radii",
+  dropTarget: "diversity",
   isScrolling: "t",
-  scrollPosition: "AnalyticEvents",
+  scrollPosition: "flags",
   handleGestureEndCleanup: NOOP,
   registerItem: NOOP,
   unregisterItem: NOOP,
+  moveItem: NOOP,
 };
 const context = noop.createContext(obj);
 const size = fn(2);

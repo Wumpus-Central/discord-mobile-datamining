@@ -26,7 +26,7 @@ const ScrollView = fn(17).ScrollView;
 const NOTE_MAX_LENGTH = fn(1071).NOTE_MAX_LENGTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_10 = createStyles.createStyles({
   contentContainer: { paddingVertical: 24, paddingHorizontal: 16, gap: 8 },
 });
@@ -93,7 +93,7 @@ export default function UserProfileEditNote(userId) {
             if (closure_5 == null) {
               str = "";
             }
-            closure_1_1(14749)({
+            closure_1_1(14793)({
               hasUnsavedChanges: str !== closure_6,
               onReset() {
                 let str = closure_1_5;

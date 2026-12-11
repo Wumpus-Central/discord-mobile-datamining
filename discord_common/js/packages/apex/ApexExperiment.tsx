@@ -15,7 +15,7 @@ export default function createApexExperimentCommon(definition, registerExperimen
   closure_8 = null;
   return {
     definition,
-    useConfig(location, autoTrackExposure) {
+    useConfig(location, NO_EXPOSURE) {
       configEvaluationAndAssignment = location;
       const tmp = useUnitId(revision, location);
       dependencyMap = tmp;
@@ -88,9 +88,9 @@ export default function createApexExperimentCommon(definition, registerExperimen
         tmp12 = closure_8;
       }
       closure_9 = tmp14;
-      autoTrackExposure = undefined;
-      if (autoTrackExposure != null) {
-        autoTrackExposure = autoTrackExposure.autoTrackExposure;
+      let autoTrackExposure;
+      if (NO_EXPOSURE != null) {
+        autoTrackExposure = NO_EXPOSURE.autoTrackExposure;
       }
       closure_10 = tmp16;
       const items2 = [

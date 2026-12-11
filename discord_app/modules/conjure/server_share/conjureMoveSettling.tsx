@@ -524,9 +524,9 @@ function checkTurn(id, replaced) {
                 } else {
                   id = tmp5.id;
                   turn_id = null;
-                  if (id.startsWith(tmp28(7770).TURN_ENTRY_PREFIX)) {
+                  if (id.startsWith(tmp28(7804).TURN_ENTRY_PREFIX)) {
                     let id1 = tmp5.id;
-                    turn_id = id1.slice(tmp28(7770).TURN_ENTRY_PREFIX.length);
+                    turn_id = id1.slice(tmp28(7804).TURN_ENTRY_PREFIX.length);
                   }
                 }
               }

@@ -12,6 +12,7 @@ let closure_0 = {
   collect_secrets: true,
   collect_settings: true,
   compaction: true,
+  cover_capture: true,
   debug_compaction_declined: true,
   debug_compaction_report: true,
   deploying: true,

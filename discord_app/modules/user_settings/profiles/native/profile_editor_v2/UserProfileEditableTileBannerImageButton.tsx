@@ -44,8 +44,8 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
   };
   let obj = user(504);
   const tmp3 = useOpenChangeBannerActionSheetDefault;
-  obj2.showRemoveBanner = user(8670).showRemoveBanner(pendingBanner, currentProfileBanner);
-  const obj3 = user(8670);
+  obj2.showRemoveBanner = user(8706).showRemoveBanner(pendingBanner, currentProfileBanner);
+  const obj3 = user(8706);
   const tmp3Result = tmp3(obj2);
   return jsx(EditableTileBannerImageButtonDefault, {
     userId: user.id,

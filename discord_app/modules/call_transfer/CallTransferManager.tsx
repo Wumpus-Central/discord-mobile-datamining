@@ -9,21 +9,27 @@ import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import ChannelRTCStore from "../calls/ChannelRTCStore.tsx";
 import ApplicationStreamingStore from "../../stores/ApplicationStreamingStore.tsx";
 import AuthenticationStore from "../../stores/AuthenticationStore.tsx";
+import MediaEngineStore from "../../stores/MediaEngineStore.tsx";
 import RTCConnectionStore from "../../stores/RTCConnectionStore.tsx";
 import AutomaticLifecycleManager from "../../lib/AutomaticLifecycleManager.tsx";
 
 require = fn;
+function isRemoteControlsEnabled() {
+  const CallTransferExperiment = CallTransferExperiment2.CallTransferExperiment;
+  return CallTransferExperiment.getConfig({ location: CallTransferManager }, CallTransferExperiment2.NO_EXPOSURE)
+    .remoteControls;
+}
 const Constants = fn(1071);
-({ ApplicationStreamStates: metroImportDefault, RTCConnectionStates: closure_8 } = Constants);
-const MediaEngineContextTypes = fn(5415).MediaEngineContextTypes;
+({ ApplicationStreamStates: closure_9, RTCConnectionStates: closure_10 } = Constants);
+const MediaEngineContextTypes = fn(5449).MediaEngineContextTypes;
 const CallTransferManager = "CallTransferManager";
-let closure_11 = new LoggerDefault("CallTransferManager");
+let closure_13 = new LoggerDefault("CallTransferManager");
 class CallTransferManager extends tmp4 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
     closure_0 = applyArgumentsResult;
     applyArgumentsResult.watchedStreamCarry = null;
-    timeout = new closure_0(closure_1[10]).Timeout();
+    timeout = new closure_0(closure_2[14]).Timeout();
     applyArgumentsResult.watchedStreamCarryTimeout = timeout;
     set = new Set();
     applyArgumentsResult.askedDeviceInfoSessionIds = set;
@@ -41,7 +47,7 @@ class CallTransferManager extends tmp4 {
       closure_0.queryOtherDeviceInfo();
     };
     closure_0 = undefined;
-    closure_0 = closure_2(async (arg0) => {
+    closure_0 = closure_3(async (arg0) => {
       closure_2 = tmp3;
       await closure_0(closure_0);
       if (1 === tmp7) {
@@ -68,7 +74,7 @@ class CallTransferManager extends tmp4 {
       return applyArgumentsResult;
     };
     closure_130_0 = (arg0) => closure_0.handleVoiceStateUpdates(arg0);
-    closure_0 = closure_2(async (arg0) => {
+    closure_0 = closure_3(async (arg0) => {
       closure_2 = tmp3;
       await closure_0(closure_0);
       if (1 === tmp7) {
@@ -95,7 +101,7 @@ class CallTransferManager extends tmp4 {
       return applyArgumentsResult;
     };
     closure_131_0 = (arg0) => closure_0.handleVoiceStateUpdates(arg0);
-    closure_0 = closure_2(async (arg0) => {
+    closure_0 = closure_3(async (arg0) => {
       closure_2 = tmp3;
       await closure_0(closure_0);
       if (1 === tmp7) {
@@ -122,7 +128,7 @@ class CallTransferManager extends tmp4 {
       return applyArgumentsResult;
     };
     closure_132_0 = (payload) => closure_0.handleRemoteCommandReceived(payload);
-    closure_0 = closure_2(async (arg0) => {
+    closure_0 = closure_3(async (arg0) => {
       closure_2 = tmp3;
       await closure_0(closure_0);
       if (1 === tmp7) {
@@ -149,7 +155,7 @@ class CallTransferManager extends tmp4 {
       return applyArgumentsResult;
     };
     closure_133_0 = (sessionId) => closure_0.handleWatchedStreamRequested(sessionId);
-    closure_0 = closure_2(async (arg0) => {
+    closure_0 = closure_3(async (arg0) => {
       closure_2 = tmp3;
       await closure_0(closure_0);
       if (1 === tmp7) {
@@ -176,7 +182,7 @@ class CallTransferManager extends tmp4 {
       return applyArgumentsResult;
     };
     closure_134_0 = (arg0) => closure_0.handleRTCConnectionState(arg0);
-    closure_0 = closure_2(async (arg0) => {
+    closure_0 = closure_3(async (arg0) => {
       closure_2 = tmp3;
       await closure_0(closure_0);
       if (1 === tmp7) {
@@ -205,7 +211,7 @@ class CallTransferManager extends tmp4 {
     applyArgumentsResult.actions = obj;
     closure_135_0 = undefined;
     closure_135_1 = applyArgumentsResult;
-    closure_135_0 = closure_2(async (arg0) => {
+    closure_135_0 = closure_3(async (arg0) => {
       if (c7 === 2) {
         c7 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -213,7 +219,7 @@ class CallTransferManager extends tmp4 {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
+          let obj2 = { value, done: true };
           return obj2;
         } else {
           return { value: "JSON", done: null };
@@ -227,14 +233,16 @@ class CallTransferManager extends tmp4 {
               throw value;
             } else if (arg0 === 2) {
               c7 = 3;
-              const obj3 = { value, done: true };
+              let obj3 = { value, done: true };
               return obj3;
             } else {
-              const selectedParticipantId = tmp5;
-              let allActiveStreams = tmp2;
+              closure_3 = tmp5;
+              const selectedParticipantId = tmp2;
               let payload;
               payload = closure_0.payload;
               let from_session_id;
+              let self_mute;
+              let self_deaf;
               let watchedStreamCarry;
               let stream_key;
               c6 = 1;
@@ -252,8 +260,8 @@ class CallTransferManager extends tmp4 {
             } else {
               from_session_id = payload.from_session_id;
               const type = payload.type;
-              if (closure_0(15559).CallTransferCommandTypes.WATCHED_STREAM_QUERY === type) {
-                const result = closure_0(18722).sendRemoteWatchedStream(
+              if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.WATCHED_STREAM_QUERY === type) {
+                const result = closure_0(sendRemoteDeviceInfo[16]).sendRemoteWatchedStream(
                   from_session_id,
                   (function findWatchedStreamKey() {
                     const id2 = id.getId();
@@ -271,29 +279,77 @@ class CallTransferManager extends tmp4 {
                     if (0 === found.length) {
                       return null;
                     } else {
-                      dependencyMap = selectedParticipantId.getSelectedParticipantId(found[0].channelId);
-                      let found1 = found.find((item) => closure_2_0(5786).encodeStreamKey(item) === closure_1);
+                      const selectedParticipantId2 = selectedParticipantId.getSelectedParticipantId(found[0].channelId);
+                      let found1 = found.find((item) => closure_2_0(5820).encodeStreamKey(item) === closure_1);
                       if (found1 == null) {
                         found1 = found[0];
                       }
-                      return id2(5786).encodeStreamKey(found1);
+                      return id2(5820).encodeStreamKey(found1);
                     }
                   })(),
                 );
                 c7 = 3;
                 const obj7 = { value: undefined, done: true };
                 return obj7;
-              } else if (closure_0(15559).CallTransferCommandTypes.DEVICE_INFO_QUERY === type) {
-                const tmp25 = closure_0(18722);
-                const id = tmp25;
-                const sendRemoteDeviceInfo = tmp25.sendRemoteDeviceInfo;
-                dependencyMap = from_session_id;
+              } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.DEVICE_INFO_QUERY === type) {
+                const tmp47 = closure_0(sendRemoteDeviceInfo[16]);
+                let allActiveStreams = tmp47;
+                sendRemoteDeviceInfo = tmp47.sendRemoteDeviceInfo;
+                closure_1 = from_session_id;
                 c6 = 2;
                 c7 = 1;
-                const obj8 = { value: closure_0(18716).getLocalTransferDeviceInfo(), done: false };
-                return obj8;
+                const obj9 = { value: closure_0(sendRemoteDeviceInfo[17]).getLocalTransferDeviceInfo(), done: false };
+                return obj9;
+              } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.VOICE_STATE_UPDATE === type) {
+                self_mute = payload.self_mute;
+                self_deaf = payload.self_deaf;
+                if (typeof self_mute === "boolean") {
+                  if (typeof self_deaf === "boolean") {
+                    if (isRemoteControlsEnabled()) {
+                      if (null != RTCConnectionStore.getChannelId()) {
+                        (function applyRemoteVoiceState(self_mute, self_deaf) {
+                          closure_0 = self_mute;
+                          closure_1 = self_deaf;
+                          const Emitter = closure_1(504).Emitter;
+                          Emitter.batched(() => {
+                            let tmp = closure_1;
+                            if (closure_1 !== selfDeaf.isSelfDeaf()) {
+                              const obj3 = { syncRemote: false, location: _location };
+                              closure_2_1(5599).toggleSelfDeaf(obj3);
+                              const obj2 = closure_2_1(5599);
+                            }
+                            if (!tmp) {
+                              tmp = closure_0 === selfDeaf.getSettings().mute;
+                            }
+                            if (!tmp) {
+                              closure_2_1(5599).setSelfMute(constants2.DEFAULT, closure_0);
+                              const obj4 = closure_2_1(5599);
+                            }
+                          });
+                        })(self_mute, self_deaf);
+                        c7 = 3;
+                        return { value: "JSON", done: null };
+                      }
+                    }
+                    c7 = 3;
+                    return { value: "JSON", done: null };
+                  }
+                }
+                c7 = 3;
+                return { value: "JSON", done: null };
+              } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.DISCONNECT === type) {
+                if (isRemoteControlsEnabled()) {
+                  if (null != RTCConnectionStore.getChannelId()) {
+                    closure_1(sendRemoteDeviceInfo[18]).disconnect();
+                    c7 = 3;
+                    const obj10 = { value: undefined, done: true };
+                    return obj10;
+                  }
+                }
+                c7 = 3;
+                return { value: "JSON", done: null };
               } else {
-                if (closure_0(15559).CallTransferCommandTypes.WATCHED_STREAM_STATE === type) {
+                if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.WATCHED_STREAM_STATE === type) {
                   watchedStreamCarry = closure_131_1.watchedStreamCarry;
                   stream_key = payload.stream_key;
                   if (null != watchedStreamCarry) {
@@ -301,8 +357,8 @@ class CallTransferManager extends tmp4 {
                       if (typeof stream_key !== "string") {
                         const result1 = closure_131_1.clearWatchedStreamCarry();
                         c7 = 3;
-                        const obj9 = { value: undefined, done: true };
-                        return obj9;
+                        const obj11 = { value: undefined, done: true };
+                        return obj11;
                       } else {
                         watchedStreamCarry.streamKey = stream_key;
                         const result2 = closure_131_1.maybeWatchCarriedStream();
@@ -321,17 +377,17 @@ class CallTransferManager extends tmp4 {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj10 = { value, done: true };
-            return obj10;
+            const obj12 = { value, done: true };
+            return obj12;
           } else {
-            sendRemoteDeviceInfo(dependencyMap, value);
+            sendRemoteDeviceInfo(closure_1, value, isRemoteControlsEnabled());
             c7 = 3;
             const obj = { value: undefined, done: true };
             return obj;
           }
-        } catch (tmp36) {
+        } catch (tmp58) {
           c7 = tmp;
-          throw tmp36;
+          throw tmp58;
         }
       }
     });

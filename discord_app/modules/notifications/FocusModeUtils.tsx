@@ -6,9 +6,9 @@ import SelfPresenceStore from "../../stores/SelfPresenceStore.tsx";
 
 const require = globalThis.__r;
 
-const AlertActionCreatorsDefault = tmp5(5632);
+const AlertActionCreatorsDefault = tmp5(5666);
 require = fn;
-const constants = fn(5149).NotificationSettingsUpdateType;
+const constants = fn(5183).NotificationSettingsUpdateType;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, StatusTypes: closure_6 } = Constants);
 const size = fn(2);

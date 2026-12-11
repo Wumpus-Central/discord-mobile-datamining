@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/preview/native/ConjureNativeControlOverlay.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _mod1659 from "../../../../../_runtime/metro/01659__.js";
-import _modDef4345 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4379 from "../../intl/ConjureUntranslated.messages.js";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
 import springPresets from "../../../../design/animation/reanimated/spring/springPresets.tsx";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
@@ -16,7 +16,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj2 = {
   root: { flex: 1 },
   content: { flex: 1 },
@@ -202,7 +202,7 @@ export default function ConjureNativeControlOverlay(arg0) {
     ConjureNativeControlOverlayTsx3,
   );
   const intl = tmp2(1113).intl;
-  const tmp26 = _modDef4345;
+  const tmp26 = _modDef4379;
   if (tmp8) {
     if (conjureControlTuning) {
       let prop = tmp26["VJW/5P"];
@@ -226,10 +226,10 @@ export default function ConjureNativeControlOverlay(arg0) {
           return sharedValue.set(nativeEvent.nativeEvent.layout.height);
         };
         if (tmp8) {
-          let tmp46Result = closure_6(tmp2(15405).AILoader, { size: 12, color: "text-overlay-light" });
+          let tmp46Result = closure_6(tmp2(15449).AILoader, { size: 12, color: "text-overlay-light" });
         } else {
           const obj8 = { size: "sm", color: tmp25(575).colors.TEXT_OVERLAY_LIGHT };
-          tmp46Result = closure_6(tmp2(17920).SparklesIcon, obj8);
+          tmp46Result = closure_6(tmp2(17965).SparklesIcon, obj8);
         }
         const items11 = [tmp46Result, ,];
         const obj9 = {
@@ -244,11 +244,11 @@ export default function ConjureNativeControlOverlay(arg0) {
         if (tmp8) {
           const intl2 = tmp2(1113).intl;
           const _HermesInternal = HermesInternal;
-          combined = "" + stringResult + ". " + intl2.string(tmp25(4345).fg1sor);
+          combined = "" + stringResult + ". " + intl2.string(tmp25(4379).fg1sor);
         }
         obj9.accessibilityLabel = combined;
         obj9.children = stringResult;
-        items11[1] = closure_6(tmp2(5725).Text, obj9);
+        items11[1] = closure_6(tmp2(5759).Text, obj9);
         let tmp46Result3 = null;
         if (tmp8) {
           tmp46Result3 = null;
@@ -256,10 +256,10 @@ export default function ConjureNativeControlOverlay(arg0) {
             const obj10 = { style: tmp.actions, children: null };
             const obj11 = { variant: "primary-overlay", size: "sm", text: null, loading: null, onPress: null };
             const intl3 = tmp2(1113).intl;
-            obj11.text = intl3.string(tmp25(4345).oU59sU);
+            obj11.text = intl3.string(tmp25(4379).oU59sU);
             obj11.loading = stopping;
             obj11.onPress = stop;
-            obj10.children = closure_6(tmp2(5739).Button, obj11);
+            obj10.children = closure_6(tmp2(5773).Button, obj11);
             tmp46Result3 = closure_6(tmp34, obj10);
           }
         }

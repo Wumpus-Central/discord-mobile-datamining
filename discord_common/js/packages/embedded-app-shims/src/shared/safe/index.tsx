@@ -180,6 +180,7 @@ obj.Window = passThrough.protectWindow([
   "origin",
   "parent",
   "postMessage",
+  "queueMicrotask",
   "setInterval",
   "speechSynthesis",
   "top",

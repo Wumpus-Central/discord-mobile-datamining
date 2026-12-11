@@ -1,161 +1,161 @@
 // discord_app/modules/react_asset/native/native_required_assets_icons.tsx
-import _modDef5931 from "../../../../_runtime/metro/05931__.js";
-import _modDef5937 from "../../../../_runtime/metro/05937__.js";
-import _modDef6717 from "../../../../_runtime/metro/06717__.js";
-import _modDef6720 from "../../../../_runtime/metro/06720__.js";
-import _modDef6721 from "../../../../_runtime/metro/06721__.js";
-import _modDef6723 from "../../../../_runtime/metro/06723__.js";
-import _modDef6724 from "../../../../_runtime/metro/06724__.js";
-import _modDef6725 from "../../../../_runtime/metro/06725__.js";
-import _modDef6739 from "../../../../_runtime/metro/06739__.js";
-import _modDef6740 from "../../../../_runtime/metro/06740__.js";
-import _modDef6753 from "../../../../_runtime/metro/06753__.js";
-import _modDef6831 from "../../../../_runtime/metro/06831__.js";
-import _modDef6841 from "../../../../_runtime/metro/06841__.js";
-import _modDef6850 from "../../../../_runtime/metro/06850__.js";
-import _modDef6902 from "../../../../_runtime/metro/06902__.js";
-import _modDef6945 from "../../../../_runtime/metro/06945__.js";
-import _modDef6947 from "../../../../_runtime/metro/06947__.js";
-import _modDef7597 from "../../../../_runtime/metro/07597__.js";
-import _modDef7868 from "../../../../_runtime/metro/07868__.js";
-import _modDef7879 from "../../../../_runtime/metro/07879__.js";
-import _modDef7921 from "../../../../_runtime/metro/07921__.js";
-import _modDef8058 from "../../../../_runtime/metro/08058__.js";
-import _modDef8431 from "../../../../_runtime/metro/08431__.js";
-import _modDef8590 from "../../../../_runtime/metro/08590__.js";
-import _modDef8603 from "../../../../_runtime/metro/08603__.js";
-import _modDef8611 from "../../../../_runtime/metro/08611__.js";
-import _modDef8879 from "../../../../_runtime/metro/08879__.js";
-import _modDef9035 from "../../../../_runtime/metro/09035__.js";
-import _modDef9064 from "../../../../_runtime/metro/09064__.js";
-import _modDef9066 from "../../../../_runtime/metro/09066__.js";
-import _modDef9275 from "../../../../_runtime/metro/09275__.js";
-import _modDef9384 from "../../../../_runtime/metro/09384__.js";
-import _modDef9477 from "../../../../_runtime/metro/09477__.js";
-import _modDef9540 from "../../../../_runtime/metro/09540__.js";
-import _modDef9542 from "../../../../_runtime/metro/09542__.js";
-import _modDef10005 from "../../../../_runtime/metro/10005__.js";
-import _modDef10092 from "../../../../_runtime/metro/10092__.js";
-import _modDef10094 from "../../../../_runtime/metro/10094__.js";
-import _modDef10634 from "../../../../_runtime/metro/10634__.js";
-import _modDef10826 from "../../../../_runtime/metro/10826__.js";
-import _modDef10828 from "../../../../_runtime/metro/10828__.js";
-import _modDef10832 from "../../../../_runtime/metro/10832__.js";
-import _modDef10898 from "../../../../_runtime/metro/10898__.js";
-import _modDef10994 from "../../../../_runtime/metro/10994__.js";
-import _modDef11425 from "../../../../_runtime/metro/11425__.js";
-import _modDef11560 from "../../../../_runtime/metro/11560__.js";
-import _modDef11581 from "../../../../_runtime/metro/11581__.js";
-import _modDef12061 from "../../../../_runtime/metro/12061__.js";
-import _modDef12071 from "../../../../_runtime/metro/12071__.js";
-import _modDef12162 from "../../../../_runtime/metro/12162__.js";
-import _modDef12174 from "../../../../_runtime/metro/12174__.js";
-import _modDef12471 from "../../../../_runtime/metro/12471__.js";
-import _modDef12588 from "../../../../_runtime/metro/12588__.js";
-import _modDef12861 from "../../../../_runtime/metro/12861__.js";
-import _modDef12879 from "../../../../_runtime/metro/12879__.js";
-import _modDef12901 from "../../../../_runtime/metro/12901__.js";
-import _modDef13412 from "../../../../_runtime/metro/13412__.js";
-import _modDef13838 from "../../../../_runtime/metro/13838__.js";
-import _modDef13854 from "../../../../_runtime/metro/13854__.js";
-import _modDef14351 from "../../../../_runtime/metro/14351__.js";
-import _modDef14636 from "../../../../_runtime/metro/14636__.js";
-import _modDef14676 from "../../../../_runtime/metro/14676__.js";
-import _modDef15902 from "../../../../_runtime/metro/15902__.js";
-import _modDef15904 from "../../../../_runtime/metro/15904__.js";
-import _modDef16951 from "../../../../_runtime/metro/16951__.js";
-import _modDef17128 from "../../../../_runtime/metro/17128__.js";
-import _modDef17279 from "../../../../_runtime/metro/17279__.js";
-import _modDef18274 from "../../../../_runtime/metro/18274__.js";
-import _modDef18672 from "../../../../_runtime/metro/18672__.js";
-import _modDef18674 from "../../../../_runtime/metro/18674__.js";
-import _modDef18729 from "../../../../_runtime/metro/18729__.js";
-import _modDef20511 from "../../../../_runtime/metro/20511__.js";
-import _modDef20984 from "../../../../_runtime/metro/20984__.js";
-import _modDef20985 from "../../../../_runtime/metro/20985__.js";
-import _modDef20986 from "../../../../_runtime/metro/20986__.js";
-import _modDef20987 from "../../../../_runtime/metro/20987__.js";
-import _modDef20988 from "../../../../_runtime/metro/20988__.js";
+import _modDef5965 from "../../../../_runtime/metro/05965__.js";
+import _modDef5971 from "../../../../_runtime/metro/05971__.js";
+import _modDef6751 from "../../../../_runtime/metro/06751__.js";
+import _modDef6754 from "../../../../_runtime/metro/06754__.js";
+import _modDef6755 from "../../../../_runtime/metro/06755__.js";
+import _modDef6757 from "../../../../_runtime/metro/06757__.js";
+import _modDef6758 from "../../../../_runtime/metro/06758__.js";
+import _modDef6759 from "../../../../_runtime/metro/06759__.js";
+import _modDef6773 from "../../../../_runtime/metro/06773__.js";
+import _modDef6774 from "../../../../_runtime/metro/06774__.js";
+import _modDef6787 from "../../../../_runtime/metro/06787__.js";
+import _modDef6865 from "../../../../_runtime/metro/06865__.js";
+import _modDef6875 from "../../../../_runtime/metro/06875__.js";
+import _modDef6884 from "../../../../_runtime/metro/06884__.js";
+import _modDef6936 from "../../../../_runtime/metro/06936__.js";
+import _modDef6979 from "../../../../_runtime/metro/06979__.js";
+import _modDef6981 from "../../../../_runtime/metro/06981__.js";
+import _modDef7631 from "../../../../_runtime/metro/07631__.js";
+import _modDef7904 from "../../../../_runtime/metro/07904__.js";
+import _modDef7915 from "../../../../_runtime/metro/07915__.js";
+import _modDef7957 from "../../../../_runtime/metro/07957__.js";
+import _modDef8094 from "../../../../_runtime/metro/08094__.js";
+import _modDef8467 from "../../../../_runtime/metro/08467__.js";
+import _modDef8626 from "../../../../_runtime/metro/08626__.js";
+import _modDef8639 from "../../../../_runtime/metro/08639__.js";
+import _modDef8647 from "../../../../_runtime/metro/08647__.js";
+import _modDef8915 from "../../../../_runtime/metro/08915__.js";
+import _modDef9071 from "../../../../_runtime/metro/09071__.js";
+import _modDef9100 from "../../../../_runtime/metro/09100__.js";
+import _modDef9102 from "../../../../_runtime/metro/09102__.js";
+import _modDef9311 from "../../../../_runtime/metro/09311__.js";
+import _modDef9420 from "../../../../_runtime/metro/09420__.js";
+import _modDef9513 from "../../../../_runtime/metro/09513__.js";
+import _modDef9575 from "../../../../_runtime/metro/09575__.js";
+import _modDef9577 from "../../../../_runtime/metro/09577__.js";
+import _modDef10047 from "../../../../_runtime/metro/10047__.js";
+import _modDef10127 from "../../../../_runtime/metro/10127__.js";
+import _modDef10129 from "../../../../_runtime/metro/10129__.js";
+import _modDef10670 from "../../../../_runtime/metro/10670__.js";
+import _modDef10863 from "../../../../_runtime/metro/10863__.js";
+import _modDef10865 from "../../../../_runtime/metro/10865__.js";
+import _modDef10869 from "../../../../_runtime/metro/10869__.js";
+import _modDef10935 from "../../../../_runtime/metro/10935__.js";
+import _modDef11031 from "../../../../_runtime/metro/11031__.js";
+import _modDef11463 from "../../../../_runtime/metro/11463__.js";
+import _modDef11598 from "../../../../_runtime/metro/11598__.js";
+import _modDef11619 from "../../../../_runtime/metro/11619__.js";
+import _modDef12104 from "../../../../_runtime/metro/12104__.js";
+import _modDef12114 from "../../../../_runtime/metro/12114__.js";
+import _modDef12205 from "../../../../_runtime/metro/12205__.js";
+import _modDef12217 from "../../../../_runtime/metro/12217__.js";
+import _modDef12514 from "../../../../_runtime/metro/12514__.js";
+import _modDef12631 from "../../../../_runtime/metro/12631__.js";
+import _modDef12904 from "../../../../_runtime/metro/12904__.js";
+import _modDef12922 from "../../../../_runtime/metro/12922__.js";
+import _modDef12944 from "../../../../_runtime/metro/12944__.js";
+import _modDef13455 from "../../../../_runtime/metro/13455__.js";
+import _modDef13878 from "../../../../_runtime/metro/13878__.js";
+import _modDef13894 from "../../../../_runtime/metro/13894__.js";
+import _modDef14395 from "../../../../_runtime/metro/14395__.js";
+import _modDef14680 from "../../../../_runtime/metro/14680__.js";
+import _modDef14720 from "../../../../_runtime/metro/14720__.js";
+import _modDef15944 from "../../../../_runtime/metro/15944__.js";
+import _modDef15946 from "../../../../_runtime/metro/15946__.js";
+import _modDef16996 from "../../../../_runtime/metro/16996__.js";
+import _modDef17173 from "../../../../_runtime/metro/17173__.js";
+import _modDef17324 from "../../../../_runtime/metro/17324__.js";
+import _modDef18319 from "../../../../_runtime/metro/18319__.js";
+import _modDef18717 from "../../../../_runtime/metro/18717__.js";
+import _modDef18719 from "../../../../_runtime/metro/18719__.js";
+import _modDef18774 from "../../../../_runtime/metro/18774__.js";
+import _modDef20559 from "../../../../_runtime/metro/20559__.js";
+import _modDef21032 from "../../../../_runtime/metro/21032__.js";
+import _modDef21033 from "../../../../_runtime/metro/21033__.js";
+import _modDef21034 from "../../../../_runtime/metro/21034__.js";
+import _modDef21035 from "../../../../_runtime/metro/21035__.js";
+import _modDef21036 from "../../../../_runtime/metro/21036__.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/react_asset/native/native_required_assets_icons.tsx");
 
 export const NATIVE_REQUIRED_ASSETS_ICONS = {
-  AnnouncementsIcon: _modDef6723,
-  AppsIcon: _modDef6720,
-  ArrowAngleLeftUpIcon: _modDef12061,
-  ArrowAngleRightUpIcon: _modDef9035,
-  ArrowLargeLeftIcon: _modDef6850,
-  ArrowLargeRightIcon: _modDef18729,
-  AttachmentIcon: _modDef10005,
-  BellZIcon: _modDef11560,
-  BoostGemIcon: _modDef10094,
-  ChannelListMagnifyingGlassIcon: _modDef15904,
-  CheckmarkLargeIcon: _modDef6841,
-  ChatXIcon: _modDef13412,
-  CheckmarkSmallIcon: _modDef7597,
-  ChevronSmallDownIcon: _modDef12879,
-  ChevronSmallRightIcon: _modDef6831,
-  CircleErrorIcon: _modDef20984,
-  CircleInformationIcon: _modDef20985,
-  CircleQuestionIcon: _modDef17128,
-  ClipsIcon: _modDef16951,
-  ClockWarningIcon: _modDef12471,
-  ConnectionAverageIcon: _modDef20986,
-  ConnectionBadIcon: _modDef20987,
-  ConnectionFineIcon: _modDef18674,
-  ConnectionUnknownIcon: _modDef18672,
-  DownloadIcon: _modDef5937,
-  EyeIcon: _modDef6947,
-  EyeSlashIcon: _modDef6945,
-  GameControllerIcon: _modDef7879,
-  GifIcon: _modDef8603,
-  GroupIcon: _modDef6721,
-  HandRequestSpeakIcon: _modDef11581,
-  HomeIcon: _modDef20511,
-  ImageBrokenIcon: _modDef20988,
-  ImageIcon: _modDef6739,
-  ImageWarningIcon: _modDef6740,
-  LinkIcon: _modDef5931,
-  LockIcon: _modDef6753,
-  MagicWandIcon: _modDef10828,
-  LockUnlockedIcon: _modDef10994,
-  MaximizeIcon: _modDef12901,
-  MicrophoneArrowRightIcon: _modDef14351,
-  MicrophoneIcon: _modDef12588,
-  MicrophoneSlashIcon: _modDef9275,
-  MoreHorizontalIcon: _modDef7868,
-  MusicIcon: _modDef8611,
-  PaperIcon: _modDef14636,
-  PauseIcon: _modDef8879,
-  PencilIcon: _modDef8431,
-  PhoneCallIcon: _modDef9064,
-  PhoneHangUpIcon: _modDef9066,
-  PinIcon: _modDef10832,
-  PlayIcon: _modDef7921,
-  PlaystationNeutralIcon: _modDef9542,
-  PollsIcon: _modDef11425,
-  ReactionIcon: _modDef9477,
-  RefreshIcon: _modDef13854,
-  RobotIcon: _modDef12071,
-  ScreenIcon: _modDef9540,
-  ShieldIcon: _modDef10826,
-  SignPostIcon: _modDef15902,
-  SlashBoxIcon: _modDef12162,
-  SpotifyNeutralIcon: _modDef18274,
-  StageIcon: _modDef6724,
-  StickerIcon: _modDef10898,
-  SuperReactionIcon: _modDef10092,
-  ThreadIcon: _modDef6717,
-  TicketIcon: _modDef17279,
-  TopicsIcon: _modDef12174,
-  UserCheckIcon: _modDef8590,
-  UserCircleIcon: _modDef10634,
-  VoiceNormalIcon: _modDef6725,
-  VoiceXIcon: _modDef12861,
-  WarningIcon: _modDef8058,
-  WindowLaunchIcon: _modDef14676,
-  WindowTopIcon: _modDef13838,
-  XSmallIcon: _modDef6902,
-  XboxNeutralIcon: _modDef9384,
+  AnnouncementsIcon: _modDef6757,
+  AppsIcon: _modDef6754,
+  ArrowAngleLeftUpIcon: _modDef12104,
+  ArrowAngleRightUpIcon: _modDef9071,
+  ArrowLargeLeftIcon: _modDef6884,
+  ArrowLargeRightIcon: _modDef18774,
+  AttachmentIcon: _modDef10047,
+  BellZIcon: _modDef11598,
+  BoostGemIcon: _modDef10129,
+  ChannelListMagnifyingGlassIcon: _modDef15946,
+  CheckmarkLargeIcon: _modDef6875,
+  ChatXIcon: _modDef13455,
+  CheckmarkSmallIcon: _modDef7631,
+  ChevronSmallDownIcon: _modDef12922,
+  ChevronSmallRightIcon: _modDef6865,
+  CircleErrorIcon: _modDef21032,
+  CircleInformationIcon: _modDef21033,
+  CircleQuestionIcon: _modDef17173,
+  ClipsIcon: _modDef16996,
+  ClockWarningIcon: _modDef12514,
+  ConnectionAverageIcon: _modDef21034,
+  ConnectionBadIcon: _modDef21035,
+  ConnectionFineIcon: _modDef18719,
+  ConnectionUnknownIcon: _modDef18717,
+  DownloadIcon: _modDef5971,
+  EyeIcon: _modDef6981,
+  EyeSlashIcon: _modDef6979,
+  GameControllerIcon: _modDef7915,
+  GifIcon: _modDef8639,
+  GroupIcon: _modDef6755,
+  HandRequestSpeakIcon: _modDef11619,
+  HomeIcon: _modDef20559,
+  ImageBrokenIcon: _modDef21036,
+  ImageIcon: _modDef6773,
+  ImageWarningIcon: _modDef6774,
+  LinkIcon: _modDef5965,
+  LockIcon: _modDef6787,
+  MagicWandIcon: _modDef10865,
+  LockUnlockedIcon: _modDef11031,
+  MaximizeIcon: _modDef12944,
+  MicrophoneArrowRightIcon: _modDef14395,
+  MicrophoneIcon: _modDef12631,
+  MicrophoneSlashIcon: _modDef9311,
+  MoreHorizontalIcon: _modDef7904,
+  MusicIcon: _modDef8647,
+  PaperIcon: _modDef14680,
+  PauseIcon: _modDef8915,
+  PencilIcon: _modDef8467,
+  PhoneCallIcon: _modDef9100,
+  PhoneHangUpIcon: _modDef9102,
+  PinIcon: _modDef10869,
+  PlayIcon: _modDef7957,
+  PlaystationNeutralIcon: _modDef9577,
+  PollsIcon: _modDef11463,
+  ReactionIcon: _modDef9513,
+  RefreshIcon: _modDef13894,
+  RobotIcon: _modDef12114,
+  ScreenIcon: _modDef9575,
+  ShieldIcon: _modDef10863,
+  SignPostIcon: _modDef15944,
+  SlashBoxIcon: _modDef12205,
+  SpotifyNeutralIcon: _modDef18319,
+  StageIcon: _modDef6758,
+  StickerIcon: _modDef10935,
+  SuperReactionIcon: _modDef10127,
+  ThreadIcon: _modDef6751,
+  TicketIcon: _modDef17324,
+  TopicsIcon: _modDef12217,
+  UserCheckIcon: _modDef8626,
+  UserCircleIcon: _modDef10670,
+  VoiceNormalIcon: _modDef6759,
+  VoiceXIcon: _modDef12904,
+  WarningIcon: _modDef8094,
+  WindowLaunchIcon: _modDef14720,
+  WindowTopIcon: _modDef13878,
+  XSmallIcon: _modDef6936,
+  XboxNeutralIcon: _modDef9420,
 };

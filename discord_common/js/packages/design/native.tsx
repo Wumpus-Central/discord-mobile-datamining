@@ -71,4 +71,5 @@ for (const key10075 in require("shared/Colors")) {
 export const ManaContext = ManaContext.ManaContext;
 export const ManaContextProvider = ManaContext.ManaContextProvider;
 export const useManaContext = ManaContext.useManaContext;
+export const isAnimatedAsset = GraphicTypes.isAnimatedAsset;
 export const isImage = GraphicTypes.isImage;

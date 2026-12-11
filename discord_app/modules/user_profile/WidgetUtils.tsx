@@ -67,8 +67,7 @@ function findGameWidget(widgetType) {
   }
   return found1;
 }
-function replaceWidgetInList(clipsGalleryWidget) {
-  let uniqueKey = clipsGalleryWidget;
+function replaceWidgetInList(baseGameWidget) {
   if (WidgetStore.hasPendingChanges()) {
     let pendingWidgets = WidgetStore.getPendingWidgets();
     if (pendingWidgets == null) {
@@ -90,17 +89,17 @@ function replaceWidgetInList(clipsGalleryWidget) {
     }
   }
   const findIndexResult = widgets.findIndex((getUniqueKey) => {
-    uniqueKey = getUniqueKey.getUniqueKey();
-    return uniqueKey === uniqueKey.getUniqueKey();
+    const uniqueKey = getUniqueKey.getUniqueKey();
+    return uniqueKey === baseGameWidget.getUniqueKey();
   });
   if (-1 === findIndexResult) {
-    items = [clipsGalleryWidget];
+    items = [baseGameWidget];
     HermesBuiltin.arraySpread(tmp8, 1);
     return items;
   } else {
     const items1 = [];
     HermesBuiltin.arraySpread(tmp8, 0);
-    items1[findIndexResult] = clipsGalleryWidget;
+    items1[findIndexResult] = baseGameWidget;
     return items1;
   }
 }
@@ -162,8 +161,8 @@ function reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex) {
     }
   }
 }
-const WIDGET_TITLES_BY_TYPE = fn(7811).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(14920).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+const WIDGET_TITLES_BY_TYPE = fn(7845).WIDGET_TITLES_BY_TYPE;
+let closure_8 = fn(14963).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 
@@ -590,147 +589,6 @@ export function reorderClipsInClipsGalleryWidget(arg0, arg1) {
               WidgetActionCreatorsDefault.setPendingWidgets(replaceWidgetInList(clipsGalleryWidget));
             }
           }
-        }
-      }
-    }
-  }
-}
-export function updateClipTagsInClipsGalleryWidget(arg0, arg1) {
-  closure_0 = arg0;
-  closure_1 = arg1;
-  if (arg1.length <= GameWidgetLimits.USER_WIDGET_GAME_TAGS_MAX_LENGTH) {
-    if (WidgetStore.hasPendingChanges()) {
-      let pendingWidgets = WidgetStore.getPendingWidgets();
-      if (pendingWidgets == null) {
-        pendingWidgets = [];
-      }
-      let widgets = pendingWidgets;
-    } else {
-      const currentUser = UserStore.getCurrentUser();
-      let userProfile = null;
-      if (null != currentUser) {
-        userProfile = UserProfileStore.getUserProfile(currentUser.id);
-      }
-      widgets = undefined;
-      if (userProfile != null) {
-        widgets = userProfile.widgets;
-      }
-      if (widgets == null) {
-        widgets = [];
-      }
-    }
-    let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
-    if (found == null) {
-      found = null;
-    }
-    if (null != found) {
-      const obj = { id: null, clips: null };
-      ({ id: obj.id, clips } = found);
-      obj.clips = clips.map((id) => {
-        let tmp = id;
-        if (id.id === closure_0) {
-          const obj = {};
-          const merged = Object.assign(id);
-          let tmp5;
-          if (found2.length > 0) {
-            tmp5 = found2;
-          }
-          obj.tags = tmp5;
-          tmp = obj;
-        }
-        return tmp;
-      });
-      const clipsGalleryWidget = new UserProfileClipsGalleryWidgetTypes.ClipsGalleryWidget(obj);
-      WidgetActionCreatorsDefault.setPendingWidgets(replaceWidgetInList(clipsGalleryWidget));
-    }
-  }
-}
-export function removeTagFromClip(arg0, arg1) {
-  closure_0 = arg0;
-  let found2 = arg1;
-  if (WidgetStore.hasPendingChanges()) {
-    let pendingWidgets = WidgetStore.getPendingWidgets();
-    if (pendingWidgets == null) {
-      pendingWidgets = [];
-    }
-    let widgets = pendingWidgets;
-  } else {
-    const currentUser = UserStore.getCurrentUser();
-    let userProfile = null;
-    if (null != currentUser) {
-      userProfile = UserProfileStore.getUserProfile(currentUser.id);
-    }
-    widgets = undefined;
-    if (userProfile != null) {
-      widgets = userProfile.widgets;
-    }
-    if (widgets == null) {
-      widgets = [];
-    }
-  }
-  let found = widgets.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
-  if (found == null) {
-    found = null;
-  }
-  if (null != found) {
-    const clips1 = found.clips;
-    const found1 = clips1.find((id) => id.id === closure_0);
-    let tags;
-    if (found1 != null) {
-      tags = found1.tags;
-    }
-    let tmp9 = null != tags;
-    if (tmp9) {
-      tmp9 = 0 !== found1.tags.length;
-    }
-    if (tmp9) {
-      const tags1 = found1.tags;
-      found2 = tags1.filter((item) => item !== found2);
-      closure_0 = arg0;
-      if (found2.length <= GameWidgetLimits.USER_WIDGET_GAME_TAGS_MAX_LENGTH) {
-        if (WidgetStore.hasPendingChanges()) {
-          let pendingWidgets1 = WidgetStore.getPendingWidgets();
-          if (pendingWidgets1 == null) {
-            pendingWidgets1 = [];
-          }
-          let widgets1 = pendingWidgets1;
-        } else {
-          const currentUser1 = UserStore.getCurrentUser();
-          let userProfile1 = null;
-          if (null != currentUser1) {
-            userProfile1 = UserProfileStore.getUserProfile(currentUser1.id);
-          }
-          widgets1 = undefined;
-          if (userProfile1 != null) {
-            widgets1 = userProfile1.widgets;
-          }
-          if (widgets1 == null) {
-            widgets1 = [];
-          }
-        }
-        let found3 = widgets1.find((item) => item instanceof closure_0(dependencyMap[12]).ClipsGalleryWidget);
-        if (found3 == null) {
-          found3 = null;
-        }
-        if (null != found3) {
-          const obj4 = { id: null, clips: null };
-          ({ id: obj2.id, clips } = found3);
-          obj4.clips = clips.map((id) => {
-            let tmp = id;
-            if (id.id === closure_0) {
-              const obj = {};
-              const merged = Object.assign(id);
-              let tmp5;
-              if (found2.length > 0) {
-                tmp5 = found2;
-              }
-              obj.tags = tmp5;
-              tmp = obj;
-            }
-            return tmp;
-          });
-          const clipsGalleryWidget = new UserProfileClipsGalleryWidgetTypes.ClipsGalleryWidget(obj4);
-          WidgetActionCreatorsDefault.setPendingWidgets(replaceWidgetInList(clipsGalleryWidget));
         }
       }
     }

@@ -1,5 +1,5 @@
 // discord_app/modules/integration_settings/filterIntegrationApps.tsx
-import fuzzysearchDefault from "../../../_runtime/06594_fuzzysearch.js";
+import fuzzysearchDefault from "../../../_runtime/06628_fuzzysearch.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/integration_settings/filterIntegrationApps.tsx");

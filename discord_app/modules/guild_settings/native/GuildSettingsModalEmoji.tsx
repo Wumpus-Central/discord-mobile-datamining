@@ -209,8 +209,8 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 let apply = apply_mod;
-let closure_11 = apply.throttle(fn(11100).fetchEmoji, 1000);
-const createStyles = fn(5204);
+let closure_11 = apply.throttle(fn(11138).fetchEmoji, 1000);
+const createStyles = fn(5238);
 let obj = {
   loadingContainer: { flex: 1, paddingTop: 40 },
   emptyState: { paddingTop: 30 },

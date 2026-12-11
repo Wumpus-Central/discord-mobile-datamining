@@ -4,7 +4,7 @@ import size from "../../../_runtime/metro/00002__.js";
 
 const require = globalThis.__r;
 
-const useCommandDiscoveryManager = module_560.create(() => ({ initialSectionId: "guild" }));
+const useCommandDiscoveryManager = module_560.create(() => ({ initialSectionId: "useCallback" }));
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandDiscoveryManager.tsx");
 
 export { useCommandDiscoveryManager };

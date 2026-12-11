@@ -222,7 +222,7 @@ function navigateAwayFromChannel(id, guild_id, id2) {
     tmp21 = tmp22;
   }
   if (tmp21) {
-    router_utils.replaceWith(dependencyMap.CHANNEL(tmp4, tmp13));
+    router_utils.replaceWith(closure_1_24.CHANNEL(tmp4, tmp13));
   }
   if (flag3) {
     const Storage = Storage3.Storage;
@@ -338,11 +338,11 @@ function navigateAwayFromSelectedIfInaccessible(guildId) {
 function handleGuildRoleChange(guildId) {
   return navigateAwayFromSelectedIfInaccessible(guildId.guildId);
 }
-const ChannelRecord = fn(5057);
+const ChannelRecord = fn(5091);
 ({ isGuildTextChannelType: closure_12, THREAD_CHANNEL_TYPES: map1 } = ChannelRecord);
 const Constants = fn(1071);
 ({ ChannelTypes: closure_21, ME: closure_22, Permissions: closure_23, Routes: closure_24 } = Constants);
-const isGuildHomeChannel = fn(5060).isGuildHomeChannel;
+const isGuildHomeChannel = fn(5094).isGuildHomeChannel;
 const SelectedChannelStore = "SelectedChannelStore";
 let selectedChannelIds = {};
 const dependencyMap = {};

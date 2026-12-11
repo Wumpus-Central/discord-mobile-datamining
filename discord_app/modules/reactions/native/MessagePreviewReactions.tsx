@@ -34,17 +34,17 @@ export default function MessagePreviewReactions(messageId) {
   };
   if (stateFromStores.length > 0) {
     const obj3 = { channelId, messageId, emoji, reactions: stateFromStores };
-    let tmp4Result = jsx(tmp(11491).MessageReactionsContent, {
+    let tmp4Result = jsx(tmp(11529).MessageReactionsContent, {
       channelId,
       messageId,
       emoji,
       reactions: stateFromStores,
     });
   } else {
-    tmp4Result = jsx(tmp(11491).MessageReactionsEmpty, {});
+    tmp4Result = jsx(tmp(11529).MessageReactionsEmpty, {});
   }
   obj2.children = tmp4Result;
-  return jsx(messageId(7627).AnalyticsLocationProvider, {
+  return jsx(messageId(7661).AnalyticsLocationProvider, {
     value: useAnalyticsLocationsDefault(AnalyticsLocationDefault.MESSAGE_PREVIEW_REACTIONS).analyticsLocations,
     children: null,
   });

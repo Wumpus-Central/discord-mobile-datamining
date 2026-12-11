@@ -20,6 +20,8 @@ class PromotionsManager extends tmp2 {
       BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS: null,
       BILLING_REFERRAL_RESOLVE_SUCCESS: null,
       VIRTUAL_CURRENCY_REDEEM_SUCCESS: null,
+      BILLING_USER_OFFER_FETCH_SUCCESS: null,
+      BILLING_USER_OFFER_TRIGGER_SUCCESS: null,
     };
     onPostConnectionOpen = applyArgumentsResult.onPostConnectionOpen;
     obj.POST_CONNECTION_OPEN = onPostConnectionOpen.bind(applyArgumentsResult);
@@ -37,6 +39,10 @@ class PromotionsManager extends tmp2 {
     obj.BILLING_REFERRAL_RESOLVE_SUCCESS = onOfferUpdated3.bind(applyArgumentsResult);
     onVCRedeemed = applyArgumentsResult.onVCRedeemed;
     obj.VIRTUAL_CURRENCY_REDEEM_SUCCESS = onVCRedeemed.bind(applyArgumentsResult);
+    onUserOfferResponse = applyArgumentsResult.onUserOfferResponse;
+    obj.BILLING_USER_OFFER_FETCH_SUCCESS = onUserOfferResponse.bind(applyArgumentsResult);
+    onUserOfferResponse2 = applyArgumentsResult.onUserOfferResponse;
+    obj.BILLING_USER_OFFER_TRIGGER_SUCCESS = onUserOfferResponse2.bind(applyArgumentsResult);
     applyArgumentsResult.actions = obj;
     map = new Map();
     onLocaleChanged = applyArgumentsResult.onLocaleChanged;
@@ -113,6 +119,16 @@ prototype["onVCRedeemed"] = function onVCRedeemed(entitlements) {
   entitlements = entitlements.entitlements;
   if (entitlements.some((type) => type.type === EntitlementTypes.EntitlementTypes.FRACTIONAL_REDEMPTION)) {
     const result = PromotionsActionCreators.maybeFetchActivePromotions(false);
+  }
+};
+prototype["onUserOfferResponse"] = function onUserOfferResponse(offerCreated) {
+  if (offerCreated.offerCreated) {
+    if (PromotionsStore.isFetchingActivePromotions) {
+      const self = this;
+      this.hasPendingSubscriptionRefetch = true;
+    } else {
+      const result = PromotionsActionCreators.maybeFetchActivePromotions(false);
+    }
   }
 };
 const promotionsManager = new PromotionsManager();

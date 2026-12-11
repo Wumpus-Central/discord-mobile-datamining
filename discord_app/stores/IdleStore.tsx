@@ -62,7 +62,7 @@ function checkIdleAFK() {
 }
 const Constants = fn(1071);
 ({ IDLE_DURATION: hasOwnProperty, AppStates: closure_6 } = Constants);
-const SpeakingFlags = fn(5415).SpeakingFlags;
+const SpeakingFlags = fn(5449).SpeakingFlags;
 const idleSince = Date.now();
 let idle = false;
 let afk = false;

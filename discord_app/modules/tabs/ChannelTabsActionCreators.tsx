@@ -546,14 +546,14 @@ export function navigateActiveTabHistory(arg0) {
               const uRL = new URL(tmp11);
               ({ pathname, search, hash } = uRL);
               const _HermesInternal = HermesInternal;
-              const tabLocationForPath = tmp(13807).getTabLocationForPath("" + pathname + search + hash);
+              const tabLocationForPath = tmp(13847).getTabLocationForPath("" + pathname + search + hash);
               let isSameTabLocationResult = null != tabLocationForPath;
               if (isSameTabLocationResult) {
-                isSameTabLocationResult = tmp(13807).isSameTabLocation(tabLocationForPath, tmp30);
-                const tmpResult2 = tmp(13807);
+                isSameTabLocationResult = tmp(13847).isSameTabLocation(tabLocationForPath, tmp30);
+                const tmpResult2 = tmp(13847);
               }
               flag = isSameTabLocationResult;
-              const tmpResult = tmp(13807);
+              const tmpResult = tmp(13847);
             }
           }
           if (!flag) {

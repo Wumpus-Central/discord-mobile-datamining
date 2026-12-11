@@ -1,15 +1,15 @@
 // discord_app/modules/call_transfer/native/CallTransferDock.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef3529 from "../CallTransfer.messages.js";
+import _modDef3533 from "../CallTransfer.messages.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useDockBoxShadowDefault from "../../voice_panel/native/dock/useDockBoxShadow.tsx";
-import _modDef18712 from "../../../../_runtime/metro/18712__.js";
-import _modDef18713 from "../../../../_runtime/metro/18713__.js";
-import _modDef18714 from "../../../../_runtime/metro/18714__.js";
-import _modDef18715 from "../../../../_runtime/metro/18715__.js";
+import _modDef18757 from "../../../../_runtime/metro/18757__.js";
+import _modDef18758 from "../../../../_runtime/metro/18758__.js";
+import _modDef18759 from "../../../../_runtime/metro/18759__.js";
+import _modDef18760 from "../../../../_runtime/metro/18760__.js";
 import useGuardedVoiceJoinDefault from "../../voice_panel/native/hooks/useGuardedVoiceJoin.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -51,7 +51,7 @@ function useCallTransferStatus(channelId) {
       if (null != first.remoteSessionId) {
         const obj6 = { text: null, glyph: "phone" };
         const intl2 = tmp(1113).intl;
-        obj6.text = intl2.string(first1(3529).tiCyVr);
+        obj6.text = intl2.string(first1(3533).tiCyVr);
         tmp12(obj6);
       }
     }
@@ -66,7 +66,7 @@ function useCallTransferStatus(channelId) {
       const obj7 = { text: null, glyph: null };
       const intl = tmp(1113).intl;
       const obj8 = { deviceName: name };
-      obj7.text = intl.formatToPlainString(first1(3529).dEp6yI, obj8);
+      obj7.text = intl.formatToPlainString(first1(3533).dEp6yI, obj8);
       obj7.glyph = glyph;
       tmp12(obj7);
     }
@@ -99,7 +99,7 @@ function useCallTransferStatus(channelId) {
       const obj10 = { text: null, glyph: null, moment: false };
       const intl3 = tmp(1113).intl;
       const obj11 = { deviceName: name };
-      obj10.text = intl3.formatToPlainString(first1(3529).TeD6sn, obj11);
+      obj10.text = intl3.formatToPlainString(first1(3533).TeD6sn, obj11);
       obj10.glyph = glyph;
       tmp25 = obj10;
     }
@@ -107,11 +107,11 @@ function useCallTransferStatus(channelId) {
   return tmp25;
 }
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(11645);
+const VoicePanelDockConstants = fn(11683);
 ({ DOCK_TILE_SIZE, DOCK_TILE_RADIUS } = VoicePanelDockConstants);
 const jsx = fn(21).jsx;
-let obj = { browser: _modDef18712, computer: _modDef18713, laptop: _modDef18714, phone: _modDef18715 };
-const createStyles = fn(5204);
+let obj = { browser: _modDef18757, computer: _modDef18758, laptop: _modDef18759, phone: _modDef18760 };
+const createStyles = fn(5238);
 let obj3 = { tile: null, glyph: null, button: null };
 let size = {
   width: DOCK_TILE_SIZE,
@@ -247,15 +247,15 @@ export function CallTransferButton(arg0) {
   const obj3 = {
     variant: "active",
     size: "sm",
-    icon: _modDef18715,
+    icon: _modDef18760,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,
   };
   const intl = require("util").intl;
-  obj3.accessibilityLabel = intl.string(_modDef3529["4nIedb"]);
+  obj3.accessibilityLabel = intl.string(_modDef3533["4nIedb"]);
   const intl2 = require("util").intl;
-  obj3.accessibilityHint = intl2.formatToPlainString(_modDef3529.tz2XvI, {
+  obj3.accessibilityHint = intl2.formatToPlainString(_modDef3533.tz2XvI, {
     deviceName: obj.useTransferDevice(sessionId).name,
   });
   obj3.onPress = function handlePress() {
@@ -265,7 +265,7 @@ export function CallTransferButton(arg0) {
   obj2.children = jsx(require("IconButton").IconButton, {
     variant: "active",
     size: "sm",
-    icon: _modDef18715,
+    icon: _modDef18760,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,

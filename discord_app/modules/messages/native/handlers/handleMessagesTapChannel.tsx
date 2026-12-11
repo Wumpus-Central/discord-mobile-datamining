@@ -348,8 +348,8 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
     }
   }
 };
-const isGuildVocalChannelType = fn(5057).isGuildVocalChannelType;
-const isGuildLurker = fn(5071).isGuildLurker;
+const isGuildVocalChannelType = fn(5091).isGuildVocalChannelType;
+const isGuildLurker = fn(5105).isGuildLurker;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, LinkingTypes: closure_11, Permissions: closure_12, Routes: map1 } = Constants);
 const size = fn(2);

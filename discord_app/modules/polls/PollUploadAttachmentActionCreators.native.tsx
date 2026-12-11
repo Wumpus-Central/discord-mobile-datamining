@@ -179,8 +179,8 @@ let closure_8 = async function _removeAllPollUploadAttachments(arg0) {
   }
   return value;
 };
-const DraftType = fn(8235).DraftType;
-const POLL_ATTACHMENT_FOLDER = fn(8412).POLL_ATTACHMENT_FOLDER;
+const DraftType = fn(8271).DraftType;
+const POLL_ATTACHMENT_FOLDER = fn(8448).POLL_ATTACHMENT_FOLDER;
 let size = fn(2);
 const result = size.fileFinishedImporting("modules/polls/PollUploadAttachmentActionCreators.native.tsx");
 

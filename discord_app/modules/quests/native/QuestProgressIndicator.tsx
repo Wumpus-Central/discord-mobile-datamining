@@ -2,7 +2,7 @@
 import _mod17 from "../../../../_runtime/metro/00017__.js";
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import timing_timing from "../../../design/animation/reanimated/timing/timing.tsx";
-import inlineStyles from "../../../../_runtime/08062_inlineStyles.js";
+import inlineStyles from "../../../../_runtime/08098_inlineStyles.js";
 import noop_mod from "../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../a11y/AccessibilityStore.tsx";
 import jsxProd from "../../../../_runtime/react/00021_jsxProd.js";
@@ -21,7 +21,7 @@ const dependencyMap = ["#666777", "#535564"];
 let closure_12 = module_1659.createAnimatedComponent(inlineStyles.Circle);
 const QUEST_PROGRESS_DIAMETER_BY_SIZE = { "x-sm": 40, sm: 64, md: 70, "md-lg": 100, lg: 128 };
 let closure_14 = createStyles.createStyles((arg0) => {
-  const obj = { wrapper: { position: "relative" }, container: { position: "relative", display: "flex", justifyContent: "center", alignItems: "center", zIndex: 1 }, completionGlow: { shadowOffset: { width: 0, height: 0 }, shadowRadius: 20, shadowOpacity: 0, elevation: 4, shadowColor: "#30C77399" }, canvas: null, imageContainer: null, progressPath: null, confetti: null, opacityMask: null };
+  const obj = { wrapper: { position: "relative" }, container: { position: "relative", display: "flex", justifyContent: "center", alignItems: "center", zIndex: 1 }, completionGlow: { shadowOffset: { width: 0, height: 0 }, shadowRadius: 20, shadowOpacity: 0, elevation: 4, shadowColor: "#30C77399" }, canvas: null, imageContainer: null, progressPath: null, confetti: null };
   const obj2 = { transform: null };
   items = [{ rotate: "-90deg" }];
   obj2.transform = items;
@@ -30,13 +30,11 @@ let closure_14 = createStyles.createStyles((arg0) => {
   obj.imageContainer = size;
   obj.progressPath = { color: nativeDefault.colors.STATUS_POSITIVE };
   obj.confetti = { position: "absolute", pointerEvents: "none" };
-  const rect = { backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, position: "absolute", top: 0, left: 0, right: 0, bottom: 0, zIndex: 2 };
-  obj.opacityMask = rect;
   return obj;
 });
 let closure_15 = { code: "(function QuestProgressIndicatorTsx1(){let[glowOpacity]=this.__closure;return{shadowOpacity:glowOpacity.get()};})" };
 let closure_16 = { code: "(function QuestProgressIndicatorTsx2(){let[circumference,animatedProgress]=this.__closure;return{strokeDashoffset:circumference-circumference*animatedProgress.get()};})" };
-let closure_17 = { code: "(function QuestProgressIndicatorTsx3(){let[underlayOpacity,styles]=this.__closure;return{opacity:underlayOpacity.get(),...styles.opacityMask};})" };
+let closure_17 = { code: "(function QuestProgressIndicatorTsx3(){let[inactiveOpacity]=this.__closure;return{opacity:1-inactiveOpacity.get()};})" };
 let result = size.fileFinishedImporting("modules/quests/native/QuestProgressIndicator.tsx");
 
 export default noop.memo(function QuestProgressIndicator(loading) {
@@ -123,20 +121,18 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   QuestProgressIndicatorTsx2.__initData = tmp21;
   const animatedProps = require("../../../../_runtime/metro/01659__.js").useAnimatedProps(QuestProgressIndicatorTsx2);
   const tmpResult5 = require("../../../../_runtime/metro/01659__.js");
-  const items5 = [closure_17, sharedValue1, tmp10];
+  const items5 = [closure_17, sharedValue1];
   _require = undefined;
-  importDefault = undefined;
-  [tmp25, tmp26, tmp27] = items5;
+  [tmp25, tmp26] = items5;
   class QuestProgressIndicatorTsx3 {
     constructor() {
-      obj = { opacity: closure_0.get() };
-      merged = Object.assign(closure_1.opacityMask);
+      obj = { opacity: 1 - closure_0.get() };
       return obj;
     }
   }
-  const items6 = [tmp26, tmp27];
+  const items6 = [tmp26];
   QuestProgressIndicatorTsx3.__closure = items6;
-  QuestProgressIndicatorTsx3.__workletHash = 14807344640177;
+  QuestProgressIndicatorTsx3.__workletHash = 5193287759488;
   QuestProgressIndicatorTsx3.__initData = tmp25;
   const items7 = [sharedValue, progress, stateFromStores];
   const animatedStyle1 = require("../../../../_runtime/metro/01659__.js").useAnimatedStyle(QuestProgressIndicatorTsx3);
@@ -161,8 +157,8 @@ export default noop.memo(function QuestProgressIndicator(loading) {
       c0(stateFromStores[4]).cancelAnimation(sharedValue1);
     };
   }, items8);
-  const tmp31 = confetti(null);
-  ref = tmp31;
+  const tmp30 = confetti(null);
+  ref = tmp30;
   const items9 = [tmp10.confetti, tmp6, obj[size]];
   const items10 = [null != completedAt, sharedValue2, stateFromStores];
   const tmpResult6 = require("../../../../_runtime/metro/01659__.js");
@@ -208,8 +204,9 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   }
   obj6.accessibilityLabel = formatToPlainStringResult;
   obj6.accessibilityValue = { min: 0, max: 100, now: rounded };
-  const items12 = [sharedValue2(require("../../../../_runtime/metro/01659__.js").View, { style: animatedStyle1 }), ];
-  const obj8 = { style: tmp10.container, children: null };
+  const obj8 = { style: null, children: null };
+  const items12 = [tmp10.container, animatedStyle1];
+  obj8.style = items12;
   const size1 = { height: tmp5, width: tmp5, style: tmp10.canvas, children: null };
   const obj9 = { children: null };
   const obj10 = { id: "underlayGradient", x1: "0", y1: "0.5", x2: "1", y2: "0.5", children: null };
@@ -219,21 +216,20 @@ export default noop.memo(function QuestProgressIndicator(loading) {
   const items14 = [sharedValue2(require("inlineStyles").Defs, obj9), sharedValue2(require("inlineStyles").Circle, { cx: obj[size] / 2, cy: obj[size] / 2, r: diff, fill: "none", stroke: "url(#underlayGradient)", strokeWidth: tmp4 }), sharedValue2(closure_12, { cx: obj[size] / 2, cy: obj[size] / 2, r: diff, fill: "none", stroke: tmp10.progressPath.color, strokeWidth: tmp4, strokeDasharray: result3, strokeLinecap: "round", animatedProps })];
   size1.children = items14;
   const items15 = [ref(require("inlineStyles").Svg, size1), , ];
-  let tmp36Result = null;
+  let tmp35Result = null;
   if (flag2) {
-    const obj15 = { ref: tmp31, style: tmp32, source: tmp(tmp2[13]), autoPlay: false, loop: false };
-    tmp36Result = tmp36(tmp39(tmp2[12]), obj15);
-    const tmp39Result = tmp39(tmp2[12]);
+    const obj15 = { ref: tmp30, style: tmp31, source: tmp(tmp2[13]), autoPlay: false, loop: false };
+    tmp35Result = tmp35(tmp37(tmp2[12]), obj15);
+    const tmp37Result = tmp37(tmp2[12]);
   }
-  items15[1] = tmp36Result;
+  items15[1] = tmp35Result;
   const obj16 = { style: tmp10.imageContainer, children: null };
   const size2 = { quest, height: 0.78 * tmp5, width: 0.78 * tmp5, withAnimation, paused, accessibilityLabelPrefix: accessibilityLabel };
   obj16.children = sharedValue2(require("QuestRewardTile"), size2);
   items15[2] = sharedValue2(sharedValue1, obj16);
   obj8.children = items15;
-  items12[1] = ref(sharedValue1, obj8);
-  obj6.children = items12;
-  obj5.children = ref(require("../../../../_runtime/metro/01659__.js").View, obj6);
+  obj6.children = ref(require("../../../../_runtime/metro/01659__.js").View, obj8);
+  obj5.children = sharedValue2(require("../../../../_runtime/metro/01659__.js").View, obj6);
   return sharedValue2(PressableOpacity, obj5);
 });
 export const COMPLETION_GLOW_SHADOW_RADIUS = 20;

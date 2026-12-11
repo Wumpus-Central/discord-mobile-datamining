@@ -3,49 +3,49 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import native from "../../../design/void/native.tsx";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import NativeViewDefault from "../../core/native/NativeView.tsx";
-import _modDef6720 from "../../../../_runtime/metro/06720__.js";
+import _modDef6754 from "../../../../_runtime/metro/06754__.js";
 import StageIcon from "../../../design/components/Icon/native/redesign/generated/StageIcon.tsx";
 import VoiceNormalIcon from "../../../design/components/Icon/native/redesign/generated/VoiceNormalIcon.tsx";
 import AppsIcon from "../../../design/components/Icon/native/redesign/generated/AppsIcon.tsx";
-import _modDef8225 from "../../../../_runtime/metro/08225__.js";
-import _modDef9224 from "../../../../_runtime/metro/09224__.js";
+import _modDef8261 from "../../../../_runtime/metro/08261__.js";
+import _modDef9260 from "../../../../_runtime/metro/09260__.js";
 import CalendarIcon from "../../../design/components/Icon/native/redesign/generated/CalendarIcon.tsx";
 import ScreenIcon from "../../../design/components/Icon/native/redesign/generated/ScreenIcon.tsx";
 import VideoIcon from "../../../design/components/Icon/native/redesign/generated/VideoIcon.tsx";
 import useGuildsBarGuildMediaStateDefault from "../useGuildsBarGuildMediaState.tsx";
-import _modDef18598 from "../../../../_runtime/metro/18598__.js";
-import _modDef18599 from "../../../../_runtime/metro/18599__.js";
-import _modDef18600 from "../../../../_runtime/metro/18600__.js";
+import _modDef18643 from "../../../../_runtime/metro/18643__.js";
+import _modDef18644 from "../../../../_runtime/metro/18644__.js";
+import _modDef18645 from "../../../../_runtime/metro/18645__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 function getMediaIcon(activeEvent) {
   if (activeEvent.activeEvent) {
-    const obj2 = { icon: CalendarIcon.CalendarIcon, source: _modDef9224 };
+    const obj2 = { icon: CalendarIcon.CalendarIcon, source: _modDef9260 };
     let tmp6 = obj2;
   } else if (tmp4) {
-    const obj3 = { icon: StageIcon.StageIcon, source: _modDef8225 };
+    const obj3 = { icon: StageIcon.StageIcon, source: _modDef8261 };
     tmp6 = obj3;
   } else if (tmp3) {
-    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18598 };
+    const obj4 = { icon: ScreenIcon.ScreenIcon, source: _modDef18643 };
     tmp6 = obj4;
   } else if (tmp2) {
-    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef18599 };
+    const obj5 = { icon: VideoIcon.VideoIcon, source: _modDef18644 };
     tmp6 = obj5;
   } else if (tmp) {
-    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef18600 };
+    const obj6 = { icon: VoiceNormalIcon.VoiceNormalIcon, source: _modDef18645 };
     tmp6 = obj6;
   } else {
     tmp6 = null;
     if (tmp5) {
-      const obj = { icon: AppsIcon.AppsIcon, source: _modDef6720 };
+      const obj = { icon: AppsIcon.AppsIcon, source: _modDef6754 };
       tmp6 = obj;
     }
   }
   return tmp6;
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { activityWrapper: null, activityIconWrapper: null, activityIconWrapperActive: null, activityIcon: null };
 let size = {
   position: "absolute",

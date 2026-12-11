@@ -171,12 +171,12 @@ let closure_21 = async function _jumpToMessageOrToast() {
     }
   })();
 };
-const getSection = fn(9918).getSection;
+const getSection = fn(9953).getSection;
 const Constants = fn(1071);
 ({ AnalyticsLocations: map1, LinkingTypes: closure_14, Routes: closure_15 } = Constants);
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const StaticChannelRoute = fn(5060).StaticChannelRoute;
-const NotificationTypes = fn(5876).NotificationTypes;
+const StaticChannelRoute = fn(5094).StaticChannelRoute;
+const NotificationTypes = fn(5910).NotificationTypes;
 const constants3 = fn(1112).OpenThreadAnalyticsLocations;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/handlers/handleMessagesTapLink.tsx");
@@ -206,11 +206,11 @@ export function handleMessagesTapLink(tapLinkData) {
                 const obj17 = ActionSheetActionCreatorsDefault;
                 const obj7 = { guildId: guild_id };
                 obj17.openLazy(
-                  asyncRequireImpl(9331, dependencyMap.paths),
+                  asyncRequireImpl(9367, dependencyMap.paths),
                   "GuildProfileActionSheet:" + guild_id,
                   obj7,
                 );
-                const tmp95 = asyncRequireImpl(9331, dependencyMap.paths);
+                const tmp95 = asyncRequireImpl(9367, dependencyMap.paths);
               }
             }
             break;
@@ -450,7 +450,7 @@ export function handleMessagesTapLink(tapLinkData) {
                   constants.MESSAGE_EMBED,
                 );
               } else {
-                const tmp104 = asyncRequireImpl(12010, dependencyMap.paths);
+                const tmp104 = asyncRequireImpl(12053, dependencyMap.paths);
                 const obj45 = { location: constants.MESSAGE_EMBED, messageId: data.message.id, notificationType: null };
                 let TOP_MESSAGE_PUSH = data.notificationType;
                 if (TOP_MESSAGE_PUSH == null) {

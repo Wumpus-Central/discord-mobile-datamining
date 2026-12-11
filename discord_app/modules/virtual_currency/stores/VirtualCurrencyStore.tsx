@@ -7,15 +7,6 @@ class VirtualCurrencyStore extends Store {
   constructor() {
     closure_0 = undefined;
     obj = {
-      VIRTUAL_CURRENCY_REDEEM_START(skuId) {
-        return closure_0.handleRedeemVirtualCurrencyStart(skuId);
-      },
-      VIRTUAL_CURRENCY_REDEEM_SUCCESS(entitlements) {
-        return closure_0.handleRedeemVirtualCurrencySuccess(entitlements);
-      },
-      VIRTUAL_CURRENCY_REDEEM_FAIL(error) {
-        return closure_0.handleRedeemVirtualCurrencyFail(error);
-      },
       VIRTUAL_CURRENCY_BALANCE_FETCH(arg0) {
         return closure_0.handleBalanceFetch(arg0);
       },
@@ -52,10 +43,6 @@ class VirtualCurrencyStore extends Store {
     };
     tmp21 = new tmp2(closure_0(closure_1[1]), obj, new.target, tmp2, tmp, new.target, undefined);
     closure_0 = tmp21;
-    tmp21._entitlements = null;
-    tmp21._redeemingSkuId = null;
-    tmp21._isRedeemingVirtualCurrency = false;
-    tmp21._redeemVirtualCurrencyError = null;
     tmp21._balance = null;
     tmp21._fetchBalanceError = null;
     tmp21._isFetchingBalance = false;
@@ -68,30 +55,6 @@ class VirtualCurrencyStore extends Store {
   }
 }
 const prototype = VirtualCurrencyStore.prototype;
-Object.defineProperty(prototype, "redeemError", {
-  get: function redeemError() {
-    return this._redeemVirtualCurrencyError;
-  },
-  set: undefined,
-});
-Object.defineProperty(prototype, "isRedeeming", {
-  get: function isRedeeming() {
-    return this._isRedeemingVirtualCurrency;
-  },
-  set: undefined,
-});
-Object.defineProperty(prototype, "redeemingSkuId", {
-  get: function redeemingSkuId() {
-    return this._redeemingSkuId;
-  },
-  set: undefined,
-});
-Object.defineProperty(prototype, "entitlements", {
-  get: function entitlements() {
-    return this._entitlements;
-  },
-  set: undefined,
-});
 Object.defineProperty(prototype, "balance", {
   get: function balance() {
     return this._balance;
@@ -195,23 +158,6 @@ prototype["handleTotalRedeemedFetchFail"] = function handleTotalRedeemedFetchFai
   this._isFetchingTotalRedeemed = false;
   this._fetchTotalRedeemedError = error.error;
 };
-prototype["handleRedeemVirtualCurrencyStart"] = function handleRedeemVirtualCurrencyStart(skuId) {
-  this._entitlements = null;
-  this._redeemingSkuId = skuId.skuId;
-  this._redeemVirtualCurrencyError = null;
-  this._isRedeemingVirtualCurrency = true;
-};
-prototype["handleRedeemVirtualCurrencySuccess"] = function handleRedeemVirtualCurrencySuccess(entitlements) {
-  this._entitlements = entitlements.entitlements;
-  this._redeemingSkuId = null;
-  this._isRedeemingVirtualCurrency = false;
-};
-prototype["handleRedeemVirtualCurrencyFail"] = function handleRedeemVirtualCurrencyFail(error) {
-  this._entitlements = null;
-  this._redeemVirtualCurrencyError = error.error;
-  this._redeemingSkuId = null;
-  this._isRedeemingVirtualCurrency = false;
-};
 prototype["handleOnboardingModalOpen"] = function handleOnboardingModalOpen(arg0) {
   if (arg0 == null) {
     throw new TypeError("Cannot destructure 'undefined' or 'null'.");
@@ -220,17 +166,72 @@ prototype["handleOnboardingModalOpen"] = function handleOnboardingModalOpen(arg0
     this._onboardingModalOpenedPrior = true;
   }
 };
-prototype["handleOnboardingModalReset"] = function handleOnboardingModalReset(arg0) {
+function handleOnboardingModalReset(arg0) {
   if (arg0 == null) {
     throw new TypeError("Cannot destructure 'undefined' or 'null'.");
   } else {
     const self = this;
     this._onboardingModalOpenedPrior = false;
   }
-};
+}
+prototype["handleOnboardingModalReset"] = handleOnboardingModalReset;
 VirtualCurrencyStore.displayName = "VirtualCurrencyStore";
-const virtualCurrencyStore = new VirtualCurrencyStore();
+const object = new Object(
+  DispatcherDefault,
+  {
+    VIRTUAL_CURRENCY_BALANCE_FETCH(arg0) {
+      return closure_0.handleBalanceFetch(arg0);
+    },
+    VIRTUAL_CURRENCY_BALANCE_FETCH_SUCCESS(balance) {
+      return closure_0.handleBalanceFetchSuccess(balance);
+    },
+    VIRTUAL_CURRENCY_BALANCE_FETCH_FAIL(error) {
+      return closure_0.handleBalanceFetchFail(error);
+    },
+    VIRTUAL_CURRENCY_BALANCE_UPDATE(arg0) {
+      return closure_0.handleBalanceUpdate(arg0);
+    },
+    VIRTUAL_CURRENCY_TOTAL_REDEEMED_FETCH(arg0) {
+      return closure_0.handleTotalRedeemedFetch(arg0);
+    },
+    VIRTUAL_CURRENCY_TOTAL_REDEEMED_FETCH_SUCCESS(totalRedeemed) {
+      return closure_0.handleTotalRedeemedFetchSuccess(totalRedeemed);
+    },
+    VIRTUAL_CURRENCY_TOTAL_REDEEMED_FETCH_FAIL(error) {
+      return closure_0.handleTotalRedeemedFetchFail(error);
+    },
+    VIRTUAL_CURRENCY_ONBOARDING_MODAL_OPEN(arg0) {
+      return closure_0.handleOnboardingModalOpen(arg0);
+    },
+    VIRTUAL_CURRENCY_ONBOARDING_MODAL_RESET(arg0) {
+      return closure_0.handleOnboardingModalReset(arg0);
+    },
+    LOGIN_SUCCESS() {
+      return closure_0.handleBalanceStateReset();
+    },
+    VIRTUAL_CURRENCY_SET_BALANCE_PILL_OVERLAY(balancePillOverlay) {
+      const result = closure_0.setBalancePillOverlay(balancePillOverlay.balancePillOverlay);
+    },
+  },
+  tmp,
+  VirtualCurrencyStore,
+  Object,
+  prototype,
+  new.target,
+  undefined,
+  handleOnboardingModalReset,
+  dependencyMap,
+);
+let closure_129_0 = object;
+object._balance = null;
+object._fetchBalanceError = null;
+object._isFetchingBalance = false;
+object._totalRedeemed = null;
+object._fetchTotalRedeemedError = null;
+object._isFetchingTotalRedeemed = false;
+object._onboardingModalOpenedPrior = false;
+object._balancePillOverlay = false;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/virtual_currency/stores/VirtualCurrencyStore.tsx");
 
-export default virtualCurrencyStore;
+export default object;

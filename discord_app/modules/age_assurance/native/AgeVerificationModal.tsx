@@ -93,6 +93,7 @@ function AgeVerifyScreen(onComplete) {
     javaScriptEnabled: true,
     javaScriptCanOpenWindowsAutomatically: true,
     source: null,
+    originWhitelist: null,
     onMessage: null,
     onShouldStartLoadWithRequest: null,
     injectedJavaScript:
@@ -103,6 +104,7 @@ function AgeVerifyScreen(onComplete) {
   const intl = onComplete(callback[4]).intl;
   obj.accessibilityLabel = intl.string(onClose(callback[5]).eKo6mw);
   obj.source = { uri: onComplete.webviewUrl };
+  obj.originWhitelist = originWhitelist;
   obj.onMessage = callback1;
   obj.onShouldStartLoadWithRequest = callback2;
   return jsx(onClose(callback[3]), {
@@ -113,6 +115,7 @@ function AgeVerifyScreen(onComplete) {
     javaScriptEnabled: true,
     javaScriptCanOpenWindowsAutomatically: true,
     source: null,
+    originWhitelist: null,
     onMessage: null,
     onShouldStartLoadWithRequest: null,
     injectedJavaScript:
@@ -122,10 +125,11 @@ function AgeVerifyScreen(onComplete) {
   });
 }
 let jsx = fn(21).jsx;
+const originWhitelist = ["http://*", "https://*", "about:blank", "about:srcdoc"];
 const constants = { VERIFY_AGE: "VERIFY_AGE" };
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 const obj2 = { headerStyle: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
-let closure_8 = createStyles.createStyles(obj2);
+let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/native/AgeVerificationModal.tsx");
 
@@ -137,7 +141,7 @@ export default function AgeVerificationModal(webviewUrl) {
   if (flag === undefined) {
     flag = false;
   }
-  const tmp = closure_8();
+  const tmp = closure_9();
   jsx = tmp;
   let intl = webviewUrl(onClose[4]).intl;
   const stringResult = intl.string(webviewUrl(onClose[4]).t.wJVyYR);
@@ -160,7 +164,7 @@ export default function AgeVerificationModal(webviewUrl) {
       const arr = onComplete(onClose[8]);
     }
     return {
-      [closure_2_6.VERIFY_AGE]: {
+      [closure_2_7.VERIFY_AGE]: {
         headerStyle: headerStyle.headerStyle,
         headerTitle,
         headerLeft() {

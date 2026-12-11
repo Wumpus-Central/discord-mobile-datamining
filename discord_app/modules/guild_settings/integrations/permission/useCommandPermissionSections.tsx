@@ -13,7 +13,7 @@ import IntegrationPermissionStore from "IntegrationPermissionStore.tsx";
 
 require = fn;
 const Permissions = fn(1071).Permissions;
-let closure_11 = fn(6690).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
+let closure_11 = fn(6724).APPLICATION_COMMAND_PERMISSIONS_LIMIT;
 const size = fn(2);
 const result = size.fileFinishedImporting(
   "modules/guild_settings/integrations/permission/useCommandPermissionSections.tsx",

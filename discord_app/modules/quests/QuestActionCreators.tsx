@@ -356,8 +356,8 @@ let closure_23 = async function _fetchCurrentQuests() {
         } else if (arg0 !== 2) {
           closure_129_1 = value;
           quests2 = closure_129_1.body.quests;
-          const found = quests2.filter((item) => closure_1_0(9659).isQuestWithKnownConfigVersion(item));
-          closure_129_3 = found.map((item) => closure_1_0(9659).questWithUserStatusFromServer(item));
+          const found = quests2.filter((item) => closure_1_0(9694).isQuestWithKnownConfigVersion(item));
+          closure_129_3 = found.map((item) => closure_1_0(9694).questWithUserStatusFromServer(item));
           closure_129_4 = closure_129_1.body.quest_enrollment_blocked_until;
           closure_129_5 = closure_129_1.body.quest_access_suspended_until;
           closure_129_6 = closure_129_3.filter((userStatus) => {
@@ -392,7 +392,7 @@ let closure_23 = async function _fetchCurrentQuests() {
           obj10.data = obj11;
           closure_130_1(closure_130_2[17]).addBreadcrumb(obj10);
           const excluded_quests = closure_129_1.body.excluded_quests;
-          closure_129_13 = excluded_quests.map((item) => closure_1_0(9659).excludedQuestFromServer(item));
+          closure_129_13 = excluded_quests.map((item) => closure_1_0(9694).excludedQuestFromServer(item));
           const obj9 = closure_130_1(closure_130_2[17]);
           const obj13 = {
             type: "QUESTS_FETCH_CURRENT_QUESTS_SUCCESS",
@@ -622,6 +622,17 @@ let closure_26 = async function _enrollInQuest(arg0, arg1) {
     }
   })();
 };
+let closure_27 = async function _checkInPlatformQuest() {
+  closure_2 = tmp2;
+  closure_1 = tmp5;
+  const HTTP = HTTPUtils.HTTP;
+  await HTTP.post({ url: closure_2_16.QUESTS_IN_PLATFORM_CHECK(closure_0), rejectWithError: true });
+  closure_129_0 = value;
+  closure_129_1 = closure_130_0(closure_130_2[16]).questUserStatusFromServer(closure_129_0.body.quest_user_status);
+  closure_130_0(closure_130_2[16]);
+  closure_130_1(closure_130_2[13]).dispatch({ type: "QUESTS_IN_PLATFORM_CHECK_SUCCESS", userStatus: closure_129_1 });
+  return closure_129_1;
+};
 function claimQuestReward(id, defaultPlatform, QUEST_HOME_MOBILE) {
   value = map.get(id);
   if (null != value) {
@@ -629,7 +640,7 @@ function claimQuestReward(id, defaultPlatform, QUEST_HOME_MOBILE) {
   } else {
     const tmp4 = (function trackClaimQuestReward() {
       const self = this;
-      const apply = closure_1_29.apply;
+      const apply = closure_1_30.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
@@ -641,7 +652,7 @@ function claimQuestReward(id, defaultPlatform, QUEST_HOME_MOBILE) {
     return tmp4;
   }
 }
-let closure_29 = async function _trackClaimQuestReward(arg0) {
+let closure_30 = async function _trackClaimQuestReward(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -675,7 +686,7 @@ let closure_29 = async function _trackClaimQuestReward(arg0) {
           const obj4 = {
             value: (function performClaimQuestReward() {
               const self = this;
-              const apply = closure_1_30.apply;
+              const apply = closure_1_31.apply;
               if (typeof apply === "unknown") {
                 let applyArgumentsResult = HermesBuiltin.applyArguments(self);
               } else {
@@ -689,20 +700,20 @@ let closure_29 = async function _trackClaimQuestReward(arg0) {
         }
       } else if (1 === tmp7) {
         c6 = 0;
-        closure_132_27.delete(closure_131_0);
+        closure_132_28.delete(closure_131_0);
         throw closure_5;
       } else if (arg0 === 1) {
         c8 = 3;
         throw value;
       } else if (arg0 === 2) {
         c6 = 0;
-        closure_132_27.delete(closure_131_0);
+        closure_132_28.delete(closure_131_0);
         c8 = 3;
         const obj5 = { value, done: true };
         return obj5;
       } else {
         c6 = 0;
-        closure_132_27.delete(closure_131_0);
+        closure_132_28.delete(closure_131_0);
         c8 = 3;
         const obj = { value, done: true };
         return obj;
@@ -718,7 +729,7 @@ let closure_29 = async function _trackClaimQuestReward(arg0) {
     }
   }
 };
-let closure_30 = async function _performClaimQuestReward() {
+let closure_31 = async function _performClaimQuestReward() {
   c7 = 0;
   c8 = 0;
   c6 = 0;
@@ -822,7 +833,7 @@ let closure_30 = async function _performClaimQuestReward() {
     }
   })();
 };
-let closure_31 = async function _fetchQuestRewardCode() {
+let closure_32 = async function _fetchQuestRewardCode() {
   c5 = 0;
   c6 = 0;
   c4 = 0;
@@ -906,7 +917,7 @@ let closure_31 = async function _fetchQuestRewardCode() {
     }
   })();
 };
-let closure_32 = async function _dismissQuestContent() {
+let closure_33 = async function _dismissQuestContent() {
   c7 = 0;
   c8 = 0;
   c6 = 0;
@@ -1071,7 +1082,7 @@ let closure_32 = async function _dismissQuestContent() {
     }
   })();
 };
-let closure_33 = async function _completeQuestPreview(arg0) {
+let closure_34 = async function _completeQuestPreview(arg0) {
   closure_3 = tmp3;
   closure_130_0 = closure_0;
   let num7 = closure_1;
@@ -1111,7 +1122,7 @@ let closure_33 = async function _completeQuestPreview(arg0) {
   }
   return value;
 };
-let closure_34 = async function _resetQuestPreviewStatus(arg0) {
+let closure_35 = async function _resetQuestPreviewStatus(arg0) {
   closure_2 = tmp3;
   closure_129_0 = closure_0;
   const HTTP = HTTPUtils.HTTP;
@@ -1141,7 +1152,7 @@ let closure_34 = async function _resetQuestPreviewStatus(arg0) {
   }
   return value;
 };
-let closure_35 = async function _resetQuestSeriesRewardPreviewStatus(arg0) {
+let closure_36 = async function _resetQuestSeriesRewardPreviewStatus(arg0) {
   if (c1 === 2) {
     c1 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1192,7 +1203,7 @@ let closure_35 = async function _resetQuestSeriesRewardPreviewStatus(arg0) {
     }
   }
 };
-let closure_36 = async function _resetQuestDismissibilityStatus(arg0) {
+let closure_37 = async function _resetQuestDismissibilityStatus(arg0) {
   closure_2 = tmp3;
   closure_129_0 = closure_0;
   DispatcherDefault.dispatch({ type: "QUESTS_DOCK_RESET_SOFT_DISMISSAL" });
@@ -1223,7 +1234,7 @@ let closure_36 = async function _resetQuestDismissibilityStatus(arg0) {
   }
   return value;
 };
-let closure_37 = async function _fetchClaimedQuests() {
+let closure_38 = async function _fetchClaimedQuests() {
   if (c5 === 2) {
     c5 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1301,7 +1312,7 @@ let closure_37 = async function _fetchClaimedQuests() {
     }
   }
 };
-let closure_38 = async function _fetchQuestToDeliver(arg0) {
+let closure_39 = async function _fetchQuestToDeliver(arg0) {
   if (c10 === 2) {
     c10 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1774,7 +1785,7 @@ let closure_38 = async function _fetchQuestToDeliver(arg0) {
     }
   }
 };
-let closure_39 = async function _fetchEarnedQuestToDeliver(arg0) {
+let closure_40 = async function _fetchEarnedQuestToDeliver(arg0) {
   closure_0 = arg0;
   closure_2 = arg2;
   c8 = 0;
@@ -1831,7 +1842,7 @@ let closure_39 = async function _fetchEarnedQuestToDeliver(arg0) {
                 if (content != null) {
                   value = content.get(item);
                 }
-                return !closure_0(9694).earnedDecisionIsValid(value);
+                return !closure_0(9729).earnedDecisionIsValid(value);
               });
               closure_132_2 = found;
               if (0 !== found.length) {
@@ -1908,7 +1919,7 @@ let closure_39 = async function _fetchEarnedQuestToDeliver(arg0) {
                   if (obj.isQuestWithKnownConfigVersion(tmp)) {
                     tmp2 = tmp;
                   }
-                  obj = closure_0(9659);
+                  obj = closure_0(9694);
                 }
                 items[1] = tmp2;
                 return items;
@@ -1952,7 +1963,7 @@ let closure_39 = async function _fetchEarnedQuestToDeliver(arg0) {
     }
   })();
 };
-let closure_40 = async function _updateVideoProgress() {
+let closure_41 = async function _updateVideoProgress() {
   c4 = 0;
   c3 = 0;
   return (async (arg0, value) => {
@@ -2026,7 +2037,7 @@ let closure_40 = async function _updateVideoProgress() {
     }
   })();
 };
-let closure_41 = async function _fetchVideoTranscript(arg0) {
+let closure_42 = async function _fetchVideoTranscript(arg0) {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -2139,7 +2150,7 @@ let closure_41 = async function _fetchVideoTranscript(arg0) {
     }
   }
 };
-let closure_42 = async function _fetchQuest() {
+let closure_43 = async function _fetchQuest() {
   closure_2 = tmp2;
   closure_1 = tmp5;
   const HTTP = HTTPUtils.HTTP;
@@ -2147,7 +2158,7 @@ let closure_42 = async function _fetchQuest() {
   closure_129_0 = value;
   return closure_130_0(closure_130_2[16]).questConfigFromServer(closure_129_0.body);
 };
-let closure_43 = async function _fetchQuestPreview() {
+let closure_44 = async function _fetchQuestPreview() {
   c5 = 0;
   c6 = 0;
   c4 = 0;
@@ -2231,7 +2242,7 @@ let closure_43 = async function _fetchQuestPreview() {
     }
   })();
 };
-let closure_45 = async function _fetchQuestHomeHero() {
+let closure_46 = async function _fetchQuestHomeHero() {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -2284,7 +2295,7 @@ let closure_45 = async function _fetchQuestHomeHero() {
                 const lastFetchedQuestHomeHero = fetchingAdToDeliverByPlacement.getLastFetchedQuestHomeHero();
                 if (null != lastFetchedQuestHomeHero) {
                   const _Date2 = Date;
-                  if (Date.now() - lastFetchedQuestHomeHero <= closure_2_44) {
+                  if (Date.now() - lastFetchedQuestHomeHero <= closure_2_45) {
                     c7 = 3;
                     return { value: "JSON", done: null };
                   }
@@ -2512,7 +2523,7 @@ let closure_45 = async function _fetchQuestHomeHero() {
     }
   }
 };
-let closure_46 = async function _fetchQuestHomeHeroPreview(arg0) {
+let closure_47 = async function _fetchQuestHomeHeroPreview(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -2732,7 +2743,7 @@ function claimQuestSeriesReward(id, QUEST_HOME_HERO) {
   } else {
     const tmp3 = (function trackClaimQuestSeriesReward() {
       const self = this;
-      const apply = closure_1_50.apply;
+      const apply = closure_1_51.apply;
       if (typeof apply === "unknown") {
         let applyArgumentsResult = HermesBuiltin.applyArguments(self);
       } else {
@@ -2744,7 +2755,7 @@ function claimQuestSeriesReward(id, QUEST_HOME_HERO) {
     return tmp3;
   }
 }
-let closure_49 = async function _claimRewardModalReward() {
+let closure_50 = async function _claimRewardModalReward() {
   closure_4 = tmp2;
   if (null == closure_3) {
     return claimQuestReward(tmp23, tmp24, tmp25);
@@ -2758,7 +2769,7 @@ let closure_49 = async function _claimRewardModalReward() {
   }
   return closure_132_0;
 };
-let closure_50 = async function _trackClaimQuestSeriesReward(arg0) {
+let closure_51 = async function _trackClaimQuestSeriesReward(arg0) {
   if (c7 === 2) {
     c7 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -2792,7 +2803,7 @@ let closure_50 = async function _trackClaimQuestSeriesReward(arg0) {
           const obj4 = {
             value: (function performClaimQuestSeriesReward() {
               const self = this;
-              const apply = closure_1_51.apply;
+              const apply = closure_1_52.apply;
               if (typeof apply === "unknown") {
                 let applyArgumentsResult = HermesBuiltin.applyArguments(self);
               } else {
@@ -2806,20 +2817,20 @@ let closure_50 = async function _trackClaimQuestSeriesReward(arg0) {
         }
       } else if (1 === tmp7) {
         c5 = 0;
-        closure_131_47.delete(closure_130_0);
+        closure_131_48.delete(closure_130_0);
         throw closure_4;
       } else if (arg0 === 1) {
         c7 = 3;
         throw value;
       } else if (arg0 === 2) {
         c5 = 0;
-        closure_131_47.delete(closure_130_0);
+        closure_131_48.delete(closure_130_0);
         c7 = 3;
         const obj5 = { value, done: true };
         return obj5;
       } else {
         c5 = 0;
-        closure_131_47.delete(closure_130_0);
+        closure_131_48.delete(closure_130_0);
         c7 = 3;
         const obj = { value, done: true };
         return obj;
@@ -2835,7 +2846,7 @@ let closure_50 = async function _trackClaimQuestSeriesReward(arg0) {
     }
   }
 };
-let closure_51 = async function _performClaimQuestSeriesReward() {
+let closure_52 = async function _performClaimQuestSeriesReward() {
   closure_1 = arg1;
   c6 = 0;
   c7 = 0;
@@ -2991,9 +3002,9 @@ let closure_51 = async function _performClaimQuestSeriesReward() {
     }
   })();
 };
-const getVisibleGuildIdsMethod = fn(9687).getVisibleGuildIdsMethod;
-const FetchStatus = fn(9652).FetchStatus;
-const QuestConstants = fn(6069);
+const getVisibleGuildIdsMethod = fn(9722).getVisibleGuildIdsMethod;
+const FetchStatus = fn(9687).FetchStatus;
+const QuestConstants = fn(6103);
 ({
   EMPTY_AD_DECISION_DATA: closure_12,
   ORBS_INTRO_QUEST_ID: map1,
@@ -3003,9 +3014,9 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, Endpoints: closure_16 } = Constants);
 let closure_17 = new LoggerDefault("QuestActionCreators");
 let items = [
-  fn(6072).QuestContent.QUEST_BAR,
-  fn(6072).QuestContent.QUEST_BAR_V2,
-  fn(6072).QuestContent.QUEST_BAR_MOBILE,
+  fn(6106).QuestContent.QUEST_BAR,
+  fn(6106).QuestContent.QUEST_BAR_V2,
+  fn(6106).QuestContent.QUEST_BAR_MOBILE,
 ];
 const set = new Set(items);
 const QuestEnrollmentResultType = {
@@ -3014,7 +3025,7 @@ const QuestEnrollmentResultType = {
   PREVIOUS_IN_FLIGHT_REQUEST: "previous_in_flight_request",
 };
 let map = new Map();
-let closure_44 = 5 * DurationsDefault.Millis.MINUTE;
+let closure_45 = 5 * DurationsDefault.Millis.MINUTE;
 map1 = new Map();
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/QuestActionCreators.tsx");
@@ -3071,10 +3082,20 @@ export function enrollInQuest() {
   }
   return applyArgumentsResult;
 }
+export function checkInPlatformQuest() {
+  const self = this;
+  const apply = closure_27.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
 export { claimQuestReward };
 export function fetchQuestRewardCode() {
   const self = this;
-  const apply = closure_31.apply;
+  const apply = closure_32.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3084,7 +3105,7 @@ export function fetchQuestRewardCode() {
 }
 export function dismissQuestContent() {
   const self = this;
-  const apply = closure_32.apply;
+  const apply = closure_33.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3097,7 +3118,7 @@ export function dismissProgressTrackingFailureNotice(streamKey) {
 }
 export function completeQuestPreview() {
   const self = this;
-  const apply = closure_33.apply;
+  const apply = closure_34.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3107,7 +3128,7 @@ export function completeQuestPreview() {
 }
 export function resetQuestPreviewStatus() {
   const self = this;
-  const apply = closure_34.apply;
+  const apply = closure_35.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3117,7 +3138,7 @@ export function resetQuestPreviewStatus() {
 }
 export function resetQuestSeriesRewardPreviewStatus() {
   const self = this;
-  const apply = closure_35.apply;
+  const apply = closure_36.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3127,7 +3148,7 @@ export function resetQuestSeriesRewardPreviewStatus() {
 }
 export function resetQuestDismissibilityStatus() {
   const self = this;
-  const apply = closure_36.apply;
+  const apply = closure_37.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3147,7 +3168,7 @@ export function questsVisibleMobileMessagesChanged(payload) {
 }
 export function fetchClaimedQuests() {
   const self = this;
-  const apply = closure_37.apply;
+  const apply = closure_38.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3168,7 +3189,7 @@ export function resetOptimisticProgress(questId) {
 }
 export function fetchQuestToDeliver() {
   const self = this;
-  const apply = closure_38.apply;
+  const apply = closure_39.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3176,10 +3197,10 @@ export function fetchQuestToDeliver() {
   }
   return applyArgumentsResult;
 }
-export const clearQuestAdDecision = fn(9819).clearQuestAdDecision;
+export const clearQuestAdDecision = fn(9854).clearQuestAdDecision;
 export function fetchEarnedQuestToDeliver() {
   const self = this;
-  const apply = closure_39.apply;
+  const apply = closure_40.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3192,7 +3213,7 @@ export function updatePrevRestingQuestDockMode(mode) {
 }
 export function updateVideoProgress() {
   const self = this;
-  const apply = closure_40.apply;
+  const apply = closure_41.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3202,7 +3223,7 @@ export function updateVideoProgress() {
 }
 export function fetchVideoTranscript() {
   const self = this;
-  const apply = closure_41.apply;
+  const apply = closure_42.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3224,7 +3245,7 @@ export function updateQuestDockExpandedOnScreen(isExpandedOnScreen) {
 }
 export function fetchQuest() {
   const self = this;
-  const apply = closure_42.apply;
+  const apply = closure_43.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3234,7 +3255,7 @@ export function fetchQuest() {
 }
 export function fetchQuestPreview() {
   const self = this;
-  const apply = closure_43.apply;
+  const apply = closure_44.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3244,7 +3265,7 @@ export function fetchQuestPreview() {
 }
 export function fetchQuestHomeHero() {
   const self = this;
-  const apply = closure_45.apply;
+  const apply = closure_46.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3254,7 +3275,7 @@ export function fetchQuestHomeHero() {
 }
 export function fetchQuestHomeHeroPreview() {
   const self = this;
-  const apply = closure_46.apply;
+  const apply = closure_47.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -3265,7 +3286,7 @@ export function fetchQuestHomeHeroPreview() {
 export { claimQuestSeriesReward };
 export function claimRewardModalReward() {
   const self = this;
-  const apply = closure_49.apply;
+  const apply = closure_50.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

@@ -2121,7 +2121,7 @@ let closure_28 = async function _runGuarded(arg0) {
 };
 const Constants = fn(1071);
 ({ AbortCodes, Endpoints: closure_10, JoinGuildSources: closure_11, PlatformTypes } = Constants);
-let closure_12 = fn(6544).NotificationAuthorizationStatus;
+let closure_12 = fn(6578).NotificationAuthorizationStatus;
 let items = [, ,];
 ({
   USER_GUILD_JOIN_LARGE_GUILD_UNDERAGE_DISALLOWED: arr[0],
@@ -2131,7 +2131,7 @@ let items = [, ,];
 const set = new Set(items);
 const set1 = new Set(Object.values(PlatformTypes));
 const waterwheels = "waterwheels";
-const set2 = new Set(Object.values(fn(5239).GuildJoinRequestApplicationStatuses));
+const set2 = new Set(Object.values(fn(5273).GuildJoinRequestApplicationStatuses));
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/actions/native/useWaterwheelsActions.tsx");
 
@@ -2156,7 +2156,7 @@ export function useWaterwheelsActions() {
           })(type.value.guild_id),
         () => {
           const intl = type(1113).intl;
-          return intl.string(closure_1_1(2685).d6U01J);
+          return intl.string(closure_1_1(2687).d6U01J);
         },
       );
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_CONNECTION === type) {
@@ -2170,21 +2170,21 @@ export function useWaterwheelsActions() {
         },
         () => {
           const intl = type(1113).intl;
-          return intl.string(closure_1_1(2685)["rdTp+3"]);
+          return intl.string(closure_1_1(2687)["rdTp+3"]);
         },
       );
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_URI === type) {
       return runGuarded(
-        () => type(7934).handleClick({ href: type.value.url }),
+        () => type(7970).handleClick({ href: type.value.url }),
         () => {
           const intl = type(1113).intl;
-          return intl.string(closure_1_1(2685)["4a9Wgk"]);
+          return intl.string(closure_1_1(2687)["4a9Wgk"]);
         },
       );
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_NUDGE === type) {
       return runGuarded(requestNotifications, () => {
         const intl = type(1113).intl;
-        return intl.string(closure_1_1(2685)["4BoMhv"]);
+        return intl.string(closure_1_1(2687)["4BoMhv"]);
       });
     } else if (WaterwheelsCardTypes.WaterwheelsActionType.OPEN_GAME === type) {
       return openWaterwheelsGame(type.value.game_id);

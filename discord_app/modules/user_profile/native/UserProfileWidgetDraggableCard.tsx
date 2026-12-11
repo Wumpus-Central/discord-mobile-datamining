@@ -3,7 +3,7 @@ import nativeDefault from "../../../../discord_common/js/packages/tokens/native.
 import _modDef1659 from "../../../../_runtime/metro/01659__.js";
 import Card from "../../../design/components/Card/native/Card.native.tsx";
 import DragHandle from "../../../design/components/DragHandle/native/DragHandle.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/06984_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07018_LegacyBaseButton.js";
 import useSortable from "../../../design/components/DragAndDrop/native/useSortable.native.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = {
   handleCard: { flexDirection: "row", alignItems: "stretch", overflow: "hidden" },
   dragHandleWrapper: { flexDirection: "row", alignItems: "stretch", flexGrow: 0, flexShrink: 1 },
@@ -30,8 +30,13 @@ const memoResult = noop.memo(function UserProfileWidgetDraggableCardBase(isPrevi
   if (flag === undefined) {
     flag = false;
   }
+  ({ onLayout, disabled, accessibilityHint, accessibilityActions, onAccessibilityAction } = isPreview);
   const obj = {
-    onLayout: isPreview.onLayout,
+    onLayout,
+    disabled,
+    accessibilityHint,
+    accessibilityActions,
+    onAccessibilityAction,
     draggable: true,
     radius: 12,
     variant: null,
@@ -88,7 +93,7 @@ export default noop.memo(function UserProfileWidgetDraggableCard(isPreview) {
   if (flag === undefined) {
     flag = false;
   }
-  const sortable = useSortable.useSortable(id);
+  const sortable = useSortable.useSortable(id, isPreview.accessibilityLabel);
   const obj2 = {};
   const merged = Object.assign(sortable.animatedWrapperProps);
   const obj3 = { isPreview: flag };

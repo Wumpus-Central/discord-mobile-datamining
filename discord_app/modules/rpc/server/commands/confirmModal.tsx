@@ -61,7 +61,7 @@ obj[RPCCommands.SHOW_CONFIRM_MODAL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(R
     } else {
       return "confirm" === type ? { confirmed: false } : { acknowledged: false };
     }
-    obj = type(16337);
+    obj = type(16379);
   },
 });
 const result = size.fileFinishedImporting("modules/rpc/server/commands/confirmModal.tsx");

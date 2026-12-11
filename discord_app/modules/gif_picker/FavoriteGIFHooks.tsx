@@ -91,7 +91,7 @@ export function useFavoriteGIFCategories() {
     flag = true;
   }
   let categories;
-  const favoriteGifs = categories(11140).useFrecencySettings(flag).favoriteGifs;
+  const favoriteGifs = categories(11178).useFrecencySettings(flag).favoriteGifs;
   categories = undefined;
   if (favoriteGifs != null) {
     categories = favoriteGifs.categories;

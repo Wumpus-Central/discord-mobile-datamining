@@ -1,7 +1,7 @@
 // discord_app/modules/stage_channels/native/components/StageAudienceActionSheet.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4475 from "../../StageChannel.messages.js";
+import _modDef4509 from "../../StageChannel.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import showUserProfileActionSheetDefault from "../../../user_profile/native/showUserProfileActionSheet.tsx";
 import TableRowGroup from "../../../../design/components/TableRow/native/TableRowGroup.native.tsx";
@@ -49,7 +49,7 @@ function StageAudienceEmptyState() {
   items = [React5(Text_Text.Text, obj2)];
   const obj3 = { style: tmp.centered, variant: "body-sm/normal", color: "text-default", children: null };
   const intl2 = util.intl;
-  obj3.children = intl2.string(_modDef4475.eo2IxJ);
+  obj3.children = intl2.string(_modDef4509.eo2IxJ);
   items[1] = React5(Text_Text.Text, obj3);
   obj.children = items;
   return refs(View, obj);
@@ -61,16 +61,16 @@ function StageAudienceActionSheetContent(channel) {
   channel = channel.channel;
   const tmp = closure_11();
   importDefault = tmp;
-  dependencyMap = channel(6041).useCanModerateRequestToSpeak(channel.id);
-  let obj = channel(6041);
+  dependencyMap = channel(6075).useCanModerateRequestToSpeak(channel.id);
+  let obj = channel(6075);
   const tmp2 = useStageSummaryDefault(channel.id);
-  const canToggleRequestToSpeak = channel(6041).useCanToggleRequestToSpeak(channel);
+  const canToggleRequestToSpeak = channel(6075).useCanToggleRequestToSpeak(channel);
   closure_129_0 = canToggleRequestToSpeak;
-  let obj2 = channel(6041);
-  const sortedRequestToSpeakParticipants = channel(6053).useSortedRequestToSpeakParticipants(channel.id);
+  let obj2 = channel(6075);
+  const sortedRequestToSpeakParticipants = channel(6087).useSortedRequestToSpeakParticipants(channel.id);
   closure_129_1 = sortedRequestToSpeakParticipants;
-  let obj3 = channel(6053);
-  const throttledStageAudience = channel(14355).useThrottledStageAudience(channel.id);
+  let obj3 = channel(6087);
+  const throttledStageAudience = channel(14399).useThrottledStageAudience(channel.id);
   closure_129_2 = throttledStageAudience;
   items = [canToggleRequestToSpeak, sortedRequestToSpeakParticipants, throttledStageAudience];
   const memo = noop.useMemo(() => {
@@ -102,13 +102,13 @@ function StageAudienceActionSheetContent(channel) {
   }, items);
   const obj5 = { scrollable: true, startExpanded: true, dismissAccessibilityLabel: null, header: null, children: null };
   let intl = channel(1113).intl;
-  obj5.dismissAccessibilityLabel = intl.string(_modDef4475["ZSmz+r"]);
+  obj5.dismissAccessibilityLabel = intl.string(_modDef4509["ZSmz+r"]);
   const obj6 = { title: null, subtitle: null };
   let intl2 = channel(1113).intl;
   obj6.title = intl2.string(channel(1113).t.suRApw);
   obj6.subtitle = tmp2;
-  obj5.header = closure_8(channel(7612).BottomSheetTitleHeader, obj6);
-  obj5.children = closure_8(channel(7587).BottomSheetFlashList, {
+  obj5.header = closure_8(channel(7646).BottomSheetTitleHeader, obj6);
+  obj5.children = closure_8(channel(7621).BottomSheetFlashList, {
     contentContainerStyle: tmp.list,
     data: memo,
     renderItem(item) {
@@ -142,12 +142,12 @@ function StageAudienceActionSheetContent(channel) {
     },
     getItemType,
   });
-  return closure_8(channel(7669).ActionSheet, obj5);
+  return closure_8(channel(7703).ActionSheet, obj5);
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = { list: { paddingBottom: nativeDefault.space.PX_16 }, sectionHeader: null, emptyState: null, centered: null };
 let obj3 = { paddingBottom: nativeDefault.space.PX_16 };
 obj.sectionHeader = { paddingTop: nativeDefault.space.PX_24 };
@@ -309,7 +309,7 @@ export default function StageAudienceActionSheet(channelId) {
     const obj2 = { value: tmp2(AnalyticsLocationDefault.AUDIENCE_SHEET).analyticsLocations, children: null };
     const obj3 = { channel: stateFromStores };
     obj2.children = closure_8(StageAudienceActionSheetContent, obj3);
-    tmp5 = closure_8(tmp3(7627).AnalyticsLocationProvider, obj2);
+    tmp5 = closure_8(tmp3(7661).AnalyticsLocationProvider, obj2);
   }
   return tmp5;
 }

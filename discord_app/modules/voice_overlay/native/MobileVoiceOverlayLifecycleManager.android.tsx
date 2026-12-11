@@ -19,18 +19,18 @@ import MobileVoiceOverlayStore from "../../../stores/native/MobileVoiceOverlaySt
 import LifecycleManager from "../../../lib/LifecycleManager.tsx";
 
 require = fn;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5134).GUILD_VOCAL_CHANNELS_KEY;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5168).GUILD_VOCAL_CHANNELS_KEY;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_14, Permissions: closure_15 } = Constants);
-fn(16417);
-fn(16418);
-fn(16419);
-fn(16420);
-fn(7874);
-fn(14620);
-fn(16421);
-fn(16422);
-const registerAsset = fn(8226);
+fn(16459);
+fn(16460);
+fn(16461);
+fn(16462);
+fn(7910);
+fn(14664);
+fn(16463);
+fn(16464);
+const registerAsset = fn(8262);
 let items = [VoiceStateStore, RTCConnectionStore, MediaEngineStore];
 const constants3 = {
   DISABLED: 0,

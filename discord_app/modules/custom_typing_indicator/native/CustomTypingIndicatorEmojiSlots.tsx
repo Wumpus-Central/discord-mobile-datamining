@@ -133,30 +133,30 @@ const EmojiIntention = fn(1392).EmojiIntention;
 const jsx = fn(21).jsx;
 let c7 = 28;
 let items = [
-  fn(17444).EmojiAngryFaceWithHornsIcon,
-  fn(17446).EmojiColdFaceIcon,
-  fn(17448).EmojiCowboyHatFaceIcon,
-  fn(17450).EmojiCryingFaceIcon,
-  fn(17452).EmojiDisguisedFaceIcon,
-  fn(17454).EmojiFaceVomitingIcon,
-  fn(17456).EmojiFaceWithMonocleIcon,
-  fn(17458).EmojiFaceWithSpiralEyesIcon,
-  fn(17460).EmojiMeltingFaceIcon,
-  fn(17462).EmojiMoneyMouthFaceIcon,
-  fn(17464).EmojiNerdFaceIcon,
-  fn(17466).EmojiPartyingFaceIcon,
-  fn(17468).EmojiSalutingFaceIcon,
-  fn(17470).EmojiSkullIcon,
-  fn(17472).EmojiSmilingFaceWithHornsIcon,
-  fn(17474).EmojiSmilingFaceWithSunglassesIcon,
-  fn(17476).EmojiSquintingFaceWithTongueIcon,
-  fn(17478).EmojiUpsideDownFaceIcon,
-  fn(17480).EmojiWoozyFaceIcon,
-  fn(17482).EmojiZanyFaceIcon,
-  fn(17484).EmojiRollingOnTheFloorLaughingIcon,
-  fn(17486).EmojiSmilingFaceWithHeartsIcon,
+  fn(17489).EmojiAngryFaceWithHornsIcon,
+  fn(17491).EmojiColdFaceIcon,
+  fn(17493).EmojiCowboyHatFaceIcon,
+  fn(17495).EmojiCryingFaceIcon,
+  fn(17497).EmojiDisguisedFaceIcon,
+  fn(17499).EmojiFaceVomitingIcon,
+  fn(17501).EmojiFaceWithMonocleIcon,
+  fn(17503).EmojiFaceWithSpiralEyesIcon,
+  fn(17505).EmojiMeltingFaceIcon,
+  fn(17507).EmojiMoneyMouthFaceIcon,
+  fn(17509).EmojiNerdFaceIcon,
+  fn(17511).EmojiPartyingFaceIcon,
+  fn(17513).EmojiSalutingFaceIcon,
+  fn(17515).EmojiSkullIcon,
+  fn(17517).EmojiSmilingFaceWithHornsIcon,
+  fn(17519).EmojiSmilingFaceWithSunglassesIcon,
+  fn(17521).EmojiSquintingFaceWithTongueIcon,
+  fn(17523).EmojiUpsideDownFaceIcon,
+  fn(17525).EmojiWoozyFaceIcon,
+  fn(17527).EmojiZanyFaceIcon,
+  fn(17529).EmojiRollingOnTheFloorLaughingIcon,
+  fn(17531).EmojiSmilingFaceWithHeartsIcon,
 ];
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let closure_9 = createStyles.createStyles({
   slot: { flex: 1, height: 64, alignItems: "center", justifyContent: "center" },
 });
@@ -198,5 +198,5 @@ export default function CustomTypingIndicatorEmojiSlots(emojis) {
       />
     );
   });
-  return jsx(emojis(5724).Stack, { direction: "horizontal", spacing: 8, children: null });
+  return jsx(emojis(5758).Stack, { direction: "horizontal", spacing: 8, children: null });
 }

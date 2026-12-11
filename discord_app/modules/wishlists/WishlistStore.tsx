@@ -20,8 +20,8 @@ prototype["get"] = function get(arg0) {
   }
   return obj;
 };
-prototype["getWishlist"] = function getWishlist(wishlistId) {
-  return this.get(wishlistId).data;
+prototype["getWishlist"] = function getWishlist(firstWishlistId) {
+  return this.get(firstWishlistId).data;
 };
 prototype["getWishlistItems"] = function getWishlistItems(firstWishlistId) {
   const data = this.get(firstWishlistId).data;

@@ -9,7 +9,7 @@ import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
 import haptics_HapticFeedbackTypesDefault from "../../../haptics/HapticFeedbackTypes.tsx";
 import useMountEffectDefault from "../../../../hooks/useMountEffect.tsx";
 import ChatInputUtils from "../../../../utils/native/ChatInputUtils.tsx";
-import BottomSheetModalDefault from "../../../../../_runtime/06956_BottomSheetModal.js";
+import BottomSheetModalDefault from "../../../../../_runtime/06990_BottomSheetModal.js";
 import useCustomKeyboardBottomSheetConfigDefault from "../../../action_sheet/native/useCustomKeyboardBottomSheetConfig.tsx";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -43,7 +43,7 @@ const MetaQuestUtils = fn(1631);
 let closure_11 = MetaQuestUtils.isMetaQuest();
 const PlatformUtils = fn(1381);
 let closure_12 = PlatformUtils.isIOS();
-const createStyles = fn(5204);
+const createStyles = fn(5238);
 let obj = {
   background: {
     backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND,

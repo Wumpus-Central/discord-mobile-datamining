@@ -5,7 +5,7 @@ import GameStore from "../../games/GameStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
-fn(9480).SIMILAR_GAMES_BLOCKED_GAME_IDS;
+fn(9516).SIMILAR_GAMES_BLOCKED_GAME_IDS;
 let closure_5 = [];
 const similarGames = [];
 const size = fn(2);
@@ -16,7 +16,7 @@ export default function useSimilarGames(arg0) {
   if (tmp) {
     tmp = !set.has(arg0);
   }
-  const similarGameIds = data(9479).useSimilarGameIds(arg0, tmp);
+  const similarGameIds = data(9515).useSimilarGameIds(arg0, tmp);
   ({ data, isLoading, error } = similarGameIds);
   if (!tmp) {
     let tmp6 = closure_5;
@@ -24,9 +24,9 @@ export default function useSimilarGames(arg0) {
     tmp6 = data;
   }
   data = tmp6;
-  const obj = data(9479);
-  const games = data(9327).useGames(tmp6);
-  const tmp3Result = data(9327);
+  const obj = data(9515);
+  const games = data(9363).useGames(tmp6);
+  const tmp3Result = data(9363);
   items = [GameStore];
   const items1 = [tmp6];
   const stateFromStores = data(504).useStateFromStores(

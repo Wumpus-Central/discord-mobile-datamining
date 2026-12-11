@@ -1,18 +1,18 @@
 // discord_app/modules/conjure/home/conjureHomeShowcaseTiles.tsx
-import _modDef4345 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4379 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
-const items = [{ id: "apps", title: _modDef4345["bvcT/Q"], description: _modDef4345.ArcJqa }, , , , ,];
-const obj = { id: "apps", title: _modDef4345["bvcT/Q"], description: _modDef4345.ArcJqa };
-items[1] = { id: "bots", title: _modDef4345.KBHZfO, description: _modDef4345.qNmKhG };
-const obj2 = { id: "bots", title: _modDef4345.KBHZfO, description: _modDef4345.qNmKhG };
-items[2] = { id: "games", title: _modDef4345["JU01/4"], description: _modDef4345.FXwLsv };
-const obj3 = { id: "games", title: _modDef4345["JU01/4"], description: _modDef4345.FXwLsv };
-items[3] = { id: "automod", title: _modDef4345["+EKk4D"], description: _modDef4345.fpXK3z };
-const obj4 = { id: "automod", title: _modDef4345["+EKk4D"], description: _modDef4345.fpXK3z };
-items[4] = { id: "overlay-widgets", title: _modDef4345.uVOH1p, description: _modDef4345.zm7y9u };
-const obj5 = { id: "overlay-widgets", title: _modDef4345.uVOH1p, description: _modDef4345.zm7y9u };
-items[5] = { id: "profile-widgets", title: _modDef4345.GUb2zA, description: _modDef4345["v+F6qW"] };
+const items = [{ id: "apps", title: _modDef4379["bvcT/Q"], description: _modDef4379.ArcJqa }, , , , ,];
+const obj = { id: "apps", title: _modDef4379["bvcT/Q"], description: _modDef4379.ArcJqa };
+items[1] = { id: "bots", title: _modDef4379.KBHZfO, description: _modDef4379.qNmKhG };
+const obj2 = { id: "bots", title: _modDef4379.KBHZfO, description: _modDef4379.qNmKhG };
+items[2] = { id: "games", title: _modDef4379["JU01/4"], description: _modDef4379.FXwLsv };
+const obj3 = { id: "games", title: _modDef4379["JU01/4"], description: _modDef4379.FXwLsv };
+items[3] = { id: "automod", title: _modDef4379["+EKk4D"], description: _modDef4379.fpXK3z };
+const obj4 = { id: "automod", title: _modDef4379["+EKk4D"], description: _modDef4379.fpXK3z };
+items[4] = { id: "overlay-widgets", title: _modDef4379.uVOH1p, description: _modDef4379.zm7y9u };
+const obj5 = { id: "overlay-widgets", title: _modDef4379.uVOH1p, description: _modDef4379.zm7y9u };
+items[5] = { id: "profile-widgets", title: _modDef4379.GUb2zA, description: _modDef4379["v+F6qW"] };
 const result = size.fileFinishedImporting("modules/conjure/home/conjureHomeShowcaseTiles.tsx");
 
 export const CONJURE_HOME_SHOWCASE_TILES = items;
