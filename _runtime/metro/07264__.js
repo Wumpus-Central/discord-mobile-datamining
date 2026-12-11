@@ -1,25 +1,20 @@
 // === Module 7264: ? ===
 
 // Module 7264
+import _mod7249 from "module_7249" /* 7249 */;
 import _mod7265 from "module_7265" /* 7265 */;
 
 
-export default function _inherits(value, fn) {
-  if (typeof fn !== "function") {
-    if (null !== fn) {
-      const _TypeError = TypeError;
-      const typeError = new TypeError("Super expression must either be null or a function");
-      throw typeError;
-    }
-  }
-  let prototype = fn;
+export default function _possibleConstructorReturn(arg0, fn) {
   if (fn) {
-    prototype = fn.prototype;
+    _mod7249;
+    return fn;
   }
-  value.prototype = Object.create(prototype, { constructor: { value, writable: true, configurable: true } });
-  Object.defineProperty(value, "prototype", { writable: false });
-  if (fn) {
-    _mod7265(value, fn);
+  if (undefined !== fn) {
+    const _TypeError = TypeError;
+    const typeError = new TypeError("Derived constructors may only return object or undefined");
+    throw typeError;
+  } else {
+    return _mod7265(arg0);
   }
-  const obj = { constructor: { value, writable: true, configurable: true } };
 };

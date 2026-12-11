@@ -1,9 +1,7 @@
 // === Module 6997: ? ===
 
 // Module 6997
-import _mod19 from "module_19" /* 19 */;
+import BottomSheetDefault from "BottomSheet" /* 6998 */;
 
-const context = _mod19.createContext(null);
 
-export const BottomSheetContext = context;
-export const BottomSheetProvider = context.Provider;
+export default BottomSheetDefault;

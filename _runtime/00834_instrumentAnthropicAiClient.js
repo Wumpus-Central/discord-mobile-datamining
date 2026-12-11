@@ -217,7 +217,7 @@ export function instrumentAnthropicAiClient(arg0, arg1) {
                                 const obj2 = { value, done: true };
                                 return obj2;
                               } else {
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               }
                             } else {
                               try {
@@ -432,7 +432,7 @@ export function instrumentAnthropicAiClient(arg0, arg1) {
                                               }
                                               let obj2 = str(_function[4]);
                                             }
-                                            return str(_function[9]).handleCallbackErrors(/* F139418 */ function() { ... }, /* F139419 */ function() { ... }, /* F139420 */ function() { ... }, /* F139421 */ function() { ... });
+                                            return str(_function[9]).handleCallbackErrors(/* F139640 */ function() { ... }, /* F139641 */ function() { ... }, /* F139642 */ function() { ... }, /* F139643 */ function() { ... });
                                           });
                                         }
                                       }
@@ -462,7 +462,7 @@ export function instrumentAnthropicAiClient(arg0, arg1) {
                                                 const obj2 = { value, done: true };
                                                 return obj2;
                                               } else {
-                                                return { value: "JSON", done: null };
+                                                return { value: "IconComponent", done: "IconComponent" };
                                               }
                                             } else {
                                               try {
@@ -663,7 +663,7 @@ export function instrumentAnthropicAiClient(arg0, arg1) {
                                                           const tmp2Result5 = tmp2(startSpanManual[7]);
                                                           obj3.op = tmp2(startSpanManual[2]).getSpanOperation(tmp);
                                                           obj3.attributes = obj;
-                                                          return tmp2Result5.startSpan(obj3, /* F124711 */ function() { ... });
+                                                          return tmp2Result5.startSpan(obj3, /* F124901 */ function() { ... });
                                                         }
                                                       }
                                                       dependencyMap = arr;
@@ -681,14 +681,14 @@ export function instrumentAnthropicAiClient(arg0, arg1) {
                                                       obj4.attributes = obj;
                                                       if (BooleanResult) {
                                                         if (!tmp12) {
-                                                          closure_0 = _self(/* F144484 */ function() { ... });
-                                                          let startSpanManualResult = tmp2(startSpanManual[7]).startSpanManual(obj4, /* F144485 */ function() { ... });
+                                                          closure_0 = _self(/* F144721 */ function() { ... });
+                                                          let startSpanManualResult = tmp2(startSpanManual[7]).startSpanManual(obj4, /* F144722 */ function() { ... });
                                                           const tmp2Result8 = tmp2(startSpanManual[7]);
                                                         }
                                                       }
                                                       tmp2 = tmp2(startSpanManual[7]);
                                                       startSpanManual = tmp2.startSpanManual;
-                                                      startSpanManualResult = startSpanManual(obj4, /* F139417 */ function() { ... });
+                                                      startSpanManualResult = startSpanManual(obj4, /* F139639 */ function() { ... });
                                                       const tmp2Result7 = tmp2(startSpanManual[2]);
                                                     }
                                                   }

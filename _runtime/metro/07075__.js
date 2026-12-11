@@ -1,159 +1,76 @@
 // === Module 7075: ? ===
 
 // Module 7075
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
-import noop from "module_19" /* 19 */;
+import handlerIDToTag from "handlerIDToTag" /* 7026 */;
+import convertToHandlerTag from "convertToHandlerTag" /* 7047 */;
+import RNGestureHandlerModuleDefault from "RNGestureHandlerModule" /* 7052 */;
+import transformIntoHandlerTags from "transformIntoHandlerTags" /* 7054 */;
 
-const Wrap = fn;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
-  }
-}
-class Wrap {
-  constructor() {
-    self = this;
-    items = [...arguments];
-    closure_0 = undefined;
-    tmp = c2(this, Wrap);
-    items1 = [...items];
-    tmp2 = closure_4;
-    obj = closure_4(Wrap);
-    tmp3 = closure_3;
-    if (closure_6()) {
-      tmp5 = globalThis;
-      _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, items1);
-    }
-    tmp3Result = tmp3(self, constructResult);
-    closure_0 = tmp3Result;
-    tmp3Result.childInstance = null;
-    tmp3Result.hostInstance = null;
-    tmp3Result.childRef = undefined;
-    tmp3Result.attachedChildRef = undefined;
-    tmp3Result.childRefCleanup = undefined;
-    tmp3Result.handleChildRef = (childInstance) => {
-      closure_0.childInstance = childInstance;
-      const preferHostInstanceResult = Wrap(7066).preferHostInstance(childInstance);
-      const obj2 = Wrap(7066);
-      let tmp2 = null;
-      if (obj3.isHostInstance(preferHostInstanceResult)) {
-        tmp2 = preferHostInstanceResult;
-      }
-      closure_0.hostInstance = tmp2;
-      closure_0.detachChildRef();
-      if (null != childInstance) {
-        closure_0.attachChildRef(childInstance);
-      }
-      obj3 = Wrap(7066);
-    };
-    return tmp3Result;
-  }
-}
-_inherits(Wrap, noop.Component);
-const entry = {
-  key: "getHostInstance",
-  value: function getHostInstance() {
-    return this.hostInstance;
-  }
-};
-let items = [
-  entry,
-  {
-    key: "getAnimatableRef",
-    value: function getAnimatableRef() {
-      let self = this;
-      if (obj.reanimatedRefreshesAnimatableRef()) {
-        self = Wrap(7066).resolveHostInstance(this);
-        const tmpResult = Wrap(7066);
-      }
-      return self;
-    }
-  },
-  {
-    key: "detachChildRef",
-    value: function detachChildRef() {
-      const self = this;
-      if (undefined !== this.childRefCleanup) {
-        self.childRefCleanup();
-      } else if (self.attachedChildRef) {
-        Wrap(7066).assignRef(self.attachedChildRef, null);
-        const obj = Wrap(7066);
-      }
-      self.childRefCleanup = undefined;
-      self.attachedChildRef = undefined;
-    }
-  },
-  {
-    key: "attachChildRef",
-    value: function attachChildRef(childInstance) {
-      this.attachedChildRef = this.childRef;
-      this.childRefCleanup = Wrap(7066).assignRef(this.attachedChildRef, childInstance);
-    }
-  },
-  {
-    key: "componentDidUpdate",
-    value: function componentDidUpdate() {
-      const self = this;
-      let tmp = this.childRef !== this.attachedChildRef;
-      if (tmp) {
-        tmp = null !== self.childInstance;
-      }
-      if (tmp) {
-        self.detachChildRef();
-        self.attachChildRef(self.childInstance);
-      }
-    }
-  },
-  {
-    key: "render",
-    value: function render() {
-      try {
-        const self = this;
-        const Children = noop.Children;
-        const onlyResult = Children.only(this.props.children);
-        self.childRef = onlyResult.props.ref;
-        const obj2 = { collapsable: false, ref: self.handleChildRef };
-        return noop.cloneElement(onlyResult, obj2, onlyResult.props.children);
-      } catch (err) {
-        const _Error = Error;
-        const error = new Error(Wrap(7022).tagMessage("GestureDetector got more than one view as a child. If you want the gesture to work on multiple views, wrap them with a common parent and attach the gesture to that view."));
-        throw error;
-      }
-    }
-  }
-];
-const importDefaultResultResult = _createClass(Wrap, items);
-const Reanimated = fn(7062).Reanimated;
-let animatedComponent;
-if (Reanimated != null) {
-  if (Reanimated.default != null) {
-    animatedComponent = _default.createAnimatedComponent(importDefaultResultResult);
-  }
-}
-if (animatedComponent == null) {
-  animatedComponent = importDefaultResultResult;
-}
+const require = globalThis.__r;
 
-export const Wrap = importDefaultResultResult;
-export const AnimatedWrap = animatedComponent;
+require = arg1;
+importDefault = arg2;
+const dependencyMap = arg6;
+
+export function updateHandlers(attachedGestures, prepare, gesturesToAttach) {
+  _require = attachedGestures;
+  prepare.prepare();
+  for (let num = 0; num < gesturesToAttach.length; num = num + 1) {
+    let tmp2 = attachedGestures.attachedGestures[num];
+    let obj = require("convertToHandlerTag");
+    let result = obj.checkGestureCallbacksForWorklets(tmp2);
+    if (gesturesToAttach[num].handlerTag !== tmp2.handlerTag) {
+      ({ handlerTag: gesturesToAttach[num].handlerTag, handlerTag: gesturesToAttach[num].handlers.handlerTag } = tmp2);
+    }
+  }
+  attachedGestures = attachedGestures.attachedGestures;
+  attachedGestures.hasExternalRelations = true;
+  require("ghQueueMicrotask").ghQueueMicrotask(() => {
+    if (attachedGestures.isMounted) {
+      let arr = attachedGestures;
+      if (attachedGestures === tmp.attachedGestures) {
+        let tmp23 = gesturesToAttach;
+        let tmp21 = arr.length !== gesturesToAttach.length;
+        let num = 0;
+        let tmp22 = tmp21;
+        if (0 < gesturesToAttach.length) {
+          do {
+            let tmp3 = attachedGestures[num];
+            let tmp4 = tmp3.handlers.gestureId !== gesturesToAttach[num].handlers.gestureId;
+            let flag = tmp21;
+            if (tmp4) {
+              let tmp6 = gesturesToAttach[num].shouldUseReanimated || tmp3.shouldUseReanimated;
+              tmp4 = tmp6;
+            }
+            if (tmp4) {
+              flag = true;
+            }
+            tmp3.config = gesturesToAttach[num].config;
+            tmp3.handlers = gesturesToAttach[num].handlers;
+            let obj = RNGestureHandlerModuleDefault;
+            let obj2 = transformIntoHandlerTags;
+            let result = obj.setGestureHandlerConfig(tmp3.handlerTag, obj2.filterConfig(tmp3.config, convertToHandlerTag.ALLOWED_PROPS));
+            let obj3 = RNGestureHandlerModuleDefault;
+            let obj4 = convertToHandlerTag;
+            let configureRelationsResult = obj3.configureRelations(tmp3.handlerTag, obj4.extractGestureRelations(tmp3));
+            let obj5 = handlerIDToTag;
+            let registerHandlerResult = obj5.registerHandler(tmp3.handlerTag, tmp3, tmp3.config.testId);
+            num = num + 1;
+            tmp21 = flag;
+            tmp22 = flag;
+            tmp23 = gesturesToAttach;
+            arr = attachedGestures;
+          } while (num < gesturesToAttach.length);
+        }
+        attachedGestures.hasExternalRelations = convertToHandlerTag.hasExternalRelations(tmp23);
+        if (attachedGestures.animatedHandlers) {
+          if (tmp22) {
+            const found = arr.filter((shouldUseReanimated) => shouldUseReanimated.shouldUseReanimated);
+            attachedGestures.animatedHandlers.value = found.map((handlers) => handlers.handlers);
+          }
+        }
+        const result1 = transformIntoHandlerTags.scheduleFlushOperations();
+      }
+    }
+  });
+}

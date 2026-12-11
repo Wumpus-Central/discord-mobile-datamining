@@ -47,7 +47,7 @@ let closure_5 = async function _flushIfServerless() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -73,7 +73,7 @@ let closure_5 = async function _flushIfServerless() {
           closure_129_2 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {

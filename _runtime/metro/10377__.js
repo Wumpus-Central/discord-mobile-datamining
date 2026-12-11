@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks", width: 96, height: 56, scales: [1], hash: "8c2267d61c08b4f07d0ff1698174b53c", name: "grey_badge", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks", width: 108, height: 59, scales: [1], hash: "77b221eb1d7a4c1235887bcd96bc0e24", name: "early_access", type: "png" });

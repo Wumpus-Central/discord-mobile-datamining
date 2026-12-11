@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 37, height: 28, scales: [1], hash: "299f636eb73073e7cb520c2965129e47", name: "img_wumpus_nitro_rev", type: "png" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 87, height: 15, scales: [1], hash: "625e66932865135574867ed5a3673a41", name: "img_nitro_tier_2_activated_light", type: "png" });

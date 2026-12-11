@@ -1,18 +1,10 @@
 // === Module 16029: ? ===
 
 // Module 16029
-import _mod16022 from "module_16022" /* 16022 */;
+import _mod16028 from "module_16028" /* 16028 */;
 
 
-export default (arg0, arg1) => {
-  try {
-    const tmp8 = new _mod16022(arg0, arg1);
-    let str = tmp8.range;
-    if (!str) {
-      str = "*";
-    }
-    return str;
-  } catch (err) {
-    return null;
-  }
+export default (arr, arg1) => {
+  closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod16028(arg0, arg1, closure_0));
 };

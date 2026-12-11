@@ -1,18 +1,9 @@
 // === Module 16247: ? ===
 
 // Module 16247
-import _mod16238 from "module_16238" /* 16238 */;
-import _mod16246 from "module_16246" /* 16246 */;
-import _mod16248 from "module_16248" /* 16248 */;
-import _mod16249 from "module_16249" /* 16249 */;
+import _mod16245 from "module_16245" /* 16245 */;
 
+let closure_0 = _mod16245({}.toString);
+let closure_1 = _mod16245("".slice);
 
-export default _mod16238 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
-  const tmp3 = _mod16248("Symbol");
-  let tmpResultResult = _mod16246(tmp3);
-  if (tmpResultResult) {
-    tmpResultResult = _mod16249(tmp3.prototype, Object(arg0));
-    const tmpResult = _mod16249;
-  }
-  return tmpResultResult;
-});
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

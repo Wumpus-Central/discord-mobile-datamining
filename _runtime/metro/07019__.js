@@ -1,11 +1,7 @@
 // === Module 7019: ? ===
 
 // Module 7019
-import _mod7020 from "module_7020" /* 7020 */;
+import _mod17 from "module_17" /* 17 */;
 
-require = arg1;
-const dependencyMap = arg6;
 
-export function initialize() {
-  _mod7020.startListening();
-}
+export const findNodeHandle = _mod17.findNodeHandle;

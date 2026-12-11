@@ -1,7 +1,8 @@
 // === Module 11007: ? ===
 
 // Module 11007
-import registerAsset from "module_1119" /* 1119 */;
+import _mod17 from "module_17" /* 17 */;
 
+const TurboModuleRegistry = _mod17.TurboModuleRegistry;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 32, scales: [2, 3], hash: "1c38f5bb6ba3d6a8df8f5570eaa55f8c", name: "ic_file_small_acrobat", type: "png" });
+export const NativeDocumentPicker = TurboModuleRegistry.getEnforcing("RNDocumentPicker");

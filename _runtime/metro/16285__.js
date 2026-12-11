@@ -1,10 +1,7 @@
 // === Module 16285: ? ===
 
 // Module 16285
-import _mod16263 from "module_16263" /* 16263 */;
-import _mod16264 from "module_16264" /* 16264 */;
+import _mod16286 from "module_16286" /* 16286 */;
 
 
-export default Object.keys || (function keys(arg0) {
-  return _mod16264(arg0, _mod16263);
-});
+export default (arg0) => _mod16286(arg0.length);

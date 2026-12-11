@@ -1,26 +1,7 @@
 // === Module 5499: ? ===
 
 // Module 5499
-import arrayPush from "arrayPush" /* 657 */;
-import stubArray from "stubArray" /* 658 */;
-import _mod659 from "module_659" /* 659 */;
-import _mod5495 from "module_5495" /* 5495 */;
+import _mod547 from "module_547" /* 547 */;
 
-if (Object.getOwnPropertySymbols) {
-  let fn = (arg0) => {
-    let tmp = arg0;
-    items = [];
-    if (arg0) {
-      do {
-        let tmp4 = arrayPush;
-        let tmp4Result = tmp4(items, stubArray(tmp));
-        tmp = _mod5495(tmp);
-      } while (tmp);
-    }
-    return items;
-  };
-} else {
-  fn = _mod659;
-}
 
-export default fn;
+export default _mod547(Object.getPrototypeOf, Object);

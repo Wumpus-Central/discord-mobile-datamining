@@ -1,19 +1,34 @@
 // === Module 7112: ? ===
 
 // Module 7112
-import ComposedGestureName from "ComposedGestureName" /* 7080 */;
-import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7089 */;
-import _mod7106 from "module_7106" /* 7106 */;
+import reanimatedWrapper from "reanimatedWrapper" /* 7067 */;
+import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7094 */;
+import _mod7113 from "module_7113" /* 7113 */;
+import useReanimatedEventHandler from "useReanimatedEventHandler" /* 7115 */;
 
 require = arg1;
 const dependencyMap = arg6;
 let closure_2 = {};
 
-export function useFlingGesture() {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+export function useGestureCallbacks(arg0, disableReanimated) {
+  const memoizedGestureCallbacks = resolveInternalConfigProps.useMemoizedGestureCallbacks(disableReanimated);
+  let reanimatedEventHandler;
+  if (!disableReanimated.disableReanimated) {
+    let tmp6 = memoizedGestureCallbacks;
+    if (true === disableReanimated.runOnJS) {
+      tmp6 = closure_2;
+    }
+    const Reanimated = reanimatedWrapper.Reanimated;
+    let handler;
+    if (Reanimated != null) {
+      handler = Reanimated.useHandler(tmp6);
+    }
+    const tmpResult = useReanimatedEventHandler;
+    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(arg0, tmp6, handler, disableReanimated.changeEventCalculator, disableReanimated.fillInDefaultValues);
   }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp);
-  return _mod7106.useGesture(ComposedGestureName.SingleGestureName.Fling, clonedAndRemappedConfig);
+  let animatedEventHandler;
+  if (disableReanimated.dispatchesAnimatedEvents) {
+    animatedEventHandler = disableReanimated.onUpdate;
+  }
+  return { jsEventHandler: _mod7113.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated), reanimatedEventHandler, animatedEventHandler };
 }

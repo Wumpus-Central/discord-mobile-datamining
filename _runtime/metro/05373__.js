@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/packages/design/components/Rive/native/generated/rives", scales: [1], hash: "2a654a26d1f7e786f96a5688026289bc", name: "CheckpointCharacter", type: "riv" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/packages/design/components/Rive/native/generated/rives", scales: [1], hash: "b7f6ea6e4538fcb1c7c5c3ea2e842351", name: "Camera", type: "riv" });

@@ -1,23 +1,12 @@
 // === Module 5520: ? ===
 
 // Module 5520
+import baseGetAllKeys from "baseGetAllKeys" /* 656 */;
+import _mod5503 from "module_5503" /* 5503 */;
+import keysIn from "keysIn" /* 5505 */;
 
-export default function shortOut(arg0) {
-  closure_0 = arg0;
-  c1 = 0;
-  closure_2 = 0;
-  return () => {
-    const tmp = now();
-    closure_2 = tmp;
-    if (0 < 16 - (tmp - closure_2)) {
-      const sum = c1 + 1;
-      c1 = sum;
-      if (800 <= sum) {
-        return arguments[0];
-      }
-    } else {
-      c1 = 0;
-    }
-    return closure_0(...arguments);
-  };
+
+export default function getAllKeysIn(arg0) {
+  const tmp = baseGetAllKeys;
+  return tmp(arg0, keysIn, _mod5503);
 };

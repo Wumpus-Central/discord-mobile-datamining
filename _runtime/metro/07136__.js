@@ -1,14 +1,13 @@
 // === Module 7136: ? ===
 
 // Module 7136
-import ComposedGestureName from "ComposedGestureName" /* 7080 */;
-import _mod7134 from "module_7134" /* 7134 */;
+const require = globalThis.__r;
 
-require = arg1;
-const dependencyMap = arg6;
-
-export function useSimultaneousGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Simultaneous, ...items];
-  return _mod7134.useComposedGesture.apply(items1);
+for (const key10013 in require("module_7137")) {
+  arg5[key10013] = require("module_7137")[key10013];
+  continue;
+}
+for (const key10017 in require("transformTapProps")) {
+  arg5[key10017] = require("transformTapProps")[key10017];
+  continue;
 }

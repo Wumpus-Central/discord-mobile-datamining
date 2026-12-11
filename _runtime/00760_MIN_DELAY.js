@@ -39,7 +39,7 @@ export function makeOfflineTransport(makeFetchTransport) {
             const obj = { value, done: true };
             return obj;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -81,7 +81,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                 const promise = closure_129_7(closure_128_0, true);
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp18) {
             c3 = tmp;
@@ -115,7 +115,7 @@ export function makeOfflineTransport(makeFetchTransport) {
               const obj = { value, done: true };
               return obj;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -157,7 +157,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                   const promise = closure_129_7(closure_128_0, true);
                 }
                 c3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp18) {
               c3 = tmp;
@@ -197,7 +197,7 @@ export function makeOfflineTransport(makeFetchTransport) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -224,7 +224,7 @@ export function makeOfflineTransport(makeFetchTransport) {
               closure_130_3 = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === tmp6) {
@@ -437,7 +437,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                 const obj = { value, done: true };
                 return obj;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } else {
               try {
@@ -479,7 +479,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                     const promise = closure_129_7(closure_128_0, true);
                   }
                   c3 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } catch (tmp18) {
                 c3 = tmp;
@@ -519,7 +519,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                     const obj = { value, done: true };
                     return obj;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -561,7 +561,7 @@ export function makeOfflineTransport(makeFetchTransport) {
                         const promise = closure_129_7(closure_128_0, true);
                       }
                       c3 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } catch (tmp18) {
                     c3 = tmp;

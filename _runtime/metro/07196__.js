@@ -1,9 +1,8 @@
 // === Module 7196: ? ===
 
 // Module 7196
-import BottomSheetFooter from "BottomSheetFooter" /* 7197 */;
-import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7199 */;
+import _mod17 from "module_17" /* 17 */;
 
+const StyleSheet = _mod17.StyleSheet;
 
-export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
-export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;
+export const styles = StyleSheet.create({ container: StyleSheet.absoluteFillObject, background: { backgroundColor: "white", borderRadius: 15 } });

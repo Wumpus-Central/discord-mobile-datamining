@@ -1,19 +1,8 @@
 // === Module 16235: ? ===
 
 // Module 16235
-import _mod16236 from "module_16236" /* 16236 */;
+import _mod16304 from "module_16304" /* 16304 */;
+import module_16236 from "module_16236" /* 16236 */;
 
 
-export default (arg0, arg1) => {
-  let tmp3 = _mod16236[arg0];
-  if (!tmp3) {
-    let obj = arg1;
-    if (!arg1) {
-      obj = {};
-    }
-    _mod16236[arg0] = obj;
-    tmp3 = obj;
-    const tmpResult = _mod16236;
-  }
-  return tmp3;
-};
+export default _mod16304.Object.assign;

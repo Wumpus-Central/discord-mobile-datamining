@@ -1,23 +1,14 @@
 // === Module 16248: ? ===
 
 // Module 16248
-import _mod16220 from "module_16220" /* 16220 */;
-import _mod16246 from "module_16246" /* 16246 */;
+import _mod16249 from "module_16249" /* 16249 */;
 
 
-export default (arg0, arg1) => {
-  if (arguments.length < 2) {
-    const tmp7 = _mod16220[arg0];
-    let tmp8;
-    if (_mod16246(tmp7)) {
-      tmp8 = tmp7;
-    }
-    let tmp3 = tmp8;
+export default (arg0) => {
+  if (_mod16249(arg0)) {
+    const tmp4 = new TypeError("Can't call method on " + arg0);
+    throw tmp4;
   } else {
-    tmp3 = _mod16220[arg0];
-    if (tmp3) {
-      tmp3 = _mod16220[arg0][arg1];
-    }
+    return arg0;
   }
-  return tmp3;
 };

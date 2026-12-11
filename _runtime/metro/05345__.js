@@ -1,18 +1,18 @@
 // === Module 5345: ? ===
 
 // Module 5345
-import c from "c" /* 5329 */;
-import _mod5342 from "module_5342" /* 5342 */;
+import c from "c" /* 5333 */;
+import _mod5346 from "module_5346" /* 5346 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = arg1;
-function getBooleanProperty(booleanProperty, arg1) {
-  return booleanProperty.booleanProperty(arg1);
+function getNumberProperty(numberProperty, arg1) {
+  return numberProperty.numberProperty(arg1);
 }
 
-export function useRiveBoolean(reducedMotion, instance) {
+export function useRiveNumber(chapterID, instance) {
   const cResult = c.c(4);
-  [tmp3, tmp4, tmp5] = _mod5342.useRiveProperty(instance, reducedMotion, getBooleanProperty);
+  [tmp3, tmp4, tmp5] = _mod5346.useRiveProperty(instance, chapterID, getNumberProperty);
   if (cResult[0] === tmp5) {
     if (cResult[1] === tmp4) {
       if (cResult[2] === tmp3) {

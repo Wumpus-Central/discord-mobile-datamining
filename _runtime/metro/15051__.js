@@ -1,11 +1,288 @@
 // === Module 15051: ? ===
 
 // Module 15051
-import _validateAsync from "_validateAsync" /* 15029 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import sourceShape from "sourceShape" /* 15043 */;
+import _createClass from "_createClass" /* 42 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import c2 from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
+import _wrapNativeSuper from "_wrapNativeSuper" /* 158 */;
 
-const self = this;
-let closure_4 = ["_cachedInner"];
+let self = this;
+let $ZodCyclicError = exports;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const call = valueOf.call;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    if (typeof call === "unknown") {
+      let callResult = valueOf();
+    } else {
+      callResult = call(constructResult);
+    }
+    closure_0 = !callResult;
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
+  }
+}
+function isRecursive(_cachedInner, set, arg2) {
+  closure_0 = set;
+  closure_1 = arg2;
+  const value2 = weakMap.get(_cachedInner);
+  if (undefined !== value2) {
+    return value2 ? c15 : c13;
+  } else if (set.has(_cachedInner)) {
+    return c15;
+  } else {
+    set.add(_cachedInner);
+    closure_2 = c13;
+    function check(innerType) {
+      if (closure_2 !== c15) {
+        let _zod;
+        if (innerType != null) {
+          _zod = innerType._zod;
+        }
+        if (_zod) {
+          const tmp7 = isRecursive(innerType, closure_0, closure_1);
+          if (tmp7 > closure_2) {
+            closure_2 = tmp7;
+          }
+        }
+      }
+    }
+    function merge(arg0) {
+      if (arg0 > closure_2) {
+        closure_2 = arg0;
+      }
+    }
+    const def = _cachedInner._zod.def;
+    switch (def.type) {
+      case "object":
+        const rawShapeResult = closure_7.rawShape(def);
+        if (rawShapeResult) {
+          let tmp32 = ((rawShapeResult, arg1) => {
+            let tmp = c13;
+            const ownKeysResult = Reflect.ownKeys(rawShapeResult);
+            while (tmp3 !== undefined) {
+              let _Object = Object;
+              let ownPropertyDescriptor = Object.getOwnPropertyDescriptor(rawShapeResult, tmp4);
+              let iter = ownPropertyDescriptor;
+              if (ownPropertyDescriptor.enumerable) {
+                if (iter.get) {
+                  let tmp9 = c14;
+                } else {
+                  value = iter.value;
+                  let _zod;
+                  if (value != null) {
+                    _zod = value._zod;
+                  }
+                  if (_zod) {
+                    tmp9 = isRecursive(iter.value, closure_0, closure_1);
+                  } else {
+                    tmp9 = c13;
+                  }
+                }
+                if (tmp9 > tmp) {
+                  tmp = tmp9;
+                }
+              }
+              continue;
+            }
+            return tmp;
+          })(rawShapeResult, true);
+        } else {
+          tmp32 = c14;
+        }
+        merge(tmp32);
+        check(def.catchall);
+        set.delete(_cachedInner);
+        (function settle(_cachedInner, c13) {
+          if (c13 !== closure_1_14) {
+            const result = weakMap.set(_cachedInner, c13 === closure_1_15);
+          }
+          return c13;
+        })(_cachedInner, closure_2);
+        return closure_2;
+      case "array":
+        check(def.element);
+      break;
+      case "tuple":
+        items = def.items;
+        const iter2 = items[Symbol.iterator]();
+        while (iter2 !== undefined) {
+          let checkResult2 = check(iter2.next());
+          continue;
+        }
+        check(def.rest);
+      break;
+      case "record":
+        check(def.keyType);
+        check(def.valueType);
+      break;
+      case "map":
+        check(def.keyType);
+        check(def.valueType);
+      break;
+      case "set":
+        check(def.valueType);
+      break;
+      case "union":
+        const options = def.options;
+        let iter = options[Symbol.iterator]();
+        while (iter !== undefined) {
+          let checkResult7 = check(iter.next());
+          continue;
+        }
+      break;
+      case "intersection":
+        check(def.left);
+        check(def.right);
+      break;
+      case "optional":
+        check(def.innerType);
+      break;
+      case "nullable":
+        check(def.innerType);
+      break;
+      case "default":
+        check(def.innerType);
+      break;
+      case "prefault":
+        check(def.innerType);
+      break;
+      case "catch":
+        check(def.innerType);
+      break;
+      case "readonly":
+        check(def.innerType);
+      break;
+      case "nonoptional":
+        check(def.innerType);
+      break;
+      case "promise":
+        check(def.innerType);
+      break;
+      case "success":
+        check(def.innerType);
+      break;
+      case "pipe":
+        check(def.in);
+        check(def.out);
+      break;
+      case "function":
+        check(def.input);
+        check(def.output);
+      break;
+      case "lazy":
+        _cachedInner = def._cachedInner;
+        if (_cachedInner == null) {
+          let innerType;
+          if (arg2) {
+            innerType = _cachedInner._zod.innerType;
+          }
+          _cachedInner = innerType;
+        }
+        if (_cachedInner) {
+          let tmp7 = isRecursive(_cachedInner, set, false);
+        } else {
+          tmp7 = c14;
+        }
+        merge(tmp7);
+      break;
+      case "template_literal":
+      break;
+      case "string":
+      break;
+      case "number":
+      break;
+      case "int":
+      break;
+      case "boolean":
+      break;
+      case "bigint":
+      break;
+      case "symbol":
+      break;
+      case "undefined":
+      break;
+      case "null":
+      break;
+      case "void":
+      break;
+      case "never":
+      break;
+      case "any":
+      break;
+      case "unknown":
+      break;
+      case "date":
+      break;
+      case "nan":
+      break;
+      case "enum":
+      break;
+      case "literal":
+      break;
+      case "file":
+      break;
+      case "transform":
+      break;
+      case "custom":
+      break;
+      default:
+        const keys = Object.keys();
+        if (keys !== undefined) {
+          while (keys[tmp] !== undefined) {
+            let _Object = Object;
+            let iter4 = Object.getOwnPropertyDescriptor(def, tmp38);
+            if (!iter4) {
+              continue;
+            } else {
+              if (iter4.get) {
+                continue;
+              } else {
+                value = iter4.value;
+                if (!value) {
+                  continue;
+                } else {
+                  if (typeof value !== "object") {
+                    continue;
+                  } else {
+                    if (value._zod) {
+                      let checkResult15 = check(value);
+                      continue;
+                    } else {
+                      let _Array = Array;
+                      if (!Array.isArray(value)) {
+                        continue;
+                      } else {
+                        let iter3 = value[Symbol.iterator]();
+                        while (iter3 !== undefined) {
+                          let checkResult16 = check(iter3.next());
+                          continue;
+                        }
+                      }
+                      continue;
+                    }
+                    continue;
+                  }
+                  continue;
+                }
+                continue;
+              }
+              continue;
+            }
+            continue;
+          }
+        }
+    }
+  }
+}
 let self2 = this;
 if (this) {
   self2 = self.__createBinding;
@@ -27,7 +304,7 @@ if (self2) {
             return __esModule;
           }
         }
-        const obj = {};
+        obj = {};
         if (null != __esModule) {
           for (const key10009 in arg0) {
             let tmp9 = "default" !== key10009;
@@ -56,1272 +333,270 @@ if (self2) {
       };
     }
     const _Object3 = Object;
-    exports.visit = function visit(_zod, fn) {
-      closure_0 = fn;
-      function run(_zod) {
-        closure_0 = _zod;
-        value = map.get(_zod);
-        if (value === closure_1_8) {
-          const obj2 = {
-            type: "lazy",
-            getter() {
-                return dependencyMap.get(closure_0);
-              }
-          };
-          ZodLazy = new ZodLazy.$ZodLazy(obj2);
-          return ZodLazy;
-        } else if (undefined !== value) {
-          return value;
-        } else {
-          const result = map.set(_zod, tmp2);
-          const tmp4 = (function mapInner(_zod) {
-            let def = _zod._zod.def;
-            switch (def.type) {
-              case "object":
-                let shape = def.shape;
-                let _Object = Object;
-                let keys = Object.keys(shape);
-                let flag3 = false;
-                let obj2 = {};
-                let iter3 = keys[Symbol.iterator]();
-                let nextResult = iter3.next();
-                while (iter3 !== undefined) {
-                  let tmp108 = nextResult;
-                  let tmp110 = closure_3(shape[nextResult]);
-                  let tmp111 = tmp110;
-                  if (tmp110 !== shape[nextResult]) {
-                    flag3 = true;
-                  }
-                  obj2[tmp108] = tmp111;
-                  continue;
-                }
-                ({ catchall, catchall: catchall2 } = def);
-                if (catchall2) {
-                  let tmp115 = closure_3(def.catchall);
-                  catchall2 = tmp115 !== def.catchall;
-                  catchall = tmp115;
-                }
-                if (catchall2) {
-                  flag3 = true;
-                }
-                let cloneResult = _zod;
-                if (flag3) {
-                  let obj3 = {};
-                  let merged = Object.assign(def);
-                  obj3.shape = obj2;
-                  obj3.catchall = catchall;
-                  cloneResult = closure_0(dependencyMap[2]).clone(_zod, obj3);
-                }
-                return cloneResult;
-              case "array":
-                let tmp95 = closure_3(def.element);
-                let cloneResult1 = _zod;
-                if (tmp95 !== def.element) {
-                  let obj5 = {};
-                  let merged1 = Object.assign(def);
-                  obj5.element = tmp95;
-                  cloneResult1 = closure_0(dependencyMap[2]).clone(_zod, obj5);
-                }
-                return cloneResult1;
-              case "tuple":
-                let items = def.items;
-                let flag2 = false;
-                let items1 = [];
-                let iter2 = items[Symbol.iterator]();
-                let nextResult1 = iter2.next();
-                while (iter2 !== undefined) {
-                  let tmp81 = closure_3(nextResult1);
-                  let tmp82 = tmp81;
-                  if (tmp81 !== nextResult1) {
-                    flag2 = true;
-                  }
-                  let arr = items1.push(tmp82);
-                  continue;
-                }
-                ({ rest, rest: rest2 } = def);
-                if (rest2) {
-                  let tmp86 = closure_3(def.rest);
-                  rest2 = tmp86 !== def.rest;
-                  rest = tmp86;
-                }
-                if (rest2) {
-                  flag2 = true;
-                }
-                let cloneResult2 = _zod;
-                if (flag2) {
-                  let obj6 = {};
-                  let merged2 = Object.assign(def);
-                  obj6.items = items1;
-                  obj6.rest = rest;
-                  cloneResult2 = closure_0(dependencyMap[2]).clone(_zod, obj6);
-                }
-                return cloneResult2;
-              case "record":
-                let tmp68 = closure_3(def.keyType);
-                let tmp69 = closure_3(def.valueType);
-                if (tmp68 !== def.keyType) {
-                  let obj9 = closure_0(dependencyMap[2]);
-                  let obj7 = {};
-                  let merged3 = Object.assign(def);
-                  obj7.keyType = tmp68;
-                  obj7.valueType = tmp69;
-                  let cloneResult3 = obj9.clone(_zod, obj7);
-                } else {
-                  cloneResult3 = _zod;
-                }
-                return cloneResult3;
-              case "map":
-                tmp68 = closure_3(def.keyType);
-                tmp69 = closure_3(def.valueType);
-                if (tmp68 !== def.keyType) {
-                  obj9 = closure_0(dependencyMap[2]);
-                  obj7 = {};
-                  merged3 = Object.assign(def);
-                  obj7.keyType = tmp68;
-                  obj7.valueType = tmp69;
-                  cloneResult3 = obj9.clone(_zod, obj7);
-                } else {
-                  cloneResult3 = _zod;
-                }
-                return cloneResult3;
-              case "set":
-                let tmp60 = closure_3(def.valueType);
-                let cloneResult4 = _zod;
-                if (tmp60 !== def.valueType) {
-                  let obj8 = {};
-                  let merged4 = Object.assign(def);
-                  obj8.valueType = tmp60;
-                  cloneResult4 = closure_0(dependencyMap[2]).clone(_zod, obj8);
-                }
-                return cloneResult4;
-              case "union":
-                let options = def.options;
-                let flag = false;
-                let items2 = [];
-                let iter = options[Symbol.iterator]();
-                let nextResult2 = iter.next();
-                while (iter !== undefined) {
-                  let tmp48 = closure_3(nextResult2);
-                  let tmp49 = tmp48;
-                  if (tmp48 !== nextResult2) {
-                    flag = true;
-                  }
-                  let arr2 = items2.push(tmp49);
-                  continue;
-                }
-                let cloneResult5 = _zod;
-                if (flag) {
-                  let obj10 = {};
-                  let merged5 = Object.assign(def);
-                  obj10.options = items2;
-                  cloneResult5 = closure_0(dependencyMap[2]).clone(_zod, obj10);
-                }
-                return cloneResult5;
-              case "intersection":
-                let tmp35 = closure_3(def.left);
-                if (tmp35 !== def.left) {
-                  let obj11 = {};
-                  let merged6 = Object.assign(def);
-                  obj11.left = tmp35;
-                  obj11.right = tmp36;
-                  let cloneResult6 = closure_0(dependencyMap[2]).clone(_zod, obj11);
-                } else {
-                  cloneResult6 = _zod;
-                }
-                return cloneResult6;
-              case "optional":
-                let tmp27 = closure_3(def.innerType);
-                let cloneResult7 = _zod;
-                if (tmp27 !== def.innerType) {
-                  let obj4 = closure_0(dependencyMap[2]);
-                  let obj12 = {};
-                  let merged7 = Object.assign(def);
-                  obj12.innerType = tmp27;
-                  cloneResult7 = obj4.clone(_zod, obj12);
-                }
-                return cloneResult7;
-              case "nullable":
-                tmp27 = closure_3(def.innerType);
-                cloneResult7 = _zod;
-                if (tmp27 !== def.innerType) {
-                  obj4 = closure_0(dependencyMap[2]);
-                  obj12 = {};
-                  merged7 = Object.assign(def);
-                  obj12.innerType = tmp27;
-                  cloneResult7 = obj4.clone(_zod, obj12);
-                }
-                return cloneResult7;
-              case "default":
-                tmp27 = closure_3(def.innerType);
-                cloneResult7 = _zod;
-                if (tmp27 !== def.innerType) {
-                  obj4 = closure_0(dependencyMap[2]);
-                  obj12 = {};
-                  merged7 = Object.assign(def);
-                  obj12.innerType = tmp27;
-                  cloneResult7 = obj4.clone(_zod, obj12);
-                }
-                return cloneResult7;
-              case "prefault":
-                tmp27 = closure_3(def.innerType);
-                cloneResult7 = _zod;
-                if (tmp27 !== def.innerType) {
-                  obj4 = closure_0(dependencyMap[2]);
-                  obj12 = {};
-                  merged7 = Object.assign(def);
-                  obj12.innerType = tmp27;
-                  cloneResult7 = obj4.clone(_zod, obj12);
-                }
-                return cloneResult7;
-              case "catch":
-                tmp27 = closure_3(def.innerType);
-                cloneResult7 = _zod;
-                if (tmp27 !== def.innerType) {
-                  obj4 = closure_0(dependencyMap[2]);
-                  obj12 = {};
-                  merged7 = Object.assign(def);
-                  obj12.innerType = tmp27;
-                  cloneResult7 = obj4.clone(_zod, obj12);
-                }
-                return cloneResult7;
-              case "readonly":
-                tmp27 = closure_3(def.innerType);
-                cloneResult7 = _zod;
-                if (tmp27 !== def.innerType) {
-                  obj4 = closure_0(dependencyMap[2]);
-                  obj12 = {};
-                  merged7 = Object.assign(def);
-                  obj12.innerType = tmp27;
-                  cloneResult7 = obj4.clone(_zod, obj12);
-                }
-                return cloneResult7;
-              case "nonoptional":
-                tmp27 = closure_3(def.innerType);
-                cloneResult7 = _zod;
-                if (tmp27 !== def.innerType) {
-                  obj4 = closure_0(dependencyMap[2]);
-                  obj12 = {};
-                  merged7 = Object.assign(def);
-                  obj12.innerType = tmp27;
-                  cloneResult7 = obj4.clone(_zod, obj12);
-                }
-                return cloneResult7;
-              case "promise":
-                tmp27 = closure_3(def.innerType);
-                cloneResult7 = _zod;
-                if (tmp27 !== def.innerType) {
-                  obj4 = closure_0(dependencyMap[2]);
-                  obj12 = {};
-                  merged7 = Object.assign(def);
-                  obj12.innerType = tmp27;
-                  cloneResult7 = obj4.clone(_zod, obj12);
-                }
-                return cloneResult7;
-              case "success":
-                tmp27 = closure_3(def.innerType);
-                cloneResult7 = _zod;
-                if (tmp27 !== def.innerType) {
-                  obj4 = closure_0(dependencyMap[2]);
-                  obj12 = {};
-                  merged7 = Object.assign(def);
-                  obj12.innerType = tmp27;
-                  cloneResult7 = obj4.clone(_zod, obj12);
-                }
-                return cloneResult7;
-              case "pipe":
-                let tmp18 = closure_3(def.in);
-                if (tmp18 !== def.in) {
-                  let obj13 = {};
-                  let merged8 = Object.assign(def);
-                  obj13.in = tmp18;
-                  obj13.out = tmp19;
-                  let cloneResult8 = closure_0(dependencyMap[2]).clone(_zod, obj13);
-                } else {
-                  cloneResult8 = _zod;
-                }
-                return cloneResult8;
-              case "function":
-                let tmp9 = closure_3(def.input);
-                if (tmp9 !== def.input) {
-                  let obj14 = {};
-                  let merged9 = Object.assign(def);
-                  obj14.input = tmp9;
-                  obj14.output = tmp10;
-                  let cloneResult9 = closure_0(dependencyMap[2]).clone(_zod, obj14);
-                } else {
-                  cloneResult9 = _zod;
-                }
-                return cloneResult9;
-              case "lazy":
-                ({ getter: closure_0, _cachedInner } = def);
-                let obj = {};
-                let merged10 = Object.assign(closure_1_3(def, closure_1_4));
-                obj.getter = function getter() {
-                  let tmp = closure_1_0();
-                  closure_0 = tmp;
-                  ZodLazy = closure_2_2.get(tmp);
-                  if (ZodLazy === closure_1_8) {
-                    let obj2 = {
-                      type: "lazy",
-                      getter() {
-                          return dependencyMap.get(closure_0);
-                        }
-                    };
-                    ZodLazy = new ZodLazy.$ZodLazy(obj2);
-                  } else if (undefined === ZodLazy) {
-                    let result = closure_2_2.set(tmp, tmp3);
-                    let tmp5 = (function mapInner(_zod) {
-                      let def = _zod._zod.def;
-                      switch (def.type) {
-                        case "object":
-                          let shape = def.shape;
-                          let _Object = Object;
-                          let keys = Object.keys(shape);
-                          let flag3 = false;
-                          let obj2 = {};
-                          let iter3 = keys[Symbol.iterator]();
-                          let nextResult = iter3.next();
-                          while (iter3 !== undefined) {
-                            let tmp108 = nextResult;
-                            let tmp110 = closure_3(shape[nextResult]);
-                            let tmp111 = tmp110;
-                            if (tmp110 !== shape[nextResult]) {
-                              flag3 = true;
-                            }
-                            obj2[tmp108] = tmp111;
-                            continue;
-                          }
-                          ({ catchall, catchall: catchall2 } = def);
-                          if (catchall2) {
-                            let tmp115 = closure_3(def.catchall);
-                            catchall2 = tmp115 !== def.catchall;
-                            catchall = tmp115;
-                          }
-                          if (catchall2) {
-                            flag3 = true;
-                          }
-                          let cloneResult = _zod;
-                          if (flag3) {
-                            let obj3 = {};
-                            let merged = Object.assign(def);
-                            obj3.shape = obj2;
-                            obj3.catchall = catchall;
-                            cloneResult = closure_0(dependencyMap[2]).clone(_zod, obj3);
-                          }
-                          return cloneResult;
-                        case "array":
-                          let tmp95 = closure_3(def.element);
-                          let cloneResult1 = _zod;
-                          if (tmp95 !== def.element) {
-                            let obj5 = {};
-                            let merged1 = Object.assign(def);
-                            obj5.element = tmp95;
-                            cloneResult1 = closure_0(dependencyMap[2]).clone(_zod, obj5);
-                          }
-                          return cloneResult1;
-                        case "tuple":
-                          let items = def.items;
-                          let flag2 = false;
-                          let items1 = [];
-                          let iter2 = items[Symbol.iterator]();
-                          let nextResult1 = iter2.next();
-                          while (iter2 !== undefined) {
-                            let tmp81 = closure_3(nextResult1);
-                            let tmp82 = tmp81;
-                            if (tmp81 !== nextResult1) {
-                              flag2 = true;
-                            }
-                            let arr = items1.push(tmp82);
-                            continue;
-                          }
-                          ({ rest, rest: rest2 } = def);
-                          if (rest2) {
-                            let tmp86 = closure_3(def.rest);
-                            rest2 = tmp86 !== def.rest;
-                            rest = tmp86;
-                          }
-                          if (rest2) {
-                            flag2 = true;
-                          }
-                          let cloneResult2 = _zod;
-                          if (flag2) {
-                            let obj6 = {};
-                            let merged2 = Object.assign(def);
-                            obj6.items = items1;
-                            obj6.rest = rest;
-                            cloneResult2 = closure_0(dependencyMap[2]).clone(_zod, obj6);
-                          }
-                          return cloneResult2;
-                        case "record":
-                          let tmp68 = closure_3(def.keyType);
-                          let tmp69 = closure_3(def.valueType);
-                          if (tmp68 !== def.keyType) {
-                            let obj9 = closure_0(dependencyMap[2]);
-                            let obj7 = {};
-                            let merged3 = Object.assign(def);
-                            obj7.keyType = tmp68;
-                            obj7.valueType = tmp69;
-                            let cloneResult3 = obj9.clone(_zod, obj7);
-                          } else {
-                            cloneResult3 = _zod;
-                          }
-                          return cloneResult3;
-                        case "map":
-                          tmp68 = closure_3(def.keyType);
-                          tmp69 = closure_3(def.valueType);
-                          if (tmp68 !== def.keyType) {
-                            obj9 = closure_0(dependencyMap[2]);
-                            obj7 = {};
-                            merged3 = Object.assign(def);
-                            obj7.keyType = tmp68;
-                            obj7.valueType = tmp69;
-                            cloneResult3 = obj9.clone(_zod, obj7);
-                          } else {
-                            cloneResult3 = _zod;
-                          }
-                          return cloneResult3;
-                        case "set":
-                          let tmp60 = closure_3(def.valueType);
-                          let cloneResult4 = _zod;
-                          if (tmp60 !== def.valueType) {
-                            let obj8 = {};
-                            let merged4 = Object.assign(def);
-                            obj8.valueType = tmp60;
-                            cloneResult4 = closure_0(dependencyMap[2]).clone(_zod, obj8);
-                          }
-                          return cloneResult4;
-                        case "union":
-                          let options = def.options;
-                          let flag = false;
-                          let items2 = [];
-                          let iter = options[Symbol.iterator]();
-                          let nextResult2 = iter.next();
-                          while (iter !== undefined) {
-                            let tmp48 = closure_3(nextResult2);
-                            let tmp49 = tmp48;
-                            if (tmp48 !== nextResult2) {
-                              flag = true;
-                            }
-                            let arr2 = items2.push(tmp49);
-                            continue;
-                          }
-                          let cloneResult5 = _zod;
-                          if (flag) {
-                            let obj10 = {};
-                            let merged5 = Object.assign(def);
-                            obj10.options = items2;
-                            cloneResult5 = closure_0(dependencyMap[2]).clone(_zod, obj10);
-                          }
-                          return cloneResult5;
-                        case "intersection":
-                          let tmp35 = closure_3(def.left);
-                          if (tmp35 !== def.left) {
-                            let obj11 = {};
-                            let merged6 = Object.assign(def);
-                            obj11.left = tmp35;
-                            obj11.right = tmp36;
-                            let cloneResult6 = closure_0(dependencyMap[2]).clone(_zod, obj11);
-                          } else {
-                            cloneResult6 = _zod;
-                          }
-                          return cloneResult6;
-                        case "optional":
-                          let tmp27 = closure_3(def.innerType);
-                          let cloneResult7 = _zod;
-                          if (tmp27 !== def.innerType) {
-                            let obj4 = closure_0(dependencyMap[2]);
-                            let obj12 = {};
-                            let merged7 = Object.assign(def);
-                            obj12.innerType = tmp27;
-                            cloneResult7 = obj4.clone(_zod, obj12);
-                          }
-                          return cloneResult7;
-                        case "nullable":
-                          tmp27 = closure_3(def.innerType);
-                          cloneResult7 = _zod;
-                          if (tmp27 !== def.innerType) {
-                            obj4 = closure_0(dependencyMap[2]);
-                            obj12 = {};
-                            merged7 = Object.assign(def);
-                            obj12.innerType = tmp27;
-                            cloneResult7 = obj4.clone(_zod, obj12);
-                          }
-                          return cloneResult7;
-                        case "default":
-                          tmp27 = closure_3(def.innerType);
-                          cloneResult7 = _zod;
-                          if (tmp27 !== def.innerType) {
-                            obj4 = closure_0(dependencyMap[2]);
-                            obj12 = {};
-                            merged7 = Object.assign(def);
-                            obj12.innerType = tmp27;
-                            cloneResult7 = obj4.clone(_zod, obj12);
-                          }
-                          return cloneResult7;
-                        case "prefault":
-                          tmp27 = closure_3(def.innerType);
-                          cloneResult7 = _zod;
-                          if (tmp27 !== def.innerType) {
-                            obj4 = closure_0(dependencyMap[2]);
-                            obj12 = {};
-                            merged7 = Object.assign(def);
-                            obj12.innerType = tmp27;
-                            cloneResult7 = obj4.clone(_zod, obj12);
-                          }
-                          return cloneResult7;
-                        case "catch":
-                          tmp27 = closure_3(def.innerType);
-                          cloneResult7 = _zod;
-                          if (tmp27 !== def.innerType) {
-                            obj4 = closure_0(dependencyMap[2]);
-                            obj12 = {};
-                            merged7 = Object.assign(def);
-                            obj12.innerType = tmp27;
-                            cloneResult7 = obj4.clone(_zod, obj12);
-                          }
-                          return cloneResult7;
-                        case "readonly":
-                          tmp27 = closure_3(def.innerType);
-                          cloneResult7 = _zod;
-                          if (tmp27 !== def.innerType) {
-                            obj4 = closure_0(dependencyMap[2]);
-                            obj12 = {};
-                            merged7 = Object.assign(def);
-                            obj12.innerType = tmp27;
-                            cloneResult7 = obj4.clone(_zod, obj12);
-                          }
-                          return cloneResult7;
-                        case "nonoptional":
-                          tmp27 = closure_3(def.innerType);
-                          cloneResult7 = _zod;
-                          if (tmp27 !== def.innerType) {
-                            obj4 = closure_0(dependencyMap[2]);
-                            obj12 = {};
-                            merged7 = Object.assign(def);
-                            obj12.innerType = tmp27;
-                            cloneResult7 = obj4.clone(_zod, obj12);
-                          }
-                          return cloneResult7;
-                        case "promise":
-                          tmp27 = closure_3(def.innerType);
-                          cloneResult7 = _zod;
-                          if (tmp27 !== def.innerType) {
-                            obj4 = closure_0(dependencyMap[2]);
-                            obj12 = {};
-                            merged7 = Object.assign(def);
-                            obj12.innerType = tmp27;
-                            cloneResult7 = obj4.clone(_zod, obj12);
-                          }
-                          return cloneResult7;
-                        case "success":
-                          tmp27 = closure_3(def.innerType);
-                          cloneResult7 = _zod;
-                          if (tmp27 !== def.innerType) {
-                            obj4 = closure_0(dependencyMap[2]);
-                            obj12 = {};
-                            merged7 = Object.assign(def);
-                            obj12.innerType = tmp27;
-                            cloneResult7 = obj4.clone(_zod, obj12);
-                          }
-                          return cloneResult7;
-                        case "pipe":
-                          let tmp18 = closure_3(def.in);
-                          if (tmp18 !== def.in) {
-                            let obj13 = {};
-                            let merged8 = Object.assign(def);
-                            obj13.in = tmp18;
-                            obj13.out = tmp19;
-                            let cloneResult8 = closure_0(dependencyMap[2]).clone(_zod, obj13);
-                          } else {
-                            cloneResult8 = _zod;
-                          }
-                          return cloneResult8;
-                        case "function":
-                          let tmp9 = closure_3(def.input);
-                          if (tmp9 !== def.input) {
-                            let obj14 = {};
-                            let merged9 = Object.assign(def);
-                            obj14.input = tmp9;
-                            obj14.output = tmp10;
-                            let cloneResult9 = closure_0(dependencyMap[2]).clone(_zod, obj14);
-                          } else {
-                            cloneResult9 = _zod;
-                          }
-                          return cloneResult9;
-                        case "lazy":
-                          ({ getter: closure_0, _cachedInner } = def);
-                          let obj = {};
-                          let merged10 = Object.assign(closure_1_3(def, closure_1_4));
-                          obj.getter = function getter() { ... };
-                          return closure_0(dependencyMap[2]).clone(_zod, obj);
-                        default:
-                          return _zod;
-                      }
-                    })(tmp);
-                    let tmp7 = closure_2_1(tmp5, tmp5 !== tmp);
-                    let result1 = closure_2_2.set(tmp, tmp7);
-                    ZodLazy = tmp7;
-                  }
-                  return ZodLazy;
-                };
-                return closure_0(dependencyMap[2]).clone(_zod, obj);
-              default:
-                return _zod;
-            }
-          })(_zod);
-          const tmp6 = fn(tmp4, tmp4 !== _zod);
-          const result1 = map.set(_zod, tmp6);
-          return tmp6;
-        }
+    function isBackEdge(arg0, value) {
+      let backEdges;
+      if (arg0[c9] != null) {
+        backEdges = tmp.backEdges;
       }
-      if (typeof fn !== "function") {
-        fn = (arg0, arg1) => {
-          let tmpResult = arg0;
-          if (closure_0[arg0._zod.def.type]) {
-            tmpResult = tmp(arg0, arg1);
-          }
-          return tmpResult;
-        };
+      let hasItem = undefined !== backEdges;
+      if (hasItem) {
+        hasItem = null !== value && typeof value === "object";
+        const tmp4 = null !== value && typeof value === "object";
       }
-      const map = new Map();
-      closure_0 = _zod;
-      ZodLazy = map.get(_zod);
-      if (ZodLazy === closure_8) {
-        const obj = {
-          type: "lazy",
-          getter() {
-              return dependencyMap.get(closure_0);
-            }
-        };
-        ZodLazy = new ZodLazy.$ZodLazy(obj);
-      } else if (undefined === ZodLazy) {
-        let result = map.set(_zod, tmp2);
-        let tmp4 = (function mapInner(_zod) {
-          let def = _zod._zod.def;
-          switch (def.type) {
-            case "object":
-              let shape = def.shape;
-              let _Object = Object;
-              let keys = Object.keys(shape);
-              let flag3 = false;
-              let obj2 = {};
-              let iter3 = keys[Symbol.iterator]();
-              let nextResult = iter3.next();
-              while (iter3 !== undefined) {
-                let tmp108 = nextResult;
-                let tmp110 = closure_3(shape[nextResult]);
-                let tmp111 = tmp110;
-                if (tmp110 !== shape[nextResult]) {
-                  flag3 = true;
-                }
-                obj2[tmp108] = tmp111;
-                continue;
-              }
-              ({ catchall, catchall: catchall2 } = def);
-              if (catchall2) {
-                let tmp115 = closure_3(def.catchall);
-                catchall2 = tmp115 !== def.catchall;
-                catchall = tmp115;
-              }
-              if (catchall2) {
-                flag3 = true;
-              }
-              let cloneResult = _zod;
-              if (flag3) {
-                let obj3 = {};
-                let merged = Object.assign(def);
-                obj3.shape = obj2;
-                obj3.catchall = catchall;
-                cloneResult = closure_0(dependencyMap[2]).clone(_zod, obj3);
-              }
-              return cloneResult;
-            case "array":
-              let tmp95 = closure_3(def.element);
-              let cloneResult1 = _zod;
-              if (tmp95 !== def.element) {
-                let obj5 = {};
-                let merged1 = Object.assign(def);
-                obj5.element = tmp95;
-                cloneResult1 = closure_0(dependencyMap[2]).clone(_zod, obj5);
-              }
-              return cloneResult1;
-            case "tuple":
-              let items = def.items;
-              let flag2 = false;
-              let items1 = [];
-              let iter2 = items[Symbol.iterator]();
-              let nextResult1 = iter2.next();
-              while (iter2 !== undefined) {
-                let tmp81 = closure_3(nextResult1);
-                let tmp82 = tmp81;
-                if (tmp81 !== nextResult1) {
-                  flag2 = true;
-                }
-                let arr = items1.push(tmp82);
-                continue;
-              }
-              ({ rest, rest: rest2 } = def);
-              if (rest2) {
-                let tmp86 = closure_3(def.rest);
-                rest2 = tmp86 !== def.rest;
-                rest = tmp86;
-              }
-              if (rest2) {
-                flag2 = true;
-              }
-              let cloneResult2 = _zod;
-              if (flag2) {
-                let obj6 = {};
-                let merged2 = Object.assign(def);
-                obj6.items = items1;
-                obj6.rest = rest;
-                cloneResult2 = closure_0(dependencyMap[2]).clone(_zod, obj6);
-              }
-              return cloneResult2;
-            case "record":
-              let tmp68 = closure_3(def.keyType);
-              let tmp69 = closure_3(def.valueType);
-              if (tmp68 !== def.keyType) {
-                let obj9 = closure_0(dependencyMap[2]);
-                let obj7 = {};
-                let merged3 = Object.assign(def);
-                obj7.keyType = tmp68;
-                obj7.valueType = tmp69;
-                let cloneResult3 = obj9.clone(_zod, obj7);
-              } else {
-                cloneResult3 = _zod;
-              }
-              return cloneResult3;
-            case "map":
-              tmp68 = closure_3(def.keyType);
-              tmp69 = closure_3(def.valueType);
-              if (tmp68 !== def.keyType) {
-                obj9 = closure_0(dependencyMap[2]);
-                obj7 = {};
-                merged3 = Object.assign(def);
-                obj7.keyType = tmp68;
-                obj7.valueType = tmp69;
-                cloneResult3 = obj9.clone(_zod, obj7);
-              } else {
-                cloneResult3 = _zod;
-              }
-              return cloneResult3;
-            case "set":
-              let tmp60 = closure_3(def.valueType);
-              let cloneResult4 = _zod;
-              if (tmp60 !== def.valueType) {
-                let obj8 = {};
-                let merged4 = Object.assign(def);
-                obj8.valueType = tmp60;
-                cloneResult4 = closure_0(dependencyMap[2]).clone(_zod, obj8);
-              }
-              return cloneResult4;
-            case "union":
-              let options = def.options;
-              let flag = false;
-              let items2 = [];
-              let iter = options[Symbol.iterator]();
-              let nextResult2 = iter.next();
-              while (iter !== undefined) {
-                let tmp48 = closure_3(nextResult2);
-                let tmp49 = tmp48;
-                if (tmp48 !== nextResult2) {
-                  flag = true;
-                }
-                let arr2 = items2.push(tmp49);
-                continue;
-              }
-              let cloneResult5 = _zod;
-              if (flag) {
-                let obj10 = {};
-                let merged5 = Object.assign(def);
-                obj10.options = items2;
-                cloneResult5 = closure_0(dependencyMap[2]).clone(_zod, obj10);
-              }
-              return cloneResult5;
-            case "intersection":
-              let tmp35 = closure_3(def.left);
-              if (tmp35 !== def.left) {
-                let obj11 = {};
-                let merged6 = Object.assign(def);
-                obj11.left = tmp35;
-                obj11.right = tmp36;
-                let cloneResult6 = closure_0(dependencyMap[2]).clone(_zod, obj11);
-              } else {
-                cloneResult6 = _zod;
-              }
-              return cloneResult6;
-            case "optional":
-              let tmp27 = closure_3(def.innerType);
-              let cloneResult7 = _zod;
-              if (tmp27 !== def.innerType) {
-                let obj4 = closure_0(dependencyMap[2]);
-                let obj12 = {};
-                let merged7 = Object.assign(def);
-                obj12.innerType = tmp27;
-                cloneResult7 = obj4.clone(_zod, obj12);
-              }
-              return cloneResult7;
-            case "nullable":
-              tmp27 = closure_3(def.innerType);
-              cloneResult7 = _zod;
-              if (tmp27 !== def.innerType) {
-                obj4 = closure_0(dependencyMap[2]);
-                obj12 = {};
-                merged7 = Object.assign(def);
-                obj12.innerType = tmp27;
-                cloneResult7 = obj4.clone(_zod, obj12);
-              }
-              return cloneResult7;
-            case "default":
-              tmp27 = closure_3(def.innerType);
-              cloneResult7 = _zod;
-              if (tmp27 !== def.innerType) {
-                obj4 = closure_0(dependencyMap[2]);
-                obj12 = {};
-                merged7 = Object.assign(def);
-                obj12.innerType = tmp27;
-                cloneResult7 = obj4.clone(_zod, obj12);
-              }
-              return cloneResult7;
-            case "prefault":
-              tmp27 = closure_3(def.innerType);
-              cloneResult7 = _zod;
-              if (tmp27 !== def.innerType) {
-                obj4 = closure_0(dependencyMap[2]);
-                obj12 = {};
-                merged7 = Object.assign(def);
-                obj12.innerType = tmp27;
-                cloneResult7 = obj4.clone(_zod, obj12);
-              }
-              return cloneResult7;
-            case "catch":
-              tmp27 = closure_3(def.innerType);
-              cloneResult7 = _zod;
-              if (tmp27 !== def.innerType) {
-                obj4 = closure_0(dependencyMap[2]);
-                obj12 = {};
-                merged7 = Object.assign(def);
-                obj12.innerType = tmp27;
-                cloneResult7 = obj4.clone(_zod, obj12);
-              }
-              return cloneResult7;
-            case "readonly":
-              tmp27 = closure_3(def.innerType);
-              cloneResult7 = _zod;
-              if (tmp27 !== def.innerType) {
-                obj4 = closure_0(dependencyMap[2]);
-                obj12 = {};
-                merged7 = Object.assign(def);
-                obj12.innerType = tmp27;
-                cloneResult7 = obj4.clone(_zod, obj12);
-              }
-              return cloneResult7;
-            case "nonoptional":
-              tmp27 = closure_3(def.innerType);
-              cloneResult7 = _zod;
-              if (tmp27 !== def.innerType) {
-                obj4 = closure_0(dependencyMap[2]);
-                obj12 = {};
-                merged7 = Object.assign(def);
-                obj12.innerType = tmp27;
-                cloneResult7 = obj4.clone(_zod, obj12);
-              }
-              return cloneResult7;
-            case "promise":
-              tmp27 = closure_3(def.innerType);
-              cloneResult7 = _zod;
-              if (tmp27 !== def.innerType) {
-                obj4 = closure_0(dependencyMap[2]);
-                obj12 = {};
-                merged7 = Object.assign(def);
-                obj12.innerType = tmp27;
-                cloneResult7 = obj4.clone(_zod, obj12);
-              }
-              return cloneResult7;
-            case "success":
-              tmp27 = closure_3(def.innerType);
-              cloneResult7 = _zod;
-              if (tmp27 !== def.innerType) {
-                obj4 = closure_0(dependencyMap[2]);
-                obj12 = {};
-                merged7 = Object.assign(def);
-                obj12.innerType = tmp27;
-                cloneResult7 = obj4.clone(_zod, obj12);
-              }
-              return cloneResult7;
-            case "pipe":
-              let tmp18 = closure_3(def.in);
-              if (tmp18 !== def.in) {
-                let obj13 = {};
-                let merged8 = Object.assign(def);
-                obj13.in = tmp18;
-                obj13.out = tmp19;
-                let cloneResult8 = closure_0(dependencyMap[2]).clone(_zod, obj13);
-              } else {
-                cloneResult8 = _zod;
-              }
-              return cloneResult8;
-            case "function":
-              let tmp9 = closure_3(def.input);
-              if (tmp9 !== def.input) {
-                let obj14 = {};
-                let merged9 = Object.assign(def);
-                obj14.input = tmp9;
-                obj14.output = tmp10;
-                let cloneResult9 = closure_0(dependencyMap[2]).clone(_zod, obj14);
-              } else {
-                cloneResult9 = _zod;
-              }
-              return cloneResult9;
-            case "lazy":
-              ({ getter: closure_0, _cachedInner } = def);
-              let obj = {};
-              let merged10 = Object.assign(closure_1_3(def, closure_1_4));
-              obj.getter = function getter() {
-                let tmp = closure_1_0();
-                closure_0 = tmp;
-                ZodLazy = closure_2_2.get(tmp);
-                if (ZodLazy === closure_1_8) {
-                  let obj2 = {
-                    type: "lazy",
-                    getter() {
-                        return dependencyMap.get(closure_0);
-                      }
-                  };
-                  ZodLazy = new ZodLazy.$ZodLazy(obj2);
-                } else if (undefined === ZodLazy) {
-                  let result = closure_2_2.set(tmp, tmp3);
-                  let tmp5 = (function mapInner(_zod) {
-                    let def = _zod._zod.def;
-                    switch (def.type) {
-                      case "object":
-                        let shape = def.shape;
-                        let _Object = Object;
-                        let keys = Object.keys(shape);
-                        let flag3 = false;
-                        let obj2 = {};
-                        let iter3 = keys[Symbol.iterator]();
-                        let nextResult = iter3.next();
-                        while (iter3 !== undefined) {
-                          let tmp108 = nextResult;
-                          let tmp110 = closure_3(shape[nextResult]);
-                          let tmp111 = tmp110;
-                          if (tmp110 !== shape[nextResult]) {
-                            flag3 = true;
-                          }
-                          obj2[tmp108] = tmp111;
-                          continue;
-                        }
-                        ({ catchall, catchall: catchall2 } = def);
-                        if (catchall2) {
-                          let tmp115 = closure_3(def.catchall);
-                          catchall2 = tmp115 !== def.catchall;
-                          catchall = tmp115;
-                        }
-                        if (catchall2) {
-                          flag3 = true;
-                        }
-                        let cloneResult = _zod;
-                        if (flag3) {
-                          let obj3 = {};
-                          let merged = Object.assign(def);
-                          obj3.shape = obj2;
-                          obj3.catchall = catchall;
-                          cloneResult = closure_0(dependencyMap[2]).clone(_zod, obj3);
-                        }
-                        return cloneResult;
-                      case "array":
-                        let tmp95 = closure_3(def.element);
-                        let cloneResult1 = _zod;
-                        if (tmp95 !== def.element) {
-                          let obj5 = {};
-                          let merged1 = Object.assign(def);
-                          obj5.element = tmp95;
-                          cloneResult1 = closure_0(dependencyMap[2]).clone(_zod, obj5);
-                        }
-                        return cloneResult1;
-                      case "tuple":
-                        let items = def.items;
-                        let flag2 = false;
-                        let items1 = [];
-                        let iter2 = items[Symbol.iterator]();
-                        let nextResult1 = iter2.next();
-                        while (iter2 !== undefined) {
-                          let tmp81 = closure_3(nextResult1);
-                          let tmp82 = tmp81;
-                          if (tmp81 !== nextResult1) {
-                            flag2 = true;
-                          }
-                          let arr = items1.push(tmp82);
-                          continue;
-                        }
-                        ({ rest, rest: rest2 } = def);
-                        if (rest2) {
-                          let tmp86 = closure_3(def.rest);
-                          rest2 = tmp86 !== def.rest;
-                          rest = tmp86;
-                        }
-                        if (rest2) {
-                          flag2 = true;
-                        }
-                        let cloneResult2 = _zod;
-                        if (flag2) {
-                          let obj6 = {};
-                          let merged2 = Object.assign(def);
-                          obj6.items = items1;
-                          obj6.rest = rest;
-                          cloneResult2 = closure_0(dependencyMap[2]).clone(_zod, obj6);
-                        }
-                        return cloneResult2;
-                      case "record":
-                        let tmp68 = closure_3(def.keyType);
-                        let tmp69 = closure_3(def.valueType);
-                        if (tmp68 !== def.keyType) {
-                          let obj9 = closure_0(dependencyMap[2]);
-                          let obj7 = {};
-                          let merged3 = Object.assign(def);
-                          obj7.keyType = tmp68;
-                          obj7.valueType = tmp69;
-                          let cloneResult3 = obj9.clone(_zod, obj7);
-                        } else {
-                          cloneResult3 = _zod;
-                        }
-                        return cloneResult3;
-                      case "map":
-                        tmp68 = closure_3(def.keyType);
-                        tmp69 = closure_3(def.valueType);
-                        if (tmp68 !== def.keyType) {
-                          obj9 = closure_0(dependencyMap[2]);
-                          obj7 = {};
-                          merged3 = Object.assign(def);
-                          obj7.keyType = tmp68;
-                          obj7.valueType = tmp69;
-                          cloneResult3 = obj9.clone(_zod, obj7);
-                        } else {
-                          cloneResult3 = _zod;
-                        }
-                        return cloneResult3;
-                      case "set":
-                        let tmp60 = closure_3(def.valueType);
-                        let cloneResult4 = _zod;
-                        if (tmp60 !== def.valueType) {
-                          let obj8 = {};
-                          let merged4 = Object.assign(def);
-                          obj8.valueType = tmp60;
-                          cloneResult4 = closure_0(dependencyMap[2]).clone(_zod, obj8);
-                        }
-                        return cloneResult4;
-                      case "union":
-                        let options = def.options;
-                        let flag = false;
-                        let items2 = [];
-                        let iter = options[Symbol.iterator]();
-                        let nextResult2 = iter.next();
-                        while (iter !== undefined) {
-                          let tmp48 = closure_3(nextResult2);
-                          let tmp49 = tmp48;
-                          if (tmp48 !== nextResult2) {
-                            flag = true;
-                          }
-                          let arr2 = items2.push(tmp49);
-                          continue;
-                        }
-                        let cloneResult5 = _zod;
-                        if (flag) {
-                          let obj10 = {};
-                          let merged5 = Object.assign(def);
-                          obj10.options = items2;
-                          cloneResult5 = closure_0(dependencyMap[2]).clone(_zod, obj10);
-                        }
-                        return cloneResult5;
-                      case "intersection":
-                        let tmp35 = closure_3(def.left);
-                        if (tmp35 !== def.left) {
-                          let obj11 = {};
-                          let merged6 = Object.assign(def);
-                          obj11.left = tmp35;
-                          obj11.right = tmp36;
-                          let cloneResult6 = closure_0(dependencyMap[2]).clone(_zod, obj11);
-                        } else {
-                          cloneResult6 = _zod;
-                        }
-                        return cloneResult6;
-                      case "optional":
-                        let tmp27 = closure_3(def.innerType);
-                        let cloneResult7 = _zod;
-                        if (tmp27 !== def.innerType) {
-                          let obj4 = closure_0(dependencyMap[2]);
-                          let obj12 = {};
-                          let merged7 = Object.assign(def);
-                          obj12.innerType = tmp27;
-                          cloneResult7 = obj4.clone(_zod, obj12);
-                        }
-                        return cloneResult7;
-                      case "nullable":
-                        tmp27 = closure_3(def.innerType);
-                        cloneResult7 = _zod;
-                        if (tmp27 !== def.innerType) {
-                          obj4 = closure_0(dependencyMap[2]);
-                          obj12 = {};
-                          merged7 = Object.assign(def);
-                          obj12.innerType = tmp27;
-                          cloneResult7 = obj4.clone(_zod, obj12);
-                        }
-                        return cloneResult7;
-                      case "default":
-                        tmp27 = closure_3(def.innerType);
-                        cloneResult7 = _zod;
-                        if (tmp27 !== def.innerType) {
-                          obj4 = closure_0(dependencyMap[2]);
-                          obj12 = {};
-                          merged7 = Object.assign(def);
-                          obj12.innerType = tmp27;
-                          cloneResult7 = obj4.clone(_zod, obj12);
-                        }
-                        return cloneResult7;
-                      case "prefault":
-                        tmp27 = closure_3(def.innerType);
-                        cloneResult7 = _zod;
-                        if (tmp27 !== def.innerType) {
-                          obj4 = closure_0(dependencyMap[2]);
-                          obj12 = {};
-                          merged7 = Object.assign(def);
-                          obj12.innerType = tmp27;
-                          cloneResult7 = obj4.clone(_zod, obj12);
-                        }
-                        return cloneResult7;
-                      case "catch":
-                        tmp27 = closure_3(def.innerType);
-                        cloneResult7 = _zod;
-                        if (tmp27 !== def.innerType) {
-                          obj4 = closure_0(dependencyMap[2]);
-                          obj12 = {};
-                          merged7 = Object.assign(def);
-                          obj12.innerType = tmp27;
-                          cloneResult7 = obj4.clone(_zod, obj12);
-                        }
-                        return cloneResult7;
-                      case "readonly":
-                        tmp27 = closure_3(def.innerType);
-                        cloneResult7 = _zod;
-                        if (tmp27 !== def.innerType) {
-                          obj4 = closure_0(dependencyMap[2]);
-                          obj12 = {};
-                          merged7 = Object.assign(def);
-                          obj12.innerType = tmp27;
-                          cloneResult7 = obj4.clone(_zod, obj12);
-                        }
-                        return cloneResult7;
-                      case "nonoptional":
-                        tmp27 = closure_3(def.innerType);
-                        cloneResult7 = _zod;
-                        if (tmp27 !== def.innerType) {
-                          obj4 = closure_0(dependencyMap[2]);
-                          obj12 = {};
-                          merged7 = Object.assign(def);
-                          obj12.innerType = tmp27;
-                          cloneResult7 = obj4.clone(_zod, obj12);
-                        }
-                        return cloneResult7;
-                      case "promise":
-                        tmp27 = closure_3(def.innerType);
-                        cloneResult7 = _zod;
-                        if (tmp27 !== def.innerType) {
-                          obj4 = closure_0(dependencyMap[2]);
-                          obj12 = {};
-                          merged7 = Object.assign(def);
-                          obj12.innerType = tmp27;
-                          cloneResult7 = obj4.clone(_zod, obj12);
-                        }
-                        return cloneResult7;
-                      case "success":
-                        tmp27 = closure_3(def.innerType);
-                        cloneResult7 = _zod;
-                        if (tmp27 !== def.innerType) {
-                          obj4 = closure_0(dependencyMap[2]);
-                          obj12 = {};
-                          merged7 = Object.assign(def);
-                          obj12.innerType = tmp27;
-                          cloneResult7 = obj4.clone(_zod, obj12);
-                        }
-                        return cloneResult7;
-                      case "pipe":
-                        let tmp18 = closure_3(def.in);
-                        if (tmp18 !== def.in) {
-                          let obj13 = {};
-                          let merged8 = Object.assign(def);
-                          obj13.in = tmp18;
-                          obj13.out = tmp19;
-                          let cloneResult8 = closure_0(dependencyMap[2]).clone(_zod, obj13);
-                        } else {
-                          cloneResult8 = _zod;
-                        }
-                        return cloneResult8;
-                      case "function":
-                        let tmp9 = closure_3(def.input);
-                        if (tmp9 !== def.input) {
-                          let obj14 = {};
-                          let merged9 = Object.assign(def);
-                          obj14.input = tmp9;
-                          obj14.output = tmp10;
-                          let cloneResult9 = closure_0(dependencyMap[2]).clone(_zod, obj14);
-                        } else {
-                          cloneResult9 = _zod;
-                        }
-                        return cloneResult9;
-                      case "lazy":
-                        ({ getter: closure_0, _cachedInner } = def);
-                        let obj = {};
-                        let merged10 = Object.assign(closure_1_3(def, closure_1_4));
-                        obj.getter = function getter() {
-                          let tmp = closure_1_0();
-                          closure_0 = tmp;
-                          ZodLazy = closure_2_2.get(tmp);
-                          if (ZodLazy === closure_1_8) {
-                            let obj2 = { type: "lazy", getter() { ... } };
-                            ZodLazy = new ZodLazy.$ZodLazy(obj2);
-                          } else if (undefined === ZodLazy) {
-                            let result = closure_2_2.set(tmp, tmp3);
-                            let tmp5 = (function mapInner() { ... })(tmp);
-                            let tmp7 = closure_2_1(tmp5, tmp5 !== tmp);
-                            let result1 = closure_2_2.set(tmp, tmp7);
-                            ZodLazy = tmp7;
-                          }
-                          return ZodLazy;
-                        };
-                        return closure_0(dependencyMap[2]).clone(_zod, obj);
-                      default:
-                        return _zod;
-                    }
-                  })(tmp);
-                  let tmp7 = closure_2_1(tmp5, tmp5 !== tmp);
-                  let result1 = closure_2_2.set(tmp, tmp7);
-                  ZodLazy = tmp7;
-                }
-                return ZodLazy;
-              };
-              return closure_0(dependencyMap[2]).clone(_zod, obj);
-            default:
-              return _zod;
-          }
-        })(_zod);
-        const fnResult = fn(tmp4, tmp4 !== _zod);
-        let result1 = map.set(_zod, fnResult);
-        ZodLazy = fnResult;
+      if (hasItem) {
+        hasItem = backEdges.has(value);
       }
-      return ZodLazy;
+      return hasItem;
+    }
+    exports.$ZodCyclicError = undefined;
+    exports.isRecursiveSchema = function isRecursiveSchema(_zod) {
+      return isRecursive(_zod, new Set(), true) !== c13;
     };
-    let ZodLazy = fn(_validateAsync);
-    const _Symbol = Symbol;
-    let closure_8 = Symbol("z.visit/resolving");
+    exports.memoizer = function memoizer() {
+      return obj;
+    };
+    exports.isBackEdge = isBackEdge;
+    let closure_7 = fn(sourceShape);
+    const _Error = Error;
+    $ZodCyclicError = function $ZodCyclicError() {
+      const self = this;
+      _classCallCheck(this, $ZodCyclicError);
+      items = ["Cannot parse a reference cycle that closes through a transform"];
+      obj = _getPrototypeOf($ZodCyclicError);
+      if (_isNativeReflectConstruct()) {
+        const _Reflect = Reflect;
+        let constructResult = Reflect.construct(obj, items, _getPrototypeOf(self).constructor);
+      } else {
+        constructResult = obj.apply(self, items);
+      }
+      const tmp3Result = _possibleConstructorReturn(self, constructResult);
+      tmp3Result.name = "ZodCyclicError";
+      return tmp3Result;
+    };
+    _inherits($ZodCyclicError, _wrapNativeSuper(Error));
+    const _moduleResult = _createClass($ZodCyclicError);
+    exports.$ZodCyclicError = _moduleResult;
+    let c9 = "~memo";
+    let closure_10 = [];
+    let _WeakMap = WeakMap;
+    let weakMap = new WeakMap();
+    let c13 = 0;
+    let c14 = 1;
+    let c15 = 2;
+    let closure_17 = [];
+    let obj = {
+      alloc(byteLength, nextPromise, _loop6) {
+            if (c11) {
+              c11 = undefined;
+              const obj2 = { value: _loop6, issues: null };
+              const result = obj.set(nextPromise.value, obj2);
+              closure_17.push(obj2);
+              return _loop6;
+            } else {
+              return _loop6;
+            }
+            obj = c11;
+          },
+      guard(_zod) {
+            _zod = _zod._zod;
+            if (_zod.deferred == null) {
+              _zod.deferred = [];
+            }
+            const deferred = _zod._zod.deferred;
+            deferred.push(() => {
+              const parse = _zod._zod.parse;
+              function wrapped(value, direction) {
+                if ("backward" !== direction.direction) {
+                  value = value.value;
+                  let backEdges;
+                  if (direction[closure_2_9] != null) {
+                    backEdges = tmp2.backEdges;
+                  }
+                  let hasItem = undefined !== backEdges;
+                  if (hasItem) {
+                    hasItem = null !== value && typeof value === "object";
+                    const tmp6 = null !== value && typeof value === "object";
+                  }
+                  if (hasItem) {
+                    hasItem = backEdges.has(value);
+                  }
+                  if (hasItem) {
+                    const tmp10 = new closure_2_8();
+                    throw tmp10;
+                  }
+                }
+                return parse(value, direction);
+              }
+              _zod._zod.parse = wrapped;
+              if (_zod._zod.run === parse) {
+                _zod._zod.run = wrapped;
+              }
+            });
+          },
+      attach(_zod) {
+            closure_0 = _zod;
+            c4 = false;
+            _zod = _zod._zod;
+            if (_zod.deferred == null) {
+              _zod.deferred = [];
+            }
+            const deferred = _zod._zod.deferred;
+            deferred.push(() => {
+              parse = parse._zod.parse;
+              function wrapped(value, arg1) {
+                if (undefined === c1) {
+                  const _Set = Set;
+                  set = new Set();
+                  const tmp8 = isRecursive(parse, set, false);
+                  if (tmp8 === c13) {
+                    parse._zod.parse = parse;
+                    if (parse._zod.run === wrapped) {
+                      parse._zod.run = parse;
+                    }
+                    return parse(value, arg1);
+                  } else {
+                    if (tmp8 !== c15) {
+                      if (!c4) {
+                        c4 = true;
+                      }
+                    }
+                    c1 = true;
+                  }
+                }
+                value = value.value;
+                if (tmp11) {
+                  let tmp14 = arg1[c9];
+                  if (!tmp14) {
+                    obj = { buckets: null, backEdges: "isArray" };
+                    const _WeakMap = WeakMap;
+                    weakMap = new WeakMap();
+                    obj.buckets = weakMap;
+                    arg1[tmp13] = obj;
+                    tmp14 = obj;
+                  }
+                  if (closure_2 !== arg1) {
+                    const buckets = tmp14.buckets;
+                    value2 = buckets.get(parse);
+                    if (!value2) {
+                      const _WeakMap2 = WeakMap;
+                      const weakMap1 = new WeakMap();
+                      const buckets2 = tmp14.buckets;
+                      const result = buckets2.set(parse, weakMap1);
+                      value2 = weakMap1;
+                    }
+                    closure_2 = arg1;
+                  }
+                  const iter = value2.get(value);
+                  if (iter) {
+                    value.value = iter.value;
+                    if (iter.issues) {
+                      if (iter.issues.length) {
+                        let issues = value.issues;
+                        const push = issues.push;
+                        const issues1 = iter.issues;
+                        items = [];
+                        HermesBuiltin.arraySpread(issues1.map((path) => {
+                          obj = {};
+                          const merged = Object.assign(path);
+                          if (path.path) {
+                            path = path.path;
+                            obj.path = path.slice();
+                            let tmp2 = obj;
+                          } else {
+                            tmp2 = obj;
+                          }
+                          return tmp2;
+                        }), 0);
+                        HermesBuiltin.apply(items, issues);
+                      }
+                    } else {
+                      value.memo = true;
+                      if (tmp14.backEdges == null) {
+                        const _WeakSet = WeakSet;
+                        const weakSet = new WeakSet();
+                        tmp14.backEdges = weakSet;
+                      }
+                      const backEdges = tmp14.backEdges;
+                      backEdges.add(iter.value);
+                    }
+                    return value;
+                  } else {
+                    const promise = parse(value, arg1);
+                    c11 = undefined;
+                    let arr2;
+                    if (closure_17.length > closure_17.length) {
+                      arr2 = closure_17.pop();
+                    }
+                    if (promise instanceof Promise) {
+                      let nextPromise = promise.then((issues) => {
+                        if (!arr2) {
+                          return issues;
+                        } else {
+                          if (issues.issues.length) {
+                            issues = issues.issues;
+                            let mapped = issues.map((path) => {
+                              obj = {};
+                              const merged = Object.assign(path);
+                              if (path.path) {
+                                path = path.path;
+                                obj.path = path.slice();
+                                let tmp2 = obj;
+                              } else {
+                                tmp2 = obj;
+                              }
+                              return tmp2;
+                            });
+                          } else {
+                            mapped = closure_2_10;
+                          }
+                          tmp.issues = mapped;
+                        }
+                      });
+                    } else {
+                      nextPromise = promise;
+                      if (arr2) {
+                        if (promise.issues.length) {
+                          const issues2 = promise.issues;
+                          let mapped = issues2.map((path) => {
+                            obj = {};
+                            const merged = Object.assign(path);
+                            if (path.path) {
+                              path = path.path;
+                              obj.path = path.slice();
+                              let tmp2 = obj;
+                            } else {
+                              tmp2 = obj;
+                            }
+                            return tmp2;
+                          });
+                        } else {
+                          mapped = closure_10;
+                        }
+                        arr2.issues = mapped;
+                        nextPromise = promise;
+                      }
+                    }
+                    return nextPromise;
+                  }
+                } else {
+                  return parse(value, arg1);
+                }
+                tmp11 = null !== value && typeof value === "object";
+              }
+              parse._zod.parse = wrapped;
+              if (parse._zod.run === parse) {
+                parse._zod.run = wrapped;
+              }
+            });
+          }
+    };
     (() => {
-      let tmp = exports;
-      const ownPropertyNames = Object.getOwnPropertyNames(exports);
+      let tmp = $ZodCyclicError;
+      const ownPropertyNames = Object.getOwnPropertyNames($ZodCyclicError);
       let num = 0;
       if (0 < ownPropertyNames.length) {
         const _Object = Object;
-        const ownPropertyDescriptor = Object.getOwnPropertyDescriptor(exports, ownPropertyNames[num]);
+        const ownPropertyDescriptor = Object.getOwnPropertyDescriptor($ZodCyclicError, ownPropertyNames[num]);
         if (ownPropertyDescriptor) {
           if (ownPropertyDescriptor.get) {
             if (ownPropertyDescriptor.configurable) {
@@ -1329,8 +604,8 @@ if (self2) {
                 value = ownPropertyDescriptor.get();
                 if (undefined !== value) {
                   const _Object2 = Object;
-                  const obj = { value, writable: false, enumerable: ownPropertyDescriptor.enumerable, configurable: false };
-                  Object.defineProperty(exports, ownPropertyNames[num], obj);
+                  obj = { value, writable: false, enumerable: ownPropertyDescriptor.enumerable, configurable: false };
+                  Object.defineProperty($ZodCyclicError, ownPropertyNames[num], obj);
                 }
               } catch (err) {
               }
@@ -1338,7 +613,7 @@ if (self2) {
           }
         }
         num = num + 1;
-        tmp = exports;
+        tmp = $ZodCyclicError;
       }
       const frozen = Object.freeze(tmp);
     })();

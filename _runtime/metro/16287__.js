@@ -1,9 +1,16 @@
 // === Module 16287: ? ===
 
 // Module 16287
-import _mod17 from "module_17" /* 17 */;
-import setupURLPolyfill_mod from "setupURLPolyfill" /* 16288 */;
+import _mod16288 from "module_16288" /* 16288 */;
 
-const Platform = _mod17.Platform;
-let setupURLPolyfill = setupURLPolyfill_mod;
-setupURLPolyfill = setupURLPolyfill.setupURLPolyfill();
+
+export default (arg0) => {
+  let num = 0;
+  {
+    num = 0;
+    if (0 !== tmp) {
+      num = _mod16288(tmp);
+    }
+  }
+  return num;
+};

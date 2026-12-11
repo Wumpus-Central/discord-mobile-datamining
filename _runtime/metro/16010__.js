@@ -1,11 +1,22 @@
 // === Module 16010: ? ===
 
 // Module 16010
-import _mod15993 from "module_15993" /* 15993 */;
+import _mod16011 from "module_16011" /* 16011 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod15993(arg0, arg2);
-  const tmp = new _mod15993(arg1, arg2);
-  return obj.compare(tmp) || obj.compareBuild(tmp);
+export default (arg0, arg1) => {
+  if (arg0 instanceof _mod16011) {
+    return arg0;
+  } else {
+    try {
+      const tmp8 = new _mod16011(arg0, arg1);
+      return tmp8;
+    } catch (tmp10) {
+      if (tmp) {
+        throw tmp10;
+      } else {
+        return null;
+      }
+    }
+  }
 };

@@ -1,7 +1,11 @@
 // === Module 6912: ? ===
 
 // Module 6912
-import _mod6913 from "module_6913" /* 6913 */;
+import get_ActivityIndicator from "module_17" /* 17 */;
 
+({ PixelRatio, Platform } = get_ActivityIndicator);
 
-export default _mod6913;
+export function getDefaultHeaderHeight(layout, modal, headerStatusBarHeight) {
+  ({ width, height } = layout);
+  return 64 + headerStatusBarHeight;
+}

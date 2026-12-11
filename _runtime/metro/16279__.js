@@ -1,13 +1,20 @@
 // === Module 16279: ? ===
 
 // Module 16279
-import _mod16227 from "module_16227" /* 16227 */;
-import _mod16236 from "module_16236" /* 16236 */;
-import all from "module_16246" /* 16246 */;
+import _mod16245 from "module_16245" /* 16245 */;
+import _mod16266 from "module_16266" /* 16266 */;
+import f2 from "f" /* 16280 */;
+import _mod16290 from "module_16290" /* 16290 */;
+import _mod16291 from "module_16291" /* 16291 */;
 
-let closure_0 = _mod16227(Function.toString);
-if (!all(_mod16236.inspectSource)) {
-  _mod16236.inspectSource = (arg0) => closure_0(arg0);
-}
+let closure_2 = _mod16245([].concat);
 
-export default _mod16236.inspectSource;
+export default _mod16266("Reflect", "ownKeys") || (function ownKeys(arg0) {
+  const fResult = f2.f(_mod16290(arg0));
+  const f = _mod16291.f;
+  let tmp2 = fResult;
+  if (f) {
+    tmp2 = closure_2(fResult, f(arg0));
+  }
+  return tmp2;
+});

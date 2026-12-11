@@ -1,7 +1,7 @@
 // === Module 16304: ? ===
 
 // Module 16304
-import replaceByteInByteSequence from "replaceByteInByteSequence" /* 16292 */;
+import _mod16238 from "module_16238" /* 16238 */;
 
 
-export const URLSearchParams = replaceByteInByteSequence.URLSearchParams;
+export default _mod16238;

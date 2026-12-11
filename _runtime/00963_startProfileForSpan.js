@@ -32,7 +32,7 @@ export function startProfileForSpan(rootSpan) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -92,7 +92,7 @@ export function startProfileForSpan(rootSpan) {
             }
           }
           v3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp8) {
         v3 = tmp;

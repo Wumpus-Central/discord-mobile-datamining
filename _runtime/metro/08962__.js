@@ -1,8 +1,8 @@
 // === Module 8962: ? ===
 
 // Module 8962
-import emptyFunction from "module_5278" /* 5278 */;
+import emptyFunction from "module_5282" /* 5282 */;
 
-const point = { x: emptyFunction.number, y: emptyFunction.number };
+const rect = { top: emptyFunction.number, left: emptyFunction.number, bottom: emptyFunction.number, right: emptyFunction.number };
 
-export default emptyFunction.shape(point);
+export default emptyFunction.shape(rect);

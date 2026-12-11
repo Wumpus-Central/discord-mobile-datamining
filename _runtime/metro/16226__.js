@@ -1,21 +1,30 @@
 // === Module 16226: ? ===
 
 // Module 16226
-import _mod16224 from "module_16224" /* 16224 */;
-import _mod16227 from "module_16227" /* 16227 */;
-import _mod16229 from "module_16229" /* 16229 */;
+const require = globalThis.__r;
 
-let fn = Object;
-let closure_3 = _mod16227("".split);
-if (_mod16224(() => !Object("z").propertyIsEnumerable(0))) {
-  fn = (arg0) => {
-    if ("String" === _mod16229(arg0)) {
-      let tmp2 = closure_3(arg0, "");
-    } else {
-      tmp2 = Object(arg0);
+const require = arg1;
+const dependencyMap = arg6;
+
+export function getSupportedNumberingSystems(locale) {
+  _require = locale;
+  const numberingSystemNames = require("numberingSystemNames").numberingSystemNames;
+  return numberingSystemNames.filter((item) => (function isSupportedNumberingSystem(item, arg1) {
+    let str = arg1;
+    if (undefined === arg1) {
+      str = "en";
     }
-    return tmp2;
-  };
+    try {
+      const concat = "".concat;
+      const combined = "".concat(str, "-u-nu-");
+      const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(combined.concat(item));
+      if (memoizedNumberFormat.resolvedOptions().numberingSystem !== item) {
+        if ("123" === memoizedNumberFormat.format(123)) {
+          return false;
+        }
+      }
+      return true;
+    } catch (err) {
+    }
+  })(item, closure_0));
 }
-
-export default fn;

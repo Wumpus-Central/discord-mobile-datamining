@@ -2,8 +2,16 @@
 
 // Module 7003
 import _mod19 from "module_19" /* 19 */;
+import _mod7004 from "module_7004" /* 7004 */;
 
-const context = _mod19.createContext(null);
+const useContext = _mod19.useContext;
 
-export const BottomSheetModalContext = context;
-export const BottomSheetModalProvider = context.Provider;
+export function useBottomSheetInternal(arg0) {
+  const tmp = useContext(_mod7004.BottomSheetInternalContext);
+  if (true !== arg0) {
+    if (null === tmp) {
+      throw "'useBottomSheetInternal' cannot be used out of the BottomSheet!";
+    }
+  }
+  return tmp;
+}
