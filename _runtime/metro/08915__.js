@@ -1,11 +1,13 @@
 // _runtime/metro/08915__.js
-import emptyFunction from "05244__.js";
+import registerAsset from "01119__.js";
 
-const rect = {
-  top: emptyFunction.number,
-  left: emptyFunction.number,
-  bottom: emptyFunction.number,
-  right: emptyFunction.number,
-};
-
-export default emptyFunction.shape(rect);
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "50acfdf084b8dccbfa3fd235ea0ab8ff",
+  name: "PauseIcon",
+  type: "png",
+});

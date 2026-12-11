@@ -1,29 +1,23 @@
 // _runtime/metro/07071__.js
-import ComposedGestureName from "../07046_ComposedGestureName.js";
-import resolveInternalConfigProps from "../07055_resolveInternalConfigProps.js";
-import _mod7072 from "07072__.js";
+import _mod19 from "00019__.js";
+import _modDef7054 from "07054__.js";
+import _mod7066 from "07066__.js";
 
-require = arg1;
-const dependencyMap = arg6;
-function transformTapProps(shouldCancelWhenOutside) {
-  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
-    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
-  }
-  return shouldCancelWhenOutside;
-}
-const items = [
-  ["maxDistance", "maxDist"],
-  ["maxDuration", "maxDurationMs"],
-  ["maxDelay", "maxDelayMs"],
-];
-const map = new Map(items);
-let closure_4 = {};
+_mod19.useCallback;
 
-export function useTapGesture() {
-  let tmp = tmp82Result;
-  if (tmp82Result === undefined) {
-    tmp = closure_4;
-  }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp, map, transformTapProps);
-  return _mod7072.useGesture(ComposedGestureName.SingleGestureName.Tap, clonedAndRemappedConfig);
+export function useViewRefHandler(current, detectorUpdater) {
+  const previousViewTag = current;
+  items = [current, detectorUpdater];
+  return useCallback((viewRef) => {
+    if (null !== viewRef) {
+      previousViewTag.viewRef = viewRef;
+      if (-1 === previousViewTag.previousViewTag) {
+        const tmp4 = _modDef7054;
+        previousViewTag.previousViewTag = tmp4(_mod7066.resolveHostInstance(previousViewTag.viewRef));
+      }
+      if (!previousViewTag.firstRender) {
+        detectorUpdater(true);
+      }
+    }
+  }, items);
 }

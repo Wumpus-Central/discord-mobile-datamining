@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/game_console/images",
-  width: 126,
-  height: 118,
-  scales: [2, 3],
-  hash: "02b1067b85b45dd047c8c944ed8c1d6e",
-  name: "devices_not_found",
+  httpServerLocation: "/assets/design/components/Slider/native/images",
+  width: 130,
+  height: 130,
+  scales: [1],
+  hash: "b06c17e714dab1fee205f0ba204c94ba",
+  name: "SliderThumbDark",
   type: "png",
 });

@@ -1,13 +1,4 @@
 // _runtime/metro/06007__.js
-import registerAsset from "01119__.js";
+import _mod6008 from "06008__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 397,
-  height: 97,
-  scales: [2, 3],
-  hash: "a6c610e7cf3af335e6671966e6802c47",
-  name: "img_clouds_header_tier_0",
-  type: "png",
-});
+export default _mod6008;

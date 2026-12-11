@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "eaee56f86ca7905c61b8b9a3d1c990d4",
-  name: "MinecraftNeutralIcon-primary",
+  hash: "87e5a62f5dcc855456ad06c47b7b25a5",
+  name: "ExperimentalWebBadgeIcon-primary",
   type: "png",
 });

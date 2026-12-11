@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/polls/native/images",
-  width: 138,
-  height: 130,
+  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
+  width: 48,
+  height: 48,
   scales: [2, 3],
-  hash: "2b9e354438218d1560976bef68047eb2",
-  name: "load-issue-dark",
+  hash: "4b534b4720ff304cea2a2b72b308859f",
+  name: "feedback-modal-happy-desaturated_darker",
   type: "png",
 });

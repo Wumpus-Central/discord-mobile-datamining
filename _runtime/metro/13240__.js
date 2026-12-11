@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/create_guild/native/images",
-  width: 48,
-  height: 48,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 16,
+  height: 16,
   scales: [2, 3],
-  hash: "fcd5f78c5aaa2fef71964631510c3784",
-  name: "img_artists_creators",
+  hash: "6b37e553071b3a1f760426253196e13f",
+  name: "ic_radio_circle_checked_green",
   type: "png",
 });

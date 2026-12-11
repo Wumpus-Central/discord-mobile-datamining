@@ -1,19 +1,13 @@
 // _runtime/metro/10230__.js
-const require = globalThis.__r;
+import registerAsset from "01119__.js";
 
-for (const key10013 in require("RNIapAmazonModule")) {
-  arg5[key10013] = require("RNIapAmazonModule")[key10013];
-  continue;
-}
-for (const key10017 in require("10223__.js")) {
-  arg5[key10017] = require("10223__.js")[key10017];
-  continue;
-}
-for (const key10021 in require("10224__.js")) {
-  arg5[key10021] = require("10224__.js")[key10021];
-  continue;
-}
-for (const key10025 in require("10231__.js")) {
-  arg5[key10025] = require("10231__.js")[key10025];
-  continue;
-}
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/images/native/premium/illustrations",
+  width: 153,
+  height: 121,
+  scales: [2, 3],
+  hash: "285e979e530f2dfb10749ec34ebaf83a",
+  name: "img_tier_0_clouds",
+  type: "png",
+});

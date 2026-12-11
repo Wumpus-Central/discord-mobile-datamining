@@ -1,43 +1,55 @@
 // _runtime/metro/05309__.js
-import noop from "00019__.js";
+import installWorkletsSupport_mod from "../05310_installWorkletsSupport.js";
 
-({ useRef: closure_0, useEffect: closure_1 } = noop);
-let deps = Symbol("UNINITIALIZED");
+const require = globalThis.__r;
 
-export function useDisposableMemo(fn2, _temp, items, current2) {
-  const obj = { value: "isArray", deps, pendingDisposal: null };
-  const tmp2 = React(obj);
-  closure_0 = tmp2;
-  const obj2 = React(_temp);
-  obj2.current = _temp;
-  const tmp3 = React(current2);
-  deps = tmp3;
-  tmp3.current = current2;
-  if (tmp2.current.deps === deps) {
-    if (tmp2.current.deps !== deps) {
-      if (tmp3.current) {
-        tmp3.current.current = undefined;
-      }
-      try {
-        obj2.current(tmp2.current.value);
-      } catch (err) {}
-    }
-    const obj3 = { value: fn2(), deps: items, pendingDisposal: null };
-    tmp2.current = obj3;
-    if (tmp3.current) {
-      tmp3.current.current = tmp2.current.value;
-    }
-  }
-  duration(
-    () => () => {
-      if (ref3.current) {
-        ref3.current.current = undefined;
-      }
-      try {
-        ref2.current(ref.current.value);
-      } catch (err) {}
-    },
-    [],
-  );
-  return tmp2.current.value;
+let installWorkletsSupport = installWorkletsSupport_mod;
+installWorkletsSupport = installWorkletsSupport.installWorkletsSupport();
+for (const key10017 in require("05315__.js")) {
+  arg5[key10017] = require("05315__.js")[key10017];
+  continue;
+}
+for (const key10021 in require("05316__.js")) {
+  arg5[key10021] = require("05316__.js")[key10021];
+  continue;
+}
+for (const key10025 in require("05317__.js")) {
+  arg5[key10025] = require("05317__.js")[key10025];
+  continue;
+}
+for (const key10029 in require("05318__.js")) {
+  arg5[key10029] = require("05318__.js")[key10029];
+  continue;
+}
+for (const key10033 in require("05319__.js")) {
+  arg5[key10033] = require("05319__.js")[key10033];
+  continue;
+}
+for (const key10037 in require("05320__.js")) {
+  arg5[key10037] = require("05320__.js")[key10037];
+  continue;
+}
+for (const key10041 in require("05311__.js")) {
+  arg5[key10041] = require("05311__.js")[key10041];
+  continue;
+}
+for (const key10045 in require("05321__.js")) {
+  arg5[key10045] = require("05321__.js")[key10045];
+  continue;
+}
+for (const key10049 in require("05322__.js")) {
+  arg5[key10049] = require("05322__.js")[key10049];
+  continue;
+}
+for (const key10053 in require("05323__.js")) {
+  arg5[key10053] = require("05323__.js")[key10053];
+  continue;
+}
+for (const key10057 in require("05324__.js")) {
+  arg5[key10057] = require("05324__.js")[key10057];
+  continue;
+}
+for (const key10061 in require("05325__.js")) {
+  arg5[key10061] = require("05325__.js")[key10061];
+  continue;
 }

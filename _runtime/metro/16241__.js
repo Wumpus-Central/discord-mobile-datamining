@@ -1,15 +1,11 @@
 // _runtime/metro/16241__.js
-import _mod16193 from "16193__.js";
-import sum from "../16200_sum.js";
+import _mod16220 from "16220__.js";
 
-let closure_2 = _mod16193("keys");
+const tmp = _mod16220.navigator && _mod16220.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
 
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = sum(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
-};
+export default str;

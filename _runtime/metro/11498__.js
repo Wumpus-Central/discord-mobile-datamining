@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/empties",
-  width: 150,
-  height: 150,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "e8a1ca4b2fed2cda940e645e0f79dbd9",
-  name: "img_no_results_dark",
+  hash: "9d92aa1c45b82a477ca0857bf43b0863",
+  name: "PencilSparkleIcon",
   type: "png",
 });

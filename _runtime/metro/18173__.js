@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/auth/native/images",
-  width: 192.33333333333334,
-  height: 416,
-  scales: [3],
-  hash: "950ed1a59e00e0a2f0700a2a2cd2a284",
-  name: "welcome-bg",
-  type: "webp",
+  httpServerLocation: "/assets/images/native/icons",
+  width: 20,
+  height: 20,
+  scales: [2],
+  hash: "7bc84e59d631c5a21d354566b5e7212f",
+  name: "ic_add_circle",
+  type: "png",
 });

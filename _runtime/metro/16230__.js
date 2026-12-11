@@ -1,11 +1,11 @@
 // _runtime/metro/16230__.js
-import _mod16203 from "16203__.js";
+import _mod16231 from "16231__.js";
 
 export default (arg0) => {
-  if (_mod16203(arg0)) {
-    return arg0;
+  if (_mod16231(arg0)) {
+    const tmp4 = new TypeError("Can't call method on " + arg0);
+    throw tmp4;
   } else {
-    const tmp5 = new TypeError(String(arg0) + " is not an object");
-    throw tmp5;
+    return arg0;
   }
 };

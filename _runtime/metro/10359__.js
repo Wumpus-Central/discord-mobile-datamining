@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 96,
   height: 56,
   scales: [1],
-  hash: "77e4e1e3b6499ed3cd449f26cc43bbb3",
-  name: "sticker",
+  hash: "82ce6d4143d18dac5d8ef14e6a7777b5",
+  name: "custom_icons",
   type: "png",
 });

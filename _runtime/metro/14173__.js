@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/gifting/standard",
-  width: 144,
-  height: 150,
-  scales: [1],
-  hash: "c4e1982e9b2ef93acb5f2236a23782fc",
-  name: "coffee_idle",
+  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
+  width: 177,
+  height: 112,
+  scales: [2, 3],
+  hash: "ca47b5bc4b94bd1dd969b5ea6e31ef36",
+  name: "guild_subscription_no_guilds_darker",
   type: "png",
 });

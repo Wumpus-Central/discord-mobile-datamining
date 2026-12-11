@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/voice_calls/light_theme",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "494f8fec7816d9dd79747ac9155bc550",
-  name: "voice_bar_mute_off",
+  hash: "d4f4755771f1aa26b8052a2182e0ce5d",
+  name: "ic_stop_stream_24px",
   type: "png",
 });

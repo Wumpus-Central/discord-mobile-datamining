@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/custom_app_icons/MidnightPrismIcon",
-  width: 60,
-  height: 60,
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "44efb56cf36c8202533bcbc557ebf8e5",
-  name: "MidnightPrismIcon",
+  hash: "937f702558598af89216deffe77af9d7",
+  name: "CalendarPlusIcon",
   type: "png",
 });

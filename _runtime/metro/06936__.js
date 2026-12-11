@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "db11ea9da81d79144310eac53428fbe9",
-  name: "CircleErrorIcon-primary",
+  hash: "1998c882c99c2bfa1f4c01d3c0fdc31d",
+  name: "XSmallIcon",
   type: "png",
 });

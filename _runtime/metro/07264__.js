@@ -1,19 +1,22 @@
 // _runtime/metro/07264__.js
-import _mod19 from "00019__.js";
-import _mod7216 from "07216__.js";
+import _mod7265 from "07265__.js";
 
-_mod19.useCallback;
-
-export () => {
-  const recyclerViewContext = _mod7216.useRecyclerViewContext();
-  const obj2 = { getMappingKey: null };
-  items = [recyclerViewContext];
-  obj2.getMappingKey = useCallback((arg0, arg1) => {
-    let tmp = arg0;
-    if (recyclerViewContext) {
-      tmp = arg1;
+export default function _inherits(value, fn) {
+  if (typeof fn !== "function") {
+    if (null !== fn) {
+      const _TypeError = TypeError;
+      const typeError = new TypeError("Super expression must either be null or a function");
+      throw typeError;
     }
-    return tmp;
-  }, items);
-  return obj2;
+  }
+  let prototype = fn;
+  if (fn) {
+    prototype = fn.prototype;
+  }
+  value.prototype = Object.create(prototype, { constructor: { value, writable: true, configurable: true } });
+  Object.defineProperty(value, "prototype", { writable: false });
+  if (fn) {
+    _mod7265(value, fn);
+  }
+  const obj = { constructor: { value, writable: true, configurable: true } };
 }

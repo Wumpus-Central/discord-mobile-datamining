@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "3446a422668528039c87de87a6054a15",
-  name: "KeyboardIcon",
+  hash: "651f23c3c753462d68eac15857d95d39",
+  name: "PollsIcon",
   type: "png",
 });

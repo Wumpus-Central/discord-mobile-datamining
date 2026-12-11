@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/tiered_tenure_badging/native/images",
-  width: 58.333333333333336,
-  height: 58.333333333333336,
-  scales: [3],
-  hash: "ce74b8ba7b9a456f1223414bd4a9964d",
-  name: "asset_silver_badge_small",
-  type: "webp",
+  httpServerLocation: "/assets/modules/premium/native/images",
+  width: 375,
+  height: 460,
+  scales: [1],
+  hash: "c8d53ba30e41e7296c825f2501df590c",
+  name: "premium_gift_plan_selection_header",
+  type: "png",
 });

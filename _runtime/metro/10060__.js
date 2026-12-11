@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/custom_app_icons/SunsetIcon",
-  width: 60,
-  height: 60,
+  httpServerLocation: "/assets/images/native/icons",
+  width: 16,
+  height: 16,
   scales: [2, 3],
-  hash: "9f9f6665c181624b81b98f40c0532d57",
-  name: "SunsetIcon",
+  hash: "31757ea45ee4fb60779fd700caf7d93e",
+  name: "ic_nitro_wheel_gradient_purple",
   type: "png",
 });

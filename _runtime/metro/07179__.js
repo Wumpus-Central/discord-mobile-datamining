@@ -1,15 +1,47 @@
 // _runtime/metro/07179__.js
-import createBottomSheetScrollableComponent from "../07180_createBottomSheetScrollableComponent.js";
-import BottomSheetSectionListDefault from "../07187_BottomSheetSectionList.js";
-import BottomSheetFlatListDefault from "../07188_BottomSheetFlatList.js";
-import BottomSheetScrollViewDefault from "../07189_BottomSheetScrollView.js";
-import BottomSheetVirtualizedListDefault from "../07190_BottomSheetVirtualizedList.js";
-import _modDef7191 from "07191__.js";
+import noop from "00019__.js";
 
-export const createBottomSheetScrollableComponent =
-  createBottomSheetScrollableComponent.createBottomSheetScrollableComponent;
-export const BottomSheetSectionList = BottomSheetSectionListDefault;
-export const BottomSheetFlatList = BottomSheetFlatListDefault;
-export const BottomSheetScrollView = BottomSheetScrollViewDefault;
-export const BottomSheetVirtualizedList = BottomSheetVirtualizedListDefault;
-export const BottomSheetFlashList = _modDef7191;
+const require = globalThis.__r;
+
+({ useEffect: c2, useRef: c3 } = noop);
+
+export (INITIAL_CONTAINER_HEIGHT) => {
+  const tmp = closure_3(null);
+  const tmp2 = closure_3(null);
+  _require = tmp2;
+  let tmp3 = INITIAL_CONTAINER_HEIGHT;
+  if (INITIAL_CONTAINER_HEIGHT) {
+    tmp3 = typeof INITIAL_CONTAINER_HEIGHT === "object";
+  }
+  if (tmp3) {
+    tmp3 = "value" in INITIAL_CONTAINER_HEIGHT;
+  }
+  if (!tmp3) {
+    if (null === tmp2.current) {
+      tmp.current = INITIAL_CONTAINER_HEIGHT;
+      if (typeof INITIAL_CONTAINER_HEIGHT === "object") {
+        const obj2 = {};
+        const merged = Object.assign(INITIAL_CONTAINER_HEIGHT);
+        let mutable = require("01659__.js").makeMutable(obj2);
+        let obj = require("01659__.js");
+      } else {
+        mutable = require("01659__.js").makeMutable(INITIAL_CONTAINER_HEIGHT);
+        const obj3 = require("01659__.js");
+      }
+      tmp2.current = mutable;
+    } else if (tmp.current !== INITIAL_CONTAINER_HEIGHT) {
+      tmp2.current.value = INITIAL_CONTAINER_HEIGHT;
+    }
+  }
+  closure_2(() => () => {
+    if (ref.current) {
+      ref(dependencyMap[1]).cancelAnimation(tmp.current);
+      const obj = ref(dependencyMap[1]);
+    }
+  }, []);
+  let current = tmp2.current;
+  if (current == null) {
+    current = INITIAL_CONTAINER_HEIGHT;
+  }
+  return current;
+}

@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/premium/promotions/third_party/code_blurple/blueprint",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Byb21vdGlvbnMvdGhpcmRfcGFydHkvY29kZV9ibHVycGxl",
   scales: [1],
-  hash: "b30d263a10214586bf2e02e4f99fd007",
-  name: "CodeBlurpleBlueprints.compiled.messages",
+  hash: "4230177b31168a311a51b96dd56255b3",
+  name: "zh-CN.messages.4230177b31168a311a51b96dd56255b3.compiled.messages",
   type: "jsona",
 });

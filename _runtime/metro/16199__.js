@@ -1,11 +1,8 @@
 // _runtime/metro/16199__.js
-import _mod16178 from "16178__.js";
+const require = globalThis.__r;
 
-const tmp = _mod16178.navigator && _mod16178.navigator.userAgent;
-let str = "";
-if (tmp) {
-  const _String = String;
-  str = String(tmp);
-}
+const require = arg1;
+const dependencyMap = arg6;
 
-export default str;
+export const shouldPolyfill = require("16200__.js").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

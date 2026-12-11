@@ -1,8 +1,10 @@
 // _runtime/metro/16243__.js
-import _mod16221 from "16221__.js";
-import _mod16222 from "16222__.js";
+import _mod16227 from "16227__.js";
+import _mod16244 from "16244__.js";
 
-export default Object.keys ||
-  function keys(arg0) {
-    return _mod16222(arg0, _mod16221);
+let closure_2 = _mod16227({}.hasOwnProperty);
+
+export default Object.hasOwn ||
+  function hasOwn(arg0, arg1) {
+    return closure_2(_mod16244(arg0), arg1);
   };

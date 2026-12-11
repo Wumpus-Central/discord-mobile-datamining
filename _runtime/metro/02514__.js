@@ -5,7 +5,7 @@ export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/checkout/messages",
   scales: [1],
-  hash: "3009b1746fe9c2e1e2935c2a9cae0bc9",
-  name: "CheckoutUntranslated.compiled.messages",
+  hash: "0bc1489323289d88358906fd68a18d4d",
+  name: "Checkout.compiled.messages",
   type: "jsona",
 });

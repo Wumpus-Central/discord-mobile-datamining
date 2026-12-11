@@ -1,11 +1,16 @@
 // _runtime/metro/07275__.js
-import _mod17 from "00017__.js";
+import noop from "00019__.js";
 
-const StyleSheet = _mod17.StyleSheet;
-const obj = { backdrop: null };
-const obj2 = {};
-const merged = Object.assign(StyleSheet.absoluteFillObject);
-obj2.backgroundColor = "black";
-obj.backdrop = obj2;
+({ useRef: closure_0, useLayoutEffect: closure_1 } = noop);
 
-export const styles = StyleSheet.create(obj);
+export () => {
+  const tmp = React(false);
+  closure_0 = tmp;
+  duration(() => {
+    closure_0.current = false;
+    return () => {
+      closure_1_0.current = true;
+    };
+  }, []);
+  return tmp;
+}

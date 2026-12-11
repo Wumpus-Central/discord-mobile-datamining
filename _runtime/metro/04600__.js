@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/intelligence_layer/search",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jb3JlL3dlYi9TeXN0ZW1UcmF5",
   scales: [1],
-  hash: "60af52011985d9b9d318df776245f864",
-  name: "SmartSearch.compiled.messages",
+  hash: "18a87be733a97287ab8d2b56471d1e6b",
+  name: "zh-CN.messages.18a87be733a97287ab8d2b56471d1e6b.compiled.messages",
   type: "jsona",
 });

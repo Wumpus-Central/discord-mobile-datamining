@@ -1,6 +1,12 @@
 // _runtime/metro/16251__.js
+import _mod16246 from "16246__.js";
 import _mod16252 from "16252__.js";
-import _mod16259 from "16259__.js";
 
-export const URL = _mod16252;
-export const URLSearchParams = _mod16259;
+export default (arg0) => {
+  if (_mod16246(arg0)) {
+    return arg0;
+  } else {
+    const tmp6 = new TypeError(_mod16252(arg0) + " is not a function");
+    throw tmp6;
+  }
+};

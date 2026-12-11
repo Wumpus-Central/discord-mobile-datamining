@@ -1,13 +1,35 @@
 // _runtime/metro/07385__.js
-import registerAsset from "01119__.js";
+import noop from "00019__.js";
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native",
-  width: 160,
-  height: 160,
-  scales: [2, 3],
-  hash: "b7eca7761481c5ff3cc170b16fbdff57",
-  name: "img_no_results",
-  type: "png",
-});
+const View = fn(17).View;
+const jsx = fn(21).jsx;
+try {
+  let closure_0 = fn(5687);
+  exports.MaybeScreenContainer = (enabled) => {
+    const merged = Object.assign(enabled, Object.assign({ enabled: 0 }));
+    if (null != closure_0) {
+      const obj2 = { enabled: enabled.enabled };
+      const merged1 = Object.assign(merged);
+      let tmp8 = <tmp2.ScreenContainer enabled={enabled.enabled} />;
+    } else {
+      const obj = {};
+      const merged2 = Object.assign(merged);
+      tmp8 = <View />;
+    }
+    return tmp8;
+  };
+  exports.MaybeScreen = (arg0) => {
+    ({ enabled, active } = arg0);
+    const merged = Object.assign(arg0, Object.assign({ enabled: 0, active: 0 }));
+    if (null != closure_0) {
+      const obj2 = { enabled, activityState: active };
+      const merged1 = Object.assign(merged);
+      let tmp8 = <tmp2.Screen enabled={enabled} activityState={active} />;
+    } else {
+      const obj = {};
+      const merged2 = Object.assign(merged);
+      tmp8 = <View />;
+    }
+    return tmp8;
+  };
+} catch (err) {}

@@ -3,9 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/intl/messages",
-  scales: [1],
-  hash: "9a339e9c7299aa187f513828f0aa7c75",
-  name: "llm-pilot.compiled.messages",
-  type: "jsona",
+  httpServerLocation: "/assets/images/native/icons",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "727899a26eec90f323c88c339b15535a",
+  name: "ic_radio_square_24px",
+  type: "png",
 });

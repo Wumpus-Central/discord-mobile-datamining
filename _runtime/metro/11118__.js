@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
-  width: 24,
-  height: 24,
+  httpServerLocation: "/assets/images/native",
+  width: 80,
+  height: 64,
   scales: [2, 3],
-  hash: "26998a89da8a094ca27d79afeba3b61f",
-  name: "FoodIcon",
+  hash: "c274903a313d0e918f497d328c38b8dd",
+  name: "img_search_empty_light",
   type: "png",
 });

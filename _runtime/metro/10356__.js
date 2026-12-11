@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 103,
   height: 60,
   scales: [1],
-  hash: "e5dddf87597176c77bc2495f7e219217",
-  name: "server_boosts",
+  hash: "62db9fbe19b14c88135ee28df1b9f62f",
+  name: "client_theme",
   type: "png",
 });

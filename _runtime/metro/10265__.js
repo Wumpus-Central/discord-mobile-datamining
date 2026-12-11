@@ -1,13 +1,19 @@
 // _runtime/metro/10265__.js
-import registerAsset from "01119__.js";
+const require = globalThis.__r;
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 51,
-  height: 36,
-  scales: [2, 3],
-  hash: "f2d705f9d582bb6c65065afe8639e152",
-  name: "img_classic_error_mobile",
-  type: "png",
-});
+for (const key10013 in require("RNIapAmazonModule")) {
+  arg5[key10013] = require("RNIapAmazonModule")[key10013];
+  continue;
+}
+for (const key10017 in require("10258__.js")) {
+  arg5[key10017] = require("10258__.js")[key10017];
+  continue;
+}
+for (const key10021 in require("10259__.js")) {
+  arg5[key10021] = require("10259__.js")[key10021];
+  continue;
+}
+for (const key10025 in require("10266__.js")) {
+  arg5[key10025] = require("10266__.js")[key10025];
+  continue;
+}

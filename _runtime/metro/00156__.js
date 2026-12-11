@@ -21,7 +21,7 @@ const NativePerformanceCxx = nullthrows(_modDef154);
   clearMeasures: closure_12,
 } = NativePerformanceCxx);
 let closure_13 = { startTime: 0, detail: "round" };
-let closure_14 = { name: "", startTime: 0, duration: 0, detail: "fileFinishedImporting" };
+let closure_14 = { name: "", startTime: 0, duration: 0, detail: "fill" };
 function getMarkTimeForMeasure(arg0) {}
 let closure_16 = _classPrivateFieldKey("eventCounts");
 class Performance {

@@ -1,11 +1,7 @@
 // _runtime/metro/07097__.js
-const require = globalThis.__r;
+import noop from "00019__.js";
 
-for (const key10013 in require("07098__.js")) {
-  arg5[key10013] = require("07098__.js")[key10013];
-  continue;
-}
-for (const key10017 in require("transformTapProps")) {
-  arg5[key10017] = require("transformTapProps")[key10017];
-  continue;
-}
+({ useEffect, useRef } = noop);
+new Map();
+
+export function useDetectorAttachmentGuard(tmp8Result5) {}

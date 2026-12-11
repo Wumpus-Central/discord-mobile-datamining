@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ub3RpZmljYXRpb25zX2luYm94",
+  httpServerLocation: "/assets/modules/notifications",
   scales: [1],
-  hash: "088db829e529e7f77b3a1547f785c610",
-  name: "da.messages.088db829e529e7f77b3a1547f785c610.compiled.messages",
+  hash: "591f62ed2890937886143c066c591171",
+  name: "NotificationSettings.compiled.messages",
   type: "jsona",
 });

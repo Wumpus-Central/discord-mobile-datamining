@@ -1,14 +1,33 @@
 // _runtime/metro/05703__.js
-import _modDef5678 from "05678__.js";
-import noop from "00019__.js";
+import get_ActivityIndicator from "00017__.js";
 
-export default function useTransitionProgress() {
-  const context = noop.useContext(_modDef5678);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find values for transition progress. Are you inside a screen in Native Stack?");
-    throw error;
-  } else {
-    return context;
+({ Platform, UIManager: closure_0 } = get_ActivityIndicator);
+
+export const isNativePlatformSupported = true;
+export function enableScreens() {
+  flag = arg0;
+  if (arg0 === undefined) {
+    flag = true;
   }
+  if (flag) {
+    flag = !viewManagerConfig.getViewManagerConfig("RNSScreen");
+  }
+  if (flag) {
+    const _console = console;
+    console.error(
+      "Screen native module hasn't been linked. Please check the react-native-screens README for more details",
+    );
+  }
+}
+export function enableFreeze() {
+  flag = arg0;
+  if (arg0 === undefined) {
+    flag = true;
+  }
+}
+export function screensEnabled() {
+  return flag;
+}
+export function freezeEnabled() {
+  return flag;
 }

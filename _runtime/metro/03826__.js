@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/application_account_linking",
+  httpServerLocation: "/assets/modules/premium/premium_group",
   scales: [1],
-  hash: "7595bbb1809c04c3435228b4f78cc1b0",
-  name: "IncentivizedAccountLinking.compiled.messages",
+  hash: "09c77c616b487e7027bec5001310d80d",
+  name: "PremiumGroupTransition.compiled.messages",
   type: "jsona",
 });

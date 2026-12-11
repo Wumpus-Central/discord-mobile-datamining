@@ -3,9 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/vc_effects/min/basic",
-  scales: [1],
-  hash: "281fe6dd23d2ea4f7accfc2e1b9a7a0b",
-  name: "FrameEffect10_1",
-  type: "lottiejson",
+  httpServerLocation: "/assets/images/native/premium/logos",
+  width: 157.5,
+  height: 32,
+  scales: [2, 3],
+  hash: "36d9703e2de5395d486bc2216f1d5930",
+  name: "img_logo_premium_tier_0_full",
+  type: "png",
 });

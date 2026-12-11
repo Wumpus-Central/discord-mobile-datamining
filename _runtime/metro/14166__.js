@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/gifting",
-  width: 80,
-  height: 80,
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/perks",
+  width: 24,
+  height: 24,
   scales: [2, 3],
-  hash: "09576100b2002c71d4fb565492fcbdfb",
-  name: "img_premium_icon_80px",
+  hash: "6ce9cfa41f5b080fb1f9fac04190337a",
+  name: "emoji",
   type: "png",
 });

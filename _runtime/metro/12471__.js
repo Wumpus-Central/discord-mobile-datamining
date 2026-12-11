@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "cc5db5ae696f6fff236bd5ec86149ea8",
-  name: "ClockWarningIcon",
+  hash: "88b9e4c8788e9863c575add881967ca5",
+  name: "LinkExternalSmallIcon",
   type: "png",
 });

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/activities/images",
-  width: 445,
-  height: 482,
-  scales: [1],
-  hash: "233c3445fe2c4836b8b040d9a3922f60",
-  name: "announcement_birb",
+  httpServerLocation: "/assets/images/native/icons",
+  width: 24,
+  height: 24,
+  scales: [2, 3],
+  hash: "4ed2ea2d3d7e303d25c3ac6998e6054c",
+  name: "ic_thread_normal_24px",
   type: "png",
 });

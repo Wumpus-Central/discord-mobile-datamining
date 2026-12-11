@@ -1,38 +1,28 @@
 // _runtime/metro/16222__.js
-import _mod16183 from "16183__.js";
-import _mod16185 from "16185__.js";
-import _mod16201 from "16201__.js";
 import _mod16223 from "16223__.js";
-import _mod16224 from "16224__.js";
+import _mod16225 from "16225__.js";
+import text from "../16232_text.js";
+import _mod16243 from "16243__.js";
+import _mod16253 from "16253__.js";
+import _mod16255 from "16255__.js";
+import _mod16257 from "16257__.js";
+import _mod16258 from "16258__.js";
 
-let closure_2 = _mod16185([].push);
-
-export default (arg0, arg1) => {
-  const tmp = _mod16183(arg0);
-  items = [];
-  for (const key10010 in tmp) {
-    let tmp14 = _mod16201;
-    let tmp14Result = tmp14(_mod16223, key10010);
-    let tmp2 = !tmp14Result;
-    if (!tmp14Result) {
-      tmp2 = _mod16201(tmp, key10010);
-    }
-    if (!tmp2) {
-      continue;
-    } else {
-      let tmp4 = closure_2(items, key10010);
-      continue;
-    }
-    continue;
-  }
-  for (let num = 0; arg1.length > num; num = num + 1) {
-    let tmp7 = arg1[num];
-    if (_mod16201(tmp, tmp7)) {
-      let tmp5Result = _mod16224;
-      if (!~tmp5Result.indexOf(items, tmp7)) {
-        let tmp10 = closure_2(items, tmp7);
+if (!_mod16223) {
+  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
+    const tmp3 = _mod16225(arg0);
+    const tmp4 = text(arg1);
+    if (!_mod16255) {
+      if (_mod16243(tmp3, tmp4)) {
+        const tmpResult = _mod16257;
+        return tmpResult(!_mod16253(_mod16258.f, tmp3, tmp4), tmp3[tmp4]);
       }
+    } else {
+      try {
+        return getOwnPropertyDescriptor(tmp3, tmp4);
+      } catch (err) {}
     }
-  }
-  return items;
-};
+  };
+}
+
+export const f = getOwnPropertyDescriptor;
