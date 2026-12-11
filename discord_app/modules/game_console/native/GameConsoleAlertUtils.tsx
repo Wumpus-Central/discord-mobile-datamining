@@ -8,7 +8,7 @@ import MediaEngineStore from "../../../stores/MediaEngineStore.tsx";
 const require = globalThis.__r;
 
 require = fn;
-let closure_4 = fn(7925).GAME_CONSOLE_ALERT_MODAL_LOCATION;
+let closure_4 = fn(7930).GAME_CONSOLE_ALERT_MODAL_LOCATION;
 const Constants = fn(1071);
 ({ InputModes: hasOwnProperty, PlatformTypes: closure_6 } = Constants);
 const jsx = fn(21).jsx;
@@ -40,8 +40,8 @@ export default {
             const intl = util.intl;
             obj2.body = intl.string(util.t.bL21zs);
             obj2.onConfirm = function onConfirm() {
-              const result = closure_0(5269).UNSAFE_markDismissibleContentAsDismissed(
-                closure_0(5070).DismissibleContent.CONSOLE_PTT_DISABLE_ALERT,
+              const result = closure_0(5273).UNSAFE_markDismissibleContentAsDismissed(
+                closure_0(5074).DismissibleContent.CONSOLE_PTT_DISABLE_ALERT,
               );
               closure_0();
             };
@@ -59,7 +59,7 @@ export default {
     ({ title, body, errorCodeMessage } = reconnectPlatformType);
     const obj2 = { title, body: null, onConfirm: null, isDismissable: false };
     let obj = actions_AlertActionCreatorsDefault;
-    obj2.body = jsx(reconnectPlatformType(14480).SelfDismissibleAlertBody, {
+    obj2.body = jsx(reconnectPlatformType(14497).SelfDismissibleAlertBody, {
       body,
       errorCodeMessage,
       dismissCallback: actions_AlertActionCreatorsDefault.close,

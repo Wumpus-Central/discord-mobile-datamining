@@ -1,6 +1,6 @@
 // discord_app/modules/game_server/hooks/useGameServerFeaturedGameNames.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef3437 from "../GameServer.messages.js";
+import _modDef3439 from "../GameServer.messages.js";
 import useGame from "../../games/hooks/useGame.tsx";
 import GameServerConstants from "../GameServerConstants.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -17,7 +17,7 @@ export default function useGameServerFeaturedGameNames() {
   }
   if (name == null) {
     const intl = util.intl;
-    name = intl.string(_modDef3437["1Ar+xX"]);
+    name = intl.string(_modDef3439["1Ar+xX"]);
   }
   const obj3 = { gameName: name, gameName2: null };
   let name1;
@@ -26,7 +26,7 @@ export default function useGameServerFeaturedGameNames() {
   }
   if (name1 == null) {
     const intl2 = util.intl;
-    name1 = intl2.string(_modDef3437.GpNuPI);
+    name1 = intl2.string(_modDef3439.GpNuPI);
   }
   obj3.gameName2 = name1;
   return obj3;

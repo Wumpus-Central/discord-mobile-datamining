@@ -137,7 +137,7 @@ function LiveProfileFrame(frame) {
   }, items);
   if (0 !== memo.length) {
     if (0 !== containerWidth) {
-      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(8836)(frame, containerWidth));
+      ({ overflowTop: c6, overflowBottom: c7, overflowHorizontal: c8 } = containerWidth(8847)(frame, containerWidth));
       let obj = {
         style: tmp.container,
         children: memo.map((layer) => (
@@ -175,12 +175,12 @@ function LiveProfileFrame(frame) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-let closure_5 = fn(8838).useFramePreviewOverrideStore;
-const ProfileFrameConstants = fn(8847);
+let closure_5 = fn(8849).useFramePreviewOverrideStore;
+const ProfileFrameConstants = fn(8858);
 ({ PROFILE_FRAME_RESPONSIVE_RAIL_MIN_ASPECT_RATIO: closure_6, PROFILE_FRAME_Z_INDEX: metroImportDefault } =
   ProfileFrameConstants);
 let jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { container: null, layer: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

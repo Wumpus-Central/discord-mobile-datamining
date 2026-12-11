@@ -28,7 +28,7 @@ let closure_5 = async function _fetchUserEntitlements(arg0) {
     }
     closure_129_2 = flag3;
     const entitlementType = withSku.entitlementType;
-    await "formatToPlainString";
+    await "format";
     closure_130_1(closure_130_2[2]).dispatch({ type: "ENTITLEMENTS_FETCH_FOR_USER_START" });
     const HTTP = closure_130_0(closure_130_2[3]).HTTP;
     const request = {

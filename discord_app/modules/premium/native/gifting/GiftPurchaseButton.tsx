@@ -66,7 +66,7 @@ export default function GiftPurchaseButton(style) {
       const premiumTypeFromPlanId = planId(2180).getPremiumTypeFromPlanId(closure_129_0);
       const premiumType = premiumTypeFromPlanId.premiumType;
       const planInterval = premiumTypeFromPlanId.planInterval;
-      planId(10461).openGiftModal({
+      planId(10470).openGiftModal({
         recipientUserId: closure_129_2,
         premiumType,
         planInterval,
@@ -74,13 +74,13 @@ export default function GiftPurchaseButton(style) {
         analyticsLocations: closure_129_4,
         order: closure_128_0,
       });
-      yield "JSON";
+      yield "IconComponent";
       const obj7 = { title: null, body: null };
       const intl = planId(1113).intl;
       obj7.title = intl.string(planId(1113).t.R0RpRX);
       const intl2 = planId(1113).intl;
       obj7.body = intl2.string(planId(1113).t.CKsXk3);
-      tmp3(5667).show(obj7);
+      tmp3(5670).show(obj7);
     }),
     items3,
   );

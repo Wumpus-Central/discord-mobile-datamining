@@ -1,6 +1,6 @@
 // discord_app/modules/premium/gifting/GiftingBadgesUtils.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef2975 from "GiftingBadge.messages.js";
+import _modDef2977 from "GiftingBadge.messages.js";
 import BadgeId from "../../../../discord_common/js/shared/shared-constants/BadgeId.tsx";
 import BadgeDirectoryActionCreators from "../../badges/BadgeDirectoryActionCreators.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -8,7 +8,7 @@ import BadgeDirectoryStore from "../../badges/BadgeDirectoryStore.tsx";
 import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
-let closure_5 = fn(8890).getSingleRequirementThreshold;
+let closure_5 = fn(8901).getSingleRequirementThreshold;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgesUtils.tsx");
 
@@ -22,7 +22,7 @@ export function getGiftingBadgeAccessibilityLabel(name) {
     str = "";
   }
   const intl = util.intl;
-  return "" + str + ", " + intl.formatToPlainString(_modDef2975.qvx9E4, { count });
+  return "" + str + ", " + intl.formatToPlainString(_modDef2977.qvx9E4, { count });
 }
 export function getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier) {
   const tmp = closure_5(currentTier);
@@ -79,10 +79,10 @@ export function useIsEligibleToShowGiftingBadgeCoachmark() {
     return flag;
   });
   const obj2 = stateFromStores(504);
-  const result = stateFromStores(5269).useIsDismissibleContentDismissed_UNSAFE(
-    stateFromStores(5070).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
+  const result = stateFromStores(5273).useIsDismissibleContentDismissed_UNSAFE(
+    stateFromStores(5074).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK,
   );
-  const obj3 = stateFromStores(5269);
+  const obj3 = stateFromStores(5273);
   const items1 = [BadgeDirectoryStore];
   let tmp4 = !result;
   const stateFromStores1 = stateFromStores(504).useStateFromStores(items1, () =>

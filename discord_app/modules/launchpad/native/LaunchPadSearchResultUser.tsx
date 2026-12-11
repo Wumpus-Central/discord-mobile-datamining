@@ -64,8 +64,8 @@ function UserResult(user) {
     }),
     items,
   );
-  const fontScale = user(5780).useFontScale();
-  const obj = user(5780);
+  const fontScale = user(5783).useFontScale();
+  const obj = user(5783);
   const items1 = [LocaleStore];
   const stateFromStores = user(504).useStateFromStores(items1, () => locale.locale);
   const obj2 = user(504);
@@ -88,8 +88,8 @@ function UserResult(user) {
   }
   let relativeTimestamp = null;
   if (null != extractTimestampResult) {
-    relativeTimestamp = tmp6(9081).getRelativeTimestamp(extractTimestampResult);
-    const tmp6Result = tmp6(9081);
+    relativeTimestamp = tmp6(9092).getRelativeTimestamp(extractTimestampResult);
+    const tmp6Result = tmp6(9092);
   }
   let str = "text-muted";
   if (unread) {
@@ -115,8 +115,8 @@ function UserResult(user) {
     isMobileOnline,
     isVROnline,
     status: null,
-    streaming: "b233b92a414e6633aaae91261e7b83b1",
-    style: "de.messages.b233b92a414e6633aaae91261e7b83b1.compiled.messages",
+    streaming: "e45db9dd513df19d166d9130e44a9530",
+    style: "ko.messages.e45db9dd513df19d166d9130e44a9530.compiled.messages",
     size: "jsona",
     animate: "ConjureAppPictureInPicture",
     typing: null,
@@ -168,9 +168,9 @@ function UserResult(user) {
         message: lastMessage,
         color: str,
         muted: flag,
-        layout: tmp6(9096).ChannelListLayoutTypes.COMPACT,
+        layout: tmp6(9107).ChannelListLayoutTypes.COMPACT,
       };
-      tmp14Result = closure_13(tmp6(10931).ChannelRowPreview, obj9);
+      tmp14Result = closure_13(tmp6(10942).ChannelRowPreview, obj9);
     }
   }
   const obj10 = { children: null };
@@ -184,7 +184,7 @@ function UserResult(user) {
   items5[2] = renderChannelContentDefault(obj8);
   obj10.children = items5;
   obj5.children = tmp2Result6(closure_15(closure_14, obj10), { fontScale });
-  return tmp2Result5(closure_13(user(6860).PressableHighlight, obj5));
+  return tmp2Result5(closure_13(user(6865).PressableHighlight, obj5));
 }
 function UserResultWithChannel(arg0) {
   ({ user: require, channel } = arg0);
@@ -202,7 +202,7 @@ function UserResultWithChannel(arg0) {
   const obj4 = {};
   const merged = Object.assign(arg0);
   obj4.channel = channel;
-  obj4.lastMessage = channel(17440)(channel, { unread });
+  obj4.lastMessage = channel(17461)(channel, { unread });
   obj4.unread = unread;
   obj4.mentionCount = mentionCount;
   obj4.muted = stateFromStores;
@@ -210,10 +210,10 @@ function UserResultWithChannel(arg0) {
   return closure_13(UserResult, obj4);
 }
 const StatusTypes = fn(1071).StatusTypes;
-const UnreadSetting = fn(6098).UnreadSetting;
+const UnreadSetting = fn(6101).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: map1, Fragment: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   pressable: { flex: 1 },
   pressableUnderlayColor: { backgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE },

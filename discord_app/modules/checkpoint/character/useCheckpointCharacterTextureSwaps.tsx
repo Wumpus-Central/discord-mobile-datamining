@@ -11,7 +11,7 @@ let closure_3 = async function _swapTextures(arg0) {
     referencedAssets: closure_129_2,
     isStale: closure_129_3,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c3 = 3;
@@ -55,7 +55,7 @@ let closure_3 = async function _swapTextures(arg0) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     try {
@@ -91,7 +91,7 @@ let closure_3 = async function _swapTextures(arg0) {
                           const result = closure_1_5.set(closure_129_0, closure_129_1);
                         }
                         c4 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } catch (tmp17) {
                       c4 = tmp;
@@ -187,7 +187,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -239,7 +239,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
                 closure_2_4(referencedAssets);
               }
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp13) {
             c2 = tmp;

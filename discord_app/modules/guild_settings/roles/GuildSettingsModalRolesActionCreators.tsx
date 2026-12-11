@@ -24,7 +24,7 @@ let closure_6 = async function _updateGuildRole() {
     hoist: closure_130_5,
     mentionable: closure_130_6,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_131_0(closure_131_2[2]).HTTP;
   const request = {
     url: closure_131_4.GUILD_ROLE(closure_130_0, closure_130_1),

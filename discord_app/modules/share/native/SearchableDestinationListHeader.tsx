@@ -1,24 +1,21 @@
 // discord_app/modules/share/native/SearchableDestinationListHeader.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import PlatformUtils from "../../../utils/PlatformUtils.tsx";
-import Link from "../../../../_runtime/01507_Link.js";
-import useSafeAreaInsetsDefault from "../../safe_area/useSafeAreaInsets.native.tsx";
-import NavigatorHeader from "../../../design/components/Navigator/native/NavigatorHeader.native.tsx";
-import _mod6886 from "../../../../_runtime/metro/06886__.js";
 import HeaderShared from "../../main_tabs_v2/native/shared_components/HeaderShared.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
+const require = globalThis.__r;
+
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
-const obj2 = {
+const createStyles = fn(5242);
+let obj2 = {
   headerLeftContainer: { paddingLeft: nativeDefault.space.PX_16 },
   headerRightContainer: null,
   header: null,
 };
-let obj3 = { paddingLeft: nativeDefault.space.PX_16 };
+const obj3 = { paddingLeft: nativeDefault.space.PX_16 };
 obj2.headerRightContainer = { paddingRight: nativeDefault.space.PX_16 };
-const obj4 = { paddingRight: nativeDefault.space.PX_16 };
+let obj4 = { paddingRight: nativeDefault.space.PX_16 };
 obj2.header = {
   borderBottomWidth: 0,
   shadowColor: "transparent",
@@ -26,32 +23,84 @@ obj2.header = {
 };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/share/native/SearchableDestinationListHeader.tsx");
+let result = size.fileFinishedImporting("modules/share/native/SearchableDestinationListHeader.tsx");
 
 export default function SearchableDestinationListHeader(arg0) {
-  ({ subtitle: require, subtitleColor: importDefault, headerStatusBarHeight, onClose } = arg0);
+  ({ subtitle: require, subtitleColor: importDefault, headerStatusBarHeight, onClose, focusTitleOnMount } = arg0);
   ({ title, headerRight } = arg0);
-  const tmp = closure_5();
-  const context = noop.useContext(Link.NavigationRouteContext);
-  let isIOSResult = PlatformUtils.isIOS();
+  if (focusTitleOnMount === undefined) {
+    focusTitleOnMount = false;
+  }
+  let ref;
+  ref = ref.useRef(null);
+  closure_129_0 = ref;
+  closure_129_1 = focusTitleOnMount;
+  const context = ref.useContext(require("Link").NavigationContext);
+  closure_129_2 = context;
+  const isScreenReaderEnabled = require("useIsScreenReaderEnabled").useIsScreenReaderEnabled();
+  closure_129_3 = isScreenReaderEnabled;
+  closure_129_4 = ref.useRef(false);
+  items = [focusTitleOnMount, context, isScreenReaderEnabled, ref];
+  const effect = ref.useEffect(() => {
+    if (subtitleColor) {
+      if (ref) {
+        if (null != focusTitleOnMount) {
+          return focusTitleOnMount.addListener("transitionEnd", (data) => {
+            let current = data.data.closing;
+            if (!current) {
+              current = ref2.current;
+            }
+            if (!current) {
+              current = null == ref.current;
+            }
+            if (!current) {
+              ref2.current = true;
+              const obj2 = { ref, delay: 300 };
+              const result = subtitle(focusTitleOnMount[6]).setAccessibilityFocus(obj2);
+              const obj = subtitle(focusTitleOnMount[6]);
+            }
+          });
+        }
+      }
+    }
+  }, items);
+  const tmp7 = closure_5();
+  const context1 = ref.useContext(require("Link").NavigationRouteContext);
+  let obj = require("useIsScreenReaderEnabled");
+  let isIOSResult = require("PlatformUtils").isIOS();
   if (isIOSResult) {
     let presentation;
-    if (context != null) {
-      const params = context.params;
+    if (context1 != null) {
+      const params = context1.params;
       if (params != null) {
         presentation = params.presentation;
       }
     }
     isIOSResult = "modal" === presentation;
   }
-  const obj3 = {
-    headerStyle: tmp.header,
+  const obj4 = {
+    headerStyle: tmp7.header,
     title,
     headerTitle(children) {
+      const obj = {
+        title: children.children,
+        titleRef: null,
+        subtitle: null,
+        subtitleColor: null,
+        variant: "heading-md/semibold",
+      };
+      let tmp2;
+      if (focusTitleOnMount) {
+        tmp2 = ref;
+      }
+      obj.titleRef = tmp2;
+      obj.subtitle = subtitle;
+      obj.subtitleColor = subtitleColor;
       return jsx(HeaderShared.GenericHeaderTitle, {
         title: children.children,
-        subtitle,
-        subtitleColor,
+        titleRef: null,
+        subtitle: null,
+        subtitleColor: null,
         variant: "heading-md/semibold",
       });
     },
@@ -64,28 +113,43 @@ export default function SearchableDestinationListHeader(arg0) {
   };
   let headerCloseButton;
   if (null != onClose) {
-    headerCloseButton = NavigatorHeader.getHeaderCloseButton(onClose);
-    const tmp4Result = NavigatorHeader;
+    headerCloseButton = require("NavigatorHeader").getHeaderCloseButton(onClose);
+    const tmp2Result = require("NavigatorHeader");
   }
-  obj3.headerLeft = headerCloseButton;
-  obj3.headerRight = headerRight;
-  ({ headerLeftContainer: obj2.headerLeftContainerStyle, headerRightContainer: obj2.headerRightContainerStyle } = tmp);
+  obj4.headerLeft = headerCloseButton;
+  obj4.headerRight = headerRight;
+  ({ headerLeftContainer: obj3.headerLeftContainerStyle, headerRightContainer: obj3.headerRightContainerStyle } = tmp7);
   if (headerStatusBarHeight == null) {
     let num = 0;
     if (!isIOSResult) {
-      num = useSafeAreaInsetsDefault().top;
+      num = require("useSafeAreaInsets")().top;
     }
-    headerStatusBarHeight = num + nativeDefault.space.PX_8;
+    headerStatusBarHeight = num + require("native").space.PX_8;
   }
-  obj3.headerStatusBarHeight = headerStatusBarHeight;
-  return jsx(_mod6886.Header, {
-    headerStyle: tmp.header,
+  obj4.headerStatusBarHeight = headerStatusBarHeight;
+  return jsx(require("../../../../_runtime/metro/06891__.js").Header, {
+    headerStyle: tmp7.header,
     title,
     headerTitle(children) {
+      const obj = {
+        title: children.children,
+        titleRef: null,
+        subtitle: null,
+        subtitleColor: null,
+        variant: "heading-md/semibold",
+      };
+      let tmp2;
+      if (focusTitleOnMount) {
+        tmp2 = ref;
+      }
+      obj.titleRef = tmp2;
+      obj.subtitle = subtitle;
+      obj.subtitleColor = subtitleColor;
       return jsx(HeaderShared.GenericHeaderTitle, {
         title: children.children,
-        subtitle,
-        subtitleColor,
+        titleRef: null,
+        subtitle: null,
+        subtitleColor: null,
         variant: "heading-md/semibold",
       });
     },

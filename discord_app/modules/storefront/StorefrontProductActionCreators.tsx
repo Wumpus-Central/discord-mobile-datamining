@@ -18,7 +18,7 @@ let closure_8 = async function _maybeFetchProductsWithSkus(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -45,7 +45,7 @@ let closure_8 = async function _maybeFetchProductsWithSkus(arg0) {
           closure_129_3 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -152,7 +152,7 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -181,7 +181,7 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
           closure_129_5 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -199,8 +199,8 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
             closure_129_4 = closure_129_0.filter((item) => {
               let storefrontPricingKey = closure_1_3;
               if (closure_1_3 === undefined) {
-                storefrontPricingKey = closure_0(9565).getStorefrontPricingKey();
-                const obj = closure_0(9565);
+                storefrontPricingKey = closure_0(9576).getStorefrontPricingKey();
+                const obj = closure_0(9576);
               }
               let diff = globalThis;
               let flag = false;
@@ -213,9 +213,9 @@ let closure_9 = async function _maybeFetchProductsBySkuIds(arg0) {
                     flag = true;
                     if (null != fetchedAtForSku) {
                       if ("error" === fetchStateForSku) {
-                        let TWELVE_HOURS_MS = closure_0(9568).ERROR_STALE_THRESHOLD_MS;
+                        let TWELVE_HOURS_MS = closure_0(9579).ERROR_STALE_THRESHOLD_MS;
                       } else {
-                        TWELVE_HOURS_MS = closure_0(9568).TWELVE_HOURS_MS;
+                        TWELVE_HOURS_MS = closure_0(9579).TWELVE_HOURS_MS;
                       }
                       const _Date = diff.Date;
                       diff = _Date.now() - fetchedAtForSku;

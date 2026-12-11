@@ -9,7 +9,7 @@ let closure_4 = async function _createStripeSetupIntent() {
     obj4 = {};
   }
   closure_129_0 = obj4;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_1[2]).HTTP;
   const merged = Object.assign(closure_129_0);
   await HTTP.post({
@@ -26,7 +26,7 @@ let closure_5 = async function _createSetupIntentForPaymentElements() {
     obj4 = {};
   }
   closure_129_0 = obj4;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_1[2]).HTTP;
   const merged = Object.assign(closure_129_0);
   await HTTP.post({

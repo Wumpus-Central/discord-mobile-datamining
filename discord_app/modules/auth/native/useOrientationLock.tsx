@@ -7,7 +7,7 @@ import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const size = fn(2);
-const result = size.fileFinishedImporting("modules/auth/native/useOrientationLock.tsx");
+let result = size.fileFinishedImporting("modules/auth/native/useOrientationLock.tsx");
 
 export default function usePortraitOrientationOnly() {
   const tmp = useWideAuthViewDefault();
@@ -30,7 +30,7 @@ export default function usePortraitOrientationOnly() {
     }
     return () => {
       if (closure_0) {
-        closure_0(dependencyMap[4]).unlockOrientation({ unlockAfterRotatingToPreviousLock: false });
+        const result = closure_0(dependencyMap[4]).restoreDefaultOrientation();
         const obj = closure_0(dependencyMap[4]);
       }
     };

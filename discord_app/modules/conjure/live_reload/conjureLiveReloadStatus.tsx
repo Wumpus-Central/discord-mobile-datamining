@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/live_reload/conjureLiveReloadStatus.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4379 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 function liveReloadProgress(phase, step) {
@@ -39,9 +39,9 @@ function liveReloadProgress(phase, step) {
     obj = { direction: tmp4, title: null, stepLabel: null, stepIndex: null, stepCount: null };
     const intl = util.intl;
     if ("enable" === tmp4) {
-      let NeoP8L = _modDef4379.NeoP8L;
+      let NeoP8L = _modDef4381.NeoP8L;
     } else {
-      NeoP8L = _modDef4379["3+DCLs"];
+      NeoP8L = _modDef4381["3+DCLs"];
     }
     obj.title = intl.string(NeoP8L);
     let stringResult = null;
@@ -65,15 +65,15 @@ let closure_3 = {
   disable: ["snapshot", "stopping", "reload"],
 };
 let obj = {
-  sandbox: _modDef4379.wYBwzU,
-  files: _modDef4379["5hvVF1"],
-  packages: _modDef4379.DKR23W,
-  prepare: _modDef4379.qc4VkW,
-  build: _modDef4379.ZcJIE6,
-  server: _modDef4379.mAXkyS,
-  stopping: _modDef4379.dI8HGD,
-  snapshot: _modDef4379.E3ZRQo,
-  reload: _modDef4379.ZWcCXh,
+  sandbox: _modDef4381.wYBwzU,
+  files: _modDef4381["5hvVF1"],
+  packages: _modDef4381.DKR23W,
+  prepare: _modDef4381.qc4VkW,
+  build: _modDef4381.ZcJIE6,
+  server: _modDef4381.mAXkyS,
+  stopping: _modDef4381.dI8HGD,
+  snapshot: _modDef4381.E3ZRQo,
+  reload: _modDef4381.ZWcCXh,
 };
 const result = size.fileFinishedImporting("modules/conjure/live_reload/conjureLiveReloadStatus.tsx");
 
@@ -107,10 +107,10 @@ export function liveReloadSettledDirection(arg0, arg1) {
 export { liveReloadProgress };
 export function liveReloadDescription(stateFromStores) {
   const intl = util.intl;
-  const stringResult = intl.string(_modDef4379.xjblZt);
+  const stringResult = intl.string(_modDef4381.xjblZt);
   if ("error" === stateFromStores.phase) {
     const intl3 = util.intl;
-    const tmp3Result = _modDef4379;
+    const tmp3Result = _modDef4381;
     let str6 = stateFromStores.error;
     if (str6 == null) {
       str6 = "";
@@ -133,7 +133,7 @@ export function liveReloadDescription(stateFromStores) {
         if (stateFromStores.enabled) {
           const intl2 = util.intl;
           const _HermesInternal = HermesInternal;
-          combined = "" + intl2.string(_modDef4379.gCey7s) + " \u00B7 " + stringResult;
+          combined = "" + intl2.string(_modDef4381.gCey7s) + " \u00B7 " + stringResult;
         }
       }
       return combined;

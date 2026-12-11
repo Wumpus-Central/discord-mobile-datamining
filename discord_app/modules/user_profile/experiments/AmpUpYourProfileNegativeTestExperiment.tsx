@@ -8,8 +8,8 @@ const obj = {
   defaultConfig: { dismissOnNavigation: false },
   variations: null,
 };
-const obj2 = { 2: null };
-obj2[2] = { dismissOnNavigation: true };
+const obj2 = { 1: null };
+obj2[1] = { dismissOnNavigation: true };
 obj.variations = obj2;
 const apexExperiment = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting(

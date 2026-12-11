@@ -74,8 +74,9 @@ function processLinkedUsers() {
     c28 = null;
     c29 = null;
     c30 = null;
-    closure_31 = {};
+    c31 = null;
     closure_32 = {};
+    closure_33 = {};
   }
   return dependencyMap;
 }
@@ -102,6 +103,7 @@ function handleInitialLoad(linkedUsers) {
     totals,
     spendingLimit,
     monthlyPurchases,
+    subscriptionPurchasesAllowed,
     invoices,
     gifts,
     teenId: c11,
@@ -120,7 +122,7 @@ function handleInitialLoad(linkedUsers) {
   if (undefined !== totals) {
     closure_16 = totals;
   }
-  closure_34 = guilds.reduce((acc, approximate_member_count) => {
+  closure_35 = guilds.reduce((acc, approximate_member_count) => {
     const obj = {};
     const merged = Object.assign(acc);
     const obj2 = {};
@@ -134,10 +136,10 @@ function handleInitialLoad(linkedUsers) {
     obj2.approximateMemberCount = num;
     obj[approximate_member_count.id] = obj2;
     return obj;
-  }, closure_34);
+  }, closure_35);
   processLinkedUsers(linkedUsers.linkedUsers);
   if (null != invoices) {
-    closure_31 = invoices.reduce((acc, invoice_items) => {
+    closure_32 = invoices.reduce((acc, invoice_items) => {
       if (null != invoice_items.invoice_items) {
         if (invoice_items.invoice_items.length > 0) {
           ({ sku_id, subscription_plan_id } = invoice_items.invoice_items[0]);
@@ -153,7 +155,7 @@ function handleInitialLoad(linkedUsers) {
     }, {});
   }
   if (null != gifts) {
-    closure_32 = gifts.reduce((acc, entitlement_id) => {
+    closure_33 = gifts.reduce((acc, entitlement_id) => {
       acc[entitlement_id.entitlement_id] = entitlement_id;
       return acc;
     }, {});
@@ -170,10 +172,14 @@ function handleInitialLoad(linkedUsers) {
     monthlyPurchases = null;
   }
   c30 = monthlyPurchases;
+  if (subscriptionPurchasesAllowed == null) {
+    subscriptionPurchasesAllowed = null;
+  }
+  c31 = subscriptionPurchasesAllowed;
   if (ageGroup == null) {
     ageGroup = null;
   }
-  c33 = ageGroup;
+  c34 = ageGroup;
   c21 = false;
   c22 = false;
   c23 = SnowflakeUtilsDefault.fromTimestamp(Date.now());
@@ -198,6 +204,7 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
       gifts,
       spendingLimit,
       monthlyPurchases,
+      subscriptionPurchasesAllowed,
       teenId: c11,
       rangeStartId: c12,
     } = familyCenterTeenActivity);
@@ -214,7 +221,7 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
     if (undefined !== totals) {
       closure_16 = totals;
     }
-    closure_34 = guilds.reduce((acc, approximate_member_count) => {
+    closure_35 = guilds.reduce((acc, approximate_member_count) => {
       const obj = {};
       const merged = Object.assign(acc);
       const obj2 = {};
@@ -228,9 +235,9 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
       obj2.approximateMemberCount = num;
       obj[approximate_member_count.id] = obj2;
       return obj;
-    }, closure_34);
+    }, closure_35);
     if (null != invoices) {
-      closure_31 = invoices.reduce((acc, invoice_items) => {
+      closure_32 = invoices.reduce((acc, invoice_items) => {
         if (null != invoice_items.invoice_items) {
           if (invoice_items.invoice_items.length > 0) {
             ({ sku_id, subscription_plan_id } = invoice_items.invoice_items[0]);
@@ -246,7 +253,7 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
       }, {});
     }
     if (null != gifts) {
-      closure_32 = gifts.reduce((acc, entitlement_id) => {
+      closure_33 = gifts.reduce((acc, entitlement_id) => {
         acc[entitlement_id.entitlement_id] = entitlement_id;
         return acc;
       }, {});
@@ -266,6 +273,10 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
       monthlyPurchases = null;
     }
     c30 = monthlyPurchases;
+    if (subscriptionPurchasesAllowed == null) {
+      subscriptionPurchasesAllowed = null;
+    }
+    c31 = subscriptionPurchasesAllowed;
   }
 }
 function handleTeenActivityMoreFetch(familyCenterTeenActivity) {
@@ -277,7 +288,7 @@ function handleTeenActivityMoreFetch(familyCenterTeenActivity) {
       const result = value.set(display_type.event_id, display_type);
     }
   });
-  closure_34 = guilds.reduce((acc, approximate_member_count) => {
+  closure_35 = guilds.reduce((acc, approximate_member_count) => {
     const obj = {};
     const merged = Object.assign(acc);
     const obj2 = {};
@@ -291,7 +302,7 @@ function handleTeenActivityMoreFetch(familyCenterTeenActivity) {
     obj2.approximateMemberCount = num;
     obj[approximate_member_count.id] = obj2;
     return obj;
-  }, closure_34);
+  }, closure_35);
 }
 function handleUserLinkStatusUpdate(linkedUsers) {
   processLinkedUsers(linkedUsers.linkedUsers);
@@ -374,12 +385,13 @@ function reset() {
   c28 = null;
   c29 = null;
   c30 = null;
-  closure_31 = {};
+  c31 = null;
   closure_32 = {};
+  closure_33 = {};
   closure_13 = {};
   c17 = null;
   c18 = null;
-  closure_34 = {};
+  closure_35 = {};
   c21 = false;
   c22 = false;
   c23 = null;
@@ -407,11 +419,11 @@ function reset() {
     }
   }
   c14 = false;
-  c33 = null;
+  c34 = null;
   c20 = false;
 }
-const getCountryCodeByAlpha2 = fn(5887).getCountryCodeByAlpha2;
-const FamilyCenterConstants = fn(8337);
+const getCountryCodeByAlpha2 = fn(5890).getCountryCodeByAlpha2;
+const FamilyCenterConstants = fn(8342);
 ({ FAMILY_CENTER_REFETCH_COOLDOWN: closure_6, FAMILY_CENTER_SUB_ROUTES } = FamilyCenterConstants);
 const FamilyCenterSubPages = FamilyCenterConstants.FamilyCenterSubPages;
 const TeenActionDisplayType = FamilyCenterConstants.TeenActionDisplayType;
@@ -470,10 +482,11 @@ let c27 = null;
 let c28 = null;
 let c29 = null;
 let c30 = null;
-let closure_31 = {};
+let c31 = null;
 let closure_32 = {};
-let c33 = null;
-let closure_34 = {};
+let closure_33 = {};
+let c34 = null;
+let closure_35 = {};
 let FamilyCenterStore;
 class FamilyCenterStore extends tmp4 {
   constructor() {
@@ -513,7 +526,7 @@ prototype["loadCache"] = function loadCache() {
   if (null != snapshot) {
     processLinkedUsers(snapshot.linkedUsers);
     const guilds = snapshot.guilds;
-    closure_34 = guilds.reduce((acc, approximate_member_count) => {
+    closure_35 = guilds.reduce((acc, approximate_member_count) => {
       const obj = {};
       const merged = Object.assign(acc);
       const obj2 = {};
@@ -527,7 +540,7 @@ prototype["loadCache"] = function loadCache() {
       obj2.approximateMemberCount = num;
       obj[approximate_member_count.id] = obj2;
       return obj;
-    }, closure_34);
+    }, closure_35);
     const teenActivity = snapshot.teenActivity;
     const tmp6 = freshTeenActivityWithMap();
     closure_0 = tmp6;
@@ -585,7 +598,7 @@ prototype["takeSnapshot"] = function takeSnapshot() {
     items.push.apply(items);
   });
   obj2.teenActivity = items;
-  obj2.guilds = Object.values(closure_34);
+  obj2.guilds = Object.values(closure_35);
   obj.data = obj2;
   return obj;
 };
@@ -633,7 +646,7 @@ prototype["getLinkCodeExpiresAt"] = function getLinkCodeExpiresAt() {
   return c18;
 };
 prototype["getGuild"] = function getGuild(arg0) {
-  return closure_34[arg0];
+  return closure_35[arg0];
 };
 prototype["getSelectedTab"] = function getSelectedTab() {
   return ACTIVITY;
@@ -672,7 +685,7 @@ prototype["getTotalGiftValue"] = function getTotalGiftValue() {
   let currency = null;
   let num = 0;
   let flag = false;
-  const values = Object.values(closure_32);
+  const values = Object.values(closure_33);
   for (const item10014 of values) {
     if (null != item10014.price) {
       if (null != currency) {
@@ -703,14 +716,17 @@ prototype["getSpendingLimit"] = function getSpendingLimit() {
 prototype["getMonthlyPurchases"] = function getMonthlyPurchases() {
   return c30;
 };
-prototype["getPurchaseInfo"] = function getPurchaseInfo(entity_id) {
-  return closure_31[entity_id];
+prototype["getSubscriptionPurchasesAllowed"] = function getSubscriptionPurchasesAllowed() {
+  return c31;
 };
-prototype["getGiftInfo"] = function getGiftInfo(entity_id) {
+prototype["getPurchaseInfo"] = function getPurchaseInfo(entity_id) {
   return closure_32[entity_id];
 };
+prototype["getGiftInfo"] = function getGiftInfo(entity_id) {
+  return closure_33[entity_id];
+};
 prototype["getAgeGroup"] = function getAgeGroup() {
-  return c33;
+  return c34;
 };
 prototype["canRefetch"] = function canRefetch() {
   let tmp = null === c23;

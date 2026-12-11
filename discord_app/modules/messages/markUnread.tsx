@@ -21,7 +21,7 @@ let closure_11 = async function _markUnread(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -87,7 +87,7 @@ let closure_11 = async function _markUnread(arg0) {
             const toArrayResult = messages.toArray();
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -128,7 +128,7 @@ function manualAck(arg0, arg1, mention_count) {
   };
   return HTTP.post(request);
 }
-const shouldBadgeMessage = fn(5430).shouldBadgeMessage;
+const shouldBadgeMessage = fn(5434).shouldBadgeMessage;
 const Endpoints = fn(1071).Endpoints;
 let closure_10 = new LoggerDefault("markUnread");
 const size = fn(2);

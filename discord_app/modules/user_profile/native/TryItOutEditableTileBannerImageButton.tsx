@@ -1,4 +1,5 @@
 // discord_app/modules/user_profile/native/TryItOutEditableTileBannerImageButton.tsx
+import useDisplayProfileDefault from "../hooks/useDisplayProfile.tsx";
 import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import UserProfileSettingsStore from "../UserProfileSettingsStore.tsx";
@@ -9,8 +10,9 @@ const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/TryItOutEditableTileBannerImageButton.tsx");
 
-export default function TryItOutEditableTileBannerImageButton(onPress) {
-  const user = onPress.user;
+export default function TryItOutEditableTileBannerImageButton(user) {
+  user = user.user;
+  const tmp = useDisplayProfileDefault(user.id);
   items = [UserProfileSettingsStore, UserProfileStore];
   const items1 = [user.id];
   const stateFromStoresObject = user(504).useStateFromStoresObject(
@@ -30,11 +32,13 @@ export default function TryItOutEditableTileBannerImageButton(onPress) {
     },
     items1,
   );
-  ({ tryItOutBanner, currentProfileBanner } = stateFromStoresObject);
-  return jsx(EditableTileBannerImageButtonDefault, {
-    userId: user.id,
-    bannerChange: tryItOutBanner,
-    currentProfileBanner,
-    onPress: onPress.onPress,
-  });
+  const tryItOutBanner = stateFromStoresObject.tryItOutBanner;
+  const obj2 = { displayProfile: tmp, bannerChange: tryItOutBanner, accessibilityValue: null, onPress: null };
+  let obj = user(504);
+  obj2.accessibilityValue = user(16586).getBannerAccessibleValue(
+    tryItOutBanner,
+    stateFromStoresObject.currentProfileBanner,
+  );
+  obj2.onPress = user.onPress;
+  return <tmp3 displayProfile={tmp} bannerChange={tryItOutBanner} accessibilityValue={null} onPress={null} />;
 }

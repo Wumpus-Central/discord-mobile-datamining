@@ -14,7 +14,7 @@ let closure_4 = async function _onTapCheckpointCard(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -35,7 +35,7 @@ let closure_4 = async function _onTapCheckpointCard(arg0) {
           ({ message: closure_129_0, authorId: closure_129_1 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -69,7 +69,7 @@ let closure_4 = async function _onTapCheckpointCard(arg0) {
           return obj;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp17) {
       c4 = tmp;

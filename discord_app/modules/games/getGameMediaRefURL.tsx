@@ -45,10 +45,10 @@ export default function getGameMediaRefURL(id, value, size) {
     return null;
   }
 }
-export function hasGameMediaRef(cover) {
-  let tmp = null != cover;
+export function hasGameMediaRef(icon) {
+  let tmp = null != icon;
   if (tmp) {
-    tmp = !StringUtils.isNullOrEmpty(cover.value);
+    tmp = !StringUtils.isNullOrEmpty(icon.value);
   }
   return tmp;
 }

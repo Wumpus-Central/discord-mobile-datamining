@@ -122,13 +122,13 @@ function buildSortedChannels() {
   const arr3 = getFlattedChannelListDefault(_null._categories, _null);
 }
 let closure_3 = ["lock_permissions", "id"];
-const ChannelRecord = fn(5091);
+const ChannelRecord = fn(5095);
 ({
   castChannelRecord: hasOwnProperty,
   isGuildSelectableChannelType: closure_6,
   isGuildVocalChannelType: metroImportDefault,
 } = ChannelRecord);
-let GuildChannelStore = fn(5168);
+let GuildChannelStore = fn(5172);
 ({ GUILD_SELECTABLE_CHANNELS_KEY: closure_8, GUILD_VOCAL_CHANNELS_KEY: closure_9 } = GuildChannelStore);
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);

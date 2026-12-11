@@ -14,7 +14,7 @@ const require = globalThis.__r;
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxs = fn(21).jsxs;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   commandClickable: {
     color: nativeDefault.colors.MENTION_FOREGROUND,

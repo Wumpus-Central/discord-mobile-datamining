@@ -35,6 +35,7 @@ const items = [
   dismissible_content.DismissibleContent.SLAYER_STOREFRONT_VC_GIFTING_PANEL_APP_WIDGET_CTA,
   dismissible_content.DismissibleContent.COLLECTIBLES_SHOP_GAME_SERVER_HOSTING_BANNER,
   dismissible_content.DismissibleContent.CONTEXTUAL_REFERRAL_USER_DM_SIDEBAR_EMBED,
+  dismissible_content.DismissibleContent.NITRO_HIGH_INTENT_NUDGE_TAB_CUE,
 ];
 const items1 = [
   dismissible_content.DismissibleContent.GIFTING_INTENT_FRIENDS_TAB_BADGE,

@@ -8,11 +8,11 @@ const require = fn;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/parent_tools/hooks/useLoadTeenSettings.tsx");
 
-export default function useLoadTeenSettings(id1, arg1) {
-  _require = id1;
-  const hasLoadedSettingsForTeen = require("useSelectedTeenUser").useHasLoadedSettingsForTeen(id1);
+export default function useLoadTeenSettings(id2, arg1) {
+  _require = id2;
+  const hasLoadedSettingsForTeen = require("useSelectedTeenUser").useHasLoadedSettingsForTeen(id2);
   dependencyMap = noop.useEffectEvent(arg1);
-  items = [id1, hasLoadedSettingsForTeen];
+  items = [id2, hasLoadedSettingsForTeen];
   const effect = noop.useEffect(() => {
     if (null != closure_0) {
       if (!hasLoadedSettingsForTeen) {

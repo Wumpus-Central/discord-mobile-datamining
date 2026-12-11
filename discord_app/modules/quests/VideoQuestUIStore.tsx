@@ -42,15 +42,15 @@ const VideoProgressState = {
 };
 let identity = fn(1260);
 identity = identity.createWithEqualityFn();
-fn(5829);
+fn(5832);
 const obj4 = { name: "videoQuestUIState", storage: null, partialize: null, version: 0 };
-const module_5829 = fn(5829);
-obj4.storage = module_5829.createJSONStorage(() => require("LocalStorageWrapper"));
+const module_5832 = fn(5832);
+obj4.storage = module_5832.createJSONStorage(() => require("LocalStorageWrapper"));
 obj4.partialize = function partialize(volume) {
   return { volume: volume.volume, muted: volume.muted, videoProgress: volume.videoProgress };
 };
 const withEqualityFnResult = identity(
-  module_5829.persist((arg0, arg1) => {
+  module_5832.persist((arg0, arg1) => {
     _require = arg0;
     closure_1 = arg1;
     return {

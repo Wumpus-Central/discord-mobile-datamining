@@ -39,7 +39,7 @@ let closure_26 = async function _trackHeartbeat() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -238,7 +238,7 @@ let closure_31 = async function _forceDispatchSessionIdUpdate() {
       const obj = { value, done: true };
       return obj;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -277,7 +277,7 @@ let closure_31 = async function _forceDispatchSessionIdUpdate() {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp16) {
       c3 = tmp;
@@ -359,7 +359,7 @@ let closure_39 = async function _getSession() {
     flag = true;
   }
   closure_130_0 = flag;
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp7) {
     if (arg0 === 1) {
       c7 = 3;
@@ -470,9 +470,9 @@ let c18 = 0;
 let c19 = 0;
 let closure_20 = { state: "uninitialized" };
 let state = RTCConnectionStore.getState();
-const SessionForegroundUtils = fn(9828);
+const SessionForegroundUtils = fn(9839);
 let closure_22 = SessionForegroundUtils.isForegrounded();
-const SessionRouteUtils = fn(15252);
+const SessionRouteUtils = fn(15267);
 let closure_23 = SessionRouteUtils.isActiveUserRoute();
 let token = AuthenticationStore.getToken();
 const size = fn(2);

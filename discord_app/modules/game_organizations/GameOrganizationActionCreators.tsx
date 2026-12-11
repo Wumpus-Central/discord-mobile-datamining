@@ -20,7 +20,7 @@ let closure_6 = async function _fetchGameOrganization() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -41,9 +41,10 @@ let closure_6 = async function _fetchGameOrganization() {
             let game_organization;
             let application;
             let application_config;
-            closure_129_5 = undefined;
+            let game;
             closure_129_6 = undefined;
             closure_129_7 = undefined;
+            closure_129_8 = undefined;
             if (null != guildId) {
               const obj6 = { type: "GAME_ORGANIZATION_FETCH_START", guildId };
               DispatcherDefault.dispatch(obj6);
@@ -60,12 +61,12 @@ let closure_6 = async function _fetchGameOrganization() {
           }
         } else if (1 === tmp7) {
           c4 = 0;
-          closure_129_8 = closure_3;
-          const aPIError = new closure_130_0(closure_130_2[7]).APIError(closure_129_8);
-          closure_129_7 = aPIError;
-          const obj9 = { type: "GAME_ORGANIZATION_FETCH_FAILURE", guildId: closure_129_0, error: closure_129_7 };
-          closure_130_1(closure_130_2[4]).dispatch(obj9);
-          throw closure_129_8;
+          closure_129_9 = closure_3;
+          const aPIError = new closure_130_0(closure_130_2[8]).APIError(closure_129_9);
+          closure_129_8 = aPIError;
+          const obj9 = { type: "GAME_ORGANIZATION_FETCH_FAILURE", guildId: closure_129_0, error: closure_129_8 };
+          closure_130_1(closure_130_2[5]).dispatch(obj9);
+          throw closure_129_9;
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -74,18 +75,20 @@ let closure_6 = async function _fetchGameOrganization() {
           game_organization = body.game_organization;
           application = body.application;
           application_config = body.application_config;
-          closure_129_5 = closure_130_0(closure_130_2[6]).gameOrganizationFromServer(game_organization);
-          closure_129_6 = closure_130_4.createFromServer(application);
-          const obj10 = closure_130_0(closure_130_2[6]);
+          game = body.game;
+          closure_129_6 = closure_130_0(closure_130_2[7]).gameOrganizationFromServer(game_organization);
+          closure_129_7 = closure_130_4.createFromServer(application);
+          const obj10 = closure_130_0(closure_130_2[7]);
           const obj12 = {
             type: "GAME_ORGANIZATION_FETCH_SUCCESS",
-            gameOrganization: closure_129_5,
-            application: closure_129_6,
+            gameOrganization: closure_129_6,
+            application: closure_129_7,
             applicationConfig: application_config,
+            game,
           };
-          closure_130_1(closure_130_2[4]).dispatch(obj12);
+          closure_130_1(closure_130_2[5]).dispatch(obj12);
           c4 = 0;
-          const obj11 = closure_130_1(closure_130_2[4]);
+          const obj11 = closure_130_1(closure_130_2[5]);
         }
         c4 = 0;
         c6 = 3;
@@ -114,7 +117,7 @@ let closure_7 = async function _fetchLinkableGameOrganizations(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -145,7 +148,7 @@ let closure_7 = async function _fetchLinkableGameOrganizations(arg0) {
       } else if (1 === tmp7) {
         c4 = 0;
         closure_129_4 = closure_3;
-        const aPIError = new closure_130_0(closure_130_2[7]).APIError(closure_129_4);
+        const aPIError = new closure_130_0(closure_130_2[8]).APIError(closure_129_4);
         throw aPIError;
       } else if (arg0 === 1) {
         c6 = 3;
@@ -164,11 +167,11 @@ let closure_7 = async function _fetchLinkableGameOrganizations(arg0) {
           applicationId: closure_129_0,
           applicationConfig: application_config,
         };
-        closure_130_1(closure_130_2[4]).dispatch(obj8);
+        closure_130_1(closure_130_2[5]).dispatch(obj8);
         c4 = 0;
         c6 = 3;
         const obj = {
-          value: game_organizations.map(closure_130_0(closure_130_2[6]).linkableGameOrganizationFromServer),
+          value: game_organizations.map(closure_130_0(closure_130_2[7]).linkableGameOrganizationFromServer),
           done: true,
         };
         return obj;
@@ -195,7 +198,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -224,7 +227,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
           let body;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -236,7 +239,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
           return obj4;
         } else {
           c4 = 1;
-          const HTTP = closure_130_0(closure_130_2[5]).HTTP;
+          const HTTP = closure_130_0(closure_130_2[6]).HTTP;
           const request = { url: closure_130_5.GAME_ORGANIZATIONS, body: null, rejectWithError: true };
           const obj5 = {
             guild_id: closure_129_0,
@@ -253,7 +256,7 @@ let closure_8 = async function _linkGameOrganization(arg0) {
       } else if (2 === tmp8) {
         c4 = 0;
         closure_129_5 = closure_3;
-        const aPIError = new closure_130_0(closure_130_2[7]).APIError(closure_129_5);
+        const aPIError = new closure_130_0(closure_130_2[8]).APIError(closure_129_5);
         throw aPIError;
       } else {
         if (3 === tmp8) {
@@ -265,13 +268,19 @@ let closure_8 = async function _linkGameOrganization(arg0) {
         } else if (arg0 !== 2) {
           body = value.body;
           c4 = 2;
-          const obj9 = { type: "GAME_ORGANIZATION_LINK_SUCCESS", gameOrganization: null, applicationConfig: null };
-          const obj6 = closure_130_1(closure_130_2[4]);
-          obj9.gameOrganization = closure_130_0(closure_130_2[6]).gameOrganizationFromServer(body.game_organization);
+          const obj9 = {
+            type: "GAME_ORGANIZATION_LINK_SUCCESS",
+            gameOrganization: null,
+            applicationConfig: null,
+            game: null,
+          };
+          const obj6 = closure_130_1(closure_130_2[5]);
+          obj9.gameOrganization = closure_130_0(closure_130_2[7]).gameOrganizationFromServer(body.game_organization);
           obj9.applicationConfig = body.application_config;
+          obj9.game = body.game;
           obj6.dispatch(obj9);
           c4 = 0;
-          const obj8 = closure_130_0(closure_130_2[6]);
+          const obj8 = closure_130_0(closure_130_2[7]);
         }
         c4 = 0;
         c6 = 3;
@@ -302,7 +311,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -323,7 +332,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
           ({ gameOrganizationId: closure_129_0, applicationId: closure_129_1 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -335,7 +344,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
           return obj4;
         } else {
           c4 = 1;
-          const HTTP = closure_130_0(closure_130_2[5]).HTTP;
+          const HTTP = closure_130_0(closure_130_2[6]).HTTP;
           const request = {
             url: closure_130_5.GAME_ORGANIZATION_LINK(closure_129_0),
             query: null,
@@ -351,7 +360,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
       } else if (2 === tmp8) {
         c4 = 0;
         closure_129_2 = closure_3;
-        const aPIError = new closure_130_0(closure_130_2[7]).APIError(closure_129_2);
+        const aPIError = new closure_130_0(closure_130_2[8]).APIError(closure_129_2);
         throw aPIError;
       } else if (arg0 === 1) {
         c6 = 3;
@@ -364,7 +373,7 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
       } else {
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp21) {
       closure_3 = tmp21;
@@ -378,7 +387,8 @@ let closure_9 = async function _unlinkGameOrganization(arg0) {
   }
 };
 const Endpoints = fn(1071).Endpoints;
-const GameOrganizationApplicationConfigStore = fn(11558);
+const GameOrganizationApplicationConfigStore = fn(11570);
+const GameOrganizationGameStore = fn(11827);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizationActionCreators.tsx");
 

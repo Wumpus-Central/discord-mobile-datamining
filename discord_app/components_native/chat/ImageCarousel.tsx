@@ -8,7 +8,7 @@ import spring_spring from "../../design/animation/reanimated/spring/spring.tsx";
 import timing_timing from "../../design/animation/reanimated/timing/timing.tsx";
 import Upload from "../../lib/uploader/Upload.tsx";
 import Pressables from "../../design/void/Pressables/native/Pressables.tsx";
-import _modDef7315 from "../../../_runtime/metro/07315__.js";
+import _modDef7320 from "../../../_runtime/metro/07320__.js";
 import UploadAttachmentActionCreatorsDefault from "../../actions/UploadAttachmentActionCreators.tsx";
 import AttachmentPreviewDefault from "../../modules/media/native/AttachmentPreview.tsx";
 import showUploadPreviewActionSheetDefault from "../../modules/media_uploads/native/showUploadPreviewActionSheet.tsx";
@@ -384,14 +384,14 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8271).DraftType;
-const ImageCarouselConstants = fn(11456);
+const DraftType = fn(8276).DraftType;
+const ImageCarouselConstants = fn(11468);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   container: { width: "100%" },
   pressableContainer: { marginHorizontal: 4 },

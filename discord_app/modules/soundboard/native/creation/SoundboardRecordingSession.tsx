@@ -1,7 +1,7 @@
 // discord_app/modules/soundboard/native/creation/SoundboardRecordingSession.tsx
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 
-let closure_1 = fn(12951).VOICE_RECORDING_MIN_DURATION_MILLIS;
+let closure_1 = fn(12968).VOICE_RECORDING_MIN_DURATION_MILLIS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/native/creation/SoundboardRecordingSession.tsx");
 class SoundboardRecordingSession {
@@ -30,7 +30,7 @@ class SoundboardRecordingSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -146,7 +146,7 @@ prototype["beginTake"] = function beginTake() {
       const listener3 = closure_129_0.listener;
       listener3.onStartFailed();
     }
-    await "JSON";
+    await "IconComponent";
     if (2 === tmp7) {
       if (arg0 === 1) {
         c4 = 3;
@@ -182,7 +182,7 @@ prototype["beginTake"] = function beginTake() {
       closure_129_0.startQueuedTake();
       if (closure_128_1 !== closure_129_0.takeId) {
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } else {
         closure_129_0.setStatus("idle");
         const listener2 = closure_129_0.listener;
@@ -231,7 +231,7 @@ prototype["finish"] = function finish() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

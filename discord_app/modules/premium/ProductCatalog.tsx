@@ -58,6 +58,7 @@ const items2 = [
   fn(1402).Perk.APP_ICONS,
   fn(1402).Perk.PREMIUM_COLLECTIBLES,
   fn(1402).Perk.PREMIUM_TENURE_BADGE,
+  fn(1402).Perk.CUSTOM_TYPING_INDICATOR,
 ];
 const set1 = new Set(items1);
 obj[PremiumTypes.TIER_2] = new Set(items2);

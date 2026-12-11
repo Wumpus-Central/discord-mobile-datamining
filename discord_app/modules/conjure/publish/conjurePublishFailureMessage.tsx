@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/publish/conjurePublishFailureMessage.tsx
 import util from "../../../intl/index.native.tsx";
 import V8APIError from "../../../../discord_common/js/packages/http-utils/V8APIError.tsx";
-import _modDef4379 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
 import size from "../../../../_runtime/metro/00002__.js";
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishFailureMessage.tsx");
@@ -18,10 +18,10 @@ export default function conjurePublishFailureMessage(detail) {
   }
   if (20088 === detail.code) {
     const intl2 = util.intl;
-    intl2.string(_modDef4379.UXEDPw);
+    intl2.string(_modDef4381.UXEDPw);
   } else {
     const intl = util.intl;
-    intl.string(_modDef4379.gMWZeG);
+    intl.string(_modDef4381.gMWZeG);
   }
 }
 export const PREVIEW_BOT_NOT_INSTALLED_CODE = 20088;
@@ -33,7 +33,7 @@ export function conjurePublishSaveErrorMessage(status) {
   if (typeof status === "number") {
     if (status >= 500) {
       const intl3 = util.intl;
-      return intl3.string(_modDef4379.Fi7boI);
+      return intl3.string(_modDef4381.Fi7boI);
     }
   }
   if (status instanceof V8APIError.APIError) {
@@ -57,7 +57,7 @@ export function conjurePublishSaveErrorMessage(status) {
         return trimmed1;
       }
       const intl2 = util.intl;
-      trimmed1 = intl2.string(_modDef4379.Fi7boI);
+      trimmed1 = intl2.string(_modDef4381.Fi7boI);
     } catch (err) {}
   } else {
     let body;
@@ -95,6 +95,6 @@ export function conjurePublishSaveErrorMessage(status) {
       }
     }
     const intl = util.intl;
-    return intl.string(_modDef4379.Fi7boI);
+    return intl.string(_modDef4381.Fi7boI);
   }
 }

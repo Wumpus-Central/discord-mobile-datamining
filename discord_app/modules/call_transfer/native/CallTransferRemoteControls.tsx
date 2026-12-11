@@ -88,20 +88,20 @@ function CallTransferRemoteMuteButton(arg0) {
   }
   serverMute = tmp6;
   let obj = sessionId(504);
-  name = sessionId(18761).useTransferDevice(sessionId).name;
+  name = sessionId(18787).useTransferDevice(sessionId).name;
   closure_130_0 = channel;
   closure_130_1 = sessionId;
   closure_130_2 = selfMute;
   closure_130_3 = selfDeaf;
   closure_130_4 = onExpand;
   const id = channel.id;
-  const tmp4Result = sessionId(18761);
-  const canInviteMembers = sessionId(18728).useCanInviteMembers(id);
+  const tmp4Result = sessionId(18787);
+  const canInviteMembers = sessionId(18750).useCanInviteMembers(id);
   closure_130_5 = canInviteMembers;
   const tmp8 = useIsVoiceChannelFullDefault(channel);
   closure_130_6 = tmp8;
-  const tmp4Result3 = sessionId(18728);
-  const inviteMembersCallback = sessionId(18729).useInviteMembersCallback(id);
+  const tmp4Result3 = sessionId(18750);
+  const inviteMembersCallback = sessionId(18751).useInviteMembersCallback(id);
   closure_130_7 = inviteMembersCallback;
   let items2 = [canInviteMembers, channel, onExpand, tmp8, inviteMembersCallback, selfDeaf, selfMute, sessionId];
   const memo = noop.useMemo(() => {
@@ -194,7 +194,7 @@ function CallTransferRemoteMuteButton(arg0) {
     items2[2] = items3;
     return items2.filter((item) => item.length > 0);
   }, items2);
-  return jsx(sessionId(10034).ContextMenu, {
+  return jsx(sessionId(10045).ContextMenu, {
     items: memo,
     triggerOnLongPress: true,
     disableGesture: true,
@@ -246,7 +246,7 @@ function CallTransferRemoteMuteButton(arg0) {
           color: require("native").colors.ICON_FEEDBACK_CRITICAL,
         });
       } else {
-        tmp7Result = require("../../../../_runtime/metro/12631__.js");
+        tmp7Result = require("../../../../_runtime/metro/12648__.js");
       }
       obj3.icon = tmp7Result;
       obj3.onPress = handlePress;
@@ -281,7 +281,7 @@ function CallTransferRemoteMuteButton(arg0) {
 const View = fn(17).View;
 const ComponentActions = fn(1071).ComponentActions;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { button: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS } };
 let closure_11 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -292,10 +292,10 @@ export function CallTransferRemoteControls(channelId) {
   const sessionId = channelId.sessionId;
   closure_129_0 = sessionId;
   ({ onExpand, onContextMenuOpen } = channelId);
-  const CallTransferExperiment = channelId(11687).CallTransferExperiment;
+  const CallTransferExperiment = channelId(11699).CallTransferExperiment;
   let remoteControls = CallTransferExperiment.useConfig(
     { location: "CallTransferRemoteControls" },
-    channelId(11687).NO_EXPOSURE,
+    channelId(11699).NO_EXPOSURE,
   ).remoteControls;
   items = [CallTransferStore];
   const items1 = [sessionId];

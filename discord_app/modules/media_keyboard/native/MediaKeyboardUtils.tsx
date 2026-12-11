@@ -42,7 +42,7 @@ let closure_21 = async function _handleLimitedPickerDialog(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -63,7 +63,7 @@ let closure_21 = async function _handleLimitedPickerDialog(arg0) {
           ({ onDismissKeyboard: closure_129_0, onRestoreKeyboard: closure_129_1 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -90,7 +90,7 @@ let closure_21 = async function _handleLimitedPickerDialog(arg0) {
       } else {
         closure_129_1();
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp16) {
       c4 = tmp;
@@ -111,7 +111,7 @@ function handleAttachFile() {
 let closure_23 = async function _handleAttachFile(arg0) {
   closure_1 = tmp2;
   ({ channel: closure_129_0, uploadLimit: closure_129_1, extensions: closure_129_2, onDismissKeyboard: closure_129_3, onRestoreKeyboard: closure_129_4, onSelectFiles: closure_129_5 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   closure_129_3();
   closure_130_1(closure_130_2[14]).track(closure_130_11.CHAT_INPUT_COMPONENT_VIEWED, { type: closure_130_16.ATTACH_FILE, channel_id: closure_129_0.id, guild_id: closure_129_0.guild_id });
   closure_130_1(closure_130_2[14]);
@@ -144,7 +144,7 @@ let closure_23 = async function _handleAttachFile(arg0) {
                         if (name2 == null) {
                           c1 = undefined;
                         }
-                        yield closure_0(6577).getImageDimensionsIfMissing(uri, undefined, undefined, c1);
+                        yield closure_0(6580).getImageDimensionsIfMissing(uri, undefined, undefined, c1);
                         closure_132_2 = value;
                         const width = closure_132_2.width;
                         const height = closure_132_2.height;
@@ -163,8 +163,8 @@ let closure_23 = async function _handleAttachFile(arg0) {
                         }
                         size.mimeType = mimeType;
                         size.channelId = closure_0.id;
-                        size.platform = closure_0(6567).UploadPlatform.REACT_NATIVE;
-                        size.origin = closure_0(6566).UploadOrigin.FILE_ATTACHMENT;
+                        size.platform = closure_0(6570).UploadPlatform.REACT_NATIVE;
+                        size.origin = closure_0(6569).UploadOrigin.FILE_ATTACHMENT;
                         size.width = width;
                         size.height = height;
                         return size;
@@ -209,9 +209,9 @@ function handleSelectKeyboardItem(channelId, node, isIncluded, createdUsingInApp
     if (uri == null) {
       uri = image.uri;
     }
-    const size = { id: uri, origin: image(6566).UploadOrigin.IMAGE_PICKER, uri: null, originalUri: null, mimeType: null, width: null, height: null, filename: null, playableDuration: null, platform: null };
+    const size = { id: uri, origin: image(6569).UploadOrigin.IMAGE_PICKER, uri: null, originalUri: null, mimeType: null, width: null, height: null, filename: null, playableDuration: null, platform: null };
     ({ uri: obj3.uri, uri: obj3.originalUri, mimeType: obj3.mimeType, width: obj3.width, height: obj3.height, filename: obj3.filename, playableDuration: obj3.playableDuration } = image);
-    size.platform = image(6567).UploadPlatform.REACT_NATIVE;
+    size.platform = image(6570).UploadPlatform.REACT_NATIVE;
     let tmp6 = null != createdUsingInAppCamera;
     if (tmp6) {
       const obj4 = { createdUsingInAppCamera };
@@ -223,12 +223,12 @@ function handleSelectKeyboardItem(channelId, node, isIncluded, createdUsingInApp
     UploadAttachmentActionCreatorsDefault.addFile(obj2);
   }
 }
-const DraftType = fn(8271).DraftType;
+const DraftType = fn(8276).DraftType;
 const MediaKeyboardConstants = fn(1630);
 ({ MediaKeyboardTarget: closure_9, InAppCameraUsedViews: closure_10 } = MediaKeyboardConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, AnalyticsObjects: closure_12, AnalyticsObjectTypes: map1, AnalyticsPages: closure_14, AnalyticsSections: closure_15, ChatInputComponentViewedTypes: closure_16, ComponentActions: closure_17, MAX_UPLOAD_COUNT: closure_18 } = Constants);
-const NativePermissionTypes = fn(6578).NativePermissionTypes;
+const NativePermissionTypes = fn(6581).NativePermissionTypes;
 let items = [{ code: "(function animatedIndexThreshold_MediaKeyboardUtilsTsx1(animatedSnapPoints,thresholdPercent){return animatedSnapPoints.get().length===1?thresholdPercent-1:thresholdPercent*(animatedSnapPoints.get().length-1);})" }];
 [tmp4] = items;
 function animatedIndexThreshold(get, arg1) {
@@ -283,8 +283,8 @@ function handleCameraDialog(arg0) {
       _undefined2();
       const obj = InteractionModal(1258);
       const obj7 = { mediaType: "mixed", includeBase64: false, quality: null, videoQuality: "high", saveToPhotos: null, skipProcessing: true };
-      let obj3 = InteractionModal(6579);
-      obj7.quality = _undefined(6577).getImageCompressionQuality();
+      let obj3 = InteractionModal(6582);
+      obj7.quality = _undefined(6580).getImageCompressionQuality();
       obj7.saveToPhotos = UnsyncedUserSettingsStore.saveCameraUploadsToDevice;
       obj3.launchCamera(obj7, (didCancel) => {
         if (didCancel.didCancel) {
@@ -323,7 +323,7 @@ function handleCameraDialog(arg0) {
                         }
                         size1.filename = fileName;
                         size1.playableDuration = size.duration;
-                        size1.platform = c0(6567).UploadPlatform.REACT_NATIVE;
+                        size1.platform = c0(6570).UploadPlatform.REACT_NATIVE;
                         size1.mimeType = str8;
                         items = [size1];
                         closure_1_4(items);
@@ -346,7 +346,7 @@ function handleCameraDialog(arg0) {
           }
         }
       });
-      const obj5 = _undefined(6577);
+      const obj5 = _undefined(6580);
     }
   });
 }
@@ -388,18 +388,18 @@ function handleViewAllDialog(arg0) {
                   if (didCancel.replaceSelection) {
                     const item = found.forEach((origin) => {
                       didCancel = origin;
-                      let tmp2 = origin.origin !== didCancel(6566).UploadOrigin.IMAGE_PICKER;
+                      let tmp2 = origin.origin !== didCancel(6569).UploadOrigin.IMAGE_PICKER;
                       if (!tmp2) {
                         const assets = didCancel.assets;
                         let someResult;
                         if (assets != null) {
-                          someResult = assets.some((item) => origin(6575).doesImageMatchUpload(item, origin));
+                          someResult = assets.some((item) => origin(6578).doesImageMatchUpload(item, origin));
                         }
                         tmp2 = someResult;
                       }
                       if (!tmp2) {
-                        c1(9970).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                        const obj = c1(9970);
+                        c1(9981).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                        const obj = c1(9981);
                       }
                     });
                   }
@@ -409,7 +409,7 @@ function handleViewAllDialog(arg0) {
                     if (null != item10018.uri) {
                       let size = { id: null, uri: null, originalUri: null, mimeType: null, width: null, height: null, filename: null, playableDuration: null, platform: null };
                       ({ id: obj.id, uri: obj.uri, uri: obj.originalUri, mimeType: obj.mimeType, width: obj.width, height: obj.height, fileName: obj.filename, duration: obj.playableDuration } = item10018);
-                      size.platform = didCancel(6567).UploadPlatform.REACT_NATIVE;
+                      size.platform = didCancel(6570).UploadPlatform.REACT_NATIVE;
                       let arr = items.push(size);
                     }
                     continue;
@@ -486,7 +486,7 @@ function showSimpleMediaKeyboard(channel) {
     uploadLimit,
     disableWhenReachedLimit: true,
     onAttachPress() {
-      const FILE_ATTACHMENT = channel(6566).UploadOrigin.FILE_ATTACHMENT;
+      const FILE_ATTACHMENT = channel(6569).UploadOrigin.FILE_ATTACHMENT;
       const merged = Object.assign({
         channel: FILE_ATTACHMENT,
         uploadLimit,
@@ -532,7 +532,7 @@ function showSimpleMediaKeyboard(channel) {
     },
     onPressCamera(previewType) {
       let obj = {};
-      channel = channel(6566).UploadOrigin.IMAGE_PICKER;
+      channel = channel(6569).UploadOrigin.IMAGE_PICKER;
       const merged = Object.assign({
         channel,
         uploadLimit,
@@ -581,7 +581,7 @@ function showSimpleMediaKeyboard(channel) {
       c3 = undefined;
       c4 = undefined;
       ({ channel: c0, previewType: c1, onDismissKeyboard: c2, onRestoreKeyboard: c3, onSelectFiles: c4 } = obj);
-      const permission = InteractionModal(6585).requestPermission(constants3.CAMERA);
+      const permission = InteractionModal(6588).requestPermission(constants3.CAMERA);
       permission.then((result) => {
         if (result) {
           const obj4 = { type: constants2.CAMERA, channel_id: null, guild_id: null };
@@ -590,8 +590,8 @@ function showSimpleMediaKeyboard(channel) {
           _undefined2();
           const obj = InteractionModal(1258);
           const obj7 = { mediaType: "mixed", includeBase64: false, quality: null, videoQuality: "high", saveToPhotos: null, skipProcessing: true };
-          let obj3 = InteractionModal(6579);
-          obj7.quality = _undefined(6577).getImageCompressionQuality();
+          let obj3 = InteractionModal(6582);
+          obj7.quality = _undefined(6580).getImageCompressionQuality();
           obj7.saveToPhotos = UnsyncedUserSettingsStore.saveCameraUploadsToDevice;
           obj3.launchCamera(obj7, (didCancel) => {
             if (didCancel.didCancel) {
@@ -630,7 +630,7 @@ function showSimpleMediaKeyboard(channel) {
                             }
                             size1.filename = fileName;
                             size1.playableDuration = size.duration;
-                            size1.platform = c0(6567).UploadPlatform.REACT_NATIVE;
+                            size1.platform = c0(6570).UploadPlatform.REACT_NATIVE;
                             size1.mimeType = str8;
                             items = [size1];
                             closure_1_4(items);
@@ -653,7 +653,7 @@ function showSimpleMediaKeyboard(channel) {
               }
             }
           });
-          const obj5 = _undefined(6577);
+          const obj5 = _undefined(6580);
         }
       });
     },
@@ -662,7 +662,7 @@ function showSimpleMediaKeyboard(channel) {
     },
     onViewAll() {
       let obj = {};
-      channel = channel(6566).UploadOrigin.IMAGE_PICKER;
+      channel = channel(6569).UploadOrigin.IMAGE_PICKER;
       let merged = Object.assign({
         channel,
         uploadLimit,
@@ -749,18 +749,18 @@ function showSimpleMediaKeyboard(channel) {
                       if (didCancel.replaceSelection) {
                         const item = found.forEach((origin) => {
                           didCancel = origin;
-                          let tmp2 = origin.origin !== didCancel(6566).UploadOrigin.IMAGE_PICKER;
+                          let tmp2 = origin.origin !== didCancel(6569).UploadOrigin.IMAGE_PICKER;
                           if (!tmp2) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F145367 */ function() { ... });
+                              someResult = assets.some(/* F145605 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(9970).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(9970);
+                            c1(9981).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(9981);
                           }
                         });
                       }
@@ -770,7 +770,7 @@ function showSimpleMediaKeyboard(channel) {
                         if (null != item10018.uri) {
                           let size = { id: null, uri: null, originalUri: null, mimeType: null, width: null, height: null, filename: null, playableDuration: null, platform: null };
                           ({ id: obj.id, uri: obj.uri, uri: obj.originalUri, mimeType: obj.mimeType, width: obj.width, height: obj.height, fileName: obj.filename, duration: obj.playableDuration } = item10018);
-                          size.platform = didCancel(6567).UploadPlatform.REACT_NATIVE;
+                          size.platform = didCancel(6570).UploadPlatform.REACT_NATIVE;
                           let arr = items.push(size);
                         }
                         continue;
@@ -795,7 +795,7 @@ function showSimpleMediaKeyboard(channel) {
             obj3 = _undefined(_undefined3[17]);
           }
         });
-        tmpResult = tmp(5195);
+        tmpResult = tmp(5199);
       }
       let obj2 = {
         channel,
@@ -840,8 +840,8 @@ function showSimpleMediaKeyboard(channel) {
       };
       obj3 = channel(1381);
       tmp = channel;
-      resolved = InteractionModal(6585).requestPermission(constants3.PHOTOS);
-      let obj5 = InteractionModal(6585);
+      resolved = InteractionModal(6588).requestPermission(constants3.PHOTOS);
+      let obj5 = InteractionModal(6588);
     },
     onManageLimited() {
       handleLimitedPickerDialog({
@@ -860,7 +860,7 @@ function showSimpleMediaKeyboard(channel) {
     uploadLimit,
     disableWhenReachedLimit: true,
     onAttachPress() {
-      const FILE_ATTACHMENT = channel(6566).UploadOrigin.FILE_ATTACHMENT;
+      const FILE_ATTACHMENT = channel(6569).UploadOrigin.FILE_ATTACHMENT;
       const merged = Object.assign({
         channel: FILE_ATTACHMENT,
         uploadLimit,
@@ -906,7 +906,7 @@ function showSimpleMediaKeyboard(channel) {
     },
     onPressCamera(previewType) {
       let obj = {};
-      channel = channel(6566).UploadOrigin.IMAGE_PICKER;
+      channel = channel(6569).UploadOrigin.IMAGE_PICKER;
       const merged = Object.assign({
         channel,
         uploadLimit,
@@ -955,7 +955,7 @@ function showSimpleMediaKeyboard(channel) {
       c3 = undefined;
       c4 = undefined;
       ({ channel: c0, previewType: c1, onDismissKeyboard: c2, onRestoreKeyboard: c3, onSelectFiles: c4 } = obj);
-      const permission = InteractionModal(6585).requestPermission(constants3.CAMERA);
+      const permission = InteractionModal(6588).requestPermission(constants3.CAMERA);
       permission.then((result) => {
         if (result) {
           const obj4 = { type: constants2.CAMERA, channel_id: null, guild_id: null };
@@ -964,8 +964,8 @@ function showSimpleMediaKeyboard(channel) {
           _undefined2();
           const obj = InteractionModal(1258);
           const obj7 = { mediaType: "mixed", includeBase64: false, quality: null, videoQuality: "high", saveToPhotos: null, skipProcessing: true };
-          let obj3 = InteractionModal(6579);
-          obj7.quality = _undefined(6577).getImageCompressionQuality();
+          let obj3 = InteractionModal(6582);
+          obj7.quality = _undefined(6580).getImageCompressionQuality();
           obj7.saveToPhotos = UnsyncedUserSettingsStore.saveCameraUploadsToDevice;
           obj3.launchCamera(obj7, (didCancel) => {
             if (didCancel.didCancel) {
@@ -1004,7 +1004,7 @@ function showSimpleMediaKeyboard(channel) {
                             }
                             size1.filename = fileName;
                             size1.playableDuration = size.duration;
-                            size1.platform = c0(6567).UploadPlatform.REACT_NATIVE;
+                            size1.platform = c0(6570).UploadPlatform.REACT_NATIVE;
                             size1.mimeType = str8;
                             items = [size1];
                             closure_1_4(items);
@@ -1027,7 +1027,7 @@ function showSimpleMediaKeyboard(channel) {
               }
             }
           });
-          const obj5 = _undefined(6577);
+          const obj5 = _undefined(6580);
         }
       });
     },
@@ -1036,7 +1036,7 @@ function showSimpleMediaKeyboard(channel) {
     },
     onViewAll() {
       let obj = {};
-      channel = channel(6566).UploadOrigin.IMAGE_PICKER;
+      channel = channel(6569).UploadOrigin.IMAGE_PICKER;
       let merged = Object.assign({
         channel,
         uploadLimit,
@@ -1123,18 +1123,18 @@ function showSimpleMediaKeyboard(channel) {
                       if (didCancel.replaceSelection) {
                         const item = found.forEach((origin) => {
                           didCancel = origin;
-                          let tmp2 = origin.origin !== didCancel(6566).UploadOrigin.IMAGE_PICKER;
+                          let tmp2 = origin.origin !== didCancel(6569).UploadOrigin.IMAGE_PICKER;
                           if (!tmp2) {
                             const assets = didCancel.assets;
                             let someResult;
                             if (assets != null) {
-                              someResult = assets.some(/* F145367 */ function() { ... });
+                              someResult = assets.some(/* F145605 */ function() { ... });
                             }
                             tmp2 = someResult;
                           }
                           if (!tmp2) {
-                            c1(9970).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
-                            const obj = c1(9970);
+                            c1(9981).remove(found.id, origin.id, ChannelMessage.ChannelMessage);
+                            const obj = c1(9981);
                           }
                         });
                       }
@@ -1144,7 +1144,7 @@ function showSimpleMediaKeyboard(channel) {
                         if (null != item10018.uri) {
                           let size = { id: null, uri: null, originalUri: null, mimeType: null, width: null, height: null, filename: null, playableDuration: null, platform: null };
                           ({ id: obj.id, uri: obj.uri, uri: obj.originalUri, mimeType: obj.mimeType, width: obj.width, height: obj.height, fileName: obj.filename, duration: obj.playableDuration } = item10018);
-                          size.platform = didCancel(6567).UploadPlatform.REACT_NATIVE;
+                          size.platform = didCancel(6570).UploadPlatform.REACT_NATIVE;
                           let arr = items.push(size);
                         }
                         continue;
@@ -1169,7 +1169,7 @@ function showSimpleMediaKeyboard(channel) {
             obj3 = _undefined(_undefined3[17]);
           }
         });
-        tmpResult = tmp(5195);
+        tmpResult = tmp(5199);
       }
       let obj2 = {
         channel,
@@ -1214,8 +1214,8 @@ function showSimpleMediaKeyboard(channel) {
       };
       obj3 = channel(1381);
       tmp = channel;
-      resolved = InteractionModal(6585).requestPermission(constants3.PHOTOS);
-      let obj5 = InteractionModal(6585);
+      resolved = InteractionModal(6588).requestPermission(constants3.PHOTOS);
+      let obj5 = InteractionModal(6588);
     },
     onManageLimited() {
       handleLimitedPickerDialog({

@@ -5,12 +5,25 @@ import SentryUtilsDefault from "../../../../utils/SentryUtils.native.tsx";
 import MarkupUtilsDefault from "../../../markup/MarkupUtils.tsx";
 import markup_MarkupParser from "../../../../../discord_common/js/packages/markup/MarkupParser.tsx";
 import NativeMarkdownExperiment from "../../../markup_v2/NativeMarkdownExperiment.tsx";
+import MobileCodeHighlighter from "../../../syntax_highlighting/native/MobileCodeHighlighter.tsx";
+import LinearSyntaxHighlightingExperiment2 from "../../../syntax_highlighting/LinearSyntaxHighlightingExperiment.tsx";
 import ChangeLogStandardTemplate from "../../../../components_native/ChangeLogStandardTemplate.tsx";
 import renderMessageMarkup from "../../renderMessageMarkup.tsx";
 import parseNativeMarkupDefault from "../../../markup_v2/native/parseNativeMarkup.tsx";
 import priv from "../../../../../_runtime/01457_priv.js";
 import size from "../../../../../_runtime/metro/00002__.js";
 
+function parseMessageContentToAST(message, arg1, result) {
+  if (!result) {
+    return renderMessageMarkup.renderMessageMarkupToAST(message, arg1);
+  } else {
+    try {
+      return renderMessageMarkup.renderMessageMarkupToASTWithParser(parseNativeMarkupDefault, message, arg1);
+    } catch (tmp4) {
+      SentryUtilsDefault.captureException(tmp4);
+    }
+  }
+}
 const MessageTypes = Constants.MessageTypes;
 let obj = { max: Infinity, maxAge: 15 * DurationsDefault.Millis.MINUTE, updateAgeOnGet: true };
 let closure_4 = new priv(obj);
@@ -130,18 +143,33 @@ export function parseMessageMarkup(message, message2, forceHideSimpleEmbedConten
     flag4 = false;
   }
   result = NativeMarkdownExperiment.isNativeMarkdownEnabled({ location: "parseMessageMarkup" });
+  const LinearSyntaxHighlightingExperiment = LinearSyntaxHighlightingExperiment2.LinearSyntaxHighlightingExperiment;
+  const obj2 = MobileCodeHighlighter;
+  const linearHighlightState = obj2.getLinearHighlightState(
+    LinearSyntaxHighlightingExperiment.getConfig({ location: "parseMessageMarkup" }, { autoTrackExposure: false })
+      .enabled,
+    MobileCodeHighlighter.hasMobileGrammars(),
+  );
   value = closure_8.get(message);
   if (null != value) {
     if (value.isInlineReplyPreview === flag) {
       if (value.nativeMarkdownEnabled === result) {
+        let hasHighlightableCodeBlock = value.hasHighlightableCodeBlock;
+        if (hasHighlightableCodeBlock) {
+          hasHighlightableCodeBlock = "loading" === linearHighlightState;
+        }
+        if (hasHighlightableCodeBlock) {
+          const mobileGrammars = MobileCodeHighlighter.loadMobileGrammars();
+          const tmpResult = MobileCodeHighlighter;
+        }
         return value;
       }
     }
   }
   if (message.type === MessageTypes.CHANGELOG) {
     if (null != message.changelogId) {
-      const obj5 = MarkupUtilsDefault;
-      const obj3 = {
+      const obj7 = MarkupUtilsDefault;
+      const obj5 = {
         hideSimpleEmbedContent: forceHideSimpleEmbedContent,
         formatInline: flag,
         allowHeading: null,
@@ -149,36 +177,36 @@ export function parseMessageMarkup(message, message2, forceHideSimpleEmbedConten
         allowLinks: null,
         previewLinkTarget: null,
       };
-      let tmp11 = flag2;
-      const tmpResult = ChangeLogStandardTemplate;
+      let tmp12 = flag2;
+      const tmpResult3 = ChangeLogStandardTemplate;
       if (!flag2) {
-        tmp11 = flag3;
+        tmp12 = flag3;
       }
-      obj3.allowHeading = tmp11;
+      obj5.allowHeading = tmp12;
       if (!flag2) {
         flag2 = flag3;
       }
-      const obj4 = {
-        content: null,
-        isInlineReplyPreview: false,
-        hasSpoilerEmbeds: false,
-        hasBailedAst: false,
-        nativeMarkdownEnabled: null,
-      };
-      obj3.allowList = flag2;
-      obj3.allowLinks = flag4;
-      obj3.previewLinkTarget = flag4;
-      obj4.content = obj5.astParserFor(ChangeLogStandardTemplate.changelogRules(message.changelogId, true))(
+      const obj6 = { content: null, isInlineReplyPreview: false, hasSpoilerEmbeds: false, hasBailedAst: false };
+      obj5.allowList = flag2;
+      obj5.allowLinks = flag4;
+      obj5.previewLinkTarget = flag4;
+      obj6.content = obj7.astParserFor(ChangeLogStandardTemplate.changelogRules(message.changelogId, true))(
         message.content,
         false,
-        obj3,
+        obj5,
       );
-      obj4.nativeMarkdownEnabled = result;
-      const result1 = closure_8.set(message, obj4);
-      return obj4;
+      let obj10 = obj6;
+      const astParserForResult = obj7.astParserFor(ChangeLogStandardTemplate.changelogRules(message.changelogId, true));
     }
+    const obj8 = {};
+    const merged = Object.assign(obj10);
+    obj8.nativeMarkdownEnabled = result;
+    obj8.syntaxHighlighting = linearHighlightState;
+    obj8.hasHighlightableCodeBlock = MobileCodeHighlighter.highlightMessageCodeBlocks(obj10.content);
+    const result1 = closure_8.set(message, obj8);
+    return obj8;
   }
-  const obj6 = {
+  const obj9 = {
     contentMessage: message2,
     hideSimpleEmbedContent: forceHideSimpleEmbedContent,
     formatInline: flag,
@@ -188,34 +216,19 @@ export function parseMessageMarkup(message, message2, forceHideSimpleEmbedConten
     allowLinks: null,
     previewLinkTarget: null,
   };
-  let tmp5 = flag2;
+  let tmp7 = flag2;
   if (!flag2) {
-    tmp5 = flag3;
+    tmp7 = flag3;
   }
-  obj6.allowHeading = tmp5;
-  let tmp6 = flag2;
+  obj9.allowHeading = tmp7;
+  let tmp8 = flag2;
   if (!flag2) {
-    tmp6 = flag3;
+    tmp8 = flag3;
   }
-  obj6.allowList = tmp6;
-  obj6.allowLinks = flag4;
-  obj6.previewLinkTarget = flag4;
-  const obj7 = {};
-  const merged = Object.assign(
-    (function parseMessageContentToAST(message, arg1, result) {
-      if (!result) {
-        return renderMessageMarkup.renderMessageMarkupToAST(message, arg1);
-      } else {
-        try {
-          return renderMessageMarkup.renderMessageMarkupToASTWithParser(parseNativeMarkupDefault, message, arg1);
-        } catch (tmp4) {
-          SentryUtilsDefault.captureException(tmp4);
-        }
-      }
-    })(message, obj6, result),
-  );
-  obj7.isInlineReplyPreview = flag;
-  obj7.nativeMarkdownEnabled = result;
-  result2 = closure_8.set(message, obj7);
-  return obj7;
+  obj10 = {};
+  obj9.allowList = tmp8;
+  obj9.allowLinks = flag4;
+  obj9.previewLinkTarget = flag4;
+  const merged1 = Object.assign(parseMessageContentToAST(message, obj9, result));
+  obj10.isInlineReplyPreview = flag;
 }

@@ -26,7 +26,7 @@ let closure_11 = async function _saveProfileAndAccountRequest() {
     obj6 = {};
   }
   closure_130_1 = obj6;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_131_0(closure_131_2[4]).HTTP;
   const request = {
     url: closure_131_4.ME,
@@ -70,7 +70,7 @@ const Constants = fn(1071);
   DEVICE_TOKEN: closure_6,
   DEVICE_VOIP_TOKEN: metroImportDefault,
 } = Constants);
-const PushNotificationConstants = fn(5910);
+const PushNotificationConstants = fn(5913);
 ({ DEVICE_PUSH_VOIP_PROVIDER: closure_8, getDevicePushProvider: closure_9 } = PushNotificationConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("actions/UserSettingsAccountActionCreators.tsx");
@@ -188,10 +188,10 @@ export function saveProfileAndAccountChanges(avatar) {
   const obj4 = { headers: null };
   const obj = avatarId(572);
   tmp13 = null != tmp12 && null != value;
-  obj4.headers = avatarId(6610).buildHeadersForMd5({
-    [avatar(7351).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5,
+  obj4.headers = avatarId(6613).buildHeadersForMd5({
+    [avatar(7356).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5,
   });
-  let tmpResult = avatarId(6610);
+  let tmpResult = avatarId(6613);
   return saveProfileAndAccountRequest(user, obj4).then(
     (result) => {
       DispatcherDefault.dispatch({ type: "USER_PROFILE_SETTINGS_SUBMIT_SUCCESS" });

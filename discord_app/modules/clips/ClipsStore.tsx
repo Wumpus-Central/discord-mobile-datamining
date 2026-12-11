@@ -24,7 +24,7 @@ let closure_49 = async function _migrateDefaultStorage() {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -284,7 +284,7 @@ function trackClipMessage(message) {
   }
   obj = DistributedClipsExperimentDefault;
 }
-const ClipsConstants = fn(6571);
+const ClipsConstants = fn(6574);
 ({
   CLIPS_HARDWARE_CLASSIFICATION_VERSION: metroImportDefault,
   ClipSaveTypes: closure_8,
@@ -301,7 +301,7 @@ const ClipsConstants = fn(6571);
 } = ClipsConstants);
 const Constants = fn(1071);
 ({ MessageAttachmentFlags: closure_15, MessageReferenceTypes: closure_16, VoiceFlags: closure_17 } = Constants);
-const StreamSettingsConstants = fn(5544);
+const StreamSettingsConstants = fn(5548);
 const ApplicationStreamFPS = StreamSettingsConstants.ApplicationStreamFPS;
 let c19 = "default";
 let c20 = "Discord Clips";
@@ -344,7 +344,7 @@ let clipsSettings = {
   maxAutoClips: 20,
   clipSignals: { enableDistributedSignals: true, enableGameSignals: true },
   debugTooltipsEnabled: false,
-  enableAutoclipping: "String",
+  enableAutoclipping: "formatToPlainString",
   showPovClipsInGallery: null,
   autoDeleteEnabled: null,
   autoDeleteScope: ClipsAutoDeleteScope.AUTO,
@@ -355,7 +355,7 @@ obj2 = {
   clipsSettings,
   hardwareClassification: null,
   hardwareClassificationVersion: 0,
-  clipsDefaultSettingsState: fn(15973).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE,
+  clipsDefaultSettingsState: fn(15991).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE,
   hasAutoEnabledClipsForHardware: false,
   newClipIds: [],
   hasClips: false,

@@ -9,10 +9,10 @@ import UserStore from "../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const Constants = fn(7713);
+const Constants = fn(7718);
 ({ PROFILE_CONTENT_BOTTOM_PADDING: metroImportDefault, PROFILE_CONTENT_WITHOUT_STATUS_TOP_PADDING: closure_8 } =
   Constants);
-const ACTION_SHEET_MAX_WIDTH = fn(7648).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7653).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const size = fn(2);
@@ -25,14 +25,14 @@ export default noop.memo(function BotUserProfileContent(user) {
   noop = undefined;
   let guild_id;
   ({ disableMessage, scrollPosition } = user);
-  const tmp3 = channel(8869)();
-  const tmp5 = channel(15714)(ACTION_SHEET_MAX_WIDTH);
+  const tmp3 = channel(8880)();
+  const tmp5 = channel(15731)(ACTION_SHEET_MAX_WIDTH);
   ({ bannerAnimatedStyle, bannerImageAnimatedStyle, contentAnimatedStyle, blurAnimatedProps, showBlur } = channel(
-    15720,
+    15737,
   )({ scrollPosition, bannerHeight: tmp5 }));
-  const tmp6 = channel(15720)({ scrollPosition, bannerHeight: tmp5 });
-  const trackUserProfileAction = user(8888).useUserProfileAnalyticsContext().trackUserProfileAction;
-  let obj = user(8888);
+  const tmp6 = channel(15737)({ scrollPosition, bannerHeight: tmp5 });
+  const trackUserProfileAction = user(8899).useUserProfileAnalyticsContext().trackUserProfileAction;
+  let obj = user(8899);
   items = [UserStore];
   const stateFromStores = user(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let obj2 = user(504);
@@ -44,19 +44,19 @@ export default noop.memo(function BotUserProfileContent(user) {
   if (channel != null) {
     id = channel.id;
   }
-  const name = channel(5854).useName(guildId, id, user);
-  const obj3 = channel(5854);
-  noop = channel(5293).useUserTag(user);
+  const name = channel(5857).useName(guildId, id, user);
+  const obj3 = channel(5857);
+  noop = channel(5297).useUserTag(user);
   let application;
   if (displayProfile != null) {
     application = displayProfile.application;
   }
-  channel(15723)(user, "BotUserProfileContent");
-  let result = tmp(13096)(application);
+  channel(15740)(user, "BotUserProfileContent");
+  let result = tmp(13113)(application);
   const tmp16 = channel;
-  const tmpResult = channel(5293);
+  const tmpResult = channel(5297);
   guild_id = undefined;
-  const tmpResult7 = channel(13112);
+  const tmpResult7 = channel(13129);
   if (channel != null) {
     guild_id = channel.guild_id;
   }
@@ -71,14 +71,14 @@ export default noop.memo(function BotUserProfileContent(user) {
       return {};
     }
   }, items1);
-  const tmpResult1Result = channel(13112)(tmp16);
-  const subscribeGuildMembers = user(12457).useSubscribeGuildMembers(memo, "BotUserProfileContent");
-  const tmp7Result = user(12457);
-  const tmp22 = channel(14796)(user.id);
-  const tmp21 = channel(8874)(displayProfile);
-  ({ primaryColor, theme, secondaryColor } = channel(8867)({ user, displayProfile }));
-  const tmp23 = channel(8867)({ user, displayProfile });
-  const userProfileColors = user(8778).useUserProfileColors({ theme, primaryColor, secondaryColor });
+  const tmpResult1Result = channel(13129)(tmp16);
+  const subscribeGuildMembers = user(12474).useSubscribeGuildMembers(memo, "BotUserProfileContent");
+  const tmp7Result = user(12474);
+  const tmp22 = channel(14813)(user.id);
+  const tmp21 = channel(8885)(displayProfile);
+  ({ primaryColor, theme, secondaryColor } = channel(8878)({ user, displayProfile }));
+  const tmp23 = channel(8878)({ user, displayProfile });
+  const userProfileColors = user(8789).useUserProfileColors({ theme, primaryColor, secondaryColor });
   const containerBackground = userProfileColors.containerBackground;
   if (null != user) {
     if (null != stateFromStores) {
@@ -91,12 +91,12 @@ export default noop.memo(function BotUserProfileContent(user) {
         blurAnimatedProps,
         showBlur,
       };
-      const items2 = [closure_10(tmp(15721), obj4), ,];
+      const items2 = [closure_10(tmp(15738), obj4), ,];
       const obj5 = { style: null, children: null };
       const items3 = [tmp3.bannerButtons, bannerAnimatedStyle];
       obj5.style = items3;
       const obj6 = { user, currentUser: stateFromStores, application, displayProfile, channel };
-      obj5.children = closure_10(tmp(15724), obj6);
+      obj5.children = closure_10(tmp(15741), obj6);
       items2[1] = closure_10(tmp(1659).View, obj5);
       const obj7 = { style: contentAnimatedStyle, children: null };
       const obj8 = { user, guildId: null, backgroundColor: null, statusStyle: null };
@@ -108,7 +108,7 @@ export default noop.memo(function BotUserProfileContent(user) {
       obj8.backgroundColor = tmp25;
       const obj9 = { backgroundColor: tmp26 };
       obj8.statusStyle = obj9;
-      const items4 = [closure_10(tmp7(8884).OpenableUserProfileAvatar, obj8)];
+      const items4 = [closure_10(tmp7(8895).OpenableUserProfileAvatar, obj8)];
       const items5 = [, ,];
       ({ profileContentWrapper: arr4[0], profileContent: arr4[1] } = tmp3);
       let num = 0;
@@ -131,7 +131,7 @@ export default noop.memo(function BotUserProfileContent(user) {
           }
           obj2.channelId = id;
           obj.openLazy(
-            asyncRequireImpl(14795, dependencyMap.paths),
+            asyncRequireImpl(14812, dependencyMap.paths),
             "UserProfileCustomStatusActionSheet",
             obj2,
             "stack",
@@ -141,7 +141,7 @@ export default noop.memo(function BotUserProfileContent(user) {
         emojiOnlyStyle: null,
       };
       ({ customStatusBubble: obj10.style, emojiOnlyCustomStatusBubble: obj10.emojiOnlyStyle } = tmp3);
-      const items6 = [closure_10(tmp(14784), obj13), ,];
+      const items6 = [closure_10(tmp(14801), obj13), ,];
       const obj14 = { style: tmp3.primaryInfo, children: null };
       const obj15 = {
         user,
@@ -177,9 +177,9 @@ export default noop.memo(function BotUserProfileContent(user) {
       obj15.onPressDisplayName = handleCopyUsername;
       obj15.onPressUserTag = handleCopyUsername;
       obj15.onPressPronouns = handlePressPronouns;
-      const items7 = [closure_10(tmp(14797), obj15), ,];
+      const items7 = [closure_10(tmp(14814), obj15), ,];
       const obj16 = { user };
-      items7[1] = closure_10(tmp(15755), obj16);
+      items7[1] = closure_10(tmp(15772), obj16);
       const obj17 = {
         style: tmp3.primaryButtons,
         maxWidth: ACTION_SHEET_MAX_WIDTH,
@@ -187,16 +187,16 @@ export default noop.memo(function BotUserProfileContent(user) {
         secondaryButton: null,
       };
       let tmp44Result;
-      const tmpResult8 = tmp(14797);
+      const tmpResult8 = tmp(14814);
       if (null != application) {
         if (tmpResult1Result) {
-          result = tmp7(12240).hasInstallConfiguration(application);
-          const tmp7Result4 = tmp7(12240);
+          result = tmp7(12257).hasInstallConfiguration(application);
+          const tmp7Result4 = tmp7(12257);
         }
         if (result) {
           const obj18 = { application, botUserId: user.id, channel, guildId: guild_id };
-          tmp44Result = closure_10(tmp(15757), obj18);
-          const tmpResult10 = tmp(15757);
+          tmp44Result = closure_10(tmp(15774), obj18);
+          const tmpResult10 = tmp(15774);
         }
       }
       obj17.primaryButton = tmp44Result;
@@ -210,14 +210,14 @@ export default noop.memo(function BotUserProfileContent(user) {
         onPress: null,
       };
       const obj20 = { size: "sm", color: tmp(575).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
-      obj19.icon = closure_10(tmp7(6790).ChatIcon, obj20);
+      obj19.icon = closure_10(tmp7(6795).ChatIcon, obj20);
       const intl2 = tmp7(1113).intl;
       obj19.text = intl2.string(tmp7(1113).t.zROXEV);
       obj19.disabled = disableMessage;
       const intl3 = tmp7(1113).intl;
       const obj21 = { name: null };
-      const tmpResult9 = tmp(15756);
-      obj21.name = tmp(5293).getName(user);
+      const tmpResult9 = tmp(15773);
+      obj21.name = tmp(5297).getName(user);
       obj19.accessibilityHint = intl3.formatToPlainString(tmp7(1113).t.zFfSFQ, obj21);
       obj19.onPress = trackUserProfileAction(function* () {
         trackUserProfileAction({ action: "SEND_MESSAGE" });
@@ -240,7 +240,7 @@ export default noop.memo(function BotUserProfileContent(user) {
         }
         return value;
       });
-      obj17.secondaryButton = closure_10(tmp7(5773).Button, obj19);
+      obj17.secondaryButton = closure_10(tmp7(5776).Button, obj19);
       items7[2] = closure_10(tmpResult9, obj17);
       obj14.children = items7;
       items6[1] = closure_11(guild_id, obj14);
@@ -252,13 +252,13 @@ export default noop.memo(function BotUserProfileContent(user) {
         const obj24 = { backgroundColor: containerBackground };
         items8[1] = obj24;
         obj23.style = items8;
-        const items9 = [closure_10(tmp(15758), obj23), , ,];
+        const items9 = [closure_10(tmp(15775), obj23), , ,];
         const obj25 = { userId: user.id, displayProfile, channel };
-        items9[1] = closure_10(tmp(14807), obj25);
+        items9[1] = closure_10(tmp(14824), obj25);
         let tmp42Result = null != guild_id;
         if (tmp42Result) {
           const obj26 = { userId: user.id, guildId: guild_id };
-          const items10 = [closure_10(tmp(7691), obj26)];
+          const items10 = [closure_10(tmp(7696), obj26)];
           const obj27 = {
             user,
             currentUser: stateFromStores,
@@ -273,14 +273,14 @@ export default noop.memo(function BotUserProfileContent(user) {
           const obj28 = { children: null };
           obj27.channelId = id1;
           obj27.showUserProfile = showUserProfileActionSheet;
-          items10[1] = closure_10(tmp(15814), obj27);
+          items10[1] = closure_10(tmp(15831), obj27);
           obj28.children = items10;
           tmp42Result = closure_11(closure_12, obj28);
-          const tmpResult12 = tmp(15814);
+          const tmpResult12 = tmp(15831);
         }
         items9[2] = tmp42Result;
         const obj29 = { userId: user.id, onBack: showUserProfileActionSheet };
-        items9[3] = closure_10(tmp(15817), obj29);
+        items9[3] = closure_10(tmp(15834), obj29);
         obj22.children = items9;
         tmp42Result2 = closure_11(tmp28, obj22);
       }

@@ -16,7 +16,7 @@ let closure_7 = async function _resolveAppChannel() {
     fallback = true;
   }
   closure_131_2 = fallback;
-  await "formatToPlainString";
+  await "format";
   let channel = null;
   if (null != closure_131_1) {
     channel = closure_132_3.getChannel(closure_131_1);

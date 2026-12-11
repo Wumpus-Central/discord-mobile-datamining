@@ -1,13 +1,9 @@
 // discord_app/modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditableTileAvatarButton.tsx
-import initialize from "../../../../../../discord_common/js/packages/flux/index.tsx";
-import useAnalyticsLocationsDefault from "../../../../app_analytics/useAnalyticsLocations.tsx";
-import AnalyticsLocationDefault from "../../../../app_analytics/AnalyticsLocation.tsx";
-import useOpenChangeAvatarActionSheetDefault from "../../../../user_profile/hooks/native/useOpenChangeAvatarActionSheet.tsx";
-import EditableTileAvatarButtonDefault from "../../../../user_profile/native/EditableTileAvatarButton.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import UserProfileSettingsStore from "../../../../user_profile/UserProfileSettingsStore.tsx";
+import GuildMemberStore from "../../../../../stores/GuildMemberStore.tsx";
 
-require = fn;
+const require = fn;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting(
@@ -15,14 +11,40 @@ const result = size.fileFinishedImporting(
 );
 
 export default function UserProfileEditableTileAvatarButton(disabled) {
-  const user = disabled.user;
-  const tmp = useAnalyticsLocationsDefault;
-  items = [UserProfileSettingsStore];
-  const avatarChange = initialize.useStateFromStores(items, () => pendingChanges.getPendingChanges().pendingAvatar);
-  const onPress = useOpenChangeAvatarActionSheetDefault({
+  ({ user, guildId } = disabled);
+  const tmp = guildId(7666);
+  items = [UserProfileSettingsStore, GuildMemberStore];
+  const items1 = [guildId, user];
+  const stateFromStoresObject = user(504).useStateFromStoresObject(
+    items,
+    () => {
+      const obj = {
+        pendingAvatar: UserProfileSettingsStore.getPendingChanges(guildId).pendingAvatar,
+        currentProfileAvatarHash: null,
+      };
+      if (null != guildId) {
+        const member = GuildMemberStore.getMember(guildId, user.id);
+        let avatar1;
+        if (member != null) {
+          avatar1 = member.avatar;
+        }
+        let avatar = avatar1;
+      } else {
+        avatar = user.avatar;
+      }
+      obj.currentProfileAvatarHash = avatar;
+      return obj;
+    },
+    items1,
+  );
+  ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
+  let obj = user(504);
+  const accessibilityValue = user(16586).getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
+  const onPress = guildId(16589)({
     user,
-    analyticsLocations: tmp(AnalyticsLocationDefault.EDIT_AVATAR).analyticsLocations,
+    guildId,
+    analyticsLocations: tmp(guildId(7693).EDIT_AVATAR).analyticsLocations,
     isTryItOut: false,
   });
-  return jsx(EditableTileAvatarButtonDefault, { user, avatarChange, onPress, disabled: disabled.disabled });
+  return jsx(guildId(16590), { user, guildId, avatarChange, accessibilityValue, onPress, disabled: disabled.disabled });
 }

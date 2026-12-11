@@ -1,6 +1,6 @@
 // discord_app/modules/user_profile/UserProfileEditingAccessibilityUtils.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef3373 from "../display_name_styles/intl/DisplayNameStyles.messages.js";
+import _modDef3375 from "../display_name_styles/intl/DisplayNameStyles.messages.js";
 import ProfilePendingImageTypes from "../profile_customization/ProfilePendingImageTypes.tsx";
 import useDisplayNameStylesEffectConfigs from "../display_name_styles/hooks/useDisplayNameStylesEffectConfigs.tsx";
 import getDisplayNameStylesFontNameDefault from "../display_name_styles/getDisplayNameStylesFontName.tsx";
@@ -17,7 +17,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     const intl4 = util.intl;
     let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[displayNameStyles.effectId];
     if (OpWJ3f == null) {
-      OpWJ3f = _modDef3373.OpWJ3f;
+      OpWJ3f = _modDef3375.OpWJ3f;
     }
     colors = displayNameStyles.colors;
     const stringResult = intl3.string(getDisplayNameStylesFontNameDefault(displayNameStyles.fontId));
@@ -28,16 +28,16 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     return intl.formatToPlainString(util.t.Igwax6, obj);
   }
 }
-export function getBannerAccessibleValue(bannerChange, currentProfileBanner) {
-  if (null !== bannerChange) {
-    if (undefined === bannerChange) {
+export function getBannerAccessibleValue(pendingBanner, currentProfileBanner) {
+  if (null !== pendingBanner) {
+    if (undefined === pendingBanner) {
       return description;
     }
-    if (undefined === bannerChange) {
+    if (undefined === pendingBanner) {
       const intl = util.intl;
       description = intl.string(util.t.keN7ib);
     } else {
-      description = bannerChange.description;
+      description = pendingBanner.description;
     }
   }
   const intl2 = util.intl;
@@ -94,6 +94,23 @@ export function getNameplateAccessibleValue(arg0) {
       const intl = util.intl;
       const t = util.t;
       intl.string(hasPendingSelection ? t.mo1Huz : t.s9kNKK);
+    }
+    return productName;
+  }
+  const intl2 = util.intl;
+  productName = intl2.string(util.t["3Xph0/"]);
+}
+export function getProfileEffectAccessibleValue(arg0) {
+  ({ productName, isPreviewingMainProfileFallback } = arg0);
+  ({ profileEffectPreview, hasPendingSelection } = arg0);
+  if (isPreviewingMainProfileFallback === undefined) {
+    isPreviewingMainProfileFallback = false;
+  }
+  if (null != profileEffectPreview) {
+    if (!isPreviewingMainProfileFallback) {
+      const intl = util.intl;
+      const t = util.t;
+      intl.string(hasPendingSelection ? t["1M4m8w"] : t["+Du7ua"]);
     }
     return productName;
   }

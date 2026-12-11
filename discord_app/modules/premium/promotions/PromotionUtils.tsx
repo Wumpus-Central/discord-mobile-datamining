@@ -17,7 +17,7 @@ function claimedOutboundPromotionCodeFromServer(code) {
 let closure_12 = async function _claimOutboundPromotion() {
   closure_3 = tmp2;
   ({ promotionId: closure_131_0, promotionTitle: closure_131_1, partnerId: closure_131_2, analyticsLocations: closure_131_3 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_132_0(closure_132_2[7]).HTTP;
   await HTTP.post({ url: closure_132_9.CLAIM_OUTBOUND_PROMOTION_CODE(closure_131_0), rejectWithError: closure_132_0(closure_132_2[7]).rejectWithMigratedError() });
   closure_131_4 = value;

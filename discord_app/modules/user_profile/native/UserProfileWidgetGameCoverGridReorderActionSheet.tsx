@@ -1,7 +1,7 @@
 // discord_app/modules/user_profile/native/UserProfileWidgetGameCoverGridReorderActionSheet.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import DragHandle from "../../../design/components/DragHandle/native/DragHandle.native.tsx";
-import LegacyBaseButton from "../../../../_runtime/07018_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../_runtime/07023_LegacyBaseButton.js";
 import useUserProfileWidgetsDefault from "../hooks/useUserProfileWidgets.tsx";
 import WidgetUtils from "../WidgetUtils.tsx";
 import useGameCoverLayoutDefault from "useGameCoverLayout.tsx";
@@ -11,12 +11,12 @@ import UserProfileCustomDragReorderActionSheetDefault from "UserProfileCustomDra
 import noop from "../../../../_runtime/metro/00019__.js";
 import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
-const UserProfileWidgetGameReorderGridDefault = tmp4(15002);
+const UserProfileWidgetGameReorderGridDefault = tmp4(15019);
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { dragHandle: { position: "absolute", top: nativeDefault.space.PX_8, start: 0 } };
 let closure_9 = createStyles.createStyles(obj);
 let closure_10 = noop.memo(function ReorderableGameCover(arg0) {
@@ -91,8 +91,8 @@ export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetT
       gameIds: memo,
       columns,
       itemWidth: coverWidth,
-      itemHeight: coverWidth / tmp(14950).GAME_COVER_ASPECT_RATIO,
-      gap: tmp(14950).GAME_COVER_GRID_GAP,
+      itemHeight: coverWidth / tmp(14967).GAME_COVER_ASPECT_RATIO,
+      gap: tmp(14967).GAME_COVER_GRID_GAP,
       scrollRef: animatedRef,
       onCommitOrder: callback,
       renderGame: callback1,

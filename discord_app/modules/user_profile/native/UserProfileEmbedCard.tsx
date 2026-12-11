@@ -246,7 +246,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
     return obj7;
   }
 }
-const GuildRecord = fn(5105);
+const GuildRecord = fn(5109);
 ({ getGuildAcronym: hasOwnProperty, getGuildIconSource: closure_6 } = GuildRecord);
 let closure_12 = { type: "loading" };
 let closure_13 = { type: "hidden" };

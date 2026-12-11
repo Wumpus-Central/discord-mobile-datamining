@@ -4,7 +4,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import spring_spring from "../../../../design/animation/reanimated/spring/spring.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05786_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05789_LinearGradient.js";
 import GuildIcon from "../../../guild/native/GuildIcon.tsx";
 import GuildBoostingSubscribeButtonDefault from "../GuildBoostingSubscribeButton.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -19,7 +19,7 @@ const AnalyticsSections = fn(1071).AnalyticsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 let closure_8 = { stiffness: 70, damping: 10 };
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   wrapper: { display: "flex", alignItems: "center", position: "absolute", width: "100%", zIndex: 1, bottom: -76 },
   innerWraper: null,

@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/chat/conjureChatConnection.tsx
 import DispatcherDefault from "../../../Dispatcher.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef4379 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
 import conjureAgentReaction from "conjureAgentReaction.tsx";
 import ConjureActionCreators from "../projects/ConjureActionCreators.tsx";
 import conjureProjectSockets from "../connection/conjureProjectSockets.tsx";
@@ -138,7 +138,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4379["913RMa"]);
+      const stringResult = intl.string(_modDef4381["913RMa"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -231,7 +231,7 @@ let obj2 = {
       DispatcherDefault.dispatch(obj);
     } else {
       const intl = util.intl;
-      const stringResult = intl.string(_modDef4379["0+RUWx"]);
+      const stringResult = intl.string(_modDef4381["0+RUWx"]);
       let tmp = obj4;
       if (obj4 === undefined) {
         tmp = obj3;
@@ -277,6 +277,19 @@ let obj2 = {
     if (null != server_change.server_change) {
       const obj2 = { type: "CONJURE_CHAT_TURN_PATCH", projectId: tmp, turnId: server_change.turn_id, patch: null };
       obj3 = { serverChange: server_change.server_change };
+      obj2.patch = obj3;
+      DispatcherDefault.dispatch(obj2);
+    }
+  },
+  discord_access_request(discord_access_request, arg1) {
+    if (null != discord_access_request.discord_access_request) {
+      const obj2 = {
+        type: "CONJURE_CHAT_TURN_PATCH",
+        projectId: tmp,
+        turnId: discord_access_request.turn_id,
+        patch: null,
+      };
+      obj3 = { discordAccessRequest: discord_access_request.discord_access_request };
       obj2.patch = obj3;
       DispatcherDefault.dispatch(obj2);
     }

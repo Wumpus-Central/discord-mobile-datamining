@@ -1,7 +1,7 @@
 // discord_app/design/components/Icon/native/redesign/generated/StageIcon.tsx
 import nativeDefault from "../../../../../../../discord_common/js/packages/tokens/native.tsx";
 import BaseIconImage from "../../BaseIconImage.tsx";
-import _mod6758 from "../../../../../../../_runtime/metro/06758__.js";
+import _mod6763 from "../../../../../../../_runtime/metro/06763__.js";
 import noop from "../../../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -16,5 +16,5 @@ export function StageIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6758, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6763, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

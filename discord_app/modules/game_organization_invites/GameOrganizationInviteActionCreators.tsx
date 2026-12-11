@@ -5,7 +5,7 @@ import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacter
 import GameOrganizationInviteStore from "GameOrganizationInviteStore.tsx";
 
 const require = fn;
-const GameOrganizationInviteConstants = fn(11555);
+const GameOrganizationInviteConstants = fn(11567);
 ({
   GameOrganizationCharacterMode: metroImportDefault,
   GameOrganizationInviteAcceptFailureReason: closure_8,
@@ -14,6 +14,7 @@ const GameOrganizationInviteConstants = fn(11555);
   GameOrganizationLinkedGuildJoinStatus: closure_11,
 } = GameOrganizationInviteConstants);
 const Endpoints = fn(1071).Endpoints;
+const GameOrganizationGameStore = fn(11827);
 let obj = {
   resolveGameOrganizationInvite(arg0) {
     closure_0 = arg0;
@@ -28,7 +29,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -52,16 +53,16 @@ let obj = {
                 return obj5;
               } else {
                 const obj6 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE", code };
-                tmp3(tmp45[7]).dispatch(obj6);
+                tmp3(tmp45[8]).dispatch(obj6);
                 c3 = 1;
-                const HTTP = code(tmp45[8]).HTTP;
+                const HTTP = code(tmp45[9]).HTTP;
                 const obj7 = { url: Endpoints.GAME_ORGANIZATION_INVITE(code), rejectWithError: true };
                 c4 = 3;
                 c5 = 1;
                 const obj8 = { value: HTTP.get(obj7), done: false };
                 return obj8;
               }
-              obj16 = tmp3(tmp45[7]);
+              obj16 = tmp3(tmp45[8]);
             }
           } else if (1 === tmp7) {
             if (arg0 === 1) {
@@ -79,12 +80,12 @@ let obj = {
           } else if (2 === tmp7) {
             c3 = 0;
             closure_128_2 = tmp45;
-            const tmp24 = new tmp3(tmp45[9])(closure_128_2);
+            const tmp24 = new tmp3(tmp45[10])(closure_128_2);
             closure_128_1 = tmp24;
             const obj12 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE_FAILURE", code: closure_129_0, error: null };
             const obj13 = { code: closure_128_1.code, message: closure_128_1.message, status: closure_128_1.status };
             obj12.error = obj13;
-            tmp3(tmp45[7]).dispatch(obj12);
+            tmp3(tmp45[8]).dispatch(obj12);
             throw closure_128_2;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -97,10 +98,10 @@ let obj = {
           } else {
             body = value.body;
             const obj15 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE_SUCCESS", code: closure_129_0, invite: body };
-            tmp3(tmp45[7]).dispatch(obj15);
+            tmp3(tmp45[8]).dispatch(obj15);
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp45) {
           if (tmp4 === c3) {
@@ -126,7 +127,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -167,7 +168,7 @@ let obj = {
             };
             tmp2(572).dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp13) {
           c3 = tmp;
@@ -189,7 +190,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -227,7 +228,7 @@ let obj = {
             };
             tmp2(572).dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp17) {
           c3 = tmp;
@@ -250,7 +251,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -278,7 +279,7 @@ let obj = {
               const obj4 = { character_id };
               request.body = obj4;
               const obj5 = {
-                event: invite_code(tmp25[11]).NetworkActionNames.GAME_ORGANIZATION_INVITE_ACCEPT,
+                event: invite_code(tmp25[12]).NetworkActionNames.GAME_ORGANIZATION_INVITE_ACCEPT,
                 properties(ok) {
                   invite = invite.getInvite(invite_code);
                   state = undefined;
@@ -359,19 +360,19 @@ let obj = {
                     guildId = tmp4.guildId;
                   }
                   obj2.linked_guild_id = guildId;
-                  return invite_code(closure_2[6]).exact(obj2);
+                  return invite_code(closure_2[7]).exact(obj2);
                 },
               };
               request.trackedActionData = obj5;
               c4 = 2;
               c5 = 1;
-              const obj6 = { value: character_id(tmp25[10]).post(request), done: false };
+              const obj6 = { value: character_id(tmp25[11]).post(request), done: false };
               return obj6;
             }
           } else if (1 === tmp7) {
             c3 = 0;
             closure_128_2 = tmp25;
-            const tmp23 = new character_id(tmp25[9])(closure_128_2);
+            const tmp23 = new character_id(tmp25[10])(closure_128_2);
             throw tmp23;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -386,8 +387,8 @@ let obj = {
             body = closure_128_0.body;
             if (body.game_organization_join_status === constants.JOINED) {
               const obj9 = { type: "GAME_ORGANIZATION_INVITE_ACCEPT_SUCCESS", code: closure_129_0 };
-              character_id(tmp25[7]).dispatch(obj9);
-              obj = character_id(tmp25[7]);
+              character_id(tmp25[8]).dispatch(obj9);
+              obj = character_id(tmp25[8]);
             }
             c3 = 0;
             c5 = 3;

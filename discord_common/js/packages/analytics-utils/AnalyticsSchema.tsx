@@ -231,6 +231,7 @@ export const ImpressionNames = {
   SHOP_PRODUCT_DETAIL: "impression_shop_product_detail",
   SHOP_PROMO_NOTICE: "impression_shop_promo_notice",
   SNOWSGIVING: "impression_snowsgiving",
+  SOUNDBOARD_NITRO_SOUNDS_COLLECTION: "impression_soundboard_nitro_sounds_collection",
   SOUNDBOARD_POPOUT: "impression_soundboard_popout",
   STAGE_DISCOVERY: "impression_stage_discovery",
   STREAM_FEEDBACK_MODAL: "impression_stream_feedback_modal",

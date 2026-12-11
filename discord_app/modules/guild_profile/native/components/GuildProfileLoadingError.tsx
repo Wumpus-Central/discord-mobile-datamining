@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05786_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05789_LinearGradient.js";
 import useThemeDefault from "../../../../hooks/useTheme.tsx";
 import Pressables from "../../../../design/void/Pressables/native/Pressables.tsx";
 import WarningIcon from "../../../../design/components/Icon/native/redesign/generated/WarningIcon.tsx";

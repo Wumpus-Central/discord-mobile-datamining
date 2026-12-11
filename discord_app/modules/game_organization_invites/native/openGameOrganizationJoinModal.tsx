@@ -14,7 +14,7 @@ let closure_5 = async function _openGameOrganizationJoinModal(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -65,7 +65,7 @@ let closure_5 = async function _openGameOrganizationJoinModal(arg0) {
     }
   }
 };
-let closure_4 = fn(11555).GAME_ORGANIZATION_JOIN_MODAL_KEY;
+let closure_4 = fn(11567).GAME_ORGANIZATION_JOIN_MODAL_KEY;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/openGameOrganizationJoinModal.tsx");
 

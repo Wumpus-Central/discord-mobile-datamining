@@ -44,16 +44,16 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   items = [first1];
   const stateFromStores = mode(analyticsLocations[14]).useStateFromStores(items, () => first1.getCurrentUser());
   let obj2 = mode(analyticsLocations[14]);
-  let result = nativeStackNavigation(analyticsLocations[15]).canUsePremiumProfileCustomization(stateFromStores);
-  let obj3 = nativeStackNavigation(analyticsLocations[15]);
   analyticsLocations = nativeStackNavigation(analyticsLocations[12])(
-    nativeStackNavigation(analyticsLocations[16]).CUSTOM_TYPING_INDICATOR_EDITOR,
+    nativeStackNavigation(analyticsLocations[15]).CUSTOM_TYPING_INDICATOR_EDITOR,
   ).analyticsLocations;
+  const tmp8 = nativeStackNavigation(analyticsLocations[12]);
+  let result = mode(analyticsLocations[16]).canUseCustomTypingIndicator(stateFromStores);
   let tmp10 = !result;
   if (!result) {
     tmp10 = !tmp5;
   }
-  const tmp9 = nativeStackNavigation(analyticsLocations[12]);
+  let obj3 = mode(analyticsLocations[16]);
   enabled = mode(tmp3[17]).useCustomTypingIndicatorNewPresetsConfig("CustomTypingIndicatorEditScreen").enabled;
   const tmp2Result = mode(tmp3[17]);
   const tmp11 = _slicedToArray(mode(tmp3[18]).useSelectedDismissibleContent(enabled ? memo1 : closure_17), 2);
@@ -113,7 +113,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   const callback2 = noop.useCallback(() => {
     const obj2 = { initialValue: first2, presets: null, onChange: null, highlightedPresets: null, onDismiss: null };
     const obj = ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequireImpl(17486, dependencyMap.paths);
+    const tmp3 = asyncRequireImpl(17507, dependencyMap.paths);
     obj2.presets = CustomTypingIndicatorUtils.getCustomTypingIndicatorSuggestionPresets(enabled);
     obj2.onChange = onChange;
     let prop;
@@ -130,7 +130,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   }, items5);
   const callback3 = noop.useCallback(() => {
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(17487, dependencyMap.paths),
+      asyncRequireImpl(17508, dependencyMap.paths),
       "CustomTypingIndicatorAnimationPickerSheet",
       { emojis: memo, initialAnimation: first3, onChange: onChange2 },
     );
@@ -171,7 +171,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
           const obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -214,7 +214,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -419,10 +419,10 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsSections: closure_10, HelpdeskArticles: closure_11 } = Constants);
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   screen: { flex: 1 },
   container: { padding: nativeDefault.space.PX_16, rowGap: nativeDefault.space.PX_24 },
@@ -451,7 +451,7 @@ obj2.sectionHeader = { flexDirection: "row", justifyContent: "space-between", al
 let obj5 = { rowGap: nativeDefault.space.PX_8 };
 obj2.description = { marginTop: nativeDefault.space.PX_4 };
 let closure_15 = createStyles.createStyles(obj2);
-let items = [fn(5070).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_STYLING_BADGE];
+let items = [fn(5074).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_STYLING_BADGE];
 let closure_17 = [];
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/custom_typing_indicator/native/CustomTypingIndicatorEditScreen.tsx");

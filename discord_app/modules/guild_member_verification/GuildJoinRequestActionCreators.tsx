@@ -23,7 +23,7 @@ let closure_9 = async function _fetchGuildJoinRequests(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -66,7 +66,7 @@ let closure_9 = async function _fetchGuildJoinRequests(arg0) {
             closure_130_9 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -109,7 +109,7 @@ let closure_9 = async function _fetchGuildJoinRequests(arg0) {
               }
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (2 === tmp7) {
           c5 = 0;
@@ -198,7 +198,7 @@ let closure_11 = async function _removeGuildJoinRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -269,7 +269,7 @@ let closure_12 = async function _ackUserGuildJoinRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -308,7 +308,7 @@ let closure_12 = async function _ackUserGuildJoinRequest(arg0) {
         const obj10 = { type: "ACK_APPROVED_GUILD_JOIN_REQUEST", id: closure_130_1, guildId: closure_130_0 };
         closure_131_1(closure_131_2[6]).dispatch(obj10);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } else if (arg0 === 1) {
         c7 = 3;
         throw value;
@@ -351,7 +351,7 @@ let closure_13 = async function _updateGuildJoinRequest(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -381,7 +381,7 @@ let closure_13 = async function _updateGuildJoinRequest(arg0) {
           closure_133_5 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -422,8 +422,8 @@ let closure_13 = async function _updateGuildJoinRequest(arg0) {
                 obj2.title = intl.string(closure_1_0(1113).t.DxJj4e);
                 const intl2 = closure_1_0(1113).intl;
                 obj2.body = intl2.string(closure_1_0(1113).t.rSAOk9);
-                closure_1_1(5666).show(obj2);
-                const obj = closure_1_1(5666);
+                closure_1_1(5669).show(obj2);
+                const obj = closure_1_1(5669);
               }
               return Promise.reject(error);
             }),
@@ -448,7 +448,7 @@ let closure_13 = async function _updateGuildJoinRequest(arg0) {
         };
         closure_134_1(closure_134_2[6]).dispatch(obj10);
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp18) {
       c8 = tmp;
@@ -467,7 +467,7 @@ let closure_14 = async function _resetGuildJoinRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -538,7 +538,7 @@ let closure_15 = async function _fetchRequestToJoinGuilds() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -577,7 +577,7 @@ let closure_15 = async function _fetchRequestToJoinGuilds() {
         const obj7 = { type: "USER_JOIN_REQUEST_GUILDS_FETCH", guilds: closure_128_0.body };
         closure_129_1(closure_129_2[6]).dispatch(obj7);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp12) {
       c3 = tmp;
@@ -606,7 +606,7 @@ let closure_17 = async function _createOrEnterJoinRequestInterview() {
     flag = true;
   }
   closure_130_1 = flag;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_131_0(closure_131_2[7]).HTTP;
   await HTTP.post({
     url: closure_131_8.JOIN_REQUEST_INTERVIEW(closure_130_0),
@@ -621,8 +621,8 @@ let closure_17 = async function _createOrEnterJoinRequestInterview() {
   }
   return closure_130_3.id;
 };
-let closure_4 = fn(5091).createChannelRecordFromServer;
-const joinRequestFromServer = fn(5271).joinRequestFromServer;
+let closure_4 = fn(5095).createChannelRecordFromServer;
+const joinRequestFromServer = fn(5275).joinRequestFromServer;
 const Constants = fn(1071);
 ({ AbortCodes: metroImportDefault, Endpoints: closure_8 } = Constants);
 const size = fn(2);

@@ -58,15 +58,15 @@ export const UserSettingsDelay = {
 export function createEmptyEditInfo() {
   const obj = {
     protoToSave: "t",
-    timeout: "formatToPlainString",
+    timeout: "format",
     timeoutDelay: Number.MIN_SAFE_INTEGER,
     rateLimited: null,
     cleanupFuncs: [],
     errorCallbacks: [],
     loaded: false,
     loading: "color",
-    triggeredMigrations: null,
-    offlineEditDataVersion: null,
+    triggeredMigrations: true,
+    offlineEditDataVersion: true,
   };
   return obj;
 }

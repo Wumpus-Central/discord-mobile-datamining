@@ -22,7 +22,7 @@ export function validateMultiAccountTokens() {
   let id = asyncGeneratorStep(async (arg0) => {
     closure_3 = tmp3;
     const id2 = closure_0.id;
-    await "formatToPlainString";
+    await "format";
     if (1 === tmp7) {
       if (arg0 === 1) {
         c7 = 3;

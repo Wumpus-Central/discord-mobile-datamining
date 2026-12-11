@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   container: { display: "flex", flexDirection: "row", flexGrow: 1, flexShrink: 1 },
   avatar: {
@@ -41,7 +41,7 @@ export default function FamilyCenterRequestorDetails(otherUser) {
   const obj3 = {
     avatarStyle: tmp.avatar,
     user: otherUser,
-    guildId: "JSON",
+    guildId: "IconComponent",
     disablePlaceholder: null,
     avatarDecoration: otherUser.avatarDecoration,
   };

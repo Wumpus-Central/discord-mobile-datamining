@@ -19,7 +19,7 @@ let closure_8 = async function _fetchAppliedGuildBoostsForGuild() {
     flag = false;
   }
   closure_130_1 = flag;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_131_0(closure_131_2[5]).HTTP;
   const request = {
     url: closure_131_7.APPLIED_GUILD_BOOSTS_FOR_GUILD(closure_130_0),
@@ -48,7 +48,7 @@ let closure_9 = async function _fetchAppliedGuildBoostsForUser() {
     flag = false;
   }
   closure_129_0 = flag;
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_2[5]).HTTP;
   const request = {
     url: closure_130_7.USER_APPLIED_GUILD_BOOSTS,
@@ -104,7 +104,7 @@ let closure_12 = async function _fetchAppliedBoostsCooldown() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -183,7 +183,7 @@ let closure_13 = async function _applyToGuild(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -216,7 +216,7 @@ let closure_13 = async function _applyToGuild(arg0) {
           closure_131_5 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -303,7 +303,7 @@ let closure_14 = async function _unapplyFromGuild(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -357,7 +357,7 @@ let closure_14 = async function _unapplyFromGuild(arg0) {
         const obj10 = { type: "GUILD_UNAPPLY_BOOST_SUCCESS", boostId: closure_130_0 };
         closure_131_1(closure_131_2[6]).dispatch(obj10);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp33) {
       closure_4 = tmp33;

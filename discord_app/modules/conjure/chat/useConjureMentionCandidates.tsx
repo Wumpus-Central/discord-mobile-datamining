@@ -33,10 +33,10 @@ export default function useConjureMentionCandidates(arg0, str) {
     items1,
   );
   let obj = require("initialize");
-  const conjureProjectPeople = require("useConjureProjectCreator").useConjureProjectPeople(stateFromStores);
+  const conjureProjectPeople = require("useConjureProjectPeople").useConjureProjectPeople(stateFromStores);
   creator = conjureProjectPeople.creator;
   const collaborators = conjureProjectPeople.collaborators;
-  let obj2 = require("useConjureProjectCreator");
+  let obj2 = require("useConjureProjectPeople");
   let items2 = [stateFromStores1];
   stateFromStores1 = require("initialize").useStateFromStores(items2, () => stateFromStores1.getId());
   let guild_id;

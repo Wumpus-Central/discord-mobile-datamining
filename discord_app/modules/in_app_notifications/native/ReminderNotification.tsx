@@ -35,15 +35,15 @@ function NotificationBody(channel) {
   const items1 = [ChannelStore];
   const stateFromStores1 = channel(504).useStateFromStores(items1, () => ChannelStore.getChannel(channel.parent_id));
   const obj2 = channel(504);
-  const hasPreviewableMedia = channel(10911).useHasPreviewableMedia(message);
+  const hasPreviewableMedia = channel(10922).useHasPreviewableMedia(message);
   const tmp6 = channel.type === channel(1092).ChannelTypes.DM;
   let num = 1;
   if (tmp6) {
     num = closure_8;
   }
-  obj3 = channel(10911);
+  obj3 = channel(10922);
   let tmp10 = null;
-  const messagePreviewTextVariant = channel(10911).getMessagePreviewTextVariant();
+  const messagePreviewTextVariant = channel(10922).getMessagePreviewTextVariant();
   if (!tmp6) {
     const obj4 = { channel, parentChannel: stateFromStores1, guild: stateFromStores, author: null };
     tmp10 = closure_10(MessageNotificationHeaderDefault, obj4);
@@ -55,12 +55,12 @@ function NotificationBody(channel) {
         channel,
         message,
         color: "text-default",
-        layout: tmp(9096).ChannelListLayoutTypes.COZY,
+        layout: tmp(9107).ChannelListLayoutTypes.COZY,
         variant: messagePreviewTextVariant,
         muted: false,
         lineClamp: num,
       };
-      let tmp14 = closure_10(tmp(10931).ChannelRowPreview, obj5);
+      let tmp14 = closure_10(tmp(10942).ChannelRowPreview, obj5);
     }
     const obj6 = { children: null };
     items2[1] = tmp14;
@@ -69,10 +69,10 @@ function NotificationBody(channel) {
   }
   tmp14 = closure_10(MessagePreviewTextDefault, { message, lineClamp: num, showMessageAuthor: true, maxHeight });
   const obj7 = { message, lineClamp: num, showMessageAuthor: true, maxHeight };
-  const tmpResult = channel(10911);
+  const tmpResult = channel(10922);
 }
 const View = fn(17).View;
-const InAppNotificationConstants = fn(10912);
+const InAppNotificationConstants = fn(10923);
 ({
   IN_APP_NOTIFICATION_MAX_HEIGHT: metroImportDefault,
   NOTIFICATION_PREVIEW_LINE_CLAMP: closure_8,
@@ -81,7 +81,7 @@ const InAppNotificationConstants = fn(10912);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_13 = createStyles.createStyles({
   cutoutIconContainer: { position: "absolute", right: 0, bottom: 0 },
   avatarContainer: { position: "relative" },
@@ -117,7 +117,7 @@ export default noop.memo(function ReminderNotification(notification) {
   }, []);
   let obj = { user: notification.author, guildId: channel.guild_id };
   const tmp2 = closure_10(NotificationAvatar, { user: notification.author, guildId: channel.guild_id });
-  handleDismissNotification = notification(10957).useInAppNotificationContext().handleDismissNotification;
+  handleDismissNotification = notification(10968).useInAppNotificationContext().handleDismissNotification;
   items = [handleDismissNotification, notification];
   const callback = noop.useCallback(() => {
     handleDismissNotification("click");
@@ -130,8 +130,8 @@ export default noop.memo(function ReminderNotification(notification) {
       notification_type: "IN_APP",
     });
   }, items);
-  let obj2 = notification(10957);
-  return closure_10(notification(10967).NotificationPressable, {
+  let obj2 = notification(10968);
+  return closure_10(notification(10978).NotificationPressable, {
     icon: tmp2,
     header: memo,
     onPress: callback,

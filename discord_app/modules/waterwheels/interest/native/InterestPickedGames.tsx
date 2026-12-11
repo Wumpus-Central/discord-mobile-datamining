@@ -1,6 +1,6 @@
 // discord_app/modules/waterwheels/interest/native/InterestPickedGames.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef2687 from "../../Waterwheels.messages.js";
+import _modDef2689 from "../../Waterwheels.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import useGameRecordsDefault from "../../../games/hooks/useGameRecords.tsx";
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
 const PX_24 = nativeDefault.space.PX_24;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   container: { alignItems: "center", paddingVertical: nativeDefault.space.PX_8 },
   icon: null,
@@ -45,7 +45,7 @@ export default function InterestPickedGames(gameIds) {
     let obj3 = { games: null };
     const mapped = arr.map((name) => name.name);
     obj3.games = mapped.join(", ");
-    obj2["aria-label"] = intl.formatToPlainString(_modDef2687.z5uqej, obj3);
+    obj2["aria-label"] = intl.formatToPlainString(_modDef2689.z5uqej, obj3);
     obj2.shape = require("ClipView").CutoutShape.RoundedRect;
     obj2.size = PX_24;
     obj2.gap = nativeDefault.space.PX_4 / 2;

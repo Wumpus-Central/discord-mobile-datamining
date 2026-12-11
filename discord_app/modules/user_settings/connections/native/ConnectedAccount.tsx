@@ -3,7 +3,7 @@ import nativeDefault from "../../../../../discord_common/js/packages/tokens/nati
 import util from "../../../../intl/index.native.tsx";
 import native2 from "../../../../design/void/native.tsx";
 import AvatarUtils from "../../../../utils/AvatarUtils.tsx";
-import _modDef3729 from "../../../application_account_linking/ApplicationAccountLinking.messages.js";
+import _modDef3731 from "../../../application_account_linking/ApplicationAccountLinking.messages.js";
 import shared from "../../../../design/shared.tsx";
 import AlertActionCreatorsDefault from "../../../../actions/AlertActionCreators.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -34,8 +34,8 @@ require = fn;
 function Integration(integration) {
   integration = integration.integration;
   importDefault = undefined;
-  legacyClassComponentStyles = integration(5238).useLegacyClassComponentStyles(legacyClassComponentStyles);
-  const obj = integration(5238);
+  legacyClassComponentStyles = integration(5242).useLegacyClassComponentStyles(legacyClassComponentStyles);
+  const obj = integration(5242);
   [tmp5, c1] = noop.useState();
   const tmp4 = _slicedToArray(noop.useState(), 2);
   items = [ConnectedAccountsStore];
@@ -61,19 +61,19 @@ function Integration(integration) {
       };
       const intl2 = tmp(1113).intl;
       obj4.children = intl2.string(tmp(1113).t.fEptJP);
-      tmp12 = closure_15(tmp(5759).Text, obj4);
+      tmp12 = closure_15(tmp(5762).Text, obj4);
     }
     const obj5 = { style: legacyClassComponentStyles.integrationContainer, children: null };
     const obj6 = { style: legacyClassComponentStyles.integrationContainerInternal, children: null };
     const obj7 = {
       guild: integration.guild,
-      size: tmp(6702).GuildIconSizes.SMALL,
+      size: tmp(6707).GuildIconSizes.SMALL,
       style: legacyClassComponentStyles.integrationGuildIcon,
     };
     const items4 = [closure_15(GuildIconDefault, obj7), ,];
     const obj8 = { style: legacyClassComponentStyles.integrationTextRowContainer, children: null };
     const obj9 = { lineClamp: 1, variant: "body-sm/medium", children: integration.guild.name };
-    const items5 = [closure_15(tmp(5759).Text, obj9)];
+    const items5 = [closure_15(tmp(5762).Text, obj9)];
     value = PlatformsDefault.get(integration.type);
     let platformUserUrl;
     if (value != null) {
@@ -83,7 +83,7 @@ function Integration(integration) {
       }
     }
     const obj10 = { lineClamp: 1, variant: "body-xs/medium", color: "text-muted", children: platformUserUrl };
-    items5[1] = closure_15(tmp(5759).Text, obj10);
+    items5[1] = closure_15(tmp(5762).Text, obj10);
     obj8.children = items5;
     items4[1] = closure_16(View, obj8);
     items4[2] = tmp7;
@@ -114,7 +114,7 @@ function Integration(integration) {
       stringResult = string(RXvQQu.XpeFYr);
     }
     obj13.text = stringResult;
-    obj13 = closure_15(tmp(5773).Button, obj13);
+    obj13 = closure_15(tmp(5776).Button, obj13);
     obj11.children = obj13;
     closure_15(View, obj11);
   }
@@ -146,10 +146,10 @@ const Constants = fn(1071);
   HelpdeskArticles: map1,
   Fonts,
 } = Constants);
-const MetadataFields = fn(7686).MetadataFields;
+const MetadataFields = fn(7691).MetadataFields;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   platformIcon: { width: 36, height: 36 },
   connectedApplicationIdentityIcon: null,
@@ -604,46 +604,46 @@ prototype["renderMetadata"] = function renderMetadata() {
       metadata = {};
     }
     let stringResult = dependencyMap;
-    const createdAtDate = account(7685).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], tmp2);
+    const createdAtDate = account(7690).getCreatedAtDate(metadata[MetadataFields.CREATED_AT], tmp2);
     const type = account.type;
     if (constants2.REDDIT === type) {
-      let redditMetadataItems = tmp3(11950).generateRedditMetadataItems(metadata);
-      const tmp3Result = tmp3(11950);
+      let redditMetadataItems = tmp3(11963).generateRedditMetadataItems(metadata);
+      const tmp3Result = tmp3(11963);
     } else if (constants2.STEAM === type) {
-      redditMetadataItems = tmp3(11950).generateSteamMetadataItems(metadata);
-      const tmp3Result7 = tmp3(11950);
+      redditMetadataItems = tmp3(11963).generateSteamMetadataItems(metadata);
+      const tmp3Result7 = tmp3(11963);
     } else if (constants2.LETTERBOXD === type) {
-      redditMetadataItems = tmp3(11950).generateLetterboxdMetadataItems(metadata);
-      const tmp3Result8 = tmp3(11950);
+      redditMetadataItems = tmp3(11963).generateLetterboxdMetadataItems(metadata);
+      const tmp3Result8 = tmp3(11963);
     } else {
       if (constants2.BLUESKY !== type) {
         if (constants2.TWITTER !== type) {
           if (constants2.MASTODON !== type) {
             if (constants2.EBAY === type) {
-              redditMetadataItems = tmp3(11950).generateEbayMetadataItems(metadata);
-              const tmp3Result9 = tmp3(11950);
+              redditMetadataItems = tmp3(11963).generateEbayMetadataItems(metadata);
+              const tmp3Result9 = tmp3(11963);
             } else if (constants2.PAYPAL === type) {
-              redditMetadataItems = tmp3(11950).generatePaypalMetadataItems(metadata);
-              const tmp3Result10 = tmp3(11950);
+              redditMetadataItems = tmp3(11963).generatePaypalMetadataItems(metadata);
+              const tmp3Result10 = tmp3(11963);
             } else {
               redditMetadataItems = [];
               if (constants2.TIKTOK === type) {
-                redditMetadataItems = tmp3(11950).generateTikTokMetadataItems(metadata);
-                const tmp3Result11 = tmp3(11950);
+                redditMetadataItems = tmp3(11963).generateTikTokMetadataItems(metadata);
+                const tmp3Result11 = tmp3(11963);
               }
             }
           }
         }
       }
-      redditMetadataItems = tmp3(11950).generateTwitterMetadataItems(metadata);
-      const tmp3Result12 = tmp3(11950);
+      redditMetadataItems = tmp3(11963).generateTwitterMetadataItems(metadata);
+      const tmp3Result12 = tmp3(11963);
     }
     if (null !== createdAtDate) {
       let obj = { variant: "body-xs/normal", color: "interactive-text-default", children: null };
       const intl = tmp3(1113).intl;
       const obj3 = { date: createdAtDate };
       obj.children = intl.format(tmp3(1113).t["9rfonh"], obj3);
-      redditMetadataItems.push(closure_15(tmp3(5759).Text, obj, MetadataFields.CREATED_AT));
+      redditMetadataItems.push(closure_15(tmp3(5762).Text, obj, MetadataFields.CREATED_AT));
     }
     let intl2 = self.state.metadataRefreshing || self.state.metadataAlreadyRefreshed;
     function handleRefresh() {
@@ -655,7 +655,7 @@ prototype["renderMetadata"] = function renderMetadata() {
       });
     }
     if (0 === redditMetadataItems.length) {
-      value = self(7472).get(account.type);
+      value = self(7477).get(account.type);
       let hasMetadata;
       if (value != null) {
         hasMetadata = value.hasMetadata;
@@ -675,11 +675,11 @@ prototype["renderMetadata"] = function renderMetadata() {
         const obj6 = { variant: "body-xs/normal", children: null };
         const intl5 = tmp3(1113).intl;
         obj6.children = intl5.string(tmp3(1113).t.eH16Gn);
-        items1[1] = closure_15(tmp3(5759).Text, obj6);
+        items1[1] = closure_15(tmp3(5762).Text, obj6);
         const obj7 = { style: tmp.rowDivider };
         items1[2] = closure_15(View, obj7);
         let obj8 = { style: tmp.addDetailsButton, children: null };
-        let string = tmp3(5773).Button;
+        let string = tmp3(5776).Button;
         const intl6 = tmp3(1113).intl;
         const string2 = intl6.string;
         let Button = tmp3(1113).t;
@@ -692,14 +692,14 @@ prototype["renderMetadata"] = function renderMetadata() {
         obj8.children = closure_15(string, obj9);
         items1[3] = closure_15(View, obj8);
         const obj10 = { style: tmp.learnMoreButton, children: null };
-        Button = tmp3(5773).Button;
+        Button = tmp3(5776).Button;
         const obj11 = { text: null, variant: "secondary", size: "sm", onPress: null };
         intl2 = tmp3(1113).intl;
         string = intl2.string;
         stringResult = string(tmp3(1113).t["8O0mlf"]);
         obj11.text = stringResult;
         obj11.onPress = function onPress() {
-          const obj = self(5947);
+          const obj = self(5950);
           return obj.openURL(self(2195).getArticleURL(constants.CONNECTION_DETAILS));
         };
         tmp = closure_15(Button, obj11);
@@ -709,12 +709,12 @@ prototype["renderMetadata"] = function renderMetadata() {
         obj4.children = items1;
         closure_16(View, obj4);
       }
-      const obj15 = self(7472);
+      const obj15 = self(7477);
     } else {
       if (self.state.metadataAlreadyRefreshed) {
-        let tmp20Result = closure_15(tmp3(8807).CheckmarkLargeBoldIcon, { size: "sm" });
+        let tmp20Result = closure_15(tmp3(8818).CheckmarkLargeBoldIcon, { size: "sm" });
       } else {
-        tmp20Result = closure_15(tmp3(13893).RefreshIcon, { size: "sm" });
+        tmp20Result = closure_15(tmp3(13910).RefreshIcon, { size: "sm" });
       }
       const obj12 = {
         size: "sm",
@@ -731,12 +731,12 @@ prototype["renderMetadata"] = function renderMetadata() {
       const obj13 = { style: tmp.metadataContainer, children: null };
       const obj14 = { style: tmp.metadataItemsContainer, children: redditMetadataItems };
       const items2 = [closure_15(View, obj14)];
-      const obj16 = { style: tmp.refreshButtonContainer, children: closure_15(tmp3(8095).IconButton, obj12) };
+      const obj16 = { style: tmp.refreshButtonContainer, children: closure_15(tmp3(8100).IconButton, obj12) };
       items2[1] = closure_15(View, obj16);
       obj13.children = items2;
       return closure_16(View, obj13);
     }
-    const obj2 = account(7685);
+    const obj2 = account(7690);
   }
 };
 prototype["renderFriendSyncCheckRow"] = function renderFriendSyncCheckRow() {
@@ -802,7 +802,7 @@ prototype["render"] = function render() {
   if (null != value.migrationData) {
     const intl = util.intl;
     const obj2 = { platformName: value.name };
-    let name = intl.format(_modDef3729.Glhokn, obj2);
+    let name = intl.format(_modDef3731.Glhokn, obj2);
   } else {
     name = value.name;
   }
@@ -869,7 +869,7 @@ prototype["render"] = function render() {
   const obj11 = { variant: "body-sm/normal", color: "text-subtle", children: account.name };
   const renderMetadataResult = self.renderMetadata();
 };
-ConnectedAccount.contextType = fn(5298).ThemeContext;
+ConnectedAccount.contextType = fn(5302).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/connections/native/ConnectedAccount.tsx");
 

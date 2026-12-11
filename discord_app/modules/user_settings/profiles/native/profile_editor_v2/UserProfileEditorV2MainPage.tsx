@@ -102,7 +102,7 @@ function MainProfileFields(arg0) {
   obj3.value = str;
   obj3.onFocus = onFocus;
   obj3.onChange = function onChange(globalName) {
-    return closure_0(8704).setPendingChanges({ globalName });
+    return closure_0(8715).setPendingChanges({ globalName });
   };
   obj3.placeholder = user.toString();
   obj3.maxLength = maxLength;
@@ -143,7 +143,7 @@ function MainProfileFields(arg0) {
   obj4.value = str2;
   obj4.onFocus = onFocus;
   obj4.onChange = function onChange(pronouns) {
-    return closure_0(8704).setPendingChanges({ pronouns });
+    return closure_0(8715).setPendingChanges({ pronouns });
   };
   const intl3 = tmp2(1113).intl;
   obj4.placeholder = intl3.string(require("util").t["76Aqhl"]);
@@ -209,7 +209,7 @@ function MainProfileFields(arg0) {
   obj6.value = str3;
   obj6.onFocus = onFocus;
   obj6.onChange = function onChange(bio) {
-    return closure_0(8704).setPendingChanges({ bio });
+    return closure_0(8715).setPendingChanges({ bio });
   };
   obj6.maxLength = bioMaxLength;
   obj6.disabled = disabled;
@@ -222,8 +222,8 @@ function GuildProfileFields(user) {
   ({ guild, displayProfile, pendingChanges, errors, disabled } = user);
   const id = guild.id;
   const tmp = closure_17();
-  const bioMaxLength = user(8702).useBioMaxLength({ location: "profile_editor_text_fields" });
-  const obj = user(8702);
+  const bioMaxLength = user(8713).useBioMaxLength({ location: "profile_editor_text_fields" });
+  const obj = user(8713);
   ({ onFocus, nameRef, pronounsRef, bioRef } = useKeyboardAvoidingTextFields(user.scrollViewRef));
   const tmp5 = useKeyboardAvoidingTextFields(user.scrollViewRef);
   items = [GuildMemberStore];
@@ -244,8 +244,8 @@ function GuildProfileFields(user) {
     UserProfileStore.getGuildMemberProfile(user.id, id),
   );
   const obj3 = user(504);
-  const canEditNickname = user(15403).useGuildActionSheetPermissions(guild).canEditNickname;
-  const obj4 = user(15403);
+  const canEditNickname = user(15418).useGuildActionSheetPermissions(guild).canEditNickname;
+  const obj4 = user(15418);
   const obj6 = { style: tmp.fields, children: null };
   const result = id(2180).canUsePremiumGuildMemberProfile(user);
   const obj7 = {
@@ -277,8 +277,8 @@ function GuildProfileFields(user) {
   obj7.onChange = function onChange(nickname) {
     return UserProfileSettingsActionCreators.setPendingChanges({ guildId: id, nickname });
   };
-  const tmp13 = id(16581);
-  obj7.placeholder = id(5293).getName(user);
+  const tmp13 = id(16603);
+  obj7.placeholder = id(5297).getName(user);
   obj7.maxLength = maxLength;
   let tmp15 = !canEditNickname;
   if (canEditNickname) {
@@ -300,7 +300,7 @@ function GuildProfileFields(user) {
     autoCorrect: false,
     disabled: null,
   };
-  const tmp8Result = id(5293);
+  const tmp8Result = id(5297);
   const intl2 = tmp2(1113).intl;
   obj8.label = intl2.string(user(1113).t["+T3RI/"]);
   const pronouns = errors.pronouns;
@@ -337,7 +337,7 @@ function GuildProfileFields(user) {
   obj8.placeholder = str2;
   obj8.maxLength = maxLength2;
   obj8.disabled = disabled;
-  items2[1] = closure_15(id(16581), obj8);
+  items2[1] = closure_15(id(16603), obj8);
   let tmp12Result = null;
   if (result) {
     const obj9 = {
@@ -389,8 +389,8 @@ function GuildProfileFields(user) {
     obj9.placeholder = str4;
     obj9.maxLength = bioMaxLength;
     obj9.disabled = disabled;
-    tmp12Result = closure_15(tmp8(16581), obj9);
-    const tmp8Result4 = tmp8(16581);
+    tmp12Result = closure_15(tmp8(16603), obj9);
+    const tmp8Result4 = tmp8(16603);
   }
   items2[2] = tmp12Result;
   obj6.children = items2;
@@ -404,7 +404,7 @@ const Constants = fn(1071);
 ({ DISPLAY_NAME_MAX_LENGTH: map1, PRONOUNS_MAX_LENGTH: closure_14 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { fields: { rowGap: nativeDefault.space.PX_24 } };
 let closure_17 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -456,7 +456,7 @@ export default function UserProfileEditorV2MainPage(arg0) {
     items6,
   );
   const obj4 = require("initialize");
-  stateFromStores1(8793);
+  stateFromStores1(8804);
   if (stateFromStores != null) {
     const id = stateFromStores.id;
   }
@@ -487,5 +487,5 @@ export default function UserProfileEditorV2MainPage(arg0) {
     }
     return tmp14;
   }
-  tmp6 = stateFromStores1(16593)(stateFromStores1);
+  tmp6 = stateFromStores1(16615)(stateFromStores1);
 }

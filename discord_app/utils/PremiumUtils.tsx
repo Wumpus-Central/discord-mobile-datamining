@@ -7,8 +7,8 @@ import util from "../intl/index.native.tsx";
 import PremiumTypeUtils from "PremiumTypeUtils.tsx";
 import _modDef2175 from "../../_runtime/metro/02175__.js";
 import PremiumSubscription from "../modules/premium/PremiumSubscription.tsx";
-import _modDef2943 from "../modules/premium/gifting/PremiumGifting.messages.js";
-import _modDef3793 from "../modules/premium/premium_group/PremiumGroup.messages.js";
+import _modDef2945 from "../modules/premium/gifting/PremiumGifting.messages.js";
+import _modDef3795 from "../modules/premium/premium_group/PremiumGroup.messages.js";
 import BillingUtils from "BillingUtils.tsx";
 import DateUtils from "DateUtils.tsx";
 import openURLDefault from "../lib/openURL.tsx";
@@ -235,7 +235,7 @@ function getItemPlansTotalServerPrice(items, currency, id) {
     premiumType = dependencyMap2[baseSubscriptionItemForSubscriptionItems.planId].premiumType;
   }
   const tmpResult = PremiumTypeUtils;
-  const isPremiumAtLeastResult = PremiumTypeUtils.isPremiumAtLeast(premiumType, constants2.TIER_0);
+  const isPremiumAtLeastResult = PremiumTypeUtils.isPremiumAtLeast(premiumType, constants.TIER_0);
   const tmpResult2 = PremiumTypeUtils;
   const iter = items[Symbol.iterator]();
   const nextResult = iter.next();
@@ -289,7 +289,7 @@ function getIntervalString(interval, arg1, arg2) {
   }
   let TIER_2 = arg5;
   if (arg5 === undefined) {
-    TIER_2 = constants2.TIER_2;
+    TIER_2 = constants.TIER_2;
   }
   if (!arg1) {
     if (!arg2) {
@@ -319,7 +319,7 @@ function getIntervalString(interval, arg1, arg2) {
       const formatToPlainString = intl9.formatToPlainString;
       if (flag) {
         const obj2 = { intervalCount: num };
-        let formatToPlainStringResult1 = formatToPlainString(_modDef2943.G1Q40N, obj2);
+        let formatToPlainStringResult1 = formatToPlainString(_modDef2945.G1Q40N, obj2);
       } else {
         const obj3 = { intervalCount: num };
         formatToPlainStringResult1 = formatToPlainString(util.t["0UlZnH"], obj3);
@@ -327,7 +327,7 @@ function getIntervalString(interval, arg1, arg2) {
       return formatToPlainStringResult1;
     } else {
       const intl10 = util.intl;
-      if (TIER_2 === constants2.TIER_0) {
+      if (TIER_2 === constants.TIER_0) {
         let poEovT2 = util.t.NPKsLz;
       } else {
         poEovT2 = util.t.poEovT;
@@ -344,7 +344,7 @@ function getIntervalString(interval, arg1, arg2) {
     }
   } else if (tmp16.YEAR === interval) {
     const intl4 = util.intl;
-    if (TIER_2 === constants2.TIER_0) {
+    if (TIER_2 === constants.TIER_0) {
       let poEovT = util.t.NPKsLz;
     } else {
       poEovT = util.t.poEovT;
@@ -470,7 +470,7 @@ function getDisplayName(planId, arg1, arg2) {
       let stringResult = intl10.string(util.t.SmVbHc);
     } else {
       const obj5 = { premiumGroupProductName: closure_46() };
-      stringResult = intl10.formatToPlainString(_modDef3793["8bPDtb"], obj5);
+      stringResult = intl10.formatToPlainString(_modDef3795["8bPDtb"], obj5);
     }
     return stringResult;
   } else if (SubscriptionPlans.PREMIUM_YEAR_TIER_2 === planId) {
@@ -1799,7 +1799,7 @@ function getBillingReviewSubheader(arg0, id, arg2) {
   } else if (SubscriptionPlans.PREMIUM_GROUP_MONTH === id) {
     const intl4 = util.intl;
     const obj2 = { premiumGroupProductName: closure_46() };
-    return intl4.formatToPlainString(_modDef3793.LwdrNi, obj2);
+    return intl4.formatToPlainString(_modDef3795.LwdrNi, obj2);
   } else if (SubscriptionPlans.PREMIUM_YEAR_TIER_2 === id) {
     const intl3 = util.intl;
     const string = intl3.string;
@@ -2316,7 +2316,7 @@ const frozen = Object.freeze({
     return skuId === regex.TIER_0 || skuId === regex.TIER_1 || skuId === regex.TIER_2;
   },
   getIntervalMonths,
-  getUserMaxFileSize: fn(9978).getUserMaxFileSize,
+  getUserMaxFileSize: fn(9989).getUserMaxFileSize,
   getSkuIdForPlan(planId) {
     if (null == dependencyMap2[planId]) {
       const _Error = Error;
@@ -2331,18 +2331,18 @@ const frozen = Object.freeze({
     }
   },
   getSkuIdForPremiumType(premiumType) {
-    if (constants2.TIER_0 === premiumType) {
+    if (constants.TIER_0 === premiumType) {
       return regex.TIER_0;
-    } else if (constants2.TIER_1 === premiumType) {
+    } else if (constants.TIER_1 === premiumType) {
       return regex.TIER_1;
-    } else if (constants2.TIER_2 === premiumType) {
+    } else if (constants.TIER_2 === premiumType) {
       return regex.TIER_2;
     }
   },
   getNumIncludedPremiumGuildSubscriptionSlots(planId) {
     if (null != dependencyMap2[planId]) {
       let num = 0;
-      if (tmp.premiumType === constants2.TIER_2) {
+      if (tmp.premiumType === constants.TIER_2) {
         num = closure_1_28;
       }
       return num;
@@ -2431,35 +2431,35 @@ const frozen = Object.freeze({
   calculateYearlyPlanMonthlyRateAmount,
   getDaysSincePremium,
   getDaysRemainingUntilSubscriptionCurrentPeriodEnds,
-  canUseAnimatedEmojis: fn(10109).canUseAnimatedEmojis,
-  canUseEmojisEverywhere: fn(10109).canUseEmojisEverywhere,
-  canUseSoundboardEverywhere: fn(10109).canUseSoundboardEverywhere,
-  canUseCustomCallSounds: fn(10109).canUseCustomCallSounds,
-  canUploadLargeFiles: fn(10109).canUploadLargeFiles,
-  canUseBadges: fn(10109).canUseBadges,
-  canUseHighVideoUploadQuality: fn(10109).canUseHighVideoUploadQuality,
-  canEditDiscriminator: fn(10109).canEditDiscriminator,
-  hasBoostDiscount: fn(10109).hasBoostDiscount,
-  canUseAnimatedAvatar: fn(10109).canUseAnimatedAvatar,
-  canInstallPremiumApplications: fn(10109).canInstallPremiumApplications,
-  canUseIncreasedMessageLength: fn(10109).canUseIncreasedMessageLength,
-  canUseIncreasedGuildCap: fn(10109).canUseIncreasedGuildCap,
-  canRedeemPremiumPerks: fn(10109).canRedeemPremiumPerks,
-  canUsePremiumProfileCustomization: fn(10109).canUsePremiumProfileCustomization,
-  canUsePremiumAppIcons: fn(10109).canUsePremiumAppIcons,
-  canUsePremiumGuildMemberProfile: fn(10109).canUsePremiumGuildMemberProfile,
-  canUseClientThemes: fn(10109).canUseClientThemes,
-  canStreamQuality: fn(10109).canStreamQuality,
-  canUseQuestOrbMultiplier: fn(10109).canUseQuestOrbMultiplier,
-  hasFreeBoosts: fn(10109).hasFreeBoosts,
-  canUseCustomStickersEverywhere: fn(10109).canUseCustomStickersEverywhere,
-  canUseCustomBackgrounds: fn(10109).canUseCustomBackgrounds,
-  canUseCollectibles: fn(10109).canUseCollectibles,
-  canUseMonthlyOrbs: fn(10109).canUseMonthlyOrbs,
-  canUseShopDiscounts: fn(10109).canUseShopDiscounts,
-  canUseMoreQuestOrbs: fn(10109).canUseMoreQuestOrbs,
+  canUseAnimatedEmojis: fn(12164).canUseAnimatedEmojis,
+  canUseEmojisEverywhere: fn(12164).canUseEmojisEverywhere,
+  canUseSoundboardEverywhere: fn(12164).canUseSoundboardEverywhere,
+  canUseCustomCallSounds: fn(12164).canUseCustomCallSounds,
+  canUploadLargeFiles: fn(12164).canUploadLargeFiles,
+  canUseBadges: fn(12164).canUseBadges,
+  canUseHighVideoUploadQuality: fn(12164).canUseHighVideoUploadQuality,
+  canEditDiscriminator: fn(12164).canEditDiscriminator,
+  hasBoostDiscount: fn(12164).hasBoostDiscount,
+  canUseAnimatedAvatar: fn(12164).canUseAnimatedAvatar,
+  canInstallPremiumApplications: fn(12164).canInstallPremiumApplications,
+  canUseIncreasedMessageLength: fn(12164).canUseIncreasedMessageLength,
+  canUseIncreasedGuildCap: fn(12164).canUseIncreasedGuildCap,
+  canRedeemPremiumPerks: fn(12164).canRedeemPremiumPerks,
+  canUsePremiumProfileCustomization: fn(12164).canUsePremiumProfileCustomization,
+  canUsePremiumAppIcons: fn(12164).canUsePremiumAppIcons,
+  canUsePremiumGuildMemberProfile: fn(12164).canUsePremiumGuildMemberProfile,
+  canUseClientThemes: fn(12164).canUseClientThemes,
+  canStreamQuality: fn(12164).canStreamQuality,
+  canUseQuestOrbMultiplier: fn(12164).canUseQuestOrbMultiplier,
+  hasFreeBoosts: fn(12164).hasFreeBoosts,
+  canUseCustomStickersEverywhere: fn(12164).canUseCustomStickersEverywhere,
+  canUseCustomBackgrounds: fn(12164).canUseCustomBackgrounds,
+  canUseCollectibles: fn(12164).canUseCollectibles,
+  canUseMonthlyOrbs: fn(12164).canUseMonthlyOrbs,
+  canUseShopDiscounts: fn(12164).canUseShopDiscounts,
+  canUseMoreQuestOrbs: fn(12164).canUseMoreQuestOrbs,
   formatPriceString,
-  StreamQuality: fn(10109).StreamQuality,
+  StreamQuality: fn(12164).StreamQuality,
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/PremiumUtils.tsx");
@@ -2701,21 +2701,21 @@ export function getPremiumTypeDisplayName(TIER_0, arg1) {
   if (arg1 === undefined) {
     flag = false;
   }
-  if (constants2.TIER_0 === TIER_0) {
+  if (constants.TIER_0 === TIER_0) {
     let str2 = "Basic";
     if (!flag) {
       const intl3 = util.intl;
       str2 = intl3.string(util.t["t9uG/o"]);
     }
     return str2;
-  } else if (constants2.TIER_1 === TIER_0) {
+  } else if (constants.TIER_1 === TIER_0) {
     let str = "Classic";
     if (!flag) {
       const intl2 = util.intl;
       str = intl2.string(util.t.FSOz78);
     }
     return str;
-  } else if (constants2.TIER_2 === TIER_0) {
+  } else if (constants.TIER_2 === TIER_0) {
     const intl = util.intl;
     return intl.string(util.t.lG6a5x);
   }
@@ -2828,21 +2828,21 @@ export function getPlanIdForPremiumType(premiumType, planInterval) {
   items = [,];
   ({ MONTH: arr[0], YEAR: arr[1] } = constants7);
   if (set.has(planInterval)) {
-    if (constants2.TIER_0 === premiumType) {
+    if (constants.TIER_0 === premiumType) {
       if (planInterval === constants7.MONTH) {
         let PREMIUM_YEAR_TIER_0 = SubscriptionPlans.PREMIUM_MONTH_TIER_0;
       } else {
         PREMIUM_YEAR_TIER_0 = SubscriptionPlans.PREMIUM_YEAR_TIER_0;
       }
       return PREMIUM_YEAR_TIER_0;
-    } else if (constants2.TIER_1 === premiumType) {
+    } else if (constants.TIER_1 === premiumType) {
       if (planInterval === constants7.MONTH) {
         let PREMIUM_YEAR_TIER_1 = SubscriptionPlans.PREMIUM_MONTH_TIER_1;
       } else {
         PREMIUM_YEAR_TIER_1 = SubscriptionPlans.PREMIUM_YEAR_TIER_1;
       }
       return PREMIUM_YEAR_TIER_1;
-    } else if (constants2.TIER_2 === premiumType) {
+    } else if (constants.TIER_2 === premiumType) {
       if (planInterval === constants7.MONTH) {
         let PREMIUM_YEAR_TIER_2 = SubscriptionPlans.PREMIUM_MONTH_TIER_2;
       } else {
@@ -3432,16 +3432,16 @@ export function formatSubscriptionPlanRate(interval_count) {
 export { castPremiumSubscriptionAsSkuId };
 export function getPremiumTypeFromPlanId(arg0) {
   if (SubscriptionPlans.PREMIUM_MONTH_TIER_0 === arg0) {
-    const obj2 = { premiumType: constants2.TIER_0, planInterval: constants7.MONTH };
+    const obj2 = { premiumType: constants.TIER_0, planInterval: constants7.MONTH };
     return obj2;
   } else if (SubscriptionPlans.PREMIUM_YEAR_TIER_0 === arg0) {
-    const obj3 = { premiumType: constants2.TIER_0, planInterval: constants7.YEAR };
+    const obj3 = { premiumType: constants.TIER_0, planInterval: constants7.YEAR };
     return obj3;
   } else {
     if (SubscriptionPlans.PREMIUM_MONTH_TIER_2 !== arg0) {
       if (SubscriptionPlans.PREMIUM_GROUP_MONTH !== arg0) {
         if (SubscriptionPlans.PREMIUM_YEAR_TIER_2 === arg0) {
-          obj = { premiumType: constants2.TIER_2, planInterval: constants7.YEAR };
+          obj = { premiumType: constants.TIER_2, planInterval: constants7.YEAR };
           return obj;
         } else {
           const _Error = Error;
@@ -3451,7 +3451,7 @@ export function getPremiumTypeFromPlanId(arg0) {
         }
       }
     }
-    const obj4 = { premiumType: constants2.TIER_2, planInterval: constants7.MONTH };
+    const obj4 = { premiumType: constants.TIER_2, planInterval: constants7.MONTH };
     return obj4;
   }
 }
@@ -3462,12 +3462,12 @@ export const isPremiumAtLeast = fn(2114).isPremiumAtLeast;
 export const isPremiumAtMost = fn(2114).isPremiumAtMost;
 export const isPremium = fn(2114).isPremium;
 export const isPremiumExactly = fn(2114).isPremiumExactly;
-export const getMaxFileSizeForPremiumType = fn(10109).getMaxFileSizeForPremiumType;
-export const StreamQuality = fn(10109).StreamQuality;
+export const getMaxFileSizeForPremiumType = fn(12164).getMaxFileSizeForPremiumType;
+export const StreamQuality = fn(12164).StreamQuality;
 export function useHasTier2Premium() {
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());
-  return PremiumTypeUtils.isPremiumExactly(stateFromStores, constants2.TIER_2);
+  return PremiumTypeUtils.isPremiumExactly(stateFromStores, constants.TIER_2);
 }
 export function getOfferNoticeThreshold(trialId) {
   let tmp2 = null != trialId;

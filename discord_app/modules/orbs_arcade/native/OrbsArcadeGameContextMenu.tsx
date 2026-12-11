@@ -53,14 +53,14 @@ export default function OrbsArcadeGameContextMenu(game) {
     obj.label = intl.string(util.t["3AT3DL"]);
     obj.IconComponent = CircleQuestionIcon.CircleQuestionIcon;
     obj.action = function action() {
-      const result = game(17142).trackOrbsArcadeCtaClicked(
+      const result = game(17163).trackOrbsArcadeCtaClicked(
         id,
-        game(17142).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE,
-        game(17142).OrbsArcadeCtaLocation.GAME_TILE,
+        game(17163).OrbsArcadeCta.WHAT_IS_ORBS_ARCADE,
+        game(17163).OrbsArcadeCtaLocation.GAME_TILE,
         surface,
       );
-      const obj = game(17142);
-      const result1 = game(17143).openOrbsArcadeInfoSheet(id.id, surface);
+      const obj = game(17163);
+      const result1 = game(17164).openOrbsArcadeInfoSheet(id.id, surface);
     };
     items = [obj];
     return items;
@@ -92,7 +92,7 @@ export default function OrbsArcadeGameContextMenu(game) {
   } else {
     items4 = [memo];
   }
-  return jsx(game(10034).ContextMenu, {
+  return jsx(game(10045).ContextMenu, {
     items: items4,
     triggerOnTap: true,
     children(ref) {
@@ -101,12 +101,12 @@ export default function OrbsArcadeGameContextMenu(game) {
       const merged1 = Object.assign(merged);
       obj.variant = "secondary-overlay";
       obj.size = "sm";
-      obj.icon = surface(7904);
+      obj.icon = surface(7909);
       const intl = game(1113).intl;
       obj.accessibilityLabel = intl.string(game(1113).t.reWgFH);
       const intl2 = game(1113).intl;
       obj.accessibilityHint = intl2.string(game(1113).t.hd0b7t);
-      return jsx(game(8095).IconButton, { ref: ref.ref });
+      return jsx(game(8100).IconButton, { ref: ref.ref });
     },
   });
 }

@@ -25,10 +25,10 @@ function ActivityItemEmptyCard(activity) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
+          const obj3 = { value, done: true };
+          return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -39,10 +39,10 @@ function ActivityItemEmptyCard(activity) {
               throw value;
             } else if (arg0 === 2) {
               v3 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
+              const obj4 = { value, done: true };
+              return obj4;
             } else {
-              const obj4 = {
+              const obj5 = {
                 channelId,
                 applicationId: application.id,
                 launchId: activity.launchId,
@@ -51,7 +51,7 @@ function ActivityItemEmptyCard(activity) {
               };
               c1 = 1;
               v3 = 1;
-              const obj6 = { value: v3(closure_1_2[8]).maybeJoinEmbeddedActivity(obj4), done: false };
+              const obj6 = { value: v3(closure_1_2[8]).maybeJoinEmbeddedActivity(obj5), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {
@@ -63,11 +63,11 @@ function ActivityItemEmptyCard(activity) {
             return obj;
           } else {
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
-        } catch (tmp5) {
+        } catch (tmp11) {
           v3 = tmp;
-          throw tmp5;
+          throw tmp11;
         }
       }
     }),
@@ -75,7 +75,7 @@ function ActivityItemEmptyCard(activity) {
   );
   let obj = { applicationId: activity.applicationId, size: width, names: ["embedded_background"] };
   const tmp = closure_8();
-  let obj2 = { activeOpacity: 0.7, onPress: callback, style: tmp.disabledActivity, children: null };
+  const obj2 = { activeOpacity: 0.7, onPress: callback, style: tmp.disabledActivity, children: null };
   const tmp5 = application(channelId[9])({
     applicationId: activity.applicationId,
     size: width,
@@ -102,7 +102,7 @@ function ActivityItemEmptyCard(activity) {
 const ActivityIndicator = fn(17).ActivityIndicator;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { loadingActivity: null, disabledActivity: null };
 let size = {
   width: "100%",

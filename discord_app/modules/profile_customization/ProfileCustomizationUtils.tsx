@@ -177,16 +177,16 @@ export function useUserProfileFrame(arg0) {
     return profileFrame;
   });
 }
-export function useAvatarDecorationSettings(arg0) {
-  _require = arg0;
+export function useAvatarDecorationSettings(guildId) {
+  _require = guildId;
   items = [UserProfileSettingsStore];
   return require("initialize").useStateFromStoresObject(items, () => ({
     pendingAvatarDecoration: UserProfileSettingsStore.getPendingChanges(closure_0).pendingAvatarDecoration,
     errors: UserProfileSettingsStore.getErrors(closure_0).avatarDecoration,
   }));
 }
-export function useProfileEffectSettings(arg0) {
-  _require = arg0;
+export function useProfileEffectSettings(guildId) {
+  _require = guildId;
   items = [UserProfileSettingsStore];
   return require("initialize").useStateFromStoresObject(items, () => ({
     pendingProfileEffect: UserProfileSettingsStore.getPendingChanges(closure_0).pendingProfileEffect,

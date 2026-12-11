@@ -9,7 +9,7 @@ import dismissible_content from "../../../../../discord_common/js/packages/proto
 import native from "../../../../../discord_common/js/packages/design/native.tsx";
 import NavigationRouteUtils from "../../helpers/NavigationRouteUtils.native.tsx";
 import HapticUtils from "../../../haptics/HapticUtils.native.tsx";
-import LegacyBaseButton from "../../../../../_runtime/07018_LegacyBaseButton.js";
+import LegacyBaseButton from "../../../../../_runtime/07023_LegacyBaseButton.js";
 import openUserSettings from "../../../user_settings/core/native/openUserSettings.tsx";
 import transitionToGuild from "../../../routing/transitionToGuild.native.tsx";
 import useConjureEntryPointPlacementDefault from "../../../conjure/title_bar/native/useConjureEntryPointPlacement.tsx";
@@ -29,8 +29,8 @@ import UserStore from "../../../../stores/UserStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, Pressable: closure_6 } = get_ActivityIndicator);
-let closure_8 = fn(18677).useIsNPSSurveyInviteVisible;
-const YouBarConstants = fn(17186);
+let closure_8 = fn(18699).useIsNPSSurveyInviteVisible;
+const YouBarConstants = fn(17207);
 ({
   YOU_BAR_HEIGHT: closure_11,
   YOU_BAR_PADDING: closure_12,
@@ -40,10 +40,10 @@ const YouBarConstants = fn(17186);
   YOU_BAR_BUTTON_HIT_SLOP: closure_16,
 } = YouBarConstants);
 const ME = fn(1071).ME;
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20, Fragment: closure_21 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { dockRimRow: null, dockRim: null, youRow: null, youRowRight: null, youPressable: null };
 const rect = {
   position: "absolute",
@@ -107,7 +107,7 @@ let closure_27 = noop.memo(function YouBar() {
     str = str2;
   }
   if (isMobileRTCV2Enabled) {
-    let DOCK_SPACE_SPRING_CONFIG = tmp2(11695).DOCK_SPACE_SPRING_CONFIG;
+    let DOCK_SPACE_SPRING_CONFIG = tmp2(11707).DOCK_SPACE_SPRING_CONFIG;
   } else {
     DOCK_SPACE_SPRING_CONFIG = closure_13;
   }
@@ -281,7 +281,7 @@ let closure_27 = noop.memo(function YouBar() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -315,7 +315,7 @@ let closure_27 = noop.memo(function YouBar() {
             const result1 = closure_128_0.showYouAccountActionSheet();
             const result2 = closure_129_2.set(false);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp10) {
           c3 = tmp;
@@ -472,7 +472,7 @@ let closure_27 = noop.memo(function YouBar() {
   let tmp53Result = tmp35;
   if (null != nameplate) {
     const obj6 = { nameplate, barWidth: diff, isQuestRendered: isMobileQuestDockRenderedBase, avatarSize: tmp49 };
-    tmp53Result = closure_19(tmp28(18703), obj6);
+    tmp53Result = closure_19(tmp28(18725), obj6);
   }
   items12[1] = tmp53Result;
   const obj7 = { gesture: memo3, children: null };
@@ -515,12 +515,12 @@ let closure_27 = noop.memo(function YouBar() {
   }
   if ("you_bar" === placement) {
     const obj11 = { hasNameplate: tmp35, canUnpin: tmp29.canPin };
-    let tmp53Result4 = closure_19(tmp28(18709), obj11);
+    let tmp53Result4 = closure_19(tmp28(18731), obj11);
   } else {
     tmp53Result4 = null;
     if (tmp27) {
       const obj12 = { hasNameplate: tmp35 };
-      tmp53Result4 = closure_19(tmp28(18711), obj12);
+      tmp53Result4 = closure_19(tmp28(18733), obj12);
     }
   }
   const items13 = [tmp53Result4, closure_19(YouBarNotificationsButtonDefault, { hasNameplate: null != nameplate })];
@@ -535,7 +535,7 @@ let closure_27 = noop.memo(function YouBar() {
     obj13.style = items15;
     if (tmp53Result5) {
       const obj14 = { style: tmp.dockRim };
-      tmp53Result5 = closure_19(tmp28(13413), obj14);
+      tmp53Result5 = closure_19(tmp28(13430), obj14);
     }
     obj13.children = tmp53Result5;
     tmp53Result6 = closure_19(tmp28(1659).View, obj13);

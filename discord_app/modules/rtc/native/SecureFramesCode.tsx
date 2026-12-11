@@ -49,7 +49,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   codeText: { fontFamily: fn(1082).Fonts.CODE_NORMAL },
   row: { flexDirection: "row", justifyContent: "space-around", paddingVertical: 8 },
@@ -98,6 +98,7 @@ export default function SecureFramesCode(chunks) {
   const obj = { style: tmp.codeHeader, children: null };
   items = [
     hasOwnProperty(Text_Text.Text, {
+      accessibilityRole: "header",
       color: "mobile-text-heading-primary",
       variant: "heading-sm/semibold",
       children: title,

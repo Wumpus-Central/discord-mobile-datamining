@@ -18,9 +18,9 @@ function GuildChannelLabel(channel) {
   return <View style={closure_6().content}>{null}</View>;
 }
 const View = fn(17).View;
-const layout = fn(9095).CHANNEL_LIST_SEARCH_LAYOUT;
+const layout = fn(9106).CHANNEL_LIST_SEARCH_LAYOUT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   container: { paddingVertical: 10 },
   content: { flexDirection: "row", alignItems: "center" },

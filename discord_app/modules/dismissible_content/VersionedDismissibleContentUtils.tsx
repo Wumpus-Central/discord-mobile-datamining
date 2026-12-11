@@ -9,6 +9,7 @@ import EmbeddedActivitiesStore from "../activities/EmbeddedActivitiesStore.tsx";
 import CollectiblesMarketingsStore from "../collectibles/CollectiblesMarketingsStore.tsx";
 
 require = fn;
+let closure_4 = fn(1391).HIGH_INTENT_NUDGE_DISMISSIBLE_CONTENT_VERSION;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/dismissible_content/VersionedDismissibleContentUtils.tsx");
 
@@ -34,8 +35,12 @@ export function getVersionedDismissibleContentCurrentVersion(id) {
                   if (dismissible_content.DismissibleContent.SLAYER_STOREFRONT_VC_GIFTING_PANEL_APP_WIDGET_CTA !== id) {
                     if (dismissible_content.DismissibleContent.COLLECTIBLES_SHOP_GAME_SERVER_HOSTING_BANNER !== id) {
                       if (dismissible_content.DismissibleContent.CONTEXTUAL_REFERRAL_USER_DM_SIDEBAR_EMBED !== id) {
-                        TypeUtils.assertUnreachable(id, { andFail: false });
-                        return 0;
+                        if (dismissible_content.DismissibleContent.NITRO_HIGH_INTENT_NUDGE_TAB_CUE === id) {
+                          return closure_4;
+                        } else {
+                          TypeUtils.assertUnreachable(id, { andFail: false });
+                          return 0;
+                        }
                       }
                     }
                     return 0;

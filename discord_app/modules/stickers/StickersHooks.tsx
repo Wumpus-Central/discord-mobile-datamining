@@ -275,7 +275,7 @@ export function useStickersGrid(collapsedStickersCategories) {
         const tmpResult = collapsedStickersCategories(num[14]);
         let canCreateExpressions = null != guild;
         const findIndexResult = visibleRowIndex.findIndex(
-          (type) => type.type === category(6158).StickerCategoryTypes.FAVORITE,
+          (type) => type.type === category(6161).StickerCategoryTypes.FAVORITE,
         );
         if (canCreateExpressions) {
           canCreateExpressions = guildId === guild.id;
@@ -363,7 +363,7 @@ export function useStickersGrid(collapsedStickersCategories) {
         }
         gridSectionIndex = gridSectionIndex + 1;
         findIndexResult1 = visibleRowIndex.findIndex(
-          (type) => type.type === category(6158).StickerCategoryTypes.RECENT,
+          (type) => type.type === category(6161).StickerCategoryTypes.RECENT,
         );
       }
       if (null == items) {
@@ -422,7 +422,7 @@ export function useFavoriteStickerIds() {
   return stickerIds;
 }
 export function useFavoriteStickers() {
-  const favoriteStickers = stickerIds(11178).useFrecencySettings().favoriteStickers;
+  const favoriteStickers = stickerIds(11189).useFrecencySettings().favoriteStickers;
   stickerIds = undefined;
   if (favoriteStickers != null) {
     stickerIds = favoriteStickers.stickerIds;
@@ -430,7 +430,7 @@ export function useFavoriteStickers() {
   if (stickerIds == null) {
     stickerIds = closure_13;
   }
-  const obj = stickerIds(11178);
+  const obj = stickerIds(11189);
   items = [StickersStore];
   const items1 = [stickerIds];
   return stickerIds(504).useStateFromStoresArray(
@@ -478,7 +478,7 @@ export function useLatestFrecentStickerIds() {
   return keys;
 }
 export function useLatestFrecentStickers() {
-  const frecencySettings = keys(11178).useFrecencySettings();
+  const frecencySettings = keys(11189).useFrecencySettings();
   keys = closure_13;
   let stickers;
   if (frecencySettings != null) {
@@ -497,7 +497,7 @@ export function useLatestFrecentStickers() {
     }
     keys = Object.keys(stickers1);
   }
-  const obj = keys(11178);
+  const obj = keys(11189);
   items = [StickersStore];
   const items1 = [keys];
   return keys(504).useStateFromStoresArray(
@@ -529,8 +529,8 @@ export function useStickerForRenderableSticker(renderableSticker, arg1) {
   const tmp5 = obj4(noop.useState(false), 2);
   let isGuildStickerResult = require("StickersUtils").isGuildSticker(renderableSticker);
   if (!isGuildStickerResult) {
-    isGuildStickerResult = tmp(6552).isStandardSticker(renderableSticker);
-    const tmpResult = tmp(6552);
+    isGuildStickerResult = tmp(6555).isStandardSticker(renderableSticker);
+    const tmpResult = tmp(6555);
   }
   obj4 = {
     hasFetched: tmp6,
@@ -556,7 +556,7 @@ export function useStickerForRenderableSticker(renderableSticker, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

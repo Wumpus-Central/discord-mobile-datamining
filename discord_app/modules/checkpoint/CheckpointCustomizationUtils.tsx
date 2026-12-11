@@ -1,6 +1,6 @@
 // discord_app/modules/checkpoint/CheckpointCustomizationUtils.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef3597 from "Checkpoint2026.messages.js";
+import _modDef3599 from "Checkpoint2026.messages.js";
 import CheckpointTraitRarity from "../../../discord_common/js/shared/shared-constants/CheckpointTraitRarity.tsx";
 import CheckpointTraitConfig from "../../../discord_common/js/shared/shared-constants/CheckpointTraitConfig.tsx";
 import CheckpointCharacterTraits from "CheckpointCharacterTraits.tsx";
@@ -26,14 +26,14 @@ function getPlaintextAssetDescription(option) {
     return stringResult;
   } else if (rarity === CheckpointTraitRarity.CheckpointTraitRarity.DEFAULT) {
     const intl5 = util.intl;
-    return intl5.string(_modDef3597["4aaADG"]);
+    return intl5.string(_modDef3599["4aaADG"]);
   } else if (rarity === CheckpointTraitRarity.CheckpointTraitRarity.NITRO) {
     if (option.status === CheckpointCharacterAssets.CheckpointTraitOptionStatus.NITRO_LOCKED) {
       const intl4 = util.intl;
-      let stringResult1 = intl4.string(_modDef3597.vic5bB);
+      let stringResult1 = intl4.string(_modDef3599.vic5bB);
     } else {
       const intl3 = util.intl;
-      stringResult1 = intl3.string(_modDef3597.sQ1bDT);
+      stringResult1 = intl3.string(_modDef3599.sQ1bDT);
     }
     return stringResult1;
   } else if (trait !== CheckpointTrait.CheckpointTrait.BASE) {
@@ -68,14 +68,14 @@ const CheckpointCustomizationOption = {
   BASE: "base",
 };
 const obj2 = {
-  [FACE]: _modDef3597.QQsnUi,
-  [OUTFIT]: _modDef3597.R4kQz6,
-  [OUTFIT_COLOR]: _modDef3597.Yzaoit,
-  [HAT]: _modDef3597.ZUGgI7,
-  [WEARABLE]: _modDef3597["KrhX/b"],
-  [AURA]: _modDef3597["35nXwl"],
-  [SHOES]: _modDef3597["Yt3O/L"],
-  [BASE]: _modDef3597.bbQzr1,
+  [FACE]: _modDef3599.QQsnUi,
+  [OUTFIT]: _modDef3599.R4kQz6,
+  [OUTFIT_COLOR]: _modDef3599.Yzaoit,
+  [HAT]: _modDef3599.ZUGgI7,
+  [WEARABLE]: _modDef3599["KrhX/b"],
+  [AURA]: _modDef3599["35nXwl"],
+  [SHOES]: _modDef3599["Yt3O/L"],
+  [BASE]: _modDef3599.bbQzr1,
 };
 ({ FACE, OUTFIT, OUTFIT_COLOR, HAT, WEARABLE, AURA, SHOES, BASE } = CheckpointCustomizationOption);
 let items = [, ,];
@@ -111,85 +111,85 @@ const obj4 = {
   [CheckpointNavigation.CheckpointCharacterStage.AURA]: CheckpointCustomizationOption.AURA,
 };
 const obj5 = {};
-obj5[CheckpointTrait.CheckpointTrait.OUTFIT] = _modDef3597.kcAWvo;
-obj5[CheckpointTrait.CheckpointTrait.HAT] = _modDef3597.RYvRmE;
-obj5[CheckpointTrait.CheckpointTrait.WEARABLE] = _modDef3597.lbzScK;
-obj5[CheckpointTrait.CheckpointTrait.AURA] = _modDef3597.mRPtBV;
-obj5[CheckpointTrait.CheckpointTrait.SHOES] = _modDef3597.KHsJlD;
+obj5[CheckpointTrait.CheckpointTrait.OUTFIT] = _modDef3599.kcAWvo;
+obj5[CheckpointTrait.CheckpointTrait.HAT] = _modDef3599.RYvRmE;
+obj5[CheckpointTrait.CheckpointTrait.WEARABLE] = _modDef3599.lbzScK;
+obj5[CheckpointTrait.CheckpointTrait.AURA] = _modDef3599.mRPtBV;
+obj5[CheckpointTrait.CheckpointTrait.SHOES] = _modDef3599.KHsJlD;
 const obj6 = {};
 obj6[CheckpointTrait.CheckpointTrait.FACE] = {
-  commonMessage: _modDef3597.mmlFSp,
-  topMessage: _modDef3597.PNMVaH,
-  lockedCommonMessage: _modDef3597.Yi9yiQ,
-  lockedTopMessage: _modDef3597.ZHmprE,
+  commonMessage: _modDef3599.mmlFSp,
+  topMessage: _modDef3599.PNMVaH,
+  lockedCommonMessage: _modDef3599.Yi9yiQ,
+  lockedTopMessage: _modDef3599.ZHmprE,
 };
 const obj7 = {
-  commonMessage: _modDef3597.mmlFSp,
-  topMessage: _modDef3597.PNMVaH,
-  lockedCommonMessage: _modDef3597.Yi9yiQ,
-  lockedTopMessage: _modDef3597.ZHmprE,
+  commonMessage: _modDef3599.mmlFSp,
+  topMessage: _modDef3599.PNMVaH,
+  lockedCommonMessage: _modDef3599.Yi9yiQ,
+  lockedTopMessage: _modDef3599.ZHmprE,
 };
 obj6[CheckpointTrait.CheckpointTrait.OUTFIT] = {
-  commonMessage: _modDef3597["7ycqkx"],
-  topMessage: _modDef3597["stpl+C"],
-  lockedCommonMessage: _modDef3597.Wpd6ol,
-  lockedTopMessage: _modDef3597.tU2fxW,
+  commonMessage: _modDef3599["7ycqkx"],
+  topMessage: _modDef3599["stpl+C"],
+  lockedCommonMessage: _modDef3599.Wpd6ol,
+  lockedTopMessage: _modDef3599.tU2fxW,
 };
 const obj8 = {
-  commonMessage: _modDef3597["7ycqkx"],
-  topMessage: _modDef3597["stpl+C"],
-  lockedCommonMessage: _modDef3597.Wpd6ol,
-  lockedTopMessage: _modDef3597.tU2fxW,
+  commonMessage: _modDef3599["7ycqkx"],
+  topMessage: _modDef3599["stpl+C"],
+  lockedCommonMessage: _modDef3599.Wpd6ol,
+  lockedTopMessage: _modDef3599.tU2fxW,
 };
 obj6[CheckpointTrait.CheckpointTrait.HAT] = {
-  commonMessage: _modDef3597.TTkbUY,
-  topMessage: _modDef3597["2UDofx"],
-  lockedCommonMessage: _modDef3597["5+8d3J"],
-  lockedTopMessage: _modDef3597.X9NBcv,
+  commonMessage: _modDef3599.TTkbUY,
+  topMessage: _modDef3599["2UDofx"],
+  lockedCommonMessage: _modDef3599["5+8d3J"],
+  lockedTopMessage: _modDef3599.X9NBcv,
 };
 const obj9 = {
-  commonMessage: _modDef3597.TTkbUY,
-  topMessage: _modDef3597["2UDofx"],
-  lockedCommonMessage: _modDef3597["5+8d3J"],
-  lockedTopMessage: _modDef3597.X9NBcv,
+  commonMessage: _modDef3599.TTkbUY,
+  topMessage: _modDef3599["2UDofx"],
+  lockedCommonMessage: _modDef3599["5+8d3J"],
+  lockedTopMessage: _modDef3599.X9NBcv,
 };
 obj6[CheckpointTrait.CheckpointTrait.SHOES] = {
-  commonMessage: _modDef3597.vX6Vdt,
-  topMessage: _modDef3597.cbssIC,
-  lockedCommonMessage: _modDef3597.cyJktg,
-  lockedTopMessage: _modDef3597["Yjz+5u"],
+  commonMessage: _modDef3599.vX6Vdt,
+  topMessage: _modDef3599.cbssIC,
+  lockedCommonMessage: _modDef3599.cyJktg,
+  lockedTopMessage: _modDef3599["Yjz+5u"],
 };
 const obj10 = {
-  commonMessage: _modDef3597.vX6Vdt,
-  topMessage: _modDef3597.cbssIC,
-  lockedCommonMessage: _modDef3597.cyJktg,
-  lockedTopMessage: _modDef3597["Yjz+5u"],
+  commonMessage: _modDef3599.vX6Vdt,
+  topMessage: _modDef3599.cbssIC,
+  lockedCommonMessage: _modDef3599.cyJktg,
+  lockedTopMessage: _modDef3599["Yjz+5u"],
 };
 obj6[CheckpointTrait.CheckpointTrait.WEARABLE] = {
-  commonMessage: _modDef3597.ZHs2bR,
-  topMessage: _modDef3597.yoZxcn,
-  lockedCommonMessage: _modDef3597["2tBPVn"],
-  lockedTopMessage: _modDef3597.HPCBcH,
+  commonMessage: _modDef3599.ZHs2bR,
+  topMessage: _modDef3599.yoZxcn,
+  lockedCommonMessage: _modDef3599["2tBPVn"],
+  lockedTopMessage: _modDef3599.HPCBcH,
 };
 const obj11 = {
-  commonMessage: _modDef3597.ZHs2bR,
-  topMessage: _modDef3597.yoZxcn,
-  lockedCommonMessage: _modDef3597["2tBPVn"],
-  lockedTopMessage: _modDef3597.HPCBcH,
+  commonMessage: _modDef3599.ZHs2bR,
+  topMessage: _modDef3599.yoZxcn,
+  lockedCommonMessage: _modDef3599["2tBPVn"],
+  lockedTopMessage: _modDef3599.HPCBcH,
 };
 obj6[CheckpointTrait.CheckpointTrait.AURA] = {
-  commonMessage: _modDef3597.m9gYwn,
-  topMessage: _modDef3597.mCmdPk,
-  lockedCommonMessage: _modDef3597.uT5tyB,
-  lockedTopMessage: _modDef3597["5Mc39J"],
+  commonMessage: _modDef3599.m9gYwn,
+  topMessage: _modDef3599.mCmdPk,
+  lockedCommonMessage: _modDef3599.uT5tyB,
+  lockedTopMessage: _modDef3599["5Mc39J"],
 };
 const obj13 = {};
-obj13[CheckpointTrait.CheckpointTrait.FACE] = _modDef3597["4IdR/H"];
-obj13[CheckpointTrait.CheckpointTrait.OUTFIT] = _modDef3597.NuujPd;
-obj13[CheckpointTrait.CheckpointTrait.HAT] = _modDef3597.o1Zign;
-obj13[CheckpointTrait.CheckpointTrait.WEARABLE] = _modDef3597.C0CzoH;
-obj13[CheckpointTrait.CheckpointTrait.AURA] = _modDef3597["+9TbTS"];
-obj13[CheckpointTrait.CheckpointTrait.SHOES] = _modDef3597.sTG4TS;
+obj13[CheckpointTrait.CheckpointTrait.FACE] = _modDef3599["4IdR/H"];
+obj13[CheckpointTrait.CheckpointTrait.OUTFIT] = _modDef3599.NuujPd;
+obj13[CheckpointTrait.CheckpointTrait.HAT] = _modDef3599.o1Zign;
+obj13[CheckpointTrait.CheckpointTrait.WEARABLE] = _modDef3599.C0CzoH;
+obj13[CheckpointTrait.CheckpointTrait.AURA] = _modDef3599["+9TbTS"];
+obj13[CheckpointTrait.CheckpointTrait.SHOES] = _modDef3599.sTG4TS;
 let result = size.fileFinishedImporting("modules/checkpoint/CheckpointCustomizationUtils.tsx");
 
 export { CheckpointCustomizationOption };
@@ -295,10 +295,10 @@ export function getAssetAccessibilityLabel(getName, arg1) {
   items = [getName.getName()];
   if (getName.status === CheckpointCharacterAssets.CheckpointTraitOptionStatus.LOCKED) {
     const intl2 = util.intl;
-    items.push(intl2.string(_modDef3597.AEDeza));
+    items.push(intl2.string(_modDef3599.AEDeza));
   } else if (getName.status === CheckpointCharacterAssets.CheckpointTraitOptionStatus.NITRO_LOCKED) {
     const intl = util.intl;
-    items.push(intl.string(_modDef3597.F52sSw));
+    items.push(intl.string(_modDef3599.F52sSw));
   }
   if (!flag) {
     if (null != getName.rarity) {
@@ -327,14 +327,14 @@ export function getCheckpointRouteBlockedTrait(activeRoute, arr) {
     return arr[0];
   } else {
     if (tmpResult.isCheckpointCustomizationRoute(activeRoute)) {
-      const tmpResult2 = tmp(6540);
+      const tmpResult2 = tmp(6543);
       const tmp4 = obj4[tmpResult2.getCheckpointRoutePresentation(tmpResult2, activeRoute).characterStage];
       _require = tmp4;
       if (null != tmp4) {
         return arr.find((item) => item === obj3[closure_0]);
       }
     }
-    tmpResult = tmp(6540);
+    tmpResult = tmp(6543);
   }
 }
 export function getChamferedRectPoints(width, height, arg2) {

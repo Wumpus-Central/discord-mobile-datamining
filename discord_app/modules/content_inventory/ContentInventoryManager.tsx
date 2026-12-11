@@ -173,7 +173,7 @@ let closure_24 = async function _fetchInventory(arg0) {
     force = false;
   }
   closure_130_2 = force;
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp7) {
     if (arg0 === 1) {
       c7 = 3;
@@ -329,7 +329,7 @@ function handleFetchGameProfileFeed() {
     fetchInventory(obj);
   }
 }
-const ContentInventoryFeedKey = fn(8978).ContentInventoryFeedKey;
+const ContentInventoryFeedKey = fn(8989).ContentInventoryFeedKey;
 const PlatformTypes = fn(1071).PlatformTypes;
 let closure_11 = 2 * DurationsDefault.Millis.MINUTE;
 const GLOBAL_FEED = ContentInventoryFeedKey.GLOBAL_FEED;
@@ -339,7 +339,7 @@ const set = new Set();
 const map1 = new Map();
 let closure_17 = null;
 let apply = fn(12);
-let closure_18 = apply.debounce(fn(15884).postTrackToContentInventory, 3000, { trailing: true });
+let closure_18 = apply.debounce(fn(15902).postTrackToContentInventory, 3000, { trailing: true });
 const prototype = function ContentInventoryManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
   applyArgumentsResult.actions = {

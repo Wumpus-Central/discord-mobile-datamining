@@ -23,7 +23,7 @@ function LinkedLobbyFormSection(channel) {
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
-  const getOrFetchApplication = channel(7667).useGetOrFetchApplication(application_id);
+  const getOrFetchApplication = channel(7672).useGetOrFetchApplication(application_id);
   let tmp5 = null;
   if (null != getOrFetchApplication) {
     const obj3 = { title: null, hasIcons: true, children: null };
@@ -35,16 +35,16 @@ function LinkedLobbyFormSection(channel) {
     obj4.onPress = function onPress() {
       closure_1.push(ChannelSettingsSections.EDIT_LINKED_LOBBY, { channel, numScreensToPop: 1 });
     };
-    obj3.children = closure_6(tmp(6851).TableRow, obj4);
-    tmp5 = closure_6(tmp(6942).TableRowGroup, obj3);
+    obj3.children = closure_6(tmp(6856).TableRow, obj4);
+    tmp5 = closure_6(tmp(6947).TableRowGroup, obj3);
   }
   return tmp5;
 }
-fn(5091).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
+fn(5095).GUILD_FOLLOW_DESTINATION_CHANNEL_TYPES;
 const ChannelSettingsSections = fn(1071).ChannelSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 const obj2 = {
   screenContainer: {
     flex: 1,

@@ -19,7 +19,7 @@ let closure_8 = async function _fetchCheckpointData(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -52,19 +52,19 @@ let closure_8 = async function _fetchCheckpointData(arg0) {
             function checkpointResponseFromServer(body) {
               let statsFromServerResult = null;
               if (null != body.stats) {
-                statsFromServerResult = closure_1_0(6541).statsFromServer(body.stats);
-                const obj = closure_1_0(6541);
+                statsFromServerResult = closure_1_0(6544).statsFromServer(body.stats);
+                const obj = closure_1_0(6544);
               }
               const obj4 = {
                 stats: statsFromServerResult,
-                globalStats: closure_1_0(6541).globalStatsFromServer(body.global_stats),
+                globalStats: closure_1_0(6544).globalStatsFromServer(body.global_stats),
                 character: null,
                 compactAssets: null,
                 availability: null,
               };
               ({ character: obj2.character, compact_assets: obj2.compactAssets, availability } = body);
               if (availability == null) {
-                availability = closure_1_0(12606).CheckpointAvailability.FULL;
+                availability = closure_1_0(12623).CheckpointAvailability.FULL;
               }
               obj4.availability = availability;
               return obj4;
@@ -168,7 +168,7 @@ let closure_9 = async function _completeCheckpoint() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -251,7 +251,7 @@ let closure_12 = async function _resetCheckpointCharacter() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -341,7 +341,7 @@ let closure_15 = async function _sendCheckpointCard(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     while (true) {
@@ -390,10 +390,10 @@ let closure_15 = async function _sendCheckpointCard(arg0) {
               closure_133_2.map((item) => {
                 channel = channel.getChannel(item);
                 if (null != channel) {
-                  const obj = checkpointCardType(6060);
+                  const obj = checkpointCardType(6063);
                   const id = channel.id;
                   const obj3 = { location: "checkpoint", checkpointCardType };
-                  return obj.sendMessage(id, checkpointCardType(8633).parse(channel, closure_1_0), false, obj3);
+                  return obj.sendMessage(id, checkpointCardType(8644).parse(channel, closure_1_0), false, obj3);
                 }
               }),
             ),
@@ -424,7 +424,7 @@ let closure_15 = async function _sendCheckpointCard(arg0) {
             }
           }
           c10 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         c8 = 0;
@@ -434,7 +434,7 @@ let closure_15 = async function _sendCheckpointCard(arg0) {
     }
   }
 };
-const CheckpointFetchStates = fn(12605).CheckpointFetchStates;
+const CheckpointFetchStates = fn(12622).CheckpointFetchStates;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/checkpoint/CheckpointActionCreators.tsx");

@@ -7,7 +7,7 @@ import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 require = fn;
 const noop = fn(19);
 ({ useCallback: hasOwnProperty, useState: closure_6 } = noop);
-const OrderStatus = fn(5985).OrderStatus;
+const OrderStatus = fn(5988).OrderStatus;
 const prototype = function OrderSigningFailedError(arg0) {
   const tmp2 = new tmp(concat(arg0), concat);
   tmp2.name = "OrderSigningFailed";
@@ -67,7 +67,7 @@ export function useOrderSigning(order) {
       obj4 = {};
     }
     ({ expectedRevision: closure_129_0, loadId: closure_129_1, purchaseToken: closure_129_2, gatewayCheckoutContext: closure_129_3, errorExtra: closure_129_4, onSigningDeferred: closure_129_5 } = obj4);
-    yield "formatToPlainString";
+    yield "format";
     if (null == closure_130_0) {
       closure_130_5(new errorSource(tmp4[5])("Order not created yet"));
       return { type: "failed" };

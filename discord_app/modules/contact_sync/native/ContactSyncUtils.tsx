@@ -22,7 +22,7 @@ let closure_18 = async function _uploadContacts() {
     flag = false;
   }
   closure_130_1 = flag;
-  await "formatToPlainString";
+  await "format";
   const _JSON = JSON;
   closure_130_2 = JSON.parse(closure_130_0);
   const request = {
@@ -45,13 +45,13 @@ let closure_18 = async function _uploadContacts() {
   return body;
 };
 const NativeModules = fn(17).NativeModules;
-const ContactSyncPersistedStore = fn(13679);
+const ContactSyncPersistedStore = fn(13696);
 ({
   useContactSyncStore: closure_6,
   clearDismissState: metroImportDefault,
   deleteStoredContacts: closure_8,
 } = ContactSyncPersistedStore);
-const ContactSyncConstants = fn(13678);
+const ContactSyncConstants = fn(13695);
 ({
   CONTACT_SYNC_MODAL_KEY: closure_9,
   ContactPermissions: closure_10,

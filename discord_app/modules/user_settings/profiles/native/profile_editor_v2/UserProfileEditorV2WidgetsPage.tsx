@@ -68,7 +68,7 @@ function WidgetsBoard(userId) {
   }
   return tmp15;
 }
-const UserProfileSections = fn(8774).UserProfileSections;
+const UserProfileSections = fn(8785).UserProfileSections;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);

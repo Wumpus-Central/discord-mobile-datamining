@@ -17,11 +17,11 @@ class HeaderButton {
 }
 const jsx = fn(21).jsx;
 const React3 = "heading-sm/semibold";
-const diff = fn(5778).SMALL_BUTTON_HEIGHT - 2 * fn(5778).BUTTON_BORDER_WIDTH;
-const diff1 = diff - fn(5759).TextStyleSheet["heading-sm/semibold"].lineHeight;
-const createStyles = fn(5238);
+const diff = fn(5781).SMALL_BUTTON_HEIGHT - 2 * fn(5781).BUTTON_BORDER_WIDTH;
+const diff1 = diff - fn(5762).TextStyleSheet["heading-sm/semibold"].lineHeight;
+const createStyles = fn(5242);
 const React4 = createStyles.createStyles({ pill: { paddingVertical: diff1 / 2 } });
-HeaderButton.Icon = fn(5774).BaseTextButton.Icon;
+HeaderButton.Icon = fn(5777).BaseTextButton.Icon;
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/experimental/Button/native/HeaderButton.native.tsx");
 

@@ -1,5 +1,5 @@
 // discord_app/modules/conjure/builder/native/ConjureChatMoreSheet.tsx
-import _modDef4379 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4381 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
@@ -10,7 +10,7 @@ function MoreRow(row) {
     const obj2 = { label: null, subLabel: null, icon: null, value: null, disabled: null, onValueChange: null };
     ({ label: obj3.label, subLabel: obj3.subLabel } = row);
     const obj4 = { IconComponent: row.IconComponent };
-    obj2.icon = jsx(row(6863).TableRowIcon, { IconComponent: row.IconComponent });
+    obj2.icon = jsx(row(6868).TableRowIcon, { IconComponent: row.IconComponent });
     ({ value: obj3.value, disabled: obj3.disabled } = row);
     obj2.onValueChange = function onValueChange(arg0) {
       let tmp = arg0;
@@ -22,7 +22,7 @@ function MoreRow(row) {
       }
       row.onValueChange(arg0);
     };
-    return jsx(row(7706).TableSwitchRow, {
+    return jsx(row(7711).TableSwitchRow, {
       label: null,
       subLabel: null,
       icon: null,
@@ -37,15 +37,15 @@ function MoreRow(row) {
     }
     let obj = { label: row.label, variant: str, icon: null, onPress: null };
     const obj7 = { IconComponent: row.IconComponent, variant: str };
-    obj.icon = jsx(row(6863).TableRowIcon, { IconComponent: row.IconComponent, variant: str });
+    obj.icon = jsx(row(6868).TableRowIcon, { IconComponent: row.IconComponent, variant: str });
     obj.onPress = function onPress() {
       ActionSheetActionCreatorsDefault.hideActionSheet(ConjureChatMoreSheet);
       row.onPress();
     };
-    return jsx(row(6851).TableRow, { label: row.label, variant: str, icon: null, onPress: null });
+    return jsx(row(6856).TableRow, { label: row.label, variant: str, icon: null, onPress: null });
   }
 }
-const conjureDesignFeedbackStore = fn(19149);
+const conjureDesignFeedbackStore = fn(19176);
 ({
   enterConjureDesignFeedback: c3,
   exitConjureDesignFeedback: closure_4,
@@ -60,10 +60,10 @@ export default function ConjureChatMoreSheet(canAnnotate) {
   let tmp = null;
   const merged = Object.assign(canAnnotate, Object.assign({ canAnnotate: 0 }));
   const id = merged.project.id;
-  const isConjureProjectMuted = id(7814).useIsConjureProjectMuted(id);
-  const obj = id(7814);
-  const conjureControlActive = id(15152).useConjureControlActive(id);
-  const obj2 = id(15152);
+  const isConjureProjectMuted = id(7819).useIsConjureProjectMuted(id);
+  const obj = id(7819);
+  const conjureControlActive = id(15167).useConjureControlActive(id);
+  const obj2 = id(15167);
   const obj4 = {};
   const merged1 = Object.assign(merged);
   obj4.muted = isConjureProjectMuted;
@@ -83,10 +83,10 @@ export default function ConjureChatMoreSheet(canAnnotate) {
     tmp = obj5;
   }
   obj4.annotate = tmp;
-  const result = id(19151).conjureChatMoreSections(obj4);
+  const result = id(19177).conjureChatMoreSections(obj4);
   const obj6 = { dismissAccessibilityLabel: null, children: null };
   const intl = tmp3(1113).intl;
-  obj6.dismissAccessibilityLabel = intl.string(_modDef4379.OsD9T0);
+  obj6.dismissAccessibilityLabel = intl.string(_modDef4381.OsD9T0);
   obj6.children = result.map((arr) =>
     jsx(
       id(dependencyMap[13]).TableRowGroup,
@@ -94,6 +94,6 @@ export default function ConjureChatMoreSheet(canAnnotate) {
       arr[0].key,
     ),
   );
-  return jsx(id(7703).ActionSheet, { dismissAccessibilityLabel: null, children: null });
+  return jsx(id(7708).ActionSheet, { dismissAccessibilityLabel: null, children: null });
 }
 export const CONJURE_CHAT_MORE_SHEET_KEY = "ConjureChatMoreSheet";

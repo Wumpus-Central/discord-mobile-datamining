@@ -14,7 +14,7 @@ let closure_7 = async function _sendWave(arg0) {
   }
   closure_131_1 = flag;
   closure_131_2 = closure_2;
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp8) {
     if (arg0 === 1) {
       c8 = 3;
@@ -86,7 +86,7 @@ let closure_7 = async function _sendWave(arg0) {
   return value;
 };
 const AnalyticsSections = fn(1071).AnalyticsSections;
-const MessageSendLocation = fn(5243).MessageSendLocation;
+const MessageSendLocation = fn(5247).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/friends/components/AddFriendsScreenUtils.tsx");
 
@@ -120,7 +120,7 @@ export function addContactSuggestion(user) {
   const obj2 = {
     userId: user.id,
     context: { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL },
-    type: "JSON",
+    type: "IconComponent",
     fromFriendSuggestion: null,
   };
   RelationshipActionCreatorsDefault.addRelationship(obj2);

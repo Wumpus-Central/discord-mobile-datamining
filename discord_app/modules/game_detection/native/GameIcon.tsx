@@ -1,10 +1,11 @@
 // discord_app/modules/game_detection/native/GameIcon.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
+import getGameMediaRefURLDefault from "../../games/getGameMediaRefURL.tsx";
 import FastImageDefault from "../../../components_native/common/FastImage.tsx";
-import _modDef7672 from "../../../../_runtime/metro/07672__.js";
-import _modDef7673 from "../../../../_runtime/metro/07673__.js";
-import _modDef7674 from "../../../../_runtime/metro/07674__.js";
-import _modDef7675 from "../../../../_runtime/metro/07675__.js";
+import _modDef7677 from "../../../../_runtime/metro/07677__.js";
+import _modDef7678 from "../../../../_runtime/metro/07678__.js";
+import _modDef7679 from "../../../../_runtime/metro/07679__.js";
+import _modDef7680 from "../../../../_runtime/metro/07680__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
 class GameIcon {
@@ -29,35 +30,45 @@ class GameIcon {
       tmp12 = undefined;
       if (null != game) {
         if (null == undefined) {
-          tmp13 = closure_6;
-          iconURL = game.getIconURL(closure_6[size]);
+          str = "getIconURL";
+          if ("getIconURL" in game) {
+            tmp17 = closure_6;
+            iconURL = game.getIconURL(closure_6[size]);
+          } else {
+            tmp13 = closure_0;
+            tmp14 = closure_1;
+            obj1 = { size: null };
+            tmp15 = closure_6;
+            obj1.size = closure_6[size];
+            iconURL = closure_0(closure_1[9])(game.id, game.icon, obj1);
+          }
           if (null != iconURL) {
-            obj1 = { uri: null };
-            obj1.uri = iconURL;
-            tmp12 = obj1;
+            obj6 = { uri: null };
+            obj6.uri = iconURL;
+            tmp12 = obj6;
           }
         }
       }
       if (null == tmp12) {
-        tmp15 = closure_0;
-        tmp16 = closure_1;
-        tmp12 = closure_0(closure_1[9]);
+        tmp18 = closure_0;
+        tmp19 = closure_1;
+        tmp12 = closure_0(closure_1[10]);
         arr1 = items.push(tmp2.placeholder);
       }
-      tmp18 = jsx;
-      tmp19 = View;
-      obj5 = { style: null, children: null };
+      tmp21 = jsx;
+      tmp22 = View;
+      obj7 = { style: null, children: null };
       items1 = [,];
       items1[0] = items;
       items1[1] = tmp2.entityWrapper;
-      obj5.style = items1;
-      tmp20 = closure_0;
-      tmp21 = closure_1;
-      obj6 = { style: null, source: null };
-      obj6.style = obj[size];
-      obj6.source = tmp12;
-      obj5.children = jsx(closure_0(closure_1[10]), obj6);
-      return jsx(View, obj5);
+      obj7.style = items1;
+      tmp23 = closure_0;
+      tmp24 = closure_1;
+      obj8 = { style: null, source: null };
+      obj8.style = obj[size];
+      obj8.source = tmp12;
+      obj7.children = jsx(closure_0(closure_1[11]), obj8);
+      return jsx(View, obj7);
     } else {
       tmp3 = PremiumSubscriptionSKUs;
       if (PremiumSubscriptionSKUs.TIER_0 === skuId) {
@@ -91,7 +102,7 @@ let obj2 = {
   [GameIconSizes.NORMAL]: 48,
   [GameIconSizes.LARGE]: 80,
 };
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj4 = {
   gameIcon: { justifyContent: "center", alignItems: "center" },
   size24: null,
@@ -110,7 +121,7 @@ obj4.normal = size2;
 const size3 = { width: obj2.large, height: obj2.large, borderRadius: nativeDefault.radii.sm };
 obj4.large = size3;
 obj4.placeholder = { borderRadius: nativeDefault.radii.none, tintColor: nativeDefault.colors.ICON_MUTED };
-const obj5 = { borderRadius: nativeDefault.radii.none, tintColor: nativeDefault.colors.ICON_MUTED };
+let obj5 = { borderRadius: nativeDefault.radii.none, tintColor: nativeDefault.colors.ICON_MUTED };
 obj4.entityWrapper = { borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden" };
 const metroImportDefault = createStyles.createStyles(obj4);
 GameIcon.Sizes = GameIconSizes;

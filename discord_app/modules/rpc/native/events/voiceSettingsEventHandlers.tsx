@@ -5,6 +5,6 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/rpc/native/events/voiceSettingsEventHandlers.tsx");
 
 export const voiceSettingsEventHandlers = VoiceSettingsEventsFactory(
-  fn(14323).getDeprecatedVoiceSettings,
-  fn(14323).getVoiceSettings,
+  fn(14340).getDeprecatedVoiceSettings,
+  fn(14340).getVoiceSettings,
 );

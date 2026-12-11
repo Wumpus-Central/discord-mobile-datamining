@@ -1,15 +1,10 @@
 // discord_app/modules/call_transfer/native/CallTransferDock.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
-import _modDef3533 from "../CallTransfer.messages.js";
+import _modDef3535 from "../CallTransfer.messages.js";
 import AccessibilityAnnouncer2 from "../../../../discord_common/js/packages/design/components/AccessibilityAnnouncer/AccessibilityAnnouncer.android.tsx";
 import HapticUtils from "../../haptics/HapticUtils.native.tsx";
-import useToken from "../../../design/tokens/native/useToken.tsx";
-import FastImageDefault from "../../../components_native/common/FastImage.tsx";
 import useDockBoxShadowDefault from "../../voice_panel/native/dock/useDockBoxShadow.tsx";
-import _modDef18757 from "../../../../_runtime/metro/18757__.js";
-import _modDef18758 from "../../../../_runtime/metro/18758__.js";
-import _modDef18759 from "../../../../_runtime/metro/18759__.js";
-import _modDef18760 from "../../../../_runtime/metro/18760__.js";
+import _modDef18786 from "../../../../_runtime/metro/18786__.js";
 import useGuardedVoiceJoinDefault from "../../voice_panel/native/hooks/useGuardedVoiceJoin.tsx";
 import _slicedToArray from "../../../../_runtime/metro/00032__.js";
 import noop from "../../../../_runtime/metro/00019__.js";
@@ -51,7 +46,7 @@ function useCallTransferStatus(channelId) {
       if (null != first.remoteSessionId) {
         const obj6 = { text: null, glyph: "phone" };
         const intl2 = tmp(1113).intl;
-        obj6.text = intl2.string(first1(3533).tiCyVr);
+        obj6.text = intl2.string(first1(3535).tiCyVr);
         tmp12(obj6);
       }
     }
@@ -66,7 +61,7 @@ function useCallTransferStatus(channelId) {
       const obj7 = { text: null, glyph: null };
       const intl = tmp(1113).intl;
       const obj8 = { deviceName: name };
-      obj7.text = intl.formatToPlainString(first1(3533).dEp6yI, obj8);
+      obj7.text = intl.formatToPlainString(first1(3535).dEp6yI, obj8);
       obj7.glyph = glyph;
       tmp12(obj7);
     }
@@ -99,7 +94,7 @@ function useCallTransferStatus(channelId) {
       const obj10 = { text: null, glyph: null, moment: false };
       const intl3 = tmp(1113).intl;
       const obj11 = { deviceName: name };
-      obj10.text = intl3.formatToPlainString(first1(3533).TeD6sn, obj11);
+      obj10.text = intl3.formatToPlainString(first1(3535).TeD6sn, obj11);
       obj10.glyph = glyph;
       tmp25 = obj10;
     }
@@ -107,12 +102,17 @@ function useCallTransferStatus(channelId) {
   return tmp25;
 }
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(11683);
+const VoicePanelDockConstants = fn(11695);
 ({ DOCK_TILE_SIZE, DOCK_TILE_RADIUS } = VoicePanelDockConstants);
 const jsx = fn(21).jsx;
-let obj = { browser: _modDef18757, computer: _modDef18758, laptop: _modDef18759, phone: _modDef18760 };
-const createStyles = fn(5238);
-let obj3 = { tile: null, glyph: null, button: null };
+let obj = {
+  browser: fn(18779).ExperimentalBrowserTransferIcon,
+  computer: fn(18781).ExperimentalScreenTransferIcon,
+  laptop: fn(18783).ExperimentalLaptopTransferIcon,
+  phone: fn(18785).ExperimentalMobilePhoneTransferIcon,
+};
+const createStyles = fn(5242);
+let obj3 = { tile: null, button: null };
 let size = {
   width: DOCK_TILE_SIZE,
   height: DOCK_TILE_SIZE,
@@ -122,8 +122,6 @@ let size = {
   backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL,
 };
 obj3.tile = size;
-const size1 = { width: nativeDefault.space.PX_16, height: nativeDefault.space.PX_16 };
-obj3.glyph = size1;
 obj3.button = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };
 let closure_10 = createStyles.createStyles(obj3);
 size = fn(2);
@@ -219,19 +217,15 @@ export function CallTransferAnnouncer(channelId) {
   return null;
 }
 export function TransferTile(arg0) {
-  const tmp = closure_10();
-  obj = useToken;
-  const obj2 = { style: tmp.tile, accessible: false, importantForAccessibility: "no-hide-descendants", children: null };
-  const token = obj.useToken(nativeDefault.colors.ICON_STRONG);
-  obj2.children = jsx(FastImageDefault, {
-    source: obj[arg0.glyph],
-    style: tmp.glyph,
-    tintColor: token,
+  obj = {
+    style: closure_10().tile,
     accessible: false,
-  });
+    importantForAccessibility: "no-hide-descendants",
+    children: jsx(obj[arg0.glyph], { size: "xs", color: nativeDefault.colors.ICON_STRONG }),
+  };
   return (
-    <View style={tmp.tile} accessible={false} importantForAccessibility="no-hide-descendants">
-      {null}
+    <View style={closure_10().tile} accessible={false} importantForAccessibility="no-hide-descendants">
+      {jsx(obj[arg0.glyph], { size: "xs", color: nativeDefault.colors.ICON_STRONG })}
     </View>
   );
 }
@@ -247,15 +241,15 @@ export function CallTransferButton(arg0) {
   const obj3 = {
     variant: "active",
     size: "sm",
-    icon: _modDef18760,
+    icon: _modDef18786,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,
   };
   const intl = require("util").intl;
-  obj3.accessibilityLabel = intl.string(_modDef3533["4nIedb"]);
+  obj3.accessibilityLabel = intl.string(_modDef3535["4nIedb"]);
   const intl2 = require("util").intl;
-  obj3.accessibilityHint = intl2.formatToPlainString(_modDef3533.tz2XvI, {
+  obj3.accessibilityHint = intl2.formatToPlainString(_modDef3535.tz2XvI, {
     deviceName: obj.useTransferDevice(sessionId).name,
   });
   obj3.onPress = function handlePress() {
@@ -265,7 +259,7 @@ export function CallTransferButton(arg0) {
   obj2.children = jsx(require("IconButton").IconButton, {
     variant: "active",
     size: "sm",
-    icon: _modDef18760,
+    icon: _modDef18786,
     accessibilityLabel: null,
     accessibilityHint: null,
     onPress: null,

@@ -22,7 +22,6 @@ export const AgeVerificationModalEntryPoint = {
   FORUM_POST_MEDIA_PREVIEW: "forum_post_media_preview",
   SEARCH_MEDIA_PREVIEW: "search_media_preview",
   CONTENT_AND_SOCIAL_NOTICE: "content_and_social_notice",
-  DEV_TOOLS_AGE_VERIFICATION_RETRY_MODAL: "dev_tools_age_verification_retry_modal",
   SAFETY_FLOWS: "safety_flows",
   AUTOMATED_UNDERAGE_APPEALS: "automated_underage_appeals",
   EXPRESSIVE_GET_STARTED: "expressive_get_started",
@@ -60,7 +59,7 @@ export const AgeVerificationDmCta = {
   CONNECT_TO_TEEN: "connect_to_teen",
   MANUAL_REVIEW: "manual_review",
 };
-export const NsfwSpaceWarningModalType = fn(5896).NsfwSpaceWarningModalType;
+export const NsfwSpaceWarningModalType = fn(5899).NsfwSpaceWarningModalType;
 export const NsfwSpaceWarningModalCta = {
   NSFW_CHANNEL_AGREE_CTA: "nsfw_channel_agree_cta",
   NSFW_CHANNEL_DISAGREE_CTA: "nsfw_channel_disagree_cta",

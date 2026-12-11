@@ -38,7 +38,7 @@ let closure_6 = asyncGeneratorStep(async (arg0) => {
   const iter = (async (arg0) => {
     closure_1 = tmp2;
     const attachmentUrl = nativeEvent.nativeEvent.data.attachmentUrl;
-    await "formatToPlainString";
+    await "format";
     if (1 === tmp5) {
       if (arg0 === 1) {
         c4 = 3;
@@ -88,7 +88,7 @@ let closure_5 = asyncGeneratorStep(async (arg0) => {
   const iter = (async (arg0) => {
     closure_2 = tmp2;
     ({ attachmentUrl: closure_130_0, fileName: closure_130_1 } = nativeEvent.nativeEvent.data);
-    await "formatToPlainString";
+    await "format";
     if (1 === tmp5) {
       if (arg0 === 1) {
         c5 = 3;
@@ -142,7 +142,7 @@ let closure_4 = asyncGeneratorStep(async (arg0) => {
   const iter = (async (arg0) => {
     closure_1 = tmp2;
     const attachmentUrl = nativeEvent.nativeEvent.data.attachmentUrl;
-    await "formatToPlainString";
+    await "format";
     if (1 === tmp5) {
       if (arg0 === 1) {
         c4 = 3;
@@ -183,7 +183,7 @@ obj.onLongPressAttachmentLink = function onLongPressAttachmentLink() {
   return applyArgumentsResult;
 };
 obj.onTapMention = function onTapMention(nativeEvent) {
-  const nativeSyntheticEventData = parsedUserId(11918).getNativeSyntheticEventData(nativeEvent);
+  const nativeSyntheticEventData = parsedUserId(11931).getNativeSyntheticEventData(nativeEvent);
   ({ userId, channelId, roleName, parsedUserId } = nativeSyntheticEventData);
   ({ roleId, guildId } = nativeSyntheticEventData);
   if (null != userId) {
@@ -196,7 +196,7 @@ obj.onTapMention = function onTapMention(nativeEvent) {
       if (null != guildId) {
         const obj3 = { guildId, roleId, channelId };
         ActionSheetActionCreatorsDefault.openLazy(
-          parsedUserId(2125)(12133, dependencyMap.paths),
+          parsedUserId(2125)(12146, dependencyMap.paths),
           "RoleMembersActionSheet",
           obj3,
         );
@@ -206,14 +206,14 @@ obj.onTapMention = function onTapMention(nativeEvent) {
       if (null != guildId) {
         const obj5 = { guildId, roleId: null, channelId: null };
         const obj6 = ActionSheetActionCreatorsDefault;
-        const tmp10 = parsedUserId(2125)(12133, dependencyMap.paths);
+        const tmp10 = parsedUserId(2125)(12146, dependencyMap.paths);
         obj5.roleId = SnowflakeUtilsDefault.castGuildIdAsEveryoneGuildRoleId(guildId);
         obj5.channelId = channelId;
         obj6.openLazy(tmp10, "RoleMembersActionSheet", obj5);
       }
     }
     if (null == roleName) {
-      const DeveloperMode = parsedUserId(5062).DeveloperMode;
+      const DeveloperMode = parsedUserId(5066).DeveloperMode;
       if (DeveloperMode.getSetting()) {
         if (null != parsedUserId) {
           const obj7 = { secondaryConfirmText: null, onConfirmSecondary: null };
@@ -238,7 +238,7 @@ obj.onTapMention = function onTapMention(nativeEvent) {
       obj11 = {};
     }
   }
-  let obj = parsedUserId(11918);
+  let obj = parsedUserId(11931);
 };
 obj.onTapTimestamp = function onTapTimestamp(nativeEvent) {
   ToastUtils.presentTimestamp(nativeEvent.nativeEvent.node.full);

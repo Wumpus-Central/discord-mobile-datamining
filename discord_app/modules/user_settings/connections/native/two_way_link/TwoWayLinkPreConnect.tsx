@@ -20,7 +20,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let closure_11 = new LoggerDefault("TwoWayLink");
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_12 = createStyles.createStyles({ image: { marginBottom: 32 }, redirect: { marginTop: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting(
@@ -65,7 +65,7 @@ export function TwoWayLinkPreConnect(platformType) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -130,7 +130,7 @@ export function TwoWayLinkPreConnect(platformType) {
               return obj7;
             } else {
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
             const obj3 = tmp3(tmp56[12]);
           } else if (arg0 === 1) {
@@ -146,7 +146,7 @@ export function TwoWayLinkPreConnect(platformType) {
             c3 = 0;
             if (!closure_129_7.current) {
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               let tmp12 = tmp3(tmp56[13]);
               let getCallbackParamsFromURL = tmp12.openURL;

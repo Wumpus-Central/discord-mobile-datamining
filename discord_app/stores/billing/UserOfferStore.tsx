@@ -61,6 +61,7 @@ function handleSubscriptionStoreUpdate() {
   if (flag) {
     closure_19.userDiscountOffers = applyDefault.pick(closure_19.userDiscountOffers, closure_1_11);
     closure_19.userTrialOffers = {};
+    closure_19.availableNudge = null;
     flag = true;
   }
   return flag;
@@ -83,10 +84,10 @@ let cooldownExpirationTimestamps = {
   userOffersLastFetchedAtDate: "isArray",
   userTrialOffers: {},
   userDiscountOffers: {},
-  userDiscounts: "\u{1F1F2}\u{1F1E9}",
-  isFetching: 6,
-  lastFetchSuccessful: 1512,
-  shouldTriggerOffer: "TRANSPARENT",
+  userDiscounts: null,
+  isFetching: false,
+  lastFetchSuccessful: null,
+  shouldTriggerOffer: null,
   cooldownExpirationTimestamps: {
     [OfferTriggerTypes.CHANNEL_OPENED]: 0,
     [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0,
@@ -94,6 +95,7 @@ let cooldownExpirationTimestamps = {
     [OfferTriggerTypes.USER_PROFILE_ACTION]: 0,
     [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0,
   },
+  availableNudge: "TRANSPARENT",
 };
 let closure_19 = cooldownExpirationTimestamps;
 const PersistedStore = initializeDefault.PersistedStore;
@@ -148,6 +150,7 @@ prototype["initialize"] = function initialize(userTrialOffers) {
         return items;
       }),
     );
+    obj.availableNudge = null;
     let tmp = obj;
   } else {
     tmp = obj;
@@ -299,6 +302,13 @@ prototype["getAlmostExpiringDiscountOffersForReminder"] = function getAlmostExpi
     return someResult;
   });
 };
+prototype["getAvailableNudge"] = function getAvailableNudge() {
+  let availableNudge = null;
+  if (!obj.isPremium(UserStore.getCurrentUser())) {
+    availableNudge = closure_19.availableNudge;
+  }
+  return availableNudge;
+};
 prototype["getAcknowledgedOffers"] = function getAcknowledgedOffers(arg0) {
   closure_0 = arg0;
   const currentUser = UserStore.getCurrentUser();
@@ -394,6 +404,7 @@ prototype["forceReset"] = function forceReset() {
   closure_19.userDiscountOffers = {};
   closure_19.userOffersLastFetchedAtDate = undefined;
   closure_19.isFetching = false;
+  closure_19.availableNudge = null;
   closure_19.shouldTriggerOffer = false;
   closure_19.cooldownExpirationTimestamps = {
     [closure_1_16.CHANNEL_OPENED]: 0,
@@ -498,6 +509,16 @@ let items = [
       return obj;
     }
   },
+  (arg0) => {
+    let tmp = arg0;
+    if (null != arg0) {
+      const obj = {};
+      const merged = Object.assign(arg0);
+      obj.availableNudge = null;
+      tmp = obj;
+    }
+    return tmp;
+  },
 ];
 UserOfferStore.migrations = items;
 const userOfferStore = new UserOfferStore(DispatcherDefault, {
@@ -514,12 +535,13 @@ const userOfferStore = new UserOfferStore(DispatcherDefault, {
     closure_19.userOffersLastFetchedAtDate = Date.now();
   },
   BILLING_USER_OFFER_FETCH_SUCCESS: function handleUserOfferFetchSuccess(arg0) {
-    ({ userTrialOffer, userDiscountOffer, shouldTriggerOffer } = arg0);
+    ({ userTrialOffer, userDiscountOffer, shouldTriggerOffer, availableNudge } = arg0);
     if (tmp) {
       closure_19.userTrialOffers = {};
       closure_19.userDiscountOffers = {};
       closure_19.userOffersLastFetchedAtDate = undefined;
       closure_19.isFetching = false;
+      closure_19.availableNudge = null;
       if (!shouldTriggerOffer) {
         closure_19.shouldTriggerOffer = false;
         cooldownExpirationTimestamps = {};
@@ -545,6 +567,10 @@ const userOfferStore = new UserOfferStore(DispatcherDefault, {
       shouldTriggerOffer = false;
     }
     closure_19.shouldTriggerOffer = shouldTriggerOffer;
+    if (availableNudge == null) {
+      availableNudge = null;
+    }
+    closure_19.availableNudge = availableNudge;
     tmp = null == userTrialOffer && null == userDiscountOffer;
   },
   BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS: function handleUserOfferAcknowledgedSuccess(arg0) {
@@ -568,6 +594,7 @@ const userOfferStore = new UserOfferStore(DispatcherDefault, {
     closure_19.userDiscountOffers = {};
     closure_19.userOffersLastFetchedAtDate = undefined;
     closure_19.isFetching = false;
+    closure_19.availableNudge = null;
     closure_19.shouldTriggerOffer = false;
     closure_19.cooldownExpirationTimestamps = {
       [closure_1_16.CHANNEL_OPENED]: 0,
@@ -613,10 +640,12 @@ const userOfferStore = new UserOfferStore(DispatcherDefault, {
       closure_19.userTrialOffers[userTrialOffer.trialId] = userTrialOffer;
       closure_19.userDiscountOffers = {};
       closure_19.shouldTriggerOffer = false;
+      closure_19.availableNudge = null;
     } else if (null != userDiscountOffer) {
       closure_19.userDiscountOffers[userDiscountOffer.discountId] = userDiscountOffer;
       closure_19.userTrialOffers = {};
       closure_19.shouldTriggerOffer = false;
+      closure_19.availableNudge = null;
     } else if (true === triggerSuccess) {
       closure_19.shouldTriggerOffer = false;
     }
@@ -629,6 +658,7 @@ const userOfferStore = new UserOfferStore(DispatcherDefault, {
     closure_19.userDiscountOffers = {};
     closure_19.userOffersLastFetchedAtDate = undefined;
     closure_19.isFetching = false;
+    closure_19.availableNudge = null;
     closure_19.shouldTriggerOffer = false;
     closure_19.cooldownExpirationTimestamps = {
       [closure_1_16.CHANNEL_OPENED]: 0,

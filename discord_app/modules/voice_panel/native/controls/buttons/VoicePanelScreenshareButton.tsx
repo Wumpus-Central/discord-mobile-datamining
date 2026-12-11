@@ -68,11 +68,11 @@ function ScreenshareButtonInner(arg0) {
 const jsx = fn(21).jsx;
 const MetaQuestUtils = fn(1631);
 if (MetaQuestUtils.isMetaQuest()) {
-  let MobilePhoneShareIcon = fn(13523).ScreenArrowIcon;
+  let MobilePhoneShareIcon = fn(13540).ScreenArrowIcon;
 } else {
-  MobilePhoneShareIcon = fn(18736).MobilePhoneShareIcon;
+  MobilePhoneShareIcon = fn(18758).MobilePhoneShareIcon;
 }
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_7 = createStyles.createStyles({
   iconContainer: {
     position: "absolute",

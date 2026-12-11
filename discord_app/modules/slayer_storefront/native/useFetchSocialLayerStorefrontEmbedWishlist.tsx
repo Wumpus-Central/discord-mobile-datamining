@@ -13,8 +13,8 @@ const require = globalThis.__r;
 require = fn;
 let closure_8 = {
   user: "Array",
-  profile: "formatToPlainString",
-  wishlistId: "defineProperty",
+  profile: "format",
+  wishlistId: "default",
   wishlist: "app",
   updatedAt: "overlay",
   storedUpdatedAt: "profile_widget",

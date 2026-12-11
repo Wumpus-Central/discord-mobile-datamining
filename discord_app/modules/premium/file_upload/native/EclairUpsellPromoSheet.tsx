@@ -9,10 +9,10 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticsPages: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 const obj2 = { illustration: { alignItems: "center", gap: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -39,7 +39,7 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     }
   }, items);
   const tmp = closure_10();
-  const unmountEffect = markAsDismissed(5768).useUnmountEffect(() => {
+  const unmountEffect = markAsDismissed(5771).useUnmountEffect(() => {
     callback(ref.current);
   });
   const items1 = [callback];
@@ -47,7 +47,7 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.TAKE_ACTION);
     openUserSettings.openUserSettings({ screen: constants2.PREMIUM });
   }, items1);
-  let obj = markAsDismissed(5768);
+  let obj = markAsDismissed(5771);
   ({ loading, onPress } = usePremiumFeatureUpsellGetNitroDefault(
     true,
     callback1,
@@ -63,15 +63,15 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items3);
   const tmp5 = usePremiumFeatureUpsellGetNitroDefault(true, callback1, constants.PREMIUM_UPSELL_FILE_UPLOAD);
-  const eclairAnnouncementCopy = markAsDismissed(19880).getEclairAnnouncementCopy(
-    markAsDismissed(19881).EclairAnnouncementVariant.UPSELL,
+  const eclairAnnouncementCopy = markAsDismissed(19911).getEclairAnnouncementCopy(
+    markAsDismissed(19912).EclairAnnouncementVariant.UPSELL,
   );
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: null, title: null, description: null, onDismiss: null, actions: null };
   const obj4 = { style: tmp.illustration, children: null };
   const items4 = [
-    closure_8(markAsDismissed(19874).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
-    closure_8(markAsDismissed(6867).Badge, { type: "beta", variant: "primary" }),
+    closure_8(markAsDismissed(19905).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }),
+    closure_8(markAsDismissed(6872).Badge, { type: "beta", variant: "primary" }),
   ];
   obj4.children = items4;
   obj3.illustration = closure_9(onPress, obj4);
@@ -86,6 +86,6 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     tmp10 = callback2;
   }
   obj5.onPress = tmp10;
-  obj3.actions = closure_8(markAsDismissed(5773).Button, obj5);
-  return closure_8(markAsDismissed(10791).PromoSheet, obj3);
+  obj3.actions = closure_8(markAsDismissed(5776).Button, obj5);
+  return closure_8(markAsDismissed(10800).PromoSheet, obj3);
 }

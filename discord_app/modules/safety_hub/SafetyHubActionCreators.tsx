@@ -27,7 +27,7 @@ let closure_11 = async function _getSafetyHubData() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -232,7 +232,7 @@ let closure_11 = async function _getSafetyHubData() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp11) {
       c0 = tmp;
@@ -254,7 +254,7 @@ let closure_12 = async function _getSafetyHubDataForClassification() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -319,7 +319,7 @@ let closure_12 = async function _getSafetyHubDataForClassification() {
                         items = [first];
                       }
                       found.flagged_content = items;
-                      obj3 = classificationId(8034);
+                      obj3 = classificationId(8039);
                     }
                   }
                   const obj2 = {
@@ -380,7 +380,7 @@ let closure_12 = async function _getSafetyHubDataForClassification() {
                       items = [first];
                     }
                     found.flagged_content = items;
-                    obj3 = classificationId(8034);
+                    obj3 = classificationId(8039);
                   }
                 }
                 const obj2 = {
@@ -413,7 +413,7 @@ let closure_12 = async function _getSafetyHubDataForClassification() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp11) {
         c1 = tmp;
@@ -438,7 +438,7 @@ let closure_13 = async function _requestReview(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -508,7 +508,7 @@ let closure_13 = async function _requestReview(arg0) {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp15) {
         c3 = tmp;
@@ -531,7 +531,7 @@ let closure_14 = async function _requestSuspendedUserAgeVerification() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -598,7 +598,7 @@ let closure_14 = async function _requestSuspendedUserAgeVerification() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp5) {
         c1 = tmp;
@@ -628,7 +628,7 @@ let closure_16 = async function _checkSuspendedUserAgeVerification() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -701,7 +701,7 @@ let closure_16 = async function _checkSuspendedUserAgeVerification() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp5) {
       c0 = tmp;
@@ -733,7 +733,7 @@ let closure_18 = async function _checkSuspendedUserAgeVerificationV() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -808,7 +808,7 @@ let closure_18 = async function _checkSuspendedUserAgeVerificationV() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp5) {
         c1 = tmp;
@@ -817,7 +817,7 @@ let closure_18 = async function _checkSuspendedUserAgeVerificationV() {
     }
   })();
 };
-const SafetyHubConstants = fn(8035);
+const SafetyHubConstants = fn(8040);
 ({
   AGE_CHECK_POLL_INTERVAL_MS: closure_6,
   AGE_CHECK_MAX_POLL_ATTEMPTS: metroImportDefault,

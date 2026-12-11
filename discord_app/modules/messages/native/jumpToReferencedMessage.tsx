@@ -18,7 +18,7 @@ let closure_4 = async function _jumpToReferencedMessage(arg0) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

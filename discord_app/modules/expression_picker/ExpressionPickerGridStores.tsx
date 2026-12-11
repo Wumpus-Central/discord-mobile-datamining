@@ -1,6 +1,6 @@
 // discord_app/modules/expression_picker/ExpressionPickerGridStores.tsx
 import identity_mod from "../../../_runtime/metro/01260__.js";
-import module_5829_mod from "../../../_runtime/metro/05829__.js";
+import module_5832_mod from "../../../_runtime/metro/05832__.js";
 import size from "../../../_runtime/metro/00002__.js";
 
 let closure_2 = Object.freeze({
@@ -13,8 +13,8 @@ let closure_2 = Object.freeze({
 });
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-let module_5829 = module_5829_mod;
-let withEqualityFnResult = identity(module_5829.subscribeWithSelector(() => closure_1_2));
+let module_5832 = module_5832_mod;
+let withEqualityFnResult = identity(module_5832.subscribeWithSelector(() => closure_1_2));
 let store = {
   useStore: withEqualityFnResult,
   getState() {
@@ -35,7 +35,7 @@ let store = {
         inspectedExpressionPosition: {
           rowIndex: 0,
           columnIndex: 0,
-          source: withEqualityFnResult(11086).InspectedExpressionChangeSource.INITIAL_FOCUS,
+          source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
         },
       };
       return state.setState(obj);
@@ -63,8 +63,8 @@ let store = {
 };
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-let module_5829 = module_5829_mod;
-const withEqualityFn1Result = identity(module_5829.subscribeWithSelector(() => closure_1_2));
+let module_5832 = module_5832_mod;
+const withEqualityFn1Result = identity(module_5832.subscribeWithSelector(() => closure_1_2));
 const store1 = {
   useStore: withEqualityFn1Result,
   getState() {
@@ -85,7 +85,7 @@ const store1 = {
         inspectedExpressionPosition: {
           rowIndex: 0,
           columnIndex: 0,
-          source: withEqualityFnResult(11086).InspectedExpressionChangeSource.INITIAL_FOCUS,
+          source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
         },
       };
       return state.setState(obj);
@@ -113,8 +113,8 @@ const store1 = {
 };
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-let module_5829 = module_5829_mod;
-const withEqualityFn2Result = identity(module_5829.subscribeWithSelector(() => closure_1_2));
+let module_5832 = module_5832_mod;
+const withEqualityFn2Result = identity(module_5832.subscribeWithSelector(() => closure_1_2));
 const store2 = {
   useStore: withEqualityFn2Result,
   getState() {
@@ -135,7 +135,7 @@ const store2 = {
         inspectedExpressionPosition: {
           rowIndex: 0,
           columnIndex: 0,
-          source: withEqualityFnResult(11086).InspectedExpressionChangeSource.INITIAL_FOCUS,
+          source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
         },
       };
       return state.setState(obj);
@@ -163,8 +163,8 @@ const store2 = {
 };
 let identity = identity_mod;
 identity = identity.createWithEqualityFn();
-let module_5829 = module_5829_mod;
-const withEqualityFn3Result = identity(module_5829.subscribeWithSelector(() => closure_1_2));
+let module_5832 = module_5832_mod;
+const withEqualityFn3Result = identity(module_5832.subscribeWithSelector(() => closure_1_2));
 let c0 = withEqualityFn3Result;
 const store3 = {
   useStore: withEqualityFn3Result,
@@ -186,7 +186,7 @@ const store3 = {
         inspectedExpressionPosition: {
           rowIndex: 0,
           columnIndex: 0,
-          source: withEqualityFnResult(11086).InspectedExpressionChangeSource.INITIAL_FOCUS,
+          source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
         },
       };
       return state.setState(obj);
@@ -217,7 +217,7 @@ const result = size.fileFinishedImporting("modules/expression_picker/ExpressionP
 export default function createStore() {
   const withEqualityFn = _undefined(1260).createWithEqualityFn();
   let obj = _undefined(1260);
-  const withEqualityFnResult = withEqualityFn(_undefined(5829).subscribeWithSelector(() => closure_1_2));
+  const withEqualityFnResult = withEqualityFn(_undefined(5832).subscribeWithSelector(() => closure_1_2));
   _undefined = withEqualityFnResult;
   const store = {
     useStore: withEqualityFnResult,
@@ -239,7 +239,7 @@ export default function createStore() {
           inspectedExpressionPosition: {
             rowIndex: 0,
             columnIndex: 0,
-            source: withEqualityFnResult(11086).InspectedExpressionChangeSource.INITIAL_FOCUS,
+            source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS,
           },
         };
         return state.setState(obj);

@@ -33,7 +33,7 @@ const prototype = function NativeNotificationsManager() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -158,7 +158,7 @@ const prototype = function NativeNotificationsManager() {
                 if (null == closure_133_3) {
                   c8 = 0;
                   c10 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } else {
                   const _Map = Map;
                   const map = new Map();

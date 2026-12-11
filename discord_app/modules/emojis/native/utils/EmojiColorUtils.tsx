@@ -16,7 +16,7 @@ let closure_6 = async function _getFromCacheOrFallback2(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -45,7 +45,7 @@ let closure_6 = async function _getFromCacheOrFallback2(arg0) {
           closure_129_5 = undefined;
           c2 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -104,7 +104,7 @@ let closure_6 = async function _getFromCacheOrFallback2(arg0) {
 let closure_7 = async function _getEmojiDominantColors() {
   closure_2 = tmp2;
   ({ emoji: closure_130_0, emojiSource: closure_130_1 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   await (function _getFromCacheOrFallback() {
     const self = this;
     const apply = closure_1_6.apply;

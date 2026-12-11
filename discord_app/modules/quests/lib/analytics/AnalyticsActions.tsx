@@ -199,7 +199,7 @@ let closure_13 = async function _getCommonClickEventProperties() {
     impressionId: closure_130_4,
     clickId: closure_130_5,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const _Date = Date;
   closure_130_6 = Date.now();
   await closure_131_0(closure_131_2[14]).getAdUser(closure_131_0(closure_131_2[10]).getQuestContentName(closure_130_0));
@@ -248,7 +248,7 @@ let closure_14 = async function _trackQuestContentClicked(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -287,7 +287,7 @@ let closure_14 = async function _trackQuestContentClicked(arg0) {
           let adTrafficMetadataSealed;
           c9 = 1;
           c10 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -356,7 +356,7 @@ let closure_14 = async function _trackQuestContentClicked(arg0) {
         obj6.sourceQuestContent = closure_135_8;
         set(obj6);
         c10 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp29) {
       c10 = tmp;
@@ -375,7 +375,7 @@ let closure_15 = async function _trackAdContentClicked(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -415,7 +415,7 @@ let closure_15 = async function _trackAdContentClicked(arg0) {
           } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -459,7 +459,7 @@ let closure_15 = async function _trackAdContentClicked(arg0) {
         obj5.sourceQuestContent = closure_132_9;
         dependencyMap(obj5);
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp16) {
       c6 = tmp;

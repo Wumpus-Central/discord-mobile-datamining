@@ -83,7 +83,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -135,7 +135,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -172,7 +172,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
                     return obj;
                   }
                   c0 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } catch (tmp13) {
                   c0 = tmp;
                   throw tmp13;
@@ -190,7 +190,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
           };
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -277,7 +277,7 @@ let closure_12 = async function _maybeJoinEmbeddedActivity(arg0) {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp33) {
       c4 = tmp;

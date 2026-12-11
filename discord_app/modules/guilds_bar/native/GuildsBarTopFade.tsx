@@ -2,7 +2,7 @@
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import utils_ColorUtils from "../../../../discord_common/js/shared/utils/ColorUtils.tsx";
 import _modDef1659 from "../../../../_runtime/metro/01659__.js";
-import LinearGradientDefault from "../../../../_runtime/05786_LinearGradient.js";
+import LinearGradientDefault from "../../../../_runtime/05789_LinearGradient.js";
 import useAppFrameDefault from "../../main_tabs_v2/native/useAppFrame.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -77,7 +77,7 @@ const jsx = fn(21).jsx;
 const PX_4 = nativeDefault.space.PX_4;
 const start = { x: 0, y: 0 };
 const end = { x: 0, y: 1 };
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_8 = createStyles.createStyles({
   container: { position: "absolute", top: 0, left: 0, right: 0, height: PX_4 },
   gradient: { flex: 1 },

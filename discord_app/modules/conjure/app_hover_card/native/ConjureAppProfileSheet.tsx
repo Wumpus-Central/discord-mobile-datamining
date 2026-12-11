@@ -4,7 +4,7 @@ import ActionSheetActionCreatorsDefault from "../../../action_sheet/native/Actio
 import conjureSharedProjectSurfaces from "../../share/conjureSharedProjectSurfaces.tsx";
 import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator.tsx";
 import openConjureAppProfileSheet from "openConjureAppProfileSheet.tsx";
-import useConjureProjectCreator from "../../projects/useConjureProjectCreator.tsx";
+import useConjureProjectPeople from "../../projects/useConjureProjectPeople.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
@@ -13,7 +13,7 @@ function hideSheet() {
 }
 function Creator(arg0) {
   ({ project, guildId } = arg0);
-  const creator = useConjureProjectCreator.useConjureProjectPeople(project).creator;
+  const creator = useConjureProjectPeople.useConjureProjectPeople(project).creator;
   let tmp2 = null;
   if (null != creator) {
     const obj2 = { creator, guildId, onClose: hideSheet };
@@ -24,7 +24,7 @@ function Creator(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { state: { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 }, notice: { flexShrink: 1 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

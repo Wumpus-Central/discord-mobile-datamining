@@ -128,7 +128,7 @@ let closure_21 = async function _jumpToMessageOrToast() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -162,7 +162,7 @@ let closure_21 = async function _jumpToMessageOrToast() {
             const obj = closure_131_0(closure_131_2[42]);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp14) {
         c5 = tmp;
@@ -171,12 +171,12 @@ let closure_21 = async function _jumpToMessageOrToast() {
     }
   })();
 };
-const getSection = fn(9953).getSection;
+const getSection = fn(9964).getSection;
 const Constants = fn(1071);
 ({ AnalyticsLocations: map1, LinkingTypes: closure_14, Routes: closure_15 } = Constants);
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const StaticChannelRoute = fn(5094).StaticChannelRoute;
-const NotificationTypes = fn(5910).NotificationTypes;
+const StaticChannelRoute = fn(5098).StaticChannelRoute;
+const NotificationTypes = fn(5913).NotificationTypes;
 const constants3 = fn(1112).OpenThreadAnalyticsLocations;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/messages/native/handlers/handleMessagesTapLink.tsx");
@@ -206,11 +206,11 @@ export function handleMessagesTapLink(tapLinkData) {
                 const obj17 = ActionSheetActionCreatorsDefault;
                 const obj7 = { guildId: guild_id };
                 obj17.openLazy(
-                  asyncRequireImpl(9367, dependencyMap.paths),
+                  asyncRequireImpl(9378, dependencyMap.paths),
                   "GuildProfileActionSheet:" + guild_id,
                   obj7,
                 );
-                const tmp95 = asyncRequireImpl(9367, dependencyMap.paths);
+                const tmp95 = asyncRequireImpl(9378, dependencyMap.paths);
               }
             }
             break;
@@ -450,7 +450,7 @@ export function handleMessagesTapLink(tapLinkData) {
                   constants.MESSAGE_EMBED,
                 );
               } else {
-                const tmp104 = asyncRequireImpl(12053, dependencyMap.paths);
+                const tmp104 = asyncRequireImpl(12066, dependencyMap.paths);
                 const obj45 = { location: constants.MESSAGE_EMBED, messageId: data.message.id, notificationType: null };
                 let TOP_MESSAGE_PUSH = data.notificationType;
                 if (TOP_MESSAGE_PUSH == null) {

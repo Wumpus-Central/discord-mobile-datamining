@@ -17,7 +17,7 @@ let closure_13 = async function _navigateToGuild(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -50,7 +50,7 @@ let closure_13 = async function _navigateToGuild(arg0) {
           closure_129_6 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -90,7 +90,7 @@ let closure_13 = async function _navigateToGuild(arg0) {
         };
         closure_130_1(closure_130_3[7]).track(closure_130_12.GUILD_DISCOVERY_GUILD_SELECTED, obj9);
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp28) {
       c4 = tmp;
@@ -98,7 +98,7 @@ let closure_13 = async function _navigateToGuild(arg0) {
     }
   }
 };
-const GlobalDiscoveryServersConstants = fn(9237);
+const GlobalDiscoveryServersConstants = fn(9248);
 ({
   GlobalDiscoveryServerTab: closure_6,
   FEATURED_GUILDS_CACHE_DURATION: metroImportDefault,
@@ -283,15 +283,16 @@ export function fromDiscoverableGuildSearchResult(id) {
     presenceCount: null,
     memberCount: null,
     premiumSubscriptionCount: "isArray",
-    preferredLocale: "round",
-    discoverySplash: null,
-    emojis: [],
+    preferredLocale: "code",
+    discoverySplash: "fileBytes",
+    emojis: "t",
   };
   ({
     approximate_presence_count: obj.presenceCount,
     approximate_member_count: obj.memberCount,
     discovery_splash: obj.discoverySplash,
   } = id);
+  obj.emojis = [];
   return obj;
 }
 export function getLanguageCodeFallback() {

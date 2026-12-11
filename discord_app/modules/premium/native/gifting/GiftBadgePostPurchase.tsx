@@ -3,7 +3,7 @@ import initialize from "../../../../../discord_common/js/packages/flux/index.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef2975 from "../../gifting/GiftingBadge.messages.js";
+import _modDef2977 from "../../gifting/GiftingBadge.messages.js";
 import dismissible_content from "../../../../../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx";
 import DismissibleContentUnsafeUtils from "../../../dismissible_content/DismissibleContentUnsafeUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
@@ -25,26 +25,26 @@ function PostPurchaseFooter(onSendGift) {
   const obj = { style: closure_12(useSafeAreaInsetsDefault().bottom).footer, children: null };
   const callback1 = noop.useCallback(() => {
     ModalActionCreatorsDefault.pop();
-    const rootNavigationRef = onSendGift(5414).getRootNavigationRef();
+    const rootNavigationRef = onSendGift(5418).getRootNavigationRef();
     if (rootNavigationRef != null) {
       rootNavigationRef.navigate("you");
     }
   }, []);
   const obj2 = { grow: true, variant: "primary", icon: null, text: null, onPress: null };
   const tmp = closure_12(useSafeAreaInsetsDefault().bottom);
-  obj2.icon = closure_10(onSendGift(12582).GiftIcon, {
+  obj2.icon = closure_10(onSendGift(12599).GiftIcon, {
     size: "sm",
     color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT,
   });
   const intl = onSendGift(1113).intl;
-  obj2.text = intl.string(_modDef2975.g86YiI);
+  obj2.text = intl.string(_modDef2977.g86YiI);
   obj2.onPress = callback;
-  const items1 = [closure_10(onSendGift(5773).Button, obj2)];
+  const items1 = [closure_10(onSendGift(5776).Button, obj2)];
   const obj4 = { grow: true, variant: "secondary", text: null, onPress: null };
   const intl2 = onSendGift(1113).intl;
-  obj4.text = intl2.string(_modDef2975["sa/cfM"]);
+  obj4.text = intl2.string(_modDef2977["sa/cfM"]);
   obj4.onPress = callback1;
-  items1[1] = closure_10(onSendGift(5773).Button, obj4);
+  items1[1] = closure_10(onSendGift(5776).Button, obj4);
   obj.children = items1;
   return closure_11(View, obj);
 }
@@ -88,8 +88,8 @@ function LevelUpScreen(newTier) {
   let isBadgeUnreadStateEnabled;
   ({ simulatedProgress, currentTier, onSendGift } = newTier);
   let tmp3 = closure_12(isBadgeUnreadStateEnabled(1634)().bottom);
-  const giftingBadgeTierIconUrl = newTier(10488).getGiftingBadgeTierIconUrl(newTier);
-  let obj = newTier(10488);
+  const giftingBadgeTierIconUrl = newTier(10497).getGiftingBadgeTierIconUrl(newTier);
+  let obj = newTier(10497);
   items = [BadgeDirectoryStore];
   const items1 = [newTier.key];
   const stateFromStores = newTier(504).useStateFromStores(
@@ -117,7 +117,7 @@ function LevelUpScreen(newTier) {
     });
   }
   const effect = noop.useEffect(() => {
-    const result = newTier(5670).triggerHapticFeedback(isBadgeUnreadStateEnabled(5671).IMPACT_HEAVY);
+    const result = newTier(5673).triggerHapticFeedback(isBadgeUnreadStateEnabled(5674).IMPACT_HEAVY);
   }, []);
   const items2 = [isBadgeUnreadStateEnabled];
   const effect1 = noop.useEffect(() => {
@@ -131,13 +131,13 @@ function LevelUpScreen(newTier) {
   let tmp12Result = null != giftingBadgeTierIconUrl;
   if (tmp12Result) {
     const obj7 = { icon: giftingBadgeTierIconUrl, size: 140 };
-    tmp12Result = closure_10(tmp(10489), obj7);
+    tmp12Result = closure_10(tmp(10498), obj7);
   }
   obj6.children = tmp12Result;
   const items3 = [closure_10(View, obj6)];
   const obj8 = { style: tmp3.levelUpBody, children: null };
   const items4 = [
-    closure_10(isBadgeUnreadStateEnabled(13936), {
+    closure_10(isBadgeUnreadStateEnabled(13953), {
       progress: simulatedProgress,
       currentTier,
       newTier,
@@ -151,8 +151,8 @@ function LevelUpScreen(newTier) {
   if (str == null) {
     str = "";
   }
-  obj11.children = intl.format(isBadgeUnreadStateEnabled(2975).k8MmO8, { tierName: str });
-  const items5 = [closure_10(newTier(5759).Text, obj11)];
+  obj11.children = intl.format(isBadgeUnreadStateEnabled(2977).k8MmO8, { tierName: str });
+  const items5 = [closure_10(newTier(5762).Text, obj11)];
   let tmp12Result2 = null != nextTier && null != giftsToNextTier;
   if (tmp12Result2) {
     tmp12Result2 = giftsToNextTier > 0;
@@ -166,8 +166,8 @@ function LevelUpScreen(newTier) {
       str2 = "";
     }
     obj13.nextTierName = str2;
-    obj12.children = intl2.format(tmp(2975)["6QVlxw"], obj13);
-    tmp12Result2 = closure_10(tmp4(5759).Text, obj12);
+    obj12.children = intl2.format(tmp(2977)["6QVlxw"], obj13);
+    tmp12Result2 = closure_10(tmp4(5762).Text, obj12);
   }
   items5[1] = tmp12Result2;
   obj10.children = items5;
@@ -180,16 +180,16 @@ function LevelUpScreen(newTier) {
   return closure_11(View, obj4);
 }
 const View = fn(17).View;
-const GiftingBadgeConstants = fn(13933);
+const GiftingBadgeConstants = fn(13950);
 ({
   getRemainingGiftsToNextTier: closure_6,
   getTierForProgress: metroImportDefault,
   getNextTierForProgress: closure_8,
 } = GiftingBadgeConstants);
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_12 = createStyles.createStyles((arg0) => {
   const obj = {
     screenContainer: { flex: 1 },
@@ -300,11 +300,11 @@ export default function GiftBadgePostPurchase(arg0) {
         onSendGift: null,
       };
       const obj4 = { nextTier: str2 };
-      obj3.title = intl2.formatToPlainString(_modDef2975.KjdBPz, obj4);
+      obj3.title = intl2.formatToPlainString(_modDef2977.KjdBPz, obj4);
       const intl3 = util.intl;
-      obj3.description = intl3.string(_modDef2975.oqDrEM);
+      obj3.description = intl3.string(_modDef2977.oqDrEM);
       const intl4 = util.intl;
-      obj3.progressBarTitle = intl4.string(_modDef2975["Ka5s+Q"]);
+      obj3.progressBarTitle = intl4.string(_modDef2977["Ka5s+Q"]);
       obj3.progress = sum;
       obj3.currentTier = tmp26;
       obj3.nextTier = tmp8;
@@ -321,9 +321,9 @@ export default function GiftBadgePostPurchase(arg0) {
         onSendGift: null,
       };
       const intl5 = util.intl;
-      obj5.title = intl5.string(_modDef2975["/rBQud"]);
+      obj5.title = intl5.string(_modDef2977["/rBQud"]);
       const intl6 = util.intl;
-      obj5.description = intl6.string(_modDef2975.DDQMlx);
+      obj5.description = intl6.string(_modDef2977.DDQMlx);
       let name;
       if (tmp24 != null) {
         name = tmp24.name;
@@ -336,7 +336,7 @@ export default function GiftBadgePostPurchase(arg0) {
           name1 = tmp24.name;
         }
         const obj6 = { tierName: name1 };
-        str = intl.formatToPlainString(_modDef2975.bwyQt8, obj6);
+        str = intl.formatToPlainString(_modDef2977.bwyQt8, obj6);
       }
       obj5.progressBarTitle = str;
       obj5.progress = sum;

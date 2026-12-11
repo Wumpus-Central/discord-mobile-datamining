@@ -1,7 +1,7 @@
 // discord_app/modules/favorites/hooks/useFavoritesGuildResetAction.tsx
 import router_utils from "../../routing/router_utils.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef3959 from "../intl/FavoritesGuild.messages.js";
+import _modDef3961 from "../intl/FavoritesGuild.messages.js";
 import UserSettings from "../../user_settings/UserSettings.tsx";
 import FavoritesUtils from "../FavoritesUtils.tsx";
 import FavoritesActionCreators from "../FavoritesActionCreators.tsx";
@@ -27,9 +27,9 @@ export default function useFavoritesGuildResetAction() {
     const tmpResult2 = FavoritesActionCreators;
   }, []);
   const intl = util.intl;
-  obj.label = intl.string(_modDef3959.YkET6R);
+  obj.label = intl.string(_modDef3961.YkET6R);
   const intl2 = util.intl;
-  obj.subLabel = intl2.string(_modDef3959.ZzcwNk);
+  obj.subLabel = intl2.string(_modDef3961.ZzcwNk);
   obj.perform = callback;
   return obj;
 }

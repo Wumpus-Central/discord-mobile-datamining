@@ -181,9 +181,9 @@ function handleUserSettingsProtoStoreUpdate() {
     user = undefined;
   }
 }
-const isGuildTextChannelType = fn(5091).isGuildTextChannelType;
+const isGuildTextChannelType = fn(5095).isGuildTextChannelType;
 const dependencyMap = fn(1242).BACKGROUND_GRADIENT_PRESETS_MAP;
-const HexagonCampaignPerk = fn(5263).HexagonCampaignPerk;
+const HexagonCampaignPerk = fn(5267).HexagonCampaignPerk;
 const SystemThemeState = fn(1196).SystemThemeState;
 let closure_15 = true;
 let c16 = false;
@@ -425,22 +425,20 @@ const clientThemesBackgroundStore = new ClientThemesBackgroundStore(DispatcherDe
     channelId = channelId.channelId;
     if (null != channelId) {
       if (null != channelId.guildId) {
-        if (
-          !obj2.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.CLIENT_THEMES_COACHMARK)
-        ) {
-          if (tmp6Result.ageEligibleForPremiumUpsell(tmp)) {
+        if (!obj.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.CLIENT_THEMES_COACHMARK)) {
+          if (tmp2Result.ageEligibleForPremiumUpsell(tmp)) {
             const channel = ChannelStore.getChannel(channelId);
-            let tmp4 = null != channel;
-            if (tmp4) {
-              tmp4 = isGuildTextChannelType(channel.type);
+            let tmp6 = null != channel;
+            if (tmp6) {
+              tmp6 = isGuildTextChannelType(channel.type);
             }
-            if (tmp4) {
+            if (tmp6) {
               c16 = true;
             }
           }
-          tmp6Result = UserUtils;
+          tmp2Result = UserUtils;
         }
-        obj2 = DismissibleContentUnsafeUtils;
+        obj = DismissibleContentUnsafeUtils;
       }
     }
   },

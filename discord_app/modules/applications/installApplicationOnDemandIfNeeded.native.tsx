@@ -11,7 +11,7 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
     commandIntegrationTypes: closure_129_2,
     appLauncherContext: closure_129_3,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c4 = 3;
@@ -68,9 +68,9 @@ let closure_6 = async function _installApplicationOnDemandIfNeeded(arg0) {
   }
   return new Promise((arg0) => {
     const clientId = arg0;
-    closure_1_0(5824).dismissKeyboard();
-    let obj = closure_1_0(5824);
-    closure_1_0(12379).openOAuth2Modal({
+    closure_1_0(5827).dismissKeyboard();
+    let obj = closure_1_0(5827);
+    closure_1_0(12396).openOAuth2Modal({
       clientId,
       integrationType,
       scopes,

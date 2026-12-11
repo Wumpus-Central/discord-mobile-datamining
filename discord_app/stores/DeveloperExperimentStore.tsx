@@ -6,7 +6,7 @@ import GuildStore from "GuildStore.tsx";
 import UserStore from "UserStore.tsx";
 
 require = fn;
-const ExperimentBuckets = fn(5658).ExperimentBuckets;
+const ExperimentBuckets = fn(5661).ExperimentBuckets;
 const Environments = fn(1406).Environments;
 let tmp2 = "production" === Environments.DEVELOPMENT;
 if (!tmp2) {

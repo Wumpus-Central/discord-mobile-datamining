@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/publish/askConjureToRemoveBotPermissions.tsx
 import util from "../../../intl/index.native.tsx";
-import _modDef4379 from "../intl/ConjureUntranslated.messages.js";
+import _modDef4381 from "../intl/ConjureUntranslated.messages.js";
 import conjureBotPermissions from "conjureBotPermissions.tsx";
 import ConjureConnectionStore from "../connection/ConjureConnectionStore.tsx";
 import size from "../../../../_runtime/metro/00002__.js";
@@ -13,5 +13,5 @@ export default function askConjureToRemoveBotPermissions(arg0, allowableBotPermi
   const obj = { permissions: null };
   const result = conjureBotPermissions.conjureBotPermissionNames(allowableBotPermissions);
   obj.permissions = result.join(", ");
-  return sendUserMessage(arg0, intl.formatToPlainString(_modDef4379.tPn7DK, obj));
+  return sendUserMessage(arg0, intl.formatToPlainString(_modDef4381.tPn7DK, obj));
 }

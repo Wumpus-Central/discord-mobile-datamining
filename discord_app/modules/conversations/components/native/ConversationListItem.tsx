@@ -124,13 +124,13 @@ function ConversationListItemBase(conversation) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
-let closure_6 = fn(5804).MOBILE_PREVIEW_MESSAGE_COUNT;
+let closure_6 = fn(5807).MOBILE_PREVIEW_MESSAGE_COUNT;
 const VerticalGradient = fn(1071).VerticalGradient;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const colors = ["black", "black"];
 const colors2 = ["black", "transparent"];
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   card: {
     marginBottom: nativeDefault.space.PX_12,

@@ -49,7 +49,7 @@ function getFirstGuildIncidentId(guildId) {
   }
   return null;
 }
-let closure_10 = fn(8529).IncidentAlertModeratorPermissions;
+let closure_10 = fn(8534).IncidentAlertModeratorPermissions;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_11, GuildFeatures: closure_12 } = Constants);
 const size = fn(2);
@@ -76,7 +76,7 @@ export function useFirstGuildIncidentId() {
       let tmp16 = tmp15;
       if (null != tmp15) {
         let tmp18 = stateFromStores1;
-        let obj8 = stateFromStores1(8528);
+        let obj8 = stateFromStores1(8533);
         if (obj8.hasDetectedActivity(tmp16)) {
           let obj5 = BigFlagUtilsAll;
           let obj6 = PermissionUtilsAll;
@@ -87,7 +87,7 @@ export function useFirstGuildIncidentId() {
             return nextResult.id;
           }
         } else {
-          let tmp18Result = tmp18(8528);
+          let tmp18Result = tmp18(8533);
         }
       }
     }
@@ -124,8 +124,8 @@ export function useGuildIncidentsState(id) {
   const obj3 = { shouldShowIncidentActions: stateFromStores, incidentData: stateFromStores1, isUnderLockdown: null };
   let isUnderLockdownResult = null != stateFromStores1;
   if (isUnderLockdownResult) {
-    isUnderLockdownResult = tmp(8528).isUnderLockdown(stateFromStores1);
-    const tmpResult = tmp(8528);
+    isUnderLockdownResult = tmp(8533).isUnderLockdown(stateFromStores1);
+    const tmpResult = tmp(8533);
   }
   obj3.isUnderLockdown = isUnderLockdownResult;
   return obj3;

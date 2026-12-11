@@ -33,7 +33,7 @@ let closure_8 = async function _deleteGameRelationship(arg0) {
   closure_2 = tmp3;
   closure_1 = tmp5;
   ({ userId: closure_129_0, applicationId: closure_129_1, onSuccess: closure_129_2 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_2[5]).HTTP;
   await HTTP.del({
     url: closure_130_4.USER_GAME_RELATIONSHIP(closure_129_0, closure_129_1),
@@ -64,7 +64,7 @@ let closure_9 = async function _removeGameFriend(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -85,7 +85,7 @@ let closure_9 = async function _removeGameFriend(arg0) {
           ({ userId: closure_129_0, applicationId: closure_129_1 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -100,7 +100,7 @@ let closure_9 = async function _removeGameFriend(arg0) {
             userId: closure_129_0,
             applicationId: closure_129_1,
             onSuccess() {
-              const AccessibilityAnnouncer = closure_1_0(5245).AccessibilityAnnouncer;
+              const AccessibilityAnnouncer = closure_1_0(5249).AccessibilityAnnouncer;
               const intl = closure_1_0(1113).intl;
               AccessibilityAnnouncer.announce(intl.string(closure_1_0(1113).t.zRf8cO));
             },
@@ -119,7 +119,7 @@ let closure_9 = async function _removeGameFriend(arg0) {
         return obj;
       } else {
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp12) {
       c4 = tmp;
@@ -138,7 +138,7 @@ let closure_10 = async function _cancelGameFriendRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -159,7 +159,7 @@ let closure_10 = async function _cancelGameFriendRequest(arg0) {
           ({ userId: closure_129_0, applicationId: closure_129_1 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -174,7 +174,7 @@ let closure_10 = async function _cancelGameFriendRequest(arg0) {
             userId: closure_129_0,
             applicationId: closure_129_1,
             onSuccess() {
-              const AccessibilityAnnouncer = closure_1_0(5245).AccessibilityAnnouncer;
+              const AccessibilityAnnouncer = closure_1_0(5249).AccessibilityAnnouncer;
               const intl = closure_1_0(1113).intl;
               AccessibilityAnnouncer.announce(intl.string(closure_1_0(1113).t.XMf21q));
             },
@@ -193,7 +193,7 @@ let closure_10 = async function _cancelGameFriendRequest(arg0) {
         return obj;
       } else {
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp12) {
       c4 = tmp;
@@ -235,7 +235,7 @@ export default {
         AccessibilityAnnouncer.announce(intl.string(util.t.taJiuc));
       })
       .catch((error) => {
-        const aPIError = new onSuccess(5912).APIError(error);
+        const aPIError = new onSuccess(5915).APIError(error);
         let anyErrorMessage = aPIError.getAnyErrorMessage();
         const obj = { title: null, body: null };
         const intl = onSuccess(1113).intl;

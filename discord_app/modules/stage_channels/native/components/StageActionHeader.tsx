@@ -4,10 +4,10 @@ import util from "../../../../intl/index.native.tsx";
 import native from "../../../../design/void/native.tsx";
 import AnalyticsUtilsDefault from "../../../../utils/AnalyticsUtils.tsx";
 import useSafeAreaInsetsDefault from "../../../safe_area/useSafeAreaInsets.native.tsx";
-import _modDef4509 from "../../StageChannel.messages.js";
+import _modDef4511 from "../../StageChannel.messages.js";
 import AppAnalyticsUtils from "../../../app_analytics/AppAnalyticsUtils.tsx";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05786_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05789_LinearGradient.js";
 import ChannelRTCActionCreatorsDefault from "../../../../actions/ChannelRTCActionCreators.tsx";
 import ModalActionCreatorsDefault from "../../../../actions/ModalActionCreators.tsx";
 import useChannelNameDefault from "../../../channel/useChannelName.tsx";
@@ -15,16 +15,16 @@ import StageChannelParticipants from "../../StageChannelParticipants.tsx";
 import StageChannelParticipantStoreHooks from "../../StageChannelParticipantStoreHooks.tsx";
 import NavigatorConstants from "../../../../design/components/Navigator/native/NavigatorConstants.native.tsx";
 import StageChannelActionCreatorExtras from "../../StageChannelActionCreatorExtras.native.tsx";
-import _modDef8239 from "../../../../../_runtime/metro/08239__.js";
-import _modDef8261 from "../../../../../_runtime/metro/08261__.js";
+import _modDef8244 from "../../../../../_runtime/metro/08244__.js";
+import _modDef8266 from "../../../../../_runtime/metro/08266__.js";
 import PrivateChannelCallUtils from "../../../../utils/native/PrivateChannelCallUtils.tsx";
 import StatusBarDefault from "../../../status_bar/native/components/StatusBar.android.tsx";
 import instant_invite_InstantInviteUtils from "../../../instant_invite/native/InstantInviteUtils.tsx";
 import StageMusicActionCreators from "../../StageMusicActionCreators.tsx";
 import ChannelCallNavigatorIconDefault from "../../../video_calls/native/components/ChannelCallNavigatorIcon.tsx";
-import _modDef14507 from "../../../../../_runtime/metro/14507__.js";
-import _modDef14508 from "../../../../../_runtime/metro/14508__.js";
-import _modDef14509 from "../../../../../_runtime/metro/14509__.js";
+import _modDef14524 from "../../../../../_runtime/metro/14524__.js";
+import _modDef14525 from "../../../../../_runtime/metro/14525__.js";
+import _modDef14526 from "../../../../../_runtime/metro/14526__.js";
 import useMyCurrentStageChannelRoleDefault from "../../useMyCurrentStageChannelRole.tsx";
 import ChannelCallHeaderButtons from "../../../video_calls/native/components/ChannelCallHeaderButtons.tsx";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -50,7 +50,7 @@ function HideStageChannelCallIcon(channel) {
     children: null,
   };
   let obj = channel(504);
-  obj2.source = _modDef14507;
+  obj2.source = _modDef14524;
   const intl = channel(1113).intl;
   obj2.accessibilityLabel = intl.string(channel(1113).t.cpT0Cq);
   obj2.onPress = function handleClose() {
@@ -80,19 +80,19 @@ function StageParticipantCounts(channelId) {
     style: tmp.counts,
     pointerEvents: "none",
     accessible: true,
-    accessibilityLabel: intl.formatToPlainString(_modDef4509.TdMGe4, {
+    accessibilityLabel: intl.formatToPlainString(_modDef4511.TdMGe4, {
       speakerCount: actualStageSpeakerCount,
       audienceCount: stageParticipantsCount,
     }),
     children: null,
   };
   items = [
-    state(native.Icon, { source: _modDef8239, size: native.Icon.Sizes.SMALL, style: tmp.icon }),
+    state(native.Icon, { source: _modDef8244, size: native.Icon.Sizes.SMALL, style: tmp.icon }),
     state(Text_Text.Text, { variant: "body-xs/normal", children: actualStageSpeakerCount }),
     ,
   ];
-  const obj4 = { source: _modDef8239, size: native.Icon.Sizes.SMALL, style: tmp.icon };
-  items[2] = state(native.Icon, { source: _modDef14508, size: native.Icon.Sizes.SMALL, style: tmp.icon });
+  const obj4 = { source: _modDef8244, size: native.Icon.Sizes.SMALL, style: tmp.icon };
+  items[2] = state(native.Icon, { source: _modDef14525, size: native.Icon.Sizes.SMALL, style: tmp.icon });
   items[3] = state(Text_Text.Text, { variant: "body-xs/normal", children: stageParticipantsCount });
   obj3.children = items;
   return gesture(React4, obj3);
@@ -356,7 +356,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
 let items = [nativeDefault.unsafe_rawColors.TRANSPARENT, nativeDefault.unsafe_rawColors.BLACK];
-let createStyles = fn(5238);
+let createStyles = fn(5242);
 let obj = {
   content: {
     marginStart: nativeDefault.space.PX_12,
@@ -374,7 +374,7 @@ let obj = {
   icon: null,
 };
 let obj4 = { backgroundColor: null };
-const ColorUtils = fn(5235);
+const ColorUtils = fn(5239);
 obj4.backgroundColor = ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.WHITE, 0.1);
 obj.iconBackground = obj4;
 let obj3 = {
@@ -397,7 +397,7 @@ obj.icon = {
   tintColor: nativeDefault.colors.TEXT_SUBTLE,
 };
 const value = createStyles.createStyles(obj);
-createStyles = fn(5238);
+createStyles = fn(5242);
 let closure_17 = createStyles.createStyles((arg0, arg1) => {
   const space = nativeDefault.space;
   if (arg0) {

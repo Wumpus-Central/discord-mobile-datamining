@@ -28,7 +28,7 @@ let closure_10 = async function _maybeFetchCollectiblesForInvoices(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -72,7 +72,7 @@ let closure_10 = async function _maybeFetchCollectiblesForInvoices(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp5) {
       c1 = tmp;
@@ -101,7 +101,7 @@ let closure_12 = async function _maybeFetchCollectiblesForGifts(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -140,7 +140,7 @@ let closure_12 = async function _maybeFetchCollectiblesForGifts(arg0) {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp5) {
       c1 = tmp;
@@ -201,7 +201,7 @@ let closure_17 = async function _updateLinkForUserId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -245,7 +245,7 @@ let closure_17 = async function _updateLinkForUserId() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp5) {
         c2 = tmp;
@@ -268,7 +268,7 @@ let closure_18 = async function _removeLinkForUserId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -313,7 +313,7 @@ let closure_18 = async function _removeLinkForUserId() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp5) {
         c1 = tmp;
@@ -333,7 +333,7 @@ let closure_19 = async function _getLinkCodeForCurrentUser() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -379,7 +379,7 @@ let closure_19 = async function _getLinkCodeForCurrentUser() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp5) {
       c0 = tmp;
@@ -398,7 +398,7 @@ let closure_20 = async function _shareIarWithParents() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -428,7 +428,7 @@ let closure_20 = async function _shareIarWithParents() {
         return obj;
       } else {
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp8) {
       c0 = tmp;
@@ -436,10 +436,10 @@ let closure_20 = async function _shareIarWithParents() {
     }
   }
 };
-const FamilyCenterAction = fn(8337).FamilyCenterAction;
+const FamilyCenterAction = fn(8342).FamilyCenterAction;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_6, Endpoints: metroImportDefault } = Constants);
-const SafetyToastType = fn(8000).SafetyToastType;
+const SafetyToastType = fn(8005).SafetyToastType;
 const map = new Map();
 const map1 = new Map();
 const size = fn(2);
@@ -456,8 +456,8 @@ export default {
       flag = true;
     }
     return (async () => {
-      if (c16 === 2) {
-        c16 = 3;
+      if (c17 === 2) {
+        c17 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp6 === 3) {
         if (arg0 === 1) {
@@ -466,63 +466,63 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
-          c16 = 2;
-          if (0 === c15) {
+          c17 = 2;
+          if (0 === c16) {
             if (arg0 === 1) {
-              c16 = 3;
+              c17 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c16 = 3;
+              c17 = 3;
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              closure_13 = tmp3;
-              closure_12 = tmp7;
-              closure_140_0 = undefined;
+              closure_14 = tmp3;
+              closure_13 = tmp7;
+              closure_141_0 = undefined;
               let body;
               let teen_audit_log;
               let linked_users;
               let users2;
               let age_group;
-              closure_140_6 = undefined;
+              closure_141_6 = undefined;
               if (flag) {
                 actions(users[8]).dispatch({ type: "FAMILY_CENTER_FETCH_START" });
                 const obj13 = actions(users[8]);
               }
-              c14 = 1;
+              c15 = 1;
               const HTTP = totals(users[7]).HTTP;
               const obj5 = {
                 url: totalSpendCurrency.FAMILY_CENTER_TEEN_ACTIVITY_ME,
                 rejectWithError: totals(users[7]).rejectWithMigratedError(),
               };
-              c15 = 2;
-              c16 = 1;
+              c16 = 2;
+              c17 = 1;
               const obj7 = { value: HTTP.get(obj5), done: false };
               return obj7;
             }
           } else if (1 === tmp7) {
-            c14 = 0;
+            c15 = 0;
             actions(users[8]).dispatch({ type: "FAMILY_CENTER_INITIAL_LOAD_FAILURE" });
-            c16 = 3;
+            c17 = 3;
             return { value: null, done: true };
           } else {
             if (2 === tmp7) {
               if (arg0 === 1) {
-                c16 = 3;
+                c17 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c14 = 0;
-                c16 = 3;
+                c15 = 0;
+                c17 = 3;
                 const obj8 = { value, done: true };
                 return obj8;
               } else {
-                closure_140_0 = value;
-                c14 = 0;
-                body = closure_140_0.body;
+                closure_141_0 = value;
+                c15 = 0;
+                body = closure_141_0.body;
                 teen_audit_log = body.teen_audit_log;
                 linked_users = body.linked_users;
                 users2 = body.users;
@@ -544,6 +544,7 @@ export default {
                   totalSpendCurrency: null,
                   spendingLimit: null,
                   monthlyPurchases: null,
+                  subscriptionPurchasesAllowed: null,
                   invoices: null,
                   gifts: null,
                 };
@@ -638,6 +639,12 @@ export default {
                   monthlyPurchases = null;
                 }
                 obj9.monthlyPurchases = monthlyPurchases;
+                const subscription_purchases_allowed = body.subscription_purchases_allowed;
+                let subscriptionPurchasesAllowed = subscription_purchases_allowed;
+                if (subscription_purchases_allowed == null) {
+                  subscriptionPurchasesAllowed = null;
+                }
+                obj9.subscriptionPurchasesAllowed = subscriptionPurchasesAllowed;
                 let invoices;
                 if (teen_audit_log != null) {
                   invoices = teen_audit_log.invoices;
@@ -654,78 +661,78 @@ export default {
                   gifts = [];
                 }
                 obj9.gifts = gifts;
-                closure_140_6 = obj9;
-                let tmp49 = null != closure_140_6.invoices;
-                if (tmp49) {
-                  tmp49 = closure_140_6.invoices.length > 0;
+                closure_141_6 = obj9;
+                let tmp52 = null != closure_141_6.invoices;
+                if (tmp52) {
+                  tmp52 = closure_141_6.invoices.length > 0;
                 }
-                if (tmp49) {
-                  c15 = 3;
-                  c16 = 1;
-                  const obj10 = { value: monthlyPurchases(closure_140_6.invoices), done: false };
+                if (tmp52) {
+                  c16 = 3;
+                  c17 = 1;
+                  const obj10 = { value: monthlyPurchases(closure_141_6.invoices), done: false };
                   return obj10;
                 }
               }
             } else {
               if (3 === tmp7) {
                 if (arg0 === 1) {
-                  c16 = 3;
+                  c17 = 3;
                   throw value;
                 } else if (arg0 === 2) {
-                  c16 = 3;
+                  c17 = 3;
                   const obj11 = { value, done: true };
                   return obj11;
                 }
               } else if (arg0 === 1) {
-                c16 = 3;
+                c17 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c16 = 3;
+                c17 = 3;
                 const obj = { value, done: true };
                 return obj;
               }
               const obj14 = {
                 type: "FAMILY_CENTER_INITIAL_LOAD",
-                familyCenterTeenActivity: closure_140_6,
+                familyCenterTeenActivity: closure_141_6,
                 linkedUsers: linked_users,
                 users: users2,
                 ageGroup: age_group,
               };
               actions(users[8]).dispatch(obj14);
-              let tmp67 = null != body.restricted_schedule;
-              if (tmp67) {
-                tmp67 = null != closure_140_6.teenId;
+              let tmp70 = null != body.restricted_schedule;
+              if (tmp70) {
+                tmp70 = null != closure_141_6.teenId;
               }
-              if (tmp67) {
+              if (tmp70) {
                 const obj16 = {
                   type: "USER_RESTRICTED_SCHEDULE_UPDATE",
-                  userId: closure_140_6.teenId,
+                  userId: closure_141_6.teenId,
                   restrictedSchedule: body.restricted_schedule,
                 };
                 actions(users[8]).dispatch(obj16);
                 const obj6 = actions(users[8]);
               }
-              c16 = 3;
-              const obj17 = { value: closure_140_6, done: true };
+              c17 = 3;
+              const obj17 = { value: closure_141_6, done: true };
               return obj17;
             }
-            let tmp54 = null != closure_140_6.gifts;
-            if (tmp54) {
-              tmp54 = closure_140_6.gifts.length > 0;
+            let tmp57 = null != closure_141_6.gifts;
+            if (tmp57) {
+              tmp57 = closure_141_6.gifts.length > 0;
             }
-            if (tmp54) {
-              c15 = 4;
-              c16 = 1;
-              const obj18 = { value: gifts(closure_140_6.gifts), done: false };
+            if (tmp57) {
+              c16 = 4;
+              c17 = 1;
+              const obj18 = { value: invoices(closure_141_6.gifts), done: false };
               return obj18;
             }
           }
-        } catch (tmp97) {
-          if (tmp4 === c14) {
-            c16 = tmp2;
-            throw tmp97;
+        } catch (tmp100) {
+          if (tmp4 === c15) {
+            c17 = tmp2;
+            throw tmp100;
           } else {
-            c15 = tmp;
+            c16 = tmp;
           }
         }
       }
@@ -790,8 +797,8 @@ export default {
   fetchTeenActivity(arg0) {
     closure_0 = arg0;
     return (async () => {
-      if (c13 === 2) {
-        c13 = 3;
+      if (c14 === 2) {
+        c14 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp6 === 3) {
         if (arg0 === 1) {
@@ -800,56 +807,57 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
-          c13 = 2;
-          if (0 === c12) {
+          c14 = 2;
+          if (0 === c13) {
             if (arg0 === 1) {
-              c13 = 3;
+              c14 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c13 = 3;
+              c14 = 3;
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              closure_8 = tmp7;
-              closure_136_0 = undefined;
+              closure_10 = tmp3;
+              closure_9 = tmp7;
+              closure_137_0 = undefined;
               let body;
               let teen_audit_log;
-              closure_136_3 = undefined;
+              closure_137_3 = undefined;
               topGuildActivities(totalSpendAmount[8]).dispatch({ type: "FAMILY_CENTER_FETCH_START" });
-              let v0 = 1;
-              const result = gifts.FAMILY_CENTER_TEEN_ACTIVITY(topUserActivities);
+              c12 = 1;
+              const result = invoices.FAMILY_CENTER_TEEN_ACTIVITY(topUserActivities);
               const HTTP = topUserActivities(totalSpendAmount[7]).HTTP;
               const obj6 = { url: result, rejectWithError: null };
               const obj16 = topGuildActivities(totalSpendAmount[8]);
               obj6.rejectWithError = topUserActivities(totalSpendAmount[7]).rejectWithMigratedError();
-              c12 = 2;
-              c13 = 1;
+              c13 = 2;
+              c14 = 1;
               const obj7 = { value: HTTP.get(obj6), done: false };
               return obj7;
             }
           } else if (1 === tmp7) {
-            v0 = 0;
-            closure_136_4 = closure_10;
+            c12 = 0;
+            closure_137_4 = tmp72;
             topGuildActivities(totalSpendAmount[8]).dispatch({ type: "FAMILY_CENTER_TEEN_ACTIVITY_FETCH_FAILURE" });
-            throw closure_136_4;
+            throw closure_137_4;
           } else {
             if (2 === tmp7) {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                v0 = 0;
-                c13 = 3;
+                c12 = 0;
+                c14 = 3;
                 const obj8 = { value, done: true };
                 return obj8;
               } else {
-                closure_136_0 = value;
-                v0 = 0;
-                body = closure_136_0.body;
+                closure_137_0 = value;
+                c12 = 0;
+                body = closure_137_0.body;
                 teen_audit_log = body.teen_audit_log;
                 const obj9 = {
                   teenId: teen_audit_log.teen_user_id,
@@ -864,6 +872,7 @@ export default {
                   totalSpendCurrency: null,
                   spendingLimit: null,
                   monthlyPurchases: null,
+                  subscriptionPurchasesAllowed: null,
                   invoices: null,
                   gifts: null,
                 };
@@ -915,11 +924,17 @@ export default {
                   monthlyPurchases = null;
                 }
                 obj9.monthlyPurchases = monthlyPurchases;
+                const subscription_purchases_allowed = body.subscription_purchases_allowed;
+                let subscriptionPurchasesAllowed = subscription_purchases_allowed;
+                if (subscription_purchases_allowed == null) {
+                  subscriptionPurchasesAllowed = null;
+                }
+                obj9.subscriptionPurchasesAllowed = subscriptionPurchasesAllowed;
                 let invoices1;
                 if (teen_audit_log != null) {
                   invoices1 = teen_audit_log.invoices;
                 }
-                let invoices = invoices1;
+                invoices = invoices1;
                 if (invoices1 == null) {
                   invoices = [];
                 }
@@ -928,77 +943,76 @@ export default {
                 if (teen_audit_log != null) {
                   gifts1 = teen_audit_log.gifts;
                 }
-                gifts = gifts1;
+                let gifts = gifts1;
                 if (gifts1 == null) {
                   gifts = [];
                 }
                 obj9.gifts = gifts;
-                closure_136_3 = obj9;
-                invoices = closure_136_3.invoices;
+                closure_137_3 = obj9;
+                invoices = closure_137_3.invoices;
                 if (invoices) {
-                  invoices = closure_136_3.invoices.length > 0;
+                  invoices = closure_137_3.invoices.length > 0;
                 }
                 if (invoices) {
-                  c12 = 3;
-                  c13 = 1;
-                  const obj10 = { value: tmp3(closure_136_3.invoices), done: false };
+                  c13 = 3;
+                  c14 = 1;
+                  const obj10 = { value: closure_9(closure_137_3.invoices), done: false };
                   return obj10;
                 }
               }
             } else {
               if (3 === tmp7) {
                 if (arg0 === 1) {
-                  c13 = 3;
+                  c14 = 3;
                   throw value;
                 } else if (arg0 === 2) {
-                  c13 = 3;
+                  c14 = 3;
                   const obj12 = { value, done: true };
                   return obj12;
                 }
               } else if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c13 = 3;
+                c14 = 3;
                 const obj = { value, done: true };
                 return obj;
               }
               const obj13 = {
                 type: "FAMILY_CENTER_TEEN_ACTIVITY_FETCH_SUCCESS",
-                familyCenterTeenActivity: closure_136_3,
+                familyCenterTeenActivity: closure_137_3,
               };
               topGuildActivities(totalSpendAmount[8]).dispatch(obj13);
               if (null != body.restricted_schedule) {
                 const obj14 = {
                   type: "USER_RESTRICTED_SCHEDULE_UPDATE",
-                  userId: closure_137_0,
+                  userId: closure_138_0,
                   restrictedSchedule: body.restricted_schedule,
                 };
                 topGuildActivities(totalSpendAmount[8]).dispatch(obj14);
                 const obj5 = topGuildActivities(totalSpendAmount[8]);
               }
-              c13 = 3;
-              const obj15 = { value: closure_136_3, done: true };
+              c14 = 3;
+              const obj15 = { value: closure_137_3, done: true };
               return obj15;
             }
-            gifts = closure_136_3.gifts;
+            gifts = closure_137_3.gifts;
             if (gifts) {
-              gifts = closure_136_3.gifts.length > 0;
+              gifts = closure_137_3.gifts.length > 0;
             }
             if (gifts) {
-              c12 = 4;
-              c13 = 1;
-              const obj17 = { value: v0(closure_136_3.gifts), done: false };
+              c13 = 4;
+              c14 = 1;
+              const obj17 = { value: tmp72(closure_137_3.gifts), done: false };
               return obj17;
             }
           }
-        } catch (tmp69) {
-          closure_10 = tmp69;
-          if (tmp4 === v0) {
-            c13 = tmp2;
-            throw tmp69;
+        } catch (tmp72) {
+          if (tmp4 === c12) {
+            c14 = tmp2;
+            throw tmp72;
           } else {
-            c12 = tmp;
+            c13 = tmp;
           }
         }
       }
@@ -1107,7 +1121,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1163,7 +1177,7 @@ export default {
             c3 = 0;
             map.delete(closure_128_0);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp30) {
           closure_2 = tmp30;
@@ -1210,7 +1224,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1225,13 +1239,13 @@ export default {
               return obj3;
             } else {
               let settings2;
-              const protoFieldClass = tmp5(5068).getProtoFieldClass(tmp5(1197).PreloadedUserSettings, tmp2);
+              const protoFieldClass = tmp5(5072).getProtoFieldClass(tmp5(1197).PreloadedUserSettings, tmp2);
               settings = settings.getSettings(tmp5);
               let tmp13;
               if (settings != null) {
                 tmp13 = settings[tmp2];
               }
-              const tmp33Result = tmp5(5068);
+              const tmp33Result = tmp5(5072);
               const modifiedProto = tmp33Result.createModifiedProto(
                 tmp13,
                 closure_2,
@@ -1257,7 +1271,7 @@ export default {
               } else {
                 c3 = 3;
               }
-              const obj12 = tmp5(5068);
+              const obj12 = tmp5(5072);
             }
           } else if (arg0 === 1) {
             c3 = 3;

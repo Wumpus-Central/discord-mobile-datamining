@@ -9,9 +9,9 @@ import TypingStore from "../../../../../../../stores/TypingStore.tsx";
 import UserStore from "../../../../../../../stores/UserStore.tsx";
 
 const require = fn;
-const MUTED_OPACITY_CONTENT = fn(5796).MUTED_OPACITY_CONTENT;
+const MUTED_OPACITY_CONTENT = fn(5799).MUTED_OPACITY_CONTENT;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_10 = createStyles.createStyles((arg0) => {
   const avatar = {
     borderRadius: nativeDefault.radii.round,
@@ -124,8 +124,8 @@ export default noop.memo(function MessagesItemChannelAvatar(channel) {
         isMobileOnline: stateFromStores3,
         isVROnline: stateFromStores4,
         status: null,
-        streaming: "23463b2d1ae31377b76481ec649bbaab",
-        style: "no.messages.23463b2d1ae31377b76481ec649bbaab.compiled.messages",
+        streaming: "e7bc4c51da074c2c6c91e9f2ab2d0e6c",
+        style: "CUJSurveyCard.compiled.messages",
         size: "jsona",
         animate: "VOICE_CATEGORY_EXPAND",
         typing: null,
@@ -148,8 +148,8 @@ export default noop.memo(function MessagesItemChannelAvatar(channel) {
         isMobileOnline: stateFromStores3,
         isVROnline: stateFromStores4,
         status: null,
-        streaming: "23463b2d1ae31377b76481ec649bbaab",
-        style: "no.messages.23463b2d1ae31377b76481ec649bbaab.compiled.messages",
+        streaming: "e7bc4c51da074c2c6c91e9f2ab2d0e6c",
+        style: "CUJSurveyCard.compiled.messages",
         size: "jsona",
         animate: "VOICE_CATEGORY_EXPAND",
         typing: null,

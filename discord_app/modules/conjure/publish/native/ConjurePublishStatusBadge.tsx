@@ -58,12 +58,12 @@ function ConjurePublishSpinner() {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { dot: null, spinner: null };
 let size = {
-  width: fn(19160).CONJURE_HEADER_BADGE_SIZE,
-  height: fn(19160).CONJURE_HEADER_BADGE_SIZE,
-  borderRadius: fn(19160).CONJURE_HEADER_BADGE_SIZE / 2,
+  width: fn(19186).CONJURE_HEADER_BADGE_SIZE,
+  height: fn(19186).CONJURE_HEADER_BADGE_SIZE,
+  borderRadius: fn(19186).CONJURE_HEADER_BADGE_SIZE / 2,
   backgroundColor: nativeDefault.colors.BACKGROUND_BRAND,
 };
 obj2.dot = size;

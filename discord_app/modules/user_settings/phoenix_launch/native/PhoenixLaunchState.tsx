@@ -164,7 +164,7 @@ let closure_18 = async function _storePhoenixRollout() {
     tmp28 = null;
   }
   closure_133_2 = tmp28;
-  await "formatToPlainString";
+  await "format";
   if (null == closure_134_1(closure_134_2[4])) {
     return false;
   }
@@ -245,7 +245,7 @@ let closure_20 = async function _setShouldLaunchPhoenix(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

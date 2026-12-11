@@ -18,7 +18,7 @@ function OrbsArcadePaidPlayLabel(count) {
     count: count.orbCost,
     orbIconHook() {
       return jsx(
-        size(8752).OrbsIcon,
+        size(8763).OrbsIcon,
         { size: "xs", color: closure_1(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT },
         "orbs-icon",
       );
@@ -60,9 +60,9 @@ function OrbsArcadePaidPlayLabel(count) {
   );
 }
 const View = fn(17).View;
-const QuestHomeSection = fn(9716).QuestHomeSection;
+const QuestHomeSection = fn(9727).QuestHomeSection;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_9 = createStyles.createStyles({
   paidPlayLabel: { flexDirection: "row", alignItems: "center" },
   paidPlayText: { flexShrink: 1 },
@@ -127,7 +127,7 @@ export default function OrbsArcadePlayButton(game) {
         variant: "primary",
         text: null,
         disabled: true,
-        onPress: "t",
+        onPress: "Array",
       };
       const intl3 = tmp5(tmp3[6]).intl;
       const obj4 = { count: tmp5(tmp3[19]).getOrbsArcadeClaimableRewards(game.rewards, stateFromStores).length };
@@ -138,7 +138,7 @@ export default function OrbsArcadePlayButton(game) {
         variant: "primary",
         text: null,
         disabled: true,
-        onPress: "t",
+        onPress: "Array",
       });
       const tmp5Result3 = tmp5(tmp3[19]);
     }
@@ -152,7 +152,7 @@ export default function OrbsArcadePlayButton(game) {
       text: null,
       loading: null,
       disabled: true,
-      onPress: "Array",
+      onPress: "Boolean",
     };
     const kind = str.kind;
     if ("enrollmentClosed" === kind) {

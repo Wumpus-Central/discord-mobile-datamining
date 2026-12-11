@@ -21,7 +21,7 @@ function handleSetAudioDevice(arg0) {
   }
   return false;
 }
-const DeviceTypes = fn(5449).DeviceTypes;
+const DeviceTypes = fn(5453).DeviceTypes;
 const CertifiedDeviceStore = "CertifiedDeviceStore";
 let closure_6 = {};
 const dependencyMap = {};

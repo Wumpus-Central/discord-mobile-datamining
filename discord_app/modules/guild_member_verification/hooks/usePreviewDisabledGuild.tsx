@@ -34,8 +34,8 @@ export default function usePreviewDisabledGuild(arg0) {
   if (stateFromStores == null) {
     let result = null;
     if (null != stateFromStores1) {
-      result = tmp(5101).fromVerificationGateGuild(stateFromStores1);
-      const tmpResult = tmp(5101);
+      result = tmp(5105).fromVerificationGateGuild(stateFromStores1);
+      const tmpResult = tmp(5105);
     }
     stateFromStores = result;
   }

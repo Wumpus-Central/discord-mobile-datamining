@@ -34,7 +34,7 @@ import UserSettingsProtoStore from "../../user_settings/UserSettingsProtoStore.t
 import UserRequiredActionStore from "../../../stores/UserRequiredActionStore.tsx";
 
 require = fn;
-let closure_10 = fn(7665).ApplicationAccountLinkingConstants;
+let closure_10 = fn(7670).ApplicationAccountLinkingConstants;
 const PremiumConstants = fn(1391);
 ({
   PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID,

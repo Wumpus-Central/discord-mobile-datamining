@@ -29,7 +29,7 @@ export function useGuildProfile(guildId) {
         flag = false;
       }
       closure_129_0 = flag;
-      await "formatToPlainString";
+      await "format";
       await closure_0(tmp2[4]).getGuildProfile(closure_130_0, closure_129_0);
       return value;
     }),

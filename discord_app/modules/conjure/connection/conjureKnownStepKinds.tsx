@@ -15,6 +15,7 @@ let closure_0 = {
   cover_capture: true,
   debug_compaction_declined: true,
   debug_compaction_report: true,
+  discord_access_request: true,
   deploying: true,
   error: true,
   force_compaction_result: true,

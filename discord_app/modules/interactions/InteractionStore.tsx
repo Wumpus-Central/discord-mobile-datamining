@@ -279,7 +279,7 @@ obj = {
       interactionId: applicationId.id,
       customId: applicationId.customId,
       channelId: applicationId.channelId,
-      modalKey: "getId",
+      modalKey: "getGuild",
     };
     if (null != nonce) {
       if (null != dependencyMap[nonce]) {

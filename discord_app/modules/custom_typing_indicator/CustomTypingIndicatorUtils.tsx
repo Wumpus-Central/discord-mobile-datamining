@@ -4,7 +4,7 @@ import BigFlagUtilsAll from "../../../discord_common/js/shared/utils/BigFlagUtil
 import util from "../../intl/index.native.tsx";
 import user2 from "../../../discord_common/js/packages/protos/discord_protos/users/v1/user.tsx";
 import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes.tsx";
-import _modDef4381 from "intl/CustomTypingIndicator.messages.js";
+import _modDef4383 from "intl/CustomTypingIndicator.messages.js";
 import UnicodeEmojisDefault from "../emojis/UnicodeEmojis.tsx";
 import DevSettingsStore from "../devtools/dev_settings/DevSettingsStore.tsx";
 import EmojiStore from "../emojis/EmojiStore.tsx";
@@ -19,33 +19,33 @@ require = fn;
 const Permissions = fn(1071).Permissions;
 const EmojiIntention = fn(1392).EmojiIntention;
 let obj = {};
-obj[fn(1402).TypingSuggestion.UNSPECIFIED] = _modDef4381["6Cdy4a"];
-obj[fn(1402).TypingSuggestion.YAPPING] = _modDef4381.E5VRaj;
-obj[fn(1402).TypingSuggestion.VENTING] = _modDef4381.xmxdPC;
-obj[fn(1402).TypingSuggestion.OVERSHARING] = _modDef4381["qGaH/9"];
-obj[fn(1402).TypingSuggestion.BARKING] = _modDef4381.M282uk;
-obj[fn(1402).TypingSuggestion.BABBLING] = _modDef4381.myNZDT;
-obj[fn(1402).TypingSuggestion.DAYDREAMING] = _modDef4381.F7RLTP;
-obj[fn(1402).TypingSuggestion.MEOWING] = _modDef4381.EfxyQI;
-obj[fn(1402).TypingSuggestion.PURRING] = _modDef4381.PXYYXj;
-obj[fn(1402).TypingSuggestion.CHIRPING] = _modDef4381.mnCAqf;
-obj[fn(1402).TypingSuggestion.KEYSMASHING] = _modDef4381["123+VB"];
-obj[fn(1402).TypingSuggestion.THINKING] = _modDef4381["/wXIQV"];
-obj[fn(1402).TypingSuggestion.SQUEAKING] = _modDef4381.khnYc8;
+obj[fn(1402).TypingSuggestion.UNSPECIFIED] = _modDef4383["6Cdy4a"];
+obj[fn(1402).TypingSuggestion.YAPPING] = _modDef4383.E5VRaj;
+obj[fn(1402).TypingSuggestion.VENTING] = _modDef4383.xmxdPC;
+obj[fn(1402).TypingSuggestion.OVERSHARING] = _modDef4383["qGaH/9"];
+obj[fn(1402).TypingSuggestion.BARKING] = _modDef4383.M282uk;
+obj[fn(1402).TypingSuggestion.BABBLING] = _modDef4383.myNZDT;
+obj[fn(1402).TypingSuggestion.DAYDREAMING] = _modDef4383.F7RLTP;
+obj[fn(1402).TypingSuggestion.MEOWING] = _modDef4383.EfxyQI;
+obj[fn(1402).TypingSuggestion.PURRING] = _modDef4383.PXYYXj;
+obj[fn(1402).TypingSuggestion.CHIRPING] = _modDef4383.mnCAqf;
+obj[fn(1402).TypingSuggestion.KEYSMASHING] = _modDef4383["123+VB"];
+obj[fn(1402).TypingSuggestion.THINKING] = _modDef4383["/wXIQV"];
+obj[fn(1402).TypingSuggestion.SQUEAKING] = _modDef4383.khnYc8;
 let obj2 = {};
-obj2[fn(1402).TypingSuggestion.UNSPECIFIED] = _modDef4381.kh4K4F;
-obj2[fn(1402).TypingSuggestion.YAPPING] = _modDef4381.m9AeqG;
-obj2[fn(1402).TypingSuggestion.VENTING] = _modDef4381["SZ0/Qu"];
-obj2[fn(1402).TypingSuggestion.OVERSHARING] = _modDef4381.N8cWE8;
-obj2[fn(1402).TypingSuggestion.BARKING] = _modDef4381.L5aWEN;
-obj2[fn(1402).TypingSuggestion.BABBLING] = _modDef4381.AoBaEw;
-obj2[fn(1402).TypingSuggestion.DAYDREAMING] = _modDef4381["3hOLod"];
-obj2[fn(1402).TypingSuggestion.MEOWING] = _modDef4381["0Z9/o9"];
-obj2[fn(1402).TypingSuggestion.PURRING] = _modDef4381.oK1MLW;
-obj2[fn(1402).TypingSuggestion.CHIRPING] = _modDef4381.JPVvqj;
-obj2[fn(1402).TypingSuggestion.KEYSMASHING] = _modDef4381.JfieQ4;
-obj2[fn(1402).TypingSuggestion.THINKING] = _modDef4381.kz3mf0;
-obj2[fn(1402).TypingSuggestion.SQUEAKING] = _modDef4381.HyvucT;
+obj2[fn(1402).TypingSuggestion.UNSPECIFIED] = _modDef4383.kh4K4F;
+obj2[fn(1402).TypingSuggestion.YAPPING] = _modDef4383.m9AeqG;
+obj2[fn(1402).TypingSuggestion.VENTING] = _modDef4383["SZ0/Qu"];
+obj2[fn(1402).TypingSuggestion.OVERSHARING] = _modDef4383.N8cWE8;
+obj2[fn(1402).TypingSuggestion.BARKING] = _modDef4383.L5aWEN;
+obj2[fn(1402).TypingSuggestion.BABBLING] = _modDef4383.AoBaEw;
+obj2[fn(1402).TypingSuggestion.DAYDREAMING] = _modDef4383["3hOLod"];
+obj2[fn(1402).TypingSuggestion.MEOWING] = _modDef4383["0Z9/o9"];
+obj2[fn(1402).TypingSuggestion.PURRING] = _modDef4383.oK1MLW;
+obj2[fn(1402).TypingSuggestion.CHIRPING] = _modDef4383.JPVvqj;
+obj2[fn(1402).TypingSuggestion.KEYSMASHING] = _modDef4383.JfieQ4;
+obj2[fn(1402).TypingSuggestion.THINKING] = _modDef4383.kz3mf0;
+obj2[fn(1402).TypingSuggestion.SQUEAKING] = _modDef4383.HyvucT;
 let items = [
   fn(1402).TypingSuggestion.UNSPECIFIED,
   fn(1402).TypingSuggestion.YAPPING,
@@ -130,13 +130,13 @@ export function getRandomCustomTypingIndicatorAnimation() {
 export function getCustomTypingIndicatorAnimationLabel(first3) {
   if (user2.TypingIndicatorAnimation.PULSE === first3) {
     const intl4 = util.intl;
-    return intl4.string(_modDef4381["gyL/ce"]);
+    return intl4.string(_modDef4383["gyL/ce"]);
   } else if (user2.TypingIndicatorAnimation.RING === first3) {
     const intl3 = util.intl;
-    return intl3.string(_modDef4381.EgekTm);
+    return intl3.string(_modDef4383.EgekTm);
   } else if (user2.TypingIndicatorAnimation.WAVE === first3) {
     const intl2 = util.intl;
-    return intl2.string(_modDef4381["8t5EiI"]);
+    return intl2.string(_modDef4383["8t5EiI"]);
   } else if (user2.TypingIndicatorAnimation.UNSPECIFIED === first3) {
     const intl = util.intl;
     return intl.string(util.t.PoWNfe);

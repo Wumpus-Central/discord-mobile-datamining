@@ -7,14 +7,14 @@ import VisibilitySensorDefault from "VisibilitySensor.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 import CollectiblesCategoryStore from "../CollectiblesCategoryStore.tsx";
 
-const FastImageDefault = tmp12(5955);
+const FastImageDefault = tmp12(5958);
 require = fn;
 let closure_4 = fn(1073).CollectiblesMobileShopScreen;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_9 = createStyles.createStyles({
   container: { position: "relative" },
   bannerImage: { width: "100%", aspectRatio: 2.237580993520518, resizeMode: "contain" },
@@ -28,11 +28,11 @@ export default function _default(subblock) {
   const tmp = closure_9();
   importDefault = subblock(1506).useNavigation();
   let obj = subblock(1506);
-  dependencyMap = subblock(8734).useCollectiblesAnalyticsContext();
+  dependencyMap = subblock(8745).useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
-  let obj2 = subblock(8734);
-  closure_3 = subblock(9552).useIsInImprovedMobileShopLoading();
-  const obj3 = subblock(9552);
+  let obj2 = subblock(8745);
+  closure_3 = subblock(9563).useIsInImprovedMobileShopLoading();
+  const obj3 = subblock(9563);
   items = [closure_3];
   const stateFromStores = subblock(504).useStateFromStores(items, () =>
     CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId),
@@ -52,14 +52,14 @@ export default function _default(subblock) {
     date = new Date(unpublishedAt);
   }
   let obj6 = {
-    onChange: subblock(18027).useTrackProductCardImpression(
+    onChange: subblock(18048).useTrackProductCardImpression(
       subblock.categoryStoreListingId,
       "mobile_home",
       "featured_block",
     ).handleCardVisibilityChange,
     children: null,
   };
-  let obj5 = subblock(18027);
+  let obj5 = subblock(18048);
   const obj7 = {
     accessibilityRole: "button",
     accessibilityLabel: null,
@@ -148,13 +148,13 @@ export default function _default(subblock) {
   }
   const items1 = [tmp11Result];
   const obj9 = { radius: nativeDefault.radii.lg };
-  let result = subblock(8353).shouldShowLimitedTimeBadge(date);
+  let result = subblock(8358).shouldShowLimitedTimeBadge(date);
   if (result) {
     const obj12 = { style: tmp.limitedTimeBadge };
-    result = closure_7(tmp2(8747).LimitedTimeBadge, obj12);
+    result = closure_7(tmp2(8758).LimitedTimeBadge, obj12);
   }
   items1[1] = result;
   obj7.children = items1;
-  obj6.children = closure_8(subblock(6860).PressableOpacity, obj7);
+  obj6.children = closure_8(subblock(6865).PressableOpacity, obj7);
   return closure_7(tmp13, obj6);
 }

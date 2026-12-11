@@ -3,11 +3,11 @@ import LocaleStore from "../../../user_settings/LocaleStore.tsx";
 
 const RPCCommands = fn(1071).RPCCommands;
 const obj = {};
-const CONTEXT_MENU_ICON_NAMES = fn(16361);
+const CONTEXT_MENU_ICON_NAMES = fn(16379);
 obj[RPCCommands.USER_SETTINGS_GET_LOCALE] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(
   RPCCommands.USER_SETTINGS_GET_LOCALE,
   {
-    scope: fn(5875).OAuth2Scopes.IDENTIFY,
+    scope: fn(5878).OAuth2Scopes.IDENTIFY,
     handler() {
       return { locale: LocaleStore.locale };
     },

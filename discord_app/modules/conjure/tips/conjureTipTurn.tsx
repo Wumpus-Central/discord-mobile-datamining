@@ -98,6 +98,7 @@ export function hasBlockingAsk(newestSettledTurnResult) {
     null != newestSettledTurnResult.appBuildRequest ||
     null != newestSettledTurnResult.restoreProposal ||
     null != newestSettledTurnResult.serverChange ||
+    null != newestSettledTurnResult.discordAccessRequest ||
     null != newestSettledTurnResult.publishScheduleProposal
   );
 }
@@ -116,6 +117,7 @@ export function hasOpenAsk(newestSettledTurnResult) {
     null != newestSettledTurnResult.appBuildRequest ||
     null != newestSettledTurnResult.restoreProposal ||
     null != newestSettledTurnResult.serverChange ||
+    null != newestSettledTurnResult.discordAccessRequest ||
     null != newestSettledTurnResult.publishScheduleProposal ||
     null != newestSettledTurnResult.awaitingUser ||
     null != newestSettledTurnResult.secretRequest ||

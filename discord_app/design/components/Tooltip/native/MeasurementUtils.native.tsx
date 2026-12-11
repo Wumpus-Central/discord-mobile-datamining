@@ -22,7 +22,7 @@ let closure_4 = async function _retryMeasurements(arg0) {
     num10 = 0;
   }
   closure_133_4 = num10;
-  await "formatToPlainString";
+  await "format";
   if (closure_133_4 > 3) {
     return closure_133_2();
   }

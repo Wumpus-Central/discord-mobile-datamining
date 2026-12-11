@@ -1,5 +1,7 @@
 // discord_app/modules/guild_scheduled_events/utils/GuildEventRsvpUtils.tsx
 import util from "../../../intl/index.native.tsx";
+import _modDef4989 from "../../copy_experiments/copy_refresh_v2/CopyRefreshV3Splits.messages.js";
+import CopyRefreshV3Split from "../../copy_experiments/copy_refresh_v2/CopyRefreshV3Split.tsx";
 import ScheduleUtils from "ScheduleUtils.tsx";
 import useEventSchedule from "../useEventSchedule.tsx";
 import useEventException from "../useEventException.tsx";
@@ -7,8 +9,8 @@ import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 import GuildScheduledEventStore from "../GuildScheduledEventStore.tsx";
 
 require = fn;
-const GuildScheduledEventsConstants = fn(5093);
-({ GuildScheduledEventUserResponses: closure_4, GuildScheduledEventStatusDone: hasOwnProperty } =
+const GuildScheduledEventsConstants = fn(5097);
+({ GuildScheduledEventUserResponses: hasOwnProperty, GuildScheduledEventStatusDone: closure_6 } =
   GuildScheduledEventsConstants);
 const ResponseOptions = { SERIES: 0, [0]: "SERIES", RECURRENCE: 1, [1]: "RECURRENCE" };
 const size = fn(2);
@@ -21,14 +23,14 @@ export { ResponseOptions };
 export function getResponseOptions() {
   const obj = { name: null, value: null };
   const intl = util.intl;
-  obj.name = intl.string(util.t.uoorxi);
+  obj.name = intl.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.uoorxi, _modDef4989.kTCAOR));
   obj.value = obj.SERIES;
   items = [obj];
-  const obj2 = { name: null, value: null };
+  const obj3 = { name: null, value: null };
   const intl2 = util.intl;
-  obj2.name = intl2.string(util.t.lwZCFT);
-  obj2.value = obj.RECURRENCE;
-  items[1] = obj2;
+  obj3.name = intl2.string(CopyRefreshV3Split.pickCopyRefreshV3Split(util.t.lwZCFT, _modDef4989.hMtFpI));
+  obj3.value = obj.RECURRENCE;
+  items[1] = obj3;
   return items;
 }
 export function handleRsvp(openRsvpPicker) {

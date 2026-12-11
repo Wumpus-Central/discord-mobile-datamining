@@ -129,6 +129,9 @@ function newMessageFromHistory(ts) {
   if (null != ts.server_change) {
     tmp.serverChange = ts.server_change;
   }
+  if (null != ts.discord_access_request) {
+    tmp.discordAccessRequest = ts.discord_access_request;
+  }
   if (null != ts.source_sha) {
     tmp.sourceSha = ts.source_sha;
   }

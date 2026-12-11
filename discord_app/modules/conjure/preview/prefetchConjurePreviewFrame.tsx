@@ -9,7 +9,7 @@ import ConjureProjectStore from "../projects/ConjureProjectStore.tsx";
 import ConjurePublishStatusStore from "../publish/ConjurePublishStatusStore.tsx";
 
 require = fn;
-const isLaunched = fn(5433).isLaunched;
+const isLaunched = fn(5437).isLaunched;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/preview/prefetchConjurePreviewFrame.tsx");
 

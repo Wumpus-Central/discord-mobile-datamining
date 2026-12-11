@@ -187,7 +187,7 @@ let closure_22 = async function _fetchCollectiblesPurchases() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -359,7 +359,7 @@ let closure_25 = async function _maybeFetchCollectiblesProduct(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -393,7 +393,7 @@ let closure_25 = async function _maybeFetchCollectiblesProduct(arg0) {
         return obj;
       }
       c2 = 3;
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp9) {
       c2 = tmp;
       throw tmp9;
@@ -421,7 +421,7 @@ let closure_26 = async function _claimPremiumCollectiblesProduct(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -480,7 +480,7 @@ let closure_26 = async function _claimPremiumCollectiblesProduct(arg0) {
         closure_130_1(closure_130_2[18]).dispatch(obj11);
         c4 = 0;
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp29) {
       closure_3 = tmp29;
@@ -508,7 +508,7 @@ let closure_27 = async function _validateCollectiblesRecipient() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -582,7 +582,7 @@ let closure_28 = async function _validateCollectiblesRecipientsBatch() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -654,7 +654,7 @@ let closure_29 = async function _fetchCollectiblesMarketings(arg0) {
       PROD = CollectiblesMarketingReleaseType.CollectiblesMarketingReleaseType.PROD;
     }
     closure_129_0 = PROD;
-    await "formatToPlainString";
+    await "format";
     closure_130_1(closure_130_2[18]).dispatch({ type: "COLLECTIBLES_MARKETING_FETCH" });
     closure_129_1 = { platform: closure_130_0(closure_130_2[28]).CollectiblesMarketingPlatform.MOBILE };
     if (closure_129_0 !== closure_130_0(closure_130_2[27]).CollectiblesMarketingReleaseType.PROD) {
@@ -813,16 +813,16 @@ let closure_32 = async function _fetchCollectiblesShopHome() {
     return value;
   })();
 };
-const addDebugLog = fn(8355).addDebugLog;
-let closure_11 = fn(8358).CollectiblesCategoriesRecord;
-const CollectiblesMarketingRecord = fn(8362);
+const addDebugLog = fn(8360).addDebugLog;
+let closure_11 = fn(8363).CollectiblesCategoriesRecord;
+const CollectiblesMarketingRecord = fn(8367);
 ({ CollectiblesMarketingsRecord: closure_12, rehydratePersistedMarketings: map1 } = CollectiblesMarketingRecord);
-let closure_16 = fn(8369).CollectiblesShopHomeRecord;
+let closure_16 = fn(8374).CollectiblesShopHomeRecord;
 const constants = fn(1073).CollectiblesMobileShopScreen;
 const Constants = fn(1071);
 ({ Endpoints: closure_18, Routes, UserSettingsSections: closure_19 } = Constants);
-const CollectiblesShopHomeStore = fn(8383);
-const CollectiblesShopStore = fn(8384);
+const CollectiblesShopHomeStore = fn(8388);
+const CollectiblesShopStore = fn(8389);
 let result = 10 * DurationsDefault.Millis.SECOND;
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/collectibles/CollectiblesActionCreators.tsx");
@@ -831,7 +831,7 @@ export default { openCollectiblesShop, closeCollectiblesShop, fetchCollectiblesP
 export { openCollectiblesShop };
 export { openCollectiblesShopMobile };
 export function isCollectiblesShopOpen() {
-  const rootNavigationRef = isCollectiblesShopRoute(5414).getRootNavigationRef();
+  const rootNavigationRef = isCollectiblesShopRoute(5418).getRootNavigationRef();
   const tmp = null == rootNavigationRef || !rootNavigationRef.isReady();
   let tmp2 = !tmp;
   if (!tmp) {

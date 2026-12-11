@@ -100,7 +100,7 @@ function FavoritesSearch(onQueryChange) {
   const obj5 = {
     variant: "icon-only",
     size: "md",
-    icon: require("../../../../_runtime/metro/07417__.js"),
+    icon: require("../../../../_runtime/metro/07422__.js"),
     accessibilityLabel: null,
     onPress: null,
   };
@@ -151,7 +151,7 @@ const View = fn(17).View;
 fn(1071).GIFPickerResultTypes;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   container: { paddingVertical: nativeDefault.space.PX_8 },
   headerContainer: null,
@@ -162,14 +162,14 @@ let obj3 = { paddingVertical: nativeDefault.space.PX_8 };
 obj.headerContainer = {
   flexDirection: "row",
   justifyContent: "space-between",
-  gap: fn(11176).GIF_PICKER_GUTTER_SPACING,
+  gap: fn(11187).GIF_PICKER_GUTTER_SPACING,
 };
-let obj4 = { flexDirection: "row", justifyContent: "space-between", gap: fn(11176).GIF_PICKER_GUTTER_SPACING };
+let obj4 = { flexDirection: "row", justifyContent: "space-between", gap: fn(11187).GIF_PICKER_GUTTER_SPACING };
 obj.header = {
   borderWidth: 1,
   borderColor: "transparent",
   paddingHorizontal: nativeDefault.space.PX_8,
-  height: fn(6985).InputHeights.MD,
+  height: fn(6990).InputHeights.MD,
   flexDirection: "row",
   alignItems: "center",
   gap: nativeDefault.space.PX_8,
@@ -186,7 +186,7 @@ let obj5 = {
   borderWidth: 1,
   borderColor: "transparent",
   paddingHorizontal: nativeDefault.space.PX_8,
-  height: fn(6985).InputHeights.MD,
+  height: fn(6990).InputHeights.MD,
   flexDirection: "row",
   alignItems: "center",
   gap: nativeDefault.space.PX_8,
@@ -198,21 +198,31 @@ export default noop.memo(function GIFPickerHeader(arg0) {
   ({ categoryType, onQueryClear } = arg0);
   ({ columnWidth, onQueryChange, onFavoritesQueryChange, searchInputRef } = arg0);
   const tmp = closure_10();
-  GifProvider;
-  const obj = { style: tmp.container, children: null };
+  const searchPlaceholder = GifProvider.getSearchPlaceholder();
+  if (categoryType === GIFPickerResultTypes.TRENDING_GIFS) {
+    const intl3 = util.intl;
+    let stringResult = intl3.string(util.t.TsWCdW);
+  } else if (categoryType === GIFPickerResultTypes.FAVORITES) {
+    const intl2 = util.intl;
+    stringResult = intl2.string(util.t.k8fFjp);
+  } else {
+    const intl = util.intl;
+    stringResult = intl.string(util.t["5h0QOP"]);
+  }
+  const obj2 = { style: tmp.container, children: null };
   if (categoryType === GIFPickerResultTypes.SEARCH) {
-    const obj2 = {
+    const obj3 = {
       size: "md",
       onChange: onQueryChange,
-      placeholder: tmp5,
+      placeholder: searchPlaceholder,
       onClear: onQueryClear,
       ref: searchInputRef,
       round: true,
     };
-    let tmp13Result = metroImportDefault(Search_SearchBar.SearchBar, obj2);
+    let tmp12Result = metroImportDefault(Search_SearchBar.SearchBar, obj3);
   } else {
-    const obj3 = { style: tmp.headerContainer, children: null };
-    const obj4 = {
+    const obj4 = { style: tmp.headerContainer, children: null };
+    const obj5 = {
       style: tmp.header,
       accessibilityRole: "button",
       onPress: onQueryClear,
@@ -220,40 +230,31 @@ export default noop.memo(function GIFPickerHeader(arg0) {
       children: null,
     };
     const intl4 = util.intl;
-    const obj5 = { destination: null };
+    const obj6 = { destination: null };
     const intl5 = util.intl;
-    obj5.destination = intl5.string(util.t.ffgJrs);
-    obj4.accessibilityLabel = intl4.formatToPlainString(util.t.UTypEu, obj5);
-    const obj6 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
-    items = [metroImportDefault(ChevronLargeLeftIcon.ChevronLargeLeftIcon, obj6)];
-    if (categoryType === GIFPickerResultTypes.TRENDING_GIFS) {
-      const intl3 = util.intl;
-      let stringResult = intl3.string(util.t.TsWCdW);
-    } else if (categoryType === GIFPickerResultTypes.FAVORITES) {
-      const intl2 = util.intl;
-      stringResult = intl2.string(util.t.k8fFjp);
-    } else {
-      const intl = util.intl;
-      stringResult = intl.string(util.t["5h0QOP"]);
-    }
-    const obj7 = {
+    obj6.destination = intl5.string(util.t.ffgJrs);
+    const _HermesInternal = HermesInternal;
+    obj5.accessibilityLabel = "" + stringResult + ", " + intl4.formatToPlainString(util.t.UTypEu, obj6);
+    const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
+    items = [metroImportDefault(ChevronLargeLeftIcon.ChevronLargeLeftIcon, obj7)];
+    const obj8 = {
       variant: "body-sm/semibold",
       color: "text-default",
       maxFontSizeMultiplier: 2,
       children: stringResult,
     };
-    items[1] = metroImportDefault(Text_Text.Text, obj7);
-    obj4.children = items;
-    const items1 = [React6(Pressables.PressableOpacity, obj4)];
-    let tmp6Result2 = categoryType === GIFPickerResultTypes.FAVORITES;
-    if (tmp6Result2) {
-      const obj8 = { columnWidth, onQueryChange: onFavoritesQueryChange };
-      tmp6Result2 = metroImportDefault(FavoritesSearch, obj8);
+    items[1] = metroImportDefault(Text_Text.Text, obj8);
+    obj5.children = items;
+    const items1 = [React6(Pressables.PressableOpacity, obj5)];
+    let tmp7Result2 = categoryType === GIFPickerResultTypes.FAVORITES;
+    if (tmp7Result2) {
+      const obj9 = { columnWidth, onQueryChange: onFavoritesQueryChange };
+      tmp7Result2 = metroImportDefault(FavoritesSearch, obj9);
     }
-    items1[1] = tmp6Result2;
-    obj3.children = items1;
-    tmp13Result = React6(View, obj3);
+    items1[1] = tmp7Result2;
+    obj4.children = items1;
+    tmp12Result = React6(View, obj4);
   }
-  obj.children = tmp13Result;
-  return metroImportDefault(View, obj);
+  obj2.children = tmp12Result;
+  return metroImportDefault(View, obj2);
 });

@@ -8,10 +8,10 @@ import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-let closure_6 = fn(8774).TrackUserProfileEditActions;
+let closure_6 = fn(8785).TrackUserProfileEditActions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   header: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 },
   heading: { flex: 1 },
@@ -30,10 +30,10 @@ export default function UserProfileWidgetEditingHeader() {
   const obj4 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.heading, children: null };
   const intl = stateFromStores(1113).intl;
   obj4.children = intl.string(stateFromStores(1113).t.OYlggR);
-  const items1 = [closure_7(stateFromStores(5759).Heading, obj4), ,];
+  const items1 = [closure_7(stateFromStores(5762).Heading, obj4), ,];
   const obj5 = { size: "sm", variant: "secondary", icon: null, text: null, onPress: null };
-  let obj2 = stateFromStores(15081);
-  obj5.icon = closure_7(stateFromStores(9555).PlusSmallIcon, { size: "xs", color: ref(575).colors.ICON_DEFAULT });
+  let obj2 = stateFromStores(15096);
+  obj5.icon = closure_7(stateFromStores(9566).PlusSmallIcon, { size: "xs", color: ref(575).colors.ICON_DEFAULT });
   const intl2 = stateFromStores(1113).intl;
   obj5.text = intl2.string(stateFromStores(1113).t["lBG2s/"]);
   obj5.onPress = function onPress() {
@@ -43,11 +43,11 @@ export default function UserProfileWidgetEditingHeader() {
     });
     const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
     ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(15876, dependencyMap.paths),
+      asyncRequireImpl(15894, dependencyMap.paths),
       "UserProfileWidgetAddActionSheet",
     );
   };
-  items1[1] = closure_7(stateFromStores(5773).Button, obj5);
+  items1[1] = closure_7(stateFromStores(5776).Button, obj5);
   const obj7 = {
     ref,
     size: "sm",
@@ -58,18 +58,18 @@ export default function UserProfileWidgetEditingHeader() {
     onPress: null,
   };
   const obj6 = { size: "xs", color: ref(575).colors.ICON_DEFAULT };
-  obj7.icon = closure_7(stateFromStores(13120).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
+  obj7.icon = closure_7(stateFromStores(13137).ArrowsUpDownIcon, { size: "sm", color: ref(575).colors.ICON_DEFAULT });
   const intl3 = stateFromStores(1113).intl;
   obj7.accessibilityLabel = intl3.string(stateFromStores(1113).t.tm1WHd);
   obj7.disabled = obj2.useBoardWidgets(stateFromStores).length < 2;
   obj7.onPress = function onPress() {
     return ActionSheetActionCreatorsDefault.openLazy(
-      asyncRequireImpl(16596, dependencyMap.paths),
+      asyncRequireImpl(16618, dependencyMap.paths),
       "UserProfileWidgetReorderActionSheet",
       { returnFocusRef: ref },
     );
   };
-  items1[2] = closure_7(stateFromStores(8095).IconButton, obj7);
+  items1[2] = closure_7(stateFromStores(8100).IconButton, obj7);
   obj3.children = items1;
   return closure_8(View, obj3);
 }

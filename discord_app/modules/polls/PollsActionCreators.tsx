@@ -160,7 +160,7 @@ let closure_23 = async function _optimisticallySetAnswers(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -188,7 +188,7 @@ let closure_23 = async function _optimisticallySetAnswers(arg0) {
           closure_130_8 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -235,7 +235,7 @@ let closure_23 = async function _optimisticallySetAnswers(arg0) {
                 let obj3 = { id, name: id };
                 obj2.emoji = obj3;
                 obj2.userId = userId;
-                obj2.reactionType = channelId(8447).ReactionTypes.VOTE;
+                obj2.reactionType = channelId(8452).ReactionTypes.VOTE;
                 dispatchResult = obj.dispatch(obj2);
                 continue;
               }
@@ -258,7 +258,7 @@ let closure_23 = async function _optimisticallySetAnswers(arg0) {
           return obj;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp8) {
       c5 = tmp;
@@ -279,7 +279,7 @@ function handlePollSubmitVote() {
 let closure_25 = async function _handlePollSubmitVote(arg0) {
   closure_5 = tmp3;
   ({ channelId: closure_132_0, messageId: closure_132_1 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp7) {
     if (arg0 === 1) {
       c9 = 3;
@@ -420,7 +420,7 @@ let closure_25 = async function _handlePollSubmitVote(arg0) {
 };
 let closure_26 = async function _handleClearPollVote() {
   ({ channelId: closure_129_0, messageId: closure_129_1 } = channelId);
-  await "formatToPlainString";
+  await "format";
   const channel = closure_130_8.getChannel(closure_129_0);
   if (null != channel) {
     if (closure_130_5.isLurking(channel.guild_id)) {
@@ -448,7 +448,7 @@ let closure_26 = async function _handleClearPollVote() {
       return { value: closure_130_24({ channelId: closure_129_0, messageId: closure_129_1 }), done: false };
     }
   }
-  await "JSON";
+  await "IconComponent";
   return value;
 };
 let closure_27 = async function _handlePollActionTapped(arg0) {
@@ -462,7 +462,7 @@ let closure_27 = async function _handlePollActionTapped(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -484,7 +484,7 @@ let closure_27 = async function _handlePollActionTapped(arg0) {
           ({ channelId: closure_129_0, messageId: closure_129_1, type: closure_129_2 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -625,7 +625,7 @@ let closure_28 = async function _createPoll(arg0) {
     onClose: closure_129_6,
     scheduledTimestamp: closure_129_7,
   } = guildId);
-  await "formatToPlainString";
+  await "format";
   const uploads = closure_130_12.getUploads(closure_129_0.id, closure_130_9.Poll);
   closure_129_9 = closure_129_2.map((text) => {
     guildId = text;
@@ -640,7 +640,7 @@ let closure_28 = async function _createPoll(arg0) {
       tmp2 = items;
     }
     const obj2 = { attachment_ids: tmp2 };
-    if (closure_1_5 === guildId(12090).PollLayoutTypes.DEFAULT) {
+    if (closure_1_5 === guildId(12102).PollLayoutTypes.DEFAULT) {
       let trimmed;
       if (text.text != null) {
         trimmed = str2.trim();
@@ -674,7 +674,7 @@ let closure_28 = async function _createPoll(arg0) {
     attachmentsToUpload: uploads,
     scheduledTimestamp: closure_129_7,
     onAttachmentUploadError(file, code, reason) {
-      const obj = guildId(9972);
+      const obj = guildId(9983);
       const result = obj.handleUploadMessageAttachmentsErrors({
         file,
         guildId: guildId.getGuildId(),
@@ -728,7 +728,7 @@ let closure_29 = async function _endPollEarly(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -749,7 +749,7 @@ let closure_29 = async function _endPollEarly(arg0) {
           ({ channelId: closure_129_0, messageId: closure_129_1 } = closure_0);
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -795,7 +795,7 @@ let closure_29 = async function _endPollEarly(arg0) {
           return obj;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp13) {
       c4 = tmp;
@@ -803,8 +803,8 @@ let closure_29 = async function _endPollEarly(arg0) {
     }
   }
 };
-const DraftType = fn(8271).DraftType;
-const PollsInteractionStore = fn(11817);
+const DraftType = fn(8276).DraftType;
+const PollsInteractionStore = fn(11830);
 ({ getPollState: map1, updatePollState: closure_14 } = PollsInteractionStore);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_15, JoinGuildSources: closure_16 } = Constants);

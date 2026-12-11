@@ -1,6 +1,6 @@
 // discord_app/modules/conjure/remix/native/ConjureCopyWidgetSetupSheet.tsx
 import util from "../../../../intl/index.native.tsx";
-import _modDef4379 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4381 from "../../intl/ConjureUntranslated.messages.js";
 import ActionSheetActionCreators from "../../../action_sheet/native/ActionSheetActionCreators.tsx";
 import showUserProfileActionSheetDefault from "../../../user_profile/native/showUserProfileActionSheet.tsx";
 import ActivityIndicator_ActivityIndicator from "../../../../design/components/ActivityIndicator/native/ActivityIndicator.native.tsx";
@@ -46,7 +46,7 @@ class ConjureCopyWidgetSetupSheet {
     return jsx(closure_0(tmp2[8]).ActionSheet, obj);
   }
 }
-const UserProfileSections = fn(8774).UserProfileSections;
+const UserProfileSections = fn(8785).UserProfileSections;
 const jsx = fn(21).jsx;
 const ConjureCopyWidgetSetupSheet = "ConjureCopyWidgetSetupSheet";
 const size = fn(2);

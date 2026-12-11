@@ -142,15 +142,15 @@ function ConnectedStatus(style) {
   });
 }
 const View = fn(17).View;
-const THREAD_CHANNEL_TYPES = fn(5091).THREAD_CHANNEL_TYPES;
+const THREAD_CHANNEL_TYPES = fn(5095).THREAD_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_12, Fonts } = Constants);
-const StaticChannelRoute = fn(5094).StaticChannelRoute;
-const DismissibleContentConstants = fn(5084);
+const StaticChannelRoute = fn(5098).StaticChannelRoute;
+const DismissibleContentConstants = fn(5088);
 ({ ContentDismissActionType: closure_14, DismissibleContentGroupName: closure_15 } = DismissibleContentConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   navbarTitleContainer: { height: "100%", flex: 1, flexDirection: "row", alignItems: "center" },
   navbarTitlePrimaryText: null,
@@ -519,11 +519,11 @@ export function ChannelButtons(buttons) {
       obj.disabled = disabled;
       obj.style = style;
       obj.children = children;
-      const children1 = [closure_16(closure_1(12541), obj)];
+      const children1 = [closure_16(closure_1(12558), obj)];
       let tmp3Result = null;
       if (hasActivitiesPrivateChannelTooltip) {
         const obj2 = { contentTypes: null, groupName: null, children: null };
-        const items1 = [onPress(5070).DismissibleContent.ACTIVITY_GDM_CALL_TOOLTIP];
+        const items1 = [onPress(5074).DismissibleContent.ACTIVITY_GDM_CALL_TOOLTIP];
         obj2.contentTypes = items1;
         obj2.groupName = constants2.CHANNEL_HEADER_CALL_BUTTON_TOOLTIPS;
         obj2.children = function children(markAsDismissed) {
@@ -542,8 +542,8 @@ export function ChannelButtons(buttons) {
           }
           return tmp2;
         };
-        tmp3Result = closure_16(closure_1(11449), obj2);
-        const tmp4Result = closure_1(11449);
+        tmp3Result = closure_16(closure_1(11461), obj2);
+        const tmp4Result = closure_1(11461);
       }
       children1[1] = tmp3Result;
       return closure_17(closure_4, { children: children1 }, index);

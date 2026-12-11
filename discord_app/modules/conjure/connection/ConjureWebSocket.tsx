@@ -235,7 +235,15 @@ prototype["sendPublish"] = function sendPublish(destination_id, arg1) {
         obj4 = {};
       }
       const merged1 = Object.assign(obj4);
-      socket.send(JSON.stringify(obj2));
+      if (null != obj.removedAppChannelIds) {
+        if (obj.removedAppChannelIds.length > 0) {
+          const obj5 = { removed_app_channel_ids: obj.removedAppChannelIds };
+          let obj6 = obj5;
+        }
+        const merged2 = Object.assign(obj6);
+        socket.send(JSON.stringify(obj2));
+      }
+      obj6 = {};
     }
   }
   const error = new Error("WebSocket not open");

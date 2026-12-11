@@ -7,16 +7,16 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 
 require = fn;
 const View = fn(17).View;
-const WAVEFORM_WAVE_MAX_VALUE = fn(12951).WAVEFORM_WAVE_MAX_VALUE;
+const WAVEFORM_WAVE_MAX_VALUE = fn(12968).WAVEFORM_WAVE_MAX_VALUE;
 const jsx = fn(21).jsx;
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   container: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
-  bar: { width: fn(13653).WAVE_WIDTH, borderRadius: fn(13653).WAVE_WIDTH / 2 },
+  bar: { width: fn(13670).WAVE_WIDTH, borderRadius: fn(13670).WAVE_WIDTH / 2 },
   barActive: null,
   barTrimmedOut: null,
 };
-const obj3 = { width: fn(13653).WAVE_WIDTH, borderRadius: fn(13653).WAVE_WIDTH / 2 };
+const obj3 = { width: fn(13670).WAVE_WIDTH, borderRadius: fn(13670).WAVE_WIDTH / 2 };
 obj2.barActive = { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND };
 const obj4 = { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND };
 obj2.barTrimmedOut = { backgroundColor: nativeDefault.colors.ICON_MUTED };

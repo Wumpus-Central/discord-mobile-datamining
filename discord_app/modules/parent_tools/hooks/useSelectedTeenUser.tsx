@@ -55,8 +55,8 @@ export function useShouldLoadSettingsForSelectedTeenUser() {
   }
   return tmp4;
 }
-export function useHasLoadedSettingsForTeen(id1) {
-  _require = id1;
+export function useHasLoadedSettingsForTeen(id2) {
+  _require = id2;
   items = [FamilyCenterControlledSettingsStore];
   return require("useStateFromStores").useStateFromStores(items, () => {
     let hasSettingsForUserResult = null != closure_0;

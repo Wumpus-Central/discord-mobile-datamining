@@ -1,7 +1,9 @@
 // discord_app/modules/waterwheels/discover/native/DiscoverFeedSkeleton.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import _mod1659 from "../../../../../_runtime/metro/01659__.js";
+import _modDef2689 from "../../Waterwheels.messages.js";
 import timing_timing from "../../../../design/animation/reanimated/timing/timing.tsx";
+import _modDef6924 from "../../../../../_runtime/metro/06924__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 import AccessibilityStore from "../../../a11y/AccessibilityStore.tsx";
@@ -12,7 +14,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5238);
+const diff = nativeDefault.space.PX_192 - fn(18563).DISCOVER_SHORT_WINDOW_ART_DELTA;
+const createStyles = fn(5242);
 let obj2 = {
   container: {
     flex: 1,
@@ -28,6 +31,7 @@ let obj2 = {
   title: null,
   subtitle: null,
   art: null,
+  shortArt: null,
   masked: null,
   fill: null,
   staticFill: null,
@@ -69,6 +73,7 @@ const size2 = { width: "48%", height: nativeDefault.space.PX_12 };
 obj2.subtitle = size2;
 let obj7 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.xs };
 obj2.art = { height: nativeDefault.space.PX_192, borderRadius: nativeDefault.radii.lg };
+obj2.shortArt = { height: diff };
 obj2.masked = { flex: 1 };
 obj2.fill = { flex: 1, overflow: "hidden" };
 let obj8 = { height: nativeDefault.space.PX_192, borderRadius: nativeDefault.radii.lg };
@@ -85,26 +90,28 @@ let result = size.fileFinishedImporting("modules/waterwheels/discover/native/Dis
 export default function DiscoverFeedSkeleton() {
   const tmp = closure_9();
   _require = tmp;
-  const token = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_MUTED);
-  let obj = require("useToken");
+  require("DiscoverShortWindowLayout").useDiscoverShortWindow();
+  let obj = require("DiscoverShortWindowLayout");
   const tmp2 = _require;
-  const token1 = require("useToken").useToken(require("native").colors.BACKGROUND_MOD_SUBTLE);
+  const token = require("useToken").useToken(nativeDefault.colors.BACKGROUND_MOD_MUTED);
   let obj2 = require("useToken");
-  [tmp8, c1] = first(noop.useState(0), 2);
-  const tmp7 = first(noop.useState(0), 2);
-  items = [AccessibilityStore];
-  stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const tmp10 = first(noop.useState(false), 2);
+  const token1 = require("useToken").useToken(nativeDefault.colors.BACKGROUND_MOD_SUBTLE);
+  let obj3 = require("useToken");
+  [tmp8, dependencyMap] = stateFromStores(first.useState(0), 2);
+  const tmp7 = stateFromStores(first.useState(0), 2);
+  items = [sharedValue];
+  stateFromStores = require("initialize").useStateFromStores(items, () => sharedValue.useReducedMotion);
+  const tmp10 = stateFromStores(first.useState(false), 2);
   first = tmp10[0];
-  noop = tmp10[1];
-  let obj3 = require("initialize");
-  const sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
-  const effect = noop.useEffect(() => {
-    const timeout = setTimeout(() => closure_1_4(true), 80);
+  closure_5 = tmp10[1];
+  let obj4 = require("initialize");
+  sharedValue = require("../../../../../_runtime/metro/01659__.js").useSharedValue(0);
+  const effect = first.useEffect(() => {
+    const timeout = setTimeout(() => closure_1_5(true), 80);
     return () => clearTimeout(closure_0);
   }, []);
   let items1 = [sharedValue, stateFromStores, first];
-  const effect1 = noop.useEffect(() => {
+  const effect1 = first.useEffect(() => {
     if (!stateFromStores) {
       if (first) {
         const result = sharedValue.set(0);
@@ -120,11 +127,11 @@ export default function DiscoverFeedSkeleton() {
             false,
           ),
         );
-        return () => c0(stateFromStores[9]).cancelAnimation(sharedValue);
+        return () => c0(1659).cancelAnimation(sharedValue);
       }
     }
   }, items1);
-  let obj4 = require("../../../../../_runtime/metro/01659__.js");
+  let obj5 = require("../../../../../_runtime/metro/01659__.js");
   let items2 = [closure_10, tmp8, sharedValue];
   _require = undefined;
   importDefault = undefined;
@@ -145,9 +152,9 @@ export default function DiscoverFeedSkeleton() {
   DiscoverFeedSkeletonTsx1.__closure = items3;
   DiscoverFeedSkeletonTsx1.__workletHash = 13926202515563;
   DiscoverFeedSkeletonTsx1.__initData = tmp15;
-  let obj6 = { children: null };
+  const obj7 = { children: null };
   const animatedStyle = require("../../../../../_runtime/metro/01659__.js").useAnimatedStyle(DiscoverFeedSkeletonTsx1);
-  obj6.children = Array.from({ length: 3 }, (arg0, arg1) => {
+  obj7.children = Array.from({ length: 3 }, (arg0, arg1) => {
     const obj = { style: _undefined.group, children: null };
     const obj2 = { style: _undefined.identity, children: null };
     const obj3 = { style: null };
@@ -170,18 +177,21 @@ export default function DiscoverFeedSkeleton() {
     items1[1] = React5(View, obj4);
     obj2.children = items1;
     const items5 = [React5(View, obj2)];
-    const obj7 = { style: null };
-    const items6 = [,];
+    const items6 = [, ,];
     ({ shape: arr7[0], art: arr7[1] } = _undefined);
-    obj7.style = items6;
-    items5[1] = metroImportDefault(View, obj7);
+    let shortArt = c1;
+    if (c1) {
+      shortArt = _undefined.shortArt;
+    }
+    items6[2] = shortArt;
+    items5[1] = metroImportDefault(View, { style: items6 });
     obj.children = items5;
     return React5(View, obj, arg1);
   });
-  let obj7 = {
+  const obj8 = {
     style: tmp.container,
     onLayout(nativeEvent) {
-      return _undefined2(nativeEvent.nativeEvent.layout.width);
+      return dependencyMap(nativeEvent.nativeEvent.layout.width);
     },
     accessible: true,
     accessibilityLabel: null,
@@ -189,14 +199,14 @@ export default function DiscoverFeedSkeleton() {
     accessibilityLiveRegion: "polite",
     children: null,
   };
-  let obj5 = require("../../../../../_runtime/metro/01659__.js");
-  const intl = tmp2(tmp3[11]).intl;
-  obj7.accessibilityLabel = intl.string(require("../../Waterwheels.messages.js")["71GnER"]);
-  obj7.accessibilityState = { busy: true };
-  const obj8 = { style: tmp.masked, maskElement: closure_7(sharedValue, obj6), children: null };
+  let obj6 = require("../../../../../_runtime/metro/01659__.js");
+  const intl = tmp2(1113).intl;
+  obj8.accessibilityLabel = intl.string(_modDef2689["71GnER"]);
+  obj8.accessibilityState = { busy: true };
+  const obj9 = { style: tmp.masked, maskElement: closure_7(closure_5, obj7), children: null };
   let items4 = [tmp.fill];
   let staticFill = stateFromStores;
-  const tmp21 = closure_7(sharedValue, obj6);
+  const tmp21 = closure_7(closure_5, obj7);
   if (!stateFromStores) {
     staticFill = !first;
   }
@@ -206,7 +216,7 @@ export default function DiscoverFeedSkeleton() {
   if (staticFill) {
     staticFill = tmp.staticFill;
   }
-  const obj9 = { style: items4, children: null };
+  const obj10 = { style: items4, children: null };
   items4[1] = staticFill;
   let tmp19Result = !stateFromStores;
   if (!stateFromStores) {
@@ -216,23 +226,23 @@ export default function DiscoverFeedSkeleton() {
     tmp19Result = tmp8 > 0;
   }
   if (tmp19Result) {
-    const obj10 = { style: null, children: null };
+    const obj11 = { style: null, children: null };
     let items5 = [tmp.band, ,];
-    const obj11 = { width: 3 * tmp8 };
-    items5[1] = obj11;
+    const obj12 = { width: 3 * tmp8 };
+    items5[1] = obj12;
     items5[2] = animatedStyle;
-    obj10.style = items5;
-    const obj12 = { colors: null, start: null, end: null, style: null };
+    obj11.style = items5;
+    const obj13 = { colors: null, start: null, end: null, style: null };
     let items6 = [token, token1, token];
-    obj12.colors = items6;
-    obj12.start = { x: 0, y: 0 };
-    obj12.end = { x: 1, y: 0 };
-    obj12.style = tmp.gradient;
-    obj10.children = closure_7(tmp4(tmp3[14]), obj12);
-    tmp19Result = closure_7(tmp4(tmp3[9]).View, obj10);
+    obj13.colors = items6;
+    obj13.start = { x: 0, y: 0 };
+    obj13.end = { x: 1, y: 0 };
+    obj13.style = tmp.gradient;
+    obj11.children = closure_7(tmp4(5789), obj13);
+    tmp19Result = closure_7(tmp4(1659).View, obj11);
   }
-  obj9.children = tmp19Result;
-  obj8.children = closure_7(sharedValue, obj9);
-  obj7.children = closure_7(require("../../../../../_runtime/metro/06919__.js"), obj8);
-  return closure_7(sharedValue, obj7);
+  obj10.children = tmp19Result;
+  obj9.children = closure_7(closure_5, obj10);
+  obj8.children = closure_7(_modDef6924, obj9);
+  return closure_7(closure_5, obj8);
 }

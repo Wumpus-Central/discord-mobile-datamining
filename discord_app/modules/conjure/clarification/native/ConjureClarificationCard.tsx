@@ -9,7 +9,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   card: { marginTop: nativeDefault.space.PX_8, gap: nativeDefault.space.PX_8 },
   optionHeader: null,
@@ -44,10 +44,7 @@ export default function ConjureClarificationCard(projectId) {
   projectId = projectId.projectId;
   const clarification = projectId.clarification;
   const onSubmit = projectId.onSubmit;
-  ({ onDismiss, onInputFocusChange: _slicedToArray, submitText, onBack, backText, hideSubmit } = projectId);
-  if (hideSubmit === undefined) {
-    hideSubmit = false;
-  }
+  ({ onDismiss, onInputFocusChange: _slicedToArray } = projectId);
   first = undefined;
   c7 = undefined;
   c8 = undefined;
@@ -295,12 +292,6 @@ export default function ConjureClarificationCard(projectId) {
     result1 = tmp19(geKm7t[11]).skippedClarificationAnswers(clarification, first, bound);
     const tmp19Result18 = tmp19(geKm7t[11]);
   }
-  let tmp49;
-  if (0 === bound) {
-    if (!tmp14) {
-      tmp49 = onBack;
-    }
-  }
   if (!isImageQuestionResult) {
     const obj4 = {
       size: "md",
@@ -341,25 +332,25 @@ export default function ConjureClarificationCard(projectId) {
       }
       return tmpResult;
     };
-    let tmp50 = closure_6(tmp19(geKm7t[12]).TextInput, obj4);
+    let tmp49 = closure_6(tmp19(geKm7t[12]).TextInput, obj4);
     const tmp19Result19 = tmp19(geKm7t[11]);
   } else {
-    tmp50 = null;
+    tmp49 = null;
   }
   let obj6 = { style: tmp.card, holdsKeyboard: true, children: null };
   const obj7 = { style: tmp.footer, children: null };
   const obj8 = { style: tmp.customField, children: null };
-  let tmp55 = null;
+  let tmp54 = null;
   const tmp19Result16 = projectId(geKm7t[11]);
   if (clarification.questions.length > 1) {
     const obj9 = { variant: "body-xs/semibold", color: "text-muted", children: null };
     const intl3 = tmp19(geKm7t[6]).intl;
     const obj10 = { index: bound + 1, total: length };
     obj9.children = intl3.formatToPlainString(tmp12(geKm7t[7]).yzYUjq, obj10);
-    tmp55 = closure_6(tmp19(geKm7t[14]).Text, obj9);
+    tmp54 = closure_6(tmp19(geKm7t[14]).Text, obj9);
   }
   const items7 = [
-    tmp55,
+    tmp54,
     closure_6(projectId(geKm7t[14]).Text, {
       variant: "body-md/semibold",
       color: "text-default",
@@ -369,28 +360,28 @@ export default function ConjureClarificationCard(projectId) {
   ];
   obj8.children = items7;
   const items8 = [c7(first, obj8)];
-  let tmp57Result = null;
+  let tmp56Result = null;
   if (null != onDismiss) {
     const obj12 = {
       variant: "tertiary",
       size: "sm",
-      icon: tmp57(tmp19(geKm7t[16]).XSmallIcon, { size: "sm" }),
+      icon: tmp56(tmp19(geKm7t[16]).XSmallIcon, { size: "sm" }),
       onPress: onDismiss,
       accessibilityLabel: null,
     };
     const intl4 = tmp19(geKm7t[6]).intl;
     obj12.accessibilityLabel = intl4.string(tmp12(geKm7t[7]).qVXlk0);
-    tmp57Result = tmp57(tmp19(geKm7t[15]).IconButton, obj12);
+    tmp56Result = tmp56(tmp19(geKm7t[15]).IconButton, obj12);
   }
-  items8[1] = tmp57Result;
+  items8[1] = tmp56Result;
   obj7.children = items8;
   const items9 = [c7(first, obj7), , , , , , , ,];
-  let tmp57Result9 = null;
+  let tmp56Result8 = null;
   if (null != stringResult) {
     const obj13 = { variant: "body-xs/normal", color: "text-muted", children: stringResult };
-    tmp57Result9 = tmp57(tmp19(geKm7t[14]).Text, obj13);
+    tmp56Result8 = tmp56(tmp19(geKm7t[14]).Text, obj13);
   }
-  items9[1] = tmp57Result9;
+  items9[1] = tmp56Result8;
   if (isImageQuestionResult) {
     const obj14 = {
       projectId,
@@ -400,7 +391,7 @@ export default function ConjureClarificationCard(projectId) {
       onPick: callback2,
       own: conjureOwnImages.controlsFor(tmp16, tmp14),
     };
-    let tmp57Result10 = tmp57(tmp12(geKm7t[17]), obj14);
+    let tmp56Result9 = tmp56(tmp12(geKm7t[17]), obj14);
     const tmp12Result4 = tmp12(geKm7t[17]);
   } else if (tmp18) {
     const obj15 = { hasIcons: false, children: null };
@@ -432,10 +423,10 @@ export default function ConjureClarificationCard(projectId) {
       };
       return closure_6(projectId(onSubmit[19]).TableCheckboxRow, obj, label.id);
     });
-    tmp57Result10 = tmp57(tmp19(geKm7t[18]).TableRowGroup, obj15);
+    tmp56Result9 = tmp56(tmp19(geKm7t[18]).TableRowGroup, obj15);
   } else {
     const options1 = tmp16.options;
-    tmp57Result10 = options1.map((answer) => {
+    tmp56Result9 = options1.map((answer) => {
       closure_0 = answer;
       const obj = {
         onPress() {
@@ -485,39 +476,39 @@ export default function ConjureClarificationCard(projectId) {
       return _undefined(projectId(onSubmit[20]).Card, obj, answer.id);
     });
   }
-  items9[2] = tmp57Result10;
-  let tmp57Result11 = null;
+  items9[2] = tmp56Result9;
+  let tmp56Result10 = null;
   if (null != clarification.questions[bound].input) {
     const obj16 = { projectId, question: tmp16, value: null, disabled: null, onChange: null, fallback: null };
-    let tmp64 = tmp10[tmp16.id];
-    if (tmp64 == null) {
-      tmp64 = closure_10;
+    let tmp63 = tmp10[tmp16.id];
+    if (tmp63 == null) {
+      tmp63 = closure_10;
     }
-    obj16.value = tmp64;
+    obj16.value = tmp63;
     obj16.disabled = tmp14;
     obj16.onChange = callback5;
     const tmp12Result5 = tmp12(geKm7t[21]);
-    let tmp65 = null;
+    let tmp64 = null;
     if (!tmp19Result20.clarificationShowsOtherAnswer(tmp16)) {
-      tmp65 = tmp50;
+      tmp64 = tmp49;
     }
-    obj16.fallback = tmp65;
-    tmp57Result11 = tmp57(tmp12Result5, obj16);
+    obj16.fallback = tmp64;
+    tmp56Result10 = tmp56(tmp12Result5, obj16);
     tmp19Result20 = tmp19(geKm7t[11]);
   }
-  items9[3] = tmp57Result11;
-  let tmp57Result12 = null;
+  items9[3] = tmp56Result10;
+  let tmp56Result11 = null;
   if (null != linkForResult) {
     const obj17 = { link: linkForResult, disabled: tmp14 };
-    tmp57Result12 = tmp57(tmp12(geKm7t[22]), obj17);
+    tmp56Result11 = tmp56(tmp12(geKm7t[22]), obj17);
   }
-  items9[4] = tmp57Result12;
-  let tmp57Result13 = null;
+  items9[4] = tmp56Result11;
+  let tmp56Result12 = null;
   if (null != clarification.questions[bound].note) {
     const obj18 = { variant: "body-xs/normal", color: "text-muted", children: tmp16.note };
-    tmp57Result13 = tmp57(tmp19(geKm7t[14]).Text, obj18);
+    tmp56Result12 = tmp56(tmp19(geKm7t[14]).Text, obj18);
   }
-  items9[5] = tmp57Result13;
+  items9[5] = tmp56Result12;
   const obj11 = {
     variant: "body-md/semibold",
     color: "text-default",
@@ -525,12 +516,12 @@ export default function ConjureClarificationCard(projectId) {
     children: clarification.questions[bound].question,
   };
   const tmp12Result = clarification(geKm7t[13]);
-  let tmp68 = null;
+  let tmp67 = null;
   if (tmp19Result21.clarificationShowsOtherAnswer(clarification.questions[bound])) {
-    tmp68 = tmp50;
+    tmp67 = tmp49;
   }
-  items9[6] = tmp68;
-  let tmp57Result14 = null;
+  items9[6] = tmp67;
+  let tmp56Result13 = null;
   if (true === clarification.questions[bound].upload) {
     const obj19 = { style: tmp.noImage, children: null };
     const obj20 = { variant: "tertiary", size: "sm", text: null, disabled: null, onPress: null };
@@ -538,75 +529,66 @@ export default function ConjureClarificationCard(projectId) {
     obj20.text = intl5.string(tmp12(geKm7t[7]).zxSq2q);
     obj20.disabled = tmp14;
     obj20.onPress = callback3;
-    obj19.children = tmp57(tmp19(geKm7t[23]).Button, obj20);
-    tmp57Result14 = tmp57(tmp54, obj19);
+    obj19.children = tmp56(tmp19(geKm7t[23]).Button, obj20);
+    tmp56Result13 = tmp56(tmp53, obj19);
   }
-  items9[7] = tmp57Result14;
+  items9[7] = tmp56Result13;
   if (clarification.questions.length <= 1) {
     if (!tmp18) {
       if (!isImageQuestionResult) {
         if (null == tmp16.input) {
-          if (null == onBack) {
-            if (true !== tmp16.optional) {
-              let tmp52Result = null;
-              const tmp19Result22 = tmp19(geKm7t[11]);
+          if (true !== tmp16.optional) {
+            if (!tmp19Result22.isTypedClarificationQuestion(tmp16)) {
+              items9[8] = null;
+              obj6.children = items9;
+              return tmp51(tmp12Result, obj6);
             }
-            items9[8] = tmp52Result;
-            obj6.children = items9;
-            return tmp52(tmp12Result, obj6);
+            tmp19Result22 = tmp19(geKm7t[11]);
           }
         }
       }
     }
   }
   const obj21 = { style: tmp.actions, children: null };
-  if (bound <= 0) {
-    let tmp57Result16 = null;
-    const items10 = [tmp57Result16];
-    if (hideSubmit) {
-      items10[1] = null;
-      obj21.children = items10;
-      tmp52Result = tmp52(tmp54, obj21);
-    } else {
-      if (!tmp14) {
-        tmp14 = null == tmp44 && !tmp48;
-        const tmp73 = null == tmp44 && !tmp48;
-      }
-      const obj22 = { variant: "primary", size: "sm", disabled: tmp14, text: null, onPress: null };
-      if (bound === length - 1) {
-        if (submitText == null) {
-          const intl8 = tmp19(geKm7t[6]).intl;
-          geKm7t = tmp19(geKm7t[6]).t.geKm7t;
-          submitText = intl8.string(geKm7t);
-        }
-        let stringResult1 = submitText;
-      } else {
-        const intl7 = tmp19(geKm7t[6]).intl;
-        const tmp12Result6 = tmp12(geKm7t[7]);
-        stringResult1 = intl7.string(tmp48 ? tmp12Result6.ZcrbKz : tmp12Result6.w1nRmT);
-      }
-      obj22.text = stringResult1;
-      obj22.onPress = function onPress() {
-        if (null != c23) {
-          callback1(tmp);
-        } else if (null != result1) {
-          closure_6(result1);
-          callback(result1);
-        }
-      };
-      tmp57(tmp19(geKm7t[23]).Button, obj22);
+  let tmp56Result14 = null;
+  if (bound > 0) {
+    tmp56Result14 = null;
+    if (!tmp14) {
+      const obj22 = { style: tmp.backAction, children: null };
+      const obj23 = { variant: "tertiary", size: "sm", text: null, onPress: null };
+      const intl6 = tmp19(geKm7t[6]).intl;
+      obj23.text = intl6.string(tmp12(geKm7t[7]).Pk5lfA);
+      obj23.onPress = callback4;
+      obj22.children = tmp56(tmp19(geKm7t[23]).Button, obj23);
+      tmp56Result14 = tmp56(tmp53, obj22);
     }
   }
-  const obj23 = { style: tmp.backAction, children: null };
-  if (backText == null) {
-    const intl6 = tmp19(geKm7t[6]).intl;
-    backText = intl6.string(tmp12(geKm7t[7]).Pk5lfA);
+  const items10 = [tmp56Result14];
+  if (!tmp14) {
+    tmp14 = null == tmp44 && !tmp48;
+    const tmp71 = null == tmp44 && !tmp48;
   }
-  const obj24 = { variant: "tertiary", size: "sm", text: backText, onPress: null };
-  if (tmp49 == null) {
-    tmp49 = callback4;
+  let obj24 = { variant: "primary", size: "sm", disabled: tmp14, text: null, onPress: null };
+  if (bound === clarification.questions.length - 1) {
+    const intl8 = tmp19(geKm7t[6]).intl;
+    geKm7t = tmp19(geKm7t[6]).t.geKm7t;
+    let stringResult1 = intl8.string(geKm7t);
+  } else {
+    const intl7 = tmp19(geKm7t[6]).intl;
+    const tmp12Result6 = tmp12(geKm7t[7]);
+    stringResult1 = intl7.string(tmp48 ? tmp12Result6.ZcrbKz : tmp12Result6.w1nRmT);
   }
-  obj24.onPress = tmp49;
-  obj23.children = closure_6(projectId(geKm7t[23]).Button, obj24);
-  tmp57Result16 = tmp57(tmp54, obj23);
+  obj24.text = stringResult1;
+  obj24.onPress = function onPress() {
+    if (null != c23) {
+      callback1(tmp);
+    } else if (null != result1) {
+      closure_6(result1);
+      callback(result1);
+    }
+  };
+  obj24 = tmp56(tmp19(geKm7t[23]).Button, obj24);
+  items10[1] = obj24;
+  obj21.children = items10;
+  c7(first, obj21);
 }

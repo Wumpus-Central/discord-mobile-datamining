@@ -19,9 +19,9 @@ import ConjurePublishStatusStore from "ConjurePublishStatusStore.tsx";
 
 const require = globalThis.__r;
 
-const useConjureViewPlacementDefault = tmp(19038);
+const useConjureViewPlacementDefault = tmp(19064);
 require = fn;
-const isProjectOwner = fn(5421).isProjectOwner;
+const isProjectOwner = fn(5425).isProjectOwner;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
 const size = fn(2);
@@ -41,7 +41,7 @@ export default function useConjurePublishReview(id, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -66,7 +66,7 @@ export default function useConjurePublishReview(id, arg1) {
             closure_129_2 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === tmp7) {
@@ -214,8 +214,8 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp15) {
-    result = tmp4(19037).conjureProjectNameError(trimmed);
-    const tmp4Result = tmp4(19037);
+    result = tmp4(19063).conjureProjectNameError(trimmed);
+    const tmp4Result = tmp4(19063);
   }
   UserStore = result;
   closure_10 = tmp18;
@@ -300,8 +300,8 @@ export default function useConjurePublishReview(id, arg1) {
     if (appChannels == null) {
       appChannels = [];
     }
-    length = tmp4(19026).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
-    const tmp4Result15 = tmp4(19026);
+    length = tmp4(19052).conjureViewPlacementCreatedChannels(tmp27.draft, appChannels);
+    const tmp4Result15 = tmp4(19052);
   }
   let tmp29 = length > 0 && "guild" === id.install_scope && id.guild_id === arg1;
   let tmp30 = null;
@@ -369,6 +369,7 @@ export default function useConjurePublishReview(id, arg1) {
     includes: memo1,
     placement: tmp27,
     appChannelsPrivate: null,
+    placedChannelsPrivate: null,
     appChannelsPrivateDenied: null,
     devicePermissions: null,
     botPermissions: null,
@@ -379,15 +380,26 @@ export default function useConjurePublishReview(id, arg1) {
   };
   let tmp34 = null;
   if (stateFromStores4) {
-    let obj5 = { isPrivate: tmp13, setPrivate: tmp14, shared: null };
-    let tmp35 = null != tmp27;
-    if (!tmp35) {
-      tmp35 = length > 1;
+    tmp34 = null;
+    if (null == tmp27) {
+      let obj5 = { isPrivate: tmp13, setPrivate: tmp14, shared: length > 1 };
+      tmp34 = obj5;
     }
-    obj5.shared = tmp35;
-    tmp34 = obj5;
   }
   obj4.appChannelsPrivate = tmp34;
+  let tmp35 = null;
+  if (stateFromStores4) {
+    tmp35 = null;
+    if (null != tmp27) {
+      tmp35 = null;
+      if (tmp27.createdAppChannels.length > 0) {
+        ({ createdAppChannels: obj16.channels, setAppChannelPrivate: obj16.setPrivate } = tmp27);
+        tmp35 = { channels: null, setPrivate: null };
+        let obj6 = { channels: null, setPrivate: null };
+      }
+    }
+  }
+  obj4.placedChannelsPrivate = tmp35;
   if (tmp29) {
     tmp29 = !stateFromStores4;
   }
@@ -398,15 +410,15 @@ export default function useConjurePublishReview(id, arg1) {
   if ("user" === id.install_scope) {
     let tmp37 = null;
     if (null != stateFromStores6) {
-      let obj6 = { type: "account", user: stateFromStores6 };
-      tmp37 = obj6;
+      let obj7 = { type: "account", user: stateFromStores6 };
+      tmp37 = obj7;
     }
     let tmp36 = tmp37;
   } else {
     tmp36 = null;
     if (null != stateFromStores5) {
-      let obj7 = { type: "server", guild: stateFromStores5 };
-      tmp36 = obj7;
+      let obj8 = { type: "server", guild: stateFromStores5 };
+      tmp36 = obj8;
     }
   }
   obj4.destination = tmp36;
@@ -425,20 +437,34 @@ export default function useConjurePublishReview(id, arg1) {
 }
 export function conjurePublishReviewRequest(arg0) {
   ({ appChannelsPrivate, placement } = arg0);
-  let isPrivate;
-  if (appChannelsPrivate != null) {
-    isPrivate = appChannelsPrivate.isPrivate;
-  }
   let wire;
   if (placement != null) {
     wire = placement.wire;
   }
+  if (wire == null) {
+    wire = null;
+  }
+  let flag;
+  if (wire != null) {
+    const app_channels = wire.app_channels;
+    flag = app_channels.some((item) => item.private);
+  }
+  if (flag == null) {
+    flag = false;
+  }
+  let isPrivate;
+  if (appChannelsPrivate != null) {
+    isPrivate = appChannelsPrivate.isPrivate;
+  }
+  if (!isPrivate) {
+    isPrivate = flag;
+  }
   if (null != wire) {
-    const obj2 = { viewMounts: placement.wire };
+    const obj2 = { viewMounts: wire };
     let obj3 = obj2;
   } else {
     obj3 = {};
   }
   const merged = Object.assign(obj3);
-  return { appChannelsPrivate: true === isPrivate };
+  return { appChannelsPrivate: isPrivate };
 }

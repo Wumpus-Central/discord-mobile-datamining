@@ -23,7 +23,7 @@ let closure_9 = async function _fetchShelf(arg0) {
     force = false;
   }
   closure_132_1 = force;
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp7) {
     if (arg0 === 1) {
       c9 = 3;

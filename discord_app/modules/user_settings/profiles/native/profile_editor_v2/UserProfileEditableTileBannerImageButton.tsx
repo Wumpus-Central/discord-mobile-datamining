@@ -1,8 +1,4 @@
 // discord_app/modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditableTileBannerImageButton.tsx
-import useAnalyticsLocationsDefault from "../../../../app_analytics/useAnalyticsLocations.tsx";
-import AnalyticsLocationDefault from "../../../../app_analytics/AnalyticsLocation.tsx";
-import useOpenChangeBannerActionSheetDefault from "../../../../user_profile/hooks/native/useOpenChangeBannerActionSheet.tsx";
-import EditableTileBannerImageButtonDefault from "../../../../user_profile/native/EditableTileBannerImageButton.tsx";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import UserProfileSettingsStore from "../../../../user_profile/UserProfileSettingsStore.tsx";
 import UserProfileStore from "../../../../user_profile/UserProfileStore.tsx";
@@ -15,21 +11,31 @@ const result = size.fileFinishedImporting(
 );
 
 export default function UserProfileEditableTileBannerImageButton(disabled) {
-  const user = disabled.user;
-  const tmp = useAnalyticsLocationsDefault;
+  ({ user, guildId } = disabled);
+  const id = user.id;
+  let obj = guildId(8804)(id, guildId);
+  const tmp3 = guildId(7666);
   items = [UserProfileSettingsStore, UserProfileStore];
-  const items1 = [user.id];
-  const stateFromStoresObject = user(504).useStateFromStoresObject(
+  const items1 = [guildId, id];
+  const stateFromStoresObject = id(504).useStateFromStoresObject(
     items,
     () => {
       const obj = {
-        pendingBanner: UserProfileSettingsStore.getPendingChanges().pendingBanner,
+        pendingBanner: UserProfileSettingsStore.getPendingChanges(guildId).pendingBanner,
         currentProfileBanner: null,
       };
-      const userProfile = UserProfileStore.getUserProfile(user.id);
-      let banner;
-      if (userProfile != null) {
-        banner = userProfile.banner;
+      if (null != guildId) {
+        const guildMemberProfile = UserProfileStore.getGuildMemberProfile(id, guildId);
+        let banner1;
+        if (guildMemberProfile != null) {
+          banner1 = guildMemberProfile.banner;
+        }
+        let banner = banner1;
+      } else {
+        const userProfile = UserProfileStore.getUserProfile(id);
+        if (userProfile != null) {
+          banner = userProfile.banner;
+        }
       }
       obj.currentProfileBanner = banner;
       return obj;
@@ -37,21 +43,41 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     items1,
   );
   ({ pendingBanner, currentProfileBanner } = stateFromStoresObject);
-  const obj2 = {
-    user,
-    analyticsLocations: tmp(AnalyticsLocationDefault.EDIT_BANNER).analyticsLocations,
-    showRemoveBanner: null,
-  };
-  let obj = user(504);
-  const tmp3 = useOpenChangeBannerActionSheetDefault;
-  obj2.showRemoveBanner = user(8706).showRemoveBanner(pendingBanner, currentProfileBanner);
-  const obj3 = user(8706);
-  const tmp3Result = tmp3(obj2);
-  return jsx(EditableTileBannerImageButtonDefault, {
-    userId: user.id,
-    bannerChange: pendingBanner,
-    currentProfileBanner,
-    onPress: tmp3(obj2),
-    disabled: disabled.disabled,
-  });
+  if (null != guildId) {
+    let flag;
+    if (obj != null) {
+      flag = obj.isUsingGuildMemberBanner();
+    }
+    if (flag == null) {
+      flag = false;
+    }
+  }
+  if (null === pendingBanner) {
+    const bannerAccessibleValue = tmp4(16586).getBannerAccessibleValue(pendingBanner, currentProfileBanner);
+    const obj3 = {
+      user,
+      guildId,
+      analyticsLocations: tmp3(guildId(7693).EDIT_BANNER).analyticsLocations,
+      showRemoveBanner: null,
+    };
+    const tmp4Result = tmp4(16586);
+    const tmpResult = guildId(16538);
+    obj3.showRemoveBanner = tmp4(8717).showRemoveBanner(pendingBanner, currentProfileBanner);
+    const tmp4Result2 = tmp4(8717);
+    const obj4 = {
+      displayProfile: obj,
+      bannerChange: pendingBanner,
+      accessibilityValue: bannerAccessibleValue,
+      onPress: tmpResult(obj3),
+      disabled: disabled.disabled,
+    };
+    return jsx(guildId(16593), {
+      displayProfile: obj,
+      bannerChange: pendingBanner,
+      accessibilityValue: bannerAccessibleValue,
+      onPress: tmpResult(obj3),
+      disabled: disabled.disabled,
+    });
+  }
+  const obj2 = id(504);
 }

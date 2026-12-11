@@ -93,7 +93,7 @@ prototype["getState"] = function getState() {
     const obj2 = { theme, customTheme: prop };
     let obj = obj2;
   } else {
-    obj = { theme: "find", customTheme: "AnalyticEvents" };
+    obj = { theme: "t", customTheme: "format" };
   }
   return obj;
 };

@@ -17,7 +17,7 @@ function getOrFetchApplicationForLaunch() {
 let closure_8 = async function _getOrFetchApplicationForLaunch() {
   closure_4 = tmp3;
   ({ applicationId: closure_131_0, channelId: closure_131_1, guildId: closure_131_2 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   await closure_132_1(closure_132_2[4])(closure_131_0, closure_131_1);
   closure_131_4 = closure_5;
   if (null != closure_131_2) {
@@ -49,7 +49,7 @@ let closure_8 = async function _getOrFetchApplicationForLaunch() {
   obj7.error = aPIError;
   obj7.locationKind = closure_131_3;
   closure_132_1(closure_132_2[6]).dispatch(obj7);
-  await "JSON";
+  await "IconComponent";
   return value;
 };
 let closure_9 = async function _confirmActivityChange(arg0) {
@@ -59,7 +59,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
     shouldClosePopoutOnLeaveCurrentEmbeddedApplication: closure_129_1,
     onConfirmActivityLaunchChecksAlertOpen: closure_129_2,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c3 = 3;
@@ -79,13 +79,13 @@ let closure_9 = async function _confirmActivityChange(arg0) {
         if (value != null) {
           _location = value.location;
         }
-        channel = channel.getChannel(closure_1_0(5159).getEmbeddedActivityLocationChannelId(_location));
+        channel = channel.getChannel(closure_1_0(5163).getEmbeddedActivityLocationChannelId(_location));
         if (null != value) {
           if (null != channel) {
             if (dependencyMap != null) {
               dependencyMap();
             }
-            shouldClosePopout(12258)(
+            shouldClosePopout(12275)(
               tmp,
               channel,
               () => {
@@ -101,7 +101,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
           }
         }
         fn(true);
-        const obj2 = closure_1_0(5159);
+        const obj2 = closure_1_0(5163);
       });
       return {
         value: new Promise((fn) => {
@@ -113,13 +113,13 @@ let closure_9 = async function _confirmActivityChange(arg0) {
           if (value != null) {
             _location = value.location;
           }
-          channel = channel.getChannel(closure_1_0(5159).getEmbeddedActivityLocationChannelId(_location));
+          channel = channel.getChannel(closure_1_0(5163).getEmbeddedActivityLocationChannelId(_location));
           if (null != value) {
             if (null != channel) {
               if (dependencyMap != null) {
                 dependencyMap();
               }
-              shouldClosePopout(12258)(
+              shouldClosePopout(12275)(
                 tmp,
                 channel,
                 () => {
@@ -135,7 +135,7 @@ let closure_9 = async function _confirmActivityChange(arg0) {
             }
           }
           fn(true);
-          const obj2 = closure_1_0(5159);
+          const obj2 = closure_1_0(5163);
         }),
         done: false,
       };
@@ -163,7 +163,7 @@ let closure_10 = async function _confirmActivityAgeGate(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -194,7 +194,7 @@ let closure_10 = async function _confirmActivityAgeGate(arg0) {
           closure_131_5 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -307,7 +307,7 @@ let closure_11 = async function _confirmExternalAppLaunch(arg0) {
     channel: closure_131_2,
     onConfirmActivityLaunchChecksAlertOpen: closure_131_3,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c6 = 3;

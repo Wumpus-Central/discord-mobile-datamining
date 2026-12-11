@@ -18,7 +18,7 @@ let closure_10 = async function _connectOrLurkStage() {
     flag = false;
   }
   closure_131_2 = flag;
-  await "formatToPlainString";
+  await "format";
   let channel = closure_132_6.getChannel(closure_131_1);
   if (null != channel) {
     closure_132_11(channel, closure_131_2);
@@ -107,15 +107,15 @@ function connectAndOpen(channel) {
     const obj = require("shouldShowVoiceChannelChangeConfirmation");
   }
   if (result) {
-    result = flag2(7994).showChannelChangeConfirmationAlert(channel, () => {
+    result = flag2(7999).showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(closure_0, flag, flag2, true);
     });
-    const obj2 = flag2(7994);
+    const obj2 = flag2(7999);
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      flag2(7994).navigateToStage(channel, voiceChannelId);
-      const obj3 = flag2(7994);
+      flag2(7999).navigateToStage(channel, voiceChannelId);
+      const obj3 = flag2(7999);
     }
   }
 }

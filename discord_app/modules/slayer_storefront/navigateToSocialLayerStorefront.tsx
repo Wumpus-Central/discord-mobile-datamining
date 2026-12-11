@@ -26,7 +26,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
     skuId: closure_129_3,
     slug: closure_129_4,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c4 = 3;
@@ -83,7 +83,7 @@ let closure_9 = async function _navigateToSocialLayerStorefrontWithGuildPreview(
         }
       } else {
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     }
   } else if (2 === tmp5) {

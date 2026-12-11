@@ -9,8 +9,10 @@ import InteractionActionCreatorsAll from "../interactions/InteractionActionCreat
 import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi.tsx";
 import asyncGeneratorStep from "../../../_runtime/00005_asyncGeneratorStep.js";
 import EmojiStore from "../emojis/EmojiStore.tsx";
+import SendMessageOptionsStore from "../messages/SendMessageOptionsStore.tsx";
 import LocaleStore from "../user_settings/LocaleStore.tsx";
 import GuildStore from "../../stores/GuildStore.tsx";
+import ReadStateStore from "../../stores/ReadStateStore.tsx";
 import UploadAttachmentStore from "../../stores/UploadAttachmentStore.tsx";
 import UserStore from "../../stores/UserStore.tsx";
 import ApplicationCommandStore from "ApplicationCommandStore.tsx";
@@ -18,7 +20,7 @@ import ApplicationCommandStore from "ApplicationCommandStore.tsx";
 const MessageQueueDefault = MessageQueue;
 
 require = fn;
-let closure_16 = async function _executeCommand(arg0) {
+let closure_21 = async function _executeCommand(arg0) {
   let source = arg0;
   c15 = 0;
   c16 = 0;
@@ -31,10 +33,10 @@ let closure_16 = async function _executeCommand(arg0) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj4 = { value, done: true };
+        let obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -69,7 +71,7 @@ let closure_16 = async function _executeCommand(arg0) {
               commandOrigin,
             } = source);
             if (commandOrigin === undefined) {
-              commandOrigin = ApplicationCommandTypes.CommandOrigin.CHAT;
+              commandOrigin = require("ApplicationCommandTypes").CommandOrigin.CHAT;
             }
             closure_139_5 = commandOrigin;
             ({ sectionName: closure_139_6, interactionLifecycleOptionsFactory } = source);
@@ -101,9 +103,14 @@ let closure_16 = async function _executeCommand(arg0) {
             closure_139_29 = undefined;
             let name2;
             closure_139_31 = undefined;
+            let id9;
+            closure_139_33 = undefined;
+            closure_139_34 = undefined;
+            let trackedAckMessageId;
+            closure_139_36 = undefined;
             c15 = 1;
             c16 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === tmp4) {
@@ -115,27 +122,27 @@ let closure_16 = async function _executeCommand(arg0) {
               let obj16 = { value, done: true };
               return obj16;
             } else if (null != closure_139_2.channel) {
-              source = closure_140_10.getSource(closure_139_2.channel.id);
+              source = closure_140_12.getSource(closure_139_2.channel.id);
               closure_1 = source;
               if (source == null) {
                 closure_1 = source2;
               }
               closure_139_9 = closure_1;
-              let commandOrigin1 = closure_140_10.getCommandOrigin(closure_139_2.channel.id);
+              let commandOrigin1 = closure_140_12.getCommandOrigin(closure_139_2.channel.id);
               closure_2 = commandOrigin1;
               if (commandOrigin1 == null) {
                 closure_2 = closure_139_5;
               }
               closure_139_10 = closure_2;
               if (null == closure_139_2.autocomplete) {
-                let obj24 = closure_140_1(closure_140_3[10]);
+                let obj24 = closure_140_1(closure_140_3[12]);
                 let obj17 = { type: "APPLICATION_COMMAND_USED", context: null, command: null, commandOrigin: null };
                 obj17.context = closure_139_2;
                 obj17.command = closure_139_0;
                 obj17.commandOrigin = closure_139_10;
                 let dispatchResult = obj24.dispatch(obj17);
               }
-              let obj26 = closure_140_1(closure_140_3[11]);
+              let obj26 = closure_140_1(closure_140_3[13]);
               c15 = 2;
               c16 = 1;
               let obj18 = { value: obj26.unarchiveThreadIfNecessary(closure_139_2.channel.id), done: false };
@@ -154,7 +161,7 @@ let closure_16 = async function _executeCommand(arg0) {
             } else {
               closure_139_11 = [];
               closure_139_12 = [];
-              let obj31 = closure_140_0(closure_140_3[12]);
+              let obj31 = closure_140_0(closure_140_3[14]);
               commandAttachmentDraftType = obj31.getCommandAttachmentDraftType(closure_139_10);
               if (null != closure_139_0.options) {
                 options = closure_139_0.options;
@@ -163,11 +170,11 @@ let closure_16 = async function _executeCommand(arg0) {
                   c13 = 1;
                   closure_139_14 = tmp13;
                   if (
-                    closure_139_14.type !== closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.SUB_COMMAND
+                    closure_139_14.type !== closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.SUB_COMMAND
                   ) {
                     if (
                       closure_139_14.type !==
-                      closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.SUB_COMMAND_GROUP
+                      closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.SUB_COMMAND_GROUP
                     ) {
                       if (closure_139_14.name in closure_139_1) {
                         let autocomplete = closure_139_2.autocomplete;
@@ -179,16 +186,16 @@ let closure_16 = async function _executeCommand(arg0) {
                         closure_139_15 = tmp19;
                         channelId = undefined;
                         if (
-                          closure_139_14.type !== closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.STRING
+                          closure_139_14.type !== closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.STRING
                         ) {
                           if (
                             closure_139_14.type !==
-                            closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.ATTACHMENT
+                            closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.ATTACHMENT
                           ) {
-                            let obj6 = closure_140_2(closure_140_3[14]);
+                            let obj6 = closure_140_2(closure_140_3[16]);
                             closure_139_17 = obj6.filterEmpty(closure_139_1[closure_139_14.name]);
                             let tmp102 = null != closure_139_2.autocomplete;
-                            let tmp100 = closure_140_1(closure_140_3[16]);
+                            let tmp100 = closure_140_1(closure_140_3[18]);
                             if (!tmp102) {
                               tmp102 = 1 === closure_139_17.length;
                             }
@@ -205,16 +212,16 @@ let closure_16 = async function _executeCommand(arg0) {
                               }
                               closure_139_18 = closure_6;
                               let type = closure_139_14.type;
-                              if (closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.CHANNEL === type) {
+                              if (closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.CHANNEL === type) {
                                 if ("channelMention" === closure_139_18.type) {
                                   channelId = closure_139_18.channelId;
                                 } else if ("text" === closure_139_18.type) {
-                                  let obj38 = closure_140_0(closure_140_3[12]);
+                                  let obj38 = closure_140_0(closure_140_3[14]);
                                   if (obj38.isSnowflake(closure_139_18.text)) {
                                     let str4 = closure_139_18.text;
                                     channelId = str4.trim();
                                   } else {
-                                    let obj15 = closure_140_0(closure_140_3[17]);
+                                    let obj15 = closure_140_0(closure_140_3[19]);
                                     let guild7 = closure_139_2.guild;
                                     id = undefined;
                                     if (guild7 != null) {
@@ -226,7 +233,7 @@ let closure_16 = async function _executeCommand(arg0) {
                                       closure_139_2.channel.id,
                                     );
                                     let type1;
-                                    let tmp297 = closure_140_1(closure_140_3[16]);
+                                    let tmp297 = closure_140_1(closure_140_3[18]);
                                     if (closure_139_19 != null) {
                                       type1 = closure_139_19.type;
                                     }
@@ -238,16 +245,16 @@ let closure_16 = async function _executeCommand(arg0) {
                                     channelId = closure_139_19.channelId;
                                   }
                                 }
-                              } else if (closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.ROLE === type) {
+                              } else if (closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.ROLE === type) {
                                 if ("roleMention" === closure_139_18.type) {
                                   channelId = closure_139_18.roleId;
                                 } else if ("text" === closure_139_18.type) {
-                                  let obj13 = closure_140_0(closure_140_3[12]);
+                                  let obj13 = closure_140_0(closure_140_3[14]);
                                   if (obj13.isSnowflake(closure_139_18.text)) {
                                     let str3 = closure_139_18.text;
                                     channelId = str3.trim();
                                   } else {
-                                    let obj14 = closure_140_0(closure_140_3[17]);
+                                    let obj14 = closure_140_0(closure_140_3[19]);
                                     let text2 = closure_139_18.text;
                                     let guild6 = closure_139_2.guild;
                                     let id1;
@@ -261,7 +268,7 @@ let closure_16 = async function _executeCommand(arg0) {
                                       { allowUsers: false },
                                     );
                                     let type2;
-                                    let tmp275 = closure_140_1(closure_140_3[16]);
+                                    let tmp275 = closure_140_1(closure_140_3[18]);
                                     if (closure_139_20 != null) {
                                       type2 = closure_139_20.type;
                                     }
@@ -286,16 +293,16 @@ let closure_16 = async function _executeCommand(arg0) {
                                     channelId = id2;
                                   }
                                 }
-                              } else if (closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.USER === type) {
+                              } else if (closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.USER === type) {
                                 if ("userMention" === closure_139_18.type) {
                                   channelId = closure_139_18.userId;
                                 } else if ("text" === closure_139_18.type) {
-                                  let obj37 = closure_140_0(closure_140_3[12]);
+                                  let obj37 = closure_140_0(closure_140_3[14]);
                                   if (obj37.isSnowflake(closure_139_18.text)) {
                                     let str2 = closure_139_18.text;
                                     channelId = str2.trim();
                                   } else {
-                                    let obj12 = closure_140_0(closure_140_3[17]);
+                                    let obj12 = closure_140_0(closure_140_3[19]);
                                     let text = closure_139_18.text;
                                     let guild4 = closure_139_2.guild;
                                     let id3;
@@ -309,7 +316,7 @@ let closure_16 = async function _executeCommand(arg0) {
                                       { allowRoles: false },
                                     );
                                     let type3;
-                                    let tmp235 = closure_140_1(closure_140_3[16]);
+                                    let tmp235 = closure_140_1(closure_140_3[18]);
                                     if (closure_139_21 != null) {
                                       type3 = closure_139_21.type;
                                     }
@@ -322,7 +329,7 @@ let closure_16 = async function _executeCommand(arg0) {
                                   }
                                 }
                               } else if (
-                                closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.MENTIONABLE === type
+                                closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.MENTIONABLE === type
                               ) {
                                 if ("userMention" === closure_139_18.type) {
                                   channelId = closure_139_18.userId;
@@ -340,12 +347,12 @@ let closure_16 = async function _executeCommand(arg0) {
                                     }
                                   }
                                   if ("text" === closure_139_18.type) {
-                                    let obj36 = closure_140_0(closure_140_3[12]);
+                                    let obj36 = closure_140_0(closure_140_3[14]);
                                     if (obj36.isSnowflake(closure_139_18.text)) {
                                       let str = closure_139_18.text;
                                       channelId = str.trim();
                                     } else {
-                                      let obj11 = closure_140_0(closure_140_3[17]);
+                                      let obj11 = closure_140_0(closure_140_3[19]);
                                       let guild = closure_139_2.guild;
                                       let id5;
                                       if (guild != null) {
@@ -385,7 +392,7 @@ let closure_16 = async function _executeCommand(arg0) {
                                             }
                                           }
                                           let _HermesInternal4 = HermesInternal;
-                                          let tmp199 = closure_140_1(closure_140_3[16]);
+                                          let tmp199 = closure_140_1(closure_140_3[18]);
                                           let tmp199Result = tmp199(false, "Failed to resolve " + closure_139_18.text);
                                         }
                                       }
@@ -393,21 +400,21 @@ let closure_16 = async function _executeCommand(arg0) {
                                   }
                                 }
                               } else if (
-                                closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.BOOLEAN === type
+                                closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.BOOLEAN === type
                               ) {
                                 if ("text" === closure_139_18.type) {
-                                  let obj35 = closure_140_0(closure_140_3[15]);
+                                  let obj35 = closure_140_0(closure_140_3[17]);
                                   let str23 = closure_139_18.text;
                                   channelId = obj35.toChoiceBooleanValue(str23.trim());
                                 }
                               } else if (
-                                closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.INTEGER === type
+                                closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.INTEGER === type
                               ) {
                                 if ("text" === closure_139_18.type) {
                                   let str22 = closure_139_18.text;
                                   closure_139_23 = str22.trim();
                                   if (null != closure_139_14.choices) {
-                                    let obj10 = closure_140_0(closure_140_3[15]);
+                                    let obj10 = closure_140_0(closure_140_3[17]);
                                     channelId = obj10.findChoiceNumberValue(closure_139_14.choices, closure_139_23);
                                   } else if (closure_139_14.autocomplete) {
                                     if (null != closure_139_2.autocomplete) {
@@ -415,7 +422,7 @@ let closure_16 = async function _executeCommand(arg0) {
                                         channelId = closure_139_2.autocomplete.query;
                                       }
                                     }
-                                    let obj9 = closure_140_0(closure_140_3[15]);
+                                    let obj9 = closure_140_0(closure_140_3[17]);
                                     let result = obj9.findAutocompleteChoiceNumberValue(
                                       closure_139_2.channel.id,
                                       closure_139_14.name,
@@ -424,20 +431,20 @@ let closure_16 = async function _executeCommand(arg0) {
                                   }
                                   if (null == channelId) {
                                     let _Number2 = Number;
-                                    let obj34 = closure_140_2(closure_140_3[14]);
+                                    let obj34 = closure_140_2(closure_140_3[16]);
                                     channelId = Number(
-                                      obj34.normalizeNumericString(closure_140_6.locale, closure_139_23),
+                                      obj34.normalizeNumericString(closure_140_7.locale, closure_139_23),
                                     );
                                   }
                                 }
                               } else if (
-                                closure_140_0(closure_140_3[13]).ApplicationCommandOptionType.NUMBER === type
+                                closure_140_0(closure_140_3[15]).ApplicationCommandOptionType.NUMBER === type
                               ) {
                                 if ("text" === closure_139_18.type) {
                                   let str21 = closure_139_18.text;
                                   closure_139_24 = str21.trim();
                                   if (null != closure_139_14.choices) {
-                                    let obj8 = closure_140_0(closure_140_3[15]);
+                                    let obj8 = closure_140_0(closure_140_3[17]);
                                     channelId = obj8.findChoiceNumberValue(closure_139_14.choices, closure_139_24);
                                   } else if (closure_139_14.autocomplete) {
                                     if (null != closure_139_2.autocomplete) {
@@ -445,7 +452,7 @@ let closure_16 = async function _executeCommand(arg0) {
                                         channelId = closure_139_2.autocomplete.query;
                                       }
                                     }
-                                    let obj7 = closure_140_0(closure_140_3[15]);
+                                    let obj7 = closure_140_0(closure_140_3[17]);
                                     let result1 = obj7.findAutocompleteChoiceNumberValue(
                                       closure_139_2.channel.id,
                                       closure_139_14.name,
@@ -454,9 +461,9 @@ let closure_16 = async function _executeCommand(arg0) {
                                   }
                                   if (null == channelId) {
                                     let _Number = Number;
-                                    let obj33 = closure_140_2(closure_140_3[14]);
+                                    let obj33 = closure_140_2(closure_140_3[16]);
                                     channelId = Number(
-                                      obj33.normalizeNumericString(closure_140_6.locale, closure_139_24),
+                                      obj33.normalizeNumericString(closure_140_7.locale, closure_139_24),
                                     );
                                   }
                                 }
@@ -477,7 +484,7 @@ let closure_16 = async function _executeCommand(arg0) {
                               }
                               if (tmp308) {
                                 let tmp317 = null != closure_139_2.autocomplete;
-                                let tmp315 = closure_140_1(closure_140_3[16]);
+                                let tmp315 = closure_140_1(closure_140_3[18]);
                                 if (!tmp317) {
                                   tmp317 = null != channelId;
                                 }
@@ -501,7 +508,7 @@ let closure_16 = async function _executeCommand(arg0) {
                               c13 = 0;
                               continue;
                             } else {
-                              upload = closure_140_8.getUpload(
+                              upload = closure_140_10.getUpload(
                                 closure_139_2.channel.id,
                                 closure_139_14.name,
                                 commandAttachmentDraftType,
@@ -524,7 +531,7 @@ let closure_16 = async function _executeCommand(arg0) {
                           }
                           continue;
                         } else {
-                          let obj32 = closure_140_2(closure_140_3[14]);
+                          let obj32 = closure_140_2(closure_140_3[16]);
                           let str20 = obj32.getOptionalString(closure_139_1, closure_139_14.name);
                           let trimmed;
                           if (str20 != null) {
@@ -536,7 +543,7 @@ let closure_16 = async function _executeCommand(arg0) {
                           }
                           closure_139_27 = c5;
                           if (null != closure_139_14.choices) {
-                            let obj3 = closure_140_0(closure_140_3[15]);
+                            let obj3 = closure_140_0(closure_140_3[17]);
                             channelId = obj3.findChoiceStringValue(closure_139_14.choices, closure_139_27);
                           } else if (closure_139_14.autocomplete) {
                             if (null != closure_139_2.autocomplete) {
@@ -544,7 +551,7 @@ let closure_16 = async function _executeCommand(arg0) {
                                 channelId = closure_139_2.autocomplete.query;
                               }
                             }
-                            let obj2 = closure_140_0(closure_140_3[15]);
+                            let obj2 = closure_140_0(closure_140_3[17]);
                             let result2 = obj2.findAutocompleteChoiceStringValue(
                               closure_139_2.channel.id,
                               closure_139_14.name,
@@ -564,7 +571,7 @@ let closure_16 = async function _executeCommand(arg0) {
                             }
                           }
                           let tmp64 = null != closure_139_2.autocomplete;
-                          let tmp62 = closure_140_1(closure_140_3[16]);
+                          let tmp62 = closure_140_1(closure_140_3[18]);
                           if (!tmp64) {
                             tmp64 = null != channelId;
                           }
@@ -602,7 +609,7 @@ let closure_16 = async function _executeCommand(arg0) {
                 }
               }
               if (null != closure_139_0.execute) {
-                let obj20 = closure_140_1(closure_140_3[18]);
+                let obj20 = closure_140_1(closure_140_3[20]);
                 let obj28 = {
                   command_id: null,
                   application_id: null,
@@ -613,21 +620,21 @@ let closure_16 = async function _executeCommand(arg0) {
                 obj28.command_id = closure_139_0.id;
                 obj28.application_id = closure_139_0.applicationId;
                 obj28.command_type = closure_139_0.type;
-                obj28.location = closure_140_21(closure_139_10);
+                obj28.location = closure_140_26(closure_139_10);
                 obj28.source = closure_139_9;
-                let trackWithMetadataResult = obj20.trackWithMetadata(closure_140_12.APPLICATION_COMMAND_USED, obj28);
+                let trackWithMetadataResult = obj20.trackWithMetadata(closure_140_14.APPLICATION_COMMAND_USED, obj28);
                 c16 = 3;
                 let obj29 = { value: closure_139_0.execute(closure_139_11, closure_139_2), done: true };
                 return obj29;
               } else if (
-                closure_139_0.inputType !== closure_140_0(closure_140_3[9]).ApplicationCommandInputType.BUILT_IN
+                closure_139_0.inputType !== closure_140_0(closure_140_3[11]).ApplicationCommandInputType.BUILT_IN
               ) {
                 if (
-                  closure_139_0.inputType !== closure_140_0(closure_140_3[9]).ApplicationCommandInputType.BUILT_IN_TEXT
+                  closure_139_0.inputType !== closure_140_0(closure_140_3[11]).ApplicationCommandInputType.BUILT_IN_TEXT
                 ) {
                   if (
                     closure_139_0.inputType !==
-                    closure_140_0(closure_140_3[9]).ApplicationCommandInputType.BUILT_IN_INTEGRATION
+                    closure_140_0(closure_140_3[11]).ApplicationCommandInputType.BUILT_IN_INTEGRATION
                   ) {
                     let obj30 = {
                       version: null,
@@ -664,20 +671,41 @@ let closure_16 = async function _executeCommand(arg0) {
                     obj30.options = closure_139_11;
                     obj30.application_command = closure_139_0.rootCommand;
                     closure_139_31 = obj30;
+                    id9 = closure_139_2.channel.id;
+                    closure_139_33 = closure_140_9.lastMessageId(id9);
+                    let tmp365 = null != closure_139_33;
+                    if (tmp365) {
+                      tmp365 = null != closure_140_6.getOptions(closure_139_33);
+                    }
+                    closure_139_34 = tmp365;
+                    trackedAckMessageId = closure_140_9.getTrackedAckMessageId(id9);
+                    let tmp377 = closure_139_0.type === closure_140_0(closure_140_3[15]).ApplicationCommandType.CHAT;
+                    if (tmp377) {
+                      tmp377 = closure_139_10 === closure_140_0(closure_140_3[11]).CommandOrigin.CHAT;
+                    }
+                    if (tmp377) {
+                      let activeCommand = closure_140_12.getActiveCommand(id9);
+                      let id8;
+                      if (activeCommand != null) {
+                        id8 = activeCommand.id;
+                      }
+                      tmp377 = id8 === closure_139_0.id;
+                    }
+                    closure_139_36 = tmp377;
                     if (null != closure_139_3) {
                       closure_139_31.target_id = closure_139_3;
                     }
                     if (null != closure_139_2.autocomplete) {
-                      let obj19 = closure_140_0(closure_140_3[19]);
+                      let obj19 = closure_140_0(closure_140_3[22]);
                       let performAutocompleteResult = obj19.performAutocomplete(
                         closure_139_0,
                         closure_139_2,
                         closure_139_31,
                       );
                     } else {
-                      let obj40 = closure_140_1(closure_140_3[20]);
+                      let obj40 = closure_140_1(closure_140_3[23]);
                       let clearAllResult = obj40.clearAll(closure_139_2.channel.id, commandAttachmentDraftType);
-                      closure_10 = closure_140_18;
+                      closure_10 = closure_140_23;
                       obj39 = {};
                       obj39.applicationId = closure_139_0.applicationId;
                       obj39.data = closure_139_31;
@@ -693,7 +721,7 @@ let closure_16 = async function _executeCommand(arg0) {
                               const name = type.name;
                               items = [name.replaceAll(":", "")];
                               obj.names = items;
-                              let emoji = new closure_1_0(closure_1_3[21]).Emoji(obj);
+                              let emoji = new closure_1_0(closure_1_3[24]).Emoji(obj);
                             } else {
                               emoji = null;
                               if ("customEmoji" === type.type) {
@@ -702,15 +730,37 @@ let closure_16 = async function _executeCommand(arg0) {
                             }
                             return emoji;
                           });
-                          return mapped.filter(closure_1_0(dependencyMap[22]).isNotNullish);
+                          return mapped.filter(closure_1_0(dependencyMap[25]).isNotNullish);
                         });
                         if (flatMapResult.length > 0) {
                           let obj = { type: "EMOJI_TRACK_USAGE", emojiUsed: flatMapResult };
-                          closure_1(dependencyMap[10]).dispatch(obj);
-                          const obj2 = closure_1(dependencyMap[10]);
+                          closure_1(572).dispatch(obj);
+                          const obj2 = closure_1(572);
+                        }
+                        let tmp4 = closure_1_36;
+                        if (closure_1_36) {
+                          tmp4 = null != closure_1_33;
+                        }
+                        if (tmp4) {
+                          tmp4 = !closure_1_34;
+                        }
+                        if (tmp4) {
+                          tmp4 = obj39.getTrackedAckMessageId(closure_1_32) === closure_1_35;
+                        }
+                        if (tmp4) {
+                          tmp4 = obj39.lastMessageId(closure_1_32) === closure_1_33;
+                        }
+                        if (tmp4) {
+                          const obj4 = closure_0(7611);
+                          const obj3 = {
+                            section: constants.CHANNEL,
+                            object: constants2.APP_COMMAND,
+                            objectType: constants.ACK_SEMI_AUTOMATIC,
+                          };
+                          obj4.ack(closure_1_32, obj3, false, false, closure_1_33);
                         }
                       };
-                      obj39.analytics_location = closure_140_21(closure_139_10);
+                      obj39.analytics_location = closure_140_26(closure_139_10);
                       obj39.sectionName = closure_139_6;
                       obj39.source = closure_139_9;
                       c15 = 4;
@@ -743,7 +793,7 @@ let closure_16 = async function _executeCommand(arg0) {
   iter.next();
   return iter;
 };
-let closure_17 = async function _retryCommandMessage(arg0) {
+let closure_22 = async function _retryCommandMessage(arg0) {
   let commandType = arg0;
   closure_2 = arg2;
   c5 = 0;
@@ -759,7 +809,7 @@ let closure_17 = async function _retryCommandMessage(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -842,8 +892,8 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     };
     let nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      nonce = onMessageSuccess(10810).createNonce();
-      let obj2 = onMessageSuccess(10810);
+      nonce = onMessageSuccess(10819).createNonce();
+      let obj2 = onMessageSuccess(10819);
     }
     message.nonce = nonce;
     message.attachments = attachments;
@@ -859,7 +909,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
       onFailure: obj4.onFailure,
     } = interactionLifecycleOptions);
     const obj7 = {
-      interactionType: onMessageSuccess(6174).InteractionTypes.APPLICATION_COMMAND,
+      interactionType: onMessageSuccess(6177).InteractionTypes.APPLICATION_COMMAND,
       applicationId,
       channelId: id,
     };
@@ -869,7 +919,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
       if (attachments.length > 0) {
         (function stageAttachments() {
           const self = this;
-          const apply = closure_1_24.apply;
+          const apply = closure_1_29.apply;
           if (typeof apply === "unknown") {
             let applyArgumentsResult = HermesBuiltin.applyArguments(self);
           } else {
@@ -887,7 +937,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
               if (guildId == null) {
                 guildId = null;
               }
-              const result = onMessageSuccess(dependencyMap[27]).handleInteractionResponse(
+              const result = onMessageSuccess(dependencyMap[30]).handleInteractionResponse(
                 nonce,
                 ok,
                 applicationId,
@@ -901,13 +951,13 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
               if (ok) {
                 closure_1();
               }
-              const obj = onMessageSuccess(dependencyMap[27]);
+              const obj = onMessageSuccess(dependencyMap[30]);
             });
           }
         });
         const promise = (function stageAttachments() {
           const self = this;
-          const apply = closure_1_24.apply;
+          const apply = closure_1_29.apply;
           if (typeof apply === "unknown") {
             let applyArgumentsResult = HermesBuiltin.applyArguments(self);
           } else {
@@ -919,13 +969,13 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     }
     closure_129_0 = message;
     closure_129_1 = onMessageSuccess;
-    const obj10 = { type: onMessageSuccess(6562).MessageDataType.COMMAND, message };
-    message(6562).enqueue(obj10, (ok) => {
+    const obj10 = { type: onMessageSuccess(6565).MessageDataType.COMMAND, message };
+    message(6565).enqueue(obj10, (ok) => {
       ({ nonce, applicationId, channelId, guildId } = closure_0);
       if (guildId == null) {
         guildId = null;
       }
-      const result = onMessageSuccess(dependencyMap[27]).handleInteractionResponse(
+      const result = onMessageSuccess(dependencyMap[30]).handleInteractionResponse(
         nonce,
         ok,
         applicationId,
@@ -939,14 +989,14 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
       if (ok) {
         closure_1();
       }
-      const obj = onMessageSuccess(dependencyMap[27]);
+      const obj = onMessageSuccess(dependencyMap[30]);
     });
-    const obj6 = message(6562);
+    const obj6 = message(6565);
   }
 }
 function displayInteractionLifecycleInChat() {
   const self = this;
-  const apply = closure_20.apply;
+  const apply = closure_25.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -954,7 +1004,7 @@ function displayInteractionLifecycleInChat() {
   }
   return applyArgumentsResult;
 }
-let closure_20 = async function _displayInteractionLifecycleInChat(arg0, arg1, arg2) {
+let closure_25 = async function _displayInteractionLifecycleInChat(arg0, arg1, arg2) {
   closure_0 = arg0;
   let channel = arg1;
   closure_2 = arg2;
@@ -972,7 +1022,7 @@ let closure_20 = async function _displayInteractionLifecycleInChat(arg0, arg1, a
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1043,10 +1093,10 @@ let closure_20 = async function _displayInteractionLifecycleInChat(arg0, arg1, a
           c6 = 0;
         }
         const obj10 = { channelId: closure_132_1.channel.id, content: "", type: null, author: null };
-        if (closure_132_2.type === closure_133_0(closure_133_3[13]).ApplicationCommandType.CHAT) {
-          let CONTEXT_MENU_COMMAND = closure_133_13.CHAT_INPUT_COMMAND;
+        if (closure_132_2.type === closure_133_0(closure_133_3[15]).ApplicationCommandType.CHAT) {
+          let CONTEXT_MENU_COMMAND = closure_133_18.CHAT_INPUT_COMMAND;
         } else {
-          CONTEXT_MENU_COMMAND = closure_133_13.CONTEXT_MENU_COMMAND;
+          CONTEXT_MENU_COMMAND = closure_133_18.CONTEXT_MENU_COMMAND;
         }
         obj10.type = CONTEXT_MENU_COMMAND;
         obj11 = closure_132_4;
@@ -1054,28 +1104,28 @@ let closure_20 = async function _displayInteractionLifecycleInChat(arg0, arg1, a
           obj11 = {
             id: closure_132_3.id,
             username: closure_132_3.name,
-            discriminator: closure_133_14,
+            discriminator: closure_133_19,
             avatar: null,
             bot: true,
           };
         }
         const obj12 = {};
         obj10.author = obj11;
-        const merged = Object.assign(closure_133_1(closure_133_3[30])(obj10));
+        const merged = Object.assign(closure_133_1(closure_133_3[33])(obj10));
         obj12.application = closure_132_3.application;
         const obj13 = {
           id: closure_132_2.id,
           name: closure_132_2.name,
           name_localized: closure_132_0.displayName,
-          type: closure_133_0(closure_133_3[25]).InteractionTypes.APPLICATION_COMMAND,
+          type: closure_133_0(closure_133_3[28]).InteractionTypes.APPLICATION_COMMAND,
           user: null,
         };
-        const tmp14 = closure_133_1(closure_133_3[30]);
-        obj13.user = closure_133_0(closure_133_3[30]).userRecordToServer(closure_133_9.getCurrentUser());
+        const tmp14 = closure_133_1(closure_133_3[33]);
+        obj13.user = closure_133_0(closure_133_3[33]).userRecordToServer(closure_133_11.getCurrentUser());
         obj12.interaction = obj13;
         obj12.interaction_data = closure_132_2;
         closure_132_5 = obj12;
-        const obj7 = closure_133_1(closure_133_3[31]);
+        const obj7 = closure_133_1(closure_133_3[34]);
         const obj14 = { applicationId: closure_132_0.applicationId, command: closure_132_0 };
         obj7.receiveMessage(closure_132_1.channel.id, closure_132_5, true, obj14);
         const obj15 = {};
@@ -1091,12 +1141,12 @@ let closure_20 = async function _displayInteractionLifecycleInChat(arg0, arg1, a
           if (null != channel.channel) {
             let result = arg1;
             if (tmp2) {
-              closure_1(obj11[31]).sendClydeError(channel.channel.id, code);
-              const obj = closure_1(obj11[31]);
+              closure_1(obj11[34]).sendClydeError(channel.channel.id, code);
+              const obj = closure_1(obj11[34]);
             }
             if (tmp7) {
-              result = closure_0(obj11[27]).interactionCallbackErrorReason(reason, closure_1_0.applicationId);
-              const obj2 = closure_0(obj11[27]);
+              result = closure_0(obj11[30]).interactionCallbackErrorReason(reason, closure_1_0.applicationId);
+              const obj2 = closure_0(obj11[30]);
             }
             const obj4 = {
               type: "MESSAGE_SEND_FAILED",
@@ -1104,8 +1154,8 @@ let closure_20 = async function _displayInteractionLifecycleInChat(arg0, arg1, a
               channelId: channel.channel.id,
               reason: result,
             };
-            closure_1(obj11[10]).dispatch(obj4);
-            const obj3 = closure_1(obj11[10]);
+            closure_1(obj11[12]).dispatch(obj4);
+            const obj3 = closure_1(obj11[12]);
             tmp2 = null == arg1 && null != code;
             tmp7 = null == result && null != reason;
           }
@@ -1149,7 +1199,7 @@ function getAnalyticsLocationFromCommandOrigin(arg0) {
 }
 function getMaxAndTotalFileSize() {
   const self = this;
-  const apply = closure_23.apply;
+  const apply = closure_28.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1157,7 +1207,7 @@ function getMaxAndTotalFileSize() {
   }
   return applyArgumentsResult;
 }
-let closure_23 = async function _getMaxAndTotalFileSize(arg0, arg1) {
+let closure_28 = async function _getMaxAndTotalFileSize(arg0, arg1) {
   dependencyMap = arg0;
   closure_1 = arg1;
   c9 = 0;
@@ -1174,7 +1224,7 @@ let closure_23 = async function _getMaxAndTotalFileSize(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -1248,7 +1298,7 @@ let closure_23 = async function _getMaxAndTotalFileSize(arg0, arg1) {
     }
   })();
 };
-let closure_24 = async function _stageAttachments(arg0) {
+let closure_29 = async function _stageAttachments(arg0) {
   if (c8 === 2) {
     c8 = 3;
     throw new TypeError("Generator functions may not be called on executing generators");
@@ -1259,7 +1309,7 @@ let closure_24 = async function _stageAttachments(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -1290,14 +1340,14 @@ let closure_24 = async function _stageAttachments(arg0) {
             }
             const intl = closure_0(1113).intl;
             const obj2 = { maxSize: null };
-            const obj = closure_2(8671);
-            obj2.maxSize = closure_0(6573).sizeString(dependencyMap);
+            const obj = closure_2(8682);
+            obj2.maxSize = closure_0(6576).sizeString(dependencyMap);
             obj.setFailed(
               closure_1_1,
               constants.ENTITY_TOO_LARGE,
               intl.formatToPlainString(closure_0(1113).t.fxEKdS, obj2),
             );
-            const obj3 = closure_0(6573);
+            const obj3 = closure_0(6576);
           };
           const obj11 = UploadLimits;
           effectiveUploadLimit = obj11.getEffectiveUploadLimit(FileUtils.maxFileSize(closure_2));
@@ -1322,12 +1372,12 @@ let closure_24 = async function _stageAttachments(arg0) {
           totalSize = closure_132_6.totalSize;
           closure_132_8 = closure_132_6.largestUploadedFileSize;
           const _Math = Math;
-          if (closure_132_8 <= Math.max(effectiveUploadLimit, closure_133_15)) {
+          if (closure_132_8 <= Math.max(effectiveUploadLimit, closure_133_20)) {
             if (totalSize <= maxTotalAttachmentSize) {
               c6 = 1;
               c7 = 4;
               c8 = 1;
-              const obj7 = { value: closure_133_1(closure_133_3[36])(closure_132_0), done: false };
+              const obj7 = { value: closure_133_1(closure_133_3[39])(closure_132_0), done: false };
               return obj7;
             }
           }
@@ -1338,17 +1388,17 @@ let closure_24 = async function _stageAttachments(arg0) {
       } else {
         if (2 === tmp8) {
           c6 = 0;
-          let intl = closure_133_0(closure_133_3[35]).intl;
+          let intl = closure_133_0(closure_133_3[38]).intl;
           const obj8 = { count: closure_132_0.length };
-          closure_133_2(closure_133_3[24]).setFailed(
+          closure_133_2(closure_133_3[27]).setFailed(
             closure_132_1,
             undefined,
-            intl.formatToPlainString(closure_133_0(closure_133_3[35]).t["9h1/1p"], obj8),
+            intl.formatToPlainString(closure_133_0(closure_133_3[38]).t["9h1/1p"], obj8),
           );
-          closure_133_22(closure_132_0, true);
+          closure_133_27(closure_132_0, true);
           c7 = 3;
           c8 = 1;
-          const obj4 = closure_133_2(closure_133_3[24]);
+          const obj4 = closure_133_2(closure_133_3[27]);
         } else if (3 === tmp8) {
           if (arg0 === 1) {
             c8 = 3;
@@ -1397,18 +1447,21 @@ let closure_24 = async function _stageAttachments(arg0) {
 };
 const Constants = fn(1071);
 ({
-  AbortCodes: closure_11,
-  AnalyticEvents: closure_12,
-  MessageTypes: map1,
-  NON_USER_BOT_DISCRIMINATOR: closure_14,
+  AbortCodes: map1,
+  AnalyticEvents: closure_14,
+  AnalyticsObjectTypes: closure_15,
+  AnalyticsObjects: closure_16,
+  AnalyticsSections: closure_17,
+  MessageTypes: closure_18,
+  NON_USER_BOT_DISCRIMINATOR: closure_19,
 } = Constants);
-let closure_15 = fn(5243).DEFAULT_MOBILE_PRE_COMPRESSION_MAX_ATTACHMENT_SIZE;
+let closure_20 = fn(5247).DEFAULT_MOBILE_PRE_COMPRESSION_MAX_ATTACHMENT_SIZE;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/application_commands/executeCommand.tsx");
 
 export default function executeCommand() {
   const self = this;
-  const apply = closure_16.apply;
+  const apply = closure_21.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {
@@ -1418,7 +1471,7 @@ export default function executeCommand() {
 }
 export function retryCommandMessage() {
   const self = this;
-  const apply = closure_17.apply;
+  const apply = closure_22.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

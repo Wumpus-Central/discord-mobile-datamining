@@ -8,12 +8,12 @@ import UserStore from "../../../../stores/UserStore.tsx";
 
 require = fn;
 const View = fn(17).View;
-const NsfwGateSource = fn(7724).NsfwGateSource;
+const NsfwGateSource = fn(7729).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, HelpdeskArticles: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   container: {
     flex: 1,
@@ -74,27 +74,27 @@ export default function NsfwGateGuild(guildId) {
     AnalyticsUtilsDefault.track(constants.GUILD_NSFW_GATE_VIEWED, obj2);
   }, items);
   let obj3 = { style: tmp.container, children: null };
-  const items1 = [closure_10(currentUser(6691), {}), , , , ,];
+  const items1 = [closure_10(currentUser(6696), {}), , , , ,];
   const obj4 = { source: null, style: null };
   const obj5 = { uri: null };
   const formatResult = intl3.format(guildId(1113).t.Z12LNW, obj);
-  obj5.uri = currentUser(7727);
+  obj5.uri = currentUser(7732);
   obj4.source = obj5;
   obj4.style = tmp.image;
-  items1[1] = closure_10(currentUser(5955), obj4);
-  items1[2] = closure_10(guildId(5759).Heading, {
+  items1[1] = closure_10(currentUser(5958), obj4);
+  items1[2] = closure_10(guildId(5762).Heading, {
     style: tmp.header,
     variant: "heading-xl/semibold",
     color: "mobile-text-heading-primary",
     children: stringResult,
   });
-  items1[3] = closure_10(guildId(5759).Text, {
+  items1[3] = closure_10(guildId(5762).Text, {
     style: tmp.description,
     variant: "body-md/normal",
     color: "text-default",
     children: stringResult1,
   });
-  items1[4] = closure_10(guildId(5759).Text, {
+  items1[4] = closure_10(guildId(5762).Text, {
     style: tmp.description,
     variant: "body-md/normal",
     color: "text-default",
@@ -103,7 +103,7 @@ export default function NsfwGateGuild(guildId) {
   const obj9 = { onPress: guildId.onClose, size: "md", text: null };
   const intl4 = guildId(1113).intl;
   obj9.text = intl4.string(guildId(1113).t.gRqiWV);
-  items1[5] = closure_10(guildId(5773).Button, obj9);
+  items1[5] = closure_10(guildId(5776).Button, obj9);
   obj3.children = items1;
   return closure_11(View, obj3);
 }

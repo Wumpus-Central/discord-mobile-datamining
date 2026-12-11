@@ -16,7 +16,7 @@ import UserStore from "../../../stores/UserStore.tsx";
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const SecureFramesConstants = fn(9334);
+const SecureFramesConstants = fn(9345);
 ({
   AnalyticsSecureFramesUserVerification: closure_9,
   SECURE_FRAMES_PUBLIC_KEY_VERSION: closure_10,
@@ -25,7 +25,7 @@ const SecureFramesConstants = fn(9334);
 const AnalyticsLocations = fn(1071).AnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = { iconContainer: null, icon: null, content: null, subtitle: null, buttons: null, helpMessage: null };
 let size = {
   height: 80,
@@ -189,7 +189,12 @@ export default function SecureFramesUserVerificationBottomSheet(userId) {
   if (!loading) {
     obj13.children = memo1;
     const items9 = [tmp23(tmp25, obj13), , , ,];
-    const obj14 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: tmp17 };
+    const obj14 = {
+      accessibilityRole: "header",
+      variant: "heading-xl/semibold",
+      color: "mobile-text-heading-primary",
+      children: tmp17,
+    };
     items9[1] = tmp23(tmp2(tmp3[28]).Text, obj14);
     const obj15 = { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: tmp18 };
     items9[2] = tmp23(tmp2(tmp3[28]).Text, obj15);

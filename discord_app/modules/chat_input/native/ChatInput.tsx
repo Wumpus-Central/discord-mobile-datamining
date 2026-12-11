@@ -570,10 +570,10 @@ class ChatInput {
           closure_1_20.state.current.textFieldContentSize = height;
           if (!obj.getIsChatInputHeightWorkletEnabled()) {
             const textFieldHeight = closure_1_20.state.current.textFieldHeight;
-            const result = textFieldHeight.set(c0(12984).getChatInputHeightAnimationTiming(height, sharedValue.get()));
-            const tmp2Result = c0(12984);
+            const result = textFieldHeight.set(c0(13001).getChatInputHeightAnimationTiming(height, sharedValue.get()));
+            const tmp2Result = c0(13001);
           }
-          obj = c0(12983);
+          obj = c0(13000);
         },
         handleLayoutOfInputContainer(arg0) {
           const current = closure_1_20.chatInputAutocomplete.current;
@@ -597,12 +597,12 @@ class ChatInput {
             if (0 !== textFieldContentSize) {
               const textFieldHeight = closure_1_20.state.current.textFieldHeight;
               const result = textFieldHeight.set(
-                c0(12984).getChatInputHeightAnimationTiming(textFieldContentSize, sharedValue.get()),
+                c0(13001).getChatInputHeightAnimationTiming(textFieldContentSize, sharedValue.get()),
               );
-              const tmpResult = c0(12984);
+              const tmpResult = c0(13001);
             }
           }
-          obj = c0(12983);
+          obj = c0(13000);
         },
         handleChangeAutoCompleteVisibility(arg0) {
           dismissCoachmark(closure_1_20.props.current.screenIndex, arg0);
@@ -639,7 +639,7 @@ class ChatInput {
           height: closure_129_2,
           type: closure_129_3,
         } = closure_0.nativeEvent);
-        yield "formatToPlainString";
+        yield "format";
         if (1 === tmp5) {
           if (arg0 === 1) {
             c4 = 3;
@@ -653,7 +653,7 @@ class ChatInput {
                 c3 = 2;
                 c4 = 1;
                 return {
-                  value: closure_0(6577).getImageDimensionsIfMissing(closure_129_0, closure_129_1, closure_129_2),
+                  value: closure_0(6580).getImageDimensionsIfMissing(closure_129_0, closure_129_1, closure_129_2),
                   done: false,
                 };
               }
@@ -672,15 +672,15 @@ class ChatInput {
             width: closure_129_4.width,
             height: closure_129_4.height,
             mimeType: closure_129_3,
-            platform: closure_0(6567).UploadPlatform.REACT_NATIVE,
+            platform: closure_0(6570).UploadPlatform.REACT_NATIVE,
             id: null,
           };
           size.id = closure_0(1271).v4();
           obj8.file = size;
           obj8.draftType = ChannelMessage.ChannelMessage;
-          screenIndex(9970).addFile(obj8);
+          screenIndex(9981).addFile(obj8);
           closure_0(1271);
-          screenIndex(9970);
+          screenIndex(9981);
         }
         return value;
       });
@@ -696,8 +696,8 @@ class ChatInput {
       };
       obj.handlePressAction = function handlePressAction(arg0, arg1, current2) {
         if (constants.PHOTOS === arg1) {
-          const result = c0(5670).triggerHapticFeedback(c0(5670).HapticFeedbackTypes.IMPACT_LIGHT);
-          const obj21 = c0(5670);
+          const result = c0(5673).triggerHapticFeedback(c0(5673).HapticFeedbackTypes.IMPACT_LIGHT);
+          const obj21 = c0(5673);
           const obj4 = {
             type: constants3.ADD_BUTTON,
             channel_id: closure_1_20.props.current.channel.id,
@@ -705,12 +705,12 @@ class ChatInput {
           };
           screenIndex(1258).track(constants2.CHAT_INPUT_COMPONENT_VIEWED, obj4);
           const obj22 = screenIndex(1258);
-          const keyboardType = c0(5826).getKeyboardType();
+          const keyboardType = c0(5829).getKeyboardType();
           if (keyboardType === c0(1632).KeyboardTypes.APP_LAUNCHER) {
             const obj5 = { type: c0(1632).KeyboardTypes.APP_LAUNCHER };
             memo2.handleToggleKeyboard(obj5);
           } else {
-            const keyboardType1 = c0(5826).getKeyboardType();
+            const keyboardType1 = c0(5829).getKeyboardType();
             if (keyboardType1 === c0(1632).KeyboardTypes.MEDIA) {
               const current = closure_1_20.chatInputActions.current;
               if (current != null) {
@@ -721,16 +721,16 @@ class ChatInput {
             const obj11 = { target: constants7.CHAT };
             obj8.context = obj11;
             memo2.handleToggleKeyboard(obj8);
-            const tmp42Result = c0(5826);
+            const tmp42Result = c0(5829);
           }
-          const obj24 = c0(5826);
+          const obj24 = c0(5829);
         } else {
           let tmp35 = current2;
           if (constants.APPS === arg1) {
-            const result1 = c0(5670).triggerHapticFeedback(c0(5670).HapticFeedbackTypes.IMPACT_LIGHT);
-            const obj12 = c0(5670);
-            c0(5618).trackWithMetadata(constants2.APP_LAUNCHER_ENTRYPOINT_BUTTON_CLICKED);
-            const obj13 = c0(5618);
+            const result1 = c0(5673).triggerHapticFeedback(c0(5673).HapticFeedbackTypes.IMPACT_LIGHT);
+            const obj12 = c0(5673);
+            c0(5621).trackWithMetadata(constants2.APP_LAUNCHER_ENTRYPOINT_BUTTON_CLICKED);
+            const obj13 = c0(5621);
             const obj15 = {
               type: constants3.APPS_BUTTON,
               channel_id: closure_1_20.props.current.channel.id,
@@ -738,16 +738,16 @@ class ChatInput {
             };
             screenIndex(1258).track(constants2.CHAT_INPUT_COMPONENT_VIEWED, obj15);
             const obj14 = screenIndex(1258);
-            const result2 = mobileEmojiSuggestionsConfig(9952).dismissNewActivityIndicator();
-            const obj16 = mobileEmojiSuggestionsConfig(9952);
+            const result2 = mobileEmojiSuggestionsConfig(9963).dismissNewActivityIndicator();
+            const obj16 = mobileEmojiSuggestionsConfig(9963);
             if (tmp35 == null) {
               tmp35 = null;
             }
-            const result3 = c0(12988).setAppLauncherA11yFocusReturnRef(tmp35);
+            const result3 = c0(13005).setAppLauncherA11yFocusReturnRef(tmp35);
             const obj18 = { type: c0(1632).KeyboardTypes.APP_LAUNCHER, context: null };
             const obj19 = { initialRouteName: constants5.HOME, initialSearchQuery: null };
-            const obj17 = c0(12988);
-            const appDMApplication = c0(13165).getAppDMApplication(closure_1_20.props.current.channel);
+            const obj17 = c0(13005);
+            const appDMApplication = c0(13182).getAppDMApplication(closure_1_20.props.current.channel);
             let name;
             if (appDMApplication != null) {
               name = appDMApplication.name;
@@ -755,75 +755,75 @@ class ChatInput {
             obj19.initialSearchQuery = name;
             obj18.context = obj19;
             memo2.handleToggleKeyboard(obj18);
-            const tmp23Result = c0(13165);
+            const tmp23Result = c0(13182);
           } else if (constants.ALL_PHOTOS === arg1) {
-            const result4 = c0(5670).triggerHapticFeedback(c0(5670).HapticFeedbackTypes.IMPACT_LIGHT);
-            const obj9 = c0(5670);
+            const result4 = c0(5673).triggerHapticFeedback(c0(5673).HapticFeedbackTypes.IMPACT_LIGHT);
+            const obj9 = c0(5673);
             const obj20 = {
               channel: closure_1_20.props.current.channel,
               uploadLimit,
               onDismissKeyboard() {
-                return closure_1_0(5824).dismissKeyboard();
+                return closure_1_0(5827).dismissKeyboard();
               },
               onRestoreKeyboard() {
                 return closure_1_21.handleToggleKeyboard({ type: closure_0(1632).KeyboardTypes.SYSTEM });
               },
               onSelectFiles(items) {
-                closure_0(11459).addImagesFromPicker(
+                closure_0(11471).addImagesFromPicker(
                   closure_1_20.props.current.channel.id,
                   items,
-                  closure_0(6566).UploadOrigin.IMAGE_PICKER,
+                  closure_0(6569).UploadOrigin.IMAGE_PICKER,
                 );
               },
               draftType: token.ChannelMessage,
             };
-            c0(11459).handleViewAllDialog(obj20);
-            const obj10 = c0(11459);
+            c0(11471).handleViewAllDialog(obj20);
+            const obj10 = c0(11471);
           } else if (constants.CAMERA === arg1) {
-            const result5 = c0(5670).triggerHapticFeedback(c0(5670).HapticFeedbackTypes.IMPACT_LIGHT);
-            const obj6 = c0(5670);
+            const result5 = c0(5673).triggerHapticFeedback(c0(5673).HapticFeedbackTypes.IMPACT_LIGHT);
+            const obj6 = c0(5673);
             const obj23 = {
               channel: closure_1_20.props.current.channel,
               previewType: constants6.CAMERA_BUTTON,
               onDismissKeyboard() {
-                return closure_1_0(5824).dismissKeyboard();
+                return closure_1_0(5827).dismissKeyboard();
               },
               onRestoreKeyboard() {
                 return closure_1_21.handleToggleKeyboard({ type: closure_0(1632).KeyboardTypes.SYSTEM });
               },
               onSelectFiles(items) {
-                closure_0(11459).addImagesFromPicker(
+                closure_0(11471).addImagesFromPicker(
                   closure_1_20.props.current.channel.id,
                   items,
-                  closure_0(6566).UploadOrigin.IMAGE_PICKER,
+                  closure_0(6569).UploadOrigin.IMAGE_PICKER,
                 );
               },
             };
-            c0(11459).handleCameraDialog(obj23);
-            const obj7 = c0(11459);
+            c0(11471).handleCameraDialog(obj23);
+            const obj7 = c0(11471);
           } else if (constants.NITRO_GIFT === arg1) {
             const result6 = screenIndex(2023).markPotentialBadState();
             const obj = screenIndex(2023);
-            const result7 = c0(5670).triggerHapticFeedback(c0(5670).HapticFeedbackTypes.IMPACT_LIGHT);
-            const obj2 = c0(5670);
+            const result7 = c0(5673).triggerHapticFeedback(c0(5673).HapticFeedbackTypes.IMPACT_LIGHT);
+            const obj2 = c0(5673);
             if (obj3.isAndroid()) {
-              c0(5824).dismissKeyboard();
-              const tmp5Result = c0(5824);
+              c0(5827).dismissKeyboard();
+              const tmp5Result = c0(5827);
             }
             obj3 = c0(1381);
-            c0(11459).handleSelectGift(closure_1_20.props.current.analyticsLocations, closure_1_20.chatInput, tmp35);
-            const tmp5Result2 = c0(11459);
+            c0(11471).handleSelectGift(closure_1_20.props.current.analyticsLocations, closure_1_20.chatInput, tmp35);
+            const tmp5Result2 = c0(11471);
           } else if (constants.THREAD === arg1) {
-            const result8 = c0(5670).triggerHapticFeedback(c0(5670).HapticFeedbackTypes.IMPACT_LIGHT);
-            const obj28 = c0(5670);
-            c0(11459).handleSelectThread(closure_1_20.props.current.channel, closure_1_20.chatInput);
-            const obj29 = c0(11459);
+            const result8 = c0(5673).triggerHapticFeedback(c0(5673).HapticFeedbackTypes.IMPACT_LIGHT);
+            const obj28 = c0(5673);
+            c0(11471).handleSelectThread(closure_1_20.props.current.channel, closure_1_20.chatInput);
+            const obj29 = c0(11471);
           }
         }
       };
       obj.handlePollsPress = function handlePollsPress() {
-        const result = c0(5670).triggerHapticFeedback(c0(5670).HapticFeedbackTypes.IMPACT_LIGHT);
-        const obj = c0(5670);
+        const result = c0(5673).triggerHapticFeedback(c0(5673).HapticFeedbackTypes.IMPACT_LIGHT);
+        const obj = c0(5673);
         screenIndex(1258).track(constants2.CHAT_INPUT_COMPONENT_VIEWED, {
           type: constants3.POLLS,
           channel_id: closure_1_20.props.current.channel.id,
@@ -835,9 +835,9 @@ class ChatInput {
           channel_id: closure_1_20.props.current.channel.id,
           guild_id: closure_1_20.props.current.channel.guild_id,
         };
-        c0(5824).dismissKeyboard();
-        const obj4 = c0(5824);
-        c0(13166).openCreatePollModal({
+        c0(5827).dismissKeyboard();
+        const obj4 = c0(5827);
+        c0(13183).openCreatePollModal({
           channel: closure_1_20.props.current.channel,
           onCancel() {
             return closure_1_21.handleToggleKeyboard({ type: closure_0(1632).KeyboardTypes.SYSTEM });
@@ -845,9 +845,9 @@ class ChatInput {
         });
       };
       obj.handleAttachPress = function handleAttachPress() {
-        const result = c0(5670).triggerHapticFeedback(c0(5670).HapticFeedbackTypes.IMPACT_LIGHT);
-        const obj = c0(5670);
-        c0(11459).handleAttachFile({
+        const result = c0(5673).triggerHapticFeedback(c0(5673).HapticFeedbackTypes.IMPACT_LIGHT);
+        const obj = c0(5673);
+        c0(11471).handleAttachFile({
           channel: closure_1_20.props.current.channel,
           uploadLimit,
           onDismissKeyboard() {
@@ -857,16 +857,16 @@ class ChatInput {
             return closure_1_21.handleToggleKeyboard({ type: closure_0(1632).KeyboardTypes.SYSTEM });
           },
           onSelectFiles(items) {
-            closure_0(11459).addImagesFromPicker(
+            closure_0(11471).addImagesFromPicker(
               props.props.current.channel.id,
               items,
-              closure_0(6566).UploadOrigin.FILE_ATTACHMENT,
+              closure_0(6569).UploadOrigin.FILE_ATTACHMENT,
             );
           },
         });
       };
       obj.handlePressExpression = function handlePressExpression(arg0, unlocked) {
-        const result = c0(11135).initiateEmojiInteraction(EmojiInteractionPoint.ChatInputExpressionPressed);
+        const result = c0(11146).initiateEmojiInteraction(EmojiInteractionPoint.ChatInputExpressionPressed);
         let tmp4 = null != unlocked;
         if (tmp4) {
           tmp4 = unlocked.unlocked.length > 0 || unlocked.locked.length > 0;
@@ -874,8 +874,8 @@ class ChatInput {
         }
         let type = arg0;
         if (arg0 == null) {
-          type = c0(5826).getKeyboardContextForType(c0(1632).KeyboardTypes.EXPRESSION).type;
-          const tmpResult = c0(5826);
+          type = c0(5829).getKeyboardContextForType(c0(1632).KeyboardTypes.EXPRESSION).type;
+          const tmpResult = c0(5829);
         }
         const obj2 = { type: c0(1632).KeyboardTypes.EXPRESSION, context: null };
         const obj3 = { type, suggestedEmojis: null };
@@ -886,7 +886,7 @@ class ChatInput {
         obj3.suggestedEmojis = tmp7;
         obj2.context = obj3;
         memo2.handleToggleKeyboard(obj2);
-        const obj = c0(11135);
+        const obj = c0(11146);
       };
       obj.handlePressSend = function handlePressSend() {
         const current = closure_1_20.chatInput.current;
@@ -924,8 +924,8 @@ class ChatInput {
           if (current6 != null) {
             const result2 = current6.onMessageLengthChanged(text.length);
           }
-          c0(10036).hideContextMenu();
-          const obj3 = c0(10036);
+          c0(10047).hideContextMenu();
+          const obj3 = c0(10047);
         }
       };
       obj.handleTapAction = function handleTapAction(nativeEvent) {
@@ -933,7 +933,7 @@ class ChatInput {
         if ("tapAttachment" === tapAction.action) {
           let current = closure_1_20.chatInput.current;
           current.blur();
-          const obj = c0(13187);
+          const obj = c0(13204);
           const current2 = closure_1_20.chatInput.current;
           const applicationCommandManager = current2.getApplicationCommandManager();
           ({ channelId, optionName } = tapAction);
@@ -955,26 +955,26 @@ class ChatInput {
           focused = text.length > 0;
         }
         if (focused) {
-          const result = c0(12953).trackMobileEmojiSuggestionsExposure({ location: "ChatInputFocusedWithText" });
-          const obj = c0(12953);
+          const result = c0(12970).trackMobileEmojiSuggestionsExposure({ location: "ChatInputFocusedWithText" });
+          const obj = c0(12970);
         }
       };
       obj.handleTextOrFocusChange = function handleTextOrFocusChange(text, focused) {
         if (text.length > 0) {
           if (!focused) {
-            const maxMessageLength = c0(9966).getMaxMessageLength();
+            const maxMessageLength = c0(9977).getMaxMessageLength();
             if (tmp16) {
               screenIndex(1258).track(constants2.MESSAGE_LENGTH_LIMIT_REACHED, {});
               const obj3 = screenIndex(1258);
             }
             closure_1_20.state.current.textPrev = closure_1_20.state.current.text;
             closure_1_20.state.current.text = text;
-            const obj2 = c0(9966);
+            const obj2 = c0(9977);
             tmp16 = closure_1_20.state.current.textPrev.length <= maxMessageLength && text.length > maxMessageLength;
           }
           if (closure_11.isOpen()) {
-            screenIndex(11474).hideNativeMenu();
-            const obj = screenIndex(11474);
+            screenIndex(11486).hideNativeMenu();
+            const obj = screenIndex(11486);
           }
           const current2 = closure_1_20.chatInputActions.current;
           if (current2 != null) {
@@ -1006,15 +1006,15 @@ class ChatInput {
       };
       obj.handleToggleKeyboard = function handleToggleKeyboard(type) {
         if (closure_11.isOpen()) {
-          screenIndex(11474).hideNativeMenu();
-          const obj = screenIndex(11474);
+          screenIndex(11486).hideNativeMenu();
+          const obj = screenIndex(11486);
         }
         if (type.type !== c0(1632).KeyboardTypes.SYSTEM) {
           if (type.type !== tmp4Result.getKeyboardType()) {
             const current = closure_1_20.chatInput.current;
             current.openCustomKeyboard(type);
           }
-          tmp4Result = c0(5826);
+          tmp4Result = c0(5829);
         }
         const current2 = closure_1_20.chatInput.current;
         current2.openSystemKeyboard();
@@ -1539,16 +1539,16 @@ class ChatInput {
 }
 get_ActivityIndicator = fn(17);
 ({ View: metroImportDefault, findNodeHandle: closure_8 } = get_ActivityIndicator);
-const useVoiceMessagesUIStore = fn(12950).useVoiceMessagesUIStore;
-const DraftType = fn(8271).DraftType;
-const useChatBottomManagerUIStore = fn(9926);
+const useVoiceMessagesUIStore = fn(12967).useVoiceMessagesUIStore;
+const DraftType = fn(8276).DraftType;
+const useChatBottomManagerUIStore = fn(9937);
 ({
   updateShowingAutoComplete: closure_19,
   updateSmallSuggestionBarHeight: closure_20,
   useChatIsAtBottom: closure_21,
   useChatShowingAutoComplete: closure_22,
 } = useChatBottomManagerUIStore);
-const ChatInputConstants = fn(12952);
+const ChatInputConstants = fn(12969);
 ({
   CHAT_INPUT_HORIZONTAL_PADDING: closure_23,
   CHAT_INPUT_HORIZONTAL_PADDING_PARENT: closure_24,
@@ -1564,13 +1564,13 @@ const Constants = fn(1071);
   Permissions: closure_31,
 } = Constants);
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const ContentDismissActionType = fn(5084).ContentDismissActionType;
+const ContentDismissActionType = fn(5088).ContentDismissActionType;
 const EmojiInteractionPoint = fn(1392).EmojiInteractionPoint;
 const MediaKeyboardConstants = fn(1630);
 ({ InAppCameraUsedCameraPreviewTypes: closure_35, MediaKeyboardTarget: closure_36 } = MediaKeyboardConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_37, jsxs: closure_38, Fragment: closure_39 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_40 = createStyles.createStyles((arg0, arg1) => {
   let BACKGROUND_BASE_LOW = arg0;
   const obj = {

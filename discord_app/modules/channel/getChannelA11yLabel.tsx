@@ -340,6 +340,8 @@ export function getStatusLabel(status) {
     return UserUtils.humanizeStatus(constants2.DND);
   } else if (constants2.INVISIBLE === status) {
     return UserUtils.humanizeStatus(constants2.INVISIBLE);
+  } else if (constants2.OFFLINE === status) {
+    return UserUtils.humanizeStatus(constants2.OFFLINE);
   } else {
     return "";
   }
@@ -359,22 +361,23 @@ export function getChannelA11yHint(userStatus) {
   } else {
     if (channel.type === constants.DM) {
       if (null != userStatus) {
-        let ONLINE = constants2;
         if (constants2.ONLINE === userStatus) {
-          ONLINE = ONLINE.ONLINE;
-          let str = UserUtils.humanizeStatus(ONLINE);
+          let str = UserUtils.humanizeStatus(constants2.ONLINE);
+        } else if (constants2.IDLE === userStatus) {
+          str = UserUtils.humanizeStatus(constants2.IDLE);
+        } else if (constants2.DND === userStatus) {
+          str = UserUtils.humanizeStatus(constants2.DND);
+        } else if (constants2.INVISIBLE === userStatus) {
+          str = UserUtils.humanizeStatus(constants2.INVISIBLE);
         } else {
-          if (ONLINE.IDLE === userStatus) {
-            str = UserUtils.humanizeStatus(ONLINE.IDLE);
-          } else if (ONLINE.DND !== userStatus) {
-            str = "";
-            if (ONLINE.INVISIBLE === userStatus) {
-              str = UserUtils.humanizeStatus(ONLINE.INVISIBLE);
-            }
+          str = "";
+          if (constants2.OFFLINE === userStatus) {
+            str = UserUtils.humanizeStatus(constants2.OFFLINE);
           }
-          str = UserUtils.humanizeStatus(ONLINE.DND);
         }
-        items.push(str);
+        if ("" !== str) {
+          items.push(str);
+        }
       }
     }
     let joined;

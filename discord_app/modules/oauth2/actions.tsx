@@ -53,7 +53,7 @@ let closure_9 = async function _authorize() {
     connectedAccountProvider: closure_129_12,
     nonce: closure_129_13,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_2[4]).HTTP;
   const request = {
     url: closure_130_7.OAUTH2_AUTHORIZE,
@@ -118,7 +118,7 @@ let closure_10 = async function _fetchAuthorization() {
     nonce: closure_129_9,
     signal: closure_129_10,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   const HTTP = closure_130_0(closure_130_2[4]).HTTP;
   const request = {
     url: closure_130_7.OAUTH2_AUTHORIZE,
@@ -157,7 +157,7 @@ let closure_11 = async function _startSamsungAuthorization() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -197,7 +197,7 @@ let closure_11 = async function _startSamsungAuthorization() {
           return obj;
         } else {
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp5) {
         c5 = tmp;

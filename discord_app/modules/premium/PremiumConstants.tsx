@@ -877,6 +877,13 @@ export const PremiumOfferTypes = {
   PREMIUM_DISCOUNT: 1,
   [1]: "PREMIUM_DISCOUNT",
 };
+export const HighIntentNudgeType = {
+  LARGE_FILE_UPLOADS: 1,
+  [1]: "LARGE_FILE_UPLOADS",
+  CROSS_SERVER_EMOJI: 2,
+  [2]: "CROSS_SERVER_EMOJI",
+};
+export const HIGH_INTENT_NUDGE_DISMISSIBLE_CONTENT_VERSION = 1;
 export const PremiumTypes = obj;
 export const PREMIUM_TYPE_OVERRIDE_OPTIONS = items;
 export const PremiumTypeOrder = frozen;

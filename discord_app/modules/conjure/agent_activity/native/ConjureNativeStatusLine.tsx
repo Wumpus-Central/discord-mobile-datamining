@@ -14,7 +14,7 @@ let items = [
   nativeDefault.colors.TEXT_FEEDBACK_WARNING,
   nativeDefault.colors.TEXT_FEEDBACK_INFO,
 ];
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   row: { flexDirection: "row", alignItems: "flex-start", paddingVertical: nativeDefault.space.PX_4 },
   glyphGutter: { width: 40, marginRight: 12, alignItems: "center" },
@@ -44,9 +44,9 @@ export default function ConjureNativeStatusLine(live) {
   if (str === undefined) {
     str = "headline";
   }
-  ({ tint, inGutter } = live);
-  if (inGutter === undefined) {
-    inGutter = false;
+  let flag3 = live.inGutter;
+  if (flag3 === undefined) {
+    flag3 = false;
   }
   const trailing = live.trailing;
   const glyph = live.glyph;
@@ -54,9 +54,9 @@ export default function ConjureNativeStatusLine(live) {
   if (epoch === undefined) {
     epoch = 0;
   }
-  let flag3 = live.expanded;
-  if (flag3 === undefined) {
-    flag3 = false;
+  let flag4 = live.expanded;
+  if (flag4 === undefined) {
+    flag4 = false;
   }
   const onToggle = live.onToggle;
   let TEXT_BRAND;
@@ -65,45 +65,43 @@ export default function ConjureNativeStatusLine(live) {
   closure_8 = undefined;
   const tmp = closure_8();
   const row = tmp;
+  colors = flag3(trailing[3]).colors;
   if (flag2) {
-    TEXT_BRAND = inGutter(trailing[3]).colors.TEXT_FEEDBACK_CRITICAL;
+    TEXT_BRAND = colors.TEXT_FEEDBACK_CRITICAL;
+    let tmp4 = tmp2;
+    let tmp5 = tmp3;
   } else {
-    TEXT_BRAND = tint;
-    if (tint == null) {
-      TEXT_BRAND = inGutter(trailing[3]).colors.TEXT_BRAND;
-    }
+    TEXT_BRAND = colors.TEXT_BRAND;
+    tmp4 = tmp2;
+    tmp5 = tmp3;
   }
   str2 = "text-feedback-critical";
   if (!flag2) {
     let str3 = "text-muted";
     if (!flag) {
       let str4 = "text-default";
-      if (tmp7) {
+      if (tmp6) {
         str4 = "text-subtle";
       }
       str3 = str4;
     }
     str2 = str3;
   }
+  const colors2 = tmp4(tmp5[3]).colors;
   if ("detail" === str) {
-    tint = inGutter(tmp9[3]).colors.TEXT_DEFAULT;
-  } else if (tint == null) {
-    tint = inGutter(tmp9[3]).colors.TEXT_BRAND;
+    crestColor = obj.useToken(tmp6 ? colors2.TEXT_DEFAULT : colors2.TEXT_BRAND);
   }
-  if ("detail" === str) {
-    crestColor = obj.useToken(tint);
-  }
-  if (flag3) {
-    ChevronSmallRightIcon = tmp8(tmp9[6]).ChevronSmallDownIcon;
+  if (flag4) {
+    ChevronSmallRightIcon = tmp7(tmp5[6]).ChevronSmallDownIcon;
   } else {
-    ChevronSmallRightIcon = tmp8(tmp9[7]).ChevronSmallRightIcon;
+    ChevronSmallRightIcon = tmp7(tmp5[7]).ChevronSmallRightIcon;
   }
-  closure_8 = tmp14;
-  items = [ChevronSmallRightIcon, null != onToggle, glyph, TEXT_BRAND, inGutter, line, tmp, str2, trailing];
+  closure_8 = tmp9;
+  items = [ChevronSmallRightIcon, null != onToggle, glyph, TEXT_BRAND, flag3, line, tmp, str2, trailing];
   const callback = glyph.useCallback(() => {
     const obj = { style: row.row, children: null };
     let tmp6Result2 = null;
-    if (inGutter) {
+    if (flag3) {
       const obj2 = { style: row.glyphGutter, children: null };
       let tmp6Result = glyph;
       if (undefined === glyph) {
@@ -116,7 +114,7 @@ export default function ConjureNativeStatusLine(live) {
     items = [tmp6Result2, , ,];
     const obj4 = { style: row.label, children: null };
     let str = "body-sm/normal";
-    if (inGutter) {
+    if (flag3) {
       str = "body-md/normal";
     }
     obj4.children = hasOwnProperty(Text_Text.Text, { variant: str, color: str2, children: line });
@@ -138,8 +136,8 @@ export default function ConjureNativeStatusLine(live) {
     obj.children = items;
     return timestampProducer(View, obj);
   }, items);
-  const tmp18 = TEXT_BRAND(inGutter(trailing[10]), { renderFace: callback, live: live.live, tint: crestColor, epoch });
-  let tmp16Result = tmp18;
+  const tmp12 = TEXT_BRAND(tmp4(tmp5[10]), { renderFace: callback, live: live.live, tint: crestColor, epoch });
+  let tmp11Result = tmp12;
   if (null != onToggle) {
     let obj2 = {
       accessibilityRole: "button",
@@ -149,16 +147,16 @@ export default function ConjureNativeStatusLine(live) {
       onPress: null,
       children: null,
     };
-    let obj3 = { expanded: flag3 };
+    let obj3 = { expanded: flag4 };
     obj2.accessibilityState = obj3;
-    const intl = tmp8(tmp9[12]).intl;
+    const intl = tmp7(tmp5[12]).intl;
     let obj4 = { activity: line };
-    obj2.accessibilityLabel = intl.formatToPlainString(inGutter(tmp9[13]).yByAPh, obj4);
+    obj2.accessibilityLabel = intl.formatToPlainString(tmp4(tmp5[13]).yByAPh, obj4);
     obj2.onPress = onToggle;
-    obj2.children = tmp18;
-    tmp16Result = TEXT_BRAND(tmp8(tmp9[11]).PressableOpacity, obj2);
+    obj2.children = tmp12;
+    tmp11Result = TEXT_BRAND(tmp7(tmp5[11]).PressableOpacity, obj2);
   }
-  return tmp16Result;
+  return tmp11Result;
 }
 export const LANE_TINT_COUNT = items.length;
 export function laneTintIndexFor(key) {
@@ -175,21 +173,6 @@ export function laneTintIndexFor(key) {
     } while (num2 < length);
   }
   return num % items.length;
-}
-export function laneTintFor(str) {
-  let length;
-  let num = 0;
-  let num2 = 0;
-  let num3 = 0;
-  if (0 < str.length) {
-    do {
-      num3 = (31 * num3 + str.charCodeAt(num2)) % 2147483647;
-      num2 = num2 + 1;
-      num = num3;
-      length = str.length;
-    } while (num2 < length);
-  }
-  return items[num % items.length];
 }
 export const MESSAGE_AVATAR_SIZE = 40;
 export const MESSAGE_EDGE_INSET = 12;

@@ -4,7 +4,7 @@ import native from "../../../../../discord_common/js/packages/design/native.tsx"
 import setAccessibilityFocus from "../../../../modules/a11y/native/setAccessibilityFocus.android.tsx";
 import FastImageDefault from "../../../../components_native/common/FastImage.tsx";
 import Graphic from "../../Graphic/native/Graphic.native.tsx";
-import _mod10793 from "../../../../../discord_common/js/packages/design/components/Graphic/GraphicTypes.shared.tsx";
+import _mod10802 from "../../../../../discord_common/js/packages/design/components/Graphic/GraphicTypes.shared.tsx";
 import _objectWithoutProperties from "../../../../../_runtime/metro/00109__objectWithoutProperties.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
@@ -74,7 +74,7 @@ class Coachmark {
       if (null != graphic) {
         if (null == graphic.aspectRatio) {
           if (obj3.isAnimatedAsset(graphic)) {
-            const animatedAssetAspectRatio = _mod10793.getAnimatedAssetAspectRatio(graphic.animation);
+            const animatedAssetAspectRatio = _mod10802.getAnimatedAssetAspectRatio(graphic.animation);
             const _Object = Object;
             const keys = Object.keys(closure_15);
             let str = keys.reduce((acc, item) => {
@@ -292,7 +292,7 @@ const ThemeTypes = fn(1071).ThemeTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 let closure_13 = module_1659.createAnimatedComponent(Pressable);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = { container: { position: "absolute", alignItems: "center" }, shadow: null, body: null, textGap: null, textOnlyPadding: null, bodyBgColor: null, gradient: null, bodyContainer: null, center: null, buttonSpacing: null, text: null, cursorContainer: null, cursorHead: null, cursorSpine: null, image: null, bottomMargin: null, closeButton: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_BUTTON_OVERLAY);
 obj.shadow = {};

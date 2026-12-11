@@ -1,7 +1,7 @@
 // discord_app/modules/game_organization_invites/native/GameOrganizationInvitePickerRow.tsx
 import nativeDefault from "../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../intl/index.native.tsx";
-import _modDef2683 from "../GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2685 from "../GameOrganizationInvitesUntranslated.messages.js";
 import useToken from "../../../design/tokens/native/useToken.tsx";
 import Stack_Stack from "../../../design/components/Stack/native/Stack.native.tsx";
 import Text_Text from "../../../design/components/Text/native/Text.tsx";
@@ -15,8 +15,8 @@ import noop from "../../../../_runtime/metro/00019__.js";
 const getGameOrganizationInviteSendStateKeyDefault = getGameOrganizationInviteSendStateKey;
 
 require = fn;
-let closure_4 = fn(10774).useInstantInviteSendStates;
-const InviteSendStates = fn(5870).InviteSendStates;
+let closure_4 = fn(10783).useInstantInviteSendStates;
+const InviteSendStates = fn(5873).InviteSendStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const size = fn(2);
@@ -27,6 +27,7 @@ const result = size.fileFinishedImporting(
 export default noop.memo(function GameOrganizationInvitePickerRow(organization) {
   organization = organization.organization;
   ({ userId: importDefault, onInvite } = organization);
+  closure_4 = undefined;
   const tmp3 = getGameOrganizationInviteSendStateKeyDefault;
   closure_3 = tmp3(getGameOrganizationInviteSendStateKey.toLinkedGameOrganization(organization));
   const tmp5 = closure_4((arg0) => {
@@ -39,11 +40,16 @@ export default noop.memo(function GameOrganizationInvitePickerRow(organization) 
     }
     return tmp2;
   });
-  items = [onInvite, organization];
-  const callback = noop.useCallback(() => onInvite(organization), items);
+  closure_4 = tmp6;
+  items = [tmp5 === InviteSendStates.SENDING || tmp5 === InviteSendStates.SENT, onInvite, organization];
+  const callback = noop.useCallback(() => {
+    if (!closure_4) {
+      onInvite(organization);
+    }
+  }, items);
   ({ memberCount, maxMembers } = organization);
   const token = useToken.useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
-  const obj3 = {
+  const obj2 = {
     icon: timestampProducer(GameOrganizationIconDefault, {
       iconUrl: organization.iconUrl,
       size: token,
@@ -54,25 +60,26 @@ export default noop.memo(function GameOrganizationInvitePickerRow(organization) 
     trailing: null,
     onPress: null,
     disabled: null,
+    accessibilityState: null,
   };
-  let tmp9;
+  let tmp10;
   if (null != memberCount) {
     if (null != maxMembers) {
-      const obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: null };
-      const obj6 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-      const items1 = [timestampProducer(GroupIcon.GroupIcon, obj6)];
-      const obj7 = { variant: "body-xs/medium", color: "text-muted", children: null };
+      const obj4 = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: null };
+      const obj5 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
+      const items1 = [timestampProducer(GroupIcon.GroupIcon, obj5)];
+      const obj6 = { variant: "body-xs/medium", color: "text-muted", children: null };
       const intl = util.intl;
-      const obj8 = { count: memberCount, max: maxMembers };
-      obj7.children = intl.formatToPlainString(_modDef2683.VuENGl, obj8);
-      items1[1] = timestampProducer(Text_Text.Text, obj7);
-      obj5.children = items1;
-      tmp9 = metroImportDefault(Stack_Stack.Stack, obj5);
+      const obj7 = { count: memberCount, max: maxMembers };
+      obj6.children = intl.formatToPlainString(_modDef2685.VuENGl, obj7);
+      items1[1] = timestampProducer(Text_Text.Text, obj6);
+      obj4.children = items1;
+      tmp10 = metroImportDefault(Stack_Stack.Stack, obj4);
     }
   }
-  obj3.subLabel = tmp9;
-  obj3.trailing = timestampProducer(InviteButtonDefault, { sendState: tmp5, onPressSend: callback });
-  obj3.onPress = callback;
-  obj3.disabled = tmp5 === InviteSendStates.SENDING || tmp5 === InviteSendStates.SENT;
-  return timestampProducer(TableRow.TableRow, obj3);
+  obj2.subLabel = tmp10;
+  obj2.trailing = timestampProducer(InviteButtonDefault, { sendState: tmp5, onPressSend: callback });
+  obj2.onPress = callback;
+  obj2.accessibilityState = { disabled: tmp5 === InviteSendStates.SENDING || tmp5 === InviteSendStates.SENT };
+  return timestampProducer(TableRow.TableRow, obj2);
 });

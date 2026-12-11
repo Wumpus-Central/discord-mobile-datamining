@@ -1,7 +1,7 @@
 // discord_app/design/components/Tabs/native/TabsGradient.native.tsx
 import _mod1659 from "../../../../../_runtime/metro/01659__.js";
 import spring_spring from "../../../animation/reanimated/spring/spring.tsx";
-import LinearGradientDefault from "../../../../../_runtime/05786_LinearGradient.js";
+import LinearGradientDefault from "../../../../../_runtime/05789_LinearGradient.js";
 import noop from "../../../../../_runtime/metro/00019__.js";
 
 const module_1659 = _mod1659;
@@ -35,7 +35,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const LinearGradient = module_1659.createAnimatedComponent(LinearGradientDefault);
 let closure_8 = { mass: 1, damping: 30, stiffness: 250 };
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_9 = createStyles.createStyles({
   gradient: { width: 50, position: "absolute", top: 0, bottom: 0, zIndex: 100 },
   left: { left: 0 },

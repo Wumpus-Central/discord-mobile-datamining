@@ -188,7 +188,23 @@ const result9 = ParentalControlledUserSettingsDefinitions.defineParentalControll
   },
   { comparator: SpendingLimitUtils.spendingLimitEqual },
 );
-const result10 = size.fileFinishedImporting("modules/user_settings/family_center/ParentalControlledUserSettings.tsx");
+let ParentalControlledUserSettingsDefinitions = ParentalControlledUserSettingsDefinitions_mod;
+const result10 = ParentalControlledUserSettingsDefinitions.defineParentalControlledSetting(
+  "safetySettings",
+  "subscriptionPurchasesAllowed",
+  (value) => {
+    value = undefined;
+    if (value != null) {
+      value = value.value;
+    }
+    return value;
+  },
+  (value) => {
+    const BoolValue = wrappers.BoolValue;
+    return BoolValue.create({ value });
+  },
+);
+const result11 = size.fileFinishedImporting("modules/user_settings/family_center/ParentalControlledUserSettings.tsx");
 
 export const ParentalControlledExplicitContent = result;
 export const ParentalControlledLegacyExplicitContent = result1;
@@ -200,3 +216,4 @@ export const ParentalControlledFriendSourceFlags = result6;
 export const ParentalControlledDropsOptedOut = result7;
 export const ParentalControlledQuests3PDataOptedOut = result8;
 export const ParentalControlledSpendingLimit = result9;
+export const ParentalControlledSubscriptionPurchasesAllowed = result10;

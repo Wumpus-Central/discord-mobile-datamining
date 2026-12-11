@@ -269,7 +269,7 @@ export default function CheckpointFadeLayer(visible) {
       currentWhen = children;
     }
     obj5.children = currentWhen;
-    obj3.children = stateFromStores(tmp11(12658).Provider, obj5);
+    obj3.children = stateFromStores(tmp11(12675).Provider, obj5);
     let tmp27Result = tmp27(tmp11(1659).View, obj3);
   } else {
     tmp27Result = null;

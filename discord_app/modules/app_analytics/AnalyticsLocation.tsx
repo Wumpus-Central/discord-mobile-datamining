@@ -694,6 +694,7 @@ export default {
   CUSTOM_TYPING_INDICATOR_EDITOR: "custom typing indicator editor",
   CUSTOM_TYPING_INDICATOR_PROFILE_COACHMARK: "custom typing indicator profile coachmark",
   CUSTOM_TYPING_INDICATOR_ANNOUNCEMENT_SHEET: "custom typing indicator announcement sheet",
+  CUSTOM_TYPING_INDICATOR_MARKETING_COACHMARK: "custom typing indicator marketing coachmark",
   CHAT_TYPING_INDICATOR: "chat typing indicator",
   USER_PROFILE_GUILD_TAG_CREATE_UPSELL: "user profile guild tag create upsell",
   USER_SETTINGS_GUILD_TAG_CREATE_UPSELL: "user settings guild tag create upsell",

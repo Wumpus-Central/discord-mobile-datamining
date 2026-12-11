@@ -41,7 +41,7 @@ let closure_10 = async function _fetchSavedMessages() {
     bookmarkIds: [],
     messages: [],
   });
-  await "JSON";
+  await "IconComponent";
   closure_128_0 = value;
   const body = closure_128_0.body;
   const obj13 = {
@@ -66,7 +66,7 @@ let closure_11 = async function _fetchBookmarks() {
     flag = false;
   }
   closure_131_0 = flag;
-  await "formatToPlainString";
+  await "format";
   await closure_132_8;
   if (2 === tmp6) {
     if (arg0 === 1) {

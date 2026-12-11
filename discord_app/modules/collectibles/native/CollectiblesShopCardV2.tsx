@@ -366,7 +366,7 @@ let num = 170;
 if (PixelRatio.getFontScale() >= 1.78) {
   num = 302;
 }
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   card: null,
   topRowOverlay: null,

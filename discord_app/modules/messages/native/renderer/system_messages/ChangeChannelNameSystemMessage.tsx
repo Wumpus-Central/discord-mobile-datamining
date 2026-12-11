@@ -30,6 +30,16 @@ export function createChangeChannelNameSystemMessage(message) {
   if (flag == null) {
     flag = false;
   }
+  let flag2;
+  if (channel != null) {
+    const isThread = channel.isThread;
+    if (isThread != null) {
+      flag2 = isThread();
+    }
+  }
+  if (flag2 == null) {
+    flag2 = false;
+  }
   if ("" === message.content) {
     let rk0be9 = util.t.hToFyf;
   } else {
@@ -54,15 +64,20 @@ export function createChangeChannelNameSystemMessage(message) {
     let formatToPartsResult = formatToParts(rk0be9, obj2);
   } else {
     const t = util.t;
+    if (message.isForumPost) {
+      let prop = t["qa0e/n"];
+    } else {
+      prop = flag2 ? t.yREUp4 : t.XCPMEG;
+    }
     const obj4 = {
       username: messageAuthorWithProcessedColor.nick,
       usernameOnClick: tmp6,
       channelName: message.content,
     };
-    formatToPartsResult = formatToParts(message.isForumPost ? t["qa0e/n"] : t.XCPMEG, obj4);
+    formatToPartsResult = formatToParts(prop, obj4);
   }
   const merged = Object.assign(tmp8);
-  let tmp12;
+  let tmp13;
   if (flag) {
     let accessibilityActions = tmp8.accessibilityActions;
     if (accessibilityActions == null) {
@@ -76,9 +91,9 @@ export function createChangeChannelNameSystemMessage(message) {
     obj7.name = MessageAccessibilityActions.MessageAccessibilityAction.EDIT_GDM;
     items[HermesBuiltin.arraySpread(accessibilityActions, 0)] = obj7;
     obj6.accessibilityActions = items;
-    tmp12 = obj6;
+    tmp13 = obj6;
     const arraySpreadResult = HermesBuiltin.arraySpread(accessibilityActions, 0);
   }
-  const merged1 = Object.assign(tmp12);
+  const merged1 = Object.assign(tmp13);
   return { content: formatToPartsResult };
 }

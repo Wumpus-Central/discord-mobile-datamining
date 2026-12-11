@@ -1,7 +1,7 @@
 // discord_app/modules/game_organization_invites/native/GameOrganizationJoinModal/GameOrganizationCharacterList.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef2683 from "../../GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2685 from "../../GameOrganizationInvitesUntranslated.messages.js";
 import useA11yRolesNative from "../../../../../discord_common/js/packages/design/hooks/useA11yRolesNative.tsx";
 import useToken from "../../../../design/tokens/native/useToken.tsx";
 import Stack_Stack from "../../../../design/components/Stack/native/Stack.native.tsx";
@@ -25,7 +25,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   card: {
     padding: 0,
@@ -96,7 +96,7 @@ let closure_9 = noop.memo(function CharacterCard(character) {
   if (!eligible) {
     const intl = util.intl;
     const obj3 = { displayNoun: character.displayNoun };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef2683.VNY3C1, obj3);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef2685.VNY3C1, obj3);
   }
   let fn;
   if (eligible) {
@@ -204,9 +204,9 @@ export default function GameOrganizationCharacterList(characters) {
   const obj = { spacing: nativeDefault.space.PX_12, children: null };
   const obj2 = { style: tmp.title, title: null };
   const intl = characters(1113).intl;
-  obj2.title = intl.formatToPlainString(_modDef2683["Xm+emB"], { displayNoun });
+  obj2.title = intl.formatToPlainString(_modDef2685["Xm+emB"], { displayNoun });
   const items1 = [
-    closure_5(characters(6942).TableRowGroupTitle, obj2),
+    closure_5(characters(6947).TableRowGroupTitle, obj2),
     closure_5(closure_4, {
       accessibilityRole: "radiogroup",
       style: tmp.cards,
@@ -223,10 +223,10 @@ export default function GameOrganizationCharacterList(characters) {
     const obj4 = { variant: "body-md/normal", color: "text-muted", children: null };
     const intl2 = tmp4(1113).intl;
     const obj5 = { displayNoun };
-    obj4.children = intl2.formatToPlainString(_modDef2683.ybJIQJ, obj5);
-    someResult = closure_5(tmp4(5759).Text, obj4);
+    obj4.children = intl2.formatToPlainString(_modDef2685.ybJIQJ, obj5);
+    someResult = closure_5(tmp4(5762).Text, obj4);
   }
   items1[2] = someResult;
   obj.children = items1;
-  return closure_6(characters(5758).Stack, obj);
+  return closure_6(characters(5761).Stack, obj);
 }

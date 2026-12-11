@@ -16,7 +16,7 @@ function handleFrameLaunchStart() {
 let closure_4 = async function _handleFrameLaunchStart(arg0) {
   closure_1 = tmp2;
   ({ applicationId: closure_129_0, frameId: closure_129_1, surface: closure_129_2 } = closure_0);
-  await "formatToPlainString";
+  await "format";
   if (1 === tmp5) {
     if (arg0 === 1) {
       c4 = 3;

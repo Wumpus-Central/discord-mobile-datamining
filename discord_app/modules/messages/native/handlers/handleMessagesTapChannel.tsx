@@ -33,7 +33,7 @@ let closure_15 = async function _maybeStartLurking(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -99,7 +99,7 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -134,7 +134,7 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
           closure_129_10 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp5) {
@@ -165,7 +165,7 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
                 }
                 c4 = 3;
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             }
             if (null != messageId) {
@@ -189,7 +189,7 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
                       if (closure_129_7.type === closure_130_10.GUILD_STAGE_VOICE) {
                         if (!closure_130_9.can(closure_130_12.CONNECT, closure_129_7)) {
                           c4 = 3;
-                          return { value: "JSON", done: null };
+                          return { value: "IconComponent", done: "IconComponent" };
                         }
                       }
                       if (closure_129_3 != null) {
@@ -261,7 +261,7 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
             return obj17;
           } else if (value) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (3 === tmp5) {
           if (arg0 === 1) {
@@ -310,7 +310,7 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
             return obj20;
           } else if (value) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -348,8 +348,8 @@ let closure_16 = async function _handleMessagesTapChannel(arg0) {
     }
   }
 };
-const isGuildVocalChannelType = fn(5091).isGuildVocalChannelType;
-const isGuildLurker = fn(5105).isGuildLurker;
+const isGuildVocalChannelType = fn(5095).isGuildVocalChannelType;
+const isGuildLurker = fn(5109).isGuildLurker;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, LinkingTypes: closure_11, Permissions: closure_12, Routes: map1 } = Constants);
 const size = fn(2);

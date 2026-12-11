@@ -10,7 +10,7 @@ let closure_3 = async function _openConversationFocusLink(arg0) {
     conversationId: closure_129_2,
     messageId: closure_129_3,
   } = closure_0);
-  await "formatToPlainString";
+  await "format";
   await closure_130_0(closure_130_1[1]).resolveConversationFocusLink({
     channelId: closure_129_1,
     conversationId: closure_129_2,

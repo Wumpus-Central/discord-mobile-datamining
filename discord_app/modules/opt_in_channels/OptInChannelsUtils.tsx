@@ -4,7 +4,7 @@ import router_utils from "../routing/router_utils.tsx";
 import util from "../../intl/index.native.tsx";
 import _modDef2175 from "../../../_runtime/metro/02175__.js";
 import useChannelName from "../channel/useChannelName.tsx";
-import fuzzysearchDefault from "../../../_runtime/06628_fuzzysearch.js";
+import fuzzysearchDefault from "../../../_runtime/06631_fuzzysearch.js";
 import ReadStateActionCreators from "../../actions/ReadStateActionCreators.tsx";
 import ChannelListState from "../guild_sidebar/ChannelListState.tsx";
 import RecentChannelsActionCreators from "../recent_channels/RecentChannelsActionCreators.tsx";
@@ -23,10 +23,10 @@ function setIndex(arg0, index) {
 }
 const Constants = fn(1071);
 ({ Routes: closure_9, ChannelTypes: closure_10 } = Constants);
-const ChannelConstants = fn(5094);
+const ChannelConstants = fn(5098);
 ({ ChannelFlags: closure_11, StaticChannelRoute: closure_12 } = ChannelConstants);
-const ChannelListGuildActionRow = fn(9785).ChannelListGuildActionRow;
-const ReadStateTypes = fn(6098).ReadStateTypes;
+const ChannelListGuildActionRow = fn(9796).ChannelListGuildActionRow;
+const ReadStateTypes = fn(6101).ReadStateTypes;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/opt_in_channels/OptInChannelsUtils.tsx");
 

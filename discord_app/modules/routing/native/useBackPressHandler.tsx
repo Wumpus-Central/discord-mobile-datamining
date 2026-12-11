@@ -3,7 +3,7 @@ import PlatformUtils from "../../../utils/PlatformUtils.tsx";
 import KeyCommands from "../../keyboard/native/KeyCommands.tsx";
 import noop from "../../../../_runtime/metro/00019__.js";
 
-const BackPressTracking = tmp(5756);
+const BackPressTracking = tmp(5759);
 require = fn;
 const NativeModules = fn(17).NativeModules;
 const size = fn(2);

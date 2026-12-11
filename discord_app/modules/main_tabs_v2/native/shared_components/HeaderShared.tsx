@@ -31,12 +31,21 @@ class GenericHeaderTitle {
       maxFontSizeMultiplier = 2;
     }
     c3 = maxFontSizeMultiplier;
+    titleRef = global.titleRef;
     closure_4 = undefined;
     closure_5 = undefined;
     tmp3 = icon;
     merged = Object.assign(
       global,
-      Object.assign({ title: 0, subtitle: 0, color: 0, subtitleColor: 0, icon: 0, maxFontSizeMultiplier: 0 }),
+      Object.assign({
+        title: 0,
+        subtitle: 0,
+        color: 0,
+        subtitleColor: 0,
+        icon: 0,
+        maxFontSizeMultiplier: 0,
+        titleRef: 0,
+      }),
     );
     tmp2 = title;
     obj = title(icon[6]);
@@ -73,21 +82,27 @@ class GenericHeaderTitle {
     tmp6 = tmp4(tmp3[7])("os-drawn");
     if (null == subtitle) {
       if (null == tmp6) {
-        str3 = "header";
-        num = 0;
-        renderTitleContainerResult = renderTitleContainer("header");
+        if (null == titleRef) {
+          str3 = "header";
+          num = 0;
+          renderTitleContainerResult = renderTitleContainer("header");
+        }
+        return renderTitleContainerResult;
       }
-      return renderTitleContainerResult;
     }
-    str2 = "header";
+    obj1 = { ref: titleRef, accessible: true, accessibilityRole: "header", children: null };
     tmp7 = jsxs;
     tmp8 = closure_4;
+    if (null != subtitle) {
+    } else {
+      str2 = "header";
+    }
     items = [, ,];
     items[0] = renderTitleContainer(str2);
     tmp9 = null;
     if (null != subtitle) {
       tmp10 = jsx;
-      obj1 = {
+      obj4 = {
         lineClamp: 1,
         variant: "body-xs/medium",
         color: null,
@@ -95,15 +110,16 @@ class GenericHeaderTitle {
         maxFontSizeMultiplier: null,
         children: null,
       };
-      obj1.color = str;
-      obj1.style = tmp5.subtitleText;
-      obj1.maxFontSizeMultiplier = maxFontSizeMultiplier;
-      obj1.children = subtitle;
-      tmp9 = jsx(tmp2(tmp3[8]).Text, obj1);
+      obj4.color = str;
+      obj4.style = tmp5.subtitleText;
+      obj4.maxFontSizeMultiplier = maxFontSizeMultiplier;
+      obj4.children = subtitle;
+      tmp9 = jsx(tmp2(tmp3[8]).Text, obj4);
     }
     items[1] = tmp9;
     items[2] = tmp6;
-    renderTitleContainerResult = tmp7(tmp8, { accessible: true, accessibilityRole: "header", children: items });
+    obj1.children = items;
+    renderTitleContainerResult = tmp7(tmp8, obj1);
     return;
   }
 }
@@ -190,10 +206,10 @@ function HeaderChannelActions(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, Platform } = get_ActivityIndicator);
-const MIN_HEADER_HEIGHT = fn(9074).MIN_HEADER_HEIGHT;
+const MIN_HEADER_HEIGHT = fn(9085).MIN_HEADER_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   headerRightContainer: { marginRight: 16 },
   headerWrapper: {

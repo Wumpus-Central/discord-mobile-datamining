@@ -25,11 +25,11 @@ const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(9011).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(9012).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9022).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(9023).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND },
 };
@@ -187,7 +187,7 @@ export default function ForwardModal(message) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -256,9 +256,9 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[24])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5681).openAlert(
+                    closure_1_0(5684).openAlert(
                       "staff-to-non-staff-forward",
-                      ref2(forwardOptions(9034), {
+                      ref2(forwardOptions(9045), {
                         onConfirm() {
                           return closure_0(true);
                         },
@@ -435,7 +435,14 @@ export default function ForwardModal(message) {
     stringResult = intl.formatToPlainString(tmp8(tmp3[22]).t.jWtYUm, obj4);
   }
   let obj5 = { style: memo1, children: null };
-  let obj6 = { title: null, subtitleColor: "text-feedback-warning", subtitle: null, headerRight: null, onClose: null };
+  let obj6 = {
+    title: null,
+    subtitleColor: "text-feedback-warning",
+    subtitle: null,
+    headerRight: null,
+    onClose: null,
+    focusTitleOnMount: true,
+  };
   const tmp8Result4 = require("useNavigatorBackPressHandler");
   const intl3 = tmp8(tmp3[22]).intl;
   obj6.title = intl3.string(require("util").t["+SkRRj"]);

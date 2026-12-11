@@ -105,10 +105,15 @@ export default {
         return astToStringResult1;
       } else if (constants.CHANNEL_NAME_CHANGE === type) {
         const intl16 = util.intl;
-        const obj58 = markup_MarkupParser;
-        const t = util.t;
+        if (isForumPost.isForumPost()) {
+          let prop = util.t["qa0e/n"];
+        } else {
+          const t = util.t;
+          prop = isForumPost.isThread() ? t.yREUp4 : t.XCPMEG;
+          const isThreadResult = isForumPost.isThread();
+        }
         const obj9 = { username: name, usernameOnClick, channelName: mentions.content };
-        return obj58.astToString(intl16.formatToParts(isForumPost.isForumPost() ? t["qa0e/n"] : t.XCPMEG, obj9));
+        return markup_MarkupParser.astToString(intl16.formatToParts(prop, obj9));
       } else if (constants.CHANNEL_ICON_CHANGE === type) {
         const intl15 = util.intl;
         const obj10 = { username: name, usernameOnClick };

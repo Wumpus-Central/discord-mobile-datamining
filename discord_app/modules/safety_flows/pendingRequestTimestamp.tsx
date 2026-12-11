@@ -1,19 +1,19 @@
 // discord_app/modules/safety_flows/pendingRequestTimestamp.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef3245 from "SafetyFlows.messages.js";
+import _modDef3247 from "SafetyFlows.messages.js";
 import FamilyCenterUtils from "../parent_tools/FamilyCenterUtils.tsx";
 import size from "../../../_runtime/metro/00002__.js";
 
 function SENT_TIMESTAMP_FORMATTER() {
   const time = { seconds: null, minutes: null, hours: null, yesterday: null, days: null, date: null };
   const intl = util.intl;
-  time.seconds = intl.string(_modDef3245.M4NOO3);
-  time.minutes = _modDef3245["9nem85"];
-  time.hours = _modDef3245.sJjWRY;
+  time.seconds = intl.string(_modDef3247.M4NOO3);
+  time.minutes = _modDef3247["9nem85"];
+  time.hours = _modDef3247.sJjWRY;
   const intl2 = util.intl;
-  time.yesterday = intl2.string(_modDef3245["7SxW32"]);
-  time.days = _modDef3245.tVHevX;
-  time.date = _modDef3245.q6jzya;
+  time.yesterday = intl2.string(_modDef3247["7SxW32"]);
+  time.days = _modDef3247.tVHevX;
+  time.date = _modDef3247.q6jzya;
   return time;
 }
 const result = size.fileFinishedImporting("modules/safety_flows/pendingRequestTimestamp.tsx");

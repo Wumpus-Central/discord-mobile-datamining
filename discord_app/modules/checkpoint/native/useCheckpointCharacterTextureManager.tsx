@@ -1,5 +1,5 @@
 // discord_app/modules/checkpoint/native/useCheckpointCharacterTextureManager.tsx
-import DataBindByName from "../../../../_runtime/05307_DataBindByName.js";
+import DataBindByName from "../../../../_runtime/05311_DataBindByName.js";
 import asyncGeneratorStep from "../../../../_runtime/00005_asyncGeneratorStep.js";
 import noop from "../../../../_runtime/metro/00019__.js";
 
@@ -25,7 +25,7 @@ let closure_5 = async function _loadImage(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {

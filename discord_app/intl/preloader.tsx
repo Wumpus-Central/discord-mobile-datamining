@@ -14,7 +14,7 @@ let closure_3 = async function _preloadAllIntlMessageFiles() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -140,6 +140,7 @@ let closure_3 = async function _preloadAllIntlMessageFiles() {
           asyncRequireImpl(dependencyMap[110], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[111], dependencyMap.paths),
           asyncRequireImpl(dependencyMap[112], dependencyMap.paths),
+          asyncRequireImpl(dependencyMap[113], dependencyMap.paths),
         ];
         c0 = 3;
         const obj = { value: Promise.all(items), done: true };

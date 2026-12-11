@@ -151,7 +151,7 @@ class GuildEventJoinAndRSVPAction {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -285,21 +285,32 @@ class UserCountIconPill {
 }
 class GuildEventCardTitle {
   constructor(arg0) {
-    event = global.event;
-    ({ style, textStyle, condensed, onPress } = global);
-    tmp2 = jsx;
+    ({ event, onPress } = global);
+    ({ style, textStyle, condensed } = global);
+    tmp2 = null != onPress;
+    tmp3 = jsx;
+    str = "text";
+    tmp = closure_24();
+    tmp4 = Pressable;
+    if (tmp2) {
+      str = "button";
+    }
     obj = {
-      accessibilityRole: "button",
+      accessibilityRole: str,
       accessibilityHint: null,
       accessibilityLabel: null,
       onPress: null,
       style: null,
       children: null,
     };
-    tmp = closure_24();
-    tmp3 = Pressable;
-    intl = closure_0(closure_2[20]).intl;
-    obj.accessibilityHint = intl.string(closure_0(closure_2[20]).t.epxpiy);
+    stringResult = undefined;
+    if (tmp2) {
+      tmp6 = closure_0;
+      tmp7 = closure_2;
+      intl = closure_0(closure_2[20]).intl;
+      stringResult = intl.string(closure_0(closure_2[20]).t.epxpiy);
+    }
+    obj.accessibilityHint = stringResult;
     obj.accessibilityLabel = event.name;
     obj.onPress = onPress;
     items = [,];
@@ -319,8 +330,8 @@ class GuildEventCardTitle {
     }
     obj1.lineClamp = num;
     obj1.children = event.name;
-    obj.children = tmp2(closure_0(closure_2[54]).Text, obj1);
-    return tmp2(tmp3, obj);
+    obj.children = tmp3(closure_0(closure_2[54]).Text, obj1);
+    return tmp3(tmp4, obj);
   }
 }
 class GuildEventCardDescription {
@@ -365,17 +376,17 @@ class GuildEventCardDescription {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
-let GuildScheduledEventStore = fn(5869);
+let GuildScheduledEventStore = fn(5872);
 ({ isGuildEventEnded: closure_14, isGuildScheduledEventActive: closure_15 } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
-const constants = fn(5093).GuildScheduledEventEntityTypes;
+const constants = fn(5097).GuildScheduledEventEntityTypes;
 let Constants = fn(1071);
 ({ Permissions: closure_18, JoinGuildSources: closure_19 } = Constants);
 Constants = fn(1082);
 ({ Fonts, NOOP: closure_20 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_21, jsxs: closure_22, Fragment: closure_23 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj = {
   imageHeaderContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST },
   imageHeaderBanner: { width: "100%", aspectRatio: 2.5 },
@@ -476,7 +487,7 @@ export function GuildEventShareAction(event) {
   event = event.event;
   const tmp3 = useCanInviteForGuildEventDefault(event);
   importDefault = tmp3;
-  dependencyMap = event(9251).SHARE_EVENT_DETAILS_LINK({ guildId: event.guild_id, guildEventId: event.id });
+  dependencyMap = event(9262).SHARE_EVENT_DETAILS_LINK({ guildId: event.guild_id, guildEventId: event.id });
   const obj3 = { accessibilityLabel: null, onPress: null, icon: null, variant: "secondary" };
   const intl = event(1113).intl;
   obj3.accessibilityLabel = "" + intl.string(event(1113).t.RDE0Sc) + ", " + event.name;
@@ -490,8 +501,8 @@ export function GuildEventShareAction(event) {
       ToastUtils.presentLinkCopied();
     }
   };
-  obj3.icon = importDefault(tmp3 ? 9252 : 5965);
-  return closure_21(event(8095).IconButton, obj3);
+  obj3.icon = importDefault(tmp3 ? 9263 : 5968);
+  return closure_21(event(8100).IconButton, obj3);
 }
 export function GuildEventModeratorAction(event) {
   event = event.event;
@@ -560,9 +571,9 @@ export function GuildEventIndicateInterestAction(event) {
     str = "tertiary";
   }
   if (first) {
-    let BellIcon = tmp(6874).CheckmarkLargeIcon;
+    let BellIcon = tmp(6879).CheckmarkLargeIcon;
   } else {
-    BellIcon = tmp(9253).BellIcon;
+    BellIcon = tmp(9264).BellIcon;
   }
   const obj2 = {
     accessibilityRole: "togglebutton",
@@ -984,17 +995,17 @@ export function GuildEventSimpleLocation(event) {
     },
     items3,
   );
-  let tmp7 = stateFromStores(5855)(stateFromStores);
+  let tmp7 = stateFromStores(5858)(stateFromStores);
   const obj2 = channel_id(504);
   const tmp6 = stateFromStores;
-  const locationFromEvent = channel_id(9144).getLocationFromEvent(event);
+  const locationFromEvent = channel_id(9155).getLocationFromEvent(event);
   if (null == stateFromStores) {
     if (null == locationFromEvent) {
       return null;
     }
   }
-  const obj3 = channel_id(9144);
-  const eventLocationIconComponent = channel_id(9245).getEventLocationIconComponent(
+  const obj3 = channel_id(9155);
+  const eventLocationIconComponent = channel_id(9256).getEventLocationIconComponent(
     event,
     stateFromStores,
     stateFromStores1,
@@ -1015,7 +1026,7 @@ export function GuildEventSimpleLocation(event) {
   };
   if (null != stateFromStores) {
     const obj7 = { channel: stateFromStores };
-    let combined = tmp6(9246)(obj7);
+    let combined = tmp6(9257)(obj7);
   } else if (null != locationFromEvent) {
     const intl = tmp2(1113).intl;
     const _HermesInternal = HermesInternal;
@@ -1026,13 +1037,13 @@ export function GuildEventSimpleLocation(event) {
     let result = null;
     if (null != locationFromEvent) {
       const obj8 = { guildId: event.guild_id };
-      result = tmp2(9247).guildEventLocationParser(locationFromEvent, true, obj8);
-      const tmp2Result2 = tmp2(9247);
+      result = tmp2(9258).guildEventLocationParser(locationFromEvent, true, obj8);
+      const tmp2Result2 = tmp2(9258);
     }
     tmp7 = result;
   }
   obj6.children = tmp7;
-  items4[1] = closure_21(channel_id(5759).Text, obj6);
+  items4[1] = closure_21(channel_id(5762).Text, obj6);
   obj4.children = items4;
   return closure_22(closure_6, obj4);
 }
@@ -1048,11 +1059,11 @@ export function GuildEventCardSimpleGuildInfo(arg0) {
     const obj2 = { style: null, children: null };
     const items2 = [tmp.guildInfoContainer, style];
     obj2.style = items2;
-    const obj3 = { guild: stateFromStores, size: tmp2(6702).GuildIconSizes.XSMALL_20, style: tmp.guildIcon };
+    const obj3 = { guild: stateFromStores, size: tmp2(6707).GuildIconSizes.XSMALL_20, style: tmp.guildIcon };
     const items3 = [closure_21(GuildIconDefault, obj3)];
     const obj4 = { style: tmp.guildInfo, children: null };
     const obj5 = { variant: "body-sm/semibold", style: textStyle, children: stateFromStores.name };
-    obj4.children = closure_21(tmp2(5759).Text, obj5);
+    obj4.children = closure_21(tmp2(5762).Text, obj5);
     items3[1] = closure_21(closure_6, obj4);
     obj2.children = items3;
     tmp5 = closure_22(closure_6, obj2);

@@ -4,17 +4,17 @@ import inject from "inject.tsx";
 import RosterUpdate from "RosterUpdate.tsx";
 import VideoQualityManager from "../VideoQualityManager.tsx";
 import discord_common_BaseConnectionEvent from "../BaseConnectionEvent.tsx";
-import _modDef5488 from "../../../../../_runtime/metro/05488__.js";
+import _modDef5492 from "../../../../../_runtime/metro/05492__.js";
 import VideoCodecUtils from "../utils/VideoCodecUtils.tsx";
 import discord_common_VoiceEngine from "VoiceEngine.tsx";
-import reduceDefault from "../../../../../_runtime/05536_reduce.js";
-import _modDef5539 from "../../../../../_runtime/metro/05539__.js";
+import reduceDefault from "../../../../../_runtime/05540_reduce.js";
+import _modDef5543 from "../../../../../_runtime/metro/05543__.js";
 import _slicedToArray from "../../../../../_runtime/metro/00032__.js";
 import asyncGeneratorStep from "../../../../../_runtime/00005_asyncGeneratorStep.js";
 import BaseConnection from "../BaseConnection.tsx";
 
 require = fn;
-let Constants = fn(5449);
+let Constants = fn(5453);
 ({
   StatsFilter: hasOwnProperty,
   ExperimentFlags: closure_6,
@@ -24,7 +24,7 @@ let Constants = fn(5449);
   MediaTypes: closure_10,
   SIMULCAST_HQ_QUALITY: closure_11,
 } = Constants);
-Constants = fn(5472);
+Constants = fn(5476);
 ({
   NATIVE_MODE_VALUES: closure_12,
   InputModes: map1,
@@ -252,7 +252,7 @@ class Connection extends tmp4 {
       closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.VideoCodecError, arg0);
     };
     tmp1.handleVideo = function handleVideo(arg0, ssrc, arg2, arr) {
-      const tmp2 = _modDef5488(closure_0.videoStreamParameters);
+      const tmp2 = _modDef5492(closure_0.videoStreamParameters);
       closure_0 = tmp2;
       if (arg0 === closure_0.userId) {
         if (null != arr) {
@@ -422,9 +422,9 @@ class Connection extends tmp4 {
               if (diff1 >= 0) {
                 closure_0.emit(
                   discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate,
-                  100 * _modDef5539(diff1 / (diff + diff1), 0, 1),
+                  100 * _modDef5543(diff1 / (diff + diff1), 0, 1),
                 );
-                const tmp6 = _modDef5539(diff1 / (diff + diff1), 0, 1);
+                const tmp6 = _modDef5543(diff1 / (diff + diff1), 0, 1);
               }
             }
             const outbound = rtp.rtp.outbound;
@@ -1024,7 +1024,7 @@ prototype["getStats"] = function getStats() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -2017,7 +2017,7 @@ prototype["setStreamParameters"] = function setStreamParameters(arg0) {
         const _Error = Error;
         const error = new Error("Invalid rid");
         iter(error);
-        return { v: "useCallback" };
+        return { v: "fileFinishedImporting" };
       } else {
         items = [];
         if (!_modDef1412(self.videoStreamParameters[findIndexResult], closure_1[findIndexResult])) {
@@ -2346,65 +2346,81 @@ prototype["prepareSecureFramesEpoch"] = function prepareSecureFramesEpoch(_1, v,
     const result = prepareSecureFramesEpoch(_1, v, trueChannelId);
   }
 };
-prototype["executeSecureFramesTransition"] = function executeSecureFramesTransition(lastExecutedTransitionId, fn) {
-  const self = this;
-  closure_0 = fn;
-  if (-1 !== this.lastExecutedTransitionId) {
-    if (-1 !== self.lastPreparedTransitionId) {
-      if (self.lastPreparedTransitionId >= self.lastExecutedTransitionId) {
-        let tmp =
-          lastExecutedTransitionId > self.lastExecutedTransitionId &&
-          lastExecutedTransitionId <= self.lastPreparedTransitionId;
-        const tmp2 =
-          lastExecutedTransitionId > self.lastExecutedTransitionId &&
-          lastExecutedTransitionId <= self.lastPreparedTransitionId;
-      } else {
-        tmp =
-          lastExecutedTransitionId > self.lastExecutedTransitionId ||
-          lastExecutedTransitionId <= self.lastPreparedTransitionId;
-      }
-      if (!tmp) {
-        const _HermesInternal = HermesInternal;
-        const combined =
-          "Skipping invalid transition " +
-          lastExecutedTransitionId +
-          " outside of range (" +
-          self.lastExecutedTransitionId +
-          "-" +
-          self.lastPreparedTransitionId +
-          "]";
-        const logger = self.logger;
-        logger.warn(combined);
-        const _Error = Error;
-        const error = new Error(combined);
-        throw error;
+prototype["executeSecureFramesTransition"] = function executeSecureFramesTransition(lastExecutedTransitionId, arg1) {
+  closure_0 = arg1;
+  function answer(channelId) {
+    if (!c1) {
+      c1 = true;
+      if (closure_0 != null) {
+        tmp(channelId);
       }
     }
   }
-  self.lastExecutedTransitionId = lastExecutedTransitionId;
-  const conn = self.conn;
-  const executeSecureFramesTransition = conn.executeSecureFramesTransition;
-  if (self.passSecureFramesExecuteCallback) {
-    if (executeSecureFramesTransition != null) {
-      const result = executeSecureFramesTransition(lastExecutedTransitionId, (arg0) => {
-        let tmpResult;
-        if (closure_0 != null) {
+  c1 = false;
+  try {
+    const self = this;
+    if (-1 !== this.lastExecutedTransitionId) {
+      if (-1 !== self.lastPreparedTransitionId) {
+        if (self.lastPreparedTransitionId >= self.lastExecutedTransitionId) {
+          let tmp4 = lastExecutedTransitionId > self.lastExecutedTransitionId;
+          if (tmp4) {
+            tmp4 = lastExecutedTransitionId <= self.lastPreparedTransitionId;
+          }
+          let tmp3 = tmp4;
+        } else {
+          tmp3 = lastExecutedTransitionId > self.lastExecutedTransitionId;
+          if (!tmp3) {
+            tmp3 = lastExecutedTransitionId <= self.lastPreparedTransitionId;
+          }
+        }
+        if (!tmp3) {
+          const _HermesInternal = HermesInternal;
+          const combined =
+            "Skipping invalid transition " +
+            lastExecutedTransitionId +
+            " outside of range (" +
+            self.lastExecutedTransitionId +
+            "-" +
+            self.lastPreparedTransitionId +
+            "]";
+          const logger = self.logger;
+          logger.warn(combined);
+          const _Error = Error;
+          const error = new Error(combined);
+          throw error;
+        }
+      }
+    }
+    self.lastExecutedTransitionId = lastExecutedTransitionId;
+    const conn = self.conn;
+    const executeSecureFramesTransition = conn.executeSecureFramesTransition;
+    if (self.passSecureFramesExecuteCallback) {
+      if (null == executeSecureFramesTransition) {
+        answer("ignored");
+      } else {
+        const conn2 = self.conn;
+        const result = conn2.executeSecureFramesTransition(lastExecutedTransitionId, (arg0) => {
           let str = "ignored";
           if (arg0) {
             str = "applied";
           }
-          tmpResult = tmp(str);
-        }
-        return tmpResult;
-      });
+          if (!c1) {
+            c1 = true;
+            if (closure_0 != null) {
+              tmp(str);
+            }
+          }
+        });
+      }
+    } else {
+      if (executeSecureFramesTransition != null) {
+        const result1 = executeSecureFramesTransition(lastExecutedTransitionId);
+      }
+      answer("unreported");
     }
-  } else {
-    if (executeSecureFramesTransition != null) {
-      const result1 = executeSecureFramesTransition(lastExecutedTransitionId);
-    }
-    if (fn != null) {
-      fn("unreported");
-    }
+  } catch (tmp19) {
+    tmp("ignored");
+    throw tmp19;
   }
 };
 prototype["getMLSKeyPackage"] = function getMLSKeyPackage(arg0) {

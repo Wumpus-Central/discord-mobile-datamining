@@ -7,6 +7,6 @@ const BountiesNuxPromoSheet = "BountiesNuxPromoSheet";
 const result = size.fileFinishedImporting("modules/quests/native/openBountiesNuxPromoSheet.tsx");
 
 export default function openBountiesNuxPromoSheet() {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17112, dependencyMap.paths), BountiesNuxPromoSheet, {});
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(17133, dependencyMap.paths), BountiesNuxPromoSheet, {});
 }
 export const PROMO_SHEET_KEY = "BountiesNuxPromoSheet";

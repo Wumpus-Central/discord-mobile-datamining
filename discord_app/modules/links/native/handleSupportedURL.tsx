@@ -38,8 +38,8 @@ import AuthenticationStore from "../../../stores/AuthenticationStore.tsx";
 
 require = fn;
 let closure_4 = ["code", "state"];
-fn(5811).addPostConnectionCallback;
-let closure_9 = fn(6020).handleMobileWebCheckoutStatus;
+fn(5814).addPostConnectionCallback;
+let closure_9 = fn(6023).handleMobileWebCheckoutStatus;
 const Constants = fn(1071);
 ({
   AnalyticEvents: closure_12,
@@ -49,14 +49,14 @@ const Constants = fn(1071);
   PlatformTypes: closure_16,
   ME: closure_17,
 } = Constants);
-const StaticChannelRoute = fn(5094).StaticChannelRoute;
-const StreamTypes = fn(5816).StreamTypes;
-const NativePermissionTypes = fn(6578).NativePermissionTypes;
-let closure_21 = fn(12380).OAUTH2_AUTHORIZE_MODAL_KEY;
-let closure_22 = fn(8337).FAMILY_CENTER_LINK_REQUEST_REGEX;
-let closure_23 = fn(5985).MobileWebRedirectCheckoutDeepLinkActions;
-const SHARE_SCREEN_MODAL_KEY = fn(15282).SHARE_SCREEN_MODAL_KEY;
-const MobileUserSettings = fn(8475).MobileUserSettings;
+const StaticChannelRoute = fn(5098).StaticChannelRoute;
+const StreamTypes = fn(5819).StreamTypes;
+const NativePermissionTypes = fn(6581).NativePermissionTypes;
+let closure_21 = fn(12397).OAUTH2_AUTHORIZE_MODAL_KEY;
+let closure_22 = fn(8342).FAMILY_CENTER_LINK_REQUEST_REGEX;
+let closure_23 = fn(5988).MobileWebRedirectCheckoutDeepLinkActions;
+const SHARE_SCREEN_MODAL_KEY = fn(15297).SHARE_SCREEN_MODAL_KEY;
+const MobileUserSettings = fn(8480).MobileUserSettings;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/links/native/handleSupportedURL.tsx");
 
@@ -222,7 +222,7 @@ export default function handleSupportedURL(payload) {
     }
     if (flag4) {
       payload(inviteCode[30]).startDiceRoll(channelId2, diceCount, diceSides);
-      const obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: true };
+      const obj25 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: 1090519373 };
       const obj30 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
       obj25.navigationSettings = obj30;
       rootNavigationRef1(inviteCode[31])(obj25);
@@ -243,7 +243,7 @@ export default function handleSupportedURL(payload) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -260,19 +260,19 @@ export default function handleSupportedURL(payload) {
                 closure_128_0 = undefined;
                 closure_128_1 = undefined;
                 closure_128_2 = undefined;
-                tmp2(5806).popAll();
-                const tmp42 = tmp3(10538);
+                tmp2(5809).popAll();
+                const tmp42 = tmp3(10547);
                 const openSocialLayerStorefrontUnsupportedOnMobileAlert =
                   tmp42.openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_0 = openSocialLayerStorefrontUnsupportedOnMobileAlert;
                 closure_128_1 = tmp42.openSocialLayerStorefrontProductDetailsModal;
                 if (null != payload.skuId) {
-                  closure_128_2 = tmp3(6625).default;
+                  closure_128_2 = tmp3(6628).default;
                   ({ guildId, skuId } = payload);
                   c2 = 1;
                   dependencyMap = 1;
                   const obj4 = {
-                    value: tmp3(10411).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10412).default()),
+                    value: tmp3(10420).fetchSocialLayerStorefrontSku(guildId, skuId, tmp3(10421).default()),
                     done: false,
                   };
                   return obj4;
@@ -280,7 +280,7 @@ export default function handleSupportedURL(payload) {
                   const result = openSocialLayerStorefrontUnsupportedOnMobileAlert();
                   dependencyMap = 3;
                 }
-                const obj7 = tmp2(5806);
+                const obj7 = tmp2(5809);
               }
             } else if (arg0 === 1) {
               dependencyMap = 3;
@@ -292,7 +292,7 @@ export default function handleSupportedURL(payload) {
             } else if (null != closure_128_2.get(closure_129_0.skuId)) {
               if (!closure_128_2.didFetchingSkuFail(closure_129_0.skuId)) {
                 const obj = { skuId: closure_129_0.skuId, analyticsLocations: null };
-                items = [tmp2(7688).URI_SCHEME];
+                items = [tmp2(7693).URI_SCHEME];
                 obj.analyticsLocations = items;
                 closure_128_1(obj);
               }
@@ -392,7 +392,7 @@ export default function handleSupportedURL(payload) {
             null != remoteAuthFingerprint
               ? () => {
                   ModalActionCreatorsDefault.pushLazy(
-                    asyncRequireImpl(15293, dependencyMap.paths),
+                    asyncRequireImpl(15308, dependencyMap.paths),
                     { remoteAuthFingerprint },
                     "REMOTE_AUTH_MODAL",
                   );
@@ -461,7 +461,7 @@ export default function handleSupportedURL(payload) {
                   const obj4 = { value, done: true };
                   return obj4;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -530,7 +530,7 @@ export default function handleSupportedURL(payload) {
                       const obj3 = payload(paths[54]);
                     }
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } catch (tmp35) {
                   c4 = tmp;
@@ -564,7 +564,7 @@ export default function handleSupportedURL(payload) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -623,7 +623,7 @@ export default function handleSupportedURL(payload) {
                     const obj4 = tmp4(paths[57]);
                   }
                   c2 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } catch (tmp37) {
                   c2 = tmp;
                   throw tmp37;
@@ -704,7 +704,7 @@ export default function handleSupportedURL(payload) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -763,15 +763,15 @@ export default function handleSupportedURL(payload) {
                         if (null != tmp19) {
                           obj7.openid_params = tmp19;
                         }
-                        closure_1(5806).popAll();
-                        const obj5 = closure_1(5806);
+                        closure_1(5809).popAll();
+                        const obj5 = closure_1(5809);
                         tmp10 = tmp50;
                         const obj10 = { screen: constants.CONNECTIONS };
-                        dependencyMap(8263).openUserSettings(obj10);
-                        const obj6 = dependencyMap(8263);
+                        dependencyMap(8268).openUserSettings(obj10);
+                        const obj6 = dependencyMap(8268);
                         c7 = 1;
                         c8 = 1;
-                        const obj11 = { value: closure_1(7684).callback(payload.provider, obj7), done: false };
+                        const obj11 = { value: closure_1(7689).callback(payload.provider, obj7), done: false };
                         return obj11;
                       } else {
                         c8 = 3;
@@ -789,8 +789,8 @@ export default function handleSupportedURL(payload) {
                     }
                     closure_133_1 = closure_1(1382).toURLSafe(redirect);
                     if (null != closure_133_1) {
-                      closure_1(5947).openURL(closure_133_1.toString());
-                      const obj13 = closure_1(5947);
+                      closure_1(5950).openURL(closure_133_1.toString());
+                      const obj13 = closure_1(5950);
                     }
                     const obj12 = closure_1(1382);
                   }
@@ -883,7 +883,7 @@ export default function handleSupportedURL(payload) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } else {
                       try {

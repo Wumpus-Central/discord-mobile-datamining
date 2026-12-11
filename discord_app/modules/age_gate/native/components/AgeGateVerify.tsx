@@ -12,7 +12,7 @@ import noop from "../../../../../_runtime/metro/00019__.js";
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   container: {
     padding: nativeDefault.space.PX_16,
@@ -32,7 +32,7 @@ let obj3 = {
   justifyContent: "center",
   gap: nativeDefault.space.PX_16,
 };
-obj2.buttonWrapper = { width: "100%", maxWidth: fn(11655).BUTTON_GROUP_MAX_WIDTH };
+obj2.buttonWrapper = { width: "100%", maxWidth: fn(11667).BUTTON_GROUP_MAX_WIDTH };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/age_gate/native/components/AgeGateVerify.tsx");

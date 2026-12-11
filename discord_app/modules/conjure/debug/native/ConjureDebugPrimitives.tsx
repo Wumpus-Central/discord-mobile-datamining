@@ -1,7 +1,7 @@
 // discord_app/modules/conjure/debug/native/ConjureDebugPrimitives.tsx
 import nativeDefault from "../../../../../discord_common/js/packages/tokens/native.tsx";
 import util from "../../../../intl/index.native.tsx";
-import _modDef4379 from "../../intl/ConjureUntranslated.messages.js";
+import _modDef4381 from "../../intl/ConjureUntranslated.messages.js";
 import Text_Text from "../../../../design/components/Text/native/Text.tsx";
 import components_Button_Button from "../../../../design/components/Button/native/Button.native.tsx";
 import ConjureDebugFormat from "../ConjureDebugFormat.tsx";
@@ -12,15 +12,11 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
-  toolbar: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
-    gap: nativeDefault.space.PX_12,
-  },
-  toolbarStatus: { flex: 1 },
+  tab: { gap: nativeDefault.space.PX_24 },
+  toolbar: null,
+  toolbarStatus: null,
   section: null,
   statRow: null,
   statRowHead: null,
@@ -32,16 +28,24 @@ let obj2 = {
   meterFill: null,
   meterFillCritical: null,
 };
-let obj3 = {
+let obj3 = { gap: nativeDefault.space.PX_24 };
+obj2.toolbar = {
+  flexDirection: "row",
+  alignItems: "center",
+  justifyContent: "space-between",
+  gap: nativeDefault.space.PX_12,
+};
+obj2.toolbarStatus = { flex: 1 };
+let obj4 = {
   flexDirection: "row",
   alignItems: "center",
   justifyContent: "space-between",
   gap: nativeDefault.space.PX_12,
 };
 obj2.section = { gap: nativeDefault.space.PX_8 };
-let obj4 = { gap: nativeDefault.space.PX_8 };
+let obj5 = { gap: nativeDefault.space.PX_8 };
 obj2.statRow = { gap: nativeDefault.space.PX_4 };
-let obj5 = { gap: nativeDefault.space.PX_4 };
+let obj6 = { gap: nativeDefault.space.PX_4 };
 obj2.statRowHead = {
   flexDirection: "row",
   alignItems: "baseline",
@@ -50,7 +54,7 @@ obj2.statRowHead = {
 };
 obj2.statLabel = { flexShrink: 1 };
 obj2.statValue = { flexShrink: 1, textAlign: "right" };
-let obj6 = {
+let obj7 = {
   flexDirection: "row",
   alignItems: "baseline",
   justifyContent: "space-between",
@@ -58,21 +62,21 @@ let obj6 = {
 };
 obj2.statGroup = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.statValueGroup = { flexShrink: 1, justifyContent: "flex-end" };
-let obj7 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
+const obj8 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.meterTrack = {
   height: 4,
   borderRadius: nativeDefault.radii.xs,
   backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG,
   overflow: "hidden",
 };
-const obj8 = {
+const obj9 = {
   height: 4,
   borderRadius: nativeDefault.radii.xs,
   backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG,
   overflow: "hidden",
 };
 obj2.meterFill = { height: "100%", backgroundColor: nativeDefault.colors.TEXT_BRAND };
-const obj9 = { height: "100%", backgroundColor: nativeDefault.colors.TEXT_BRAND };
+const obj10 = { height: "100%", backgroundColor: nativeDefault.colors.TEXT_BRAND };
 obj2.meterFillCritical = { backgroundColor: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -88,7 +92,7 @@ export function DebugSnapshotToolbar(onRefresh) {
   } else if ("failed" === fetchState) {
     const obj3 = { variant: "body-xs/normal", color: "text-feedback-critical", children: null };
     const intl2 = util.intl;
-    obj3.children = intl2.string(_modDef4379.ZVByPX);
+    obj3.children = intl2.string(_modDef4381.ZVByPX);
     tmp4Result = hasOwnProperty(Text_Text.Text, obj3);
   } else {
     tmp4Result = null;
@@ -96,7 +100,7 @@ export function DebugSnapshotToolbar(onRefresh) {
       const obj4 = { variant: "body-xs/normal", color: "text-muted", children: null };
       const intl = util.intl;
       const obj6 = { time: ConjureDebugFormat.formatObservedAt(generatedAt) };
-      obj4.children = intl.formatToPlainString(_modDef4379.INVO50, obj6);
+      obj4.children = intl.formatToPlainString(_modDef4381.INVO50, obj6);
       tmp4Result = hasOwnProperty(Text_Text.Text, obj4);
     }
   }
@@ -104,11 +108,14 @@ export function DebugSnapshotToolbar(onRefresh) {
   items = [hasOwnProperty(React4, obj2)];
   const obj7 = { variant: "secondary", size: "sm", text: null, onPress: null };
   const intl3 = util.intl;
-  obj7.text = intl3.string(_modDef4379.oKEgiu);
+  obj7.text = intl3.string(_modDef4381.oKEgiu);
   obj7.onPress = onRefresh.onRefresh;
   items[1] = hasOwnProperty(components_Button_Button.Button, obj7);
   obj.children = items;
   return timestampProducer(React4, obj);
+}
+export function DebugTab(children) {
+  return hasOwnProperty(React4, { style: closure_7().tab, children: children.children });
 }
 export function DebugSection(arg0) {
   ({ title, children } = arg0);

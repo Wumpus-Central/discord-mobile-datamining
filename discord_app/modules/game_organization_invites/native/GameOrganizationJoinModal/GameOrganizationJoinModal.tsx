@@ -8,7 +8,7 @@ require = fn;
 function SingleCharacterJoinModal(code) {
   code = code.code;
   items = [code];
-  const navigatorScreens = code(7363).useNavigatorScreens(() => {
+  const navigatorScreens = code(7368).useNavigatorScreens(() => {
     const obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(closure_5),
@@ -22,7 +22,7 @@ function SingleCharacterJoinModal(code) {
     obj[GameOrganizationJoinScenes.ACCEPT] = obj2;
     return obj;
   }, items);
-  return jsx(code(12132).Modal, {
+  return jsx(code(12145).Modal, {
     screens: navigatorScreens,
     initialRouteName: GameOrganizationJoinScenes.ACCEPT,
     gradientColor: "purple",
@@ -31,12 +31,12 @@ function SingleCharacterJoinModal(code) {
 function MultiCharacterJoinModal(code) {
   code = code.code;
   items = [code];
-  const navigatorScreens = code(7363).useNavigatorScreens(() => {
+  const navigatorScreens = code(7368).useNavigatorScreens(() => {
     let obj = {};
     const obj2 = {
       headerLeft: NavigatorHeader.getHeaderCloseButton(closure_5),
       render() {
-        return jsx(code(12328).ViewStep, { code });
+        return jsx(code(12345).ViewStep, { code });
       },
     };
     obj[GameOrganizationJoinScenes.VIEW] = obj2;
@@ -49,7 +49,7 @@ function MultiCharacterJoinModal(code) {
         character = character.character;
       }
       obj.character = character;
-      return jsx(code(12333).AcceptStep, { code, character: null });
+      return jsx(code(12350).AcceptStep, { code, character: null });
     };
     obj[GameOrganizationJoinScenes.ACCEPT] = obj4;
     return obj;
@@ -63,7 +63,7 @@ function MultiCharacterJoinModal(code) {
   };
   const intl = code(1113).intl;
   obj2.headerBackTitle = intl.string(code(1113).t["13/7kX"]);
-  return jsx(code(12360).StepModal, {
+  return jsx(code(12377).StepModal, {
     screens: navigatorScreens,
     initialRouteName: GameOrganizationJoinScenes.VIEW,
     steps: items,
@@ -71,8 +71,8 @@ function MultiCharacterJoinModal(code) {
     gradientColor: "purple",
   });
 }
-const constants = fn(11555).GameOrganizationCharacterMode;
-const GameOrganizationJoinModalConstants = fn(12327);
+const constants = fn(11567).GameOrganizationCharacterMode;
+const GameOrganizationJoinModalConstants = fn(12344);
 const GameOrganizationJoinScenes = GameOrganizationJoinModalConstants.GameOrganizationJoinScenes;
 let closure_5 = GameOrganizationJoinModalConstants.closeGameOrganizationJoinModal;
 const jsx = fn(21).jsx;

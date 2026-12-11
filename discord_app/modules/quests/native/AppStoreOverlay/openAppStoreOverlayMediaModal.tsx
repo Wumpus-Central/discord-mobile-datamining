@@ -15,7 +15,7 @@ let closure_7 = async function _openAppStoreOverlayMediaModal(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -70,7 +70,7 @@ let closure_7 = async function _openAppStoreOverlayMediaModal(arg0) {
           let initVideoStateStore;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -170,7 +170,7 @@ let closure_7 = async function _openAppStoreOverlayMediaModal(arg0) {
           const obj3 = { channelId, numMediaItems: sources.length, source };
         });
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp8) {
       c4 = tmp;

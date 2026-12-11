@@ -1,11 +1,11 @@
 // discord_app/modules/game_organization_invites/getInvitableGameOrganizationsFullState.tsx
 import util from "../../intl/index.native.tsx";
-import _modDef2683 from "GameOrganizationInvitesUntranslated.messages.js";
+import _modDef2685 from "GameOrganizationInvitesUntranslated.messages.js";
 import isGameOrganizationFullDefault from "../game_organizations/isGameOrganizationFull.tsx";
 import _slicedToArray from "../../../_runtime/metro/00032__.js";
 
 require = fn;
-const constants = fn(11555).GameOrganizationDisplayNouns;
+const constants = fn(11567).GameOrganizationDisplayNouns;
 let closure_5 = { kind: "available" };
 let closure_6 = { kind: "all_full" };
 const size = fn(2);
@@ -34,7 +34,7 @@ export function getGameOrganizationFullSubLabel(data, arg1) {
     displayNoun = constants.GUILD;
   }
   const intl = util.intl;
-  return intl.formatToPlainString(_modDef2683.xuM052, { orgName: data.name, displayNoun });
+  return intl.formatToPlainString(_modDef2685.xuM052, { orgName: data.name, displayNoun });
 }
 export function getInvitableGameOrganizationsFullSubLabel(kind, stateFromStores) {
   kind = kind.kind;
@@ -50,10 +50,10 @@ export function getInvitableGameOrganizationsFullSubLabel(kind, stateFromStores)
       }
       const intl2 = util.intl;
       const obj = { orgName: kind.organization.name, displayNoun };
-      return intl2.formatToPlainString(_modDef2683.xuM052, obj);
+      return intl2.formatToPlainString(_modDef2685.xuM052, obj);
     } else if ("all_full" === kind) {
       const intl = util.intl;
-      return intl.string(_modDef2683.bY80Jh);
+      return intl.string(_modDef2685.bY80Jh);
     }
   }
 }

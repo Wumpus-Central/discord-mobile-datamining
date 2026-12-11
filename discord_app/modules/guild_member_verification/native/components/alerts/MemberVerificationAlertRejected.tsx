@@ -82,7 +82,7 @@ export default function MemberVerificationAlertRejected(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -101,7 +101,7 @@ export default function MemberVerificationAlertRejected(guildId) {
               if (stateFromStores2 != null) {
                 isPending = stateFromStores2.isPending;
               }
-              const obj4 = v1(6651);
+              const obj4 = v1(6654);
               if (isPending) {
                 v1 = 2;
                 dependencyMap = 1;
@@ -135,9 +135,9 @@ export default function MemberVerificationAlertRejected(guildId) {
             if (closure_128_1 != null) {
               tmp6();
             }
-            const result = guildId(6679).openMemberVerificationModal(closure_128_0);
+            const result = guildId(6684).openMemberVerificationModal(closure_128_0);
             dependencyMap = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp19) {
           dependencyMap = tmp;
@@ -178,7 +178,7 @@ export default function MemberVerificationAlertRejected(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -197,7 +197,7 @@ export default function MemberVerificationAlertRejected(guildId) {
             if (stateFromStores2 != null) {
               isPending = stateFromStores2.isPending;
             }
-            const obj4 = v1(6651);
+            const obj4 = v1(6654);
             if (isPending) {
               v1 = 2;
               dependencyMap = 1;
@@ -231,9 +231,9 @@ export default function MemberVerificationAlertRejected(guildId) {
           if (closure_128_1 != null) {
             tmp6();
           }
-          const result = guildId(6679).openMemberVerificationModal(closure_128_0);
+          const result = guildId(6684).openMemberVerificationModal(closure_128_0);
           dependencyMap = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp19) {
         dependencyMap = tmp;

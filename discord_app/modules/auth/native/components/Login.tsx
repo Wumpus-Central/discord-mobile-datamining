@@ -56,7 +56,7 @@ const View = fn(17).View;
 const AuthStates = fn(1071).AuthStates;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let closure_12 = createStyles.createStyles((arg0) => {
   const obj = {
     password: { marginTop: 24 },
@@ -145,7 +145,7 @@ export default function Login(isMultiAccount) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -217,7 +217,7 @@ export default function Login(isMultiAccount) {
             v0 = 0;
             closure_129_3(false);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp47) {
           if (tmp5 === v0) {
@@ -241,7 +241,7 @@ export default function Login(isMultiAccount) {
       flag = false;
     }
     closure_131_2 = flag;
-    await "formatToPlainString";
+    await "format";
     _undefined(true);
     tmp3({});
     await navigation(ref[19]).login({
@@ -292,7 +292,7 @@ export default function Login(isMultiAccount) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

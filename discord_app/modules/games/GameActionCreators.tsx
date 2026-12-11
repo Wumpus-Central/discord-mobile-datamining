@@ -51,7 +51,7 @@ let closure_9 = async function _fetchGamesWithSupplementalData(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -76,7 +76,7 @@ let closure_9 = async function _fetchGamesWithSupplementalData(arg0) {
           closure_130_1 = flag;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp4) {
@@ -107,7 +107,7 @@ let closure_9 = async function _fetchGamesWithSupplementalData(arg0) {
           return obj;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp18) {
       c5 = tmp;
@@ -127,7 +127,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -156,7 +156,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
         return obj;
       } else {
         v3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp10) {
       v3 = tmp;
@@ -164,7 +164,7 @@ let closure_0 = asyncGeneratorStep(async (arg0) => {
     }
   }
 });
-const batchInvocationManager = new fn(5081).BatchInvocationManager(
+const batchInvocationManager = new fn(5085).BatchInvocationManager(
   function () {
     const self = this;
     const apply = closure_0.apply;

@@ -1,7 +1,7 @@
 // discord_app/modules/frames/timing/withTraceGrant.tsx
 import FrameTraceGrantStore from "FrameTraceGrantStore.tsx";
 
-const TRACE_GRANT_PARAM = fn(7832).TRACE_GRANT_PARAM;
+const TRACE_GRANT_PARAM = fn(7837).TRACE_GRANT_PARAM;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/timing/withTraceGrant.tsx");
 

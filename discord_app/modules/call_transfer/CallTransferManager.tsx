@@ -21,7 +21,7 @@ function isRemoteControlsEnabled() {
 }
 const Constants = fn(1071);
 ({ ApplicationStreamStates: closure_9, RTCConnectionStates: closure_10 } = Constants);
-const MediaEngineContextTypes = fn(5449).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5453).MediaEngineContextTypes;
 const CallTransferManager = "CallTransferManager";
 let closure_13 = new LoggerDefault("CallTransferManager");
 class CallTransferManager extends tmp4 {
@@ -222,7 +222,7 @@ class CallTransferManager extends tmp4 {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -247,7 +247,7 @@ class CallTransferManager extends tmp4 {
               let stream_key;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {
@@ -280,11 +280,11 @@ class CallTransferManager extends tmp4 {
                       return null;
                     } else {
                       const selectedParticipantId2 = selectedParticipantId.getSelectedParticipantId(found[0].channelId);
-                      let found1 = found.find((item) => closure_2_0(5820).encodeStreamKey(item) === closure_1);
+                      let found1 = found.find((item) => closure_2_0(5823).encodeStreamKey(item) === closure_1);
                       if (found1 == null) {
                         found1 = found[0];
                       }
-                      return id2(5820).encodeStreamKey(found1);
+                      return id2(5823).encodeStreamKey(found1);
                     }
                   })(),
                 );
@@ -315,28 +315,28 @@ class CallTransferManager extends tmp4 {
                             let tmp = closure_1;
                             if (closure_1 !== selfDeaf.isSelfDeaf()) {
                               const obj3 = { syncRemote: false, location: _location };
-                              closure_2_1(5599).toggleSelfDeaf(obj3);
-                              const obj2 = closure_2_1(5599);
+                              closure_2_1(5602).toggleSelfDeaf(obj3);
+                              const obj2 = closure_2_1(5602);
                             }
                             if (!tmp) {
                               tmp = closure_0 === selfDeaf.getSettings().mute;
                             }
                             if (!tmp) {
-                              closure_2_1(5599).setSelfMute(constants2.DEFAULT, closure_0);
-                              const obj4 = closure_2_1(5599);
+                              closure_2_1(5602).setSelfMute(constants2.DEFAULT, closure_0);
+                              const obj4 = closure_2_1(5602);
                             }
                           });
                         })(self_mute, self_deaf);
                         c7 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     }
                     c7 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.DISCONNECT === type) {
                 if (isRemoteControlsEnabled()) {
                   if (null != RTCConnectionStore.getChannelId()) {
@@ -347,7 +347,7 @@ class CallTransferManager extends tmp4 {
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.WATCHED_STREAM_STATE === type) {
                   watchedStreamCarry = closure_131_1.watchedStreamCarry;
@@ -366,10 +366,10 @@ class CallTransferManager extends tmp4 {
                     }
                   }
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             }
           } else if (arg0 === 1) {

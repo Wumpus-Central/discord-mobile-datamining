@@ -18,7 +18,7 @@ let closure_2 = async function _withDiscoverRequestDeadline(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

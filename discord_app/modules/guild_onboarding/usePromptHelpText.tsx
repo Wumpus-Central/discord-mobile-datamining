@@ -61,12 +61,12 @@ export default function usePromptHelpText(arg0) {
       let str6 = "";
       if (0 !== mapped.length) {
         const intl4 = selectedRoleIds(1113).intl;
-        const obj3 = { count: mapped.length, extraCount: null, role1: null, role2: null, itemHook: null };
+        const obj6 = { count: mapped.length, extraCount: null, role1: null, role2: null, itemHook: null };
         const _Math3 = Math;
-        obj3.extraCount = Math.max(mapped.length - 2, 0);
-        [obj6.role1, obj6.role2] = mapped;
-        obj3.itemHook = itemHook;
-        str6 = intl4.format(selectedRoleIds(1113).t.Kj5GIT, obj3);
+        obj6.extraCount = Math.max(mapped.length - 2, 0);
+        [obj5.role1, obj5.role2] = mapped;
+        obj6.itemHook = itemHook;
+        str6 = intl4.format(selectedRoleIds(1113).t.Kj5GIT, obj6);
       }
       str = str6;
       let str2 = "";
@@ -88,7 +88,7 @@ export default function usePromptHelpText(arg0) {
       };
       const _Math = Math;
       obj11.extraCount = Math.max(stateFromStoresArray1.length - 2, 0);
-      [obj4.channel1, obj4.channel2] = stateFromStoresArray1;
+      [obj3.channel1, obj3.channel2] = stateFromStoresArray1;
       obj11.itemHook = itemHook;
       str3 = intl2.format(selectedRoleIds(1113).t.Rj841R, obj11);
     }
@@ -100,7 +100,7 @@ export default function usePromptHelpText(arg0) {
         const obj12 = { count: mapped.length, extraCount: null, role1: null, role2: null, itemHook: null };
         const _Math2 = Math;
         obj12.extraCount = Math.max(mapped.length - 2, 0);
-        [obj5.role1, obj5.role2] = mapped;
+        [obj4.role1, obj4.role2] = mapped;
         obj12.itemHook = itemHook;
         str5 = intl3.format(selectedRoleIds(1113).t.cJZxWf, obj12);
       }

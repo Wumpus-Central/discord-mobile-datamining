@@ -598,7 +598,7 @@ function handleProfileFetchFailure(arg0) {
       premiumType: null,
       fetchStartedAt: 0,
       fetchEndedAt: 0,
-      fetchError: "colors",
+      fetchError: "color",
     };
     value4 = obj;
   }

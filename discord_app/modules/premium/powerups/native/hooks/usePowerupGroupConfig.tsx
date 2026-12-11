@@ -1,10 +1,10 @@
 // discord_app/modules/premium/powerups/native/hooks/usePowerupGroupConfig.tsx
 import util from "../../../../../intl/index.native.tsx";
 import GlobalUtils from "../../../../../utils/GlobalUtils.tsx";
-import _modDef2911 from "../../GuildPowerups.messages.js";
+import _modDef2913 from "../../GuildPowerups.messages.js";
 import GuildTagUtils from "../../../../guild_tag/GuildTagUtils.tsx";
-import _modDef13544 from "../../../../../../discord_assets/assets/powerups/badge-packs/group-static.png.js";
-import _modDef13545 from "../../../../../../discord_assets/assets/powerups/badge-packs/group-animated.png.js";
+import _modDef13561 from "../../../../../../discord_assets/assets/powerups/badge-packs/group-static.png.js";
+import _modDef13562 from "../../../../../../discord_assets/assets/powerups/badge-packs/group-animated.png.js";
 import noop from "../../../../../../_runtime/metro/00019__.js";
 import GuildStore from "../../../../../stores/GuildStore.tsx";
 
@@ -34,19 +34,19 @@ export default function usePowerupGroupConfig(arg0, arg1) {
         description: null,
         image: null,
         disabledReason: null,
-        badge: "JSON",
-        forceStaticImages: "JSON",
+        badge: "IconComponent",
+        forceStaticImages: "no-hide-descendants",
       };
       const intl = util.intl;
-      obj2.title = intl.string(_modDef2911.KC9HRW);
+      obj2.title = intl.string(_modDef2913.KC9HRW);
       const intl2 = util.intl;
-      obj2.description = intl2.string(_modDef2911.GJiSmP);
-      const obj3 = { staticUrl: _modDef13544, animatedUrl: _modDef13545 };
+      obj2.description = intl2.string(_modDef2913.GJiSmP);
+      const obj3 = { staticUrl: _modDef13561, animatedUrl: _modDef13562 };
       obj2.image = obj3;
       let stringResult;
       if (!stateFromStores) {
         const intl3 = util.intl;
-        stringResult = intl3.string(_modDef2911.lvk1Gc);
+        stringResult = intl3.string(_modDef2913.lvk1Gc);
       }
       obj2.disabledReason = stringResult;
       return obj2;

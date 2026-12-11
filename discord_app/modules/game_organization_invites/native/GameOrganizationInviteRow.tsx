@@ -7,7 +7,7 @@ import InviteButtonDefault from "../../instant_invite/native/components/InviteBu
 import noop from "../../../../_runtime/metro/00019__.js";
 
 require = fn;
-const InviteSendStates = fn(5870).InviteSendStates;
+const InviteSendStates = fn(5873).InviteSendStates;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationInviteRow.tsx");
@@ -15,9 +15,19 @@ const result = size.fileFinishedImporting("modules/game_organization_invites/nat
 export default noop.memo(function GameOrganizationInviteRow(user) {
   user = user.user;
   ({ sendState, onInvite } = user);
-  items = [onInvite, user];
+  closure_2 = undefined;
+  let tmp = sendState === InviteSendStates.SENDING;
   ({ start, end } = user);
-  const callback = noop.useCallback(() => onInvite(user), items);
+  if (!tmp) {
+    tmp = sendState === InviteSendStates.SENT;
+  }
+  closure_2 = tmp;
+  items = [tmp, onInvite, user];
+  const callback = noop.useCallback(() => {
+    if (!closure_2) {
+      onInvite(user);
+    }
+  }, items);
   const obj = {
     start,
     end,
@@ -26,6 +36,7 @@ export default noop.memo(function GameOrganizationInviteRow(user) {
     trailing: null,
     onPress: null,
     disabled: null,
+    accessibilityState: null,
   };
   const obj3 = { nick: null, user: null };
   const obj2 = { source: user.getAvatarSource(undefined), size: native.AvatarSizes.REFRESH_MEDIUM_32 };
@@ -34,7 +45,7 @@ export default noop.memo(function GameOrganizationInviteRow(user) {
   obj.label = <tmp3 nick={null} user={null} />;
   obj.trailing = jsx(InviteButtonDefault, { sendState, onPressSend: callback });
   obj.onPress = callback;
-  obj.disabled = sendState === InviteSendStates.SENDING || sendState === InviteSendStates.SENT;
+  obj.accessibilityState = { disabled: tmp };
   return jsx(TableRow.TableRow, {
     start,
     end,
@@ -43,5 +54,6 @@ export default noop.memo(function GameOrganizationInviteRow(user) {
     trailing: null,
     onPress: null,
     disabled: null,
+    accessibilityState: null,
   });
 });

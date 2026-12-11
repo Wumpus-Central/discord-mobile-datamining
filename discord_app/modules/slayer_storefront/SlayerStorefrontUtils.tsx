@@ -1,7 +1,7 @@
 // discord_app/modules/slayer_storefront/SlayerStorefrontUtils.tsx
 import applyDefault from "../../../_runtime/00012_apply.js";
 import URLUtilsDefault from "../../utils/URLUtils.tsx";
-import keysSorter from "../../../_runtime/05876_keysSorter.js";
+import keysSorter from "../../../_runtime/05879_keysSorter.js";
 import StoreUtils from "../../utils/StoreUtils.tsx";
 import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes.tsx";
 import StorefrontUtils from "../storefront/StorefrontUtils.tsx";
@@ -181,8 +181,8 @@ function getSKUShareURL(guildId, applicationId) {
     window.GLOBAL_ENV.WEBAPP_ENDPOINT +
     gesture.COLLECTIBLES_SHOP_GAME_SHOP(applicationId.applicationId, undefined, applicationId.id, applicationId.slug);
 }
-let closure_4 = fn(7746).WishlistRecommendationReason;
-const SocialLayerStorefrontConstants = fn(7748);
+let closure_4 = fn(7751).WishlistRecommendationReason;
+const SocialLayerStorefrontConstants = fn(7753);
 ({
   BLOONS_TD6_SPLIT_TENDER_PROMOTION_ID: closure_9,
   getChannelsGameShopPrefix: closure_10,
@@ -193,7 +193,7 @@ const Constants = fn(1071);
 ({ GuildFeatures: map1, Routes: closure_14, SKUProductLines: closure_15 } = Constants);
 const CollectibleShopTab = fn(1073).CollectibleShopTab;
 let str = "jpg";
-if (fn(5989).SUPPORTS_WEBP) {
+if (fn(5992).SUPPORTS_WEBP) {
   str = "webp";
 }
 function getRequiredSubscriptionPlanIds(arr) {
@@ -482,7 +482,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       if (0 !== tenantMetadata.tenantMetadata.socialLayer.carouselItems.length) {
         const first = tenantMetadata.tenantMetadata.socialLayer.carouselItems[0];
         if (null == first.labelIconAssetId) {
-          let obj4 = { primaryIconAsset: "find", primaryIconLabel: "AnalyticEvents" };
+          let obj4 = { primaryIconAsset: "t", primaryIconLabel: "format" };
         } else {
           const obj3 = StoreUtils;
           obj4 = {
@@ -495,7 +495,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       }
     }
   }
-  return { primaryIconAsset: "find", primaryIconLabel: "AnalyticEvents" };
+  return { primaryIconAsset: "t", primaryIconLabel: "format" };
 }
 export function getGameItemThumbnailUrl(value2) {
   let obj = arg1;

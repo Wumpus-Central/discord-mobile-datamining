@@ -93,8 +93,8 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/rpc/helpers/validateEmbeddedAppFrame.tsx");
 
 export default validateEmbeddedAppFrame;
-export function validateEmbeddedAppFrameOnAnySurface(require) {
-  return validateFrame(require, true);
+export function validateEmbeddedAppFrameOnAnySurface(socket) {
+  return validateFrame(socket, true);
 }
 export function tryValidateEmbeddedAppFrame(socket) {
   try {

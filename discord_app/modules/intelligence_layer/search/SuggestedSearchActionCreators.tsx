@@ -37,7 +37,7 @@ let closure_11 = async function _performSuggestedSearchesFetch(arg0) {
     tmp30 = null;
   }
   closure_132_2 = tmp30;
-  await "formatToPlainString";
+  await "format";
   const guildId = closure_132_0.guildId;
   const channelIds = closure_132_0.channelIds;
   const contextualProperties = closure_133_1(closure_133_2[6]).getContextualProperties(closure_132_0, closure_132_1);
@@ -134,7 +134,7 @@ let closure_12 = async function _fetchInitialSuggestedSearches(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -164,14 +164,14 @@ let closure_12 = async function _fetchInitialSuggestedSearches(arg0) {
         return obj;
       }
       c2 = 3;
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp10) {
       c2 = tmp;
       throw tmp10;
     }
   }
 };
-const SmartSearchConstants = fn(13292);
+const SmartSearchConstants = fn(13309);
 ({
   SUGGESTED_SEARCHES_REQUEST_LIMIT: hasOwnProperty,
   SUGGESTED_SEARCHES_RETRY_MIN_MS,

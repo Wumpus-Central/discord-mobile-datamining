@@ -21,7 +21,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -61,7 +61,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
           closure_129_10 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === tmp7) {
@@ -90,7 +90,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
         } else if (2 === tmp7) {
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } else if (3 === tmp7) {
           if (arg0 === 1) {
             c5 = 3;
@@ -173,7 +173,7 @@ let closure_10 = async function _executeMessageComponentInteraction(arg0) {
           return obj;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp46) {
       if (tmp4 === c3) {
@@ -466,4 +466,4 @@ export function canRetryInteractionData(interactionData) {
   }
   return true;
 }
-export const interactionCallbackErrorReason = fn(6172).interactionCallbackErrorReason;
+export const interactionCallbackErrorReason = fn(6175).interactionCallbackErrorReason;

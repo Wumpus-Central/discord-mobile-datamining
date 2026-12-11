@@ -39,7 +39,7 @@ function CutoutGuildBanner(guild) {
   const obj4 = { cutouts: null, children: null };
   const size = { shape: null, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   const obj = guild(504);
-  size.shape = guild(8826).CutoutShape.RoundedRect;
+  size.shape = guild(8837).CutoutShape.RoundedRect;
   const items2 = [size];
   obj4.cutouts = items2;
   if (null != guild.banner) {
@@ -55,7 +55,7 @@ function CutoutGuildBanner(guild) {
   obj4.children = tmp12Result;
   const items4 = [closure_14(ClipViewDefault, obj4)];
   const obj7 = { style: tmp.guildIcon, guild: memo, size: null, animate: null };
-  obj7.size = guild(6702).GuildIconSizes.LARGE;
+  obj7.size = guild(6707).GuildIconSizes.LARGE;
   obj7.animate = !stateFromStores;
   items4[1] = closure_14(GuildIconDefault, obj7);
   obj3.children = items4;
@@ -79,7 +79,7 @@ function FeaturedServer(guild) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -96,8 +96,8 @@ function FeaturedServer(guild) {
               closure_1 = tmp5;
               closure_128_0 = undefined;
               closure_1(true);
-              closure_1(8982).itemInteracted("recommended_guilds", "recommended_guilds", "press_join_guild");
-              const obj17 = closure_1(8982);
+              closure_1(8993).itemInteracted("recommended_guilds", "recommended_guilds", "press_join_guild");
+              const obj17 = closure_1(8993);
               let obj5 = {
                 itemId: guild.id,
                 itemType: "recommended_guilds",
@@ -108,12 +108,12 @@ function FeaturedServer(guild) {
                   actionDestinationType: "guild",
                 },
               };
-              closure_1(8982).feedItemActioned(obj5);
-              const obj18 = closure_1(8982);
+              closure_1(8993).feedItemActioned(obj5);
+              const obj18 = closure_1(8993);
               items = [guild.id];
               dependencyMap = 1;
               c3 = 1;
-              const obj6 = { value: closure_1(8982).gravityJoinGuild(items, "recommended_guilds"), done: false };
+              const obj6 = { value: closure_1(8993).gravityJoinGuild(items, "recommended_guilds"), done: false };
               return obj6;
             }
           } else if (1 === tmp5) {
@@ -135,9 +135,9 @@ function FeaturedServer(guild) {
               obj12.analyticsSource = obj13;
               obj11.state = obj12;
               closure_128_0 = obj11;
-              const result = closure_1(8982).addedRecommendedGuild();
-              let obj8 = closure_1(8982);
-              const dehydrated = closure_1(8982).fetchDehydrated({ isReloading: true, forceRefresh: true });
+              const result = closure_1(8993).addedRecommendedGuild();
+              let obj8 = closure_1(8993);
+              const dehydrated = closure_1(8993).fetchDehydrated({ isReloading: true, forceRefresh: true });
               dehydrated.then(
                 asyncGeneratorStep(async () => {
                   if (dependencyMap === 2) {
@@ -150,7 +150,7 @@ function FeaturedServer(guild) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     try {
@@ -167,7 +167,7 @@ function FeaturedServer(guild) {
                           closure_0 = tmp4;
                           v2 = 1;
                           dependencyMap = 1;
-                          const obj5 = { value: v2(8982).reloadICYMITab(), done: false };
+                          const obj5 = { value: v2(8993).reloadICYMITab(), done: false };
                           return obj5;
                         }
                       } else if (1 === tmp4) {
@@ -181,7 +181,7 @@ function FeaturedServer(guild) {
                         } else {
                           v2 = 2;
                           dependencyMap = 1;
-                          const obj8 = { value: v2(8982).getGuildChannelScores(), done: false };
+                          const obj8 = { value: v2(8993).getGuildChannelScores(), done: false };
                           return obj8;
                         }
                       } else if (arg0 === 1) {
@@ -192,9 +192,9 @@ function FeaturedServer(guild) {
                         const obj9 = { value, done: true };
                         return obj9;
                       } else {
-                        const recommendedGuilds = v2(8982).getRecommendedGuilds();
+                        const recommendedGuilds = v2(8993).getRecommendedGuilds();
                         dependencyMap = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } catch (tmp14) {
                       dependencyMap = tmp;
@@ -203,19 +203,19 @@ function FeaturedServer(guild) {
                   }
                 }),
               );
-              let obj9 = closure_1(8982);
+              let obj9 = closure_1(8993);
               const obj14 = {};
               const merged = Object.assign(closure_128_0);
               dependencyMap = 2;
               c3 = 1;
-              const obj15 = { value: closure_1(6631).transitionToGuildSync(closure_129_0.id, obj14), done: false };
+              const obj15 = { value: closure_1(6634).transitionToGuildSync(closure_129_0.id, obj14), done: false };
               return obj15;
             } else {
               closure_129_1(false);
               const obj16 = { text: null };
               const intl = tmp2(1113).intl;
               obj16.text = intl.string(tmp2(1113).t.CG4Hks);
-              closure_1(5950).open("RecommeendedServersRow", obj16);
+              closure_1(5953).open("RecommeendedServersRow", obj16);
               c3 = 3;
               const obj19 = { value: undefined, done: true };
               return obj19;
@@ -230,7 +230,7 @@ function FeaturedServer(guild) {
           } else {
             closure_129_1(false);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp36) {
           c3 = tmp;
@@ -246,7 +246,7 @@ function FeaturedServer(guild) {
   const items2 = [closure_14(CutoutGuildBanner, { guild }), ,];
   let obj3 = { style: tmp.featuredServerInnerContainer, children: null };
   const items3 = [
-    closure_14(guild(5759).Text, {
+    closure_14(guild(5762).Text, {
       maxFontSizeMultiplier: 1,
       lineClamp: 1,
       style: tmp.featuredServerTitle,
@@ -254,7 +254,7 @@ function FeaturedServer(guild) {
       color: "mobile-text-heading-primary",
       children: guild.name,
     }),
-    closure_14(guild(5759).Text, {
+    closure_14(guild(5762).Text, {
       maxFontSizeMultiplier: 1,
       lineClamp: 3,
       variant: "body-xs/normal",
@@ -276,7 +276,7 @@ function FeaturedServer(guild) {
   }
   obj7.text = stringResult;
   obj7.onPress = callback;
-  obj6.children = closure_14(guild(5773).Button, obj7);
+  obj6.children = closure_14(guild(5776).Button, obj7);
   items2[2] = closure_14(View, obj6);
   obj2.children = items2;
   return closure_15(View, obj2);
@@ -315,7 +315,7 @@ const Constants = fn(1071);
 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = jsxProd);
-const createICYMIStyles = fn(18860);
+const createICYMIStyles = fn(18886);
 let closure_17 = createICYMIStyles.createICYMIStyles((marginHorizontal) => {
   const obj = {
     container: { marginVertical: nativeDefault.space.PX_24 },

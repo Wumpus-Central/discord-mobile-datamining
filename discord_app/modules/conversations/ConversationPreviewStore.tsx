@@ -23,8 +23,8 @@ function removeMissingConversations() {
   }
   return flag;
 }
-const obj = { max: fn(5804).MAX_PREVIEW_CONVERSATIONS };
-const navigation = new privDefault({ max: fn(5804).MAX_PREVIEW_CONVERSATIONS });
+const obj = { max: fn(5807).MAX_PREVIEW_CONVERSATIONS };
+const navigation = new privDefault({ max: fn(5807).MAX_PREVIEW_CONVERSATIONS });
 class ConversationPreviewStore extends tmp2 {}
 const prototype = ConversationPreviewStore.prototype;
 prototype["initialize"] = function initialize() {

@@ -10,7 +10,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5238);
+const createStyles = fn(5242);
 let obj2 = {
   title: { marginBottom: nativeDefault.space.PX_4, textAlign: "center" },
   footer: null,
@@ -73,7 +73,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
     startExpanded: true,
     header: closure_5(View, {
       style: tmp.titleImage,
-      children: closure_5(onClick(12161).ChatGDMUpsellImage, { resizeMode: "contain" }),
+      children: closure_5(onClick(12176).ChatGDMUpsellImage, { resizeMode: "contain" }),
     }),
     footer: null,
     children: null,
@@ -82,7 +82,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const items1 = [tmp.footer];
   const obj2 = {
     style: tmp.titleImage,
-    children: closure_5(onClick(12161).ChatGDMUpsellImage, { resizeMode: "contain" }),
+    children: closure_5(onClick(12176).ChatGDMUpsellImage, { resizeMode: "contain" }),
   };
   items1[1] = { padding: 16, paddingBottom: useSafeAreaInsetsDefault().bottom + 16 };
   obj3.style = items1;
@@ -90,7 +90,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const intl = onClick(1113).intl;
   obj5.text = intl.string(onClick(1113).t["3PatSz"]);
   obj5.onPress = callback;
-  const items2 = [closure_5(onClick(5773).Button, obj5)];
+  const items2 = [closure_5(onClick(5776).Button, obj5)];
   const obj6 = { style: tmp.button, children: null };
   const obj7 = { text: null, onPress: null, variant: "tertiary" };
   const intl2 = onClick(1113).intl;
@@ -98,7 +98,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   obj7.onPress = function handleCancel() {
     ActionSheetActionCreatorsDefault.hideActionSheet();
   };
-  obj6.children = closure_5(onClick(5773).Button, obj7);
+  obj6.children = closure_5(onClick(5776).Button, obj7);
   items2[1] = closure_5(View, obj6);
   obj3.children = items2;
   obj.footer = closure_6(View, obj3);
@@ -106,33 +106,33 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const obj9 = { style: tmp.title, variant: "heading-lg/semibold", accessibilityRole: "header", children: null };
   const intl3 = onClick(1113).intl;
   obj9.children = intl3.string(onClick(1113).t["bkqux/"]);
-  const items3 = [closure_5(onClick(5759).Text, obj9), ,];
+  const items3 = [closure_5(onClick(5762).Text, obj9), ,];
   const obj10 = { style: tmp.body, variant: "body-md/medium", color: "text-muted", children: null };
   const intl4 = onClick(1113).intl;
   obj10.children = intl4.string(onClick(1113).t.N6TdqN);
-  items3[1] = closure_5(onClick(5759).Text, obj10);
+  items3[1] = closure_5(onClick(5762).Text, obj10);
   const obj11 = { style: tmp.noticeContainer, children: null };
   const obj12 = { style: tmp.innerContainer, children: null };
   const obj4 = { padding: 16, paddingBottom: useSafeAreaInsetsDefault().bottom + 16 };
-  const items4 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(12164).TimerIcon, { size: "sm" }) })];
+  const items4 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(12179).TimerIcon, { size: "sm" }) })];
   const obj14 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: null };
   const intl5 = onClick(1113).intl;
   obj14.children = intl5.string(onClick(1113).t.Fq3DJb);
-  items4[1] = closure_5(onClick(5759).Text, obj14);
+  items4[1] = closure_5(onClick(5762).Text, obj14);
   obj12.children = items4;
   const items5 = [closure_6(View, obj12)];
   const obj15 = { style: tmp.secondInnerContainer, children: null };
-  const obj13 = { style: tmp.item, children: closure_5(onClick(12164).TimerIcon, { size: "sm" }) };
-  const items6 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(5964).LinkIcon, { size: "sm" }) })];
+  const obj13 = { style: tmp.item, children: closure_5(onClick(12179).TimerIcon, { size: "sm" }) };
+  const items6 = [closure_5(View, { style: tmp.item, children: closure_5(onClick(5967).LinkIcon, { size: "sm" }) })];
   const obj17 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: null };
   const intl6 = onClick(1113).intl;
   obj17.children = intl6.string(onClick(1113).t.XKbf2G);
-  items6[1] = closure_5(onClick(5759).Text, obj17);
+  items6[1] = closure_5(onClick(5762).Text, obj17);
   obj15.children = items6;
   items5[1] = closure_6(View, obj15);
   obj11.children = items5;
   items3[2] = closure_6(View, obj11);
   obj8.children = items3;
-  obj.children = closure_6(onClick(6990).BottomSheetScrollView, obj8);
-  return closure_5(onClick(7647).BottomSheet, obj);
+  obj.children = closure_6(onClick(6995).BottomSheetScrollView, obj8);
+  return closure_5(onClick(7652).BottomSheet, obj);
 }
