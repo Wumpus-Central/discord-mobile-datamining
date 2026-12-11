@@ -2,4 +2,4 @@
 
 // Module 16231
 
-export const f = Object.getOwnPropertySymbols;
+export default (arg0) => null == arg0;

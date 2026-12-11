@@ -1,70 +1,7 @@
 // === Module 8094: ? ===
 
 // Module 8094
-import _possibleConstructorReturnDefault from "_possibleConstructorReturn" /* 93 */;
-import _modDef8086 from "module_8086" /* 8086 */;
-import _modDef8095 from "module_8095" /* 8095 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
-import noop from "module_19" /* 19 */;
+import registerAsset from "module_1119" /* 1119 */;
 
-const ClipPath = fn;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
-  }
-}
-_possibleConstructorReturnDefault;
-const jsx = fn(21).jsx;
-class ClipPath {
-  constructor() {
-    self = this;
-    tmp = closure_3(this, ClipPath);
-    tmp2 = hasOwnProperty;
-    obj = hasOwnProperty(ClipPath);
-    tmp3 = closure_4;
-    if (metroImportDefault()) {
-      tmp7 = globalThis;
-      _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
-  }
-}
-_inherits(ClipPath, _modDef8086);
-const entry = {
-  key: "render",
-  value: function render() {
-    const props = this.props;
-    const obj = { ref: this.refMethod };
-    const merged = Object.assign(ClipPath(8077).extract(this, props));
-    obj.children = props.children;
-    return <tmp ref={this.refMethod} />;
-  }
-};
-const items = [entry];
-const importDefaultResultResult = _createClass(ClipPath, items);
-importDefaultResultResult.displayName = "ClipPath";
 
-export default importDefaultResultResult;
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "ef2e4520c6c90d142994f338601f4002", name: "WarningIcon", type: "png" });

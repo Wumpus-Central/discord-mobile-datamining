@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9xdWVzdHMvbmF0aXZl", scales: [1], hash: "89c218027e084754a3c8f3b57fea0f40", name: "bg.messages.89c218027e084754a3c8f3b57fea0f40.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/hexagon_campaign", scales: [1], hash: "71eff31f5df6636938ac6b1adac4cde9", name: "HexagonCampaign.compiled.messages", type: "jsona" });

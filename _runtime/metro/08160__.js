@@ -1,15 +1,14 @@
 // === Module 8160: ? ===
 
 // Module 8160
-import _modDef8086 from "module_8086" /* 8086 */;
+import _modDef8139 from "module_8139" /* 8139 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import c3 from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
-import noop from "module_19" /* 19 */;
 
-const Symbol = importDefault;
+const FeImage = arg1;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -29,15 +28,14 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-const jsx = fn(21).jsx;
-class Symbol {
+class FeImage {
   constructor() {
     self = this;
-    tmp = c2(this, Symbol);
+    tmp = c2(this, FeImage);
     tmp2 = closure_4;
-    obj = closure_4(Symbol);
+    obj = closure_4(FeImage);
     tmp3 = closure_3;
-    if (closure_6()) {
+    if (hasOwnProperty()) {
       tmp7 = globalThis;
       _Reflect = Reflect;
       tmp8 = arguments;
@@ -50,29 +48,18 @@ class Symbol {
     return tmp3(self, constructResult);
   }
 }
-_inherits(Symbol, _modDef8086);
+_inherits(FeImage, _modDef8139);
 const entry = {
   key: "render",
   value: function render() {
-    const self = this;
-    const props = this.props;
-    const obj2 = {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      }
-    };
-    const merged = Object.assign({ name: props.id });
-    const merged1 = Object.assign(Symbol(8075)(props));
-    obj2.children = props.children;
-    return jsx(Symbol(8161), {
-      ref(arg0) {
-        return self.refMethod(arg0);
-      }
-    });
+    const result = FeImage(8114).warnUnimplementedFilter();
+    return null;
   }
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(Symbol, items);
-importDefaultResultResult.displayName = "Symbol";
+const importDefaultResultResult = _createClass(FeImage, items);
+importDefaultResultResult.displayName = "FeImage";
+const merged = Object.assign(importDefaultResultResult.defaultPrimitiveProps);
+importDefaultResultResult.defaultProps = {};
 
 export default importDefaultResultResult;

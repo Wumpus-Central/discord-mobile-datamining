@@ -1,7 +1,134 @@
 // === Module 15045: ? ===
 
 // Module 15045
-import registerAsset from "module_1119" /* 1119 */;
+import _mod15046 from "module_15046" /* 15046 */;
 
+const require = globalThis.__r;
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "89d237fdf862200d99fb24cb491e0f2f", name: "MicrophoneWarningIcon", type: "png" });
+const self = this;
+let self2 = this;
+if (this) {
+  self2 = self.__createBinding;
+}
+if (self2) {
+  let __setModuleDefault = self;
+  if (self) {
+    __setModuleDefault = self.__setModuleDefault;
+  }
+  if (__setModuleDefault) {
+    let fn = self;
+    if (self) {
+      fn = self.__importStar;
+    }
+    if (!fn) {
+      fn = (__esModule) => {
+        if (__esModule) {
+          if (__esModule.__esModule) {
+            return __esModule;
+          }
+        }
+        const obj = {};
+        if (null != __esModule) {
+          for (const key10009 in arg0) {
+            let tmp9 = "default" !== key10009;
+            if (!tmp9) {
+              if (!tmp9) {
+                continue;
+              } else {
+                let tmp6 = self2(obj, arg0, key10009);
+                continue;
+              }
+              continue;
+            } else {
+              let _Object = Object;
+              hasOwnProperty = Object.prototype.hasOwnProperty;
+              let call = hasOwnProperty.call;
+              if (typeof call === "unknown") {
+                let hasOwnPropertyResult = hasOwnProperty(key10009);
+              } else {
+                hasOwnPropertyResult = call(arg0, key10009);
+              }
+            }
+          }
+        }
+        __setModuleDefault(obj, __esModule);
+        return obj;
+      };
+    }
+    const _Object3 = Object;
+    exports.parse = undefined;
+    exports.parseAsync = undefined;
+    exports.safeParse = undefined;
+    exports.safeParseAsync = undefined;
+    exports.validate = undefined;
+    exports.validateAsync = undefined;
+    exports.encode = undefined;
+    exports.decode = undefined;
+    exports.encodeAsync = undefined;
+    exports.decodeAsync = undefined;
+    exports.safeEncode = undefined;
+    exports.safeDecode = undefined;
+    exports.safeEncodeAsync = undefined;
+    exports.safeDecodeAsync = undefined;
+    const fnResult = fn(require("module_15024"));
+    exports.parse = fnResult._parse(_mod15046.ZodRealError);
+    exports.parseAsync = fnResult._parseAsync(_mod15046.ZodRealError);
+    exports.safeParse = fnResult._safeParse(_mod15046.ZodRealError);
+    exports.safeParseAsync = fnResult._safeParseAsync(_mod15046.ZodRealError);
+    const _Object4 = Object;
+    let obj = {
+      enumerable: true,
+      get() {
+            return require("module_15024").validate;
+          }
+    };
+    Object.defineProperty(exports, "validate", obj);
+    const _Object5 = Object;
+    const obj2 = {
+      enumerable: true,
+      get() {
+            return require("module_15024").validateAsync;
+          }
+    };
+    Object.defineProperty(exports, "validateAsync", obj2);
+    exports.encode = fnResult._encode(_mod15046.ZodRealError);
+    exports.decode = fnResult._decode(_mod15046.ZodRealError);
+    exports.encodeAsync = fnResult._encodeAsync(_mod15046.ZodRealError);
+    exports.decodeAsync = fnResult._decodeAsync(_mod15046.ZodRealError);
+    exports.safeEncode = fnResult._safeEncode(_mod15046.ZodRealError);
+    exports.safeDecode = fnResult._safeDecode(_mod15046.ZodRealError);
+    exports.safeEncodeAsync = fnResult._safeEncodeAsync(_mod15046.ZodRealError);
+    exports.safeDecodeAsync = fnResult._safeDecodeAsync(_mod15046.ZodRealError);
+    (() => {
+      let tmp = exports;
+      const ownPropertyNames = Object.getOwnPropertyNames(exports);
+      let num = 0;
+      if (0 < ownPropertyNames.length) {
+        const _Object = Object;
+        const ownPropertyDescriptor = Object.getOwnPropertyDescriptor(exports, ownPropertyNames[num]);
+        if (ownPropertyDescriptor) {
+          if (ownPropertyDescriptor.get) {
+            if (ownPropertyDescriptor.configurable) {
+              try {
+                value = ownPropertyDescriptor.get();
+                if (undefined !== value) {
+                  const _Object2 = Object;
+                  const obj = { value, writable: false, enumerable: ownPropertyDescriptor.enumerable, configurable: false };
+                  Object.defineProperty(exports, ownPropertyNames[num], obj);
+                }
+              } catch (err) {
+              }
+            }
+          }
+        }
+        num = num + 1;
+        tmp = exports;
+      }
+      const frozen = Object.freeze(tmp);
+    })();
+  } else {
+    let _Object2 = Object;
+  }
+} else {
+  let _Object = Object;
+}

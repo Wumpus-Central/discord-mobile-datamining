@@ -1,20 +1,15 @@
 // === Module 5697: ? ===
 
 // Module 5697
-import _modDef5698 from "module_5698" /* 5698 */;
-import noop from "module_19" /* 19 */;
+import _mod17 from "module_17" /* 17 */;
+import _mod26 from "module_26" /* 26 */;
+import weakSet from "weakSet" /* 106 */;
+import module_65 from "module_65" /* 65 */;
 
-const StyleSheet = fn(17).StyleSheet;
-const jsx = fn(21).jsx;
-const styles = StyleSheet.create({ flex: { flex: 1 } });
+const codegenNativeComponent = _mod17.codegenNativeComponent;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSTabsHostAndroid", directEventTypes: { topTabSelected: { registrationName: "onTabSelected" }, topTabSelectionRejected: { registrationName: "onTabSelectionRejected" }, topTabSelectionPrevented: { registrationName: "onTabSelectionPrevented" } }, validAttributes: null };
+const merged = Object.assign(weakSet.ConditionallyIgnoredEventHandlers({ onTabSelected: true, onTabSelectionRejected: true, onTabSelectionPrevented: true }));
+__INTERNAL_VIEW_CONFIG.validAttributes = { navStateRequest: true, rejectStaleNavStateUpdates: true, tabBarHidden: true, nativeContainerBackgroundColor: _mod26.colorAttribute, colorScheme: true, tabBarRespectsIMEInsets: true };
 
-export function SafeAreaView(style) {
-  const obj = {};
-  const merged = Object.assign(style);
-  items = [styles.flex, style.style];
-  obj.style = items;
-  const rect = { top: false, bottom: false, left: false, right: false };
-  const merged1 = Object.assign(style.edges);
-  obj.edges = rect;
-  return jsx(_modDef5698, {});
-}
+export default module_65.get("RNSTabsHostAndroid", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

@@ -1,34 +1,26 @@
 // === Module 7073: ? ===
 
 // Module 7073
-import reanimatedWrapper from "reanimatedWrapper" /* 7028 */;
-import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7055 */;
-import _mod7074 from "module_7074" /* 7074 */;
-import useReanimatedEventHandler from "useReanimatedEventHandler" /* 7076 */;
+import noop from "module_19" /* 19 */;
 
-require = arg1;
-const dependencyMap = arg6;
-let closure_2 = {};
-
-export function useGestureCallbacks(arg0, disableReanimated) {
-  const memoizedGestureCallbacks = resolveInternalConfigProps.useMemoizedGestureCallbacks(disableReanimated);
-  let reanimatedEventHandler;
-  if (!disableReanimated.disableReanimated) {
-    let tmp6 = memoizedGestureCallbacks;
-    if (true === disableReanimated.runOnJS) {
-      tmp6 = closure_2;
-    }
-    const Reanimated = reanimatedWrapper.Reanimated;
-    let handler;
-    if (Reanimated != null) {
-      handler = Reanimated.useHandler(tmp6);
-    }
-    const tmpResult = useReanimatedEventHandler;
-    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(arg0, tmp6, handler, disableReanimated.changeEventCalculator, disableReanimated.fillInDefaultValues);
-  }
-  let animatedEventHandler;
-  if (disableReanimated.dispatchesAnimatedEvents) {
-    animatedEventHandler = disableReanimated.onUpdate;
-  }
-  return { jsEventHandler: _mod7074.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated), reanimatedEventHandler, animatedEventHandler };
+let tmp3 = typeof window === "undefined";
+if (typeof window !== "undefined") {
+  const _window2 = window;
+  tmp3 = undefined === window.document;
 }
+if (!tmp3) {
+  const _window = window;
+  tmp3 = undefined === window.document.createElement;
+}
+let tmp4 = typeof navigator !== "undefined";
+if (typeof navigator !== "undefined") {
+  const _navigator = navigator;
+  tmp4 = "ReactNative" === navigator.product;
+}
+if (tmp3) {
+  if (!tmp4) {
+    let useLayoutEffect = noop.useEffect;
+  }
+  exports.useIsomorphicLayoutEffect = useLayoutEffect;
+}
+useLayoutEffect = noop.useLayoutEffect;

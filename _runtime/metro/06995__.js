@@ -1,96 +1,39 @@
 // === Module 6995: ? ===
 
 // Module 6995
-import GestureDetectorType from "GestureDetectorType" /* 6996 */;
-import NativeDetector2 from "NativeDetector" /* 7042 */;
-import VirtualDetector from "VirtualDetector" /* 7067 */;
-import transformTapProps from "transformTapProps" /* 7070 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import noop from "module_19" /* 19 */;
+import _mod6996 from "module_6996" /* 6996 */;
+import _mod6998 from "module_6998" /* 6998 */;
+import _mod7000 from "module_7000" /* 7000 */;
+import _mod7005 from "module_7005" /* 7005 */;
+import _mod7006 from "module_7006" /* 7006 */;
+import _mod7015 from "module_7015" /* 7015 */;
+import useScrollHandler from "useScrollHandler" /* 7016 */;
+import useGestureHandler from "useGestureHandler" /* 7170 */;
+import useGestureEventsHandlersDefault from "useGestureEventsHandlersDefault" /* 7171 */;
+import _mod7174 from "module_7174" /* 7174 */;
+import useKeyboard from "useKeyboard" /* 7175 */;
+import _mod7176 from "module_7176" /* 7176 */;
+import _mod7177 from "module_7177" /* 7177 */;
+import useAnimatedSnapPoints from "useAnimatedSnapPoints" /* 7178 */;
+import _mod7179 from "module_7179" /* 7179 */;
+import _mod7180 from "module_7180" /* 7180 */;
+import useBottomSheetContentContainerStyle from "useBottomSheetContentContainerStyle" /* 7181 */;
 
-const require = globalThis.__r;
 
-require = fn;
-let closure_2 = ["ref", "onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER"];
-const useEffect = fn(19).useEffect;
-const jsx = fn(21).jsx;
-
-export default function createNativeWrapper(displayName, arg1) {
-  _require = displayName;
-  let obj = arg1;
-  if (arg1 === undefined) {
-    obj = {};
-  }
-  let Native = Intercepting;
-  if (Intercepting === undefined) {
-    Native = require("GestureDetectorType").GestureDetectorType.Native;
-  }
-  let str;
-  if (displayName != null) {
-    str = displayName.displayName;
-  }
-  if (!str) {
-    let name;
-    if (displayName != null) {
-      const render = displayName.render;
-      if (render != null) {
-        name = render.name;
-      }
-    }
-    str = name;
-  }
-  if (!str) {
-    let tmp4 = typeof displayName === "string";
-    if (typeof displayName === "string") {
-      tmp4 = displayName;
-    }
-    str = tmp4;
-  }
-  if (!str) {
-    str = "ComponentWrapper";
-  }
-  class ComponentWrapper {
-    constructor(arg0) {
-      closure_0 = displayName;
-      onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER = displayName.onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER;
-      closure_1 = onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER;
-      keys = Object.keys(closure_3(displayName, closure_2));
-      obj = { gestureHandlerProps: null, childProps: null };
-      obj1 = {};
-      merged = Object.assign(closure_1);
-      obj.gestureHandlerProps = obj1;
-      obj.childProps = { enabled: displayName.enabled, hitSlop: displayName.hitSlop, testID: displayName.testID };
-      reduced = keys.reduce(/* F127431 */ function() { ... }, obj);
-      ({ gestureHandlerProps, childProps } = reduced);
-      if (undefined === gestureHandlerProps.disableReanimated) {
-        flag = true;
-        gestureHandlerProps.disableReanimated = true;
-      }
-      tmp3 = closure_0;
-      tmp4 = closure_1;
-      obj3 = closure_0(closure_1[5]);
-      nativeGesture = obj3.useNativeGesture(gestureHandlerProps);
-      closure_2 = nativeGesture;
-      items = [, ];
-      items[0] = nativeGesture;
-      items[1] = onGestureUpdate_CAN_CAUSE_INFINITE_RERENDER;
-      tmp6 = useEffect(/* F127432 */ function() { ... }, items);
-      tmp7 = Native;
-      if (Native === closure_0(closure_1[3]).GestureDetectorType.Intercepting) {
-        NativeDetector = tmp3(tmp4[3]).InterceptingGestureDetector;
-      } else if (tmp7 === tmp3(tmp4[3]).GestureDetectorType.Virtual) {
-        NativeDetector = tmp3(tmp4[6]).VirtualDetector;
-      } else {
-        NativeDetector = tmp3(tmp4[7]).NativeDetector;
-      }
-      obj6 = { gesture: nativeGesture, children: null };
-      obj7 = {};
-      merged1 = Object.assign(childProps);
-      obj7.ref = displayName.ref;
-      obj6.children = jsx(closure_0, obj7);
-      return jsx(NativeDetector, obj6);
-    }
-  }
-  ComponentWrapper.displayName = str;
-  return ComponentWrapper;
-};
+export const useBottomSheet = _mod6996.useBottomSheet;
+export const useBottomSheetInternal = _mod6998.useBottomSheetInternal;
+export const useBottomSheetModal = _mod7000.useBottomSheetModal;
+export const useBottomSheetModalInternal = _mod7005.useBottomSheetModalInternal;
+export const useScrollable = _mod7006.useScrollable;
+export const useScrollableSetter = _mod7015.useScrollableSetter;
+export const useScrollHandler = useScrollHandler.useScrollHandler;
+export const useGestureHandler = useGestureHandler.useGestureHandler;
+export const useGestureEventsHandlersDefault = useGestureEventsHandlersDefault.useGestureEventsHandlersDefault;
+export const useBottomSheetGestureHandlers = _mod7174.useBottomSheetGestureHandlers;
+export const useKeyboard = useKeyboard.useKeyboard;
+export const useStableCallback = _mod7176.useStableCallback;
+export const usePropsValidator = _mod7177.usePropsValidator;
+export const useAnimatedSnapPoints = useAnimatedSnapPoints.useAnimatedSnapPoints;
+export const useReactiveSharedValue = _mod7179.useReactiveSharedValue;
+export const useBoundingClientRect = _mod7180.useBoundingClientRect;
+export const useBottomSheetContentContainerStyle = useBottomSheetContentContainerStyle.useBottomSheetContentContainerStyle;

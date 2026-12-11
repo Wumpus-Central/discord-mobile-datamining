@@ -1,44 +1,14 @@
 // === Module 7242: ? ===
 
 // Module 7242
-import _slicedToArray from "module_7197" /* 7197 */;
+import _mod7243 from "module_7243" /* 7243 */;
 
-const noop = fn(19);
-({ useCallback: c2, useEffect: c3, useState: closure_4 } = noop);
 
-export function useUnmountAwareTimeout() {
-  const first = _slicedToArray(closure_4(() => new Set()), 1)[0];
-  items = [first];
-  closure_3(() => () => {
-    const item = set.forEach((item) => closure_1_0.clearTimeout(item));
-    set.clear();
-  }, items);
-  const obj = { setTimeout: null };
-  const items1 = [first];
-  obj.setTimeout = closure_2((arg0, arg1) => {
-    const timerId = first.setTimeout(() => {
-      first.delete(timerId);
-      closure_0();
-    }, arg1);
-    arg0.add(timerId);
-  }, items1);
-  return obj;
-}
-export function useUnmountAwareAnimationFrame() {
-  const first = _slicedToArray(closure_4(() => new Set()), 1)[0];
-  items = [first];
-  closure_3(() => () => {
-    const item = set.forEach((item) => cancelAnimationFrame(item));
-    set.clear();
-  }, items);
-  const obj = { requestAnimationFrame: null };
-  const items1 = [first];
-  obj.requestAnimationFrame = closure_2((arg0) => {
-    const animationFrame = first.requestAnimationFrame((arg0) => {
-      first.delete(animationFrame);
-      closure_0(arg0);
-    });
-    arg0.add(animationFrame);
-  }, items1);
-  return obj;
-}
+export default function toPropertyKey(arg0) {
+  const tmp = _mod7243(arg0, "string");
+  let text = tmp;
+  if ("symbol" != obj.default(tmp)) {
+    text = `${tmp}`;
+  }
+  return text;
+};

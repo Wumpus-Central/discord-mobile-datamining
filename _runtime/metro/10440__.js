@@ -1,15 +1,7 @@
 // === Module 10440: ? ===
 
 // Module 10440
-import _mod19 from "module_19" /* 19 */;
+import registerAsset from "module_1119" /* 1119 */;
 
-const useRef = _mod19.useRef;
-let closure_1 = {};
 
-export default function useLazyValue(fn) {
-  const tmp = useRef(closure_1);
-  if (tmp.current === closure_1) {
-    tmp.current = fn();
-  }
-  return tmp.current;
-};
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/LottieIcon/native/generated/lotties", scales: [1], hash: "3712e3aa74966ab918e86302cf0f502f", name: "SpendEarnOrbs", type: "lottie" });

@@ -1,13 +1,18 @@
 // === Module 7275: ? ===
 
 // Module 7275
-import _mod17 from "module_17" /* 17 */;
+import noop from "module_19" /* 19 */;
 
-const StyleSheet = _mod17.StyleSheet;
-const obj = { backdrop: null };
-const obj2 = {};
-const merged = Object.assign(StyleSheet.absoluteFillObject);
-obj2.backgroundColor = "black";
-obj.backdrop = obj2;
+({ useRef: closure_0, useLayoutEffect: closure_1 } = noop);
 
-export const styles = StyleSheet.create(obj);
+export () => {
+  const tmp = React(false);
+  closure_0 = tmp;
+  duration(() => {
+    closure_0.current = false;
+    return () => {
+      closure_1_0.current = true;
+    };
+  }, []);
+  return tmp;
+}

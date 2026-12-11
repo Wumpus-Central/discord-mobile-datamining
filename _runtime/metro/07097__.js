@@ -1,13 +1,11 @@
 // === Module 7097: ? ===
 
 // Module 7097
-const require = globalThis.__r;
+import noop from "module_19" /* 19 */;
 
-for (const key10013 in require("module_7098")) {
-  arg5[key10013] = require("module_7098")[key10013];
-  continue;
-}
-for (const key10017 in require("transformTapProps")) {
-  arg5[key10017] = require("transformTapProps")[key10017];
-  continue;
+({ useEffect, useRef } = noop);
+new Map();
+
+export function useDetectorAttachmentGuard(tmp8Result5) {
+
 }

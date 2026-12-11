@@ -1,7 +1,25 @@
 // === Module 13034: ? ===
 
 // Module 13034
-import registerAsset from "module_1119" /* 1119 */;
 
+export default (promise, arg1) => {
+  let fn = arg1;
+  if (!arg1) {
+    fn = () => {
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/empties", width: 128, height: 128, scales: [2, 3], hash: "9ff456ebf382686451302de41b55fa97", name: "app_dock_no_permissions_dark", type: "png" });
+    };
+  }
+  return promise.then((result) => {
+    closure_0 = result;
+    return new Promise((fn) => {
+      fn(closure_0());
+    }).then(() => closure_0);
+  }, (arg0) => {
+    closure_0 = arg0;
+    return new Promise((fn) => {
+      fn(closure_0());
+    }).then(() => {
+      throw closure_0;
+    });
+  });
+};

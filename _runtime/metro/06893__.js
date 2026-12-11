@@ -1,18 +1,18 @@
 // === Module 6893: ? ===
 
 // Module 6893
-import HeaderHeightContext from "HeaderHeightContext" /* 6892 */;
+import Link from "Link" /* 1507 */;
 import noop from "module_19" /* 19 */;
 
-require = arg1;
+require = fn;
+const Animated = fn(17).Animated;
+const jsx = fn(21).jsx;
 
-export function useHeaderHeight() {
-  const context = noop.useContext(HeaderHeightContext.HeaderHeightContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find the header height. Are you inside a screen in a navigator with a header?");
-    throw error;
-  } else {
-    return context;
-  }
+export function Background(style) {
+  const merged = Object.assign(style, Object.assign({ style: 0 }));
+  const obj2 = {};
+  const merged1 = Object.assign(merged);
+  items = [{ flex: 1, backgroundColor: Link.useTheme().colors.background }, style.style];
+  obj2.style = items;
+  return <Animated.View />;
 }

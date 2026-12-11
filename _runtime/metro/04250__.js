@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zcGF0aWFsX2F1ZGlv", scales: [1], hash: "e68323b7e373dab6b83b6412755c85e2", name: "bg.messages.e68323b7e373dab6b83b6412755c85e2.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/slayer_storefront/intl", scales: [1], hash: "3d7bd209c9c93cf8739cd11bc4bf5ab3", name: "SlayerStorefront.compiled.messages", type: "jsona" });

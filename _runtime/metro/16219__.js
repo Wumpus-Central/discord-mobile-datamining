@@ -1,20 +1,80 @@
 // === Module 16219: ? ===
 
 // Module 16219
-import _mod16185 from "module_16185" /* 16185 */;
-import _mod16206 from "module_16206" /* 16206 */;
-import f2 from "f" /* 16220 */;
-import _mod16230 from "module_16230" /* 16230 */;
-import _mod16231 from "module_16231" /* 16231 */;
+import _mod16220 from "module_16220" /* 16220 */;
+import _mod16221 from "module_16221" /* 16221 */;
+import _mod16222 from "module_16222" /* 16222 */;
+import _mod16259 from "module_16259" /* 16259 */;
+import _mod16260 from "module_16260" /* 16260 */;
+import _mod16276 from "module_16276" /* 16276 */;
+import _mod16277 from "module_16277" /* 16277 */;
 
-let closure_2 = _mod16185([].concat);
 
-export default _mod16206("Reflect", "ownKeys") || (function ownKeys(arg0) {
-  const fResult = f2.f(_mod16230(arg0));
-  const f = _mod16231.f;
-  let tmp2 = fResult;
-  if (f) {
-    tmp2 = closure_2(fResult, f(arg0));
+export default (dontCallGetSet, obj) => {
+  ({ target, global: _global, stat } = dontCallGetSet);
+  const tmp3 = _mod16220;
+  if (_global) {
+    let prototype = tmp3;
+  } else {
+    let tmp4 = tmp3[target];
+    if (stat) {
+      if (!tmp4) {
+        tmp4 = _mod16221(target, {});
+      }
+      prototype = tmp4;
+    } else {
+      prototype = tmp4;
+      if (tmp4) {
+        prototype = _mod16220[target].prototype;
+      }
+    }
   }
-  return tmp2;
-});
+  if (prototype) {
+    for (const key10024 in arg1) {
+      let tmp21 = arg1[key10024];
+      if (arg0.dontCallGetSet) {
+        obj = _mod16222;
+        let iter = obj.f(prototype, key10024);
+        value = iter;
+        if (iter) {
+          value = iter.value;
+        }
+        let tmp7 = value;
+      } else {
+        tmp7 = prototype[key10024];
+      }
+      let sum = key10024;
+      let tmp12 = _mod16259;
+      if (!_global) {
+        let str4 = "#";
+        if (stat) {
+          str4 = ".";
+        }
+        sum = target + str4 + key10024;
+      }
+      if (!tmp12(sum, arg0.forced)) {
+        if (undefined !== tmp7) {
+          if (typeof tmp21 === typeof tmp7) {
+            continue;
+          } else {
+            let tmp22 = _mod16260(tmp21, tmp7);
+          }
+        }
+        continue;
+      }
+      let sham = arg0.sham;
+      if (!sham) {
+        let sham2 = tmp7;
+        if (tmp7) {
+          sham2 = tmp7.sham;
+        }
+        sham = sham2;
+      }
+      if (sham) {
+        let tmp14 = _mod16276(tmp21, "sham", true);
+      }
+      let tmp19 = _mod16277(prototype, key10024, tmp21, arg0);
+      continue;
+    }
+  }
+};

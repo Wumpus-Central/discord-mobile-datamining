@@ -1,73 +1,20 @@
 // === Module 7108: ? ===
 
 // Module 7108
-import nativeViewGestureHandlerProps from "nativeViewGestureHandlerProps" /* 7027 */;
-import "module_19";
+import _mod19 from "module_19" /* 19 */;
 
-require = fn;
-const noop = fn(19);
-({ useImperativeHandle: c2, useRef: c3 } = noop);
-const jsx = fn(21).jsx;
-let items = [...fn(7027).nativeViewProps, "onGestureHandlerEvent", "onGestureHandlerStateChange"];
+let useMemo = _mod19.useMemo;
 
-export default function createNativeWrapper(displayName, arg1) {
-  _require = displayName;
-  if (arg1 === undefined) {
-    let obj = {};
-  }
-  let str;
-  if (displayName != null) {
-    str = displayName.displayName;
-  }
-  if (!str) {
-    let name;
-    if (displayName != null) {
-      const render = displayName.render;
-      if (render != null) {
-        name = render.name;
-      }
-    }
-    str = name;
-  }
-  if (!str) {
-    let tmp2 = typeof displayName === "string";
-    if (typeof displayName === "string") {
-      tmp2 = displayName;
-    }
-    str = tmp2;
-  }
-  if (!str) {
-    str = "ComponentWrapper";
-  }
-  class ComponentWrapper {
-    constructor(arg0) {
-      closure_0 = displayName;
-      keys = Object.keys(displayName);
-      obj = { gestureHandlerProps: null, childProps: null };
-      obj1 = {};
-      merged = Object.assign(closure_1);
-      obj.gestureHandlerProps = obj1;
-      obj.childProps = { enabled: displayName.enabled, hitSlop: displayName.hitSlop, testID: displayName.testID };
-      reduced = keys.reduce(/* F127513 */ function() { ... }, obj);
-      ({ gestureHandlerProps, childProps } = reduced);
-      tmp3 = useRef(null);
-      closure_1 = tmp3;
-      tmp4 = useRef(null);
-      closure_2 = tmp4;
-      items = [, ];
-      items[0] = tmp3;
-      items[1] = tmp4;
-      tmp5 = useImperativeHandle(displayName.ref, /* F127514 */ function() { ... }, items);
-      obj5 = {};
-      merged1 = Object.assign(gestureHandlerProps);
-      obj5.ref = tmp4;
-      obj6 = {};
-      merged2 = Object.assign(childProps);
-      obj6.ref = tmp3;
-      obj5.children = jsx(closure_0, obj6);
-      return jsx(closure_0(closure_1[2]).NativeViewGestureHandler, obj5);
-    }
-  }
-  ComponentWrapper.displayName = str;
-  return ComponentWrapper;
-};
+export function useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated) {
+  closure_0 = arg0;
+  closure_1 = memoizedGestureCallbacks;
+  useMemo = disableReanimated;
+  const tmp = useMemo(() => ({ lastUpdateEvent: "useCallback" }), []);
+  closure_3 = tmp;
+  items = [arg0, memoizedGestureCallbacks, , , , ];
+  ({ changeEventCalculator: arr[2], dispatchesAnimatedEvents: arr[3], fillInDefaultValues: arr[4] } = disableReanimated);
+  items[5] = tmp;
+  return useMemo(() => (arg0) => {
+    closure_0(closure_1[1]).eventHandler(closure_1_0, arg0, memoizedGestureCallbacks, disableReanimated.changeEventCalculator, closure_1_3, disableReanimated.dispatchesAnimatedEvents, disableReanimated.fillInDefaultValues);
+  }, items);
+}

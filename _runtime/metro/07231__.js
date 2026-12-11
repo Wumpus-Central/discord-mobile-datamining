@@ -1,19 +1,12 @@
 // === Module 7231: ? ===
 
 // Module 7231
-function _setPrototypeOf(arg0, arg1) {
-  if (Object.setPrototypeOf) {
-    const _Object = Object;
-    exports = setPrototypeOf.bind();
-  } else {
-    exports = (arg0, arg1) => {
-      arg0.__proto__ = arg1;
-      return arg0;
-    };
-  }
-  module.exports = exports;
-  return exports(arg0, arg1);
-}
-let exports = _setPrototypeOf;
+import _mod7232 from "module_7232" /* 7232 */;
+import _mod7233 from "module_7233" /* 7233 */;
+import _mod7234 from "module_7234" /* 7234 */;
+import _mod7236 from "module_7236" /* 7236 */;
 
-export default _setPrototypeOf;
+
+export default function _slicedToArray(arg0, arg1) {
+  return _mod7232(arg0) || _mod7233(arg0, arg1) || _mod7234(arg0, arg1) || _mod7236();
+};

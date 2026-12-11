@@ -1,27 +1,25 @@
 // === Module 7071: ? ===
 
 // Module 7071
-import ComposedGestureName from "ComposedGestureName" /* 7046 */;
-import resolveInternalConfigProps from "resolveInternalConfigProps" /* 7055 */;
-import _mod7072 from "module_7072" /* 7072 */;
+import _mod19 from "module_19" /* 19 */;
+import _modDef7054 from "module_7054" /* 7054 */;
+import _mod7066 from "module_7066" /* 7066 */;
 
-require = arg1;
-const dependencyMap = arg6;
-function transformTapProps(shouldCancelWhenOutside) {
-  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
-    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
-  }
-  return shouldCancelWhenOutside;
-}
-const items = [["maxDistance", "maxDist"], ["maxDuration", "maxDurationMs"], ["maxDelay", "maxDelayMs"]];
-const map = new Map(items);
-let closure_4 = {};
+_mod19.useCallback;
 
-export function useTapGesture() {
-  let tmp = tmp82Result;
-  if (tmp82Result === undefined) {
-    tmp = closure_4;
-  }
-  const clonedAndRemappedConfig = resolveInternalConfigProps.useClonedAndRemappedConfig(tmp, map, transformTapProps);
-  return _mod7072.useGesture(ComposedGestureName.SingleGestureName.Tap, clonedAndRemappedConfig);
+export function useViewRefHandler(current, detectorUpdater) {
+  const previousViewTag = current;
+  items = [current, detectorUpdater];
+  return useCallback((viewRef) => {
+    if (null !== viewRef) {
+      previousViewTag.viewRef = viewRef;
+      if (-1 === previousViewTag.previousViewTag) {
+        const tmp4 = _modDef7054;
+        previousViewTag.previousViewTag = tmp4(_mod7066.resolveHostInstance(previousViewTag.viewRef));
+      }
+      if (!previousViewTag.firstRender) {
+        detectorUpdater(true);
+      }
+    }
+  }, items);
 }

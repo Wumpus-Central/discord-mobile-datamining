@@ -1,21 +1,25 @@
 // === Module 7264: ? ===
 
 // Module 7264
-import _mod19 from "module_19" /* 19 */;
-import _mod7216 from "module_7216" /* 7216 */;
+import _mod7265 from "module_7265" /* 7265 */;
 
-_mod19.useCallback;
 
-export () => {
-  const recyclerViewContext = _mod7216.useRecyclerViewContext();
-  const obj2 = { getMappingKey: null };
-  items = [recyclerViewContext];
-  obj2.getMappingKey = useCallback((arg0, arg1) => {
-    let tmp = arg0;
-    if (recyclerViewContext) {
-      tmp = arg1;
+export default function _inherits(value, fn) {
+  if (typeof fn !== "function") {
+    if (null !== fn) {
+      const _TypeError = TypeError;
+      const typeError = new TypeError("Super expression must either be null or a function");
+      throw typeError;
     }
-    return tmp;
-  }, items);
-  return obj2;
-}
+  }
+  let prototype = fn;
+  if (fn) {
+    prototype = fn.prototype;
+  }
+  value.prototype = Object.create(prototype, { constructor: { value, writable: true, configurable: true } });
+  Object.defineProperty(value, "prototype", { writable: false });
+  if (fn) {
+    _mod7265(value, fn);
+  }
+  const obj = { constructor: { value, writable: true, configurable: true } };
+};

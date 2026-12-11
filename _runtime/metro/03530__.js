@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/call_transfer", scales: [1], hash: "c3634fdeaff0f7990a4899e797210900", name: "CallTransfer.compiled.messages", type: "jsona" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy92b2ljZV9wYW5lbC9uYXRpdmUvZG9jaw==", scales: [1], hash: "93f152602b66db4604f4be612ef155b8", name: "zh-CN.messages.93f152602b66db4604f4be612ef155b8.compiled.messages", type: "jsona" });
