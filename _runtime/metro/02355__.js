@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/qualtrics",
+  httpServerLocation: "/assets/modules/global_discovery/games",
   scales: [1],
-  hash: "e7bc4c51da074c2c6c91e9f2ab2d0e6c",
-  name: "CUJSurveyCard.compiled.messages",
+  hash: "7372a35f5e976247374edf657becc489",
+  name: "GlobalDiscoveryGames.compiled.messages",
   type: "jsona",
 });

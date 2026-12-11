@@ -1,12 +1,38 @@
 // _runtime/metro/16282__.js
-import _mod16220 from "16220__.js";
-import all from "16246__.js";
+import _mod16243 from "16243__.js";
+import _mod16245 from "16245__.js";
+import _mod16261 from "16261__.js";
+import _mod16283 from "16283__.js";
+import _mod16284 from "16284__.js";
 
-let _moduleResult = all(_mod16220.WeakMap);
-if (_moduleResult) {
-  const _String = String;
-  _moduleResult = /native code/.test(String(_mod16220.WeakMap));
-  const obj = /native code/;
-}
+let closure_2 = _mod16245([].push);
 
-export default _moduleResult;
+export default (arg0, arg1) => {
+  const tmp = _mod16243(arg0);
+  items = [];
+  for (const key10010 in tmp) {
+    let tmp14 = _mod16261;
+    let tmp14Result = tmp14(_mod16283, key10010);
+    let tmp2 = !tmp14Result;
+    if (!tmp14Result) {
+      tmp2 = _mod16261(tmp, key10010);
+    }
+    if (!tmp2) {
+      continue;
+    } else {
+      let tmp4 = closure_2(items, key10010);
+      continue;
+    }
+    continue;
+  }
+  for (let num = 0; arg1.length > num; num = num + 1) {
+    let tmp7 = arg1[num];
+    if (_mod16261(tmp, tmp7)) {
+      let tmp5Result = _mod16284;
+      if (!~tmp5Result.indexOf(items, tmp7)) {
+        let tmp10 = closure_2(items, tmp7);
+      }
+    }
+  }
+  return items;
+};

@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/media/intl",
+  httpServerLocation: "/assets/modules/favorites/intl",
   scales: [1],
-  hash: "badf77dd55f82ad247bfb516b4b93505",
-  name: "MediaPip.compiled.messages",
+  hash: "d8a5a90fa621c529fc94efd0ae82f2ff",
+  name: "FavoritesGuild.compiled.messages",
   type: "jsona",
 });

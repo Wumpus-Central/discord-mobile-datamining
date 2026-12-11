@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/call_transfer/images",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "6911425f54f02d20c9335710f54a3264",
-  name: "BrowserTransferIcon",
+  hash: "7130af78aa8ba064d8c79243ff2e60a2",
+  name: "MobilePhoneXIcon",
   type: "png",
 });

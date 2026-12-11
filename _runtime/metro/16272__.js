@@ -1,11 +1,36 @@
 // _runtime/metro/16272__.js
-import _mod16245 from "16245__.js";
+import _mod16263 from "16263__.js";
+import _mod16264 from "16264__.js";
+import _mod16271 from "16271__.js";
 
-export default (arg0) => {
-  if (_mod16245(arg0)) {
-    return arg0;
-  } else {
-    const tmp5 = new TypeError(String(arg0) + " is not an object");
-    throw tmp5;
+export default (arg0, arg1) => {
+  if ("string" === arg1) {
+    const toString = arg0.toString;
+    if (_mod16264(toString)) {
+      const tmp4 = _mod16271(toString, arg0);
+      if (!tmpResult(tmp4)) {
+        return tmp4;
+      }
+      tmpResult = _mod16263;
+    }
   }
+  const valueOf = arg0.valueOf;
+  if (_mod16264(valueOf)) {
+    const tmp8 = _mod16271(valueOf, arg0);
+    if (!tmp5Result(tmp8)) {
+      return tmp8;
+    }
+    tmp5Result = _mod16263;
+  }
+  if ("string" !== arg1) {
+    const toString2 = arg0.toString;
+    if (_mod16264(toString2)) {
+      const tmp10 = _mod16271(toString2, arg0);
+      if (!tmp5Result2(tmp10)) {
+        return tmp10;
+      }
+      tmp5Result2 = _mod16263;
+    }
+  }
+  throw new TypeError("Can't convert object to primitive value");
 };

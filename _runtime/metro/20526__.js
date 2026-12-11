@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_automod/native/images",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "7508dd06eca0e95324ea1e11c69f1b63",
-  name: "ic_emoji_zipper_24px",
+  hash: "44367cf78a4a6bf3f05d89256b2c8ccd",
+  name: "ModerationIcon",
   type: "png",
 });

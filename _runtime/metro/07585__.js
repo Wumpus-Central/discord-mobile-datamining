@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/platforms",
-  width: 24,
-  height: 24,
+  width: 500,
+  height: 500,
   scales: [1],
-  hash: "39595ed126e57294bab83f7792a4b2ff",
-  name: "img_account_sync_mastodon_light_and_dark",
+  hash: "57552675781bb78988e96bf2a1886940",
+  name: "img_account_sync_letterboxd_light",
   type: "svg",
 });

@@ -1,13 +1,19 @@
 // _runtime/metro/10274__.js
-import registerAsset from "01119__.js";
+const require = globalThis.__r;
 
-export default registerAsset.registerAsset({
-  __packager_asset: true,
-  httpServerLocation: "/assets/modules/billing/native/images",
-  width: 223,
-  height: 128.5,
-  scales: [2, 3],
-  hash: "f5aa8d22ffc464d3c9704d96fbbd1afa",
-  name: "blocked-purchases-dark",
-  type: "png",
-});
+for (const key10013 in require("RNIapAmazonModule")) {
+  arg5[key10013] = require("RNIapAmazonModule")[key10013];
+  continue;
+}
+for (const key10017 in require("10267__.js")) {
+  arg5[key10017] = require("10267__.js")[key10017];
+  continue;
+}
+for (const key10021 in require("10268__.js")) {
+  arg5[key10021] = require("10268__.js")[key10021];
+  continue;
+}
+for (const key10025 in require("10275__.js")) {
+  arg5[key10025] = require("10275__.js")[key10025];
+  continue;
+}

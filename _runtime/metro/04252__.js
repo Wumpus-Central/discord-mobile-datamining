@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jb252ZXJzYXRpb25z",
+  httpServerLocation: "/assets/modules/slayer_storefront/intl",
   scales: [1],
-  hash: "674ed8259f3df149c0388dbf211cb6ef",
-  name: "bg.messages.674ed8259f3df149c0388dbf211cb6ef.compiled.messages",
+  hash: "94a5f3b69893009252720969ab746470",
+  name: "SlayerStorefront.compiled.messages",
   type: "jsona",
 });

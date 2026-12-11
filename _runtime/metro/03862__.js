@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3RlbnVyZV9yZXdhcmQ=",
+  httpServerLocation: "/assets/modules/application_account_linking",
   scales: [1],
-  hash: "4082465a3a3d34048c22ab968adef56c",
-  name: "bg.messages.4082465a3a3d34048c22ab968adef56c.compiled.messages",
+  hash: "1fa27fe9e6c7237d765313282822735e",
+  name: "IncentivizedAccountLinking.compiled.messages",
   type: "jsona",
 });

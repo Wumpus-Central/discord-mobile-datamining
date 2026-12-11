@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/expression_picker_refresh",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==",
   scales: [1],
-  hash: "d67a2db9c2e149fa991cced09b13006e",
-  name: "ExpressionPicker.compiled.messages",
+  hash: "d087baa66e5b126f739085c2ed9a1c98",
+  name: "zh-CN.messages.d087baa66e5b126f739085c2ed9a1c98.compiled.messages",
   type: "jsona",
 });

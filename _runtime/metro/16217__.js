@@ -1,6 +1,8 @@
 // _runtime/metro/16217__.js
-import _mod16286 from "16286__.js";
-import 16218__ from "16218__.js";
+const require = globalThis.__r;
 
+const require = arg1;
+const dependencyMap = arg6;
 
-export default _mod16286.Object.assign;
+export const shouldPolyfill = require("16218__.js").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

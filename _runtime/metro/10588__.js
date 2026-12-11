@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/coffee",
+  httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/box",
   scales: [1],
-  hash: "a1bebf37af244b24d59004fe7e027651",
-  name: "coffee-loop",
+  hash: "d39cc96091eed83286d751e1626388c0",
+  name: "box-loop",
   type: "lottiejson",
 });

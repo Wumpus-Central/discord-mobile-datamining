@@ -1,15 +1,14 @@
 // _runtime/metro/07005__.js
 import _mod19 from "00019__.js";
-import BottomSheetContext from "../07001_BottomSheetContext.js";
+import BottomSheetContext from "../07006_BottomSheetContext.js";
 
 const useContext = _mod19.useContext;
 
-export function useBottomSheetModalInternal(arg0) {
-  const tmp = useContext(BottomSheetContext.BottomSheetModalInternalContext);
-  if (true !== arg0) {
-    if (null === tmp) {
-      throw "'BottomSheetModalInternalContext' cannot be null!";
-    }
+export () => {
+  const tmp = useContext(BottomSheetContext.BottomSheetModalContext);
+  if (null === tmp) {
+    throw "'BottomSheetModalContext' cannot be null!";
+  } else {
+    return tmp;
   }
-  return tmp;
 }

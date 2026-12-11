@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons",
+  httpServerLocation: "/assets/images/native",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "b9997656a6ea3bbba288fa094cb46f69",
-  name: "ic_hide_24px",
+  hash: "a22308efe22f297561f3f188b87b515b",
+  name: "ic_flower_star_24px",
   type: "png",
 });

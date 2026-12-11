@@ -1,6 +1,9 @@
 // _runtime/metro/07196__.js
-import BottomSheetFooter from "../07197_BottomSheetFooter.js";
-import BottomSheetFooterContainer from "../07199_BottomSheetFooterContainer.js";
+import _mod17 from "00017__.js";
 
-export const BottomSheetFooter = BottomSheetFooter.BottomSheetFooter;
-export const BottomSheetFooterContainer = BottomSheetFooterContainer.BottomSheetFooterContainer;
+const StyleSheet = _mod17.StyleSheet;
+
+export const styles = StyleSheet.create({
+  container: StyleSheet.absoluteFillObject,
+  background: { backgroundColor: "white", borderRadius: 15 },
+});

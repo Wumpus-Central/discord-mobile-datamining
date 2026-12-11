@@ -1,7 +1,4 @@
 // _runtime/metro/06997__.js
-import _mod19 from "00019__.js";
+import BottomSheetDefault from "../06998_BottomSheet.js";
 
-const context = _mod19.createContext(null);
-
-export const BottomSheetContext = context;
-export const BottomSheetProvider = context.Provider;
+export default BottomSheetDefault;

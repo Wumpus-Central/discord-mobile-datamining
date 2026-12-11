@@ -1,4 +1,9 @@
 // _runtime/metro/06912__.js
-import _mod6913 from "06913__.js";
+import get_ActivityIndicator from "00017__.js";
 
-export default _mod6913;
+({ PixelRatio, Platform } = get_ActivityIndicator);
+
+export function getDefaultHeaderHeight(layout, modal, headerStatusBarHeight) {
+  ({ width, height } = layout);
+  return 64 + headerStatusBarHeight;
+}

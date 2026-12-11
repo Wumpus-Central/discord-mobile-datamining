@@ -1,91 +1,49 @@
 // _runtime/metro/07134__.js
-import resolveInternalConfigProps from "../07089_resolveInternalConfigProps.js";
+import asyncGeneratorStep from "../00005_asyncGeneratorStep.js";
+import _slicedToArray from "00032__.js";
 
-const require = globalThis.__r;
+const noop = fn(19);
+({ useEffect: c2, useState: c3 } = noop);
+const AccessibilityInfo = fn(17).AccessibilityInfo;
 
-require = arg1;
-let dependencyMap = arg6;
-
-export function useComposedGesture(type) {
-  _require = type;
-  const substr = [...arguments].slice();
-  const flatMapResult = substr.flatMap((type) => {
-    if (obj.isComposedGesture(type)) {
-      if (type.type === closure_0) {
-        let gestures = type.gestures;
+export function useIsScreenReaderEnabled() {
+  const tmp = _slicedToArray(closure_3(false), 2);
+  closure_0 = tmp[1];
+  closure_2(() => {
+    closure_129_0 = closure_0(function* () {
+      closure_1 = tmp3;
+      yield screenReaderEnabled.isScreenReaderEnabled();
+      if (1 === tmp7) {
+        c3 = 0;
+        const _console = console;
+        console.warn("Could not read accessibility info: defaulting to false");
+        c5 = 3;
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 !== 2) {
+        closure_128_0 = value;
+        closure_0(closure_128_0);
+        c3 = 0;
       }
-      return gestures;
-    }
-    gestures = [type];
-    obj = resolveInternalConfigProps;
-  });
-  dependencyMap = flatMapResult;
-  const flatMapResult1 = flatMapResult.flatMap((handlerTags) => {
-    if (obj.isComposedGesture(handlerTags)) {
-      handlerTags = handlerTags.handlerTags;
-    } else {
-      handlerTags = [];
-      handlerTags[0] = handlerTags.handlerTag;
-    }
-    return handlerTags;
-  });
-  if (obj2.containsDuplicates(flatMapResult1)) {
-    const _Error2 = Error;
-    const error = new Error(tmp2(7022).tagMessage("Each gesture can be used only once in the gesture composition."));
-    throw error;
-  } else {
-    let obj = {
-      shouldUseReanimatedDetector: flatMapResult.some((config) => config.config.shouldUseReanimatedDetector),
-      dispatchesAnimatedEvents: flatMapResult.some((config) => config.config.dispatchesAnimatedEvents),
-    };
-    if (obj.shouldUseReanimatedDetector) {
-      if (obj.dispatchesAnimatedEvents) {
-        const _Error = Error;
-        const error1 = new Error(
-          tmp2(7022).tagMessage("Composed gestures cannot use both Reanimated and Animated events at the same time."),
-        );
-        throw error1;
+      return value;
+    });
+    (function checkStatus() {
+      const self = this;
+      const apply = closure_0.apply;
+      if (typeof apply === "unknown") {
+        let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+      } else {
+        applyArgumentsResult = apply(self, arguments);
       }
-    }
-    const Reanimated = tmp2(7062).Reanimated;
-    let composedEventHandler;
-    if (Reanimated != null) {
-      composedEventHandler = Reanimated.useComposedEventHandler(
-        flatMapResult.map((detectorCallbacks) => detectorCallbacks.detectorCallbacks.reanimatedEventHandler || null),
-      );
-    }
-    const found = flatMapResult.filter(
-      (detectorCallbacks) => undefined !== detectorCallbacks.detectorCallbacks.animatedEventHandler,
-    );
-    let animatedEventHandler;
-    if (found.length > 0) {
-      animatedEventHandler = found[0].detectorCallbacks.animatedEventHandler;
-    }
-    const obj3 = {
-      handlerTags: flatMapResult1,
-      type,
-      config: obj,
-      detectorCallbacks: null,
-      externalSimultaneousHandlers: null,
-      gestures: null,
+      return applyArgumentsResult;
+    })();
+    closure_0 = AccessibilityInfo.addEventListener("screenReaderChanged", (event) => {
+      closure_0(event);
+    });
+    return () => {
+      closure_0.remove();
     };
-    const obj4 = {
-      jsEventHandler(arg0) {
-        for (const item10007 of c1) {
-          if (item10007.detectorCallbacks.jsEventHandler) {
-            let detectorCallbacks = tmp.detectorCallbacks;
-            let jsEventHandlerResult = detectorCallbacks.jsEventHandler(arg0);
-          }
-          continue;
-        }
-      },
-      reanimatedEventHandler: composedEventHandler,
-      animatedEventHandler,
-    };
-    obj3.detectorCallbacks = obj4;
-    obj3.externalSimultaneousHandlers = [];
-    obj3.gestures = flatMapResult;
-    return obj3;
-  }
-  obj2 = require("resolveInternalConfigProps");
+  }, []);
+  return tmp[0];
 }

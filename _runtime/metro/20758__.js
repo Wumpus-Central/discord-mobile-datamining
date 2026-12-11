@@ -1,12 +1,13 @@
 // _runtime/metro/20758__.js
-import _mod20759 from "20759__.js";
-import capitalize from "../20766_capitalize.js";
+import registerAsset from "01119__.js";
 
-export default _mod20759((arg0, str, arg2) => {
-  const formatted = str.toLowerCase();
-  let tmp2 = formatted;
-  if (arg2) {
-    tmp2 = capitalize(formatted);
-  }
-  return arg0 + tmp2;
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/design/components/Illustration/native/redesign/generated/images",
+  width: 256,
+  height: 212,
+  scales: [2, 3],
+  hash: "13ff76500b381861f2432b0c193716ac",
+  name: "img_bans_empty_darker",
+  type: "png",
 });

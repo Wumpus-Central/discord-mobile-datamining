@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/images/native/icons",
-  width: 24,
-  height: 24,
+  width: 40,
+  height: 40,
   scales: [2, 3],
-  hash: "e34464fbaad016de0cccce358d754f22",
-  name: "ic_more_android",
+  hash: "4f313d20a75ee31cdb9d86573689a7a6",
+  name: "ic_upload_image_40px",
   type: "png",
 });

@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/favorites/intl",
+  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9mYXZvcml0ZXMvaW50bA==",
   scales: [1],
-  hash: "9e72161d1eab6845aee1ea7e762c2303",
-  name: "FavoritesGuild.compiled.messages",
+  hash: "2a36b90b3f2e9a8858b82a1a253c62a8",
+  name: "zh-CN.messages.2a36b90b3f2e9a8858b82a1a253c62a8.compiled.messages",
   type: "jsona",
 });

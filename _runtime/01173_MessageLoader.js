@@ -106,7 +106,7 @@ class MessageLoader {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -136,7 +136,7 @@ class MessageLoader {
                   } else {
                     closure_1._parseCache = {};
                     c3 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } catch (tmp8) {
                   c3 = tmp;
@@ -302,7 +302,7 @@ let items = [
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -484,7 +484,7 @@ let items = [
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -510,7 +510,7 @@ let items = [
                   closure_131_2 = undefined;
                   c5 = 1;
                   c6 = 1;
-                  return { value: "formatToPlainString", done: null };
+                  return { value: "format", done: null };
                 }
               } else {
                 if (1 === tmp5) {
@@ -549,7 +549,7 @@ let items = [
                   return obj;
                 }
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp17) {
               c6 = tmp;
@@ -578,7 +578,7 @@ let items = [
             flag = false;
           }
           closure_130_0 = flag;
-          yield "formatToPlainString";
+          yield "format";
           return closure_3.waitForLocaleLoaded(closure_3.defaultLocale, closure_130_0);
         })();
         iter.next();
@@ -603,7 +603,7 @@ export function loadAllMessagesInLocale(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -634,7 +634,7 @@ export function loadAllMessagesInLocale(arg0) {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp7) {
         c0 = tmp;
@@ -655,7 +655,7 @@ export function waitForAllDefaultIntlMessagesLoaded() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -688,7 +688,7 @@ export function waitForAllDefaultIntlMessagesLoaded() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp7) {
         c0 = tmp;

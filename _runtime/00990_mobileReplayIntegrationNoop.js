@@ -167,7 +167,7 @@ export () => {
                     const obj = { value, done: true };
                     return obj;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {

@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 96,
   height: 56,
   scales: [1],
-  hash: "fc9361cd790eeb979135461e044179ed",
-  name: "super_reaction",
+  hash: "8c96b9f60d90cbc3169545a28300c86e",
+  name: "member_pricing",
   type: "png",
 });

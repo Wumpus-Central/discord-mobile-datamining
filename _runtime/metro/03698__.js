@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9hZ2VfYXNzdXJhbmNl",
+  httpServerLocation: "/assets/modules/pinot",
   scales: [1],
-  hash: "0916a7bcc5f28cd3d9e17b4b14634cfd",
-  name: "bg.messages.0916a7bcc5f28cd3d9e17b4b14634cfd.compiled.messages",
+  hash: "54263b5fa0cc53a7d0f774932db50955",
+  name: "Pinot.compiled.messages",
   type: "jsona",
 });

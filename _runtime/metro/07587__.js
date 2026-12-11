@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 500,
   height: 500,
   scales: [1],
-  hash: "df9cdfb6f7f1a0f370383360cce3dd97",
-  name: "img_account_sync_crunchyroll_light_and_dark",
-  type: "png",
+  hash: "616273d32c59119d9bbc8a05ccfb9362",
+  name: "img_account_sync_letterboxd_white",
+  type: "svg",
 });

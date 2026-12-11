@@ -4,10 +4,10 @@ import registerAsset from "01119__.js";
 export default registerAsset.registerAsset({
   __packager_asset: true,
   httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks",
-  width: 96,
-  height: 56,
+  width: 103,
+  height: 60,
   scales: [1],
-  hash: "859eea283986268709d66e359f7a2197",
-  name: "custom_sounds",
+  hash: "62db9fbe19b14c88135ee28df1b9f62f",
+  name: "client_theme",
   type: "png",
 });

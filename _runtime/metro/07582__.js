@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 500,
   height: 500,
   scales: [1],
-  hash: "616273d32c59119d9bbc8a05ccfb9362",
-  name: "img_account_sync_letterboxd_white",
-  type: "svg",
+  hash: "3da10d4c594f6af3efcf39038553af47",
+  name: "img_account_sync_letterboxd_light",
+  type: "png",
 });

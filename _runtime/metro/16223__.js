@@ -1,12 +1,23 @@
 // _runtime/metro/16223__.js
-import _mod16224 from "16224__.js";
 
-export default !_mod16224(
-  () =>
-    7 !==
-    Object.defineProperty({}, 1, {
-      get() {
-        return 7;
-      },
-    })[1],
-);
+export const collations = [
+  "big5han",
+  "compat",
+  "dict",
+  "direct",
+  "ducet",
+  "emoji",
+  "eor",
+  "gb2312",
+  "phonebk",
+  "phonetic",
+  "pinyin",
+  "reformed",
+  "search",
+  "searchjl",
+  "standard",
+  "stroke",
+  "trad",
+  "unihan",
+  "zhuyin",
+];

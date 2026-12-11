@@ -1,12 +1,11 @@
 // _runtime/metro/07136__.js
-import ComposedGestureName from "../07080_ComposedGestureName.js";
-import _mod7134 from "07134__.js";
+const require = globalThis.__r;
 
-require = arg1;
-const dependencyMap = arg6;
-
-export function useSimultaneousGestures() {
-  items = [...arguments];
-  const items1 = [ComposedGestureName.ComposedGestureName.Simultaneous, ...items];
-  return _mod7134.useComposedGesture.apply(items1);
+for (const key10013 in require("07137__.js")) {
+  arg5[key10013] = require("07137__.js")[key10013];
+  continue;
+}
+for (const key10017 in require("transformTapProps")) {
+  arg5[key10017] = require("transformTapProps")[key10017];
+  continue;
 }

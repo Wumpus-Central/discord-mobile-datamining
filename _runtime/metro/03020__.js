@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3dlYg==",
+  httpServerLocation: "/assets/modules/premium/subscribe_button",
   scales: [1],
-  hash: "7aabfbbaf6d33c226e82a2a7452527fc",
-  name: "bg.messages.7aabfbbaf6d33c226e82a2a7452527fc.compiled.messages",
+  hash: "0a3e7aaeaa1da5ba7c0d1c7ea8aa66ba",
+  name: "BearClaw.compiled.messages",
   type: "jsona",
 });

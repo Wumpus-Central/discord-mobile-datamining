@@ -1,4 +1,4 @@
 // _runtime/metro/16304__.js
-import replaceByteInByteSequence from "../16292_replaceByteInByteSequence.js";
+import _mod16238 from "16238__.js";
 
-export const URLSearchParams = replaceByteInByteSequence.URLSearchParams;
+export default _mod16238;

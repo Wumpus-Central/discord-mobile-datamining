@@ -3,9 +3,9 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9nYW1lX3NlcnZlcg==",
+  httpServerLocation: "/assets/modules/self_remediation_feedback",
   scales: [1],
-  hash: "c7854c291bbb83420140f749b493e3df",
-  name: "bg.messages.c7854c291bbb83420140f749b493e3df.compiled.messages",
+  hash: "c191c06432eabca1ed0bf003746fd75e",
+  name: "SelfRemediationFeedback.compiled.messages",
   type: "jsona",
 });

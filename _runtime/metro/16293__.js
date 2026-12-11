@@ -1,6 +1,6 @@
 // _runtime/metro/16293__.js
-import _mod16294 from "16294__.js";
-import _mod16301 from "16301__.js";
+import _mod16241 from "16241__.js";
+import _mod16242 from "16242__.js";
 
-export const URL = _mod16294;
-export const URLSearchParams = _mod16301;
+export default _mod16241 &&
+  _mod16242(() => 42 !== Object.defineProperty(() => {}, "prototype", { value: 42, writable: false }).prototype);
