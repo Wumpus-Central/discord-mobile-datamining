@@ -1,14 +1,14 @@
-// === Module 11940: useBatchUpdateSelectOption ===
+// === Module 11956: useBatchUpdateSelectOption ===
 
-// Module 11940 (useBatchUpdateSelectOption)
+// Module 11956 (useBatchUpdateSelectOption)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7473 */;
-import OptInOnboardingUtils from "OptInOnboardingUtils" /* 11941 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7474 */;
+import OptInOnboardingUtils from "OptInOnboardingUtils" /* 11957 */;
 import noop from "module_19" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7469 */;
 
 const require = globalThis.__r;
 

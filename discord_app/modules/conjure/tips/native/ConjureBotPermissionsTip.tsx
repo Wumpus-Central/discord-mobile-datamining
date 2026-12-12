@@ -1,8 +1,8 @@
-// === Module 19257: ConjureBotPermissionsTip ===
+// === Module 19304: ConjureBotPermissionsTip ===
 
-// Module 19257 (ConjureBotPermissionsTip)
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19248 */;
-import askConjureToRemoveBotPermissionsDefault from "askConjureToRemoveBotPermissions" /* 19259 */;
+// Module 19304 (ConjureBotPermissionsTip)
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19295 */;
+import askConjureToRemoveBotPermissionsDefault from "askConjureToRemoveBotPermissions" /* 19306 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -36,7 +36,7 @@ function BotPermissionsHint(allowableBotPermissions) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -149,7 +149,7 @@ function BotPermissionsHint(allowableBotPermissions) {
 }
 const jsx = fn(21).jsx;
 let obj = {};
-const merged = Object.assign(fn(19248).CONJURE_BOT_PERMISSIONS_TIP_BASE);
+const merged = Object.assign(fn(19295).CONJURE_BOT_PERMISSIONS_TIP_BASE);
 obj.render = function render(arg0, context) {
   context = context.context;
   const obj = { projectId: context.projectId, pendingBotPermissions: context.pendingBotPermissions, allowableBotPermissions: conjureBotPermissionsTip.allowableTipBotPermissions(context), copy: null };

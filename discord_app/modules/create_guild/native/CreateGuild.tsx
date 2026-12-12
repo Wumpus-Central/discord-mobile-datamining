@@ -1,6 +1,6 @@
-// === Module 13302: CreateGuild ===
+// === Module 13317: CreateGuild ===
 
-// Module 13302 (CreateGuild)
+// Module 13317 (CreateGuild)
 import nativeDefault from "native" /* 575 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5755 */;
 import noop from "module_19" /* 19 */;
@@ -11,7 +11,7 @@ const ScrollView = fn(17).ScrollView;
 const MarketingURLs = fn(1071).MarketingURLs;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { flex: { flex: 1 }, contentContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingHorizontal: 16, paddingBottom: 16 }, header: { textAlign: "center" }, description: { lineHeight: 18, textAlign: "center", marginBottom: 24 }, iconUploader: { alignSelf: "center", marginBottom: 4 }, hint: { marginBottom: 8 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -59,7 +59,7 @@ export default function CreateGuild(arg0) {
   }
   obj4.children = customDescription;
   items1[1] = closure_7(isScreenReaderEnabled(5762).Text, obj4);
-  items1[2] = closure_7(ref(12319), { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon });
+  items1[2] = closure_7(ref(12334), { iconBackgroundColor: tmp.contentContainer.backgroundColor, style: tmp.iconUploader, onPress: onIconPress, icon: guild.icon });
   const obj6 = { clearable: true, label: null, errorMessage: null, value: null, onChange: null, autoFocus: null, autoCorrect: false, returnKeyType: "done" };
   const intl3 = tmp4(1113).intl;
   obj6.label = intl3.string(isScreenReaderEnabled(1113).t.dBih7e);
@@ -75,12 +75,12 @@ export default function CreateGuild(arg0) {
   }
   let tmp9Result = !!isStaffResult;
   obj6.autoFocus = autoFocus;
-  items1[3] = closure_7(isScreenReaderEnabled(6969).TextInput, obj6);
+  items1[3] = closure_7(isScreenReaderEnabled(6970).TextInput, obj6);
   if (tmp9Result) {
     const obj7 = { onValueChange: onStaffOnlyChange, value: guild.staffOnly, start: true, end: true, label: "Staff Only", subLabel: null };
     const intl4 = tmp4(1113).intl;
     obj7.subLabel = intl4.string(tmp4(1113).t.edQ5va);
-    tmp9Result = closure_7(tmp4(7711).TableSwitchRow, obj7);
+    tmp9Result = closure_7(tmp4(7712).TableSwitchRow, obj7);
   }
   items1[4] = tmp9Result;
   const obj8 = { style: tmp.hint, variant: "body-xs/medium", color: "text-muted", children: null };
@@ -119,8 +119,8 @@ export default function CreateGuild(arg0) {
           message2 = error.message;
         }
         const obj11 = { children: message2 };
-        tmp9Result2 = closure_7(ref(7321), obj11);
-        const tmp12Result = ref(7321);
+        tmp9Result2 = closure_7(ref(7322), obj11);
+        const tmp12Result = ref(7322);
       }
     }
   }

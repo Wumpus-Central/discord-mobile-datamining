@@ -1,13 +1,13 @@
-// === Module 17178: OrbsArcadeWindowUtils ===
+// === Module 17209: OrbsArcadeWindowUtils ===
 
-// Module 17178 (OrbsArcadeWindowUtils)
+// Module 17209 (OrbsArcadeWindowUtils)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/orbs_arcade/utils/OrbsArcadeWindowUtils.tsx");
 
-export function formatOrbsArcadeTimeUntil(timeUntilNextRound) {
-  ({ days, hours } = timeUntilNextRound);
+export function formatOrbsArcadeTimeUntil(surface) {
+  ({ days, hours } = surface);
   if (days > 0) {
     const intl3 = util.intl;
     const obj2 = { days };

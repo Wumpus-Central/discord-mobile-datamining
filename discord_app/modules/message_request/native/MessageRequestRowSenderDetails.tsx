@@ -1,19 +1,19 @@
-// === Module 19810: MessageRequestRowSenderDetails ===
+// === Module 19857: MessageRequestRowSenderDetails ===
 
-// Module 19810 (MessageRequestRowSenderDetails)
+// Module 19857 (MessageRequestRowSenderDetails)
 import nativeDefault from "native" /* 575 */;
 import utils_AvatarUtilsDefault from "utils/AvatarUtils" /* 1418 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import MessageRequestPreviewDefault from "MessageRequestPreview" /* 19812 */;
-import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 19813 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import MessageRequestPreviewDefault from "MessageRequestPreview" /* 19859 */;
+import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 19860 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = { avatar: { borderRadius: fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.NORMAL] / 2, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, avatarContainer: { marginRight: 16, alignItems: "flex-start", height: "100%" }, detailsContainer: { marginRight: 8, justifyContent: "flex-start", alignItems: "flex-start", flex: 1 }, messageDetails: { flexDirection: "row", alignItems: "center" }, username: null, timestampSeparator: null, messagePreview: null, usernameTextContainer: null };
 let obj3 = { borderRadius: fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.NORMAL] / 2, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.username = { flexShrink: 1, color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
@@ -44,12 +44,12 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     return tmp2;
   });
   let obj = otherUser(504);
-  const messageRequestRelativeTimestampText = otherUser(19811).useMessageRequestRelativeTimestampText(channel);
+  const messageRequestRelativeTimestampText = otherUser(19858).useMessageRequestRelativeTimestampText(channel);
   const random = Math.random();
   const rounded = Math.floor(random * utils_AvatarUtilsDefault.DEFAULT_AVATARS.length);
   const obj3 = { style: tmp.avatarContainer, children: null };
   if (null != otherUser) {
-    const obj4 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "IconComponent", disablePlaceholder: null, avatarDecoration: "experimental_Large" };
+    const obj4 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "JSON", disablePlaceholder: null, avatarDecoration: "bottom" };
     let avatarDecoration;
     if (otherUser != null) {
       avatarDecoration = otherUser.avatarDecoration;
@@ -82,10 +82,10 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
   let tmp9Result = null != stateFromStores;
   if (tmp9Result) {
     const obj10 = { variant: "body-md/medium", color: "text-muted", children: null };
-    const items3 = [" ", otherUser(5297).getUserTag(otherUser)];
+    const items3 = [" ", otherUser(5299).getUserTag(otherUser)];
     obj10.children = items3;
     tmp9Result = closure_6(otherUser(5762).Text, obj10);
-    const tmp2Result = otherUser(5297);
+    const tmp2Result = otherUser(5299);
   }
   items2[1] = tmp9Result;
   obj8.children = items2;

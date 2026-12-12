@@ -1,10 +1,10 @@
-// === Module 10640: StageChannelRichPresenceUtils ===
+// === Module 10648: StageChannelRichPresenceUtils ===
 
-// Module 10640 (StageChannelRichPresenceUtils)
+// Module 10648 (StageChannelRichPresenceUtils)
 import _slicedToArray from "module_32" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
 
 function unpackStageChannelParty(party) {

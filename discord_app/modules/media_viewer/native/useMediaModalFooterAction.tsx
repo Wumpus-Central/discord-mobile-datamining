@@ -1,6 +1,6 @@
-// === Module 9889: useMediaModalFooterAction ===
+// === Module 9896: useMediaModalFooterAction ===
 
-// Module 9889 (useMediaModalFooterAction)
+// Module 9896 (useMediaModalFooterAction)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -19,5 +19,5 @@ export function setMediaModalFooterAction(footerAction) {
   });
 }
 export function clearMediaModalFooterAction() {
-  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "fileFinishedImporting" }));
+  ReactBatchUpdates.batchUpdates(() => state.setState({ footerAction: "fill" }));
 }

@@ -1,17 +1,17 @@
-// === Module 20291: ChannelResyncManager ===
+// === Module 20338: ChannelResyncManager ===
 
-// Module 20291 (ChannelResyncManager)
+// Module 20338 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9809 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9815 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 const require = fn;
 function handleGuildCreate(guild) {
@@ -127,7 +127,7 @@ let closure_24 = async function _scheduleGuildResyncs(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -274,7 +274,7 @@ let closure_24 = async function _scheduleGuildResyncs(arg0) {
           }
         }
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp9) {
       c4 = tmp;
@@ -298,7 +298,7 @@ let closure_25 = async function _getResyncGuilds() {
   }, { eligible: [], ineligible: [] });
 };
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ChannelFlags = fn(5098).ChannelFlags;
+const ChannelFlags = fn(5100).ChannelFlags;
 let closure_11 = new LoggerDefault("ChannelResyncManager");
 let closure_12 = 2 * DurationsDefault.Millis.SECOND;
 let closure_13 = 30 * DurationsDefault.Millis.SECOND;

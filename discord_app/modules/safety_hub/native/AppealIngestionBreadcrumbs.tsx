@@ -1,6 +1,6 @@
-// === Module 12577: AppealIngestionBreadcrumbs ===
+// === Module 12592: AppealIngestionBreadcrumbs ===
 
-// Module 12577 (AppealIngestionBreadcrumbs)
+// Module 12592 (AppealIngestionBreadcrumbs)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 0, alignSelf: "stretch", marginBottom: 8 }, title: { lineHeight: 16, marginBottom: 8 }, breadCrumbItemContainer: { flexDirection: "row", justifyContent: "flex-start", marginBottom: 8, marginEnd: 32, overflow: "visible" }, breadCrumbDot: null, breadCrumbBar: null, breadCrumbText: null };
 let size = { marginStart: 2, marginTop: 8, width: 4, height: 4, borderRadius: 2, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 obj2.breadCrumbDot = size;

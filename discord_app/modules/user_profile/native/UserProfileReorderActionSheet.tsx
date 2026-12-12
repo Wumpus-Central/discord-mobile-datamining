@@ -1,12 +1,12 @@
-// === Module 15012: UserProfileReorderActionSheet ===
+// === Module 15031: UserProfileReorderActionSheet ===
 
-// Module 15012 (UserProfileReorderActionSheet)
+// Module 15031 (UserProfileReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import BottomSheetModal from "BottomSheetModal" /* 6995 */;
-import ActionSheet from "ActionSheet" /* 7708 */;
-import SortableGestureDetector from "SortableGestureDetector" /* 15013 */;
+import BottomSheetModal from "BottomSheetModal" /* 6996 */;
+import ActionSheet from "ActionSheet" /* 7709 */;
+import SortableGestureDetector from "SortableGestureDetector" /* 15032 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = { content: { paddingTop: nativeDefault.space.PX_8 }, description: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_8 };
 obj2.description = { marginBottom: nativeDefault.space.PX_12 };

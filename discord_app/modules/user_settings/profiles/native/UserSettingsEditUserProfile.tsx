@@ -1,10 +1,10 @@
-// === Module 16664: UserSettingsEditUserProfile ===
+// === Module 16693: UserSettingsEditUserProfile ===
 
-// Module 16664 (UserSettingsEditUserProfile)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8801 */;
-import UserProfileEditFormDefault from "UserProfileEditForm" /* 16665 */;
+// Module 16693 (UserSettingsEditUserProfile)
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8806 */;
+import UserProfileEditFormDefault from "UserProfileEditForm" /* 16694 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -30,7 +30,7 @@ export default function UserSettingsEditUserProfile(arg0) {
     const obj3 = { currentUser: stateFromStores };
     const merged = Object.assign(arg0);
     obj2.children = jsx(UserProfileEditFormDefault, { currentUser: stateFromStores });
-    tmp7 = jsx(tmp4(7666).AnalyticsLocationProvider, { value: tmp3(AnalyticsLocationDefault.USER_SETTINGS_USER_PROFILE).analyticsLocations, children: null });
+    tmp7 = jsx(tmp4(7667).AnalyticsLocationProvider, { value: tmp3(AnalyticsLocationDefault.USER_SETTINGS_USER_PROFILE).analyticsLocations, children: null });
     const tmpResult = UserProfileEditFormDefault;
   }
   return tmp7;

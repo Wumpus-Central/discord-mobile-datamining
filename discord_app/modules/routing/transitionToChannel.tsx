@@ -6,7 +6,7 @@ import router_utils from "router_utils" /* 1099 */;
 import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5803 */;
 import preloadChannelDefault from "preloadChannel" /* 5804 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;
 const Routes = fn(1071).Routes;

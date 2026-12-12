@@ -1,24 +1,34 @@
-// === Module 19093: useConjureSettingPickerOptions ===
+// === Module 19135: useConjureSettingPickerOptions ===
 
-// Module 19093 (useConjureSettingPickerOptions)
-import ConjureUtils from "ConjureUtils" /* 7736 */;
+// Module 19135 (useConjureSettingPickerOptions)
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import ConjureUtils from "ConjureUtils" /* 7737 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import StreamerModeStore from "StreamerModeStore" /* 5298 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import StreamerModeStore from "StreamerModeStore" /* 5300 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 
 const require = globalThis.__r;
 
 require = fn;
+const Constants = fn(1071);
+({ ChannelTypes: closure_15, Permissions } = Constants);
+let closure_17 = BigFlagUtils.combine(Permissions.VIEW_CHANNEL, Permissions.SEND_MESSAGES);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureSettingPickerOptions.tsx");
 
 export default function useConjureSettingPickerOptions(arg0, type) {
   _require = arg0;
-  dependencyMap = type;
-  items = [conjureGuildRoles];
+  items = [GuildChannelStore];
   const items1 = [arg0, type.type];
   const stateFromStores = require("initialize").useStateFromStores(items, () => {
     let channels = null;
@@ -43,22 +53,22 @@ export default function useConjureSettingPickerOptions(arg0, type) {
   }
   const conjureGuildMemberUsers = require("conjureGuildPickerSources").useConjureGuildMemberUsers(tmp6);
   const tmpResult = require("conjureGuildPickerSources");
-  const items2 = [stateFromStores1];
-  stateFromStores1 = require("initialize").useStateFromStores(items2, () => stateFromStores1.hidePersonalInformation);
+  const items2 = [StreamerModeStore];
+  const stateFromStores1 = require("initialize").useStateFromStores(items2, () => StreamerModeStore.hidePersonalInformation);
   const items3 = [stateFromStores, , , , , , ];
   ({ channel_filter: arr4[1], type: arr4[2] } = type);
   items3[3] = arg0;
   items3[4] = stateFromStores1;
   items3[5] = conjureGuildRoles;
   items3[6] = conjureGuildMemberUsers;
-  return stateFromStores.useMemo(() => {
+  return conjureGuildMemberUsers.useMemo(() => {
     type = type.type;
     if ("channel" === type) {
       let mapped = null;
       if (null != stateFromStores) {
         let result = ConjureUtils.conjureSettingChannels(tmp4, tmp.channel_filter);
         mapped = result.map((id) => {
-          const obj = { id: id.id, label: closure_1_0(5858).computeChannelName(id, closure_1_6, conjureGuildMemberUsers) };
+          const obj = { id: id.id, label: closure_1_0(conjureGuildRoles[18]).computeChannelName(id, closure_1_13, closure_1_11) };
           return obj;
         });
       }
@@ -67,10 +77,10 @@ export default function useConjureSettingPickerOptions(arg0, type) {
       return conjureGuildRoles.map((id) => ({ id: id.id, label: id.name }));
     } else if ("user" === type) {
       return conjureGuildMemberUsers.map((id) => {
-        const result = closure_0(19094).conjureMemberUsername(id, stateFromStores1);
+        const result = closure_0(conjureGuildRoles[17]).conjureMemberUsername(id, stateFromStores1);
         const obj2 = { id: id.id, label: null };
-        const obj = closure_0(19094);
-        obj2.label = closure_0(5857).getName(closure_1_0, null, id);
+        const obj = closure_0(conjureGuildRoles[17]);
+        obj2.label = closure_0(conjureGuildRoles[19]).getName(closure_1_0, null, id);
         if ("" === result) {
           let obj4 = {};
         } else {
@@ -154,8 +164,124 @@ export function withPickCap(items1, first1) {
 }
 export function useConjureSettingsGuildId(projectId, flag) {
   _require = projectId;
-  dependencyMap = flag;
+  closure_1 = flag;
   items = [ConjureProjectStore];
   const items1 = [flag, projectId];
   return require("initialize").useStateFromStores(items, () => ConjureUtils.conjureSettingsGuildId(ConjureProjectStore.getProject(closure_0), closure_1), items1);
+}
+export function conjureBotCanAccessChannel(type, arg1, user, arg3) {
+  if (type.type !== constants.GUILD_VOICE) {
+    if (type.type !== tmp.GUILD_STAGE_VOICE) {
+      let VIEW_CHANNEL = closure_17;
+    }
+    if (null != user) {
+      if (arg3) {
+        const obj3 = { permission: VIEW_CHANNEL, user, context: type };
+        return PermissionUtilsAll.can(obj3);
+      }
+    }
+    let deny;
+    if (type.permissionOverwrites[arg1] != null) {
+      deny = tmp6.deny;
+    }
+    if (deny == null) {
+      deny = BigFlagUtils.EMPTY_FLAG;
+    }
+    return !BigFlagUtils.hasAny(deny, VIEW_CHANNEL);
+  }
+  VIEW_CHANNEL = Permissions.VIEW_CHANNEL;
+}
+export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview, arg3) {
+  _require = projectId;
+  closure_1 = guildId;
+  closure_2 = isPreview;
+  dependencyMap = arg3;
+  items = [ConjureProjectStore, closure_5];
+  const items1 = [isPreview, projectId];
+  const stateFromStores = require("initialize").useStateFromStores(items, () => {
+    const project = ConjureProjectStore.getProject(closure_0);
+    if (null == project) {
+      return null;
+    } else {
+      let prop = null;
+      if (closure_2) {
+        prop = project.preview_application_id;
+      }
+      if (prop == null) {
+        prop = project.application_id;
+      }
+      const application = ApplicationStore.getApplication(prop);
+      let id;
+      if (application != null) {
+        const bot = application.bot;
+        if (bot != null) {
+          id = bot.id;
+        }
+      }
+      if (id == null) {
+        id = prop;
+      }
+      return id;
+    }
+  }, items1);
+  closure_5 = tmp2;
+  const items2 = [stateFromStores, guildId, arg3.length > 0];
+  const effect = stateFromStores.useEffect(() => {
+    let tmp = closure_5;
+    if (closure_5) {
+      tmp = null != closure_1;
+    }
+    if (tmp) {
+      tmp = null != stateFromStores;
+    }
+    if (tmp) {
+      tmp = !GuildMemberStore.isMember(closure_1, stateFromStores);
+    }
+    if (tmp) {
+      items = [stateFromStores];
+      const membersById = GuildActionCreatorsDefault.requestMembersById(closure_1, items);
+    }
+  }, items2);
+  let obj = require("initialize");
+  const items3 = [ChannelStore, GuildMemberStore, GuildRoleStore, GuildStore];
+  const items4 = [stateFromStores, arg3, guildId];
+  return require("initialize").useStateFromStores(items3, () => {
+    if (null != closure_1) {
+      if (0 !== length.length) {
+        guild = guild.getGuild(closure_1);
+        sortedRoles = sortedRoles.getSortedRoles(closure_1);
+        let isMemberResult = null != stateFromStores;
+        if (isMemberResult) {
+          isMemberResult = member.isMember(closure_1, tmp6);
+        }
+        closure_0 = isMemberResult;
+        return length.some((item) => {
+          const channel = ChannelStore.getChannel(item);
+          if (null == channel) {
+            return tmp2;
+          } else {
+            if (channel.type !== constants.GUILD_VOICE) {
+              if (channel.type !== tmp6.GUILD_STAGE_VOICE) {
+                let VIEW_CHANNEL = closure_17;
+              }
+              if (null == stateFromStores) {
+                let deny;
+                if (channel.permissionOverwrites[tmp3] != null) {
+                  deny = tmp8.deny;
+                }
+                if (deny == null) {
+                  deny = BigFlagUtils.EMPTY_FLAG;
+                }
+                let canResult = !BigFlagUtils.hasAny(deny, VIEW_CHANNEL);
+              }
+              const obj3 = { permission: VIEW_CHANNEL, user: stateFromStores, context: channel };
+              canResult = PermissionUtilsAll.can(obj3);
+            }
+            VIEW_CHANNEL = Permissions.VIEW_CHANNEL;
+          }
+        });
+      }
+    }
+    return false;
+  }, items4);
 }

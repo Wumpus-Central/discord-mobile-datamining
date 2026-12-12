@@ -1,15 +1,15 @@
-// === Module 13716: ContactSyncSuggestions ===
+// === Module 13732: ContactSyncSuggestions ===
 
-// Module 13716 (ContactSyncSuggestions)
+// Module 13732 (ContactSyncSuggestions)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserUtils from "UserUtils" /* 5297 */;
+import UserUtils from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6855 */;
-import Form from "Form" /* 8247 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6856 */;
+import Form from "Form" /* 8252 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -57,12 +57,12 @@ function SuggestionRow(suggestion) {
 }
 const View = fn(17).View;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SuggestedFriendSource = fn(13717).SuggestedFriendSource;
+const SuggestedFriendSource = fn(13733).SuggestedFriendSource;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
-let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: fn(6942).NAV_BAR_HEIGHT + 32, justifyContent: "center" }, header: null, title: null, subtitle: null, list: null, divider: null, linearGradient: null, redesignButton: null, sectionHeader: null };
-let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: fn(6942).NAV_BAR_HEIGHT + 32, justifyContent: "center" };
+const createStyles = fn(5244);
+let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: fn(6943).NAV_BAR_HEIGHT + 32, justifyContent: "center" }, header: null, title: null, subtitle: null, list: null, divider: null, linearGradient: null, redesignButton: null, sectionHeader: null };
+let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, paddingTop: fn(6943).NAV_BAR_HEIGHT + 32, justifyContent: "center" };
 obj2.header = { alignItems: "center", paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_24 };
 obj2.title = { marginBottom: 8, textAlign: "center" };
 obj2.subtitle = { lineHeight: 18, textAlign: "center" };
@@ -92,13 +92,13 @@ export default function ContactSyncSuggestions(friendSuggestions) {
   }, {});
   const token = friendSuggestions(5753).useToken(onSubmit(575).colors.BACKGROUND_BASE_LOW);
   let obj = friendSuggestions(5753);
-  items = [friendSuggestions(5239).hexOpacityToRgba(token, 0), ];
-  let obj2 = friendSuggestions(5239);
-  items[1] = friendSuggestions(5239).hexOpacityToRgba(token, 100);
+  items = [friendSuggestions(5241).hexOpacityToRgba(token, 0), ];
+  let obj2 = friendSuggestions(5241);
+  items[1] = friendSuggestions(5241).hexOpacityToRgba(token, 100);
   const tmp4 = first(noop.useState(reduced), 2);
   first = tmp4[0];
   noop = tmp4[1];
-  let obj3 = friendSuggestions(5239);
+  let obj3 = friendSuggestions(5241);
   const fontScale = friendSuggestions(5783).useFontScale();
   const sum = onSubmit(575).space.PX_16 + onSubmit(575).space.PX_32 + 40;
   let items1 = [first];
@@ -170,7 +170,7 @@ export default function ContactSyncSuggestions(friendSuggestions) {
   obj7.contentContainerStyle = { paddingHorizontal: onSubmit(575).space.PX_16, paddingBottom: sum1 };
   obj7.data = memo;
   obj7.renderItem = callback1;
-  const items5 = [closure_8(friendSuggestions(7626).FlashList, obj7), , ];
+  const items5 = [closure_8(friendSuggestions(7627).FlashList, obj7), , ];
   const obj9 = { style: tmp.linearGradient, start: null, end: null, pointerEvents: "none", colors: null };
   let obj8 = { paddingHorizontal: onSubmit(575).space.PX_16, paddingBottom: sum1 };
   obj9.start = friendSuggestions(1091).VerticalGradient.START;

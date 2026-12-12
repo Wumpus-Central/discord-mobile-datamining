@@ -1,10 +1,10 @@
-// === Module 5426: ConjureProjectTypes ===
+// === Module 5424: ConjureProjectTypes ===
 
-// Module 5426 (ConjureProjectTypes)
+// Module 5424 (ConjureProjectTypes)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ APP_CHANNEL: 1, VOICE_CHANNEL: 2, PROFILE_WIDGET: 3, AUTOMOD: 4, BOT: 5, APPLICATION_COMMANDS: 6, OVERLAY: 7, ACTIVITY: 8 });
-const frozen1 = Object.freeze({ GUILD_COLLABORATION: 1, PUBLIC: 2 });
+const frozen1 = Object.freeze({ GUILD_COLLABORATION: 1, PUBLIC: 2, EXTERNAL_APP: 8 });
 const result = size.fileFinishedImporting("modules/conjure/projects/ConjureProjectTypes.tsx");
 
 export const ConjureSupportedSurface = frozen;
@@ -25,6 +25,13 @@ export function isFullConjureProjectRecord(project) {
 }
 export function usesPreviewApp(project) {
   return null == project.preview_application_id || project.preview_application_id !== project.application_id;
+}
+export function isExternalAppProject(flags) {
+  let num = flags.flags;
+  if (num == null) {
+    num = 0;
+  }
+  return num & frozen1.EXTERNAL_APP;
 }
 export function isProjectPublic(flags) {
   let num = flags.flags;

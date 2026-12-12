@@ -1,17 +1,17 @@
-// === Module 16724: SettingListItemHighlight ===
+// === Module 16753: SettingListItemHighlight ===
 
-// Module 16724 (SettingListItemHighlight)
+// Module 16753 (SettingListItemHighlight)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import noop from "module_19" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16719 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16748 */;
 
 const require = globalThis.__r;
 
 const require = fn;
 let StyleSheet = fn(17).StyleSheet;
 let jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { background: { backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_HOVER } };
 let closure_7 = createStyles.createStyles(obj);
 let closure_8 = { code: "(function SettingListItemHighlightTsx1(finished){let[scheduleOnRN,clearSelectedSearchResult]=this.__closure;if(finished){scheduleOnRN(clearSelectedSearchResult);}})" };

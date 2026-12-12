@@ -3,7 +3,7 @@
 // Module 5565 (setShouldRecordNextConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5566 */;
-import RTCDebugStore from "RTCDebugStore" /* 5472 */;
+import RTCDebugStore from "RTCDebugStore" /* 5470 */;
 
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rtc_debug/setShouldRecordNextConnection.tsx");

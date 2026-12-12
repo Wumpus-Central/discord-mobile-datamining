@@ -1,6 +1,6 @@
-// === Module 15256: SubscribeModalSuccessAlert ===
+// === Module 15276: SubscribeModalSuccessAlert ===
 
-// Module 15256 (SubscribeModalSuccessAlert)
+// Module 15276 (SubscribeModalSuccessAlert)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -11,11 +11,11 @@ import common_AlertDefault from "common/Alert" /* 5794 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import BoostingActionCreators from "BoostingActionCreators" /* 6093 */;
-import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15257 */;
-import _mod15258 from "module_15258" /* 15258 */;
+import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15277 */;
+import _mod15278 from "module_15278" /* 15278 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 class PremiumPaymentGuildAnimation {
@@ -32,7 +32,7 @@ const View = fn(17).View;
 const Gradients = fn(6043).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { wrapper: { paddingHorizontal: 24, paddingBottom: 16, paddingTop: 4, alignItems: "stretch" }, animation: { width: "auto", height: 112, alignSelf: "center" }, text: { lineHeight: 18, textAlign: "center" }, activated: { padding: 2, borderRadius: nativeDefault.radii.xs, marginTop: 8 }, activatedBackground: null, activatedImage: null, successInfo: null };
 let obj3 = { padding: 2, borderRadius: nativeDefault.radii.xs, marginTop: 8 };
 obj2.activatedBackground = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, paddingVertical: 12, paddingHorizontal: 20, alignItems: "center" };
@@ -111,9 +111,9 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const tmp14 = LinearGradientDefault;
   const tmp15 = FastImageDefault;
   if (tmp2Result.isThemeLight(tmp9)) {
-    let tmp8Result = tmp8(15259);
+    let tmp8Result = tmp8(15279);
   } else {
-    tmp8Result = tmp8(15260);
+    tmp8Result = tmp8(15280);
   }
   obj6.source = tmp8Result;
   obj5.children = closure_8(tmp15, obj6);

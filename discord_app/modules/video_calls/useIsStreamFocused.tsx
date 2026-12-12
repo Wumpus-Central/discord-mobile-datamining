@@ -1,12 +1,12 @@
-// === Module 14368: useIsStreamFocused ===
+// === Module 14385: useIsStreamFocused ===
 
-// Module 14368 (useIsStreamFocused)
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+// Module 14385 (useIsStreamFocused)
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const isStreamParticipant = fn(5449).isStreamParticipant;
+const isStreamParticipant = fn(5447).isStreamParticipant;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/useIsStreamFocused.tsx");
 

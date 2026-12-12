@@ -1,10 +1,10 @@
-// === Module 12262: GamesActionCreators ===
+// === Module 12278: GamesActionCreators ===
 
-// Module 12262 (GamesActionCreators)
+// Module 12278 (GamesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12264 */;
-import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12265 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12280 */;
+import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12281 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -103,7 +103,7 @@ function fetchJoinSecret(applicationId, arg1) {
 }
 const Constants = fn(1071);
 ({ Endpoints: closure_4, DiscordConnectDeeplinks: hasOwnProperty, WebBrowserType: closure_6, ActivityFlags: metroImportDefault } = Constants);
-const ActivityIntent = fn(12263).ActivityIntent;
+const ActivityIntent = fn(12279).ActivityIntent;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/GamesActionCreators.native.tsx");
 
@@ -150,7 +150,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

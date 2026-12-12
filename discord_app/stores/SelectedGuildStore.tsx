@@ -1,15 +1,15 @@
-// === Module 5274: SelectedGuildStore ===
+// === Module 5276: SelectedGuildStore ===
 
-// Module 5274 (SelectedGuildStore)
+// Module 5276 (SelectedGuildStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
-import matchPathCompat from "matchPathCompat" /* 5279 */;
-import RouteUtils from "RouteUtils" /* 5292 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import matchPathCompat from "matchPathCompat" /* 5281 */;
+import RouteUtils from "RouteUtils" /* 5294 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5278 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5280 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 function handleConnectionOpen() {

@@ -1,8 +1,8 @@
-// === Module 5141: ChannelReader ===
+// === Module 5143: ChannelReader ===
 
-// Module 5141 (ChannelReader)
+// Module 5143 (ChannelReader)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const logger = new LoggerDefault("ChannelReader");
@@ -47,7 +47,7 @@ prototype["getGuildIds"] = function getGuildIds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,6 +1,6 @@
-// === Module 13755: ? ===
+// === Module 13771: ? ===
 
-// Module 13755
+// Module 13771
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/LeafIllocon-2x.png.js");

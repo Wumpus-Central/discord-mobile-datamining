@@ -1,6 +1,6 @@
-// === Module 18190: Welcome ===
+// === Module 18228: Welcome ===
 
-// Module 18190 (Welcome)
+// Module 18228 (Welcome)
 import _modDef38 from "module_38" /* 38 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
@@ -8,22 +8,22 @@ import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Link from "Link" /* 1507 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7325 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9753 */;
-import GuildInviteIconDefault from "GuildInviteIcon" /* 13682 */;
-import _modDef14922 from "module_14922" /* 14922 */;
-import _mod15307 from "module_15307" /* 15307 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18187 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9759 */;
+import GuildInviteIconDefault from "GuildInviteIcon" /* 13698 */;
+import _modDef14941 from "module_14941" /* 14941 */;
+import _mod15329 from "module_15329" /* 15329 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18225 */;
 import noop from "module_19" /* 19 */;
-import AgeGateStore from "AgeGateStore" /* 18191 */;
+import AgeGateStore from "AgeGateStore" /* 18229 */;
 import ExperimentStore from "ExperimentStore" /* 5660 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6066 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import InviteStore from "InviteStore" /* 5860 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9514 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9519 */;
 
 const require = globalThis.__r;
 
@@ -89,7 +89,7 @@ function GuildTemplateCard(arg0) {
   const obj = { style: null, children: null };
   items = [tmp.container, style];
   obj.style = items;
-  const obj2 = { source: _modDef14922 };
+  const obj2 = { source: _modDef14941 };
   const items1 = [closure_1_19(FastImageDefault, obj2), ];
   const obj3 = { style: tmp.text, children: null };
   const obj4 = { variant: "body-sm/medium", color: "text-subtle", children: null };
@@ -111,7 +111,7 @@ function Centerpiece(inlineButtons) {
   }
   const obj = { style: tmp4.centerpieceContainer, children: null };
   const obj2 = { alwaysBounceVertical: false, contentContainerStyle: tmp4.scrollViewContainer, children: null };
-  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15307 }), , ];
+  items = [closure_1_19(FastImageDefault, { style: tmp4.logo, source: _mod15329 }), , ];
   const obj4 = { style: tmp4.header, lineClamp: null, variant: "display-md", color: "text-overlay-light", maxFontSizeMultiplier: 1, children: null };
   let num = 2;
   if (tmp3) {
@@ -158,7 +158,7 @@ const GuildTemplateStates = fn(6067).GuildTemplateStates;
 const InviteTypes = fn(5873).InviteTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_19, jsxs: closure_20 } = jsxProd);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_21 = createStyles.createStyles((arg0) => {
   const obj = { container: { height: "100%", flex: 1, padding: 16 }, logo: { flex: 0, width: 93, height: 70, tintColor: "white", alignSelf: "center", marginBottom: 24 }, scrollViewContainer: { flexShrink: 0, flexGrow: 1, justifyContent: "center" }, header: { textAlign: "center", marginBottom: 8 }, subHeader: null, subHeaderWithInvite: null, centerpieceContainer: null, buttonContainer: null };
   let num = 300;
@@ -171,7 +171,7 @@ let closure_21 = createStyles.createStyles((arg0) => {
   obj.buttonContainer = { paddingHorizontal: 28, maxWidth: 480, alignSelf: "center", width: "100%" };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj3 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, padding: 16, flexDirection: "row", borderRadius: nativeDefault.radii.sm }, text: { marginLeft: 16 } };
 let closure_22 = createStyles.createStyles(obj3);
 const size = fn(2);

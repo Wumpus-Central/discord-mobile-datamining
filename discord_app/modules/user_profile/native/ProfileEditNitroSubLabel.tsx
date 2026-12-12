@@ -1,16 +1,16 @@
-// === Module 16543: ProfileEditNitroSubLabel ===
+// === Module 16572: ProfileEditNitroSubLabel ===
 
-// Module 16543 (ProfileEditNitroSubLabel)
+// Module 16572 (ProfileEditNitroSubLabel)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8759 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = { container: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, text: { flexShrink: 1 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

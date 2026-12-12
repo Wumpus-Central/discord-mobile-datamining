@@ -1,11 +1,11 @@
-// === Module 10842: requestConjureDevicePermissions ===
+// === Module 10849: requestConjureDevicePermissions ===
 
-// Module 10842 (requestConjureDevicePermissions)
+// Module 10849 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FramesStore from "FramesStore" /* 5436 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10843 */;
+import FramesStore from "FramesStore" /* 5434 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10850 */;
 
 const require = fn;
 let closure_10 = async function _requestConjureDevicePermissions(arg0) {
@@ -19,7 +19,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -84,7 +84,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -134,7 +134,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
           };
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -238,7 +238,7 @@ let closure_10 = async function _requestConjureDevicePermissions(arg0) {
     }
   }
 };
-const FrameLayoutModes = fn(5437).FrameLayoutModes;
+const FrameLayoutModes = fn(5435).FrameLayoutModes;
 const set = new Set();
 const SECOND = DurationsDefault.Millis.SECOND;
 const size = fn(2);

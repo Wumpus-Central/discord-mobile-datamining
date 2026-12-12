@@ -1,13 +1,13 @@
-// === Module 11478: MediaKeyboardBottomSheetActions ===
+// === Module 11495: MediaKeyboardBottomSheetActions ===
 
-// Module 11478 (MediaKeyboardBottomSheetActions)
+// Module 11495 (MediaKeyboardBottomSheetActions)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import Pressables from "Pressables" /* 6865 */;
+import Pressables from "Pressables" /* 6866 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles((arg0, arg1, arg2) => {
   let PX_24 = arg0;
   const obj = { wrap: null, container: null, buttonsContainer: null, button: null, gradient: null };
@@ -60,14 +60,14 @@ export default noop.memo(function MediaKeyboardBottomSheetActions(onHeightChange
   dependencyMap = undefined;
   noop = undefined;
   let variant;
-  const gradientValue = onHeightChange(5411).useGradientValue(onHeightChange(5411).GradientPercentage.END);
+  const gradientValue = onHeightChange(5409).useGradientValue(onHeightChange(5409).GradientPercentage.END);
   let hexResult = null;
   if (null != gradientValue) {
     let obj2 = _modDef671(gradientValue);
     hexResult = _modDef671(gradientValue).alpha(0.95).hex();
     let alphaResult = _modDef671(gradientValue).alpha(0.95);
   }
-  let obj = onHeightChange(5411);
+  let obj = onHeightChange(5409);
   const tmp6 = closure_8(useSafeAreaInsetsDefault().bottom, onHeightChange(5753).useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER), hexResult);
   importDefault = tmp6;
   const tmpResult = onHeightChange(5753);

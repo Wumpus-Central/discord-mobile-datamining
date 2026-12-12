@@ -1,18 +1,18 @@
-// === Module 19976: VoiceOrStageSummaryRow ===
+// === Module 20023: VoiceOrStageSummaryRow ===
 
-// Module 19976 (VoiceOrStageSummaryRow)
+// Module 20023 (VoiceOrStageSummaryRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import _modDef19562 from "module_19562" /* 19562 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19567 */;
+import _modDef19602 from "module_19602" /* 19602 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19607 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_6 = createStyles.createStyles((height) => {
   const obj = { container: { flexDirection: "row", alignItems: "center", marginLeft: -2 }, overflowCircle: null, wrapper: null, badge: null, audienceBadge: null };
   const size = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, borderRadius: nativeDefault.radii.round, display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center", height, width: height };
@@ -90,7 +90,7 @@ export default noop.memo(function VoiceOrStageSummaryRow(arg0) {
     const items3 = [, ];
     ({ badge: arr4[0], audienceBadge: arr4[1] } = tmp4);
     obj4.style = items3;
-    let obj5 = { size: max(1188).Icon.Sizes.CUSTOM, style: { height: 14, width: 14 }, source: _modDef19562 };
+    let obj5 = { size: max(1188).Icon.Sizes.CUSTOM, style: { height: 14, width: 14 }, source: _modDef19602 };
     const items4 = [closure_4(max(1188).Icon, obj5), ];
     let obj6 = { variant: "body-sm/semibold", style: { marginLeft: 4 }, children: audienceCount };
     items4[1] = closure_4(max(5762).Text, obj6);

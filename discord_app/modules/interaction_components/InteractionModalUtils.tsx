@@ -1,25 +1,25 @@
-// === Module 12429: InteractionModalUtils ===
+// === Module 12444: InteractionModalUtils ===
 
-// Module 12429 (InteractionModalUtils)
+// Module 12444 (InteractionModalUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Server from "Server" /* 2123 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5440 */;
-import ComponentStateContext from "ComponentStateContext" /* 8678 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9981 */;
-import stageAttachmentFilesDefault from "stageAttachmentFiles" /* 11064 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5438 */;
+import ComponentStateContext from "ComponentStateContext" /* 8683 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
+import stageAttachmentFilesDefault from "stageAttachmentFiles" /* 11077 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
-import InteractionModalStore from "InteractionModalStore" /* 12430 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8679 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
+import InteractionModalStore from "InteractionModalStore" /* 12445 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8684 */;
 
 const require = globalThis.__r;
 
@@ -55,7 +55,7 @@ function getData(arg0, arr, arg2) {
                   let components = type.components;
                   closure_0 = closure_1_0;
                   uploads = closure_1_1;
-                  obj5.components = components.map(/* F103812 */ function() { ... });
+                  obj5.components = components.map(/* F104087 */ function() { ... });
                   return obj5;
                 } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
                   let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -85,7 +85,7 @@ function getData(arg0, arr, arg2) {
                   ({ type: obj9.type, customId: obj9.custom_id } = type);
                   let mapped;
                   if (uploadIds != null) {
-                    mapped = uploadIds.map(/* F131739 */ function() { ... });
+                    mapped = uploadIds.map(/* F132097 */ function() { ... });
                   }
                   if (mapped == null) {
                     mapped = null;
@@ -119,7 +119,7 @@ function getData(arg0, arr, arg2) {
                             let items = [type.component];
                             closure_0 = closure_1_0;
                             uploads = closure_1_1;
-                            obj23.component = items.map(/* F103812 */ function() { ... })[0];
+                            obj23.component = items.map(/* F104087 */ function() { ... })[0];
                             return obj23;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
                             let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -190,7 +190,7 @@ function getData(arg0, arr, arg2) {
                   let mapped1 = null;
                   if (type8 === type.type) {
                     let selectedOptions = interactionComponentState3.selectedOptions;
-                    mapped1 = selectedOptions.map(/* F131740 */ function() { ... });
+                    mapped1 = selectedOptions.map(/* F132098 */ function() { ... });
                   }
                   obj27.values = mapped1;
                   return obj27;
@@ -228,7 +228,7 @@ function getData(arg0, arr, arg2) {
                 mapped = uploadIds.map((item) => {
                   closure_0 = item;
                   uploads = uploads.uploads;
-                  return uploads.findIndex(/* F142358 */ function() { ... });
+                  return uploads.findIndex(/* F142735 */ function() { ... });
                 });
               }
               if (mapped == null) {
@@ -270,7 +270,7 @@ function getData(arg0, arr, arg2) {
                             let components = type.components;
                             closure_0 = closure_1_0;
                             uploads = closure_1_1;
-                            obj5.components = components.map(/* F103812 */ function() { ... });
+                            obj5.components = components.map(/* F104087 */ function() { ... });
                             return obj5;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
                             let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -300,7 +300,7 @@ function getData(arg0, arr, arg2) {
                             ({ type: obj9.type, customId: obj9.custom_id } = type);
                             let mapped;
                             if (uploadIds != null) {
-                              mapped = uploadIds.map(/* F131739 */ function() { ... });
+                              mapped = uploadIds.map(/* F132097 */ function() { ... });
                             }
                             if (mapped == null) {
                               mapped = null;
@@ -334,7 +334,7 @@ function getData(arg0, arr, arg2) {
                                       let items = [type.component];
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj23.component = items.map(/* F103812 */ function() { ... })[0];
+                                      obj23.component = items.map(/* F104087 */ function() { ... })[0];
                                       return obj23;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
                                       let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -405,7 +405,7 @@ function getData(arg0, arr, arg2) {
                             let mapped1 = null;
                             if (type8 === type.type) {
                               let selectedOptions = interactionComponentState3.selectedOptions;
-                              mapped1 = selectedOptions.map(/* F131740 */ function() { ... });
+                              mapped1 = selectedOptions.map(/* F132098 */ function() { ... });
                             }
                             obj27.values = mapped1;
                             return obj27;
@@ -568,7 +568,7 @@ function getData(arg0, arr, arg2) {
                             let components = type.components;
                             closure_0 = closure_1_0;
                             uploads = closure_1_1;
-                            obj5.components = components.map(/* F103812 */ function() { ... });
+                            obj5.components = components.map(/* F104087 */ function() { ... });
                             return obj5;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
                             let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -598,7 +598,7 @@ function getData(arg0, arr, arg2) {
                             ({ type: obj9.type, customId: obj9.custom_id } = type);
                             let mapped;
                             if (uploadIds != null) {
-                              mapped = uploadIds.map(/* F131739 */ function() { ... });
+                              mapped = uploadIds.map(/* F132097 */ function() { ... });
                             }
                             if (mapped == null) {
                               mapped = null;
@@ -632,7 +632,7 @@ function getData(arg0, arr, arg2) {
                                       let items = [type.component];
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj23.component = items.map(/* F103812 */ function() { ... })[0];
+                                      obj23.component = items.map(/* F104087 */ function() { ... })[0];
                                       return obj23;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
                                       let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -703,7 +703,7 @@ function getData(arg0, arr, arg2) {
                             let mapped1 = null;
                             if (type8 === type.type) {
                               let selectedOptions = interactionComponentState3.selectedOptions;
-                              mapped1 = selectedOptions.map(/* F131740 */ function() { ... });
+                              mapped1 = selectedOptions.map(/* F132098 */ function() { ... });
                             }
                             obj27.values = mapped1;
                             return obj27;
@@ -741,7 +741,7 @@ function getData(arg0, arr, arg2) {
                           mapped = uploadIds.map((item) => {
                             closure_0 = item;
                             uploads = uploads.uploads;
-                            return uploads.findIndex(/* F142358 */ function() { ... });
+                            return uploads.findIndex(/* F142735 */ function() { ... });
                           });
                         }
                         if (mapped == null) {
@@ -783,7 +783,7 @@ function getData(arg0, arr, arg2) {
                                       let components = type.components;
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj5.components = components.map(/* F103812 */ function() { ... });
+                                      obj5.components = components.map(/* F104087 */ function() { ... });
                                       return obj5;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
                                       let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -813,7 +813,7 @@ function getData(arg0, arr, arg2) {
                                       ({ type: obj9.type, customId: obj9.custom_id } = type);
                                       let mapped;
                                       if (uploadIds != null) {
-                                        mapped = uploadIds.map(/* F131739 */ function() { ... });
+                                        mapped = uploadIds.map(/* F132097 */ function() { ... });
                                       }
                                       if (mapped == null) {
                                         mapped = null;
@@ -847,7 +847,7 @@ function getData(arg0, arr, arg2) {
                                                 let items = [type.component];
                                                 closure_0 = closure_1_0;
                                                 uploads = closure_1_1;
-                                                obj23.component = items.map(/* F103812 */ function() { ... })[0];
+                                                obj23.component = items.map(/* F104087 */ function() { ... })[0];
                                                 return obj23;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
                                                 let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -918,7 +918,7 @@ function getData(arg0, arr, arg2) {
                                       let mapped1 = null;
                                       if (type8 === type.type) {
                                         let selectedOptions = interactionComponentState3.selectedOptions;
-                                        mapped1 = selectedOptions.map(/* F131740 */ function() { ... });
+                                        mapped1 = selectedOptions.map(/* F132098 */ function() { ... });
                                       }
                                       obj27.values = mapped1;
                                       return obj27;
@@ -1164,7 +1164,7 @@ function getData(arg0, arr, arg2) {
                             let components = type.components;
                             closure_0 = closure_1_0;
                             uploads = closure_1_1;
-                            obj5.components = components.map(/* F103812 */ function() { ... });
+                            obj5.components = components.map(/* F104087 */ function() { ... });
                             return obj5;
                           } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
                             let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -1194,7 +1194,7 @@ function getData(arg0, arr, arg2) {
                             ({ type: obj9.type, customId: obj9.custom_id } = type);
                             let mapped;
                             if (uploadIds != null) {
-                              mapped = uploadIds.map(/* F131739 */ function() { ... });
+                              mapped = uploadIds.map(/* F132097 */ function() { ... });
                             }
                             if (mapped == null) {
                               mapped = null;
@@ -1228,7 +1228,7 @@ function getData(arg0, arr, arg2) {
                                       let items = [type.component];
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj23.component = items.map(/* F103812 */ function() { ... })[0];
+                                      obj23.component = items.map(/* F104087 */ function() { ... })[0];
                                       return obj23;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
                                       let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -1299,7 +1299,7 @@ function getData(arg0, arr, arg2) {
                             let mapped1 = null;
                             if (type8 === type.type) {
                               let selectedOptions = interactionComponentState3.selectedOptions;
-                              mapped1 = selectedOptions.map(/* F131740 */ function() { ... });
+                              mapped1 = selectedOptions.map(/* F132098 */ function() { ... });
                             }
                             obj27.values = mapped1;
                             return obj27;
@@ -1337,7 +1337,7 @@ function getData(arg0, arr, arg2) {
                           mapped = uploadIds.map((item) => {
                             closure_0 = item;
                             uploads = uploads.uploads;
-                            return uploads.findIndex(/* F142358 */ function() { ... });
+                            return uploads.findIndex(/* F142735 */ function() { ... });
                           });
                         }
                         if (mapped == null) {
@@ -1379,7 +1379,7 @@ function getData(arg0, arr, arg2) {
                                       let components = type.components;
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj5.components = components.map(/* F103812 */ function() { ... });
+                                      obj5.components = components.map(/* F104087 */ function() { ... });
                                       return obj5;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
                                       let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -1409,7 +1409,7 @@ function getData(arg0, arr, arg2) {
                                       ({ type: obj9.type, customId: obj9.custom_id } = type);
                                       let mapped;
                                       if (uploadIds != null) {
-                                        mapped = uploadIds.map(/* F131739 */ function() { ... });
+                                        mapped = uploadIds.map(/* F132097 */ function() { ... });
                                       }
                                       if (mapped == null) {
                                         mapped = null;
@@ -1443,7 +1443,7 @@ function getData(arg0, arr, arg2) {
                                                 let items = [type.component];
                                                 closure_0 = closure_1_0;
                                                 uploads = closure_1_1;
-                                                obj23.component = items.map(/* F103812 */ function() { ... })[0];
+                                                obj23.component = items.map(/* F104087 */ function() { ... })[0];
                                                 return obj23;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
                                                 let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -1514,7 +1514,7 @@ function getData(arg0, arr, arg2) {
                                       let mapped1 = null;
                                       if (type8 === type.type) {
                                         let selectedOptions = interactionComponentState3.selectedOptions;
-                                        mapped1 = selectedOptions.map(/* F131740 */ function() { ... });
+                                        mapped1 = selectedOptions.map(/* F132098 */ function() { ... });
                                       }
                                       obj27.values = mapped1;
                                       return obj27;
@@ -1677,7 +1677,7 @@ function getData(arg0, arr, arg2) {
                                       let components = type.components;
                                       closure_0 = closure_1_0;
                                       uploads = closure_1_1;
-                                      obj5.components = components.map(/* F103812 */ function() { ... });
+                                      obj5.components = components.map(/* F104087 */ function() { ... });
                                       return obj5;
                                     } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
                                       let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -1707,7 +1707,7 @@ function getData(arg0, arr, arg2) {
                                       ({ type: obj9.type, customId: obj9.custom_id } = type);
                                       let mapped;
                                       if (uploadIds != null) {
-                                        mapped = uploadIds.map(/* F131739 */ function() { ... });
+                                        mapped = uploadIds.map(/* F132097 */ function() { ... });
                                       }
                                       if (mapped == null) {
                                         mapped = null;
@@ -1741,7 +1741,7 @@ function getData(arg0, arr, arg2) {
                                                 let items = [type.component];
                                                 closure_0 = closure_1_0;
                                                 uploads = closure_1_1;
-                                                obj23.component = items.map(/* F103812 */ function() { ... })[0];
+                                                obj23.component = items.map(/* F104087 */ function() { ... })[0];
                                                 return obj23;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
                                                 let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -1812,7 +1812,7 @@ function getData(arg0, arr, arg2) {
                                       let mapped1 = null;
                                       if (type8 === type.type) {
                                         let selectedOptions = interactionComponentState3.selectedOptions;
-                                        mapped1 = selectedOptions.map(/* F131740 */ function() { ... });
+                                        mapped1 = selectedOptions.map(/* F132098 */ function() { ... });
                                       }
                                       obj27.values = mapped1;
                                       return obj27;
@@ -1850,7 +1850,7 @@ function getData(arg0, arr, arg2) {
                                     mapped = uploadIds.map((item) => {
                                       closure_0 = item;
                                       uploads = uploads.uploads;
-                                      return uploads.findIndex(/* F142358 */ function() { ... });
+                                      return uploads.findIndex(/* F142735 */ function() { ... });
                                     });
                                   }
                                   if (mapped == null) {
@@ -1892,7 +1892,7 @@ function getData(arg0, arr, arg2) {
                                                 let components = type.components;
                                                 closure_0 = closure_1_0;
                                                 uploads = closure_1_1;
-                                                obj5.components = components.map(/* F103812 */ function() { ... });
+                                                obj5.components = components.map(/* F104087 */ function() { ... });
                                                 return obj5;
                                               } else if (closure_2_0(closure_2_2[13]).ComponentType.TEXT_INPUT === type) {
                                                 let iter4 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -1922,7 +1922,7 @@ function getData(arg0, arr, arg2) {
                                                 ({ type: obj9.type, customId: obj9.custom_id } = type);
                                                 let mapped;
                                                 if (uploadIds != null) {
-                                                  mapped = uploadIds.map(/* F131739 */ function() { ... });
+                                                  mapped = uploadIds.map(/* F132097 */ function() { ... });
                                                 }
                                                 if (mapped == null) {
                                                   mapped = null;
@@ -1956,7 +1956,7 @@ function getData(arg0, arr, arg2) {
                                                           let items = [type.component];
                                                           closure_0 = closure_1_0;
                                                           uploads = closure_1_1;
-                                                          obj23.component = items.map(/* F103812 */ function() { ... })[0];
+                                                          obj23.component = items.map(/* F104087 */ function() { ... })[0];
                                                           return obj23;
                                                         } else if (closure_2_0(closure_2_2[13]).ComponentType.RADIO_GROUP === type) {
                                                           let iter3 = closure_2_14.getInteractionComponentState(closure_1_0, type.id);
@@ -2027,7 +2027,7 @@ function getData(arg0, arr, arg2) {
                                                 let mapped1 = null;
                                                 if (type8 === type.type) {
                                                   let selectedOptions = interactionComponentState3.selectedOptions;
-                                                  mapped1 = selectedOptions.map(/* F131740 */ function() { ... });
+                                                  mapped1 = selectedOptions.map(/* F132098 */ function() { ... });
                                                 }
                                                 obj27.values = mapped1;
                                                 return obj27;
@@ -2295,7 +2295,7 @@ let closure_19 = async function _submitModal(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -2389,7 +2389,7 @@ let closure_19 = async function _submitModal(arg0) {
         closure_131_7 = send;
         send();
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp10) {
       c6 = tmp;
@@ -2397,8 +2397,8 @@ let closure_19 = async function _submitModal(arg0) {
     }
   }
 };
-const DraftType = fn(8276).DraftType;
-const InteractionModalState = fn(12430).InteractionModalState;
+const DraftType = fn(8281).DraftType;
+const InteractionModalState = fn(12445).InteractionModalState;
 const Endpoints = fn(1071).Endpoints;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/interaction_components/InteractionModalUtils.tsx");
@@ -2464,7 +2464,7 @@ export function useModalState(channelId, onClose) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -2507,7 +2507,7 @@ export function useModalState(channelId, onClose) {
           return obj;
         }
         c0 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp13) {
         c0 = tmp;
         throw tmp13;

@@ -1,11 +1,11 @@
-// === Module 9612: GameProfileReportButton ===
+// === Module 9617: GameProfileReportButton ===
 
-// Module 9612 (GameProfileReportButton)
+// Module 9617 (GameProfileReportButton)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9408 */;
-import GameDetectionReportModal from "GameDetectionReportModal" /* 9613 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
+import GameDetectionReportModal from "GameDetectionReportModal" /* 9618 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -22,7 +22,7 @@ export default function GameProfileReportButton(applicationId) {
     trackAction(GameProfileAnalyticUtils.GameProfileTrackActionActions.Feedback);
     const obj2 = ModalActionCreatorsDefault;
     const obj3 = { applicationId };
-    obj2.pushLazy(asyncRequireImpl(9613, dependencyMap.paths), obj3, GameDetectionReportModal.MODAL_KEY);
+    obj2.pushLazy(asyncRequireImpl(9618, dependencyMap.paths), obj3, GameDetectionReportModal.MODAL_KEY);
   }, items);
   let obj = { variant: "secondary", size: "md", text: null, onPress: null };
   const intl = applicationId(1113).intl;

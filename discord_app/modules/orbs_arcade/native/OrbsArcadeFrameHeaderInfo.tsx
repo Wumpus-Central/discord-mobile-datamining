@@ -1,16 +1,16 @@
-// === Module 19859: OrbsArcadeFrameHeaderInfo ===
+// === Module 19906: OrbsArcadeFrameHeaderInfo ===
 
-// Module 19859 (OrbsArcadeFrameHeaderInfo)
+// Module 19906 (OrbsArcadeFrameHeaderInfo)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17154 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17185 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, flexShrink: 1 }, namePill: null, nameText: null };
 const obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, flexShrink: 1 };
 obj2.namePill = { flexShrink: 1, minHeight: fn(5781).SMALL_BUTTON_HEIGHT, justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT };

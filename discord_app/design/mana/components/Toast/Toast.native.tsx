@@ -1,9 +1,9 @@
-// === Module 15517: Toast ===
+// === Module 15539: Toast ===
 
-// Module 15517 (Toast)
+// Module 15539 (Toast)
 import nativeDefault from "native" /* 575 */;
-import _mod15518 from "module_15518" /* 15518 */;
-import ToastEntity from "ToastEntity" /* 15519 */;
+import _mod15540 from "module_15540" /* 15540 */;
+import ToastEntity from "ToastEntity" /* 15541 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -11,11 +11,12 @@ get_ActivityIndicator = fn(17);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-let wrapper = { success: { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7682).CircleCheckIcon }, critical: null };
-let obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7682).CircleCheckIcon };
-wrapper.critical = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, icon: fn(6973).CircleErrorIcon };
-const createStyles = fn(5242);
-let closure_9 = createStyles.createStyles((arg0) => {
+let wrapper = { success: { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7683).CircleCheckIcon }, critical: null };
+let obj2 = { color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE, icon: fn(7683).CircleCheckIcon };
+wrapper.critical = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, icon: fn(6974).CircleErrorIcon };
+const NOOP = fn(1082).NOOP;
+const createStyles = fn(5244);
+let closure_10 = createStyles.createStyles((arg0) => {
   wrapper = { flexDirection: "row", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12, borderRadius: nativeDefault.radii.md, justifyContent: "center", alignItems: "center", maxWidth: nativeDefault.modules.toast.MAX_WIDTH, backgroundColor: null };
   if ("default" === arg0) {
     let BACKGROUND_BASE_LOW = nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST;
@@ -49,8 +50,9 @@ export function Toast(variant) {
   ({ text, icon } = variant);
   const iconColor = variant.iconColor;
   const secondaryIconColor = variant.secondaryIconColor;
-  const tmp = closure_9(str);
+  const tmp = closure_10(str);
   icon = tmp;
+  NOOP(text);
   items = [icon, iconColor, secondaryIconColor, tmp.icon, str];
   let obj = { style: tmp.wrapper, children: null };
   let obj2 = { style: null };
@@ -58,7 +60,7 @@ export function Toast(variant) {
   obj2.style = items1;
   const memo = secondaryIconColor.useMemo(() => {
     if (null == obj[str]) {
-      obj = _mod15518;
+      obj = _mod15540;
       if (obj.isToastEntity(icon)) {
         const obj3 = { entity: tmp4 };
         return timestampProducer(ToastEntity.ToastEntity, obj3);
@@ -75,7 +77,7 @@ export function Toast(variant) {
         tmp9 = tmp8;
       }
       icon = tmp9;
-      obj2 = _mod15518;
+      obj2 = _mod15540;
       tmp8 = icon;
     }
     if (null == icon) {
@@ -101,13 +103,13 @@ export function Toast(variant) {
     }
   }, items);
   const items2 = [closure_6(closure_5, obj2), memo, ];
-  const tmp7 = icon(iconColor[9])(text);
-  let tmp5Result = !tmp7;
-  if (!tmp7) {
+  let tmp8 = icon(iconColor[10])(text);
+  let tmp6Result = !tmp8;
+  if (!tmp8) {
     let obj3 = { variant: "body-md/normal", color: "text-strong", style: tmp.text, children: text };
-    tmp5Result = closure_6(str(iconColor[10]).Text, obj3);
+    tmp6Result = closure_6(str(iconColor[11]).Text, obj3);
   }
-  items2[2] = tmp5Result;
+  items2[2] = tmp6Result;
   obj.children = items2;
   return closure_7(closure_5, obj);
 }

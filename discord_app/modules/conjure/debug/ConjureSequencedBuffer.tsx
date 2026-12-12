@@ -1,6 +1,6 @@
-// === Module 7865: ConjureSequencedBuffer ===
+// === Module 7870: ConjureSequencedBuffer ===
 
-// Module 7865 (ConjureSequencedBuffer)
+// Module 7870 (ConjureSequencedBuffer)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureSequencedBuffer.tsx");

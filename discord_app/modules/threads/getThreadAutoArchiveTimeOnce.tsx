@@ -3,7 +3,7 @@
 // Module 6166 (getThreadAutoArchiveTimeOnce)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/threads/getThreadAutoArchiveTimeOnce.tsx");

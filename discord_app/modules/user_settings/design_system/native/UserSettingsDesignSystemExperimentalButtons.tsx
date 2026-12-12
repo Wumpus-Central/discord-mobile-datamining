@@ -1,20 +1,20 @@
-// === Module 17954: UserSettingsDesignSystemExperimentalButtons ===
+// === Module 17992: UserSettingsDesignSystemExperimentalButtons ===
 
-// Module 17954 (UserSettingsDesignSystemExperimentalButtons)
+// Module 17992 (UserSettingsDesignSystemExperimentalButtons)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5302 */;
+import native from "native" /* 5304 */;
 import useToken from "useToken" /* 5753 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import _modDef5972 from "module_5972" /* 5972 */;
-import _modDef6870 from "module_6870" /* 6870 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import _modDef7422 from "module_7422" /* 7422 */;
-import RowButton from "RowButton" /* 8249 */;
-import native2 from "native" /* 9163 */;
-import _modDef10743 from "module_10743" /* 10743 */;
+import _modDef6871 from "module_6871" /* 6871 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import _modDef7423 from "module_7423" /* 7423 */;
+import RowButton from "RowButton" /* 8254 */;
+import native2 from "native" /* 9168 */;
+import _modDef10751 from "module_10751" /* 10751 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -41,7 +41,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
 
     },
     text: "Channel Name",
-    icon: _modDef6870,
+    icon: _modDef6871,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6
@@ -55,7 +55,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
 
     },
     text: "Channel Name",
-    icon: _modDef6870,
+    icon: _modDef6871,
     iconPosition: "end",
     accessibilityHint: "double-tap for more options",
     iconOpticalOffsetMargin: -6
@@ -67,7 +67,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
       },
       size: "lg",
       text: "Search",
-      icon: _modDef7422,
+      icon: _modDef7423,
       round: true
     }),
 
@@ -78,7 +78,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
     },
     size: "lg",
     text: "Search",
-    icon: _modDef7422,
+    icon: _modDef7423,
     round: true
   };
   items1[1] = timestampProducer(native2.InputButton, {
@@ -154,7 +154,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   const obj23 = { title: "Experimental Blur Background Row Button", description: "Row Button Row Buttons are full-width, high-emphasis buttons that are used as primary CTAs in a page.", hasIcons: false, children: timestampProducer(React3, {}) };
   const tmp3 = LinearGradientDefault;
   obj25.children = timestampProducer(RowButton.RowButton, {
-    icon: _modDef10743,
+    icon: _modDef10751,
     label: "Row Button",
     subLabel: "With a blur background",
     experimental_withBlurBackground: true,
@@ -165,7 +165,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   obj24.children = timestampProducer(tmp3, obj25);
   items[5] = timestampProducer(native.ThemeContextProvider, obj24);
   const obj26 = {
-    icon: _modDef10743,
+    icon: _modDef10751,
     label: "Row Button",
     subLabel: "With a blur background",
     experimental_withBlurBackground: true,
@@ -179,7 +179,7 @@ export default function UserSettingsDesignSystemExperimentalButtons() {
   const items3 = [timestampProducer(React4, obj5), ];
   const obj27 = { title: "Collapsible Floating Action Button", description: "A variation of the FloatingActionButton which will display some text until the user scrolls. We currently recommend the use of the FloatingActionButton over the CollapsibleFloatingActionButton, as a singular icon button without animation is more compact, understandable, and predictable.", hasIcons: false, children: timestampProducer(React3, { style: { padding: 48 } }) };
   items3[1] = timestampProducer(native2.CollapsibleFloatingActionButton, {
-    icon: _modDef10743,
+    icon: _modDef10751,
     onPress() {
 
     },

@@ -1,10 +1,10 @@
-// === Module 17974: UserSettingsDesignSystemTooltip ===
+// === Module 18012: UserSettingsDesignSystemTooltip ===
 
-// Module 17974 (UserSettingsDesignSystemTooltip)
+// Module 18012 (UserSettingsDesignSystemTooltip)
 import Text_Text from "Text/Text" /* 5762 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import LayerScope from "LayerScope" /* 7660 */;
-import DeviceOrientation from "DeviceOrientation" /* 8978 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import LayerScope from "LayerScope" /* 7661 */;
+import DeviceOrientation from "DeviceOrientation" /* 8983 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -45,7 +45,7 @@ function Content() {
     }
   }), items1);
   const tmp8 = first2(items, 2);
-  const tooltip = visible(8751).useTooltip(ref, memo);
+  const tooltip = visible(8756).useTooltip(ref, memo);
   const obj3 = { children: null };
   const obj4 = {
     style: tmp.container,
@@ -59,8 +59,8 @@ function Content() {
       size: "md"
     })
   };
-  const items2 = [closure_5(View, obj4), closure_5(visible(7711).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }), , ];
-  const obj2 = visible(8751);
+  const items2 = [closure_5(View, obj4), closure_5(visible(7712).TableSwitchRow, { label: "Unlock Orientation", value: tmp9, onValueChange: tmp10 }), , ];
+  const obj2 = visible(8756);
   const obj5 = {
     ref,
     onPress() {
@@ -70,7 +70,7 @@ function Content() {
     text: str,
     size: "md"
   };
-  items2[2] = closure_5(visible(6945).TableRadioGroup, { title: "Position", value: first2, onChange: tmp11[1], hasIcons: false, children: closure_9.map((label) => closure_1_5(first(6948).TableRadioRow, { label, value: label }, label)) });
+  items2[2] = closure_5(visible(6946).TableRadioGroup, { title: "Position", value: first2, onChange: tmp11[1], hasIcons: false, children: closure_9.map((label) => closure_1_5(first(6949).TableRadioRow, { label, value: label }, label)) });
   items2[3] = closure_5(TooltipNote, {});
   obj3.children = items2;
   return closure_7(closure_6, obj3);
@@ -88,7 +88,7 @@ class TooltipNote {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ container: { padding: 16, flex: 1, alignItems: "center", justifyContent: "center" }, flex: { flex: 1 } });
 let closure_9 = ["top", "bottom", "left", "right"];
 const size = fn(2);

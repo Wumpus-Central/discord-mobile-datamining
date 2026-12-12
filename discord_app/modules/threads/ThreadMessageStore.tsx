@@ -1,6 +1,6 @@
-// === Module 8282: ThreadMessageStore ===
+// === Module 8287: ThreadMessageStore ===
 
-// Module 8282 (ThreadMessageStore)
+// Module 8287 (ThreadMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
@@ -8,10 +8,10 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
-import MessageRecord from "MessageRecord" /* 5185 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import MessageRecord from "MessageRecord" /* 5187 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 

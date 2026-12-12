@@ -1,8 +1,8 @@
-// === Module 8432: useIsFirstMessageInMediaPost ===
+// === Module 8437: useIsFirstMessageInMediaPost ===
 
-// Module 8432 (useIsFirstMessageInMediaPost)
+// Module 8437 (useIsFirstMessageInMediaPost)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 
 const require = globalThis.__r;
 

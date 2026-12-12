@@ -1,16 +1,16 @@
-// === Module 15152: ApplicationEducation ===
+// === Module 15172: ApplicationEducation ===
 
-// Module 15152 (ApplicationEducation)
+// Module 15172 (ApplicationEducation)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import FriendsIcon from "FriendsIcon" /* 5956 */;
-import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 7900 */;
-import GameControllerIcon from "GameControllerIcon" /* 7919 */;
-import SettingsIcon from "SettingsIcon" /* 10742 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15153 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15155 */;
+import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 7905 */;
+import GameControllerIcon from "GameControllerIcon" /* 7924 */;
+import SettingsIcon from "SettingsIcon" /* 10750 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15173 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15175 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ const View = fn(17).View;
 const MAX_FRIENDS = fn(1071).MAX_FRIENDS;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { applicationEducation: { flexDirection: "column", gap: 16 }, entry: { flexDirection: "row", alignItems: "center", gap: 12 }, entryText: { flex: 1 }, entryIcon: null };
 let size = { width: 20, height: 20, tintColor: nativeDefault.colors.TEXT_MUTED };
 obj2.entryIcon = size;

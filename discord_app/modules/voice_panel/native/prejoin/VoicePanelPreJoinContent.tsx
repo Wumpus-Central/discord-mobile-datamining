@@ -1,6 +1,6 @@
-// === Module 20131: VoicePanelPreJoinContent ===
+// === Module 20178: VoicePanelPreJoinContent ===
 
-// Module 20131 (VoicePanelPreJoinContent)
+// Module 20178 (VoicePanelPreJoinContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -11,30 +11,30 @@ import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import NativeViewDefault from "NativeView" /* 6710 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6973 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7672 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7998 */;
-import FormComponents from "FormComponents" /* 9311 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
-import StreamActionCreators from "StreamActionCreators" /* 12007 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13063 */;
-import useActivityUsersDefault from "useActivityUsers" /* 20121 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6974 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7673 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8003 */;
+import FormComponents from "FormComponents" /* 9316 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
+import StreamActionCreators from "StreamActionCreators" /* 12023 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13078 */;
+import useActivityUsersDefault from "useActivityUsers" /* 20168 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
-import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15689 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import VoiceChannelBlockedUserStore from "VoiceChannelBlockedUserStore" /* 15716 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import SessionsStore from "SessionsStore" /* 5446 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SessionsStore from "SessionsStore" /* 5444 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 
 require = fn;
 function StreamPreview(channelId) {
@@ -166,7 +166,7 @@ function ActivityInfo(activity) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ function ActivityInfo(activity) {
               if (null != inputApplication) {
                 const obj6 = { channelId, applicationId: inputApplication.id, launchId: v3.launchId, inputApplication, analyticsLocations: num3 };
                 v3 = num3;
-                const obj7 = { value: v3(14319).maybeJoinEmbeddedActivity(obj6), done: false };
+                const obj7 = { value: v3(14336).maybeJoinEmbeddedActivity(obj6), done: false };
                 return obj7;
               }
             } else {
@@ -231,12 +231,12 @@ function ActivityInfo(activity) {
     const items6 = [closure_25(tmp4(5762).Text, obj6), ];
     const obj8 = { activeOpacity: 0.7, onPress: callback, style: tmp.previewImageWrapper, accessible: false, children: null };
     const obj9 = { style: tmp.previewImage, children: null };
-    const tmp2Result = tmp2(6710);
+    const tmp2Result = tmp2(6711);
     const obj10 = { imageBackground: tmp19, aspectRatio: 1.7777777777777777 };
-    obj9.children = closure_25(tmp2(20119), obj10);
-    const items7 = [closure_25(tmp2(6710), obj9), ];
+    obj9.children = closure_25(tmp2(20166), obj10);
+    const items7 = [closure_25(tmp2(6711), obj9), ];
     const obj11 = { style: tmp.joinButtonWrapper, children: null };
-    const tmp2Result3 = tmp2(6710);
+    const tmp2Result3 = tmp2(6711);
     const obj12 = { text: null, size: "sm", iconPosition: "start", variant: "primary-overlay", icon: null, onPress: null };
     const intl2 = tmp4(1113).intl;
     const obj13 = { name: first.name };
@@ -253,12 +253,12 @@ function ActivityInfo(activity) {
     obj12.icon = closure_25(tmp4(5776).Button.Icon, obj14);
     obj12.onPress = callback;
     obj11.children = closure_25(tmp4(5776).Button, obj12);
-    items7[1] = closure_25(tmp2(6710), obj11);
+    items7[1] = closure_25(tmp2(6711), obj11);
     obj8.children = items7;
-    items6[1] = closure_26(tmp4(6865).PressableOpacity, obj8);
+    items6[1] = closure_26(tmp4(6866).PressableOpacity, obj8);
     obj5.children = items6;
     tmp21Result = closure_26(tmp2Result, obj5);
-    const tmp2Result4 = tmp2(6710);
+    const tmp2Result4 = tmp2(6711);
   }
   return tmp21Result;
 }
@@ -512,17 +512,17 @@ function renderItem(arg0, arg1, transitionState, transitionCleanUp) {
   return closure_1_25(PreJoinTransitioner, { transitionState, transitionCleanUp }, arg0);
 }
 const StyleSheet = fn(17).StyleSheet;
-const MODE_CHANGE_PHYSICS = fn(11671).MODE_CHANGE_PHYSICS;
-const EDGE_GUTTER = fn(11674).EDGE_GUTTER;
+const MODE_CHANGE_PHYSICS = fn(11684).MODE_CHANGE_PHYSICS;
+const EDGE_GUTTER = fn(11687).EDGE_GUTTER;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_20, AnalyticsSections: closure_21, Permissions: closure_22 } = Constants);
-const constants4 = fn(15693).VoiceChannelWarningSurfaces;
-const Features = fn(5453).Features;
+const constants4 = fn(15720).VoiceChannelWarningSurfaces;
+const Features = fn(5451).Features;
 const jsxProd = fn(21);
 ({ jsx: closure_25, jsxs: closure_26, Fragment: closure_27 } = jsxProd);
-const createStyles = fn(5242);
-let obj = { contentWrapper: { paddingTop: EDGE_GUTTER + fn(11677).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 }, channelInfoWrapper: { paddingHorizontal: 16 }, subheading: { textAlign: "center", paddingTop: 16, paddingBottom: 16 }, previewImageWrapper: null, previewImage: null, activityInfoWrapper: null, activityInfoHeader: null, joinButtonWrapper: null, optInChannelsContainer: null, blockedMemberWarning: null, consolePreJoinPadding: null };
-let obj3 = { paddingTop: EDGE_GUTTER + fn(11677).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 };
+const createStyles = fn(5244);
+let obj = { contentWrapper: { paddingTop: EDGE_GUTTER + fn(11690).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 }, channelInfoWrapper: { paddingHorizontal: 16 }, subheading: { textAlign: "center", paddingTop: 16, paddingBottom: 16 }, previewImageWrapper: null, previewImage: null, activityInfoWrapper: null, activityInfoHeader: null, joinButtonWrapper: null, optInChannelsContainer: null, blockedMemberWarning: null, consolePreJoinPadding: null };
+let obj3 = { paddingTop: EDGE_GUTTER + fn(11690).BASE_VOICE_PANEL_HEADER_HEIGHT + EDGE_GUTTER, gap: 24, paddingBottom: 16 };
 obj.previewImageWrapper = { position: "relative", width: "100%", aspectRatio: 1.7777777777777777, borderRadius: nativeDefault.radii.lg, overflow: "hidden", justifyContent: "center", backgroundColor: nativeDefault.colors.BLACK };
 let obj5 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -709,10 +709,10 @@ let size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/prejoin/VoicePanelPreJoinContent.tsx");
 
 export default noop.memo(function VoicePanelPreJoinWrapper() {
-  const context = noop.useContext(guildId(11670));
+  const context = noop.useContext(guildId(11683));
   const channelId = context.channelId;
   guildId = context.guildId;
-  const tmp2 = guildId(18831)(channelId);
+  const tmp2 = guildId(18871)(channelId);
   dependencyMap = tmp2;
   items = [SortedVoiceStateStore, VoiceChannelBlockedUserStore, EmbeddedActivitiesStore, MediaEngineStore, ApplicationStreamingStore];
   let items1 = [tmp2, channelId, guildId];
@@ -752,6 +752,6 @@ export default noop.memo(function VoicePanelPreJoinWrapper() {
       };
       return obj;
     }
-  }, items1, channelId(20134).areVoicePanelPreJoinContentPropsEqual);
-  return closure_25(channelId(5302).TransitionItem, { item: stateFromStores, renderItem });
+  }, items1, channelId(20181).areVoicePanelPreJoinContentPropsEqual);
+  return closure_25(channelId(5304).TransitionItem, { item: stateFromStores, renderItem });
 });

@@ -1,6 +1,6 @@
-// === Module 5108: SetUtils ===
+// === Module 5110: SetUtils ===
 
-// Module 5108 (SetUtils)
+// Module 5110 (SetUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/SetUtils.tsx");

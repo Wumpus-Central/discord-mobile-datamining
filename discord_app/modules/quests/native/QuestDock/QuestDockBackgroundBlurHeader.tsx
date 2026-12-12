@@ -1,9 +1,9 @@
-// === Module 17311: QuestDockBackgroundBlurHeader ===
+// === Module 17348: QuestDockBackgroundBlurHeader ===
 
-// Module 17311 (QuestDockBackgroundBlurHeader)
+// Module 17348 (QuestDockBackgroundBlurHeader)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17297 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17334 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -13,12 +13,12 @@ require = fn;
 get_ActivityIndicator = fn(17);
 ({ AccessibilityInfo: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const QuestDockMode = fn(6106).QuestDockMode;
-const QuestDockConstants = fn(17204);
+const QuestDockConstants = fn(17235);
 const QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED;
 ({ QUEST_DOCK_CONTENT_BORDER_RADII: closure_9, QUEST_DOCK_HORIZONTAL_EDGE_GUTTER_COLLAPSED: closure_10, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED: closure_11, QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT, QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT } = QuestDockConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { header: { alignItems: "center", justifyContent: "space-between", flexDirection: "row", height: QUEST_DOCK_COLLAPSED_HEIGHT, overflow: "hidden", paddingRight: QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT, paddingLeft: QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, gap: nativeDefault.space.PX_8, position: "absolute", zIndex: 2 }, secondaryContent: { flexGrow: 0, flexShrink: 0 }, secondaryContentStretched: { alignSelf: "stretch" }, secondaryContentTrailing: { alignItems: "flex-end", justifyContent: "center" }, secondaryContentOverlay: { justifyContent: "center", position: "absolute", bottom: 0, top: 0, right: 0 }, expandedContent: null, leadingContent: null, actionDisclosures: null, actionDisclosuresIcon: null, tertiaryContent: null };
 let obj3 = { alignItems: "center", justifyContent: "space-between", flexDirection: "row", height: QUEST_DOCK_COLLAPSED_HEIGHT, overflow: "hidden", paddingRight: QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT, paddingLeft: QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, gap: nativeDefault.space.PX_8, position: "absolute", zIndex: 2 };
 obj.expandedContent = { alignItems: "center", flexDirection: "row", gap: nativeDefault.space.PX_8 };
@@ -344,10 +344,10 @@ export default noop.memo(function QuestDockBackgroundBlurHeader(withPressableDis
     obj5.children = intl2.string(tmp(1113).t.o6FLcF);
     const items17 = [closure_12(tmp(5762).Text, obj5), ];
     const obj6 = { color: tmp7(575).colors.INTERACTIVE_TEXT_ACTIVE, style: tmp67.actionDisclosuresIcon };
-    items17[1] = closure_12(tmp(10457).CircleQuestionIcon, obj6);
+    items17[1] = closure_12(tmp(10465).CircleQuestionIcon, obj6);
     obj4.children = items17;
     obj3.children = closure_14(closure_13, obj4);
-    let tmp68Result = closure_12(tmp(6865).PressableOpacity, obj3);
+    let tmp68Result = closure_12(tmp(6866).PressableOpacity, obj3);
     let tmp71 = closure_12;
   } else {
     const obj7 = { style: null, children: null };
@@ -368,7 +368,7 @@ export default noop.memo(function QuestDockBackgroundBlurHeader(withPressableDis
   if (tmpResult14.isAndroid()) {
     if (null != blurHash) {
       const obj10 = { placeholder: blurHash, layoutAnimatedStyle: animatedStyle5, opacityAnimatedStyle: animatedStyle6, layoutAnimation: questDockHeaderLayoutAnimation };
-      let tmp71Result = tmp71(tmp7(17312), obj10);
+      let tmp71Result = tmp71(tmp7(17349), obj10);
     }
     const items20 = [tmp71Result, , ];
     let tmp71Result2 = children;
@@ -406,7 +406,7 @@ export default noop.memo(function QuestDockBackgroundBlurHeader(withPressableDis
       let tmp74Result = !flag2;
       if (!flag2) {
         const obj17 = { children: null };
-        const items26 = [tmp68Result, tmp71(tmp7(17314), {})];
+        const items26 = [tmp68Result, tmp71(tmp7(17351), {})];
         obj17.children = items26;
         tmp74Result = closure_14(closure_13, obj17);
       }
@@ -417,8 +417,8 @@ export default noop.memo(function QuestDockBackgroundBlurHeader(withPressableDis
       obj18.onPress = onSubmenuPress;
       obj18.style = tmp67.tertiaryContent;
       const obj19 = { color: tmp7(575).colors.INTERACTIVE_TEXT_ACTIVE };
-      obj18.children = tmp71(tmp(7908).MoreHorizontalIcon, obj19);
-      items27[1] = tmp71(tmp(6865).PressableOpacity, obj18);
+      obj18.children = tmp71(tmp(7913).MoreHorizontalIcon, obj19);
+      items27[1] = tmp71(tmp(6866).PressableOpacity, obj18);
       obj16.children = items27;
       obj15.children = closure_14(tmp7(1659).View, obj16);
       items23[1] = tmp71(tmp7(1659).View, obj15);
@@ -438,6 +438,6 @@ export default noop.memo(function QuestDockBackgroundBlurHeader(withPressableDis
       items29[1] = obj21;
     }
   }
-  tmp71Result = tmp71(tmp7(17274), { layoutAnimatedStyle: animatedStyle5, opacityAnimatedStyle: animatedStyle6, layoutAnimation: questDockHeaderLayoutAnimation });
+  tmp71Result = tmp71(tmp7(17311), { layoutAnimatedStyle: animatedStyle5, opacityAnimatedStyle: animatedStyle6, layoutAnimation: questDockHeaderLayoutAnimation });
   tmpResult14 = require("utils/PlatformUtils");
 });

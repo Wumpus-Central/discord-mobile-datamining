@@ -1,6 +1,6 @@
-// === Module 10488: createOrReuseGiftOrder ===
+// === Module 10496: createOrReuseGiftOrder ===
 
-// Module 10488 (createOrReuseGiftOrder)
+// Module 10496 (createOrReuseGiftOrder)
 import LoggerDefault from "Logger" /* 3 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -14,7 +14,7 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/payments/native/utils/createOrReuseGiftOrder.tsx");
 
 export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
-  mobileStoreFront = mobileStoreFront(10125).useMobileStoreFront();
+  mobileStoreFront = mobileStoreFront(10132).useMobileStoreFront();
   closure_0 = asyncGeneratorStep(async (_location) => {
     if (c6 === 2) {
       c6 = 3;
@@ -26,7 +26,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -53,7 +53,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
             closure_129_7 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "format", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (_location === 1) {
@@ -133,7 +133,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
           const _HermesInternal = HermesInternal;
           obj14.source = "" + _location + "_createOrder";
           obj13.tags = obj14;
-          const result = _location(5054).captureBillingException(closure_129_8, obj13);
+          const result = _location(5056).captureBillingException(closure_129_8, obj13);
           throw closure_129_8;
         } else if (_location === 1) {
           c6 = 3;

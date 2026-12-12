@@ -1,11 +1,11 @@
-// === Module 18144: FriendRequestsNotesSetting ===
+// === Module 18182: FriendRequestsNotesSetting ===
 
-// Module 18144 (FriendRequestsNotesSetting)
+// Module 18182 (FriendRequestsNotesSetting)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import HideFriendRequestNotesUtils from "HideFriendRequestNotesUtils" /* 15951 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import HideFriendRequestNotesUtils from "HideFriendRequestNotesUtils" /* 15979 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

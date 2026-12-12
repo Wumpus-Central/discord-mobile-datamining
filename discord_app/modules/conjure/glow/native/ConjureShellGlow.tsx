@@ -1,14 +1,14 @@
-// === Module 19242: ConjureShellGlow ===
+// === Module 19289: ConjureShellGlow ===
 
-// Module 19242 (ConjureShellGlow)
+// Module 19289 (ConjureShellGlow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import ConjureDitherDefault from "ConjureDither" /* 19243 */;
+import ConjureDitherDefault from "ConjureDither" /* 19290 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
 get_ActivityIndicator = fn(17);
@@ -52,7 +52,7 @@ const start = { x: 0.5, y: 0 };
 const end = { x: 0.5, y: 1 };
 const start2 = { x: 0, y: 0.5 };
 const end2 = { x: 1, y: 0.5 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_21 = createStyles.createStyles({ root: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, overflow: "hidden", zIndex: 0 }, band: { position: "absolute", left: 0, right: 0, bottom: 0, height: 500 }, sweep: { position: "absolute", top: 0, bottom: 0, left: 0, width: "200%" }, fill: { flex: 1 }, ditherClip: { position: "absolute", left: 0, right: 0, bottom: 0, overflow: "hidden" }, ditherField: { position: "absolute", left: 0, right: 0, bottom: 0, height: 500 } });
 let closure_22 = { code: "(function ConjureShellGlowTsx2(){let[lift,pulseAt,pulse,BAND_HEIGHT]=this.__closure;const scale=lift.get()*pulseAt(pulse.get());return{transform:[{translateY:BAND_HEIGHT*(1-scale)/2},{scaleY:scale}]};})" };
 let closure_23 = { code: "(function ConjureShellGlowTsx3(){let[chromaMix,layerAlpha,driftBase,width]=this.__closure;return{opacity:(1-chromaMix.get())*layerAlpha,transform:[{translateX:-driftBase.get()*width}]};})" };
@@ -84,7 +84,7 @@ export default function ConjureShellGlow(thinking) {
   const stateFromStores1 = _undefined(504).useStateFromStores(items1, () => sharedValue3.theme);
   dependencyMap = stateFromStores1;
   let obj2 = _undefined(504);
-  const isThemeDarkResult = _undefined(5250).isThemeDark(stateFromStores1);
+  const isThemeDarkResult = _undefined(5252).isThemeDark(stateFromStores1);
   _slicedToArray = isThemeDarkResult;
   let items2 = [stateFromStores1];
   let items3 = [isThemeDarkResult];
@@ -124,7 +124,7 @@ export default function ConjureShellGlow(thinking) {
   if (isThemeDarkResult) {
     num2 = 0.3;
   }
-  let obj3 = _undefined(5250);
+  let obj3 = _undefined(5252);
   [tmp10, c4] = noop.useState(0);
   const callback = obj4.useCallback((nativeEvent) => {
     closure_0 = Math.round(nativeEvent.nativeEvent.layout.width);
@@ -382,7 +382,7 @@ export default function ConjureShellGlow(thinking) {
     obj16.style = c5.absoluteFill;
     obj16.maskElement = tmp55;
     obj16.children = tmp57;
-    tmp50Result5 = tmp50(tmp51(6924), obj16);
+    tmp50Result5 = tmp50(tmp51(6925), obj16);
   }
   obj14.children = tmp50Result5;
   const items20 = [sharedValue4(_modDef1659.View, obj14), , ];
@@ -394,7 +394,7 @@ export default function ConjureShellGlow(thinking) {
     let tmp50Result6 = tmp50Result;
     if (!closure_12) {
       const obj18 = { style: tmp62.absoluteFill, maskElement: tmp55, children: tmp50Result };
-      tmp50Result6 = tmp50(tmp51(6924), obj18);
+      tmp50Result6 = tmp50(tmp51(6925), obj18);
     }
     obj17.children = tmp50Result6;
     tmp50Result7 = tmp50(tmp51(1659).View, obj17);

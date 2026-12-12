@@ -1,6 +1,6 @@
-// === Module 7820: ConjureCreateErrors ===
+// === Module 7822: ConjureCreateErrors ===
 
-// Module 7820 (ConjureCreateErrors)
+// Module 7822 (ConjureCreateErrors)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
@@ -19,10 +19,10 @@ class prototype extends Error {
 const result = size.fileFinishedImporting("modules/conjure/create/ConjureCreateErrors.tsx");
 
 export const ConjureCreateError = prototype;
-export function classifyCreateFailure(error) {
-  if (typeof error === "object") {
-    if (null !== error) {
-      ({ status, body } = error);
+export function classifyCreateFailure(obj) {
+  if (typeof obj === "object") {
+    if (null !== obj) {
+      ({ status, body } = obj);
       if (typeof status !== "number") {
         return "unknown";
       } else if (429 === status) {

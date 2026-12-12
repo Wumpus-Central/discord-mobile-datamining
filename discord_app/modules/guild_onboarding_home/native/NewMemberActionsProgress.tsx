@@ -1,12 +1,12 @@
-// === Module 18461: NewMemberActionsProgress ===
+// === Module 18501: NewMemberActionsProgress ===
 
-// Module 18461 (NewMemberActionsProgress)
+// Module 18501 (NewMemberActionsProgress)
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7764 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8293 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8298 */;
 
 const require = fn;
 function ProgressBar(percent) {
@@ -22,11 +22,11 @@ function ProgressBar(percent) {
   return refs(View, obj);
 }
 const View = fn(17).View;
-const StaticChannelRoute = fn(5098).StaticChannelRoute;
-const GuildMemberFlags = fn(5160).GuildMemberFlags;
+const StaticChannelRoute = fn(5100).StaticChannelRoute;
+const GuildMemberFlags = fn(5162).GuildMemberFlags;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { padding: 16 }, horizontal: { flexDirection: "row", alignItems: "center" }, spaceBetween: { justifyContent: "space-between" }, spaceBelow: { marginBottom: 8 }, progressBackground: { borderRadius: nativeDefault.radii.round, height: 8, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL }, progressForeground: null };
 let obj3 = { borderRadius: nativeDefault.radii.round, height: 8, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
 obj2.progressForeground = { backgroundColor: nativeDefault.colors.STATUS_POSITIVE_BACKGROUND, borderRadius: nativeDefault.radii.round, height: 8 };

@@ -1,14 +1,14 @@
-// === Module 18601: DiscoverFeedSkeleton ===
+// === Module 18641: DiscoverFeedSkeleton ===
 
-// Module 18601 (DiscoverFeedSkeleton)
+// Module 18641 (DiscoverFeedSkeleton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _modDef2689 from "module_2689" /* 2689 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import _modDef6924 from "module_6924" /* 6924 */;
+import _modDef6925 from "module_6925" /* 6925 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 const require = globalThis.__r;
 
@@ -16,8 +16,8 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const diff = nativeDefault.space.PX_192 - fn(18563).DISCOVER_SHORT_WINDOW_ART_DELTA;
-const createStyles = fn(5242);
+const diff = nativeDefault.space.PX_192 - fn(18603).DISCOVER_SHORT_WINDOW_ART_DELTA;
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" }, group: null, identity: null, labels: null, shape: null, icon: null, title: null, subtitle: null, art: null, shortArt: null, masked: null, fill: null, staticFill: null, band: null, gradient: null };
 let obj3 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, overflow: "hidden" };
 obj2.group = { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_24 };
@@ -197,6 +197,6 @@ export default function DiscoverFeedSkeleton() {
   }
   obj10.children = tmp19Result;
   obj9.children = closure_7(closure_5, obj10);
-  obj8.children = closure_7(_modDef6924, obj9);
+  obj8.children = closure_7(_modDef6925, obj9);
   return closure_7(closure_5, obj8);
 };

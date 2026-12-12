@@ -1,21 +1,21 @@
-// === Module 18512: ChannelsEmpty ===
+// === Module 18552: ChannelsEmpty ===
 
-// Module 18512 (ChannelsEmpty)
+// Module 18552 (ChannelsEmpty)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9203 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
-import _modDef18513 from "module_18513" /* 18513 */;
-import _modDef18514 from "module_18514" /* 18514 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9208 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import _modDef18553 from "module_18553" /* 18553 */;
+import _modDef18554 from "module_18554" /* 18554 */;
 import noop from "module_19" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 
 const require = fn;
 const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { wrapper: { flex: 1, paddingTop: 12 }, content: { flex: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: 48 }, headerText: null, text: null, buttonWrapper: null, buttonPill: null, personalizeButtonWrapper: null };
 let obj3 = {};
 const merged = Object.assign(fn(5762).TextStyleSheet["heading-sm/semibold"]);
@@ -50,25 +50,25 @@ export default noop.memo(function ChannelsEmpty(guild) {
   const obj = guild(563);
   const obj3 = { style: null, children: null };
   const items4 = [tmp.wrapper, ];
-  const obj2 = guild(17210);
-  items4[1] = { paddingBottom: guild(17210).useYouBarTotalHeight(16) };
+  const obj2 = guild(17241);
+  items4[1] = { paddingBottom: guild(17241).useYouBarTotalHeight(16) };
   obj3.style = items4;
   if (canCustomizeGuild) {
     const obj5 = { style: tmp.personalizeButtonWrapper, children: null };
     const obj6 = { icon: null, label: null, onPress: null };
-    const obj7 = { source: _modDef18513, disableColor: true };
+    const obj7 = { source: _modDef18553, disableColor: true };
     obj6.icon = closure_7(tmp2(1188).Icon, obj7);
     const intl = tmp2(1113).intl;
     obj6.label = intl.string(tmp2(1113).t["Yhi9/N"]);
     obj6.onPress = callback;
-    obj5.children = closure_7(tmp2(8249).RowButton, obj6);
+    obj5.children = closure_7(tmp2(8254).RowButton, obj6);
     canCustomizeGuild = closure_7(View, obj5);
   }
   const items5 = [canCustomizeGuild, ];
   const obj8 = { style: tmp.content, children: null };
   const obj9 = { source: null };
-  const obj4 = { paddingBottom: guild(17210).useYouBarTotalHeight(16) };
-  obj9.source = _modDef18514;
+  const obj4 = { paddingBottom: guild(17241).useYouBarTotalHeight(16) };
+  obj9.source = _modDef18554;
   const items6 = [closure_7(FastImageDefault, obj9), , , ];
   const obj10 = { color: "mobile-text-heading-primary", variant: "heading-sm/semibold", style: null, children: null };
   const items7 = [, ];

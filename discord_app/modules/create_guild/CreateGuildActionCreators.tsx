@@ -1,6 +1,6 @@
-// === Module 13288: create_guild/CreateGuildActionCreators ===
+// === Module 13303: create_guild/CreateGuildActionCreators ===
 
-// Module 13288 (create_guild/CreateGuildActionCreators)
+// Module 13303 (create_guild/CreateGuildActionCreators)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -22,7 +22,7 @@ let closure_5 = async function _createGuildFromTemplate() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

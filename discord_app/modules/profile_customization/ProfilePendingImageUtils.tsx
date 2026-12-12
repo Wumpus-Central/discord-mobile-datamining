@@ -1,8 +1,8 @@
-// === Module 16541: ProfilePendingImageUtils ===
+// === Module 16570: ProfilePendingImageUtils ===
 
-// Module 16541 (ProfilePendingImageUtils)
+// Module 16570 (ProfilePendingImageUtils)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7359 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7360 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/profile_customization/ProfilePendingImageUtils.tsx");

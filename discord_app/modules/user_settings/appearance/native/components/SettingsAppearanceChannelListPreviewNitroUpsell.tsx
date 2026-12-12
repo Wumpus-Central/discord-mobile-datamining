@@ -1,16 +1,16 @@
-// === Module 17446: SettingsAppearanceChannelListPreviewNitroUpsell ===
+// === Module 17484: SettingsAppearanceChannelListPreviewNitroUpsell ===
 
-// Module 17446 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 17484 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8756 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8761 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import module_1659 from "module_1659" /* 1659 */;
 
 require = fn;
@@ -108,7 +108,7 @@ let items3 = [tmp9, tmp10, tmp11];
 animationExiting.__closure = items3;
 animationExiting.__workletHash = 2573458161713;
 animationExiting.__initData = tmp8;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { nitroUpsell: null, nitroWheelIcon: null };
 let obj2 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

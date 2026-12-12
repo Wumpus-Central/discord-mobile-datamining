@@ -1,11 +1,12 @@
-// === Module 19219: ConjureClarification ===
+// === Module 19266: ConjureClarification ===
 
-// Module 19219 (ConjureClarification)
+// Module 19266 (ConjureClarification)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import conjureChatTurns from "conjureChatTurns" /* 7808 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -81,11 +82,21 @@ export function liveClarification(memo) {
     let sum = diff + 1;
     if (sum < memo.length) {
       while (true) {
-        if ("user" === memo[sum].role) {
+        let tmp5 = memo[sum];
+        if ("user" === tmp5.role) {
           if (null == settled_at) {
             break;
-          } else if (memo[sum].created_at > settled_at) {
+          } else if (tmp5.created_at > settled_at) {
             break;
+          }
+        }
+        if ("assistant" === tmp5.role) {
+          obj = conjureChatTurns;
+          if (!obj.isOutsideTurn(tmp5)) {
+            if (null == tmp5.in_reply_to) {
+              let tmp7Result = conjureChatTurns;
+              return null;
+            }
           }
         }
         sum = sum + 1;

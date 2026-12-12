@@ -2,7 +2,7 @@
 
 // Module 5750 (VisualEffectViewIOS)
 import VisualEffectViewNativeComponentDefault from "VisualEffectViewNativeComponent" /* 5752 */;
-import DeviceUtils from "DeviceUtils" /* 5199 */;
+import DeviceUtils from "DeviceUtils" /* 5201 */;
 import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5751 */;
 import size from "module_2" /* 2 */;
 

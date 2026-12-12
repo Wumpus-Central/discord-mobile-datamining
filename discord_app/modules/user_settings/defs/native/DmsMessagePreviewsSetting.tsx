@@ -1,20 +1,20 @@
-// === Module 17460: DmsMessagePreviewsSetting ===
+// === Module 17498: DmsMessagePreviewsSetting ===
 
-// Module 17460 (DmsMessagePreviewsSetting)
+// Module 17498 (DmsMessagePreviewsSetting)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9107 */;
-import useMessagePreviews from "useMessagePreviews" /* 17461 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9112 */;
+import useMessagePreviews from "useMessagePreviews" /* 17499 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SettingBuilders = fn(11869);
+const SettingBuilders = fn(11882);
 const radio = SettingBuilders.createRadio({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.OAOUoQ);
   },
-  parent: fn(8480).MobileUserSettings.APPEARANCE,
+  parent: fn(8485).MobileUserSettings.APPEARANCE,
   useValue: function useDMsMessagePreviewsValue() {
     return useMessagePreviews.useMessagePreviewSetting();
   },

@@ -1,6 +1,6 @@
-// === Module 11518: messages/MessagesUtils ===
+// === Module 11533: messages/MessagesUtils ===
 
-// Module 11518 (messages/MessagesUtils)
+// Module 11533 (messages/MessagesUtils)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
@@ -10,9 +10,9 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import Server from "Server" /* 2123 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5161 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5162 */;
-import ReactionUtils from "ReactionUtils" /* 5186 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5163 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5164 */;
+import ReactionUtils from "ReactionUtils" /* 5188 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
@@ -26,32 +26,32 @@ import QuestTypes from "QuestTypes" /* 6109 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
 import InteractionTypes from "InteractionTypes" /* 6177 */;
 import Client from "Client" /* 6559 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6684 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6783 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8273 */;
-import Tracking from "Tracking" /* 8275 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8308 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8451 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8452 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8456 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8666 */;
-import QuestActionCreators from "QuestActionCreators" /* 9732 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11519 */;
-import computeScrollData from "computeScrollData" /* 11560 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11561 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11564 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11565 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6685 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6784 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8278 */;
+import Tracking from "Tracking" /* 8280 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8456 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8461 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8671 */;
+import QuestActionCreators from "QuestActionCreators" /* 9738 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11534 */;
+import computeScrollData from "computeScrollData" /* 11575 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11576 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11579 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11580 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8433 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8438 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import NetworkStore from "NetworkStore" /* 5588 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -122,7 +122,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -157,7 +157,7 @@ let closure_24 = async function _handleTapNavBar(arg0) {
                 const findMessageIndexResult = findMessageIndex(SnowflakeUtilsDefault.castChannelIdAsMessageId(channel.id));
                 if (null == findMessageIndexResult) {
                   c3 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   const obj8 = { animated: !useReducedMotion };
                   NativeChatUtilsDefault.scrollTo(chatRef.current, findMessageIndexResult, obj8);
@@ -211,8 +211,8 @@ function parseVoiceStateChannelIdSummary(prop) {
   }
   return map;
 }
-let closure_5 = fn(9937).updateShouldShowJumpToPresentButton;
-const RowGeneratorConstants = fn(8411);
+let closure_5 = fn(9944).updateShouldShowJumpToPresentButton;
+const RowGeneratorConstants = fn(8416);
 ({ RowType: closure_15, Changeset: closure_16 } = RowGeneratorConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_17, MessageEmbedTypes: closure_18, MessageTypes: closure_19, Permissions: closure_20, MAX_MESSAGES_PER_CHANNEL: closure_21 } = Constants);

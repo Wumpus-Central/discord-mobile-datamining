@@ -1,19 +1,19 @@
-// === Module 8992: ICYMIUtils ===
+// === Module 8997: ICYMIUtils ===
 
-// Module 8992 (ICYMIUtils)
+// Module 8997 (ICYMIUtils)
 import util from "util" /* 1113 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8696 */;
-import ICYMITypes from "ICYMITypes" /* 8986 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8993 */;
-import generateHydrationId from "generateHydrationId" /* 9000 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9001 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9002 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8701 */;
+import ICYMITypes from "ICYMITypes" /* 8991 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
+import generateHydrationId from "generateHydrationId" /* 9005 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9006 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9007 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 8987 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 8992 */;
 
 require = fn;
 let closure_12 = async function _hydrateItems(arg0) {
@@ -27,7 +27,7 @@ let closure_12 = async function _hydrateItems(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -47,10 +47,10 @@ let closure_12 = async function _hydrateItems(arg0) {
             let obj2 = ICYMIActionCreatorsDefault;
             const hydratedAttempt = obj2.loadHydratedAttempt(generateHydrationId.generateHydrationId(closure_1, dependencyMap2));
             const found = substr.filter((item) => null == dependencyMap[item.id]);
-            const found1 = found.filter((type) => type.type === dependencyMap(8986).ICYMIItemTypes.MESSAGE);
+            const found1 = found.filter((type) => type.type === dependencyMap(8991).ICYMIItemTypes.MESSAGE);
             const mapped = found1.map((channel_id) => ({ channel_id: channel_id.data.channel_id, message_id: channel_id.data.message_id }));
             const mapped1 = found.map((type) => {
-              if (type.type === dependencyMap(8986).ICYMIItemTypes.MESSAGE) {
+              if (type.type === dependencyMap(8991).ICYMIItemTypes.MESSAGE) {
                 const message_context = type.data.message_context;
                 let reply_message_id;
                 if (message_context != null) {
@@ -86,7 +86,7 @@ let closure_12 = async function _hydrateItems(arg0) {
             });
             const _Boolean = Boolean;
             const found2 = mapped1.flat().filter(Boolean);
-            const found3 = found.filter((type) => type.type === dependencyMap(8986).ICYMIItemTypes.ACTIVITY);
+            const found3 = found.filter((type) => type.type === dependencyMap(8991).ICYMIItemTypes.ACTIVITY);
             const mapped2 = found3.map((data) => ({ user_id: data.data.user_id, content_id: data.data.content_id }));
             const flatResult = mapped1.flat();
             const obj7 = { messageItems: null, activityItems: null };
@@ -109,14 +109,14 @@ let closure_12 = async function _hydrateItems(arg0) {
         return obj;
       }
       c4 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp17) {
       c4 = tmp;
       throw tmp17;
     }
   }
 };
-const ThreadChannelRecord = fn(5095).ThreadChannelRecord;
+const ThreadChannelRecord = fn(5097).ThreadChannelRecord;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_9, GuildNSFWContentLevel: closure_10 } = Constants);
 const ICYMICustomScore = { UNKNOWN: 0, [0]: "UNKNOWN", DEFAULT: 1, [1]: "DEFAULT", MORE: 2, [2]: "MORE", LESS: 3, [3]: "LESS", MUTED: 4, [4]: "MUTED" };

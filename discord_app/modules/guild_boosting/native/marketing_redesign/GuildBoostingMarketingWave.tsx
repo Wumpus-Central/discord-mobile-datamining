@@ -1,9 +1,9 @@
-// === Module 15212: GuildBoostingMarketingWave ===
+// === Module 15232: GuildBoostingMarketingWave ===
 
-// Module 15212 (GuildBoostingMarketingWave)
+// Module 15232 (GuildBoostingMarketingWave)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5753 */;
-import inlineStyles from "inlineStyles" /* 8103 */;
+import inlineStyles from "inlineStyles" /* 8108 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

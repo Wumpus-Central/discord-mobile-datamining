@@ -1,11 +1,11 @@
-// === Module 18643: GuildsBarPendingGuildFolder ===
+// === Module 18683: GuildsBarPendingGuildFolder ===
 
-// Module 18643 (GuildsBarPendingGuildFolder)
-import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12382 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18623 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18630 */;
+// Module 18683 (GuildsBarPendingGuildFolder)
+import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12397 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18663 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18670 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 
 require = fn;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
@@ -16,9 +16,9 @@ let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPend
 export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(18630);
+  let obj = id(18670);
   importDefault = usePendingFolderGuildIdsDefault();
-  const guildsBarAnimatedWrapperStyles = id(18630).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: false });
+  const guildsBarAnimatedWrapperStyles = id(18670).useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: false });
   items = [SelectedGuildStore];
   const items1 = [id];
   const stateFromStores = id(504).useStateFromStores(items, () => {
@@ -52,10 +52,10 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
     onPress() {
       const result = id(5673).triggerHapticFeedback(id(5673).HapticFeedbackTypes.IMPACT_LIGHT);
       const obj = id(5673);
-      const result1 = closure_1(6634).toggleGuildFolderExpand(closure_1_0);
+      const result1 = closure_1(6635).toggleGuildFolderExpand(closure_1_0);
     }
   }), items2);
-  const obj4 = { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "IconComponent", overState: "Array", preventClipping: "Take Screenshot", config: "", externalChildren: "CIColorInvert", children: "CIColorMonochrome" };
+  const obj4 = { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: "Take Screenshot", config: "", externalChildren: "CIColorInvert", children: "CIColorMonochrome" };
   const obj3 = id(1659);
   obj4.id = "" + id;
   obj4.accessibilityActions = accessibilityActions;
@@ -69,9 +69,9 @@ export default noop.memo(function GuildsBarPendingGuildFolder(id) {
   let tmp8Result = null;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = jsx(tmp(18629).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
+    tmp8Result = jsx(tmp(18669).GuildsBarGuildFolderBG, { folderId: id, totalItems: childNodes.length });
   }
   obj4.externalChildren = tmp8Result;
-  obj4.children = jsx(id(15093).HourglassIcon, {});
-  return jsx(GuildsBarAnimatedItemWrapperDefault, { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "IconComponent", overState: "Array", preventClipping: "Take Screenshot", config: "", externalChildren: "CIColorInvert", children: "CIColorMonochrome" });
+  obj4.children = jsx(id(15112).HourglassIcon, {});
+  return jsx(GuildsBarAnimatedItemWrapperDefault, { id: null, accessibilityActions: null, onAccessibilityAction: null, selected: null, unread: false, circle: false, styles: null, label: null, sharedId: null, cutouts: "JSON", overState: "Array", preventClipping: "Take Screenshot", config: "", externalChildren: "CIColorInvert", children: "CIColorMonochrome" });
 });

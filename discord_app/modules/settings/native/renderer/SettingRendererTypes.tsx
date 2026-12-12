@@ -1,6 +1,6 @@
-// === Module 19841: SettingRendererTypes ===
+// === Module 19888: SettingRendererTypes ===
 
-// Module 19841 (SettingRendererTypes)
+// Module 19888 (SettingRendererTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/settings/native/renderer/SettingRendererTypes.tsx");

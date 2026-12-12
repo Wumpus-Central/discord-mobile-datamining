@@ -1,14 +1,14 @@
-// === Module 13304: GuildDirectoryPlaceholderRow ===
+// === Module 13319: GuildDirectoryPlaceholderRow ===
 
-// Module 13304 (GuildDirectoryPlaceholderRow)
+// Module 13319 (GuildDirectoryPlaceholderRow)
 import nativeDefault from "native" /* 575 */;
-import getChatPlaceholderRowWidthDefault from "getChatPlaceholderRowWidth" /* 13305 */;
+import getChatPlaceholderRowWidthDefault from "getChatPlaceholderRowWidth" /* 13320 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { row: { flexDirection: "row", padding: 16 }, rowInner: { flex: 1 }, placeholderAvatar: null, placeholderText: null, placeholderBody: null };
 let size = { width: 40, height: 40, borderRadius: nativeDefault.radii.sm, overflow: "hidden", marginRight: 16, backgroundColor: fn(6103).DARK_PRIMARY_500_LIGHT_PRIMARY_230 };
 obj.placeholderAvatar = size;

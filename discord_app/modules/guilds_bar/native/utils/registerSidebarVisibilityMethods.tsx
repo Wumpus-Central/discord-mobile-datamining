@@ -1,9 +1,9 @@
-// === Module 18431: registerSidebarVisibilityMethods ===
+// === Module 18471: registerSidebarVisibilityMethods ===
 
-// Module 18431 (registerSidebarVisibilityMethods)
+// Module 18471 (registerSidebarVisibilityMethods)
 import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9733 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9739 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const SortedGuildStore = SortedGuildStore2;

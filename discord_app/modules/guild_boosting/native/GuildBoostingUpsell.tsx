@@ -1,38 +1,38 @@
-// === Module 14178: GuildBoostingUpsell ===
+// === Module 14195: GuildBoostingUpsell ===
 
-// Module 14178 (GuildBoostingUpsell)
+// Module 14195 (GuildBoostingUpsell)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9230 */;
-import ReactionIcon from "ReactionIcon" /* 9523 */;
-import StarIcon from "StarIcon" /* 9884 */;
-import UploadIcon from "UploadIcon" /* 10133 */;
-import BoostGemIcon from "BoostGemIcon" /* 10137 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10243 */;
-import _modDef10314 from "module_10314" /* 10314 */;
-import _modDef10317 from "module_10317" /* 10317 */;
-import _modDef10318 from "module_10318" /* 10318 */;
-import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10357 */;
-import StickerIcon from "StickerIcon" /* 10945 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13538 */;
-import _modDef14157 from "module_14157" /* 14157 */;
-import _modDef14179 from "module_14179" /* 14179 */;
-import BoostTier3Icon from "BoostTier3Icon" /* 14180 */;
-import _modDef14182 from "module_14182" /* 14182 */;
-import _modDef14183 from "module_14183" /* 14183 */;
-import _modDef14184 from "module_14184" /* 14184 */;
-import _modDef14185 from "module_14185" /* 14185 */;
-import _modDef14186 from "module_14186" /* 14186 */;
-import _modDef14187 from "module_14187" /* 14187 */;
-import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14188 */;
-import PremiumSubscriptionPricingUpsellDefault from "PremiumSubscriptionPricingUpsell" /* 14192 */;
-import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14193 */;
-import PremiumSubscriptionUpsellDefault from "PremiumSubscriptionUpsell" /* 14194 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9235 */;
+import ReactionIcon from "ReactionIcon" /* 9528 */;
+import StarIcon from "StarIcon" /* 9891 */;
+import UploadIcon from "UploadIcon" /* 10140 */;
+import BoostGemIcon from "BoostGemIcon" /* 10144 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10250 */;
+import _modDef10321 from "module_10321" /* 10321 */;
+import _modDef10324 from "module_10324" /* 10324 */;
+import _modDef10325 from "module_10325" /* 10325 */;
+import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10364 */;
+import StickerIcon from "StickerIcon" /* 10958 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13554 */;
+import _modDef14174 from "module_14174" /* 14174 */;
+import _modDef14196 from "module_14196" /* 14196 */;
+import BoostTier3Icon from "BoostTier3Icon" /* 14197 */;
+import _modDef14199 from "module_14199" /* 14199 */;
+import _modDef14200 from "module_14200" /* 14200 */;
+import _modDef14201 from "module_14201" /* 14201 */;
+import _modDef14202 from "module_14202" /* 14202 */;
+import _modDef14203 from "module_14203" /* 14203 */;
+import _modDef14204 from "module_14204" /* 14204 */;
+import GuildSubscriptionNoGuilds from "GuildSubscriptionNoGuilds" /* 14205 */;
+import PremiumSubscriptionPricingUpsellDefault from "PremiumSubscriptionPricingUpsell" /* 14209 */;
+import GuildBoostingGuildListDefault from "GuildBoostingGuildList" /* 14210 */;
+import PremiumSubscriptionUpsellDefault from "PremiumSubscriptionUpsell" /* 14211 */;
 import noop from "module_19" /* 19 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 
@@ -42,7 +42,7 @@ get_ActivityIndicator = fn(17);
 const FractionalPremiumStates = fn(1391).FractionalPremiumStates;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { root: { paddingHorizontal: 16, paddingVertical: 32 }, title: { marginTop: 16 }, features: { marginTop: 16 }, cardText: { lineHeight: 20, marginTop: 8, textAlign: "center" }, guildList: { marginTop: 16 }, logoPremiumGuild: { resizeMode: "contain", width: "100%", height: 34, maxWidth: 320, marginTop: 16 }, imgPremiumGuild: { width: 95, height: 65 }, imgNoGuilds: { width: 178, height: 112, marginTop: 32 }, header: { alignItems: "center" }, upsell: { marginTop: 32, paddingTop: 16, borderTopWidth: 2 * StyleSheet.hairlineWidth, borderTopColor: nativeDefault.colors.BORDER_SUBTLE }, subscriptionUpsell: { marginTop: 32 } };
 let closure_8 = createStyles.createStyles(obj2);
 class FEATURES_PREMIUM_GUILD_USER {
@@ -94,15 +94,15 @@ export default function GuildBoostingUpsell(arg0) {
   const obj5 = { style: tmp.header, children: null };
   const obj6 = { style: tmp.imgPremiumGuild, source: null };
   const tmp8 = useThemeDefault();
-  obj6.source = _modDef10314;
+  obj6.source = _modDef10321;
   const items1 = [timestampProducer(FastImageDefault, obj6), , , ];
   const obj7 = { style: tmp.logoPremiumGuild, source: null };
   const tmp7Result = FastImageDefault;
   const tmp7Result5 = FastImageDefault;
   if (tmp2Result.isThemeDark(tmp8)) {
-    let tmp7Result6 = _modDef10317;
+    let tmp7Result6 = _modDef10324;
   } else {
-    tmp7Result6 = _modDef10318;
+    tmp7Result6 = _modDef10325;
   }
   obj7.source = tmp7Result6;
   items1[1] = timestampProducer(tmp7Result5, obj7);
@@ -131,30 +131,30 @@ export default function GuildBoostingUpsell(arg0) {
   const obj13 = { style: tmp.features, features: null };
   const obj14 = { icon: null, label: null, IconComponent: null, color: null };
   const tmp7Result7 = PremiumFeatureListDefault;
-  obj14.icon = _modDef14183;
+  obj14.icon = _modDef14200;
   const intl5 = util.intl;
   obj14.label = intl5.string(util.t.Ts7BVI);
   obj14.IconComponent = ReactionIcon.ReactionIcon;
   obj14.color = nativeDefault.unsafe_rawColors.PREMIUM_PERK_YELLOW;
   const items3 = [obj14, , , , ];
-  const obj15 = { icon: _modDef14184, label: null, IconComponent: null, color: null };
+  const obj15 = { icon: _modDef14201, label: null, IconComponent: null, color: null };
   const intl6 = util.intl;
   obj15.label = intl6.string(util.t.QcJbt6);
   obj15.IconComponent = StickerIcon.StickerIcon;
   obj15.color = nativeDefault.unsafe_rawColors.PREMIUM_PERK_PURPLE;
   items3[1] = obj15;
-  const obj16 = { icon: _modDef14185, label: null, color: "#4173da", IconComponent: null };
+  const obj16 = { icon: _modDef14202, label: null, color: "#4173da", IconComponent: null };
   const intl7 = util.intl;
   obj16.label = intl7.string(util.t.rFNkf5);
   obj16.IconComponent = HeadphonesIcon.HeadphonesIcon;
   items3[2] = obj16;
-  const obj17 = { icon: _modDef14186, label: null, IconComponent: null, color: null };
+  const obj17 = { icon: _modDef14203, label: null, IconComponent: null, color: null };
   const intl8 = util.intl;
   obj17.label = intl8.string(util.t["BpjjS/"]);
   obj17.IconComponent = UploadIcon.UploadIcon;
   obj17.color = nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK;
   items3[3] = obj17;
-  const obj18 = { icon: _modDef14187, label: null, IconComponent: null, color: null };
+  const obj18 = { icon: _modDef14204, label: null, IconComponent: null, color: null };
   const intl9 = util.intl;
   obj18.label = intl9.string(util.t["9g5Lgb"]);
   obj18.IconComponent = StarIcon.StarIcon;

@@ -1,22 +1,22 @@
-// === Module 11251: PlaintextResolvers ===
+// === Module 11264: PlaintextResolvers ===
 
-// Module 11251 (PlaintextResolvers)
+// Module 11264 (PlaintextResolvers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5192 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8647 */;
-import SlateUtils from "SlateUtils" /* 11252 */;
+import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8652 */;
+import SlateUtils from "SlateUtils" /* 11265 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -187,7 +187,7 @@ function matchesUser(arg0, arg1, username) {
   }
   return tmp;
 }
-let closure_8 = fn(5172).GUILD_SELECTABLE_CHANNELS_KEY;
+let closure_8 = fn(5174).GUILD_SELECTABLE_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const EmojiIntention = fn(1392).EmojiIntention;
 const size = fn(2);

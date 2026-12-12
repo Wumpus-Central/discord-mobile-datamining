@@ -1,6 +1,6 @@
-// === Module 9148: GuildScheduledEventModalActionCreators ===
+// === Module 9153: GuildScheduledEventModalActionCreators ===
 
-// Module 9148 (GuildScheduledEventModalActionCreators)
+// Module 9153 (GuildScheduledEventModalActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
@@ -9,19 +9,19 @@ import useAlertStore from "useAlertStore" /* 5684 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import ReportModals from "ReportModals" /* 8317 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9153 */;
-import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9158 */;
-import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9260 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10720 */;
-import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 14674 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import ReportModals from "ReportModals" /* 8322 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9158 */;
+import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9163 */;
+import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9265 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
+import restoreEventRecurrenceDefault from "restoreEventRecurrence" /* 14691 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5872 */;
 
 const require = globalThis.__r;
@@ -38,11 +38,11 @@ function openCreateOrEditGuildEventModal(guild, arg1) {
   if (null != recurrenceId) {
     _modDef38(null != guildEvent, "recurrence editing requires a guild event");
     const obj3 = { guildEvent, recurrenceId, onCloseModal: handleClose };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(9150, dependencyMap.paths), obj3, closure_13);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(9155, dependencyMap.paths), obj3, closure_13);
   } else {
     ActionSheetActionCreatorsDefault.hideAllActionSheets();
     const obj5 = { guild, targetChannel: tmp, initialGuildEvent: guildEvent, onCloseModal: handleClose };
-    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(9188, dependencyMap.paths), obj5, closure_13);
+    ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(9193, dependencyMap.paths), obj5, closure_13);
   }
 }
 let closure_21 = async function _transitionToEventDetailsFromInvite(arg0) {
@@ -56,7 +56,7 @@ let closure_21 = async function _transitionToEventDetailsFromInvite(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -97,7 +97,7 @@ let closure_21 = async function _transitionToEventDetailsFromInvite(arg0) {
           const obj = closure_131_0(closure_131_2[32]);
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp23) {
       c5 = tmp;
@@ -108,8 +108,8 @@ let closure_21 = async function _transitionToEventDetailsFromInvite(arg0) {
 let GuildScheduledEventStore = fn(5872);
 ({ isGuildEventEnded: closure_9, isGuildScheduledEventActive: closure_10 } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
-let closure_12 = fn(5097).GuildScheduledEventUserResponses;
-const GuildEventModalConstants = fn(9149);
+let closure_12 = fn(5099).GuildScheduledEventUserResponses;
+const GuildEventModalConstants = fn(9154);
 ({ CREATE_GUILD_EVENT_MODAL_KEY: map1, GUILD_EVENTS_LIST_ACTION_SHEET_KEY: closure_14, START_EVENT_MODAL_KEY: closure_15 } = GuildEventModalConstants);
 const Constants = fn(1071);
 ({ InstantInviteSources: closure_16, Permissions: closure_17, Routes: closure_18 } = Constants);
@@ -119,14 +119,14 @@ let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/G
 
 export { openCreateOrEditGuildEventModal };
 export function openGuildEventListActionSheet(guild) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9276, dependencyMap.paths), gesture, { guild });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(9281, dependencyMap.paths), gesture, { guild });
 }
 export function closeGuildEventListActionSheet() {
   ActionSheetActionCreatorsDefault.hideActionSheet(gesture);
 }
 export function openStartGuildEventModal(event, recurrenceId, onCloseActionSheet) {
   ActionSheetActionCreatorsDefault.hideAllActionSheets();
-  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14664, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet }, colors);
+  ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14681, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet }, colors);
 }
 export function openDeleteGuildEventActionSheet(eventId, guildId, recurrenceId) {
   const lazyResult = noop.lazy(() => event(paths[14])(paths[19], paths.paths));
@@ -332,7 +332,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
                 openRsvpPicker(guildScheduledEvent, recurrenceId) {
                   guildId(guild_id[15]).openLazy(id(guild_id[14])(guild_id[26], guild_id.paths), "GuildEventRsvpPickerActionSheet", { event: guildScheduledEvent, recurrenceId, guildId, onRsvp }, "stack");
                 },
-                onRsvp: "backgroundColor"
+                onRsvp: "round"
               });
             }
       };
@@ -356,7 +356,7 @@ export function showGuildEventModeratorActionSheet(event, arg1, recurrenceId) {
             obj2.label = intl2.string(tmp3(tmp4[23]).t.cK1GGY);
             obj2.onPress = function onPress() {
               ActionSheetActionCreatorsDefault.hideAllActionSheets();
-              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14664, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet: "t" }, colors);
+              ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(14681, dependencyMap.paths), { event, recurrenceId, onCloseActionSheet: "t" }, colors);
             };
             items.push(obj2);
           }

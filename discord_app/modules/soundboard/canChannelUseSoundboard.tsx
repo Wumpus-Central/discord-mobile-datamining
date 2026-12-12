@@ -1,9 +1,9 @@
-// === Module 14467: canChannelUseSoundboard ===
+// === Module 14484: canChannelUseSoundboard ===
 
-// Module 14467 (canChannelUseSoundboard)
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+// Module 14484 (canChannelUseSoundboard)
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 
 const require = globalThis.__r;
 

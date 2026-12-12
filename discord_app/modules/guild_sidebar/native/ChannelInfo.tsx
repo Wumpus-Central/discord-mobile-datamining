@@ -1,20 +1,20 @@
-// === Module 18483: ChannelInfo ===
+// === Module 18523: ChannelInfo ===
 
-// Module 18483 (ChannelInfo)
+// Module 18523 (ChannelInfo)
 import StageMediaHooks from "StageMediaHooks" /* 6079 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13030 */;
-import Badges from "Badges" /* 15789 */;
-import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18375 */;
-import showChannelBadgeDefault from "showChannelBadge" /* 18484 */;
-import ChannelBadgeDefault from "ChannelBadge" /* 18485 */;
-import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18488 */;
-import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18489 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13045 */;
+import Badges from "Badges" /* 15816 */;
+import GuildRoleSubscriptionGatedChannelIconDefault from "GuildRoleSubscriptionGatedChannelIcon" /* 18413 */;
+import showChannelBadgeDefault from "showChannelBadge" /* 18524 */;
+import ChannelBadgeDefault from "ChannelBadge" /* 18525 */;
+import ChannelItemEmbeddedActivitiesDefault from "ChannelItemEmbeddedActivities" /* 18528 */;
+import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18529 */;
 import noop from "module_19" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9794 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import NewChannelsStore from "NewChannelsStore" /* 9800 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 
 require = fn;
 function LimitAndDurationInfo(channel) {
@@ -46,7 +46,7 @@ function LimitAndDurationInfo(channel) {
     }
     obj3.video = hasVideo;
     obj3.channel = channel;
-    let tmp6Result = jsx(tmp(18376).ConnectedUserLimit, { userCount: voiceStatesCount, video: null, channel: null });
+    let tmp6Result = jsx(tmp(18414).ConnectedUserLimit, { userCount: voiceStatesCount, video: null, channel: null });
   } else {
     const obj4 = { channel };
     tmp6Result = <DurationInfo channel={channel} />;
@@ -69,7 +69,7 @@ function DurationInfo(channel) {
 const Constants = fn(1071);
 ({ GuildFeatures: closure_8, Permissions: closure_9, Fonts } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles({ activeTimestamp: { fontFamily: Fonts.CODE_NORMAL, fontSize: 12, lineHeight: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/ChannelInfo.tsx");
@@ -82,7 +82,7 @@ export default function ChannelInfo(channel) {
   ({ guild, mentionsCount, isNewChannel } = stateFromStoresObject);
   const tmp5 = useEmbeddedAppsForChannelDefault(channel);
   const obj = channel(504);
-  const postsWithUnreadsCount = channel(9115).useUnreadThreadsCountForParent(channel.guild_id, channel.id);
+  const postsWithUnreadsCount = channel(9120).useUnreadThreadsCountForParent(channel.guild_id, channel.id);
   if (showChannelBadgeDefault({ mentionsCount, isNewChannel, postsWithUnreadsCount, muted })) {
     const obj3 = { mentionCount: mentionsCount, isMentionLowImportance: stateFromStoresObject.isMentionLowImportance, isNewChannel, postsWithUnreadsCount: null, muted: null };
     let tmp18 = null;
@@ -115,7 +115,7 @@ export default function ChannelInfo(channel) {
           const obj4 = { embeddedApps: tmp5, muted };
           tmp11Result = jsx(ChannelItemEmbeddedActivitiesDefault, { embeddedApps: tmp5, muted });
         }
-        tmpResult2 = tmp(18487);
+        tmpResult2 = tmp(18527);
       }
     }
     if (null != isSubscriptionGated) {

@@ -1,6 +1,6 @@
-// === Module 16764: SettingsAgeGroupResetAlert ===
+// === Module 16793: SettingsAgeGroupResetAlert ===
 
-// Module 16764 (SettingsAgeGroupResetAlert)
+// Module 16793 (SettingsAgeGroupResetAlert)
 import _modDef3603 from "module_3603" /* 3603 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -25,7 +25,7 @@ export default function SettingsAgeGroupResetAlert() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -65,7 +65,7 @@ export default function SettingsAgeGroupResetAlert() {
           closure_128_0.goBack();
           dependencyMap = 0;
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp29) {
         if (tmp4 === dependencyMap) {

@@ -1,11 +1,11 @@
-// === Module 19382: permissions/PermissionUtils ===
+// === Module 19425: permissions/PermissionUtils ===
 
-// Module 19382 (permissions/PermissionUtils)
+// Module 19425 (permissions/PermissionUtils)
 import Constants from "Constants" /* 1082 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import _modDef4989 from "module_4989" /* 4989 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
 import size from "module_2" /* 2 */;
 
 function getGuildPermissionSpec(permissionOptions) {

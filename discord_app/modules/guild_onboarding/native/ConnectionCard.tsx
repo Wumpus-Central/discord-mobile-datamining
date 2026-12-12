@@ -1,11 +1,11 @@
-// === Module 7664: ConnectionCard ===
+// === Module 7665: ConnectionCard ===
 
-// Module 7664 (ConnectionCard)
-import ApplicationConnectionCardDefault from "ApplicationConnectionCard" /* 7665 */;
-import ProviderConnectionCardDefault from "ProviderConnectionCard" /* 7685 */;
+// Module 7665 (ConnectionCard)
+import ApplicationConnectionCardDefault from "ApplicationConnectionCard" /* 7666 */;
+import ProviderConnectionCardDefault from "ProviderConnectionCard" /* 7686 */;
 import noop from "module_19" /* 19 */;
 
-const OnboardingConnectionType = fn(7469).OnboardingConnectionType;
+const OnboardingConnectionType = fn(7470).OnboardingConnectionType;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding/native/ConnectionCard.tsx");

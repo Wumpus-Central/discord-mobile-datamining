@@ -1,15 +1,15 @@
-// === Module 18358: MessagesFlashList ===
+// === Module 18396: MessagesFlashList ===
 
-// Module 18358 (MessagesFlashList)
-import MessagesItemChannel from "MessagesItemChannel" /* 18287 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18297 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18298 */;
-import useMessagesData from "useMessagesData" /* 18301 */;
-import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18316 */;
-import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18353 */;
-import MessagesItemSeparatorDefault from "MessagesItemSeparator" /* 18354 */;
-import MessagesItemSuggestedFriendsHeaderDefault from "MessagesItemSuggestedFriendsHeader" /* 18355 */;
-import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18356 */;
+// Module 18396 (MessagesFlashList)
+import MessagesItemChannel from "MessagesItemChannel" /* 18325 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18335 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18336 */;
+import useMessagesData from "useMessagesData" /* 18339 */;
+import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18354 */;
+import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18391 */;
+import MessagesItemSeparatorDefault from "MessagesItemSeparator" /* 18392 */;
+import MessagesItemSuggestedFriendsHeaderDefault from "MessagesItemSuggestedFriendsHeader" /* 18393 */;
+import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18394 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,11 +1,11 @@
-// === Module 13146: CommandOptionView ===
+// === Module 13161: CommandOptionView ===
 
-// Module 13146 (CommandOptionView)
+// Module 13161 (CommandOptionView)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13149 */;
+import AppLauncherCommandOptionDefault from "AppLauncherCommandOption" /* 13164 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -13,7 +13,7 @@ const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let items = [fn(2123).ApplicationCommandOptionType.STRING, fn(2123).ApplicationCommandOptionType.INTEGER, fn(2123).ApplicationCommandOptionType.ATTACHMENT, fn(2123).ApplicationCommandOptionType.BOOLEAN, fn(2123).ApplicationCommandOptionType.MENTIONABLE, fn(2123).ApplicationCommandOptionType.USER, fn(2123).ApplicationCommandOptionType.ROLE, fn(2123).ApplicationCommandOptionType.CHANNEL, fn(2123).ApplicationCommandOptionType.NUMBER];
 const set = new Set(items);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { optionDescription: { marginTop: 4 }, optionErrorContainer: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_4, marginTop: 4 }, labelText: { marginBottom: 8 } };
 let closure_8 = createStyles.createStyles(obj2);
 let items1 = [fn(2123).ApplicationCommandOptionType.STRING, fn(2123).ApplicationCommandOptionType.INTEGER, fn(2123).ApplicationCommandOptionType.NUMBER];
@@ -30,7 +30,7 @@ export default function CommandOptionView(option) {
   const ReduceMotion = option(1659).ReduceMotion;
   const tmp5 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
   const obj = option(504);
-  const optionEnteringAnimation = option(13147).useOptionEnteringAnimation();
+  const optionEnteringAnimation = option(13162).useOptionEnteringAnimation();
   let fn = optionEnteringAnimation.registerAnimationCompleteCallback;
   if (set.has(option.type)) {
     if (option.required || isPreSelectedOption) {
@@ -60,8 +60,8 @@ export default function CommandOptionView(option) {
     const obj5 = {
       collapsable: false,
       entering: optionEnteringAnimation.EnteringAnimation,
-      exiting: tmp2(13147).ExitingAnimation,
-      layout: tmp2(13147).LayoutAnimation,
+      exiting: tmp2(13162).ExitingAnimation,
+      layout: tmp2(13162).LayoutAnimation,
       onLayout(arg0) {
           importDefault(arg0, option);
         },
@@ -99,7 +99,7 @@ export default function CommandOptionView(option) {
     items2[2] = closure_5(tmp2(5762).Text, obj9);
     if (hasItem) {
       const obj10 = { collapsable: false, entering: reduceMotionResult1, exiting: reduceMotionResult, style: tmp.optionErrorContainer, children: null };
-      const items3 = [closure_5(tmp2(6973).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
+      const items3 = [closure_5(tmp2(6974).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), ];
       const obj11 = { variant: "body-xs/medium", color: "text-feedback-critical", children: optionValidationResults[option.name].error };
       items3[1] = closure_5(tmp2(5762).Text, obj11);
       obj10.children = items3;
@@ -109,10 +109,10 @@ export default function CommandOptionView(option) {
     obj6.children = items2;
     obj5.children = closure_6(View, obj6);
     obj4.children = closure_5(_modDef1659.View, obj5);
-    obj3.children = closure_5(tmp2(13148).AwaitAnimationContext, obj4);
+    obj3.children = closure_5(tmp2(13163).AwaitAnimationContext, obj4);
     return closure_5(tmp2(1659).LayoutAnimationConfig, obj3);
   } else {
     return null;
   }
-  const tmp2Result = option(13147);
+  const tmp2Result = option(13162);
 };

@@ -1,11 +1,11 @@
-// === Module 19920: AccountLinkingCampaignActionCreators ===
+// === Module 19967: AccountLinkingCampaignActionCreators ===
 
-// Module 19920 (AccountLinkingCampaignActionCreators)
+// Module 19967 (AccountLinkingCampaignActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19915 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19962 */;
 
 require = fn;
 function toDetectableAppName(arg0) {
@@ -65,7 +65,7 @@ let closure_11 = async function _fetchAccountLinkingCampaignDetectableApps(arg0)
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -146,7 +146,7 @@ let closure_12 = async function _fetchAccountLinkingCampaigns() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -176,7 +176,7 @@ let closure_12 = async function _fetchAccountLinkingCampaigns() {
           closure_131_5 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -273,8 +273,8 @@ let closure_12 = async function _fetchAccountLinkingCampaigns() {
     }
   }
 };
-let closure_6 = fn(7670).AccountLinkingCampaignEndpoints;
-const set = new Set(Object.values(fn(15672).DetectableAppNames));
+let closure_6 = fn(7671).AccountLinkingCampaignEndpoints;
+const set = new Set(Object.values(fn(15694).DetectableAppNames));
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/application_account_linking/AccountLinkingCampaignActionCreators.tsx");
 

@@ -1,8 +1,8 @@
-// === Module 11045: useGetThreadDraftSettings ===
+// === Module 11058: useGetThreadDraftSettings ===
 
-// Module 11045 (useGetThreadDraftSettings)
+// Module 11058 (useGetThreadDraftSettings)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import DraftStore from "DraftStore" /* 8276 */;
+import DraftStore from "DraftStore" /* 8281 */;
 
 const require = globalThis.__r;
 

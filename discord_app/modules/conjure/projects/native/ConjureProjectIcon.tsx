@@ -1,14 +1,14 @@
-// === Module 13903: ConjureProjectIcon ===
+// === Module 13920: ConjureProjectIcon ===
 
-// Module 13903 (ConjureProjectIcon)
+// Module 13920 (ConjureProjectIcon)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import useToken from "useToken" /* 5753 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import MagicWandIcon from "MagicWandIcon" /* 10875 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11801 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11804 */;
+import MagicWandIcon from "MagicWandIcon" /* 10888 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11814 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 11817 */;
 import noop from "module_19" /* 19 */;
 
 const useConjureProjectIconDefault = useConjureProjectIcon;
@@ -19,7 +19,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const dependencyMap = { header: 20, list: 32, card: 40, dialog: 48 };
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_8 = createStyles.createStyles((width, borderRadius, width2) => {
   const obj = { frame: { width, height: width, borderRadius, overflow: "hidden", alignItems: "center", justifyContent: "center" }, image: { width, height: width }, border: null, glyph: null };
   const obj2 = {};
@@ -31,7 +31,7 @@ let closure_8 = createStyles.createStyles((width, borderRadius, width2) => {
   obj.glyph = { width: width2, height: width2 };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_9 = createStyles.createStyles((backgroundColor) => {
   const obj = { tile: { backgroundColor } };
   return obj;

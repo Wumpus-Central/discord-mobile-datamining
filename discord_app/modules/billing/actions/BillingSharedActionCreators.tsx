@@ -5,7 +5,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import BillingUtils from "BillingUtils" /* 5054 */;
+import BillingUtils from "BillingUtils" /* 5056 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
 import ClientBillingError2 from "ClientBillingError" /* 5995 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -23,7 +23,7 @@ let closure_7 = async function _validatePaymentSourceBillingAddress(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -106,7 +106,7 @@ let closure_10 = async function _createPaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -137,7 +137,7 @@ let closure_10 = async function _createPaymentSource(arg0) {
           closure_133_7 = undefined;
           c9 = 1;
           c10 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {

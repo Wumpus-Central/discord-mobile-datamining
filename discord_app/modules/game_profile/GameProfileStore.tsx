@@ -1,6 +1,6 @@
-// === Module 9405: GameProfileStore ===
+// === Module 9410: GameProfileStore ===
 
-// Module 9405 (GameProfileStore)
+// Module 9410 (GameProfileStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

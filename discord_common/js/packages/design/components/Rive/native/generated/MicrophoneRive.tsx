@@ -1,8 +1,8 @@
-// === Module 5390: MicrophoneRive ===
+// === Module 5392: MicrophoneRive ===
 
-// Module 5390 (MicrophoneRive)
-import BaseRive from "BaseRive" /* 5310 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5363 */;
+// Module 5392 (MicrophoneRive)
+import BaseRive from "BaseRive" /* 5312 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5365 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

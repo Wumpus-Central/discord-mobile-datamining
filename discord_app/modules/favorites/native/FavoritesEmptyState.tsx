@@ -1,22 +1,22 @@
-// === Module 19659: FavoritesEmptyState ===
+// === Module 19706: FavoritesEmptyState ===
 
-// Module 19659 (FavoritesEmptyState)
+// Module 19706 (FavoritesEmptyState)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3961 from "module_3961" /* 3961 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import FavoritesSpotIllustration from "FavoritesSpotIllustration" /* 10803 */;
-import PlusMediumIcon from "PlusMediumIcon" /* 13817 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13856 */;
+import FavoritesSpotIllustration from "FavoritesSpotIllustration" /* 10811 */;
+import PlusMediumIcon from "PlusMediumIcon" /* 13833 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13872 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_48 }, text: { textAlign: "center" } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

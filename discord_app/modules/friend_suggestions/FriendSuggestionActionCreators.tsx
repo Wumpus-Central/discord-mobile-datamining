@@ -1,6 +1,6 @@
-// === Module 9818: FriendSuggestionActionCreators ===
+// === Module 9824: FriendSuggestionActionCreators ===
 
-// Module 9818 (FriendSuggestionActionCreators)
+// Module 9824 (FriendSuggestionActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

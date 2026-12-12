@@ -1,6 +1,6 @@
-// === Module 18312: ? ===
+// === Module 18350: ? ===
 
-// Module 18312
+// Module 18350
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ActivitiesTogetherSpotIllustration-2x.png.js");

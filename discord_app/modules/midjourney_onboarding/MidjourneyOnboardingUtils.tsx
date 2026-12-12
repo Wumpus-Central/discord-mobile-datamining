@@ -1,12 +1,12 @@
-// === Module 15304: MidjourneyOnboardingUtils ===
+// === Module 15326: MidjourneyOnboardingUtils ===
 
-// Module 15304 (MidjourneyOnboardingUtils)
+// Module 15326 (MidjourneyOnboardingUtils)
 import initialize from "initialize" /* 504 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 
 require = fn;
-const MidjourneyOnboardingConstants = fn(15305);
+const MidjourneyOnboardingConstants = fn(15327);
 ({ MIDJOURNEY_BOT_ID: closure_4, MIDJOURNEY_GUILD_ID: hasOwnProperty } = MidjourneyOnboardingConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/midjourney_onboarding/MidjourneyOnboardingUtils.tsx");

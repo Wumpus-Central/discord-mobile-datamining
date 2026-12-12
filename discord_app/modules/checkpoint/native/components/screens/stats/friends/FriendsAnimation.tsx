@@ -1,17 +1,17 @@
-// === Module 12914: FriendsAnimation ===
+// === Module 12929: FriendsAnimation ===
 
-// Module 12914 (FriendsAnimation)
+// Module 12929 (FriendsAnimation)
 import _mod17 from "module_17" /* 17 */;
 import jsxProd from "jsxProd" /* 21 */;
 import initialize from "initialize" /* 504 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import UserUtils from "UserUtils" /* 5297 */;
-import CheckpointFriendsRive from "CheckpointFriendsRive" /* 5378 */;
+import UserUtils from "UserUtils" /* 5299 */;
+import CheckpointFriendsRive from "CheckpointFriendsRive" /* 5380 */;
 import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import UserStore from "UserStore" /* 1389 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

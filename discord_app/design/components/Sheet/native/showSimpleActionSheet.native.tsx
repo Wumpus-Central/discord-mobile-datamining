@@ -1,6 +1,6 @@
-// === Module 7706: Sheet/showSimpleActionSheet ===
+// === Module 7707: Sheet/showSimpleActionSheet ===
 
-// Module 7706 (Sheet/showSimpleActionSheet)
+// Module 7707 (Sheet/showSimpleActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
 
@@ -15,5 +15,5 @@ export function showSimpleActionSheet(key) {
   obj2.hideActionSheet = function hideActionSheet() {
     ActionSheetActionCreatorsDefault.hideActionSheet(key);
   };
-  obj.openLazy(key(2125)(7707, dependencyMap.paths), key, obj2, key.stackingBehavior);
+  obj.openLazy(key(2125)(7708, dependencyMap.paths), key, obj2, key.stackingBehavior);
 }

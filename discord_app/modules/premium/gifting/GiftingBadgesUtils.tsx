@@ -1,16 +1,16 @@
-// === Module 10497: GiftingBadgesUtils ===
+// === Module 10505: GiftingBadgesUtils ===
 
-// Module 10497 (GiftingBadgesUtils)
+// Module 10505 (GiftingBadgesUtils)
 import util from "util" /* 1113 */;
 import _modDef2977 from "module_2977" /* 2977 */;
-import BadgeId from "BadgeId" /* 8786 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8906 */;
+import BadgeId from "BadgeId" /* 8791 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8911 */;
 import noop from "module_19" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8901 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-let closure_5 = fn(8901).getSingleRequirementThreshold;
+let closure_5 = fn(8906).getSingleRequirementThreshold;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/gifting/GiftingBadgesUtils.tsx");
 
@@ -81,8 +81,8 @@ export function useIsEligibleToShowGiftingBadgeCoachmark() {
     return flag;
   });
   const obj2 = stateFromStores(504);
-  const result = stateFromStores(5273).useIsDismissibleContentDismissed_UNSAFE(stateFromStores(5074).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
-  const obj3 = stateFromStores(5273);
+  const result = stateFromStores(5275).useIsDismissibleContentDismissed_UNSAFE(stateFromStores(5076).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
+  const obj3 = stateFromStores(5275);
   const items1 = [BadgeDirectoryStore];
   let tmp4 = !result;
   const stateFromStores1 = stateFromStores(504).useStateFromStores(items1, () => badgeById.getBadgeById(stateFromStores(dependencyMap[8]).BadgeId.GIFTING));

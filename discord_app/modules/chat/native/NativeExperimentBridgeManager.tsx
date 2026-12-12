@@ -1,35 +1,32 @@
-// === Module 20970: NativeExperimentBridgeManager ===
+// === Module 21016: NativeExperimentBridgeManager ===
 
-// Module 20970 (NativeExperimentBridgeManager)
+// Module 21016 (NativeExperimentBridgeManager)
 import initialize from "initialize" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9831 */;
-import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11633 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20971 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9837 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9838 */;
+import YYTextReplacementExperiment from "YYTextReplacementExperiment" /* 11648 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21017 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 require = fn;
 function syncYYTextReplacementExperiment() {
   if (obj.isIOS()) {
     if (c9) {
-      const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
       result = YYTextReplacementExperiment.shouldEnableYYTextReplacement({ location: "NativeExperimentBridgeManager" });
-      let prop;
-      if (NSUserDefaultsBridge != null) {
-        prop = NSUserDefaultsBridge.setShouldEnableYYTextReplacement;
+      let tmp7 = null != NativeUserDefaultsModuleDefault;
+      if (tmp7) {
+        tmp7 = result !== result;
       }
-      let tmp8 = null != prop;
-      if (tmp8) {
-        tmp8 = result !== result;
-      }
-      if (tmp8) {
-        const result1 = NSUserDefaultsBridge.setShouldEnableYYTextReplacement(result);
+      if (tmp7) {
+        const result1 = NativeUserDefaultsModuleDefault.setShouldEnableYYTextReplacement(result);
+        const tmp5Result = NativeUserDefaultsModuleDefault;
       }
       const tmpResult = YYTextReplacementExperiment;
     }
@@ -47,7 +44,7 @@ let closure_11 = async function _initializeExperiments() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -78,7 +75,7 @@ let closure_11 = async function _initializeExperiments() {
         closure_128_9 = true;
         closure_128_10();
         c2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp10) {
       c2 = tmp;
@@ -89,29 +86,22 @@ let closure_11 = async function _initializeExperiments() {
 function updateIOSExperiments() {
   if (obj.isIOS()) {
     if (c9) {
-      const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
       result = YYTextReplacementExperiment.shouldEnableYYTextReplacement({ location: "NativeExperimentBridgeManager" });
-      let prop;
-      if (NSUserDefaultsBridge != null) {
-        prop = NSUserDefaultsBridge.setShouldEnableYYTextReplacement;
+      let tmp7 = null != NativeUserDefaultsModuleDefault;
+      if (tmp7) {
+        tmp7 = result !== result;
       }
-      let tmp8 = null != prop;
-      if (tmp8) {
-        tmp8 = result !== result;
-      }
-      if (tmp8) {
-        const result1 = NSUserDefaultsBridge.setShouldEnableYYTextReplacement(result);
+      if (tmp7) {
+        const result1 = NativeUserDefaultsModuleDefault.setShouldEnableYYTextReplacement(result);
+        const tmp5Result = NativeUserDefaultsModuleDefault;
       }
       const tmpResult = YYTextReplacementExperiment;
     }
   }
-  const NSUserDefaultsBridge2 = NativeModules.NSUserDefaultsBridge;
-  if (NSUserDefaultsBridge2 != null) {
-    const setShouldUseAnchoredChatScroller = NSUserDefaultsBridge2.setShouldUseAnchoredChatScroller;
-    if (setShouldUseAnchoredChatScroller != null) {
-      const result2 = setShouldUseAnchoredChatScroller(IOSAnchoredChatScrollerExperiment.shouldUseIOSAnchoredChatScroller({ location: "NativeExperimentBridgeManager" }));
-      const tmpResult2 = IOSAnchoredChatScrollerExperiment;
-    }
+  const obj4 = NativeUserDefaultsModuleDefault;
+  if (obj4 != null) {
+    const result2 = obj4.setShouldUseAnchoredChatScroller(IOSAnchoredChatScrollerExperiment.shouldUseIOSAnchoredChatScroller({ location: "NativeExperimentBridgeManager" }));
+    const tmpResult2 = IOSAnchoredChatScrollerExperiment;
   }
   const RNVVideo = NativeModules.RNVVideo;
   if (RNVVideo != null) {
@@ -138,7 +128,7 @@ function updateAndroidExperiments() {
   }
 }
 const NativeModules = fn(17).NativeModules;
-let MediaPlaybackExperiment = fn(8950);
+let MediaPlaybackExperiment = fn(8955);
 MediaPlaybackExperiment = MediaPlaybackExperiment.initializeMediaPlaybackExperiment();
 let c9 = false;
 !(function initializeExperiments() {

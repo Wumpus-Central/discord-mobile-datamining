@@ -1,19 +1,19 @@
-// === Module 12099: chat/formatPollMessageChatData ===
+// === Module 12115: chat/formatPollMessageChatData ===
 
-// Module 12099 (chat/formatPollMessageChatData)
+// Module 12115 (chat/formatPollMessageChatData)
 import util from "util" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5161 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5180 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5192 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5163 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5182 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;
 import _mod6015 from "module_6015" /* 6015 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9519 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12102 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9524 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12118 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -165,7 +165,7 @@ function computeBasicPollChatData(message, arg1, arg2) {
     return obj6;
   }
 }
-const getPollState = fn(11830).getPollState;
+const getPollState = fn(11843).getPollState;
 const Constants = fn(1071);
 ({ MessageStates: closure_10, EMPTY_STRING_SNOWFLAKE_ID } = Constants);
 const ThemeTypes = fn(1082).ThemeTypes;

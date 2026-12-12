@@ -1,34 +1,34 @@
-// === Module 11757: SafetyToolsActionSheet ===
+// === Module 11770: SafetyToolsActionSheet ===
 
-// Module 11757 (SafetyToolsActionSheet)
+// Module 11770 (SafetyToolsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import CircleXIcon from "CircleXIcon" /* 6979 */;
-import EyeSlashIcon2 from "EyeSlashIcon" /* 6983 */;
-import EyeIcon from "EyeIcon" /* 6985 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7719 */;
-import _modDef8658 from "module_8658" /* 8658 */;
-import HeartIcon from "HeartIcon" /* 8781 */;
-import _modDef8782 from "module_8782" /* 8782 */;
-import MusicIcon from "MusicIcon" /* 10635 */;
-import ShieldIcon from "ShieldIcon" /* 10873 */;
-import _modDef10874 from "module_10874" /* 10874 */;
-import FlagIcon from "FlagIcon" /* 11172 */;
-import _modDef11173 from "module_11173" /* 11173 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11727 */;
-import _modDef11766 from "module_11766" /* 11766 */;
-import _modDef11772 from "module_11772" /* 11772 */;
-import EducationIcon from "EducationIcon" /* 11773 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import CircleXIcon from "CircleXIcon" /* 6980 */;
+import EyeSlashIcon2 from "EyeSlashIcon" /* 6984 */;
+import EyeIcon from "EyeIcon" /* 6986 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7720 */;
+import _modDef8663 from "module_8663" /* 8663 */;
+import HeartIcon from "HeartIcon" /* 8786 */;
+import _modDef8787 from "module_8787" /* 8787 */;
+import MusicIcon from "MusicIcon" /* 10643 */;
+import ShieldIcon from "ShieldIcon" /* 10886 */;
+import _modDef10887 from "module_10887" /* 10887 */;
+import FlagIcon from "FlagIcon" /* 11185 */;
+import _modDef11186 from "module_11186" /* 11186 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11740 */;
+import _modDef11779 from "module_11779" /* 11779 */;
+import _modDef11785 from "module_11785" /* 11785 */;
+import EducationIcon from "EducationIcon" /* 11786 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 
 require = fn;
 const View = fn(17).View;
-const Constants = fn(11714);
+const Constants = fn(11727);
 ({ ACTION_SHEET_CONTEXT_MOBILE: closure_6, getSafetyToolsActionSheetKey: metroImportDefault, THROUGHLINE_URL: closure_8, NOFILTR_URL: closure_9, VIBING_WUMPUS_MODAL_KEY: closure_10 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1 }, actionRowGroup: { marginHorizontal: nativeDefault.space.PX_16, marginBottom: nativeDefault.space.PX_24 } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -71,7 +71,7 @@ export default function SafetyToolsActionSheet(channelId) {
     obj2.label = intl.string(util.t.ZSbbMJ);
     const intl2 = util.intl;
     obj2.subLabel = intl2.string(util.t.iNcsrW);
-    obj2.icon = _modDef8782;
+    obj2.icon = _modDef8787;
     obj2.IconComponent = HeartIcon.HeartIcon;
     obj2.trailing = tmp4;
     obj2.onPress = function onPress() {
@@ -89,12 +89,12 @@ export default function SafetyToolsActionSheet(channelId) {
       });
       trackAnalyticsEvent(channelId(warningType[11]).CtaEventTypes.USER_SAFETY_TOOLS_CTL);
     };
-    const obj3 = { label: null, subLabel: null, icon: null, IconComponent: null, onPress: null };
+    let obj3 = { label: null, subLabel: null, icon: null, IconComponent: null, onPress: null };
     const intl3 = util.intl;
     obj3.label = intl3.string(util.t.ZSbbMJ);
     const intl4 = util.intl;
     obj3.subLabel = intl4.string(util.t.S9O1ZZ);
-    obj3.icon = _modDef8782;
+    obj3.icon = _modDef8787;
     obj3.IconComponent = HeartIcon.HeartIcon;
     obj3.onPress = function onPress() {
       warningId(warningType[19]).openURL(shouldShowThroughlineLink);
@@ -105,7 +105,7 @@ export default function SafetyToolsActionSheet(channelId) {
     obj4.label = intl5.string(util.t.ZSbbMJ);
     const intl6 = util.intl;
     obj4.subLabel = intl6.string(util.t.g5uwC5);
-    obj4.icon = _modDef8782;
+    obj4.icon = _modDef8787;
     obj4.IconComponent = HeartIcon.HeartIcon;
     obj4.onPress = function onPress() {
       warningId(warningType[19]).openURL(closure_9);
@@ -119,14 +119,14 @@ export default function SafetyToolsActionSheet(channelId) {
     } else {
       stringResult = string(t.B7ZT06);
     }
-    let obj5 = { label: stringResult, subLabel: null, icon: null, IconComponent: null, disabled: null, onPress: null };
+    const obj5 = { label: stringResult, subLabel: null, icon: null, IconComponent: null, disabled: null, onPress: null };
     let stringResult1;
     if (!stateFromStores1) {
       const intl8 = util.intl;
       stringResult1 = intl8.string(util.t.fCfp49);
     }
     obj5.subLabel = stringResult1;
-    obj5.icon = importDefault(stateFromStores1 ? 6986 : 6984);
+    obj5.icon = importDefault(stateFromStores1 ? 6987 : 6985);
     if (stateFromStores1) {
       let EyeSlashIcon = EyeIcon.EyeIcon;
     } else {
@@ -157,27 +157,33 @@ export default function SafetyToolsActionSheet(channelId) {
     const obj7 = { label: string2Result, subLabel: null, icon: null, IconComponent: null, onPress: null };
     const intl10 = util.intl;
     obj7.subLabel = intl10.string(util.t.Lj37az);
-    obj7.icon = _modDef11766;
+    obj7.icon = _modDef11779;
     obj7.IconComponent = CircleXIcon.CircleXIcon;
     obj7.onPress = function onPress() {
       if (stateFromStores) {
-        let obj = { location: lastChannelMessage };
-        warningId(warningType[24]).unblockUser(recipientId, obj, closure_1_0);
         const tmpResult = warningId(warningType[24]);
-        const result = warningId(warningType[27]).showUnblockSuccessToast(recipientId, closure_1_0);
-        trackAnalyticsEvent(channelId(warningType[11]).CtaEventTypes.USER_SAFETY_TOOLS_UNBLOCK);
-        const obj5 = warningId(warningType[27]);
-      } else {
+        let obj = { location: lastChannelMessage };
         const obj2 = {
+          onSuccess() {
+              return warningId(warningType[27]).showUnblockSuccessToast(recipientId, channelId);
+            },
+          onError() {
+              return warningId(8015).showFailedToast();
+            }
+        };
+        tmpResult.unblockUser(recipientId, obj, closure_1_0, obj2);
+        trackAnalyticsEvent(channelId(warningType[11]).CtaEventTypes.USER_SAFETY_TOOLS_UNBLOCK);
+      } else {
+        const obj3 = {
           importer() {
               return channelId(warningType[18])(warningType[29], warningType.paths).then((result) => {
                 closure_0 = result.default;
-                return /* F146529 */ function() { ... };
+                return /* F146900 */ function() { ... };
               });
             },
           isDismissable: false
         };
-        warningId(warningType[28]).openLazy(obj2);
+        warningId(warningType[28]).openLazy(obj3);
         const tmpResult2 = warningId(warningType[28]);
       }
     };
@@ -187,7 +193,7 @@ export default function SafetyToolsActionSheet(channelId) {
     obj8.label = intl11.string(util.t.X27yhD);
     const intl12 = util.intl;
     obj8.subLabel = intl12.string(util.t["0tydOa"]);
-    obj8.icon = _modDef11173;
+    obj8.icon = _modDef11186;
     obj8.IconComponent = FlagIcon.FlagIcon;
     obj8.onPress = function onPress() {
       onClose();
@@ -202,7 +208,7 @@ export default function SafetyToolsActionSheet(channelId) {
     obj9.label = intl13.string(util.t.syuaPI);
     const intl14 = util.intl;
     obj9.subLabel = intl14.string(util.t.LLBnNk);
-    obj9.icon = _modDef8658;
+    obj9.icon = _modDef8663;
     obj9.IconComponent = MusicIcon.MusicIcon;
     obj9.trailing = tmp4;
     obj9.onPress = function onPress() {
@@ -221,7 +227,7 @@ export default function SafetyToolsActionSheet(channelId) {
     obj10.label = intl15.string(util.t["7LgVmt"]);
     const intl16 = util.intl;
     obj10.subLabel = intl16.string(util.t.pwoRjc);
-    obj10.icon = _modDef11772;
+    obj10.icon = _modDef11785;
     obj10.IconComponent = EducationIcon.EducationIcon;
     obj10.trailing = tmp4;
     obj10.onPress = function onPress() {
@@ -251,7 +257,7 @@ export default function SafetyToolsActionSheet(channelId) {
     const obj12 = { label: null, icon: null, IconComponent: null, trailing: null, onPress: null };
     const intl17 = util.intl;
     obj12.label = intl17.string(util.t.otdt24);
-    obj12.icon = _modDef10874;
+    obj12.icon = _modDef10887;
     obj12.IconComponent = ShieldIcon.ShieldIcon;
     obj12.trailing = tmp4;
     obj12.onPress = function onPress() {
@@ -291,7 +297,7 @@ export default function SafetyToolsActionSheet(channelId) {
       buttons = buttons.buttons;
       obj2.children = buttons.map((item, index) => {
         ({ label, subLabel, IconComponent, icon, trailing, onPress, disabled } = item);
-        return stateFromStores1(channelId(6856).TableRow, { label, subLabel, onPress, trailing, disabled, icon: stateFromStores1(channelId(6868).TableRowIcon, { source: icon, IconComponent }) }, index);
+        return stateFromStores1(channelId(6857).TableRow, { label, subLabel, onPress, trailing, disabled, icon: stateFromStores1(channelId(6869).TableRowIcon, { source: icon, IconComponent }) }, index);
       });
       obj.children = jsx(TableRowGroup.TableRowGroup, { hasIcons: true, children: null });
       return <View key={buttons.sectionKey} style={actionRowGroup.actionRowGroup}>{null}</View>;

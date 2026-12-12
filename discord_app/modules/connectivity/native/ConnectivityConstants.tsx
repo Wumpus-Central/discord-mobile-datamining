@@ -1,6 +1,6 @@
-// === Module 14382: ConnectivityConstants ===
+// === Module 14399: ConnectivityConstants ===
 
-// Module 14382 (ConnectivityConstants)
+// Module 14399 (ConnectivityConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/connectivity/native/ConnectivityConstants.tsx");

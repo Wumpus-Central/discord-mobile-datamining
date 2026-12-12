@@ -1,9 +1,9 @@
-// === Module 18621: GuildsBarDnDStore ===
+// === Module 18661: GuildsBarDnDStore ===
 
-// Module 18621 (GuildsBarDnDStore)
+// Module 18661 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
-import _mod5157 from "module_5157" /* 5157 */;
+import _mod5159 from "module_5159" /* 5159 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import identity from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
@@ -16,7 +16,7 @@ let c5 = -1;
 const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
   _require = arg0;
   closure_1 = arg1;
-  let obj = { dragSpecs: "Boolean", overSpecs: "fileBytes", dropSpecs: "AnalyticEvents", dragRegion: require("module_1659").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 120000, scrollPosition: null, windowSize: "\u{1F966}", setStateShallow: 10, dropStart: 488, dropComplete: 900000 };
+  let obj = { dragSpecs: "Boolean", overSpecs: "fileFinishedImporting", dropSpecs: "AnalyticEvents", dragRegion: require("module_1659").makeMutable({ min: 0, max: 0 }), gestureState: null, dragDropInProgress: null, listInsets: 12, scrollPosition: 12, windowSize: null, setStateShallow: null, dropStart: 0, dropComplete: "No Output Devices" };
   let obj2 = require("module_1659");
   obj.gestureState = require("module_1659").makeMutable(obj);
   let obj3 = require("module_1659");
@@ -55,7 +55,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
       const error = new Error("GuildsBarDnDStore.dropStart: you cannot start a drop while an existing drop is in progress");
       throw error;
     } else {
-      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "IconComponent" }));
+      dropSpecs(1265).batchUpdates(() => dropSpecs({ dropSpecs, dragSpecs: "t", overSpecs: "JSON" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(timeout);
       const _setTimeout = setTimeout;
@@ -80,7 +80,7 @@ const withEqualityFn = identity.createWithEqualityFn((arg0, arg1) => {
     obj2.data = { gestureState: gestureState.get(), dropSpecs, dragSpecs };
     obj.addBreadcrumb(obj2);
     if (null != dropSpecs) {
-      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "fileFinishedImporting" }));
+      ReactBatchUpdates.batchUpdates(() => closure_1_0({ dropSpecs: "fill" }));
       const _clearTimeout = clearTimeout;
       clearTimeout(c5);
       if (null == dragSpecs) {
@@ -109,7 +109,7 @@ export function useItemDragState(guildId, flag) {
     ({ dragSpecs, overSpecs, dropSpecs, dragDropInProgress } = arg0);
     if (null == dragSpecs) {
       if (null == dropSpecs) {
-        const obj2 = { isDragTarget: false, dragState: "fileBytes", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
+        const obj2 = { isDragTarget: false, dragState: "fileFinishedImporting", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
         return obj2;
       }
     }
@@ -198,7 +198,7 @@ export function useItemDragState(guildId, flag) {
     obj.itemSize = num;
     obj.dragDropInProgress = dragDropInProgress;
     return obj;
-  }, _mod5157.shallow);
+  }, _mod5159.shallow);
 }
 export function useFolderBGHeightOffset(arg0) {
   closure_0 = arg0;

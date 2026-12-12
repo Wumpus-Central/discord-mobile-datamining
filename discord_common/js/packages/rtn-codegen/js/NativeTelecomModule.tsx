@@ -1,6 +1,6 @@
-// === Module 20496: NativeTelecomModule ===
+// === Module 20543: NativeTelecomModule ===
 
-// Module 20496 (NativeTelecomModule)
+// Module 20543 (NativeTelecomModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

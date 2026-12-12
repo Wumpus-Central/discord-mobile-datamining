@@ -4,11 +4,11 @@
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import DiscordNativeDefault from "DiscordNative" /* 5052 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 15991 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 15993 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 15995 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 15996 */;
+import DiscordNativeDefault from "DiscordNative" /* 5054 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16019 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 16021 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16023 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16024 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
@@ -26,7 +26,7 @@ let closure_49 = async function _migrateDefaultStorage() {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -287,7 +287,7 @@ const ClipsConstants = fn(6574);
 ({ CLIPS_HARDWARE_CLASSIFICATION_VERSION: metroImportDefault, ClipSaveTypes: closure_8, ClipsUserEducationType: closure_9, ClipsLogger: closure_10, MAX_SIMULTANEOUS_SAVE_CLIP_OPERATIONS: closure_11, ClipsHardwareClassification: closure_12, ClipsSaveNoOpReason: map1, ClipsEnabledSettingsSource: closure_14, ClipsAutoDeleteScope, ClipsLengthSettings, DEFAULT_CLIPS_AUTO_DELETE_DAYS, DEFAULT_CLIPS_BITRATE_PERCENT } = ClipsConstants);
 const Constants = fn(1071);
 ({ MessageAttachmentFlags: closure_15, MessageReferenceTypes: closure_16, VoiceFlags: closure_17 } = Constants);
-const StreamSettingsConstants = fn(5548);
+const StreamSettingsConstants = fn(5546);
 const ApplicationStreamFPS = StreamSettingsConstants.ApplicationStreamFPS;
 let c19 = "default";
 let c20 = "Discord Clips";
@@ -316,9 +316,9 @@ const map5 = new Map();
 const map6 = new Map();
 const map7 = new Map();
 let closure_45 = [];
-let clipsSettings = { clipsEnabled: false, storageLocation: "default", clipsQuality: { resolution: StreamSettingsConstants.ApplicationStreamResolutions.RESOLUTION_1080, frameRate: ApplicationStreamFPS.FPS_60, bitratePercent: DEFAULT_CLIPS_BITRATE_PERCENT }, clipsLength: ClipsLengthSettings.SECONDS_30, remindersEnabled: true, decoupledClipsEnabled: false, maxAutoClips: 20, clipSignals: { enableDistributedSignals: true, enableGameSignals: true }, debugTooltipsEnabled: false, enableAutoclipping: "formatToPlainString", showPovClipsInGallery: null, autoDeleteEnabled: null, autoDeleteScope: ClipsAutoDeleteScope.AUTO, autoDeleteAfterDays: DEFAULT_CLIPS_AUTO_DELETE_DAYS };
+let clipsSettings = { clipsEnabled: false, storageLocation: "default", clipsQuality: { resolution: StreamSettingsConstants.ApplicationStreamResolutions.RESOLUTION_1080, frameRate: ApplicationStreamFPS.FPS_60, bitratePercent: DEFAULT_CLIPS_BITRATE_PERCENT }, clipsLength: ClipsLengthSettings.SECONDS_30, remindersEnabled: true, decoupledClipsEnabled: false, maxAutoClips: 20, clipSignals: { enableDistributedSignals: true, enableGameSignals: true }, debugTooltipsEnabled: false, enableAutoclipping: "String", showPovClipsInGallery: null, autoDeleteEnabled: null, autoDeleteScope: ClipsAutoDeleteScope.AUTO, autoDeleteAfterDays: DEFAULT_CLIPS_AUTO_DELETE_DAYS };
 let obj2 = { lastShownAt: null, dontShowAgain: false };
-obj2 = { clipsSettings, hardwareClassification: null, hardwareClassificationVersion: 0, clipsDefaultSettingsState: fn(15991).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE, hasAutoEnabledClipsForHardware: false, newClipIds: [], hasClips: false, hasTakenDecoupledClip: false, clipsEducationState: { dismissedAt: null, numberOfGamesLaunchedSinceDismissal: 0, numberOfTimesDismissed: 0 }, largeLibraryPromptState: obj2 };
+obj2 = { clipsSettings, hardwareClassification: null, hardwareClassificationVersion: 0, clipsDefaultSettingsState: fn(16019).INITIAL_CLIPS_DEFAULT_SETTINGS_STATE, hasAutoEnabledClipsForHardware: false, newClipIds: [], hasClips: false, hasTakenDecoupledClip: false, clipsEducationState: { dismissedAt: null, numberOfGamesLaunchedSinceDismissal: 0, numberOfTimesDismissed: 0 }, largeLibraryPromptState: obj2 };
 const DeviceSettingsStore = initializeDefault.DeviceSettingsStore;
 class ClipsStoreClass extends DeviceSettingsStore {
 }
@@ -483,9 +483,9 @@ prototype["isClipsEnabledForUser"] = function isClipsEnabledForUser(userId) {
   }
   return flag;
 };
-prototype["isVoiceRecordingAllowedForUser"] = function isVoiceRecordingAllowedForUser(id) {
+prototype["isVoiceRecordingAllowedForUser"] = function isVoiceRecordingAllowedForUser(arg0) {
   let flag;
-  if (dependencyMap2[id] != null) {
+  if (dependencyMap2[arg0] != null) {
     flag = tmp.allowVoiceRecording;
   }
   if (flag == null) {
@@ -999,7 +999,7 @@ const clipsStoreClass = new ClipsStoreClass(DispatcherDefault, {
     sum = sum + 1;
     map.delete(id.id);
     for (const item10017 of tmp6) {
-      let removeClipResult = item10017.removeClip(arg0.id);
+      let removeClipResult = item10017.removeClip(arg0.id, arg0.source);
       continue;
     }
     delete tmp3[tmp2];

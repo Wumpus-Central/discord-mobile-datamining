@@ -1,6 +1,6 @@
-// === Module 8509: GuildBoostingUtils ===
+// === Module 8514: GuildBoostingUtils ===
 
-// Module 8509 (GuildBoostingUtils)
+// Module 8514 (GuildBoostingUtils)
 import util from "util" /* 1113 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -9,13 +9,13 @@ import PremiumUtilsAll from "PremiumUtils" /* 2180 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import _modDef3795 from "module_3795" /* 3795 */;
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
-import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8511 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8512 */;
-import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8515 */;
+import PremiumGuildOverrides from "PremiumGuildOverrides" /* 8516 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8517 */;
+import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8520 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8510 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8515 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import apply from "apply" /* 12 */;
 
@@ -794,7 +794,7 @@ export function getNextPremiumTierForSubscriberCount(arg0) {
 }
 export const TierMarkerPositions = obj3;
 export function getGuildBoostingProgressBarFillFactor(c0) {
-  totalAvailableBoostsCount = totalAvailableBoostsCount(8523).getGuildPowerupBoostLevelProgress(_require.id);
+  totalAvailableBoostsCount = totalAvailableBoostsCount(8528).getGuildPowerupBoostLevelProgress(_require.id);
   let NONE = reversed.find((item) => totalAvailableBoostsCount >= AppliedGuildBoostsRequiredForBoostedGuildTier[item]);
   if (NONE == null) {
     NONE = BoostedGuildTiers.NONE;

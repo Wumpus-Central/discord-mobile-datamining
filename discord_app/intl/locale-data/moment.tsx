@@ -1,6 +1,6 @@
-// === Module 5022: moment ===
+// === Module 5024: moment ===
 
-// Module 5022 (moment)
+// Module 5024 (moment)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import size from "module_2" /* 2 */;
 
@@ -8,79 +8,79 @@ const result = size.fileFinishedImporting("intl/locale-data/moment.tsx");
 
 export const momentLocales = {
   bg() {
-    return asyncRequireImpl(5023, dependencyMap.paths);
-  },
-  cs() {
-    return asyncRequireImpl(5024, dependencyMap.paths);
-  },
-  da() {
     return asyncRequireImpl(5025, dependencyMap.paths);
   },
-  de() {
+  cs() {
     return asyncRequireImpl(5026, dependencyMap.paths);
   },
-  el() {
+  da() {
     return asyncRequireImpl(5027, dependencyMap.paths);
   },
-  () => asyncRequireImpl(5028, dependencyMap.paths),
-  () => asyncRequireImpl(5029, dependencyMap.paths),
-  () => asyncRequireImpl(5029, dependencyMap.paths),
+  de() {
+    return asyncRequireImpl(5028, dependencyMap.paths);
+  },
+  el() {
+    return asyncRequireImpl(5029, dependencyMap.paths);
+  },
+  () => asyncRequireImpl(5030, dependencyMap.paths),
+  () => asyncRequireImpl(5031, dependencyMap.paths),
+  () => asyncRequireImpl(5031, dependencyMap.paths),
   fi() {
-    return asyncRequireImpl(5030, dependencyMap.paths);
-  },
-  fr() {
-    return asyncRequireImpl(5031, dependencyMap.paths);
-  },
-  hr() {
     return asyncRequireImpl(5032, dependencyMap.paths);
   },
-  hu() {
+  fr() {
     return asyncRequireImpl(5033, dependencyMap.paths);
   },
-  it() {
+  hr() {
     return asyncRequireImpl(5034, dependencyMap.paths);
   },
-  ja() {
+  hu() {
     return asyncRequireImpl(5035, dependencyMap.paths);
   },
-  ko() {
+  it() {
     return asyncRequireImpl(5036, dependencyMap.paths);
   },
-  lt() {
+  ja() {
     return asyncRequireImpl(5037, dependencyMap.paths);
   },
-  nl() {
+  ko() {
     return asyncRequireImpl(5038, dependencyMap.paths);
   },
-  no() {
+  lt() {
     return asyncRequireImpl(5039, dependencyMap.paths);
   },
-  pl() {
+  nl() {
     return asyncRequireImpl(5040, dependencyMap.paths);
   },
-  () => asyncRequireImpl(5041, dependencyMap.paths),
-  ro() {
+  no() {
+    return asyncRequireImpl(5041, dependencyMap.paths);
+  },
+  pl() {
     return asyncRequireImpl(5042, dependencyMap.paths);
   },
-  ru() {
-    return asyncRequireImpl(5043, dependencyMap.paths);
+  () => asyncRequireImpl(5043, dependencyMap.paths),
+  ro() {
+    return asyncRequireImpl(5044, dependencyMap.paths);
   },
-  () => asyncRequireImpl(5044, dependencyMap.paths),
-  th() {
+  ru() {
     return asyncRequireImpl(5045, dependencyMap.paths);
   },
-  tr() {
-    return asyncRequireImpl(5046, dependencyMap.paths);
-  },
-  uk() {
+  () => asyncRequireImpl(5046, dependencyMap.paths),
+  th() {
     return asyncRequireImpl(5047, dependencyMap.paths);
   },
-  vi() {
+  tr() {
     return asyncRequireImpl(5048, dependencyMap.paths);
   },
-  () => asyncRequireImpl(5049, dependencyMap.paths),
-  () => asyncRequireImpl(5050, dependencyMap.paths),
+  uk() {
+    return asyncRequireImpl(5049, dependencyMap.paths);
+  },
+  vi() {
+    return asyncRequireImpl(5050, dependencyMap.paths);
+  },
+  () => asyncRequireImpl(5051, dependencyMap.paths),
+  () => asyncRequireImpl(5052, dependencyMap.paths),
   hi() {
-    return asyncRequireImpl(5051, dependencyMap.paths);
+    return asyncRequireImpl(5053, dependencyMap.paths);
   }
 };

@@ -1,9 +1,9 @@
-// === Module 15818: VoicePanelStreamPreview ===
+// === Module 15845: VoicePanelStreamPreview ===
 
-// Module 15818 (VoicePanelStreamPreview)
+// Module 15845 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14553 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14570 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -21,7 +21,7 @@ let closure_9 = module_1659.createAnimatedComponent(Pressable);
 let module_1659 = module_1659_mod;
 let closure_10 = module_1659.createAnimatedComponent(fn(5776).Button);
 let closure_11 = { duration: 200 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { roundedCard: null, streamPreviewImage: null, ownStreamTextContainer: null, ownStreamText: null };
 let size = { position: "absolute", alignItems: "center", justifyContent: "center", width: "100%", height: "100%", backgroundColor: nativeDefault.colors.VOICE_VIDEO_VIDEO_TILE_BACKGROUND };
 obj.roundedCard = size;

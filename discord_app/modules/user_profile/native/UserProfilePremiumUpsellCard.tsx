@@ -1,14 +1,14 @@
-// === Module 16700: UserProfilePremiumUpsellCard ===
+// === Module 16729: UserProfilePremiumUpsellCard ===
 
-// Module 16700 (UserProfilePremiumUpsellCard)
+// Module 16729 (UserProfilePremiumUpsellCard)
 import Text_Text from "Text/Text" /* 5762 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7360 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16613 */;
-import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16699 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16642 */;
+import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16728 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

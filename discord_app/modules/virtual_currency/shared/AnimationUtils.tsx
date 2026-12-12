@@ -1,6 +1,6 @@
-// === Module 10451: AnimationUtils ===
+// === Module 10459: AnimationUtils ===
 
-// Module 10451 (AnimationUtils)
+// Module 10459 (AnimationUtils)
 import size from "module_2" /* 2 */;
 
 const ORB_LOTTIE_COUNTER_ANIMATION_FACTORS = { EARN: 0.25, SPEND: 0.3 };

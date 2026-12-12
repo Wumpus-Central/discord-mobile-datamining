@@ -1,6 +1,6 @@
-// === Module 8621: PremiumSubscriptionTrialUtil ===
+// === Module 8626: PremiumSubscriptionTrialUtil ===
 
-// Module 8621 (PremiumSubscriptionTrialUtil)
+// Module 8626 (PremiumSubscriptionTrialUtil)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;

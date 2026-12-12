@@ -1,6 +1,6 @@
-// === Module 19957: LaunchPad ===
+// === Module 20004: LaunchPad ===
 
-// Module 19957 (LaunchPad)
+// Module 20004 (LaunchPad)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -8,28 +8,28 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import Pressables from "Pressables" /* 6865 */;
-import AutocompleterDefault from "Autocompleter" /* 9027 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9038 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 13846 */;
-import RouteManagerDefault from "RouteManager" /* 14574 */;
-import DevToolsNavigator from "DevToolsNavigator" /* 16530 */;
+import Pressables from "Pressables" /* 6866 */;
+import AutocompleterDefault from "Autocompleter" /* 9032 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9043 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 13862 */;
+import RouteManagerDefault from "RouteManager" /* 14591 */;
+import DevToolsNavigator from "DevToolsNavigator" /* 16559 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5672 */;
-import ChannelListStore from "ChannelListStore" /* 9788 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 10914 */;
+import ChannelListStore from "ChannelListStore" /* 9794 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 10927 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9737 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15714 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9743 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15741 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 
 const require = globalThis.__r;
 
@@ -66,17 +66,17 @@ function createAndAppendChannel(item10022, set, items) {
   }
 }
 const View = fn(17).View;
-let NavigationHistoryStore = fn(10914);
+let NavigationHistoryStore = fn(10927);
 ({ CHANNEL_PREFIX: closure_8, getIdFromHistoryItem: closure_9, GUILD_PREFIX: closure_10 } = NavigationHistoryStore);
 let NavigationHistoryStore = NavigationHistoryStore_mod;
-const ChannelRecord = fn(5095);
+const ChannelRecord = fn(5097);
 ({ isGuildSelectableChannelType: map1, isGuildVocalChannelType: closure_14 } = ChannelRecord);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_25, GuildFeatures: closure_26 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_27, jsxs: closure_28 } = jsxProd);
 const md = nativeDefault.radii.md;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { wrapper: { flexGrow: 0, marginHorizontal: 16, marginBottom: 16, flexShrink: 1, borderRadius: 24, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexDirection: "column", justifyContent: "flex-start", alignItems: "stretch", overflow: "hidden" }, launchPadContent: { flex: -1, overflow: "hidden", borderBottomLeftRadius: 24, borderBottomRightRadius: 24 }, header: { paddingHorizontal: 16, paddingTop: 16, flexDirection: "row", flexShrink: 0, flexGrow: 0 }, subheader: { flexGrow: 1, flexShrink: 1, flexDirection: "row", alignItems: "center", alignSelf: "center", paddingStart: 8 }, tabs: null, tab: null, tabSelected: null };
 let obj3 = { flexGrow: 0, marginHorizontal: 16, marginBottom: 16, flexShrink: 1, borderRadius: 24, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flexDirection: "column", justifyContent: "flex-start", alignItems: "stretch", overflow: "hidden" };
 obj.tabs = { marginStart: 8, flexDirection: "row", flexShrink: 0, backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT, borderRadius: md, padding: 5, alignItems: "stretch", justifyContent: "center", gap: 5, borderWidth: 1, borderColor: nativeDefault.colors.INPUT_BORDER_DEFAULT };
@@ -213,7 +213,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   const obj5 = { style: tmp.header, children: null };
   if (tab === constants3.SEARCH) {
     const obj6 = { size: "md", returnKeyType: "done", ref: searchRef, onChange: tab.updateQuery, autoComplete: "off", spellCheck: false, autoFocus: false };
-    let tmp24 = closure_27(tmp2(7420).SearchBar, obj6);
+    let tmp24 = closure_27(tmp2(7421).SearchBar, obj6);
     let tmp23 = closure_27;
   } else if (tab === constants3.MEMBERS) {
     const obj7 = { text: null };
@@ -303,7 +303,7 @@ let closure_35 = noop.memo(function LaunchPadHeader(tab) {
   return closure_28(sharedValue, obj5);
 });
 const results = [];
-let items = [fn(9026).AutocompleterResultTypes.GUILD, fn(9026).AutocompleterResultTypes.TEXT_CHANNEL, fn(9026).AutocompleterResultTypes.GROUP_DM, fn(9026).AutocompleterResultTypes.VOICE_CHANNEL, fn(9026).AutocompleterResultTypes.USER];
+let items = [fn(9031).AutocompleterResultTypes.GUILD, fn(9031).AutocompleterResultTypes.TEXT_CHANNEL, fn(9031).AutocompleterResultTypes.GROUP_DM, fn(9031).AutocompleterResultTypes.VOICE_CHANNEL, fn(9031).AutocompleterResultTypes.USER];
 let closure_39 = { code: "(function LaunchPadTsx3(){let[sharedState]=this.__closure;return sharedState.get()===0;})" };
 let closure_40 = { code: "(function LaunchPadTsx4(hidden,prevHidden){let[scheduleOnRN,clearQuery,cancelTimeout]=this.__closure;if(hidden===prevHidden)return;if(hidden&&hidden!==prevHidden){scheduleOnRN(clearQuery);}else if(!hidden&&hidden!==prevHidden){scheduleOnRN(cancelTimeout);}})" };
 let obj5 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -751,14 +751,14 @@ export default noop.memo(function LaunchPad(arg0) {
   let tmp59Result = 0 === str.trim().length && first3 === constants3.SEARCH;
   if (tmp59Result) {
     const obj9 = { selectedGuildId: first1, setSelectedGuild: tmp22, unreadPrivateChannelIds: stateFromStores, unreadGuilds: stateFromStoresArray, guildHistory: memo, visible };
-    tmp59Result = closure_27(tmp43(19958), obj9);
+    tmp59Result = closure_27(tmp43(20005), obj9);
   }
   items20[1] = tmp59Result;
   const obj10 = { style: tmp.launchPadContent, children: null };
   if (first3 === constants3.SEARCH) {
     if (tmp56) {
       const obj11 = { results, query: str };
-      let tmp59Result2 = closure_27(tmp16(19965).SearchResults, obj11);
+      let tmp59Result2 = closure_27(tmp16(20012).SearchResults, obj11);
     }
     obj10.children = tmp59Result2;
     items20[2] = closure_27(View, obj10);
@@ -785,13 +785,13 @@ export default noop.memo(function LaunchPad(arg0) {
     obj12.history = channelHistory;
     obj12.expandedHistory = tmp3;
     obj12.toggleExpandedHistory = callback;
-    tmp59Result2 = closure_27(tmp16(19965).InitialResults, obj12);
+    tmp59Result2 = closure_27(tmp16(20012).InitialResults, obj12);
   } else if (first3 === constants3.DEV_TOOLS) {
-    tmp59Result2 = closure_27(tmp43(17930), {});
+    tmp59Result2 = closure_27(tmp43(17968), {});
   } else if (first3 === constants3.MEMBERS) {
-    tmp59Result2 = closure_27(tmp43(19978), {});
+    tmp59Result2 = closure_27(tmp43(20025), {});
   } else {
-    tmp59Result2 = closure_27(tmp43(19979), {});
+    tmp59Result2 = closure_27(tmp43(20026), {});
   }
   tmp56 = str.trim().length > 0;
 });

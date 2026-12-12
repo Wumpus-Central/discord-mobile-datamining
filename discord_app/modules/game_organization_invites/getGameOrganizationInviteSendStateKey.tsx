@@ -1,6 +1,6 @@
-// === Module 12193: getGameOrganizationInviteSendStateKey ===
+// === Module 12209: getGameOrganizationInviteSendStateKey ===
 
-// Module 12193 (getGameOrganizationInviteSendStateKey)
+// Module 12209 (getGameOrganizationInviteSendStateKey)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteSendStateKey.tsx");

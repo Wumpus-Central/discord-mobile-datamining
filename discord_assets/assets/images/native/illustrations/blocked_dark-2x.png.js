@@ -1,6 +1,6 @@
-// === Module 16834: ? ===
+// === Module 16863: ? ===
 
-// Module 16834
+// Module 16863
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/blocked_dark-2x.png.js");

@@ -1,13 +1,13 @@
-// === Module 9974: application_commands/ApplicationCommandBuiltIns ===
+// === Module 9981: application_commands/ApplicationCommandBuiltIns ===
 
-// Module 9974 (application_commands/ApplicationCommandBuiltIns)
+// Module 9981 (application_commands/ApplicationCommandBuiltIns)
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
-let obj = { id: "-15", untranslatedName: "leave", displayName: "leave", type: fn(2123).ApplicationCommandType.CHAT, inputType: fn(8310).ApplicationCommandInputType.BUILT_IN, applicationId: fn(6729).BuiltInSectionId.BUILT_IN };
+let obj = { id: "-15", untranslatedName: "leave", displayName: "leave", type: fn(2123).ApplicationCommandType.CHAT, inputType: fn(8315).ApplicationCommandInputType.BUILT_IN, applicationId: fn(6730).BuiltInSectionId.BUILT_IN };
 Object.defineProperty(obj, "untranslatedDescription", {
   get: () => {
     const intl = require("util").intl;
@@ -60,8 +60,8 @@ obj.execute = function execute(arg0, channel) {
         MessageActionCreatorsDefault.sendBotMessage(channel.id, intl.string(require("util").t["YOsuT/"]));
       }
     };
-    const result = channel(9975).openLeaveGroupDMConfirmationAlert(obj6);
-    const tmp4Result = channel(9975);
+    const result = channel(9982).openLeaveGroupDMConfirmationAlert(obj6);
+    const tmp4Result = channel(9982);
   }
 };
 const items = [obj];

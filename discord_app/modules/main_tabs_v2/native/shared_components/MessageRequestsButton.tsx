@@ -1,16 +1,16 @@
-// === Module 18285: MessageRequestsButton ===
+// === Module 18323: MessageRequestsButton ===
 
-// Module 18285 (MessageRequestsButton)
+// Module 18323 (MessageRequestsButton)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import IconButton from "IconButton" /* 8100 */;
-import _modDef10772 from "module_10772" /* 10772 */;
-import IconActionButton from "IconActionButton" /* 14702 */;
-import _mod18286 from "module_18286" /* 18286 */;
+import IconButton from "IconButton" /* 8105 */;
+import _modDef10780 from "module_10780" /* 10780 */;
+import IconActionButton from "IconActionButton" /* 14719 */;
+import _mod18324 from "module_18324" /* 18324 */;
 import noop from "module_19" /* 19 */;
-import MessageRequestStore from "MessageRequestStore" /* 5432 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5433 */;
+import MessageRequestStore from "MessageRequestStore" /* 5430 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
 
 const IconActionButtonDefault = IconActionButton;
 
@@ -32,12 +32,12 @@ function MessageRequestAnimation(color) {
       }
     }
   }, items2);
-  return metroImportDefault(_mod18286.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
+  return metroImportDefault(_mod18324.MessageRequestLottie, { ref, color: color.color, size: "sm", autoPlay: true });
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles({ buttonContainer: { position: "relative" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/MessageRequestsButton.tsx");
@@ -82,7 +82,7 @@ export default function MessageRequestsButton(alternateVariant) {
     obj3.children = items2;
     return React5(View, obj3);
   } else {
-    const obj6 = { source: _modDef10772, IconComponent: MessageRequestAnimation, accessibilityLabel: null, buttonText: null, badge: null, badgePosition: "right" };
+    const obj6 = { source: _modDef10780, IconComponent: MessageRequestAnimation, accessibilityLabel: null, buttonText: null, badge: null, badgePosition: "right" };
     const intl = util.intl;
     obj6.accessibilityLabel = intl.string(util.t.e7GWjQ);
     let str2;

@@ -1,13 +1,13 @@
-// === Module 18057: FeaturedCategorySubblock ===
+// === Module 18095: FeaturedCategorySubblock ===
 
-// Module 18057 (FeaturedCategorySubblock)
+// Module 18095 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8345 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 18052 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 18090 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8346 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
 
 const FastImageDefault = tmp12(5958);
 require = fn;
@@ -16,7 +16,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, UserSettingsSections: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles({ container: { position: "relative" }, bannerImage: { width: "100%", aspectRatio: 2.237580993520518, resizeMode: "contain" }, limitedTimeBadge: { position: "absolute", bottom: "68%", left: "3%", zIndex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/native/FeaturedCategorySubblock.tsx");
@@ -26,11 +26,11 @@ export default function _default(subblock) {
   const tmp = closure_9();
   importDefault = subblock(1506).useNavigation();
   let obj = subblock(1506);
-  dependencyMap = subblock(8745).useCollectiblesAnalyticsContext();
+  dependencyMap = subblock(8750).useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
-  let obj2 = subblock(8745);
-  closure_3 = subblock(9563).useIsInImprovedMobileShopLoading();
-  const obj3 = subblock(9563);
+  let obj2 = subblock(8750);
+  closure_3 = subblock(9568).useIsInImprovedMobileShopLoading();
+  const obj3 = subblock(9568);
   items = [closure_3];
   const stateFromStores = subblock(504).useStateFromStores(items, () => CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId));
   let obj4 = subblock(504);
@@ -47,8 +47,8 @@ export default function _default(subblock) {
     const _Date = Date;
     date = new Date(unpublishedAt);
   }
-  let obj6 = { onChange: subblock(18048).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
-  let obj5 = subblock(18048);
+  let obj6 = { onChange: subblock(18086).useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange, children: null };
+  let obj5 = subblock(18086);
   const obj7 = { accessibilityRole: "button", accessibilityLabel: null, accessibilityHint: null, activeOpacity: 0.8, androidRippleConfig: null, hitSlop: 8, onPress: null, style: null, children: null };
   const intl = tmp2(1113).intl;
   obj7.accessibilityLabel = intl.formatToPlainString(subblock(1113).t.FNtLb3, { category: subblock.name });
@@ -118,13 +118,13 @@ export default function _default(subblock) {
   }
   const items1 = [tmp11Result, ];
   const obj9 = { radius: nativeDefault.radii.lg };
-  let result = subblock(8358).shouldShowLimitedTimeBadge(date);
+  let result = subblock(8363).shouldShowLimitedTimeBadge(date);
   if (result) {
     const obj12 = { style: tmp.limitedTimeBadge };
-    result = closure_7(tmp2(8758).LimitedTimeBadge, obj12);
+    result = closure_7(tmp2(8763).LimitedTimeBadge, obj12);
   }
   items1[1] = result;
   obj7.children = items1;
-  obj6.children = closure_8(subblock(6865).PressableOpacity, obj7);
+  obj6.children = closure_8(subblock(6866).PressableOpacity, obj7);
   return closure_7(tmp13, obj6);
 };

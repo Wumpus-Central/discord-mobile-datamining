@@ -1,7 +1,7 @@
-// === Module 6702: KeyboardAwareView ===
+// === Module 6703: KeyboardAwareView ===
 
-// Module 6702 (KeyboardAwareView)
-import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6704 */;
+// Module 6703 (KeyboardAwareView)
+import useKeyboardAnimatedValueDefault from "useKeyboardAnimatedValue" /* 6705 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
@@ -32,8 +32,8 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
     let keyboardType = tmp(5829).getKeyboardType();
     let num2 = 0;
     if (keyboardType !== tmp(1632).KeyboardTypes.SYSTEM) {
-      num2 = tmp(6703).getCustomKeyboardHeight();
-      const tmpResult3 = tmp(6703);
+      num2 = tmp(6704).getCustomKeyboardHeight();
+      const tmpResult3 = tmp(6704);
     }
     systemKeyboardHeight = num2;
     const tmpResult = tmp(5829);
@@ -49,8 +49,8 @@ export default noop.memo(function KeyboardAwareView(keyboardHeightOffset) {
       const keyboardType = c0(5829).getKeyboardType();
       let num = 0;
       if (keyboardType !== c0(1632).KeyboardTypes.SYSTEM) {
-        num = c0(6703).getCustomKeyboardHeight();
-        const tmp2Result2 = c0(6703);
+        num = c0(6704).getCustomKeyboardHeight();
+        const tmp2Result2 = c0(6704);
       }
       systemKeyboardHeight = num;
       const tmp2Result = c0(5829);

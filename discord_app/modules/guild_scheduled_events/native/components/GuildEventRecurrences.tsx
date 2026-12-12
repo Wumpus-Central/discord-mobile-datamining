@@ -1,10 +1,10 @@
-// === Module 9285: GuildEventRecurrences ===
+// === Module 9290: GuildEventRecurrences ===
 
-// Module 9285 (GuildEventRecurrences)
+// Module 9290 (GuildEventRecurrences)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9286 */;
-import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9288 */;
+import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9291 */;
+import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9293 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { marginTop: 16 }, scrollView: { marginTop: 8, marginBottom: 8, borderRadius: nativeDefault.radii.sm, maxHeight: 140 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

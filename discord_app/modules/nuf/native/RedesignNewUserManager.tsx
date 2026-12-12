@@ -1,14 +1,14 @@
-// === Module 20417: RedesignNewUserManager ===
+// === Module 20464: RedesignNewUserManager ===
 
-// Module 20417 (RedesignNewUserManager)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
-import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20418 */;
+// Module 20464 (RedesignNewUserManager)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+import isFullScreenVerificationModalRequiredDefault from "isFullScreenVerificationModalRequired" /* 20465 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5084 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5086 */;
 import NewUserStore from "NewUserStore" /* 5815 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 require = fn;
 function isBlockedByVerification() {
@@ -37,7 +37,7 @@ function isNewUserModalInStack() {
   }
   return someResult;
 }
-const ContactSyncModalStore = fn(13694);
+const ContactSyncModalStore = fn(13710);
 ({ initialize: closure_4, ContactSyncModes: hasOwnProperty } = ContactSyncModalStore);
 const prototype = function RedesignNewUserManager() {
   let applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -97,7 +97,7 @@ const prototype = function RedesignNewUserManager() {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               try {
@@ -160,7 +160,7 @@ const prototype = function RedesignNewUserManager() {
                           c3 = 0;
                           closure_0._isStartingOnboarding = false;
                           c5 = 3;
-                          return { value: "IconComponent", done: "IconComponent" };
+                          return { value: "JSON", done: "JSON" };
                         } else {
                           keyForOnboardingStep = closure_0(paths[11]).getKeyForOnboardingStep(onboardingStepIndex);
                           if (null != keyForOnboardingStep) {
@@ -184,7 +184,7 @@ const prototype = function RedesignNewUserManager() {
                         c3 = 0;
                         closure_0._isStartingOnboarding = false;
                         c5 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: "JSON" };
                       }
                     }
                   } else if (arg0 === 1) {
@@ -200,7 +200,7 @@ const prototype = function RedesignNewUserManager() {
                   c3 = 0;
                   closure_0._isStartingOnboarding = false;
                   c5 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } catch (tmp58) {
                 closure_2 = tmp58;

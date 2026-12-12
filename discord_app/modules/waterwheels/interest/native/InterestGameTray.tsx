@@ -1,14 +1,14 @@
-// === Module 18598: InterestGameTray ===
+// === Module 18638: InterestGameTray ===
 
-// Module 18598 (InterestGameTray)
+// Module 18638 (InterestGameTray)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import _modDef2689 from "module_2689" /* 2689 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import GameCoverDefault from "GameCover" /* 18588 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import GameCoverDefault from "GameCover" /* 18628 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -283,7 +283,7 @@ function TrayCover(game) {
   return ref(_modDef1659.View, obj6);
 }
 const View = fn(17).View;
-const InterestGamePickerConstants = fn(18568);
+const InterestGamePickerConstants = fn(18608);
 ({ MAX_SELECTIONS: closure_6, INTEREST_GAME_TRAY_CARD_HEIGHT: metroImportDefault, INTEREST_GAME_TRAY_HEIGHT } = InterestGamePickerConstants);
 ({ SCREEN_HORIZONTAL_PADDING: closure_9, TRAY_ENTER_MS: closure_10, TRAY_HELPER_ENTER: closure_11, TRAY_HELPER_ENTER_DELAY_MS: closure_12, TRAY_HELPER_ENTER_SCALE: map1, TRAY_HELPER_EXIT_MS: closure_14 } = InterestGamePickerConstants);
 const jsxProd = fn(21);
@@ -294,7 +294,7 @@ let obj = { 1: null, 3: [24], 5: null, 10: [8, 33, 64] };
 obj[5] = [8, 35, 56, 76, 101];
 obj[10] = [8, 30, 49, 65, 79, 92, 106, 123, 142, 164];
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = { tray: { flex: 1, minWidth: 66 + 2 * PX_8 }, viewportContainer: { flex: 1 }, viewport: { flex: 1 }, editViewportContainer: { marginBottom: -30 }, editViewport: { position: "absolute", bottom: 30, left: 0, right: 0, height: INTEREST_GAME_TRAY_HEIGHT }, item: null, art: null, helper: null };
 let merged = Object.assign(nativeDefault.shadows.SHADOW_HIGH);
 obj3.item = { position: "absolute", borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };

@@ -1,16 +1,16 @@
-// === Module 10832: ConjureServerPickerSheet ===
+// === Module 10841: ConjureServerPickerSheet ===
 
-// Module 10832 (ConjureServerPickerSheet)
+// Module 10841 (ConjureServerPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import TableRadioGroup from "TableRadioGroup" /* 6945 */;
-import TableRadioRow from "TableRadioRow" /* 6948 */;
-import Search_SearchBar from "Search/SearchBar" /* 7420 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
-import ActionSheet from "ActionSheet" /* 7708 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import TableRadioGroup from "TableRadioGroup" /* 6946 */;
+import TableRadioRow from "TableRadioRow" /* 6949 */;
+import Search_SearchBar from "Search/SearchBar" /* 7421 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
+import ActionSheet from "ActionSheet" /* 7709 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -18,7 +18,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { scroll: { flex: 1, minHeight: 0 }, list: { paddingBottom: nativeDefault.space.PX_64 }, empty: null };
 let obj3 = { paddingBottom: nativeDefault.space.PX_64 };
 obj2.empty = { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 };
@@ -125,7 +125,7 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
     ...memo.map((guild) => {
       const obj = { value: guild.id, label: guild.name, labelLineClamp: 1, icon: null };
       const obj2 = { guild, size: GuildIcon.GuildIconSizes.SMALL_32 };
-      obj.icon = closure_1_6(guilds(6707), obj2);
+      obj.icon = closure_1_6(guilds(6708), obj2);
       return closure_1_6(TableRadioRow.TableRadioRow, obj, guild.id);
     })
   ];

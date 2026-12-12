@@ -5,7 +5,7 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;
 function dropChannelIfEmpty(channelId, value) {

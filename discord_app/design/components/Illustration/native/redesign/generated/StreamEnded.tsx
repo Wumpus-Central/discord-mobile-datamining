@@ -1,9 +1,9 @@
-// === Module 20154: StreamEnded ===
+// === Module 20201: StreamEnded ===
 
-// Module 20154 (StreamEnded)
-import shared from "shared" /* 5249 */;
+// Module 20201 (StreamEnded)
+import shared from "shared" /* 5251 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import _mod9239 from "module_9239" /* 9239 */;
+import _mod9244 from "module_9244" /* 9244 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,43 +14,43 @@ const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/StreamEnded.tsx");
 
 export function getStreamEndedSource(theme) {
-  return _mod9239.getIllustrationSource(theme, {
+  return _mod9244.getIllustrationSource(theme, {
     dark() {
-      return require("module_20155");
+      return require("module_20202");
     },
     darker() {
-      return require("module_20156");
+      return require("module_20203");
     }
   });
 }
 export function useStreamEndedSource() {
   const obj = shared;
-  return _mod9239.getIllustrationSource(obj.useThemeContext().theme, {
+  return _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20155");
+      return require("module_20202");
     },
     darker() {
-      return require("module_20156");
+      return require("module_20203");
     }
   });
 }
 export function StreamEnded(arg0) {
   const obj = shared;
-  const illustrationSource = _mod9239.getIllustrationSource(obj.useThemeContext().theme, {
+  const illustrationSource = _mod9244.getIllustrationSource(obj.useThemeContext().theme, {
     dark() {
-      return require("module_20155");
+      return require("module_20202");
     },
     darker() {
-      return require("module_20156");
+      return require("module_20203");
     }
   });
   const obj4 = {};
   const obj3 = {
     dark() {
-      return require("module_20155");
+      return require("module_20202");
     },
     darker() {
-      return require("module_20156");
+      return require("module_20203");
     }
   };
   const merged = Object.assign(arg0);

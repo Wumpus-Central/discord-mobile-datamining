@@ -1,11 +1,11 @@
-// === Module 7685: ProviderConnectionCard ===
+// === Module 7686: ProviderConnectionCard ===
 
-// Module 7685 (ProviderConnectionCard)
+// Module 7686 (ProviderConnectionCard)
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import LinkIcon from "LinkIcon" /* 5967 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -56,7 +56,7 @@ export default function ProviderConnectionCard(connection) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -95,7 +95,7 @@ export default function ProviderConnectionCard(connection) {
             return obj;
           } else {
             v3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           v3 = tmp;

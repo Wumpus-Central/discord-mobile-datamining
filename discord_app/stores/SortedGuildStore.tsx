@@ -3,13 +3,13 @@
 // Module 6097 (SortedGuildStore)
 import _modDef38 from "module_38" /* 38 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
-import LurkingStore from "LurkingStore" /* 5175 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
+import LurkingStore from "LurkingStore" /* 5177 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6098 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;

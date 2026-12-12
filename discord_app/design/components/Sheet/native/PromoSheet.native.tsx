@@ -1,6 +1,6 @@
-// === Module 10800: PromoSheet ===
+// === Module 10808: PromoSheet ===
 
-// Module 10800 (PromoSheet)
+// Module 10808 (PromoSheet)
 import nativeDefault from "native" /* 575 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ let closure_3 = ["title", "description", "illustration", "graphic", "gradientCol
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { content: { paddingHorizontal: 20, position: "relative" }, title: { textAlign: "center" }, description: { textAlign: "center" }, illustration: { alignSelf: "stretch", alignItems: "center" }, graphic: { alignSelf: "center", maxWidth: nativeDefault.modules.mobile.PROMO_SHEET_GRAPHIC_MAX_WIDTH } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -24,7 +24,7 @@ export function PromoSheet(arg0) {
   const memo = noop.useMemo(() => null != gradientColor ? (function SheetBackground(arg0) {
     const obj = {};
     const merged = Object.assign(arg0);
-    obj.children = closure_2_7(gradientColor(8043).ExpressiveGradient, { offsetBottom: 0.25, color, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND });
+    obj.children = closure_2_7(gradientColor(8048).ExpressiveGradient, { offsetBottom: 0.25, color, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND });
     return closure_2_7(View, obj);
   }) : undefined, items);
   let obj = {};
@@ -36,7 +36,7 @@ export function PromoSheet(arg0) {
     const obj2 = {};
     const merged1 = Object.assign(graphic);
     obj2.style = tmp2.graphic;
-    let tmp4Result = closure_7(gradientColor(10801).Graphic, obj2);
+    let tmp4Result = closure_7(gradientColor(10809).Graphic, obj2);
   } else {
     tmp4Result = null;
     if (null != illustration) {
@@ -57,5 +57,5 @@ export function PromoSheet(arg0) {
   items1[2] = actions;
   obj6.children = items1;
   obj.children = closure_8(gradientColor(5761).Stack, obj6);
-  return closure_7(gradientColor(7652).BottomSheet, obj);
+  return closure_7(gradientColor(7653).BottomSheet, obj);
 }

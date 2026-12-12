@@ -1,6 +1,6 @@
-// === Module 7446: SMSBackupWarningAlert ===
+// === Module 7447: SMSBackupWarningAlert ===
 
-// Module 7446 (SMSBackupWarningAlert)
+// Module 7447 (SMSBackupWarningAlert)
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import noop from "module_19" /* 19 */;
 const require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_5 = createStyles.createStyles({ title: { textAlign: "center" }, body: { marginTop: 8, textAlign: "center", lineHeight: 18 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/account/native/SMSBackupWarningAlert.tsx");

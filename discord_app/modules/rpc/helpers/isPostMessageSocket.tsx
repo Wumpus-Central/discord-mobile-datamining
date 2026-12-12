@@ -1,6 +1,6 @@
-// === Module 7784: isPostMessageSocket ===
+// === Module 7785: isPostMessageSocket ===
 
-// Module 7784 (isPostMessageSocket)
+// Module 7785 (isPostMessageSocket)
 import Constants from "Constants" /* 5920 */;
 import size from "module_2" /* 2 */;
 

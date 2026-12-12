@@ -1,15 +1,15 @@
-// === Module 19409: useConjureServerChangeButtons ===
+// === Module 19452: useConjureServerChangeButtons ===
 
-// Module 19409 (useConjureServerChangeButtons)
+// Module 19452 (useConjureServerChangeButtons)
 import _modDef4381 from "module_4381" /* 4381 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const isProjectOwner = fn(5425).isProjectOwner;
+const isProjectOwner = fn(5423).isProjectOwner;
 let obj = { add_to_server: _modDef4381["7SD3ul"], remove_from_server: _modDef4381.ErhKil, change_server: _modDef4381["1E5/ay"] };
 let obj2 = { add_to_server: _modDef4381["Wy+mGW"], remove_from_server: _modDef4381.vUWHZe, change_server: _modDef4381.MfnSEe };
 const size = fn(2);

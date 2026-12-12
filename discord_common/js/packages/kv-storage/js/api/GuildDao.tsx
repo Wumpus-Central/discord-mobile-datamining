@@ -1,8 +1,8 @@
-// === Module 5132: GuildDao ===
+// === Module 5134: GuildDao ===
 
-// Module 5132 (GuildDao)
-import Table from "Table" /* 5125 */;
-import TableId from "TableId" /* 5127 */;
+// Module 5134 (GuildDao)
+import Table from "Table" /* 5127 */;
+import TableId from "TableId" /* 5129 */;
 import size from "module_2" /* 2 */;
 
 let GuildDao;

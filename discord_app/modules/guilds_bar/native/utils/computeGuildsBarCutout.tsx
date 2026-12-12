@@ -1,10 +1,10 @@
-// === Module 18634: computeGuildsBarCutout ===
+// === Module 18674: computeGuildsBarCutout ===
 
-// Module 18634 (computeGuildsBarCutout)
+// Module 18674 (computeGuildsBarCutout)
 import _mod17 from "module_17" /* 17 */;
 import native from "native" /* 1188 */;
-import ClipView from "ClipView" /* 8837 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18618 */;
+import ClipView from "ClipView" /* 8842 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18658 */;
 import size from "module_2" /* 2 */;
 
 const PixelRatio = _mod17.PixelRatio;

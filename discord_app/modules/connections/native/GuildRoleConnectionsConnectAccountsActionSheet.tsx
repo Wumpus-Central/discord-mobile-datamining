@@ -1,6 +1,6 @@
-// === Module 11948: GuildRoleConnectionsConnectAccountsActionSheet ===
+// === Module 11964: GuildRoleConnectionsConnectAccountsActionSheet ===
 
-// Module 11948 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 11964 (GuildRoleConnectionsConnectAccountsActionSheet)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -9,7 +9,7 @@ import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -19,30 +19,30 @@ import useChannelNameDefault from "useChannelName" /* 5858 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7689 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7690 */;
-import getConnectionsRolesDefault from "getConnectionsRoles" /* 7692 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import BotTagDefault from "BotTag" /* 9296 */;
-import _modDef11950 from "module_11950" /* 11950 */;
-import _modDef11951 from "module_11951" /* 11951 */;
-import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 11952 */;
-import _modDef11955 from "module_11955" /* 11955 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11961 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7690 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7691 */;
+import getConnectionsRolesDefault from "getConnectionsRoles" /* 7693 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import BotTagDefault from "BotTag" /* 9301 */;
+import _modDef11966 from "module_11966" /* 11966 */;
+import _modDef11967 from "module_11967" /* 11967 */;
+import OfficialConnectionIconDefault from "OfficialConnectionIcon" /* 11968 */;
+import _modDef11971 from "module_11971" /* 11971 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11977 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7609 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 
 require = fn;
 function PlatformIcon(platformType) {
@@ -429,7 +429,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
     if (null != bot) {
       tmp11 = new closure_11(application.bot);
     }
-    const officialApplicationIds = eligibilityStatesGroups(7690).officialApplicationIds;
+    const officialApplicationIds = eligibilityStatesGroups(7691).officialApplicationIds;
     let str;
     if (application != null) {
       str = application.id;
@@ -453,7 +453,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       tmp20 = tmp19 <= c8;
     }
     if (tmp3) {
-      const obj3 = { source: _modDef11950, style: closure_5.connectionsChecksGroupCheckmark };
+      const obj3 = { source: _modDef11966, style: closure_5.connectionsChecksGroupCheckmark };
       let tmp22Result = closure_1_29(tmp15(1188).Icon, obj3);
       let tmp24 = closure_1_29;
     } else if (tmp20) {
@@ -463,7 +463,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
       tmp22Result = closure_1_29(tmp15(5762).Text, obj4);
       tmp24 = closure_1_29;
     } else if (tmp8) {
-      const obj5 = { source: _modDef11951, style: closure_5.connectionsChecksGroupCaret };
+      const obj5 = { source: _modDef11967, style: closure_5.connectionsChecksGroupCaret };
       tmp22Result = closure_1_29(tmp15(1188).Icon, obj5);
       tmp24 = closure_1_29;
     } else {
@@ -586,7 +586,7 @@ function ConnectionsChecks(eligibilityStatesGroups) {
           },
         children: null
       };
-      const obj17 = { source: _modDef11955, size: tmp15(1188).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
+      const obj17 = { source: _modDef11971, size: tmp15(1188).Icon.Sizes.SMALL_20, style: closure_5.connectionsChecksGroupTextNameInfoIcon };
       obj16.children = tmp24(tmp15(1188).Icon, obj17);
       tmp24Result8 = tmp24(c7, obj16);
     }
@@ -642,7 +642,7 @@ function ConnectedUserAccountOptions(account) {
       _undefined(enabled);
       ConnectedAccountsActionCreatorsDefault.setFriendSync(account.type, account.id, enabled);
     };
-    tmp12 = closure_29(account(8247).FormSwitchRow, obj2);
+    tmp12 = closure_29(account(8252).FormSwitchRow, obj2);
   }
   let tmp15;
   if (set2.has(account.type)) {
@@ -655,7 +655,7 @@ function ConnectedUserAccountOptions(account) {
       closure_4(show_activity);
       ConnectedAccountsActionCreatorsDefault.setShowActivity(account.type, account.id, show_activity);
     };
-    tmp15 = closure_29(account(8247).FormSwitchRow, obj3);
+    tmp15 = closure_29(account(8252).FormSwitchRow, obj3);
   }
   let tmp18;
   if (true === value.hasMetadata) {
@@ -674,7 +674,7 @@ function ConnectedUserAccountOptions(account) {
       }
       const result = ConnectedAccountsActionCreatorsDefault.setMetadataVisibility(type, id, num);
     };
-    tmp18 = closure_29(account(8247).FormSwitchRow, obj5);
+    tmp18 = closure_29(account(8252).FormSwitchRow, obj5);
   }
   const obj6 = { style: tmp.accountConnectedPrivacyOptionsContainer, children: null };
   const obj7 = { label: null, value: null, onValueChange: null };
@@ -691,19 +691,19 @@ function ConnectedUserAccountOptions(account) {
     }
     ConnectedAccountsActionCreatorsDefault.setVisibility(type, id, num);
   };
-  items = [closure_29(account(8247).FormSwitchRow, obj7), tmp18, tmp15, tmp12];
+  items = [closure_29(account(8252).FormSwitchRow, obj7), tmp18, tmp15, tmp12];
   obj6.children = items;
   return closure_30(closure_8, obj6);
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: closure_6, Pressable: metroImportDefault, View: closure_8 } = get_ActivityIndicator);
-let Constants = fn(7691);
+let Constants = fn(7692);
 ({ MetadataFields: closure_17, OperatorTypes: closure_18, GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE: closure_19, GUILD_ROLE_CONNECTION_APPLICATION_IDENTITY_CONNECTION_TYPE: closure_20 } = Constants);
 Constants = fn(1071);
 ({ PlatformTypes: closure_21, UserSettingsSections: closure_22, AnalyticEvents: closure_23, MarketingURLs: closure_24, FRIEND_SYNC_PLATFORM_TYPES: closure_25, ACTIVITY_PLATFORM_TYPES: closure_26, Permissions: closure_27, EMPTY_STRING_SNOWFLAKE_ID: closure_28 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_29, jsxs: closure_30, Fragment: closure_31 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { padding: 12 }, connectionsChecksGroups: { marginTop: 16, flexDirection: "column" }, connectionsChecksGroup: { flexDirection: "row", borderColor: nativeDefault.colors.BORDER_SUBTLE, borderWidth: 2, borderRadius: nativeDefault.radii.md, paddingHorizontal: 16, paddingVertical: 20, marginBottom: 16, width: "100%", alignItems: "center", position: "relative" }, connectionsChecksGroupPassed: null, connectionsChecksGroupPlatformDisabled: null, connectionsChecksGroupRequirementsNotMet: null, connectionsChecksGroupTextContainer: null, connectionsChecksGroupTextNameContainer: null, connectionsChecksGroupTextNameInfoIcon: null, connectionsChecksGroupCheckmark: null, connectionsChecksGroupCaret: null, connectionsCheck: null, platformIcon: null, channelName: null, channelNameIcon: null, channelNameText: null, header: null, content: null, footerText: null, accountConnectedContainer: null, accountConnectedPreview: null, accountConnectedPreviewConnectedUserAccount: null, accountConnectedPrivacy: null, accountConnectedPrivacyOptionsContainer: null, roleGranted: null, roleGrantedName: null, verifiedIcon: null, channelsGranted: null, manageConnectionsButton: null, loading: null, appIcon: null, botTag: null };
 let obj3 = { flexDirection: "row", borderColor: nativeDefault.colors.BORDER_SUBTLE, borderWidth: 2, borderRadius: nativeDefault.radii.md, paddingHorizontal: 16, paddingVertical: 20, marginBottom: 16, width: "100%", alignItems: "center", position: "relative" };
 obj2.connectionsChecksGroupPassed = { borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -782,7 +782,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -811,7 +811,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
             return obj;
           } else {
             c0 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c0 = tmp;
@@ -1072,7 +1072,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                 const obj2 = { default: closure_1_40 };
                 const obj4 = { role, guildId, initialAttemptedPlatformType: platformType, initialAttemptedApplicationId: null, overrideUrl: null, onCloseModal: null };
                 let tmp7 = null;
-                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(11956).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
+                const guildRoleConnectionsConnectAccountsActionSheetKey = platformType(11972).makeGuildRoleConnectionsConnectAccountsActionSheetKey(role.id);
                 if (null != platformType) {
                   tmp7 = id;
                 }
@@ -1080,7 +1080,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
                 obj4.overrideUrl = { overrideUrl: prop }.overrideUrl;
                 obj4.onCloseModal = onCloseModal;
                 obj.openLazy(resolved, guildRoleConnectionsConnectAccountsActionSheetKey, obj4);
-                const obj3 = platformType(11956);
+                const obj3 = platformType(11972);
               },
               overrideUrl: null
             };

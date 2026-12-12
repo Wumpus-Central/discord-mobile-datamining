@@ -5,10 +5,10 @@ import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 5848 */;
 import ChannelUtils from "ChannelUtils" /* 5849 */;
 import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5887 */;
 import AgeGateUtils from "AgeGateUtils" /* 5904 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 
 const require = globalThis.__r;
 
@@ -105,8 +105,8 @@ function canWatchStream(basicChannel1, VoiceStateStore, GuildStore, PermissionSt
     return items1;
   }
 }
-const ChannelRecordBase = fn(5095).ChannelRecordBase;
-const GUILD_VOCAL_CHANNELS_KEY = fn(5172).GUILD_VOCAL_CHANNELS_KEY;
+const ChannelRecordBase = fn(5097).ChannelRecordBase;
+const GUILD_VOCAL_CHANNELS_KEY = fn(5174).GUILD_VOCAL_CHANNELS_KEY;
 const Permissions = fn(1071).Permissions;
 const StreamUnavailableReasons = { REMOTE_MODE: 0, [0]: "REMOTE_MODE", CHANNEL_FULL: 1, [1]: "CHANNEL_FULL", NO_PERMISSION: 2, [2]: "NO_PERMISSION", AGE_RESTRICTED: 3, [3]: "AGE_RESTRICTED" };
 const size = fn(2);

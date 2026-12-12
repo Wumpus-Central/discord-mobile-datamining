@@ -1,6 +1,6 @@
-// === Module 9265: ThrottledButton ===
+// === Module 9270: ThrottledButton ===
 
-// Module 9265 (ThrottledButton)
+// Module 9270 (ThrottledButton)
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import noop from "module_19" /* 19 */;
 

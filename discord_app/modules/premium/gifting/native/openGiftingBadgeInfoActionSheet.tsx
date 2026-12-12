@@ -1,6 +1,6 @@
-// === Module 10495: openGiftingBadgeInfoActionSheet ===
+// === Module 10503: openGiftingBadgeInfoActionSheet ===
 
-// Module 10495 (openGiftingBadgeInfoActionSheet)
+// Module 10503 (openGiftingBadgeInfoActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
@@ -8,5 +8,5 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/premium/gifting/native/openGiftingBadgeInfoActionSheet.tsx");
 
 export default function openGiftingBadgeInfoActionSheet() {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10496, dependencyMap.paths), "GiftingBadgeInfoActionSheet");
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(10504, dependencyMap.paths), "GiftingBadgeInfoActionSheet");
 };

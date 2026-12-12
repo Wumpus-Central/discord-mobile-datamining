@@ -11,12 +11,12 @@ import _modDef2175 from "module_2175" /* 2175 */;
 import PremiumSubscription from "PremiumSubscription" /* 2192 */;
 import _modDef2945 from "module_2945" /* 2945 */;
 import _modDef3795 from "module_3795" /* 3795 */;
-import BillingUtils from "BillingUtils" /* 5054 */;
-import DateUtils from "DateUtils" /* 5063 */;
+import BillingUtils from "BillingUtils" /* 5056 */;
+import DateUtils from "DateUtils" /* 5065 */;
 import openURLDefault from "openURL" /* 5946 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
-import CheckoutError from "CheckoutError" /* 11843 */;
-import useFPDurationLeft from "useFPDurationLeft" /* 14098 */;
+import CheckoutError from "CheckoutError" /* 11856 */;
+import useFPDurationLeft from "useFPDurationLeft" /* 14115 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -2181,7 +2181,7 @@ const frozen = Object.freeze({
     return skuId === regex.TIER_0 || skuId === regex.TIER_1 || skuId === regex.TIER_2;
   },
   getIntervalMonths,
-  getUserMaxFileSize: fn(9989).getUserMaxFileSize,
+  getUserMaxFileSize: fn(9996).getUserMaxFileSize,
   getSkuIdForPlan(planId) {
     if (null == dependencyMap2[planId]) {
       const _Error = Error;
@@ -2296,35 +2296,35 @@ const frozen = Object.freeze({
   calculateYearlyPlanMonthlyRateAmount,
   getDaysSincePremium,
   getDaysRemainingUntilSubscriptionCurrentPeriodEnds,
-  canUseAnimatedEmojis: fn(12164).canUseAnimatedEmojis,
-  canUseEmojisEverywhere: fn(12164).canUseEmojisEverywhere,
-  canUseSoundboardEverywhere: fn(12164).canUseSoundboardEverywhere,
-  canUseCustomCallSounds: fn(12164).canUseCustomCallSounds,
-  canUploadLargeFiles: fn(12164).canUploadLargeFiles,
-  canUseBadges: fn(12164).canUseBadges,
-  canUseHighVideoUploadQuality: fn(12164).canUseHighVideoUploadQuality,
-  canEditDiscriminator: fn(12164).canEditDiscriminator,
-  hasBoostDiscount: fn(12164).hasBoostDiscount,
-  canUseAnimatedAvatar: fn(12164).canUseAnimatedAvatar,
-  canInstallPremiumApplications: fn(12164).canInstallPremiumApplications,
-  canUseIncreasedMessageLength: fn(12164).canUseIncreasedMessageLength,
-  canUseIncreasedGuildCap: fn(12164).canUseIncreasedGuildCap,
-  canRedeemPremiumPerks: fn(12164).canRedeemPremiumPerks,
-  canUsePremiumProfileCustomization: fn(12164).canUsePremiumProfileCustomization,
-  canUsePremiumAppIcons: fn(12164).canUsePremiumAppIcons,
-  canUsePremiumGuildMemberProfile: fn(12164).canUsePremiumGuildMemberProfile,
-  canUseClientThemes: fn(12164).canUseClientThemes,
-  canStreamQuality: fn(12164).canStreamQuality,
-  canUseQuestOrbMultiplier: fn(12164).canUseQuestOrbMultiplier,
-  hasFreeBoosts: fn(12164).hasFreeBoosts,
-  canUseCustomStickersEverywhere: fn(12164).canUseCustomStickersEverywhere,
-  canUseCustomBackgrounds: fn(12164).canUseCustomBackgrounds,
-  canUseCollectibles: fn(12164).canUseCollectibles,
-  canUseMonthlyOrbs: fn(12164).canUseMonthlyOrbs,
-  canUseShopDiscounts: fn(12164).canUseShopDiscounts,
-  canUseMoreQuestOrbs: fn(12164).canUseMoreQuestOrbs,
+  canUseAnimatedEmojis: fn(12180).canUseAnimatedEmojis,
+  canUseEmojisEverywhere: fn(12180).canUseEmojisEverywhere,
+  canUseSoundboardEverywhere: fn(12180).canUseSoundboardEverywhere,
+  canUseCustomCallSounds: fn(12180).canUseCustomCallSounds,
+  canUploadLargeFiles: fn(12180).canUploadLargeFiles,
+  canUseBadges: fn(12180).canUseBadges,
+  canUseHighVideoUploadQuality: fn(12180).canUseHighVideoUploadQuality,
+  canEditDiscriminator: fn(12180).canEditDiscriminator,
+  hasBoostDiscount: fn(12180).hasBoostDiscount,
+  canUseAnimatedAvatar: fn(12180).canUseAnimatedAvatar,
+  canInstallPremiumApplications: fn(12180).canInstallPremiumApplications,
+  canUseIncreasedMessageLength: fn(12180).canUseIncreasedMessageLength,
+  canUseIncreasedGuildCap: fn(12180).canUseIncreasedGuildCap,
+  canRedeemPremiumPerks: fn(12180).canRedeemPremiumPerks,
+  canUsePremiumProfileCustomization: fn(12180).canUsePremiumProfileCustomization,
+  canUsePremiumAppIcons: fn(12180).canUsePremiumAppIcons,
+  canUsePremiumGuildMemberProfile: fn(12180).canUsePremiumGuildMemberProfile,
+  canUseClientThemes: fn(12180).canUseClientThemes,
+  canStreamQuality: fn(12180).canStreamQuality,
+  canUseQuestOrbMultiplier: fn(12180).canUseQuestOrbMultiplier,
+  hasFreeBoosts: fn(12180).hasFreeBoosts,
+  canUseCustomStickersEverywhere: fn(12180).canUseCustomStickersEverywhere,
+  canUseCustomBackgrounds: fn(12180).canUseCustomBackgrounds,
+  canUseCollectibles: fn(12180).canUseCollectibles,
+  canUseMonthlyOrbs: fn(12180).canUseMonthlyOrbs,
+  canUseShopDiscounts: fn(12180).canUseShopDiscounts,
+  canUseMoreQuestOrbs: fn(12180).canUseMoreQuestOrbs,
   formatPriceString,
-  StreamQuality: fn(12164).StreamQuality
+  StreamQuality: fn(12180).StreamQuality
 });
 const size = fn(2);
 let result = size.fileFinishedImporting("utils/PremiumUtils.tsx");
@@ -3290,8 +3290,8 @@ export const isPremiumAtLeast = fn(2114).isPremiumAtLeast;
 export const isPremiumAtMost = fn(2114).isPremiumAtMost;
 export const isPremium = fn(2114).isPremium;
 export const isPremiumExactly = fn(2114).isPremiumExactly;
-export const getMaxFileSizeForPremiumType = fn(12164).getMaxFileSizeForPremiumType;
-export const StreamQuality = fn(12164).StreamQuality;
+export const getMaxFileSizeForPremiumType = fn(12180).getMaxFileSizeForPremiumType;
+export const StreamQuality = fn(12180).StreamQuality;
 export function useHasTier2Premium() {
   items = [UserStore];
   const stateFromStores = initialize.useStateFromStores(items, () => currentUser.getCurrentUser());

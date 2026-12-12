@@ -1,7 +1,7 @@
-// === Module 9040: ShareConstants ===
+// === Module 9045: ShareConstants ===
 
-// Module 9040 (ShareConstants)
-import sortByMatchScore from "sortByMatchScore" /* 9026 */;
+// Module 9045 (ShareConstants)
+import sortByMatchScore from "sortByMatchScore" /* 9031 */;
 import size from "module_2" /* 2 */;
 
 const items = [sortByMatchScore.AutocompleterResultTypes.USER, sortByMatchScore.AutocompleterResultTypes.TEXT_CHANNEL, sortByMatchScore.AutocompleterResultTypes.VOICE_CHANNEL, sortByMatchScore.AutocompleterResultTypes.GROUP_DM];

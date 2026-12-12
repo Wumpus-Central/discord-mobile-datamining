@@ -1,7 +1,8 @@
-// === Module 7855: ProfileReadStateUtils ===
+// === Module 7860: ProfileReadStateUtils ===
 
-// Module 7855 (ProfileReadStateUtils)
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7856 */;
+// Module 7860 (ProfileReadStateUtils)
+import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7861 */;
 import size from "module_2" /* 2 */;
 
 function parseTimestamp(arg0) {
@@ -160,4 +161,66 @@ export function shouldAckWishlist(wishlistSettings, profileReadState) {
     }
     return tmp8;
   }
+}
+export function parseWidgetUpdatedAt(widgets) {
+  if (null != widgets) {
+    const obj = {};
+    const iter = widgets[Symbol.iterator]();
+    const nextResult = iter.next();
+    while (iter !== undefined) {
+      let tmp5 = nextResult;
+      let tmp7 = parseTimestamp(nextResult.updated_at);
+      if (null != tmp7) {
+        obj[tmp5.id] = tmp8;
+      }
+      continue;
+    }
+    return obj;
+  }
+}
+export function getNewWidgets(arr, arg1) {
+  closure_0 = arg1;
+  if (null != arr) {
+    if (null != arg1) {
+      const found = arr.filter((id) => {
+        id = id.id;
+        let tmp = null != id;
+        if (tmp) {
+          tmp = SnowflakeUtilsDefault.extractTimestamp(id) > closure_0;
+        }
+        return tmp;
+      });
+    }
+    return [];
+  }
+}
+export function shouldAckWidgets(widgets, widgetUpdatedAt, profileReadState) {
+  let tmp;
+  if (profileReadState != null) {
+    tmp = profileReadState[ProfileReadStateSection.ProfileReadStateSection.WIDGETS];
+  }
+  let someResult = null != tmp && null != widgets;
+  if (someResult) {
+    someResult = 0 !== widgets.length;
+  }
+  if (someResult) {
+    closure_1 = tmp;
+    someResult = widgets.some((id) => {
+      id = id.id;
+      let tmp = null;
+      if (null != id) {
+        let tmp2;
+        if (widgetUpdatedAt != null) {
+          tmp2 = widgetUpdatedAt[id];
+        }
+        tmp = tmp2;
+      }
+      let tmp3 = null != tmp;
+      if (tmp3) {
+        tmp3 = tmp > closure_1;
+      }
+      return tmp3;
+    });
+  }
+  return someResult;
 }

@@ -1,10 +1,10 @@
-// === Module 15142: useConjureProjectPeople ===
+// === Module 15161: useConjureProjectPeople ===
 
-// Module 15142 (useConjureProjectPeople)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11913 */;
+// Module 15161 (useConjureProjectPeople)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11926 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 
 require = fn;
 const size = fn(2);

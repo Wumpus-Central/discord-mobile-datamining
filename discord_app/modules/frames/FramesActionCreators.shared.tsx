@@ -1,14 +1,14 @@
-// === Module 9908: _launchFrame ===
+// === Module 9915: _launchFrame ===
 
-// Module 9908 (_launchFrame)
+// Module 9915 (_launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5444 */;
-import createProxyTicket from "createProxyTicket" /* 7842 */;
-import leaveFrame from "leaveFrame" /* 7845 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9909 */;
+import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5442 */;
+import createProxyTicket from "createProxyTicket" /* 7844 */;
+import leaveFrame from "leaveFrame" /* 7850 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9916 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import FramesStore from "FramesStore" /* 5436 */;
+import FramesStore from "FramesStore" /* 5434 */;
 
 require = fn;
 let closure_13 = async function _launchFrame(arg0) {
@@ -27,7 +27,7 @@ let closure_13 = async function _launchFrame(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -68,7 +68,7 @@ let closure_13 = async function _launchFrame(arg0) {
             closure_130_16 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "format", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp7) {
           if (arg0 === 1) {
@@ -115,11 +115,11 @@ let closure_13 = async function _launchFrame(arg0) {
                 closure_0 = closure_1_4(function*(arg0) {
                   closure_2 = tmp5;
                   closure_129_0 = closure_0;
-                  const proxyTicketChannelId = closure_0(5444).getProxyTicketChannelId(tmp2);
-                  yield closure_0(7842).takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_6);
+                  const proxyTicketChannelId = closure_0(5442).getProxyTicketChannelId(tmp2);
+                  yield closure_0(7844).takeProxyTicket(closure_0, proxyTicketChannelId, tmp2.type, closure_1_6);
                   closure_129_1 = value;
                   if (closure_129_1.prefetched) {
-                    closure_129_0.setStatus(closure_0(7839).StepStatus.PREFETCHED);
+                    closure_129_0.setStatus(closure_0(7841).StepStatus.PREFETCHED);
                   }
                   return closure_129_1.ticket;
                 });
@@ -258,7 +258,7 @@ function promoteFrame(frameId) {
     } else if (mainFrame1.intent !== constants.MAIN) {
       demoteMainFrame(mainFrame1.id);
     }
-    obj2 = obj2(7845);
+    obj2 = obj2(7850);
     obj2.leaveFrame(mainFrame1.id);
   }
 }
@@ -281,7 +281,7 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -391,9 +391,9 @@ let closure_18 = async function _refreshProxyTicket(arg0) {
     }
   }
 };
-const FramesConstants = fn(5437);
+const FramesConstants = fn(5435);
 ({ FrameIntent: closure_6, FrameLayoutModes: metroImportDefault, getFrameIntentForSurface: closure_8, isLaunched: closure_9, makeFrameId: closure_10 } = FramesConstants);
-const ActivityPanelModes = fn(5439).ActivityPanelModes;
+const ActivityPanelModes = fn(5437).ActivityPanelModes;
 let c12 = 0;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/frames/FramesActionCreators.shared.tsx");

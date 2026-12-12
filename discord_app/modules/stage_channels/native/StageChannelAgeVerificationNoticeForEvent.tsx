@@ -1,6 +1,6 @@
-// === Module 9245: StageChannelAgeVerificationNoticeForEvent ===
+// === Module 9250: StageChannelAgeVerificationNoticeForEvent ===
 
-// Module 9245 (StageChannelAgeVerificationNoticeForEvent)
+// Module 9250 (StageChannelAgeVerificationNoticeForEvent)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6083 */;
@@ -43,7 +43,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
             color: "text-default",
             style: contentText.linkText,
             onPress() {
-              const obj = contentText(8034);
+              const obj = contentText(8039);
               const result = obj.showAgeVerificationGetStartedModal({ entryPoint: onConfirmPress(5898).AgeVerificationModalEntryPoint.START_STAGE_PROMPT });
               if (closure_1_0 != null) {
                 closure_1_0();
@@ -60,7 +60,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
     if (isVerifiedTeen) {
       let WarningIcon = Text(5975).CircleInformationIcon;
     } else {
-      WarningIcon = Text(8098).WarningIcon;
+      WarningIcon = Text(8103).WarningIcon;
     }
     const obj5 = { size: "refresh_sm", color: contentText(575).colors.TEXT_DEFAULT, style: contentText.icon };
     items = [closure_5(WarningIcon, obj5), ];
@@ -79,7 +79,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
       str = "info";
     }
     obj7 = { type: str, message: formatResult, role: "status" };
-    return closure_5(Text(8097).InlineNotice, obj7);
+    return closure_5(Text(8102).InlineNotice, obj7);
   }
   let obj = onConfirmPress(5888);
 }
@@ -87,7 +87,7 @@ const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { marginTop: nativeDefault.space.PX_16 }, containerWithDivider: null, divider: null, noticeContainer: null, icon: null, linkText: null, contentText: null };
 let obj3 = { marginTop: nativeDefault.space.PX_16 };
 obj2.containerWithDivider = { paddingVertical: nativeDefault.space.PX_16 };

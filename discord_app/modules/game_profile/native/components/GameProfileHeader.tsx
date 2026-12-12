@@ -1,16 +1,16 @@
-// === Module 9440: GameProfileHeader ===
+// === Module 9445: GameProfileHeader ===
 
-// Module 9440 (GameProfileHeader)
+// Module 9445 (GameProfileHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import SKUUtils from "SKUUtils" /* 9441 */;
-import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9442 */;
-import GameCoverArt from "GameCoverArt" /* 9443 */;
-import GameProfileRankPillDefault from "GameProfileRankPill" /* 9445 */;
-import _modDef9447 from "module_9447" /* 9447 */;
+import SKUUtils from "SKUUtils" /* 9446 */;
+import useGameProfileHeroBackgroundURLDefault from "useGameProfileHeroBackgroundURL" /* 9447 */;
+import GameCoverArt from "GameCoverArt" /* 9448 */;
+import GameProfileRankPillDefault from "GameProfileRankPill" /* 9450 */;
+import _modDef9452 from "module_9452" /* 9452 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -18,11 +18,11 @@ const GameCoverArtDefault = GameCoverArt;
 
 require = fn;
 const View = fn(17).View;
-const GameProfileConstants = fn(9438);
+const GameProfileConstants = fn(9443);
 ({ DISCORD_APP_GAME_ID: hasOwnProperty, MOBILE_GAME_PROFILE_MAX_WIDTH } = GameProfileConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, artHero: null, artHeroImage: null, artHeroGradient: null, headerContent: null, shadowContainer: null, coverContainer: null, titleContainer: null, titleRow: null, title: null, wavingWumpus: null, textShadow: null };
 const rect = { width: "100%", position: "absolute", top: 0, bottom: -nativeDefault.space.PX_80, left: 0, right: 0 };
 obj2.artHero = rect;
@@ -123,7 +123,7 @@ export default function GameProfileHeader(arg0) {
   const items10 = [timestampProducer(Text_Text.Text, obj14), ];
   let tmp15Result3 = game.id === hasOwnProperty;
   if (tmp15Result3) {
-    const obj15 = { source: _modDef9447, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
+    const obj15 = { source: _modDef9452, style: tmp.wavingWumpus, accessible: false, importantForAccessibility: "no" };
     tmp15Result3 = timestampProducer(FastImageDefault, obj15);
     const tmp9Result2 = FastImageDefault;
   }

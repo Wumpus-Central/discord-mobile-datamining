@@ -1,6 +1,6 @@
-// === Module 8447: getAccessibilityLabelOrCheapFallbackUnsafe ===
+// === Module 8452: getAccessibilityLabelOrCheapFallbackUnsafe ===
 
-// Module 8447 (getAccessibilityLabelOrCheapFallbackUnsafe)
+// Module 8452 (getAccessibilityLabelOrCheapFallbackUnsafe)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/a11y/native/getAccessibilityLabelOrCheapFallbackUnsafe.tsx");

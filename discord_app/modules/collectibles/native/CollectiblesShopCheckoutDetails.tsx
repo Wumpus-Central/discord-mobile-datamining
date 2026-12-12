@@ -1,6 +1,6 @@
-// === Module 13931: CollectiblesShopCheckoutDetails ===
+// === Module 13948: CollectiblesShopCheckoutDetails ===
 
-// Module 13931 (CollectiblesShopCheckoutDetails)
+// Module 13948 (CollectiblesShopCheckoutDetails)
 import nativeDefault from "native" /* 575 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import util from "util" /* 1113 */;
@@ -8,19 +8,19 @@ import utils from "utils" /* 2115 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8357 */;
-import useShopProductItems from "useShopProductItems" /* 8722 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 8822 */;
-import useProfileEffectDefault from "useProfileEffect" /* 8833 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8834 */;
-import NameplateDefault from "Nameplate" /* 8842 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8846 */;
-import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8882 */;
-import _modDef9536 from "module_9536" /* 9536 */;
-import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9537 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9547 */;
-import getProductName from "getProductName" /* 9562 */;
-import _modDef13932 from "module_13932" /* 13932 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
+import useShopProductItems from "useShopProductItems" /* 8727 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 8827 */;
+import useProfileEffectDefault from "useProfileEffect" /* 8838 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8839 */;
+import NameplateDefault from "Nameplate" /* 8847 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8851 */;
+import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8887 */;
+import _modDef9541 from "module_9541" /* 9541 */;
+import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9542 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
+import getProductName from "getProductName" /* 9567 */;
+import _modDef13949 from "module_13949" /* 13949 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ function ProfileEffectAssetPreview(item) {
   if (null != tmp4) {
     const obj = { style: tmp.profileEffectContainer, children: null };
     const obj2 = { source: null, accessibilityLabel: null, style: null, resizeMode: "cover" };
-    const obj3 = { uri: _modDef13932 };
+    const obj3 = { uri: _modDef13949 };
     obj2.source = obj3;
     obj2.accessibilityLabel = tmp4.accessibilityLabel;
     obj2.style = tmp.profileEffect;
@@ -124,7 +124,7 @@ function CollectibleProductPreviewContent(userAvatarSource) {
     return metroImportDefault(FractionalNitroCoinIllustration.FractionalNitroCoinIllustration, size);
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const obj = { source: null, style: null };
-    const obj2 = { uri: _modDef9536 };
+    const obj2 = { uri: _modDef9541 };
     obj.source = obj2;
     obj.style = tmp.externalProductImage;
     return metroImportDefault(FastImageDefault, obj);
@@ -246,11 +246,11 @@ function ProductPriceAmountTag(product) {
 }
 const View = fn(17).View;
 const EXTERNAL_PRODUCT_SKU_IDS = fn(1073).EXTERNAL_PRODUCT_SKU_IDS;
-const CollectiblesPreviewConstants = fn(8823);
+const CollectiblesPreviewConstants = fn(8828);
 ({ BUNDLE_PREVIEW_CONFIG: closure_6, SAMPLE_PROFILE_ASPECT_RATIO } = CollectiblesPreviewConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = { externalProductImage: { width: 45, height: 45 }, bundlePreviewContainer: { alignItems: "center", justifyContent: "center", overflow: "hidden", borderRadius: nativeDefault.radii.xs }, bundlePreviewScale: { overflow: "hidden", alignItems: "center", justifyContent: "center" }, productContainer: null, productDetailsContainer: null, productPreviewContainer: null, productDetails: null, productDetailsTextContainer: null, errorContainer: null };
 let obj3 = { alignItems: "center", justifyContent: "center", overflow: "hidden", borderRadius: nativeDefault.radii.xs };
 obj2.productContainer = { borderRadius: nativeDefault.radii.lg, flexDirection: "column", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
@@ -264,7 +264,7 @@ obj2.productDetailsTextContainer = { flexShrink: 1, gap: nativeDefault.space.PX_
 let obj7 = { flexShrink: 1, gap: nativeDefault.space.PX_4 };
 obj2.errorContainer = { height: 36, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16, borderBottomLeftRadius: nativeDefault.radii.lg, borderBottomRightRadius: nativeDefault.radii.lg };
 let closure_9 = createStyles.createStyles(obj2);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_10 = createStyles.createStyles((arg0) => {
   colors = nativeDefault.colors;
   if (arg0) {
@@ -274,16 +274,16 @@ let closure_10 = createStyles.createStyles((arg0) => {
     BORDER_FEEDBACK_CRITICAL = colors.BORDER_FEEDBACK_CRITICAL;
     tmp4 = importDefault;
   }
-  const obj = { giftProductContainer: { borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp4(575).space.PX_16, backgroundColor: "IconComponent" } };
+  const obj = { giftProductContainer: { borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp4(575).space.PX_16, backgroundColor: "JSON" } };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 const obj11 = { profileEffectContainer: null, profileEffect: null };
 let size = { position: "relative", width: "100%", height: "100%", borderRadius: nativeDefault.radii.xs, overflow: "hidden" };
 obj11.profileEffectContainer = size;
 obj11.profileEffect = { position: "absolute", width: "100%", aspectRatio: SAMPLE_PROFILE_ASPECT_RATIO, top: 0 };
 let closure_11 = createStyles.createStyles(obj11);
-createStyles = fn(5242);
+createStyles = fn(5244);
 const obj12 = { nameplate: null };
 const obj8 = { height: 36, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, justifyContent: "center", paddingHorizontal: nativeDefault.space.PX_16, borderBottomLeftRadius: nativeDefault.radii.lg, borderBottomRightRadius: nativeDefault.radii.lg };
 obj12.nameplate = { borderRadius: nativeDefault.radii.xs };

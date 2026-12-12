@@ -1,11 +1,11 @@
-// === Module 19889: DisplayNameStylesFlywheelMobileActionSheet ===
+// === Module 19936: DisplayNameStylesFlywheelMobileActionSheet ===
 
-// Module 19889 (DisplayNameStylesFlywheelMobileActionSheet)
+// Module 19936 (DisplayNameStylesFlywheelMobileActionSheet)
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 16623 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 16652 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -13,10 +13,10 @@ require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ UserSettingsSections: closure_6, Fonts: metroImportDefault } = Constants);
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles(() => {
   const obj = { content: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 }, imageContainer: null, image: null, title: null, subtitle: null, actions: null };
   const size = { width: "100%", height: 162, alignItems: "center", justifyContent: "center", marginVertical: nativeDefault.space.PX_24 };
@@ -37,17 +37,17 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   markAsDismissed = markAsDismissed.markAsDismissed;
   let enabled2;
   const ref = enabled2.useRef(null);
-  const enabled = enabled2.useContext(markAsDismissed(5256).AccessibilityPreferencesContext).reducedMotion.enabled;
-  const isThemeDarkResult = markAsDismissed(5249).isThemeDark(ref(6050)());
+  const enabled = enabled2.useContext(markAsDismissed(5258).AccessibilityPreferencesContext).reducedMotion.enabled;
+  const isThemeDarkResult = markAsDismissed(5251).isThemeDark(ref(6050)());
   const tmp6 = closure_11();
-  let obj2 = markAsDismissed(5249);
+  let obj2 = markAsDismissed(5251);
   items = [UserStore];
   const stateFromStores = markAsDismissed(504).useStateFromStores(items, () => currentUser.getCurrentUser());
   let obj3 = markAsDismissed(504);
   let result = ref(2180).canUsePremiumProfileCustomization(stateFromStores);
   dependencyMap = result;
   let obj4 = ref(2180);
-  enabled2 = markAsDismissed(15290).useTryItOutMobileRefreshConfig("DisplayNameStylesFlywheelMobileActionSheet").enabled;
+  enabled2 = markAsDismissed(15312).useTryItOutMobileRefreshConfig("DisplayNameStylesFlywheelMobileActionSheet").enabled;
   const intl = markAsDismissed(1113).intl;
   const string = intl.string;
   const tmp9 = ref(3375);
@@ -68,10 +68,10 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
       }
     }
     openUserSettings.openUserSettings({ screen: c2 ? timestampProducer.PROFILE_CUSTOMIZATION : timestampProducer.PROFILE_CUSTOMIZATION_TRY_IT_OUT }, () => {
-      markAsDismissed(7407).runAfterInteractions(() => {
-        markAsDismissed(8268).openUserSettings({ screen: constants.DISPLAY_NAME_STYLES }, () => {
+      markAsDismissed(7408).runAfterInteractions(() => {
+        markAsDismissed(8273).openUserSettings({ screen: constants.DISPLAY_NAME_STYLES }, () => {
           closure_1_0(constants.TAKE_ACTION);
-          const result = closure_2_0(5273).UNSAFE_markDismissibleContentAsDismissed(closure_2_0(5074).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_PROFILE_COACHMARK, { dismissAction: constants.INDIRECT_ACTION });
+          const result = closure_2_0(5275).UNSAFE_markDismissibleContentAsDismissed(closure_2_0(5076).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_PROFILE_COACHMARK, { dismissAction: constants.INDIRECT_ACTION });
         });
       });
     });
@@ -87,7 +87,7 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   const obj6 = { ref, onDismiss: callback2, startExpanded: true, handleDisabled: true, children: null };
   const obj7 = { style: tmp6.content, children: null };
   const items4 = [
-    closure_9(markAsDismissed(7657).ActionSheetHeaderBar, {
+    closure_9(markAsDismissed(7658).ActionSheetHeaderBar, {
       onPress() {
         const current = ref.current;
         if (current != null) {
@@ -104,13 +104,13 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   const obj9 = { style: tmp6.imageContainer, children: null };
   let tmp14Result = enabled;
   if (enabled) {
-    tmp14Result = closure_9(tmp2(19890).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
+    tmp14Result = closure_9(tmp2(19937).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
   }
   const items5 = [tmp14Result, ];
   let tmp14Result2 = !enabled;
   if (!enabled) {
     const obj10 = { source: null, style: null, resizeMode: "contain" };
-    const obj11 = { uri: tmp4(19894) };
+    const obj11 = { uri: tmp4(19941) };
     obj10.source = obj11;
     obj10.style = tmp6.image;
     tmp14Result2 = closure_9(tmp4(5958), obj10);
@@ -152,6 +152,6 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   items4[4] = closure_10(View, obj15);
   obj7.children = items4;
   obj14.children = closure_10(View, obj7);
-  obj6.children = closure_9(markAsDismissed(7624).SafeAreaPaddingView, obj14);
-  return closure_9(markAsDismissed(7652).BottomSheet, obj6);
+  obj6.children = closure_9(markAsDismissed(7625).SafeAreaPaddingView, obj14);
+  return closure_9(markAsDismissed(7653).BottomSheet, obj6);
 };

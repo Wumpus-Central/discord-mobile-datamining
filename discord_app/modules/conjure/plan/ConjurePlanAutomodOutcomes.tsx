@@ -1,10 +1,10 @@
-// === Module 19386: ConjurePlanAutomodOutcomes ===
+// === Module 19429: ConjurePlanAutomodOutcomes ===
 
-// Module 19386 (ConjurePlanAutomodOutcomes)
+// Module 19429 (ConjurePlanAutomodOutcomes)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5156 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6723 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5158 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
 import size from "module_2" /* 2 */;
 
 const getFriendlyDurationString = GuildDisableCommunicationConstants.getFriendlyDurationString;

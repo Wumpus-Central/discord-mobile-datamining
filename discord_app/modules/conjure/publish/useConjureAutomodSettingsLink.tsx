@@ -1,14 +1,14 @@
-// === Module 19297: useConjureAutomodSettingsLink ===
+// === Module 19344: useConjureAutomodSettingsLink ===
 
-// Module 19297 (useConjureAutomodSettingsLink)
+// Module 19344 (useConjureAutomodSettingsLink)
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 
 const require = globalThis.__r;
 

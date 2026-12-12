@@ -1,12 +1,12 @@
-// === Module 13071: RecommendationsBannerCard ===
+// === Module 13086: RecommendationsBannerCard ===
 
-// Module 13071 (RecommendationsBannerCard)
+// Module 13086 (RecommendationsBannerCard)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8801 */;
-import EntityBorderAppIconDefault from "EntityBorderAppIcon" /* 13026 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13066 */;
-import RecommendationsBannerDefault from "RecommendationsBanner" /* 13072 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8806 */;
+import EntityBorderAppIconDefault from "EntityBorderAppIcon" /* 13041 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13081 */;
+import RecommendationsBannerDefault from "RecommendationsBanner" /* 13087 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -14,7 +14,7 @@ const View = fn(17).View;
 const EMPTY_STRING_SNOWFLAKE_ID = fn(1071).EMPTY_STRING_SNOWFLAKE_ID;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_APP_LAUNCHER_CARD_DEFAULT, width: "100%", overflow: "hidden" }, banner: { width: "100%", height: 106, overflow: "hidden" }, appDetailsContainer: null, appDetails: null, appIconContainer: null, notifsContainer: null, badge: null, promotedLabelWrapper: null };
 const obj3 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_APP_LAUNCHER_CARD_DEFAULT, width: "100%", overflow: "hidden" };
 obj2.appDetailsContainer = { padding: nativeDefault.space.PX_16, flexDirection: "row", alignItems: "center", justifyContent: "space-between" };
@@ -39,10 +39,10 @@ export default function RecommendationsBannerCard(application) {
   }
   const tmp = closure_8();
   if (!showsPromoted) {
-    showsPromoted = application(12253).isPromotedApplication(application);
-    const obj = application(12253);
+    showsPromoted = application(12269).isPromotedApplication(application);
+    const obj = application(12269);
   }
-  const shelfBadgeTypeIfActive = application(12253).getShelfBadgeTypeIfActive(application);
+  const shelfBadgeTypeIfActive = application(12269).getShelfBadgeTypeIfActive(application);
   let bot = application.bot;
   let id;
   if (bot != null) {
@@ -60,11 +60,11 @@ export default function RecommendationsBannerCard(application) {
     }
     maybeFetchUserProfileDefault(id);
   }, items);
-  const obj2 = application(12253);
+  const obj2 = application(12269);
   const applicationIconSource = AvatarUtilsDefault.getApplicationIconSource({ id: application.id, icon: application.icon, bot: application.bot, botIconFirst: true });
   if (isLandscape) {
     const obj5 = { application, iconSource: applicationIconSource, onPress, isFirstRow: isFirst, isLastRow: isLast };
-    let tmp12Result2 = closure_6(tmp4(13062).BaseAppRow, obj5);
+    let tmp12Result2 = closure_6(tmp4(13077).BaseAppRow, obj5);
   } else {
     const items1 = [tmp.container, , ];
     let num = 8;
@@ -85,7 +85,7 @@ export default function RecommendationsBannerCard(application) {
     const obj9 = { style: tmp.banner, children: null };
     const obj10 = { applicationBot: application.bot, isActivity: null, applicationId: null, applicationIcon: null, overrideImageUrl: null };
     const tmp10Result = RecommendationsBannerDefault;
-    obj10.isActivity = tmp4(12253).isActivityApp(application);
+    obj10.isActivity = tmp4(12269).isActivityApp(application);
     ({ id: obj8.applicationId, icon } = application);
     obj10.applicationIcon = icon;
     obj10.overrideImageUrl = application.overrideImageUrl;
@@ -125,12 +125,12 @@ export default function RecommendationsBannerCard(application) {
     items6[1] = closure_6(tmp4(5762).Text, obj19);
     obj17.children = items6;
     items5[1] = closure_7(View, obj17);
-    items5[2] = closure_6(tmp4(6869).TableRowArrow, {});
+    items5[2] = closure_6(tmp4(6870).TableRowArrow, {});
     obj15.children = items5;
     items4[1] = closure_7(View, obj15);
     obj7.children = items4;
-    tmp12Result2 = closure_7(tmp4(6865).PressableOpacity, obj7);
-    const tmp4Result = tmp4(12253);
+    tmp12Result2 = closure_7(tmp4(6866).PressableOpacity, obj7);
+    const tmp4Result = tmp4(12269);
   }
   return tmp12Result2;
 };

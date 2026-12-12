@@ -1,19 +1,19 @@
-// === Module 8551: GuildAlertModeSystemMessage ===
+// === Module 8556: GuildAlertModeSystemMessage ===
 
-// Module 8551 (GuildAlertModeSystemMessage)
+// Module 8556 (GuildAlertModeSystemMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8459 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8470 */;
-import getTagPropertiesDefault from "getTagProperties" /* 8552 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8464 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8557 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const nativeStyleProperties = createStyles.createNativeStyleProperties({ automodUsernameColor: nativeDefault.colors.TEXT_BRAND });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildAlertModeSystemMessage.tsx");
@@ -55,7 +55,7 @@ export function createGuildAlertModeDisabledSystemMessage(roleStyle) {
   let automodUsernameColor = nativeStyleProperties(theme).automodUsernameColor;
   const tmp2 = resolveMessageContentColorsDefault(theme);
   const messageAuthorWithProcessedColor = useAuthorWithProcessedColor.getMessageAuthorWithProcessedColor(message);
-  const obj3 = { message, channel: "IconComponent", isSystemDM: null, colors: tmp2 };
+  const obj3 = { message, channel: "JSON", isSystemDM: null, colors: tmp2 };
   const obj2 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: formatUsernameOnClickDefault({ message, author: messageAuthorWithProcessedColor, roleStyle: roleStyle.roleStyle }) };
   const obj4 = {};
   const merged = Object.assign(createCommonMessageDefault(roleStyle));

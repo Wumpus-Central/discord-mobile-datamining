@@ -1,51 +1,60 @@
-// === Module 18401: GuildSettingsModalChannels ===
+// === Module 18439: GuildSettingsModalChannels ===
 
-// Module 18401 (GuildSettingsModalChannels)
+// Module 18439 (GuildSettingsModalChannels)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
-import shared from "shared" /* 5249 */;
+import _modDef4991 from "module_4991" /* 4991 */;
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
+import shared from "shared" /* 5251 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import setAccessibilityFocus from "setAccessibilityFocus" /* 5755 */;
 import useFontScale from "useFontScale" /* 5783 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
-import Pressables from "Pressables" /* 6865 */;
-import showSimpleActionSheet from "showSimpleActionSheet" /* 7705 */;
-import HeaderActionButton from "HeaderActionButton" /* 7914 */;
-import Form from "Form" /* 8247 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8271 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10794 */;
-import _modDef12325 from "module_12325" /* 12325 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 13877 */;
-import _modDef17442 from "module_17442" /* 17442 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18400 */;
-import _modDef18404 from "module_18404" /* 18404 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import Pressables from "Pressables" /* 6866 */;
+import showSimpleActionSheet from "showSimpleActionSheet" /* 7706 */;
+import HeaderActionButton from "HeaderActionButton" /* 7919 */;
+import Form from "Form" /* 8252 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8276 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12200 */;
+import _modDef12340 from "module_12340" /* 12340 */;
+import canManageChannelList from "canManageChannelList" /* 13892 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 13893 */;
+import _modDef17480 from "module_17480" /* 17480 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18438 */;
+import ChannelReorderActions from "ChannelReorderActions" /* 18440 */;
+import _modDef18444 from "module_18444" /* 18444 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18399 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18437 */;
 import TextStyles_mod from "TextStyles" /* 5846 */;
+
+const canManageChannelListDefault = canManageChannelList;
 
 require = fn;
 function ChannelItem(isFavoritesGuild) {
   ({ channelIconStyle, channel } = isFavoritesGuild);
   isFavoritesGuild = isFavoritesGuild.isFavoritesGuild;
-  ({ sortingEnabled, onPress: importAll, sortHandlers } = isFavoritesGuild);
-  ({ style, actionIconStyle } = isFavoritesGuild);
-  const legacyClassComponentStyles = channel(5242).useLegacyClassComponentStyles(closure_18);
-  let obj = channel(5242);
-  let obj2 = channel(5249);
+  ({ sortingEnabled, onPress: importAll, sortHandlers, reorderActions } = isFavoritesGuild);
+  const reorderRef = isFavoritesGuild.reorderRef;
+  const onReorderMenuClose = isFavoritesGuild.onReorderMenuClose;
+  ({ style, actionIconStyle, onReorderLayout } = isFavoritesGuild);
+  const legacyClassComponentStyles = channel(reorderActions[10]).useLegacyClassComponentStyles(closure_18);
+  let obj = channel(reorderActions[10]);
+  let obj2 = channel(reorderActions[17]);
   items = [PermissionStore];
   const items1 = [channel, isFavoritesGuild];
-  const stateFromStores = channel(504).useStateFromStores(items, () => {
+  const stateFromStores = channel(reorderActions[22]).useStateFromStores(items, () => {
     if (isFavoritesGuild) {
       return isFavoritesGuild;
     } else {
@@ -61,69 +70,102 @@ function ChannelItem(isFavoritesGuild) {
       }
     }
   }, items1);
-  const obj3 = channel(504);
-  const channelIcon = channel(6754).getChannelIcon(channel);
-  const tmpResult = channel(6754);
-  const channelIconComponent = channel(6754).getChannelIconComponent(channel);
-  const tmpResult5 = channel(6754);
-  const tmpResult6 = channel(5249);
-  const isThemeDarkResult = channel(5249).isThemeDark(obj2.useThemeContext().theme);
-  const hex2rgb = channel(1089).hex2rgb;
-  const unsafe_rawColors = isFavoritesGuild(575).unsafe_rawColors;
+  const obj3 = channel(reorderActions[22]);
+  const channelIcon = channel(reorderActions[23]).getChannelIcon(channel);
+  const tmpResult = channel(reorderActions[23]);
+  const channelIconComponent = channel(reorderActions[23]).getChannelIconComponent(channel);
+  const tmpResult7 = channel(reorderActions[23]);
+  const channelName = channel(reorderActions[24]).computeChannelName(channel, UserStore, RelationshipStore);
+  const obj4 = { ref: reorderRef, onLayout: onReorderLayout, onPress: null, accessibilityLabel: null, accessibilityRole: "button", underlayColor: null, style: null };
+  let fn;
+  if (null != reorderActions) {
+    fn = () => {
+      const obj2 = { name: channelName, options: null, returnRef: null, onClose: null };
+      const obj = ChannelReorderActions;
+      obj2.options = ChannelReorderActions.getReorderOptions(reorderActions);
+      obj2.returnRef = reorderRef;
+      obj2.onClose = onReorderMenuClose;
+      return obj.openChannelReorderActionSheet(obj2);
+    };
+  }
+  obj4.onPress = fn;
+  obj4.accessibilityLabel = channelName;
+  const tmp11 = channelName;
+  const tmpResult8 = channel(reorderActions[24]);
+  const tmpResult9 = channel(reorderActions[17]);
+  const isThemeDarkResult = channel(reorderActions[17]).isThemeDark(obj2.useThemeContext().theme);
+  const hex2rgb = channel(reorderActions[18]).hex2rgb;
+  const unsafe_rawColors = isFavoritesGuild(reorderActions[12]).unsafe_rawColors;
   if (isThemeDarkResult) {
     let hex2rgbResult = hex2rgb(unsafe_rawColors.PRIMARY_700, 0.6);
-    let tmp13 = tmp11;
+    let tmp16 = tmp14;
   } else {
     hex2rgbResult = hex2rgb(unsafe_rawColors.PRIMARY_200, 0.6);
-    tmp13 = tmp11;
+    tmp16 = tmp14;
   }
-  const obj4 = { accessibilityRole: "button", underlayColor: hex2rgbResult, style };
+  obj4.underlayColor = hex2rgbResult;
+  obj4.style = style;
   const merged = Object.assign(sortHandlers);
-  let obj5 = null;
+  if (null != reorderActions) {
+    let reorderAccessibilityProps = channel(reorderActions[15]).getReorderAccessibilityProps(reorderActions);
+    const tmpResult11 = channel(reorderActions[15]);
+  } else {
+    reorderAccessibilityProps = {};
+  }
+  const merged1 = Object.assign(reorderAccessibilityProps);
+  const obj5 = { accessible: null == reorderActions, accessibilityElementsHidden: null != reorderActions, importantForAccessibility: null, style: null, children: null };
+  let str = "auto";
+  if (null != reorderActions) {
+    str = "no-hide-descendants";
+  }
+  obj5.importantForAccessibility = str;
+  let obj6 = null;
   if (sortingEnabled) {
-    obj5 = null;
+    obj6 = null;
     if (!stateFromStores) {
-      obj5 = { opacity: 0.3 };
+      obj6 = { opacity: 0.3 };
     }
   }
-  const obj6 = { style: obj5, children: null };
+  obj5.style = obj6;
   if (null != channelIconComponent) {
     const obj7 = { style: channelIconStyle, size: "sm" };
-    let tmp7Result = closure_16(channelIconComponent, obj7);
+    let tmp10Result = closure_16(channelIconComponent, obj7);
   } else {
-    const obj8 = { size: channel(1188).Icon.Sizes.SMALL_20, source: channelIcon, style: channelIconStyle };
-    tmp7Result = closure_16(channel(8247).FormRow.Icon, obj8);
+    const obj8 = { size: channel(reorderActions[20]).Icon.Sizes.SMALL_20, source: channelIcon, style: channelIconStyle };
+    tmp10Result = closure_16(channel(reorderActions[19]).FormRow.Icon, obj8);
   }
-  const obj9 = { leading: tmp7Result, style: legacyClassComponentStyles.formRowStyle, label: null, onPress: null, trailing: null, numberOfLines: null };
-  const tmpResult7 = channel(1089);
-  obj9.label = channel(5858).computeChannelName(channel, UserStore, RelationshipStore);
-  let fn;
+  const obj9 = { leading: tmp10Result, style: legacyClassComponentStyles.formRowStyle, label: null, onPress: null, trailing: null, numberOfLines: null };
+  const tmp19 = onReorderMenuClose;
+  const tmp20 = null == reorderActions;
+  const tmpResult10 = channel(reorderActions[18]);
+  obj9.label = channel(reorderActions[24]).computeChannelName(channel, UserStore, RelationshipStore);
+  let fn2;
   if (!sortingEnabled) {
-    fn = () => importAll(channel.id);
+    fn2 = () => importAll(channel.id);
   }
-  obj9.onPress = fn;
-  let tmp7Result2 = null;
+  obj9.onPress = fn2;
+  let tmp10Result2 = null;
   if (stateFromStores) {
-    tmp7Result2 = null;
+    tmp10Result2 = null;
     if (sortingEnabled) {
-      const obj10 = { source: tmp13(18402), style: actionIconStyle };
-      tmp7Result2 = closure_16(channel(8247).FormRow.Icon, obj10);
+      const obj10 = { source: tmp16(reorderActions[21]), style: actionIconStyle };
+      tmp10Result2 = closure_16(channel(reorderActions[19]).FormRow.Icon, obj10);
     }
   }
-  obj9.trailing = tmp7Result2;
+  obj9.trailing = tmp10Result2;
   let num3;
   if (sortingEnabled) {
     num3 = 1;
   }
   obj9.numberOfLines = num3;
-  obj6.children = closure_16(channel(8247).FormRow, obj9);
-  obj4.children = closure_16(closure_5, obj6);
-  return closure_16(closure_6, obj4);
+  obj5.children = closure_16(channel(reorderActions[19]).FormRow, obj9);
+  obj4.children = closure_16(tmp19, obj5);
+  return closure_16(tmp11, obj4);
 }
 function CreateButton(guild) {
   guild = guild.guild;
   let bottom;
-  const legacyClassComponentStyles = guild(5242).useLegacyClassComponentStyles(closure_18);
+  const legacyClassComponentStyles = guild(5244).useLegacyClassComponentStyles(closure_18);
   bottom = bottom(1634)().bottom;
   items = [bottom];
   const memo = noop.useMemo(() => ({ bottom: 16 + bottom }), items);
@@ -145,20 +187,20 @@ function CreateButton(guild) {
       const intl2 = util.intl;
       obj4.label = intl2.string(util.t.vHCZwr);
       obj4.onPress = function onPress() {
-        bottom(9203).open(constants.GUILD_CATEGORY, user.id, null, null);
+        bottom(9208).open(constants.GUILD_CATEGORY, user.id, null, null);
       };
       items = [obj4, ];
       const obj5 = { label: null, onPress: null };
       const intl3 = util.intl;
       obj5.label = intl3.string(util.t.GK18KJ);
       obj5.onPress = function onPress() {
-        bottom(9203).open(null, user.id, null, null);
+        bottom(9208).open(null, user.id, null, null);
       };
       items[1] = obj5;
       obj2.options = items;
       const result = showSimpleActionSheet.showSimpleActionSheet(obj2);
     };
-    obj3.icon = closure_16(tmp(9566).PlusSmallIcon, { color: "white" });
+    obj3.icon = closure_16(tmp(9571).PlusSmallIcon, { color: "white" });
     obj2.children = closure_16(tmp(5776).Button, obj3);
     tmp5 = closure_16(closure_5, obj2);
   }
@@ -170,7 +212,7 @@ const Constants = fn(1071);
 ({ ChannelTypes: map1, Permissions: closure_14, Fonts, NULL_STRING_CHANNEL_ID: closure_15 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_16, jsxs: closure_17 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { headerRight: null, containerView: null, categoryText: null, categoryView: null, sortingCategoryView: null, edit: null, row: null, formRowStyle: null, dropHighlight: null, floatingActionButtonContainer: null };
 let obj3 = {};
 let TextStyles = TextStyles_mod;
@@ -179,7 +221,7 @@ obj3.textTransform = "capitalize";
 obj2.headerRight = obj3;
 obj2.containerView = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 let TextStyles = TextStyles_mod;
-const merged1 = Object.assign(TextStyles(Fonts.DISPLAY_EXTRABOLD, nativeDefault.colors.TEXT_SUBTLE, 12, { uppercase: true }));
+let merged1 = Object.assign(TextStyles(Fonts.DISPLAY_EXTRABOLD, nativeDefault.colors.TEXT_SUBTLE, 12, { uppercase: true }));
 obj2.categoryText = {};
 obj2.categoryView = { paddingTop: 36, paddingBottom: 8 };
 obj2.sortingCategoryView = { paddingTop: 16 };
@@ -196,6 +238,22 @@ obj2.floatingActionButtonContainer = { position: "absolute", bottom: 16, right: 
 let closure_18 = createStyles.createLegacyClassComponentStyles(obj2);
 const PureComponent = noop.PureComponent;
 class Category extends PureComponent {
+  constructor() {
+    applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
+    closure_0 = applyArgumentsResult;
+    applyArgumentsResult.handlePress = function handlePress() {
+      const reorderActions = applyArgumentsResult.props.reorderActions;
+      if (null != reorderActions) {
+        const obj2 = { name: tmp2.name, options: null, returnRef: null, onClose: null };
+        const obj = ChannelReorderActions;
+        obj2.options = ChannelReorderActions.getReorderOptions(reorderActions);
+        obj2.returnRef = tmp3;
+        obj2.onClose = tmp.props.onReorderMenuClose;
+        const result = obj.openChannelReorderActionSheet(obj2);
+      }
+    };
+    return applyArgumentsResult;
+  }
 }
 Category.prototype["render"] = function render() {
   const self = this;
@@ -209,7 +267,11 @@ Category.prototype["render"] = function render() {
   if (sortingEnabled) {
     sortHandlers = self.props.sortHandlers;
   }
-  const obj = { accessibilityRole: "button", accessibilityActions: null, onAccessibilityAction: null, underlayColor: null };
+  let handlePress;
+  if (null != self.props.reorderActions) {
+    handlePress = self.handlePress;
+  }
+  const obj = { onPress: handlePress, ref: self.props.reorderRef, onLayout: self.props.onReorderLayout, accessibilityLabel: category.name, accessibilityRole: "button", accessibilityActions: null, onAccessibilityAction: null, underlayColor: null };
   const obj2 = { name: "activate", label: null };
   const intl = util.intl;
   obj2.label = intl.string(util.t.bt75uw);
@@ -231,41 +293,55 @@ Category.prototype["render"] = function render() {
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   if (isThemeDarkResult) {
     let hex2rgbResult = hex2rgb(unsafe_rawColors.PRIMARY_700, 0.6);
-    let tmp11 = importDefault;
+    let tmp12 = importDefault;
   } else {
     hex2rgbResult = hex2rgb(unsafe_rawColors.PRIMARY_200, 0.6);
-    tmp11 = importDefault;
+    tmp12 = importDefault;
   }
   obj.underlayColor = hex2rgbResult;
   const merged = Object.assign(sortHandlers);
-  const obj4 = { title: category.name, numberOfLines: 1, textStyle: tmp.categoryText, viewStyle: null, icon: null };
+  if (null != self.props.reorderActions) {
+    let reorderAccessibilityProps = ChannelReorderActions.getReorderAccessibilityProps(self.props.reorderActions);
+    const tmp6Result = ChannelReorderActions;
+  } else {
+    reorderAccessibilityProps = {};
+  }
+  const merged1 = Object.assign(reorderAccessibilityProps);
+  const obj4 = { accessible: null == self.props.reorderActions, accessibilityElementsHidden: null != self.props.reorderActions, importantForAccessibility: null, children: null };
+  let str = "auto";
+  if (null != self.props.reorderActions) {
+    str = "no-hide-descendants";
+  }
+  obj4.importantForAccessibility = str;
+  const obj5 = { title: category.name, numberOfLines: 1, textStyle: tmp.categoryText, viewStyle: null, icon: null };
   const items1 = [tmp.categoryView, ];
   let sortingCategoryView = null;
   if (sortingEnabled) {
     sortingCategoryView = tmp.sortingCategoryView;
   }
   items1[1] = sortingCategoryView;
-  obj4.viewStyle = items1;
+  obj5.viewStyle = items1;
   if (null != onPress) {
-    const obj5 = {
+    const obj6 = {
       style: editStyle,
       onPress() {
           return onPress(category.id);
         }
     };
-    let tmp3Result = closure_1_16(SectionEditAction, obj5);
+    let tmp3Result = closure_1_16(SectionEditAction, obj6);
   } else {
     tmp3Result = null;
     if (null != sortHandlers) {
-      const obj6 = { source: tmp11(18402), style: actionIconStyle };
-      tmp3Result = closure_1_16(native.Icon, obj6);
+      const obj7 = { source: tmp12(18442), style: actionIconStyle };
+      tmp3Result = closure_1_16(native.Icon, obj7);
     }
   }
-  obj4.icon = tmp3Result;
-  obj.children = closure_1_16(hasOwnProperty, { children: closure_1_16(Form.FormTitle, obj4) });
+  obj5.icon = tmp3Result;
+  obj4.children = closure_1_16(Form.FormTitle, obj5);
+  obj.children = closure_1_16(hasOwnProperty, obj4);
   return closure_1_16(timestampProducer, obj);
 };
-Category.contextType = fn(5302).ThemeContext;
+Category.contextType = fn(5304).ThemeContext;
 const PureComponent2 = noop.PureComponent;
 class SectionEditAction extends PureComponent2 {
 }
@@ -278,13 +354,218 @@ SectionEditAction.prototype["render"] = function render() {
   obj.children = closure_1_16(native.LegacyText, obj2);
   return closure_1_16(Pressables.PressableOpacity, obj);
 };
-SectionEditAction.contextType = fn(5302).ThemeContext;
+SectionEditAction.contextType = fn(5304).ThemeContext;
 const PureComponent3 = noop.PureComponent;
 class GuildSettingsModalChannels extends PureComponent3 {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
     closure_0 = applyArgumentsResult;
     applyArgumentsResult.state = { hovering: null };
+    applyArgumentsResult.listRef = closure_4.createRef();
+    applyArgumentsResult.unmounted = false;
+    applyArgumentsResult.permissionSyncPending = false;
+    applyArgumentsResult.focusPendingRow = function focusPendingRow(pendingFocusId) {
+      if (applyArgumentsResult.pendingFocusId === pendingFocusId) {
+        if (applyArgumentsResult.props.channels === GuildSettingsModalChannelsStore.channels) {
+          const reorderRef = applyArgumentsResult.getReorderRef(pendingFocusId);
+          if (null != reorderRef.current) {
+            const _clearTimeout = clearTimeout;
+            clearTimeout(applyArgumentsResult.focusTimer);
+            applyArgumentsResult.pendingFocusId = undefined;
+            const obj3 = { ref: reorderRef };
+            const result = setAccessibilityFocus.setAccessibilityFocus(obj3);
+          }
+        }
+      }
+    };
+    applyArgumentsResult.handleViewableItemsChanged = function handleViewableItemsChanged(viewableItems) {
+      viewableItems = viewableItems.viewableItems;
+      const pendingFocusId = applyArgumentsResult.pendingFocusId;
+      if (tmp) {
+        applyArgumentsResult.focusPendingRow(pendingFocusId);
+      }
+      tmp = null != pendingFocusId && viewableItems.some((key) => key.key === pendingFocusId && key.isViewable);
+    };
+    applyArgumentsResult.revealPendingRow = function revealPendingRow() {
+      if (null != pendingFocusId.pendingFocusId) {
+        if (obj.props.channels === GuildSettingsModalChannelsStore.channels) {
+          pendingFocusId = obj.pendingFocusId;
+          const channels = obj.props.channels;
+          const current = obj.listRef.current;
+          const current2 = obj.getReorderRef(pendingFocusId).current;
+          let scrollResponder;
+          if (current != null) {
+            scrollResponder = current.getScrollResponder();
+          }
+          if (scrollResponder != null) {
+            const innerViewRef = scrollResponder.getInnerViewRef();
+          }
+          if (null != current2) {
+            if (null != innerViewRef) {
+              current2.measureLayout(innerViewRef, (arg0, y) => {
+                let tmp = applyArgumentsResult.pendingFocusId === pendingFocusId;
+                if (tmp) {
+                  tmp = applyArgumentsResult.props.channels === channels;
+                }
+                if (tmp) {
+                  if (current != null) {
+                    const obj2 = { y, animated: false };
+                    current.scrollTo(obj2);
+                  }
+                  if (scrollResponder != null) {
+                    const nativeScrollRef = scrollResponder.getNativeScrollRef();
+                    if (nativeScrollRef != null) {
+                      nativeScrollRef.measureInWindow((arg0, arg1, arg2, arg3) => {
+                        closure_0 = arg1;
+                        closure_1 = arg3;
+                        closure_3.measureInWindow((arg0, arg1, arg2, arg3) => {
+                          let tmp = pendingFocusId.props.channels === channels;
+                          if (tmp) {
+                            tmp = closure_1 > 0;
+                          }
+                          if (tmp) {
+                            tmp = arg3 > 0;
+                          }
+                          if (tmp) {
+                            tmp = arg1 >= closure_0;
+                          }
+                          if (tmp) {
+                            tmp = arg1 + arg3 <= closure_0 + closure_1;
+                          }
+                          if (tmp) {
+                            pendingFocusId.focusPendingRow(closure_2_0);
+                          }
+                        });
+                      });
+                    }
+                  }
+                }
+              });
+            }
+          }
+          if (current != null) {
+            current.scrollToChannel(pendingFocusId);
+          }
+        }
+      }
+    };
+    applyArgumentsResult.handleReorderLayout = function handleReorderLayout(id) {
+      if (applyArgumentsResult.pendingFocusId === id) {
+        applyArgumentsResult.revealPendingRow();
+      }
+    };
+    applyArgumentsResult.scheduleFeedback = function scheduleFeedback(id, intl) {
+      if (!applyArgumentsResult.unmounted) {
+        const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
+        AccessibilityAnnouncer.announce(intl, "polite");
+        applyArgumentsResult.scheduleReorderFocus(id);
+      }
+    };
+    applyArgumentsResult.scheduleReorderFocus = function scheduleReorderFocus(id) {
+      if (!tmp2) {
+        const _clearTimeout = clearTimeout;
+        clearTimeout(tmp.focusTimer);
+        tmp.pendingFocusId = undefined;
+        let _setTimeout = setTimeout;
+        tmp.focusTimer = setTimeout(() => {
+          if (obj.getIsScreenReaderEnabled()) {
+            pendingFocusId.pendingFocusId = pendingFocusId;
+            pendingFocusId = function retry() {
+
+            };
+            pendingFocusId = 10;
+            if (pendingFocusId.pendingFocusId === pendingFocusId) {
+              const _setTimeout = setTimeout;
+              obj2.focusTimer = setTimeout(() => {
+                if (typeof closure_2_0 === "function") {
+                  diff = tmp - 1;
+                  if (closure_2_0.pendingFocusId === closure_1_0) {
+                    if (0 < diff) {
+                      let _setTimeout = setTimeout;
+                      closure_2_0.focusTimer = setTimeout(() => {
+                        if (typeof closure_2_0 === "function") {
+                          diff = tmp - 1;
+                          if (closure_2_0.pendingFocusId === closure_1_0) {
+                            if (0 < diff) {
+                              let _setTimeout = setTimeout;
+                              closure_2_0.focusTimer = setTimeout(() => {
+                                if (typeof closure_2_0 === "function") {
+                                  diff = tmp - 1;
+                                  if (closure_2_0.pendingFocusId === closure_1_0) {
+                                    if (0 < diff) {
+                                      let _setTimeout = setTimeout;
+                                      closure_2_0.focusTimer = setTimeout(/* F146308 */ function() { ... }, 100);
+                                    }
+                                    closure_2_0.revealPendingRow();
+                                  }
+                                } else {
+                                  throw new TypeError("Trying to call a non-function");
+                                }
+                              }, 100);
+                            }
+                            closure_2_0.revealPendingRow();
+                          }
+                        } else {
+                          throw new TypeError("Trying to call a non-function");
+                        }
+                      }, 100);
+                    }
+                    closure_2_0.revealPendingRow();
+                  }
+                } else {
+                  throw new TypeError("Trying to call a non-function");
+                }
+              }, 100);
+              obj2.revealPendingRow();
+            }
+          }
+        }, 300);
+      }
+    };
+    applyArgumentsResult.announceMove = function announceMove(order) {
+      const channels = GuildSettingsModalChannelsStore.channels;
+      const localChannel = GuildSettingsModalChannelsStore.getLocalChannel(order);
+      if (null != localChannel) {
+        if (null != channels) {
+          let tmp10 = require;
+          let computeChannelName = dependencyMap;
+          const channelMovePosition = ChannelSortingUtils.getChannelMovePosition(localChannel, channels);
+          const parentId = channelMovePosition.parentId;
+          const _categories = channels._categories;
+          ({ position, count } = channelMovePosition);
+          const found = _categories.find((channel) => {
+            let tmp = parentId;
+            if (parentId == null) {
+              tmp = closure_2_15;
+            }
+            return channel.channel.id === tmp;
+          });
+          channel = undefined;
+          if (found != null) {
+            channel = found.channel;
+          }
+          const intl = tmp10(1113).intl;
+          const tmp5 = _modDef4991;
+          let obj = { name: null, category: null, position: null, count: null };
+          const isCategoryResult = localChannel.isCategory();
+          const tmp6 = localChannel.isCategory() ? tmp5.pFQlDd : tmp5["4nn94X"];
+          obj.name = tmp10(5858).computeChannelName(localChannel, UserStore, RelationshipStore);
+          if (null != channel) {
+            tmp10 = tmp10(5858);
+            computeChannelName = tmp10.computeChannelName;
+            let channelName = computeChannelName(channel, UserStore, RelationshipStore);
+          } else {
+            const intl2 = tmp10(1113).intl;
+            channelName = intl2.string(tmp10(1113).t.GSfOoo);
+          }
+          obj.category = channelName;
+          obj.position = position;
+          obj.count = count;
+          obj = applyArgumentsResult.scheduleFeedback(order, intl.formatToPlainString(tmp6, obj));
+          const tmp10Result = tmp10(5858);
+        }
+      }
+    };
     applyArgumentsResult.renderActiveDivider = function renderActiveDivider(height, order, order) {
       const props = applyArgumentsResult.props;
       ({ order, channelList, guild } = props);
@@ -332,49 +613,104 @@ class GuildSettingsModalChannels extends PureComponent3 {
     };
     applyArgumentsResult.renderSectionHeader = function renderSectionHeader(section) {
       const id = section.section.category.id;
-      const props = applyArgumentsResult.props;
+      let flag = arg1;
+      if (arg1 === undefined) {
+        flag = false;
+      }
+      let localChannel;
+      const props = localChannel.props;
       const sortingType = props.sortingType;
-      let localChannel = null;
+      localChannel = null;
       if ("null" !== id) {
         localChannel = GuildSettingsModalChannelsStore.getLocalChannel(id);
       }
       if (null != localChannel) {
-        const obj2 = { category: localChannel, sortingEnabled: null, editStyle: null, onPress: null };
-        let hasItem = null != sortingType;
-        if (hasItem) {
+        const obj2 = { category: localChannel, reorderRef: null, onReorderLayout: null, onReorderMenuClose: null, reorderActions: null, sortingEnabled: null, editStyle: null, onPress: null };
+        let reorderRef;
+        if (!flag) {
+          reorderRef = obj.getReorderRef(localChannel.id);
+        }
+        obj2.reorderRef = reorderRef;
+        let fn;
+        if (!flag) {
+          fn = () => applyArgumentsResult.handleReorderLayout(localChannel.id);
+        }
+        obj2.onReorderLayout = fn;
+        obj2.onReorderMenuClose = function onReorderMenuClose() {
+          return applyArgumentsResult.scheduleReorderFocus(localChannel.id);
+        };
+        let hasItem;
+        if (sortingType != null) {
           hasItem = sortingType.has(constants.GUILD_CATEGORY);
         }
-        obj2.sortingEnabled = hasItem;
-        obj2.editStyle = tmp2.edit;
+        let reorderActions;
+        if (hasItem) {
+          reorderActions = obj.getReorderActions(localChannel);
+        }
+        obj2.reorderActions = reorderActions;
+        let hasItem1 = null != sortingType;
+        if (hasItem1) {
+          hasItem1 = sortingType.has(constants.GUILD_CATEGORY);
+        }
+        obj2.sortingEnabled = hasItem1;
+        obj2.editStyle = tmp.edit;
         let handleChannelPress;
         if (null == sortingType) {
-          handleChannelPress = applyArgumentsResult.handleChannelPress;
+          handleChannelPress = obj.handleChannelPress;
         }
         obj2.onPress = handleChannelPress;
-        let tmp5Result = closure_2_16(Category, obj2);
+        let tmp4Result = closure_1_16(Category, obj2);
       } else {
-        let obj = null;
+        let obj3 = null;
         if (null == sortingType) {
-          obj = null;
+          obj3 = null;
           if (props.channels.null.length > 0) {
-            obj = { marginTop: 36 };
+            obj3 = { marginTop: 36 };
           }
         }
-        const obj3 = { style: obj };
-        tmp5Result = closure_2_16(hasOwnProperty, obj3);
+        const obj4 = { style: obj3 };
+        tmp4Result = closure_1_16(closure_1_5, obj4);
       }
-      return tmp5Result;
+      return tmp4Result;
     };
     applyArgumentsResult.renderItem = function renderItem(item) {
       item = item.item;
-      const channel = item.channel;
-      if (null != channel) {
-        const obj = { channel, isFavoritesGuild: FavoritesUtils.isFavoritesGuildId(applyArgumentsResult.props.guild.id), sortingEnabled: null != item.sortingType, onPress: applyArgumentsResult.handleChannelPress, style: tmp2.row };
-        let tmp5 = closure_2_16(ChannelItem, obj);
-      } else {
-        tmp5 = closure_2_16(hasOwnProperty, {});
+      channel = item.channel;
+      const sortingType = item.sortingType;
+      let flag = arg1;
+      if (arg1 === undefined) {
+        flag = false;
       }
-      return tmp5;
+      if (null != channel) {
+        const obj2 = { channel, reorderRef: null, onReorderLayout: null, onReorderMenuClose: null, reorderActions: null, isFavoritesGuild: null, sortingEnabled: null, onPress: null, style: null };
+        let reorderRef;
+        if (!flag) {
+          reorderRef = obj.getReorderRef(channel.id);
+        }
+        obj2.reorderRef = reorderRef;
+        let fn;
+        if (!flag) {
+          fn = () => applyArgumentsResult.handleReorderLayout(channel.id);
+        }
+        obj2.onReorderLayout = fn;
+        obj2.onReorderMenuClose = function onReorderMenuClose() {
+          return applyArgumentsResult.scheduleReorderFocus(channel.id);
+        };
+        let reorderActions;
+        if (null != sortingType) {
+          reorderActions = obj.getReorderActions(channel);
+        }
+        obj2.reorderActions = reorderActions;
+        obj2.isFavoritesGuild = applyArgumentsResult(5118).isFavoritesGuildId(obj.props.guild.id);
+        obj2.sortingEnabled = null != sortingType;
+        obj2.onPress = obj.handleChannelPress;
+        obj2.style = tmp.row;
+        let tmp5Result = closure_1_16(ChannelItem, obj2);
+        const obj3 = applyArgumentsResult(5118);
+      } else {
+        tmp5Result = closure_1_16(closure_1_5, {});
+      }
+      return tmp5Result;
     };
     applyArgumentsResult.handleHoverChange = function handleHoverChange(hovering) {
       applyArgumentsResult.setState({ hovering });
@@ -385,26 +721,26 @@ class GuildSettingsModalChannels extends PureComponent3 {
         const obj = { label: null, icon: null, onPress: null };
         const intl = util.intl;
         obj.label = intl.string(util.t.ffgJrs);
-        obj.icon = _modDef18404;
+        obj.icon = _modDef18444;
         obj.onPress = function onPress() {
-          closure_1_1(18400).startReordering(constants.GUILD_CATEGORY);
+          closure_1_1(18438).startReordering(constants.GUILD_CATEGORY);
         };
         items.push(obj);
       }
       const obj2 = { label: null, icon: null, onPress: null };
       const intl2 = util.intl;
       obj2.label = intl2.string(util.t.nIfr0Y);
-      obj2.icon = _modDef12325;
+      obj2.icon = _modDef12340;
       obj2.onPress = function onPress() {
-        closure_1_1(18400).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
+        closure_1_1(18438).startReordering(constants.GUILD_TEXT, constants.GUILD_ANNOUNCEMENT, constants.GUILD_FORUM, constants.GUILD_MEDIA, constants.GUILD_APP);
       };
       items.push(obj2);
       const obj3 = { label: null, icon: null, onPress: null };
       const intl3 = util.intl;
       obj3.label = intl3.string(util.t.CYnO4s);
-      obj3.icon = _modDef17442;
+      obj3.icon = _modDef17480;
       obj3.onPress = function onPress() {
-        closure_1_1(18400).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
+        closure_1_1(18438).startReordering(constants.GUILD_VOICE, constants.GUILD_STAGE_VOICE);
       };
       items.push(obj3);
       const obj5 = { key: "GuildSettingsChannelsSort", header: null, options: null, hasIcons: true };
@@ -417,7 +753,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
     };
     applyArgumentsResult.handleDrop = function handleDrop(arg0) {
       const props = applyArgumentsResult.props;
-      ({ order, channels, guild } = props);
+      ({ order, guild } = props);
       const localChannel = GuildSettingsModalChannelsStore.getLocalChannel(order[arg0.from]);
       const localChannel1 = GuildSettingsModalChannelsStore.getLocalChannel(order[arg0.to]);
       const dropData = ChannelSortingUtils.getDropData(localChannel, arg0.from, localChannel1, arg0.to, props.channelList);
@@ -438,103 +774,404 @@ class GuildSettingsModalChannels extends PureComponent3 {
                 const tmp3Result = FavoritesUtils;
               }
               if (tmp14) {
-                const referenceId = dropData.referenceId;
-                const tmp3Result6 = ChannelSortingUtils;
-                let localChannel2 = null;
-                if (null != referenceId) {
-                  localChannel2 = GuildSettingsModalChannelsStore.getLocalChannel(referenceId);
-                }
-                const channelMoveUpdates = tmp3Result6.getChannelMoveUpdates(localChannel, localChannel2, dropData.parentId, channels);
-                if (tmp3Result7.isFavoritesGuildId(guild.id)) {
-                  GuildSettingsModalChannelsActionCreatorsDefault.localChannelUpdate(channelMoveUpdates);
-                  const result = FavoritesActionCreators.updateFavoriteChannels(channelMoveUpdates);
-                  const tmp3Result8 = FavoritesActionCreators;
-                } else {
-                  const found = channelMoveUpdates.filter((id) => {
-                    const channel = ChannelStore.getChannel(id.id);
-                    if (null == channel) {
-                      return false;
-                    } else {
-                      const channel1 = ChannelStore.getChannel(channel.parent_id);
-                      if (channel.type !== constants.GUILD_CATEGORY) {
-                        if (null != channel1) {
-                          let canResult = PermissionStore.can(constants2.MANAGE_CHANNELS, channel1);
-                        }
-                        return canResult;
-                      }
-                      canResult = PermissionStore.can(constants2.MANAGE_CHANNELS, guild);
-                    }
-                  });
-                  if (localChannel.parent_id !== dropData.parentId) {
-                    const found1 = found.find((id) => {
-                      if (id.id !== localChannel.id) {
-                        return false;
-                      } else {
-                        const channel = ChannelStore.getChannel(id.parent_id);
-                        if (null != channel) {
-                          if (PermissionStore.can(constants2.MANAGE_ROLES, localChannel)) {
-                            if (PermissionStore.can(constants2.MANAGE_ROLES, channel)) {
-                              const appChannelBotUserId = applyArgumentsResult(12184).getAppChannelBotUserId(localChannel);
-                              const obj2 = applyArgumentsResult(12184);
-                              const areChannelsLockedResult = PermissionUtilsAll.areChannelsLocked(localChannel, channel, appChannelBotUserId);
-                              let areChannelsLockedResult1 = PermissionUtilsAll.areChannelsLocked(localChannel, ChannelStore.getChannel(localChannel.parent_id), appChannelBotUserId);
-                              let tmp9 = null == localChannel.parent_id && !areChannelsLockedResult;
-                              if (!tmp9) {
-                                if (areChannelsLockedResult1) {
-                                  areChannelsLockedResult1 = !areChannelsLockedResult;
-                                }
-                                tmp9 = areChannelsLockedResult1;
-                              }
-                              if (tmp9) {
-                                closure_2 = id;
-                              }
-                              return true;
-                            }
-                          }
-                        }
-                        return true;
-                      }
-                    });
+                const channels = GuildSettingsModalChannelsStore.channels;
+                if (null != channels) {
+                  let localChannel2 = null;
+                  if (null != dropData.referenceId) {
+                    localChannel2 = GuildSettingsModalChannelsStore.getLocalChannel(dropData.referenceId);
                   }
-                  if (null != parent_id) {
-                    let channel = ChannelStore.getChannel(parent_id.parent_id);
-                    let obj3 = { title: null, body: null, confirmText: null, cancelText: null, onConfirm: null, onCancel: null, isDismissable: false };
-                    const intl = util.intl;
-                    obj3.title = intl.string(util.t.YWMtRe);
-                    const intl2 = util.intl;
-                    const obj4 = { channelName: null, categoryName: null };
-                    const tmp3Result9 = useChannelName;
-                    obj4.channelName = tmp3Result9.computeChannelName(localChannel, UserStore, RelationshipStore, true);
-                    let str = "";
-                    if (null != channel) {
-                      str = useChannelName.computeChannelName(channel, UserStore, RelationshipStore);
-                      const tmp3Result10 = useChannelName;
-                    }
-                    obj4.categoryName = str;
-                    function saveUpdates() {
-                      GuildSettingsModalChannelsActionCreatorsDefault.localChannelUpdate(found);
-                      GuildActionCreatorsDefault.batchChannelUpdate(localChannel.guild_id, found);
-                    }
-                    obj3.body = intl2.format(util.t["iKW+jY"], obj4);
-                    const intl3 = util.intl;
-                    obj3.confirmText = intl3.string(util.t.eW8Gy4);
-                    const intl4 = util.intl;
-                    obj3.cancelText = intl4.string(util.t.s4uM3b);
-                    obj3.onConfirm = function onConfirm() {
-                      closure_2.lock_permissions = true;
-                      GuildSettingsModalChannelsActionCreatorsDefault.localChannelUpdate(found);
-                      GuildActionCreatorsDefault.batchChannelUpdate(localChannel.guild_id, found);
-                    };
-                    obj3.onCancel = saveUpdates;
-                    AlertActionCreatorsDefault.show(obj3);
-                  } else {
-                    GuildSettingsModalChannelsActionCreatorsDefault.localChannelUpdate(found);
-                    GuildActionCreatorsDefault.batchChannelUpdate(localChannel.guild_id, found);
+                  let parentId = dropData.parentId;
+                  if (parentId == null) {
+                    parentId = null;
                   }
+                  const tmp3Result2 = ChannelSortingUtils;
+                  return applyArgumentsResult.applyMove(localChannel, parentId, tmp3Result2.getChannelMoveUpdates(localChannel, localChannel2, dropData.parentId, channels), channels);
                 }
-                tmp3Result7 = FavoritesUtils;
               }
             }
+          }
+        }
+      }
+    };
+    map = new Map();
+    applyArgumentsResult.reorderRefs = map;
+    applyArgumentsResult.getReorderRef = function getReorderRef(id) {
+      const reorderRefs = applyArgumentsResult.reorderRefs;
+      value = reorderRefs.get(id);
+      if (null == value) {
+        const ref = noop.createRef();
+        const reorderRefs2 = applyArgumentsResult.reorderRefs;
+        const result = reorderRefs2.set(id, ref);
+        value = ref;
+      }
+      return value;
+    };
+    applyArgumentsResult.canMove = function canMove(parent_id) {
+      closure_0 = parent_id;
+      if (channels === undefined) {
+        channels = GuildSettingsModalChannelsStore.channels;
+      }
+      const guild = applyArgumentsResult.props.guild;
+      if (null == channels) {
+        return false;
+      } else {
+        if (obj2.isFavoritesGuildId(guild.id)) {
+          return true;
+        } else {
+          let tmp2 = null;
+          if (null != parent_id) {
+            const _categories = channels._categories;
+            const found = _categories.find((channel) => channel.channel.id === closure_0);
+            channel = undefined;
+            if (found != null) {
+              channel = found.channel;
+            }
+            tmp2 = channel;
+          }
+          let tmp5 = null == parent_id || null != tmp2;
+          if (tmp5) {
+            let canViewChannelListResult = canManageChannelList.canViewChannelList(tmp2);
+            if (canViewChannelListResult) {
+              canViewChannelListResult = canManageChannelListDefault(tmp2, guild);
+            }
+            tmp5 = canViewChannelListResult;
+            const tmp8Result = canManageChannelList;
+          }
+          return tmp5;
+        }
+        obj2 = FavoritesUtils;
+      }
+    };
+    applyArgumentsResult.getDestinations = function getDestinations(localChannel, channels) {
+      closure_1 = channels;
+      const _categories = channels._categories;
+      return _categories.filter((channel) => {
+        channel = channel.channel;
+        let id = null;
+        if (channel.id !== colors) {
+          id = channel.id;
+        }
+        parent_id = localChannel.parent_id;
+        if (parent_id == null) {
+          parent_id = null;
+        }
+        let canMoveResult = id !== parent_id;
+        if (canMoveResult) {
+          canMoveResult = applyArgumentsResult.canMove(id, closure_1);
+        }
+        return canMoveResult;
+      });
+    };
+    applyArgumentsResult.getReorderActions = function getReorderActions(channel) {
+      let tmp = null;
+      if (!channel.isCategory()) {
+        parent_id = channel.parent_id;
+        if (parent_id == null) {
+          parent_id = null;
+        }
+        tmp = parent_id;
+      }
+      if (channel.canMove(tmp)) {
+        const reorderSiblings = applyArgumentsResult(13893).getReorderSiblings(channel, obj.props.channels);
+        const findIndexResult = reorderSiblings.findIndex((channel) => channel.channel.id === user.id);
+        let fn;
+        if (findIndexResult > 0) {
+          fn = () => applyArgumentsResult.handleStep(user.id, -1);
+        }
+        const obj3 = { moveUp: fn, moveDown: null, moveToCategory: null };
+        let fn2;
+        if (findIndexResult >= 0) {
+          if (findIndexResult < reorderSiblings.length - 1) {
+            fn2 = () => applyArgumentsResult.handleStep(user.id, 1);
+          }
+        }
+        obj3.moveDown = fn2;
+        let fn3;
+        if (!channel.isCategory()) {
+          if (obj.getDestinations(channel, obj.props.channels).length > 0) {
+            fn3 = () => applyArgumentsResult.handleChooseCategory(user.id);
+          }
+        }
+        obj3.moveToCategory = fn3;
+        return obj3;
+      } else {
+        return {};
+      }
+    };
+    applyArgumentsResult.handleStep = function handleStep(order, arg1) {
+      const channels = GuildSettingsModalChannelsStore.channels;
+      const localChannel = GuildSettingsModalChannelsStore.getLocalChannel(order);
+      if (null != localChannel) {
+        if (null != channels) {
+          parent_id = localChannel.parent_id;
+          if (parent_id == null) {
+            parent_id = null;
+          }
+          return applyArgumentsResult.applyMove(localChannel, parent_id, ChannelSortingUtils.getChannelStepUpdates(localChannel, channels, arg1), channels);
+        }
+      }
+    };
+    applyArgumentsResult.handleChooseCategory = function handleChooseCategory(id) {
+      let channels = GuildSettingsModalChannelsStore.channels;
+      let localChannel = GuildSettingsModalChannelsStore.getLocalChannel(id);
+      if (tmp2) {
+        const obj2 = { key: null, name: null, title: null, returnRef: null, onClose: null, options: null };
+        const _HermesInternal = HermesInternal;
+        obj2.key = "ChannelReorderCategory-" + id;
+        let obj = applyArgumentsResult(18440);
+        obj2.name = applyArgumentsResult(5858).computeChannelName(localChannel, UserStore, RelationshipStore);
+        const intl = applyArgumentsResult(1113).intl;
+        obj2.title = intl.string(_modDef4991.FINzph);
+        obj2.returnRef = applyArgumentsResult.getReorderRef(id);
+        obj2.onClose = function onClose() {
+          return applyArgumentsResult.scheduleReorderFocus(closure_0);
+        };
+        const destinations = applyArgumentsResult.getDestinations(localChannel, channels);
+        obj2.options = destinations.map((channel) => {
+          channel = channel.channel;
+          let obj = {
+            name: channel.id,
+            label: applyArgumentsResult(5858).computeChannelName(channel, UserStore, RelationshipStore),
+            action() {
+              const channels = GuildSettingsModalChannelsStore.channels;
+              const localChannel = GuildSettingsModalChannelsStore.getLocalChannel(closure_0);
+              if (null != localChannel) {
+                if (null != channels) {
+                  id = null;
+                  if (channel.id !== colors) {
+                    id = channel.id;
+                  }
+                  const obj = ChannelSortingUtils;
+                  return applyArgumentsResult.applyMove(localChannel, id, obj.getChannelPlacementUpdates(localChannel, channels, channel.id, "last"), channels);
+                }
+              }
+            }
+          };
+          return obj;
+        });
+        const result = obj.openChannelReorderActionSheet(obj2);
+        const obj3 = applyArgumentsResult(5858);
+      }
+      tmp2 = null != localChannel && null != channels;
+    };
+    applyArgumentsResult.applyMove = function applyMove(localChannel, id, channelMoveUpdates, channels) {
+      const guild = applyArgumentsResult.props.guild;
+      if (0 !== channelMoveUpdates.length) {
+        let tmp2 = null;
+        if (!localChannel.isCategory()) {
+          parent_id = localChannel.parent_id;
+          if (parent_id == null) {
+            parent_id = null;
+          }
+          tmp2 = parent_id;
+        }
+        if (obj.canMove(tmp2, channels)) {
+          if (obj.canMove(id, channels)) {
+            if (obj2.isFavoritesGuildId(guild.id)) {
+              GuildSettingsModalChannelsActionCreatorsDefault.localChannelUpdate(channelMoveUpdates);
+              obj.announceMove(localChannel.id);
+              const result = tmp5(10802).updateFavoriteChannels(channelMoveUpdates);
+              const tmp5Result = tmp5(10802);
+            } else {
+              const found = channelMoveUpdates.filter((id) => {
+                channel = ChannelStore.getChannel(id.id);
+                if (null == channel) {
+                  return false;
+                } else {
+                  const channel1 = ChannelStore.getChannel(channel.parent_id);
+                  if (channel.type !== constants.GUILD_CATEGORY) {
+                    if (null != channel1) {
+                      let canResult = PermissionStore.can(constants2.MANAGE_CHANNELS, channel1);
+                    }
+                    return canResult;
+                  }
+                  canResult = PermissionStore.can(constants2.MANAGE_CHANNELS, guild);
+                }
+              });
+              if (localChannel.parent_id !== id) {
+                const found1 = found.find((id) => {
+                  if (id.id !== localChannel.id) {
+                    return false;
+                  } else {
+                    channel = ChannelStore.getChannel(id.parent_id);
+                    if (null != channel) {
+                      if (PermissionStore.can(constants2.MANAGE_ROLES, localChannel)) {
+                        if (PermissionStore.can(constants2.MANAGE_ROLES, channel)) {
+                          const appChannelBotUserId = AppChannelPermissionUtils.getAppChannelBotUserId(localChannel);
+                          const areChannelsLockedResult = PermissionUtilsAll.areChannelsLocked(localChannel, channel, appChannelBotUserId);
+                          let areChannelsLockedResult1 = PermissionUtilsAll.areChannelsLocked(localChannel, ChannelStore.getChannel(localChannel.parent_id), appChannelBotUserId);
+                          let tmp9 = null == localChannel.parent_id && !areChannelsLockedResult;
+                          if (!tmp9) {
+                            if (areChannelsLockedResult1) {
+                              areChannelsLockedResult1 = !areChannelsLockedResult;
+                            }
+                            tmp9 = areChannelsLockedResult1;
+                          }
+                          if (tmp9) {
+                            closure_2 = id;
+                          }
+                          return true;
+                        }
+                      }
+                    }
+                    return true;
+                  }
+                });
+              }
+              function save() {
+
+              }
+              if (null == parent_id) {
+                GuildSettingsModalChannelsActionCreatorsDefault.localChannelUpdate(found);
+                obj.announceMove(localChannel.id);
+                GuildActionCreatorsDefault.batchChannelUpdate(guild.id, found).catch(() => {
+                  if (!unmounted.unmounted) {
+                    if (obj.isAndroid()) {
+                      if (tmp2Result.getIsScreenReaderEnabled()) {
+                        const _clearTimeout = clearTimeout;
+                        function showToast() {
+                          const obj2 = { text: null, variant: "critical" };
+                          const intl = closure_0(found[16]).intl;
+                          const obj3 = { name: null };
+                          const obj = guild(found[49]);
+                          obj3.name = closure_0(found[24]).computeChannelName(unmounted, closure_3_11, closure_3_10);
+                          obj2.text = intl.formatToPlainString(guild(found[35])["bH+Fhl"], obj3);
+                          return obj.open("CHANNEL_REORDER_FAILED", obj2);
+                        }
+                        clearTimeout(unmounted.failureToastTimer);
+                        const _setTimeout = setTimeout;
+                        unmounted.failureToastTimer = setTimeout(showToast, 1500);
+                      }
+                      tmp2Result = applyArgumentsResult(5745);
+                    }
+                    obj = applyArgumentsResult(1381);
+                    let obj2 = { text: null, variant: "critical" };
+                    let intl = applyArgumentsResult(1113).intl;
+                    const obj4 = { name: null };
+                    let obj3 = ToastActionCreatorsDefault;
+                    obj4.name = applyArgumentsResult(5858).computeChannelName(closure_1_0, UserStore, RelationshipStore);
+                    obj2.text = intl.formatToPlainString(_modDef4991["bH+Fhl"], obj4);
+                    obj3.open("CHANNEL_REORDER_FAILED", obj2);
+                    const tmp2Result2 = applyArgumentsResult(5858);
+                  }
+                });
+                let batchChannelUpdateResult = GuildActionCreatorsDefault.batchChannelUpdate(guild.id, found);
+              } else {
+                channel = channel.getChannel(parent_id.parent_id);
+                obj.permissionSyncPending = true;
+                let _clearTimeout = clearTimeout;
+                clearTimeout(obj.focusTimer);
+                obj.pendingFocusId = undefined;
+                function finish() {
+                  applyArgumentsResult.permissionSyncPending = false;
+                  if (typeof save === "function") {
+                    GuildSettingsModalChannelsActionCreatorsDefault.localChannelUpdate(found);
+                    applyArgumentsResult.announceMove(localChannel.id);
+                    GuildActionCreatorsDefault.batchChannelUpdate(guild.id, found).catch(() => {
+                      if (!unmounted.unmounted) {
+                        if (obj.isAndroid()) {
+                          if (tmp2Result.getIsScreenReaderEnabled()) {
+                            const _clearTimeout = clearTimeout;
+                            function showToast() {
+                              const obj2 = { text: null, variant: "critical" };
+                              const intl = closure_0(found[16]).intl;
+                              const obj3 = { name: null };
+                              const obj = guild(found[49]);
+                              obj3.name = closure_0(found[24]).computeChannelName(unmounted, closure_3_11, closure_3_10);
+                              obj2.text = intl.formatToPlainString(guild(found[35])["bH+Fhl"], obj3);
+                              return obj.open("CHANNEL_REORDER_FAILED", obj2);
+                            }
+                            clearTimeout(unmounted.failureToastTimer);
+                            const _setTimeout = setTimeout;
+                            unmounted.failureToastTimer = setTimeout(showToast, 1500);
+                          }
+                          tmp2Result = applyArgumentsResult(5745);
+                        }
+                        obj = applyArgumentsResult(1381);
+                        let obj2 = { text: null, variant: "critical" };
+                        let intl = applyArgumentsResult(1113).intl;
+                        const obj4 = { name: null };
+                        let obj3 = ToastActionCreatorsDefault;
+                        obj4.name = applyArgumentsResult(5858).computeChannelName(closure_1_0, UserStore, RelationshipStore);
+                        obj2.text = intl.formatToPlainString(_modDef4991["bH+Fhl"], obj4);
+                        obj3.open("CHANNEL_REORDER_FAILED", obj2);
+                        const tmp2Result2 = applyArgumentsResult(5858);
+                      }
+                    });
+                    const batchChannelUpdateResult = GuildActionCreatorsDefault.batchChannelUpdate(guild.id, found);
+                  } else {
+                    throw new TypeError("Trying to call a non-function");
+                  }
+                }
+                let obj3 = { title: null, body: null, confirmText: null, cancelText: null, onConfirm: null, onCancel: null, isDismissable: false };
+                const intl3 = tmp5(1113).intl;
+                obj3.title = intl3.string(tmp5(1113).t.YWMtRe);
+                const intl4 = tmp5(1113).intl;
+                const obj7 = { channelName: null, categoryName: null };
+                const tmp5Result3 = tmp5(5858);
+                obj7.channelName = tmp5Result3.computeChannelName(localChannel, UserStore, RelationshipStore, true);
+                let str = "";
+                if (null != channel) {
+                  str = tmp5(5858).computeChannelName(channel, UserStore, RelationshipStore);
+                  const tmp5Result4 = tmp5(5858);
+                }
+                obj7.categoryName = str;
+                obj3.body = intl4.format(tmp5(1113).t["iKW+jY"], obj7);
+                let intl = tmp5(1113).intl;
+                obj3.confirmText = intl.string(tmp5(1113).t.eW8Gy4);
+                const intl2 = tmp5(1113).intl;
+                obj3.cancelText = intl2.string(tmp5(1113).t.s4uM3b);
+                obj3.onConfirm = function onConfirm() {
+                  closure_2.lock_permissions = true;
+                  if (typeof finish === "function") {
+                    applyArgumentsResult.permissionSyncPending = false;
+                    if (typeof save === "function") {
+                      GuildSettingsModalChannelsActionCreatorsDefault.localChannelUpdate(found);
+                      applyArgumentsResult.announceMove(localChannel.id);
+                      GuildActionCreatorsDefault.batchChannelUpdate(guild.id, found).catch(() => {
+                        if (!unmounted.unmounted) {
+                          if (obj.isAndroid()) {
+                            if (tmp2Result.getIsScreenReaderEnabled()) {
+                              const _clearTimeout = clearTimeout;
+                              function showToast() {
+                                const obj2 = { text: null, variant: "critical" };
+                                const intl = closure_0(found[16]).intl;
+                                const obj3 = { name: null };
+                                const obj = guild(found[49]);
+                                obj3.name = closure_0(found[24]).computeChannelName(unmounted, closure_3_11, closure_3_10);
+                                obj2.text = intl.formatToPlainString(guild(found[35])["bH+Fhl"], obj3);
+                                return obj.open("CHANNEL_REORDER_FAILED", obj2);
+                              }
+                              clearTimeout(unmounted.failureToastTimer);
+                              const _setTimeout = setTimeout;
+                              unmounted.failureToastTimer = setTimeout(showToast, 1500);
+                            }
+                            tmp2Result = applyArgumentsResult(5745);
+                          }
+                          obj = applyArgumentsResult(1381);
+                          let obj2 = { text: null, variant: "critical" };
+                          let intl = applyArgumentsResult(1113).intl;
+                          const obj4 = { name: null };
+                          let obj3 = ToastActionCreatorsDefault;
+                          obj4.name = applyArgumentsResult(5858).computeChannelName(closure_1_0, UserStore, RelationshipStore);
+                          obj2.text = intl.formatToPlainString(_modDef4991["bH+Fhl"], obj4);
+                          obj3.open("CHANNEL_REORDER_FAILED", obj2);
+                          const tmp2Result2 = applyArgumentsResult(5858);
+                        }
+                      });
+                      const batchChannelUpdateResult = GuildActionCreatorsDefault.batchChannelUpdate(guild.id, found);
+                    } else {
+                      throw new TypeError("Trying to call a non-function");
+                    }
+                  } else {
+                    throw new TypeError("Trying to call a non-function");
+                  }
+                };
+                obj3.onCancel = finish;
+                AlertActionCreatorsDefault.show(obj3);
+              }
+            }
+            obj2 = applyArgumentsResult(5118);
           }
         }
       }
@@ -543,11 +1180,18 @@ class GuildSettingsModalChannels extends PureComponent3 {
   }
 }
 const prototype = GuildSettingsModalChannels.prototype;
+prototype["componentWillUnmount"] = function componentWillUnmount() {
+  this.unmounted = true;
+  clearTimeout(this.failureToastTimer);
+  clearTimeout(this.focusTimer);
+  this.pendingFocusId = undefined;
+};
 prototype["componentDidMount"] = function componentDidMount() {
   this.updateNavigation();
 };
 prototype["componentDidUpdate"] = function componentDidUpdate(arg0) {
   this.updateNavigation(arg0);
+  this.revealPendingRow();
 };
 prototype["updateNavigation"] = function updateNavigation(sortingType) {
   const self = this;
@@ -560,13 +1204,12 @@ prototype["updateNavigation"] = function updateNavigation(sortingType) {
     tmp = sortingType === sortingType.sortingType;
   }
   if (tmp) {
-    tmp = order === sortingType.order;
-  }
-  if (tmp) {
-    tmp = guild === sortingType.guild;
-  }
-  if (tmp) {
-    tmp = channels === sortingType.channels;
+    let tmp2 = null != sortingType;
+    if (!tmp2) {
+      tmp2 = order === sortingType.order && guild === sortingType.guild && channels === sortingType.channels;
+      const tmp3 = order === sortingType.order && guild === sortingType.guild && channels === sortingType.channels;
+    }
+    tmp = tmp2;
   }
   if (!tmp) {
     let fn;
@@ -636,7 +1279,7 @@ prototype["render"] = function render() {
     });
   }
   const obj = { style: closure_18(this.context).containerView, children: null };
-  const obj3 = { sections: items, sortingEnabled: null != sortingType, renderSectionHeader: self.renderSectionHeader, renderItem: self.renderItem, onRowMoved: self.handleDrop, order: null, onHoverChange: null, renderActiveDivider: null, contentContainerStyle: null, fontScale: null };
+  const obj3 = { ref: self.listRef, onContentSizeChange: self.revealPendingRow, onViewableItemsChanged: self.handleViewableItemsChanged, sections: items, sortingEnabled: null != sortingType, renderSectionHeader: self.renderSectionHeader, renderItem: self.renderItem, onRowMoved: self.handleDrop, order: null, onHoverChange: null, renderActiveDivider: null, contentContainerStyle: null, fontScale: null };
   const items1 = [closure_15];
   let tmp = closure_18(this.context);
   const tmp6 = items;
@@ -645,21 +1288,21 @@ prototype["render"] = function render() {
   ({ handleHoverChange: obj2.onHoverChange, renderActiveDivider: obj2.renderActiveDivider } = self);
   obj3.contentContainerStyle = self.props.contentContainerStyle;
   obj3.fontScale = self.props.fontScale;
-  const items2 = [closure_16(sortingType(items[33]), obj3), , ];
+  const items2 = [closure_16(sortingType(items[38]), obj3), , ];
   let tmp5Result = null == sortingType;
   if (tmp5Result) {
     const obj5 = { guild: props.guild };
     tmp5Result = closure_16(CreateButton, obj5);
   }
   items2[1] = tmp5Result;
-  items2[2] = closure_16(channels(tmp6[34]).NavScrim, {});
+  items2[2] = closure_16(channels(tmp6[39]).NavScrim, {});
   obj.children = items2;
   return closure_17(closure_5, obj);
 };
 prototype["handleChannelPress"] = function handleChannelPress(id) {
   ChannelSettingsActionCreators.open(id);
 };
-GuildSettingsModalChannels.contextType = fn(5302).ThemeContext;
+GuildSettingsModalChannels.contextType = fn(5304).ThemeContext;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/native/GuildSettingsModalChannels.tsx");
 
@@ -673,7 +1316,7 @@ export default function GuildSettingsModalChannelsConnected(onDone) {
   const items2 = [UserStore];
   const stateFromStores2 = initialize.useStateFromStores(items2, () => {
     currentUser = currentUser.getCurrentUser();
-    contentContainerStyle(bottom[45])(null != currentUser, "GuildSettingsModalChannelsConnected: currentUser cannot be undefined");
+    contentContainerStyle(bottom[53])(null != currentUser, "GuildSettingsModalChannelsConnected: currentUser cannot be undefined");
     return currentUser;
   });
   const items3 = [GuildSettingsModalChannelsStore];
@@ -716,3 +1359,4 @@ export default function GuildSettingsModalChannelsConnected(onDone) {
   }
   return tmp12;
 };
+export { GuildSettingsModalChannels };

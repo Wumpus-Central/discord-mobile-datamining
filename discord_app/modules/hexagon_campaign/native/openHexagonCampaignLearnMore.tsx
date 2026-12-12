@@ -1,7 +1,7 @@
-// === Module 16679: openHexagonCampaignLearnMore ===
+// === Module 16708: openHexagonCampaignLearnMore ===
 
-// Module 16679 (openHexagonCampaignLearnMore)
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5267 */;
+// Module 16708 (openHexagonCampaignLearnMore)
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import size from "module_2" /* 2 */;
 

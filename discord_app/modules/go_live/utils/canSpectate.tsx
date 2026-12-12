@@ -1,7 +1,7 @@
 // === Module 5935: canSpectate ===
 
 // Module 5935 (canSpectate)
-import Constants from "Constants" /* 5453 */;
+import Constants from "Constants" /* 5451 */;
 import size from "module_2" /* 2 */;
 
 const Features = Constants.Features;

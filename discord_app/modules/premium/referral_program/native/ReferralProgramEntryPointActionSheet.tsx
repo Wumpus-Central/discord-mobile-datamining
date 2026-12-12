@@ -1,19 +1,19 @@
-// === Module 19921: ReferralProgramEntryPointActionSheet ===
+// === Module 19968: ReferralProgramEntryPointActionSheet ===
 
-// Module 19921 (ReferralProgramEntryPointActionSheet)
+// Module 19968 (ReferralProgramEntryPointActionSheet)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import _modDef8616 from "module_8616" /* 8616 */;
+import _modDef8621 from "module_8621" /* 8621 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { display: "flex", flexDirection: "column", alignItems: "center", paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_20, borderRadius: nativeDefault.radii.lg }, buttonContainer: null, header: null, body: null, image: null };
 let size = { marginTop: nativeDefault.space.PX_24, width: 335, height: 48 };
 obj2.buttonContainer = size;
@@ -33,7 +33,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const items1 = [markAsDismissed];
   const callback = noop.useCallback(() => {
     markAsDismissed(ContentDismissActionType.PRIMARY);
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14067, dependencyMap.paths), "referral-program-share-action-sheet");
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(14084, dependencyMap.paths), "referral-program-share-action-sheet");
   }, items);
   const callback1 = noop.useCallback(() => {
     markAsDismissed(ContentDismissActionType.USER_DISMISS);
@@ -41,7 +41,7 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const obj = { onDismiss: callback1, children: null };
   const obj2 = { style: tmp.container, children: null };
   const obj3 = { source: null, style: null };
-  const obj4 = { uri: _modDef8616 };
+  const obj4 = { uri: _modDef8621 };
   obj3.source = obj4;
   obj3.style = tmp.image;
   const items2 = [closure_6(FastImageDefault, obj3), , , ];
@@ -62,5 +62,5 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   items2[3] = closure_6(View, obj7);
   obj2.children = items2;
   obj.children = closure_7(View, obj2);
-  return closure_6(markAsDismissed(7652).BottomSheet, obj);
+  return closure_6(markAsDismissed(7653).BottomSheet, obj);
 };

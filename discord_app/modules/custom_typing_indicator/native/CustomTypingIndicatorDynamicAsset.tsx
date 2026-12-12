@@ -1,6 +1,6 @@
-// === Module 12976: CustomTypingIndicatorDynamicAsset ===
+// === Module 12991: CustomTypingIndicatorDynamicAsset ===
 
-// Module 12976 (CustomTypingIndicatorDynamicAsset)
+// Module 12991 (CustomTypingIndicatorDynamicAsset)
 import FastImageDefault from "FastImage" /* 5958 */;
 import noop from "module_19" /* 19 */;
 
@@ -10,7 +10,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_6 = createStyles.createStyles((width, gap) => {
   const obj = { emojiRow: { flexDirection: "row", gap }, emoji: { width, height: width }, text: { flexShrink: 1 } };
   return obj;

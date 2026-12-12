@@ -1,6 +1,6 @@
-// === Module 9078: getAdaptiveMessageLimit ===
+// === Module 9083: getAdaptiveMessageLimit ===
 
-// Module 9078 (getAdaptiveMessageLimit)
+// Module 9083 (getAdaptiveMessageLimit)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

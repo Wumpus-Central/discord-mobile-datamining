@@ -1,17 +1,17 @@
-// === Module 11973: ConversationsActionCreators ===
+// === Module 11989: ConversationsActionCreators ===
 
-// Module 11973 (ConversationsActionCreators)
+// Module 11989 (ConversationsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8020 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 8027 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11977 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8025 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 8032 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11993 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 11974 */;
-import ConversationStore from "ConversationStore" /* 8434 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11893 */;
-import TopicalNavigationSurveyStore from "TopicalNavigationSurveyStore" /* 11975 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 11990 */;
+import ConversationStore from "ConversationStore" /* 8439 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11906 */;
+import TopicalNavigationSurveyStore from "TopicalNavigationSurveyStore" /* 11991 */;
 
 require = fn;
 let closure_12 = async function _fetchChannelConversations(arg0) {
@@ -20,179 +20,120 @@ let closure_12 = async function _fetchChannelConversations(arg0) {
   c9 = 0;
   c7 = 0;
   let iter = (async (arg0) => {
-    if (c9 === 2) {
-      c9 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp6 === 3) {
+    if (1 === tmp7) {
       if (arg0 === 1) {
+        c9 = 3;
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        c9 = 3;
+        return { value, done: true };
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
-      }
-    } else {
-      try {
-        c9 = 2;
-        if (0 === c8) {
-          if (arg0 === 1) {
-            c9 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c9 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            closure_6 = tmp3;
-            closure_5 = tmp7;
-            closure_133_0 = undefined;
-            closure_133_1 = undefined;
-            closure_133_2 = undefined;
-            closure_133_3 = undefined;
-            closure_133_4 = undefined;
-            closure_133_5 = undefined;
-            closure_133_6 = undefined;
-            hydrateMessages = undefined;
-            ({ channelId: closure_133_0, guildId: closure_133_1, direction: closure_133_2, anchor: closure_133_3, limit: limit2 } = hydrateMessages);
-            if (limit2 === undefined) {
-              limit2 = FETCH_LIMIT;
+        if (obj15.isTopicalNavEnabled(closure_133_1, "fetch_channel_conversations")) {
+          let limit1;
+          if (hydrateMessages != null) {
+            limit1 = hydrateMessages.limit;
+          }
+          c1 = limit1;
+          if (limit1 == null) {
+            c1 = null;
+          }
+          const _HermesInternal = HermesInternal;
+          closure_133_8 = "" + tmp43 + ":" + tmp44 + ":" + tmp45 + ":" + true === closure_133_5 + ":" + c1 + ":" + null != hydrateMessages;
+          if (!closure_134_4.isListFetchPending(closure_133_0, closure_133_8)) {
+            const sum = closure_134_10 + 1;
+            closure_134_10 = sum;
+            closure_133_9 = sum;
+            const obj6 = { type: "CHANNEL_CONVERSATIONS_FETCH_START", guildId: closure_133_1, requestId: closure_133_9, channelId: closure_133_0, direction: closure_133_2, requestKey: closure_133_8, isJump: null };
+            isJump = closure_133_5;
+            if (closure_133_5 == null) {
+              isJump = false;
             }
-            closure_133_4 = limit2;
-            ({ isJump: closure_133_5, throwOnError } = hydrateMessages);
-            if (throwOnError === undefined) {
-              throwOnError = false;
+            obj6.isJump = isJump;
+            closure_134_1(closure_134_2[8]).dispatch(obj6);
+            closure_133_10 = { limit: closure_133_4 };
+            if (null != closure_133_3) {
+              if ("before" === closure_133_2) {
+                closure_133_10.before = closure_133_3;
+              } else if ("after" === closure_133_2) {
+                closure_133_10.after = closure_133_3;
+              } else {
+                closure_133_10.around = closure_133_3;
+              }
             }
-            closure_133_6 = throwOnError;
-            hydrateMessages = hydrateMessages.hydrateMessages;
-            closure_133_8 = undefined;
-            closure_133_9 = undefined;
-            closure_133_10 = undefined;
-            closure_133_11 = undefined;
-            let conversations;
-            c8 = 1;
+            if (null != hydrateMessages) {
+              closure_133_10.include_messages = true;
+              const limit = hydrateMessages.limit;
+              message_limit = limit;
+              if (limit == null) {
+                message_limit = undefined;
+              }
+              closure_133_10.message_limit = message_limit;
+            }
+            c7 = 1;
+            const HTTP = closure_134_0(closure_134_2[9]).HTTP;
+            const request = { url: closure_134_9.CHANNEL_CONVERSATIONS(closure_133_0), query: closure_133_10, oldFormErrors: true, rejectWithError: true };
+            c8 = 3;
             c9 = 1;
-            return { value: "format", done: null };
+            return { value: HTTP.get(request), done: false };
           }
-        } else {
-          if (1 === tmp7) {
-            if (arg0 === 1) {
-              c9 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c9 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
-            } else {
-              if (obj15.isTopicalNavEnabled(closure_133_1, "fetch_channel_conversations")) {
-                let limit1;
-                if (hydrateMessages != null) {
-                  limit1 = hydrateMessages.limit;
-                }
-                c1 = limit1;
-                if (limit1 == null) {
-                  c1 = null;
-                }
-                const _HermesInternal = HermesInternal;
-                closure_133_8 = "" + tmp43 + ":" + tmp44 + ":" + tmp45 + ":" + true === closure_133_5 + ":" + c1 + ":" + null != hydrateMessages;
-                if (!closure_134_4.isListFetchPending(closure_133_0, closure_133_8)) {
-                  const sum = closure_134_10 + 1;
-                  closure_134_10 = sum;
-                  closure_133_9 = sum;
-                  const obj6 = { type: "CHANNEL_CONVERSATIONS_FETCH_START", guildId: closure_133_1, requestId: closure_133_9, channelId: closure_133_0, direction: closure_133_2, requestKey: closure_133_8, isJump: null };
-                  isJump = closure_133_5;
-                  if (closure_133_5 == null) {
-                    isJump = false;
-                  }
-                  obj6.isJump = isJump;
-                  closure_134_1(closure_134_2[8]).dispatch(obj6);
-                  const obj8 = { limit: closure_133_4 };
-                  closure_133_10 = obj8;
-                  if (null != closure_133_3) {
-                    if ("before" === closure_133_2) {
-                      closure_133_10.before = closure_133_3;
-                    } else if ("after" === closure_133_2) {
-                      closure_133_10.after = closure_133_3;
-                    } else {
-                      closure_133_10.around = closure_133_3;
-                    }
-                  }
-                  if (null != hydrateMessages) {
-                    closure_133_10.include_messages = true;
-                    const limit = hydrateMessages.limit;
-                    message_limit = limit;
-                    if (limit == null) {
-                      message_limit = undefined;
-                    }
-                    closure_133_10.message_limit = message_limit;
-                  }
-                  c7 = 1;
-                  const HTTP = closure_134_0(closure_134_2[9]).HTTP;
-                  const request = { url: closure_134_9.CHANNEL_CONVERSATIONS(closure_133_0), query: closure_133_10, oldFormErrors: true, rejectWithError: true };
-                  c8 = 3;
-                  c9 = 1;
-                  const obj9 = { value: HTTP.get(request), done: false };
-                  return obj9;
-                }
-              }
-              obj15 = closure_134_0(closure_134_2[7]);
-            }
-          } else if (2 === tmp7) {
-            c7 = 0;
-            if (closure_134_4.isListFetchPending(closure_133_0, closure_133_8, closure_133_9)) {
-              const obj10 = { type: "CHANNEL_CONVERSATIONS_FETCH_FAILURE", requestId: closure_133_9, channelId: closure_133_0, requestKey: closure_133_8 };
-              closure_134_1(closure_134_2[8]).dispatch(obj10);
-              if (closure_133_6) {
-                const _Error = Error;
-                const error = new Error("Failed to fetch conversations");
-                throw error;
-              }
-              const obj5 = closure_134_1(closure_134_2[8]);
-            } else {
-              c9 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
-            }
-          } else if (arg0 === 1) {
-            c9 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 0;
-            c9 = 3;
-            const obj11 = { value, done: true };
-            return obj11;
-          } else {
-            closure_133_11 = value;
-            if (closure_134_4.isListFetchPending(closure_133_0, closure_133_8, closure_133_9)) {
-              conversations = closure_133_11.body.conversations;
-              const obj12 = { type: "CHANNEL_CONVERSATIONS_FETCH_SUCCESS", requestId: closure_133_9, channelId: closure_133_0, rawConversations: conversations, direction: closure_133_2, requestKey: closure_133_8, anchor: closure_133_3, isJump: null, fullyHydrated: false };
-              isJump2 = closure_133_5;
-              if (closure_133_5 == null) {
-                isJump2 = false;
-              }
-              obj12.isJump = isJump2;
-              closure_134_1(closure_134_2[8]).dispatch(obj12);
-              c7 = 0;
-              c9 = 3;
-              const obj13 = { value: conversations, done: true };
-              return obj13;
-            } else {
-              c7 = 0;
-              c9 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
-            }
-          }
-          c9 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
         }
-      } catch (tmp98) {
-        if (tmp4 === c7) {
-          c9 = tmp2;
-          throw tmp98;
-        } else {
-          c8 = tmp;
+        obj15 = closure_134_0(closure_134_2[7]);
+      }
+    } else if (2 === tmp7) {
+      c7 = 0;
+      if (closure_134_4.isListFetchPending(closure_133_0, closure_133_8, closure_133_9)) {
+        closure_134_1(closure_134_2[8]).dispatch({ type: "CHANNEL_CONVERSATIONS_FETCH_FAILURE", requestId: closure_133_9, channelId: closure_133_0, requestKey: closure_133_8 });
+        if (closure_133_6) {
+          const _Error = Error;
+          const error = new Error("Failed to fetch conversations");
+          throw error;
         }
+        closure_134_1(closure_134_2[8]);
+      } else {
+        c9 = 3;
+        return { value: "JSON", done: "JSON" };
+      }
+    } else if (arg0 === 1) {
+      c9 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c7 = 0;
+      c9 = 3;
+      return { value, done: true };
+    } else {
+      closure_133_11 = value;
+      if (closure_134_4.isListFetchPending(closure_133_0, closure_133_8, closure_133_9)) {
+        const conversations = closure_133_11.body.conversations;
+        const obj12 = { type: "CHANNEL_CONVERSATIONS_FETCH_SUCCESS", requestId: closure_133_9, channelId: closure_133_0, rawConversations: conversations, direction: closure_133_2, requestKey: closure_133_8, anchor: closure_133_3, isJump: null, fullyHydrated: false };
+        isJump2 = closure_133_5;
+        if (closure_133_5 == null) {
+          isJump2 = false;
+        }
+        obj12.isJump = isJump2;
+        closure_134_1(closure_134_2[8]).dispatch(obj12);
+        c7 = 0;
+        c9 = 3;
+        return { value: conversations, done: true };
+      } else {
+        c7 = 0;
+        c9 = 3;
+        return { value: "JSON", done: "JSON" };
       }
     }
+    await "JSON";
+    closure_6 = tmp3;
+    ({ channelId: closure_133_0, guildId: closure_133_1, direction: closure_133_2, anchor: closure_133_3, limit: limit2 } = hydrateMessages);
+    if (limit2 === undefined) {
+      limit2 = FETCH_LIMIT;
+    }
+    closure_133_4 = limit2;
+    ({ isJump: closure_133_5, throwOnError } = hydrateMessages);
+    if (throwOnError === undefined) {
+      throwOnError = false;
+    }
+    closure_133_6 = throwOnError;
+    hydrateMessages = hydrateMessages.hydrateMessages;
+    return "formatToPlainString";
   })();
   iter.next();
   return iter;
@@ -227,7 +168,7 @@ function fetchConversation(channelId, parseConversationIdResult) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -276,7 +217,7 @@ function fetchConversation(channelId, parseConversationIdResult) {
                   map.delete(closure_129_1);
                 }
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const obj6 = { type: "CONVERSATION_FETCH_FAILURE", conversationId: closure_129_1, requestId: closure_129_2 };
                 tmp4(tmp78[8]).dispatch(obj6);
@@ -311,7 +252,7 @@ function fetchConversation(channelId, parseConversationIdResult) {
                   map.delete(closure_129_1);
                 }
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const obj9 = { type: "CONVERSATION_FETCH_SUCCESS", channelId: closure_129_0, rawConversation: closure_128_0.body, requestId: closure_129_2 };
                 tmp4(tmp78[8]).dispatch(obj9);
@@ -329,7 +270,7 @@ function fetchConversation(channelId, parseConversationIdResult) {
               map.delete(closure_129_1);
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp78) {
           if (tmp5 === c3) {
@@ -376,7 +317,7 @@ function loadConversation(channelId, conversationId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -425,7 +366,7 @@ function loadConversation(channelId, conversationId) {
                   map.delete(closure_129_1);
                 }
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const obj6 = { type: "CONVERSATION_FETCH_FAILURE", conversationId: closure_129_1, requestId: closure_129_2 };
                 tmp4(tmp78[8]).dispatch(obj6);
@@ -460,7 +401,7 @@ function loadConversation(channelId, conversationId) {
                   map.delete(closure_129_1);
                 }
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const obj9 = { type: "CONVERSATION_FETCH_SUCCESS", channelId: closure_129_0, rawConversation: closure_128_0.body, requestId: closure_129_2 };
                 tmp4(tmp78[8]).dispatch(obj9);
@@ -478,7 +419,7 @@ function loadConversation(channelId, conversationId) {
               map.delete(closure_129_1);
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp78) {
           if (tmp5 === c3) {
@@ -508,7 +449,7 @@ let closure_15 = async function _hydrateSelectedConversation(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -546,7 +487,7 @@ let closure_15 = async function _hydrateSelectedConversation(arg0) {
           closure_132_16(closure_131_0, closure_131_1, {});
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp25) {
       c6 = tmp;
@@ -580,7 +521,7 @@ let closure_17 = async function _fetchConversationMessages() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -644,7 +585,7 @@ let closure_17 = async function _fetchConversationMessages() {
             c5 = 0;
             if (closure_132_5.getHydrationRequestId(closure_131_1, closure_131_2) !== closure_131_3) {
               c7 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } else {
               const obj9 = { type: "CONVERSATION_MESSAGES_FETCH_FAILURE", requestId: closure_131_3, channelId: closure_131_0, conversationId: closure_131_1, full: closure_131_2 };
               closure_132_1(closure_132_2[8]).dispatch(obj9);
@@ -669,7 +610,7 @@ let closure_17 = async function _fetchConversationMessages() {
           }
           c5 = 0;
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
         c7 = 3;
       } catch (tmp35) {

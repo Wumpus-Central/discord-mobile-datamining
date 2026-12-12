@@ -1,13 +1,13 @@
-// === Module 19160: ConjurePublishHistoryPanel ===
+// === Module 19207: ConjurePublishHistoryPanel ===
 
-// Module 19160 (ConjurePublishHistoryPanel)
+// Module 19207 (ConjurePublishHistoryPanel)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import useConjurePublishHistory from "useConjurePublishHistory" /* 19161 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19163 */;
+import useConjurePublishHistory from "useConjurePublishHistory" /* 19208 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 19210 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -98,7 +98,7 @@ const result = size.fileFinishedImporting("modules/conjure/history/native/Conjur
 
 export default function ConjurePublishHistoryPanel(projectId) {
   projectId = projectId.projectId;
-  const iter = projectId(19161).useConjurePublishHistory(projectId);
+  const iter = projectId(19208).useConjurePublishHistory(projectId);
   state = iter.state;
   if ("loading" === state.status) {
     const obj2 = { variant: "body-sm/normal", children: null };

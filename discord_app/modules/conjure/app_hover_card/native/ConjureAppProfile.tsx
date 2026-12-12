@@ -1,13 +1,13 @@
-// === Module 13891: ConjureAppProfile ===
+// === Module 13908: ConjureAppProfile ===
 
-// Module 13891 (ConjureAppProfile)
+// Module 13908 (ConjureAppProfile)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7657 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 13892 */;
-import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 13893 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7658 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 13909 */;
+import ConjureSharedProjectTypeTagsDefault from "ConjureSharedProjectTypeTags" /* 13910 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const PX_4 = nativeDefault.space.PX_4;
 let size = nativeDefault.space.PX_48 - 2 * PX_4;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { coverFrame: { marginHorizontal: -nativeDefault.space.PX_16 }, cover: { width: "100%", aspectRatio: 1.7777777777777777, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST }, handle: { top: 0 }, content: null, contentOverCover: null, icon: null, nameRow: null, name: null };
 let obj3 = { width: "100%", aspectRatio: 1.7777777777777777, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST };
 obj2.content = { gap: nativeDefault.space.PX_16, marginTop: nativeDefault.space.PX_16 };

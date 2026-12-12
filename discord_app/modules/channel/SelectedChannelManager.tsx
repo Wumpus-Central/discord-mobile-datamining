@@ -1,17 +1,17 @@
-// === Module 20480: SelectedChannelManager ===
+// === Module 20527: SelectedChannelManager ===
 
-// Module 20480 (SelectedChannelManager)
+// Module 20527 (SelectedChannelManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import transitionToGuild from "transitionToGuild" /* 9007 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 require = fn;
-const findFirstVoiceChannelId = fn(5145).findFirstVoiceChannelId;
+const findFirstVoiceChannelId = fn(5147).findFirstVoiceChannelId;
 const Constants = fn(1071);
 ({ ChannelTypes: metroImportDefault, Routes: closure_8, ME: closure_9, NULL_STRING_GUILD_ID: closure_10 } = Constants);
 class SelectedChannelManager extends tmp3 {

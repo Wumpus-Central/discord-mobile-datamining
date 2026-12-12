@@ -1,6 +1,6 @@
-// === Module 9197: AppChannelExperiment ===
+// === Module 9202: AppChannelExperiment ===
 
-// Module 9197 (AppChannelExperiment)
+// Module 9202 (AppChannelExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

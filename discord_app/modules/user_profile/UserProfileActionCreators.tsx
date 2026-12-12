@@ -1,16 +1,16 @@
-// === Module 8718: UserProfileActionCreators ===
+// === Module 8723: UserProfileActionCreators ===
 
-// Module 8718 (UserProfileActionCreators)
+// Module 8723 (UserProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import shared from "shared" /* 5249 */;
-import InlineUploaderDefault from "InlineUploader" /* 6613 */;
-import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7356 */;
-import MessageParserDefault from "MessageParser" /* 8644 */;
-import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8719 */;
+import shared from "shared" /* 5251 */;
+import InlineUploaderDefault from "InlineUploader" /* 6614 */;
+import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7357 */;
+import MessageParserDefault from "MessageParser" /* 8649 */;
+import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8724 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -26,7 +26,7 @@ let closure_11 = async function _saveProfileChanges(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -85,7 +85,7 @@ let closure_11 = async function _saveProfileChanges(arg0) {
             c9 = 1;
           } else {
             c9 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } else if (1 === tmp7) {

@@ -1,16 +1,16 @@
-// === Module 18419: BoostProgressBarCoachmark ===
+// === Module 18459: BoostProgressBarCoachmark ===
 
-// Module 18419 (BoostProgressBarCoachmark)
+// Module 18459 (BoostProgressBarCoachmark)
 import util from "util" /* 1113 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_7 = createStyles.createStyles({ riveContainer: { width: 120, height: 80, alignSelf: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/native/BoostProgressBarCoachmark.tsx");
@@ -46,6 +46,6 @@ export default function BoostProgressBarCoachmark(guild) {
     obj.onButtonPress = callback1;
     return obj;
   }, items2);
-  const coachmark = guild(11537).useCoachmark(guild.targetRef, memo);
+  const coachmark = guild(11552).useCoachmark(guild.targetRef, memo);
   return null;
 };

@@ -1,22 +1,22 @@
-// === Module 14720: ChannelHeader ===
+// === Module 14737: ChannelHeader ===
 
-// Module 14720 (ChannelHeader)
+// Module 14737 (ChannelHeader)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11867 */;
-import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14721 */;
-import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14722 */;
-import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14723 */;
-import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14728 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14729 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11880 */;
+import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14738 */;
+import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14739 */;
+import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14742 */;
+import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14747 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14748 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;
 const ComponentActions = fn(1071).ComponentActions;
-const StaticChannelRoute = fn(5098).StaticChannelRoute;
+const StaticChannelRoute = fn(5100).StaticChannelRoute;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/header/ChannelHeader.tsx");

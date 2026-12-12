@@ -1,6 +1,6 @@
-// === Module 16349: SystemTelecomManager ===
+// === Module 16377: SystemTelecomManager ===
 
-// Module 16349 (SystemTelecomManager)
+// Module 16377 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,25 +11,25 @@ import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8014 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11058 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16351 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 16352 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11071 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16379 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 16380 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
-import NativeSystemTelecomModule from "NativeSystemTelecomModule" /* 16350 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+import NativeSystemTelecomModule from "NativeSystemTelecomModule" /* 16378 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 
 require = fn;
@@ -57,10 +57,10 @@ function toHandle(getGuildId) {
   return combined;
 }
 const AppState = fn(17).AppState;
-const isMultiUserDM = fn(5095).isMultiUserDM;
+const isMultiUserDM = fn(5097).isMultiUserDM;
 let Constants = fn(1071);
 ({ AnalyticEvents: closure_18, ChannelTypes: closure_19, AppStates: closure_20, ME: closure_21, RTCConnectionStates: closure_22 } = Constants);
-Constants = fn(5453);
+Constants = fn(5451);
 ({ Features: closure_23, MediaEngineContextTypes: closure_24 } = Constants);
 let obj = new LoggerDefault("SystemTelecomManager");
 obj.enableNativeLogger(true);
@@ -151,96 +151,142 @@ class SystemTelecomManager {
     closure_129_0 = undefined;
     closure_129_1 = obj;
     closure_129_0 = closure_4(async (arg0) => {
-      const v0 = 0;
-      ({ handle: closure_129_0, video: closure_129_1 } = closure_0);
-      closure_129_7 = function selectChannel() {
-        channel = channel.getChannel(closure_1_6);
-        if (null != channel) {
-          const privateChannel = c1(dependencyMap[23]).selectPrivateChannel(channel.id);
-          obj = c1(dependencyMap[23]);
-        }
-      };
-      await "format";
-      if (1 === tmp4) {
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
         if (arg0 === 1) {
-          c4 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c4 = 3;
-          return { value, done: true };
+          const obj4 = { value, done: true };
+          return obj4;
         } else {
-          let supportsResult = closure_129_1;
-          if (closure_129_1) {
-            supportsResult = selfMute.supports(constants2.VIDEO);
-          }
-          closure_129_2 = supportsResult;
-          closure_129_3 = (function fromHandle(str) {
-            if (str.startsWith(closure_1_27)) {
-              str = str.slice(8);
-            }
-            const tmp = closure_1_5(str.split(/\.|:/), 3);
-            obj = { type: +tmp[1], recipientId: null, guildId: null, channelId: null };
-            let tmp5 = null;
-            if (+tmp[1] === constants.DM) {
-              tmp5 = tmp2;
-            }
-            obj.recipientId = tmp5;
-            let tmp6 = null;
-            if (+tmp[1] === constants.GUILD_VOICE) {
-              tmp6 = tmp2;
-            }
-            obj.guildId = tmp6;
-            obj.channelId = tmp[0];
-            return obj;
-          })(closure_129_0);
-          const type = closure_129_3.type;
-          const recipientId = closure_129_3.recipientId;
-          const channelId = closure_129_3.channelId;
-          if (null == closure_130_1.calls[channelId]) {
-            if (type === constants.DM) {
-              if (null != recipientId) {
-                dependencyMap = 2;
-                c4 = 1;
-                return { value: v0(8012).ensurePrivateChannel(recipientId), done: false };
-              }
-            }
-            let hasChannelResult = isMultiUserDM(type);
-            if (hasChannelResult) {
-              hasChannelResult = ChannelStore.hasChannel(channelId);
-            }
-            if (hasChannelResult) {
-              const tmp55 = v0(8014);
-              const call2 = tmp55.call;
-              if (typeof call2 === "unknown") {
-                tmp55(tmp57, true);
-              } else {
-                call2(tmp56, tmp57, true);
-              }
-              closure_129_7();
-              tmp56 = channelId;
+          return { value: "JSON", done: "JSON" };
+        }
+      } else {
+        try {
+          c4 = 2;
+          if (0 === dependencyMap) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              const obj5 = { value, done: true };
+              return obj5;
+            } else {
+              closure_2 = tmp4;
+              const v0 = 0;
+              closure_129_0 = undefined;
+              closure_129_1 = undefined;
+              ({ handle: closure_129_0, video: closure_129_1 } = closure_0);
+              closure_129_2 = undefined;
+              closure_129_3 = undefined;
+              let type;
+              let recipientId;
+              let channelId;
+              closure_129_7 = function selectChannel() {
+                channel = channel.getChannel(closure_1_6);
+                if (null != channel) {
+                  const privateChannel = c1(dependencyMap[23]).selectPrivateChannel(channel.id);
+                  obj = c1(dependencyMap[23]);
+                }
+              };
+              dependencyMap = 1;
+              c4 = 1;
+              return { value: "formatToPlainString", done: true };
             }
           } else {
-            v0(5602).setVideoEnabled(closure_129_2);
-            closure_129_7();
-            v0(5602);
+            if (1 === tmp4) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                const obj6 = { value, done: true };
+                return obj6;
+              } else {
+                let supportsResult = closure_129_1;
+                if (closure_129_1) {
+                  supportsResult = selfMute.supports(constants2.VIDEO);
+                }
+                closure_129_2 = supportsResult;
+                closure_129_3 = (function fromHandle(str) {
+                  if (str.startsWith(closure_1_27)) {
+                    str = str.slice(8);
+                  }
+                  const tmp = closure_1_5(str.split(/\.|:/), 3);
+                  obj = { type: +tmp[1], recipientId: null, guildId: null, channelId: null };
+                  let tmp5 = null;
+                  if (+tmp[1] === constants.DM) {
+                    tmp5 = tmp2;
+                  }
+                  obj.recipientId = tmp5;
+                  let tmp6 = null;
+                  if (+tmp[1] === constants.GUILD_VOICE) {
+                    tmp6 = tmp2;
+                  }
+                  obj.guildId = tmp6;
+                  obj.channelId = tmp[0];
+                  return obj;
+                })(closure_129_0);
+                type = closure_129_3.type;
+                recipientId = closure_129_3.recipientId;
+                channelId = closure_129_3.channelId;
+                if (null == closure_130_1.calls[channelId]) {
+                  if (type === constants.DM) {
+                    if (null != recipientId) {
+                      dependencyMap = 2;
+                      c4 = 1;
+                      const obj7 = { value: v0(8017).ensurePrivateChannel(recipientId), done: false };
+                      return obj7;
+                    }
+                  }
+                  let hasChannelResult = isMultiUserDM(type);
+                  if (hasChannelResult) {
+                    hasChannelResult = ChannelStore.hasChannel(channelId);
+                  }
+                  if (hasChannelResult) {
+                    const tmp55 = v0(8019);
+                    const call2 = tmp55.call;
+                    if (typeof call2 === "unknown") {
+                      tmp55(tmp57, true);
+                    } else {
+                      call2(tmp56, tmp57, true);
+                    }
+                    closure_129_7();
+                    tmp56 = channelId;
+                  }
+                } else {
+                  v0(5602).setVideoEnabled(closure_129_2);
+                  closure_129_7();
+                  const obj2 = v0(5602);
+                }
+                c4 = 3;
+              }
+            } else if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 !== 2) {
+              const tmp9 = v0(8019);
+              const call = tmp9.call;
+              if (typeof call === "unknown") {
+                tmp9(tmp11, true);
+              } else {
+                call(tmp10, tmp11, true);
+              }
+              closure_129_7();
+              tmp10 = channelId;
+            }
+            c4 = 3;
+            obj = { value, done: true };
+            return obj;
           }
-          c4 = 3;
+        } catch (tmp67) {
+          c4 = tmp;
+          throw tmp67;
         }
-      } else if (arg0 === 1) {
-        c4 = 3;
-        throw value;
-      } else if (arg0 !== 2) {
-        const tmp9 = v0(8014);
-        const call = tmp9.call;
-        if (typeof call === "unknown") {
-          tmp9(tmp11, true);
-        } else {
-          call(tmp10, tmp11, true);
-        }
-        closure_129_7();
-        tmp10 = channelId;
       }
-      return value;
     });
     obj.handleSystemStartCall = function() {
       const self = this;
@@ -263,7 +309,7 @@ class SystemTelecomManager {
       }
     };
     obj.handleSessionStart = function handleSessionStart() {
-      obj = obj(16351);
+      obj = obj(16379);
       obj.flushCallPushToken();
     };
     obj.handleConnectionOpen = function handleConnectionOpen(user) {
@@ -371,7 +417,7 @@ class SystemTelecomManager {
       const item = voiceStates.forEach((channelId) => {
         channelId = channelId.channelId;
         ({ guildId, userId, sessionId, selfVideo } = channelId);
-        obj = obj(16352);
+        obj = obj(16380);
         if (obj.isSystemTelecomEnabledForChannel(guildId, channelId)) {
           if (null != channelId) {
             if (userId === currentUserId.currentUserId) {
@@ -514,7 +560,7 @@ prototype["startCall"] = function startCall(arg0) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -538,21 +584,21 @@ prototype["startCall"] = function startCall(arg0) {
                 const result = self.updateActiveCallStatus();
                 const obj9 = tmp5(1271);
                 const _HermesInternal = HermesInternal;
-                tmp29(11058).setRequestedBy("call:" + obj6.uuid);
-                const obj10 = tmp29(11058);
+                tmp29(11071).setRequestedBy("call:" + obj6.uuid);
+                const obj10 = tmp29(11071);
                 if (obj11.isSystemTelecomEnabled()) {
-                  const obj2 = tmp3(16350);
+                  const obj2 = tmp3(16378);
                   ({ uuid, handle } = obj6);
                   const tmp42Result = tmp5(5858);
                   const startOutgoingCallResult = obj2.startOutgoingCall(uuid, handle, tmp5(5858).computeChannelName(obj6.channel, UserStore, RelationshipStore), obj6.video);
-                  tmp3(16350).setCallMuted(obj6.uuid, obj6.muted);
+                  tmp3(16378).setCallMuted(obj6.uuid, obj6.muted);
                   dependencyMap = 1;
                   c4 = 2;
                   c5 = 1;
                   const obj7 = { value: startOutgoingCallResult, done: false };
                   return obj7;
                 }
-                obj11 = tmp5(16352);
+                obj11 = tmp5(16380);
               }
             }
           }

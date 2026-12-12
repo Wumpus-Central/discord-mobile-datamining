@@ -1,19 +1,19 @@
-// === Module 10417: MarketingPageBannerTile ===
+// === Module 10424: MarketingPageBannerTile ===
 
-// Module 10417 (MarketingPageBannerTile)
+// Module 10424 (MarketingPageBannerTile)
 import nativeDefault from "native" /* 575 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import LinkingDefault from "Linking" /* 5950 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10072 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10079 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { width: "100%" }, card: { display: "flex", width: "100%", flexDirection: "column", justifyContent: "flex-start", padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SECONDARY_ALT, overflow: "hidden" }, image: null, bodyText: null, ctaButton: null };
 let size = { width: "100%", maxWidth: 317, height: 144, borderRadius: nativeDefault.radii.md, marginBottom: nativeDefault.space.PX_16, padding: nativeDefault.space.PX_8, alignSelf: "center" };
 obj2.image = size;
@@ -62,17 +62,17 @@ export default function MarketingPageBannerTile(bannerFields) {
   obj2.analyticsPage = analyticsPage;
   obj2.onPaymentSuccess = onPaymentSuccess;
   obj2.onPaymentDismiss = onPaymentDismiss;
-  const obj = helpArticleLinkProps(10418);
+  const obj = helpArticleLinkProps(10425);
   const obj3 = { type: null, name: null, properties: null };
-  const buttonActionHandler = helpArticleLinkProps(10418).getButtonActionHandler(obj2);
+  const buttonActionHandler = helpArticleLinkProps(10425).getButtonActionHandler(obj2);
   obj3.type = helpArticleLinkProps(1266).ImpressionTypes.VIEW;
   obj3.name = helpArticleLinkProps(1266).ImpressionNames.PREMIUM_MARKETING_COMPONENT;
   obj3.properties = { component_type: componentType, component_id: componentId, promotion_id: promotionId };
   useTrackImpressionDefault(obj3);
   const tmp2Result = useTrackImpressionDefault;
-  const formatStringWithCommonPremiumParams = helpArticleLinkProps(13989).useFormatStringWithCommonPremiumParams(bannerFields.body);
-  const tmp4Result = helpArticleLinkProps(13989);
-  helpArticleLinkProps = helpArticleLinkProps(13989).getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
+  const formatStringWithCommonPremiumParams = helpArticleLinkProps(14041).useFormatStringWithCommonPremiumParams(bannerFields.body);
+  const tmp4Result = helpArticleLinkProps(14041);
+  helpArticleLinkProps = helpArticleLinkProps(14041).getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
   const obj4 = { style: null, children: null };
   items = [tmp.container, style];
   obj4.style = items;

@@ -1,19 +1,19 @@
-// === Module 14698: useConjureAppChannelSoundButton ===
+// === Module 14715: useConjureAppChannelSoundButton ===
 
-// Module 14698 (useConjureAppChannelSoundButton)
+// Module 14715 (useConjureAppChannelSoundButton)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9906 */;
-import VoiceXIcon from "VoiceXIcon" /* 12920 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
+import VoiceXIcon from "VoiceXIcon" /* 12935 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5436 */;
+import FramesStore from "FramesStore" /* 5434 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isLaunched = fn(5437).isLaunched;
+const isLaunched = fn(5435).isLaunched;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_channel/native/useConjureAppChannelSoundButton.tsx");
 

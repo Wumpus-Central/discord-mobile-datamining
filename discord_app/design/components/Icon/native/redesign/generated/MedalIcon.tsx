@@ -1,9 +1,9 @@
-// === Module 12406: MedalIcon ===
+// === Module 12421: MedalIcon ===
 
-// Module 12406 (MedalIcon)
+// Module 12421 (MedalIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod12407 from "module_12407" /* 12407 */;
+import _mod12422 from "module_12422" /* 12422 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MedalIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod12407, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod12422, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

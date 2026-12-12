@@ -1,6 +1,6 @@
-// === Module 18737: ConnectionBanner ===
+// === Module 18777: ConnectionBanner ===
 
-// Module 18737 (ConnectionBanner)
+// Module 18777 (ConnectionBanner)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
@@ -11,12 +11,12 @@ import useToken from "useToken" /* 5753 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import _modDef6924 from "module_6924" /* 6924 */;
-import ConnectionUnknownIcon from "ConnectionUnknownIcon" /* 18738 */;
-import ConnectionFineIcon from "ConnectionFineIcon" /* 18740 */;
+import _modDef6925 from "module_6925" /* 6925 */;
+import ConnectionUnknownIcon from "ConnectionUnknownIcon" /* 18778 */;
+import ConnectionFineIcon from "ConnectionFineIcon" /* 18780 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 15631 */;
+import ConnectivityIndicatorStateStore from "ConnectivityIndicatorStateStore" /* 15653 */;
 
 require = fn;
 function ConnectionBannerIcon(state) {
@@ -121,7 +121,7 @@ function BackOnlineGlow(opacity) {
   let obj = token(5753);
   obj3.maskElement = closure_12(LinearGradientDefault, { style: tmp.glowMaskGradient, colors, locations, start, end });
   obj3.children = closure_12(LinearGradientDefault, { style: tmp.glowMaskGradient, colors: memo, locations: locations2, start: start2, end: end2 });
-  obj2.children = closure_12(_modDef6924, obj3);
+  obj2.children = closure_12(_modDef6925, obj3);
   return closure_12(_modDef1659.View, obj2);
 }
 function ConnectionBannerInner() {
@@ -225,8 +225,8 @@ function ConnectionBannerInner() {
 }
 get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const constants = fn(15631).ConnectivityIndicatorState;
-const YouBarConstants = fn(17207);
+const constants = fn(15653).ConnectivityIndicatorState;
+const YouBarConstants = fn(17238);
 const CONNECTION_BANNER_HEIGHT = YouBarConstants.CONNECTION_BANNER_HEIGHT;
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;
 const AnalyticEvents = fn(1071).AnalyticEvents;
@@ -239,7 +239,7 @@ const end = { x: 1, y: 0.5 };
 const locations2 = [0, 0.4, 0.75, 1];
 const start2 = { x: 0, y: 0 };
 const end2 = { x: 0, y: 1 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { position: "absolute", left: 0, right: 0, bottom: 0 }, glow: { position: "absolute", top: 0, bottom: 0, left: 0, right: 0 }, glowMaskGradient: { flex: 1 }, content: null, leadingSlot: null, spinner: null };
 const rect = { position: "absolute", top: 0, left: 0, right: 0, height: CONNECTION_BANNER_HEIGHT, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_12 };
 obj2.content = rect;
@@ -255,10 +255,10 @@ const size = fn(2);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/ConnectionBanner.tsx");
 
 export default function ConnectionBanner() {
-  const config = stateFromStores(15632).useConfig({ location: "ConnectionBanner" });
+  const config = stateFromStores(15654).useConfig({ location: "ConnectionBanner" });
   const hidden = config.hidden;
   stateFromStores = undefined;
-  let obj = stateFromStores(15632);
+  let obj = stateFromStores(15654);
   items = [ConnectivityIndicatorStateStore];
   stateFromStores = hidden(504).useStateFromStores(items, () => state.getState());
   dependencyMap = noop.useRef(null);

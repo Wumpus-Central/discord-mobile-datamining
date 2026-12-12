@@ -1,10 +1,10 @@
-// === Module 10452: BalanceWidgetPillButton ===
+// === Module 10460: BalanceWidgetPillButton ===
 
-// Module 10452 (BalanceWidgetPillButton)
+// Module 10460 (BalanceWidgetPillButton)
 import util from "util" /* 1113 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import _modDef8764 from "module_8764" /* 8764 */;
-import IndicatorDot from "IndicatorDot" /* 8820 */;
+import _modDef8769 from "module_8769" /* 8769 */;
+import IndicatorDot from "IndicatorDot" /* 8825 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -72,7 +72,7 @@ class BalanceWidgetPillButton {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const timestampProducer = createStyles.createStyles({ notificationBadge: { position: "absolute", top: 0, end: 0 } });
 BalanceWidgetPillButton.displayName = "BalanceWidgetPillButton";
 const size = fn(2);

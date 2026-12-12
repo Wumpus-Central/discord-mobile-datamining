@@ -1,10 +1,10 @@
-// === Module 19259: askConjureToRemoveBotPermissions ===
+// === Module 19306: askConjureToRemoveBotPermissions ===
 
-// Module 19259 (askConjureToRemoveBotPermissions)
+// Module 19306 (askConjureToRemoveBotPermissions)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7815 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;

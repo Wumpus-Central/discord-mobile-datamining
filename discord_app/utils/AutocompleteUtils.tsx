@@ -7,40 +7,40 @@ import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5071 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import RegexUtilsDefault from "RegexUtils" /* 5808 */;
 import StickersTypes from "StickersTypes" /* 6161 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6631 */;
-import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6632 */;
-import GuildUtilsDefault from "GuildUtils" /* 6633 */;
-import isSoundValidDefault from "isSoundValid" /* 6743 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7763 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 11935 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15201 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
+import autocompleter_sortByMatchScoreDefault from "autocompleter/sortByMatchScore" /* 6633 */;
+import GuildUtilsDefault from "GuildUtils" /* 6634 */;
+import isSoundValidDefault from "isSoundValid" /* 6744 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7764 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 11951 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15221 */;
 import _slicedToArray from "module_32" /* 32 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import SoundboardStore from "SoundboardStore" /* 5450 */;
+import SoundboardStore from "SoundboardStore" /* 5448 */;
 import StickersPersistedStore from "StickersPersistedStore" /* 6158 */;
 import StickersStore from "StickersStore" /* 6159 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import FrecencyStore from "FrecencyStore" /* 6167 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5172 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5174 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import MessageStore from "MessageStore" /* 6168 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserStore from "UserStore" /* 1389 */;
-import SKUStore from "SKUStore" /* 6628 */;
+import SKUStore from "SKUStore" /* 6629 */;
 
 const require = globalThis.__r;
 
@@ -417,28 +417,28 @@ function getCategoryName(parent_id, arg1) {
 }
 const InAppNavigationRecord = fn(6105);
 ({ InAppNavigationRecord: hasOwnProperty, InAppNavigationType: closure_6 } = InAppNavigationRecord);
-const ChannelRecord = fn(5095);
+const ChannelRecord = fn(5097);
 ({ ChannelRecordBase: map1, isGuildChannelType: closure_14, isGuildSelectableChannelType: closure_15, isGuildVocalChannelType: closure_16, isThread: closure_17, PrivateChannelRecord: closure_18, UnknownChannelRecord: closure_19 } = ChannelRecord);
-const isEveryoneRole = fn(5149).isEveryoneRole;
-let GuildChannelStore = fn(5172);
+const isEveryoneRole = fn(5151).isEveryoneRole;
+let GuildChannelStore = fn(5174);
 const GUILD_SELECTABLE_CHANNELS_KEY = GuildChannelStore.GUILD_SELECTABLE_CHANNELS_KEY;
 const GUILD_VOCAL_CHANNELS_KEY = GuildChannelStore.GUILD_VOCAL_CHANNELS_KEY;
 let GuildChannelStore = GuildChannelStore_mod;
 const Constants = fn(1071);
 ({ Permissions: closure_38, GuildFeatures: closure_39, ChannelTypes } = Constants);
 ({ SKUTypes: closure_41, MAX_AUTOCOMPLETE_RESULTS: closure_42 } = Constants);
-fn(6629).AutocompleterResultTypes;
-const StaticChannelId = fn(5098).StaticChannelId;
+fn(6630).AutocompleterResultTypes;
+const StaticChannelId = fn(5100).StaticChannelId;
 const logger = new LoggerDefault("AutocompleteUtils");
 let c46 = 10;
 let tmp7 = /(\t|\s)/;
 const re48 = tmp7;
 let closure_49 = [];
-const MENTION_EVERYONE = fn(6630).default.MENTION_EVERYONE;
-const MENTION_HERE = fn(6630).default.MENTION_HERE;
-const MENTION_GAME = fn(6630).default.MENTION_GAME;
-const MENTION_TIMESTAMP = fn(6630).default.MENTION_TIMESTAMP;
-const LAUNCHABLE_APPLICATIONS = fn(6630).default.LAUNCHABLE_APPLICATIONS;
+const MENTION_EVERYONE = fn(6631).default.MENTION_EVERYONE;
+const MENTION_HERE = fn(6631).default.MENTION_HERE;
+const MENTION_GAME = fn(6631).default.MENTION_GAME;
+const MENTION_TIMESTAMP = fn(6631).default.MENTION_TIMESTAMP;
+const LAUNCHABLE_APPLICATIONS = fn(6631).default.LAUNCHABLE_APPLICATIONS;
 class AutocompleteBoostersCache {
   constructor() {
     merged = Object.assign({ lastFrecencyVersion: null, lastRelationshipVersion: null, lastPrivateChannelsVersion: null, cache: null });
@@ -1759,7 +1759,7 @@ export default {
       query: channelTypes.query,
       guildId: channel.getGuildId(),
       limit: "isArray",
-      fuzzy: "IconComponent",
+      fuzzy: "JSON",
       filter(type) {
         let hasItem = null == channelTypes;
         if (!hasItem) {
@@ -1770,7 +1770,21 @@ export default {
       type,
       allowEmptyQueries: null
     };
-    obj.channels = this.queryChannels(obj2).map((record) => record.record);
+    obj.channels = this.queryChannels({
+      query: channelTypes.query,
+      guildId: channel.getGuildId(),
+      limit: "isArray",
+      fuzzy: "JSON",
+      filter(type) {
+        let hasItem = null == channelTypes;
+        if (!hasItem) {
+          hasItem = channelTypes.includes(type.type);
+        }
+        return hasItem;
+      },
+      type,
+      allowEmptyQueries: null
+    }).map((record) => record.record);
     return obj;
   },
   queryApplicationCommandChannelResults(limit) {
@@ -1853,7 +1867,7 @@ export default {
     new Set();
     items1 = [];
     closure_5 = items1;
-    const FrecencyUserSettingsActionCreators = flag(5071).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = flag(5073).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
     function _loop() {
       if ("" === closure_6) {
@@ -1933,7 +1947,7 @@ export default {
                   closure_2_5.push(obj);
                 }
               }
-              obj2 = flag(11207);
+              obj2 = flag(11220);
             }
           });
         });

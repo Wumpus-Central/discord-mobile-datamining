@@ -1,20 +1,20 @@
-// === Module 18370: ThreadChannel ===
+// === Module 18408: ThreadChannel ===
 
-// Module 18370 (ThreadChannel)
+// Module 18408 (ThreadChannel)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
-import inlineStyles from "inlineStyles" /* 8103 */;
-import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11039 */;
-import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18371 */;
+import inlineStyles from "inlineStyles" /* 8108 */;
+import showLongPressForumPostActionSheetDefault from "showLongPressForumPostActionSheet" /* 11052 */;
+import showThreadLongPressActionSheetDefault from "showThreadLongPressActionSheet" /* 18409 */;
 import noop from "module_19" /* 19 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 
 const inlineStylesDefault = inlineStyles;
 
@@ -194,7 +194,7 @@ const UnreadSetting = fn(6101).UnreadSetting;
 let closure_16 = fn(1112).OpenThreadAnalyticsLocations;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18, Fragment: closure_19 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { marginVertical: CHANNEL_MARGIN_VERTICAL, marginStart: 2, marginEnd: 8, borderRadius: nativeDefault.radii.md, flex: 1 }, threadRow: { flex: 0, flexDirection: "row", alignSelf: "stretch" }, unreadContainer: { width: 8, alignItems: "flex-start", justifyContent: "flex-start" }, spineSpacer: { width: 28 }, unreadIcon: null, threadLineSegment: null };
 let size = { width: 8, height: 8, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, marginLeft: -4, marginTop: 12 };
 obj.unreadIcon = size;

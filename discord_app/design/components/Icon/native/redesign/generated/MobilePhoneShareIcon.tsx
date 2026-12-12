@@ -1,9 +1,9 @@
-// === Module 18758: MobilePhoneShareIcon ===
+// === Module 18798: MobilePhoneShareIcon ===
 
-// Module 18758 (MobilePhoneShareIcon)
+// Module 18798 (MobilePhoneShareIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod18759 from "module_18759" /* 18759 */;
+import _mod18799 from "module_18799" /* 18799 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MobilePhoneShareIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod18759, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod18799, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

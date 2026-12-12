@@ -1,10 +1,10 @@
-// === Module 18971: useComponentRenderSpan ===
+// === Module 19011: useComponentRenderSpan ===
 
-// Module 18971 (useComponentRenderSpan)
+// Module 19011 (useComponentRenderSpan)
 import LoggerDefault from "Logger" /* 3 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12212 */;
-import NavigationSpanTypes from "NavigationSpanTypes" /* 12215 */;
-import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 18972 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12228 */;
+import NavigationSpanTypes from "NavigationSpanTypes" /* 12231 */;
+import NavigationTTIRegionDebugState from "NavigationTTIRegionDebugState" /* 19012 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

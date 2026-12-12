@@ -1,6 +1,6 @@
-// === Module 19652: ChannelNameHeader ===
+// === Module 19699: ChannelNameHeader ===
 
-// Module 19652 (ChannelNameHeader)
+// Module 19699 (ChannelNameHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef4317 from "module_4317" /* 4317 */;
@@ -8,12 +8,12 @@ import Text_Text from "Text/Text" /* 5762 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import ChannelUtils from "ChannelUtils" /* 5849 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10051 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10058 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -218,7 +218,7 @@ function ChannelNameHeaderContent(channel) {
 function DMChannelNameHeader(channel) {
   channel = channel.channel;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7666)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7667)().analyticsLocations;
   items = [channel, analyticsLocations];
   const callback = noop.useCallback(() => {
     const recipientId = channel.getRecipientId();
@@ -230,7 +230,7 @@ function DMChannelNameHeader(channel) {
   let obj = { style: null, onPress: callback, children: closure_12(ChannelNameHeaderContent, { channel }) };
   const items1 = [closure_15().container, channel.containerStyle];
   obj.style = items1;
-  return closure_12(channel(6865).PressableOpacity, obj);
+  return closure_12(channel(6866).PressableOpacity, obj);
 }
 function DefaultChannelNameHeader(arg0) {
   ({ channel, containerStyle } = arg0);
@@ -245,7 +245,7 @@ const Constants = fn(1071);
 ({ Permissions: closure_10, StatusTypes: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { flexDirection: "row", gap: nativeDefault.space.PX_12, alignItems: "center" }, channelIcon: { height: 40, width: 40, justifyContent: "center", alignItems: "center" }, channelTypeBox: null, channelData: null, statusStyle: null };
 let obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_12, alignItems: "center" };
 obj.channelTypeBox = { borderRadius: nativeDefault.modules.mobile.CHANNEL_NAME_CHANNEL_ICON_RADIUS, borderWidth: nativeDefault.modules.mobile.CHANNEL_NAME_CHANNEL_BORDER_WIDTH, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };

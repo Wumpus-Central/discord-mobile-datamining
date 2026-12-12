@@ -1,12 +1,12 @@
-// === Module 6591: NativePermissionBaseUtils ===
+// === Module 6592: NativePermissionBaseUtils ===
 
-// Module 6591 (NativePermissionBaseUtils)
+// Module 6592 (NativePermissionBaseUtils)
 import util from "util" /* 1113 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import NativePermissionStore from "NativePermissionStore" /* 6592 */;
+import NativePermissionStore from "NativePermissionStore" /* 6593 */;
 
 require = fn;
-const NativePermissionConstants = fn(6581);
+const NativePermissionConstants = fn(6582);
 ({ NativePermissionTypes: hasOwnProperty, NativePermissionStates: closure_6, NativePermissionStatus: metroImportDefault } = NativePermissionConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 let NativePermissionBaseUtils;
@@ -46,7 +46,7 @@ prototype["requestAuthorization"] = function requestAuthorization(arg0, arg1, ar
       DENIED = constants.DENIED;
     }
     closure_128_2 = DENIED;
-    tmp5(6593).setPermission(closure_129_0, closure_128_2);
+    tmp5(6594).setPermission(closure_129_0, closure_128_2);
     let showAuthorizationError = !closure_128_1;
     if (!closure_128_1) {
       showAuthorizationError = closure_129_2.showAuthorizationError;

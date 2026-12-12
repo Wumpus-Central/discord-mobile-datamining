@@ -1,24 +1,24 @@
-// === Module 17020: FriendRequestsEveryoneSetting ===
+// === Module 17051: FriendRequestsEveryoneSetting ===
 
-// Module 17020 (FriendRequestsEveryoneSetting)
+// Module 17051 (FriendRequestsEveryoneSetting)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16855 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16884 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AllFriendSourceFlags: c3, FriendSourceFlags: closure_4 } = Constants);
-const SettingBuilders = fn(11869);
+const SettingBuilders = fn(11882);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.mGr3CX);
   },
-  parent: fn(8480).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8485).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: function useFriendRequestsEveryoneSettingValue() {
-    const FriendSourceFlagsSetting = setting(5066).FriendSourceFlagsSetting;
+    const FriendSourceFlagsSetting = setting(5068).FriendSourceFlagsSetting;
     setting = FriendSourceFlagsSetting.useSetting();
     items = [setting];
     return noop.useMemo(() => UserSettingsUtils.computeFlags(setting), items).all;

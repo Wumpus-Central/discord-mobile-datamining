@@ -1,6 +1,6 @@
-// === Module 8306: FriendsSidebarExperiment ===
+// === Module 8311: FriendsSidebarExperiment ===
 
-// Module 8306 (FriendsSidebarExperiment)
+// Module 8311 (FriendsSidebarExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

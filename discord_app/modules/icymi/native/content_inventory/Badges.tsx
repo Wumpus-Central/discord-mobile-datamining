@@ -1,20 +1,20 @@
-// === Module 15789: Badges ===
+// === Module 15816: Badges ===
 
-// Module 15789 (Badges)
+// Module 15816 (Badges)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GameControllerIcon from "GameControllerIcon" /* 7919 */;
-import utils from "utils" /* 8700 */;
-import TrophyIcon from "TrophyIcon" /* 9446 */;
-import RetryIcon from "RetryIcon" /* 10986 */;
-import TimerIcon from "TimerIcon" /* 12179 */;
-import FireIcon from "FireIcon" /* 14641 */;
-import NewUserIcon from "NewUserIcon" /* 15790 */;
-import FlashIcon from "FlashIcon" /* 15792 */;
-import TrendingType from "TrendingType" /* 15794 */;
+import GameControllerIcon from "GameControllerIcon" /* 7924 */;
+import utils from "utils" /* 8705 */;
+import TrophyIcon from "TrophyIcon" /* 9451 */;
+import RetryIcon from "RetryIcon" /* 10999 */;
+import TimerIcon from "TimerIcon" /* 12195 */;
+import FireIcon from "FireIcon" /* 14658 */;
+import NewUserIcon from "NewUserIcon" /* 15817 */;
+import FlashIcon from "FlashIcon" /* 15819 */;
+import TrendingType from "TrendingType" /* 15821 */;
 import noop from "module_19" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 
@@ -62,7 +62,7 @@ const jsxProd = fn(21);
 let obj = { overlay: { text: "content-inventory-overlay-text-secondary", icon: nativeDefault.colors.CONTENT_INVENTORY_OVERLAY_TEXT_SECONDARY }, "user-profile": null };
 let obj2 = { text: "content-inventory-overlay-text-secondary", icon: nativeDefault.colors.CONTENT_INVENTORY_OVERLAY_TEXT_SECONDARY };
 obj["user-profile"] = { text: "text-subtle", icon: nativeDefault.colors.TEXT_SUBTLE };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_10 = createStyles.createStyles((arg0) => {
   obj = { icon: { width: 16, height: 16 }, badgeContainer: null };
   let tmp = null;

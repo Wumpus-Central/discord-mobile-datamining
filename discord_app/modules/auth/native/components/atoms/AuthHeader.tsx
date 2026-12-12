@@ -1,6 +1,6 @@
-// === Module 7348: AuthHeader ===
+// === Module 7349: AuthHeader ===
 
-// Module 7348 (AuthHeader)
+// Module 7349 (AuthHeader)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import noop from "module_19" /* 19 */;
@@ -8,7 +8,7 @@ import TextStyles from "TextStyles" /* 5846 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = { header: null };
 const obj3 = {};
 const merged = Object.assign(TextStyles(fn(1071).Fonts.DISPLAY_EXTRABOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 24));

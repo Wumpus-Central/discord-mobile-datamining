@@ -1,6 +1,6 @@
-// === Module 10844: conjureDevicePermissions ===
+// === Module 10851: conjureDevicePermissions ===
 
-// Module 10844 (conjureDevicePermissions)
+// Module 10851 (conjureDevicePermissions)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef4381 from "module_4381" /* 4381 */;

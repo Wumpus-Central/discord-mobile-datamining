@@ -1,7 +1,7 @@
-// === Module 15323: ActivateDeviceModal ===
+// === Module 15345: ActivateDeviceModal ===
 
-// Module 15323 (ActivateDeviceModal)
-import _modDef7915 from "module_7915" /* 7915 */;
+// Module 15345 (ActivateDeviceModal)
+import _modDef7920 from "module_7920" /* 7920 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -25,16 +25,16 @@ export default function ActivateDeviceModal(userCode) {
           return null;
         },
         headerLeft() {
-          const obj = { source: _modDef7915, onPress: onClose, accessibilityLabel: null };
+          const obj = { source: _modDef7920, onPress: onClose, accessibilityLabel: null };
           const intl = userCode(1113).intl;
           obj.accessibilityLabel = intl.string(userCode(1113).t.cpT0Cq);
-          return jsx(userCode(7914).HeaderActionButton, { source: _modDef7915, onPress: onClose, accessibilityLabel: null });
+          return jsx(userCode(7919).HeaderActionButton, { source: _modDef7920, onPress: onClose, accessibilityLabel: null });
         },
         headerRight() {
           return null;
         },
         render() {
-          return jsx(userCode(15324).ActivateDevice, { onClose, prefilledUserCode });
+          return jsx(userCode(15346).ActivateDevice, { onClose, prefilledUserCode });
         }
       }
     };
@@ -42,5 +42,5 @@ export default function ActivateDeviceModal(userCode) {
   let obj = { screens: memo, initialRouteName: constants.ACTIVATE_DEVICE, headerBackTitle: null };
   let intl = userCode(1113).intl;
   obj.headerBackTitle = intl.string(userCode(1113).t["13/7kX"]);
-  return jsx(userCode(7368).Navigator, { screens: memo, initialRouteName: constants.ACTIVATE_DEVICE, headerBackTitle: null });
+  return jsx(userCode(7369).Navigator, { screens: memo, initialRouteName: constants.ACTIVATE_DEVICE, headerBackTitle: null });
 };

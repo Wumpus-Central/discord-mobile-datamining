@@ -1,9 +1,9 @@
-// === Module 20650: SoundboardRecordingSession ===
+// === Module 20695: SoundboardRecordingSession ===
 
-// Module 20650 (SoundboardRecordingSession)
+// Module 20695 (SoundboardRecordingSession)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
-let closure_1 = fn(12968).VOICE_RECORDING_MIN_DURATION_MILLIS;
+let closure_1 = fn(12983).VOICE_RECORDING_MIN_DURATION_MILLIS;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/native/creation/SoundboardRecordingSession.tsx");
 class SoundboardRecordingSession {
@@ -32,7 +32,7 @@ class SoundboardRecordingSession {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -148,7 +148,7 @@ prototype["beginTake"] = function beginTake() {
       const listener3 = closure_129_0.listener;
       listener3.onStartFailed();
     }
-    await "IconComponent";
+    await "JSON";
     if (2 === tmp7) {
       if (arg0 === 1) {
         c4 = 3;
@@ -184,7 +184,7 @@ prototype["beginTake"] = function beginTake() {
       closure_129_0.startQueuedTake();
       if (closure_128_1 !== closure_129_0.takeId) {
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } else {
         closure_129_0.setStatus("idle");
         const listener2 = closure_129_0.listener;
@@ -233,7 +233,7 @@ prototype["finish"] = function finish() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,18 +1,18 @@
-// === Module 19056: ConjurePublishSheet ===
+// === Module 19098: ConjurePublishSheet ===
 
-// Module 19056 (ConjurePublishSheet)
+// Module 19098 (ConjurePublishSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10839 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19055 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10846 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19097 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -50,7 +50,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -139,7 +139,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -172,7 +172,7 @@ function PublishSheetBody(project) {
             v1(entryPoint[18])(closure_128_0.id);
           }
           entryPoint = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp14) {
         entryPoint = tmp;
@@ -191,7 +191,7 @@ function PublishSheetBody(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -228,7 +228,7 @@ function PublishSheetBody(project) {
             const obj = tmp2(entryPoint[13]);
           }
           entryPoint = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         entryPoint = tmp;
@@ -397,7 +397,7 @@ function PublishDestination(destination) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_10 = createStyles.createStyles((arg0) => {
   const obj = { content: { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 }, footer: null, footerError: null, footerBody: null };
   const obj2 = { gap: nativeDefault.space.PX_24, paddingBottom: arg0 + nativeDefault.space.PX_24 };
@@ -408,7 +408,7 @@ let closure_10 = createStyles.createStyles((arg0) => {
   obj.footerBody = { flexDirection: "row", alignItems: "center", justifyContent: "flex-end", gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12 };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj3 = { destination: { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, destinationText: null };
 let obj4 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj3.destinationText = { flexShrink: 1, gap: nativeDefault.space.PX_4 / 2 };

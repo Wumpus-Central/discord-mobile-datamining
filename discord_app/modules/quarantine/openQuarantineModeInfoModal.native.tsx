@@ -1,6 +1,6 @@
-// === Module 6636: openQuarantineModeInfoModal ===
+// === Module 6637: openQuarantineModeInfoModal ===
 
-// Module 6636 (openQuarantineModeInfoModal)
+// Module 6637 (openQuarantineModeInfoModal)
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import noop from "module_19" /* 19 */;

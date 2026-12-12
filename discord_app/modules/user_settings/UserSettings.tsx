@@ -1,15 +1,15 @@
-// === Module 5066: UserSettings ===
+// === Module 5068: UserSettings ===
 
-// Module 5066 (UserSettings)
+// Module 5068 (UserSettings)
 import apply from "apply" /* 12 */;
 import initialize from "initialize" /* 504 */;
 import discord_common_shallowEqualDefault from "discord_common/shallowEqual" /* 558 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8335 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9107 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5067 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8340 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9112 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5069 */;
 
 require = fn;
 function explicitContentFromProto(settings) {
@@ -72,13 +72,13 @@ function goreContentToProto(goreContentGuilds) {
 }
 const UserSettingsConstants = fn(1081);
 ({ UserSettingsDelay, ListDensityMode } = UserSettingsConstants);
-const DMSafetyConstants = fn(5068);
+const DMSafetyConstants = fn(5070);
 ({ DmSpamFilterTypes: c3, ExplicitContentFilterTypes: closure_4 } = DMSafetyConstants);
 const Constants = fn(1071);
 ({ AllFriendSourceFlags: hasOwnProperty, SpoilerRenderSetting: closure_6, StatusTypes } = Constants);
-const StickerAnimationSettings = fn(5069).StickerAnimationSettings;
-fn(5070);
-let UserSettingDefinitions = fn(5070);
+const StickerAnimationSettings = fn(5071).StickerAnimationSettings;
+fn(5072);
+let UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult = UserSettingDefinitions.defineProtoSetting("textAndImages", "useLegacyChatInput", (value) => {
   let flag;
   if (value != null) {
@@ -92,7 +92,7 @@ const defineProtoSettingResult = UserSettingDefinitions.defineProtoSetting("text
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult1 = UserSettingDefinitions.defineProtoSetting("textAndImages", "useRichChatInput", (value) => {
   let flag;
   if (value != null) {
@@ -106,7 +106,7 @@ const defineProtoSettingResult1 = UserSettingDefinitions.defineProtoSetting("tex
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult2 = UserSettingDefinitions.defineProtoSetting("textAndImages", "includeStickersInAutocomplete", (value) => {
   let flag;
   if (value != null) {
@@ -120,7 +120,7 @@ const defineProtoSettingResult2 = UserSettingDefinitions.defineProtoSetting("tex
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult3 = UserSettingDefinitions.defineProtoSetting("textAndImages", "includeSoundmojiInAutocomplete", (value) => {
   let flag;
   if (value != null) {
@@ -134,7 +134,7 @@ const defineProtoSettingResult3 = UserSettingDefinitions.defineProtoSetting("tex
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult4 = UserSettingDefinitions.defineProtoSetting("textAndImages", "includeGameMentionsInAutocomplete", (value) => {
   let flag;
   if (value != null) {
@@ -148,7 +148,7 @@ const defineProtoSettingResult4 = UserSettingDefinitions.defineProtoSetting("tex
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult5 = UserSettingDefinitions.defineProtoSetting("textAndImages", "inlineEmojiSuggestionsEnabled", (value) => {
   let flag;
   if (value != null) {
@@ -162,7 +162,7 @@ const defineProtoSettingResult5 = UserSettingDefinitions.defineProtoSetting("tex
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult6 = UserSettingDefinitions.defineProtoSetting("textAndImages", "renderSpoilers", (value) => {
   let ON_CLICK;
   if (value != null) {
@@ -176,7 +176,7 @@ const defineProtoSettingResult6 = UserSettingDefinitions.defineProtoSetting("tex
   const StringValue = wrappers.StringValue;
   return StringValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult7 = UserSettingDefinitions.defineProtoSetting("textAndImages", "useThreadSidebar", (value) => {
   let flag;
   if (value != null) {
@@ -190,7 +190,7 @@ const defineProtoSettingResult7 = UserSettingDefinitions.defineProtoSetting("tex
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult8 = UserSettingDefinitions.defineProtoSetting("notifications", "showInAppNotifications", (value) => {
   let flag;
   if (value != null) {
@@ -204,7 +204,7 @@ const defineProtoSettingResult8 = UserSettingDefinitions.defineProtoSetting("not
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult9 = UserSettingDefinitions.defineProtoSetting("notifications", "reactionNotifications", (arg0) => {
   let NOTIFICATIONS_ENABLED = arg0;
   if (arg0 == null) {
@@ -212,7 +212,7 @@ const defineProtoSettingResult9 = UserSettingDefinitions.defineProtoSetting("not
   }
   return NOTIFICATIONS_ENABLED;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult10 = UserSettingDefinitions.defineProtoSetting("notifications", "customStatusPushNotifications", (arg0) => {
   let STATUS_PUSH_UNSET = arg0;
   if (arg0 == null) {
@@ -220,7 +220,7 @@ const defineProtoSettingResult10 = UserSettingDefinitions.defineProtoSetting("no
   }
   return STATUS_PUSH_UNSET;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult11 = UserSettingDefinitions.defineProtoSetting("notifications", "enableSummaryReminderNotifications", (value) => {
   let flag;
   if (value != null) {
@@ -234,7 +234,7 @@ const defineProtoSettingResult11 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult12 = UserSettingDefinitions.defineProtoSetting("notifications", "enableScreenDowntimeScheduleNotifications", (value) => {
   let flag;
   if (value != null) {
@@ -248,7 +248,7 @@ const defineProtoSettingResult12 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult13 = UserSettingDefinitions.defineProtoSetting("notifications", "enableVoiceActivityNotifications", (value) => {
   let flag;
   if (value != null) {
@@ -262,7 +262,7 @@ const defineProtoSettingResult13 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult14 = UserSettingDefinitions.defineProtoSetting("notifications", "enableFriendOnlineNotifications", (value) => {
   let flag;
   if (value != null) {
@@ -276,7 +276,7 @@ const defineProtoSettingResult14 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 const defineProtoSettingResult15 = UserSettingDefinitions.defineProtoSetting("notifications", "enableFriendAnniversaryNotifications", (value) => {
   let flag;
   if (value != null) {
@@ -290,8 +290,22 @@ const defineProtoSettingResult15 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult16 = UserSettingDefinitions.defineProtoSetting("notifications", "enableServerTrendingNotifications", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult16 = UserSettingDefinitions.defineProtoSetting("notifications", "contextualMentionBadgeColors", (value) => {
+  let flag;
+  if (value != null) {
+    flag = value.value;
+  }
+  if (flag == null) {
+    flag = false;
+  }
+  return flag;
+}, (value) => {
+  const BoolValue = wrappers.BoolValue;
+  return BoolValue.create({ value });
+});
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult17 = UserSettingDefinitions.defineProtoSetting("notifications", "enableServerTrendingNotifications", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -304,8 +318,8 @@ const defineProtoSettingResult16 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult17 = UserSettingDefinitions.defineProtoSetting("notifications", "enableProfileUpdatesNotifications", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult18 = UserSettingDefinitions.defineProtoSetting("notifications", "enableProfileUpdatesNotifications", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -318,8 +332,8 @@ const defineProtoSettingResult17 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult18 = UserSettingDefinitions.defineProtoSetting("notifications", "enableFriendGamingActivityNotifications", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult19 = UserSettingDefinitions.defineProtoSetting("notifications", "enableFriendGamingActivityNotifications", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -332,8 +346,8 @@ const defineProtoSettingResult18 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult19 = UserSettingDefinitions.defineProtoSetting("notifications", "enableUpcomingServerEventNotifications", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult20 = UserSettingDefinitions.defineProtoSetting("notifications", "enableUpcomingServerEventNotifications", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -346,9 +360,9 @@ const defineProtoSettingResult19 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 let closure_9 = [];
-const defineProtoSettingResult20 = UserSettingDefinitions.defineProtoSetting("notifications", "quietMode", (value) => {
+const defineProtoSettingResult21 = UserSettingDefinitions.defineProtoSetting("notifications", "quietMode", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -361,40 +375,40 @@ const defineProtoSettingResult20 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult21 = UserSettingDefinitions.defineProtoSetting("notifications", "focusModeExpiresAtMs", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult22 = UserSettingDefinitions.defineProtoSetting("notifications", "focusModeExpiresAtMs", (arg0) => {
   let str = arg0;
   if (arg0 == null) {
     str = "0";
   }
   return str;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult22 = UserSettingDefinitions.defineProtoSetting("textAndImages", "emojiPickerCollapsedSections", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult23 = UserSettingDefinitions.defineProtoSetting("textAndImages", "emojiPickerCollapsedSections", (arg0) => {
   let tmp = arg0;
   if (arg0 == null) {
     tmp = closure_9;
   }
   return tmp;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult23 = UserSettingDefinitions.defineProtoSetting("textAndImages", "stickerPickerCollapsedSections", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult24 = UserSettingDefinitions.defineProtoSetting("textAndImages", "stickerPickerCollapsedSections", (arg0) => {
   let tmp = arg0;
   if (arg0 == null) {
     tmp = closure_9;
   }
   return tmp;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult24 = UserSettingDefinitions.defineProtoSetting("textAndImages", "soundboardPickerCollapsedSections", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult25 = UserSettingDefinitions.defineProtoSetting("textAndImages", "soundboardPickerCollapsedSections", (arg0) => {
   let tmp = arg0;
   if (arg0 == null) {
     tmp = closure_9;
   }
   return tmp;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult25 = UserSettingDefinitions.defineProtoSetting("textAndImages", "viewImageDescriptions", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult26 = UserSettingDefinitions.defineProtoSetting("textAndImages", "viewImageDescriptions", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -407,8 +421,8 @@ const defineProtoSettingResult25 = UserSettingDefinitions.defineProtoSetting("te
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult26 = UserSettingDefinitions.defineProtoSetting("textAndImages", "showCommandSuggestions", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult27 = UserSettingDefinitions.defineProtoSetting("textAndImages", "showCommandSuggestions", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -421,8 +435,8 @@ const defineProtoSettingResult26 = UserSettingDefinitions.defineProtoSetting("te
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult27 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "alwaysPreviewVideo", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult28 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "alwaysPreviewVideo", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -435,8 +449,8 @@ const defineProtoSettingResult27 = UserSettingDefinitions.defineProtoSetting("vo
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult28 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "disableStreamPreviews", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult29 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "disableStreamPreviews", (value) => {
   value = undefined;
   if (value != null) {
     value = value.value;
@@ -446,8 +460,8 @@ const defineProtoSettingResult28 = UserSettingDefinitions.defineProtoSetting("vo
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult29 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyFriendsOnGoLive", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult30 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyFriendsOnGoLive", (value) => {
   value = undefined;
   if (value != null) {
     value = value.value;
@@ -457,8 +471,8 @@ const defineProtoSettingResult29 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult30 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyFriendsOnComeOnline", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult31 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyFriendsOnComeOnline", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -471,8 +485,8 @@ const defineProtoSettingResult30 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult31 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyServerMembersOnGoLive", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult32 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyServerMembersOnGoLive", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -485,8 +499,8 @@ const defineProtoSettingResult31 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult32 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyFriendsOnProfileUpdate", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult33 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyFriendsOnProfileUpdate", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -499,8 +513,8 @@ const defineProtoSettingResult32 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult33 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyFriendsOnCustomStatusUpdate", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult34 = UserSettingDefinitions.defineProtoSetting("notifications", "notifyFriendsOnCustomStatusUpdate", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -513,16 +527,16 @@ const defineProtoSettingResult33 = UserSettingDefinitions.defineProtoSetting("no
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult34 = UserSettingDefinitions.defineProtoSetting("notifications", "notificationCenterAckedBeforeId", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult35 = UserSettingDefinitions.defineProtoSetting("notifications", "notificationCenterAckedBeforeId", (arg0) => {
   let str = arg0;
   if (arg0 == null) {
     str = "0";
   }
   return str;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult35 = UserSettingDefinitions.defineProtoSetting("gameLibrary", "installShortcutDesktop", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult36 = UserSettingDefinitions.defineProtoSetting("gameLibrary", "installShortcutDesktop", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -535,8 +549,8 @@ const defineProtoSettingResult35 = UserSettingDefinitions.defineProtoSetting("ga
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult36 = UserSettingDefinitions.defineProtoSetting("gameLibrary", "installShortcutStartMenu", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult37 = UserSettingDefinitions.defineProtoSetting("gameLibrary", "installShortcutStartMenu", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -549,9 +563,9 @@ const defineProtoSettingResult36 = UserSettingDefinitions.defineProtoSetting("ga
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 let closure_10 = [];
-const defineProtoSettingResult37 = UserSettingDefinitions.defineProtoSetting("privacy", "allowActivityPartyPrivacyFriends", (value) => {
+const defineProtoSettingResult38 = UserSettingDefinitions.defineProtoSetting("privacy", "allowActivityPartyPrivacyFriends", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -564,8 +578,8 @@ const defineProtoSettingResult37 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult38 = UserSettingDefinitions.defineProtoSetting("privacy", "allowActivityPartyPrivacyVoiceChannel", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult39 = UserSettingDefinitions.defineProtoSetting("privacy", "allowActivityPartyPrivacyVoiceChannel", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -578,16 +592,16 @@ const defineProtoSettingResult38 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult39 = UserSettingDefinitions.defineProtoSetting("privacy", "messageRequestRestrictedGuildIds", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult40 = UserSettingDefinitions.defineProtoSetting("privacy", "messageRequestRestrictedGuildIds", (arg0) => {
   let tmp = arg0;
   if (arg0 == null) {
     tmp = closure_10;
   }
   return tmp;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult40 = UserSettingDefinitions.defineProtoSetting("privacy", "defaultMessageRequestRestricted", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult41 = UserSettingDefinitions.defineProtoSetting("privacy", "defaultMessageRequestRestricted", (value) => {
   value = undefined;
   if (value != null) {
     value = value.value;
@@ -597,8 +611,8 @@ const defineProtoSettingResult40 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult41 = UserSettingDefinitions.defineProtoSetting("privacy", "nonSpamRetrainingOptIn", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult42 = UserSettingDefinitions.defineProtoSetting("privacy", "nonSpamRetrainingOptIn", (value) => {
   value = undefined;
   if (value != null) {
     value = value.value;
@@ -613,8 +627,8 @@ const defineProtoSettingResult41 = UserSettingDefinitions.defineProtoSetting("pr
   }
   return obj2;
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult42 = UserSettingDefinitions.defineProtoSetting("privacy", "contactSyncEnabled", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult43 = UserSettingDefinitions.defineProtoSetting("privacy", "contactSyncEnabled", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -627,16 +641,16 @@ const defineProtoSettingResult42 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult43 = UserSettingDefinitions.defineProtoSetting("privacy", "defaultGuildsRestricted", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult44 = UserSettingDefinitions.defineProtoSetting("privacy", "defaultGuildsRestricted", (arg0) => {
   let flag = arg0;
   if (arg0 == null) {
     flag = false;
   }
   return flag;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult44 = UserSettingDefinitions.defineProtoSetting("privacy", "defaultGuildsRestrictedV2", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult45 = UserSettingDefinitions.defineProtoSetting("privacy", "defaultGuildsRestrictedV2", (value) => {
   value = undefined;
   if (value != null) {
     value = value.value;
@@ -646,16 +660,16 @@ const defineProtoSettingResult44 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult45 = UserSettingDefinitions.defineProtoSetting("privacy", "restrictedGuildIds", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult46 = UserSettingDefinitions.defineProtoSetting("privacy", "restrictedGuildIds", (arg0) => {
   items = arg0;
   if (arg0 == null) {
     items = [];
   }
   return items;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult46 = UserSettingDefinitions.defineProtoSetting("privacy", "friendDiscoveryFlags", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult47 = UserSettingDefinitions.defineProtoSetting("privacy", "friendDiscoveryFlags", (value) => {
   let num;
   if (value != null) {
     num = value.value;
@@ -668,8 +682,8 @@ const defineProtoSettingResult46 = UserSettingDefinitions.defineProtoSetting("pr
   const UInt32Value = wrappers.UInt32Value;
   return UInt32Value.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult47 = UserSettingDefinitions.defineProtoSetting("privacy", "friendSourceFlags", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult48 = UserSettingDefinitions.defineProtoSetting("privacy", "friendSourceFlags", (value) => {
   value = undefined;
   if (value != null) {
     value = value.value;
@@ -682,8 +696,8 @@ const defineProtoSettingResult47 = UserSettingDefinitions.defineProtoSetting("pr
   const UInt32Value = wrappers.UInt32Value;
   return UInt32Value.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult48 = UserSettingDefinitions.defineProtoSetting("debug", "rtcPanelShowVoiceStates", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult49 = UserSettingDefinitions.defineProtoSetting("debug", "rtcPanelShowVoiceStates", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -696,8 +710,8 @@ const defineProtoSettingResult48 = UserSettingDefinitions.defineProtoSetting("de
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult49 = UserSettingDefinitions.defineProtoSetting("textAndImages", "convertEmoticons", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult50 = UserSettingDefinitions.defineProtoSetting("textAndImages", "convertEmoticons", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -710,8 +724,8 @@ const defineProtoSettingResult49 = UserSettingDefinitions.defineProtoSetting("te
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult50 = UserSettingDefinitions.defineProtoSetting("textAndImages", "messageDisplayCompact", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult51 = UserSettingDefinitions.defineProtoSetting("textAndImages", "messageDisplayCompact", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -724,8 +738,8 @@ const defineProtoSettingResult50 = UserSettingDefinitions.defineProtoSetting("te
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult51 = UserSettingDefinitions.defineProtoSetting("textAndImages", "displayCompactAvatars", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult52 = UserSettingDefinitions.defineProtoSetting("textAndImages", "displayCompactAvatars", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -738,10 +752,10 @@ const defineProtoSettingResult51 = UserSettingDefinitions.defineProtoSetting("te
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult52 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "soundboardSettings", (arg0) => arg0, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult53 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "soundmojiVolume", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult53 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "soundboardSettings", (arg0) => arg0, (arg0) => arg0);
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult54 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "soundmojiVolume", (value) => {
   let num;
   if (value != null) {
     num = value.value;
@@ -754,8 +768,8 @@ const defineProtoSettingResult53 = UserSettingDefinitions.defineProtoSetting("vo
   const FloatValue = wrappers.FloatValue;
   return FloatValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult54 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "streamNotificationsEnabled", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult55 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "streamNotificationsEnabled", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -768,9 +782,9 @@ const defineProtoSettingResult54 = UserSettingDefinitions.defineProtoSetting("vo
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
 let closure_11 = [];
-const defineProtoSettingResult55 = UserSettingDefinitions.defineProtoSetting("privacy", "dropsOptedOut", (value) => {
+const defineProtoSettingResult56 = UserSettingDefinitions.defineProtoSetting("privacy", "dropsOptedOut", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -783,8 +797,8 @@ const defineProtoSettingResult55 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult56 = UserSettingDefinitions.defineProtoSetting("privacy", "quests3PDataOptedOut", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult57 = UserSettingDefinitions.defineProtoSetting("privacy", "quests3PDataOptedOut", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -797,16 +811,16 @@ const defineProtoSettingResult56 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult57 = UserSettingDefinitions.defineProtoSetting("privacy", "adTopicOptOuts", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult58 = UserSettingDefinitions.defineProtoSetting("privacy", "adTopicOptOuts", (arg0) => {
   let tmp = arg0;
   if (arg0 == null) {
     tmp = closure_11;
   }
   return tmp;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult58 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "nativePhoneIntegrationEnabled", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult59 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "nativePhoneIntegrationEnabled", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -819,8 +833,8 @@ const defineProtoSettingResult58 = UserSettingDefinitions.defineProtoSetting("vo
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult59 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "afkTimeout", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult60 = UserSettingDefinitions.defineProtoSetting("voiceAndVideo", "afkTimeout", (value) => {
   let num;
   if (value != null) {
     num = value.value;
@@ -833,8 +847,8 @@ const defineProtoSettingResult59 = UserSettingDefinitions.defineProtoSetting("vo
   const UInt32Value = wrappers.UInt32Value;
   return UInt32Value.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult60 = UserSettingDefinitions.defineProtoSetting("textAndImages", "viewNsfwGuilds", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult61 = UserSettingDefinitions.defineProtoSetting("textAndImages", "viewNsfwGuilds", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -847,8 +861,8 @@ const defineProtoSettingResult60 = UserSettingDefinitions.defineProtoSetting("te
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult61 = UserSettingDefinitions.defineProtoSetting("textAndImages", "viewNsfwCommands", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult62 = UserSettingDefinitions.defineProtoSetting("textAndImages", "viewNsfwCommands", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -861,8 +875,8 @@ const defineProtoSettingResult61 = UserSettingDefinitions.defineProtoSetting("te
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult62 = UserSettingDefinitions.defineProtoSetting("privacy", "detectPlatformAccounts", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult63 = UserSettingDefinitions.defineProtoSetting("privacy", "detectPlatformAccounts", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -875,8 +889,8 @@ const defineProtoSettingResult62 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult63 = UserSettingDefinitions.defineProtoSetting("gameLibrary", "disableGamesTab", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult64 = UserSettingDefinitions.defineProtoSetting("gameLibrary", "disableGamesTab", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -889,8 +903,8 @@ const defineProtoSettingResult63 = UserSettingDefinitions.defineProtoSetting("ga
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult64 = UserSettingDefinitions.defineProtoSetting("textAndImages", "enableTtsCommand", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult65 = UserSettingDefinitions.defineProtoSetting("textAndImages", "enableTtsCommand", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -903,8 +917,8 @@ const defineProtoSettingResult64 = UserSettingDefinitions.defineProtoSetting("te
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult65 = UserSettingDefinitions.defineProtoSetting("textAndImages", "explicitContentFilter", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult66 = UserSettingDefinitions.defineProtoSetting("textAndImages", "explicitContentFilter", (value) => {
   let NON_FRIENDS;
   if (value != null) {
     NON_FRIENDS = value.value;
@@ -917,8 +931,8 @@ const defineProtoSettingResult65 = UserSettingDefinitions.defineProtoSetting("te
   const UInt32Value = wrappers.UInt32Value;
   return UInt32Value.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult66 = UserSettingDefinitions.defineProtoSetting("textAndImages", "dmSpamFilter", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult67 = UserSettingDefinitions.defineProtoSetting("textAndImages", "dmSpamFilter", (value) => {
   let NON_FRIENDS;
   if (value != null) {
     NON_FRIENDS = value.value;
@@ -931,16 +945,16 @@ const defineProtoSettingResult66 = UserSettingDefinitions.defineProtoSetting("te
   const UInt32Value = wrappers.UInt32Value;
   return UInt32Value.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult67 = UserSettingDefinitions.defineProtoSetting("textAndImages", "dmSpamFilterV2", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult68 = UserSettingDefinitions.defineProtoSetting("textAndImages", "dmSpamFilterV2", (arg0) => {
   let DEFAULT_UNSET = arg0;
   if (arg0 == null) {
     DEFAULT_UNSET = preloaded_user_settings.DmSpamFilterV2.DEFAULT_UNSET;
   }
   return DEFAULT_UNSET;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult68 = UserSettingDefinitions.defineProtoSetting("status", "showCurrentGame", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult69 = UserSettingDefinitions.defineProtoSetting("status", "showCurrentGame", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -953,8 +967,8 @@ const defineProtoSettingResult68 = UserSettingDefinitions.defineProtoSetting("st
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult69 = UserSettingDefinitions.defineProtoSetting("privacy", "recentGamesEnabled", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult70 = UserSettingDefinitions.defineProtoSetting("privacy", "recentGamesEnabled", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -968,16 +982,16 @@ const defineProtoSettingResult69 = UserSettingDefinitions.defineProtoSetting("pr
   return BoolValue.create({ value });
 });
 const set = new Set(Object.values(StatusTypes));
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult70 = UserSettingDefinitions.defineProtoSetting("privacy", "profileVisibility", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult71 = UserSettingDefinitions.defineProtoSetting("privacy", "profileVisibility", (arg0) => {
   let FRIENDS_AND_ALL_GUILDS = arg0;
   if (null == arg0) {
     FRIENDS_AND_ALL_GUILDS = preloaded_user_settings.ProfileVisibility.FRIENDS_AND_ALL_GUILDS;
   }
   return FRIENDS_AND_ALL_GUILDS;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult71 = UserSettingDefinitions.defineProtoSetting("status", "status", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult72 = UserSettingDefinitions.defineProtoSetting("status", "status", (value) => {
   if (null != value) {
     if (set.has(value.value)) {
       let UNKNOWN = value.value;
@@ -989,20 +1003,20 @@ const defineProtoSettingResult71 = UserSettingDefinitions.defineProtoSetting("st
   const StringValue = wrappers.StringValue;
   return StringValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult72 = UserSettingDefinitions.defineProtoSetting("status", "statusExpiresAtMs", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult73 = UserSettingDefinitions.defineProtoSetting("status", "statusExpiresAtMs", (arg0) => {
   let str = arg0;
   if (arg0 == null) {
     str = "0";
   }
   return str;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult73 = UserSettingDefinitions.defineProtoSetting("status", "statusCreatedAtMs", (arg0) => arg0, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult74 = UserSettingDefinitions.defineProtoSetting("status", "customStatus", (arg0) => arg0, (arg0) => arg0);
-fn(5070);
-UserSettingDefinitions = fn(5070);
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult74 = UserSettingDefinitions.defineProtoSetting("status", "statusCreatedAtMs", (arg0) => arg0, (arg0) => arg0);
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult75 = UserSettingDefinitions.defineProtoSetting("status", "customStatus", (arg0) => arg0, (arg0) => arg0);
+fn(5072);
+UserSettingDefinitions = fn(5072);
 const result = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSettingDefinitions.defineProtoSetting("textAndImages", "inlineAttachmentMedia", (value) => {
   let flag;
   if (value != null) {
@@ -1016,8 +1030,8 @@ const result = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSettin
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 }), "text", "inlineAttachmentMedia");
-fn(5070);
-UserSettingDefinitions = fn(5070);
+fn(5072);
+UserSettingDefinitions = fn(5072);
 const result1 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSettingDefinitions.defineProtoSetting("textAndImages", "inlineEmbedMedia", (value) => {
   let flag;
   if (value != null) {
@@ -1031,8 +1045,8 @@ const result1 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSetti
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 }), "text", "inlineEmbedMedia");
-fn(5070);
-UserSettingDefinitions = fn(5070);
+fn(5072);
+UserSettingDefinitions = fn(5072);
 const result2 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSettingDefinitions.defineProtoSetting("textAndImages", "renderEmbeds", (value) => {
   let flag;
   if (value != null) {
@@ -1046,8 +1060,8 @@ const result2 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSetti
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 }), "text", "renderEmbeds");
-fn(5070);
-UserSettingDefinitions = fn(5070);
+fn(5072);
+UserSettingDefinitions = fn(5072);
 const result3 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSettingDefinitions.defineProtoSetting("textAndImages", "renderReactions", (value) => {
   let flag;
   if (value != null) {
@@ -1061,9 +1075,9 @@ const result3 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSetti
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 }), "text", "renderReactions");
-fn(5070);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult75 = UserSettingDefinitions.defineProtoSetting("clips", "allowVoiceRecording", (value) => {
+fn(5072);
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult76 = UserSettingDefinitions.defineProtoSetting("clips", "allowVoiceRecording", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -1121,14 +1135,14 @@ const result4 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSetti
   obj.disableDoubleTap = BoolValue2.create({ value: disableDoubleTap });
   return obj;
 }, { comparator: discord_common_shallowEqualDefault }), "text", "defaultReactionEmoji");
-fn(5070);
+fn(5072);
 let items = [ListDensityMode.AUTO, , ];
-const obj87 = { comparator: discord_common_shallowEqualDefault };
-items[1] = fn(9107).ChannelListLayoutTypes.COZY;
-items[2] = fn(9107).ChannelListLayoutTypes.COMPACT;
+const obj88 = { comparator: discord_common_shallowEqualDefault };
+items[1] = fn(9112).ChannelListLayoutTypes.COZY;
+items[2] = fn(9112).ChannelListLayoutTypes.COMPACT;
 const set1 = new Set(items);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult76 = UserSettingDefinitions.defineProtoSetting("localization", "timezoneOffset", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult77 = UserSettingDefinitions.defineProtoSetting("localization", "timezoneOffset", (value) => {
   value = undefined;
   if (value != null) {
     value = value.value;
@@ -1145,10 +1159,10 @@ const defineProtoSettingResult76 = UserSettingDefinitions.defineProtoSetting("lo
   }
   return Int32Value.create({ value });
 });
-const items1 = [fn(9107).MessagePreviewTypes.ALL, fn(9107).MessagePreviewTypes.UNREADS, fn(9107).MessagePreviewTypes.NONE];
+const items1 = [fn(9112).MessagePreviewTypes.ALL, fn(9112).MessagePreviewTypes.UNREADS, fn(9112).MessagePreviewTypes.NONE];
 const set2 = new Set(items1);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult77 = UserSettingDefinitions.defineProtoSetting("appearance", "channelListLayout", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult78 = UserSettingDefinitions.defineProtoSetting("appearance", "channelListLayout", (value) => {
   if (null != value) {
     if (set1.has(value.value)) {
       let COZY = value.value;
@@ -1160,8 +1174,8 @@ const defineProtoSettingResult77 = UserSettingDefinitions.defineProtoSetting("ap
   const StringValue = wrappers.StringValue;
   return StringValue.create({ value });
 });
-fn(5070);
-UserSettingDefinitions = fn(5070);
+fn(5072);
+UserSettingDefinitions = fn(5072);
 const result5 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSettingDefinitions.defineProtoSetting("appearance", "developerMode", (arg0) => {
   let flag = arg0;
   if (arg0 == null) {
@@ -1169,8 +1183,8 @@ const result5 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSetti
   }
   return flag;
 }, (arg0) => arg0), "appearance", "developerMode");
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult78 = UserSettingDefinitions.defineProtoSetting("appearance", "messagePreviews", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult79 = UserSettingDefinitions.defineProtoSetting("appearance", "messagePreviews", (value) => {
   if (null != value) {
     if (set2.has(value.value)) {
       let ALL = value.value;
@@ -1182,9 +1196,9 @@ const defineProtoSettingResult78 = UserSettingDefinitions.defineProtoSetting("ap
   const StringValue = wrappers.StringValue;
   return StringValue.create({ value });
 });
-fn(5070);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult79 = UserSettingDefinitions.defineProtoSetting("appearance", "darkSidebar", (arg0) => {
+fn(5072);
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult80 = UserSettingDefinitions.defineProtoSetting("appearance", "darkSidebar", (arg0) => {
   let flag = arg0;
   if (arg0 == null) {
     flag = false;
@@ -1226,9 +1240,9 @@ const result6 = UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSetti
   obj3.customUserThemeSettings = tmp4;
   return obj3;
 }, { comparator: fn(12).isEqual }), "appearance", "clientThemeSettings");
-fn(5070);
-fn(5070);
-UserSettingDefinitions = fn(5070);
+fn(5072);
+fn(5072);
+UserSettingDefinitions = fn(5072);
 const result7 = UserSettingDefinitions.wrapSettingWithOverride(UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSettingDefinitions.defineProtoSetting("textAndImages", "gifAutoPlay", (value) => {
   let flag;
   if (value != null) {
@@ -1259,9 +1273,9 @@ const result7 = UserSettingDefinitions.wrapSettingWithOverride(UserSettingDefini
     return value;
   });
 });
-fn(5070);
-fn(5070);
-UserSettingDefinitions = fn(5070);
+fn(5072);
+fn(5072);
+UserSettingDefinitions = fn(5072);
 const result8 = UserSettingDefinitions.wrapSettingWithOverride(UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSettingDefinitions.defineProtoSetting("textAndImages", "animateEmoji", (value) => {
   let flag;
   if (value != null) {
@@ -1292,9 +1306,9 @@ const result8 = UserSettingDefinitions.wrapSettingWithOverride(UserSettingDefini
     return value;
   });
 });
-fn(5070);
-fn(5070);
-UserSettingDefinitions = fn(5070);
+fn(5072);
+fn(5072);
+UserSettingDefinitions = fn(5072);
 let closure_15 = [];
 const result9 = UserSettingDefinitions.wrapSettingWithOverride(UserSettingDefinitions.wrapSettingWithSelectiveSyncing(UserSettingDefinitions.defineProtoSetting("textAndImages", "animateStickers", (value) => {
   let ALWAYS_ANIMATE;
@@ -1326,51 +1340,51 @@ const result9 = UserSettingDefinitions.wrapSettingWithOverride(UserSettingDefini
     return value;
   });
 });
-fn(5070);
-const obj96 = { comparator: fn(12).isEqual };
-UserSettingDefinitions = fn(5070);
+fn(5072);
+const obj97 = { comparator: fn(12).isEqual };
+UserSettingDefinitions = fn(5072);
 let closure_16 = [];
-const defineProtoSettingResult80 = UserSettingDefinitions.defineProtoSetting("privacy", "activityRestrictedGuildIds", (arg0) => {
-  let tmp = arg0;
-  if (arg0 == null) {
-    tmp = closure_15;
-  }
-  return tmp;
-}, (arg0) => arg0);
-const obj108 = { delay: UserSettingsDelay.FREQUENT_USER_ACTION };
-UserSettingDefinitions = fn(5070);
 const defineProtoSettingResult81 = UserSettingDefinitions.defineProtoSetting("privacy", "activityRestrictedGuildIds", (arg0) => {
   let tmp = arg0;
   if (arg0 == null) {
     tmp = closure_15;
   }
   return tmp;
+}, (arg0) => arg0);
+const obj109 = { delay: UserSettingsDelay.FREQUENT_USER_ACTION };
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult82 = UserSettingDefinitions.defineProtoSetting("privacy", "activityRestrictedGuildIds", (arg0) => {
+  let tmp = arg0;
+  if (arg0 == null) {
+    tmp = closure_15;
+  }
+  return tmp;
 }, (arg0) => arg0, { delay: UserSettingsDelay.FREQUENT_USER_ACTION });
-fn(5070);
-const obj111 = { baseSetting: null, isEligible: null, useIsEligible: null, ineligibleDefault: null, eligibleDefault: null };
-UserSettingDefinitions = fn(5070);
-obj111.baseSetting = UserSettingDefinitions.defineProtoSetting("privacy", "defaultGuildsActivityRestricted", (arg0) => arg0, (arg0) => {
+fn(5072);
+const obj112 = { baseSetting: null, isEligible: null, useIsEligible: null, ineligibleDefault: null, eligibleDefault: null };
+UserSettingDefinitions = fn(5072);
+obj112.baseSetting = UserSettingDefinitions.defineProtoSetting("privacy", "defaultGuildsActivityRestricted", (arg0) => arg0, (arg0) => {
   let OFF = arg0;
   if (arg0 == null) {
     OFF = preloaded_user_settings.GuildActivityStatusRestrictionDefault.OFF;
   }
   return OFF;
 });
-obj111.isEligible = function isEligible() {
+obj112.isEligible = function isEligible() {
   return RegionalFeatureConfigUtils.isSettingTeenByDefault(SettingsDefaultFeature.SettingsDefaultFeature.GUILD_ACTIVITY_STATUS);
 };
-obj111.useIsEligible = function useIsEligible() {
+obj112.useIsEligible = function useIsEligible() {
   return RegionalFeatureConfigUtils.useIsSettingTeenByDefault(SettingsDefaultFeature.SettingsDefaultFeature.GUILD_ACTIVITY_STATUS);
 };
-obj111.ineligibleDefault = fn(1197).GuildActivityStatusRestrictionDefault.OFF;
-obj111.eligibleDefault = function eligibleDefault() {
+obj112.ineligibleDefault = fn(1197).GuildActivityStatusRestrictionDefault.OFF;
+obj112.eligibleDefault = function eligibleDefault() {
   return preloaded_user_settings.GuildActivityStatusRestrictionDefault.ON_FOR_LARGE_GUILDS;
 };
-const result10 = UserSettingDefinitions.wrapSettingWithExperimentDefaults(obj111);
-fn(5070);
-const obj114 = { baseSetting: null, isEligible: null, useIsEligible: null, ineligibleDefault: null, eligibleDefault: null };
-UserSettingDefinitions = fn(5070);
-obj114.baseSetting = UserSettingDefinitions.defineProtoSetting("privacy", "defaultGuildsActivityRestrictedV2", (arg0) => {
+const result10 = UserSettingDefinitions.wrapSettingWithExperimentDefaults(obj112);
+fn(5072);
+const obj115 = { baseSetting: null, isEligible: null, useIsEligible: null, ineligibleDefault: null, eligibleDefault: null };
+UserSettingDefinitions = fn(5072);
+obj115.baseSetting = UserSettingDefinitions.defineProtoSetting("privacy", "defaultGuildsActivityRestrictedV2", (arg0) => {
   let tmp = null;
   if (arg0 !== preloaded_user_settings.GuildActivityStatusRestrictionDefaultV2.ACTIVITY_STATUS_UNSET) {
     tmp = arg0;
@@ -1383,27 +1397,27 @@ obj114.baseSetting = UserSettingDefinitions.defineProtoSetting("privacy", "defau
   }
   return ACTIVITY_STATUS_OFF;
 });
-obj114.isEligible = function isEligible() {
+obj115.isEligible = function isEligible() {
   return RegionalFeatureConfigUtils.isSettingTeenByDefault(SettingsDefaultFeature.SettingsDefaultFeature.GUILD_ACTIVITY_STATUS);
 };
-obj114.useIsEligible = function useIsEligible() {
+obj115.useIsEligible = function useIsEligible() {
   return RegionalFeatureConfigUtils.useIsSettingTeenByDefault(SettingsDefaultFeature.SettingsDefaultFeature.GUILD_ACTIVITY_STATUS);
 };
-obj114.ineligibleDefault = fn(1197).GuildActivityStatusRestrictionDefaultV2.ACTIVITY_STATUS_OFF;
-obj114.eligibleDefault = function eligibleDefault() {
+obj115.ineligibleDefault = fn(1197).GuildActivityStatusRestrictionDefaultV2.ACTIVITY_STATUS_OFF;
+obj115.eligibleDefault = function eligibleDefault() {
   return preloaded_user_settings.GuildActivityStatusRestrictionDefaultV2.ACTIVITY_STATUS_ON_FOR_LARGE_GUILDS;
 };
-const result11 = UserSettingDefinitions.wrapSettingWithExperimentDefaults(obj114);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult82 = UserSettingDefinitions.defineProtoSetting("privacy", "activityJoiningRestrictedGuildIds", (arg0) => {
+const result11 = UserSettingDefinitions.wrapSettingWithExperimentDefaults(obj115);
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult83 = UserSettingDefinitions.defineProtoSetting("privacy", "activityJoiningRestrictedGuildIds", (arg0) => {
   let tmp = arg0;
   if (arg0 == null) {
     tmp = closure_16;
   }
   return tmp;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult83 = UserSettingDefinitions.defineProtoSetting("privacy", "familyCenterEnabledV2", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult84 = UserSettingDefinitions.defineProtoSetting("privacy", "familyCenterEnabledV2", (value) => {
   value = undefined;
   if (value != null) {
     value = value.value;
@@ -1413,8 +1427,8 @@ const defineProtoSettingResult83 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult84 = UserSettingDefinitions.defineProtoSetting("privacy", "hideLegacyUsername", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult85 = UserSettingDefinitions.defineProtoSetting("privacy", "hideLegacyUsername", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -1427,8 +1441,8 @@ const defineProtoSettingResult84 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult85 = UserSettingDefinitions.defineProtoSetting("privacy", "allowGameFriendDmsInDiscord", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult86 = UserSettingDefinitions.defineProtoSetting("privacy", "allowGameFriendDmsInDiscord", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -1441,28 +1455,28 @@ const defineProtoSettingResult85 = UserSettingDefinitions.defineProtoSetting("pr
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult86 = UserSettingDefinitions.defineProtoSetting("privacy", "slayerSdkReceiveDmsInGame", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult87 = UserSettingDefinitions.defineProtoSetting("privacy", "slayerSdkReceiveDmsInGame", (arg0) => {
   let SLAYER_SDK_RECEIVE_IN_GAME_DMS_UNSET = arg0;
   if (arg0 == null) {
     SLAYER_SDK_RECEIVE_IN_GAME_DMS_UNSET = preloaded_user_settings.SlayerSDKReceiveInGameDMs.SLAYER_SDK_RECEIVE_IN_GAME_DMS_UNSET;
   }
   return SLAYER_SDK_RECEIVE_IN_GAME_DMS_UNSET;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult87 = UserSettingDefinitions.defineProtoSetting("ads", "alwaysDeliver", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult88 = UserSettingDefinitions.defineProtoSetting("ads", "alwaysDeliver", (arg0) => {
   let flag = arg0;
   if (arg0 == null) {
     flag = false;
   }
   return flag;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult88 = UserSettingDefinitions.defineProtoSetting("textAndImages", "explicitContentSettings", explicitContentFromProto, explicitContentToProto);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult89 = UserSettingDefinitions.defineProtoSetting("textAndImages", "goreContentSettings", goreContentFromProto, goreContentToProto);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult90 = UserSettingDefinitions.defineProtoSetting("appearance", "searchResultExactCountEnabled", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult89 = UserSettingDefinitions.defineProtoSetting("textAndImages", "explicitContentSettings", explicitContentFromProto, explicitContentToProto);
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult90 = UserSettingDefinitions.defineProtoSetting("textAndImages", "goreContentSettings", goreContentFromProto, goreContentToProto);
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult91 = UserSettingDefinitions.defineProtoSetting("appearance", "searchResultExactCountEnabled", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -1475,8 +1489,8 @@ const defineProtoSettingResult90 = UserSettingDefinitions.defineProtoSetting("ap
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult91 = UserSettingDefinitions.defineProtoSetting("appearance", "happeningNowCardsDisabled", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult92 = UserSettingDefinitions.defineProtoSetting("appearance", "happeningNowCardsDisabled", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -1489,50 +1503,50 @@ const defineProtoSettingResult91 = UserSettingDefinitions.defineProtoSetting("ap
   const BoolValue = wrappers.BoolValue;
   return BoolValue.create({ value });
 });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult92 = UserSettingDefinitions.defineProtoSetting("appearance", "timestampHourCycle", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult93 = UserSettingDefinitions.defineProtoSetting("appearance", "timestampHourCycle", (arg0) => {
   let AUTO = arg0;
   if (arg0 == null) {
     AUTO = preloaded_user_settings.TimestampHourCycle.AUTO;
   }
   return AUTO;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult93 = UserSettingDefinitions.defineProtoSetting("appearance", "defaultGuildThemePreference", fn(1238).resolveDefaultGuildThemePreference, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult94 = UserSettingDefinitions.defineProtoSetting("appearance", "launchPadMode", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult94 = UserSettingDefinitions.defineProtoSetting("appearance", "defaultGuildThemePreference", fn(1238).resolveDefaultGuildThemePreference, (arg0) => arg0);
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult95 = UserSettingDefinitions.defineProtoSetting("appearance", "launchPadMode", (arg0) => {
   let LAUNCH_PAD_DISABLED = arg0;
   if (arg0 == null) {
     LAUNCH_PAD_DISABLED = preloaded_user_settings.LaunchPadMode.LAUNCH_PAD_DISABLED;
   }
   return LAUNCH_PAD_DISABLED;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult95 = UserSettingDefinitions.defineProtoSetting("appearance", "swipeRightToLeftMode", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult96 = UserSettingDefinitions.defineProtoSetting("appearance", "swipeRightToLeftMode", (arg0) => {
   let SWIPE_RIGHT_TO_LEFT_UNSET = arg0;
   if (arg0 == null) {
     SWIPE_RIGHT_TO_LEFT_UNSET = preloaded_user_settings.SwipeRightToLeftMode.SWIPE_RIGHT_TO_LEFT_UNSET;
   }
   return SWIPE_RIGHT_TO_LEFT_UNSET;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult96 = UserSettingDefinitions.defineProtoSetting("userContent", "lastReceivedChangelogId", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult97 = UserSettingDefinitions.defineProtoSetting("userContent", "lastReceivedChangelogId", (arg0) => {
   let str = arg0;
   if (arg0 == null) {
     str = "0";
   }
   return str;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult97 = UserSettingDefinitions.defineProtoSetting("safetySettings", "ignoreProfileSpeedbumpDisabled", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult98 = UserSettingDefinitions.defineProtoSetting("safetySettings", "ignoreProfileSpeedbumpDisabled", (arg0) => {
   let flag = arg0;
   if (arg0 == null) {
     flag = false;
   }
   return flag;
 }, (arg0) => arg0);
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult98 = UserSettingDefinitions.defineProtoSetting("appearance", "uiDensity", (arg0) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult99 = UserSettingDefinitions.defineProtoSetting("appearance", "uiDensity", (arg0) => {
   let DEFAULT = arg0;
   if (arg0 === preloaded_user_settings.UIDensity.UNSET_UI_DENSITY) {
     DEFAULT = preloaded_user_settings.UIDensity.DEFAULT;
@@ -1541,9 +1555,9 @@ const defineProtoSettingResult98 = UserSettingDefinitions.defineProtoSetting("ap
   }
   return DEFAULT;
 }, (arg0) => arg0);
-const obj133 = { delay: UserSettingsDelay.AUTOMATED };
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult99 = UserSettingDefinitions.defineProtoSetting("inAppFeedbackSettings", "inAppFeedbackStates", (arg0) => {
+const obj134 = { delay: UserSettingsDelay.AUTOMATED };
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult100 = UserSettingDefinitions.defineProtoSetting("inAppFeedbackSettings", "inAppFeedbackStates", (arg0) => {
   let obj = arg0;
   if (arg0 == null) {
     obj = {};
@@ -1569,8 +1583,8 @@ const defineProtoSettingResult99 = UserSettingDefinitions.defineProtoSetting("in
   }
   return UInt64Value.create({ value });
 })), { delay: UserSettingsDelay.AUTOMATED });
-UserSettingDefinitions = fn(5070);
-const defineProtoSettingResult100 = UserSettingDefinitions.defineProtoSetting("textAndImages", "isCrossDmSearchEnabled", (value) => {
+UserSettingDefinitions = fn(5072);
+const defineProtoSettingResult101 = UserSettingDefinitions.defineProtoSetting("textAndImages", "isCrossDmSearchEnabled", (value) => {
   let flag;
   if (value != null) {
     flag = value.value;
@@ -1602,110 +1616,111 @@ export const EnableScreenDowntimeScheduleNotifications = defineProtoSettingResul
 export const EnableVoiceActivityNotifications = defineProtoSettingResult13;
 export const EnableFriendOnlineNotifications = defineProtoSettingResult14;
 export const EnableFriendAnniversaryNotifications = defineProtoSettingResult15;
-export const EnableServerTrendingNotifications = defineProtoSettingResult16;
-export const EnableProfileUpdatesNotifications = defineProtoSettingResult17;
-export const EnableFriendGamingActivityNotifications = defineProtoSettingResult18;
-export const EnableUpcomingServerEventNotifications = defineProtoSettingResult19;
-export const FocusMode = defineProtoSettingResult20;
-export const FocusModeExpiresAtSetting = defineProtoSettingResult21;
-export const EmojiPickerCollapsedSections = defineProtoSettingResult22;
-export const StickerPickerCollapsedSections = defineProtoSettingResult23;
-export const SoundboardPickerCollapsedSections = defineProtoSettingResult24;
-export const ViewImageDescriptions = defineProtoSettingResult25;
-export const ShowCommandSuggestions = defineProtoSettingResult26;
-export const AlwaysPreviewVideo = defineProtoSettingResult27;
-export const DisableStreamPreviews = defineProtoSettingResult28;
-export const NotifyFriendsOnGoLive = defineProtoSettingResult29;
-export const NotifyFriendsOnComeOnline = defineProtoSettingResult30;
-export const NotifyServerMembersOnGoLive = defineProtoSettingResult31;
-export const NotifyFriendsOnProfileUpdate = defineProtoSettingResult32;
-export const NotifyFriendsOnCustomStatusUpdate = defineProtoSettingResult33;
+export const EnableContextualMentionBadgeColors = defineProtoSettingResult16;
+export const EnableServerTrendingNotifications = defineProtoSettingResult17;
+export const EnableProfileUpdatesNotifications = defineProtoSettingResult18;
+export const EnableFriendGamingActivityNotifications = defineProtoSettingResult19;
+export const EnableUpcomingServerEventNotifications = defineProtoSettingResult20;
+export const FocusMode = defineProtoSettingResult21;
+export const FocusModeExpiresAtSetting = defineProtoSettingResult22;
+export const EmojiPickerCollapsedSections = defineProtoSettingResult23;
+export const StickerPickerCollapsedSections = defineProtoSettingResult24;
+export const SoundboardPickerCollapsedSections = defineProtoSettingResult25;
+export const ViewImageDescriptions = defineProtoSettingResult26;
+export const ShowCommandSuggestions = defineProtoSettingResult27;
+export const AlwaysPreviewVideo = defineProtoSettingResult28;
+export const DisableStreamPreviews = defineProtoSettingResult29;
+export const NotifyFriendsOnGoLive = defineProtoSettingResult30;
+export const NotifyFriendsOnComeOnline = defineProtoSettingResult31;
+export const NotifyServerMembersOnGoLive = defineProtoSettingResult32;
+export const NotifyFriendsOnProfileUpdate = defineProtoSettingResult33;
+export const NotifyFriendsOnCustomStatusUpdate = defineProtoSettingResult34;
 export const NOTIFICATION_CENTER_ACKED_BEFORE_ID_UNSET = "0";
-export const NotificationCenterAckedBeforeId = defineProtoSettingResult34;
-export const InstallShortcutDesktop = defineProtoSettingResult35;
-export const InstallShortcutStartMenu = defineProtoSettingResult36;
-export const AllowActivityPartyPrivacyFriends = defineProtoSettingResult37;
-export const AllowActivityPartyPrivacyVoiceChannel = defineProtoSettingResult38;
-export const MessageRequestRestrictedGuildIds = defineProtoSettingResult39;
-export const MessageRequestRestrictedDefault = defineProtoSettingResult40;
-export const NonSpamRetrainingOptIn = defineProtoSettingResult41;
-export const ContactSyncEnabled = defineProtoSettingResult42;
-export const DefaultGuildsRestricted = defineProtoSettingResult43;
-export const DefaultGuildsRestrictedV2 = defineProtoSettingResult44;
-export const RestrictedGuildIds = defineProtoSettingResult45;
-export const FriendDiscoverySettings = defineProtoSettingResult46;
-export const FriendSourceFlagsSetting = defineProtoSettingResult47;
-export const RtcPanelShowVoiceStates = defineProtoSettingResult48;
-export const ConvertEmoticons = defineProtoSettingResult49;
-export const MessageDisplayCompact = defineProtoSettingResult50;
-export const DisplayCompactAvatars = defineProtoSettingResult51;
-export const SoundboardSettings = defineProtoSettingResult52;
-export const SoundmojiVolume = defineProtoSettingResult53;
-export const StreamNotificationsEnabled = defineProtoSettingResult54;
-export const DropsOptedOut = defineProtoSettingResult55;
-export const Quests3PDataOptedOut = defineProtoSettingResult56;
-export const AdTopicOptOuts = defineProtoSettingResult57;
-export const NativePhoneIntegrationEnabled = defineProtoSettingResult58;
-export const AfkTimeout = defineProtoSettingResult59;
-export const ViewNsfwGuilds = defineProtoSettingResult60;
-export const ViewNsfwCommands = defineProtoSettingResult61;
-export const DetectPlatformAccounts = defineProtoSettingResult62;
-export const DisableGamesTab = defineProtoSettingResult63;
-export const EnableTTSCommand = defineProtoSettingResult64;
-export const ExplicitContentFilter = defineProtoSettingResult65;
-export const DmSpamFilter = defineProtoSettingResult66;
-export const DmSpamFilterV2 = defineProtoSettingResult67;
-export const ShowCurrentGame = defineProtoSettingResult68;
-export const RecentGamesEnabled = defineProtoSettingResult69;
-export const ProfileVisibility = defineProtoSettingResult70;
-export const StatusSetting = defineProtoSettingResult71;
-export const StatusExpiresAtSetting = defineProtoSettingResult72;
-export const StatusCreatedAtSetting = defineProtoSettingResult73;
-export const CustomStatusSetting = defineProtoSettingResult74;
-export const ClipsAllowVoiceRecording = defineProtoSettingResult75;
+export const NotificationCenterAckedBeforeId = defineProtoSettingResult35;
+export const InstallShortcutDesktop = defineProtoSettingResult36;
+export const InstallShortcutStartMenu = defineProtoSettingResult37;
+export const AllowActivityPartyPrivacyFriends = defineProtoSettingResult38;
+export const AllowActivityPartyPrivacyVoiceChannel = defineProtoSettingResult39;
+export const MessageRequestRestrictedGuildIds = defineProtoSettingResult40;
+export const MessageRequestRestrictedDefault = defineProtoSettingResult41;
+export const NonSpamRetrainingOptIn = defineProtoSettingResult42;
+export const ContactSyncEnabled = defineProtoSettingResult43;
+export const DefaultGuildsRestricted = defineProtoSettingResult44;
+export const DefaultGuildsRestrictedV2 = defineProtoSettingResult45;
+export const RestrictedGuildIds = defineProtoSettingResult46;
+export const FriendDiscoverySettings = defineProtoSettingResult47;
+export const FriendSourceFlagsSetting = defineProtoSettingResult48;
+export const RtcPanelShowVoiceStates = defineProtoSettingResult49;
+export const ConvertEmoticons = defineProtoSettingResult50;
+export const MessageDisplayCompact = defineProtoSettingResult51;
+export const DisplayCompactAvatars = defineProtoSettingResult52;
+export const SoundboardSettings = defineProtoSettingResult53;
+export const SoundmojiVolume = defineProtoSettingResult54;
+export const StreamNotificationsEnabled = defineProtoSettingResult55;
+export const DropsOptedOut = defineProtoSettingResult56;
+export const Quests3PDataOptedOut = defineProtoSettingResult57;
+export const AdTopicOptOuts = defineProtoSettingResult58;
+export const NativePhoneIntegrationEnabled = defineProtoSettingResult59;
+export const AfkTimeout = defineProtoSettingResult60;
+export const ViewNsfwGuilds = defineProtoSettingResult61;
+export const ViewNsfwCommands = defineProtoSettingResult62;
+export const DetectPlatformAccounts = defineProtoSettingResult63;
+export const DisableGamesTab = defineProtoSettingResult64;
+export const EnableTTSCommand = defineProtoSettingResult65;
+export const ExplicitContentFilter = defineProtoSettingResult66;
+export const DmSpamFilter = defineProtoSettingResult67;
+export const DmSpamFilterV2 = defineProtoSettingResult68;
+export const ShowCurrentGame = defineProtoSettingResult69;
+export const RecentGamesEnabled = defineProtoSettingResult70;
+export const ProfileVisibility = defineProtoSettingResult71;
+export const StatusSetting = defineProtoSettingResult72;
+export const StatusExpiresAtSetting = defineProtoSettingResult73;
+export const StatusCreatedAtSetting = defineProtoSettingResult74;
+export const CustomStatusSetting = defineProtoSettingResult75;
+export const ClipsAllowVoiceRecording = defineProtoSettingResult76;
 export const InlineAttachmentMedia = result;
 export const InlineEmbedMedia = result1;
 export const RenderEmbeds = result2;
 export const RenderReactions = result3;
 export const DoubleTapReactionEmoji = result4;
-export const TimezoneOffset = defineProtoSettingResult76;
+export const TimezoneOffset = defineProtoSettingResult77;
 export const ValidChannelListLayoutTypes = set1;
-export const ChannelListLayoutSetting = defineProtoSettingResult77;
+export const ChannelListLayoutSetting = defineProtoSettingResult78;
 export const ValidMessagePreviewTypes = set2;
-export const MessagePreviewSetting = defineProtoSettingResult78;
+export const MessagePreviewSetting = defineProtoSettingResult79;
 export const DeveloperMode = result5;
-export const DarkSidebar = defineProtoSettingResult79;
+export const DarkSidebar = defineProtoSettingResult80;
 export const ClientThemeSettings = result6;
 export const GifAutoPlay = result7;
 export const AnimateEmoji = result8;
 export const AnimateStickers = result9;
-export const ActivityRestrictedGuilds = defineProtoSettingResult80;
-export const ActivityRestrictedGuildsFrequent = defineProtoSettingResult81;
-export const ActivityJoiningRestrictedGuilds = defineProtoSettingResult82;
+export const ActivityRestrictedGuilds = defineProtoSettingResult81;
+export const ActivityRestrictedGuildsFrequent = defineProtoSettingResult82;
+export const ActivityJoiningRestrictedGuilds = defineProtoSettingResult83;
 export const DefaultGuildsActivityRestricted = result10;
 export const DefaultGuildsActivityRestrictedV2 = result11;
-export const FamilyCenterEnabled = defineProtoSettingResult83;
-export const LegacyUsernameDisabled = defineProtoSettingResult84;
-export const AllowGameFriendDmsInDiscord = defineProtoSettingResult85;
-export const SlayerSDKReceiveDMsInGame = defineProtoSettingResult86;
-export const AlwaysDeliverAds = defineProtoSettingResult87;
+export const FamilyCenterEnabled = defineProtoSettingResult84;
+export const LegacyUsernameDisabled = defineProtoSettingResult85;
+export const AllowGameFriendDmsInDiscord = defineProtoSettingResult86;
+export const SlayerSDKReceiveDMsInGame = defineProtoSettingResult87;
+export const AlwaysDeliverAds = defineProtoSettingResult88;
 export { explicitContentFromProto };
 export { explicitContentToProto };
-export const ExplicitContentSettings = defineProtoSettingResult88;
+export const ExplicitContentSettings = defineProtoSettingResult89;
 export { goreContentFromProto };
 export { goreContentToProto };
-export const GoreContentSettings = defineProtoSettingResult89;
-export const SearchResultExactCountEnabled = defineProtoSettingResult90;
-export const HappeningNowCardsDisabled = defineProtoSettingResult91;
-export const TimestampHourCycle = defineProtoSettingResult92;
-export const DefaultGuildThemePreference = defineProtoSettingResult93;
-export const LaunchPadModeSetting = defineProtoSettingResult94;
-export const SwipeRightToLeftModeSetting = defineProtoSettingResult95;
-export const LastReceivedChangelogId = defineProtoSettingResult96;
-export const IgnoreProfileSpeedbumpDisabled = defineProtoSettingResult97;
-export const UIDensitySetting = defineProtoSettingResult98;
-export const InAppFeedbackStates = defineProtoSettingResult99;
-export const IsCrossDMSearchEnabledSetting = defineProtoSettingResult100;
+export const GoreContentSettings = defineProtoSettingResult90;
+export const SearchResultExactCountEnabled = defineProtoSettingResult91;
+export const HappeningNowCardsDisabled = defineProtoSettingResult92;
+export const TimestampHourCycle = defineProtoSettingResult93;
+export const DefaultGuildThemePreference = defineProtoSettingResult94;
+export const LaunchPadModeSetting = defineProtoSettingResult95;
+export const SwipeRightToLeftModeSetting = defineProtoSettingResult96;
+export const LastReceivedChangelogId = defineProtoSettingResult97;
+export const IgnoreProfileSpeedbumpDisabled = defineProtoSettingResult98;
+export const UIDensitySetting = defineProtoSettingResult99;
+export const InAppFeedbackStates = defineProtoSettingResult100;
+export const IsCrossDMSearchEnabledSetting = defineProtoSettingResult101;
 export const HideFriendRequestNotes = UserSettingDefinitions.defineProtoSetting("privacy", "hideFriendRequestNotes", (value) => {
   value = undefined;
   if (value != null) {

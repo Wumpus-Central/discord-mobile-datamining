@@ -1,17 +1,17 @@
-// === Module 7907: ConnectAccountStep ===
+// === Module 7912: ConnectAccountStep ===
 
-// Module 7907 (ConnectAccountStep)
+// Module 7912 (ConnectAccountStep)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6879 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7910 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6880 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7915 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -21,7 +21,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flexDirection: "column", gap: 16, width: "100%" }, header: { flexDirection: "column", alignItems: "center", gap: 8, marginBottom: 8 }, headerIcons: { flexDirection: "row", alignItems: "center", gap: 16, marginBottom: 8 }, card: { flexDirection: "row", alignItems: "center", gap: 12, padding: 16, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderWidth: 1, borderRadius: nativeDefault.radii.md }, cardName: { flex: 1, minWidth: 0 }, cardInfo: { flex: 1, minWidth: 0, flexDirection: "column", gap: 2 }, platformIcon: null, platformIconSmall: null, infoNotice: null, infoText: null, divider: null };
 let size = { width: 40, height: 40, borderRadius: nativeDefault.radii.sm };
 obj2.platformIcon = size;
@@ -55,7 +55,7 @@ export default function ConnectAccountStep(clientId) {
     return currentUser;
   });
   const obj2 = clientId(504);
-  value = platformType(7477).get(platformType);
+  value = platformType(7478).get(platformType);
   if (null == value) {
     let applicationIconSource;
     if (null != stateFromStores) {
@@ -86,7 +86,7 @@ export default function ConnectAccountStep(clientId) {
     const obj9 = { source: applicationIconSource, size: tmp5(1188).AvatarSizes.XLARGE };
     const items4 = [closure_8(tmp5(1188).Avatar, obj9), , ];
     const obj10 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT, size: "md" };
-    items4[1] = closure_8(tmp5(7908).MoreHorizontalIcon, obj10);
+    items4[1] = closure_8(tmp5(7913).MoreHorizontalIcon, obj10);
     const obj11 = { source: userAvatarSource, size: tmp5(1188).AvatarSizes.XLARGE };
     items4[2] = closure_8(tmp5(1188).Avatar, obj11);
     obj8.children = items4;
@@ -141,10 +141,10 @@ export default function ConnectAccountStep(clientId) {
   } else {
     const tmp5Result = tmp5(1416);
     const icon = value.icon;
-    const source = tmp5Result.makeSource(tmp5(5249).isThemeLight(tmp4) ? icon.lightPNG : icon.darkPNG);
-    const tmp5Result2 = tmp5(5249);
+    const source = tmp5Result.makeSource(tmp5(5251).isThemeLight(tmp4) ? icon.lightPNG : icon.darkPNG);
+    const tmp5Result2 = tmp5(5251);
   }
-  const obj3 = platformType(7477);
+  const obj3 = platformType(7478);
 };
 export function ConnectedAccountCard(arg0) {
   ({ platformName, connectedAccount } = arg0);

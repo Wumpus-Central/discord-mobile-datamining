@@ -1,11 +1,11 @@
-// === Module 13896: ConjureAppProfileActions ===
+// === Module 13913: ConjureAppProfileActions ===
 
-// Module 13896 (ConjureAppProfileActions)
+// Module 13913 (ConjureAppProfileActions)
 import nativeDefault from "native" /* 575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10830 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12384 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12387 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 13897 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10839 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12399 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12402 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13914 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const ConjureAppProfileActions = "ConjureAppProfileActions";
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { actions: { flexDirection: "row", flexWrap: "wrap", marginHorizontal: -nativeDefault.space.PX_4, rowGap: nativeDefault.space.PX_8 }, action: null };
 let obj3 = { flexDirection: "row", flexWrap: "wrap", marginHorizontal: -nativeDefault.space.PX_4, rowGap: nativeDefault.space.PX_8 };
 obj2.action = { flexGrow: 1, minWidth: "50%", maxWidth: "100%", paddingHorizontal: nativeDefault.space.PX_4 };

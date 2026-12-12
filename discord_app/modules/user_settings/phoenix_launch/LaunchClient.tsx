@@ -1,6 +1,6 @@
-// === Module 17916: LaunchClient ===
+// === Module 17954: LaunchClient ===
 
-// Module 17916 (LaunchClient)
+// Module 17954 (LaunchClient)
 import size from "module_2" /* 2 */;
 
 const LaunchClient = { PHOENIX: "phoenix", LEGACY: "legacy" };

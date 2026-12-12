@@ -1,7 +1,7 @@
-// === Module 17416: SynchronizeIconNative ===
+// === Module 17454: SynchronizeIconNative ===
 
-// Module 17416 (SynchronizeIconNative)
-import inlineStyles from "inlineStyles" /* 8103 */;
+// Module 17454 (SynchronizeIconNative)
+import inlineStyles from "inlineStyles" /* 8108 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

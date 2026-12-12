@@ -1,13 +1,13 @@
-// === Module 17649: AndroidMessageNotificationsSetting ===
+// === Module 17687: AndroidMessageNotificationsSetting ===
 
-// Module 17649 (AndroidMessageNotificationsSetting)
+// Module 17687 (AndroidMessageNotificationsSetting)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17636 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17630 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17674 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17668 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 function useAndroidMessageNotificationsSettingValue() {

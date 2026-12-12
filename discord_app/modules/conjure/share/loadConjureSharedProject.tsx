@@ -1,14 +1,14 @@
-// === Module 11911: loadConjureSharedProject ===
+// === Module 11924: loadConjureSharedProject ===
 
-// Module 11911 (loadConjureSharedProject)
+// Module 11924 (loadConjureSharedProject)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
 import conjureProjectLink from "conjureProjectLink" /* 5884 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11908 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11921 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 require = fn;
@@ -50,7 +50,7 @@ let closure_12 = async function _load(arg0, arg1, arg2) {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -109,7 +109,7 @@ let closure_12 = async function _load(arg0, arg1, arg2) {
           c6 = 0;
           closure_131_0();
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp18) {
         closure_5 = tmp18;
@@ -134,7 +134,7 @@ let closure_13 = async function _attemptLoad(arg0) {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -272,7 +272,7 @@ let closure_14 = async function _resolveStatus(arg0) {
       obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

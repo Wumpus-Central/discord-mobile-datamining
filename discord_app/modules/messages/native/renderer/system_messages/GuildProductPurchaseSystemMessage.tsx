@@ -1,16 +1,16 @@
-// === Module 8543: GuildProductPurchaseSystemMessage ===
+// === Module 8548: GuildProductPurchaseSystemMessage ===
 
-// Module 8543 (GuildProductPurchaseSystemMessage)
+// Module 8548 (GuildProductPurchaseSystemMessage)
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
 import useMessageAuthor from "useMessageAuthor" /* 6546 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8470 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8497 */;
-import MessageRecord from "MessageRecord" /* 5185 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8502 */;
+import MessageRecord from "MessageRecord" /* 5187 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;
 const MessageTypes = fn(1071).MessageTypes;

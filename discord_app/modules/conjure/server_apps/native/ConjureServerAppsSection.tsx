@@ -1,11 +1,11 @@
-// === Module 20612: ConjureServerAppsSection ===
+// === Module 20657: ConjureServerAppsSection ===
 
-// Module 20612 (ConjureServerAppsSection)
+// Module 20657 (ConjureServerAppsSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 13892 */;
-import GuildSettingsModalIntegrationsAppsDefault from "GuildSettingsModalIntegrationsApps" /* 20610 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 13909 */;
+import GuildSettingsModalIntegrationsAppsDefault from "GuildSettingsModalIntegrationsApps" /* 20655 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

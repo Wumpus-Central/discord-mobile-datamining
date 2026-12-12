@@ -1,17 +1,17 @@
-// === Module 20024: ActivityPanelFocusedView ===
+// === Module 20071: ActivityPanelFocusedView ===
 
-// Module 20024 (ActivityPanelFocusedView)
+// Module 20071 (ActivityPanelFocusedView)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14320 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19032 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20017 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14337 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19072 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20064 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 
 const require = fn;
 class BaseActivityPanelFocusedView {
@@ -343,20 +343,20 @@ class BaseActivityPanelFocusedView {
 }
 get_ActivityIndicator = fn(17);
 ({ StyleSheet, View: closure_4 } = get_ActivityIndicator);
-const ActivityPanelConstants = fn(5439);
+const ActivityPanelConstants = fn(5437);
 ({ ACTIVITY_LAYOUT_PHYSICS_GESTURE: closure_8, ACTIVITY_LAYOUT_PHYSICS_DEFAULT: closure_9, ActivityPanelModes: closure_10 } = ActivityPanelConstants);
-const ActivityPanelNativeConstants = fn(19858);
+const ActivityPanelNativeConstants = fn(19905);
 ({ DEFAULT_PORTRAIT_SAFE_AREAS_CONFIG: closure_11, DEFAULT_PORTRAIT_LETTERBOX_CONFIG: closure_12, DEFAULT_LANDSCAPE_PILLERBOX_CONFIG: map1 } = ActivityPanelNativeConstants);
 let ThemeTypes = fn(1071).ThemeTypes;
-const IS_IOS = fn(11671).IS_IOS;
-const ActivityLayoutMode = fn(12263).ActivityLayoutMode;
+const IS_IOS = fn(11684).IS_IOS;
+const ActivityLayoutMode = fn(12279).ActivityLayoutMode;
 const jsxProd = fn(21);
 ({ jsx: closure_17, jsxs: closure_18 } = jsxProd);
 let closure_19 = { duration: 300 };
 const nativeID = "activity-panel-focused-view-header";
 const nativeID2 = "activity-panel-focused-view-activity";
 let items = ["activity-panel-focused-view-header", "activity-panel-focused-view-activity"];
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { wrapper: { position: "absolute", flexDirection: "row", alignItems: "center", justifyContent: "center", overflow: "hidden", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, shade: null, headerLayer: null };
 let obj4 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);

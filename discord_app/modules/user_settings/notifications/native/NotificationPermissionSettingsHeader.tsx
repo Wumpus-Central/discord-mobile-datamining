@@ -1,6 +1,6 @@
-// === Module 17633: NotificationPermissionSettingsHeader ===
+// === Module 17671: NotificationPermissionSettingsHeader ===
 
-// Module 17633 (NotificationPermissionSettingsHeader)
+// Module 17671 (NotificationPermissionSettingsHeader)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import noop from "module_19" /* 19 */;
@@ -9,11 +9,11 @@ const require = fn;
 const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, NOOP: closure_6 } = Constants);
-const NotificationPermissionConstants = fn(13403);
+const NotificationPermissionConstants = fn(13419);
 ({ EventActionLocation: metroImportDefault, EventActionType: closure_8, NotificationNudgeAnalyticsAction: closure_9, NotificationNudgeSurface: closure_10 } = NotificationPermissionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { paddingTop: nativeDefault.space.PX_16 }, cardContent: { alignItems: "center" }, iconCircle: null, body: null };
 let size = { width: 48, height: 48, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, alignItems: "center", justifyContent: "center", marginBottom: nativeDefault.space.PX_8 };
 obj2.iconCircle = size;
@@ -25,7 +25,7 @@ const result = size.fileFinishedImporting("modules/user_settings/notifications/n
 
 export default function NotificationPermissionSettingsHeader() {
   const tmp = closure_13();
-  canSeePushNotificationNudge = canSeePushNotificationNudge(13404).useCanSeePushNotificationNudge();
+  canSeePushNotificationNudge = canSeePushNotificationNudge(13420).useCanSeePushNotificationNudge();
   items = [canSeePushNotificationNudge];
   const effect = noop.useEffect(() => {
     if (canSeePushNotificationNudge) {
@@ -40,7 +40,7 @@ export default function NotificationPermissionSettingsHeader() {
     const obj4 = { style: tmp.cardContent, children: null };
     const obj5 = { style: tmp.iconCircle, children: null };
     const obj6 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-    obj5.children = closure_11(tmp2(10892).BellSlashIcon, obj6);
+    obj5.children = closure_11(tmp2(10905).BellSlashIcon, obj6);
     const items1 = [closure_11(View, obj5), , , ];
     const obj7 = { variant: "heading-lg/semibold", color: "text-default", children: null };
     const intl = tmp2(1113).intl;
@@ -59,7 +59,7 @@ export default function NotificationPermissionSettingsHeader() {
     items1[3] = closure_11(View, obj9);
     obj4.children = items1;
     obj3.children = closure_12(View, obj4);
-    obj2.children = closure_11(tmp2(6858).Card, obj3);
+    obj2.children = closure_11(tmp2(6859).Card, obj3);
     tmp7 = closure_11(View, obj2);
   }
   return tmp7;

@@ -1,6 +1,6 @@
-// === Module 19653: PinotChannelDetailsLabel ===
+// === Module 19700: PinotChannelDetailsLabel ===
 
-// Module 19653 (PinotChannelDetailsLabel)
+// Module 19700 (PinotChannelDetailsLabel)
 import nativeDefault from "native" /* 575 */;
 import _modDef3667 from "module_3667" /* 3667 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
@@ -9,7 +9,7 @@ import noop from "module_19" /* 19 */;
 const require = fn;
 const jsx = fn(21).jsx;
 const hitSlop = { top: 8, bottom: 8, left: 4, right: 8 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { label: { alignSelf: "flex-start", alignItems: "center", justifyContent: "center", minHeight: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_8, borderWidth: 1, borderRadius: nativeDefault.radii.round, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT }, text: null };
 let obj3 = { alignSelf: "flex-start", alignItems: "center", justifyContent: "center", minHeight: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_8, borderWidth: 1, borderRadius: nativeDefault.radii.round, borderColor: nativeDefault.colors.CONTROL_SECONDARY_BORDER_DEFAULT, backgroundColor: nativeDefault.colors.CONTROL_SECONDARY_BACKGROUND_DEFAULT };
 obj2.text = { color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
@@ -38,7 +38,7 @@ export function PinotChannelDetailsLabel(channel) {
     };
     const obj3 = { variant: "body-xs/medium", color: "none", style: tmp.text, children: stringResult };
     obj2.children = jsx(tmp2(5762).Text, { variant: "body-xs/medium", color: "none", style: tmp.text, children: stringResult });
-    return jsx(tmp2(6865).PressableOpacity, {
+    return jsx(tmp2(6866).PressableOpacity, {
       onPress: function handlePress() {
           ToastActionCreatorsDefault.open("PINOT_CHANNEL_DETAILS_LABEL", { text: stringResult1 });
         },
@@ -52,5 +52,5 @@ export function PinotChannelDetailsLabel(channel) {
   } else {
     return null;
   }
-  obj = stringResult1(11781);
+  obj = stringResult1(11794);
 }

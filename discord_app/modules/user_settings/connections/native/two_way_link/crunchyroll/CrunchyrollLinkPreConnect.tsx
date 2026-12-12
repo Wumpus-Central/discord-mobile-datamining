@@ -1,15 +1,15 @@
-// === Module 7964: CrunchyrollLinkPreConnect ===
+// === Module 7969: CrunchyrollLinkPreConnect ===
 
-// Module 7964 (CrunchyrollLinkPreConnect)
-import _modDef7966 from "module_7966" /* 7966 */;
+// Module 7969 (CrunchyrollLinkPreConnect)
+import _modDef7971 from "module_7971" /* 7971 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-let closure_4 = fn(7959).CrunchyrollLinkModalScenes;
+let closure_4 = fn(7964).CrunchyrollLinkModalScenes;
 const PlatformTypes = fn(1071).PlatformTypes;
-const redirectDestination = fn(7965).CRUNCHYROLL_LINK_DEST_ORIGIN;
+const redirectDestination = fn(7970).CRUNCHYROLL_LINK_DEST_ORIGIN;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ image: { width: 152, height: 123 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/crunchyroll/CrunchyrollLinkPreConnect.tsx");
@@ -25,11 +25,11 @@ export default function CrunchyrollLinkPreConnect() {
   const callback1 = noop.useCallback(() => {
     navigation.push(constants.ERROR);
   }, items1);
-  const obj2 = { platformType: PlatformTypes.CRUNCHYROLL, onError: callback1, onNext: callback, img: _modDef7966, imgStyle: tmp.image, title: null, body: null, redirectDestination: null };
+  const obj2 = { platformType: PlatformTypes.CRUNCHYROLL, onError: callback1, onNext: callback, img: _modDef7971, imgStyle: tmp.image, title: null, body: null, redirectDestination: null };
   const intl = navigation(1113).intl;
   obj2.title = intl.string(navigation(1113).t.siPkNp);
   const intl2 = navigation(1113).intl;
   obj2.body = intl2.string(navigation(1113).t.oS4NEH);
   obj2.redirectDestination = redirectDestination;
-  return jsx(navigation(7927).TwoWayLinkPreConnect, { platformType: PlatformTypes.CRUNCHYROLL, onError: callback1, onNext: callback, img: _modDef7966, imgStyle: tmp.image, title: null, body: null, redirectDestination: null });
+  return jsx(navigation(7932).TwoWayLinkPreConnect, { platformType: PlatformTypes.CRUNCHYROLL, onError: callback1, onNext: callback, img: _modDef7971, imgStyle: tmp.image, title: null, body: null, redirectDestination: null });
 };

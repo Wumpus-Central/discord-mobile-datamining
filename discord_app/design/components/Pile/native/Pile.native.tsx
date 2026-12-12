@@ -1,10 +1,10 @@
-// === Module 13636: Pile ===
+// === Module 13652: Pile ===
 
-// Module 13636 (Pile)
+// Module 13652 (Pile)
 import apply from "apply" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ClipView from "ClipView" /* 8837 */;
-import PileOverflow from "PileOverflow" /* 13637 */;
+import ClipView from "ClipView" /* 8842 */;
+import PileOverflow from "PileOverflow" /* 13653 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
@@ -12,7 +12,7 @@ const ClipViewDefault = ClipView;
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_6 = createStyles.createStyles({ pile: { flexDirection: "row" } });
 let size = fn(2);
 let result = size.fileFinishedImporting("design/components/Pile/native/Pile.native.tsx");

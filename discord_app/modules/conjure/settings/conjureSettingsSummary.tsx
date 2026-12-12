@@ -1,14 +1,14 @@
-// === Module 19227: conjureSettingsSummary ===
+// === Module 19274: conjureSettingsSummary ===
 
-// Module 19227 (conjureSettingsSummary)
+// Module 19274 (conjureSettingsSummary)
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 19095 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 19137 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 const util = intl(1113);
-const conjureSettingValues = intl(15181);
+const conjureSettingValues = intl(15201);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSummary.tsx");
 
 export function conjureSettingsSummary(request2, settings, arg2) {

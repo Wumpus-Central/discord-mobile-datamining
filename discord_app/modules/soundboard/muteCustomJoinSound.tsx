@@ -1,6 +1,6 @@
-// === Module 15725: muteCustomJoinSound ===
+// === Module 15752: muteCustomJoinSound ===
 
-// Module 15725 (muteCustomJoinSound)
+// Module 15752 (muteCustomJoinSound)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

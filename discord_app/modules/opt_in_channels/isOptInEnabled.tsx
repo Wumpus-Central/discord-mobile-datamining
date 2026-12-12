@@ -1,8 +1,8 @@
-// === Module 9093: isOptInEnabled ===
+// === Module 9098: isOptInEnabled ===
 
-// Module 9093 (isOptInEnabled)
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+// Module 9098 (isOptInEnabled)
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 

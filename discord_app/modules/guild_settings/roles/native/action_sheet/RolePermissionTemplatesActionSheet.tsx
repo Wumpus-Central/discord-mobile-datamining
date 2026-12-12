@@ -1,15 +1,15 @@
-// === Module 20735: RolePermissionTemplatesActionSheet ===
+// === Module 20780: RolePermissionTemplatesActionSheet ===
 
-// Module 20735 (RolePermissionTemplatesActionSheet)
+// Module 20780 (RolePermissionTemplatesActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
-import ActionSheet from "ActionSheet" /* 7708 */;
-import GuildSettingsRoleTemplateDefault from "GuildSettingsRoleTemplate" /* 20713 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
+import ActionSheet from "ActionSheet" /* 7709 */;
+import GuildSettingsRoleTemplateDefault from "GuildSettingsRoleTemplate" /* 20758 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,7 +17,7 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { templateContainer: { paddingVertical: 16, flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

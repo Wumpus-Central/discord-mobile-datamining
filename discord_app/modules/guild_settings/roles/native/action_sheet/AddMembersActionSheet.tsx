@@ -1,18 +1,18 @@
-// === Module 20715: action_sheet/AddMembersActionSheet ===
+// === Module 20760: action_sheet/AddMembersActionSheet ===
 
-// Module 20715 (action_sheet/AddMembersActionSheet)
+// Module 20760 (action_sheet/AddMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5303 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import RegexUtilsDefault from "RegexUtils" /* 5808 */;
-import GuildUtilsDefault from "GuildUtils" /* 6633 */;
-import FormCheckbox from "FormCheckbox" /* 6875 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10715 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20714 */;
+import GuildUtilsDefault from "GuildUtils" /* 6634 */;
+import FormCheckbox from "FormCheckbox" /* 6876 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10723 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20759 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -214,10 +214,10 @@ class AddMembersBody {
   }
 }
 const View = fn(17).View;
-const MAX_BULK_ROLE_MEMBERS_ADD = fn(20709).MAX_BULK_ROLE_MEMBERS_ADD;
+const MAX_BULK_ROLE_MEMBERS_ADD = fn(20754).MAX_BULK_ROLE_MEMBERS_ADD;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 }, inputContainer: null, tagAvatar: null, emptyStateText: null, addMembersDescription: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 };
 obj2.inputContainer = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12 };

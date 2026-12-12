@@ -1,18 +1,18 @@
-// === Module 11514: ForumPostTagsActionSheet ===
+// === Module 11529: ForumPostTagsActionSheet ===
 
-// Module 11514 (ForumPostTagsActionSheet)
+// Module 11529 (ForumPostTagsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9118 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11515 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9123 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 11530 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const MAX_FORUM_POST_TAGS = fn(8288).MAX_FORUM_POST_TAGS;
+const MAX_FORUM_POST_TAGS = fn(8293).MAX_FORUM_POST_TAGS;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles({ tagsContainer: { display: "flex", flexDirection: "row", flexWrap: "wrap" }, saveButton: { marginTop: 8, marginHorizontal: 16, marginBottom: 16 }, subtitle: { marginTop: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/ForumPostTagsActionSheet.tsx");
@@ -45,15 +45,15 @@ export default function ForumPostTagsActionSheet(thread) {
     }
   }
   const tmp3 = closure_9();
-  let appliedTags = thread(11048).useAppliedTags(thread);
+  let appliedTags = thread(11061).useAppliedTags(thread);
   if (null != tags) {
     appliedTags = tags;
   }
-  let obj = thread(11048);
+  let obj = thread(11061);
   [first, closure_5] = first.useState(new Set(appliedTags));
   closure_6 = first.size >= closure_6;
   set = new Set(appliedTags);
-  const visibleForumTags = thread(11048).useVisibleForumTags(thread.parentChannel);
+  const visibleForumTags = thread(11061).useVisibleForumTags(thread.parentChannel);
   let obj2 = {
     onDismiss() {
       let tmp;
@@ -69,8 +69,8 @@ export default function ForumPostTagsActionSheet(thread) {
   const intl2 = tmp4(1113).intl;
   obj3.subtitle = intl2.string(thread(1113).t["+HS9+m"]);
   obj3.subtitleStyle = tmp3.subtitle;
-  obj2.header = toggleTag(thread(7651).BottomSheetTitleHeader, obj3);
-  const tmp4Result = thread(11048);
+  obj2.header = toggleTag(thread(7652).BottomSheetTitleHeader, obj3);
+  const tmp4Result = thread(11061);
   items = [
     toggleTag(closure_5, {
       style: tmp3.tagsContainer,
@@ -111,5 +111,5 @@ export default function ForumPostTagsActionSheet(thread) {
   obj5.children = toggleTag(thread(5776).Button, obj6);
   items[1] = toggleTag(closure_5, obj5);
   obj2.children = items;
-  return closure_8(thread(7708).ActionSheet, obj2);
+  return closure_8(thread(7709).ActionSheet, obj2);
 };

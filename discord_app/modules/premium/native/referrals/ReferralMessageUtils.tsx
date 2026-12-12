@@ -1,6 +1,6 @@
-// === Module 12402: ReferralMessageUtils ===
+// === Module 12417: ReferralMessageUtils ===
 
-// Module 12402 (ReferralMessageUtils)
+// Module 12417 (ReferralMessageUtils)
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import UserOfferStore from "UserOfferStore" /* 6057 */;
 

@@ -1,9 +1,9 @@
-// === Module 15684: ProgramRewardsUtils ===
+// === Module 15711: ProgramRewardsUtils ===
 
-// Module 15684 (ProgramRewardsUtils)
+// Module 15711 (ProgramRewardsUtils)
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import useHasXboxMonthlyOrbsPerk from "useHasXboxMonthlyOrbsPerk" /* 15685 */;
-import ProgramRewardsTypes from "ProgramRewardsTypes" /* 15686 */;
+import useHasXboxMonthlyOrbsPerk from "useHasXboxMonthlyOrbsPerk" /* 15712 */;
+import ProgramRewardsTypes from "ProgramRewardsTypes" /* 15713 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -15,7 +15,7 @@ function canFetchXboxProgramReward() {
   return useHasXboxMonthlyOrbsPerk.hasCrepeMonthlyOrbsPerk(UserStore.getCurrentUser());
 }
 const PremiumTypes = fn(1391).PremiumTypes;
-const dependencyMap = { [fn(15686).RewardProgram.NITRO]: canFetchNitroProgramReward, [fn(15686).RewardProgram.XBOX]: canFetchXboxProgramReward };
+const dependencyMap = { [fn(15713).RewardProgram.NITRO]: canFetchNitroProgramReward, [fn(15713).RewardProgram.XBOX]: canFetchXboxProgramReward };
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/rewards/ProgramRewardsUtils.tsx");
 

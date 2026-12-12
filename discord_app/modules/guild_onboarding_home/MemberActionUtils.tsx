@@ -1,15 +1,15 @@
-// === Module 13256: MemberActionUtils ===
+// === Module 13271: MemberActionUtils ===
 
-// Module 13256 (MemberActionUtils)
-import useIsNewMemberDefault from "useIsNewMember" /* 7766 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7764 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8293 */;
+// Module 13271 (MemberActionUtils)
+import useIsNewMemberDefault from "useIsNewMember" /* 7767 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8298 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const GuildMemberFlags = fn(5160).GuildMemberFlags;
+const GuildMemberFlags = fn(5162).GuildMemberFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/MemberActionUtils.tsx");
 

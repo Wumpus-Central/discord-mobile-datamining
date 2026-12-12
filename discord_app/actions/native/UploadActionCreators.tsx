@@ -1,11 +1,11 @@
-// === Module 12237: UploadActionCreators ===
+// === Module 12253: UploadActionCreators ===
 
-// Module 12237 (UploadActionCreators)
+// Module 12253 (UploadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DraftStore from "DraftStore" /* 8276 */;
-import UploadStore from "UploadStore" /* 8437 */;
+import DraftStore from "DraftStore" /* 8281 */;
+import UploadStore from "UploadStore" /* 8442 */;
 
-const DraftType = fn(8276).DraftType;
+const DraftType = fn(8281).DraftType;
 const size = fn(2);
 const result = size.fileFinishedImporting("actions/native/UploadActionCreators.tsx");
 

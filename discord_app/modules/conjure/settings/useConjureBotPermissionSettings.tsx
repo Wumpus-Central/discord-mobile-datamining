@@ -1,20 +1,20 @@
-// === Module 19121: useConjureBotPermissionSettings ===
+// === Module 19168: useConjureBotPermissionSettings ===
 
-// Module 19121 (useConjureBotPermissionSettings)
+// Module 19168 (useConjureBotPermissionSettings)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import conjureAppInServer from "conjureAppInServer" /* 7846 */;
+import conjureAppInServer from "conjureAppInServer" /* 7851 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const getGuildEveryoneRoleId = fn(5109).getGuildEveryoneRoleId;
+const getGuildEveryoneRoleId = fn(5111).getGuildEveryoneRoleId;
 const Permissions = fn(1071).Permissions;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/settings/useConjureBotPermissionSettings.tsx");
@@ -195,7 +195,7 @@ export default function useConjureBotPermissionSettings(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

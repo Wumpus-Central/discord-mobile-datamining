@@ -1,6 +1,6 @@
-// === Module 21006: StreamFullAlert ===
+// === Module 21052: StreamFullAlert ===
 
-// Module 21006 (StreamFullAlert)
+// Module 21052 (StreamFullAlert)
 import util from "util" /* 1113 */;
 import AVError from "AVError" /* 5648 */;
 import Text_Text from "Text/Text" /* 5762 */;

@@ -1,18 +1,18 @@
-// === Module 13322: SearchQueryStore ===
+// === Module 13337: SearchQueryStore ===
 
-// Module 13322 (SearchQueryStore)
+// Module 13337 (SearchQueryStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SearchUtils from "SearchUtils" /* 13315 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13323 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SearchUtils from "SearchUtils" /* 13330 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13338 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const SearchConstants = fn(9106);
+const SearchConstants = fn(9111);
 ({ EMPTY_SEARCH_QUERY_STRING: closure_6, SearchQueryTagTypes: metroImportDefault } = SearchConstants);
-const SearchFilterAddLocations = fn(9105).SearchFilterAddLocations;
+const SearchFilterAddLocations = fn(9110).SearchFilterAddLocations;
 const Constants = fn(1071);
 ({ SearchTokenTypes: closure_9, SearchTypes: closure_10 } = Constants);
 const prototype = function SearchQueryStateManager(type) {
@@ -183,11 +183,11 @@ const prototype = function SearchQueryStateManager(type) {
       const intl = obj(1113).intl;
       const stringResult = intl.string(obj(1113).t.WNpFHa);
       let _HermesInternal = HermesInternal;
-      obj3.text = "" + stringResult + ": " + obj(13315).quoteChannelName(channelName);
+      obj3.text = "" + stringResult + ": " + obj(13330).quoteChannelName(channelName);
       obj3.channelId = type.channelId;
       obj3.location = SearchFilterAddLocations.CLIENT_AUTO_ADD;
       items1 = [obj3];
-      const obj4 = obj(13315);
+      const obj4 = obj(13330);
     }
     items = items1;
   }

@@ -1,6 +1,6 @@
-// === Module 10329: ? ===
+// === Module 10336: ? ===
 
-// Module 10329
+// Module 10336
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_uploads-2x.png.js");

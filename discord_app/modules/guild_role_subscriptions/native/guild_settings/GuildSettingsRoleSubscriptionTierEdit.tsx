@@ -1,31 +1,31 @@
-// === Module 20926: GuildSettingsRoleSubscriptionTierEdit ===
+// === Module 20971: GuildSettingsRoleSubscriptionTierEdit ===
 
-// Module 20926 (GuildSettingsRoleSubscriptionTierEdit)
+// Module 20971 (GuildSettingsRoleSubscriptionTierEdit)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import TrashIcon from "TrashIcon" /* 5978 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7741 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11462 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13195 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17349 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20880 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20891 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20895 */;
-import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 20898 */;
-import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 20920 */;
-import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 20922 */;
-import ActionableNoticeDefault from "ActionableNotice" /* 20927 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7742 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11475 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13210 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17386 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20925 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20936 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20940 */;
+import GuildRoleSubscriptionTierBenefitsModal from "GuildRoleSubscriptionTierBenefitsModal" /* 20943 */;
+import GuildRoleSubscriptionTierDesignModal from "GuildRoleSubscriptionTierDesignModal" /* 20965 */;
+import GuildRoleSubscriptionTierDetailsModal from "GuildRoleSubscriptionTierDetailsModal" /* 20967 */;
+import ActionableNoticeDefault from "ActionableNotice" /* 20972 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5167 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20884 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5169 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20929 */;
 
 require = fn;
 function ArchiveOrDeleteTierSection() {
@@ -136,13 +136,13 @@ function DraftPublishPrompt(ref) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const FetchState = fn(5167).FetchState;
-const GuildRoleSubscriptionsTierScenes = fn(17342).GuildRoleSubscriptionsTierScenes;
+const FetchState = fn(5169).FetchState;
+const GuildRoleSubscriptionsTierScenes = fn(17379).GuildRoleSubscriptionsTierScenes;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1 }, tabsContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: nativeDefault.space.PX_16 }, tabsContainerWithDraft: { paddingBottom: 0 }, tabContent: null, publishError: null, actionSection: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: nativeDefault.space.PX_16 };
 obj2.tabContent = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };

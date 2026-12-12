@@ -1,20 +1,20 @@
-// === Module 20738: GuildSettingsRoleEditConnectionConfiguration ===
+// === Module 20783: GuildSettingsRoleEditConnectionConfiguration ===
 
-// Module 20738 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 20783 (GuildSettingsRoleEditConnectionConfiguration)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import TableRow from "TableRow" /* 6856 */;
-import Pressables from "Pressables" /* 6865 */;
-import XSmallIcon from "XSmallIcon" /* 6940 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
-import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11949 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20739 */;
+import TableRow from "TableRow" /* 6857 */;
+import Pressables from "Pressables" /* 6866 */;
+import XSmallIcon from "XSmallIcon" /* 6941 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11965 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20784 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -132,7 +132,7 @@ function BooleanConfigRule(metadataField) {
     }
     _slicedToArray(tmp, num);
   };
-  return closure_12(metadataField(7711).TableSwitchRow, obj, metadataField);
+  return closure_12(metadataField(7712).TableSwitchRow, obj, metadataField);
 }
 function NumericalConfigRule(existingPendingConfiguration) {
   ({ fieldText, fieldTextHook, metadataField } = existingPendingConfiguration);
@@ -175,7 +175,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   if (num == null) {
     num = -1;
   }
-  const realizedOperatorForResult = metadataField(20739).realizedOperatorFor(existingPendingConfiguration.operator);
+  const realizedOperatorForResult = metadataField(20784).realizedOperatorFor(existingPendingConfiguration.operator);
   c7 = realizedOperatorForResult;
   value = undefined;
   if (existingPendingConfiguration != null) {
@@ -183,9 +183,9 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  let obj = metadataField(20739);
-  const tmpResult = metadataField(20739);
-  str1 = metadataField(20739).displayedValueFor(value, realizedOperatorForResult).toString();
+  let obj = metadataField(20784);
+  const tmpResult = metadataField(20784);
+  str1 = metadataField(20784).displayedValueFor(value, realizedOperatorForResult).toString();
   let mapped = noop;
   [value] = noop.useState(str1);
   closure_10 = tmp9;
@@ -297,9 +297,9 @@ function NumericalConfigRule(existingPendingConfiguration) {
           _slicedToArray(tmp3, num);
         }
     };
-    return onInputValueChange(metadataField(7711).TableSwitchRow, obj8, metadataField);
+    return onInputValueChange(metadataField(7712).TableSwitchRow, obj8, metadataField);
   }
-  const str = metadataField(20739).displayedValueFor(value, realizedOperatorForResult);
+  const str = metadataField(20784).displayedValueFor(value, realizedOperatorForResult);
 }
 function BlueskyMetadataRules(arg0) {
   ({ configMetadataMap, onConfigurationChange, locked } = arg0);
@@ -523,11 +523,11 @@ function ApplicationMetadataRules(arg0) {
 }
 const View = fn(17).View;
 const PlatformTypes = fn(1071).PlatformTypes;
-const Constants = fn(7691);
+const Constants = fn(7692);
 ({ MetadataFields: metroImportDefault, OperatorTypes: closure_8, MetadataItemTypes: closure_9, GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE: closure_10, GUILD_ROLE_CONNECTION_APPLICATION_IDENTITY_CONNECTION_TYPE: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { numericalInputContainerIOSInline: { marginTop: -2 }, numericalInputContainerAndroidInline: null, numericalInputContainerBase: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderRadius: nativeDefault.radii.sm }, numericalInput: null, appNumericalInput: null, appNumericalInputContainer: null, appNumericalInputText: null, numericalInputDisabled: null, metadataRow: null, metadataRowText: null };
 let obj3 = { transform: null };
 let items = [{ translateY: 10 }];

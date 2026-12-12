@@ -1,20 +1,20 @@
-// === Module 12971: TypingIndicator ===
+// === Module 12986: TypingIndicator ===
 
-// Module 12971 (TypingIndicator)
+// Module 12986 (TypingIndicator)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import native from "native" /* 5302 */;
+import native from "native" /* 5304 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import useTypingTextDefault from "useTypingText" /* 12469 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12972 */;
-import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 12973 */;
-import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 12974 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import useTypingTextDefault from "useTypingText" /* 12484 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12987 */;
+import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 12988 */;
+import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 12989 */;
 import noop from "module_19" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6119 */;
-import TypingStore from "TypingStore" /* 12466 */;
+import TypingStore from "TypingStore" /* 12481 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -89,7 +89,7 @@ function TypingIndicatorInner(channel) {
     }
   }, items3);
   const tmpResult = require("initialize");
-  analyticsLocations = useAnalyticsLocationsDefault(tmp4(7693).CHAT_TYPING_INDICATOR).analyticsLocations;
+  analyticsLocations = useAnalyticsLocationsDefault(tmp4(7694).CHAT_TYPING_INDICATOR).analyticsLocations;
   const items4 = [stateFromStoresObject, style_owner_user_id, , , ];
   ({ id: arr5[2], type: arr5[3] } = channel);
   items4[4] = analyticsLocations;
@@ -218,7 +218,7 @@ function TypingIndicatorInner(channel) {
     const obj6 = { config: null, username: null, onPress: null };
     ({ config: obj14.config, name: obj14.username } = stateFromStoresObject);
     obj6.onPress = callback;
-    let tmp32Result = closure_12(tmp4(12984), obj6);
+    let tmp32Result = closure_12(tmp4(12999), obj6);
   } else {
     let tmp31Result3 = null;
     if (null != tmp5Result) {
@@ -236,7 +236,7 @@ function TypingIndicatorInner(channel) {
   let tmp31Result4 = null;
   if (channel.rateLimitPerUser > 0) {
     const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: sharedValue.SendMessage };
-    tmp31Result4 = closure_12(tmp4(12988), obj9);
+    tmp31Result4 = closure_12(tmp4(13003), obj9);
   }
   items15[1] = tmp31Result4;
   obj4.children = items15;
@@ -251,12 +251,12 @@ function renderTypingIndicator(arg0, arg1, transitionState, cleanUp) {
   return application_id(TypingIndicatorInner, obj, arg0);
 }
 const View = fn(17).View;
-let closure_5 = fn(9937).useChatShowingAutoComplete;
-const SlowmodeType = fn(9979).SlowmodeType;
+let closure_5 = fn(9944).useChatShowingAutoComplete;
+const SlowmodeType = fn(9986).SlowmodeType;
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_15 = createStyles.createStyles((arg0) => {
   const obj = { typingWrapper: { paddingTop: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_PADDING_TOP, paddingBottom: 4, paddingHorizontal: 16, alignSelf: "stretch", backgroundColor: "transparent", paddingRight: nativeDefault.modules.mobile.CHAT_INPUT_CONTAINER_HORIZONTAL_PADDING, paddingLeft: 2 * arg0 }, wrapperHoriz: { justifyContent: "space-between", flexDirection: "row", alignItems: "center" }, horiz: null, text: null };
   const obj2 = { paddingTop: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_PADDING_TOP, paddingBottom: 4, paddingHorizontal: 16, alignSelf: "stretch", backgroundColor: "transparent", paddingRight: nativeDefault.modules.mobile.CHAT_INPUT_CONTAINER_HORIZONTAL_PADDING, paddingLeft: 2 * arg0 };

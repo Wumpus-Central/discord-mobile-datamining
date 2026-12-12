@@ -1,6 +1,6 @@
-// === Module 8823: CollectiblesPreviewConstants ===
+// === Module 8828: CollectiblesPreviewConstants ===
 
-// Module 8823 (CollectiblesPreviewConstants)
+// Module 8828 (CollectiblesPreviewConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesPreviewConstants.tsx");

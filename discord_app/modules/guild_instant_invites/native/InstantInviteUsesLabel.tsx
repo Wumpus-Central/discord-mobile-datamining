@@ -1,6 +1,6 @@
-// === Module 10788: InstantInviteUsesLabel ===
+// === Module 10796: InstantInviteUsesLabel ===
 
-// Module 10788 (InstantInviteUsesLabel)
+// Module 10796 (InstantInviteUsesLabel)
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 

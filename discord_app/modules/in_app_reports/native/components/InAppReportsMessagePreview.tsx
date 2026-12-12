@@ -1,19 +1,19 @@
-// === Module 8409: InAppReportsMessagePreview ===
+// === Module 8414: InAppReportsMessagePreview ===
 
-// Module 8409 (InAppReportsMessagePreview)
+// Module 8414 (InAppReportsMessagePreview)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import ColorUtils from "ColorUtils" /* 5239 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import RowGeneratorDefault from "RowGenerator" /* 8410 */;
-import ChatItemDefault from "ChatItem" /* 10053 */;
+import RowGeneratorDefault from "RowGenerator" /* 8415 */;
+import ChatItemDefault from "ChatItem" /* 10060 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { alignSelf: "stretch", marginHorizontal: 16, marginBottom: 16 }, borderColor: { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY }, title: { lineHeight: 16, marginBottom: 8 }, chatItemContainer: null };
 let obj3 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
 obj2.chatItemContainer = { minHeight: 40, borderRadius: nativeDefault.radii.sm, borderWidth: 1, padding: 8 };

@@ -1,6 +1,6 @@
-// === Module 10622: AcceptRequestConfirmationModal ===
+// === Module 10630: AcceptRequestConfirmationModal ===
 
-// Module 10622 (AcceptRequestConfirmationModal)
+// Module 10630 (AcceptRequestConfirmationModal)
 import nativeDefault from "native" /* 575 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;
@@ -10,7 +10,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { bodyText: { textAlign: "center", alignItems: "center", gap: nativeDefault.space.PX_8 }, text: { textAlign: "center" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

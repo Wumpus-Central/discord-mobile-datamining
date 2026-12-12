@@ -1,11 +1,11 @@
-// === Module 6658: useCanReapplyToRejectedMemberVerificationApplication ===
+// === Module 6659: useCanReapplyToRejectedMemberVerificationApplication ===
 
-// Module 6658 (useCanReapplyToRejectedMemberVerificationApplication)
+// Module 6659 (useCanReapplyToRejectedMemberVerificationApplication)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import InviteStore from "InviteStore" /* 5860 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
 
 const require = globalThis.__r;
 
@@ -37,7 +37,7 @@ export function useCanReapplyToRejectedMemberVerificationApplication(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -77,7 +77,7 @@ export function useCanReapplyToRejectedMemberVerificationApplication(guildId) {
         c4 = 0;
         tmp3(false);
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp18) {
         closure_3 = tmp18;
         if (tmp4 === c4) {

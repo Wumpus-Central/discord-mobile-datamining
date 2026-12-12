@@ -1,6 +1,6 @@
-// === Module 9570: PremiumGroupExperiment ===
+// === Module 9575: PremiumGroupExperiment ===
 
-// Module 9570 (PremiumGroupExperiment)
+// Module 9575 (PremiumGroupExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

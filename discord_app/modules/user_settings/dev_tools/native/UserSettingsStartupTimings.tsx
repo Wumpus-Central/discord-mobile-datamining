@@ -1,19 +1,19 @@
-// === Module 17724: UserSettingsStartupTimings ===
+// === Module 17762: UserSettingsStartupTimings ===
 
-// Module 17724 (UserSettingsStartupTimings)
+// Module 17762 (UserSettingsStartupTimings)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6855 */;
-import TableRow from "TableRow" /* 6856 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 10999 */;
-import ShareIcon from "ShareIcon" /* 12876 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6856 */;
+import TableRow from "TableRow" /* 6857 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11012 */;
+import ShareIcon from "ShareIcon" /* 12891 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import NativeTTIManagerModule from "NativeTTIManagerModule" /* 9826 */;
+import NativeTTIManagerModule from "NativeTTIManagerModule" /* 9832 */;
 
 const require = globalThis.__r;
 
@@ -26,7 +26,7 @@ function Code(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { wrap: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, code: { fontFamily: fn(1071).Fonts.CODE_BOLD }, border: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.border = { height: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, marginBottom: 8 };
@@ -75,7 +75,7 @@ export default function UserSettingsStartupTimings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -93,7 +93,7 @@ export default function UserSettingsStartupTimings() {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp5(9826).getAppFirstVisibleTimestamp(), done: false };
+            const obj5 = { value: tmp5(9832).getAppFirstVisibleTimestamp(), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -105,11 +105,11 @@ export default function UserSettingsStartupTimings() {
           return obj6;
         } else {
           closure_128_0 = value;
-          closure_128_1 = tmp5(10999)(closure_128_0);
+          closure_128_1 = tmp5(11012)(closure_128_0);
           const obj7 = { message: closure_128_1 };
-          tmp2(9009).showShareActionSheet(obj7, "Startup Timing");
+          tmp2(9014).showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp17) {
         c3 = tmp;
@@ -273,6 +273,6 @@ export default function UserSettingsStartupTimings() {
   obj5.renderItem = function renderItem(children) {
     return closure_8(lastTrackedAppUiViewed2Properties, { children: children.item });
   };
-  obj4.children = closure_8(tmp10(7626).FlashList, obj5);
+  obj4.children = closure_8(tmp10(7627).FlashList, obj5);
   return closure_8(checked, obj4);
 };

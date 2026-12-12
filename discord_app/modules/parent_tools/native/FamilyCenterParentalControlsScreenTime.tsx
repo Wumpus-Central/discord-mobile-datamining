@@ -1,12 +1,12 @@
-// === Module 16982: FamilyCenterParentalControlsScreenTime ===
+// === Module 17013: FamilyCenterParentalControlsScreenTime ===
 
-// Module 16982 (FamilyCenterParentalControlsScreenTime)
+// Module 17013 (FamilyCenterParentalControlsScreenTime)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -17,10 +17,10 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  const scheduleRuleDateRange = rule(10907).getScheduleRuleDateRange(rule);
-  let obj = rule(10907);
-  const obj2 = rule(10907);
-  const obj3 = { label: scheduleRuleDateRange, subLabel: rule(10907).formatDays(rule.days), trailing: null, arrow: null, onPress: null };
+  const scheduleRuleDateRange = rule(10920).getScheduleRuleDateRange(rule);
+  let obj = rule(10920);
+  const obj2 = rule(10920);
+  const obj3 = { label: scheduleRuleDateRange, subLabel: rule(10920).formatDays(rule.days), trailing: null, arrow: null, onPress: null };
   const intl = rule(1113).intl;
   const string = intl.string;
   const tmp4 = _modDef2881;
@@ -41,7 +41,7 @@ function ScheduleRuleRow(rule) {
     };
   }
   obj3.onPress = fn;
-  return closure_5(rule(6856).TableRow, obj3);
+  return closure_5(rule(6857).TableRow, obj3);
 }
 const View = _mod17.View;
 const UserSettingsSections = Constants.UserSettingsSections;

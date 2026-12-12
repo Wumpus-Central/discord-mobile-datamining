@@ -1,12 +1,12 @@
-// === Module 19489: ConjureDebugPrimitives ===
+// === Module 19532: ConjureDebugPrimitives ===
 
-// Module 19489 (ConjureDebugPrimitives)
+// Module 19532 (ConjureDebugPrimitives)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19487 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19530 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ ActivityIndicator: c3, View: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { tab: { gap: nativeDefault.space.PX_24 }, toolbar: null, toolbarStatus: null, section: null, statRow: null, statRowHead: null, statLabel: null, statValue: null, statGroup: null, statValueGroup: null, meterTrack: null, meterFill: null, meterFillCritical: null };
 let obj3 = { gap: nativeDefault.space.PX_24 };
 obj2.toolbar = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_12 };

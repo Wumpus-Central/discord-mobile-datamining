@@ -1,9 +1,9 @@
-// === Module 19964: isGuildSelectable ===
+// === Module 20011: isGuildSelectable ===
 
-// Module 19964 (isGuildSelectable)
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+// Module 20011 (isGuildSelectable)
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 
 const size = fn(2);

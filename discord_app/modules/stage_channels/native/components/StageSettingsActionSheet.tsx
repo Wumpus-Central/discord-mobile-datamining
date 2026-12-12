@@ -1,17 +1,17 @@
-// === Module 8246: StageSettingsActionSheet ===
+// === Module 8251: StageSettingsActionSheet ===
 
-// Module 8246 (StageSettingsActionSheet)
+// Module 8251 (StageSettingsActionSheet)
 import nativeDefault from "native" /* 575 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5099 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7999 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8271 */;
-import ReportModals from "ReportModals" /* 8317 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8004 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8276 */;
+import ReportModals from "ReportModals" /* 8322 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 
 require = fn;
 const View = fn(17).View;
@@ -20,7 +20,7 @@ const Constants = fn(1071);
 ({ ChannelSettingsSections: closure_10, UserSettingsSections: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { marginTop: 8 }, icon: { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT }, warning: null };
 let obj3 = { color: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 obj2.warning = { color: nativeDefault.unsafe_rawColors.RED_400 };

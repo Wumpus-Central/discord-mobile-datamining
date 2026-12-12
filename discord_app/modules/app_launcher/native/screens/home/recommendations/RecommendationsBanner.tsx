@@ -1,12 +1,12 @@
-// === Module 13072: RecommendationsBanner ===
+// === Module 13087: RecommendationsBanner ===
 
-// Module 13072 (RecommendationsBanner)
+// Module 13087 (RecommendationsBanner)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8697 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8804 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8886 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13028 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8702 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8809 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8891 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13043 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
 
@@ -15,12 +15,12 @@ const View = fn(17).View;
 const Constants = fn(1071);
 ({ BANNER_HEIGHT: closure_6, EMPTY_STRING_SNOWFLAKE_ID: metroImportDefault } = Constants);
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles({ imageContainer: { width: "100%", height: "100%" }, image: { width: "100%", height: "100%" } });
 let closure_10 = noop.memo(function RecommendationBannerEmbedded(applicationId) {
   let heroMediaDimensions;
-  let obj = heroMediaDimensions(12223);
-  heroMediaDimensions = heroMediaDimensions(13064).useHeroMediaDimensions({ width: obj.useRequiredAppLauncherContext().width });
+  let obj = heroMediaDimensions(12239);
+  heroMediaDimensions = heroMediaDimensions(13079).useHeroMediaDimensions({ width: obj.useRequiredAppLauncherContext().width });
   const tmp4 = useEmbeddedActivityBackgroundDefault({ applicationId: applicationId.applicationId, size: heroMediaDimensions.width, names: ["embedded_cover"] });
   importDefault = tmp4;
   items = [heroMediaDimensions, tmp4];

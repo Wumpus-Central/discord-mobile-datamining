@@ -1,8 +1,8 @@
-// === Module 7692: getConnectionsRoles ===
+// === Module 7693: getConnectionsRoles ===
 
-// Module 7692 (getConnectionsRoles)
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+// Module 7693 (getConnectionsRoles)
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 
 const Constants = fn(1071);

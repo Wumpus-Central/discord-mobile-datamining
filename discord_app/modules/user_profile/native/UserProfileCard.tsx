@@ -1,20 +1,20 @@
-// === Module 7717: UserProfileCard ===
+// === Module 7718: UserProfileCard ===
 
-// Module 7717 (UserProfileCard)
+// Module 7718 (UserProfileCard)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import Pressables from "Pressables" /* 6865 */;
-import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7719 */;
-import UserProfileCardTitleDefault from "UserProfileCardTitle" /* 7720 */;
+import Pressables from "Pressables" /* 6866 */;
+import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7720 */;
+import UserProfileCardTitleDefault from "UserProfileCardTitle" /* 7721 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-const Constants = fn(7718);
+const Constants = fn(7719);
 ({ CARD_ROWS_COLUMN_GAP, CARD_ROWS_ICON_SIZE, CARD_ROWS_ICON_SIZE_VARIANT: hasOwnProperty } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { title: { marginBottom: nativeDefault.space.PX_12, flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_4 }, row: { flexDirection: "column", paddingVertical: 20 }, rowLabel: { flexDirection: "row", alignItems: "center", columnGap: CARD_ROWS_COLUMN_GAP }, rowLabelText: { flex: 1, lineHeight: CARD_ROWS_ICON_SIZE }, rowSublabel: { marginHorizontal: CARD_ROWS_ICON_SIZE + CARD_ROWS_COLUMN_GAP } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

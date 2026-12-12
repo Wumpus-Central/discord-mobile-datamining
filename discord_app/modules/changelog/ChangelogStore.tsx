@@ -1,10 +1,10 @@
-// === Module 8013: ChangelogStore ===
+// === Module 8018: ChangelogStore ===
 
-// Module 8013 (ChangelogStore)
+// Module 8018 (ChangelogStore)
 import initializeDefault from "initialize" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
@@ -13,7 +13,7 @@ function handleUserSettingsProtoStoreChange() {
   const LastReceivedChangelogId = UserSettings.LastReceivedChangelogId;
   const setting = LastReceivedChangelogId.getSetting();
 }
-const ChangelogConstants = fn(5144);
+const ChangelogConstants = fn(5146);
 ({ AssetType: closure_4, ChangelogLoadState: hasOwnProperty } = ChangelogConstants);
 const dependencyMap = {};
 const loadedChangelogs = {};

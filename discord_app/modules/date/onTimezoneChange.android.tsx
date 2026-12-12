@@ -1,7 +1,7 @@
-// === Module 5064: onTimezoneChange ===
+// === Module 5066: onTimezoneChange ===
 
-// Module 5064 (onTimezoneChange)
-import NativeTimezoneHermesFixModuleDefault from "NativeTimezoneHermesFixModule" /* 5065 */;
+// Module 5066 (onTimezoneChange)
+import NativeTimezoneHermesFixModuleDefault from "NativeTimezoneHermesFixModule" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/date/onTimezoneChange.android.tsx");

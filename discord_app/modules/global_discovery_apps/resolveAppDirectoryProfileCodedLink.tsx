@@ -1,7 +1,7 @@
-// === Module 20392: resolveAppDirectoryProfileCodedLink ===
+// === Module 20439: resolveAppDirectoryProfileCodedLink ===
 
-// Module 20392 (resolveAppDirectoryProfileCodedLink)
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7667 */;
+// Module 20439 (resolveAppDirectoryProfileCodedLink)
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7668 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 
@@ -17,7 +17,7 @@ let closure_4 = async function _resolveAppDirectoryProfileCodedLink(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -52,7 +52,7 @@ let closure_4 = async function _resolveAppDirectoryProfileCodedLink(arg0) {
           const obj = closure_130_0(closure_130_1[3]);
         }
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp20) {
       c4 = tmp;

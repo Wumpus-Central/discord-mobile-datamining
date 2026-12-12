@@ -1,6 +1,6 @@
-// === Module 7753: SocialLayerStorefrontConstants ===
+// === Module 7754: SocialLayerStorefrontConstants ===
 
-// Module 7753 (SocialLayerStorefrontConstants)
+// Module 7754 (SocialLayerStorefrontConstants)
 import Constants from "Constants" /* 1071 */;
 import UserStoreConstants from "UserStoreConstants" /* 1406 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;

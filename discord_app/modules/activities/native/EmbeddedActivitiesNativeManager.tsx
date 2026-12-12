@@ -1,6 +1,6 @@
-// === Module 16484: EmbeddedActivitiesNativeManager ===
+// === Module 16512: EmbeddedActivitiesNativeManager ===
 
-// Module 16484 (EmbeddedActivitiesNativeManager)
+// Module 16512 (EmbeddedActivitiesNativeManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import util from "util" /* 1113 */;
@@ -10,13 +10,13 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5655 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9963 */;
-import activityWebViewController from "activityWebViewController" /* 14324 */;
-import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16485 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16486 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9970 */;
+import activityWebViewController from "activityWebViewController" /* 14341 */;
+import NativeAppLifecycleModuleDefault from "NativeAppLifecycleModule" /* 16513 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16514 */;
 
 require = fn;
 const Constants = fn(1071);

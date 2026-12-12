@@ -1,16 +1,16 @@
-// === Module 7694: GuildOnboardingCompleted ===
+// === Module 7695: GuildOnboardingCompleted ===
 
-// Module 7694 (GuildOnboardingCompleted)
+// Module 7695 (GuildOnboardingCompleted)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7629 */;
-import UserProfileRolesCard from "UserProfileRolesCard" /* 7696 */;
+import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7630 */;
+import UserProfileRolesCard from "UserProfileRolesCard" /* 7697 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7469 */;
 
 const require = globalThis.__r;
 
@@ -19,7 +19,7 @@ get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { screen: { flex: 1, position: "relative" }, container: { backgroundColor: "rgba(0, 0, 0, 0.5)", paddingHorizontal: 24, display: "flex", justifyContent: "center", flexGrow: 1 }, containerWithoutSplash: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, backgroundImage: { position: "absolute", width: "100%", height: "100%" }, title: {}, subtitle: { marginTop: 16 }, card: null, username: null, rolesHeader: null, roles: null, role: null, roleOverflow: null, animation: null, wave: null, animationText: null, getStartedButton: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.card = { marginTop: 24, padding: 16, paddingBottom: 32, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
@@ -212,7 +212,7 @@ export default function GuildOnboardingCompleted(guildId) {
       const items12 = [tmp27, ];
       const items13 = [tmp.container, ];
       let prop = null;
-      const SafeAreaPaddingView = tmp2(7624).SafeAreaPaddingView;
+      const SafeAreaPaddingView = tmp2(7625).SafeAreaPaddingView;
       if (null == guildSplashURL) {
         prop = tmp.containerWithoutSplash;
       }
@@ -277,8 +277,8 @@ export default function GuildOnboardingCompleted(guildId) {
       const obj22 = { style: null, children: null };
       const items18 = [tmp.animation, tmp25];
       obj22.style = items18;
-      const obj23 = { guild: stateFromStores1, size: tmp2(6707).GuildIconSizes.LARGE };
-      const items19 = [isScreenReaderEnabled(tmp7(6707), obj23), , ];
+      const obj23 = { guild: stateFromStores1, size: tmp2(6708).GuildIconSizes.LARGE };
+      const items19 = [isScreenReaderEnabled(tmp7(6708), obj23), , ];
       const obj24 = { style: tmp.animationText, children: null };
       const obj25 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", children: null };
       const intl4 = tmp2(1113).intl;
@@ -286,7 +286,7 @@ export default function GuildOnboardingCompleted(guildId) {
       obj25.children = intl4.format(tmp2(1113).t.FXREhf, obj26);
       const items20 = [isScreenReaderEnabled(tmp2(5762).Text, obj25), ];
       const obj27 = { variant: "body-xs/normal", color: "text-muted", children: null };
-      const tmp7Result3 = tmp7(6707);
+      const tmp7Result3 = tmp7(6708);
       const _HermesInternal2 = HermesInternal;
       obj27.children = "" + tmp7(2175)().format("LL");
       items20[1] = isScreenReaderEnabled(tmp2(5762).Text, obj27);
@@ -294,7 +294,7 @@ export default function GuildOnboardingCompleted(guildId) {
       items19[1] = ref(c4, obj24);
       const obj28 = { source: null, style: null };
       const obj32 = tmp7(2175)();
-      obj28.source = tmp7(7721);
+      obj28.source = tmp7(7722);
       obj28.style = tmp.wave;
       items19[2] = isScreenReaderEnabled(tmp7(5958), obj28);
       obj22.children = items19;

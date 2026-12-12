@@ -1,15 +1,15 @@
-// === Module 5451: RTCConnectionStore ===
+// === Module 5449: RTCConnectionStore ===
 
-// Module 5451 (RTCConnectionStore)
+// Module 5449 (RTCConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5457 */;
-import VoiceStateAnalyticsDefault from "VoiceStateAnalytics" /* 15967 */;
-import trackVideoToggle from "trackVideoToggle" /* 15968 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
+import VoiceStateAnalyticsDefault from "VoiceStateAnalytics" /* 15995 */;
+import trackVideoToggle from "trackVideoToggle" /* 15996 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 
 require = fn;
 function createRTCConnection(guildId, channelId, createdTime) {
@@ -20,7 +20,7 @@ function createRTCConnection(guildId, channelId, createdTime) {
   } else {
     const id = AuthenticationStore.getId();
     let obj = { userId: id, sessionId, guildId, channelId, joinVoiceId, createdTime };
-    _default = new _default(5455).default(obj);
+    _default = new _default(5453).default(obj);
     _default.on(_default(5567).RTCConnectionEvent.State, (state, arg1, arg2) => {
       const merged = Object.assign(arg1);
       const merged1 = Object.assign(arg2);
@@ -116,7 +116,7 @@ function handleRtcAction() {
 }
 const Constants = fn(1071);
 ({ RTCConnectionStates: closure_8, AppStates: closure_9, RTCConnectionQuality: closure_10 } = Constants);
-const MediaEngineContextTypes = fn(5453).MediaEngineContextTypes;
+const MediaEngineContextTypes = fn(5451).MediaEngineContextTypes;
 let closure_12 = new LoggerDefault("RTCConnectionStore");
 let closure_13 = [];
 let c14 = null;

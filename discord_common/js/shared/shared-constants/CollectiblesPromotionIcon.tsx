@@ -1,6 +1,6 @@
-// === Module 8738: CollectiblesPromotionIcon ===
+// === Module 8743: CollectiblesPromotionIcon ===
 
-// Module 8738 (CollectiblesPromotionIcon)
+// Module 8743 (CollectiblesPromotionIcon)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesPromotionIcon.tsx");

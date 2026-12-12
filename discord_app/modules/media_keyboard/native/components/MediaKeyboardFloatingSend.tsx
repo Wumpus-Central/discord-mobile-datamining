@@ -1,6 +1,6 @@
-// === Module 19209: MediaKeyboardFloatingSend ===
+// === Module 19256: MediaKeyboardFloatingSend ===
 
-// Module 19209 (MediaKeyboardFloatingSend)
+// Module 19256 (MediaKeyboardFloatingSend)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
@@ -8,7 +8,7 @@ import _modDef1659 from "module_1659" /* 1659 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
 
 const require = globalThis.__r;
 
@@ -16,7 +16,7 @@ const require = fn;
 const StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { sendContainer: null, gradient: null };
 let obj3 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);

@@ -1,24 +1,24 @@
-// === Module 19014: GuildSettingsModalMembers ===
+// === Module 19054: GuildSettingsModalMembers ===
 
-// Module 19014 (GuildSettingsModalMembers)
+// Module 19054 (GuildSettingsModalMembers)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7768 */;
-import sortByMatchScore from "sortByMatchScore" /* 9026 */;
-import RolePillDefault from "RolePill" /* 10787 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7769 */;
+import sortByMatchScore from "sortByMatchScore" /* 9031 */;
+import RolePillDefault from "RolePill" /* 10795 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 
 const sortByMatchScoreDefault = sortByMatchScore;
 
@@ -27,8 +27,8 @@ const View = fn(17).View;
 const GuildSettingsSections = fn(1071).GuildSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-let items = [fn(9026).AutocompleterResultTypes.USER];
-const createStyles = fn(5242);
+let items = [fn(9031).AutocompleterResultTypes.USER];
+const createStyles = fn(5244);
 let obj = { containerInner: { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 }, searchFieldContainer: null, roleList: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 };
 obj.searchFieldContainer = { paddingVertical: nativeDefault.space.PX_12 };
@@ -58,8 +58,8 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
       const user = UserStore.getUser(guildMember.userId);
       let str = guildMember(5857).getNickname(guild.id, undefined, user);
       if (str == null) {
-        str = tmp9(5297).getGlobalName(user);
-        const tmp9Result = tmp9(5297);
+        str = tmp9(5299).getGlobalName(user);
+        const tmp9Result = tmp9(5299);
       }
       if (str == null) {
         let username;
@@ -92,7 +92,7 @@ let closure_20 = noop.memo(function GuildSettingsModalMember(guild) {
     };
     obj4.start = start;
     obj4.end = end;
-    return closure_15(guildMember(10715), obj4);
+    return closure_15(guildMember(10723), obj4);
   }
   const obj = guild(1506);
 });
@@ -264,12 +264,12 @@ export default noop.memo(function GuildSettingsModalMembers(guildId) {
           items: membersManagementActions,
           children(ref) {
             const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-            const obj = { source: closure_1_1(9289), accessibilityLabel: null, ref: null };
+            const obj = { source: closure_1_1(9294), accessibilityLabel: null, ref: null };
             const intl = closure_1_0(1113).intl;
             obj.accessibilityLabel = intl.string(closure_1_0(1113).t.ogxXGq);
             obj.ref = ref.ref;
             const merged1 = Object.assign(merged);
-            return closure_1_15(closure_1_0(7914).HeaderActionButton, obj);
+            return closure_1_15(closure_1_0(7919).HeaderActionButton, obj);
           }
         });
       }

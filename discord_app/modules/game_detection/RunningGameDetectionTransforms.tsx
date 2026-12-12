@@ -1,6 +1,6 @@
-// === Module 6674: RunningGameDetectionTransforms ===
+// === Module 6675: RunningGameDetectionTransforms ===
 
-// Module 6674 (RunningGameDetectionTransforms)
+// Module 6675 (RunningGameDetectionTransforms)
 import Client from "Client" /* 6559 */;
 import _slicedToArray from "module_32" /* 32 */;
 

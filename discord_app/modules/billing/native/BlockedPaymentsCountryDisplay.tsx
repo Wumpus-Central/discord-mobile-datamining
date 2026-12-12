@@ -1,14 +1,14 @@
-// === Module 10282: BlockedPaymentsCountryDisplay ===
+// === Module 10289: BlockedPaymentsCountryDisplay ===
 
-// Module 10282 (BlockedPaymentsCountryDisplay)
+// Module 10289 (BlockedPaymentsCountryDisplay)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import _modDef10283 from "module_10283" /* 10283 */;
-import _modDef10284 from "module_10284" /* 10284 */;
+import _modDef10290 from "module_10290" /* 10290 */;
+import _modDef10291 from "module_10291" /* 10291 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { alignItems: "center" }, header: { fontSize: 20, fontWeight: "700", color: nativeDefault.colors.TEXT_SUBTLE, marginBottom: 16 }, image: { marginTop: 38 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -39,9 +39,9 @@ export default function BlockedPaymentsCountryDisplay() {
   const obj6 = { style: tmp.image, source: null };
   const tmp8 = FastImageDefault;
   if (obj7.isThemeDark(tmp4)) {
-    let tmp2Result = _modDef10283;
+    let tmp2Result = _modDef10290;
   } else {
-    tmp2Result = _modDef10284;
+    tmp2Result = _modDef10291;
   }
   obj6.source = tmp2Result;
   items[2] = hasOwnProperty(tmp8, obj6);

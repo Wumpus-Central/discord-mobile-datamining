@@ -1,9 +1,9 @@
-// === Module 20108: useCameraEncodeError ===
+// === Module 20155: useCameraEncodeError ===
 
-// Module 20108 (useCameraEncodeError)
+// Module 20155 (useCameraEncodeError)
 import AVError from "AVError" /* 5648 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AVErrorStore from "AVErrorStore" /* 14264 */;
+import AVErrorStore from "AVErrorStore" /* 14281 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 6734: StaticRouteRendering ===
+// === Module 6735: StaticRouteRendering ===
 
-// Module 6734 (StaticRouteRendering)
+// Module 6735 (StaticRouteRendering)
 import util from "util" /* 1113 */;
 import size from "module_2" /* 2 */;
 

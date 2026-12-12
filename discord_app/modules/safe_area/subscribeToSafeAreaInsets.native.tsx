@@ -1,6 +1,6 @@
-// === Module 11703: subscribeToSafeAreaInsets ===
+// === Module 11716: subscribeToSafeAreaInsets ===
 
-// Module 11703 (subscribeToSafeAreaInsets)
+// Module 11716 (subscribeToSafeAreaInsets)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import SafeAreaStoreDefault from "SafeAreaStore" /* 1635 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// === Module 9834: BrandSafetyContext ===
+// === Module 9841: BrandSafetyContext ===
 
-// Module 9834 (BrandSafetyContext)
+// Module 9841 (BrandSafetyContext)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9733 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9739 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

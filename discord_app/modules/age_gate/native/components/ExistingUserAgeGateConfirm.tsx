@@ -1,6 +1,6 @@
-// === Module 20268: ExistingUserAgeGateConfirm ===
+// === Module 20315: ExistingUserAgeGateConfirm ===
 
-// Module 20268 (ExistingUserAgeGateConfirm)
+// Module 20315 (ExistingUserAgeGateConfirm)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -11,7 +11,7 @@ const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_10 = createStyles.createStyles({ container: { padding: 16, flex: 1, alignItems: "center", justifyContent: "center" }, header: { textAlign: "center", marginBottom: 8 }, body: { textAlign: "center", lineHeight: 20, marginBottom: 16 }, buttonWrapper: { width: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_gate/native/components/ExistingUserAgeGateConfirm.tsx");
@@ -72,5 +72,5 @@ export default function ExistingUserAgeGateConfirm(age) {
   obj7.children = closure_8(onConfirm(5776).Button, obj8);
   items[2] = closure_8(View, obj7);
   obj2.children = items;
-  return closure_9(onConfirm(7624).SafeAreaPaddingView, obj2);
+  return closure_9(onConfirm(7625).SafeAreaPaddingView, obj2);
 };

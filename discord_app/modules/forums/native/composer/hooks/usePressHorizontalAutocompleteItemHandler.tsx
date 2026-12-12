@@ -1,7 +1,7 @@
-// === Module 11070: usePressHorizontalAutocompleteItemHandler ===
+// === Module 11083: usePressHorizontalAutocompleteItemHandler ===
 
-// Module 11070 (usePressHorizontalAutocompleteItemHandler)
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11071 */;
+// Module 11083 (usePressHorizontalAutocompleteItemHandler)
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11084 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

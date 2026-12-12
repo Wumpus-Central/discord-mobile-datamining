@@ -1,27 +1,27 @@
-// === Module 20086: VoicePanelHeaderSpeaker ===
+// === Module 20133: VoicePanelHeaderSpeaker ===
 
-// Module 20086 (VoicePanelHeaderSpeaker)
+// Module 20133 (VoicePanelHeaderSpeaker)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
-import NativeViewDefault from "NativeView" /* 6710 */;
-import showAudioOutputSelector from "showAudioOutputSelector" /* 9307 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 14659 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20036 */;
-import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20089 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
+import showAudioOutputSelector from "showAudioOutputSelector" /* 9312 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 14676 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20083 */;
+import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20136 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
-import AudioRouteStore from "AudioRouteStore" /* 5469 */;
-import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20088 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SessionsStore from "SessionsStore" /* 5446 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import AudioRouteStore from "AudioRouteStore" /* 5467 */;
+import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20135 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SessionsStore from "SessionsStore" /* 5444 */;
 
 require = fn;
 let closure_3 = ["ref"];
 const NativeModules = fn(17).NativeModules;
-const setVoiceUpsellDismissed = fn(20087).setVoiceUpsellDismissed;
+const setVoiceUpsellDismissed = fn(20134).setVoiceUpsellDismissed;
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, Fragment: closure_15, jsxs: closure_16 } = jsxProd);

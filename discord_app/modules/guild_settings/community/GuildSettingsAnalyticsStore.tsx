@@ -1,9 +1,9 @@
-// === Module 20788: GuildSettingsAnalyticsStore ===
+// === Module 20833: GuildSettingsAnalyticsStore ===
 
-// Module 20788 (GuildSettingsAnalyticsStore)
+// Module 20833 (GuildSettingsAnalyticsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef20789 from "module_20789" /* 20789 */;
+import _modDef20834 from "module_20834" /* 20834 */;
 
 function handleFetchSuccess(arg0) {
   ({ guildId, stats } = arg0);
@@ -15,7 +15,7 @@ function handleFetchSuccess(arg0) {
   if (null != first) {
     const item = first.forEach((item) => {
       if (null != first[item]) {
-        const tmp8 = _modDef20789(item);
+        const tmp8 = _modDef20834(item);
         let tmp2 = null != dependencyMap;
         if (tmp2) {
           tmp2 = 0 !== dependencyMap[item];

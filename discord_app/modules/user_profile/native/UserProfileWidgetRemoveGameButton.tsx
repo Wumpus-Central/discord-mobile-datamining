@@ -1,18 +1,18 @@
-// === Module 14996: UserProfileWidgetRemoveGameButton ===
+// === Module 15015: UserProfileWidgetRemoveGameButton ===
 
-// Module 14996 (UserProfileWidgetRemoveGameButton)
+// Module 15015 (UserProfileWidgetRemoveGameButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import TrashIcon from "TrashIcon" /* 5978 */;
-import IconButton from "IconButton" /* 8100 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8900 */;
-import WidgetUtils from "WidgetUtils" /* 14979 */;
+import IconButton from "IconButton" /* 8105 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8905 */;
+import WidgetUtils from "WidgetUtils" /* 14998 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-let closure_4 = fn(8785).TrackUserProfileEditActions;
+let closure_4 = fn(8790).TrackUserProfileEditActions;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetRemoveGameButton.tsx");

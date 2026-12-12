@@ -1,9 +1,9 @@
-// === Module 7881: ConjureHostApproval ===
+// === Module 7886: ConjureHostApproval ===
 
-// Module 7881 (ConjureHostApproval)
+// Module 7886 (ConjureHostApproval)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ const hostAccessStore = new HostAccessStore(DispatcherDefault, {
     if (value == null) {
       value = closure_4;
     }
-    const f94131 = (id) => id.id;
+    const f94395 = (id) => id.id;
     const tmp = value.length === asks.length && value.every((item, index) => o(item) === o(allowedHosts[index]));
     let flag = !tmp;
     if (!tmp) {

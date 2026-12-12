@@ -1,17 +1,17 @@
-// === Module 18069: CollectiblesShopOrbsPage ===
+// === Module 18107: CollectiblesShopOrbsPage ===
 
-// Module 18069 (CollectiblesShopOrbsPage)
+// Module 18107 (CollectiblesShopOrbsPage)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8727 */;
-import ShopBlockItemDefault from "ShopBlockItem" /* 18039 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8732 */;
+import ShopBlockItemDefault from "ShopBlockItem" /* 18077 */;
 import noop from "module_19" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8346 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8351 */;
 
 require = fn;
 const View = fn(17).View;
 let closure_6 = fn(1073).CollectiblesMobileShopScreen;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ container: { display: "flex", flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesShopOrbsPage.tsx");

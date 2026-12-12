@@ -1,13 +1,13 @@
-// === Module 16938: useFamilyCenterActivities ===
+// === Module 16967: useFamilyCenterActivities ===
 
-// Module 16938 (useFamilyCenterActivities)
+// Module 16967 (useFamilyCenterActivities)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const TeenActionDisplayType = fn(8342).TeenActionDisplayType;
+const TeenActionDisplayType = fn(8347).TeenActionDisplayType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/parent_tools/hooks/useFamilyCenterActivities.tsx");
 
@@ -36,7 +36,7 @@ export function useFormattedTotalForDisplayType(displayType) {
     num = 0;
   }
   if (displayType === TeenActionDisplayType.TOTAL_VOICE_MINUTES) {
-    return tmp(8405).formatTotalTime(num);
+    return tmp(8410).formatTotalTime(num);
   } else if (displayType === TeenActionDisplayType.PURCHASES) {
     const totalSpendAmount = FamilyCenterStore.getTotalSpendAmount();
     const totalSpendCurrency = FamilyCenterStore.getTotalSpendCurrency();

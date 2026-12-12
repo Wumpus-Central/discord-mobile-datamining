@@ -1,6 +1,6 @@
-// === Module 8349: CollectiblesBundledProductRecord ===
+// === Module 8354: CollectiblesBundledProductRecord ===
 
-// Module 8349 (CollectiblesBundledProductRecord)
+// Module 8354 (CollectiblesBundledProductRecord)
 import size from "module_2" /* 2 */;
 
 const prototype = function CollectiblesBundledProductRecord(arg0) {

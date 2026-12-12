@@ -1,24 +1,24 @@
-// === Module 17453: SyncThemeSetting ===
+// === Module 17491: SyncThemeSetting ===
 
-// Module 17453 (SyncThemeSetting)
+// Module 17491 (SyncThemeSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5630 */;
-import actions_AnalyticsTrackingActionCreators from "actions/AnalyticsTrackingActionCreators" /* 17454 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5266 */;
+import actions_AnalyticsTrackingActionCreators from "actions/AnalyticsTrackingActionCreators" /* 17492 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const SettingBuilders = fn(11869);
+const SettingBuilders = fn(11882);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t["3340dY"]);
   },
-  parent: fn(8480).MobileUserSettings.APPEARANCE,
+  parent: fn(8485).MobileUserSettings.APPEARANCE,
   useIsDisabled: function useSyncThemeDisabled() {
     items = [ThemeStore];
     return initialize.useStateFromStores(items, () => sameAsDeviceThemeEnabled.isSameAsDeviceThemeEnabled());

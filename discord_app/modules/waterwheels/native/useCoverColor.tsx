@@ -1,6 +1,6 @@
-// === Module 18566: useCoverColor ===
+// === Module 18606: useCoverColor ===
 
-// Module 18566 (useCoverColor)
+// Module 18606 (useCoverColor)
 import _modDef671 from "module_671" /* 671 */;
 import privDefault from "priv" /* 1457 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -58,7 +58,7 @@ function fetchCoverColor(arg0, uri) {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ function fetchCoverColor(arg0, uri) {
     return obj2.pending;
   }
 }
-const sum = fn(5249).WCAGContrastRatios.Text + 0.3;
+const sum = fn(5251).WCAGContrastRatios.Text + 0.3;
 let closure_7 = new privDefault({ max: 256 });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/waterwheels/native/useCoverColor.tsx");
@@ -182,7 +182,7 @@ export default function useCoverColor(gameId, sizedImageAssetURL) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -218,7 +218,7 @@ export default function useCoverColor(gameId, sizedImageAssetURL) {
               v1(obj);
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c3 = tmp;

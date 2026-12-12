@@ -1,9 +1,9 @@
-// === Module 19063: conjureProjectNameError ===
+// === Module 19105: conjureProjectNameError ===
 
-// Module 19063 (conjureProjectNameError)
+// Module 19105 (conjureProjectNameError)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureProjectNameError.tsx");

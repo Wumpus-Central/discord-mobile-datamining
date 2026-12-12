@@ -1,6 +1,6 @@
-// === Module 9733: SidebarVisibilityMethodStore ===
+// === Module 9739: SidebarVisibilityMethodStore ===
 
-// Module 9733 (SidebarVisibilityMethodStore)
+// Module 9739 (SidebarVisibilityMethodStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

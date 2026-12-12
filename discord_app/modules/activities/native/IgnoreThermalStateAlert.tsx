@@ -1,14 +1,14 @@
-// === Module 9962: IgnoreThermalStateAlert ===
+// === Module 9969: IgnoreThermalStateAlert ===
 
-// Module 9962 (IgnoreThermalStateAlert)
+// Module 9969 (IgnoreThermalStateAlert)
 import common_AlertDefault from "common/Alert" /* 5794 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9963 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9970 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_5 = createStyles.createStyles({ text: { marginTop: 16, lineHeight: 20, textAlign: "center" }, header: { textAlign: "center" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/activities/native/IgnoreThermalStateAlert.tsx");

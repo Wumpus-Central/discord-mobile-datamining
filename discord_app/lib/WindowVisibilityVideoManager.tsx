@@ -7,7 +7,7 @@ import DurationsDefault from "Durations" /* 1088 */;
 import ExternalPipDefault from "ExternalPip" /* 5559 */;
 import WindowVisibilityUtilsDefault from "WindowVisibilityUtils" /* 5562 */;
 import DesktopGamePerfExperiment from "DesktopGamePerfExperiment" /* 5563 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5477 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5475 */;
 
 require = fn;
 const WindowVisibilityEvent = { WindowVisibilityChanged: "window-visibility-changed", IncomingVideoEnabledChanged: "incoming-video-enabled-changed" };

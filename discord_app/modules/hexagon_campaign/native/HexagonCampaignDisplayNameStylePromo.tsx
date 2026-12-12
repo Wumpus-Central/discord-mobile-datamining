@@ -1,11 +1,11 @@
-// === Module 16675: HexagonCampaignDisplayNameStylePromo ===
+// === Module 16704: HexagonCampaignDisplayNameStylePromo ===
 
-// Module 16675 (HexagonCampaignDisplayNameStylePromo)
+// Module 16704 (HexagonCampaignDisplayNameStylePromo)
 import nativeDefault from "native" /* 575 */;
 import _modDef4765 from "module_4765" /* 4765 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16677 */;
-import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16679 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16706 */;
+import openHexagonCampaignLearnMore from "openHexagonCampaignLearnMore" /* 16708 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { promo: { height: 32, justifyContent: "center", paddingBottom: 2, paddingLeft: nativeDefault.space.PX_12, paddingRight: nativeDefault.space.PX_8 }, link: { textDecorationLine: "underline" } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);

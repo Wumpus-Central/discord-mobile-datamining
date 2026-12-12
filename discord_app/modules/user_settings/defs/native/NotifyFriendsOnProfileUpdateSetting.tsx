@@ -1,12 +1,12 @@
-// === Module 18149: NotifyFriendsOnProfileUpdateSetting ===
+// === Module 18187: NotifyFriendsOnProfileUpdateSetting ===
 
-// Module 18149 (NotifyFriendsOnProfileUpdateSetting)
+// Module 18187 (NotifyFriendsOnProfileUpdateSetting)
 import util from "util" /* 1113 */;
 import _modDef3151 from "module_3151" /* 3151 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 18150 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import NotifyFriendsOnProfileUpdateUtils from "NotifyFriendsOnProfileUpdateUtils" /* 18188 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const toggle = SettingBuilders.createToggle({

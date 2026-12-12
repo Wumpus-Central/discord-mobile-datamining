@@ -1,45 +1,56 @@
-// === Module 16954: SpendingLimitDisplay ===
+// === Module 16983: SpendingLimitDisplay ===
 
-// Module 16954 (SpendingLimitDisplay)
+// Module 16983 (SpendingLimitDisplay)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import PriceUtils from "PriceUtils" /* 6030 */;
 import utils_PriceUtils from "utils/PriceUtils" /* 6031 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16858 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16887 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 
 require = fn;
-function getSpendingLimitDisplayState(amount, arg1) {
-  if (null == amount) {
+function getSpendingLimitDisplayState(currency, arg1) {
+  if (null == currency) {
     return { kind: "off" };
-  } else if (0 === amount.amount) {
-    return { kind: "blocked" };
   } else {
-    const currency = amount.currency;
-    const obj6 = PriceUtils;
-    const formatRateResult = obj6.formatRate(PriceUtils.formatPrice(amount.amount, currency), SubscriptionIntervalTypes.MONTH, 1);
-    if (arg1 >= amount.amount) {
-      const obj2 = { kind: "spent", monthlyText: formatRateResult };
-      return obj2;
-    } else {
-      let num = utils_PriceUtils.CurrencyExponents[amount.currency];
-      if (num == null) {
-        num = 2;
-      }
-      const diff = amount.amount - arg1;
-      if (diff <= 10 * 10 ** num) {
-        const obj3 = { kind: "close-to-limit", monthlyText: formatRateResult, remainingText: null };
-        const intl = util.intl;
-        const obj4 = { amount: PriceUtils.formatPrice(diff, currency) };
-        obj3.remainingText = intl.formatToPlainString(_modDef2881["+Q+bU1"], obj4);
-        let obj = obj3;
-        const tmp5Result = PriceUtils;
-      } else {
-        obj = { kind: "on", monthlyText: formatRateResult };
-      }
-      return obj;
+    currency = currency.currency;
+    let num = utils_PriceUtils.CurrencyExponents[currency.currency];
+    if (num == null) {
+      num = 2;
     }
+    const amount = currency.amount;
+    const tmp7Result = PriceUtils;
+    let obj;
+    if (amount % 10 ** num === 0) {
+      obj = { maximumFractionDigits: 0 };
+    }
+    const formatRateResult = tmp7Result.formatRate(PriceUtils.formatPrice(amount, currency, obj), SubscriptionIntervalTypes.MONTH, 1);
+    if (0 === currency.amount) {
+      const obj2 = { kind: "blocked", monthlyText: formatRateResult };
+      return obj2;
+    } else if (arg1 >= currency.amount) {
+      const obj3 = { kind: "spent", monthlyText: formatRateResult };
+      return obj3;
+    } else {
+      const diff = currency.amount - arg1;
+      if (diff <= 10 * 10 ** tmp2) {
+        const obj4 = { kind: "close-to-limit", monthlyText: formatRateResult, remainingText: null };
+        const intl = util.intl;
+        let obj5;
+        if (diff % 10 ** tmp2 === 0) {
+          obj5 = { maximumFractionDigits: 0 };
+        }
+        const obj6 = { amount: PriceUtils.formatPrice(diff, currency, obj5) };
+        obj4.remainingText = intl.formatToPlainString(_modDef2881["+Q+bU1"], obj6);
+        let obj7 = obj4;
+        const tmp7Result4 = PriceUtils;
+      } else {
+        obj7 = { kind: "on", monthlyText: formatRateResult };
+      }
+      return obj7;
+    }
+    const tmp7Result3 = PriceUtils;
   }
 }
 const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;

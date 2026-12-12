@@ -1,12 +1,12 @@
-// === Module 11793: useAttachPinotMemberCoachmark ===
+// === Module 11806: useAttachPinotMemberCoachmark ===
 
-// Module 11793 (useAttachPinotMemberCoachmark)
+// Module 11806 (useAttachPinotMemberCoachmark)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3667 from "module_3667" /* 3667 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ExperimentalWebIcon from "ExperimentalWebIcon" /* 11794 */;
-import PinotAnalytics from "PinotAnalytics" /* 11796 */;
+import ExperimentalWebIcon from "ExperimentalWebIcon" /* 11807 */;
+import PinotAnalytics from "PinotAnalytics" /* 11809 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,7 +17,7 @@ function renderWebIcon() {
 }
 const Constants = fn(1071);
 ({ HelpdeskArticles: closure_4, UserSettingsSections: hasOwnProperty } = Constants);
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
 const size = fn(2);

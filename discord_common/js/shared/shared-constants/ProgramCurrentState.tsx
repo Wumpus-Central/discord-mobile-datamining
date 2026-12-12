@@ -1,6 +1,6 @@
-// === Module 15688: ProgramCurrentState ===
+// === Module 15715: ProgramCurrentState ===
 
-// Module 15688 (ProgramCurrentState)
+// Module 15715 (ProgramCurrentState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProgramCurrentState.tsx");

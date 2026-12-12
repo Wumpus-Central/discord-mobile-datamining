@@ -1,6 +1,6 @@
-// === Module 8503: LottieNodeNativeComponent ===
+// === Module 8508: LottieNodeNativeComponent ===
 
-// Module 8503 (LottieNodeNativeComponent)
+// Module 8508 (LottieNodeNativeComponent)
 import renderElement from "renderElement" /* 114 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import module_65 from "module_65" /* 65 */;

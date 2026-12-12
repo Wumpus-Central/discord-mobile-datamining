@@ -16,16 +16,17 @@ export function useTrialOffer(React3) {
   _require = React3;
   items = [UserOfferStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => UserOfferStore.getUserTrialOffer(closure_0));
-  let flag;
+  let hasExpired;
   if (stateFromStores != null) {
-    flag = stateFromStores.hasExpired;
+    hasExpired = stateFromStores.hasExpired;
   }
-  if (flag == null) {
-    flag = false;
+  let tmp5 = null;
+  if (true === hasExpired) {
+    tmp5 = React3;
   }
-  const tmp4 = first(noop.useState(flag), 2);
-  first = tmp4[0];
-  noop = tmp4[1];
+  const tmp6 = _slicedToArray(noop.useState(tmp5), 2);
+  _slicedToArray = tmp6[1];
+  noop = tmp7;
   const obj = require("initialize");
   const obj3 = noop;
   const items1 = [UserStore];
@@ -34,7 +35,7 @@ export function useTrialOffer(React3) {
   if (stateFromStores1) {
     result = UserOfferStore.canFractionalPremiumUserUseOffer();
   }
-  const items2 = [first, stateFromStores];
+  const items2 = [null != React3 && tmp6[0] === React3, stateFromStores];
   const effect = obj3.useEffect(() => {
     if (null != stateFromStores) {
       if (stateFromStores.hasAcknowledged) {
@@ -48,9 +49,9 @@ export function useTrialOffer(React3) {
             num = time - Date.now();
           }
           timeout.start(num, () => {
-            if (!closure_2_2) {
+            if (!closure_2_3) {
               if (closure_2_1.hasExpired) {
-                closure_2_3(true);
+                closure_2_2(tmp.trialId);
               }
             }
             if (null != closure_2_1) {
@@ -63,9 +64,9 @@ export function useTrialOffer(React3) {
               }
               if (closure_1_0 != null) {
                 closure_1_0.start(num, () => {
-                  if (!closure_2_2) {
+                  if (!closure_2_3) {
                     if (closure_2_1.hasExpired) {
-                      closure_2_3(true);
+                      closure_2_2(tmp.trialId);
                     }
                   }
                   if (null != closure_2_1) {
@@ -78,9 +79,9 @@ export function useTrialOffer(React3) {
                     }
                     if (closure_1_0 != null) {
                       closure_1_0.start(num, () => {
-                        if (!closure_2_2) {
+                        if (!closure_2_3) {
                           if (closure_2_1.hasExpired) {
-                            closure_2_3(true);
+                            closure_2_2(tmp.trialId);
                           }
                         }
                         if (null != closure_2_1) {
@@ -92,7 +93,7 @@ export function useTrialOffer(React3) {
                             num = time - Date.now();
                           }
                           if (closure_1_0 != null) {
-                            closure_1_0.start(num, /* F140655 */ function() { ... });
+                            closure_1_0.start(num, /* F141028 */ function() { ... });
                           }
                         }
                       });
@@ -107,12 +108,12 @@ export function useTrialOffer(React3) {
       }
     }
   }, items2);
-  let tmp9 = null;
-  if (!first) {
-    tmp9 = null;
+  let tmp11 = null;
+  if (!(null != React3 && tmp6[0] === React3)) {
+    tmp11 = null;
     if (result) {
-      tmp9 = stateFromStores;
+      tmp11 = stateFromStores;
     }
   }
-  return tmp9;
+  return tmp11;
 }

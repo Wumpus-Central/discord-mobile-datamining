@@ -1,16 +1,16 @@
-// === Module 13873: useChannelMoveAction ===
+// === Module 13889: useChannelMoveAction ===
 
-// Module 13873 (useChannelMoveAction)
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13875 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 13877 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7612 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+// Module 13889 (useChannelMoveAction)
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13891 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 13893 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
-import getChannelListRecord from "getChannelListRecord" /* 13874 */;
+import getChannelListRecord from "getChannelListRecord" /* 13890 */;
 
 const require = globalThis.__r;
 
@@ -58,19 +58,14 @@ export default function useChannelMoveAction(getGuildId) {
   const tmpResult = require("initialize");
   const categoryKey = require("ChannelSortingUtils").getCategoryKey(listChannel.parent_id, categories);
   closure_129_5 = categoryKey;
-  if (listChannel.isCategory()) {
-    let _categories = categories._categories;
-    let found = _categories.filter((channel) => channel.channel.id !== NULL_STRING_CHANNEL_ID);
-  } else {
-    found = tmp(13877).getSectionSiblings(listChannel, categories);
-    const tmpResult5 = tmp(13877);
-  }
+  const tmpResult4 = require("ChannelSortingUtils");
+  const reorderSiblings = require("ChannelSortingUtils").getReorderSiblings(listChannel, categories);
   let id1 = null;
-  if (found.length > 1) {
-    const obj3 = { first: found[0], last: found[found.length - 1] };
+  if (reorderSiblings.length > 1) {
+    const obj3 = { first: reorderSiblings[0], last: reorderSiblings[reorderSiblings.length - 1] };
     id1 = obj3;
   }
-  const tmpResult4 = require("ChannelSortingUtils");
+  const tmpResult5 = require("ChannelSortingUtils");
   const items3 = [GuildCategoryStore, GuildStore, PermissionStore, UserStore, RelationshipStore];
   const items4 = [categories, isCategoryResult, categoryKey, isFavoritesGuildIdResult, guild];
   const stateFromStores1 = require("initialize").useStateFromStores(items3, () => {

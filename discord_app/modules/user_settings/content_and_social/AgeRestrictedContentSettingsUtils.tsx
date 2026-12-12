@@ -1,11 +1,11 @@
-// === Module 7730: AgeRestrictedContentSettingsUtils ===
+// === Module 7731: AgeRestrictedContentSettingsUtils ===
 
-// Module 7730 (AgeRestrictedContentSettingsUtils)
-import UserSettings from "UserSettings" /* 5066 */;
+// Module 7731 (AgeRestrictedContentSettingsUtils)
+import UserSettings from "UserSettings" /* 5068 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
 import AgeGatedFeature from "AgeGatedFeature" /* 5900 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
-import useNSFWAllowed from "useNSFWAllowed" /* 7731 */;
+import useNSFWAllowed from "useNSFWAllowed" /* 7732 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;

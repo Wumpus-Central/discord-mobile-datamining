@@ -1,6 +1,6 @@
-// === Module 19445: conjureHomeInspirationEntries ===
+// === Module 19489: conjureHomeInspirationEntries ===
 
-// Module 19445 (conjureHomeInspirationEntries)
+// Module 19489 (conjureHomeInspirationEntries)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;
@@ -28,6 +28,7 @@ export function conjureHomeCategoryLabel(category) {
     return intl.string(_modDef4381.KBHZfO);
   }
 }
+export const CONJURE_FEATURED_PROJECT_COUNT = 6;
 export function conjureHomeInspirationEntries() {
   const obj = { id: "server-calendar", category: "apps", shortPrompt: null, fullPrompt: null, name: null, authorAvatarSeed: "1" };
   const intl = util.intl;
@@ -36,7 +37,7 @@ export function conjureHomeInspirationEntries() {
   obj.fullPrompt = intl2.string(_modDef4381.vo1ZBs);
   const intl3 = util.intl;
   obj.name = intl3.string(_modDef4381.Zx7B6B);
-  items = [obj, , , , , , ];
+  items = [obj, , , , , , , , , , ];
   const obj2 = { id: "cowboy-chat-bot", category: "chat_bot", shortPrompt: null, fullPrompt: null, name: null, authorAvatarSeed: "2" };
   const intl4 = util.intl;
   obj2.shortPrompt = intl4.string(_modDef4381.i0y7Ld);
@@ -77,13 +78,45 @@ export function conjureHomeInspirationEntries() {
   const intl18 = util.intl;
   obj6.name = intl18.string(_modDef4381["7KvZ91"]);
   items[5] = obj6;
-  const obj7 = { id: "kd-tracker", category: "overlay_widget", shortPrompt: null, fullPrompt: null, name: null, authorAvatarSeed: "7" };
+  const obj7 = { id: "squad-finder", category: "apps", shortPrompt: null, fullPrompt: null, name: null, authorAvatarSeed: "1" };
   const intl19 = util.intl;
-  obj7.shortPrompt = intl19.string(_modDef4381.tqEROk);
+  obj7.shortPrompt = intl19.string(_modDef4381["Y/453A"]);
   const intl20 = util.intl;
-  obj7.fullPrompt = intl20.string(_modDef4381.yym7Yj);
+  obj7.fullPrompt = intl20.string(_modDef4381.nHQ0Ve);
   const intl21 = util.intl;
-  obj7.name = intl21.string(_modDef4381.vRpB6m);
+  obj7.name = intl21.string(_modDef4381["L+nlQC"]);
   items[6] = obj7;
+  const obj8 = { id: "quote-bot", category: "chat_bot", shortPrompt: null, fullPrompt: null, name: null, authorAvatarSeed: "2" };
+  const intl22 = util.intl;
+  obj8.shortPrompt = intl22.string(_modDef4381["7Bmvti"]);
+  const intl23 = util.intl;
+  obj8.fullPrompt = intl23.string(_modDef4381.gVkSzs);
+  const intl24 = util.intl;
+  obj8.name = intl24.string(_modDef4381["62+EII"]);
+  items[7] = obj8;
+  const obj9 = { id: "link-guard", category: "automod", shortPrompt: null, fullPrompt: null, name: null, authorAvatarSeed: "3" };
+  const intl25 = util.intl;
+  obj9.shortPrompt = intl25.string(_modDef4381.Nj8nah);
+  const intl26 = util.intl;
+  obj9.fullPrompt = intl26.string(_modDef4381.vMA5Ft);
+  const intl27 = util.intl;
+  obj9.name = intl27.string(_modDef4381["M+358g"]);
+  items[8] = obj9;
+  const obj10 = { id: "game-shelf", category: "profile_widget", shortPrompt: null, fullPrompt: null, name: null, authorAvatarSeed: "4" };
+  const intl28 = util.intl;
+  obj10.shortPrompt = intl28.string(_modDef4381.a7XuBF);
+  const intl29 = util.intl;
+  obj10.fullPrompt = intl29.string(_modDef4381.XjxQh4);
+  const intl30 = util.intl;
+  obj10.name = intl30.string(_modDef4381["9hOKkm"]);
+  items[9] = obj10;
+  const obj11 = { id: "kd-tracker", category: "overlay_widget", shortPrompt: null, fullPrompt: null, name: null, authorAvatarSeed: "7" };
+  const intl31 = util.intl;
+  obj11.shortPrompt = intl31.string(_modDef4381.tqEROk);
+  const intl32 = util.intl;
+  obj11.fullPrompt = intl32.string(_modDef4381.yym7Yj);
+  const intl33 = util.intl;
+  obj11.name = intl33.string(_modDef4381.vRpB6m);
+  items[10] = obj11;
   return items;
 }

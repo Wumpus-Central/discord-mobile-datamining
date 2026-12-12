@@ -1,9 +1,9 @@
-// === Module 11247: SendMessageOptionsStore ===
+// === Module 11260: SendMessageOptionsStore ===
 
-// Module 11247 (SendMessageOptionsStore)
+// Module 11260 (SendMessageOptionsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageConstants from "MessageConstants" /* 5247 */;
+import MessageConstants from "MessageConstants" /* 5249 */;
 import size from "module_2" /* 2 */;
 
 const MessageSendLocation = MessageConstants.MessageSendLocation;

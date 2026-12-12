@@ -1,7 +1,7 @@
-// === Module 15796: parseProviderRouteHeadlessSessionId ===
+// === Module 15823: parseProviderRouteHeadlessSessionId ===
 
-// Module 15796 (parseProviderRouteHeadlessSessionId)
-import PlatformsDefault from "Platforms" /* 7477 */;
+// Module 15823 (parseProviderRouteHeadlessSessionId)
+import PlatformsDefault from "Platforms" /* 7478 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 let c3 = "h:";

@@ -1,11 +1,11 @@
-// === Module 17624: WebBrowserSetting ===
+// === Module 17662: WebBrowserSetting ===
 
-// Module 17624 (WebBrowserSetting)
+// Module 17662 (WebBrowserSetting)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 9220 */;
-import SelectWebBrowserSetting from "SelectWebBrowserSetting" /* 17625 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9225 */;
+import SelectWebBrowserSetting from "SelectWebBrowserSetting" /* 17663 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

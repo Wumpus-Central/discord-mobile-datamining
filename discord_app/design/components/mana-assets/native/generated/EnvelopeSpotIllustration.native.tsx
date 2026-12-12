@@ -1,19 +1,19 @@
-// === Module 12602: EnvelopeSpotIllustration ===
+// === Module 12617: EnvelopeSpotIllustration ===
 
-// Module 12602 (EnvelopeSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6956 */;
-import _modDef12603 from "module_12603" /* 12603 */;
-import _modDef12604 from "module_12604" /* 12604 */;
-import _modDef12605 from "module_12605" /* 12605 */;
+// Module 12617 (EnvelopeSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6957 */;
+import _modDef12618 from "module_12618" /* 12618 */;
+import _modDef12619 from "module_12619" /* 12619 */;
+import _modDef12620 from "module_12620" /* 12620 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef12603 }, 3: null };
-let obj2 = { uri: _modDef12603 };
-obj[2] = { uri: _modDef12604 };
-const obj3 = { uri: _modDef12604 };
-obj[3] = { uri: _modDef12605 };
+let obj = { 1: null, 2: { uri: _modDef12618 }, 3: null };
+let obj2 = { uri: _modDef12618 };
+obj[2] = { uri: _modDef12619 };
+const obj3 = { uri: _modDef12619 };
+obj[3] = { uri: _modDef12620 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/EnvelopeSpotIllustration.native.tsx");
 

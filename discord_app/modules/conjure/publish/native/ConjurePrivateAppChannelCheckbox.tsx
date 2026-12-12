@@ -1,19 +1,19 @@
-// === Module 19069: ConjurePrivateAppChannelCheckbox ===
+// === Module 19111: ConjurePrivateAppChannelCheckbox ===
 
-// Module 19069 (ConjurePrivateAppChannelCheckbox)
+// Module 19111 (ConjurePrivateAppChannelCheckbox)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5303 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import Pressables from "Pressables" /* 6865 */;
-import FormCheckbox from "FormCheckbox" /* 6875 */;
+import Pressables from "Pressables" /* 6866 */;
+import FormCheckbox from "FormCheckbox" /* 6876 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { checkbox: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

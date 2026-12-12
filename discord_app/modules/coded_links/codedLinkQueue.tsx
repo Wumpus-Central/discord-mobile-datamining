@@ -1,7 +1,7 @@
-// === Module 13048: codedLinkQueue ===
+// === Module 13063: codedLinkQueue ===
 
-// Module 13048 (codedLinkQueue)
-import _isNativeReflectConstruct from "module_13049" /* 13049 */;
+// Module 13063 (codedLinkQueue)
+import _isNativeReflectConstruct from "module_13064" /* 13064 */;
 import Logger from "Logger" /* 3 */;
 
 class RemovableQueue {

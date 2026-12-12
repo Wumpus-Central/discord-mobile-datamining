@@ -1,14 +1,14 @@
-// === Module 16529: DevToolsLazy ===
+// === Module 16558: DevToolsLazy ===
 
-// Module 16529 (DevToolsLazy)
+// Module 16558 (DevToolsLazy)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9838 */;
 import noop from "module_19" /* 19 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9737 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9736 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9743 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9742 */;
 
 require = fn;
-const NativeModules = fn(17).NativeModules;
 const jsx = fn(21).jsx;
 let items = [
   {
@@ -17,7 +17,7 @@ let items = [
     eventName: "keyCommandShowDevTools",
     discoverabilityTitle: "Open DevTools Panel",
     onKeyCommand() {
-      asyncRequireImpl(16530, dependencyMap.paths).then((navigateToDevTools) => {
+      asyncRequireImpl(16559, dependencyMap.paths).then((navigateToDevTools) => {
         navigateToDevTools.navigateToDevTools();
       });
       return true;
@@ -37,9 +37,9 @@ export default function DevToolsLazy() {
   const effect = noop.useEffect(() => {
     if (obj.isIOS()) {
       DeveloperExperimentStore.addChangeListener(() => {
-        NSUserDefaultsBridge = NSUserDefaultsBridge.NSUserDefaultsBridge;
-        if (NSUserDefaultsBridge != null) {
-          const result = NSUserDefaultsBridge.setIsDiscordDeveloper(stateFromStores);
+        const obj = NativeUserDefaultsModuleDefault;
+        if (obj != null) {
+          const result = obj.setIsDiscordDeveloper(stateFromStores);
         }
       });
     }
@@ -49,7 +49,7 @@ export default function DevToolsLazy() {
   const keyCommands = stateFromStores(5757).useKeyCommands(stateFromStores ? items : []);
   if (stateFromStores) {
     if (stateFromStores1) {
-      return jsx(tmp(18175).default, {});
+      return jsx(tmp(18213).default, {});
     }
   }
   return null;

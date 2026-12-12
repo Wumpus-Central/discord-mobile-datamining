@@ -2,8 +2,8 @@
 
 // Module 5875 (GuildProfileUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = ChannelRecord.createChannelRecordFromInvite;

@@ -1,7 +1,7 @@
-// === Module 7325: useIsWindowLarge ===
+// === Module 7326: useIsWindowLarge ===
 
-// Module 7325 (useIsWindowLarge)
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5421 */;
+// Module 7326 (useIsWindowLarge)
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5419 */;
 import size from "module_2" /* 2 */;
 
 const useWindowSizeClassifierDefault = useWindowSizeClassifier;

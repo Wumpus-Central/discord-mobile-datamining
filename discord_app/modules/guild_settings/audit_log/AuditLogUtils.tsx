@@ -1,6 +1,6 @@
-// === Module 20582: AuditLogUtils ===
+// === Module 20629: AuditLogUtils ===
 
-// Module 20582 (AuditLogUtils)
+// Module 20629 (AuditLogUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import IntegerDefault from "Integer" /* 14 */;
@@ -9,24 +9,24 @@ import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import _modDef4989 from "module_4989" /* 4989 */;
-import DateUtils from "DateUtils" /* 5063 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import TimeUtils from "TimeUtils" /* 5457 */;
+import DateUtils from "DateUtils" /* 5065 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10722 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20545 */;
-import GuildFeedItemTypes from "GuildFeedItemTypes" /* 20583 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10730 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20592 */;
+import GuildFeedItemTypes from "GuildFeedItemTypes" /* 20630 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7764 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7469 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 import StickersStore from "StickersStore" /* 6159 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20580 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20627 */;
 
 require = fn;
 function getPermissionChanges(oldValue, newValue) {
@@ -243,19 +243,19 @@ function transformAvailableForumTagChange(newValue) {
   }
   return newValue;
 }
-const AuditLogChange = fn(20581).AuditLogChange;
+const AuditLogChange = fn(20628).AuditLogChange;
 const Constants = fn(1071);
 const AuditLogActions = Constants.AuditLogActions;
 const AuditLogChangeKeys = Constants.AuditLogChangeKeys;
 const AuditLogTargetTypes = Constants.AuditLogTargetTypes;
 ({ MFALevels: closure_18, VerificationLevels: closure_19, UserNotificationSettings: closure_20, GuildExplicitContentFilterTypes: closure_21, ChannelTypes: closure_22, Permissions: closure_23, NOOP_NULL: closure_24, VideoQualityMode: closure_25, ApplicationCommandPermissionTypes: closure_26, AuditLogSubtargetTypes: closure_27, SystemChannelFlags: closure_28, AuditLogActionTypes: closure_29 } = Constants);
-const ChannelFlags = fn(5098).ChannelFlags;
-const AutomodTriggerType = fn(12541).AutomodTriggerType;
-const GuildOnboardingMode = fn(7469).GuildOnboardingMode;
-const GuildScheduledEventsConstants = fn(5097);
+const ChannelFlags = fn(5100).ChannelFlags;
+const AutomodTriggerType = fn(12556).AutomodTriggerType;
+const GuildOnboardingMode = fn(7470).GuildOnboardingMode;
+const GuildScheduledEventsConstants = fn(5099);
 ({ GuildScheduledEventEntityTypes: items, GuildScheduledEventStatus: closure_34, GuildScheduledEventPrivacyLevel: closure_35 } = GuildScheduledEventsConstants);
 let closure_36 = new LoggerDefault("AuditLogUtils");
-items = [fn(5457).TimeUnits.DAYS, fn(5457).TimeUnits.HOURS, fn(5457).TimeUnits.MINUTES, fn(5457).TimeUnits.SECONDS];
+items = [fn(5455).TimeUnits.DAYS, fn(5455).TimeUnits.HOURS, fn(5455).TimeUnits.MINUTES, fn(5455).TimeUnits.SECONDS];
 let closure_38 = { [AuditLogTargetTypes.CHANNEL]: { [AuditLogChangeKeys.ID]: true, [AuditLogChangeKeys.PERMISSION_OVERWRITES]: true }, [AuditLogTargetTypes.CHANNEL_OVERWRITE]: { [AuditLogChangeKeys.TYPE]: true, [AuditLogChangeKeys.ID]: true, [AuditLogChangeKeys.PERMISSION_OVERWRITES]: true }, [AuditLogTargetTypes.INVITE]: { [AuditLogChangeKeys.INVITER_ID]: true, [AuditLogChangeKeys.USES]: true }, [AuditLogTargetTypes.WEBHOOK]: { [AuditLogChangeKeys.TYPE]: true, [AuditLogChangeKeys.APPLICATION_ID]: true }, [AuditLogTargetTypes.INTEGRATION]: { [AuditLogChangeKeys.TYPE]: true, [AuditLogChangeKeys.NAME]: true }, [AuditLogTargetTypes.THREAD]: { [AuditLogChangeKeys.ID]: true, [AuditLogChangeKeys.TYPE]: true }, [AuditLogTargetTypes.STICKER]: { [AuditLogChangeKeys.ID]: true, [AuditLogChangeKeys.TYPE]: true, [AuditLogChangeKeys.ASSET]: true, [AuditLogChangeKeys.FORMAT_TYPE]: true, [AuditLogChangeKeys.AVAILABLE]: true, [AuditLogChangeKeys.GUILD_ID]: true }, [AuditLogTargetTypes.GUILD_HOME]: { [AuditLogChangeKeys.ENTITY_TYPE]: true }, [AuditLogTargetTypes.GUILD_ONBOARDING]: { [AuditLogChangeKeys.PROMPTS]: true }, [AuditLogTargetTypes.GUILD_SOUNDBOARD]: { [AuditLogChangeKeys.ID]: true, [AuditLogChangeKeys.SOUND_ID]: true } };
 class ACTION_FILTER_ITEMS {
   constructor() {
@@ -544,19 +544,19 @@ class ACTION_FILTER_ITEMS {
   }
 }
 let obj = {
-  [fn(5457).TimeUnits.SECONDS]: (seconds) => {
+  [fn(5455).TimeUnits.SECONDS]: (seconds) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.geSp4K, { seconds });
   },
-  [fn(5457).TimeUnits.MINUTES]: (minutes) => {
+  [fn(5455).TimeUnits.MINUTES]: (minutes) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.iXLF9W, { minutes });
   },
-  [fn(5457).TimeUnits.HOURS]: (hours) => {
+  [fn(5455).TimeUnits.HOURS]: (hours) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t.xCjYxK, { hours });
   },
-  [fn(5457).TimeUnits.DAYS]: (days) => {
+  [fn(5455).TimeUnits.DAYS]: (days) => {
     const intl = util.intl;
     return intl.formatToPlainString(util.t["k2UNz+"], { days });
   }
@@ -809,7 +809,7 @@ export function getChangeStrings(targetType) {
           __3TkD = __3TkD(1113).t.MWp6H7;
           obj20[AuditLogChangeKeys.TEMPORARY] = (newValue) => newValue.newValue ? __3TkD : _5kDYS3;
           const obj23 = {};
-          obj23[__3TkD(7997).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1113).t.XYZMbL;
+          obj23[__3TkD(8002).GuildInviteFlags.IS_GUEST_INVITE] = __3TkD(1113).t.XYZMbL;
           __3TkD = obj23;
           obj20[AuditLogChangeKeys.FLAGS] = (arg0) => __3TkD[arg0.newValue];
           obj20[AuditLogChangeKeys.ROLE_IDS] = () => __3TkD(1113).t.gb1Owj;
@@ -2655,8 +2655,8 @@ export function transformLogs(arr, arg1) {
             user = authStore.getUser(id);
           }
           if (tmp225) {
-            id = items(5297).getUserTag(user);
-            let obj4 = items(5297);
+            id = items(5299).getUserTag(user);
+            let obj4 = items(5299);
           }
           obj.subtarget = id;
           tmp225 = null != user && true;
@@ -2726,7 +2726,7 @@ export function transformLogs(arr, arg1) {
             const prop = found19.guild_scheduled_event_exceptions;
             found20 = prop.find((event_exception_id) => event_exception_id.event_exception_id === result3.options.event_exception_id);
           }
-          let obj5 = closure_0(5063);
+          let obj5 = closure_0(5065);
           const tmp245 = items(2175);
           let str5;
           if (found20 != null) {

@@ -1,11 +1,11 @@
-// === Module 12206: GameOrganizationInviteSendActionCreators ===
+// === Module 12222: GameOrganizationInviteSendActionCreators ===
 
-// Module 12206 (GameOrganizationInviteSendActionCreators)
+// Module 12222 (GameOrganizationInviteSendActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
 const Endpoints = fn(1071).Endpoints;
-const MessageSendLocation = fn(5247).MessageSendLocation;
+const MessageSendLocation = fn(5249).MessageSendLocation;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_organization_invites/GameOrganizationInviteSendActionCreators.tsx");
 
@@ -26,7 +26,7 @@ export default {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -120,7 +120,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -139,7 +139,7 @@ export default {
               closure_128_0 = undefined;
               dependencyMap = 1;
               c3 = 1;
-              const obj5 = { value: closure_1(8012).getOrEnsurePrivateChannel(closure_0), done: false };
+              const obj5 = { value: closure_1(8017).getOrEnsurePrivateChannel(closure_0), done: false };
               return obj5;
             }
           } else if (1 === tmp5) {
@@ -153,7 +153,7 @@ export default {
             } else {
               closure_128_0 = value;
               const obj8 = closure_1(6063);
-              const obj7 = { content: closure_1(12207)(closure_129_1), tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
+              const obj7 = { content: closure_1(12223)(closure_129_1), tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
               const obj9 = { location: constants.GAME_ORGANIZATION_INVITE };
               dependencyMap = 2;
               c3 = 1;
@@ -169,7 +169,7 @@ export default {
             return obj;
           } else {
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           c3 = tmp;

@@ -1,7 +1,7 @@
-// === Module 14048: BadgeUnlockColorUtils ===
+// === Module 14033: BadgeUnlockColorUtils ===
 
-// Module 14048 (BadgeUnlockColorUtils)
-import ColorUtils from "ColorUtils" /* 5239 */;
+// Module 14033 (BadgeUnlockColorUtils)
+import ColorUtils from "ColorUtils" /* 5241 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/badges/BadgeUnlockColorUtils.tsx");

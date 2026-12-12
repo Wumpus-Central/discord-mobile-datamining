@@ -1,19 +1,19 @@
-// === Module 18432: ChannelsUnreadBars ===
+// === Module 18472: ChannelsUnreadBars ===
 
-// Module 18432 (ChannelsUnreadBars)
+// Module 18472 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
 import useFontScale from "useFontScale" /* 5783 */;
-import FastList from "FastList" /* 7442 */;
-import ChannelListState from "ChannelListState" /* 9790 */;
+import FastList from "FastList" /* 7443 */;
+import ChannelListState from "ChannelListState" /* 9796 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 
 const require = globalThis.__r;
@@ -206,7 +206,7 @@ const getScaledChannelRowHeight = fn(5799).getScaledChannelRowHeight;
 const UnreadSetting = fn(6101).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_16 = createStyles.createStyles({ wrapper: StyleSheet.absoluteFillObject });
 const constants = { MENTION: "mention", UNREAD: "unread" };
 let closure_18 = { beforeItem: null, afterItem: null };

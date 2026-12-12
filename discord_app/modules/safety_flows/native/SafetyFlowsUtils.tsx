@@ -1,12 +1,12 @@
-// === Module 21020: SafetyFlowsUtils ===
+// === Module 21066: SafetyFlowsUtils ===
 
-// Module 21020 (SafetyFlowsUtils)
+// Module 21066 (SafetyFlowsUtils)
 import util from "util" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import constants from "constants" /* 20509 */;
-import types from "types" /* 21015 */;
+import constants from "constants" /* 20556 */;
+import types from "types" /* 21061 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -115,7 +115,7 @@ export function useOnTaskComplete() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -163,7 +163,7 @@ export function useOnTaskComplete() {
             closure_129_0 = value;
             navigateToScreenForTask(data, closure_129_0);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp15) {
           c4 = tmp;

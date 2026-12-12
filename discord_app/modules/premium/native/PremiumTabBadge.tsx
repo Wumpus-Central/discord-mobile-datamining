@@ -1,6 +1,6 @@
-// === Module 17025: PremiumTabBadge ===
+// === Module 17056: PremiumTabBadge ===
 
-// Module 17025 (PremiumTabBadge)
+// Module 17056 (PremiumTabBadge)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -9,22 +9,22 @@ import native from "native" /* 1188 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import shared from "shared" /* 5249 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import shared from "shared" /* 5251 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6054 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 8617 */;
-import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8618 */;
-import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8622 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9633 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9714 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10413 */;
-import _modDef17026 from "module_17026" /* 17026 */;
-import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17027 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8622 */;
+import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8623 */;
+import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8627 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9638 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10420 */;
+import _modDef17057 from "module_17057" /* 17057 */;
+import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17058 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
@@ -55,7 +55,7 @@ function OfferBadge(componentId) {
   useTrackImpressionDefault(obj, { disableTrack: null == componentId });
   if (acked) {
     const obj3 = { style: tmp.acked, children: null };
-    const obj4 = { source: _modDef17026, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
+    const obj4 = { source: _modDef17057, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
     items = [React5(native.Icon, obj4), ];
     const obj5 = { variant: "body-xs/semibold", color: "interactive-text-default", style: null, children: null };
     const items1 = [, ];
@@ -76,7 +76,7 @@ let closure_6 = fn(1391).PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
 const Gradients = fn(6043).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { tag: { paddingVertical: 4, paddingHorizontal: 8, borderRadius: nativeDefault.radii.round }, badge: null, badgeBackgroundLightTheme: null, badgeBackgroundDarkTheme: null, acked: null, ackedBadge: null, icon: null, uppercase: null, text: null, premiumDiscountBadge: null };
 let obj3 = { paddingVertical: 4, paddingHorizontal: 8, borderRadius: nativeDefault.radii.round };
 obj2.badge = { display: "flex", minWidth: 16, minHeight: 16, paddingHorizontal: 8, justifyContent: "center", alignItems: "center", gap: 4, borderRadius: nativeDefault.radii.round };
@@ -218,7 +218,7 @@ export default function PremiumTabBadge() {
           const items4 = [, ];
           ({ premiumDiscountBadge: arr6[0], ackedBadge: arr6[1] } = tmp);
           obj10.style = items4;
-          const obj11 = { source: _modDef17026, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
+          const obj11 = { source: _modDef17057, size: native.Icon.Sizes.EXTRA_SMALL, color: tmp.icon.color, style: tmp.icon };
           const items5 = [React5(native.Icon, obj11), ];
           const obj12 = { variant: "body-xs/semibold", color: "interactive-text-default", style: null, children: null };
           const items6 = [, ];

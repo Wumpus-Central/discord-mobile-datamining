@@ -1,12 +1,12 @@
-// === Module 18301: useMessagesData ===
+// === Module 18339: useMessagesData ===
 
-// Module 18301 (useMessagesData)
+// Module 18339 (useMessagesData)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5431 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5429 */;
 
 const require = fn;
 const MessagesDataHeader = { HappeningNow: 0, [0]: "HappeningNow", EmptyState: 1, [1]: "EmptyState" };

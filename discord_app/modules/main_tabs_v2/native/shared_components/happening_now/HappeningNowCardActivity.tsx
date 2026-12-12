@@ -1,19 +1,19 @@
-// === Module 18332: HappeningNowCardActivity ===
+// === Module 18370: HappeningNowCardActivity ===
 
-// Module 18332 (HappeningNowCardActivity)
+// Module 18370 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import ColorUtils from "ColorUtils" /* 5239 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14553 */;
-import useLiveStageData from "useLiveStageData" /* 18330 */;
-import _modDef18333 from "module_18333" /* 18333 */;
-import _modDef18334 from "module_18334" /* 18334 */;
-import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18341 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14570 */;
+import useLiveStageData from "useLiveStageData" /* 18368 */;
+import _modDef18371 from "module_18371" /* 18371 */;
+import _modDef18372 from "module_18372" /* 18372 */;
+import HappeningNowAvatarStack from "HappeningNowAvatarStack" /* 18379 */;
 import noop from "module_19" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -131,10 +131,10 @@ function IconOrPreview(arg0) {
       obj8.style = tmp.cardImageStreamPreview;
       const intl5 = tmp28(1113).intl;
       obj8.ctaText = intl5.string(tmp28(1113).t["7Xq/nV"]);
-      obj3.children = closure_10(tmp2(14550), obj8);
+      obj3.children = closure_10(tmp2(14567), obj8);
       return closure_10(closure_4, obj3);
     } else {
-      if (tmp2(10639)(activity)) {
+      if (tmp2(10647)(activity)) {
         const intl4 = tmp28(1113).intl;
         let stringResult = intl4.string(tmp28(1113).t.rmnkz4);
       } else {
@@ -145,7 +145,7 @@ function IconOrPreview(arg0) {
         if (type === tmp28(5624).ActivityTypes.LISTENING) {
           const intl3 = tmp28(1113).intl;
           stringResult = intl3.string(tmp28(1113).t.kUEnxN);
-        } else if (tmp2(15712)(activity)) {
+        } else if (tmp2(15739)(activity)) {
           const intl2 = tmp28(1113).intl;
           stringResult = intl2.string(tmp28(1113).t.T0uYK9);
         } else {
@@ -177,7 +177,7 @@ function IconOrPreview(arg0) {
       userId = substr.charCodeAt(0);
       let tmp2Result4 = items[userId % items.length];
     } else {
-      tmp2Result4 = tmp2(18343);
+      tmp2Result4 = tmp2(18381);
     }
   }
 }
@@ -199,14 +199,14 @@ function StageStreamAvatars(stage) {
 }
 get_ActivityIndicator = fn(17);
 ({ PixelRatio, View: closure_4 } = get_ActivityIndicator);
-const HappeningNowConstants = fn(17439);
+const HappeningNowConstants = fn(17477);
 ({ HAPPENING_NOW_CONTENT_HEIGHT, HappeningNowCardTrackingType: metroImportDefault, STATUS_CUTOUT_SMALL: closure_8, HAPPENING_NOW_STAGE_PREVIEW_HEIGHT } = HappeningNowConstants);
 const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
 const pixelSizeForLayoutSize = PixelRatio.getPixelSizeForLayoutSize(HAPPENING_NOW_CONTENT_HEIGHT);
-let items = [_modDef18333, _modDef18334];
-const createStyles = fn(5242);
+let items = [_modDef18371, _modDef18372];
+const createStyles = fn(5244);
 let obj = { content: { flexShrink: 1, gap: 2 }, avatarStackContainer: { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 }, cardAvatar: { marginBottom: 2 }, cardImage: { height: HAPPENING_NOW_CONTENT_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, marginRight: 12, position: "relative" }, cardImageStream: { height: HAPPENING_NOW_STAGE_PREVIEW_HEIGHT, minWidth: HAPPENING_NOW_CONTENT_HEIGHT, position: "relative" }, cardImageAsset: null, cardImageAssetContainer: null, cardImageAssetBackground: null, cardImageStreamPreview: null, cardImageStreamLive: null, stageStreamLiveText: null, stagePreviewWrapper: null };
 let obj3 = { backgroundColor: nativeDefault.colors.STAGE_CARD_PILL_BG, padding: 2, borderRadius: nativeDefault.radii.xl, position: "absolute", alignSelf: "center", bottom: 0 };
 obj.cardImageAsset = { flex: 1, width: "100%", borderRadius: nativeDefault.radii.sm - 1 };
@@ -302,8 +302,8 @@ export default noop.memo(function ActivityCard(userId) {
     obj2.destination_channel_id = channelId;
     AnalyticsUtilsDefault.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
     if (null != stream) {
-      asyncRequireImpl(12286, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
-      const promise2 = asyncRequireImpl(12286, dependencyMap.paths);
+      asyncRequireImpl(12302, dependencyMap.paths).then((result) => result.default(channelId.channelId, true));
+      const promise2 = asyncRequireImpl(12302, dependencyMap.paths);
     } else {
       asyncRequireImpl(5813, dependencyMap.paths).then((result) => result.default({ userId, localUser, sourceAnalyticsLocations }));
       const promise = asyncRequireImpl(5813, dependencyMap.paths);

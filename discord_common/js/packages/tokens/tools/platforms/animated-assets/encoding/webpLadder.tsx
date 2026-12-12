@@ -1,6 +1,6 @@
-// === Module 18010: webpLadder ===
+// === Module 18048: webpLadder ===
 
-// Module 18010 (webpLadder)
+// Module 18048 (webpLadder)
 import size from "module_2" /* 2 */;
 
 let items = [480, 720, 1080, 1440];

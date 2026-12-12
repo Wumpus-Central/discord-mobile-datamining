@@ -1,9 +1,9 @@
-// === Module 20875: GuildSettingsRoleSubscriptionsGroupEdit ===
+// === Module 20920: GuildSettingsRoleSubscriptionsGroupEdit ===
 
-// Module 20875 (GuildSettingsRoleSubscriptionsGroupEdit)
+// Module 20920 (GuildSettingsRoleSubscriptionsGroupEdit)
 import util from "util" /* 1113 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20888 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20933 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -88,7 +88,7 @@ function GuildSettingsRoleSubscriptionsGroupEditInner(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

@@ -1,6 +1,6 @@
-// === Module 18230: CompanionRemoteAuth ===
+// === Module 18268: CompanionRemoteAuth ===
 
-// Module 18230 (CompanionRemoteAuth)
+// Module 18268 (CompanionRemoteAuth)
 import util from "util" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import noop from "module_19" /* 19 */;
@@ -11,7 +11,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, LoginSuccessfulSources: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_10 = createStyles.createStyles({ statusContainer: { alignItems: "center", marginTop: 32 }, avatar: { marginBottom: 16 }, statusText: { textAlign: "center", marginTop: 16, marginBottom: 24, paddingHorizontal: 32 }, buttonContainer: { width: "100%", paddingHorizontal: 16, marginTop: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/remote_auth/components/native/CompanionRemoteAuth.tsx");

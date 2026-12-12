@@ -1,6 +1,6 @@
-// === Module 17627: ClearWebBrowserDataSetting ===
+// === Module 17665: ClearWebBrowserDataSetting ===
 
-// Module 17627 (ClearWebBrowserDataSetting)
+// Module 17665 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -8,13 +8,13 @@ import BrowserManager from "BrowserManager" /* 5982 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-const SettingBuilders = fn(11869);
+const SettingBuilders = fn(11882);
 const pressable = SettingBuilders.createPressable({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.HNqvOh);
   },
-  parent: fn(8480).MobileUserSettings.WEB_BROWSER,
+  parent: fn(8485).MobileUserSettings.WEB_BROWSER,
   variant: "danger",
   onPress: function showClearWebBrowserDataAlert() {
     const obj2 = { key: "clear-web-browser-data", title: null, content: null, confirmText: null, onConfirm: null };
@@ -35,7 +35,7 @@ const pressable = SettingBuilders.createPressable({
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ const pressable = SettingBuilders.createPressable({
             obj7.text = intl.string(tmp4(1113).t["zaEQz+"]);
             v1(5953).open("web-browser-data-cleared", obj7);
             dependencyMap = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp7) {
           dependencyMap = tmp;

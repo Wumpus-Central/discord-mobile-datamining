@@ -1,12 +1,12 @@
-// === Module 19625: FilesScreen ===
+// === Module 19669: FilesScreen ===
 
-// Module 19625 (FilesScreen)
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13307 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19620 */;
+// Module 19669 (FilesScreen)
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13322 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19663 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const SearchConstants = fn(9106);
+const SearchConstants = fn(9111);
 ({ SearchListItemTypes: closure_4, CARD_ESTIMATED_ITEM_SIZE: hasOwnProperty, FILES_OR_LINKS_NUM_COLUMNS: closure_6, FILES_OR_LINKS_GAP_WIDTH: metroImportDefault } = SearchConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);

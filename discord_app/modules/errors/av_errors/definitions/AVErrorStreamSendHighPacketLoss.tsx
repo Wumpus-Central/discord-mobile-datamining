@@ -1,10 +1,10 @@
-// === Module 20990: AVErrorStreamSendHighPacketLoss ===
+// === Module 21036: AVErrorStreamSendHighPacketLoss ===
 
-// Module 20990 (AVErrorStreamSendHighPacketLoss)
+// Module 21036 (AVErrorStreamSendHighPacketLoss)
 import AVError from "AVError" /* 5648 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import AVErrorContext from "AVErrorContext" /* 20985 */;
-import AVErrorUtils from "AVErrorUtils" /* 20988 */;
+import AVErrorContext from "AVErrorContext" /* 21031 */;
+import AVErrorUtils from "AVErrorUtils" /* 21034 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 

@@ -2,7 +2,7 @@
 
 // Module 5855 (WebViewWebmSupportTest)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5199 */;
+import DeviceUtils from "DeviceUtils" /* 5201 */;
 import size from "module_2" /* 2 */;
 
 const ARM64_ = "ARM64_";

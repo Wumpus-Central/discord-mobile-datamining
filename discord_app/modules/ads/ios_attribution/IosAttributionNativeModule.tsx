@@ -1,6 +1,6 @@
-// === Module 9893: IosAttributionNativeModule ===
+// === Module 9900: IosAttributionNativeModule ===
 
-// Module 9893 (IosAttributionNativeModule)
+// Module 9900 (IosAttributionNativeModule)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/ios_attribution/IosAttributionNativeModule.tsx");

@@ -1,15 +1,15 @@
-// === Module 14396: GuildScheduledEventPrompts ===
+// === Module 14413: GuildScheduledEventPrompts ===
 
-// Module 14396 (GuildScheduledEventPrompts)
+// Module 14413 (GuildScheduledEventPrompts)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import Form from "Form" /* 8247 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9148 */;
+import Form from "Form" /* 8252 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9153 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { actionBarCTAContainer: { marginVertical: 4 }, iconStyle: null, iconContainerStyle: null, greenIcon: null, promptIconStyle: null };
 let size = { tintColor: nativeDefault.colors.WHITE, width: 20, height: 20 };
 obj2.iconStyle = size;
@@ -32,7 +32,7 @@ export function ScheduleEventPrompt(isLive) {
       onPress: function handleScheduleEvent() {
           const result = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(closure_1_0, { channel });
         },
-      iconSource: channel(9274),
+      iconSource: channel(9279),
       iconStyle: tmp.promptIconStyle,
       completed: isLive.isLive,
       title: null,
@@ -47,7 +47,7 @@ export function ScheduleEventPrompt(isLive) {
       onPress: function handleScheduleEvent() {
           const result = GuildScheduledEventModalActionCreators.openCreateOrEditGuildEventModal(closure_1_0, { channel });
         },
-      iconSource: channel(9274),
+      iconSource: channel(9279),
       iconStyle: tmp.promptIconStyle,
       completed: isLive.isLive,
       title: null,
@@ -69,7 +69,7 @@ export function StartEventPrompt(event) {
       onPress: function handleStartEvent() {
           const result = GuildScheduledEventModalActionCreators.openStartGuildEventModal(event, recurrenceId);
         },
-      iconSource: recurrenceId(9271),
+      iconSource: recurrenceId(9276),
       iconStyle: tmp.iconStyle,
       iconContainerStyle: null,
       completed: null,
@@ -84,21 +84,21 @@ export function StartEventPrompt(event) {
     const obj3 = { eventName: name };
     obj2.title = intl.formatToPlainString(tmp2(1113).t["1vGXqM"], obj3);
     const intl2 = tmp2(1113).intl;
-    const obj4 = { startTime: tmp2(5063).calendarFormat(recurrenceId(2175)(scheduled_start_time)) };
+    const obj4 = { startTime: tmp2(5065).calendarFormat(recurrenceId(2175)(scheduled_start_time)) };
     obj2.subtitle = intl2.formatToPlainString(tmp2(1113).t.PTebCR, obj4);
-    tmp4 = jsx(tmp2(8247).FormCTA, {
+    tmp4 = jsx(tmp2(8252).FormCTA, {
       style: tmp.actionBarCTAContainer,
       onPress: function handleStartEvent() {
           const result = GuildScheduledEventModalActionCreators.openStartGuildEventModal(event, recurrenceId);
         },
-      iconSource: recurrenceId(9271),
+      iconSource: recurrenceId(9276),
       iconStyle: tmp.iconStyle,
       iconContainerStyle: null,
       completed: null,
       title: null,
       subtitle: null
     });
-    const tmp2Result = tmp2(5063);
+    const tmp2Result = tmp2(5065);
   }
   return tmp4;
 }

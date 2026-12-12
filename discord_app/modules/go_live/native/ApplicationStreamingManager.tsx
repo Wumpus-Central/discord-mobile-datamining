@@ -1,16 +1,16 @@
-// === Module 21004: ApplicationStreamingManager ===
+// === Module 21050: ApplicationStreamingManager ===
 
-// Module 21004 (ApplicationStreamingManager)
+// Module 21050 (ApplicationStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12304 */;
+import MobileGoLiveUpsellExperimentDefault from "MobileGoLiveUpsellExperiment" /* 12319 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
-import ApplicationStreamingManager from "go_live/ApplicationStreamingManager" /* 21005 */;
+import ApplicationStreamingManager from "go_live/ApplicationStreamingManager" /* 21051 */;
 
 const require = fn;
-const ApplicationStreamPresets = fn(5548).ApplicationStreamPresets;
-const MediaEngineContextTypes = fn(5453).MediaEngineContextTypes;
+const ApplicationStreamPresets = fn(5546).ApplicationStreamPresets;
+const MediaEngineContextTypes = fn(5451).MediaEngineContextTypes;
 const jsx = fn(21).jsx;
 let obj = new LoggerDefault("ApplicationStreamingManager");
 obj.enableNativeLogger(true);

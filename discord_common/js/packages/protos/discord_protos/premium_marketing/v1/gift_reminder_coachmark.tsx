@@ -1,10 +1,10 @@
-// === Module 9652: gift_reminder_coachmark ===
+// === Module 9657: gift_reminder_coachmark ===
 
-// Module 9652 (gift_reminder_coachmark)
+// Module 9657 (gift_reminder_coachmark)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9636 */;
-import help_article from "help_article" /* 9637 */;
-import theme_aware_asset from "theme_aware_asset" /* 9640 */;
+import localized_string from "localized_string" /* 9641 */;
+import help_article from "help_article" /* 9642 */;
+import theme_aware_asset from "theme_aware_asset" /* 9645 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

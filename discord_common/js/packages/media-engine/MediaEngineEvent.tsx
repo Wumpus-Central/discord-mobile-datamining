@@ -1,6 +1,6 @@
-// === Module 5483: MediaEngineEvent ===
+// === Module 5481: MediaEngineEvent ===
 
-// Module 5483 (MediaEngineEvent)
+// Module 5481 (MediaEngineEvent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/MediaEngineEvent.tsx");

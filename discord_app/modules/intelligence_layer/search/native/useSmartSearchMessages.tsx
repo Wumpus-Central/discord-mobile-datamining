@@ -1,13 +1,13 @@
-// === Module 19635: useSmartSearchMessages ===
+// === Module 19679: useSmartSearchMessages ===
 
-// Module 19635 (useSmartSearchMessages)
-import SmartSearchUtils from "SmartSearchUtils" /* 13310 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13312 */;
+// Module 19679 (useSmartSearchMessages)
+import SmartSearchUtils from "SmartSearchUtils" /* 13325 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13327 */;
 import noop from "module_19" /* 19 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13308 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13323 */;
 
 require = fn;
-const SearchListItemTypes = fn(9106).SearchListItemTypes;
+const SearchListItemTypes = fn(9111).SearchListItemTypes;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/intelligence_layer/search/native/useSmartSearchMessages.tsx");
 
@@ -40,7 +40,7 @@ export function useSmartSearchMessages(searchContext) {
     }
     return hasSuggestionsResult;
   }, items2);
-  const obj4 = { item: null, status: smartSearchStatus };
+  const obj4 = { item: null, status: null };
   const items3 = [hasKeywordResults, stateFromStores, memo, isKeywordFirstPageLoading, isNlpSearchEnabled, smartSearchStatus];
   obj4.item = obj.useMemo(() => {
     let tmp2 = null;
@@ -66,5 +66,13 @@ export function useSmartSearchMessages(searchContext) {
     }
     return tmp2;
   }, items3);
+  let tmp8 = null;
+  if (isNlpSearchEnabled) {
+    tmp8 = null;
+    if (null != memo) {
+      tmp8 = smartSearchStatus;
+    }
+  }
+  obj4.status = tmp8;
   return obj4;
 }

@@ -1,22 +1,22 @@
-// === Module 17685: HexagonCampaignAppIconSection ===
+// === Module 17723: HexagonCampaignAppIconSection ===
 
-// Module 17685 (HexagonCampaignAppIconSection)
+// Module 17723 (HexagonCampaignAppIconSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef4765 from "module_4765" /* 4765 */;
-import AppIconTypes from "AppIconTypes" /* 5268 */;
-import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16677 */;
-import HexagonCampaignDaysLeftBadgeDefault from "HexagonCampaignDaysLeftBadge" /* 16683 */;
-import AppIconDefault from "AppIcon" /* 17501 */;
+import AppIconTypes from "AppIconTypes" /* 5270 */;
+import HexagonCampaignPromoGradientDefault from "HexagonCampaignPromoGradient" /* 16706 */;
+import HexagonCampaignDaysLeftBadgeDefault from "HexagonCampaignDaysLeftBadge" /* 16712 */;
+import AppIconDefault from "AppIcon" /* 17539 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, View: closure_4 } = get_ActivityIndicator);
-const HexagonCampaignConstants = fn(5267);
+const HexagonCampaignConstants = fn(5269);
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: hasOwnProperty, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: closure_6, HexagonCampaignPerk: metroImportDefault, HexagonCampaignPerkAvailability: closure_8 } = HexagonCampaignConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { section: { gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_16, paddingBottom: 0 }, header: null, row: null, icon: null, label: null, legal: null };
 let obj3 = { gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_16, paddingBottom: 0 };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -38,15 +38,15 @@ export default function HexagonCampaignAppIconSection(isPending) {
   }
   const onSelect = isPending.onSelect;
   const tmp = closure_11();
-  const hexagonCampaignPerkAvailability = onSelect(5271).useHexagonCampaignPerkAvailability(constants.APP_ICON, "HexagonCampaignAppIconSection");
-  const obj = onSelect(5271);
-  const trackHexagonCampaignContentViewed = onSelect(16565).useTrackHexagonCampaignContentViewed(onSelect(6109).QuestContent.APP_ICON_SETTINGS, onSelect(16565).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
-  const tmp7 = isPending.currentAppIcon === onSelect(5268).LimitedTimeAppIconIds.HEXAGON;
-  const obj2 = onSelect(16565);
-  const radioA11yNative = onSelect(5303).useRadioA11yNative({ selected: tmp7, busy: flag });
+  const hexagonCampaignPerkAvailability = onSelect(5273).useHexagonCampaignPerkAvailability(constants.APP_ICON, "HexagonCampaignAppIconSection");
+  const obj = onSelect(5273);
+  const trackHexagonCampaignContentViewed = onSelect(16594).useTrackHexagonCampaignContentViewed(onSelect(6109).QuestContent.APP_ICON_SETTINGS, onSelect(16594).HexagonCampaignContentSurface.APP_ICON_PICKER, true);
+  const tmp7 = isPending.currentAppIcon === onSelect(5270).LimitedTimeAppIconIds.HEXAGON;
+  const obj2 = onSelect(16594);
+  const radioA11yNative = onSelect(5305).useRadioA11yNative({ selected: tmp7, busy: flag });
   const intl = onSelect(1113).intl;
   const stringResult = intl.string(_modDef4765.JC4Pii);
-  const obj3 = onSelect(5303);
+  const obj3 = onSelect(5305);
   const obj5 = { style: tmp.section, children: null };
   const obj6 = { style: tmp.header, children: null };
   const token = onSelect(5753).useToken(nativeDefault.colors.WHITE);
@@ -62,7 +62,7 @@ export default function HexagonCampaignAppIconSection(isPending) {
   items[1] = tmp14Result;
   obj6.children = items;
   const items1 = [closure_10(closure_4, obj6), ];
-  const obj9 = { theme: onSelect(16676).ThemeTypes.DARK, children: null };
+  const obj9 = { theme: onSelect(16705).ThemeTypes.DARK, children: null };
   const obj10 = {
     onPress() {
       return onSelect(AppIconTypes.LimitedTimeAppIconIds.HEXAGON);
@@ -74,22 +74,22 @@ export default function HexagonCampaignAppIconSection(isPending) {
   const items2 = [closure_9(HexagonCampaignPromoGradientDefault, { angle: 164 }), , , ];
   const obj11 = { id: null, size: 48, style: null };
   const obj4 = onSelect(5753);
-  obj11.id = onSelect(5268).LimitedTimeAppIconIds.HEXAGON;
+  obj11.id = onSelect(5270).LimitedTimeAppIconIds.HEXAGON;
   obj11.style = tmp.icon;
   items2[1] = closure_9(AppIconDefault, obj11);
   items2[2] = closure_9(onSelect(5762).Text, { variant: "body-md/semibold", color: "text-strong", style: tmp.label, children: stringResult });
   if (flag) {
     const obj13 = { size: "small", color: token };
-    let tmp14Result2 = closure_9(tmp2(6701).ActivityIndicator, obj13);
+    let tmp14Result2 = closure_9(tmp2(6702).ActivityIndicator, obj13);
   } else {
     const obj14 = { selected: tmp7 };
-    tmp14Result2 = closure_9(tmp2(6949).FormRadio, obj14);
+    tmp14Result2 = closure_9(tmp2(6950).FormRadio, obj14);
   }
   const obj15 = { children: null };
   items2[3] = tmp14Result2;
   obj10.children = items2;
   obj9.children = closure_10(closure_3, obj10);
-  const items3 = [closure_9(onSelect(5302).ThemeContextProvider, obj9), ];
+  const items3 = [closure_9(onSelect(5304).ThemeContextProvider, obj9), ];
   const obj16 = { style: tmp.legal, children: null };
   const obj17 = { variant: "body-xs/medium", color: "text-muted", children: null };
   const intl3 = tmp2(1113).intl;
@@ -97,7 +97,7 @@ export default function HexagonCampaignAppIconSection(isPending) {
     nonPremiumEndDate,
     premiumEndDate,
     learnMoreHook(children, arg1) {
-      return closure_1_9(onSelect(5762).Text, { variant: "body-xs/medium", color: "text-link", accessibilityRole: "link", onPress: onSelect(16679).openHexagonCampaignLearnMore, children }, arg1);
+      return closure_1_9(onSelect(5762).Text, { variant: "body-xs/medium", color: "text-link", accessibilityRole: "link", onPress: onSelect(16708).openHexagonCampaignLearnMore, children }, arg1);
     }
   });
   obj16.children = closure_9(onSelect(5762).Text, obj17);

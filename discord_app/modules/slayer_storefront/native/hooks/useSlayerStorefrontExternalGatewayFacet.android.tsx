@@ -1,6 +1,6 @@
-// === Module 10554: useSlayerStorefrontExternalGatewayFacet ===
+// === Module 10562: useSlayerStorefrontExternalGatewayFacet ===
 
-// Module 10554 (useSlayerStorefrontExternalGatewayFacet)
+// Module 10562 (useSlayerStorefrontExternalGatewayFacet)
 import _mod19 from "module_19" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

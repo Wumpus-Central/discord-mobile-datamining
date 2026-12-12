@@ -1,17 +1,17 @@
-// === Module 8617: ReferralProgramUtils ===
+// === Module 8622: ReferralProgramUtils ===
 
-// Module 8617 (ReferralProgramUtils)
+// Module 8622 (ReferralProgramUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5075 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5077 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
 
 require = fn;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/referral_program/ReferralProgramUtils.tsx");
 
@@ -77,8 +77,8 @@ export function markReferralProgramPopoverSeen(promotionId) {
   }
 }
 export function useIsReferralProgramPopoverShowable() {
-  let isEligibleSenderForReferralProgram = stateFromStores1(8618).useIsEligibleSenderForReferralProgram(false);
-  let obj = stateFromStores1(8618);
+  let isEligibleSenderForReferralProgram = stateFromStores1(8623).useIsEligibleSenderForReferralProgram(false);
+  let obj = stateFromStores1(8623);
   items = [ReferralTrialStore];
   const stateFromStores = stateFromStores1(504).useStateFromStores(items, () => ReferralTrialStore.getReferralsRemaining());
   const obj2 = stateFromStores1(504);

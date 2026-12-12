@@ -1,6 +1,6 @@
-// === Module 9383: utils/getDevicePixelRatio ===
+// === Module 9388: utils/getDevicePixelRatio ===
 
-// Module 9383 (utils/getDevicePixelRatio)
+// Module 9388 (utils/getDevicePixelRatio)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/getDevicePixelRatio.web.tsx");

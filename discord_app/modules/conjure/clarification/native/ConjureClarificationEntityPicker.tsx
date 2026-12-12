@@ -1,21 +1,21 @@
-// === Module 19397: ConjureClarificationEntityPicker ===
+// === Module 19440: ConjureClarificationEntityPicker ===
 
-// Module 19397 (ConjureClarificationEntityPicker)
+// Module 19440 (ConjureClarificationEntityPicker)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import TableRow from "TableRow" /* 6856 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import ConjureUtils from "ConjureUtils" /* 7736 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10832 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11641 */;
-import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19118 */;
-import ConjureClarification from "ConjureClarification" /* 19219 */;
-import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19236 */;
-import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19398 */;
+import TableRow from "TableRow" /* 6857 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import ConjureUtils from "ConjureUtils" /* 7737 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10841 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10881 */;
+import ConjureGuildPickerSheetDefault from "ConjureGuildPickerSheet" /* 19165 */;
+import ConjureClarification from "ConjureClarification" /* 19266 */;
+import useConjureProjectPickerOptionsDefault from "useConjureProjectPickerOptions" /* 19283 */;
+import ConjureClarificationProjectSheetDefault from "ConjureClarificationProjectSheet" /* 19441 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 function ServerPicker(onChange) {

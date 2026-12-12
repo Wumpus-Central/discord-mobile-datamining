@@ -1,9 +1,9 @@
-// === Module 6823: VoiceWarningIcon ===
+// === Module 6824: VoiceWarningIcon ===
 
-// Module 6823 (VoiceWarningIcon)
+// Module 6824 (VoiceWarningIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod6767 from "module_6767" /* 6767 */;
+import _mod6768 from "module_6768" /* 6768 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function VoiceWarningIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod6767, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod6768, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

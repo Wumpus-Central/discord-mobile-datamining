@@ -1,17 +1,17 @@
-// === Module 9314: VoiceStateIcons ===
+// === Module 9319: VoiceStateIcons ===
 
-// Module 9314 (VoiceStateIcons)
+// Module 9319 (VoiceStateIcons)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import inlineStyles from "inlineStyles" /* 8103 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9312 */;
-import HeadphonesDenyIcon from "HeadphonesDenyIcon" /* 9315 */;
-import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9317 */;
-import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9319 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9321 */;
-import _modDef9323 from "module_9323" /* 9323 */;
-import _modDef9324 from "module_9324" /* 9324 */;
+import inlineStyles from "inlineStyles" /* 8108 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9317 */;
+import HeadphonesDenyIcon from "HeadphonesDenyIcon" /* 9320 */;
+import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9322 */;
+import MicrophoneDenyIcon from "MicrophoneDenyIcon" /* 9324 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9326 */;
+import _modDef9328 from "module_9328" /* 9328 */;
+import _modDef9329 from "module_9329" /* 9329 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -45,11 +45,11 @@ function VideoDisabledSvgIcon(size) {
 const StyleSheet = fn(17).StyleSheet;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { redTint: { tintColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL }, defaultTint: null, noTint: null };
 let obj3 = { tintColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
 obj.defaultTint = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
-obj.noTint = { tintColor: "fileFinishedImporting" };
+obj.noTint = { tintColor: "fill" };
 let closure_6 = createStyles.createStyles(obj);
 let obj4 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
 const memoResult = noop.memo(function MuteDeafenIcon(arg0) {
@@ -102,7 +102,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   if (VoiceStateIconUtils.VideoIconState.VIDEO_DISABLED_LOCAL_AUTO === state) {
     const obj = {};
     const merged1 = Object.assign(merged);
-    obj.source = _modDef9323;
+    obj.source = _modDef9328;
     items = [merged.style, tmp2.noTint];
     obj.style = items;
     return React4(native.Icon, obj);
@@ -113,7 +113,7 @@ export const VideoIcon = noop.memo(function VideoIcon(state) {
   } else if (VoiceStateIconUtils.VideoIconState.VIDEO_ACTIVE === state) {
     const obj3 = {};
     const merged3 = Object.assign(merged);
-    obj3.source = _modDef9324;
+    obj3.source = _modDef9329;
     return React4(native.Icon, obj3);
   } else {
     GlobalUtils.assertNever(state);

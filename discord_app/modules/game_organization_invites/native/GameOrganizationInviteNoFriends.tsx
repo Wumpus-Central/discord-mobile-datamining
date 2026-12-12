@@ -1,10 +1,10 @@
-// === Module 15426: GameOrganizationInviteNoFriends ===
+// === Module 15448: GameOrganizationInviteNoFriends ===
 
-// Module 15426 (GameOrganizationInviteNoFriends)
+// Module 15448 (GameOrganizationInviteNoFriends)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -22,7 +22,7 @@ function handleAddFriends() {
 }
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { alignItems: "center", padding: nativeDefault.space.PX_48 }, centeredText: { textAlign: "center" } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

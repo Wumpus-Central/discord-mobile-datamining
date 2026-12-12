@@ -1,6 +1,6 @@
-// === Module 10556: OrderUtils ===
+// === Module 10564: OrderUtils ===
 
-// Module 10556 (OrderUtils)
+// Module 10564 (OrderUtils)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,7 +15,7 @@ let closure_4 = async function _discardDraftOrder(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -36,7 +36,7 @@ let closure_4 = async function _discardDraftOrder(arg0) {
           ({ checkoutSucceeded: closure_129_0, order: closure_129_1 } = closure_0);
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp8) {

@@ -1,21 +1,21 @@
-// === Module 7774: ThreadHooks ===
+// === Module 7775: ThreadHooks ===
 
-// Module 7774 (ThreadHooks)
+// Module 7775 (ThreadHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6626 */;
-import useIsRemoteDefault from "useIsRemote" /* 9957 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12148 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12149 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6627 */;
+import useIsRemoteDefault from "useIsRemote" /* 9964 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12164 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12165 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import createExperiment from "createExperiment" /* 5659 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7775 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7776 */;
 
 const require = globalThis.__r;
 
@@ -138,7 +138,7 @@ function canUnarchiveThread(stateFromStores) {
   }
   return tmp10;
 }
-const THREADED_CHANNEL_TYPES = fn(5095).THREADED_CHANNEL_TYPES;
+const THREADED_CHANNEL_TYPES = fn(5097).THREADED_CHANNEL_TYPES;
 const Constants = fn(1071);
 ({ Permissions: closure_12, MessageFlags: map1, ChannelTypes: closure_14 } = Constants);
 let obj = { id: "2022-07_voice_in_threads", label: "Voice in Threads", kind: "guild", defaultConfig: { enabled: false }, treatments: null };

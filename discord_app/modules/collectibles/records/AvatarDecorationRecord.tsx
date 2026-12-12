@@ -1,6 +1,6 @@
-// === Module 8351: AvatarDecorationRecord ===
+// === Module 8356: AvatarDecorationRecord ===
 
-// Module 8351 (AvatarDecorationRecord)
+// Module 8356 (AvatarDecorationRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2117 */;
 

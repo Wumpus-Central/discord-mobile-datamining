@@ -1,6 +1,6 @@
-// === Module 10212: ? ===
+// === Module 10219: ? ===
 
-// Module 10212
+// Module 10219
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/logos/img_logo_nitro_classic-2x.png.js");

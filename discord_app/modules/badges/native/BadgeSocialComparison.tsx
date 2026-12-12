@@ -1,19 +1,19 @@
-// === Module 14051: BadgeSocialComparison ===
+// === Module 14036: BadgeSocialComparison ===
 
-// Module 14051 (BadgeSocialComparison)
+// Module 14036 (BadgeSocialComparison)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import StringUtils from "StringUtils" /* 2159 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import BadgeId from "BadgeId" /* 8786 */;
-import BadgeUtils from "BadgeUtils" /* 14024 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14044 */;
-import BadgeUnit from "BadgeUnit" /* 14052 */;
+import BadgeId from "BadgeId" /* 8791 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14010 */;
+import BadgeUtils from "BadgeUtils" /* 14011 */;
+import BadgeUnit from "BadgeUnit" /* 14037 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8901 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8906 */;
 
 require = fn;
 function getActivityStatCount(badge) {
@@ -135,7 +135,7 @@ function EligibleBadgeSocialComparison(arg0) {
           tmp13Result = null;
         }
       }
-      tmp11 = badge_id === tmp2(8786).BadgeId.GAME_VARIETY || badge_id === tmp2(8786).BadgeId.STREAMING || badge_id === tmp2(8786).BadgeId.GAME_TIME;
+      tmp11 = badge_id === tmp2(8791).BadgeId.GAME_VARIETY || badge_id === tmp2(8791).BadgeId.STREAMING || badge_id === tmp2(8791).BadgeId.GAME_TIME;
     }
   }
   return tmp13Result;
@@ -143,7 +143,7 @@ function EligibleBadgeSocialComparison(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { wrapper: { marginBottom: -nativeDefault.space.PX_12 }, comparison: null, card: null, label: null, metric: null, user: null, username: null, avatar: null };
 let obj3 = { marginBottom: -nativeDefault.space.PX_12 };
 obj.comparison = { flexDirection: "row", gap: nativeDefault.space.PX_12 };

@@ -1,31 +1,31 @@
-// === Module 10673: ChannelRow ===
+// === Module 10681: ChannelRow ===
 
-// Module 10673 (ChannelRow)
+// Module 10681 (ChannelRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import DateUtils from "DateUtils" /* 5063 */;
-import shared_getNodeText from "shared/getNodeText" /* 5407 */;
+import DateUtils from "DateUtils" /* 5065 */;
+import shared_getNodeText from "shared/getNodeText" /* 5405 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import TextIcon2 from "TextIcon" /* 6804 */;
-import ForumIcon from "ForumIcon" /* 6812 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9257 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10674 */;
-import GuildIconWithChannelType from "GuildIconWithChannelType" /* 13919 */;
+import TextIcon2 from "TextIcon" /* 6805 */;
+import ForumIcon from "ForumIcon" /* 6813 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9262 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
+import GuildIconWithChannelType from "GuildIconWithChannelType" /* 13936 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-let UserRowModes = fn(9023).UserRowModes;
+let UserRowModes = fn(9028).UserRowModes;
 const ReadStateTypes = fn(6101).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { guildIcon: { flexShrink: 0, flexGrow: 0 }, subLabel: { display: "flex", flexDirection: "row", alignItems: "center" }, subLabelIcon: { width: 12, height: 12, marginRight: 2 }, subLabelSeparator: { marginHorizontal: nativeDefault.space.PX_4 }, threadName: { flexShrink: 1 } };
 let closure_15 = createStyles.createStyles(obj);
 let obj3 = { marginHorizontal: nativeDefault.space.PX_4 };

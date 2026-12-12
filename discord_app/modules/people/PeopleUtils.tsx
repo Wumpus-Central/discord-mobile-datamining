@@ -1,13 +1,13 @@
-// === Module 10618: PeopleUtils ===
+// === Module 10626: PeopleUtils ===
 
-// Module 10618 (PeopleUtils)
+// Module 10626 (PeopleUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8015 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10619 */;
-import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10620 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10627 */;
+import AcceptFriendRequestModalActionCreators from "AcceptFriendRequestModalActionCreators" /* 10628 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 
 require = fn;
 function acceptFriendRequest(location) {
@@ -47,7 +47,7 @@ let closure_8 = async function _acceptConfirmedFriendRequest(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -86,7 +86,7 @@ let closure_8 = async function _acceptConfirmedFriendRequest(arg0) {
           onConfirm3();
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } else if (arg0 === 1) {
         c5 = 3;
         throw value;
@@ -110,7 +110,7 @@ let closure_8 = async function _acceptConfirmedFriendRequest(arg0) {
           onSuccess();
         }
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } catch (tmp25) {
       closure_3 = tmp25;

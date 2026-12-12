@@ -1,11 +1,11 @@
-// === Module 15122: EndStageActionSheet ===
+// === Module 15141: EndStageActionSheet ===
 
-// Module 15122 (EndStageActionSheet)
+// Module 15141 (EndStageActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8004 */;
-import CallsUtils from "CallsUtils" /* 9300 */;
-import ScrollHandlingActionSheetDefault from "ScrollHandlingActionSheet" /* 14660 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
+import CallsUtils from "CallsUtils" /* 9305 */;
+import ScrollHandlingActionSheetDefault from "ScrollHandlingActionSheet" /* 14677 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -13,7 +13,7 @@ const View = fn(17).View;
 let closure_4 = fn(6077).EXPLICIT_END_STAGE_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { paddingVertical: 24, paddingHorizontal: 16, alignItems: "center" }, title: { fontSize: 24, fontFamily: fn(1071).Fonts.PRIMARY_BOLD, textAlign: "center", color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY }, subtitle: { marginTop: 8, textAlign: "center" }, cancelButton: { marginTop: 24, alignSelf: "stretch" }, confirmButton: { marginTop: 8, alignSelf: "stretch" } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

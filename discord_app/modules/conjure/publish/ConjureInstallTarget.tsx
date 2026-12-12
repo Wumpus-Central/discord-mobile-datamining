@@ -1,11 +1,11 @@
-// === Module 10840: ConjureInstallTarget ===
+// === Module 10847: ConjureInstallTarget ===
 
-// Module 10840 (ConjureInstallTarget)
-import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+// Module 10847 (ConjureInstallTarget)
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
-let closure_3 = async function _repairConjureGuildHints(arg0) {
+let closure_3 = async function _claimConjureInstallGuild(arg0) {
   let install_scope = arg0;
   c3 = 0;
   c2 = 0;
@@ -17,10 +17,10 @@ let closure_3 = async function _repairConjureGuildHints(arg0) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -33,28 +33,18 @@ let closure_3 = async function _repairConjureGuildHints(arg0) {
             c2 = 3;
             const obj4 = { value, done: true };
             return obj4;
-          } else if ("guild" === install_scope.install_scope) {
-            if (null == install_scope.guild_id) {
+          } else {
+            let tmp6 = "guild" === install_scope.install_scope;
+            if (tmp6) {
+              tmp6 = null == install_scope.guild_id;
+            }
+            if (tmp6) {
+              const obj5 = { guild_id };
               c3 = 1;
               c2 = 1;
-              const obj5 = { value: ConjureActionCreators.setConjureProjectServer(install_scope.id, preview_guild_id), done: false };
-              return obj5;
-            } else if (install_scope.preview_guild_id !== preview_guild_id) {
-              const obj7 = { preview_guild_id };
-              c3 = 2;
-              c2 = 1;
-              const obj8 = { value: ConjureActionCreators.updateProjectSettings(install_scope.id, obj7), done: false };
-              return obj8;
+              const obj6 = { value: ConjureActionCreators.updateProjectSettings(install_scope.id, obj5), done: false };
+              return obj6;
             }
-          }
-        } else if (1 === tmp4) {
-          if (arg0 === 1) {
-            c2 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c2 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
           }
         } else if (arg0 === 1) {
           c2 = 3;
@@ -65,10 +55,68 @@ let closure_3 = async function _repairConjureGuildHints(arg0) {
           return obj;
         }
         c2 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
-      } catch (tmp10) {
+        return { value: "JSON", done: "JSON" };
+      } catch (tmp9) {
         c2 = tmp;
-        throw tmp10;
+        throw tmp9;
+      }
+    }
+  })();
+};
+let closure_4 = async function _repairConjureGuildHints(arg0) {
+  let install_scope = arg0;
+  c3 = 0;
+  c2 = 0;
+  return (async (arg0, value) => {
+    if (c2 === 2) {
+      c2 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: "JSON" };
+      }
+    } else {
+      try {
+        c2 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c2 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c2 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            let tmp5 = "guild" === install_scope.install_scope;
+            if (tmp5) {
+              tmp5 = install_scope.preview_guild_id !== preview_guild_id;
+            }
+            if (tmp5) {
+              const obj5 = { preview_guild_id };
+              c3 = 1;
+              c2 = 1;
+              const obj6 = { value: ConjureActionCreators.updateProjectSettings(install_scope.id, obj5), done: false };
+              return obj6;
+            }
+          }
+        } else if (arg0 === 1) {
+          c2 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c2 = 3;
+          const obj = { value, done: true };
+          return obj;
+        }
+        c2 = 3;
+        return { value: "JSON", done: "JSON" };
+      } catch (tmp8) {
+        c2 = tmp;
+        throw tmp8;
       }
     }
   })();
@@ -90,9 +138,19 @@ export function conjureInstallGuildId(project, arg1) {
   }
   return guild_id;
 }
-export function repairConjureGuildHints() {
+export function claimConjureInstallGuild() {
   const self = this;
   const apply = closure_3.apply;
+  if (typeof apply === "unknown") {
+    let applyArgumentsResult = HermesBuiltin.applyArguments(self);
+  } else {
+    applyArgumentsResult = apply(self, arguments);
+  }
+  return applyArgumentsResult;
+}
+export function repairConjureGuildHints() {
+  const self = this;
+  const apply = closure_4.apply;
   if (typeof apply === "unknown") {
     let applyArgumentsResult = HermesBuiltin.applyArguments(self);
   } else {

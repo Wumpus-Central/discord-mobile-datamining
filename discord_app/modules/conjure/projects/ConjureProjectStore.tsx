@@ -1,9 +1,9 @@
-// === Module 5425: ConjureProjectStore ===
+// === Module 5423: ConjureProjectStore ===
 
-// Module 5425 (ConjureProjectStore)
+// Module 5423 (ConjureProjectStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -186,8 +186,8 @@ prototype["getIntegrationStatus"] = function getIntegrationStatus(arg0) {
   }
   return value;
 };
-prototype["isProjectDeleting"] = function isProjectDeleting(id) {
-  return set.has(id);
+prototype["isProjectDeleting"] = function isProjectDeleting(c1) {
+  return set.has(c1);
 };
 prototype["getSelectedProjectId"] = function getSelectedProjectId(guildId) {
   value = map2.get(guildId);
@@ -600,22 +600,29 @@ export function canPublishProject(project) {
   return tmp3;
 }
 export function canRemixProject(project) {
-  const currentUser = UserStore.getCurrentUser();
-  let id;
-  if (currentUser != null) {
-    id = currentUser.id;
-  }
-  let isProjectPublicResult = project.owner_user_id === id;
-  if (!isProjectPublicResult) {
-    let result = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
-    if (result) {
-      result = ConjureProjectTypes.isFullConjureProjectRecord(project);
-      const tmp4Result = ConjureProjectTypes;
+  const isExternalAppProjectResult = ConjureProjectTypes.isExternalAppProject(project);
+  let tmp4 = !isExternalAppProjectResult;
+  if (!isExternalAppProjectResult) {
+    const currentUser = UserStore.getCurrentUser();
+    let id;
+    if (currentUser != null) {
+      id = currentUser.id;
     }
-    isProjectPublicResult = result;
+    let isProjectPublicResult = project.owner_user_id === id;
+    if (!isProjectPublicResult) {
+      let result = ConjureProjectTypes.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+      if (result) {
+        result = ConjureProjectTypes.isFullConjureProjectRecord(project);
+        const tmpResult3 = ConjureProjectTypes;
+      }
+      isProjectPublicResult = result;
+      const tmpResult = ConjureProjectTypes;
+    }
+    if (!isProjectPublicResult) {
+      isProjectPublicResult = ConjureProjectTypes.isProjectPublic(project);
+      const tmpResult4 = ConjureProjectTypes;
+    }
+    tmp4 = isProjectPublicResult;
   }
-  if (!isProjectPublicResult) {
-    isProjectPublicResult = ConjureProjectTypes.isProjectPublic(project);
-  }
-  return isProjectPublicResult;
+  return tmp4;
 }

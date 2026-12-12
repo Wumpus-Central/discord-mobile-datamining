@@ -1,6 +1,6 @@
-// === Module 19216: conjurePublishCard ===
+// === Module 19263: conjurePublishCard ===
 
-// Module 19216 (conjurePublishCard)
+// Module 19263 (conjurePublishCard)
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 10945: StickerIcon ===
+// === Module 10958: StickerIcon ===
 
-// Module 10945 (StickerIcon)
+// Module 10958 (StickerIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod10946 from "module_10946" /* 10946 */;
+import _mod10959 from "module_10959" /* 10959 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function StickerIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod10946, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod10959, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

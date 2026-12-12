@@ -1,6 +1,6 @@
-// === Module 10248: useStoreConnectionErrorAlert ===
+// === Module 10255: useStoreConnectionErrorAlert ===
 
-// Module 10248 (useStoreConnectionErrorAlert)
+// Module 10255 (useStoreConnectionErrorAlert)
 import util from "util" /* 1113 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import noop from "module_19" /* 19 */;

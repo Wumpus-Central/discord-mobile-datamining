@@ -1,7 +1,7 @@
-// === Module 11154: guild/GuildUtils ===
+// === Module 11167: guild/GuildUtils ===
 
-// Module 11154 (guild/GuildUtils)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
+// Module 11167 (guild/GuildUtils)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

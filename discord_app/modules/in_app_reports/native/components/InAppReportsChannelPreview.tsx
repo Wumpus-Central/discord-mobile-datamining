@@ -1,15 +1,15 @@
-// === Module 15098: InAppReportsChannelPreview ===
+// === Module 15117: InAppReportsChannelPreview ===
 
-// Module 15098 (InAppReportsChannelPreview)
+// Module 15117 (InAppReportsChannelPreview)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { alignSelf: "stretch", marginHorizontal: 16, marginBottom: 16 }, borderColor: { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY }, title: { lineHeight: 16, marginBottom: 8 }, itemContainer: null, guildInfo: null, guildName: null, channelContainer: null, channelItem: null, channelText: null, channelName: null, channelNameText: null, topic: null };
 let obj3 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
 obj2.itemContainer = { minHeight: 40, borderRadius: nativeDefault.radii.sm, borderWidth: 1, padding: 8 };
@@ -46,7 +46,7 @@ export default function ChannelPreview(stageInstance) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const hexWithOpacityResult = tmp5(5239).hexWithOpacity(tmp.borderColor.color, 0.08);
+    const hexWithOpacityResult = tmp5(5241).hexWithOpacity(tmp.borderColor.color, 0.08);
     if (null != channel) {
       const obj2 = { style: null, children: null };
       const items1 = [, ];
@@ -62,12 +62,12 @@ export default function ChannelPreview(stageInstance) {
       const obj5 = { borderColor: hexWithOpacityResult };
       items3[2] = obj5;
       obj4.style = items3;
-      const obj6 = { guild: stateFromStores, size: tmp5(6707).GuildIconSizes.NORMAL, selected: false };
-      const items4 = [closure_5(tmp2(6707), obj6), ];
+      const obj6 = { guild: stateFromStores, size: tmp5(6708).GuildIconSizes.NORMAL, selected: false };
+      const items4 = [closure_5(tmp2(6708), obj6), ];
       const obj7 = { style: tmp.channelText, children: null };
       const obj8 = { style: tmp.channelName, children: null };
       const obj9 = { size: "sm", color: tmp2(575).colors.ICON_DEFAULT };
-      const items5 = [closure_5(tmp5(6825).VoiceNormalIcon, obj9), ];
+      const items5 = [closure_5(tmp5(6826).VoiceNormalIcon, obj9), ];
       const obj10 = { style: tmp.channelNameText, variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: tmp4 };
       items5[1] = closure_5(tmp5(5762).Text, obj10);
       obj8.children = items5;
@@ -80,7 +80,7 @@ export default function ChannelPreview(stageInstance) {
       items2[1] = closure_6(View, obj4);
       obj2.children = items2;
       let obj12 = obj2;
-      const tmp2Result = tmp2(6707);
+      const tmp2Result = tmp2(6708);
     } else {
       obj12 = { style: tmp.container, children: null };
       const obj13 = { style: tmp.title, accessibilityRole: "header", variant: "body-xs/semibold", children: null };
@@ -93,8 +93,8 @@ export default function ChannelPreview(stageInstance) {
       items8[1] = obj15;
       obj14.style = items8;
       const obj16 = { style: tmp.guildInfo, children: null };
-      const obj17 = { guild: stateFromStores, size: tmp5(6707).GuildIconSizes.XXSMALL, selected: false };
-      const items9 = [closure_5(tmp2(6707), obj17), ];
+      const obj17 = { guild: stateFromStores, size: tmp5(6708).GuildIconSizes.XXSMALL, selected: false };
+      const items9 = [closure_5(tmp2(6708), obj17), ];
       const obj18 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };
       items9[1] = closure_5(tmp5(5762).Text, obj18);
       obj16.children = items9;
@@ -104,7 +104,7 @@ export default function ChannelPreview(stageInstance) {
       obj14.children = items10;
       items7[1] = closure_6(View, obj14);
       obj12.children = items7;
-      const tmp2Result2 = tmp2(6707);
+      const tmp2Result2 = tmp2(6708);
     }
     return closure_6(View, obj12);
   }

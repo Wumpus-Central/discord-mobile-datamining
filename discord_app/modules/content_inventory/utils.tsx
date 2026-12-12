@@ -1,12 +1,12 @@
-// === Module 8700: utils ===
+// === Module 8705: utils ===
 
-// Module 8700 (utils)
+// Module 8705 (utils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8696 */;
-import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8701 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8701 */;
+import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8706 */;
 import size from "module_2" /* 2 */;
 
 function calculateTimestampDurations(end, now) {

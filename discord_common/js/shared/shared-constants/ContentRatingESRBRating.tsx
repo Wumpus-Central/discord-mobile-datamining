@@ -1,6 +1,6 @@
-// === Module 6841: ContentRatingESRBRating ===
+// === Module 6842: ContentRatingESRBRating ===
 
-// Module 6841 (ContentRatingESRBRating)
+// Module 6842 (ContentRatingESRBRating)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3, 4, 5, 6]), IS_ADULT_ONLY: null };

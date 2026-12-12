@@ -1,19 +1,19 @@
-// === Module 10851: ConjurePublishActionCreators ===
+// === Module 10858: ConjurePublishActionCreators ===
 
-// Module 10851 (ConjurePublishActionCreators)
+// Module 10858 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7875 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7887 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10834 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 10853 */;
-import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10855 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7845 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7846 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7880 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7892 */;
+import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10860 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10835 */;
-import FramesStore from "FramesStore" /* 5436 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7815 */;
+import FramesStore from "FramesStore" /* 5434 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 
 require = fn;
 function unpublishProject() {
@@ -37,7 +37,7 @@ let closure_11 = async function _unpublishProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -60,7 +60,7 @@ let closure_11 = async function _unpublishProject(arg0) {
           ({ guildId: closure_130_1, alsoRemovePreviewBot: closure_130_2, deleteChannels: closure_130_3 } = closure_1);
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp8) {
         if (arg0 === 1) {
@@ -123,7 +123,7 @@ let closure_12 = async function _unpublishLiveApp(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -223,7 +223,7 @@ let closure_13 = async function _refreshPublishedProject(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -258,7 +258,7 @@ let closure_13 = async function _refreshPublishedProject(arg0) {
           closure_130_15 = undefined;
           c4 = 1;
           c5 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {
@@ -426,7 +426,7 @@ let closure_16 = async function _refreshPublishedApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -492,7 +492,7 @@ let closure_16 = async function _refreshPublishedApplication() {
             })(closure_131_3);
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp27) {
         c6 = tmp;

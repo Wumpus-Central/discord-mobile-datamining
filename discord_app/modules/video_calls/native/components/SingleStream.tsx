@@ -1,12 +1,12 @@
-// === Module 14521: SingleStream ===
+// === Module 14538: SingleStream ===
 
-// Module 14521 (SingleStream)
+// Module 14538 (SingleStream)
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
-import StreamTileDefault from "StreamTile" /* 14262 */;
+import StreamTileDefault from "StreamTile" /* 14279 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const ChannelCallStore = fn(9918);
+const ChannelCallStore = fn(9925);
 ({ toggleFocus: c3, resetFocus: closure_4 } = ChannelCallStore);
 const jsx = fn(21).jsx;
 const size = fn(2);
@@ -16,7 +16,7 @@ export default function SingleStream(channel) {
   channel = channel.channel;
   const obj = {
     gestureEnabled: true,
-    resizeMode: channel(14270).ResizeMode.CONTAIN,
+    resizeMode: channel(14287).ResizeMode.CONTAIN,
     onSingleTap() {
       closure_1_3();
     },
@@ -29,7 +29,7 @@ export default function SingleStream(channel) {
   };
   return jsx(StreamTileDefault, {
     gestureEnabled: true,
-    resizeMode: channel(14270).ResizeMode.CONTAIN,
+    resizeMode: channel(14287).ResizeMode.CONTAIN,
     onSingleTap() {
       closure_1_3();
     },

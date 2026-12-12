@@ -1,6 +1,6 @@
-// === Module 19690: ? ===
+// === Module 19737: ? ===
 
-// Module 19690
+// Module 19737
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CompassSpotIllustration-3x.png.js");

@@ -1,16 +1,16 @@
-// === Module 8340: useUserLinks ===
+// === Module 8345: useUserLinks ===
 
-// Module 8340 (useUserLinks)
+// Module 8345 (useUserLinks)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8403 */;
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8408 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const FamilyCenterConstants = fn(8342);
+const FamilyCenterConstants = fn(8347);
 ({ ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER: closure_6, FAMILY_CENTER_REQUEST_QR_CODE_URL: metroImportDefault, MAX_PARENT_TO_TEEN_ACTIVE_CONNECTIONS: closure_8, MAX_TEEN_TO_PARENT_ACTIVE_CONNECTIONS: closure_9, PENDING_LINK_REQUEST_TIMESTAMP_FORMATTER: closure_10, UserLinkStatus: closure_11, UserLinkType: closure_12 } = FamilyCenterConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/parent_tools/hooks/useUserLinks.tsx");
@@ -321,8 +321,8 @@ export function useActivityWindowTimeStamp(activityWindowTimestampFormatter) {
   if (null != stateFromStores) {
     const _Date = Date;
     const date = new Date(stateFromStores);
-    result = tmp(8405).formatUserActivityTimestamp(date.getTime(), () => closure_0, 7);
-    const tmpResult = tmp(8405);
+    result = tmp(8410).formatUserActivityTimestamp(date.getTime(), () => closure_0, 7);
+    const tmpResult = tmp(8410);
   }
   return result;
 }
@@ -334,8 +334,8 @@ export function useLinkTimestampText(id, status) {
     return null;
   } else {
     const _Date = Date;
-    tmp(8405).formatLinkTimestamp(Date.parse(stateFromStores), status === constants.PENDING ? closure_10 : closure_6);
-    const tmpResult = tmp(8405);
+    tmp(8410).formatLinkTimestamp(Date.parse(stateFromStores), status === constants.PENDING ? closure_10 : closure_6);
+    const tmpResult = tmp(8410);
   }
   const obj = require("useStateFromStores");
   tmp = _require;

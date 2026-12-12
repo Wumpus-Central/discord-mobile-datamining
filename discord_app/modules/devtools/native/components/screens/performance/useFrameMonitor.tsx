@@ -1,7 +1,7 @@
-// === Module 17906: useFrameMonitor ===
+// === Module 17944: useFrameMonitor ===
 
-// Module 17906 (useFrameMonitor)
-import startFrameMonitor from "startFrameMonitor" /* 17904 */;
+// Module 17944 (useFrameMonitor)
+import startFrameMonitor from "startFrameMonitor" /* 17942 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,8 +1,8 @@
-// === Module 16359: notifications/NotificationSettingsUtils ===
+// === Module 16387: notifications/NotificationSettingsUtils ===
 
-// Module 16359 (notifications/NotificationSettingsUtils)
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15616 */;
-import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 16360 */;
+// Module 16387 (notifications/NotificationSettingsUtils)
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15638 */;
+import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 16388 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,7 +20,7 @@ function getNamedExperiment(experiment) {
     return tmp;
   }
 }
-const NotificationSettingsConstants = fn(16355);
+const NotificationSettingsConstants = fn(16383);
 ({ NOTIF_CATEGORIES: closure_4, NOTIF_SETTING_MAPPING: hasOwnProperty, NOTIF_SETTING_REDESIGN_MAPPING: closure_6, NOTIF_SETTINGS: metroImportDefault } = NotificationSettingsConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/notifications/NotificationSettingsUtils.tsx");

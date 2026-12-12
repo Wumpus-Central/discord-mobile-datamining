@@ -1,16 +1,16 @@
-// === Module 16704: GuildSelectComponentActionSheet ===
+// === Module 16733: GuildSelectComponentActionSheet ===
 
-// Module 16704 (GuildSelectComponentActionSheet)
+// Module 16733 (GuildSelectComponentActionSheet)
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6181 */;
-import SelectComponentActionSheetDefault from "SelectComponentActionSheet" /* 12412 */;
+import SelectComponentActionSheetDefault from "SelectComponentActionSheet" /* 12427 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_10 = createStyles.createStyles({ guildIdentity: { flexDirection: "row", alignItems: "center" }, iconContainer: { marginRight: 16 }, avatar: { marginRight: 4 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/interaction_components/native/components/GuildSelectComponentActionSheet.tsx");

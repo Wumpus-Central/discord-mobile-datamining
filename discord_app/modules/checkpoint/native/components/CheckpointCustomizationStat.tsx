@@ -1,6 +1,6 @@
-// === Module 12922: CheckpointCustomizationStat ===
+// === Module 12937: CheckpointCustomizationStat ===
 
-// Module 12922 (CheckpointCustomizationStat)
+// Module 12937 (CheckpointCustomizationStat)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,25 +8,25 @@ import _modDef3567 from "module_3567" /* 3567 */;
 import _modDef3599 from "module_3599" /* 3599 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6544 */;
-import ChatIcon from "ChatIcon" /* 6795 */;
-import GameControllerIcon from "GameControllerIcon" /* 7919 */;
-import CalendarIcon from "CalendarIcon" /* 9273 */;
-import ServerIcon from "ServerIcon" /* 10791 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12639 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12647 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12856 */;
-import CheckpointTextDefault from "CheckpointText" /* 12857 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12887 */;
-import CheckpointTagDefault from "CheckpointTag" /* 12896 */;
+import ChatIcon from "ChatIcon" /* 6796 */;
+import GameControllerIcon from "GameControllerIcon" /* 7924 */;
+import CalendarIcon from "CalendarIcon" /* 9278 */;
+import ServerIcon from "ServerIcon" /* 10799 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12654 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12662 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12871 */;
+import CheckpointTextDefault from "CheckpointText" /* 12872 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12902 */;
+import CheckpointTagDefault from "CheckpointTag" /* 12911 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12622 */;
+import CheckpointStore from "CheckpointStore" /* 12637 */;
 
 require = fn;
 const View = fn(17).View;
 const CHECKPOINT_PRIMARY = fn(6173).CHECKPOINT_PRIMARY;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { stat: { maxWidth: 144, alignItems: "flex-start" }, label: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, labelText: { flexShrink: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

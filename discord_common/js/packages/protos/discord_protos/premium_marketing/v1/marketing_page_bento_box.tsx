@@ -1,8 +1,8 @@
-// === Module 9666: marketing_page_bento_box ===
+// === Module 9671: marketing_page_bento_box ===
 
-// Module 9666 (marketing_page_bento_box)
+// Module 9671 (marketing_page_bento_box)
 import _mod1198 from "module_1198" /* 1198 */;
-import theme_aware_asset from "theme_aware_asset" /* 9640 */;
+import theme_aware_asset from "theme_aware_asset" /* 9645 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

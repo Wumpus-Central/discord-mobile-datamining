@@ -1,17 +1,17 @@
-// === Module 11137: PremiumFeatureUpsell ===
+// === Module 11150: PremiumFeatureUpsell ===
 
-// Module 11137 (PremiumFeatureUpsell)
+// Module 11150 (PremiumFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8759 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10024 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10027 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10031 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10034 */;
 import noop from "module_19" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 
 require = fn;
 function PremiumFeatureUpsellPill(featureName) {
@@ -150,7 +150,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const Gradients = fn(6043).Gradients;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = { container: { flexDirection: "row", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.round, padding: nativeDefault.space.PX_12, justifyContent: "space-between" }, containerShadow: null, nitroWheel: null, labelContainer: null, text: null, nitroWheelButton: null, nitroWheelIcon: null, nitroWheelDisabled: null, button: null, gradient: null };
   const obj3 = {};

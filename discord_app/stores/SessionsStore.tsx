@@ -1,6 +1,6 @@
-// === Module 5446: SessionsStore ===
+// === Module 5444: SessionsStore ===
 
-// Module 5446 (SessionsStore)
+// Module 5444 (SessionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

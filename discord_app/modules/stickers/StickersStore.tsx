@@ -3,11 +3,11 @@
 // Module 6159 (StickersStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
-import TryLoad from "TryLoad" /* 5140 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
+import TryLoad from "TryLoad" /* 5142 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5095 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import GuildStickersStore from "GuildStickersStore" /* 6160 */;
 import StickersPackStore from "StickersPackStore" /* 6162 */;
 
@@ -33,7 +33,7 @@ let closure_11 = async function _loadSavedGuildStickers() {
       const obj4 = { value, done: true };
       return obj4;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

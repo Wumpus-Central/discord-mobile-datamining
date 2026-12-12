@@ -1,14 +1,14 @@
-// === Module 15918: UserProfileGameFriendsCard ===
+// === Module 15945: UserProfileGameFriendsCard ===
 
-// Module 15918 (UserProfileGameFriendsCard)
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7672 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13648 */;
+// Module 15945 (UserProfileGameFriendsCard)
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7673 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13664 */;
 import noop from "module_19" /* 19 */;
 
-const UserProfileCardDefault = tmp2(7717);
+const UserProfileCardDefault = tmp2(7718);
 const require = fn;
 let jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_4 = createStyles.createStyles({ card: { flexDirection: "column" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileGameFriendsCard.tsx");

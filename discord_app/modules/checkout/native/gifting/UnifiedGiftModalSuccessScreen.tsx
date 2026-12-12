@@ -1,17 +1,17 @@
-// === Module 13936: UnifiedGiftModalSuccessScreen ===
+// === Module 13953: UnifiedGiftModalSuccessScreen ===
 
-// Module 13936 (UnifiedGiftModalSuccessScreen)
+// Module 13953 (UnifiedGiftModalSuccessScreen)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { alertContainer: { paddingHorizontal: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_24, alignItems: "center" }, image: { position: "relative", top: -50 }, title: null, description: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_24, alignItems: "center" };
 obj2.title = { marginTop: -nativeDefault.space.PX_24, marginBottom: nativeDefault.space.PX_8 };
@@ -30,7 +30,7 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
     onClose();
     if (null != giftBadgeProgress) {
       const obj2 = { giftBadgeProgress: tmp2 };
-      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13948, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
+      ModalActionCreatorsDefault.pushLazy(asyncRequireImpl(13965, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
     }
   }, items);
   const items1 = [onClose];
@@ -39,7 +39,7 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
     openUserSettings.openUserSettings({ screen: UserSettingsSections.PREMIUM_GIFTING, params: {} });
   }, items1);
   let obj = { onClose: callback, noDefaultButtons: true, style: tmp.alertContainer, children: null };
-  const tmp4 = giftBadgeProgress(13937).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
+  const tmp4 = giftBadgeProgress(13954).GIFT_STYLE_IMG[giftBadgeProgress.giftStyle];
   const tmp8 = onClose(5794);
   const items2 = [closure_5(onClose(5958), { source: tmp4, style: tmp.image }), , , ];
   const obj3 = { variant: "heading-lg/semibold", style: tmp.title, children: null };

@@ -1,16 +1,16 @@
-// === Module 13979: GiftingPostPurchaseBadgeSection ===
+// === Module 13996: GiftingPostPurchaseBadgeSection ===
 
-// Module 13979 (GiftingPostPurchaseBadgeSection)
+// Module 13996 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2977 from "module_2977" /* 2977 */;
 import _modDef2983 from "module_2983" /* 2983 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import _modDef8649 from "module_8649" /* 8649 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10498 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13973 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13980 */;
+import _modDef8654 from "module_8654" /* 8654 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13990 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13997 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -106,7 +106,7 @@ function GiftingBadgeTierTrack(tiers) {
       num = first / tiers.length;
     }
   }
-  const findIndexResult = tiers.findIndex((state) => state.state === ref(13980).TierState.CURRENT);
+  const findIndexResult = tiers.findIndex((state) => state.state === ref(13997).TierState.CURRENT);
   c6 = findIndexResult;
   items = [first > 0 && result > first, findIndexResult, first, result];
   const callback = obj.useCallback((nativeEvent) => {
@@ -137,10 +137,10 @@ function GiftingBadgeTierTrack(tiers) {
 }
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-let closure_7 = fn(8901).getSingleRequirementThreshold;
+let closure_7 = fn(8906).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { tiers: { flexGrow: 1, paddingVertical: nativeDefault.space.PX_12 }, tier: { alignItems: "center" }, tierTrack: null, connector: null, connectorIncoming: null, connectorOutgoing: null, connectorSpacer: null, connectorFill: null, tierFrame: null, tierFrameCurrent: null, tierFrameLocked: null, tierIconLocked: null, tierLabel: null, footer: null };
 let obj3 = { flexGrow: 1, paddingVertical: nativeDefault.space.PX_12 };
 obj2.tierTrack = { flexDirection: "row", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_4 };
@@ -181,7 +181,7 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     let tmp9Result = null != isExpanded;
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: null };
-      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8649, text: null, onPress: null };
+      const obj9 = { variant: "primary", size: "sm", grow: true, icon: _modDef8654, text: null, onPress: null };
       const intl = util.intl;
       obj9.text = intl.string(_modDef2983.pDCIPB);
       obj9.onPress = onSendGift;

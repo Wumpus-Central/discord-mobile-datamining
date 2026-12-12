@@ -1,9 +1,9 @@
-// === Module 8079: IdCardIcon ===
+// === Module 8084: IdCardIcon ===
 
-// Module 8079 (IdCardIcon)
+// Module 8084 (IdCardIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod8080 from "module_8080" /* 8080 */;
+import _mod8085 from "module_8085" /* 8085 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function IdCardIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8080, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8085, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

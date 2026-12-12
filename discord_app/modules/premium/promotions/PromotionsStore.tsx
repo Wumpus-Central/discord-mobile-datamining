@@ -1,20 +1,20 @@
-// === Module 9629: PromotionsStore ===
+// === Module 9634: PromotionsStore ===
 
-// Module 9629 (PromotionsStore)
+// Module 9634 (PromotionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9632 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9633 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9679 */;
-import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9689 */;
-import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9690 */;
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9637 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9638 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9685 */;
+import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9695 */;
+import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9696 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import PromotionRecord from "PromotionRecord" /* 9630 */;
+import PromotionRecord from "PromotionRecord" /* 9635 */;
 import UserStore from "UserStore" /* 1389 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9631 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9636 */;
 
 require = fn;
 function createEmptyPromotionsByType() {
@@ -391,14 +391,6 @@ prototype["getActiveMarketingComponentsBySurfaceUnprioritized"] = function getAc
     return [];
   }
   obj = MarketingSurfaceTypeUtils;
-};
-prototype["hasPromotion"] = function hasPromotion(arg0) {
-  closure_0 = arg0;
-  let values = Object.values(closure_15);
-  return values.some((item) => {
-    const values = Object.values(item);
-    return values.some((promotionKey) => promotionKey.promotionKey === closure_1_0);
-  });
 };
 prototype["getPromotionsByPartner"] = function getPromotionsByPartner(arg0) {
   closure_0 = arg0;

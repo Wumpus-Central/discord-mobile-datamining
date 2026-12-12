@@ -1,6 +1,6 @@
-// === Module 13673: GuildPromptsStore ===
+// === Module 13689: GuildPromptsStore ===
 
-// Module 13673 (GuildPromptsStore)
+// Module 13689 (GuildPromptsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

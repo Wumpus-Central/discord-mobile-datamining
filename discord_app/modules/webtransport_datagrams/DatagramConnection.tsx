@@ -1,9 +1,9 @@
-// === Module 15546: DatagramConnection ===
+// === Module 15568: DatagramConnection ===
 
-// Module 15546 (DatagramConnection)
+// Module 15568 (DatagramConnection)
 import RTCConnectionEvent from "RTCConnectionEvent" /* 5567 */;
-import DatagramEvent from "DatagramEvent" /* 15547 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5477 */;
+import DatagramEvent from "DatagramEvent" /* 15569 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5475 */;
 
 require = fn;
 const React2 = { Closed: 0, [0]: "Closed", Connecting: 1, [1]: "Connecting", Connected: 2, [2]: "Connected" };

@@ -1,13 +1,13 @@
-// === Module 16418: providers ===
+// === Module 16446: providers ===
 
-// Module 16418 (providers)
+// Module 16446 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7689 */;
-import RPCErrorDefault from "RPCError" /* 7790 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14338 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7690 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14355 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 
 require = fn;
 let closure_10 = async function _refreshProviderAccessToken() {
@@ -163,7 +163,7 @@ let closure_11 = asyncGeneratorStep(async (arg0) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -189,7 +189,7 @@ let closure_11 = asyncGeneratorStep(async (arg0) => {
           closure_129_5 = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp5) {
         if (arg0 === 1) {

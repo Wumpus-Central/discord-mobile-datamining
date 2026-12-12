@@ -1,19 +1,19 @@
-// === Module 19932: BundleAbstractUI ===
+// === Module 19979: BundleAbstractUI ===
 
-// Module 19932 (BundleAbstractUI)
-import assetHelpers from "assetHelpers" /* 6956 */;
-import _modDef19933 from "module_19933" /* 19933 */;
-import _modDef19934 from "module_19934" /* 19934 */;
-import _modDef19935 from "module_19935" /* 19935 */;
+// Module 19979 (BundleAbstractUI)
+import assetHelpers from "assetHelpers" /* 6957 */;
+import _modDef19980 from "module_19980" /* 19980 */;
+import _modDef19981 from "module_19981" /* 19981 */;
+import _modDef19982 from "module_19982" /* 19982 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef19933 }, 3: null };
-let obj2 = { uri: _modDef19933 };
-obj[2] = { uri: _modDef19934 };
-const obj3 = { uri: _modDef19934 };
-obj[3] = { uri: _modDef19935 };
+let obj = { 1: null, 2: { uri: _modDef19980 }, 3: null };
+let obj2 = { uri: _modDef19980 };
+obj[2] = { uri: _modDef19981 };
+const obj3 = { uri: _modDef19981 };
+obj[3] = { uri: _modDef19982 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BundleAbstractUI.native.tsx");
 

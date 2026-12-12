@@ -1,6 +1,6 @@
-// === Module 14094: ? ===
+// === Module 14111: ? ===
 
-// Module 14094
+// Module 14111
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/LaptopSpotIllustration-2x.png.js");

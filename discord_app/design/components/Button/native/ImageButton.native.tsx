@@ -1,6 +1,6 @@
-// === Module 10779: ImageButton ===
+// === Module 10787: ImageButton ===
 
-// Module 10779 (ImageButton)
+// Module 10787 (ImageButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;
@@ -10,7 +10,7 @@ import ButtonConstants from "ButtonConstants" /* 5781 */;
 import ButtonHooks from "ButtonHooks" /* 5782 */;
 import Button_BaseButton from "Button/BaseButton" /* 5784 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import BaseIconButton from "BaseIconButton" /* 6861 */;
+import BaseIconButton from "BaseIconButton" /* 6862 */;
 import noop from "module_19" /* 19 */;
 
 const _modDef1659 = _mod1659;
@@ -19,7 +19,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_7 = createStyles.createStyles((arg0, arg1, arg2) => {
   let MEDIUM_BUTTON_PADDING = ButtonConstants.LARGE_BUTTON_PADDING;
   if ("sm" === arg0) {

@@ -1,6 +1,6 @@
-// === Module 8889: useGetIsMounted ===
+// === Module 8894: useGetIsMounted ===
 
-// Module 8889 (useGetIsMounted)
+// Module 8894 (useGetIsMounted)
 import noop from "module_19" /* 19 */;
 
 const size = fn(2);

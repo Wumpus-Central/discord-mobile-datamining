@@ -1,8 +1,8 @@
-// === Module 20640: SoundboardAudioNative ===
+// === Module 20685: SoundboardAudioNative ===
 
-// Module 20640 (SoundboardAudioNative)
+// Module 20685 (SoundboardAudioNative)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5199 */;
+import DeviceUtils from "DeviceUtils" /* 5201 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -34,7 +34,7 @@ let closure_8 = async function _checkOpusEncoderAvailable(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -107,7 +107,7 @@ let closure_11 = async function _isSoundboardSoundCreationSupported() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -206,7 +206,7 @@ export function useIsSoundboardSoundCreationSupported() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -240,7 +240,7 @@ export function useIsSoundboardSoundCreationSupported() {
               tmp2(closure_128_0);
             }
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp13) {
           c3 = tmp;

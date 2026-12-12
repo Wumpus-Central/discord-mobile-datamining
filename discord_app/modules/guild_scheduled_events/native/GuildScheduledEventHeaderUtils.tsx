@@ -1,12 +1,12 @@
-// === Module 9270: GuildScheduledEventHeaderUtils ===
+// === Module 9275: GuildScheduledEventHeaderUtils ===
 
-// Module 9270 (GuildScheduledEventHeaderUtils)
+// Module 9275 (GuildScheduledEventHeaderUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
-import _modDef8266 from "module_8266" /* 8266 */;
-import _modDef9271 from "module_9271" /* 9271 */;
-import _modDef9272 from "module_9272" /* 9272 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
+import _modDef8271 from "module_8271" /* 8271 */;
+import _modDef9276 from "module_9276" /* 9276 */;
+import _modDef9277 from "module_9277" /* 9277 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 import size from "module_2" /* 2 */;
 
@@ -29,12 +29,12 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
   }
   const tmp7 = React3(event);
   const ICON_SUBTLE = nativeDefault.colors.ICON_SUBTLE;
-  let tmp8Result = _modDef9271;
+  let tmp8Result = _modDef9276;
   if (tmp4) {
     const intl4 = util.intl;
     let stringResult = intl4.string(util.t["X2K3/4"]);
     if (isStage) {
-      tmp8Result = _modDef8266;
+      tmp8Result = _modDef8271;
     }
     let entity_type;
     if (event != null) {
@@ -48,11 +48,11 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     let stringResult1 = stringResult;
     let tmp8Result3 = tmp8Result;
   } else if (tmp7) {
-    tmp8Result3 = _modDef9272;
+    tmp8Result3 = _modDef9277;
     stringResult1 = startDateTimeString;
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
   } else if (currentOrPastEvent) {
-    tmp8Result3 = _modDef9272;
+    tmp8Result3 = _modDef9277;
     const intl3 = util.intl;
     stringResult1 = intl3.string(util.t.WINqKV);
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
@@ -70,9 +70,9 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
         formatToPlainStringResult = intl.string(util.t.WINqKV);
       }
       stringResult1 = formatToPlainStringResult;
-      tmp8Result3 = _modDef9272;
+      tmp8Result3 = _modDef9277;
       ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
-      const tmp8Result4 = _modDef9272;
+      const tmp8Result4 = _modDef9277;
     }
   }
   if (isCanceled) {

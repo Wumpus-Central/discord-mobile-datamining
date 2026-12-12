@@ -1,9 +1,9 @@
-// === Module 15812: UserProfileActivityVoiceChannelUsers ===
+// === Module 15839: UserProfileActivityVoiceChannelUsers ===
 
-// Module 15812 (UserProfileActivityVoiceChannelUsers)
+// Module 15839 (UserProfileActivityVoiceChannelUsers)
 import util from "util" /* 1113 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 13620 */;
+import UserProfileStackedActionSheet from "UserProfileStackedActionSheet" /* 13636 */;
 import noop from "module_19" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
 
@@ -14,8 +14,8 @@ function UserRow(user) {
   user = user.user;
   const channel = user.channel;
   ({ onPress, start, end } = user);
-  const avatarDecoration = user(9932).useAvatarDecoration(user, channel.guild_id);
-  const obj = user(9932);
+  const avatarDecoration = user(9939).useAvatarDecoration(user, channel.guild_id);
+  const obj = user(9939);
   items = [PresenceStore];
   const stateFromStoresObject = user(504).useStateFromStoresObject(items, () => ({ status: PresenceStore.getStatus(user.id), isMobileOnline: PresenceStore.isMobileOnline(user.id), isVROnline: PresenceStore.isVROnline(user.id) }));
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
@@ -25,7 +25,7 @@ function UserRow(user) {
   obj3.icon = jsx(user(1188).Avatar, { user, avatarDecoration, size: user(1188).AvatarSizes.REFRESH_MEDIUM_32, guildId: channel.guild_id, status, isMobileOnline, isVROnline, autoStatusCutout: true });
   obj3.start = start;
   obj3.end = end;
-  return jsx(user(6856).TableRow, { onPress, label: null, icon: null, start: null, end: null });
+  return jsx(user(6857).TableRow, { onPress, label: null, icon: null, start: null, end: null });
 }
 const jsx = fn(21).jsx;
 const size = fn(2);

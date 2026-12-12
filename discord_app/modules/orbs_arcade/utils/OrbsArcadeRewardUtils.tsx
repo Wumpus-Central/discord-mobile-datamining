@@ -1,8 +1,8 @@
-// === Module 17155: OrbsArcadeRewardUtils ===
+// === Module 17186: OrbsArcadeRewardUtils ===
 
-// Module 17155 (OrbsArcadeRewardUtils)
+// Module 17186 (OrbsArcadeRewardUtils)
 import util from "util" /* 1113 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17156 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17187 */;
 import size from "module_2" /* 2 */;
 
 function getOrbsArcadeRewardStatus(reward, gameState, ownedRewardSkuIds) {
@@ -108,18 +108,18 @@ export function isOrbsArcadeEnrollmentOver(gameState) {
   }
   return tmp;
 }
-export function mustClaimOrbsArcadeRewardsToPlay(gameStateForGame) {
-  let someResult = null != gameStateForGame.expiresAt;
+export function mustClaimOrbsArcadeRewardsToPlay(stateFromStores) {
+  let someResult = null != stateFromStores.expiresAt;
   if (someResult) {
     const _Date = Date;
     const _Date2 = Date;
-    const parsed = Date.parse(gameStateForGame.expiresAt);
+    const parsed = Date.parse(stateFromStores.expiresAt);
     someResult = parsed <= Date.now();
   }
   if (someResult) {
     let rewardGrants;
-    if (gameStateForGame != null) {
-      rewardGrants = gameStateForGame.rewardGrants;
+    if (stateFromStores != null) {
+      rewardGrants = stateFromStores.rewardGrants;
     }
     if (rewardGrants == null) {
       rewardGrants = {};

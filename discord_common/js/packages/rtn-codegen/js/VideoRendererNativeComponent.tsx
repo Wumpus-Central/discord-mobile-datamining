@@ -1,6 +1,6 @@
-// === Module 14279: VideoRendererNativeComponent ===
+// === Module 14296: VideoRendererNativeComponent ===
 
-// Module 14279 (VideoRendererNativeComponent)
+// Module 14296 (VideoRendererNativeComponent)
 import _mod17 from "module_17" /* 17 */;
 import weakSet from "weakSet" /* 106 */;
 import module_65 from "module_65" /* 65 */;

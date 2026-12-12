@@ -1,14 +1,14 @@
-// === Module 9941: useShouldForcePipOrientation ===
+// === Module 9948: useShouldForcePipOrientation ===
 
-// Module 9941 (useShouldForcePipOrientation)
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9928 */;
-import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 9942 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+// Module 9948 (useShouldForcePipOrientation)
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9935 */;
+import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 9949 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const CallConstants = fn(5449);
+const CallConstants = fn(5447);
 ({ isStreamParticipant: closure_6, ParticipantTypes: metroImportDefault } = CallConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_calls/native/components/useShouldForcePipOrientation.tsx");
@@ -77,17 +77,17 @@ export function useShouldForcePipOrientation(channel) {
   if (null != focusedEmbeddedActivityParticipant) {
     if (closure_6(focusedEmbeddedActivityParticipant)) {
       if (null == stateFromStores) {
-        return tmp2(8978).OrientationType.LANDSCAPE;
+        return tmp2(8983).OrientationType.LANDSCAPE;
       }
     }
   }
   if (activityLockOrientation === channel(2151).EmbeddedActivityOrientationLockState.LANDSCAPE) {
-    OrientationType = tmp2(8978).OrientationType;
+    OrientationType = tmp2(8983).OrientationType;
     let LANDSCAPE = OrientationType.LANDSCAPE;
   } else {
     LANDSCAPE = null;
     if (activityLockOrientation === tmp2(2151).EmbeddedActivityOrientationLockState.PORTRAIT) {
-      LANDSCAPE = tmp2(8978).OrientationType.PORTRAIT;
+      LANDSCAPE = tmp2(8983).OrientationType.PORTRAIT;
     }
   }
   const obj3 = channel(504);

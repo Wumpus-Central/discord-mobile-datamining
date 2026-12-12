@@ -1,7 +1,7 @@
 // === Module 5587: NetworkQuality ===
 
 // Module 5587 (NetworkQuality)
-import TimeUtils from "TimeUtils" /* 5457 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
 import NetworkStore from "NetworkStore" /* 5588 */;
 
 require = fn;

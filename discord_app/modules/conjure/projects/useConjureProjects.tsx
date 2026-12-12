@@ -1,16 +1,16 @@
-// === Module 19142: useConjureProjects ===
+// === Module 19189: useConjureProjects ===
 
-// Module 19142 (useConjureProjects)
+// Module 19189 (useConjureProjects)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 
@@ -39,16 +39,16 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
     const _location = nextExpiry;
     function add(item10063, owned) {
       if (!set.has(item10063.id)) {
-        const result = nextExpiry(5428).conjureProjectGuildId(item10063);
+        const result = nextExpiry(5426).conjureProjectGuildId(item10063);
         if (null == result) {
           set.add(item10063.id);
           let num = closure_2_10.getFinishedAt(item10063.id);
           const isThinkingResult = closure_2_10.isThinking(item10063.id);
           const obj4 = { thinking: isThinkingResult, finishedAt: num, now };
-          const conjureActivityResult = nextExpiry(5428).conjureActivity(obj4);
+          const conjureActivityResult = nextExpiry(5426).conjureActivity(obj4);
           if ("done" === conjureActivityResult) {
             if (null != num) {
-              const sum = num + nextExpiry(5428).CONJURE_DONE_WINDOW_MS;
+              const sum = num + nextExpiry(5426).CONJURE_DONE_WINDOW_MS;
               bound = sum;
               if (null != bound) {
                 const _Math = Math;
@@ -92,7 +92,7 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
           }
           obj5.sortTime = num;
           items.push(obj5);
-          const tmpResult = nextExpiry(5428);
+          const tmpResult = nextExpiry(5426);
         } else {
           value = map.get(result);
           if (null == value) {
@@ -103,7 +103,7 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
             const tmpResult2 = nextExpiry(5627);
           }
         }
-        const obj2 = nextExpiry(5428);
+        const obj2 = nextExpiry(5426);
       }
     }
     function isEnabled(id) {
@@ -144,7 +144,7 @@ export function useConjureProjects(ConjureClarificationProjectPicker) {
       }
       continue;
     }
-    let obj2 = { entries: _location(5428).sortConjureProjects(items), nextExpiry: bound };
+    let obj2 = { entries: _location(5426).sortConjureProjects(items), nextExpiry: bound };
     return obj2;
   })(nextExpiry), items1, conjureEntriesEqual);
   nextExpiry = stateFromStores.nextExpiry;

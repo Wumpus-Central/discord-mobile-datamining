@@ -1,23 +1,23 @@
-// === Module 13684: GuildDirectoryNicknameUpsellModal ===
+// === Module 13700: GuildDirectoryNicknameUpsellModal ===
 
-// Module 13684 (GuildDirectoryNicknameUpsellModal)
+// Module 13700 (GuildDirectoryNicknameUpsellModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import useInitialValueDefault from "useInitialValue" /* 6718 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 6968 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
-import GuildPromptsActionCreatorsDefault from "GuildPromptsActionCreators" /* 13675 */;
-import GuildDirectoryNicknameUpsellModalActionCreatorsDefault from "GuildDirectoryNicknameUpsellModalActionCreators" /* 13683 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import useInitialValueDefault from "useInitialValue" /* 6719 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 6969 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
+import GuildPromptsActionCreatorsDefault from "GuildPromptsActionCreators" /* 13691 */;
+import GuildDirectoryNicknameUpsellModalActionCreatorsDefault from "GuildDirectoryNicknameUpsellModalActionCreators" /* 13699 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = globalThis.__r;
 const GuildIconDefault = GuildIcon;
@@ -131,12 +131,12 @@ function GuildDirectoryNicknameUpsell(arg0) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_6, ScrollView: metroImportDefault } = get_ActivityIndicator);
-const GuildPrompts = fn(13674).GuildPrompts;
+const GuildPrompts = fn(13690).GuildPrompts;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
-let obj2 = { container: { flex: 1, flexGrow: 2, marginTop: fn(6942).NAV_BAR_HEIGHT }, guildIcon: { alignSelf: "center", marginTop: 16 }, title: { marginBottom: 8, textAlign: "center" }, description: { textAlign: "center" }, header: { alignItems: "center", justifyContent: "center", padding: 16 }, input: { marginHorizontal: 16 }, redesignTextInput: null, redesignGrowSpacing: null, redesignButtonContainer: null };
-let obj3 = { flex: 1, flexGrow: 2, marginTop: fn(6942).NAV_BAR_HEIGHT };
+const createStyles = fn(5244);
+let obj2 = { container: { flex: 1, flexGrow: 2, marginTop: fn(6943).NAV_BAR_HEIGHT }, guildIcon: { alignSelf: "center", marginTop: 16 }, title: { marginBottom: 8, textAlign: "center" }, description: { textAlign: "center" }, header: { alignItems: "center", justifyContent: "center", padding: 16 }, input: { marginHorizontal: 16 }, redesignTextInput: null, redesignGrowSpacing: null, redesignButtonContainer: null };
+let obj3 = { flex: 1, flexGrow: 2, marginTop: fn(6943).NAV_BAR_HEIGHT };
 obj2.redesignTextInput = { borderRadius: nativeDefault.radii.lg };
 let obj4 = { borderRadius: nativeDefault.radii.lg };
 obj2.redesignGrowSpacing = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };

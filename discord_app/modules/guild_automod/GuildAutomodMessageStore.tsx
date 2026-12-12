@@ -1,14 +1,14 @@
-// === Module 8416: GuildAutomodMessageStore ===
+// === Module 8421: GuildAutomodMessageStore ===
 
-// Module 8416 (GuildAutomodMessageStore)
+// Module 8421 (GuildAutomodMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
 import MessageQueue from "MessageQueue" /* 6565 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8417 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8418 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8422 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8423 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
 
 require = fn;
@@ -150,7 +150,7 @@ const guildAutomodMessageStore = new GuildAutomodMessageStore(DispatcherDefault,
     message = message.message;
     let flag = null != message;
     if (flag) {
-      const obj = { id: message.id, messageData: "format", isBlockedEdit: null, errorMessage: tmp };
+      const obj = { id: message.id, messageData: "formatToPlainString", isBlockedEdit: null, errorMessage: tmp };
       closure_8[message.id] = obj;
       closure_9 = closure_9 + 1;
       flag = true;

@@ -1,6 +1,6 @@
-// === Module 19073: ConjureAttachmentTypes ===
+// === Module 19115: ConjureAttachmentTypes ===
 
-// Module 19073 (ConjureAttachmentTypes)
+// Module 19115 (ConjureAttachmentTypes)
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import size from "module_2" /* 2 */;
 

@@ -1,6 +1,6 @@
-// === Module 18661: isGuildsBarGuildDataEqual ===
+// === Module 18701: isGuildsBarGuildDataEqual ===
 
-// Module 18661 (isGuildsBarGuildDataEqual)
+// Module 18701 (isGuildsBarGuildDataEqual)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/native/utils/isGuildsBarGuildDataEqual.tsx");

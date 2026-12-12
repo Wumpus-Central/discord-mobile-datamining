@@ -1,6 +1,6 @@
-// === Module 9503: HTMLTextTypes ===
+// === Module 9508: HTMLTextTypes ===
 
-// Module 9503 (HTMLTextTypes)
+// Module 9508 (HTMLTextTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/html_parser/HTMLTextTypes.tsx");

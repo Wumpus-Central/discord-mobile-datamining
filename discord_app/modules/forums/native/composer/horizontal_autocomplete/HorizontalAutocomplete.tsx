@@ -1,23 +1,23 @@
-// === Module 11460: HorizontalAutocomplete ===
+// === Module 11473: HorizontalAutocomplete ===
 
-// Module 11460 (HorizontalAutocomplete)
+// Module 11473 (HorizontalAutocomplete)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useMountEffectDefault from "useMountEffect" /* 5771 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import RoleIconUtils from "RoleIconUtils" /* 7699 */;
-import RoleIconDefault from "RoleIcon" /* 7716 */;
-import _modDef8690 from "module_8690" /* 8690 */;
+import RoleIconUtils from "RoleIconUtils" /* 7700 */;
+import RoleIconDefault from "RoleIcon" /* 7717 */;
+import _modDef8695 from "module_8695" /* 8695 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import TextStyles from "TextStyles" /* 5846 */;
 
@@ -59,7 +59,7 @@ const Constants = fn(1071);
 ({ ChannelTypes: closure_10, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { emoji: { width: 32, height: 32 }, emojiImage: { resizeMode: "contain" }, emojiText: { lineHeight: 32, fontSize: 27, textAlign: "center" }, emojiName: { marginLeft: 8 }, nickname: null, status: null, horizontalAutocompleteOption: null, roleIcon: null, channelName: null };
 const merged = Object.assign(TextStyles(Fonts.PRIMARY_SEMIBOLD, nativeDefault.colors.TEXT_DEFAULT, 14));
 obj2.nickname = {};
@@ -136,10 +136,10 @@ export default {
     channel(504);
     [][0] = channel;
     if (channel.type === constants.GUILD_CATEGORY) {
-      let channelIconWithGuild = _modDef8690;
+      let channelIconWithGuild = _modDef8695;
     } else {
-      channelIconWithGuild = tmp2(6754).getChannelIconWithGuild(channel, tmp5);
-      const tmp2Result = tmp2(6754);
+      channelIconWithGuild = tmp2(6755).getChannelIconWithGuild(channel, tmp5);
+      const tmp2Result = tmp2(6755);
     }
     const tmp = closure_13();
     const tmp8 = closure_11(channel(1188).Icon, { source: channelIconWithGuild });

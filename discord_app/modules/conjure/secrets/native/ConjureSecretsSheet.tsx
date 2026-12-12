@@ -1,29 +1,29 @@
-// === Module 19293: ConjureSecretsSheet ===
+// === Module 19340: ConjureSecretsSheet ===
 
-// Module 19293 (ConjureSecretsSheet)
+// Module 19340 (ConjureSecretsSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
-import ActionSheet from "ActionSheet" /* 7708 */;
-import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7709 */;
-import conjureSetupForm from "conjureSetupForm" /* 19097 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
+import ActionSheet from "ActionSheet" /* 7709 */;
+import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7710 */;
+import conjureSetupForm from "conjureSetupForm" /* 19139 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7871 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7876 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const sendUserMessage = fn(7858).sendUserMessage;
+const sendUserMessage = fn(7863).sendUserMessage;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles((paddingBottom) => {
   const obj = { container: { gap: nativeDefault.space.PX_24, paddingBottom }, footer: null, step: null, stepHeader: null, copyRow: null, copyInfo: null };
   const obj2 = { gap: nativeDefault.space.PX_24, paddingBottom };
@@ -72,7 +72,7 @@ export default function ConjureSecretsSheet(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -182,7 +182,7 @@ export default function ConjureSecretsSheet(arg0) {
       }
     }
   };
-  const tmp3 = request(8872)();
+  const tmp3 = request(8877)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -362,7 +362,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp19Result3 = null;
     if ("" !== request.note) {
       let obj12 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp19Result3 = tmp19(request(19099), obj12);
+      tmp19Result3 = tmp19(request(19141), obj12);
     }
   }
   const items2 = [tmp19Result3, , , ];
@@ -442,7 +442,7 @@ export default function ConjureSecretsSheet(arg0) {
   } else {
     ekefN9 = request(4381)["xEfQj/"];
   }
-  const tmpResult = request(19117);
+  const tmpResult = request(19164);
   items2[2] = loading(tmpResult, { title: intl6.string(ekefN9), children: mapped1 });
   let tmp19Result4 = null;
   if (tmp13) {

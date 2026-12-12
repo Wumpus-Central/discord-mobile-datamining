@@ -1,18 +1,18 @@
-// === Module 16804: UserSettingsInputAlert ===
+// === Module 16833: UserSettingsInputAlert ===
 
-// Module 16804 (UserSettingsInputAlert)
+// Module 16833 (UserSettingsInputAlert)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6702 */;
-import TextInput from "TextInput" /* 6969 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6703 */;
+import TextInput from "TextInput" /* 6970 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const hasOwnProperty = { input: "", error: "assign" };
+const hasOwnProperty = { input: "", error: "backgroundColor" };
 const PureComponent = noop.PureComponent;
 class UserSettingsInputAlert extends PureComponent {
   constructor() {

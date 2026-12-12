@@ -1,6 +1,6 @@
-// === Module 6604: VideoUploadUtils ===
+// === Module 6605: VideoUploadUtils ===
 
-// Module 6604 (VideoUploadUtils)
+// Module 6605 (VideoUploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import size from "module_2" /* 2 */;

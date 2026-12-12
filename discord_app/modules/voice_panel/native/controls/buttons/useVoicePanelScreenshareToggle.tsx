@@ -1,10 +1,10 @@
-// === Module 18752: useVoicePanelScreenshareToggle ===
+// === Module 18792: useVoicePanelScreenshareToggle ===
 
-// Module 18752 (useVoicePanelScreenshareToggle)
+// Module 18792 (useVoicePanelScreenshareToggle)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14719 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14736 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;

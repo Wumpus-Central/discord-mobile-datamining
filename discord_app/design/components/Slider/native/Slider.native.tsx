@@ -1,10 +1,10 @@
-// === Module 14457: Slider ===
+// === Module 14474: Slider ===
 
-// Module 14457 (Slider)
+// Module 14474 (Slider)
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import _modDef8927 from "module_8927" /* 8927 */;
+import _modDef8932 from "module_8932" /* 8932 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = { container: { flexGrow: 1, flexDirection: "row", alignItems: "center" }, disabled: { opacity: 0.5 }, slider: { flex: 1 }, minimumTrackTintColor: { backgroundColor: nativeDefault.colors.SLIDER_INDICATOR_BACKGROUND }, maximumTrackTintColor: null, startIcon: null, endIcon: null };
 let obj3 = { backgroundColor: nativeDefault.colors.SLIDER_INDICATOR_BACKGROUND };
 obj2.maximumTrackTintColor = { backgroundColor: nativeDefault.colors.SLIDER_TRACK_BACKGROUND };
@@ -71,7 +71,7 @@ export function Slider(maxValue) {
   if (tmp7 == null) {
     tmp7 = minValue;
   }
-  let obj = step(5302);
+  let obj = step(5304);
   [tmp9, tmp10] = noop.useState(tmp7);
   const tmp4Result3 = _slicedToArray(noop.useState(first), 2);
   if (first !== tmp4Result3[0]) {
@@ -131,11 +131,11 @@ export function Slider(maxValue) {
       tmp2(arg0);
     }
   };
-  const tmp21 = _modDef8927;
+  const tmp21 = _modDef8932;
   if (tmp2Result.isThemeDark(obj.useThemeContext().theme)) {
-    let tmp2Result3 = tmp2(14458);
+    let tmp2Result3 = tmp2(14475);
   } else {
-    tmp2Result3 = tmp2(14459);
+    tmp2Result3 = tmp2(14476);
   }
   obj5.thumbImage = tmp2Result3;
   obj5.thumbSize = 1.625 * num2;
@@ -150,7 +150,7 @@ export function Slider(maxValue) {
   }
   obj5.accessibilityValue = tmp23;
   obj5.testID = testID;
-  tmp2Result = step(5406);
+  tmp2Result = step(5404);
   let fn;
   if (tmp2Result4.isAndroid()) {
     fn = () => true;

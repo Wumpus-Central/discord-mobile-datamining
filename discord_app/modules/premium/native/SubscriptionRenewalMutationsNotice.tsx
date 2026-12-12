@@ -1,11 +1,11 @@
-// === Module 10342: SubscriptionRenewalMutationsNotice ===
+// === Module 10349: SubscriptionRenewalMutationsNotice ===
 
-// Module 10342 (SubscriptionRenewalMutationsNotice)
+// Module 10349 (SubscriptionRenewalMutationsNotice)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import UndoPendingPlanChangeButtonDefault from "UndoPendingPlanChangeButton" /* 10343 */;
+import UndoPendingPlanChangeButtonDefault from "UndoPendingPlanChangeButton" /* 10350 */;
 import noop from "module_19" /* 19 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const isNoneSubscription = fn(2177).isNoneSubscription;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { padding: 10, marginVertical: 5, marginHorizontal: 15, borderRadius: nativeDefault.radii.xs, display: "flex", flexDirection: "row", justifyContent: "center", backgroundColor: fn(6103).DARK_PRIMARY_630_LIGHT_PRIMARY_230 }, icon: null, content: null, text: null };
 let obj3 = { padding: 10, marginVertical: 5, marginHorizontal: 15, borderRadius: nativeDefault.radii.xs, display: "flex", flexDirection: "row", justifyContent: "center", backgroundColor: fn(6103).DARK_PRIMARY_630_LIGHT_PRIMARY_230 };
 obj2.icon = { alignSelf: "center", marginLeft: 15, color: fn(6103).DARK_PRIMARY_300_LIGHT_PRIMARY_500 };

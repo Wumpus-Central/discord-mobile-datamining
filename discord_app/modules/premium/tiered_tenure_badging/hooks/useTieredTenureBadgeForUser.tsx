@@ -1,9 +1,9 @@
-// === Module 13993: useTieredTenureBadgeForUser ===
+// === Module 14045: useTieredTenureBadgeForUser ===
 
-// Module 13993 (useTieredTenureBadgeForUser)
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7853 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 12164 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
+// Module 14045 (useTieredTenureBadgeForUser)
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 7858 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 12180 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;

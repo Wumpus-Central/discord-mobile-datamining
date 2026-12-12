@@ -1,14 +1,14 @@
-// === Module 18814: SoundboardHooks ===
+// === Module 18854: SoundboardHooks ===
 
-// Module 18814 (SoundboardHooks)
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
+// Module 18854 (SoundboardHooks)
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 
 require = fn;
-const SoundboardStyleConstants = fn(18805);
+const SoundboardStyleConstants = fn(18845);
 ({ SOUNDS_PER_ROW: closure_6, SOUND_ROW_PADDING: metroImportDefault } = SoundboardStyleConstants);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardHooks.tsx");
@@ -36,7 +36,7 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -50,12 +50,12 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
               const obj5 = { value, done: true };
               return obj5;
             } else if (c0) {
-              const FrecencyUserSettingsActionCreators = shouldFetch(5071).FrecencyUserSettingsActionCreators;
-              shouldFetch(5361).ignoreErrors(FrecencyUserSettingsActionCreators.loadIfNecessary());
-              const obj2 = shouldFetch(5361);
+              const FrecencyUserSettingsActionCreators = shouldFetch(5073).FrecencyUserSettingsActionCreators;
+              shouldFetch(5363).ignoreErrors(FrecencyUserSettingsActionCreators.loadIfNecessary());
+              const obj2 = shouldFetch(5363);
               c1 = 1;
               c0 = 1;
-              const obj6 = { value: shouldFetch(11848).maybeFetchSoundboardSounds(), done: false };
+              const obj6 = { value: shouldFetch(11861).maybeFetchSoundboardSounds(), done: false };
               return obj6;
             }
           } else if (arg0 === 1) {
@@ -67,7 +67,7 @@ export function useMaybeFetchSoundboardSounds(shouldFetch) {
             return obj;
           }
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp8) {
           c0 = tmp;
           throw tmp8;

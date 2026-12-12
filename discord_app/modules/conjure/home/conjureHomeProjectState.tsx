@@ -1,18 +1,27 @@
-// === Module 14609: conjureHomeProjectState ===
+// === Module 14626: conjureHomeProjectState ===
 
-// Module 14609 (conjureHomeProjectState)
-import conjureUnread from "conjureUnread" /* 7818 */;
-import conjureProjectMute from "conjureProjectMute" /* 7819 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10856 */;
+// Module 14626 (conjureHomeProjectState)
+import _modDef4381 from "module_4381" /* 4381 */;
+import getTimestampString from "getTimestampString" /* 6184 */;
+import conjureUnread from "conjureUnread" /* 7820 */;
+import conjureProjectMute from "conjureProjectMute" /* 7821 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10836 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 
 const require = globalThis.__r;
+const getTimestampStringDefault = getTimestampString;
 
 require = fn;
+function getFullFormatterWithWeeks() {
+  const obj = {};
+  const merged = Object.assign(getTimestampString.getFullFormatter());
+  obj.weeks = _modDef4381["ArVv/D"];
+  return obj;
+}
 function readConjureHomeProjectState(id) {
   const isProjectDeletingResult = ConjureProjectStore.isProjectDeleting(id);
   const isThinkingResult = ConjureChatStore.isThinking(id);
@@ -120,18 +129,25 @@ export function conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromS
   }
   return tmp;
 }
-export function conjureProjectLastActivityTime(project) {
-  if (null == project.updated_at) {
+export function conjureProjectActivityTimeLabel(project, abbreviated) {
+  if (null != project.updated_at) {
+    const _Date = Date;
+    let _NaN = Date.parse(project.updated_at);
+  } else {
+    const _Number = Number;
+    _NaN = Number.NaN;
+  }
+  if (Number.isNaN(_NaN)) {
     return null;
   } else {
-    const _Date = Date;
-    const parsed = Date.parse(project.updated_at);
-    const _Number = Number;
-    let tmp3 = null;
-    if (!Number.isNaN(parsed)) {
-      tmp3 = parsed;
+    const obj = { since: _NaN, getFormatter: null, includeWeeks: true };
+    if ("full" === abbreviated) {
+      let getAbbreviatedFormatter = getFullFormatterWithWeeks;
+    } else {
+      getAbbreviatedFormatter = getTimestampString.getAbbreviatedFormatter;
     }
-    return tmp3;
+    obj.getFormatter = getAbbreviatedFormatter;
+    getTimestampStringDefault(obj);
   }
 }
 export const CONJURE_HOME_PROJECT_STATE_STORES = items;
@@ -167,9 +183,9 @@ export function conjureProjectStatus(publishState) {
   }
   return str;
 }
-export function useConjureProjectItemState(id) {
-  id = id.id;
-  const supported_surfaces = id.supported_surfaces;
+export function useConjureProjectItemState(project) {
+  const id = project.id;
+  const supported_surfaces = project.supported_surfaces;
   let num;
   if (supported_surfaces != null) {
     num = supported_surfaces.length;
@@ -177,8 +193,11 @@ export function useConjureProjectItemState(id) {
   if (num == null) {
     num = 0;
   }
-  dependencyMap = tmp;
-  items = [id, num > 0];
+  closure_1 = tmp;
+  let result = id(10836).conjureProjectHasBuild(project, null);
+  dependencyMap = result;
+  const obj = id(10836);
+  items = [id, num > 0, result];
   return id(504).useStateFromStoresObject(items, () => {
     const publishStatus = ConjurePublishStatusStore.getPublishStatus(id);
     let publishState;
@@ -189,7 +208,7 @@ export function useConjureProjectItemState(id) {
       publishState = null;
     }
     let str = "in_progress";
-    if (!isThinkingResult) {
+    if (!ConjureChatStore.isThinking(id)) {
       if (null == publishState) {
         if (null == publishState) {
           let str6 = "draft";
@@ -199,26 +218,31 @@ export function useConjureProjectItemState(id) {
         }
         str6 = "published";
       } else {
-        let tmp6 = "nothing_built" === publishState;
-        if (!tmp6) {
-          tmp6 = "not_live" === publishState;
+        let tmp5 = "nothing_built" === publishState;
+        if (!tmp5) {
+          tmp5 = "not_live" === publishState;
         }
-        if (!tmp6) {
-          tmp6 = "live_outdated" === publishState;
+        if (!tmp5) {
+          tmp5 = "live_outdated" === publishState;
         }
         str5 = "draft";
       }
       str = str5;
     }
-    const obj2 = { status: str, unread: null, deleting: null };
-    isThinkingResult = ConjureChatStore.isThinking(id);
-    let result = conjureUnread.isConjureProjectUnread(id);
+    const obj2 = { status: str, unread: null, deleting: null, started: null };
+    result = conjureUnread.isConjureProjectUnread(id);
     if (result) {
       result = !conjureProjectMute.isConjureProjectMuted(UserSettingsProtoStore.settings, id);
-      const tmp9Result = conjureProjectMute;
+      const tmp8Result = conjureProjectMute;
     }
     obj2.unread = result;
     obj2.deleting = ConjureProjectStore.isProjectDeleting(id);
+    if (null != publishState) {
+      let tmp12 = "nothing_built" !== publishState;
+    } else {
+      tmp12 = result;
+    }
+    obj2.started = tmp12;
     return obj2;
   }, items);
 }

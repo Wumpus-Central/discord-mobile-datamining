@@ -2,8 +2,8 @@
 
 // Module 6079 (StageMediaHooks)
 import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
 
 const require = globalThis.__r;

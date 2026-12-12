@@ -1,24 +1,24 @@
-// === Module 20000: VoicePanelPIPUtils ===
+// === Module 20047: VoicePanelPIPUtils ===
 
-// Module 20000 (VoicePanelPIPUtils)
+// Module 20047 (VoicePanelPIPUtils)
 import nativeDefault from "native" /* 575 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import participantHasVideo from "participantHasVideo" /* 11676 */;
-import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 15981 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import participantHasVideo from "participantHasVideo" /* 11689 */;
+import isActivityParticipantCurrentUserCurrentSession from "isActivityParticipantCurrentUserCurrentSession" /* 16009 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 require = fn;
-const VoicePanelConstants = fn(11671);
+const VoicePanelConstants = fn(11684);
 const SECONDARY_PIP_TOP_MARGIN = VoicePanelConstants.SECONDARY_PIP_TOP_MARGIN;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-const VoicePanelPIPConstants = fn(20001);
+const VoicePanelPIPConstants = fn(20048);
 ({ VoicePanelPIPModes: metroImportDefault, PIPReferenceDimensions } = VoicePanelPIPConstants);
 const SquarePIPReferenceDimensions = VoicePanelPIPConstants.SquarePIPReferenceDimensions;
 const SquareActivityPIPReferenceDimensions = VoicePanelPIPConstants.SquareActivityPIPReferenceDimensions;
-const ParticipantTypes = fn(5449).ParticipantTypes;
-const MorphablePanelConstants = fn(11672);
+const ParticipantTypes = fn(5447).ParticipantTypes;
+const MorphablePanelConstants = fn(11685);
 ({ MIN_PIP_TOSS_VELOCITY, PIP_WINDOW_OFFSET } = MorphablePanelConstants);
 let set = new Set();
 let items = [{ code: "(function clamp_VoicePanelPIPUtilsTsx1(value,min,max){return Math.min(Math.max(value,min),max);})" }];

@@ -1,14 +1,14 @@
-// === Module 10958: Timestamp ===
+// === Module 10971: Timestamp ===
 
-// Module 10958 (Timestamp)
+// Module 10971 (Timestamp)
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import useFormattedTimestampDefault from "useFormattedTimestamp" /* 10959 */;
+import useFormattedTimestampDefault from "useFormattedTimestamp" /* 10972 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { timestamp: { color: nativeDefault.colors.TEXT_DEFAULT, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_4 = createStyles.createStyles(obj2);
 const size = fn(2);

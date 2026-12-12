@@ -1,8 +1,8 @@
-// === Module 8809: ContentInventoryTypes ===
+// === Module 8814: ContentInventoryTypes ===
 
-// Module 8809 (ContentInventoryTypes)
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8696 */;
-import PlatformType from "PlatformType" /* 8810 */;
+// Module 8814 (ContentInventoryTypes)
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8701 */;
+import PlatformType from "PlatformType" /* 8815 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/ContentInventoryTypes.tsx");

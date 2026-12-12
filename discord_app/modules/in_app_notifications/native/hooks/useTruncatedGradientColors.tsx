@@ -1,10 +1,10 @@
-// === Module 10941: useTruncatedGradientColors ===
+// === Module 10954: useTruncatedGradientColors ===
 
-// Module 10941 (useTruncatedGradientColors)
+// Module 10954 (useTruncatedGradientColors)
 import _mod19 from "module_19" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;

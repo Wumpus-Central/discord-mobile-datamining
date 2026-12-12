@@ -1,10 +1,10 @@
-// === Module 7927: TwoWayLinkPreConnect ===
+// === Module 7932: TwoWayLinkPreConnect ===
 
-// Module 7927 (TwoWayLinkPreConnect)
+// Module 7932 (TwoWayLinkPreConnect)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7689 */;
-import TwoWayLinkType from "TwoWayLinkType" /* 7928 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7690 */;
+import TwoWayLinkType from "TwoWayLinkType" /* 7933 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 let closure_11 = new LoggerDefault("TwoWayLink");
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_12 = createStyles.createStyles({ image: { marginBottom: 32 }, redirect: { marginTop: 8 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/TwoWayLinkPreConnect.tsx");
@@ -62,7 +62,7 @@ export function TwoWayLinkPreConnect(platformType) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -122,7 +122,7 @@ export function TwoWayLinkPreConnect(platformType) {
             return obj7;
           } else {
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
           const obj3 = tmp3(tmp56[12]);
         } else if (arg0 === 1) {
@@ -138,7 +138,7 @@ export function TwoWayLinkPreConnect(platformType) {
           c3 = 0;
           if (!closure_129_7.current) {
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } else {
             let tmp12 = tmp3(tmp56[13]);
             let getCallbackParamsFromURL = tmp12.openURL;

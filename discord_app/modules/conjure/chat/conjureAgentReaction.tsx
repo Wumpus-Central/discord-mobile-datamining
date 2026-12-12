@@ -1,9 +1,9 @@
-// === Module 7810: conjureAgentReaction ===
+// === Module 7811: conjureAgentReaction ===
 
-// Module 7810 (conjureAgentReaction)
+// Module 7811 (conjureAgentReaction)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import size from "module_2" /* 2 */;
 
 const re3 = /^\d{17,20}$/;

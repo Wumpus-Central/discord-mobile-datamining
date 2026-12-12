@@ -1,13 +1,13 @@
-// === Module 19094: conjureGuildPickerSources ===
+// === Module 19136: conjureGuildPickerSources ===
 
-// Module 19094 (conjureGuildPickerSources)
+// Module 19136 (conjureGuildPickerSources)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import UserUtils from "UserUtils" /* 5297 */;
-import GuildUtilsDefault from "GuildUtils" /* 6633 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
+import UserUtils from "UserUtils" /* 5299 */;
+import GuildUtilsDefault from "GuildUtils" /* 6634 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -53,8 +53,8 @@ export function conjureMemberUsername(id, stateFromStores1) {
 }
 export function useConjureMemberRequests(guildId) {
   closure_0 = guildId;
-  items = result;
-  if (result === undefined) {
+  items = memo;
+  if (memo === undefined) {
     items = [];
   }
   const items1 = [guildId];

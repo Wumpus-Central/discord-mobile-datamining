@@ -5,8 +5,8 @@ import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5248 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5474 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5250 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
 import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5577 */;
 import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5642 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
@@ -14,27 +14,27 @@ import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 5937
 import VideoStreamStatsDefault from "VideoStreamStats" /* 5938 */;
 import combineFragmentVideoStatsDefault from "combineFragmentVideoStats" /* 5939 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5940 */;
-import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15535 */;
-import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15536 */;
-import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 15541 */;
-import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 15542 */;
+import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15557 */;
+import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15558 */;
+import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 15563 */;
+import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 15564 */;
 import ClipsStore from "ClipsStore" /* 2144 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import HookErrorStore from "HookErrorStore" /* 5936 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import NetworkStore from "NetworkStore" /* 5588 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import RTCRegionStore from "RTCRegionStore" /* 5547 */;
-import RTCConnection from "RTCConnection" /* 5455 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import RTCRegionStore from "RTCRegionStore" /* 5545 */;
+import RTCConnection from "RTCConnection" /* 5453 */;
 
 require = fn;
-const getSystemAnalyticsInfo = fn(5468).getSystemAnalyticsInfo;
+const getSystemAnalyticsInfo = fn(5466).getSystemAnalyticsInfo;
 let Constants = fn(1071);
 ({ AnalyticEvents: closure_14, MediaEngineHookTypes: closure_15, RTCConnectionStates: closure_16 } = Constants);
-Constants = fn(5453);
+Constants = fn(5451);
 ({ ExperimentFlags: closure_17, MediaEngineContextTypes: closure_18 } = Constants);
 let closure_19 = 5 * DurationsDefault.Millis.SECOND;
 let closure_20 = { DETACHED: 0, [0]: "DETACHED", WAITING: 1, [1]: "WAITING", ATTACHED: 2, [2]: "ATTACHED", STARTED: 3, [3]: "STARTED", PLAYING: 4, [4]: "PLAYING", SILENCE: 5, [5]: "SILENCE" };
@@ -129,6 +129,9 @@ prototype["_getDaveVoiceStateUserIds"] = function _getDaveVoiceStateUserIds() {
   const viewerIds = ApplicationStreamingStore.getViewerIds(this.streamKey);
   HermesBuiltin.arraySpread(viewerIds.map((item) => item), 2);
   return items;
+};
+prototype["_measuresDaveKeyHolderDisplay"] = function _measuresDaveKeyHolderDisplay() {
+  return false;
 };
 prototype["_isDaveStreamOwner"] = function _isDaveStreamOwner() {
   return this.isOwner;
@@ -331,14 +334,14 @@ prototype["initializeEvents"] = function initializeEvents() {
             obj3.hdr_frames_capable = hdr_frames_capable;
             obj3.hdr_frames = hdr_frames;
             const obj2 = self(1258);
-            obj3.discord_is_elevated = self(5248).getDiscordIsElevated();
+            obj3.discord_is_elevated = self(5250).getDiscordIsElevated();
             obj3.target_window_elevated = target_window_elevated;
             obj3.pipewire_frames = pipewire_frames;
             obj3.x11_frames = x11_frames;
             obj3.videohook_backend = videohook_backend;
             const merged = Object.assign(tmp);
             obj2.track(constants.SCREENSHARE_FINISHED, obj3);
-            const tmp2Result = self(5248);
+            const tmp2Result = self(5250);
           });
         });
       }
@@ -357,10 +360,10 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj2 = {};
-            const merged = Object.assign(self(15535)(desktopSource1));
+            const merged = Object.assign(self(15557)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj.track(constants.SOUNDSHARE_ATTACHED, obj2);
-            const tmp6 = self(15535);
+            const tmp6 = self(15557);
           }
         });
       }
@@ -391,14 +394,14 @@ prototype["initializeEvents"] = function initializeEvents() {
               desktopSource1 = goLiveSource.desktopSource;
             }
             const obj = {};
-            const merged = Object.assign(self(15535)(desktopSource1));
+            const merged = Object.assign(self(15557)(desktopSource1));
             const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
             obj3.track(constants.SOUNDSHARE_TRANSMITTING, obj);
             if (null != hookError.getHookError(constants2.SOUND)) {
               self(572).dispatch({ type: "MEDIA_ENGINE_SOUNDSHARE_TRANSMITTING" });
               const tmp13Result = self(572);
             }
-            const tmp16 = self(15535);
+            const tmp16 = self(15557);
           }
         });
       }
@@ -462,8 +465,8 @@ prototype["initializeEvents"] = function initializeEvents() {
             obj5.num_viewers = closure_1_1.analyticsContext.numViewers;
             obj5.time_connected_to_first_frame_delivered = closure_1_1.getDuration();
             const obj2 = self(1258);
-            const obj4 = c0(5457);
-            obj5.time_total_to_first_frame = c0(5457).now() - closure_1_1.getCreatedTime();
+            const obj4 = c0(5455);
+            obj5.time_total_to_first_frame = c0(5455).now() - closure_1_1.getCreatedTime();
             let NumberResult = null;
             if (undefined !== remoteVideoStreamCreatedTimestamp.remoteVideoStreamCreatedTimestamp) {
               NumberResult = null;
@@ -528,7 +531,7 @@ prototype["initializeEvents"] = function initializeEvents() {
             }
             obj5.time_remote_user_to_first_frame_decrypted = NumberResult6;
             obj2.track(constants.RECEIVER_FIRST_FRAME_DELIVERED, obj5);
-            const nowResult = c0(5457).now();
+            const nowResult = c0(5455).now();
           }
         });
       }

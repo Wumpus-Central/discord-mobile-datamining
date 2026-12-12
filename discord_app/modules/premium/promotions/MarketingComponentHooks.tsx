@@ -1,10 +1,10 @@
-// === Module 10502: MarketingComponentHooks ===
+// === Module 10510: MarketingComponentHooks ===
 
-// Module 10502 (MarketingComponentHooks)
+// Module 10510 (MarketingComponentHooks)
 import initialize from "initialize" /* 504 */;
-import themes from "themes" /* 5264 */;
+import themes from "themes" /* 5266 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 require = fn;
 const size = fn(2);

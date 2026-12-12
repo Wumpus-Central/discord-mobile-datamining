@@ -2,7 +2,7 @@
 
 // Module 5610 (AudioSettingsUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5474 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
 import AudioSettingsDefaultVolumes from "AudioSettingsDefaultVolumes" /* 5611 */;
 import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5612 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 9374: useGame ===
+// === Module 9379: useGame ===
 
-// Module 9374 (useGame)
+// Module 9379 (useGame)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -28,75 +28,35 @@ const obj2 = {
   getError: null
 };
 let closure_2 = asyncGeneratorStep(async (arg0) => {
-  if (c5 === 2) {
-    c5 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
+  if (1 === tmp5) {
     if (arg0 === 1) {
+      c5 = 3;
       throw value;
     } else if (arg0 === 2) {
-      const obj3 = { value, done: true };
-      return obj3;
-    } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      c5 = 3;
+      return { value, done: true };
+    } else if (null != closure_130_0) {
+      items = [closure_130_0];
+      c4 = 2;
+      c5 = 1;
+      return { value: closure_131_0(closure_131_1[6]).fetchGamesWithSupplementalData(items, closure_130_1), done: false };
     }
-  } else {
-    try {
-      c5 = 2;
-      if (0 === c4) {
-        if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj4 = { value, done: true };
-          return obj4;
-        } else {
-          closure_3 = tmp5;
-          closure_2 = tmp2;
-          closure_130_1 = undefined;
-          closure_130_0 = closure_0;
-          let flag = closure_1;
-          if (closure_1 === undefined) {
-            flag = false;
-          }
-          closure_130_1 = flag;
-          c4 = 1;
-          c5 = 1;
-          return { value: "format", done: null };
-        }
-      } else {
-        if (1 === tmp5) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
-          } else if (null != closure_130_0) {
-            items = [closure_130_0];
-            c4 = 2;
-            c5 = 1;
-            const obj6 = { value: closure_131_0(closure_131_1[6]).fetchGamesWithSupplementalData(items, closure_130_1), done: false };
-            return obj6;
-          }
-        } else if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj = { value, done: true };
-          return obj;
-        }
-        c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
-      }
-    } catch (tmp16) {
-      c5 = tmp;
-      throw tmp16;
-    }
+  } else if (arg0 === 1) {
+    c5 = 3;
+    throw value;
+  } else if (arg0 === 2) {
+    c5 = 3;
+    return { value, done: true };
   }
+  await "JSON";
+  closure_2 = tmp2;
+  closure_130_0 = closure_0;
+  let flag = closure_1;
+  if (closure_1 === undefined) {
+    flag = false;
+  }
+  closure_130_1 = flag;
+  return "formatToPlainString";
 });
 obj2.load = function load() {
   const self = this;

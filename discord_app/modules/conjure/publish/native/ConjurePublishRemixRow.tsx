@@ -1,9 +1,9 @@
-// === Module 19077: ConjurePublishRemixRow ===
+// === Module 19119: ConjurePublishRemixRow ===
 
-// Module 19077 (ConjurePublishRemixRow)
+// Module 19119 (ConjurePublishRemixRow)
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15225 */;
+import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15245 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -12,7 +12,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { row: { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_16 }, label: null };
 let obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_16 };
 obj2.label = { flexShrink: 1, gap: nativeDefault.space.PX_4 };
@@ -36,7 +36,7 @@ export default function ConjurePublishRemixRow(remix) {
     const obj = { label: label.label, trailingIndicator: null, action: null };
     let CheckmarkLargeIcon;
     if (label.value === closure_1) {
-      CheckmarkLargeIcon = options(6879).CheckmarkLargeIcon;
+      CheckmarkLargeIcon = options(6880).CheckmarkLargeIcon;
     }
     obj.trailingIndicator = CheckmarkLargeIcon;
     obj.action = function action() {

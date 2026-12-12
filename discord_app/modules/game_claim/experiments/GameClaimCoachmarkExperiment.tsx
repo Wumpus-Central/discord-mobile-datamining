@@ -1,6 +1,6 @@
-// === Module 18525: GameClaimCoachmarkExperiment ===
+// === Module 18565: GameClaimCoachmarkExperiment ===
 
-// Module 18525 (GameClaimCoachmarkExperiment)
+// Module 18565 (GameClaimCoachmarkExperiment)
 import createExperiment from "module_5658" /* 5658 */;
 import size from "module_2" /* 2 */;
 

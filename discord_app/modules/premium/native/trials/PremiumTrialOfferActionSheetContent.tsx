@@ -1,18 +1,18 @@
-// === Module 17854: PremiumTrialOfferActionSheetContent ===
+// === Module 17892: PremiumTrialOfferActionSheetContent ===
 
-// Module 17854 (PremiumTrialOfferActionSheetContent)
+// Module 17892 (PremiumTrialOfferActionSheetContent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6572 */;
-import FolderIcon from "FolderIcon" /* 6798 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8759 */;
-import UserIcon from "UserIcon" /* 12418 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15153 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17855 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 17859 */;
+import FolderIcon from "FolderIcon" /* 6799 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import UserIcon from "UserIcon" /* 12433 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15173 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17893 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 17897 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ const View = fn(17).View;
 const PremiumTypes = fn(1391).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_7 = createStyles.createStyles({ contentContainer: { paddingHorizontal: 36, paddingTop: 18, paddingBottom: 36, width: "100%", alignItems: "flex-start", display: "flex", flexDirection: "column", gap: 0 }, buttonContainer: { marginVertical: 6, width: "100%", height: 48 }, title: { width: "100%", textAlign: "center" }, heroIllustrationContainer: { alignItems: "center", justifyContent: "center", height: 188, width: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/native/trials/PremiumTrialOfferActionSheetContent.tsx");

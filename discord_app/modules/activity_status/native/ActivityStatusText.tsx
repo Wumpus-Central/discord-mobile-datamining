@@ -1,12 +1,12 @@
-// === Module 10632: ActivityStatusText ===
+// === Module 10640: ActivityStatusText ===
 
-// Module 10632 (ActivityStatusText)
+// Module 10640 (ActivityStatusText)
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_3 = createStyles.createStyles({ text: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/activity_status/native/ActivityStatusText.tsx");

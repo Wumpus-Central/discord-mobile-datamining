@@ -1,6 +1,6 @@
-// === Module 10423: ProductPurchaseSuccessActionCreators ===
+// === Module 10430: ProductPurchaseSuccessActionCreators ===
 
-// Module 10423 (ProductPurchaseSuccessActionCreators)
+// Module 10430 (ProductPurchaseSuccessActionCreators)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 

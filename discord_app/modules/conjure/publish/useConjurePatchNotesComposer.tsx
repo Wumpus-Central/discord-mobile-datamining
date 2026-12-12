@@ -1,18 +1,18 @@
-// === Module 19300: useConjurePatchNotesComposer ===
+// === Module 10879: useConjurePatchNotesComposer ===
 
-// Module 19300 (useConjurePatchNotesComposer)
-import ConjureUtils from "ConjureUtils" /* 7736 */;
-import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 19301 */;
+// Module 10879 (useConjurePatchNotesComposer)
+import ConjureUtils from "ConjureUtils" /* 7737 */;
+import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 10880 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let closure_7 = fn(5172).GUILD_SELECTABLE_CHANNELS_KEY;
-const MessageSendLocation = fn(5247).MessageSendLocation;
+let closure_7 = fn(5174).GUILD_SELECTABLE_CHANNELS_KEY;
+const MessageSendLocation = fn(5249).MessageSendLocation;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/publish/useConjurePatchNotesComposer.tsx");
 
@@ -106,7 +106,7 @@ export default function useConjurePatchNotesComposer(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -133,7 +133,7 @@ export default function useConjurePatchNotesComposer(projectId) {
             c2 = 0;
             if (closure_129_0.cancelled) {
               c4 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } else {
               closure_1_10(false);
               closure_1_11(true);
@@ -230,7 +230,7 @@ export default function useConjurePatchNotesComposer(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

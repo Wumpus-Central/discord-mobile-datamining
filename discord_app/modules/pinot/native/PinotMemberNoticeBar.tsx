@@ -1,11 +1,11 @@
-// === Module 11806: PinotMemberNoticeBar ===
+// === Module 11819: PinotMemberNoticeBar ===
 
-// Module 11806 (PinotMemberNoticeBar)
+// Module 11819 (PinotMemberNoticeBar)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import PinotAnalytics from "PinotAnalytics" /* 11796 */;
+import PinotAnalytics from "PinotAnalytics" /* 11809 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,10 +14,10 @@ const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
 const hitSlop = { top: 8, bottom: 8, left: 8, right: 8 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { underlay: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, bar: null, text: null, link: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
-obj2.bar = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, borderBottomWidth: fn(11807).PINOT_MEMBER_NOTICE_BORDER_WIDTH, borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO };
+obj2.bar = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, borderBottomWidth: fn(11820).PINOT_MEMBER_NOTICE_BORDER_WIDTH, borderBottomColor: nativeDefault.colors.INLINENOTICE_BORDER_INFO, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_INFO };
 obj2.text = { flex: 1 };
 obj2.link = { textDecorationLine: "underline" };
 let closure_9 = createStyles.createStyles(obj2);
@@ -57,8 +57,8 @@ export function PinotMemberNoticeBar(channel) {
     const result = PinotAnalytics.trackPinotNoticeAction({ noticeType: "member_channel", channel }, "dismiss");
     onDismiss();
   };
-  obj5.children = closure_6(channel(6940).XSmallIcon, { size: "sm", color: "icon-muted" });
-  items1[1] = closure_6(channel(6865).PressableOpacity, obj5);
+  obj5.children = closure_6(channel(6941).XSmallIcon, { size: "sm", color: "icon-muted" });
+  items1[1] = closure_6(channel(6866).PressableOpacity, obj5);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
   return closure_6(View, obj);

@@ -1,22 +1,22 @@
-// === Module 13303: GuildDirectoryRow ===
+// === Module 13318: GuildDirectoryRow ===
 
-// Module 13303 (GuildDirectoryRow)
+// Module 13318 (GuildDirectoryRow)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
-import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13281 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
+import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13296 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = fn;
 const View = fn(17).View;
 const JoinGuildSources = fn(1071).JoinGuildSources;
 const jsxProd = fn(21);
 ({ jsx: closure_10, Fragment: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { flexDirection: "row", padding: 16, marginVertical: 6, marginHorizontal: 8 }, guildInfoContainer: { flexDirection: "column", flex: 1 }, guildIcon: { borderRadius: nativeDefault.radii.sm, marginRight: 16 }, guildWrapper: { flex: 1 }, guildDescription: { flexShrink: 1, marginBottom: 8 }, memberInfo: { flexDirection: "row", alignItems: "center", marginBottom: 8 }, dotOnline: null, dotOffline: null, headerContainer: null, titleContainer: null, flex: null };
 let size = { width: 8, height: 8, borderRadius: nativeDefault.radii.sm, marginRight: 4, backgroundColor: nativeDefault.unsafe_rawColors.GREEN_360 };
 obj.dotOnline = size;
@@ -43,7 +43,7 @@ export default noop.memo(function GuildDirectoryRow(entry) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ export default noop.memo(function GuildDirectoryRow(entry) {
                 closure_129_3(false);
               }
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } else {
               let guildId;
               if (channel2 != null) {
@@ -130,7 +130,7 @@ export default noop.memo(function GuildDirectoryRow(entry) {
             closure_129_3(false);
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp67) {
         if (tmp5 === c3) {
@@ -152,11 +152,11 @@ export default noop.memo(function GuildDirectoryRow(entry) {
   dependencyMap = noop.useRef(0);
   let obj = entry(504);
   const items1 = [entry.guildId];
-  const tmp5 = _slicedToArray(entry(7626).useRecyclingState(false, items1, () => {
+  const tmp5 = _slicedToArray(entry(7627).useRecyclingState(false, items1, () => {
     ref.current = ref.current + 1;
   }), 2);
   closure_3 = tmp5[1];
-  let obj2 = entry(7626);
+  let obj2 = entry(7627);
   const guildIconURL = AvatarUtilsDefault.getGuildIconURL({ id: entry.guildId, icon: entry.icon, size: 40 });
   const intl = tmp2(1113).intl;
   let stringResult = intl.string(tmp2(1113).t.VJlc0S);
@@ -172,8 +172,8 @@ export default noop.memo(function GuildDirectoryRow(entry) {
   let result;
   let obj4 = { id: entry.guildId, icon: entry.icon, size: 40 };
   if (null == guildIconURL) {
-    result = tmp2(5105).fromGuildDirectoryEntry(entry);
-    const tmp2Result = tmp2(5105);
+    result = tmp2(5107).fromGuildDirectoryEntry(entry);
+    const tmp2Result = tmp2(5107);
   }
   obj9.guild = result;
   const items2 = [closure_10(GuildIconDefault, obj9), ];
@@ -252,5 +252,5 @@ export default noop.memo(function GuildDirectoryRow(entry) {
   items8[3] = closure_10(entry(5776).Button, obj23);
   obj6.children = items8;
   obj5.children = closure_12(View, obj6);
-  return closure_10(entry(6858).Card, obj5);
+  return closure_10(entry(6859).Card, obj5);
 });

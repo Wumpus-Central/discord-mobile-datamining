@@ -1,17 +1,17 @@
-// === Module 12576: AppealIngestionConfirmSubmission ===
+// === Module 12591: AppealIngestionConfirmSubmission ===
 
-// Module 12576 (AppealIngestionConfirmSubmission)
+// Module 12591 (AppealIngestionConfirmSubmission)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8039 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12559 */;
-import AppealIngestionModal from "AppealIngestionModal" /* 12564 */;
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12567 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12572 */;
-import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 12577 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8044 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12574 */;
+import AppealIngestionModal from "AppealIngestionModal" /* 12579 */;
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12582 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12587 */;
+import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 12592 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8066 */;
+import SafetyHubStore from "SafetyHubStore" /* 8071 */;
 
 const require = globalThis.__r;
 
@@ -19,7 +19,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_7 = createStyles.createStyles({ container: { flex: 1, paddingHorizontal: 16 }, detailsAction: { marginBottom: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionConfirmSubmission.tsx");

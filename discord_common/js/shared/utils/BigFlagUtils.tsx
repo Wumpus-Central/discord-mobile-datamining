@@ -392,8 +392,8 @@ export function combine() {
 export function has(permissions, VIEW_CHANNEL) {
   return closure_9(closure_6(permissions, VIEW_CHANNEL), VIEW_CHANNEL);
 }
-export function hasAny(permissions, RESTRICTED_TO_ADULT) {
-  return !closure_9(closure_6(permissions, RESTRICTED_TO_ADULT), closure_5);
+export function hasAny(deny, RESTRICTED_TO_ADULT) {
+  return !closure_9(closure_6(deny, RESTRICTED_TO_ADULT), closure_5);
 }
 export function add(NONE, VIEW_CHANNEL) {
   let tmp = NONE;

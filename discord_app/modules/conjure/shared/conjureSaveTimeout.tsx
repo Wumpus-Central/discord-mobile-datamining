@@ -1,6 +1,6 @@
-// === Module 19085: conjureSaveTimeout ===
+// === Module 19127: conjureSaveTimeout ===
 
-// Module 19085 (conjureSaveTimeout)
+// Module 19127 (conjureSaveTimeout)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function answered() {
@@ -34,7 +34,7 @@ let closure_3 = async function _awaitConjureSaveAnswer(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -61,7 +61,7 @@ let closure_3 = async function _awaitConjureSaveAnswer(arg0) {
           closure_130_3 = undefined;
           c6 = 1;
           c7 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -138,7 +138,7 @@ let closure_4 = async function _handleLateConjureSave() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -164,7 +164,7 @@ let closure_4 = async function _handleLateConjureSave() {
         } else if (1 === tmp6) {
           c4 = 0;
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -178,7 +178,7 @@ let closure_4 = async function _handleLateConjureSave() {
           c4 = 0;
           closure_130_0(closure_130_1);
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp12) {
         if (tmp3 === c4) {

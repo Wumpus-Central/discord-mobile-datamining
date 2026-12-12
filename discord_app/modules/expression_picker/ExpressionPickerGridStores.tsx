@@ -1,6 +1,6 @@
-// === Module 11096: ExpressionPickerGridStores ===
+// === Module 11109: ExpressionPickerGridStores ===
 
-// Module 11096 (ExpressionPickerGridStores)
+// Module 11109 (ExpressionPickerGridStores)
 import identity_mod from "module_1260" /* 1260 */;
 import module_5832_mod from "module_5832" /* 5832 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let store = {
   },
   setInitialExpressionPosition() {
     withEqualityFnResult(1265).batchUpdates(() => {
-      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS } };
+      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS } };
       return state.setState(obj);
     });
   },
@@ -70,7 +70,7 @@ const store1 = {
   },
   setInitialExpressionPosition() {
     withEqualityFnResult(1265).batchUpdates(() => {
-      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS } };
+      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS } };
       return state.setState(obj);
     });
   },
@@ -114,7 +114,7 @@ const store2 = {
   },
   setInitialExpressionPosition() {
     withEqualityFnResult(1265).batchUpdates(() => {
-      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS } };
+      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS } };
       return state.setState(obj);
     });
   },
@@ -159,7 +159,7 @@ const store3 = {
   },
   setInitialExpressionPosition() {
     withEqualityFnResult(1265).batchUpdates(() => {
-      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS } };
+      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS } };
       return state.setState(obj);
     });
   },
@@ -206,7 +206,7 @@ export default function createStore() {
     },
     setInitialExpressionPosition() {
       withEqualityFnResult(1265).batchUpdates(() => {
-        const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11097).InspectedExpressionChangeSource.INITIAL_FOCUS } };
+        const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: withEqualityFnResult(11110).InspectedExpressionChangeSource.INITIAL_FOCUS } };
         return state.setState(obj);
       });
     },

@@ -1,6 +1,6 @@
-// === Module 16595: UserProfileEditableTileProfileEffectButton ===
+// === Module 16624: UserProfileEditableTileProfileEffectButton ===
 
-// Module 16595 (UserProfileEditableTileProfileEffectButton)
+// Module 16624 (UserProfileEditableTileProfileEffectButton)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -14,11 +14,11 @@ const jsxProd = fn(21);
 const xs = nativeDefault.radii.xs;
 const PX_12 = nativeDefault.space.PX_12;
 const sum = 88 + xs;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { profilePreviewContainer: { position: "absolute", top: PX_12, width: 60, height: sum, borderRadius: xs, overflow: "hidden" }, emptyRing: null, sampleProfileImage: null, profileBorder: null };
 let size = { position: "absolute", top: PX_12 - 2, width: 64, height: sum + 4, borderWidth: 2, borderStyle: "dotted", borderColor: nativeDefault.colors.BORDER_STRONG, borderRadius: xs + 2 };
 obj2.emptyRing = size;
-obj2.sampleProfileImage = { position: "absolute", top: 0, width: "100%", aspectRatio: fn(8823).SAMPLE_PROFILE_ASPECT_RATIO };
+obj2.sampleProfileImage = { position: "absolute", top: 0, width: "100%", aspectRatio: fn(8828).SAMPLE_PROFILE_ASPECT_RATIO };
 let obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 obj3.borderWidth = 1;
@@ -62,7 +62,7 @@ export default function UserProfileEditableTileProfileEffectButton(disabled) {
   }
   items = [user, tmp8, guildId];
   const callback = noop.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16596, dependencyMap.paths), "Profile Effect", { user, currentProfileEffect: pendingProfileEffect, guildId });
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(16625, dependencyMap.paths), "Profile Effect", { user, currentProfileEffect: pendingProfileEffect, guildId });
   }, items);
   const obj4 = { onPress: callback, disabled: disabled.disabled, accessibilityLabel: null, accessibilityValue: null, children: null };
   const tmp2Result10 = user(pendingProfileEffect[10]);

@@ -1,19 +1,19 @@
-// === Module 18829: VoicePanelDockPTTButton ===
+// === Module 18869: VoicePanelDockPTTButton ===
 
-// Module 18829 (VoicePanelDockPTTButton)
+// Module 18869 (VoicePanelDockPTTButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11658 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11671 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
 require = fn;
 const View = fn(17).View;
-const VoicePanelDockConstants = fn(11695);
+const VoicePanelDockConstants = fn(11708);
 ({ DOCK_ROW_HEIGHT, DOCK_TILE_SIZE } = VoicePanelDockConstants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
@@ -39,7 +39,7 @@ getDockPTTIndicatorDrag.__closure = items1;
 getDockPTTIndicatorDrag.__workletHash = 14207531924828;
 getDockPTTIndicatorDrag.__initData = tmp5;
 const diff = result - 1;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { ring: { padding: diff, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.md }, buttonShadow: null };
 let obj3 = { padding: diff, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_NORMAL, borderRadius: nativeDefault.radii.md };
 obj.buttonShadow = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };

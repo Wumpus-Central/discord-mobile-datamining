@@ -1,9 +1,9 @@
-// === Module 20992: AVErrorStreamBadNetworkQuality ===
+// === Module 21038: AVErrorStreamBadNetworkQuality ===
 
-// Module 20992 (AVErrorStreamBadNetworkQuality)
+// Module 21038 (AVErrorStreamBadNetworkQuality)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AVError from "AVError" /* 5648 */;
-import AVErrorContext from "AVErrorContext" /* 20985 */;
+import AVErrorContext from "AVErrorContext" /* 21031 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 
 require = fn;

@@ -1,7 +1,7 @@
-// === Module 8563: NativeMarkdownExperiment ===
+// === Module 8568: NativeMarkdownExperiment ===
 
-// Module 8563 (NativeMarkdownExperiment)
-import LabFeatureStore from "LabFeatureStore" /* 8564 */;
+// Module 8568 (NativeMarkdownExperiment)
+import LabFeatureStore from "LabFeatureStore" /* 8569 */;
 
 let ApexExperiment = fn(1453);
 const apexExperiment = ApexExperiment.createApexExperiment({ name: "2025-04-native-markdown", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } });

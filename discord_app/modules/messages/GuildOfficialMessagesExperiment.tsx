@@ -1,6 +1,6 @@
-// === Module 7773: GuildOfficialMessagesExperiment ===
+// === Module 7774: GuildOfficialMessagesExperiment ===
 
-// Module 7773 (GuildOfficialMessagesExperiment)
+// Module 7774 (GuildOfficialMessagesExperiment)
 import createExperiment from "module_5658" /* 5658 */;
 import size from "module_2" /* 2 */;
 

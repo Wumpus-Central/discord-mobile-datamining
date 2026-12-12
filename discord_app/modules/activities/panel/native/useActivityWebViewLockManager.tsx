@@ -1,7 +1,7 @@
-// === Module 20015: useActivityWebViewLockManager ===
+// === Module 20062: useActivityWebViewLockManager ===
 
-// Module 20015 (useActivityWebViewLockManager)
-import native from "native" /* 5302 */;
+// Module 20062 (useActivityWebViewLockManager)
+import native from "native" /* 5304 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -91,7 +91,7 @@ export default function useActivityWebViewLockManager() {
         return () => {
           if (null == closure_0) {
             const resolved = Promise.resolve();
-            closure_0 = resolved.then(/* F144043 */ function() { ... });
+            closure_0 = resolved.then(/* F144414 */ function() { ... });
           }
         };
       }, items1);

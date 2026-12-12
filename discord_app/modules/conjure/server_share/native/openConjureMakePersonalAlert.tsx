@@ -1,10 +1,10 @@
-// === Module 19410: openConjureMakePersonalAlert ===
+// === Module 19453: openConjureMakePersonalAlert ===
 
-// Module 19410 (openConjureMakePersonalAlert)
+// Module 19453 (openConjureMakePersonalAlert)
 import _modDef4381 from "module_4381" /* 4381 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
-import useConjureMakePersonalDefault from "useConjureMakePersonal" /* 19411 */;
-import ConjureChangeListDefault from "ConjureChangeList" /* 19412 */;
+import useConjureMakePersonalDefault from "useConjureMakePersonal" /* 19454 */;
+import ConjureChangeListDefault from "ConjureChangeList" /* 19455 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -21,7 +21,7 @@ function ConjureMakePersonalAlert(project) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ function ConjureMakePersonalAlert(project) {
             const obj7 = { text: closure_128_0, variant: "success" };
             tmp5(5953).open("CONJURE_MADE_PERSONAL", obj7);
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         }
       } catch (tmp19) {

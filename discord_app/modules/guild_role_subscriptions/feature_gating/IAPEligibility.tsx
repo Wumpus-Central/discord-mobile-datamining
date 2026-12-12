@@ -4,7 +4,7 @@
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import getSystemVersion from "getSystemVersion" /* 6157 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 let c4 = "13.2";

@@ -1,6 +1,6 @@
-// === Module 20867: CreatorMonetizationAcceptTermCheckboxText ===
+// === Module 20912: CreatorMonetizationAcceptTermCheckboxText ===
 
-// Module 20867 (CreatorMonetizationAcceptTermCheckboxText)
+// Module 20912 (CreatorMonetizationAcceptTermCheckboxText)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;

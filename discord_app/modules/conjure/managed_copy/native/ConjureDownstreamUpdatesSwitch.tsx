@@ -1,9 +1,9 @@
-// === Module 19086: ConjureDownstreamUpdatesSwitch ===
+// === Module 19128: ConjureDownstreamUpdatesSwitch ===
 
-// Module 19086 (ConjureDownstreamUpdatesSwitch)
+// Module 19128 (ConjureDownstreamUpdatesSwitch)
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7884 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7889 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { gap: nativeDefault.space.PX_8 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/conjure/managed_copy/native/C
 export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_8();
-  const conjureDownstreamUpdates = projectId(19060).useConjureDownstreamUpdates(projectId);
+  const conjureDownstreamUpdates = projectId(19102).useConjureDownstreamUpdates(projectId);
   const tmp5 = _slicedToArray(noop.useState(false), 2);
   importDefault = tmp5[1];
   [][0] = projectId;
@@ -35,8 +35,8 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     obj5.subLabel = intl2.string(_modDef4381.heoCNf);
     ({ enabled: obj4.value, pending: obj4.disabled } = conjureDownstreamUpdates);
     obj5.onValueChange = tmp6;
-    obj3.children = closure_6(tmp2(7711).TableSwitchRow, obj5);
-    items = [closure_6(tmp2(6947).TableRowGroup, obj3), ];
+    obj3.children = closure_6(tmp2(7712).TableSwitchRow, obj5);
+    items = [closure_6(tmp2(6948).TableRowGroup, obj3), ];
     if (tmp5[0]) {
       const obj6 = { accessibilityRole: "alert", children: null };
       const obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: null };

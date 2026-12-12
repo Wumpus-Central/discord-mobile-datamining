@@ -1,29 +1,29 @@
-// === Module 9918: ChannelCallStore ===
+// === Module 9925: ChannelCallStore ===
 
-// Module 9918 (ChannelCallStore)
+// Module 9925 (ChannelCallStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
-import DeviceOrientation from "DeviceOrientation" /* 8978 */;
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9920 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 9921 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9923 */;
+import DeviceOrientation from "DeviceOrientation" /* 8983 */;
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9927 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 9928 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 9930 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import apply from "apply" /* 12 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelCallConstants = fn(9919);
+const ChannelCallConstants = fn(9926);
 ({ VoiceCallOverlayType, VoiceChatDrawerState } = ChannelCallConstants);
-const ParticipantTypes = fn(5449).ParticipantTypes;
-const timeout = new fn(5085).Timeout();
+const ParticipantTypes = fn(5447).ParticipantTypes;
+const timeout = new fn(5087).Timeout();
 let obj = { focus: true, pipFocus: false, isGestureEnabled: true, voiceChatDrawerState: VoiceChatDrawerState.CLOSED, voiceCallOverlayLayoutStates: null };
 let obj2 = {};
-let size = { x: "t", y: "String", width: "assign", height: "construct", screenOrientation: fn(8978).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: null, isInitialized: null, isVisible: null };
+let size = { x: "t", y: "Symbol", width: "color", height: "__packager_asset", screenOrientation: fn(8983).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1070512209>", isVisible: "fill" };
 obj2[VoiceCallOverlayType.VOICE_CONTROLS_TOGGLE_BUTTON] = size;
-const size1 = { x: "t", y: "String", width: "assign", height: "construct", screenOrientation: fn(8978).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: null, isInitialized: null, isVisible: null };
+const size1 = { x: "t", y: "Symbol", width: "color", height: "__packager_asset", screenOrientation: fn(8983).OrientationType.PORTRAIT, hasUserInteractedSinceOrientationChange: "<string:3951369912>", isInitialized: "<string:1070512209>", isVisible: "fill" };
 obj2[VoiceCallOverlayType.CAMERA_PREVIEW_PICTURE_IN_PICTURE] = size1;
 obj.voiceCallOverlayLayoutStates = obj2;
 let closure_8 = Object.freeze(obj);

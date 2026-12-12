@@ -1,6 +1,6 @@
-// === Module 11936: CustomizeCommunity ===
+// === Module 11952: CustomizeCommunity ===
 
-// Module 11936 (CustomizeCommunity)
+// Module 11952 (CustomizeCommunity)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef1659 from "module_1659" /* 1659 */;
@@ -9,19 +9,19 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7467 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7474 */;
-import EmojiDefault from "Emoji" /* 7632 */;
-import _modDef7662 from "module_7662" /* 7662 */;
-import ConnectionCardDefault from "ConnectionCard" /* 7664 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import useBatchUpdateSelectOptionDefault from "useBatchUpdateSelectOption" /* 11940 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7468 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7475 */;
+import EmojiDefault from "Emoji" /* 7633 */;
+import _modDef7663 from "module_7663" /* 7663 */;
+import ConnectionCardDefault from "ConnectionCard" /* 7665 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import useBatchUpdateSelectOptionDefault from "useBatchUpdateSelectOption" /* 11956 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7469 */;
 import TextStyles from "TextStyles" /* 5846 */;
 
 require = fn;
@@ -29,15 +29,15 @@ function EmptyCustomizeCommunity(setTab) {
   setTab = setTab.setTab;
   importDefault = undefined;
   const tmp = closure_18();
-  const obj = setTab(5264);
+  const obj = setTab(5266);
   const tmp4 = importDefault;
-  const isThemeDarkResult = setTab(5264).isThemeDark(useThemeDefault());
+  const isThemeDarkResult = setTab(5266).isThemeDark(useThemeDefault());
   items = [SelectedGuildStore];
   importDefault = setTab(504).useStateFromStores(items, () => guildId.getGuildId());
   const obj3 = { style: tmp.emptyContainer, children: null };
   const obj4 = { style: tmp.emptyContainerImage, source: null };
   const obj2 = setTab(504);
-  obj4.source = tmp4(isThemeDarkResult ? 11937 : 11938);
+  obj4.source = tmp4(isThemeDarkResult ? 11953 : 11954);
   const items1 = [closure_15(FastImageDefault, obj4), , ];
   const obj5 = { style: tmp.emptyContainerHeader, children: null };
   const intl = tmp2(1113).intl;
@@ -278,10 +278,10 @@ function DropdownPrompt(guildId) {
   CustomizeCommunityTsx1.__workletHash = 9001393483162;
   CustomizeCommunityTsx1.__initData = tmp6;
   const animatedStyle = require("module_1659").useAnimatedStyle(CustomizeCommunityTsx1);
-  handleSelectOption = tmp4(11940)(guildId).handleSelectOption;
+  handleSelectOption = tmp4(11956)(guildId).handleSelectOption;
   const items3 = [guildId, _prompt, handleSelectOption, stateFromStoresArray.length];
   const callback = handleSelectOption.useCallback(() => {
-    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(7637, dependencyMap.paths), "DropdownOptions", {
+    ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(7638, dependencyMap.paths), "DropdownOptions", {
       guildId,
       promptId: _undefined.id,
       onSelect: function handleOptionSelected(arg0, flag) {
@@ -327,7 +327,7 @@ function DropdownPrompt(guildId) {
   const obj9 = { style: tmp.dropdownIconContainer, children: null };
   const obj15 = { style: tmp.dropdownIcon, source: null };
   let obj3 = require("module_1659");
-  obj15.source = _modDef7662;
+  obj15.source = _modDef7663;
   obj9.children = closure_15(FastImageDefault, obj15);
   items6[2] = closure_15(c4, obj9);
   obj7.children = items6;
@@ -432,13 +432,13 @@ function MultipleChoicePrompt(guildId) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const GuildOnboardingPromptsConstants = fn(7469);
+const GuildOnboardingPromptsConstants = fn(7470);
 ({ GuildOnboardingTab: closure_11, OnboardingPromptType: closure_12 } = GuildOnboardingPromptsConstants);
 const EMOJI_URL_BASE_SIZE = fn(1392).EMOJI_URL_BASE_SIZE;
 const ReadStateTypes = fn(6101).ReadStateTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { paddingHorizontal: nativeDefault.space.PX_16 }, sheetTitle: null, promptContainer: null, titleContainer: null, badge: null, badgeText: null, dropdownContainer: null, emptyDropdownText: null, dropdownPill: null, emojiContainer: null, dropdownIconContainer: null, dropdownIcon: null, optionTextEmoji: null, optionImageEmoji: null, helpText: null, sectionSeparator: null, emptyContainer: null, emptyContainerImage: null, emptyContainerHeader: null, connectionsContainer: null, connectionsPromptContainer: null, connectionsTitle: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.sheetTitle = { marginTop: nativeDefault.space.PX_16 };
@@ -500,7 +500,7 @@ export default function CustomizeCommunity(guildId) {
     }
     return prop;
   });
-  const tmp7 = stateFromStores(11939)(guildId);
+  const tmp7 = stateFromStores(11955)(guildId);
   ({ newOnboardingPrompts, onboardingPromptsWithNewAnswers, onboardingPrompts } = tmp7);
   const items2 = [guildId, stateFromStores, stateFromStores1];
   ({ onboardingPromptsRaw, newAnswersCount } = tmp7);
@@ -516,9 +516,9 @@ export default function CustomizeCommunity(guildId) {
   }, items2);
   const items3 = [guildId];
   const effect1 = noop.useEffect(() => null != guildId ? (() => {
-    guildId(7611).ackGuildFeature(closure_1_0, constants.GUILD_ONBOARDING_QUESTION, GuildOnboardingPromptsStore.ackIdForGuild(closure_1_0));
-    const obj = guildId(7611);
-    const result = stateFromStores(7473).updateOnboardingResponses(closure_1_0);
+    guildId(7612).ackGuildFeature(closure_1_0, constants.GUILD_ONBOARDING_QUESTION, GuildOnboardingPromptsStore.ackIdForGuild(closure_1_0));
+    const obj = guildId(7612);
+    const result = stateFromStores(7474).updateOnboardingResponses(closure_1_0);
   }) : undefined, items3);
   const items4 = [guildId];
   const callback = noop.useCallback((type) => {

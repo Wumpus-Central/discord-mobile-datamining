@@ -1,6 +1,6 @@
-// === Module 19846: SuspendedUserPage ===
+// === Module 19893: SuspendedUserPage ===
 
-// Module 19846 (SuspendedUserPage)
+// Module 19893 (SuspendedUserPage)
 import initialize from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -8,20 +8,20 @@ import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import _modDef7915 from "module_7915" /* 7915 */;
-import IconButton from "IconButton" /* 8100 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 16771 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import _modDef7920 from "module_7920" /* 7920 */;
+import IconButton from "IconButton" /* 8105 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 16800 */;
 import noop from "module_19" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8066 */;
+import SafetyHubStore from "SafetyHubStore" /* 8071 */;
 
 require = fn;
 const View = fn(17).View;
-const SafetyHubConstants = fn(8040);
+const SafetyHubConstants = fn(8045);
 ({ AgeCheckStatus: closure_6, SafetyHubLinks: metroImportDefault } = SafetyHubConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", flexDirection: "column", height: "100%" }, header: null, text: null, link: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", flexDirection: "column", height: "100%" };
 obj2.header = { backgroundColor: nativeDefault.colors.CONTROL_CRITICAL_PRIMARY_BACKGROUND_DEFAULT, flexDirection: "row", paddingVertical: nativeDefault.space.PX_8, alignItems: "center" };
@@ -54,7 +54,7 @@ export default function SuspendedUserSafetyHubPage() {
     obj4.onPress = function onClose() {
       AuthenticationActionCreatorsDefault.closeSuspendedUser();
     };
-    obj4.icon = _modDef7915;
+    obj4.icon = _modDef7920;
     const items1 = [React5(IconButton.IconButton, obj4), ];
     const obj5 = {
       style: tmp.text,

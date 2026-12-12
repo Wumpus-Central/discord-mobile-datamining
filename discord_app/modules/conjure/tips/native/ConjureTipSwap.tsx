@@ -1,6 +1,6 @@
-// === Module 19267: ConjureTipSwap ===
+// === Module 19314: ConjureTipSwap ===
 
-// Module 19267 (ConjureTipSwap)
+// Module 19314 (ConjureTipSwap)
 import _mod1659 from "module_1659" /* 1659 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import noop from "module_19" /* 19 */;

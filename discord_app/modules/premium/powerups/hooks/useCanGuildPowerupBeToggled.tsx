@@ -1,14 +1,14 @@
-// === Module 13544: useCanGuildPowerupBeToggled ===
+// === Module 13560: useCanGuildPowerupBeToggled ===
 
-// Module 13544 (useCanGuildPowerupBeToggled)
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13525 */;
+// Module 13560 (useCanGuildPowerupBeToggled)
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13541 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8519 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
 
 const require = globalThis.__r;
 
 const require = fn;
-const PowerupActiveStatusType = fn(8520).PowerupActiveStatusType;
+const PowerupActiveStatusType = fn(8525).PowerupActiveStatusType;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useCanGuildPowerupBeToggled.tsx");
 

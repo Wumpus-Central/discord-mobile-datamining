@@ -1,6 +1,6 @@
-// === Module 9173: ItemSelectorActionSheet ===
+// === Module 9178: ItemSelectorActionSheet ===
 
-// Module 9173 (ItemSelectorActionSheet)
+// Module 9178 (ItemSelectorActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import noop from "module_19" /* 19 */;
@@ -21,9 +21,9 @@ export default function ItemSelectorActionSheet(arg0) {
   let tmp6Result = null;
   if (null != onClose) {
     const obj3 = { onPress: onClose };
-    tmp6Result = closure_3(items(7709).ActionSheetCloseButton, obj3);
+    tmp6Result = closure_3(items(7710).ActionSheetCloseButton, obj3);
   }
-  const obj4 = { scrollable: true, header: closure_3(items(7651).BottomSheetTitleHeader, obj2), children: null };
+  const obj4 = { scrollable: true, header: closure_3(items(7652).BottomSheetTitleHeader, obj2), children: null };
   obj2.trailing = tmp6Result;
   const obj5 = { contentContainerStyle: null, children: null };
   const obj = items(5753);
@@ -34,7 +34,7 @@ export default function ItemSelectorActionSheet(arg0) {
     num = findIndexResult;
   }
   const obj6 = { paddingHorizontal: token, paddingBottom: useSafeAreaInsetsDefault().bottom + nativeDefault.space.PX_16 };
-  items1[1] = closure_3(items(6945).TableRadioGroup, {
+  items1[1] = closure_3(items(6946).TableRadioGroup, {
     value: num,
     accessibilityLabel: title,
     hasIcons,
@@ -43,9 +43,9 @@ export default function ItemSelectorActionSheet(arg0) {
         dependencyMap(iter.value);
       }
     },
-    children: items.map((label, value) => closure_1_3(items(6948).TableRadioRow, { label: label.label, value }, value))
+    children: items.map((label, value) => closure_1_3(items(6949).TableRadioRow, { label: label.label, value }, value))
   });
   obj5.children = items1;
-  obj4.children = closure_4(items(6995).BottomSheetScrollView, obj5);
-  return closure_3(items(7652).BottomSheet, obj4);
+  obj4.children = closure_4(items(6996).BottomSheetScrollView, obj5);
+  return closure_3(items(7653).BottomSheet, obj4);
 };

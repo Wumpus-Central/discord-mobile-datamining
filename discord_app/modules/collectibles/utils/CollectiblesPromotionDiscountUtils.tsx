@@ -1,7 +1,7 @@
-// === Module 8771: CollectiblesPromotionDiscountUtils ===
+// === Module 8776: CollectiblesPromotionDiscountUtils ===
 
-// Module 8771 (CollectiblesPromotionDiscountUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7757 */;
+// Module 8776 (CollectiblesPromotionDiscountUtils)
+import StorefrontTypes from "StorefrontTypes" /* 7758 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesPromotionDiscountUtils.tsx");

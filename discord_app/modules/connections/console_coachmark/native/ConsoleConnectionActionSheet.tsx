@@ -1,17 +1,17 @@
-// === Module 19706: ConsoleConnectionActionSheet ===
+// === Module 19753: ConsoleConnectionActionSheet ===
 
-// Module 19706 (ConsoleConnectionActionSheet)
+// Module 19753 (ConsoleConnectionActionSheet)
 import util from "util" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import TableRow from "TableRow" /* 6856 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
-import ActionSheet from "ActionSheet" /* 7708 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7911 */;
-import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7946 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9430 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9587 */;
+import TableRow from "TableRow" /* 6857 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
+import ActionSheet from "ActionSheet" /* 7709 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7916 */;
+import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7951 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9435 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9592 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -26,7 +26,7 @@ function connectXbox() {
 const PlatformTypes = fn(1071).PlatformTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-let items = [fn(19707).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
+let items = [fn(19754).CONSOLE_CONNECTION_COACHMARK_ANALYTICS_LOCATION];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/connections/console_coachmark/native/ConsoleConnectionActionSheet.tsx");
 

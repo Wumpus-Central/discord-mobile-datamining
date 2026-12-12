@@ -1,18 +1,18 @@
-// === Module 18096: ManageSponsoredContentScreen ===
+// === Module 18134: ManageSponsoredContentScreen ===
 
-// Module 18096 (ManageSponsoredContentScreen)
+// Module 18134 (ManageSponsoredContentScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import _modDef2322 from "module_2322" /* 2322 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 function AdTopicRow(adTopic) {
   adTopic = adTopic.adTopic;
-  let AdTopicOptOuts = adTopic(5066).AdTopicOptOuts;
+  let AdTopicOptOuts = adTopic(5068).AdTopicOptOuts;
   const setting = AdTopicOptOuts.useSetting();
   const hasItem = setting.includes(adTopic);
   obj = { label: null, subLabel: null, value: null, onValueChange: null };
@@ -34,7 +34,7 @@ function AdTopicRow(adTopic) {
     items = [...set];
     AdTopicOptOuts2.updateSetting(items);
   };
-  return closure_5(adTopic(7711).TableSwitchRow, obj);
+  return closure_5(adTopic(7712).TableSwitchRow, obj);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
@@ -44,7 +44,7 @@ let obj = {};
 obj[fn(1197).AdTopic.REAL_MONEY_GAMING] = _modDef2322.pmIitA;
 const keys = Object.keys(obj);
 let closure_8 = keys.map(Number);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = { content: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj3);
 const size = fn(2);

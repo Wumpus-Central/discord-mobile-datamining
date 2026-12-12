@@ -1,6 +1,6 @@
-// === Module 8362: CollectiblesPurchaseStore ===
+// === Module 8367: CollectiblesPurchaseStore ===
 
-// Module 8362 (CollectiblesPurchaseStore)
+// Module 8367 (CollectiblesPurchaseStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

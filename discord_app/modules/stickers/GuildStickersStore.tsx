@@ -1,10 +1,10 @@
 // === Module 6160: GuildStickersStore ===
 
 // Module 6160 (GuildStickersStore)
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import StickersTypes from "StickersTypes" /* 6161 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 function parseServerGuildSticker(item10023) {
@@ -79,8 +79,8 @@ function syncStickers(id, stickers, setPartition) {
     }
   }
 }
-const TypeTag = fn(5107).TypeTag;
-const LibdiscoreStore = fn(5114).LibdiscoreStore;
+const TypeTag = fn(5109).TypeTag;
+const LibdiscoreStore = fn(5116).LibdiscoreStore;
 class GuildStickersStore extends LibdiscoreStore {
   constructor() {
     applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -126,7 +126,7 @@ prototype["stateWrapper"] = function stateWrapper() {
   return this.database;
 };
 GuildStickersStore.displayName = "GuildStickersStore";
-const LibdiscoreBatchStoreRefactorExperiment = fn(5117).LibdiscoreBatchStoreRefactorExperiment;
+const LibdiscoreBatchStoreRefactorExperiment = fn(5119).LibdiscoreBatchStoreRefactorExperiment;
 const guildStickersStore = new GuildStickersStore({
   LOGOUT(arg0, clear) {
     return clear.clear();

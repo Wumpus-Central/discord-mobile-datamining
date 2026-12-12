@@ -1,6 +1,6 @@
-// === Module 7335: useWithPostLoginRouting ===
+// === Module 7336: useWithPostLoginRouting ===
 
-// Module 7335 (useWithPostLoginRouting)
+// Module 7336 (useWithPostLoginRouting)
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -76,7 +76,7 @@ export default function useWithPostLoginRouting(arg0, handleLogin) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {

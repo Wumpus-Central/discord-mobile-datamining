@@ -1,20 +1,20 @@
-// === Module 18495: DMChannel ===
+// === Module 18535: DMChannel ===
 
-// Module 18495 (DMChannel)
+// Module 18535 (DMChannel)
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9257 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10674 */;
-import useCallA11yStateDefault from "useCallA11yState" /* 18289 */;
-import ChannelItemDefault from "ChannelItem" /* 18373 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9262 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
+import useCallA11yStateDefault from "useCallA11yState" /* 18327 */;
+import ChannelItemDefault from "ChannelItem" /* 18411 */;
 import noop from "module_19" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 
 require = fn;
 const UnreadSetting = fn(6101).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { marginVertical: fn(5799).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
 let closure_8 = createStyles.createStyles(obj);
 let obj3 = { marginVertical: fn(5799).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };

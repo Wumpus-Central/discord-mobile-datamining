@@ -1,12 +1,12 @@
-// === Module 7787: RPCServer ===
+// === Module 7788: RPCServer ===
 
-// Module 7787 (RPCServer)
+// Module 7788 (RPCServer)
 import applyDefault from "apply" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import transformUserDefault from "transformUser" /* 7788 */;
-import RPCErrorDefault from "RPCError" /* 7790 */;
-import validateScopeDefault from "validateScope" /* 7792 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7795 */;
+import transformUserDefault from "transformUser" /* 7789 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import validateScopeDefault from "validateScope" /* 7793 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7796 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -95,7 +95,7 @@ prototype["handleRequest"] = function handleRequest(socket, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

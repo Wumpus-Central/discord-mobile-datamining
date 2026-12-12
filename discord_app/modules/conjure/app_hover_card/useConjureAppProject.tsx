@@ -1,26 +1,27 @@
-// === Module 13884: useConjureAppProject ===
+// === Module 13900: useConjureAppProject ===
 
-// Module 13884 (useConjureAppProject)
-import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+// Module 13900 (useConjureAppProject)
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+import useConjureOpensExternalAppDefault from "useConjureOpensExternalApp" /* 13901 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 
 require = fn;
-let ConjureProjectStore = fn(5425);
-({ canRemixProject: c3, isProjectOwner: closure_4 } = ConjureProjectStore);
+let ConjureProjectStore = fn(5423);
+({ canRemixProject: closure_4, isProjectOwner: hasOwnProperty } = ConjureProjectStore);
 let ConjureProjectStore = ConjureProjectStore_mod;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/app_hover_card/useConjureAppProject.tsx");
 
 export default function useConjureAppProject(arg0, guildId, arg2) {
   _require = arg0;
-  dependencyMap = arg2;
-  let tmp4 = require("ConjureGuildExperiment").useIsConjureGuildEnabled({ guildId, location: "ConjureAppHoverCard" }) && null != guildId;
-  noop = tmp4;
+  importDefault = arg2;
+  const tmp4 = require("ConjureGuildExperiment").useIsConjureGuildEnabled({ guildId, location: "ConjureAppHoverCard" }) && null != guildId;
+  dependencyMap = tmp4;
   items = [arg2, arg0];
-  const effect = noop.useEffect(() => {
+  const effect = project.useEffect(() => {
     let tmp = closure_1;
     if (closure_1) {
       tmp = null != closure_0;
@@ -50,30 +51,35 @@ export default function useConjureAppProject(arg0, guildId, arg2) {
     obj.isUnavailable = result;
     return obj;
   }, items2);
-  let project = stateFromStoresObject.project;
+  project = stateFromStoresObject.project;
   const isUnavailable = stateFromStoresObject.isUnavailable;
-  const items3 = [project, tmp4, arg0, isUnavailable];
-  return noop.useMemo(() => {
+  const tmp7 = useConjureOpensExternalAppDefault(arg0);
+  closure_5 = tmp7;
+  const items3 = [project, tmp4, tmp7, arg0, isUnavailable];
+  return project.useMemo(() => {
     const obj = { project, remixProject: null, editProject: null, isSettled: null };
     let tmp2 = null;
     if (closure_2) {
       tmp2 = null;
-      if (null != project) {
+      if (!closure_5) {
         tmp2 = null;
-        if (React3(project)) {
-          tmp2 = project;
+        if (null != project) {
+          tmp2 = null;
+          if (React4(project)) {
+            tmp2 = project;
+          }
         }
       }
     }
     obj.remixProject = tmp2;
-    let tmp4 = null;
+    let tmp5 = null;
     if (null != project) {
-      tmp4 = null;
-      if (React4(project)) {
-        tmp4 = project;
+      tmp5 = null;
+      if (hasOwnProperty(project)) {
+        tmp5 = project;
       }
     }
-    obj.editProject = tmp4;
+    obj.editProject = tmp5;
     obj.isSettled = null == closure_0 || null != project || isUnavailable;
     return obj;
   }, items3);

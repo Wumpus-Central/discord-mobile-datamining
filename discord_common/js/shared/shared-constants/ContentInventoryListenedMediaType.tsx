@@ -1,6 +1,6 @@
-// === Module 8703: ContentInventoryListenedMediaType ===
+// === Module 8708: ContentInventoryListenedMediaType ===
 
-// Module 8703 (ContentInventoryListenedMediaType)
+// Module 8708 (ContentInventoryListenedMediaType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryListenedMediaType.tsx");

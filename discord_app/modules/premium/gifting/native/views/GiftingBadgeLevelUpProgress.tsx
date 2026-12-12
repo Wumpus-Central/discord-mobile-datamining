@@ -1,20 +1,20 @@
-// === Module 13953: GiftingBadgeLevelUpProgress ===
+// === Module 13970: GiftingBadgeLevelUpProgress ===
 
-// Module 13953 (GiftingBadgeLevelUpProgress)
+// Module 13970 (GiftingBadgeLevelUpProgress)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2977 from "module_2977" /* 2977 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10497 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10498 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10505 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_4 = fn(8901).getSingleRequirementThreshold;
+let closure_4 = fn(8906).getSingleRequirementThreshold;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { gap: nativeDefault.space.PX_4, width: "100%" }, barRow: null, progressBarTrack: null, progressBarFill: null, labels: null };
 let obj3 = { gap: nativeDefault.space.PX_4, width: "100%" };
 obj2.barRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

@@ -1,8 +1,8 @@
-// === Module 7829: conjurePreviewFrameSurfaces ===
+// === Module 7831: conjurePreviewFrameSurfaces ===
 
-// Module 7829 (conjurePreviewFrameSurfaces)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
+// Module 7831 (conjurePreviewFrameSurfaces)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import size from "module_2" /* 2 */;
 
 const items = [{ type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, declaredBy: ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL }, , ];

@@ -1,11 +1,11 @@
-// === Module 16375: guildVoice ===
+// === Module 16403: guildVoice ===
 
-// Module 16375 (guildVoice)
+// Module 16403 (guildVoice)
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
-import RPCErrorDefault from "RPCError" /* 7790 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 
 require = fn;
 const RPC_EMBEDDED_APP_SCOPE = fn(5920).RPC_EMBEDDED_APP_SCOPE;

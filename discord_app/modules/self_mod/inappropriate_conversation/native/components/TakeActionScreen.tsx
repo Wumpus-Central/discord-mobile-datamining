@@ -1,25 +1,25 @@
-// === Module 17893: TakeActionScreen ===
+// === Module 17931: TakeActionScreen ===
 
-// Module 17893 (TakeActionScreen)
+// Module 17931 (TakeActionScreen)
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8010 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8015 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11727 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11740 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 let useState = fn(19).useState;
 const View = fn(17).View;
-const Constants = fn(11714);
+const Constants = fn(11727);
 ({ MODAL_LOCATION_CONTEXT_MOBILE: closure_10, NOFILTR_URL: closure_11, THROUGHLINE_URL: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 }, helplineGroup: null, textCenter: null };
 let obj3 = { display: "flex", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_16 };
 obj2.helplineGroup = { display: "flex", alignSelf: "stretch", gap: nativeDefault.space.PX_4 };
@@ -76,7 +76,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -94,9 +94,9 @@ export default function TakeActionButtons(senderId) {
             c1 = 1;
             dependencyMap = 1;
             const obj5 = {
-              value: tmp4(8317).submitReportForInappropriateConversationSafetyAlert(lastChannelMessage, () => {
+              value: tmp4(8322).submitReportForInappropriateConversationSafetyAlert(lastChannelMessage, () => {
                         dependencyMap(true);
-                        const result = c1(8010).showReportSuccessToast(closure_1_0, closure_1_1);
+                        const result = c1(8015).showReportSuccessToast(closure_1_0, closure_1_1);
                       }, () => {
                         const intl = closure_1_0(1113).intl;
                         closure_1_0(5952).presentFailedToast(intl.string(closure_1_0(1113).t["0YV04/"]));
@@ -112,7 +112,7 @@ export default function TakeActionButtons(senderId) {
           throw value;
         } else if (arg0 !== 2) {
           closure_128_5(false);
-          closure_128_3(tmp4(11727).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
+          closure_128_3(tmp4(11740).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
         }
         dependencyMap = 3;
         const obj = { value, done: true };

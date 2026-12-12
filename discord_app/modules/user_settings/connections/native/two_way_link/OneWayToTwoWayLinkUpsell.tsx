@@ -1,8 +1,8 @@
-// === Module 16993: OneWayToTwoWayLinkUpsell ===
+// === Module 17024: OneWayToTwoWayLinkUpsell ===
 
-// Module 16993 (OneWayToTwoWayLinkUpsell)
+// Module 17024 (OneWayToTwoWayLinkUpsell)
 import nativeDefault from "native" /* 575 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11461 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11474 */;
 import noop from "module_19" /* 19 */;
 import TextStyles_mod from "TextStyles" /* 5846 */;
 
@@ -16,10 +16,10 @@ function OneWayToTwoWayNewTag(markAsDismissed) {
 }
 const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, margin: 16, padding: 12, borderRadius: nativeDefault.radii.sm }, header: { flexDirection: "row", marginBottom: 4, alignItems: "center" }, titleContainer: { flexGrow: 1, flexShrink: 1 }, title: null, body: null, newContainer: null, reconnectButton: null };
 let TextStyles = TextStyles_mod;
 const merged = Object.assign(TextStyles(Fonts.PRIMARY_SEMIBOLD, nativeDefault.colors.TEXT_DEFAULT, 16));

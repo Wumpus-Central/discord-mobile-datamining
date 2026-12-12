@@ -1,6 +1,6 @@
-// === Module 13044: ApplicationDirectoryCategoriesStore ===
+// === Module 13059: ApplicationDirectoryCategoriesStore ===
 
-// Module 13044 (ApplicationDirectoryCategoriesStore)
+// Module 13059 (ApplicationDirectoryCategoriesStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

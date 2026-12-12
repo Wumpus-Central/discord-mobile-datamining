@@ -1,9 +1,9 @@
-// === Module 19275: DoubleChevronSmallRightIcon ===
+// === Module 19322: DoubleChevronSmallRightIcon ===
 
-// Module 19275 (DoubleChevronSmallRightIcon)
+// Module 19322 (DoubleChevronSmallRightIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod19276 from "module_19276" /* 19276 */;
+import _mod19323 from "module_19323" /* 19323 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function DoubleChevronSmallRightIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod19276, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod19323, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

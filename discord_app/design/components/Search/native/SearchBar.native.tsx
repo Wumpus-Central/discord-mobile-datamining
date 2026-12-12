@@ -1,9 +1,9 @@
-// === Module 7420: Search/SearchBar ===
+// === Module 7421: Search/SearchBar ===
 
-// Module 7420 (Search/SearchBar)
+// Module 7421 (Search/SearchBar)
 import util from "util" /* 1113 */;
-import TextField from "TextField" /* 6976 */;
-import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7421 */;
+import TextField from "TextField" /* 6977 */;
+import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7422 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

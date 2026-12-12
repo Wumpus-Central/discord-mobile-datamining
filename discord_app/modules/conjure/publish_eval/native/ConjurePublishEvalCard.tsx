@@ -1,14 +1,14 @@
-// === Module 19424: ConjurePublishEvalCard ===
+// === Module 19467: ConjurePublishEvalCard ===
 
-// Module 19424 (ConjurePublishEvalCard)
+// Module 19467 (ConjurePublishEvalCard)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5303 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import StarOutlineIcon2 from "StarOutlineIcon" /* 9882 */;
-import StarIcon from "StarIcon" /* 9884 */;
-import conjurePublishEval from "conjurePublishEval" /* 10858 */;
+import StarOutlineIcon2 from "StarOutlineIcon" /* 9889 */;
+import StarIcon from "StarIcon" /* 9891 */;
+import conjurePublishEval from "conjurePublishEval" /* 10862 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -42,11 +42,11 @@ function ScoreRow(dimension) {
   dimension = dimension.dimension;
   ({ value: importDefault, disabled: dependencyMap, onChange: noop } = dimension);
   const tmp = closure_8();
-  const result = dimension(10858).conjurePublishEvalDimensionLabel(dimension);
+  const result = dimension(10862).conjurePublishEvalDimensionLabel(dimension);
   const obj2 = { style: tmp.scoreRow, children: null };
   items = [closure_6(dimension(5762).Text, { variant: "body-sm/medium", color: "text-default", children: result }), ];
   const obj3 = { style: tmp.stars, accessibilityRole: "radiogroup", accessibilityLabel: result, children: null };
-  const prop = dimension(19425).CONJURE_PUBLISH_RATINGS;
+  const prop = dimension(19468).CONJURE_PUBLISH_RATINGS;
   obj3.children = prop.map((score) => timestampProducer(ScoreStar, { dimension, score, value, disabled, onChange }, score));
   items[1] = closure_6(closure_5, obj3);
   obj2.children = items;
@@ -56,7 +56,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { card: { gap: nativeDefault.space.PX_12, padding: nativeDefault.space.PX_16, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, header: null, dismiss: null, scores: null, scoreRow: null, stars: null, star: null };
 let obj3 = { gap: nativeDefault.space.PX_12, padding: nativeDefault.space.PX_16, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 obj2.header = { gap: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_32 };

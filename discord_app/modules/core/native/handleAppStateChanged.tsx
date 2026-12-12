@@ -1,15 +1,15 @@
-// === Module 21054: handleAppStateChanged ===
+// === Module 21100: handleAppStateChanged ===
 
-// Module 21054 (handleAppStateChanged)
+// Module 21100 (handleAppStateChanged)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5301 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9753 */;
-import BundleUpdaterActionCreatorsDefault from "BundleUpdaterActionCreators" /* 21053 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5303 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9759 */;
+import BundleUpdaterActionCreatorsDefault from "BundleUpdaterActionCreators" /* 21099 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 

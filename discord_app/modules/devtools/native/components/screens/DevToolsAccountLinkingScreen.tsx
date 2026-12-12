@@ -1,24 +1,24 @@
-// === Module 17898: DevToolsAccountLinkingScreen ===
+// === Module 17936: DevToolsAccountLinkingScreen ===
 
-// Module 17898 (DevToolsAccountLinkingScreen)
+// Module 17936 (DevToolsAccountLinkingScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import useStartAuthorizeDefault from "useStartAuthorize" /* 7669 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7672 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7674 */;
+import useStartAuthorizeDefault from "useStartAuthorize" /* 7670 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7673 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7675 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7609 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 }, scrollContainer: null, buttonRow: null, rewardImage: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
 obj2.scrollContainer = { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_16 };
@@ -51,8 +51,8 @@ export default function DevToolsAccountLinkingScreen() {
   const obj3 = value(504);
   let found = useGetOrFetchApplicationsDefault(gameApplicationIds).filter((item) => null != item);
   const arr4 = useGetOrFetchApplicationsDefault(gameApplicationIds);
-  getOrFetchApplication = value(7672).useGetOrFetchApplication(value);
-  const tmp8Result = value(7672);
+  getOrFetchApplication = value(7673).useGetOrFetchApplication(value);
+  const tmp8Result = value(7673);
   const items2 = [ApplicationStore];
   const stateFromStoresArray = value(504).useStateFromStoresArray(items2, () => {
     let found;
@@ -135,15 +135,15 @@ export default function DevToolsAccountLinkingScreen() {
         return closure_1_11(first(dependencyMap[16]).TableRow, obj, name.id);
       });
     } else {
-      mapped1 = closure_11(tmp8(6856).TableRow, { label: "No official games" });
+      mapped1 = closure_11(tmp8(6857).TableRow, { label: "No official games" });
     }
   } else {
-    obj6.children = closure_11(tmp8(6856).TableRow, { label: "No guild selected" });
-    const items6 = [closure_11(tmp8(6947).TableRowGroup, obj6), , , , ];
+    obj6.children = closure_11(tmp8(6857).TableRow, { label: "No guild selected" });
+    const items6 = [closure_11(tmp8(6948).TableRowGroup, obj6), , , , ];
     const obj7 = { label: null };
     const obj8 = { label: "Application ID", value, onChange: tmp7 };
-    obj7.label = closure_11(tmp8(6969).TextInput, obj8);
-    const items7 = [closure_11(tmp8(6856).TableRow, obj7), , ];
+    obj7.label = closure_11(tmp8(6970).TextInput, obj8);
+    const items7 = [closure_11(tmp8(6857).TableRow, obj7), , ];
     if (null != getOrFetchApplication) {
       str = getOrFetchApplication.name;
     }
@@ -151,13 +151,13 @@ export default function DevToolsAccountLinkingScreen() {
     const obj10 = { label: null };
     let _HermesInternal = HermesInternal;
     obj10.label = "Name: " + str;
-    items7[1] = closure_11(tmp8(6856).TableRow, obj10);
+    items7[1] = closure_11(tmp8(6857).TableRow, obj10);
     const obj11 = { label: null };
     const _HermesInternal2 = HermesInternal;
     obj11.label = "Linked Games: " + str2;
-    items7[2] = closure_11(tmp8(6856).TableRow, obj11);
+    items7[2] = closure_11(tmp8(6857).TableRow, obj11);
     obj9.children = items7;
-    items6[1] = closure_12(tmp8(6947).TableRowGroup, obj9);
+    items6[1] = closure_12(tmp8(6948).TableRowGroup, obj9);
     let str6 = "text-feedback-critical";
     if (debug.hasConnectionEntrypointUrl) {
       str6 = "text-feedback-positive";
@@ -170,7 +170,7 @@ export default function DevToolsAccountLinkingScreen() {
     const obj13 = { label: "Connection Entrypoint URL", trailing: null };
     obj12.children = str7;
     obj13.trailing = closure_11(tmp8(5762).Text, obj12);
-    const items8 = [closure_11(tmp8(6856).TableRow, obj13), ];
+    const items8 = [closure_11(tmp8(6857).TableRow, obj13), ];
     let str8 = "text-muted";
     if (hasAlreadyLinked) {
       str8 = "text-feedback-positive";
@@ -184,9 +184,9 @@ export default function DevToolsAccountLinkingScreen() {
     const obj16 = { label: "Already Linked", trailing: null };
     obj14.children = str9;
     obj16.trailing = closure_11(tmp8(5762).Text, obj14);
-    items8[1] = closure_11(tmp8(6856).TableRow, obj16);
+    items8[1] = closure_11(tmp8(6857).TableRow, obj16);
     obj15.children = items8;
-    items6[2] = closure_12(tmp8(6947).TableRowGroup, obj15);
+    items6[2] = closure_12(tmp8(6948).TableRowGroup, obj15);
     const obj17 = { style: tmp.buttonRow, children: null };
     const obj18 = {
       disabled: !tmp11.canStartAuthorization,
@@ -228,9 +228,9 @@ export default function DevToolsAccountLinkingScreen() {
       const obj25 = { label: null };
       const _HermesInternal3 = HermesInternal;
       obj25.label = "Reward: " + str10;
-      items10[1] = closure_11(tmp8(6856).TableRow, obj25);
+      items10[1] = closure_11(tmp8(6857).TableRow, obj25);
       obj24.children = items10;
-      tmp16Result = closure_12(tmp8(6947).TableRowGroup, obj24);
+      tmp16Result = closure_12(tmp8(6948).TableRowGroup, obj24);
     }
     items6[4] = tmp16Result;
     obj4.children = items6;

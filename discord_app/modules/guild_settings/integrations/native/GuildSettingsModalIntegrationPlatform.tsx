@@ -1,23 +1,23 @@
-// === Module 20667: GuildSettingsModalIntegrationPlatform ===
+// === Module 20712: GuildSettingsModalIntegrationPlatform ===
 
-// Module 20667 (GuildSettingsModalIntegrationPlatform)
+// Module 20712 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import TableRow from "TableRow" /* 6856 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
-import TableSwitchRow from "TableSwitchRow" /* 7711 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
-import IntegrationTypes from "IntegrationTypes" /* 20569 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20599 */;
+import TableRow from "TableRow" /* 6857 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import TableSwitchRow from "TableSwitchRow" /* 7712 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import IntegrationTypes from "IntegrationTypes" /* 20616 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 20644 */;
 import noop from "module_19" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
@@ -26,7 +26,7 @@ const Constants = fn(1071);
 ({ GuildSettingsSections: metroImportDefault, HelpdeskArticles: closure_8, PlatformTypes: closure_9, UserSettingsSections: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { form: { paddingTop: nativeDefault.space.PX_16 }, trailingWrapper: { flexDirection: "row", alignItems: "center" }, platformIcon: { width: 24, height: 24 } };
 let closure_14 = createStyles.createStyles(obj2);
 const Component = noop.Component;
@@ -237,7 +237,7 @@ export default function GuildSettingsModalIntegrationPlatform(platformType) {
     items3[1] = closure_11(tmp(5762).Text, obj11);
     obj8.children = items3;
     obj7.children = closure_12(tmp(5761).Stack, obj8);
-    const items4 = [closure_11(tmp(8247).Form, obj7), closure_11(tmp(7409).NavScrim, {})];
+    const items4 = [closure_11(tmp(8252).Form, obj7), closure_11(tmp(7410).NavScrim, {})];
     obj10.children = items4;
     return closure_12(closure_13, obj10);
   }

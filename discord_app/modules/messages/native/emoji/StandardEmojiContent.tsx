@@ -1,15 +1,15 @@
-// === Module 11143: StandardEmojiContent ===
+// === Module 11156: StandardEmojiContent ===
 
-// Module 11143 (StandardEmojiContent)
+// Module 11156 (StandardEmojiContent)
 import nativeDefault from "native" /* 575 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5192 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useSharedMessageEmojiStyles from "useSharedMessageEmojiStyles" /* 11144 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11149 */;
+import useSharedMessageEmojiStyles from "useSharedMessageEmojiStyles" /* 11157 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11162 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 
 require = fn;
 function Emoji(surrogate) {
@@ -34,7 +34,7 @@ function Emoji(surrogate) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { emojiSurrogate: { lineHeight: 48, fontSize: 40, margin: 8 }, ctaContainer: { paddingTop: nativeDefault.space.PX_4 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,24 +1,24 @@
-// === Module 19545: RecentScreen ===
+// === Module 19582: RecentScreen ===
 
-// Module 19545 (RecentScreen)
+// Module 19582 (RecentScreen)
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import Pressables from "Pressables" /* 6865 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13307 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13310 */;
-import SearchUtils from "SearchUtils" /* 13315 */;
-import TrackingDefault from "Tracking" /* 13329 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13336 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16865 */;
+import Pressables from "Pressables" /* 6866 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13322 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13325 */;
+import SearchUtils from "SearchUtils" /* 13330 */;
+import TrackingDefault from "Tracking" /* 13344 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13352 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16894 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8304 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13338 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19546 */;
-import SearchQueryStore from "SearchQueryStore" /* 13322 */;
+import SearchMessageStore from "SearchMessageStore" /* 8309 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13354 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19583 */;
+import SearchQueryStore from "SearchQueryStore" /* 13337 */;
 
 require = fn;
 function ClearAllHistory(searchContext) {
@@ -38,7 +38,7 @@ function ClearAllHistory(searchContext) {
   const intl2 = searchContext(1113).intl;
   obj2.children = intl2.string(searchContext(1113).t.LFTAUp);
   obj.children = jsx(searchContext(5762).Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
-  return jsx(searchContext(6865).PressableHighlight, {
+  return jsx(searchContext(6866).PressableHighlight, {
     onPress() {
       return SearchPlatformActionCreatorsDefault.clearSearchHistory(searchContext);
     },
@@ -58,9 +58,9 @@ function ViewAll(onJumpToMedia) {
   obj.children = jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-brand", children: null });
   return jsx(Pressables.PressableHighlight, { onPress: onJumpToMedia.onJumpToMedia, accessibilityRole: "button", unstable_pressDelay: 130, accessibilityLabel: null, children: null });
 }
-const SearchConstants = fn(9106);
+const SearchConstants = fn(9111);
 ({ EMPTY_SEARCH_QUERY_STRING: closure_10, MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_11, SearchListItemTypes: closure_12, SearchTabs: map1 } = SearchConstants);
-const EMPTY_MEDIA_RESULTS = fn(13324).EMPTY_MEDIA_RESULTS;
+const EMPTY_MEDIA_RESULTS = fn(13339).EMPTY_MEDIA_RESULTS;
 const SearchTypes = fn(1071).SearchTypes;
 const jsx = fn(21).jsx;
 let closure_19 = noop.memo(function RecentScreen(searchContext) {
@@ -219,7 +219,7 @@ let closure_20 = noop.memo(function RecentUserScreen(searchContext) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -253,7 +253,7 @@ let closure_20 = noop.memo(function RecentUserScreen(searchContext) {
             const result = tmp2(onPressDMItem[18]).trackSuggestedSearchClicked(obj7);
             tmp5(closure_129_0, closure_129_1);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           c4 = tmp;

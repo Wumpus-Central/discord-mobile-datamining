@@ -1,16 +1,16 @@
-// === Module 14787: MediaViewer ===
+// === Module 14806: MediaViewer ===
 
-// Module 14787 (MediaViewer)
+// Module 14806 (MediaViewer)
 import _modDef1659 from "module_1659" /* 1659 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5756 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import useVideoControls from "useVideoControls" /* 8912 */;
-import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 8942 */;
-import StatusBarDefault from "StatusBar" /* 9933 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 9935 */;
-import MediaViewerItem from "MediaViewerItem" /* 14789 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 14794 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import useVideoControls from "useVideoControls" /* 8917 */;
+import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 8947 */;
+import StatusBarDefault from "StatusBar" /* 9940 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 9942 */;
+import MediaViewerItem from "MediaViewerItem" /* 14808 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 14813 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -297,7 +297,7 @@ function MediaViewer(arg0) {
   obj14.style = items17;
   if (isMediaViewerImprovementsEnabled) {
     const obj15 = { entranceAnimationDriver: sharedValue, onLongPress, onScrollWorklets, originLayout, pagerIndex, panGestureConfig: mediaViewerPanGestureConfig, renderMedia, sources, useItemVisible, windowWidth: width, windowHeight: height, zoomed };
-    tmp63Result = tmp63(tmp(14796), obj15);
+    tmp63Result = tmp63(tmp(14815), obj15);
   }
   obj14.children = tmp63Result;
   items15[2] = callback(_modDef1659.View, obj14);

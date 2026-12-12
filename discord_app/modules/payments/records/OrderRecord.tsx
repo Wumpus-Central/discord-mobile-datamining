@@ -192,8 +192,16 @@ prototype["getGoogleOfferId"] = function getGoogleOfferId() {
   }
   return google_offer_id;
 };
-prototype["getBlockingConstraintReasonCode"] = function getBlockingConstraintReasonCode() {
-  return OrderConstraintUtils.getBlockingConstraintReasonCode(this.status, this.unsatisfiedConstraints);
+prototype["getBlockingConstraint"] = function getBlockingConstraint() {
+  return OrderConstraintUtils.getBlockingConstraint(this.status, this.unsatisfiedConstraints);
+};
+prototype["getBlockingConstraintMessage"] = function getBlockingConstraintMessage(intl) {
+  const blockingConstraint = this.getBlockingConstraint();
+  let orderConstraintMessage = null;
+  if (null != blockingConstraint) {
+    orderConstraintMessage = OrderConstraintUtils.getOrderConstraintMessage(blockingConstraint, intl);
+  }
+  return orderConstraintMessage;
 };
 prototype["getMissingPreviewReasonCode"] = function getMissingPreviewReasonCode() {
   for (const item10007 of tmp) {

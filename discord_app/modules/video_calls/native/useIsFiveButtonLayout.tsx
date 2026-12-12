@@ -1,8 +1,8 @@
-// === Module 9952: useIsFiveButtonLayout ===
+// === Module 9959: useIsFiveButtonLayout ===
 
-// Module 9952 (useIsFiveButtonLayout)
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+// Module 9959 (useIsFiveButtonLayout)
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = globalThis.__r;
 
@@ -36,8 +36,8 @@ export function useIsFiveButtonLayout(id) {
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
-  const tmp6 = guild_id(9953);
-  const tmp6Result = guild_id(9953)(guild_id1, id);
+  const tmp6 = guild_id(9960);
+  const tmp6Result = guild_id(9960)(guild_id1, id);
   const items1 = [GuildStore];
   const items2 = [guild_id];
   const stateFromStores1 = tmp(504).useStateFromStores(items1, () => GuildStore.getGuild(guild_id), items2);
@@ -56,8 +56,8 @@ export function useIsFiveButtonLayout(id) {
   if (stateFromStores != null) {
     id1 = stateFromStores.id;
   }
-  const tmp5Result = guild_id(9955);
-  const tmp5ResultResult = guild_id(9955)(id1);
+  const tmp5Result = guild_id(9962);
+  const tmp5ResultResult = guild_id(9962)(id1);
   if (isConnectedToVoiceChannel) {
     isConnectedToVoiceChannel = tmp6Result;
   }

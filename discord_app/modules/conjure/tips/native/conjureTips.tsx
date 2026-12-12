@@ -1,9 +1,9 @@
-// === Module 19256: conjureTips ===
+// === Module 19303: conjureTips ===
 
-// Module 19256 (conjureTips)
-import ConjureBotPermissionsTip from "ConjureBotPermissionsTip" /* 19257 */;
-import ConjureLiveBehindTip from "ConjureLiveBehindTip" /* 19264 */;
-import ConjureIdeasIntroTip from "ConjureIdeasIntroTip" /* 19265 */;
+// Module 19303 (conjureTips)
+import ConjureBotPermissionsTip from "ConjureBotPermissionsTip" /* 19304 */;
+import ConjureLiveBehindTip from "ConjureLiveBehindTip" /* 19311 */;
+import ConjureIdeasIntroTip from "ConjureIdeasIntroTip" /* 19312 */;
 import size from "module_2" /* 2 */;
 
 const items = [ConjureBotPermissionsTip.CONJURE_BOT_PERMISSIONS_TIP, ConjureLiveBehindTip.CONJURE_LIVE_BEHIND_TIP, ConjureIdeasIntroTip.CONJURE_IDEAS_INTRO_TIP];

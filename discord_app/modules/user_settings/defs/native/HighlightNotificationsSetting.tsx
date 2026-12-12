@@ -1,23 +1,23 @@
-// === Module 17656: HighlightNotificationsSetting ===
+// === Module 17694: HighlightNotificationsSetting ===
 
-// Module 17656 (HighlightNotificationsSetting)
+// Module 17694 (HighlightNotificationsSetting)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 function useHighlightNotifications() {
   items = [GuildStore];
   return initialize.useStateFromStores(items, () => guildCount.getGuildCount() > 0);
 }
-let SettingBuilders = fn(11869);
+let SettingBuilders = fn(11882);
 const route = SettingBuilders.createRoute({
   useTitle() {
     const intl = util.intl;
     return intl.string(util.t.o8Bypv);
   },
-  parent: fn(8480).MobileUserSettings.NOTIFICATIONS,
+  parent: fn(8485).MobileUserSettings.NOTIFICATIONS,
   useDescription() {
     const intl = util.intl;
     return intl.string(util.t["Vw/Xn8"]);
@@ -30,7 +30,7 @@ const route = SettingBuilders.createRoute({
     }
   }
 });
-SettingBuilders = fn(11869);
+SettingBuilders = fn(11882);
 const obj4 = {};
 const merged = Object.assign(route);
 obj4.useTitle = function useTitle() {
@@ -41,7 +41,7 @@ obj4.useDescription = function useDescription() {
   const intl = util.intl;
   return intl.string(_modDef3279.yHrluZ);
 };
-obj4.parent = fn(17636).MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS;
+obj4.parent = fn(17674).MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS;
 const route1 = SettingBuilders.createRoute(obj4);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/defs/native/HighlightNotificationsSetting.tsx");

@@ -1,7 +1,7 @@
-// === Module 8366: StorefrontProductRecord ===
+// === Module 8371: StorefrontProductRecord ===
 
-// Module 8366 (StorefrontProductRecord)
-import CollectiblesStoreListingStylesRecord from "CollectiblesStoreListingStylesRecord" /* 8365 */;
+// Module 8371 (StorefrontProductRecord)
+import CollectiblesStoreListingStylesRecord from "CollectiblesStoreListingStylesRecord" /* 8370 */;
 import SKURecord from "SKURecord" /* 2173 */;
 
 const prototype = function StorefrontProductRecord(arg0) {

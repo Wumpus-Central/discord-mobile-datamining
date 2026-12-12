@@ -1,11 +1,11 @@
-// === Module 10816: useConjureRemixDestination ===
+// === Module 10824: useConjureRemixDestination ===
 
-// Module 10816 (useConjureRemixDestination)
-import ConjureUtils from "ConjureUtils" /* 7736 */;
+// Module 10824 (useConjureRemixDestination)
+import ConjureUtils from "ConjureUtils" /* 7737 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 
 const require = globalThis.__r;

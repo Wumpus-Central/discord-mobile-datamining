@@ -1,6 +1,6 @@
-// === Module 10304: hooks/usePremiumDiscountOffer ===
+// === Module 10311: hooks/usePremiumDiscountOffer ===
 
-// Module 10304 (hooks/usePremiumDiscountOffer)
+// Module 10311 (hooks/usePremiumDiscountOffer)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

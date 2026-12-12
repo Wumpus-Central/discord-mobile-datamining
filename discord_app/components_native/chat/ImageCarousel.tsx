@@ -1,22 +1,30 @@
-// === Module 11467: ImageCarousel ===
+// === Module 11480: ImageCarousel ===
 
-// Module 11467 (ImageCarousel)
+// Module 11480 (ImageCarousel)
+import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import timing_timing from "timing/timing" /* 5788 */;
 import Upload from "Upload" /* 6569 */;
-import Pressables from "Pressables" /* 6865 */;
-import _modDef7320 from "module_7320" /* 7320 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9981 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11016 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11469 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11471 */;
+import UploadPlatform from "UploadPlatform" /* 6570 */;
+import Pressables from "Pressables" /* 6866 */;
+import EyeIcon from "EyeIcon" /* 6986 */;
+import _modDef7321 from "module_7321" /* 7321 */;
+import PlayIcon from "PlayIcon" /* 7966 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10776 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11029 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11482 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11487 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11488 */;
+import _modDef11526 from "module_11526" /* 11526 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
 
 require = fn;
 function useTileEntranceAnimatedStyle(itemKey) {
@@ -58,15 +66,10 @@ function Tile(onEdit) {
     flag = false;
   }
   let upload = onEdit.upload;
-  id = undefined;
-  const tmp = closure_13();
-  ({ description, id } = upload);
-  ({ item, isVideo, isImage, isThumbnail } = upload);
-  onRemove(channelId[12])(item.platform === onEdit(channelId[13]).UploadPlatform.REACT_NATIVE, "Upload must be a React Native upload item.");
-  const tmp4 = onRemove(channelId[12]);
   items = [UploadAttachmentStore];
-  const stateFromStores = onEdit(channelId[14]).useStateFromStores(items, () => {
-    upload = UploadAttachmentStore.getUpload(channelId, id, DraftType.ChannelMessage);
+  const items1 = [channelId, onRemove, onEdit, upload];
+  const stateFromStores = onEdit(channelId[12]).useStateFromStores(items, () => {
+    upload = UploadAttachmentStore.getUpload(channelId, upload.id, DraftType.ChannelMessage);
     let flag;
     if (upload != null) {
       flag = upload.spoiler;
@@ -76,104 +79,142 @@ function Tile(onEdit) {
     }
     return flag;
   });
-  const items1 = [onRemove, id];
-  const items2 = [channelId, onRemove, onEdit, upload, id];
-  const callback = upload.useCallback(() => {
-    let tmpResult;
-    if (onRemove != null) {
-      tmpResult = tmp(id);
+  const obj2 = { upload, spoiler: stateFromStores, highlightThumbnails: flag, onPress: null, onRemove: null };
+  if (upload.isImage) {
+    const callback = upload.useCallback(() => {
+      const obj = {
+        type: "channel",
+        source: trackMediaDraftActionsOpened.MediaDraftActionsSource.DRAFT_ATTACHMENT,
+        channelId,
+        onRemove,
+        onEdit(arg0) {
+          return onEdit(id.id, arg0);
+        },
+        upload
+      };
+      showUploadPreviewActionSheetDefault(obj);
+    }, items1);
+  }
+  obj2.onPress = callback;
+  obj2.onRemove = function onRemove() {
+    return onRemove(upload.id);
+  };
+  return closure_11(UploadAttachmentTile, obj2);
+}
+class UploadAttachmentTile {
+  constructor(arg0) {
+    ({ upload, spoiler } = global);
+    if (spoiler === undefined) {
+      spoiler = upload.spoiler;
     }
-    return tmpResult;
-  }, items1);
-  let uri = item.id;
-  const callback1 = upload.useCallback(() => {
-    showUploadPreviewActionSheetDefault({
-      channelId,
-      onRemove,
-      onEdit(arg0) {
-        let tmpResult;
-        if (onEdit != null) {
-          tmpResult = tmp(id, arg0);
-        }
-        return tmpResult;
-      },
-      upload
-    });
-  }, items2);
-  if (uri == null) {
-    uri = item.uri;
-  }
-  const obj2 = { itemKey: uri, uri: item.uri, fileName: item.filename, isImage, isVideo, isHighlighted: null, accessibilityLabel: null, accessibilityHint: null, removeAccessibilityLabel: null, onPress: null, onRemove: null, children: null };
-  if (flag) {
-    flag = true === isThumbnail;
-  }
-  obj2.isHighlighted = flag;
-  const intl = tmp5(tmp3[16]).intl;
-  let str = item.filename;
-  if (str == null) {
-    str = "";
-  }
-  obj2.accessibilityLabel = intl.formatToPlainString(onEdit(channelId[16]).t.MJHFt9, { name: str });
-  const intl2 = tmp5(tmp3[16]).intl;
-  obj2.accessibilityHint = intl2.string(onEdit(channelId[16]).t.QtJ1c5);
-  const intl3 = tmp5(tmp3[16]).intl;
-  let str2 = item.filename;
-  if (str2 == null) {
-    str2 = "";
-  }
-  obj2.removeAccessibilityLabel = intl3.formatToPlainString(onEdit(channelId[16]).t.FxKgb3, { name: str2 });
-  if (isImage) {
-    const tmp12 = callback1;
-  }
-  obj2.onPress = tmp12;
-  obj2.onRemove = callback;
-  let tmp13 = null;
-  if (isThumbnail) {
-    const obj3 = { style: tmp.footerRightContainer, children: null };
-    const obj4 = { source: tmp2(tmp3[17]), size: tmp5(tmp3[10]).Icon.Sizes.SMALL_14 };
-    obj3.children = closure_11(tmp5(tmp3[10]).Icon, obj4);
-    tmp13 = closure_11(id, obj3);
-  }
-  const items3 = [tmp13, ];
-  const obj5 = { style: tmp.decorationsContainer, children: null };
-  let tmp17 = null;
-  if (stateFromStores) {
-    const obj6 = { style: tmp.spoilerOverlay };
-    tmp17 = closure_11(tmp2(tmp3[18]), obj6);
-  }
-  const items4 = [tmp17, , ];
-  let tmp19 = null;
-  if (null != description) {
-    let length;
-    if (description != null) {
-      length = description.length;
+    flag = global.highlightThumbnails;
+    if (flag === undefined) {
+      flag = false;
     }
-    tmp19 = null;
-    if (length > 0) {
-      const obj7 = { variant: "body-xs/medium", color: "text-overlay-light", allowFontScaling: false, style: tmp.altTagText, children: null };
-      const intl4 = tmp5(tmp3[16]).intl;
-      obj7.children = intl4.string(tmp5(tmp3[16]).t.QEW81z);
-      tmp19 = closure_11(tmp5(tmp3[19]).Text, obj7);
+    ({ onPress, onRemove } = global);
+    tmp = closure_13();
+    ({ description, item, isVideo, isThumbnail } = upload);
+    tmp2 = closure_1;
+    tmp3 = closure_2;
+    tmp5 = closure_0;
+    tmp4 = closure_1(closure_2[15]);
+    tmp4Result = tmp4(item.platform === closure_0(closure_2[16]).UploadPlatform.REACT_NATIVE, "Upload must be a React Native upload item.");
+    tmp7 = jsxs;
+    uri = item.id;
+    tmp8 = ImageCarouselTile;
+    if (uri == null) {
+      uri = item.uri;
     }
+    obj = { itemKey: uri, uri: item.uri, fileName: item.filename, isImage: upload.isImage, isVideo, isHighlighted: null, accessibilityLabel: null, accessibilityHint: null, removeAccessibilityLabel: null, onPress: null, onRemove: null, children: null };
+    if (flag) {
+      flag2 = true;
+      flag = true === isThumbnail;
+    }
+    obj.isHighlighted = flag;
+    intl = tmp5(tmp3[17]).intl;
+    str = item.filename;
+    if (str == null) {
+      str = "";
+    }
+    obj.accessibilityLabel = intl.formatToPlainString(tmp5(tmp3[17]).t.MJHFt9, { name: str });
+    intl2 = tmp5(tmp3[17]).intl;
+    obj.accessibilityHint = intl2.string(tmp5(tmp3[17]).t.QtJ1c5);
+    intl3 = tmp5(tmp3[17]).intl;
+    str2 = item.filename;
+    if (str2 == null) {
+      str2 = "";
+    }
+    obj.removeAccessibilityLabel = intl3.formatToPlainString(tmp5(tmp3[17]).t.FxKgb3, { name: str2 });
+    obj.onPress = onPress;
+    obj.onRemove = onRemove;
+    tmp9 = null;
+    if (isThumbnail) {
+      tmp10 = jsx;
+      tmp11 = View;
+      obj1 = { style: null, children: null };
+      obj1.style = tmp.footerRightContainer;
+      obj9 = { source: null, size: null };
+      obj9.source = tmp2(tmp3[18]);
+      obj9.size = tmp5(tmp3[10]).Icon.Sizes.SMALL_14;
+      obj1.children = jsx(tmp5(tmp3[10]).Icon, obj9);
+      tmp9 = jsx(View, obj1);
+    }
+    items = [, ];
+    items[0] = tmp9;
+    tmp12 = View;
+    obj10 = { style: tmp.decorationsContainer, children: null };
+    tmp13 = null;
+    if (spoiler) {
+      tmp14 = jsx;
+      obj11 = { style: null };
+      obj11.style = tmp.spoilerOverlay;
+      tmp13 = jsx(tmp2(tmp3[19]), obj11);
+    }
+    items1 = [, , ];
+    items1[0] = tmp13;
+    tmp15 = null;
+    if (null != description) {
+      length = undefined;
+      if (description != null) {
+        length = description.length;
+      }
+      num = 0;
+      tmp15 = null;
+      if (length > 0) {
+        tmp17 = jsx;
+        obj12 = { variant: "body-xs/medium", color: "text-overlay-light", allowFontScaling: false, style: null, children: null };
+        obj12.style = tmp.altTagText;
+        intl4 = tmp5(tmp3[17]).intl;
+        obj12.children = intl4.string(tmp5(tmp3[17]).t.QEW81z);
+        tmp15 = jsx(tmp5(tmp3[20]).Text, obj12);
+      }
+    }
+    items2 = [, ];
+    items2[0] = tmp15;
+    tmp18 = null;
+    if (isVideo) {
+      tmp19 = jsx;
+      obj13 = { style: null, children: null };
+      obj13.style = tmp.iconContainer;
+      obj13.children = jsx(tmp5(tmp3[21]).PlayIcon, { size: "xxs", color: "white" });
+      tmp18 = jsx(tmp12, obj13);
+    }
+    items2[1] = tmp18;
+    items1[1] = tmp7(tmp12, { children: items2 });
+    tmp20 = null;
+    if (spoiler) {
+      tmp21 = jsx;
+      obj14 = { style: null, children: null };
+      obj14.style = tmp.iconContainer;
+      obj14.children = jsx(tmp5(tmp3[22]).EyeIcon, { size: "xxs", color: "white" });
+      tmp20 = jsx(tmp12, obj14);
+    }
+    items1[2] = tmp20;
+    obj10.children = items1;
+    items[1] = tmp7(tmp12, obj10);
+    obj.children = items;
+    return tmp7(tmp8, obj);
   }
-  const items5 = [tmp19, ];
-  let tmp22 = null;
-  if (isVideo) {
-    const obj8 = { style: tmp.iconContainer, children: closure_11(tmp5(tmp3[20]).PlayIcon, { size: "xxs", color: "white" }) };
-    tmp22 = closure_11(tmp16, obj8);
-  }
-  items5[1] = tmp22;
-  items4[1] = closure_12(id, { children: items5 });
-  let tmp24 = null;
-  if (stateFromStores) {
-    const obj9 = { style: tmp.iconContainer, children: closure_11(tmp5(tmp3[21]).EyeIcon, { size: "xxs", color: "white" }) };
-    tmp24 = closure_11(tmp16, obj9);
-  }
-  items4[2] = tmp24;
-  obj5.children = items4;
-  items3[1] = closure_12(id, obj5);
-  obj2.children = items3;
-  return closure_12(ImageCarouselTile, obj2);
 }
 class ImageCarouselTile {
   constructor(arg0) {
@@ -214,8 +255,8 @@ class ImageCarouselTile {
     obj = { name: "remove", label: null };
     tmp9 = closure_0;
     tmp10 = closure_2;
-    intl = closure_0(closure_2[16]).intl;
-    obj.label = intl.string(closure_0(closure_2[16]).t.kFwAsa);
+    intl = closure_0(closure_2[17]).intl;
+    obj.label = intl.string(closure_0(closure_2[17]).t.kFwAsa);
     items1 = [];
     items1[0] = obj;
     tmp11 = jsxs;
@@ -237,7 +278,7 @@ class ImageCarouselTile {
     items3[2] = tmp8;
     obj10.style = items3;
     size = { uri, isImage, isVideo, width: tmp6, height: diff, maxFileWidth: num2, fileName, borderRadius: null };
-    tmp14 = closure_1(tmp10[23]);
+    tmp14 = closure_1(tmp10[24]);
     size.borderRadius = closure_1(tmp10[7]).radii.md;
     items4 = [, ];
     items4[0] = tmp13(tmp14, size);
@@ -245,40 +286,54 @@ class ImageCarouselTile {
     obj10.children = items4;
     obj1.children = tmp11(closure_1(tmp10[8]).View, obj10);
     items5 = [, ];
-    items5[0] = tmp13(closure_0(closure_2[22]).PressableOpacity, obj1);
+    items5[0] = tmp13(closure_0(closure_2[23]).PressableOpacity, obj1);
     obj11 = { accessibilityRole: "button", accessibilityLabel: removeAccessibilityLabel, style: tmp.closeButton, onPress: onRemove, hitSlop: { top: 4, bottom: 4, left: 4, right: 4 }, children: null };
     obj12 = { style: null, children: null };
     items6 = [, ];
     items6[0] = tmp.closeContainer;
     items6[1] = tmp8;
     obj12.style = items6;
-    obj13 = { source: closure_1(tmp10[24]), size: tmp9(tmp10[10]).Icon.Sizes.MEDIUM, color: closure_1(tmp10[7]).unsafe_rawColors.PRIMARY_500, style: tmp.closeButtonIcon };
+    obj13 = { source: closure_1(tmp10[25]), size: tmp9(tmp10[10]).Icon.Sizes.MEDIUM, color: closure_1(tmp10[7]).unsafe_rawColors.PRIMARY_500, style: tmp.closeButtonIcon };
     obj12.children = tmp13(tmp9(tmp10[10]).Icon, obj13);
     obj11.children = tmp13(closure_1(tmp10[8]).View, obj12);
-    items5[1] = tmp13(tmp9(tmp10[22]).PressableOpacity, obj11);
+    items5[1] = tmp13(tmp9(tmp10[23]).PressableOpacity, obj11);
     obj9.children = items5;
     return tmp11(tmp12, obj9);
   }
 }
-function CustomScrollView(arg0) {
-  noop.useRef(0);
-  noop.useRef(0);
-  const ref = noop.useRef(null);
-  const callback = noop.useCallback((current) => {
-    if (tmp2) {
+function CustomScrollView(scrollToEndOnAdd) {
+  let flag = scrollToEndOnAdd.scrollToEndOnAdd;
+  if (flag === undefined) {
+    flag = true;
+  }
+  const merged = Object.assign(scrollToEndOnAdd, Object.assign({ scrollToEndOnAdd: 0 }));
+  let ref;
+  ref = ref.useRef(0);
+  ref.useRef(0);
+  ref = ref.useRef(null);
+  items = [flag];
+  const callback = ref.useCallback((current) => {
+    let tmp3 = flag;
+    if (flag) {
+      tmp3 = current > ref.current;
+    }
+    if (!tmp3) {
+      tmp3 = tmp2;
+    }
+    if (tmp3) {
       current = ref.current;
       if (current != null) {
         current.scrollToEnd();
       }
     }
     ref.current = current;
-    tmp2 = current > ref.current || ref2.current + useWindowDimensions.getWindowDimensions().width > current;
-  }, []);
+    tmp2 = ref2.current + useWindowDimensions.getWindowDimensions().width > current;
+  }, items);
   let obj = {};
-  const callback1 = noop.useCallback((nativeEvent) => {
-    closure_1.current = nativeEvent.nativeEvent.contentOffset.x;
+  const callback1 = ref.useCallback((nativeEvent) => {
+    closure_2.current = nativeEvent.nativeEvent.contentOffset.x;
   }, []);
-  const merged = Object.assign(arg0);
+  const merged1 = Object.assign(merged);
   obj.ref = ref;
   obj.onContentSizeChange = callback;
   obj.onScroll = callback1;
@@ -288,7 +343,10 @@ function CustomScrollView(arg0) {
 }
 class ImageCarouselRow {
   constructor(arg0) {
-    visible = global.visible;
+    ({ visible, scrollToEndOnAdd } = global);
+    if (scrollToEndOnAdd === undefined) {
+      scrollToEndOnAdd = true;
+    }
     ({ style, children } = global);
     tmp = jsx;
     items = [, , ];
@@ -319,9 +377,9 @@ class ImageCarouselRow {
     obj.marginBottom = num4;
     items[1] = obj;
     items[2] = style;
-    obj4 = { horizontal: true, keyboardShouldPersistTaps: "always", showsHorizontalScrollIndicator: false, accessibilityRole: "list", accessibilityLabel: null, children: null };
-    intl = closure_0(closure_2[16]).intl;
-    obj4.accessibilityLabel = intl.string(closure_0(closure_2[16]).t.RhtzFe);
+    obj4 = { scrollToEndOnAdd, horizontal: true, keyboardShouldPersistTaps: "always", showsHorizontalScrollIndicator: false, accessibilityRole: "list", accessibilityLabel: null, children: null };
+    intl = closure_0(closure_2[17]).intl;
+    obj4.accessibilityLabel = intl.string(closure_0(closure_2[17]).t.RhtzFe);
     obj4.children = children;
     obj1.children = tmp(CustomScrollView, obj4);
     return tmp(tmp2, obj1);
@@ -329,14 +387,14 @@ class ImageCarouselRow {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, StyleSheet, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const DraftType = fn(8276).DraftType;
-const ImageCarouselConstants = fn(11468);
+const DraftType = fn(8281).DraftType;
+const ImageCarouselConstants = fn(11481);
 const IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN = ImageCarouselConstants.IMAGE_CAROUSEL_EXPERIMENT_TILE_MARGIN;
 const IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_CLOSE_BUTTON_PADDING;
 let closure_10 = ImageCarouselConstants.IMAGE_CAROUSEL_TILE_HEIGHT;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { width: "100%" }, pressableContainer: { marginHorizontal: 4 }, tileContainer: { position: "relative", minWidth: 60, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, overflow: "hidden", borderRadius: nativeDefault.radii.md - 1 }, decorationsContainer: null, highlightedTileContainer: null, closeButton: null, scrollview: null, closeContainer: null, closeButtonIcon: null, altTagText: null, iconContainer: null, spoilerOverlay: null, footerRightContainer: null };
 let obj4 = {};
 let merged = Object.assign(StyleSheet.absoluteFillObject);
@@ -359,14 +417,14 @@ let obj6 = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefaul
 obj.altTagText = { paddingHorizontal: nativeDefault.space.PX_4, lineHeight: 20, backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM_LIGHTBOX, borderRadius: nativeDefault.radii.xs, textTransform: "uppercase" };
 let obj7 = { paddingHorizontal: nativeDefault.space.PX_4, lineHeight: 20, backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM_LIGHTBOX, borderRadius: nativeDefault.radii.xs, textTransform: "uppercase" };
 obj.iconContainer = { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM_LIGHTBOX, borderRadius: nativeDefault.radii.sm, padding: nativeDefault.space.PX_4 };
-const merged1 = Object.assign(StyleSheet.absoluteFillObject);
+let merged1 = Object.assign(StyleSheet.absoluteFillObject);
 obj.spoilerOverlay = {};
 const rect1 = { position: "absolute", bottom: 4, right: 4, alignItems: "center", justifyContent: "center", alignContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, padding: 4, borderRadius: 20, opacity: 0.85 };
 obj.footerRightContainer = rect1;
 const state = createStyles.createStyles(obj);
 let closure_14 = { code: "(function ImageCarouselTsx1(){let[withTiming,animatedStylePropValue,STANDARD_EASING,withSpring]=this.__closure;return{opacity:withTiming(animatedStylePropValue.get(),{duration:300,easing:STANDARD_EASING},'respect-motion-settings'),transform:[{scale:withSpring(animatedStylePropValue.get(),{stiffness:80,damping:6,mass:0.3},'respect-motion-settings')}]};})" };
 let obj8 = { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM_LIGHTBOX, borderRadius: nativeDefault.radii.sm, padding: nativeDefault.space.PX_4 };
-let obj9 = {};
+const obj9 = {};
 size = fn(2);
 let result = size.fileFinishedImporting("components_native/chat/ImageCarousel.tsx");
 
@@ -410,5 +468,6 @@ export default noop.memo(function ImageCarousel(arg0) {
   return closure_12(ImageCarouselRow, obj);
 });
 export { useTileEntranceAnimatedStyle };
+export { UploadAttachmentTile };
 export { ImageCarouselTile };
 export { ImageCarouselRow };

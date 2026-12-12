@@ -1,13 +1,13 @@
-// === Module 8302: ApplicationCommandStore ===
+// === Module 8307: ApplicationCommandStore ===
 
-// Module 8302 (ApplicationCommandStore)
+// Module 8307 (ApplicationCommandStore)
 import apply from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8308 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8303 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 
 require = fn;
 function handleInit() {
@@ -135,7 +135,7 @@ function handleUpdateOptionStates(channelId) {
           }
         }
       } else {
-        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "isArray", length: "IconComponent" };
+        obj[tmp9] = { hasValue: false, isActive: false, lastValidationResult: null, optionValue: null, location: "isArray", length: "JSON" };
         if (tmp.activeOptionName === tmp9) {
           tmp.activeOptionName = null;
         }

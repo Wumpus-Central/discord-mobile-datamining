@@ -1,17 +1,17 @@
-// === Module 19080: useConjureProjectSettingsForm ===
+// === Module 19122: useConjureProjectSettingsForm ===
 
-// Module 19080 (useConjureProjectSettingsForm)
+// Module 19122 (useConjureProjectSettingsForm)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13905 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13922 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 
 const require = globalThis.__r;
 
@@ -163,7 +163,7 @@ const DEFAULT_ROLE_COLOR_HEX = fn(1071).DEFAULT_ROLE_COLOR_HEX;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 ConjureCollaboratorRolesSheet = "ConjureCollaboratorRolesSheet";
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = { content: { gap: nativeDefault.space.PX_16 }, roleLabel: null, roleListContent: null, roleListEmpty: null, collaboratorRolesSubLabel: null, roleListFooter: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.roleLabel = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -176,7 +176,7 @@ obj2.collaboratorRolesSubLabel = { gap: nativeDefault.space.PX_8 };
 let obj7 = { gap: nativeDefault.space.PX_8 };
 obj2.roleListFooter = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_48, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
 let closure_12 = createStyles.createStyles(obj2);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_13 = createStyles.createStyles((backgroundColor) => {
   const obj = { circle: null };
   const size = { width: 12, height: 12, borderRadius: nativeDefault.radii.round, backgroundColor, flexShrink: 0 };
@@ -270,7 +270,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -298,7 +298,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         } else if (1 === tmp7) {
           sharingOptions = 0;
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -320,7 +320,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
             const obj = tmp3(sharingOptions[11]);
           } else {
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         }
         sharingOptions = 0;
@@ -377,7 +377,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
       obj7.disabled = tmp21;
       obj7.onPress = function onPress() {
         const obj = ActionSheetActionCreatorsDefault;
-        return obj.openLazy(asyncRequireImpl(13905, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, { options: sharingOptions, value, onChange }, "stack");
+        return obj.openLazy(asyncRequireImpl(13922, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, { options: sharingOptions, value, onChange }, "stack");
       };
       obj9.children = tmp17(tmp7(tmp3[25]).TableRow, obj7);
       tmp17Result9 = tmp17(tmp7(tmp3[19]).TableRowGroup, obj9);

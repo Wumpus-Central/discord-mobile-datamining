@@ -1,8 +1,8 @@
-// === Module 15453: subscriptionSettingsDeepLink ===
+// === Module 15475: subscriptionSettingsDeepLink ===
 
-// Module 15453 (subscriptionSettingsDeepLink)
+// Module 15475 (subscriptionSettingsDeepLink)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 
@@ -36,7 +36,7 @@ let closure_12 = async function _openSubscriptionSettingsFromDeepLink() {
       let obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -67,7 +67,7 @@ let closure_12 = async function _openSubscriptionSettingsFromDeepLink() {
         closure_130_11();
         closure_130_8();
         c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       } else if (arg0 === 1) {
         c5 = 3;
         throw value;
@@ -111,7 +111,7 @@ let closure_12 = async function _openSubscriptionSettingsFromDeepLink() {
             obj4.onPress = onPress2;
             items[1] = obj4;
             obj.options = items;
-            const result = closure_0(15454).showSimpleActionSheet(obj);
+            const result = closure_0(15476).showSimpleActionSheet(obj);
           })();
         }
         c5 = 3;

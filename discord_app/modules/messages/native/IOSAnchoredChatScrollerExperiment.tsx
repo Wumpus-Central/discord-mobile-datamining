@@ -1,14 +1,13 @@
-// === Module 9831: IOSAnchoredChatScrollerExperiment ===
+// === Module 9837: IOSAnchoredChatScrollerExperiment ===
 
-// Module 9831 (IOSAnchoredChatScrollerExperiment)
-import _mod17 from "module_17" /* 17 */;
+// Module 9837 (IOSAnchoredChatScrollerExperiment)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9838 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
-const NativeModules = _mod17.NativeModules;
-const obj = { name: "2026-09-ios-anchored-chat-scroller", kind: "user", defaultConfig: { enabled: false }, variations: null };
-const obj2 = { 1: null };
+let obj = { name: "2026-09-ios-anchored-chat-scroller", kind: "user", defaultConfig: { enabled: false }, variations: null };
+let obj2 = { 1: null };
 obj2[1] = { enabled: true };
 obj.variations = obj2;
 const config = ApexExperiment.createApexExperiment(obj);
@@ -18,14 +17,18 @@ export function shouldUseIOSAnchoredChatScroller(location) {
   return config.getConfig({ location: location.location }).enabled;
 }
 export function isIOSAnchoredChatScrollerEnabled() {
-  let isIOSResult = PlatformUtils.isIOS();
-  if (isIOSResult) {
-    const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
-    let prop;
-    if (NSUserDefaultsBridge != null) {
-      prop = NSUserDefaultsBridge.isAnchoredChatScrollerEnabled;
+  let tmp = isIOSResult;
+  if (isIOSResult == null) {
+    isIOSResult = PlatformUtils.isIOS();
+    if (isIOSResult) {
+      const obj2 = NativeUserDefaultsModuleDefault;
+      let prop;
+      if (obj2 != null) {
+        prop = obj2.getConstants().isAnchoredChatScrollerEnabled;
+      }
+      isIOSResult = true === prop;
     }
-    isIOSResult = true === prop;
+    tmp = isIOSResult;
   }
-  return isIOSResult;
+  return tmp;
 }

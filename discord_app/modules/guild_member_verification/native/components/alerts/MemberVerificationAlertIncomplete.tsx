@@ -1,11 +1,11 @@
-// === Module 7461: MemberVerificationAlertIncomplete ===
+// === Module 7462: MemberVerificationAlertIncomplete ===
 
-// Module 7461 (MemberVerificationAlertIncomplete)
+// Module 7462 (MemberVerificationAlertIncomplete)
 import util from "util" /* 1113 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6640 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6684 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6641 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6685 */;
 import noop from "module_19" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
 
 require = fn;
 const jsxProd = fn(21);
@@ -54,7 +54,7 @@ export default function MemberVerificationAlertIncomplete(guildId) {
   const obj3 = {};
   const obj = guildId(563);
   const merged1 = Object.assign(merged);
-  obj3.icon = guildId(7462).ListViewIcon;
+  obj3.icon = guildId(7463).ListViewIcon;
   obj3.header = formatToPlainStringResult;
   const obj4 = { children: null };
   const obj5 = { variant: "secondary", text: null, onPress: null };
@@ -69,5 +69,5 @@ export default function MemberVerificationAlertIncomplete(guildId) {
   items4[1] = closure_5(guildId(5776).Button, obj6);
   obj4.children = items4;
   obj3.buttons = closure_7(closure_6, obj4);
-  return closure_5(onClose(6650), obj3);
+  return closure_5(onClose(6651), obj3);
 };

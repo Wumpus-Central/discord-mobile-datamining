@@ -1,7 +1,7 @@
 // === Module 5938: VideoStreamStats ===
 
 // Module 5938 (VideoStreamStats)
-import TimeUtils from "TimeUtils" /* 5457 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 
 require = fn;

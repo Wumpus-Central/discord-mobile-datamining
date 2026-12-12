@@ -1,6 +1,6 @@
-// === Module 8353: ProfileFrameRecord ===
+// === Module 8358: ProfileFrameRecord ===
 
-// Module 8353 (ProfileFrameRecord)
+// Module 8358 (ProfileFrameRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2117 */;
 

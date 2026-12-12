@@ -1,14 +1,14 @@
-// === Module 13467: ChatInputGuardGuildCommunicationDisabled ===
+// === Module 13483: ChatInputGuardGuildCommunicationDisabled ===
 
-// Module 13467 (ChatInputGuardGuildCommunicationDisabled)
+// Module 13483 (ChatInputGuardGuildCommunicationDisabled)
 import util from "util" /* 1113 */;
-import ClockWarningIcon from "ClockWarningIcon" /* 12530 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13454 */;
-import useCommunicationDisabledCountdownCleanup from "useCommunicationDisabledCountdownCleanup" /* 13468 */;
+import ClockWarningIcon from "ClockWarningIcon" /* 12545 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13470 */;
+import useCommunicationDisabledCountdownCleanup from "useCommunicationDisabledCountdownCleanup" /* 13484 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const link = fn(5156).GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK;
+const link = fn(5158).GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/chat_input/native/guard/ChatInputGuardGuildCommunicationDisabled.tsx");

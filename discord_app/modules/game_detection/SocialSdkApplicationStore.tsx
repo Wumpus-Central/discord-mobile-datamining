@@ -1,6 +1,6 @@
-// === Module 7803: SocialSdkApplicationStore ===
+// === Module 7804: SocialSdkApplicationStore ===
 
-// Module 7803 (SocialSdkApplicationStore)
+// Module 7804 (SocialSdkApplicationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "module_32" /* 32 */;

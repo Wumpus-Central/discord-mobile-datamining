@@ -1,23 +1,23 @@
-// === Module 7922: TwoWayLinkLanding ===
+// === Module 7927: TwoWayLinkLanding ===
 
-// Module 7922 (TwoWayLinkLanding)
+// Module 7927 (TwoWayLinkLanding)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import TableRow from "TableRow" /* 6856 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7923 */;
+import TableRow from "TableRow" /* 6857 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7928 */;
 import noop from "module_19" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: c3, ScrollView: closure_4 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ image: { marginBottom: 32 }, valueProps: { marginTop: 24, maxWidth: "100%" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/TwoWayLinkLanding.tsx");

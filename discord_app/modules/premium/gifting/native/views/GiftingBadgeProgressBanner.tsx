@@ -1,14 +1,14 @@
-// === Module 10506: GiftingBadgeProgressBanner ===
+// === Module 10514: GiftingBadgeProgressBanner ===
 
-// Module 10506 (GiftingBadgeProgressBanner)
+// Module 10514 (GiftingBadgeProgressBanner)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import _modDef2977 from "module_2977" /* 2977 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10498 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -16,7 +16,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const PX_40 = nativeDefault.space.PX_40;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: null, iconContainer: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 obj2.container = { flexDirection: "row", alignItems: "center", padding: nativeDefault.space.PX_8, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.sm, borderWidth: 1, borderStyle: "solid", borderColor: nativeDefault.colors.BORDER_MUTED };

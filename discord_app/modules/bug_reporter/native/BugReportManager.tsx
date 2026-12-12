@@ -1,10 +1,10 @@
-// === Module 11032: BugReportManager ===
+// === Module 11045: BugReportManager ===
 
-// Module 11032 (BugReportManager)
-import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6595 */;
+// Module 11045 (BugReportManager)
+import NativePermissionManagerModuleDefault from "NativePermissionManagerModule" /* 6596 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 const require = fn;
 function showNotification(uri) {
@@ -19,7 +19,7 @@ function showNotification(uri) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -62,7 +62,7 @@ function showNotification(uri) {
             }
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp14) {
         c3 = tmp;
@@ -85,7 +85,7 @@ function showNotification(uri) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -128,10 +128,10 @@ function showNotification(uri) {
             }
             closure_128_0 = tmp7;
             BUG_REPORTER = constants.BUG_REPORTER;
-            notificationDuration = tmp2(10922).getNotificationDuration(BUG_REPORTER);
-            const obj5 = tmp2(10922);
+            notificationDuration = tmp2(10935).getNotificationDuration(BUG_REPORTER);
+            const obj5 = tmp2(10935);
             const obj11 = { type: BUG_REPORTER, duration: notificationDuration, key: null, image: null, imageUri: null, onDismiss: null, inAppNotificationId: null };
-            const obj6 = tmp3(10924);
+            const obj6 = tmp3(10937);
             obj11.key = tmp2(1271).v4();
             obj11.image = closure_128_0;
             uri = undefined;
@@ -146,7 +146,7 @@ function showNotification(uri) {
             obj11.inAppNotificationId = tmp2(1271).v4();
             obj6.enqueueNotification(obj11);
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (arg0 === 1) {
           c3 = 3;
@@ -169,7 +169,7 @@ function showNotification(uri) {
 get_ActivityIndicator = fn(17);
 const NativeModules = get_ActivityIndicator.NativeModules;
 const InAppNotificationTypes = fn(1071).InAppNotificationTypes;
-const NativePermissionStatus = fn(6581).NativePermissionStatus;
+const NativePermissionStatus = fn(6582).NativePermissionStatus;
 const nativeEventEmitter = new get_ActivityIndicator.NativeEventEmitter(NativeModules.ScreenshotHelper);
 class BugReportManager extends tmp4 {
 }
@@ -195,7 +195,7 @@ prototype["initBugReporter"] = function initBugReporter() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -252,7 +252,7 @@ prototype["initBugReporter"] = function initBugReporter() {
             })();
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp13) {
         c3 = tmp;

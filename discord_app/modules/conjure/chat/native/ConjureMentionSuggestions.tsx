@@ -1,10 +1,10 @@
-// === Module 19431: ConjureMentionSuggestions ===
+// === Module 19474: ConjureMentionSuggestions ===
 
-// Module 19431 (ConjureMentionSuggestions)
+// Module 19474 (ConjureMentionSuggestions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -12,7 +12,7 @@ const require = globalThis.__r;
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { fileThumbnail: null };
 let size = { width: nativeDefault.space.PX_24, height: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.xs };
 obj2.fileThumbnail = size;

@@ -1,19 +1,19 @@
-// === Module 19885: GooglePlayPriceChangeActionSheet ===
+// === Module 19932: GooglePlayPriceChangeActionSheet ===
 
-// Module 19885 (GooglePlayPriceChangeActionSheet)
+// Module 19932 (GooglePlayPriceChangeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import noop from "module_19" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19886 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19933 */;
 
 const require = fn;
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { padding: nativeDefault.space.PX_32, paddingTop: nativeDefault.space.PX_24 }, textContainer: null, header: null, body: null };
 let obj3 = { padding: nativeDefault.space.PX_32, paddingTop: nativeDefault.space.PX_24 };
 obj2.textContainer = { marginBottom: nativeDefault.space.PX_24 };
@@ -78,5 +78,5 @@ export default function GooglePlayPriceChangeActionSheet(markAsDismissed) {
   items3[1] = closure_8(markAsDismissed(5776).Button, obj9);
   obj4.children = items3;
   obj3.children = closure_9(View, obj4);
-  return closure_8(markAsDismissed(7652).BottomSheet, obj3);
+  return closure_8(markAsDismissed(7653).BottomSheet, obj3);
 };

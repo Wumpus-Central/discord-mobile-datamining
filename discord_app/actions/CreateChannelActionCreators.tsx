@@ -1,13 +1,13 @@
-// === Module 9199: CreateChannelActionCreators ===
+// === Module 9204: CreateChannelActionCreators ===
 
-// Module 9199 (CreateChannelActionCreators)
+// Module 9204 (CreateChannelActionCreators)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TypeUtils from "TypeUtils" /* 5103 */;
+import TypeUtils from "TypeUtils" /* 5105 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7615 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7620 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8030 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8035 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 
 require = fn;

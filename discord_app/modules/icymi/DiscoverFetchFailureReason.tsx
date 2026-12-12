@@ -1,7 +1,7 @@
-// === Module 8998: DiscoverFetchFailureReason ===
+// === Module 9003: DiscoverFetchFailureReason ===
 
-// Module 8998 (DiscoverFetchFailureReason)
-import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 8997 */;
+// Module 9003 (DiscoverFetchFailureReason)
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9002 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/DiscoverFetchFailureReason.tsx");

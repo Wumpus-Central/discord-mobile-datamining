@@ -1,19 +1,19 @@
-// === Module 19758: ViewModerators ===
+// === Module 19805: ViewModerators ===
 
-// Module 19758 (ViewModerators)
+// Module 19805 (ViewModerators)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9229 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9234 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const RowType = fn(8007).RowType;
+const RowType = fn(8012).RowType;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const size = fn(2);
@@ -50,7 +50,7 @@ export default function ViewModerators(channel) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -67,13 +67,13 @@ export default function ViewModerators(channel) {
               if (obj11.isEmptyOverwrite(id)) {
                 c1 = 2;
                 c2 = 1;
-                const obj8 = { value: v1(8012).clearPermissionOverwrite(tmp2.id, id.id), done: false };
+                const obj8 = { value: v1(8017).clearPermissionOverwrite(tmp2.id, id.id), done: false };
                 return obj8;
               } else {
                 items = [id];
                 c1 = 1;
                 c2 = 1;
-                const obj9 = { value: tmp2(9201).savePermissionUpdates(tmp2.id, items), done: false };
+                const obj9 = { value: tmp2(9206).savePermissionUpdates(tmp2.id, items), done: false };
                 return obj9;
               }
               obj11 = tmp2(6078);
@@ -100,7 +100,7 @@ export default function ViewModerators(channel) {
             const obj2 = tmp2(5952);
             v1(5671).hideActionSheet();
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp20) {
           c2 = tmp;
@@ -176,8 +176,8 @@ export default function ViewModerators(channel) {
             const _HermesInternal = HermesInternal;
             const obj2 = ActionSheetActionCreatorsDefault;
             const obj3 = { channel, canSkip: false };
-            obj2.openLazy(asyncRequireImpl(19759, dependencyMap.paths), "channel-add-moderators-" + channel.id, obj3);
-            const tmp7 = asyncRequireImpl(19759, dependencyMap.paths);
+            obj2.openLazy(asyncRequireImpl(19806, dependencyMap.paths), "channel-add-moderators-" + channel.id, obj3);
+            const tmp7 = asyncRequireImpl(19806, dependencyMap.paths);
           }
         };
         obj9.disabled = !canUpdateStageChannelModerators;
@@ -208,5 +208,5 @@ export function openAddModeratorsActionSheet(channel) {
   }
   AnalyticsUtilsDefault.track(AnalyticEvents.OPEN_POPOUT, { type: "Grant Channel Access" });
   const obj2 = ActionSheetActionCreatorsDefault;
-  obj2.openLazy(asyncRequireImpl(19759, dependencyMap.paths), "channel-add-moderators-" + channel.id, { channel, canSkip: flag });
+  obj2.openLazy(asyncRequireImpl(19806, dependencyMap.paths), "channel-add-moderators-" + channel.id, { channel, canSkip: flag });
 }

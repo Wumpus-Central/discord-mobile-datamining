@@ -1,16 +1,16 @@
-// === Module 10418: PremiumMarketingButtonActions ===
+// === Module 10425: PremiumMarketingButtonActions ===
 
-// Module 10418 (PremiumMarketingButtonActions)
+// Module 10425 (PremiumMarketingButtonActions)
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8345 */;
-import ProductIds from "ProductIds" /* 8615 */;
-import cta_button from "cta_button" /* 9638 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10419 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10422 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10470 */;
-import PromotionsStore from "PromotionsStore" /* 9629 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import ProductIds from "ProductIds" /* 8620 */;
+import cta_button from "cta_button" /* 9643 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10426 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10429 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10478 */;
+import PromotionsStore from "PromotionsStore" /* 9634 */;
 
 const require = globalThis.__r;
 
@@ -69,6 +69,12 @@ export function getButtonActionHandler(giftModalDestination) {
               CollectiblesActionCreators.openCollectiblesShop(obj);
             }
           };
+        } else if (cta_button.ButtonAction.OPEN_BADGE_DIRECTORY === buttonAction) {
+          return () => require("openBadgeDirectoryScreen").openBadgeDirectoryScreen();
+        } else if (cta_button.ButtonAction.OPEN_EDIT_PROFILE === buttonAction) {
+          return () => require("openProfileSettings").openProfileSettings({ isWYSIWYGEnabled: false });
+        } else if (cta_button.ButtonAction.OPEN_SETTINGS_PHOENIX === buttonAction) {
+          return () => require("openUserSettings").openUserSettings();
         } else {
           const OPEN_MARKETING_PAGE = cta_button.ButtonAction.OPEN_MARKETING_PAGE;
           return () => require("openUserSettings").openUserSettings({ screen: constants2.PREMIUM });

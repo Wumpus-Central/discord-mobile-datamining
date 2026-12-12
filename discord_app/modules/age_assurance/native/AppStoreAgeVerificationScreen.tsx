@@ -1,6 +1,6 @@
-// === Module 8220: AppStoreAgeVerificationScreen ===
+// === Module 8225: AppStoreAgeVerificationScreen ===
 
-// Module 8220 (AppStoreAgeVerificationScreen)
+// Module 8225 (AppStoreAgeVerificationScreen)
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
 import MetricEvents from "MetricEvents" /* 6003 */;
@@ -47,7 +47,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -115,7 +115,7 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
           }
           c4 = 0;
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp35) {
         if (tmp4 === c4) {
@@ -181,6 +181,6 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
   }
   const obj9 = { children: null };
   let obj2 = modalSessionId(5888);
-  obj9.children = closure_7(modalSessionId(8044).ModalContent, { children: closure_7(modalSessionId(5761).Stack, { align: "center", justify: "center", spacing: 16, children: tmp15 }) });
-  return closure_7(modalSessionId(8042).ModalScreen, obj9);
+  obj9.children = closure_7(modalSessionId(8049).ModalContent, { children: closure_7(modalSessionId(5761).Stack, { align: "center", justify: "center", spacing: 16, children: tmp15 }) });
+  return closure_7(modalSessionId(8047).ModalScreen, obj9);
 };

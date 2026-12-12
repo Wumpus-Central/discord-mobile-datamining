@@ -1,12 +1,12 @@
-// === Module 18395: FavoritesGuildCleanupModal ===
+// === Module 18433: FavoritesGuildCleanupModal ===
 
-// Module 18395 (FavoritesGuildCleanupModal)
+// Module 18433 (FavoritesGuildCleanupModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3961 from "module_3961" /* 3961 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import TableRadioRow from "TableRadioRow" /* 6948 */;
-import Modal from "Modal" /* 12145 */;
+import TableRadioRow from "TableRadioRow" /* 6949 */;
+import Modal from "Modal" /* 12161 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -17,7 +17,7 @@ function closeCleanup() {
 }
 function CleanupScreen() {
   const tmp3 = closure_14(loading(1634)().bottom);
-  const tmp4 = loading(18396)(closeCleanup);
+  const tmp4 = loading(18434)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: null };
@@ -139,11 +139,11 @@ function CleanupScreen() {
   return closure_13(require("Stack/Stack").Stack, obj);
 }
 const ScrollView = fn(17).ScrollView;
-const FavoritesConstants = fn(5104);
+const FavoritesConstants = fn(5106);
 ({ FAVORITES_AUTO_ADD_THREADS_NEVER: hasOwnProperty, FAVORITES_AUTO_ADD_THREADS_OWN_CATEGORY: closure_6, FAVORITES_AUTO_ADD_THREADS_PER_GUILD: metroImportDefault, FAVORITES_PRUNE_INACTIVE_THREADS_DAY_OPTIONS: closure_8, FAVORITES_PRUNE_SCOPE_ALL: closure_9, FAVORITES_PRUNE_SCOPE_AUTO_ADDED: closure_10, FAVORITES_PRUNE_WHEN_ARCHIVED: closure_11 } = FavoritesConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_14 = createStyles.createStyles((arg0) => {
   const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, scroller: { flex: 1 }, content: null, actions: null };
   const obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };

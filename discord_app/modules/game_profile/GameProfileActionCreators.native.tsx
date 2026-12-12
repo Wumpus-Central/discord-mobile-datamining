@@ -1,6 +1,6 @@
-// === Module 9403: GameProfileActionCreators ===
+// === Module 9408: GameProfileActionCreators ===
 
-// Module 9403 (GameProfileActionCreators)
+// Module 9408 (GameProfileActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
@@ -28,13 +28,13 @@ export default {
       hideLinks = presentation.hideLinks;
     }
     obj2.hideLinks = hideLinks;
-    obj.openLazy(asyncRequireImpl(9404, dependencyMap.paths), combined, obj2, stackingBehavior);
+    obj.openLazy(asyncRequireImpl(9409, dependencyMap.paths), combined, obj2, stackingBehavior);
   },
   returnToGameProfile(gameId) {
     gameId = gameId.gameId;
     ({ source, initialScrollOffset, initialTab } = gameId);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(9404, dependencyMap.paths), "game-profile-" + gameId, { gameId, source, initialScrollOffset, initialTab });
+    obj.openLazy(asyncRequireImpl(9409, dependencyMap.paths), "game-profile-" + gameId, { gameId, source, initialScrollOffset, initialTab });
   },
   setGameProfilePendingReturn(arg0) {
     ({ gameId, channelId, initialScrollOffset, tab, source } = arg0);

@@ -1,14 +1,14 @@
-// === Module 11256: createMessage ===
+// === Module 11269: createMessage ===
 
-// Module 11256 (createMessage)
+// Module 11269 (createMessage)
 import _modDef38 from "module_38" /* 38 */;
-import createNonce from "createNonce" /* 10819 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8433 */;
+import createNonce from "createNonce" /* 10827 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8438 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
-const ReferencedMessageState = fn(8433).ReferencedMessageState;
+const ReferencedMessageState = fn(8438).ReferencedMessageState;
 const Constants = fn(1071);
 ({ MessageStates: metroImportDefault, MessageTypes: closure_8, LOCAL_BOT_ID: closure_9, NON_USER_BOT_DISCRIMINATOR: closure_10, MessageFlags: closure_11 } = Constants);
 const size = fn(2);

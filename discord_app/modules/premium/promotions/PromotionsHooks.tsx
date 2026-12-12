@@ -1,14 +1,15 @@
-// === Module 9628: PromotionsHooks ===
+// === Module 9633: PromotionsHooks ===
 
-// Module 9628 (PromotionsHooks)
+// Module 9633 (PromotionsHooks)
 import initialize from "initialize" /* 504 */;
-import PromotionUtils from "PromotionUtils" /* 9691 */;
-import PromotionsActionCreatorsDefault from "PromotionsActionCreators" /* 9692 */;
+import PromotionUtils from "PromotionUtils" /* 9697 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9698 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import PromotionsStore from "PromotionsStore" /* 9629 */;
+import PromotionsStore from "PromotionsStore" /* 9634 */;
 
 const require = globalThis.__r;
+const PromotionsActionCreatorsDefault = PromotionsActionCreators;
 
 require = fn;
 function useEligibleActiveOutboundPromotions(arg0) {
@@ -158,14 +159,9 @@ export function useUnseenOutboundPromotions() {
   }, items1);
   return memo.filter((item) => stateFromStores(dependencyMap[5]).shouldShowOutboundPromotionOnPlatform(item));
 }
-export function useIsInPromotion(arg0) {
-  _require = arg0;
-  items = [PromotionsStore];
-  return require("initialize").useStateFromStores(items, () => PromotionsStore.hasPromotion(closure_0));
-}
 export function useHasActiveBogoPromotion() {
   const effect = noop.useEffect(() => {
-    const result = require("PromotionsActionCreators").maybeFetchActivePromotions();
+    const result = PromotionsActionCreators.maybeFetchActivePromotions();
   }, []);
   items = [PromotionsStore];
   return initialize.useStateFromStores(items, () => PromotionsStore.hasActiveBogoRewardPromotion());

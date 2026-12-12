@@ -1,22 +1,22 @@
-// === Module 20702: GuildSettingsModalSecurity ===
+// === Module 20747: GuildSettingsModalSecurity ===
 
-// Module 20702 (GuildSettingsModalSecurity)
+// Module 20747 (GuildSettingsModalSecurity)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 
 const require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-let closure_6 = fn(5109).isGuildOwnerWithRequiredMfaLevel;
+let closure_6 = fn(5111).isGuildOwnerWithRequiredMfaLevel;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, MFALevels: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1, Fragment: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { wrapper: { flexGrow: 1, justifyContent: "space-between", paddingTop: 99 }, center: { alignItems: "center", flexDirection: "column", paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING }, label: { textAlign: "center", marginBottom: 8 }, image: { width: 295, height: 142, marginHorizontal: 35 }, infoWrapper: { marginBottom: 40 }, button: { alignSelf: "center", paddingHorizontal: 16, marginTop: 16 } };
 let closure_15 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -100,7 +100,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   const obj10 = { style: tmp.center, children: null };
   const obj11 = { source: null, style: null, resizeMode: "contain" };
   let obj2 = guildId(504);
-  obj11.source = stateFromStores(16798);
+  obj11.source = stateFromStores(16827);
   obj11.style = tmp.image;
   const items6 = [closure_12(stateFromStores(5958), obj11), ];
   const obj12 = { style: tmp.infoWrapper, children: null };
@@ -112,7 +112,7 @@ export default function GuildSettingsModalSecurity(guildId) {
   obj10.children = items6;
   items5[1] = closure_13(closure_4, obj10);
   obj3.children = items5;
-  const items7 = [closure_13(closure_5, obj3), closure_12(guildId(7409).NavScrim, {})];
+  const items7 = [closure_13(closure_5, obj3), closure_12(guildId(7410).NavScrim, {})];
   obj9.children = items7;
   return closure_13(closure_14, obj9);
 };

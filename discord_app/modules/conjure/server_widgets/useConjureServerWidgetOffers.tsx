@@ -1,17 +1,17 @@
-// === Module 15868: useConjureServerWidgetOffers ===
+// === Module 15895: useConjureServerWidgetOffers ===
 
-// Module 15868 (useConjureServerWidgetOffers)
+// Module 15895 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7851 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10868 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 15869 */;
-import useAddableWidgets from "useAddableWidgets" /* 15870 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7856 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10875 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 15896 */;
+import useAddableWidgets from "useAddableWidgets" /* 15897 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10835 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7815 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10869 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10876 */;
 
 const require = globalThis.__r;
 
@@ -44,7 +44,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -73,7 +73,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -91,7 +91,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                       closure_129_0 = undefined;
                       if (dependencyMap()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "fileFinishedImporting" }, done: true };
+                        const obj5 = { value: { v: "fill" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -144,7 +144,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "fileFinishedImporting" }, done: true };
+                        const obj11 = { value: { v: "fill" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;
@@ -187,7 +187,7 @@ let closure_11 = async function _loadWidgetConfigs(arg0, arg1) {
             closure_2 = dependencyMap[Symbol.iterator]();
             if (closure_2 === undefined) {
               c12 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } else {
               c9 = 1;
               closure_136_3 = tmp33;

@@ -1,8 +1,8 @@
-// === Module 15344: useFilteredGuilds ===
+// === Module 15366: useFilteredGuilds ===
 
-// Module 15344 (useFilteredGuilds)
+// Module 15366 (useFilteredGuilds)
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
 

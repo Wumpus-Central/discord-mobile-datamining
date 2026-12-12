@@ -1,6 +1,6 @@
-// === Module 12969: ChatInputConstants ===
+// === Module 12984: ChatInputConstants ===
 
-// Module 12969 (ChatInputConstants)
+// Module 12984 (ChatInputConstants)
 import native from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 

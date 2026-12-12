@@ -1,22 +1,24 @@
-// === Module 19433: ConjureHomeCarousel ===
+// === Module 19476: ConjureHomeCarousel ===
 
-// Module 19433 (ConjureHomeCarousel)
+// Module 19476 (ConjureHomeCarousel)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8872 */;
-import LocalSvgDefault from "LocalSvg" /* 17051 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19436 */;
-import conjureHomeInspirationArtDefault from "conjureHomeInspirationArt" /* 19437 */;
-import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19445 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;
+import LocalSvgDefault from "LocalSvg" /* 17082 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19477 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19480 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19481 */;
+import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19489 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 
 const require = globalThis.__r;
 const _modDef1659 = _mod1659;
+const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
 
 const _modDef4381 = tmp7(4381);
 require = fn;
@@ -28,34 +30,33 @@ let closure_10 = 240 + nativeDefault.space.PX_24;
 const sum = 36 + 2 * nativeDefault.space.PX_6 + 2;
 const sum1 = sum + nativeDefault.space.PX_12;
 const PX_24 = nativeDefault.space.PX_24;
-let obj = { games: fn(7919).GameControllerIcon, apps: fn(6830).AppsIcon, profile_widget: fn(19434).WidgetsIcon, overlay_widget: fn(9585).ScreenIcon, automod: fn(10873).ShieldIcon, chat_bot: fn(12125).RobotIcon };
-const createStyles = fn(5242);
-let obj2 = { carousel: { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" }, item: null, promptRow: null, avatar: null, bubble: null, card: null, thumbnail: null, footer: null, categoryIcon: null, footerText: null };
+const createStyles = fn(5244);
+let obj = { carousel: { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" }, item: null, promptRow: null, avatar: null, bubble: null, card: null, thumbnail: null, backdrop: null, footer: null, categoryIcon: null, footerText: null };
 const rect = { position: "absolute", top: 0, left: 0, width: 240, gap: nativeDefault.space.PX_12 };
-obj2.item = rect;
-obj2.promptRow = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_8 };
+obj.item = rect;
+obj.promptRow = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_8 };
 let size = { width: nativeDefault.space.PX_24, height: nativeDefault.space.PX_24, borderRadius: nativeDefault.radii.round };
-obj2.avatar = size;
-let obj4 = { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" };
-let obj5 = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_8 };
-obj2.bubble = { flex: 1, height: sum, paddingVertical: nativeDefault.space.PX_6, paddingHorizontal: nativeDefault.space.PX_10, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-let obj6 = { flex: 1, height: sum, paddingVertical: nativeDefault.space.PX_6, paddingHorizontal: nativeDefault.space.PX_10, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-obj2.card = { overflow: "hidden", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-let obj7 = { overflow: "hidden", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
-obj2.thumbnail = { height: 135, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
-let obj8 = { height: 135, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
-obj2.footer = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_10, padding: nativeDefault.space.PX_10 };
-const size1 = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
-obj2.categoryIcon = size1;
-obj2.footerText = { flex: 1 };
-let closure_12 = createStyles.createStyles(obj2);
-let closure_13 = { code: "(function ConjureHomeCarouselTsx1(){let[wrapConjureHomeCarouselDistance,index,STEP,offset,loop,conjureHomeCarouselFan,viewportWidth,CARD_WIDTH]=this.__closure;const distance=wrapConjureHomeCarouselDistance(index*STEP,offset.get(),loop);const{angleDeg:angleDeg,dropPx:dropPx}=conjureHomeCarouselFan(distance/STEP,STEP);return{transform:[{translateX:viewportWidth/2-CARD_WIDTH/2+distance},{translateY:dropPx},{rotate:angleDeg+\"deg\"}]};})" };
-let closure_14 = noop.memo(function ConjureHomeCarouselItem(inspiration) {
+obj.avatar = size;
+let obj3 = { height: sum1 + 135 + 54 + PX_24, overflow: "hidden" };
+let obj4 = { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_8 };
+obj.bubble = { flex: 1, height: sum, paddingVertical: nativeDefault.space.PX_6, paddingHorizontal: nativeDefault.space.PX_10, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+let obj5 = { flex: 1, height: sum, paddingVertical: nativeDefault.space.PX_6, paddingHorizontal: nativeDefault.space.PX_10, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+obj.card = { overflow: "hidden", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+let obj6 = { overflow: "hidden", borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
+obj.thumbnail = { height: 135, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
+obj.backdrop = { position: "absolute", top: 0, left: 0 };
+let obj7 = { height: 135, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
+obj.footer = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_10, padding: nativeDefault.space.PX_10 };
+let size1 = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
+obj.categoryIcon = size1;
+obj.footerText = { flex: 1 };
+let closure_11 = createStyles.createStyles(obj);
+let closure_12 = { code: "(function ConjureHomeCarouselTsx1(){let[wrapConjureHomeCarouselDistance,index,STEP,offset,loop,conjureHomeCarouselFan,viewportWidth,CARD_WIDTH]=this.__closure;const distance=wrapConjureHomeCarouselDistance(index*STEP,offset.get(),loop);const{angleDeg:angleDeg,dropPx:dropPx}=conjureHomeCarouselFan(distance/STEP,STEP);return{transform:[{translateX:viewportWidth/2-CARD_WIDTH/2+distance},{translateY:dropPx},{rotate:angleDeg+\"deg\"}]};})" };
+let closure_13 = noop.memo(function ConjureHomeCarouselItem(inspiration) {
   inspiration = inspiration.inspiration;
   ({ index, count, offset, viewportWidth } = inspiration);
-  const tmp = closure_12();
-  obj = _mod1659;
-  items = [closure_13, conjureHomeCarouselFan.wrapConjureHomeCarouselDistance, index, closure_10, offset, closure_10 * count, conjureHomeCarouselFan.conjureHomeCarouselFan, viewportWidth, 240];
+  const tmp = closure_11();
+  items = [closure_12, conjureHomeCarouselFan.wrapConjureHomeCarouselDistance, index, closure_10, offset, closure_10 * count, conjureHomeCarouselFan.conjureHomeCarouselFan, viewportWidth, 240];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -64,7 +65,7 @@ let closure_14 = noop.memo(function ConjureHomeCarouselItem(inspiration) {
   c5 = undefined;
   c6 = undefined;
   c7 = undefined;
-  [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12] = items;
+  [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13] = items;
   class ConjureHomeCarouselTsx1 {
     constructor() {
       result = closure_1 * closure_2;
@@ -81,54 +82,61 @@ let closure_14 = noop.memo(function ConjureHomeCarouselItem(inspiration) {
       return obj;
     }
   }
-  const items1 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
+  const items1 = [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13];
   ConjureHomeCarouselTsx1.__closure = items1;
   ConjureHomeCarouselTsx1.__workletHash = 12886890817383;
-  ConjureHomeCarouselTsx1.__initData = tmp4;
-  const animatedStyle = obj.useAnimatedStyle(ConjureHomeCarouselTsx1);
+  ConjureHomeCarouselTsx1.__initData = tmp5;
+  const animatedStyle = _mod1659.useAnimatedStyle(ConjureHomeCarouselTsx1);
   const obj2 = { style: null, children: null };
   const items2 = [tmp.item, animatedStyle];
   obj2.style = items2;
   const obj3 = { style: tmp.promptRow, children: null };
   const obj4 = { style: tmp.avatar, source: null };
-  const tmp14 = FastImageDefault;
-  const tmp2Result = AvatarUtils;
-  obj4.source = tmp2Result.makeSource(AvatarUtils.getDefaultAvatarURL(undefined, inspiration.authorAvatarSeed));
-  const items3 = [React5(tmp14, obj4), ];
+  const tmp2Result = FastImageDefault;
+  const tmp4Result = AvatarUtils;
+  obj4.source = tmp4Result.makeSource(AvatarUtils.getDefaultAvatarURL(undefined, inspiration.authorAvatarSeed));
+  const items3 = [React5(tmp2Result, obj4), ];
   const obj5 = { style: tmp.bubble, children: React5(Text_Text.Text, { variant: "body-sm/medium", color: "text-strong", lineClamp: 2, children: inspiration.shortPrompt }) };
   items3[1] = React5(View, obj5);
   obj3.children = items3;
   const items4 = [React6(View, obj3), ];
   const obj7 = { style: tmp.card, children: null };
   const obj8 = { style: tmp.thumbnail, children: null };
-  const size = { asset: null, width: "100%", height: "100%" };
+  const size = { asset: null, width: "100%", height: "100%", style: null };
   const obj6 = { variant: "body-sm/medium", color: "text-strong", lineClamp: 2, children: inspiration.shortPrompt };
-  const tmp2Result3 = AvatarUtils;
-  size.asset = conjureHomeInspirationArtDefault[inspiration.id];
-  obj8.children = React5(LocalSvgDefault, size);
-  const items5 = [React5(View, obj8), ];
+  const tmp4Result3 = AvatarUtils;
+  size.asset = conjureHomeInspirationArt.CONJURE_HOME_INSPIRATION_BACKDROP;
+  size.style = tmp.backdrop;
+  const items5 = [React5(LocalSvgDefault, size), ];
+  const size1 = { asset: null, width: "100%", height: "100%" };
+  const tmp2Result3 = LocalSvgDefault;
+  size1.asset = conjureHomeInspirationArtDefault[inspiration.id];
+  items5[1] = React5(LocalSvgDefault, size1);
+  obj8.children = items5;
+  const items6 = [React6(View, obj8), ];
   const obj9 = { style: tmp.footer, children: null };
   const obj10 = { style: tmp.categoryIcon, children: null };
-  obj10.children = React5(obj[inspiration.category], { size: "sm", color: nativeDefault.colors.ICON_STRONG });
-  const items6 = [React5(View, obj10), ];
+  const tmp2Result4 = LocalSvgDefault;
+  obj10.children = React5(conjureHomeCategoryIconsDefault[inspiration.category], { size: "sm", color: nativeDefault.colors.ICON_STRONG });
+  const items7 = [React5(View, obj10), ];
   const obj12 = { style: tmp.footerText, children: null };
-  const items7 = [React5(Text_Text.Text, { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, children: inspiration.name }), ];
+  const items8 = [React5(Text_Text.Text, { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, children: inspiration.name }), ];
   const obj14 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: null };
   const obj11 = { size: "sm", color: nativeDefault.colors.ICON_STRONG };
   const obj13 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, children: inspiration.name };
   obj14.children = conjureHomeInspirationEntries.conjureHomeCategoryLabel(inspiration.category);
-  items7[1] = React5(Text_Text.Text, obj14);
-  obj12.children = items7;
-  items6[1] = React6(View, obj12);
-  obj9.children = items6;
-  items5[1] = React6(View, obj9);
-  obj7.children = items5;
+  items8[1] = React5(Text_Text.Text, obj14);
+  obj12.children = items8;
+  items7[1] = React6(View, obj12);
+  obj9.children = items7;
+  items6[1] = React6(View, obj9);
+  obj7.children = items6;
   items4[1] = React6(View, obj7);
   obj2.children = items4;
   return React6(_modDef1659.View, obj2);
 });
-let closure_15 = { code: "(function ConjureHomeCarouselTsx2(frame){let[offset,CONJURE_HOME_CAROUSEL_SPEED_PX_PER_SECOND,loop]=this.__closure;var _frame$timeSincePrevi;const elapsed=(_frame$timeSincePrevi=frame.timeSincePreviousFrame)!==null&&_frame$timeSincePrevi!==void 0?_frame$timeSincePrevi:0;offset.set((offset.get()+CONJURE_HOME_CAROUSEL_SPEED_PX_PER_SECOND*elapsed/1000)%loop);})" };
-let obj9 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_10, padding: nativeDefault.space.PX_10 };
+let closure_14 = { code: "(function ConjureHomeCarouselTsx2(frame){let[offset,CONJURE_HOME_CAROUSEL_SPEED_PX_PER_SECOND,loop]=this.__closure;var _frame$timeSincePrevi;const elapsed=(_frame$timeSincePrevi=frame.timeSincePreviousFrame)!==null&&_frame$timeSincePrevi!==void 0?_frame$timeSincePrevi:0;offset.set((offset.get()+CONJURE_HOME_CAROUSEL_SPEED_PX_PER_SECOND*elapsed/1000)%loop);})" };
+let obj8 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_10, padding: nativeDefault.space.PX_10 };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/home/native/ConjureHomeCarousel.tsx");
 
@@ -137,10 +145,10 @@ export default noop.memo(function ConjureHomeCarousel(onScreen) {
   dependencyMap = undefined;
   let frameCallback;
   onScreen = undefined;
-  const memo = frameCallback.useMemo(() => _undefined(offset[21]).conjureHomeInspirationEntries(), []);
+  const memo = frameCallback.useMemo(() => _undefined(offset[15]).conjureHomeCarouselEntries(), []);
   _require = memo;
-  obj = frameCallback;
-  const tmp = closure_12();
+  const obj = frameCallback;
+  const tmp = closure_11();
   items = [AccessibilityStore];
   const stateFromStores = require("initialize").useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = require("initialize");
@@ -160,7 +168,7 @@ export default noop.memo(function ConjureHomeCarousel(onScreen) {
   const sharedValue = require("module_1659").useSharedValue(0);
   let result = closure_10 * memo.length;
   const tmp2Result = require("module_1659");
-  const items2 = [closure_15, sharedValue, require("conjureHomeCarouselFan").CONJURE_HOME_CAROUSEL_SPEED_PX_PER_SECOND, result];
+  const items2 = [closure_14, sharedValue, require("conjureHomeCarouselFan").CONJURE_HOME_CAROUSEL_SPEED_PX_PER_SECOND, result];
   _require = undefined;
   importDefault = undefined;
   dependencyMap = undefined;
@@ -204,7 +212,7 @@ export default noop.memo(function ConjureHomeCarousel(onScreen) {
   obj5.onLayout = onLayout;
   let mapped = null;
   if (num > 0) {
-    mapped = memo.map((inspiration, index) => React5(closure_14, { inspiration, index, count: _undefined.length, offset, viewportWidth }, inspiration.id));
+    mapped = memo.map((inspiration, index) => React5(closure_13, { inspiration, index, count: _undefined.length, offset, viewportWidth }, inspiration.id));
   }
   obj5.children = mapped;
   return closure_8(onScreen, obj5);

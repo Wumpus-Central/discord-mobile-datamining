@@ -1,12 +1,12 @@
-// === Module 10612: useFastestListTableRowPlaceholderConfig ===
+// === Module 10620: useFastestListTableRowPlaceholderConfig ===
 
-// Module 10612 (useFastestListTableRowPlaceholderConfig)
+// Module 10620 (useFastestListTableRowPlaceholderConfig)
 import nativeDefault from "native" /* 575 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7432 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7433 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { placeholder: { backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT }, placeholderAvatar: null, placeholderUsername: null, placeholderDivider: null };
 let size = { width: fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.REFRESH_MEDIUM_32], height: fn(1188).AVATAR_SIZE_MAP[fn(undefined, 1188).AvatarSizes.REFRESH_MEDIUM_32], borderRadius: nativeDefault.radii.xl, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj2.placeholderAvatar = size;

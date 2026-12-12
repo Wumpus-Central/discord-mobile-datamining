@@ -1,20 +1,20 @@
-// === Module 10858: conjurePublishEval ===
+// === Module 10862: conjurePublishEval ===
 
-// Module 10858 (conjurePublishEval)
+// Module 10862 (conjurePublishEval)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 10861 */;
-import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 10863 */;
+import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 10865 */;
+import conjurePublishEvalVisit2 from "conjurePublishEvalVisit" /* 10867 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
-import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 10859 */;
-import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 10860 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+import ConjurePublishEvalCooldownStore from "ConjurePublishEvalCooldownStore" /* 10863 */;
+import ConjurePublishEvalStore from "ConjurePublishEvalStore" /* 10864 */;
 
 const require = globalThis.__r;
 
@@ -50,8 +50,8 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   }, items1);
   let result = null;
   if (null != stateFromStores) {
-    result = tmp(10861).conjurePublishEvalShowAt(stateFromStores, arg1);
-    const tmpResult = tmp(10861);
+    result = tmp(10865).conjurePublishEvalShowAt(stateFromStores, arg1);
+    const tmpResult = tmp(10865);
   }
   importDefault = result;
   const items2 = [stateFromStores, result];
@@ -73,7 +73,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
   if (createdAt == null) {
     createdAt = null;
   }
-  const conjureTipClock = stateFromStores(10862).useConjureTipClock(createdAt, memo);
+  const conjureTipClock = stateFromStores(10866).useConjureTipClock(createdAt, memo);
   if (null != stateFromStores) {
     if (null != result) {
       if (!tmpResult4.isConjurePublishEvalExpired(stateFromStores, conjureTipClock)) {
@@ -83,7 +83,7 @@ function useConjurePublishEvalSoak(projectId, arg1) {
     }
   }
   obj2 = { active: null, soaked: false };
-  const tmpResult3 = stateFromStores(10862);
+  const tmpResult3 = stateFromStores(10866);
 }
 let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
   let projectId = arg0;
@@ -102,7 +102,7 @@ let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ let closure_16 = async function _submitConjurePublishEval(arg0, arg1, arg2) {
           const obj14 = { type: "CONJURE_PUBLISH_EVAL_SUBMITTED", userId: closure_132_0.userId, projectId: closure_132_0.projectId, publishTurnId: closure_132_0.publishTurnId, stored: closure_132_1.ok };
           closure_133_1(closure_133_2[13]).dispatch(obj14);
           c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp32) {
         c7 = tmp;
@@ -400,7 +400,7 @@ export function useConjurePublishEvalForm(pending) {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

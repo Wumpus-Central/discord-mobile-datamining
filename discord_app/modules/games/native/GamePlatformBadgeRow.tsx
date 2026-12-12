@@ -1,18 +1,18 @@
-// === Module 13372: GamePlatformBadgeRow ===
+// === Module 13388: GamePlatformBadgeRow ===
 
-// Module 13372 (GamePlatformBadgeRow)
+// Module 13388 (GamePlatformBadgeRow)
 import nativeDefault from "native" /* 575 */;
-import GamePlatformBadges from "GamePlatformBadges" /* 13374 */;
+import GamePlatformBadges from "GamePlatformBadges" /* 13390 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
 let obj = {};
-obj[fn(13373).GamePlatformAvailability.DESKTOP] = fn(9585).ScreenIcon;
-obj[fn(13373).GamePlatformAvailability.MOBILE] = fn(7340).MobilePhoneIcon;
-obj[fn(13373).GamePlatformAvailability.CONSOLE] = fn(7919).GameControllerIcon;
-obj[fn(13373).GamePlatformAvailability.ROBLOX] = fn(9420).RobloxNeutralIcon;
-const createStyles = fn(5242);
+obj[fn(13389).GamePlatformAvailability.DESKTOP] = fn(9590).ScreenIcon;
+obj[fn(13389).GamePlatformAvailability.MOBILE] = fn(7341).MobilePhoneIcon;
+obj[fn(13389).GamePlatformAvailability.CONSOLE] = fn(7924).GameControllerIcon;
+obj[fn(13389).GamePlatformAvailability.ROBLOX] = fn(9425).RobloxNeutralIcon;
+const createStyles = fn(5244);
 let closure_6 = createStyles.createStyles({ row: { width: "auto" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/games/native/GamePlatformBadgeRow.tsx");

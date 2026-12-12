@@ -1,17 +1,17 @@
-// === Module 9150: EditGuildEventRecurrenceModal ===
+// === Module 9155: EditGuildEventRecurrenceModal ===
 
-// Module 9150 (EditGuildEventRecurrenceModal)
+// Module 9155 (EditGuildEventRecurrenceModal)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import useEventExceptionDefault from "useEventException" /* 9145 */;
-import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9151 */;
-import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9152 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9154 */;
-import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9159 */;
-import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9160 */;
-import GuildEventScheduleDefault from "GuildEventSchedule" /* 9161 */;
+import useEventExceptionDefault from "useEventException" /* 9150 */;
+import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9156 */;
+import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9157 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9159 */;
+import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9164 */;
+import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9165 */;
+import GuildEventScheduleDefault from "GuildEventSchedule" /* 9166 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -20,7 +20,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, cardStyle: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.cardStyle = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
@@ -48,7 +48,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -106,10 +106,10 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   const tmp3 = useEventExceptionDefault(recurrenceId, guildEvent.id);
   dependencyMap = tmp3;
   const tmp2 = useSafeAreaInsetsDefault();
-  const baseScheduleForRecurrence = guildEvent(9141).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
-  let obj = guildEvent(9141);
-  const scheduleForRecurrenceWithException = guildEvent(9141).getScheduleForRecurrenceWithException(baseScheduleForRecurrence, tmp3);
-  let obj2 = guildEvent(9141);
+  const baseScheduleForRecurrence = guildEvent(9146).getBaseScheduleForRecurrence(recurrenceId, guildEvent);
+  let obj = guildEvent(9146);
+  const scheduleForRecurrenceWithException = guildEvent(9146).getScheduleForRecurrenceWithException(baseScheduleForRecurrence, tmp3);
+  let obj2 = guildEvent(9146);
   [c5, c6] = noop.useState(scheduleForRecurrenceWithException);
   [first, closure_8] = noop.useState(null);
   const tmp9 = _slicedToArray(LazyAPIPromiseDefault(() => {
@@ -146,7 +146,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   const action = closure_8(guildEvent(5776).Button, obj3);
   let obj5 = {
     style: null,
-    children: closure_8(guildEvent(7368).Navigator, {
+    children: closure_8(guildEvent(7369).Navigator, {
       screens: {
         [closure_11.TIME]: {
           title: "",

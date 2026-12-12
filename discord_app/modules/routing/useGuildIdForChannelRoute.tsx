@@ -2,8 +2,8 @@
 
 // Module 5803 (useGuildIdForChannelRoute)
 import initialize from "initialize" /* 504 */;
-import FavoriteStore from "FavoriteStore" /* 5094 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import FavoriteStore from "FavoriteStore" /* 5096 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 
 require = fn;
 const FAVORITES = fn(1071).FAVORITES;

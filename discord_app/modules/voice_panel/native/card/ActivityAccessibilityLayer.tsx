@@ -1,6 +1,6 @@
-// === Module 20116: ActivityAccessibilityLayer ===
+// === Module 20163: ActivityAccessibilityLayer ===
 
-// Module 20116 (ActivityAccessibilityLayer)
+// Module 20163 (ActivityAccessibilityLayer)
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5755 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -71,10 +71,10 @@ function FocusedActivityAccessibilityLayer(activityName) {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, StyleSheet: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const IS_IOS = fn(11671).IS_IOS;
+const IS_IOS = fn(11684).IS_IOS;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_10 = createStyles.createStyles({ fill: { flex: 1 } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/card/ActivityAccessibilityLayer.tsx");

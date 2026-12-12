@@ -1,17 +1,17 @@
-// === Module 19076: ConjureViewPlacementSection ===
+// === Module 19118: ConjureViewPlacementSection ===
 
-// Module 19076 (ConjureViewPlacementSection)
+// Module 19118 (ConjureViewPlacementSection)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import TrashIcon from "TrashIcon" /* 5978 */;
-import TextInput from "TextInput" /* 6969 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7827 */;
-import IconButton from "IconButton" /* 8100 */;
-import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15225 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19069 */;
+import TextInput from "TextInput" /* 6970 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7829 */;
+import IconButton from "IconButton" /* 8105 */;
+import ChevronLargeDownIcon from "ChevronLargeDownIcon" /* 15245 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19111 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ const require = globalThis.__r;
 require = fn;
 function StatusRow(row) {
   row = row.row;
-  const tmp = closure_8();
+  const tmp = closure_7();
   items = [tmp.statusRow, ];
   const obj = { style: items, accessible: true, children: null };
   items[1] = "cant_add" === row.status ? tmp.cantAddRow : tmp.unplacedRow;
@@ -47,7 +47,7 @@ function ViewPicker(label) {
   dependencyMap = value;
   const onChange = label.onChange;
   const disabled = label.disabled;
-  const tmp = closure_8();
+  const tmp = closure_7();
   items = [choices, value, onChange];
   const memo = onChange.useMemo(() => {
     const found = choices.filter((missing) => !missing.missing);
@@ -72,7 +72,7 @@ function ViewPicker(label) {
   }
   const items1 = [
     label(label(5762).Text, { variant: "body-sm/medium", color: str, style: tmp.pickerLabel, children: label }),
-    label(label(10045).ContextMenu, {
+    label(label(10052).ContextMenu, {
       items: memo,
       title: label,
       enabled: !disabled,
@@ -105,7 +105,7 @@ function AppChannel(row) {
   const placement = row.placement;
   const placedChannelsPrivate = row.placedChannelsPrivate;
   const disabled = row.disabled;
-  const tmp = closure_8();
+  const tmp = closure_7();
   const trimmed = row.name.trim();
   if ("" === trimmed) {
     const intl = util.intl;
@@ -177,8 +177,8 @@ function AppChannel(row) {
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
-({ jsx: hasOwnProperty, jsxs: closure_6, Fragment: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
+const createStyles = fn(5244);
 let obj2 = { section: { gap: nativeDefault.space.PX_12 }, heading: null, pickerRow: null, pickerLabel: null, appChannels: null, channel: null, channelFooter: null, channelPicker: null, addRow: null, addHint: null, statusRow: null, cantAddRow: null, unplacedRow: null, statusName: null };
 let obj3 = { gap: nativeDefault.space.PX_12 };
 obj2.heading = { gap: nativeDefault.space.PX_4 };
@@ -202,127 +202,116 @@ obj2.cantAddRow = { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MO
 let obj11 = { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_WARNING };
 obj2.unplacedRow = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE };
 obj2.statusName = { flexShrink: 1 };
-let closure_8 = createStyles.createStyles(obj2);
+let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/views/native/ConjureViewPlacementSection.tsx");
 
 export default function ConjureViewPlacementSection(placement) {
-  placement = placement.placement;
+  let appChannelsLimitCaption = placement.placement;
   ({ placedChannelsPrivate: importDefault, disabled } = placement);
-  const tmp = closure_8();
-  ({ draft, rows } = placement);
+  const tmp = closure_7();
+  ({ draft, rows } = appChannelsLimitCaption);
   const found = rows.filter((status) => "cant_add" === status.status);
-  const rows1 = placement.rows;
+  const rows1 = appChannelsLimitCaption.rows;
   const found1 = rows1.filter((status) => "unplaced" === status.status);
-  let tmp4 = draft.appChannels.length >= placement(disabled[5]).CONJURE_MAX_VIEW_APP_CHANNELS;
-  if (!tmp4) {
-    tmp4 = null != placement.appChannelsLimitCaption;
+  let CONJURE_MAX_VIEW_APP_CHANNELS = disabled;
+  let tmp3 = draft.appChannels.length >= appChannelsLimitCaption(disabled[5]).CONJURE_MAX_VIEW_APP_CHANNELS;
+  if (!tmp3) {
+    tmp3 = null != appChannelsLimitCaption.appChannelsLimitCaption;
   }
-  const obj = { style: tmp.section, children: null };
-  const obj2 = { style: tmp.heading, children: null };
-  const obj3 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: null };
-  const intl = tmp2(tmp3[7]).intl;
-  obj3.children = intl.string(require("module_4381")["zI+Y/G"]);
-  items = [closure_5(placement(disabled[6]).Text, obj3), ];
-  const obj4 = { variant: "body-xs/normal", color: "text-muted", children: null };
-  const intl2 = tmp2(tmp3[7]).intl;
-  obj4.children = intl2.string(require("module_4381").yUT1lm);
-  items[1] = closure_5(placement(disabled[6]).Text, obj4);
-  obj2.children = items;
-  const items1 = [closure_6(View, obj2), , , , ];
-  let tmp8Result = null;
-  if (null != placement.missingNotice) {
-    const obj5 = { variant: "body-sm/medium", color: "text-feedback-critical", children: placement.missingNotice };
-    tmp8Result = closure_5(tmp2(tmp3[6]).Text, obj5);
-  }
-  items1[1] = tmp8Result;
-  const obj6 = { label: null, choices: null, value: null, missing: null, onChange: null, disabled: null };
-  const intl3 = tmp2(tmp3[7]).intl;
-  obj6.label = intl3.string(require("module_4381").ZWevfx);
-  obj6.choices = placement.surfaceChoices(draft.activity);
-  obj6.value = draft.activity;
-  obj6.missing = placement.isMissing(draft.activity);
-  obj6.onChange = placement.setActivity;
-  obj6.disabled = disabled;
-  items1[2] = closure_5(ViewPicker, obj6);
-  if (placement.personal) {
-    const obj7 = { variant: "body-xs/normal", color: "text-muted", children: null };
-    const intl10 = tmp2(tmp3[7]).intl;
-    obj7.children = intl10.string(require("module_4381").Tg4m1p);
-    let tmp8Result4 = closure_5(tmp2(tmp3[6]).Text, obj7);
-  } else {
-    const obj8 = { label: null, choices: null, value: null, missing: null, onChange: null, disabled: null };
-    const intl4 = tmp2(tmp3[7]).intl;
-    obj8.label = intl4.string(require("module_4381").gRNv14);
-    obj8.choices = placement.surfaceChoices(draft.voiceChannel);
-    obj8.value = draft.voiceChannel;
-    obj8.missing = placement.isMissing(draft.voiceChannel);
-    obj8.onChange = placement.setVoiceChannel;
-    obj8.disabled = disabled;
-    const items2 = [closure_5(ViewPicker, obj8), ];
-    const obj9 = { style: tmp.appChannels, children: null };
-    const obj10 = { variant: "body-sm/medium", color: "text-default", accessibilityRole: "header", children: null };
-    const intl5 = tmp2(tmp3[7]).intl;
-    obj10.children = intl5.string(require("module_4381")["8NKFKk"]);
-    const items3 = [closure_5(tmp2(tmp3[6]).Text, obj10), , , , , ];
-    let tmp8Result5 = null;
-    if (0 === draft.appChannels.length) {
-      const obj11 = { variant: "body-xs/normal", color: "text-muted", children: null };
-      const intl6 = tmp2(tmp3[7]).intl;
-      obj11.children = intl6.string(require("module_4381")["62VVHK"]);
-      tmp8Result5 = closure_5(tmp2(tmp3[6]).Text, obj11);
+  if (!appChannelsLimitCaption.personal) {
+    const obj = { style: tmp.section, children: null };
+    const obj2 = { style: tmp.heading, children: null };
+    const obj3 = { variant: "body-sm/medium", color: "text-subtle", accessibilityRole: "header", children: null };
+    const intl = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[7]).intl;
+    let ksmlIO = importDefault;
+    obj3.children = intl.string(require("module_4381")["zI+Y/G"]);
+    items = [closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[6]).Text, obj3), ];
+    const obj4 = { variant: "body-xs/normal", color: "text-muted", children: null };
+    const intl2 = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[7]).intl;
+    obj4.children = intl2.string(require("module_4381").yUT1lm);
+    items[1] = closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[6]).Text, obj4);
+    obj2.children = items;
+    const items1 = [closure_6(View, obj2), , , ];
+    let tmp8Result = null;
+    if (null != appChannelsLimitCaption.missingNotice) {
+      const obj5 = { variant: "body-sm/medium", color: "text-feedback-critical", children: appChannelsLimitCaption.missingNotice };
+      tmp8Result = closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[6]).Text, obj5);
     }
-    items3[1] = tmp8Result5;
-    const appChannels = draft.appChannels;
-    items3[2] = appChannels.map((row) => hasOwnProperty(AppChannel, { row, placement, placedChannelsPrivate, disabled }, row.key));
-    items3[3] = found.map((row) => closure_1_5(StatusRow, { row }, row.view));
-    let tmp8Result6 = null;
-    if (placement.hasExistingAppChannel) {
-      const obj12 = { variant: "body-xs/normal", color: "text-muted", children: null };
-      const intl7 = tmp2(tmp3[7]).intl;
-      obj12.children = intl7.string(require("module_4381").AMgl7V);
-      tmp8Result6 = closure_5(tmp2(tmp3[6]).Text, obj12);
-    }
-    items3[4] = tmp8Result6;
-    const obj13 = { style: tmp.addRow, children: null };
-    const obj14 = { variant: "secondary", size: "sm", text: null, icon: null, disabled: null, onPress: null };
-    const intl8 = tmp2(tmp3[7]).intl;
-    obj14.text = intl8.string(require("module_4381")["3g7BVY"]);
-    obj14.icon = closure_5(tmp2(tmp3[10]).PlusSmallIcon, { size: "xs" });
-    if (!disabled) {
-      disabled = !placement.canAddAppChannel;
-    }
-    obj14.disabled = disabled;
-    obj14.onPress = placement.addAppChannel;
-    const items4 = [closure_5(tmp2(tmp3[9]).Button, obj14), ];
-    let str = "text-muted";
-    if (tmp4) {
-      str = "text-feedback-warning";
-    }
-    const obj15 = { variant: "body-xs/normal", color: str, style: tmp.addHint, children: null };
-    if (tmp4) {
-      let appChannelsLimitCaption = placement.appChannelsLimitCaption;
-      if (appChannelsLimitCaption == null) {
-        const intl9 = tmp2(tmp3[7]).intl;
-        const obj16 = { used: draft.appChannels.length, limit: tmp2(tmp3[5]).CONJURE_MAX_VIEW_APP_CHANNELS };
-        appChannelsLimitCaption = intl9.formatToPlainString(require("module_4381").ksmlIO, obj16);
-      }
-      let appChannelLimitHint = appChannelsLimitCaption;
+    items1[1] = tmp8Result;
+    if (appChannelsLimitCaption.personal) {
+      items1[2] = null;
+      items1[3] = found1.map((row) => closure_1_5(StatusRow, { row }, row.view));
+      obj.children = items1;
+      let tmp6Result = closure_6(View, obj);
     } else {
-      appChannelLimitHint = placement.appChannelLimitHint;
+      const obj6 = { style: tmp.appChannels, children: null };
+      const obj7 = { variant: "body-sm/medium", color: "text-default", accessibilityRole: "header", children: null };
+      const intl3 = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[7]).intl;
+      obj7.children = intl3.string(ksmlIO(CONJURE_MAX_VIEW_APP_CHANNELS[8])["8NKFKk"]);
+      const items2 = [closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[6]).Text, obj7), , , , , ];
+      let tmp8Result3 = null;
+      if (0 === draft.appChannels.length) {
+        const obj8 = { variant: "body-xs/normal", color: "text-muted", children: null };
+        const intl4 = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[7]).intl;
+        obj8.children = intl4.string(ksmlIO(CONJURE_MAX_VIEW_APP_CHANNELS[8])["62VVHK"]);
+        tmp8Result3 = closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[6]).Text, obj8);
+      }
+      items2[1] = tmp8Result3;
+      const appChannels = draft.appChannels;
+      items2[2] = appChannels.map((row) => hasOwnProperty(AppChannel, { row, placement: appChannelsLimitCaption, placedChannelsPrivate, disabled }, row.key));
+      items2[3] = found.map((row) => closure_1_5(StatusRow, { row }, row.view));
+      let tmp8Result4 = null;
+      if (appChannelsLimitCaption.hasExistingAppChannel) {
+        const obj9 = { variant: "body-xs/normal", color: "text-muted", children: null };
+        const intl5 = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[7]).intl;
+        obj9.children = intl5.string(ksmlIO(CONJURE_MAX_VIEW_APP_CHANNELS[8]).AMgl7V);
+        tmp8Result4 = closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[6]).Text, obj9);
+      }
+      items2[4] = tmp8Result4;
+      let obj10 = { style: tmp.addRow, children: null };
+      const obj11 = { variant: "secondary", size: "sm", text: null, icon: null, disabled: null, onPress: null };
+      const intl6 = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[7]).intl;
+      obj11.text = intl6.string(ksmlIO(CONJURE_MAX_VIEW_APP_CHANNELS[8])["3g7BVY"]);
+      obj11.icon = closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[10]).PlusSmallIcon, { size: "xs" });
+      if (!disabled) {
+        disabled = !appChannelsLimitCaption.canAddAppChannel;
+      }
+      obj11.disabled = disabled;
+      obj11.onPress = appChannelsLimitCaption.addAppChannel;
+      const items3 = [closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[9]).Button, obj11), ];
+      let str = "text-muted";
+      if (tmp3) {
+        str = "text-feedback-warning";
+      }
+      let obj12 = { variant: "body-xs/normal", color: str, style: tmp.addHint, children: null };
+      if (tmp3) {
+        appChannelsLimitCaption = appChannelsLimitCaption.appChannelsLimitCaption;
+        if (appChannelsLimitCaption == null) {
+          const intl7 = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[7]).intl;
+          ksmlIO = ksmlIO(CONJURE_MAX_VIEW_APP_CHANNELS[8]).ksmlIO;
+          const obj13 = { used: null, limit: null };
+          draft = draft.appChannels.length;
+          obj13.used = draft;
+          CONJURE_MAX_VIEW_APP_CHANNELS = tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[5]).CONJURE_MAX_VIEW_APP_CHANNELS;
+          obj13.limit = CONJURE_MAX_VIEW_APP_CHANNELS;
+          appChannelsLimitCaption = intl7.formatToPlainString(ksmlIO, obj13);
+        }
+        let appChannelLimitHint = appChannelsLimitCaption;
+      } else {
+        appChannelLimitHint = appChannelsLimitCaption.appChannelLimitHint;
+      }
+      obj12.children = appChannelLimitHint;
+      obj12 = closure_5(tmp2(CONJURE_MAX_VIEW_APP_CHANNELS[6]).Text, obj12);
+      items3[1] = obj12;
+      obj10.children = items3;
+      obj10 = closure_6(View, obj10);
+      items2[5] = obj10;
+      obj6.children = items2;
+      closure_6(View, obj6);
     }
-    const obj17 = { children: null };
-    obj15.children = appChannelLimitHint;
-    items4[1] = closure_5(tmp2(tmp3[6]).Text, obj15);
-    obj13.children = items4;
-    items3[5] = closure_6(View, obj13);
-    obj9.children = items3;
-    items2[1] = closure_6(View, obj9);
-    obj17.children = items2;
-    tmp8Result4 = closure_6(closure_7, obj17);
+  } else {
+    tmp6Result = null;
   }
-  items1[3] = tmp8Result4;
-  items1[4] = found1.map((row) => closure_1_5(StatusRow, { row }, row.view));
-  obj.children = items1;
-  return closure_6(View, obj);
+  return tmp6Result;
 };

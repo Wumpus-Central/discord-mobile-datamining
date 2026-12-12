@@ -1,19 +1,19 @@
-// === Module 19295: ConjurePublishNoticeLine ===
+// === Module 19342: ConjurePublishNoticeLine ===
 
-// Module 19295 (ConjurePublishNoticeLine)
+// Module 19342 (ConjurePublishNoticeLine)
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import transitionToGuild from "transitionToGuild" /* 9007 */;
-import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19287 */;
-import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19296 */;
-import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19297 */;
-import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19298 */;
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 19299 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 10878 */;
+import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19148 */;
+import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19334 */;
+import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19343 */;
+import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19344 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
-const useConjurePatchNotesLinkDefault = useConjurePatchNotesLink;
 const ConjurePublishNotesSheetDefault = ConjurePublishNotesSheet;
+const useConjurePatchNotesLinkDefault = useConjurePatchNotesLink;
 
 const _modDef4381 = items(4381);
 require = fn;
@@ -105,7 +105,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [intl.format(require("conjurePublishCard").publishNoticeMessage(notice, name, tmp4.automod), obj2), ];
   if (null != tmp4.guildId) {
     const obj3 = { guildId: tmp4.guildId, update: notice.update };
-    let tmp9 = closure_3(tmp6(19297).ConjureAutomodSettingsLink, obj3);
+    let tmp9 = closure_3(tmp6(19344).ConjureAutomodSettingsLink, obj3);
   } else {
     tmp9 = null;
     if (!tmp4.automod) {

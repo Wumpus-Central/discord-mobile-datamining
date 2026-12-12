@@ -1,19 +1,19 @@
-// === Module 20241: DisguiseSpotIllustration ===
+// === Module 20288: DisguiseSpotIllustration ===
 
-// Module 20241 (DisguiseSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6956 */;
-import _modDef20242 from "module_20242" /* 20242 */;
-import _modDef20243 from "module_20243" /* 20243 */;
-import _modDef20244 from "module_20244" /* 20244 */;
+// Module 20288 (DisguiseSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6957 */;
+import _modDef20289 from "module_20289" /* 20289 */;
+import _modDef20290 from "module_20290" /* 20290 */;
+import _modDef20291 from "module_20291" /* 20291 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef20242 }, 3: null };
-let obj2 = { uri: _modDef20242 };
-obj[2] = { uri: _modDef20243 };
-const obj3 = { uri: _modDef20243 };
-obj[3] = { uri: _modDef20244 };
+let obj = { 1: null, 2: { uri: _modDef20289 }, 3: null };
+let obj2 = { uri: _modDef20289 };
+obj[2] = { uri: _modDef20290 };
+const obj3 = { uri: _modDef20290 };
+obj[3] = { uri: _modDef20291 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisguiseSpotIllustration.native.tsx");
 

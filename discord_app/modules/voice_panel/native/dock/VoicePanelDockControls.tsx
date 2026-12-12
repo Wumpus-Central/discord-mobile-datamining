@@ -1,25 +1,25 @@
-// === Module 18825: VoicePanelDockControls ===
+// === Module 18865: VoicePanelDockControls ===
 
-// Module 18825 (VoicePanelDockControls)
+// Module 18865 (VoicePanelDockControls)
 import native from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import IconButton from "IconButton" /* 8100 */;
-import _modDef9113 from "module_9113" /* 9113 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13434 */;
-import _modDef13537 from "module_13537" /* 13537 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18775 */;
-import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18811 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 18823 */;
-import SoundboardNewIcon from "SoundboardNewIcon" /* 18826 */;
-import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18829 */;
-import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18832 */;
+import IconButton from "IconButton" /* 8105 */;
+import _modDef9118 from "module_9118" /* 9118 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13450 */;
+import _modDef13553 from "module_13553" /* 13553 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18815 */;
+import SoundboardNewSoundsBadgeMobileExperiment from "SoundboardNewSoundsBadgeMobileExperiment" /* 18851 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 18863 */;
+import SoundboardNewIcon from "SoundboardNewIcon" /* 18866 */;
+import VoicePanelDockPTTButtonDefault from "VoicePanelDockPTTButton" /* 18869 */;
+import VoicePanelDockButtonRimDefault from "VoicePanelDockButtonRim" /* 18872 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import VoicePanelStore from "VoicePanelStore" /* 8000 */;
+import VoicePanelStore from "VoicePanelStore" /* 8005 */;
 
 const nativeDefault = native;
 const useSoundboardConfigDefault = useSoundboardConfig;
@@ -81,9 +81,9 @@ function DockHangUpButton(channelId) {
   const obj = { accessibilityLabel: null, variant: "critical-primary", size: "sm", icon: null, onPress: null };
   const intl = channelId(1113).intl;
   obj.accessibilityLabel = intl.string(channelId(1113).t["6vrfgt"]);
-  obj.icon = _modDef9113;
+  obj.icon = _modDef9118;
   obj.onPress = callback;
-  return closure_9(channelId(8100).IconButton, obj);
+  return closure_9(channelId(8105).IconButton, obj);
 }
 function DockSoundboardButton(disabled) {
   disabled = disabled.disabled;
@@ -104,7 +104,7 @@ function DockSoundboardButton(disabled) {
     const obj4 = { size: "sm", color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT };
     let tmp5Result = React6(SoundboardNewIcon.SoundboardNewIcon, obj4);
   } else {
-    tmp5Result = _modDef13537;
+    tmp5Result = _modDef13553;
   }
   obj3.icon = tmp5Result;
   obj3.onPress = onPress;
@@ -117,8 +117,8 @@ const View = fn(17).View;
 const InputModes = fn(1071).InputModes;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
-let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11695).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS }, soundboardButton: { justifyContent: "center", alignItems: "center" } };
+const createStyles = fn(5244);
+let obj = { actions: { flexDirection: "row", alignItems: "center", gap: fn(11708).DOCK_GAP }, buttonShadow: { borderRadius: nativeDefault.modules.button.BORDER_RADIUS }, soundboardButton: { justifyContent: "center", alignItems: "center" } };
 let closure_11 = createStyles.createStyles(obj);
 let obj3 = { borderRadius: nativeDefault.modules.button.BORDER_RADIUS };
 const size = fn(2);

@@ -1,6 +1,6 @@
-// === Module 15752: openShopThisLookActionSheet ===
+// === Module 15779: openShopThisLookActionSheet ===
 
-// Module 15752 (openShopThisLookActionSheet)
+// Module 15779 (openShopThisLookActionSheet)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
@@ -10,5 +10,5 @@ const result = size.fileFinishedImporting("modules/collectibles/shop_this_look/n
 
 export const SHOP_THIS_LOOK_ACTION_SHEET_KEY = "Shop This Look";
 export function openShopThisLookActionSheet(arg0) {
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15753, dependencyMap.paths), c3, arg0, "stack");
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(15780, dependencyMap.paths), c3, arg0, "stack");
 }

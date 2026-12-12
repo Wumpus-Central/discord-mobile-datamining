@@ -1,11 +1,11 @@
-// === Module 17918: PhoenixSettingsScreen ===
+// === Module 17956: PhoenixSettingsScreen ===
 
-// Module 17918 (PhoenixSettingsScreen)
+// Module 17956 (PhoenixSettingsScreen)
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
-import switchToPhoenix from "switchToPhoenix" /* 17919 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
+import switchToPhoenix from "switchToPhoenix" /* 17957 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -27,7 +27,7 @@ const AnalyticsSections = fn(1071).AnalyticsSections;
 const PremiumTypes = fn(1391).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1 }, content: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24 }, heading: { maxWidth: 281 } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -42,8 +42,8 @@ export default function PhoenixSettingsScreen() {
     items = [closure_0.content, { paddingBottom: bottom + nativeDefault.space.PX_16 }];
     return items;
   }, items);
-  const requiresNitro = bottom(17912).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
-  let obj2 = bottom(17912);
+  const requiresNitro = bottom(17950).useConfig({ location: "PhoenixSettingsScreen" }, { autoTrackExposure: false }).requiresNitro;
+  let obj2 = bottom(17950);
   const items1 = [UserStore];
   const stateFromStores = require("initialize").useStateFromStores(items1, () => closure_0(dependencyMap[22]).isPremium(currentUser.getCurrentUser(), TIER_2.TIER_2));
   let obj3 = require("initialize");
@@ -63,7 +63,7 @@ export default function PhoenixSettingsScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ export default function PhoenixSettingsScreen() {
           c4 = 0;
           v2(false);
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp22) {
         closure_3 = tmp22;
@@ -153,7 +153,7 @@ export default function PhoenixSettingsScreen() {
     } else {
       obj8 = { variant: "primary", icon: null, text: null, loading: null, onPress: null };
       const obj9 = { size: "sm", color: tmp2(575).colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-      obj8.icon = closure_10(tmp5(14641).FireIcon, obj9);
+      obj8.icon = closure_10(tmp5(14658).FireIcon, obj9);
       const intl5 = tmp5(1113).intl;
       obj8.text = intl5.string(tmp2(4861).vVxb4Y);
       obj8.loading = tmp10;
@@ -165,7 +165,7 @@ export default function PhoenixSettingsScreen() {
     obj6.title = string(tmp2Result.y9iUhJ);
     const intl2 = tmp5(1113).intl;
     obj6.body = intl2.string(tmp2(4861)["4AA4MK"]);
-    const obj10 = { variant: "expressive", icon: tmp2(8612), text: null, onPress: null };
+    const obj10 = { variant: "expressive", icon: tmp2(8617), text: null, onPress: null };
     const intl3 = tmp5(1113).intl;
     obj10.text = intl3.string(tmp2(4861).SdwcaZ);
     obj10.onPress = openNitroUpgrade;

@@ -1,9 +1,9 @@
-// === Module 19241: ConjureStatusLabels ===
+// === Module 19288: ConjureStatusLabels ===
 
-// Module 19241 (ConjureStatusLabels)
+// Module 19288 (ConjureStatusLabels)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7861 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7866 */;
 
 require = fn;
 function thinkingLabel(saving) {
@@ -39,6 +39,10 @@ function thinkingLabel(saving) {
   if (flag7 === undefined) {
     flag7 = false;
   }
+  let flag8 = saving.publishAdds;
+  if (flag8 === undefined) {
+    flag8 = false;
+  }
   let tmp = null != activity;
   if (tmp) {
     tmp = "end" !== activity.phase;
@@ -46,9 +50,7 @@ function thinkingLabel(saving) {
   if (flag5) {
     let xnCAaP = _modDef4381["1jqaAc"];
   } else if (flag6) {
-    xnCAaP = _modDef4381.xCdlEF;
   } else if (flag7) {
-    xnCAaP = _modDef4381.Rhx0rn;
   } else if (flag2) {
     xnCAaP = _modDef4381.M4KI5F;
   } else if (flag3) {
@@ -79,13 +81,29 @@ export function isPublishLineSwitch(line, text) {
   let tmp4 = line === intl.string(_modDef4381.xCdlEF);
   if (!tmp4) {
     const intl2 = util.intl;
-    tmp4 = line === intl2.string(_modDef4381.Rhx0rn);
+    tmp4 = line === intl2.string(_modDef4381["igiq+L"]);
   }
-  const intl3 = util.intl;
-  let tmp5 = text === intl3.string(_modDef4381.xCdlEF);
-  if (!tmp5) {
+  if (!tmp4) {
+    const intl3 = util.intl;
+    tmp4 = line === intl3.string(_modDef4381.Rhx0rn);
+  }
+  if (!tmp4) {
     const intl4 = util.intl;
-    tmp5 = text === intl4.string(_modDef4381.Rhx0rn);
+    tmp4 = line === intl4.string(_modDef4381.ygxMYI);
+  }
+  const intl5 = util.intl;
+  let tmp5 = text === intl5.string(_modDef4381.xCdlEF);
+  if (!tmp5) {
+    const intl6 = util.intl;
+    tmp5 = text === intl6.string(_modDef4381["igiq+L"]);
+  }
+  if (!tmp5) {
+    const intl7 = util.intl;
+    tmp5 = text === intl7.string(_modDef4381.Rhx0rn);
+  }
+  if (!tmp5) {
+    const intl8 = util.intl;
+    tmp5 = text === intl8.string(_modDef4381.ygxMYI);
   }
   return tmp4 !== tmp5;
 }
@@ -121,8 +139,8 @@ export function runesUsedLabels(projectUsage) {
   const runesFromUsdResult = ConjureUsageTypes.runesFromUsd(projectUsage.cost_usd);
   const obj2 = { text: null, aria: null };
   const intl = util.intl;
-  obj2.text = intl.formatToPlainString(_modDef4381.gMuw5d, { runes: runesFromUsdResult.toLocaleString() });
+  obj2.text = intl.formatToPlainString(_modDef4381.gMuw5d, { mana: runesFromUsdResult.toLocaleString() });
   const intl2 = util.intl;
-  obj2.aria = intl2.formatToPlainString(_modDef4381.Z4LvGa, { runes: runesFromUsdResult, turns: projectUsage.turns });
+  obj2.aria = intl2.formatToPlainString(_modDef4381.Z4LvGa, { mana: runesFromUsdResult, turns: projectUsage.turns });
   return obj2;
 }

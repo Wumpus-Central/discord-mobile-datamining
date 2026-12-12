@@ -1,6 +1,6 @@
-// === Module 18226: PromotionalEmailCheckBox ===
+// === Module 18264: PromotionalEmailCheckBox ===
 
-// Module 18226 (PromotionalEmailCheckBox)
+// Module 18264 (PromotionalEmailCheckBox)
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -12,7 +12,7 @@ const PromoEmailConsentStore = fn(5911);
 ({ usePromoEmailConsentStore: closure_4, setPromoEmailConsentChecked: hasOwnProperty } = PromoEmailConsentStore);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ checkboxRow: { flexDirection: "row", alignItems: "flex-start", gap: 8 }, checkboxLabel: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/auth/native/components/PromotionalEmailCheckBox.tsx");
@@ -40,7 +40,7 @@ export default function PromotionalEmailCheckBox(style) {
       children: null
     };
     const obj5 = { checked: tmp3 };
-    items = [closure_6(tmp4(6875).FormCheckbox, obj5), ];
+    items = [closure_6(tmp4(6876).FormCheckbox, obj5), ];
     const obj6 = { variant: "body-xs/medium", color: "text-muted", style: tmp.checkboxLabel, children: promoEmailOptInLabel };
     items[1] = closure_6(tmp4(5762).Text, obj6);
     obj4.children = items;

@@ -1,16 +1,16 @@
-// === Module 10352: PremiumAccountCredit ===
+// === Module 10359: PremiumAccountCredit ===
 
-// Module 10352 (PremiumAccountCredit)
+// Module 10359 (PremiumAccountCredit)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import _modDef3795 from "module_3795" /* 3795 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GameIcon from "GameIcon" /* 7676 */;
-import BoostGemIcon from "BoostGemIcon" /* 10137 */;
+import GameIcon from "GameIcon" /* 7677 */;
+import BoostGemIcon from "BoostGemIcon" /* 10144 */;
 import noop from "module_19" /* 19 */;
-import EntitlementStore from "EntitlementStore" /* 8394 */;
+import EntitlementStore from "EntitlementStore" /* 8399 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 const GameIconDefault = GameIcon;
@@ -106,9 +106,9 @@ const View = fn(17).View;
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { title: { marginBottom: 12 }, creditList: { borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, creditItem: { flexDirection: "row", alignItems: "center", padding: 16 }, boostIcon: null, textContainer: null, headerText: null, subText: null, timeText: null, divider: null, creditDescription: null };
-let size = { width: fn(7676).GameIconImageSize[fn(undefined, 7676).GameIconSizes.SMALL], height: fn(7676).GameIconImageSize[fn(undefined, 7676).GameIconSizes.SMALL], alignItems: "center", justifyContent: "center" };
+let size = { width: fn(7677).GameIconImageSize[fn(undefined, 7677).GameIconSizes.SMALL], height: fn(7677).GameIconImageSize[fn(undefined, 7677).GameIconSizes.SMALL], alignItems: "center", justifyContent: "center" };
 obj2.boostIcon = size;
 obj2.textContainer = { marginLeft: 16, marginRight: 16, flexDirection: "column", flex: 1 };
 obj2.headerText = { lineHeight: 20 };

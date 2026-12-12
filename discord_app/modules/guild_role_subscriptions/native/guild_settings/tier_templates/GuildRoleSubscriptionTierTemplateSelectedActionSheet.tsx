@@ -1,15 +1,15 @@
-// === Module 20928: GuildRoleSubscriptionTierTemplateSelectedActionSheet ===
+// === Module 20973: GuildRoleSubscriptionTierTemplateSelectedActionSheet ===
 
-// Module 20928 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
+// Module 20973 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
 import nativeDefault from "native" /* 575 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const ContentDismissActionType = fn(5088).ContentDismissActionType;
+const ContentDismissActionType = fn(5090).ContentDismissActionType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_24, paddingTop: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -45,5 +45,5 @@ export default function GuildRoleSubscriptionTierTemplateSelectedActionSheet(mar
   items1[1] = closure_5(markAsDismissed(5776).Button, obj6);
   obj2.children = items1;
   obj.children = closure_6(View, obj2);
-  return closure_5(markAsDismissed(7652).BottomSheet, obj);
+  return closure_5(markAsDismissed(7653).BottomSheet, obj);
 };

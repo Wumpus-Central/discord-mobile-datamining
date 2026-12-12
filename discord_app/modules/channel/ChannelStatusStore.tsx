@@ -1,6 +1,6 @@
-// === Module 9791: ChannelStatusStore ===
+// === Module 9797: ChannelStatusStore ===
 
-// Module 9791 (ChannelStatusStore)
+// Module 9797 (ChannelStatusStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;

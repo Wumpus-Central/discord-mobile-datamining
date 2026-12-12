@@ -1,19 +1,19 @@
-// === Module 18817: useSoundboardSoundLock ===
+// === Module 18857: useSoundboardSoundLock ===
 
-// Module 18817 (useSoundboardSoundLock)
+// Module 18857 (useSoundboardSoundLock)
 import util from "util" /* 1113 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10024 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10027 */;
-import BoostGemIcon from "BoostGemIcon" /* 10137 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10031 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10034 */;
+import BoostGemIcon from "BoostGemIcon" /* 10144 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const DEFAULT_SOUND_GUILD_ID = fn(6744).DEFAULT_SOUND_GUILD_ID;
+const DEFAULT_SOUND_GUILD_ID = fn(6745).DEFAULT_SOUND_GUILD_ID;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/soundboard/native/utils/useSoundboardSoundLock.tsx");
 

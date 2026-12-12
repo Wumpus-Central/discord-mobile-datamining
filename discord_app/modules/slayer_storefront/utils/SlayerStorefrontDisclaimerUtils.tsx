@@ -1,15 +1,15 @@
-// === Module 10563: SlayerStorefrontDisclaimerUtils ===
+// === Module 10571: SlayerStorefrontDisclaimerUtils ===
 
-// Module 10563 (SlayerStorefrontDisclaimerUtils)
+// Module 10571 (SlayerStorefrontDisclaimerUtils)
 import util from "util" /* 1113 */;
 import _modDef4251 from "module_4251" /* 4251 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7752 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7753 */;
 
 require = fn;
 const MarketingURLs = fn(1071).MarketingURLs;
-let closure_6 = { [fn(10564).StorefrontPlatform.DESKTOP]: "PC", [fn(10564).StorefrontPlatform.XBOX]: "Xbox", [fn(10564).StorefrontPlatform.PLAYSTATION]: "PlayStation", [fn(10564).StorefrontPlatform.SWITCH]: "Switch", [fn(10564).StorefrontPlatform.APPLE_ARCADE]: "Apple Arcade", [fn(10564).StorefrontPlatform.NETFLIX]: "Netflix", [fn(10564).StorefrontPlatform.AMAZON_KIDS_PLUS]: "Amazon Kids+" };
-let items = [fn(10564).StorefrontPlatform.PLAYSTATION];
+let closure_6 = { [fn(10572).StorefrontPlatform.DESKTOP]: "PC", [fn(10572).StorefrontPlatform.XBOX]: "Xbox", [fn(10572).StorefrontPlatform.PLAYSTATION]: "PlayStation", [fn(10572).StorefrontPlatform.SWITCH]: "Switch", [fn(10572).StorefrontPlatform.APPLE_ARCADE]: "Apple Arcade", [fn(10572).StorefrontPlatform.NETFLIX]: "Netflix", [fn(10572).StorefrontPlatform.AMAZON_KIDS_PLUS]: "Amazon Kids+" };
+let items = [fn(10572).StorefrontPlatform.PLAYSTATION];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/slayer_storefront/utils/SlayerStorefrontDisclaimerUtils.tsx");
 

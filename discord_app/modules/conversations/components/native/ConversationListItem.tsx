@@ -1,14 +1,14 @@
-// === Module 11990: ConversationListItem ===
+// === Module 12006: ConversationListItem ===
 
-// Module 11990 (ConversationListItem)
+// Module 12006 (ConversationListItem)
 import nativeDefault from "native" /* 575 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 11973 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11977 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11982 */;
-import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 11992 */;
-import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 11993 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 11989 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11993 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11998 */;
+import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 12008 */;
+import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 12009 */;
 import noop from "module_19" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8434 */;
+import ConversationStore from "ConversationStore" /* 8439 */;
 
 require = fn;
 function ConversationListItemBase(conversation) {
@@ -92,7 +92,7 @@ const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 const colors = ["black", "black"];
 const colors2 = ["black", "transparent"];
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { card: { marginBottom: nativeDefault.space.PX_12, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, height: 232, overflow: "hidden", paddingBottom: 0 }, title: { flexShrink: 1, minWidth: 0 }, timestamp: { flexShrink: 0 }, headerContainer: null, previewsMask: null, previews: null, maskColumn: null, maskOpaque: null, maskFade: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_12, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, height: 232, overflow: "hidden", paddingBottom: 0 };
 obj.headerContainer = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_8 };

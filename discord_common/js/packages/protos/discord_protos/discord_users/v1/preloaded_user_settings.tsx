@@ -2064,7 +2064,7 @@ class VoiceAndVideoSettings$Type extends MessageType13 {
 }
 const prototype13 = VoiceAndVideoSettings$Type.prototype;
 prototype13["create"] = function create(partialSettings) {
-  const obj = { videoBackgroundFilterDesktop: { oneofKind: "fileFinishedImporting" } };
+  const obj = { videoBackgroundFilterDesktop: { oneofKind: "fill" } };
   const _Object = Object;
   _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, { enumerable: false, value: this });
   if (undefined !== partialSettings) {
@@ -3415,7 +3415,7 @@ class NotificationSettings$Type extends MessageType19 {
             return require("wrappers").BoolValue;
           }
     };
-    items = [, , , , , , , , , , , , , , , , , , , , , , , , , , ];
+    items = [, , , , , , , , , , , , , , , , , , , , , , , , , , , ];
     items[0] = obj;
     items[1] = {
       no: 2,
@@ -3598,17 +3598,25 @@ class NotificationSettings$Type extends MessageType19 {
             return require("wrappers").BoolValue;
           }
     };
-    obj1 = { no: 26, name: "notify_server_members_on_go_live", kind: "message", T: null };
+    items[25] = {
+      no: 26,
+      name: "notify_server_members_on_go_live",
+      kind: "message",
+      T() {
+            return require("wrappers").BoolValue;
+          }
+    };
+    obj1 = { no: 27, name: "notify_friends_on_custom_status_update", kind: "message", T: null };
     class T {
       constructor() {
         return closure_1_0(closure_1_1[4]).BoolValue;
       }
     }
     obj1.T = T;
-    items[25] = obj1;
-    items[26] = {
-      no: 27,
-      name: "notify_friends_on_custom_status_update",
+    items[26] = obj1;
+    items[27] = {
+      no: 28,
+      name: "contextual_mention_badge_colors",
       kind: "message",
       T() {
             return require("wrappers").BoolValue;
@@ -3793,6 +3801,12 @@ prototype19["internalBinaryWrite"] = function internalBinaryWrite(showInAppNotif
     const tagResult26 = tag.tag(27, _mod1198.WireType.LengthDelimited);
     const joined21 = BoolValue22.internalBinaryWrite(showInAppNotifications.notifyFriendsOnCustomStatusUpdate, tag.tag(27, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
     const internalBinaryWriteResult21 = BoolValue22.internalBinaryWrite(showInAppNotifications.notifyFriendsOnCustomStatusUpdate, tag.tag(27, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
+  }
+  if (showInAppNotifications.contextualMentionBadgeColors) {
+    const BoolValue23 = wrappers.BoolValue;
+    const tagResult27 = tag.tag(28, _mod1198.WireType.LengthDelimited);
+    const joined22 = BoolValue23.internalBinaryWrite(showInAppNotifications.contextualMentionBadgeColors, tag.tag(28, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields).join();
+    const internalBinaryWriteResult22 = BoolValue23.internalBinaryWrite(showInAppNotifications.contextualMentionBadgeColors, tag.tag(28, _mod1198.WireType.LengthDelimited).fork(), writeUnknownFields);
   }
   let onWrite = writeUnknownFields.writeUnknownFields;
   if (false !== onWrite) {

@@ -1,11 +1,11 @@
-// === Module 12155: InvitableGameOrganizationStore ===
+// === Module 12171: InvitableGameOrganizationStore ===
 
-// Module 12155 (InvitableGameOrganizationStore)
+// Module 12171 (InvitableGameOrganizationStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 11568 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 11569 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 11583 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 11584 */;
 import size from "module_2" /* 2 */;
 
 function fromServerInvitableGameOrganization(game_organization) {

@@ -1,9 +1,9 @@
-// === Module 9945: useIsViewingActivity ===
+// === Module 9952: useIsViewingActivity ===
 
-// Module 9945 (useIsViewingActivity)
-import ChannelCallModalDefault from "ChannelCallModal" /* 9924 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 9927 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+// Module 9952 (useIsViewingActivity)
+import ChannelCallModalDefault from "ChannelCallModal" /* 9931 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 9934 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 
 const require = fn;
 const size = fn(2);
@@ -12,8 +12,8 @@ const result = size.fileFinishedImporting("modules/activities/native/useIsViewin
 export function useIsViewingActivity(channelId) {
   channelId = channelId.channelId;
   let tmp = useIsActivityFocusedDefault(channelId);
-  const isModalOpen = channelId(5417).useIsModalOpen(ChannelCallModalDefault);
-  const obj = channelId(5417);
+  const isModalOpen = channelId(5415).useIsModalOpen(ChannelCallModalDefault);
+  const obj = channelId(5415);
   items = [ChannelRTCStore];
   const items1 = [channelId];
   const stateFromStores = channelId(504).useStateFromStores(items, () => ChannelRTCStore.getChatOpen(channelId), items1);

@@ -1,6 +1,6 @@
-// === Module 9959: useIsScreenLandscape ===
+// === Module 9966: useIsScreenLandscape ===
 
-// Module 9959 (useIsScreenLandscape)
+// Module 9966 (useIsScreenLandscape)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import noop from "module_19" /* 19 */;
 import DimensionsStore from "DimensionsStore" /* 1501 */;

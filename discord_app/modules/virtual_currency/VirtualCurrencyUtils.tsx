@@ -1,13 +1,13 @@
-// === Module 9836: VirtualCurrencyUtils ===
+// === Module 9843: VirtualCurrencyUtils ===
 
-// Module 9836 (VirtualCurrencyUtils)
+// Module 9843 (VirtualCurrencyUtils)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
-import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7753 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
+import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7754 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.COLLECTIBLES_APPLICATION_ID;

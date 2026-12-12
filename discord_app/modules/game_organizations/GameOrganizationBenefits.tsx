@@ -1,6 +1,6 @@
-// === Module 12363: GameOrganizationBenefits ===
+// === Module 12378: GameOrganizationBenefits ===
 
-// Module 12363 (GameOrganizationBenefits)
+// Module 12378 (GameOrganizationBenefits)
 import _modDef2687 from "module_2687" /* 2687 */;
 import size from "module_2" /* 2 */;
 

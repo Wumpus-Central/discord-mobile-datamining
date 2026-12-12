@@ -1,16 +1,16 @@
-// === Module 19174: conjureAdminUnpublish ===
+// === Module 19221: conjureAdminUnpublish ===
 
-// Module 19174 (conjureAdminUnpublish)
-import conjureAppInServer from "conjureAppInServer" /* 7846 */;
+// Module 19221 (conjureAdminUnpublish)
+import conjureAppInServer from "conjureAppInServer" /* 7851 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 
@@ -71,7 +71,7 @@ let closure_13 = async function _loadConjureAdminUnpublishLookup(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -102,7 +102,7 @@ let closure_13 = async function _loadConjureAdminUnpublishLookup(arg0) {
         return obj;
       }
       c1 = 3;
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     } catch (tmp10) {
       c1 = tmp;
       throw tmp10;
@@ -132,7 +132,7 @@ let closure_15 = async function _loadBotServers(arg0) {
   }
   return value;
 };
-const isProjectOwner = fn(5425).isProjectOwner;
+const isProjectOwner = fn(5423).isProjectOwner;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/projects/conjureAdminUnpublish.tsx");
 

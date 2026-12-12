@@ -1,6 +1,6 @@
-// === Module 13757: CreationIntent ===
+// === Module 13773: CreationIntent ===
 
-// Module 13757 (CreationIntent)
+// Module 13773 (CreationIntent)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -8,25 +8,25 @@ import useNavigation from "useNavigation" /* 1506 */;
 import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5755 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13700 */;
-import ChairIllocon from "ChairIllocon" /* 13758 */;
-import WorldIllocon from "WorldIllocon" /* 13762 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13716 */;
+import ChairIllocon from "ChairIllocon" /* 13774 */;
+import WorldIllocon from "WorldIllocon" /* 13778 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const CreateGuildConstants = fn(7351);
+const CreateGuildConstants = fn(7352);
 ({ CreateGuildModalStates: closure_6, GuildTemplateTriggers: metroImportDefault, NUXGuildTemplatesAnalytics: closure_8 } = CreateGuildConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, AnalyticsLocations: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5242);
-let obj2 = { contentContainer: { flex: 1, marginTop: fn(6942).NAV_BAR_HEIGHT }, scrollContainer: null, headerContainer: null, headerTitle: null, headerDescription: null, sections: null, skipDescription: null };
-let obj3 = { flex: 1, marginTop: fn(6942).NAV_BAR_HEIGHT };
+const createStyles = fn(5244);
+let obj2 = { contentContainer: { flex: 1, marginTop: fn(6943).NAV_BAR_HEIGHT }, scrollContainer: null, headerContainer: null, headerTitle: null, headerDescription: null, sections: null, skipDescription: null };
+let obj3 = { flex: 1, marginTop: fn(6943).NAV_BAR_HEIGHT };
 obj2.scrollContainer = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 obj2.headerContainer = { alignItems: "center", paddingVertical: 20, paddingHorizontal: 16 };
 obj2.headerTitle = { textAlign: "center", marginBottom: 8 };
@@ -112,7 +112,7 @@ export default function CreationIntent(arg0) {
   const items3 = [closure_12(ref, obj4), , ];
   let obj7 = { style: tmp.sections, children: null };
   const obj8 = { hasIcons: true, children: null };
-  const tmp13 = trigger(13292);
+  const tmp13 = trigger(13307);
   const obj9 = { Icon: null, message: null, onPress: null };
   if (closure_14) {
     obj9.Icon = ChairIllocon.ChairIllocon;
@@ -128,10 +128,10 @@ export default function CreationIntent(arg0) {
     obj10.onPress = function onPress() {
       onPress(true);
     };
-    items4[1] = closure_11(trigger(13292), obj10);
+    items4[1] = closure_11(trigger(13307), obj10);
     obj8.children = items4;
     let tmp15 = obj8;
-    const tmp12Result = trigger(13292);
+    const tmp12Result = trigger(13307);
   } else {
     obj9.Icon = WorldIllocon.WorldIllocon;
     const intl3 = util.intl;
@@ -146,10 +146,10 @@ export default function CreationIntent(arg0) {
     obj11.onPress = function onPress() {
       onPress(false);
     };
-    items5[1] = closure_11(trigger(13292), obj11);
+    items5[1] = closure_11(trigger(13307), obj11);
     obj8.children = items5;
     tmp15 = obj8;
-    const tmp12Result2 = trigger(13292);
+    const tmp12Result2 = trigger(13307);
   }
   obj7.children = closure_12(TableRowGroup.TableRowGroup, tmp15);
   items3[1] = closure_11(ref, obj7);

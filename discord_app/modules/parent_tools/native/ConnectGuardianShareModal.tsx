@@ -1,15 +1,15 @@
-// === Module 20453: ConnectGuardianShareModal ===
+// === Module 20500: ConnectGuardianShareModal ===
 
-// Module 20453 (ConnectGuardianShareModal)
+// Module 20500 (ConnectGuardianShareModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import Modal from "Modal" /* 12145 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 16924 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import Modal from "Modal" /* 12161 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 16953 */;
 import noop from "module_19" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 
 require = fn;
 function ConnectGuardianShareScreen() {
@@ -22,8 +22,8 @@ function ConnectGuardianShareScreen() {
     ModalActionCreatorsDefault.pop();
   }, []);
   let obj = getLinkCode(1113);
-  getLinkCode = getLinkCode(12592).useFamilyCenterActions({ onError: callback }).getLinkCode;
-  const obj2 = getLinkCode(12592);
+  getLinkCode = getLinkCode(12607).useFamilyCenterActions({ onError: callback }).getLinkCode;
+  const obj2 = getLinkCode(12607);
   items = [FamilyCenterStore];
   const stateFromStores = getLinkCode(563).useStateFromStores(items, () => FamilyCenterStore.getLinkCode());
   const obj3 = getLinkCode(563);
@@ -54,7 +54,7 @@ function ConnectGuardianShareScreen() {
   if (null != stateFromStores) {
     if (null != stateFromStores1) {
       const obj11 = { shareActions: "full", linkCode: stateFromStores, expiresAt: stateFromStores1, onRefresh: getLinkCode };
-      let tmp11Result = closure_6(tmp2(16925).ConnectGuardianCard, obj11);
+      let tmp11Result = closure_6(tmp2(16954).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: null };
     const obj13 = { children: null };
@@ -63,16 +63,16 @@ function ConnectGuardianShareScreen() {
     items3[1] = closure_7(getLinkCode(5761).Stack, obj9);
     obj5.children = items3;
     obj13.children = closure_7(getLinkCode(5761).Stack, obj5);
-    obj12.children = closure_6(getLinkCode(8044).ModalContent, obj13);
-    return closure_6(getLinkCode(8042).ModalScreen, obj12);
+    obj12.children = closure_6(getLinkCode(8049).ModalContent, obj13);
+    return closure_6(getLinkCode(8047).ModalScreen, obj12);
   }
-  tmp11Result = closure_6(View, { style: tmp.loading, children: closure_6(getLinkCode(6701).ActivityIndicator, {}) });
-  const obj14 = { style: tmp.loading, children: closure_6(getLinkCode(6701).ActivityIndicator, {}) };
+  tmp11Result = closure_6(View, { style: tmp.loading, children: closure_6(getLinkCode(6702).ActivityIndicator, {}) });
+  const obj14 = { style: tmp.loading, children: closure_6(getLinkCode(6702).ActivityIndicator, {}) };
 }
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { title: { textAlign: "center" }, body: { textAlign: "center" }, qrLabel: { textAlign: "center" }, cardSection: { alignItems: "center" }, loading: { alignItems: "center", justifyContent: "center", paddingVertical: nativeDefault.space.PX_24 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);

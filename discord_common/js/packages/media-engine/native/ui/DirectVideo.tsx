@@ -1,7 +1,7 @@
-// === Module 5479: DirectVideo ===
+// === Module 5477: DirectVideo ===
 
-// Module 5479 (DirectVideo)
-import DirectVideoStream from "DirectVideoStream" /* 5480 */;
+// Module 5477 (DirectVideo)
+import DirectVideoStream from "DirectVideoStream" /* 5478 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

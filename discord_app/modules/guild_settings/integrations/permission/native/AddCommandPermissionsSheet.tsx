@@ -1,13 +1,13 @@
-// === Module 20685: AddCommandPermissionsSheet ===
+// === Module 20730: AddCommandPermissionsSheet ===
 
-// Module 20685 (AddCommandPermissionsSheet)
+// Module 20730 (AddCommandPermissionsSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6855 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
-import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20680 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6856 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20725 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 function ChannelRow(arg0) {
@@ -70,7 +70,7 @@ function EntryRow(entry) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1 }, search: { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 }, list: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
 obj2.list = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -91,7 +91,7 @@ export default function AddCommandPermissionsSheet(guildId) {
   items = [c4];
   const items1 = [guildId];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
-  const tmp6 = stateFromStores(20686)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
+  const tmp6 = stateFromStores(20731)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
   ({ filteredResults, onSelect: c2, isSelected } = tmp6);
   ({ submit: c4, maximumPermissionsSelected } = tmp6);
   if (null == stateFromStores) {
@@ -114,11 +114,11 @@ export default function AddCommandPermissionsSheet(guildId) {
       ActionSheetActionCreatorsDefault.hideActionSheet();
     };
     obj2.trailing = maximumPermissionsSelected(tmp2(5776).Button, obj3);
-    obj4.header = maximumPermissionsSelected(tmp2(7651).BottomSheetTitleHeader, obj2);
+    obj4.header = maximumPermissionsSelected(tmp2(7652).BottomSheetTitleHeader, obj2);
     const obj5 = { style: tmp.container, children: null };
     const obj6 = { style: tmp.search, children: null };
     const obj7 = { size: "md", placeholder: searchPlaceholder, accessibilityLabel: searchPlaceholder, onChange: tmp7 };
-    const items2 = [maximumPermissionsSelected(tmp2(7420).SearchBar, obj7), ];
+    const items2 = [maximumPermissionsSelected(tmp2(7421).SearchBar, obj7), ];
     let tmp12Result = null;
     if (maximumPermissionsSelected) {
       const obj8 = { variant: "body-sm/medium", color: "text-muted", children: null };
@@ -140,7 +140,7 @@ export default function AddCommandPermissionsSheet(guildId) {
       renderItem: null
     };
     const items4 = [tmp.list, ];
-    const obj10 = { paddingBottom: tmp5(575).space.PX_16 + stateFromStores(7352)({ isKeyboardAwareOnAndroid: false }).insets.bottom };
+    const obj10 = { paddingBottom: tmp5(575).space.PX_16 + stateFromStores(7353)({ isKeyboardAwareOnAndroid: false }).insets.bottom };
     items4[1] = obj10;
     obj9.contentContainerStyle = items4;
     obj9.renderItem = function renderItem(item) {
@@ -160,10 +160,10 @@ export default function AddCommandPermissionsSheet(guildId) {
       };
       return maximumPermissionsSelected(EntryRow, obj);
     };
-    items3[1] = maximumPermissionsSelected(tmp2(7626).BottomSheetFlashList, obj9);
+    items3[1] = maximumPermissionsSelected(tmp2(7627).BottomSheetFlashList, obj9);
     obj5.children = items3;
     obj4.children = closure_6(isSelected, obj5);
-    return maximumPermissionsSelected(tmp2(7652).BottomSheet, obj4);
+    return maximumPermissionsSelected(tmp2(7653).BottomSheet, obj4);
   }
   let obj = guildId(504);
   tmp5 = stateFromStores;

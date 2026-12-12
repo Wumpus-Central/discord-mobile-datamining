@@ -1,6 +1,6 @@
-// === Module 20806: GuildSettingsAnalyticsCard ===
+// === Module 20851: GuildSettingsAnalyticsCard ===
 
-// Module 20806 (GuildSettingsAnalyticsCard)
+// Module 20851 (GuildSettingsAnalyticsCard)
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import noop from "module_19" /* 19 */;
@@ -10,7 +10,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { card: { gap: nativeDefault.space.PX_4 }, line: null };
 let obj3 = { gap: nativeDefault.space.PX_4 };
 obj2.line = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
@@ -64,7 +64,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
       const obj7 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_POSITIVE, accessible: true, accessibilityLabel: null };
       const intl2 = tmp4(1113).intl;
       obj7.accessibilityLabel = intl2.string(tmp4(1113).t["8mcccd"]);
-      tmp7Result3 = closure_6(tmp4(11813).ArrowLargeUpIcon, obj7);
+      tmp7Result3 = closure_6(tmp4(11826).ArrowLargeUpIcon, obj7);
     }
     const items3 = [tmp7Result3, , ];
     let tmp7Result4 = null;
@@ -72,7 +72,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
       const obj8 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_CRITICAL, accessible: true, accessibilityLabel: null };
       const intl3 = tmp4(1113).intl;
       obj8.accessibilityLabel = intl3.string(tmp4(1113).t.NLl6Q3);
-      tmp7Result4 = closure_6(tmp4(20807).ArrowLargeDownIcon, obj8);
+      tmp7Result4 = closure_6(tmp4(20852).ArrowLargeDownIcon, obj8);
     }
     items3[1] = tmp7Result4;
     const obj9 = { variant: "body-xs/normal", color: "text-subtle", children: subtext };
@@ -82,5 +82,5 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
   }
   items2[2] = tmp3Result;
   obj.children = items2;
-  return closure_7(metricKey(6858).Card, obj);
+  return closure_7(metricKey(6859).Card, obj);
 };

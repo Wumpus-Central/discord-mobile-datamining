@@ -1,6 +1,6 @@
-// === Module 8743: CollectionPromotionCountdownStyle ===
+// === Module 8748: CollectionPromotionCountdownStyle ===
 
-// Module 8743 (CollectionPromotionCountdownStyle)
+// Module 8748 (CollectionPromotionCountdownStyle)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectionPromotionCountdownStyle.tsx");

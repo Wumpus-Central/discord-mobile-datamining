@@ -1,14 +1,14 @@
-// === Module 12931: useTraitPickerSelection ===
+// === Module 12946: useTraitPickerSelection ===
 
-// Module 12931 (useTraitPickerSelection)
+// Module 12946 (useTraitPickerSelection)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6218 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
-import Tracking from "Tracking" /* 12620 */;
-import useTraitPickerOptions from "useTraitPickerOptions" /* 12932 */;
+import Tracking from "Tracking" /* 12635 */;
+import useTraitPickerOptions from "useTraitPickerOptions" /* 12947 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import CheckpointStore from "CheckpointStore" /* 12622 */;
+import CheckpointStore from "CheckpointStore" /* 12637 */;
 
 require = fn;
 const size = fn(2);

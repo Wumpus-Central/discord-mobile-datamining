@@ -1,6 +1,6 @@
-// === Module 13872: getFavoritesAddButtonLabel ===
+// === Module 13888: getFavoritesAddButtonLabel ===
 
-// Module 13872 (getFavoritesAddButtonLabel)
+// Module 13888 (getFavoritesAddButtonLabel)
 import util from "util" /* 1113 */;
 import _modDef3961 from "module_3961" /* 3961 */;
 import size from "module_2" /* 2 */;

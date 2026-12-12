@@ -1,27 +1,29 @@
-// === Module 9984: showUploadFileSizeError ===
+// === Module 9991: showUploadFileSizeError ===
 
-// Module 9984 (showUploadFileSizeError)
+// Module 9991 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+import _modDef3017 from "module_3017" /* 3017 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import UploadUtils from "UploadUtils" /* 6571 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6572 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6580 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 9985 */;
-import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 9986 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9987 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9988 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6581 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 9992 */;
+import buildFileSizeLimitEventProperties from "buildFileSizeLimitEventProperties" /* 9993 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9994 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9995 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 9996 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
-const FileUploadErrorTypes = fn(5247).FileUploadErrorTypes;
+const FileUploadErrorTypes = fn(5249).FileUploadErrorTypes;
 const PremiumConstants = fn(1391);
 ({ PremiumTypes: closure_8, PremiumUpsellTypes: closure_9 } = PremiumConstants);
 const constants = { NITRO_UPSELL: "Nitro Upsell", OVER_MAX_SIZE: "Over Max Size" };
@@ -54,9 +56,9 @@ export default function showUploadFileSizeError(arg0) {
       items1.push(postCompressionSize.preCompressionSize);
     });
   }
-  const tmp2Result9 = AppAnalyticsUtils;
+  const tmp2Result10 = AppAnalyticsUtils;
   const obj2 = { guildId, channelId: null, userIndividualFileSizeLimit: null, numAttachments: null, preCompressionFileSizes: null, preCompressionAggregateSize: null, postCompressionFileSizes: null, postCompressionAggregateSize: null, attachmentMimeTypes: null, errorType: null };
-  const tmp2Result10 = buildFileSizeLimitEventProperties;
+  const tmp2Result11 = buildFileSizeLimitEventProperties;
   obj2.channelId = getUploaderFileSizeMetrics.getUploaderChannelId(file);
   obj2.userIndividualFileSizeLimit = baseMaxSize;
   obj2.numAttachments = file.attachmentsCount;
@@ -70,7 +72,7 @@ export default function showUploadFileSizeError(arg0) {
     ERROR_SOURCE_UNKNOWN = FileUploadErrorTypes.ERROR_SOURCE_UNKNOWN;
   }
   obj2.errorType = ERROR_SOURCE_UNKNOWN;
-  tmp2Result9.trackWithMetadata(constants.FILE_SIZE_LIMIT_EXCEEDED, tmp2Result10.buildFileSizeLimitEventProperties(obj2));
+  tmp2Result10.trackWithMetadata(constants.FILE_SIZE_LIMIT_EXCEEDED, tmp2Result11.buildFileSizeLimitEventProperties(obj2));
   let num = 0;
   if (!isPremiumExactlyResult) {
     let applyResult = maxSize;
@@ -91,7 +93,7 @@ export default function showUploadFileSizeError(arg0) {
   let tmp20 = isPremiumExactlyResult;
   if (!isPremiumExactlyResult) {
     tmp20 = num > NitroFileUploadExperiments.getNitroFileUploadLimitBytes({ location: "native.showUploadFileSizeError" });
-    const tmp2Result12 = NitroFileUploadExperiments;
+    const tmp2Result13 = NitroFileUploadExperiments;
   }
   if (!tmp20) {
     tmp20 = tmp19;
@@ -99,34 +101,39 @@ export default function showUploadFileSizeError(arg0) {
   if (!tmp20) {
     tmp20 = errorReason === FileUploadErrorTypes.ERROR_SOURCE_UNKNOWN;
   }
-  const tmp2Result11 = getUploaderFileSizeMetrics;
+  const tmp2Result12 = getUploaderFileSizeMetrics;
   const obj3 = { alert_type: tmp20 ? constants.OVER_MAX_SIZE : constants.NITRO_UPSELL, num_attachments: file.attachmentsCount, total_attachment_size: file.currentSize, has_image: file.hasImage, has_video: file.hasVideo, is_premium: isPremiumExactlyResult, image_compression_quality: null, image_compression_setting_enabled: null };
-  const tmp2Result13 = AppAnalyticsUtils;
+  const tmp2Result14 = AppAnalyticsUtils;
   obj3.image_compression_quality = utils_UploadUtils.getImageCompressionQuality();
   obj3.image_compression_setting_enabled = UnsyncedUserSettingsStore.dataSavingMode;
-  tmp2Result13.trackWithMetadata(constants.FILE_UPLOAD_ALERT_VIEWED, obj3);
+  tmp2Result14.trackWithMetadata(constants.FILE_UPLOAD_ALERT_VIEWED, obj3);
   if (tmp20) {
     if (errorReason === FileUploadErrorTypes.ERROR_SOURCE_UNKNOWN) {
-      const intl = util.intl;
-      let stringResult = intl.string(util.t.B3vFdU);
       const intl2 = util.intl;
-      let stringResult1 = intl2.string(util.t.zMEjJg);
-    } else {
+      let stringResult = intl2.string(util.t.B3vFdU);
       const intl3 = util.intl;
+      let stringResult1 = intl3.string(util.t.zMEjJg);
+    } else {
       const intl4 = util.intl;
-      const formatToPlainString = intl4.formatToPlainString;
-      const t = util.t;
+      const stringResult2 = intl4.string(util.t["/tGlcj"]);
+      if (tmp2Result16.hasEclairUploadLimit(currentUser, "native.showUploadFileSizeError")) {
+        let fxEKdS = _modDef3017["pWVgH/"];
+      } else {
+        fxEKdS = util.t.fxEKdS;
+      }
+      const intl = util.intl;
+      const formatToPlainString = intl.formatToPlainString;
       if (tmp19) {
         const obj4 = { maxSize: FileSizeUtils.formatSize(UploadUtils.MAX_TOTAL_ATTACHMENT_SIZE / FileSizeUtils.BYTE_IN_KB, { useKibibytes: true }) };
-        stringResult1 = formatToPlainString(t.tUOJdH, obj4);
-        const tmp2Result15 = FileSizeUtils;
+        stringResult1 = formatToPlainString(util.t.tUOJdH, obj4);
+        const tmp2Result17 = FileSizeUtils;
       } else {
         const obj5 = { maxSize: FileSizeUtils.formatSize(maxSize / FileSizeUtils.BYTE_IN_KB, { useKibibytes: true }) };
-        stringResult1 = formatToPlainString(t.fxEKdS, obj5);
-        const tmp2Result16 = FileSizeUtils;
+        stringResult1 = formatToPlainString(fxEKdS, obj5);
+        const tmp2Result18 = FileSizeUtils;
       }
-      stringResult = intl3.string(util.t["/tGlcj"]);
-      const stringResult2 = intl3.string(util.t["/tGlcj"]);
+      stringResult = stringResult2;
+      tmp2Result16 = PremiumFeatureUtils;
     }
     const obj6 = { title: stringResult, body: stringResult1 };
     AlertActionCreatorsDefault.show(obj6);
@@ -145,5 +152,5 @@ export default function showUploadFileSizeError(arg0) {
     const result = obj11.handleShowUpsellAlert(obj7);
     const arraySpreadResult2 = HermesBuiltin.arraySpread(analyticsLocations, 0);
   }
-  const tmp2Result14 = utils_UploadUtils;
+  const tmp2Result15 = utils_UploadUtils;
 };

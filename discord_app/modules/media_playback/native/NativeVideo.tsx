@@ -1,6 +1,6 @@
-// === Module 8952: NativeVideo ===
+// === Module 8957: NativeVideo ===
 
-// Module 8952 (NativeVideo)
+// Module 8957 (NativeVideo)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let c10 = 0;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { overflow: "hidden" }, content: null };
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj2.content = {};
@@ -124,7 +124,7 @@ export default function NativeVideo(ref) {
         num = 100;
       }
       if (null != ref.current) {
-        const Commands = merged(8953).Commands;
+        const Commands = merged(8958).Commands;
         Commands.seek(tmp.current, arg0, num);
       }
     },
@@ -146,7 +146,7 @@ export default function NativeVideo(ref) {
         tmp3 = null != ref.current;
       }
       if (tmp3) {
-        const Commands = merged(8953).Commands;
+        const Commands = merged(8958).Commands;
         Commands.reset(ref.current);
       }
       dependencyMap((arg0) => {
@@ -289,7 +289,7 @@ export default function NativeVideo(ref) {
       }
     }
   };
-  const items2 = [ref(ref(8953), obj6), ];
+  const items2 = [ref(ref(8958), obj6), ];
   let tmp25Result = null != obj2.poster && tmp20 !== id;
   if (tmp25Result) {
     let obj8 = { accessible: false, style: tmp2.content, source: null, resizeMode: null };

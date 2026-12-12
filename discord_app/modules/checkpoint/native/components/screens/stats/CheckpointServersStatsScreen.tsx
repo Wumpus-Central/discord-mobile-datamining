@@ -1,23 +1,23 @@
-// === Module 12892: CheckpointServersStatsScreen ===
+// === Module 12907: CheckpointServersStatsScreen ===
 
-// Module 12892 (CheckpointServersStatsScreen)
+// Module 12907 (CheckpointServersStatsScreen)
 import nativeDefault from "native" /* 575 */;
 import _modDef3567 from "module_3567" /* 3567 */;
 import _modDef3599 from "module_3599" /* 3599 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
-import CheckpointScreen from "CheckpointScreen" /* 12855 */;
-import CheckpointTextDefault from "CheckpointText" /* 12857 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12859 */;
-import _modDef12860 from "module_12860" /* 12860 */;
-import _modDef12861 from "module_12861" /* 12861 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12865 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12893 */;
-import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12894 */;
-import CheckpointRankTagDefault from "CheckpointRankTag" /* 12895 */;
-import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12897 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
+import CheckpointScreen from "CheckpointScreen" /* 12870 */;
+import CheckpointTextDefault from "CheckpointText" /* 12872 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12874 */;
+import _modDef12875 from "module_12875" /* 12875 */;
+import _modDef12876 from "module_12876" /* 12876 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12880 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12908 */;
+import CheckpointGuildStatsDefault from "CheckpointGuildStats" /* 12909 */;
+import CheckpointRankTagDefault from "CheckpointRankTag" /* 12910 */;
+import CheckpointTruncatedTextDefault from "CheckpointTruncatedText" /* 12912 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12622 */;
+import CheckpointStore from "CheckpointStore" /* 12637 */;
 
 const require = globalThis.__r;
 const CheckpointScreenDefault = CheckpointScreen;
@@ -108,7 +108,7 @@ const CHECKPOINT_PRIMARY = CheckpointConstants.CHECKPOINT_PRIMARY;
 ({ CHECKPOINT_CONTROL_SIZE, CHECKPOINT_GUILD_CARD_BACKGROUND, CHECKPOINT_NAV_HEIGHT, CHECKPOINT_WHITE } = CheckpointConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { width: "100%", flexGrow: 1, justifyContent: "center", gap: nativeDefault.space.PX_40, paddingBottom: nativeDefault.space.PX_64 }, globalContainer: null, header: null, heading: null, globalHeading: null, globe: null, title: null, titleText: null, guilds: null, globalGuilds: null, guildCard: null, guildContent: null, guildRankRow: null, guildDetails: null, guildName: null, topGuildIcon: null, guildIcon: null, globalGuildIcon: null, wideContainer: null, wideHeader: null, wideGuildsScroll: null, wideGuildsContent: null };
 let obj3 = { width: "100%", flexGrow: 1, justifyContent: "center", gap: nativeDefault.space.PX_40, paddingBottom: nativeDefault.space.PX_64 };
 obj2.globalContainer = { justifyContent: "flex-start", gap: nativeDefault.space.PX_24 };
@@ -141,12 +141,12 @@ obj2.guildIcon = size1;
 const size2 = { alignSelf: "stretch", width: "auto", height: "auto", aspectRatio: 1, borderRadius: nativeDefault.radii.none };
 obj2.globalGuildIcon = size2;
 let obj13 = { gap: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_12 };
-obj2.wideContainer = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(12865).CHECKPOINT_WIDE_MAX_WIDTH };
-let obj14 = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(12865).CHECKPOINT_WIDE_MAX_WIDTH };
+obj2.wideContainer = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(12880).CHECKPOINT_WIDE_MAX_WIDTH };
+let obj14 = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(12880).CHECKPOINT_WIDE_MAX_WIDTH };
 obj2.wideHeader = { width: "50%", paddingRight: nativeDefault.space.PX_32 };
 obj2.wideGuildsScroll = { flexGrow: 0, width: "50%", alignSelf: "stretch" };
 const obj16 = { flexGrow: 1, justifyContent: "center", paddingTop: CHECKPOINT_NAV_HEIGHT, paddingBottom: CHECKPOINT_CONTROL_SIZE + nativeDefault.space.PX_16, paddingLeft: nativeDefault.space.PX_32, paddingRight: null };
-const result = 2 * fn(12650).CHECKPOINT_HEADER_BUTTON_SIZE;
+const result = 2 * fn(12665).CHECKPOINT_HEADER_BUTTON_SIZE;
 let sum = result + nativeDefault.space.PX_12;
 obj16.paddingRight = sum + nativeDefault.space.PX_8;
 obj2.wideGuildsContent = obj16;
@@ -187,7 +187,7 @@ export default function CheckpointServersStatsScreen() {
       const obj4 = { style: tmp.heading, children: null };
       const obj5 = { style: tmp.title, children: null };
       const obj6 = { size: "refresh_sm", color: CHECKPOINT_PRIMARY };
-      const items1 = [closure_9(tmp2(10791).ServerIcon, obj6), ];
+      const items1 = [closure_9(tmp2(10799).ServerIcon, obj6), ];
       const obj7 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: null };
       const intl3 = tmp2(1113).intl;
       const tmp18 = CheckpointTextDefault;
@@ -241,8 +241,8 @@ export default function CheckpointServersStatsScreen() {
   const obj12 = { style: tmp.globalHeading, children: null };
   const obj13 = { animatedUri: null, staticUri: null, style: null };
   let obj = require("initialize");
-  obj13.animatedUri = _modDef12860;
-  obj13.staticUri = _modDef12861;
+  obj13.animatedUri = _modDef12875;
+  obj13.staticUri = _modDef12876;
   obj13.style = tmp.globe;
   const items5 = [closure_9(CheckpointApngPlayerDefault, obj13), ];
   const obj14 = { isStepHeading: true, children: null };

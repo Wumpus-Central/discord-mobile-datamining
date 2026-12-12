@@ -1,26 +1,26 @@
-// === Module 18753: useVoicePanelVideoToggle ===
+// === Module 18793: useVoicePanelVideoToggle ===
 
-// Module 18753 (useVoicePanelVideoToggle)
+// Module 18793 (useVoicePanelVideoToggle)
 import util from "util" /* 1113 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import StreamPermissionUtils from "StreamPermissionUtils" /* 5847 */;
-import CallsUtils from "CallsUtils" /* 9300 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9961 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14719 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18754 */;
+import CallsUtils from "CallsUtils" /* 9305 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9968 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14736 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18794 */;
 import noop from "module_19" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9938 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9945 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 
 const require = globalThis.__r;
 const VoicePanelVideoGuardErrorAlertDefault = VoicePanelVideoGuardErrorAlert;
 const VoicePanelNoVideoPermissionsAlertDefault = VoicePanelNoVideoPermissionsAlert;
 
 require = fn;
-const Features = fn(5453).Features;
+const Features = fn(5451).Features;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/useVoicePanelVideoToggle.tsx");

@@ -1,9 +1,9 @@
-// === Module 9602: ItchNeutralIcon ===
+// === Module 9607: ItchNeutralIcon ===
 
-// Module 9602 (ItchNeutralIcon)
+// Module 9607 (ItchNeutralIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod9603 from "module_9603" /* 9603 */;
+import _mod9608 from "module_9608" /* 9608 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function ItchNeutralIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod9603, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod9608, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

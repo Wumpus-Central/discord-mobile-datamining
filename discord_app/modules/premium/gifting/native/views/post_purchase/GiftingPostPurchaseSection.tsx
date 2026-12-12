@@ -1,17 +1,17 @@
-// === Module 13973: GiftingPostPurchaseSection ===
+// === Module 13990: GiftingPostPurchaseSection ===
 
-// Module 13973 (GiftingPostPurchaseSection)
+// Module 13990 (GiftingPostPurchaseSection)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import ClockIcon from "ClockIcon" /* 5980 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10498 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13605 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13775 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13621 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13791 */;
 import noop from "module_19" /* 19 */;
 
-const ChevronSmallDownIcon2 = ICON_SUBTLE(12938);
-const ChevronSmallUpIcon = ICON_SUBTLE(13974);
+const ChevronSmallDownIcon2 = ICON_SUBTLE(12953);
+const ChevronSmallUpIcon = ICON_SUBTLE(13991);
 require = fn;
 function ProgressRing(iconUrl) {
   iconUrl = iconUrl.iconUrl;
@@ -41,7 +41,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
 let c9 = 50;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { card: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, overflow: "hidden" }, header: null, headerWithContent: null, headerContent: null, ring: null, ringLayer: null, ringTrack: null, ringFill: null, timeRemaining: null, clockIcon: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, overflow: "hidden" };
 obj2.header = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, padding: nativeDefault.space.PX_12 };

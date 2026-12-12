@@ -2,7 +2,7 @@
 
 // Module 6163 (GuildStickers)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_3 = new LoggerDefault("GuildStickers");

@@ -1,6 +1,6 @@
-// === Module 9010: NativeShareManagerModule ===
+// === Module 9015: NativeShareManagerModule ===
 
-// Module 9010 (NativeShareManagerModule)
+// Module 9015 (NativeShareManagerModule)
 import _mod17 from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 

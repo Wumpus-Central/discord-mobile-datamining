@@ -3,7 +3,7 @@
 // Module 5638 (isVideoBackgroundSupported)
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 
-const Features = fn(5453).Features;
+const Features = fn(5451).Features;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/video_backgrounds/isVideoBackgroundSupported.tsx");
 

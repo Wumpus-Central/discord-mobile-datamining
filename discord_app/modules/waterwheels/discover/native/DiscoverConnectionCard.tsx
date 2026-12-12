@@ -1,6 +1,6 @@
-// === Module 18571: DiscoverConnectionCard ===
+// === Module 18611: DiscoverConnectionCard ===
 
-// Module 18571 (DiscoverConnectionCard)
+// Module 18611 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import util from "util" /* 1113 */;
@@ -12,10 +12,10 @@ import components_Button_Button from "components/Button/Button" /* 5776 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import LinkIcon from "LinkIcon" /* 5967 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
-import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9509 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18549 */;
-import _mod18572 from "module_18572" /* 18572 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import ExperimentalGameControllerLinkIcon from "ExperimentalGameControllerLinkIcon" /* 9514 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18589 */;
+import _mod18612 from "module_18612" /* 18612 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -23,7 +23,7 @@ get_ActivityIndicator = fn(17);
 ({ PixelRatio, Platform, StyleSheet, View: c3 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { shadow: null, section: null, card: null, art: null, gradient: null, gradientBackground: null, platforms: null, platform: null, playstation: null, steam: null, platformIcon: null, steamIcon: null, content: null, copy: null };
 const merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
 obj2.shadow = { borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
@@ -130,7 +130,7 @@ export default function DiscoverConnectionCard(onPress) {
   items6[2] = { backgroundColor: color };
   const obj20 = { accessible: false, source: null, style: null };
   const alphaResult = _modDef671(token2).alpha(0);
-  obj20.source = _mod18572;
+  obj20.source = _mod18612;
   obj20.style = tmp.steamIcon;
   obj19.children = React4(FastImageDefault, obj20);
   items5[1] = React4(React3, obj19);

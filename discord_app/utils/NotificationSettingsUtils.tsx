@@ -1,18 +1,18 @@
-// === Module 7615: NotificationSettingsUtils ===
+// === Module 7616: NotificationSettingsUtils ===
 
-// Module 7615 (NotificationSettingsUtils)
+// Module 7616 (NotificationSettingsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7616 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7617 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 
 require = fn;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, UserNotificationSettings } = Constants);
-const constants2 = fn(5187).NotificationSettingsUpdateType;
+const constants2 = fn(5189).NotificationSettingsUpdateType;
 const UnreadSetting = fn(6101).UnreadSetting;
 const UserSettingsConstants = fn(1081);
 ({ ChannelNotificationSettingsFlags: closure_11, GuildNotificationSettingsFlags: closure_12 } = UserSettingsConstants);

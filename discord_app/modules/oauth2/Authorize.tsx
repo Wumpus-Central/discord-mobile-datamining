@@ -2,13 +2,13 @@
 
 // Module 5876 (Authorize)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import QueryStringUtils from "QueryStringUtils" /* 5862 */;
 import scopes from "scopes" /* 5877 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import keysSorter from "keysSorter" /* 5879 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 
 require = fn;
 const Constants = fn(1071);

@@ -1,14 +1,14 @@
-// === Module 17063: QuestHomeSortingFilteringBottomSheet ===
+// === Module 17094: QuestHomeSortingFilteringBottomSheet ===
 
-// Module 17063 (QuestHomeSortingFilteringBottomSheet)
+// Module 17094 (QuestHomeSortingFilteringBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import shared from "shared" /* 5249 */;
+import shared from "shared" /* 5251 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import ButtonGroup from "ButtonGroup" /* 6092 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -48,7 +48,7 @@ const View = fn(17).View;
 const QuestHomeSortMethods = fn(6106).QuestHomeSortMethods;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16 }, bodyContainer: { flex: 1, minHeight: 0 }, footerInline: null, footer: null, footerButtonGroup: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.footerInline = { paddingTop: nativeDefault.space.PX_16 };
@@ -143,13 +143,13 @@ export default function QuestHomeSortingFilteringBottomSheet(onSortMethodChange)
       const options = heading.options;
       obj.children = options.map((item, index) => {
         const obj = {
-          label: onSortMethodChange(9854).getFilterTypeText(item.filter),
+          label: onSortMethodChange(9861).getFilterTypeText(item.filter),
           onPress(arg0) {
             return closure_2_8(closure_0, arg0);
           },
           checked: closure_4.some((group) => group.group === item.group && group.filter === arr.filter)
         };
-        return ref(onSortMethodChange(6855).TableCheckboxRow, obj, index);
+        return ref(onSortMethodChange(6856).TableCheckboxRow, obj, index);
       });
       return metroImportDefault(TableRowGroup.TableRowGroup, obj, index);
     })

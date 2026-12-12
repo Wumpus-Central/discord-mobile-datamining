@@ -1,26 +1,26 @@
-// === Module 11668: ChannelSpoiler ===
+// === Module 11681: ChannelSpoiler ===
 
-// Module 11668 (ChannelSpoiler)
+// Module 11681 (ChannelSpoiler)
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
-import GatedContentDefault from "GatedContent" /* 11667 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import GatedContentDefault from "GatedContent" /* 11680 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const VoicePanelControlsModes = fn(11669).VoicePanelControlsModes;
+const VoicePanelControlsModes = fn(11682).VoicePanelControlsModes;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { subtitle: { textAlign: "center", lineHeight: 22 }, subtitleContainer: { alignItems: "center" }, divider: null, subtitleMeasure: null };
 let size = { height: 1, width: "100%", backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 16 };
 obj2.divider = size;
@@ -45,7 +45,7 @@ export default function ChannelSpoiler(channelId) {
     isVocalResult = stateFromStores1.isVocal();
   }
   dependencyMap = isVocalResult;
-  setControlsMode = noop.useContext(tmp6(11670)).setControlsMode;
+  setControlsMode = noop.useContext(tmp6(11683)).setControlsMode;
   const items2 = [, , , ];
   ({ guildId: arr3[0], channelId: arr3[1] } = channelId);
   items2[2] = setControlsMode;
@@ -73,8 +73,8 @@ export default function ChannelSpoiler(channelId) {
     }
   }, items3);
   if (null != stateFromStores1) {
-    channelIconComponent = tmp(6754).getChannelIconComponent(stateFromStores1);
-    const tmpResult = tmp(6754);
+    channelIconComponent = tmp(6755).getChannelIconComponent(stateFromStores1);
+    const tmpResult = tmp(6755);
   }
   if (null != channelIconComponent) {
     let obj3 = { style: { flexDirection: "row", alignItems: "center", gap: 4, flexShrink: 1 }, children: null };
@@ -99,13 +99,13 @@ export default function ChannelSpoiler(channelId) {
       const obj7 = { style: tmp4.subtitleMeasure, pointerEvents: "none", children: null };
       const obj8 = { variant: "body-md/medium", maxFontSizeMultiplier: 2, onTextLayout: callback1, children: null };
       const obj9 = { channelId: stateFromStores1.id };
-      obj8.children = tmp6(6723).parseTopic(stateFromStores1.topic, true, obj9);
+      obj8.children = tmp6(6724).parseTopic(stateFromStores1.topic, true, obj9);
       obj7.children = closure_10(tmp(5762).Text, obj8);
       const items5 = [closure_10(View, obj7), , , ];
       const obj10 = { color: "text-muted", variant: "body-md/medium", style: tmp4.subtitle, maxFontSizeMultiplier: 2, lineClamp: 3, children: null };
-      const tmp6Result = tmp6(6723);
+      const tmp6Result = tmp6(6724);
       const obj11 = { channelId: stateFromStores1.id };
-      obj10.children = tmp6(6723).parseTopic(stateFromStores1.topic, true, obj11);
+      obj10.children = tmp6(6724).parseTopic(stateFromStores1.topic, true, obj11);
       items5[1] = closure_10(tmp(5762).Text, obj10);
       let tmp24Result = null;
       if (tmp5[0]) {
@@ -114,14 +114,14 @@ export default function ChannelSpoiler(channelId) {
         const intl2 = tmp(1113).intl;
         obj13.children = intl2.string(tmp(1113).t["/QvRak"]);
         obj12.children = closure_10(tmp(5762).Text, obj13);
-        tmp24Result = closure_10(tmp(6865).PressableHighlight, obj12);
+        tmp24Result = closure_10(tmp(6866).PressableHighlight, obj12);
       }
       items5[2] = tmp24Result;
       const obj14 = { style: tmp4.divider };
       items5[3] = closure_10(View, obj14);
       obj6.children = items5;
       tmp23Result = closure_11(tmp(5761).Stack, obj6);
-      const tmp6Result3 = tmp6(6723);
+      const tmp6Result3 = tmp6(6724);
     }
     str = stateFromStores1.topic;
   }

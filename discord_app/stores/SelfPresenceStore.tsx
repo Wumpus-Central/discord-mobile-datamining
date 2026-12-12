@@ -1,26 +1,26 @@
-// === Module 7801: SelfPresenceStore ===
+// === Module 7802: SelfPresenceStore ===
 
-// Module 7801 (SelfPresenceStore)
+// Module 7802 (SelfPresenceStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 5625 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8395 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10639 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15194 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import SpotifyStore from "SpotifyStore" /* 7777 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8400 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10647 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15214 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import SpotifyStore from "SpotifyStore" /* 7778 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import DetectableGameStore from "DetectableGameStore" /* 2165 */;
 import IdleStore from "IdleStore" /* 6073 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2169 */;
-import LocalActivityStore from "LocalActivityStore" /* 7802 */;
+import LocalActivityStore from "LocalActivityStore" /* 7803 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
-import SessionsStore from "SessionsStore" /* 5446 */;
+import SessionsStore from "SessionsStore" /* 5444 */;
 
 require = fn;
 function filterPlayingActivities(arg0) {

@@ -1,13 +1,13 @@
-// === Module 11476: MediaKeyboardBottomSheetHeaderSimple ===
+// === Module 11493: MediaKeyboardBottomSheetHeaderSimple ===
 
-// Module 11476 (MediaKeyboardBottomSheetHeaderSimple)
+// Module 11493 (MediaKeyboardBottomSheetHeaderSimple)
 import nativeDefault from "native" /* 575 */;
-import MediaKeyboardBottomSheetHandleDefault from "MediaKeyboardBottomSheetHandle" /* 11477 */;
+import MediaKeyboardBottomSheetHandleDefault from "MediaKeyboardBottomSheetHandle" /* 11494 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj = { headerHandleOnlyWrap: { height: fn(1630).HEADER_HANDLE_HEIGHT, paddingBottom: nativeDefault.space.PX_4 } };
 let closure_4 = createStyles.createStyles(obj);
 const obj3 = { height: fn(1630).HEADER_HANDLE_HEIGHT, paddingBottom: nativeDefault.space.PX_4 };

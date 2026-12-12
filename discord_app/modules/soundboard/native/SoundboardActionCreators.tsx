@@ -1,6 +1,6 @@
-// === Module 18802: soundboard/SoundboardActionCreators ===
+// === Module 18842: soundboard/SoundboardActionCreators ===
 
-// Module 18802 (soundboard/SoundboardActionCreators)
+// Module 18842 (soundboard/SoundboardActionCreators)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
@@ -12,11 +12,11 @@ const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardA
 
 export function openSoundboardSoundPickerActionSheet(arg0) {
   ({ channel, analyticsSource, startExpanded } = arg0);
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18803, dependencyMap.paths), "SoundboardSoundPickerActionSheet", { channel, analyticsSource, startExpanded });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18843, dependencyMap.paths), "SoundboardSoundPickerActionSheet", { channel, analyticsSource, startExpanded });
 }
 export function showSoundboardSoundPickerActionSheet(arg0) {
   ({ channel, analyticsSource, startExpanded } = arg0);
   const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
   ComponentDispatch.dispatch(ComponentActions.TOGGLE_CALL_CONTROL_DRAWER);
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18803, dependencyMap.paths), "SoundboardSoundPickerActionSheet", { channel, analyticsSource, startExpanded });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(18843, dependencyMap.paths), "SoundboardSoundPickerActionSheet", { channel, analyticsSource, startExpanded });
 }

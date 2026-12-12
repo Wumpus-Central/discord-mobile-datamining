@@ -1,6 +1,6 @@
-// === Module 7351: CreateGuildConstants ===
+// === Module 7352: CreateGuildConstants ===
 
-// Module 7351 (CreateGuildConstants)
+// Module 7352 (CreateGuildConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/create_guild/native/CreateGuildConstants.tsx");

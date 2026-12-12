@@ -1,10 +1,9 @@
-// === Module 17208: QuestDockExternalCoordinationContext ===
+// === Module 17239: QuestDockExternalCoordinationContext ===
 
-// Module 17208 (QuestDockExternalCoordinationContext)
+// Module 17239 (QuestDockExternalCoordinationContext)
 import DurationsDefault from "Durations" /* 1088 */;
-import QuestActionCreators from "QuestActionCreators" /* 9732 */;
+import QuestActionCreators from "QuestActionCreators" /* 9738 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17202 */;
 
 const require = globalThis.__r;
 
@@ -12,55 +11,55 @@ require = fn;
 const QuestConstants = fn(6106);
 const QuestDockMode = QuestConstants.QuestDockMode;
 let QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-let closure_6 = fn(17204).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
+let closure_5 = fn(17235).QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD;
 const jsx = fn(21).jsx;
 const SECOND = DurationsDefault.Millis.SECOND;
 let obj = { restingQuestDockMode: null, setRestingQuestDockMode: null, lastScrollEventSourceId: null, questDockOffset: null };
-let ReanimatedHelperTypes = fn(7443);
+let ReanimatedHelperTypes = fn(7444);
 obj.restingQuestDockMode = ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED);
 obj.setRestingQuestDockMode = function setRestingQuestDockMode() {
 
 };
-ReanimatedHelperTypes = fn(7443);
+ReanimatedHelperTypes = fn(7444);
 obj.lastScrollEventSourceId = ReanimatedHelperTypes.createFakeSharedValue(null);
-ReanimatedHelperTypes = fn(7443);
+ReanimatedHelperTypes = fn(7444);
 obj.questDockOffset = ReanimatedHelperTypes.createFakeSharedValue(0);
 let context = noop.createContext(obj);
 const PlatformUtils = fn(1381);
-let closure_10 = PlatformUtils.isAndroid();
-let closure_11 = { code: "(function QuestDockExternalCoordinationContextTsx1(){let[restingQuestDockMode]=this.__closure;return restingQuestDockMode.get();})" };
-let closure_12 = { code: "(function QuestDockExternalCoordinationContextTsx2(nextMode,prevMode){let[scheduleOnRN,cancelReopenQuestDock]=this.__closure;if(nextMode!==prevMode){scheduleOnRN(cancelReopenQuestDock);}})" };
-let closure_13 = { code: "(function QuestDockExternalCoordinationContextTsx3(contentOffsetY,contentHeight,layoutHeight){let[isScrollHandlerEnabled,restingQuestDockMode,QuestDockMode,lastContentOffsetY,lastScrollEventSourceId,id,scheduleOnRN,cancelReopenQuestDock,IS_ANDROID,scheduleReopenQuestDock,setRestingQuestDockMode,autoCloseEnabledSharedValue,QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD]=this.__closure;if(!isScrollHandlerEnabled.get())return;if(restingQuestDockMode.get()===QuestDockMode.SOFT_DISMISSED||restingQuestDockMode.get()===QuestDockMode.EXPANDED){return;}const lastContentOffsetYValue=lastContentOffsetY.get();lastContentOffsetY.set(contentOffsetY);if(lastContentOffsetYValue===contentOffsetY)return;const lastSourceId=lastScrollEventSourceId.get();if(id!=='guilds'){lastScrollEventSourceId.set(id);}const isFirstScrollEvent=id!=='guilds'&&id!==lastSourceId;if(isFirstScrollEvent)return;const isOverscrollingAtTop=contentOffsetY<0&&lastContentOffsetYValue<0;if(isOverscrollingAtTop){scheduleOnRN(cancelReopenQuestDock);return;}const hasLayoutData=layoutHeight!=null&&contentHeight!=null;const isOverscrollingAtBottom=hasLayoutData&&contentOffsetY+layoutHeight>=contentHeight;if(isOverscrollingAtBottom)return;const isScrolledToTop=contentOffsetY<=0&&(IS_ANDROID||lastContentOffsetYValue<=0);if(isScrolledToTop&&restingQuestDockMode.get()===QuestDockMode.CLOSED){if(IS_ANDROID){scheduleOnRN(scheduleReopenQuestDock);}else{scheduleOnRN(setRestingQuestDockMode,QuestDockMode.COLLAPSED);}return;}const isScrollingDown=contentOffsetY>lastContentOffsetYValue&&contentOffsetY>0&&lastContentOffsetYValue>0;const isScrollingUp=contentOffsetY<lastContentOffsetYValue;const scrollDistance=Math.abs(lastContentOffsetYValue-contentOffsetY);if(autoCloseEnabledSharedValue.get()&&isScrollingDown&&restingQuestDockMode.get()===QuestDockMode.COLLAPSED){scheduleOnRN(setRestingQuestDockMode,QuestDockMode.CLOSED);}else if(isScrollingUp&&restingQuestDockMode.get()===QuestDockMode.CLOSED&&scrollDistance>=QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD){scheduleOnRN(scheduleReopenQuestDock);}})" };
+let closure_9 = PlatformUtils.isAndroid();
+let closure_10 = { code: "(function QuestDockExternalCoordinationContextTsx1(){let[restingQuestDockMode]=this.__closure;return restingQuestDockMode.get();})" };
+let closure_11 = { code: "(function QuestDockExternalCoordinationContextTsx2(nextMode,prevMode){let[scheduleOnRN,cancelReopenQuestDock]=this.__closure;if(nextMode!==prevMode){scheduleOnRN(cancelReopenQuestDock);}})" };
+let closure_12 = { code: "(function QuestDockExternalCoordinationContextTsx3(contentOffsetY,contentHeight,layoutHeight){let[isScrollHandlerEnabled,restingQuestDockMode,QuestDockMode,lastContentOffsetY,lastScrollEventSourceId,id,scheduleOnRN,cancelReopenQuestDock,IS_ANDROID,scheduleReopenQuestDock,setRestingQuestDockMode,autoCloseEnabledSharedValue,QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD]=this.__closure;if(!isScrollHandlerEnabled.get())return;if(restingQuestDockMode.get()===QuestDockMode.SOFT_DISMISSED||restingQuestDockMode.get()===QuestDockMode.EXPANDED){return;}const lastContentOffsetYValue=lastContentOffsetY.get();lastContentOffsetY.set(contentOffsetY);if(lastContentOffsetYValue===contentOffsetY)return;const lastSourceId=lastScrollEventSourceId.get();if(id!=='guilds'){lastScrollEventSourceId.set(id);}const isFirstScrollEvent=id!=='guilds'&&id!==lastSourceId;if(isFirstScrollEvent)return;const isOverscrollingAtTop=contentOffsetY<0&&lastContentOffsetYValue<0;if(isOverscrollingAtTop){scheduleOnRN(cancelReopenQuestDock);return;}const hasLayoutData=layoutHeight!=null&&contentHeight!=null;const isOverscrollingAtBottom=hasLayoutData&&contentOffsetY+layoutHeight>=contentHeight;if(isOverscrollingAtBottom)return;const isScrolledToTop=contentOffsetY<=0&&(IS_ANDROID||lastContentOffsetYValue<=0);if(isScrolledToTop&&restingQuestDockMode.get()===QuestDockMode.CLOSED){if(IS_ANDROID){scheduleOnRN(scheduleReopenQuestDock);}else{scheduleOnRN(setRestingQuestDockMode,QuestDockMode.COLLAPSED);}return;}const isScrollingDown=contentOffsetY>lastContentOffsetYValue&&contentOffsetY>0&&lastContentOffsetYValue>0;const isScrollingUp=contentOffsetY<lastContentOffsetYValue;const scrollDistance=Math.abs(lastContentOffsetYValue-contentOffsetY);if(autoCloseEnabledSharedValue.get()&&isScrollingDown&&restingQuestDockMode.get()===QuestDockMode.COLLAPSED){scheduleOnRN(setRestingQuestDockMode,QuestDockMode.CLOSED);}else if(isScrollingUp&&restingQuestDockMode.get()===QuestDockMode.CLOSED&&scrollDistance>=QUEST_DOCK_EXTERNAL_SCROLL_DELTA_THRESHOLD){scheduleOnRN(scheduleReopenQuestDock);}})" };
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockExternalCoordinationContext.tsx");
 
 export const QuestDockExternalCoordinationContext = context;
 export const QuestDockExternalCoordinationContextProvider = noop.memo(function QuestDockExternalCoordinationContextProviderInner(children) {
-  sharedValue = sharedValue(sharedValue1[7]).useSharedValue(null);
-  const obj = sharedValue(sharedValue1[7]);
-  sharedValue1 = sharedValue(sharedValue1[7]).useSharedValue(0);
-  let obj2 = sharedValue(sharedValue1[7]);
-  const obj3 = sharedValue(sharedValue1[7]);
-  const sharedValue2 = obj3.useSharedValue(sharedValue(sharedValue1[8]).isSoftDismissed(setRestingQuestDockMode.questDockSoftDismissedAt) ? QuestDockMode.SOFT_DISMISSED : QuestDockMode.COLLAPSED);
+  sharedValue = sharedValue(sharedValue1[6]).useSharedValue(null);
+  const obj = sharedValue(sharedValue1[6]);
+  sharedValue1 = sharedValue(sharedValue1[6]).useSharedValue(0);
+  let obj2 = sharedValue(sharedValue1[6]);
+  const sharedValue2 = sharedValue(sharedValue1[6]).useSharedValue(setRestingQuestDockMode.COLLAPSED);
   items = [sharedValue2, sharedValue1];
-  setRestingQuestDockMode = sharedValue2.useCallback((mode) => {
+  setRestingQuestDockMode = sharedValue2.useCallback((mode, creativeId) => {
     const result = sharedValue1.set(0);
     if (sharedValue2.get() !== mode) {
       const result1 = sharedValue2.set(mode);
     }
     if (mode !== QuestDockMode.RESET_TO_PREVIOUS) {
-      const result2 = QuestActionCreators.updatePrevRestingQuestDockMode(mode);
+      const result2 = QuestActionCreators.updatePrevRestingQuestDockMode(mode, creativeId);
     }
   }, items);
   const items1 = [sharedValue, sharedValue2, setRestingQuestDockMode, sharedValue1];
-  const obj4 = sharedValue(sharedValue1[8]);
+  const obj3 = sharedValue(sharedValue1[6]);
   return <context.Provider value={sharedValue2.useMemo(() => ({ lastScrollEventSourceId: sharedValue, restingQuestDockMode: sharedValue2, setRestingQuestDockMode, questDockOffset: sharedValue1 }), items1)}>{children.children}</context.Provider>;
 });
 export function useExternalScrollEventHandler(id) {
   id = id.id;
   noop = undefined;
   QuestsExperimentLocations = undefined;
-  context = noop.useContext(c9);
+  c5 = undefined;
+  context = noop.useContext(c8);
   const setRestingQuestDockMode = context.setRestingQuestDockMode;
   _require = setRestingQuestDockMode;
   const restingQuestDockMode = context.restingQuestDockMode;
@@ -75,7 +74,7 @@ export function useExternalScrollEventHandler(id) {
   const effect = noop.useEffect(() => {
     const result = _undefined4.set(c2);
   }, items);
-  c4 = noop.useRef(-1);
+  QuestsExperimentLocations = noop.useRef(-1);
   const items1 = [setRestingQuestDockMode, restingQuestDockMode];
   const callback = noop.useCallback(() => {
     if (-1 !== _undefined5.current) {
@@ -96,7 +95,7 @@ export function useExternalScrollEventHandler(id) {
   }, []);
   const obj2 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
   const obj3 = require("module_1659");
-  const items2 = [c11, restingQuestDockMode];
+  const items2 = [c10, restingQuestDockMode];
   _require = undefined;
   [tmp8, tmp9] = items2;
   class QuestDockExternalCoordinationContextTsx1 {
@@ -108,7 +107,7 @@ export function useExternalScrollEventHandler(id) {
   QuestDockExternalCoordinationContextTsx1.__closure = items3;
   QuestDockExternalCoordinationContextTsx1.__workletHash = 4531016347305;
   QuestDockExternalCoordinationContextTsx1.__initData = tmp8;
-  const items4 = [c12, require("module_1712").scheduleOnRN, callback1];
+  const items4 = [c11, require("module_1712").scheduleOnRN, callback1];
   _require = undefined;
   dependencyMap = undefined;
   [tmp10, tmp11, tmp12] = items4;
@@ -131,22 +130,23 @@ export function useExternalScrollEventHandler(id) {
   const sharedValue1 = require("module_1659").useSharedValue(0);
   const tmp2Result = require("module_1659");
   const sharedValue2 = require("module_1659").useSharedValue(false);
+  c5 = sharedValue2;
   const items6 = [sharedValue2];
   const effect1 = obj.useEffect(() => {
     const timeout = setTimeout(() => {
       const result = closure_1_5.set(true);
-    }, c8);
+    }, c7);
     return () => {
       clearTimeout(closure_0);
     };
   }, items6);
-  const items7 = [closure_13, sharedValue2, restingQuestDockMode, c4, sharedValue1, lastScrollEventSourceId, id, require("module_1712").scheduleOnRN, callback1, c10, callback, setRestingQuestDockMode, sharedValue, c6];
+  const items7 = [c12, sharedValue2, restingQuestDockMode, c3, sharedValue1, lastScrollEventSourceId, id, require("module_1712").scheduleOnRN, callback1, c9, callback, setRestingQuestDockMode, sharedValue, c5];
   _require = undefined;
   dependencyMap = undefined;
   noop = undefined;
   c3 = undefined;
-  c4 = undefined;
   QuestsExperimentLocations = undefined;
+  c5 = undefined;
   c6 = undefined;
   c7 = undefined;
   c8 = undefined;

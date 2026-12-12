@@ -1,6 +1,6 @@
-// === Module 17730: CacheActionsStorageDiagnostics ===
+// === Module 17768: CacheActionsStorageDiagnostics ===
 
-// Module 17730 (CacheActionsStorageDiagnostics)
+// Module 17768 (CacheActionsStorageDiagnostics)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -31,7 +31,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

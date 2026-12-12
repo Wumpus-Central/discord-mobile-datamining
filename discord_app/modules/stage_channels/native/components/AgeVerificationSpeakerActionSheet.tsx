@@ -1,18 +1,18 @@
-// === Module 14430: AgeVerificationSpeakerActionSheet ===
+// === Module 14447: AgeVerificationSpeakerActionSheet ===
 
-// Module 14430 (AgeVerificationSpeakerActionSheet)
+// Module 14447 (AgeVerificationSpeakerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8039 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_24 }, header: { alignItems: "center" }, title: { textAlign: "center" }, footer: null };
 let obj3 = { paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_24 };
 obj2.footer = { gap: nativeDefault.space.PX_12 };
@@ -27,7 +27,7 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
     ActionSheetActionCreatorsDefault.hideActionSheet();
   }
   const tmp = closure_6();
-  let obj = { startExpanded: true, onDismiss: handleDismiss, contentStyles: { paddingBottom: useSafeAreaInsetsDefault().bottom }, header: closure_4(View, { style: tmp.header, children: closure_4(onClose(6952).TrafficConeSpotIllustration, { width: 120, height: 120 }) }), children: null };
+  let obj = { startExpanded: true, onDismiss: handleDismiss, contentStyles: { paddingBottom: useSafeAreaInsetsDefault().bottom }, header: closure_4(View, { style: tmp.header, children: closure_4(onClose(6953).TrafficConeSpotIllustration, { width: 120, height: 120 }) }), children: null };
   const obj3 = { style: tmp.container, children: null };
   const obj4 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
   const intl = onClose(1113).intl;
@@ -56,6 +56,6 @@ export default function AgeVerificationSpeakerActionSheet(onClose) {
   items[1] = closure_5(View, obj5);
   obj3.children = items;
   obj.children = closure_5(View, obj3);
-  return closure_4(onClose(7708).ActionSheet, obj);
+  return closure_4(onClose(7709).ActionSheet, obj);
 };
 export const AGE_VERIFICATION_SPEAKER_SHEET_KEY = "AgeVerificationSpeakerActionSheet";

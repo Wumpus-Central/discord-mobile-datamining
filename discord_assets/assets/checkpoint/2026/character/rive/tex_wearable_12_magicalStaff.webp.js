@@ -1,6 +1,6 @@
-// === Module 12839: ? ===
+// === Module 12854: ? ===
 
-// Module 12839
+// Module 12854
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_12_magicalStaff.webp.js");

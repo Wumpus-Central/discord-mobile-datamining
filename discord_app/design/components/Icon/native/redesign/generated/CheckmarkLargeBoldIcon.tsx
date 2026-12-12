@@ -1,9 +1,9 @@
-// === Module 8818: CheckmarkLargeBoldIcon ===
+// === Module 8823: CheckmarkLargeBoldIcon ===
 
-// Module 8818 (CheckmarkLargeBoldIcon)
+// Module 8823 (CheckmarkLargeBoldIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod8819 from "module_8819" /* 8819 */;
+import _mod8824 from "module_8824" /* 8824 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function CheckmarkLargeBoldIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod8819, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod8824, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

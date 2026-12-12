@@ -1,6 +1,6 @@
-// === Module 12425: StringSelectActionComponent ===
+// === Module 12440: StringSelectActionComponent ===
 
-// Module 12425 (StringSelectActionComponent)
+// Module 12440 (StringSelectActionComponent)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
@@ -81,7 +81,7 @@ export default function StringSelectActionComponent(type) {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { selectionActionComponent, labelComponent, channelId: componentStateContext.channelId, containerId: customId, onSubmit: executeStateUpdate, allowEmpty: null };
     const combined = "StringSelectComponentActionSheet:" + customId;
-    const tmp = asyncRequireImpl(12411, dependencyMap.paths);
+    const tmp = asyncRequireImpl(12426, dependencyMap.paths);
     obj2.allowEmpty = InteractionComponentUtils.canSelectBeEmpty(selectionActionComponent, "modal");
     obj.openLazy(tmp, combined, obj2);
   };

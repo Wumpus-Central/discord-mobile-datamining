@@ -1,12 +1,12 @@
-// === Module 8834: AvatarDecorationSampleV2 ===
+// === Module 8839: AvatarDecorationSampleV2 ===
 
-// Module 8834 (AvatarDecorationSampleV2)
+// Module 8839 (AvatarDecorationSampleV2)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import _modDef8835 from "module_8835" /* 8835 */;
-import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8836 */;
+import _modDef8840 from "module_8840" /* 8840 */;
+import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8841 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -14,7 +14,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let c7 = 0.8333333333333334;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles((arg0) => {
   const obj = { avatar: null, solidAvatar: null, avatarDecoration: null };
   const size = { position: "absolute", height: arg0 * c7, width: arg0 * c7, borderRadius: arg0 * c7 / 2, opacity: 0.8, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
@@ -42,7 +42,7 @@ export default function AvatarDecorationSampleV2(arg0) {
   const obj = { style: items, resizeMode: "contain", source: null, accessible: false };
   items[1] = solidAvatar;
   if (null == avatarSource) {
-    avatarSource = _modDef8835;
+    avatarSource = _modDef8840;
   }
   const obj2 = { children: null };
   obj.source = avatarSource;

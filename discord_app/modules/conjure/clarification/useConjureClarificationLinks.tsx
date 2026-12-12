@@ -1,10 +1,10 @@
-// === Module 19391: useConjureClarificationLinks ===
+// === Module 19434: useConjureClarificationLinks ===
 
-// Module 19391 (useConjureClarificationLinks)
+// Module 19434 (useConjureClarificationLinks)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 
@@ -143,7 +143,7 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
             if (tmp.caller === closure_0) {
               tmp9 = name2;
             }
-            let obj = { caller: tmp9, target: null, targetLive: null, targetHasPreview: null, callerHasPreview: null, callerLiveOnVibeyard: false };
+            let obj = { caller: tmp9, target: null, targetLive: null, targetHasPreview: null, callerHasPreview: null, callerHostedExternally: false };
             if (tmp.caller === closure_0) {
               name2 = name;
             }

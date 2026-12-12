@@ -1,8 +1,8 @@
-// === Module 18171: RedesignSettingsReactionsChoiceScreen ===
+// === Module 18209: RedesignSettingsReactionsChoiceScreen ===
 
-// Module 18171 (RedesignSettingsReactionsChoiceScreen)
+// Module 18209 (RedesignSettingsReactionsChoiceScreen)
 import _modDef3279 from "module_3279" /* 3279 */;
-import EffectiveNotifSettingsLayoutDefault from "EffectiveNotifSettingsLayout" /* 18164 */;
+import EffectiveNotifSettingsLayoutDefault from "EffectiveNotifSettingsLayout" /* 18202 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
@@ -21,8 +21,8 @@ export default noop.memo(function RedesignSettingsReactionsChoiceScreen() {
   }, items);
   const node = noop.useMemo(() => {
     const obj2 = { sections: null };
-    const obj = stackNavigation(11869);
-    items = [stackNavigation(18158).buildReactionsChoiceSettingsSection()];
+    const obj = stackNavigation(11882);
+    items = [stackNavigation(18196).buildReactionsChoiceSettingsSection()];
     obj2.sections = items;
     return obj.createList(obj2);
   }, []);

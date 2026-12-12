@@ -7,8 +7,8 @@ import TokenManagerAll from "TokenManager" /* 1098 */;
 import router_utils from "router_utils" /* 1099 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5248 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5250 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
@@ -239,7 +239,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -334,7 +334,7 @@ export default {
               } else {
                 dependencyMap = 0;
                 c5 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } else if (arg0 === 1) {
               c5 = 3;
@@ -430,7 +430,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -679,7 +679,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -819,7 +819,7 @@ export default {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

@@ -1,22 +1,22 @@
-// === Module 17205: QuestDockGestureContext ===
+// === Module 17236: QuestDockGestureContext ===
 
-// Module 17205 (QuestDockGestureContext)
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13004 */;
+// Module 17236 (QuestDockGestureContext)
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13019 */;
 import noop from "module_19" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17202 */;
+import QuestDockStore from "QuestDockStore" /* 17233 */;
 
 const require = fn;
 const QuestDockMode = fn(6106).QuestDockMode;
-const height = fn(17204).QUEST_DOCK_COLLAPSED_HEIGHT;
+const height = fn(17235).QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = fn(21).jsx;
 const obj = { questDockWrapperSpecs: null, windowDimensions: null, activeQuestDockMode: null, minExpandedContentHeight: null };
-let ReanimatedHelperTypes = fn(7443);
+let ReanimatedHelperTypes = fn(7444);
 obj.questDockWrapperSpecs = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, x: 0, y: 0, prevDeltaY: 0 });
-ReanimatedHelperTypes = fn(7443);
+ReanimatedHelperTypes = fn(7444);
 obj.windowDimensions = ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, maxContentHeight: 0, landscape: false });
-ReanimatedHelperTypes = fn(7443);
+ReanimatedHelperTypes = fn(7444);
 obj.activeQuestDockMode = ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED);
-ReanimatedHelperTypes = fn(7443);
+ReanimatedHelperTypes = fn(7444);
 obj.minExpandedContentHeight = ReanimatedHelperTypes.createFakeSharedValue(0);
 const context = noop.createContext(obj);
 let size = fn(2);
@@ -24,12 +24,13 @@ let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDo
 
 export const QuestDockGestureContext = context;
 export const QuestDockGestureContextProvider = noop.memo(function QuestDockGestureContextProviderInner(children) {
+  let creativeId = children.creativeId;
   let size = sharedValue3.useMemo(sharedValue(sharedValue2[6]).getWindowDimensions, []);
   const size1 = { width: size.width, height: size.height, landscape: size.width > size.height, maxContentHeight: size.height };
   sharedValue = sharedValue(sharedValue2[7]).useSharedValue(size1);
   const obj2 = sharedValue(sharedValue2[7]);
-  const tmp = sharedValue;
-  const tmp2 = sharedValue2;
+  const tmp2 = sharedValue;
+  const tmp3 = sharedValue2;
   const youBarHorizontalMargin = sharedValue(sharedValue2[8]).useYouBarHorizontalMargin();
   const obj4 = sharedValue(sharedValue2[8]);
   const safeAreaInsets = sharedValue(sharedValue2[9]).getSafeAreaInsets();
@@ -42,9 +43,12 @@ export const QuestDockGestureContextProvider = noop.memo(function QuestDockGestu
   const sharedValue1 = obj6.useSharedValue(size2);
   const obj8 = sharedValue(sharedValue2[10]);
   const obj9 = sharedValue(sharedValue2[7]);
-  sharedValue2 = obj9.useSharedValue(sharedValue(sharedValue2[10]).isSoftDismissed(QuestDockStore.questDockSoftDismissedAt) ? QuestDockMode.SOFT_DISMISSED : QuestDockMode.COLLAPSED);
+  if (creativeId == null) {
+    creativeId = null;
+  }
+  sharedValue2 = obj9.useSharedValue(sharedValue(sharedValue2[10]).isSoftDismissed(QuestDockStore.getQuestDockSoftDismissedAt(creativeId)) ? QuestDockMode.SOFT_DISMISSED : QuestDockMode.COLLAPSED);
   const obj10 = sharedValue(sharedValue2[10]);
-  sharedValue3 = tmp(tmp2[7]).useSharedValue(children.expandedHeight);
+  sharedValue3 = tmp2(tmp3[7]).useSharedValue(children.expandedHeight);
   items = [sharedValue];
   const effect = obj.useEffect(() => subscribeToWindowDimensionsDefault((arg0) => {
     ({ width, height } = arg0);
@@ -52,6 +56,6 @@ export const QuestDockGestureContextProvider = noop.memo(function QuestDockGestu
     const result = sharedValue.set(size);
   }), items);
   const items1 = [sharedValue, sharedValue1, sharedValue2, sharedValue3];
-  const tmpResult = tmp(tmp2[7]);
+  const tmp2Result = tmp2(tmp3[7]);
   return <context.Provider value={sharedValue3.useMemo(() => ({ windowDimensions: sharedValue, questDockWrapperSpecs: sharedValue1, activeQuestDockMode: sharedValue2, minExpandedContentHeight: sharedValue3 }), items1)}>{children.children}</context.Provider>;
 });

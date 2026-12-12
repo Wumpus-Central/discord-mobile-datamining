@@ -1,6 +1,6 @@
-// === Module 15157: GuildSelector ===
+// === Module 15177: GuildSelector ===
 
-// Module 15157 (GuildSelector)
+// Module 15177 (GuildSelector)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
@@ -12,7 +12,7 @@ const View = fn(17).View;
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { selectorGroup: { display: "flex", flexDirection: "column", gap: 8 }, select: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderRadius: nativeDefault.radii.xs }, label: null, error: null };
 let obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, borderRadius: nativeDefault.radii.xs };
 obj2.label = { color: nativeDefault.colors.TEXT_SUBTLE, fontWeight: "500" };
@@ -41,8 +41,8 @@ export default function GuildSelector(disabled) {
       onGuildChange(dependencyMap[6]).hideActionSheet(GuildSelector);
     };
     obj2.selectedItem = selectedGuildId;
-    obj.openLazy(asyncRequireImpl(9173, dependencyMap.paths), GuildSelector, obj2);
-    const tmp = asyncRequireImpl(9173, dependencyMap.paths);
+    obj.openLazy(asyncRequireImpl(9178, dependencyMap.paths), GuildSelector, obj2);
+    const tmp = asyncRequireImpl(9178, dependencyMap.paths);
   }, items);
   let found = guilds.find((id) => id.id === selectedGuildId);
   let obj = { style: tmp.selectorGroup, children: null };
@@ -67,7 +67,7 @@ export default function GuildSelector(disabled) {
     const intl2 = selectedGuildId(1113).intl;
     name = intl2.string(selectedGuildId(1113).t.oM4E1A);
   }
-  items1[2] = closure_7(selectedGuildId(8247).FormRow, { label: name, disabled: disabled.disabled, trailing: closure_7(selectedGuildId(8247).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback });
+  items1[2] = closure_7(selectedGuildId(8252).FormRow, { label: name, disabled: disabled.disabled, trailing: closure_7(selectedGuildId(8252).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback });
   const obj5 = { style: tmp.label, children: null };
   const intl3 = selectedGuildId(1113).intl;
   obj5.children = intl3.format(selectedGuildId(1113).t.t9Jm9o, {});

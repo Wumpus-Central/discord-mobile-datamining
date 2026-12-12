@@ -1,10 +1,10 @@
-// === Module 10546: WishlistBannerUtils ===
+// === Module 10554: WishlistBannerUtils ===
 
-// Module 10546 (WishlistBannerUtils)
+// Module 10554 (WishlistBannerUtils)
 import _mod19 from "module_19" /* 19 */;
 import util from "util" /* 1113 */;
 import _modDef4989 from "module_4989" /* 4989 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = _mod19.useMemo;

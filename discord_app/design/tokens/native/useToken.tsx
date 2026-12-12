@@ -3,9 +3,9 @@
 // Module 5753 (useToken)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5302 */;
+import native from "native" /* 5304 */;
 
-const SemanticColorContext = obj(5405);
+const SemanticColorContext = obj(5403);
 require = fn;
 const map = new Map();
 const keys = Object.keys(nativeDefault.colors);

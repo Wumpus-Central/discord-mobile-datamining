@@ -1,13 +1,13 @@
-// === Module 19185: ConjureProjectHeaderTitle ===
+// === Module 19232: ConjureProjectHeaderTitle ===
 
-// Module 19185 (ConjureProjectHeaderTitle)
+// Module 19232 (ConjureProjectHeaderTitle)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import Pressables from "Pressables" /* 6865 */;
-import Badge from "Badge" /* 6872 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13903 */;
+import Pressables from "Pressables" /* 6866 */;
+import Badge from "Badge" /* 6873 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13920 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -15,7 +15,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
 const hitSlop = { top: 12, bottom: 12, left: 12, right: 12 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { row: { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, titles: null, titleText: null };
 let obj3 = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 obj2.titles = { flex: 1, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

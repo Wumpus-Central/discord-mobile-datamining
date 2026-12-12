@@ -1,14 +1,14 @@
-// === Module 19283: ConjureAttachmentPills ===
+// === Module 19330: ConjureAttachmentPills ===
 
-// Module 19283 (ConjureAttachmentPills)
+// Module 19330 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19105 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19152 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { attachmentPills: { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_4 }, attachmentPill: null };
 let obj3 = { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_4 };
 obj2.attachmentPill = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.round, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4 };
@@ -43,7 +43,7 @@ export default function ConjureAttachmentPills(projectId) {
       obj.accessibilityLabel = intl.formatToPlainString(closure_1(4381).GtNukg, obj2);
       const obj3 = { variant: "body-xs/medium", color: "text-default", children: id.name };
       obj.children = jsx(projectId(5762).Text, { variant: "body-xs/medium", color: "text-default", children: id.name });
-      let tmp12 = jsx(projectId(6858).Card, {
+      let tmp12 = jsx(projectId(6859).Card, {
         style: closure_1.attachmentPill,
         onPress() {
             return closure_2(id.id);

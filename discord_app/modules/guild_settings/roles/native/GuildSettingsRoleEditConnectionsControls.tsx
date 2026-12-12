@@ -1,6 +1,6 @@
-// === Module 20737: GuildSettingsRoleEditConnectionsControls ===
+// === Module 20782: GuildSettingsRoleEditConnectionsControls ===
 
-// Module 20737 (GuildSettingsRoleEditConnectionsControls)
+// Module 20782 (GuildSettingsRoleEditConnectionsControls)
 import applyDefault from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -10,63 +10,59 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import Pressables from "Pressables" /* 6865 */;
-import TableRadioGroup from "TableRadioGroup" /* 6945 */;
-import TableRadioRow from "TableRadioRow" /* 6948 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6973 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7690 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 13114 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20724 */;
-import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20738 */;
+import Pressables from "Pressables" /* 6866 */;
+import TableRadioGroup from "TableRadioGroup" /* 6946 */;
+import TableRadioRow from "TableRadioRow" /* 6949 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7691 */;
+import InlineNotice from "InlineNotice" /* 8102 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 13129 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20769 */;
+import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20783 */;
 import noop from "module_19" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7630 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20710 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7631 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20755 */;
 
 require = fn;
 function HeaderSection(arg0) {
   ({ clearConnections, locked, hasConnections, hasMembers } = arg0);
-  const tmp = closure_13();
-  let tmp2Result = null;
+  let tmp4 = null;
   if (hasMembers) {
-    const obj = { style: tmp.warningContainer, children: null };
-    const obj2 = { color: nativeDefault.colors.STATUS_WARNING, size: "sm" };
-    items = [refs(CircleErrorIcon.CircleErrorIcon, obj2), ];
-    const obj3 = { variant: "body-xs/medium", style: tmp.warningText, children: null };
+    const obj = { type: "warning", message: null, role: "none" };
     const intl = util.intl;
-    obj3.children = intl.string(util.t["2aFeef"]);
-    items[1] = refs(Text_Text.Text, obj3);
-    obj.children = items;
-    tmp2Result = closure_1_11(View, obj);
+    obj.message = intl.string(util.t["2aFeef"]);
+    tmp4 = refs(InlineNotice.InlineNotice, obj);
   }
-  const items1 = [tmp2Result, ];
-  const obj4 = { style: tmp.headerTitleContainer, children: null };
-  const obj5 = { variant: "body-md/semibold", children: null };
+  items = [tmp4, ];
+  const obj2 = { style: closure_13().headerTitleContainer, children: null };
+  const obj3 = { variant: "body-md/semibold", children: null };
   const intl2 = util.intl;
-  obj5.children = intl2.string(util.t.nMir27);
-  const items2 = [refs(Text_Text.Text, obj5), ];
-  let tmp13Result;
+  obj3.children = intl2.string(util.t.nMir27);
+  const items1 = [refs(Text_Text.Text, obj3), ];
+  let tmp11Result;
   if (hasConnections) {
-    const obj6 = { hitSlop: 8, onPress: clearConnections, disabled: locked, children: null };
-    const obj7 = { variant: "body-sm/medium", color: "text-feedback-critical", children: null };
+    const obj4 = { hitSlop: 8, onPress: clearConnections, disabled: locked, children: null };
+    const obj5 = { variant: "body-sm/medium", color: "text-feedback-critical", children: null };
     const intl3 = util.intl;
-    obj7.children = intl3.string(util.t.ntW1cc);
-    obj6.children = refs(Text_Text.Text, obj7);
-    tmp13Result = refs(Pressables.PressableOpacity, obj6);
+    obj5.children = intl3.string(util.t.ntW1cc);
+    obj4.children = refs(Text_Text.Text, obj5);
+    tmp11Result = refs(Pressables.PressableOpacity, obj4);
   }
-  const obj8 = { children: null };
-  const obj9 = { children: null };
-  items2[1] = tmp13Result;
-  obj4.children = items2;
-  const items3 = [closure_1_11(View, obj4), ];
-  const obj10 = { variant: "body-sm/medium", children: null };
+  const obj6 = { children: null };
+  const obj7 = { children: null };
+  items1[1] = tmp11Result;
+  obj2.children = items1;
+  const items2 = [closure_1_11(View, obj2), ];
+  const obj8 = { variant: "body-sm/medium", children: null };
   const intl4 = util.intl;
-  const obj11 = { helpdeskArticleUrl: HelpdeskUtilsDefault.getArticleURL(HelpdeskArticles.CONNECTION_DETAILS_ADMIN) };
-  obj10.children = intl4.format(util.t.q5f7tK, obj11);
-  items3[1] = refs(Text_Text.Text, obj10);
-  obj9.children = items3;
-  items1[1] = closure_1_11(Stack_Stack.Stack, obj9);
-  obj8.children = items1;
-  return closure_1_11(application_id, obj8);
+  const obj9 = { helpdeskArticleUrl: null };
+  const tmp = closure_13();
+  obj9.helpdeskArticleUrl = HelpdeskUtilsDefault.getArticleURL(HelpdeskArticles.CONNECTION_DETAILS_ADMIN);
+  obj8.children = intl4.format(util.t.q5f7tK, obj9);
+  items2[1] = refs(Text_Text.Text, obj8);
+  obj7.children = items2;
+  items[1] = closure_1_11(Stack_Stack.Stack, obj7);
+  obj6.children = items;
+  return closure_1_11(application_id, obj6);
 }
 function AndOrRadios(setPendingRoleConfigurations) {
   ({ locked, roleConnectionConfigurations } = setPendingRoleConfigurations);
@@ -215,19 +211,18 @@ function AddConnectionButton(locked) {
     obj2.onCompleteIdentityApplication = function onCompleteIdentityApplication(arg0) {
       return closure_1_0(closure_2_9, arg0);
     };
-    obj.openLazy(asyncRequireImpl(20740, dependencyMap.paths), combined, obj2);
+    obj.openLazy(asyncRequireImpl(20785, dependencyMap.paths), combined, obj2);
   };
   return closure_10(components_Button_Button.Button, obj);
 }
 const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
-const Constants = fn(7691);
+const Constants = fn(7692);
 ({ GUILD_ROLE_CONNECTION_APPLICATION_CONNECTION_TYPE: closure_8, GUILD_ROLE_CONNECTION_APPLICATION_IDENTITY_CONNECTION_TYPE: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11, Fragment: closure_12 } = jsxProd);
-const createStyles = fn(5242);
-let obj2 = { formContent: { paddingTop: 16, paddingBottom: 0 }, warningContainer: { display: "flex", flexDirection: "row", alignItems: "center", padding: 8, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_WARNING, borderColor: nativeDefault.colors.STATUS_WARNING, borderWidth: 1, borderRadius: nativeDefault.radii.xs }, warningText: { flex: 1, marginLeft: 10 }, headerTitleContainer: { display: "flex", flexDirection: "row", justifyContent: "space-between" } };
-let closure_13 = createStyles.createStyles(obj2);
+const createStyles = fn(5244);
+let closure_13 = createStyles.createStyles({ formContent: { paddingTop: 16, paddingBottom: 0 }, headerTitleContainer: { display: "flex", flexDirection: "row", justifyContent: "space-between" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/guild_settings/roles/native/GuildSettingsRoleEditConnectionsControls.tsx");
 
@@ -264,9 +259,9 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
     return items;
   });
   if (stateFromStoresArray.length > 1) {
-    AND = tmp2(tmp3[9]).ConnectionConfigurationRuleOperator.OR;
+    AND = tmp2(tmp3[8]).ConnectionConfigurationRuleOperator.OR;
   } else {
-    AND = tmp2(tmp3[9]).ConnectionConfigurationRuleOperator.AND;
+    AND = tmp2(tmp3[8]).ConnectionConfigurationRuleOperator.AND;
   }
   const items3 = [AND, stateFromStoresArray];
   memo = AND.useMemo(() => {
@@ -299,7 +294,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
     num = 0;
   }
   const obj5 = { contentContainerStyle: tmp.formContent, keyboardShouldPersistTaps: "handled", children: null };
-  const obj6 = { spacing: role(stateFromStoresArray[8]).space.PX_24, children: null };
+  const obj6 = { spacing: role(stateFromStoresArray[18]).space.PX_24, children: null };
   const items6 = [
     closure_10(HeaderSection, {
       clearConnections() {
@@ -361,7 +356,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
   const obj9 = {
     handleConnectionTapped(connectionType, applicationId) {
       items = [...memo];
-      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "code", value: false };
+      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "round", value: "<string:134218139>" };
       items.push(obj);
       if (AND === ConnectionsUtils.ConnectionConfigurationRuleOperator.AND) {
         if (0 === items.length) {
@@ -396,6 +391,6 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
   obj9.locked = locked;
   items6[3] = closure_10(AddConnectionButton, obj9);
   obj6.children = items6;
-  obj5.children = closure_11(guild(stateFromStoresArray[14]).Stack, obj6);
+  obj5.children = closure_11(guild(stateFromStoresArray[12]).Stack, obj6);
   return closure_10(guild(stateFromStoresArray[28]).Form, obj5);
 };

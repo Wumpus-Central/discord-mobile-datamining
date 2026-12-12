@@ -1,13 +1,13 @@
-// === Module 18393: useFavoritesGuildHideAction ===
+// === Module 18431: useFavoritesGuildHideAction ===
 
-// Module 18393 (useFavoritesGuildHideAction)
+// Module 18431 (useFavoritesGuildHideAction)
 import router_utils from "router_utils" /* 1099 */;
 import util from "util" /* 1113 */;
 import _modDef3961 from "module_3961" /* 3961 */;
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10794 */;
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10802 */;
 import noop from "module_19" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 
 require = fn;
 const Routes = fn(1071).Routes;

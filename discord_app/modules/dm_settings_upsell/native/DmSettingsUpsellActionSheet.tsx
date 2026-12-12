@@ -1,21 +1,21 @@
-// === Module 20313: DmSettingsUpsellActionSheet ===
+// === Module 20360: DmSettingsUpsellActionSheet ===
 
-// Module 20313 (DmSettingsUpsellActionSheet)
+// Module 20360 (DmSettingsUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15360 */;
-import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20310 */;
-import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20314 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15382 */;
+import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20357 */;
+import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20361 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 }, headerImage: { alignSelf: "center", width: 73, height: 86 }, title: { textAlign: "center", alignSelf: "center", width: 250 }, body: { textAlign: "center" }, guildContainer: null, guildInfo: null, footer: null };
 let obj3 = { paddingVertical: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 };
 obj2.guildContainer = { paddingVertical: nativeDefault.space.PX_16 };
@@ -41,7 +41,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
   if (null != stateFromStores) {
     let obj2 = { startExpanded: true, children: null };
     let obj3 = { style: tmp.container, children: null };
-    const obj4 = { source: stateFromStores(11731), style: tmp.headerImage };
+    const obj4 = { source: stateFromStores(11744), style: tmp.headerImage };
     const items2 = [closure_6(stateFromStores(5958), obj4), , , , , , ];
     const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: null };
     let intl = tmp2(1113).intl;
@@ -60,8 +60,8 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     const obj10 = { style: tmp.guildInfo, children: null };
     const obj11 = { guild: stateFromStores, size: null };
     const tmp11 = stateFromStores(5958);
-    obj11.size = tmp2(6707).GuildIconSizes.SMALL_32;
-    const items4 = [closure_6(stateFromStores(6707), obj11), ];
+    obj11.size = tmp2(6708).GuildIconSizes.SMALL_32;
+    const items4 = [closure_6(stateFromStores(6708), obj11), ];
     const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: stateFromStores.name };
     items4[1] = closure_6(tmp2(5762).Text, obj12);
     obj10.children = items4;
@@ -116,8 +116,8 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     items2[6] = closure_6(tmp2(5762).Text, obj15);
     obj3.children = items2;
     obj2.children = closure_7(View, obj3);
-    tmp6 = closure_6(tmp2(7708).ActionSheet, obj2);
-    const tmp12 = stateFromStores(6707);
+    tmp6 = closure_6(tmp2(7709).ActionSheet, obj2);
+    const tmp12 = stateFromStores(6708);
   }
   return tmp6;
 };

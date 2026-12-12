@@ -1,24 +1,24 @@
-// === Module 11644: ChannelFollowSuccessAlert ===
+// === Module 11657: ChannelFollowSuccessAlert ===
 
-// Module 11644 (ChannelFollowSuccessAlert)
+// Module 11657 (ChannelFollowSuccessAlert)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import _modDef11646 from "module_11646" /* 11646 */;
-import _modDef11648 from "module_11648" /* 11648 */;
-import _modDef11650 from "module_11650" /* 11650 */;
-import _modDef11652 from "module_11652" /* 11652 */;
-import _modDef11654 from "module_11654" /* 11654 */;
-import _modDef11656 from "module_11656" /* 11656 */;
+import _modDef11659 from "module_11659" /* 11659 */;
+import _modDef11661 from "module_11661" /* 11661 */;
+import _modDef11663 from "module_11663" /* 11663 */;
+import _modDef11665 from "module_11665" /* 11665 */;
+import _modDef11667 from "module_11667" /* 11667 */;
+import _modDef11669 from "module_11669" /* 11669 */;
 import noop from "module_19" /* 19 */;
-import metadata_mod from "module_11645" /* 11645 */;
-import metadata_mod from "module_11647" /* 11647 */;
-import metadata_mod from "module_11649" /* 11649 */;
-import metadata_mod from "module_11651" /* 11651 */;
-import metadata_mod from "module_11653" /* 11653 */;
-import metadata_mod from "module_11655" /* 11655 */;
+import metadata_mod from "module_11658" /* 11658 */;
+import metadata_mod from "module_11660" /* 11660 */;
+import metadata_mod from "module_11662" /* 11662 */;
+import metadata_mod from "module_11664" /* 11664 */;
+import metadata_mod from "module_11666" /* 11666 */;
+import metadata_mod from "module_11668" /* 11668 */;
 
 const require = globalThis.__r;
 
@@ -27,32 +27,32 @@ const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
 let metadata = metadata_mod;
 let obj = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj[3] = { uri: _modDef11646 };
+obj[3] = { uri: _modDef11659 };
 let items = [obj, , ];
 let metadata = metadata_mod;
 let obj3 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-let obj2 = { uri: _modDef11646 };
-obj3[3] = { uri: _modDef11648 };
+let obj2 = { uri: _modDef11659 };
+obj3[3] = { uri: _modDef11661 };
 items[1] = obj3;
 let metadata = metadata_mod;
 let obj5 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj4 = { uri: _modDef11648 };
-obj5[3] = { uri: _modDef11650 };
+const obj4 = { uri: _modDef11661 };
+obj5[3] = { uri: _modDef11663 };
 items[2] = obj5;
 let metadata = metadata_mod;
 const obj7 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj6 = { uri: _modDef11650 };
-obj7[3] = { uri: _modDef11652 };
+const obj6 = { uri: _modDef11663 };
+obj7[3] = { uri: _modDef11665 };
 let items1 = [obj7, , ];
 let metadata = metadata_mod;
 const obj9 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj8 = { uri: _modDef11652 };
-obj9[3] = { uri: _modDef11654 };
+const obj8 = { uri: _modDef11665 };
+obj9[3] = { uri: _modDef11667 };
 items1[1] = obj9;
 let metadata = metadata_mod;
 const obj11 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-const obj10 = { uri: _modDef11654 };
-obj11[3] = { uri: _modDef11656 };
+const obj10 = { uri: _modDef11667 };
+obj11[3] = { uri: _modDef11669 };
 items1[2] = obj11;
 const items2 = [
   () => {
@@ -96,7 +96,7 @@ const items2 = [
     return intl.string(util.t.jgC65t);
   }
 ];
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ text: { marginTop: 16, lineHeight: 20, textAlign: "center" }, header: { textAlign: "center" }, image: { alignSelf: "center", marginTop: -72, marginBottom: 16, width: "100%", height: 120, resizeMode: "contain" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/channel_following/native/components/ChannelFollowSuccessAlert.tsx");

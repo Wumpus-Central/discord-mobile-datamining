@@ -1,19 +1,19 @@
-// === Module 13767: HelloWumpusSpotIllustration ===
+// === Module 13783: HelloWumpusSpotIllustration ===
 
-// Module 13767 (HelloWumpusSpotIllustration)
-import assetHelpers from "assetHelpers" /* 6956 */;
-import _modDef13768 from "module_13768" /* 13768 */;
-import _modDef13769 from "module_13769" /* 13769 */;
-import _modDef13770 from "module_13770" /* 13770 */;
+// Module 13783 (HelloWumpusSpotIllustration)
+import assetHelpers from "assetHelpers" /* 6957 */;
+import _modDef13784 from "module_13784" /* 13784 */;
+import _modDef13785 from "module_13785" /* 13785 */;
+import _modDef13786 from "module_13786" /* 13786 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef13768 }, 3: null };
-let obj2 = { uri: _modDef13768 };
-obj[2] = { uri: _modDef13769 };
-const obj3 = { uri: _modDef13769 };
-obj[3] = { uri: _modDef13770 };
+let obj = { 1: null, 2: { uri: _modDef13784 }, 3: null };
+let obj2 = { uri: _modDef13784 };
+obj[2] = { uri: _modDef13785 };
+const obj3 = { uri: _modDef13785 };
+obj[3] = { uri: _modDef13786 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/HelloWumpusSpotIllustration.native.tsx");
 

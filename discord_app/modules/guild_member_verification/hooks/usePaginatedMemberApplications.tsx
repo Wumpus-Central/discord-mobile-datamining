@@ -1,12 +1,12 @@
-// === Module 19028: usePaginatedMemberApplications ===
+// === Module 19068: usePaginatedMemberApplications ===
 
-// Module 19028 (usePaginatedMemberApplications)
+// Module 19068 (usePaginatedMemberApplications)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
-const result = fn(5277).MAX_RESULTS_PER_PAGE * fn(5277).MAX_VISIBLE_PAGES;
+const result = fn(5279).MAX_RESULTS_PER_PAGE * fn(5279).MAX_VISIBLE_PAGES;
 const size = fn(2);
 const result1 = size.fileFinishedImporting("modules/guild_member_verification/hooks/usePaginatedMemberApplications.tsx");
 
@@ -36,7 +36,7 @@ export function usePaginatedMemberApplications(guildId) {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -75,8 +75,8 @@ export function usePaginatedMemberApplications(guildId) {
                   const current4 = dependencyMap.current;
                   current4.add(status);
                   const tmp66 = (function getRequestPaginationParams(after, status, guildId2, status2, flag) {
-                    const tmp2 = status2 === guildId(5277).GuildJoinRequestApplicationStatuses.SUBMITTED;
-                    if (guildId2 === guildId(5277).GuildJoinRequestSortOrders.TIMESTAMP_DESC) {
+                    const tmp2 = status2 === guildId(5279).GuildJoinRequestApplicationStatuses.SUBMITTED;
+                    if (guildId2 === guildId(5279).GuildJoinRequestSortOrders.TIMESTAMP_DESC) {
                       if (!flag) {
                         if (0 !== status.length) {
                           const obj2 = { before: tmp2 ? status[status.length - 1].joinRequestId : status[status.length - 1].actionedAt };
@@ -103,7 +103,7 @@ export function usePaginatedMemberApplications(guildId) {
                   const merged = Object.assign(tmp66);
                   limit = 3;
                   c7 = 1;
-                  const obj6 = { value: guildJoinRequests(6654).fetchGuildJoinRequests(obj5), done: false };
+                  const obj6 = { value: guildJoinRequests(6655).fetchGuildJoinRequests(obj5), done: false };
                   return obj6;
                 }
               }

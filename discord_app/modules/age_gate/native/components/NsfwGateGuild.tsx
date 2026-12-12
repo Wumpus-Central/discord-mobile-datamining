@@ -1,21 +1,21 @@
-// === Module 7728: NsfwGateGuild ===
+// === Module 7729: NsfwGateGuild ===
 
-// Module 7728 (NsfwGateGuild)
+// Module 7729 (NsfwGateGuild)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7730 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7731 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-const NsfwGateSource = fn(7729).NsfwGateSource;
+const NsfwGateSource = fn(7730).NsfwGateSource;
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, HelpdeskArticles: closure_9 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center", padding: 16, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, header: { textAlign: "center", marginBottom: 8 }, description: { textAlign: "center", marginBottom: 16 }, image: { width: 250.66666666666666, height: 167, marginBottom: 16 } };
 let closure_12 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -59,11 +59,11 @@ export default function NsfwGateGuild(guildId) {
     AnalyticsUtilsDefault.track(constants.GUILD_NSFW_GATE_VIEWED, obj2);
   }, items);
   let obj3 = { style: tmp.container, children: null };
-  const items1 = [closure_10(currentUser(6696), {}), , , , , ];
+  const items1 = [closure_10(currentUser(6697), {}), , , , , ];
   const obj4 = { source: null, style: null };
   const obj5 = { uri: null };
   const formatResult = intl3.format(guildId(1113).t.Z12LNW, obj);
-  obj5.uri = currentUser(7732);
+  obj5.uri = currentUser(7733);
   obj4.source = obj5;
   obj4.style = tmp.image;
   items1[1] = closure_10(currentUser(5958), obj4);

@@ -1,19 +1,19 @@
-// === Module 5172: GuildChannelStore ===
+// === Module 5174: GuildChannelStore ===
 
-// Module 5172 (GuildChannelStore)
+// Module 5174 (GuildChannelStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import GatedChannelStore from "GatedChannelStore" /* 5146 */;
-import FavoriteStore from "FavoriteStore" /* 5094 */;
+import GatedChannelStore from "GatedChannelStore" /* 5148 */;
+import FavoriteStore from "FavoriteStore" /* 5096 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -72,7 +72,7 @@ function rebuildGuildChannels(guildId) {
       }
     }
   }
-  obj2 = obj(5116);
+  obj2 = obj(5118);
   const item = id(12).forEach(tmp7, (channel) => {
     channel = channel.channel;
     obj.count = obj.count + 1;
@@ -189,8 +189,8 @@ function hasElevatedPermissions(user, context) {
 function handleFavoritesUpdate() {
   rebuildGuildChannels(closure_1_17);
 }
-let closure_6 = fn(5173).createFavoritesGuildChannelRecord;
-const ChannelRecord = fn(5095);
+let closure_6 = fn(5175).createFavoritesGuildChannelRecord;
+const ChannelRecord = fn(5097);
 ({ isGuildSelectableChannelType: metroImportDefault, GUILD_NON_CATEGORY_CHANNEL_TYPES: closure_8, isGuildVocalChannelType: closure_9, createChannelRecord } = ChannelRecord);
 const Constants = fn(1071);
 ({ FAVORITES: closure_17, ChannelTypes } = Constants);
@@ -280,8 +280,8 @@ prototype["getSFWDefaultChannel"] = function getSFWDefaultChannel(id) {
 prototype["getSelectableChannelIds"] = function getSelectableChannelIds(guildId) {
   return this.getChannels(guildId)[SELECTABLE].map((channel) => channel.channel.id);
 };
-prototype["getSelectableChannels"] = function getSelectableChannels(id) {
-  return this.getChannels(id)[SELECTABLE];
+prototype["getSelectableChannels"] = function getSelectableChannels(arg0) {
+  return this.getChannels(arg0)[SELECTABLE];
 };
 prototype["getVocalChannelIds"] = function getVocalChannelIds(set) {
   return this.getChannels(set)[VOCAL].map((channel) => channel.channel.id);

@@ -3,7 +3,7 @@
 // Module 5596 (getFrontierTuningConfigIfEligible)
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import FrontierTuningExperimentDefault from "FrontierTuningExperiment" /* 5597 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = fn;
 const BoostedGuildTiers = fn(1071).BoostedGuildTiers;

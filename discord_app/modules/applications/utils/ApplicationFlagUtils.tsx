@@ -1,6 +1,6 @@
-// === Module 7901: ApplicationFlagUtils ===
+// === Module 7906: ApplicationFlagUtils ===
 
-// Module 7901 (ApplicationFlagUtils)
+// Module 7906 (ApplicationFlagUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
 

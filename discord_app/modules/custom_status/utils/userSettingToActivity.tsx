@@ -1,11 +1,11 @@
-// === Module 8881: userSettingToActivity ===
+// === Module 8886: userSettingToActivity ===
 
-// Module 8881 (userSettingToActivity)
+// Module 8886 (userSettingToActivity)
 import _mod19 from "module_19" /* 19 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import ActivityTypes from "ActivityTypes" /* 5624 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import EmojiPackStore from "EmojiPackStore" /* 5193 */;
+import EmojiPackStore from "EmojiPackStore" /* 5195 */;
 import size from "module_2" /* 2 */;
 
 function _activityFromSetting(emojiName, stateFromStores) {

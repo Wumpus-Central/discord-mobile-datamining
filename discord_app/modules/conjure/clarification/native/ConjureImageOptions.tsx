@@ -1,22 +1,22 @@
-// === Module 19394: clarification/ConjureImageOptions ===
+// === Module 19437: clarification/ConjureImageOptions ===
 
-// Module 19394 (clarification/ConjureImageOptions)
+// Module 19437 (clarification/ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import useA11yRolesNative from "useA11yRolesNative" /* 5303 */;
+import useA11yRolesNative from "useA11yRolesNative" /* 5305 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import TrashIcon from "TrashIcon" /* 5978 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6805 */;
-import Card from "Card" /* 6858 */;
-import FormCheckbox from "FormCheckbox" /* 6875 */;
-import FormRadio from "FormRadio" /* 6949 */;
-import IconButton from "IconButton" /* 8100 */;
-import openMediaModal from "openMediaModal" /* 8909 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19107 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19392 */;
-import MaximizeIcon2 from "MaximizeIcon" /* 19395 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6806 */;
+import Card from "Card" /* 6859 */;
+import FormCheckbox from "FormCheckbox" /* 6876 */;
+import FormRadio from "FormRadio" /* 6950 */;
+import IconButton from "IconButton" /* 8105 */;
+import openMediaModal from "openMediaModal" /* 8914 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19154 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19435 */;
+import MaximizeIcon2 from "MaximizeIcon" /* 19438 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -206,7 +206,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { row: { flexDirection: "row", gap: nativeDefault.space.PX_8 }, own: null, galleryContent: null, rowTile: null, card: null, ring: null, ringSelected: null, frame: null, frameInert: null, image: null, broken: null, brokenText: null, indicator: null, caption: null, view: null };
 let obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_8 };
 obj2.own = { marginTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8, alignItems: "flex-start" };
@@ -401,7 +401,7 @@ export default function ConjureImageOptions(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -420,7 +420,7 @@ export default function ConjureImageOptions(projectId) {
             closure_128_1 = undefined;
             dependencyMap = 1;
             c3 = 1;
-            const obj5 = { value: tmp2(19396).pickConjurePhotos("photo", 1), done: false };
+            const obj5 = { value: tmp2(19439).pickConjurePhotos("photo", 1), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -434,11 +434,11 @@ export default function ConjureImageOptions(projectId) {
           closure_128_0 = value;
           closure_128_1 = own(closure_128_0, 1)[0];
           if (null != closure_128_1) {
-            closure_129_4.onUpload(tmp2(19396).uploadConjurePickedFile(closure_129_0, closure_128_1));
-            const obj = tmp2(19396);
+            closure_129_4.onUpload(tmp2(19439).uploadConjurePickedFile(closure_129_0, closure_128_1));
+            const obj = tmp2(19439);
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         c3 = tmp;

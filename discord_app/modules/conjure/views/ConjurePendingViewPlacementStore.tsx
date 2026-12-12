@@ -1,10 +1,10 @@
-// === Module 19049: ConjurePendingViewPlacementStore ===
+// === Module 19091: ConjurePendingViewPlacementStore ===
 
-// Module 19049 (ConjurePendingViewPlacementStore)
+// Module 19091 (ConjurePendingViewPlacementStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10856 */;
-import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19050 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10836 */;
+import conjurePendingViewPlacement from "conjurePendingViewPlacement" /* 19092 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 
 require = fn;
@@ -44,7 +44,7 @@ const PersistedStore = initializeDefault.PersistedStore;
 class ConjurePendingViewPlacementStore extends PersistedStore {
 }
 const prototype = ConjurePendingViewPlacementStore.prototype;
-prototype["initialize"] = function initialize(arg0) {
+prototype["initialize"] = function initialize() {
 
 };
 prototype["getState"] = function getState() {

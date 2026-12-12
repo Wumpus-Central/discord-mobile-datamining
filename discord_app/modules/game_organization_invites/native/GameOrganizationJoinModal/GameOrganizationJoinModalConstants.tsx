@@ -1,8 +1,8 @@
-// === Module 12344: GameOrganizationJoinModalConstants ===
+// === Module 12359: GameOrganizationJoinModalConstants ===
 
-// Module 12344 (GameOrganizationJoinModalConstants)
+// Module 12359 (GameOrganizationJoinModalConstants)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11567 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11582 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = GameOrganizationInviteConstants.GAME_ORGANIZATION_JOIN_MODAL_KEY;

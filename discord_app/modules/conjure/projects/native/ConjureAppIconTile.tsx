@@ -1,16 +1,16 @@
-// === Module 11801: ConjureAppIconTile ===
+// === Module 11814: ConjureAppIconTile ===
 
-// Module 11801 (ConjureAppIconTile)
+// Module 11814 (ConjureAppIconTile)
 import Text_Text from "Text/Text" /* 5762 */;
-import AppsIcon from "AppsIcon" /* 6830 */;
-import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 11802 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11804 */;
+import AppsIcon from "AppsIcon" /* 6831 */;
+import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 11815 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 11817 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_5 = createStyles.createStyles((width, width2, backgroundColor, color) => {
   const obj = { tile: null, character: { color, fontSize: Math.round(width / 2), lineHeight: Math.round(0.625 * width) }, glyph: { width: width2, height: width2 } };
   const size = { width, height: width, alignItems: "center", justifyContent: "center", backgroundColor };

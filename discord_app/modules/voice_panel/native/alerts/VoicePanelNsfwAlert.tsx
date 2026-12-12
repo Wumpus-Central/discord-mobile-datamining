@@ -1,12 +1,12 @@
-// === Module 18798: VoicePanelNsfwAlert ===
+// === Module 18838: VoicePanelNsfwAlert ===
 
-// Module 18798 (VoicePanelNsfwAlert)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
+// Module 18838 (VoicePanelNsfwAlert)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = fn;
-const isGuildNSFW = fn(5109).isGuildNSFW;
+const isGuildNSFW = fn(5111).isGuildNSFW;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 const size = fn(2);

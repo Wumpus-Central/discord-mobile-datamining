@@ -1,6 +1,6 @@
-// === Module 9698: VideoQuestUIStore ===
+// === Module 9704: VideoQuestUIStore ===
 
-// Module 9698 (VideoQuestUIStore)
+// Module 9704 (VideoQuestUIStore)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 

@@ -1,13 +1,13 @@
-// === Module 15281: ClipAnalyticsUtils ===
+// === Module 15301: ClipAnalyticsUtils ===
 
-// Module 15281 (ClipAnalyticsUtils)
+// Module 15301 (ClipAnalyticsUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef1412 from "module_1412" /* 1412 */;
 import VideoQualityStats from "VideoQualityStats" /* 5651 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 import ClipsStore from "ClipsStore" /* 2144 */;
 

@@ -1,12 +1,12 @@
-// === Module 19746: useVoiceChannelAppOptions ===
+// === Module 19793: useVoiceChannelAppOptions ===
 
-// Module 19746 (useVoiceChannelAppOptions)
+// Module 19793 (useVoiceChannelAppOptions)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ConjureUtils from "ConjureUtils" /* 7736 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+import ConjureUtils from "ConjureUtils" /* 7737 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 
@@ -60,7 +60,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
   closure_129_3 = memo;
   const items5 = [memo];
   const memo1 = getOrFetchApplication.useMemo(() => application_id.map((application_id) => application_id.application_id), items5);
-  const tmp9 = memo5(7672)(memo1, false);
+  const tmp9 = memo5(7673)(memo1, false);
   closure_129_4 = tmp9;
   let obj3 = require("initialize");
   const tmp8 = memo5;
@@ -134,7 +134,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
     }
     return application_id;
   }), items11);
-  const tmp21 = tmp8(7672)(memo4);
+  const tmp21 = tmp8(7673)(memo4);
   closure_129_11 = tmp21;
   const items12 = [memo3, tmp21];
   memo5 = obj.useMemo(() => closure_1_10.map((application_id, index) => {

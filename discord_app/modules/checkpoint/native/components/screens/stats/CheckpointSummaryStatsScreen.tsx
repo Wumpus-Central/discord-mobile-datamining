@@ -1,6 +1,6 @@
-// === Module 12917: CheckpointSummaryStatsScreen ===
+// === Module 12932: CheckpointSummaryStatsScreen ===
 
-// Module 12917 (CheckpointSummaryStatsScreen)
+// Module 12932 (CheckpointSummaryStatsScreen)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,26 +8,26 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _modDef3567 from "module_3567" /* 3567 */;
 import _modDef3599 from "module_3599" /* 3599 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import CheckpointCardColors from "CheckpointCardColors" /* 6198 */;
 import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6544 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import EmojiDefault from "Emoji" /* 7632 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8217 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8872 */;
-import FlagIcon from "FlagIcon" /* 11172 */;
-import CheckpointScreen from "CheckpointScreen" /* 12855 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12856 */;
-import CheckpointTextDefault from "CheckpointText" /* 12857 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12865 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12887 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12893 */;
-import CheckpointRecapCard from "CheckpointRecapCard" /* 12918 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import EmojiDefault from "Emoji" /* 7633 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8222 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;
+import FlagIcon from "FlagIcon" /* 11185 */;
+import CheckpointScreen from "CheckpointScreen" /* 12870 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12871 */;
+import CheckpointTextDefault from "CheckpointText" /* 12872 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12880 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12902 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 12908 */;
+import CheckpointRecapCard from "CheckpointRecapCard" /* 12933 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import CheckpointStore from "CheckpointStore" /* 12622 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import CheckpointStore from "CheckpointStore" /* 12637 */;
 
 const GuildIconDefault = GuildIcon;
 const CheckpointScreenDefault = CheckpointScreen;
@@ -471,7 +471,7 @@ const PX_32 = nativeDefault.space.PX_32;
 let sum = CHECKPOINT_CONTROL_SIZE + nativeDefault.space.PX_16;
 const PX_242 = nativeDefault.space.PX_24;
 let closure_14 = CHECKPOINT_NAV_HEIGHT + nativeDefault.space.PX_24;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { width: "100%", maxWidth: 400, alignSelf: "center", flexGrow: 1, alignItems: "center", justifyContent: "center", gap: PX_24, paddingBottom: sum }, noDataContainer: { justifyContent: "center", gap: PX_32 }, noDataWideContainer: { flexDirection: "row", maxWidth: "100%" }, heading: { alignSelf: "stretch", gap: nativeDefault.space.PX_8 }, headingLabel: null, wideContainer: null, wideCardClearControls: null, wideHeading: null, wideStats: null, wideStatsExpanded: null, wideRow: null, wideLeftStat: null, wideRightStat: null, stats: null, noDataDescription: null, noDataDescriptionText: null, row: null, stat: null, statNumber: null, item: null, itemName: null, itemIcon: null, guildAcronym: null, emoji: null, textEmoji: null };
 let obj3 = { alignSelf: "stretch", gap: nativeDefault.space.PX_8 };
 obj2.headingLabel = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };

@@ -1,13 +1,13 @@
-// === Module 17444: SettingsAppearancePickerUtils ===
+// === Module 17482: SettingsAppearancePickerUtils ===
 
-// Module 17444 (SettingsAppearancePickerUtils)
+// Module 17482 (SettingsAppearancePickerUtils)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
-import ColorUtils from "ColorUtils" /* 5239 */;
-import utils_ColorDefault from "utils/Color" /* 5240 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15976 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
+import utils_ColorDefault from "utils/Color" /* 5242 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16004 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -142,8 +142,8 @@ function convertCustomBackgroundGradientToAnimatedTheme(theme, prop, prop1) {
     const obj2 = { hex: null, stop: null };
     const hexToRgbResult = ColorUtils.hexToRgb(item);
     const tmp16Result = ColorUtils;
-    const tmp18 = new tmp12(5240)(r, g, b, num8);
-    obj2.hex = tmp16Result.mixColors(tmp72, new tmp12(5240)(r, g, b, num8)).toHexString();
+    const tmp18 = new tmp12(5242)(r, g, b, num8);
+    obj2.hex = tmp16Result.mixColors(tmp72, new tmp12(5242)(r, g, b, num8)).toHexString();
     let num9 = 0;
     if (theme.customThemeSettings.colors.length > 1) {
       num9 = index * (100 / (theme.customThemeSettings.colors.length - 1));

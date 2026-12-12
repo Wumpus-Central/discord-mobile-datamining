@@ -1,22 +1,22 @@
-// === Module 10613: ThemedGradient ===
+// === Module 10621: ThemedGradient ===
 
-// Module 10613 (ThemedGradient)
+// Module 10621 (ThemedGradient)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import ColorUtils from "ColorUtils" /* 5239 */;
-import utils_ColorDefault from "utils/Color" /* 5240 */;
-import shared from "shared" /* 5249 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5411 */;
-import GuildThemePresets from "GuildThemePresets" /* 5414 */;
-import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5416 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
+import utils_ColorDefault from "utils/Color" /* 5242 */;
+import shared from "shared" /* 5251 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5409 */;
+import GuildThemePresets from "GuildThemePresets" /* 5412 */;
+import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5414 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10614 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10622 */;
 import noop from "module_19" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5266 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 
 require = fn;
 function getMixedGradientColor(mixColorOverride) {
@@ -387,7 +387,7 @@ function ActiveGuildThemeGradient(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ softenGradient: { flex: 1 }, linearGradient: { flex: 1 }, absolute: { position: "absolute", top: 0, bottom: 0, left: 0, right: 0 } });
 let angleCenter = { x: 0.5, y: 0.5 };
 let c10 = 0.5;

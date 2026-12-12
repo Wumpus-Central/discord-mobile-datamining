@@ -1,6 +1,6 @@
-// === Module 8997: DiscoverRequestDeadline ===
+// === Module 9002: DiscoverRequestDeadline ===
 
-// Module 8997 (DiscoverRequestDeadline)
+// Module 9002 (DiscoverRequestDeadline)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 let closure_2 = async function _withDiscoverRequestDeadline(arg0, arg1) {
@@ -20,7 +20,7 @@ let closure_2 = async function _withDiscoverRequestDeadline(arg0, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

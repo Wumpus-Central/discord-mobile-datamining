@@ -1,10 +1,10 @@
-// === Module 19670: useFriendRequestCounts ===
+// === Module 19717: useFriendRequestCounts ===
 
-// Module 19670 (useFriendRequestCounts)
+// Module 19717 (useFriendRequestCounts)
 import initialize from "initialize" /* 504 */;
 import _slicedToArray from "module_32" /* 32 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9815 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 
 require = fn;
 const size = fn(2);

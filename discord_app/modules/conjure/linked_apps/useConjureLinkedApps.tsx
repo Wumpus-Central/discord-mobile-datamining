@@ -1,11 +1,11 @@
-// === Module 19119: useConjureLinkedApps ===
+// === Module 19166: useConjureLinkedApps ===
 
-// Module 19119 (useConjureLinkedApps)
-import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+// Module 19166 (useConjureLinkedApps)
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 
@@ -106,7 +106,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         } else {
           c2 = 0;
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       }
       return value;
@@ -217,7 +217,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -309,7 +309,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

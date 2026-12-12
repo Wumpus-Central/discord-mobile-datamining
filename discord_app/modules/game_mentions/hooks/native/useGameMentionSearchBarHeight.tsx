@@ -1,6 +1,6 @@
-// === Module 13376: useGameMentionSearchBarHeight ===
+// === Module 13392: useGameMentionSearchBarHeight ===
 
-// Module 13376 (useGameMentionSearchBarHeight)
+// Module 13392 (useGameMentionSearchBarHeight)
 import _mod17 from "module_17" /* 17 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
 import size from "module_2" /* 2 */;

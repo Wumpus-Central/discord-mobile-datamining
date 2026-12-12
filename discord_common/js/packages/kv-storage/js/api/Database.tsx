@@ -1,10 +1,10 @@
-// === Module 5128: Database ===
+// === Module 5130: Database ===
 
-// Module 5128 (Database)
+// Module 5130 (Database)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
-import TableId from "TableId" /* 5127 */;
-import Host2 from "Host" /* 5129 */;
-import Runtime2 from "Runtime" /* 5130 */;
+import TableId from "TableId" /* 5129 */;
+import Host2 from "Host" /* 5131 */;
+import Runtime2 from "Runtime" /* 5132 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -198,7 +198,7 @@ prototype["instantaneousStateAsync"] = function instantaneousStateAsync() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

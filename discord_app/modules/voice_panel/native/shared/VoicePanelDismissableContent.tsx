@@ -1,21 +1,21 @@
-// === Module 20140: VoicePanelDismissableContent ===
+// === Module 20187: VoicePanelDismissableContent ===
 
-// Module 20140 (VoicePanelDismissableContent)
+// Module 20187 (VoicePanelDismissableContent)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11461 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11474 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 
 const require = globalThis.__r;
 
 require = fn;
 function VoiceControlsNuxActionSheetImporter() {
-  return asyncRequireImpl(20141, dependencyMap.paths);
+  return asyncRequireImpl(20188, dependencyMap.paths);
 }
-const VoicePanelModes = fn(11671).VoicePanelModes;
-const isActivityParticipant = fn(5449).isActivityParticipant;
+const VoicePanelModes = fn(11684).VoicePanelModes;
+const isActivityParticipant = fn(5447).isActivityParticipant;
 const jsx = fn(21).jsx;
 let closure_10 = { code: "(function VoicePanelDismissableContentTsx1(){let[mode,VoicePanelModes,focused]=this.__closure;var _focused$get;return mode.get()===VoicePanelModes.PANEL?(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id:undefined;})" };
 let closure_11 = { code: "(function VoicePanelDismissableContentTsx2(manualId,previousManualId){let[scheduleOnRN,handleFocusChange]=this.__closure;if(manualId!==previousManualId){scheduleOnRN(handleFocusChange,manualId);}})" };
@@ -80,7 +80,7 @@ export default noop.memo(function VoicePanelDismissibleContent() {
   VoicePanelDismissableContentTsx2.__initData = tmp11;
   const animatedReaction = require("module_1659").useAnimatedReaction(VoicePanelDismissableContentTsx1, VoicePanelDismissableContentTsx2);
   if (tmp4[0]) {
-    const items5 = [tmp6(5074).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
+    const items5 = [tmp6(5076).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
     let items6 = items5;
   } else {
     items6 = [];

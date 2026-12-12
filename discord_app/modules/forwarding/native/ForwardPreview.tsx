@@ -1,6 +1,6 @@
-// === Module 14743: ForwardPreview ===
+// === Module 14762: ForwardPreview ===
 
-// Module 14743 (ForwardPreview)
+// Module 14762 (ForwardPreview)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -9,16 +9,16 @@ import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
 import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6195 */;
-import ImageIcon from "ImageIcon" /* 6811 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8692 */;
-import ClipView from "ClipView" /* 8837 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9450 */;
-import ChatItemDefault from "ChatItem" /* 10053 */;
-import AttachmentIcon2 from "AttachmentIcon" /* 10057 */;
-import ImagesIcon2 from "ImagesIcon" /* 13541 */;
-import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14744 */;
-import MosaicMediaType from "MosaicMediaType" /* 14745 */;
-import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14746 */;
+import ImageIcon from "ImageIcon" /* 6812 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8697 */;
+import ClipView from "ClipView" /* 8842 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9455 */;
+import ChatItemDefault from "ChatItem" /* 10060 */;
+import AttachmentIcon2 from "AttachmentIcon" /* 10064 */;
+import ImagesIcon2 from "ImagesIcon" /* 13557 */;
+import ForwardPreviewUtils from "ForwardPreviewUtils" /* 14763 */;
+import MosaicMediaType from "MosaicMediaType" /* 14764 */;
+import CheckpointForwardPreviewDefault from "CheckpointForwardPreview" /* 14765 */;
 import noop from "module_19" /* 19 */;
 
 const ClipViewDefault = ClipView;
@@ -33,7 +33,7 @@ function MessagePreview(content) {
     TEXT_SUBTLE = tmp(575).colors.TEXT_SUBTLE;
   }
   const tmp3 = useThemeDefault();
-  const tmp4 = attachmentCount(5242).createNativeStyleProperties({ seeMoreLabelColor: TEXT_SUBTLE })(tmp3);
+  const tmp4 = attachmentCount(5244).createNativeStyleProperties({ seeMoreLabelColor: TEXT_SUBTLE })(tmp3);
   importDefault = tmp4;
   items = [tmp4.seeMoreLabelColor, attachmentCount];
   const callback = noop.useCallback((message) => {
@@ -51,7 +51,7 @@ function MessagePreview(content) {
     return obj;
   }, []);
   const obj2 = { pointerEvents: "none", horizontalOffset: 0, modifyRow: callback, message: null, rowGenerator: null };
-  let obj = attachmentCount(5242);
+  let obj = attachmentCount(5244);
   const obj3 = { messageSnapshots: [], content: content.contentMessage.content };
   obj2.message = message.merge(obj3);
   obj2.rowGenerator = memo;
@@ -61,7 +61,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
 let c7 = 56;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { forwardPreview: { flexDirection: "row", gap: nativeDefault.space.PX_12, alignItems: "center" }, quote: null, contentWrapper: null, attachmentPreview: null, attachmentPreviewVideo: null, videoThumbnail: null, playIcon: null, attachmentPreviewOverflow: null, overflowCount: null, attachmentRow: null, largeIcon: null };
 let size = { width: 4, height: "100%", backgroundColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: 2 };
 obj2.quote = size;

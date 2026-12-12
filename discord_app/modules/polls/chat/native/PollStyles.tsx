@@ -1,9 +1,9 @@
-// === Module 12101: PollStyles ===
+// === Module 12117: PollStyles ===
 
-// Module 12101 (PollStyles)
+// Module 12117 (PollStyles)
 import _mod6015 from "module_6015" /* 6015 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12102 */;
-import PollMessageChatDataTypes from "PollMessageChatDataTypes" /* 12103 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12118 */;
+import PollMessageChatDataTypes from "PollMessageChatDataTypes" /* 12119 */;
 import size from "module_2" /* 2 */;
 
 function normal(border, config) {

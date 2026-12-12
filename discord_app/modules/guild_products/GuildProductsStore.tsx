@@ -1,6 +1,6 @@
-// === Module 15656: GuildProductsStore ===
+// === Module 15678: GuildProductsStore ===
 
-// Module 15656 (GuildProductsStore)
+// Module 15678 (GuildProductsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -10,8 +10,11 @@ const FetchState = { NOT_FETCHED: 0, [0]: "NOT_FETCHED", FETCHING: 1, [1]: "FETC
 let closure_3 = {};
 let closure_4 = {};
 let closure_5 = {};
-let closure_6 = 10 * DurationsDefault.Millis.MINUTE;
-const secondaryIndexMap = new fn(5169).SecondaryIndexMap((guild_id) => {
+let closure_6 = {};
+let c7 = 0;
+let closure_8 = {};
+let closure_9 = 10 * DurationsDefault.Millis.MINUTE;
+const secondaryIndexMap = new fn(5171).SecondaryIndexMap((guild_id) => {
   items = ["guild:" + guild_id.guild_id];
   if (guild_id.published) {
     const _HermesInternal = HermesInternal;
@@ -27,7 +30,7 @@ const secondaryIndexMap = new fn(5169).SecondaryIndexMap((guild_id) => {
   }
   return diff;
 });
-let closure_8 = [];
+let closure_11 = [];
 const Store = initializeDefault.Store;
 class GuildProductsStore extends Store {
 }
@@ -39,12 +42,22 @@ prototype["getGuildProductsForGuildFetchState"] = function getGuildProductsForGu
   }
   return NOT_FETCHED;
 };
+prototype["hasLoadedGuildProductsForGuild"] = function hasLoadedGuildProductsForGuild(arg0) {
+  return true === closure_6[arg0];
+};
+prototype["getGuildProductsRevision"] = function getGuildProductsRevision(arg0) {
+  let num = closure_8[arg0];
+  if (num == null) {
+    num = 0;
+  }
+  return num;
+};
 prototype["getGuildProduct"] = function getGuildProduct(arg0) {
   return secondaryIndexMap.get(arg0);
 };
 prototype["getGuildProductsForGuild"] = function getGuildProductsForGuild(arg0, arg1) {
   if (null == arg0) {
-    let values = closure_8;
+    let values = closure_11;
   } else {
     const _HermesInternal = HermesInternal;
     if (tmp) {
@@ -69,7 +82,7 @@ prototype["isGuildProductsCacheExpired"] = function isGuildProductsCacheExpired(
   if (num == null) {
     num = 0;
   }
-  return timestamp - num > closure_6;
+  return timestamp - num > closure_9;
 };
 GuildProductsStore.displayName = "GuildProductsStore";
 const guildProductsStore = new GuildProductsStore(DispatcherDefault, {
@@ -78,37 +91,62 @@ const guildProductsStore = new GuildProductsStore(DispatcherDefault, {
     closure_3 = {};
     closure_4 = {};
     closure_5 = {};
+    closure_6 = {};
+    closure_8 = {};
   },
   GUILD_PRODUCTS_FETCH: function handleFetchGuildProducts(guildId) {
     guildId = guildId.guildId;
     closure_3[guildId] = obj.FETCHING;
+    closure_6[guildId] = false;
     items = [...secondaryIndexMap.values("guild:" + guildId)];
     const item = items.forEach((id) => {
       set.delete(id.id);
     });
+    const sum = c7 + 1;
+    c7 = sum;
+    closure_8[guildId] = sum;
   },
   GUILD_PRODUCTS_FETCH_SUCCESS: function handleFetchProductsSuccess(arg0) {
     ({ guildId, products } = arg0);
     closure_3[guildId] = obj.FETCHED;
     closure_5[guildId] = Date.now();
+    closure_6[guildId] = true;
     const item = products.forEach((id) => {
       const result = secondaryIndexMap.set(id.id, id);
       closure_1_4[id.id] = constants.FETCHED;
     });
+    const sum = c7 + 1;
+    c7 = sum;
+    closure_8[guildId] = sum;
   },
   GUILD_PRODUCTS_FETCH_FAILURE: function handleFetchProductsFailure(guildId) {
-    closure_3[guildId.guildId] = obj.FETCHED;
+    guildId = guildId.guildId;
+    closure_3[guildId] = obj.FETCHED;
+    closure_6[guildId] = false;
   },
   GUILD_PRODUCT_CREATE: function handleCreateProduct(product) {
     product = product.product;
     const result = secondaryIndexMap.set(product.id, product);
+    const sum = c7 + 1;
+    c7 = sum;
+    closure_8[product.guild_id] = sum;
   },
   GUILD_PRODUCT_UPDATE: function handleUpdateProduct(product) {
     product = product.product;
     const result = secondaryIndexMap.set(product.id, product);
+    const sum = c7 + 1;
+    c7 = sum;
+    closure_8[product.guild_id] = sum;
   },
   GUILD_PRODUCT_DELETE: function handleDeleteProduct(productId) {
-    secondaryIndexMap.delete(productId.productId);
+    productId = productId.productId;
+    value = secondaryIndexMap.get(productId);
+    secondaryIndexMap.delete(productId);
+    if (null != value) {
+      const sum = c7 + 1;
+      c7 = sum;
+      closure_8[value.guild_id] = sum;
+    }
   },
   GUILD_PRODUCT_FETCH: function handleFetchGuildProduct(productId) {
     closure_4[productId.productId] = obj.FETCHING;
@@ -117,12 +155,21 @@ const guildProductsStore = new GuildProductsStore(DispatcherDefault, {
     product = product.product;
     closure_4[product.id] = obj.FETCHED;
     const result = secondaryIndexMap.set(product.id, product);
+    const sum = c7 + 1;
+    c7 = sum;
+    closure_8[product.guild_id] = sum;
   },
   GUILD_PRODUCT_FETCH_FAILURE: function handleFetchProductFailure(productId) {
     productId = productId.productId;
     closure_4[productId] = obj.FETCHED;
     if (404 === productId.error.status) {
+      value = secondaryIndexMap.get(productId);
       secondaryIndexMap.delete(productId);
+      if (null != value) {
+        const sum = c7 + 1;
+        c7 = sum;
+        closure_8[value.guild_id] = sum;
+      }
     }
   }
 });

@@ -1,15 +1,15 @@
-// === Module 19426: ConjureSetupAskBar ===
+// === Module 19469: ConjureSetupAskBar ===
 
-// Module 19426 (ConjureSetupAskBar)
+// Module 19469 (ConjureSetupAskBar)
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19292 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19339 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { bar: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_4 }, label: null };
 let obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_4 };
 obj2.label = { flex: 1, flexDirection: "row", flexWrap: "wrap", alignItems: "baseline", columnGap: nativeDefault.space.PX_8 };
@@ -40,10 +40,10 @@ export default function ConjureSetupAskBar(onPress) {
   obj6.text = intl3.string(ask(4381).OCzOAI);
   obj6.onPress = callback;
   items2[1] = closure_5(projectId(5776).Button, obj6);
-  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6940).XSmallIcon, { size: "sm" }), onPress: onPress.onDismiss, accessibilityLabel: null };
+  const obj7 = { variant: "tertiary", size: "sm", icon: closure_5(projectId(6941).XSmallIcon, { size: "sm" }), onPress: onPress.onDismiss, accessibilityLabel: null };
   const intl4 = projectId(1113).intl;
   obj7.accessibilityLabel = intl4.string(ask(4381)["920tul"]);
-  items2[2] = closure_5(projectId(8100).IconButton, obj7);
+  items2[2] = closure_5(projectId(8105).IconButton, obj7);
   obj.children = items2;
-  return closure_6(ask(19090), obj);
+  return closure_6(ask(19132), obj);
 };

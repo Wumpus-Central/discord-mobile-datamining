@@ -1,6 +1,6 @@
-// === Module 12024: ? ===
+// === Module 12040: ? ===
 
-// Module 12024
+// Module 12040
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/plant_vase.png.js");

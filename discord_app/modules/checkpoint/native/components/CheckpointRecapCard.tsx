@@ -1,14 +1,14 @@
-// === Module 12918: CheckpointRecapCard ===
+// === Module 12933: CheckpointRecapCard ===
 
-// Module 12918 (CheckpointRecapCard)
+// Module 12933 (CheckpointRecapCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6540 */;
-import CheckpointCardFrameDefault from "CheckpointCardFrame" /* 12636 */;
-import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12641 */;
-import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12643 */;
-import CheckpointShareCardYearDefault from "CheckpointShareCardYear" /* 12644 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12675 */;
+import CheckpointCardFrameDefault from "CheckpointCardFrame" /* 12651 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12656 */;
+import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12658 */;
+import CheckpointShareCardYearDefault from "CheckpointShareCardYear" /* 12659 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12690 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -52,8 +52,8 @@ export default function CheckpointRecapCard(character) {
   const obj3 = character(6198);
   const obj6 = { path: null, x: null, color: null };
   const tmpResult = CheckpointCardFrameDefault;
-  obj6.path = character(12644).YEAR_PATH;
-  obj6.x = 200 - character(12644).YEAR_WIDTH;
+  obj6.path = character(12659).YEAR_PATH;
+  obj6.x = 200 - character(12659).YEAR_WIDTH;
   obj6.color = obj3.getCardColors(characterCardColorPalette).primaryBackgroundColor;
   obj5.children = jsx(CheckpointShareCardYearDefault, { path: null, x: null, color: null });
   obj4.children = <tmpResult images={tmp3} cardColorPalette={characterCardColorPalette} canvasWidth={200} canvasHeight={268} scale={bound} clydeSize={28} characterLayout={rect}>{null}</tmpResult>;

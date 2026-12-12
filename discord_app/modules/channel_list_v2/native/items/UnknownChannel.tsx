@@ -1,13 +1,13 @@
-// === Module 18496: UnknownChannel ===
+// === Module 18536: UnknownChannel ===
 
-// Module 18496 (UnknownChannel)
+// Module 18536 (UnknownChannel)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10674 */;
-import ChannelItemDefault from "ChannelItem" /* 18373 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
+import ChannelItemDefault from "ChannelItem" /* 18411 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -20,7 +20,7 @@ function handlePress() {
 }
 const UnreadSetting = fn(6101).UnreadSetting;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { marginVertical: fn(5799).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md } };
 let closure_6 = createStyles.createStyles(obj);
 const obj3 = { marginVertical: fn(5799).CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };

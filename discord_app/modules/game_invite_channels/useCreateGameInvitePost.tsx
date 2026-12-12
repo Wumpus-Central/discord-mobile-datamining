@@ -1,19 +1,19 @@
-// === Module 13836: useCreateGameInvitePost ===
+// === Module 13852: useCreateGameInvitePost ===
 
-// Module 13836 (useCreateGameInvitePost)
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12251 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12473 */;
+// Module 13852 (useCreateGameInvitePost)
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12267 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12488 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7802 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
-import SlowmodeStore from "SlowmodeStore" /* 9979 */;
+import LocalActivityStore from "LocalActivityStore" /* 7803 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
+import SlowmodeStore from "SlowmodeStore" /* 9986 */;
 
 require = fn;
-const SlowmodeType = fn(9979).SlowmodeType;
+const SlowmodeType = fn(9986).SlowmodeType;
 const ActivityActionTypes = fn(1071).ActivityActionTypes;
-const ChannelFlags = fn(5098).ChannelFlags;
+const ChannelFlags = fn(5100).ChannelFlags;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/game_invite_channels/useCreateGameInvitePost.tsx");
 
@@ -129,7 +129,7 @@ export function useCreateGameInvitePost(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

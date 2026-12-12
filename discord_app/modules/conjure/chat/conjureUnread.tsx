@@ -1,13 +1,13 @@
-// === Module 7818: conjureUnread ===
+// === Module 7820: conjureUnread ===
 
-// Module 7818 (conjureUnread)
+// Module 7820 (conjureUnread)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectMute from "conjureProjectMute" /* 7819 */;
+import conjureProjectMute from "conjureProjectMute" /* 7821 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 

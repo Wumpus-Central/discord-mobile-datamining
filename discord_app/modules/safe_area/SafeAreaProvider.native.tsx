@@ -1,6 +1,6 @@
-// === Module 16528: SafeAreaProvider ===
+// === Module 16557: SafeAreaProvider ===
 
-// Module 16528 (SafeAreaProvider)
+// Module 16557 (SafeAreaProvider)
 import ReactBatchUpdates from "ReactBatchUpdates" /* 1265 */;
 import SafeAreaConstants from "SafeAreaConstants" /* 1636 */;
 import _mod1637 from "module_1637" /* 1637 */;

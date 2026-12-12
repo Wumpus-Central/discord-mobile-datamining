@@ -1,11 +1,11 @@
-// === Module 9965: ApplicationFrecencyStore ===
+// === Module 9972: ApplicationFrecencyStore ===
 
-// Module 9965 (ApplicationFrecencyStore)
+// Module 9972 (ApplicationFrecencyStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FrecencyDefault from "Frecency" /* 5465 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import FrecencyDefault from "Frecency" /* 5463 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 
 function handleUserSettingsProtoStoreChange() {

@@ -1,20 +1,20 @@
-// === Module 8092: AgeVerificationOtherWindowScreen ===
+// === Module 8097: AgeVerificationOtherWindowScreen ===
 
-// Module 8092 (AgeVerificationOtherWindowScreen)
+// Module 8097 (AgeVerificationOtherWindowScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3603 from "module_3603" /* 3603 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7340 */;
-import ModalScreen from "ModalScreen" /* 8042 */;
-import ModalContent from "ModalContent" /* 8044 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7341 */;
+import ModalScreen from "ModalScreen" /* 8047 */;
+import ModalContent from "ModalContent" /* 8049 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_5 = createStyles.createStyles({ container: { flex: 1, alignSelf: "stretch" }, text: { textAlign: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/age_assurance/native/AgeVerificationOtherWindowScreen.tsx");

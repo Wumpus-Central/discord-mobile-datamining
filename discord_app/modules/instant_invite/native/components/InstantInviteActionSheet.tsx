@@ -1,20 +1,20 @@
-// === Module 10728: InstantInviteActionSheet ===
+// === Module 10736: InstantInviteActionSheet ===
 
-// Module 10728 (InstantInviteActionSheet)
+// Module 10736 (InstantInviteActionSheet)
 import nativeDefault from "native" /* 575 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10720 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10729 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 10730 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10737 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10738 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10721 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10729 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 
 require = fn;
 function Loading() {
@@ -36,7 +36,7 @@ get_ActivityIndicator = fn(17);
 const Permissions = fn(1071).Permissions;
 const jsxProd = fn(21);
 ({ jsx: closure_12, Fragment: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { placeholderHeader: null, placeholderLabel: null, errorEmptyState: null, searchAndShareContainer: null, inviteAgeText: null, shareApps: null };
 let size = { height: 16, width: "80%", margin: 16, marginBottom: 8, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED };
 obj2.placeholderHeader = size;

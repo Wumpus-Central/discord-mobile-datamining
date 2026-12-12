@@ -1,6 +1,6 @@
-// === Module 15537: VoiceEngineStreamingManager ===
+// === Module 15559: VoiceEngineStreamingManager ===
 
-// Module 15537 (VoiceEngineStreamingManager)
+// Module 15559 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -9,16 +9,16 @@ import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
 import inject from "inject" /* 2139 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import StreamActionCreators from "StreamActionCreators" /* 12007 */;
-import useScreenshareUtils from "useScreenshareUtils" /* 12298 */;
-import PushNotificationDefault from "PushNotification" /* 13399 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15538 */;
+import StreamActionCreators from "StreamActionCreators" /* 12023 */;
+import useScreenshareUtils from "useScreenshareUtils" /* 12313 */;
+import PushNotificationDefault from "PushNotification" /* 13415 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15560 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 
 require = fn;
@@ -48,7 +48,7 @@ let closure_16 = async function _handleThumbnailUpload() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -118,8 +118,8 @@ const Constants = fn(1071);
 ({ Base64JPEGPrefix: metroImportDefault, Endpoints: closure_8, NOOP_NULL: closure_9, IOS_BUNDLE_ID: closure_10 } = Constants);
 let obj2 = new LoggerDefault("VoiceEngineStreamingManager");
 obj2.enableNativeLogger(true);
-const timeout = new fn(5085).Timeout();
-const timeout1 = new fn(5085).Timeout();
+const timeout = new fn(5087).Timeout();
+const timeout1 = new fn(5087).Timeout();
 let closure_14 = [];
 const voiceChannelId = SelectedChannelStore.getVoiceChannelId();
 class VoiceEngineStreamingManager extends tmp6 {
@@ -158,7 +158,7 @@ prototype["_initialize"] = function _initialize() {
     channel = channel.getChannel(voiceChannelId.getVoiceChannelId());
     if (null != channel) {
       const guildId = channel.getGuildId();
-      currentUserActiveStream(12007).startStream(guildId, channel.id, { sourceId: "screen:0" });
+      currentUserActiveStream(12023).startStream(guildId, channel.id, { sourceId: "screen:0" });
       currentUserActiveStream = authStore.getCurrentUserActiveStream();
       if (null != currentUserActiveStream) {
         const tmp2Result = closure_1(5805);
@@ -176,7 +176,7 @@ prototype["_initialize"] = function _initialize() {
         }
         const tmp9Result = tmp9(5823);
       }
-      obj2 = currentUserActiveStream(12007);
+      obj2 = currentUserActiveStream(12023);
       tmp9 = currentUserActiveStream;
     } else {
       const intl = currentUserActiveStream(1113).intl;

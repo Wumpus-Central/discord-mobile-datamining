@@ -1,10 +1,10 @@
-// === Module 16818: WebAuthnRegisterStep ===
+// === Module 16847: WebAuthnRegisterStep ===
 
-// Module 16818 (WebAuthnRegisterStep)
+// Module 16847 (WebAuthnRegisterStep)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7329 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7330 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -42,7 +42,7 @@ get_ActivityIndicator = fn(17);
 const UserSettingsSections = fn(1071).UserSettingsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { scrollContent: { flexGrow: 1 }, flexContainer: { flexGrow: 1, flexDirection: "column", alignItems: "stretch", justifyContent: "space-between", marginLeft: 16, marginRight: 16, marginTop: 16 }, centerFlex: { display: "flex", alignItems: "center" }, margin: { marginTop: 16, textAlign: "center" }, radioItem: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderRadius: nativeDefault.radii.md } };
 let closure_10 = createStyles.createStyles(obj2);
 let obj4 = { PASSKEY_CREDENTIAL_MANAGER: 0, [0]: "PASSKEY_CREDENTIAL_MANAGER", PASSKEY_DEVICE: 1, [1]: "PASSKEY_DEVICE", OTHER_AND_ANDROID_NONDISCOVERABLE: 2, [2]: "OTHER_AND_ANDROID_NONDISCOVERABLE" };
@@ -73,11 +73,11 @@ export default function WebAuthnRegisterStep() {
   const items2 = [onRegisterSuccess, tmp11, tmp8];
   closure_6 = obj2.useMemo(() => ({ onRegisterSuccess, setError, setRegistering }), items2);
   const obj3 = navigation(1381);
-  const announceError = navigation(16819).useAnnounceError(tmp10);
+  const announceError = navigation(16848).useAnnounceError(tmp10);
   obj4 = { contentContainerStyle: tmp4.scrollContent, alwaysBounceVertical: false, children: null };
   const rect = { bottom: true, left: true, right: true, style: tmp4.flexContainer, children: null };
   obj5 = { style: tmp4.centerFlex, children: null };
-  const items3 = [closure_8(navigation(16820).KeyImage, {}), , ];
+  const items3 = [closure_8(navigation(16849).KeyImage, {}), , ];
   const obj6 = { style: tmp4.margin, variant: "body-md/normal", children: null };
   const intl = tmp(1113).intl;
   const string = intl.string;
@@ -124,6 +124,6 @@ export default function WebAuthnRegisterStep() {
   };
   items4[2] = closure_8(navigation(6092).ButtonGroup, obj9);
   rect.children = items4;
-  obj4.children = closure_9(navigation(7624).SafeAreaPaddingView, rect);
+  obj4.children = closure_9(navigation(7625).SafeAreaPaddingView, rect);
   return closure_8(closure_5, obj4);
 };

@@ -1,18 +1,18 @@
-// === Module 17876: DevToolsCampaignsScreen ===
+// === Module 17914: DevToolsCampaignsScreen ===
 
-// Module 17876 (DevToolsCampaignsScreen)
+// Module 17914 (DevToolsCampaignsScreen)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6701 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import TextInput from "TextInput" /* 6969 */;
-import ActionSheet from "ActionSheet" /* 7708 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9679 */;
-import useCampaignDevTools from "useCampaignDevTools" /* 17877 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17880 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6702 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import TextInput from "TextInput" /* 6970 */;
+import ActionSheet from "ActionSheet" /* 7709 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9685 */;
+import useCampaignDevTools from "useCampaignDevTools" /* 17915 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17918 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -21,7 +21,7 @@ const require = globalThis.__r;
 
 require = fn;
 function CampaignPicker() {
-  const tmp2 = loading(17877)();
+  const tmp2 = loading(17915)();
   ({ select: require, error, loading } = tmp2);
   ({ campaignsLoading, componentsLoading } = tmp2);
   ({ campaigns, selectedId, reload } = tmp2);
@@ -81,7 +81,7 @@ function CampaignPicker() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -113,7 +113,7 @@ function CampaignPicker() {
                   const obj = disabled(dependencyMap[15]);
                 }
                 c2 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp11) {
               c2 = tmp;
@@ -132,7 +132,7 @@ function NitroPicker() {
   let obj = { dismissAccessibilityLabel: "Dismiss Nitro status picker", children: null };
   const obj2 = { hasIcons: false, title: "Nitro status", children: null };
   const NITRO_OPTIONS = useCampaignDevTools.NITRO_OPTIONS;
-  obj2.children = NITRO_OPTIONS.map((label) => closure_7(label(6856).TableRow, {
+  obj2.children = NITRO_OPTIONS.map((label) => closure_7(label(6857).TableRow, {
     label: label.label,
     onPress() {
       require("useCampaignDevTools").setCampaignNitro(label.value);
@@ -146,7 +146,7 @@ function NitroPicker() {
 const ScrollView = fn(17).ScrollView;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { content: { padding: nativeDefault.space.PX_16 }, dismissalDetails: { flex: 1, minWidth: 0 }, variantDetails: { flex: 1, minWidth: 0 } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

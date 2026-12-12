@@ -11,9 +11,9 @@ import _modDef6046 from "module_6046" /* 6046 */;
 import _modDef6047 from "module_6047" /* 6047 */;
 import _modDef6048 from "module_6048" /* 6048 */;
 import PremiumPill from "PremiumPill" /* 6049 */;
-import PremiumImages from "PremiumImages" /* 10149 */;
-import PremiumImage from "PremiumImage" /* 10150 */;
-import _modDef10242 from "module_10242" /* 10242 */;
+import PremiumImages from "PremiumImages" /* 10156 */;
+import PremiumImage from "PremiumImage" /* 10157 */;
+import _modDef10249 from "module_10249" /* 10249 */;
 import noop from "module_19" /* 19 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -25,7 +25,7 @@ const PremiumConstants = fn(1391);
 const getPremiumGradientColor = fn(6043).getPremiumGradientColor;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { header: { height: 112, justifyContent: "center", alignItems: "center" }, logoContainer: { position: "absolute", top: 16, left: 16 }, imgWumpus: { position: "absolute", height: 90 }, imgWumpusRight: null, imgWumpusBottom: { bottom: 0 }, discountPill: { marginTop: 10 } };
 let obj3 = { transform: null };
 let items = [{ scaleX: -1 }];
@@ -102,7 +102,7 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     } else if (TIER_0.TIER_1 === premiumType) {
       tier1Wumpus = PremiumImages.PremiumImages.tier1Wumpus;
     } else if (TIER_0.TIER_2 === premiumType) {
-      tier1Wumpus = _modDef10242;
+      tier1Wumpus = _modDef10249;
     }
     const obj7 = { image: tier1Wumpus, style: null, resizeMode: "contain" };
     const items2 = [tmp.imgWumpus, ];

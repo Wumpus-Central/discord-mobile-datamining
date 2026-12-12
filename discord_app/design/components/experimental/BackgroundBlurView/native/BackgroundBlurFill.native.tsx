@@ -1,6 +1,6 @@
-// === Module 8251: BackgroundBlurFill ===
+// === Module 8256: BackgroundBlurFill ===
 
-// Module 8251 (BackgroundBlurFill)
+// Module 8256 (BackgroundBlurFill)
 import nativeDefault from "native" /* 575 */;
 import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5747 */;
 import VisualEffectView from "VisualEffectView" /* 5748 */;
@@ -13,13 +13,13 @@ require = fn;
 let StyleSheet = fn(17).StyleSheet;
 const jsx = fn(21).jsx;
 const BLACK = nativeDefault.unsafe_rawColors.BLACK;
-let ColorUtils = fn(5239);
+let ColorUtils = fn(5241);
 let closure_6 = ColorUtils.hexWithOpacity(BLACK, 0);
-ColorUtils = fn(5239);
+ColorUtils = fn(5241);
 let closure_7 = ColorUtils.hexWithOpacity(BLACK, 0.2);
-ColorUtils = fn(5239);
+ColorUtils = fn(5241);
 let closure_8 = ColorUtils.hexWithOpacity(BLACK, 0.4);
-ColorUtils = fn(5239);
+ColorUtils = fn(5241);
 let closure_9 = ColorUtils.hexWithOpacity(BLACK, 0.5);
 let closure_10 = { code: "(function BackgroundBlurFillNativeTsx1(){let[withSpring,interpolateColor,pressed,fallbackColor,fallbackColorPressed,ON_PRESS_SPRING]=this.__closure;return{backgroundColor:withSpring(interpolateColor(pressed.get(),[0,1],[fallbackColor,fallbackColorPressed]),ON_PRESS_SPRING,'animate-always')};})" };
 let closure_11 = { code: "(function BackgroundBlurFillNativeTsx2(){let[shouldUseFallback,withSpring,interpolateColor,pressed,restingTint,pressedTint,ON_PRESS_SPRING]=this.__closure;return{tintColor:shouldUseFallback?undefined:withSpring(interpolateColor(pressed.get(),[0,1],[restingTint,pressedTint]),ON_PRESS_SPRING,'animate-always')};})" };
@@ -49,7 +49,7 @@ export function BackgroundBlurFill(arg0) {
   if (tintColor == null) {
     tintColor = noop.useMemo(() => VisualEffectView.isBlurThemeLight(blurTheme) ? closure_6 : closure_8, items1);
   }
-  obj = blurTheme(5302);
+  obj = blurTheme(5304);
   const tmpResult = blurTheme(5753);
   if (android_fallbackColor == null) {
     android_fallbackColor = tmpResult.useToken(nativeDefault.colors.BACKGROUND_SCRIM, tmpResult2.normalizeBlurTheme(blurTheme));
@@ -80,7 +80,7 @@ export function BackgroundBlurFillAnimated(arg0) {
   if (tintColor == null) {
     tintColor = noop.useMemo(() => VisualEffectView.isBlurThemeLight(blurTheme) ? closure_6 : closure_8, items1);
   }
-  obj = blurTheme(5302);
+  obj = blurTheme(5304);
   const tmpResult = blurTheme(5753);
   if (android_fallbackColor == null) {
     android_fallbackColor = tmpResult.useToken(nativeDefault.colors.BACKGROUND_SCRIM, tmpResult2.normalizeBlurTheme(blurTheme));

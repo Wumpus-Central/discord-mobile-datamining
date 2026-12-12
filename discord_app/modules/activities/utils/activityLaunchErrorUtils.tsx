@@ -1,18 +1,18 @@
-// === Module 9911: activityLaunchErrorUtils ===
+// === Module 9918: activityLaunchErrorUtils ===
 
-// Module 9911 (activityLaunchErrorUtils)
+// Module 9918 (activityLaunchErrorUtils)
 import util from "util" /* 1113 */;
 import _modDef4989 from "module_4989" /* 4989 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6176 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7838 */;
-import InteractionUtils from "InteractionUtils" /* 8681 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9913 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7840 */;
+import InteractionUtils from "InteractionUtils" /* 8686 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9920 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9912 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5442 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9919 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5440 */;
 
 require = fn;
 let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
@@ -26,7 +26,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -164,7 +164,7 @@ let closure_10 = async function _getActivityLaunchErrorInfo(arg0) {
     }
   }
 };
-const DevShelfFetchState = fn(5442).DevShelfFetchState;
+const DevShelfFetchState = fn(5440).DevShelfFetchState;
 const AbortCodes = fn(1071).AbortCodes;
 const jsx = fn(21).jsx;
 const ActivityLaunchFailErrorType = { ClientError: 0, [0]: "ClientError", CallbackError: 1, [1]: "CallbackError", ApiError: 2, [2]: "ApiError" };

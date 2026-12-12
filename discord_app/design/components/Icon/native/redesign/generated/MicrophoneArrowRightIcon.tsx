@@ -1,9 +1,9 @@
-// === Module 14411: MicrophoneArrowRightIcon ===
+// === Module 14428: MicrophoneArrowRightIcon ===
 
-// Module 14411 (MicrophoneArrowRightIcon)
+// Module 14428 (MicrophoneArrowRightIcon)
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage from "BaseIconImage" /* 5957 */;
-import _mod14412 from "module_14412" /* 14412 */;
+import _mod14429 from "module_14429" /* 14429 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -18,5 +18,5 @@ export function MicrophoneArrowRightIcon(color) {
   }
   const merged = Object.assign(color, Object.assign({ style: 0, color: 0 }));
   const merged1 = Object.assign(merged);
-  return jsx(BaseIconImage.BaseIconImage, { source: _mod14412, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
+  return jsx(BaseIconImage.BaseIconImage, { source: _mod14429, color: INTERACTIVE_ICON_DEFAULT, style: color.style });
 }

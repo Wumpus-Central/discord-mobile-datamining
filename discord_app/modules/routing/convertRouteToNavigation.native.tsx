@@ -1,16 +1,16 @@
-// === Module 14576: convertRouteToNavigation ===
+// === Module 14593: convertRouteToNavigation ===
 
-// Module 14576 (convertRouteToNavigation)
+// Module 14593 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import matchPathCompat from "matchPathCompat" /* 5279 */;
-import RouteUtils from "RouteUtils" /* 5292 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
-import useChatLayout from "useChatLayout" /* 5420 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import matchPathCompat from "matchPathCompat" /* 5281 */;
+import RouteUtils from "RouteUtils" /* 5294 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+import useChatLayout from "useChatLayout" /* 5418 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9109 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10830 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9114 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10839 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -103,7 +103,7 @@ export function convertRouteToNavigation(pathname) {
                   const tmpResult26 = NavigationRouteUtils;
                 }
                 if (tmp18) {
-                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "getGuild" };
+                  const obj11 = { channelId, guildId, messageId, subRouteId: tmp15, replaceChannelAndFixRoot: "globalThis" };
                   NavigationRouteUtils.navigateToChannel(obj11);
                   const tmpResult27 = NavigationRouteUtils;
                 }

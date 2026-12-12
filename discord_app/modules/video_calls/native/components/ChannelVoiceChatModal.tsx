@@ -1,13 +1,13 @@
-// === Module 10898: ChannelVoiceChatModal ===
+// === Module 10911: ChannelVoiceChatModal ===
 
-// Module 10898 (ChannelVoiceChatModal)
-import native from "native" /* 5302 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5413 */;
+// Module 10911 (ChannelVoiceChatModal)
+import native from "native" /* 5304 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10685 */;
-import ChannelVoiceChatDefault from "ChannelVoiceChat" /* 10899 */;
-import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 13845 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10693 */;
+import ChannelVoiceChatDefault from "ChannelVoiceChat" /* 10912 */;
+import GuildThemeGuildIdOverrideContextDefault from "GuildThemeGuildIdOverrideContext" /* 13861 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -33,7 +33,7 @@ export default function ChannelVoiceChatModal(channel) {
   if (tmp2 == null) {
     str = "";
   }
-  return <tmp5 screenKey="StageVoiceChat" title={str} titleIcon={jsx(channel(6821).StageIcon, { size: "sm" })} render={function render() {
+  return <tmp5 screenKey="StageVoiceChat" title={str} titleIcon={jsx(channel(6822).StageIcon, { size: "sm" })} render={function render() {
     let guild_id = channel.guild_id;
     if (guild_id == null) {
       guild_id = null;

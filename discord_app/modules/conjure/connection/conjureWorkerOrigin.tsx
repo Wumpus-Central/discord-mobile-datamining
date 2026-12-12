@@ -1,7 +1,7 @@
-// === Module 15876: conjureWorkerOrigin ===
+// === Module 15903: conjureWorkerOrigin ===
 
-// Module 15876 (conjureWorkerOrigin)
-import conjureLocalDev from "conjureLocalDev" /* 7823 */;
+// Module 15903 (conjureWorkerOrigin)
+import conjureLocalDev from "conjureLocalDev" /* 7825 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/conjureWorkerOrigin.tsx");

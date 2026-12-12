@@ -1,12 +1,12 @@
-// === Module 12912: SidekickMessageInput ===
+// === Module 12927: SidekickMessageInput ===
 
-// Module 12912 (SidekickMessageInput)
+// Module 12927 (SidekickMessageInput)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5421 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10470 */;
-import Tracking from "Tracking" /* 12620 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5419 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10478 */;
+import Tracking from "Tracking" /* 12635 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = globalThis.__r;
@@ -20,7 +20,7 @@ const CHECKPOINT_WHITE = CheckpointConstants.CHECKPOINT_WHITE;
 const jsxProd = fn(21);
 ({ jsx: closure_9, jsxs: closure_10 } = jsxProd);
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { messageInputContainer: null, messageInputContainerLarge: null, messageInput: null, messageInputActions: null, messageInputAction: null, giftAction: null, sendAction: null, messageInputIcon: null, disabled: null };
 let obj3 = { height: 104, padding: PX_12, paddingBottom: null, borderWidth: 2, borderColor: CHECKPOINT_PRIMARY, backgroundColor: nativeDefault.colors.BLACK };
 const sum = 18 + CHECKPOINT_CONTROL_ICON_SIZE;
@@ -54,7 +54,7 @@ export default function SidekickMessageInput(user) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

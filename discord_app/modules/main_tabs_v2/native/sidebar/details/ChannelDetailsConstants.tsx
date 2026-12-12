@@ -1,7 +1,7 @@
-// === Module 10677: ChannelDetailsConstants ===
+// === Module 10685: ChannelDetailsConstants ===
 
-// Module 10677 (ChannelDetailsConstants)
-import SearchConstants from "SearchConstants" /* 9106 */;
+// Module 10685 (ChannelDetailsConstants)
+import SearchConstants from "SearchConstants" /* 9111 */;
 import size from "module_2" /* 2 */;
 
 const sum = SearchConstants.SEARCH_BAR_HEIGHT + 40;

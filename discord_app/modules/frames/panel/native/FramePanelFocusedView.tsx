@@ -1,20 +1,20 @@
-// === Module 20043: FramePanelFocusedView ===
+// === Module 20090: FramePanelFocusedView ===
 
-// Module 20043 (FramePanelFocusedView)
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9906 */;
-import FrameStackLevel from "FrameStackLevel" /* 16464 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 19195 */;
-import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19512 */;
-import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20024 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20040 */;
-import FramePanelHeaderDefault from "FramePanelHeader" /* 20044 */;
+// Module 20090 (FramePanelFocusedView)
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
+import FrameStackLevel from "FrameStackLevel" /* 16492 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 19242 */;
+import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19555 */;
+import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20071 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20087 */;
+import FramePanelHeaderDefault from "FramePanelHeader" /* 20091 */;
 import noop from "module_19" /* 19 */;
-import FramesStore from "FramesStore" /* 5436 */;
+import FramesStore from "FramesStore" /* 5434 */;
 
 require = fn;
-const FramesConstants = fn(5437);
+const FramesConstants = fn(5435);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: closure_6 } = FramesConstants);
-const ActivityPanelModes = fn(5439).ActivityPanelModes;
+const ActivityPanelModes = fn(5437).ActivityPanelModes;
 const jsx = fn(21).jsx;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelFocusedView.tsx");

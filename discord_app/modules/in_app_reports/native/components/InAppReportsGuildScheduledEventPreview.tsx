@@ -1,16 +1,16 @@
-// === Module 15100: InAppReportsGuildScheduledEventPreview ===
+// === Module 15119: InAppReportsGuildScheduledEventPreview ===
 
-// Module 15100 (InAppReportsGuildScheduledEventPreview)
+// Module 15119 (InAppReportsGuildScheduledEventPreview)
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { alignSelf: "stretch", marginHorizontal: 16, marginBottom: 16 }, borderColor: { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY }, title: { lineHeight: 16, marginBottom: 8 }, itemContainer: null, guildInfo: null, guildName: null, eventName: null };
 let obj3 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
 obj2.itemContainer = { minHeight: 40, borderRadius: nativeDefault.radii.sm, borderWidth: 1, padding: 8 };
@@ -30,20 +30,20 @@ export default function GuildScheduledEventPreview(event) {
     return null;
   } else {
     const obj2 = { style: tmp.container, children: null };
-    const tmp2Result = tmp2(5239);
+    const tmp2Result = tmp2(5241);
     const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "body-xs/semibold", children: null };
     const intl = tmp2(1113).intl;
     obj3.children = intl.string(tmp2(1113).t.SDTOL7);
     const items1 = [closure_5(tmp2(5762).Text, obj3), ];
     const obj4 = { style: null, children: null };
     const items2 = [tmp.itemContainer, ];
-    const obj5 = { borderColor: tmp2(5239).hexWithOpacity(tmp.borderColor.color, 0.08) };
+    const obj5 = { borderColor: tmp2(5241).hexWithOpacity(tmp.borderColor.color, 0.08) };
     items2[1] = obj5;
     obj4.style = items2;
     const obj6 = { style: tmp.guildInfo, children: null };
     const obj7 = { guild: stateFromStores, size: null, selected: false };
-    const hexWithOpacityResult = tmp2(5239).hexWithOpacity(tmp.borderColor.color, 0.08);
-    obj7.size = tmp2(6707).GuildIconSizes.XXSMALL;
+    const hexWithOpacityResult = tmp2(5241).hexWithOpacity(tmp.borderColor.color, 0.08);
+    obj7.size = tmp2(6708).GuildIconSizes.XXSMALL;
     const items3 = [closure_5(GuildIconDefault, obj7), ];
     const obj8 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };
     items3[1] = closure_5(tmp2(5762).Text, obj8);

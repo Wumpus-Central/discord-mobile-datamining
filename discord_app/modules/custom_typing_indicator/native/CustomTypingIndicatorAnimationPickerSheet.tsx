@@ -1,10 +1,10 @@
-// === Module 17508: CustomTypingIndicatorAnimationPickerSheet ===
+// === Module 17546: CustomTypingIndicatorAnimationPickerSheet ===
 
-// Module 17508 (CustomTypingIndicatorAnimationPickerSheet)
+// Module 17546 (CustomTypingIndicatorAnimationPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import Card from "Card" /* 6858 */;
+import Card from "Card" /* 6859 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -32,7 +32,7 @@ function MotionOptionButton(isSelected) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { content: { paddingHorizontal: nativeDefault.space.PX_16 }, previewRow: null, optionCard: null, optionCardSelected: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.previewRow = { alignSelf: "center", paddingVertical: nativeDefault.space.PX_24 };
@@ -73,7 +73,7 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
   const obj7 = { config: null, size: 54 };
   const obj8 = { emojis, animation, typingSuggestion: onChange(1402).TypingSuggestion.UNSPECIFIED };
   obj7.config = obj8;
-  obj6.children = closure_6(animation(12985), obj7);
+  obj6.children = closure_6(animation(13000), obj7);
   const items1 = [closure_6(View, obj6), ];
   const obj9 = { spacing: 8, children: null };
   const items2 = [items.slice(0, 2), items.slice(2, 4)];
@@ -92,5 +92,5 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
   }, index));
   items1[1] = closure_6(onChange(5761).Stack, obj9);
   obj5.children = items1;
-  return closure_7(onChange(7708).ActionSheet, obj5);
+  return closure_7(onChange(7709).ActionSheet, obj5);
 };

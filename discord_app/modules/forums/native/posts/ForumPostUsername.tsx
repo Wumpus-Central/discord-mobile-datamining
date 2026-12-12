@@ -1,16 +1,16 @@
-// === Module 12452: ForumPostUsername ===
+// === Module 12467: ForumPostUsername ===
 
-// Module 12452 (ForumPostUsername)
+// Module 12467 (ForumPostUsername)
 import initialize from "initialize" /* 504 */;
 import native from "native" /* 1188 */;
-import ForumLayout from "ForumLayout" /* 5101 */;
+import ForumLayout from "ForumLayout" /* 5103 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8467 */;
-import ForumHooks from "ForumHooks" /* 9115 */;
-import useChatWidthDefault from "useChatWidth" /* 11896 */;
-import ForumPostGridBody from "ForumPostGridBody" /* 12453 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8472 */;
+import ForumHooks from "ForumHooks" /* 9120 */;
+import useChatWidthDefault from "useChatWidth" /* 11909 */;
+import ForumPostGridBody from "ForumPostGridBody" /* 12468 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 require = fn;
 function ForumPostUsername(arg0) {
@@ -68,10 +68,10 @@ function ForumPostUsername(arg0) {
   const tmp2Result = initialize;
 }
 const View = fn(17).View;
-const useForumChannelStore = fn(12448).useForumChannelStore;
+const useForumChannelStore = fn(12463).useForumChannelStore;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_8 = createStyles.createStyles({ authorContainer: { flexDirection: "row", alignItems: "center", justifyContent: "center", marginEnd: 8 }, roleDotContainer: { alignItems: "center", justifyContent: "center", marginEnd: 2, marginBottom: 4 }, authorName: { overflow: "hidden", flexWrap: "nowrap" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/forums/native/posts/ForumPostUsername.tsx");

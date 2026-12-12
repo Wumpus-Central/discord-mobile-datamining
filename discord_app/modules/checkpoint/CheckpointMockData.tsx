@@ -1,7 +1,7 @@
-// === Module 15927: CheckpointMockData ===
+// === Module 15954: CheckpointMockData ===
 
-// Module 15927 (CheckpointMockData)
-import CheckpointAvailability from "CheckpointAvailability" /* 12623 */;
+// Module 15954 (CheckpointMockData)
+import CheckpointAvailability from "CheckpointAvailability" /* 12638 */;
 import size from "module_2" /* 2 */;
 
 const obj = { FAKE_DATA: { stats: { voice: { totalVoiceMinutes: 54423, totalVoiceMinutesPercentile: 92 } }, character: null }, GLOBAL_STATS: { stats: null, character: null }, ZERO_STATS: null, UNAVAILABLE: { availability: CheckpointAvailability.CheckpointAvailability.UNAVAILABLE }, NO_CHARACTER: null, COMPACT_ASSETS: null };

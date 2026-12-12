@@ -1,14 +1,14 @@
-// === Module 19479: ConjurePerfTraceLaunchCategories ===
+// === Module 19522: ConjurePerfTraceLaunchCategories ===
 
-// Module 19479 (ConjurePerfTraceLaunchCategories)
-import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7880 */;
+// Module 19522 (ConjurePerfTraceLaunchCategories)
+import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7885 */;
 import size from "module_2" /* 2 */;
 
-const LaunchCategory = { CLIENT: "client", API: "api", APPLICATION_ROUTER: "application_router", CONJURE_ROUTER: "conjure_router", APP: "app", NETWORK: "network", UNATTRIBUTED: "unattributed" };
+const LaunchCategory = { CLIENT: "client", API: "api", APPLICATION_ROUTER: "application_router", CONJURE_ROUTER: "conjure_router", APP: "app", NETWORK: "network", BROWSER_CACHE: "browser_cache", UNATTRIBUTED: "unattributed" };
 const obj2 = { categories: null, colorSlots: null, categorize: null, summary: null };
-const items = [{ id: LaunchCategory.CLIENT, label: "Discord client" }, { id: LaunchCategory.API, label: "Discord API" }, { id: LaunchCategory.APPLICATION_ROUTER, label: "Application router" }, { id: LaunchCategory.CONJURE_ROUTER, label: "Conjure router" }, { id: LaunchCategory.APP, label: "App" }, { id: LaunchCategory.NETWORK, label: "Network" }, { id: LaunchCategory.UNATTRIBUTED, label: "Unattributed" }];
+const items = [{ id: LaunchCategory.CLIENT, label: "Discord client" }, { id: LaunchCategory.API, label: "Discord API" }, { id: LaunchCategory.APPLICATION_ROUTER, label: "Application router" }, { id: LaunchCategory.CONJURE_ROUTER, label: "Conjure router" }, { id: LaunchCategory.APP, label: "App" }, { id: LaunchCategory.NETWORK, label: "Network" }, { id: LaunchCategory.BROWSER_CACHE, label: "Browser cache" }, { id: LaunchCategory.UNATTRIBUTED, label: "Unattributed" }];
 obj2.categories = items;
-const items1 = [0, 7, 2, 4, 1, 6, ConjurePerfTraceCategorySet.PERF_NEUTRAL_COLOR_SLOT];
+const items1 = [0, 7, 2, 4, 1, 6, 3, ConjurePerfTraceCategorySet.PERF_NEUTRAL_COLOR_SLOT];
 obj2.colorSlots = items1;
 obj2.categorize = function categorize(category) {
   let UNATTRIBUTED = category.category;

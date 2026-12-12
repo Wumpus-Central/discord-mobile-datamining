@@ -1,19 +1,19 @@
-// === Module 7696: UserProfileRolesCard ===
+// === Module 7697: UserProfileRolesCard ===
 
-// Module 7696 (UserProfileRolesCard)
+// Module 7697 (UserProfileRolesCard)
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5152 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5154 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import useRoleGradient from "useRoleGradient" /* 7697 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7714 */;
-import RoleIconDefault from "RoleIcon" /* 7716 */;
+import useRoleGradient from "useRoleGradient" /* 7698 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7715 */;
+import RoleIconDefault from "RoleIcon" /* 7717 */;
 import noop from "module_19" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 
 require = fn;
 function RoleDot(guildId) {
@@ -171,7 +171,7 @@ const Constants = fn(1071);
 ({ DEFAULT_ROLE_COLOR_HEX: metroImportDefault, MAX_VISUAL_ROLE_LENGTH: closure_8 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_9, Fragment: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { roleContainer: { flexDirection: "row", gap: 8, flexWrap: "wrap" }, role: { flexDirection: "row", alignItems: "center", columnGap: 4, padding: 6, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, borderRadius: nativeDefault.radii.sm }, roleDot: null };
 let size = { borderRadius: nativeDefault.radii.round, height: 12, width: 12 };
 obj2.roleDot = size;
@@ -200,8 +200,8 @@ export default function UserProfileRolesCard(userId) {
     obj2.style = userId.style;
     const obj3 = { guildId, guildMemberRoleIds: roles };
     obj2.children = closure_9(RolesList, obj3);
-    tmp4 = closure_9(guildId(7717), obj2);
-    const tmp7 = guildId(7717);
+    tmp4 = closure_9(guildId(7718), obj2);
+    const tmp7 = guildId(7718);
   }
   return tmp4;
 };

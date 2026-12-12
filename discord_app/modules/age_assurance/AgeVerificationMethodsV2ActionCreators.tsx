@@ -1,8 +1,8 @@
-// === Module 8071: AgeVerificationMethodsV2ActionCreators ===
+// === Module 8076: AgeVerificationMethodsV2ActionCreators ===
 
-// Module 8071 (AgeVerificationMethodsV2ActionCreators)
+// Module 8076 (AgeVerificationMethodsV2ActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8039 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8044 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -81,7 +81,7 @@ let closure_9 = async function _getAgeVerificationMethodsV() {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

@@ -1,20 +1,20 @@
-// === Module 12909: CheckpointFriendsStatsScreen ===
+// === Module 12924: CheckpointFriendsStatsScreen ===
 
-// Module 12909 (CheckpointFriendsStatsScreen)
+// Module 12924 (CheckpointFriendsStatsScreen)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import CheckpointStore from "CheckpointStore" /* 12622 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import CheckpointStore from "CheckpointStore" /* 12637 */;
 
 const require = fn;
 const View = fn(17).View;
-const CheckpointTransitionConstants = fn(12633);
+const CheckpointTransitionConstants = fn(12648);
 ({ CHECKPOINT_FRIENDS_CONTENT_FADE_OUT: closure_8, CHECKPOINT_SIDEKICK_CONTENT_FADE_IN: closure_9, CHECKPOINT_FRIENDS_CONTENT_FADE_IN: closure_10 } = CheckpointTransitionConstants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { width: "100%", flexGrow: 1, justifyContent: "flex-end", paddingBottom: nativeDefault.space.PX_64 }, animation: null, transition: null, sidekick: null, sidekickDetails: null, wideContainer: null, wideScenePane: null, wideCopy: null, wideTransition: null };
 const rect = { position: "absolute", left: -nativeDefault.space.PX_24, right: -nativeDefault.space.PX_24 };
 obj2.animation = rect;
@@ -24,7 +24,7 @@ obj2.sidekick = { gap: nativeDefault.space.PX_32 };
 let obj4 = { gap: nativeDefault.space.PX_32 };
 obj2.sidekickDetails = { gap: nativeDefault.space.PX_24 };
 let obj5 = { gap: nativeDefault.space.PX_24 };
-obj2.wideContainer = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(12865).CHECKPOINT_WIDE_MAX_WIDTH };
+obj2.wideContainer = { flexDirection: "row", alignItems: "center", alignSelf: "center", width: "100%", maxWidth: fn(12880).CHECKPOINT_WIDE_MAX_WIDTH };
 obj2.wideScenePane = { width: "50%", alignSelf: "stretch", alignItems: "center", justifyContent: "center", paddingRight: PX_32 };
 obj2.wideCopy = { width: "50%", paddingLeft: PX_32, paddingVertical: fn(6173).CHECKPOINT_NAV_HEIGHT };
 obj2.wideTransition = { position: "absolute", top: 0, left: PX_32, right: 0, bottom: 0, justifyContent: "center" };
@@ -301,7 +301,7 @@ export default function CheckpointFriendsStatsScreen(arg0) {
       }
       let tmp35Result7 = tmp35Result6;
     } else {
-      const obj25 = { animationState, sidekickUser: null, firstUser: null, secondUser: null, twoFriends: null, isReducedMotion: null, artboardFrame: "fileBytes" };
+      const obj25 = { animationState, sidekickUser: null, firstUser: null, secondUser: null, twoFriends: null, isReducedMotion: null, artboardFrame: "fileFinishedImporting" };
       let user3;
       if (stateFromStores1 != null) {
         user3 = stateFromStores1.user;

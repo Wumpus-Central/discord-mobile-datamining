@@ -1,9 +1,9 @@
-// === Module 20611: IntegrationAppUtils ===
+// === Module 20656: IntegrationAppUtils ===
 
-// Module 20611 (IntegrationAppUtils)
+// Module 20656 (IntegrationAppUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import util from "util" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import size from "module_2" /* 2 */;
 

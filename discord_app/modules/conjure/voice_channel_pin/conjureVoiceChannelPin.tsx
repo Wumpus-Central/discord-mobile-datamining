@@ -1,12 +1,12 @@
-// === Module 10850: conjureVoiceChannelPin ===
+// === Module 10857: conjureVoiceChannelPin ===
 
-// Module 10850 (conjureVoiceChannelPin)
+// Module 10857 (conjureVoiceChannelPin)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8271 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8276 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 
 require = fn;
 function canPinVoiceChannel(arg0) {
@@ -36,7 +36,7 @@ let closure_9 = async function _pinVoiceChannel(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

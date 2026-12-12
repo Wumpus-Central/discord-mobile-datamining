@@ -1,17 +1,17 @@
-// === Module 10713: InstantInviteCode ===
+// === Module 10721: InstantInviteCode ===
 
-// Module 10713 (InstantInviteCode)
+// Module 10721 (InstantInviteCode)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import ClockIcon from "ClockIcon" /* 5980 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import TextIcon2 from "TextIcon" /* 6804 */;
-import CountDownDefault from "CountDown" /* 10701 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
+import TextIcon2 from "TextIcon" /* 6805 */;
+import CountDownDefault from "CountDown" /* 10709 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
@@ -60,10 +60,10 @@ class InstantInviteDetails {
   }
 }
 const View = fn(17).View;
-let closure_5 = fn(5095).createChannelRecordFromInvite;
+let closure_5 = fn(5097).createChannelRecordFromInvite;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { flex: { flex: 1 }, channel: { flex: 0 }, time: { color: nativeDefault.colors.TEXT_FEEDBACK_POSITIVE } };
 const refs = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,8 +1,8 @@
-// === Module 19987: frames/getDefaultOrientationLockState ===
+// === Module 20034: frames/getDefaultOrientationLockState ===
 
-// Module 19987 (frames/getDefaultOrientationLockState)
+// Module 20034 (frames/getDefaultOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getDefaultOrientationLockState from "getDefaultOrientationLockState" /* 14318 */;
+import getDefaultOrientationLockState from "getDefaultOrientationLockState" /* 14335 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/native/getDefaultOrientationLockState.tsx");

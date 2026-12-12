@@ -1,24 +1,24 @@
-// === Module 19660: AccountSwitcherRail ===
+// === Module 19707: AccountSwitcherRail ===
 
-// Module 19660 (AccountSwitcherRail)
+// Module 19707 (AccountSwitcherRail)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import SettingsIcon from "SettingsIcon" /* 10742 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13410 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18715 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import SettingsIcon from "SettingsIcon" /* 10750 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13426 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18755 */;
 import noop from "module_19" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import StreamerModeStore from "StreamerModeStore" /* 5298 */;
+import StreamerModeStore from "StreamerModeStore" /* 5300 */;
 import UserStore from "UserStore" /* 1389 */;
-import MultiAccountStore from "MultiAccountStore" /* 13406 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15348 */;
+import MultiAccountStore from "MultiAccountStore" /* 13422 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15370 */;
 
 const CircleInformationIcon = CheckmarkSmallIcon(5975);
-const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7635);
+const CheckmarkSmallIcon2 = CheckmarkSmallIcon(7636);
 require = fn;
 function RailButton(arg0) {
   closure_0 = closure_22();
@@ -40,9 +40,9 @@ function AccountButton(user) {
   const selected = user.selected;
   ({ disabled, onSelect: importAll } = user);
   dependencyMap = closure_22();
-  const radioA11yNative = user(5303).useRadioA11yNative({ selected, disabled });
+  const radioA11yNative = user(5305).useRadioA11yNative({ selected, disabled });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
-  let obj = user(5303);
+  let obj = user(5305);
   closure_4 = tmp5;
   let obj2 = { accessibilityRole, accessibilityState, accessibilityLabel: null, accessibilityHint: null, disabled: null, onPress: null, children: null };
   const tmp4 = new UserRecord(user);
@@ -50,7 +50,7 @@ function AccountButton(user) {
   if (user.hidePersonalInformation) {
     str = "never";
   }
-  obj2.accessibilityLabel = selected(5297).getUserTag(tmp4, { mode: "username", identifiable: str });
+  obj2.accessibilityLabel = selected(5299).getUserTag(tmp4, { mode: "username", identifiable: str });
   if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
     const intl2 = tmp(1113).intl;
     let stringResult = intl2.string(tmp(1113).t.tYX2ps);
@@ -231,22 +231,22 @@ function AccountSwitcherRailContent() {
 }
 get_ActivityIndicator = fn(17);
 ({ Pressable: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const MultiAccountTokenStatus = fn(13406).MultiAccountTokenStatus;
-let Constants = fn(13407);
+const MultiAccountTokenStatus = fn(13422).MultiAccountTokenStatus;
+let Constants = fn(13423);
 ({ MAX_ACCOUNTS: map1, MultiAccountSwitchLocation: closure_14 } = Constants);
 Constants = fn(1071);
 ({ AnalyticEvents: closure_15, AuthStates: closure_16 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_17, Fragment: closure_18, jsxs: closure_19 } = jsxProd);
 const diff = 41 - 2 * nativeDefault.space.PX_4;
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_21 = createStyles.createStyles((width, bottom) => {
   const obj = { gutter: null };
   const rect = { position: "absolute", right: nativeDefault.space.PX_6, bottom, width, alignItems: "center" };
   obj.gutter = rect;
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let obj = { accounts: { gap: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.PX_8 }, button: null, pressed: null, avatar: null, circle: null, neutralCircle: null, accountRing: null, activeRing: null, indicator: null, invalidIndicator: null, manageIcon: null };
 let size = { width: 44, height: 44, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round };
 obj.button = size;

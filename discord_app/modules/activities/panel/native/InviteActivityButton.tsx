@@ -1,12 +1,12 @@
-// === Module 20027: InviteActivityButton ===
+// === Module 20074: InviteActivityButton ===
 
-// Module 20027 (InviteActivityButton)
+// Module 20074 (InviteActivityButton)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12251 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12267 */;
 import noop from "module_19" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7802 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
+import LocalActivityStore from "LocalActivityStore" /* 7803 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -23,9 +23,9 @@ export default noop.memo(function InviteActivityButton(applicationId) {
     const obj2 = {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
-          obj.openLazy(asyncRequireImpl(20028, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
+          obj.openLazy(asyncRequireImpl(20075, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
         },
-      icon: stateFromStores(10878),
+      icon: stateFromStores(10891),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",
@@ -40,9 +40,9 @@ export default noop.memo(function InviteActivityButton(applicationId) {
     tmp4 = jsx(tmp(5776).Button, {
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
-          obj.openLazy(asyncRequireImpl(20028, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
+          obj.openLazy(asyncRequireImpl(20075, dependencyMap.paths), "ActivityInviteSheet-" + stateFromStores.session_id, { activity: stateFromStores });
         },
-      icon: stateFromStores(10878),
+      icon: stateFromStores(10891),
       text: null,
       accessibilityLabel: null,
       variant: "secondary-overlay",

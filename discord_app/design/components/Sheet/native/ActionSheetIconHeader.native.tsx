@@ -1,6 +1,6 @@
-// === Module 11580: ActionSheetIconHeader ===
+// === Module 11595: ActionSheetIconHeader ===
 
-// Module 11580 (ActionSheetIconHeader)
+// Module 11595 (ActionSheetIconHeader)
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 
@@ -8,7 +8,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_5 = createStyles.createStyles({ container: { paddingVertical: 0, flexDirection: "row", alignItems: "center", gap: 12 }, titles: { justifyContent: "center", flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("design/components/Sheet/native/ActionSheetIconHeader.native.tsx");

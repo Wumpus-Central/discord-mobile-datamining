@@ -1,8 +1,8 @@
-// === Module 5382: CheckpointKnickKnacksRive ===
+// === Module 5384: CheckpointKnickKnacksRive ===
 
-// Module 5382 (CheckpointKnickKnacksRive)
-import BaseRive from "BaseRive" /* 5310 */;
-import RiveErrorBoundary from "RiveErrorBoundary" /* 5363 */;
+// Module 5384 (CheckpointKnickKnacksRive)
+import BaseRive from "BaseRive" /* 5312 */;
+import RiveErrorBoundary from "RiveErrorBoundary" /* 5365 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import noop from "module_19" /* 19 */;
 

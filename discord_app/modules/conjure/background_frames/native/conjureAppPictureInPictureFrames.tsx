@@ -1,22 +1,22 @@
-// === Module 16460: conjureAppPictureInPictureFrames ===
+// === Module 16488: conjureAppPictureInPictureFrames ===
 
-// Module 16460 (conjureAppPictureInPictureFrames)
+// Module 16488 (conjureAppPictureInPictureFrames)
 import initialize from "initialize" /* 504 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7828 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7844 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9906 */;
-import closeFrameDefault from "closeFrame" /* 13851 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16456 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16459 */;
-import isLeftBuilderPreviewFrameDefault from "isLeftBuilderPreviewFrame" /* 16461 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 7849 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
+import closeFrameDefault from "closeFrame" /* 13867 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 16484 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 16487 */;
+import isLeftBuilderPreviewFrameDefault from "isLeftBuilderPreviewFrame" /* 16489 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FramesStore from "FramesStore" /* 5436 */;
+import FramesStore from "FramesStore" /* 5434 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15170 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15190 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 require = fn;
 function canFloat(id) {
@@ -95,7 +95,7 @@ function closeToMakeRoom(frameId) {
     const tmp7Result = ToastActionCreatorsDefault;
   }
 }
-const FramesConstants = fn(5437);
+const FramesConstants = fn(5435);
 ({ asLaunched: closure_6, FrameLayoutModes: metroImportDefault } = FramesConstants);
 const items = [FramesStore, UnsyncedUserSettingsStore, ApplicationStore, ConjureProjectStore, ConjureBuilderPreviewStore];
 const size = fn(2);

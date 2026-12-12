@@ -1,9 +1,9 @@
-// === Module 20821: EligibilityChecklist ===
+// === Module 20866: EligibilityChecklist ===
 
-// Module 20821 (EligibilityChecklist)
+// Module 20866 (EligibilityChecklist)
 import nativeDefault from "native" /* 575 */;
-import CircleXIcon from "CircleXIcon" /* 6979 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7682 */;
+import CircleXIcon from "CircleXIcon" /* 6980 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -48,7 +48,7 @@ function EligibilityChecklistRow(item) {
     let tmp13Result2 = tmp13(View, obj17);
   } else {
     obj17.style = tmp.divider;
-    tmp13Result2 = tmp13(tmp12(17354), obj17);
+    tmp13Result2 = tmp13(tmp12(17391), obj17);
   }
   children[1] = tmp13Result2;
   return hasOwnProperty(timestampProducer, { children });
@@ -56,7 +56,7 @@ function EligibilityChecklistRow(item) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_7 = createStyles.createStyles({ row: { paddingHorizontal: 24, paddingTop: 16, flex: 0, flexDirection: "row" }, eligibleRow: { opacity: 0.8 }, rowStatusIcon: { height: 20, width: 20, marginRight: 16 }, rowTextColumn: { flex: 1, flexDirection: "column" }, rowLabel: { marginBottom: 4 }, actionButtonWrapper: { marginTop: 12 }, divider: { marginHorizontal: 24 }, lastRowSpacer: { height: 16 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/components/EligibilityChecklist.tsx");

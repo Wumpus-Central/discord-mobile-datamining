@@ -1,27 +1,27 @@
-// === Module 18388: RedesignGuildHeader ===
+// === Module 18426: RedesignGuildHeader ===
 
-// Module 18388 (RedesignGuildHeader)
+// Module 18426 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
-import shared from "shared" /* 5249 */;
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+import shared from "shared" /* 5251 */;
 import useToken from "useToken" /* 5753 */;
 import spring_spring from "spring/spring" /* 5773 */;
 import springPresets from "springPresets" /* 5779 */;
 import ButtonConstants from "ButtonConstants" /* 5781 */;
 import useFontScale from "useFontScale" /* 5783 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9101 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10613 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13063 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15360 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18361 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18389 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18390 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9106 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13078 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15382 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18399 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18427 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18428 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ActionSheetStore from "ActionSheetStore" /* 5672 */;
 
 const _modDef1659 = _mod1659;
@@ -206,7 +206,7 @@ function ReanimatedGuildBanner(guild) {
     obj6.children = items9;
     const items11 = [closure_14(closure_6, obj6), ];
     if (tmp28Result) {
-      tmp28Result = closure_13(tmp(18428), {});
+      tmp28Result = closure_13(tmp(18468), {});
     }
     items11[1] = tmp28Result;
     obj5.children = items11;
@@ -221,9 +221,9 @@ const RedesignChannelListConstants = fn(5799);
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_15 = createStyles.createStyles(() => ({ guildHeaderWrapper: { zIndex: 5 } }));
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_16 = createStyles.createStyles((arg0) => {
   const obj = { bannerWrapper: { width: "100%", maxHeight: arg0 * refs, aspectRatio, overflow: "hidden" }, guildBanner: { left: "50%", top: "50%" }, bannerOverlay: null };
   const obj3 = {};
@@ -232,7 +232,7 @@ let closure_16 = createStyles.createStyles((arg0) => {
   obj.bannerOverlay = obj3;
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let result = createStyles.experimental_createToken((gradient) => {
   if (null != gradient.gradient) {
     let PANEL_BG = nativeDefault.colors.BACKGROUND_BASE_LOW;
@@ -241,7 +241,7 @@ let result = createStyles.experimental_createToken((gradient) => {
   }
   return PANEL_BG;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_17 = createStyles.createStyles({ headerWrapper: { backgroundColor: result } });
 let closure_18 = { code: "(function RedesignGuildHeaderTsx1(){let[scrollPosition,bannerHeight]=this.__closure;return{transform:[{translateY:Math.max(0,scrollPosition.get()-bannerHeight)}]};})" };
 let closure_19 = { code: "(function RedesignGuildHeaderTsx2(){let[scrollPosition,bannerHeight]=this.__closure;return{transform:[{translateY:Math.min(0,scrollPosition.get()-bannerHeight)}]};})" };

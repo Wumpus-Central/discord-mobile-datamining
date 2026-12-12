@@ -2,7 +2,7 @@
 
 // Module 5673 (HapticUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5199 */;
+import DeviceUtils from "DeviceUtils" /* 5201 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
 import Patterns from "Patterns" /* 5675 */;
 import size from "module_2" /* 2 */;

@@ -1,6 +1,6 @@
-// === Module 15636: DiscordLabsDefinitions ===
+// === Module 15658: DiscordLabsDefinitions ===
 
-// Module 15636 (DiscordLabsDefinitions)
+// Module 15658 (DiscordLabsDefinitions)
 import size from "module_2" /* 2 */;
 
 const items = [];

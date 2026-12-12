@@ -1,8 +1,8 @@
-// === Module 14797: ZoomLayoutGesture ===
+// === Module 14816: ZoomLayoutGesture ===
 
-// Module 14797 (ZoomLayoutGesture)
+// Module 14816 (ZoomLayoutGesture)
 import _modDef1659 from "module_1659" /* 1659 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -89,7 +89,7 @@ let items3 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
 releaseTranslation.__closure = items3;
 releaseTranslation.__workletHash = 13668627211373;
 releaseTranslation.__initData = tmp4;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_9 = createStyles.createStyles({ container: { flex: 1, overflow: "hidden" }, content: { flex: 1 } });
 let closure_10 = { code: "(function ZoomLayoutGestureNativeTsx4(){let[cancelAnimation,scale,translateX,translateY]=this.__closure;cancelAnimation(scale);cancelAnimation(translateX);cancelAnimation(translateY);})" };
 let closure_11 = { code: "(function ZoomLayoutGestureNativeTsx5(zoom){let[contentWidth,containerWidth,contentHeight,containerHeight]=this.__closure;return{x:Math.max(0,(contentWidth*zoom-containerWidth.get())/2),y:Math.max(0,(contentHeight*zoom-containerHeight.get())/2)};})" };

@@ -1,16 +1,16 @@
-// === Module 20112: VoicePanelNoStageSpeakersCard ===
+// === Module 20159: VoicePanelNoStageSpeakersCard ===
 
-// Module 20112 (VoicePanelNoStageSpeakersCard)
+// Module 20159 (VoicePanelNoStageSpeakersCard)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4511 from "module_4511" /* 4511 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import NativeViewDefault from "NativeView" /* 6710 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: null, label: null };
 let size = { width: "100%", height: "100%", alignItems: "center", justifyContent: "center", padding: nativeDefault.space.PX_16, backgroundColor: nativeDefault.colors.VOICE_VIDEO_VIDEO_TILE_BACKGROUND };
 obj.container = size;

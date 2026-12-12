@@ -1,6 +1,6 @@
-// === Module 9980: ThreadAutoArchive ===
+// === Module 9987: ThreadAutoArchive ===
 
-// Module 9980 (ThreadAutoArchive)
+// Module 9987 (ThreadAutoArchive)
 import memoizeDefault from "memoize" /* 594 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;

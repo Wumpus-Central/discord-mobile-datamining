@@ -1,11 +1,11 @@
-// === Module 8790: UserProfileGradientUtils ===
+// === Module 8795: UserProfileGradientUtils ===
 
-// Module 8790 (UserProfileGradientUtils)
+// Module 8795 (UserProfileGradientUtils)
 import apply2 from "apply" /* 12 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import utils_ColorDefault from "utils/Color" /* 5240 */;
-import shared from "shared" /* 5249 */;
+import utils_ColorDefault from "utils/Color" /* 5242 */;
+import shared from "shared" /* 5251 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -2,19 +2,19 @@
 
 // Module 6078 (StageChannelPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5099 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
-import LurkingStore from "LurkingStore" /* 5175 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
+import LurkingStore from "LurkingStore" /* 5177 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const isGuildOwner = fn(5109).isGuildOwner;
+const isGuildOwner = fn(5111).isGuildOwner;
 const Constants = fn(1071);
 ({ GuildFeatures: closure_10, Permissions: closure_11 } = Constants);
 const size = fn(2);

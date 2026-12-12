@@ -1,11 +1,11 @@
-// === Module 20907: FormChannelPicker ===
+// === Module 20952: FormChannelPicker ===
 
-// Module 20907 (FormChannelPicker)
+// Module 20952 (FormChannelPicker)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 
 require = fn;
 const jsx = fn(21).jsx;
@@ -21,12 +21,12 @@ export default function FormChannelPicker(channelId) {
   stateFromStores = channelId(504).useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
   let tmp5Result = useChannelNameDefault(stateFromStores);
   if (null != stateFromStores) {
-    let TextIcon = tmp(17380).getChannelIconComponentOrDefault(stateFromStores);
-    const tmpResult = tmp(17380);
+    let TextIcon = tmp(17418).getChannelIconComponentOrDefault(stateFromStores);
+    const tmpResult = tmp(17418);
   } else {
-    TextIcon = tmp(6804).TextIcon;
+    TextIcon = tmp(6805).TextIcon;
   }
-  let obj2 = { icon: jsx(channelId(6856).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null };
+  let obj2 = { icon: jsx(channelId(6857).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null };
   if (tmp5Result == null) {
     const obj3 = { variant: "body-md/medium", color: "text-muted", children: null };
     const intl = tmp(1113).intl;
@@ -43,7 +43,7 @@ export default function FormChannelPicker(channelId) {
     }
     obj2.selectedChannelId = id;
     obj2.onChannelSelected = onChannelSelected;
-    obj.openLazy(asyncRequireImpl(20908, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
+    obj.openLazy(asyncRequireImpl(20953, dependencyMap.paths), "ChannelSelectorActionSheet", obj2);
   };
-  return jsx(channelId(6856).TableRow, { icon: jsx(channelId(6856).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null });
+  return jsx(channelId(6857).TableRow, { icon: jsx(channelId(6857).TableRow.Icon, { IconComponent: TextIcon }), label: null, arrow: true, onPress: null });
 };

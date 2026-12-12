@@ -1,6 +1,6 @@
-// === Module 7965: CrunchyrollConnectionConstants ===
+// === Module 7970: CrunchyrollConnectionConstants ===
 
-// Module 7965 (CrunchyrollConnectionConstants)
+// Module 7970 (CrunchyrollConnectionConstants)
 import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import size from "module_2" /* 2 */;
 

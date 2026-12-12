@@ -1,15 +1,15 @@
-// === Module 15900: useUserProfileActivityTabContent ===
+// === Module 15927: useUserProfileActivityTabContent ===
 
-// Module 15900 (useUserProfileActivityTabContent)
+// Module 15927 (useUserProfileActivityTabContent)
 import LoggerDefault from "Logger" /* 3 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8809 */;
-import maybeFetchContentInventoryOutboxDefault from "maybeFetchContentInventoryOutbox" /* 15901 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8814 */;
+import maybeFetchContentInventoryOutboxDefault from "maybeFetchContentInventoryOutbox" /* 15928 */;
 import noop from "module_19" /* 19 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8807 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8812 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
 
 require = fn;
 const StatusTypes = fn(1071).StatusTypes;

@@ -1,17 +1,17 @@
-// === Module 12635: CheckpointShareCard ===
+// === Module 12650: CheckpointShareCard ===
 
-// Module 12635 (CheckpointShareCard)
+// Module 12650 (CheckpointShareCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import CheckpointCardTypes from "CheckpointCardTypes" /* 6197 */;
 import CheckpointCardColors from "CheckpointCardColors" /* 6198 */;
-import CheckpointCardFrame from "CheckpointCardFrame" /* 12636 */;
-import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12641 */;
-import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12643 */;
-import CheckpointShareCardYear from "CheckpointShareCardYear" /* 12644 */;
-import CheckpointShareCardContext from "CheckpointShareCardContext" /* 12645 */;
-import CheckpointShareCardStatsDefault from "CheckpointShareCardStats" /* 12646 */;
-import CheckpointShareCardFooterDefault from "CheckpointShareCardFooter" /* 12649 */;
+import CheckpointCardFrame from "CheckpointCardFrame" /* 12651 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12656 */;
+import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12658 */;
+import CheckpointShareCardYear from "CheckpointShareCardYear" /* 12659 */;
+import CheckpointShareCardContext from "CheckpointShareCardContext" /* 12660 */;
+import CheckpointShareCardStatsDefault from "CheckpointShareCardStats" /* 12661 */;
+import CheckpointShareCardFooterDefault from "CheckpointShareCardFooter" /* 12664 */;
 import noop from "module_19" /* 19 */;
 
 const CheckpointCardFrameDefault = CheckpointCardFrame;
@@ -22,19 +22,19 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: closure_6 } = jsxProd);
 let c7 = 200;
-const result = fn(12636).CHECKPOINT_CARD_HEIGHT * 0.6944444444444444;
+const result = fn(12651).CHECKPOINT_CARD_HEIGHT * 0.6944444444444444;
 const characterLayout = { size: 224, top: 16, left: -12 };
 const rect = { size: 224, top: nativeDefault.space.PX_16, left: -4 };
 let layout = { iconSize: 16, textVariant: "body-sm/medium" };
 let obj2 = {};
 const merged = Object.assign(layout);
-obj2.reactionsIcon = fn(12639).EmojiSlightlySmilingFaceIcon;
-const createStyles = fn(5242);
+obj2.reactionsIcon = fn(12654).EmojiSlightlySmilingFaceIcon;
+const createStyles = fn(5244);
 const obj3 = { card: { overflow: "hidden" }, portraitCard: null, characterAndStatsCard: null, characterAndStatsCanvas: null, portraitStats: null, characterAndStatsStats: null, statRow: null };
-let size = { width: 200, height: fn(12636).CHECKPOINT_CARD_HEIGHT };
+let size = { width: 200, height: fn(12651).CHECKPOINT_CARD_HEIGHT };
 obj3.portraitCard = size;
 obj3.characterAndStatsCard = { width: 300, height: result };
-let size1 = { width: 432, height: fn(12636).CHECKPOINT_CARD_HEIGHT, transform: null, transformOrigin: "top left" };
+let size1 = { width: 432, height: fn(12651).CHECKPOINT_CARD_HEIGHT, transform: null, transformOrigin: "top left" };
 let items = [{ scale: 0.6944444444444444 }];
 size1.transform = items;
 obj3.characterAndStatsCanvas = size1;

@@ -2,13 +2,13 @@
 
 // Module 6089 (StageBoostingActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5099 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import BoostingActionCreators from "BoostingActionCreators" /* 6093 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 
 require = fn;
 const STAGE_BOOSTING_SHEET_KEY = fn(6077).STAGE_BOOSTING_SHEET_KEY;
@@ -146,15 +146,15 @@ export default function StageBoostingActionSheet(channel) {
     }
     const obj8 = { title: string3Result1, description: stringResult, illustration: null, actions: null };
     if (tmp9) {
-      let tmp24Result2 = tmp24(tmp(15261).HoldingGemSpotIllustration, { accessible: false });
+      let tmp24Result2 = tmp24(tmp(15281).HoldingGemSpotIllustration, { accessible: false });
     } else {
-      const obj9 = { source: tmp22(15265) };
+      const obj9 = { source: tmp22(15285) };
       tmp24Result2 = tmp24(tmp22(5958), obj9);
       const tmp22Result = tmp22(5958);
     }
     obj8.illustration = tmp24Result2;
     obj8.actions = tmp24Result;
-    return tmp24(tmp(10800).PromoSheet, obj8);
+    return tmp24(tmp(10808).PromoSheet, obj8);
   }
   const tmpResult = channel(504);
 };

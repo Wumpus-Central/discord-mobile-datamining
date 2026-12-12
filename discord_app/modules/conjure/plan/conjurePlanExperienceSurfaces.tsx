@@ -1,11 +1,11 @@
-// === Module 19360: conjurePlanExperienceSurfaces ===
+// === Module 19403: conjurePlanExperienceSurfaces ===
 
-// Module 19360 (conjurePlanExperienceSurfaces)
+// Module 19403 (conjurePlanExperienceSurfaces)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19041 */;
-import conjurePlanDesign from "conjurePlanDesign" /* 19361 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19082 */;
+import conjurePlanDesign from "conjurePlanDesign" /* 19404 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanExperienceSurfaces.tsx");

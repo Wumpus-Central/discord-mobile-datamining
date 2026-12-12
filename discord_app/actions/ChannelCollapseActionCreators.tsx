@@ -1,8 +1,8 @@
-// === Module 10897: ChannelCollapseActionCreators ===
+// === Module 10910: ChannelCollapseActionCreators ===
 
-// Module 10897 (ChannelCollapseActionCreators)
+// Module 10910 (ChannelCollapseActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7617 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7618 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 
 const size = fn(2);

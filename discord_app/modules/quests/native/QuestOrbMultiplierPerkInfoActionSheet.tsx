@@ -1,20 +1,20 @@
-// === Module 17280: QuestOrbMultiplierPerkInfoActionSheet ===
+// === Module 17317: QuestOrbMultiplierPerkInfoActionSheet ===
 
-// Module 17280 (QuestOrbMultiplierPerkInfoActionSheet)
+// Module 17317 (QuestOrbMultiplierPerkInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import _modDef4155 from "module_4155" /* 4155 */;
-import NitroQuestOrbsMultiplierRive from "NitroQuestOrbsMultiplierRive" /* 5392 */;
+import NitroQuestOrbsMultiplierRive from "NitroQuestOrbsMultiplierRive" /* 5394 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7657 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9852 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10069 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7658 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9859 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10076 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -94,7 +94,7 @@ const Constants = fn(1071);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9, Fragment: closure_10 } = jsxProd);
 const contentStyles = { marginBottom: 0 };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 }, contentContainer: null, text: null, buttonContainer: null, title: null, riveContainer: null };
 let obj3 = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16 };
 obj2.contentContainer = { alignItems: "center", width: "100%", marginTop: nativeDefault.space.PX_48 };
@@ -111,9 +111,9 @@ let result = size.fileFinishedImporting("modules/quests/native/QuestOrbMultiplie
 export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
   multiplier = multiplier.multiplier;
   const orbMultiplierEligibility = multiplier.orbMultiplierEligibility;
-  const result = multiplier(9852).shouldReceiveQuestOrbMultiplier(orbMultiplierEligibility);
+  const result = multiplier(9859).shouldReceiveQuestOrbMultiplier(orbMultiplierEligibility);
   dependencyMap = result;
-  let obj = multiplier(9852);
+  let obj = multiplier(9859);
   items = [orbMultiplierEligibility];
   const items1 = [result, orbMultiplierEligibility, multiplier];
   const memo = noop.useMemo(() => {
@@ -146,9 +146,9 @@ export default function QuestOrbMultiplierPerkInfoActionSheet(multiplier) {
     return formatResult;
   }, items1);
   let obj2 = { scrollable: false, handleDisabled: true, startExpanded: true, contentStyles, children: null };
-  let obj3 = { visible: orbMultiplierEligibility === multiplier(9852).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === multiplier(9852).QuestOrbMultiplierEligibilityType.UPSELL, children: null };
-  const tmp4 = orbMultiplierEligibility === multiplier(9852).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === multiplier(9852).QuestOrbMultiplierEligibilityType.UPSELL;
+  let obj3 = { visible: orbMultiplierEligibility === multiplier(9859).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === multiplier(9859).QuestOrbMultiplierEligibilityType.UPSELL, children: null };
+  const tmp4 = orbMultiplierEligibility === multiplier(9859).QuestOrbMultiplierEligibilityType.NITRO || orbMultiplierEligibility === multiplier(9859).QuestOrbMultiplierEligibilityType.UPSELL;
   obj3.children = closure_8(SheetContent, { title: memo, body: memo1, eligibleToReceivePremiumRewards: result });
-  obj2.children = closure_8(orbMultiplierEligibility(17277), obj3);
-  return closure_8(multiplier(7652).BottomSheet, obj2);
+  obj2.children = closure_8(orbMultiplierEligibility(17314), obj3);
+  return closure_8(multiplier(7653).BottomSheet, obj2);
 };

@@ -1,8 +1,8 @@
-// === Module 12037: openPinnedMessages ===
+// === Module 12053: openPinnedMessages ===
 
-// Module 12037 (openPinnedMessages)
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10677 */;
+// Module 12053 (openPinnedMessages)
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10685 */;
 import size from "module_2" /* 2 */;
 
 const constants = ChannelDetailsConstants.ChannelDetailsNavigatorScreens;

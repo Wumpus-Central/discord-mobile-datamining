@@ -1,6 +1,6 @@
-// === Module 12408: MessageGameIconActionSheet ===
+// === Module 12423: MessageGameIconActionSheet ===
 
-// Module 12408 (MessageGameIconActionSheet)
+// Module 12423 (MessageGameIconActionSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import noop from "module_19" /* 19 */;
@@ -11,7 +11,7 @@ const View = fn(17).View;
 const HelpdeskArticles = fn(1071).HelpdeskArticles;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const PlatformUtils = fn(1381);
 let num = 0;
 if (PlatformUtils.isAndroid()) {
@@ -64,7 +64,7 @@ export default function MessageGameIconActionSheet(applicationId) {
     obj3.children = items1;
     obj2.children = closure_7(View, obj3);
     obj5.children = closure_6(View, obj2);
-    tmp5Result = closure_6(tmp2(7652).BottomSheet, obj5);
+    tmp5Result = closure_6(tmp2(7653).BottomSheet, obj5);
   }
   return tmp5Result;
 };

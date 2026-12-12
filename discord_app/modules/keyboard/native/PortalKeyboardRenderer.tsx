@@ -1,12 +1,12 @@
-// === Module 19203: PortalKeyboardRenderer ===
+// === Module 19250: PortalKeyboardRenderer ===
 
-// Module 19203 (PortalKeyboardRenderer)
+// Module 19250 (PortalKeyboardRenderer)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import native from "native" /* 5302 */;
+import native from "native" /* 5304 */;
 import useKeyboardType from "useKeyboardType" /* 5829 */;
 import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5830 */;
-import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19204 */;
+import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19251 */;
 import noop from "module_19" /* 19 */;
 import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
 
@@ -119,13 +119,13 @@ export function PortalKeyboardRenderer(portal) {
     }
     tmp3 = closure_6;
   }, items1);
-  const tmp11 = jsx(id(5302).TransitionGroup, { items: memo, getItemKey: transitionGroupGetItemKey, renderItem: transitionGroupRenderItem });
+  const tmp11 = jsx(id(5304).TransitionGroup, { items: memo, getItemKey: transitionGroupGetItemKey, renderItem: transitionGroupRenderItem });
   if (flag) {
     const obj3 = { children: tmp11 };
     let tmp10Result = jsx(tmp5(5833).PortalKeyboard, { children: tmp11 });
   } else {
     const obj4 = { value: true, children: tmp11 };
-    tmp10Result = jsx(tmp5(11131).PortalKeyboardInModalContext.Provider, { value: true, children: tmp11 });
+    tmp10Result = jsx(tmp5(11144).PortalKeyboardInModalContext.Provider, { value: true, children: tmp11 });
   }
   return tmp10Result;
 }

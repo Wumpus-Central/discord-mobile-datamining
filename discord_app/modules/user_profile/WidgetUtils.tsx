@@ -1,20 +1,20 @@
-// === Module 14979: WidgetUtils ===
+// === Module 14998: WidgetUtils ===
 
-// Module 14979 (WidgetUtils)
+// Module 14998 (WidgetUtils)
 import applyDefault from "apply" /* 12 */;
 import util from "util" /* 1113 */;
-import GameWidgetLimits from "GameWidgetLimits" /* 6834 */;
-import utils from "utils" /* 6836 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7849 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7852 */;
-import useGame2 from "useGame" /* 9374 */;
-import WidgetGameTag from "WidgetGameTag" /* 14969 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 14981 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14982 */;
+import GameWidgetLimits from "GameWidgetLimits" /* 6835 */;
+import utils from "utils" /* 6837 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7854 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7857 */;
+import useGame2 from "useGame" /* 9379 */;
+import WidgetGameTag from "WidgetGameTag" /* 14988 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 15000 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15001 */;
 import _slicedToArray from "module_32" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
-import WidgetStore from "WidgetStore" /* 14974 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
+import WidgetStore from "WidgetStore" /* 14993 */;
 
 require = fn;
 function getCurrentWidgets() {
@@ -163,8 +163,8 @@ function reorderMovableWidgets(isBoardWidget, dragIndex, dropIndex) {
     }
   }
 }
-const WIDGET_TITLES_BY_TYPE = fn(7850).WIDGET_TITLES_BY_TYPE;
-let closure_8 = fn(14980).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
+const WIDGET_TITLES_BY_TYPE = fn(7855).WIDGET_TITLES_BY_TYPE;
+let closure_8 = fn(14999).USER_WIDGET_CLIPS_GALLERY_MAX_LENGTH;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_profile/WidgetUtils.tsx");
 
@@ -443,7 +443,7 @@ export function updateUnsavedClipThumbnailInClipsGalleryWidget(arg0, thumbnail) 
     }
   }
 }
-export function commitUploadedClipInClipsGalleryWidget(arg0, uploadFilename) {
+export function commitUploadedClipInClipsGalleryWidget(arg0, uploadFilename, previewVideoURL) {
   closure_0 = arg0;
   if (WidgetStore.hasPendingChanges()) {
     let pendingWidgets = WidgetStore.getPendingWidgets();
@@ -489,6 +489,7 @@ export function commitUploadedClipInClipsGalleryWidget(arg0, uploadFilename) {
           const merged = Object.assign(found1);
           obj.status = "pending";
           obj.uploadFilename = uploadFilename;
+          obj.previewVideoURL = previewVideoURL;
           tmp = obj;
         }
         return tmp;

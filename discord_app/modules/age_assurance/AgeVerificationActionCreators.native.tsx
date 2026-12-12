@@ -1,14 +1,14 @@
-// === Module 8034: AgeVerificationActionCreators ===
+// === Module 8039: AgeVerificationActionCreators ===
 
-// Module 8034 (AgeVerificationActionCreators)
+// Module 8039 (AgeVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import useAlertStore from "useAlertStore" /* 5684 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8010 */;
-import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8239 */;
-import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8240 */;
-import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8241 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
+import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8244 */;
+import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8245 */;
+import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8246 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -40,13 +40,13 @@ function openIncodeAgeVerificationModal(arg0) {
   if (flag) {
     (async () => {
       closure_0 = tmp3;
-      await tmp3(6588).requestPermission(constants.CAMERA, { showAuthorizationError: true });
+      await tmp3(6589).requestPermission(constants.CAMERA, { showAuthorizationError: true });
       if (1 === tmp7) {
         dependencyMap = 0;
-        tmp3(8010).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
+        tmp3(8015).showFailedToast(constants2.AGE_VERIFICATION_ERROR);
         closure_129_0();
         c4 = 3;
-        tmp3(8010);
+        tmp3(8015);
       } else if (2 === tmp7) {
         if (arg0 === 1) {
           c4 = 3;
@@ -177,9 +177,9 @@ function showManualReviewFallbackModal(AUTOMATED_UNDERAGE_APPEALS, arg1) {
 }
 const AgeVerificationConstants = fn(5897);
 ({ AGE_VERIFICATION_MODAL_KEY: hasOwnProperty, AGE_VERIFICATION_GET_STARTED_MODAL_KEY: closure_6, AGE_VERIFICATION_QUEST_UNSUPPORTED_ALERT_KEY: metroImportDefault, MANUAL_REVIEW_DECIDED_TEEN_ALERT_KEY: closure_8, MANUAL_REVIEW_FALLBACK_ALERT_KEY: closure_9, MANUAL_REVIEW_PENDING_ALERT_KEY: closure_10, VerificationVendorName: closure_11 } = AgeVerificationConstants);
-let closure_12 = fn(8035).AGE_VERIFICATION_INCODE_PATH;
-const NativePermissionTypes = fn(6581).NativePermissionTypes;
-const SafetyToastType = fn(8005).SafetyToastType;
+let closure_12 = fn(8040).AGE_VERIFICATION_INCODE_PATH;
+const NativePermissionTypes = fn(6582).NativePermissionTypes;
+const SafetyToastType = fn(8010).SafetyToastType;
 const jsx = fn(21).jsx;
 let c18 = false;
 const size = fn(2);
@@ -236,7 +236,7 @@ export default {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -254,7 +254,7 @@ export default {
                   entryPoint = tmp4;
                   dependencyMap = 1;
                   v3 = 1;
-                  const obj5 = { value: entryPoint(8064).shouldShowManualReviewFallback(entryPoint), done: false };
+                  const obj5 = { value: entryPoint(8069).shouldShowManualReviewFallback(entryPoint), done: false };
                   return obj5;
                 }
               } else if (arg0 === 1) {

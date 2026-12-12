@@ -1,12 +1,12 @@
-// === Module 8249: RowButton ===
+// === Module 8254: RowButton ===
 
-// Module 8249 (RowButton)
+// Module 8254 (RowButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import TableRow from "TableRow" /* 6856 */;
-import Card from "Card" /* 6858 */;
-import TableRowIcon from "TableRowIcon" /* 6868 */;
-import BackgroundBlurView from "BackgroundBlurView" /* 8250 */;
+import TableRow from "TableRow" /* 6857 */;
+import Card from "Card" /* 6859 */;
+import TableRowIcon from "TableRowIcon" /* 6869 */;
+import BackgroundBlurView from "BackgroundBlurView" /* 8255 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -113,7 +113,7 @@ function RowButtonWrapper(experimental_withBlurBackground) {
   return jsx(Card.InternalCard, obj4);
 }
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_5 = createStyles.createStyles(() => {
   const obj = { card: null, cardWithBlur: null };
   const obj2 = { padding: "y", borderTopStartRadius: nativeDefault.modules.mobile.TABLE_ROW_BORDER_RADIUS, borderTopEndRadius: nativeDefault.modules.mobile.TABLE_ROW_BORDER_RADIUS, borderBottomStartRadius: nativeDefault.modules.mobile.TABLE_ROW_BORDER_RADIUS, borderBottomEndRadius: nativeDefault.modules.mobile.TABLE_ROW_BORDER_RADIUS };
@@ -121,9 +121,9 @@ let closure_5 = createStyles.createStyles(() => {
   obj.cardWithBlur = { overflow: "hidden" };
   return obj;
 });
-RowButton.Icon = fn(6868).TableRowIcon;
+RowButton.Icon = fn(6869).TableRowIcon;
 const size = fn(2);
 let result = size.fileFinishedImporting("design/components/TableRow/native/RowButton.native.tsx");
 
-export const RowButtonIconProps = fn(6868).TableRowIconProps;
+export const RowButtonIconProps = fn(6869).TableRowIconProps;
 export { RowButton };

@@ -1,28 +1,28 @@
-// === Module 12147: GuildChannelUserList ===
+// === Module 12163: GuildChannelUserList ===
 
-// Module 12147 (GuildChannelUserList)
+// Module 12163 (GuildChannelUserList)
 import throttleDefault from "throttle" /* 550 */;
 import util from "util" /* 1113 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import GuildUtilsDefault from "GuildUtils" /* 6633 */;
-import sortByMatchScore from "sortByMatchScore" /* 9026 */;
+import GuildUtilsDefault from "GuildUtils" /* 6634 */;
+import sortByMatchScore from "sortByMatchScore" /* 9031 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelMemberStore_mod from "ChannelMemberStore" /* 7800 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelMemberStore_mod from "ChannelMemberStore" /* 7801 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const sortByMatchScoreDefault = sortByMatchScore;
 
 require = fn;
 const View = fn(17).View;
-let ChannelMemberStore = fn(7800);
+let ChannelMemberStore = fn(7801);
 ({ EVERYONE_CHANNEL_ID: metroImportDefault, MemberListRowTypes: closure_8 } = ChannelMemberStore);
 let ChannelMemberStore = ChannelMemberStore_mod;
 const Constants = fn(1071);

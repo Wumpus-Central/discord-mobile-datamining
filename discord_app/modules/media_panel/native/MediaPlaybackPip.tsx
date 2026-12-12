@@ -1,23 +1,49 @@
-// === Module 20220: MediaPlaybackPip ===
+// === Module 20267: MediaPlaybackPip ===
 
-// Module 20220 (MediaPlaybackPip)
+// Module 20267 (MediaPlaybackPip)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import useChannelName from "useChannelName" /* 5858 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7733 */;
-import PlayIcon2 from "PlayIcon" /* 7961 */;
-import PauseIcon from "PauseIcon" /* 8925 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16490 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7734 */;
+import PlayIcon2 from "PlayIcon" /* 7966 */;
+import PauseIcon from "PauseIcon" /* 8930 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16518 */;
+import CircularProgress from "CircularProgress" /* 20268 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
+function SyncedCircularProgress(prefill) {
+  prefill = prefill.prefill;
+  let num = 0;
+  if (undefined !== prefill) {
+    num = prefill;
+  }
+  const fill = prefill.fill;
+  duration = prefill.duration;
+  let num2 = 0;
+  if (undefined !== duration) {
+    num2 = duration;
+  }
+  const easing = prefill.easing;
+  items = [num, fill, num2, easing];
+  const effect = noop.useEffect(() => {
+    const current = ref.current;
+    if (current != null) {
+      current.reAnimate(num, fill, num2, easing);
+    }
+  }, items);
+  const obj2 = {};
+  const merged = Object.assign(prefill);
+  obj2.ref = noop.useRef(null);
+  return colors(CircularProgress.AnimatedCircularProgress, obj2);
+}
 function MediaInfo(message) {
   message = message.message;
   const activeMediaPlayerSource = message.activeMediaPlayerSource;
@@ -25,7 +51,7 @@ function MediaInfo(message) {
   let first1;
   noop = undefined;
   ({ isVoiceMessage, isControlVisible } = message);
-  const tmp = closure_17();
+  const tmp = closure_18();
   const token = message(5753).useToken(first(575).colors.BACKGROUND_SURFACE_HIGH);
   let obj = message(5753);
   items = [ChannelStore, UserStore, RelationshipStore];
@@ -64,7 +90,7 @@ function MediaInfo(message) {
           if (contentMessage.attachments.length > 0) {
             str2 = "";
             if (null != activeMediaPlayerSource.attachmentIndex) {
-              str2 = tmp4(8916)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
+              str2 = tmp4(8921)(contentMessage.attachments[activeMediaPlayerSource.attachmentIndex]);
             }
           }
         }
@@ -91,7 +117,7 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: null };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          const items3 = [closure_15(tmp2(20221).Marquee, obj7), ];
+          const items3 = [closure_15(tmp2(20271).Marquee, obj7), ];
           const obj8 = { start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, locations: [0, 0.1, 0.2, 0.8, 0.9, 1], colors: null, style: null };
           const items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
           obj8.colors = items4;
@@ -119,7 +145,7 @@ function PiPControls(message) {
   message = message.message;
   _require = message;
   ({ visible, isVoiceMessage } = message);
-  const tmp = closure_17();
+  const tmp = closure_18();
   items = [message];
   const callback = noop.useCallback(() => {
     if (null != _undefined) {
@@ -138,7 +164,7 @@ function PiPControls(message) {
       }
     }
   }, items);
-  const items1 = [closure_19, require("timing/timing").withTiming, visible];
+  const items1 = [closure_20, require("timing/timing").withTiming, visible];
   _require = undefined;
   importDefault = undefined;
   [tmp5, tmp6, tmp7] = items1;
@@ -195,13 +221,13 @@ get_ActivityIndicator = fn(17);
 ({ Easing: hasOwnProperty, StyleSheet, TouchableOpacity: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_12, MessageFlags: map1, Routes: closure_14 } = Constants);
-const SquarePIPReferenceDimensions = fn(20001).SquarePIPReferenceDimensions;
+const SquarePIPReferenceDimensions = fn(20048).SquarePIPReferenceDimensions;
 const jsxProd = fn(21);
 ({ jsx: closure_15, jsxs: closure_16 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { justifyContent: "center", alignItems: "center", height: SquarePIPReferenceDimensions.height, width: SquarePIPReferenceDimensions.width }, pipControls: null, pipButton: null, dismissButton: null, backButton: null, infoContainer: null, infoContainerGradient: null, infoContent: null, actionContainer: null, playPauseButton: null, progressBar: null };
 let obj3 = {};
-const merged = Object.assign(StyleSheet.absoluteFillObject);
+let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj3.zIndex = 5;
 obj2.pipControls = obj3;
 const merged1 = Object.assign(nativeDefault.shadows.SHADOW_LOW_HOVER);
@@ -220,25 +246,24 @@ const merged3 = Object.assign(StyleSheet.absoluteFillObject);
 obj6.justifyContent = "center";
 obj6.alignItems = "center";
 obj2.progressBar = obj6;
-let closure_17 = createStyles.createStyles(obj2);
-let closure_19 = { code: "(function MediaPlaybackPipTsx1(){let[withTiming,visible]=this.__closure;return{opacity:withTiming(visible?1:0,{duration:200})};})" };
+let closure_18 = createStyles.createStyles(obj2);
+let closure_20 = { code: "(function MediaPlaybackPipTsx1(){let[withTiming,visible]=this.__closure;return{opacity:withTiming(visible?1:0,{duration:200})};})" };
 size = fn(2);
 let result = size.fileFinishedImporting("modules/media_panel/native/MediaPlaybackPip.tsx");
 
 export default function MediaPlaybackPip() {
-  let tmp = closure_17();
-  const ref = noop.useRef(null);
-  const obj2 = progress(closePip[28]);
-  const mediaPlayerManagerStore = obj2.useMediaPlayerManagerStore(progress(closePip[29]).useShallow((isPlaying) => ({ isPlaying: isPlaying.isPlaying, progress: isPlaying.progress, activeMediaPlayerSource: isPlaying.activeMediaPlayerSource, mediaSourceMessage: isPlaying.mediaSourceMessage, closePip: isPlaying.closePip })));
+  let tmp = closure_18();
+  let obj = progress(closePip[29]);
+  const mediaPlayerManagerStore = obj.useMediaPlayerManagerStore(progress(closePip[30]).useShallow((isPlaying) => ({ isPlaying: isPlaying.isPlaying, rate: isPlaying.rate, progress: isPlaying.progress, activeMediaPlayerSource: isPlaying.activeMediaPlayerSource, mediaSourceMessage: isPlaying.mediaSourceMessage, closePip: isPlaying.closePip })));
   const isPlaying = mediaPlayerManagerStore.isPlaying;
   progress = isPlaying;
-  ({ progress, activeMediaPlayerSource } = mediaPlayerManagerStore);
+  ({ rate, progress, activeMediaPlayerSource } = mediaPlayerManagerStore);
   let callback = activeMediaPlayerSource;
   ({ mediaSourceMessage, closePip } = mediaPlayerManagerStore);
-  const obj3 = progress(closePip[29]);
+  const obj2 = progress(closePip[30]);
   items = [first];
   const items1 = [activeMediaPlayerSource];
-  const stateFromStores = progress(closePip[13]).useStateFromStores(items, () => {
+  const stateFromStores = progress(closePip[14]).useStateFromStores(items, () => {
     let channelId;
     if (callback != null) {
       channelId = callback.channelId;
@@ -265,13 +290,23 @@ export default function MediaPlaybackPip() {
       hasFlagResult = contentMessage.hasFlag(constants2.IS_VOICE_MESSAGE);
     }
   }
-  noop = tmp9;
+  noop = tmp8;
+  const obj3 = progress(closePip[14]);
+  let isVoiceMessagePlaybackSpeedEnabled = tmp8;
+  if (hasFlagResult) {
+    isVoiceMessagePlaybackSpeedEnabled = tmp2Result.useIsVoiceMessagePlaybackSpeedEnabled("MediaPlaybackPip");
+  }
+  if (isVoiceMessagePlaybackSpeedEnabled) {
+    let AnimatedCircularProgress = SyncedCircularProgress;
+  } else {
+    AnimatedCircularProgress = tmp2(closePip[10]).AnimatedCircularProgress;
+  }
   closure_129_0 = activeMediaPlayerSource;
   closure_129_1 = progress;
   closure_129_2 = mediaSourceMessage;
-  closure_129_3 = obj.useRef(null);
+  closure_129_3 = noop.useRef(null);
   const items2 = [progress, activeMediaPlayerSource, mediaSourceMessage];
-  const effect = obj.useEffect(() => {
+  const effect = noop.useEffect(() => {
     let tmp2 = null == mediaSourceMessage.current;
     if (tmp2) {
       tmp2 = null != progress;
@@ -294,7 +329,7 @@ export default function MediaPlaybackPip() {
       mediaSourceMessage.current.finalProgress = callback;
     }
   }, items2);
-  const effect1 = obj.useEffect(() => {
+  const effect1 = noop.useEffect(() => {
     let date = new Date();
     return () => {
       let current = mediaSourceMessage.current;
@@ -377,7 +412,7 @@ export default function MediaPlaybackPip() {
   first = tmp12[0];
   closure_6 = tmp14;
   const items3 = [first, tmp12[1], isPlaying];
-  const effect2 = obj.useEffect(() => {
+  const effect2 = noop.useEffect(() => {
     if (first) {
       const _setTimeout = setTimeout;
       const timeout = setTimeout(() => {
@@ -388,9 +423,9 @@ export default function MediaPlaybackPip() {
     }
     return () => clearTimeout(closure_0);
   }, items3);
-  const dismissPanel = obj.useContext(callback(closePip[30])).dismissPanel;
+  const dismissPanel = noop.useContext(callback(closePip[32])).dismissPanel;
   const items4 = [dismissPanel, closePip];
-  callback = obj.useCallback(() => {
+  callback = noop.useCallback(() => {
     dismissPanel();
     closePip();
     MediaPlayerManagerDefault.pauseCurrentPlayer();
@@ -400,7 +435,7 @@ export default function MediaPlaybackPip() {
     isCompleted = progress.isCompleted;
   }
   const items5 = [isCompleted, callback];
-  const effect3 = obj.useEffect(() => {
+  const effect3 = noop.useEffect(() => {
     let isCompleted;
     if (progress != null) {
       isCompleted = progress.isCompleted;
@@ -424,7 +459,7 @@ export default function MediaPlaybackPip() {
   }
   const items6 = [isPlaying];
   const items7 = [isPlaying];
-  const callback1 = obj.useCallback(() => {
+  const callback1 = obj6.useCallback(() => {
     const obj = MediaPlayerManagerDefault;
     if (progress) {
       obj.pauseCurrentPlayer();
@@ -434,7 +469,7 @@ export default function MediaPlaybackPip() {
     }
   }, items6);
   const items8 = [mediaSourceMessage, activeMediaPlayerSource, hasFlagResult, first];
-  const memo = obj.useMemo(() => {
+  const memo = obj6.useMemo(() => {
     if (progress) {
       let PlayIcon = PauseIcon.PauseIcon;
     } else {
@@ -443,19 +478,19 @@ export default function MediaPlaybackPip() {
     return colors(PlayIcon, { color: nativeDefault.colors.WHITE, size: "md" });
   }, items7);
   const items9 = [mediaSourceMessage, callback, first, hasFlagResult];
-  const memo1 = obj.useMemo(() => colors(MediaInfo, { message: mediaSourceMessage, activeMediaPlayerSource: callback, isVoiceMessage: hasFlagResult, isControlVisible: first }), items8);
-  const memo2 = obj.useMemo(() => colors(PiPControls, { message: mediaSourceMessage, handleClosePip: callback, visible: first, isVoiceMessage: hasFlagResult }), items9);
-  const intl = tmp3(closePip[23]).intl;
+  const memo1 = obj6.useMemo(() => colors(MediaInfo, { message: mediaSourceMessage, activeMediaPlayerSource: callback, isVoiceMessage: hasFlagResult, isControlVisible: first }), items8);
+  const memo2 = obj6.useMemo(() => colors(PiPControls, { message: mediaSourceMessage, handleClosePip: callback, visible: first, isVoiceMessage: hasFlagResult }), items9);
+  const intl = tmp2(closePip[24]).intl;
   const string = intl.string;
-  const t = tmp3(closePip[23]).t;
+  const t = tmp2(closePip[24]).t;
   if (hasFlagResult) {
     let stringResult = string(t.AlHqHT);
   } else {
     stringResult = string(t.RscU7I);
   }
-  const intl2 = tmp3(closePip[23]).intl;
+  const intl2 = tmp2(closePip[24]).intl;
   const string2 = intl2.string;
-  const t2 = tmp3(closePip[23]).t;
+  const t2 = tmp2(closePip[24]).t;
   if (hasFlagResult) {
     let string2Result = string2(t2["3XohGn"]);
   } else {
@@ -469,7 +504,15 @@ export default function MediaPlaybackPip() {
   if (null != progress) {
     num3 = progress.duration - progress.time;
   }
-  let obj5 = {
+  let result = num3;
+  if (isVoiceMessagePlaybackSpeedEnabled) {
+    result = num3;
+    if (rate > 0) {
+      const _Math = Math;
+      result = Math.max(0, num3) / rate;
+    }
+  }
+  const obj4 = {
     style: tmp.container,
     activeOpacity: 1,
     onPress() {
@@ -485,11 +528,11 @@ export default function MediaPlaybackPip() {
     children: null
   };
   const items10 = [memo2, memo1, ];
-  const obj6 = { style: tmp.actionContainer, children: null };
-  const obj7 = { style: tmp.progressBar, size: 48, width: 2, prefill: num, easing: first.out(first.linear), duration: null, fill: null, rotation: 0, lineCap: "round", ref: null, tintColor: null, backgroundColor: null };
+  let obj5 = { style: tmp.actionContainer, children: null };
+  const obj7 = { style: tmp.progressBar, size: 48, width: 2, prefill: num, easing: first.linear, duration: null, fill: null, rotation: 0, lineCap: "round", tintColor: null, backgroundColor: null };
   let num4 = 0;
   if (isPlaying) {
-    num4 = num3;
+    num4 = result;
   }
   obj7.duration = num4;
   let num5 = 100;
@@ -497,13 +540,12 @@ export default function MediaPlaybackPip() {
     num5 = num;
   }
   obj7.fill = num5;
-  obj7.ref = ref;
-  const obj4 = progress(closePip[13]);
-  const tmp29 = dismissPanel;
-  obj7.tintColor = progress(closePip[12]).useToken(callback(closePip[11]).colors.CONTROL_PRIMARY_BACKGROUND_DEFAULT);
-  const tmp3Result = progress(closePip[12]);
-  obj7.backgroundColor = progress(closePip[12]).useToken(callback(closePip[11]).colors.BACKGROUND_MOD_MUTED);
-  const items11 = [closure_15(progress(closePip[33]).AnimatedCircularProgress, obj7), ];
+  tmp2Result = progress(closePip[31]);
+  const tmp31 = dismissPanel;
+  obj7.tintColor = progress(closePip[13]).useToken(callback(closePip[12]).colors.CONTROL_PRIMARY_BACKGROUND_DEFAULT);
+  const tmp2Result3 = progress(closePip[13]);
+  obj7.backgroundColor = progress(closePip[13]).useToken(callback(closePip[12]).colors.BACKGROUND_MOD_MUTED);
+  const items11 = [closure_15(AnimatedCircularProgress, obj7), ];
   const obj8 = { style: tmp.playPauseButton, onPress: callback1, accessibilityRole: "button", accessibilityLabel: null, children: null };
   if (isPlaying) {
     stringResult = string2Result;
@@ -511,8 +553,8 @@ export default function MediaPlaybackPip() {
   obj8.accessibilityLabel = stringResult;
   obj8.children = memo;
   items11[1] = closure_15(closure_6, obj8);
-  obj6.children = items11;
-  items10[2] = closure_16(tmp29, obj6);
-  obj5.children = items10;
-  return closure_16(closure_6, obj5);
+  obj5.children = items11;
+  items10[2] = closure_16(tmp31, obj5);
+  obj4.children = items10;
+  return closure_16(closure_6, obj4);
 };

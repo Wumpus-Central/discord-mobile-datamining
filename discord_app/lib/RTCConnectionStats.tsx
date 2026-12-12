@@ -3,7 +3,7 @@
 // Module 5553 (RTCConnectionStats)
 import applyDefault from "apply" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import TimeUtils from "TimeUtils" /* 5457 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
 import zipWithNextDefault from "zipWithNext" /* 5554 */;
 import size from "module_2" /* 2 */;
 

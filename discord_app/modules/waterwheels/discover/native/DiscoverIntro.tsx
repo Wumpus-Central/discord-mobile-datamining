@@ -1,6 +1,6 @@
-// === Module 18599: DiscoverIntro ===
+// === Module 18639: DiscoverIntro ===
 
-// Module 18599 (DiscoverIntro)
+// Module 18639 (DiscoverIntro)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2689 from "module_2689" /* 2689 */;
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { block: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8 }, copy: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_8 };
 obj2.copy = { gap: nativeDefault.space.PX_4 / 2 };

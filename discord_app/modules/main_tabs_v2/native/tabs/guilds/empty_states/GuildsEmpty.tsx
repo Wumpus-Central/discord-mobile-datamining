@@ -1,20 +1,20 @@
-// === Module 18602: GuildsEmpty ===
+// === Module 18642: GuildsEmpty ===
 
-// Module 18602 (GuildsEmpty)
+// Module 18642 (GuildsEmpty)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
-import getInitialNavigationState from "getInitialNavigationState" /* 5419 */;
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+import getInitialNavigationState from "getInitialNavigationState" /* 5417 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13726 */;
-import CheersSpotIllustration from "CheersSpotIllustration" /* 18603 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13742 */;
+import CheersSpotIllustration from "CheersSpotIllustration" /* 18643 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 
 require = fn;
 function handleJoinGuild() {
@@ -75,12 +75,12 @@ class GuildsEmptyContent {
 }
 get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, ScrollView: closure_6 } = get_ActivityIndicator);
-const isGuildLurker = fn(5109).isGuildLurker;
+const isGuildLurker = fn(5111).isGuildLurker;
 const Constants = fn(1071);
 ({ ME: closure_11, MOBILE_GUILD_UPSELL_LIST: closure_12 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { scrollView: { borderTopLeftRadius: nativeDefault.radii.xxl, borderTopRightRadius: nativeDefault.radii.sm }, header: null, headerTitle: null, scrollViewContentContainer: null, headerInner: null, content: null, illustrationWrapper: null, buttonContainer: null, textWrapper: null, headerText: null, text: null };
 let obj3 = { borderTopLeftRadius: nativeDefault.radii.xxl, borderTopRightRadius: nativeDefault.radii.sm };
 obj.header = { zIndex: 100, width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, flex: 1 };
@@ -188,8 +188,8 @@ export default noop.memo(function GuildsEmpty(arg0) {
     }
   }, items1);
   const tmp7 = selectedGuildId(5769);
-  const isScreenLandscape = navigation(9959).useIsScreenLandscape();
-  navigation(17210);
+  const isScreenLandscape = navigation(9966).useIsScreenLandscape();
+  navigation(17241);
   let tmp14Result = null;
   if (stateFromStores) {
     const obj4 = { style: null, children: null };

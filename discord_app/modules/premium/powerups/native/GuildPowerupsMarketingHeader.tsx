@@ -1,16 +1,16 @@
-// === Module 15208: GuildPowerupsMarketingHeader ===
+// === Module 15228: GuildPowerupsMarketingHeader ===
 
-// Module 15208 (GuildPowerupsMarketingHeader)
+// Module 15228 (GuildPowerupsMarketingHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _modDef2913 from "module_2913" /* 2913 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13498 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13519 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15209 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15210 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13514 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13535 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15229 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15230 */;
 import noop from "module_19" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8519 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
 
 require = fn;
 function PerkText(children) {
@@ -18,7 +18,7 @@ function PerkText(children) {
 }
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: null, text: null };
 let obj3 = { padding: nativeDefault.space.PX_12, backgroundColor: null };
 let obj4 = _modDef671("#000000");

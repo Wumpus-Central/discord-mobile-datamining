@@ -5,7 +5,7 @@ import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 import Constants from "Constants" /* 5873 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
 import GuildProfileUtils from "GuildProfileUtils" /* 5875 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
 import size from "module_2" /* 2 */;
 
 const isEventUpcoming = GuildScheduledEventStore.isEventUpcoming;

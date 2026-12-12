@@ -1,12 +1,12 @@
-// === Module 8793: WishlistRecord ===
+// === Module 8798: WishlistRecord ===
 
-// Module 8793 (WishlistRecord)
+// Module 8798 (WishlistRecord)
 import Record from "Record" /* 1409 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8794 */;
-import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8795 */;
-import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8796 */;
-import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8797 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8799 */;
+import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8800 */;
+import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8801 */;
+import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8802 */;
 
 const SKUProductLines = fn(1071).SKUProductLines;
 const prototype = function WishlistRecord(arg0) {

@@ -1,7 +1,7 @@
 // === Module 5651: VideoQualityStats ===
 
 // Module 5651 (VideoQualityStats)
-import TimeUtils from "TimeUtils" /* 5457 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
 import Histogram from "Histogram" /* 5581 */;
 import SystemResourcesDefault from "SystemResources" /* 5589 */;
 import _slicedToArray from "module_32" /* 32 */;

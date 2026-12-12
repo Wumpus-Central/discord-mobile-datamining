@@ -1,18 +1,18 @@
-// === Module 19210: MediaKeyboardBottomSheet ===
+// === Module 19257: MediaKeyboardBottomSheet ===
 
-// Module 19210 (MediaKeyboardBottomSheet)
+// Module 19257 (MediaKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5413 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
 import useMountEffectDefault from "useMountEffect" /* 5771 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import BottomSheetModalDefault from "BottomSheetModal" /* 6995 */;
-import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13059 */;
+import BottomSheetModalDefault from "BottomSheetModal" /* 6996 */;
+import useCustomKeyboardBottomSheetConfigDefault from "useCustomKeyboardBottomSheetConfig" /* 13074 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -38,7 +38,7 @@ const MetaQuestUtils = fn(1631);
 let closure_11 = MetaQuestUtils.isMetaQuest();
 const PlatformUtils = fn(1381);
 let closure_12 = PlatformUtils.isIOS();
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { background: { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND, borderRadius: nativeDefault.modules.mobile.MOBILE_MEDIA_KEYBOARD_TOP_BORDER_RADIUS } };
 let closure_13 = createStyles.createStyles(obj);
 let closure_15 = { code: "(function MediaKeyboardBottomSheetTsx1(){let[animatedIndex]=this.__closure;return animatedIndex.get()>=0;})" };

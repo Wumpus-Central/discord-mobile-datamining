@@ -1,13 +1,13 @@
-// === Module 13904: ConjureShareAccess ===
+// === Module 13921: ConjureShareAccess ===
 
-// Module 13904 (ConjureShareAccess)
+// Module 13921 (ConjureShareAccess)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13905 */;
-import buildConjureProjectLinkDefault from "buildConjureProjectLink" /* 13909 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13922 */;
+import buildConjureProjectLinkDefault from "buildConjureProjectLink" /* 13926 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -31,7 +31,7 @@ function ShareLinkRow(project) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { body: { gap: nativeDefault.space.PX_16 }, notice: null, noticeText: null, sharingMode: null };
 let obj3 = { gap: nativeDefault.space.PX_16 };
 obj2.notice = { paddingHorizontal: nativeDefault.space.PX_16 };
@@ -62,7 +62,7 @@ export default function ConjureShareAccess(arg0) {
   let tmp7 = null;
   const callback = noop.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequireImpl(13905, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
+    obj.openLazy(asyncRequireImpl(13922, dependencyMap.paths), ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, {
       options,
       value: mode,
       onChange(AUTO_DISMISS) {

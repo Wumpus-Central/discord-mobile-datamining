@@ -1,14 +1,14 @@
-// === Module 7640: Form/Form ===
+// === Module 7641: Form/Form ===
 
-// Module 7640 (Form/Form)
-import RedesignCompat from "RedesignCompat" /* 6946 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
+// Module 7641 (Form/Form)
+import RedesignCompat from "RedesignCompat" /* 6947 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const ScrollView = fn(17).ScrollView;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_6 = createStyles.createStyles({ form: { flex: 1 }, redesign: { paddingTop: 16 } });
 const context = noop.createContext({ isForm: false });
 const value = { isForm: true };

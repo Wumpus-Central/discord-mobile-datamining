@@ -1,11 +1,11 @@
-// === Module 9613: GameDetectionReportModal ===
+// === Module 9618: GameDetectionReportModal ===
 
-// Module 9613 (GameDetectionReportModal)
+// Module 9618 (GameDetectionReportModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import Navigator from "Navigator" /* 7368 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9408 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import Navigator from "Navigator" /* 7369 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -229,7 +229,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 let c10 = "game-detection-report";
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null, submitContainer: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_24 };

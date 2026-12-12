@@ -1,9 +1,9 @@
-// === Module 18587: InterestReviewGamesSheet ===
+// === Module 18627: InterestReviewGamesSheet ===
 
-// Module 18587 (InterestReviewGamesSheet)
+// Module 18627 (InterestReviewGamesSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef2689 from "module_2689" /* 2689 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9454 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9459 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -11,7 +11,7 @@ const require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { header: { alignItems: "center", gap: nativeDefault.space.PX_4 }, content: null, carousel: null, cards: null, card: null, art: null, remove: null };
 let obj3 = { alignItems: "center", gap: nativeDefault.space.PX_4 };
 obj2.content = { gap: nativeDefault.space.PX_24, paddingBottom: nativeDefault.space.PX_16 };
@@ -74,5 +74,5 @@ export default function InterestReviewGamesSheet(onRemove) {
   items1[1] = closure_6(GameProfileHorizontalScrollViewDefault, obj7);
   obj2.children = items1;
   obj.children = closure_7(View, obj2);
-  return closure_6(onRemove(7708).ActionSheet, obj);
+  return closure_6(onRemove(7709).ActionSheet, obj);
 };

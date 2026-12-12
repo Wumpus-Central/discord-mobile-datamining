@@ -1,10 +1,10 @@
-// === Module 18041: HeroBlockHeader ===
+// === Module 18079: HeroBlockHeader ===
 
-// Module 18041 (HeroBlockHeader)
+// Module 18079 (HeroBlockHeader)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import QuestContent from "QuestContent" /* 6111 */;
-import QuestUtils from "QuestUtils" /* 9726 */;
+import QuestUtils from "QuestUtils" /* 9732 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -17,8 +17,8 @@ const Constants = fn(1071);
 ({ AnalyticEvents: closure_4, UserSettingsSections: hasOwnProperty, VerticalGradient: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const result = 0.75 * fn(9530).COLLECTIBLES_SHOP_CARD_WIDTH;
-const createStyles = fn(5242);
+const result = 0.75 * fn(9535).COLLECTIBLES_SHOP_CARD_WIDTH;
+const createStyles = fn(5244);
 let obj2 = { heroBannerContainer: null, heroBannerImage: { width: "100%", height: "100%", resizeMode: "cover" }, orbsBackgroundGradient: { position: "absolute", top: 0, left: 0, bottom: 0, right: 0 }, fadeOutGradient: { position: "absolute", bottom: 0, height: "50%", width: "100%", zIndex: 1 }, heroInfoContainer: { display: "flex", justifyContent: "center", flex: 1, minWidth: "100%", maxHeight: 240, aspectRatio: 2.2 }, innerContainer: null, heroLogoContainer: null, heroLogo: null, heroViewAllIcon: null, orbsInnerContainer: null, orbsTitle: null };
 const rect = { position: "absolute", top: 0, left: 0, width: "100%", maxHeight: 240 + result, aspectRatio: 1.4883720930232558 };
 obj2.heroBannerContainer = rect;
@@ -39,19 +39,19 @@ export default function HeroBlockHeader(heroBlock) {
   const category = heroBlock.category;
   dependencyMap = heroBlock(1506).useNavigation();
   let obj = heroBlock(1506);
-  const analyticsContext = heroBlock(8745).useCollectiblesAnalyticsContext();
-  let obj2 = heroBlock(8745);
+  const analyticsContext = heroBlock(8750).useCollectiblesAnalyticsContext();
+  let obj2 = heroBlock(8750);
   const tmp5 = closure_10();
   const tmp4 = category(6050)();
   const token = heroBlock(5753).useToken(category(575).colors.BACKGROUND_BASE_LOW);
   let obj3 = heroBlock(5753);
-  const obj4 = heroBlock(5239);
-  const obj5 = heroBlock(5239);
-  const hexToRgbaStringResult = obj4.hexToRgbaString(heroBlock(5239).hexWithOpacity(token, 0));
+  const obj4 = heroBlock(5241);
+  const obj5 = heroBlock(5241);
+  const hexToRgbaStringResult = obj4.hexToRgbaString(heroBlock(5241).hexWithOpacity(token, 0));
   const isOrbsExclusive = category.isOrbsExclusive;
   const token1 = heroBlock(5753).useToken(category(575).colors.BACKGROUND_BASE_LOWEST);
   const obj6 = heroBlock(5753);
-  let isEligibleForQuests = heroBlock(9721).getIsEligibleForQuests();
+  let isEligibleForQuests = heroBlock(9727).getIsEligibleForQuests();
   let heroBannerUrl = heroBlock.mobileHeroUrl;
   if (heroBannerUrl == null) {
     heroBannerUrl = heroBlock.heroBannerUrl;
@@ -163,11 +163,11 @@ export default function HeroBlockHeader(heroBlock) {
         tmp16Result6 = closure_7(tmp17, obj26);
       }
       const items5 = [tmp16Result6, ];
-      const obj29 = { style: tmp5.heroViewAllIcon, children: closure_7(tmp(7719).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
+      const obj29 = { style: tmp5.heroViewAllIcon, children: closure_7(tmp(7720).ChevronSmallRightIcon, { size: "sm", color: "white" }) };
       items5[1] = closure_7(tmp17, obj29);
       obj25.children = items5;
       obj22.children = closure_9(tmp17, obj25);
-      tmp14Result2 = closure_7(tmp(6865).PressableOpacity, obj22, category.storeListingId);
+      tmp14Result2 = closure_7(tmp(6866).PressableOpacity, obj22, category.storeListingId);
     }
     const obj50 = { children: null };
     obj16.children = tmp14Result2;
@@ -176,11 +176,11 @@ export default function HeroBlockHeader(heroBlock) {
     return closure_9(closure_8, obj50);
   } else {
     if (tmpResult.isThemeDark(tmp4)) {
-      let tmp3Result = tmp3(18042);
+      let tmp3Result = tmp3(18080);
     } else {
-      tmp3Result = tmp3(18043);
+      tmp3Result = tmp3(18081);
     }
-    tmpResult = tmp(5249);
+    tmpResult = tmp(5251);
   }
-  const obj7 = heroBlock(9721);
+  const obj7 = heroBlock(9727);
 };

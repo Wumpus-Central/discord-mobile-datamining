@@ -1,9 +1,9 @@
-// === Module 10344: SubscriptionAccountHoldNotice ===
+// === Module 10351: SubscriptionAccountHoldNotice ===
 
-// Module 10344 (SubscriptionAccountHoldNotice)
+// Module 10351 (SubscriptionAccountHoldNotice)
 import nativeDefault from "native" /* 575 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import _modDef10345 from "module_10345" /* 10345 */;
+import _modDef10352 from "module_10352" /* 10352 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ get_ActivityIndicator = fn(17);
 const SubscriptionStatusTypes = fn(1071).SubscriptionStatusTypes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { padding: 8, margin: 8, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH }, textContainer: { flexDirection: "row" }, icon: { marginRight: 4 }, text: { marginBottom: 8, flex: 1 } };
 let closure_8 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -25,7 +25,7 @@ export default function SubscriptionAccountHoldNotice(subscription) {
   if (subscription.status === SubscriptionStatusTypes.ACCOUNT_HOLD) {
     const obj = { style: tmp.container, children: null };
     const obj2 = { style: tmp.textContainer, children: null };
-    const obj3 = { size: subscription(1188).IconSizes.MEDIUM, style: tmp.icon, source: _modDef10345 };
+    const obj3 = { size: subscription(1188).IconSizes.MEDIUM, style: tmp.icon, source: _modDef10352 };
     items = [closure_6(subscription(1188).Icon, obj3), ];
     const obj4 = { style: tmp.text, variant: "body-sm/medium", children: null };
     const intl = subscription(1113).intl;

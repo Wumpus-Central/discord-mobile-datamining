@@ -1,22 +1,22 @@
-// === Module 9041: ForwardDestinationUtils ===
+// === Module 9046: ForwardDestinationUtils ===
 
-// Module 9041 (ForwardDestinationUtils)
+// Module 9046 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
-import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9042 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 9043 */;
+import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9047 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 9048 */;
 import noop from "module_19" /* 19 */;
 import StickersStore from "StickersStore" /* 6159 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const ChannelRecord = fn(5095);
+const ChannelRecord = fn(5097);
 ({ ChannelRecordBase: hasOwnProperty, isGuildChannelType: closure_6, createChannelRecord: metroImportDefault } = ChannelRecord);
 const Constants = fn(1071);
 ({ MessageFlags: closure_12, Permissions: map1 } = Constants);
@@ -24,7 +24,7 @@ const size = fn(2);
 const result = size.fileFinishedImporting("modules/forwarding/ForwardDestinationUtils.tsx");
 
 export function useSelectedDestinationChannel(selectedDestinations) {
-  const mapped = selectedDestinations.map(found(9024).getChannelIdFromDestinationId);
+  const mapped = selectedDestinations.map(found(9029).getChannelIdFromDestinationId);
   found = mapped.find(found(1257).isNotNullish);
   items = [ChannelStore];
   const items1 = [found];
@@ -203,8 +203,8 @@ export function useSelectedDestinationNames(arg0) {
         if (null != user) {
           nickname = nickname.getNickname(user.id);
           if (nickname == null) {
-            nickname = closure_1_1(5297).getName(user);
-            const obj2 = closure_1_1(5297);
+            nickname = closure_1_1(5299).getName(user);
+            const obj2 = closure_1_1(5299);
           }
           tmp13 = nickname;
         }

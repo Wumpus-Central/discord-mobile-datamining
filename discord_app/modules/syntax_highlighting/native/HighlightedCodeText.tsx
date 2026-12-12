@@ -1,15 +1,15 @@
-// === Module 12134: HighlightedCodeText ===
+// === Module 12150: HighlightedCodeText ===
 
-// Module 12134 (HighlightedCodeText)
+// Module 12150 (HighlightedCodeText)
 import nativeDefault from "native" /* 575 */;
-import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8567 */;
-import SyntaxHighlighter from "SyntaxHighlighter" /* 8568 */;
+import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8572 */;
+import SyntaxHighlighter from "SyntaxHighlighter" /* 8573 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const Text = fn(17).Text;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = { comment: { color: nativeDefault.colors.TEXT_CODE_COMMENT }, string: null, escape: null, number: null, keyword: null, operator: null, title: null, decorator: null, namespace: null, builtin: null, error: null };
 const obj3 = { color: nativeDefault.colors.TEXT_CODE_COMMENT };
 obj2.string = { color: nativeDefault.colors.TEXT_CODE_STRING };

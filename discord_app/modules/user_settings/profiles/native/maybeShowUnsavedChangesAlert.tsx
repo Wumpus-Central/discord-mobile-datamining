@@ -1,6 +1,6 @@
-// === Module 14810: maybeShowUnsavedChangesAlert ===
+// === Module 14829: maybeShowUnsavedChangesAlert ===
 
-// Module 14810 (maybeShowUnsavedChangesAlert)
+// Module 14829 (maybeShowUnsavedChangesAlert)
 import util from "util" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
@@ -26,7 +26,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
           c3 = 0;
           closure_129_3(false);
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp27) {
         if (tmp4 === c3) {

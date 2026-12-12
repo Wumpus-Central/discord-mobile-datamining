@@ -1,18 +1,18 @@
-// === Module 7690: ConnectionsUtils ===
+// === Module 7691: ConnectionsUtils ===
 
-// Module 7690 (ConnectionsUtils)
+// Module 7691 (ConnectionsUtils)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import util from "util" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import getConnectionsRolesDefault from "getConnectionsRoles" /* 7692 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import getConnectionsRolesDefault from "getConnectionsRoles" /* 7693 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const Constants = fn(7691);
+const Constants = fn(7692);
 ({ MetadataFields: hasOwnProperty, OperatorTypes: closure_6 } = Constants);
 const PlatformTypes = fn(1071).PlatformTypes;
 const size = fn(2);

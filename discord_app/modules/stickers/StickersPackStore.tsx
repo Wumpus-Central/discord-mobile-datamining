@@ -37,8 +37,8 @@ function ingestStickerPack(item10017, packStickersDatabase, packsDatabase, premi
     return obj;
   })(item10017.stickers));
 }
-const TypeTag = fn(5107).TypeTag;
-const LibdiscoreStore = fn(5114).LibdiscoreStore;
+const TypeTag = fn(5109).TypeTag;
+const LibdiscoreStore = fn(5116).LibdiscoreStore;
 let c4 = false;
 let closure_5 = null;
 const HOUR = DurationsDefault.Millis.HOUR;

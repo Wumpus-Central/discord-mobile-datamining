@@ -1,6 +1,6 @@
-// === Module 14218: useGiftInventorySubscriptionsLoaded ===
+// === Module 14235: useGiftInventorySubscriptionsLoaded ===
 
-// Module 14218 (useGiftInventorySubscriptionsLoaded)
+// Module 14235 (useGiftInventorySubscriptionsLoaded)
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
@@ -24,7 +24,7 @@ export default function useGiftInventorySubscriptionsLoaded() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ export default function useGiftInventorySubscriptionsLoaded() {
               closure_0(closure_128_0);
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp18) {
           if (tmp4 === c2) {

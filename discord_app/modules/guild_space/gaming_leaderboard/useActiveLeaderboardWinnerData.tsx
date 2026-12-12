@@ -1,10 +1,10 @@
-// === Module 10655: useActiveLeaderboardWinnerData ===
+// === Module 10663: useActiveLeaderboardWinnerData ===
 
-// Module 10655 (useActiveLeaderboardWinnerData)
+// Module 10663 (useActiveLeaderboardWinnerData)
 import DurationsDefault from "Durations" /* 1088 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 10652 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 10660 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = globalThis.__r;
 

@@ -1,6 +1,6 @@
-// === Module 19656: ChannelDetailsTopicGradient ===
+// === Module 19703: ChannelDetailsTopicGradient ===
 
-// Module 19656 (ChannelDetailsTopicGradient)
+// Module 19703 (ChannelDetailsTopicGradient)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import noop from "module_19" /* 19 */;

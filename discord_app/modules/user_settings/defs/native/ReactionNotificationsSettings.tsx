@@ -1,12 +1,12 @@
-// === Module 17638: ReactionNotificationsSettings ===
+// === Module 17676: ReactionNotificationsSettings ===
 
-// Module 17638 (ReactionNotificationsSettings)
+// Module 17676 (ReactionNotificationsSettings)
 import util from "util" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import ReactionUtils from "ReactionUtils" /* 5186 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import ReactionUtils from "ReactionUtils" /* 5188 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 function onChange(arg0) {

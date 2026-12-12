@@ -1,20 +1,20 @@
-// === Module 14387: GlobalStageChannelStatus ===
+// === Module 14404: GlobalStageChannelStatus ===
 
-// Module 14387 (GlobalStageChannelStatus)
+// Module 14404 (GlobalStageChannelStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import useMountEffectDefault from "useMountEffect" /* 5771 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8004 */;
-import StatusBarDefault from "StatusBar" /* 9933 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9958 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11627 */;
-import PushNotificationDefault from "PushNotification" /* 13399 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
+import StatusBarDefault from "StatusBar" /* 9940 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 9965 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11642 */;
+import PushNotificationDefault from "PushNotification" /* 13415 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5672 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 
 require = fn;
 class StageChannelRaiseHandAck {
@@ -34,7 +34,7 @@ class StageChannelRaiseHandAck {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -51,14 +51,14 @@ class StageChannelRaiseHandAck {
               if (null != id) {
                 if (obj9.shouldAgeVerifyToSpeakForCurrentUser(id.id)) {
                   const obj5 = { entryPoint: tmp3(5898).AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND };
-                  const result = v2(8034).showAgeVerificationGetStartedModal(obj5);
-                  const obj4 = v2(8034);
+                  const result = v2(8039).showAgeVerificationGetStartedModal(obj5);
+                  const obj4 = v2(8039);
                 } else {
                   dependencyMap(true);
                   dependencyMap = 1;
                   v2 = 2;
                   c4 = 1;
-                  const obj6 = { value: tmp3(8004).audienceAckRequestToSpeak(id, false), done: false };
+                  const obj6 = { value: tmp3(8009).audienceAckRequestToSpeak(id, false), done: false };
                   return obj6;
                 }
                 obj9 = tmp3(6083);
@@ -76,8 +76,8 @@ class StageChannelRaiseHandAck {
             dependencyMap = 0;
             closure_128_3(false);
             if (null == key.getKey()) {
-              tmp29(7999).openStageChannel(closure_128_0);
-              const obj8 = tmp29(7999);
+              tmp29(8004).openStageChannel(closure_128_0);
+              const obj8 = tmp29(8004);
             }
           }
           dependencyMap = 0;
@@ -222,7 +222,7 @@ const View = fn(17).View;
 const Fonts = fn(1071).Fonts;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { invitedContainer: { paddingHorizontal: nativeDefault.space.PX_8 }, icon: null, activeSpeakerIcon: null, activeStageIcon: null, topic: null, channel: null, invitedHeaderText: null, noticeContainer: null, row: null, buttonWrapper: null, declineButtonPill: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_8 };
 obj2.icon = { marginEnd: nativeDefault.space.PX_8, tintColor: nativeDefault.colors.TEXT_DEFAULT };
@@ -272,7 +272,7 @@ export default function GlobalStageChannelStatus(arg0) {
   }
   if (!invitedHeaderText) {
     if (!tmp7) {
-      tmp8(5264);
+      tmp8(5266);
       let str = "dark-content";
     }
     if (null != channel) {
@@ -294,7 +294,7 @@ export default function GlobalStageChannelStatus(arg0) {
           const obj3 = { style: tmp.noticeContainer, children: null };
           const obj4 = { animated: true, barStyle: str };
           const items2 = [closure_10(StatusBarDefault, obj4), , ];
-          const obj5 = { style: activeSpeakerIcon, size: tmp8(1188).Icon.Sizes.REFRESH_SMALL_16, source: tmp8(6754).getChannelIconWithGuild(channel, guild) };
+          const obj5 = { style: activeSpeakerIcon, size: tmp8(1188).Icon.Sizes.REFRESH_SMALL_16, source: tmp8(6755).getChannelIconWithGuild(channel, guild) };
           items2[1] = closure_10(tmp8(1188).Icon, obj5);
           let tmp13Result = "" !== str2;
           if (tmp13Result) {
@@ -333,7 +333,7 @@ export default function GlobalStageChannelStatus(arg0) {
           items2[2] = closure_11(tmp8(1188).LegacyText, obj8);
           obj3.children = items2;
           tmp13Result2 = closure_11(View, obj3);
-          const tmp8Result2 = tmp8(6754);
+          const tmp8Result2 = tmp8(6755);
         }
         return tmp13Result2;
       }

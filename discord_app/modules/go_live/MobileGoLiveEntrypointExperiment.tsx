@@ -1,6 +1,6 @@
-// === Module 20079: MobileGoLiveEntrypointExperiment ===
+// === Module 20126: MobileGoLiveEntrypointExperiment ===
 
-// Module 20079 (MobileGoLiveEntrypointExperiment)
+// Module 20126 (MobileGoLiveEntrypointExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// === Module 13553: useDeactivateWarningText ===
+// === Module 13569: useDeactivateWarningText ===
 
-// Module 13553 (useDeactivateWarningText)
+// Module 13569 (useDeactivateWarningText)
 import util from "util" /* 1113 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import Powerups from "Powerups" /* 8439 */;
+import Powerups from "Powerups" /* 8444 */;
 import noop from "module_19" /* 19 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 const require = globalThis.__r;
 

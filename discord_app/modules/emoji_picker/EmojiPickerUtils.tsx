@@ -1,18 +1,18 @@
-// === Module 11095: EmojiPickerUtils ===
+// === Module 11108: EmojiPickerUtils ===
 
-// Module 11095 (EmojiPickerUtils)
+// Module 11108 (EmojiPickerUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5192 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11090 */;
-import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11096 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11103 */;
+import ExpressionPickerGridStores from "ExpressionPickerGridStores" /* 11109 */;
 import noop from "module_19" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -585,23 +585,34 @@ export function getStringForEmojiCategory(PREMIUM_UPSELL, guildName) {
     return tmp3;
   }
 }
-export function useEmojiSearchResults(arg0, channel, intention, showOnlyUnicode) {
+export function useEmojiSearchResults(arg0, channel, intention) {
   _require = arg0;
   dependencyMap = intention;
-  noop = showOnlyUnicode;
-  const effect = noop.useEffect(() => {
+  let obj = arg3;
+  if (arg3 === undefined) {
+    obj = {};
+  }
+  let flag = obj.showOnlyUnicode;
+  if (flag === undefined) {
+    flag = false;
+  }
+  let flag2 = obj.bypassPremiumEmojiEntitlement;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
+  const effect = flag.useEffect(() => {
     const FrecencyUserSettingsActionCreators = closure_0(intention[25]).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
   }, []);
   const tmp2 = closure_16(intention);
   const includeExternalGuilds = tmp2;
-  items = [includeExternalGuilds];
-  const items1 = [arg0, channel, intention, tmp2, showOnlyUnicode];
+  items = [flag2];
+  const items1 = [arg0, channel, intention, tmp2, flag, flag2];
   return require("initialize").useStateFromStores(items, () => {
     const replaced = closure_0.replace(/^:/, "").replace(/:$/, "");
     let result = null;
     if ("" !== replaced) {
-      const obj = { channel, query: replaced, count: 0, intention, includeExternalGuilds, showOnlyUnicode };
+      const obj = { channel, query: replaced, count: 0, intention, includeExternalGuilds, showOnlyUnicode: flag, bypassPremiumEmojiEntitlement: flag2 };
       result = EmojiStore.searchWithoutFetchingLatest(obj);
     }
     return result;

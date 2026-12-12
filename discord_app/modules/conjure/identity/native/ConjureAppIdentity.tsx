@@ -1,15 +1,15 @@
-// === Module 19072: ConjureAppIdentity ===
+// === Module 19114: ConjureAppIdentity ===
 
-// Module 19072 (ConjureAppIdentity)
+// Module 19114 (ConjureAppIdentity)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import ImagePickerDefault from "ImagePicker" /* 6582 */;
-import Card from "Card" /* 6858 */;
-import UploadIcon from "UploadIcon" /* 10133 */;
-import MagicWandIcon from "MagicWandIcon" /* 10875 */;
-import ImagePlusIcon from "ImagePlusIcon" /* 19074 */;
+import ImagePickerDefault from "ImagePicker" /* 6583 */;
+import Card from "Card" /* 6859 */;
+import UploadIcon from "UploadIcon" /* 10140 */;
+import MagicWandIcon from "MagicWandIcon" /* 10888 */;
+import ImagePlusIcon from "ImagePlusIcon" /* 19116 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
@@ -26,7 +26,7 @@ let closure_12 = async function _pickConjureAppIcon() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -168,7 +168,7 @@ class ConjureAppIconTile {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -206,7 +206,7 @@ class ConjureAppIconTile {
           } else if (1 === tmp7) {
             c2 = 0;
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
@@ -345,7 +345,7 @@ const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
 const PX_4 = nativeDefault.space.PX_4;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { nameRow: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_16 }, tileFrame: { alignSelf: "flex-start" }, tile: { padding: 0, alignItems: "center", justifyContent: "center", overflow: "hidden" }, tileEmpty: { borderStyle: "dashed" }, tileImage: { width: "100%", height: "100%" }, editIcon: null, nameField: null };
 const rect = { position: "absolute", top: -nativeDefault.space.PX_4, right: -nativeDefault.space.PX_4, pointerEvents: "none" };
 obj2.editIcon = rect;
@@ -383,10 +383,10 @@ export function ConjureAppIdentitySection(nameError) {
   obj4.label = intl.string(_modDef4381.GWBCF9);
   obj4.value = name;
   obj4.onChange = onNameChange;
-  obj4.maxLength = nameError(5426).MAX_PROJECT_NAME_LENGTH;
+  obj4.maxLength = nameError(5424).MAX_PROJECT_NAME_LENGTH;
   obj4.disabled = flag;
   obj4.errorMessage = nameError;
-  obj3.children = closure_7(nameError(6969).TextInput, obj4);
+  obj3.children = closure_7(nameError(6970).TextInput, obj4);
   items1[1] = closure_7(View, obj3);
   obj2.children = items1;
   const items2 = [closure_8(View, obj2), ];
@@ -408,9 +408,9 @@ export function ConjureAppIdentitySection(nameError) {
   obj8.placeholder = intl3.string(_modDef4381["I+3UTL"]);
   obj8.value = description;
   obj8.onChange = onDescriptionChange;
-  obj8.maxLength = nameError(5426).MAX_APP_DESCRIPTION_LENGTH;
+  obj8.maxLength = nameError(5424).MAX_APP_DESCRIPTION_LENGTH;
   obj8.disabled = flag;
-  items3[1] = closure_7(nameError(7454).TextArea, obj8);
+  items3[1] = closure_7(nameError(7455).TextArea, obj8);
   obj7.children = items3;
   return closure_8(closure_9, obj7);
 }

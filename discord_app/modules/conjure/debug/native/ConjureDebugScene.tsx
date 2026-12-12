@@ -1,28 +1,28 @@
-// === Module 19469: ConjureDebugScene ===
+// === Module 19512: ConjureDebugScene ===
 
-// Module 19469 (ConjureDebugScene)
+// Module 19512 (ConjureDebugScene)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import CopyIcon from "CopyIcon" /* 5971 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import conjureDebugConnection from "conjureDebugConnection" /* 7878 */;
-import conjureTraceRequests2 from "conjureTraceRequests" /* 19036 */;
-import ConjurePerfTraceTab from "ConjurePerfTraceTab" /* 19470 */;
-import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19483 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 7883 */;
+import conjureTraceRequests2 from "conjureTraceRequests" /* 19077 */;
+import ConjurePerfTraceTab from "ConjurePerfTraceTab" /* 19513 */;
+import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 19526 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7859 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7864 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ConjureConnectionStore = fn(7858);
+const ConjureConnectionStore = fn(7863);
 ({ openConjureBuilder: metroImportDefault, subscribeDebugBacklog: closure_8 } = ConjureConnectionStore);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { scene: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, tabs: null, content: null, report: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.tabs = { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8, paddingBottom: nativeDefault.space.PX_12 };

@@ -1,14 +1,14 @@
-// === Module 18546: WaterwheelsCard ===
+// === Module 18586: WaterwheelsCard ===
 
-// Module 18546 (WaterwheelsCard)
+// Module 18586 (WaterwheelsCard)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8996 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18547 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9001 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 18587 */;
 import noop from "module_19" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13398 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13414 */;
 
 const require = globalThis.__r;
 
@@ -117,10 +117,10 @@ function WaterwheelsCardContent(card) {
       if (action != null) {
         type = action.type;
       }
-      if (type === tmp2(8996).WaterwheelsActionType.OPEN_CONNECTION) {
+      if (type === tmp2(9001).WaterwheelsActionType.OPEN_CONNECTION) {
         const obj12 = { style: tmp.card, children: null };
         const obj13 = { post: layout, action, onAction: handleAction };
-        obj12.children = closure_10(onAction(18548), obj13);
+        obj12.children = closure_10(onAction(18588), obj13);
         let tmp26Result = closure_10(closure_5, obj12);
       } else {
         const obj14 = { style: tmp.card, children: null };
@@ -280,10 +280,10 @@ function WaterwheelsServerRowRenderer(server) {
 get_ActivityIndicator = fn(17);
 ({ Pressable: c3, ScrollView: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const GuildFeatures = fn(1071).GuildFeatures;
-const constants = fn(6581).NotificationAuthorizationStatus;
+const constants = fn(6582).NotificationAuthorizationStatus;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { card: { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_12, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE }, row: null, identity: null, copy: null, icon: null, media: null, game: null, hero: null, serverMeta: null, dot: null, mutedDot: null, rail: null };
 let obj3 = { padding: nativeDefault.space.PX_16, gap: nativeDefault.space.PX_12, borderBottomWidth: 1, borderBottomColor: nativeDefault.colors.BORDER_SUBTLE };
 obj2.row = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

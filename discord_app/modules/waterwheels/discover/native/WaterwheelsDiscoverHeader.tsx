@@ -1,15 +1,15 @@
-// === Module 18573: WaterwheelsDiscoverHeader ===
+// === Module 18613: WaterwheelsDiscoverHeader ===
 
-// Module 18573 (WaterwheelsDiscoverHeader)
+// Module 18613 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef2689 from "module_2689" /* 2689 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import GameControllerIcon from "GameControllerIcon" /* 7919 */;
-import useGameRecordsDefault from "useGameRecords" /* 14977 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18574 */;
+import GameControllerIcon from "GameControllerIcon" /* 7924 */;
+import useGameRecordsDefault from "useGameRecords" /* 14996 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18614 */;
 import noop from "module_19" /* 19 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8994 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8999 */;
 
 const require = globalThis.__r;
 
@@ -24,7 +24,7 @@ const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
 const PX_32 = nativeDefault.space.PX_32;
 const PX_12 = nativeDefault.space.PX_12;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_11 = createStyles.createStyles((arg0) => {
   let BACKGROUND_BASE_LOWER = arg0;
   const obj = { header: null, title: null, picks: null, icon: null, ring: null, overflowChip: null, overflowBacking: null, overflowBase: null, overflowFill: null, overlap: null, image: null, placeholder: null };
@@ -89,9 +89,9 @@ export default function WaterwheelsDiscoverHeader(status) {
     let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: null, icon: null, onPress: null };
     const intl2 = tmp(1113).intl;
     obj4.accessibilityLabel = intl2.string(tmp4(2689).SCFT8N);
-    obj4.icon = closure_7(tmp(7919).GameControllerIcon, { size: "sm" });
+    obj4.icon = closure_7(tmp(7924).GameControllerIcon, { size: "sm" });
     obj4.onPress = openPicker;
-    tmp13Result = closure_7(tmp(8100).IconButton, obj4);
+    tmp13Result = closure_7(tmp(8105).IconButton, obj4);
     tmp8 = closure_7;
   } else {
     let obj5 = { style: tmp3.picks, accessibilityRole: "button", accessibilityLabel: null, accessibilityValue: null, onPress: null, children: null };

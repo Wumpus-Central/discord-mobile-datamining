@@ -1,11 +1,11 @@
-// === Module 16395: commands/confirmModal ===
+// === Module 16423: commands/confirmModal ===
 
-// Module 16395 (commands/confirmModal)
+// Module 16423 (commands/confirmModal)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 5920 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16371 */;
-import createSocketGateDefault from "createSocketGate" /* 16396 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16379 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16399 */;
+import createSocketGateDefault from "createSocketGate" /* 16424 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16407 */;
 import size from "module_2" /* 2 */;
 
 const RPCCommands = Constants.RPCCommands;
@@ -63,7 +63,7 @@ obj[RPCCommands.SHOW_CONFIRM_MODAL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(R
     } else {
       return "confirm" === type ? { confirmed: false } : { acknowledged: false };
     }
-    obj = type(16397);
+    obj = type(16425);
   }
 });
 const result = size.fileFinishedImporting("modules/rpc/server/commands/confirmModal.tsx");

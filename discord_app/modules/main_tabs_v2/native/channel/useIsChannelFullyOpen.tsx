@@ -1,7 +1,7 @@
-// === Module 11706: useIsChannelFullyOpen ===
+// === Module 11719: useIsChannelFullyOpen ===
 
-// Module 11706 (useIsChannelFullyOpen)
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11701 */;
+// Module 11719 (useIsChannelFullyOpen)
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11714 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

@@ -1,7 +1,7 @@
-// === Module 11982: ConversationNavigatorUtils ===
+// === Module 11998: ConversationNavigatorUtils ===
 
-// Module 11982 (ConversationNavigatorUtils)
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+// Module 11998 (ConversationNavigatorUtils)
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import size from "module_2" /* 2 */;
 

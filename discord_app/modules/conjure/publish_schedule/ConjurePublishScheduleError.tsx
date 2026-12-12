@@ -1,6 +1,6 @@
-// === Module 15179: ConjurePublishScheduleError ===
+// === Module 15199: ConjurePublishScheduleError ===
 
-// Module 15179 (ConjurePublishScheduleError)
+// Module 15199 (ConjurePublishScheduleError)
 import size from "module_2" /* 2 */;
 
 const prototype = function ConjurePublishScheduleError() {

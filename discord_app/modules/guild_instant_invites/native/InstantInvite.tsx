@@ -1,24 +1,24 @@
-// === Module 10703: InstantInvite ===
+// === Module 10711: InstantInvite ===
 
-// Module 10703 (InstantInvite)
+// Module 10711 (InstantInvite)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 10706 */;
-import InstantInviteIconsDefault from "InstantInviteIcons" /* 10708 */;
-import InstantInviteCreatorDefault from "InstantInviteCreator" /* 10714 */;
-import InviteRolesDisplayDefault from "InviteRolesDisplay" /* 10786 */;
-import InstantInviteUsesLabelDefault from "InstantInviteUsesLabel" /* 10788 */;
+import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 10714 */;
+import InstantInviteIconsDefault from "InstantInviteIcons" /* 10716 */;
+import InstantInviteCreatorDefault from "InstantInviteCreator" /* 10722 */;
+import InviteRolesDisplayDefault from "InviteRolesDisplay" /* 10794 */;
+import InstantInviteUsesLabelDefault from "InstantInviteUsesLabel" /* 10796 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const View = fn(17).View;
-let closure_5 = fn(5095).createChannelRecordFromInvite;
+let closure_5 = fn(5097).createChannelRecordFromInvite;
 const Routes = fn(1071).Routes;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { creatorWrapper: { marginTop: nativeDefault.space.PX_8, flex: 1 }, gameWrapper: { flex: 1, flexDirection: "row", alignItems: "center", gap: 8 }, gameText: { flex: 1 } };
 let closure_10 = createStyles.createStyles(obj);
 let obj3 = { marginTop: nativeDefault.space.PX_8, flex: 1 };
@@ -37,7 +37,7 @@ export default noop.memo(function InstantInvite(onInviteRevoked) {
   const memo = noop.useMemo(() => closure_5(invite.channel), items);
   const tmp = closure_10();
   const items1 = [invite.roles];
-  const inviteActions = invite(10716).useInviteActions({ invite, onInviteRevoked: onInviteRevoked.onInviteRevoked });
+  const inviteActions = invite(10724).useInviteActions({ invite, onInviteRevoked: onInviteRevoked.onInviteRevoked });
   const memo1 = noop.useMemo(() => {
     const roles = invite.roles;
     return roles.map((id) => id.id);
@@ -46,7 +46,7 @@ export default noop.memo(function InstantInvite(onInviteRevoked) {
   const obj2 = { direction: "horizontal", justify: "space-between", children: null };
   const items2 = [
     closure_8(invite(5762).Text, { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code }),
-    closure_8(invite(10045).ContextMenu, {
+    closure_8(invite(10052).ContextMenu, {
       items: inviteActions,
       children(ref) {
         const merged = Object.assign(ref, Object.assign({ ref: 0 }));
@@ -55,13 +55,13 @@ export default noop.memo(function InstantInvite(onInviteRevoked) {
         obj.accessibilityLabel = intl.string(invite(1113).t.DEoVWZ);
         obj.ref = ref.ref;
         const merged1 = Object.assign(merged);
-        return closure_1_8(invite(8100).IconButton, obj);
+        return closure_1_8(invite(8105).IconButton, obj);
       }
     })
   ];
   obj2.children = items2;
   const items3 = [closure_9(invite(5761).Stack, obj2), , , ];
-  let obj = invite(10716);
+  let obj = invite(10724);
   const obj3 = { variant: "body-lg/semibold", tabularNumbers: true, children: invite.code };
   const obj4 = {
     items: inviteActions,
@@ -72,10 +72,10 @@ export default noop.memo(function InstantInvite(onInviteRevoked) {
       obj.accessibilityLabel = intl.string(invite(1113).t.DEoVWZ);
       obj.ref = ref.ref;
       const merged1 = Object.assign(merged);
-      return closure_1_8(invite(8100).IconButton, obj);
+      return closure_1_8(invite(8105).IconButton, obj);
     }
   };
-  items3[1] = closure_8(invite(10713).InstantInviteDetails, { channel: memo, expiresAt: invite.getExpiresAt() });
+  items3[1] = closure_8(invite(10721).InstantInviteDetails, { channel: memo, expiresAt: invite.getExpiresAt() });
   if (tmp9Result) {
     const obj6 = { roleIds: memo1, guildId: id };
     tmp9Result = closure_8(InviteRolesDisplayDefault, obj6);
@@ -88,7 +88,7 @@ export default noop.memo(function InstantInvite(onInviteRevoked) {
   obj8.children = items4;
   items3[3] = closure_9(invite(5761).Stack, obj8);
   obj7.children = items3;
-  return closure_9(invite(6858).Card, obj7);
+  return closure_9(invite(6859).Card, obj7);
 });
 export function LinkedChannelInvite(channel) {
   channel = channel.channel;
@@ -111,18 +111,18 @@ export function LinkedChannelInvite(channel) {
   if (linkedLobby != null) {
     application_id = linkedLobby.application_id;
   }
-  const getOrFetchApplication = channel(7672).useGetOrFetchApplication(application_id);
-  let obj2 = channel(7672);
-  canUnlinkLobbyChannel = channel(10704).useCanUnlinkLobbyChannel(channel);
+  const getOrFetchApplication = channel(7673).useGetOrFetchApplication(application_id);
+  let obj2 = channel(7673);
+  canUnlinkLobbyChannel = channel(10712).useCanUnlinkLobbyChannel(channel);
   let str;
-  const tmp2Result = channel(10704);
+  const tmp2Result = channel(10712);
   if (getOrFetchApplication != null) {
     str = getOrFetchApplication.name;
   }
   if (str == null) {
     str = "";
   }
-  const tmp9Result = canUnlinkLobbyChannel(10705)(channel.id, str);
+  const tmp9Result = canUnlinkLobbyChannel(10713)(channel.id, str);
   dependencyMap = tmp9Result;
   const items1 = [canUnlinkLobbyChannel, tmp9Result];
   action = action.useCallback(() => {
@@ -159,9 +159,9 @@ export function LinkedChannelInvite(channel) {
   }, items2);
   const obj3 = { style: tmp.gameWrapper, children: null };
   const obj4 = { game: getOrFetchApplication, size: null };
-  const tmp9 = canUnlinkLobbyChannel(10705);
-  obj4.size = channel(7676).GameIconSizes.SIZE_24;
-  const items3 = [closure_8(canUnlinkLobbyChannel(7676), obj4), ];
+  const tmp9 = canUnlinkLobbyChannel(10713);
+  obj4.size = channel(7677).GameIconSizes.SIZE_24;
+  const items3 = [closure_8(canUnlinkLobbyChannel(7677), obj4), ];
   const obj5 = { ellipsizeMode: "tail", lineClamp: 1, variant: "body-lg/semibold", style: tmp.gameText, children: null };
   let name;
   if (getOrFetchApplication != null) {
@@ -174,25 +174,25 @@ export function LinkedChannelInvite(channel) {
   obj3.children = items3;
   const items4 = [
     closure_9(View, obj3),
-    closure_8(channel(10045).ContextMenu, {
+    closure_8(channel(10052).ContextMenu, {
       items: memo,
       children(ref) {
         const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-        const obj = { size: "sm", variant: "secondary", icon: canUnlinkLobbyChannel(10708).more, accessibilityLabel: null, ref: null };
+        const obj = { size: "sm", variant: "secondary", icon: canUnlinkLobbyChannel(10716).more, accessibilityLabel: null, ref: null };
         const intl = channel(1113).intl;
         obj.accessibilityLabel = intl.string(channel(1113).t.DEoVWZ);
         obj.ref = ref.ref;
         const merged1 = Object.assign(merged);
-        return closure_1_8(channel(8100).IconButton, obj);
+        return closure_1_8(channel(8105).IconButton, obj);
       }
     })
   ];
   obj7.children = items4;
-  const items5 = [closure_9(channel(5761).Stack, obj7), closure_8(channel(10713).InstantInviteDetails, { channel }), ];
+  const items5 = [closure_9(channel(5761).Stack, obj7), closure_8(channel(10721).InstantInviteDetails, { channel }), ];
   const obj9 = { direction: "horizontal", align: "flex-end", children: null };
-  const obj10 = { style: tmp.creatorWrapper, children: closure_8(canUnlinkLobbyChannel(10714), { user: stateFromStores, guildId: channel.guild_id }) };
+  const obj10 = { style: tmp.creatorWrapper, children: closure_8(canUnlinkLobbyChannel(10722), { user: stateFromStores, guildId: channel.guild_id }) };
   obj9.children = closure_8(View, obj10);
   items5[2] = closure_8(channel(5761).Stack, obj9);
   obj6.children = items5;
-  return closure_9(channel(6858).Card, obj6);
+  return closure_9(channel(6859).Card, obj6);
 }

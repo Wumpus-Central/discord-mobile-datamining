@@ -1,6 +1,6 @@
-// === Module 14837: InlinePriceTag ===
+// === Module 14856: InlinePriceTag ===
 
-// Module 14837 (InlinePriceTag)
+// Module 14856 (InlinePriceTag)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
@@ -8,17 +8,17 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8357 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8358 */;
-import useCurrentUser from "useCurrentUser" /* 8729 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8759 */;
-import OrbsIcon from "OrbsIcon" /* 8763 */;
-import TagIcon from "TagIcon" /* 8869 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9547 */;
-import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9550 */;
-import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9561 */;
-import useProductDisableState from "useProductDisableState" /* 9568 */;
-import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 14838 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8362 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
+import useCurrentUser from "useCurrentUser" /* 8734 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import OrbsIcon from "OrbsIcon" /* 8768 */;
+import TagIcon from "TagIcon" /* 8874 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
+import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9555 */;
+import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9566 */;
+import useProductDisableState from "useProductDisableState" /* 9573 */;
+import ExpressiveNitroUpsellDefault from "ExpressiveNitroUpsell" /* 14857 */;
 import noop from "module_19" /* 19 */;
 import IAPStore from "IAPStore" /* 6040 */;
 
@@ -128,9 +128,9 @@ const View = fn(17).View;
 const CurrencyCodes = fn(1071).CurrencyCodes;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let closure_9 = createStyles.createStyles({ priceTag: { flexDirection: "row", alignItems: "center" }, strikedPrice: { textDecorationLine: "line-through", textDecorationStyle: "solid", opacity: 0.7 }, strikedOrbPrice: { textDecorationLine: "line-through", textDecorationStyle: "solid", opacity: 0.7, marginRight: 4 }, regularPrice: {}, nitroIcon: { width: 20, height: 20, marginLeft: 8, marginRight: 4 }, root: { flexDirection: "column" }, container: { flexDirection: "row", alignItems: "flex-start", justifyContent: "space-between" }, priceTagRow: { flexDirection: "row", alignItems: "center" }, androidTextPadding: { paddingBottom: 2 }, orbsIcon: { marginRight: 4 }, disabled: { opacity: 0.5 } });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_12 = createStyles.createStyles(() => {
   const discount = { backgroundColor: "rgba(46, 204, 113, 0.25)", flexDirection: "row", flexShrink: 1, borderRadius: nativeDefault.radii.xs - 1, paddingHorizontal: 6, marginLeft: 6, paddingTop: null, paddingBottom: null };
   let num;

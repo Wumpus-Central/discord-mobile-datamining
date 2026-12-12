@@ -1,25 +1,25 @@
-// === Module 19493: ConjureDebugAgentTab ===
+// === Module 19536: ConjureDebugAgentTab ===
 
-// Module 19493 (ConjureDebugAgentTab)
+// Module 19536 (ConjureDebugAgentTab)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7861 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19486 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19487 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19489 */;
-import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 19492 */;
-import useConjureDebugAgentStateDefault from "useConjureDebugAgentState" /* 19494 */;
-import ConjureDebugGitSection from "ConjureDebugGitSection" /* 19495 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7866 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19529 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19530 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19532 */;
+import ConjureDebugAnalytics from "ConjureDebugAnalytics" /* 19535 */;
+import useConjureDebugAgentStateDefault from "useConjureDebugAgentState" /* 19537 */;
+import ConjureDebugGitSection from "ConjureDebugGitSection" /* 19538 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { tab: { gap: nativeDefault.space.PX_24 }, forceCompaction: null };
 let obj3 = { gap: nativeDefault.space.PX_24 };
 obj2.forceCompaction = { gap: nativeDefault.space.PX_8 };

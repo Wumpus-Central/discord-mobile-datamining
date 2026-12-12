@@ -1,6 +1,6 @@
-// === Module 8623: useDiscountOffer ===
+// === Module 8628: useDiscountOffer ===
 
-// Module 8623 (useDiscountOffer)
+// Module 8628 (useDiscountOffer)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -17,22 +17,26 @@ export default function useDiscountOffer(arg0, arg1) {
   _require = arg0;
   items = [UserOfferStore];
   stateFromStores = require("initialize").useStateFromStores(items, () => UserOfferStore.getUserDiscountOffer(closure_0));
-  let flag;
+  let hasExpiredResult;
   if (stateFromStores != null) {
-    flag = stateFromStores.hasExpired();
+    hasExpiredResult = stateFromStores.hasExpired();
   }
-  if (flag == null) {
-    flag = false;
+  let tmp4 = null;
+  if (true === hasExpiredResult) {
+    tmp4 = arg0;
   }
-  const tmp3 = first(noop.useState(flag), 2);
-  first = tmp3[0];
-  noop = tmp3[1];
+  const tmp5 = _slicedToArray(noop.useState(tmp4), 2);
+  _slicedToArray = tmp5[1];
+  noop = tmp6;
   const obj = require("initialize");
   const obj3 = noop;
   const items1 = [UserStore];
+  let hasItem = null != arg0;
   const stateFromStores1 = require("initialize").useStateFromStores(items1, () => closure_0(stateFromStores[6]).isPremium(currentUser.getCurrentUser()));
-  const items2 = [first, stateFromStores];
-  const hasItem = CHURN_DISCOUNT_IDS.includes(arg0);
+  if (hasItem) {
+    hasItem = CHURN_DISCOUNT_IDS.includes(arg0);
+  }
+  const items2 = [null != arg0 && tmp5[0] === arg0, stateFromStores];
   const effect = obj3.useEffect(() => {
     let hasAcknowledgedResult;
     if (stateFromStores != null) {
@@ -53,9 +57,9 @@ export default function useDiscountOffer(arg0, arg1) {
           num = time - Date.now();
         }
         timeout.start(num, () => {
-          if (!closure_2_2) {
+          if (!closure_2_3) {
             if (closure_2_1.hasExpired()) {
-              closure_2_3(true);
+              closure_2_2(closure_2_1.discountId);
             }
           }
           let hasAcknowledgedResult;
@@ -72,9 +76,9 @@ export default function useDiscountOffer(arg0, arg1) {
             }
             if (closure_1_0 != null) {
               closure_1_0.start(num, () => {
-                if (!closure_2_2) {
+                if (!closure_2_3) {
                   if (closure_2_1.hasExpired()) {
-                    closure_2_3(true);
+                    closure_2_2(closure_2_1.discountId);
                   }
                 }
                 let hasAcknowledgedResult;
@@ -91,9 +95,9 @@ export default function useDiscountOffer(arg0, arg1) {
                   }
                   if (closure_1_0 != null) {
                     closure_1_0.start(num, () => {
-                      if (!closure_2_2) {
+                      if (!closure_2_3) {
                         if (closure_2_1.hasExpired()) {
-                          closure_2_3(true);
+                          closure_2_2(closure_2_1.discountId);
                         }
                       }
                       let hasAcknowledgedResult;
@@ -109,7 +113,7 @@ export default function useDiscountOffer(arg0, arg1) {
                           num = time - Date.now();
                         }
                         if (closure_1_0 != null) {
-                          closure_1_0.start(num, /* F141406 */ function() { ... });
+                          closure_1_0.start(num, /* F141780 */ function() { ... });
                         }
                       }
                     });
@@ -123,14 +127,14 @@ export default function useDiscountOffer(arg0, arg1) {
       return () => timeout.stop();
     }
   }, items2);
-  let tmp8 = null;
-  if (!first) {
+  let tmp11 = null;
+  if (!(null != arg0 && tmp5[0] === arg0)) {
     if (stateFromStores1) {
       if (!arg1) {
-        tmp8 = null;
+        tmp11 = null;
       }
     }
-    tmp8 = stateFromStores;
+    tmp11 = stateFromStores;
   }
-  return tmp8;
+  return tmp11;
 };

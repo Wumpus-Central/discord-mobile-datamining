@@ -1,6 +1,6 @@
-// === Module 20751: GuildSettingsModalTemplate ===
+// === Module 20796: GuildSettingsModalTemplate ===
 
-// Module 20751 (GuildSettingsModalTemplate)
+// Module 20796 (GuildSettingsModalTemplate)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AlertModal from "AlertModal" /* 5688 */;
@@ -9,21 +9,21 @@ import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import CopyIcon2 from "CopyIcon" /* 5971 */;
-import Card from "Card" /* 6858 */;
-import Input from "Input" /* 6970 */;
-import CircleXIcon2 from "CircleXIcon" /* 6979 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7682 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import HeaderActionButton from "HeaderActionButton" /* 7914 */;
-import native from "native" /* 9163 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12313 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20752 */;
+import Card from "Card" /* 6859 */;
+import Input from "Input" /* 6971 */;
+import CircleXIcon2 from "CircleXIcon" /* 6980 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import HeaderActionButton from "HeaderActionButton" /* 7919 */;
+import native from "native" /* 9168 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12328 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 20797 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
-const SceneLoadingIndicator = Text(7408);
-const Form = Text(8247);
+const SceneLoadingIndicator = Text(7409);
+const Form = Text(8252);
 require = fn;
 function TemplateForm(guildId) {
   guildId = guildId.guildId;
@@ -169,7 +169,7 @@ function TemplateForm(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -191,7 +191,7 @@ function TemplateForm(guildId) {
                 closure_1_7(null);
                 closure_1_9(true);
                 c3 = 1;
-                const obj2 = guildTemplate(12313);
+                const obj2 = guildTemplate(12328);
                 c4 = 2;
                 c5 = 1;
                 const obj5 = { value: obj2.updateGuildTemplate(closure_0, tmp7.code, str, str2), done: false };
@@ -363,7 +363,7 @@ function CopyRow(children) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { flex: 1 }, containerContent: { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 }, copyRow: null };
 let obj3 = { paddingTop: nativeDefault.space.PX_16, paddingHorizontal: nativeDefault.space.PX_16 };
 obj.copyRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
@@ -467,7 +467,7 @@ let closure_14 = noop.memo(function TemplateControls(arg0) {
   };
   const tmp = _slicedToArray(noop.useState(false), 2);
   _slicedToArray = tmp[1];
-  const tmp3 = guildTemplate(20753)(guildTemplate.code);
+  const tmp3 = guildTemplate(20798)(guildTemplate.code);
   noop = tmp3;
   let obj = { spacing: guildTemplate(575).space.PX_12, children: null };
   let obj2 = { label: null, children: null };

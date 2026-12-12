@@ -1,7 +1,7 @@
-// === Module 15471: useAIShimmerCycle ===
+// === Module 15493: useAIShimmerCycle ===
 
-// Module 15471 (useAIShimmerCycle)
-import waveTransition from "waveTransition" /* 15470 */;
+// Module 15493 (useAIShimmerCycle)
+import waveTransition from "waveTransition" /* 15492 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

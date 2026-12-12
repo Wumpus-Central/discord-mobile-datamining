@@ -1,13 +1,13 @@
-// === Module 7984: InstantInviteStore ===
+// === Module 7989: InstantInviteStore ===
 
-// Module 7984 (InstantInviteStore)
+// Module 7989 (InstantInviteStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
-import headDefault from "head" /* 7986 */;
-import reverseDefault from "reverse" /* 7988 */;
-import _modDef7989 from "module_7989" /* 7989 */;
-import InviteRecord from "InviteRecord" /* 7985 */;
+import headDefault from "head" /* 7991 */;
+import reverseDefault from "reverse" /* 7993 */;
+import _modDef7994 from "module_7994" /* 7994 */;
+import InviteRecord from "InviteRecord" /* 7990 */;
 
 require = fn;
 let closure_5 = {};
@@ -90,7 +90,7 @@ const instantInviteStore = new InstantInviteStore(DispatcherDefault, {
     closure_8[invite.invite.code] = InviteRecord.createFromServer(invite.invite);
     const tmp = headDefault;
     const tmp2 = reverseDefault;
-    let tmpResult = tmp(tmp2(_modDef7989(Object.values(closure_8), "createdAt")));
+    let tmpResult = tmp(tmp2(_modDef7994(Object.values(closure_8), "createdAt")));
     if (tmpResult == null) {
       tmpResult = null;
     }
@@ -112,7 +112,7 @@ const instantInviteStore = new InstantInviteStore(DispatcherDefault, {
     }
     const tmp2 = headDefault;
     const tmp3 = reverseDefault;
-    let tmp2Result = tmp2(tmp3(_modDef7989(Object.values(closure_8), "createdAt")));
+    let tmp2Result = tmp2(tmp3(_modDef7994(Object.values(closure_8), "createdAt")));
     if (tmp2Result == null) {
       tmp2Result = null;
     }
@@ -164,7 +164,7 @@ const instantInviteStore = new InstantInviteStore(DispatcherDefault, {
     });
     const tmp2 = headDefault;
     const tmp3 = reverseDefault;
-    let tmp2Result = tmp2(tmp3(_modDef7989(Object.values(closure_8), "createdAt")));
+    let tmp2Result = tmp2(tmp3(_modDef7994(Object.values(closure_8), "createdAt")));
     if (tmp2Result == null) {
       tmp2Result = null;
     }

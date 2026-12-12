@@ -1,7 +1,7 @@
-// === Module 20670: useCanRemoveIntegrationApp ===
+// === Module 20715: useCanRemoveIntegrationApp ===
 
-// Module 20670 (useCanRemoveIntegrationApp)
-import PermissionStore from "PermissionStore" /* 5174 */;
+// Module 20715 (useCanRemoveIntegrationApp)
+import PermissionStore from "PermissionStore" /* 5176 */;
 
 const require = globalThis.__r;
 

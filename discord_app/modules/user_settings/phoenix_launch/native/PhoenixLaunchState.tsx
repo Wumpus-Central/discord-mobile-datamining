@@ -1,9 +1,9 @@
-// === Module 17914: PhoenixLaunchState ===
+// === Module 17952: PhoenixLaunchState ===
 
-// Module 17914 (PhoenixLaunchState)
+// Module 17952 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17915 */;
-import LaunchClient2 from "LaunchClient" /* 17916 */;
+import NativePhoenixLaunchModuleDefault from "NativePhoenixLaunchModule" /* 17953 */;
+import LaunchClient2 from "LaunchClient" /* 17954 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import noop from "module_19" /* 19 */;
 
@@ -155,65 +155,126 @@ let closure_17 = async function _storeLaunchClient() {
   }
   return closure_129_2;
 };
-let closure_18 = async function _storePhoenixRollout() {
-  closure_5 = tmp2;
-  closure_133_0 = closure_0;
-  closure_133_1 = closure_1;
-  let tmp28 = closure_2;
-  if (closure_2 === undefined) {
-    tmp28 = null;
-  }
-  closure_133_2 = tmp28;
-  await "format";
-  if (null == closure_134_1(closure_134_2[4])) {
-    return false;
-  }
-  closure_133_3 = closure_134_9("rollout");
-  let tmp15 = null;
-  if (null != closure_133_2) {
-    tmp15 = closure_134_9("launch");
-  }
-  closure_133_4 = tmp15;
-  c3 = closure_133_1;
-  if (closure_133_1 == null) {
-    c3 = "";
-  }
-  c4 = closure_133_2;
-  if (closure_133_2 == null) {
-    c4 = "";
-  }
-  await closure_134_1(closure_134_2[4]).setRollout(closure_133_0, c3, c4);
-  closure_133_5 = value;
-  if (closure_133_5) {
-    closure_134_0(closure_134_2[6]).batchUpdates(() => {
-      let tmp3 = null != closure_1_3;
-      if (tmp3) {
-        tmp3 = tmp2 === c8.rollout;
-      }
-      let tmp5 = null;
-      if (tmp3) {
-        const obj = { isRolloutForced: null != closure_1_1 };
-        tmp5 = obj;
-      }
-      const merged = Object.assign(tmp5);
-      let tmp9 = null;
-      if (null != closure_1_2) {
-        let tmp11 = null != closure_1_4;
-        if (tmp11) {
-          tmp11 = tmp10 === c8.launch;
+let closure_18 = async function _storePhoenixRollout(arg0) {
+  if (c8 === 2) {
+    c8 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c8 = 2;
+      if (0 === c7) {
+        if (arg0 === 1) {
+          c8 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c8 = 3;
+          let obj3 = { value, done: true };
+          return obj3;
+        } else {
+          state = tmp5;
+          closure_5 = tmp2;
+          closure_133_2 = undefined;
+          closure_133_0 = closure_0;
+          closure_133_1 = closure_1;
+          let tmp28 = closure_2;
+          if (closure_2 === undefined) {
+            tmp28 = null;
+          }
+          closure_133_2 = tmp28;
+          closure_133_3 = undefined;
+          closure_133_4 = undefined;
+          closure_133_5 = undefined;
+          c7 = 1;
+          c8 = 1;
+          return { value: "formatToPlainString", done: true };
         }
-        tmp9 = null;
-        if (tmp11) {
-          const obj3 = { shouldLaunchPhoenix: tmp8 === closure_0(closure_2[5]).LaunchClient.PHOENIX };
-          tmp9 = obj3;
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c8 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c8 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
+        } else if (null == closure_134_1(closure_134_2[4])) {
+          c8 = 3;
+          return { value: false, done: true };
+        } else {
+          closure_133_3 = closure_134_9("rollout");
+          let tmp15 = null;
+          if (null != closure_133_2) {
+            tmp15 = closure_134_9("launch");
+          }
+          closure_133_4 = tmp15;
+          c3 = closure_133_1;
+          if (closure_133_1 == null) {
+            c3 = "";
+          }
+          c4 = closure_133_2;
+          if (closure_133_2 == null) {
+            c4 = "";
+          }
+          c7 = 2;
+          c8 = 1;
+          const obj6 = { value: closure_134_1(closure_134_2[4]).setRollout(closure_133_0, c3, c4), done: false };
+          return obj6;
         }
+      } else if (arg0 === 1) {
+        c8 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c8 = 3;
+        const obj7 = { value, done: true };
+        return obj7;
+      } else {
+        closure_133_5 = value;
+        if (closure_133_5) {
+          closure_134_0(closure_134_2[6]).batchUpdates(() => {
+            let tmp3 = null != closure_1_3;
+            if (tmp3) {
+              tmp3 = tmp2 === c8.rollout;
+            }
+            let tmp5 = null;
+            if (tmp3) {
+              const obj = { isRolloutForced: null != closure_1_1 };
+              tmp5 = obj;
+            }
+            const merged = Object.assign(tmp5);
+            let tmp9 = null;
+            if (null != closure_1_2) {
+              let tmp11 = null != closure_1_4;
+              if (tmp11) {
+                tmp11 = tmp10 === c8.launch;
+              }
+              tmp9 = null;
+              if (tmp11) {
+                const obj3 = { shouldLaunchPhoenix: tmp8 === closure_0(closure_2[5]).LaunchClient.PHOENIX };
+                tmp9 = obj3;
+              }
+            }
+            const merged1 = Object.assign(tmp9);
+            return state.setState({});
+          });
+          let obj = closure_134_0(closure_134_2[6]);
+        }
+        c8 = 3;
+        const obj8 = { value: closure_133_5, done: true };
+        return obj8;
       }
-      const merged1 = Object.assign(tmp9);
-      return state.setState({});
-    });
-    closure_134_0(closure_134_2[6]);
+    } catch (tmp29) {
+      c8 = tmp;
+      throw tmp29;
+    }
   }
-  return closure_133_5;
 };
 let closure_19 = async function _resetPhoenixRollout() {
   closure_2 = tmp2;
@@ -245,7 +306,7 @@ let closure_20 = async function _setShouldLaunchPhoenix(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

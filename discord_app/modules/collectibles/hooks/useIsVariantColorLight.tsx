@@ -1,6 +1,6 @@
-// === Module 9565: useIsVariantColorLight ===
+// === Module 9570: useIsVariantColorLight ===
 
-// Module 9565 (useIsVariantColorLight)
+// Module 9570 (useIsVariantColorLight)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import noop from "module_19" /* 19 */;
 

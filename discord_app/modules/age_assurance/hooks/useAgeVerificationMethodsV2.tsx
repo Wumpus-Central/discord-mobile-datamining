@@ -1,6 +1,6 @@
-// === Module 8088: useAgeVerificationMethodsV2 ===
+// === Module 8093: useAgeVerificationMethodsV2 ===
 
-// Module 8088 (useAgeVerificationMethodsV2)
+// Module 8093 (useAgeVerificationMethodsV2)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -44,7 +44,7 @@ export function useAgeVerificationMethodsV2() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -117,7 +117,7 @@ export function useAgeVerificationMethodsV2() {
             tmp62(false);
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp62) {
         if (tmp5 === v0) {

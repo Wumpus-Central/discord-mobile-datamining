@@ -1,6 +1,6 @@
-// === Module 14089: WalletBalanceStore ===
+// === Module 14106: WalletBalanceStore ===
 
-// Module 14089 (WalletBalanceStore)
+// Module 14106 (WalletBalanceStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 

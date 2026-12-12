@@ -1,12 +1,12 @@
-// === Module 20985: AVErrorContext ===
+// === Module 21031: AVErrorContext ===
 
-// Module 20985 (AVErrorContext)
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5474 */;
+// Module 21031 (AVErrorContext)
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
 import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5609 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 
 require = fn;

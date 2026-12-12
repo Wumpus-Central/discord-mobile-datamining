@@ -1,19 +1,19 @@
-// === Module 18999: ResourcesRow ===
+// === Module 19039: ResourcesRow ===
 
-// Module 18999 (ResourcesRow)
+// Module 19039 (ResourcesRow)
 import nativeDefault from "native" /* 575 */;
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13253 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19001 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13268 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19041 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const ScrollView = fn(17).ScrollView;
-let closure_4 = fn(19000).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
+let closure_4 = fn(19040).ONBOARDING_HOME_RESOURCES_SHEET_KEY;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { display: "flex", flexDirection: "row", paddingBottom: 8, marginBottom: 16 }, channelItem: { display: "flex", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.round, marginLeft: 8, paddingVertical: 8, paddingHorizontal: 12 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -36,7 +36,7 @@ export default function ResourcesRow(guildId) {
         },
         children: closure_1_5(guildId(5762).Text, { variant: "body-md/medium", color: "text-default", children: children.title })
       };
-      return closure_1_5(guildId(6865).PressableOpacity, obj, children.channelId);
+      return closure_1_5(guildId(6866).PressableOpacity, obj, children.channelId);
     }),
 
   ];
@@ -45,7 +45,7 @@ export default function ResourcesRow(guildId) {
     const obj2 = {
       style: tmp.channelItem,
       onPress() {
-          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19002, dependencyMap.paths), closure_4, { guildId });
+          ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(19042, dependencyMap.paths), closure_4, { guildId });
         },
       children: null
     };
@@ -54,7 +54,7 @@ export default function ResourcesRow(guildId) {
     const obj4 = { count: arr.length - 2 };
     obj3.children = intl.format(guildId(1113).t.F6iMs4, obj4);
     obj2.children = closure_5(guildId(5762).Text, obj3);
-    tmp6 = closure_5(guildId(6865).PressableOpacity, obj2);
+    tmp6 = closure_5(guildId(6866).PressableOpacity, obj2);
   }
   items[1] = tmp6;
   obj.children = items;

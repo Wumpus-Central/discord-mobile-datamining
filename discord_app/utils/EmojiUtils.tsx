@@ -1,19 +1,19 @@
-// === Module 5192: EmojiUtils ===
+// === Module 5194: EmojiUtils ===
 
-// Module 5192 (EmojiUtils)
+// Module 5194 (EmojiUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ImageUtils from "ImageUtils" /* 1497 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import EmojiTypes from "EmojiTypes" /* 5191 */;
-import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5198 */;
+import EmojiTypes from "EmojiTypes" /* 5193 */;
+import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5200 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import EmojiPackStore from "EmojiPackStore" /* 5193 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import EmojiPackStore from "EmojiPackStore" /* 5195 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const PremiumTypeUtils = isPremiumResult(2114);
-const CreatorMonetizationRestrictionsUtils = isPremiumResult(5166);
-const RoleSubscriptionEmojiUtils = isPremiumResult(5196);
+const CreatorMonetizationRestrictionsUtils = isPremiumResult(5168);
+const RoleSubscriptionEmojiUtils = isPremiumResult(5198);
 require = fn;
 function getEmojiUnavailableReason(forceIncludeExternalGuilds) {
   ({ emoji, channel, guildId } = forceIncludeExternalGuilds);
@@ -178,7 +178,7 @@ let closure_21 = async function _getEmojiColors() {
   await EmojiUtilsPlatformedDefault.getEmojiColors(closure_0);
   return value;
 };
-const ChannelRecord = fn(5095);
+const ChannelRecord = fn(5097);
 ({ isGuildTextChannelType: hasOwnProperty, isGuildVocalChannelType: closure_6 } = ChannelRecord);
 const Permissions = fn(1071).Permissions;
 const EmojiConstants = fn(1392);

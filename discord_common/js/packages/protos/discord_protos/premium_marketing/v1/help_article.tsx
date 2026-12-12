@@ -1,8 +1,8 @@
-// === Module 9637: help_article ===
+// === Module 9642: help_article ===
 
-// Module 9637 (help_article)
+// Module 9642 (help_article)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9636 */;
+import localized_string from "localized_string" /* 9641 */;
 import _slicedToArray from "module_32" /* 32 */;
 
 require = fn;

@@ -1,14 +1,14 @@
-// === Module 10838: ConjurePreviewMode ===
+// === Module 10845: ConjurePreviewMode ===
 
-// Module 10838 (ConjurePreviewMode)
+// Module 10845 (ConjurePreviewMode)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 
 require = fn;
 const obj = {};
-obj[fn(5438).EmbeddedSurfaceType.APP_CHANNEL] = _modDef4381.xI4N6Q;
-obj[fn(5438).EmbeddedSurfaceType.VOICE_CHANNEL] = _modDef4381.oWMDh6;
-obj[fn(5438).EmbeddedSurfaceType.MAIN] = _modDef4381["0ICBnS"];
+obj[fn(5436).EmbeddedSurfaceType.APP_CHANNEL] = _modDef4381.xI4N6Q;
+obj[fn(5436).EmbeddedSurfaceType.VOICE_CHANNEL] = _modDef4381.oWMDh6;
+obj[fn(5436).EmbeddedSurfaceType.MAIN] = _modDef4381["0ICBnS"];
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewMode.tsx");
 

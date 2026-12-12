@@ -1,15 +1,15 @@
-// === Module 16793: TwoFASetupScan ===
+// === Module 16822: TwoFASetupScan ===
 
-// Module 16793 (TwoFASetupScan)
+// Module 16822 (TwoFASetupScan)
 import nativeDefault from "native" /* 575 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center" }, copy: { color: nativeDefault.colors.TEXT_BRAND } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -25,7 +25,7 @@ export default function TwoFASetupScan(totpSecret) {
     closure_1(true);
     ClipboardUtils.copy(totpSecret.replace(/[^a-zA-Z0-9]/g, ""));
   }, items);
-  const twoFASetupStyles = totpSecret(16791).useTwoFASetupStyles();
+  const twoFASetupStyles = totpSecret(16820).useTwoFASetupStyles();
   const obj2 = { bottom: true, style: tmp.container, children: null };
   const obj3 = { style: null, children: null };
   const items1 = [, ];
@@ -55,8 +55,8 @@ export default function TwoFASetupScan(totpSecret) {
   const obj7 = { children: null };
   obj6.children = stringResult;
   obj5.children = closure_4(totpSecret(1188).LegacyText, obj6);
-  items2[3] = closure_4(totpSecret(6865).PressableOpacity, obj5);
+  items2[3] = closure_4(totpSecret(6866).PressableOpacity, obj5);
   obj2.children = items2;
-  obj7.children = closure_5(totpSecret(7624).SafeAreaPaddingView, obj2);
-  return closure_4(totpSecret(16787).TwoFASetupModalScreen, obj7);
+  obj7.children = closure_5(totpSecret(7625).SafeAreaPaddingView, obj2);
+  return closure_4(totpSecret(16816).TwoFASetupModalScreen, obj7);
 };

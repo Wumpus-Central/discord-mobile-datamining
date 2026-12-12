@@ -1,9 +1,9 @@
-// === Module 11225: StickerOptionsActionSheet ===
+// === Module 11238: StickerOptionsActionSheet ===
 
-// Module 11225 (StickerOptionsActionSheet)
+// Module 11238 (StickerOptionsActionSheet)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -25,7 +25,7 @@ export default function StickerOptionsActionSheet(stickerUrl) {
   const intl = stickerUrl(1113).intl;
   obj3.label = intl.string(stickerUrl(1113).t.B1ubHx);
   obj3.onPress = callback;
-  obj2.children = jsx(stickerUrl(6856).TableRow, { icon: jsx(stickerUrl(5967).LinkIcon, {}), label: null, onPress: null });
-  obj.children = jsx(stickerUrl(6947).TableRowGroup, { hasIcons: true, children: null });
-  return jsx(stickerUrl(7708).ActionSheet, { children: null });
+  obj2.children = jsx(stickerUrl(6857).TableRow, { icon: jsx(stickerUrl(5967).LinkIcon, {}), label: null, onPress: null });
+  obj.children = jsx(stickerUrl(6948).TableRowGroup, { hasIcons: true, children: null });
+  return jsx(stickerUrl(7709).ActionSheet, { children: null });
 };

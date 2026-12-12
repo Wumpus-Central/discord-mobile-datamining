@@ -1,16 +1,16 @@
-// === Module 20206: HideSelfStreamAndVideoConfirmDialog ===
+// === Module 20253: HideSelfStreamAndVideoConfirmDialog ===
 
-// Module 20206 (HideSelfStreamAndVideoConfirmDialog)
+// Module 20253 (HideSelfStreamAndVideoConfirmDialog)
 import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5630 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;
 import noop from "module_19" /* 19 */;
 
 const require = fn;
 const View = fn(17).View;
-const constants = fn(20205).SelfStreamAndVideoAlertType;
+const constants = fn(20252).SelfStreamAndVideoAlertType;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_7 = createStyles.createStyles({ wrapper: { padding: 16 }, body: { paddingTop: 16 }, description: { lineHeight: 18 }, ctaLink: { paddingTop: 8, textAlign: "center", textDecorationLine: "underline" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/video_calls/native/components/HideSelfStreamAndVideoConfirmDialog.tsx");

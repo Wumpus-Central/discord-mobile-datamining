@@ -1,14 +1,14 @@
-// === Module 15903: UserProfileActivityEmptyStates ===
+// === Module 15930: UserProfileActivityEmptyStates ===
 
-// Module 15903 (UserProfileActivityEmptyStates)
+// Module 15930 (UserProfileActivityEmptyStates)
 import apply from "apply" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -94,7 +94,7 @@ let items = [
     return intl.string(util.t.YolGh4);
   }
 ];
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { alignItems: "center", paddingVertical: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16 }, text: null, centeredText: null, buttons: null };
 let obj3 = { alignItems: "center", paddingVertical: nativeDefault.space.PX_32, gap: nativeDefault.space.PX_16 };
 obj.text = { gap: nativeDefault.space.PX_8, alignItems: "center" };

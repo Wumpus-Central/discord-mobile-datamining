@@ -1,8 +1,8 @@
-// === Module 16471: discordEnvironmentEvents ===
+// === Module 16499: discordEnvironmentEvents ===
 
-// Module 16471 (discordEnvironmentEvents)
+// Module 16499 (discordEnvironmentEvents)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 let closure_3 = ["uiDensity"];
 const Constants = fn(5920);

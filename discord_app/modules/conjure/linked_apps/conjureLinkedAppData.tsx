@@ -1,6 +1,6 @@
-// === Module 19127: conjureLinkedAppData ===
+// === Module 19174: conjureLinkedAppData ===
 
-// Module 19127 (conjureLinkedAppData)
+// Module 19174 (conjureLinkedAppData)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;
@@ -18,23 +18,27 @@ function settingOption(targetLive, data, arg2, arg3) {
     const intl3 = util.intl;
     obj2.label = intl3.string(obj[data]);
     obj2.description = formatToPlainStringResult;
-    let tmp13 = null != formatToPlainStringResult;
-    if (tmp13) {
-      tmp13 = data !== arg2;
+    let tmp14 = null != formatToPlainStringResult;
+    if (tmp14) {
+      tmp14 = data !== arg2;
     }
-    obj2.disabled = tmp13;
+    obj2.disabled = tmp14;
     return obj2;
   }
-  let stringResult;
+  let tmp5;
   if (arg3) {
     if ("preview" === data) {
-      if (targetLive.callerLiveOnVibeyard) {
-        const intl2 = util.intl;
-        stringResult = intl2.string(_modDef4381.bSQXpN);
+      if (targetLive.callerHostedExternally) {
+        let callerLiveUnavailableReason = targetLive.callerLiveUnavailableReason;
+        if (callerLiveUnavailableReason == null) {
+          const intl2 = util.intl;
+          callerLiveUnavailableReason = intl2.string(_modDef4381.mucSNG);
+        }
+        tmp5 = callerLiveUnavailableReason;
       }
     }
   }
-  formatToPlainStringResult = stringResult;
+  formatToPlainStringResult = tmp5;
 }
 let obj = { live: _modDef4381.MLa86y, preview: _modDef4381["6uafcy"] };
 let obj2 = { live: _modDef4381["PeX+1n"], preview: _modDef4381["Gtd/KL"] };
@@ -42,10 +46,17 @@ let obj3 = { gets: _modDef4381.aiHmSc, sends: _modDef4381.i1D8eM, both: _modDef4
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/conjureLinkedAppData.tsx");
 
 export function linkedAppCallerSides(project_id, callerHasPreview) {
-  return { caller: project_id.names[callerHasPreview.project_id], target: project_id.name, targetLive: project_id.live, targetHasPreview: project_id.hasPreview, callerHasPreview: callerHasPreview.has_preview, callerLiveOnVibeyard: true === callerHasPreview.live_on_vibeyard };
+  const live_unavailable_reason = callerHasPreview.live_unavailable_reason;
+  let tmp = typeof live_unavailable_reason === "string";
+  if (typeof live_unavailable_reason === "string") {
+    obj2 = { callerLiveUnavailableReason: callerHasPreview.live_unavailable_reason };
+    tmp = obj2;
+  }
+  const merged = Object.assign(tmp);
+  return { caller: project_id.names[callerHasPreview.project_id], target: project_id.name, targetLive: project_id.live, targetHasPreview: project_id.hasPreview, callerHasPreview: callerHasPreview.has_preview, callerHostedExternally: true === callerHasPreview.live_hosted_externally };
 }
 export function linkedAppTargetSides(project_id, live) {
-  return { caller: project_id.name, target: project_id.names[live.project_id], targetLive: live.live, targetHasPreview: live.has_preview, callerHasPreview: project_id.hasPreview, callerLiveOnVibeyard: false };
+  return { caller: project_id.name, target: project_id.names[live.project_id], targetLive: live.live, targetHasPreview: live.has_preview, callerHasPreview: project_id.hasPreview, callerHostedExternally: false };
 }
 export function linkedAppChatData(targetHasPreview, build) {
   if (targetHasPreview.targetHasPreview) {

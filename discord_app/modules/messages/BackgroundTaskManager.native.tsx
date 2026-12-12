@@ -1,9 +1,9 @@
-// === Module 11056: BackgroundTaskManager ===
+// === Module 11069: BackgroundTaskManager ===
 
-// Module 11056 (BackgroundTaskManager)
+// Module 11069 (BackgroundTaskManager)
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11057 */;
-import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11060 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11070 */;
+import ForegroundServiceManagerTypes from "ForegroundServiceManagerTypes" /* 11073 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 require = fn;
@@ -54,7 +54,7 @@ function backgroundify(arg0, arg1) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

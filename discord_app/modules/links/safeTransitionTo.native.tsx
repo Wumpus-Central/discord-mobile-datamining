@@ -1,12 +1,12 @@
-// === Module 7733: safeTransitionTo ===
+// === Module 7734: safeTransitionTo ===
 
-// Module 7733 (safeTransitionTo)
+// Module 7734 (safeTransitionTo)
 import router_utils from "router_utils" /* 1099 */;
 import LinkUtils from "LinkUtils" /* 5806 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7734 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7735 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7735 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7736 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 let closure_6 = async function _safeTransitionTo(arg0) {
@@ -20,7 +20,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -141,7 +141,7 @@ let closure_6 = async function _safeTransitionTo(arg0) {
       }
       closure_2 = closure_131_2;
       if (closure_131_2 == null) {
-        closure_2 = { guildId: "fileFinishedImporting" };
+        closure_2 = { guildId: "fill" };
       }
       c5 = 2;
       c6 = 1;

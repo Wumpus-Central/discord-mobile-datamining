@@ -1,7 +1,7 @@
 // === Module 5915: V6OrEarlierAPIError ===
 
 // Module 5915 (V6OrEarlierAPIError)
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5062 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5064 */;
 import APIErrorDefault from "APIError" /* 5916 */;
 import BillingErrorDefault from "BillingError" /* 5917 */;
 import StripeErrorDefault from "StripeError" /* 5918 */;

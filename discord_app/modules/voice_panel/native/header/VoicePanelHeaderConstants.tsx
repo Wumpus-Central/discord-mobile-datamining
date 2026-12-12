@@ -1,6 +1,6 @@
-// === Module 9308: VoicePanelHeaderConstants ===
+// === Module 9313: VoicePanelHeaderConstants ===
 
-// Module 9308 (VoicePanelHeaderConstants)
+// Module 9313 (VoicePanelHeaderConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/header/VoicePanelHeaderConstants.tsx");

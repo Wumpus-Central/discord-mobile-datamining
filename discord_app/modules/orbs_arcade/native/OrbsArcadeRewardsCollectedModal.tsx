@@ -1,27 +1,27 @@
-// === Module 17176: OrbsArcadeRewardsCollectedModal ===
+// === Module 17207: OrbsArcadeRewardsCollectedModal ===
 
-// Module 17176 (OrbsArcadeRewardsCollectedModal)
+// Module 17207 (OrbsArcadeRewardsCollectedModal)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import components_Button_Button from "components/Button/Button" /* 5776 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8391 */;
-import useShopProductItems from "useShopProductItems" /* 8722 */;
-import useCurrentUser from "useCurrentUser" /* 8729 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8834 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8872 */;
-import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9537 */;
-import useAvatarDecorationPreviewSizes from "useAvatarDecorationPreviewSizes" /* 10427 */;
-import useHandleUseNow from "useHandleUseNow" /* 10432 */;
-import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11846 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17156 */;
-import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17169 */;
-import openOrbsArcadeRewardsCollectedModal from "openOrbsArcadeRewardsCollectedModal" /* 17175 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8396 */;
+import useShopProductItems from "useShopProductItems" /* 8727 */;
+import useCurrentUser from "useCurrentUser" /* 8734 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8839 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8877 */;
+import FractionalNitroCoinIllustration from "FractionalNitroCoinIllustration" /* 9542 */;
+import useAvatarDecorationPreviewSizes from "useAvatarDecorationPreviewSizes" /* 10434 */;
+import useHandleUseNow from "useHandleUseNow" /* 10439 */;
+import useFetchCollectiblesProduct from "useFetchCollectiblesProduct" /* 11859 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17187 */;
+import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17200 */;
+import openOrbsArcadeRewardsCollectedModal from "openOrbsArcadeRewardsCollectedModal" /* 17206 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 require = fn;
 function OrbsArcadeRewardPageContent(arg0) {
@@ -173,7 +173,7 @@ let closure_9 = fn(1391).FRACTIONAL_PREMIUM_SKU_INTERVAL_COUNTS;
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 const locations = [0, 0.72, 1];
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = { root: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, backdrop: { position: "absolute", top: 0, bottom: 0, left: 0, right: 0 }, main: { flex: 1 }, header: null, pager: null, pageContent: null, previewArea: null, messageArea: null, messages: null, message: null, footer: null, pageDots: null, pageDot: null, currentPageDot: null };
 let obj3 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.header = { flexDirection: "row", paddingHorizontal: nativeDefault.space.PX_16 };
@@ -194,12 +194,12 @@ obj2.pageDot = size;
 let obj8 = { flexDirection: "row", justifyContent: "center", gap: nativeDefault.space.PX_4 };
 obj2.currentPageDot = { backgroundColor: nativeDefault.colors.ICON_STRONG };
 let closure_13 = createStyles.createStyles(obj2);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_14 = createStyles.createStyles((width, minHeight) => {
   const obj = { preview: { width, height: width, alignItems: "center", justifyContent: "center" }, previewAreaMinHeight: { minHeight: width }, messageAreaMinHeight: { minHeight } };
   return obj;
 });
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_15 = createStyles.createStyles((width) => {
   const obj = { page: { width } };
   return obj;
@@ -255,11 +255,11 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
     const items3 = [closure_10(tmp4(5789), obj7), ];
     const rect = { style: tmp.main, top: true, bottom: true, left: true, right: true, children: null };
     const obj8 = { style: tmp.header, children: null };
-    const obj9 = { variant: "tertiary", icon: tmp4(10646), accessibilityLabel: null, onPress: null };
+    const obj9 = { variant: "tertiary", icon: tmp4(10654), accessibilityLabel: null, onPress: null };
     const intl3 = tmp2(1113).intl;
     obj9.accessibilityLabel = intl3.string(tmp2(1113).t.cpT0Cq);
-    obj9.onPress = tmp2(17175).closeOrbsArcadeRewardsCollectedModal;
-    obj8.children = closure_10(tmp2(8100).IconButton, obj9);
+    obj9.onPress = tmp2(17206).closeOrbsArcadeRewardsCollectedModal;
+    obj8.children = closure_10(tmp2(8105).IconButton, obj9);
     const items4 = [closure_10(closure_6, obj8), , ];
     const obj10 = { style: tmp.pager, ref, onLayout, children: null };
     let tmp28Result = null;
@@ -319,7 +319,7 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
       tmp28Result4 = closure_10(tmp27, obj13);
     }
     const items5 = [tmp28Result4, ];
-    if (tmp13.type === tmp2(17156).OrbsArcadeRewardType.COLLECTIBLE) {
+    if (tmp13.type === tmp2(17187).OrbsArcadeRewardType.COLLECTIBLE) {
       const obj16 = { reward: tmp13 };
       let tmp28Result5 = closure_10(CollectibleRewardPrimaryAction, obj16, tmp13.id);
     } else {
@@ -344,7 +344,7 @@ export default function OrbsArcadeRewardsCollectedModal(arg0) {
       obj12.children = items5;
       items4[2] = closure_11(tmp27, obj12);
       rect.children = items4;
-      items3[1] = closure_11(tmp2(7624).SafeAreaPaddingView, rect);
+      items3[1] = closure_11(tmp2(7625).SafeAreaPaddingView, rect);
       obj6.children = items3;
       return closure_11(tmp27, obj6);
     } else {

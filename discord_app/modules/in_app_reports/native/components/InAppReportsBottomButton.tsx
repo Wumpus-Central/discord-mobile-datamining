@@ -1,6 +1,6 @@
-// === Module 15121: InAppReportsBottomButton ===
+// === Module 15140: InAppReportsBottomButton ===
 
-// Module 15121 (InAppReportsBottomButton)
+// Module 15140 (InAppReportsBottomButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
@@ -13,7 +13,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 0, alignSelf: "stretch", paddingBottom: 12 }, paddingHorizontal: { paddingHorizontal: 16 }, divider: { height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: 16 }, descriptionText: { lineHeight: 16, textAlign: "center", marginBottom: 12 }, errorText: null };
 let obj3 = { height: 1, alignSelf: "stretch", backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: 16 };
 obj2.errorText = { color: nativeDefault.unsafe_rawColors.RED_400, fontSize: 12, lineHeight: 16, fontFamily: fn(1082).Fonts.PRIMARY_SEMIBOLD, textAlign: "center", marginTop: 12 };
@@ -23,7 +23,7 @@ const result = size.fileFinishedImporting("modules/in_app_reports/native/compone
 
 export default function InAppReportsBottomButton(button) {
   button = button.button;
-  ({ onPress: importDefault, isModeratorReport } = button);
+  ({ onPress: importDefault, isModeratorReport, description } = button);
   ({ disabled, hasError } = button);
   const tmp = closure_6();
   if (null == button) {
@@ -35,21 +35,25 @@ export default function InAppReportsBottomButton(button) {
       const string = intl2.string;
       if (isModeratorReport) {
         let stringResult = string(_modDef3085.ZUyreS);
+        let formatResult = description;
       } else {
         const intl3 = util.intl;
+        formatResult = intl3.format(util.t.Q0tSKT, {});
+        stringResult = string(util.t["G+vU89"]);
         const stringResult1 = string(util.t["G+vU89"]);
-        stringResult = stringResult1;
-        const formatResult = intl3.format(util.t.Q0tSKT, {});
       }
     } else {
       if ("next" === button.type) {
         const intl = util.intl;
         let stringResult2 = intl.string(util.t.PDTjLN);
+        let tmp2 = description;
       } else {
+        tmp2 = description;
         stringResult2 = tmp19;
         if ("cancel" === button.type) {
           const intl5 = util.intl;
           stringResult2 = intl5.string(util.t["ETE/oC"]);
+          tmp2 = description;
         }
       }
       const intl4 = util.intl;
@@ -64,8 +68,8 @@ export default function InAppReportsBottomButton(button) {
       items = [React4(View, obj2), ];
       const obj3 = { style: tmp.paddingHorizontal, children: null };
       let tmp14Result = null;
-      if (null != tmp3) {
-        const obj4 = { style: tmp.descriptionText, variant: "body-xs/medium", color: "text-default", children: tmp3 };
+      if (null != tmp2) {
+        const obj4 = { style: tmp.descriptionText, variant: "body-xs/medium", color: "text-default", children: tmp2 };
         tmp14Result = React4(Text_Text.Text, obj4);
       }
       const items1 = [tmp14Result, , ];

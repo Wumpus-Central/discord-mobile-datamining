@@ -1,23 +1,23 @@
-// === Module 12168: GroupDMNitroCapLimitSheet ===
+// === Module 12184: GroupDMNitroCapLimitSheet ===
 
-// Module 12168 (GroupDMNitroCapLimitSheet)
+// Module 12184 (GroupDMNitroCapLimitSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10069 */;
-import PremiumMarketingUtil from "PremiumMarketingUtil" /* 12169 */;
-import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12170 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10076 */;
+import PremiumMarketingUtil from "PremiumMarketingUtil" /* 12185 */;
+import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12186 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 
 require = fn;
 const View = fn(17).View;
-const number = fn(12163).MAX_GROUP_DM_NITRO_PARTICIPANTS;
+const number = fn(12179).MAX_GROUP_DM_NITRO_PARTICIPANTS;
 const Constants = fn(1071);
 ({ AnalyticEvents: metroImportDefault, AnalyticsObjects: closure_8, AnalyticsPages: closure_9, MAX_GROUP_DM_PARTICIPANTS: closure_10 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 }, title: null, body: null, buttons: null, nitroWheelIcon: null };
 let obj3 = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefault.space.PX_16 };
 obj2.title = { marginTop: nativeDefault.space.PX_8, textAlign: "center" };
@@ -37,7 +37,7 @@ export default function GroupDMNitroCapLimitSheet(location) {
   items = [AccessibilityStore];
   const stateFromStores = _location(504).useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   let obj = _location(504);
-  const groupDMNitroAudience = _location(12161).useGroupDMNitroAudience();
+  const groupDMNitroAudience = _location(12177).useGroupDMNitroAudience();
   importDefault = tmp6;
   const items1 = [_location];
   const callback = noop.useCallback(() => {
@@ -52,8 +52,8 @@ export default function GroupDMNitroCapLimitSheet(location) {
     loading = tmp9.loading;
   }
   const obj4 = { audience: groupDMNitroAudience, location: _location, acquisitionStrategy: null, onCheckout: null };
-  let obj2 = _location(12161);
-  obj4.acquisitionStrategy = _location(12161).GroupDMNitroAcquisitionStrategy.CHECKOUT;
+  let obj2 = _location(12177);
+  obj4.acquisitionStrategy = _location(12177).GroupDMNitroAcquisitionStrategy.CHECKOUT;
   obj4.onCheckout = tmp9.onPress;
   const tmp8ResultResult = useGroupDMNitroUpsellActionDefault(obj4);
   dependencyMap = tmp8ResultResult;
@@ -79,9 +79,9 @@ export default function GroupDMNitroCapLimitSheet(location) {
   const obj7 = { number: number2 };
   const obj9 = { number };
   const tmp8Result = useGroupDMNitroUpsellActionDefault;
-  obj11.text = intl3.string(_location(12161).getGroupDMNitroCapCTAMessage(groupDMNitroAudience));
-  const tmp2Result = _location(12161);
-  obj11.icon = closure_11(_location(8759).NitroWheelIcon, { style: tmp.nitroWheelIcon, color: nativeDefault.unsafe_rawColors.WHITE, size: "custom" });
+  obj11.text = intl3.string(_location(12177).getGroupDMNitroCapCTAMessage(groupDMNitroAudience));
+  const tmp2Result = _location(12177);
+  obj11.icon = closure_11(_location(8764).NitroWheelIcon, { style: tmp.nitroWheelIcon, color: nativeDefault.unsafe_rawColors.WHITE, size: "custom" });
   obj11.shiny = !stateFromStores;
   obj11.loading = loading;
   let tmp16 = null;
@@ -100,5 +100,5 @@ export default function GroupDMNitroCapLimitSheet(location) {
   items3[2] = closure_12(View, obj10);
   obj5.children = items3;
   obj13.children = closure_12(View, obj5);
-  return closure_11(_location(7652).BottomSheet, obj13);
+  return closure_11(_location(7653).BottomSheet, obj13);
 };

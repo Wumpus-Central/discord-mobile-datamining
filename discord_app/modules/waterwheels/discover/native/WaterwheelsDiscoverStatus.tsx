@@ -1,18 +1,18 @@
-// === Module 18600: WaterwheelsDiscoverStatus ===
+// === Module 18640: WaterwheelsDiscoverStatus ===
 
-// Module 18600 (WaterwheelsDiscoverStatus)
+// Module 18640 (WaterwheelsDiscoverStatus)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef2689 from "module_2689" /* 2689 */;
-import AccessibilityAnnouncer4 from "AccessibilityAnnouncer" /* 5251 */;
+import AccessibilityAnnouncer4 from "AccessibilityAnnouncer" /* 5253 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_24, paddingVertical: nativeDefault.space.PX_48 }, copy: null, centered: null, banner: null, bannerText: null };
 let obj3 = { flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: nativeDefault.space.PX_24, paddingVertical: nativeDefault.space.PX_48 };
 obj2.copy = { alignItems: "center", gap: nativeDefault.space.PX_8 };

@@ -1,6 +1,6 @@
-// === Module 14592: QuestContentImpressionTracker ===
+// === Module 14609: QuestContentImpressionTracker ===
 
-// Module 14592 (QuestContentImpressionTracker)
+// Module 14609 (QuestContentImpressionTracker)
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
@@ -13,7 +13,7 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
   const ref = noop.useRef(null);
   const tmp5 = visibilityRef;
   let tmp6 = visibilityRef(5902)(tmp3);
-  const adContentImpressionTrackerProps = adContentIds2(9869).useAdContentImpressionTrackerProps(skipRemountKey);
+  const adContentImpressionTrackerProps = adContentIds2(9876).useAdContentImpressionTrackerProps(skipRemountKey);
   const adContentIds = adContentImpressionTrackerProps.adContentIds;
   const obj3 = {};
   let merged = Object.assign(skipRemountKey);
@@ -22,9 +22,9 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
   visibilityRef = obj3.visibilityRef;
   let overrideVisibility = obj3.overrideVisibility;
   const joined = adContentIds2.join("_");
-  const obj2 = adContentIds2(9869);
+  const obj2 = adContentIds2(9876);
   let items1 = [joined];
-  const tmp10 = _slicedToArray(adContentIds2(7626).useRecyclingState(false, items1), 2);
+  const tmp10 = _slicedToArray(adContentIds2(7627).useRecyclingState(false, items1), 2);
   dependencyMap = tmp11;
   let items2 = [adContentIds2, tmp10[1], visibilityRef];
   const effect = noop.useEffect(() => {
@@ -127,7 +127,7 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
   if (overrideVisibility == null) {
     overrideVisibility = tmp10[0];
   }
-  const obj4 = adContentIds2(7626);
+  const obj4 = adContentIds2(7627);
   const obj6 = {};
   const merged1 = Object.assign(skipRemountKey);
   const merged2 = Object.assign({ visible: overrideVisibility, visibleChanged: overrideVisibility !== tmp5(5902)(overrideVisibility) });
@@ -150,9 +150,9 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
     obj7.adCreativeType = skipRemountKey.adCreativeType;
     tmp19 = obj7;
   }
-  return createElement(adContentIds2(14594).QuestContentImpressionTracker, tmp19);
+  return createElement(adContentIds2(14611).QuestContentImpressionTracker, tmp19);
 }
-let closure_6 = fn(14593).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
+let closure_6 = fn(14610).MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
 const AppStates = fn(1071).AppStates;
 const createElement = fn(19).createElement;
 const jsx = fn(21).jsx;

@@ -1,6 +1,6 @@
-// === Module 11894: ConversationConsumerStore ===
+// === Module 11907: ConversationConsumerStore ===
 
-// Module 11894 (ConversationConsumerStore)
+// Module 11907 (ConversationConsumerStore)
 import initializeDefault from "initialize" /* 504 */;
 
 const Store = initializeDefault.Store;

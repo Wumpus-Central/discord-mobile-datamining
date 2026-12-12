@@ -1,9 +1,9 @@
-// === Module 20449: ParentalConsentManager ===
+// === Module 20496: ParentalConsentManager ===
 
-// Module 20449 (ParentalConsentManager)
+// Module 20496 (ParentalConsentManager)
 import Constants from "Constants" /* 1071 */;
-import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8221 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8226 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 const AppStates = Constants.AppStates;
@@ -13,20 +13,20 @@ class ParentalConsentManager extends tmp2 {
     closure_0 = applyArgumentsResult;
     applyArgumentsResult.actions = {
       CONNECTION_OPEN_SUPPLEMENTAL() {
-            const result = applyArgumentsResult(20450).isAppStoreConsentReinstatementEnabledForSession();
-            const obj = applyArgumentsResult(20450);
-            const result1 = applyArgumentsResult(8221).beginAppStoreAgeSignalReport(result);
-            const obj2 = applyArgumentsResult(8221);
-            const result2 = applyArgumentsResult(20450).beginAppStoreConsentReinstatement();
+            const result = applyArgumentsResult(20497).isAppStoreConsentReinstatementEnabledForSession();
+            const obj = applyArgumentsResult(20497);
+            const result1 = applyArgumentsResult(8226).beginAppStoreAgeSignalReport(result);
+            const obj2 = applyArgumentsResult(8226);
+            const result2 = applyArgumentsResult(20497).beginAppStoreConsentReinstatement();
           },
       POST_CONNECTION_OPEN() {
-            return applyArgumentsResult(8221).startPendingAppStoreAgeSignalReport();
+            return applyArgumentsResult(8226).startPendingAppStoreAgeSignalReport();
           },
       APP_STATE_UPDATE(arg0) {
             return applyArgumentsResult.handleAppStateUpdate(arg0);
           },
       LOGOUT() {
-            return applyArgumentsResult(20450).cancelAppStoreConsentReinstatement();
+            return applyArgumentsResult(20497).cancelAppStoreConsentReinstatement();
           }
     };
     return applyArgumentsResult;

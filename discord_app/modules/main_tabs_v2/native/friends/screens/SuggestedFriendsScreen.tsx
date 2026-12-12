@@ -1,9 +1,9 @@
-// === Module 19692: SuggestedFriendsScreen ===
+// === Module 19739: SuggestedFriendsScreen ===
 
-// Module 19692 (SuggestedFriendsScreen)
+// Module 19739 (SuggestedFriendsScreen)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import ContactSuggestionRow from "ContactSuggestionRow" /* 19685 */;
+import ContactSuggestionRow from "ContactSuggestionRow" /* 19732 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -12,7 +12,7 @@ const Constants = fn(1071);
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: closure_6 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = { emptyContainer: { flex: 1, paddingTop: nativeDefault.space.PX_32 }, container: { flex: 1 } };
 let closure_9 = createStyles.createStyles(obj2);
 const size = fn(2);

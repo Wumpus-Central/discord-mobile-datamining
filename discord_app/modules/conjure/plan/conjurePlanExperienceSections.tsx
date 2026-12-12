@@ -1,10 +1,10 @@
-// === Module 19377: conjurePlanExperienceSections ===
+// === Module 19420: conjurePlanExperienceSections ===
 
-// Module 19377 (conjurePlanExperienceSections)
+// Module 19420 (conjurePlanExperienceSections)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 19368 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19378 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19411 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19421 */;
 import size from "module_2" /* 2 */;
 
 let obj = { frame: _modDef4381.Z2bt4u, bot: _modDef4381.EbvC13, commands: _modDef4381.EbvC13, automod: _modDef4381.tiMvei };
@@ -143,7 +143,7 @@ export function conjurePlanRequirementGroups(proposal, guild) {
       return conjurePlanFormat.conjurePlanPermissionLabel(arg0, guildPermissionSpecMap);
     }
   };
-  items[1] = { key: "intents", caption: _modDef4381["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19368).formatConjurePlanRequirementLabel };
+  items[1] = { key: "intents", caption: _modDef4381["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19411).formatConjurePlanRequirementLabel };
   return items.flatMap((names) => {
     names = names.names;
     if (null != names) {

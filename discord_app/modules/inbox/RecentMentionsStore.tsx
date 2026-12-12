@@ -1,22 +1,22 @@
-// === Module 9088: RecentMentionsStore ===
+// === Module 9093: RecentMentionsStore ===
 
-// Module 9088 (RecentMentionsStore)
+// Module 9093 (RecentMentionsStore)
 import applyDefault from "apply" /* 12 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5457 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
 import AgeGateUtils from "AgeGateUtils" /* 5904 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
 import isMessageMentioned from "isMessageMentioned" /* 6551 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6626 */;
-import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9089 */;
-import MessageRecord from "MessageRecord" /* 5185 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6627 */;
+import shouldRemoveSelfMentionDefault from "shouldRemoveSelfMention" /* 9094 */;
+import MessageRecord from "MessageRecord" /* 5187 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 

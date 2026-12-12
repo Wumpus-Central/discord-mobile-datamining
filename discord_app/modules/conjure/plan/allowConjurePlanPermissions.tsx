@@ -1,9 +1,9 @@
-// === Module 19389: allowConjurePlanPermissions ===
+// === Module 19432: allowConjurePlanPermissions ===
 
-// Module 19389 (allowConjurePlanPermissions)
+// Module 19432 (allowConjurePlanPermissions)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = fn;
 let closure_9 = async function _allowConjurePlanPermissions(arg0) {
@@ -17,7 +17,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -51,7 +51,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                   let obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 }
               } else {
                 try {
@@ -155,7 +155,7 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             }
                             closure_0 = obj2.add(deserializer.deserialize(str), deserializer2.deserialize(str2));
                             const str3 = bot_permissions.reduce((acc, item) => {
-                              const result = closure_2_0(19368).conjurePlanPermissionFlag(item);
+                              const result = closure_2_0(19411).conjurePlanPermissionFlag(item);
                               let addResult = acc;
                               if (null != result) {
                                 addResult = acc;
@@ -174,12 +174,12 @@ let closure_9 = async function _allowConjurePlanPermissions(arg0) {
                             const deserializeResult = deserializer.deserialize(str);
                             let result = null;
                             if (!tmp6Result.equals(str3, closure_1(1083).EMPTY_FLAG)) {
-                              result = tmp9(7846).conjureChangeableBotPermissions(project, guild, str3.toString());
-                              const tmp9Result = tmp9(7846);
+                              result = tmp9(7851).conjureChangeableBotPermissions(project, guild, str3.toString());
+                              const tmp9Result = tmp9(7851);
                             }
                             return result;
                           }
-                          obj5 = closure_0(7815);
+                          obj5 = closure_0(7817);
                           tmp9 = closure_0;
                         }
                       }

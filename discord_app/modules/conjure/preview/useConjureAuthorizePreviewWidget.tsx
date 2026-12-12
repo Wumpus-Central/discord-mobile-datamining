@@ -1,6 +1,6 @@
-// === Module 19200: useConjureAuthorizePreviewWidget ===
+// === Module 19247: useConjureAuthorizePreviewWidget ===
 
-// Module 19200 (useConjureAuthorizePreviewWidget)
+// Module 19247 (useConjureAuthorizePreviewWidget)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -37,7 +37,7 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -58,7 +58,7 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
               dependencyMap = 1;
               c3 = 3;
               c4 = 1;
-              const obj4 = { value: closure_0(7813).installConjureProjectForCollaborator(closure_0), done: false };
+              const obj4 = { value: closure_0(7814).installConjureProjectForCollaborator(closure_0), done: false };
               return obj4;
             }
           } else if (1 === tmp7) {
@@ -90,10 +90,10 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
             return obj7;
           } else {
             dependencyMap = 0;
-            closure_0 = tmp3(15090);
+            closure_0 = tmp3(15109);
             c3 = 2;
             c4 = 1;
-            const obj8 = { value: closure_0(15089).refreshApplicationWidget(closure_129_1), done: false };
+            const obj8 = { value: closure_0(15108).refreshApplicationWidget(closure_129_1), done: false };
             return obj8;
           }
           c4 = 3;

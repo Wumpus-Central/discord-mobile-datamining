@@ -1,6 +1,6 @@
-// === Module 10653: GuildSpaceTypes ===
+// === Module 10661: GuildSpaceTypes ===
 
-// Module 10653 (GuildSpaceTypes)
+// Module 10661 (GuildSpaceTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_space/GuildSpaceTypes.tsx");

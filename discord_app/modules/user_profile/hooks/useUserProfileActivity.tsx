@@ -1,10 +1,10 @@
-// === Module 15820: useUserProfileActivity ===
+// === Module 15847: useUserProfileActivity ===
 
-// Module 15820 (useUserProfileActivity)
+// Module 15847 (useUserProfileActivity)
 import _mod19 from "module_19" /* 19 */;
-import Constants from "Constants" /* 5453 */;
-import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 15821 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8807 */;
+import Constants from "Constants" /* 5451 */;
+import UserProfileStackedActivityCardUtils from "UserProfileStackedActivityCardUtils" /* 15848 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8812 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
 import size from "module_2" /* 2 */;
@@ -57,8 +57,8 @@ export default function useUserProfileActivity(arg0) {
               tmp6 = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(8808).isMatchingListeningActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(8808);
+                  result = userProfileLiveActivities(8813).isMatchingListeningActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(8813);
                 }
                 return result;
               });
@@ -69,8 +69,8 @@ export default function useUserProfileActivity(arg0) {
               result = !userProfileLiveActivities.some((item) => {
                 let result = null != item;
                 if (result) {
-                  result = userProfileLiveActivities(8808).isMatchingWatchActivity(closure_0, item);
-                  const obj = userProfileLiveActivities(8808);
+                  result = userProfileLiveActivities(8813).isMatchingWatchActivity(closure_0, item);
+                  const obj = userProfileLiveActivities(8813);
                 }
                 return result;
               });

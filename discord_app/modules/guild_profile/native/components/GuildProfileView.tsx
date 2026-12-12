@@ -1,23 +1,23 @@
-// === Module 9382: GuildProfileView ===
+// === Module 9387: GuildProfileView ===
 
-// Module 9382 (GuildProfileView)
+// Module 9387 (GuildProfileView)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
-import themes from "themes" /* 5264 */;
-import native from "native" /* 5302 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
+import themes from "themes" /* 5266 */;
+import native from "native" /* 5304 */;
 import useToken from "useToken" /* 5753 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
 import FastImageDefault from "FastImage" /* 5958 */;
 import useThemeDefault from "useTheme" /* 6050 */;
-import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9383 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9384 */;
-import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9385 */;
-import GuildProfileGamesDefault from "GuildProfileGames" /* 9398 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14645 */;
+import utils_getDevicePixelRatioDefault from "utils/getDevicePixelRatio" /* 9388 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9389 */;
+import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9390 */;
+import GuildProfileGamesDefault from "GuildProfileGames" /* 9403 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14662 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
 function GuildProfileBackground(guildProfile) {
@@ -65,7 +65,7 @@ const View = fn(17).View;
 const GuildFeatures = fn(1071).GuildFeatures;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, colorBanner: { height: 140, width: "100%" }, imageBanner: { height: 140, width: "100%", resizeMode: "cover" }, body: { marginTop: 12, paddingHorizontal: 16, gap: 16 }, error: { display: "flex", flexDirection: "row", alignItems: "center", gap: 8 }, buttonContainer: { marginTop: 160 }, header: { paddingHorizontal: 16, marginTop: -32, display: "flex", flexDirection: "column", gap: 0 }, avatarBackground: null, restrictedAcronym: null };
 let size = { width: 86, height: 86, borderRadius: 28.666666666666668, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, display: "flex", justifyContent: "center", alignItems: "center", overflow: "hidden" };
 obj2.avatarBackground = size;

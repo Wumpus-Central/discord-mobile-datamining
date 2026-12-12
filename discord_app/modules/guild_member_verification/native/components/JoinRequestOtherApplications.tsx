@@ -1,13 +1,13 @@
-// === Module 19025: JoinRequestOtherApplications ===
+// === Module 19065: JoinRequestOtherApplications ===
 
-// Module 19025 (JoinRequestOtherApplications)
+// Module 19065 (JoinRequestOtherApplications)
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 5063 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5277 */;
+import DateUtils from "DateUtils" /* 5065 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import CircleXIcon from "CircleXIcon" /* 6979 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7682 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19022 */;
+import CircleXIcon from "CircleXIcon" /* 6980 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7683 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19062 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ get_ActivityIndicator = fn(17);
 ({ Pressable: closure_4, View: hasOwnProperty } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_6, jsxs: metroImportDefault, Fragment: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { label: { marginHorizontal: 16, marginBottom: 8 }, container: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, marginHorizontal: 16, marginBottom: 12, borderRadius: nativeDefault.radii.md }, row: { flexDirection: "row", justifyContent: "space-between", alignItems: "center", padding: 16 }, divider: null };
 let size = { width: "100%", height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 obj.divider = size;

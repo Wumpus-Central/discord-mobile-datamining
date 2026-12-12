@@ -1,7 +1,7 @@
-// === Module 14833: NitroIcon ===
+// === Module 14852: NitroIcon ===
 
-// Module 14833 (NitroIcon)
-import inlineStyles from "inlineStyles" /* 8103 */;
+// Module 14852 (NitroIcon)
+import inlineStyles from "inlineStyles" /* 8108 */;
 import noop from "module_19" /* 19 */;
 
 const inlineStylesDefault = inlineStyles;

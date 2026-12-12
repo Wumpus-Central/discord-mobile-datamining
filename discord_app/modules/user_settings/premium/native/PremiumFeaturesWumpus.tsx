@@ -1,17 +1,17 @@
-// === Module 10148: PremiumFeaturesWumpus ===
+// === Module 10155: PremiumFeaturesWumpus ===
 
-// Module 10148 (PremiumFeaturesWumpus)
+// Module 10155 (PremiumFeaturesWumpus)
 import FastImageDefault from "FastImage" /* 5958 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7325 */;
-import PremiumImages from "PremiumImages" /* 10149 */;
-import _modDef10242 from "module_10242" /* 10242 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
+import PremiumImages from "PremiumImages" /* 10156 */;
+import _modDef10249 from "module_10249" /* 10249 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const PremiumTypes = fn(1391).PremiumTypes;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, Fragment: closure_6, jsxs: metroImportDefault } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { clouds: { position: "absolute", top: 0, right: 0 }, wumpus: { position: "absolute", top: 22, right: 22, height: 90 }, wumpusLeft: null };
 const obj3 = { transform: null };
 let items = [{ scaleX: -1 }];
@@ -29,14 +29,14 @@ export default function PremiumFeaturesWumpus(premiumType) {
   items = [premiumType, tmp2];
   const memo = noop.useMemo(() => {
     if (premiumType === PremiumTypes.TIER_0) {
-      const obj2 = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10238 : 10239) };
+      const obj2 = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10245 : 10246) };
     } else {
       if (closure_1) {
-        let tmp4 = 10240;
+        let tmp4 = 10247;
       } else {
-        tmp4 = 10241;
+        tmp4 = 10248;
       }
-      const obj = { wumpusImageSource: _modDef10242, cloudsImageSource: importDefault(tmp4) };
+      const obj = { wumpusImageSource: _modDef10249, cloudsImageSource: importDefault(tmp4) };
       return obj;
     }
   }, items);
@@ -49,7 +49,7 @@ export default function PremiumFeaturesWumpus(premiumType) {
   }
   let obj2 = { children: null };
   items2[1] = wumpusLeft;
-  items1[1] = closure_5(premiumType(10150).PremiumImage, { style: items2, resizeMode: "contain", image: wumpusImageSource });
+  items1[1] = closure_5(premiumType(10157).PremiumImage, { style: items2, resizeMode: "contain", image: wumpusImageSource });
   obj2.children = items1;
   return closure_7(closure_6, obj2);
 };

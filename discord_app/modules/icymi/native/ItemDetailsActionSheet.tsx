@@ -1,22 +1,22 @@
-// === Module 18892: ItemDetailsActionSheet ===
+// === Module 18932: ItemDetailsActionSheet ===
 
-// Module 18892 (ItemDetailsActionSheet)
+// Module 18932 (ItemDetailsActionSheet)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useChannelNameDefault from "useChannelName" /* 5858 */;
-import GuildIcon from "GuildIcon" /* 6707 */;
-import TableRow from "TableRow" /* 6856 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6886 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import ActionSheet from "ActionSheet" /* 7708 */;
-import ICYMIUtils from "ICYMIUtils" /* 8992 */;
-import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11580 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18893 */;
+import GuildIcon from "GuildIcon" /* 6708 */;
+import TableRow from "TableRow" /* 6857 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6887 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import ActionSheet from "ActionSheet" /* 7709 */;
+import ICYMIUtils from "ICYMIUtils" /* 8997 */;
+import ActionSheetIconHeader from "ActionSheetIconHeader" /* 11595 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18933 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ICYMIStore from "ICYMIStore" /* 8981 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ICYMIStore from "ICYMIStore" /* 8986 */;
 
 const GuildIconDefault = GuildIcon;
 
@@ -24,7 +24,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { divider: { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE } };
 let closure_10 = createStyles.createStyles(obj2);
 const size = fn(2);

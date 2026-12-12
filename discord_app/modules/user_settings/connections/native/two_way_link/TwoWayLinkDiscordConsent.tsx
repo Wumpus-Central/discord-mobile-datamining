@@ -1,6 +1,6 @@
-// === Module 7932: TwoWayLinkDiscordConsent ===
+// === Module 7937: TwoWayLinkDiscordConsent ===
 
-// Module 7932 (TwoWayLinkDiscordConsent)
+// Module 7937 (TwoWayLinkDiscordConsent)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
@@ -16,7 +16,7 @@ const AnalyticEvents = fn(1071).AnalyticEvents;
 const jsxProd = fn(21);
 ({ jsxs: closure_9, jsx: closure_10 } = jsxProd);
 let closure_11 = new LoggerDefault("TwoWayLinkDiscordConsentNative");
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_12 = createStyles.createStyles({ scroller: { alignSelf: "stretch", flexShrink: 1 }, flex: { flex: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/TwoWayLinkDiscordConsent.tsx");
@@ -52,7 +52,7 @@ export function TwoWayLinkDiscordConsent(callbackCode) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

@@ -1,13 +1,13 @@
-// === Module 19171: useConjurePreviewMenu ===
+// === Module 19218: useConjurePreviewMenu ===
 
-// Module 19171 (useConjurePreviewMenu)
+// Module 19218 (useConjurePreviewMenu)
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
-import conjureExternalConnections from "conjureExternalConnections" /* 19148 */;
-import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19173 */;
+import conjureExternalConnections from "conjureExternalConnections" /* 19195 */;
+import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19220 */;
 import noop from "module_19" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7871 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7876 */;
 
 require = fn;
 const size = fn(2);

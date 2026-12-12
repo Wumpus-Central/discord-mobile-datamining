@@ -1,13 +1,13 @@
-// === Module 20331: feedback/FeedbackManager ===
+// === Module 20378: feedback/FeedbackManager ===
 
-// Module 20331 (feedback/FeedbackManager)
+// Module 20378 (feedback/FeedbackManager)
 import apply from "apply" /* 12 */;
 import Storage2 from "Storage" /* 510 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import FeedbackConfig from "FeedbackConfig" /* 20333 */;
-import HotspotStore from "hotspot/HotspotStore" /* 7724 */;
-import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20332 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import FeedbackConfig from "FeedbackConfig" /* 20380 */;
+import HotspotStore from "hotspot/HotspotStore" /* 7725 */;
+import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20379 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 require = fn;
 function optOutEligibilityCheck(hotspot) {
@@ -117,7 +117,7 @@ function groupRecencyEligibilityCheck(cooldown) {
   }
   return true;
 }
-const Constants = fn(12046);
+const Constants = fn(12062);
 ({ FeedbackTypePrecedence: closure_4, MAX_REPRESENTABLE_DATE: hasOwnProperty } = Constants);
 class FeedbackManager extends tmp3 {
   constructor() {

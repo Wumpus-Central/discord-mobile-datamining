@@ -1,6 +1,6 @@
-// === Module 13456: useLongestChannelMessageBeforeReply ===
+// === Module 13472: useLongestChannelMessageBeforeReply ===
 
-// Module 13456 (useLongestChannelMessageBeforeReply)
+// Module 13472 (useLongestChannelMessageBeforeReply)
 import MessageStore from "MessageStore" /* 6168 */;
 
 const require = globalThis.__r;

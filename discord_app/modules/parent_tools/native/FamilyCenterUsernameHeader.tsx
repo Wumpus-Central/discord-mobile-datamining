@@ -1,7 +1,7 @@
-// === Module 16936: FamilyCenterUsernameHeader ===
+// === Module 16965: FamilyCenterUsernameHeader ===
 
-// Module 16936 (FamilyCenterUsernameHeader)
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+// Module 16965 (FamilyCenterUsernameHeader)
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import noop from "module_19" /* 19 */;
 
@@ -9,7 +9,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_6 = createStyles.createStyles({ container: { justifyContent: "center" } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCenterUsernameHeader.tsx");

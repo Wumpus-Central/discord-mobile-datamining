@@ -1,6 +1,6 @@
-// === Module 14064: ? ===
+// === Module 14081: ? ===
 
-// Module 14064
+// Module 14081
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/Orb3dIllustration-2x.png.js");

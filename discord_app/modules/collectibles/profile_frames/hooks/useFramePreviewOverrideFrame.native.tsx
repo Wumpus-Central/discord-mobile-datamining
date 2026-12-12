@@ -1,12 +1,12 @@
-// === Module 8883: useFramePreviewOverrideFrame ===
+// === Module 8888: useFramePreviewOverrideFrame ===
 
-// Module 8883 (useFramePreviewOverrideFrame)
+// Module 8888 (useFramePreviewOverrideFrame)
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import noop from "module_19" /* 19 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8353 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8358 */;
 
 require = fn;
-let closure_4 = fn(8849).useFramePreviewOverrideStore;
+let closure_4 = fn(8854).useFramePreviewOverrideStore;
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/collectibles/profile_frames/hooks/useFramePreviewOverrideFrame.native.tsx");
 

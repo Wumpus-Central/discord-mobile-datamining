@@ -1,8 +1,8 @@
-// === Module 17481: useDisplayNameStylesNewItems ===
+// === Module 17519: useDisplayNameStylesNewItems ===
 
-// Module 17481 (useDisplayNameStylesNewItems)
+// Module 17519 (useDisplayNameStylesNewItems)
 import noop from "module_19" /* 19 */;
-import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 16671 */;
+import DisplayNameStylesSeenStore from "DisplayNameStylesSeenStore" /* 16700 */;
 
 const require = globalThis.__r;
 

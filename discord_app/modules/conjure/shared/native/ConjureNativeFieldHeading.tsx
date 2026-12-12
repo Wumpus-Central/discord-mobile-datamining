@@ -1,18 +1,18 @@
-// === Module 19115: ConjureNativeFieldHeading ===
+// === Module 19162: ConjureNativeFieldHeading ===
 
-// Module 19115 (ConjureNativeFieldHeading)
+// Module 19162 (ConjureNativeFieldHeading)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 19099 */;
+import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 19141 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { heading: { gap: nativeDefault.space.PX_4 }, labelRow: null, label: null, status: null };
 const obj3 = { gap: nativeDefault.space.PX_4 };
 obj2.labelRow = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };

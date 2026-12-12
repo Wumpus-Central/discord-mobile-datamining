@@ -1,8 +1,8 @@
-// === Module 9989: PremiumFeatureUtils ===
+// === Module 9996: PremiumFeatureUtils ===
 
-// Module 9989 (PremiumFeatureUtils)
+// Module 9996 (PremiumFeatureUtils)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import EclairExperiment2 from "EclairExperiment" /* 9990 */;
+import EclairExperiment2 from "EclairExperiment" /* 9997 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function getUserMaxFileSize(currentUser) {
       let fileSize = getNitroFileUploadLimitBytes(obj);
     } else {
       if (currentUser.premiumType === tmp4.TIER_0) {
-        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(9990);
+        const nitroFileUploadLimitBytes1 = getNitroFileUploadLimitBytes(9997);
         if (nitroFileUploadLimitBytes1.getIsEclairEnabled("getUserMaxFileSize")) {
           fileSize = hasOwnProperty;
         }
@@ -46,10 +46,10 @@ const result = size.fileFinishedImporting("utils/PremiumFeatureUtils.tsx");
 
 export default { getUserMaxFileSize };
 export { getUserMaxFileSize };
-export function hasEclairUploadLimit(stateFromStores, PremiumUpsellActionSheet) {
-  let tmp = null == stateFromStores;
+export function hasEclairUploadLimit(currentUser, PremiumUpsellActionSheet) {
+  let tmp = null == currentUser;
   if (!tmp) {
-    tmp = !PremiumTypeUtils.isPremiumExactly(stateFromStores, timestampProducer.TIER_0);
+    tmp = !PremiumTypeUtils.isPremiumExactly(currentUser, timestampProducer.TIER_0);
   }
   let enabled = !tmp;
   if (!tmp) {

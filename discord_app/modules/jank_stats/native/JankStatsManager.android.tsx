@@ -1,11 +1,11 @@
-// === Module 20383: JankStatsManager ===
+// === Module 20430: JankStatsManager ===
 
-// Module 20383 (JankStatsManager)
+// Module 20430 (JankStatsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9753 */;
-import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 20384 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9759 */;
+import NativeJankStatsModuleDefault from "NativeJankStatsModule" /* 20431 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 ({ AppStates: c3, AnalyticEvents: closure_4 } = Constants);

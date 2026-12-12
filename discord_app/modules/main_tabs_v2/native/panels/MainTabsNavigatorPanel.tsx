@@ -1,15 +1,15 @@
-// === Module 18251: MainTabsNavigatorPanel ===
+// === Module 18289: MainTabsNavigatorPanel ===
 
-// Module 18251 (MainTabsNavigatorPanel)
+// Module 18289 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import transitionToChannel from "transitionToChannel" /* 5802 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18252 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18253 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18258 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18290 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18291 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18296 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -20,11 +20,11 @@ get_ActivityIndicator = fn(17);
 ({ View: hasOwnProperty, StyleSheet: closure_6, Pressable: metroImportDefault } = get_ActivityIndicator);
 const Constants = fn(1071);
 ({ ComponentActions: closure_8, ME: closure_9 } = Constants);
-const isStaticChannelRoute = fn(5098).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5100).isStaticChannelRoute;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12 } = jsxProd);
 let closure_13 = new LoggerDefault("MainTabsNavigatorPanel");
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { flex: 1 }, containerBackground: null, tabsContainer: null };
 const tmp5 = new LoggerDefault("MainTabsNavigatorPanel");
 obj.containerBackground = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
@@ -86,7 +86,7 @@ export default noop.memo(function MainTabsNavigatorPanel(showHeaderGradient) {
       let obj = require;
       let result = dependencyMap;
       if (current) {
-        obj = obj(18253);
+        obj = obj(18291);
         result = obj.convertPortraitToLandscapeScreens();
       } else {
         obj(5827).dismissKeyboard();

@@ -1,16 +1,16 @@
-// === Module 13545: useGuildPowerupOnActivate ===
+// === Module 13561: useGuildPowerupOnActivate ===
 
-// Module 13545 (useGuildPowerupOnActivate)
+// Module 13561 (useGuildPowerupOnActivate)
 import BoostingActionCreators from "BoostingActionCreators" /* 6093 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8509 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8514 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8510 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8515 */;
 
 const require = globalThis.__r;
 
 require = fn;
-const GuildPowerupsConstants = fn(8520);
+const GuildPowerupsConstants = fn(8525);
 ({ BoostPurchaseIntent: closure_6, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnActivate.tsx");
@@ -68,7 +68,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
               analyticsLocations,
               guildId: stateFromStores.id,
               onBack() {
-                        return PERK(5809).popWithKey(diff(10246).PREMIUM_KEY);
+                        return PERK(5809).popWithKey(diff(10253).PREMIUM_KEY);
                       },
               onPaymentSuccess() {
                         const availableGuildBoostSlots = GuildBoostingUtils.getAvailableGuildBoostSlots(GuildBoostSlotStore.boostSlots);
@@ -88,7 +88,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
                         }
                       },
               onPaymentDismiss() {
-                        return PERK(5809).popWithKey(diff(10246).PREMIUM_KEY);
+                        return PERK(5809).popWithKey(diff(10253).PREMIUM_KEY);
                       }
             };
             const result = tmp17(onToggle[13]).launchGuildBoostFlowOrAlert(obj3);

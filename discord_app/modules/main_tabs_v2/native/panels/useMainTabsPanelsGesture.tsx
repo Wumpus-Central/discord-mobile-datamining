@@ -1,24 +1,24 @@
-// === Module 18255: useMainTabsPanelsGesture ===
+// === Module 18293: useMainTabsPanelsGesture ===
 
-// Module 18255 (useMainTabsPanelsGesture)
+// Module 18293 (useMainTabsPanelsGesture)
 import PlatformUtils2 from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import timingPresets from "timingPresets" /* 6695 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import useLaunchPadTypeDefault from "useLaunchPadType" /* 11866 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import useLaunchPadTypeDefault from "useLaunchPadType" /* 11879 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
 
-const LaunchPadGestureRefContextDefault = tmp(18257);
+const LaunchPadGestureRefContextDefault = tmp(18295);
 require = fn;
-const LaunchPadTypes = fn(11865).LaunchPadTypes;
+const LaunchPadTypes = fn(11878).LaunchPadTypes;
 let PlatformUtils = fn(1381);
 PlatformUtils = PlatformUtils.isAndroid();
-const PanelsConfig = fn(18256);
+const PanelsConfig = fn(18294);
 let closure_6 = PlatformUtils ? PanelsConfig.ANDROID_PANELS_ANIMATION_CONFIG : PanelsConfig.DEFAULT_PANELS_ANIMATION_CONFIG;
 let closure_7 = { code: "(function useMainTabsPanelsGestureTsx1(width){let[isDragging,translateX,IS_ANDROID,withTiming,timingInstant,isFoldChange,timingStandard]=this.__closure;if(isDragging.get())return;if(translateX.get()===0)return;if(IS_ANDROID){translateX.set(withTiming(width,timingInstant,'animate-always'));}else{translateX.set(isFoldChange?withTiming(width,timingStandard,'respect-motion-settings'):width);}})" };
 let closure_8 = { code: "(function handleAnimationFinish_useMainTabsPanelsGestureTsx2(finished){let[onVisibilityChange,scheduleOnRN,show]=this.__closure;if(!finished)return;if(onVisibilityChange!=null){scheduleOnRN(onVisibilityChange,show);}})" };

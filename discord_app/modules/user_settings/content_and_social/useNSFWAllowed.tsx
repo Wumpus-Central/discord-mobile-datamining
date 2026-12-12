@@ -1,6 +1,6 @@
-// === Module 7731: useNSFWAllowed ===
+// === Module 7732: useNSFWAllowed ===
 
-// Module 7731 (useNSFWAllowed)
+// Module 7732 (useNSFWAllowed)
 import initialize from "initialize" /* 504 */;
 import UserStore from "UserStore" /* 1389 */;
 

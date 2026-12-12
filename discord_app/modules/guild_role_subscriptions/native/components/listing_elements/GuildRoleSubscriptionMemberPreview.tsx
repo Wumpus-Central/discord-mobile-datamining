@@ -1,6 +1,6 @@
-// === Module 17375: GuildRoleSubscriptionMemberPreview ===
+// === Module 17412: GuildRoleSubscriptionMemberPreview ===
 
-// Module 17375 (GuildRoleSubscriptionMemberPreview)
+// Module 17412 (GuildRoleSubscriptionMemberPreview)
 import initialize from "initialize" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
@@ -10,8 +10,9 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import RoleIconUtils from "RoleIconUtils" /* 7699 */;
-import RoleIconDefault from "RoleIcon" /* 7716 */;
+import RoleIconUtils from "RoleIconUtils" /* 7700 */;
+import RoleIconDefault from "RoleIcon" /* 7717 */;
+import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17413 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -19,7 +20,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flexDirection: "row", padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.xs, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, avatar: { width: 40, height: 40, borderRadius: 20 }, content: null, contextRow: null };
 let obj3 = { flexDirection: "row", padding: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.xs, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 obj2.content = { marginStart: nativeDefault.space.PX_16 };
@@ -80,11 +81,12 @@ export function GuildRoleSubscriptionMemberPreview(content) {
     }
     items3[1] = tmp12Result;
     items3[2] = timestampProducer(native.Spacer, { size: 8 });
-    items3[3] = timestampProducer(Text_Text.Text, { variant: "body-xs/medium", color: "text-muted", children: "4:20 PM" });
+    const obj10 = { variant: "body-xs/medium", color: "text-muted", children: getGuildRoleSubscriptionPreviewTimeDefault() };
+    items3[3] = timestampProducer(Text_Text.Text, obj10);
     obj5.children = items3;
     const items5 = [React5(View, obj5), ];
-    const obj10 = { variant: "body-md/normal", color: "text-default", style: textStyle, children: content };
-    items5[1] = timestampProducer(Text_Text.Text, obj10);
+    const obj12 = { variant: "body-md/normal", color: "text-default", style: textStyle, children: content };
+    items5[1] = timestampProducer(Text_Text.Text, obj12);
     obj4.children = items5;
     items2[1] = React5(View, obj4);
     obj2.children = items2;

@@ -1,15 +1,15 @@
-// === Module 20461: MobileGiftIntentCardManager ===
+// === Module 20508: MobileGiftIntentCardManager ===
 
-// Module 20461 (MobileGiftIntentCardManager)
+// Module 20508 (MobileGiftIntentCardManager)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Timers from "Timers" /* 5085 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10605 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8632 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import Timers from "Timers" /* 5087 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10613 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8640 */;
-import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20462 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8645 */;
+import GiftIntentReconcilingManager from "GiftIntentReconcilingManager" /* 20509 */;
 
 require = fn;
 const PremiumConstants = fn(1391);
@@ -30,9 +30,9 @@ prototype["maybeSendCard"] = function maybeSendCard(id, found) {
       if (id === SelectedChannelStore.getChannelId()) {
         if (MessageStore.isReady(id)) {
           if (self.trySendGiftingPromptSystemMessage(id, constants2.FRIEND_ANNIVERSARY, found, constants.SEND_MESSAGE)) {
-            const result = tmp(10493).logMessageGiftIntentShown(found);
+            const result = tmp(10501).logMessageGiftIntentShown(found);
             const userAffinity = self.getUserAffinity(found);
-            const tmpResult = tmp(10493);
+            const tmpResult = tmp(10501);
             const obj = { name: tmp(1266).ImpressionNames.GIFT_INTENT_UNREAD_NOTIFICATION, type: tmp(1266).ImpressionTypes.VIEW, properties: null };
             const obj2 = { gift_intent_type: constants2.FRIEND_ANNIVERSARY, dm_affinity: null, channel_id: null };
             let dmProbability;

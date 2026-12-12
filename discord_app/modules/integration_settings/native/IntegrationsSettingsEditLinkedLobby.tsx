@@ -1,6 +1,6 @@
-// === Module 19785: IntegrationsSettingsEditLinkedLobby ===
+// === Module 19832: IntegrationsSettingsEditLinkedLobby ===
 
-// Module 19785 (IntegrationsSettingsEditLinkedLobby)
+// Module 19832 (IntegrationsSettingsEditLinkedLobby)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
@@ -11,7 +11,7 @@ require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_6, Fragment: metroImportDefault, jsxs: closure_8 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { screenContainer: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER }, header: { alignItems: "center", marginTop: 8, marginBottom: 32, gap: 12 }, divider: null };
 let size = { height: 1, width: 48, backgroundColor: nativeDefault.colors.BORDER_STRONG };
 obj2.divider = size;

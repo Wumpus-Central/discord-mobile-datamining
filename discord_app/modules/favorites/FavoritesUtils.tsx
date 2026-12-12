@@ -1,9 +1,9 @@
-// === Module 5116: FavoritesUtils ===
+// === Module 5118: FavoritesUtils ===
 
-// Module 5116 (FavoritesUtils)
+// Module 5118 (FavoritesUtils)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
-import FavoritesConstants from "FavoritesConstants" /* 5104 */;
+import FavoritesConstants from "FavoritesConstants" /* 5106 */;
 import size from "module_2" /* 2 */;
 
 const FAVORITES_RAW_GUILD_ID = FavoritesConstants.FAVORITES_RAW_GUILD_ID;

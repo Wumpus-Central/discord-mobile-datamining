@@ -1,6 +1,6 @@
-// === Module 8571: CodeBlockLanguages ===
+// === Module 8576: CodeBlockLanguages ===
 
-// Module 8571 (CodeBlockLanguages)
+// Module 8576 (CodeBlockLanguages)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CodeBlockLanguages.tsx");

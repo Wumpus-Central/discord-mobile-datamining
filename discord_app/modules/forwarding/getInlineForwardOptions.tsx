@@ -1,6 +1,6 @@
-// === Module 12612: getInlineForwardOptions ===
+// === Module 12627: getInlineForwardOptions ===
 
-// Module 12612 (getInlineForwardOptions)
+// Module 12627 (getInlineForwardOptions)
 import Constants from "Constants" /* 1071 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
 import size from "module_2" /* 2 */;

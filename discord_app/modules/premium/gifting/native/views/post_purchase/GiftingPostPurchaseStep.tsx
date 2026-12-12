@@ -1,10 +1,10 @@
-// === Module 13971: GiftingPostPurchaseStep ===
+// === Module 13988: GiftingPostPurchaseStep ===
 
-// Module 13971 (GiftingPostPurchaseStep)
+// Module 13988 (GiftingPostPurchaseStep)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef2983 from "module_2983" /* 2983 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10470 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10478 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -14,7 +14,7 @@ get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_10 = createStyles.createStyles((arg0, arg1) => {
   const obj = { container: { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW }, content: null, sections: null, footer: null };
   const obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };

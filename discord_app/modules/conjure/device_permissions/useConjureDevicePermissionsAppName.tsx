@@ -1,9 +1,9 @@
-// === Module 14704: useConjureDevicePermissionsAppName ===
+// === Module 14721: useConjureDevicePermissionsAppName ===
 
-// Module 14704 (useConjureDevicePermissionsAppName)
-import isConjureApplicationDefault from "isConjureApplication" /* 12258 */;
+// Module 14721 (useConjureDevicePermissionsAppName)
+import isConjureApplicationDefault from "isConjureApplication" /* 12274 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = globalThis.__r;
 

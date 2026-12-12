@@ -1,6 +1,6 @@
-// === Module 8568: SyntaxHighlighter ===
+// === Module 8573: SyntaxHighlighter ===
 
-// Module 8568 (SyntaxHighlighter)
+// Module 8573 (SyntaxHighlighter)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 function encode(arg0) {
@@ -34,7 +34,7 @@ SyntaxHighlighter["load"] = function load(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

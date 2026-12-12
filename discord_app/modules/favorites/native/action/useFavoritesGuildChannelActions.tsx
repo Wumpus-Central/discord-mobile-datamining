@@ -1,9 +1,9 @@
-// === Module 11579: useFavoritesGuildChannelActions ===
+// === Module 11594: useFavoritesGuildChannelActions ===
 
-// Module 11579 (useFavoritesGuildChannelActions)
+// Module 11594 (useFavoritesGuildChannelActions)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import FavoriteStore from "FavoriteStore" /* 5094 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import FavoriteStore from "FavoriteStore" /* 5096 */;
 
 const require = globalThis.__r;
 

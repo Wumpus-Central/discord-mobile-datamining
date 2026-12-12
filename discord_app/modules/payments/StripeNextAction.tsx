@@ -1,6 +1,6 @@
-// === Module 9560: StripeNextAction ===
+// === Module 9565: StripeNextAction ===
 
-// Module 9560 (StripeNextAction)
+// Module 9565 (StripeNextAction)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const require = fn;
@@ -15,110 +15,63 @@ function handleStripeNextAction() {
   return applyArgumentsResult;
 }
 let closure_7 = async function _handleStripeNextAction(arg0) {
-  if (c5 === 2) {
-    c5 = 3;
-    throw new TypeError("Generator functions may not be called on executing generators");
-  } else if (tmp4 === 3) {
+  if (1 === tmp5) {
     if (arg0 === 1) {
+      c5 = 3;
       throw value;
     } else if (arg0 === 2) {
-      const obj2 = { value, done: true };
-      return obj2;
+      c5 = 3;
+      return { value, done: true };
+    } else if (null != closure_130_0) {
+      c4 = 2;
+      c5 = 1;
+      return { value: closure_131_0(closure_131_1[1]).getLoadedStripe(closure_130_2), done: false };
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      (function openNextActionInstructions(arg0) {
+        if (null == arg0) {
+          if (typeof closure_1_3 === "function") {
+            const tmp8 = new arg0("Stripe next action context has no client secret or instructions url", tmp3, arg0);
+            tmp8.name = "NextActionInstructionsMissing";
+            throw tmp8;
+          } else {
+            throw new TypeError("Trying to call a non-function");
+          }
+        } else {
+          const _window = window;
+          window.open(arg0);
+        }
+      })(closure_130_1);
     }
+  } else if (2 === tmp5) {
+    if (arg0 === 1) {
+      c5 = 3;
+      throw value;
+    } else if (arg0 === 2) {
+      c5 = 3;
+      return { value, done: true };
+    } else {
+      closure_130_3 = value;
+      c4 = 3;
+      c5 = 1;
+      return { value: closure_130_3.handleNextAction({ clientSecret: closure_130_0 }), done: false };
+    }
+  } else if (arg0 === 1) {
+    c5 = 3;
+    throw value;
+  } else if (arg0 === 2) {
+    c5 = 3;
+    return { value, done: true };
   } else {
-    try {
-      c5 = 2;
-      if (0 === c4) {
-        if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj3 = { value, done: true };
-          return obj3;
-        } else {
-          closure_3 = tmp5;
-          closure_2 = tmp2;
-          closure_130_0 = undefined;
-          closure_130_1 = undefined;
-          closure_130_2 = undefined;
-          ({ client_secret: closure_130_0, instructions_url: closure_130_1 } = closure_0);
-          closure_130_2 = closure_1;
-          closure_130_3 = undefined;
-          let error;
-          c4 = 1;
-          c5 = 1;
-          return { value: "format", done: null };
-        }
-      } else {
-        if (1 === tmp5) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else if (null != closure_130_0) {
-            c4 = 2;
-            c5 = 1;
-            const obj6 = { value: closure_131_0(closure_131_1[1]).getLoadedStripe(closure_130_2), done: false };
-            return obj6;
-          } else {
-            (function openNextActionInstructions(arg0) {
-              if (null == arg0) {
-                if (typeof closure_1_3 === "function") {
-                  const tmp8 = new arg0("Stripe next action context has no client secret or instructions url", tmp3, arg0);
-                  tmp8.name = "NextActionInstructionsMissing";
-                  throw tmp8;
-                } else {
-                  throw new TypeError("Trying to call a non-function");
-                }
-              } else {
-                const _window = window;
-                window.open(arg0);
-              }
-            })(closure_130_1);
-          }
-        } else if (2 === tmp5) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj7 = { value, done: true };
-            return obj7;
-          } else {
-            closure_130_3 = value;
-            const obj8 = { clientSecret: closure_130_0 };
-            c4 = 3;
-            c5 = 1;
-            const obj9 = { value: closure_130_3.handleNextAction(obj8), done: false };
-            return obj9;
-          }
-        } else if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj = { value, done: true };
-          return obj;
-        } else {
-          error = value.error;
-          if (null != error) {
-            throw new closure_131_5(error.message);
-          }
-        }
-        c5 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
-      }
-    } catch (tmp22) {
-      c5 = tmp;
-      throw tmp22;
+    const error = value.error;
+    if (null != error) {
+      throw new closure_131_5(error.message);
     }
   }
+  await "JSON";
+  closure_2 = tmp2;
+  ({ client_secret: closure_130_0, instructions_url: closure_130_1 } = closure_0);
+  closure_130_2 = closure_1;
+  return "formatToPlainString";
 };
 let closure_8 = async function _reopenStripeNextAction(arg0, arg1) {
   let client_secret = arg0;

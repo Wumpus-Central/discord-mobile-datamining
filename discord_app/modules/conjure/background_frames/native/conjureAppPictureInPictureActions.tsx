@@ -1,16 +1,16 @@
-// === Module 20008: conjureAppPictureInPictureActions ===
+// === Module 20055: conjureAppPictureInPictureActions ===
 
-// Module 20008 (conjureAppPictureInPictureActions)
+// Module 20055 (conjureAppPictureInPictureActions)
 import _modDef4381 from "module_4381" /* 4381 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7706 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7828 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10829 */;
-import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 13848 */;
-import closeFrameDefault from "closeFrame" /* 13851 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13881 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16455 */;
-import FramesStore from "FramesStore" /* 5436 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7830 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10838 */;
+import getConjureAppSoundButtonDefault from "getConjureAppSoundButton" /* 13864 */;
+import closeFrameDefault from "closeFrame" /* 13867 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13897 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16483 */;
+import FramesStore from "FramesStore" /* 5434 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 require = fn;
 function getConjureAppPictureInPictureActions(id, c8, c9) {
@@ -45,7 +45,7 @@ function getConjureAppPictureInPictureActions(id, c8, c9) {
   items.push(obj3);
   return items;
 }
-const asLaunched = fn(5437).asLaunched;
+const asLaunched = fn(5435).asLaunched;
 const ConjureAppPictureInPicture = "ConjureAppPictureInPicture";
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/background_frames/native/conjureAppPictureInPictureActions.tsx");

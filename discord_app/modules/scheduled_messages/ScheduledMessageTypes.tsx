@@ -1,6 +1,6 @@
-// === Module 10038: ScheduledMessageTypes ===
+// === Module 10045: ScheduledMessageTypes ===
 
-// Module 10038 (ScheduledMessageTypes)
+// Module 10045 (ScheduledMessageTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/scheduled_messages/ScheduledMessageTypes.tsx");

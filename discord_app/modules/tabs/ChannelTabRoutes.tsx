@@ -1,6 +1,6 @@
-// === Module 13864: ChannelTabRoutes ===
+// === Module 13880: ChannelTabRoutes ===
 
-// Module 13864 (ChannelTabRoutes)
+// Module 13880 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import _mod1100 from "module_1100" /* 1100 */;
 import util from "util" /* 1113 */;
@@ -8,10 +8,10 @@ import _modDef2881 from "module_2881" /* 2881 */;
 import _modDef2913 from "module_2913" /* 2913 */;
 import _modDef3439 from "module_3439" /* 3439 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import matchPathCompat from "matchPathCompat" /* 5279 */;
-import RouteUtils from "RouteUtils" /* 5292 */;
+import matchPathCompat from "matchPathCompat" /* 5281 */;
+import RouteUtils from "RouteUtils" /* 5294 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
 import size from "module_2" /* 2 */;
 
 function getRouteTabForLocation(location) {

@@ -1,17 +1,17 @@
-// === Module 18743: NPSSurveyModal ===
+// === Module 18783: NPSSurveyModal ===
 
-// Module 18743 (NPSSurveyModal)
+// Module 18783 (NPSSurveyModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2199 from "module_2199" /* 2199 */;
 import setAccessibilityFocus from "setAccessibilityFocus" /* 5755 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import ClipboardCheckIcon from "ClipboardCheckIcon" /* 17817 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import ClipboardCheckIcon from "ClipboardCheckIcon" /* 17855 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import SurveyStore from "SurveyStore" /* 8021 */;
+import SurveyStore from "SurveyStore" /* 8026 */;
 
 require = fn;
 function SurveyHeader() {
@@ -29,7 +29,7 @@ function SurveyScreen(step) {
   ({ score, reason } = step);
   ({ onNext, onFinish: dependencyMap } = step);
   ({ onScoreChange, onReasonChange, onClose } = step);
-  const tmp3 = closure_14(reason(7352)().insets.bottom);
+  const tmp3 = closure_14(reason(7353)().insets.bottom);
   const ref = noop.useRef(null);
   items = [step];
   const effect = noop.useEffect(() => {
@@ -53,7 +53,7 @@ function SurveyScreen(step) {
   if ("thanks" === step) {
     obj5.style = tmp3.successIcon;
     const obj6 = { size: "md", color: reason(575).colors.ICON_FEEDBACK_POSITIVE };
-    obj5.children = closure_11(step(7635).CheckmarkSmallIcon, obj6);
+    obj5.children = closure_11(step(7636).CheckmarkSmallIcon, obj6);
     const items2 = [closure_11(closure_7, obj5), , , ];
     const obj7 = { ref, variant: "heading-lg/semibold", children: null };
     const intl6 = step(1113).intl;
@@ -98,8 +98,8 @@ function SurveyScreen(step) {
         const intl = step(1113).intl;
         return intl.formatToPlainString(reason(2199).BcGrrr, { score });
       };
-      let tmp8Result = closure_11(reason(18744), obj14);
-      const tmpResult = reason(18744);
+      let tmp8Result = closure_11(reason(18784), obj14);
+      const tmpResult = reason(18784);
     } else {
       const obj15 = { label: null, description: null, value: null, onChange: null, maxLength: 500, autoFocus: true };
       const intl2 = tmp12(1113).intl;
@@ -108,7 +108,7 @@ function SurveyScreen(step) {
       obj15.description = intl3.string(reason(2199).oQE6BC);
       obj15.value = reason;
       obj15.onChange = onReasonChange;
-      tmp8Result = closure_11(tmp12(7454).TextArea, obj15);
+      tmp8Result = closure_11(tmp12(7455).TextArea, obj15);
     }
     items4[1] = tmp8Result;
     obj4.children = items4;
@@ -142,10 +142,10 @@ function SurveyScreen(step) {
 get_ActivityIndicator = fn(17);
 ({ Keyboard: hasOwnProperty, ScrollView: closure_6, View: metroImportDefault } = get_ActivityIndicator);
 const AnalyticEvents = fn(1071).AnalyticEvents;
-const ACTION_SHEET_MAX_WIDTH = fn(7653).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7654).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_11, Fragment: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_14 = createStyles.createStyles(() => {
   let num = arg0;
   if (arg0 === undefined) {

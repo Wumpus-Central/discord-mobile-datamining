@@ -1,9 +1,9 @@
-// === Module 10340: ApplePurchasesActionCreators ===
+// === Module 10347: ApplePurchasesActionCreators ===
 
-// Module 10340 (ApplePurchasesActionCreators)
+// Module 10347 (ApplePurchasesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BillingUtils from "BillingUtils" /* 5054 */;
-import _mod10257 from "module_10257" /* 10257 */;
+import BillingUtils from "BillingUtils" /* 5056 */;
+import _mod10264 from "module_10264" /* 10264 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/billing/native/ApplePurchasesActionCreators.tsx");
@@ -11,7 +11,7 @@ let result = size.fileFinishedImporting("modules/billing/native/ApplePurchasesAc
 export function fetchApplePurchases() {
   if (null == cleanupPromise) {
     DispatcherDefault.dispatch({ type: "APPLE_PURCHASES_FETCH_START" });
-    const availablePurchases = _mod10257.getAvailablePurchases({ onlyIncludeActiveItems: false });
+    const availablePurchases = _mod10264.getAvailablePurchases({ onlyIncludeActiveItems: false });
     const nextPromise = availablePurchases.then((purchases) => {
       DispatcherDefault.dispatch({ type: "APPLE_PURCHASES_FETCH_SUCCESS", purchases });
       return true;

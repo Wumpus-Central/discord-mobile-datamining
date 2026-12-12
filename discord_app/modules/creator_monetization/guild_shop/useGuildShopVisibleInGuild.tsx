@@ -1,11 +1,11 @@
-// === Module 7760: useGuildShopVisibleInGuild ===
+// === Module 7761: useGuildShopVisibleInGuild ===
 
-// Module 7760 (useGuildShopVisibleInGuild)
+// Module 7761 (useGuildShopVisibleInGuild)
 import Constants from "Constants" /* 1071 */;
-import useRoleSubscriptionsVisibleInGuild from "useRoleSubscriptionsVisibleInGuild" /* 7738 */;
-import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7741 */;
-import GuildProductsEligibility from "GuildProductsEligibility" /* 7746 */;
-import useGuildShopPreviewVisible from "useGuildShopPreviewVisible" /* 7761 */;
+import useRoleSubscriptionsVisibleInGuild from "useRoleSubscriptionsVisibleInGuild" /* 7739 */;
+import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7742 */;
+import GuildProductsEligibility from "GuildProductsEligibility" /* 7747 */;
+import useGuildShopPreviewVisible from "useGuildShopPreviewVisible" /* 7762 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;

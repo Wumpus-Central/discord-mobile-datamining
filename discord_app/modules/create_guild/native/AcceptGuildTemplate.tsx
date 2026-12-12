@@ -1,6 +1,6 @@
-// === Module 12316: AcceptGuildTemplate ===
+// === Module 12331: AcceptGuildTemplate ===
 
-// Module 12316 (AcceptGuildTemplate)
+// Module 12331 (AcceptGuildTemplate)
 import applyDefault from "apply" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -8,15 +8,15 @@ import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import util from "util" /* 1113 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5150 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6701 */;
-import FormDividerDefault from "FormDivider" /* 8253 */;
-import _modDef9176 from "module_9176" /* 9176 */;
-import RolePillDefault from "RolePill" /* 10787 */;
-import InvalidLink from "InvalidLink" /* 12317 */;
-import GuildIconUploaderDefault from "GuildIconUploader" /* 12319 */;
-import _modDef12324 from "module_12324" /* 12324 */;
-import _modDef12325 from "module_12325" /* 12325 */;
+import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5152 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6702 */;
+import FormDividerDefault from "FormDivider" /* 8258 */;
+import _modDef9181 from "module_9181" /* 9181 */;
+import RolePillDefault from "RolePill" /* 10795 */;
+import InvalidLink from "InvalidLink" /* 12332 */;
+import GuildIconUploaderDefault from "GuildIconUploader" /* 12334 */;
+import _modDef12339 from "module_12339" /* 12339 */;
+import _modDef12340 from "module_12340" /* 12340 */;
 import noop from "module_19" /* 19 */;
 import TextStyles_mod from "TextStyles" /* 5846 */;
 
@@ -51,7 +51,7 @@ function GuildTemplateResolved(guildTemplate) {
   obj5.errorMessage = name1;
   obj5.value = name;
   obj5.onChange = setName;
-  items1[3] = closure_11(guildTemplate(6969).TextInput, obj5);
+  items1[3] = closure_11(guildTemplate(6970).TextInput, obj5);
   const obj6 = { style: tmp.hint, variant: "body-xs/medium", color: "text-muted", children: null };
   const intl3 = tmp10(1113).intl;
   obj6.children = intl3.format(guildTemplate(1113).t["2bprXx"], { guidelinesURL: constants.GUIDELINES });
@@ -141,11 +141,11 @@ function Channels(channels) {
       items[1] = channelCategoryIcon;
       const type = children.type;
       if (isGuildVocalChannelType(type)) {
-        let tmp10Result = _modDef9176;
+        let tmp10Result = _modDef9181;
       } else if (type === constants2.GUILD_CATEGORY) {
-        tmp10Result = _modDef12324;
+        tmp10Result = _modDef12339;
       } else {
-        tmp10Result = _modDef12325;
+        tmp10Result = _modDef12340;
       }
       obj2.source = tmp10Result;
       const items1 = [closure_2_11(native.Icon, obj2), ];
@@ -188,14 +188,14 @@ function Roles(roles) {
 }
 get_ActivityIndicator = fn(17);
 ({ View: closure_4, ScrollView: hasOwnProperty } = get_ActivityIndicator);
-const isGuildVocalChannelType = fn(5095).isGuildVocalChannelType;
-const isEveryoneRole = fn(5149).isEveryoneRole;
+const isGuildVocalChannelType = fn(5097).isGuildVocalChannelType;
+const isEveryoneRole = fn(5151).isEveryoneRole;
 const Constants = fn(1071);
 ({ MarketingURLs: closure_8, Fonts, ChannelTypes: closure_9 } = Constants);
 const GuildTemplateStates = fn(6067).GuildTemplateStates;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { wrapper: { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, padding: 16 }, header: null, description: null, iconUploader: null, hint: null, createButtonWrapper: null, resolvingContainer: null, divider: null, sectionHeader: null, rolesChannelsWrapper: null, channelsWrapper: null, rolesWrapper: null, channelRow: null, channelIcon: null, channelCategoryIcon: null, channelName: null, channelCategoryName: null, sectionTip: null, protip: null };
 let TextStyles = TextStyles_mod;
 let merged = Object.assign(TextStyles(Fonts.DISPLAY_EXTRABOLD, nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, 24));

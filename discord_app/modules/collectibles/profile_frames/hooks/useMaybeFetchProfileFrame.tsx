@@ -1,9 +1,9 @@
-// === Module 8882: useMaybeFetchProfileFrame ===
+// === Module 8887: useMaybeFetchProfileFrame ===
 
-// Module 8882 (useMaybeFetchProfileFrame)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8345 */;
-import useFramePreviewOverrideFrameDefault from "useFramePreviewOverrideFrame" /* 8883 */;
-import useProfileFrameDefault from "useProfileFrame" /* 8884 */;
+// Module 8887 (useMaybeFetchProfileFrame)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8350 */;
+import useFramePreviewOverrideFrameDefault from "useFramePreviewOverrideFrame" /* 8888 */;
+import useProfileFrameDefault from "useProfileFrame" /* 8889 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

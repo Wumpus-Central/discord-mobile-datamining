@@ -1,6 +1,6 @@
-// === Module 8240: ManualReviewPendingAlertModal ===
+// === Module 8245: ManualReviewPendingAlertModal ===
 
-// Module 8240 (ManualReviewPendingAlertModal)
+// Module 8245 (ManualReviewPendingAlertModal)
 import util from "util" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import _modDef3699 from "module_3699" /* 3699 */;

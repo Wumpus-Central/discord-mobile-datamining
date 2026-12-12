@@ -1,11 +1,11 @@
-// === Module 15905: useProfileNewContent ===
+// === Module 15932: useProfileNewContent ===
 
-// Module 15905 (useProfileNewContent)
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7855 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7856 */;
-import WishlistStore from "WishlistStore" /* 8792 */;
+// Module 15932 (useProfileNewContent)
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7860 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 7861 */;
+import WishlistStore from "WishlistStore" /* 8797 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
 
 const require = globalThis.__r;
 

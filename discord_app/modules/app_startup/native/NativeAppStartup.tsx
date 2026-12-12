@@ -1,6 +1,6 @@
-// === Module 20226: NativeAppStartup ===
+// === Module 20273: NativeAppStartup ===
 
-// Module 20226 (NativeAppStartup)
+// Module 20273 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -9,14 +9,14 @@ import TokenManagerAll from "TokenManager" /* 1098 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5137 */;
-import timeRequireDefault from "timeRequire" /* 9770 */;
-import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16134 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21050 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21051 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5139 */;
+import timeRequireDefault from "timeRequire" /* 9776 */;
+import NativeFastConnectModuleDefault from "NativeFastConnectModule" /* 16162 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21096 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21097 */;
 import _slicedToArray from "module_32" /* 32 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 
 require = fn;
@@ -250,7 +250,7 @@ let closure_27 = async function _trackFirstLaunched() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -381,104 +381,20 @@ let closure_37 = async function _initializeIntl(arg0) {
   c3 = 0;
   c4 = 0;
   let iter = (async (arg0) => {
-    if (c4 === 2) {
-      c4 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp4 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "IconComponent", done: "IconComponent" };
-      }
-    } else {
-      try {
-        c4 = 2;
-        if (0 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            closure_2 = tmp5;
-            closure_1 = tmp2;
-            let log2;
-            log2 = log.log;
-            closure_129_1 = undefined;
-            c3 = 1;
-            c4 = 1;
-            return { value: "format", done: null };
-          }
-        } else if (1 === tmp5) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
-          } else {
-            c3 = 2;
-            c4 = 1;
-            const obj7 = { value: closure_130_0(closure_130_3[46]).preloadAllIntlMessageFiles(), done: false };
-            return obj7;
-          }
-        } else if (2 === tmp5) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
-          } else {
-            c3 = 3;
-            c4 = 1;
-            const obj10 = { value: closure_130_0(closure_130_3[47]).waitForAllDefaultIntlMessagesLoaded(), done: false };
-            return obj10;
-          }
-        } else if (3 === tmp5) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj11 = { value, done: true };
-            return obj11;
-          } else {
-            if (log2) {
-              closure_130_1(closure_130_3[18]).markAndLog(closure_130_20, "\u{1F30E}", "i18n loaded");
-              const obj2 = closure_130_1(closure_130_3[18]);
-            }
-            c3 = 4;
-            c4 = 1;
-            const obj12 = { value: closure_130_0(closure_130_3[49])(closure_130_3[48], closure_130_3.paths), done: false };
-            return obj12;
-          }
-        } else if (arg0 === 1) {
-          c4 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 3;
-          obj = { value, done: true };
-          return obj;
-        } else {
-          closure_129_1 = value.default;
-          closure_129_1();
-          closure_130_11(() => closure_1_1());
-          c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
-        }
-      } catch (tmp29) {
-        c4 = tmp;
-        throw tmp29;
-      }
+    await closure_130_0(closure_130_3[46]).preloadAllIntlMessageFiles();
+    await closure_130_0(closure_130_3[47]).waitForAllDefaultIntlMessagesLoaded();
+    if (log2) {
+      closure_130_1(closure_130_3[18]).markAndLog(closure_130_20, "\u{1F30E}", "i18n loaded");
+      closure_130_1(closure_130_3[18]);
     }
+    await closure_130_0(closure_130_3[49])(closure_130_3[48], closure_130_3.paths);
+    closure_129_1 = value.default;
+    closure_129_1();
+    closure_130_11(() => closure_1_1());
+    await "JSON";
+    closure_1 = tmp2;
+    log2 = log.log;
+    return "formatToPlainString";
   })();
   iter.next();
   return iter;
@@ -494,7 +410,7 @@ let closure_39 = async function _init(_payload) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -570,7 +486,7 @@ let closure_40 = async function _initializeApp() {
       let obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -703,7 +619,7 @@ let closure_40 = async function _initializeApp() {
           closure_129_0(closure_129_3[72]);
           const sessionHeartbeatScheduler = closure_129_0(closure_129_3[73]).initSessionHeartbeatScheduler();
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
         if (closure_128_0) {
           let resolved = Promise.resolve();
@@ -761,7 +677,7 @@ let closure_40 = async function _initializeApp() {
         (function initializeMobileLandscapeOrientation() {
           if (obj.isIOS()) {
             if (!tmpResult.isIpadOS()) {
-              closure_0 = closure_1(paths[16])("MobileLandscapeExperiment", () => closure_0(21057)).getIsMobileLandscapeEnabled;
+              closure_0 = closure_1(paths[16])("MobileLandscapeExperiment", () => closure_0(21103)).getIsMobileLandscapeEnabled;
               const _default = closure_1(paths[16])("ApexExperimentStore", () => closure_0(1248)).default;
               const result = tmp(paths[44]).setLandscapeEnabledGetter(() => closure_0("mobile_landscape_orientation"));
               _default.addChangeListener(tmp(paths[44]).synchronizeDefaultOrientation);
@@ -798,11 +714,11 @@ let closure_40 = async function _initializeApp() {
         promise = new Promise((arg0) => {
           closure_0 = arg0;
           closure_0(paths[49])(paths[58], paths.paths).then((result) => result.default.loadCacheAsync(closure_2_4(closure_2_0(paths[59]).computeInitialNavigationState(), 1)[0], async () => {
-            closure_0(16347).updateSaturation(closure_0(5243).default.saturation);
-            obj = closure_0(16347);
-            closure_0(19948).updateVisualRefresh(true);
-            const obj2 = closure_0(19948);
-            closure_0(19949).updateTheme(closure_0(1193).default.theme);
+            closure_0(16375).updateSaturation(closure_0(5245).default.saturation);
+            obj = closure_0(16375);
+            closure_0(19995).updateVisualRefresh(true);
+            const obj2 = closure_0(19995);
+            closure_0(19996).updateTheme(closure_0(1193).default.theme);
             closure_1_0();
           }));
         });
@@ -847,7 +763,7 @@ let closure_41 = async function _initHeadlessTask() {
       obj = { value, done: true };
       return obj;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -946,14 +862,14 @@ function initializeTokenStorage() {
   global();
   const obj5 = { storageHasToken: null != Storage3.get(closure_1_17), tokenManagerHasToken: null != TokenManagerAll.getToken() };
 }
-const module_20227 = fn(20227);
-const superagentPatch = fn(20229);
+const module_20274 = fn(20274);
+const superagentPatch = fn(20276);
 get_ActivityIndicator = fn(17);
 ({ AppState: closure_6, NativeEventEmitter: metroImportDefault, Linking: closure_8, LogBox: closure_9, NativeModules: closure_10 } = get_ActivityIndicator);
-const logThirdPartyImportsDone = fn(20255);
+const logThirdPartyImportsDone = fn(20302);
 let closure_11 = fn(2197).subscribeToIntlLoadingSuccess;
 const AnalyticsTrackingStore = fn(6071);
-const ManagerRegistry = fn(20256);
+const ManagerRegistry = fn(20303);
 const Constants = fn(1071);
 ({ AppStates: closure_14, AnalyticEvents: closure_15, FIRST_RUN_DATE_KEY: closure_16, TOKEN_KEY: closure_17, STORAGE_SECURE_KEYS: closure_18, Platforms: closure_19 } = Constants);
 const loadImports = TTITrackerDefault.loadImports;
@@ -976,7 +892,7 @@ let closure_25 = new DeepLinkProcessorDefault(function handleLinkingEventURL(url
     const mapDeepLinkEventResult = DeepLinkEventMapping.mapDeepLinkEvent(url, closure_1, tmp8);
   });
 });
-const future = new fn(9967).Future();
+const future = new fn(9974).Future();
 let obj = { None: 0, [0]: "None", HeadlessRan: 1, [1]: "HeadlessRan", Full: 2, [2]: "Full" };
 const None = obj.None;
 let promise = new Promise((arg0) => {

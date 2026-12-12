@@ -1,8 +1,8 @@
-// === Module 8785: Constants ===
+// === Module 8790: Constants ===
 
-// Module 8785 (Constants)
+// Module 8790 (Constants)
 import Constants from "Constants" /* 1071 */;
-import BadgeId from "BadgeId" /* 8786 */;
+import BadgeId from "BadgeId" /* 8791 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

@@ -1,17 +1,17 @@
-// === Module 19284: ConjureAgentReaction ===
+// === Module 19331: ConjureAgentReaction ===
 
-// Module 19284 (ConjureAgentReaction)
+// Module 19331 (ConjureAgentReaction)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import EmojiDefault from "Emoji" /* 7632 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7810 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import EmojiDefault from "Emoji" /* 7633 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7811 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { pill: { alignSelf: "flex-start", alignItems: "center", justifyContent: "center", marginTop: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_6, paddingVertical: 2, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.sm, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE }, emoji: { width: 18, height: 18 } };
 let closure_5 = createStyles.createStyles(obj2);
 const size = fn(2);

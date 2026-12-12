@@ -1,11 +1,11 @@
-// === Module 5185: MessageRecord ===
+// === Module 5187: MessageRecord ===
 
-// Module 5185 (MessageRecord)
+// Module 5187 (MessageRecord)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ReactionUtils from "ReactionUtils" /* 5186 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6627 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7891 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8452 */;
+import ReactionUtils from "ReactionUtils" /* 5188 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6628 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7896 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8457 */;
 import Record from "Record" /* 1409 */;
 
 require = fn;

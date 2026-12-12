@@ -1,11 +1,11 @@
-// === Module 16655: TryItOutEditableTileBannerImageButton ===
+// === Module 16684: TryItOutEditableTileBannerImageButton ===
 
-// Module 16655 (TryItOutEditableTileBannerImageButton)
-import useDisplayProfileDefault from "useDisplayProfile" /* 8804 */;
-import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16593 */;
+// Module 16684 (TryItOutEditableTileBannerImageButton)
+import useDisplayProfileDefault from "useDisplayProfile" /* 8809 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16622 */;
 import noop from "module_19" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
 
 const require = fn;
 const jsx = fn(21).jsx;
@@ -30,7 +30,7 @@ export default function TryItOutEditableTileBannerImageButton(user) {
   const tryItOutBanner = stateFromStoresObject.tryItOutBanner;
   const obj2 = { displayProfile: tmp, bannerChange: tryItOutBanner, accessibilityValue: null, onPress: null };
   let obj = user(504);
-  obj2.accessibilityValue = user(16586).getBannerAccessibleValue(tryItOutBanner, stateFromStoresObject.currentProfileBanner);
+  obj2.accessibilityValue = user(16615).getBannerAccessibleValue(tryItOutBanner, stateFromStoresObject.currentProfileBanner);
   obj2.onPress = user.onPress;
   return <tmp3 displayProfile={tmp} bannerChange={tryItOutBanner} accessibilityValue={null} onPress={null} />;
 };

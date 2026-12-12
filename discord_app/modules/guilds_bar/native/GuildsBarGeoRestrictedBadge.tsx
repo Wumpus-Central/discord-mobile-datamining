@@ -1,14 +1,14 @@
-// === Module 18681: GuildsBarGeoRestrictedBadge ===
+// === Module 18721: GuildsBarGeoRestrictedBadge ===
 
-// Module 18681 (GuildsBarGeoRestrictedBadge)
+// Module 18721 (GuildsBarGeoRestrictedBadge)
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import _modDef17011 from "module_17011" /* 17011 */;
+import _modDef17042 from "module_17042" /* 17042 */;
 import noop from "module_19" /* 19 */;
 
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { badgeImageContainer: null, badgeImage: null };
 let size = { position: "absolute", bottom: -3, right: -3, height: 22, width: 22, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, backgroundColor: nativeDefault.colors.STATUS_WARNING_BACKGROUND, borderWidth: 3, borderRadius: 11, justifyContent: "center", alignItems: "center", overflow: "hidden" };
 obj.badgeImageContainer = size;
@@ -23,7 +23,7 @@ export default noop.memo(function GuildsBarGeoRestrictedBadge(style) {
   const obj = { style: null, pointerEvents: "none", children: null };
   items = [tmp.badgeImageContainer, style.style];
   obj.style = items;
-  const obj2 = { source: _modDef17011, style: tmp.badgeImage };
-  obj.children = jsx(FastImageDefault, { source: _modDef17011, style: tmp.badgeImage });
+  const obj2 = { source: _modDef17042, style: tmp.badgeImage };
+  obj.children = jsx(FastImageDefault, { source: _modDef17042, style: tmp.badgeImage });
   return <View style={null} pointerEvents="none">{null}</View>;
 });

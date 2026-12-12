@@ -1,12 +1,12 @@
-// === Module 12388: ExperimentEmbedPlatformUtils ===
+// === Module 12403: ExperimentEmbedPlatformUtils ===
 
-// Module 12388 (ExperimentEmbedPlatformUtils)
+// Module 12403 (ExperimentEmbedPlatformUtils)
 import asyncRequireImpl from "asyncRequireImpl" /* 2125 */;
 import ExperimentManager from "ExperimentManager" /* 5664 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5865 */;
-import useLegacyExperiments from "useLegacyExperiments" /* 11888 */;
-import useApexExperiments from "useApexExperiments" /* 11889 */;
+import useLegacyExperiments from "useLegacyExperiments" /* 11901 */;
+import useApexExperiments from "useApexExperiments" /* 11902 */;
 import size from "module_2" /* 2 */;
 
 const regExp = new RegExp("^dev://experiment/([-\\w._0-9]+)(?:/([0-9]+))?$", "i");
@@ -49,6 +49,6 @@ export function handleCodedLinkExperimentEmbedTap(experimentFromEmbedURL, experi
       }
     }
   }
-  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12389, dependencyMap.paths), "ExperimentOverrideSheet", { id: experimentFromEmbedURL });
+  ActionSheetActionCreatorsDefault.openLazy(asyncRequireImpl(12404, dependencyMap.paths), "ExperimentOverrideSheet", { id: experimentFromEmbedURL });
   const obj3 = { id: experimentFromEmbedURL };
 }

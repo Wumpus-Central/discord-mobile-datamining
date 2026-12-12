@@ -1,10 +1,10 @@
-// === Module 11207: StickerSendability ===
+// === Module 11220: StickerSendability ===
 
-// Module 11207 (StickerSendability)
+// Module 11220 (StickerSendability)
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import StickersPackStore from "StickersPackStore" /* 6162 */;
 
 require = fn;

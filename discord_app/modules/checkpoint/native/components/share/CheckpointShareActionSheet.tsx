@@ -1,26 +1,26 @@
-// === Module 12634: CheckpointShareActionSheet ===
+// === Module 12649: CheckpointShareActionSheet ===
 
-// Module 12634 (CheckpointShareActionSheet)
+// Module 12649 (CheckpointShareActionSheet)
 import nativeDefault from "native" /* 575 */;
 import _modDef3599 from "module_3599" /* 3599 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import checkpoint_CheckpointMessageComponentUtils from "checkpoint/CheckpointMessageComponentUtils" /* 6195 */;
 import CheckpointCardTypes from "CheckpointCardTypes" /* 6197 */;
-import CheckpointShareCardDefault from "CheckpointShareCard" /* 12635 */;
+import CheckpointShareCardDefault from "CheckpointShareCard" /* 12650 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 get_ActivityIndicator = fn(17);
 ({ ScrollView: hasOwnProperty, View: closure_6 } = get_ActivityIndicator);
-const ACTION_SHEET_MAX_WIDTH = fn(7653).ACTION_SHEET_MAX_WIDTH;
+const ACTION_SHEET_MAX_WIDTH = fn(7654).ACTION_SHEET_MAX_WIDTH;
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let obj = {};
 obj[fn(6197).CheckpointCardTypes.DEFAULT] = _modDef3599.DZQzJn;
 obj[fn(6197).CheckpointCardTypes.CHARACTER_ONLY] = _modDef3599.tUU3fe;
 obj[fn(6197).CheckpointCardTypes.STATS_ONLY] = _modDef3599.e2UHGT;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = { carousel: { marginHorizontal: -nativeDefault.space.PX_16, height: 284 }, carouselContent: { alignItems: "center", gap: 48 }, pageDots: null, pageDot: null, activePageDot: null };
 let obj4 = { marginHorizontal: -nativeDefault.space.PX_16, height: 284 };
 obj3.pageDots = { flexDirection: "row", justifyContent: "center", gap: nativeDefault.space.PX_16 };

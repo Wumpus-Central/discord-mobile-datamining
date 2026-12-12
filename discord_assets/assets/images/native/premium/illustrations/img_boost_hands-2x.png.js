@@ -1,6 +1,6 @@
-// === Module 10158: ? ===
+// === Module 10165: ? ===
 
-// Module 10158
+// Module 10165
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_boost_hands-2x.png.js");

@@ -1,9 +1,9 @@
-// === Module 16397: socketFrameVisibility ===
+// === Module 16425: socketFrameVisibility ===
 
-// Module 16397 (socketFrameVisibility)
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7784 */;
-import RPCErrorDefault from "RPCError" /* 7790 */;
-import FramesStore from "FramesStore" /* 5436 */;
+// Module 16425 (socketFrameVisibility)
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7785 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import FramesStore from "FramesStore" /* 5434 */;
 
 const RPCErrors = fn(1071).RPCErrors;
 const size = fn(2);

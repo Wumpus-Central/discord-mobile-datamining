@@ -1,10 +1,10 @@
-// === Module 15671: LocalAppDetectionStore ===
+// === Module 15693: LocalAppDetectionStore ===
 
-// Module 15671 (LocalAppDetectionStore)
+// Module 15693 (LocalAppDetectionStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15672 */;
-import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 15673 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15694 */;
+import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 15695 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ConsentStore from "ConsentStore" /* 5912 */;
 

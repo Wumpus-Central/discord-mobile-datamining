@@ -1,11 +1,12 @@
-// === Module 13399: PushNotification ===
+// === Module 13415: PushNotification ===
 
-// Module 13399 (PushNotification)
+// Module 13415 (PushNotification)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NativePushNotificationMonitorModule from "NativePushNotificationMonitorModule" /* 10997 */;
-import RNCPushNotificationIOSDefault from "RNCPushNotificationIOS" /* 13400 */;
-import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13401 */;
-import openNotificationSettingsDefault from "openNotificationSettings" /* 13402 */;
+import NativeUserDefaultsModuleDefault from "NativeUserDefaultsModule" /* 9838 */;
+import NativePushNotificationMonitorModule from "NativePushNotificationMonitorModule" /* 11010 */;
+import RNCPushNotificationIOSDefault from "RNCPushNotificationIOS" /* 13416 */;
+import NativeNotificationManagerModuleDefault from "NativeNotificationManagerModule" /* 13417 */;
+import openNotificationSettingsDefault from "openNotificationSettings" /* 13418 */;
 import get_ActivityIndicator from "module_17" /* 17 */;
 import size from "module_2" /* 2 */;
 
@@ -17,7 +18,7 @@ let tmp32 = null;
 if (null != PushNotificationAndroid) {
   tmp32 = new tmp3(NativeModules.PushNotificationAndroid);
 }
-let closure_5 = tmp32;
+let closure_4 = tmp32;
 let result = size.fileFinishedImporting("lib/pushnotification/PushNotification.tsx");
 
 export default {
@@ -97,12 +98,9 @@ export default {
         }
       }
     } else {
-      const NSUserDefaultsBridge = NativeModules.NSUserDefaultsBridge;
-      if (NSUserDefaultsBridge != null) {
-        const setMultiAccountUsersJSONString = NSUserDefaultsBridge.setMultiAccountUsersJSONString;
-        if (setMultiAccountUsersJSONString != null) {
-          const result1 = setMultiAccountUsersJSONString(json);
-        }
+      const obj2 = NativeUserDefaultsModuleDefault;
+      if (obj2 != null) {
+        const result1 = obj2.setMultiAccountUsersJSONString(json);
       }
     }
     obj = PlatformUtils;
@@ -199,7 +197,7 @@ export default {
     _require = handleLocalNotification;
     if (obj.isAndroid()) {
       if ("notification" === localNotification) {
-        closure_5.addListener("notification", (arg0) => {
+        closure_4.addListener("notification", (arg0) => {
           handleLocalNotification = arg0;
           let tmp = null;
           if (null != arg0) {
@@ -252,7 +250,7 @@ export default {
         });
       }
       if ("localNotification" === localNotification) {
-        closure_5.addListener("localNotification", (arg0) => {
+        closure_4.addListener("localNotification", (arg0) => {
           handleLocalNotification = arg0;
           let tmp = null;
           if (null != arg0) {
@@ -312,7 +310,7 @@ export default {
   },
   addRegisterEventListener(handleToken) {
     if (obj.isAndroid()) {
-      closure_5.addListener("register", (token) => {
+      closure_4.addListener("register", (token) => {
         handleToken(token.token);
       });
       const result = PushNotificationAndroid.registerEventListener("register");

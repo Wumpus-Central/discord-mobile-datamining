@@ -1,6 +1,6 @@
-// === Module 10276: StorekitIAPQueue ===
+// === Module 10283: StorekitIAPQueue ===
 
-// Module 10276 (StorekitIAPQueue)
+// Module 10283 (StorekitIAPQueue)
 import utils_PriceUtils from "utils/PriceUtils" /* 6031 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
@@ -139,7 +139,7 @@ prototype["processQueue"] = function processQueue() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

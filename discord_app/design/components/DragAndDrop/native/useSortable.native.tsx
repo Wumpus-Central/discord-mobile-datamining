@@ -1,6 +1,6 @@
-// === Module 15006: useSortable ===
+// === Module 15025: useSortable ===
 
-// Module 15006 (useSortable)
+// Module 15025 (useSortable)
 import util from "util" /* 1113 */;
 import _modDef2265 from "module_2265" /* 2265 */;
 import noop from "module_19" /* 19 */;
@@ -327,7 +327,7 @@ export function useSortable(id, accessibilityLabel) {
       }
       return obj;
     }
-    obj = { accessibilityHint: "t", accessibilityActions: "code", onAccessibilityAction: "Math" };
+    obj = { accessibilityHint: "t", accessibilityActions: "color", onAccessibilityAction: "isArray" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

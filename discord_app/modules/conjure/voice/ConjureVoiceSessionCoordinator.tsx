@@ -1,24 +1,24 @@
-// === Module 16370: ConjureVoiceSessionCoordinator ===
+// === Module 16398: ConjureVoiceSessionCoordinator ===
 
-// Module 16370 (ConjureVoiceSessionCoordinator)
+// Module 16398 (ConjureVoiceSessionCoordinator)
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5444 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
 import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5605 */;
-import RPCErrorDefault from "RPCError" /* 7790 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16371 */;
-import FramesStore from "FramesStore" /* 5436 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16399 */;
+import FramesStore from "FramesStore" /* 5434 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 
 let obj2 = fn;
 const RPCErrors = fn(1071).RPCErrors;
 const constants = fn(5604).SpatialAudioOverrideSource;
-const Constants = fn(5453);
+const Constants = fn(5451);
 ({ Features: closure_11, MediaEngineContextTypes: closure_12 } = Constants);
 let closure_13 = { x: 0, y: 0, z: -1 };
 let closure_14 = { isSpatial: true, distanceAttenuation: { enabled: true }, airAbsorption: { enabled: true } };
@@ -63,7 +63,7 @@ class ConjureVoiceSessionCoordinator {
 }
 const prototype = ConjureVoiceSessionCoordinator.prototype;
 prototype["getCapabilitiesForSocket"] = function getCapabilitiesForSocket(socket) {
-  const result = obj2(16371).validateEmbeddedAppFrameOnAnySurface(socket);
+  const result = obj2(16399).validateEmbeddedAppFrameOnAnySurface(socket);
   return this.getCapabilities();
 };
 prototype["getParticipantsForSession"] = function getParticipantsForSession(socket, session_id) {
@@ -138,15 +138,15 @@ prototype["start"] = function start(id) {
               const tmp15 = new RPCErrorDefault(obj, "This app can only start a voice session in a voice channel in the server it is installed in");
               throw tmp15;
             }
-            tmp41Result2 = tmp41(16372);
+            tmp41Result2 = tmp41(16400);
           }
-          tmp41Result = tmp41(16372);
+          tmp41Result = tmp41(16400);
         } else {
           obj2 = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
           const tmp8 = new RPCErrorDefault(obj2, "Only an app running in your voice channel can start a voice session");
           throw tmp8;
         }
-        obj13 = handleFrameLifecycleChange(16372);
+        obj13 = handleFrameLifecycleChange(16400);
       }
       const sessions = self.sessions;
       value = sessions.get(frameId);
@@ -217,16 +217,16 @@ prototype["enableSpatial"] = function enableSpatial(socket, session_id) {
 prototype["setAcoustics"] = function setAcoustics(socket, session_id, acoustics) {
   const self = this;
   if (this.getSpatialCapabilities().available) {
-    obj2 = obj2(16373);
+    obj2 = obj2(16401);
     const roomError = obj2.getRoomError(acoustics);
     if (null != roomError) {
       const obj3 = { errorCode: RPCErrors.INVALID_PAYLOAD };
       const tmp22 = new RPCErrorDefault(obj3, roomError);
       throw tmp22;
     } else {
-      validateSessionResult.acoustics = tmp11(16373).toSpatialAudioOverrides(acoustics);
+      validateSessionResult.acoustics = tmp11(16401).toSpatialAudioOverrides(acoustics);
       const result = self.syncSpatialAudioOverrides();
-      const tmp11Result = tmp11(16373);
+      const tmp11Result = tmp11(16401);
     }
     tmp11 = obj2;
   } else {
@@ -353,7 +353,7 @@ prototype["update"] = function update(id, id, arg2, arr) {
             if (!set.has(user_id)) {
               set.add(user_id);
               obj2 = { userId: user_id, position: null };
-              obj2.position = obj2(16374).toListenerRelativePosition(closure_0, user_id.position);
+              obj2.position = obj2(16402).toListenerRelativePosition(closure_0, user_id.position);
               return obj2;
             }
           }

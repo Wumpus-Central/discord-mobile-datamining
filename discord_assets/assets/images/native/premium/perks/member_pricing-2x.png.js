@@ -1,6 +1,6 @@
-// === Module 10399: ? ===
+// === Module 10406: ? ===
 
-// Module 10399
+// Module 10406
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/member_pricing-2x.png.js");

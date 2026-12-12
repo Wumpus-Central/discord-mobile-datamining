@@ -1,28 +1,28 @@
-// === Module 13315: SearchUtils ===
+// === Module 13330: SearchUtils ===
 
-// Module 13315 (SearchUtils)
+// Module 13330 (SearchUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import QueryTokenizerDefault from "QueryTokenizer" /* 13313 */;
-import SearchTokens from "SearchTokens" /* 13316 */;
+import QueryTokenizerDefault from "QueryTokenizer" /* 13328 */;
+import SearchTokens from "SearchTokens" /* 13331 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5905 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const SearchTokensDefault = SearchTokens;
 
 require = fn;
-const SearchTabs = fn(9106).SearchTabs;
+const SearchTabs = fn(9111).SearchTabs;
 const Constants = fn(1071);
 ({ SearchTypes: closure_11, SearchTokenTypes } = Constants);
 ({ SearchPopoutModes: map1, IS_SEARCH_ANSWER_TOKEN: closure_14, IS_SEARCH_FILTER_TOKEN: closure_15, SearchModes: closure_16, ME, GuildFeatures: closure_17 } = Constants);
@@ -400,8 +400,8 @@ export function getQueryContentString(searchQueryFromTokens) {
     content = searchQueryFromTokens.content;
   }
 }
-export function getNonTokenQuery(tokenizeQueryResult) {
-  const mapped = tokenizeQueryResult.map((type) => {
+export function getNonTokenQuery(items) {
+  const mapped = items.map((type) => {
     let str = "";
     if (type.type === QueryTokenizerDefault.NON_TOKEN_TYPE) {
       str = type.getFullMatch();

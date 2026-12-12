@@ -1,6 +1,6 @@
-// === Module 15359: MobileNativeUpdateUtils ===
+// === Module 15381: MobileNativeUpdateUtils ===
 
-// Module 15359 (MobileNativeUpdateUtils)
+// Module 15381 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -20,7 +20,7 @@ let closure_5 = async function _checkForNewerBuild() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

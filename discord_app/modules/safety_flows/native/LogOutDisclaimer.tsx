@@ -1,12 +1,12 @@
-// === Module 21021: LogOutDisclaimer ===
+// === Module 21067: LogOutDisclaimer ===
 
-// Module 21021 (LogOutDisclaimer)
+// Module 21067 (LogOutDisclaimer)
 import jsxProd from "jsxProd" /* 21 */;
 import util from "util" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 15528 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 15550 */;
 import size from "module_2" /* 2 */;
 
 const jsx = jsxProd.jsx;

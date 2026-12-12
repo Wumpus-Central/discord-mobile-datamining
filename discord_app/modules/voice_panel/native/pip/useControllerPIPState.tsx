@@ -1,25 +1,25 @@
-// === Module 20063: useControllerPIPState ===
+// === Module 20110: useControllerPIPState ===
 
-// Module 20063 (useControllerPIPState)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5163 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12281 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18831 */;
-import useSelfHasVideoDefault from "useSelfHasVideo" /* 20065 */;
-import calculatePIPStateDefault from "calculatePIPState" /* 20066 */;
+// Module 20110 (useControllerPIPState)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12297 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18871 */;
+import useSelfHasVideoDefault from "useSelfHasVideo" /* 20112 */;
+import calculatePIPStateDefault from "calculatePIPState" /* 20113 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import FramesStore from "FramesStore" /* 5436 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PIPSpeakerStore from "PIPSpeakerStore" /* 15701 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import FramesStore from "FramesStore" /* 5434 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PIPSpeakerStore from "PIPSpeakerStore" /* 15728 */;
 
 const require = globalThis.__r;
 
-const useExternalPipSelectedTileDefault = tmp6(20067);
+const useExternalPipSelectedTileDefault = tmp6(20114);
 require = fn;
-const VoicePanelModes = fn(11671).VoicePanelModes;
-const ActivityPanelModes = fn(5439).ActivityPanelModes;
-const asLaunched = fn(5437).asLaunched;
+const VoicePanelModes = fn(11684).VoicePanelModes;
+const ActivityPanelModes = fn(5437).ActivityPanelModes;
+const asLaunched = fn(5435).asLaunched;
 let closure_12 = { code: "(function useControllerPIPStateTsx1(){let[scale,pipAvoidanceSpecs,windowDimensions,safeArea]=this.__closure;return{scale:scale.get(),pipAvoidanceSpecs:pipAvoidanceSpecs.get(),windowDimensions:windowDimensions.get(),safeArea:safeArea.get()};})" };
 let closure_13 = { code: "(function useControllerPIPStateTsx2(current){let[clampPIPScale,pipState,scale]=this.__closure;const newScale=clampPIPScale({scale:current.scale,width:pipState.width,containerHeight:pipState.containerHeight,showSecondaryPIP:pipState.showSecondaryPIP,windowDimensions:current.windowDimensions,safeArea:current.safeArea,pipAvoidanceSpecs:current.pipAvoidanceSpecs});if(current.scale!==newScale){scale.set(newScale);}})" };
 const size = fn(2);
@@ -37,7 +37,7 @@ export function useControllerPIPState(channelId) {
   ({ windowDimensions, pipAvoidanceSpecs, safeArea } = channelId);
   let obj = require("module_1659");
   const sharedValue = obj.useSharedValue(require("VoicePanelPIPScaleCache").getVoicePanelPIPScaleCached());
-  const ref = noop.useRef({ id: "fill", mode: "AnalyticEvents", width: false, height: null, containerHeight: "body-xs/medium", showSecondaryPIP: "text-default", scale: sharedValue });
+  const ref = noop.useRef({ id: "find", mode: "AnalyticEvents", width: false, height: null, containerHeight: "body-xs/medium", showSecondaryPIP: "text-default", scale: sharedValue });
   const obj2 = require("VoicePanelPIPScaleCache");
   items = [PIPSpeakerStore];
   closure_129_0 = channelId;

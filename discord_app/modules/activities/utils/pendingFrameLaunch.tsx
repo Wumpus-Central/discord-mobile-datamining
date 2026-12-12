@@ -1,6 +1,6 @@
-// === Module 14253: pendingFrameLaunch ===
+// === Module 14270: pendingFrameLaunch ===
 
-// Module 14253 (pendingFrameLaunch)
+// Module 14270 (pendingFrameLaunch)
 import size from "module_2" /* 2 */;
 
 let closure_0 = {};

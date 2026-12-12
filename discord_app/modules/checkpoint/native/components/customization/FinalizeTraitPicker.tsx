@@ -1,6 +1,6 @@
-// === Module 12924: FinalizeTraitPicker ===
+// === Module 12939: FinalizeTraitPicker ===
 
-// Module 12924 (FinalizeTraitPicker)
+// Module 12939 (FinalizeTraitPicker)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3599 from "module_3599" /* 3599 */;
@@ -8,12 +8,12 @@ import Text_Text from "Text/Text" /* 5762 */;
 import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6218 */;
 import CheckpointTrait from "CheckpointTrait" /* 6219 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
-import TraitOptionItem from "TraitOptionItem" /* 12926 */;
-import TraitPicker from "TraitPicker" /* 12927 */;
-import useTraitPicker from "useTraitPicker" /* 12930 */;
-import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 12934 */;
-import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 12935 */;
-import FinalizeTraitTabs from "FinalizeTraitTabs" /* 12936 */;
+import TraitOptionItem from "TraitOptionItem" /* 12941 */;
+import TraitPicker from "TraitPicker" /* 12942 */;
+import useTraitPicker from "useTraitPicker" /* 12945 */;
+import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 12949 */;
+import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 12950 */;
+import FinalizeTraitTabs from "FinalizeTraitTabs" /* 12951 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -83,9 +83,9 @@ function OptionListSpacer(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
-let obj2 = { message: { paddingHorizontal: fn(12925).CONTENT_INSET }, description: null };
-let obj3 = { paddingHorizontal: fn(12925).CONTENT_INSET };
+const createStyles = fn(5244);
+let obj2 = { message: { paddingHorizontal: fn(12940).CONTENT_INSET }, description: null };
+let obj3 = { paddingHorizontal: fn(12940).CONTENT_INSET };
 obj2.description = { marginTop: nativeDefault.space.PX_4 };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

@@ -1,15 +1,15 @@
-// === Module 20966: QuestFetchManager ===
+// === Module 21012: QuestFetchManager ===
 
-// Module 20966 (QuestFetchManager)
+// Module 21012 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import QuestsEligibility from "QuestsEligibility" /* 9721 */;
-import QuestActionCreators from "QuestActionCreators" /* 9732 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9860 */;
+import QuestsEligibility from "QuestsEligibility" /* 9727 */;
+import QuestActionCreators from "QuestActionCreators" /* 9738 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9867 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import QuestStore from "QuestStore" /* 9696 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import QuestStore from "QuestStore" /* 9702 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 require = fn;
 const DAY = DurationsDefault.Millis.DAY;
@@ -52,7 +52,7 @@ class QuestFetchManager extends tmp2 {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -70,7 +70,7 @@ class QuestFetchManager extends tmp2 {
                 lastFetchAttemptedAt._fetch("post_connect_recurring");
               }
               c0 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp7) {
             c0 = tmp;

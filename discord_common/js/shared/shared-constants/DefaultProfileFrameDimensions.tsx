@@ -1,6 +1,6 @@
-// === Module 8857: DefaultProfileFrameDimensions ===
+// === Module 8862: DefaultProfileFrameDimensions ===
 
-// Module 8857 (DefaultProfileFrameDimensions)
+// Module 8862 (DefaultProfileFrameDimensions)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/DefaultProfileFrameDimensions.tsx");

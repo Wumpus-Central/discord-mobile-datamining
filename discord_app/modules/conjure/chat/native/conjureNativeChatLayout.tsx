@@ -1,8 +1,8 @@
-// === Module 19269: conjureNativeChatLayout ===
+// === Module 19316: conjureNativeChatLayout ===
 
-// Module 19269 (conjureNativeChatLayout)
+// Module 19316 (conjureNativeChatLayout)
 import nativeDefault from "native" /* 575 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19262 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19309 */;
 import size from "module_2" /* 2 */;
 
 const diff = ConjureNativeStatusLine.MESSAGE_CONTENT_INSET - ConjureNativeStatusLine.MESSAGE_EDGE_INSET;

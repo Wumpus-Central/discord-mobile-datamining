@@ -1,23 +1,23 @@
-// === Module 18650: HomeDrawerGuildRow ===
+// === Module 18690: HomeDrawerGuildRow ===
 
-// Module 18650 (HomeDrawerGuildRow)
+// Module 18690 (HomeDrawerGuildRow)
 import Text_Text from "Text/Text" /* 5762 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10892 */;
-import BellZIcon from "BellZIcon" /* 11609 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 18655 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 18656 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 18657 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 18659 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 18660 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10905 */;
+import BellZIcon from "BellZIcon" /* 11624 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 18695 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 18696 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 18697 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 18699 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 18700 */;
 import noop from "module_19" /* 19 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 
@@ -144,7 +144,7 @@ function GuildRowWrapper(guild) {
     const tmp = unreadChannel.getMutableGuildStates()[guild.id];
     guild = tmp;
     if (null == tmp) {
-      return { mentionChannel: "fileBytes", mentionChannelName: "AnalyticEvents", mentionChannelCount: null };
+      return { mentionChannel: "fileFinishedImporting", mentionChannelName: "AnalyticEvents", mentionChannelCount: null };
     } else {
       const keys = disableSubtitle(onActiveHookChange[25]).keys(tmp.mentionCounts);
       const found = keys.filter((item) => {
@@ -294,14 +294,14 @@ function GuildRowWrapper(guild) {
   return typingChannelName(guild(onActiveHookChange[34]).HomeDrawerSharedItem, obj12);
 }
 const View = fn(17).View;
-const isThread = fn(5095).isThread;
+const isThread = fn(5097).isThread;
 const Constants = fn(1071);
 ({ EMPTY_STRING_SNOWFLAKE_ID: closure_15, NOOP: closure_16 } = Constants);
 const UnreadSetting = fn(6101).UnreadSetting;
 const jsxProd = fn(21);
 ({ jsx: closure_18, jsxs: closure_19 } = jsxProd);
 const HomeDrawerActiveHook = { STREAMING: "streaming", VOICE: "voice", MENTION: "mention", TYPING: "typing", UNREAD: "unread", NONE: "none" };
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_21 = createStyles.createStyles({ guildName: { flexDirection: "row", alignItems: "center", gap: 4 }, guildNameText: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerGuildRow.tsx");
@@ -311,7 +311,7 @@ export default function HomeDrawerGuildRow(guildId) {
   ({ disableSubtitle, onActiveHookChange } = guildId);
   items = [GuildStore];
   const stateFromStores = guildId(504).useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(15975).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16003).MobileHomeDrawerExperiment;
   let tmp3 = null;
   if (null != stateFromStores) {
     tmp3 = null;

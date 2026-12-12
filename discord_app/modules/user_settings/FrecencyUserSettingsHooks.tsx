@@ -1,7 +1,7 @@
-// === Module 11189: FrecencyUserSettingsHooks ===
+// === Module 11202: FrecencyUserSettingsHooks ===
 
-// Module 11189 (FrecencyUserSettingsHooks)
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5071 */;
+// Module 11202 (FrecencyUserSettingsHooks)
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 

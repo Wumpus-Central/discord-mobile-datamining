@@ -43,7 +43,7 @@ let closure_13 = async function _createCardToken(arg0, arg1) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -216,26 +216,85 @@ function submitElementsForPaymentElement() {
   }
   return applyArgumentsResult;
 }
-let closure_19 = async function _submitElementsForPaymentElement() {
-  closure_2 = tmp2;
-  closure_130_0 = closure_0;
-  let tmp25 = closure_1;
-  if (closure_1 === undefined) {
-    tmp25 = null;
+let closure_19 = async function _submitElementsForPaymentElement(arg0) {
+  if (c5 === 2) {
+    c5 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c5 = 2;
+      if (0 === c4) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_3 = tmp5;
+          closure_2 = tmp2;
+          closure_130_1 = undefined;
+          closure_130_0 = closure_0;
+          let tmp25 = closure_1;
+          if (closure_1 === undefined) {
+            tmp25 = null;
+          }
+          closure_130_1 = tmp25;
+          closure_130_2 = undefined;
+          c4 = 1;
+          c5 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c5 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else if (null == closure_130_0) {
+          throw closure_131_12("Stripe Elements not loaded", true, closure_130_1);
+        } else {
+          c4 = 2;
+          c5 = 1;
+          const obj5 = { value: closure_130_0.submit(), done: false };
+          return obj5;
+        }
+      } else if (arg0 === 1) {
+        c5 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 3;
+        const obj6 = { value, done: true };
+        return obj6;
+      } else {
+        closure_130_2 = value;
+        closure_131_11.info("Stripe Elements submit response: ", closure_130_2);
+        if (null != closure_130_2.error) {
+          closure_131_11.error("Stripe Elements submit error: ", closure_130_2.error);
+          throw closure_131_12(closure_130_2.error, true, closure_130_1);
+        } else {
+          c5 = 3;
+          const obj = { value: closure_130_2, done: true };
+          return obj;
+        }
+      }
+    } catch (tmp26) {
+      c5 = tmp;
+      throw tmp26;
+    }
   }
-  closure_130_1 = tmp25;
-  await "format";
-  if (null == closure_130_0) {
-    throw closure_131_12("Stripe Elements not loaded", true, closure_130_1);
-  }
-  await closure_130_0.submit();
-  closure_130_2 = value;
-  closure_131_11.info("Stripe Elements submit response: ", closure_130_2);
-  if (null != closure_130_2.error) {
-    closure_131_11.error("Stripe Elements submit error: ", closure_130_2.error);
-    throw closure_131_12(closure_130_2.error, true, closure_130_1);
-  }
-  return closure_130_2;
 };
 function createStripePaymentMethodWithElements() {
   const self = this;
@@ -247,30 +306,94 @@ function createStripePaymentMethodWithElements() {
   }
   return applyArgumentsResult;
 }
-let closure_22 = async function _createStripePaymentMethodWithElements() {
-  closure_3 = tmp2;
-  closure_131_0 = closure_0;
-  closure_131_1 = closure_1;
-  let tmp32 = closure_2;
-  if (closure_2 === undefined) {
-    tmp32 = null;
+let closure_22 = async function _createStripePaymentMethodWithElements(arg0) {
+  if (c6 === 2) {
+    c6 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c6 = 2;
+      if (0 === c5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_4 = tmp5;
+          closure_3 = tmp2;
+          closure_131_2 = undefined;
+          closure_131_0 = closure_0;
+          closure_131_1 = closure_1;
+          let tmp32 = closure_2;
+          if (closure_2 === undefined) {
+            tmp32 = null;
+          }
+          closure_131_2 = tmp32;
+          closure_131_3 = undefined;
+          let paymentMethod;
+          let error;
+          c5 = 1;
+          c6 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          const obj5 = { elements: closure_131_1 };
+          c5 = 2;
+          c6 = 1;
+          const obj6 = { value: closure_131_0.createPaymentMethod(obj5), done: false };
+          return obj6;
+        }
+      } else if (arg0 === 1) {
+        c6 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c6 = 3;
+        const obj7 = { value, done: true };
+        return obj7;
+      } else {
+        closure_131_3 = value;
+        paymentMethod = closure_131_3.paymentMethod;
+        error = closure_131_3.error;
+        if (null != error) {
+          closure_132_11.error("Stripe createPaymentMethod error: ", error);
+          throw closure_132_12(error, true, closure_131_2);
+        } else if (null == paymentMethod) {
+          const obj8 = { paymentMethod, error };
+          closure_132_11.warn("Stripe createPaymentMethod failed to return payment method: ", obj8);
+          throw closure_132_12("paymentMethod not available with successful stripe call", true, closure_131_2);
+        } else {
+          closure_132_20.hasCreatedPaymentMethod = true;
+          const obj = { paymentMethod, error };
+          c6 = 3;
+          const obj9 = { value: obj, done: true };
+          return obj9;
+        }
+      }
+    } catch (tmp33) {
+      c6 = tmp;
+      throw tmp33;
+    }
   }
-  closure_131_2 = tmp32;
-  await "format";
-  await closure_131_0.createPaymentMethod({ elements: closure_131_1 });
-  closure_131_3 = value;
-  const paymentMethod = closure_131_3.paymentMethod;
-  const error = closure_131_3.error;
-  if (null != error) {
-    closure_132_11.error("Stripe createPaymentMethod error: ", error);
-    throw closure_132_12(error, true, closure_131_2);
-  }
-  if (null == paymentMethod) {
-    closure_132_11.warn("Stripe createPaymentMethod failed to return payment method: ", { paymentMethod, error });
-    throw closure_132_12("paymentMethod not available with successful stripe call", true, closure_131_2);
-  }
-  closure_132_20.hasCreatedPaymentMethod = true;
-  return { paymentMethod, error };
 };
 let closure_23 = async function _submitElementsAndCreateStripePaymentMethod() {
   closure_2 = tmp2;
@@ -287,13 +410,76 @@ let closure_23 = async function _submitElementsAndCreateStripePaymentMethod() {
   closure_130_2 = value;
   return { paymentMethod: closure_130_2.paymentMethod, error: closure_130_2.error };
 };
-let closure_24 = async function _createExpressCheckoutPaymentMethod() {
-  closure_1 = tmp2;
-  ({ stripePaymentMethodId: closure_129_0, billingAddress: closure_129_1, analyticsLocation: closure_129_2 } = closure_0);
-  await "format";
-  await closure_130_0(closure_130_3[5]).validatePaymentSourceBillingAddress(closure_129_1);
-  closure_129_3 = value;
-  return closure_130_0(closure_130_3[5]).createPaymentSource(closure_130_6.STRIPE, closure_129_0, closure_129_1, { billingAddressToken: closure_129_3, analyticsLocation: closure_129_2 });
+let closure_24 = async function _createExpressCheckoutPaymentMethod(arg0) {
+  if (c4 === 2) {
+    c4 = 3;
+    throw new TypeError("Generator functions may not be called on executing generators");
+  } else if (tmp4 === 3) {
+    if (arg0 === 1) {
+      throw value;
+    } else if (arg0 === 2) {
+      const obj2 = { value, done: true };
+      return obj2;
+    } else {
+      return { value: "JSON", done: "JSON" };
+    }
+  } else {
+    try {
+      c4 = 2;
+      if (0 === c3) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          closure_2 = tmp5;
+          closure_1 = tmp2;
+          closure_129_0 = undefined;
+          closure_129_1 = undefined;
+          closure_129_2 = undefined;
+          ({ stripePaymentMethodId: closure_129_0, billingAddress: closure_129_1, analyticsLocation: closure_129_2 } = closure_0);
+          closure_129_3 = undefined;
+          c3 = 1;
+          c4 = 1;
+          return { value: "formatToPlainString", done: true };
+        }
+      } else if (1 === tmp5) {
+        if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj4 = { value, done: true };
+          return obj4;
+        } else {
+          c3 = 2;
+          c4 = 1;
+          const obj6 = { value: closure_130_0(closure_130_3[5]).validatePaymentSourceBillingAddress(closure_129_1), done: false };
+          return obj6;
+        }
+      } else if (arg0 === 1) {
+        c4 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c4 = 3;
+        const obj7 = { value, done: true };
+        return obj7;
+      } else {
+        closure_129_3 = value;
+        const obj = closure_130_0(closure_130_3[5]);
+        const obj8 = { billingAddressToken: closure_129_3, analyticsLocation: closure_129_2 };
+        c4 = 3;
+        const obj9 = { value: obj.createPaymentSource(closure_130_6.STRIPE, closure_129_0, closure_129_1, obj8), done: true };
+        return obj9;
+      }
+    } catch (tmp23) {
+      c4 = tmp;
+      throw tmp23;
+    }
+  }
 };
 let closure_26 = async function _confirmPaymentElementSource() {
   dependencyMap = [...arguments];
@@ -311,7 +497,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -400,7 +586,7 @@ let closure_26 = async function _confirmPaymentElementSource() {
               let billing_details;
               c10 = 3;
               c11 = 1;
-              return { value: "format", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           break;
           case 1:
@@ -657,7 +843,7 @@ let closure_27 = async function _confirmCardPaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -687,7 +873,7 @@ let closure_27 = async function _confirmCardPaymentSource(arg0) {
           closure_129_10 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp6) {
         if (arg0 === 1) {
@@ -846,7 +1032,7 @@ let closure_30 = async function _createAdyenVaultablePaymentSource(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -879,7 +1065,7 @@ let closure_30 = async function _createAdyenVaultablePaymentSource(arg0) {
           let adyen_redirect_url;
           c12 = 1;
           c13 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === tmp7) {
         if (arg0 === 1) {
@@ -1018,7 +1204,7 @@ let closure_32 = async function _createStripePaymentSourceToken(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

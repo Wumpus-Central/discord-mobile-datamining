@@ -1,13 +1,13 @@
-// === Module 15348: MultiAccountSwitchStore ===
+// === Module 15370: MultiAccountSwitchStore ===
 
-// Module 15348 (MultiAccountSwitchStore)
+// Module 15370 (MultiAccountSwitchStore)
 import LoggerDefault from "Logger" /* 3 */;
 import fast_connect from "fast_connect" /* 15 */;
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MultiAccountStore from "MultiAccountStore" /* 13406 */;
+import MultiAccountStore from "MultiAccountStore" /* 13422 */;
 
 require = fn;
 const AnalyticEvents = fn(1071).AnalyticEvents;

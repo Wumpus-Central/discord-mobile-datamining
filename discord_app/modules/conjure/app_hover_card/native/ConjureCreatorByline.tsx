@@ -1,17 +1,17 @@
-// === Module 15877: ConjureCreatorByline ===
+// === Module 15904: ConjureCreatorByline ===
 
-// Module 15877 (ConjureCreatorByline)
+// Module 15904 (ConjureCreatorByline)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import conjureCreatorByline from "conjureCreatorByline" /* 15878 */;
+import conjureCreatorByline from "conjureCreatorByline" /* 15905 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsxProd = fn(21);
 ({ jsx: c3, jsxs: closure_4 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_5 = createStyles.createStyles({ text: { flexShrink: 1 } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/ConjureCreatorByline.tsx");

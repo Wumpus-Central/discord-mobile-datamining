@@ -1,9 +1,9 @@
-// === Module 18018: DesignSystemAIShimmerSetting ===
+// === Module 18056: DesignSystemAIShimmerSetting ===
 
-// Module 18018 (DesignSystemAIShimmerSetting)
+// Module 18056 (DesignSystemAIShimmerSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

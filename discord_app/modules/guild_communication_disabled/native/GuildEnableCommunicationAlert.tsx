@@ -1,8 +1,8 @@
-// === Module 12515: GuildEnableCommunicationAlert ===
+// === Module 12530: GuildEnableCommunicationAlert ===
 
-// Module 12515 (GuildEnableCommunicationAlert)
+// Module 12530 (GuildEnableCommunicationAlert)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CountDownDefault from "CountDown" /* 10701 */;
+import CountDownDefault from "CountDown" /* 10709 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
@@ -10,13 +10,13 @@ import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
 const View = fn(17).View;
-const GuildDisableCommunicationConstants = fn(5156);
+const GuildDisableCommunicationConstants = fn(5158);
 ({ CLEAR_COMMUNICATION_DISABLED_MODAL_NAME: metroImportDefault, GUILD_COMMUNICATION_DISABLED_RESOURCE_LINK: closure_8 } = GuildDisableCommunicationConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_9, Fonts } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_12 = createStyles.createStyles({ wrapper: { padding: 16 }, body: { paddingTop: 16 }, description: { lineHeight: 18 }, cta: { paddingTop: 8 }, countdown: { fontFamily: Fonts.PRIMARY_SEMIBOLD } });
 const size = fn(2);
 const result = size.fileFinishedImporting("modules/guild_communication_disabled/native/GuildEnableCommunicationAlert.tsx");
@@ -36,7 +36,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -52,7 +52,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           } else {
             v1 = 1;
             dependencyMap = 1;
-            const obj5 = { value: v1(12514).setCommunicationDisabledDuration(guildId, userId), done: false };
+            const obj5 = { value: v1(12529).setCommunicationDisabledDuration(guildId, userId), done: false };
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -68,7 +68,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           obj7.text = intl.string(tmp4(1113).t["/Mmbfv"]);
           v1(5953).open("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj7);
           dependencyMap = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         dependencyMap = tmp;
@@ -78,7 +78,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   };
   const tmp2 = closure_12();
   dependencyMap = tmp2;
-  closure_3 = _slicedToArray(userId(8482)(userId, guildId), 1)[0];
+  closure_3 = _slicedToArray(userId(8487)(userId, guildId), 1)[0];
   userId(5771)(() => {
     AnalyticsUtilsDefault.track(constants.OPEN_MODAL, { type, guild_id: guildId, other_user_id: userId });
   });

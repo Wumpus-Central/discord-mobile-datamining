@@ -1,25 +1,25 @@
-// === Module 21036: AppStoreParentalRevocationScreen ===
+// === Module 21082: AppStoreParentalRevocationScreen ===
 
-// Module 21036 (AppStoreParentalRevocationScreen)
+// Module 21082 (AppStoreParentalRevocationScreen)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinkingDefault from "Linking" /* 5950 */;
-import ModalScreen from "ModalScreen" /* 8042 */;
-import ModalContent from "ModalContent" /* 8044 */;
-import ModalFooter from "ModalFooter" /* 12349 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12487 */;
-import ModalActionButton from "ModalActionButton" /* 13871 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21021 */;
+import ModalScreen from "ModalScreen" /* 8047 */;
+import ModalContent from "ModalContent" /* 8049 */;
+import ModalFooter from "ModalFooter" /* 12364 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12502 */;
+import ModalActionButton from "ModalActionButton" /* 13887 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21067 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { content: { flexGrow: 1, width: "100%" }, upperHalf: { flex: 1, justifyContent: "flex-end", alignItems: "center" }, lowerHalf: { flex: 1 }, text: { textAlign: "center" }, body: { paddingHorizontal: nativeDefault.space.PX_16 } };
 let closure_7 = createStyles.createStyles(obj2);
 const size = fn(2);

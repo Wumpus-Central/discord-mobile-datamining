@@ -1,18 +1,18 @@
-// === Module 19133: ConjureModelSettingsSheet ===
+// === Module 19180: ConjureModelSettingsSheet ===
 
-// Module 19133 (ConjureModelSettingsSheet)
+// Module 19180 (ConjureModelSettingsSheet)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
-import ActionSheet from "ActionSheet" /* 7708 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7885 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 19134 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 19135 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
+import ActionSheet from "ActionSheet" /* 7709 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7890 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 19181 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 19182 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7868 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7873 */;
 
 require = fn;
 class ConjureModelSettingsContent {

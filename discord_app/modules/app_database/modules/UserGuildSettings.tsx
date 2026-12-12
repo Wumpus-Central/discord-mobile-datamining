@@ -1,9 +1,9 @@
-// === Module 9769: UserGuildSettings ===
+// === Module 9775: UserGuildSettings ===
 
-// Module 9769 (UserGuildSettings)
+// Module 9775 (UserGuildSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import applyDefault from "apply" /* 12 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 
 const UserGuildSettingsStore = fn(6100);

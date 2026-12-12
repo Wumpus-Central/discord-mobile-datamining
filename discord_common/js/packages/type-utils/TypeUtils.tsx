@@ -1,6 +1,6 @@
-// === Module 5103: TypeUtils ===
+// === Module 5105: TypeUtils ===
 
-// Module 5103 (TypeUtils)
+// Module 5105 (TypeUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/type-utils/TypeUtils.tsx");

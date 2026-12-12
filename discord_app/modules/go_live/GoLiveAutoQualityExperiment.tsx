@@ -1,14 +1,14 @@
-// === Module 12302: GoLiveAutoQualityExperiment ===
+// === Module 12317: GoLiveAutoQualityExperiment ===
 
-// Module 12302 (GoLiveAutoQualityExperiment)
+// Module 12317 (GoLiveAutoQualityExperiment)
 import Storage3 from "Storage" /* 510 */;
-import StreamActionCreators from "StreamActionCreators" /* 12007 */;
+import StreamActionCreators from "StreamActionCreators" /* 12023 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import ApexExperiment from "apex/ApexExperiment" /* 1454 */;
 
 require = fn;
-const ApplicationStreamPresets = fn(5548).ApplicationStreamPresets;
+const ApplicationStreamPresets = fn(5546).ApplicationStreamPresets;
 let obj = { allowAutoQuality: false, defaultAutoQuality: false, migrateAutoQuality: false };
 const GoLiveAutoQualityMigrationVersion = "GoLiveAutoQualityMigrationVersion";
 const obj2 = { name: "2025-10-go-live-auto-quality", kind: "user", defaultConfig: obj, variations: null };

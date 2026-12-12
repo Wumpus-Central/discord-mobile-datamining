@@ -1,13 +1,13 @@
-// === Module 7874: conjureChatConnection ===
+// === Module 7879: conjureChatConnection ===
 
-// Module 7874 (conjureChatConnection)
+// Module 7879 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7810 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7875 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7811 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7880 */;
 import size from "module_2" /* 2 */;
 
 function appendFailureStep(turnId, projectId) {
@@ -75,6 +75,9 @@ let obj = {
   },
   turn_notification(body, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_TURN_NOTIFICATION", projectId: projectId.projectId, body: body.summary, nonce: body.nonce });
+  },
+  turn_released(turnId, projectId) {
+    DispatcherDefault.dispatch({ type: "CONJURE_CHAT_TURN_RELEASED", projectId: projectId.projectId, turnId: turnId.turn_id });
   },
   provisional_todo(turnId, projectId) {
     DispatcherDefault.dispatch({ type: "CONJURE_CHAT_PROVISIONAL_TODO", projectId: projectId.projectId, turnId: turnId.turn_id, text: turnId.text });

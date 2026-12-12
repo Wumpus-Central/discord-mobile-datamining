@@ -1,9 +1,9 @@
-// === Module 18259: isJankScreenReportingEnabled ===
+// === Module 18297: isJankScreenReportingEnabled ===
 
-// Module 18259 (isJankScreenReportingEnabled)
+// Module 18297 (isJankScreenReportingEnabled)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5117 */;
-import DeviceUtils from "DeviceUtils" /* 5199 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5119 */;
+import DeviceUtils from "DeviceUtils" /* 5201 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/jank_stats/native/isJankScreenReportingEnabled.tsx");

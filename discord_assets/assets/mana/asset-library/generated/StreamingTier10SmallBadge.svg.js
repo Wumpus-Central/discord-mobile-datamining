@@ -1,6 +1,6 @@
-// === Module 15851: ? ===
+// === Module 15878: ? ===
 
-// Module 15851
+// Module 15878
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StreamingTier10SmallBadge.svg.js");

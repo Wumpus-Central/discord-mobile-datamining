@@ -1,15 +1,15 @@
-// === Module 19376: ConjurePlanExperiences ===
+// === Module 19419: ConjurePlanExperiences ===
 
-// Module 19376 (ConjurePlanExperiences)
+// Module 19419 (ConjurePlanExperiences)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import Text_Text from "Text/Text" /* 5762 */;
-import AppsIcon2 from "AppsIcon" /* 6830 */;
-import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19360 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 19368 */;
-import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19377 */;
-import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19383 */;
+import AppsIcon2 from "AppsIcon" /* 6831 */;
+import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19403 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19411 */;
+import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19420 */;
+import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19426 */;
 import noop from "module_19" /* 19 */;
 
 const require = globalThis.__r;
@@ -227,8 +227,8 @@ function ComponentSection(arg0) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-let obj = { frame: fn(7919).GameControllerIcon, overlay_widget: fn(13894).WindowTopIcon, user_widget: fn(10678).UserCircleIcon, bot: fn(12125).RobotIcon, commands: fn(12125).RobotIcon, automod: fn(10873).ShieldIcon };
-const createStyles = fn(5242);
+let obj = { frame: fn(7924).GameControllerIcon, overlay_widget: fn(13911).WindowTopIcon, user_widget: fn(10686).UserCircleIcon, bot: fn(12141).RobotIcon, commands: fn(12141).RobotIcon, automod: fn(10886).ShieldIcon };
+const createStyles = fn(5244);
 let obj3 = { intro: { gap: nativeDefault.space.PX_8 }, divider: null, component: null, componentHeader: null, iconBox: null, preview: null, listItem: null, bullet: null, listText: null, infoBlocks: null, infoBlock: null, channelsBlock: null, infoRows: null, infoRow: null, infoText: null, chips: null, chip: null };
 let obj4 = { gap: nativeDefault.space.PX_8 };
 obj3.divider = { marginVertical: nativeDefault.space.PX_24, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };

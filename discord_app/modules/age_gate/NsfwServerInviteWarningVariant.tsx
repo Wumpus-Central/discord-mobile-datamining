@@ -1,6 +1,6 @@
-// === Module 12005: NsfwServerInviteWarningVariant ===
+// === Module 12021: NsfwServerInviteWarningVariant ===
 
-// Module 12005 (NsfwServerInviteWarningVariant)
+// Module 12021 (NsfwServerInviteWarningVariant)
 import Constants from "Constants" /* 1071 */;
 import util from "util" /* 1113 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;

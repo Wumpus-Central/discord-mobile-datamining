@@ -150,7 +150,7 @@ let obj3 = { 700: null };
 obj3[700] = Fonts.GINTO_DISCORD_NORD_BOLD;
 ({ CODE_NORMAL: obj4[400], CODE_BOLD: obj4[700] } = Fonts);
 ({ GINTO_DISCORD_NORD_BOLD_ITALIC: obj5[700], GINTO_DISCORD_NORD_BLACK_ITALIC: obj5[900] } = Fonts);
-const dependencyMap = { nitro: obj3, primary: { 400: null, 500: null, 600: null, 700: null, 800: null }, code: { 400: null, 700: null } };
+let closure_13 = { nitro: obj3, primary: { 400: null, 500: null, 600: null, 700: null, 800: null }, code: { 400: null, 700: null } };
 let closure_14 = { nitro: { 700: null, 900: null } };
 const TextVariantsFlat = fn(5763).TextVariantsFlat;
 const mapped = TextVariantsFlat.map((fontSize) => {
@@ -169,28 +169,28 @@ const mapped = TextVariantsFlat.map((fontSize) => {
     if (closure_14[fontStack] != null) {
       tmp6 = tmp4[str1];
     }
-    if (null != tmp6) {
-      const obj2 = { fontFamily: tmp6, fontStyle: "normal" };
-    } else {
-      const obj3 = { fontFamily: dependencyMap[fontStack][str1], fontStyle: "italic" };
+    if (tmp6 == null) {
+      tmp6 = tmp2;
     }
+    const obj2 = { fontFamily: tmp6, fontStyle: "italic" };
+    let obj3 = obj2;
   } else {
-    const obj4 = { fontFamily: dependencyMap[fontStack][str1] };
-    const merged = Object.assign(obj4);
-    obj.includeFontPadding = false;
-    let result;
-    if (null != letterSpacing) {
-      result = letterSpacing / 10;
-    }
-    obj.letterSpacing = result;
-    items[1] = obj;
-    return items;
+    obj3 = { fontFamily: tmp2 };
   }
+  const merged = Object.assign(obj3);
+  obj.includeFontPadding = false;
+  let result;
+  if (null != letterSpacing) {
+    result = letterSpacing / 10;
+  }
+  obj.letterSpacing = result;
+  items[1] = obj;
+  return items;
 });
 const fromEntriesResult = Object.fromEntries(mapped.filter(Boolean));
 const useManaTextMigrationHighlight = fn(5764);
 let result = useManaTextMigrationHighlight.withManaTextMigrationHighlight(fromEntriesResult);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_16 = createStyles.createStyles((arg0, arg1) => {
   let tmp;
   if ("none" !== arg0) {

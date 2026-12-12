@@ -1,9 +1,9 @@
-// === Module 18797: VoicePanelMaxCapacityAlert ===
+// === Module 18837: VoicePanelMaxCapacityAlert ===
 
-// Module 18797 (VoicePanelMaxCapacityAlert)
-import VoicePanelLockedIconDefault from "VoicePanelLockedIcon" /* 18795 */;
+// Module 18837 (VoicePanelMaxCapacityAlert)
+import VoicePanelLockedIconDefault from "VoicePanelLockedIcon" /* 18835 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 
 const require = fn;
 const jsx = fn(21).jsx;

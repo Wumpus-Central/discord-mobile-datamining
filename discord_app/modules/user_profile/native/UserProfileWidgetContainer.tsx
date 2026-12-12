@@ -1,16 +1,16 @@
-// === Module 15025: UserProfileWidgetContainer ===
+// === Module 15044: UserProfileWidgetContainer ===
 
-// Module 15025 (UserProfileWidgetContainer)
+// Module 15044 (UserProfileWidgetContainer)
 import nativeDefault from "native" /* 575 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7717 */;
-import UserProfileWidgetReportButtonDefault from "UserProfileWidgetReportButton" /* 15026 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7718 */;
+import UserProfileWidgetReportButtonDefault from "UserProfileWidgetReportButton" /* 15045 */;
 import noop from "module_19" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
 const require = fn;
 const View = fn(17).View;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { actions: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 } };
 let closure_6 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -30,8 +30,8 @@ export default function UserProfileWidgetContainer(style) {
   const obj = userId(504);
   const tmp = userId;
   if (title == null) {
-    title = tmp(14979).getWidgetTitle(widget);
-    const tmpResult = tmp(14979);
+    title = tmp(14998).getWidgetTitle(widget);
+    const tmpResult = tmp(14998);
   }
   obj2.title = title;
   obj2.titleLeadingIcon = titleLeadingIcon;

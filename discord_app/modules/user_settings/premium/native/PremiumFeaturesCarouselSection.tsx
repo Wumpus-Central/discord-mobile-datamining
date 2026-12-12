@@ -1,16 +1,16 @@
-// === Module 14114: PremiumFeaturesCarouselSection ===
+// === Module 14131: PremiumFeaturesCarouselSection ===
 
-// Module 14114 (PremiumFeaturesCarouselSection)
+// Module 14131 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14115 */;
-import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14118 */;
-import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14121 */;
-import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14124 */;
+import PremiumFeaturesEmojisImage from "PremiumFeaturesEmojisImage" /* 14132 */;
+import PremiumFeaturesUploadsImage from "PremiumFeaturesUploadsImage" /* 14135 */;
+import PremiumFeaturesProfilesImage from "PremiumFeaturesProfilesImage" /* 14138 */;
+import PremiumFeaturesBoostingImage from "PremiumFeaturesBoostingImage" /* 14141 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -137,7 +137,7 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp7
       };
-      let tmp19 = closure_10(currentIndex(10507), obj3);
+      let tmp19 = closure_10(currentIndex(10515), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };
@@ -159,12 +159,12 @@ const jsxProd = fn(21);
 ({ jsx: closure_10, jsxs: closure_11 } = jsxProd);
 let c12 = 0.85;
 const PX_12 = nativeDefault.space.PX_12;
-let createStyles = fn(5242);
+let createStyles = fn(5244);
 let obj2 = { container: { flex: 1 }, headerText: { textAlign: "center" }, carouselContainer: { flex: 1, marginTop: nativeDefault.space.PX_16 }, carousel: { flex: 1, minHeight: 262 }, indicators: null };
 let obj3 = { flex: 1, marginTop: nativeDefault.space.PX_16 };
 obj2.indicators = { marginBottom: -nativeDefault.space.PX_48 };
 let closure_14 = createStyles.createStyles(obj2);
-createStyles = fn(5242);
+createStyles = fn(5244);
 const obj6 = { cardContainer: { flex: 1 }, card: null, image: null, cardTitle: null };
 let obj4 = { marginBottom: -nativeDefault.space.PX_48 };
 obj6.card = { flex: 1, alignSelf: "center", justifyContent: "space-between", borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
@@ -172,7 +172,7 @@ obj6.image = { alignSelf: "center" };
 const obj7 = { flex: 1, alignSelf: "center", justifyContent: "space-between", borderRadius: nativeDefault.radii.lg, overflow: "hidden" };
 obj6.cardTitle = { marginTop: nativeDefault.space.PX_24, marginHorizontal: nativeDefault.space.PX_24 };
 const colors = createStyles.createStyles(obj6);
-createStyles = fn(5242);
+createStyles = fn(5244);
 let closure_16 = createStyles.createStyles({ emojiImage: { alignSelf: "flex-end" } });
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesCarouselSection.tsx");
@@ -181,9 +181,9 @@ export default function PremiumFeaturesCarouselSection(style) {
   first = undefined;
   dependencyMap = undefined;
   const tmp = closure_14();
-  const analyticsLocations = first(7666)().analyticsLocations;
+  const analyticsLocations = first(7667)().analyticsLocations;
   [first, dependencyMap] = noop.useState(false);
-  ({ width, ref, onLayout } = first(8872)());
+  ({ width, ref, onLayout } = first(8877)());
   if (undefined === width) {
     width = analyticsLocations(1500).getWindowDimensions().width;
     let obj2 = analyticsLocations(1500);

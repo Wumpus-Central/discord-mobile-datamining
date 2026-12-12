@@ -1,17 +1,17 @@
-// === Module 12189: GameOrganizationInvitePickerActionSheet ===
+// === Module 12205: GameOrganizationInvitePickerActionSheet ===
 
-// Module 12189 (GameOrganizationInvitePickerActionSheet)
+// Module 12205 (GameOrganizationInvitePickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5761 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import FastImageDefault from "FastImage" /* 5958 */;
-import TableRowGroup from "TableRowGroup" /* 6947 */;
-import _modDef7680 from "module_7680" /* 7680 */;
-import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12190 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12191 */;
-import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 12192 */;
-import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12203 */;
+import TableRowGroup from "TableRowGroup" /* 6948 */;
+import _modDef7681 from "module_7681" /* 7681 */;
+import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12206 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12207 */;
+import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 12208 */;
+import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12219 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -27,7 +27,7 @@ function GameSection(arg0) {
     const obj4 = { uri: gameOrganizationGameIconURL };
     let tmp2Result = obj4;
   } else {
-    tmp2Result = _modDef7680;
+    tmp2Result = _modDef7681;
   }
   items = [closure_5(FastImageDefault, { source: tmp2Result, style: tmp.gameIcon }), ];
   const obj6 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-muted", children: null };
@@ -47,10 +47,10 @@ function GameSection(arg0) {
   return closure_6(Stack_Stack.Stack, obj2);
 }
 const ActivityIndicator = fn(17).ActivityIndicator;
-const days = fn(11567).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
+const days = fn(11582).GAME_ORGANIZATION_INVITE_EXPIRY_DAYS;
 const jsxProd = fn(21);
 ({ jsx: hasOwnProperty, jsxs: closure_6 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { header: { paddingTop: nativeDefault.space.PX_8 }, centeredText: { textAlign: "center" }, gameIcon: null, sections: null, status: null };
 let size = { width: nativeDefault.space.PX_16, height: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.xs };
 obj2.gameIcon = size;
@@ -112,7 +112,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     const items2 = [tmp8(tmp6(5762).Heading, obj8), ];
     const obj9 = { variant: "body-sm/medium", color: "text-muted", style: tmp.centeredText, children: null };
     const intl5 = tmp6(1113).intl;
-    let str = tmp2(5297).getName(user);
+    let str = tmp2(5299).getName(user);
     if (str == null) {
       str = "";
     }
@@ -122,6 +122,6 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     obj7.children = items2;
     obj6.header = closure_6(tmp6(5761).Stack, obj7);
     obj6.children = tmp9;
-    return tmp8(tmp6(7708).ActionSheet, obj6);
+    return tmp8(tmp6(7709).ActionSheet, obj6);
   }
 };

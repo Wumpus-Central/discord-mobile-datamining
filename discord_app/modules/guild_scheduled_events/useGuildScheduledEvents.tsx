@@ -1,14 +1,14 @@
-// === Module 9138: useGuildScheduledEvents ===
+// === Module 9143: useGuildScheduledEvents ===
 
-// Module 9138 (useGuildScheduledEvents)
+// Module 9143 (useGuildScheduledEvents)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5872 */;
-import UpcomingEventNoticesStore from "UpcomingEventNoticesStore" /* 9139 */;
+import UpcomingEventNoticesStore from "UpcomingEventNoticesStore" /* 9144 */;
 
 const require = globalThis.__r;
 
@@ -16,7 +16,7 @@ const require = fn;
 let GuildScheduledEventStore = fn(5872);
 ({ isGuildScheduledEventActive: metroImportDefault, StaticGuildEventIndexes: closure_8 } = GuildScheduledEventStore);
 let GuildScheduledEventStore = GuildScheduledEventStore_mod;
-const GuildScheduledEventsConstants = fn(5097);
+const GuildScheduledEventsConstants = fn(5099);
 ({ GuildScheduledEventEntityTypes: closure_11, GuildScheduledEventStatus: closure_12 } = GuildScheduledEventsConstants);
 const Constants = fn(1071);
 ({ BasicPermissions: map1, GuildFeatures: closure_14 } = Constants);
@@ -326,11 +326,11 @@ export function useImminentUpcomingGuildEvents(id) {
   }, items1);
   const items2 = [stateFromStores];
   return noop.useMemo(() => stateFromStores.filter((status) => {
-    const eventSchedule = id(9144).getEventSchedule(status);
+    const eventSchedule = id(9149).getEventSchedule(status);
     ({ startTime, endTime } = eventSchedule);
-    const obj = id(9144);
+    const obj = id(9149);
     let toISOStringResult1;
-    const obj2 = id(9141);
+    const obj2 = id(9146);
     if (endTime != null) {
       toISOStringResult1 = endTime.toISOString();
     }

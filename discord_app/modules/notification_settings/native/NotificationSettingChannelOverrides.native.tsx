@@ -1,26 +1,26 @@
-// === Module 20944: NotificationSettingChannelOverrides ===
+// === Module 20989: NotificationSettingChannelOverrides ===
 
-// Module 20944 (NotificationSettingChannelOverrides)
+// Module 20989 (NotificationSettingChannelOverrides)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7613 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7614 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7612 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const isGuildReadableType = fn(5095).isGuildReadableType;
+const isGuildReadableType = fn(5097).isGuildReadableType;
 const Constants = fn(1071);
 ({ ChannelTypes: closure_10, NotificationSettingsSections: closure_11 } = Constants);
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { marginHorizontal: nativeDefault.space.PX_8, flex: 1 }, searchContainer: null };
 let obj3 = { marginHorizontal: nativeDefault.space.PX_8, flex: 1 };
 obj.searchContainer = { paddingVertical: nativeDefault.space.PX_16 };

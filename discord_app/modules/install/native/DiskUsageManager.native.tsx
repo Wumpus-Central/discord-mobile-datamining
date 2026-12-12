@@ -1,14 +1,14 @@
-// === Module 17728: DiskUsageManager ===
+// === Module 17766: DiskUsageManager ===
 
-// Module 17728 (DiskUsageManager)
+// Module 17766 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import NativeClientInfoModule from "NativeClientInfoModule" /* 1359 */;
-import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11056 */;
-import NativeDiskUsageModuleDefault from "NativeDiskUsageModule" /* 17729 */;
+import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 11069 */;
+import NativeDiskUsageModuleDefault from "NativeDiskUsageModule" /* 17767 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 require = fn;
 function isStable() {
@@ -35,7 +35,7 @@ let closure_11 = async function _measureAndReportInstallSize() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

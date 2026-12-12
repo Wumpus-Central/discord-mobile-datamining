@@ -1,14 +1,14 @@
-// === Module 18164: EffectiveNotifSettingsLayout ===
+// === Module 18202: EffectiveNotifSettingsLayout ===
 
-// Module 18164 (EffectiveNotifSettingsLayout)
+// Module 18202 (EffectiveNotifSettingsLayout)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18165 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18203 */;
 import noop from "module_19" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15602 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15624 */;
 
 require = fn;
 function EffectiveSettingsHeader() {
@@ -37,7 +37,7 @@ function EffectiveSettingsHeader() {
     obj3.onPress = callback;
     obj3.loading = loading;
     obj2.action = obj3;
-    obj.children = closure_7(loading(8097).InlineNotice, obj2);
+    obj.children = closure_7(loading(8102).InlineNotice, obj2);
     tmp8 = closure_7(loading(5761).Stack, obj);
   }
   children[1] = tmp8;
@@ -45,7 +45,7 @@ function EffectiveSettingsHeader() {
 }
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, Fragment: closure_8, jsxs: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { notice: { paddingTop: nativeDefault.space.PX_16 } };
 let closure_10 = createStyles.createStyles(obj);
 const redux = noop.createContext({ unavailable: false, loading: false });

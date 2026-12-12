@@ -3,12 +3,12 @@
 // Module 5580 (VoiceQuality)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import applyDefault from "apply" /* 12 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5474 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
 import Histogram from "Histogram" /* 5581 */;
 import NetworkQualityDefault from "NetworkQuality" /* 5587 */;
 import SystemResourcesDefault from "SystemResources" /* 5589 */;
 import _slicedToArray from "module_32" /* 32 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5477 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5475 */;
 
 require = fn;
 function explodePlayoutMetrics(obj) {
@@ -238,11 +238,11 @@ class VoiceQuality extends tmp2 {
     tmp5.sampleStats = function sampleStats(rtp) {
       if (null != rtp) {
         const networkQuality = num.networkQuality;
-        const result = networkQuality.incrementNetworkStats(num(5457).now());
+        const result = networkQuality.incrementNetworkStats(num(5455).now());
         const systemResources = num.systemResources;
         systemResources.takeSample();
         num = 0;
-        let obj3 = num(5457);
+        let obj3 = num(5455);
         let item = applyDefault.forEach(rtp.rtp.outbound, (type) => {
           if ("audio" === type.type) {
             num = type.bitrateTarget;

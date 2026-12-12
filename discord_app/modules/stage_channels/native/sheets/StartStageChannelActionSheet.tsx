@@ -1,12 +1,12 @@
-// === Module 8003: StartStageChannelActionSheet ===
+// === Module 8008: StartStageChannelActionSheet ===
 
-// Module 8003 (StartStageChannelActionSheet)
+// Module 8008 (StartStageChannelActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 
 const require = fn;
 const View = fn(17).View;
@@ -14,10 +14,10 @@ const StageChannelsConstants = fn(6077);
 ({ MAX_STAGE_TOPIC_LENGTH: closure_9, START_STAGE_CHANNEL_EVENT_SHEET_KEY: closure_10 } = StageChannelsConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_11, Fonts } = Constants);
-let closure_12 = fn(5097).GuildScheduledEventPrivacyLevel;
+let closure_12 = fn(5099).GuildScheduledEventPrivacyLevel;
 const jsxProd = fn(21);
 ({ jsx: map1, jsxs: closure_14 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { padding: 16 }, header: { alignItems: "center", paddingBottom: 24 }, headerTitle: { marginTop: 16, marginBottom: 8 }, headerSubtitle: { textAlign: "center" }, startButton: { marginTop: 16 }, buttonSubtitle: { paddingTop: 8, textAlign: "center" }, ageVerificationNotice: { marginBottom: nativeDefault.space.PX_16 }, error: null };
 let obj3 = { marginBottom: nativeDefault.space.PX_16 };
 obj2.error = { paddingTop: 8, fontSize: 12, fontFamily: Fonts.PRIMARY_MEDIUM, color: nativeDefault.unsafe_rawColors.RED_400 };
@@ -41,7 +41,7 @@ export default function StartStageChannelEventActionSheet(channel) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -65,10 +65,10 @@ export default function StartStageChannelEventActionSheet(channel) {
               if (null != stateFromStores) {
                 c4 = 3;
                 c5 = 1;
-                const obj6 = { value: tmp45(8004).editStage(channel, importAll, constants.GUILD_ONLY), done: false };
+                const obj6 = { value: tmp45(8009).editStage(channel, importAll, constants.GUILD_ONLY), done: false };
                 return obj6;
               } else {
-                const tmp33Result2 = tmp45(8004);
+                const tmp33Result2 = tmp45(8009);
                 c4 = 2;
                 c5 = 1;
                 const obj7 = { value: tmp33Result2.startStage(channel, importAll, constants.GUILD_ONLY, false), done: false };
@@ -193,8 +193,8 @@ export default function StartStageChannelEventActionSheet(channel) {
   const intl7 = tmp2(1113).intl;
   obj8.placeholder = intl7.string(channel(1113).t.ZwWruY);
   obj8.onSubmitEditing = handleSave;
-  items2[1] = closure_13(channel(6969).TextInput, obj8);
-  items2[2] = closure_13(tmp11(8033), {
+  items2[1] = closure_13(channel(6970).TextInput, obj8);
+  items2[2] = closure_13(tmp11(8038), {
     onConfirmPress() {
       return stateFromStores(_undefined[17]).hideActionSheet(closure_1_10);
     },
@@ -235,5 +235,5 @@ export default function StartStageChannelEventActionSheet(channel) {
   const tmp13Result = closure_14(View, obj4);
   items2[5] = tmp15Result2;
   obj7.children = items2;
-  return closure_13(channel(7652).BottomSheet, { keyboardShouldPersistTaps: "always", children: closure_14(channel(7624).SafeAreaPaddingView, obj7) });
+  return closure_13(channel(7653).BottomSheet, { keyboardShouldPersistTaps: "always", children: closure_14(channel(7625).SafeAreaPaddingView, obj7) });
 };

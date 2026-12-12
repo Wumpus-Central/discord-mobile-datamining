@@ -1,55 +1,65 @@
-// === Module 19634: MessagesScreen ===
+// === Module 19678: MessagesScreen ===
 
-// Module 19634 (MessagesScreen)
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19597 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19620 */;
+// Module 19678 (MessagesScreen)
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13345 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13351 */;
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19637 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19663 */;
 import noop from "module_19" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13322 */;
+import SearchQueryStore from "SearchQueryStore" /* 13337 */;
 
 require = fn;
-const SearchConstants = fn(9106);
-({ SEARCH_FILTERS_BY_TAB: hasOwnProperty, SearchFilter: closure_6, SEARCH_PINNED_MESSAGES_LINE_CLAMP: metroImportDefault, SEARCH_MESSAGES_DEFAULT_LINE_CLAMP: closure_8, MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_9, SearchListItemTypes: closure_10 } = SearchConstants);
+const SearchConstants = fn(9111);
+({ SearchTabs: hasOwnProperty, SEARCH_FILTERS_BY_TAB: closure_6, SearchFilter: metroImportDefault, SEARCH_PINNED_MESSAGES_LINE_CLAMP: closure_8, SEARCH_MESSAGES_DEFAULT_LINE_CLAMP: closure_9, MESSAGE_PLACEHOLDER_ITEM_SIZE: closure_10, SearchListItemTypes: closure_11 } = SearchConstants);
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/messages/MessagesScreen.tsx");
 
-export default noop.memo(function MessagesScreen(isFocused) {
-  const searchContext = isFocused.searchContext;
-  const tab = isFocused.tab;
+export default noop.memo(function MessagesScreen(searchContext) {
+  searchContext = searchContext.searchContext;
+  const tab = searchContext.tab;
+  const isFocused = searchContext.isFocused;
+  let searchMessages;
   let stateFromStores;
-  let callback;
-  Pins = undefined;
+  closure_8 = undefined;
   let memo;
   let placeholderCount;
   let item;
-  const searchMessages = searchContext(stateFromStores[4]).useSearchMessages(searchContext, tab);
-  const obj = searchContext(stateFromStores[4]);
-  items = [callback];
-  const items1 = [searchContext];
-  stateFromStores = searchContext(stateFromStores[5]).useStateFromStores(items, () => SearchQueryStore.getSearchResultsQuery(searchContext), items1);
-  const obj2 = searchContext(stateFromStores[5]);
-  const onPressMessageItem = searchContext(stateFromStores[6]).useOnPressMessageItem({ searchContext });
-  const items2 = [onPressMessageItem, searchContext];
-  callback = onPressMessageItem.useCallback((arg0, index) => {
+  items = [tab, isFocused];
+  const effect = searchMessages.useEffect(() => {
+    if (tab === constants.MESSAGES) {
+      SmartSearchAnalyticsManagerDefault.setIsTabActive(isFocused, SearchSessionAnalyticsManagerDefault);
+      return () => tab(13351).setIsTabActive(false, tab(13345));
+    }
+  }, items);
+  searchMessages = searchContext(isFocused[6]).useSearchMessages(searchContext, tab);
+  const obj2 = searchContext(isFocused[6]);
+  const items1 = [stateFromStores];
+  const items2 = [searchContext];
+  stateFromStores = searchContext(isFocused[7]).useStateFromStores(items1, () => SearchQueryStore.getSearchResultsQuery(searchContext), items2);
+  let obj3 = searchContext(isFocused[7]);
+  const onPressMessageItem = searchContext(isFocused[8]).useOnPressMessageItem({ searchContext });
+  const items3 = [onPressMessageItem, searchContext];
+  const callback = searchMessages.useCallback((arg0, index) => {
     ({ channelId, messageId } = arg0);
     const result = BaseMessagesScreen.trackMessageItemPress({ searchContext, channelId, messageId, index });
     onPressMessageItem(channelId, messageId);
-  }, items2);
-  closure_5 = onPressMessageItem.useRef({});
-  const tmp6 = closure_5[tab] === Pins.Pins ? memo : placeholderCount;
-  Pins = tmp6;
-  const items3 = [tmp6, stateFromStores];
-  memo = obj4.useMemo(() => new MessageSearchResultParserDefault(stateFromStores, closure_6), items3);
-  let obj3 = searchContext(stateFromStores[6]);
-  const searchMessagesLoadingState = searchContext(stateFromStores[9]).useSearchMessagesLoadingState({ searchContext, tab, placeholderHeight: item, numColumns: 1 });
+  }, items3);
+  Pins = searchMessages.useRef({});
+  const tmp7 = callback[tab] === Pins.Pins ? closure_8 : memo;
+  closure_8 = tmp7;
+  const items4 = [tmp7, stateFromStores];
+  memo = obj.useMemo(() => new MessageSearchResultParserDefault(stateFromStores, closure_8), items4);
+  const obj4 = searchContext(isFocused[8]);
+  const searchMessagesLoadingState = searchContext(isFocused[11]).useSearchMessagesLoadingState({ searchContext, tab, placeholderHeight: placeholderCount, numColumns: 1 });
   placeholderCount = searchMessagesLoadingState.placeholderCount;
   const isFirstPageLoading = searchMessagesLoadingState.isFirstPageLoading;
   let length;
   if (searchMessages != null) {
     length = searchMessages.length;
   }
-  const obj5 = { searchContext, tab, placeholderHeight: item, numColumns: 1 };
-  const tmpResult = searchContext(stateFromStores[9]);
+  const obj5 = { searchContext, tab, placeholderHeight: placeholderCount, numColumns: 1 };
+  const tmp2Result = searchContext(isFocused[11]);
   const obj6 = { searchContext, searchQueryString: stateFromStores, hasKeywordResults: null, isKeywordFirstPageLoading: null };
   let num = length;
   if (length == null) {
@@ -57,10 +67,10 @@ export default noop.memo(function MessagesScreen(isFocused) {
   }
   obj6.hasKeywordResults = num > 0;
   obj6.isKeywordFirstPageLoading = isFirstPageLoading;
-  const smartSearchMessages = searchContext(stateFromStores[10]).useSmartSearchMessages(obj6);
+  const smartSearchMessages = searchContext(isFocused[12]).useSmartSearchMessages(obj6);
   item = smartSearchMessages.item;
-  const items4 = [callback, item, tmp6, searchMessages, memo, placeholderCount];
-  const memo1 = obj4.useMemo(() => {
+  const items5 = [callback, item, tmp7, searchMessages, memo, placeholderCount];
+  const memo1 = obj.useMemo(() => {
     items = [];
     if (null != item) {
       items.push(tmp);
@@ -69,7 +79,7 @@ export default noop.memo(function MessagesScreen(isFocused) {
       item = searchMessages.forEach((item, index) => {
         closure_0 = index;
         const element = {
-          type: constants.MESSAGE,
+          type: constants2.MESSAGE,
           props: {
             message: memo.parse(item),
             onPress(arg0) {
@@ -82,24 +92,25 @@ export default noop.memo(function MessagesScreen(isFocused) {
         items.push(element);
       });
     }
-    const adjustedPlaceholderCount = searchContext(stateFromStores[11]).getAdjustedPlaceholderCount({ numColumns: 1, numResults: items.length, placeholderCount });
+    const adjustedPlaceholderCount = searchContext(isFocused[13]).getAdjustedPlaceholderCount({ numColumns: 1, numResults: items.length, placeholderCount });
     for (let num = 0; num < adjustedPlaceholderCount; num = num + 1) {
-      let obj3 = { type: constants.MESSAGE_PLACEHOLDER, key: null };
+      let obj3 = { type: null, key: null };
+      obj3.type = item.MESSAGE_PLACEHOLDER;
       let _HermesInternal = HermesInternal;
       obj3.key = "message-placeholder-" + num;
       let arr4 = items.push(obj3);
     }
     return items;
-  }, items4);
-  const tmpResult3 = searchContext(stateFromStores[10]);
-  const contentContainerStyles = searchContext(stateFromStores[12]).useContentContainerStyles();
-  const obj7 = { data: memo1, searchContext, tab, isFocused: isFocused.isFocused, contentContainerStyle: contentContainerStyles.messagesContentContainer, ItemSeparatorComponent: null, viewabilityConfigCallbackPairs: null, isFirstPageLoading: null, isNextPageLoading: null, keywordResultCount: null, smartSearchStatus: null };
-  const tmpResult4 = searchContext(stateFromStores[12]);
-  obj7.ItemSeparatorComponent = searchContext(stateFromStores[13]).MessageVerticalSeparator;
-  obj7.viewabilityConfigCallbackPairs = searchContext(stateFromStores[14]).smartSearchViewabilityConfig;
+  }, items5);
+  const tmp2Result3 = searchContext(isFocused[12]);
+  const contentContainerStyles = searchContext(isFocused[14]).useContentContainerStyles();
+  const obj7 = { data: memo1, searchContext, tab, isFocused, contentContainerStyle: contentContainerStyles.messagesContentContainer, ItemSeparatorComponent: null, viewabilityConfigCallbackPairs: null, isFirstPageLoading: null, isNextPageLoading: null, keywordResultCount: null, smartSearchStatus: null };
+  const tmp2Result4 = searchContext(isFocused[14]);
+  obj7.ItemSeparatorComponent = searchContext(isFocused[15]).MessageVerticalSeparator;
+  obj7.viewabilityConfigCallbackPairs = searchContext(isFocused[16]).smartSearchViewabilityConfig;
   obj7.isFirstPageLoading = isFirstPageLoading;
   obj7.isNextPageLoading = searchMessagesLoadingState.isNextPageLoading;
   obj7.keywordResultCount = length;
   obj7.smartSearchStatus = smartSearchMessages.status;
-  return jsx(searchMessages(stateFromStores[7]), { data: memo1, searchContext, tab, isFocused: isFocused.isFocused, contentContainerStyle: contentContainerStyles.messagesContentContainer, ItemSeparatorComponent: null, viewabilityConfigCallbackPairs: null, isFirstPageLoading: null, isNextPageLoading: null, keywordResultCount: null, smartSearchStatus: null });
+  return jsx(tab(isFocused[9]), { data: memo1, searchContext, tab, isFocused, contentContainerStyle: contentContainerStyles.messagesContentContainer, ItemSeparatorComponent: null, viewabilityConfigCallbackPairs: null, isFirstPageLoading: null, isNextPageLoading: null, keywordResultCount: null, smartSearchStatus: null });
 });

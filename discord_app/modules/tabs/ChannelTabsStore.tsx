@@ -1,16 +1,16 @@
-// === Module 13863: ChannelTabsStore ===
+// === Module 13879: ChannelTabsStore ===
 
-// Module 13863 (ChannelTabsStore)
+// Module 13879 (ChannelTabsStore)
 import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FrecencyDefault from "Frecency" /* 5465 */;
+import FrecencyDefault from "Frecency" /* 5463 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "module_32" /* 32 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5278 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5280 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserStore from "UserStore" /* 1389 */;
 
 let handleChannelSelect = fn;
@@ -56,16 +56,30 @@ function pruneOpenedChannels() {
   }
   set = new Set(closure_28.frequently);
 }
-function recordClosedTab(id) {
-  set.delete(id.id);
-  if ("channel" === id.kind) {
-    const channelId = id.channelId;
-    const obj = { channelId, guildId: id.guildId, closedAt: null };
-    const _Date = Date;
-    obj.closedAt = Date.now();
-    items = [obj];
-    HermesBuiltin.arraySpread(closure_23.filter((channelId) => channelId.channelId !== channelId), 1);
-    closure_23 = items.slice(0, 10);
+function setFirstPage(kind) {
+  if ("route" === kind.kind) {
+    if (kind.routePath === closure_11.FRIENDS) {
+      set.add(kind.id);
+      let flag = false;
+    }
+    return flag;
+  }
+  set.delete(kind.id);
+  flag = "channel" === kind.kind;
+  if (flag) {
+    flag = !isStaticChannelRoute(kind.channelId);
+  }
+  if (flag) {
+    const channelId = kind.channelId;
+    closure_28.track(channelId);
+    pruneOpenedChannels();
+    { kind: "channel", channelId: null, guildId: null }.channelId = channelId;
+    closure_23 = closure_23.filter((location) => {
+      const obj = set(map[11]);
+      return !obj.isSameTabLocation(location.location, obj);
+    });
+    flag = true;
+    const obj = { kind: "channel", channelId: null, guildId: null };
   }
 }
 function createTab(routeTabForLocation, arg1) {
@@ -98,7 +112,7 @@ function createTab(routeTabForLocation, arg1) {
     items[HermesBuiltin.arraySpread(mapped, 0)] = routeTabForLocation;
     let substr1 = items.slice(-11);
   } else {
-    handleChannelSelect(13864);
+    handleChannelSelect(13880);
     substr1 = mapped;
   }
   const obj2 = { id: null };
@@ -199,7 +213,7 @@ function navigateTo(routeTabForLocation2) {
             }
             if (found.pinned) {
               closure_129_0 = routeTabForLocation2;
-              const found2 = items.find((item) => handleChannelSelect(13864).isSameTabLocation(item, closure_0));
+              const found2 = items.find((item) => handleChannelSelect(13880).isSameTabLocation(item, closure_0));
               if (null != found2) {
                 ({ id: c19, id } = found2);
               } else {
@@ -277,7 +291,7 @@ function navigateTo(routeTabForLocation2) {
           }
           return tmp11;
         }
-        obj2 = handleChannelSelect(13864);
+        obj2 = handleChannelSelect(13880);
       }
       return false;
     }
@@ -294,7 +308,7 @@ function getHistoryStep(found, routeTabForLocation2) {
       while (iter !== undefined) {
         let tmp10 = found.entries[found.index + nextResult];
         if (null != tmp10) {
-          let obj2 = handleChannelSelect(13864);
+          let obj2 = handleChannelSelect(13880);
           if (obj2.isSameTabLocation(tmp11, routeTabForLocation2)) {
             iter.return();
             return nextResult;
@@ -304,7 +318,7 @@ function getHistoryStep(found, routeTabForLocation2) {
       }
       return null;
     }
-    tmp2Result = handleChannelSelect(13864);
+    tmp2Result = handleChannelSelect(13880);
   }
   return null;
 }
@@ -312,7 +326,7 @@ function initializeTabs() {
   if (c21) {
     if (0 === items.length) {
       const _window4 = window;
-      let routeTabForLocation = routeTabForLocation2(13864).getRouteTabForLocation(window.location);
+      let routeTabForLocation = routeTabForLocation2(13880).getRouteTabForLocation(window.location);
       if (null == routeTabForLocation) {
         const currentlySelectedChannelId = SelectedChannelStore.getCurrentlySelectedChannelId();
         let tmp56 = null;
@@ -338,7 +352,7 @@ function initializeTabs() {
         flag4 = true;
       }
       let tmp48 = flag4;
-      const obj9 = routeTabForLocation2(13864);
+      const obj9 = routeTabForLocation2(13880);
     } else {
       tmp48 = trimToMaxTabs();
     }
@@ -354,7 +368,7 @@ function initializeTabs() {
     if ("reload" === type) {
       if (items.some((id) => id.id === id)) {
         const _window3 = window;
-        let routeTabForLocation1 = routeTabForLocation2(13864).getRouteTabForLocation(window.location);
+        let routeTabForLocation1 = routeTabForLocation2(13880).getRouteTabForLocation(window.location);
         if (null == routeTabForLocation1) {
           const currentlySelectedChannelId1 = SelectedChannelStore.getCurrentlySelectedChannelId();
           let tmp42 = null;
@@ -373,7 +387,7 @@ function initializeTabs() {
           routeTabForLocation1 = tmp42;
         }
         let flag2 = false !== navigateTo(routeTabForLocation1);
-        const obj7 = routeTabForLocation2(13864);
+        const obj7 = routeTabForLocation2(13880);
       }
       if (!flag2) {
         flag2 = tmp2;
@@ -388,7 +402,7 @@ function initializeTabs() {
     }
     tmp2 = trimToMaxTabs();
     const _window2 = window;
-    routeTabForLocation2 = routeTabForLocation2(13864).getRouteTabForLocation(window.location);
+    routeTabForLocation2 = routeTabForLocation2(13880).getRouteTabForLocation(window.location);
     if (null == routeTabForLocation2) {
       const currentlySelectedChannelId2 = SelectedChannelStore.getCurrentlySelectedChannelId();
       let tmp16 = null;
@@ -408,8 +422,8 @@ function initializeTabs() {
     }
     if (routeTabForLocation2 == null) {
       const obj5 = { pathname: DefaultRouteStore.defaultRoute };
-      routeTabForLocation2 = tmp11(13864).getRouteTabForLocation(obj5);
-      const tmp11Result = tmp11(13864);
+      routeTabForLocation2 = tmp11(13880).getRouteTabForLocation(obj5);
+      const tmp11Result = tmp11(13880);
     }
     flag2 = false;
     if (null != routeTabForLocation2) {
@@ -467,10 +481,10 @@ function initializeTabs() {
           });
           flag2 = true;
         }
-        tmp11Result2 = tmp11(13864);
+        tmp11Result2 = tmp11(13880);
       }
     }
-    let obj = routeTabForLocation2(13864);
+    let obj = routeTabForLocation2(13880);
   }
 }
 function trimToMaxTabs() {
@@ -716,7 +730,7 @@ function loadTabsForUser(id) {
 }
 const Constants = fn(1071);
 ({ ME: closure_10, Routes: closure_11 } = Constants);
-const isStaticChannelRoute = fn(5098).isStaticChannelRoute;
+const isStaticChannelRoute = fn(5100).isStaticChannelRoute;
 let items = [];
 let tabId = null;
 let c16 = null;
@@ -729,7 +743,7 @@ let tabsExperimentEnabled = false;
 let closure_23 = [];
 let set = new Set();
 let frequently = null;
-const map = new Map();
+let map = new Map();
 let closure_27 = [];
 let closure_28 = new FrecencyDefault({
   computeBonus() {
@@ -774,7 +788,7 @@ prototype["initialize"] = function initialize(arg0) {
   closure_38 = obj;
   c39 = null;
   loadTabsForUser(AuthenticationStore.getId());
-  tabsExperimentEnabled = handleChannelSelect(13865).getTabsExperimentEnabled("ChannelTabsStore.initialize");
+  tabsExperimentEnabled = handleChannelSelect(13881).getTabsExperimentEnabled("ChannelTabsStore.initialize");
   if (tabsExperimentEnabled !== tabsExperimentEnabled) {
     if (tabsExperimentEnabled) {
       tabsExperimentEnabled = c20;
@@ -783,7 +797,7 @@ prototype["initialize"] = function initialize(arg0) {
       initializeTabs();
     }
   }
-  const obj3 = handleChannelSelect(13865);
+  const obj3 = handleChannelSelect(13881);
 };
 prototype["getState"] = function getState() {
   if (null == c39) {
@@ -837,7 +851,7 @@ prototype["getOtherTabsToClose"] = function getOtherTabsToClose(tabId, mode) {
         tmp = index !== findIndexResult;
       }
       if (tmp) {
-        let tmp4 = "all" === closure_1;
+        let tmp4 = "all" === map;
         if (!tmp4) {
           tmp4 = index > findIndexResult;
         }
@@ -863,7 +877,7 @@ prototype["getCloseOtherTabsCount"] = function getCloseOtherTabsCount(arg0) {
         tmp = index !== findIndexResult;
       }
       if (tmp) {
-        let tmp4 = "all" === closure_1;
+        let tmp4 = "all" === map;
         if (!tmp4) {
           tmp4 = index > findIndexResult;
         }
@@ -889,7 +903,7 @@ prototype["getCloseTabsToRightCount"] = function getCloseTabsToRightCount(arg0) 
         tmp = index !== findIndexResult;
       }
       if (tmp) {
-        let tmp4 = "all" === closure_1;
+        let tmp4 = "all" === map;
         if (!tmp4) {
           tmp4 = index > findIndexResult;
         }
@@ -1067,48 +1081,55 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
           obj4 = { kind: "channel", channelId: null, guildId: null };
           ({ channelId: obj2.channelId, guildId: obj2.guildId } = _location);
         }
-        const tmp23Result = createTab(obj4, undefined === location.sourceTabId ? tabId : location.sourceTabId);
-        items = [];
-        items[HermesBuiltin.arraySpread(items, 0)] = tmp23Result;
-        if (null == tabId) {
-          tabId = tmp23Result.id;
-        } else if (true !== location.background) {
-          const obj7 = { tabId: tmp23Result.id, openerId: tabId, survivesSwitchToOpener: false };
-          c16 = obj7;
-          tabId = tmp23Result.id;
-        }
-        if ("route" === tmp23Result.kind) {
-          if (tmp23Result.routePath === closure_1_11.FRIENDS) {
-            set.add(tmp23Result.id);
+        const obj5 = {};
+        const merged = Object.assign(createTab(obj4, undefined === location.sourceTabId ? id : location.sourceTabId));
+        obj5.pinned = true === location.pinned;
+        const length = items.filter((pinned) => pinned.pinned).length;
+        const _Math = Math;
+        if (true === location.pinned) {
+          let index = location.index;
+          if (index == null) {
+            index = length;
           }
+          let minResult = _Math.min(index, length);
+        } else {
+          let length2 = location.index;
+          if (length2 == null) {
+            length2 = items.length;
+          }
+          minResult = _Math.max(length, Math.min(length2, items.length));
         }
-        set.delete(tmp23Result.id);
-        let tmp13 = "channel" === tmp23Result.kind;
-        if (tmp13) {
-          tmp13 = !isStaticChannelRoute(tmp23Result.channelId);
+        items = [];
+        const arraySpreadResult = HermesBuiltin.arraySpread(items.slice(0, minResult), 0);
+        items[arraySpreadResult] = obj5;
+        HermesBuiltin.arraySpread(items.slice(minResult), arraySpreadResult + 1);
+        closure_23 = closure_23.filter((location) => {
+          const obj = set(map[11]);
+          return !obj.isSameTabLocation(location.location, obj);
+        });
+        if (null == id) {
+          id = obj5.id;
+        } else if (true !== location.background) {
+          const obj9 = { tabId: obj5.id, openerId: id, survivesSwitchToOpener: false };
+          id = obj5.id;
         }
-        if (tmp13) {
-          const channelId = tmp23Result.channelId;
-          closure_28.track(channelId);
-          pruneOpenedChannels();
-          closure_23 = closure_23.filter((channelId) => channelId.channelId !== channelId);
-        }
+        setFirstPage(obj5);
       }
     }
     return false;
   },
   CHANNEL_TABS_CLOSE: function handleCloseTab(tabId) {
     tabId = tabId.tabId;
-    let channelId = tabId;
+    let obj2 = tabId;
     if (tabsExperimentEnabled) {
-      const findIndexResult = items.findIndex((id) => id.id === channelId);
+      const findIndexResult = items.findIndex((id) => id.id === obj2);
       if (-1 === findIndexResult) {
         return false;
       } else if (1 === items.length) {
         return false;
       } else {
-        if (items[findIndexResult].id === tabId) {
-          const id = items[findIndexResult].id;
+        if (items[findIndexResult].id === id) {
+          id = items[findIndexResult].id;
           let tabId1;
           if (_null != null) {
             tabId1 = _null.tabId;
@@ -1125,18 +1146,18 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
               openerId = _null.tabId;
             }
           }
-          channelId = openerId;
+          obj2 = openerId;
           items = [];
           const substr = items.slice(0, findIndexResult);
           HermesBuiltin.arraySpread(substr.reverse(), HermesBuiltin.arraySpread(items.slice(findIndexResult + 1), 0));
-          let found = items.find((id) => id.id === channelId);
+          let found = items.find((id) => id.id === obj2);
           if (found == null) {
             found = items[0];
           }
-          tabId = found.id;
+          id = found.id;
           const arraySpreadResult = HermesBuiltin.arraySpread(items.slice(findIndexResult + 1), 0);
         }
-        items = items.filter((id) => id.id !== channelId);
+        items = items.filter((id) => id.id !== obj2);
         const _Set = Set;
         const items1 = [tabId];
         set = new Set(items1);
@@ -1155,17 +1176,23 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
         const items2 = [tabId];
         const set1 = new Set(items2);
         forgetScrollPositions(set1);
-        channelId = undefined;
         set.delete(items[findIndexResult].id);
-        if ("channel" === items[findIndexResult].kind) {
-          channelId = tmp41.channelId;
-          const obj = { channelId, guildId: tmp41.guildId, closedAt: null };
-          const _Date = Date;
-          obj.closedAt = Date.now();
-          const items3 = [obj];
-          HermesBuiltin.arraySpread(closure_23.filter((channelId) => channelId.channelId !== channelId), 1);
-          closure_23 = items3.slice(0, 10);
+        if ("route" === items[findIndexResult].kind) {
+          ({ routePath: obj4.routePath, routeLabel: obj4.routeLabel } = tmp42);
+          obj2 = { kind: "route", routePath: null, routeLabel: null };
+          const obj = { kind: "route", routePath: null, routeLabel: null };
+        } else {
+          obj2 = { kind: "channel", channelId: null, guildId: null };
+          ({ channelId: obj3.channelId, guildId: obj3.guildId } = tmp42);
         }
+        closure_23 = closure_23.filter((location) => {
+          const obj = set(map[11]);
+          return !obj.isSameTabLocation(location.location, obj);
+        });
+        const obj5 = { location: obj2, index: findIndexResult, pinned: items[findIndexResult].pinned };
+        const items3 = [obj5];
+        HermesBuiltin.arraySpread(closure_23, 1);
+        closure_23 = items3.slice(0, 10);
       }
     } else {
       return false;
@@ -1174,9 +1201,10 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
   CHANNEL_TABS_CLOSE_OTHERS: function handleCloseOtherTabs(tabId) {
     tabId = tabId.tabId;
     set = undefined;
+    map = undefined;
     if (tabsExperimentEnabled) {
       set = tabId;
-      dependencyMap = tmp;
+      map = tmp;
       const findIndexResult = items.findIndex((id) => id.id === set);
       _objectWithoutProperties = findIndexResult;
       if (-1 === findIndexResult) {
@@ -1189,7 +1217,7 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
             tmp = index !== findIndexResult;
           }
           if (tmp) {
-            let tmp4 = "all" === closure_1;
+            let tmp4 = "all" === map;
             if (!tmp4) {
               tmp4 = index > findIndexResult;
             }
@@ -1203,6 +1231,11 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
       } else {
         const _Set = Set;
         set = new Set(items.map((id) => id.id));
+        const _Map = Map;
+        map = new Map(items.map((id, index) => {
+          items = [id.id, index];
+          return items;
+        }));
         let hasItem = null != tabId;
         if (hasItem) {
           hasItem = set.has(tabId);
@@ -1221,7 +1254,27 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
         }
         forgetScrollPositions(set);
         const reversed = items.reverse();
-        const item = reversed.forEach(recordClosedTab);
+        const item = reversed.forEach((id) => {
+          let length = map.get(id.id);
+          if (length == null) {
+            length = items.length;
+          }
+          set.delete(id.id);
+          if ("route" === id.kind) {
+            ({ routePath: obj2.routePath, routeLabel: obj2.routeLabel } = id);
+            let location = { kind: "route", routePath: null, routeLabel: null };
+            const obj3 = { kind: "route", routePath: null, routeLabel: null };
+          } else {
+            location = { kind: "channel", channelId: null, guildId: null };
+            ({ channelId: obj.channelId, guildId: obj.guildId } = id);
+          }
+          closure_23 = closure_23.filter((location) => {
+            const obj = set(map[11]);
+            return !obj.isSameTabLocation(location.location, obj);
+          });
+          items = [{ location, index: length, pinned: id.pinned }, ...closure_23];
+          closure_23 = items.slice(0, 10);
+        });
       }
     } else {
       return false;
@@ -1319,116 +1372,52 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
     return false;
   },
   CHANNEL_TABS_BACK: (arg0) => {
-    let found = value.find((id) => id.id === tabId);
+    const found = value.find((id) => id.id === tabId);
     let hasItem = null != found;
     if (hasItem) {
       hasItem = set.has(found.id);
     }
-    if (!hasItem) {
-      return false !== tmp || hasItem;
-    } else {
-      if ("route" !== found.kind) {
-        set.delete(found.id);
-        let flag = "channel" === found.kind;
-        if (flag) {
-          flag = !isStaticChannelRoute(found.channelId);
-        }
-        if (flag) {
-          const channelId = found.channelId;
-          closure_2_28.track(channelId);
-          closure_2_29();
-          closure_23 = closure_23.filter((channelId) => channelId.channelId !== channelId);
-          flag = true;
-        }
-      }
-      found = set.add(found.id);
-      flag = false;
+    if (hasItem) {
+      hasItem = closure_2_30(found);
     }
-    tmp = handleChannelSelect(arg0);
+    const tmp = handleChannelSelect(arg0);
+    return false !== handleChannelSelect(arg0) || hasItem;
   },
   CHANNEL_TABS_FORWARD: (arg0) => {
-    let found = value.find((id) => id.id === tabId);
+    const found = value.find((id) => id.id === tabId);
     let hasItem = null != found;
     if (hasItem) {
       hasItem = set.has(found.id);
     }
-    if (!hasItem) {
-      return false !== tmp || hasItem;
-    } else {
-      if ("route" !== found.kind) {
-        set.delete(found.id);
-        let flag = "channel" === found.kind;
-        if (flag) {
-          flag = !isStaticChannelRoute(found.channelId);
-        }
-        if (flag) {
-          const channelId = found.channelId;
-          closure_2_28.track(channelId);
-          closure_2_29();
-          closure_23 = closure_23.filter((channelId) => channelId.channelId !== channelId);
-          flag = true;
-        }
-      }
-      found = set.add(found.id);
-      flag = false;
+    if (hasItem) {
+      hasItem = closure_2_30(found);
     }
-    tmp = handleChannelSelect(arg0);
+    const tmp = handleChannelSelect(arg0);
+    return false !== handleChannelSelect(arg0) || hasItem;
   },
   CHANNEL_TABS_NAVIGATE_ROUTE: (arg0) => {
-    let found = value.find((id) => id.id === tabId);
+    const found = value.find((id) => id.id === tabId);
     let hasItem = null != found;
     if (hasItem) {
       hasItem = set.has(found.id);
     }
-    if (!hasItem) {
-      return false !== tmp || hasItem;
-    } else {
-      if ("route" !== found.kind) {
-        set.delete(found.id);
-        let flag = "channel" === found.kind;
-        if (flag) {
-          flag = !isStaticChannelRoute(found.channelId);
-        }
-        if (flag) {
-          const channelId = found.channelId;
-          closure_2_28.track(channelId);
-          closure_2_29();
-          closure_23 = closure_23.filter((channelId) => channelId.channelId !== channelId);
-          flag = true;
-        }
-      }
-      found = set.add(found.id);
-      flag = false;
+    if (hasItem) {
+      hasItem = closure_2_30(found);
     }
-    tmp = handleChannelSelect(arg0);
+    const tmp = handleChannelSelect(arg0);
+    return false !== handleChannelSelect(arg0) || hasItem;
   },
   CHANNEL_SELECT: (arg0) => {
-    let found = value.find((id) => id.id === tabId);
+    const found = value.find((id) => id.id === tabId);
     let hasItem = null != found;
     if (hasItem) {
       hasItem = set.has(found.id);
     }
-    if (!hasItem) {
-      return false !== tmp || hasItem;
-    } else {
-      if ("route" !== found.kind) {
-        set.delete(found.id);
-        let flag = "channel" === found.kind;
-        if (flag) {
-          flag = !isStaticChannelRoute(found.channelId);
-        }
-        if (flag) {
-          const channelId = found.channelId;
-          closure_2_28.track(channelId);
-          closure_2_29();
-          closure_23 = closure_23.filter((channelId) => channelId.channelId !== channelId);
-          flag = true;
-        }
-      }
-      found = set.add(found.id);
-      flag = false;
+    if (hasItem) {
+      hasItem = closure_2_30(found);
     }
-    tmp = handleChannelSelect(arg0);
+    const tmp = handleChannelSelect(arg0);
+    return false !== handleChannelSelect(arg0) || hasItem;
   },
   CHANNEL_DELETE: handleChannelDelete,
   CONNECTION_OPEN: function handleConnectionOpen() {
@@ -1437,7 +1426,7 @@ const channelTabsStore = new ChannelTabsStore(DispatcherDefault, {
     if (id !== c39) {
       loadTabsForUser(id);
     }
-    tabsExperimentEnabled = handleChannelSelect(13865).getTabsExperimentEnabled("ChannelTabsStore.handleConnectionOpen");
+    tabsExperimentEnabled = handleChannelSelect(13881).getTabsExperimentEnabled("ChannelTabsStore.handleConnectionOpen");
     let flag = tabsExperimentEnabled !== tabsExperimentEnabled;
     if (flag) {
       if (tabsExperimentEnabled) {

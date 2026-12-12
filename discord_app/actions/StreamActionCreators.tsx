@@ -1,6 +1,6 @@
-// === Module 12007: StreamActionCreators ===
+// === Module 12023: StreamActionCreators ===
 
-// Module 12007 (StreamActionCreators)
+// Module 12023 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -10,21 +10,21 @@ import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
 import ChannelUtils from "ChannelUtils" /* 5849 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8014 */;
-import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12010 */;
-import transitionToStreamDefault from "transitionToStream" /* 12036 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
+import GuildRoomActionCreators from "GuildRoomActionCreators" /* 12026 */;
+import transitionToStreamDefault from "transitionToStream" /* 12052 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
-import GameConsoleStore from "GameConsoleStore" /* 5445 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12008 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12009 */;
+import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12024 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12025 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 
 const require = globalThis.__r;
 
@@ -99,7 +99,7 @@ let closure_20 = async function _fetchStreamPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -369,7 +369,7 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
           windowOpen = voiceChannelId.getVoiceChannelId() === channelId;
         }
         if (!windowOpen) {
-          closure_1(12036)(closure_1_1);
+          closure_1(12052)(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);

@@ -1,10 +1,10 @@
-// === Module 19082: useConjureLiveReloadSetting ===
+// === Module 19124: useConjureLiveReloadSetting ===
 
-// Module 19082 (useConjureLiveReloadSetting)
-import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7883 */;
+// Module 19124 (useConjureLiveReloadSetting)
+import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7888 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureLiveReloadStore from "ConjureLiveReloadStore" /* 7866 */;
+import ConjureLiveReloadStore from "ConjureLiveReloadStore" /* 7871 */;
 
 const require = globalThis.__r;
 

@@ -1,7 +1,7 @@
-// === Module 13378: useMentionAnchor ===
+// === Module 13394: useMentionAnchor ===
 
-// Module 13378 (useMentionAnchor)
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11071 */;
+// Module 13394 (useMentionAnchor)
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11084 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 

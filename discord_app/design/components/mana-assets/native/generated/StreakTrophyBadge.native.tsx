@@ -1,19 +1,19 @@
-// === Module 10662: StreakTrophyBadge ===
+// === Module 10670: StreakTrophyBadge ===
 
-// Module 10662 (StreakTrophyBadge)
-import assetHelpers from "assetHelpers" /* 6956 */;
-import _modDef10663 from "module_10663" /* 10663 */;
-import _modDef10664 from "module_10664" /* 10664 */;
-import _modDef10665 from "module_10665" /* 10665 */;
+// Module 10670 (StreakTrophyBadge)
+import assetHelpers from "assetHelpers" /* 6957 */;
+import _modDef10671 from "module_10671" /* 10671 */;
+import _modDef10672 from "module_10672" /* 10672 */;
+import _modDef10673 from "module_10673" /* 10673 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
 const jsx = fn(21).jsx;
-let obj = { 1: null, 2: { uri: _modDef10663 }, 3: null };
-let obj2 = { uri: _modDef10663 };
-obj[2] = { uri: _modDef10664 };
-const obj3 = { uri: _modDef10664 };
-obj[3] = { uri: _modDef10665 };
+let obj = { 1: null, 2: { uri: _modDef10671 }, 3: null };
+let obj2 = { uri: _modDef10671 };
+obj[2] = { uri: _modDef10672 };
+const obj3 = { uri: _modDef10672 };
+obj[3] = { uri: _modDef10673 };
 let size = fn(2);
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StreakTrophyBadge.native.tsx");
 

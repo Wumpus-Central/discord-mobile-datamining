@@ -1,22 +1,22 @@
-// === Module 14925: VoiceChannelLinkEmbed ===
+// === Module 14944: VoiceChannelLinkEmbed ===
 
-// Module 14925 (VoiceChannelLinkEmbed)
+// Module 14944 (VoiceChannelLinkEmbed)
 import util from "util" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import useChannelName from "useChannelName" /* 5858 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8440 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8445 */;
 import _slicedToArray from "module_32" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 require = fn;
 const Image = fn(17).Image;
-const getGuildAcronym = fn(5109).getGuildAcronym;
+const getGuildAcronym = fn(5111).getGuildAcronym;
 const Permissions = fn(1071).Permissions;
 const InviteTypes = fn(5873).InviteTypes;
 const size = fn(2);

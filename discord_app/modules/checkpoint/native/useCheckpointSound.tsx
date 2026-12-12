@@ -1,9 +1,9 @@
-// === Module 12670: useCheckpointSound ===
+// === Module 12685: useCheckpointSound ===
 
-// Module 12670 (useCheckpointSound)
-import SoundUtils from "SoundUtils" /* 10930 */;
+// Module 12685 (useCheckpointSound)
+import SoundUtils from "SoundUtils" /* 10943 */;
 import noop from "module_19" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12622 */;
+import CheckpointStore from "CheckpointStore" /* 12637 */;
 
 const require = globalThis.__r;
 

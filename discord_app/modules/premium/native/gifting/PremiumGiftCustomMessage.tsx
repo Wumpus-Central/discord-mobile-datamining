@@ -1,10 +1,10 @@
-// === Module 10601: PremiumGiftCustomMessage ===
+// === Module 10609: PremiumGiftCustomMessage ===
 
-// Module 10601 (PremiumGiftCustomMessage)
+// Module 10609 (PremiumGiftCustomMessage)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
-import TextArea from "TextArea" /* 7454 */;
-import NativeGiftContext from "NativeGiftContext" /* 10473 */;
+import TextArea from "TextArea" /* 7455 */;
+import NativeGiftContext from "NativeGiftContext" /* 10481 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;
@@ -42,7 +42,7 @@ class GiftCustomMessage {
 const View = fn(17).View;
 const React4 = fn(1391).CUSTOM_GIFT_MESSAGE_MAX_LENGTH;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { container: { marginTop: nativeDefault.space.PX_24, marginHorizontal: nativeDefault.space.PX_16 } };
 const timestampProducer = createStyles.createStyles(obj);
 const obj3 = { marginTop: nativeDefault.space.PX_24, marginHorizontal: nativeDefault.space.PX_16 };

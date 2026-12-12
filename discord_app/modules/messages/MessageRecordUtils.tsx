@@ -11,10 +11,10 @@ import transformMessagPollDefault from "transformMessagPoll" /* 6552 */;
 import EmbedUtils from "EmbedUtils" /* 6553 */;
 import StickersUtils from "StickersUtils" /* 6555 */;
 import InteractionRecord from "InteractionRecord" /* 6171 */;
-import MessageRecord_mod from "MessageRecord" /* 5185 */;
+import MessageRecord_mod from "MessageRecord" /* 5187 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = globalThis.__r;
@@ -324,7 +324,7 @@ function isCurrentReactionType(count_details) {
   }
   return tmp;
 }
-let MessageRecord = fn(5185);
+let MessageRecord = fn(5187);
 ({ MessageSnapshotRecord: closure_4, MinimalMessageRecord: hasOwnProperty } = MessageRecord);
 let MessageRecord = MessageRecord_mod;
 const Constants = fn(1071);

@@ -1,6 +1,6 @@
-// === Module 17264: QuestGameLogotype ===
+// === Module 17297: QuestGameLogotype ===
 
-// Module 17264 (QuestGameLogotype)
+// Module 17297 (QuestGameLogotype)
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import FastImageDefault from "FastImage" /* 5958 */;
@@ -16,7 +16,7 @@ const jsx = fn(21).jsx;
 const obj = {};
 const merged = Object.assign(fn(5779).springSlow);
 obj.overshootClamping = true;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 const obj2 = { logo: { marginBottom: nativeDefault.space.PX_4 } };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_10 = { code: "(function QuestGameLogotypeTsx1(){let[withSpring,logoDimensionStyles,SPRING_CONFIG]=this.__closure;return{opacity:withSpring(logoDimensionStyles==null?0:1,SPRING_CONFIG,'animate-always')};})" };

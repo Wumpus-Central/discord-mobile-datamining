@@ -1,13 +1,13 @@
-// === Module 19484: ConjureDebugLogsTab ===
+// === Module 19527: ConjureDebugLogsTab ===
 
-// Module 19484 (ConjureDebugLogsTab)
+// Module 19527 (ConjureDebugLogsTab)
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureDebugJson from "ConjureDebugJson" /* 19485 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19486 */;
+import ConjureDebugJson from "ConjureDebugJson" /* 19528 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19529 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7864 */;
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7869 */;
 
 require = fn;
 function keyOf(key) {
@@ -16,7 +16,7 @@ function keyOf(key) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: metroImportDefault, jsxs: closure_8, Fragment: closure_9 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { list: { paddingHorizontal: nativeDefault.space.PX_16 }, header: null, row: null, rowHead: null, badge: null, jsonToggle: null };
 let obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj.header = { gap: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_12 };
@@ -39,15 +39,15 @@ let closure_11 = noop.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    let ChevronSmallRightIcon = tmp3(12938).ChevronSmallDownIcon;
+    let ChevronSmallRightIcon = tmp3(12953).ChevronSmallDownIcon;
     let tmp6 = tmp3;
   } else {
-    ChevronSmallRightIcon = tmp3(7719).ChevronSmallRightIcon;
+    ChevronSmallRightIcon = tmp3(7720).ChevronSmallRightIcon;
     tmp6 = tmp3;
   }
   const obj = { style: tmp.row, children: null };
   const obj2 = { style: tmp.rowHead, children: null };
-  let ts = tmp6(19475).formatClockTime(entry.ts);
+  let ts = tmp6(19518).formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;
   }
@@ -111,13 +111,13 @@ let closure_11 = noop.memo(function LogRow(entry) {
     obj10.children = items5;
     items4[1] = closure_8(tmp6(5762).Text, obj10);
     obj7.children = items4;
-    items3[1] = closure_8(tmp6(6865).PressableOpacity, obj7);
+    items3[1] = closure_8(tmp6(6866).PressableOpacity, obj7);
     let tmp9Result6 = null;
     if (expanded) {
       const obj12 = { variant: "primary", children: null };
       const obj13 = { variant: "body-xs/normal", color: str, selectable: true, children: memo.pretty };
       obj12.children = closure_7(tmp6(5762).Text, obj13);
-      tmp9Result6 = closure_7(tmp6(6858).Card, obj12);
+      tmp9Result6 = closure_7(tmp6(6859).Card, obj12);
     }
     const obj14 = { children: null };
     items3[2] = tmp9Result6;

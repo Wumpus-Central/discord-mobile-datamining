@@ -1,15 +1,15 @@
-// === Module 7628: GuildOnboardingPromptOptionButton ===
+// === Module 7629: GuildOnboardingPromptOptionButton ===
 
-// Module 7628 (GuildOnboardingPromptOptionButton)
+// Module 7629 (GuildOnboardingPromptOptionButton)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import timing_timing from "timing/timing" /* 5788 */;
-import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7629 */;
+import useGuildRoleMemberCountsDefault from "useGuildRoleMemberCounts" /* 7630 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import EmojiStore from "EmojiStore" /* 6118 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ const jsxProd = fn(21);
 let obj = { duration: 200, easing: null };
 let Easing = fn(1659).Easing;
 obj.easing = Easing.out(fn(1659).Easing.ease);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj3 = { container: { borderRadius: nativeDefault.radii.md, borderWidth: 2, borderStyle: "solid", borderColor: nativeDefault.colors.BORDER_SUBTLE, marginBottom: 8 }, optionButton: { paddingVertical: 12, paddingHorizontal: 16, display: "flex", flexDirection: "row", alignItems: "center" }, optionTextEmoji: { fontSize: 24, lineHeight: 24, marginRight: 12, paddingTop: 5 }, optionImageEmoji: { height: 24, width: 24, marginRight: 12 }, optionText: { flexShrink: 1 }, checkIcon: null, newBadgeWrapper: null, newBadge: null, roleCount: null };
 let size = { position: "absolute", top: -6, right: -6, width: 20, height: 20, backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: 10, display: "flex", alignItems: "center", justifyContent: "center" };
 obj3.checkIcon = size;
@@ -478,9 +478,9 @@ export default function PromptOptionButton(option) {
       str = "";
     }
     obj8.name = str;
-    obj7.children = ref(tmp14(7632), obj8);
+    obj7.children = ref(tmp14(7633), obj8);
     tmp71Result = tmp71(c5, obj7);
-    const tmp14Result = tmp14(7632);
+    const tmp14Result = tmp14(7633);
   }
   const items19 = [tmp71Result, ];
   const obj10 = { style: tmp.optionText, children: null };

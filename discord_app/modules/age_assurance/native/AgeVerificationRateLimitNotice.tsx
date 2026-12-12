@@ -1,9 +1,9 @@
-// === Module 8101: AgeVerificationRateLimitNotice ===
+// === Module 8106: AgeVerificationRateLimitNotice ===
 
-// Module 8101 (AgeVerificationRateLimitNotice)
+// Module 8106 (AgeVerificationRateLimitNotice)
 import util from "util" /* 1113 */;
 import _modDef3603 from "module_3603" /* 3603 */;
-import InlineNotice from "InlineNotice" /* 8097 */;
+import InlineNotice from "InlineNotice" /* 8102 */;
 import noop from "module_19" /* 19 */;
 
 require = fn;

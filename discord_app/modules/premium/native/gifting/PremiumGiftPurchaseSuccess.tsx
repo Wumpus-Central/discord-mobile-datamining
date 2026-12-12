@@ -1,14 +1,14 @@
-// === Module 13985: PremiumGiftPurchaseSuccess ===
+// === Module 14002: PremiumGiftPurchaseSuccess ===
 
-// Module 13985 (PremiumGiftPurchaseSuccess)
+// Module 14002 (PremiumGiftPurchaseSuccess)
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 5990 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import showShareActionSheet from "showShareActionSheet" /* 9009 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 10471 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import showShareActionSheet from "showShareActionSheet" /* 9014 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 10479 */;
 import noop from "module_19" /* 19 */;
-import SKUStore from "SKUStore" /* 6628 */;
+import SKUStore from "SKUStore" /* 6629 */;
 
 require = fn;
 const View = fn(17).View;
@@ -16,7 +16,7 @@ const SubscriptionIntervalTypes = fn(1391).SubscriptionIntervalTypes;
 const AnalyticsSections = fn(1071).AnalyticsSections;
 const jsxProd = fn(21);
 ({ jsx: closure_8, Fragment: closure_9, jsxs: closure_10 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { disclaimer: { marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_16 }, title: null, description: null, input: null, inputLabel: null };
 let obj3 = { marginTop: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_16 };
 obj2.title = { marginTop: nativeDefault.space.PX_24, textAlign: "center" };
@@ -33,9 +33,9 @@ let result = size.fileFinishedImporting("modules/premium/native/gifting/PremiumG
 export default function PremiumGiftSuccessBody(giftCodeRecord) {
   giftCodeRecord = giftCodeRecord.giftCodeRecord;
   const tmp = closure_11();
-  const nativeGiftContext = giftCodeRecord(10473).useNativeGiftContext();
+  const nativeGiftContext = giftCodeRecord(10481).useNativeGiftContext();
   ({ giftStyle, premiumType, planInterval } = nativeGiftContext);
-  let obj = giftCodeRecord(10473);
+  let obj = giftCodeRecord(10481);
   const giftCodeURL = giftCodeRecord(5990).getGiftCodeURL(giftCodeRecord.code);
   if (null != giftCodeRecord.giftStyle) {
     giftStyle = giftCodeRecord.giftStyle;
@@ -60,7 +60,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
     ClipboardUtils.copy(giftCodeURL);
     const result = ToastUtils.presentCopiedToClipboard();
   }, items);
-  obj3.children = closure_8(giftCodeURL(10573), { giftStyle });
+  obj3.children = closure_8(giftCodeURL(10581), { giftStyle });
   const items1 = [closure_8(View, obj3), , , , ];
   const obj6 = { style: tmp.title, variant: "heading-lg/semibold", children: null };
   const intl = tmp2(1113).intl;
@@ -82,7 +82,7 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   obj10.children = intl3.string(giftCodeRecord(1113).t["qS+yMo"]);
   const items2 = [closure_8(giftCodeRecord(5762).Text, obj10), ];
   obj5 = giftCodeURL(2180);
-  items2[1] = closure_8(giftCodeRecord(9163).InputButton, { text: giftCodeURL, icon: tmp6(5972), iconPosition: "end", onPress: callback });
+  items2[1] = closure_8(giftCodeRecord(9168).InputButton, { text: giftCodeURL, icon: tmp6(5972), iconPosition: "end", onPress: callback });
   obj9.children = items2;
   items1[3] = closure_10(View, obj9);
   const obj12 = { style: tmp.disclaimer, variant: "body-xs/normal", children: null };

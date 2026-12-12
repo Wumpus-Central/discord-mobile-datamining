@@ -1,7 +1,7 @@
-// === Module 13607: useIsRelationshipTypeSpamReportable ===
+// === Module 13623: useIsRelationshipTypeSpamReportable ===
 
-// Module 13607 (useIsRelationshipTypeSpamReportable)
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+// Module 13623 (useIsRelationshipTypeSpamReportable)
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 
 const require = globalThis.__r;
 

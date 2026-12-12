@@ -1,21 +1,21 @@
-// === Module 18729: YouBarName ===
+// === Module 18769: YouBarName ===
 
-// Module 18729 (YouBarName)
+// Module 18769 (YouBarName)
 import nativeDefault from "native" /* 575 */;
-import GuildTagDefault from "GuildTag" /* 9377 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10462 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10625 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10626 */;
-import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12938 */;
-import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18730 */;
+import GuildTagDefault from "GuildTag" /* 9382 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10470 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10633 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10634 */;
+import ChevronSmallDownIcon from "ChevronSmallDownIcon" /* 12953 */;
+import shouldShowActivityStatusDefault from "shouldShowActivityStatus" /* 18770 */;
 import noop from "module_19" /* 19 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import PresenceStore from "PresenceStore" /* 5623 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 
 require = fn;
 function Username(userId) {
@@ -29,7 +29,7 @@ function Username(userId) {
 const View = fn(17).View;
 const jsxProd = fn(21);
 ({ jsx: closure_11, jsxs: closure_12, Fragment: map1 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj = { userText: { flexDirection: "column", justifyContent: "center", height: "100%", gap: 1 }, statusRow: { flexDirection: "row", gap: nativeDefault.space.PX_4 }, statusEmoji: { width: 16, height: 16 }, usernameRow: { flexDirection: "row", alignItems: "center", overflow: "visible", gap: 2 }, username: { flexShrink: 1 }, guildTag: { marginLeft: 2, flexShrink: 0 }, statusText: { flexShrink: 1 } };
 let closure_14 = createStyles.createStyles(obj);
 let obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_4 };
@@ -42,14 +42,14 @@ export default noop.memo(function YouName(username) {
   items = [SelfPresenceStore];
   const stateFromStores = userId(504).useStateFromStores(items, () => status.getStatus());
   let obj = userId(504);
-  const customStatusActivity = userId(8881).useCustomStatusActivity();
-  let obj2 = userId(8881);
+  const customStatusActivity = userId(8886).useCustomStatusActivity();
+  let obj2 = userId(8886);
   state = undefined;
   if (customStatusActivity != null) {
     state = customStatusActivity.state;
   }
-  const gameMentionsAsPlainText = userId(10627).useGameMentionsAsPlainText(state);
-  let obj3 = userId(10627);
+  const gameMentionsAsPlainText = userId(10635).useGameMentionsAsPlainText(state);
+  let obj3 = userId(10635);
   const items1 = [PresenceStore, ApplicationStreamingStore, RelationshipStore, ChannelStore, PermissionStore, VoiceStateStore];
   let obj4 = { style: tmp.userText, children: null };
   const stateFromStores1 = userId(504).useStateFromStores(items1, () => {
@@ -65,7 +65,7 @@ export default noop.memo(function YouName(username) {
   const obj5 = { style: tmp.statusRow, children: null };
   if (stateFromStores1) {
     const obj6 = { userId, emojiSize: 16, maxFontSizeMultiplier: 1.75 };
-    let tmp9Result = closure_11(stateFromStores(10623), obj6);
+    let tmp9Result = closure_11(stateFromStores(10631), obj6);
   } else {
     let emoji;
     if (customStatusActivity != null) {
@@ -74,14 +74,14 @@ export default noop.memo(function YouName(username) {
     let tmp11Result2 = null;
     if (null != emoji) {
       const obj7 = { size: 16, style: tmp.statusEmoji, emoji: customStatusActivity.emoji };
-      tmp11Result2 = closure_11(stateFromStores(10643), obj7);
+      tmp11Result2 = closure_11(stateFromStores(10651), obj7);
     }
     const items3 = [tmp11Result2, ];
     const obj8 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, ellipsizeMode: "tail", maxFontSizeMultiplier: 1.75, style: tmp.statusText, children: null };
     let humanizeStatusResult = gameMentionsAsPlainText;
     if (gameMentionsAsPlainText == null) {
-      humanizeStatusResult = tmp2(5297).humanizeStatus(stateFromStores);
-      const tmp2Result2 = tmp2(5297);
+      humanizeStatusResult = tmp2(5299).humanizeStatus(stateFromStores);
+      const tmp2Result2 = tmp2(5299);
     }
     const obj9 = { children: null };
     obj8.children = humanizeStatusResult;

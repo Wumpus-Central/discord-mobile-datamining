@@ -1,6 +1,6 @@
-// === Module 9021: ForwardModal ===
+// === Module 9026: ForwardModal ===
 
-// Module 9021 (ForwardModal)
+// Module 9026 (ForwardModal)
 import nativeDefault from "native" /* 575 */;
 import util from "util" /* 1113 */;
 import HapticUtils from "HapticUtils" /* 5673 */;
@@ -8,30 +8,30 @@ import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 
 import ChannelUtils from "ChannelUtils" /* 5849 */;
 import ToastUtils from "ToastUtils" /* 5952 */;
 import LinkIcon from "LinkIcon" /* 5967 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import HeaderActionButton from "HeaderActionButton" /* 7914 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9018 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9019 */;
-import formatResults from "formatResults" /* 9024 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9041 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import HeaderActionButton from "HeaderActionButton" /* 7919 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9023 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9024 */;
+import formatResults from "formatResults" /* 9029 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9046 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8434 */;
-import ICYMIStore from "ICYMIStore" /* 8981 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ConversationStore from "ConversationStore" /* 8439 */;
+import ICYMIStore from "ICYMIStore" /* 8986 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MessageStore from "MessageStore" /* 6168 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9008 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9013 */;
 
 const require = globalThis.__r;
 
 require = fn;
 const View = fn(17).View;
-const MAX_DESTINATION_COUNT = fn(9022).MAX_DESTINATION_COUNT;
-let UserRowModes = fn(9023).UserRowModes;
+const MAX_DESTINATION_COUNT = fn(9027).MAX_DESTINATION_COUNT;
+let UserRowModes = fn(9028).UserRowModes;
 const jsxProd = fn(21);
 ({ jsx: closure_14, jsxs: closure_15 } = jsxProd);
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { container: { flex: 1, display: "flex", backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND } };
 let closure_16 = createStyles.createStyles(obj2);
 const size = fn(2);
@@ -164,7 +164,7 @@ export default function ForwardModal(message) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -230,7 +230,7 @@ export default function ForwardModal(message) {
                 if (forwardOptions(source[24])(message, closure_129_1)) {
                   const promise = new Promise((arg0) => {
                     closure_0 = arg0;
-                    closure_1_0(5684).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9045), {
+                    closure_1_0(5684).openAlert("staff-to-non-staff-forward", ref2(forwardOptions(9050), {
                       onConfirm() {
                         return closure_0(true);
                       },

@@ -1,6 +1,6 @@
-// === Module 15936: ProfileReadStateEndpoints ===
+// === Module 15964: ProfileReadStateEndpoints ===
 
-// Module 15936 (ProfileReadStateEndpoints)
+// Module 15964 (ProfileReadStateEndpoints)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({

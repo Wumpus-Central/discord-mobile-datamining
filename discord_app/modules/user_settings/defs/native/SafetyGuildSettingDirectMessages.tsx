@@ -1,20 +1,20 @@
-// === Module 18111: SafetyGuildSettingDirectMessages ===
+// === Module 18149: SafetyGuildSettingDirectMessages ===
 
-// Module 18111 (SafetyGuildSettingDirectMessages)
+// Module 18149 (SafetyGuildSettingDirectMessages)
 import util from "util" /* 1113 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import common_AlertDefault from "common/Alert" /* 5794 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16855 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18106 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18112 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16884 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18144 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 
 require = fn;
-const UserSettingsSafetySelectedGuildStore = fn(18103);
+const UserSettingsSafetySelectedGuildStore = fn(18141);
 ({ getSelectedGuildId: closure_4, useUserSafetySettingsSelectedGuildStore: hasOwnProperty } = UserSettingsSafetySelectedGuildStore);
-let closure_6 = fn(11870).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
-const SettingBuilders = fn(11869);
+let closure_6 = fn(11883).GUILD_SELECT_ALL_SERVERS_OPTION_ID;
+const SettingBuilders = fn(11882);
 const toggle = SettingBuilders.createToggle({
   useTitle() {
     const allowFriendsFromMutualGuildsOnly = useAllowFriendsFromMutualGuildsOnly.useAllowFriendsFromMutualGuildsOnly();
@@ -52,7 +52,7 @@ const toggle = SettingBuilders.createToggle({
       return stringResult;
     }
   },
-  parent: fn(8480).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
+  parent: fn(8485).MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue() {
     const selectedGuildId = hasOwnProperty().selectedGuildId;
     const RestrictedGuildIds = UserSettings.RestrictedGuildIds;

@@ -1,6 +1,6 @@
-// === Module 16464: FrameStackLevel ===
+// === Module 16492: FrameStackLevel ===
 
-// Module 16464 (FrameStackLevel)
+// Module 16492 (FrameStackLevel)
 import size from "module_2" /* 2 */;
 
 const obj = { Backstage: "backstage", WithinAppContent: "within-app-content", WithinCallContent: "within-call-content", AboveAppContent: "above-app-content" };

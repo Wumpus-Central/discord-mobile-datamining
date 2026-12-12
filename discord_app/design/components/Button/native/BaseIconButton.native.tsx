@@ -1,6 +1,6 @@
-// === Module 6861: BaseIconButton ===
+// === Module 6862: BaseIconButton ===
 
-// Module 6861 (BaseIconButton)
+// Module 6862 (BaseIconButton)
 import _mod1659 from "module_1659" /* 1659 */;
 import IconDefault from "Icon" /* 5778 */;
 import ButtonConstants from "ButtonConstants" /* 5781 */;
@@ -13,7 +13,7 @@ const module_1659 = _mod1659;
 
 require = fn;
 const jsx = fn(21).jsx;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let closure_4 = createStyles.createStyles((arg0, arg1) => {
   if ("sm" === arg1) {
     const obj2 = { paddingHorizontal: ButtonConstants.SMALL_BUTTON_PADDING, paddingVertical: ButtonConstants.SMALL_BUTTON_PADDING };

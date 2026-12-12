@@ -6,8 +6,8 @@ import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DiscordNativeDefault from "DiscordNative" /* 5052 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import DiscordNativeDefault from "DiscordNative" /* 5054 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 
@@ -64,7 +64,7 @@ function checkIdleAFK() {
 }
 const Constants = fn(1071);
 ({ IDLE_DURATION: hasOwnProperty, AppStates: closure_6 } = Constants);
-const SpeakingFlags = fn(5453).SpeakingFlags;
+const SpeakingFlags = fn(5451).SpeakingFlags;
 const idleSince = Date.now();
 let idle = false;
 let afk = false;

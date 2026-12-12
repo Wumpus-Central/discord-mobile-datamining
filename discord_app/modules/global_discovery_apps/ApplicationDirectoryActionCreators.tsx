@@ -1,16 +1,16 @@
-// === Module 13043: ApplicationDirectoryActionCreators ===
+// === Module 13058: ApplicationDirectoryActionCreators ===
 
-// Module 13043 (ApplicationDirectoryActionCreators)
+// Module 13058 (ApplicationDirectoryActionCreators)
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7668 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13044 */;
-import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 13045 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13040 */;
-import ApplicationDirectorySimilarApplicationsStore from "ApplicationDirectorySimilarApplicationsStore" /* 13046 */;
-import MyGuildApplicationsStore from "MyGuildApplicationsStore" /* 13047 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7669 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13059 */;
+import ApplicationDirectoryCollectionsStore from "ApplicationDirectoryCollectionsStore" /* 13060 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13055 */;
+import ApplicationDirectorySimilarApplicationsStore from "ApplicationDirectorySimilarApplicationsStore" /* 13061 */;
+import MyGuildApplicationsStore from "MyGuildApplicationsStore" /* 13062 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ let closure_22 = async function _getApplication(arg0) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -58,7 +58,7 @@ let closure_22 = async function _getApplication(arg0) {
           closure_131_7 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -141,7 +141,7 @@ let closure_23 = async function _getCategories() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -205,7 +205,7 @@ let closure_24 = async function _getSimilarApplications(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -232,7 +232,7 @@ let closure_24 = async function _getSimilarApplications(arg0) {
           closure_131_7 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -319,7 +319,7 @@ let closure_25 = async function _search(arg0) {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -357,7 +357,7 @@ let closure_25 = async function _search(arg0) {
           closure_131_18 = undefined;
           c7 = 1;
           c8 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -469,7 +469,7 @@ let closure_26 = async function _fetchCollections() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -509,7 +509,7 @@ let closure_26 = async function _fetchCollections() {
           closure_129_7 = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "format", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else {
         if (1 === tmp7) {
@@ -613,7 +613,7 @@ let closure_27 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -698,11 +698,11 @@ let closure_27 = async function _fetchIntegrationApplicationIdsForMyGuilds() {
     }
   }
 };
-fn(7668).FetchState;
-fn(13045).FetchState;
-fn(13040).FetchState;
-fn(13046).FetchState;
-const FetchState = fn(13047).FetchState;
+fn(7669).FetchState;
+fn(13060).FetchState;
+fn(13055).FetchState;
+fn(13061).FetchState;
+const FetchState = fn(13062).FetchState;
 const Endpoints = fn(1071).Endpoints;
 let c18 = 600000;
 const map = new Map();
@@ -744,7 +744,7 @@ export function getEmbedApplication(applicationId) {
               let obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -779,7 +779,7 @@ export function getEmbedApplication(applicationId) {
                 closure_128_3 = tmp45;
                 if (closure_129_3 !== closure_1_20) {
                   c5 = 3;
-                  return { value: "IconComponent", done: "IconComponent" };
+                  return { value: "JSON", done: "JSON" };
                 } else {
                   let status;
                   if (tmp45 != null) {
@@ -833,7 +833,7 @@ export function getEmbedApplication(applicationId) {
                                       let obj2 = { value, done: true };
                                       return obj2;
                                     } else {
-                                      return { value: "IconComponent", done: "IconComponent" };
+                                      return { value: "JSON", done: "JSON" };
                                     }
                                   } else {
                                     try {
@@ -868,7 +868,7 @@ export function getEmbedApplication(applicationId) {
                                         closure_128_3 = tmp45;
                                         if (closure_129_3 !== closure_1_20) {
                                           c5 = 3;
-                                          return { value: "IconComponent", done: "IconComponent" };
+                                          return { value: "JSON", done: "JSON" };
                                         } else {
                                           let status;
                                           if (tmp45 != null) {
@@ -910,7 +910,7 @@ export function getEmbedApplication(applicationId) {
                                       }
                                       c3 = 0;
                                       c5 = 3;
-                                      return { value: "IconComponent", done: "IconComponent" };
+                                      return { value: "JSON", done: "JSON" };
                                     } catch (tmp45) {
                                       if (tmp4 === c3) {
                                         c5 = tmp2;
@@ -950,7 +950,7 @@ export function getEmbedApplication(applicationId) {
               }
               c3 = 0;
               c5 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: "JSON" };
             } catch (tmp45) {
               if (tmp4 === c3) {
                 c5 = tmp2;

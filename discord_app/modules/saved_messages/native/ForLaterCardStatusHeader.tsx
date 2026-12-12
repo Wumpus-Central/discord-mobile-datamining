@@ -1,11 +1,11 @@
-// === Module 10059: ForLaterCardStatusHeader ===
+// === Module 10066: ForLaterCardStatusHeader ===
 
-// Module 10059 (ForLaterCardStatusHeader)
+// Module 10066 (ForLaterCardStatusHeader)
 import _mod17 from "module_17" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5762 */;
 import jsxProd from "jsxProd" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const View = _mod17.View;

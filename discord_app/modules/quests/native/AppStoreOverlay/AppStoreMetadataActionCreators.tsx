@@ -1,6 +1,6 @@
-// === Module 9875: AppStoreMetadataActionCreators ===
+// === Module 9882: AppStoreMetadataActionCreators ===
 
-// Module 9875 (AppStoreMetadataActionCreators)
+// Module 9882 (AppStoreMetadataActionCreators)
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncGeneratorStep from "asyncGeneratorStep" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
@@ -65,7 +65,7 @@ export function fetchAppStoreMetadata(os) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {

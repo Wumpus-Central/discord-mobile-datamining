@@ -1,10 +1,10 @@
-// === Module 20469: PushNotificationCacheManager ===
+// === Module 20516: PushNotificationCacheManager ===
 
-// Module 20469 (PushNotificationCacheManager)
-import PushNotificationDefault from "PushNotification" /* 13399 */;
-import MultiAccountStore from "MultiAccountStore" /* 13406 */;
+// Module 20516 (PushNotificationCacheManager)
+import PushNotificationDefault from "PushNotification" /* 13415 */;
+import MultiAccountStore from "MultiAccountStore" /* 13422 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 
 const prototype = function PushNotificationCacheManager() {
   const applyArgumentsResult = HermesBuiltin.applyArguments(new.target, new.target);
@@ -26,11 +26,11 @@ const prototype = function PushNotificationCacheManager() {
   applyArgumentsResult.handleUserUpdate = function handleUserUpdate() {
     currentUser = currentUser.getCurrentUser();
     if (null != currentUser) {
-      applyArgumentsResult(13399).setCurrentUser(currentUser.username, currentUser.id);
-      const obj2 = applyArgumentsResult(13399);
+      applyArgumentsResult(13415).setCurrentUser(currentUser.username, currentUser.id);
+      const obj2 = applyArgumentsResult(13415);
     } else {
-      applyArgumentsResult(13399).setCurrentUser(null, null);
-      const obj = applyArgumentsResult(13399);
+      applyArgumentsResult(13415).setCurrentUser(null, null);
+      const obj = applyArgumentsResult(13415);
     }
   };
   applyArgumentsResult.syncMultiAccountUsers = function syncMultiAccountUsers() {
@@ -42,15 +42,15 @@ const prototype = function PushNotificationCacheManager() {
       } else {
         obj4 = {};
         const item = validUsers.forEach((id) => {
-          obj4[id.id] = applyArgumentsResult(5297).getUserTag(id, { identifiable: "always" });
+          obj4[id.id] = applyArgumentsResult(5299).getUserTag(id, { identifiable: "always" });
         });
         obj3 = obj4;
       }
     } else {
       obj3 = {};
     }
-    obj4(13399).setMultiAccountUsers(obj3);
-    const obj = obj4(13399);
+    obj4(13415).setMultiAccountUsers(obj3);
+    const obj = obj4(13415);
   };
   applyArgumentsResult.handleLogout = function handleLogout() {
     const result = PushNotificationDefault.clearPushNotificationLogs();

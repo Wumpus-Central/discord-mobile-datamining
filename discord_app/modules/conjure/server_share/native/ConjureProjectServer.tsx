@@ -1,13 +1,13 @@
-// === Module 19087: ConjureProjectServer ===
+// === Module 19129: ConjureProjectServer ===
 
-// Module 19087 (ConjureProjectServer)
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 19088 */;
+// Module 19129 (ConjureProjectServer)
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 19130 */;
 import noop from "module_19" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 
 const require = fn;
-const isProjectOwner = fn(5425).isProjectOwner;
+const isProjectOwner = fn(5423).isProjectOwner;
 const jsx = fn(21).jsx;
 const size = fn(2);
 let result = size.fileFinishedImporting("modules/conjure/server_share/native/ConjureProjectServer.tsx");
@@ -18,9 +18,9 @@ export default function ConjureProjectServer(projectId) {
   const items1 = [projectId];
   const stateFromStores = projectId(504).useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
   const obj = projectId(504);
-  const result = projectId(5427).conjureServerProjectGuildId(stateFromStores);
+  const result = projectId(5425).conjureServerProjectGuildId(stateFromStores);
   dependencyMap = result;
-  const obj2 = projectId(5427);
+  const obj2 = projectId(5425);
   const items2 = [GuildStore];
   const items3 = [result];
   const stateFromStores1 = projectId(504).useStateFromStores(items2, () => {
@@ -54,8 +54,8 @@ export default function ConjureProjectServer(projectId) {
         obj6.onPress = function onPress() {
           return openConjureUnpublishUserAppAlertDefault(stateFromStores);
         };
-        obj4.children = jsx(tmp(6856).TableRow, { label: null, variant: "danger", onPress: null });
-        tmp9Result = jsx(tmp(6947).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
+        obj4.children = jsx(tmp(6857).TableRow, { label: null, variant: "danger", onPress: null });
+        tmp9Result = jsx(tmp(6948).TableRowGroup, { title: null, description: null, hasIcons: false, children: null });
       }
     }
   }

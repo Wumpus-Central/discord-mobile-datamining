@@ -1,32 +1,32 @@
-// === Module 19205: MediaKeyboard ===
+// === Module 19252: MediaKeyboard ===
 
-// Module 19205 (MediaKeyboard)
+// Module 19252 (MediaKeyboard)
 import util from "util" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChatInputUtils from "ChatInputUtils" /* 5827 */;
 import Upload from "Upload" /* 6569 */;
-import ThreadIcon from "ThreadIcon" /* 6797 */;
-import ImageIcon from "ImageIcon" /* 6811 */;
-import AppsIcon from "AppsIcon" /* 6830 */;
-import AttachmentIcon from "AttachmentIcon" /* 10057 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11471 */;
-import PollsIcon from "PollsIcon" /* 11474 */;
-import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11476 */;
-import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11478 */;
-import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13183 */;
-import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19208 */;
-import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19209 */;
+import ThreadIcon from "ThreadIcon" /* 6798 */;
+import ImageIcon from "ImageIcon" /* 6812 */;
+import AppsIcon from "AppsIcon" /* 6831 */;
+import AttachmentIcon from "AttachmentIcon" /* 10064 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11488 */;
+import PollsIcon from "PollsIcon" /* 11491 */;
+import MediaKeyboardBottomSheetHeaderSimpleDefault from "MediaKeyboardBottomSheetHeaderSimple" /* 11493 */;
+import MediaKeyboardBottomSheetActionsDefault from "MediaKeyboardBottomSheetActions" /* 11495 */;
+import PollCreationModalActionCreators from "PollCreationModalActionCreators" /* 13198 */;
+import MediaKeyboardAccessoriesContainerDefault from "MediaKeyboardAccessoriesContainer" /* 19255 */;
+import MediaKeyboardFloatingSendDefault from "MediaKeyboardFloatingSend" /* 19256 */;
 import noop from "module_19" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8288 */;
 
 require = fn;
-const DraftType = fn(8276).DraftType;
+const DraftType = fn(8281).DraftType;
 const MediaKeyboardConstants = fn(1630);
 ({ MediaKeyboardTarget: closure_6, MediaPickerActionSheetEngagedActions: metroImportDefault } = MediaKeyboardConstants);
 const Constants = fn(1071);
 ({ AnalyticEvents: closure_8, ChatInputComponentViewedTypes: closure_9 } = Constants);
 const AppLauncherRouteName = fn(1505).AppLauncherRouteName;
-const KEYBOARD_ANIMATION_CONFIG = fn(13006).KEYBOARD_ANIMATION_CONFIG;
+const KEYBOARD_ANIMATION_CONFIG = fn(13021).KEYBOARD_ANIMATION_CONFIG;
 const jsxProd = fn(21);
 ({ jsx: closure_12, jsxs: map1 } = jsxProd);
 const size = fn(2);
@@ -216,13 +216,17 @@ export default noop.memo(function MediaKeyboard(channel) {
         if (null != upload) {
           onRemove = () => MediaKeyboardUtils.handleSelectKeyboardItem(channelId, item, isIncluded, false);
         }
-        const obj2 = { channelId, disableAddDescription: null == upload, disableSpoiler: null == upload, upload: null, onAdd: null, onEdit: null, onRemove: null };
-        let tmp8 = upload;
+        const obj2 = { type: "channel", source: null, channelId: null, disableAddDescription: null, disableSpoiler: null, upload: null, onAdd: null, onEdit: null, onRemove: null };
         const obj = channel(ref[18]);
+        obj2.source = channel(ref[25]).MediaDraftActionsSource.MEDIA_KEYBOARD;
+        obj2.channelId = channelId;
+        obj2.disableAddDescription = null == upload;
+        obj2.disableSpoiler = null == upload;
+        let tmp9 = upload;
         if (upload == null) {
-          tmp8 = cloudUpload;
+          tmp9 = cloudUpload;
         }
-        obj2.upload = tmp8;
+        obj2.upload = tmp9;
         let fn2;
         if (null == upload) {
           fn2 = () => onSelectItem({ channelId, item, isIncluded });
@@ -237,7 +241,7 @@ export default noop.memo(function MediaKeyboard(channel) {
         };
         obj2.onRemove = onRemove;
         chatInputRef(ref[24])(obj2);
-        const tmp7 = chatInputRef(ref[24]);
+        const tmp8 = chatInputRef(ref[24]);
       },
       onPollsPress() {
         AnalyticsUtilsDefault.track(constants.CHAT_INPUT_COMPONENT_VIEWED, { type: constants2.POLLS, channel_id: channel.id, guild_id: channel.guild_id });
@@ -361,6 +365,6 @@ export default noop.memo(function MediaKeyboard(channel) {
     children: null
   };
   const obj7 = channel(ref[17]);
-  obj8.children = memo(chatInputRef(ref[37]), { channel, draftType: tmp8.draftType, onPressCamera: memo.onPressCamera, onAttachPress: memo.onAttachPress, onPressItem: memo.onPressItem, onLongPressItem: memo.onLongPressItem, onViewAll: memo.onViewAll, onManageLimited: memo.onManageLimited, includedUploadIds: tmp8.includedUploadIds, extensions: allowedExtensions, allowCamera: fileTypeFiltering.mediaFilesAllowed, uploadDisabled: tmp8.uploadDisabled, uploadLimit: tmp8.uploadLimit, disableWhenReachedLimit: tmp8.disableWhenReachedLimit });
-  return memo(chatInputRef(ref[36]), obj8);
+  obj8.children = memo(chatInputRef(ref[38]), { channel, draftType: tmp8.draftType, onPressCamera: memo.onPressCamera, onAttachPress: memo.onAttachPress, onPressItem: memo.onPressItem, onLongPressItem: memo.onLongPressItem, onViewAll: memo.onViewAll, onManageLimited: memo.onManageLimited, includedUploadIds: tmp8.includedUploadIds, extensions: allowedExtensions, allowCamera: fileTypeFiltering.mediaFilesAllowed, uploadDisabled: tmp8.uploadDisabled, uploadLimit: tmp8.uploadLimit, disableWhenReachedLimit: tmp8.disableWhenReachedLimit });
+  return memo(chatInputRef(ref[37]), obj8);
 });

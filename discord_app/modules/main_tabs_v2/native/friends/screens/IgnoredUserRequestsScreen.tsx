@@ -1,13 +1,13 @@
-// === Module 19699: IgnoredUserRequestsScreen ===
+// === Module 19746: IgnoredUserRequestsScreen ===
 
-// Module 19699 (IgnoredUserRequestsScreen)
+// Module 19746 (IgnoredUserRequestsScreen)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import noop from "module_19" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 
 const require = fn;
-const UserRowModes = fn(9023).UserRowModes;
+const UserRowModes = fn(9028).UserRowModes;
 const RelationshipTypes = fn(1071).RelationshipTypes;
 const jsx = fn(21).jsx;
 const size = fn(2);

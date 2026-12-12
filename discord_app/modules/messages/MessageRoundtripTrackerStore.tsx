@@ -6,8 +6,8 @@ import initializeDefault from "initialize" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import NetStats from "NetStats" /* 6070 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9752 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9758 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import NetworkStore from "NetworkStore" /* 5588 */;
 

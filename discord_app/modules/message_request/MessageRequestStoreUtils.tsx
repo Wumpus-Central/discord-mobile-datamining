@@ -1,6 +1,6 @@
-// === Module 19816: MessageRequestStoreUtils ===
+// === Module 19863: MessageRequestStoreUtils ===
 
-// Module 19816 (MessageRequestStoreUtils)
+// Module 19863 (MessageRequestStoreUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// === Module 6747: NitroPremiumSoundUtils ===
+// === Module 6748: NitroPremiumSoundUtils ===
 
-// Module 6747 (NitroPremiumSoundUtils)
+// Module 6748 (NitroPremiumSoundUtils)
 import util from "util" /* 1113 */;
 import _modDef3053 from "module_3053" /* 3053 */;
-import SoundboardConstants from "SoundboardConstants" /* 6744 */;
+import SoundboardConstants from "SoundboardConstants" /* 6745 */;
 import size from "module_2" /* 2 */;
 
 const NITRO_PREMIUM_SOUND_PACK = SoundboardConstants.NITRO_PREMIUM_SOUND_PACK;

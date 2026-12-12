@@ -1,10 +1,10 @@
-// === Module 12137: PlaintextFileMarkdownParser ===
+// === Module 12153: PlaintextFileMarkdownParser ===
 
-// Module 12137 (PlaintextFileMarkdownParser)
+// Module 12153 (PlaintextFileMarkdownParser)
 import findCodedLinks from "findCodedLinks" /* 5859 */;
 import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5885 */;
-import MarkupLinkRule from "MarkupLinkRule" /* 6731 */;
-import _modDef12138 from "module_12138" /* 12138 */;
+import MarkupLinkRule from "MarkupLinkRule" /* 6732 */;
+import _modDef12154 from "module_12154" /* 12154 */;
 
 require = fn;
 function unmaskedLink(arr) {
@@ -429,7 +429,7 @@ function limitMarkdownText(children, remaining) {
     children.length = num;
   }
 }
-let closure_2 = new _modDef12138({ html: false, linkify: false, typographer: false }).use(fn(12143).dollarmathPlugin, { allow_space: false, allow_digits: false, allow_labels: false });
+let closure_2 = new _modDef12154({ html: false, linkify: false, typographer: false }).use(fn(12159).dollarmathPlugin, { allow_space: false, allow_digits: false, allow_labels: false });
 let c3 = 1024;
 const set = new Set(["h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "li", "em", "strong", "s", "blockquote", "table", "thead", "tbody", "tr", "th", "td"]);
 const re5 = /(?:https?|steam):\/\/[^\s<]/i;

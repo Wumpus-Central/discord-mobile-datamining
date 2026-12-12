@@ -1,9 +1,9 @@
-// === Module 17997: DesignSystemFormPrimitivesSetting ===
+// === Module 18035: DesignSystemFormPrimitivesSetting ===
 
-// Module 17997 (DesignSystemFormPrimitivesSetting)
+// Module 18035 (DesignSystemFormPrimitivesSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

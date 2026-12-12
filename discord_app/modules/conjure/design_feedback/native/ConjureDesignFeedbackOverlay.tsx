@@ -1,9 +1,9 @@
-// === Module 19197: ConjureDesignFeedbackOverlay ===
+// === Module 19244: ConjureDesignFeedbackOverlay ===
 
-// Module 19197 (ConjureDesignFeedbackOverlay)
+// Module 19244 (ConjureDesignFeedbackOverlay)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19198 */;
+import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19245 */;
 import _slicedToArray from "module_32" /* 32 */;
 import noop from "module_19" /* 19 */;
 
@@ -15,7 +15,7 @@ get_ActivityIndicator = fn(17);
 const jsxProd = fn(21);
 ({ jsx: closure_8, jsxs: closure_9 } = jsxProd);
 let c10 = 24;
-const createStyles = fn(5242);
+const createStyles = fn(5244);
 let obj2 = { surface: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0 }, highlight: { position: "absolute", borderWidth: 2, borderColor: nativeDefault.colors.TEXT_BRAND, borderRadius: nativeDefault.radii.xs }, marker: null, pending: null, hint: null, hintText: null };
 let size = { position: "absolute", width: 24, height: 24, borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.TEXT_BRAND, borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST };
 obj2.marker = size;
@@ -57,14 +57,14 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     return () => {
       closure_1_9.current = false;
       if (ref.current) {
-        size(5671).hideActionSheet(projectId(19198).CONJURE_DESIGN_REMARK_SHEET_KEY);
+        size(5671).hideActionSheet(projectId(19245).CONJURE_DESIGN_REMARK_SHEET_KEY);
         const obj = size(5671);
       }
     };
   }, []);
   const items1 = [projectId];
   const effect2 = noop.useEffect(() => () => {
-    const result = projectId(7889).inspectConjurePreviewPoint(closure_1_0, projectId(15166).CONJURE_INSPECT_CLEAR_POINT);
+    const result = projectId(7894).inspectConjurePreviewPoint(closure_1_0, projectId(15186).CONJURE_INSPECT_CLEAR_POINT);
   }, items1);
   const items2 = [first2];
   const effect3 = noop.useEffect(() => {
@@ -106,7 +106,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
         point.y = Math.round(nativeEvent.nativeEvent.locationY);
         closure_4(point);
         closure_8(false);
-        const result = projectId(7889).inspectConjurePreviewPoint(point, point);
+        const result = projectId(7894).inspectConjurePreviewPoint(point, point);
         result.then((status) => {
           if (ref.current) {
             closure_4(null);
@@ -135,7 +135,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
             closure_8(true);
           }
         });
-        const obj2 = projectId(7889);
+        const obj2 = projectId(7894);
       }
     }
   }, items4);
