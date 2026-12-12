@@ -1,245 +1,203 @@
 // _runtime/metro/11340__.js
-import AbstractParserWithWordBoundaryChecking from "../11272_AbstractParserWithWordBoundaryChecking.js";
-import alphaNum from "../11335_alphaNum.js";
-import _classCallCheck from "00041__classCallCheck.js";
-import _createClass from "00042__createClass.js";
-import c3 from "00093__possibleConstructorReturn.js";
-import _getPrototypeOf from "../00095__getPrototypeOf.js";
-import _inherits from "../00098__inherits.js";
+import repeatedTimeunitPattern from "../11278_repeatedTimeunitPattern.js";
 
-const JPTimeExpressionParser = require;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {}
-}
-function createTimeComponents(createParsingComponents, match, match2, match3, match4) {
-  const parsingComponents = createParsingComponents.createParsingComponents();
-  let parsed = parseInt(JPTimeExpressionParser(11335).toHankaku(match));
-  if (isNaN(parsed)) {
-    parsed = JPTimeExpressionParser(11335).jaStringToNumber(match);
-  }
-  if (parsed > 24) {
-    return null;
+const combined =
+  "(" +
+  exports.NUMBER_PATTERN +
+  ")\\s{0,5}(" +
+  repeatedTimeunitPattern.matchAnyPattern(exports.TIME_UNIT_DICTIONARY) +
+  ")\\s{0,5}";
+const regExp = new RegExp(combined, "i");
+
+export function parseNumberPattern(str) {
+  str = str.toLowerCase();
+  if (undefined !== exports.INTEGER_WORD_DICTIONARY[str]) {
+    let num2 = exports.INTEGER_WORD_DICTIONARY[str];
   } else {
-    if (match2) {
-      let num = 30;
-      if ("\u534A" !== match2) {
+    num2 = 1;
+    if ("une" !== str) {
+      num2 = 1;
+      if ("un" !== str) {
+        let num3 = 3;
+        if (!str.match(/quelques?/)) {
+          let num4 = 0.5;
+          if (!str.match(/demi-?/)) {
+            const _parseFloat = parseFloat;
+            num4 = parseFloat(str);
+          }
+          num3 = num4;
+        }
+        num2 = num3;
+      }
+    }
+  }
+  return num2;
+}
+export function parseOrdinalNumberPattern(str) {
+  str = str.toLowerCase();
+  return parseInt(str.replace(/(?:er)$/i, ""));
+}
+export function parseYear(match) {
+  if (obj.test(match)) {
+    const _parseInt3 = parseInt;
+    return -parseInt(match.replace(/BC/i, ""));
+  } else {
+    if (!obj2.test(match)) {
+      if (!obj3.test(match)) {
         const _parseInt = parseInt;
-        const parsed1 = parseInt(JPTimeExpressionParser(11335).toHankaku(match2));
-        const _isNaN = isNaN;
-        num = parsed1;
-        if (isNaN(parsed1)) {
-          num = JPTimeExpressionParser(11335).jaStringToNumber(match2);
-        }
-      }
-      if (num >= 60) {
-        return null;
-      } else {
-        parsingComponents.assign("minute", num);
-      }
-    }
-    if (match3) {
-      const _parseInt2 = parseInt;
-      let parsed2 = parseInt(JPTimeExpressionParser(11335).toHankaku(match3));
-      const _isNaN2 = isNaN;
-      if (isNaN(parsed2)) {
-        parsed2 = JPTimeExpressionParser(11335).jaStringToNumber(match3);
-      }
-      if (parsed2 >= 60) {
-        return null;
-      } else {
-        parsingComponents.assign("second", parsed2);
-      }
-    }
-    let num5 = -1;
-    let num6 = parsed;
-    if (match4) {
-      if (parsed > 12) {
-        return null;
-      } else {
-        if ("\u5348\u524D" !== match4) {
-          if ("a" !== str2.toLowerCase()) {
-            let tmp8 = "\u5348\u5F8C" !== match4;
-            if (tmp8) {
-              tmp8 = "p" !== match4[0].toLowerCase();
-            }
-            num5 = -1;
-            num6 = parsed;
-            if (!tmp8) {
-              let sum = parsed;
-              if (12 != parsed) {
-                sum = parsed + 12;
-              }
-              num6 = sum;
-              num5 = JPTimeExpressionParser(11270).Meridiem.PM;
-            }
+        const parsed = parseInt(match);
+        let sum = parsed;
+        if (parsed < 100) {
+          let num3 = 2000;
+          if (parsed > 50) {
+            num3 = 1900;
           }
-          str2 = match4[0];
+          sum = parsed + num3;
         }
-        const AM = JPTimeExpressionParser(11270).Meridiem.AM;
-        num5 = AM;
-        num6 = parsed;
-        if (12 === parsed) {
-          num6 = 0;
-          num5 = AM;
+        return sum;
+      }
+      obj3 = /C/i;
+    }
+    const _parseInt2 = parseInt;
+    return parseInt(match.replace(/[^\d]+/i, ""));
+  }
+  obj = /AC/i;
+}
+export function parseDuration(arg0) {
+  let str = arg0;
+  const obj = {};
+  let match = regExp.exec(arg0);
+  while (match) {
+    let str2 = match[1];
+    let str3 = str2.toLowerCase();
+    if (undefined !== exports.INTEGER_WORD_DICTIONARY[str3]) {
+      let num = exports.INTEGER_WORD_DICTIONARY[str3];
+    } else {
+      num = 1;
+      if ("une" !== str3) {
+        num = 1;
+        if ("un" !== str3) {
+          let num2 = 3;
+          if (!str3.match(/quelques?/)) {
+            let num3 = 0.5;
+            if (!str3.match(/demi-?/)) {
+              let _parseFloat = parseFloat;
+              num3 = parseFloat(str3);
+            }
+            num2 = num3;
+          }
+          num = num2;
         }
       }
     }
-    parsingComponents.assign("hour", num6);
-    if (num5 >= 0) {
-      parsingComponents.assign("meridiem", num5);
-    } else if (num6 < 12) {
-      parsingComponents.imply("meridiem", JPTimeExpressionParser(11270).Meridiem.AM);
-    } else {
-      parsingComponents.imply("meridiem", JPTimeExpressionParser(11270).Meridiem.PM);
-    }
-    return parsingComponents;
+    let str4 = match[2];
+    obj[exports.TIME_UNIT_DICTIONARY[str4.toLowerCase(str4)]] = num;
+    let substr = str.substring(match[0].length);
+    match = regExp.exec(substr);
+    str = substr;
   }
+  return obj;
 }
-const keys = Object.keys(alphaNum.NUMBER);
-const text = `(?:(午前|午後|A.M.|P.M.|AM|PM))?(?:[\\s,，、]*)(?:([0-9０-９]+|[${obj.join("")}`;
-const keys1 = Object.keys(alphaNum.NUMBER);
-const text1 = `${`(?:(午前|午後|A.M.|P.M.|AM|PM))?(?:[\\s,，、]*)(?:([0-9０-９]+|[${obj.join("")}`}]+)(?:\\s*)(?:時(?!間)|:|：)(?:\\s*)([0-9０-９]+|半|[${obj2.join("")}`;
-const keys2 = Object.keys(alphaNum.NUMBER);
-const regExp = new RegExp(
-  text1 +
-    "]+)?(?:\\s*)(?:\u5206|:|\uFF1A)?(?:\\s*)([0-9\uFF10-\uFF19]+|[" +
-    keys2.join("") +
-    "]+)?(?:\\s*)(?:\u79D2)?)(?:\\s*(A.M.|P.M.|AM?|PM?))?",
-  "i",
-);
-const keys3 = Object.keys(alphaNum.NUMBER);
-const text2 = `(?:^\\s*(?:から|\\-|\\–|\\－|\\~|\\〜)\\s*)(?:(午前|午後|A.M.|P.M.|AM|PM))?(?:[\\s,，、]*)(?:([0-9０-９]+|[${obj4.join("")}`;
-const keys4 = Object.keys(alphaNum.NUMBER);
-const text3 = `${`(?:^\\s*(?:から|\\-|\\–|\\－|\\~|\\〜)\\s*)(?:(午前|午後|A.M.|P.M.|AM|PM))?(?:[\\s,，、]*)(?:([0-9０-９]+|[${obj4.join("")}`}]+)(?:\\s*)(?:時|:|：)(?:\\s*)([0-9０-９]+|半|[${obj5.join("")}`;
-const keys5 = Object.keys(alphaNum.NUMBER);
-const regExp1 = new RegExp(
-  text3 +
-    "]+)?(?:\\s*)(?:\u5206|:|\uFF1A)?(?:\\s*)([0-9\uFF10-\uFF19]+|[" +
-    keys5.join("") +
-    "]+)?(?:\\s*)(?:\u79D2)?)(?:\\s*(A.M.|P.M.|AM?|PM?))?",
-  "i",
-);
-class JPTimeExpressionParser {
-  constructor() {
-    self = this;
-    tmp = c2(this, JPTimeExpressionParser);
-    tmp2 = closure_4;
-    obj = closure_4(JPTimeExpressionParser);
-    tmp3 = closure_3;
-    if (hasOwnProperty()) {
-      tmp7 = globalThis;
-      _Reflect = Reflect;
-      tmp8 = arguments;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      tmp4 = arguments;
-      tmp5 = arguments;
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
-  }
-}
-_inherits(JPTimeExpressionParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
-const entry = {
-  key: "innerPattern",
-  value: function innerPattern() {
-    return regExp;
-  },
+export const WEEKDAY_DICTIONARY = {
+  dimanche: 0,
+  dim: 0,
+  lundi: 1,
+  lun: 1,
+  mardi: 2,
+  mar: 2,
+  mercredi: 3,
+  mer: 3,
+  jeudi: 4,
+  jeu: 4,
+  vendredi: 5,
+  ven: 5,
+  samedi: 6,
+  sam: 6,
 };
-const items = [
-  entry,
-  {
-    key: "innerExtract",
-    value: function innerExtract(createParsingResult, index) {
-      if (index.index > 0) {
-        if (str.match(/\w/)) {
-          return null;
-        }
-        str = createParsingResult.text[index.index - 1];
-      }
-      const parsingResult = createParsingResult.createParsingResult(index.index, index[0]);
-      let tmp3 = index[1];
-      if (null === tmp3) {
-        tmp3 = index[5];
-      }
-      parsingResult.start = createTimeComponents(createParsingResult, index[2], index[3], index[4], tmp3);
-      if (parsingResult.start) {
-        const match = regExp1.exec(createParsingResult.text.substring(parsingResult.index + parsingResult.text.length));
-        let tmp7 = parsingResult;
-        if (match) {
-          parsingResult.text = parsingResult.text + match[0];
-          let tmp11 = match[1];
-          if (null === tmp11) {
-            tmp11 = match[5];
-          }
-          parsingResult.end = createTimeComponents(createParsingResult, match[2], match[3], match[4], tmp11);
-          let tmp17 = null;
-          if (parsingResult.end) {
-            const end = parsingResult.end;
-            const isCertainResult = end.isCertain("meridiem");
-            let isCertainResult1 = !isCertainResult;
-            if (!isCertainResult) {
-              const start = parsingResult.start;
-              isCertainResult1 = start.isCertain("meridiem");
-            }
-            if (isCertainResult1) {
-              ({ end: end2, start: start2 } = parsingResult);
-              end2.imply("meridiem", start2.get("meridiem"));
-              const start3 = parsingResult.start;
-              value = start3.get("meridiem");
-              if (value === JPTimeExpressionParser(11270).Meridiem.PM) {
-                const start5 = parsingResult.start;
-                const end10 = parsingResult.end;
-                const diff = start5.get("hour") - 12;
-                if (diff > end10.get("hour")) {
-                  const end6 = parsingResult.end;
-                  end6.imply("meridiem", JPTimeExpressionParser(11270).Meridiem.AM);
-                } else {
-                  const end3 = parsingResult.end;
-                  if (end3.get("hour") < 12) {
-                    ({ end: end4, end: end5 } = parsingResult);
-                    end4.assign("hour", end5.get("hour") + 12);
-                  }
-                }
-              }
-            }
-            const end7 = parsingResult.end;
-            const start4 = parsingResult.start;
-            const time = end7.date().getTime();
-            const dateResult = end7.date();
-            tmp17 = parsingResult;
-            if (time < dateResult1.getTime()) {
-              ({ end: end8, end: end9 } = parsingResult);
-              end8.imply("day", end9.get("day") + 1);
-              tmp17 = parsingResult;
-            }
-            dateResult1 = start4.date();
-          }
-          tmp7 = tmp17;
-        }
-        let tmp4 = tmp7;
-      } else {
-        index.index = index.index + index[0].length;
-        tmp4 = null;
-      }
-      return tmp4;
-    },
-  },
-];
-
-export default _createClass(JPTimeExpressionParser, items);
+export const MONTH_DICTIONARY = {
+  janvier: 1,
+  jan: 1,
+  "jan.": 1,
+  février: 2,
+  fév: 2,
+  "fév.": 2,
+  fevrier: 2,
+  fev: 2,
+  "fev.": 2,
+  mars: 3,
+  mar: 3,
+  "mar.": 3,
+  avril: 4,
+  avr: 4,
+  "avr.": 4,
+  mai: 5,
+  juin: 6,
+  jun: 6,
+  juillet: 7,
+  juil: 7,
+  jul: 7,
+  "jul.": 7,
+  août: 8,
+  aout: 8,
+  septembre: 9,
+  sep: 9,
+  "sep.": 9,
+  sept: 9,
+  "sept.": 9,
+  octobre: 10,
+  oct: 10,
+  "oct.": 10,
+  novembre: 11,
+  nov: 11,
+  "nov.": 11,
+  décembre: 12,
+  decembre: 12,
+  dec: 12,
+  "dec.": 12,
+};
+export const INTEGER_WORD_DICTIONARY = {
+  un: 1,
+  deux: 2,
+  trois: 3,
+  quatre: 4,
+  cinq: 5,
+  six: 6,
+  sept: 7,
+  huit: 8,
+  neuf: 9,
+  dix: 10,
+  onze: 11,
+  douze: 12,
+  treize: 13,
+};
+export const TIME_UNIT_DICTIONARY = {
+  sec: "second",
+  seconde: "second",
+  secondes: "second",
+  min: "minute",
+  mins: "minute",
+  minute: "minute",
+  minutes: "minute",
+  h: "hour",
+  hr: "hour",
+  hrs: "hour",
+  heure: "hour",
+  heures: "hour",
+  jour: "day",
+  jours: "day",
+  semaine: "week",
+  semaines: "week",
+  mois: "month",
+  trimestre: "quarter",
+  trimestres: "quarter",
+  ans: "year",
+  année: "year",
+  années: "year",
+};
+export const NUMBER_PATTERN =
+  "(?:" +
+  repeatedTimeunitPattern.matchAnyPattern(exports.INTEGER_WORD_DICTIONARY) +
+  "|[0-9]+|[0-9]+\\.[0-9]+|une?\\b|quelques?|demi-?)";
+export const ORDINAL_NUMBER_PATTERN = "(?:[0-9]{1,2}(?:er)?)";
+export const YEAR_PATTERN = "(?:[1-9][0-9]{0,3}\\s*(?:AC|AD|p\\.\\s*C(?:hr?)?\\.\\s*n\\.)|[1-2][0-9]{3}|[5-9][0-9])";
+export const TIME_UNITS_PATTERN = repeatedTimeunitPattern.repeatedTimeunitPattern("", combined);

@@ -1,46 +1,25 @@
 // _runtime/metro/16258__.js
-import _mod16238 from "16238__.js";
-import _mod16259 from "16259__.js";
+const require = globalThis.__r;
 
-let tmp = _mod16238.process && _mod16238.process.versions;
-if (!tmp) {
-  tmp = _mod16238.Deno && _mod16238.Deno.version;
-  const tmp2 = _mod16238.Deno && _mod16238.Deno.version;
-}
-let str = tmp;
-if (tmp) {
-  str = tmp.v8;
-}
-let tmp3;
-if (str) {
-  const parts = str.split(".");
-  if (parts[0] <= 0) {
-    let num3 = +parts[0] + parts[1];
-  } else {
-    num3 = 1;
-  }
-  tmp3 = num3;
-  let tmp4 = parts;
-}
-let _module = !tmp3;
-if (!tmp3) {
-  _module = _mod16259;
-}
-if (_module) {
-  const match = _mod16259.match(/Edge\/(\d+)/);
-  let tmp8 = !match;
-  if (match) {
-    tmp8 = match[1] >= 74;
-  }
-  _module = tmp8;
-  tmp4 = match;
-}
-if (_module) {
-  _module = _mod16259.match(/Chrome\/(\d+)/);
-  tmp4 = _module;
-}
-if (_module) {
-  tmp3 = +tmp4[1];
-}
+const require = arg1;
+const dependencyMap = arg6;
 
-export default tmp3;
+export function getSupportedUnits(locale) {
+  _require = locale;
+  const units = require("16259__.js").units;
+  return units.filter((item) =>
+    (function isSupported(unit, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const obj = { style: "unit", unit };
+        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
+        return memoizedNumberFormat.resolvedOptions().unit === unit;
+      } catch (err) {
+        return false;
+      }
+    })(item, closure_0),
+  );
+}

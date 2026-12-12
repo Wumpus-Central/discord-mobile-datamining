@@ -1,5 +1,5 @@
 // _runtime/00064_sizesDiffer.js
-let closure_0 = { width: "t", height: "format" };
+let closure_0 = { width: "t", height: "formatToPlainString" };
 
 export default function sizesDiffer(arg0, arg1) {
   let size = arg0;

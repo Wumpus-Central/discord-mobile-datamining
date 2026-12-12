@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/illustrations",
-  width: 180,
-  height: 108,
+  httpServerLocation: "/assets/images/native/premium/logos",
+  width: 184,
+  height: 17,
   scales: [2, 3],
-  hash: "fdbdffcc03357c67352ab2f9dff83bf6",
-  name: "img_what_you_lose_profile_tier1_light",
+  hash: "dc6e9b555a9114d9845b29b8de00cc4e",
+  name: "server_boost_logo_dark",
   type: "png",
 });

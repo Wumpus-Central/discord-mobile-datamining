@@ -1,36 +1,19 @@
 // _runtime/metro/16272__.js
-import _mod16263 from "16263__.js";
-import _mod16264 from "16264__.js";
-import _mod16271 from "16271__.js";
+import _mod16270 from "16270__.js";
+import _mod16273 from "16273__.js";
+import _mod16275 from "16275__.js";
 
-export default (arg0, arg1) => {
-  if ("string" === arg1) {
-    const toString = arg0.toString;
-    if (_mod16264(toString)) {
-      const tmp4 = _mod16271(toString, arg0);
-      if (!tmpResult(tmp4)) {
-        return tmp4;
-      }
-      tmpResult = _mod16263;
+let fn = Object;
+let closure_3 = _mod16273("".split);
+if (_mod16270(() => !Object("z").propertyIsEnumerable(0))) {
+  fn = (arg0) => {
+    if ("String" === _mod16275(arg0)) {
+      let tmp2 = closure_3(arg0, "");
+    } else {
+      tmp2 = Object(arg0);
     }
-  }
-  const valueOf = arg0.valueOf;
-  if (_mod16264(valueOf)) {
-    const tmp8 = _mod16271(valueOf, arg0);
-    if (!tmp5Result(tmp8)) {
-      return tmp8;
-    }
-    tmp5Result = _mod16263;
-  }
-  if ("string" !== arg1) {
-    const toString2 = arg0.toString;
-    if (_mod16264(toString2)) {
-      const tmp10 = _mod16271(toString2, arg0);
-      if (!tmp5Result2(tmp10)) {
-        return tmp10;
-      }
-      tmp5Result2 = _mod16263;
-    }
-  }
-  throw new TypeError("Can't convert object to primitive value");
-};
+    return tmp2;
+  };
+}
+
+export default fn;

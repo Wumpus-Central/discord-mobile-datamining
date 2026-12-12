@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 255,
   height: 255,
   scales: [1],
-  hash: "fa6d60b1a846a1bf675b40091d9cc3e8",
-  name: "img_account_sync_bluesky_white",
+  hash: "a83a032a2aa2402080364f9a28b48f9e",
+  name: "img_account_sync_bluesky_light_and_dark",
   type: "png",
 });

@@ -67,7 +67,7 @@ export function makeMultiplexedTransport(arg0, arg1) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {
@@ -131,7 +131,7 @@ export function makeMultiplexedTransport(arg0, arg1) {
             if (!length) {
               items = ["event"];
             }
-            dependencyMap(728).forEachEnvelopeItem(dependencyMap, /* F81906 */ function() { ... });
+            dependencyMap(728).forEachEnvelopeItem(dependencyMap, /* F82119 */ function() { ... });
             return dependencyMap2;
           }
         }).map((dsn) => {

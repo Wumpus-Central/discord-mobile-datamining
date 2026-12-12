@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/premium/logos",
-  width: 101,
-  height: 19,
+  httpServerLocation: "/assets/modules/billing/native/images",
+  width: 223,
+  height: 126,
   scales: [2, 3],
-  hash: "dc1cee3a8f17b01e1093a161d78cdfbe",
-  name: "img_logo_plus_boost",
+  hash: "06b6cfc90c8de0a27298c16b4f578563",
+  name: "blocked-purchases-light",
   type: "png",
 });

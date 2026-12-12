@@ -1,0 +1,13 @@
+// _runtime/metro/12585__.js
+import registerAsset from "01119__.js";
+
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/modules/safety_hub/images",
+  width: 350,
+  height: 350,
+  scales: [1],
+  hash: "7a8a46b7183aa288b337307e4c0a2421",
+  name: "video_light",
+  type: "png",
+});

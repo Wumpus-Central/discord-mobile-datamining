@@ -1,12 +1,7 @@
 // _runtime/metro/07103__.js
-import RNGestureHandlerModuleDefault from "../07052_RNGestureHandlerModule.js";
+import noop from "00019__.js";
 
-importDefault = arg2;
-const dependencyMap = arg6;
+({ useEffect, useRef } = noop);
+new Map();
 
-export function getModuleId() {
-  if (moduleId == null) {
-    moduleId = RNGestureHandlerModuleDefault.getModuleId();
-  }
-  return moduleId;
-}
+export function useDetectorAttachmentGuard(tmp8Result5) {}

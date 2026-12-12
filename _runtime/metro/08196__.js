@@ -1,5 +1,5 @@
 // _runtime/metro/08196__.js
-import _modDef8127 from "08127__.js";
+import _modDef8132 from "08132__.js";
 import _classCallCheck from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import c3 from "00093__possibleConstructorReturn.js";
@@ -7,7 +7,7 @@ import _getPrototypeOf from "../00095__getPrototypeOf.js";
 import _inherits from "../00098__inherits.js";
 import noop from "00019__.js";
 
-const RadialGradient = importDefault;
+const Pattern = importDefault;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -27,12 +27,12 @@ function _isNativeReflectConstruct() {
   } catch (err) {}
 }
 const jsx = fn(21).jsx;
-class RadialGradient {
+class Pattern {
   constructor() {
     self = this;
-    tmp = c2(this, RadialGradient);
+    tmp = c2(this, Pattern);
     tmp2 = closure_4;
-    obj = closure_4(RadialGradient);
+    obj = closure_4(Pattern);
     tmp3 = closure_3;
     if (closure_6()) {
       tmp7 = globalThis;
@@ -47,35 +47,55 @@ class RadialGradient {
     return tmp3(self, constructResult);
   }
 }
-_inherits(RadialGradient, _modDef8127);
+_inherits(Pattern, _modDef8132);
 const entry = {
   key: "render",
   value: function render() {
     const self = this;
     const props = this.props;
-    ({ rx, ry, r, cx, cy, fx } = props);
-    if (undefined === fx) {
-      fx = cx;
+    ({ patternTransform, patternUnits, patternContentUnits } = props);
+    ({ transform, id, x, y, width, height, children, viewBox, preserveAspectRatio } = props);
+    if (!patternTransform) {
+      patternTransform = transform;
     }
-    let fy = props.fy;
-    const obj = { fx, fy: null, rx: null, ry: null, cx: null, cy: null };
-    if (undefined === fy) {
-      fy = cy;
+    if (!patternTransform) {
+      patternTransform = props;
     }
-    obj.fy = fy;
-    if (!rx) {
-      rx = r;
+    const tmp3Result = Pattern(8116)(patternTransform);
+    const size = {
+      x,
+      y,
+      width,
+      height,
+      name: id,
+      matrix: tmp3Result,
+      patternTransform: tmp3Result,
+      patternUnits: null,
+      patternContentUnits: null,
+    };
+    let num = patternUnits;
+    if (patternUnits) {
+      num = Pattern(8188)[patternUnits];
     }
-    obj.rx = rx;
-    if (!ry) {
-      ry = r;
+    if (!num) {
+      num = 0;
     }
-    obj.ry = ry;
-    obj.cx = cx;
-    obj.cy = cy;
-    const merged = Object.assign(obj);
-    const merged1 = Object.assign(RadialGradient(8182)(props, this));
-    return jsx(RadialGradient(8197), {
+    size.patternUnits = num;
+    let num2 = 1;
+    if (patternContentUnits) {
+      num2 = Pattern(8188)[patternContentUnits];
+    }
+    size.patternContentUnits = num2;
+    const obj = {
+      ref(arg0) {
+        return self.refMethod(arg0);
+      },
+    };
+    const tmp3 = Pattern(8116);
+    const merged = Object.assign(size);
+    const merged1 = Object.assign(Pattern(8121)({ viewBox, preserveAspectRatio }));
+    obj.children = children;
+    return jsx(Pattern(8197), {
       ref(arg0) {
         return self.refMethod(arg0);
       },
@@ -83,8 +103,8 @@ const entry = {
   },
 };
 const items = [entry];
-const importDefaultResultResult = _createClass(RadialGradient, items);
-importDefaultResultResult.displayName = "RadialGradient";
-importDefaultResultResult.defaultProps = { cx: "50%", cy: "50%", r: "50%" };
+const importDefaultResultResult = _createClass(Pattern, items);
+importDefaultResultResult.displayName = "Pattern";
+importDefaultResultResult.defaultProps = { x: "0%", y: "0%", width: "100%", height: "100%" };
 
 export default importDefaultResultResult;

@@ -1,7 +1,7 @@
 // _runtime/metro/11427__.js
 import _possibleConstructorReturn from "00093__possibleConstructorReturn.js";
-import now from "../11289_now.js";
-import _mod11421 from "11421__.js";
+import AbstractParserWithWordBoundaryChecking from "../11285_AbstractParserWithWordBoundaryChecking.js";
+import now from "../11302_now.js";
 import _classCallCheck_mod from "00041__classCallCheck.js";
 import _createClass from "00042__createClass.js";
 import _getPrototypeOf from "../00095__getPrototypeOf.js";
@@ -91,12 +91,12 @@ if (self2) {
     }
     const _Object3 = Object;
     let closure_7 = fn(now);
-    class UKCasualDateParser {
+    class ESCasualDateParser {
       constructor() {
         self = this;
-        tmp = closure_0(this, UKCasualDateParser);
+        tmp = closure_0(this, ESCasualDateParser);
         tmp2 = c2;
-        obj = c2(UKCasualDateParser);
+        obj = c2(ESCasualDateParser);
         tmp3 = closure_1;
         if (closure_3()) {
           tmp7 = globalThis;
@@ -111,43 +111,34 @@ if (self2) {
         return tmp3(self, constructResult);
       }
     }
-    _classCallCheck = UKCasualDateParser;
-    _inherits(UKCasualDateParser, _mod11421.AbstractParserWithLeftRightBoundaryChecking);
+    _classCallCheck = ESCasualDateParser;
+    _inherits(ESCasualDateParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
     const entry = {
-      key: "innerPatternString",
-      value: function innerPatternString(arg0) {
-        return "(?:\u0437|\u0456\u0437|\u0432\u0456\u0434)?\\s*(\u0441\u044C\u043E\u0433\u043E\u0434\u043D\u0456|\u0432\u0447\u043E\u0440\u0430|\u0437\u0430\u0432\u0442\u0440\u0430|\u043F\u0456\u0441\u043B\u044F\u0437\u0430\u0432\u0442\u0440\u0430|\u043F\u0456\u0441\u043B\u044F\u043F\u0456\u0441\u043B\u044F\u0437\u0430\u0432\u0442\u0440\u0430|\u043F\u043E\u0437\u0430\u043F\u043E\u0437\u0430\u0432\u0447\u043E\u0440\u0430|\u043F\u043E\u0437\u0430\u0432\u0447\u043E\u0440\u0430)";
+      key: "innerPattern",
+      value: function innerPattern(arg0) {
+        return /(ahora|hoy|mañana|ayer)(?=\W|$)/i;
       },
     };
     let items = [entry];
     const entry1 = {
       key: "innerExtract",
       value: function innerExtract(reference, arg1) {
-        const formatted = arg1[1].toLowerCase();
-        if ("\u0441\u044C\u043E\u0433\u043E\u0434\u043D\u0456" === formatted) {
+        const formatted = arg1[0].toLowerCase();
+        if ("ahora" === formatted) {
+          return closure_7.now(reference.reference);
+        } else if ("hoy" === formatted) {
           return closure_7.today(reference.reference);
-        } else if ("\u0432\u0447\u043E\u0440\u0430" === formatted) {
-          return closure_7.yesterday(reference.reference);
-        } else if ("\u0437\u0430\u0432\u0442\u0440\u0430" === formatted) {
+        } else if ("ma\u00F1ana" === formatted) {
           return closure_7.tomorrow(reference.reference);
-        } else if ("\u043F\u0456\u0441\u043B\u044F\u0437\u0430\u0432\u0442\u0440\u0430" === formatted) {
-          return closure_7.theDayAfter(reference.reference, 2);
-        } else if (
-          "\u043F\u0456\u0441\u043B\u044F\u043F\u0456\u0441\u043B\u044F\u0437\u0430\u0432\u0442\u0440\u0430" ===
-          formatted
-        ) {
-          return closure_7.theDayAfter(reference.reference, 3);
-        } else if ("\u043F\u043E\u0437\u0430\u0432\u0447\u043E\u0440\u0430" === formatted) {
-          return closure_7.theDayBefore(reference.reference, 2);
-        } else if ("\u043F\u043E\u0437\u0430\u043F\u043E\u0437\u0430\u0432\u0447\u043E\u0440\u0430" === formatted) {
-          return closure_7.theDayBefore(reference.reference, 3);
+        } else if ("ayer" === formatted) {
+          return closure_7.yesterday(reference.reference);
         } else {
           return tmp2;
         }
       },
     };
     items[1] = entry1;
-    exports.default = _createClass(UKCasualDateParser, items);
+    exports.default = _createClass(ESCasualDateParser, items);
   } else {
     const _Object2 = Object;
   }

@@ -1,12 +1,10 @@
 // _runtime/metro/16289__.js
-import _mod16287 from "16287__.js";
+import _mod16273 from "16273__.js";
+import _mod16290 from "16290__.js";
 
-export default (arg0, arg1) => {
-  const tmp = _mod16287(arg0);
-  if (tmp < 0) {
-    let tmp3 = max(tmp + arg1, 0);
-  } else {
-    tmp3 = min(tmp, arg1);
-  }
-  return tmp3;
-};
+let closure_2 = _mod16273({}.hasOwnProperty);
+
+export default Object.hasOwn ||
+  function hasOwn(arg0, arg1) {
+    return closure_2(_mod16290(arg0), arg1);
+  };

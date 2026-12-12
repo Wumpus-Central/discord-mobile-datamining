@@ -255,7 +255,7 @@ export const httpClientIntegration = registerSpanErrorInstrumentation.defineInte
                             const str = getAllResponseHeaders.getAllResponseHeaders();
                             if (str) {
                               const parts = str.split("\r\n");
-                              return parts.reduce(/* F146714 */ function() { ... }, {});
+                              return parts.reduce(/* F147086 */ function() { ... }, {});
                             } else {
                               return {};
                             }

@@ -1,211 +1,108 @@
 // _runtime/metro/09341__.js
-import _mod9335 from "09335__.js";
-import _classCallCheck from "00041__classCallCheck.js";
-import _createClass from "00042__createClass.js";
-import c3 from "00093__possibleConstructorReturn.js";
-import _getPrototypeOf from "../00095__getPrototypeOf.js";
-import _inherits from "../00098__inherits.js";
-
-const HashMD = require;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const call = valueOf.call;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    if (typeof call === "unknown") {
-      let callResult = valueOf();
-    } else {
-      callResult = call(constructResult);
-    }
-    closure_0 = !callResult;
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+function number(blockLen) {
+  const error = new Error("positive integer expected, not " + blockLen);
+  throw error;
+}
+function bool(flag) {
+  if (typeof flag !== "boolean") {
+    const _Error = Error;
+    const _HermesInternal = HermesInternal;
+    const error = new Error("boolean expected, not " + flag);
+    throw error;
   }
 }
-class HashMD {
-  constructor(arg0, arg1, arg2, arg3) {
-    self = this;
-    tmp = c2(this, HashMD);
-    tmp2 = closure_4;
-    obj = closure_4(HashMD);
-    tmp3 = closure_3;
-    if (hasOwnProperty()) {
-      tmp5 = globalThis;
-      _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
-    } else {
-      constructResult = obj.apply(self, undefined);
+function bytes(obj) {
+  const substr = [...arguments].slice();
+  let tmp = obj instanceof Uint8Array;
+  if (!tmp) {
+    let tmp3 = null != obj && typeof obj === "object";
+    if (tmp3) {
+      tmp3 = "Uint8Array" === obj.constructor.name;
     }
-    tmp3Result = tmp3(self, constructResult);
-    tmp3Result.blockLen = global;
-    tmp3Result.outputLen = require;
-    tmp3Result.padOffset = importDefault;
-    tmp3Result.isLE = importAll;
-    tmp3Result.finished = false;
-    tmp3Result.length = 0;
-    tmp3Result.pos = 0;
-    tmp3Result.destroyed = false;
-    uint8Array = new Uint8Array(global);
-    tmp3Result.buffer = uint8Array;
-    tmp3Result.view = closure_0(closure_1[5]).createView(tmp3Result.buffer);
-    return tmp3Result;
+    tmp = tmp3;
   }
-}
-_inherits(HashMD, _mod9335.Hash);
-const entry = {
-  key: "update",
-  value: function update(arg0) {
-    let tmp8;
-    const self = this;
-    HashMD(9336).exists(this);
-    ({ buffer, blockLen, view } = this);
-    const toBytesResult = HashMD(9335).toBytes(arg0);
-    let num = 0;
-    if (0 < toBytesResult.length) {
-      do {
-        let _Math = Math;
-        let bound = Math.min(blockLen - self.pos, length - num);
-        if (bound !== blockLen) {
-          let result = buffer.set(toBytesResult.subarray(num, num + bound), self.pos);
-          self.pos = self.pos + bound;
-          let sum = num + bound;
-          tmp8 = sum;
-          if (self.pos === blockLen) {
-            let processResult = self.process(view, 0);
-            self.pos = 0;
-            tmp8 = sum;
-          }
-        } else {
-          let tmp7 = num;
-          tmp8 = num;
-          if (blockLen <= length - num) {
-            do {
-              let processResult1 = self.process(tmp6, tmp7);
-              let sum1 = tmp7 + blockLen;
-              tmp7 = sum1;
-              tmp8 = sum1;
-              diff = length - sum1;
-            } while (blockLen <= diff);
-          }
-        }
-        num = tmp8;
-      } while (tmp8 < length);
-    }
-    self.length = self.length + toBytesResult.length;
-    self.roundClean();
-    return self;
-  }
-};
-let items = [
-  entry,
-  {
-    key: "digestInto",
-    value: function digestInto(arg0) {
-      const self = this;
-      HashMD(9336).exists(this);
-      HashMD(9336).output(arg0, this);
-      this.finished = true;
-      ({ buffer, view, blockLen, isLE } = this);
-      let num = tmp3 + 1;
-      buffer[+this.pos] = 128;
-      const buffer2 = this.buffer;
-      buffer2.subarray(num).fill(0);
-      if (this.padOffset > blockLen - num) {
-        self.process(view, 0);
-        num = 0;
-      }
-      if (num < blockLen) {
-        do {
-          buffer[num] = 0;
-          num = num + 1;
-        } while (num < blockLen);
-      }
-      const diff = blockLen - 8;
-      const BigIntResult = BigInt(8 * self.length);
-      if (typeof view.setBigUint64 === "function") {
-        view.setBigUint64(diff, BigIntResult, isLE);
-      } else {
-        const _BigInt = BigInt;
-        const _BigInt2 = BigInt;
-        const BigIntResult2 = BigInt(4294967295);
-        const _Number = Number;
-        const _Number2 = Number;
-        const BigIntResult1 = BigInt(32);
-        let num2 = 0;
-        const NumberResult = Number(BigIntResult >> BigInt(32) & BigIntResult2);
-        if (isLE) {
-          num2 = 4;
-        }
-        let num3 = 4;
-        if (isLE) {
-          num3 = 0;
-        }
-        view.setUint32(diff + num2, NumberResult, isLE);
-        view.setUint32(diff + num3, Number(BigIntResult & BigIntResult2), isLE);
-        const NumberResult1 = Number(BigIntResult & BigIntResult2);
-      }
-      self.process(view, 0);
-      const view1 = HashMD(9335).createView(arg0);
-      const outputLen = self.outputLen;
-      if (outputLen % 4) {
+  if (tmp) {
+    if (substr.length > 0) {
+      if (!substr.includes(obj.length)) {
         const _Error2 = Error;
-        const error = new Error("_sha2: outputLen should be aligned to 32bit");
+        const _HermesInternal = HermesInternal;
+        const error = new Error("Uint8Array expected of length " + substr + ", not of length=" + obj.length);
         throw error;
-      } else {
-        const result = outputLen / 4;
-        value = self.get();
-        if (result > value.length) {
+      }
+    }
+  } else {
+    const _Error = Error;
+    const error1 = new Error("Uint8Array expected");
+    throw error1;
+  }
+}
+function hash(create) {
+  if (typeof create === "function") {
+    if (typeof create.create === "function") {
+      const outputLen = create.outputLen;
+      const _Number2 = Number;
+      if (Number.isSafeInteger(outputLen)) {
+        if (outputLen >= 0) {
+          const blockLen = create.blockLen;
+          const _Number = Number;
           const _Error = Error;
-          const error1 = new Error("_sha2: outputLen bigger than state");
-          throw error1;
-        } else {
-          let num5 = 0;
-          if (0 < result) {
-            do {
-              let setUint32Result2 = view1.setUint32(4 * num5, value[num5], isLE);
-              num5 = num5 + 1;
-            } while (num5 < result);
-          }
+          const _HermesInternal = HermesInternal;
+          const error = new Error("positive integer expected, not " + blockLen);
+          throw error;
         }
       }
-      const subarrayResult = buffer2.subarray(num);
-    }
-  },
-  {
-    key: "digest",
-    value: function digest() {
-      ({ buffer, outputLen } = this);
-      this.digestInto(buffer);
-      const substr = buffer.slice(0, outputLen);
-      this.destroy();
-      return substr;
-    }
-  },
-  {
-    key: "_cloneInto",
-    value: function _cloneInto(arg0) {
-      const self = this;
-      let constructor = arg0;
-      if (!arg0) {
-        constructor = new self.constructor();
-      }
-      items = [...self.get()];
-      constructor.set.apply(items);
-      constructor.length = self.length;
-      ({ pos: tmp.pos, finished: tmp.finished, destroyed: tmp.destroyed } = self);
-      if (self.length % self.blockLen) {
-        const buffer = constructor.buffer;
-        const result = buffer.set(tmp5);
-      }
-      return constructor;
+      const _Error2 = Error;
+      const _HermesInternal2 = HermesInternal;
+      const error1 = new Error("positive integer expected, not " + outputLen);
+      throw error1;
     }
   }
-];
+  const error2 = new Error("Hash should be wrapped by utils.wrapConstructor");
+  throw error2;
+}
+function exists(destroyed) {
+  let flag = arg1;
+  if (arg1 === undefined) {
+    flag = true;
+  }
+  if (destroyed.destroyed) {
+    const _Error2 = Error;
+    const error = new Error("Hash instance has been destroyed");
+    throw error;
+  } else if (flag) {
+    if (destroyed.finished) {
+      const _Error = Error;
+      const error1 = new Error("Hash#digest() has already been called");
+      throw error1;
+    }
+  }
+}
+function output(arg0, outputLen) {
+  bytes(arg0);
+  outputLen = outputLen.outputLen;
+  if (arg0.length < outputLen) {
+    const _Error = Error;
+    const _HermesInternal = HermesInternal;
+    const error = new Error("digestInto() expects output buffer of length at least " + outputLen);
+    throw error;
+  }
+}
 
-export (arg0, arg1, arg2) => arg0 & arg1 ^ ~arg0 & arg2
-export (arg0, arg1, arg2) => arg0 & arg1 ^ arg0 & arg2 ^ arg1 & arg2
-export const HashMD = _createClass(HashMD, items);
+export function isBytes(obj) {
+  let tmp = obj instanceof Uint8Array;
+  if (!tmp) {
+    let tmp3 = null != obj && typeof obj === "object";
+    if (tmp3) {
+      tmp3 = "Uint8Array" === obj.constructor.name;
+    }
+    tmp = tmp3;
+  }
+  return tmp;
+}
+export { number };
+export { bool };
+export { bytes };
+export { hash };
+export { exists };
+export { output };
+export default { number, bool, bytes, hash, exists, output };

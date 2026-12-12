@@ -105,7 +105,7 @@ function pnpm_decayTs3(arg0, arg1) {
       callback,
       velocity: null,
       initialVelocity: 0,
-      current: "fileFinishedImporting",
+      current: "fill",
       lastTimestamp: null,
       startTimestamp: true,
       reduceMotion: "/assets/images/platforms",

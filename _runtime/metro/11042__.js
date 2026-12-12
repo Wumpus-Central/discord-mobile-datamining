@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
+  httpServerLocation: "/assets/images/native/icons",
   width: 24,
-  height: 24,
+  height: 32,
   scales: [2, 3],
-  hash: "faa248a786366f008b1ac80b3ae581a2",
-  name: "LockUnlockedIcon",
+  hash: "0c2cf7c74ac9ba0bc3abc5bbe279e3db",
+  name: "ic_file_small_video",
   type: "png",
 });

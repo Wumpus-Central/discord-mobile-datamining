@@ -82,7 +82,7 @@ export default function getSideChannelList() {
     set(key, value) {
       let iter = obj;
       if (!obj) {
-        obj = { next: "fileFinishedImporting" };
+        obj = { next: "fill" };
         iter = obj;
       }
       let iter2 = iter.next;

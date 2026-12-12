@@ -1,13 +1,11 @@
 // _runtime/metro/16287__.js
-import _mod16288 from "16288__.js";
+import _mod16266 from "16266__.js";
 
-export default (arg0) => {
-  let num = 0;
-  {
-    num = 0;
-    if (0 !== tmp) {
-      num = _mod16288(tmp);
-    }
-  }
-  return num;
-};
+const tmp = _mod16266.navigator && _mod16266.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
+
+export default str;

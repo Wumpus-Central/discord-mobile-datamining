@@ -1,84 +1,97 @@
 // _runtime/metro/11346__.js
+import includeCommonConfiguration from "../11314_includeCommonConfiguration.js";
+import _mod11320 from "11320__.js";
+import JPStandardParser2 from "../11347_JPStandardParser.js";
+import _mod11349 from "11349__.js";
+import _mod11350 from "11350__.js";
+import _mod11351 from "11351__.js";
+import _mod11352 from "11352__.js";
+import _mod11353 from "11353__.js";
+import _mod11354 from "11354__.js";
+import _mod11355 from "11355__.js";
+import _mod11356 from "11356__.js";
 
-export function parseYear(match) {
-  if (match.match(/^[0-9]{1,4}$/)) {
-    const _parseInt3 = parseInt;
-    const parsed = parseInt(match);
-    let sum = parsed;
-    if (parsed < 100) {
-      let num3 = 2000;
-      if (parsed > 50) {
-        num3 = 1900;
-      }
-      sum = parsed + num3;
-    }
-    return sum;
-  } else if (match.match(/a\.?\s*c\.?/i)) {
-    const _parseInt2 = parseInt;
-    return -parseInt(match.replace(/a\.?\s*c\.?/i, ""));
-  } else {
-    const _parseInt = parseInt;
-    return parseInt(match);
+const require = globalThis.__r;
+
+function createConfiguration() {
+  if (flag === undefined) {
+    flag = true;
   }
+  const obj = { parsers: null, refiners: null };
+  items = [new JPStandardParser.default(), , , ,];
+  const _default = new JPStandardParser.default();
+  items[1] = new regExp.default();
+  const _default1 = new regExp.default();
+  items[2] = new regExp.default();
+  const _default2 = new regExp.default();
+  items[3] = new regExp.default();
+  const _default3 = new regExp.default();
+  items[4] = new _isNativeReflectConstruct.default();
+  obj.parsers = items;
+  const _default4 = new _isNativeReflectConstruct.default();
+  const items1 = [new _isNativeReflectConstruct.default(), ,];
+  const _default5 = new _isNativeReflectConstruct.default();
+  items1[1] = new _isNativeReflectConstruct.default();
+  const _default6 = new _isNativeReflectConstruct.default();
+  items1[2] = new _isNativeReflectConstruct.default();
+  obj.refiners = items1;
+  const result = includeCommonConfiguration.includeCommonConfiguration(obj, flag);
+  const refiners = result.refiners;
+  result.refiners = refiners.filter((item) => !(item instanceof _isNativeReflectConstruct.default));
+  return result;
 }
-export const WEEKDAY_DICTIONARY = {
-  domingo: 0,
-  dom: 0,
-  segunda: 1,
-  "segunda-feira": 1,
-  seg: 1,
-  terça: 2,
-  "terça-feira": 2,
-  ter: 2,
-  quarta: 3,
-  "quarta-feira": 3,
-  qua: 3,
-  quinta: 4,
-  "quinta-feira": 4,
-  qui: 4,
-  sexta: 5,
-  "sexta-feira": 5,
-  sex: 5,
-  sábado: 6,
-  sabado: 6,
-  sab: 6,
-};
-export const MONTH_DICTIONARY = {
-  janeiro: 1,
-  jan: 1,
-  "jan.": 1,
-  fevereiro: 2,
-  fev: 2,
-  "fev.": 2,
-  março: 3,
-  mar: 3,
-  "mar.": 3,
-  abril: 4,
-  abr: 4,
-  "abr.": 4,
-  maio: 5,
-  mai: 5,
-  "mai.": 5,
-  junho: 6,
-  jun: 6,
-  "jun.": 6,
-  julho: 7,
-  jul: 7,
-  "jul.": 7,
-  agosto: 8,
-  ago: 8,
-  "ago.": 8,
-  setembro: 9,
-  set: 9,
-  "set.": 9,
-  outubro: 10,
-  out: 10,
-  "out.": 10,
-  novembro: 11,
-  nov: 11,
-  "nov.": 11,
-  dezembro: 12,
-  dez: 12,
-  "dez.": 12,
-};
-export const YEAR_PATTERN = "[0-9]{1,4}(?![^\\s]\\d)(?:\\s*[a|d]\\.?\\s*c\\.?|\\s*a\\.?\\s*d\\.?)?";
+let fn = this;
+if (this) {
+  fn = this.__importDefault;
+}
+if (!fn) {
+  fn = (__esModule) => {
+    if (!__esModule) {
+      const obj = { default: __esModule };
+      let tmp = obj;
+    } else {
+      tmp = __esModule;
+    }
+    return tmp;
+  };
+}
+function createCasualConfiguration() {
+  const tmp = createConfiguration(false);
+  const parsers = tmp.parsers;
+  parsers.unshift(new module_11350.default());
+  return tmp;
+}
+const JPStandardParser = fn(JPStandardParser2);
+fn(_mod11349);
+const module_11350 = fn(_mod11350);
+fn(_mod11351);
+fn(_mod11352);
+fn(_mod11353);
+fn(_mod11354);
+fn(_mod11355);
+const regExp = fn(_mod11356);
+const _isNativeReflectConstruct = fn(_mod11320);
+const configuration = createConfiguration(false);
+let parsers = configuration.parsers;
+parsers.unshift(new module_11350.default());
+const chrono = new require("11274__.js").Chrono(configuration);
+const chrono1 = new require("11274__.js").Chrono(createConfiguration(true));
+
+export function parse(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parse(arg0, arg1, arg2);
+}
+export function parseDate(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parseDate(arg0, arg1, arg2);
+}
+export { createCasualConfiguration };
+export { createConfiguration };
+export const Chrono = require("11274__.js").Chrono;
+export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
+export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
+export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
+export const Meridiem = require("Meridiem").Meridiem;
+export const Weekday = require("Meridiem").Weekday;
+export const casual = chrono;
+export const strict = chrono1;

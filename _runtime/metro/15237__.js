@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/guild_boosting/native/images",
-  width: 424,
-  height: 254,
-  scales: [1],
-  hash: "d45f6c73df41aea543c0111f918386fc",
-  name: "top_perk_vanity_url",
+  httpServerLocation: "/assets/images/native/premium/guild_boosting/tier_icons/simple",
+  width: 32,
+  height: 32,
+  scales: [2, 3],
+  hash: "d9ada236b866307c8985fc87fdd51c88",
+  name: "tier_2_32px",
   type: "png",
 });

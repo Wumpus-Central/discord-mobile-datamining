@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 128,
   height: 128,
   scales: [1],
-  hash: "926c5f336172bf41b769862ebff556d4",
-  name: "img_meta_quest_white",
+  hash: "225899c5e4aed608789ba4cc4ca22578",
+  name: "img_meta_quest_dark",
   type: "png",
 });

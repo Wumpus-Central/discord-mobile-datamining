@@ -20,15 +20,15 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
   let obj3 = {};
   const merged1 = Object.assign(result);
   obj3.afterAllSetup = function afterAllSetup(arg0) {
-    let f125115 = arg0;
-    f125115.afterAllSetup(arg0);
+    let f125459 = arg0;
+    f125459.afterAllSetup(arg0);
     let _location = closure_4;
     if (closure_4) {
       _location = result(886).WINDOW.location;
     }
     if (_location) {
       const _location2 = result(886).WINDOW.location;
-      f125115 = (name) => {
+      f125459 = (name) => {
         let str = arg1;
         if (arg1 === undefined) {
           str = "url";
@@ -40,7 +40,7 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
         };
         obj3[_mod681.SEMANTIC_ATTRIBUTE_SENTRY_SOURCE] = str;
         obj2.attributes = obj3;
-        result = feedbackAsyncIntegration.startBrowserTracingPageLoadSpan(f125115, obj2);
+        result = feedbackAsyncIntegration.startBrowserTracingPageLoadSpan(f125459, obj2);
       };
       const pathname = _location2.pathname;
       let obj = { location: _location2, routes };
@@ -92,14 +92,14 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
             }
             if (0 !== str2.length) {
               if ("/*" !== str2) {
-                let tmp8 = f139732(str2, "route");
+                let tmp8 = f140105(str2, "route");
               }
               return tmp8;
             }
-            tmp8 = f139732(str2);
+            tmp8 = f140105(str2);
           }
         }
-        return f139732(str2);
+        return f140105(str2);
       });
     }
     let listen = closure_5;
@@ -113,7 +113,7 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
           tmp = "POP" !== action.action;
         }
         if (!tmp) {
-          const f139732 = (name) => {
+          const f140105 = (name) => {
             let str = arg1;
             if (arg1 === undefined) {
               str = "url";
@@ -125,7 +125,7 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
             };
             obj3[result(681).SEMANTIC_ATTRIBUTE_SENTRY_SOURCE] = str;
             obj2.attributes = obj3;
-            result = result(886).startBrowserTracingNavigationSpan(f139732, obj2);
+            result = result(886).startBrowserTracingNavigationSpan(f140105, obj2);
           };
           const obj = { location: action, routes };
           closure_2_3(obj, (arg0, arg1, routes) => {
@@ -176,14 +176,14 @@ export function reactRouterV3BrowserTracingIntegration(instrumentNavigation) {
                 }
                 if (0 !== str2.length) {
                   if ("/*" !== str2) {
-                    let tmp8 = f139732(str2, "route");
+                    let tmp8 = f140105(str2, "route");
                   }
                   return tmp8;
                 }
-                tmp8 = f139732(str2);
+                tmp8 = f140105(str2);
               }
             }
-            return f139732(str2);
+            return f140105(str2);
           });
         }
       });

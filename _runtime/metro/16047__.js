@@ -1,14 +1,19 @@
 // _runtime/metro/16047__.js
-import _mod16040 from "16040__.js";
+import _mod16039 from "16039__.js";
 
-export default (arg0, arg1) => {
+export default (version, pre, major2, major2, major22) => {
+  let tmp = major22;
+  let tmp2 = major2;
+  if (typeof major2 === "string") {
+    tmp = major2;
+    tmp2 = major2;
+  }
   try {
-    const tmp8 = new _mod16040(arg0, arg1);
-    let str = tmp8.range;
-    if (!str) {
-      str = "*";
+    if (version instanceof _mod16039) {
+      version = version.version;
     }
-    return str;
+    const tmp72 = new _mod16039(version, tmp3);
+    return tmp72.inc(pre, tmp2, tmp).version;
   } catch (err) {
     return null;
   }

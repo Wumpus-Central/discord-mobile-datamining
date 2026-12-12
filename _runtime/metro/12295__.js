@@ -1,0 +1,13 @@
+// _runtime/metro/12295__.js
+import registerAsset from "01119__.js";
+
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/modules/activities/images",
+  width: 445,
+  height: 482,
+  scales: [1],
+  hash: "233c3445fe2c4836b8b040d9a3922f60",
+  name: "announcement_birb",
+  type: "png",
+});

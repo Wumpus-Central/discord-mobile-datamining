@@ -1,0 +1,13 @@
+// _runtime/metro/19483__.js
+import registerAsset from "01119__.js";
+
+export default registerAsset.registerAsset({
+  __packager_asset: true,
+  httpServerLocation: "/assets/modules/conjure/home/images",
+  width: 640,
+  height: 360,
+  scales: [1],
+  hash: "6597ee8a7f9f16ce42985de30de86f2c",
+  name: "conjure-home-welcome-bot",
+  type: "svg",
+});

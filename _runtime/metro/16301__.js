@@ -1,15 +1,19 @@
 // _runtime/metro/16301__.js
-import _mod16253 from "16253__.js";
-import sum from "../16260_sum.js";
+import _mod16270 from "16270__.js";
+import element from "../16302_element.js";
+import getOwnPropertyDescriptor from "16269__.js";
 
-let closure_2 = _mod16253("keys");
+let tmp2 = !getOwnPropertyDescriptor;
+if (!getOwnPropertyDescriptor) {
+  tmp2 = !_mod16270(
+    () =>
+      7 !==
+      Object.defineProperty(element("div"), "a", {
+        get() {
+          return 7;
+        },
+      }).a,
+  );
+}
 
-export default (arg0) => {
-  let tmp2 = closure_2[arg0];
-  if (!tmp2) {
-    const tmp5 = sum(arg0);
-    tmp[arg0] = tmp5;
-    tmp2 = tmp5;
-  }
-  return tmp2;
-};
+export default tmp2;

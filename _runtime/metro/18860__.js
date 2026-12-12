@@ -7,7 +7,7 @@ export default registerAsset.registerAsset({
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "afec4e7bfe67c8da93450ca26af6a62e",
-  name: "NotificationCenter",
+  hash: "a6de40e8388b714e9153c727bc648e49",
+  name: "Discord",
   type: "png",
 });

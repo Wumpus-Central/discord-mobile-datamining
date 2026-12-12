@@ -1,16 +1,12 @@
 // _runtime/metro/07402__.js
-import CardAnimationContext from "../07396_CardAnimationContext.js";
-import noop from "00019__.js";
 
-require = arg1;
-
-export function useCardAnimation() {
-  const context = noop.useContext(CardAnimationContext.CardAnimationContext);
-  if (undefined === context) {
-    const _Error = Error;
-    const error = new Error("Couldn't find values for card animation. Are you inside a screen in Stack?");
-    throw error;
-  } else {
-    return context;
+export function findLastIndex(arg0, fn) {
+  let diff = arg0.length - 1;
+  if (0 <= diff) {
+    while (!fn(arg0[diff])) {
+      diff = diff - 1;
+    }
+    return diff;
   }
+  return -1;
 }

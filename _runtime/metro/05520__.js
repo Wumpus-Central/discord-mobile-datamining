@@ -1,9 +1,9 @@
 // _runtime/metro/05520__.js
-import baseGetAllKeys from "../00656_baseGetAllKeys.js";
-import _mod5503 from "05503__.js";
-import keysIn from "../05505_keysIn.js";
+import shortOut from "../05521_shortOut.js";
+import overRest from "../05525_overRest.js";
+import flatten from "../05527_flatten.js";
 
-export default function getAllKeysIn(arg0) {
-  const tmp = baseGetAllKeys;
-  return tmp(arg0, keysIn, _mod5503);
+export default function flatRest(arg0) {
+  const tmp = shortOut;
+  return tmp(overRest(arg0, undefined, flatten), "" + arg0);
 }

@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/images/native/icons/voice_calls",
+  httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images",
   width: 24,
   height: 24,
   scales: [2, 3],
-  hash: "c9f854c83b9079fe0ab040df65e3caf2",
-  name: "nav_header_disconnect",
+  hash: "2b05b694fba9643d8f0981005b85363f",
+  name: "HandRequestSpeakListIcon",
   type: "png",
 });

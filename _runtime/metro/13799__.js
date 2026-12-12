@@ -3,11 +3,11 @@ import registerAsset from "01119__.js";
 
 export default registerAsset.registerAsset({
   __packager_asset: true,
-  httpServerLocation: "/assets/modules/hub/native/images",
-  width: 88,
-  height: 80,
+  httpServerLocation: "/assets/images/native",
+  width: 48,
+  height: 48,
   scales: [2, 3],
-  hash: "d719145f0510a722efd9724a4e3cf026",
-  name: "verify-email",
+  hash: "0406d1cf6b9925d8481e48401f2fcd5a",
+  name: "ic_invites_disabled",
   type: "png",
 });

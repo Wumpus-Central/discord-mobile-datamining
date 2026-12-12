@@ -1,707 +1,745 @@
 // _runtime/metro/09482__.js
+import uint16Array from "../09483_uint16Array.js";
+import _mod9484 from "09484__.js";
+import replaceCodePoint from "../09485_replaceCodePoint.js";
+
 let self = this;
-let NodeWithChildren = CDATA;
-const dependencyMap = arg6;
-function cloneNode(type, arg1) {
-  let length;
-  let length2;
-  let length3;
-  let flag = arg1;
-  if (undefined === arg1) {
-    flag = false;
-  }
-  if (type.type === NodeWithChildren(9483).ElementType.Text) {
-    let tmp19 = Text(type.data);
-  } else if (type.type === NodeWithChildren(9483).ElementType.Comment) {
-    tmp19 = Comment(type.data);
-  } else if (NodeWithChildren(9483).isTag(type)) {
-    if (flag) {
-      const children = type.children;
-      const mapped = children.map((item) => cloneNode(item, true));
-      let num6 = 1;
-      items = mapped;
-      if (1 < mapped.length) {
-        do {
-          let diff = num6 - 1;
-          mapped[num6].prev = mapped[diff];
-          mapped[diff].next = mapped[num6];
-          num6 = num6 + 1;
-          items = mapped;
-          length3 = mapped.length;
-        } while (num6 < length3);
-      }
-    } else {
-      items = [];
-    }
-    const tmp36 = Element(type.name, closure_3({}, type.attribs), items);
-    const parent = tmp36;
-    const item = items.forEach((item) => {
-      item.parent = parent;
-      return parent;
-    });
-    if (null != type.namespace) {
-      tmp36.namespace = type.namespace;
-    }
-    if (type["x-attribsNamespace"]) {
-      tmp36["x-attribsNamespace"] = closure_3({}, type["x-attribsNamespace"]);
-    }
-    tmp19 = tmp36;
-    if (type["x-attribsPrefix"]) {
-      tmp36["x-attribsPrefix"] = closure_3({}, type["x-attribsPrefix"]);
-      tmp19 = tmp36;
-    }
-  } else if (type.type === NodeWithChildren(9483).ElementType.CDATA) {
-    if (flag) {
-      const children1 = type.children;
-      const mapped1 = children1.map((item) => cloneNode(item, true));
-      let num4 = 1;
-      let items1 = mapped1;
-      if (1 < mapped1.length) {
-        do {
-          let diff1 = num4 - 1;
-          mapped1[num4].prev = mapped1[diff1];
-          mapped1[diff1].next = mapped1[num4];
-          num4 = num4 + 1;
-          items1 = mapped1;
-          length2 = mapped1.length;
-        } while (num4 < length2);
-      }
-    } else {
-      items1 = [];
-    }
-    const tmp29 = CDATA(items1);
-    const parent2 = tmp29;
-    const item1 = items1.forEach((item) => {
-      item.parent = parent2;
-      return parent2;
-    });
-    tmp19 = tmp29;
-  } else if (type.type === NodeWithChildren(9483).ElementType.Root) {
-    if (flag) {
-      const children2 = type.children;
-      const mapped2 = children2.map((item) => cloneNode(item, true));
-      let num2 = 1;
-      let items2 = mapped2;
-      if (1 < mapped2.length) {
-        do {
-          let diff2 = num2 - 1;
-          mapped2[num2].prev = mapped2[diff2];
-          mapped2[diff2].next = mapped2[num2];
-          num2 = num2 + 1;
-          items2 = mapped2;
-          length = mapped2.length;
-        } while (num2 < length);
-      }
-    } else {
-      items2 = [];
-    }
-    const tmp23 = Document(items2);
-    const parent3 = tmp23;
-    const item2 = items2.forEach((item) => {
-      item.parent = parent3;
-      return parent3;
-    });
-    tmp19 = tmp23;
-    if (type["x-mode"]) {
-      tmp23["x-mode"] = type["x-mode"];
-      tmp19 = tmp23;
-    }
-  } else if (type.type === NodeWithChildren(9483).ElementType.Directive) {
-    const data = type.data;
-    let obj = new.target;
-    if (typeof ProcessingInstruction === "function") {
-      const call = closure_128_0.call;
-      if (typeof call === "unknown") {
-        const call2 = parent.call;
-        if (typeof call2 === "unknown") {
-          obj = { parent: null, prev: null, next: null, startIndex: null, endIndex: null };
-        } else {
-          let call2Result = call2(obj);
-        }
-        if (!call2Result) {
-          call2Result = obj;
-        }
-        call2Result.data = data;
-        let callResult = call2Result;
-      } else {
-        callResult = call(obj, data);
-      }
-      if (!callResult) {
-        callResult = obj;
-      }
-      callResult.name = tmp9;
-      callResult.type = NodeWithChildren(9483).ElementType.Directive;
-      tmp19 = callResult;
-      if (null != type["x-name"]) {
-        ({ x-name: tmp14["x-name"], x-publicId: tmp14["x-publicId"], x-systemId: tmp14["x-systemId"] } = type);
-        tmp19 = callResult;
-      }
-    } else {
-      throw new TypeError("Trying to call a non-function");
-    }
-  } else {
-    const _Error = Error;
-    const concat = "Not implemented yet: ".concat;
-    const error = new Error("Not implemented yet: ".concat(type.type));
-    throw error;
-  }
-  ({ startIndex: tmp19.startIndex, endIndex: tmp19.endIndex } = type);
-  if (null != type.sourceCodeLocation) {
-    tmp19.sourceCodeLocation = type.sourceCodeLocation;
-  }
-  return tmp19;
-}
-let fn = this;
+let c0 = require;
+let self2 = this;
 if (this) {
-  fn = self.__extends;
+  self2 = self.__createBinding;
 }
-if (!fn) {
-  fn = function t(arg0, arg1) {
-    fn = Object.setPrototypeOf;
-    if (!fn) {
-      const _Array = Array;
-      let fn2 = Object.create([]) instanceof Array;
-      if (fn2) {
-        fn2 = (arg0, arg1) => {
-          arg0.__proto__ = arg1;
-        };
-      }
-      fn = fn2;
+if (self2) {
+  let __setModuleDefault = self;
+  if (self) {
+    __setModuleDefault = self.__setModuleDefault;
+  }
+  if (__setModuleDefault) {
+    let fn = self;
+    if (self) {
+      fn = self.__importStar;
     }
     if (!fn) {
-      fn = (arg0, obj) => {
-        for (const key10005 in arg1) {
-          let _Object = Object;
-          hasOwnProperty = Object.prototype.hasOwnProperty;
-          let call = hasOwnProperty.call;
-          if (typeof call === "unknown") {
-            let hasOwnPropertyResult = hasOwnProperty(key10005);
-          } else {
-            hasOwnPropertyResult = call(arg1, key10005);
+      fn = (__esModule) => {
+        if (__esModule) {
+          if (__esModule.__esModule) {
+            return __esModule;
           }
-          if (!hasOwnPropertyResult) {
-            continue;
-          } else {
-            arg0[key10005] = arg1[key10005];
-            continue;
-          }
-          continue;
         }
+        const obj = {};
+        if (null != __esModule) {
+          for (const key10009 in arg0) {
+            let tmp9 = "default" !== key10009;
+            if (!tmp9) {
+              if (!tmp9) {
+                continue;
+              } else {
+                let tmp6 = self2(obj, arg0, key10009);
+                continue;
+              }
+              continue;
+            } else {
+              let _Object = Object;
+              hasOwnProperty = Object.prototype.hasOwnProperty;
+              let call = hasOwnProperty.call;
+              if (typeof call === "unknown") {
+                let hasOwnPropertyResult = hasOwnProperty(key10009);
+              } else {
+                hasOwnPropertyResult = call(arg0, key10009);
+              }
+            }
+          }
+        }
+        __setModuleDefault(obj, __esModule);
+        return obj;
       };
     }
-    return fn(arg0, arg1);
-  };
-  fn = (CDATA, DataNode) => {
-    NodeWithChildren = CDATA;
-    if (typeof DataNode !== "function") {
-      if (null !== DataNode) {
-        const _TypeError = TypeError;
-        const _String = String;
-        const typeError = new TypeError("Class extends value " + String(DataNode) + " is not a constructor or null");
-        throw typeError;
-      }
+    let fn2 = self;
+    if (self) {
+      fn2 = self.__importDefault;
     }
-    fn(CDATA, DataNode);
-    if (null === DataNode) {
-      const _Object = Object;
-      let obj = Object.create(DataNode);
-    } else {
-      class __ {
-        constructor() {
-          this.constructor = closure_0;
+    if (!fn2) {
+      fn2 = (__esModule) => {
+        if (!__esModule) {
+          const obj = { default: __esModule };
+          let tmp = obj;
+        } else {
+          tmp = __esModule;
+        }
+        return tmp;
+      };
+    }
+    const _Object3 = Object;
+    exports.htmlDecodeTree = undefined;
+    exports.xmlDecodeTree = undefined;
+    exports.decodeCodePoint = undefined;
+    exports.replaceCodePoint = undefined;
+    exports.fromCodePoint = undefined;
+    exports.BinTrieFlags = undefined;
+    exports.DecodingMode = undefined;
+    exports.EntityDecoder = undefined;
+    exports.determineBranch = undefined;
+    exports.decodeHTML = undefined;
+    exports.decodeHTMLAttribute = undefined;
+    exports.decodeHTMLStrict = undefined;
+    exports.decodeXML = undefined;
+    const fn2Result = fn2(uint16Array);
+    exports.htmlDecodeTree = fn2Result.default;
+    const fn2Result1 = fn2(_mod9484);
+    exports.xmlDecodeTree = fn2Result1.default;
+    const fnResult = fn(replaceCodePoint);
+    let hasOwnProperty = fnResult;
+    exports.decodeCodePoint = fnResult.default;
+    const _Object4 = Object;
+    let obj = {
+      enumerable: true,
+      get() {
+            return _var(obj18[2]).replaceCodePoint;
+          }
+    };
+    Object.defineProperty(exports, "replaceCodePoint", obj);
+    const _Object5 = Object;
+    const obj2 = {
+      enumerable: true,
+      get() {
+            return _var(obj18[2]).fromCodePoint;
+          }
+    };
+    Object.defineProperty(exports, "fromCodePoint", obj2);
+    const obj3 = { NUM: 35 };
+    obj3[35] = "NUM";
+    obj3.SEMI = 59;
+    obj3[59] = "SEMI";
+    obj3.EQUALS = 61;
+    obj3[61] = "EQUALS";
+    obj3.ZERO = 48;
+    obj3[48] = "ZERO";
+    obj3.NINE = 57;
+    obj3[57] = "NINE";
+    obj3.LOWER_A = 97;
+    obj3[97] = "LOWER_A";
+    obj3.LOWER_F = 102;
+    obj3[102] = "LOWER_F";
+    obj3.LOWER_X = 120;
+    obj3[120] = "LOWER_X";
+    obj3.LOWER_Z = 122;
+    obj3[122] = "LOWER_Z";
+    obj3.UPPER_A = 65;
+    obj3[65] = "UPPER_A";
+    obj3.UPPER_F = 70;
+    obj3[70] = "UPPER_F";
+    obj3.UPPER_Z = 90;
+    obj3[90] = "UPPER_Z";
+    let BinTrieFlags = exports.BinTrieFlags;
+    if (!BinTrieFlags) {
+      const obj4 = {};
+      exports.BinTrieFlags = obj4;
+      BinTrieFlags = obj4;
+    }
+    BinTrieFlags.VALUE_LENGTH = 49152;
+    BinTrieFlags[49152] = "VALUE_LENGTH";
+    BinTrieFlags.BRANCH_LENGTH = 16256;
+    BinTrieFlags[16256] = "BRANCH_LENGTH";
+    BinTrieFlags.JUMP_TABLE = 127;
+    BinTrieFlags[127] = "JUMP_TABLE";
+    const obj5 = { EntityStart: 0 };
+    obj5[0] = "EntityStart";
+    obj5.NumericStart = 1;
+    obj5[1] = "NumericStart";
+    obj5.NumericDecimal = 2;
+    obj5[2] = "NumericDecimal";
+    obj5.NumericHex = 3;
+    obj5[3] = "NumericHex";
+    obj5.NamedEntity = 4;
+    obj5[4] = "NamedEntity";
+    let DecodingMode = exports.DecodingMode;
+    if (!DecodingMode) {
+      const obj6 = {};
+      exports.DecodingMode = obj6;
+      DecodingMode = obj6;
+    }
+    DecodingMode.Legacy = 0;
+    DecodingMode[0] = "Legacy";
+    DecodingMode.Strict = 1;
+    DecodingMode[1] = "Strict";
+    DecodingMode.Attribute = 2;
+    DecodingMode[2] = "Attribute";
+    class EntityDecoder {
+      constructor(arg0, arg1, arg2) {
+        return;
+      }
+      startEntity(arg0) {
+        return;
+      }
+      write(arg0, arg1) {
+        self = this;
+        state = this.state;
+        tmp = closure_7;
+        if (closure_7.EntityStart === state) {
+          tmp2 = closure_4;
+          if (global.charCodeAt(require) === closure_4.NUM) {
+            self.state = tmp.NumericStart;
+            num = 1;
+            self.consumed = self.consumed + 1;
+            stateNumericStartResult = self.stateNumericStart(global, require + 1);
+          } else {
+            self.state = tmp.NamedEntity;
+            stateNumericStartResult = self.stateNamedEntity(global, require);
+          }
+          return stateNumericStartResult;
+        } else if (tmp.NumericStart === state) {
+          return self.stateNumericStart(global, require);
+        } else if (tmp.NumericDecimal === state) {
+          return self.stateNumericDecimal(global, require);
+        } else if (tmp.NumericHex === state) {
+          return self.stateNumericHex(global, require);
+        } else if (tmp.NamedEntity === state) {
+          return self.stateNamedEntity(global, require);
+        } else {
           return;
         }
       }
-      __.prototype = DataNode.prototype;
-      obj = Object.create(__.prototype);
-      obj.constructor = CDATA;
-    }
-    CDATA.prototype = obj;
-  };
-}
-let fn2 = self;
-if (self) {
-  fn2 = self.__assign;
-}
-if (!fn2) {
-  fn2 = function() {
-    let tmp = Object.assign || ((arg0) => {
-      for (let num = 1; num < length; num = num + 1) {
-        let tmp = arguments[num];
-        for (const key10012 in tmp) {
-          let _Object = Object;
-          hasOwnProperty = Object.prototype.hasOwnProperty;
-          let call = hasOwnProperty.call;
-          if (typeof call === "unknown") {
-            let hasOwnPropertyResult = hasOwnProperty(key10012);
-          } else {
-            hasOwnPropertyResult = call(tmp, key10012);
-          }
-          if (!hasOwnPropertyResult) {
-            continue;
-          } else {
-            arg0[key10012] = tmp[key10012];
-            continue;
-          }
-          continue;
-        }
-      }
-      return arg0;
-    });
-    const self = this;
-    closure_3 = tmp;
-    const apply = tmp.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(self);
-    } else {
-      applyArgumentsResult = apply(self, arguments);
-    }
-    return applyArgumentsResult;
-  };
-}
-let closure_3 = fn2;
-function isTag(arg0) {
-  return NodeWithChildren(9483).isTag(arg0);
-}
-function isCDATA(type) {
-  return type.type === NodeWithChildren(9483).ElementType.CDATA;
-}
-function isText(type) {
-  return type.type === NodeWithChildren(9483).ElementType.Text;
-}
-function isComment(type) {
-  return type.type === NodeWithChildren(9483).ElementType.Comment;
-}
-function isDirective(type) {
-  return type.type === NodeWithChildren(9483).ElementType.Directive;
-}
-function isDocument(type) {
-  return type.type === NodeWithChildren(9483).ElementType.Root;
-}
-class Node {
-  constructor() {
-    return;
-  }
-  cloneNode(arg0) {
-    flag = arg0;
-    if (undefined === arg0) {
-      flag = false;
-    }
-    return cloneNode(this, flag);
-  }
-}
-Object.defineProperty(Node.prototype, "parentNode", {
-  get() {
-    return this.parent;
-  },
-  set(parent) {
-    this.parent = parent;
-  },
-  enumerable: false,
-  configurable: true
-});
-Object.defineProperty(Node.prototype, "previousSibling", {
-  get() {
-    return this.prev;
-  },
-  set(prev) {
-    this.prev = prev;
-  },
-  enumerable: false,
-  configurable: true
-});
-Object.defineProperty(Node.prototype, "nextSibling", {
-  get() {
-    return this.next;
-  },
-  set(next) {
-    this.next = next;
-  },
-  enumerable: false,
-  configurable: true
-});
-let closure_129_0 = Node;
-class DataNode {
-  constructor(arg0) {
-    obj = this;
-    call = NodeWithChildren.call;
-    if (typeof call === "unknown") {
-      obj = {};
-      tmp2 = null;
-      obj.parent = null;
-      obj.prev = null;
-      obj.next = null;
-      obj.startIndex = null;
-      obj.endIndex = null;
-    } else {
-      callResult = call(obj);
-    }
-    if (!callResult) {
-      callResult = obj;
-    }
-    callResult.data = arg0;
-    return callResult;
-  }
-}
-fn(DataNode, Node);
-Object.defineProperty(DataNode.prototype, "nodeValue", {
-  get() {
-    return this.data;
-  },
-  set(data) {
-    this.data = data;
-  },
-  enumerable: false,
-  configurable: true
-});
-NodeWithChildren = DataNode;
-class Text {
-  constructor() {
-    self = this;
-    tmp = NodeWithChildren;
-    apply = NodeWithChildren.apply;
-    if (typeof apply === "unknown") {
-      tmp2 = tmp;
-      tmp3 = self;
-      applyArgumentsResult = HermesBuiltin.applyArguments(self);
-    } else {
-      tmp5 = arguments;
-      applyArgumentsResult = apply(self, arguments);
-    }
-    if (!applyArgumentsResult) {
-      applyArgumentsResult = self;
-    }
-    applyArgumentsResult.type = closure_0(closure_1[0]).ElementType.Text;
-    return applyArgumentsResult;
-  }
-}
-fn(Text, DataNode);
-Object.defineProperty(Text.prototype, "nodeType", {
-  get() {
-    return 3;
-  },
-  enumerable: false,
-  configurable: true
-});
-NodeWithChildren = DataNode;
-class Comment {
-  constructor() {
-    self = this;
-    tmp = NodeWithChildren;
-    apply = NodeWithChildren.apply;
-    if (typeof apply === "unknown") {
-      tmp2 = tmp;
-      tmp3 = self;
-      applyArgumentsResult = HermesBuiltin.applyArguments(self);
-    } else {
-      tmp5 = arguments;
-      applyArgumentsResult = apply(self, arguments);
-    }
-    if (!applyArgumentsResult) {
-      applyArgumentsResult = self;
-    }
-    applyArgumentsResult.type = closure_0(closure_1[0]).ElementType.Comment;
-    return applyArgumentsResult;
-  }
-}
-fn(Comment, DataNode);
-Object.defineProperty(Comment.prototype, "nodeType", {
-  get() {
-    return 8;
-  },
-  enumerable: false,
-  configurable: true
-});
-NodeWithChildren = DataNode;
-class ProcessingInstruction {
-  constructor(arg0, arg1) {
-    obj = this;
-    call = NodeWithChildren.call;
-    if (typeof call === "unknown") {
-      call2 = closure_128_0.call;
-      if (typeof call2 === "unknown") {
-        obj = {};
-        tmp3 = null;
-        obj.parent = null;
-        obj.prev = null;
-        obj.next = null;
-        obj.startIndex = null;
-        obj.endIndex = null;
-      } else {
-        call2Result = call2(obj);
-      }
-      if (!call2Result) {
-        call2Result = obj;
-      }
-      call2Result.data = CDATA;
-      callResult = call2Result;
-    } else {
-      callResult = call(obj, CDATA);
-    }
-    if (!callResult) {
-      callResult = obj;
-    }
-    callResult.name = arg0;
-    callResult.type = closure_0(closure_1[0]).ElementType.Directive;
-    return callResult;
-  }
-}
-fn(ProcessingInstruction, DataNode);
-Object.defineProperty(ProcessingInstruction.prototype, "nodeType", {
-  get() {
-    return 1;
-  },
-  enumerable: false,
-  configurable: true
-});
-let closure_130_0 = Node;
-class NodeWithChildren {
-  constructor(arg0) {
-    obj = this;
-    call = NodeWithChildren.call;
-    if (typeof call === "unknown") {
-      obj = {};
-      tmp2 = null;
-      obj.parent = null;
-      obj.prev = null;
-      obj.next = null;
-      obj.startIndex = null;
-      obj.endIndex = null;
-    } else {
-      callResult = call(obj);
-    }
-    if (!callResult) {
-      callResult = obj;
-    }
-    callResult.children = arg0;
-    return callResult;
-  }
-}
-fn(NodeWithChildren, Node);
-Object.defineProperty(NodeWithChildren.prototype, "firstChild", {
-  get() {
-    const first = this.children[0];
-    let tmp2 = null;
-    if (null !== first) {
-      tmp2 = null;
-      if (undefined !== first) {
-        tmp2 = first;
-      }
-    }
-    return tmp2;
-  },
-  enumerable: false,
-  configurable: true
-});
-Object.defineProperty(NodeWithChildren.prototype, "lastChild", {
-  get() {
-    const self = this;
-    let tmp = null;
-    if (this.children.length > 0) {
-      tmp = self.children[self.children.length - 1];
-    }
-    return tmp;
-  },
-  enumerable: false,
-  configurable: true
-});
-Object.defineProperty(NodeWithChildren.prototype, "childNodes", {
-  get() {
-    return this.children;
-  },
-  set(children) {
-    this.children = children;
-  },
-  enumerable: false,
-  configurable: true
-});
-class CDATA {
-  constructor() {
-    self = this;
-    tmp = NodeWithChildren;
-    apply = NodeWithChildren.apply;
-    if (typeof apply === "unknown") {
-      tmp2 = tmp;
-      tmp3 = self;
-      applyArgumentsResult = HermesBuiltin.applyArguments(self);
-    } else {
-      tmp5 = arguments;
-      applyArgumentsResult = apply(self, arguments);
-    }
-    if (!applyArgumentsResult) {
-      applyArgumentsResult = self;
-    }
-    applyArgumentsResult.type = closure_0(closure_1[0]).ElementType.CDATA;
-    return applyArgumentsResult;
-  }
-}
-fn(CDATA, NodeWithChildren);
-Object.defineProperty(CDATA.prototype, "nodeType", {
-  get() {
-    return 4;
-  },
-  enumerable: false,
-  configurable: true
-});
-class Document {
-  constructor() {
-    self = this;
-    tmp = NodeWithChildren;
-    apply = NodeWithChildren.apply;
-    if (typeof apply === "unknown") {
-      tmp2 = tmp;
-      tmp3 = self;
-      applyArgumentsResult = HermesBuiltin.applyArguments(self);
-    } else {
-      tmp5 = arguments;
-      applyArgumentsResult = apply(self, arguments);
-    }
-    if (!applyArgumentsResult) {
-      applyArgumentsResult = self;
-    }
-    applyArgumentsResult.type = closure_0(closure_1[0]).ElementType.Root;
-    return applyArgumentsResult;
-  }
-}
-fn(Document, NodeWithChildren);
-Object.defineProperty(Document.prototype, "nodeType", {
-  get() {
-    return 9;
-  },
-  enumerable: false,
-  configurable: true
-});
-class Element {
-  constructor(arg0, arg1, arg2, arg3) {
-    items = arg2;
-    if (undefined === arg2) {
-      items = [];
-    }
-    if (undefined !== arg3) {
-      obj = this;
-      call = NodeWithChildren.call;
-      if (typeof call === "unknown") {
-        call2 = closure_128_0.call;
-        if (typeof call2 === "unknown") {
-          obj = {};
-          tmp10 = null;
-          obj.parent = null;
-          obj.prev = null;
-          obj.next = null;
-          obj.startIndex = null;
-          obj.endIndex = null;
+      stateNumericStart(arg0, arg1) {
+        sum = require;
+        if (require >= global.length) {
+          return -1;
         } else {
-          call2Result = call2(obj);
+          self = this;
+          num = 32;
+          tmp2 = closure_4;
+          if ((32 | global.charCodeAt(sum)) === closure_4.LOWER_X) {
+            tmp5 = closure_7;
+            self.state = closure_7.NumericHex;
+            num2 = 1;
+            self.consumed = self.consumed + 1;
+            sum = sum + 1;
+            stateNumericHexResult = self.stateNumericHex(global, sum);
+          } else {
+            tmp3 = closure_7;
+            self.state = closure_7.NumericDecimal;
+            stateNumericHexResult = self.stateNumericDecimal(global, sum);
+          }
+          tmp6 = stateNumericHexResult;
         }
-        if (!call2Result) {
-          call2Result = obj;
+        return;
+      }
+      addToNumericResult(arg0, arg1, arg2, arg3) {
+        if (require !== importDefault) {
+          self = this;
+          tmp = global;
+          tmp2 = importAll;
+          diff = importDefault - require;
+          tmp4 = globalThis;
+          _Math = Math;
+          _parseInt = parseInt;
+          result = this.result * Math.pow(importAll, diff);
+          this.result = result + parseInt(global.substr(require, diff), importAll);
+          this.consumed = this.consumed + diff;
         }
-        call2Result.children = items;
-        callResult = call2Result;
-      } else {
-        callResult = call(obj, items);
+        return;
       }
-      if (!callResult) {
-        callResult = obj;
+      stateNumericHex(arg0, arg1) {
+        self = this;
+        sum = require;
+        tmp2 = require;
+        if (require < global.length) {
+          while (true) {
+            charCodeAtResult = global.charCodeAt(sum);
+            tmp4 = closure_4;
+            tmp5 = charCodeAtResult >= closure_4.ZERO;
+            tmp6 = sum;
+            if (tmp5) {
+              tmp5 = charCodeAtResult <= tmp4.NINE;
+            }
+            if (!tmp5) {
+              if (charCodeAtResult < tmp4.UPPER_A) {
+                if (charCodeAtResult < tmp4.LOWER_A) {
+                  break;
+                } else if (charCodeAtResult > tmp4.LOWER_F) {
+                  break;
+                }
+              }
+            }
+            sum = sum + 1;
+            tmp2 = sum;
+          }
+          num = 16;
+          tmp7 = self;
+          tmp8 = global;
+          tmp9 = require;
+          tmp10 = sum;
+          addToNumericResultResult = self.addToNumericResult(global, require, tmp6, 16);
+          num2 = 3;
+          return self.emitNumericEntity(charCodeAtResult, 3);
+        }
+        addToNumericResultResult1 = self.addToNumericResult(global, require, tmp2, 16);
+        return -1;
       }
-      tmp13 = CDATA;
-      callResult.name = arg0;
-      callResult.attribs = CDATA;
-      callResult.type = arg3;
-      return callResult;
-    } else {
-      str = "script";
-      if ("script" === arg0) {
-        tmp5 = closure_0;
-        tmp6 = closure_1;
-        Tag = closure_0(closure_1[0]).ElementType.Script;
-      } else {
-        str2 = "style";
-        if ("style" === arg0) {
-          tmp3 = closure_0;
-          tmp4 = closure_1;
-          Tag = closure_0(closure_1[0]).ElementType.Style;
+      stateNumericDecimal(arg0, arg1) {
+        self = this;
+        sum = require;
+        tmp2 = require;
+        if (require < global.length) {
+          while (true) {
+            charCodeAtResult = global.charCodeAt(sum);
+            tmp4 = charCodeAtResult >= closure_4.ZERO;
+            tmp5 = sum;
+            if (tmp4) {
+              tmp4 = charCodeAtResult <= closure_4.NINE;
+            }
+            if (!tmp4) {
+              break;
+            } else {
+              sum = sum + 1;
+              tmp2 = sum;
+            }
+          }
+          num = 10;
+          tmp6 = self;
+          tmp7 = global;
+          tmp8 = require;
+          tmp9 = sum;
+          addToNumericResultResult = self.addToNumericResult(global, require, tmp5, 10);
+          num2 = 2;
+          return self.emitNumericEntity(charCodeAtResult, 2);
+        }
+        addToNumericResultResult1 = self.addToNumericResult(global, require, tmp2, 10);
+        return -1;
+      }
+      emitNumericEntity(arg0, arg1) {
+        self = this;
+        if (this.consumed <= require) {
+          errors3 = self.errors;
+          tmp6 = null;
+          tmp7 = null === errors3;
+          if (!tmp7) {
+            tmp7 = undefined === errors3;
+          }
+          if (!tmp7) {
+            result = errors3.absenceOfDigitsInNumericCharacterReference(self.consumed);
+          }
+          num3 = 0;
+          return 0;
         } else {
-          tmp = closure_0;
-          tmp2 = closure_1;
-          Tag = closure_0(closure_1[0]).ElementType.Tag;
+          tmp9 = global;
+          tmp10 = closure_4;
+          if (global === closure_4.SEMI) {
+            num2 = 1;
+            self.consumed = self.consumed + 1;
+          } else {
+            tmp = closure_8;
+            if (self.decodeMode === closure_8.Strict) {
+              num = 0;
+              return 0;
+            }
+          }
+          tmp2 = closure_5;
+          emitCodePointResult = self.emitCodePoint(closure_5.replaceCodePoint(self.result), self.consumed);
+          if (self.errors) {
+            if (global !== tmp10.SEMI) {
+              errors = self.errors;
+              result1 = errors.missingSemicolonAfterCharacterReference();
+            }
+            errors2 = self.errors;
+            result2 = errors2.validateNumericCharacterReference(self.result);
+          }
+          return self.consumed;
         }
       }
-      tmp7 = Tag;
+      stateNamedEntity(arg0, arg1) {
+        self = this;
+        sum2 = require;
+        decodeTree = this.decodeTree;
+        tmp2 = decodeTree[this.treeIndex];
+        tmp3 = (tmp2 & closure_6.VALUE_LENGTH) >> 14;
+        if (require < global.length) {
+          while (true) {
+            charCodeAtResult = global.charCodeAt(sum2);
+            _Math = Math;
+            sum = self.treeIndex + Math.max(1, tmp3);
+            tmp6 = closure_6;
+            tmp7 = (tmp2 & closure_6.BRANCH_LENGTH) >> 7;
+            tmp8 = tmp2 & closure_6.JUMP_TABLE;
+            tmp9 = tmp3;
+            tmp10 = sum2;
+            if (0 === tmp7) {
+              num3 = -1;
+              if (0 !== tmp8) {
+                num3 = -1;
+                if (charCodeAtResult === tmp8) {
+                  num3 = sum;
+                }
+              }
+              num = num3;
+            } else if (tmp8) {
+              diff = charCodeAtResult - tmp8;
+              num2 = -1;
+              if (diff >= 0) {
+                num2 = -1;
+                if (diff < tmp7) {
+                  num2 = decodeTree[sum + diff] - 1;
+                }
+              }
+              num = num2;
+            } else {
+              diff1 = sum + tmp7 - 1;
+              tmp12 = sum;
+              num = -1;
+              if (sum <= diff1) {
+                while (true) {
+                  tmp13 = tmp12 + diff1 >>> 1;
+                  tmp14 = decodeTree[tmp13];
+                  tmp15 = diff1;
+                  sum1 = tmp12;
+                  if (tmp14 < charCodeAtResult) {
+                    sum1 = tmp13 + 1;
+                    diff2 = diff1;
+                  } else if (tmp14 <= charCodeAtResult) {
+                    break;
+                  } else {
+                    diff2 = tmp13 - 1;
+                  }
+                  diff1 = diff2;
+                  tmp12 = sum1;
+                  num = -1;
+                }
+                num = decodeTree[tmp13 + tmp7];
+              }
+            }
+            self.treeIndex = num;
+            if (self.treeIndex < 0) {
+              break;
+            } else {
+              tmp26 = decodeTree[self.treeIndex];
+              tmp27 = closure_6;
+              tmp28 = (tmp26 & closure_6.VALUE_LENGTH) >> 14;
+              if (0 !== tmp28) {
+                tmp19 = closure_4;
+                if (charCodeAtResult === closure_4.SEMI) {
+                  return self.emitNamedEntityData(self.treeIndex, tmp28, self.consumed + self.excess);
+                } else {
+                  tmp20 = closure_8;
+                  if (self.decodeMode !== closure_8.Strict) {
+                    self.result = self.treeIndex;
+                    self.consumed = self.consumed + self.excess;
+                    self.excess = 0;
+                  }
+                }
+              }
+              sum2 = sum2 + 1;
+              self.excess = self.excess + 1;
+              tmp3 = tmp28;
+              tmp2 = tmp26;
+            }
+          }
+          num4 = 0;
+          if (0 !== self.result) {
+            tmp29 = closure_8;
+            if (self.decodeMode !== closure_8.Attribute) {
+              num4 = self.emitNotTerminatedNamedEntity();
+            } else {
+              num4 = 0;
+              if (0 !== tmp3) {
+                tmp21 = closure_4;
+                tmp22 = charCodeAtResult === closure_4.EQUALS;
+                if (!tmp22) {
+                  tmp23 = charCodeAtResult >= tmp21.UPPER_A && charCodeAtResult <= tmp21.UPPER_Z;
+                  if (!tmp23) {
+                    tmp24 = charCodeAtResult >= tmp21.LOWER_A && charCodeAtResult <= tmp21.LOWER_Z;
+                    tmp23 = tmp24;
+                  }
+                  if (!tmp23) {
+                    tmp25 = charCodeAtResult >= tmp21.ZERO && charCodeAtResult <= tmp21.NINE;
+                    tmp23 = tmp25;
+                  }
+                  tmp22 = tmp23;
+                }
+                num4 = 0;
+              }
+            }
+          }
+          return num4;
+        }
+        return -1;
+      }
+      emitNotTerminatedNamedEntity() {
+        result = this.result;
+        emitNamedEntityDataResult = this.emitNamedEntityData(result, (this.decodeTree[result] & closure_6.VALUE_LENGTH) >> 14, this.consumed);
+        errors = this.errors;
+        tmp2 = null === errors;
+        if (!tmp2) {
+          tmp2 = undefined === errors;
+        }
+        if (!tmp2) {
+          result1 = errors.missingSemicolonAfterCharacterReference();
+        }
+        return this.consumed;
+      }
+      emitNamedEntityData(arg0, arg1, arg2) {
+        self = this;
+        decodeTree = this.decodeTree;
+        if (1 === require) {
+          tmp2 = closure_6;
+          tmp = decodeTree[global] & ~closure_6.VALUE_LENGTH;
+        } else {
+          tmp = decodeTree[global + 1];
+        }
+        emitCodePointResult = this.emitCodePoint(tmp, importDefault);
+        if (3 === require) {
+          num = 2;
+          emitCodePointResult1 = self.emitCodePoint(decodeTree[global + 2], importDefault);
+        }
+        return importDefault;
+      }
+      end() {
+        self = this;
+        state = this.state;
+        tmp = closure_7;
+        if (closure_7.NamedEntity === state) {
+          num7 = 0;
+          num8 = 0;
+          if (0 !== self.result) {
+            tmp5 = closure_8;
+            if (self.decodeMode !== closure_8.Attribute) {
+              num8 = self.emitNotTerminatedNamedEntity();
+            } else {
+              num8 = 0;
+            }
+          }
+          return num8;
+        } else if (tmp.NumericDecimal === state) {
+          num5 = 2;
+          num6 = 0;
+          return self.emitNumericEntity(0, 2);
+        } else if (tmp.NumericHex === state) {
+          num3 = 3;
+          num4 = 0;
+          return self.emitNumericEntity(0, 3);
+        } else if (tmp.NumericStart === state) {
+          errors = self.errors;
+          tmp2 = null;
+          tmp3 = null === errors;
+          if (!tmp3) {
+            tmp3 = undefined === errors;
+          }
+          if (!tmp3) {
+            result = errors.absenceOfDigitsInNumericCharacterReference(self.consumed);
+          }
+          num2 = 0;
+          return 0;
+        } else if (tmp.EntityStart === state) {
+          num = 0;
+          return 0;
+        } else {
+          return;
+        }
+      }
     }
-    return;
-  }
-}
-fn(Element, NodeWithChildren);
-Object.defineProperty(Element.prototype, "nodeType", {
-  get() {
-    return 1;
-  },
-  enumerable: false,
-  configurable: true
-});
-Object.defineProperty(Element.prototype, "tagName", {
-  get() {
-    return this.name;
-  },
-  set(name) {
-    this.name = name;
-  },
-  enumerable: false,
-  configurable: true
-});
-Object.defineProperty(Element.prototype, "attributes", {
-  get() {
-    const self = this;
-    const keys = Object.keys(this.attribs);
-    return keys.map((name) => {
-      const obj = { name, value: self.attribs[name], namespace: null, prefix: null };
-      const prop = self["x-attribsNamespace"];
-      let tmp3;
-      if (null !== prop) {
-        if (undefined !== prop) {
-          tmp3 = prop[name];
-        }
-      }
-      obj.namespace = tmp3;
-      const prop1 = self["x-attribsPrefix"];
+    exports.EntityDecoder = EntityDecoder;
+    exports.determineBranch = function determineBranch(entityTrie, trieCurrent, arg2, arg3) {
       let tmp5;
-      if (null !== prop1) {
-        if (undefined !== prop1) {
-          tmp5 = prop1[name];
+      if (0 === (trieCurrent & BinTrieFlags.BRANCH_LENGTH) >> 7) {
+        let num7 = -1;
+        if (0 !== tmp2) {
+          num7 = -1;
+          if (arg3 === tmp2) {
+            num7 = arg2;
+          }
         }
+        return num7;
+      } else if (tmp2) {
+        const diff = arg3 - tmp2;
+        let num4 = -1;
+        if (diff >= 0) {
+          num4 = -1;
+          if (diff < tmp) {
+            num4 = entityTrie[arg2 + diff] - 1;
+          }
+        }
+        return num4;
+      } else {
+        let diff1 = arg2 + tmp - 1;
+        let tmp4 = arg2;
+        if (arg2 <= diff1) {
+          while (true) {
+            tmp5 = tmp4 + diff1 >>> 1;
+            let tmp6 = entityTrie[tmp5];
+            let sum = tmp4;
+            if (tmp6 < arg3) {
+              sum = tmp5 + 1;
+              let diff2 = diff1;
+            } else if (tmp6 <= arg3) {
+              break;
+            } else {
+              diff2 = tmp5 - 1;
+            }
+            diff1 = diff2;
+            tmp4 = sum;
+          }
+          return entityTrie[tmp5 + tmp];
+        }
+        return -1;
       }
-      obj.prefix = tmp5;
-      return obj;
-    });
-  },
-  enumerable: false,
-  configurable: true
-});
+    };
+    c0 = "";
+    Object.create(EntityDecoder.prototype);
+    const obj8 = {
+      decodeTree: fn2Result.default,
+      (arg0) => {
+            const sum = c0 + hasOwnProperty.fromCodePoint(arg0);
+            c0 = sum;
+            return sum;
+          },
+      errors: undefined,
+      state: obj5.EntityStart,
+      consumed: 1,
+      result: 0,
+      treeIndex: 0,
+      excess: 1,
+      decodeMode: DecodingMode.Strict
+    };
+    function decodeWithTrie(arg0, arg1) {
 
-export { Node };
-export { DataNode };
-export { Text };
-export { Comment };
-export { ProcessingInstruction };
-export { NodeWithChildren };
-export { CDATA };
-export { Document };
-export { Element };
-export { isTag };
-export { isCDATA };
-export { isText };
-export { isComment };
-export { isDirective };
-export { isDocument };
-export function hasChildren(children) {
-  hasOwnProperty = Object.prototype.hasOwnProperty;
-  const call = hasOwnProperty.call;
-  if (typeof call === "unknown") {
-    let hasOwnPropertyResult = hasOwnProperty("children");
+    }
+    c0 = "";
+    Object.create(EntityDecoder.prototype);
+    const obj18 = {
+      decodeTree: fn2Result1.default,
+      (arg0) => {
+            const sum = c0 + hasOwnProperty.fromCodePoint(arg0);
+            c0 = sum;
+            return sum;
+          },
+      errors: undefined,
+      state: obj5.EntityStart,
+      consumed: 1,
+      result: 0,
+      treeIndex: 0,
+      excess: 1,
+      decodeMode: DecodingMode.Strict
+    };
+    decodeWithTrie = function decodeWithTrie(arg0, arg1) {
+
+    };
+    exports.decodeHTML = function decodeHTML(arr, mode) {
+      let Legacy = mode;
+      if (undefined === mode) {
+        Legacy = DecodingMode.Legacy;
+      }
+      if (typeof decodeWithTrie === "function") {
+        const index = arr.indexOf("&", 0);
+        let index1 = index;
+        let num3 = 0;
+        let num4 = 0;
+        if (index >= 0) {
+          c0 = c0 + arr.slice(num3, index1);
+          obj18.startEntity(Legacy);
+          const writeResult = obj18.write(arr, index1 + 1);
+          while (writeResult >= 0) {
+            let sum = index1 + writeResult;
+            let sum1 = sum;
+            if (0 === writeResult) {
+              sum1 = sum + 1;
+            }
+            index1 = arr.indexOf("&", sum1);
+            num3 = sum;
+            num4 = sum;
+          }
+          num4 = index1 + obj18.end();
+        }
+        c0 = "";
+        return c0 + arr.slice(num4);
+      } else {
+        throw new TypeError("Trying to call a non-function");
+      }
+    };
+    exports.decodeHTMLAttribute = function decodeHTMLAttribute(arr) {
+      if (typeof decodeWithTrie === "function") {
+        const index = arr.indexOf("&", 0);
+        let index1 = index;
+        let num3 = 0;
+        let num4 = 0;
+        if (index >= 0) {
+          c0 = c0 + arr.slice(num3, index1);
+          obj18.startEntity(tmp);
+          const writeResult = obj18.write(arr, index1 + 1);
+          while (writeResult >= 0) {
+            let sum = index1 + writeResult;
+            let sum1 = sum;
+            if (0 === writeResult) {
+              sum1 = sum + 1;
+            }
+            index1 = arr.indexOf("&", sum1);
+            num3 = sum;
+            num4 = sum;
+          }
+          num4 = index1 + obj18.end();
+        }
+        c0 = "";
+        return c0 + arr.slice(num4);
+      } else {
+        throw new TypeError("Trying to call a non-function");
+      }
+    };
+    exports.decodeHTMLStrict = function decodeHTMLStrict(arr) {
+      if (typeof decodeWithTrie === "function") {
+        const index = arr.indexOf("&", 0);
+        let index1 = index;
+        let num3 = 0;
+        let num4 = 0;
+        if (index >= 0) {
+          c0 = c0 + arr.slice(num3, index1);
+          obj18.startEntity(tmp);
+          const writeResult = obj18.write(arr, index1 + 1);
+          while (writeResult >= 0) {
+            let sum = index1 + writeResult;
+            let sum1 = sum;
+            if (0 === writeResult) {
+              sum1 = sum + 1;
+            }
+            index1 = arr.indexOf("&", sum1);
+            num3 = sum;
+            num4 = sum;
+          }
+          num4 = index1 + obj18.end();
+        }
+        c0 = "";
+        return c0 + arr.slice(num4);
+      } else {
+        throw new TypeError("Trying to call a non-function");
+      }
+    };
+    exports.decodeXML = function decodeXML(arr) {
+      if (typeof decodeWithTrie === "function") {
+        const index = arr.indexOf("&", 0);
+        let index1 = index;
+        let num3 = 0;
+        let num4 = 0;
+        if (index >= 0) {
+          c0 = c0 + arr.slice(num3, index1);
+          obj18.startEntity(tmp);
+          const writeResult = obj18.write(arr, index1 + 1);
+          while (writeResult >= 0) {
+            let sum = index1 + writeResult;
+            let sum1 = sum;
+            if (0 === writeResult) {
+              sum1 = sum + 1;
+            }
+            index1 = arr.indexOf("&", sum1);
+            num3 = sum;
+            num4 = sum;
+          }
+          num4 = index1 + obj18.end();
+        }
+        c0 = "";
+        return c0 + arr.slice(num4);
+      } else {
+        throw new TypeError("Trying to call a non-function");
+      }
+    };
   } else {
-    hasOwnPropertyResult = call(children, "children");
+    const _Object2 = Object;
   }
-  return hasOwnPropertyResult;
+} else {
+  let _Object = Object;
 }
-export { cloneNode };

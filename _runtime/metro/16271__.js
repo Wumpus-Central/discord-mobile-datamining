@@ -1,18 +1,5 @@
 // _runtime/metro/16271__.js
-import _mod16246 from "16246__.js";
+import _mod16272 from "16272__.js";
+import _mod16276 from "16276__.js";
 
-if (_mod16246) {
-  let fn = call.bind(call);
-} else {
-  fn = () => {
-    const apply = call.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(call);
-    } else {
-      applyArgumentsResult = apply(call, arguments);
-    }
-    return applyArgumentsResult;
-  };
-}
-
-export default fn;
+export default (arg0) => _mod16272(_mod16276(arg0));

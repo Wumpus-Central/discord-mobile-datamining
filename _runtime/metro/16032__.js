@@ -1,4 +1,0 @@
-// _runtime/metro/16032__.js
-import _mod16025 from "16025__.js";
-
-export default (arg0, arg1, arg2) => _mod16025(arg0, arg1, arg2) < 0;
