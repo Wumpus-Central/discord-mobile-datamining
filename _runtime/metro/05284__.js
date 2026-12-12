@@ -1,5 +1,7 @@
 // === Module 5284: ? ===
 
 // Module 5284
+import _mod5285 from "module_5285" /* 5285 */;
 
-export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";
+
+export default _mod5285();

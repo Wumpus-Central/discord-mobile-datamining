@@ -4,4 +4,4 @@
 import registerAsset from "module_1119" /* 1119 */;
 
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile/fullscreen", scales: [1], hash: "bb2c7012b3a9f2460201a53fffc97733", name: "SuperReactions_Mobile_Send_Slime_v1", type: "lottiejson" });
+export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions", scales: [1], hash: "2b6876deb34db8a2c2b4fa3c3c9a9411", name: "BurstReaction_StarBlast_v03", type: "lottiejson" });

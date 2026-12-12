@@ -1,56 +1,96 @@
 // === Module 10517: ? ===
 
 // Module 10517
-import _mod1659 from "module_1659" /* 1659 */;
+import SINGLE_ITEM from "SINGLE_ITEM" /* 10518 */;
 import noop from "module_19" /* 19 */;
 
-require = fn;
-const jsx = fn(21).jsx;
-let context = noop.createContext({});
-let closure_5 = { code: "(function pnpm_indexTsx1(index,dimensions){let[itemDimensions]=this.__closure;itemDimensions.value={...itemDimensions.value,[index]:dimensions};})" };
-let closure_6 = { code: "(function pnpm_indexTsx2(dimensions){let[containerSize]=this.__closure;containerSize.value=dimensions;})" };
+require = arg1;
 
-export const GlobalStateContext = context;
-export (value) => {
-  const sharedValue = _mod1659.useSharedValue({ width: 0, height: 0 });
-  const sharedValue1 = _mod1659.useSharedValue({});
-  items = [closure_5, sharedValue1];
-  [tmp3, tmp4] = items;
-  function pnpm_indexTsx1(arg0, arg1) {
-    const obj = {};
-    const merged = Object.assign(_undefined.value);
-    obj[arg0] = arg1;
-    _undefined.value = obj;
+export function useInitProps(defaultIndex) {
+  defaultIndex = defaultIndex.defaultIndex;
+  let num = 0;
+  if (undefined !== defaultIndex) {
+    num = defaultIndex;
   }
-  const items1 = [tmp4];
-  pnpm_indexTsx1.__closure = items1;
-  pnpm_indexTsx1.__workletHash = 6407231763087;
-  pnpm_indexTsx1.__initData = tmp3;
-  const items2 = [closure_6, sharedValue];
-  c0 = undefined;
-  [tmp5, tmp6] = items2;
-  function pnpm_indexTsx2(value) {
-    c0.value = value;
+  let data = defaultIndex.data;
+  if (undefined === data) {
+    data = [];
   }
-  const items3 = [tmp6];
-  pnpm_indexTsx2.__closure = items3;
-  pnpm_indexTsx2.__workletHash = 15528502204235;
-  pnpm_indexTsx2.__initData = tmp5;
-  const obj3 = { value: null, children: null };
-  const obj4 = {};
-  let merged = Object.assign(value.value);
-  obj4.layout = { containerSize: sharedValue, itemDimensions: sharedValue1, updateItemDimensions: pnpm_indexTsx1, updateContainerSize: pnpm_indexTsx2 };
-  obj3.value = obj4;
-  obj3.children = value.children;
-  return <context.Provider value={null}>{null}</context.Provider>;
-}
-export () => {
-  context = noop.useContext(context);
-  if (context) {
-    return context;
-  } else {
-    const _Error = Error;
-    const error = new Error("useGlobalState must be used within a GlobalStateProvider");
-    throw error;
+  const loop = tmp;
+  const autoPlayInterval = defaultIndex.autoPlayInterval;
+  let num2 = 1000;
+  if (undefined !== autoPlayInterval) {
+    num2 = autoPlayInterval;
   }
+  const scrollAnimationDuration = defaultIndex.scrollAnimationDuration;
+  let num3 = 500;
+  if (undefined !== scrollAnimationDuration) {
+    num3 = scrollAnimationDuration;
+  }
+  let style = defaultIndex.style;
+  if (undefined === style) {
+    style = {};
+  }
+  const autoFillData = defaultIndex.autoFillData;
+  noop = tmp2;
+  const enabled = defaultIndex.enabled;
+  const pagingEnabled = defaultIndex.pagingEnabled;
+  const overscrollEnabled = defaultIndex.overscrollEnabled;
+  let snapEnabled = defaultIndex.snapEnabled;
+  if (undefined === snapEnabled) {
+    let flag = defaultIndex.enableSnap;
+    if (flag == null) {
+      flag = true;
+    }
+    snapEnabled = flag;
+  }
+  ({ width, height } = defaultIndex);
+  if (!width) {
+    width = 0;
+  }
+  const rounded = Math.round(width);
+  if (!height) {
+    height = 0;
+  }
+  const rounded1 = Math.round(height);
+  items = [data, undefined === loop || loop, undefined === autoFillData || autoFillData];
+  const bound = Math.max(num2, 0);
+  const memo = noop.useMemo(() => SINGLE_ITEM.computedFillDataWithAutoFillData({ loop, autoFillData, data, dataLength: data.length }), items);
+  let tmp10 = "vertical-stack" !== defaultIndex.mode;
+  if (tmp10) {
+    tmp10 = "horizontal-stack" !== defaultIndex.mode;
+  }
+  if (!tmp10) {
+    if (!defaultIndex.modeConfig) {
+      defaultIndex.modeConfig = {};
+    }
+    const modeConfig = defaultIndex.modeConfig;
+    let showLength;
+    if (modeConfig != null) {
+      showLength = modeConfig.showLength;
+    }
+    if (showLength == null) {
+      showLength = length - 1;
+    }
+    defaultIndex.modeConfig.showLength = showLength;
+  }
+  const obj = {};
+  const merged = Object.assign(defaultIndex);
+  obj.defaultIndex = num;
+  obj.autoFillData = undefined === autoFillData || autoFillData;
+  obj.data = memo;
+  obj.dataLength = memo.length;
+  obj.rawData = data;
+  obj.rawDataLength = data.length;
+  obj.loop = undefined === loop || loop;
+  obj.enabled = undefined === enabled || enabled;
+  obj.autoPlayInterval = bound;
+  obj.scrollAnimationDuration = num3;
+  obj.style = style;
+  obj.pagingEnabled = undefined === pagingEnabled || pagingEnabled;
+  obj.snapEnabled = snapEnabled;
+  obj.overscrollEnabled = undefined === overscrollEnabled || overscrollEnabled;
+  obj.width = rounded;
+  obj.height = rounded1;
+  return obj;
 }

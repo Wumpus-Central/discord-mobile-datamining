@@ -1,21 +1,9 @@
 // === Module 16264: ? ===
 
 // Module 16264
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  if (undefined !== all) {
-    let fn = (fn) => {
-      let tmp = typeof fn === "function";
-      if (typeof fn !== "function") {
-        tmp = fn === all;
-      }
-      return tmp;
-    };
-  }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+import _mod16330 from "module_16330" /* 16330 */;
+import module_16265 from "module_16265" /* 16265 */;
+
+const obj = { target: "Object", stat: true, arity: 2, forced: null };
+obj.forced = Object.assign !== _mod16330;
+module_16265(obj, { assign: _mod16330 });

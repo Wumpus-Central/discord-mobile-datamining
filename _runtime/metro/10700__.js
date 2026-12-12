@@ -1,7 +1,18 @@
 // === Module 10700: ? ===
 
 // Module 10700
-import registerAsset from "module_1119" /* 1119 */;
+import noop from "module_19" /* 19 */;
 
+let context = noop.createContext(undefined);
 
-export default registerAsset.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 40, height: 40, scales: [2, 3], hash: "4f313d20a75ee31cdb9d86573689a7a6", name: "ic_upload_image_40px", type: "png" });
+export const AnimatedHeaderHeightContext = context;
+export function useAnimatedHeaderHeight() {
+  context = noop.useContext(context);
+  if (undefined === context) {
+    const _Error = Error;
+    const error = new Error("Couldn't find the header height. Are you inside a screen in a native stack navigator?");
+    throw error;
+  } else {
+    return context;
+  }
+}

@@ -1,31 +1,67 @@
 // === Module 16240: ? ===
 
 // Module 16240
-import _mod16241 from "module_16241" /* 16241 */;
-import _mod16243 from "module_16243" /* 16243 */;
-import text from "text" /* 16250 */;
-import _mod16261 from "module_16261" /* 16261 */;
-import _mod16271 from "module_16271" /* 16271 */;
-import _mod16273 from "module_16273" /* 16273 */;
-import _mod16275 from "module_16275" /* 16275 */;
-import _mod16276 from "module_16276" /* 16276 */;
+import e from "e" /* 1160 */;
+import calendars from "calendars" /* 16241 */;
+import hourCycles from "hourCycles" /* 16242 */;
+import timezones from "timezones" /* 16243 */;
+import weekData from "weekData" /* 16244 */;
 
-if (!_mod16241) {
-  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
-    const tmp3 = _mod16243(arg0);
-    const tmp4 = text(arg1);
-    if (!_mod16273) {
-      if (_mod16261(tmp3, tmp4)) {
-        const tmpResult = _mod16275;
-        return tmpResult(!_mod16271(_mod16276.f, tmp3, tmp4), tmp3[tmp4]);
+require = arg1;
+const dependencyMap = arg6;
+
+export function getCalendarPreferenceDataForRegion(region) {
+  let str = null;
+  if (region) {
+    str = region.toUpperCase();
+  }
+  if (!str) {
+    str = "";
+  }
+  return calendars.calendars[str] || calendars.calendars["001"].map((item) => {
+    let str = "gregory";
+    if ("gregorian" !== item) {
+      let str2 = "islamicc";
+      if ("islamic-civil" !== item) {
+        str2 = item;
       }
-    } else {
-      try {
-        return getOwnPropertyDescriptor(tmp3, tmp4);
-      } catch (err) {
-      }
+      str = str2;
     }
-  };
+    return str;
+  });
 }
-
-export const f = getOwnPropertyDescriptor;
+export function getHourCyclesPreferenceDataForLocaleOrRegion(locale, region) {
+  const formatted = locale.toLowerCase();
+  let str = "";
+  if (region) {
+    str = region.toUpperCase();
+  }
+  let v001 = hourCycles.hourCycles[formatted] || hourCycles.hourCycles[str];
+  if (!v001) {
+    const concat = "".concat;
+    v001 = hourCycles.hourCycles["".concat("", formatted, "-001")];
+  }
+  if (!v001) {
+    v001 = hourCycles.hourCycles["001"];
+  }
+  return e.__spreadArray([], v001, true);
+}
+export function getTimeZonePreferenceForRegion(region) {
+  const formatted = region.toLowerCase();
+  items = [];
+  if (timezones.timezones[formatted]) {
+    return e.__spreadArray(items, timezones.timezones[formatted], true);
+  } else {
+    return items;
+  }
+}
+export function getWeekDataForRegion(region) {
+  let str = "";
+  if (region) {
+    str = region.toUpperCase();
+  }
+  if (!str) {
+    str = "001";
+  }
+  return weekData.weekData[str] || weekData.weekData["001"];
+}

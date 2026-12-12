@@ -1,11 +1,13 @@
 // === Module 7137: ? ===
 
 // Module 7137
-import _mod7138 from "module_7138" /* 7138 */;
-import _mod7140 from "module_7140" /* 7140 */;
-import _mod7141 from "module_7141" /* 7141 */;
+const require = globalThis.__r;
 
-
-export const useCompetingGestures = _mod7138.useCompetingGestures;
-export const useExclusiveGestures = _mod7140.useExclusiveGestures;
-export const useSimultaneousGestures = _mod7141.useSimultaneousGestures;
+for (const key10013 in require("module_7138")) {
+  arg5[key10013] = require("module_7138")[key10013];
+  continue;
+}
+for (const key10017 in require("transformTapProps")) {
+  arg5[key10017] = require("transformTapProps")[key10017];
+  continue;
+}

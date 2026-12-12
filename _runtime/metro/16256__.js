@@ -1,16 +1,25 @@
 // === Module 16256: ? ===
 
 // Module 16256
-import prop_mod from "module_16257" /* 16257 */;
+const require = globalThis.__r;
 
-let prop = prop_mod;
-if (prop) {
-  const _Symbol = Symbol;
-  prop = !Symbol.sham;
-}
-if (prop) {
-  const _Symbol2 = Symbol;
-  prop = typeof Symbol.iterator === "symbol";
-}
+const require = arg1;
+const dependencyMap = arg6;
 
-export default prop;
+export function getSupportedTimeZones(locale) {
+  _require = locale;
+  const timezones = require("module_16257").timezones;
+  return timezones.filter((item) => (function isSupported(timeZone, arg1) {
+    let str = arg1;
+    if (undefined === arg1) {
+      str = "en";
+    }
+    try {
+      const obj = { timeZone };
+      const memoizedDateTimeFormat = locale(closure_1_1[0]).createMemoizedDateTimeFormat(str, obj);
+      return memoizedDateTimeFormat.resolvedOptions().timeZone === timeZone;
+    } catch (err) {
+      return false;
+    }
+  })(item, closure_0));
+}

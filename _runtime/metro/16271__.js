@@ -1,20 +1,8 @@
 // === Module 16271: ? ===
 
 // Module 16271
-import _mod16246 from "module_16246" /* 16246 */;
+import _mod16272 from "module_16272" /* 16272 */;
+import _mod16276 from "module_16276" /* 16276 */;
 
-if (_mod16246) {
-  let fn = call.bind(call);
-} else {
-  fn = () => {
-    const apply = call.apply;
-    if (typeof apply === "unknown") {
-      let applyArgumentsResult = HermesBuiltin.applyArguments(call);
-    } else {
-      applyArgumentsResult = apply(call, arguments);
-    }
-    return applyArgumentsResult;
-  };
-}
 
-export default fn;
+export default (arg0) => _mod16272(_mod16276(arg0));

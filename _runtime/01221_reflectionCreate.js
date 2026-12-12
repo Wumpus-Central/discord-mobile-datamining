@@ -17,7 +17,7 @@ export function reflectionCreate(value) {
     let localName = nextResult.localName;
     if (!nextResult.opt) {
       if (tmp3.oneof) {
-        obj[tmp3.oneof] = { oneofKind: "fileFinishedImporting" };
+        obj[tmp3.oneof] = { oneofKind: "fill" };
       } else if (tmp3.repeat) {
         obj[localName] = [];
       } else {

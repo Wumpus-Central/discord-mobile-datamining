@@ -1,7 +1,7 @@
 // === Module 78: pointsDiffer ===
 
 // Module 78 (pointsDiffer)
-let closure_0 = { x: "t", y: "format" };
+let closure_0 = { x: "t", y: "formatToPlainString" };
 
 export default function pointsDiffer(arg0, arg1) {
   let point = arg0;

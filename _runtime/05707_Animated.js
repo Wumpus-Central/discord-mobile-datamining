@@ -129,7 +129,7 @@ const forwardRefResult = noop.forwardRef(function InnerScreen(activityState, arg
         };
       }
       obj4.onGestureCancel = onGestureCancel;
-      items = [style, { zIndex: "fileFinishedImporting" }];
+      items = [style, { zIndex: "fill" }];
       obj4.style = items;
       obj4.activityState = activityState2;
       obj4.screenId = tmp14;

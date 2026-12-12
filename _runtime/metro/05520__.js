@@ -1,12 +1,12 @@
 // === Module 5520: ? ===
 
 // Module 5520
-import baseGetAllKeys from "baseGetAllKeys" /* 656 */;
-import _mod5503 from "module_5503" /* 5503 */;
-import keysIn from "keysIn" /* 5505 */;
+import shortOut from "shortOut" /* 5521 */;
+import overRest from "overRest" /* 5525 */;
+import flatten from "flatten" /* 5527 */;
 
 
-export default function getAllKeysIn(arg0) {
-  const tmp = baseGetAllKeys;
-  return tmp(arg0, keysIn, _mod5503);
+export default function flatRest(arg0) {
+  const tmp = shortOut;
+  return tmp(overRest(arg0, undefined, flatten), "" + arg0);
 };
